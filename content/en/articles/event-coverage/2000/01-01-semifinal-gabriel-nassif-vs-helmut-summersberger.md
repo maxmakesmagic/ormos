@@ -44,7 +44,7 @@ archive_source:
   sha256: f23db9a22cf3caaab59e6f6f398d5149d34e79d70154492bfdedb255ff142435
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a875.jpg)*Gabriel Nassif vs. Helmut Summersberger*
+![](https://i.ormos.uk/bd/67/bd6777c9442d1fd568ed997d703917ffde1ea0a1934b48299c43ee886efb5db9.jpg)*Gabriel Nassif vs. Helmut Summersberger*
 
 ### Game 1
 
@@ -66,7 +66,7 @@ Helmut tried to slow things down by using his Ravenous Rats (getting rid of a Re
 
 Gabriel 1 - Helmut 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a876.jpg)*Helmut Summersberger*
+![](https://i.ormos.uk/ea/4a/ea4ad98e0b9be8c5a2b53d82f0fcdae5fd754d7b53fff0816ab558833f1ddded.jpg)*Helmut Summersberger*
 
 ### Game 2
 
@@ -86,7 +86,7 @@ Gabriel tried for Meddling Mage and seemed really surprised when it resolves and
 
 After a long hard think, Helmut said "sure" and the Trenches resolved.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a877.jpg)*Gabriel Nassif*
+![](https://i.ormos.uk/e4/ae/e4aeab4a165ee31768ed2eb3efc64670c8bc6fdfad1ca62cac96b28f5daf20ae.jpg)*Gabriel Nassif*
 
 At this point, Gabriel is physically shaking but this probably had more to do with the excessive air conditioning than nerves.
 

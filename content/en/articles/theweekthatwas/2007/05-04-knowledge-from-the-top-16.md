@@ -119,7 +119,7 @@ The first Pro Tour I went to was Seattle (*Mirrodin* teams) and we went 1-5 no t
 
  
 
-![Heartbeat of Spring](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartbeat+of+Spring)
+![Heartbeat of Spring](https://i.ormos.uk/dc/7e/dc7e31f644fa5aaa9355bef448e870783e0f64f69898ed381752f2c22d7d49c7.jpg)
 
 Although I played seriously, I tended to throw decks together the day before, either on a whim or from net decks, so I never really tested, and usually, I didn't have well-tested decks either. That finally changed in 2006, when I tested a decent bit with Heartbeat before Nationals and made top 4 there and thus played in Worlds.
 

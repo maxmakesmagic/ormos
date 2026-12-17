@@ -88,7 +88,7 @@ It doesn't even matter which Ajani you want to pair Hardened Scales with, since 
 
 Who am I kidding? I cannot exclude [Ajani, Caller of the Pride](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Caller+of+the+Pride) with the Hardened Scales–augmented ability to bump your 3-power creature to a 5 and send it to the air a turn later to deal 10 damage.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani%20Goldmane)](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%20Goldmane)
+[![](https://i.ormos.uk/ef/b1/efb1d86d3740ca9fde052540a8ba027bc37c44c3061cee80209af882ff3203ac.jpg)](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%20Goldmane)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani,%20Mentor%20of%20Heroes)](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani,%20Mentor%20of%20Heroes)
 

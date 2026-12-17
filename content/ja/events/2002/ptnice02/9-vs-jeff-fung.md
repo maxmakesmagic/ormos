@@ -201,7 +201,7 @@ render_recovery:
 
 **Game 1**
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a822.jpg) デッキがぐちゃってる森は後手を選び、《ナントゥーコの古老/Nantuko Elder》がいるということで森 1 枚スタート。
+![](https://i.ormos.uk/9b/a5/9ba54a4b7a65b6480e6b1c896e8a0780e2edf5e8584b8c8d37c1f12e63f54367.jpg) デッキがぐちゃってる森は後手を選び、《ナントゥーコの古老/Nantuko Elder》がいるということで森 1 枚スタート。
 
 ・・・そのまま土地を引かなかった森は Fung が 3 ターン目に《オーラ術師/Auramancer》を出したとたんに投了した。
 

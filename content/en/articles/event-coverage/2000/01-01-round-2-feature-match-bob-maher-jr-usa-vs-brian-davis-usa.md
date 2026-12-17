@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/931.jpg)
+![](https://i.ormos.uk/91/1d/911da698fc71650f7077ade480c40a0776513263f00d0daa7cc75805d7cfe25b.jpg)
 
 In the second round of the Chicago Masters Series, the audience got to witness a rematch of last year's Pro Tour - Chicago finals when Bob Maher, Jr. sat down to play Brian Davis. Maher won the previous match, and he was playing an aggressive red, white and green deck with a lot of creatures and a few tricks as well. His deck also held an Obliterate, a pretty powerful reset button. Davis, who lost the finals last year, was with black and blue, a very popular color combination in Invasion limited. His deck included blue tricks, solid creatures and a Tsabo's Assassin. 
 

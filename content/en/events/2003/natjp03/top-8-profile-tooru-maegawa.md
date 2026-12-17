@@ -93,7 +93,7 @@ render_recovery:
   - Ray of Revelation
   occurrences: 35
 ---
-![](http://www.wizards.com/sideboard/images/natjp03/a948.jpg)
+![](https://i.ormos.uk/38/5f/385f3abe45f0bd1f1da809f47aa51ad45b738ec4a165c77666cb17a0f4ddd46c.jpg)
 
 Tooru Maegawa burst onto the stage like a comet at this year's National Championship. While this is his first major appearance, he's actually been playing since the beginning, starting with a Japanese 4th Edition Starter pack 7 years ago. All the years of practice have paid off this weekend, with a Top 8 finish and a chance to take a National title for the 23-year old college student.
 

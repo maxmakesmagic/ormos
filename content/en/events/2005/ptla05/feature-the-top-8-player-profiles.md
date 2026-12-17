@@ -54,7 +54,7 @@ render_recovery:
   - Life
   occurrences: 5
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptla05/top8_tsumura.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji Tsumura</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5b/fe/5bfee3ba1cc5fccffc936f243f31f6c91efb10d5fd8be36ca67b5d466a6b4f0f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji Tsumura</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Kenji Tsumura
 
@@ -87,7 +87,7 @@ Japan's Kenji Tsumura continued to live up to the Olivier Ruel-fueled hype from 
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptla05/top8_moreno.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Billy Moreno</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/aa/48/aa48179c21c908094cd7bfd21b7a69534c66258ed27dd7bcf2354c887657d5b7.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Billy Moreno</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Billy Moreno
 
@@ -120,7 +120,7 @@ Billy Moreno led a contingent of rising stars on their first trip to the Sunday 
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptla05/top8_mcdaniel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Chris McDaniel</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f4/6c/f46c4d87a668ddbcc69a10d5d24850468b47204423e6e7a5b005aef6e1af4340.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Chris McDaniel</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Chris McDaniel
 
@@ -155,7 +155,7 @@ Chris McDaniel (a.k.a. Star Wars Kid) made the Top 8 of Champs one week earlier 
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptla05/top8_ruel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antoine Ruel</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d4/aa/d4aa24f47d686417e78cd880c4608deba9cf6a87b385222b6c9cee74238b6ad9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antoine Ruel</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Antoine Ruel
 
@@ -188,7 +188,7 @@ Antoine and Olivier Ruel made a deal to meet in the Top 8. The potential for the
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptla05/top8_fujita.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tsuyoshi Fujita</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b0/12/b012a7c6be11fc649b5a8a1c5520855858f9e580da2f8a99f40e99d4520e6b48.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tsuyoshi Fujita</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Tsuyoshi Fujita
 
@@ -223,7 +223,7 @@ Tsuyoshi Fujita reached the Top 8 this weekend for the second straight event, an
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptla05/top8_chang.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Chih-Hsiang Chang</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/2b/11/2b118e590a2758cbe14f912c8e8755f63c7b32b212a4fa2a64dd337eb1593106.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Chih-Hsiang Chang</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Chih-Hsiang Chang
 
@@ -258,7 +258,7 @@ Former Taiwanese National Champion Chih-Hsiang Chang stuck closer to the origina
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptla05/top8_tormos.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ervin Tormos</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/44/7e/447e83dcbbcced9367f11761b8625512cefe0f16ca09e01c98bf29371ec7b1af.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ervin Tormos</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Ervin Tormos
 
@@ -291,7 +291,7 @@ Not only was Ervin Tormos the third American player to make the Top 8 in L.A., h
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptla05/top8_arita.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ryuichi Arita</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/4e/ed/4eed810f81a3270327cade1472999d107341d304d00a0046681f86a07b77ccbb.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ryuichi Arita</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Ryuichi Arita
 

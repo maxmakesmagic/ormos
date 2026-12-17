@@ -95,13 +95,13 @@ It has been over 16 years since the first time Koch laid eyes on people playing 
 
 It was not long before he was heading to local Pro Tour Qualifiers for a chance to play more **Magic**—and not long after that he began traveling to every PTQ within reach. In 1998, he took part in his first ever Grand Prix in Antwerp during the 1998 season. Twelve years later he had his first Top 64, then his first ever win and invite to play on the Pro Tour. So what was different about this event than his previous experiences? 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw90_2Cards1.jpg)  
+![](https://i.ormos.uk/38/71/387171877fe8d2d49e22b771b6e7a8fbf32c334af0cf495606cfdebb47dc245d.jpg)  
 
 "My memory of the whole Grand Prix is somewhat shrouded," he admitted. "I'm doing a tournament report (again for PlanetMtG) right now, but I can barely remember a game. While I was not at all nervous in the whole tournament, I guess I was so full of adrenaline that I just kept going without being too conscious of myself and the games I played. I even told a couple of people, including Rich (Hagon) that I had drafted white-blue in my first draft when I had in fact drafted green-white." 
 
 Koch did play white-blue levelers in the Sealed portion of Day One and had some premium cards for the white-blue deck to work with. A pair of [Dawnglare Invoker](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawnglare+Invoker)s were declared the best common printed in years for their ability to single-handedly win in the late game. More than any other card they are what drove him toward playing white; his other highlights in the color included [Knight of Cliffhaven](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Cliffhaven) and [Kabira Vindicator](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Vindicator). A much maligned two-drop ended up being much better than he expected in the color as well.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw90_repel.jpg)  
+![](https://i.ormos.uk/e5/53/e5530528aea7310e431b7afe97c8808f4cae2533e88322623fe6421450b88bbf.jpg)  
 
 "[Repel the Darkness](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repel+the+Darkness) was a bit better than I had anticipated," said Koch when asked about cards that had exceeded his expectations. "[Lone Missionary](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lone+Missionary) always seems to do good things for me in a non-bombish way, although most consider it a fringe card in this format."
 
@@ -111,7 +111,7 @@ Koch did play white-blue levelers in the Sealed portion of Day One and had some 
 
 His blue was highlighted by [Enclave Cryptologist](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enclave+Cryptologist) ("Which is almost as silly as the Invoker," added Koch.), Skywatch Adept, [Hada Spy Patrol](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hada+Spy+Patrol), and [Coralhelm Commander](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coralhelm+Commander). It was the last card that caught Koch somewhat by surprise when he looked over his final build. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw90_3Cards1.jpg)  
+![](https://i.ormos.uk/77/75/777567696ec1ba82b861d7e11ab09abe92e49cdf17ec11ea4f503acc5d9d409a.jpg)  
 
 "I think I noticed, only after deckbuilding, how good [Coralhelm Commander](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coralhelm+Commander) really is," laughed Koch. "Probably because I knew that I would play it anyway if I was blue, but never really bothered to read the card consciously."
 
@@ -133,7 +133,7 @@ He devastated his first opponent with [Disaster Radius](https://web.archive.org/
 
 "I don't remember much of the draft," said Koch, who drafted a brutal black-red arsenal of removal spells and whatever army of creatures he could muster. "I know that I picked [Vendetta](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendetta) first because it was simply—by far—the best card in the pack. In the middle of pack one I had picked up [Vendetta](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendetta), [Induce Despair](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Induce+Despair), and [Last Kiss](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Kiss). Then along comes [Surreal Memoir](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surreal+Memoir) and I knew what I wanted to draft. The deck Thaler had previously told me about. It is a red-x deck (most often black-red) that uses [Surreal Memoir](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surreal+Memoir) to replay its removal spells. The deck depends mostly on the quality of the removal and the number of [Surreal Memoir](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surreal+Memoir) you can get. I think you don't want more than two, but the deck gets weaker if you cannot get your hands on two. The creatures seem to be pretty arbitrary, but with three [Vendetta](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendetta) I was glad to get two [Escaped Null](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Escaped+Null) to compensate for the life loss." 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw90_florian2.jpg)  
+![](https://i.ormos.uk/e0/91/e091502f25334da0780cdf771abb5dd3ba6c781e5bf8db2ab99ccdc6a6e39908.jpg)  
 
 With the win, Koch has thrust himself into the middle of the Rookie of the Year race, but he was skeptical of any suggestion that he might be able to keep the title in Germany.
 
@@ -149,7 +149,7 @@ It is hard to imagine that Carlos Romao, who seemingly burst onto the scene out 
 
 "I have been around sice 1996. I was fourteen years old when I started," said the World Champion. "Me and my brother used to do things together and we discovered **Magic** at a local RPG store. We played a lot at home, but he got interested more in basketball than **Magic** and I started playing local tournaments." 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw90_carlos1.jpg)
+![](https://i.ormos.uk/6a/dc/6adc6cb6165c04c7febfd53afca13f0951c632e9bbd253378055f996e95a3d75.jpg)
 
 While Carlos is known as a Pro Player and the trailblazer for the Brazillian **Magic** scene he has been playing MTGO since before it was widely available. 
 
@@ -181,4 +181,4 @@ Romao was looking forward to the event in Chiba and marveled at the opportunity 
 
 It worked for Koch and it worked for Romao. Whether you are playing at FNM or playing online give black-red a try in *Rise of the Eldrazi* Limited and leave those levelers for me. 
 
-[![](http://archive.wizards.com/mtg/images/daily/features/GameDay_ROE-Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100514000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)
+[![](https://i.ormos.uk/55/42/5542f7913e06798b484716ef2c1b6239cdf5b0dc5d23ed54cebe944e5980ada2.jpg)](https://web.archive.org/web/20100514000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)

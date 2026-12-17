@@ -87,7 +87,7 @@ render_recovery: []
 ---
 Before I jump into today's topic, I want to quickly follow up from [last week](/en/articles/makingmagic/2007/02-12-when-the-going-gets-bluff). Due to some technical issues, my reveal of which story was fake ended up in my thread rather than in the article itself. As such, I'm guessing some of you don't yet know which story was pulling your leg. Let me start by clearing things up.
 
-![Truth_or_Tale](http://www.wizards.com/magic/images/cardart/TSP/Truth_or_Tale.jpg%0A%09%09%09)
+![Truth_or_Tale](https://i.ormos.uk/17/6b/176b5eeb79973b509392a21476dd973333c9574b4c63563b6939fef83ad4fc27.jpg)
 
 **Story #1 - Lest Thee Be Judged (The '94 U.S. Nationals Story) -** **TRUE.** This really happened. It demonstrates how far the DCI has come.
 
@@ -103,7 +103,7 @@ And with that I'll go back to telling the truth (okay, okay, and occasionally be
 
 I guess I should begin by talking a little bit about the issue that prompted this topic. Those of you that pay attention to some of the subtler elements of the *Planar Chaos* design might have noticed that it took a few liberties with the color pie. As a result of this color-shifting, we received a lot of comments from the public. One comment in particular, while representing a small minority of the feedback, piqued my interest. The more I thought about it the more I realized it would make a good column topic. What was the comment? For emphasis, I'll write it in big letters:
 
-![Frozen_Aether](http://www.wizards.com/magic/images/cardart/PLC/Frozen_Aether.jpg%0A%09%09%09)
+![Frozen_Aether](https://i.ormos.uk/c1/48/c148e963bdd1281084fbd0fe2bb9ad355193fc864f48c3fb6b2fc34168ed6d86.jpg)
 
 "For years you've told us how important the color pie is. *Planar Chaos* demonstrates that obviously it isn't."
 
@@ -129,7 +129,7 @@ Why? Because the audience is grounded in the familiar. They'll accept new elemen
 
 For this metaphor I'll geek it up. In 1987, Paramount Pictures decided to reboot the Star Trek franchise with *Star Trek: The Next Generation*. In doing so, they wanted to create a new villain for the Federation - someone who would make the Klingons and Romulans seem tame by comparison. Ultimately this led to the creation of the Borg (a.k.a. the Borg Collective). The Borg had several interesting traits as villains. First, they functioned completely differently than any race that the Federation had ever met. They were a group mind that couldn't be reasoned with or threatened. Second, they had the ability to assimilate individuals. The Klingons could never turn you into a Klingon but the Borg could make you one of their own. Third, and this is the important one for our discussion, because of the collective mind, they had the ability to learn quickly. Any threat used against them only worked once. The Federation had to constantly create new ways to combat them.
 
-![Myr_Adapter](http://www.wizards.com/magic/images/cardart/MRD/Myr_Adapter.jpg%0A%09%09%09)
+![Myr_Adapter](https://i.ormos.uk/5f/4a/5f4a9060da3c648265b5047cdb568b61eef313e0fc8e4d58786a62a2bdf8ac2e.jpg)
 
 What does this have to do with **Magic** design? Well, in this metaphor, design is the Federation and all of you are the Borg. With each set, it is design's job to surprise you. We have to take **Magic** in a direction it hasn't gone before. And if we approach a theme you've seen before we have to find a way to do it differently than last time. You see, like the Federation, once we spring a trick, it's used up. We can't use the same "attack" more than once.
 
@@ -143,7 +143,7 @@ What does this mean for the future? It means that no area of the game should fee
 
 What do I mean by this? Let's use a *Planar Chaos* example. How do you see [Damnation](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)? Is [Damnation](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) playing with the ebb and flow of how good black is at creature sweepers or is it bringing black permanently up to white's level? Is [Damnation](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) a temporary thing or a permanent one? This is an important question because it cuts to a basic division in how players see the game.
 
-![Damnation](http://www.wizards.com/magic/images/cardart/PLC/Damnation.jpg%0A%09%09%09)
+![Damnation](https://i.ormos.uk/69/8d/698d320a2df59342b88a25e27779d61f8c654b63cdc7bb6be704676377643f75.jpg)
 
 I will call these two camps duration and conglomerate. The duration camp looks at the game through a modern lens. They care about what the game has done in the recent past. Now that past may be a year (Limited/Block Constructed), two years (Standard), or five to eight years (Extended), but it is always tempered by the idea that eventually everything will leave the system. The duration group just cares about how the game functions now (now being defined as the time period that they've chosen to care about). The conglomerate group, on the other hand, sees the game in its entirety. To them, **Magic** is every card ever printed (this encompasses the Vintage and Legacy communities).
 
@@ -164,7 +164,7 @@ This assumption is the closest to the truth, as it's sometimes true. When we are
 
 Here's where this assumption gets you in trouble, though. **Magic** is all about adapting and changing. Not all these changes are designed to be permanent. Many changes are designed to be temporary. In fact, block design focuses on finding ways to make some facet of the game more important for a year, but just that year. To do this, the game tends to bleed in the direction of that block's themes. For instance, usually black and green are the two colors to focus on the graveyard, but have a graveyard theme and all of a sudden all five colors find a way to care about it.
 
-![Second_Sight](http://www.wizards.com/magic/images/cardart/DST/Second_Sight.jpg%0A%09%09%09)
+![Second_Sight](https://i.ormos.uk/3d/c4/3dc41b06627d3ae81d14e3e8da02729d0cafccada5c3ad31c116e506ba5f3b0f.jpg)
 
 *Planar Chaos* exacerbated this problem for two reasons. One, it's messing with the color pie, and we've educated the audience that the color pie changes with time. And two, in our attempt to make the changes feel natural we created many cards that seem acceptable. This has led to numerous emails and threads guessing what elements of *Planar Chaos* will become part of "normal" **Magic**. While I don't want to give everything away, I can say that the cards most likely to be seen outside *Planar Chaos* are the cards that you wouldn't have been surprised to see printed outside of *Planar Chaos* in the first place.
 

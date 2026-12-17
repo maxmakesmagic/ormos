@@ -115,7 +115,7 @@ render_recovery:
   - Crested Craghorn
   occurrences: 76
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a386.jpg)
+![](https://i.ormos.uk/48/e4/48e428c7bb961656c27d10a9ded8f0daf58272aab78aca5c0e042d43cc1ac8e0.jpg)
 
 In a rematch of last years Masters finals, the Germans once again face Panzer Hunters. This time it is in the first round of the Masters however. The Japanese must have been rather disappointed when they heard who they were paired with, as the Phoenix Foundation is still undefeated in sanctioned Team Rochester draft. On the other hand, this was their third Team Masters. They did have the advantage of kicking off the draft though. The seating order of the two teams was Marco Blume in A for the Phoenix Foundation, Dirk Baberowski in seat B and Kai Budde in seat C. Panzer Hunter had Itaru Ishida in seat A, Kazuyuki Momose in seat B and Reiji Ando in seat C. 
 
@@ -129,7 +129,7 @@ Baberowski, who was definitely unhappy with his deck so far, opened up his secon
 
 In Legions, things should get better for the Phoenix Foundation. With Ando not drafting green, Kai has a better shot at the Timberwatch Elves, and Dirk and Marco should be hooked up with some good stuff as well. Ando however, still didn't have a second color. Momose opened up his booster and they divided it rather quickly. A Marauder got added to his deck, and Ando placed his first Daru Stinger on his pile. Blume got a Mistform Seaswift, Baberowski a Sootfeather Flock and Kai drafted a Krosan Cloudscraper. He definitely was looking for the style points with the kids there. Ando's booster provided him with a Gempalm Avenger, adding both a trick, and a soldier for his Daru Stinger to his deck. The Germans picked up a Mistform Seaswift, Corpse Harvester and Gempalm Strider from the booster. Mori drafted a Sootfeather Flock while Momose got a Skirk Outrider. 
 
-![](http://www.wizards.com/sideboard/images/ptven03/a394.jpg)
+![](https://i.ormos.uk/96/ab/96abcb69fbaa41bde5992afce326863902a059543bf175f2ea8f706537b1220e.jpg)
 
 Blume's booster gave Budde a headache. With an Aven Warhawk, Swooping Talon and a Daru Stinger in there, his opponent was bound to receive a good card from it. Directing Blume to pick up the Skirk Marauder in there, Baberowski and Budde drafted the two fliers, so Ando ended up with his second Daru Stinger. The rest of the booster was still rather good though, and Ishida picked up an Embalmed Brawler and Keeneyed Aven from it, Momose an Enormous Baloth and Nantuko Vigilante, and Ando finally took a card in his second color – a Lavaborn Muse. Baberowski picked up a Stoic Champion from his booster, and Budde drafted a Murlodont Berserker. Ishida drafted a Keeneyed Aven and Momose picked up a Skirk Outrider from it. A Needleshot Gourna in Budde's next booster provided him with a reasonable answer to Ando's Harriers, but the Japanese happily picked up the Mistform Seaswift, Krosan Vorine and Goblin Goon left in the booster. Blume and Baberowski picked up a Ridgetop Raptor, and Soothfeather Flock from the leftovers. In the last booster, Budde once again showed his disgust for this draft, where Ishida opened a Timberwatch Elf for Momose. Ishida drafted a Skinthinner himself, and Ando picked up a Goblin Dynamo. Blume received an Echo Tracer and Kai a Crested Craghorn. 
 

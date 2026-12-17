@@ -248,7 +248,7 @@ One thing was clear, though. There was one trait of the Eldrazi that I knew I co
 
 All colorless Eldrazi had a problem though, one I had learned the hard way during *Mirrodin* design. In order for the Eldrazi to be an imposing force, there had to be a volume of them—but too many colorless cards tends to undermine the color pie. Was there a way to have colorlessness without undercutting the color pie? It turns out there was.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghostfire)](https://web.archive.org/web/20150907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire)
+[![](https://i.ormos.uk/68/91/6891f381bdf13c8ad3add12fb305260759191b9010d22d9f7d103091864629f1.jpg)](https://web.archive.org/web/20150907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire)
 
 One of the future-shifted cards from *Future Sight* was a card called [Ghostfire](https://web.archive.org/web/20150907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire). It was a direct-damage spell that cost red mana to cast but was colorless. It was made at the time as a means to get around white protection spells, which particularly protected white from red spells. [Ghostfire](https://web.archive.org/web/20150907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire) might have been created with a completely different goal in mind, but it did solve the problem at hand. All the Eldrazi could be colorless if some of them required colored mana to cast.
 

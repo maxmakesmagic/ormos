@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270164.jpg)
+![](https://i.ormos.uk/b1/d6/b1d675d6ed29b1058df511a7c7edd6b6e0b4a317f0124c2350120ec91cfce21e.jpg)
 
 Katsuhiro Mori is a 19 year old high school student and one of the best players in Japan. He was in a tough drafting pod as would be expected after being in the top 8 after ten rounds. Katsuhiro was seated to the left of Japanese legend Masaya Mori and to the right of Masaya's team mate, Koby Okada.
 

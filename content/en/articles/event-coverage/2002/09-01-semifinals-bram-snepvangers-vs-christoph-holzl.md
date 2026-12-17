@@ -50,7 +50,7 @@ Bram is playing a WU weenie deck played at Worlds by team Punisher. Christoph is
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon02/880.jpg)
+![](https://i.ormos.uk/7e/48/7e48cc248bc55564cef2144db24881a9c448e90631d3cf5ecd0cb1576c385717.jpg)
 
 Bram went first, and kept his starting hand, as did Christoph. The first play was a [Patrol Hound](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patrol+Hound) that survived Christoph’s turn to attack for two. Christoph [Tainted Pact](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Pact)ed through a Swamp, a sure symbol that he had enough mana, and took an [Innocent Blood](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood). Bram cast a [Deep Analysis](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) and ended his turn; Christoph cast [Innocent Blood](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood) and the board was again free of creatures.
 
@@ -71,7 +71,7 @@ Christoph: -1 [Braids, Cabal Minion](https://web.archive.org/web/20020901000000/
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon02/879.jpg)
+![](https://i.ormos.uk/d1/37/d137bfeb4d4424507380a772a30183666d170578a6aff0493eaf2dce1c6da238.jpg)
 
 Bram kept his opening hand, which was very good (Island, Plains, [Tireless Tribe](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tribe), [Patrol Hound](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patrol+Hound), [Beloved Chaplain](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beloved+Chaplain), [Deep Analysis](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), [Envelop](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop)), Christoph also kept his. The Tribe is joined by a Hound and Chrstophe could only muster a Shade in defense. Bram attacked and made a [Beloved Chaplain](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beloved+Chaplain). Christoph could do nothing but Bram halted his attack as the Shade held all but the Chaplain at bay. A discarded then cast [Deep Analysis](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) gave Bram the land he needed to make a second Chaplain. This game looks under Bram’s control as he hand contained an [Envelop](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop), a [Battle Screech](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Screech) and a [Glory](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory). Christoph cast a Tutor and was done.
 
@@ -86,7 +86,7 @@ Christoph took out a [Haunting Echoes](https://web.archive.org/web/2002090100000
 
 ### Game Three
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon02/878.jpg)
+![](https://i.ormos.uk/c3/ee/c3ee5236e0542bfe847e7f5a29a92ebb1c9ff322ceb3cd3549474a4f874221fe.jpg)
 
 Christoph elected to play and has a very strong hand that included two [Mutilate](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate)s, his best card in this matchup. Bram mulliganed. 
 

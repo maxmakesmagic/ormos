@@ -109,7 +109,7 @@ render_recovery:
 *   Ratings History：このコンテンツが一番面白いです。なんと、自分のレーティングの推移が表で見られるのです（下図参照）。また上の Constructed などをクリックすると、イベントごとではなく、一試合ごとのレーティングの上下およびそのときの対戦相手の一覧表を見ることができます。
 *   Update Your Personal Information：自分の個人情報の変更はここで行います。
 
-![](http://www.wizards.com/sideboard/images/sideboard_jpstrategy_20030828a_5.jpg)
+![](https://i.ormos.uk/3e/36/3e3617246768c21bdf2bf445a40dde96a2e9cf7171b7b1c2c8effaad7ef4a052.jpg)
 
 ### ・レーティングシステムと報奨プログラムの FAQ
 

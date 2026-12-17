@@ -147,7 +147,7 @@ With this card, you are obviously supposed to make a little red creature deck. T
 
 At first glance, the line of text that comes with the Leyline territory seems very difficult to use without this opening-hand-magnifying effect. However, we took our inspiration from the superstar of the first Leyline cycle...
 
- ![](http://www.wizards.com/global/images/magic/GuildPact/Leyline_Of_The_Void.jpg) 
+ ![](https://i.ormos.uk/64/5c/645cb27279950cd6ccbc5edca5b10ea87280603381be3e32d890f3a7c212428f.jpg) 
 
   
 

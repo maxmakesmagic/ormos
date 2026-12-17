@@ -140,7 +140,7 @@ render_recovery:
   - Underworld Connections
   occurrences: 81
 ---
-![](http://staging.wizards.com/mtg/images/daily/events/wmc13/trophy.jpg)  
+![](https://i.ormos.uk/b2/e5/b2e5162ba7749597f2735e481b3530767d109de05f108fdca83cdb90a4ededca.jpg)  
 
 Congratulations to Yann Guthmann, Raphaël Lévy, Timothée Simonot, and Stephane Soubrier of France, World **Magic** Cup Champions. Check out the complete event coverage right [here](/en/events/2013/wmc13/levy-du-soleil-en-france). 
 

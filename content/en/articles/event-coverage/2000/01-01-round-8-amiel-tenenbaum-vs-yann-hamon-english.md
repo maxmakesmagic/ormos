@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mark Wraith*
 
-These players were on 6-1 records going into this round. Amiel is playing a very interesting deck with Questing Phelddagrif as it's main kill mechanism, and featuring unusual cards such as Sunscape Familiar and Merfolk Looter. He crushed Gilles Blery's Blue Skies deck in the first round today, while Yann is playing an non-standard deck as well, Red-Black control.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/915.jpg)
+These players were on 6-1 records going into this round. Amiel is playing a very interesting deck with Questing Phelddagrif as it's main kill mechanism, and featuring unusual cards such as Sunscape Familiar and Merfolk Looter. He crushed Gilles Blery's Blue Skies deck in the first round today, while Yann is playing an non-standard deck as well, Red-Black control.![](https://i.ormos.uk/ee/30/ee30254503e333669829d953dae18790d4ff366f3b7796293affc3d938fc02cb.jpg)
 
 Aliel started off and played a first turn Bird of Paradise and a second turn Vine Trellis. His two Fact or Fictions in his hand were removed, first by a Duress, and then by an Addle, leaving him with just Counterspell in hand. Hamon played out a Fire Diamond then a Pyre Zombie, and then a second Zombie which Amiel decided to Counterspell. 
 

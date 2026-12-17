@@ -70,7 +70,7 @@ render_recovery:
   - Frogmite
   occurrences: 17
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm2_1.jpg) Al tavolo del feature match derby del comune di Roma tra il ciampinese Simone Carboni e il notissimo pro player romano Raffaele Lo Moro.
+![](https://i.ormos.uk/9f/6c/9f6cdcab36197054b292ff927e2e01d8c898a8cfa179a6bb3b8623b6385ab714.jpg) Al tavolo del feature match derby del comune di Roma tra il ciampinese Simone Carboni e il notissimo pro player romano Raffaele Lo Moro.
 
 Prima partita - lo Moro vince il sorteggio e decide di iniziare. Entrambi tengono la mano iniziale. Il romano non ha una partenza esplosiva, ma prepara un board minaccioso con un Arcbound Ravager e due Disciple of the Vault.  
  Carboni, che gioca una variante dell'Elf and Nail molto particolare, ha una partenza esplositva dal punto di vista del mana, grazie a 2 Birds of Paradise, e alla combo Wirewood Symbiote-Wood Elf, ma nulla piu'.  
@@ -80,7 +80,7 @@ Prima partita - lo Moro vince il sorteggio e decide di iniziare. Entrambi tengon
 Seconda Partita - Carboni inizia la partita decidendo di rompere le terre artefatto di Lo Moro con un Oxidize ed una Viridian Shaman, e distruggendo l'Arcbound Worker ed il Disciple of the Vault dell'avversario con un Electrostatic Bolt ed un Triskelion.  
  Lo Moro cerca di rientrare in partita calando due Frogmite, ma il ciampinese grazie alla combo Wirewood Symbiote - Viridian Shaman, continua a rompere le terre, passando poi alle creature, azzerando il board del romano, e portando a casa il secondo match.
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm2_2.jpg)
+![](https://i.ormos.uk/6d/1a/6d1a13dffd72455f2e2eb24df30eeed0c2ed177bcd03bac49d1961c3893acf81.jpg)
 
 Terza Partita - Nessuno dei due contendenti decide di mulliganare, anche se Lo Moro probabilmente se ne pentirà. Il romano infatti ha tenuto una mano discutibile, povera di elementi di affinity e con qualche rimozione. Carboni ha la solita partenza esplosiva di mana, grazie a ad elfi ed uccelli, che dopo aver assolto egregiamente al loro compito, si trasformano in utili carte grazie a skullclamp.  
  Anche le successive pescate di Lo Moro si rivelano inefficaci - solo un Myr enforcer lanciato di quarto turno - e Carboni grazie a due Triskelion e al solito valzer di Viridian Shaman si aggiudica la vittoria.

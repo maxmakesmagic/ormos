@@ -60,7 +60,7 @@ He was right in general, although Sperling's deck was not a Owen clone, and play
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r10_boese.jpg)
+![](https://i.ormos.uk/0c/93/0c93f744b6b9df47a08cd92713eff669dd097ab6a2d671420a397de1d7b9b3fb.jpg)
 
   
 *Travis Boese* 
@@ -86,7 +86,7 @@ Boese mustered a [Ruric Thar, the Unbowed](https://web.archive.org/web/201401290
 
 ###  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r10_sperling.jpg)
+![](https://i.ormos.uk/bb/f6/bbf6217a0181c7bf8f36f68857cc71d646948b7b5378406018f98ae9008a540a.jpg)
 
   
 *Matt Sperling* 

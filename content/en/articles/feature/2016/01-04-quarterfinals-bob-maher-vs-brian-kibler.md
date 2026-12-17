@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/931.jpg)  
+![](https://i.ormos.uk/5e/24/5e247fd3f9a0dae523f9d1e3b6f6b6c466a5376b716d893709be4d0f1b6d8a99.jpg)  
 *Bob Maher vs. Brian Kibler*
 
 This Top 8 has many recognizable faces, and this match shows just how many Pros did well at this tournament. Neither of these players needs an introduction, but, in case you didn't know, Bob Maher is both a Pro Tour and Grand Prix Champion, and Brian Kibler is possibly one of the most well-liked Internet columnists in the world, in addition to having a Pro Tour Top 8 of his own. Maher is playing Sligh, while Kibler is playing Super-Gro. Kibler commented that before the Grand Prix, Bob and he had tested around 15 games, and Kibler had won all but 2, but during the swiss Bob swept Kibler. Kibler was out for revenge.
@@ -68,14 +68,14 @@ It may seem odd that Maher is running Sligh. He came to this tournament with Oat
 
 Maher won the die roll, and elected to play first, beginning the game with a Jackal Pup, followed by a Volcanic Hammer to Kibler's dome. Kibler played a Turn 2 Quirion Dryad, but Bob had a Firebolt for it, in addition to a Mogg Fanatic. Kibler played another Dryad on his third turn, and then returned 2 lands to his hand to cast a Gush. Maher responded by sacrificing his Mogg Fanatic to kill the Dryad, and played a fresh Mogg Fanatic on his next turn, all the while attacking with his Jackal Pup. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/932.jpg)  
+![](https://i.ormos.uk/45/96/459631c6d51ae78b0c89909db1f94138542a1c2d5bf0499801e9d2efaa4d6e72.jpg)  
 *Brian Kibler*
 
 The Pup wasn't long for this world, however, as Kibler dropped a Werebear with threshold in addition to a Winter Orb, and Bob ran his Pup into it in order to do an extra point of damage with his Mogg Fanatic; Bob didn't want that Werebear sticking around for long, though, so he cast a second Firebolt on it. Kibler was forced to Plow the Mogg Fanatic on the following turn, but Maher had yet another one. Kibler played a Werebear on his turn, but that didn't stop the brave Mogg Fanatic from attacking. Kibler blocked, and Maher Firebolted, but Kibler Force of Willed. Bob definitely didn't want that Werebear to stick around, so he sacrificed his Barbarian Ring to kill it off.
 
 The game slowed down quite a bit from that point, with Maher Seal of Firing a Merfolk Looter, and Kibler Dazing Bob's attempt at a Ball Lightning. Kibler tapped out for a Mystic Enforcer, and Bob saw this as his chance to cast a Ball Lightning, but Kibler had a Foil for it, and the game ended shortly thereafter. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/933.jpg)  
+![](https://i.ormos.uk/cf/6e/cf6e71271d2bf4cabb0ddfd5c4870a6192e35042b88441a2986ac5f953910b47.jpg)  
 *Bob Maher*
 
 Kibler brought in 3 Meddling Mages and a Plow for Merfolk Looters, while Bob brought in Pyrokinesis, Price of Progress, and Pyroblast for Cursed Scrolls and Ball Lightnings.

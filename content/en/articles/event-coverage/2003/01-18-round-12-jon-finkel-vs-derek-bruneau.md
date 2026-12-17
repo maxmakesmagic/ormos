@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a764.jpg)
+![](https://i.ormos.uk/cd/b3/cdb307a33a2854f5b483bc044dd206e60ff5ed9588119b1a99ed7da3a6fbe099.jpg)
 
 Ahhh ... it's back to the old days. Johnny Magic, back at the top tables to battle it out for top 8. One more win and a good pairing equal a chance to draw in the top 8. 
 
@@ -65,7 +65,7 @@ Finkel 1 – Bruneau 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a805.jpg)
+![](https://i.ormos.uk/20/06/20064fc5ef3c7b09f72823706806815d7e1aa301bca15114fbbfb9bee9ef6862.jpg)
 
 Bruneau opened with a turn 2 [Sparksmith](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) and a morph on turn 3. Because there was no second goblin just yet, Finkel too played a morph. Bruneau played his fourth [Mountain](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) and due to a lack of blue mana was unable to do anything at all. Finkel played [Solar Blast](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast) on Bruneau's Smith after Bruneau found his [Island](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) next turn and played a [Mistform Dreamer](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Dreamer). The Dreamer blocked Finkel's attacking morph and Finkel cycled his [Primal Boost](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Boost) on the morph. A [Wellwisher](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher) joined Finkel's side of the board while Bruneau only has an extra [Mountain](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain). He cycled his [Choking Tethers](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choking+Tethers) on Finkel's morph to dig for the second [Island](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and found it. After that he played his [Riptide Shapeshifter](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Shapeshifter), but that too got [Solar Blast](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast)ed. The two morphs clashed in combat next turn. After damage was on the stack, Finkel [Vitality Charm](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitality+Charm)ed his morph. Bruneau spent yet another turn without playing anything.
 

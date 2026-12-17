@@ -410,7 +410,7 @@ render_recovery:
 
 **Game 1**
 
-![](http://www.wizards.com/sideboard/images/jpnat02/973.jpg)
+![](https://i.ormos.uk/a0/e3/a0e37ff9f0b18329656f1e3bd071ee4624d4d3a10f0497a96a179de11b1a029c.jpg)
 
 先手深田はダブルマリガンでいきなり辛い立場にたたされたかと思いきや、 2 ターン目《野生の雑種犬／Ｗｉｌｄ Ｍｏｎｇｒｅｌ》、 3 ターン目《疾風のマングース》と展開しベストの回りを見せる。
 
@@ -420,7 +420,7 @@ render_recovery:
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/jpnat02/972.jpg)先手池田ノーランドマリガン、後手深田、山のみで発進というスタート。
+![](https://i.ormos.uk/9d/dc/9ddc132b85267ab349326726dd5a8eb029fd16602e89340f4905f7b5a8f14e24.jpg)先手池田ノーランドマリガン、後手深田、山のみで発進というスタート。
 
 結局深田は森を全く引かず本体に火力を打ち込むだけという意味不明の展開となり、 6 ターン目には池田のダブルキックの《ラッカボルバー》が登場し返しのターンで深田投了と言う 3 分ほどの勝負であった。
 

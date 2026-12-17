@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r11_romao.jpg)*シドニーで世界王者に輝いたカルロス・ロマオ*
+![](https://i.ormos.uk/35/40/3540262998a9b16a5dba2eaeb4e8ec15b0f3993a6fe747adc71620dfdf6edbec.jpg)*シドニーで世界王者に輝いたカルロス・ロマオ*
 
 **Frank Karsten**(オランダ)は神河ブロックのカードすべてを、完全な点数表にし、相性やシナジーを考慮せずにピックするThe Listというシステムを取り入れ、PT名古屋でベスト８に入賞したリミテッドプレイヤーである。対するは一昨年の世界選手権優勝者**Carlos Romao**(ブラジル)。南米のマジックプレイヤーは強くないというイメージを塗り替えたのがこのRomaoだ。
 
@@ -73,7 +73,7 @@ Karstenは《屍賢者の助言/[Consult the Necrosages](https://web.archive.org
 
 Karstenは《紺碧のスフィンクス/[Cerulean Sphinx](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cerulean+Sphinx)》で攻撃し、《潮水の下僕》で土地をアンタップして９マナをひねり出した上で《虚無石のガーゴイル/[Nullstone Gargoyle](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullstone+Gargoyle)》。
 
-![Nullstone Gargoyle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nullstone+Gargoyle)
+![Nullstone Gargoyle](https://i.ormos.uk/7d/f6/7df60b4b7343b2e2cec432a789e762cc6b0ee1473b31396880f8560a33d48dbd.jpg)
 
 そのままの勢いで《虚無石のガーゴイル》と《紺碧のスフィンクス》で攻撃を加え、《虚無石のガーゴイル》が《臭い草のインプ》にブロックされ相打ちになった。通った《紺碧のスフィンクス》がRomaoのライフを７まで減らし、ライフが危険水域のRomaoは《闇の腹心》による自爆を防ぐために、《現実からの剥離/[Peel from Reality](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality)》で《闇の腹心》とKarstenの《紺碧のスフィンクス》を手札に戻す。
 
@@ -103,7 +103,7 @@ Karstenは更に２体目の《屋根伝いのワイト/[Roofstalker Wight](http
 
 ブロックされない《霊廟の牢番/[Mausoleum Turnkey](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mausoleum+Turnkey)》で数回攻撃を加えた後にライフ６の苦しいRomaoが《暗黒破/[Darkblast](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast)》をアップキープに打ち、発掘して２回目を打って《霊廟の牢番》を除去する。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r11_karsten.jpg)*ザ・リストで名を知らしめたフランク・カーステン*
+![](https://i.ormos.uk/af/18/af18271e20591e44a6704ecd017c0d2e3e6c8677cd6a2326918587592a901767.jpg)*ザ・リストで名を知らしめたフランク・カーステン*
 
 しかし、ダメージを刻んでる原因なのは《天上の案内者/[Ethereal Usher](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Usher)》なわけで、《天上の案内者》を除去できないと数ターン後には負けてしまう。
 

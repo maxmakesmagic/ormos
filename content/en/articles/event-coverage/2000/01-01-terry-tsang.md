@@ -44,7 +44,7 @@ archive_source:
   sha256: 7c1f167f679ae314478d32afaa8e076691bd646d1302e5a903e8d82a1e01449d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/832.jpg)*Terry Tsang*
+![](https://i.ormos.uk/96/9b/969b63513edb8f54bea332b824d50a0af134621bce89648687e129c3e68368cc.jpg)*Terry Tsang*
 
 Terry Tsang went on a tear on Friday, going 6-0 in the draft portion of this weekend's tournament. When asked about the key to his success, Sigurd Eskeland butted in, "Because he's busted! He's been practicing with Sigurd!" Terry then explained in his own words, explaining that he had been testing with a lot of good players and "Just drafting the set a lot". The 24 year old resident of Burnaby (a suburb of Vancouver) recently graduated from the British Columbia Institute of Technology, with a degree in Computer Science. He explained that his studies had kept him away from playing Professional Magic. "That's why I skipped all those Pro Tours this season. I needed to graduate." Terry also added that this decision was made partially to keep his father happy.
 

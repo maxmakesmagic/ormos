@@ -44,7 +44,7 @@ archive_source:
   sha256: 1e0bf55aa659f7252b5e79eee40a2bbd071139afa22cbfd9ae4147bc31fcea4a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpham02/925.jpg)
+![](https://i.ormos.uk/c4/bb/c4bb1326b54ef0ebaf07e36ce339b1e9eac2c0253b33cdae60966dff3bc5a45f.jpg)
 
 Wolfgang Eder and Peer Kröger are both accomplished German players. Both have previous GP Top 8's and both have been on the National Team. Both safely drew into day two yesterday and are now looking to get a good start to begin Day 2 with.
 
@@ -58,7 +58,7 @@ Eder calmly wished for a [Psychotic Haze](https://web.archive.org/web/2002092900
 
 Eder 1-0 Kröger
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpham02/927.jpg)
+![](https://i.ormos.uk/4d/47/4d478a64a95a34c184df40cd9db2ea03227168df71ae0f56019461924aebdc8b.jpg)
 
 Kröger started strongly with [Suntail Hawk](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk) and [Spurnmage Advocate](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spurnmage+Advocate) on turn two and then a [Divine Sacrament](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Sacrament) on turn three. Unfortunately turn 4 didn't give him the fourth land for his [Battle Screech](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Screech) and he lost a little tempo while Eder picked off his team with Blood and Edicts.
 
@@ -78,7 +78,7 @@ Eder's next card was not [Upheaval](https://web.archive.org/web/20020929000000/h
 
 Eder 1-1 Kröger
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpham02/926.jpg)
+![](https://i.ormos.uk/6e/bd/6ebd4bd1732ac5e73f169cb421131ebedf81c59636c145d29c29a481f86d61c2.jpg)
 
 Kröger started game 3 with a couple of weenies, [Spurnmage Advocate](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spurnmage+Advocate) and [Suntail Hawk](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk). No land on turns 3 and 4 so Kröger could only make another Hawk and a [Tireless Tribe](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tribe).
 

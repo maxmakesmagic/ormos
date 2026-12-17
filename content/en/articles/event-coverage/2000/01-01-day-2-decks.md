@@ -44,7 +44,7 @@ archive_source:
   sha256: 5010afe065dcbe0504b06b007d4935a1cb68a3222514d5966abe5405e8b978a5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/832.jpg)*Craig Jones and Ryan Fuller were both undefeated after Day 1*
+![](https://i.ormos.uk/6a/25/6a258e6841f8a564a6fa03d10eed78010ce71f2b58a4f53b6b884781be8854c0.jpg)*Craig Jones and Ryan Fuller were both undefeated after Day 1*
 
 Two Grand Prix Champions stood without a single loss at the end of the first day of Pro Tour Tokyo. Ryan Fuller continued his 27 match winning streak, coming straight comes from a GP Championship at Prague playing Green/Red Beatdown. Grand Prix Birmingham Champion Craig Jones was also undefeated playing the Black/Blue/Red control deck designed by the "other English team" including Tony Dobson and Scott Wills.
 

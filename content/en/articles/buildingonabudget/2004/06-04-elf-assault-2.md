@@ -127,7 +127,7 @@ For those of you who are familiar with my Elf decks, this works in a similar man
 
 ### Tips on Playing the Deck
 
-*   ![Sprouting Vines](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprouting+Vines)
+*   ![Sprouting Vines](https://i.ormos.uk/1e/a6/1ea6d95674b071d11a5ff725df9e0fa9c45b5f6cca0e45f20bbf71e5238c002c.jpg)
 
     [Sprouting Vines](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Vines) is often best used at the end of your opponent's turn – that way you don't need to have much mana to get a Storm copy. I would try to get at least 2 lands, but 3 would be above average.
 *   You should never be able to nor want to hard cast [Krosan Tusker](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker).

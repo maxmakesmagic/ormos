@@ -105,4 +105,4 @@ Tedin was also featured recently in our [Selecting *Ninth Edition*](https://web.
 
 Finally, here’s a raw scan (not yet color corrected) of how the final version of the new Timetwister art turned out. 
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/images/natbel04/081204Arcana.jpg)
+![](https://i.ormos.uk/11/b1/11b12172abea0947a8f4c7a2de5407a7c00f2fb56bb9081c24f0567b4238c42b.jpg)

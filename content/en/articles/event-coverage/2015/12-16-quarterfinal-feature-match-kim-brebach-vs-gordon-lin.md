@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Jamie Lynn* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSYD00/811.jpg)
+![](https://i.ormos.uk/b4/bf/b4bf4e32c38f4d3aee4af11aa994cb30722365518dde848b2bcd34b1a82f6178.jpg)
 
 Kim Brebach is called a "dinosaur" because of how long he's been playing. He was at the first event ever in Australia. He's qualified for many a Pro Tour, but weighing the price of flying aganst the low low Australian dollar, had decided not to attend. He did make it to 2000 Worlds and played on the Australian team that came in 10th out of 50 teams. 
 

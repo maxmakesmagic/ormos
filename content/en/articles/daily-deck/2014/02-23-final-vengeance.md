@@ -122,7 +122,7 @@ McLaren had a way to slowly grind at those creatures with the incredibly interes
 
 Both player potentially have a large amount of their sideboard that could come in during this match. One of the more interesting cards, in light of the second game, is the [Anger of the Gods](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) sitting in McLaren's board. Against a deck that tries to win through creatures, like Wilson's, the *Born of the Gods* rare is incredible, especially when some of those creatures have a nasty habit of persisting through death. Had he had one of his copies in the previous game, it would have wiped Wilson's board clean, turning around a nearly impossible situation. 
 
-![](http://wizards.com//mtg/images/daily/events/ptbng14/f_wilson1.jpg)
+![](https://i.ormos.uk/86/9e/869ebf0f670efe07a763add62dd7965dd1a12a0f764a76027c6acc3a6b4f9684.jpg)
 
 *Wilson was playing Melira-Pod but, ironically enough, was siding out Melira and his combo in the majority of his Top 8 matches.*
 

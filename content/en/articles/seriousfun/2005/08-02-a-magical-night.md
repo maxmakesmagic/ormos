@@ -182,7 +182,7 @@ Don't be afraid to suggest something new! The host should always have the option
 
 ### Step Four: Choose The Menu
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa187_picMain_en.jpg)
+![](https://i.ormos.uk/59/a8/59a82dde2826c2056c464390a0ee60f00c49504625308373f43eb3267021e1c8.jpg)
 
 What's more important than the game you play? The food you eat!
 
@@ -200,7 +200,7 @@ If your spouse is an awesome cook, like MaryJanice, you can ask her to make some
 
 ### Step Five: Prepare The Room
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa187_pic1_en.jpg)
+![](https://i.ormos.uk/7c/ca/7cca996cd26b774d218a5ab1653874e870a9ba4c04165e6447904c9ee2f53113.jpg)
 
 So the big day has arrived! Have you decided where all these people are going to fit? Some groups are only three or four people; but others top a dozen. (Ours is approaching epic size, to the point where we're actually considering closing the door to new entries. Apparently, everyone wants to play **Magic** with the husband of the famous MaryJanice.) You'll need a place where you can play cards and talk without disrupting the rest of the family. 
 
@@ -269,7 +269,7 @@ Very well. Let's wrap this evening up.
 
 ### Step Ten: Continue Play Until Exhaustion
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa187_pic2_en.jpg)
+![](https://i.ormos.uk/8c/f5/8cf5d2a38e93813f04d4826eec8de96f59fa53720439c5aed7234d5a90c3a6b9.jpg)
 
 *It's amazing to me how long they can play. I'll return from whatever activity I fled to do, and it'll be about eleven at night, and the kids are not only still awake, they haven't brushed their teeth, they don't have jammies on; it's a nightmare. And the house, of course, looks like it has been bombed with nachos. So I order the children to bed and slouch up the stairs myself. The mess can wait until the morning.*
 

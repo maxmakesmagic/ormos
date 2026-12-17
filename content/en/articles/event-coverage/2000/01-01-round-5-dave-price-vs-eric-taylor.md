@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a718.jpg)*Dave Price vs. Eric Taylor*
+![](https://i.ormos.uk/8e/d0/8ed05381ed2c4e47176823d0160493a40c5b654c16da8be8a19692581403007f.jpg)*Dave Price vs. Eric Taylor*
 
 Before the match began, former Pro Tour L.A. Champion Dave Price confided that his unkempt beard was, in fact, a disguise. It's not surprising, considering his lackluster performance this weekend, already out of contention for Day 2. Sharing his woes is noted curmudgeon Eric Taylor. Both have drafted red-green decks.
 
@@ -61,7 +61,7 @@ Dave Price won the roll and mulliganed. His already gloomy face fell further. Ta
 
 It was all good, though, as Taylor missed his fourth land drop and had no play. Price brought a second dog, shocking Taylor. "Another Mad Dog? Unstoppable!" He Flame Bursted the Recruiter at end of turn and made a Twigwalker. Blazing Salvo puts Taylor to nine.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a717.jpg)*Dave Price*
+![](https://i.ormos.uk/9d/85/9d85ee62dbdad6ce64f025ac58a98b403785ba150e5563b97a6f855686ee1fc3.jpg)*Dave Price*
 
 Price untapped and swung into the 'Walker, trading one of his Dogs for it. Taylor made a Pardic Firecat and stayed back. Acceptable Losses cleared the way for another attack. Taylor ripped Stalking Tiger and slammed it down. Price had to use Mad Dog and Barbarian Ring to take it down, leaving him with no hand whatsoever. Taylor was at three.
 
@@ -73,7 +73,7 @@ Price's draw co-operated in Game 2, with Diligent Farmhand, and two Mad Dogs com
 
 Price was relentless. Seton's Desire pushed through more damage. Taylor fell to four. He had a Thermal Blast for the Desired Dog, but Price still got two more points through. He was downright blasé as he showed his Thermal Blast for the game win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a716.jpg)*Eric Taylor*
+![](https://i.ormos.uk/20/c9/20c957d369c65d7a492f8e7494f306cd1763dfb194416a83630da27e010923ab.jpg)*Eric Taylor*
 
 Taylor returned the mulligan favor in Game 3. He answered Price's Diligent Farmhand with a Minotaur Explorer, losing Blazing Salvo. Price made a Wild Mongrel. Taylor swung into it, and traded his Explorer for two lands from Price's hand. He laid a third land and passed it back.
 

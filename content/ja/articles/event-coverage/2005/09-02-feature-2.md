@@ -146,7 +146,7 @@ render_recovery:
 </div>
 </section>
 
-![Shifting Borders](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shifting+Borders)
+![Shifting Borders](https://i.ormos.uk/00/cd/00cd9dd1960ae8fa1ffd5c5910286effd879cfad20e173c5581956e0d2564b1d.jpg)
 
 使用している主なプレイヤー：大礒 正嗣・池田 剛・小室 修・森 勝洋・信下 淳・中村 修平・岡本 尋・八十岡 翔太・相沢 恵司 etc.
 
@@ -483,7 +483,7 @@ render_recovery:
 </div>
 </section>
 
-![Dosan the Falling Leaf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dosan+the+Falling+Leaf)
+![Dosan the Falling Leaf](https://i.ormos.uk/5b/94/5b943ed39f7670bafa2336fb4ed991d952d0b124303a5b31f28f0c9b825b9105.jpg)
 
 使用している主なプレイヤー：平林 和哉・射場本 正巳・三原 槙仁・三津家 和彦・志岐 和政 etc.
 

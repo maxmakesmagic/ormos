@@ -75,7 +75,7 @@ render_recovery:
   - Silkwing Scout
   occurrences: 39
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptpra06/draft_slemr.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Former World Champ Jakub Slemr was back slinging spells in Prague.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/0f/0b/0f0b36043258ce6cabedc0f8d6140cbd7304904da6ffcee913e8dacfe4825fde.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Former World Champ Jakub Slemr was back slinging spells in Prague.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 This matchup features two distinctly different players. Maximilian Bracht of Germany has been playing for almost ten years now, but didn't get into tournaments until a few years ago. His first Pro Tour appearance was at Columbus, he joined the gravy train starting in London, and he's fresh off a Top 8 at Pro Tour-Honolulu.
 
@@ -85,7 +85,7 @@ Jakub received his as a nod toward his historical performance, but more importan
 
 I spent some time catching up with Jakub, and he's still that exuberant guy he has always been. I was on a playtesting team with Jakub for years (back in the Moggsquad days with players like Zvi, Seth Burn, Brian Selden, Gary Wise, and several others), so on a more personal note it means a lot to me seeing him competing again, still wearing that wide smile he has always been known for. Jakub is doing well, has drafted the first two sets of the block extensively, and has managed to get in some practice drafts with *Dissension* too, so he's looking forward to the event. 
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm2_bracht.jpg"></div><div><i>Max Bracht looks for back-to-back Top 8 appearances.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/2c/d7/2cd762a24f7fd3d4f4b4b4fa77f4af21c053d5e6a2b31c5f2585ce829075592c.jpg"></div><div><i>Max Bracht looks for back-to-back Top 8 appearances.</i></div></td></tr></tbody></table>
 
 I watched his first draft, and from the start he was strongly in blue-white. All of his early picks were mono-colored and clearly the best cards in the pack, starting with Faith's Fetters, followed by Snapping Drake, multiple copies of Nightguard Patrol, and Conclave Equenaut. During Guildpact he continued on the blue-white path, picking up some black splash for cards like Ostiary Thrull and Shrieking Grotesque, and avoiding the disaster of temptation from powerful cards in off-color guilds. *Dissension* brought the Azorius payoff as several good fliers and spells made their way into the Czech player's pile. In the end Jakub had a solid beatdown deck with good fliers and some solid defense as well as a reasonable mana base thanks to his minimal black requirements. 
 
@@ -95,7 +95,7 @@ When the time came to play Bracht, Jakub was first but it was his opponent that 
 
 Even on the Sparksmith turn, Bracht had an additional five mana up, but just passed the turn. Clearly fearing a counterspell but probably taking a possible mana flood into account, Jakub continued developing his board, casting Shrieking Gargoyle with the black mana to force a discard. Bracht at last tapped most of his mana, using a Dismisser to send the Torch Drake back, but Jakub used the chance to slip an Ostiary Thrull into play in case the German player had indeed been sandbagging some kind of countermagic. 
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm2_slemr.jpg"></div><div><i>Jakub's smile was back on the Pro Tour.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/9c/30/9c301d77f9826cf12e8f378816cf28df8edf349e3b9d10fcb017a0553f1e1be2.jpg"></div><div><i>Jakub's smile was back on the Pro Tour.</i></div></td></tr></tbody></table>
 
 Over the next few turns Jakub continued swinging in with a flier or two, while Bracht slowed but didn't stop the bleeding with more bounce like Ogre Savant. In one key turn Bracht managed to swing in around Jakub's wall and tapper, dropping the Czech to 17 and getting a bloodthirsty Skarrgan Skybreaker into play. It looked like Bracht might have pulled back into it, but Jakub stopped his other attackers with Riot Spikes on the Drift of Phantasms, making it so only the Skybreaker could get through without dying. It did so, once, but then got locked up by a recast Ostiary Thrull. Skybreaker blew up the defender and Bracht did the best he could with what was now clearly just a mana-heavy draw, but in the end Jakub's fliers were too much for the German to deal with. A couple more swings from Jakub's uncheched fliers and it was off to Game 2. 
 

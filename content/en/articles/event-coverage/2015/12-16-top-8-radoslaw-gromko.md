@@ -44,7 +44,7 @@ archive_source:
   sha256: 64b2f3f7ffa41c738d7412f4b6973c088042b5acede444e2040031c027409939
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/204.jpg)**Name:** Radoslaw Gromko  
+![](https://i.ormos.uk/9d/a8/9da887b9edba7408a9b1ab246d3e448769b5a0d982d4252393f7a958ae40b2e9.jpg)**Name:** Radoslaw Gromko  
 **Age:** 21  
 **Location:** Bialystok, Poland  
 **Occupation:** Student, Warzawa, Computer Science  

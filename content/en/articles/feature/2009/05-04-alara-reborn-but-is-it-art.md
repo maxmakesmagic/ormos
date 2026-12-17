@@ -81,7 +81,7 @@ I had the distinct pleasure of being on both the design team and the development
 
 ### Pieces of Gold
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/37_offeringcross.jpg)
+![](https://i.ormos.uk/83/fe/83fea0d4bdaf301a896190ef4db2c7ead9afd7069c399530fa23fc47c3e6ea08.jpg)
 
 Our first goal when we sat down to design *Alara Reborn* was to make a bunch of awesome gold cards. With that in mind, I present some random musings on individual cards.
 
@@ -133,7 +133,7 @@ Moving on to the other abilities, we find a trio of keywords where the sum is fa
 
 ### Blending the Shards
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/37_shardblendcross.jpg)
+![](https://i.ormos.uk/37/07/3707af71da3e8ad03190f4e8fe72000894d7206576fc328a0f11f974f4dd7b01.jpg)
 
 With individual cards coming along well, we needed to find ways to add structure and identity to the set. One of the cycles we came up with early in design was the idea of "cross-shard" creatures. If the shards had completely merged, why shouldn't there be a WU creature that's both Bant AND Esper?
 
@@ -151,7 +151,7 @@ An unearth creature that provides tons of fodder for your devour creatures fit p
 
 ### Sculpting Cascade
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/37_cascadecross.jpg)
+![](https://i.ormos.uk/2f/47/2f471acbfcc3f70112768b55bf37c26c188b011d2286d854d406904d2478eb5f.jpg)
 
 Another piece of a set's identity is its mechanics and keywords. We spent some time brainstorming and testing a handful of awesome mechanics before settling on cascade. Tom LaPille covered [the story of cascade](https://web.archive.org/web/20090504000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ld/34) pretty well, so I'll instead touch upon some individual cards and observations.
 
@@ -189,7 +189,7 @@ Another piece of a set's identity is its mechanics and keywords. We spent some t
 
 ### Mixing in Hybrid
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/37_hybridcross.jpg)
+![](https://i.ormos.uk/d1/ec/d1ec36ce0ac5057348d00931603e534d7d08ede6b49676d82629ea6f727bb10d.jpg)
 
 We were still looking for ways to give the set a unique feel; at the same time, we were worried about making sure the set played well in Draft. Our solution was to sprinkle the set with hybrid mana symbols.
 
@@ -209,7 +209,7 @@ Finally, some hybrid-gold cards are just shard cards that have a special tie to 
 
 ### Shine and Polish
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/37_hybridcyclecross.jpg)
+![](https://i.ormos.uk/66/74/6674cc64bcbe273eccf1080490f5627bf57f2623a47fd16b3ef26e1e6c292737.jpg)
 
 The major pieces of the set were coming together nicely, but we needed a few more interesting things to tie the set together.
 
@@ -229,7 +229,7 @@ Originally, there was only a single colored equipment card in the file ... and i
 
 The idea of colored equipment excited the team, so we decided to cycle it out. We really wanted to reprint [Armadillo Cloak](https://web.archive.org/web/20090504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armadillo+Cloak), but creative and templating issues were making that difficult, so it quickly became the green-white equipment, [Behemoth Sledge](https://web.archive.org/web/20090504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Behemoth+Sledge). One hole-filling pass later, we had three other equipments, and the cycle was complete.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/37_3cardsacross.jpg)
+![](https://i.ormos.uk/7f/9e/7f9ee42aacb5c4f783bd0521f252e8f8527ac24eeb6433ccc6c63780da4d8781.jpg)
 
 You might have noticed that we didn't actually print Tog Helmet. It turns out that when you base a card on one of the most powerful three-mana creatures in *Magic* ([Psychatog](https://web.archive.org/web/20090504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)), the new card might also turn out to be too powerful. In a small bit of irony, we replaced it with an equipment that modeled another 1UB creature from *Odyssey* ([Shadowmage Infiltrator](https://web.archive.org/web/20090504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator)), and we were good to go.
 
@@ -243,7 +243,7 @@ The last major theme of the set to get added were the "multicolor matters" cards
 
 ### The Final Piece
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/37_borderpostcross.jpg)
+![](https://i.ormos.uk/03/7a/037ac95a960cbbf5446b829b232d9a85b387527b35edbbb110e815439c53d077.jpg)
 
 When *Alara Reborn* was officially announced as the all-gold set, I eagerly watched forum posters speculate about the set. "Wizards would never print a set without mana fixing, not in a multicolor block!" Lots of players couldn't believe there'd be no lands in *Alara Reborn*.
 
@@ -269,7 +269,7 @@ But everyone agreed this was cheating. Is it really a gold card if it's only gol
 
 These cards were actually gold for the same reason any other card was gold, so it felt legit. Lead developer Matt Place quickly had us knock five commons out of the set to fit these in, and everyone loved how they played and felt they made the set more cohesive and interesting.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/37_3cardsacross2.jpg)
+![](https://i.ormos.uk/7d/4d/7d4da4570607a2a84f272ec744084ba75bd55ab0ef6069a8a47840b8df874fec.jpg)
 
 It may surprise you to learn that such an integral cycle as the Borderposts was actually added late in development, but sometimes you have to wait until all the other puzzle pieces are in place before you can see the gaping hole in the middle.
 
@@ -281,4 +281,4 @@ Working on a set all the way through is like watching a work of art slowly take 
 
 * * *
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/ads/arb_articlebanner_instores1.jpg)](https://web.archive.org/web/20090504000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/alarareborn)
+[![](https://i.ormos.uk/d8/0f/d80f168e004fb630459268795525d14888a5a8845afca568f833e16fa762c9a8.jpg)](https://web.archive.org/web/20090504000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/alarareborn)

@@ -44,7 +44,7 @@ archive_source:
   sha256: ccfe8322b0ce3c4a763848399ec526629ab46c7856156ea451bcb5dcec75f8c1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a836.jpg)
+![](https://i.ormos.uk/a8/1e/a81e080f5b2d7c97330c34b7cd2d3998c4841db89ce1e9b73788647694969efe.jpg)
 
 Krause chooses to play first and gets a fast start with [Wirewood Elf](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf) on turn two followed by his symbiotic cousin on turn three. Florent answered the aggression playing a mystery facedown creature. While Krause increased the beatdown with [Barkhide Mauler](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barkhide+Mauler) on turn 4, Florent played another facedown creature. Unable to draw a fourth land the Frenchman quickly had to face a second Mauler.
 

@@ -167,7 +167,7 @@ The supposition coming into Round 1 was that this would be a very fast format. A
 
 Walking around the hall here at Pro Tour–Berlin, one of the surprise breakout decks seems to be Elves, a blisteringly fast aggro/combo deck that pretty much, well, plays a lot of Elves. One of its notable sideboard cards is Fecundity, that classic combo engine card which typically gives a creature deck a great line of defense against mass removal.
 
-![Fecundity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fecundity)
+![Fecundity](https://i.ormos.uk/d4/8c/d48c10c79a99cbd4e4dcc095baa22bb58e690ee4cb9494e6ae36e60230f5f37c.jpg)
 
 Against one Zoo deck, though, things didn't quite go to plan for the Elf player. When the Zoo player played [Isamaru, Hound of Konda](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda) #2 into the face of a pair of copies of [Fecundity](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity), he got to draw four cards for just one white mana. This found him [Pyroclasm](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) to wipe his opponent's board. While the 14 or so cards that his opponent drew made for a pretty scary hand across the table, it didn't matter, as [Kird Ape](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape)s and [Wild Nacatl](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)s were able to handily finish things off from there.
 
@@ -199,7 +199,7 @@ Thanks Raph!
 
  
 
-![Llanowar Elves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
+![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)
 
 Depending on the format, games of tournament **Magic** can last anywhere from less than one turn, to a whole hour, grinding to a desperate draw as time runs out. On average, in any given year you'd expect Extended to be quicker than more recent formats, since so many more ferocious cards are lying around, waiting to be discovered and made famous by players looking to use and abuse perfectly innocuous little beasties in the pursuit of Pro Tour glory. Witness the following: In round two, Marshall Lane, hailing from Arkansas in the United States, faced a man who, had history gone a little differently, could have been a compatriot, Marco Orsini-Jones from Great Britain. (I know, U.S. readers, I know, you'll just have to make the best of it.) Lane opened up Game 2 1-0 down, so knew what he was facing. He began with [Island](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and a suspended [Ancestral Vision](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision). Orsini-Jones replied with a [Forest](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) into [Llanowar Elves](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves).
 
@@ -225,7 +225,7 @@ Three cheers this morning then, when I stopped dead in my tracks passing a playe
 
  
 
-![Umezawa's Jitte](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+![Umezawa's Jitte](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 
 There's always a way to make your deck stand out from the crowd. Maybe you go with unusual sleeves, and there's plenty to choose from. Maybe you get your cards signed by the artists or other pro players. One of the more popular ways to showcase your 75 is to populate the deck with foils, something competitor Massimo Machella really took to heart. His Zoo deck contains exactly 75 foils, which is quite an achievement when you consider some of the cards in the deck: [Tarmogoyf](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), [Umezawa's Jitte](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte), [Dark Confidant](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) and many, many more. So how do you go about putting together such a special deck? Nigel Rowledge of Troll and Toad Europe has been a card dealer for many years. What was his advice?
 
@@ -417,7 +417,7 @@ In addition to those *Shards of Alara* cards, players came seeking [Glimpse of N
 
 ![Glimpse of Nature](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimpse+of+Nature)
 
-![Fecundity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fecundity)
+![Fecundity](https://i.ormos.uk/d4/8c/d48c10c79a99cbd4e4dcc095baa22bb58e690ee4cb9494e6ae36e60230f5f37c.jpg)
 
 These new cards joined oldies but goodies [Choke](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choke) and [Fecundity](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity), helpful sideboard cards for the Elf deck against [Wrath of God](https://web.archive.org/web/20081030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wrath%2Bof%2BGod)s and mean blue decks, which dealers quickly sold out of given their limited quantities. One dealer traded for 80 [Glimpse of Nature](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature)s last week in Essen and sold out entirely by the beginning of the event today.
 
@@ -472,9 +472,9 @@ This weekend it was writer and professional Zac Hill who had to learn one of the
 
  
 
-![Mirror Entity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirror+Entity)
+![Mirror Entity](https://i.ormos.uk/59/70/5970f25ed3404870150f1d99bc0ab427a779d53b94ac12f31a917e12b21acf8a.jpg)
 
-![Wirewood Symbiote](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Symbiote)
+![Wirewood Symbiote](https://i.ormos.uk/c8/58/c858c3bda4dd3aebfafbe0f1541ac69e25b67e585d71727085ffafc3c5086323.jpg)
 
 By activating the Entity and turning his team into all creature types, including Elves, Hill could repeatedly bounce his Symbiote after making three mana. That in turn untapped his Sentinel, and over time he could create a loop that netted him one mana after each cycle. On top of that, he would be able to amass an arbitrarily large number of creatures in the form of Insect tokens from [Wirewood Hivemaster](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Hivemaster), and gain an arbitrarily large amount of life from [Essence Warden](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Warden). Seems pretty good, no?
 

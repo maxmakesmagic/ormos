@@ -1688,7 +1688,7 @@ It is a little tricky to navigate the picks without the Draft Viewer (which will
 
 When Rob Dougherty was being discussed a potential inductee into the Pro Tour Hall of Fame over the past two seasons, his role as a tournament organizer was often cited. Rob has been running the Your Move Games store in Massachusetts (not to mention Rhode Island) for as long as I can remember and running PTQs and Grand Prix for nearly as long. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gprich06/b_ymg.jpg"><br><i>Rob Dougherty, a Massachusetts Magic fixture.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/24/e2/24e24e2160d7240b13ec55dced0336825d1b19ad985586250154b26f034ec455.jpg"><br><i>Rob Dougherty, a Massachusetts Magic fixture.</i></td></tr></tbody></table>
 
 With the fifth [Massachusetts-based Grand Prix](/en/events/2007/massachusetts07/grand-prixmassachusetts-2) looming in little more than a week I caught up with Rob for five questions about the event, getting there from the airport, and the history of GPs in his hometown.
 

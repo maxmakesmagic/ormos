@@ -86,7 +86,7 @@ Grand Prix Philadelphia Champion Frank Skarren, it all started with his admirati
 
 "A bunch of kids would horde around the tables in the library to trade and battle late into the evening. For some reason, I was absolutely in love with the *Legions* version of [Enormous Baloth](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth) that one of the better players had in his binder. Since the law of the library required me to trade him for it, I promptly rushed home and begged my mom to buy me some booster packs. The next day, the kid and I worked out the deal that got me into **Magic** for the long haul: my [Polluted Delta](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta) for his [Enormous Baloth](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth)." Skarren laughed about the lopsided deal. "Best trade of my life."
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enormous+Baloth)](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth)
+[![](https://i.ormos.uk/7d/66/7d667ef11eb8748bb8c627e71544ad21d2974c46a5fe11c10de70796522f3ef2.jpg)](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta)
 

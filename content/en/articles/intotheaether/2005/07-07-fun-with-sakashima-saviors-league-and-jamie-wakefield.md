@@ -783,7 +783,7 @@ Legendary **Magic** writer and two-time Pro Tour competitor Jamie Wakefield rece
 **IntoTheAether**: Name, age, location?  
 **JW**: Jamie C. Wakefield, 39, Middlebury Vermont
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/PTCHICAGO99/images/Wakefield.JPG"><br><i>Competing at Pro Tour Chicago ‘99</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/43/34/4334e59742ea41113e1e75136a3a4d2c747778b22c1fa77c3e252d9f21bc5d41.jpg"><br><i>Competing at Pro Tour Chicago ‘99</i></td></tr></tbody></table>
 
 **IntoTheAether**: How long have you been playing **Magic**?  
 **JW**: I started with *The Dark* and stopped after *Urza's Saga*. I came back at the beginning of *Kamigawa* Block.

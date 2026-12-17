@@ -118,7 +118,7 @@ Are you ready to see a new card to build Limited decks around?
 
 Then click here!
 
-![](http://archive.wizards.com/mtg/images/tcg/products/riseoftheeldrazi/bizsqeajti_EN.jpg)  
+![](https://i.ormos.uk/1d/fc/1dfc07629e93cd195f8a9e8eb9163d47e74c6924574078015595024f4a15078d.jpg)  
 
 Yes, that's right. Vent Sentinel is a common. That means that you stand a good chance of getting multiple copies of it in your deck.
 
@@ -128,11 +128,11 @@ If you have multiple copies of Vent Sentinel on the battlefield, along with any 
 
 From your defenders!
 
-![](http://wizards.com//mtg/images/daily/li/kfd93hjnns78.jpg)  
+![](https://i.ormos.uk/57/15/571516bae0ebde4414c0a0fcd4312c39fd2512e4c15ac818ee3a094cedf5121c.jpg)  
 
 And Vent Sentinel isn't the only good defender in this set. Not by a long shot. From what I've been told, there are a lot of good defenders in *Rise of the Eldrazi*. Take, for example, Overgrown Battlement:
 
-![](http://archive.wizards.com/mtg/images/tcg/products/riseoftheeldrazi/9m6tx2j6di_EN.jpg)  
+![](https://i.ormos.uk/c5/ae/c5aed0f153709ff0dc2a5dc0482bd0ee6b3467bb2227a928e09e158426ec34af.jpg)  
 
 If Overgrown Battlement tapped for a single green mana, it would be very good. Heck, [Vine Trellis](https://web.archive.org/web/20100330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Trellis) was a staple for years. But when it has the opportunity to tap for gobs of mana, survive most burn spells, and block [Hill Giant](https://web.archive.org/web/20100330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant)s with ease, you have a pretty great card on your hands. 
 
@@ -142,7 +142,7 @@ Ouch!
 
 Even if you don't have an Overgrown Battlement, being able to play a 2/4 that can hit your opponent for 2 to 3 damage a turn is quite a good way to bust out of a stalemate.
 
-![](http://wizards.com//mtg/images/daily/li/lop3diwn12qa.jpg)  
+![](https://i.ormos.uk/f0/d8/f0d8242ae26f33f7d8e827711377e0f8f4d15d16a70a7e0a51fc1080a10d18da.jpg)  
 
 How Slow?
 
@@ -156,7 +156,7 @@ Instead, you need to make sure that your deck will be able to work even if your 
 
 If games in this format are going to go as long as I think they will, then Vent Sentinel should be a pretty fantastic win condition. Even if it takes you a little while to draw into other defenders, if you've been able to lock up the board, you should have no problem buying the time that you need to nibble away at your opponent's life total.
 
-![](http://archive.wizards.com/mtg/images/tcg/products/riseoftheeldrazi/jn1cpdvq38_EN.jpg)  
+![](https://i.ormos.uk/72/87/7287d82746036c669eb2e808af503ca3700f7ff47c3fe485892a96ab3efa7cf4.jpg)  
 
 And even if your opponent gets down an Ulamog's Crusher that you can't handle, you'll have a few turns to hammer away at your opponent. And if your opponent hasn't done much damage to you in the early parts of the game (thanks to your fantastic army of defenders), then you will often be able to finish the job before his or her 8/8 annihilator is able to annihilate you.
 
@@ -168,4 +168,4 @@ And I almost assuredly would have paid the price for that.
 
 Keep an eye on this space for some more exciting previews and key tips on playing this Limited format from members of Ramp;D! 
 
-[![](http://archive.wizards.com/mtg/images/daily/features/PRE_ROE-Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100330000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)
+[![](https://i.ormos.uk/78/cc/78cc04a59f7a623fda0aa1814549ce495d7b9501cda25c783bb1c5958872cd4e.jpg)](https://web.archive.org/web/20100330000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)

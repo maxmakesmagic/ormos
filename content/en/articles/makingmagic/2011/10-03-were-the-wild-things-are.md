@@ -142,7 +142,7 @@ The next two cards weren't actually Werewolves, but they were lycanthropes in fl
 
 Now *Odyssey* block did manage to use threshold to make one actual Werewolf: 
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treacherous+Werewolf)](https://web.archive.org/web/20111003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treacherous+Werewolf) 
+[![](https://i.ormos.uk/89/2c/892c0efb07bd181df012e6396bafa43ce8c06c26d3ebac45e79eb41dfa9cf3de.jpg)](https://web.archive.org/web/20111003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treacherous+Werewolf) 
 
   
 
@@ -302,4 +302,4 @@ Join me next week when I answer some unanswered question about *Innistrad*.
 
   
 
-![](http://wizards.com//mtg/images/daily/features/banners/ISD_ArticleFooterBanner_League_Top.jpg)![](http://wizards.com//mtg/images/daily/features/banners/ISD_ArticleFooterBanner_League_leftOfButton.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/ISD_ArticleFooterBanner_League_Button01_Static.jpg)](https://web.archive.org/web/20111003000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)
+![](https://i.ormos.uk/e3/6a/e36abb3dff2301c18c790d094128b9c35cd272883e3c19626844f1c3f67168ac.jpg)![](https://i.ormos.uk/21/0c/210c4f783ebb895a2393c23b6a553dd97ddb4846a029d152cca2e6c75ac13a54.jpg)[![](https://i.ormos.uk/41/3e/413eecb73f09eb7faeb80fd74dc4f80e135ee873e1be1a4eb5ecdd4defaf5643.jpg)](https://web.archive.org/web/20111003000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)

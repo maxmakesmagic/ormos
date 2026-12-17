@@ -88,7 +88,7 @@ But *Homelands* taught Wizards of the Coast a crucial lesson about **Magic**. Th
 
 Last week I was at [Pro Tour New Orleans](https://web.archive.org/web/20120202000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptno03). The format was Extended. After Worlds, R&D banned three cards from the format and *Mirrodin* was added. The result was a blisteringly fast environment with consistent turn three kills and occasional turn two kills (and the super rare turn one kill). Compared to the Extended environment when *Urza's Saga* was first added, this format seems like molasses. The joke at PT Paris (the event where Extended with freshly released *Urza's Saga* was played) was that the game had three stages. The early game - that's the coin flip. The mid game - choosing your mulligans. And the late game - turn one.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr97_pic3_en.jpg)
+![](https://i.ormos.uk/49/59/49596a835c383619b1a31e701a23b4a3b231ded26693b15ff8def7952ccaf592.jpg)
 
 As someone who was on the development team I can only shake my head in embarrassment. *Urza's Saga* has cards in it so insanely powerful, a trained monkey should have caught them. The only set in all existence with a higher power level (and even this is debatable) is *Alpha*. And *Alpha* was working off a very different premise, that the average **Magic** player would only spend $30 to $50 on cards meaning that there would only be one Black Lotus or one Ancestral Recall in the entire neighborhood, and thus could exist at a much higher power level than the other cards.
 
@@ -112,7 +112,7 @@ While design still experiments with virgin design space and even occasionally st
 
 ### #6 - Biggest Mistake - Card Design - Overpowered - Yawgmoth's Will
 
-To me this card wins the prize not because it's the most powerful card ever printed (although that point is up for debate as far as I'm concerned) but that a card as insanely powerful as Yawgmoth's Will was created at a time that R&D should have known better. Think about it. Regrowth at ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif) lets you return one card to your hand. That card was restricted years before *Urza's Saga* was ever designed.
+To me this card wins the prize not because it's the most powerful card ever printed (although that point is up for debate as far as I'm concerned) but that a card as insanely powerful as Yawgmoth's Will was created at a time that R&D should have known better. Think about it. Regrowth at ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) lets you return one card to your hand. That card was restricted years before *Urza's Saga* was ever designed.
 
 Yawgmoth's Will, for one more mana, lets you essentially regrow every card in your graveyard. True, only for that one turn, but then one turn seems plenty potent especially with cards like Dark Ritual and Lotus Petal that were available in the same Standard environment as Yawgmoth's Will.
 
@@ -144,13 +144,13 @@ This story is very enlightening as it demonstrates that there are many different
 
 While the illustrations on the card have an aesthetic value, they also serve an important role in game play. Instead of having to read every card in play, players can use the art as a visual clue of what each card is. Occasionally though, the art gets in the way of clarity and actually causes confusion. The best example of this is the five Circles of Protection from *Tempest*.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr97_pic1_en.jpg)
+![](https://i.ormos.uk/60/69/60696b61a4b374d408ce17632cc169e049370fbcf7702ce6ac9e76b45ecbe421.jpg)
 
 As you can see, the cards are hard to tell apart, especially the White, Black and Shadow Circles. Much greater care is taken nowadays to ensure that cards are not visually indistinguishable from a distance, especially cards within the same limited play environment.
 
 ### #13 - Biggest Mistake - Art - Representing Flying - Whipoorwill
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr97_pic2_en.jpg)
+![](https://i.ormos.uk/8d/ef/8def15cd434ff5cc4d10df02c0fe95749f0cb3f19d568884fa40a04b1714c0ef.jpg)
 
 Another common confusion art can create is telling whether a creature has flying. The most blatant example of this happened in *The Dark*. In rare green there was a creature called Whipoorwill. Be aware that Whipoorwill is the name of an actual bird. An actual bird that can fly. And in the art, the creature is shown in mid-flight. All this would be great except for one thing: The card doesn't have flying!
 

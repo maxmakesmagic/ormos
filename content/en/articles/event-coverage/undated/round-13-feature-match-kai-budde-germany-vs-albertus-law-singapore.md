@@ -49,7 +49,7 @@ Kai won the toss and elected to play first but had to mulligan down to 6 cards, 
 
 The Apprentice then challenged the Familiar to block (it didn't) then Law made a Verduran Emissary. Kai then took advantage of his green familiar and cast a Thunderscape Battlemage with the black kicker for only 4 mana - forcing Law to discard a Terminate and a Slingshot Goblin. Unfazed, Albertus cast Maniacal Rage on the Emissary and served for 4. Budde replied well with a Kavu Climber then a Serpentine Kavu, but the latter was Terminated and suddenly the race was on again. On his next turn, Albertus cast an Aggressive Urge on his Emissary to draw into another card as it attacked. This reduced Kai to 5. Kai reduced his opponent to 8, attacking with his Battlemage and a Kavu Climber, and left a Grappler and a Quirion Sentinel to block, but was horrified to see a kicked Skizzik hit the table. Had Law not cast the Aggressive Urge the turn before, Kai could have gone down to one, cast Maniacal Rage on a creature and attacked back for the win, but he had to chump with both the Grappler and the Sentinel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/579.jpg)*Albertus Law*
+![](https://i.ormos.uk/88/87/8887af92406c395cd7575adf374befb0c96b1fcce77133c0627f0e80139b4549.jpg)*Albertus Law*
 
 Still alive though, and with the Skizzik in the bin (the Grappler traded with it despite the trample damage) Kai cast the Maniacal Rage on his Climber and served for 5, reducing his Albertus to 3, leaving the Thunderscape Battlemage back to chump the Emissary. With only one creature in play to block Budde then lost to a kicked Pouncing Kavu joining forces with the Verduran.
 

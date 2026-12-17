@@ -97,7 +97,7 @@ Before the match, the players chatted about their tournaments so far. Each of th
 
 **Game 1** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r9_lapine.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Lapine proceeds, spectrally.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/0d/04/0d04fa1a273f780e1f62acadfaa23154d4f1da9f974e356905adaf9102def3e4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Lapine proceeds, spectrally.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The players shuffled up, rolled off, and got underway. After no mulligans Mike led off the match, but Shaheen made the first play with a turn-one Duergar Assailant. A turn-two Mistmeadow Skulk from Mike declined to block Shaheen's Mogg Fanatic variant, and Shaheen added Devoted Druid to his board.
 
@@ -121,7 +121,7 @@ Shaheen sided out Woodfall Primus for Marshdrinker Giant, lowering his curve. Af
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r9_soorani.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shaheen Soorani brought a pen.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/07/ad/07addc6c9e7277fca29776a8d7e1ff704578a10add90a4660cdc5f4bcb667af9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shaheen Soorani brought a pen.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Mike took the play, but he had to mulligan. Shaheen's seven were okay, and he made the first play with a Devoted Druid, then a turn three sideboarded Marshdrinker Giant, which took out one of Mike's Swamps. Mike's turn three was Mistmeadow Skulk, enchanted with Edge of the Divinity. Shaheen lamented the strong blocker, but he kept up the mana ramping with a Wicker Warcrawler and a Valleymaker on his next two turns. Mike, not stuck on lands this game, could only answer with a Crowd of Cinders.
 

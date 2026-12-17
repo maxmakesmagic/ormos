@@ -655,7 +655,7 @@ Nicolaiが順調に《エルフの戦士/Elvish Warrior》、《ワイアウッ�
 
 次のターンも引いたランドは森なので仕方なく《賛美されし天使》をまた《変異/Morph》で召喚。一方のNicolaiはさらに追撃として《エルフの騎手/Elven Riders》を召喚し、《変異/Morph》しかコントロールしてないAbrahamは一気に苦しくなった。
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a699.jpg)
+![](https://i.ormos.uk/8c/41/8c41da4612b1068402c60a0183db9d617f9ee152c213b69044adb6cb028cda30.jpg)
 
 前のターン《天然の城塞/Crude Rampart》を引き込んでいたAbrahamだったが《平地/Plains》を引けない。仕方なく《間に合わせの鎧/Improvised Armor》をメインフェイズにサイクリング、このドローが1手遅い《クローサの大牙獣/Krosan Tusker》...。何かうまく噛み合わない。
 
@@ -706,7 +706,7 @@ Nicolaiが順調に《エルフの戦士/Elvish Warrior》、《ワイアウッ�
 
 初手の土地５枚《クローサの巨像/Krosan Colossus》《天然の城塞》をキープすると...２ターン目に《賛美されし天使》をドロー、５ターン目に《水銀のドラゴン》をドロー、その時点で土地は《平地/Plains》２枚《森/Forest》２枚《島/Island》１枚・・・。
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a704.jpg)緑単のNicolaiに一体何をしろと？
+![](https://i.ormos.uk/cb/d2/cbd25bfdbaea8d2d397bf8efe4e301cb5a5f2074a5ab89f3d330212c152254ca.jpg)緑単のNicolaiに一体何をしろと？
 
 まさにレアパワーここにありといった感じの展開でAbrahamが２対２のタイに戻した。しかしAbrahamが勝つデュエルはすぐ終わってくれるので...私個人としては楽チンでいいですな。
 

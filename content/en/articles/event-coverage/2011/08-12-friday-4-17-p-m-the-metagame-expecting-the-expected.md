@@ -48,7 +48,7 @@ As always, German Nationals happen late in the season. Japan, France, USA and It
 
 ### Florian Pils (U/B Control):
 
-![](http://archive.wizards.com/mtg/images/daily/events/gernat11/meta1_florian_pils.JPG)
+![](https://i.ormos.uk/53/a5/53a5b61e8d9c6768f5a5a849e9577c193e81d86eed1d6c5ea091dacb163437a2.jpg)
 
   
 *"I expected [Caw](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=208279)-[Blade](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=382200), [Valakut](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut), [Tempered Steel](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel), Mono-Red and U/B Control. I did play against [Valakut](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut), an Eldrazi deck, Mono-Red and U/B Control – but I wouldn't have minded not playing against the last two."*
@@ -58,7 +58,7 @@ As always, German Nationals happen late in the season. Japan, France, USA and It
 
 ### Tobias Gräfensteiner ([Valakut](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut)):
 
-![](http://archive.wizards.com/mtg/images/daily/events/gernat11/meta2_tobias_graefensteiner.JPG)
+![](https://i.ormos.uk/fb/fe/fbfef9f88784e018d1baa7f6b2dccb4340bd9aa9c129cc1ed2569a4c54945320.jpg)
 
   
 *"Mostly Control, that was my expectation, especially [Caw](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=208279)-[Blade](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=382200) and U/B. If people would go aggro, I'd expected them to choose [Tempered Steel](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel)."*
@@ -68,7 +68,7 @@ As always, German Nationals happen late in the season. Japan, France, USA and It
 
 ### Simon Görtzen ([Caw](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=208279)-[Blade](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=382200)):
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/meta4_simon_goertzen.jpg)
+![](https://i.ormos.uk/e3/f5/e3f55d8404b680d1916ca0d7d0507949b5a78695e241784c264999ac2ef76505.jpg)
 
   
 *"Do you want percentages? 20 % [Caw](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=208279)-[Blade](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=382200), 10 % each for [Birthing Pod](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) decks, [Valakut](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut), U/B, Mono-R including [Goblin](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin)s, and 7% [Tempered Steel](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel). But really, the metagame is [Caw](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=208279)-[Blade](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=382200) and decks that try to beat it. That's why I am playing [Caw](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=208279)-[Blade](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=382200)."*
@@ -78,7 +78,7 @@ As always, German Nationals happen late in the season. Japan, France, USA and It
 
 ### Klaus Jöns ([Valakut](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut)):
 
-![](http://archive.wizards.com/mtg/images/daily/events/gernat11/meta3_klaus_joens.JPG)
+![](https://i.ormos.uk/d2/db/d2db72b276abbf33636537851ca5fe529c59ad24171d2fdb81344da5300d3874.jpg)
 
   
 *"I can beat those numbers! 21 % [Caw](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=208279)-[Blade](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=382200), 12 % U/B Control, 10 % [Valakut](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut) and [Pod](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pod)-Decks, then [Steel](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel), Mono-Red and various combo decks. Really, though, percentages don't really mean much beforehand. I expected those decks, in that order of popularity."*
@@ -88,7 +88,7 @@ As always, German Nationals happen late in the season. Japan, France, USA and It
 
 ### Andre Müller (U/B Control):
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/meta5_andre_mueller.jpg)
+![](https://i.ormos.uk/9d/06/9d0676ea306226eac74b7f8ef4a7771bafa0e2daaa9bae9b7f23b3e5496559a0.jpg)
 
   
  "*[Caw](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=208279)-[Blade](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=382200) would be the most played deck, then [Valakut](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut), U/B Control and [Tempered Steel](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel)."*

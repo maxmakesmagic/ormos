@@ -75,7 +75,7 @@ The format for Grand Prix - Melbourne is *Extended Constructed*. All DCI Limited
 
 **Telstra Dome**
 
-![](http://archive.wizards.com/global/images/grandprix_melbourne05_facts_picMain_en.jpg)![](http://archive.wizards.com/global/images/grandprix_melbourne05_facts_pic1_en.jpg)[Telstra Dome Information](http://www.telstradome.com.au/page/default.asp?site=1&page=INFO_Main)
+![](https://i.ormos.uk/9a/6a/9a6a00c209d89bc08ad30a6b63d6c259437074137af75cf9f1d0f11167c13f2b.jpg)![](https://i.ormos.uk/f7/b4/f7b4c0d6161e8ce7bb91da980af6e4eb43eea72faff04ef93e4074131e6669bf.jpg)[Telstra Dome Information](http://www.telstradome.com.au/page/default.asp?site=1&page=INFO_Main)
 
  
 

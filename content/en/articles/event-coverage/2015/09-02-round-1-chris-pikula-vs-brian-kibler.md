@@ -44,7 +44,7 @@ archive_source:
   sha256: 4eac74cd5c55d57a253387351d62ba03376e771d201379ca12249b7d4f743bd6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI01/a999.jpg)*Brian Kibler vs. Chris Pikula*
+![](https://i.ormos.uk/8a/5b/8a5b5f87ff8ef7df1cbc9b8f8d306500f331172ce838694dcfcb289c2d683682.jpg)*Brian Kibler vs. Chris Pikula*
 
 ### Game 1
 
@@ -60,7 +60,7 @@ Despite the very aggressive nature of Kibler's deck, Pikula elected to play seco
 
 Good may always triumph over evil, but it does not win the damage race. Despite taking one every turn from Carnophage, Kibler was ahead, and more so after having tapped out the Sentry with Paralyze.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI01/a998.jpg)*Chris Pikula*
+![](https://i.ormos.uk/b9/9f/b99f40a561163efbaa3c5bc99487a7ebe6ab6224a79de15429d99f427a1321f1.jpg)*Chris Pikula*
 
 Pikula was making a comeback by playing out more 1/1 critters than Kibler had. Kibler enchanted the Carnophage with Sadistic Glee, then blocked a random 1/1 with his Vebulid, to send both creatures to the graveyard and make Carnophage much larger. Pikula managed to stabilize the board at one life. Both players summoned their broken Circling Vultures, but Pikula had Icatian Scout in play, and so Kibler's Vulture had to go to the graveyard once there were no more creatures to feed it. Pikula used the Tireless Tribe ability to discard a creature from his hand and kept his Vulture in play a turn longer, bringing Kibler down to three life points. Kibler, who never drew a Forest but was holding four green cards, lost the game. Kibler seems to have forgotten the fact that Wild Dogs cycle and never used it to draw another card - that may have been enough for him to swing the game, if there was a Forest on top of his deck.
 

@@ -410,7 +410,7 @@ Malka-Death 同士のミラーマッチ。
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpfin02/957.jpg) まず《吸血の教示者/Vampiric Tutor》から《陰謀団式療法/Cabal Therapy》を調達し、《花の壁/Wall of Blossoms》からのフラッシュバック（《ヤヴィマヤの古老/Yavimaya Elder》《吸血の教示者》を捨てさせる）で村上が先制。
+![](https://i.ormos.uk/af/55/af55cd04d2f339814033bd682778286ec648b1e9ca943c98ce1aad5fad9139aa.jpg) まず《吸血の教示者/Vampiric Tutor》から《陰謀団式療法/Cabal Therapy》を調達し、《花の壁/Wall of Blossoms》からのフラッシュバック（《ヤヴィマヤの古老/Yavimaya Elder》《吸血の教示者》を捨てさせる）で村上が先制。
 
 そのまま《燃え立つ願い》から《生き埋め/Buried Alive》-《起源/Genesis》《不浄/Filth》《火炎舌のカヴー/Flametongue Kavu》を墓地に送り込み、《貪欲なるベイロス/Ravenous Baloth》ぐらいしかアクションの起こせていない森田は非常に不利な展開だ。
 

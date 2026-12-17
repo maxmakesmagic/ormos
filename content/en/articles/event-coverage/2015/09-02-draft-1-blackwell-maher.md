@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/Fdblackwell.jpg)
+![](https://i.ormos.uk/22/7b/227b4acfaaf22897b6693e0d30f77ee4f0475a798d994505bd391c466c0e7c2f.jpg)
 
 For the first draft of the second day of Grand Prix Dallas, the reigning Player of the Year sat down next to the man who has been ranked #1 in the world in Limited for most of this year. Bob Maher and Trevor Blackwell each went 6-1 yesterday and a good performance at table three this morning could lead to a seat at the final table tonight. While one might think they'd be unhappy when they were randomly seated next to each other, many pros think it's an advantage to sit next to another pro because you know you'll be able to predict many of their choices and you know they'll try to cooperate with you. Also, with Maher in seat #3 and Blackwell in seat #4 they had the preferred seats for Rochester draft. 
 
@@ -56,7 +56,7 @@ Maher shook his head in disgust when he opened his own pack - all it had was an 
 
 Maher stuck a toe into red during the middle packs, drafting a Cauldron Dance followed by a Tribal Flames. However, both his neighbors were red and he had enough black/blue cards so he got out after those two cards. Maher was shaking his head again when Blackwell opened his second pack because the card quality was just lower than on the other side of the table. His deck was actually coming together perfectly reasonably and I think it may in part have been intended to make his neighbors feel sorry for him so they wouldn't counter-draft him later. Blackwell first picked a Shackles while Maher took the blue/white split card (even though he wasn't white). Maher finally stopped complaining when he opened his own pack and promptly drafted Do or Die. Probe went all the way to Stern fifth. Meanwhile Blackwell just kept drafting Yavimaya Barbarians and Nomadic Elves.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/Fdmaher.jpg)
+![](https://i.ormos.uk/44/f0/44f043e7eed593aef34efa3e26f581161a4c6a38c231edebb22067f0cf53158b.jpg)
 
 Some of the players started to do some defensive drafting during the third set of packs. Scott Gerhardt took a Spinal Embrace that could potentially have made Dustin Stern's deck absolutely buts. Blackwell killed a Teferi's Moat wit his own first pick that would single-handedly have shut down his entire deck. Gerhardt also picked up his second copy of Meteor Storm and seemed quite happy about it. The next to last pack of the draft was quite interesting: Stern chose to first pick Agonizing Demise over Crypt Angel, which went fourth to Lisica. The power level of the cards on that side of the table went up a bit more in the last pack when Ghitu Fire and Reckless Spite went 1-2. 
 

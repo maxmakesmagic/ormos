@@ -763,7 +763,7 @@ Back in the old days the only people in Magic that were leveling up were judges.
 
 For a while now, players have been able to level up too, chasing Pro Player points to net all sorts of benefits from Nationals and Pro Tour qualifications, all the way to flights, hotels and appearance fees for coming to major events. Yuuya Watanabe, the current player of the year is loving his level 8, and getting all those Pro Points hasn’t been too shabby for Rookie of the Year Lino Burgold either.
 
-![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gplyon10/Yuuya%20and%20Lino%20are%20happy%20with%20their%20levels%2C%20which%20are%20much%20higher%20than%20two.jpg)*Yuuya and Lino are happy with their levels, which are much higher than two.*
+![](https://i.ormos.uk/70/11/70113ef913eeb6004d1346ffabca48b918b4ebb065180b73da69babdf5bcf0e4.jpg)*Yuuya and Lino are happy with their levels, which are much higher than two.*
 
 For some, that level chase is harder than others. Ben Stark of the United States is over in Europe again, frantically chasing the final Pro Player point he needs to be qualified for Pro Tours for the rest of the year.
 

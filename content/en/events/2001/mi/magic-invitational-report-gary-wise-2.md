@@ -54,7 +54,7 @@ render_recovery: []
 ---
 When your name is attached to one of the most dubious records in **Magic** history, you're bound to feel a little pressure not to repeat it. Two Invitationals ago at Kuala Lumpur, I had one of the greatest weeks of my life, but the cost of my good times was a horrendous 2-13 record in the tournament. Among players who have actually shown up, no one has shown themselves to be capable of being nearly as bad as me.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/MI01/989.jpg"><br><i>Wise and Fujita have some fun</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/03/24/0324639eafac18db1790dbd8a4348c72790c43bdfabce55dad8390ff53c119e3.jpg"><br><i>Wise and Fujita have some fun</i></td></tr></tbody></table>
 
 With that in mind, I've maintained the same outlook on the Invitational to this day that I carried into that tournament: The Invitational is the one time during the year I get to play the world's best for pure entertainment value. No money, no pro points, no threshold to reach, just fun, casual **Magic**, so I treat it as such. The week leading up to the Invitational, Ben Ronaldson repeatedly asked if I wanted to playtest. I always replied that we should be playing Extended or drafting *Odyssey*.
 

@@ -375,7 +375,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/dr3_kj.jpg"><br><i>鍛冶 友浩</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ce/8f/ce8f1a2f793b425f2741cba00f0fb7ee555058591e0b3a95246d1e83e4dc35d8.jpg"><br><i>鍛冶 友浩</i></td></tr></tbody></table>
 
 ### ■鍛冶 友浩サイド
 
@@ -500,7 +500,7 @@ render_recovery:
 
 自分の色を一環して続けていたため、《稲妻のらせん/Lightning Helix》を５手目で入手した他、遅い順手でも優良カードを入手し、かなり強いデッキを作る事ができそうだ。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/dr3_ruel.jpg"><br><i>鍛冶 友浩</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/82/d6/82d6f3cd12c918e6b4951b55005f2a5abce97071bdfec0273feacb7d4db519de.jpg"><br><i>鍛冶 友浩</i></td></tr></tbody></table>
 
 ３パック目を開封する前にAntoineが後ろに座っていた**浅原 晃**にちょっかいをかけるという場面があった。Antoineは日本人とも交流が深い陽気なプレイヤーで、浅原とのやりとりも日本人との仲の良さが伺える行動だ。
 

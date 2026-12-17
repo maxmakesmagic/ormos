@@ -200,7 +200,7 @@ render_recovery:
   - Timberland Ruins
   occurrences: 152
 ---
-![](http://www.wizards.com/sideboard/images/gpnj02/930.jpg)
+![](https://i.ormos.uk/b7/e3/b7e33d5245383782a91c6808f0c4f9b94d66b04a3a0af897ddf4f891ebbcbb6e.jpg)
 
 The talented team Bergerons needs no introduction. "Dragonmaster" Brian Kibler is beloved by 9-year old boys and 21-year old coeds alike. Ben Rubin, among many other accomplishments, is the only person to win two Masters Series tournaments. Ken Ho has been doing quite well lately, and in case you haven't heard, he won PT Osaka not too long ago. The team is undefeated so far today, and in good striking range for the second day.
 
@@ -212,7 +212,7 @@ They then started sorting the cards into piles of usually play, maybe play, and 
 
 They fixed those decks up for a while, but Kibler didn't like the black/white deck and Ken didn't like the green/blue, so they decided to look at splitting the blue again. But, pretty quickly they realized that the blue/black deck didn't look that good, and the white/blue would be thin. So, they went back to the first build. The green/red deck looked like it might have given up too many cards to the green/blue, but most of the green cards in the blue/green deck seemed to fit better there, so it took a lot of thinking to figure out what needed to go back. In the end the Krosan Archer went into the green/red deck despite being not quite as aggressive as they'd like. The blue/green still needed to be cut a bit; in the end Standstill had to go, over the protestations of Ho, who no doubt was thinking of his PT Osaka winning deck. Attention finally turned to the black/white deck, which was an unconventional build with lots of options. A few quite good cards had to be cut because the Bergerons knew it wouldn't get to threshold easily.
 
-![](http://www.wizards.com/sideboard/images/gpnj02/931.jpg)
+![](https://i.ormos.uk/17/e1/17e1c3b299131d53422b3d37f4dd2a9807627f9cab40e4e52d4f0a99f6df5b97.jpg)
 
 "This place reeks," said Kibler suddenly, and it was true. With that they moved into figuring out their sideboards and put a few finishing touches to the decks. Ben considered playing only sixteen land in the blue/green deck. Kibler made a switch to the red/green deck once he realized that he would be playing it rather than one of the others. The talk among the team was much more positive at this point than it had been at the start; Kibler explained that there were no true standout bombs, but the colors all had more depth than had first been apparent, and the decks had good synergy. The Bergerons seemed confident that they had made the best use of their cards, whereas another team would have gone with the standard red/green, blue/white and black/blue cards. They thought that the Caustic Tar and Unquestioned Authority made black/white, an unconventional choice, a lot more viable, and Auramancer would certainly shine in their deck. They predicted going 3-1 or 4-0; my prediction is that 4-0 will be tough without any real bombs, but Bergerons should have a very good chance to make the second day.
 

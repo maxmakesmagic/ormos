@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a987.jpg)
+![](https://i.ormos.uk/fd/d9/fdd9a22f5434f0edb554cd9a6fd80d1c534707a3f960ef56fe1137d54eb6b841.jpg)
 
 If you've been keeping up with Gary Wise's "[Wise Words](https://web.archive.org/web/20020927000000/http://archive.wizards.com/default.asp?x=sideboard/ww/20020924)" column here on the Sideboard, you're aware that he's playing in this event with Neil Reeves and Bob Maher.
 

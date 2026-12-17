@@ -75,9 +75,9 @@ The Artisan's ability works great with large creatures to cheat into play, or cr
 Some sweet creatures in this vein are cards like the following:
 
 *   [![Torrential Gearhulk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Torrential+Gearhulk)](https://web.archive.org/web/20180524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk)
-*   [![Mulldrifter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulldrifter)](https://web.archive.org/web/20180524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)
-*   [![Bogardan Hellkite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bogardan+Hellkite)](https://web.archive.org/web/20180524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)
-*   [![Reveillark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)](https://web.archive.org/web/20180524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
+*   [![Mulldrifter](https://i.ormos.uk/dd/f8/ddf8567dd1b0ab15bc8f6d14661e007a5da32454377c4f6d3da6a22a97bc0773.jpg)](https://web.archive.org/web/20180524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)
+*   [![Bogardan Hellkite](https://i.ormos.uk/e9/ce/e9cea74bdd84f190830bb2b227d8a979ae7ce4c401bb0018540d82d96fbfb995.jpg)](https://web.archive.org/web/20180524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)
+*   [![Reveillark](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)](https://web.archive.org/web/20180524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
 *   [![Grave Titan](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grave+Titan)](https://web.archive.org/web/20180524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan)
 *   [![Shalai, Voice of Plenty](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shalai%2C+Voice+of+Plenty)](https://web.archive.org/web/20180524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shalai%2C+Voice+of+Plenty)
 

@@ -87,7 +87,7 @@ render_recovery:
   - Forgotten Cave
   occurrences: 46
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a964.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Eivind Nitter: former European Champion.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fb/3e/fb3e20d175a8552025f004caa6d727ad972a2591d68c4d724462ea109483c380.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Eivind Nitter: former European Champion.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 No need to introduce any of these two. Nitter won the dice roll and decided starting is irrelevant. What he truly wanted was to have his librady and graveyard and his left side. So they traded places and Larkin battled long and hard to keep the table from wobbling. Eventually he gave up.
 
@@ -106,7 +106,7 @@ Eivind's Symbiotic Elf tried to trade with Larkin's morph but it turned out it w
 Again John Larkin was up to the task He played Aphetoo Dredging to return several Zombies - including the restless Skinthinner and the Wretch - and got ready to kill the flying Monster. But Nitter was somewhat ready for it: he played Doomed Necromancer.  
  ñ  
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/gpsev03/a963.jpg"></div><div><i>John Larkin: Ireland's Pride and Joy.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/29/4c/294c3af62390b93d935a66e09a619e9fc389a8d00924b5636926d47568b9957c.jpg"></div><div><i>John Larkin: Ireland's Pride and Joy.</i></div></td></tr></tbody></table>
 
 John: "How many times do I have to kill the Dragon?"
 
@@ -122,7 +122,7 @@ Withered Wretch and Thoughtblood Primoc joined Larkin's crew but Chain of Plasma
 
 Without a way to attack Larkin played a morph. For the first time Nitter got his Rift working killing the second morph - Fallen Cleric - before playing a Flamewave Invoker. Things were getting out of hand for the Irish, especially when Nitter reached eight mana.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a962.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The plot thickens.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4a/2a/4a2a206d10418e3a6e64217e47a9f33f57f195ba5de0b79c6068a9620be2a017.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The plot thickens.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 To get rid of the Invoker, Larkin played Crested Craghorn, provoking the Goblin. As a departing gift the Invoker left Larkin at 13. The Gourna sarted attacking and Larkin answered with his Slateback. The result was the death of the Wirewood Herald. n came Stonewood Invoker and Doomed Necromancer. A Erratic Explosion got the Invoker out of the way, and the Wretch removed it, before things got out of hand.
 

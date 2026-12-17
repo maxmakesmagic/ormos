@@ -53,7 +53,7 @@ archive_source:
   sha256: b51ebe0456f98fcba3e5f3aa677508e3f4494affc81e25a5f5f1b1930a2e1499
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a874.jpg)
+![](https://i.ormos.uk/f9/4e/f94e7f719b3e0f431ce2bd3474245bf8c449fb8d6f53726ae28171a4f21f1cf1.jpg)
 
 Pro Tour and Grand Prix Champion Mike Turianand constant left-of-spotlight finisher Dan Clegg had no need for small talk as they shuffled up their decks. They discussed instead the previous day's Standard, and how their respective decks (Clegg with blue-green madness and Turian with green-blue-red Opposition) mulliganed better than most. With a friendly handshake, the match was underway.
 
@@ -75,7 +75,7 @@ The second game got underway on the third turn, but it was really busy. Turian h
 
 Turian realized just how bad things were, and started to chew on his pen in consternation. His Barbarian was locked down by the Decoy. He thought for a minute, then ran the Lithatog in for one. He pinned his hopes on Pardic Lancer.
 
-![](http://www.wizards.com/sideboard/images/usnat02/a877.jpg)
+![](https://i.ormos.uk/0e/91/0e9136a2de58063a50d50a205932c06015927954c647d49e7e8f813f4c88eda1.jpg)
 
 Clegg agonized over his next play. He decided to play it safe, swinging with just the Carrion Wurm, dropping Turian to five and passing it back. He was waiting on Waste Away. It dispatched Possessed Barbarian when it tried something funny. Clegg was content to bide his time, waiting for the moment when Floating Shield could serve up the win. He added Pilgrim of Virtue for a bit of a clock.
 
@@ -85,7 +85,7 @@ Turian built forces including Dwarven Scorcher and Chainflinger. Clegg tapped an
 
 Turian 1 - Clegg 1
 
-![](http://www.wizards.com/sideboard/images/usnat02/a875.jpg)
+![](https://i.ormos.uk/5d/3f/5d3f4e11504c6ce00199d87f8b69f3a2330502cefdb288213a9519ed39c72c12.jpg)
 
 While shuffling for the deciding game, Turian hoped aloud "Maybe this game Woodland Druid will come out and smash!" Well, he got his wish, and it was joined by Dwarven Scorcher. Clegg for his part managed a Mesmeric Fiend, seeing Sonic Seizure and Pardic Arsonist, but taking Chainflinger. 
 

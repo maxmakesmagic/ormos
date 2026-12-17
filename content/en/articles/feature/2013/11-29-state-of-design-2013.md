@@ -208,7 +208,7 @@ Here are some things you can expect from *Theros*:
 *   A high-profile cycle of legendary permanents that are not creatures or lands
 *   A rare card with five words of rules text in which one of the words is "planeswalker"
 *   An artifact creature that appears to be a big horse made out of wood
-*   A 5/5 giant snake that can be cast for ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)
+*   A 5/5 giant snake that can be cast for ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)
 *   A multicolor Minotaur lord
 *   A card that could have been in *Modern Masters*
 *   A giant that brings fire to humans

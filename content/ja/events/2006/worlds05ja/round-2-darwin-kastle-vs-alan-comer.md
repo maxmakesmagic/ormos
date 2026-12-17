@@ -493,7 +493,7 @@ render_recovery:
   - Quash
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r2_comer.jpg">&#10;      <i>殿堂入りしたアラン・カマー</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/9c/93/9c93a5b76a84508805648b4a4768b34b3b6d778d9e64052cb4902634024e7c91.jpg">&#10;      <i>殿堂入りしたアラン・カマー</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 90年代が歴史の壁を飛び越えて、今ここに復活する！　
 
@@ -539,7 +539,7 @@ Darwin の場には、《師範の占い独楽/Sensei's Divining Top》《極楽
 
 通りかかった **Randy Buehler** （マジック開発部ディレクター）が二つ並んだ殿堂リングを見ながら戯けた。このマッチには、古いプレイヤーの心を捕らえて放さない何かが確かにある。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r2_rings.jpg">&#10;      <i>純金に大粒のダイヤをあしらった「殿堂記念リング」</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/7d/d3/7dd33cdf99f292768693ba0d60a6f57e9a0e76ffdf86e2a18821113b1b155936.jpg">&#10;      <i>純金に大粒のダイヤをあしらった「殿堂記念リング」</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Dawrin は《冒涜する者､夜目/Nighteyes the Desecrator》を連続で召喚し、ビートダウンを仕掛けるが、Alan はペアの《最後の喘ぎ/Last Gasp》でこれを退け、続く《ロクソドンの教主/Loxodon Hierarch》にも《処刑/Execute》と完璧な対処を。
 
@@ -563,7 +563,7 @@ Alan が取った手段はこうだった。《差し戻し/Remand》を使い�
 
 そう、４マナ残して《嵐の目/Eye of the Storm》を設置するまでの。
 
-![](http://www.wizards.com/sideboard/images/worlds05/r2_fan.jpg)
+![](https://i.ormos.uk/61/e3/61e3b5ea62d09d05779445341c62bb08158130b164e9e3bb4b60311315d3cb21.jpg)
 
 Darwin は困惑した表情を浮かべながら、アンタップする。何だ、何が起きるんだ。Alan がわざわざここまで耐えた以上、きっと《帰化/Naturalize》一枚では終わらない何かしらの仕掛けが内包されているはずだ。
 
@@ -581,7 +581,7 @@ Darwin 大混乱。え、何、どうすれば、どうなるの。ちょっと�
 
 Darwin を最も混乱させていた原因の最も大きな理由は、Alan に残されたアンタップしている１枚の土地だ。もし、そこから何か呪文を唱えられるならば、Darwin が対抗手段を唱えたとしても、それを《差し戻し/Remand》つきの一連コピーで封じ込めてしまう。
 
-![](http://www.wizards.com/sideboard/images/worlds05/r2_kastle.jpg)
+![](https://i.ormos.uk/eb/8e/eb8eee30a35a3ab5b68b4166d47d1986ca162aa30acc1e8f8c19c5c2079b8ad2.jpg)
 
 しばしの混乱の後、Darwin は理解した。なるほど、何かあったらそれはそれだ。構造からいって、これはマナが増えれば増えるほど悪化するわけで、今この場で処理が無理ならば、きっとこの後も無理なのだと。それは、デッキのソーサリー・インスタント比率を考えればわかる。Darwin は《帰化/Naturalize》を《嵐の目/Eye of the Storm》に唱えた。コピーが次々と作成される。
 

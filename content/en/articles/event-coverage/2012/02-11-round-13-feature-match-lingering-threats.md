@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_12)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_12)
 
   
 [Christian Calcano  
@@ -73,7 +73,7 @@ Jon Finkel
 Shouta Yasooka  
 (Blue-Black Control)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_14)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_14)
 
   
 [Jason Schousboe  
@@ -86,7 +86,7 @@ Shouta Yasooka
 
 "Howdy, I'm Jon," smiled Jon Finkel as he approached the feature match area to play against Shouta Yasooka of Japan. Yasooka beamed back, and introduced himself with a handshake. It was a comparatively lo-fi meeting considering that Finkel is one of the consensus best players ever to have played *Magic*, and Yasooka is a former Player of the Year himself, known for playing innovative control decks at the very highest level, something he had been doing throughout this Pro Tour.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r13_finkel_vs_yasooka.jpg)
+![](https://i.ormos.uk/c3/1c/c31c2ae64f84607ca0b6a2e6b2cbef523757e9509a3f7651e8445761f7b6b64a.jpg)
 
 *Finkel and Yasooka exchange pleasant and humble formalities.*
 
@@ -100,7 +100,7 @@ The next play of the game was the same [Gitaxian Probe](https://web.archive.org/
 
 Finkel cast a [Phantasmal Image](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image) to get another [Drogskol Captain](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Captain), and [Divine Offering](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Offering) to take out [Spellskite](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite), before attacking [Liliana](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana) to finish her off. Yasooka simply kept playing land, and went for it with [Bloodline Keeper](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodline+Keeper). There was a [Vapor Snag](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) for the big vampire, and [Revoke Existence](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revoke+Existence) to ensure that [Ratchet Bomb](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb) did not pose an undue threat.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r13_finkel.jpg)
+![](https://i.ormos.uk/16/0a/160a3ae602359c9e22bb0706d4a19f584080d08eb32de0bb686bcd86cdca7f49.jpg)
 
 *Finkel, calmly and casually ridding himself of all the things.*
 
@@ -112,7 +112,7 @@ Jon Finkel 1, Shouta Yasooka 0
 
 Yasooka was in the play for the second game, and he used a [Despise](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Despise) to take a [Delver of Secrets](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) from Finkel's hand. He had a [Go for the Throat](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Go+for+the+Throat) ready for a second one, and a [Spellskite](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) to follow up. [Lingering Souls](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) from Finkel made a couple of [Spirit](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit) tokens, and Yasooka passed without a fourth land drop, which must have felt good for Finkel. Yasooka had just one [Swamp](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and two [Island](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s, meaning he could not do anything of substance as Finkel flashed back [Lingering Souls](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) and built up a force, along with a [Divine Offering](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Offering) on [Spellskite](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r13_yasooka.jpg)
+![](https://i.ormos.uk/f2/56/f2567ff1ee923133008ebbfef65223d13fded7de6331751ed16a5d2c3dfcccee.jpg)
 
 *Yasooka's control deck struggles to cough up the lands he needs.*
 

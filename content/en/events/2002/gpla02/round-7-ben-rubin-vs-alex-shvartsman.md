@@ -181,7 +181,7 @@ render_recovery:
   - Wirewood Elf
   occurrences: 217
 ---
-![](http://www.wizards.com/sideboard/images/gpla02/962.jpg)
+![](https://i.ormos.uk/de/fa/defad9abc0c5effe4290bde4ca7059e1dfe28ccaa546da1db51e39005ce206d2.jpg)
 
 Largely regarded as the current best drafter in the U.S., “J.T. Money” Neil Reeves didn’t seem exactly optimistic about his chances against Psychatog deck innovator Noah Weil. “Don’t embarrass me too much”, pleaded Neil in a southern twang. 
 
@@ -215,7 +215,7 @@ Alex seemed content with his current deck configuration, shuffling up in anticip
 
 ### Game two:
 
-![](http://www.wizards.com/sideboard/images/gpla02/961.jpg)
+![](https://i.ormos.uk/4c/b5/4cb5896d348df16efdcd82fef794d0adc53fdd8204b743ac3fa3e421e90da7d2.jpg)
 
 Rubin started the game by playing a tapped Forgotten Cave, and let his sideboarding be known with a third turn play of Forest/morph creature. Alex, by contrast, went on full defense with a combination of turn two Battlefield Medic, turn three Daru Healer. Rubin’s hand contained Centaur Glade (which would likely be a win given the pace of the last game), but lacked a second Forest to cast the enchantment. Instead he settled for a Wellwisher.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 969352e30fbb7e0c11bc951d3ac8759ff5f9824947891bc81ee8d90c799f29d8
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphir03/a987.jpg)
+![](https://i.ormos.uk/ce/bb/cebb13feceae779d8e3ca82afe809d06e742123f36b71f3ac5b71d1bbfb5f14d.jpg)
 
 Everyone knows Jin Okamoto, the Last Emperor of Asia. After coming so close to a Pro Tour Top 8 at both Worlds 2001 and Pro Tour – San Diego 2002, he's become the safe money to be the next Japanese player to crack into the Promised Land. Of course, at Grand Prix he's always in danger of just running away with the whole thing. This time around Okamoto is banking his hopes on Angry Hermit Part II, the Dutch reanimation monstrosity. He's in for a tough match against Grand Prix – Sapporo Champion Shinichi Kumagai, running blue-green madness, the same deck that served him so well at that Block Constructed Grand Prix. 
 
@@ -60,7 +60,7 @@ Okamoto 1 – Kumagai 0
 
 ### Game 2
 
-![Exhume](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exhume)
+![Exhume](https://i.ormos.uk/69/94/6994c1dfedc7f80346743def6ccac8967f01770ef68f8bd4cbaa9890be9d2583.jpg)
 
 Okamoto's opening grip was dicey, but he chose to keep. A second land off the top validated his decision, enabling a first-turn [Hermit Druid](https://web.archive.org/web/20030124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid). Kumagai's island had nothing to say about it. He untapped and made [Basking Rootwalla](https://web.archive.org/web/20030124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla), not the most threatening of openers.
 

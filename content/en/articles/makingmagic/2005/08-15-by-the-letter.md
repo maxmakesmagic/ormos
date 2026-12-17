@@ -275,7 +275,7 @@ Here's a similar letter with a little more focused message:
 > 
 > --Jason Ross
 
-![Counterspell](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)
+![Counterspell](https://i.ormos.uk/be/e2/bee221747817537867b2c0273a776d682d82a6f07225ffe9b67fb36bcd98107b.jpg)
 
 Jason,
 

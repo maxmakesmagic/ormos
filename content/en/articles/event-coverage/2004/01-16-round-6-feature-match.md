@@ -44,7 +44,7 @@ archive_source:
   sha256: 1fdd3ea5ae8bf25bff47f181b7cc4f303efa8125d981a063c85f6e6fe6025336
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm10_1.jpg)
+![](https://i.ormos.uk/48/4d/484dbf535c5f080a33ba7fbe0aa4c6127609856fb57d38af30864e1b1a671e8a.jpg)
 
 Gary started off immediately with, "I'd be happy if you'd begin this feature match by saying that my opponent was once suspended for six months, because the rest of it's going to be him tearing me a new (bleep)." This was followed by the usual reminiscing about Bob's wife providing cookies, to which Bob replied, "Cookies didn't make it out of the hotel this time. Just me, Dave, and Neil sitting around the hotel room, eating brownies."
 
@@ -62,7 +62,7 @@ Gary played [Pyrite Spellbomb](https://web.archive.org/web/20040116000000/https:
 
 Wise summoned a [Soldier Replica](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+Replica) with the game looking stabilized. It traded with the [Silver Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr) and Bob passed the turn back with a lot of lands in play. Gary played [Skyhunter Cub](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub), and when Bob again failed to do anything, attacked for two. He added [Fireshrieker](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireshrieker). Bob untapped and played a seven mana 3/3 [Broodstar](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodstar), then equipped it, but it was promptly [Arrest](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest)ed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm10_2.jpg)
+![](https://i.ormos.uk/01/02/01020e5d3ad7d1ab9e79c7ffcb4a6396c6891694e4652cf57c5a9601a092fb3c.jpg)
 
 Still with only four lands, Gary attacked yet again for two and played [Spikeshot Goblin](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin). The turn after that he put [Fireshrieker](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireshrieker) on [Skyhunter Cub](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) and attacked for six, holding [Electrostatic Bolt](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt) as well as a number of more expensive spells like [Triskelion](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion). Bob cycled through an Aether Spellbomb, looking for anything, and then [Neurok Familiar](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Familiar)‘d into a second Aether Spellbomb.
 
@@ -82,7 +82,7 @@ Gary played and sacrificed [Pyrite Spellbomb](https://web.archive.org/web/200401
 
 Finally Bob found a [Goblin War Wagon](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+War+Wagon). Gary blew it up with [Viridian Shaman](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) and attacked for another point. Maher, calling for [Barter in Blood](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood) off the top, instead drew a [Swamp](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp). He was holding a useless [Domineer](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer), [Terror](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) and another land. Gary added [Skyhunter Cub](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm10_3.jpg)
+![](https://i.ormos.uk/17/45/1745c54dc1fddbfc6d3eb2dbcc6da3823d4265fa5b172791d9b7b6cf82e48587.jpg)
 
 Bob drew and played [Silver Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr). [Skyhunter Cub](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) died to [Terror](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror), but the Viridan Shaman got through. On Maher's side, the hits kept coming: [Iron Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr) arrived to shore up the defenses.
 

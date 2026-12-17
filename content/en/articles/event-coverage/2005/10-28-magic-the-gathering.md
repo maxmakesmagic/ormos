@@ -104,7 +104,7 @@ We tried to obtain comments from Osyp Lebedowicz, but rumor has it that he's a b
 *by Ted Knutson*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/blog_kenji.jpg)*Tsumura can practically book a spot in the Top 8 at Constructed events.*
+![](https://i.ormos.uk/6f/50/6f50576454032705471e0d815d620a81121f3a41102ea7795a809d2d0eada6fe.jpg)*Tsumura can practically book a spot in the Top 8 at Constructed events.*
 
 The Japanese have officially gone Godzilla on the Pro Tour, leveling opponents as if they were mere skyscrapers dotting the Tokyo skyline. As we have mentioned previously, success has bred greater interest in the game among Japanese pros and attendance for them has increased at each successive Pro Tour. This weekend they sent an astounding 47 players to Los Angeles, and perhaps more incredibly, 57 percent of them qualified for Day Two. What's interesting though is that of the Top 24 players in the round 10 standings, only three are Japanese, meaning they still have a bunch of players battling, but few of them are near the top of the standings right now.
 
@@ -119,9 +119,9 @@ Fujita is one of the elder statesmen of Japanese **Magic**, though as you can se
   
 ![](https://i.ormos.uk/79/23/7923165b3df9b20651015ba278100de5f362e0f59a5d842639f85126ff5c3ccc.jpg)*Even this mighty armored walker from the Duelmasters North American Championships may not be enough to stop the Japanese.*  
 ![](https://i.ormos.uk/cc/0c/cc0ca501af4009ea026c7e0ec80bdc5074a187b3467039c30ab9ae6396feff45.jpg)*The legendary Go Anan - actually here designing actual decks.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/b_pj5.jpg)*Hiding from the camera are artists Thomas Baxa, Terese Nielsen, and Pete Venters.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/b_pj9.jpg)*Yes, that's a Stormscape Apprentice in play. Pierre Canali's Crazy Pedro deck has some interesting cards choices, that's for sure.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/b_pj10.jpg)*A Sponsor's Exemption got Dave Williams to the Pro Tour, but his play skill was what put him into Day Two.*  
+![](https://i.ormos.uk/06/db/06dbd9c19dcc06db5506059cd312281e1caef67adb88617230992ea950c200d1.jpg)*Hiding from the camera are artists Thomas Baxa, Terese Nielsen, and Pete Venters.*  
+![](https://i.ormos.uk/6c/dc/6cdc6957748ccd35119732896f80a70530ffac40f94c3b5ca52a004da328c026.jpg)*Yes, that's a Stormscape Apprentice in play. Pierre Canali's Crazy Pedro deck has some interesting cards choices, that's for sure.*  
+![](https://i.ormos.uk/bf/2c/bf2cd6098972a661cdefcb69b97ce6037811a0c5309492716458eed178151fcf.jpg)*A Sponsor's Exemption got Dave Williams to the Pro Tour, but his play skill was what put him into Day Two.*  
 
 ## Saturday, October 29: 3:11 pm - The Road to the Top, Part 1
 
@@ -140,7 +140,7 @@ We'll be revisiting this breakdown at the end of the day.
 *by Ted Knutson*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/blog_moreno.jpg)*Moreno was the No. 2 American after 14 rounds.*
+![](https://i.ormos.uk/31/62/31623e1a1b945178a03e5de56cafa05c619eb067544b49da46404b949d24eafa.jpg)*Moreno was the No. 2 American after 14 rounds.*
 
 There aren't many American "names" lurking at the top of the standings, but there are a couple of players that you might not know looking for a chance to make a name for themselves.
 
@@ -150,7 +150,7 @@ William Moreno is a 24-year-old student who is in the process of moving to New Y
 
 "Here" is apparently a very good place to be, since Moreno is now in 4th place with two rounds to go and needs at least one more win to lock up a spot in his first Top 8.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/blog_mundy.jpg)*Peebles-Mundy follows in a long line of CMU Magic stars.*
+![](https://i.ormos.uk/ba/e2/bae22858601a38220acbf15f0af1db966ca0d45b7ee9bf66c16e4c7a38f30fc0.jpg)*Peebles-Mundy follows in a long line of CMU Magic stars.*
 
 Benjamin Peebles-Mundy is one of a seemingly endless supply of **Magic** players who just happen to attend Carnegie Mellon University. This 20-year-old junior is attending his first Pro Tour after winning a slot via qualifier back in the block constructed season and finds himself in 7th with two rounds left to go, sandwiched between Antoine Ruel and Basque Separatist/London Top 8 member Arnost Zidek.
 
@@ -166,7 +166,7 @@ Peebles-Mundy said that the PT Jank deck (Red-white beats and burn) he is playin
 
 William Moreno may have earned the official nickname of "Dream Crusher" with his performance in the final round here in Los Angeles. Looking at the standings before the round, Moreno's tiebreakers looked good enough to get him into the Top 8 regardless of the outcome of his pairing against Bernardo Da Costa Cabral. However, Moreno wasn't interested in scooping, so the two men sat down to do battle, Golgari Madness against Madness Tog.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/blog_morenocabral.jpg)*Moreno, left, didn't want to leave his fate up to tiebreakers.*
+![](https://i.ormos.uk/bf/5b/bf5b49dda690590dda2fc32264d059618f38a2345690f5c5b8d06a1a7bb67068.jpg)*Moreno, left, didn't want to leave his fate up to tiebreakers.*
 
 Game 1 went to [Umezawa's Jitte](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte), which just happened to be attached to a series of creatures controlled by Moreno. Game 2 flipped right back to Da Costa Cabral. Moreno had an early [Smother](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) for Bernardo's [Wild Mongrel](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), but [Psychatog](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) followed the dog into play and then stayed there. It looked like Moreno might be able to pull things out if he got one more turn, but Da Costa Cabral made sure that wasn't happening, discarding [Wonder](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) before blockers and then trampling over Moreno's blocking [Wonder](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) with exactly enough damage to kill. [Psychatog](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) backed up by [Brawn](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brawn) is some good.
 
@@ -179,7 +179,7 @@ A late inquiry from Bernardo about a concession from Moreno was rebuffed, with t
 *by Ted Knutson*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/blog_osyp.jpg)*Osyp couldn't finagle a Top 32 finish against Dave Williams.*
+![](https://i.ormos.uk/a0/14/a0146c120fa2ff033a7dc7278f18027ca0b714eb42d89e262624400f64c71710.jpg)*Osyp couldn't finagle a Top 32 finish against Dave Williams.*
 
 *   After Round 15 I walked up to Day One leader Craig Jones, who looked to be smiling and chatting amiable with Geoffrey Siron, surely signifying a win, right? Not at all, noted Jones, who packed it in after having to mulligan to three in the final game of his match. Sadly for the Englishman, this wasn't the first time he's gotten off to a flying start and then seen his hopes for a Top 8 come crashing to the ground - it happened at Pro Tour: Tokyo as well. While Jones was telling his tale of woe, Siron put his arm around Jones and said, "Welcome to my club, my friend. After this next round, I am taking this deck and throwing it into the trash. It was so very good on Day One, but then could not win for anyone on Day Two. Then again… it may just be too hard for me to play."
 

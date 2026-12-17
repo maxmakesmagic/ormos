@@ -3459,7 +3459,7 @@ Si sono disputati tre tornei Last Chance Constructed, ognuno con in palio due qu
 
 Tradizione impone che ogni anno il campione uscente si cimenti nel feature match del primo round. Mario Pascoli, di Roma, vuole difendere il suo titolo dall’assalto del forlivese Niccolò Baldelli.
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR1-Pascoli_Baldelli.jpg)
+![](https://i.ormos.uk/04/d8/04d89abd2ad07d8a472e9f6351c626e6a315e9fe76cae6787d553be9a219b1a5.jpg)
 
 Poca azione sul board nell’inizio della prima partita. Mario sospende un Ancestral Vision e countera prima un Imperious Perfect e poi un Garruk Wildspeaker. Stessa sorte per un Chameleon Colossus spedito nel cimitero da un Remove Soul, e per un Tarmogoyf terminato da uno Spellslutter Sprite Una Treetop Village permette a Niccolo di infliggere i primi tre danni della partita, che però risulteranno ininfluenti. Come un fulmine dal cielo Pascoli chiude la gara in tre turni. Il giocatore romano per due turni successivi tappa tutte le lande dell’avversario nel mantenimento con delle Mistbind Clique, e con l’aiuto di alcune Mutavault si porta sull’1-0.
 
@@ -3478,7 +3478,7 @@ Baldelli 2 – Pascoli 1
 
 La giornata inizia con un interessante feature match tra Marco Cammilluzzi e Alessio Angeli. Il primo è un giocatore romano che negli ultimi anni è stato costantemente tra i migliori pro italiani, piazzandosi nel top4 al GP Firenze 2007 e giocando in 5 Pro Tour e un Mondiale. Alessio è presente sulla scena milanese da molti anni, nei quali si è qualificato per 6 Pro Tour e ha fatto top8 nei nazionali 2006. Si scontrano in questo primo round standard il mazzo rosso-nero pedine del Romano contro un monorosso con Demigod of Revenge.
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR1-Cammilluzzi_Angeli.jpg)
+![](https://i.ormos.uk/6b/78/6b789ad2c653b7d66f3adad52972d7dda70c87a7b51d8bfd8a99c031a99ad9b0.jpg)
 
 Il match inizia senza mulligan, e avendo vinto il lancio del dado, Marco decide di partire con un Thoughtseize, svelando la mano del suo avversario (4 terre, Mogg Fanatic, Magus of the Moon e Blood knight, che viene scartato). Scendono creature da entrambi i lati, ma il Bitterblossom al secondo turno è un’ottimo inizio per il mazzo pedine. Una Figure of Destiny si affianca a 4 montagne, un Ghitu Encampment e un Magus of the Moon mentre Marco inizia ad attaccare con le pedine di Bitterblossom, lasciando dei Fanatici, un Marsh Flitter e i suoi goblin. Il piccolo Kithkin prende la forma di un 4/4 pochi turni dopo, e quando viene affiancato da un Demigod of Revenge costringe il romano a fare un po’ di calcoli, prima di bloccare l’avatar con il suo Marsh Flitter, trasformato, terminandolo attivando Mogg Fanatic. Un altro Thoughtseize svuota la mano di Angeli, che però continua ad aggredire con un Boggart Ram-Gang, che si trovava opportunamente nascosto in cima al mazzo. Marco è ormai alle strette, le vite perse di Bitterblossom e Thoughtseize iniziano a pesare e lo Shock del suo avversario al turno successivo lo costringe a passare alla seconda partita.
 
@@ -3499,7 +3499,7 @@ Alessio Angeli 1 - Marco Cammilluzzi 2
 
     *by Andrea “Pk” Panebianco*
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR2-Giulio_Barra.jpg)
+![](https://i.ormos.uk/2d/dc/2ddcbbfe2f192b18d4257ed9331858b207c82abf700dbe496e6724141c247f4c.jpg)
 
 Per il secondo turno si affrontano due giocatori d’esperienza, anche internazionale: il napoletano Giulio Barra, che ha al suo attivo anche un Top8 a PT Valencia dello scorso anno dopo una comunque ottima carriera precedente, e il massese Matteo Bianchi, anche lui più volte PT Player e giocatore di Magic da più di dieci anni.
 
@@ -3507,13 +3507,13 @@ Entrambi tengono la mano iniziale di questo mirror match di monorosso. Primo dro
 
 Bianchi 1-0 Barra
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR2-Matteo_Bianchi.jpg)
+![](https://i.ormos.uk/49/72/49720a5590adc8a6f289ffcaa75f561ecfc42d99a07ff3b73f764a8825917b1f.jpg)
 
 Le prime schermaglie tra Mogg Fanatic servono ad aprire le ostilità e lo Stigma Laher di Matteo viene ucciso dal Murderous Redcap di Giuilo, fermato a sua volta nel beatdown da un Blood Knight del massese. Il Cavaliere viene tolto di mezzo da Dead/gone e la strada si spiana per le due creature di Giulio a cui si unisce il Ghitu Encampment, prontamente incendiato da un Incinerate. La situazione non sembra sbloccarsi, e nonostante i potenziali offensivi dei mazzi, c’è una sorta di “fase di studio” in cui Giulio attacca solo col Redcap in missione kamikaze. Matteo blocca con Figure of Destiny che viene fritto da un Puncture Blast prima di arrecare danno al piccolo goblin terrorista e preservarlo per un attacco successivo e (si spera) più efficace. Altra Figure of Destiny di Matteo che si vede costretto a difendersi, ma un Incinerate ferma il suo tentativo di blocco dall’armata goblin del suo opponent. Finalmente per lui, c’è la pescata buona, e un Demigod of Revenge si materializza sul tavolo piazzandosi in difesa del suo evocatore, ma Giulio ne sa tantissime: la seconda metà di Dead/Gone lo rimbalza al mittente e il successivo attacco porta Matteo a 7 punti vita, costringendolo ad immolare il semidio su quello topdeckato dal napoletano. Vista l’impossibilità di riprendere la partita, Matteo concede e si va alla terza.
 
 Bianchi 1-1 Barra
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR2-Bianchi_Barra.jpg)
+![](https://i.ormos.uk/56/f5/56f513e32f2f0c524a4a71246819b4c84562488789a462af733210b68a08748c.jpg)
 
 Parte in salita per Giulio il terzo match, con un mulligan, ed i primi turni non offrono emozioni,con un Blood Knight ed una Figue of Destiny per parte; Matteo però si inchioda a due lande per un turno, dando all’avversario modo di recuperare parte dello svantaggio accumulato con la carta in meno. Entrambi però si fermano un pio di turni a tre terre, ma Giulio ha più creature dalla sua parte, e la quarta terra significa di nuovo Murderous Redcap che infligge i primi danni della partita. Cinque creature contro due, con Matteo sempre fermo a tre terre e costretto a chiudersi in difesa con due Bottle Gnomes: quando un Flame Javelin però gli toglie una Figure of Destiny 4/4 le cose si mettono male: i cavalieri e i du goblin più grossi di Napoli attaccano senza ritegno, finendo stoppati dagli eroici gnomi ma lasciando il board pulito dalla parte massese. La strenua resistenza di Matteo però viene vanificata quando dal mazzo di Giulio si unisce alla festa un Demigod of Revenge che guida l’alpha strike definitivo: Matteo tende la mano e la partita finisce qui.
 
@@ -3528,7 +3528,7 @@ Bianchi 1-2 Barra
 
 Si affrontano in questo turno uno dei giocatori italiani più esperti, Luca Chiera (oltre 30 Pro Tour all’attivo, 5 top8 ai Nazionali di cui uno vinto, top8 al GP Como ‘97) di Roma, e un nuovo arrivato nella scena professionistica italiana, Matteo Morra da Mestre (2 Pro Tour con altrettanti piazzamenti in top32). Seguiremo untra match di rb token di Chiera, mentre Matteo gioca un rb aggressivo. Il veneto vince il tiro del dado e sceglie di iniziare.
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR2-Chiera_Morra.jpg)
+![](https://i.ormos.uk/9e/bb/9ebb3fa5a23a126960802d2902d798a4fb0177b006cc59c393f6f699b6d976dc.jpg)
 
 Luca mulliga la sua prima mano, ma è contento delle sei che gli arrivano. Il romano può sviluppare immediatamente il board con 3 Mogg War Marshall e un Marsh Flitter. Tutti questi segnalini goblin non durano a lungo però, perchè Matteo nel frattempo ha apparecchiato con Shadow Guildmage, 2 Boggart Ram-Gang e un Magus of the Moon. Un Siege-Gang Commander da parte del romano minaccia di rendere i token più pericolosi, ma il rischio è scongiurato grazie a un Flame Javelin. Luca si trova con una mano di solo carte nere che non può castare a causa del Magus, e quando Matteo gioca un Demigod of Revenge non riesce a trovare una soluzione in tempo.
 
@@ -3573,7 +3573,7 @@ Stefano Fiori ed Emanuele Galatioto, entrambi con due vinte, cercano la vetta de
 
 Emanuele prende un doppio mulligan e tiene le cinque successive, ma dopo aver calato una terra, salta i successivi 4 land drop. Per Stefano è un gioco da ragazzi portare a casa la prima partita, grazie a milioni di token volanti prodotti da un Bitterblossom giocato di secondo turno.
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR3-Galatioto_Fiori.jpg)
+![](https://i.ormos.uk/eb/04/eb04a5661f55d2faa303d9ddacee8ff5ef3fb146e46dcec8c1d4abb76b773e07.jpg)
 
 Emanuele parte alla grande nella seconda partita con Figure of Destiny e Stigma Lasher. che viene spedito nel cimitero da un Terror. Quando Emanuele tenta di far crescere la propria figura a 4/4, ma un secondo Terror libera il board e permette a Stefano di lanciare un Bitterblossom prima e una Razormane Masticore dopo, dimezzando i punti vita dell’avversario.Emanuele tenta di rientrare in gara con una seconda Figure of Destiny, e terminando la masticora con un Incinerate ed un Flame Javelin. Ma per Stefano la partita è in discesa. Nel mantenimento dell’avversario tappa tutte le lande con una Mistbind Clique, e nell’attacco successivo, grazie alla fata tappatrice, ad alcuni token e al potenziamento di uno Scion of Oona, infligge i danni finali che gli permettono di aggiudicarsi il match.
 
@@ -3588,7 +3588,7 @@ Galatioto 0 – Fiori 2
 
 Il terzo turno iniza tra le risate con i due giocatori che si presentano al tavolo ridendo e scherzando tra di loro. Davide “Bramba” Brambilla di Lecco gioca il mazzo storm monorosso, mentre Norberto Giusti di Bologna l’innovativo Primalclux Aggro (monoverde con Magus of the Vine). Entrambi giocatori sono sul 2-0, ma Giusti ancora non ha perso un game oggi.
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR3-Fiori_Brambilla.jpg)
+![](https://i.ormos.uk/76/7a/767a34d22a472f1cd7aefe68c0b37d06b6614d6f5117a3b572780753008ae2bf.jpg)
 
 Davide vince il tiro del dado, ma decide di partire con sei carte. Montagna seguita da Lotus Bloom è la partenza di Bramba, che al secondo turno carica un Molten Slagheap col mana del Magus of the Vine che Norberto aveva giocato nel suo turno. Uno shock impedisce al Magus di accellerare per il Bolognese, che sviluppa il suo board con Kitchen Finks e Chameleon Colossus. Il turno in cui il loto entra in gioco non porta alla chiusura della combo, ma al seguente Davide sospende Rift Bolt. Norberto attacca portando il suo avversario a 10 e gioca un altro Chameleon Colossus, pronto a vincere il game al prossimo turno. La mano di Brambilla non gli permette di chiudere al turno seguente, la pescata di turno porta una terra, e Manamorphose un Tarfire, anche se uccidesse un Colosso morirebbe del Treetop Village e la Mutavault di Giusti. E’ il momento di concedere e di passare alla seconda partita.
 
@@ -3605,7 +3605,7 @@ Davide Brambilla 0 - Norberto Giusti 2
 
     *by Andrea “Pk” Panebianco*
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR4-Marco_Santopadre.jpg)
+![](https://i.ormos.uk/2f/50/2f500aeafbb31749c2e1c0354d97d25e08bb6cf9487711b620f3e83b0bd921c7.jpg)
 
 Al 4° turno si affrontano il pisano Marco Santopadre e il padrone di casa riminese Stefano Rampini. Sfida tra un monorosso classico, preponderante in questo nazionale e...un altro monorosso...
 
@@ -3616,7 +3616,7 @@ Mulligan per entrambi, e se Marco tiene dopo un tentennamento, Stefano sembra pi
 
 Santopadre 1-0 Rampini
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR4-Stefano_Rampini.jpg)PK “Finora ho coverato solo mirror di monored...”  
+![](https://i.ormos.uk/fc/ea/fcea979c11ab7b21f5cae6c10b09d9b4041a1fa0aa39d37927a24356b9a8eaad.jpg)PK “Finora ho coverato solo mirror di monored...”  
 Voce dal pubblico “Si vede che hanno lavorato molto per bilanciare i colori...”
 
 Niente mulligan stavolta, e Magus of the Scroll di primo per Stefano che al terzo turno gioca Boggart Ram-Gang e prova a menare le mani, vedendo i goblin arieti bruciati vivi da Incinerate. Per qualche turno non succede un granché e il Magus ha buon gioco per rosicchiare qualche danno, un Blood Knight viene fritto da Incinerate e così un Ghitu Encampment toscano viene raso al suolo da un singolo Mogg Fanatic. Stefano ha risposte per tutto quanto, sembra, ed un altro Ghitu Encampment viene fatto fuori senza pietà. Qualcosa di più solido arriva un turno dopo con Ashenmoor Gouger e un’altra Figure of Destiny ma Stefano continua a sparare direttamente all’avversario prima di calare Blood Knight e arroccarsi in difesa, coperto da un altro Incinerate: sul ‘passo’ di Marco dopo l’attacco, è sufficiente un altro Flame Javelin per mettere a segno il punto del pareggio.
@@ -3627,7 +3627,7 @@ Marco “Ho sperato ne avessi solo un paio...”
  Stefano “No, ero bello carico di botti”  
  PK “Manca solo che arrivino gli ispettori ONU per controllare le armi di distruzione di massa...”
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR4-Santopadre_Rampini.jpg)
+![](https://i.ormos.uk/2c/44/2c44dd2b64c0021a79a7b15f684aa731694991e31f1004f21e939180d2a81d3d.jpg)
 
 Il terzo match parte con un doppio mulligan del pisano...
 
@@ -3647,7 +3647,7 @@ Santopadre 1-2 Rampini
 
 Ultimo incontro di standard della giornata prima dei quattro round di booster draft. A sfidarsi per chiudere a quota 12 punti sono Marco Benifei e Francesco Pini.
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR4-Benifei_Pini.jpg)
+![](https://i.ormos.uk/99/3c/993c576d0e853958466fb70583fddcb1b59a95efb938024bedfab511633e9735.jpg)
 
 Marco parte all’arrembaggio con un Mogg Fanatic e una Figure of Destiny, che Francesco fronteggia con un Llanowar Elves e un Talara’s Battallion, terminata da un Incinerate. Marco continua a pressare con una seconda Figure of Destinity ed un Boggart Ram Gang, che muore assieme ad un Treetop Village. Pini prova a fermare le minacce dell’avversario, mettendo blocchi su blocchi, ma non c’è alcun verso che questi rimangano sul tavolo, perché vengono sistematicamente uccisi con precisione da serial killer dagli spari dell’avversario. Pochi attacchi dopo, infatti, Marco si porta sull’1 a 0.
 
@@ -3661,7 +3661,7 @@ Benifei 1 – Pini 2
 
     *by Andrea "Pk" Panebianco*
 
-![](http://www.wizards.com/sideboard/images/itnat08/Marco_Camilluzzi.jpg)
+![](https://i.ormos.uk/f2/4d/f24d3a5e48372e3d59ff984d2f27a958870f201a1b816973062d0c0f1162db5f.jpg)
 
 arco Camilluzzi, l'uomo che fa Top8 ad ogni PTQ finché non si qualifica, è il giocatore da battere al tavolo 3, comprendente anche Davide Brambilla, Marco Bianchi, Dario Parazzoli, Marco Benifei, Gianmaria Ruggiu, Francesco Gazzani e Giovanni Sponza.
 
@@ -3708,7 +3708,7 @@ Marco apre subito una busta piuttosto mediocre in cui spicca una bella rara: Wyd
     10.  Kindled Fury
     11.  pick off color
 
-![](http://www.wizards.com/sideboard/images/itnat08/Pod-3.jpg)
+![](https://i.ormos.uk/48/0d/480d35d71645d14beeecc36661754bba86cf94ab921e99d99f12caa0fab00582.jpg)
 
 Marco si dichiara soddisfatto del mazzo, anche se le buste potevano essere più generose come rare e non comuni aperte, pick di solito molto avanzate che danno dei filler, hanno trovaato posto nel maindeck in quanto buone carte per questo mazzo. Messo di fronte alla scelta di switchare sul verde per un Fertile Ground arrivato di terza pick, Marco ha preferito appoggiarsi ai Boggart perché "Goblin è sottodraftato in questo formato e c'erano più possibilità di fare un ottimo mazzo. Sono contento di quello che è satato fuori". Vediamo se i fatti gli daranno ragione in questi quattro turni.
 
@@ -3719,7 +3719,7 @@ Marco si dichiara soddisfatto del mazzo, anche se le buste potevano essere più 
 
     *by Andrea ‘Vitello’ Vitali*
 
-![](http://www.wizards.com/sideboard/images/itnat08/draft-fiori.jpg)
+![](https://i.ormos.uk/9f/ea/9fea70cad342803e30479e913cc2dca71f4cf5d5946f65abac3478420c08a444.jpg)
 
 Il pacchetto di Lorwyn di Stefano presenta due carte interessanti Pestermite e Final Revels. La Fatina la spunta. Nel secondo non c'è esitazione nel prendere un Silvergill Douser. Come terzo pick Glen Endra Pranksters su Spellslutter Sprite. Poi il blu finisce e allora si deve cambiar colore. Il quarto pacchetto non contiene molto di entusiasmante a parte una Vivid Marsh. Ma il quinto offre una soluzione nel rosso con un Changeling Berserk. Finalmente una rimozione nella forma di Weed Strangle, a cui seguono Familiar's Rouse, Giant Harbringer, Crash Underfoot e fuffa varia.
 
@@ -3736,7 +3736,7 @@ Alla fine del draft Fiori è soddisfatto per quello che è riuscito a costruire.
 
     *by Bruno Panara*
 
-![](http://www.wizards.com/sideboard/images/itnat08/draft-nesi-1.jpg)
+![](https://i.ormos.uk/c7/c2/c7c23c846bac619a7260eb2a6b732c7d363b2823c206bf8de6a841b29cba401f.jpg)
 
 Seguiamo il draft di Eugenio Nesi, giocatore milanese che ha chiuso imbattuto la frazione standard della giornata.
 
@@ -3788,7 +3788,7 @@ Pack 3 - Morningtide
 11.  Festercreep (Negate, Bosk Banneret)
 12.  Warren Weirding (Research the Deep)
 
-![](http://www.wizards.com/sideboard/images/itnat08/draft-nesi-2.jpg)
+![](https://i.ormos.uk/db/8e/db8efbdc6e775e056b7923265aef7fe4d052f014e0240fc223b2773bf4e8baad.jpg)
 
 Alla fine del deckbuilding Eugenio non è soddisfatto: "Posso vincere solo con Sygg. Il draft era partito bene, poi quando ho visto Sygg sesto pick e dopo ancora Douser ero contento, bianco blu tritoni è la mia combinazione preferita in questo formato. Purtroppo poi sarà successo qualcosa dall'altra parte del tavolo e le carte non sono più arrivate. Il mio mazzo è mediocre, spero di riuscire a farci almeno 2-1-1".
 
@@ -3799,7 +3799,7 @@ Alla fine del deckbuilding Eugenio non è soddisfatto: "Posso vincere solo con S
 
     *by Andrea ‘ Vitello’ Vitali*
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR5-Neri_Giusti-1.jpg)
+![](https://i.ormos.uk/f6/44/f644843119be5ee0557b8e4c1e7f340331b45d4250a59aafdd8f2b0ed14f41b5.jpg)
 
 Sfida interessante quella tra Norberto Giusti, noto giocatore di lungo corso, e Riccardo Neri, emergente anche nel panorama internazionale.
 
@@ -3807,7 +3807,7 @@ Silvergill Banneret di secondo e Waterspout Weavers grazie ad un Springleaf Drum
 
   
   
-![](http://www.wizards.com/sideboard/images/itnat08/FMR5-Neri_Giusti-2.jpg)
+![](https://i.ormos.uk/73/f0/73f09839900f8c78d91d403cf606abf4a29120076d7f78f492daa6b2ac8ef095.jpg)
 
 Woodland Changeling e Battle Wandoak.per Riccardo. Stonybroke Banneret per Norberto. Inizio lento quello della terza partita. Quando Norberto prova a rompere gli equilibri con un gigante Spaccapietre, Riccardo lo spedisce nel cimitero con un Eyeblight Ending. Sara’ l’ultima giocata di Giusti, che per la seconda partita consecutiva è costretto ad arrendersi al mazzo, che lo beffa fornendogli solo terre, senza dargli la possibilita’ di difendersi dalle creature di Riccardo
 
@@ -3838,7 +3838,7 @@ Eugenio Nesi 0 - Giuseppe Messina 2
 
     *by Andrea "Pk" Panebianco*
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR6-Lippi_Rampini.jpg)
+![](https://i.ormos.uk/bb/00/bb00efaf2e02581e791e6ff18d51862a6b9ea1c2f5420de080b850cef12d08ca.jpg)
 
 Altro feature match per Stefano Rampini, stavolta col massese Alessandro Lippi, Stefano vince il tiro di dado e decide di iniziare. Subito però un mulligan per il giocatore di casa che si inchioda subito a due terre, mentre il Judge of Corrents di Alessandro comincia a rosicchiare punti vita, seguito da Stonybrook Schoolmaster e Veteran of the Depths. Quinto turno e ancora niente terre per Stefano che decide di accorciare l'agonia di un match in salita ripida e ammucchia dopo meno di tre minuti.
 
@@ -3846,13 +3846,13 @@ Rampini 0-1 Lippi
 
   
   
-![](http://www.wizards.com/sideboard/images/itnat08/FMR6-Stefano_Rampini.jpg)
+![](https://i.ormos.uk/4b/3a/4b3a1d5e4802f289c6ea32b0ecace75d0ae1a4f7d82fcfb99810d85c279f5203.jpg)
 
 Stavolta Stefano parte con le terre e mette di terzo un Stinkdrinker Daredevil, seguito da War-Spike Changeling, alla quale Alessandro risponde con Guaritore Kithkin e Streambed Aquitects. Crescono però le fila del riminese, che mette giù Paperfin Rascal, Adder-Staff Boggrt e Mulldrifter in rapida sequenza, mentre Alessandro si difende con le unghie, i denti ed un Coordinated Barrage che frigge il changeling rosso dell'avversario: il blocco successivo a due del Kithkin e di un token di Summon the School viene nullificato dall'uso di Wings of Velis-Vel e per Alessandro la partita si mette in salita.La situazione si stalla leggermente quando una Ethereal Whiskergill vuol mettere un freno al beatdown del pesce volante di Stefano, ma così non è: nonostante Alessandro dica di temere qualche scherzetto, non si fida a bloccare e scende a 8 punti vita, menando a sua volta col 4/3 cercando di rientrare in damage race. L'asso nella manica di Stefano si rivela essere la produzione di mana di Soulbright Flamekin che gli permette di mettere in gioco Fallowsage e di sparare con Consuming bonfire portando a 4 Alessandro col successivo attacco. Topdeckata magistrale del massese che gioca Final Revels e pulisce il tavolo, cercando di vincere con la Branchia nei successivi tre turni; ma un tritone 3/3 diventa 4/4 con la Wings of Velis-Vel che appare nelle mani del riminese e porta il match in parità.
 
 Rampini 1-1 Lippi
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR6-Alessandro_Lippi.jpg)
+![](https://i.ormos.uk/41/9c/419c4270ad352587a5f26dcdafef49e8212653b2e32e0fd7347ce57d36058107.jpg)
 
 Subito drop a due per Alessandro con un Judge of Corrents, seguito da Stonybrook Schoolmaster e da Steambed Aquitects e per Stefano c'è subito da inseguire: War-Spike Changeling e Blind-Spot Giant mettono i paletti in difesa, ma Alessandro casta summon the School e attacca senza pietà. Mulldrifter della vita per Stefano ma la combo dei tritoni si mette in moto, regalando 4 punti vita ad Alessandro mentre la forte sorcery bianca torna tra le sue manone, rendendo veramente indispensabile l'arrivo di Thundercloud Shaman, e un Inkfathom Divers viene giocato per rivelarlo nelle successive 4 carte e poter resettare il board del massese...niente da fare perchè tutto quello che il riminese può fare è cercare di ribaltare la damage race con le sue creature più grosse, e sparando sugli Aquitetti con Rivals' Duel immolando il gigante cieco. Arrivano i token tritone a schiaffeggiare Stefano che scende a 4 in serio pericolo di vita, ed allora la decisione è quella di non offendere ma di calare un altro gigante 4/3 e uno Stonybrook Banneret per tentare di temporeggiare e trovare magari un varco nelle difese avversarie, ma Summon the School è un vero disastro quando si mette in moto e i token diventano i breve tempo troppi per poterli bloccare tutti. Finisce quindi con la vittoria di Lippi e di una mano iniziale veramente sgravata.
 
@@ -3865,7 +3865,7 @@ Rampini 1-2 Lippi
 Scontro tra due giocatori storici di Magic Italiani, entrambi con anni di esperienza di gioco a livello professionale. Giulio Barra da Napoli ha cominciato la stagione con un fantastico piazzamento in top4 al PT Valencia. Intini è un giocatore barese di lunga data.  
  La sfida inizia all'insegna degli scherzi di due vecchi amici, Giulio insiste per giocare la partita con il suo mazzo Standard, perchè il suo draft è troppo brutto; Giovanni è quasi convinto, ma alla fine decide di voler giocare contro il mazzo giusto: "Oggi è il mio compleanno dammi almeno una possibilità di vincere, con te perdo sempre!". Dopo una sfida di lancio del dado acrobatico è Barra a decidere di andare per primo.
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR6-barra_intini-1.jpg)Giulio è subito aggressivo con Goldmeadow Harrier, Kinsbaile Skirmisher e Springjack Knight. Purtroppo Giovanni salta il terzo land drop, e quando ci arriva può calare solo Stonybrooke Schoolmaster. Giulio gioca Shinwend, mentre rivela dalla cima del mazzo Kithkin Harbinger col clash del suo cavaliere, mentre Giovanni è fermo a tre terre. Il barese tenta di contenere l'attacco dell'avversario utilizzando Wings of Velis Vel per tradare con Springjack Knight, ma Giulio non è d'accordo e lo protegge con Redeem the Lost. Al turno seguente l'Harbinger trova un Wizened Cenn, e mentre l'attacco del napoletano viene indebolito dallo Stream of Unconciousness di Intini, quest'ultimo di ritrova a dover giocare il suo turno con 3 vite.  
+![](https://i.ormos.uk/c5/15/c515c951527219c5187ca2bf6681dea588c3f437271d7c484350bb77b846a501.jpg)Giulio è subito aggressivo con Goldmeadow Harrier, Kinsbaile Skirmisher e Springjack Knight. Purtroppo Giovanni salta il terzo land drop, e quando ci arriva può calare solo Stonybrooke Schoolmaster. Giulio gioca Shinwend, mentre rivela dalla cima del mazzo Kithkin Harbinger col clash del suo cavaliere, mentre Giovanni è fermo a tre terre. Il barese tenta di contenere l'attacco dell'avversario utilizzando Wings of Velis Vel per tradare con Springjack Knight, ma Giulio non è d'accordo e lo protegge con Redeem the Lost. Al turno seguente l'Harbinger trova un Wizened Cenn, e mentre l'attacco del napoletano viene indebolito dallo Stream of Unconciousness di Intini, quest'ultimo di ritrova a dover giocare il suo turno con 3 vite.  
  Alla fine del turno dell'avversario entra Sentinels of Glen Elendra, che si affianca a Paperfin Rascal, ma l'inferiorità numerica delle creature di Giovanni non gli hanno permesso di sopravvivere il turno.
 
 Giulio Barra 1 - Giovanni Intini 0
@@ -3888,7 +3888,7 @@ Alvisi vince il sorteggio e parte con Kinsbaile Skirmisher e poi Goldmeadow Harr
 
 Manuel Alvisi 1 - Patrizio Golia 0
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR7-Alvisi_Golia.jpg)Mulligan a 5 per Golia che parte con Burrenton Forge-Tender. Kinsbaile Skirmisher è la risposta di Manuel, che cala anche Goatnapper per difendersi dal Tender e Inner-flame Igniter. Triclopean Sight incanta l'elementale, che dopo aver attaccato viene affiancato da Kithkin Zephyrnaut. Il riminese può sono giocare un Sunflare Shaman, e scende a 12 dopo l'attacco. Si rivede il trick Spitebellows + Graceful Repriece, che elimina la creatura più grossa dell'avversario, che a questo punto può solo castare Militia's Pride.  
+![](https://i.ormos.uk/71/25/71255d42a70b11d9cd2014302174b7268a9b34c0751871576a45bca22037dcdc.jpg)Mulligan a 5 per Golia che parte con Burrenton Forge-Tender. Kinsbaile Skirmisher è la risposta di Manuel, che cala anche Goatnapper per difendersi dal Tender e Inner-flame Igniter. Triclopean Sight incanta l'elementale, che dopo aver attaccato viene affiancato da Kithkin Zephyrnaut. Il riminese può sono giocare un Sunflare Shaman, e scende a 12 dopo l'attacco. Si rivede il trick Spitebellows + Graceful Repriece, che elimina la creatura più grossa dell'avversario, che a questo punto può solo castare Militia's Pride.  
 Giant Harbinger trova Brion Stoutarm, e dopo due Giant's Ire Patrizio si trova in una situazione critica. Un paio di attivazioni di Brion e Manuel si porta sul 6-1.
 
 Manuel "Giant's Ire" Alvisi 2 - Patrizio Golia 0
@@ -3901,7 +3901,7 @@ Nel settimo round si sfidano due "vicini" di casa: Paolo Vizzari from Biella con
 
 Marco "Aha! Hai preso Buffon...quello che para tutto..." si gira verso di me e "Scrivi: sono ufficialmente morto..."
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR7-Castellano-vs-Vizzari.jpg)
+![](https://i.ormos.uk/13/e0/13e0d57d5bc7b788794752dc03066e3a411ae935a7087f05c46512dfb73c4eba.jpg)
 
 L'orda di Kithkin si rivela praticamente inarrestabile, Sdegno del Branco abbatte un Changeling Hero di Marco e spiana la strada ad un attacco senza quartiere che si risolve sì, con la morte del 5/5 (stoppato con un 1/1 pompato da Swell of Courage), ma con la discesa a 3 punti vita di Marco che pesca e concede.
 
@@ -3921,7 +3921,7 @@ Vizzari 2-0 Castellano
 Marco Cammilluzzi si presenta col suo rosso-nero goblin per sfidare il vecchio giocatore milanese Dario "Sbiru" Parazzoli (3 volte top8 ai Nazionali, e quasi venti qualificazioni ai Pro Tour). I giocatori si prendono in giro, dicendosi stanchi alla fine di questa lunga giornata e offrendosi l'un l'altro la patta intezionale.  
  Alla fine si comincia a giocare con Dario che vince il tiro del dado.
 
-![](http://www.wizards.com/sideboard/images/itnat08/FMR8-cammilluzzi_parazzoli.jpg)
+![](https://i.ormos.uk/a2/3a/a23a3a73b15f268da41f8a570601753357b8a5a3ce1c9d3bfaee1ef21fa1a9c9.jpg)
 
 Sbiru mostra immediatamente i suoi colori, calando pianura, isola e Judge of Currents, dopo un paio di turni arrivano anche Sentinels of Glen Elendra e Paperfin Rascal, che clashando rivela un utile Mulldrifter, che aiuterà il suo controllore a trovare il secondo mana blu di cui necessita. Nel frattempo però anche Marco cala le sue creature: Goatnapper, Caterwauling Boggart e uno Stenchskipper. Il primo attacco dell'elementale viene sminuito da uno Stream of Unconsciousness, ma il secondo Judge of Currents non ha per Dario lo stesso impatto sul board dello Spitebellows del suo avversario. Finalmente arriva il Mulldrifter, che porta con se l'isola, ma pur avendo meno vite del milanese (9 a 14), Marco decide di attaccare con i suoi elementali. Lo Spitebellows si porta via tutte le creature blu dell'avversario, lasciandolo con due Judge of Currents a Fronteggiare i Goblin e lo Stenchskipper, a cui si unisce anche un Tar Pitcher.
 
@@ -3964,17 +3964,17 @@ Puoti 2-1 Nesi
 
 Quale carta di Eventide ha avuto più impatto sul formato standard secondo te?
 
-![](http://www.wizards.com/sideboard/images/itnat08/Quick-Interview-1-Lippi.jpg)
+![](https://i.ormos.uk/ce/af/ceaf4a373a4572046bf640ee1a14c6e3d20055a33c04cda561a6c978fba39f07.jpg)
 
   
 **Alessandro Lippi** "Secondo me Figure of Destiny. E' il drop a 1 che tanto serviva al monorosso."
 
-![](http://www.wizards.com/sideboard/images/itnat08/Quick-Interview-1-Besso.jpg)
+![](https://i.ormos.uk/5d/87/5d87c7ff6ed2821f7f6301bc6399b518ad3b85546cb7d40ca4abaa75f3335612.jpg)
 
   
 **David Besso** "Stigma Lasher, perchè è fastidiosa per quei mazzi che guadagnano vite, come Reveillark e Quick'n'Toast"
 
-![](http://www.wizards.com/sideboard/images/itnat08/Quick-Interview-1-Cavaglieri.jpg)
+![](https://i.ormos.uk/6d/88/6d8835d59a87e6f51e2adc0d884ae20a168d4d33e83c72578af0f61a78ae3e53.jpg)
 
   
 **William Cavaglieri** "Figure of Destiny, è il nuovo Pouncing Jaguar"
@@ -3985,17 +3985,17 @@ Quale carta di Eventide ha avuto più impatto sul formato standard secondo te?
 
 Con l'avvento di Eventide, quale pensi che sia la combinazione di colori più forte in SHM-SHM-EVE?
 
-![](http://www.wizards.com/sideboard/images/itnat08/Quick-Interview-2-Castellano.jpg)
+![](https://i.ormos.uk/f2/25/f225b253fd9286e8ff844e7b3c9b677f476257965056321265e07f770748a5d3.jpg)
 
   
 **Marco Castellano** "Rosso-Verde o addirittura mono-rosso. Eventide fornisce a queste combinazione una grande quantità di carti giocabili, che rendono possibile questi archetipi molto aggressivi, il che è ottimo in un formato lentino come questo."
 
-![](http://www.wizards.com/sideboard/images/itnat08/Quick-Interview-2-Parazzoli.jpg)
+![](https://i.ormos.uk/fc/45/fc454ba9694332f5121cc5568512d379520ac8f1b24407ca9cb3a0a144303ff6.jpg)
 
   
 **Dario Parazzoli** "Bianco, in qualsiasi combinazione. Il bianco è il colore con più rimozioni e più comuni forti. Il terzo pacchetto alza ancora le potenzialità di un colore che era già forte di suo."
 
-![](http://www.wizards.com/sideboard/images/itnat08/Quick-Inverview-2-Dal-Farra.jpg)
+![](https://i.ormos.uk/ec/2f/ec2f798470a7f3f4c4d2cec72190544d883238d3a459a5e465bde4032066391d.jpg)
 
   
 **Gionata Dal Farra** "Il rosso è decisamente il colore più interessante, ma è difficile rimanere monocolore. Le carte ibridi blu-rosse permettono una maggiore versatilità se si drafta per esempio rosso-verde nelle prime due bustine."

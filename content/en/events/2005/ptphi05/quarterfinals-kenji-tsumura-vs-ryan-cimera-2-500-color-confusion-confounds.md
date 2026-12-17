@@ -126,7 +126,7 @@ The pace of the third game seemed to favor Tsumura. Cimera's first threat was Ei
 
 Tsumura played another land and gave the turn back. Cimera, as expected, equipped and swung, but when Tsumura tried to bust up the party with Hideous Laughter, Cimera was ready with Indomitable Will. Tsumura accepted the pain and dispatched the legend with Horobi's Whisper while Cimera was tapped out.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/qf2_1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Cimera and Tsumura battled deep into Game 5.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/79/af/79af284ff43cf852c142b3426f48c625b912df773e9cb56a54f4895ae2bda546.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Cimera and Tsumura battled deep into Game 5.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Cimera rebounded with Kami of Ancient Law and equipped it. Tsumura took his time, Reaching again and giving Cimera another attack. He dutifully hit for six, recharging his Jitte, but made no other play. Tsumura played an expected Gifts Ungiven. He gave Cimera his pick of Cranial Extraction, Wear Away, Hero's Demise, and Time Stop. Cimera let him have the latter.
 

@@ -71,7 +71,7 @@ A Warrior En-Kor went uncountered and Carlos took three hits from it down to nin
 **Pile one:** Volcanic, Wasteland, Savannah.  
 **Pile two:** Brainstorm, Tundra.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcur01/a985.jpg)*Giacomo De Rocchi*
+![](https://i.ormos.uk/39/82/3982f63c743168e9302bd4d4c5203d697153c02ca88e0b5bbc38a4def1623095.jpg)*Giacomo De Rocchi*
 
 Jabaiano had to dig deep so he grabbed the Brainstorm. He found a Fact or Fiction and took (Morphling, and Tundra) over (Call Of The Herd, Savannah and Fact or Fiction). It was understandingly a very hard pile to split for Giacomo but he seemed very sure of his options.
 

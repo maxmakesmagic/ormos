@@ -173,7 +173,7 @@ render_recovery:
   - Rancid Earth
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptosa02/a688.jpg)　準々決勝。  
+![](https://i.ormos.uk/fd/78/fd785a43693b0d37e534685dd08e19dfb5bd5a9e868c8bcf1fcbcf20922c0f1b.jpg)　準々決勝。  
  　予選ラウンドを快調に飛ばし、いち早くベスト 8 を確定させた Olivier Ruel 。  
  　Ruel と同じくフランス出身の「Les Plas Class」のメンバー、 Nicolas Olivieri 。
 
@@ -204,7 +204,7 @@ Ruel 1 - 0 Nicolas
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a690.jpg)　先手が Nicolas に移り、初手を開くと《ダークウォーターの地下墓地/Darkwater Catacombs》が 2 枚と、沼が 1 枚で微妙な手札。  
+![](https://i.ormos.uk/a1/cf/a1cf4d7f8eb87b2e7547a17d0cf697514d58330837214e3c068d1deef9582b71.jpg)　先手が Nicolas に移り、初手を開くと《ダークウォーターの地下墓地/Darkwater Catacombs》が 2 枚と、沼が 1 枚で微妙な手札。  
  　この初手でゲームを開始すると、初手からいた《ナントゥーコの影》を 2 ターン目とは言わないが、 3 ターン目にはなんとか沼を引いて、これをキャストすることに成功。
 
 　それを Ruel は《チェイナーの布告》で除去するが、 4 ターン目に　Nicolas が出すのは《陰謀団の先手ブレイズ/Braids, Cabal Minion》。
@@ -251,7 +251,7 @@ Ruel 2 - 2 Nicolas
 
 ### Game 5
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a699.jpg)　カウントは 2 対 2 。  
+![](https://i.ormos.uk/a2/18/a21875b7c0c74f7fc3c73029721d4036327bdfef96cbece42cbb9f45906091ea.jpg)　カウントは 2 対 2 。  
  　これで決着がつく 5 本目は Ruel が先手を取る。
 
 　薄く笑いを浮かべながら、初手について少し思案する Ruel 。  

@@ -421,7 +421,7 @@ render_recovery:
 
 Stan van der Velden is a longtime Belgian **Magic** player, though it’s tough to really describe him as a pro. “You want to talk about my **Magic** career?” asked Stan. “That should be nice and awkward. I have 51 lifetime pro tour points and never had 20 at any one time. I did have 18 or 19 for about a season and a half though...” He’s also attended the last two Pro Tours by battling through qualifiers and now sits with a 6-0 record in the feature match area of the Pro Tour. Stan’s opponent is Portuguese **Magic** and poker pro Marcio Carvalho. Marcio has not only had 20 pro points at one time, but also has two Pro Tour Top 8s and 4 Grand Prix Top 8s to his name.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r7_carvalho_van%20der%20velden.jpg"><br><i>Marcio Carvalho and Stan van der Velden share a brief moment in the feature match area. </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e9/99/e999a98727a0a915eaef71df2f9fedcc73cbf5a7db786899bc8c5b0f8bb3ba3b.jpg"><br><i>Marcio Carvalho and Stan van der Velden share a brief moment in the feature match area. </i></td></tr></tbody></table>
 
 ”No Vision, Bitterblossom start, please,” requested Carvalho.
 

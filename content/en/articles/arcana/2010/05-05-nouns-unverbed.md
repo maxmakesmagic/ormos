@@ -63,7 +63,7 @@ render_recovery: []
 ---
 You're a hip, plugged-in member of the **Magic** community. You probably noticed the similarities between [Realms Uncharted](https://web.archive.org/web/20100505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Realms+Uncharted) and [Gifts Ungiven](https://web.archive.org/web/20100505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) right away.
 
-<table><tbody><tr><td><div><div><img alt="Gifts Ungiven" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gifts+Ungiven"></div></div></td><td><div><div><img alt="Realms Uncharted" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Realms+Uncharted"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Gifts Ungiven" src="https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg"></div></div></td><td><div><div><img alt="Realms Uncharted" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Realms+Uncharted"></div></div></td></tr></tbody></table>
 
 You probably also know about the 2007 holiday promo card Gifts Given.
 

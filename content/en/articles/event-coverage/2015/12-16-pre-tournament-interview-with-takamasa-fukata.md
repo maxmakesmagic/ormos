@@ -44,7 +44,7 @@ archive_source:
   sha256: 357ff153d5c90f01664ed4550899449924fa72946d56e5b3bdd2517ba3dc70a7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/friday1.jpg)*Takamasa is a Buddhist priest in training and will be competing at Grand Prix-Sapporo, his 3rd Grand Prix event.*
+![](https://i.ormos.uk/14/a4/14a4249c7ff2d16cd48eca32db67ba9dc97ed1d6fc1fbc1cb439e5fef34bdaef.jpg)*Takamasa is a Buddhist priest in training and will be competing at Grand Prix-Sapporo, his 3rd Grand Prix event.*
 
 **Name:** Takamasa Fukata  
 **Age:** 20  

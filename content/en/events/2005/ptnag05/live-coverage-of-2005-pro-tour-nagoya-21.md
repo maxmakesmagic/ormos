@@ -66,7 +66,7 @@ render_recovery:
 ---
 Masashi Oiso is the Japanese Gabriel Nassif. His deckbuilding skills and four Pro Tour Top 4 appearances have earned him respect both at home and abroad, with many Americans saying that they'd like to work with him more than anyone else.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptnag05/fm5.jpg"></div><div><i>Oiso dispatched Gadiel with great speed.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/c1/13/c1130fd57be69c20a8b6a9b788583320edd9bc0e7df994a8428ed5e67a9f045b.jpg"></div><div><i>Oiso dispatched Gadiel with great speed.</i></div></td></tr></tbody></table>
 
 Gadiel Szleifer is part of **Magic**'s new breed of stars. After giving up the JSS for the Pro Tour at only 14, he has gone on to achieve a startling amount of success, narrowly missing out on Rookie of the Year in 2004, and then kicking off the 2005 season with a Top 8 at Pro Tour-Columbus plus a Team Limited Grand Prix win as part of :B. Unfortunately for both of these players, their opening draft was rather unkind, forcing them to battle every round to stave off elimination from the tournament.
 

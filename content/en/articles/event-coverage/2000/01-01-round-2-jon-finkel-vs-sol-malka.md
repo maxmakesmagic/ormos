@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a765.jpg)*Jon Finkel vs. Sol Malka*
+![](https://i.ormos.uk/78/c4/78c416c86e27cac2084a18ece9059b41ceeb58b22076b1eb07a15857cd704bd3.jpg)*Jon Finkel vs. Sol Malka*
 
 The People's Champion Sol Malka is nothing if not predictable. The inventor of "The Rock and His Millions" will always, always, always play black/green in constructed, and similarly prefers black/blue in draft. So it was no surprise when he sat down sporting a deck with Islands and Swamps (splashing two white cards) against Jon Finkel in round 2.
 
@@ -69,7 +69,7 @@ Finkel 1 - Malka 0
 
 Sol brought in a [Deluge](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deluge) for his [Divert](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divert), and Finkel swapped a [Howling Gale](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Gale) in for one of his [Thermal Blast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermal+Blast)s.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a766.jpg)*Jon Finkel*
+![](https://i.ormos.uk/ec/ad/ecadb26a7835ac2cd0526d5ba81084cdf8095ca142376af9a0a510fafa6cc558.jpg)*Jon Finkel*
 
 Malka put early pressure on Finkel with a turn-2 Cephalid Scout and a turn-4 [Aven Fisher](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fisher). He added [Cephalid Broker](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Broker) to the table and held his breath when Finkel tapped five mana, anticipating another painful Shower. But it was only a [Thermal Blast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermal+Blast) aimed at the Broker. Malka exhaled.
 
@@ -81,7 +81,7 @@ Finkel thought for a moment before Game 3, and then admitted that Sol was probab
 
 His six card hand was decent, and he put a [Psionic Gift](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psionic+Gift)ed [Phantom Whelp](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Whelp), [Aven Fisher](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fisher), and [Treetop Sentinel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Sentinel) into play early. Finkel [Reckless Charge](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge)d over a [Cartographer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartographer), added a [Krosan Archer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Archer) to the board to hold off Malka's fliers, and then [Thermal Blast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermal+Blast)ed Sol's Sentinel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a767.jpg)*Sol Malka*
+![](https://i.ormos.uk/b0/9c/b09ce09514354bbf7bd8aa6883581869456cc1643f4db9ce6de4afbbb06b9f44.jpg)*Sol Malka*
 
 When Malka added a [Dusk Imp](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dusk+Imp) to the table, Jonny Magic raised the finger... and then brought a [Shower of Coals](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shower+of+Coals) down upon Malka's team. Finkel then drew [Dwarven Strike Force](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Strike+Force) off the top and activated its haste ability to get enough damage past Malka's remaining creature.
 

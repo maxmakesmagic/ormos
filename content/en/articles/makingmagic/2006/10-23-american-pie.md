@@ -103,7 +103,7 @@ That’s my topic today. (Yeah, I don’t exactly seem to shy away from the cont
 
 ### One Rule to Rule Them All
 
-![Rule_of_Law](http://www.wizards.com/magic/images/cardart/MRD/Rule_of_Law.jpg%0A%09%09%09)
+![Rule_of_Law](https://i.ormos.uk/66/21/6621aaa8b6305d76c225a03574a3766f07c12a3cdc040350987f1337602c335d.jpg)
 
 ![Rule_of_Law](https://i.ormos.uk/66/21/6621aaa8b6305d76c225a03574a3766f07c12a3cdc040350987f1337602c335d.jpg)
 

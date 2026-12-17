@@ -229,7 +229,7 @@ render_recovery:
   - Filth
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a622.jpg">&#10;        <i>佐々木佑介（仙台）が挑むのはPT大阪Top 8、欧州選手権準優勝と今季大活躍の伊達男であるChristoph Haim</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/f1/af/f1afc0253ab379e9ac2ca965ec3f69f49e3b8a043533a580ef56db6326ff5ad3.jpg">&#10;        <i>佐々木佑介（仙台）が挑むのはPT大阪Top 8、欧州選手権準優勝と今季大活躍の伊達男であるChristoph Haim</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　神風を思わせるレアパワーの後押しなどもあって、日本勢はここまで 2 連勝。とうとうプロツアーシーンを席巻するフランス代表チームとの対戦というポジションにまで駆け上がってきたのだった。Sylvain Lauriol、Florent Lefranc、Christoph Haim という重厚な布陣を前に、大和魂をみせつけることができるだろうか？
 
@@ -263,7 +263,7 @@ render_recovery:
 
 **Game 1** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a621.jpg">&#10;        <i>日仏頂上決戦となったSylvain Lauriol vs. 三津家和彦</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/82/a1/82a1e30c3cd70704a467793a330e0a39a650d75568d6609f076106e9d26938db.jpg">&#10;        <i>日仏頂上決戦となったSylvain Lauriol vs. 三津家和彦</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 大将対決、一戦目は Lauriol の一人舞台となった。
 
@@ -293,7 +293,7 @@ render_recovery:
 
 **■小野田倫久 vs. Florent Lefranc**　 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a620.jpg">&#10;        <i>小野田倫久は Florent Lefranc をあっさりと下し、その成長ぶりを見せ付けてくれた</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/15/59/155913ce112fc2a820af505be63e63ed76caa76a9b5a811829c147ba98663d52.jpg">&#10;        <i>小野田倫久は Florent Lefranc をあっさりと下し、その成長ぶりを見せ付けてくれた</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　今年度の日本代表における小野田倫久の役割、それはまさしくエースで四番そのものだろう。ここまでの個人戦績が 2 戦 2 勝で、ドラフトを統括しているのも高校三年生にしてベテランの風格ただよう彼だった。海外遠征自体がはじめてであるというチームメイトたちを文字通りに牽引してみせている。
 

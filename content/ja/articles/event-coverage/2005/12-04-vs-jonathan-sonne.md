@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/team_shimura.jpg)*志村 一郎(茨城)*
+![](https://i.ormos.uk/f9/b6/f9b61a1e0d7ddea460f19342f96c1da4940a5380cd7c377c896ee3ecfba774d6.jpg)*志村 一郎(茨城)*
 
 ドリームチーム・USAを向こうに回し、初の世界チャンピオンに挑む若き日本代表。その中から、A席の**志村 一郎**と**Jonathan Sonne**の試合の模様をお送りしよう。
 
@@ -99,7 +99,7 @@ Sonneは《ディミーア家の護衛》の畏怖アタックから2枚目の�
 
 切り込み隊長は止まることを知らない。数を利して果敢にアタック、《ケンタウルスの護衛兵》とトークン1体こそ失うものの、ブロックされたもう１体は《かき集める勇気/[Gather Courage](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+Courage)》で救う。Sonneのライフはこれで11。そして、《光と成す者/[Transluminant](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transluminant)》の2連打だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/team_sonne.jpg)*Jonathan Sonnne(アメリカ*
+![](https://i.ormos.uk/01/71/01717e177b28f93a4a8e63a68c0146b354379fc559701f19b9606d8166e678dc.jpg)*Jonathan Sonnne(アメリカ*
 
 もうSonneの策は届かない。《不死の断片/[Strands of Undeath](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strands+of+Undeath)》で志村の手札を捨てさせても、それはもう関係ない戦力。さらなる全力攻撃で、Sonneのライフはついに4に低下した。
 

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Ittoku's **Azami, Lady of Scrolls** from the [*Champions of Kamigawa*](https://web.archive.org/web/20040903000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_642_pic1_en.jpg)
+![](https://i.ormos.uk/5d/ff/5dff99723a048323b73fabb5651cbfc684055bcd22251f6bb1bddf781d65f3fd.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AzamiLadyOfScrolls_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AzamiLadyOfScrolls_1024x768.jpg)  

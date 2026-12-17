@@ -80,7 +80,7 @@ Little introduction was necessary for the two players in the first feature match
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R1FM_Hron.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mike Hron, winner of Pro Tour-Geneva earlier this year.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/fb/21/fb21459cf09bcce577643337749a9fbf95ef67dd3b1aa2f4bca94498aa3ecdca.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mike Hron, winner of Pro Tour-Geneva earlier this year.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Hron won the die roll and chose to play first. Neither player needed a mulligan, and each led with a tapped land-Treetop Village for Hron and Breeding Pool for Gadiel. The two players remained stoic and mostly silent while throngs of onlookers crowded the ropes to get a glance at the Pro Tour Champions. At the end of three turns the board consisted of two Islands, Breeding Pool, and Wall of Roots for Gadiel with an Ohran Viper and Remand in the graveyard, and Blood Crypt, Stomping Ground, and Treetop Village for Hron, who had used an Incinerate to kill the Viper, though it took him two tries after the counterspell.
 
@@ -124,7 +124,7 @@ Confidant continued flipping action for Hron, but at the cost of his dwindling l
 
 This time it was Szleifer's turn to go into the tank. After thinking for a few minutes, he finally added Glare of Subdual to the board then used a Wall of Roots to tap Mike's Dark Confidant before swinging in with his Ohran Viper. That left Hron at just 3 life, capable of dying to many of his own cards if revealed to Bob. His Rift Bolt on Ohran Viper met a Momentary Blink, though it looked like Hron had contemplated acing his own Confidant before declaring his target. Fortunately for him the 2/1 finally revealed a land and Hron had a Giant Solifuge for his turn, binning his last Gemstone Mine.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R1FM_Szleifer.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Gadiel Szleifer, winner of Pro Tour-Philadelphia in 2005.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/7d/7e/7d7e52ad2829335620ab1acddfe7c4ae750b8817724c1034d0fbce014493c2c5.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Gadiel Szleifer, winner of Pro Tour-Philadelphia in 2005.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The life totals were 14-3 in favor of Szleifer, whose board position was Glare, Viper, Wall of Roots with one counter, and Birds of Paradise. Mike, on the other hand, had Dark Confidant and Solifuge. Unable to gain a foothold, he was forced to simply play a land and pass the turn to Gadiel.
 

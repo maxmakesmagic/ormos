@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Last week, we left off of "[Two-Card Combinations](https://web.archive.org/web/20140707000000/https://magic.wizards.com/articles/archive/two-card-combinations-2014-06-29)" with a teaser of these three cards:
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stasis)
+![](https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kismet)
 
@@ -75,7 +75,7 @@ Do you see the combination?
 
 [Stasis](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) has been the center of various competitive "Lock" decks throughout the history of the game, generally paired with [Howling Mine](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine). The power of [Stasis](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) is in its ability to grind a game of *Magic* to a standstill. It has been, as a card, effective in particular in times when mana-hungry [decks like Necropotence](https://web.archive.org/web/20140707000000/https://magic.wizards.com/articles/archive/necropotence-2014-05-12) were at their heights.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stasis)
+![](https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg)
 
 The disadvantages of [Stasis](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) were (at least) three:
 
@@ -125,9 +125,9 @@ Now, I think you would be hard-pressed to do so against a fast and consistent 20
 
 The other big takeaway from looking at the original combo is something we can bring forward even to the sleek combinations of 2014, which is that most combo pieces stink in isolation. This is quite a bit different from synergistic cards.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin%20Piledriver)
+![](https://i.ormos.uk/3d/d7/3dd7daa8697cceef7ad8cd53314e19817cc1c8a7c447665ab0f4d423740c45ff.jpg)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin%20Warchief)
+![](https://i.ormos.uk/32/d7/32d76413ac394f369a9f3fa40e6f5b81d5d1b4eb32469b04fa435b30d31c6e52.jpg)
 
 Linear aggro cards like these can be unbelievable together; they often have nice upsides even by themselves. [Goblin Piledriver](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver) is a wrecking ball on offense—at least when accompanied by other Goblins—but even just by itself it can contain even the biggest blue creature.
 
@@ -141,7 +141,7 @@ Whether parts of a two-card or a three-card combination, dedicated combo pieces 
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin%20Bombardment)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring%20Renewal)
+![](https://i.ormos.uk/87/45/8745dd626769ccd3e98d64bdeace43d0a1d0930622a0273df088df0ec3888fda.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield%20Sphere)
 
@@ -177,19 +177,19 @@ To that end, please don't rate all two-card combinations on [Deceiver Exarch](ht
 
 Get a 20/20 creature. Granted, a 20/20 creature is pretty good! Especially when it is hard to kill and/or block. BUT! You still have to make it through an attack.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Illusions%20of%20Grandeur)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions%20of%20Grandeur)
+[![](https://i.ormos.uk/a2/12/a212585827a4d56da26fdff17e803728625cb2d468dd2a842a52e6d2c68f94ff.jpg)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions%20of%20Grandeur)
 
 ![](http://media.wizards.com/2014/images/symbols/plus.jpg)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Donate)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate)
+[![](https://i.ormos.uk/12/64/12646ac80c4d0b102703a1287247c6abbf3e5cf15512759d8cad05f9f767aa2f.jpg)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate)
 
 Gain 20 life/ultimately force the opponent to lose 20 life. This combination was great, both because it blunted the opponent's offense (essentially doubling your starting life total) while putting the opponent into a position to lose the game as soon as he or she couldn't pay for [Illusions of Grandeur](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur). BUT! It only dealt 20 damage. If the opponent had so much as an [Ebony Charm](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebony+Charm) or [Spike Feeder](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Feeder), the combo player would at least have to find a way to deal the next few damage.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draco)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco)
+[![](https://i.ormos.uk/73/61/7361173fb2e8a6dad9468e3e5650d5021e3deb8221f6e112d7d6b351cb965ad7.jpg)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco)
 
 ![](http://media.wizards.com/2014/images/symbols/plus.jpg)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Donate)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate)
+[![](https://i.ormos.uk/12/64/12646ac80c4d0b102703a1287247c6abbf3e5cf15512759d8cad05f9f767aa2f.jpg)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate)
 
 This cool combo was about putting [Draco](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco) on top of your library and revealing it to ka-boom the opponent with [Erratic Explosion](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion). Even weaker than [Illusions of Grandeur](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur) + [Donate](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) or [Vampire Hexmage](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hexmage) + [Dark Depths](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths), this combo didn't even do the full 20! Luckily, a deck playing red cards like [Erratic Explosion](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion) could usually find a way to get in the next few damage. Plus, it would put pressure on the opponent's mana base, where opponents would commonly put on a few bruises, themselves.
 

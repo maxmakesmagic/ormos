@@ -329,7 +329,7 @@ render_recovery:
 
 Boy oh boy, it is going to be close. 
 
-![](http://www.wizards.com/sideboard/images/worlds03/a506.jpg)
+![](https://i.ormos.uk/13/4d/134d708aa21911f644737b0fc6d6dcb516f81a20971b3bf8dbe4b314922f00be.jpg)
 
 It seems that both teams have drafted pretty well and ended up with solid overall decks. It is very difficult to make an accurate prediction as to who will win each matchup, since the advantages players enjoy over each other based on the deck lists are actually so minor.
 
@@ -343,7 +343,7 @@ Strong points of Walls' deck are his enchantments. Future Sight can dominate the
 
 As impressive as Walls' bombs are, Nieminen's rares may be even better. His deck features Decree of Justice – a card his opponent will remember well [from earlier today](/en/events/2003/worlds03/quarterfinals-tuomo-nieminen-vs-gabe-walls) – and Dawn Elemental. Celestial Gatekeeper is no joke in this deck either. Nieminen sports a Warhawk and a Stinger of his own, and his soldier squad is also complemented by a pair of Grassland Crusaders. Nieminen also has some answers to his opponent's enchantments – Daru Sanctifier and a Piety Charm. The black splash is not particularly impressive – Infest and Swat are all right but will not deal with any of the key cards, while Sootfeather Flock and Vile Deacon are decent. Three of his four black cards have two black mana in casting cost, which is a problem too. Nieminen is playing six Swamps and so may not be able to truly take advantage of his Infest and Swat early in the game when they are most relevant.
 
-![](http://www.wizards.com/sideboard/images/worlds03/a505.jpg)
+![](https://i.ormos.uk/36/ab/36ab3ddda503b3ae7071403f0675b40bf2aa88b68dbfcd718701a1391e686605.jpg)
 
 Finally, battle of the green decks. Gary's packs a punch but is excruciatingly slow. He is packing tons of five casting cost and higher spells that will crush his opponent – if he can live that long. His early game is not very impressive, with creatures like Flamewave Invoker and Goblin Grappler. Gary really needs to draw his Elvish Warrior and especially Wirewood Savage early a lot to pull ahead. 
 

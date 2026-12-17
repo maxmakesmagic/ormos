@@ -590,7 +590,7 @@ render_recovery:
 ---
 ### ■諸藤 拓馬／Takuma Morofuji - National Champion
 
-![](https://www.wizards.com/sideboard/images/jpnat05/1st_morofuji.jpg)
+![](https://i.ormos.uk/c0/5f/c05f296aa7982ecc6379a8ce1d7107bda312150223a7c3634810aae07f363025.jpg)
 
 「全ては三原（槙仁）のデックのおかげですよ。」
 
@@ -682,7 +682,7 @@ render_recovery:
 
 ### ■彌永 淳也／Jun'ya Iyanaga - National Team Member
 
-![](https://www.wizards.com/sideboard/images/jpnat05/2nd_iyanaga.jpg)
+![](https://i.ormos.uk/e8/9a/e89a07ecb58a91f4dc4bf54a676770be90d8dd6774eff87ef5cdd86916fda03b.jpg)
 
 「いや、そろそろ勝ってもいい時期だったんですよ。」
 
@@ -757,7 +757,7 @@ render_recovery:
 
 ### ■大礒 正嗣／Masashi Oiso - National Team Member
 
-![](https://www.wizards.com/sideboard/images/jpnat05/3rd_oiso.jpg)
+![](https://i.ormos.uk/b4/3c/b43cc0a77e8b6e4feb346c6c5fa7831964c72b6e74571b4c12202e6c71588573.jpg)
 
 「今回はデックが強かったですよ。トロンもよく揃いましたし。」 
 
@@ -842,7 +842,7 @@ render_recovery:
 
 ### ■志村 一郎／Ichiro Shimura - National Team Reserver
 
-![](https://www.wizards.com/sideboard/images/jpnat05/4th_shimura.jpg)
+![](https://i.ormos.uk/c3/8a/c38a946fc6b930f5942e9bd2fc7718644a423f72a8efb3f4b4d11e8a7dd5157c.jpg)
 
 「あと2PTで来期のレベル4が確定するんですよ」
 

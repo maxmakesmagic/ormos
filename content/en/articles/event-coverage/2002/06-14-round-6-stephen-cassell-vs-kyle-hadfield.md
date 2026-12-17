@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a957.jpg)
+![](https://i.ormos.uk/4e/8f/4e8fab3ac1b5a6c58964a4b6b309a67733f272f89b8ab612c7674166cf52255a.jpg)
 
 Kyle Hadfield, originally from Ontario, currently goes to school in Nova Scotia, which allowed him to play in South Maritime Regionals, where he made top 4. He is no stranger to big events, having finished in the Top 32 at PT Nice. He is still a newcomer to the game, however, having participated in only 15 sanctioned events lifetime. Quite a start to a career.
 
@@ -70,7 +70,7 @@ Of course, Hadfield had the third Firebolt. He also had drawn a Forest an a [Bas
 
 Hadfield put out a Wild Mongrel, but Cassell was ready to start with the real business, and cast [Fact or Fiction](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction), flopping [Counterspell](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)/Counterspell/Mountian/[Recoil](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recoil)/Fact or Fiction.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a959.jpg)
+![](https://i.ormos.uk/0e/55/0e55dfaf1a3a08c7ad976d1f9e007653970c890cda1c25d820b3409f1bca50be.jpg)
 
 Hadfield: "And now I get to make my first error on the Sideboard."
 
@@ -89,7 +89,7 @@ Hadfield kept a one-Forest draw ("I know, I'm really dumb."), but drew two Mount
 Hadfield: "I walked into that."  
  Cassell: "Yes you did."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a958.jpg)
+![](https://i.ormos.uk/05/cc/05cc5d16be192e5acd36037de560a300670b4b58034ad7587a348b5155bc85d1.jpg)
 
 On his next turn, Hadfield tried two [Meteor Storm](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meteor+Storm)s (the first was Counterspelled), and now Cassell had real problems, especially considering he had no black mana available. He did manage to Flametongue the Lavamancer, but Hadfield killed the Flametongue with a Fiery Temper and then hit Cassell with a Firebolt to the head. (Yes, that seems backwards, two to you and three to the Flametongue. I would have played it very differently... Hadfield had four land and a Meteor Storm in play, with a hand of Firebolt, Fiery Temper, land and Rootwalla. I think the most optimal play would have been Firebolt the Kavu and play the land, then on his next upkeep, tap five mana and discard the Rootwalla and the Temper to Meteor Storm.)
 

@@ -82,12 +82,12 @@ Richard Nguyen's Blue Moon was battling Patrick Dickmann's Tarmo-Twin in a showd
 
 Daryl Ayers was tossing about [Valakut, the Molten Pinnacle](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) in [Scapeshift](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift), fighting the merciless machines of Andrew Black's Affinity. The crushing weight of Ayers' Mountains smashed the robot army, leaving [Scapeshift](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) to lead the way.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/FriedmanBevenour.jpg)  
+![](https://i.ormos.uk/d7/ae/d7ae7adea404bfa04192778f7fa98ad1f75db8b72830288d85645f2d55faec07.jpg)  
 *Ben Friedman and Matthew Bevenour* 
 
 Ben Friedman was angling for a top slot with Melira Pod, but Matthew Bevenour's Storm deck was clouding up over the parade. The power of Friedman's Pod prevailed in the not-so-stormy night.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/MacklCalderon.jpg)  
+![](https://i.ormos.uk/30/c4/30c42849961e3475ac2256f7246a32f8573c4e5f1b39a7d0bb649126199dc7c2.jpg)  
 *Andrew Calderon and Valentin Mackl* 
 
 Andrew Calderon was also planning to cast [Scapeshift](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) just as Valentin Mackl looked to Storm over the changing landscape. Here, the height of Calderon's Mountain kept the clouds at bay another round.
@@ -97,12 +97,12 @@ Andrew Calderon was also planning to cast [Scapeshift](https://web.archive.org/w
 
 Noah Walker had a Melira Pod deck to face down Allen Mok's classic UR [Twin](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) option. And, again, the power of Pod prevailed in the duel of combos.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/JesseMilia.jpg)  
+![](https://i.ormos.uk/27/2c/272c6bfc3ac67f0f2db0a4f0fbce2a8da944a7472e29dac7d8139aec7b1ab3aa.jpg)  
 *Zach Jesse and Joseph Milia* 
 
 Zach Jesse was the third Storm player looking to ascend to perfection, but Joseph Milia's Jund deck was closing in to stop it. This time, Jesse's thunderous Storm spells lit up the battlefield over Jund.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/FroehlichChisolm.jpg)  
+![](https://i.ormos.uk/62/29/6229949218b6d9d33f19acd8ecd981fcf74267f4ee71459f55ab40ee9a10354b.jpg)  
 *Eric Froehlich and Steven Chisolm* 
 
 23rd-ranked Eric Froehlich was paired down with his Melira Pod deck, where Steven Chisolm was waiting to try his hand with Bant Pod to stop the star. Here, Froehlich finally fell to another flavor of [Birthing Pod](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod).

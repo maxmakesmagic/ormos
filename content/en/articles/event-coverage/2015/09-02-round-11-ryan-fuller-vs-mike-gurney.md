@@ -46,17 +46,17 @@ render_recovery: []
 ---
 *By Jay Elarar*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/FM11gurn.jpg)
+![](https://i.ormos.uk/cc/7e/cc7e2e779c28dc23cd30e794c79b7ee2af2786b7b5d50cf170c6989f9b57f241.jpg)
 
 The Vancouver players continue to get paired against each other. Veterans of the game Ryan Fuller (8-1-1) and Mike Gurney (7-1-2) were playing for a Top 8 berth. Gurney was playing a standard accelerated blue deck and Fuller was running Stompy with three copies of the Prophecy card Wild Might.
 
 In the first game both players mulliganed. Fuller's draw was explosive. Gurney played a Powder Keg to deal with a Rancor-enhanced Wild Dogs, but he deal with Vine Dryad. Gurney played Masticore, but it was too late to deal with Fuller's horde of green creatures.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/FM11critters.jpg)
+![](https://i.ormos.uk/ce/5d/ce5d4668ca7f7959c1b3dda28b68c9db77e7875db7d2ffe71d0d345fd48db69c.jpg)
 
 Both players sideboarded heavily for game two. Gurney played a turn two Grim Monolith. Ryan played an Albino Troll and then waited to see what Gurney would do with the Monolith boost. Gurney played a land and dropped both a Seal of Removal and a Morphling. (After all, why leave up a blue to protect the Morphling against a monogreen deck?) Things looked bad for Fuller, but the outcome of the game was still in doubt. On Fuller's next turn, he brought an army of creatures to the table, including Rushwood Legate, Pouncing Jaguar and an Elvish Lyrist. Gurney untapped the Monolith and played a Masticore, which left him with four untapped lands. Fuller played Rancor on the Troll and sent in a squad of creatures. Gurney was forced block with both Masticore and Morphling to stay alive, and managed to regenerate the Masticore, but Fuller played an Uktabi Orangutan to get rid of the Masticore for good. Gurney couldn't recover. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/FM11full.jpg)
+![](https://i.ormos.uk/12/df/12df528893670edab4160e4cac892037b0af8081044de737a3a1adc365e1b54c.jpg)
 
 Ryan Fuller is now almost certainly in the Top 8, but Mike Gurney will have to play and win in the last round to have a chance to join him there. 
 

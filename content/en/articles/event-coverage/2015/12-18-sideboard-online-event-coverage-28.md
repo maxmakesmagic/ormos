@@ -52,7 +52,7 @@ render_recovery: []
 
 **Randy Buehler vs Rudy Edwards** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/USNAT99/images/R5Buehler.JPG)
+![](https://i.ormos.uk/4e/86/4e861d331524570e95bff2f4eeb075fd974116a960dac0eeba7be73a726b1d8f.jpg)
 
 Edwards and Buehler, both players with extensive grapevine connections, were each 3-1 coming into this, the second to last round of the day. Game one started quickly, with Rudy dropping a first turn Wild Dogs, which he followed up with a second turn Priest of Titania and a third turn Treefolk Mystic. On the other side of the table, Randy was in the process of drawing four of his seven Islands while failing to find a second black source, with which he could cast one of his three Eradicates. 
 

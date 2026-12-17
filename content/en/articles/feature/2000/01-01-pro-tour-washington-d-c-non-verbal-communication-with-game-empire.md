@@ -61,7 +61,7 @@ archive_source:
   sha256: 2a6a0e821d0e57ede285535cf104f46e46c0ca046c3541986b61667441625061
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/GameEmpireCommunication.jpg)
+![](https://i.ormos.uk/90/54/90546288a2fb9491021e9dcce472b2feff1701a4022f0a28fcfce6b6481e3154.jpg)
 
 Coming into PTDC, Alan Comer, Kurt Burgner and Brian Selden, who together form Team Game Empire, hadn't had too many opportunities to work on their non-verbal communication techniques, essential for communicating during the Team Rochester Draft format, in which teams may not speak during a draft, but are free to gesture and point.
 

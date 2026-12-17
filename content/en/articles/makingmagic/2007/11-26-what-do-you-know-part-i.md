@@ -779,7 +779,7 @@ Great Wall is even crazier when you realize that in the history of **Magic** (th
 
 And this is counting a *Portal Three Kingdoms* card and an *Unhinged* card with snow-covered plainswalk that's making fun of how infrequently the ability shows up. All right, all right, Greater Morphling and Illusionary Presence can grant themselves plainswalk.
 
-<table><tbody><tr><td><table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/31/95/3195115cfd94e9463f37f598934c9439e674438b5bba16c806b335fbbbc8d886.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/34/94/3494c9dc026e3f3cce5d6ea8c010c6bb2b84ae5976aa969b7cdbcfbc9fc8d914.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/56/48/5648f6371b9647c7c63bd2dd1a71c0bbc2e4a23ce971bbcb42cc4e8a1938dad0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/b3/e9/b3e958fa3109de31466be13eab35179efbe6b639829f2c003a2d233e772d952a.jpg"></td>&#10;<td><a><img alt="Greater Morphling" src="http://www.wizards.com/global/images/magic/general/Greater_Morphling.jpg"></a></td>&#10;<td><img alt="" src="https://i.ormos.uk/cd/6d/cd6d80951604fb08c7416365a2bb6ea3b0bb910976077d5a66c8535e5dee6d36.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/f3/1f/f31f35b5d5300a1ec10b44749db0dfbe26e3ac54cdf84c80f6b4890973ebb00d.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/bf/b4/bfb41c09e490e02bf76b23852b58c9ae4d5327dfeae2cab5999f41c778fe7319.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/dc/74/dc7470aa7bd4cb03b3dec76b75229878ced26790c1265092cb5e5ef4e419724d.jpg"></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Illusionary Presence" src="http://www.wizards.com/global/images/magic/general/Illusionary_Presence.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/31/95/3195115cfd94e9463f37f598934c9439e674438b5bba16c806b335fbbbc8d886.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/34/94/3494c9dc026e3f3cce5d6ea8c010c6bb2b84ae5976aa969b7cdbcfbc9fc8d914.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/56/48/5648f6371b9647c7c63bd2dd1a71c0bbc2e4a23ce971bbcb42cc4e8a1938dad0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/b3/e9/b3e958fa3109de31466be13eab35179efbe6b639829f2c003a2d233e772d952a.jpg"></td>&#10;<td><a><img alt="Greater Morphling" src="https://i.ormos.uk/44/2c/442c37b287ee1bc5581c82fadca99c769367b6c3abca7194c518fec9ecc96579.jpg"></a></td>&#10;<td><img alt="" src="https://i.ormos.uk/cd/6d/cd6d80951604fb08c7416365a2bb6ea3b0bb910976077d5a66c8535e5dee6d36.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/f3/1f/f31f35b5d5300a1ec10b44749db0dfbe26e3ac54cdf84c80f6b4890973ebb00d.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/bf/b4/bfb41c09e490e02bf76b23852b58c9ae4d5327dfeae2cab5999f41c778fe7319.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/dc/74/dc7470aa7bd4cb03b3dec76b75229878ced26790c1265092cb5e5ef4e419724d.jpg"></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Illusionary Presence" src="https://i.ormos.uk/a9/a6/a9a6b4717d4fcb87c17f646b3c8d7db2e8d9fbda2877305bb1aa54904afe384f.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 ### Question #5 (*The Dark*)
 
@@ -809,7 +809,7 @@ Two. Kites and Knights (aka Goblin Kites and Vodalian Knights).
 
 The only creature to have the ability doesn't even have it outright. It needs to be activated. The other is a card that grants flying leading to the death of the creature half the time. Can you tell that the design team (Skaff Elias, Jim Lin, Dave Petty, and Chris Page) didn't like flying? They also created *Ice Age*,which is equally famous for its limited amount of flying. For the super trivia buffs, there is one other card in *Fallen Empires* that mentions flying.
 
-<figure class="card-frame"><a><img alt="TIDAL FLATS" src="http://www.wizards.com/global/images/magic/general/TIDAL_FLATS.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="TIDAL FLATS" src="https://i.ormos.uk/5c/d6/5cd6e770dd9a491af21100e7953419f122d16bd7db09adace5b1c73c140d4ca2.jpg"></a></figure>
 
 You see, it is powerless against an activated Knights or a creature who's been tossed in the air by the Kites.
 
@@ -841,7 +841,7 @@ Serra (yes, of Angel fame) and Feroz.
 
 Can you tell who got more of the limelight? It's also interesting to note that "Serra" also shows up in this card:
 
-<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/HM/Serrated_Arrows.jpg"></a></figure>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/10/cd/10cd857f9932e0e4cec82991c5b8a7024d61b0302c2aa2e89680815d4ffda840.jpg"></a></figure>
 
 This isn't as unconnected as it seems, as Richard Garfield got the name Serra from the word "serrated" as he was trying to evoke a sense of toughness for the angel.
 
@@ -865,7 +865,7 @@ Click here to see the answer.
 
 Squirrels.
 
-<figure class="card-frame"><a><img alt="WAITING IN THE WEEDS" src="http://www.wizards.com/global/images/magic/general/WAITING_IN_THE_WEEDS.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="WAITING IN THE WEEDS" src="https://i.ormos.uk/3d/46/3d46035246c5687a62760c6d1eb8d1f15a0d990ccd26f596802d906a897698c3.jpg"></a></figure>
 
 Called Unseen Wildlife in design, the card was given the following art description: (the bolding is mine)
 
@@ -881,7 +881,7 @@ Click here to see the answer.
 
 Creatures with "comes-into-play" effects.
 
-<table><tbody><tr><td><figure class="card-frame"><a><img alt="Knight of the Mists" src="https://i.ormos.uk/b2/c3/b2c335cfbbc4c6c080ef149129ca0b42d513397685dcc13c2c6af962d7d37e25.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/VI/Man_O_War.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td><figure class="card-frame"><a><img src="https://i.ormos.uk/ac/0f/ac0f77ca56b7e4a0cd52de2ddcc44a000abb44952bcd07835dbce296e78482c9.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img src="https://i.ormos.uk/d8/d1/d8d192a49fbe1b4970fc98ec7f2b3be2a5309804a847e5b2ae9e2790c8f7cb92.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Knight of the Mists" src="https://i.ormos.uk/b2/c3/b2c335cfbbc4c6c080ef149129ca0b42d513397685dcc13c2c6af962d7d37e25.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img src="https://i.ormos.uk/62/58/6258482f89426e972e65c6a9cef5ee4dd525113c2fcc70529a1f064157814db6.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td><figure class="card-frame"><a><img src="https://i.ormos.uk/ac/0f/ac0f77ca56b7e4a0cd52de2ddcc44a000abb44952bcd07835dbce296e78482c9.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img src="https://i.ormos.uk/d8/d1/d8d192a49fbe1b4970fc98ec7f2b3be2a5309804a847e5b2ae9e2790c8f7cb92.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 While there were creatures that had effects that happen when they came into play (such as Clone or Kjeldoran Dead or Pyknite), they were always related directly to the creature (or the card advantage of the card). With *Visions*, **Magic** started having spells that were essentially grafted onto creatures. Man-o'-War was an Unsummon that came with a 2/2 body. The two were completely unconnected mechanically.
 
@@ -923,7 +923,7 @@ Click here to see the answer.
 
 Awakening and Primal Rage.
 
-<table><tbody><tr><td><figure class="card-frame"><a><img alt="Awakening" src="https://i.ormos.uk/ed/fb/edfb3032d682c31ed1ea5c75c880ec06ec3b0e3e07ebc46a52cbcd5a18fbbf06.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/ST/Primal_Rage.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Awakening" src="https://i.ormos.uk/ed/fb/edfb3032d682c31ed1ea5c75c880ec06ec3b0e3e07ebc46a52cbcd5a18fbbf06.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img src="https://i.ormos.uk/5f/b8/5fb877c7884163798f232283260aba2fb75fe446f9fc8fcbe134a363ced8d2d4.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 The scene showed Eladamri leading his people on an attack on Volrath's Stronghold. It didn't end well.
 
@@ -1003,7 +1003,7 @@ Click here to see the answer.
 
 100,000 from the card Borrowing 100,000 Arrows.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td>&#10;<td><a><img alt="BORROWING 100,000 ARROWS" src="http://www.wizards.com/global/images/magic/general/BORROWING_100000_ARROWS.jpg"></a></td>&#10;<td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td>&#10;<td><a><img alt="BORROWING 100,000 ARROWS" src="https://i.ormos.uk/47/12/4712f931279e40496cdde2ac47929697035e9da43abdb140565ac1d46bf27711.jpg"></a></td>&#10;<td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td>&#10;</tr>&#10;</tbody></table>
 
 Del, **Magic** Senior Editor, tells me that under current editing rules the name would have to be written out and thus would never fit on the card. Don't look for this one coming to a base set anytime soon. Of course, the card does also exist as Theft of Dreams.
 
@@ -1017,11 +1017,11 @@ Click here to see the answer.
 
 Takara, Starke's daughter. If you look at the art you can see that Volrath's features have been pulled away to show Takara. Yeah, a little backwards, I know.
 
-<figure class="card-frame"><a><img alt="UNMASK" src="http://www.wizards.com/global/images/magic/general/UNMASK.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="UNMASK" src="https://i.ormos.uk/c7/37/c7372c53a3011b6417106d5db0c6dc42750fceae731288ca8bb55dc09485b567.jpg"></a></figure>
 
 Gerrard and company rescued "Takara" from Volrath's Stronghold when they rescued Sisay, Tahngarth and Karn. In the original version of the story, Volrath was going to be disguised as Tahngarth. (But more of this story another time.)
 
-<figure class="card-frame"><a><img alt="HEAT OF BATTLE" src="http://www.wizards.com/global/images/magic/general/HEAT_OF_BATTLE.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="HEAT OF BATTLE" src="https://i.ormos.uk/83/9d/839d6387f472e8244546738f31128255ac9fb089cdacf35ee287d3d872cf7ebe.jpg"></a></figure>
 
 ### Question #24 (*Nemesis*)
 

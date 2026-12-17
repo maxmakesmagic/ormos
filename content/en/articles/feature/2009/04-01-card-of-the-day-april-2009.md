@@ -65,7 +65,7 @@ render_recovery: []
 
 **[Arcane Teachings](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Teachings)** – *Tenth Edition* uncommon. Sometimes, cards get new art to change the way they feel. One of the biggest changes for *Tenth Edition* was [Arcane Teachings](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Teachings). The [Arcane Teachings](https://web.archive.org/web/20090401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arcane%2BTeachings) featured a bearded dwarven wizard writing a scroll, but the [Arcane Teachings](https://web.archive.org/web/20090401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arcane%2BTeachings) features a mage consumed with power and setting fire to things. Whoo!
 
-![The Ultimate Nightmare of Wizards of the Coast Customer Service](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Ultimate+Nightmare+of+Wizards+of+the+Coast+Customer+Service)
+![The Ultimate Nightmare of Wizards of the Coast Customer Service](https://i.ormos.uk/13/1e/131ef442d5cf3ddf5c23d7ddce2f6e7faa52e68b994b51957cedb7ae960c9b0d.jpg)
 
 **[The Ultimate Nightmare of Wizards of the Coast Customer Service](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Ultimate+Nightmare+of+Wizards+of+the+Coast+Customer+Service)** – *Unglued* uncommon. With this card and [Ow](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ow), *Unglued* had both the longest card name in **Magic** and the shortest. Both of those records would be broken in *Unhinged*, which had both [Our Market Research Shows That Players Like Really Long Card Names So We Made this Card to Have the Absolute Longest Card Name Ever Elemental](https://web.archive.org/web/20090401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Our%2BMarket%2BResearch%2BShows%2BThat%2BPlayers%2BLike%2BReally%2BLong%2BCard%2BNames%2BSo%2BWe%2BMade%2Bthis%2BCard%2Bto%2BHave%2Bthe%2BAbsolute%2BLongest%2BCard%2BName%2BEver%2BElemental) and [the shortest name possible](https://web.archive.org/web/20090401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74252).
 
@@ -97,7 +97,7 @@ render_recovery: []
 
 **[Kaleidostone](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaleidostone)** – *Conflux* common. Originally, [Kaleidostone](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaleidostone) and [Armillary Sphere](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armillary+Sphere) were swapped, but Doug Beyer felt that the art with the prism in it looked less concrete and more appropriate for the mana-related card, so he switched the names and arts.
 
-![Foresee](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foresee)
+![Foresee](https://i.ormos.uk/c3/f9/c3f96fc551c22c66bb9d54e82de10ca675ca64e7df2724cd78ea05928acce026.jpg)
 
 **[Foresee](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foresee)** – *Future Sight* common. Get it? [Foresee](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foresee)? *Four*... *See*?
 
@@ -105,7 +105,7 @@ render_recovery: []
 
 **[Goblin Spy](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Spy)** – *Invasion* uncommon. Unlike most spies, the [Goblin Spy](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Spy) spies on his own side and broadcasts the results to everyone. Unsurprisingly, this card was never that popular in the top-level tournaments.
 
-![Thieves' Fortune](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thieves%27+Fortune)
+![Thieves' Fortune](https://i.ormos.uk/d8/30/d83038382afaaa4059f54f6e46dbe6a2dae03326401437589da37f69cc3cf587.jpg)
 
 **[Thieves' Fortune](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieves%27+Fortune)** – *Morningtide* uncommon. The boggart in the art for [Thieves' Fortune](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieves%27+Fortune) is looking through a window at four different possible futures, any of which could be the result of his trespassing. You can get a closer look at the art in [this arcana](/en/articles/arcana/2008/02-18-morningtide-sketch-quickies).
 
@@ -113,7 +113,7 @@ render_recovery: []
 
 **[Prophecy](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophecy)** – *Homelands* common. Although [Ihsan's Shade](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ihsan%27s+Shade) has protection from white, he appears in the pupil of the eye on the white card [Prophecy](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophecy). Spooky!
 
-![Future Sight](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Future+Sight)
+![Future Sight](https://i.ormos.uk/d1/65/d1656d7bd7ccc5fdb9916a43e68fbd1571f02d05297fd948c5937f930b4b232e.jpg)
 
 **[Future Sight](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight)** – *Onslaught* rare. The art for [Future Sight](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight) shows [Ixidor, Reality Sculptor](https://web.archive.org/web/20090401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ixidor%252C%2BReality%2BSculptor) walking through his castle, seeing visions of himself in the future pleading with [Akroma, Angel of Wrath](https://web.archive.org/web/20090401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroma%252C%2BAngel%2Bof%2BWrath), battling [Kamahl, Pit Fighter](https://web.archive.org/web/20090401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kamahl%252C%2BPit%2BFighter), and facing off with [Phage the Untouchable](https://web.archive.org/web/20090401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phage%2Bthe%2BUntouchable).
 
@@ -133,7 +133,7 @@ render_recovery: []
 
 **[Imp's Mischief](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imp%27s+Mischief)** – *Planar Chaos* rare. Nicol Bolas's reach spans the multiverse and he shows up in the most unlikely places. Whenever there's a time rift, Bolas is probably involved in some way. So it's no surprise that although he wasn't officially part of the *Planar Chaos* storyline, he stops by to deliver [Imp's Mischief](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imp%27s+Mischief)'s flavor text.
 
-![Nicol Bolas](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nicol+Bolas)
+![Nicol Bolas](https://i.ormos.uk/ea/36/ea3646e9abd7a04b011f89787aecda6e8d11b619f19a490b7104f71c169a55be.jpg)
 
 **[Nicol Bolas](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas)** – *From the Vault: Dragons* rare. The flavor text on the *From the Vault: Dragons* version of [Nicol Bolas](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas) refers to it as "Dominaria's most ancient evil." It's certainly a recurring villain, since its original appearance in *Legends* was followed by *Chronicles* and the *Time Spiral* timeshifted cards.
 
@@ -145,6 +145,6 @@ render_recovery: []
 
 **[Jhoira's Toolbox](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jhoira%27s+Toolbox)** – *Urza's Legacy* uncommon. Lists of the crew of the *Weatherlight* often neglect Jhoira, who was captain before Gerrard. And as you can see from her toolbox, she liked to combine the aesthetic and the utilitarian, which may explain why she had such a [Urza's Blueprints](https://web.archive.org/web/20090401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urza%2527s%2BBlueprints).
 
-![Souls of the Faultless](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Souls+of+the+Faultless)
+![Souls of the Faultless](https://i.ormos.uk/b4/44/b444bd081f0be91ee50abddcf0c66db334c2c45f8062dda59c2f75856280edb5.jpg)
 
 **[Souls of the Faultless](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Souls+of+the+Faultless)** – *Guildpact* uncommon. Originally concepted as "Souls of the *Vaultless*", the name had to be changed when the flavor text came in referring to nobility rather than a lack of storage space. Note, however, that the original art was used. And sure enough, these souls appear to lack vaults!

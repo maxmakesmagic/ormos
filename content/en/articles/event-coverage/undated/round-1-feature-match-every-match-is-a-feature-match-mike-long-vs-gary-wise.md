@@ -42,7 +42,7 @@ render_recovery: []
 
 Round two saw USA's Mike Long play against someone who has been referred to as "Canada's Mike Long" - Gary Wise. Both players are known for entertaining antics and off the scales charisma, which promised an exciting match. When asked if he felt confident, Mike responded, "I feel something". Mike seemed extremely calm and mild-mannered as he played while Gary was not nearly as relaxed has he had been in his first round match with Chris Pikula. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/864.jpg)**Game 1** 
+![](https://i.ormos.uk/1c/db/1cdbb00ecbb77138791bf3afbc91c6c7382b1373cd1b59732fab0707384374fc.jpg)**Game 1** 
 
 The first game swung back and forth as each player dropped threats and answers to those threats. Mike played a Tracker and Gary played Bone Shredder to kill it. Mike played an Arctic Wolf and Gary played Breeding Pit to block it. Mike played Stampeding Wildebeest and Gary played Dark Banishing. Mike played Devout Witness to handle the Breeding Pit, and Gary played Animate Dead on the Bone Shredder to retain board control. 
 
@@ -54,7 +54,7 @@ During sideboarding Gary seemed extremely tense and irritated. The trash talking
 
 As is usual in this format, the first play wasn't until turn three when Mike cast a Black Lotus and Gary responded with Goblin Bombardment. Mike, making use of the traditional fast mana of the Lotus, sacrificed it to cast a turn four TANIWHA! Mike was very excited about Taniwha as he let out a throaty "Taniwha" every time he attacked with it. Gary had the answer to Taniwha with a fourth turn Abyss, but Mike's Emerald Charm allowed Taniwha to stick around. Gary played Breeding Pit, giving him the "creature a turn" plus Goblin Bombardment combination on turn six. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/868.jpg)
+![](https://i.ormos.uk/ed/00/ed001237c5008377866eb861b54a225a65834ee0003c696b4829b69fea4be913.jpg)
 
 Breeding Pit tokens do little against a 7/7 trampler as Taniwha came over to hit Gary. It looked like Mike would have the win on Taniwha's third attack but a Dark Banishing suddenly reset the board. Gary played Mishra's War Machine and Mike answered with Maro. Instead of banding with a Breeding Pit token, Gary instead chose to run the War Machine into the 6/6 Maro and then sacrifice it to do the final point. With Mike at over fifteen life Gary decided he had to win through Bombarding him with Breeding Pit tokens as he wasn't drawing any other threats. 
 

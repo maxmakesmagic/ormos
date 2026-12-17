@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JPNAT01/333F.jpg)　先手の松尾は土地一枚、Elf 一枚の手札をマリガン。
+![](https://i.ormos.uk/93/b0/93b030ae52c57daa13bb4d5c980b25abfd644917884f49b14d0c4cd0aaf2a70e.jpg)　先手の松尾は土地一枚、Elf 一枚の手札をマリガン。
 
 　Turn 1 の Elf は順調に [Vendetta](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendetta) で処理。続けて、[Dark Ritual](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) からの [Persecute](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) 。宣言は緑。だがこれは [Fires of Yavimaya](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fires+of+Yavimaya) を取り除くのみに留まる。松尾の手札が悪いのが幸いした格好だ。更に松尾が続けて召喚した [Birds of Paradise](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) へも [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) を打ち込む。丹念にマナを殺す山崎だが、先ほどの手札に Rage しか無い事は確認済みだ。ここまで強くマナ拘束を行なう必要はあったのだろうか。
 
@@ -94,7 +94,7 @@ render_recovery: []
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JPNAT01/325F.jpg)
+![](https://i.ormos.uk/21/32/21329467beb2ecdde93fa04539ec67e9f5a764ac0b9e7512de3bed3faba4a5c4.jpg)
 
 今度は山崎がマリガン。対する松雄は土地５枚、[Simoon](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simoon) , Blastoderm という初手。しかも、この土地と引きが完全に噛み合った。ここから Bird 、Blastoderm 、Saproling Burst と引当てているのだ。
 

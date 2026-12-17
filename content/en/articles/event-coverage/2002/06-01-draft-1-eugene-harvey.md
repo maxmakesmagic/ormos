@@ -59,7 +59,7 @@ Harvey was sitting in seat 2 with Borteh two seats to his right and Hegstad two 
 
 Harvey opened an interesting *Odyssey* pack with Merfolk Looter, Mystic Enforcer, Shelter, Nantuko Disciple, and Sylvan Might. If he takes the Enforcer, he's passing quality green and white and setting himself up for a fight. If he takes the Looter, then, well, he's simply not taking the best card in the pack. With green/white becoming quite viable with the advent of Judgment, he took the Enforcer.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a896.jpg)
+![](https://i.ormos.uk/74/e3/74e36a807aacdd668a7c3910aa062298fb8df7f3199b19b5f63b6727621d17a1.jpg)
 
 The problem was that Borteh first-picked a Call of the Herd and Melnikow a Werebear in front of him, and Gates took Overrun behind him. Green was going to be hotly contested.
 

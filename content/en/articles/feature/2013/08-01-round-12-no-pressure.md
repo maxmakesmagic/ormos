@@ -83,7 +83,7 @@ As they shuffled up, they chatted about their coming playtesting for Sunday's ma
 
 They shared a laugh.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r12_duke_stark.jpg)  
+![](https://i.ormos.uk/44/b6/44b68f98aeb019c85cb7e749d38cb1883119b96fe4205f5ca87d3f681b863fd0.jpg)  
 *With the pressure off, Reid Duke and Ben Stark played out their final match in hopes of earning another Pro Point.* 
 
 ### The Games
@@ -94,7 +94,7 @@ Duke kept his five and started with [Gladecover Scout](https://web.archive.org/w
 
 He gamely fetched a [Mountain](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) for [Lightning Helix](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix). He took another 7 when Duke added [Rancor](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) to the stack of enchantments, and could only cycle [Electrolyze](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze). He fell to one the following turn, and only managed to survive one more thanks to [Gideon Jura](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura), the expensive fog.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r12_stark.jpg)  
+![](https://i.ormos.uk/43/2b/432bf897552df841b79c6fa4604cef9c8dca87b1cad32536715ad90684b4e3d2.jpg)  
 *[Gideon Jura](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) is a very expensive [Fog](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog), but Stark did what he could to survive.* 
 
 Duke's deck refused to make it easy on him, and he was quickly down to five cards again in the second game.
@@ -111,7 +111,7 @@ For the deciding game Duke was quick to head down to six, and Stark considered j
 
 He did. Duke's six were good enough, and they were off. Duke opened with [Slippery Bogle](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle) into [Spider Umbra](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Umbra) and Etherial Armor, hitting for four. Stark took another two to get his [Hallowed Fountain](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain) untapped. Duke tried [Hyena Umbra](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hyena+Umbra), but it met [Mana Leak](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). Duke played [Horizon Canopy](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Canopy) and cycled it at end of turn, then untapped and paid one.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r12_duke.jpg)  
+![](https://i.ormos.uk/ca/b9/cab9bd7563093d01791e6b50f09e32955147bd30da12ab93d75490c5c9bc3912.jpg)  
 *Duke's deck is well positioned for this Modern metagame.* 
 
 "[Grafdigger's Cage](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafdigger%27s+Cage)?"

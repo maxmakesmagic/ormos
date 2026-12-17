@@ -197,7 +197,7 @@ render_recovery:
   - Disintegrate
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R8_Tsumura.jpg">&#10;      <i>津村 健志</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/21/cd/21cd042a25a3d1578e17278ea3fc9f057211ba97bc5944b1762c71fcd8f3a8fb.jpg">&#10;      <i>津村 健志</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 「昨日の自分より今日の自分が弱いと思ったら、マジックやめますよ」
 
@@ -243,7 +243,7 @@ Robert's Time is Now.
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R8_Rob.jpg">&#10;      <i>ロバート・ヤルコビッチ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/bc/01/bc012f30f344f1af599daae427ced7b40ea1e5fb834019caf5c52156b6f8d28a.jpg">&#10;      <i>ロバート・ヤルコビッチ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 3連続でのセット《島》から、《ファイレクシアのトーテム像》をキャストする津村に対して、《戦慄艦の浅瀬》にカウンターを貯め続けるRobert。
 
@@ -263,7 +263,7 @@ Robert's Time is Now.
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R8_Both.jpg">&#10;      <i>ロバート・ヤルコビッチ vs. 伝説の男ケンジ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b6/fc/b6fcf912dc4618cf4db3a6568e9a446ef311a79a401a0a4f0618400b7c47f0bf.jpg">&#10;      <i>ロバート・ヤルコビッチ vs. 伝説の男ケンジ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 あいもかわらずお互いにマナベースを充実させるゲームスタート。
 

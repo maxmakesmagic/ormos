@@ -197,7 +197,7 @@ render_recovery:
   - Sudden Shock
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R14_Fujita.jpg">&#10;      <i>藤田 剛史</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/66/09/6609a8f926ed539fb4dda6ddebb9fefc68c3058d77f0f3eb42e60ae0968a8a8c.jpg">&#10;      <i>藤田 剛史</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Legend対決だ。
 
@@ -225,7 +225,7 @@ Levyは、再び《巻物の大魔術師》を呼び出し、さらに《血騎�
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R14_Levy.jpg">&#10;      <i>ラファエル・レヴィ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/12/9e/129ed885240c92a7b40bfdb8d8a5fd4d9d9cd77b13fe08181a0c33ccd54cc226.jpg">&#10;      <i>ラファエル・レヴィ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 《ケルドの匪賊》連打からゲームを組み立てるLevy。1体は通すが、もう1体には《取り消し/Cancel》で登場を許さず。その後のLevyはと言うと、2枚の《鋸刃の矢/Serrated Arrows》を出すばかりでダメージソースの調達は無し。こうなると、《脅しつけ/Threaten》の脅迫にも冷静に応じられるというもの。5点のライフを支払ってボーナスドローを許さず、《血騎士/Blood Knight》は《砂漠/Desert》で捌く。
 

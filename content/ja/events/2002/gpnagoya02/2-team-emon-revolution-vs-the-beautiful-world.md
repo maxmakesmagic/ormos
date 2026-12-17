@@ -165,7 +165,7 @@ render_recovery:
   - Aven Windreader
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a986.jpg)A : 黛慎一 (黒緑) vs. 安藤玲二 (青緑タッチ赤)  
+![](https://i.ormos.uk/d1/c2/d1c257c95b90d043b47c83e6eda40d7e3f6d57954b1318d930c639d7e1e5f92a.jpg)A : 黛慎一 (黒緑) vs. 安藤玲二 (青緑タッチ赤)  
  B : 遠藤隆浩 (青白タッチ緑) vs. 森雅也 (青黒)  
  C : 大場哲 (黒赤) vs. 石田格 (白緑赤)
 

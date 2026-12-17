@@ -77,7 +77,7 @@ While Owen made sure to play a deck with the enormous Wolf, reigning *Magic* Onl
 
 "[Wolfir Silverheart](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart) is the best card in the format, but I don't really like the cards that you have to surround it with. Plus, I think that [Wolfir Silverheart](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart) decks are a very attackable strategy, and I'd prefer to be the guy attacking it."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/duke.jpg)
+![](https://i.ormos.uk/0c/1a/0c1a4665be860836689be6442c24976b720e5cbdc4ba8b32edcb5d5aba96b16b.jpg)
 
 *Players like Reid Duke felt that the [Wolfir Silverheart](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart) strategies were beatable, and they chose to sleeve up controlling options to prey upon the creature-heavy decks here this weekend.*
 

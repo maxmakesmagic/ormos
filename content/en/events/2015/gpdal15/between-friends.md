@@ -68,7 +68,7 @@ It's not just a social media tactic — it's the most engaging and dramatic race
 
 Neither player is any stranger to success. No. 25 Ranked Player Alexander Hayne already has a Pro Tour title and four Grand Prix wins to his name, while Maynard has nine Grand Prix Top 8 finishes. Both are excellent representatives of the now-potent Canadian *Magic* scene, and both entered this season with high hopes.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptavr12/620.jpg)  
+![](https://i.ormos.uk/77/0c/770c4f2e2cadc7b3e302f5794e8130fd32f445b090f2c9178b5be73465d065c7.jpg)  
 *Alexander Hayne Miracle'd his way onto the scene when he won Pro Tour* Avacyn Restored *in 2012.*
 
 Not that the season started exactly the way they wanted. Hayne, who set the goal of making it to the World Championship after missing out on tiebreakers last year, wasn't able to work his way into the top four of the North American standings to earn an automatic invite, and for a time it looked like he was doomed to miss out again.

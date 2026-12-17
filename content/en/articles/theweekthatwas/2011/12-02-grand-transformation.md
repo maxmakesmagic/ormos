@@ -83,13 +83,13 @@ render_recovery:
 ---
 It is pretty rare that I get to write on-theme with the rest of the regular columnists, but as I prepared to write about this year's winners of the Player of the Year and Rookie of the Year trophies I could not avoid the theme even if I wanted to. Neither Player of the Year winner Owen Turtenwald nor Rookie of the Year winner Matthias Hunt came out of the very first event of the 2011 season with a win, but for each of them it was crucial step along the way to winning their respective trophies.
 
-![](http://wizards.com//mtg/images/daily/features/banners/WorldsSanFran2_ArticleFooter_Top.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/WorldsSanFran2_ArticleFooter_Button_Static.jpg)](https://web.archive.org/web/20111202000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/welcome)  
+![](https://i.ormos.uk/f9/9e/f99e9a9d3c6a1d2420eada2e123cc6abea4a7b2f7c5947e92803e3be0a880153.jpg)[![](https://i.ormos.uk/4b/b4/4bb4bddab2ce635541e9d126179678afbafeb42ccc3186be8f8db7b3c785a7a3.jpg)](https://web.archive.org/web/20111202000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/welcome)  
 
 Owen Turtenwald had already begun his transformation in the middle of the 2010 season when he became a part of the ChannelFireball.com team that was a dominant force throughout the 2011 season right through their spectacular end to the year—a dominance that Owen has played no small role in himself. For those of you who have not paid any attention to competitive **Magic** over the past few seasons and might not know who or what being a member of Team Channel Fireball means, just look at some of the game's biggest names who work with the team: Luis Scott-Vargas, Paulo Vitor Damo da Rosa, Brian Kibler, Martin Juza, Shuhei Nakamura, Ben Stark, Conley Woods, Brad Nelson, Josh Utter-Leyton, David Ochoa... and, of course Owen Turtenwald.
 
 "I started to play with CFB at PT Amsterdam," recalled Owen of how he came to join up with the juggernaut **Magic** team. "I was in another country, alone, and had no deck for the PT. I asked LSV if I could test with them and we all ended up getting along really well together. I didn't make Day 2 of that PT, but I Top 50ed Worlds and then the next event was GP Atlanta and it just snowballed from there."
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/2011poty.jpg)  
+![](https://i.ormos.uk/5a/40/5a404bbb1e6c6e665f1d2470e5ddb65c9965653783cab98b96424b8a38177b69.jpg)  
 
 It is a team full of players who know what they are talking about when it comes to the game of **Magic** and none of them are shy about sharing that knowledge.
 
@@ -103,7 +103,7 @@ Owen won the Player of the Year title after being forced to sit on the sidelines
 
 "This year has just been amazing. I don't really know what else to say about it," said Owen, who has never failed to take the chance to share the spotlight with his teammates. "It's a relief to see my hard work finally paying off. It's been said before, but it's the truth: I wouldn't have had anywhere near the amount of success I've had this year if it wasn't for LSV and the whole team. Without them I wouldn't have had good decks at all the Constructed tournaments and I wouldn't have improved my drafting like I have. I can only hope that they have gained as much from playing with me as I have from them."
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpatl11/FM7_OwenTurtenwald.jpg)  
+![](https://i.ormos.uk/00/e9/00e9f69f2b8b304edaf62110debfa7cfc3ffcb2ca6df8713dbe9866d8caddbf3.jpg)  
 
 After Atlanta the team headed to Paris where they dominated the Pro Tour with the new and improved Caw-Blade that put Tom Martell and Ben Stark into the Top 8—and that Ben won with—as well as placing four more players in the Top 16. One of those players was Owen, earning the best PT finish of his young career. The deck became a demon of the Standard format and eventually got two cards banned. As dominant as the deck would become, on the eve of Pro Tour Paris it was still an unknown quantity.
 
@@ -119,7 +119,7 @@ Despite having the Player of the Year trophy on his mantle, there is still some 
 
 As Grand Prix Atlanta kicked off the new year, eventual Rookie of the Year winner Matthias Hunt was a dominant PTQ player who was heading to Pro Tour Paris courtesy of a PTQ win in Madison. Before the 2011 season he had played in only two Limited Grand Prix, missing the cut to Day Two each time. Despite that, he came into Atlanta with some pretty lofty goals.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/rookie.jpg)  
+![](https://i.ormos.uk/b1/9e/b19eb6ed743379860a23321b011e480e3599c7a9d82d4dff6f8465b34de26ce7.jpg)  
 
 "Winning Rookie of the Year was one of my goals even before the season had started, though it felt like a distant goal up until Pro Tour Nagoya," admitted Hunt. "I wanted to make 2011 "my year." I knew I was aiming high, but I figured I would try and win Rookie of the Year and, in the event that I didn't win, I was hoping to get myself up to Level 3 or 4 on the Pro Tour."
 
@@ -131,7 +131,7 @@ Hunt went on to make the Top 32 of Pro Tour Paris and came back to the States wi
 
 "I had assumed that during the summer I would be passed by a slew of players from smaller countries who had won their national championships. After Pro Tour Nagoya, where I got 22nd, I suddenly had enough points that I realized I might be able to stay ahead of the pack if I made it to enough tournaments," said Hunt, who had suddenly posted back-to-back Top 32 finishes at the Pro Tour level after years of PTQ play. "I think the only tournament that I ended up going to that wasn't initially on my schedule was Grand Prix Montreal. I ended up getting 18th, which was good for what turned out to be a very relevant two points."
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpdal11/Matthias%20Hunt.jpg)  
+![](https://i.ormos.uk/68/85/6885356607e7e46f4a734ec09a4a6dddf4bd0a3ebec32adc3728206e9e9473dd.jpg)  
 
 Every point ended up counting for the title by the time the race came down to the World Championships. Hunt and Germany's Fabian Thiele were jockeying back and forth throughout the tournament, and as Team Norway surged to the top of the team standings, Sveinung Bjørnerud made it a three-horse race. Thiele fell 1 point shy of a share of the lead and on Sunday Hunt took a front row seat to watch Team Japan take the trophy from Norway to win the title by a 1-point margin. A Norwegian victory would have meant a tie.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 925117a61f1ccbaa612c101caae4744bee103e124e9080b2eca2ed9218bac346
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/qf2_1.jpg)
+![](https://i.ormos.uk/79/8e/798e798177c60f7673199e1fc1fd26d4b982becd2ca64cc05ba06ff57df05800.jpg)
 
 In another strong European Grand Prix top 8 Mattias Jorstedt is probably the most accomplished of the players with PT Yokohama under his belt. David Grant is one of the stronger British players, having represented the national team back in 2002.
 
@@ -66,7 +66,7 @@ Grant mulliganed this game and again there wasn't much action until Jorstedt's B
 
 Grant had to move quickly before he was swamped. He cast a Slith Acscendant, which looked perfect for the situation. Another flier followed in the form of [Skyhunter Patrol](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Patrol). Maybe Grant could race through the skies.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/qf2_2.jpg)
+![](https://i.ormos.uk/22/7c/227caf5142ff435ccfb153fb66fdf80b1d21da9b07f81fa2f2d54a3e29b9e067.jpg)
 
 Jorstedt built up his army, he attacked with an Outrider token and then cast [Pulse of the Tangle](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Tangle) twice. Grant cut down his forces with an [Irradiate](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate) and attacked back with his unblockable monsters.
 

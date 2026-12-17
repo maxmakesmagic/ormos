@@ -67,7 +67,7 @@ Here's the deal, folks: When you send me an email, it's mine. Mine! I can use it
 
 ### Bombos Away
 
-![Wirewood Symbiote](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Symbiote)
+![Wirewood Symbiote](https://i.ormos.uk/c8/58/c858c3bda4dd3aebfafbe0f1541ac69e25b67e585d71727085ffafc3c5086323.jpg)
 
 The most common bombo I get involves our friend [Wirewood Symbiote](https://web.archive.org/web/20040415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Symbiote). When *Scourge* was new, this little number would pop up every week or so. This example is mashed together from emails sent by Feffer Plotzen and Hrankler Ug:
 
@@ -246,7 +246,7 @@ Have you noticed what the deck is missing? Look again. See what's not there? The
 
 ### The Return of the Attack of the Bombos!
 
-![Mycosynth Lattice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mycosynth+Lattice)
+![Mycosynth Lattice](https://i.ormos.uk/77/00/77005619e6a9b1fe21a56b52e20166e95dc11d4d6cc2dcef0a1df4e5182c95e3.jpg)
 
 More fun with [Mycosynth Lattice](https://web.archive.org/web/20040415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice) and card type confusion, this time from Hodges Dwipple:
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *藤田剛史*
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gptaipei01/908.jpg)
+![](https://i.ormos.uk/43/1f/431f0c41024df49125a16511107c7887c57dfd0ffa0cc65eef9033d2ee64feaa.jpg)
 
 ### 森勝洋 VS Dan Clegg
 

@@ -44,13 +44,13 @@ archive_source:
   sha256: 342baa111ce7f793208fdd1dbb12fbfa2030fb5dcdbde472ed7e7316017d9656
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/928.jpg)*Trevor Blackwell*
+![](https://i.ormos.uk/d2/ed/d2ed46e63b3fe6ef520924f1685b3b002763ee846949069bf047f020365501b2.jpg)*Trevor Blackwell*
 
 "Dragon Lord" Brian Kibler is at it again. His "Hippo-Geddon" deck for Tokyo includes not one, not two, but three dragons. It's a domain deck that uses Harrow to get one of each basic land type into play so his spells like Collective Restraint, Ordered Migration, Global Ruin, Allied Strategies, and Worldly Counsel will be maximally effective. With access to all five colors of mana, Kibler could run pretty much any spell in the format. He decided to sideboard fatties against red/green beatdown decks and thus Treva, Dromar, and Rith are hanging out (along with Ertai) in his sideboard. Kibler's teammates actually disagreed with him and put a different dragon - Draco - into their own sideboards with visions of gaining 16 life from Reviving Vapors dancing in their heads.
 
 Kibler's second round opponent was Pro Tour L.A. 2000 champion Trevor Blackwell, who was running black/red. Kibler was able to play a turn 3 Collective restraint thanks to Star Compass, but all three of his lands were Islands so it wasn't even as good as a Propaganda. He eventually found a Plains and took a Forest from Reviving Vapors. Allied Strategies allowed him to draw three cards while Blackwell just kept attacking with Pyre Zombie and then Skizzik. Kibler was at 7 when he played Questing Phelddagrif. Blackwell stopped attacking and instead pointed a Ghitu Fire for 5 at Kibler's head. With Pyre Zombie in play and Kibler on 2, they both knew the game was over unless Kibler could somehow gain some life. Worldly Counsel for 3 plus Fact or Fiction failed to find a Reviving Vapors so Kibler scooped.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/929.jpg)*Brian Kibler*
+![](https://i.ormos.uk/80/b5/80b5dfe15412940204c5fcca9df30bcda6304931479fb3cc71d38d7fc247cfb5.jpg)*Brian Kibler*
 
 Blackwell tested a bit on Thursday night with fellow San Franciscan Ben Rubin, who was also working with Kibler as members of The Jumble. Thus Blackwell knew all about the power of Collective Restraint and included a couple Thunderscape Apprentices in his sideboard so he would be able to use its black ability to deal damage without attacking. Blackwell also brought in Shivan Zombies that can't be blocked by Phelddagrif. Kibler spent his sideboarding time lamenting his inability to draw even a second basic land type before turn 5 and both players laughed about the vagaries of a 5-color mana base. Kibler then put his sideboard way announcing that he wanted to make sure it was "out of Ed Fear range" and the players were ready for game 2.
 

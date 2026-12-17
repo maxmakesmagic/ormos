@@ -209,11 +209,11 @@ The power of Balance-a spell that, when cast, is very rarely balanced at all in 
 
   
 
-<table><tbody><tr><td>&#10;<p><a>Catastrophe</a>, continuing in the theme of cards named after synonyms for giant disasters, built on <a>Wrath</a> and <a>Armageddon</a>, letting the white mage choose between the two destinies in one card. (Hint: use the Wrath half if you're losing, and the <a>Armageddon</a> half if you're winning!)</p>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/UZ/Catastrophe.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<p><a>Catastrophe</a>, continuing in the theme of cards named after synonyms for giant disasters, built on <a>Wrath</a> and <a>Armageddon</a>, letting the white mage choose between the two destinies in one card. (Hint: use the Wrath half if you're losing, and the <a>Armageddon</a> half if you're winning!)</p>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/22/87/228772557f0fcb82b0af24139ae3ade2f305e97d5430ff0bf9024230e5279a42.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
   
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/UL/Purify.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<p><a>Purify</a>, in the set right after <a>Catastrophe</a>, plugged the &quot;holes&quot; that <a>Catastrophe</a> missed. <a>Purify</a> proves a board sweeper for artifacts and enchantments, all the permanent types (at the time) that <a>Catastrophe</a> couldn't hit.</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/a9/b2/a9b21cfe2582682f1254ff39cd495409ee0ad7fe3ca6c13634cbe0491316a0b7.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<p><a>Purify</a>, in the set right after <a>Catastrophe</a>, plugged the &quot;holes&quot; that <a>Catastrophe</a> missed. <a>Purify</a> proves a board sweeper for artifacts and enchantments, all the permanent types (at the time) that <a>Catastrophe</a> couldn't hit.</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
   
 

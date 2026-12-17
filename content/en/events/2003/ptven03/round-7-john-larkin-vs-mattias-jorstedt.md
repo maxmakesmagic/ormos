@@ -74,7 +74,7 @@ render_recovery:
   - Rorix Bladewing
   occurrences: 26
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a899.jpg)
+![](https://i.ormos.uk/aa/ea/aaea48275bf04f689e2ba76ab931eb0c9de5a6dbbd77ef3ddbb32017befd4188.jpg)
 
 Both Mattias Jorstedt and John Larkin made the Top 8 at the last Constructed Pro Tour, and are both doing well here; each is 5-1. Larkin is running the same three-color Biorhythm deck that Kai Budde and Gary Wise are running, and Jorstedt is playing a Goblin deck with Thoughtbound Primoc.
 
@@ -86,7 +86,7 @@ Mattias busted out of the gates with a Goblin Sledder and a Goblin Grappler. Lar
 
 Mattias would not overcommit. His three creatures brought Larkin to 10 and Larkin was forced to Slice and Dice. The Sledder allowed the Primoc to survive, and Mattias added a second to the table. Two Shocks from Larkin killed one of the 2/3's, but Mattias replaced it with a Gempalm Incinerator. Larkin countered with Silvos, Rogue Elemental, but Mattias had two Shocks of his own to take game 1.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a898.jpg)
+![](https://i.ormos.uk/2f/1d/2f1dbf9c226fc9e22b601114b6fe4ff670d14b543de2257dd8c3e40d6fefa8bf.jpg)
 
 Larkin said afterwards that he made the wrong play with the Slice and Dice. He had Shock, so he could have dealt with the Sledder first, taken three more damage, and then Slice and Diced on his next turn. "I had already mentally lost the game at that point," he said.
 
@@ -102,7 +102,7 @@ Larkin: "That's a large man."
 
 Larkin held the answer to the Goon however, and dropped it onto the board—Broodhatch Nantuko. Now if the Goon attacked, Larkin's side of the board would be loaded with 1/1 Insects, keeping the Goon permanently at home. Jorstedt was unfazed; he simply cycled a Gempalm Incinerator, and then Shocked the resulting token. The Goon plowed on.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a900.jpg)
+![](https://i.ormos.uk/31/6c/316cc4983b24b27f9193b33abbb035502261a9f51c3f2ff3ffffa4fb81f0f1e1.jpg)
 
 Larkin had another Broodhatch, but Mattias was careful not to attack into it with his Goon, instead opting to trade it with his Sledder. Mattias added a Thoughtbound Primoc to his team, but again Larkin had two Shocks for it.
 

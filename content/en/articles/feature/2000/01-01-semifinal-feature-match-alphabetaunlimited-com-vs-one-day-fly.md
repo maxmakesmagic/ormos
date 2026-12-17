@@ -61,7 +61,7 @@ archive_source:
   sha256: ee5fcd59e9ac99356800a5b299d88de73c58fba9d8e3893bc312f487ed31140f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/alphabetaunlimitedcom.jpg)*Team [www.alphabetaunlimited.com](http://www.alphabetaunlimited.com/)*
+![](https://i.ormos.uk/6d/6d/6d6da35543bedb602cb59e6f8a999b2bcea7a231e443820e8b450ad3f790f407.jpg)*Team [www.alphabetaunlimited.com](http://www.alphabetaunlimited.com/)*
 
 ### [www.alphabetaunlimited.com:](http://www.alphabetaunlimited.com/)
 
@@ -122,7 +122,7 @@ The Crypt Angel leapt on to the table, rescuing the Cinder Shade, while Wiegersm
 
 Noah (Before killing it with a Flametongue Kavu): "Your creatures are just so good. So good.". Jelger was in deep trouble but he kept playing blowing the Flametongue with an Exotic Curse. A Skittish Kavu and a Duskwalker joined Noah's waiting army. The only thing moving was the Crypt Angel who had developed a deep love for tapping sideways.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/onedayflight.jpg)*One Day Fly*
+![](https://i.ormos.uk/91/cc/91ccfe6a4d458ea3d0330d9039c84213a3a1673d3133fddb042403c3dac57ae8.jpg)*One Day Fly*
 
 Jelger's pace was now very slow and Noah called in the judge to check the game. With only two cards in hand Wiegersma had to make some tough decisions. He threw a four point Soul Burn at Noah's head before finally passing the turn.
 

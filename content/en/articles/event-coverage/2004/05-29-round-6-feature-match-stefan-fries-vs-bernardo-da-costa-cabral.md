@@ -44,7 +44,7 @@ archive_source:
   sha256: 55697cfa7217d1bc1230a03825685488fae0506384e199977154fdd2305ea90c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm5_1.jpg)
+![](https://i.ormos.uk/99/58/9958539a38128883f5411742a1a0b7bed7acf2dbcab253d83ff38ac50c94e5be.jpg)
 
 Bernardo da Costa Cabral is currently Belgium's top player and came the closest to providing them a title when he made the final of GP Madrid at the start of the year. The host nation's finest on display warranted a visit from a roving TV camera. Unfortunately someone appeared to have fed him some defective information as he's bravely turned up with blue-white control today. His opponent, Stefan Fries of Germany, is running the dreaded Affinity deck and will provide a stern challenge.
 
@@ -76,7 +76,7 @@ A second Matrix turned up just in case Fries felt like drawing a [Shatter](https
 
 Fries wasn't done as he made another [Frogmite](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and charged in. One Matrix traded and the second [Frogmite](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) jumped up to 3/3 from a dying Worker. Another Worker appeared. If the German could just force those last points of damage through.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm5_2.jpg)
+![](https://i.ormos.uk/46/c6/46c63ac2b2a11bc7aede9df37f06b221112a092d95c7f24a09acb14b9780c767.jpg)
 
 It was an uphill battle though and a hard cast [Eternal Dragon](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon) didn't make things any easier. Fries couldn't find the steam he needed and the dragon brought his life total down to terminal with a couple of swift hits.
 

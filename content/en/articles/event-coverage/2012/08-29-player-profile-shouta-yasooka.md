@@ -44,7 +44,7 @@ archive_source:
   sha256: 148511cca01633873b281f8254966af7539e1f5a8e1effff45fc8886cc123f32
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/14_yasooka.jpg)
+![](https://i.ormos.uk/ec/cc/eccc5a6b4dedb4c1a872b7da7910e225b766f9b28ef746500029b96747976931.jpg)
 
 **Country**: Japan   
 **Invitation Source**: Top Pro Points, At-Large   

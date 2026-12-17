@@ -139,7 +139,7 @@ Until next time,
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Sam Stoddard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_samstoddard.jpg)**Sam Stoddard**  
+![Sam Stoddard](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**Sam Stoddard**  
 [@SamStod](https://twitter.com/SamStod)  
 [Email Sam](https://web.archive.org/web/20131101000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Sam%20Stoddardamp;amp;headline=%5BDeveloping%20Commander%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20131101000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Sam%20Stoddard)  

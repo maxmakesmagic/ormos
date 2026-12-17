@@ -85,7 +85,7 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
-![Birds of Paradise](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
+![Birds of Paradise](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)
 
 I recently stopped by the Trading Post on ***Magic** Online* and browsed around for [Birds of Paradise](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise). I had expected them to be expensive, but I hadn't expected most people to sell them for nineteen tickets apiece. For a set of four, that totals a whopping *seventy-six* tickets. You could buy two and a half [Nate Heiss decks](https://web.archive.org/web/20050613000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=NateHeiss) for that price! In paper **Magic**, the cost isn't terribly far behind.
 
@@ -385,7 +385,7 @@ I'll first cover the alternatives that you're only going to use once. This sound
 
 *The Mana-Fixer Cantrip: Chromatic Sphere*
 
-![Chromatic Sphere](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic+Sphere)
+![Chromatic Sphere](https://i.ormos.uk/23/b4/23b44e7e2cd6c147b30cf0d053b0aa57eb74ad5523dc248167d7bbba61eb10f0.jpg)
 
 [Chromatic Sphere](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) won't help you cast your expensive spells any faster, nor will it attack or block for you (barring [March of the Machines](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines) nonsense). Instead, what you get is a one-shot mana-fix for the same price as a Birds. Doesn't sound worth it? What makes [Chromatic Sphere](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) a good option for five-color decks is the “cantrip” (draw a card) effect. A card is worth a lot in **Magic**, especially when it only costs you one additional mana to your normal gameplan. This makes [Chromatic Sphere](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) especially good for slower decks relying on three or more colors in them and a worthy beginning to a multicolor deck's mana curve.
 
@@ -435,7 +435,7 @@ If your deck is green or mostly-green, you don't lose a lot by adding [Vine Trel
 
 *The Walking Felwar Stone: Sylvok Explorer*
 
-![Sylvok Explorer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvok+Explorer)
+![Sylvok Explorer](https://i.ormos.uk/7e/5b/7e5b5ad6602254f0424a94c59635489de03e596ce9c43285accfdc95a19c1ad0.jpg)
 
 It's obviously highly variable what color mana [Sylvok Explorer](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Explorer) is going to produce for you. On the plus side, Standard is very green these days so you're likely to have at least one color you can use. That said, [Sylvok Explorer](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Explorer) usually only makes sense in a five-color deck. The reason is that you're better off with [Vine Trellis](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Trellis) or [Orochi Sustainer](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Sustainer) if all you care about is green or colorless mana, and if you are in a two- or three-color deck you can't guarantee access to the colors you need.
 
@@ -449,7 +449,7 @@ In theory, it costs the same as [Birds of Paradise](https://web.archive.org/web/
 
 ### Generally-Best Alternatives
 
-![Wayfarer's Bauble](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)
+![Wayfarer's Bauble](https://i.ormos.uk/9a/f5/9af57b15d91aa9927ffc562ca984a5c39f2c13794349163616c8d34bcf7af4bf.jpg)
 
 Finally, although some of those alternatives are going to be right for some decks, I think the best place to start your mana-acceleration and mana-fixing contemplation is with the below four cards. These four are usually going to satisfy your deck's needs, with the above cards adding to or enhancing those needs.
 
@@ -506,7 +506,7 @@ As a side note, this second reason also makes [Wayfarer's Bauble](https://web.ar
 
 *Reach For Your Land: Kodama's Reach*
 
-![Kodama's Reach](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
+![Kodama's Reach](https://i.ormos.uk/ab/b8/abb81cd9cde15d28ba6359e85a971d68e1c805193fc0e435ed81ac7b795e50ae.jpg)
 
 I'm only discussing two three-mana alternatives, because if I'm going to spend three times as much mana as [Birds of Paradise](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), my threshold for quality is very high. [Viridian Joiner](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Joiner) and [Fyndhorn Elder](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fyndhorn+Elder) are examples of cards that might be valuable for your deck, but also serve different purposes than the quick mana-acceleration and/or fix of Birds. I realize this is a fine distinction, but I would rather today's list include the Ingot and Reach than exclude them.
 
@@ -514,7 +514,7 @@ I've already crowed about [Kodama's Reach](https://web.archive.org/web/200506130
 
 *Sakura-Tribe's Superman: Sakura-Tribe Elder*
 
-![Sakura-Tribe Elder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
+![Sakura-Tribe Elder](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)
 
 In the same commons review, I described [Sakura-Tribe Elder](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) as the single best common in Standard today. Cynical readers might look at the French Regional decks and point out that each of those decks uses [Birds of Paradise](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) *and* [Sakura-Tribe Elder](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), which doesn't exactly make the Elder a Birds replacement. This is a fair point, and underscores the fact that if you play Forests you should almost automatically include the Elder into your decklists. The question then becomes whether your deck does what you want it to do with Elder alone, or whether you need the boost of additional cards as well.
 

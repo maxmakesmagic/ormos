@@ -170,7 +170,7 @@ I finally got to witness the power of Izzet when we laid out our card pool for t
 
 Most of the people I have talked to so far seem summarily unimpressed with [Train of Thought](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Train+of+Thought) but I found it to be a game breaker. I could “cycle” it for land early or draw 3-5 cards in the late game. The goal of the deck was to end up with a [Vedalken Dismisser](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser)/[Followed Footsteps](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Followed+Footsteps) lock and card drawing played a key role in setting that up. 
 
-![Followed Footsteps](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Followed+Footsteps)
+![Followed Footsteps](https://i.ormos.uk/6d/66/6d66fb5911eceefeef2002ec256409426f36a28e945446ffd7ff253a87fb4bd1.jpg)
 
 The team ended up going 2-1 with our decks. I lost the pivotal match to a pesky [Moldervine Cloak](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak) that just would not go away no matter what I did to the creatures under it. I only got a [Followed Footsteps](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Followed+Footsteps) off once in the three rounds where my opponent did not immediately concede. Rather than put it on a Dismisser – I suspected burn that turn – I put it on a [Tidewater Minion](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidewater+Minion). The game dragged on and I was eventually able to machine gun my way to victory with [Hypervolt Grasp](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypervolt+Grasp) and [Gelectrode](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode).
 
@@ -247,7 +247,7 @@ The strategy was still percolating as I drafted this deck and not fully done. It
 
 I like having between four and six in my draft decks these days and will often play them in place of one color, as I did here with the [Boros Garrison](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Garrison)s. I did not pick up any significant red in the first two packs but the [Boros Garrison](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Garrison)s were going to be in my deck regardless of whether I went Orzhov or Izzet if I could not pick up the appropriate guild lands. 
 
-![Mindmoil](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindmoil)
+![Mindmoil](https://i.ormos.uk/f7/cf/f7cf020f361c2c71a7de4bc4b0aa5361cba7ccc976efc54992c6310586c02cf3.jpg)
 
 Despite playing 16 lands, this deck featured 22 mana thanks to the double lands. With some of my best cards lurking higher on the curve, this allowed me to hit my drops without drawing a ton of land. One basic and two karoos is essentially the same as five basics on turn five. It also made my [Mindmoil](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindmoil) that much better since I could hold back basic lands to dig deeper into my deck once the [Mindmoil](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindmoil) was in play.
 
@@ -255,7 +255,7 @@ Despite playing 16 lands, this deck featured 22 mana thanks to the double lands.
 
 Another card that was powered up by the Karoos was [Mindleech Mass](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindleech+Mass). The Mass is not a card I would normally play with, but because I wanted to be able to use all my deck's mana I gave it a whirl and was very happy with the results. 
 
-![Mindleech Mass](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindleech+Mass)
+![Mindleech Mass](https://i.ormos.uk/d5/23/d52323d0c548ba145547f4ccf8ade6d617dd298dd7b9a5316b57f6782edc92fe.jpg)
 
 The best thing that happened with this deck was a [Mindleech Mass](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindleech+Mass) lock involving it, [Peel from Reality](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality) and [Izzet Chronarch](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Chronarch). I could bounce my opponent's creature and the Chronarch every turn. As long as my opponent could not muster more than six points of toughness I was able to trample over and play the freshly bounced critter for free from his hand.
 
@@ -331,7 +331,7 @@ His opponent top-decked [Flash Conscription](https://web.archive.org/web/2006012
 
 My second-most drafted *Ravnica* rare on MTGO is [Cloudstone Curio](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio). After kicking off this draft with [Vedalken Dismisser](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser) and a second-pick [Disembowel](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disembowel), I decided to third-pick the artifact and not risk it not coming back around the table. Tony Tsai was in the draft and is known to love the card as much as I do – if not more – and I really wanted to secure the card in anticipation of [Ogre Savant](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Savant)s in the third pack. 
 
-![Cloudstone Curio](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudstone+Curio)
+![Cloudstone Curio](https://i.ormos.uk/f8/69/f869a8798bbec894e20c357dff89fca4e6fae2122d2cb6d0608df428b0bb1519.jpg)
 
 I took another [Vedalken Dismisser](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser) first in the second pack – over Szadek – and never looked back. With a pair of Drifts to tutor for either the Curio or the [Halcyon Glaze](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halcyon+Glaze) – my primary win condition – I never had any trouble getting my deck to jump through hoops, walk on its hind legs, and calculate mersenne primes.
 

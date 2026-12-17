@@ -52,7 +52,7 @@ As Antonino De Rosa sat down for Round 10 against Conley Woods, he spotted the p
 
 "I know a little something about the national champion," said De Rosa, himself a former U.S. National Champion in 2005.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r10_derosa.jpg)
+![](https://i.ormos.uk/db/87/db87493a60080de4d44703e055d07ca379da5312c673d5562f47a6f4759e98b5.jpg)
 
 *This is former U.S. National Champion Antonino De Rosa. You may have heard of him. He's kind of a big deal.*
 
@@ -108,7 +108,7 @@ A second Conley Woods [Distress](https://web.archive.org/web/20110903000000/http
 
 A topdecked [Naturalize](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) pulled the Bonebreaker back from the [Brink of Disaster](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brink+of+Disaster) and allowed the Giant to attack in ... for exactly one turn. Then it was right back to a second [Brink of Disaster](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brink+of+Disaster). Again, the board was on parity.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r10_woods.jpg)
+![](https://i.ormos.uk/47/df/47dff9558175e0d338448377d1e94f03633850a832db1a5613bb0bcd344affa9.jpg)
 
 *No, he's not a genie — [Distress](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress), [Swamp](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), pump [Drifting Shade](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drifting+Shade) — he's Conley Woods.*
 

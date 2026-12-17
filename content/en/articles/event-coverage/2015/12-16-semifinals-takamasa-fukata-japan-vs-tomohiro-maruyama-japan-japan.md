@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Yaro Starak*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/SemiFinal1.jpg)*Takamasa Fukata, the Buddhist Priest in training, had made it all the way to the semi-final, where he faced Tomohiro Maruyama for the right to play in the finals of Grand Prix-Sapporo.* 
+![](https://i.ormos.uk/d8/5f/d85f634293b8566802e566d6a48943b5efcf116bfe463d159c5ce016f8c1f010.jpg)*Takamasa Fukata, the Buddhist Priest in training, had made it all the way to the semi-final, where he faced Tomohiro Maruyama for the right to play in the finals of Grand Prix-Sapporo.* 
 
 **Game One** 
 
@@ -70,7 +70,7 @@ Match is tied at 1-1
 
 **Game Three** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/SemiFinal2.jpg)
+![](https://i.ormos.uk/09/0f/090f575d5941e67d7f2e896b43d7ca4426b2637e4bb63c235e911b0bc956133e.jpg)
 
 Another long game developed in the third match. Takamasa built an army of creatures including a Pygmy Razorback, Rushwood Dryad, Giant Caterpillar and a Thresher Beast. Meanwhile Tomohiro had established a lot of control thanks to a Troubled Healer and a Ballista Squad. Tomohiro added Waterfront Bouncer and Cho-Arrim Alchemist to his arsenal. 
 

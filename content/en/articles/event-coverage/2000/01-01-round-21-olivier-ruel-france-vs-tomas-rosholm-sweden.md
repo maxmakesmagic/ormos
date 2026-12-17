@@ -44,7 +44,7 @@ archive_source:
   sha256: 6d90aea94e167f62c3b679502b200af1c970ecdcb201ab666dca9b0ff794b0a2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/584.jpg)*Olivier Ruel vs. Tomas Rosholm*
+![](https://i.ormos.uk/8c/e0/8ce0c6678274b6fc1b925e4eeaf3ec3fc2ea633ad04bfc46343941f18c4b37ea.jpg)*Olivier Ruel vs. Tomas Rosholm*
 
 Halfway through the team challenge, France and Sweden were sitting towards the top of the charts, and the winner of this round seemed to be in a good position to play in the finals of the team challenge on Sunday. Team France is considered by many to be the best National team present, as all three members are players with significant Pro Tour circuit experience. Sweden is no lightweight either, though its players are definitely less well-known. Olivier Ruel is perhaps one of the two strongest players in France, the other being his brother Antoine, but Tomas Rosholm has got the advantage on him here, with better cards overall plus a few more bombs, no matter Olivier's Dragon Legend.
 
@@ -54,7 +54,7 @@ Tomas played Wash Out: White, returning Olivier's permanents, and Sisay is disca
 
 Tomas Rosholm (Sweden) 1 - Olivier Ruel (France) - 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/586.jpg)*Tomas Rosholm*
+![](https://i.ormos.uk/6d/6a/6d6a8a58b69bce55708f2a02ef8f79a7b6f4a81824d8e027e8dd87d498727846.jpg)*Tomas Rosholm*
 
 After thanking Dromar for his services, Tomas returned the Dragon to Olivier to play again, if he chose. Both players sideboarded for the next game, and shuffled a bit while Olivier tried to decide who should play first. Olivier asked Tomas what the Swedish word for "lucky" was, and Tomas informed him that it is "*tu*r." If it's all about the *tur,* then at least Olivier wants to know what it is he should be asking for. Olivier made Tomas play first this game, to see if he can get as good a draw without as many cards. Tomas played a forest to start off, and Olivier a plains; Tomas played Quirion Elves, again naming blue, a potentially dangerous start to Olivier's game. Olivier played a forest and Llanowar Knight, while Tomas played a Penumbra Bobcat without playing another land first. Olivier played a swamp and attacked, and the Bobcat blocked the Knight, and Olivier tried to announce Consume Strength with the Knight as one of the targets, but has to back up and use Gerrard's Command instead; not only a worse play, but he has to mana burn for one with the black mana in his pool.
 
@@ -64,7 +64,7 @@ Tomas untapped and played a forest, then passed the turn back over to Olivier. A
 
 Tomas Rosholm (Sweden) 1 - Olivier Ruel (France) 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/583.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/99/3f/993f996c394bf30ff6a42fc5211041d9090659ecaf51b4345d0aeb0245a98011.jpg)*Olivier Ruel*
 
 For this game Olivier has boarded in his mountain and Raka Sanctuary, with the belief that the game will probably go long enough to allow the enchantment to take control of the game. Olivier also put it in assuming that he would be made to play first, giving him enough of a tempo advantage that he might be able to exploit it with that card. Tomas confirmed that Olivier will have to play first, then learned that unfortunately France is up 1-0 in both of the other matches. Olivier considered his opening hand before deciding to keep it, and Tomas is forced to mulligan his hand. The second hand is keepable, and Olivier started with a forest and plains to Tomas's forest and Ana Disciple, which attacked and was followed by Tomas playing a mountain before passing the turn. At end of turn Tomas played Eladamri's Call, fetching Thornscape Apprentice, then untapping and playing said Apprentice, but no third land. Tomas played an island and Shoreline Raider, and Olivier attacked with the Apprentice; the bait was taken and Gerrard's Command killed the Raider, but still no third land from Olivier. Tomas played a second forest, having four mana of three different colors but not yet another spell, so he attacked with the Disciple, only to have Tomas attack back, then play a swamp and Amphibious Kavu.
 

@@ -66,13 +66,13 @@ The world impinges on us, creates dings and dents in us that mold us into who we
 
 The same is true for other planeswalkers, like Ajani. Ajani has gone through some serious life-sculpting lately.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20081027000000/http://archive.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/1694"><img src="http://wizards.com//mtg/images/daily/stf/stf10_comic1.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20081027000000/http://archive.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/1699"><img src="http://wizards.com//mtg/images/daily/stf/stf10_comic2.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20081027000000/http://archive.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/1704"><img src="http://wizards.com//mtg/images/daily/stf/stf10_comic3.jpg"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="https://web.archive.org/web/20081027000000/http://archive.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/1694"><img src="https://i.ormos.uk/19/46/19469b1dd2314a0fd9830ff6db8bff452e6fccfa63ebe770398536465071cf66.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20081027000000/http://archive.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/1699"><img src="https://i.ormos.uk/14/53/14539681acd905f7247ba8cff8677154cf1d0dca7e0458e60c77cf7250e59bc9.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20081027000000/http://archive.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/1704"><img src="https://i.ormos.uk/dc/bf/dcbfdf1132499e3febfd61849543e813cf17e53ccc2e842595d7455231ecf1a4.jpg"></a></td>&#10;		</tr></tbody></table>
 
  
 
 We decided *Shards of Alara* would be a good time to do a web comic about Ajani, because he's the first planeswalker character to appear on more than one planeswalker card. [Flight of the White Cat](https://web.archive.org/web/20081027000000/http://magic.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/1694) is the story surrounding the ignition of Ajani's planeswalker spark — in effect, his creation story — and it highlights his connection to Alara. Although we saw him first in the *Lorwyn* set, Ajani is actually a Nacatl leonin native to Naya, the shard of Alara suffused with red, white, and green mana. As the web comic narrates, after Ajani discovered his brother was killed, Ajani's first planeswalk was to the "adjacent" shard of Jund. On Jund Ajani met the planeswalker [Sarkhan Vol](https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+Vol), who showed him a new kind of magic (namely, the volcanic, fiery red magic of Jund) that allowed him to open up and externalize his inner rage about his murdered brother. Experience hammered away at Ajani, awakening multiple new character traits in him all at once, creating the ongoing sculpture of his life.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ajani+Vengeant"></a></div></div></td>&#10;			<td>→</td>&#10;			<td><div><div><a href="https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ajani+Goldmane"></a></div></div></td>&#10;		</tr><tr><td colspan="3"><i>Same guy.</i></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ajani+Vengeant"></a></div></div></td>&#10;			<td>→</td>&#10;			<td><div><div><a href="https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane"><img alt="" src="https://i.ormos.uk/ef/b1/efb1d86d3740ca9fde052540a8ba027bc37c44c3061cee80209af882ff3203ac.jpg"></a></div></div></td>&#10;		</tr><tr><td colspan="3"><i>Same guy.</i></td>&#10;		</tr></tbody></table>
 
  
 
@@ -86,11 +86,11 @@ So which is which? Between [Ajani Vengeant](https://web.archive.org/web/20081027
 
 Check out the art of the two Ajani Vengeant cards. This is the one you saw at prerelease and release events for *Shards of Alara*:
 
-![](http://wizards.com//mtg/images/daily/stf/stf10_ajanipromo.jpg)
+![](https://i.ormos.uk/94/3a/943a02fada638d7f8de7706061015200ffceeeba3365fd29b51fc7153c4b9032.jpg)
 
 And here's the version you'll find in Shards of Alara booster packs:
 
-![](http://wizards.com//mtg/images/daily/stf/stf10_ajanifull.jpg)
+![](https://i.ormos.uk/3d/82/3d8285a05ec0b3f25b6060f0784a622ae1571e15df4179dffb8db244c52673a4.jpg)
 
 Both of them show Ajani as a young Nacatl leonin, gripped by a seething fury over the death of his brother, Jazal. He looks youthful here, a fierce cat of the jungle, his armor simple and primitive. Compare those to the [Ajani Goldmane](https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane) card art.
 
@@ -103,7 +103,7 @@ Both of them show Ajani as a young Nacatl leonin, gripped by a seething fury ove
 
 The two cards are meant to represent Ajani in two different stages of his life, and can both be played in the same deck. Yet they're the same person, which the [rules about planeswalkers](https://web.archive.org/web/20081027000000/http://magic.wizards.com/Magic/TCG/Article.aspx?x=magic/planeswalkers/week4) take into account. [Ajani Vengeant](https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant) and [Ajani Goldmane](https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane) both have the same subtype "Ajani," which means if they're ever in play at the same time, they all go away.
 
-![](http://wizards.com//mtg/images/daily/stf/stf10_ajanitypeline.jpg)
+![](https://i.ormos.uk/ae/b3/aeb3bf9f6ac74408eea559baf20659b57bce7b7126a3f6e50b081783338b14b6.jpg)
 
   
 

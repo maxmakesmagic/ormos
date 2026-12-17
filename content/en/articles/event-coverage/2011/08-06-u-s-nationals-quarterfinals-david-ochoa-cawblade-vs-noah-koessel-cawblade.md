@@ -44,7 +44,7 @@ archive_source:
   sha256: 71d12df718800fa086c5217c4828b59e21feef732c17608ac6824228b49baeef
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/qf%20ochoa%20koessel.jpg)
+![](https://i.ormos.uk/b1/77/b1773b0314fd2945a9dbf4aa45188257a1dea8866f0b01df97bd02cc68f08a3f.jpg)
 
 ### Game One
 
@@ -66,7 +66,7 @@ Yet another Colonnade from Koessel allowed him to take out Jace and we were back
 
 **David Ochoa 1 – 0 Noah Koessel**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/qf%20ochoa.jpg"></div>&#10;&#10;			<div><i>David Ochoa</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a3/b6/a3b6bde3e195dd894bced9517f56e4df735c36d21cfe52e7fd52fc401e51ac78.jpg"></div>&#10;&#10;			<div><i>David Ochoa</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Two
 
@@ -84,7 +84,7 @@ More Angels and Sphinxes were inefficient, as another Wrath sent them all packin
 
 **David Ochoa 1 – 1 Noah Koessel**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/qf%20koessel.jpg"></div>&#10;&#10;			<div><i>Noah Koessler</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/42/69/42693b4751386150c9b6d0c9fb2f02d94d0c5e56ce9c27a384d66c973cdffbe6.jpg"></div>&#10;&#10;			<div><i>Noah Koessler</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Three
 
@@ -102,7 +102,7 @@ Koessel scooped up the cards. He had a decent hand, but multiple [Spell Pierce](
 
 **David Ochoa 2 – 1 Noah Koessel**l
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/qf%20graveyard.jpg)
+![](https://i.ormos.uk/3c/f3/3cf3a0e49138180ff0100013aa68d986031a7af19dae3f72acf814bf742a67ca.jpg)
 
 ### Game Four
 

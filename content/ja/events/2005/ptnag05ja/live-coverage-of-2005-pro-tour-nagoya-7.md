@@ -99,7 +99,7 @@ render_recovery:
 
 **・山添 誠(愛知)** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jf1_1.jpg">&#10;      <i>ラストチャンス予選突破者、山添 誠（愛知）</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/7f/0e/7f0e04b3a17b3179cd317f882ce4cdb837ec4b3f3c333c29c0110b29fe429c15.jpg">&#10;      <i>ラストチャンス予選突破者、山添 誠（愛知）</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 まず一番乗りで権利を獲得したのは愛知の山添であった。  
  以前は積極的にマジックに取り組み、いくばくかの戦績を残してきた彼だが、他にしなければならないこと、やりたいこともあり、ここ最近はマジックから離れることが多かったという。
@@ -120,7 +120,7 @@ render_recovery:
 
 **・工藤 耕一(埼玉)** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jf1_2.jpg">&#10;      <i>ラストチャンス予選突破者、工藤 耕一（埼玉）</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/94/d1/94d1058f3674cb0c98fea9e9c659e1f4f1d4314a8274223e52423796ad21e46a.jpg">&#10;      <i>ラストチャンス予選突破者、工藤 耕一（埼玉）</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 東京の認定大会『五竜杯』の主催も努める「戦う認定ジャッジ」工藤。先のGP大阪でもチーム「Ton\_Toro Demon」で9位に入賞と、今まさに旬のプレイヤーと言えるだろう。
 
@@ -139,7 +139,7 @@ render_recovery:
 
 **・久木 武(京都)** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jf1_3.jpg">&#10;      <i>ラストチャンス予選突破者、久木 武（京都）</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/1b/6d/1b6d2f401a8f42729ae7477b760326a917dad0a239ccddbc357fde72274c241e.jpg">&#10;      <i>ラストチャンス予選突破者、久木 武（京都）</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 普段はあまりプロツアー予選に出ることもなく、弟さんとカジュアルに楽しむことが中心という久木。この名古屋予選も、今日のラストチャンス予選が初めての挑戦であったそうだ。
 
@@ -153,7 +153,7 @@ render_recovery:
 
 **・相澤 裕一(愛知)** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jf1_4.jpg">&#10;      <i>ラストチャンス予選突破者、相澤 裕一（愛知）</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/fb/55/fb55ba4e0331002298c23d93b455f9b8752a1605fb5357188b48d74547e0b0bf.jpg">&#10;      <i>ラストチャンス予選突破者、相澤 裕一（愛知）</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 …と、ここまで3人を紹介してきたが、最後の1人たる相澤へのインタビューが時間の関係で不可能となってしまった。この場をお借りして、彼本人と読者の皆様にお詫びしたい。
 

@@ -107,7 +107,7 @@ Then came [ChannelFireball](http://store.channelfireball.com/landing), based aro
 
 **Team Doge:** Top 25–ranked Christian Calcano headlines a new team, looking to mix it with the big boys. They have the numbers—there's ten of them to test—but outside Calcano there's a lot to prove.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds10/Christian%20Calcano.jpg)
+![](https://i.ormos.uk/5f/f8/5ff87a353e33a8dfa3fd0b30c0d963403bce19769e7f07fe7ac3a247ef8cd7f3.jpg)
 
 *Christian Calcano*
 
@@ -187,7 +187,7 @@ As the ten rounds of Modern unfold, we'll begin to get a sense of the new Modern
 
 Randy knows a thing or two about Magic, and Modern, and Magic coverage, and it's great that he'll be part of the broadcast once again in Valencia. He'll be bringing all his Hall of Famer experience to bear as we break down the new Modern format for you, and giving us his expert in-game analysis in the booth. Pro Tour Historian Brian David-Marshall and Limited Information columnist Marshall Sutcliffe anchor our play-by-play team, with a cast of casters that also includes Zac Hill, Tim Willoughby, and Rashad Miller. As usual, I'll be anchoring the newsdesk coverage, bringing you all the scores, standings, hot stories, interviews, deck techs, guests, and more, across sixteen rounds of live Magic action.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptavr12/coverage2.jpg)
+![](https://i.ormos.uk/d0/a4/d0a413932381f11930508ec314aee6b7fdfd5aee7b340681a369a715ddab0ef4.jpg)
 
 Then it's Sunday, and a new innovation for the coverage team. For the first time, every turn of Sunday action will be seen live. No more cutting between matches. No more getting across to a quarter final just as it ends. On Sunday, we'll show you every match in its entirety, one quarterfinal at a time, and then the two semifinals back to back, before our final offering. Both the quarters and semis are best two-out-of-three, making seeding even more important, so expect the last couple of rounds on Saturday to be wild, especially if team allegiances come into the mix. We're delighted to say that—unless he has something more pressing to do, like, say, playing in the Top 8—Hall of Famer Luis Scott-Vargas will be joining us for all the Sunday action.
 

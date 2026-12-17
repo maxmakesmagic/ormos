@@ -63,7 +63,7 @@ render_recovery:
   occurrences: 12
 ---
 amp;channel=magicamp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
- -->![](http://wizards.com//mtg/images/daily/events/gppar14/closing.jpg)  
+ -->![](https://i.ormos.uk/ed/f2/edf27b44b902e74957d08a057859f429f339980eef000c4a35155332a858c101.jpg)  
   
 
 Day One of Grand Prix Paris 2014 is in the books. And what a day it was! We saw amazing **Magic** being played by some of the world's best and brightest, and we saw the Legacy format at its best. 1,587 hopefuls entered the tournament but only 186 of them managed to escape the first nine rounds with scores of 7-2 or better. 
@@ -77,7 +77,7 @@ Join us then, both on text and video, as we bring you all the action, all the ex
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowLL.png)  
+[![](https://i.ormos.uk/9f/3a/9f3a52c0ee80fd2fd5f153a74d09e7b501e5d399c21dffe1b372ec4e1a216ddd.png)  
 Top 8 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gppar14/welcome) 
 
 [![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)  

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/928.jpg)*Takamasa Fukata vs. Kentarou Yuasa*
+![](https://i.ormos.uk/b9/2c/b92c022db024edd580235ff5606a67b5c5c6e8b0e667a39d578eb5058d69f38b.jpg)*Takamasa Fukata vs. Kentarou Yuasa*
 
 Kentarou Yuasa looked dangerous. With his carefully unkempt goatee, bright yellow and orange striped shirt, and a "take-no-guff" attitude, he was dead serious. Fukata Takamasa also looked dangerous, but that's because he was on fire, figuratively! Orange-red flames criss-crossed his purple shirt, and on top of that his pants were bright red! Perhaps it was poetic justice that the match revolved around each attempting to burn the other out.
 
@@ -61,7 +61,7 @@ Fukata's rock defeated the weak scissors of Yuasa, and he opted to play. No mull
 
 An end of turn Fukata Prophetic Bolt parked itself at Yuasa's dome, netting Fukata an Angelic Shield. While Fukata's Lightning Angel's efforts to make it to the table were Undermined, Fukata's Meddling Mage (naming Undermine) did show up to oppose that ubiquitous speedbump of IBC, Nightscape Familiar.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/929.jpg)*Kentarou Yuasa*
+![](https://i.ormos.uk/33/29/3329e36e21ca0eb3f307b12ded2b1b91ba6e1ca39ea1442a5c698a063235f5da.jpg)*Kentarou Yuasa*
 
 The Familiar was replaced by a Shivan Zombie, who grimaced as the Meddling Mage became that more bothersome through a second Angelic Shield. Yuasa just wouldn't let Fukata keep any men on the board, Excluding both Galina's Knight and another Lightning Angel in the same turn! Finally, a Galina's Knight showed up. Yuasa's hand of Urza's Rage, Fire/Ice, and Undermine had a problem threatening the safety of Fukata's creatures, but the Shivan Zombie kept hammering home. Yuasa's Void for 2 cleared the board, and he Fired Fukata to 12. With an Undermine and Rage in hand, there appeared to be little for Yuasa to worry about. A Lightning Angel attempted to turn the match around in the favor of Fukata, but an Urza's Rage with kicker bought Yuasa the win.
 
@@ -69,7 +69,7 @@ The sideboarding period ran particularly long. Yuasa's strategy added Excludes t
 
 Opting to start in the second game, Fukata drew the dreaded one land hand and mulliganed, despite a proliferation of Meddling Mages and Goblin Legionnaires in hand. He dropped a Meddling Mage naming Shivan Zombie on turn 2 and was unhindered by Yuasa's Nightscape Familiar . Fukata' second Meddling Mage naming Exclude joined its brother. Fire cleared a Shivan Zombie out of the way of Fukata got nervous as his Mage naming Shivan Zombie was set on Fire, but a Goblin Legionnaire helped add to the beats, even though he hadn't drawn a third land yet! Fukata finally got an Island out on turn 7. Two Urza's Rages helped him slam through the sudden beats in five minutes.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/930.jpg)*Takamasa Fukata*
+![](https://i.ormos.uk/7a/a0/7aa0c61afa3f7f693e3a3287cf2154b745d30f732e84c83fb1b0c67438357973.jpg)*Takamasa Fukata*
 
 At first, neither player touched their sideboard for the third game. Both assumed that their alterations would do the job. Yuasa stuck by his decision but Fukata quickly frowned and made a rapid alteration in ten seconds. 20 minutes remained on the clock for the flares to fly. Yuasa started for the third time with an Urborg Volcano. A second Volcano gave Fukata a window to play Meddling mage briefly, naming Exclude again. Yuasa played his first blue source of the game, a Shivan Reef, but an Ice gave Fukata the freedom to play a Lightning Angel with confidence.
 

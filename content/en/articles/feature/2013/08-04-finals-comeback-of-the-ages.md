@@ -96,7 +96,7 @@ Reid Duke's whole year has been leading up to this one match. After a heartbreak
 
 That would be Shahar Shenhar. At 19-years old, his pro career is just hitting its stride, but already he has three Grand Prix titles to his name. Everyone who has worked with him agrees, it's only a matter of time before he becomes a fixture in Pro Tour Top 8s. In the , he dogged Duke's heels and cruised to the Top 4. He didn't get time to rest, though. As captain of Team Israel he had to play in the World **Magic** Cup. They struggled through Day One, barely making pool play with a 4-3 record. They escaped Stage 1, but the wheels came off in the Top 16. Their run ended with a disappointing 0-3 finish. Shenhar shrugged it off and turned his attention back to his individual Top 4, dispatching Hall of Famer Ben Stark in the semifinals.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/finals1.jpg)  
+![](https://i.ormos.uk/20/c6/20c6f8ece5aa9f3ca197adbafd15dea750b47f79fb2400c2a6bc078b576b1fc6.jpg)  
 *Two young and gifted **Magic** players, each having stellar weekends, battle it out in the final match of the weekend. The winner would be given the title of 2013 **Magic** World Champion.* 
 
  
@@ -117,7 +117,7 @@ Duke had taken damage from his lands, and a [Snapcaster Mage](https://web.archiv
 
 Duke's opening salvo was a [Slippery Bogle](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle) enchanted with just [Keen Sense](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keen+Sense) and [Rancor](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) before attacking. Shenhar flashed in [Snapcaster Mage](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and blocked, getting the creature off the table. This was to be something of a theme for the game, Shenhar answering threats, but Duke keeping up card parity.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/finals2.jpg)  
+![](https://i.ormos.uk/9b/78/9b781ed28dbca7506cc61d99abd4d9bfed7632d9e2b5c6ee6be42fc6d85efa17.jpg)  
 *Shenhar starts his climb back into the match.* 
 
  
@@ -138,7 +138,7 @@ Still, the odds heavily favored Duke. He only needed to win one of the next two 
 
 Again he started out right with [Slippery Bogle](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle) and a wealth of enchantments. Shenhar played Vendillion Clique inside Duke's fourth-turn draw step to see what was up and get an attacker into play, but the cost was heavy: Duke's attack brought him to just 6. Shenhar wouldn't let him through again.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/finals3.jpg)  
+![](https://i.ormos.uk/ed/71/ed71a02798f8765d909ed4d9daefc9253f684300cdba8fb47fdc59a835c324b2.jpg)  
 *Duke's deck can keep itself flowing with cards when it needs to.* 
 
  
@@ -169,12 +169,12 @@ Down came [Thundermaw Hellkite](https://web.archive.org/web/20130804000000/https
 
 Duke nodded. "Kill me," he said with a smile.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/finals4.jpg)  
+![](https://i.ormos.uk/3a/f2/3af25ebe880f2670f6d9c508d97f8b56ecc9f73e9bfaf5fad1aace1e6cef01cb.jpg)  
 *Shenhar obliged him, and Duke offered the handshake.* 
 
  
 
 The crowd erupted in cheers. In a moment Shenhar was mobbed by a Who's Who of American **Magic** - Ben Stark, Eric Froehlich, Tom Martell, Josh Utter-Leyton and Team USA, all smiling from ear to ear and congratulating him on an incredible victory.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/finals5.jpg)  
+![](https://i.ormos.uk/c4/82/c482560090de6c50afdcf6d8398cf4f96693e412e872191d6b82a09118c67e23.jpg)  
 ***Congratulations to Shahar Shenhar, the 2013 Magic World Champion!***

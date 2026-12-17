@@ -190,7 +190,7 @@ However, what [Omenspeaker](https://web.archive.org/web/20131105000000/https://g
 
 The card I'd like to put here instead is [Magma Jet](https://web.archive.org/web/20131105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet). It similarly helps you scry to find what you're looking for and can slow down a creature onslaught, but it has the added bonus of being an instant. Between the damage and scrying, [Magma Jet](https://web.archive.org/web/20131105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) is quite good in this deck—let's play with the full four.
 
-![Magma Jet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
+![Magma Jet](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)
 
 ![Lightning Strike](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
 
@@ -222,7 +222,7 @@ If you don't own [Mizzium Mortars](https://web.archive.org/web/20131105000000/ht
 
 [Steam Augury](https://web.archive.org/web/20131105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Augury) hasn't found a great home elsewhere because you leave the choice in your opponent's hands. Often, that's not what a control deck wants: it is looking for specific cards, which is what made [Fact or Fiction](https://web.archive.org/web/20131105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) so powerful and [Steam Augury](https://web.archive.org/web/20131105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Augury) not quite as splashy.
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
 However, what if instead of a get-what-I-want spell, we looked at [Steam Augury](https://web.archive.org/web/20131105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Augury) as a value draw spell?
 
@@ -240,7 +240,7 @@ This card is also extremely important for fighting off [Master of Waves](https:/
 
 ![Essence Scatter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Essence+Scatter)
 
-![Negate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)
+![Negate](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)
 
  
 
@@ -248,7 +248,7 @@ Countermagic is fairly well positioned in this deck. Not only is it the right ca
 
 [Izzet Charm](https://web.archive.org/web/20131105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Charm) covers a lot of your early-game noncreature bases, so I'm not as concerned with keeping [Negate](https://web.archive.org/web/20131105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) around. I'd rather have something that is stronger as the game goes on and is better against more threats, meaning you have additional answers to something like Ætherling. The card I'd like for that spot is [Dissolve](https://web.archive.org/web/20131105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve), swapping straight over [Negate](https://web.archive.org/web/20131105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate).
 
-![Opportunity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opportunity)
+![Opportunity](https://i.ormos.uk/bd/b2/bdb280250ca034cd7745e98e51370b47ba0472dd310d0fca107791e8a031f7d6.jpg)
 
  
 

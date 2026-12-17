@@ -44,7 +44,7 @@ archive_source:
   sha256: 209fd76e0517e5c9ba55d71ee188e439b2c00b29cd5f91b1114c60ca5ee01a62
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/t8_jones.jpg)*Craig Jones* 
+![](https://i.ormos.uk/9a/c7/9ac775cd8137ea2e481072e63466d2348d7e412bf10a976f366cd58fee28de4e.jpg)*Craig Jones* 
 
 **Craig Jones**
 
@@ -72,7 +72,7 @@ render_recovery: []
 
 **What was your reaction when you heard the Pro Tour was coming to Honolulu? What activities have you done in Hawaii outside of playing Magic?** Pretty good. It's nice to see such exotic locations. I got to walk up and down Diamond Head.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/t8_osyp.jpg)*Osyp Lebedowicz* 
+![](https://i.ormos.uk/1c/ba/1cbaaa3b5ca999c83ff06bfa144b2beecab04e2ed3cb03690ef71ef8b6632be7.jpg)*Osyp Lebedowicz* 
 
 **Osyp Lebedowicz**
 
@@ -100,7 +100,7 @@ render_recovery: []
 
 **What was your reaction when you heard the Pro Tour was coming to Honolulu? What activities have you done in Hawaii outside of playing Magic?** I was excited. I hung out on the beach and macked it to some honeys.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/t8_chan.jpg)*Tiago Chan* 
+![](https://i.ormos.uk/e5/d6/e5d6e0d7404b5f66aad946f6d2b4d2a0438703259c20a2cfc892a0b650897a4b.jpg)*Tiago Chan* 
 
 **Tiago Chan**
 
@@ -130,7 +130,7 @@ render_recovery: []
 
 **What activities have you done in Hawaii outside of playing Magic?** I went to the Waikiki Beach.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/t8_bracht.jpg)*Max Bracht* 
+![](https://i.ormos.uk/f1/af/f1af19d6352f5be9b3ad2685bb222597574b2d20fd22775093c9f7e0eb1296e1.jpg)*Max Bracht* 
 
 **Max Bracht**
 
@@ -158,7 +158,7 @@ render_recovery: []
 
 **What was your reaction when you heard the Pro Tour was coming to Honolulu? What activities have you done in Hawaii outside of playing Magic?** I was quite happy because of the nice place and one week of school vacation before the event. We were just hanging around at the beach.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/t8_oruel.jpg)*Olivier Ruel* 
+![](https://i.ormos.uk/8d/50/8d50c499fccd54a33406d2428305c140b71c05dabea6c672ac233ed0808789cf.jpg)*Olivier Ruel* 
 
 **Olivier Ruel**
 
@@ -186,7 +186,7 @@ render_recovery: []
 
 **What was your reaction when you heard the Pro Tour was coming to Honolulu? What activities have you done in Hawaii outside of playing Magic?** - "Yeeee! Woooo! Youpi!" - I wrote postcards to mom, Alex, and Emile (hi all!) and went to the beach.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/t8_ruud.jpg)*Ruud Warmenhoven* 
+![](https://i.ormos.uk/50/3a/503abdeea3df1eab25fb7547568719f8f1da20786598e67ba701eade5bd37240.jpg)*Ruud Warmenhoven* 
 
 **Ruud Warmenhoven**
 
@@ -216,7 +216,7 @@ render_recovery: []
 
 **What activities have you done in Hawaii outside of playing Magic?** Surfling, playing Volleyball, flirting with the Subway girl.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/t8_herberholz.jpg)*Mark Herberholz* 
+![](https://i.ormos.uk/89/ca/89caa81078b2ce63c6351a418ca9aa43ef613e655a0f96b2c1c976ff7df3e848.jpg)*Mark Herberholz* 
 
 **Mark Herberholz**
 
@@ -244,7 +244,7 @@ render_recovery: []
 
 **What was your reaction when you heard the Pro Tour was coming to Honolulu? What activities have you done in Hawaii outside of playing Magic?** Sweet! Booze, beaches, and babes. What could be better? Went to a few bars, I plan to do more in the following week.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/t8_aruel.jpg)*Antoine Ruel* 
+![](https://i.ormos.uk/9c/55/9c559781acb47cb75bc163472ef9e1dda2443a286b1ddd66610d612166917122.jpg)*Antoine Ruel* 
 
 **Antoine Ruel**
 

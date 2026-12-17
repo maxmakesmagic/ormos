@@ -197,7 +197,7 @@ render_recovery:
   - Nezumi Cutthroat
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpyoko04/fin_1.jpg)
+![](https://i.ormos.uk/77/c3/77c31c9e276b4af1996bb70126ff24ac343c4aceff0c23faa9fb5efcfceb6958.jpg)
 
 **加藤**「ねぇ、鍛冶君～。《霜剣山の暴れ者/Sokenzan Bruiser》抜いていい？」
 
@@ -221,7 +221,7 @@ render_recovery:
 
 しかし、3枚で土地が止まってしまった加藤は2枚目の《かまどの神/Hearth Kami》を展開するに留まる。鍛冶も土地は順調に伸びるのだが、《武道家の庭師/Budoka Gardener》を追加するのみと、コストの大きいクリーチャーを引いて来れない。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/fin_2.jpg)
+![](https://i.ormos.uk/1d/ff/1dff2c33ad58b548fbbe82cc0164c7cccf321b957278b23699bde8b91260dae6.jpg)
 
 そうしている間に、4マナ目を引き込んだ加藤は《火の咆哮の神/Kami of Fire's Roar》《霜投げ/Frostwielder》《霜投げ/Frostwielder》と畳み掛け、2枚目の《火の咆哮の神/Kami of Fire's Roar》まで召喚されてしまっては、鍛冶の場に9枚並んだ土地ではどうすることも出来なかった。
 
@@ -244,7 +244,7 @@ render_recovery:
 
 試合終了後―――――
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/fin_3.jpg)
+![](https://i.ormos.uk/1c/1c/1c1cdf383b8739d978726f54eb68d2fa68803e64a4fd71cf647121d9ffb1a346.jpg)
 
 **鍛冶**「あー、悔しいー。もう1回やろ！！」  
 **加藤**「やるぞー！！」

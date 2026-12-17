@@ -255,7 +255,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds03/a950.jpg)
+![](https://i.ormos.uk/08/27/08277effb98cc6c92f1abd1a4dc957f10ba8f3374f5628dbde5b88dcda676e5a.jpg)
 
 CMU/TOGIT member Craig Krempels has an outside shot of winning this year's Rookie of the Year race. It would involve a 1st or 2nd place finish this weekend and for Rookie race frontrunner Masashi Oiso to be abducted by aliens. Craig was playing a Mirari's Wake deck with Exalted Angels and Decree of Justice. 
 
@@ -301,7 +301,7 @@ Craig: "I'm pretty sure I would have won...awful Goblins."
 
 Matt opened with Piledrivers on turns two and three. When Craig tried Moment's Peace, Matt had the Flaring Pain at the ready. A post-attack Volcanic hammer was sent domeward and the New Jersey native fell to ten. He hopped back up to 12 on the basis of Renewed Faith and killed the Piledriver with a Wrath of God.
 
-![](http://www.wizards.com/sideboard/images/worlds03/a952.jpg)
+![](https://i.ormos.uk/a3/e6/a3e67aff5e54e689842e0866fedf9f50f89198f1bb71d040e4c93606e7916c1a.jpg)
 
 Matt played deliberately and did some mental math. When it summed in his favor he acted quickly and played out a Barbarian Ring, Sulfuric Vortex and a Goblin Sledder. Craig slipped back to ten and faced-up an Exalted Angel. 
 

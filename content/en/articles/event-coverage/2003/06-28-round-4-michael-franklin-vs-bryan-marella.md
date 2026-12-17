@@ -44,7 +44,7 @@ archive_source:
   sha256: ed37e78264b2a2502a8fbb75daffa2ce851c18a698b9ec40757c4543aa836a02
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a806.jpg)
+![](https://i.ormos.uk/3a/0b/3a0b3c07b6fb68b5cc714d4136a8ce72f5541d23b3b6fc6878e712ce32d1d355.jpg)
 
 Michael hails from Newport Beach, California. "I ground in yesterday with this deck, but I changed my sideboard before today," he added. This is his first big tournament. "I want to say hi to my friend Bradley Neutell - he showed up and helped me out a lot yesterday," Michael told me before the match. 
 
@@ -74,7 +74,7 @@ Bryan's first land was a [Swamp](https://web.archive.org/web/20030628000000/http
 
 Michael played a [Wild Mongrel](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and attacked on the next turn, then played a [Phantom Centaur](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur). All was for naught, though, when Bryan played his [Mutilate](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate) to kill all of Michael's creatures. Michael then went to 18 to play an [Opposition](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition), one of three cards left in his hand. He then played a [Birds of Paradise](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and began tapping Bryan's swamps.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a808.jpg)
+![](https://i.ormos.uk/2d/c9/2dc9797b3473f7b5787dfeceb72527e28036d323b987c19d48113391b4fc8dd9.jpg)
 
 Bryan played a [Cabal Coffers](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Coffers) and passed the turn, seemingly distraught by this state of affairs. He knocked on his deck twice, hoping to pull something good off the top, and said, "Wow," when he played another [Swamp](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp). 
 
@@ -106,7 +106,7 @@ The first play of this game was Bryan's [Duress](https://web.archive.org/web/200
 
 Michael played a [Wild Mongrel](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and passed the turn. He swung with the [Mongrel](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mongrel) for two on his next turn, and then played a Llanowar Elf to keep his creatures company. Bryan played another [Swamp](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), bringing his total to seven, and cast a [Duress](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) – but Michael had the [Envelop](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop) to stop the spell.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a807.jpg)
+![](https://i.ormos.uk/9f/cc/9fcc11851803f24d307e0b8be72cedce9431dbf83eeb1708bcc80f1d57b51bd6.jpg)
 
 Going for broke with two cards in his hand, Michael played another [Wild Mongrel](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). Bryan answered with a [Cabal Therapy](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) and named [Circular Logic](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic), which was one of the two cards in Michael's hand. He then cast a [Corrupt](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt) for seven at one [Wild Mongrel](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), bringing himself back up to 22 life.
 

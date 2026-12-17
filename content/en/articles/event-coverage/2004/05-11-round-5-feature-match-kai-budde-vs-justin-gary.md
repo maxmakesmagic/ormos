@@ -62,4 +62,4 @@ Gary 2 - Budde 0
 
 Justin had said going into the Auction that he felt people would underestimate the Avon [Legacy Weapon](https://web.archive.org/web/20040511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legacy+Weapon) deck and that he hoped to get it. It came at a reasonable price - 6 cards, 16 life - and is working well for him so far. Kai, on the other hand, wouldn't commit to any deck and was stuck with the dregs. He's 0-2 with it so far, and I expect him to go 0-3.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi04/fm4_1.jpg)
+![](https://i.ormos.uk/67/1f/671f831dba9a86e3ac98ef57d255a2d00ab2a4b45caa4389fb6e17fea9434227.jpg)

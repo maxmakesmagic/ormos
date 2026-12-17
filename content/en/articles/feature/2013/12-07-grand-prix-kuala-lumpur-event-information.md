@@ -98,7 +98,7 @@ Many Grand Prix offer additional services to participants, such as Sleep-In Spec
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/events/promo/batterskull.jpg)
+![](https://i.ormos.uk/fc/56/fc56e675557ef92063e8a461daf557e6f3a3d37fbcfde13eb0f38c6849cd8ccb.jpg)
 
 Welcome to Kuala Lumpur! The federal capital and most populous city in Malaysia, Kuala Lumpur is the cultural, financial and economic centre of Malaysia. Kuala Lumpur is one of the most-visited cities in the world, with tourists driven by the city's cultural diversity and wide gastronomic and shopping variety. Kuala Lumpur is also home to the tallest twin buildings in the world, the Petronas Twin Towers, which have become an iconic symbol of Malaysia. 
 
@@ -194,7 +194,7 @@ Other Grand Prix Kuala Lumpur Trials will be run at WPN locations in the weeks l
 
 Find a Trial Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Byes earned through Planeswalker Points are calculated using the Planeswalker Point totals from all reported events as of the Wednesday immediately before the Grand Prix. (For Grand Prix Kuala Lumpur, the cutoff date will be January 22nd.) Points earned in tournaments held at the Grand Prix event site do not count toward earned byes at that Grand Prix. Byes will be given to players in the Grand Prix based on the following criteria: 
 

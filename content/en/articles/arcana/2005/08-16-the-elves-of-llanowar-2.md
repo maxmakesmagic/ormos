@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This guy has been popping out of boosters since the inception of **Magic**: 
 
-![Llanowar Elves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
+![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)
 
 So it's only right that, for this year's return of [Llanowar Elves](https://web.archive.org/web/20050816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) to the [Core Set](https://web.archive.org/web/20050816000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expansion/9e), their look be consistent with Anson Maddocks's original piece.
 
@@ -79,4 +79,4 @@ Compare that with the look of other elves from the forests of Llanowar. Here are
 
 Fear the elf 'hawk.
 
-![Llanowar Elves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
+![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)

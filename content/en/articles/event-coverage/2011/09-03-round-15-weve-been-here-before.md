@@ -59,7 +59,7 @@ But Scott-Vargas came into the match undefeated in the Constructed portion of th
 
 Neeman's Modern list, like Scott-Vargas's, was also doing most of the legwork. He had gone 3-3 in Limited matches, but 7-1 with his [Empty the Warrens](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens) combo deck.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r15_neeman_scott-vargas.jpg)
+![](https://i.ormos.uk/17/bc/17bc1611806b69384306286008c53a7f7dfb99d68521287132388a59b04a828b.jpg)
 
 *Underdog Luis Scott-Vargas looks to even up his record against the formidable Jeremy Neeman.*
 
@@ -77,7 +77,7 @@ When he attacked his 2/2 Nacatl into sixteen waiting Goblin tokens, it elicited 
 
 Neeman 1, Scott-Vargas 0
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r15_scott-vargas.jpg)
+![](https://i.ormos.uk/c2/7d/c27ddcb6d8acb2c7e155e078b94dd6a0acf235c1fd62d31046cc2317b0ea0958.jpg)
 
 *For a guy who professes to love control decks, LSV sure does attack with a lot of [Wild Nacatl](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)s.*
 
@@ -99,7 +99,7 @@ In came a 3/4 [Tarmogoyf](https://web.archive.org/web/20110903000000/http://gath
 
 Neeman 1, Scott-Vargas 1
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r15_neeman.jpg)
+![](https://i.ormos.uk/c3/19/c3199cb4b53f6ebaf7b5b4438eea9b71888d329580d407b271ce1ad30a039a65.jpg)
 
 *Jeremy Neeman—Luis Scott-Vargas's kryptonite?*
 

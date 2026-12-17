@@ -37,7 +37,7 @@ archive_source:
   sha256: 8e156614befa9bc0f642bdfa77c3550bac2a0262ea55e3b52145e5d4244a801a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a993.jpg)
+![](https://i.ormos.uk/4b/aa/4baa42f43c4a2f0ebc4ff7ec9429e0be6ba5f4e7cd683608fb3329b197403778.jpg)
 
 There's 535 players without byes,  
  50 players with one bye  

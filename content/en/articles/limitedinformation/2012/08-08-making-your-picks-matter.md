@@ -96,7 +96,7 @@ Cards you are unlikely to play will often fall under one of the following catego
 *   Cards that only work well in conjunction with specific other cards (that you don't have yet)
 *   Cards that only work well in a deck that functions very differently than the deck you are attempting to draft (e.g. [Fog Bank](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog+Bank) in a beatdown deck or [Reckless Brute](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Brute) in a control deck)
 
-<table><tbody><tr><td><div><div><img alt="Naturalize" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Naturalize"></div></div></td><td><div><div><img alt="Fog Bank" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fog+Bank"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Naturalize" src="https://i.ormos.uk/75/fe/75fe769346e233b72857b52a2af805f0fbe07b38ae7c574cee107410e3a42ff0.jpg"></div></div></td><td><div><div><img alt="Fog Bank" src="https://i.ormos.uk/6e/e7/6ee7421710045d42816fab9cb15db19024a27bdb7c85591729ddf1a6fd87049a.jpg"></div></div></td></tr></tbody></table>
 
 Whereas cards you probably won't need tend to fall under one of these categories
 
@@ -138,7 +138,7 @@ If I'm deep in the third pack, and I'm drafting a blue-red deck, and I have the 
 
 While the [Primal Clay](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Clay) would offer me a marginal upgrade over the [Canyon Minotaur](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur) that would otherwise end up in my deck, [Harbor Serpent](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbor+Serpent) is a fantastic card when you're playing against other blue decks (and is consequently the kind of card that I *will* draft whenever I don't have to give up much to get it).
 
-<table><tbody><tr><td><div><div><img alt="Primal Clay" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Primal+Clay"></div></div></td><td><div><div><img alt="Canyon Minotaur" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Canyon+Minotaur"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Primal Clay" src="https://i.ormos.uk/ed/d0/edd0e3e98fcc8b9520f272c38a6e94471da6b811db25309391f38fdf00302e17.jpg"></div></div></td><td><div><div><img alt="Canyon Minotaur" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Canyon+Minotaur"></div></div></td></tr></tbody></table>
 
 ### Keeping Your Options Open
 
@@ -164,7 +164,7 @@ Just because a card isn't going to make it into your main deck doesn't mean you 
 
 [Harbor Serpent](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbor+Serpent) is a particularly good example of a card that I (usually) don't want to main deck, but will immediately sideboard in whenever I'm playing against another blue deck (and often when I'm playing against green decks full of big creatures...). But reactive cards like [Naturalize](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize), [Plummet](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet), [Negate](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), [Erase](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erase), and to a lesser extent cards like [War Falcon](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Falcon) (which is a great blocker against aggressive decks even if you can't reliably attack with it) are worth snatching up earlier than you might think because of their potential to swing matchups.
 
-<table><tbody><tr><td><div><div><img alt="Plummet" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Plummet"></div></div></td><td><div><div><img alt="Negate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Negate"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Plummet" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Plummet"></div></div></td><td><div><div><img alt="Negate" src="https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg"></div></div></td></tr></tbody></table>
 
 No, you shouldn't take these sideboard cards (with the possible exception of [Harbor Serpent](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbor+Serpent)) over crucial main deck pieces—but anytime you have the ability to grab a sideboard card on the cheap, you should jump at the opportunity.
 

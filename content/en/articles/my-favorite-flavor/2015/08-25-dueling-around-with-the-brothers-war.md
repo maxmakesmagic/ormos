@@ -90,7 +90,7 @@ Here at My Favorite Flavor, we don't have that problem. When the fine folks at W
 
 As crazy as it sounds, Urza has never been properly represented in card form. He did technically show up—in disguise and wildly underpowered—as [Blind Seer](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Seer). I refuse to count that, though. When most *Magic* players think about Urza, their minds go right to these three cards:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+[![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine)
 
@@ -102,13 +102,13 @@ Our Urza deck is going to run four copies of each "Urzatron" land (the name give
 
 If you get all three Urzatron pieces in play at once alongside a copy of [Urza's Factory](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Factory), you can start churning out Assembly-Worker tokens just like Urza intended. Neat, eh?
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tolarian+Academy)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy)
+[![](https://i.ormos.uk/13/61/1361ba4eb1011f6790b227560f8a78ccd090d23a440170f425f6c0834a253395.jpg)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karn%2C+Silver+Golem)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem)
+[![](https://i.ormos.uk/1f/36/1f3665e8f66e5a230b9105b0d253d9f8e6180a43dafbf74115646693274bcb32.jpg)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem)
 
 Even though Urza founded the Tolarian Academy and built Karn many years after the end of the war, they are among his most iconic achievements and belong in a deck attempting to chronicle his early adventures.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Rage)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)
+[![](https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)
 
 Here's another small concession to Urza's later years. Early on, [Urza's Rage](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) can pick off problematic creatures. Late in the game, it can win out of nowhere. Both of these decks are relatively underpowered, so this is an incredibly potent weapon that shouldn't be deployed lightly.
 
@@ -124,7 +124,7 @@ One of the most interesting aspects of The Brothers' War is that Urza and Mishra
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mightstone)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mightstone)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Bauble)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Bauble)
+[![](https://i.ormos.uk/11/2f/112f3d869f3018aba598b208072dfa3d73567fa3ff6a5b7eed27d9776cde3e09.jpg)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Bauble)
 
 Urza was no stranger to magical trinkets. [Urza's Bauble](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Bauble) is just that, but the [Mightstone](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mightstone) has a much deeper significance. It's Urza's half of the Thran powerstone tasked with keeping the Phyrexian portal inside the [Caves of Koilos](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caves+of+Koilos) shut. When Urza and Mishra came across the portal, the stone shattered and they each ended up with half. Both brothers coveted each other's artifact, and that conflict was the inciting incident that lead to a continent-spanning war.
 
@@ -138,7 +138,7 @@ The iconic [Ornithopter](https://web.archive.org/web/20150825000000/http://gathe
 
 Why did Urza have a pope hat with flowers on it? I don't remember this ever coming up in the books. I really hope he wore it with his sunglasses while strutting around Dominaria like he owned the place. At any rate, both of these cards help turn even our worst artifacts into live draws.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yotian+Soldier)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier)
+[![](https://i.ormos.uk/11/c2/11c2e338830066fcf82bdc542a4b5c7e8a911879ae1288131b1b36074fcdce7a.jpg)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier)
 
 Urza became the Chief Artificer of Yotia, and it was his base of operations during the first years of the war. [Yotian Soldier](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier)s made up a large portion of his fighting force, so they belong here as well.
 
@@ -152,7 +152,7 @@ Both of these creatures were created for Urza's army by [Tawnos](https://web.arc
 
 We have to take advantage of our [Mightstone](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mightstone) somehow, and there aren't a lot of artifact token makers from The Brothers' War era of *Magic*. [Tetravus](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tetravus) is a four-for-one that can be cast fairly easily with the Urzatron lands, making it one of the better cards in the deck.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Over+Matter)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Over+Matter)
+[![](https://i.ormos.uk/e4/c8/e4c80fc8ba8e240d0cc3908295049e37859a76c41287659d65f7b3a58b215520.jpg)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Over+Matter)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=15162)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=15162)
 
@@ -230,7 +230,7 @@ This unassuming piece of pottery is the doomsday weapon that Urza unleashed to e
 
 *Time Spiral* gave us a Mishra card, so we don't have the same problem we did with Urza. Lucky for us, it's a good one:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%2C+Artificer+Prodigy)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%2C+Artificer+Prodigy)
+[![](https://i.ormos.uk/68/9f/689faaab2e9522ee8dd377b67e7da9d0b898e9cb4383ae7345df24b5664dc5a7.jpg)](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%2C+Artificer+Prodigy)
 
 I love that the Urza deck ended up with a blue-red color identity and this one is going to be blue-black-red. It shows the brothers' divergent paths as Mishra is slowly corrupted by Phyrexian influences. I'd say that Urza is partially white-aligned (Jeskai-colored) by the start of *Invasion*, but I see him as pure blue-red during The Brothers' War.
 

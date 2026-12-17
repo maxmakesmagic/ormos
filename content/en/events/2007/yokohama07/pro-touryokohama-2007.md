@@ -53,7 +53,7 @@ archive_source:
   sha256: cdefb52a37b5c3f7ab00efed94310e8499f321848a4f61db8310b42f79c2d27e
 render_recovery: []
 ---
-![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2007/pt_yokohama_wide.jpg)
+![](https://i.ormos.uk/3b/3d/3b3d79ab0bb19ead723d960775fa9a8093d032a1d122bfa3c0d8b2d8fd35eb8f.jpg)
 
 ### Pacific Convention Plaza Yokohama
 

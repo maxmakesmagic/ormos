@@ -59,7 +59,7 @@ With just one round to go, both of these players found themselves on the verge o
 
 Goodson mulliganed, and eventually led with Sparksmith, and while Starleaf cycled Eternal Dragon and Renewed Faith, got in with Goblin Warchief. Starleaf took the beats and then dropped Dawn Elemental. Goodson was forced to hold back. He made a second Warchief and was done. Starleaf complicated matters with a Silver Knight. Goblin Goon was no help. Starleaf was content to wait.
 
-![](https://www.wizards.com/sideboard/images/gpdet03/a928.jpg)
+![](https://i.ormos.uk/87/1c/871c8f40ff2a555ef1891ec7f7545d575a51fbba1435e4a13a7166a80820187e.jpg)
 
 Goodson had nothing to do. Starleaf cycled Decree of Justice for three soldiers, then untapped and played Dragon Scales on his Dawn Elemental, finally able to go on the offensive. Goodson piled on a Siege-Gang Commander and Piledriver, but did not attack. Starleaf held three cards. He cycled an Akroma’s Vengeance, but still did not have an eighth land for Akroma, Angel of Wrath. He wiped the board with a second Vengeance after attacking.
 
@@ -73,7 +73,7 @@ Again Goodson had to mulligan, staring at the ceiling as he did so. Then he went
 
 “I’ll cut, I’ll seriously cut.” – Derek Starleaf
 
-![](https://www.wizards.com/sideboard/images/gpdet03/a929.jpg)
+![](https://i.ormos.uk/b7/bf/b7bff508aadf4eef76ff9a026b59096342e1ea3ab0c7cb42d7ec9769586fd241.jpg)
 
 Unfortunately, Starleaf’s hand was also sub-par, and he fell first to six, then five cards. He didn’t need to go any further. He had double-plains and Silver Knight. Soon after he had Foothill Guide as well, and Goodson didn’t have anything on board. Goodson made a Goblin Sledder and fell to fifteen. He played his fifth land and a Siege-Gang Commander, leaving himself with just one card in hand. Starleaf cycled Renewed Faith, played his fifth land, and waited.
 

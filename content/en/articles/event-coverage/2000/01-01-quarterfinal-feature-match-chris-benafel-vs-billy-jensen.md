@@ -44,7 +44,7 @@ archive_source:
   sha256: e38d6777b6f724ee734a0aea545c1f86170103503a27ff51f3024da18980874d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/755.jpg)*Chris Benafel*
+![](https://i.ormos.uk/5b/7f/5b7f3342d635885303ea24bb710f06de3fe109ca2a99c7a661cd96be03af5773.jpg)*Chris Benafel*
 
 In a match pitting two big men with big personalities and similar decks against one another, Billy Jensen and Chris Benafel, both playing Fires, appeared loose for their quarterfinal match. With a friendly handshake, they wished one another good luck and proceeded quickly into the match, with Billy winning the coin flip.
 
@@ -76,7 +76,7 @@ On Billy's turn, he tapped five mana, played another Wurm and attacked with both
 
 Both players started this game with Llanowar Elves with Chris playing a Rishadan Port on turn two and relinquishing the turn, as did Huey on his turn after being Ported himself. With his Port tapped at the beginning of turn three, Chris played a mountain and cast Ghitu Fire, killing the Elf in an attempt to gain some mana advantage before Billy took a turn in which he played a Forest and ended his turn, Porting Chris's Port after the turn was up.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/750.jpg)*Billy Jensen*
+![](https://i.ormos.uk/95/43/9543fc5ef2e4d78e8c2dd7f1a13abba057e0dd08b71520562153de2690e62976.jpg)*Billy Jensen*
 
 After the Elf attacked for 1, Chris cast a Fires of Yavimaya, leading to his next turn, when he cast Llanowar Elf and Saproling Burst, making three tokens while asking "How many cards?" When Huey answered "six", Chris then asked "How many Slays" to which Billy, smiling, said two, later admitting he'd lied as he actually had three in hand. Billy then proved that he wasn't too far off, Slaying one of the token as he went to 9 life before casting his own Burst. Finally, after Chris stopped and thought for five minutes, he decided that the time was now and attacked with the two remaining 3/3 tokens and two Elves. Huey made three 4/4 token creatures, blocking the two tokens (one of which was then given +2+2 by the Fires) and an Elf, losing one point and going to 8 before Chris killed a second token with a Flametongue Kavu. Huey then cast a Bird that was immediately gated by a Shivan Wurm, stabilizing the table again.
 

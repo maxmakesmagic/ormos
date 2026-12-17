@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Tony Dobson* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/169.jpg)**Game 1** 
+![](https://i.ormos.uk/8b/1f/8b1fc826787787e67dcd907f3812fe3cb8598ec1397b8543b54c0349692f8ba9.jpg)**Game 1** 
 
 Arto won the die roll and chose to play, however the first spell to be cast was Noah's Yavimaya Barbarian. Arto cast a turn three Kavu Aggressor and a race began. Noah summoned a Viashino Grappler but that was merely a target for Arto's Zap. A turn 4 Llanowar Knight from Noah enabled him to continue the pressure but when Arto cast an Alloy Golem and named white it seemed as though he would be able to stall the ground. Noah attacked with all his creatures next turn, his Llanowar Knight became blocked and after dealing its two points and being backed up by a Scorching Lava to finish off the golem, was replaced by another Llanowar Knight. After Arto drew his next card and realised he couldn't stop Noah's creature assault he conceded. 
 

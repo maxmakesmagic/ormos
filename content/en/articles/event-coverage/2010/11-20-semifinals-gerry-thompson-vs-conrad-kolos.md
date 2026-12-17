@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Already a Grand Prix champion once over, Gerry Thompson sat down to his Semifinals match against Conrad Kolos with one thing on his mind: getting enough Pro Points to ensure he was qualified for the World Championships in December. To pull that off, he'd need to sneak through into the Finals. His opponent was not in the same position as Conrad Kolos had managed to win a slot on the U.S. National Team, guaranteeing himself an invite to Worlds.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/sfgerryt.jpg)
+![](https://i.ormos.uk/96/e1/96e174eb41bdd7dd651814321eeccc961c2cc6f4e1bde1e0e1d96b674544ec06.jpg)
 
 *Gerry Thompson*
 
@@ -68,7 +68,7 @@ A [Flight Spellbomb](https://web.archive.org/web/20101120000000/https://gatherer
 
 Conrad did indeed cast the 2/2 Cur, returning a copy of the card from his graveyard that had been milled by his opponent's attack. A turn later he had [Tel-Jilad Fallen](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Fallen), but Gerry managed to cast a [Chimeric Mass](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimeric+Mass) and [Soliton](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soliton). That gave him enough artifacts to active his [Kuldotha Forgemaster](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Forgemaster), which he did. The artifact he fetched up to put onto the battlefield? [Heavy Arbalest](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heavy+Arbalest). The equipment was a powerful combo with his 3/4 [Soliton](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soliton), able to begin mowing down his opponent's creatures save for the Fallen.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/sfconradkolos.jpg)
+![](https://i.ormos.uk/00/e5/00e5d70afa785d0d24b65031ebe05b458fc3d683e278a5ed8416d56ebb369fb6.jpg)
 
 *Conrad Kolos*
 

@@ -92,7 +92,7 @@ Before the match began, I asked Jon Sonne what he thought his team's chances are
 
 "I think they out-opened us a little bit, but other than that it went as we expected," Sonne said. "We both had the same plans that we used in the Swiss." 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/tf_sonneshimura.jpg"></div><div><i>How would the rematch from Saturday turn out?</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/78/88/78889068533af13cc7aa4535c52dad01452423101b1f48549692471267908af8.jpg"></div><div><i>How would the rematch from Saturday turn out?</i></div></td></tr></tbody></table>
 
 This meant that Sonne had a Dimir deck splashing green for Putrefy, while Ichirou Shimura had a Golgari deck splashing for Selesnya Evangel.
 
@@ -104,7 +104,7 @@ A Selesnya Signet from Shimura enabled a turn-three Nullmage Shepherd. Sonne was
 
 Sonne added a Dimir House Guard and then took down Golgari Rotwurm with Brainspoil. Shimura reinforced with Siege Wurm and Sonne, with five lands, had the option of playing Junktroller or Tattered Drake. He chose to play for the future and went with the Drake, then took five from the Wurm. Shimura summoned a Mausoleum Turnkey that didn't return anything but kept up the pressure.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/tf_sonne.jpg"></div><div><i>Sonne pushes his Sphinx into the Red Zone.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/fc/ed/fced5db8ad2e095093020972001742edc08cee971ea432575495f4f2050cc7cf.jpg"></div><div><i>Sonne pushes his Sphinx into the Red Zone.</i></div></td></tr></tbody></table>
 
 Sonne drew an Island and stared at a hand including another Drake, Putrefy, Belltower Sphinx and Junktroller. He played out Snapping Drake with two Swamps up. Shimura had a fresh Golgari Rotwurm and swung with the team. Sonne's Drake blocked the Turnkey and House Guard and Snapping Drake teamed up on the Siege Wurm. The Wurm and the Turnkey were sacrificed to the Rotwurm and Jon fell to 7.
 
@@ -120,7 +120,7 @@ Shimura had the turn-two Signet again, while Sonne had a slow start with a hand 
 
 Sonne decided to play aggressively, attacking with his first House Guard and summoning a second. He might have been figuring that Shimura wanted to convoke this turn and therefore wouldn't attack. Instead, Shimura had Centaur Safeguard and then attacked with three of his five tokens, a play that only made sense if he had another Scatter.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/tf_shimura.jpg"></div><div><i>A studious mien worked well for Shimura.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/fd/34/fd34f9191e03f61fdcf57e2ca6821e1176ef6bf62457405e0ef5234e1034db14.jpg"></div><div><i>A studious mien worked well for Shimura.</i></div></td></tr></tbody></table>
 
 Jon chose not to block, fearing Gather Courage, and fell to 17. Shimura of course immediately Scattered again, going up to eight tokens. Sonne could only make a Tattered Drake, falling further and further behind with each passing turn. Shimura sent the team and Sonne blocked with his Drake on Safeguard and the House Guards on tokens. Shimura did indeed have Gather Courage to kill a House Guard, and Sonne took 6 and fell to 11.
 

@@ -58,7 +58,7 @@ A [Vendilion Clique](https://web.archive.org/web/20120819000000/https://gatherer
 
 Now that Chinese Taipei had close to perfect knowledge of what was coming, it meant resolving the big threats would be tough. A [Path to Exile](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) took out [Blinkmoth Nexus](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) without even getting Iramain a land, as he already had his basics in play, slowing Iramain's attack to a crawl. While he was able to get one [Vault Skirge](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) down, a second was stopped by [Spell Snare](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare) as [Snapcaster Mage](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) allowed flashback of the powerful counter.
 
-![Cranial Plating](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)
+![Cranial Plating](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)
 
 ![Path to Exile](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Path+to+Exile)
 

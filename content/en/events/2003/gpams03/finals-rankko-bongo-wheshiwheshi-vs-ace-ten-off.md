@@ -81,7 +81,7 @@ render_recovery:
 
 After some debate about which side of a one-Euro coin was heads and which was tails, Eric won the flip. He was stuck on only two Swamps, but this still allowed him to cast two Goblin Turncoats and a Withered Wretch. Jose sucked up some early beats from the Turncoat as he had Embermage Goblin and didn't want to waste blockers. Eric did find some more land but he needed Plains and drew Swamps, and all of his Turncoats were removed by Embermage Goblin. 
 
-![](http://www.wizards.com/sideboard/images/gpams03/a874.jpg)
+![](https://i.ormos.uk/fe/a8/fea831cc10a33903aab42a981d8f01aef4ad7719a8e6418f4cd03442022132c4.jpg)
 
 Barbero dropped an Anurid Murkdiver, then a second Murkdiver as Eric still only had four Swamps in play. The 4/3 unblockables ended the game in short order.
 
@@ -97,7 +97,7 @@ Jose Barbero 1 – Eric Froehlich 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpams03/a866.jpg)
+![](https://i.ormos.uk/e6/a5/e6a5b0a9ddbdff06de32f89fb252d0bae78bef4520023c74d256c4aedae5a561.jpg)
 
 Eric played Silver Knight on turn two and a morph on turn three. Jose got through with his morph and summoned Vengeful Dead. Eric also had a Vengeful Dead, and swung again with his other guys, putting Jose down to fourteen. 
 

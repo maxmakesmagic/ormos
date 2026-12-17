@@ -37,7 +37,7 @@ archive_source:
   sha256: f297b30e3d14e5cdc7a3814858be1decf641665856af4f5cc5fe3da2c7fdcec7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/922.jpg)*Nicolaï Herzog and Gabor Papp*
+![](https://i.ormos.uk/38/e6/38e6b738b826177d6de2c355d5bf5d3e3e55773ce3f5dee7b0fde2319a926170.jpg)*Nicolaï Herzog and Gabor Papp*
 
 The top table at the start of the second day had a lot of unfamiliar faces. The power of Overrun and Shower of Coals gave lots of previously unknown competitors a great start to this event. This highlights one of the problems of *Odyssey* Sealed Deck - Overrun and Shower of Coals are the two best uncommons, but they also appear together in Sealed Decks as they are close in the print run. This makes some packs much better than others. Of course, all the players in the first pod have built and played their decks exceedingly well to make it to such a good score.
 

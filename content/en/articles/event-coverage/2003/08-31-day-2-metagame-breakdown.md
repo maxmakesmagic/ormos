@@ -50,7 +50,7 @@ Here then, are the numbers themselves.
 
 **Goblins –14**
 
-![Goblin Warchief](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Warchief)
+![Goblin Warchief](https://i.ormos.uk/32/d7/32d76413ac394f369a9f3fa40e6f5b81d5d1b4eb32469b04fa435b30d31c6e52.jpg)
 
 From fifty-four to fourteen is quite the rousing success. A lot of the pros in the know anticipated a Wake-heavy field and ran this deck with the intention of brawling over them. They succeeded.
 

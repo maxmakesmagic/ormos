@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/sf1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/sf1)
 
   
 [Semifinals:  
@@ -65,7 +65,7 @@ Yuuya Watanabe (Jund)
 
  
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/finals)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/finals)
 
   
 [Finals:  
@@ -88,7 +88,7 @@ He's done a remarkable job to make it this far after his rocky start, but in ord
 
 Like Damo da Rosa, Watanabe is on the short list of names that come up when discussing the best player in the world. But while Damo da Rosa is fighting to take the Player of the Year title to Brazil for the first time in the *Magic*'s history. Watanabe needs to win exactly six more games to earn the honor for the second time in his career.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/sf_pv_vs_watanabe.jpg)  
+![](https://i.ormos.uk/1f/6e/1f6e69dd4f4d28a4f041e66dcad474b94d4143937f3e6a0e100f645ff08ba294.jpg)  
 *Paulo Vitor Damo da Rosa and Yuuya Watanabe clash in a battle between two of the world's best.*
 
 Does Damo da Rosa's Domain Zoo deck have enough firepower to burn his way to the finals? Or will Watanabe's Jund deck be able to survive long enough to take over?
@@ -99,7 +99,7 @@ Damo da Rosa kept an explosive opening hand that allowed him to cast two [Kird A
 
 Damo da Rosa attempted to rebuild with [Kird Ape](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) and [Geist of Saint Traft](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), but Watanabe was able to remain firmly in control of the game thanks to [Kitchen Finks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks), [Tarmogoyf](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Lightning Bolt](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/sf_watanabe2.jpg)  
+![](https://i.ormos.uk/68/e7/68e7c2f324e7d639736b24fdb7febbf69ede58a59f2f9b285f7c775df3341e14.jpg)  
 *Watanabe was in the driver's seat of the first game.*
 
 Damo da Rosa made one last attempt to keep his head above water with a [Tarmogoyf](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) of his own and a [Qasali Pridemage](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage), but another [Tarmogoyf](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and a [Liliana of the Veil](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) were all that Watanabe needed to take the first game.
@@ -120,7 +120,7 @@ Damo da Rosa got off to another quick start in game 2, knocking Watanabe down to
 
 A mere two turns into the game and it was clear that if Watanabe stumbled even a little bit, then he would have no chance of getting back into the game. And even if Watanabe drew the lands that he needed to cast his spells, a lot would have to go right for him to stabilize.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/sf_watanabe1.jpg)  
+![](https://i.ormos.uk/11/eb/11eb8a900a27a788aed1a4851584a7216bd9b30e5255e73333ced399fdb4ff09.jpg)  
 *Watanabe agonizes over how to turn a bad situation into a good one in the second game.*
 
 Watanabe did indeed find the land that he needed to cast [Kitchen Finks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) on turn three, prompting Damo da Rosa (who had previously chosen not to cast the [Tarmogoyf](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) in his hand because he didn't want it to die [Lightning Bolt](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)) to [Lightning Helix](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) the [Kitchen Finks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) so he could continue attacking with his [Kird Ape](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape)s.
@@ -131,7 +131,7 @@ With four lands at his disposal, Watanabe was then able to cascade into an [Inqu
 
 Watanabe then played out a replacement [Bloodbraid Elf](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) which cascaded into a [Kitchen Finks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks), and put Damo da Rosa into a particularly dire situation.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/sf_pv1.JPG)  
+![](https://i.ormos.uk/8b/6f/8b6fc19b5ddb7472ad36147c4922a4ebdaff1ea55c978e229f5a680d989be2d1.jpg)  
 *he tables turned on Damo da Rosa.*
 
 [Tribal Flames](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames) took out half of the [Kitchen Finks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks), and the ensuing attack knocked Watanabe back to 9, but another [Kitchen Finks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks), a [Lightning Bolt](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), and a [Liliana of the Veil](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) allowed Watanabe to take the game before Damo da Rosa could draw out of the situation.
@@ -148,7 +148,7 @@ At this point, Damo da Rosa needed a threat if he was going to have any chance o
 
 Watanabe had a [Tarmogoyf](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), but with no third land, it was clear that he was in a lot of trouble.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/sf_pv2.JPG)  
+![](https://i.ormos.uk/2c/b5/2cb5fde347b6f05a7e07e20e3f8089af7fdb11804601af2ae6e8e5a66567b1c3.jpg)  
 *Damo da Rosa's Zoo deck was perfect for capitalizing on a stumbling opponent.*
 
 [Path to Exile](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) took care of the Tarmogyf, the ensuing attack knocked Watanabe down to 10, and a second [Kird Ape](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) meant that Damo da Rosa was in a position to win the game on the very next turn.
@@ -171,7 +171,7 @@ Watanabe spent his next couple of turns playing a [Liliana of the Veil](https://
 
 A few attacks later, and Yuuya Watanabe was off to the finals where he would face Shouta Yasooka.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/sf_pv_vs_watanabe_end.JPG)  
+![](https://i.ormos.uk/83/4e/834e273a825ae510c670439c1a612eb9514ac842ac2a3c1d2dd1cdf962ea09ac.jpg)  
 *Damo da Rosa put up an admirable fight throughout the week, but in the end, Watanabe's Jund deck prevailed.*
 
 Yuuya Watanabe wins 3-1 and advances to the finals!

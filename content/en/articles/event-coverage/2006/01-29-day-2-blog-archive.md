@@ -107,7 +107,7 @@ render_recovery:
 
 ## BLOG
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/b12.jpg)*Jaap Brouwer marshalls the troops*
+![](https://i.ormos.uk/48/4e/484ec3e6bafe5682b71265636aad6a8a8aed8b806643e9e1c58ba04b2e4dc601.jpg)*Jaap Brouwer marshalls the troops*
 
 Urgh, it's early. Normally I just crawl out of bed and arrive about five minutes before day two starts. It's not lazy, it's optimal.
 
@@ -127,7 +127,7 @@ I'm just grouchy because the bar was shut when I got back to the hotel last nigh
 
 Both 9-0 players, Thomas Preyer and Tiago Chan, are seated at this table, and will play each other in round one. I will cover another undefeated player, Bram Snepvangers, who has 8 wins and a single draw on his record, and who is well-known for his often unconventional draft style. He is sitting to left of Olivier Ruel, and will pass to Andreas Jagereder, his most likely first-round opponent.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/b13.jpg)*Bram Snepvangers, right, drafts against an all-star table*
+![](https://i.ormos.uk/7e/80/7e80a0c1931b18fb7eca168145f9adfb13c770afbd42c9582bc7a615663f43b0.jpg)*Bram Snepvangers, right, drafts against an all-star table*
 
 Brams first choice was between [Stinkweed Imp](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp) and [Golgari Rotwurm](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rotwurm), as he didn't like to firstpick Boros. He figured that Andreas on his left would take whichever of the two was passed, so he took the Imp, hoping to go Dimir. He got a few cards that were good in the deck, but weaker than the rest of the pack, like two Drift of Phantoms in his first cards. Unfortunately for him, Olivier also went into blue-black, with [Brainspoil](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainspoil) and two [Snapping Drake](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake)s. Bram chose to stick to his plan though, and continued to collect decent to mediocre cards, the highlight being a [Sewerdreg](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sewerdreg).
 
@@ -143,7 +143,7 @@ All in all, his deck didn't seem to be very impressive, however, the same was tr
 
 *by Rogier Maaten*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/b14.jpg)*This is exciting stuff, honest*
+![](https://i.ormos.uk/cc/93/cc93180c04cc2c880ab28e196c14600873269445321266fc835c188aa3f8f74e.jpg)*This is exciting stuff, honest*
 
 Hey, this is Rogier. Unfortunately I'll be doing coverage today, which means I did not make day two. Here is what happened in the draft:
 
@@ -157,7 +157,7 @@ Pack three offered [Transluminant](https://web.archive.org/web/20060129000000/ht
 
 Fifth and sixth pick again changed Antoine's perspective as he took Skynight Legionnaire and then [Lightning Helix](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix). After that a [Boros Swiftblade](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Swiftblade), [Nightguard Patrol](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightguard+Patrol), [Frenzied Goblin](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Goblin) and a late [Drift of Phantasms](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drift+of+Phantasms) followed. With six Boros cards after one booster, Antoine is still in quite a good shape, even though some unfortunate things happened early on. It seems like there is only one other Boros drafter at this table, and that player cannot be close to Antoine. The 10th pick [Drift of Phantasms](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drift+of+Phantasms) represented a lack of Dimir players, but for Antoine to move into this guild was a little late at this point. The first few picks in the second booster were going to be crucial to see whether Antoine is in the right colours at this point.
 
-![Drift of Phantasms](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drift+of+Phantasms)
+![Drift of Phantasms](https://i.ormos.uk/9f/27/9f277720658aff31051f6926a0425aa35daae84c915e18e152f895da7c9e6505.jpg)
 
 Ruel opened [Dimir House Guard](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+House+Guard), [Faith's Fetters](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters), [Last Gasp](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp), [Compulsive Research](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research), [Vedalken Entrancer](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Entrancer) and Fist of Ironwood. Basically this pack has great cards in every guild. Faith Fetters seemed like a logical pick here, as the A-plan should now definitely be Boros. Antoine didn't surprise me this time.
 
@@ -171,7 +171,7 @@ The next packs were a little better for Antoine. [Cleansing Beam](https://web.ar
 
 *by Rogier Maaten*
 
-![Peel from Reality](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peel+from+Reality)
+![Peel from Reality](https://i.ormos.uk/e9/d8/e9d8c6a2d2c05235c65ad9f16b3845f7fc20d6d3e18d9be604684f2420959dee.jpg)
 
 You can read about the draft from Antoine's side above. I think Sam was the only player drafting blue cards, and his deck turned out to be quite effective. Highlights were 11th pick [Compulsive Research](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) and multiple [Vedalken Dismisser](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser)s combined with [Peel from Reality](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality).
 
@@ -188,7 +188,7 @@ Sam, who has the better deck, wins within ten minutes.
 
 *by Craig Jones*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/b15.jpg)*Raphael Levy and his new best friends*
+![](https://i.ormos.uk/f7/1a/f71a731eb940b515ae707c4902d053b850a122385b7257a9a6eaaebd9ccc939a.jpg)*Raphael Levy and his new best friends*
 
 One of the comments I've heard a couple times this weekend is "you should watch Levy draft." On the surface the rules for Ravnica draft seem fairly straight-forward, you pick a guild and run with it. However one of the characteristics of good players is they know when those rules should be broken.
 
@@ -275,7 +275,7 @@ Paradoxically the arrival of Guildpact hinders rather than helps the strategy. G
 
 *by Craig Jones*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/b16.jpg)*Magic taught here*
+![](https://i.ormos.uk/17/b8/17b8678f94149d835f27a1f240d2ff5bec4a10a44bdf6dbcf86c9cc5318554f5.jpg)*Magic taught here*
 
 One of the nice things about having help at this GP is it frees up my time to wander around the Grand Prix and write coverage on some of the background events taking place at the tournament. Along with the rather cosy VIP / Press area there is a demonstration area at the back of the room.
 
@@ -288,7 +288,7 @@ As part of the marketing drive to push Magic into the mainstream there have been
 
 *by Craig Jones*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/b17.jpg)*No rest for the side-event judges*
+![](https://i.ormos.uk/cc/01/cc01e8d221f1585c2af546a7d06daa2d689dbc060342d0dab45fd626ddbd5c92.jpg)*No rest for the side-event judges*
 
 As you may or may not be aware there is a brand new set that will arriving at the shops shortly. Guildpact is incoming and it brings with it three brand new guilds: Izzet, Orzhov and Gruul. This weekend is the store release weekend and as part of that players can enter prerelease flights to get a chance to play with the new cards. Each tournament is a 32 player flight of 4 rounds with prizes going to any player managing a 9 points or better. Yesterday they ran 6 flights.
 
@@ -304,7 +304,7 @@ Now you'll have to excuse me while I go brain Stan with a Tensa Barrier.
 
 Draft two gets underway, and we will be focussing on pod number 2. It features a lot of talented players in Sam Gomersall, Antoine Ruel, Julien Goron, Geoffrey Siron and Gabriel Nassif. In this report I will check out how Geoffrey and Gabriel (Geoffrey is on Nassif's right) are handling this Ravnica format.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/b18.jpg)*Geoffrey Siron, left, and Gabriel Nassif, center, look through their cards*
+![](https://i.ormos.uk/72/a2/72a2b971e3ac0ccf23f11a0c38df7d9cae3089ba6b470b48c3fd4507477666b5.jpg)*Geoffrey Siron, left, and Gabriel Nassif, center, look through their cards*
 
 After we talked about Antoine's firstpick [Vedalken Entrancer](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Entrancer) over [Ursapine](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ursapine), the draft starts with Gabriel opening [Ursapine](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ursapine). He does not say no to the approximately 5th best card in this format. Geoffrey opens a pack with [Lightning Helix](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix), Trumpeteer, [Gather Courage](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+Courage) and [Vedalken Entrancer](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Entrancer). As most good players prefer Dimir over Boros essentially, the Entrancer is an easy pick for Siron. Nassif picks up the [Gather Courage](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+Courage), just to avoid his neighbour from picking any green cards early on. Normally [Lightning Helix](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) is a superior card, and even though it does not quite fit into a deck with [Ursapine](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ursapine), I think I would have opted for the burn spell.
 
@@ -326,7 +326,7 @@ Gabriel finished his deck with [Shambling Shell](https://web.archive.org/web/200
 
 *by Jörn Martin Hajek*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/b19.jpg)*Sam Gomersall, left, and Antoine Ruel are both accustomed to winning*
+![](https://i.ormos.uk/d4/30/d4309e1fd25c956b986a8418ce4ce1de985d5c49521f23cdda263e489a2f4e1c.jpg)*Sam Gomersall, left, and Antoine Ruel are both accustomed to winning*
 
 Most of the people in this draft needed a score of 2-0-1, which probably means that two people will advance from this pot. The competition was fierce, though: Antoine Ruel, Sam Gomersall, Geoffrey Siron and Gabriel Nassif - and that was just half the pot.
 
@@ -661,7 +661,7 @@ The other card that seems to make these decks is [Vedalken Dismisser](https://we
 
 *by Craig Jones*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/b20.jpg)*Frank Karsten demonstrates how he'll be getting home*
+![](https://i.ormos.uk/82/6e/826ef5c4330d51007287eebf37413fc54b047b1c8f436c5bcd5fde8dca004109.jpg)*Frank Karsten demonstrates how he'll be getting home*
 
 Okay, so you're going into the second draft. There's no chance of making top 32, let alone top 8. So what do you? Well draft all the rares that's what.
 
@@ -671,7 +671,7 @@ Would Frank's double [Grozoth](https://web.archive.org/web/20060129000000/https:
 
 Well in Game 1 Frank drew [Quickchange](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quickchange)s and [Hunted Horror](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Horror) … but in the wrong order. Unfortunately for him Ruud was cheating as he'd actually found playable cards in the form of [Selesnya Evangel](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Evangel).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/b21.jpg)*Ruud Warmenhoven is a snappy dresser*
+![](https://i.ormos.uk/c7/54/c75474cf7b3004231df02578c9db510b6983845f61792af0ed1e532bdce2298b.jpg)*Ruud Warmenhoven is a snappy dresser*
 
 Frank came straight back in the second as a [Junktroller](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Junktroller) / [Tunnel Vision](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tunnel+Vision) combo smashed up Ruud's library.
 
@@ -685,7 +685,7 @@ The last laugh belonged to Frank. As a generous gesture Frank got to keep two of
 
 *by Craig Jones*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/b22.jpg)*Francois Moreau and Andreas Haedler cap a long table of players*
+![](https://i.ormos.uk/4f/6d/4f6d0352d3ee8d8f070f0298592eed264e1deb512c724ddcf4a4dddf149e945d.jpg)*Francois Moreau and Andreas Haedler cap a long table of players*
 
 Before the last round, four people were sure to make the top 8: Helge Nelson from Germany, Dimitri Reinderman from The Netherlands, Julien Goron from France and Sam Gomersall from England. The other four slots were played for in four different games, so for these guys it was the 1/8-finals. We featured Maurice Palijama versus Hans Joachim Höh. The other ones were:
 
@@ -707,7 +707,7 @@ Florian was an amateur before this Grand Prix, so he could be certain of a nice 
 
 *by Craig Jones*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/b23.jpg)*Randy Gallegos donated some of his artwork to help Kika's cause*
+![](https://i.ormos.uk/a8/14/a814d4d7fe9cc69df397b29b0caa4c2da9489b8f7779d9a0524f6ecc8e727bc3.jpg)*Randy Gallegos donated some of his artwork to help Kika's cause*
 
 Yesterday I mentioned Dutch Children's Cancer charity Kika or Children Cancerfree. They are here at the Grand Prix collecting unwanted Magic cards. This campaign has generated a lot of interest in the Netherlands and some of the cards donated include Moxes and other old powerful cards. You can find out more information [here](https://web.archive.org/web/20060129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=www.kika.nl).
 

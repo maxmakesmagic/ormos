@@ -121,11 +121,11 @@ render_recovery: []
 
 **[Infinite Authority](https://web.archive.org/web/20100401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infinite+Authority)** – *Legends* rare. We're going to be honest with you. We tried pretty hard to come up with something to say about [Infinite Authority](https://web.archive.org/web/20100401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infinite+Authority), but all we can come up with is "Wow. *Legends*, huh?"
 
-![Frankenstein's Monster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frankenstein%27s+Monster)
+![Frankenstein's Monster](https://i.ormos.uk/a3/6b/a36b6e1a3c1f30be0e1bcdc41ddeaf0ecb1e2d542d77b716db767da68eeeeecb.jpg)
 
 **[Frankenstein's Monster](https://web.archive.org/web/20100401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frankenstein%27s+Monster)** – *The Dark* rare. In the early days of **Magic** (which you could describe as *The Dark* days if you wanted to), cards took inspiration from all over. Sometimes, as in the case [Frankenstein's Monster](https://web.archive.org/web/20100401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frankenstein%27s+Monster), the inspiration was kind of obvious.
 
-![Bosh, Iron Golem](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bosh%2C+Iron+Golem)
+![Bosh, Iron Golem](https://i.ormos.uk/1a/21/1a21d9cdb37132bd3dc851c481e8eac0d4f0c485c671243960ffa2fc75672de1.jpg)
 
 **[Bosh, Iron Golem](https://web.archive.org/web/20100401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bosh%2C+Iron+Golem)** – *Mirrodin* rare. Here at Card of the Day, we like it when flavor text explains the action on the card: *As Glissa searches for the truth about Memnarch, Bosh searches to unearth the secrets of his past.*
 

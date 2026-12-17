@@ -48,7 +48,7 @@ render_recovery:
 
 ### The Magic Invitational
 
-![](http://www.wizards.com/sideboard/images/MI01/794.jpg)
+![](https://i.ormos.uk/6c/c7/6cc73d73b75a1347b0877dc4c0291038b8600fef7a4696e2116a1ef681eb0789.jpg)
 
 Kai Budde adds another record to his already-amazing resume. A year ago he was in a slump, failing to earn money in a number of Grand Prix and Pro Tours in a row. Then, he broke out - winning two Pro Tours and returning as one of the dominant figures of the Grand Prix circuit. By the end of the season, he has stolen Jon Finkel's crown and was now considered the best player in the game. 
 
@@ -62,7 +62,7 @@ Clegg was looking very good in the final game. He revealed his hand in order to 
 
 Kai Budde's card is an enchantment for ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) that forces an opponent to play with his hand revealed, can be sacrificed to draw a card, or can be sacrificed to counter a spell by paying ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif). The card is too powerful as it currently stands, and R&D will work with Budde to try and balance it. Mark Rosewater will keep us updated on its progress in coming months. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/MI01/945.jpg"><br><i>Due for a Pro Tour win this season?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1b/cd/1bcd085da3c0d07d3d0f30434622c032cd29798e7507ce0589800c8c5b94bb4e.jpg"><br><i>Due for a Pro Tour win this season?</i></td></tr></tbody></table>
 
 Over the last three years, a pattern developed. Each player to come in last at the Invitational went on to win a Pro Tour over the next year. Steve O'Mahoney-Schwartz, Gary Wise and Zvi Mowshowitz set the trend. Will this year's last place finisher continue it? Olivier Ruel earned the dubious honor, barely beating out his brother Antoine Ruel who finished fifteenth. Scott Johns was firmly in the last place early in the tournament, but he rallied over the last few rounds and managed to escape into a slightly higher finish.
 
@@ -72,7 +72,7 @@ During the weekend, Invitational creator Mark Rosewater announced that next year
 
 ### Grand Prix-Cape Town & Vienna
 
-![](http://www.wizards.com/sideboard/images/GPCT01/998.jpg)
+![](https://i.ormos.uk/76/6e/766eb037e194404826d77d5c2d67e1c9012da2c11130429c43a79e48f0906d02.jpg)
 
 The first Grand Prix ever held in South Africa gathered approximately 170 players from all over the country, some driving for fifteen hours to attend the event. Located so far away from other countries with large **Magic** communities, the international turnout was very low. Among the players who have traveled from other countries was Australia's Ben Seck, Canada's Ryan Fuller, USA's Justin Polin, New Zealand's James White, and yours truly. 
 

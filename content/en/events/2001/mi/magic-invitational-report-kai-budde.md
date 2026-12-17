@@ -71,7 +71,7 @@ On Monday Chris Benafel, Dan Clegg and Brian Kibler got in and we also met some 
 
 ### The Tour
 
-![](http://www.wizards.com/sideboard/images/MI01/980.jpg)
+![](https://i.ormos.uk/81/c1/81c17a47fbd5cbb5e9d7f01f6f746423bdca9f32cdc8ed41f937721bdc357888.jpg)
 
 This year the Invitational began one day later then the last two years and so the tour was on Thursday instead of Wednesday. Also the South African guys had planned some stuff. While the tour took only a few hours in Malaysia and Australia, this time it would take up a whole day, which meant we would get to see a lot more of Cape Town and the surrounding area, which was great. First, we planned to go up to Table mountain, but the weather was quite bad and so we had to skip that. Next up was a winery. Unfortunately I am not very much into alcohol except for beer (being German and all...) so that was not all that great for me. Still even I liked a few of the drinks we got to try and bought a bottle. Next to the second winery we went to was a cheetah-ranch and we could even go into a cage and touch some of them, which was absolutely awesome. Luckily none of the cheetahs decided that **Magic** players would be worth the struggle to kill and eat, so all of us made it back to the bus. Then we were off to another boat trip, this time with fishing boats and we were told that we would get to see sharks. 
 

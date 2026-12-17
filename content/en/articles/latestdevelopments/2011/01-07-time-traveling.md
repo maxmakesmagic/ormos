@@ -95,7 +95,7 @@ Zac is a recent addition to the **Magic** development team. Due to our long pipe
 
 Alexis Janson
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_alexisjanson.jpg)
+![](https://i.ormos.uk/ee/e0/eee0d44326785d6cab5488c0c4ad1ad943d8c6ff2b26281945c039e7527772dc.jpg)
 
 Alexis burst onto the **Magic** scene by winning the first Great Designer Search, which earned her a contract position in **Magic** Ramp;D. She parlayed that into a **Magic Online** coding position, and the team she leads now is responsible for much of **Magic Online**'s back-end functionality, including card coding. She has also served on several design and development teams. I was excited to work with her on this project for several reasons; she has an encyclopedic knowledge of old **Magic** cards, she has a perspective that is both unique and intelligent, and she was the one who I would have to convince that we should actually try to code bizarre old cards like [Word of Command](https://web.archive.org/web/20110107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Word+of+Command)!
 

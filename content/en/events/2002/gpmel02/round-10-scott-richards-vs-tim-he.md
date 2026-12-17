@@ -72,7 +72,7 @@ render_recovery:
   - Krosan Tusker
   occurrences: 20
 ---
-![](http://www.wizards.com/sideboard/images/gpmel02/a905.jpg)
+![](https://i.ormos.uk/79/88/798802121dcc9d87bcdc1a9fe4a95f4284990e20b6bdce110eafc8ab688dcf7c.jpg)
 
 Both players had 1-1 records in this pod coming into this match, the loser on theis match having a considerably more daunting task ahead of them. The winner would still have much to do but a 1-2 draft can be momentum destroying.
 
@@ -82,7 +82,7 @@ Tim wins the toss and play first, but Scott goes on the offensive with a Goblin 
 
 A Fallen Cleric hit Scott once before being traded with a Symbiotic Elf as Scott started collecting small 1/1 tokens. Scott was put on a clock with an unblockable Severed Legion being played. With both players not missing a land drop in turns, spells were at a premium, and an Aggravated Assault seemed out of place. The next turn a Symbiotic Beast came off the top and took down a Battering Craghorn and a morphed creature, leaving Scott with 6 1/1 tokens against a Severed Legion. With Scott on 3 life after a Legion attack, Tim Misery Charmed the Fallen Cleric back – an interesting choice with Scott on such low life. With Solar Blasts ready, Scott was able to remove the Cleric for a second time and then the legion a turn later leaving him on 1 life. Tim unfortunately could draw nothing but land in the subsequent turns allowing Scott to get the win by the smallest of margins.
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a906.jpg)Scott Richards leads 1-0
+![](https://i.ormos.uk/f3/59/f359a6906c592eed922fa4f7fc2fbfacb9abd46ab13172f54230692c1a4af5a5.jpg)Scott Richards leads 1-0
 
 **Boarding** 
 

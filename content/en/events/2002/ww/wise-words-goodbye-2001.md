@@ -61,7 +61,7 @@ render_recovery:
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/PTNY01/902.jpg)
+![](https://i.ormos.uk/6b/ee/6bee5c80f8ec4c5109116b02430e90489979a1642b5c722f7f51ad90df4f482f.jpg)
 
 Thanks to September 11, I doubt that 2001 was the best of times for too many people. I for one am looking forward to 2002 as the first year I'll start outside of Canada, as a time for change and potential prosperity, and can only wish the same for the rest of the Magic community. Happy New Year, guys and gals: hope this one is a good one.
 
@@ -77,7 +77,7 @@ One of the benefits of having an overbearing personality is that letting people 
 
 ### The Best Player
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/MI00/818.jpg"><br><i>Many people believe Kai's powers come from his magic sweater.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/74/df/74df2aaf40308182dc9d9072ae50671a1eb5a900c87b5e473ce9dfeb05b3177b.jpg"><br><i>Many people believe Kai's powers come from his magic sweater.</i></td></tr></tbody></table>
 
 There can be no doubt that Kai Budde has emerged as the best player in the world, and the general consensus says he's attained the status afforded only to 'the best there ever was'. Kai did it all this year, entering 2001 as the defending Pro Tour champion, staying in contention for PT-LA's Top 8 until losing to Kyle Rose in the final draft, putting in money performances in Tokyo and Toronto, winning Barcelona, winning PT-NY as part of Pheonix Foundation, winning GP-London, winning the Invitational and finally, winning the last Pro Tour of the year in New Orleans. That, ladies and gentlemen, is a lot of winning for anyone in a game some people still say comes down to luck. I think it's the ultimate proof that it really doesn't.
 
@@ -85,13 +85,13 @@ In rewriting the record book, Kai has changed the standard by which all future c
 
 ### Best Moment
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPBIA01/892.jpg"><br><i>Ruel receives some beats from Ronaldson, his Patriarch lurking at the bottom of his deck.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a4/d7/a4d789cbd902d5a655a142615d857d92f1a762c17923626baffe5551bd2d4a1b.jpg"><br><i>Ruel receives some beats from Ronaldson, his Patriarch lurking at the bottom of his deck.</i></td></tr></tbody></table>
 
 For me, this had to be at table two of the second Rochester at GP-Biarritz. Midway through the third pack, Ben Ronaldson, firmly entrenched in blue-red and passing to the white-green-black Olivier Ruel, opened up one of the true bombs of the set, Cabal Patriarch, whose triple black casting cost obviously prohibited the Englishman from playing it in his deck. Ruel stood up, raised his arms in triumph and then immediately reached into his backpack, pulled out a disposable camera and handed it to Carlos Berrado, who was sitting on his left. After Ronaldson picked, Olivier leaned over to Ben, hugged him and picked the Patriarch, posing with a big grin on his face as the Spaniard took the picture. The Patriarch helped the Frenchman into the Top 8. Even to the pros, **Magic** is a game and can be a lot of fun. Olivier wore a kimono on day 1.
 
 ### Best Emergence
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/PTNY01/912.jpg"><br><i>Mikey P, from Brooklyn, New York, had a red letter year.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/74/c4/74c44b468f01a531d26c7237e00e09de3dc8d1890e3f44e4b44524bf413e61e3.jpg"><br><i>Mikey P, from Brooklyn, New York, had a red letter year.</i></td></tr></tbody></table>
 
 While Kai was undoubtedly the best player, Mike Pustilnik had a season to remember. Before 2001, Mikey P was that nice guy who played at Neutral Ground and fluked out a Grand Prix once upon a time. A nicer guy you'd never meet, but his **Magic** play, while respectable, wasn't seeing him held in the same esteem as some of his peers.
 
@@ -103,7 +103,7 @@ Not only is Mike the only player in Pro Tour history to have wins in a Grand Pri
 
 ### Best Judge
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/USNAT01/883.jpg"><br><i>The next time you see Collin Jackson, shoot him... a smile!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ca/c1/cac1f115b22d5b7a114387b35176f8fc54f685da3d4337de4c952168d4c642e7.jpg"><br><i>The next time you see Collin Jackson, shoot him... a smile!</i></td></tr></tbody></table>
 
 With judging improving all the time, the competition here continues to escalate, but with all due respect to James Lee's three hour JSS lectures, Mike Guptil's friendly demeanor and the firm but fair approach to judging of Mike Donais, the man who will be best remembered for his contributions to the changing of the face of the game in 2001 has to be The Sheriff.
 
@@ -121,7 +121,7 @@ For years, I looked forward to playing against those Japanese pros who were good
 
 This year saw Japanese players emerge, making their first Pro Tour Top 8 and first Masters final while also managing to take their first major individual award. 27 year old Tsoyoshi Fujita of Osaka, en route to the Invitational, made Japan's first Top 8 on home soil, surviving all the way to the final before finally losing to Zvi Mowshowitz in the finals. That same weekend, Panzer Hunters, headed by Pro Tour mainstay Itaru Ishida, made the finals of the Masters before losing to AlphaBetaUnlimited.com. That was really only the beginning. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkob01/889.jpg"><br><i>Mori, one of Japan's finest players, is probably best described as 'frenetic.'</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ef/82/ef829b66f2f7d86dbb65b6138f8b1ba91ec9f99d4e717abb750ff87f86edc8a0.jpg"><br><i>Mori, one of Japan's finest players, is probably best described as 'frenetic.'</i></td></tr></tbody></table>
 
 By the end of the 2000-2001 season, Katsuhiro Mori had leapt past the competition to capture the Rookie of the Year award, but while his achievements were impressive, it was the way he played the game that made him exciting. Due to language barriers, Japanese players have always come off as quiet and polite, but with Mori you got the sense that there was an attitude behind the exterior, and that attitude came through in vibrant color in the way he played the game: fast.
 

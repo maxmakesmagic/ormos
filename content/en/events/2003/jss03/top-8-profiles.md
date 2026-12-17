@@ -53,7 +53,7 @@ archive_source:
   sha256: 1505ceec807defc0f67edcd710abdd4acaf7c35feda97c9ccafe749e73ce772d
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/natus03/a715.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Richard Oleksak</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8a/04/8a04635f104523eaf43047cd978a5b01540ec9427ef4ffbad622643abe9972c0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Richard Oleksak</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **What is your name?**  
  Richard Oleksak  
@@ -107,7 +107,7 @@ render_recovery: []
 
 * * *
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/natus03/a712.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Daniel Bryan</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7e/d9/7ed982390bd49ea84fc7cdbda20365305d7f0b2052945d2ca138cfe72b2bdb9a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Daniel Bryan</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **What is your name?**  
  Daniel Bryan  
@@ -134,7 +134,7 @@ render_recovery: []
 
 * * *
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/natus03/a714.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kyle Goodman</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6f/c2/6fc2b43769df4665a8ef00570b1afd39ff4bee162767f0ae5620a9ad0e4485af.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kyle Goodman</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **What is your name?**  
  Kyle Goodman  
@@ -161,7 +161,7 @@ render_recovery: []
 
 * * *
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/natus03/a708.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Josh Tabak</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1b/50/1b50e920d2c81dd9a91393e5f21fbe54b3434c67ba27685626df83b90a78e8b6.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Josh Tabak</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **What is your name?**  
  Josh Tabak  
@@ -188,7 +188,7 @@ render_recovery: []
 
 * * *
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/natus03/a710.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Peter Matson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2c/b4/2cb430dbfd8e90a023b614267bde1426cf3a567d91d3acd8dd09a06b87d52257.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Peter Matson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **What is your name?**  
  Peter Matson  
@@ -215,7 +215,7 @@ render_recovery: []
 
 * * *
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/natus03/a713.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Stein</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/87/fc/87fc207d23b6f083b1ec4417afba0ef263251e9703a4813f39e13ca667b7d401.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Stein</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **What is your name?**  
  Sam Stein  

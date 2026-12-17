@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a958.jpg)
+![](https://i.ormos.uk/53/f0/53f043ed1e233127f5d325b06319988f338e96ee5f5203dc50b383e635d619aa.jpg)
 
 　「ステロイド」と表現するには奇怪な内容のオリジナルデッキを構築して見せた Levy。「Sneak-Tongue」タッチ《秘教の処罰者/Mystic Enforcer》デッキといった方が正確だろうか。  
  　これを含めた残り 3 戦を勝ち抜くことが石田の悲願成就の条件である。
@@ -73,7 +73,7 @@ Levy は《秘教の処罰者/Mystic Enforcer》でアタックしつつ、こ�
 
 ...という具合にその 5 枚を分けた石田。自然と表情も硬くなる。もちろん、 Levy はここで《呪文散らしのケンタウルス/Spellbane Centaur》と《秘教の処罰者/Mystic Enforcer》の方をハンドに加えることを選択したのだった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a959.jpg)
+![](https://i.ormos.uk/8d/43/8d43e9cbc5acc40edc1ada94dfcd4f8cfa92b02b18d3516c5a82f96c528a2b8d.jpg)
 
 劣勢に立たされた石田はここで《影魔道士の浸透者/Shadowmage Infiltrator》と《サイカトグ/Psychatog》でアタック。慢心したLevyがこれをスルーする......わけもなく、もちろんLevy はこれを《極楽鳥/Birds of Paradise》でチャンプブロック。石田はLevy の《秘教の処罰者/Mystic Enforcer》を《排撃/Repulse》してターンを終えた。  
  この段階でライフが石田:6、Levy:14であり、石田は Levy のハンドに《呪文散らしのケンタウルス/Spellbane Centaur》が潜んでいることを知っているのである...
@@ -96,7 +96,7 @@ Raphael Levy 1-0
  ここで石田は後者を選択し、未来のための《強迫/Duress》。  
  Levyのハンドのスペルは《中略/Syncopate》と《嘘か真か/Fact or Fiction》であり、石田はここで前者を叩き落しつつ、《嘘か真か/Fact or Fiction》を《反論/Gainsay》して凌いだのだった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a961.jpg)
+![](https://i.ormos.uk/60/84/6084aa26b8936e159dc4d770e2b0bcbda9e6eace588bb7b8538851b8205274f4.jpg)
 
 　後続は断ったものの、すでに構築されてしまった「バウンスできないダメージクロック」のサイズは 6 と尋常ではない。早くも石田のライフは 4 点まで減少しており、ハンドには《殺戮/Slay》と《排撃/Repulse》という状況となった。  
  そして、この難しい局面で、石田は《ケンタウルス》を《殺戮/Slay》し、トークンをスルーすることを選択したのだった。ライフ 1 点に踏みとどまった状態で Levy のエンドステップを迎え、ここで象トークンに対して《排撃/Repulse》。キャストしたのだったが...Rapahael Levy は見事《対抗呪文/Counterspell》を引き当てていたのだった!

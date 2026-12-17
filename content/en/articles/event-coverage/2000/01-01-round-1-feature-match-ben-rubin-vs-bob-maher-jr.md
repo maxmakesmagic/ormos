@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Early Nguyen* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/870.jpg)
+![](https://i.ormos.uk/ad/05/ad05b07257eb0e4a68a13857385c38473fdf987104087a659e9527c07c8373e6.jpg)
 
 As the first round of the Duelist Invitational commenced, San Francisco's Ben Rubin, Grand Prix-Pittsburgh winner and 4th Highest Ranked Player faced off against Madison's Bob Maher, Jr, 2000 Pro Player of the Year and winner of Pro Tour- Chicago and Grand Prix- Seattle. 
 
@@ -56,7 +56,7 @@ The turning point of the game came when Ben played a Cloudchaser Eagle, destroyi
 
 Having to block the 8/8 Maro with a 7/7 War Machine, an interesting rules question arose. Whether the Maro would die after the discard phrase as it would be 7/7. The quick answer from the judges was: the Maro lives. The first game then went to Bob with Maro being the kill card. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/871.jpg)
+![](https://i.ormos.uk/41/ea/41ea61d8f25c02a7bf2d01b8704624f29955ba4840b3388db7d0da58593608df.jpg)
 
 Game two saw a more interesting game. As usual no cards where played until fifth turn, with Bob casting a Hell's Caretaker which was Excluded. On Ben's turn a Winter Orb and a four casting cast Waterfront Bouncer saw play. Promptly followed by a four casting cost Devout Witness. With no immediate answer to the Winter Orb, Waterfront Bouncer creature lock, Bob only delayed the evitable with a Bone Shredder, while the Devout Witness had Bob on a clock. Curiosity added further security for Ben and a Maro on 16th turn saw the game in Ben corner. 
 

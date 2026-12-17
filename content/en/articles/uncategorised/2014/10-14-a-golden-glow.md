@@ -105,7 +105,7 @@ Multiplayer Animal Rankings
 
 You can [click here](https://web.archive.org/web/20141014000000/http://magic.wizards.com/node/282761) to see the entire list of cards, but I wanted to talk about a few of my favorites here.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrorweave)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave)
+[![](https://i.ormos.uk/ff/14/ff1438fb5356e7e7d3aee215144fd283515fb9d4fc5360b5eff2e617a6a2ac9a.jpg)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave)
 
 **Mirrorweave** 
 
@@ -113,7 +113,7 @@ You can [click here](https://web.archive.org/web/20141014000000/http://magic.wiz
 
 I also like [Mirrorweave](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave) in other situations. If you are being attacked, you can wreck an opponent's attacks by making everything into a small or big creature, whichever works for you. [Mirrorweave](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave) is another card that messes with others' combat. When Aaron attacks Carl, a carefully targeted [Mirrorweave](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave) can leave both sides destroyed.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ink-Treader%20Nephilim)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Treader%20Nephilim)
+[![](https://i.ormos.uk/15/06/1506f0df1d1569416042f4b80ad47e4a3d0d8d367ee03c9d6849344f076aa199.jpg)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Treader%20Nephilim)
 
 **Ink-Treader Nephilim** 
 
@@ -143,7 +143,7 @@ While Edric is like a feather or the scent of chocolate, drawing opponents in on
 
 This has caused a love/hate relationship for [Prophet of Kruphix](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix). With all the options, deck building is a blast. You can try most anything and see how it works. The hate comes because it can so easily create degeneracy with cards that initially seemed so innocent. Many players love the card in their games, while others rail that it is not banned in Commander.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pernicious%20Deed)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious%20Deed)
+[![](https://i.ormos.uk/49/96/4996b657b30ecacff0c75dce95da832a1220d13fdd57272918be747c553f7fdd.jpg)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious%20Deed)
 
 **Pernicious Deed** 
 

@@ -96,7 +96,7 @@ render_recovery:
   - Screams of the Damned
   occurrences: 49
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a894.jpg)
+![](https://i.ormos.uk/88/38/883852fd327bc1fe9847c8137cb5c05fadc1bca1cf45bde1ccac4d5203feb899.jpg)
 
 Dave Williams is still on fire. Suspended at the height of his Pro Tour career last year, Williams came back to his first sanctioned tournament and made it into the Top 8 with only one bye. Williams played "the Pirates" which originated last week at GP London. Williams was the only player to make Day 2 with the deck, but found it to be amazing in the mono black intense metagame of day two.
 
@@ -112,7 +112,7 @@ Schempp's next draw was much better. He started with a Rootwalla, and beefed it 
 
 Williams 1, Schempp 1
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a887.jpg)
+![](https://i.ormos.uk/fe/c8/fec8e79a888b3482226794e3ebba4ace584f5f64b226aeaa3df397f46d563d2a.jpg)
 
 The final game saw a solid draw from Williams and a broken draw from Schempp. First there was a showdown of the best two "bears" of the format, Nantuko Shade and Wild Mongrel. Williams Edicted away the Mongrel, but Schemmp had a Brushhopper for third turn. Schempps fourth and fifth turns he played Phantom Centaur, and there was just nothing Williams could do against that. The two pro black beasts made quick work of Williams and Schempp was victorious.
 

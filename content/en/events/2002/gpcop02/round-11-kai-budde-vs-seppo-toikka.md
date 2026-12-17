@@ -75,7 +75,7 @@ render_recovery:
   - Dispersing Orb
   occurrences: 21
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a904.jpg)
+![](https://i.ormos.uk/05/07/05073eca27bbd21621d5738e9c550c933d8d90a2457e5675045358ea412cc170.jpg)
 
 Both of these players are 8-2 coming into the round, but Seppo certainly wasn't confident of his chances. Kai has an amazing red-blue deck with Rorix Bladewing, Arcanis the Omnipotent, and Blistering Firecat to name a few. The Finnish player is White-Blue, but at least he does have Akroma's Vengeance, the new Nevinyrral's Disk.
 
@@ -91,7 +91,7 @@ Kai Budde 1 – Seppo Toikka 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a905.jpg)
+![](https://i.ormos.uk/79/89/79895bc11a24e793a165861b02bf086ae4fb6b6a1ff07d8df00dd0d751cadd26.jpg)
 
 Seppo went first, and summoned a Glory Seeker on turn three as he had just drawn it. Kai had a Sharpshooter again along with a Morph. The Morph blocked Glory Seeker, allowing Kai to shoot. Seppo made a Gustcloak Harrier and a Mistform Wall while Budde did nothing.
 

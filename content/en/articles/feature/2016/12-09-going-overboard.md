@@ -138,7 +138,7 @@ Often, what I do is start by measuring out which decks I think will be the most 
 
 Additionally, sometimes you can get cards that carry over and can be used in multiple matchups. For example, counterspells are good in the control mirror and also good against Marvel. Finding ways to fight less popular decks using multipurpose cards you already want for other matchups is a great way to ensure your sideboard is well-rounded. That way, you can attack a wide variety of decks while still being focused on a few main ones.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 # 3\. Make Sure You Need the Help in This Matchup
 

@@ -101,7 +101,7 @@ Simply realizing your "deck is bad" isn't enough. You need to figure out what's 
 
 Do you have a bad curve going into pack three of the draft?
 
-![](http://archive.wizards.com/mtg/images/daily/li/li186_scourge.jpg)
+![](https://i.ormos.uk/d4/a7/d4a7d076414b0a7adaa6eb539e4742cc64af6e99164d6fbaa3055494cd5376a5.jpg)
 
 [Scourge of Geier Reach](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Geier+Reach) | Art by [Jung Park](https://web.archive.org/web/20120313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jung+Park%22%5D)
 
@@ -172,13 +172,13 @@ Is your deck missing the core components necessary to make a specific strategy w
 
 If you don't have a single [Moonmist](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonmist), [Immerwolf](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immerwolf), or [Full Moon's Rise](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Full+Moon%27s+Rise) for your Werewolf deck, you need to come to terms with the fact that you aren't actually playing a Werewolf deck. You're playing a red-green deck that happens to have a lot of Werewolves.
 
-![](https://i.ormos.uk/63/27/632701a8fe4f9934c2c44dc1cf70f10c493ec6f35c390eb5b630fbccf2700362.jpg)![](http://archive.wizards.com/mtg/images/daily/ftl/Sun_ArtTransformButton_Active.png)![](http://archive.wizards.com/mtg/images/daily/ftl/Moon_ArtTransformButton_Static.png)
+![](https://i.ormos.uk/63/27/632701a8fe4f9934c2c44dc1cf70f10c493ec6f35c390eb5b630fbccf2700362.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 [Grizzled Outcasts](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzled+Outcasts) and [Krallenhorde Wantons](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krallenhorde+Wantons) | Art by [Randy Gallegos](https://web.archive.org/web/20120313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Randy+Gallegos%22%5D)
 
 When you come to this realization, you're going to need to proceed through the rest of the draft, and deck building, as though you were drafting a themeless red-green deck. That means you need to focus on your mana curve, put a priority on grabbing removal spells, and confirm you actually have a good plan for how you're going to beat your opponent even without [Moonmist](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonmist).
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrack+with+Madness"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wrack+with+Madness"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fling"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrack+with+Madness"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wrack+with+Madness"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling"><img alt="" src="https://i.ormos.uk/2f/83/2f8384260d530733aa5c72e07720bbcaeb05822505fdcb38074004428962d490.jpg"></a></div></div></td></tr></tbody></table>
 
 If you realize you're drafting a deck that is fundamentally unsound (as opposed to a deck that is a little bit worse than you had initially intended because you didn't get one of the best cards for it), you need to rewind a bit and figure out exactly what's wrong with your deck.
 

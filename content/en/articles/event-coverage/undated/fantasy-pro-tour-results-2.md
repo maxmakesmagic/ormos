@@ -37,7 +37,7 @@ archive_source:
   sha256: 68318a256d73b0bce9cfc9c965bdbc18f07dd72457b995975cc55d89c871e31a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a520.jpg)
+![](https://i.ormos.uk/94/9e/949e78200bae46d3c453a351c60b484c3c68b4024f30dfd8dbe9241ca57839f4.jpg)
 
 Of the 1,928 people who entered the San Diego Fantasy Pro Tour, only 14 picked the eventual winner, Farid Meraghni. Unsurprisingly, most of those who did were from France.
 

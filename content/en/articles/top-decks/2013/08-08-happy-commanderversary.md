@@ -74,7 +74,7 @@ We'll go through the top-voted cards, and we'll go in descending order—that is
 
 ### 1. [Sol Ring](https://web.archive.org/web/20130808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring)
 
-![Sol Ring](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol+Ring)
+![Sol Ring](https://i.ormos.uk/2c/a3/2ca3c596f792ffce9f75e8a7093aee227ca2370f7fb942bb42320427541a4439.jpg)
 
 [Sol Ring](https://web.archive.org/web/20130808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) was included in every version of 2011's **Magic: The Gathering** Commander decks. It was also among the elite cards first printed for the game, and the first to be restricted or banned. Why? 
 
@@ -101,7 +101,7 @@ If things like the new Slivers in ***Magic** 2014* interest you, [Command Tower]
 
 ### 3. [Sensei's Divining Top](https://web.archive.org/web/20130808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
 
-![Sensei's Divining Top](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
+![Sensei's Divining Top](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)
 
 The [Top](https://web.archive.org/web/20130808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Top) is something that's both loved and hated. The ability to draw a card while saving itself from destruction, repeatedly massage the next card you draw, and come down early enough to make a big difference is a powerful triumvirate. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: d3fd2cab1edb95bbcbec3e0eb8fb46655fd576ec2aefd0d61b86670c01238d18
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/107site.jpg)*After you leave here...*I know, the movie is called 'Things to Do in Denver When You're Dead,' but hopefully, no one will be losing their lives at this GP. Regardless of how this article begins, I'm going to tell everyone about the nifty things that there are to do in Denver, because there are lots of cool places to go and see as well as fun things to do.
+![](https://i.ormos.uk/ce/4c/ce4cefb432f3eff52a8a2fb52b117436f225fbfcb8d6ec08c9d6a627d37ff342.jpg)*After you leave here...*I know, the movie is called 'Things to Do in Denver When You're Dead,' but hopefully, no one will be losing their lives at this GP. Regardless of how this article begins, I'm going to tell everyone about the nifty things that there are to do in Denver, because there are lots of cool places to go and see as well as fun things to do.
 
 The most major thing about Denver is the mountains. Namely, the proximity of the mountains. I know that mountains are not necessarily a big deal to most Magic players, but the mountains in Colorado are truly awesome. I would recommend to anyone that can take the time that they go up into the mountains for at least one day. There's tons of active-type things to do, like hiking and biking and white-water rafting, for the truly adventurous. I know that this is probably the wrong group of people to recommend this to, but if you have some extra time, I would recommend looking into doing something outdoors.
 

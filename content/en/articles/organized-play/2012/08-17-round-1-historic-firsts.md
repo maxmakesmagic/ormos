@@ -69,7 +69,7 @@ Juliano Souza
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm2)
 
   
 [Vincent Lemoine  
@@ -85,7 +85,7 @@ This is something of a historic match just by virtue of existing. The first text
 
 The answer to that question will now and forever more be Hall of Famer Raphael Levy versus Brazilian stalwart Juliano Souza. As to the answer to the question of who wins that first match... well, that's what we're here to find out.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM1%20Souza-Levy.jpg)
+![](https://i.ormos.uk/c5/2e/c52e81e7539968432b5587cd9c4fa86291a71b0a9a0ef857976adc5c85a2bb3f.jpg)
 
 *Juliano Souza and Raphael Levy square off in the first round of the first World *Magic* Cup.* 
 
@@ -115,7 +115,7 @@ At least that was the plan. Souza, though, was ready. He [Murder](https://web.ar
 
 Yet Levy wasn't finished by any means. He recast his [Timberpack Wolf](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberpack+Wolf) and a [Goblin Arsonist](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Arsonist), then used [Prey Upon](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon) to clear out [Liliana's Shade](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Shade) while Souza was tapped out. That let him recast the Primadox the next turn as well, and follow it up with [Deadly Recluse](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadly+Recluse).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM1%20RaphaelLevy.jpg)
+![](https://i.ormos.uk/1c/2c/1c2c2bc86c136d7590b3ba83993ad9a25b1fc51dabe5c28758e12cc9e2f9043e.jpg)
 
 *Team France Captain Raphael Levy is no stranger to the spotlight, but he was quickly put under pressure in Round 1.* 
 
@@ -139,7 +139,7 @@ Curiously, despite discarding a [Crippling Blight](https://web.archive.org/web/2
 
 A [Bloodhunter Bat](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodhunter+Bat) made a temporary stop on the battlefield before falling to [Titanic Growth](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth) on a block, but Souza's previous lack of plays on turn four suddenly made sense as he flashed his trump: [Magmaquake](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magmaquake).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM1%20JulianoSouza.jpg)
+![](https://i.ormos.uk/dc/dc/dcdcdcf3a72ee95ff079e95ceabcabbf46d3053c12589e5522d9be7cf870f808.jpg)
 
 *Juliano Souza fell just short in *M13* Limited at Grand Prix Sao Paulo, but his strong black-red deck looked to give him a leg up today.* 
 

@@ -47,7 +47,7 @@ render_recovery: []
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/ky03/973.jpg)
+![](https://i.ormos.uk/4b/70/4b7049600d1b8c7da2c593c2f80997d7e0c775be812bacfc16599113adfbd66c.jpg)
 
 Adam Prosak, Tennessee native and college student at Xavier University is not a stranger to success. He has qualified for three Pro Tours, United States Nationals (twice!) and finished in the top eight of Grand Prix Cleveland. Will Lutes, on the other hand, maybe considered a bit of a stranger. The married man from Radcliff, Kentucky is one of the defending Co Champions of this years State Championship, and is involved with one of the major Kentucky play testing teams. Adam is playing a Black White homebrew that several of his Ohio friends are also playing that reminds one of the Nassif deck from Euros. Will decided to play R/w slide after the moderate success the deck had at Grand Prix Bangkok. 
 
@@ -65,7 +65,7 @@ Adam made four angels with Decree of Justice
 
 Pretty good right?
 
-![](http://www.wizards.com/sideboard/images/ky03/974.jpg)
+![](https://i.ormos.uk/b8/13/b8130c947ae3a131753a7e827dfa4818daf9dffe2701fc296d14d95190762ba1.jpg)
 
 Wrath of God dealt with the Angelic problems. Soon enough Will had two Exalted Angel, double Slide, Dragon and Rift. Noting that Adam had indeed not died, I noticed his board, Dragon, Faithful and Slide. Things did not look like they would be finished up anytime soon. A bunch of cycling happened, the board was cleared by the slides, and when it was over, Will controlled two Rifts, two slides, and the life totals stood at 28 to 30 with Prosak down by two. 
 
@@ -85,7 +85,7 @@ The Burning Wish picked the wrong card. Ancestral Tribute made it’s way into W
 
 Ancestral Tribute made Will gain twenty life, and raised his life to fifty nine. Wretch ate the Tribute before it gained Lutes another twenty, and Adam knocked will to 55. Wrath of god from Will made Prosak cycle some cards to save his important guys. 
 
-![](http://www.wizards.com/sideboard/images/ky03/975.jpg)
+![](https://i.ormos.uk/20/e6/20e668c4a398496a931668c5d77f260cf7e5c74ea509168706e459ba9f21a2e5.jpg)
 
 Cabal therapy from Adam missed on Wrath of God, and showed two lands and a rift. 
 

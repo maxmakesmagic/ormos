@@ -259,7 +259,7 @@ Some surprise decks were also very popular, including an abundance of Goblin pla
 
     *by Raphael Levy*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/ATP_Levy.JPG">&#10;        </div>&#10;        <div>&#10;          <i>''Ask the Pro'' and Hall of Famer Raphael Levy enjoying the Petronas Twin Towers in Kuala Lumpur, Malaysia</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e8/93/e893a2bd41726d2834841643b177698165ff986aa570516266058713e356a3b2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>''Ask the Pro'' and Hall of Famer Raphael Levy enjoying the Petronas Twin Towers in Kuala Lumpur, Malaysia</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Hello everyone,
 
@@ -273,7 +273,7 @@ I spent two days in Seattle before the Grand Prix. Seattle is located 3 hours aw
 
   
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://www.wizards.com/sideboard/images/gpvan08/Jimi_Hendrix.JPG">&#10;          </div>&#10;          <div>&#10;            <i>Classic American rock and roll icons; just one of the many perks to the Pro Tour</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/cf/bf/cfbfb723b134c86ad3707109729f4febc2413a0aead6d0997e397bce7e372658.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Classic American rock and roll icons; just one of the many perks to the Pro Tour</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
 Vancouver, Canada. Snowy mountains on your left, ocean on your right (depending on how you are standing, of course), the Extended format. I chose to show up with a deck my friend Leju had tested for me in various PTQs. I did not have much time to try it before the tournament, so I chose to blindly play it.
 
@@ -360,7 +360,7 @@ Ben won the die roll and chose to play, but mulliganed without much deliberation
 
 Lundquist led with a first turn Island and a second turn untapped Breeding Pool and Chrome Mox, while Aaron just played some two-mana Invasion sacrifice lands. On his fourth turn, Paquette played a Gemstone Mine and went in for the kill, sacrificing his three previous lands. His Rite of Flame resolved, but the follow-up Seething Song was Remanded. A second attempt at the Seething Song was Remanded again, leaving Paquette with only one blue mana, a Gemstone Mine, and no other permanents. He passed the turn. Ben followed with a Simic Signet, which he Repealed to draw a card and then replayed.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/FM9_Paquette.JPG">&#10;        </div>&#10;        <div>&#10;          <i>Canadian Aaron Paquette tries to defend his country's turf against an invasion of foreigners</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6b/51/6b51ba67512b630dce7b490e979c8d9fc1c14509b6f75042315d07df4cfdb460.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Canadian Aaron Paquette tries to defend his country's turf against an invasion of foreigners</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Using a Tinder Farm Paquette made another attempt at going off. He sacrificed his land and started with a second Rite of Flame followed by the previously-Remanded Seething Song. This time Lundquist Condescended for three, which gave Paquette a window to tap his Gemstone Mine for a black and cast Cabal Ritual to pay for the Condescend. This was followed by yet another Seething Song from Paquette, giving him seven red mana total. He then attempted to play Infernal Tutor, thinking that the Condescend had been for two and not three and that he had a black mana left over from the Cabal Ritual. In truth, all Aaron had was that seven red mana, a tapped Gemstone Mine, and four cards in hand. He didn't have anything productive to do with only red mana so he played a Chromatic Star and used it to change a red mana into a black, but the card from the Star didn't help. He conceded rather than attempt to play on with no mana and a hand full of uncastable cards.
 
@@ -368,7 +368,7 @@ Ben Lundquist: 1, Aaron Paquette: 0
 
 Aaron chose to play first for the second game and both players kept their hands. Paquette's draw was a little more explosive this time, with two Lotus Blooms on the first turn to go with his Tinder Farm and two Geothermal Crevices. Ben led with Urza's Tower, Urza's Mine with a Simic Signet, and Urza's Power Plant on turn three to complete his Urzatron.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/FM9_Lundquist.JPG">&#10;        </div>&#10;        <div>&#10;          <i>Lundquist attempts to make a challenging match-up look easy</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3a/11/3a1124bac9fd28bc6d69c8488ef9167e0408ad35a01ccf884994ddb22e03812d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Lundquist attempts to make a challenging match-up look easy</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Paquette's fourth turn had the potential to be action packed with two Lotus Blooms coming in, but instead he just played another Tinder Farm and passed after the Blooms resolved. Ben played Gifts Ungiven on Aaron's end step, which found Academy Ruins, Engineered Explosives, Platinum Angel, and Mindslaver. Platinum Angel and Mindslaver were put in the graveyard, but that still meant that Ben could untap, use the Academy Ruins to put Mindslaver on top of his deck, and then activate the Mindslaver the turn afterwards. Ben used Engineered Explosives to destroy the two Lotus Blooms before offering his opponent one more turn under his own control. All Aaron could do during that turn was cycle two Chromatic Stars, failing to find any action. Lundquist activated the Academy Ruins targeting the Mindslaver, untapped, played another Urza's Power Plant to get to eleven mana, and played and activated Mindslaver. Paquette conceded, preferring not to watch helplessly as his permanents and hand disappeared into the void.
 
@@ -394,7 +394,7 @@ Jens Thoren, former Invitational winner and multiple Pro Tour Top-8er, sat down 
 
 Jens won the die roll but kicked the match off with a mulligan. Not satisfied with six cards, he threw that hand back to get a look at five. His Sacred Foundry enabled a first turn Isamaru, Hound of Konda but Matt's Thoughtseize revealed no more lands in Jens' hand and took the only relevant card he could play in a Grim Lavamancer. The American set to work building up the manabase of his Death Cloud deck by playing, chumping, and saccing a Sakura-Tribe Elder.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/FM10_Thoren.JPG">&#10;        </div>&#10;        <div>&#10;          <i>Jens Thoren tries to find a way to get some elbow room against his opponent</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1d/56/1d56242b1210c7172a79957daeb855c4e06bdd36fc0070d6174b0338ac83efc5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jens Thoren tries to find a way to get some elbow room against his opponent</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Jens found a second land to enable his Dark Confidant, but Mar had the Smother to prevent his opponent from starting to climb back into the card advantage game. A second Sakura-Tribe Elder chumped Thoren's Hound again and the life totals stood tied at 14-14. Jens played a third land, but passed the turn with no action.
 
@@ -408,7 +408,7 @@ Thoren opted to play for the second game but had to ship his first hand back for
 
 Jens opened on a Duress which revealed a Smother, Damnation, and Moment's Peace for legal targets. He opted to bin the Smother, but then missed two land drops in a row. His opponent wasted no time in developing his own manabase, adding a Sensei's Divining Top before hitting sufficient mana for a Ravenous Baloth. Jens could only pray for a second land which he found. Doing so enabled him to play Dark Confidant and hopefully start grinding his way back into the game, but an end-of-turn Smother from Mar ended those hopes, though the American's Ravenous Baloth was sent packing the following turn with a Terminate from the Swede.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/FM10_Mar.JPG">&#10;        </div>&#10;        <div>&#10;          <i>Matt Mar takes advantage of his mulligan-happy opponent</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4f/2c/4f2c6b06d68ea62597b2a1e21e2076d07458126b6692e8a58866d136b93d79d0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Matt Mar takes advantage of his mulligan-happy opponent</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Mar made a Tarmogoyf which, thanks to the painful manabase of Jens' deck, loomed large over Jens' life total. It only made a single attack, however, before Matt used a Damnation to wipe the board. Though he two-for-oned himself, Mar wanted to aggressively keep Dark Confidant off the table and when Jens managed a second copy of the 2/1, he felt putting his opponent to 7 life with the Tarmogoyf attack was enough before playing the wrath.
 
@@ -428,7 +428,7 @@ Matt Mar defeats Jens Thoren 2-0.
 
     *by Raphael Levy*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/Shuhei.JPG">&#10;        </div>&#10;        <div>&#10;          <i>The globetrotting Shuhei Nakamura</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a1/62/a162e118f649aa26d764ffe2b5050df9fd69d0d61d8ae3c61493d6204b1bc395.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The globetrotting Shuhei Nakamura</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 I am here with Shuhei Nakamaura, one of the two players at the Grand Prix who came to compete all the way from Japan (reigning Player of the Year Tomoharu Saito is still sleeping at the time I am talking to Shuhei). With 7 wins and 2 losses, Nakamura is in ok shape after round one of the second day of competition. He is running his beloved Tings deck which is based on Balancing Act and which he has been championing since last season where he played it at Grand Prix-Dallas and Grand Prix-Singapore.
 
@@ -458,7 +458,7 @@ I am here with Shuhei Nakamaura, one of the two players at the Grand Prix who ca
 
     *by Tom LaPille*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/UGTron_Lundquist_Hall.JPG">&#10;        </div>&#10;        <div>&#10;          <i>Zack Hall and Ben Lundquist (l-r) are not afraid to innovate and win with decks other players consider 'bad'</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/cc/74/cc742e534ad7781acc71ed29964c3d0e3906a6d74d2594346ac6c03891e299ca.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Zack Hall and Ben Lundquist (l-r) are not afraid to innovate and win with decks other players consider 'bad'</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 One of the big stories for this tournament has been the re-emergence of blue-green Tron as a force in Extended. The deck had been completely dead on Magic Online in the past few weeks and most good players had written it off as being a relic of the past. Ben Lundquist knew better; he has taken his updated version to a 9-0 record, and partner in crime Zack Hall is 8-1 with Ben's exact list. I sat down with Ben for five minutes after the first round of day 2 to get his perspective on the format and his deck.
 
@@ -550,7 +550,7 @@ Extended is such a large format that there are always strong decks out there tha
 
 This is an unfortunate pairing for these two friends from New England. The matchup was a seventy-five card mirror, and Ben had done almost all the work on the deck. Both players have nine wins and one loss, and each need two more wins to lock up the Top 8; this is quite a testament to the strength of Ben's deck, but only one of the two players could get one of the wins they needed this round.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/FM11_Hall.JPG">&#10;        </div>&#10;        <div>&#10;          <i>Zack Hall looks a bit too happy to be playing his friend</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c2/6f/c26f1f440eccfac4c9038ef837c03154ef34fd0b0a0f479e33dcd426fb446dee.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Zack Hall looks a bit too happy to be playing his friend</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 When the judge brought the two players' name slips, Zack verbally noted how much longer Ben's name was on the paper. "Mine is bigger, are you intimidated?" Zack smiled, but shook his head demurely. Ben won the coin flip and chose to play, but mulliganed and kept his six with a shake of his head. Zack kept seven.
 
@@ -568,7 +568,7 @@ Hall had a Simic Signet off of Urza lands again on turn two, but this time Ben h
 
 The Tarmogoyf started to take four-point chunks out of Zack, who needed to find an answer quickly. He took two hits from the Goyf before Repealing it and then casting Thirst for Knowledge, discarding two lands. That found him help in the form of Triskelion, which he cast off of two Urza's Towers. Ben's Tarmogoyf came back down, this time with a second Goyf and a Tormod's Crypt. However, Zack had Gifts Ungiven waiting for Ben's end step, which promised to be backbreaking thanks to the thirteen mana Zack had access to even though his opponent's Tormod's Crypt meant that he wouldn't be able to do anything with the Gifts that relied on the graveyard. Zack settled on Mindslaver, Gifts Ungiven, Triskelion, and Tolaria West, and Ben gave him the Triskelion and Tolaria West. Zack untapped, played the Triskelion, transmuted the Tolaria West for Academy Ruins, and passed.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/FM11_Lundquist.JPG">&#10;        </div>&#10;        <div>&#10;          <i>Ben Lundquist finds out designing the deck doesn't mean you get to beat all the people you give it to</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/02/0c/020c80af933a9c12a63fe794687e56dce960213a085612322d9de34f16750070.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Lundquist finds out designing the deck doesn't mean you get to beat all the people you give it to</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Ben had access to eight mana with his Tron still incomplete, and drew a Gifts. He hoped to end the standoff between his Tarmogoyfs and Zac's Triskelions by resolving it in his main phase, but Zack Remanded it and Ben chose to just pass the turn leaving up Condescend rather than replay it. When Ben replayed the Gifts on Zack's next end step, Zack had managed to find a Condescend to deal with it permanently. Ben untapped and drew a Thirst for Knowledge which found him an Indrik Stomphowler that threatened to end the standoff by killing a Triskelion. Zack responded with a Thirst of his own, which found him a second Condescend to maintain the status quo.
 
@@ -598,7 +598,7 @@ Fortunately for Cheon a Divining Top was waiting for him on the top of his deck,
 
 When he decided not to utilize his sac-land during his opponent's end-of-turn step, it appeared he had SOME form of action waiting for him. He calmly tapped three mana and played Vedalken Shackles, immediately using it on one of his opponent's 4/4s. Fleurant wasted no time in saccing it to gain 4 life.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/FM12_Fleurant.JPG">&#10;        </div>&#10;        <div>&#10;          <i>Jason Fleurant's Death Clouds attempt to make short work of a level 8 mage</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6e/ca/6eca306cca913845546e2bd33626eee9c9771ce21999c78bc192c44ada320807.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jason Fleurant's Death Clouds attempt to make short work of a level 8 mage</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The turns passed with Jason slowly clearing Paul's hand of cards with Liliana Vess while Paul tried to grind his way back into things using his Divining Top. At just 2 life he was forced to cash in his Top to Counterspell a Death Cloud, but with his opponent's planeswalker well within reach of using its ultimate ability, Paul needed to find some help quickly. A second Death Cloud was met with a second Divining Top going to the top of Cheon's deck for a Counterspell. Fleurant opted to put all creatures from all graveyards into play under his control, leaving just one counter on his Liliana Vess. Paul needed a string of Cryptic Commands to have a shot at staying in the game, but after Topping on his turn he failed to concede, indicating he did have SOMETHING to go with his Vedalken Shackles in play.
 
@@ -618,7 +618,7 @@ Obviously concerned about his life total Jason played a Ravenous Baloth, then sa
 
 Jason Fleurant: 1, Paul Cheon: 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/FM12_Cheon.JPG">&#10;        </div>&#10;        <div>&#10;          <i>Some blisteringly fast plays give Paul a shot at ending the round with a win</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f2/79/f2796979424d1ad0d2dc4cae79d522be52ffef73c1c4544bea4b2fd86dbee976.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Some blisteringly fast plays give Paul a shot at ending the round with a win</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Cheon opened on a mulligan before keeping six while his opponent was all too happy to open on a Sensei's Divining Top. Paul echoed his first play from the second game with a suspended Ancestral Visions. His follow-up play was a Sensei's Divining Top and with under ten minutes on the clock it didn't look like the match was going to finish. Fleurant opted to Thoughtseize his opponent to drag things out further, nabbing a Force Spike but leaving Cheon with Tarmogoyf and Cryptic Command. Of course, that meant Jason could resolve a Sakura-Tribe Elder that same turn, which he promptly did.
 
@@ -708,7 +708,7 @@ Here's the deck:
   
  
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/Wii_Levy.JPG">&#10;        </div>&#10;        <div>&#10;          <i>Better lucky than good!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/23/d8/23d8d2c928924e700b63d564675a461899e7d8b971272f7854f33618d610a73a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Better lucky than good!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 I had to make a decision: should I splash red or white for more removal spells? Crib Swap and Tarfire are both removals that I can fetch with Boggart Harbinger in addition to being Goblins for Squeaking Pie Grubfellows. However, I would need to replace an Island and a Swamp with Vivid Meadow –which is not exactly a big deal- but also a Plains or Mountain. With a Mutavault already in the land count, I did not want to make my manabase too unreliable. I decided to stick to the stability plan and sideboard in the white or red depending on which card is more useful in the matchup (for example in my first round where my opponent has Chameleon Colossus).
 
@@ -729,7 +729,7 @@ Alex's four card hand depended entirely on his second turn Dark Confidant both r
 
 Eventually West tried to exacerbate Gadiel's mana issues with a Vindicate on his only Swamp, but Cryptic Command stopped that. Alex snuck a Mogg Fanatic through while the Pro Tour champ was tapped out, but this was dwarfed by a Tarmogoyf when Gadiel finally found a sac-land for a Breeding Pool. The Seattle native went after the Goyf with a fully-powered Tribal Flames, but Szleifer had a Counterspell to protect it. Alex added a Grim Lavamancer to his side, but that was Smothered and a second Tarmogoyf joined Gadiel's army. West attempted to use a freshly cast Dark Confidant along with a Lightning Helix to take out one of the Tarmogoyfs, but Szleifer had a Force Spike and that allowed the two Tarmogoyfs to come through for the win.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/FM13_Szleifer.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pro Tour champion Szleifer attempts to return to the glory days </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b1/3b/b13b97b5fc461bb8a9262c5acc5c23ca50432232601f9fac2f0069fd140cd414.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pro Tour champion Szleifer attempts to return to the glory days </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 In between games on one updated the game count numbers on the official Grand Prix feature match playmat. Gadiel reached for the numbers, found a "1" and slammed it triumphantly onto his slot indicating for all his victory. The crowd was pretty sparse at this point, and when needled about that fact Szleifer responded "They deserve to know, they paid good money to see this!"
 
@@ -747,7 +747,7 @@ Szleifer's Ancestral Vision finally came out of suspend but because his opponent
 
 After several turns of digging, Gadiel found an Engineered Plague which took away West's long game threat. Alex knew he had to make a move so he attacked with his two Apes and a Mogg Fanatic. The Tarmogoyf ate an Ape, and Gadiel fell to five. West attempted to finish off the Tarmogoyf with a Lightning Helix and the Mogg Fanatic, but Gadiel had a Cryptic Command to return the Tarmogoyf to his hand. His second Ancestral Visions finally hit the stack, finding him a Vedalken Shackles to go with the Tarmogoyf but Alex had a Vindicate for the green creatures just as time was called.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/FM13_West.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Alex West tries to make good against a champion </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/d0/3ed08e98c2a7ed84a68c8f82e681664d90ec11a65e1245e5f706793e2a8f58d5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Alex West tries to make good against a champion </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Clearly in a dominating position with several cards in hand and a Shackles to West's nothing in hand or in play Szleifer was in a commanding position but now had to win in only three turns. He searched furiously to find a Tarmogoyf with Top and a Flooded Strand on the first of five extra turns so that he could do seventeen damage in two attack steps, but failed to find one and the game ended in a Pyrrhic draw.
 
@@ -767,7 +767,7 @@ San Diego native Hunter Coale was quick to offer a draw to his opponent as he sa
 
 After their initial discussion, both players fell silent and Jens kicked the game off with a Sacred Foundry into a Mogg Fanatic. His young opponent opted to play an Island and a Chrome Mox so he could play and activate a Sensei's Divining Top. It was Thoren's second play that was surprising: he simply dropped a land and passed the turn.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/FM14_Coale.JPG">&#10;        </div>&#10;        <div>&#10;          <i>Young Hunter Coale wasn't afraid in the face of strong competition</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7b/41/7b418c677fec1073c0698e4f0517db2b174baa379ccce5af39abe12e89752ef8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Young Hunter Coale wasn't afraid in the face of strong competition</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Coale was happy to Top, filtering the contents of his deck, before Force Spiking a Tribal Flames from Thoren. A second Flames met its end from a Counterspell and Hunter built his manabase up so he could stabilize on the back of a Tarmogoyf and Vedalken Shackles. Jens quickly dealt with the green creature by hitting it with Vindicate and the life totals stood 19-9 in his favor. When he tried a second Vindicate on his opponent's Vedalken Shackles, however, Coale managed a Counterspell to keep his Fifth Dawn rare on the board.
 
@@ -775,7 +775,7 @@ A second attempt to stabilize from Hunter came in the form of a Trinket Mage, wh
 
 Hunter Coale: 1, Jens Thoren: 0
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/FM14_Thoren.JPG">&#10;        </div>&#10;        <div>&#10;          <i>Jens Thoren makes the most out of his vacation to Canada by vying for the Top 8</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/94/3f/943f55a1cc704e1fc529e3069d07d4cec00966e7058a5d5cc238640fb6dc9a29.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jens Thoren makes the most out of his vacation to Canada by vying for the Top 8</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The two players remained silent while sideboarding and one had to wonder if, now up a game, Hunter wasn't a bit happy his opponent had opted to play instead of draw. Things looked even better for him when Jens started on a mulligan, but when a first turn Cabal Therapy set to "Force Spike" from Thoren nailed two copies blind any sense of euphoria Coale was feeling vanished. Thoren's follow-up to the Therapy was a Dark Confidant, relatively safe against Hunter's single Island until Hunter revealed his draw from his first turn...the third Force Spike! Jens could only offer the tiniest of wry smiles as he placed his 2/1 in the graveyard and used a Duress to prevent his opponent's Counterbalance from hitting play.
 
@@ -794,19 +794,19 @@ Hunter Coale defeats Jens Thoren 2-0.
 
 The artists here at Grand Prix Vancouver are all famous names from Magic art's past and present: Anson Maddocks, Mark Tedin, and Rob Alexander. All three worked for Wizards of the Coast before Magic existed and have illustration credits in sets all the way from Alpha to Lorwyn. Let's meet them!
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/Anson-Maddocks.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anson Maddocks, the mind behind such iconic cards as Llanowar Elves</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/30/e4/30e4d99d1b382e35e15e0b995b43a246b4b1d4448262db451b5fe51af17f7c2f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anson Maddocks, the mind behind such iconic cards as Llanowar Elves</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Anson Maddocks is based in Seattle, Washington. He went to art school with Jesper Myrfors, Wizards' first art director, who recruited him to work on role playing games in the Renton office. He shifted his focus to Magic art when that became WotC' focus and has been illustrating cards ever since. When asked what his favorite card was he didn't want to answer saying "It's hard for me to look at my own work – it's more about learning than the end result," although he says that Breeding Pit and Cyclopean Tomb are early favorites.
 
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/Mark-Tedin-2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mark Tedin takes a break from signing for fans to mug for the camera </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/54/ad/54adec71b8b34e426054a32fd4a852ef9049bfde80917f5b371fd2df0f63437a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mark Tedin takes a break from signing for fans to mug for the camera </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Like Maddocks, Mark Tedin is also based in Seattle, Washington and had met Anson Maddocks through various game industry conventions. It was through that connection that he was recruited to do Magic art. He said "My favorite of my cards used to be Mindstab Thrull because it came out exactly as it was in my mind, but I like Enormous Baloth now just as much for the same reason." His favorite Lorwyn card he illustrated is Tideshaper Mystic. When I remarked on how much detail there was on his original paintings that gets lost at card size, he told me that he puts lots of detail in his originals so that they can be blown up for Wizards' promotional materials though he added "I don't like to make art that doesn't stand up to close examination."
 
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvan08/Rob-Alexander.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rob Alexander during a busy Grand Prix Sunday</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/eb/5f/eb5f7a01dbca35e9b74fbb7b0c60c4a84c2be49439e71ca3a4d858949d1974a8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rob Alexander during a busy Grand Prix Sunday</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Rob Alexander is based outside of Eugene, Oregon. He also worked for Wizards before Magic existed, and was recruited to work on Magic when more artists were needed to get Alpha out the door. The artist is now well known for his art on lands having illustrated four of the five Onslaught fetch-lands and all ten Ravnica duals as well as many others. I asked him about this and he told me that "It was just a happy coincidence. Part of it was me asking for landscapes, and part of it was Wizards liking what I gave them." Regardless, Rob's signing line has been full of people holding piles of rare lands all weekend. When I asked what his favorite card was he replied that he didn't have just one but singled out Underground Sea and Spectral Cloak from early sets and Temple Garden and the promotional judge foil Exalted Angel as recent work that he liked, saying "I can still look back at all of those paintings and be pleased."
 

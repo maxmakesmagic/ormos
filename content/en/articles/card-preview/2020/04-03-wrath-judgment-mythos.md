@@ -72,7 +72,7 @@ Available in Standard today, you can find [Casualties of War](https://web.archiv
 
 *   [![Wrath of God](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrath+of+God)](https://web.archive.org/web/20200403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)
 *   [![Day of Judgment](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Day+of+Judgment)](https://web.archive.org/web/20200403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment)
-*   [![Damnation](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)](https://web.archive.org/web/20200403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)
+*   [![Damnation](https://i.ormos.uk/08/8d/088d5b345d9733384d8a905759a5ccb37ad5c482ac122eec38e7a1c010bac470.jpg)](https://web.archive.org/web/20200403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)
 *   [![Toxic Deluge](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Toxic+Deluge)](https://web.archive.org/web/20200403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toxic+Deluge)
 *   [![Deafening Clarion](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deafening+Clarion)](https://web.archive.org/web/20200403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deafening+Clarion)
 *   [![Shatter the Sky](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shatter+the+Sky)](https://web.archive.org/web/20200403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter+the+Sky)

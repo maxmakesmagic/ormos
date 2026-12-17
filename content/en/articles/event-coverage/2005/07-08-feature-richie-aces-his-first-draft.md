@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/f2_hoaen.jpg)*Rich Hoaen carries a powerful Limited reputation.*
+![](https://i.ormos.uk/a5/3f/a53fd80aecae255aea4c8380c2061b7cfef5273331a38b418c51bc7797388cec.jpg)*Rich Hoaen carries a powerful Limited reputation.*
 
 When I wrote my preview for this tournament, there were two clear favorites coming into the weekend - Anton Jonsson and Richie Hoaen. Scott Johns covered Anton's draft while I perched behind Richie (with an eye on Josh Ravitz, who was stationed one player removed to Richie's right). Hoaen and I had a friendly wager going for this weekend as to who was going to finish higher in the standings, Josh or Nicolai Herzog, and I was going against the man Mike Flores has dubbed "Rabbit."
 
@@ -61,7 +61,7 @@ Despite Ravitz being far more prepared than Herzog, I was not prepared to bet on
 
 I was excited to see how Richie sorted through his first pack and have to confess to being a little disappointed when he flicked Kokoshu the Evening Star onto his pile with little more than [Hanabi Blast](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanabi+Blast) and [Mystic Restraints](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Restraints) to muster feeble arguments against it. There wasn't even a [Glacial Ray](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray) to make things interesting. (I have to confess that at this point it isn't even close and even I would take the dragon, as the splice decks have gotten considerably weaker with the full block compared to triple *Champions*.)
 
-![Kokusho, the Evening Star](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kokusho%2C+the+Evening+Star)
+![Kokusho, the Evening Star](https://i.ormos.uk/70/d3/70d3428dd332ce2ac26fdc265d25ce43a074f70c021c9da1ca454e824a7c20b7.jpg)
 
 After the draft, I asked the Canadian if you assign more value to your first pick when you open a bomb rare in contrast to a solid staple card such as one of the Rends, or was that a mistake that weaker drafters make.
 
@@ -83,7 +83,7 @@ One of the more interesting picks in the draft came when Hoaen had to choose bet
 
 After picking up [Split-Tail Miko](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Split-Tail+Miko) and [Takenuma Bleeder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takenuma+Bleeder), Hoaen's *Betrayers* experience wound down with a late [Ronin Warclub](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Warclub), [Terashi's Verdict](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terashi%27s+Verdict), and [Skullmane Baku](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullmane+Baku).
 
-![Charge Across the Araba](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Charge+Across+the+Araba)
+![Charge Across the Araba](https://i.ormos.uk/2c/b9/2cb9997164e324db29d32c6d80674be1334f1c433ab000afbc2a305102b83b1c.jpg)
 
 Richie was two for two thus far in opening bomb rares and I was eager to see what *Saviors* could offer to top what he had. Again, Richie just tossed his first pick onto his pile without any consideration of anything else in the pack. He was three for three even though this one was not a rare - [Charge Across the Araba](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charge+Across+the+Araba).
 

@@ -265,7 +265,7 @@ Magic R&D often sends a couple of its members to each Pro Tour for various reaso
 
 But we've turned out in higher numbers this weekend - (1) because the event is in Hawaii, and (2) because we anticipated this Standard environment being a diverse and interesting one and we wanted to see if we were right. As developer Matt Place put it, "It's nice going to a tournament and knowing there's not some huge mistake \[of ours\]… they're not about to unleash something like Jitte on the world."
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/feature_rd.jpg"><br><i>R&amp;D was out in force at Honolulu. Left to right, Mike Turian, Randy Buehler, Brian Schneider, Matt Place, Aaron Forsythe</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2d/ea/2deaa6c850fe16c438955d4ba4a98d88337ea7988a7d81e898f486f87626d32c.jpg"><br><i>R&amp;D was out in force at Honolulu. Left to right, Mike Turian, Randy Buehler, Brian Schneider, Matt Place, Aaron Forsythe</i></td></tr></tbody></table>
 
 Matt is here this weekend, as is fellow developer Mike Turian and Magic lead developer Brian Schneider. I asked Brian how he thought we as a department had done at predicting how this metagame would look when we were finishing up Guildpact a year ago. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 882c1b0eced5801f262946ca2aa7260a5140bb21213e99cd5e10275e685574f1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/616.jpg)*Gary Wise vs. Paco Llopis Martinez*
+![](https://i.ormos.uk/73/3f/733f9c748b4af266e43b00a600fc02ee59bd9c45833962a610096630d2bffdf6.jpg)*Gary Wise vs. Paco Llopis Martinez*
 
 **Game 1**
 
@@ -96,7 +96,7 @@ Wise attempted to cloak up the Stratadon, but it was Prohibited. Llopis also use
 
 Llopis used Shackles to keep Stratadon tapped, and began racing with his Vodalian Serpent. Wise summoned Benalish Heralds - great for a long-term plan, but he might not have the turns he would need. Llopis cast a second Serpent with kicker!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/618.jpg)*Gary Wise*
+![](https://i.ormos.uk/29/4f/294f34586472760e8b526d92c165522eba8d82fff6fa957e526ef9703df13697.jpg)*Gary Wise*
 
 Trying to find answers, Wise used the Heralds ability main phase, and played a couple of small creatures. He then used one of them to block the Serpent, going down to two life. Llopis nonchalantly summoned a Voice of All naming black.
 

@@ -101,7 +101,7 @@ Now, how to empty your opponent's hand? A [Windfall](https://web.archive.org/web
 
 I love redundancy in my combo decks, and as it happens, both pieces of this combo can be replaced by other cards. [Notion Thief](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Notion+Thief) can substitute for [Spirit of the Labyrinth](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Labyrinth), preventing your opponent from drawing extra cards by giving them to you instead. That's a pretty sweet deal if you ask me.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+and+Deal"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wheel+and+Deal"></a></div></div></td>&#10;			<td><div><div><a href="https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Notion+Thief"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Notion+Thief"></a></div></div></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+and+Deal"><img alt="" src="https://i.ormos.uk/3c/d2/3cd212c4a137ab07c38d15e6bf3f00739d5110625cb0cc2a3a4df7e2df68debd.jpg"></a></div></div></td>&#10;			<td><div><div><a href="https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Notion+Thief"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Notion+Thief"></a></div></div></td>&#10;		</tr></tbody></table>
 
  
 
@@ -299,9 +299,9 @@ I haven't received many submissions yet for my latest solicitation, so the doors
 
 {C}
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20140129000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140129000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
@@ -310,7 +310,7 @@ I haven't received many submissions yet for my latest solicitation, so the doors
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Mike Cannon](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_mikecannon.jpg)**Mike Cannon**  
+![Mike Cannon](https://i.ormos.uk/ce/8a/ce8a700add8da987aef1b9803600770bb042b7f1e074e7444159aea1108732c1.jpg)**Mike Cannon**  
 [@MTGCannon](https://twitter.com/MTGCannon)  
 [Email Mike](https://web.archive.org/web/20140129000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Mike%20Cannonamp;amp;headline=%5BIts%20Not%20Easy%20Being%20Mean%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20140129000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Mike%20Cannon)  
 [From the Lab Archive](https://web.archive.org/web/20140129000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=FromtheLabamp;description=House%20of%20Cards)

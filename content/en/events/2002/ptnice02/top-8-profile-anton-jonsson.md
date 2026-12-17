@@ -53,7 +53,7 @@ archive_source:
   sha256: 79a90317d920cc2f5e84cfaee1c940bbeee57d86e9fe7a1a7026f900833e7dfc
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a731.jpg)
+![](https://i.ormos.uk/c8/cb/c8cbcfc63a75cf6062192b55d4d69916263c9dfa6d373a930fa07441659b49e1.jpg)
 
 Not too long ago, Umeå was uncharted territory on the Magic map. The players mostly didn't bother going to Stockholm to play. However, after Umeå got their share of Pro Tour Qualifiers, Jens Thorén surfaced, and in 2002 Pro Tour Nice, Anton Jonsson stepped forward to claim his second Pro Tour top 8 finish in one season. "We have a good draft table every week, which I think helps a lot," the 24-year-old player explains.
 

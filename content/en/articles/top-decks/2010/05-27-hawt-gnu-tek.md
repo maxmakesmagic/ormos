@@ -91,23 +91,23 @@ render_recovery:
 ---
 A few years ago my friend (and fellow columnist on this site) Steve Sadin designed a great and innovative new deck. It was only superficially a red-green beat-down deck. Most decks of that sort at that time played with cards like [Treetop Village](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) and [Kird Ape](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape); but Steve worked at and honed his deck to the point that it almost didn't resemble other red-green beat-down decks at all.
 
-![](http://wizards.com//mtg/images/daily/td/td92_tarm.jpg)  
+![](https://i.ormos.uk/6d/a8/6da8c1e9dca589544c86b81945e69d66c5b1985bdb927644adfe3e89ef682416.jpg)  
 
 His only green card was [Tarmogoyf](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf); he didn't have sufficient [Forest](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s for [Kird Ape](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape), but he did figure to play a pair of [Pendelhaven](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendelhaven)s. Steve's two drop was—wait for it—[Mogg War Marshal](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal)l, and he got in there with [Keldon Marauders](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keldon+Marauders). 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tarmogoyf"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mogg+War+Marshal"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf"><img alt="" src="https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mogg+War+Marshal"></a></div></div></td></tr></tbody></table>
 
 What Steve played with, that almost no one else played with at the time, was [Greater Gargadon](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon). Steve's [Greater Gargadon](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) was like Diamond Dallas Paige in the mid-to-late 1990s. Underrated, always seemed to be getting beaten up; but kick! Wham! Diamond Cutter! Paige would hit his finishing move over big stars in the most unexpected situations and the crowds would roar! No one ever saw it coming. Once, Paige even disguised himself as a masked Mexican "jobber" ... But when that unknown luchador struck the Diamond Cutter, the crowd popped and he tore off his mask—It was Dallas!
 
 That was how Steve's [Greater Gargadon](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) struck. 
 
-![](http://wizards.com//mtg/images/daily/td/td92_greater.jpg)  
+![](https://i.ormos.uk/26/de/26de3ce19c96545b9e5faea54bba60fd44d132f70c424b69cebb05f3ff5029a4.jpg)  
 
 Sometimes he would suspend it and *that turn* figure out how to take ten time counters off. He would essentially [Armageddon](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) himself, but ... Kick! Wham! Cutter! *Take 9.*
 
 Other times, the Gargadon would loom there from the first turn ... Time counters would dribble off one turn at a time, like the drip Drip DRIP of some lethal water clock; each bead or penny sliding off to the side was like a love note to the future: "I'm coming."
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Gargadon)](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon)
+[![](https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg)](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon)
 
   
 
@@ -184,11 +184,11 @@ But fellow New Yorker Greg Poverelli took the final Magic Scholarship Series wit
 
 I might have painted this deck as being well and truly fearless, but there was one thing that Steve feared. One proto-planeswalker-before-there-were-planeswalkers: [Teferi, Mage of Zhalfir](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir).
 
-![](http://wizards.com//mtg/images/daily/td/td92_teferi.jpg)  
+![](https://i.ormos.uk/ce/96/ce961a60b6d3d49037ea1c277bd3589c892f2eba6bb4675ed03a19460f4a828c.jpg)  
 
 Teferi was like a ward against [Greater Gargadon](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon); more, it kept a red beat-down player honest. There were no taxing end of turn [Lightning Bolt](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s. There were no unexpected Diamond Cutters.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%2C+Mage+of+Zhalfir)](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir)
+[![](https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg)](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir)
 
   
 
@@ -210,7 +210,7 @@ Second Teferi.
 
 Because of [Mystical Teachings](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings), many of these decks only played one copy. The second one took Steve—or more properly, Steve's Gargadon—by surprise. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Teferi%2C+Mage+of+Zhalfir"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Teferi%2C+Mage+of+Zhalfir"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir"><img alt="" src="https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir"><img alt="" src="https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg"></a></div></div></td></tr></tbody></table>
 
 Second Teferi. Damn. What a beat-down. Unbeatable. Damn.
 
@@ -283,7 +283,7 @@ I figure that's what many of Brett Blackman's opponents must have been thinking 
 
 Do you see that mana base? Many Mythic Conscription decks play only one [Sejiri Steppe](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sejiri+Steppe); many [Knight of the Reliquary](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) decks have taken even the one out. 
 
-![](http://wizards.com//mtg/images/daily/td/td92_knight.jpg)  
+![](https://i.ormos.uk/7f/8b/7f8b2e34cb769f3fa1fa311398c39022d3de876a4e4bfe7ab33cf9e8cbeffda3.jpg)  
 
 But not Brett. Not the Champ (last year's Pennsylvania State Champ). Not the Junior Super Series Superstar.
 
@@ -321,7 +321,7 @@ A less common addition is fellow Mythic planeswalker, [Gideon Jura](https://web.
 
 So how did the rest of the Top 8 look?
 
-![](http://wizards.com//mtg/images/daily/td/td92_chart.jpg)  
+![](https://i.ormos.uk/a9/9d/a99d7166c70d827b4174fae85629e1dc1880bc23c2f6333eafa9c12206e556de.jpg)  
 
 Jund Variants
 
@@ -407,7 +407,7 @@ While its 26 lands put it *near* the "all lands no removal" zone ... Owen actual
 
 Often, a second turn [Spreading Seas](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) on the play will keep a Jund deck from playing *anything* on the second turn ... often the third turn, too. Two [Spreading Seas](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) and the opponent might not make a pre-[Bloodbraid Elf](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) play. However [Prophetic Prism](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Prism) helps take the edge off. You can play [Prophetic Prism](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Prism) even if you have nothing but [Island](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s in play! While it's certainly not a Get Out of Jail Free card, it can give Jund quite the ray of hope.
 
-![](http://wizards.com//mtg/images/daily/td/td92_prism.jpg)  
+![](https://i.ormos.uk/8e/32/8e327f0d596707f0aa3b921cf37d23de4b845240086487c53fcf876e7700485c.jpg)  
 
 <section class="archive-deck" data-deck id="bradley_carpenters_jund">
 <h2>Bradley Carpenter's Jund</h2>
@@ -571,7 +571,7 @@ Love it!
 
 I mean, really ... How is an Exalted-leaning Mythic deck supposed to get past that little guy? Thumbs up.
 
-![](http://wizards.com//mtg/images/daily/td/td92_royal.jpg)  
+![](https://i.ormos.uk/ff/a0/ffa0f0fe416c5a1a5781ab1c6137882bc87e2a24937db38ab9253c871446b574.jpg)  
 
 The other half of the Grand Prix–Washington DC Top 8 was white-blue decks ... either White-Blue Tapout or Red-White-Blue Planeswalker variants.
 
@@ -663,7 +663,7 @@ His version packs a whopping *fifteen* planeswalkers, starting *low* with [Jace 
 
 [Jace Beleren](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) takes up the usual [Divination](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination) slots in this deck. First of all, [Jace Beleren](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) is a higher quality card than [Divination](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination). Even before considering the \[+2\] ability, it has the option of drawing more cards (for you) than [Divination](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination). 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jace+Beleren"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jace%2C+the+Mind+Sculptor"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren"><img alt="" src="https://i.ormos.uk/b4/d7/b4d7e866d452c99a769faf1688cdb4865f5c0764fb1e6c54b2f9452ddeee658d.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jace%2C+the+Mind+Sculptor"></a></div></div></td></tr></tbody></table>
 
 ... But it's really a jerkface against another white-blue or red-white-blue control deck!
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: e3780ab8a1907403eabb08eae5fd919d4ea8eeabc0c3e29096d137d517f82205
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a727.jpg)
+![](https://i.ormos.uk/1a/7d/1a7dfcac76aa1bf51425c7082c13cededec72adc59d9396d9b1e7955f0e4b1df.jpg)
 
 For each player in the Top 8 of Pro Tour Nice, the accomplishment means something a little different. For Kai, it's just another day at the office. For Bram Snepvangers, it's a great achievement after so many years on the Tour. For Gary Talim, an 18 year old from Los Angeles, California, it's his first time on the Pro Tour, and his first Pro Tour Top 8. Is it beginner's luck, or the sign of a very skilled player making a huge splash in the big time? Peter Szigeti, a long time friend of Talim, talked about his experiences with him. "We started playing three or four years ago back in Los Angeles, and we both used to play Arena cards with Vanguard at the local store, and we sucked real bad. He had the Mana Flare card (Sisay) with Shivan Dragons in his deck and no one could beat him. I never even knew he was any good until I came back to L.A. after being on the Pro Tour for a long time. I didn't know anyone was good from L.A., and here he goes 10-3-1 at the Pro Tour." 
 

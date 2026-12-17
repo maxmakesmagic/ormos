@@ -66,7 +66,7 @@ render_recovery:
   - Temporal Eddy
   occurrences: 21
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/R10_Canali.jpg">&#10;        </div>&#10;        <div>&#10;          <i>When things look bad, Pierre Canali just undoes another button.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/cd/6e/cd6e6f6237afd6f4c3a5847f763d1ff3e434fdc090695782ce2674f1b94f77cb.jpg">&#10;        </div>&#10;        <div>&#10;          <i>When things look bad, Pierre Canali just undoes another button.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Ben Rubin is back on the Pro Tour with his Hall of Fame year fast approaching, and after a rough journey to Switzerland, he's proving that a little time hasn't taken the edge off his game. The two-time Masters Series winner is still well in contention for a Top 8 following his extended break, and after a sleepy but successful day on Friday, he is hoping for more of the same, only a little more awake. His opponent, Pierre Canali, was charged last night by BDM with the task of winning the Pro Tour. After his breakthrough performance in Columbus, Pierre has been building a name for himself on the tour, not just as "Pedro" the salsa dancing ladies' man, but also as a formidable drafter - good enough that he is in BDM's picks for Top 8.
 
@@ -80,7 +80,7 @@ Canali simply drew, played a land and said "go." When Ben went for a shot to the
 
 Pierre simply swung back with his Basal Sliver and played a Rathi Trapper. The life totals were 15 to 12 in Ben's favour, and he had a commanding board presence as well. A swing took Canali to 7, then Conflagrate proved to be a one-sided Wrath of God.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R10_Rubin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ben Rubin tries to smooth things over with some kissy-faces.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ce/ad/cead3b44fffa0be767890b6093376fb34639c217f3f00cd190195822bbf46253.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ben Rubin tries to smooth things over with some kissy-faces.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Canali drew and scooped up his cards, shuffling in the hand full of red spells that he'd been stuck with for the entire game.
 

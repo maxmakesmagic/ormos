@@ -44,7 +44,7 @@ archive_source:
   sha256: 2929373b38ae777c5ee4359df6a76c698ccada4faf45acf8cf391308dcc6aae6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/qf2.jpg)
+![](https://i.ormos.uk/ee/17/ee174a4c0a8e12281875727c9f37df7898097a54408aa5d6f04570f2e5801311.jpg)
 
 Im Viertelfinale treffen hier zwei deutsche Amateure aufeinander, die sich somit über doppeltes Preisgeld freuen können. Der Sieger dieser Partie trifft entweder auf Hannes Scholz oder Reinhard Blech, so dass ein deutscher Finalist bereits garantiert ist!
 
@@ -54,7 +54,7 @@ Stefan hat ein hauptsächlich weißes Deck, unter anderem mit einem [Loxodon War
 
 1\. Spiel
 
-![Neurok Hoversail](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neurok+Hoversail)
+![Neurok Hoversail](https://i.ormos.uk/84/df/84df3bd34ea0368bfca550d9f6b298e9c600bc89ced8d05414036c4f8a109a96.jpg)
 
 Stefan gewinnt den Würfelwurf und entscheidet sich anzufangen. Allerdings muss er gleich einen Mulligan nehmen. Sein zweiter Versuch hat zwei Sümpfe, keine Plains und keine schwarzen Karten, was er akzeptiert. Tobias behält.
 

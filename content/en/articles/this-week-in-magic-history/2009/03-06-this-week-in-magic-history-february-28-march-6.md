@@ -59,7 +59,7 @@ render_recovery:
   - Lightning Helix
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/pthon06/f_champ.jpg)
+![](https://i.ormos.uk/e0/ef/e0ef03b9561b34ec271e4894a9b2902ddbdaff359349326dcbdcc47df44864d6.jpg)
 
 ### March 3-5, 2006: Mark Herberholz wins Pro Tour–Honolulu!
 

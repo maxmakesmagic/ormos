@@ -120,7 +120,7 @@ When you have too many colorful cards your mana can be stretched beyond what it 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hornet%20Queen)](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet%20Queen)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=War%20Elemental)](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=War%20Elemental)
+[![](https://i.ormos.uk/14/6b/146b18d0f9124dad72ea5366205a481a8ac2d6a443c635ed359c0ef4cfaf87ec.jpg)](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=War%20Elemental)
 
 *Arcane Lighthouse card breaks combos.*
 
@@ -128,7 +128,7 @@ Stripping away shroud and hexproof only matters when opponents are using those a
 
 We only need to feel [Lightning Greaves](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves) and [Skithiryx, the Blight Dragon](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skithiryx%2C+the+Blight+Dragon) team up once to know how valuable Arcane Lighthouse can be.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning%20Greaves)](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Greaves)
+[![](https://i.ormos.uk/70/92/7092c5139b3afa706298d11f37203dbf350cd97926b60965d39ef7bab4f7f234.jpg)](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Greaves)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skithiryx,%20the%20Blight%20Dragon)](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skithiryx,%20the%20Blight%20Dragon)
 

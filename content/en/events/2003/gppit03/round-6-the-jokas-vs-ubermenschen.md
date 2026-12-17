@@ -92,7 +92,7 @@ render_recovery:
   - Frozen Solid
   occurrences: 41
 ---
-![](http://www.wizards.com/sideboard/images/gppit03/a975.jpg)
+![](https://i.ormos.uk/a4/d8/a4d876622eb501a32836e38a0bcfb846e9f6379ab903f6c07786c60f68b539f7.jpg)
 
 "I never ever beat Ben. Ever." Those were the words muttered by Kyle Rose to his teammates as they sat down for their must-win Round 7 Feature Match.
 
@@ -108,7 +108,7 @@ Kibler came out with the nice start of Elvish Warrior and Wirewood Savage agains
 
 In seat B, Rubin and Rose were waging a war of attrition. A big pile-up involving Death's-Head Buzzard, Festering Goblin, and several other attacking and blocking creatures left Rose's Zombie Cutthroat as the only creature in play, but Rubin simply tapped all his lands and added Soul Collector to the table.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a974.jpg)
+![](https://i.ormos.uk/48/27/48276c5b46af6136d87294ed5d409540e41d36d6329e3481d5c5d488a9475e06.jpg)
 
 Ho and Woods were locked in a very interesting fight in the C seat. Ho had blue-white, and Woods had the rarely-seen green-white combination. Both decks were full of high-toughness defensive creatures, but Woods had the upper hand with a Timberwatch Elf and a Dragonstalker, among others, against Ho's Whipcorder-led ground defenses.
 
@@ -124,7 +124,7 @@ In seat B, the red-black mirror, Rubin was making quick work of Rose again; the 
 
 In Game 3 in the A seat, James got set up quickly with a Skilled Wall and Mistform Ultimus. Kibler was a little short on land and the few small creatures he could put out were no match. Skirk Commando and Mistform Dreamer sped things along for James, and it quickly came down to the Ho-Woods match.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a973.jpg)
+![](https://i.ormos.uk/da/c3/dac388227c45ebcb7766784f5a4d4d8010bb69ce21da6ec8dc632628814330c7.jpg)
 
 Game 2 in the ultra-slow white-on-white A match was in full stall mode when the crowd's attention turned to it. Ho had seven creatures in play, including a one-counter Daru Stinger, and Woods had eleven creatures out, one of which was Taunting Elf, which needed a reliable way around the Stinger.
 

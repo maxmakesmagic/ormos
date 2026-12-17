@@ -66,7 +66,7 @@ Another game another mulligan. Jens shot a glare at Kai, Kai could only shrug an
  "Oh...right."  
  "Ah...prereleases."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a841.jpg)
+![](https://i.ormos.uk/c6/04/c604a3962ae08c0a0386e77f43def9c3d4ad5c47f0faa7c6dce90d67f1c373ee.jpg)
 
 Jens was on the backfoot all game, his mulligan playing first made sure he couldn't keep up with Kai's creature rush. Jens died as he had no way to deal with two [Gustcloak Harrier](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Harrier)s and scooped when Kai showed him an [Erratic Explosion](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion) to the dome.
 

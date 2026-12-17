@@ -483,7 +483,7 @@ render_recovery:
 
 **森 勝洋 2-1 中村 修平** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r13_nakamura.jpg">&#10;      <i>中村 修平</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2b/23/2b235a475f3f43d4f1232fd319526625d2d2500cf048f6fc6749d9fafd79a1cb.jpg">&#10;      <i>中村 修平</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ３デュエル目は通常のプレイヤー同士であれば３０分はかかるであろう内容の試合なのだが、５分間で試合は終了する程に二人のプレイは早かった。筆者もデュエルの内容を目で追うのに必死だった。
 

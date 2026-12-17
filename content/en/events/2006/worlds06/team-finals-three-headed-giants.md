@@ -119,7 +119,7 @@ render_recovery:
   - Strength in Numbers
   occurrences: 140
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/TF_JPN_NLD.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The Dutch and Japanese National Teams are closely matched.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/4e/e8/4ee84c0912d6a014340c5c5ffa8c5277957034b94136a6640402b4020d269f8b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The Dutch and Japanese National Teams are closely matched.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Having met in a close-fought and ultimately inconclusive match in Round 21, the Dutch and the Japanese had been in agreement then that they would rather draw than face each other. That match had provided a tantalizing taste of what was destined to be an intense and tightly played Finals round.
 
@@ -137,7 +137,7 @@ The first play of the match was Ghostflame Sliver from Katayama, while Nuijten b
 
 Hidenori continued to barrel in with everyone in spite of the Raptors, potentially threatening a burn spell to remove them after combat. The flyers blocked Urborg Syphon-Mage, and Julien fell to 8, while his birds fell to Tendrils of Corruption for 3.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/TF_Katayama.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hidenori Katayama.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/05/c3/05c3b9548dab6bb676c030efd159d8a4ae1533faff1ddd164bc5d3f0ece22f6f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hidenori Katayama.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Things looked very bleak for Julien, the former World Champion, until Fiery Justice Cleared the board entirely, albeit at the cost of some life for Katayama. Coal Stoker and mana burn was the next Japanese play, which was met with a Flickering Spirit and Knight of the Holy Nimbus from Julien.
 
@@ -155,7 +155,7 @@ In a team situation, it's the captain that holds everything together, and this i
 
 Cornelissen got the match off to a resounding start by pounding out a 6 on the die to trump Mori's 1, not that a 1 takes much trumping. To make matters worse, Mori then dipped his hand in the mulligan tank and came out with what amounted to no more than a passable six cards (six lands and a Prismatic Lens became five lands and an Ashcoat Bear).
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/TF_Mori.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Team Captain Katsuhiro Mori feels the weight of responsibility.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/cc/14/cc14ca11e60e4800ca8c900d9ebe4f2f0d26f47e39a03a738e258fbe7a27a275.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Team Captain Katsuhiro Mori feels the weight of responsibility.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Mori drew out of his mulligan well enough, deploying a Herd Gnarr and a Sprite Noble that were both eventually swallowed by the gradual certainty that was Cornelissen and his Giant Oyster. The Dutchman held a Spike Tiller at bay with an Ivory Giant and applied pressure with a Lightning Angel. Ultimately, Mori's army could not compete in the air thanks to Cornelissen's Oyster and Fledgling Mawcor back line support, and they were soon shuffling up for Game 2. With two games packed away and the third looking good based on the decks, Kamiel had to be feeling in control.
 
@@ -173,7 +173,7 @@ That threat was a hardcast Durkwood Baloth, and Robert needed to hold off the bi
 
 Pentarch Ward for black on the Durkwood Baloth was a huge problem, though. Robert thumped his chest, taking the damage and going down to 13 life. The Phthisis that had just one counter left would not fend off the big beast, but Robert had a second and a third Strangling Soot in his hand to deal with the others. The first one killed Celestial Crusader, and the other one targeted Weatherseed Totem when it attacked in tandem with the warded Baloth.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/TF_vanMedevoort.jpg">&#10;      </div>&#10;      <div>&#10;        <i>'Your move, Mr. Yamamoto.'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3d/b4/3db4feb97721dad5b461ff76ca06ce7c9615973b46d4e730b9692b81c4028d69.jpg">&#10;      </div>&#10;      <div>&#10;        <i>'Your move, Mr. Yamamoto.'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 But Shouhei had Fortify to save the Totem, and suddenly, the matchup that the Dutch had thought easy became a hard-fought battle. Phthisis killed the Thallid Shell-Dweller. And when Robert's deck failed to deliver any chumpblocker besides Deathspore Thallid, Robert would gladly have traded the impressive trio of Strangling Soots in his graveyard for a single Lightning Axe. The protected 5/5 tore Robert's life total apart until nothing was left of it, and they went to Game 2. The Dutch were up two games to one, but the unexpected loss for van Medevoort had them nervous.
 
@@ -207,7 +207,7 @@ Seat B - Cornelissen vs. Mori
 
 It was as if the first game had been a warm up for Cornelissen, and he was just getting limbered up for the main event. Mori was a mere spectator as the Dutch National Champion came out guns blazing, suspending an Ivory Giant on his first turn, Ith, High Arcanist on his second, and an Errant Ephemeron on his third, prompting a disbelieving scoff from the reigning World Champion. Mori answered with Crookclaw Transmuter on his fourth turn, and could only stare in horror as Cornelissen dropped a fourth land into play and promptly thumped him about the face with a Lightning Angel. With a bewildered shrug, Mori offered his hand to Cornelissen to give the Dutch the first match. 
 
-![](http://www.wizards.com/sideboard/images/worlds06/TF_Game.jpg) 
+![](https://i.ormos.uk/eb/fe/ebfe6c25cb396e1e714f25d566c3eca5b61a7ce21935634ebc0324f48c0286ef.jpg) 
 
 There was a quick high five between Kamiel and Julien, but soon things were back to business. The Dutch were up a match, and now they had to bring the rest of the table home.
 
@@ -261,7 +261,7 @@ The Scarwood Treefolk fell victim to Dark Withering, but Shouhei played Durkwood
 
 The team decided on just one chumpblocker in fear of the white enhancement spell. Still on 2 life, Robert had Kaervek, who had a long job ahead of him, slamming away at Shouhei's 19 life. Robert swept in with the Coal Stoker and one Goblin, after listening closely to an elaborate comment from Julien.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/TF_G3_NLD.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The three-headed giant in action.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/71/7a/717a500c09775363122bca169ec99a9ab230cddce7a67436dd5fc29e53889420.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The three-headed giant in action.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Shouhei still had the token-producing book, and of course his Baloth. But he was under pressure, and Deathspore Thallid geared up to kill tokens. The outcome of the match was riding on this game, even if the Dutch did have a second chance. Robert emptied his hand, playing out Coal Stoker and Eron the Relentless. Trying to kill the Japanese opponent and taking the team title had now become a collective effort, and the three-headed giant of Robert, Julien, and Kamiel decided to send in Eron the Relentless to rock the Japanese. They chump-blocked with a Saproling.
 
@@ -273,11 +273,11 @@ Making a Saproling with Deathspore Thallid was the easy part. Five Saprolings an
 
 Strength in Numbers on the Baloth! That give it +6/+6 and trample for the win, but the Dutchies played it right and tight. The damage from Kaervek took Shouhei to 3, preventing him from playing Fortify. With Strength in Numbers still on the stack, the Dutch Team used the Saproling from Deathspore Thallid to kill one attacker, played Strangling Soot from Robert's hand to kill a second attacker, and flashed back the Strangling Soot to kill a third attacker. That reduced the Strength in Numbers to a +3/+3 bonus, taking Robert van Medevoort to exactly one life and the Dutch National Team to the team title!
 
-![](http://www.wizards.com/sideboard/images/worlds06/TF_Shake.jpg) 
+![](https://i.ormos.uk/94/05/940507386e71e14033b917ac4eaaf94a4f531c6661a1983831d3fa4dcfd255a0.jpg) 
 
 Robert van Medevoort 2 - 1 Shouhei Yamamoto  
  Netherlands 2 - 0 Japan
 
   
 
-![](http://www.wizards.com/sideboard/images/worlds06/TF_Fun.jpg)
+![](https://i.ormos.uk/35/71/3571f5f02a0bbcfb6845a31c89679c4ba54bb94437b4c3e4ac4ba419c03afcf8.jpg)

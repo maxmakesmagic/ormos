@@ -887,7 +887,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Draft%203%20Saito.jpg"><br><i>プロツアー・チャールストン王者、斉藤 友晴</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/51/a2/51a208e1cdf0baee797a2f51a166306eb1ec13ad3906277130dd9673bf938964.jpg"><br><i>プロツアー・チャールストン王者、斉藤 友晴</i></td></tr></tbody></table>
 
 予選2日目への切符をかけた第一関門、2回のブースタードラフトを終えて6連勝を記録したプレイヤーはわずかに6人。そこには今季のプロツアーで優勝を飾っている2人のチャンピオンの名前もリストアップされている。
 
@@ -1095,7 +1095,7 @@ render_recovery:
 
 **■3rd Draft －Pack 1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Draft%203%20Saito%201.jpg"><br><i>開封！</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/48/f6/48f6c35fc8ec54e32be5b154c3d4cb2e275fe3b3f4d8344679eff78fbd92463a.jpg"><br><i>開封！</i></td></tr></tbody></table>
 
 1.《ヴェズーヴァの多相の戦士/Vesuvan Shapeshifter》  
  2.《鋸刃の矢/Serrated Arrows》  

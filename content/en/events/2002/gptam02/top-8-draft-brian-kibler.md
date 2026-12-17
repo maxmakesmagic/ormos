@@ -53,7 +53,7 @@ archive_source:
   sha256: d0275f562baac551f37e15f44fa9e1743210ae99a8c4abaea6834810fa720b69
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a184fdkibler.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Kibler in the final draft</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c1/e7/c1e7e87ae8e40974d7f7fd769dd54bc7532ce95601fca7eba1eac8283a1a9c78.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Kibler in the final draft</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Brian Kibler entered to Top 8 Draft as the 2nd seed. Shortly after the draft completed, the players were seated to begin deck building. I joined Brian just as he began laying out his cards.
 

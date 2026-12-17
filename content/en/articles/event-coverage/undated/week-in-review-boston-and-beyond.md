@@ -104,7 +104,7 @@ render_recovery:
 
 ### Pro Tour-Boston
 
-![](http://www.wizards.com/sideboard/images/ptbos02/727.jpg)
+![](https://i.ormos.uk/c4/2a/c42a868532bac8801d2a8b32cdb80cde63897b3f732b3ab7c54fb62496b67061.jpg)
 
 A fourth team Pro Tour came and went. It meant different things to different people - there are certainly many stories to be told there - but most importantly it kept driving in the point that Magic is not all about luck. Phoenix Foundation, piloted by none other than Kai Budde, has dominated the tournament, retaining its streak for never losing a sanctioned Team Rochester Draft match over the course of two Pro Tours and a Masters Series.
 
@@ -112,7 +112,7 @@ Phoenix Foundation was in a bit of trouble early on. In fact, they were forced t
 
 There really isn't anything else I can say about Kai and his teammates that has not been written in the coverage of this, or other events. So let's talk about the other teams in the Top 4 instead. The finalist team was definitely the dark horse of this Top 4. Consisting of Canada's Steve Wolfman, David Rood, and Elijah Pollock, the team took the tournament by storm. These guys (well, Rood and Pollock anyway) have been seen consistently at events, with a sprinkle of good finishes but nothing at the level of Pro Tour Top 8's. Could 2020 be this year's Les Plus Class? (the French team consisting of Nassif, Tenenbaum and Olivieri, who went on to become consistent PT money finishers after their 2nd place finish at Pro Tour-New York last year).
 
-![](http://www.wizards.com/sideboard/images/ptbos02/783.jpg)
+![](https://i.ormos.uk/8c/53/8c5355b0757edcf4c1032949aaf32c1d08c11538f8a7b3334f2e7dad3146ba43.jpg)
 
 Courtney's Boys was the only mercenary team to do well. Named after Bob Maher's wife, the team also included Gary Wise and Neil Reeves. Although it was a last-minute team, the three got together for nearly ten days in order to practice. Courtney's Boys went undefeated on Day 1 and although their draft performance was not impressive (2020 offered them an intentional draw when they were about to win, sending them to a 3-2 record, then beat them again in Top 4) it was certainly good enough for a Top 4 finish. This is second time Gary Wise has played in a Team Pro Tour Top 4, after winning two years ago as part of Potato Nation. Maher and Reeves have had their share of top finishes, but it's the first Team Pro Tour Top 4 for each of them.
 
@@ -136,7 +136,7 @@ Outside of the Top 4, there were a number of very interesting teams. Here are a 
 
 **Panzer Hunter** - Japanese team that placed in the finals of two team Masters did not own up to their history on the Tour, placing 66th overall.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/915.jpg)
+![](https://i.ormos.uk/0f/d8/0fd80cdaefb078ec15cb5787187c9dca7876bcc0cc41ec76b70d3b67b85d66ff.jpg)
 
 **Token European** - If I had to bet against a day when Peter Szigeti would be carrying Jon Finkel onto the Pro Tour, I'd be eating my hat right now. The team was made even stranger by the addition of token European Svend Geertsen. The trio finished in 58th place.
 
@@ -154,7 +154,7 @@ A slightly sour note was the unveiling of Kai's card, Voidmage Prodigy, printed 
 
 ### Grand Prix-Hamburg
 
-![](http://www.wizards.com/sideboard/images/gpham02/881.jpg)
+![](https://i.ormos.uk/4a/a1/4aa1e590fd0f6f32bfa8a84e824c905b35996ae0eeae26e9753e9c51ea57ea33.jpg)
 
 I can offer very little insight into this event. First, I was in Boston at the time. Second, there were no instantly recognizable names in the Top 8, with no previous Top 16 GP or PT finishes among them. This is no surprise, as most of the name players you'd normally watch in the event like this were in Boston. Germany's Simon Hockwin won with a Quiet Roar variant defeating countryman Arndt Meier's w-g deck in the finals. Top 8 offered no surprise tech, with a healthy share of u-g, two w-g decks and a monoblack deck making their way to the top.
 
@@ -162,7 +162,7 @@ Hockwin was one PT attendance away from continuing the streak of amateurs winnin
 
 ### Coming Up: GP-Utsanomiya, GP-Copenhagen
 
-![](http://www.wizards.com/grandprix/images/NEW_GP.jpg)*Onslaught* Limited - here we come! I've played very little with *Onslaught* so far, but the Limited format seems extremely interesting and will force players to rethink their concept of mana curve - or at least adjust it based on how many of their creatures may double as Gray Ogres. GP-Copenhagen should see plenty of star power. It is unlikely that anyone from Europe or North America will be attending GP-Utsanomiya though. With European travelers like Ruel brothers having access to a GP closer to home and lack of dealer tables in Utsanomiya to keep Mike Long and I away, this looks to be an all-Asian GP. 
+![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)*Onslaught* Limited - here we come! I've played very little with *Onslaught* so far, but the Limited format seems extremely interesting and will force players to rethink their concept of mana curve - or at least adjust it based on how many of their creatures may double as Gray Ogres. GP-Copenhagen should see plenty of star power. It is unlikely that anyone from Europe or North America will be attending GP-Utsanomiya though. With European travelers like Ruel brothers having access to a GP closer to home and lack of dealer tables in Utsanomiya to keep Mike Long and I away, this looks to be an all-Asian GP. 
 
 ### Magic Trivia
 

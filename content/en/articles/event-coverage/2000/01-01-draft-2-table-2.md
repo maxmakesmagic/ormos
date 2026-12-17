@@ -57,7 +57,7 @@ This draft saw most of the table in close cooperation, and two players in fiery 
 
 It took the table several Invasion packs to settle down, due to irregularly high concentrations of quality in one color at a time. In the first pack, Brian Selden wisely took a Probe, and let the next seven players fight over five quality green cards (Harrow, Nomadic Elf, Sulam Djinn, Simoon, and Aggressive Urge). That first pick turned out to be the critical start to a very quiet draft for Brian.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/788.jpg)
+![](https://i.ormos.uk/64/55/64556ebe8e98f6b2d1723736dd644829c723e354a66df7dfbe3f9f923b83145f.jpg)
 
 In the second pack, red was the color to chase. Trey first-picked a Keldon Necropolis, while Tribal Flames (Tommi), Maniacal Rage (Alan), Firescreamer (Kai), and Slimy Kavu (also to Kai) all went as playable picks.
 

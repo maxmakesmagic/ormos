@@ -63,7 +63,7 @@ render_recovery:
   occurrences: 11
 ---
 amp;channel=scgliveamp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
--->![](http://wizards.com//mtg/images/daily/events/gprich14/opening2.jpg)  
+-->![](https://i.ormos.uk/e9/41/e941a0e9de7618d1e283e3c60553ad4fdb358db9119877599763380fd5ceb2ba.jpg)  
 
 Daylight Savings Time isn't going to stop us—we can run on little sleep. We were up late last night, and we'll be up early this morning. It ain't no thing. Richmond Virginia may be quiet on this Sunday morning, but the convention center is not. It's been bustling with judges, players, staff, and just about every **Magic**-oriented person within a couple hundred miles. The sun is just bristling over the horizon, and spells are already being slung. 
 
@@ -81,7 +81,7 @@ We've got lots of rounds of Modern **Magic** to play before the Top 8. Good morn
 [![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)  
 Top 8 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gprich14/welcome) 
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
 Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gprich14/day1) 
 
   

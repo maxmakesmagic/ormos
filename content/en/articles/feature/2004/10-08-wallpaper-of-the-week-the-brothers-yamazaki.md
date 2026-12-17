@@ -63,12 +63,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Ron Spears's **[Brothers Yamazaki](https://web.archive.org/web/20041008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brothers%2BYamazaki) [Brothers Yamazaki2](https://web.archive.org/web/20041008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brothers%2BYamazaki2)** from the [*Champions of Kamigawa*](https://web.archive.org/web/20041008000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_666_pic1_en.jpg)
+![](https://i.ormos.uk/f0/2a/f02a6c0c211f98945a307ec41fc9b719d795d9608085fd814786867fd43df151.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BrothersYamazaki_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BrothersYamazaki_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BrothersYamazaki_800x600.jpg)
 
-![Brothers Yamazaki](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brothers+Yamazaki)
+![Brothers Yamazaki](https://i.ormos.uk/d5/bb/d5bbc1fabbc1690ae9b4ee70ccb5372de864531796efc428014558b71d64d905.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20041008000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

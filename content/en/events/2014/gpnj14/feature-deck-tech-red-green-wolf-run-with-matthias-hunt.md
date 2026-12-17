@@ -91,7 +91,7 @@ Josh McClain 5-3
 
 We had no idea what this laundry list of names and numbers was until it was explained to us that there was a little team based out of dual hubs on the west coast and Minneapolis that was quietly tearing up the Pro Tour. They called themselves Team Panik, and they now had our attention. There were some very good names on that list. Matthias Hunt is the reigning Rookie of the Year, Shahar Shenhar has won two Grand Prix this season, Matt Nass has a Grand Prix win under his belt...this team definitely had some skill. And they had rattled off a combined 30-18 record in the Block Constructed portion of the tournament with an innovative Red-Green Midrange deck that seemed perfectly poised for the field at hand.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r9_hunt.jpg)
+![](https://i.ormos.uk/a4/36/a4367ad75a5e665ebc1a8a99cc34da2bbb347a345749ea55c34fbb0a4144c9aa.jpg)
 
 *Matthias Hunt and the rest of Team Panik did very well in the Constructed portion with their Red-Green Wolf Run concoction this weekend.* 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: b05d7e626529197500b6efcaa42342fd91458b46b043be4db22b3921cc5827ff
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/585.jpg)*Patrick Mello*
+![](https://i.ormos.uk/66/41/6641d60fc4581def9bf7c90bd31cb73985e9f15edaf293fb72ed6d19217d9e23.jpg)*Patrick Mello*
 
 These two German countrymen were at the head of the field going into the last draft. Kai had 31 points, and Patrick had 30 points. They needed 33 to get in, so the winner of this match would be guaranteed a Top 8 berth. If Kai won here, he would be the first person to make Top 8 in three different continents, and it would be his third Top 8 of the season. Patrick is no stranger to the business end of Pro Tours either, as he finished Top 4 with his team 'Draften und Spielen' in PT New York.
 
@@ -72,7 +72,7 @@ Patrick Bogged Down Kai, to regain the card advantage he had lost with his mulli
 
 Once the Climber had attacked, Kai played his Serpentine Kavu, and suddenly Patrick was under real pressure. All he could do on his next turn was play a Ravenous Rat, and a Hate Weaver, who double-blocked the Kavu Climber.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/583.jpg)*Kai Budde*
+![](https://i.ormos.uk/18/65/18655ad99dcc0eeaeaaa2cf9f201678a86e66bea1f643d7c40a3654c3b40f065.jpg)*Kai Budde*
 
 Budde's attack had reduced Patrick to thirteen, but he had a Goham Djinn which traded with the Serpentine Kavu, then a Phyrexian Reaper and suddenly Kai had the weaker board position. Budde summoned a Quirion Sentinel and a Thunderscape Apprentice, and the Reaper attacked. Mello had drawn something even better than the Reaper. He played Marsh Crocodile, returning and discarding the Reaper, followed by a Lord of the Undead that could return the Reaper over and over.
 

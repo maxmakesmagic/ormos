@@ -88,7 +88,7 @@ render_recovery:
   - Forsaken City
   occurrences: 62
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a523.jpg)
+![](https://i.ormos.uk/41/b9/41b98d2cfec305317bb47b428c0df540744f3d89ce73cead92c44bbd6bf6e37c.jpg)
 
 Darwin and Kamiel's decks sit at opposite ends of the mana curve. Darwin is playing a metagame tuned version of The Rock that he has dubbed Rock Therapy. It relies on early disruption with eight discard spells and finishes with old stand-byes Spiritmonger and Treetop Village. Kamiel is playing Angry Hermit Part 2—the fastest deck in the format with multiple turn 2 kills notched in its belt this afternoon.
 

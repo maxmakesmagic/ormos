@@ -83,7 +83,7 @@ render_recovery:
 ---
 Pop quiz time everyone, get out your number 2 pencils, write your name on the top of the page, and put away all other materials—and of course, no talking! 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw95_pencil.jpg)  
+![](https://i.ormos.uk/88/40/884019312e47bdaaa526e63bb57fa76124ee14994e26b3aff6e7fe1418373047.jpg)  
 
 Question #1 
 
@@ -99,7 +99,7 @@ Wizards Ramp;D member Erik Lauer explained that people were just not playing the
 
 "People whose cards rotate out of Standard—Extended is supposed to be the place where they can think about still playing their decks," explained Lauer. "In seven-year Extended there is a lot to catch up on. This way it is really only a year of catch-up if you think about it. Assuming you have two years of Standard and a new set rotates in then you only have one block to worry about. Whereas you used to have to catch up on three years of cards if you wanted to start playing Extended." 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw95_scott.jpg)
+![](https://i.ormos.uk/5a/17/5a178c680d194a1b1c930357ad913ac2f3a6763241217b82476522cc6b1dedfc.jpg)
 
 According to DCI Program Manager—and regular [The Week That Was](https://web.archive.org/web/20100618000000/http://archive.wizards.com/magic/Magazine/Archive.aspx?tag=The%20Week%20That%20Wasamp;description=The%20Week%20That%20Was) interview subject—Scott Larabee, there was some talk about creating something they called Double Standard to exist in between Extended and Standard. They quickly realized, however, that something else needed to happen once they looked at the attendance numbers and frequency of Extended events over the past few years. 
 
@@ -109,7 +109,7 @@ It is important to Wizards that there is a format for players to turn to with th
 
 "People were looking at that proposition and deciding that they would play Legacy," Scott continued. "So we had people moving to Legacy and other people who felt it was too overwhelming to break into. What we wanted to do was provide a little bit of a softer landing for the player who doesn't want to be forced to make the move to seven-year Extended or Legacy. We want people who have made an investment in our new cards to have something to do with them beyond Booster Draft and Standard." 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw95_time.jpg)  
+![](https://i.ormos.uk/cf/c8/cfc8a8f9594e84ce457b73a046f22f4e5e65d40eb23b4e91c62666c176bf3939.jpg)  
 
 Scott also explained that each core set that is released comes attached to the block that last released a set before it. *Tenth Edition*, which came out after *Future Sight*, will rotate out of the new format when the *Time Spiral* block is jettisoned after the release of *Scars of Mirrodin*. ***Magic** 2010* will not rotate with the *Lorwyn* block since it did not come out until after *Alara Reborn* so those cards will be around for two more blocks. 
 
@@ -119,7 +119,7 @@ And what about the anachronistic *Coldsnap*? Well that set has been returned to 
 
 I asked Scott what expectations he had for this newly birthed Extended format. The previous Extended format was not an option for Friday Night **Magic** tournament organizers—would this more consumer-friendly version be coming to a WPN location near you sometime soon? 
 
-[![](http://wizards.com//mtg/images/daily/twtw/twtw95_amsterdam.jpg)](https://web.archive.org/web/20100618000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/protour)
+[![](https://i.ormos.uk/0c/5c/0c5c430c82c839afe4c3c402c8a77c64aaf8f4127935190c097fb022e1209920.jpg)](https://web.archive.org/web/20100618000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/protour)
 
 "That is one of the things we are looking at," he replied. "I don't expect that overnight there will be Extended tournaments popping up all over the world. That is not the plan here. The long term plan is to make the new Extended format more popular than the current Extended. What I would like to see is this format become more widely played than Legacy. Legacy is a great format and I love playing it but the fact is that Legacy has its limits. There are only so many dual lands out there. Pro Tour–Amsterdam will be the new Extended format's real unveiling. It will also be one of the formats for Worlds. Then there will be a qualifer season with it next spring. The January-April 2011 PTQ season which feeds the second PT of 2011 will use this format." 
 
@@ -127,13 +127,13 @@ Okay, now that you know Kamigawa block will not be legal for the new format, and
 
 Everyone should have written down a number by now and the title of the column should imply that the correct answer is not 0. How many of you wrote down 2? 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw95_0_2.jpg)  
+![](https://i.ormos.uk/a9/2a/a92af5dba1769519895a28c2ebbc194e5852d720862e8c866daddd680bc78224.jpg)  
 
 For this newly formed format players will not be able to play with either [Sword of the Meek](https://web.archive.org/web/20100618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Meek) or [Hypergenesis](https://web.archive.org/web/20100618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypergenesis). According to **Magic** Ramp;D member Erik Lauer both cards are poised to rotate out of the format shortly and the decision makers wanted to ensure that there would be room for deck builders to explore the new format and not simply rely on the dominating artifact half of the combo deck known as Thopter Depths or have [Hypergenesis](https://web.archive.org/web/20100618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypergenesis) run rampant in a format freshly freed from the shackles of [Chalice of the Void](https://web.archive.org/web/20100618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void). According to Lauer, Wizards is much more open to banning cards at the inception of a format and even pointed to the very beginnings of Extended.
 
 "I guess you could look for precedent back when we banned [Juggernaut](https://web.archive.org/web/20100618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) when Extended was first created," Lauer chuckled. "It is a pretty small banning of cards that will be rotating anyway. I really want to see what the pros will do with this format with a couple of the obvious choices out of the way."
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw95_erik.jpg)
+![](https://i.ormos.uk/4e/fe/4efeeff93c36cdabbecb8f322ae2f4eb5d439096676c1698e151f99b147f2642.jpg)
 
 One of the game's all-time great deck designers, Erik Lauer seemed envious of the players that would get a crack at this fresh new format in Amsterdam and was excited to see how various other archetypes would fare and how people would prepare for them. It would be easy to just assume that a deck like [Scapeshift](https://web.archive.org/web/20100618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift), which performed well in the PTQ season, would rush to fill the void left by more successful combo decks but Erik explained that it was not as simple as that.
 
@@ -141,4 +141,4 @@ While a deck like [Living End](https://web.archive.org/web/20100618000000/https:
 
 "I would be much more excited about building decks for this event than the same Extended format that people already know," he said somewhat wistfully. 
 
-[![](http://archive.wizards.com/mtg/images/daily/features/archenemyBannerFriday.jpg)](https://web.archive.org/web/20100618000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/archenemy-facts)
+[![](https://i.ormos.uk/7a/ab/7aab2fe269cc6e6b3a08b83e57f02d61a99417d81541b3319113214087769b5e.jpg)](https://web.archive.org/web/20100618000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/archenemy-facts)

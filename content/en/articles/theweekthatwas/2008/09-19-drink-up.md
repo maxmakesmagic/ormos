@@ -85,11 +85,11 @@ I don't think I have had the chance to do a preview card with this incarnation o
 
 Speaking of crazy new cards....
 
-![Vein Drinker](http://wizards.com//mtg/images/tcg/products/shardsofalara/pxvztt33m4_EN.jpg)  
+![Vein Drinker](https://i.ormos.uk/4f/dc/4fdcdc9fabc2001ea51c4e0e568b324fa88971b8aa5935ac2dca753960a1fb8e.jpg)  
 
 I know that art appreciation is usually the domain of flavor-savorer [Doug Beyer](https://web.archive.org/web/20080919000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/kyoto08-qualifiers), but I am afraid I need to stomp around in his domain for a few moments to discuss my card this week. A couple of paragraphs to highlight the subtle intricacies of the illustration for today's preview card are needed. Take a really close look at the art... 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw4_pxvztt33m4_full.jpg)
+![](https://i.ormos.uk/da/81/da81e5cc80fb5bd65d4a6bf77ca758c1a0d0361911ee16b17cf7f522e65f982e.jpg)
 
 If you focus really hard and use a little bit of imagination, you can see the tiny blue envelope containing airfare to [Pro Tour–Kyoto](https://web.archive.org/web/20080919000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/kyoto08-qualifiers) in its grip. 
 
@@ -107,7 +107,7 @@ Part of the reason I get to write about Vein Drinker this week is that you will 
 
 "Open Dueling is a chance for players new to tournaments to get their feet wet by playing in a semi-structured environment with a ready-made deck," said Senior **Magic** Brand Manager Elaine Chase when asked about the program. "By removing the hurdle of needing to build a Sealed Deck, it's a less intimidating way to experience the new set."
 
-![Spearbreaker Behemoth](http://wizards.com//mtg/images/tcg/products/shardsofalara/et48fl9n6b_EN.jpg)  
+![Spearbreaker Behemoth](https://i.ormos.uk/11/ab/11abeb3c9051c5d4b64545ac45430610a32440366d019b1fbbac2bf28f4d243d.jpg)  
 
 While experienced players will probably want to stick with the more traditional Sealed Deck experience, Elaine explained that Open Dueling creates a perfect entry point for players who have always wanted to sample a tournament but are intimidated by the deck-building process. 
 
@@ -123,7 +123,7 @@ They are all pretty exciting, but the card that really has me buzzing is Vein Dr
 
 Of course I am a little focused on the Vein Drinker but **Magic** Developer Mike Turian—a recent inductee into the Pro Tour Hall of Fame who happens to know a thing or two about playing Limited—assured me that no one Intro Pack will simply roll over the other four. 
 
-![Battlegrace Angel](http://wizards.com//mtg/images/tcg/products/shardsofalara/yhuwhrziai_EN.jpg)
+![Battlegrace Angel](https://i.ormos.uk/ec/6f/ec6f805e9a77d61be197fe96006d858d1664deb46baa648e864e222bfbf6ab95.jpg)
 
 "They each really show off their shard and are really well balanced," promised Turian. "They are the most competitively balanced that 'theme decks' have ever been. These were all designed by one person, Erik Lauer, and should be pretty evenly matched."
 

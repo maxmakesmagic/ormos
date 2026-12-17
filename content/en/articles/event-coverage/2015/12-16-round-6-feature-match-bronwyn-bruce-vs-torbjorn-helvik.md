@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Jamie Lynn* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSYD00/872.jpg)
+![](https://i.ormos.uk/74/63/7463ccf623f3e2a70a024698186a2b6155cd4d8b3292540e3cbedf0d82bec206.jpg)
 
 Bronwyn Bruce is one of the few ladies who made it out to Grand Prix Sydney. She has no byes and is doing extremely well with Sligh. Bronwyn started this round with a record of 4-2 and is hoping to go home with some of the under 1700 ranking prize money, as well as the regular pay out. Don't let all of this fool you, she's not another clueless girl. In round four she beat Rob Dougherty of Your Move Games and even has her own store called Card Heaven in Melbourne. 
 

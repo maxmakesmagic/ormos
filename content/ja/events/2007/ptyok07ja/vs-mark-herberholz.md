@@ -293,7 +293,7 @@ render_recovery:
   - Haunting Hymn
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/QF_Oiso.jpg">&#10;      <i>大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/70/ae/70aeab103b313fca301855eac3aa7ee56892ea57dc5a311f9acb35115bccb85f.jpg">&#10;      <i>大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 「久々」と言われるプロツアーながら、見事６回目のサンデー入りを果たした大礒。ここパシフィコ横浜は、２年前の世界選手権における国別代表戦で見事優勝を成し遂げた言わば「思い出の地」である。
 
@@ -319,7 +319,7 @@ render_recovery:
 
 一方のHerberholzは順調に《戦慄艦の浅瀬/Dreadship Reef》《石灰の池/Calciform Pools》を並べてマナを伸ばしていく。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/QF2_Herberholz_Oiso.jpg">&#10;      <i>大礒 vs. ハーバーホルツ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2f/8b/2f8b92395d100ed7b152b0e06ec69564687f005c63f6316e8ddb31d902e5773f.jpg">&#10;      <i>大礒 vs. ハーバーホルツ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 土地が止まったままの大礒は5ターン目にしてようやく《獣群の呼び声/Call of the Herd》によってクロックを場に作り出すが、十分にマナがあるHerberholzは涼しい顔。次のターンに引き込んだ待望の5マナ目、《虹色のレンズ》も《解呪》されてしまう。
 
@@ -338,7 +338,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/QF2_Herberholz.jpg">&#10;      <i>マーク・ハーバーホルツ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/8e/81/8e818f938808b9ccb155fbfdbf7ce2321f0d5b945e405670ea03225e12ceee1d.jpg">&#10;      <i>マーク・ハーバーホルツ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 土地事故によって１本目を落としてしまった感がある大磯、《山》が２枚に《虹色のレンズ》が２枚という緑マナがすぐに出せない手札を少し考えてキープ。  
  だが３ターン目には《虹色のレンズ》２枚、《森》、《獣群の呼び声》を場に送り出していた。先ほどとは打って変わって順調な序盤である。
@@ -372,7 +372,7 @@ Herberholzが長期戦を見越しているのなら、大礒は序盤に一気�
 
 このままではまずい大礒、その思いとは裏腹にここで攻撃が止まってしまう。一方Herberholzは《神秘の指導》から《ザルファーの魔道士、テフェリー》をサーチしつつ、大礒の《砕岩を食うもの》待機（Ｘ＝２）をも《永遠からの引き抜き》で対処し、大礒が《調和》で引き込んだ《ボガーダンのヘルカイト》も《時間の孤立/Temporal Isolation》とまさに完璧。その後《神秘の指導》フラッシュバックから《神秘の指導》サーチによってアドバンテージを稼いでいく。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/QF_Hymn.jpg">&#10;      <i>《消えない賛歌》は決定的だった</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/07/3e/073e05319efd7af402c4e72a9d637fcc2c780a8e4e582cd87e9781b7fabcaedf.jpg">&#10;      <i>《消えない賛歌》は決定的だった</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 >
 

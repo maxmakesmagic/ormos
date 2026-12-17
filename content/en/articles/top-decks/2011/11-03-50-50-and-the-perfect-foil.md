@@ -599,7 +599,7 @@ Tanaka ushered one of the most dominant cards from the last Standard format into
 
 The Pod sequence:
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Avacyn's Pilgrim" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Avacyn%27s+Pilgrim"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Birds of Paradise" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Birds+of+Paradise"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Avacyn's Pilgrim" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Avacyn%27s+Pilgrim"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Birds of Paradise" src="https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 **7 total [Avacyn's Pilgrim](https://web.archive.org/web/20111103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim) and [Birds of Paradise](https://web.archive.org/web/20111103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise):** [Avacyn's Pilgrim](https://web.archive.org/web/20111103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim) gets the four-of nod over [Birds of Paradise](https://web.archive.org/web/20111103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) here, presumably due to the point of power. Both cards help accelerate Tanaka's deck to third-turn [Birthing Pod](https://web.archive.org/web/20111103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod), which starts lining up the dominoes.
 

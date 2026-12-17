@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/938.jpg)
+![](https://i.ormos.uk/0b/d1/0bd1f44b985538a6dcd22662a7f315706661b0952d1dec789361bb1a267ef831.jpg)
 
 古豪　真木孝一郎、 Invitational にも出場経験があり日本を代表するプレイヤーの一人勝った方が明日に残るという状況で当たったのは友人でグランプリも後一歩で残れなずに居ることが多い　大神賢治　果たして大神はこの大きな壁を越えることが出来るだろうか！？。
 
@@ -55,7 +55,7 @@ render_recovery:
  真木は 5 ターン目に《 Aven Windreader / エイヴンの風読み 》をキャストしいよいよ攻めに出れるかと思ったが大神の《 Engulfing Flames / 包み込む炎 》と《 Firebolt / 炎の稲妻 》の複合火力で除去されてしまう。  
  大神は手札に《 Thermal Blast / 炎熱の突風 》《 Squirrel Nest / リスの巣 》を抱えたまま 4 マナで止まってしまい苦しくなってきた。  
  真木は《 Aven Windreader / エイヴンの風読み 》を除去された返しで、もう一体《 Aven Windreader / エイヴンの風読み 》これには大神苦い顔。  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/939.jpg) だが大神ここで5枚目のしかも2枚目の森を引き《 Squirrel Nest / リスの巣 》を出すことに成功する。  
+![](https://i.ormos.uk/59/18/59183bcac48c7f0b56dce6a219d06e80c25146d9da7d830e6e00bafb6f7ef507.jpg) だが大神ここで5枚目のしかも2枚目の森を引き《 Squirrel Nest / リスの巣 》を出すことに成功する。  
  《 Angelic Wall / 天使の壁 》と、リストークンだけの大神に対して真木は3体のクリーチャーで攻め立てようとするが、ここで大神の場に《 Squirrel Mob / リスの群れ 》が登場し一気に硬直状態に陥ってしまう。  
  このまま押してしまいたい真木はここで《 Nantuko Mentor / ナントゥーコの導師 》を召喚するが大神のフラッシュバック1点で焼かれてしまい、大神の場にただリスが並ぶ展開となるように見えたが《 Angelic Wall / 天使の壁 》が《 Aven Windreader / エイヴンの風読み 》をブロックした後に《 Morbid Hunger / 病的な飢え 》で壁を除去に成功する。  
  大神も手札に温存してあった《 Thermal Blast / 炎熱の突風 》で《 Aven Windreader / エイヴンの風読み 》を焼き、またしても膠着状態に陥っていくが大神は6マナ目が引けずに少し苦しい展開になるかに見えたが先に状況打破をするカードを引いたのは大神、《 Chainflinger / 投鎖獣 》を場に出すことを成功させ、真木への攻撃手段を手に入れる。  
@@ -68,7 +68,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/940.jpg)
+![](https://i.ormos.uk/99/12/9912014e3f244e0095483fc19cf8de32d4a56f54c7f87a1b624dcd70464c6a9e.jpg)
 
 真木、大神共にマリガン無しでスタート。  
  真木が《 Werebear / 熊人間 》を出すと大神が《 Angelic Wall / 天使の壁 》を出し  

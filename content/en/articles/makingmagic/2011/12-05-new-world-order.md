@@ -115,7 +115,7 @@ What we learned was that there are three types of complexity in a game:
 
 This type of complexity has to do with the players understanding what a card does. Quite bluntly, can the players read the card and know how it works in the game? This might sound silly, but **Magic** has definitely veered hard into this category in its history. For instance, let's take the suspend mechanic from *Time Spiral* block.
 
-![Errant Ephemeron](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Errant+Ephemeron)
+![Errant Ephemeron](https://i.ormos.uk/2c/d8/2cd80c001c3b311f67f296664f8c13ff249dd1b752d43ef5767e2430fc7deabf.jpg)
 
   
 
@@ -125,7 +125,7 @@ This was the type of complexity *Lorwyn* went after.
 
 Note that time has shown us a second facet of comprehension complexity, a subset I call intuitive comprehension. Here's an example:
 
-![Scornful Egotist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scornful+Egotist)
+![Scornful Egotist](https://i.ormos.uk/fa/2e/fa2e0045e531d02632d0014cc22603e06c55c789bdb7cccaf31af15f8d7c7d3e.jpg)
 
   
 

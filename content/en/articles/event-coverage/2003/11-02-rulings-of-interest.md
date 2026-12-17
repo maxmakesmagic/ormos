@@ -50,7 +50,7 @@ The first Extended Pro Tour since the spate of recent bannings, the introduction
 
 Easily the most confusing of all was the case of playing [Tinker](https://web.archive.org/web/20031102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) with [Chalice of the Void](https://web.archive.org/web/20031102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) set to three. Chalice triggers when a spell with converted mana cost equal to the number of counters on the Chalice is played. The [Tinker](https://web.archive.org/web/20031102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) player can sacrifice his Chalice to pay for [Tinker](https://web.archive.org/web/20031102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) without fear of the [Tinker](https://web.archive.org/web/20031102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) being countered because the Chalice only triggers upon *complete* announcement of the spell in question. The spell becomes played when all steps of announcement, ending with paying all costs, have been completed (rule 409.1i). By the time the Chalice would trigger, it's no longer in play; there's nothing to trigger.
 
-![Isochron Scepter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)
+![Isochron Scepter](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)
 
 **[Isochron Scepter](https://web.archive.org/web/20031102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)**
 

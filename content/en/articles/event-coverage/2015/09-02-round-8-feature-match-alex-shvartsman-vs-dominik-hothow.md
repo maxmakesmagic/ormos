@@ -44,7 +44,7 @@ archive_source:
   sha256: 133d1fa65ab1021e7867df7633697a0ac3b85d5c9f5b8be3cddf48648a731160
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/948.jpg)*Dominik Hothow*
+![](https://i.ormos.uk/51/31/5131a0e7f019c723d73c547c2756d5e2f5d530bace88cd18dc8cb8cd2015afe6.jpg)*Dominik Hothow*
 
 When the judge asked if everyone had an opponent, prior to the round starting, Dominik told Alex, "You don't", obviously referring to the quality of his deck. "Is your deck really that bad?" asked a surprised Shvartsman.
 
@@ -54,7 +54,7 @@ Dominik's dislike of his deck was perhaps justified, as he played Thunderscape F
 
 True as this was it didn't stop Hothow's position looking decidedly shaky, as the Cloaked Knight brought him rapidly down to six. Alex found a Nomadic Elf, giving him access to red mana, and allowing him first to Singe Dominik's Viashino Grappler, and then to Magma Burst the Familiar and a Kavu Scout, attacking for the win with Llanowar Knight along the way.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/943.jpg)*Dominik Hothow vs. Alex Shvartsman*
+![](https://i.ormos.uk/a2/fe/a2fed14e8b2df2994a2da2934117c6fcb117d2820efc463969e1d449f52531c4.jpg)*Dominik Hothow vs. Alex Shvartsman*
 
 It wouldn't be too unfair to say that the German didn't really show any good cards in the first game, and he chose to play first in the second.
 
@@ -66,7 +66,7 @@ Alex stopped the Djinn's beats by returning his Battlemage to his hand and casti
 
 He didn't opt to do this, as he thought the Armadillo Cloak in his hand would be better - he hadn't seen any removal at all from Dominik thus far. The Paladin attacked, and brought Dominik to ten.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/944.jpg)*Alex Shvartsman*
+![](https://i.ormos.uk/e1/e5/e1e581462a350ed4165b9c4a4eecd2fa7331dd4e6bad871fd10a3bc1bc31a3a3.jpg)*Alex Shvartsman*
 
 Hothow only attacked with Phyrexian Reaper, hoping to use the Apprentice and Halam Djinn to trade with Steel-leaf Paladin, but Alex destroyed these hopes, casting Singe on the Apprentice at the end of Dominik's turn.
 

@@ -105,9 +105,9 @@ I had always built my own strategies. I was proud of scraping out wins with my u
 
 My small hands barely fit around my full 60-card Green-Blue Madness deck. I had never taken a deck that was someone else's before and gave it a try, and this was my first foray into the art. Normally, I vehemently would stick to my own ideas—but not today.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Mongrel)](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)
+[![](https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg)](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Circular+Logic)](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic)
+[![](https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg)](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic)
 
 The idea of using someone else's deck seemed so unsavory, like I was just copying someone else's work in class. Was it worth it?
 
@@ -171,9 +171,9 @@ Ravnica Rock? Get me on that!
 
 Extended [Life from the Loam](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)? Sign me up!
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
+[![](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
 
 Over time, the amount I deck built slid more and more toward zero. Instead of focusing so much on how to win with my creations, I could just focus on learning the best decks and winning. My foes at FNM just kept falling as I quickly began to cement my spot from easy player to beat to becoming one of the players *to* beat.
 
@@ -257,9 +257,9 @@ Then, quickly thereafter, I hybridized my extended [Seismic Assault](https://web
 
 And following that road a little further, before I knew it, I was up at 8 p.m. the night before a big tournament brewing new decks with brewmaster Conley Woods...then winning PTQs with them using the likes of [Abyssal Persecutor](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abyssal+Persecutor) and [Ninja of the Deep Hours](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Sky+Swallower)](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower)
+[![](https://i.ormos.uk/1f/74/1f74023c57456893fed9cc0e6692871057c8dd903628dbfb76f725918a9d8f00.jpg)](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ninja+of+the+Deep+Hours)](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours)
+[![](https://i.ormos.uk/fb/b3/fbb30a0319159e505ef72334a41b01c428bceb2e625f082485837d59ffa25ad7.jpg)](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours)
 
 I had chosen to become a different person.
 

@@ -143,7 +143,7 @@ Some cards, like [Blood Tithe](https://web.archive.org/web/20100720000000/https:
 
 Cards with conditional targets, like [Naturalize](https://web.archive.org/web/20100720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) or [Plummet](https://web.archive.org/web/20100720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet), tend to be much stronger when there are a bunch of players sitting around your table than when you're only dealing with a single opponent at a time. Similarly, cards that have conditional value, like [Unified Will](https://web.archive.org/web/20100720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unified+Will), are stronger when you sit down against multiple foes.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Naturalize" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Naturalize"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Guard Gomazoa" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Guard+Gomazoa"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Naturalize" src="https://i.ormos.uk/75/fe/75fe769346e233b72857b52a2af805f0fbe07b38ae7c574cee107410e3a42ff0.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Guard Gomazoa" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Guard+Gomazoa"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Cards that are particularly strong defensively, like [Guard Gomazoa](https://web.archive.org/web/20100720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guard+Gomazoa), get significantly better when you have multiple players attacking you.
 

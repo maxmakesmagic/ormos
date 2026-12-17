@@ -53,7 +53,7 @@ archive_source:
   sha256: 20d7eba5ab6d1bd2395a38e6f32f9afdca9e2b8e4d7cab9cfaac2caf337dac8b
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gplon03/a930.jpg)
+![](https://i.ormos.uk/85/1d/851d69ebf9d5c926a9e5461389bf0f3eecfe04ffe0dd284ba2c9d4c7c6520dd6.jpg)
 
 Ireland’s Stuart Shinkins has come busting retirement to find himself playing for Day Two of this Grand Prix. Unfortunately for him Pro Tour Champion, Eivind Nitter, is in his way. The loser of this match will find himself on the sidelines spectating tomorrow.
 

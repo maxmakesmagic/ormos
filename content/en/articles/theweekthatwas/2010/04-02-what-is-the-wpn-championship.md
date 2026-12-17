@@ -85,7 +85,7 @@ I had the opportunity this past weekend to attend PAX East. I have never been to
 
 Big mistake. Huge really.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw84_line.jpg)  
+![](https://i.ormos.uk/52/26/5226e908987d87bb7240be932d7e438059416b61b3bef1260b44a43235aa4a19.jpg)  
 
 I knew that I was missing out on a special weekend-long experience as soon as I hit the queue to get in. Throughout most of my career I have always attended these types of events in some kind of professional capacity and have not approached the show as a consumer. I made no such arrangements for this event and was shocked by the line, which snaked throughout a cavernous hall and was 10 people wide—and it turned out that was only the back half of the line. The line coiled into another hall before ultimately disgorging us into an amazing gaming convention.
 
@@ -93,17 +93,17 @@ As players rummaged through their goodie bags that were handed out as they enter
 
 Once inside, there was ample opportunity to get an introduction to the game for the new players and a refresher course for those unfamiliar. Wizards of the Coast was set up to teach (or remind) people how to play as well as to provide tournaments for those of us with a working knowledge of the game. Pro Tour Hall of Famer Mike Turian was there all weekend providing a friendly face to square off against for anyone looking to experience the game. One of the other cool features that Wizards rolled out for the event was the opportunity for attendees to get an Eldrazi Death Hug. They had a Brobdingnagian tentacle set up for players to stand in and get their picture taken and inserted onto a promo **Magic** card for the *Rise of Eldrazi* Prerelease.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw84_hug.jpg)  
+![](https://i.ormos.uk/1c/cf/1ccf7a4422515423b78b0c1bba687190f4bdceaa2fa438fa5af532e87136373a.jpg)  
 
 I felt like I had barely scratched the surface of the event by the time I was on a train that evening to head back to New York. As I traveled, my Twitter feed kept cascading 140-character story after story about gaming fans flying, busing, and training in from out of town to attend this festival of gaming. It got me to thinking about the Pro Tour and how it is perhaps one of the most misunderstood events in the entire pantheon of **Magic** events. Every Pro Tour is a gaming festival that every player within range of a plane, train, bus, automobile, or pogo-stick should be at least be considering attending regardless of whether or not they are qualified for the main event. Arguably there is more to do at a Pro Tour for the non-pro players than there is for those obligated to play in the main event on Friday. There are amazing public events, artist signings, special events like [Massive **Magic**](https://web.archive.org/web/20100402000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/massive_magic), trivia contests, opportunities to meet the people who make the game you love, and much, much more.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw84_massiveMagic.jpg)  
+![](https://i.ormos.uk/4a/2f/4a2f0399c5e3fade8de292c51f31f491bfe7d149911e7abbbda8010422ba67d9.jpg)  
 
 For the upcoming Pro Tour–San Juan, there is a special tournament on the schedule that is invite-only and will hopefully push a passel of players over the edge about buying a ticket and coming to see the Pro Tour—a true festival of **Magic**—up close and personal. That event is the [WPN Championship](https://web.archive.org/web/20100402000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/sanjuan10-wpnchampionship) and players can win a berth in the Sunday tournament only by playing in select Wizards Play Network locations throughout North America and Latin America from April 8-May 16. The winner of the event will win airfare and accommodations for Pro Tour–Amsterdam for him- or herself and for the Tournament Organizer who ran the event where he or she qualified. I caught up with DCI Program Manager Scott Larabee to find out more about the new program and to shed a little light on the WPN and the types of events you can find through that program.
 
 Scott explained that the event's origins lie in a desire to get WPN locations more involved in the Pro Tour.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw84_wpn.jpg) "We tested something like this out last year at Gen Con in the state of Indiana," said Scott. "Stores in Indiana could run events and the winners played in a closed championship. The winner got something and the winner's store got something. Stores really want to be involved in the OP that goes on at conventions. We did this as a way to test this out. in the same way we are trying to make sure that stores in the WPN are involved in the Pro Tour. It is hard for them to be directly involved. They would love to run Pro Tour Qualifiers, but we can't have everyone run one. We created this as a means for stores to be involved in the PT somehow, and it raises the awareness of the Pro Tour for people who may not know that it is going on."
+![](https://i.ormos.uk/59/81/5981cb2b55fac5ced56c382aac6fd16a181343014bf5c0cab040265be901744c.jpg) "We tested something like this out last year at Gen Con in the state of Indiana," said Scott. "Stores in Indiana could run events and the winners played in a closed championship. The winner got something and the winner's store got something. Stores really want to be involved in the OP that goes on at conventions. We did this as a way to test this out. in the same way we are trying to make sure that stores in the WPN are involved in the Pro Tour. It is hard for them to be directly involved. They would love to run Pro Tour Qualifiers, but we can't have everyone run one. We created this as a means for stores to be involved in the PT somehow, and it raises the awareness of the Pro Tour for people who may not know that it is going on."
 
 Not every WPN location in North America and Latin America will be eligible to run one of these events. Only the most experienced Organizers will be given that chance. The WPN program has multiple levels—Gateway, Core, and Advanced—and Advanced is the highest.
 
@@ -111,7 +111,7 @@ Not every WPN location in North America and Latin America will be eligible to ru
 
 "It is really a no-brainer for Organizers to run it. 1 – They get a cool event they can run in their store; 2 – If they player who qualifies goes on to win they get to win too. There are other prizes as well. Second place gets a framed foil uncut card sheet of *Rise of Eldrazi*. Again if the players wins that we will send one to the store as well. Third and fourth place are complete foil sets of *Rise of Eldrazi*. Then we will send the same things to the store as well. They can do whatever they want with them."
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw84_scott.jpg) Scott was aware that there is a hurdle for players who win this event to overcome in terms of paying their way to San Juan.
+![](https://i.ormos.uk/7b/4d/7b4ddfbf6dc6c6f0e05af8025ef6b6ef5a8fd8c713624b5af432e7f05ba7ac9f.jpg) Scott was aware that there is a hurdle for players who win this event to overcome in terms of paying their way to San Juan.
 
 "Obviously from my perspective San Juan is not the ideal launch, since players would ideally have some option of getting there other than flying," he explained. "But we are giving players an excuse to go to San Juan. Even excluding playing in this event players are going to have a great time at the Pro Tour—you know that. When players come to a Pro Tour they have a great time whether they are qualified or not. If you look at the event, we have solicited 650 Tournament Organizers and about 150 sites have set up events. At the end of day you have to look at it and wonder "How many people are going to go?" If you think it is not going to be a lot of people then your odds of winning go up. It is kind of self-balancing in that way."
 
@@ -121,7 +121,7 @@ Wizards also ran a WPN Open event at Pro Tour–San Diego which gave away a trip
 
 There is always the chance that stores running a WPN Championship qualifier can offer to pay or underwrite the cost of the flight to San Juan for their winner in addition to other prizes they might offer.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw84_sanJuan.jpg)  
+![](https://i.ormos.uk/c5/62/c5626550e67f3c21336fd7993d33f8999f6d91419b61b2338bdcab5b66f44ff3.jpg)  
 
 "As an organizer I am incentivized because if my player wins I win something too," Scott suggested to any Advanced organizer who might be reading this. "I hope it is a really good event for the store. For the player I don't have to hope, because I know what the player is going to experience. They are going to go to San Juan—which is a pretty cool place to be going—and they are going to come to the Pro Tour and see all the amazing stuff we have going on. Pro Players that you follow from home, artists signing cards, guys from Ramp;D gunslinging, and all these great events with really great prizes. 
 
@@ -145,9 +145,9 @@ Scott concluded the interview by pointing out that there were two blacked-out we
 
 You can find out more about WPN Championship Qualifiers [here](https://web.archive.org/web/20100402000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/sanjuan10-wpnqualifiers). 
 
-[![](http://wizards.com//mtg/images/daily/twtw/twtw84_wpnHeader.jpg)](http://www.gryfaliasaerie.com/)  
+[![](https://i.ormos.uk/fb/58/fb58ed58fd172075c1b8c9ebbf416e5ed77deb1f28f4c60eae32a1051bfe8e51.jpg)](http://www.gryfaliasaerie.com/)  
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw84_ken.jpg)
+![](https://i.ormos.uk/29/58/2958c2ed4f51f2c0b4111316530b9485506c4a6c22c3f84523d05fc06ee1da4e.jpg)
 
 Ken Roth is the owner/operator/Advanced organizer of Gryfalia's Aerie in Bloomington, Illinois. He is also someone who knows a thing or two about the Pro Tour having played in the second Pro Tour ever run and judging at many more after that as a Level 3 Judge. He had thought he was retired from the game but when he found that all the stores in town had closed their doors he jumped back in with two feet just over three years ago. He will be running a WPN Championship Qualifier at his shop on May 1st.
 
@@ -159,7 +159,7 @@ Ken Roth is the owner/operator/Advanced organizer of Gryfalia's Aerie in Bloomin
 
 **Ken:** For starters I think it's very important to be consistent. Just as much as Wizards works to make Friday night the night for **Magic**, we work to have local players know what events to expect which week, what prizes will be available, and that the events will start on "Gamer On-time," which is as close to the posted time as possible. We also remember that this is FNM, not the Pro Tour, and small screw-ups shouldn't lead to match losses and "gamesmanship" shouldn't rule the day. Most players are there to have fun, with winning a nice extra goal.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw84_storeFront.jpg)  
+![](https://i.ormos.uk/2f/8a/2f8af43612d585d1d443e666b333b481b9781a9d6a8b9a1ab146c7b3faeacc99.jpg)  
 
 **BDM:** What can you tell us about your player base?
 
@@ -167,16 +167,16 @@ Ken Roth is the owner/operator/Advanced organizer of Gryfalia's Aerie in Bloomin
 
 Bloomington/Normal has precisely two players with lifetime Pro Tour points. We're proud to report that soon we will have a third, who will probably quickly have more points than either of the other two. Mike Nyberg has recently come in Top 4 at the St. Louis Star City Games Standard $5K event in December 2009, made Top 32 in the Legacy $5K event the next day, and won the Extended PTQ in Indy on January 10. Pete Steadman made Top 8 at the first Midwest Masters Series the same weekend in Indy. Also one of our younger players, Zach Stolbom, has made at least one PTQ Top 8 and far too many frustrating 9th place finishes. These three and several others can be found on any given night practicing in our tourney area.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw84_players.jpg)  
+![](https://i.ormos.uk/14/95/1495cc6d7c598a94566fe2d97092292bba635c2d7d7f885e13ee6348618055f0.jpg)  
 
 **BDM:** What is the Standard metagame like at your events?
 
 **Ken:** Our [Game Day Top 8](https://web.archive.org/web/20100402000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/worldwakegameday/bloomington) was NOT dominated by Jund. First place was a PolyGenitus/Iona deck. He beat a modified Boss Naya deck in the finals—which used [Cunning Sparkmage](https://web.archive.org/web/20100402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Sparkmage) with a [Basilisk Collar](https://web.archive.org/web/20100402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilisk+Collar) to take down a crippling Iona in game 2. The other two semifinals decks were a Jund and a mostly white-blue deck. While Jund was common, it certainly didn't dominate.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw84_3Cards1.jpg)  
+![](https://i.ormos.uk/3c/13/3c133c7bb02284c893cca25df7127d43e0eb91b97554165cd143c8da485ccbf2.jpg)  
 
 **BDM:** Any predictions as to who will do well in your WPN Qualifier?
 
 **Ken:** Eben Kinkade is our *Worldwake* Game Day champion. Interestingly enough, Tara Kinkade, his wife, is our *Zendikar* Game Day champion. We're not sure what to expect from them with *Rise of the Eldrazi*, but I foresee a possible Kinkade vs. Kinkade finals. Of course we have lots of other players who intend to make sure that they will be in the finals instead!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/PRE_ROE-Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100402000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)
+[![](https://i.ormos.uk/78/cc/78cc04a59f7a623fda0aa1814549ce495d7b9501cda25c783bb1c5958872cd4e.jpg)](https://web.archive.org/web/20100402000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)

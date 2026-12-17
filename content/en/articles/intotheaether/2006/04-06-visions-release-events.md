@@ -1611,7 +1611,7 @@ Mark Gottlieb, Magic Rules Manager had this to say in a recent Ask Wizards:
 > 
 > *"Substance is the newest* Mirage *block keyword.* Mirage *and* Visions *each had a cycle of 'insta-chantments'-enchantments that you could play at the time you could play an instant. If you played one that way, though, you'd have to 'bury' it (we now say 'sacrifice' it) at end of turn. They worked great! Then a funny thing happened: The entire rules system was yanked out from under them. When the Sixth Edition rulebook was released, it reworked the end phase, and these cards didn't work so well anymore. Let's look at the difference:*
 > 
-> <figure class="card-frame"><a><img alt="Armor of Thorns" src="http://www.wizards.com/global/images/magic/general/Armor_of_Thorns.jpg"></a></figure>
+> <figure class="card-frame"><a><img alt="Armor of Thorns" src="https://i.ormos.uk/20/45/20458405bec6bd7a1dda19a2f295b19e25a7d238d72cef1248b64c9aaf7b4db2.jpg"></a></figure>
 > 
 > *"**Mirage functionality**: You play Shock targeting my Squire. I play Armor of Thorns on the Squire in response. Armor of Thorns enchants the Squire, it becomes 3/4, and 2 damage is dealt to it. At the end of the turn, the damage wears off and the Armor of Thorns goes away. The Squire lives another day.*
 > 

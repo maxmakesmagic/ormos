@@ -62,7 +62,7 @@ In a desperation move, Luis used two copies of [Dismember](https://web.archive.o
 
 **Brandon Nelson 1 – 0 Luis Scott-Vargas**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/qf%20lsv%20nelson.jpg)
+![](https://i.ormos.uk/6d/bb/6dbbbee84e2237c2960ca50e536119ecf00faf4bf645fcae84c927621fd40e88.jpg)
 
 ### Game Two
 
@@ -92,7 +92,7 @@ A [Dismember](https://web.archive.org/web/20110807000000/https://gatherer.wizard
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/qf%20lsv.jpg"></div>&#10;&#10;			<div><i>Luis Scott-Vargas</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/07/71/0771414674fcebef5c8b759fac530854505437357963d61c260feb5dfe334038.jpg"></div>&#10;&#10;			<div><i>Luis Scott-Vargas</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -134,7 +134,7 @@ Now that LSV was tapped out, Nelson took the time to land a [Consecrated Sphinx]
 
 **Brandon Nelson 2 – 2 Luis Scott Varga**s
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/qf%20nelson.jpg"></div>&#10;&#10;			<div><i>Brandon Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/27/17/27176241226d2b4dbe54fba5a5952da5744bdc628a7314fd8cc1a906dfd338e7.jpg"></div>&#10;&#10;			<div><i>Brandon Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Five
 

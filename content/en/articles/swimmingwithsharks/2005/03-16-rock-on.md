@@ -349,13 +349,13 @@ In addition, [Kamahl, Fist of Krosa](https://web.archive.org/web/20050316000000/
 
 I had to read Nick Little's deck list three times before I realized what was going on with his [Minamo, School at Water's Edge](https://web.archive.org/web/20050316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo%2C+School+at+Water%27s+Edge). With no legendary creatures, I figured it was just worse than an Island in an environment that includes both [Dust Bowl](https://web.archive.org/web/20050316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dust+Bowl) and [Wasteland](https://web.archive.org/web/20050316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland). However, Minamo can untap legendary PERMANENTS... including other Legendary Lands.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Gaea's Cradle" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gaea%27s+Cradle"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Minamo, School at Water's Edge" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Minamo%2C+School+at+Water%27s+Edge"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Gaea's Cradle" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gaea%27s+Cradle"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Minamo, School at Water's Edge" src="https://i.ormos.uk/93/dc/93dcde598d7e6967381b74fe3614224e98a5e4cbd117348a9cdbdf25f64c9f07.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Minamo works just fine as a "second [Gaea's Cradle](https://web.archive.org/web/20050316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Cradle)" to break the Legend Rule by, ironically, playing a DIFFERENT Legendary Land to take advantage of the redundancy.
 
  
 
-![Opposition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
 
 Though U/G Opposition decks have shined in many formats, from GP Memphis in the hands of Dr. Mike Pustilnik to the US National Championships in the hands of Eugene Harvey, this version, with its [Sword of Fire and Ice](https://web.archive.org/web/20050316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sword%2Bof%2BFire%2Band%2BIce), is similar to Satoshi Nakamura's deck from the recent PT Columbus.
 

@@ -197,7 +197,7 @@ render_recovery:
   - Lava Spike
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpyoko04/jfm9_1.jpg)
+![](https://i.ormos.uk/88/49/8849613aec1c16304d4b736ffb3b1ba9070a12e0632e57a586373450ec7f4b61.jpg)
 
 シールドからロチェスター・ドラフトのその様子を変えて、 64 人のプレイヤーがこの競技に参加する。
 
@@ -263,7 +263,7 @@ render_recovery:
 
 変わって先手は伊藤に移り、2 ターン目に《かまどの神》を出せば、対する橋本も鏡打ち。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/jfm9_2.jpg)
+![](https://i.ormos.uk/c9/90/c990a15f6b0c8f040acd78f270e810888ef339f0539f0ff8d94ed663dea0a8db.jpg)
 
 今回の伊藤は、 1 , 2 本目と打って変わって、ビートダウン色濃い展回になり、続けて、《浪人の犬師》、《粗暴な詐欺師》と展回し、激しく橋本に攻め入る。
 

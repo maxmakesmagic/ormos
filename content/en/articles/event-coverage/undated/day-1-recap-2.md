@@ -37,7 +37,7 @@ archive_source:
   sha256: 9d4bc9ed5cf4ded24105471fb3f31c8263ec68854006280bf7e75768c55c5d3d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/897.jpg)
+![](https://i.ormos.uk/e8/b5/e8b529c30d3406afa114310fbd7cbaa6b54a323863189555bc29208d10802ef1.jpg)
 
 Sometimes, metagame analysis isn't all it's cracked up to be. Sure, it helps to predict the field, and having a good idea of what will be played can give a player a tremendous advantage. In this case, for lack of a better term, the metagame screwed things up. A lot. 180 Yavimaya Coasts were supposedly sold last night, signaling to many players that green-blue would be the deck to beat. As a result, the field was defined by green-blue decks, and anti-green-blue decks. Who came out on top? The players who ignored everything, and just played Fires.
 

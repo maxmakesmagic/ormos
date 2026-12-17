@@ -44,13 +44,13 @@ archive_source:
   sha256: 944fba79cb0adc9a0b2ac877566b788daa00021d6577ff422411d2b25995336c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/397.JPG)Un Français de plus :)
+![](https://i.ormos.uk/6a/ab/6aabae82370e82c5075535019abdf61d5f7d7012d8f9ec483352811f09c8d353.jpg)Un Français de plus :)
 
 L'appareillement n'était pourtant pas en faveur de Raphaël Lévy. L'Accelerated Blue de Rickard Österberg allait lui donné beaucoup de fil à retordre. La 1ère partie démarre difficilement. Raphaël est ralenti par les Ports, les Dustbowl et les contres. Il parvient néanmoins à passer un Réglage après avoir avoir posé une Marée de Parallaxe. La partie s'éternise. Raph a un contre et 2 Replenish en main mais une seule île engagée par le Port de Rickard. Il oblige Rickard à contrer son 1er Replenish à la 1ère occasion. Raph attend une 2ème source de mana blanche et Rickard de quoi être agressif. Finalement il pose Morphelin ce qui le rend all tapped. Raphaël se saisit de l'occasion pour piocher une plaine et faire Replenish protégé par son contre. 1-0
 
 Rickard rentre ses Biologistes, le 1/1 qui contre les sorts de non-créatures. Cette carte est à l'origine des défaites de Raphaël et c'est qui va se passer dans cette partie. Rickard locke Raphaël au Biologiste en le protégeant à l'aide de ses contres et en génant avec ses ports. 1-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/399.JPG)
+![](https://i.ormos.uk/17/fb/17fb2e2847d7e2358b93835aa267556517e15cb5415bcf653584e1da25f09bdd.jpg)
 
 Raphaël reussit ici un brillant tour 4 Replenish salvateur. 2-1
 

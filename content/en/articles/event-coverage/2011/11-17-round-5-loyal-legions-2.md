@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm4)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm4)
 
   
 [Brian Kibler  
@@ -66,7 +66,7 @@ Raphael Levy
 Conley Woods  
 (Tempered Steel)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm6a)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm6a)
 
   
 [Shahar Shenhar  
@@ -99,7 +99,7 @@ But the next attack worked out well for Levy, even as he was stuck on three land
 
 Looking to take control of the game even further, Levy used [Snapcaster Mage](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to re-cast [Day of Judgment](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) and attack with [Gideon](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r5_levy.jpg)
+![](https://i.ormos.uk/96/b5/96b5647594b10e413e6495d0974b4853fcb5848e790cab1c61cce1e899d4eb91.jpg)
 
 *Raphael Levy and [Gideon Jura](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura).* 
 
@@ -151,7 +151,7 @@ And he certainly did. Spellbomb became a Myr at the end of Levy's turn, and a [T
 
 "Had it all, eh?" Levy said.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r5_woods.jpg)
+![](https://i.ormos.uk/09/84/0984aea46b1cac1dff9314498fb97ddc04462522f65d4d5f062cbeb9af3f800a.jpg)
 
 *Apparently Conley Woods can have it all, including a 5-0 start.*
 

@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Scott Wills*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/844.jpg)
+![](https://i.ormos.uk/14/f3/14f32a3e6f93210461541125294c6fe9d84c45ec16472a965e3be6eb0036ecc0.jpg)
 
 This matchup featured a selection of great players and one team with a true international flavor. Game Empire consists of Brian Selden, Alan Comer and Kurt Burgner who all have several years of Pro-Tour experience behind them. AlphaBetaUnlimited.com who were sporting very smart, matching, sponsored shirts is made up of Noah Boeken, Ryan Fuller, and Chris Benafel. Although all three are from different countries, they are all great friends, and this comes across when they play. Both teams were at 1-1 after the first two rounds, and really needed to win this round or else perhaps be unable to make day two.
 

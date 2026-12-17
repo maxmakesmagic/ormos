@@ -161,7 +161,7 @@ The games? Players can either try to knock down oversized Magic cards with a Ner
 
 There are those that suggest that Ron isn’t the greatest carnie, as he’s giving away just too much stuff. So far though, nobody has walked away with a fat pack though, so maybe that canny [Foster](https://web.archive.org/web/20080802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foster)-san is actually one step ahead of the game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/Roll%20up%20roll%20up.jpg)*Roll up!*  
+![](https://i.ormos.uk/02/3b/023be43a95f5d1756d8e5e8da770f49939c86e708a5189fa966fd6bc63e163d6.jpg)*Roll up!*  
 
 ## Blog: 10:34a.m. – Grand Prix Trial Results
 

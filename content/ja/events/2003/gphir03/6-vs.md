@@ -151,7 +151,7 @@ render_recovery:
 ---
 木下：Sligh vs. 森田：UG Opposition
 
-![](http://www.wizards.com/sideboard/images/gphir03/a978.jpg)
+![](https://i.ormos.uk/20/bb/20bb701729a2e305f76e53de63901e1fea2a97d7ca997315988820e4d1315efc.jpg)
 
 《火花鍛冶/Sparksmith》や《渋面の溶岩使い/Grim Lavamancer》が余りにも効き過ぎる《対立/Opposition》デッキが圧倒的に不利と言えるのではないだろうか。
 
@@ -171,7 +171,7 @@ render_recovery:
 
 **Game 2** 
 
-![](http://www.wizards.com/sideboard/images/gphir03/a977.jpg)
+![](https://i.ormos.uk/82/91/82915b4f3c65c13f16e9eabe44a78cdc89437d500c65a3bb4eddac6707103a0b.jpg)
 
 開幕ターンの《ジャッカルの仔/Jackal Pup》からスタートした木下が《火花鍛冶》や《火炎舌のカヴー/Flametongue Kavu》で森田のブロッカーを皆殺しにしてそのまま圧殺。
 

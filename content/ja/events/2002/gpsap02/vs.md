@@ -301,7 +301,7 @@ render_recovery:
   - Upheaval
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpsap02/a931.jpg)　無くか笑うか。鬼が出るか蛇が出るか。何が起ころうともこれが最後の一戦である。
+![](https://i.ormos.uk/82/7e/827e753a33bc3f0de3a8de560c3fdfd53719505f0334c24159c1b773eb6f08c3.jpg)　無くか笑うか。鬼が出るか蛇が出るか。何が起ころうともこれが最後の一戦である。
 
 　シルバーコレクター。個人戦グランプリ二位三回。抜群の成績であるが、一方で一人スーパーもう一歩同盟な森田雅彦。GP 名古屋で団体戦ながら P.S.2 で遂に初優勝を果たしている。ここらで、準優勝男の名を返上し、連覇といきたいところ。
 
@@ -337,7 +337,7 @@ render_recovery:
 
 　だが、依然瀕死。再び何かが無ければ。一枚、二枚、《入念な研究/Careful Study(OD)》を通し祈るように解決策を捜し求める森田。ついに巡り合えた愛しき《不可思議/Wonder(JU)》、とっとと墓地へ。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a928.jpg">&#10;        <i>森田雅彦</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/40/52/4052241bb8707bf4ae238f7453747953a8ac4ecaae9bf8f05240708e87fefdd7.jpg">&#10;        <i>森田雅彦</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　とりあえず第一弾は完了だ。今度は第二段。島一枚をアンタップさせている熊谷を見ながら、《灰毛の定め/Grizzly Fate(JU)》を...通った。一息つきながらキングギドラの如く三体の竜をレッドゾーンへ。二体のワラがこれに飲み込まれる。熊谷のライフも 2。
 
@@ -373,7 +373,7 @@ render_recovery:
 
 　《一瞬の平和/Moment's Peace(OD)》。手札に隠された秘蔵の一枚が森田を救う。返しで更なる竜を蘇生し、なんとか生物の数をイーブンに持ち込む。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a929.jpg">&#10;        <i>熊谷真一</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/5a/8c/5a8c58bdced058bf4f62f599e4226097130828e95dba22c176d6a4a58d6660ea.jpg">&#10;        <i>熊谷真一</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　足りないならば増やすまで。熊谷は先ほどブラフのため手札に残しておいたアクアミーバを追加召喚。
 
@@ -418,7 +418,7 @@ render_recovery:
 
 　サイズが違う！　熊谷は触媒石を設置してから、竜を反魂。犬二体で上空より襲いかかる。森田 5、一方の熊谷は未だ 11。
 
-![](http://www.wizards.com/sideboard/images/gpsap02/a930.jpg)
+![](https://i.ormos.uk/46/04/4604fe75dc5a0b39c062d58a97661eeae514e5d4b3c37c434f5855006e73cf5b.jpg)
 
 　ずしりと重くのしかかる《不可思議/Wonder(JU)》の存在。三戦を通し、いずれも先に引き当てるのは熊谷である。
 

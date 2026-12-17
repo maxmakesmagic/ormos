@@ -162,7 +162,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a770.jpg)　先手を取った Gabriel は、取った初手をすぐさまライブラリに戻してマリガンを選択。  
+![](https://i.ormos.uk/dd/10/dd10a1e1dbabc93c41f94d9c281b579f8bca5828c57b65f8bfbca929fcdd97bf.jpg)　先手を取った Gabriel は、取った初手をすぐさまライブラリに戻してマリガンを選択。  
  2 ターン目に置いた土地が《陰謀団の貴重品室/Cabal Coffers》で完全に土地事故を起こしたと思ったが、 3 ターン目にはなんとか沼を引き、《催眠の悪鬼/Mesmeric Fiend》をキャストする事に成功。  
  　とりあえずは、目の前の除去である《チェイナーの布告/Chainer's Edict》を抜き、 4 ターン目に《ナントゥーコの影/Nantuko Shade》を出すが、返す Jay の 4 ターン目に《もぎとり/Mutilate》で一掃されてしまう。
 
@@ -196,7 +196,7 @@ Jay 1 - 1 Gabriel
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a778.jpg)　先手 Jay 。  
+![](https://i.ormos.uk/5f/36/5f3651d67edaceb47da668e6dad653afa477c031ba816fed7a22796bc2848f0e.jpg)　先手 Jay 。  
  　序盤に軽く土地事故を起こしたところで、 Gabriel の《陰謀団の先手ブレイズ》に土地を生贄にささげる事を選択させられてしまう。  
  　悪い事はそれだけに留まらず、 Gabriel の 5 ターン目に《精神ヘドロ》、 6 ターン目に《精神を刻むもの》、そして《邪悪な覚醒》・・・
 

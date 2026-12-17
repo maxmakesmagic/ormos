@@ -75,7 +75,7 @@ render_recovery:
   - One Dozen Eyes
   occurrences: 30
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/fin1_1.jpg)
+![](https://i.ormos.uk/18/26/182694fd4cd43736f014f0d6465bf3054b62d8bde2060196803fd0e7b2a05284.jpg)
 
 Obwohl es ein Finale ist, ist die Atmosphaere recht locker. Beide Spieler machen einige Jokes, dann geht es los.
 
@@ -92,7 +92,7 @@ Anton legt sogleich einen Auriok Transfixer und in Runde 2 einen Arcbound Slith 
 Anton wehrt sich in seiner Runde mit Golem und Transfixer an. Dann legt er einen Arcbound Stinger hinterher. Tom spielt Blinding Beam mit Entwine und tappt den Stinger - alles bei Anton ist nun getappt. In seiner Runde greift er mit dem 4/4-Flieger an und spielt Loxodon Mystik hinterher. Eigentlich sieht es nun sehr gut fuer ihn aus! Beide sind auf 12 Leben. Noch drei Runden... Doch Anton spielt One Dozen Eyes und legt fuenf 1/1-Tokens ins Spiel. Tom ist dran und ueberlegt lange. Durch den Blinding Beam kann er noch mit dem Flieger durchbrechen, wuerde aber in Retour mindestens 7  
  Schaden bekommen. Er entscheidet sich nicht anzugreifen. Beide starren sich eine Runde lang an, dann greift Tom doch mit dem Fl;ieger an, den Stinger hatte er zuvor mit dem Mystik getappt. Danach legt er einen weiteren Leonin Skyhunter. Tom ist in der Lage, durch den Mystik in der Luft 6 Schadenspunkte zu machen doch er muesste 8 schaffen. Wenn er trotzdem angreift wuerde ihn Anton in der Runde danach ueberrennen. Einer Attacke mit dem Razor Golem setzt Tom den Loxodon Mystic mit Test of Faith entgegen. Der Mystik wird 6/6. Anton schafft es weitere Kreaturen ins Spiel zu legen und setzt Tom durch Angriffe unter Druck. Dieser zieht keine Kreaturen nach und muss sich letztlich geschlagen geben.
 
-![](https://www.wizards.com/sideboard/images/gpboc04/fin1_2.jpg)
+![](https://i.ormos.uk/df/1e/df1e11f21d7bacb52d7a4a703bc6a6d6024b104d50372438c6fa2b86790cdb3f.jpg)
 
 **Spiel 3**  
  Tom faengt an und spielt in Runde 2 einen Gold Myr. Anton beantwortet dies mit einem Arcbound Stinger. Doch Tom legt Spikeshot Goblin hinterher und Anton stoehnt auf. Er greift mit dem Stinger an. Er legt einen Arcbound Slith aber leider kein drittes Land. Tom maeht mit dem Goblin, doch dann kommen die Jubelrufe seiner Teamkollegen - beide haben ihre Matches gewonnen und so brechen Tom und Anton das Spiel ab. 

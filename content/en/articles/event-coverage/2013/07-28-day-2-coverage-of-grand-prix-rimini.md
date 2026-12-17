@@ -134,7 +134,7 @@ While Frank wanted to keep some secrets to himself, and admitted that he's still
 
 "What I did was I took screenshots of all of the cards and put them into a few files, then started moving the images around to make a list of the cards in order you would pick them – assuming no card interactions mattered of course. I've put that file onto my iPad and it's been a really useful tool to bring to Rimini because it's helped us talk through our picks. I spent some time going through it with Ben Stark and that has already changed how I am thinking about some of the cards. It's good that we don't all agree on the pick order."
 
-![Pacifism](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)
+![Pacifism](https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg)
 
 #1 [Pacifism](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)
 

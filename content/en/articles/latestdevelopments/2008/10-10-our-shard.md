@@ -108,7 +108,7 @@ As a new employee to Wizards of the Coast in 2004, I left the real **Magic**-pla
 
 It Is Time to Sticker!
 
-![](http://wizards.com//mtg/images/daily/ld/ld7_peter.jpg)  
+![](https://i.ormos.uk/9d/d5/9dd550c6226fa1bd9798588278fae1cf3e7a58613d0b27205cf4a8f88f39b624.jpg)  
 
 Here are some of the many cards we have proxied with stickers sitting in our work area. Last week we ran a 30+ person play test of "Live" for people in every department of Wizards to try out our latest set and give feedback. For the play test we proxied 2500 cards. That is a whole lot of stickers!
 
@@ -142,7 +142,7 @@ Bill Rose was still disappointed to see the Shaman fetchers go. Bill was the lea
 
 WUBRG
 
-![](http://wizards.com//mtg/images/daily/ld/ld7_cardback.jpg)  
+![](https://i.ormos.uk/d8/1a/d81a524406cb5ceb44b76312966555589911495c192f2f4cd25d647799bb80d2.jpg)  
 
 WUBRG stands for white, blue, black, red, green. Everything we work on with **Magic** is put into WUBRG order (and often in rarity order as well). The practical implication of this is that when you load up a new **Magic** card file the first card you view is a common white card. For a while [Angel's Herald](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel%27s+Herald) was a common, and was the first card you would see when looking at *Shards of Alara*.
 

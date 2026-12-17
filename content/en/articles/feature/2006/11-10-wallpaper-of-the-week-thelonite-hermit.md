@@ -69,6 +69,6 @@ This week's desktop wallpaper is Chippy's **[Thelonite Hermit](https://web.archi
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_TheloniteHermit_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_TheloniteHermit_800x600.jpg)
 
-![Thelonite Hermit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thelonite+Hermit)
+![Thelonite Hermit](https://i.ormos.uk/34/58/3458bd196466ba53719dc4ad567f04f601826f9d86e200a49bd7afd3d6b95205.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20061110000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

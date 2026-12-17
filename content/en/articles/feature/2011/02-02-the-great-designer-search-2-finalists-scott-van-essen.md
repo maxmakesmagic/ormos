@@ -71,7 +71,7 @@ archive_source:
   sha256: 4456d86a6c5bbdb6b165bedc9cbfd989c9b56604e43c3bc13f837eef37967317
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/features/GDS2_scottvanEssenSmall.png)
+![](https://i.ormos.uk/8e/55/8e55882f0303d7a843a98477136bfb4b470b7d694c666c2aeee5f74744a26b8b.png)
 
 ### Scott Van Essen
 

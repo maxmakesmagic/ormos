@@ -79,7 +79,7 @@ If you'd like to put a face with each name, click below to meet our commentators
 **![](http://media.wizards.com/2019/images/daily/Authorpic_Corey-Bowen.jpg) CJB** – Corey Bowen, designer  
 **![](https://media.wizards.com/2019/images/daily/authorpic_No-photo.jpg) TOMR** – Tom Ross, former play designer  
 **![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_dellaugel.jpg) DEL** – Del Laugel, principal editor  
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_monsjohnson.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer  
+**![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer  
 **![](http://media.wizards.com/2016/images/daily/mfiles_alli_medwin.jpg) ALLI** – Alli Medwin, digital liaison  
 **![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg) GSV** – Gavin Verhey, product designer  
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markglobus.jpg) MJG** – Mark Globus, Former product architect  

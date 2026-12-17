@@ -80,11 +80,11 @@ render_recovery:
 ---
 Leviathans are cool, no doubt. One dictionary says that Leviathans are “the largest and most massive things of its kind”. In [last week’s poll](https://web.archive.org/web/20040218000000/https://magic.wizards.com/en/articles/archive/breaking-flamebreak-2004-02-11), I asked for everyone to vote on which card you’d like me to look at. You guys went with the big one:
 
-![Eater of Days](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eater+of+Days)
+![Eater of Days](https://i.ormos.uk/e1/71/e1711eaa7c435206c809fe2655e14d25653b581f949d72c1d22731d59b4a65b1.jpg)
 
 [Eater of Days](https://web.archive.org/web/20040218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eater+of+Days) is one of those cards that you look at and wonder what on earth you can do with it. The card is certainly large and massive. Mere creatures tend to have problems answering 9/8 Flying Tramplers. Wizards didn’t want people using this card to have an easy time with it though. [Eater of Days](https://web.archive.org/web/20040218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eater+of+Days) is as vulnerable as a 9/8 Flying Trampler can get. Not only is it an artifact and a creature, but the card also has that little part about “You skip your next two turns”.
 
-![Time Stretch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Stretch)*A sobering drawback…*
+![Time Stretch](https://i.ormos.uk/45/cb/45cbbc9020a11e9cddb21dc1b384229b35c867ef6e23ac8cb830c7469cfd1f5f.jpg)*A sobering drawback…*
 
 The first time that I read the card I thought to myself that it wasn’t too terrible a drawback. Your opponent would get two turns in a row. That is pretty bad, but certainly not something that can’t be overcome with a wee bit of effort. It wasn’t until someone pointed out the obvious to me that I realized the full extent of [Eater of the Days](https://web.archive.org/web/20040218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eater+of+the+Days) drawback: skipping two of your turns means that your opponent gets *three* turns in a row. You are giving your opponent a free [Time Stretch](https://web.archive.org/web/20040218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stretch). Usually if you get off a [Time Stretch](https://web.archive.org/web/20040218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stretch), you win the game. To paraphrase former Pro Tour Player and Wizards R&D Member Pat Chapin from [an article](https://web.archive.org/web/20040218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/gpcle02/tech1) on Grand Prix Cleveland ‘02: “Time Stretch \[…\] should just say ‘Win the Game’”.
 

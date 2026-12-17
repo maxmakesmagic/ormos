@@ -44,7 +44,7 @@ archive_source:
   sha256: 672e94392656f5e8201f8c154a0f5a4b42ead7873d5e9af3104f45a08f51d10b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/690.jpg)*Jon Finkel vs. Ryan Fuller*
+![](https://i.ormos.uk/b4/63/b463924a722b1fb7cbb273b1e0eb5c6d779f6b9d27b2f8e928a221eeed18fd3f.jpg)*Jon Finkel vs. Ryan Fuller*
 
 Ryan Fuller was joking around before the match about how this match was being billed as "good versus evil." "Every match I play is 'good versus evil' - what's up with that?" Zvi Mowshowitz leaned over from an adjacent matched and delivered his best one-liner since Nationals 99: "No, sometimes you play teammates!" This matchup could equally well be categorized as "the best player in the world versus the hottest player in the world." Finkel is threatening to top a quarter of a million dollars in career earnings this weekend, but it is Fuller who is the #1 ranked composite player in the world. His last three tournaments have been two Grand Prix wins (Prague (which was draft) and Moscow) and a Top 8 at Pro Tour-Tokyo where he set the all time record by going 14-0 in the Swiss. These two squared of for big stakes once before, when Finkel beat Fuller in the tiebreaker game of the World Team Championship in Brussels last summer. Finkel (and team USA) won that time.
 
@@ -62,7 +62,7 @@ During Finkel's next end step Fuller made his move with a Fact or Fiction of his
 
 With just two lands untapped on Fuller's side (and one card in Finkel's hand), Finkel quickly untapped and played Fact or Fiction. Finkel didn't hesitate and chose Fact or Fiction plus one land rather than Opt, Exclude, and a land. He immediately played his new Fact or Fiction, still in his main phase. Galina's Knight and Lobotomy looked a lot better than Galina's Knight and two land. Finkel promptly tapped out for the Lobotomy and took away Fuller's only card - a Teferi's Moat.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/695.jpg)*Jon Finkel*
+![](https://i.ormos.uk/54/51/5451165539e887e4834db5399eeed532d73b26c9a033d8cb55dfcaa5afbc020b.jpg)*Jon Finkel*
 
 Suddenly Fuller was a beatdown deck, with a pair of grizzly bears in play and no cards in his hand. He top-decked Opt and used it to find Dromar! With Meddling Mage set to "Rout," Finkel was in trouble. Finkel played Galina's Knight and, of course, Fuller left the Mage at home when he attacked. Finkel traded off the Knights and Fuller promptly played his next top-decked bomb: Fact or Fiction. He took Absorb (not three and plus Fact or Fiction). Finkel drew a card and scooped.
 
@@ -80,7 +80,7 @@ The first spell of game 3 was Finkel Recoiling a Coastal Tower during Fuller's 6
 
 Fuller top-decked and played Meddling Mage (naming "Dromar, the Banisher"). Finkel Lobotomied again and this time he did take the two Charms. Finkel's next move was Fact or Fiction, but Fuller had just drawn the Gainsay he needed to stop the bleeding. The bleeding started up again soon enough as Finkel had another Fact or Fiction ready for Fuller's next end step. It netted him Dromar plus two lands when he declined Absorb plus Dromar's Charm. And end step Rout cleared Meddling mage out of the way and then it was dragon time. Fuller tried for a Rout of his own but Finkel just let it resolve and played a second dragon. Fuller's next play was Lobotomy, which Finkel just let resolve because he didn't want to tap out. He showed Fuller a hand of Dromar's Charm times two, Yawgmoth's Agenda, and Spite/Malice. "That's a good hand," commented Fuller, who studied Finkel's graveyard for a while before deciding to take away the charms.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/694.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/b8/69/b8695ea264a82c936b8bdb4858fac1fe91e71a867d1f94e02f610f9a81081283.jpg)*Ryan Fuller*
 
 On his next turn Fuller thought for a while and commented "this will probably be my last play of the tournament" as he laid an Agenda of is own. Finkel used his Spite/Malice on it and Fuller used one of his favorite Disrupts. It didn't give him a real counter, but it did give him Meddling Mage, which he played naming Agenda. Finkel used Dromar to send the Mage home and then played his Agenda out anyway. Fuller played out a few turns, but he knew he was beaten and soon stuck out his hand.
 

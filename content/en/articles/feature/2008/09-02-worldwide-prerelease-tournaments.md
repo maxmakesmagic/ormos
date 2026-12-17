@@ -61,11 +61,11 @@ Activity ID: 1046508 Activity Name: TCG Prerelease facts Activity Group Name: Ma
 
 September 21–22, 2013
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/ths.png)
+![](https://i.ormos.uk/bc/2d/bc2ded367cc1926e4485ad14f7e45bd656d801dcbf6ba82a39aacc78459f9b7c.png)
 
 Find a Prerelease Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Go to the *Theros* Prerelease and experience the newest **Magic: The Gathering** set a week before it goes on sale! 
 
@@ -119,11 +119,11 @@ Activity ID: 1046508 Activity Name: TCG Prerelease facts Activity Group Name: Ma
 
 Febuary 1-2, 2014
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/bng.png)
+![](https://i.ormos.uk/47/dd/47dd4b3cd130e502ea1bef172ccf0ae9e6fdaae51a650dab15328cbaf794645a.png)
 
 Find a Prerelease Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Go to the *Born of the Gods* Prerelease and experience the newest **Magic: The Gathering** set a week before it goes on sale! 
 

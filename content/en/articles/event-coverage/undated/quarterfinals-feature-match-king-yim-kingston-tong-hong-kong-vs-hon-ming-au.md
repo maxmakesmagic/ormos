@@ -44,7 +44,7 @@ Two of Hong Kong's finest squared off in this quarterfinal match. The ante was s
 
 Tong applied pressure early. He began with Sunscape Apprentice and Disciple of Kangee. When Au Yeung rallied with a Disciple of his own, he kicked up an Ardent Soldier and Faerie Squadron. In this way, he was able to stay one step ahead of his opponent's defenses, pushing through a few damage each turn. Au Yeung was at six before he could take a breath. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPKAO01/a914.jpg)
+![](https://i.ormos.uk/64/99/6499f84cdc49f1b0e8ce696e0d6f01681d622ef5e7e729529e1dc22d70373d8e.jpg)
 
 The game stalled at this point, neither player drawing anything of consequence. Au Yeung finally found a seventh land. This let him drop Goham Djinn while still keeping the Squadron tapped with his Apprentice. He had seven creatures on the board to Tong's nine. 
 

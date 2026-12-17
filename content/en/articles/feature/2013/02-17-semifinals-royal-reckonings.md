@@ -74,7 +74,7 @@ The scarf, naturally, belongs to Jonny *Magic* himself, Jon Finkel. And in winni
 
 Eric Froehlich had no such totem. What he did have was [Loxodon Smiter](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter), the 4/4 whose little-noticed discard clause helped run over Owen Turtenwald and his [Liliana of the Veil](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil)s in the quarterfinals. His bevy of beasts were tough to handle for opponents all weekend and even tougher on their life totals. But against Martell's bevy of sacrificial [Doomed Traveler](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Traveler)s and [Lingering Souls](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) tokens, they might have a hard time breaking through.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/sf_froehlich_martell.jpg)  
+![](https://i.ormos.uk/f8/f4/f8f4643b9f9c4ce02436a2483a6bfbffea2ead4b04f20e10025a1ffdf1aa2f0f.jpg)  
 *Eric Froehlich's Saito Zoo deck has been serving him well, but Tom Martell had plenty of tricks up his sleeve with The Aristocrats.* 
 
 ### Game 1
@@ -85,7 +85,7 @@ Martell's response to Froehlich's beef wasn't bad. [Silverblade Paladin](https:/
 
 But while [Silverblade Paladin](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silverblade+Paladin) was the old hotness in the world of three-drops, [Boros Reckoner](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) was certainly the new hotness, and Froehlich cast two copies of the *Gatecrash* rare on turns three and four. The board became even more clogged when Martell added his fourth creature with another (unpaired) copy of [Silverblade Paladin](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silverblade+Paladin).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/sf_froehlich2.jpg)  
+![](https://i.ormos.uk/72/c7/72c7476bfd5af1d4c0268f3cb236c1773b47debffb07941e74d764ac27c959f8.jpg)  
 *Froehlich fires off with a fast start in the first game.* 
 
 Martell had almost no good way to deal with the Reckoners through combat and only a very few ways to kill them outright, making Froehlich's next attack with both 3/3s tough to parse. All Martell could do at this juncture was stall for a little bit of time, but when he failed to find a fourth land and found himself unable to interact with the [Boros Reckoner](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner)s, he conceded and reached for his sideboard.
@@ -104,7 +104,7 @@ The pair of 2/2s were quickly outclassed by a [Gyre Sage](https://web.archive.or
 
 Losing the Sage was a blow to Froehlich, who was now missing his third land with a hand full of three drops. The only play he could muster was a [Mizzium Mortars](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars) on [Champion of the Parish](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish) as he fell to 4 life.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/sf_martell2.jpg)  
+![](https://i.ormos.uk/b8/9c/b89c9eba23d03dbf8e80fe07b9053c22c11809137c440d8679239af3bd04f69e.jpg)  
 *Martell is 100% focused on getting through to the Finals.* 
 
 He did finally get a [Boros Reckoner](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) into play, but some tricks with an [Orzhov Charm](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Charm), returning [Champion of the Parish](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish), and a morbid [Tragic Slip](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Slip) let Martell swing for the win.
@@ -121,7 +121,7 @@ That 12 became 10 with a [Sacred Foundry](https://web.archive.org/web/2013021700
 
 [Hellrider](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider) was still small by Demon standards, but it gave Froehlich incentive to attack. A 5/5 Demon jumped into play and [Cartel Aristocrat](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartel+Aristocrat)s blocked a boar, letting Martell win combat, but he dropped to just 4 life in the process. He was well ahead on the table, but well behind on life totals.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/sf_martell1.jpg)  
+![](https://i.ormos.uk/93/ab/93ab4a7dcfdecfcaa8af67f4939e280854002848dc59dac72b554ffdc6e99926.jpg)  
 *Martell's [Skirsdag High Priest](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirsdag+High+Priest) goes to work, summoning monstrous demons.* 
 
 And, it turned out, ahead on options. Froehlich had drawn poorly since his opener and had only lands in hand. While he could cagily hold them in hand to make Martell think, there was nothing he could do to stop himself from falling behind if Martell played his cards right.
@@ -162,7 +162,7 @@ Plus, Martell was now going to just five cards.
 
 Froehlich, however, looked to have all the luck. While he didn't draw any two drops, he did immediately find his third land. He just didn't cast anything until turn three, and even then it was a [Mizzium Mortars](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars) on [Skirsdag High Priest](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirsdag+High+Priest). Froehlich had clearly learned he could never let the 1/2 live.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/sf_froehlich1.jpg)  
+![](https://i.ormos.uk/59/cc/59cc460f8df84699e53e622ea5df527a65f81a719720fa59a614757925994862.jpg)  
 *Froehlic has only a few forms of removal, but he knows what cards need to point them at.* 
 
 And it was a good thing he did, as Martell had both [Cartel Aristocrat](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartel+Aristocrat) and [Doomed Traveler](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Traveler) to follow up, as well as a [Boros Reckoner](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) to make combat pretty miserably complicated for both players.

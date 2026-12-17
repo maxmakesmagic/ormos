@@ -84,7 +84,7 @@ This archetype could easily be renamed White-Red Samurais, as most of them use a
 
 ### Myojin Flare
 
-![Heartbeat of Spring](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartbeat+of+Spring)
+![Heartbeat of Spring](https://i.ormos.uk/dc/7e/dc7e31f644fa5aaa9355bef448e870783e0f64f69898ed381752f2c22d7d49c7.jpg)
 
 Now we get to the really cool decks. According to Japanese coverage reporter extraordinaire Keita Mori, all the Japanese Myojin decks were originally designed by Itaru Ishida, but at the Pro Tour they now come in two flavors -- this particular variation of which was spearheaded by quiet Japanese star Akira Asahara. The engine for this deck is [Heartbeat of Spring](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring) plus mana acceleration, which is then tied together to cast any of the high-mana bombs.
 
@@ -106,7 +106,7 @@ Gabriel Nassif's latest creation was rejected by the Ruel brothers during playte
 
 ### Kite Engine Control
 
-![Journeyer's Kite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Journeyer%27s+Kite)
+![Journeyer's Kite](https://i.ormos.uk/42/9f/429f6d049f98cdd820825f7f56973c2e59e205c2257806490441f1a93dbf9c52.jpg)
 
 This is the head-turner that has all the ladies (and the folks on the coverage staff) talking. Kai's deck is hot, and features a Thawing Glaciers-like draw engine in [Journeyer's Kite](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journeyer%27s+Kite) and [Sensei's Divining Top](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). Thus far the German Juggernaut has steamrolled his competition, bashing Dutch great Jelger Wiegersma in Round 5 to keep his perfect record intact heading into the final round of Day 1. The deck itself is basically a Black-White control deck that features heavy disruption, solid bashers like Yukora and Ink-Eyes, and that outstanding card quality engine that Kai explained is designed to rip through all the control decks in the environment. We'll have to wait and see if Magic's greatest player is able to keep up his streak on Day 2.
 

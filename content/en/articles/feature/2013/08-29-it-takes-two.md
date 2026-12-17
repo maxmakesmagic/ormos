@@ -113,7 +113,7 @@ Mikaeus and [Triskelion](https://web.archive.org/web/20130829000000/https://gath
 
 —Mike
 
-<table><tbody><tr><td><div><div><img alt="Helm of Obedience" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Helm+of+Obedience"></div></div></td><td><div><div><img alt="Leyline of the Void" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Leyline+of+the+Void"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Helm of Obedience" src="https://i.ormos.uk/f1/82/f182c41dd07c1015ab965e4196a8699199d1e2e276d147cb445a0ce85c110dda.jpg"></div></div></td><td><div><div><img alt="Leyline of the Void" src="https://i.ormos.uk/a0/ae/a0ae2c5c21b6b20f69cec89df0308eb25105630f2a058d4b5a58a8ea1eaeb664.jpg"></div></div></td></tr></tbody></table>
 
 > My favorite two-card combo has to be [Duskmantle Guildmage](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskmantle+Guildmage) and [Mindcrank](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindcrank). In a way, it turns into a cheaper [Door to Nothingness](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness). The Guildmage also works well with [Jace, Memory Adept](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept): 10 life down the drain for three mana! Defeat a player for just seven! I love [Duskmantle Guildmage](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskmantle+Guildmage).
 
@@ -125,7 +125,7 @@ Mikaeus and [Triskelion](https://web.archive.org/web/20130829000000/https://gath
 
 —Chris
 
-<table><tbody><tr><td><div><div><img alt="Hinder" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hinder"></div></div></td><td><div><div><img alt="Tunnel Vision" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tunnel+Vision"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Hinder" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hinder"></div></div></td><td><div><div><img alt="Tunnel Vision" src="https://i.ormos.uk/78/0b/780bc6e6c35576634616c2335c3fe062c43943bd87ab94160fb16f34d2412bfa.jpg"></div></div></td></tr></tbody></table>
 
 Chris wasn't the only one with a [Tunnel Vision](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tunnel+Vision) mill combo. [Spell Crumple](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Crumple), [Vendilion Clique](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique), [Proteus Staff](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proteus+Staff), [Conundrum Sphinx](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conundrum+Sphinx), [Spin into Myth](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spin+into+Myth), [Vessel of Endless Rest](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vessel+of+Endless+Rest), and plenty of other spells do the trick too. Apparently, milling entire libraries is a thing many of you want to do!
 
@@ -165,7 +165,7 @@ When in doubt, blow things up until the message is clear. (Analogies of poor [ga
 
 —Tim
 
-<table><tbody><tr><td><div><div><img alt="Leonin Shikari" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Leonin+Shikari"></div></div></td><td><div><div><img alt="Lightning Greaves" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Greaves"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Leonin Shikari" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Leonin+Shikari"></div></div></td><td><div><div><img alt="Lightning Greaves" src="https://i.ormos.uk/70/92/7092c5139b3afa706298d11f37203dbf350cd97926b60965d39ef7bab4f7f234.jpg"></div></div></td></tr></tbody></table>
 
 When you add in [Sword of Feast and Famine](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) or [Fireshrieker](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireshrieker), combat math gets really rough for opponents.
 
@@ -183,7 +183,7 @@ If you want a combo that's as likely to take you out with it as everyone else, [
 
 —Nate
 
-<table><tbody><tr><td><div><div><img alt="Memnarch" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Memnarch"></div></div></td><td><div><div><img alt="Mycosynth Lattice" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mycosynth+Lattice"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Memnarch" src="https://i.ormos.uk/3a/18/3a182ff85bb4ce2bce6879638dff8c982effeebc67457038b00af7fb48b075ba.jpg"></div></div></td><td><div><div><img alt="Mycosynth Lattice" src="https://i.ormos.uk/77/00/77005619e6a9b1fe21a56b52e20166e95dc11d4d6cc2dcef0a1df4e5182c95e3.jpg"></div></div></td></tr></tbody></table>
 
 Coming this fall, the new game from Wizards, *Grand Theft Battlefield: Commander*.
 
@@ -191,7 +191,7 @@ Coming this fall, the new game from Wizards, *Grand Theft Battlefield: Commander
 
 —Kevin
 
-<table><tbody><tr><td><div><div><img alt="Deadbridge Chant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Deadbridge+Chant"></div></div></td><td><div><div><img alt="Mindslaver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mindslaver"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Deadbridge Chant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Deadbridge+Chant"></div></div></td><td><div><div><img alt="Mindslaver" src="https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg"></div></div></td></tr></tbody></table>
 
 Recurring [Mindslaver](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) is a "feature" typically seen in [Sharuum the Hegemon](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sharuum+the+Hegemon) decks. Nobody would expect it in a Golgari showdown.
 
@@ -201,7 +201,7 @@ Recurring [Mindslaver](https://web.archive.org/web/20130829000000/https://gather
 
 —Michael
 
-<table><tbody><tr><td><div><div><img alt="Temple Bell" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Temple+Bell"></div></div></td><td><div><div><img alt="Mind Over Matter" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mind+Over+Matter"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Temple Bell" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Temple+Bell"></div></div></td><td><div><div><img alt="Mind Over Matter" src="https://i.ormos.uk/e4/c8/e4c80fc8ba8e240d0cc3908295049e37859a76c41287659d65f7b3a58b215520.jpg"></div></div></td></tr></tbody></table>
 
 I could [devote an entire article to the whimsy of shenanigans](/en/articles/seriousfun/2012/04-24-avacyn-restored-dek) around [Deadeye Navigator](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadeye+Navigator), but [Mind Over Matter](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Over+Matter) is the classic tool of the "repeatedly untap things" combo.
 
@@ -209,7 +209,7 @@ I could [devote an entire article to the whimsy of shenanigans](/en/articles/ser
 
 —Benjamin
 
-<table><tbody><tr><td><div><div><img alt="Phyrexian Processor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Phyrexian+Processor"></div></div></td><td><div><div><img alt="Trostani, Selesnya's Voice" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Trostani%2C+Selesnya%27s+Voice"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Phyrexian Processor" src="https://i.ormos.uk/5d/fa/5dfa53fde926470db26016805523d2df80df72735620dd38dd55cf83c9ef0487.jpg"></div></div></td><td><div><div><img alt="Trostani, Selesnya's Voice" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Trostani%2C+Selesnya%27s+Voice"></div></div></td></tr></tbody></table>
 
 This exact combo is the stuff of nightmares for my [recent](http://www.gatheringmagic.com/carlosgutierrez-deck-lists-standard-modern-legacy-commander-08232013-5-decks-you-cant-miss-this-week/) [Kaervek the Merciless](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless) deck. It's also solid against any deck.
 
@@ -221,7 +221,7 @@ This exact combo is the stuff of nightmares for my [recent](http://www.gathering
 
 —Jared
 
-<table><tbody><tr><td><div><div><img alt="Seedborn Muse" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seedborn+Muse"></div></div></td><td><div><div><img alt="Teferi, Mage of Zhalfir" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Teferi%2C+Mage+of+Zhalfir"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Seedborn Muse" src="https://i.ormos.uk/82/35/823505da37f8655a345389a3f9608fb226df48d4cf54c7eb610538e6223d13d3.jpg"></div></div></td><td><div><div><img alt="Teferi, Mage of Zhalfir" src="https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg"></div></div></td></tr></tbody></table>
 
 [Seedborn Muse](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse) is a longtime standout in multiplayer. Combined with [Leyline of Anticipation](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Anticipation) and other flash-inducing effects, the green Muse easily ranks among the most terrifying cards to face down.
 
@@ -229,7 +229,7 @@ This exact combo is the stuff of nightmares for my [recent](http://www.gathering
 
 —Marshal
 
-<table><tbody><tr><td><div><div><img alt="Pestilence" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pestilence"></div></div></td><td><div><div><img alt="Lashknife Barrier" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lashknife+Barrier"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Pestilence" src="https://i.ormos.uk/a6/7d/a67d79bfcbf5377eb5cd3877dfdfc65ca78640cab8859ac2c6ae7491484b4aad.jpg"></div></div></td><td><div><div><img alt="Lashknife Barrier" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lashknife+Barrier"></div></div></td></tr></tbody></table>
 
 [Urza's Armor](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Armor) is the other piece of the [Pestilence](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence) combo, although I'd prefer to use [Pestilence Demon](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence+Demon) instead of the old enchantment if only for the ability to attack efficiently too.
 
@@ -283,7 +283,7 @@ If you can find a way to use any amount of mana you want, these are combos for y
 
 —Robert
 
-<table><tbody><tr><td><div><div><img alt="Sunforger" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sunforger"></div></div></td><td><div><div><img alt="Mistveil Plains" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mistveil+Plains"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Sunforger" src="https://i.ormos.uk/c6/f2/c6f2c3732ccd813f88fa3f08a68d01cf952eb844ccf8f42268f96341b2d9f4d8.jpg"></div></div></td><td><div><div><img alt="Mistveil Plains" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mistveil+Plains"></div></div></td></tr></tbody></table>
 
 I've used this combo myself, and my preferred targets were [Tithe](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tithe) and [Boros Charm](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm). More land or indestructible creatures were definitely handy, too.
 
@@ -291,7 +291,7 @@ I've used this combo myself, and my preferred targets were [Tithe](https://web.a
 
 —David
 
-<table><tbody><tr><td><div><div><img alt="Lurking Predators" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lurking+Predators"></div></div></td><td><div><div><img alt="Cream of the Crop" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cream+of+the+Crop"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Lurking Predators" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lurking+Predators"></div></div></td><td><div><div><img alt="Cream of the Crop" src="https://i.ormos.uk/4b/17/4b175b3d03175bfacd94e6d9e063144f819639c315d989dd0b6eb7bf2b1af1a2.jpg"></div></div></td></tr></tbody></table>
 
 This is the prime example of how [monocolored decks can hit well](/en/articles/command-tower/2013/08-15-one-isnt-the-loneliest-number) above their limited color weight.
 
@@ -299,7 +299,7 @@ This is the prime example of how [monocolored decks can hit well](/en/articles/c
 
 —Kevin
 
-<table><tbody><tr><td><div><div><img alt="Sun Titan" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sun+Titan"></div></div></td><td><div><div><img alt="Saffi Eriksdotter" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Saffi+Eriksdotter"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Sun Titan" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sun+Titan"></div></div></td><td><div><div><img alt="Saffi Eriksdotter" src="https://i.ormos.uk/54/be/54be7f3601f6893e4ef5d8d1294f535a7a61d1a43dbb177d33477596fa7d943d.jpg"></div></div></td></tr></tbody></table>
 
 Looping recursion is solid in the world of repeatedly razing all creatures. And [from personal experience](/en/articles/seriousfun/2013/02-26-serieusement-amusant), seeing the combo is definitely distracting.
 
@@ -323,7 +323,7 @@ These are the bread and butter of decks, and the combinations of this type were 
 
 —Chris
 
-<table><tbody><tr><td><div><div><img alt="Kiki-Jiki, Mirror Breaker" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kiki-Jiki%2C+Mirror+Breaker"></div></div></td><td><div><div><img alt="Lightning Crafter" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Crafter"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Kiki-Jiki, Mirror Breaker" src="https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg"></div></div></td><td><div><div><img alt="Lightning Crafter" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Crafter"></div></div></td></tr></tbody></table>
 
 [Siege-Gang Commander](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander), [Mogg War Marshal](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal), and [Goblin Ringleader](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ringleader) are all reasonable things to bounce again and again.
 
@@ -333,7 +333,7 @@ These are the bread and butter of decks, and the combinations of this type were 
 
 —Thomas
 
-<table><tbody><tr><td><div><div><img alt="Sakura-Tribe Elder" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sakura-Tribe+Elder"></div></div></td><td><div><div><img alt="Nim Deathmantle" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nim+Deathmantle"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Sakura-Tribe Elder" src="https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg"></div></div></td><td><div><div><img alt="Nim Deathmantle" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nim+Deathmantle"></div></div></td></tr></tbody></table>
 
 I'm a big fan of [mana from lands in Commander](/en/articles/top-decks/2013/06-06-pillars-and-foundations), and I can vouch for this combo myself. It's worth noting that, like [Deadeye Navigator](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadeye+Navigator), [Nim Deathmantle](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Deathmantle) is a tool that works with any creature that you can sacrifice repeatedly.
 
@@ -341,7 +341,7 @@ I'm a big fan of [mana from lands in Commander](/en/articles/top-decks/2013/06-0
 
 —Tory
 
-<table><tbody><tr><td><div><div><img alt="Deadeye Navigator" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Deadeye+Navigator"></div></div></td><td><div><div><img alt="Coiling Oracle" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Coiling+Oracle"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Deadeye Navigator" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Deadeye+Navigator"></div></div></td><td><div><div><img alt="Coiling Oracle" src="https://i.ormos.uk/01/69/01697972ceea82ab2ebf67a089fb9eb5a18ee2d1572c4a95aa900af0d88dc62b.jpg"></div></div></td></tr></tbody></table>
 
 See previous comment. (This is another favorite combo I've used myself.)
 
@@ -359,7 +359,7 @@ See previous comment. (This is another favorite combo I've used myself.)
 
 —Wes
 
-<table><tbody><tr><td><div><div><img alt="Nath of the Gilt-Leaf" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nath+of+the+Gilt-Leaf"></div></div></td><td><div><div><img alt="Sadistic Hypnotist" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sadistic+Hypnotist"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Nath of the Gilt-Leaf" src="https://i.ormos.uk/02/1e/021ecef06d56bd8a4b84b6c01e133ba4e76581ad5c991ae2f705d80f1969b943.jpg"></div></div></td><td><div><div><img alt="Sadistic Hypnotist" src="https://i.ormos.uk/82/8d/828d14a55cabc6370e755f05b9a706c050ff92e6d755ce1c1888bea2098e0256.jpg"></div></div></td></tr></tbody></table>
 
 Nobody really likes their entire hand to be discarded (exception: dredge players), so expect this combo to create a little friction. However, that's all it does. Limiting options isn't a surefire win, especially in Commander.
 
@@ -381,7 +381,7 @@ There was one more two-card combo shared, and it's another cute one:
 
 —Jack
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/de/7e/de7e2f9f490fae76626dddbd3e325e690d50f11d65cfe5b1854ab60b560583d8.jpg"></td><td><div><div><img alt="Rally the Righteous" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rally+the+Righteous"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/de/7e/de7e2f9f490fae76626dddbd3e325e690d50f11d65cfe5b1854ab60b560583d8.jpg"></td><td><div><div><img alt="Rally the Righteous" src="https://i.ormos.uk/3e/21/3e2102eee7899a76d5e94872c77ebfeb83b4c7bb1c896a5d34e16b3d6def08a3.jpg"></div></div></td></tr></tbody></table>
 
 No, it isn't too early at all. Next week, we'll have a few decks built around both Anax and Cymede as well as Polukranos, World Eater, as shared by you (just in time for the [*Duel Decks: Heroes vs. Monsters*](/en/articles/feature/2013/08-19-heroes-vs-monsters) release on Friday). We'll also have a kickass *Theros* preview we'll be devoted to using soon.
 

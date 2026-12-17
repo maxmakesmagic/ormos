@@ -44,7 +44,7 @@ archive_source:
   sha256: 736b433108409c031ea0878d4e847b1681b79284216947e20f7ded834d8e621e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/972.jpg)*Franck Canu vs. Konstantin Firsov*
+![](https://i.ormos.uk/97/cf/97cff9450dd26f0a076e52c822b2ab7f8677598fbf36bdf818d81fae376a474f.jpg)*Franck Canu vs. Konstantin Firsov*
 
 Both of these players only had two byes, but managed to defeat their third round opponents. They have each had some success on the European Grand Prix circuit this year, with a number of top 32 performances by Firsov and two top eights for Canu.
 
@@ -60,7 +60,7 @@ Konstantin didn't have an answer to the Dragon and had to watch as his Battlemag
 
 Canu did nothing except play a Galina's Knight, and Konstantin recast the Battlemage in an attempt to remove it. Franck responded with a Fact or Fiction, which again gave him four lands. The other card was an Absorb however, but with a Teferi's Moat in his hand Franck decided not to counter the Battlemage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/971.jpg)*Franck Canu*
+![](https://i.ormos.uk/9a/6f/9a6f7a44ae82015d6bc0c51c70afa3c53d677c5f58d09661b404994a4ecae52c.jpg)*Franck Canu*
 
 He did finally cast the Moat, naming green, and asking Konstantin whether he wanted to concede. Firsov politely declined, but with a green Moat in play he was sure to struggle, and he killed his own Battlemage with a Flametongue Kavu to get a creature that could attack into play.
 
@@ -80,7 +80,7 @@ Franck played a Galina's Knight on his second turn and Firsov replied with his F
 
 This break in the action gave Canu the chance to cast a Fact or Fiction while still on twenty life, although he was facing a Kavu Chameleon just summoned by Konstantin. The Chameleon reduced Franck to sixteen as he played a Meddling Mage to prevent any more of them from being summoned.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/973.jpg)*Konstantin Firsov*
+![](https://i.ormos.uk/23/b8/23b8d2903f09b64aae901ad7c9304fa542199ac47c6e82efc2890b57c7df3a4e.jpg)*Konstantin Firsov*
 
 Firsov brought Franck down to twelve, but was holding back on the other things in his hand - including a Thornscape Battlemage, as he was no doubt worried about Absorb. Canu found a Prison Barricade with a Fact or Fiction, but decided to take an Opt and two lands instead, despite the fact that the Barricade would have permitted him to double-block the Kavu and kill it.
 

@@ -101,7 +101,7 @@ B*etrayers of Kamigawa's* **Stir the Grave**, a reanimation spell found in Gadie
 
 If you look closely, the art contains references to *two* other *Champions of Kamigawa* legends.
 
-<figure class="card-frame"><a><img alt="Nighteyes the Desecrator" src="http://www.wizards.com/global/images/magic/general/Nighteyes_the_Desecrator.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Nighteyes the Desecrator" src="https://i.ormos.uk/21/2f/212fb952d9a70e1cb152dd6731664297d3dc01de5d56a3c793ab5be578c2da4f.jpg"></a></figure>
 
 The first is Nighteyes the Desecrator -- the "leveled-up" version of Nezumi Graverobber, also in Gadiel's deck (sideboarded). Nighteyes is the necromancer seen in the background raising all those zombies. 
 

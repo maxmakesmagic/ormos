@@ -210,7 +210,7 @@ Since I started writing this column, I've enjoyed the opportunities I've had to 
 
 ### Necropotence
 
-![Necropotence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
+![Necropotence](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)
 
 ![Necropotence](https://i.ormos.uk/8c/5e/8c5e67ee7159e250e159ca66ed40bb658dc52e8d6dfc97e8945eec5ec6aa6469.jpg)
 
@@ -230,7 +230,7 @@ Since I started writing this column, I've enjoyed the opportunities I've had to 
 
 ### Chaos Orb
 
-![Chaos Orb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chaos+Orb)
+![Chaos Orb](https://i.ormos.uk/01/47/01479a1b63732763305f91a728ea0e707439d62b6430698d83d823b1a8b11c2f.jpg)
 
 ![Chaos Orb](https://i.ormos.uk/7b/07/7b074c5b6087e7134974f5145bda9f8e1abbab2ec4e245fe9fb08d756eac2a9c.jpg)
 

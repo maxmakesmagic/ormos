@@ -76,7 +76,7 @@ To start out with, [Necropotence](https://web.archive.org/web/20131127000000/htt
 
 [Gravestorm](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravestorm) is another card-drawing enchantment with three black mana symbols. Although your opponent can exile cards from his or her graveyard to stop you from getting an extra card, it's likely that he or she won't have enough cards there to keep it up for long, especially early in the game. It's also nice that [Gravestorm](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravestorm)'s ability happens during your upkeep rather than your draw step, so it won't be affected by [Necropotence](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence). 
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Necropotence"></a></td><td><a href="https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravestorm"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gravestorm"></a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence"><img alt="" src="https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg"></a></td><td><a href="https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravestorm"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gravestorm"></a></td></tr></tbody></table>
 
   
 
@@ -167,7 +167,7 @@ As usual, however, there's a card for that. With [Mycosynth Lattice](https://web
 
 I'll also include a copy of [Realmwright](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Realmwright). It's not as effective as [Prismatic Omen](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Omen), but you can find it with [Worldly Tutor](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Tutor) if you need to. You do have to be careful here, since [Realmwright](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Realmwright) only allows you to choose one color of mana to produce. If you choose blue in order to get the mana, you'll need to have a [Stomping Ground](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground) in order to cast your win condition. 
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mycosynth+Lattice"></a></td><td><a href="https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Realmwright"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Realmwright"></a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice"><img alt="" src="https://i.ormos.uk/77/00/77005619e6a9b1fe21a56b52e20166e95dc11d4d6cc2dcef0a1df4e5182c95e3.jpg"></a></td><td><a href="https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Realmwright"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Realmwright"></a></td></tr></tbody></table>
 
   
 
@@ -284,9 +284,9 @@ Ready, Set, Combos
 
 Last week, I asked you all to send me suggestions of sets to work from for next week's article. The results are in, and they are far more varied than I anticipated. Make sure to tune in then to see which sets won the vote, and what crazy decks I decided to build from them. See ya!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131127000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131127000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20])
 
@@ -296,7 +296,7 @@ Last week, I asked you all to send me suggestions of sets to work from for next 
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Mike Cannon](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_mikecannon.jpg)**Mike Cannon**  
+![Mike Cannon](https://i.ormos.uk/ce/8a/ce8a700add8da987aef1b9803600770bb042b7f1e074e7444159aea1108732c1.jpg)**Mike Cannon**  
 [@MTGCannon](https://twitter.com/MTGCannon)  
 [Email Mike](https://web.archive.org/web/20131127000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Mike%20Cannon%1Aamp;amp;headline=[Devotion%20to%20Combos] "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131127000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Mike%20Cannon)  
 [From the Lab Archive](https://web.archive.org/web/20131127000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=FromtheLab%1Aamp;description=House%20of%20Cards)  

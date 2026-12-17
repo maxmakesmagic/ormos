@@ -50,7 +50,7 @@ Peter: played Worlds 4 times already (best finish 22nd), made top-8 at GP Copenh
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/976.jpg)
+![](https://i.ormos.uk/96/85/9685a8e1d3d1766288fe16a6b8f33c11748dd6fd2b94ff1eec232467cf80eac4.jpg)
 
 Stephane wins the toss and chooses to play. He starts with mountain and [Leonin Scimitar](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Scimitar).
 
@@ -62,7 +62,7 @@ Peter wants a turn 3 creature, so he builds an Alpha Myr. Stephane makes [Stalki
 
 Peter makes the first attempt to make a difference in lifetotals and attacks with the [Alpha Myr](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Myr). Stephane does nothing, because he thinks he can make better use of the [Goblin Replica](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica) with some mana untapped, so he goes to 18. In his next turn he just drops another land en passes turn.
 
-![Cathodion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cathodion)
+![Cathodion](https://i.ormos.uk/a1/f9/a1f9aef78d6df26a33eb6a12cdda716864948999cbfdbd8fa64eec64bd2e9671.jpg)
 
 Peter drops a [Myr Enforcer](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) the cheap way and attacks with [Cathodion](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion) and [Alpha Myr](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Myr). Stephane chooses to block the [Cathodion](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion) and, after damage on the stack, kills both his Replica and the [Myr Enforcer](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer).
 
@@ -112,7 +112,7 @@ Stephane wished he could play the [Triskelion](https://web.archive.org/web/20031
 
 And except for attacking for 2 with the Skyhunter, nothing happens indeed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/975.jpg)
+![](https://i.ormos.uk/84/71/8471541987914a1d5889e13acbb8b7eacecf1c1ea2b5d55ab7230dbd2407bbb6.jpg)
 
 Peter serves with [Cathodion](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion) and plays the Archers again after topdecking a forest. Stephane plays another land and sits behind his 6 lands and Skyhunter. He is not doing nothing, because the land played is [Stalking Stones](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Stones), so he might be able to activate it when he survives the next attack Peter has in store for him.
 
@@ -120,7 +120,7 @@ Peters Army serves for 5 and Stephane activates [Stalking Stones](https://web.ar
 
 Peter still has only 4 lands and gears up [Cathodion](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion). Myrs become tapped to add [Myr Enforcer](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) to the already impressive squad on Peters side. Achers and [Cathodion](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion) (6/6) attack. 
 
-![Stalking Stones](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stalking+Stones)
+![Stalking Stones](https://i.ormos.uk/b4/65/b46536d997d48a767e749e1f839ecc918360602283fd73b17d0822e5c6228755.jpg)
 
 [Stalking Stones](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Stones) and Trisk block the [Cathodion](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion) while Skyhunter takes care of the Archers. Stephane wants to use some of the [Triskelion](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) counters to shoot the Archers when damage is on the stack, but he gets reminded that the Archers are not to be touched by any artifacts. So when he understands his mistake, the [Triskelion](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) aims at some Myrs on Peters side.
 

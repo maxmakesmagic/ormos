@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Kev Walker's **[Wrath of God](https://web.archive.org/web/20040702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)** from the *Eighth Edition* set. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_599_pic1_en.jpg)
+![](https://i.ormos.uk/ca/6f/ca6f3412e08e1e29765bfe878843db62bce6ab678f5f084891f532991ecae483.jpg)
 
 [1024x768 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_WrathOfGod_1280x960.jpg)  
 [1024x768 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_WrathOfGod_1024x768.jpg)  

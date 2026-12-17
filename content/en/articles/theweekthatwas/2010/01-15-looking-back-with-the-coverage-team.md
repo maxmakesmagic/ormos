@@ -93,7 +93,7 @@ render_recovery:
 ---
 It is hard to believe that **Magic** is about to enter the a new decade of Pro Tour action. I still remember playing with my *Unlimited* Starter deck for ante like it was just yesterday. The latter half of the 90s made for an exciting Wild West era on the Pro Tour, but it really came into its own after the turn of the millennium with the emergence of Japan as a force to be reckoned with, the continued success of Jon Finkel, the juggernaut that was Kai Budde rattling off an unprecedented—and unlikely ever to be repeated—string of Top 8s and wins, and the debut of so many future Hall of Famers.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw73_proTourPlayers.jpg)  
+![](https://i.ormos.uk/ee/92/ee92239a0796a9bfa71511657370803a4c2957f1457f62ac1400842c6366b48c.jpg)  
 
 I sat down with some of the people who will be bringing you Pro Tour and Grand Prix coverage in the coming season to look back at the highlights of the last 10 years of the Pro Tour. Joining me at the table are my booth partner for the coming season, Rich Hagon; his countrymen Tim Willoughby; coverage Road Warrior Bill Stark; and the towering Nate Price. I have also chimed in with my take on many of the questions.
 
@@ -113,7 +113,7 @@ I sat down with some of the people who will be bringing you Pro Tour and Grand P
 
 **Nate:** Kai with Nassif second. Kai kinda goes without explanation. As for Nassif, he's just always been good. He started off being just a good deck designer in most people's minds. And then he started winning consistently, and he's never really stopped that.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw73_kaiNassif.jpg)  
+![](https://i.ormos.uk/1d/41/1d4133a1e375a9e694c70f3d13320e561bcd6414c89292352a99cc9e28740366.jpg)  
 
 **Bill:** I think you definitely need the addendum or it's just Kai. After Kai the list gets interesting. There are credible cases to be made for Kenji Tsumura and Shuhei Nakamura. You can also make a case for Tomoharu Saito, and even Jon Finkel. Let's not forget it was a decade in which he was great, then semi-retired (while still being great), then came back and as if by sheer will alone simply won a Pro Tour. That type of **Magic** power is a once-in-a-generation-type skill. Truthfully, there are so many different players you can make the argument for I'd be hard pressed to pick one. What I wouldn't be hard pressed to do is artfully dodge the question with this point: at the start of the decade, Japan was the laughingstock of the Pro Tour. Americans and Europeans hoped to play a Japanese player every round, knowing they were generally weaker opponents and would likely be easier wins. By the end of the decade, Japan was not only one of the most powerful **Magic** nations in the world, it had put up a stranglehold on the Player of the Year race and was home to the best active pros in the world (arguably in history). So I would say rather than player of the decade, I'd select country of the decade and it would be Japan by a wide margin.
 
@@ -123,7 +123,7 @@ I sat down with some of the people who will be bringing you Pro Tour and Grand P
 
 **Q: Best Pro Tour of the Decade? Best one you attended?** 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw73_chicago2003.jpg)
+![](https://i.ormos.uk/22/78/22782760b9a94c3a736ea088ce7dde8dfa7140187a55f24e6dee224406c3ec3c.jpg)
 
 **Bill:** I think the best Pro Tour of the decade has to be [Chicago 2003](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptchi03). Kai Budde, Jon Finkel, Eugene Harvey, Baby Huey, Nicolai Herzog, Bram Snepvangers—if you had to hand pick a Top 8 for a Pro Tour, I'm not sure you could come up with a roster that good on purpose. It was yet another Kai win, and that after he had to get through both Finkel and Jensen. Truly epic. As for the best one I attended, that's a tougher call. [Pro Tour–Honolulu 2009](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/pthon09/welcome) was absolutely beautiful, and I watched a friend and one of the guys I was living with on the island Top 8 (Belgium's Christoph Gregoir). [Kuala Lumpur](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkl08/welcome) was truly a unique event; Malaysia is this fascinating meeting ground of a dozen cultures, many of which most Pro Tour players aren't exposed to at home. For my money, however, it's just hard to beat the tropical paradise that is Hawaii.
 
@@ -137,13 +137,13 @@ But the winner for me has to be [Houston 2002](https://web.archive.org/web/20100
 
 The best PT I attended was actually my first on coverage, a controversial choice in [PT–London 2005](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptlon05/welcome). This was the weekend that a bomb attack threw on the city threw London into turmoil, and threatened to scupper the whole event. In actuality, the city rallied together well, and the weekend was capped for me by Tomi Walamies going straight from making Top 8 of the event to going and performing a stand-up comedy gig that evening, where almost the entire audience consisted of Pro Tour regulars. Suffice to say the hostess was entirely unprepared for this and, when she asked what **Magic** was, looked baffled to receive a core set starter winged at her through the crowd by one Randy Buehler!
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw73_kualaLumpurr.jpg)  
+![](https://i.ormos.uk/69/17/69175432efab702342df38eff7825af3e162223f03f6d0347da60e3f69f1220d.jpg)  
 
 **BDM:** *I agree with Bill on the Chicago part— just not on the season. For me the best Pro Tour of the decade has to be [Chicago 2000](https://web.archive.org/web/20100115000000/http://archive.wizards.com/sideboard/event.asp?event=PTCHI00). Just look at that Top 8. It is more than half made up of Hall of Famers, with Kai Budde, Kamiel Cornelissen, Rob Dougherty, Jon Finkel, and Zvi Mowshowitz. It could easily hit the 75% mark with Kibler's performance this past season catapulting him prominently into the discussion about the coming year's ballot.* 
 
 **Q: Most exciting Player of the Year Race?**
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw73_yuuya.jpg)
+![](https://i.ormos.uk/9d/f3/9df35b0754ff755fca44d7aa6bb8391d450bc19b5aa6acd35cfd533741ee9708.jpg)
 
 **Nate:** This year. It was neck and neck between Juza and Watanabe almost all year, and even then, it came down to a third player and the last round of the Swiss. You can't ask for any more than that in terms of tight. 
 
@@ -165,7 +165,7 @@ The best PT I attended was actually my first on coverage, a controversial choice
 
 **Bill:** That's a tough call, because so many players have delivered. Katsuhiro Mori took down [a Worlds title](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds05/welcome), then made the Top 8 [the following year](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/welcome). Sebastian Thaler has multiple Pro Tour Top 8s, and is generally regarded as a top German pro. Masashi Oiso is a National Champ, a probable Hall of Famer, and a Pro Tour star. The list goes on, but of the group, only Yuuya Watanabe ran off with a Player of the Year title. At [Worlds in 2007](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/welcome), when he took his Rookie of the Year title, I did an interview with him for the coverage. I asked him then what he planned on doing next. Without hesitation, he turned to his friend Tomoharu Saito, that year's Player of the Year, and said with a smile "Player of the Year!" At the time I thought it was a clever response, but the weight of that title and the race to get it is just such a grind. And yet here we were this past season, 24 months removed from that interview, and Yuuya's name was on top. It was incredible that he managed to pull it off in such a short span, and I think we have more (much more) to come from Mr. Watanabe.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw73_masashi.jpg)
+![](https://i.ormos.uk/ed/ad/edad3428e073bd2109df090f482b1c61678da4ec47585de0865002e8c7138a26.jpg)
 
 **Tim:** Masashi Oiso. He went from a single PT Top 8 to an utterly absurd number of Top 8s following his breakout year. While he may never have achieved the title of PT champion, Oiso gets my vote. 
 
@@ -197,7 +197,7 @@ The best PT I attended was actually my first on coverage, a controversial choice
 
 **Bill:** Affinity. Maybe Trix, but Affinity was just so dominant and across multiple formats. You could even draft sick Affinity decks in the Limited format. I also felt it was a big learning point for Wizards Ramp;D.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Protean+Hulk"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Disciple+of+the+Vault"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk"><img alt="" src="https://i.ormos.uk/71/de/71de820d3a8dc28aac4b05e72ac4421c317473ed2883e81f8c46ef17b0ccea12.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault"><img alt="" src="https://i.ormos.uk/67/ab/67ab66e332d265eb9cbd11644914bae0d358752d2fafeb292e93fcd3ce9ecb7f.jpg"></a></div></div></td></tr></tbody></table>
 
 **BDM:** *I would like to think my friendships with Billy Moreno and Steven Sadin don't color this vote too much, but the Billy-designed [Flash](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) / [Protean Hulk](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk) deck that was backed up by the [Counterbalance](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) / [Sensei's Divining Top](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) combo was one of the most robust decks I have ever had the opportunity to see in action. [Necro](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necro)Donate (Trix) and Affinity were both so persistent and pervasive in their respective formats that I have to give a nod to them as well.* 
 
@@ -205,7 +205,7 @@ The best PT I attended was actually my first on coverage, a controversial choice
 
 **Tim:**[Tooth and Nail](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) (or possibly [Tarmogoyf](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)). [Tooth and Nail](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) wasn't even given the dignity of being maligned when it first came out—it was at best ignored. Later though it flourished into being a card around which there was a whole deck built. When the namesake spell resolved, the game was forever changed. [Tarmogoyf](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Tooth and Nail](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) have more in common than being green in my mind ....
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tooth+and+Nail"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gifts+Ungiven"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail"><img alt="" src="https://i.ormos.uk/35/00/3500d372a667565b86d9cca1215bf0493eb404a7334f7a21a97f2e78c97890ea.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven"><img alt="" src="https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg"></a></div></div></td></tr></tbody></table>
 
 **Rich:** How about [Gifts Ungiven](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)? Yeah, I'll go with that, since that was a card that the Pros absolutely loved.
 
@@ -213,7 +213,7 @@ The best PT I attended was actually my first on coverage, a controversial choice
 
 **Nate:** This was the hardest question to answer. Due to the shifting formats, it's been really hard for me to pin down one card that I feel truly encapsulates the Pro Tour.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Psychatog"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tarmogoyf"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Psychatog"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf"><img alt="" src="https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg"></a></div></div></td></tr></tbody></table>
 
 **BDM:** *It is hard to argue with [Psychatog](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog), but [Tarmogoyf](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) is pretty convincing. It is played in every format it is legal in and is public enemy number one in some of the older formats to this day.* 
 
@@ -221,7 +221,7 @@ The best PT I attended was actually my first on coverage, a controversial choice
 
 **Nate:** Hah, I am so going to laughed at for this. It is commonly known amongst my friends that my motto when playing **Magic** has always been something along the lines of "Why win when I can not lose?". During Standard in the very beginning of the decade, I fell madly in love with an Adrian Sullivan creation known as Chevy Blue. It was not the best deck in the format by a long shot. That honor probably went to Fires. But Chevy Blue was designed specifically to beat Fires. It packed [Glacial Wall](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Wall) to stop the rampaging [Blastoderm](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm)s. It ran a countermagic suite. It drew a ton of cards with [Thieving Magpie](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie). It bounced permanents with [Temporal Adept](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Adept). I tried to find a decklist for you, but failed miserably. Needless to say, the deck did a lot of things I loved, and I loved it for that. If only it could find a way to win.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thieving+Magpie"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aladdin%27s+Ring"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Aladdin%27s+Ring"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie"><img alt="" src="https://i.ormos.uk/0d/b3/0db319309d088f3a3e1507cf8ad1608d37be51e6a87b34e39722f47cdd71f15d.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aladdin%27s+Ring"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Aladdin%27s+Ring"></a></div></div></td></tr></tbody></table>
 
 **Rich:** Any deck with fewer than 23 counterspells and more than one [Aladdin's Ring](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aladdin%27s+Ring) as a lone win condition is always a disappointment to me, so no.
 
@@ -235,7 +235,7 @@ The best PT I attended was actually my first on coverage, a controversial choice
 
 **Nate:** I'm going to say [Prague](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptpra06/welcome). I don't think I've ever heard as unanimously loved a PT stop as Prague. I sadly was not in attendance, but I guarantee that I will be at the next one, one way or another. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw73_hawaii.jpg)  
+![](https://i.ormos.uk/3f/bd/3fbdcd1fafbbe51e3ff6002c6b462f912093efab3ea7a48e7459a9024bb9f1d0.jpg)  
 
 **Bill:** Hawaii. I say we make it official: the Pro Tour returns to Honolulu every two or three years. When you go to Pro Tour–Honolulu you feel like you're putting one over on someone. Here you are in this island paradise, and you're what? Playing **Magic**? You didn't even have to pay a billion dollars to have the privilege of going? It just seems like the best practical joke on the world ever, and you see it reflected in the energy level of the players competing there.
 
@@ -267,7 +267,7 @@ The best PT I attended was actually my first on coverage, a controversial choice
 
 **Q: Control player of the decade?**
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw73_wafo.jpg)
+![](https://i.ormos.uk/03/fe/03fe0fdb344b7de75c95fb976b035a16caff7cbc967fbb0b39d2ff38f7c08fdb.jpg)
 
 **Tim:** There are few players on the Pro Tour that I associate more with playing control decks than Guillaume Wafo-Tapa. 
 
@@ -277,7 +277,7 @@ The best PT I attended was actually my first on coverage, a controversial choice
 
 **Q: Combo player of the decade?**
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw73_lsv.jpg)
+![](https://i.ormos.uk/04/a9/04a92035ef53a9d0f702dd0fb1d2e4d5ecbd065e8ef4f360627b96bbb15ba5b1.jpg)
 
 **Nate** *(answering for all three styles of play)***:** These questions are really hard to answer. This past decade hasn't really been one like the one before it where you have a guy like Dave Price or Dan Paskins, who play [Mountain](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s, even though something better might be available. The closest we've come to that recently was \[Paulo Vitor Damo da Rosa\] being intimately linked with Faeries. I guess if I had to choose a beatdown player, I'll go with Kibler, since he burst on the scene with the Red Zone and has kept the aggressive urge alive with his Zoo deck. The control player is probably Nassif, though I may just be jaded by his most recent performances. As for combo, I guess I'll go with LSV. His big breakout wins last year were both with combo decks, and they couldn't have been more different.
 
@@ -299,7 +299,7 @@ The best PT I attended was actually my first on coverage, a controversial choice
 
 **Q: Deck designer of the decade?**
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw73_goAnan.jpg)
+![](https://i.ormos.uk/aa/fe/aafe0d8a07692cb155c0011ab82018d4fee2a648cb03e041777fb05c309ca9c9.jpg)
 
 **Tim:** Ben Rubin. His hand in [the second coming of Kibler](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/welcome) was a pretty big deal, and on top of that I for one was a big fan of Super Grow, his extension of the ideas of Alan Comer's Miracle Grow deck, which with the addition of white became quite the beast in Extended.
 
@@ -311,4 +311,4 @@ The best PT I attended was actually my first on coverage, a controversial choice
 
 What are your answers to any of these questions? Head to the forums and share your thoughts about the Pro Tour in the past decade. The next decade of Pro Tour action will kick off in Oakland on February 13 with a [Grand Prix](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=grandprix/welcome), and the next weekend when San Diego plays host to the first [Pro Tour](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/protour) of the ... now what the heck are we going to call this decade?
 
-[![](http://wizards.com//mtg/images/daily/ads/WWK_ArticleBanner_Pre.jpg)](https://web.archive.org/web/20100115000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/worldwake)
+[![](https://i.ormos.uk/a9/4d/a94d970addf8a06940d62e6102b659280c5c0d1f6887810c418e59702b7861c0.jpg)](https://web.archive.org/web/20100115000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/worldwake)

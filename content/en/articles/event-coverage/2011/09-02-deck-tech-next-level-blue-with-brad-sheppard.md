@@ -57,7 +57,7 @@ The concept isn't new, as anyone who is familiar with the "Next Level," Previous
 
 What is new is Sheppard's willingness to run it through a format that pros nearly universally said was almost impossible to play control in. He's one of only a few control players still standing after Day One with a winning record in the format. Not counting the draft rounds, he has gone 6-1 in the first seven rounds of Modern.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/dtSheppard_Brad%20Sheppard.jpg)
+![](https://i.ormos.uk/17/07/17074555ff29ed9b440f800352cc9c209af0dcbe501b3ee63325698b79bf6390.jpg)
 
 *Brad Sheppard*
 

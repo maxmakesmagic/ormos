@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a896.jpg)
+![](https://i.ormos.uk/0e/52/0e529cf8477f45ddce6048fc6b233f2e9bbf5550ffa5b11bb2049f0fdc2ca999.jpg)
 
 Rob Dougherty, owner and proprietor of Your Move Games, has been successful in team events, winning a Pro Tour and a Grand Prix, but has been the bridesmaid in his single matches. He has handfuls of Pro Tour Top 4s and Grand Prix Top 8s around America, including Pro Tour - Osaka and Chicago 2000, but has never actually finished up first by himself. He's looking to change that today.
 
@@ -77,7 +77,7 @@ Dougherty 1 – Tsang 0
 
 Tsang sideboarded and shuffled like a madman, cramming an additional complete pile shuffle into less than ten seconds, beating the three-minute deadline with three seconds to spare. This earned a brief smatter of applause from Rob.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a891.jpg)
+![](https://i.ormos.uk/73/d0/73d0e25cb39c584192855642f36e0f20564efb8a1e80422d171e32f677114780.jpg)
 
 Gab looked at his hand and said confidently, "I'm gonna keep this one." Rob looked somewhat less certain, but kept as well. Gab laid the eternal first-turn [Careful Study](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study), dropping Reclamation and Roar; Rob matched that Study with his own, dropping Roar and Garden. They then spent their next turn casting their decks' poster-boy creatures: Gab cast Mongrel, while Dougherty cast [Werebear](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear).
 
@@ -123,7 +123,7 @@ It's shell game time. Who has business, and who's just faking?
 
 Rob now had two mana open: There were a few possibilities: 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a892.jpg)
+![](https://i.ormos.uk/33/b4/33b47992e6d846d29dde474690bb8740d2e823ef088c9815e667e6244eefd4ca.jpg)
 
 1.  Rob had [Wonder](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder), and did not attack for fear of [Moment's Peace](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace). Not likely, since he had Reclamation and could have sent the Fogs back into the library in preparation for an attack the next turn.
 2.  Rob had [Moment's Peace](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace), and was saving it to try to fake Gab out. Somewhat likely, but not worrisome, as Gab had two in the yard.

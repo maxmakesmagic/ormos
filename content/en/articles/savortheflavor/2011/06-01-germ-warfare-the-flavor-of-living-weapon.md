@@ -187,4 +187,4 @@ Jay, your eyes observe much. Keep them open. There's more about Melira to come l
 As a reminder, you can click the email link at the bottom of this article to send in *your* questions about who wins the war I mean, **Magic** flavor.
 
   
-[![](http://wizards.com//mtg/images/daily/features/Banner_NPHArticleFooter_MTGOGeneric.jpg)](https://web.archive.org/web/20110601000000/http://archive.wizards.com/Magic/Digital/MagicOnline.aspx)
+[![](https://i.ormos.uk/8c/63/8c63036f342a6044a23299ccfa468b0de0b85cce9a05ac75f8affaae57012a5a.jpg)](https://web.archive.org/web/20110601000000/http://archive.wizards.com/Magic/Digital/MagicOnline.aspx)

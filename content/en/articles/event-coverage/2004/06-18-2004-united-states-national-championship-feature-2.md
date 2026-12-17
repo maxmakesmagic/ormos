@@ -44,7 +44,7 @@ archive_source:
   sha256: 1955ec455057d56c190efa47aadac38afd8fbcaf99f86cc9b7176aff94a1c8a9
 render_recovery: []
 ---
-![Mitchell Tamblyn](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/mitch.jpg)
+![Mitchell Tamblyn](https://i.ormos.uk/8e/b4/8eb44f2baf60ba3099aeee660734d592a7f4a2f46605ba3ce73c21d97653a5ec.jpg)
 
 Mitchell Tamblyn is a seventeen-year-old Magic player from Phoenix, Arizona. He finished in the top 8 at Grand Prix: Oakland earlier this year, and came in 13th at Pro Tour: San Diego in May. He 3-0'd the first Constructed portion of Nationals this year, which, by his own estimation, is a miracle, since he considers himself a Limited Specialist.
 
@@ -82,7 +82,7 @@ Pack 1: [Chittering Rats](https://web.archive.org/web/20040618000000/https://gat
 
 Pack 2: **[Loxodon Mystic](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Mystic)**/ [Essence Drain](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain) / [Leonin Bola](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola)
 
-![Thought Courier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Courier)
+![Thought Courier](https://i.ormos.uk/73/f4/73f453ee8cf6aeaa1ef05901de51f5a6eb6bd53fbfceec875cf34e11d023ce7c.jpg)
 
 Pack 3: **[Leonin Battlemage](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Battlemage)**/ [Echoing Decay](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Decay) / [Pteron Ghost](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pteron+Ghost) / [Pulse of the Tangle](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Tangle)
 

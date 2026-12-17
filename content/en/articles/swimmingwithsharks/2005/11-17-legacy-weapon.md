@@ -78,7 +78,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](http://archive.wizards.com/global/images/mtgcom_daily_mf68_picMain_en.jpg)
+![](https://i.ormos.uk/d4/75/d47587caeaa83b9210e9c21a28e59c0e56519dbe3e3cc8a2b96e133ca14980f8.jpg)
 
 Jon Sonne -- a longtime Pro Player and already a Grand Prix Champion -- may have taken the top honors at [last week's big event](https://web.archive.org/web/20051117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpphi05/welcome) in Philadelphia, but the story for much of the Grand Prix was the surprising performance of Chris Pikula and his B/W homebrew deck. Eschewing a traditional archetype, Chris, an original member of Team Deadguy, not to mention the smiling face that greets players on Christopher Moeller's [Meddling Mage](https://web.archive.org/web/20051117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), has spent the last couple of years away from competitive **Magic**, putting his spellcraft aside in favor of "real life" concerns like marriage, family, and career.
 
@@ -231,7 +231,7 @@ Ultimately, Pikula's deck is a love affair between his highly successful Pikulap
 
 It was clear to Chris very quickly that the right color to splash into his "old school disruption" deck was White. This surprised many of his opponents, who expected maybe Green or Red splashes, but White seemed like the best compliment for exactly one reason: [Vindicate](https://web.archive.org/web/20051117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate).
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mf68_pic1_en.jpg)
+![](https://i.ormos.uk/99/2c/992cbf1c62e7f3510adeffcac823d3ce15e9b78c5deb3997ee91f6d0c24e76fb.jpg)
 
 Chris knew he wanted to play with [Sinkhole](https://web.archive.org/web/20051117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sinkhole), one of his favorite cards from long ago. In conjunction with [Wasteland](https://web.archive.org/web/20051117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland), Chris could punish bad mana bases and players who kept one or two land hands. [Vindicate](https://web.archive.org/web/20051117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) is a perfect compliment to the land destruction theme; as the cheapest [Desert Twister](https://web.archive.org/web/20051117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert+Twister) ever printed, [Vindicate](https://web.archive.org/web/20051117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) can play [Stone Rain](https://web.archive.org/web/20051117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) at the exact same mana cost. "I won tons of matches just by manascrew," Pikula recounts. "With a deck like this one, you've just got to expect that. A lot of the time an opponent can draw out of the disruption, the Hymns, but if you put him on one land, there is no way he is coming back."
 

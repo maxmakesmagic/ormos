@@ -67,7 +67,7 @@ render_recovery:
 
 **A:** From **"Evil" Mark Rosewater**, **Magic** head designer...of *evil*:
 
-![Evil Mark Rosewater](https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/authorpics/authorpic_EvilMarkRosewater.jpg)
+![Evil Mark Rosewater](https://i.ormos.uk/98/c3/98c350e2689fffbba97bb490fad9ad97ca9af9f2d4b2a812310e7164c8735881.jpg)
 
 Dear Drew,
 
@@ -501,7 +501,7 @@ I feel like giving you an honest answer is going to burst a bubble, so I'm going
 
  
 
-![Shield of the Oversoul](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+of+the+Oversoul)
+![Shield of the Oversoul](https://i.ormos.uk/34/09/3409ba6607915b6f5e2226e0306a7b011190362eba5be55f02b41a6451b17d2c.jpg)
 
 The release of *Shadowmoor* brings us [Shield of the Oversoul](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+the+Oversoul)—the first common card that can make a creature indestructible—and that's raising questions of what exactly being indestructible means.
 

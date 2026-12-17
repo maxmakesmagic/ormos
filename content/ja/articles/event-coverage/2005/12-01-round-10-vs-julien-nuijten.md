@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r10_fujita.jpg)*日本マジック史における最重要人物の一人、藤田 剛史*
+![](https://i.ormos.uk/20/df/20df892a3a4e2aa299bc9c622fc5bd12310553f77998135a4a8b13ea9e84f3a8.jpg)*日本マジック史における最重要人物の一人、藤田 剛史*
 
 年々歳々花相似たり、年々歳々人同じからず。
 
@@ -75,7 +75,7 @@ render_recovery:
 
 ### Game 1
 
-![Drooling Groodion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drooling+Groodion)
+![Drooling Groodion](https://i.ormos.uk/3d/31/3d31c0f916407b17bd45a8d0cd2150c28dcf894d103d5005e1816f5bb54df367.jpg)
 
 「ガンバッテー　ヨロシクー」
 
@@ -105,7 +105,7 @@ render_recovery:
 
 **Julien Nuijten 1-0 藤田 剛史**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r10_nuijten.jpg)*ジュリエン・ナウテンは素晴らしい勝負強さを見せた。*
+![](https://i.ormos.uk/56/a8/56a862ad316888fa3e39c8a42dc45da8f1ca4c634247c7e6f516e07661e831a2.jpg)*ジュリエン・ナウテンは素晴らしい勝負強さを見せた。*
 
 ### Game 2
 

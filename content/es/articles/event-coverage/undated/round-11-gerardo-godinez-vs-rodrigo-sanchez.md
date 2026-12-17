@@ -37,7 +37,7 @@ archive_source:
   sha256: 30fe47ac8f9cab4b749185f58533ed2709acd83c5bfb4e5937b7d27ba84ffe14
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/935a.jpg)*Rodrigo Sanchez contra Gerardo Godinez*
+![](https://i.ormos.uk/a5/eb/a5ebd24c84e8bec5b721ddd836e98cdc27333359983bbf35eae153d71b7d7783.jpg)*Rodrigo Sanchez contra Gerardo Godinez*
 
 La súper estrella mejicana, Gerardo Godinez, perdió un solo partido y quiere asegurarse un lugar en el Top 8, tratando de vencer al todavía invicto Rodrigo Sánhez, de Chile, que tiene 9 victorias y un empate.
 

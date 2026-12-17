@@ -91,7 +91,7 @@ As for the creatures to sacrifice, the best option I came up with was [Kira, Gre
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blightsteel%20Colossus)](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel%20Colossus)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kira,%20Great%20Glass-Spinner)](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kira,%20Great%20Glass-Spinner)
+[![](https://i.ormos.uk/a1/3c/a13cf4b6b246f393acc3dec8f7584c3d6bbec2e119b4de28dceeb432c03324e3.jpg)](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kira,%20Great%20Glass-Spinner)
 
 The deck definitely seemed like a good fit for a more controlling shell, so rather than aggressive legends like [Isamaru, Hound of Konda](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda), I decided to use [Gwafa Hazid, Profiteer](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gwafa+Hazid%2C+Profiteer). Gwafa can make your opponent's creatures ineffective for just two mana, and giving your opponent extra cards isn't as big a drawback in a deck that can end the game as quickly as this one can. Often, Gwafa can shut down whatever creature your opponent plays every turn, giving you plenty of time to put a [Blightsteel Colossus](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus) on the battlefield.
 
@@ -173,7 +173,7 @@ Pursuing similar cards, I found out that [Fertilid](https://web.archive.org/web/
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fertilid)](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertilid)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maralen%20of%20the%20Mornsong)](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maralen%20of%20the%20Mornsong)
+[![](https://i.ormos.uk/99/77/9977a76f4746b9fca7c0960ff6ab418fb159ba1248f0c3addd1c294936cb417f.jpg)](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maralen%20of%20the%20Mornsong)
 
 [Time of Need](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) is an easy way to find Ob Nixilis that fits within the deck's colors, and it can grab Maralen as well for the other half of the combo. To help you build up the six mana you need to cast the Demon more quickly, I've also included a number of mana-accelerating enchantments. [Wild Growth](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Growth) and [Utopia Sprawl](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utopia+Sprawl) can go to work as soon as turn two, and [Fertile Ground](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Ground) doesn't fall far behind, effectively costing just one mana when cast on an untapped land. Finally, [Hero's Downfall](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) can be used to get rid of any problematic creatures or Planeswalkers your opponent tries to kill you with.
 
@@ -238,7 +238,7 @@ The thing that turned me off this route was the fact that [Deep-Slumber Titan](h
 
 [Phytohydra](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phytohydra) was my next thought, due to its innate ability to turn damage into power. Finding a way to untap it each time proved problematic, so I decided to tackle the problem from the opposite side. [Cinderhaze Wretch](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinderhaze+Wretch) can already untap itself at the cost of adding a -1/-1 counter. Add in [Vigor](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor) and you have an infinite damage machine.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cinderhaze%20Wretch)](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinderhaze%20Wretch)
+[![](https://i.ormos.uk/8f/46/8f461699eae56c67129e7865b65db67a8b0ca2bb4ebccbf3b6bc769fd22b373e.jpg)](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinderhaze%20Wretch)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vigor)](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor)
 
@@ -246,7 +246,7 @@ Simply enchant [Cinderhaze Wretch](https://web.archive.org/web/20140730000000/ht
 
 Since all the combo pieces cost five and six mana, a number of acceleration spells will help get things moving along before your opponent overwhelms you. [Sakura-Tribe Elder](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), [Farseek](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), and [Nature's Lore](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Lore) can all get any color of mana you need thanks to the [Ravnica dual lands](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+[%22Return+to+Ravnica+Block%22]&type=+[%22Land%22]&text=+[pay]+[2]) and normal basics.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe%20Elder)](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe%20Elder)
+[![](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe%20Elder)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown%20Tomb)](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown%20Tomb)
 

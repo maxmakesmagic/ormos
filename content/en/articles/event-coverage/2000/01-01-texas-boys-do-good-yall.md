@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mason Peatross* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/872.jpg)
+![](https://i.ormos.uk/17/02/17026f85f067669e7a3c7ccdc426e9ed1d1a030aca3b0637d360c32d52eba13f.jpg)
 
 For as long as the Pro Tour has been around, it has been dominated by the Northern half and West Coast of America. Since George Baxter left the game, few Texan players have been able to establish a winning streak long enough to put Texas Magic on the map. On Day One of Pro Tour Los Angeles, things changed. Some notable Texan players came up with performances that beat the odds against them - David Williams, from Dallas; Bryan Hubble and Ben Romig from Houston, and Adrian Sayers, Jeff Clark, and Jonathan Pechon from Austin; all enter day two with a combined record of 35-7. 
 
@@ -54,7 +54,7 @@ David Williams is fairly well known among Pro Tour players and money drafters al
 
 Also at 5-2 we find Bryan Hubble. His only losses have come against players he's likely to see in a Texas area Pro Tour Qualifier - Ron Schubert from Oklahoma, and Jeff Clark from Austin. Bryan is a member of the mostly defunct AustiKnights, though I think it's more appropriate to say he's part of the global internet Magic community. Bryan can be very creative in his deck building strategies, as shown by his piloting of a mono-red deck to Day 2 of Pro Tour Chicago '00. Bryan has been in a solid position to make Day 3 before, though, and his luck didn't hold up. Hopefully, that will change soon. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/882.jpg)
+![](https://i.ormos.uk/1a/82/1a827469bc53a30017ebdff283d53443755c384f3eaa7dc1b4aa32ad1c9479de.jpg)
 
 Ben Romig, affectionately known as "the Giant" in Texas, both for his tall stature and big heart, finds himself comfortably at 6-1. Ben's single loss comes from a penalty. Ben bought new sleeves and then when deck checked, was had sleeves that were marked sufficiently enough for him to receive a penalty. Therefore, the one lost match. I doubt he had even looked at the sleeves, or noticed any kind of discernible pattern. Had he, he certainly would have changed sleeves. His preference is to "mise Pro Tours" by good play and good beats, not by any shenanigans. 
 

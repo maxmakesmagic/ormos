@@ -106,7 +106,7 @@ People who know this about me can choose their decks (and their strategy) accord
 
 Of course, this question only applies when you're not coordinating decks. What if your format allows deck coordination? On to the next question.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa159_picMain_en.jpg)
+![](https://i.ormos.uk/9f/1c/9f1c4c1c3a145393554f70a6a4274b3f15cb4e64b26959ea2185be5ac57c7420.jpg)
 
 **2) What is the right mix of aggression and control?** In duels, the classic question is: "who's the beatdown?" That means the better players understand who needs to put pressure on the opponent, and who needs to neutralize that pressure and establish control.
 
@@ -118,7 +118,7 @@ Now try two "control" decks. One (the one with more removal if you're facing cre
 
 Now let's go on to a question you should ask whether or not you know what your teammate is doing.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa159_pic1_en.jpg)*Watch for powerful sweepers that also offer flexibility* 
+![](https://i.ormos.uk/3c/d0/3cd07de58a187b645f1301f02f553caacfd32bcbfeab6a40c4f5a3440a8ccc87.jpg)*Watch for powerful sweepers that also offer flexibility* 
 
 **3) How much sweeping shall I put into the deck(s)?** Board-sweepers are not generally team-friendly cards. But you can find adjustable ones to lessen the pain for your teammate. My favorites are [Starstorm](https://web.archive.org/web/20050118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm), [Engineered Explosives](https://web.archive.org/web/20050118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives), and the almighty [Pernicious Deed](https://web.archive.org/web/20050118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed).
 

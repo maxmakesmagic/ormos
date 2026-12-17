@@ -71,4 +71,4 @@ Remember the symbol of Phyrexia? We mentioned in an [earlier Arcana](https://web
 
 Its head bears the mark of Phyrexia, and its staff has the circle-and-bar design as well. But of course, you don't have to be Phyrexian to order this artifact-hungry demon around. Just open a pack of *Ninth*. 
 
-![Yawgmoth Demon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth+Demon)
+![Yawgmoth Demon](https://i.ormos.uk/73/01/73018e6b4b1b6f0e805d42314744e05ac99702f21173373626842ba4c861e63b.jpg)

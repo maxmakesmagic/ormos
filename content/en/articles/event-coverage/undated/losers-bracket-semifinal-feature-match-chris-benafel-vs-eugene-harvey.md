@@ -37,7 +37,7 @@ archive_source:
   sha256: c3b04ae50043ebbd6cab7a9ca1befbe4ce6e347c1f429c6e95e70c86065de7b9
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/727.jpg)*Chris Benafel*
+![](https://i.ormos.uk/df/5c/df5c9e4a5eee98eb0b7bfd1781c83d468266d0125fe83d5b476286c59017ef07.jpg)*Chris Benafel*
 
 It's no secret that Chris Benafel enjoys playing the charismatic villain. He's rarely without his trademark smug look and knowing smile. Unfortunately for the good guys, his demeanor sits atop a strong Magic talent. A member of Pro Tour powerhouses Team AlphaBetaUnlimited.com, he's demonstrated his abilities time and again.
 
@@ -65,7 +65,7 @@ Harvey Bowled Benafel back down to three lands. Benafel responded in kind with a
 
 With things looking grim in the actual game, Benafel tried to shake Harvey's confidence, reminding him that he was up two games to one in his semifinal match, and that didn't seem to help him. Harvey took some small comfort in beating Benafel next turn.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/708.jpg)*Eugene Harvey*
+![](https://i.ormos.uk/85/76/857667f328f9f3b015e638208ae31fa40f4dd3a27651ee48c7e46acbedfa7834.jpg)*Eugene Harvey*
 
 Benafel's draws went right into the sewer in Game 4. A hand of six green cards and a Port is suicide no matter how you look at it. His six card hand was a step up, but still only had two lands in it. Harvey scowled at his hand, but it was apparently good enough to keep.
 

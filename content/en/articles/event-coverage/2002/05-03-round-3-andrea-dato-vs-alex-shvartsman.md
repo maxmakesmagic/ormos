@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a936.jpg)
+![](https://i.ormos.uk/f5/88/f588bd4d4df100e725ad312aca5cea79d4f9574f697b12e223238575b6719781.jpg)
 
 This Feature Match is the result of Mark Rosewater screwing up. He mistook Andrea Dato for his brother Federico, who made Top 4 at Pro Tour Rome, and was one of the main creators of the old High Tide deck. Shvartsman was not very happy with his deck, and mentioned how awful it was many times during shuffling.
 
@@ -67,7 +67,7 @@ Dato- 1 Shvartsman- 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a935.jpg)
+![](https://i.ormos.uk/69/00/690027fcc1cd8583b2f4ae1d274f50c13a401cc9798b110eae5b2a158f518526.jpg)
 
 Shvartsman started off with a second turn [Filthy Cur](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filthy+Cur), and enchanted it up with [Crackling Club](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Club), joking "Have you ever seen a better draw? Smash! I'll forget to play a land too!" Shvartsman did find a third land on the following turn. Dato summoned [Pilgrim of Virtue](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim+of+Virtue) to stop the beats, but Shvartsman used [Sonic Seizure](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sonic+Seizure) to take it out of the way, randomly discarding [Skeletal Scrying](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeletal+Scrying). [Aven Cloudchaser](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Cloudchaser) came into play and destroyed the Club, and Shvartsman brought out [Longhorn Firebeast](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longhorn+Firebeast), which hit the graveyard as Dato took five points of damage. The Cloudchaser attacked for two, and Dato fortified the ground with a [Beloved Chaplain](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beloved+Chaplain), and enchanted it with [Strength of Isolation](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+of+Isolation). Shvartsman summoned another Firebeast, which hit play. [Organ Grinder](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Organ+Grinder) would have given Shvartsman a way to win around the Chaplain, but Dato was waiting with [Syncopate](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate). [Cephalid Scout](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Scout) followed up, and was joined by [Amugaba](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amugaba). Shvartsman simply responded with "Death is coming." Indeed, that was quite accurate.
 

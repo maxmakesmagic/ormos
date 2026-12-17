@@ -2341,7 +2341,7 @@ When Pro Tour-Los Angeles rolls around ([on its new date](/en/articles/event-cov
 
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/gpmin05/b27.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Yurchick, left, advanced to the semifinals in Minneapolis.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e0/98/e09875901dd7e3c616baa2332b076f7b35d6aad7685858346e81d398b630b604.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Yurchick, left, advanced to the semifinals in Minneapolis.</td>&#10;    </tr>&#10;  </tbody></table>
 
 When I asked Adam what led him to play with the deck this season he explained, “I went to PT Philadelphia and played some 4 color monstrosity, which "underperformed," to say the least, so I decided that for the PTQs I would run a consistent yet powerful deck, so WW was the obvious choice. Although it seems to be nothing but random dudes and combat tricks, it is rich in synergy with its own cards, while at the same time it provides answers to many of the problem cards and decks in the format.”
 

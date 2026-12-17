@@ -60,7 +60,7 @@ Garcia laid a second [Treetop Village](https://web.archive.org/web/2002113000000
 
 Garcia 1-0 Romão
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
 Game 2 started badly for Garcia. He mulliganed and then stuck at two land. He summoned a Bird of Paradise that Romão let onto the table. An end of turn [Fact or Fiction](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) couldn't have looked good for Garcia as he was forced to split it [Diabolic Edict](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Edict), [Diabolic Edict](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Edict), or [Counterspell](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) and two land. Romão already had an Edict so he took the second pile, then [Duress](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)ed away a deed and killed the bird in his turn.
 
@@ -70,7 +70,7 @@ A 4th Edict from Romão disposed of a second Elder and in the same end of turn s
 
 Garcia 1-1 Romão
 
-![Upheaval](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upheaval)
+![Upheaval](https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg)
 
 Garcia opened again with [Cabal Therapy](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy), naming [Counterspell](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) this time and missing as Romão was holding land and card drawing in the form of two [Deep Analysis](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), [Brainstorm](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and [Accumulated Knowledge](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge). He followed with a [Duress](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) and Bird of Paradise while Romão cast the knowledge.
 

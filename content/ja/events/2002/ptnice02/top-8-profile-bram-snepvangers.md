@@ -51,7 +51,7 @@ archive_source:
   sha256: a3c923825525321567a974e015a30eb9c6ebee4cb7529f78a28d9a5cd4f5aa93
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a726.jpg)
+![](https://i.ormos.uk/a5/50/a550b6590a66b465abcaa170f265056a2c5f1d50c1440250fade315f7cf380a2.jpg)
 
 Snepvangers にとって、待ちに待った瞬間がとうとうやってきた。彼がツアー常連となってから幾年もの月日が過ぎ、今では 4 度ものグランプリ Top 8 入賞という勲章が彼の戦歴に輝いている。『最後のクイーンメリー』であるPT LA 2001 で 10 位入賞を果たした経験こそあるものの、いまだにツアー本戦での決勝ラウンド進出経験がなかったのだ。
 

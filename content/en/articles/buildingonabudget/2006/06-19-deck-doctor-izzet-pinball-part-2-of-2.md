@@ -227,7 +227,7 @@ Although it's sometimes frustrating to lose to Jitte, my deck definitely had way
 
 **Game #2: Omchizen (Enchantress)**
 
-![Enchantress's Presence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enchantress%27s+Presence)
+![Enchantress's Presence](https://i.ormos.uk/91/10/9110f7435aecd095a6a8d4fa95145810c4c5a9468dad97228a49da84c059b6ad.jpg)
 
 Omchizen drops a quick [Enchantress's Presence](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enchantress%27s+Presence), followed with [Heartbeat of Spring](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring) and [Loxodon Warhammer](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer). I draw double [Gelectrode](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode), and kill every creature I see, untapping the [Gelectrode](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode)s multiple times with [Twiddle](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twiddle) and [Dream's Grip](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream%27s+Grip). With two [Gelectrode](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode)s on the board, one [Twiddle](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twiddle) equals five points of damage (the initial two shots, plus the two untap triggers from playing an instant, plus the untap from [Twiddle](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twiddle) itself). Omchizen is unable to get an offense going, and I get Niv-Mizzet enchanted with [Curiosity](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curiosity) for the instant win.
 
@@ -331,7 +331,7 @@ I bait a pair of [Absorb](https://web.archive.org/web/20060619000000/http://gath
 
 *4-3*
 
-![Thieving Magpie](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thieving+Magpie)
+![Thieving Magpie](https://i.ormos.uk/0d/b3/0db319309d088f3a3e1507cf8ad1608d37be51e6a87b34e39722f47cdd71f15d.jpg)
 
 Right about here is where part one of Pinball went live on **magicthegathering.com**. I received quite a few suggestions for the deck, and made a few changes to the deck based on reader feedback.
 
@@ -478,7 +478,7 @@ Time for one last change to the deck. Although one of the reasons I ran [Twiddle
 
 **Game #13: Last Tragic Hero (Draw-Go)**
 
-![Sword of Light and Shadow](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sword+of+Light+and+Shadow)
+![Sword of Light and Shadow](https://i.ormos.uk/18/02/18022ea44d71d268a21858e8e6dd0f3f34512207c41660c6d1c7ab7e3f913ad1.jpg)
 
 Last Tragic Hero gets down [Isochron Scepter](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) with [Fire // Ice](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+%2F%2F+Ice), proceeds to draw a half-dozen cards with Ice, [Boomerang](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang)s a bunch of my lands, drops and flips Erayo, and then beats me to death with a second Erayo, [Sword of Light and Shadow](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Light+and+Shadow), and multiple [Stalking Stones](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Stones). Due to mana denial and the [Fire // Ice](https://web.archive.org/web/20060619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+%2F%2F+Ice) on the Scepter, I was never really in this game at all. Maybe the deck could use a bounce spell or two, for board positions such as these?
 

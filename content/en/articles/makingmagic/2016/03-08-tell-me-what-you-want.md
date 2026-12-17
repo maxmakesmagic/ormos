@@ -171,11 +171,11 @@ Sometimes it's not a whole mechanic they want back but just a single card. Here 
 
 *   **Counterspell**—Lightning Bolt came back in *Magic 2010*, and ever since some players have held out hope that another early staple of *Magic* could return to Standard.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
+[![](https://i.ormos.uk/be/e2/bee221747817537867b2c0273a776d682d82a6f07225ffe9b67fb36bcd98107b.jpg)](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
 
 *   **Lightning Bolt**—Hey, we brought it back once.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 *   **Storm Crow**—It's a *Magic* in-joke. Take any Chuck Norris joke and replace Chuck Norris with [Storm Crow](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Crow) and you'll get the gist. Due to its odd popularity, it's a common reprint request.
 
@@ -187,7 +187,7 @@ Sometimes it's not a whole mechanic they want back but just a single card. Here 
 
 *   **Doubling Season**—Many players love tokens. Many players love counters. Many players love doubling (bless their hearts). This card is a frequent request.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubling+Season)](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season)
+[![](https://i.ormos.uk/39/cc/39cca2638332fd2a719fb948c9ac8a42f0266046eeebb822628a6057f6cf736e.jpg)](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season)
 
 *   **Modern-relevant cards**—Modern has been growing, making it harder to find certain cards popular in the format. So whenever a set steers close in flavor to any of these cards (such as [Inquisition of Kozilek](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), as exemplified with the release of the Kozilek-centered *Oath of the Gatewatch*), players flock to my social media accounts asking for us to bring the card in question back.
 *   **Powerful planeswalker cards**—Is Liliana in the story? How about a return of [Liliana of the Veil](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil)? Yes, there's a connection between the last category and this one.

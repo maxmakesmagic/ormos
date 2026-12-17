@@ -89,7 +89,7 @@ render_recovery:
   - Centaur Garden
   occurrences: 78
 ---
-![](https://www.wizards.com/sideboard/images/gplon02/937.jpg)
+![](https://i.ormos.uk/80/08/80081604c453a74069f5b62e80ee579510c61243dff21d43125a41a7ea27bcec.jpg)
 
 It’s day two and both these players are in with a definite shot of the ever-elusive top 8. John Larkin, hot off a brilliant performance at Worlds, is playing UB Braids, the deck that did him so well in Sydney. Rob Dougherty, former owner of YMG, is playing Quiet Speculation, the most common deck in the field.
 
@@ -107,7 +107,7 @@ Rob boards: -4 Mental Notes, -2 Wonder, -1 Roar, +3 Squirrel Nest, +1 Bearscape,
 
 John boards: -3 Aether Burst, +3 Sickening Dreams
 
-![](https://www.wizards.com/sideboard/images/gplon02/938.jpg) Rob played first and again mulliganed. His second hand was poor but he kept it nonetheless (3 Island, Forest, ‘walla, Squirrel Nest). John yet again kept his starting seven of 2 Swamp, Tainted Isle, Mesmeric Fiend, Shade, Braids, and Finkel.
+![](https://i.ormos.uk/c3/af/c3af9cfbc90f80a4a72e57cb048a5f404838ced02ec84f617e4d5fb05fa59085.jpg) Rob played first and again mulliganed. His second hand was poor but he kept it nonetheless (3 Island, Forest, ‘walla, Squirrel Nest). John yet again kept his starting seven of 2 Swamp, Tainted Isle, Mesmeric Fiend, Shade, Braids, and Finkel.
 
 ‘Walla busted out into the open and ripped into John like there’s no tomorrow, pumping twice as Rob went for the extra damage as he couldn’t cast anything because John had stripped away the Nest with his turn two Fiend. Finkel hit the board but Rob had the answer, Wild Mongrel.
 
@@ -125,7 +125,7 @@ Both players seemed content with their hands and the game got under way without 
 
 John Aether Bursted a newly created Squirrel and Edicted away the Werebear, but Rob calmly answered with a Mongrel, which then got Faceless Butchered. Finkel nips in for a cheeky one point of damage. The game was going to last a very long time, as the Irishman’s card advantage was bogged down by Dougherty’s Squirrels. The game continued for a little while with both players adding nothing of any real relevance to the board.
 
-![](https://www.wizards.com/sideboard/images/gplon02/939.jpg) Rob had five land, one of which was enchanted by a Squirrel Nest, a ‘walla, another Werebear and his army of Squirrels was three strong. John had six land, a Shade, a Butcher (hiding a Mongrel) and a Finkel. John had the card advantage leading four cards in hand to Rob’s three. Rob had three cards in his graveyard, so was still far from achieving threshold, but one of them was a Grizzly Fate; John had an Edict in his graveyard.
+![](https://i.ormos.uk/db/13/db132663239db17b04494154c1e1c4cc16bd60284470ad343d3977161efa7a57.jpg) Rob had five land, one of which was enchanted by a Squirrel Nest, a ‘walla, another Werebear and his army of Squirrels was three strong. John had six land, a Shade, a Butcher (hiding a Mongrel) and a Finkel. John had the card advantage leading four cards in hand to Rob’s three. Rob had three cards in his graveyard, so was still far from achieving threshold, but one of them was a Grizzly Fate; John had an Edict in his graveyard.
 
 Rob cast a Careful Study, discarding an Island and an Envelop, signalling a strong hand. This brought him much closer to threshold, he was only a card away. He attacked with what was obviously a sacrificial Rootwala, and John refused to kill it and takes one. Rob then made a second Squirrel Nest, tilting the game dramatically in his favour.
 

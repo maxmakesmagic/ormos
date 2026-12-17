@@ -117,7 +117,7 @@ Back in May, **Terry Soh** joined an exclusive club that includes Olle Rade, Dar
 
 **Soh**: The gold cards are exciting. It feels like a different take on *Invasion* block.
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 ***BDM:** What kind of impact will Ravnica have on Pro Tour-Los Angeles?*
 

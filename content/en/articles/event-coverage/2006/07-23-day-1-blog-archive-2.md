@@ -126,7 +126,7 @@ render_recovery:
 ## Saturday, July 22: 10:18 a.m. - "I love the sound of sealed deck in the morning…"
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/crowd.jpg)
+![](https://i.ormos.uk/a9/c4/a9c459772e2927b02c64eb7fabf86d60f85bd99a6783a7bb956ac274e9d7ad08.jpg)
 
 The Grand Prix circuit offers a lot of different things for different players. There is the lure of points and prizes, with the former being sufficient to lure the likes of Olivier Ruel and Pierre Canali away from their own national championship, looking to level up and stay ahead in the Player of the Year race. There is the potential for travel. Players don't need a great excuse to take a weekend break in an unfamiliar city when there are Grand Prixs around, and the chances are that there will always be someone to go out with of an evening as such big affairs.
 
@@ -142,7 +142,7 @@ Luckily at a 538 player Grand Prix, there is no lack of stories.
 
 Frank Karsten has, in the space of the last block, become legend when it comes to taking the art that is sealed deck building, and turning it into a science. Watching his deckbuilding process, there is evidence of a routine that does a pretty good job of taking one of the most complicated sealed deck formats ever, and putting all the useful information in an order where difficult decisions can be made more quickly, easily, and with a better chance of success.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/karsten1.jpg)*Frank Karsten, right, builds his deck*
+![](https://i.ormos.uk/b1/dd/b1dd70d834f89805b6fe0fe05da94d51fdb93a2c552e0c45f08d005934ce8a93.jpg)*Frank Karsten, right, builds his deck*
 
 Karsten's 75 cards quickly got cut down by 15 or so, as in the process of laying out all his different colours and guilds the cards too weak to ever make the cut got turned face down and put into a pile indicating that they would sit on the bench for this GP.
 
@@ -162,7 +162,7 @@ Karsten was ready to roll, and had a whole 3 byes in which to relax, safe in the
 
 Hello, this is Craig Jones here.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/jones.jpg)*No time for love, Dr. Jones*
+![](https://i.ormos.uk/02/08/0208c4a65e65af8f2a1415863eaf71b4e643d47b9f0372b57f29b629680a6c2e.jpg)*No time for love, Dr. Jones*
 
 No, I haven't returned to do the sideboard coverage. Today that's in the capable hands of Tim Willoughby. Instead we're going to try something new and try and get some coverage up through the eyes of a player. That would be me.
 
@@ -180,7 +180,7 @@ Unfortunately you've got me, so let's cross our fingers and hope this lasts furt
 
 Deck construction over, and while the masses that have travelled to Malmö have games to play, Olivier Ruel has a box of *Coldsnap* and a hankering to spend his hard earned byes on getting in a little practice with the new format.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/ruel1.jpg)*Oli's a drafter*
+![](https://i.ormos.uk/f8/fa/f8fa0bb7165ea72324cb06f33a462dc3e9df63bef4b939a47e8f95430056762e.jpg)*Oli's a drafter*
 
 With a cheeky smile and a box waved high above his head, he didn't have a lot of trouble rounding up such 3-bye luminaries as Julien Nujiten, and countrymen Pierre Canali and Raphael Levy. Even as he was busy being smashed by a mono-white deck in the hands of Levy, he noted that he really liked drafting the final set of *Ice Age* block, and expected to continue to do so right up until everyone else worked out how it was put together.
 
@@ -305,7 +305,7 @@ Ready,
 
 Ouch *Ravnica* is hard.
 
-![Glare of Subdual](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glare+of+Subdual)
+![Glare of Subdual](https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg)
 
 The obvious thing to notice is the [Glare of Subdual](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual). That was reason to pump the fist. After the Glare it gets a little tricky. [Three Dreams](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Three+Dreams) is also a nice rare in that it provides both tutoring and card drawing. I thought that would make a good starting point. There is also a solid backbone of green creatures to build upon.
 
@@ -429,7 +429,7 @@ Join me later anyway. Providing I have time I'll try to provide a summary of eac
 
 With the first three rounds out of the way, it is time for the Pros to enter the fray, with their 3 byes all used up.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/mucha.jpg)*Eddy Mucha - the face of things to come?*
+![](https://i.ormos.uk/cd/e3/cde37ea827f40cdff5ab6a35b3e22e59ff7dddc2db384ef7e4eeadabf57712f8.jpg)*Eddy Mucha - the face of things to come?*
 
 The top tables just got a whole lot busier.
 
@@ -445,7 +445,7 @@ Could we have another Julien Nujiten or Cole Swannock on our hands?
 
 ## Saturday, July 22: 3:16 p.m. - Tap-dancing
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/soh.jpg)*The Evil Terry Soh*
+![](https://i.ormos.uk/48/82/48823435cee11a8a0b9d23b89b0f44f65f593a5aefaa2ff25152f72ade48081d.jpg)*The Evil Terry Soh*
 
 After 3 rounds on the bench, it was with some eagerness that Pierre Canali sat down against Craig Jones for his first match of the day. Nobody wants to have to play against a Pro Tour top eighter for the first round of the tournament, but given that both Pierre and Craig are more known for their constructed play, it could have been a lot worse.
 
@@ -471,7 +471,7 @@ Wessel Oomens came over, and Pierre bemoaned his luck.
 
 'He topdecked the [Lightning Helix](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)!' declared the Frenchman, in reference to Craig's famous $15,000 topdeck that had taken him to the finals of the Pro Tour.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/canali.jpg)*Pierre Canali*
+![](https://i.ormos.uk/71/0b/710bc15abe3b261166a7cd6b0a37256673f9a3452dc75977e14a816e79bfda69.jpg)*Pierre Canali*
 
 Craig Jones wins game 1.
 
@@ -495,7 +495,7 @@ Canali wiped some sweat from his brow. This wasn't the way it was meant to go.
 
 The next turn Canali was forced to block the Streetbreaker with his Entrancer, and it was with a look of glee that he surveyed the cards on their way to the bin. No Glare, but a [Patagia Viper](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patagia+Viper) was one less threat to worry about. When a [Fiery Conclusion](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Conclusion) then took the Wurm out of the equation, the board suddenly looked much better for the Frenchman. The last Wurm on the board wins.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/jones2.jpg)*Craig Jones*
+![](https://i.ormos.uk/d2/52/d2529c635570293ce8e0f3ff9f58a88e6a3dc51246149447126d3f752bae7f02.jpg)*Craig Jones*
 
 It was at this point that Craig played out his [Glare of Subdual](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual), eliciting a sigh from Canali who had worked so hard to get the board back to relative parity. With a [Siege Wurm](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm) and an [Aquastrand Spider](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquastrand+Spider) against [Silhana Ledgewalker](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhana+Ledgewalker) and [Nightguard Patrol](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightguard+Patrol), Canali would normally have been way ahead.
 
@@ -550,7 +550,7 @@ Olivier Ruel"
 
 ## Saturday, July 22: 5:20 p.m. - Round 7 - Tearing it up with the Pros!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/anton.jpg)*Anton Jonsson*
+![](https://i.ormos.uk/96/ef/96efd7a475894663381309d4f453b2851af525be093395605a3d6e9ba90c4991.jpg)*Anton Jonsson*
 
 Sometimes, picking feature matches can be a little tricky. You can't feature the same players round after round, and some players aren't necessarily the most entertaining or whathaveyou. Sometimes though, it is just too easy.
 
@@ -596,7 +596,7 @@ A [Disembowel](https://web.archive.org/web/20060723000000/https://gatherer.wizar
 
 Anton was back in defence mode. Each player had plenty of lands to work with now, but was running out of cards. Stinky plinked in, and Anton used a [Putrefy](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) to clear the way for a big swing back.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/johan.jpg)*Johan Sadeghpour*
+![](https://i.ormos.uk/7c/90/7c90ed9b37f460000632b5df320caa0daf6156f30f7337cd24a37384e2f9c1c4.jpg)*Johan Sadeghpour*
 
 Johan continued to plink, before filling the ground with a [Sporeback Troll](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sporeback+Troll) and a couple of Saprolings thanks to Fists of the Ironwood. Two Thirds of Raphael Levy sat back on defence for Sadeghpour.
 
@@ -620,7 +620,7 @@ This was interesting. He [Castigate](https://web.archive.org/web/20060723000000/
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/jones3.jpg)*The Professor*
+![](https://i.ormos.uk/ee/1a/ee1a7dde8bd6781c9bf5f66505397201170ef5ccd8c3f889dda423f9eabfe1be.jpg)*The Professor*
 
 At one point it looked like I might actually win a game without casting silly broken enchantment. [Helium Squirter](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helium+Squirter) plus [Bramble Elemental](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramble+Elemental) (with a counter) plus [Ghor-Clan Savage](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Savage) (with more than one counter) equals a lot of flying fatties. Unfortunately they all cost 5 mana, which meant Punishment was rather brutal. So yes, I had to win with the Glare.
 
@@ -658,7 +658,7 @@ First loss, but can't really complain. I think I would be fairly happy to end up
 
 The last round of the first day of a GP is always pretty tense. With only 64 players making it through to draft on Sunday, it is inevitable that there will be some big names on the bubble, having to play to ensure their place among those final few as the field gets cut significantly.
 
-![Last Gasp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+Gasp)
+![Last Gasp](https://i.ormos.uk/5f/f9/5ff941f0e8d153a90b0c72e2c3546ad53e9a3aa478e51cc1601de1be1d041392.jpg)
 
 Going into the round, there were 50 players already on 6 or more wins. The result of 6-2 that had been bandied around at the start of the day suddenly seemed pretty optimistic. Those players on less than 18 points going into the round had to win, and then get pretty lucky on tiebreakers to say the least.
 
@@ -987,7 +987,7 @@ The win was great as it means I almost certainly get to play in my first ever Li
 
 ID.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/jones4.jpg)*Craig Jones makes day 2!*
+![](https://i.ormos.uk/51/bb/51bb505433c8d579e1c1c2ca772970e0437b8e8f0f9f798ccd8f97404c592840.jpg)*Craig Jones makes day 2!*
 
 Sorry, I was a wuss.
 

@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-[![](http://wizards.com//mtg/images/daily/sf/sf60_nameGoto1.jpg)](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/60)
+[![](https://i.ormos.uk/66/5d/665dea9d62fa0b56f866b26dae1cdd18b741e35d0882300bfe973a9c4e28e288.jpg)](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/60)
 
 Welcome back to my Serious Fun year(ish) in review! Prompted by my impending retirement from the column (as announced [last week](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/61)) and by the observation of a co-worker that my article titles are completely useless as far as, you know, actually telling you what any given article is about, I'm going through all the articles I've written during my run on the column and describing them so you stand half a chance of finding the one you're looking for when you want to read about, say, the time I won with [Mayael's Aria](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mayael%27s+Aria).
 
@@ -90,7 +90,7 @@ Welcome back to my Serious Fun year(ish) in review! Prompted by my impending ret
 [**Deckbuilders, Start Your Engines**](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/25)  
 *Deck Building*
 
-![](http://wizards.com//mtg/images/daily/sf/sf26_hiddenDuelist.jpg)
+![](https://i.ormos.uk/dd/79/dd790b21416a008dd8a396537eee5049bad91261425c08555c1298cda7faec4a.jpg)
 
 I was excited about the release of *Conflux* but hadn't had time to finish new decks, much less play any games with them. Instead, I went through the set and riffed on the cards that I was excited about. A couple of the deck sketches in this article showed up in later articles, including the [Skyward Eye Prophets](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyward+Eye+Prophets) / [Coiling Oracle](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle) deck and the [Mesa Enchantress](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesa+Enchantress) / [Sigil of the Empty Throne](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+the+Empty+Throne) deck.
 
@@ -106,7 +106,7 @@ After musing on the weird old days when people built decks entirely without the 
 
 When I described the format that would later be called "Respawn **Magic**" in my article [Second Helpings](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/17), I thought it mainly as a crazy story from the past—one long, ridiculous game in which dead players shuffled back up and came in again. For whatever reason, it didn't occur to me to actually play it again. But when I started hearing from people who had tried it and had a great time, I decided to resurrect it (heh). And while I don't often have enough time in a chunk to really make it worth it, I don't think there's a better way to pack a day of **Magic** full to bursting with multiplayer madness. If you've never Respawned, I highly recommend trying it out!
 
-![](http://wizards.com//mtg/images/daily/sf/sf28_voteforBlood.jpg)
+![](https://i.ormos.uk/7d/d3/7dd397c1dedb628682b98f68bab7895752740b27dc5bcc91aca68b4b4c7863cc.jpg)
 
 [**Politics as Usual**](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/28)  
 *Social*
@@ -124,7 +124,7 @@ Fortunately, I didn't have to come up with this philosophy from scratch; Mark Ro
 
 Thus was born The Timmy Manifesto, in which I stated in no uncertain terms what I feel this column is all about. And, as I hope I made clear in the Manifesto, Timmy isn't just the people at the multiplayer table. Timmy is anybody, from the kitchen table to the Pro Tour, who always remembers why we're here: for love of the game.
 
-![](http://wizards.com//mtg/images/daily/sf/sf29_kellyAsTimmy.jpg)  
+![](https://i.ormos.uk/98/7f/987f2e85146453eb3952ef19cf799cd8f25a06296e5e11e91118a916d97435ef.jpg)  
 
 [**The Legend of Malfegor**](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/30)  
 *Guest Author* (Gregory Marques)  
@@ -148,7 +148,7 @@ Having noticed a recurring theme in my email inbox—people choosing their forma
 
 For Nicol Bolas Week, I decided to write about what a certain legendary dragon planeswalker does best: win. Because I wasn't entirely comfortable talking raw strategy in my own voice, and because I thought it would be fun, I wrote the bulk of the article as Nicol Bolas himself. Before submitting this article, I ran my take on the elder dragon past the Creative Team, the final word on all things Bolas. They helped me hit the right tone, explaining that Bolas doesn't bluff, cajole, or gloat—he just takes—although when all was said and done, they noted that I had still made him perhaps a little too nice.
 
-![](http://wizards.com//mtg/images/daily/sf/sf33_cross1.jpg)  
+![](https://i.ormos.uk/ad/5b/ad5b526f68ffe63d09e09cdd0185f9487d7493fb8376d9deb6e3d8f4dbe60d0a.jpg)  
 
 [**The Mother of All Dragons**](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/34)  
 *Preview* ([Dragon Broodmother](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Broodmother))  
@@ -198,7 +198,7 @@ In Rotisserie Draft, you lay out one of each card from an entire set—or, in th
 
 This Origin Stories Week article tells my own personal **Magic** origin story, from the very first time I saw a dragon in fiction to opening my first **Magic** Dragon, then from casual player to bad Spike and finally back to embracing my Timmy side. My favorite part was the stories all of you shared with me in response to my questions at the end—they made for fun and inspiring reading.
 
-![](http://wizards.com//mtg/images/daily/sf/sf42_turian.jpg)
+![](https://i.ormos.uk/90/bf/90bf1967067fd8a08f379ce8b10a47a6489aa7d70076a2e061dc86123f567b08.jpg)
 
 [**Two-Headed Wizards**](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/42)  
 *Format* (Two-Headed Giant)  
@@ -231,7 +231,7 @@ I've heard [Lurking Predators](https://web.archive.org/web/20091027000000/https:
 
 This was a pretty straightforward piece on the heels of the ***Magic** 2010* Prerelease. I'd missed the Prerelease itself and thus didn't have any awesome stories, but it was not at all hard to find ten old cards and ten new cards that got my gears turning in **Magic**'s latest (and, I'd argue, greatest, or maybe second greatest) core set. The paragraph on [Master of the Wild Hunt](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Wild+Hunt) later blossomed into a full deck, and [Open the Vaults](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults) has found its way into my [Sharuum the Hegemon](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sharuum+the+Hegemon) EDH deck.
 
-![](http://wizards.com//mtg/images/daily/sf/sf48_homunculus.jpg)
+![](https://i.ormos.uk/37/00/37008f9e40455aa4cfde09716129353683654fa47e610fbaa4a4d02d48d47dcb.jpg)
 
 [**A Difference You Can Taste**](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/48)  
 *Social* (sort of, if you squint)
@@ -273,7 +273,7 @@ My love of Limited reared its head again, as I walked through my process of glea
 
 It was my privilege and pleasure to preview the four [*Planechase*](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/planechase/productinfo) decks and the Planar **Magic** format during the site's *Planechase* Week. *Planechase* is the multiplayerest **Magic** release ever (I'll stand by that), and I quickly fell in love with it. Whenever my friends and I find ourselves getting bored playing the same decks and/or opponents, we'll give it a kick by shuffling up the big stack of 40 *Planechase* planes (plus the promo planes we've picked up at the *Planechase* release event and *Zendikar* Prerelease).
 
-![](http://wizards.com//mtg/images/daily/sf/sf54_bolas.jpg)  
+![](https://i.ormos.uk/66/25/66256f7c7fa627c1ec7d94f6d30b140a07ad9220dcf2a5ae9befb90706b52d8c.jpg)  
 
 [**Killer Angels**](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/55)  
 *Preview* ([Luminarch Ascension](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminarch+Ascension))
@@ -307,7 +307,7 @@ The *Zendikar* Prerelease gave me a chance to get back out in the world and play
 
 It was Landfall Week on the site, but I couldn't stop myself from recounting a recent Elder Dragon Highlander game in which LOLthos, [Experiment Kraj](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+Kraj), [Mayael the Anima](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mayael+the+Anima), and Sharuum beat the living tar out of each other, culminating in a kicked [Rite of Replication](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication) for five copies of [Vigor](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor). In the actually on-theme part of the article, I updated my [Skyward Eye Prophets](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyward+Eye+Prophets) / [Coiling Oracle](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle) with some *Zendikar* landfall tech.
 
-![](http://wizards.com//mtg/images/daily/sf/sf59_equation.jpg)  
+![](https://i.ormos.uk/ec/c4/ecc422bf67ad405fe730ebfe7d1cd662f89521c4cf15c44105b9bd2af72505f7.jpg)  
 
 [**What's In a Name, Part I**](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/60)  
 *Recap*

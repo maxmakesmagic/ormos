@@ -66,7 +66,7 @@ Since so much work went into their design, we thought you’d enjoy seeing high 
 
 ![Future Sight Creature Symbol](https://i.ormos.uk/2f/97/2f975c5e151598c8f8ffd7dec379820da27c0096f979646292a6ee69b3c6ad9c.jpg)
 
-![Nacatl War-Pride](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nacatl+War-Pride)
+![Nacatl War-Pride](https://i.ormos.uk/83/f9/83f949d467a0194cdae92f6e3c4b2067bacb535befa74770bf4c970725f22f89.jpg)
 
 ### Sorcery
 
@@ -78,11 +78,11 @@ Since so much work went into their design, we thought you’d enjoy seeing high 
 
 ![Future Sight Instant Symbol](https://i.ormos.uk/96/1d/961d42e998e9e54ab6e22d1f0cb1adab21b70a1c29662f6d7a14a2ccbb68b4c6.jpg)
 
-![Death Rattle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+Rattle)
+![Death Rattle](https://i.ormos.uk/08/70/087023461efa36d624d615a0c63396e6e8719a2bba05ea00875e1ee6c89ad938.jpg)
 
 ### Enchantment
 
-![Spellweaver Volute](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellweaver+Volute)
+![Spellweaver Volute](https://i.ormos.uk/f6/89/f68911b616a364428141b9fe6824125c39397d3a0f84defa7935e1fb41e3901b.jpg)
 
 ![Future Sight Enchantment Symbol](https://i.ormos.uk/1c/12/1c12aae50791af7411c0bcdf1927e71097466189e782f31cfa3d732f1e0a28a4.jpg)
 

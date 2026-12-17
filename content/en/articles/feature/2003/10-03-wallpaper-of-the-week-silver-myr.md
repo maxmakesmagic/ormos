@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is *Mirrodin's* "blue [Manakin](https://web.archive.org/web/20031003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manakin)," **[Silver Myr](https://web.archive.org/web/20031003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr)** by Kev Walker. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_426_pic1_en.jpg)
+![](https://i.ormos.uk/ff/a7/ffa76a6269356a6ea0353d2ecdf134e3490cb250c62520733802fe1e7dfbce8c.jpg)
 
 [1024x768 pixels](https://web.archive.org/web/20031003000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_SilverMyr_1024x768.jpg)  
 [800x600 pixels](https://web.archive.org/web/20031003000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_SilverMyr_800x600.jpg)

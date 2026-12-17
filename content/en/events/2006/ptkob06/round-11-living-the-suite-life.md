@@ -70,7 +70,7 @@ During the 2005 season, reigning Player of the Year Kenji Tsumura seemingly coul
 
 Two Limited Grand Prix wins and another Top 8 later for Kenji, Richie was out one free trip to Japan. The only problem for Kenji is that those three tournaments have contributed more than half of the Pro Points to his tally for the current season. If he was going to make a serious run at maintaining the lifestyle he has grown accustomed to as the Player of the Year, Kenji really needed to squeeze a healthy portion of points out of this event. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/ptkob06/Round11_Banner5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji Tsumura takes advantage of the luxury suite his Player of the Year status entitles him to.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/31/b1/31b1ce956a962f5d4d0585b241aa3ce1ea03a4e96499a8db997fb5ea8a38eb80.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji Tsumura takes advantage of the luxury suite his Player of the Year status entitles him to.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -82,7 +82,7 @@ His opponent for this round was Seattle native Mike Thompson. Mike is one of tho
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round11_Thompson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mike Thompson shuffles up.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f9/ad/f9ad3bb9e47d3b3a48220c0560bc3c303710dabfd6d90b03d7bbd367679ef397.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mike Thompson shuffles up.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 As they shuffled for the first game, Kenji shifted uncomfortably in his chair, looking around to see if there were any other options. Not seeing any he finally just propped himself up by folding his legs under himself.
 
@@ -98,7 +98,7 @@ Tsumura 1 - Thompson 0
 
 As the two players drew their opening hands, Kenji paused before looking at his seven cards. He closed his eyes, took a deep breath, and waited for a beat before assessing his hand as keepable. This is a meditation technique he uses before every hand to make sure he approaches the hand with a clear mind and total focus. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round11_Kenji_Thompson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji coolly trumps Thompson's plays.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/04/f2/04f23885f21b61977db0b5d3c5fa689efece295dde39b966438f327c1ba5033e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji coolly trumps Thompson's plays.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Thompson seemed pretty calm until he looked at his own seven but decided to keep a land heavy draw. Goblin Skycutter led off but was stalled by Aetherflame Wall. Skulking Knight was up next, but it was also trumped - this time by Flowstone Channeler. 
 

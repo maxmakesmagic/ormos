@@ -60,7 +60,7 @@ render_recovery: []
 
 Toby Wachter vs Sean Keady
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/JSS99/images/R2Wachter.jpg)
+![](https://i.ormos.uk/98/7d/987d6732b02b1cfa19cd9543959c98c0b633462313fa3a8b24dc9a4cfa41f1b7.jpg)
 
 Wachter is one of the better-known JSS players thanks to his on-line articles regarding the Super Series. Living Death has been his deck of choice for a long while now and there was little doubt he'd play it today, even though Wachter himself did not make the final decision until late last evening.
 

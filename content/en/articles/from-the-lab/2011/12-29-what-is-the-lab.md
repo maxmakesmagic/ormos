@@ -101,7 +101,7 @@ render_recovery:
 A rush of piercing light, then a grating noise, a sonic scythe cutting the air. Eyes flash open and just as quickly snap shut again. The light is too bright.
 
   
-![](http://archive.wizards.com/mtg/images/daily/ftl/ftl159_holdOn.jpg)  
+![](https://i.ormos.uk/83/ae/83ae40e70b9fdc72447f6f95a73d9f33ee7e5228287ab3862a173d678ddc4063.jpg)  
 
 A disembodied voice, living in
 
@@ -270,7 +270,7 @@ I ignore the jibe, as I'm intently studying the decklist before me.
 
 I stop, aware that I'm talking rapidly. But Garl's eyes are shining. He motions for me to continue.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Leveler"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+of+Fate"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mirror+of+Fate"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler"><img alt="" src="https://i.ormos.uk/e7/c8/e7c89c55aaaf2615e33cda2266c47ed6cad04ba06747d7a7c695ea6f42343c06.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+of+Fate"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mirror+of+Fate"></a></div></div></td></tr></tbody></table>
 
 "...right, the Mantle. Well, the Mantle on a [Puresight Merrow](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresight+Merrow) also technically means I can mill out my own deck if I'd like. And there are [Leveler](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler)s in the deck?" I pause, thinking. "I must want to mill myself out. [Jace, Memory Adept](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept) can target my own library too, and [Mirror of Fate](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+of+Fate) seems like a fun singleton I'd put in here, as another self-milling method. [Merfolk Looter](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) and [Crystal Ball](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Ball) help me in slow, subtle ways... [Scout's Warning](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scout%27s+Warning) is a helpful stalwart... but..."
 
@@ -282,7 +282,7 @@ I peter out, suddenly exhausted for words.
 
 His voice softens. 
 
-![](http://archive.wizards.com/mtg/images/daily/ftl/ftl159_areYouSure.jpg)  
+![](https://i.ormos.uk/07/25/072533c00b4e762b37c8d1270b1be9d3e7c6e19bd014b801b318dceacb29bdda.jpg)  
 
 I think hard. Weren't some of these deck elements somehow familiar? And then it hit me. The other place, the one with the streams of words and the frayed duality. Didn't I see some of these words flash by just before...
 
@@ -316,7 +316,7 @@ My brow furrows. And then I see the jigsaw fall into place in my mind's eye. The
 
 "That's why the deck wants to mill itself... to win!" Garl explains, but I am not listening. "The [Puresight Merrow](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresight+Merrow) + [Paradise Mantle](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradise+Mantle) combo or a single [Leveler](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler) can give you an empty library, and then free or cheap card draw, such as from [Merfolk Looter](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) or [Scout's Warning](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scout%27s+Warning) can instantly trigger victory."
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresight+Merrow"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Puresight+Merrow"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradise+Mantle"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Paradise+Mantle"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresight+Merrow"><img alt="" src="https://i.ormos.uk/b7/c3/b7c37bbbefa74fa3b56905d920175c454bcc490eeb7b01e5819957b28493c45e.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradise+Mantle"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Paradise+Mantle"></a></div></div></td></tr></tbody></table>
 
 Finally I say, "All my world-hopping, all my time shuttled between here and home, it really has caused me to slowly lose my mind. Yet at the same time, I've always felt I've been gaining something as well. Now I think I realize. All this time... I've been edging closer to a victory?"
 

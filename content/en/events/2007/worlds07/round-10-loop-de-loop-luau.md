@@ -87,7 +87,7 @@ No-one would mistake New York in December for Honolulu, but here in Round 10 the
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r10_herberholz.jpg">&#10;        </div>&#10;        <div>&#10;          <i>PT–Honolulu champ Mark Herberholz plays best when he really needs to win. </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bc/c9/bcc91bd249ab20eb97dc3e20e81bda23bc03962f3329111c63b1a4a04894f61b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>PT–Honolulu champ Mark Herberholz plays best when he really needs to win. </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Herberholz mulliganed, then opened with Goldmeadow Harrier and Kithkin Greatheart. A Treefolk Harbinger got in the way and set up a third land for Jones, who passed it back with three open. Herberholz made a Leaf Gilder and didn't bother chancing Jones having an Ambush.
 
@@ -117,7 +117,7 @@ Herberholz boarded in Hornet Harasser and Final Revels along with some mana-fixi
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r10_jones.jpg">&#10;        </div>&#10;        <div>&#10;          <i> PT–Honolulu finalist and Pro Player Blogger Craig ‘The Professor’ Jones</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2a/d8/2ad804f6f9757f8873b3994538d8e5db54732da58a3e170a2ac51204fcf541f4.jpg">&#10;        </div>&#10;        <div>&#10;          <i> PT–Honolulu finalist and Pro Player Blogger Craig ‘The Professor’ Jones</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Jones started with Treefolk Harbinger for Battlewand Oak, telegraphing a beatdown draw, then fetched a land with Wanderer's Twig. Herberholz's draw was uncooperative. He passed his second and third turns without a play. His fourth turn yielded a Hillcomber Giant.
 

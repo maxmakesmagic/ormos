@@ -81,7 +81,7 @@ Meanwhile, the vast majority of the three-bye pros were trying to beat the [Gobl
 
 # Avoid One-Toughness Creatures
 
-*   [![Llanowar Elves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
+*   [![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
 *   [![Bomat Courier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bomat+Courier)](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier)
 *   [![Toolcraft Exemplar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Toolcraft+Exemplar)](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar)
 *   [![Earthshaker Khenra](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Earthshaker+Khenra)](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra)

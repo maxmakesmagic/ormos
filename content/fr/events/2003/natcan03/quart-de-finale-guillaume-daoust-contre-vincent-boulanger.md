@@ -82,7 +82,7 @@ render_recovery:
   - Compost
   occurrences: 37
 ---
-![](http://www.wizards.com/sideboard/images/natcan03/a905.jpg)
+![](https://i.ormos.uk/41/1b/411b0b2b35ce9fae1245fb6893888baefe01248842c1dae24bf835db102e4caa.jpg)
 
 Ces deux joueurs québécois sont peut reconnus hors de la province. Vincent s'est qualifié au régionaux et il est parvenu au Top 8 lors d'une victoire en dernière ronde contre Jeff Fung. Guillaume Daoust joue mono-noir depuis qu'il a fait Top 16 à Osaka avec le deck. Il a passé toute la fin de semaine haut dans le classement et il était troisième après 12 rondes. 
 
@@ -94,7 +94,7 @@ Vincent passe à l'offensive avec un Rootwalla madnessé d'un deuxième Study et
 
 Vincent reste agressif, jouant Wild Mongrel et un Rootwalla. Guillaume ne comprend pas pourquoi Vincent a voulu payer un mana pour le lézard, et Vincent n'a pas d'explication.
 
-![](http://www.wizards.com/sideboard/images/natcan03/a913.jpg)
+![](https://i.ormos.uk/68/20/6820188274c23539e4bec040d07baf7c162d1eb371376f1604a0dda2c2637598.jpg)
 
 Un troisième Mutilate tuera la Mongrel, mais le Rootwalla est retourner avec Unsummon. Il revient au prochain tour accompagné d'un Phantom Centaur. Guillaume pose son huitième swamp, joue Diabolic Tutor et Mutilate numéro 4. Vincent voit que sa situation empire et il flash un deuxième Analysis et joue une Mongrel. Ses City of Brass lui ont fait plusieurs dégâts et il est maintenant à 6 vies. Guillaume essaye un Edict qui se fait Logicé, suivi d'un Corrupt qui lui gagne la première partie. 
 
@@ -104,7 +104,7 @@ Vincent garde une main de une land et ne trouvera jamais une deuxième. Visara j
 
 ### Troisième Partie.
 
-![](http://www.wizards.com/sideboard/images/natcan03/a912.jpg)
+![](https://i.ormos.uk/61/9e/619e670a0b99b8a551e14ce04e65ca2dac5370f6c861b1772a06636f5d6473aa.jpg)
 
 Cette fois Vincent a trois îles, pas de Study ni d'Analyse. Guillaume Duressera son seul Logic au premier tour. Heureusement pour Vincent il en trouve un deuxième à temps pour arrêter un Persecute qui suit peu après. Vincent trouvera une forêt et jouera quelques créatures mais Guillaume s'en sort vite avec des Smothers et des Mutilates.
 

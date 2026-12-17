@@ -44,7 +44,7 @@ archive_source:
   sha256: 3cddb85bf1a170ee674d4f61c8a9d908dd345263c41005bb16bffb087a8a9301
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/201.jpg)**Name:** Ryan Fuller  
+![](https://i.ormos.uk/47/80/47800f25d9c751c648995149a4458c0f2f0405a5b85eeb0056094cb8acfa6412.jpg)**Name:** Ryan Fuller  
 **Age:** 21  
 **Location:** Canada  
 **Occupation:** -  

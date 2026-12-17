@@ -44,7 +44,7 @@ archive_source:
   sha256: 10316e9aea90bd30d6609dea805e278ac96bb1c1a0eb76724c853ea52648b785
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gputs02/976.jpg)
+![](https://i.ormos.uk/ce/2c/ce2c3054be1a7bd8428bbd991f09060212fba88b2d043ffe1a7d7a333e0bac61.jpg)
 
 Masaei Miyamori may look like he just picked up the cards, but don't let that fool you. The thirteen year-old wunderkind has been tearing up Japanese tournaments for over a year. He's second on Hobby Japan's Junior (15-and-under) rankings list, just behind Shinsuke Hayashi. Today he's already at 4-1, and making a run at Day 2. His opponent this round is the always-stoic Kentaro Yuasa, whose pace of play verges on impercebtible. 
 
@@ -56,7 +56,7 @@ Things were downhill from there. The floodgates were opened to swarm attacks fro
 
 Yuasa 1 - Miyamori 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gputs02/977.jpg)
+![](https://i.ormos.uk/e3/4c/e34c86103ea9207c49a13b3d78db65f1338c007aeded01efb382752b368e2a1f.jpg)
 
 Miyamori's draw for game two was more suited to racing. He started with [Thoughtbound Primoc](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbound+Primoc) and [Dive Bomber](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber) opposite Yuasa's [Battlefield Medic](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Medic) and [Severed Legion](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion). Yuasa made [Nantuko Husk](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk), still behind, and Miyamori came back with [Wirewood Elf](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf) and a secret man. Yuasa hit for four and made a secret of his own.
 

@@ -52,7 +52,7 @@ La deuxième et troisième partie sont à l'avantage du Français, grâce aux Pa
 
 On ne parlera pas de la quatrième ,partie qui s'est faite tellement vite par la sortie de Noah que l'on a à peine eu le temps de la commenter :)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/407.JPG)
+![](https://i.ormos.uk/db/67/db67e74e9c64e8b4ce6605028649ed4652086ccc1b19cf8579193db4ef65cb5c.jpg)
 
 La dernière partie est très tendue. En effet, les deux joueurs possèdent des mains très fortes. Cependant un Tangle Wire bien placé suivit d'une attaque de Deepwood Legate renforcée par Wild Might et Giant Growth signait l'avènement du nouveau champion d'Europe.
 
@@ -64,7 +64,7 @@ Pour toujours se faire un petit cocorico, on pourra aussi dire que les Français
 
 Avant de conclure, remercion aussi tous les joueurs venus de si loin pour jouer dans cette prestigieuse compétition, ainsi que tous les arbitres (ceux du tournoi principal et ceux des side events) pour avoir permis tout cela. Je sais, ça fait Jean Claude Brialy, mais c'est tellement vrai !
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/411.JPG)
+![](https://i.ormos.uk/6f/10/6f105decf090684724b333fe2918f798d8d34f37a8bd471f20472bbea8cb5c6c.jpg)
 
 Pour conclure ces petits reports, nous tenons encore mille fois à remercier le nez rouge, la salle lumineuse et surtout Jeff et son jus d'orange qui nous ont permis de rebondir là où tout espoir était perdu. L'équipe Capillaire sera à nouveau opérationnelle pour les Championnats du Monde dans deux semaines. Et chose promise chose due, vous aurez droit de suivre les performances de nos compatriotes et de l'équipe de France en particulier, mais aussi pourquoi pas une équipe venu de très loin, comme les Philippins ou peut être les Turcs :)
 

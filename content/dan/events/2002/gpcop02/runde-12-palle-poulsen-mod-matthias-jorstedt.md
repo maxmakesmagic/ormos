@@ -71,7 +71,7 @@ render_recovery:
   - Sunfire Balm
   occurrences: 16
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a913.jpg)
+![](https://i.ormos.uk/6c/dd/6cdd83ffe239a0cd2d9956a470fba0a3c4e60ae122d8c3476ba481e83b2f31cc.jpg)
 
 I runde 12 mødtes de to veteraner Palle Poulsen og Matthias Jorstedt. Palle Poulsen var Danmarksmester i 1999, og Matthias blev den førtste nordiske mester for to år siden. De skulle begge to vinde deres resterende kampe for at komme i top 8, så det skulle nok blive spændende. 
 

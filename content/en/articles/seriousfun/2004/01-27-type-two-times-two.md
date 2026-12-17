@@ -228,13 +228,13 @@ I think there are two fabulous ways to test the water for all three, and it does
 
 **Fabulous Way #1:** Later this year, Wizards will continue its annual tradition of the **Magic** Invitational. Mark Rosewater runs this high-profile event, which takes 16 of the best players in the world and makes them play in all sorts of unconventional formats.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/mi02/986.jpg"><br><i>Two-headed giant teammates Diego Ostrovich and Carlos Romao</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a3/99/a399412da5621f6fe1442e3aef56b2fd9397737a78b0ce8e3e72d6e09b09ed0d.jpg"><br><i>Two-headed giant teammates Diego Ostrovich and Carlos Romao</i></td></tr></tbody></table>
 
 Only once has this included a multiplayer format - The 2002 Invitational, [which included 2-headed giant](/en/events/2002/mi02/two-headed-giant-wrap-up). Beyond this article, I haven't seen much in the way of the "results" of the format: what did we learn works? What did we learn didn't? Was Wizards studying the format for possible sanctioning? Did it occur to them that they might be on to something? (It's okay if it didn't. Goodness knows people can't think of everything. For my own part, I forget to take out the trash virtually every Monday evening, which leads to an embarrassing bathrobe-on-ice spectacle every wintry Tuesday morning as the truck pulls up.)
 
 It would be great to hear more about what Wizards learned from this experience, and whether they plan something like it again. And it would also be great to have Mark, and Randy, and the other good people at Wizards and the DCI share what they learned from seeing pros do it a second time. And while we're at it, it would be super-duper great to hear from the pros who have done it, and would do it again, and see the strategic possibilities (and problems).
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/mi02/984.jpg"><br><i>Dave Price and Chris Pikula have been teammates so long, they don't even need to look at each other</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/52/72/5272bdb481753b5aece1ba30f037764142c2723c4de5ec3cad2af1e13511e9ed.jpg"><br><i>Dave Price and Chris Pikula have been teammates so long, they don't even need to look at each other</i></td></tr></tbody></table>
 
 I plan on calling Mark and telling him so. You should not call him; but you should email him. (Now don't feel bad for him if he gets flooded even deeper than he already is! He keeps telling us how much he wants to hear from him, and for all we know I just helped him write his next two mailbag columns.) Bear in mind that while Mark does not respond to every email, he does commit to reading each one. So whether you like this idea or not, tell him.
 

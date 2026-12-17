@@ -81,7 +81,7 @@ As a **Magic** player in the real world, **Magic** sets occurred to me as full a
 
 Here's a famous **Magic** card with "Darksteel" in its name.
 
-![Darksteel Colossus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Colossus)
+![Darksteel Colossus](https://i.ormos.uk/cc/35/cc3585d34d350e81ddd6aa0827080bc872927beb9b1e4fb7d7ffbde16ca34b1a.jpg)
 
  
 
@@ -99,7 +99,7 @@ With a [Darksteel Forge](https://web.archive.org/web/20101217000000/https://gath
 
 Here's one last "Darksteel" card.
 
-![Darksteel Reactor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Reactor)
+![Darksteel Reactor](https://i.ormos.uk/01/bd/01bdfc2c9dda5adc7e42503fa943814b3cc75f3b49f12b4ea3d7761bb74e0cac.jpg)
 
  
 
@@ -119,7 +119,7 @@ Let's pause, then, and note that indestructibility makes Timmy very happy to rea
 
 I will digress for a moment about Timmy. Timmy wouldn't play **Magic** if he didn't like thinking, but he didn't start playing **Magic** because he wants hard problems to solve. He came to **Magic** because it made him feel something he wanted to feel. Usually that means feeling good, but he doesn't really mind massive swings of negative emotion as long as the swings are massive and not too frequent. If the emotional roller coaster stops and he has to think long and hard about something, the reason he's here to play has disappeared.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Disenchant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Disenchant"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Revoke Existence" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Revoke+Existence"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Disenchant" src="https://i.ormos.uk/03/4c/034c19b9addc7146c66b9c079f199be7fd42623614cf7b0f8b3027ce4e3b07df.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Revoke Existence" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Revoke+Existence"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Let's consider what happens once an indestructible card or two is on the battlefield across the table from Timmy. This causes Timmy to feel not a massive swing of negative or positive emotion, but instead a constant dull frustration. This is perhaps the worst possible feeling for Timmy: constant, unchanging, and negative. Note that it also forces Timmy to think about things that he doesn't want to think about. If all of his friends are sitting behind [Darksteel Myr](https://web.archive.org/web/20101217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Myr), he could just cut the [Disenchant](https://web.archive.org/web/20101217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant)s from his deck for [Revoke Existence](https://web.archive.org/web/20101217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revoke+Existence)s, but that choice has very little meaning to Timmy. He wants to think about whether to play [Admonition Angel](https://web.archive.org/web/20101217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Admonition+Angel) or [Baneslayer Angel](https://web.archive.org/web/20101217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel), not which artifact removal spell to play. Some players lean Timmy so hard that it won't even occur to them to switch out the removal spell; they'll just get mad and complain about the offending card.
 

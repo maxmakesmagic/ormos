@@ -44,7 +44,7 @@ archive_source:
   sha256: 30876651221dcf3910c8ace6ff827bdf5fc911b7f18dcdb493e2ec3ff7851f8a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a970.jpg)*Brainburstご意見番対決*説明も要らないであろう超有名プロプレイヤー 2 人が初戦から相まみえることになった。こういう対決が毎ラウンド繰り広げられるのもプロツアーの醍醐味である。
+![](https://i.ormos.uk/c9/7f/c97ffc94b2f5c644296858a4f65703fbe3b24240de023accc9190aee4a13f500.jpg)*Brainburstご意見番対決*説明も要らないであろう超有名プロプレイヤー 2 人が初戦から相まみえることになった。こういう対決が毎ラウンド繰り広げられるのもプロツアーの醍醐味である。
 
 Kai のデッキは緑黒の至って標準的なデッキだが、対する Zvi は赤黒の強力な除去満載デッキ。ドラフトの卓順は Kai　が Zvi の上家であったが...デッキパワーは明らかに Zvi が上回っていると思われる。はたして実際のマッチはどうなるであろうか。
 
@@ -58,7 +58,7 @@ Zvi は返すターンで 《詮索好きなゴブリン/[Nosy Goblin](https://w
 
 ここで Zvi は引いてきた《火花鍛冶/[Sparksmith](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)》を召喚。もともとデッキに除去の乏しい Kai はこれに対処できず...《針撃ちゴルナ/[Needleshot Gourna](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needleshot+Gourna)》を出し場のクリーチャーで攻撃を仕掛けライフを削りにかかる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a969.jpg)*ダイエット大成功のZvi Mowshowitz*しかし Zvi はこれに対して《死を刻む僧院長/[Deathmark Prelate](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark+Prelate)》と《ゴブリンのそり乗り/[Goblin Sledder](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder)》を召喚し 2 点火力となった《火花鍛冶》と《死を刻む僧院長》がKai の場を掃除していく。 
+![](https://i.ormos.uk/b4/d1/b4d19b3dce220b6d2ca3921f960abc726360250448e6d9385f75f14d22ee0390.jpg)*ダイエット大成功のZvi Mowshowitz*しかし Zvi はこれに対して《死を刻む僧院長/[Deathmark Prelate](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark+Prelate)》と《ゴブリンのそり乗り/[Goblin Sledder](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder)》を召喚し 2 点火力となった《火花鍛冶》と《死を刻む僧院長》がKai の場を掃除していく。 
 
 Kai は手札のクリーチャーをどんどん場に送り出しこれに対抗しようとするが...ついにZviが 7 枚目の土地を引き当て、手札に眠っていた《皇帝ヘルカイト/[Imperial Hellkite](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperial+Hellkite)》が降臨。お互いほぼブロック無しのダメージレースをここまで続けており既に Kai のライフは 6 。
 
@@ -70,7 +70,7 @@ Kai は手札のクリーチャーをどんどん場に送り出しこれに対�
 
 しかし何とか 5 ターン目に 4 枚目の土地を引いた Kai はサイドインしていた《共生するエルフ/[Symbiotic Elf](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Elf)》エルフを召喚し場を立て直してほっと一息。変異同士が相打ちになり《ゴブリンの闘士》＋《ゴブリンの穴ぐら/[Goblin Burrows](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Burrows)》で《共生するエルフ》もトークンに変化。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a968.jpg)*帝王Kai Budde*場の状態は  
+![](https://i.ormos.uk/6e/e7/6ee74e92fbaf83eb6f048570c56b1874873dfef86d04a51045260b782335a9be.jpg)*帝王Kai Budde*場の状態は  
  Kai;土地 4 枚+トークン 2 体  
  Zvi;土地 5 枚+《卑劣なアヌーリッド/[Wretched Anurid](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid)》  
  とすっきり。

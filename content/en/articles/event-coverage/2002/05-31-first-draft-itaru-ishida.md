@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat02/943.jpg)
+![](https://i.ormos.uk/91/31/913107ab23193ce6a95913780a3d934adde37f04e671b052ce995888dc1d6dbd.jpg)
 
 ### Pod
 

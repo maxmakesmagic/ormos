@@ -44,7 +44,7 @@ archive_source:
   sha256: 4b0b4a677135262047ecd0825dcdb1c02094b2908b9ed91d4d983176200067d0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/860.jpg) In the quarterfinal we have the newcomer Raul Mestre who has done quite well in his second tournament ever (the Planeshift pre-release was his first) versus one of top players at the moment Olivier Ruel. The multilingual Frenchman spoke to the judge and his opponent in Spanish and everyone seemed relaxed. Ruel won the roll and chose to go first. 
+![](https://i.ormos.uk/29/6d/296d29d64fcb3764d05086198e8390a4640419d4aeaa02cbb70a4e181b400164.jpg) In the quarterfinal we have the newcomer Raul Mestre who has done quite well in his second tournament ever (the Planeshift pre-release was his first) versus one of top players at the moment Olivier Ruel. The multilingual Frenchman spoke to the judge and his opponent in Spanish and everyone seemed relaxed. Ruel won the roll and chose to go first. 
 
 **Game 1** 
 

@@ -50,7 +50,7 @@ So what did the pros come up with when they added *Onslaught* to the current Sta
 
 The following four decks look to be the big boys of the format:
 
-[![](https://i.ormos.uk/62/22/622200f25be96a4f895e5e5a868113d5ebdd7245c2e30ba58c67a9a0c06159c0.jpg)](http://www.wizards.com/sideboard/images/mi02/932.jpg)*Brian Davis vs. Carlos Romao. Phantom Centaur gives blue/green a real weapon against Psychatog. (click to open full-size in a new window)***Blue/Green Madness**  
+[![](https://i.ormos.uk/62/22/622200f25be96a4f895e5e5a868113d5ebdd7245c2e30ba58c67a9a0c06159c0.jpg)](https://i.ormos.uk/76/07/7607e9d8deed87c4bbd1296c2bd3325f06e2cb884608d80517281855efd80f03.jpg)*Brian Davis vs. Carlos Romao. Phantom Centaur gives blue/green a real weapon against Psychatog. (click to open full-size in a new window)***Blue/Green Madness**  
  Brian Davis 3-0  
  Alex Shvartsman 2-1  
  Chris Pikula 1-2  
@@ -75,7 +75,7 @@ Nitter and Wise went with the eight-fetch-land white splash, which gave them acc
 
 Dave Humpherys took a different route, using four fetch lands for his red splash. The only cards of that color in his deck were a trio of [Flametongue Kavu](https://web.archive.org/web/20021019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu). For whatever reason, Humpherys deck didn't work out right, as he earned only a single match win. Don't let the record fool you, however; Flametongue is one of the most powerful spells available Online, and this deck will probably be a prominent player as the format shakes out.
 
-[![](https://i.ormos.uk/5c/68/5c687b30e4d46bcb895f7fc90685f790c5b3fb5ee78e949307a4c3dcb5bb5c93.jpg)](http://www.wizards.com/sideboard/images/mi02/931.jpg)*Discard, Pernicious Deed, and Braids can clean up any mess in a hurry. Here Walamies has Braids out and Ruel can't cast a single spell in his hand. (click to open full-size in a new window)***Black/Green Aggro-Control**  
+[![](https://i.ormos.uk/5c/68/5c687b30e4d46bcb895f7fc90685f790c5b3fb5ee78e949307a4c3dcb5bb5c93.jpg)](https://i.ormos.uk/1e/dc/1edcc227ebe284a59e8709ecdc0a965c1406e0ee3f5464c421322806c4835f99.jpg)*Discard, Pernicious Deed, and Braids can clean up any mess in a hurry. Here Walamies has Braids out and Ruel can't cast a single spell in his hand. (click to open full-size in a new window)***Black/Green Aggro-Control**  
  Jens Thoren 3-0  
  Tomi Walamies 2-1
 
@@ -106,7 +106,7 @@ Kibler's deck seems like it should be good: aggressive guys, cheap burn, and som
 
 Both [Phantom Centaur](https://web.archive.org/web/20021019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur) and [Mystic Enforcer](https://web.archive.org/web/20021019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Enforcer) are immune to all of Kibler's removal, and he ran into several such monsters in the three rounds he played. [Spiritmonger](https://web.archive.org/web/20021019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger) can also be problematic. If the metagame shifts away from huge pro-black beaters, red/green aggro will be good. Until then, it isn't.
 
-[![](https://i.ormos.uk/72/f9/72f934b9426662d0ccdaa605edcab047f9554761d38bc000d7a440ab3f225614.jpg)](http://www.wizards.com/sideboard/images/mi02/930.jpg)*If the four-color control decks draw the right mana, their spells are powerful enough to stop anything. Here, a four-point Deed from Nassif threatens to wipe out all of Wise's creatures. (click to open full-size in a new window)***Four-Color Control**  
+[![](https://i.ormos.uk/72/f9/72f934b9426662d0ccdaa605edcab047f9554761d38bc000d7a440ab3f225614.jpg)](https://i.ormos.uk/3b/f5/3bf5bb4f060d8f004c47795769f85026349f78e44841f118c3d04cc74523cd3e.jpg)*If the four-color control decks draw the right mana, their spells are powerful enough to stop anything. Here, a four-point Deed from Nassif threatens to wipe out all of Wise's creatures. (click to open full-size in a new window)***Four-Color Control**  
  Gabriel Nassif 1-2  
  Itaru Ishida 1-2
 

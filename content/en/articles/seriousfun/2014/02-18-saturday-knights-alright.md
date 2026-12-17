@@ -185,7 +185,7 @@ Those of you with sharp eyes will notice that this deck is at least four years o
 
 At the time, I had just picked up my fourth copy of [Kinsbaile Cavalier](https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Cavalier) and knew that a Knight deck featuring him was in order. I had always felt that Knights were a little underwhelming and hoped that "LeBron"[1](#1) was just what this team needed to make it into a powerhouse. I started with him and the [Door of Destinies](https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies) and worked out from there. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Cavalier"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kinsbaile+Cavalier"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Door+of+Destinies"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Cavalier"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kinsbaile+Cavalier"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies"><img alt="" src="https://i.ormos.uk/12/73/127389343c876fc1825115070e48fba5bb58cb1f452e60955c4f817f73b65092.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -342,7 +342,7 @@ Bruce Richard
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Bruce Richard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_brucerichard.jpg)**Bruce Richard**  
+![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  
 [Email Bruce](https://web.archive.org/web/20140218000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Bruce%20Richardamp;amp;headline=%5BSaturday%20Knight%27s%20Alright%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20140218000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Bruce%20Richard)  
   

@@ -52,85 +52,85 @@ archive_source:
   sha256: 9ce5c04a0780a021a2203be850191a52844537ae16df573776b53ce0b52d0252
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/1%20Bouquet%20of%20Bananas.JPG)  
+![](https://i.ormos.uk/f1/a7/f1a757a16aa6b3aca1a92127354bfbff6f796215433d7c093ffa71af872fd1ea.jpg)  
 *So good of you to join us! Please, accept this bouquet of bananas as a token of our gratitude.*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/2%20Player%20Party.JPG)  
+![](https://i.ormos.uk/6b/57/6b572bd7e831612539dea3f63bff110b47e7e9832a319a675c3b2f46d2f8c5c2.jpg)  
 *We're having a party before the Players Championship begins.*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/3%20Tuna%20Party.JPG)  
+![](https://i.ormos.uk/7b/2f/7b2f1e34e2d066e991267a4651fe947a70457131268b78fa6ec6526f46023ad1.jpg)  
 *Here you can see some reporters enjoying spoons full of fish...*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/4%20Distinguished%20Gentleman.JPG)  
+![](https://i.ormos.uk/09/be/09be33151e2dcc5462c0fcee6f2f4b9de2fe62fd312ec788a07c4f0429bbaf6a.jpg)  
 *...while a distinguished gentleman searches for the finest hors d'oeuvre.*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/5%20Pike%20Place%20Market.JPG)  
+![](https://i.ormos.uk/c0/ef/c0efcabb6ddbb3bab4b3a06f82f95c8f3050b0dac9f632e4fb5efd38fb431e47.jpg)  
 *Then after we make a quick trip to the world famous Pike Place Market to pick up supplies...*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/6%20Showbox%20Time.JPG)  
+![](https://i.ormos.uk/5f/be/5fbef2f73a3cf04c7cc9261ebc71e0347c9c90bef50862b0083690d6239dfbd3.jpg)  
 *...we'll head over to the Show Box to watch the Magic Players Championship.*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/7%20Zac%20and%20Sheldon%20Stunned%20Silence.JPG)  
+![](https://i.ormos.uk/99/65/9965de1fe8446b3ee3238af08d8c8cc4c05bb1c2678321a9a1365dd77e2628f7.jpg)  
 *Even seasoned commentators Zac Hill and Sheldon Menery have been stunned into silence by just how good the players competing here are.*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/8%20Juza%20drafting.JPG)  
+![](https://i.ormos.uk/b3/1e/b31ef31e08eb9b05500381d6557821297155e1aa46e4b52960eda814deb3f2ce.jpg)  
 *Globetrotter Martin Juza appears to be huffing and puffing a bit as he figures out a tough draft pick...*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/9%20Ochoa%20drafting.JPG)  
+![](https://i.ormos.uk/69/2d/692dbb955dc1dde93535e16a50529b044ab59199ff8fe0e2cd4f5089a0409ae7.jpg)  
 *...but the mustachioed David Ochoa is able to stay cool under pressure, once again demonstrating his ability to remain completely immune to the vapors even when surrounded by the toughest competition in the world.*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/10%20Nakamura%20Cube.JPG)  
+![](https://i.ormos.uk/88/f2/88f24a1b1b4d9f14dd0745c47afbefec6039708e683cb55330967c32c3d20c92.jpg)  
 *What's cooler than being cool? Frost Titan.*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/11%20Estratti.JPG)  
+![](https://i.ormos.uk/a6/b0/a6b06b5cb1000d72f8ff80bacd8bf07fb262a5ac890b693a86157e555d950585.jpg)  
 *While world famous bluffer Samuele Estratti feigns weakness.*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/12%20Ochoa%20Nakamura%20Photo%20Booth.JPG)  
+![](https://i.ormos.uk/e0/f0/e0f0acf9467957d9d4d223179104260e8f2e47e7c83f3fdd2a2c44848277bf92.jpg)  
 *After finishing their Cube matches, Shuuhei Nakamura and David Ochoa decided to take a quick spin in their DeLorean. Fortunately, they were able to get back in time for the next round.*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/13%20Kuo%20commanding%20robot%20army.JPG)  
+![](https://i.ormos.uk/25/13/2513fa28f0b866b93bb805b7371650399aa76341d4935007e76cbf1e262ebe35.jpg)  
 *World Magic Cup Champion Tzu-Ching Kuo showed up to the Players Championship commanding a robot army...*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/14%20Watanabe%20Jokes.JPG)  
+![](https://i.ormos.uk/b5/35/b5355cf91f903c6810654044d9df047ea175b65ab2da045eea45d0dbdbf6165b.jpg)  
 *...an army which Yuuya Watanabe hoped he could defeat with the power of laughter.*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/15%20Hayne.JPG)  
+![](https://i.ormos.uk/11/4f/114fb41a29f732400dc27220d97735bb3f4b287c7370dd8ab01cf36e504d5404.jpg)  
 *No, I will not pull your finger Pro Tour Avacyn Restored champion Alexander Hayne.*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/16%20Shouta%20Dominating.JPG)  
+![](https://i.ormos.uk/8c/bc/8cbc83d6960f4c3f38ceaf74ca0d2a96abad17ee76795b0014d06da7fcea14a1.jpg)  
 *IT'S SHOUTIME!*
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/17%20Making%20it%20Rain.JPG)  
+![](https://i.ormos.uk/22/65/2265a45458a111a91aa2eb0ccc4df01a06f977999112f8ebe37e45d6da7e189d.jpg)  
 *When they said it rains a lot in Seattle, I don't think this is what they meant.*

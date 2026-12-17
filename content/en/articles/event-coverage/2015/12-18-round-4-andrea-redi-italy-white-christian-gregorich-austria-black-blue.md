@@ -48,7 +48,7 @@ render_recovery: []
 
 Final result: 2-1 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/Redi-Gregorich.jpg)
+![](https://i.ormos.uk/12/e9/12e940e80c6eed6e6fc51490610c1a314e05d92285458f07b407a16f73404d70.jpg)
 
 The two players went through a relaxed match, that went smooth for both player's land affluence: no mana-screws or -floods, just the good old Magic game. 
 
@@ -56,7 +56,7 @@ Redi is an oldtimer by Magic standards: twice second place in the Italian Champi
 
 The first game stated like this: Redi goes first, Plains, Ramosian Sergeant; Gregorich answers by playing Swamp, Plague Witch; Redi goes Plains, attack with the Sergeant and is done, leaving his two plains untapped. This is the first key point in the game: Gregorich fears Redi's third plains, for that is the activation cost of the Rebel's ability. So he activates the Witch targeting the Sergeant. Redi responds by casting Rhystic Shield to save the Rebel. Gregorich chooses to sacrifice the Seal of Doom and finally kills the Sergeant. The key point is this: Redi does not have Rebels in his deck, except for another Sergeant and a Ramosian Marshal (not recrutable by the 1/1 rebel. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/Gregorich.jpg)
+![](https://i.ormos.uk/32/8d/328d91c0236cc43afdd1435abcf104a41680242fdf74ea656c210d031c264720.jpg)
 
 A different chioce by Gregorich probably whould have changed the final result of the first game, as he conceded several turns later when he was in a superior position but unable to kill his opponent. Redi was in fact gaining life with the Well of Life, and Gregorich attackers could only slip through by removing Redi's main blocker via Waterfront Bouncer. That Seal of Doom would have probably made the difference. 
 

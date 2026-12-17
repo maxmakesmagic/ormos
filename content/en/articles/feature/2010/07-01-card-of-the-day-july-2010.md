@@ -61,7 +61,7 @@ archive_source:
   sha256: ad357f26fce1d569b017ff46059cb382c39cb8ab83832999c1d167b25c0e610c
 render_recovery: []
 ---
-![Voltaic Key](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voltaic+Key)
+![Voltaic Key](https://i.ormos.uk/e5/ea/e5eaca9a08e32023e5d507b348b9d6838fd1eceeac56c285bc768769f40a2b91.jpg)
 
 **[Voltaic Key](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key)** – ***Magic** 2011* uncommon. Although its glory days untapping [Grim Monolith](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith)s and [Phyrexian Colossus](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Colossus)es are a tough act to follow, [Voltaic Key](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key) has plenty of fun stuff to do in ***Magic** 2011*, letting you double up on [Temple Bell](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Bell), [Steel Overseer](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer), and [Crystal Ball](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Ball). But for maximum style points, combine the Key with [Sorcerer's Strongbox](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorcerer%27s+Strongbox) to get two shots at opening it—and, if you take the second shot with the first one still on the stack, you've even got a shot at drawing *six* cards!
 
@@ -101,7 +101,7 @@ render_recovery: []
 
 **[Conundrum Sphinx](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conundrum+Sphinx)** – ***Magic** 2011* rare. In a two-player game, [Conundrum Sphinx](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conundrum+Sphinx) potentially helps both the attacker and the defender. But with more people in the game, more people get to play along. Want to make everyone at the table happy? Start attacking!
 
-![Garruk Wildspeaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Wildspeaker)
+![Garruk Wildspeaker](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)
 
 **[Garruk Wildspeaker](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker)** – ***Magic** 2011* mythic rare. From his [Planeswalker page](https://web.archive.org/web/20100701000000/https://magic.wizards.com/en/node/637016): Garruk is a hunter to the core, a planeswalking predator whose hunting ground is the entire Multiverse. Gripped with a need to test his might and resolve against greater and greater challenges, his life's calling has become an endless hunt of the most ferocious and dangerous game that each plane can offer.
 
@@ -113,11 +113,11 @@ render_recovery: []
 
 **[Liliana Vess](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess)** – ***Magic** 2011* mythic rare. From her [Planeswalker page](https://web.archive.org/web/20100701000000/https://magic.wizards.com/en/node/637331): Beautiful, cunning, and ambitious to a fault, Liliana Vess is quietly one of the Multiverse's most magnetic dangers. Liliana's dark charisma is undeniable—she's agelessly striking and sharp as the edge of a razor.
 
-![Jace Beleren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace+Beleren)
+![Jace Beleren](https://i.ormos.uk/b4/d7/b4d7e866d452c99a769faf1688cdb4865f5c0764fb1e6c54b2f9452ddeee658d.jpg)
 
 **[Jace Beleren](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren)** – ***Magic** 2011* mythic rare. From his [Planeswalker page](https://web.archive.org/web/20100701000000/https://magic.wizards.com/en/node/637146): Curiosity has always gotten the better of Jace Beleren. As a magical prodigy, he delved into lessons of sorcery deeper than the other students in mage academies, and succeeded to the point that even his instructors were suspicious of him.
 
-![Ajani Goldmane](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Goldmane)
+![Ajani Goldmane](https://i.ormos.uk/ef/b1/efb1d86d3740ca9fde052540a8ba027bc37c44c3061cee80209af882ff3203ac.jpg)
 
 **[Ajani Goldmane](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane)** – ***Magic** 2011* mythic rare. From his [Planeswalker page](https://web.archive.org/web/20220819225049/https://magic.wizards.com/en/articles/archive/2008-08-12-0): Ajani Goldmane is torn between his leonin ferocity and his sense of justice. He was born as an outcast within his own family, an albino leonin never accepted by the rest of his pride.
 
@@ -129,11 +129,11 @@ render_recovery: []
 
 **[Mystifying Maze](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystifying+Maze)** – ***Magic** 2011* rare. How does [Mystifying Maze](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystifying+Maze) compare to [Maze of Ith](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maze+of+Ith)? On Twitter, Aaron Forsythe said, "I don't think Ith did it right. His maze sent you home. This new one is one you actually get lost in for a while."
 
-![Teferi's Puzzle Box](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%27s+Puzzle+Box)
+![Teferi's Puzzle Box](https://i.ormos.uk/3b/c2/3bc274deab12cb3040ebf5edfa6a10da5f8627806c6bd1e0677e054558097ed2.jpg)
 
 **[Teferi's Puzzle Box](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Puzzle+Box)** – *Ninth Edition* rare. Some people like to use cards like [Howling Mine](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) in their multiplayer decks in an attempt to make everyone at the table happy. You could do that. Or you could go the other way with a card like [Teferi's Puzzle Box](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Puzzle+Box) and actively mess with *everyone at once*! We're just saying.
 
-![Leyline of the Void](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leyline+of+the+Void)
+![Leyline of the Void](https://i.ormos.uk/a0/ae/a0ae2c5c21b6b20f69cec89df0308eb25105630f2a058d4b5a58a8ea1eaeb664.jpg)
 
 **[Leyline of the Void](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void)** – *Guildpact* rare. [Leyline of the Void](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) is based on *Urza's Saga*'s [Planar Void](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Void). But in addition to the obvious, um, Leyline-ness, it's better in another way: [Planar Void](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Void) affects all graveyards, but the Leyline affects only your opponents'!
 
@@ -141,6 +141,6 @@ render_recovery: []
 
 **[Deathmark](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark)** – ***Magic** 2010* uncommon. A lot of different factors go into choosing the [Wallpaper of the Week](https://web.archive.org/web/20221007212006/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23). Sometimes ([like today](https://web.archive.org/web/20100701000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-ajanis-pridemate-2010-07-02)) it's chosen because it's an image of a cool aspect of a new set. But when [Deathmark was wallpaper-ized](https://web.archive.org/web/20100701000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-deathmark-2009-08-28), it was just because we wanted to see what that looked like when it was huge. Answer: it is disturbing!
 
-![Emblem of the Warmind](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emblem+of+the+Warmind)
+![Emblem of the Warmind](https://i.ormos.uk/ec/41/ec417ec76a5582d70003efc0498fd9648f5143f1edf79ad064687ac00fa7838e.jpg)
 
 **[Emblem of the Warmind](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emblem+of+the+Warmind)** – *Future Sight* uncommon. The little sunburst-like symbol in the upper left of [Emblem of the Warmind](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emblem+of+the+Warmind) is a special feature of the future-shifted frame, and it signifies that the card is an enchantment. The complete list is in [this Arcana](/en/articles/arcana/2007/05-24-future-sights-card-type-symbols). And now that we're in the future, you can see those symbols in the card search in **Magic Online**.

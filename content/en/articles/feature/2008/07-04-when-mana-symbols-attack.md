@@ -90,7 +90,7 @@ But those aren't chroma cards we actually made. All the chroma cards in *Eventid
 
 So we made this instead. Click here to reveal it.
 
-![Light from Within](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl44_t0v6fu0.jpg)
+![Light from Within](https://i.ormos.uk/89/bb/89bbc437385fd3529ce2d19d19ffa0af96f708ee81e514655cd7571d0adad90a.jpg)
 
 ### Army from Within
 
@@ -100,7 +100,7 @@ With Light from Within, you want to make sure you have lots of creatures on the 
 
 A lot of the times you play Light from Within, it feels like an [Overrun](https://web.archive.org/web/20080704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) effect, and you expect it to fade away at end of turn. But the dudes just stay big. When your first few turns are [Icatian Javelineers](https://web.archive.org/web/20080704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icatian+Javelineers), [Soltari Priest](https://web.archive.org/web/20080704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Priest), and [Wilt-Leaf Cavaliers](https://web.archive.org/web/20080704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Cavaliers), your turn four Light from Within is a four-mana spell that deals 6 extra damage. Seems good. But then on your turn five, the Light from Within deals another 6 damage. And when you play your turn-five 10/10 [Oversoul of Dusk](https://web.archive.org/web/20080704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversoul+of+Dusk), the vast power-pumping seems like a freebie.
 
-![Restless Apparition](http://archive.wizards.com/magic/images/mtgcom/products/Eventide/images/5z3agubr95_EN.jpg)
+![Restless Apparition](https://i.ormos.uk/32/ec/32ec5402e936a98fc623ae70f8dcf3c9fe9b707c03efbb190170c34e2ea930f5.jpg)
 
 ### Hybrid and Chroma: Perfect Timing
 

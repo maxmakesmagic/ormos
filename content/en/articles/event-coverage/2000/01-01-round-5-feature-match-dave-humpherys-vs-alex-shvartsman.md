@@ -44,7 +44,7 @@ archive_source:
   sha256: d6dc2689599190b735076e302ec9f0256b6d10a385705d5ebc6e219ce8317368
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/871.jpg)*Dave Humpherys vs. Alex Shvartsman*
+![](https://i.ormos.uk/6b/24/6b2473e2a00f0c82c3c3b81b0ba323f7d40365952b44276e193e09fc39f5d859.jpg)*Dave Humpherys vs. Alex Shvartsman*
 
 This match was but another chapter in the history of the Neutral Ground/Your Move Games rivalry. The competition between these two stores has really heated up in the past year or so with the invention of the Grudge Match. In this tournament series, the winners of separate tournaments held at each respective store faced off for a cash prize.
 
@@ -66,7 +66,7 @@ Alex then played Hobble on Galina's Knight, which drew him into Lashknife Barrie
 
 In fact, a kicked Vodalian Serpent came into play the turn after Humpherys activated the Heralds for the first time. With the game at such a stalemate, it seemed that Alex was waiting to draw a burn spell, or a Gating creature to bounce back Sparkcaster. After thinking, he attacked with Sulam Djinn, which was at its full 6/6 state. Humpherys blocked with Serpent and two Prison Barricades, and Alex played Gaea's Might on the Djinn to give it +4/+4. This allowed it to kill off the Serpent and a Prison Barricade, plus the Djinn stayed alive. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/870.jpg)*Dave Humpherys*
+![](https://i.ormos.uk/87/cc/87cc79ba2fbc22920ee096082cc476a91a9f1a4144d637787fe5284023d3ce6c.jpg)*Dave Humpherys*
 
 At the end of the turn, Humpherys cast Fact or Fiction, which was potentially dangerous considering that he did not have much of a library left. The cards revealed were Island, Plains, Faerie Squadron, Probe and Metathran Transport. Alex split them into Probe, Transport and Plains, Island, Squadron, and Humpherys took the Squadron pile. He played an Aurora Griffin on his turn, said go. After some thought, Alex attacked with all of his creatures, including Utopia Tree. Humpherys did not have enough blockers, and Alex was finally able to get through that last point of damage to win the first game
 
@@ -90,7 +90,7 @@ Humpherys 1 - Shvartsman 1
 
 Humpherys played a turn one Faerie Squadron, while Alex accelerated his mana curve with Quirion Elves. Dave then bounced back the Squadron with Cavern Harpy, and attacked with it on the following turn. The Elves attacked back, and the Harpy continued to serve through the air. Humpherys then replayed the Faerie Squadron without kicker, and ended his turn. Alex responded by playing the first large creature of the matchup, Steel Leaf Paladin. Regardless, the Harpy was still able to attack for damage through the empty air. Humpherys added to his aerial assault with Silver Drake, and sent the turn over.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/872.jpg)*Alex Shvartsman*
+![](https://i.ormos.uk/8a/6c/8a6c6610d0ec8e2bc06350e8da018e6994093a2c2f76c5b310fd3c50fe47e38a.jpg)*Alex Shvartsman*
 
 Steel Leaf Paladin counterattacked on the following turn, dealing four damage. Alex continued to improve his board position with Lashknife Barrier, and followed it up with Quirion Elves. Dave's flying team swung for another five damage, bringing Alex down to nine. Yet another flying creature hit the table, as Humpherys finally played the Faerie Squadron with kicker. Alex had the answer on his turn, as he played Agonizing Demise with kicker on the Squadron, and attacked with the Paladin, bringing Humpherys down to nine.
 

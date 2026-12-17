@@ -75,7 +75,7 @@ render_recovery:
 ---
 I've been flaky in this position before," lamented Craig Jones. The Brit was atop the standings again, just as he was at PT-Los Angeles several months ago. Jones collapsed in that event, however, and failed to make the Top 8 despite his 8-0 start.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm12_antoine.jpg"></div><div><i>The mean look won't help you against the Zoo, Antoine</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/ee/58/ee5897e754b71e0f0387bc537afb40b6c2a1b14933b6a3da6ab3e8d87de3c2a8.jpg"></div><div><i>The mean look won't help you against the Zoo, Antoine</i></div></td></tr></tbody></table>
 
 He shouldn't have trouble improving his record in this matchup, as his opponent, Antoine Ruel, is running the Owling Mine deck, which most pundits claim is an auto-win for Jones's Zoo deck.
 
@@ -91,7 +91,7 @@ Ruel, predicting his own doom, offered an intentional draw to Jones. Jones simpl
 
 The beatings commenced in short order are Jones began with Isamaru and Kami of Ancient Law. Ruel had Pyroclasm at the ready and swept away the initial rush, silently thankful that Kird Ape was nowhere to be seen.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm12_jones.jpg"></div><div><i>Victory was within reach for Jones</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/a3/a6/a3a63cd0842ba5647b4d0a31a370e85e45ecba101a00f6e93b7f1c84d12512ef.jpg"></div><div><i>Victory was within reach for Jones</i></div></td></tr></tbody></table>
 
 Jones came back with a Burning-Tree Shaman which was sent home with an Eye of Nowhere, but the subsequent second Eye was countered by Jones's maindeck Bathe in Light (Radiance in Constructed! Yowza!). A second Hound added to Ruel's misery, and his laughable Ebony Owl Netsuke could do nothing to stop the beats.
 
@@ -106,7 +106,7 @@ Jones had several Tin-Street Hooligans at the ready in his board. Ruel, meanwhil
 Jones came out with his normal early creature rush. Ruel did his best to buy time - a Remand here, a Gigadrowse there, Exhaustion you, Twincast a Helix onto a Kird Ape -  
  but at the end of the day, there was no reasonable way for Ruel to get his Howling Mine/Sudden Impact nonsense to work against a deck full of cheap threats, burn, and artifact destruction.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm12_aruel.jpg"></div><div><i>The end was quick for Antoine</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/d3/fe/d3fefa0faaf3449fc3f07c06679cf236984e5e6d8470ba30bce0da780c08d266.jpg"></div><div><i>The end was quick for Antoine</i></div></td></tr></tbody></table>
 
 Final Result
 

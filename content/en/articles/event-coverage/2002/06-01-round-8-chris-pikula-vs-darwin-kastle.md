@@ -47,7 +47,7 @@ render_recovery: []
 Round 8 Feature Match: Chris Pikula vs. Darwin Kastle  
  By Aaron Forsythe
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a850.jpg)
+![](https://i.ormos.uk/f0/bf/f0bf29a70626a03f28876510907ed67a21e44024fcac87f6cc843625cf9eeb95.jpg)
 
 These two grizzled veterans have battled during at least four previous Pro Tours and go at it once again here at Nationals. They both have 5-2 records, but the pre-game banter reveals there may be a little more at stake.
 
@@ -68,7 +68,7 @@ Chris: "Judge, he's looking through his deck. You decide what should be done."
 
 The Creeper traded with a Nantuko Elder, and then Darwin killed Chris's Aven Fogbringer with an Afflict. Then Chris had nothing.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a851.jpg)
+![](https://i.ormos.uk/10/ee/10ee5f7c34fbe3bba32a1f8989976d829cef31c2f08fb4eef399e64f3ec94472.jpg)
 
 Darwin brought out an Anurid Barkripper and a Nantuko Tracer, and Chris did nothing but play land until turn 8, when he summoned a Patron Wizard and enhanced it with Strength of Lunacy. Darwin mashed it with a Faceless Butcher and Chris scooped.
 
@@ -91,7 +91,7 @@ Pikula 1 – Kastle 1
 
 Game 3 started off with Barbarian Outcast trading with Phantom Whelp. Darwin summoned his Werewolf, then Chris dropped Mesmeric Fiend, choosing Sonic Seizure over Nantuko Tracer and a bunch of land.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a852.jpg)
+![](https://i.ormos.uk/90/82/90824ec8a750ad6abed73590b687dff8cfc08d7f828e81f9d016d37df18c423d.jpg)
 
 Chris: "Darwin, this draw is terrible."
 

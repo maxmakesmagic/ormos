@@ -77,7 +77,7 @@ In addition to these logistical problems, the players also acknowledge that it s
 
 In the end, rather than come to the World Championship as a team that would comprise half of the tournament, the bigger teams fractured, forming cells of four or five players. In addition to these cells, there were a few other alliances formed, and even a few players who decided to go the road alone. Here's a brief guide to the teams that worked together to break the World Championship.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/protourists.jpg)  
+![](https://i.ormos.uk/77/cc/77ccffb487a1ac3451461031999b1eb2a22d648b20479ab27964abaf65898b58.jpg)  
 *The Professional Tourists - Yuuya Watanabe, Stanislav Cifka, Shuhei Nakamura, Martin Juza, Ben Stark* 
 
 This was the logical extension of the nucleus formed by Stark, Nakamura, and Juza. Competing at Grand Prix Providence as a team, Stark, Nakamura, and Juza have been very good friends and teamed up for a long time now. All three are acknowledged Limited masterminds, and all three are either in the Hall of Fame or have ridiculously strong Hall of Fame resumes. To flesh things out, Nakamura brought along his countryman and current World Champion Yuuya Watanabe, while Juza brought along the player who bested him for the captaincy of the Czech Republic: Stanislav Cifka. Both Cifka and Watanabe bring a great deal of Constructed expertise to the team, giving Stark reason to believe that they have the most well-rounded group of players coming into this tournament.
@@ -90,7 +90,7 @@ One of the biggest problems this team faced was its multinational makeup. With N
 
 "I tested some with Yuuya before Rimini," Nakamura told me, "But his schedule was very hectic. He had to spend his time mostly working on the team events for the World *Magic* Cup."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/orphans.jpg)  
+![](https://i.ormos.uk/d6/ec/d6ec86aced22cd8fb065abb5f6c94c8d726bb5b370210f83aaa1ddb7cd4dd151.jpg)  
 *The Orphans - Tom Martell and Shahar Shenhar* 
 
 "We were both orphans, and we felt lonely."
@@ -103,7 +103,7 @@ In this case, they were just victims of the fact that their teams would have bee
 
 It won't take long for us to figure out whether their lack of a deckbuilder on their team hurt their performances, or if their skill and experience can carry the day in this intensely competitive field.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/firstclass.jpg)  
+![](https://i.ormos.uk/4a/db/4adb4895640c33774f42db16356bea5762d2d1cefc40569e30fe7d9986da2517.jpg)  
 *Brian Kibler, Josh Utter-Leyton, David Ochoa, and Eric Froehlich* 
 
 This team is primarily based around two of the charter members of team ChannelFireball: David Ochoa and Josh Utter-Leyton. While Josh Utter-Leyton is the reigning Player of the Year, he is known more for his consistency than for flashy finishes, as is his teammate David Ochoa. What he does possess, though, is one of the best deck building minds in the room. This, combined with Hall of Famer Brian Kibler, also known for his deck building prowess, results in the potential for some of the best selected decks in the tournament. If they can come to an agreement, that is.
@@ -120,7 +120,7 @@ Still, Kibler felt that the process still worked.
 
 Another thing it's important to have is people willing to work. I'm not sure how people came to the conclusion that Eric Froehlich wasn't someone to do work for a team, but he was recently outed by Luis Scott-Vargas as one of the hardest workers on the team. When you've got two great deck builders on a team and people like Froehlich and Ochoa willing to put in work testing them, you have an incredibly good core for a team.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/lonewolves.jpg)  
+![](https://i.ormos.uk/75/da/75da4472696a1d765ed161f29f9813f56066bc5c40efacc088e34a87dd0dbac0.jpg)  
 *The Lone Wolves - Lee Shi Tian, Dmitriy Butakov, Willy Edel, Craig Wescoe, and Reid Duke* 
 
 The remaining five players in this tournament walked the long and winding road alone, each for their own reasons.

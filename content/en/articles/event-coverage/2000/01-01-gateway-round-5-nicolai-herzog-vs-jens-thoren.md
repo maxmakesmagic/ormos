@@ -44,7 +44,7 @@ archive_source:
   sha256: 24042cb7e97ad1abb16ed0c64c39f1cbac700a209c37a2f346963b34507e757b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a985.jpg)*Nicolai Herzog*
+![](https://i.ormos.uk/e7/05/e70566b4844bb82b4764212eae18c105408013809ab1bbcd2e16e1033266e970.jpg)*Nicolai Herzog*
 
 This was an all Scandinavian affair between the Swedish Jens and the Norwegian Nicolai. They were only two rounds away from getting into the Masters and a guaranteed $2000.
 
@@ -64,7 +64,7 @@ Herzog had a change of plan and made Jens begin, but initial impressions were th
 
 He didn't do anything on his fourth turn, either, waiting until Jens attacked all out before playing an Elephant Ambush and blocking the Lithatog. Jens sacrificed two lands to keep it alive, and Herzog went down to eight.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a976.jpg)*Jens Thoren*
+![](https://i.ormos.uk/38/80/3880991ee8bf902f25d8583d802ae068f7a3e5b6b803fb4b49d02aedad451d08.jpg)*Jens Thoren*
 
 Nicolai had chance to stabilize slightly as Jens was hesitant to attack all out again. Nicolai played a Rabid Elephant and Jens just attacked with the Wild Mongrel, discarding two cards to deal with the Elephant. Nicolai cast nothing on his next turn, but he had the ability to cast Elephant Ambush from his graveyard, so Jens just attacked with the two Chatter of the Squirrel tokens. Herzog played Beast Attack from his hand instead, and blocked a token. He played the Flashback on both Beast Attack and Elephant Ambush, and used a Gravedigger to fetch back the Elephant. This gave him a pretty overwhelming board position, and Nicolai started to attack even though he was only on seven life.
 

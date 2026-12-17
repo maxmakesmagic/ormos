@@ -220,7 +220,7 @@ For example, both of these cards are red no matter what was actually spent to pl
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Shock" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shock"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Flame Javelin" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Flame+Javelin"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Shock" src="https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Flame Javelin" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Flame+Javelin"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Both of these cards are black and blue:
 
@@ -232,7 +232,7 @@ And these both of these cards are all five colors, even if you play [Reaper King
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Sliver Legion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sliver+Legion"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Reaper King" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Reaper+King"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Sliver Legion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sliver+Legion"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Reaper King" src="https://i.ormos.uk/44/c0/44c027632c4cc1ef9981a79a17a3e027070f2d44f6e96f681522453ffc0e7801.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 It's also worth noting that you can always choose to pay the higher cost if you wish. For instance, if you have [Mana Reflection](https://web.archive.org/web/20080401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Reflection) in play, you might choose to tap two [Swamp](https://web.archive.org/web/20080401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s and play [Beseech the Queen](https://web.archive.org/web/20080401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beseech+the+Queen) for ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg). There's no problem with this—you simply choose to play [Beseech the Queen](https://web.archive.org/web/20080401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beseech+the+Queen) for ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)—two black mana and two mana of any type—then pay the ![2 generic mana](/assets/mana/colorless2.svg) with ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg).
 
@@ -408,7 +408,7 @@ Concerned? Not exactly. Flattered? Definitely. I'm really happy that Ravnica has
 
  
 
-![Reflecting Pool](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reflecting+Pool)
+![Reflecting Pool](https://i.ormos.uk/a3/30/a330e279e1dbd6f93151cc3ad5d9bd7659ccba53106d458563f76df97a0c4e92.jpg)
 
 The answer to both of these questions hinges on what exactly "could produce" means. Let's take a look at the relevant section of the Comprehensive Rules glossary entry for "mana":
 
@@ -475,7 +475,7 @@ Hi Phil,
 
  
 
-![Negate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)
+![Negate](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)
 
 Absolutely.
 
@@ -582,7 +582,7 @@ However, it's important to note if a creature with both +1/+1 counters and -1/-1
 
  
 
-![Kinsbaile Borderguard](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kinsbaile+Borderguard)
+![Kinsbaile Borderguard](https://i.ormos.uk/4d/1a/4d1a90bc8fb2f59b6964d6f1fb6960aa283ceaf20c9811b131561c34e2669292.jpg)
 
 Suppose [Kinsbaile Borderguard](https://web.archive.org/web/20080401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Borderguard) has two +1/+1 counters on it when a hypothetical *Shadowmoor* card puts three -1/-1 counters on it. It is now a 0/0 creature with two +1/+1 counters and three -1/-1 counters on it. It's put into the graveyard as a state-based effect for having 0 or less toughness, but all of those counters are still on it. This means, in this case, that you will put five 1/1 Kithkin Soldier creature tokens into play.
 

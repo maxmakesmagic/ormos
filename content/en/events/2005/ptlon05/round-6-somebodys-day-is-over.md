@@ -85,7 +85,7 @@ Going into Round 6, Steve Wolfman and Level 6 mage Olivier Ruel find themselves 
 
 ### Game 1
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm6_ruel.jpg"></div><div><i>Olivier Ruel faced elimination in Round 6.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/3d/b4/3db42014de219813de64a9bd788e51a5d785c77fdd089c02204cffffac4c400d.jpg"></div><div><i>Olivier Ruel faced elimination in Round 6.</i></div></td></tr></tbody></table>
 
 Neither Ruel's black-white deck or the blue-red draft offering from Wolfman exactly fired out of the gates. This was hardly surprising from Ruel who had to double-mulligan his hand, but given the aggressive nature of Wolfman's deck it suggested unfortunate draws on both sides of the board.
 
@@ -107,7 +107,7 @@ Wolfman 1, Ruel 0
 
 ### Game 2
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm6_wolfman.jpg"></div><div><i>Wolfman didn't let up in Game 1.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/71/0b/710b8443b0c2848c15fcea457b6a604753c0f6364b2a04b6d8b8a34f601ece1e.jpg"></div><div><i>Wolfman didn't let up in Game 1.</i></div></td></tr></tbody></table>
 
 On the draw, it was Wolfman's turn to mulligan this time, but this didn't stop him from racing out of the gates, matching Ruel's Split-Tail Miko with an Akki Underling. It was the Frenchman to first gain the initiative though, with an unanswered Villainous Ogre, followed up swiftly by Moonlit Strider.
 
@@ -131,7 +131,7 @@ On his second land draw he exclaimed in French "Ce ne pas vrai!" or "This is unt
 
 He cast Torii Watchward and passed, intensely looking at the board. Wolfman simply attacked in with his Akki Underling, who was not being helped by Wolfman's hand of three cards. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm6_wolfman_oruel.jpg"></div><div><i>And with the handshake, Olivier's tournament was over.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/c3/bc/c3bcbc2c31dd3108936b73ee9b07c9dfe0894c6c41bb9d9e094a8ea11a97eaf7.jpg"></div><div><i>And with the handshake, Olivier's tournament was over.</i></div></td></tr></tbody></table>
 
 The next turn both Ruel's creatures attacked. A Consuming Vortex on the Villainous Ogre was enough to end his hopes of doing the final point, while the Wayward was chump-blocked by the cohort, and subsequently shot by Frostwielder. 
 

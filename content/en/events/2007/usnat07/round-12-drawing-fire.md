@@ -77,7 +77,7 @@ render_recovery:
 ---
 Patrick Chapin is a man who knows his way around a control deck. Between his ingenious designs and tight plays, he can be considered the American Wafo-Tapa before Wafo-Tapa was Wafo-Tapa… if that makes any sense at all. He's piloting an interesting blue-black Mystical Teachings deck that splashes green for Tarmogoyf and white for Beacon of Immortality.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R12_Sanchez.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kyle Sanchez likes to maintain a relaxed demeanor when playing Magic-and most other times, as far as we can tell.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/37/17/3717cb4bb0d2950c8d06276c6581af7f048d67f4de23a03a5e8f69b1c0e50747.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kyle Sanchez likes to maintain a relaxed demeanor when playing Magic-and most other times, as far as we can tell.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Sitting across from him was impish StarCity writer Kyle Sanchez. Though known as a proficient wizard, Sanchez has earned more renown for his ability to spin a bizarre and intricate yarn behind the computer screen. He has brought a red-white-blue Blink-Touch deck to the table today.
 
@@ -115,7 +115,7 @@ Another Arbiter hit play for Sanchez, and it was soon joined by a Court Hussar. 
 
 Chapin's Goyf was chumped by Hussar, but Sanchez had a Venser, Shaper Savant to bounce his 1/3. After the dust cleared, Chapin killed Sanchez's legends with a Damnation and played another (bigger) Tarmogoyf. Sanchez rebuilt with a third Grand Arbiter and the Court Hussar.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R12_Chapin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Pat Chapin is no stranger to control decks.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/97/b4/97b4cacf6542fbf839f654f3faf997fdc33470b9f95874fd13ff82e70f4cc172.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Pat Chapin is no stranger to control decks.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 When Chapin crashed in with Tarmogoyf, Sanchez put Hussar in its path. After combat, Chapin flashed back Teachings for another Slaughter Pact, which was aimed at the Arbiter. Sanchez came back with a Lightning Angel to put Chapin to 10, but he fell to 9 from the swing back with the Goyf. Chapin then played another Mystical Teachings for yet *another* Slaughter Pact, and Sanchez's Angel hit the bin.
 

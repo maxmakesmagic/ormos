@@ -456,7 +456,7 @@ While Osyp Lebedowicz held court for a crowd of spectators in the front of the f
 
 **Game 1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/R2_Dougherty_Fujita.jpg"><br><i>Osamu Fujita serves, but Rob Dougherty volleys.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/75/05/7505c2ee4ed9353bd0cce7c911dc24dd2d649d87f2b7ae3fd3804600bbc01ab3.jpg"><br><i>Osamu Fujita serves, but Rob Dougherty volleys.</i></td></tr></tbody></table>
 
 Fujita won the roll and opened with a Treetop Village, following up with a Wren’s Run Vanquisher, revealing Imperious Perfect waiting in the wings. Dougherty had Tattermunge Maniac and an Incinerate for the blocker off Mutavault. When Fujita spent his third turn playing Gaea’s Anthem, Dougherty played a second Mutavault and brought the beats, leaving Fujita at 14. He dropped a Fanatic and ended his turn.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 47b7333d3fd9595c12a11a8fc9960bc0f503871d16c0925707fcb8ab76cdd99c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/611.jpg)*Scott Johns*
+![](https://i.ormos.uk/90/8c/908cd1e8a89b4bf18b374154e497f2bce6c425330eebf859267aa502ff032fec.jpg)*Scott Johns*
 
 This was by far the most exciting match I have had a pleasure to watch in recent months. Pustilnik and Johns were still in contention for the Top 8. Johns needed two wins and a draw, while Pustilnik would have to win out in order to make it. Both were playing straight black-red.
 
@@ -62,7 +62,7 @@ In the second game, Johns's opening draw is much stronger. He started off with a
 
 Pustilnik cast a Thunderscape Battlemage with kicker, forcing Johns to discard a pair of creatures. He kept on applying the pressure, eventually getting Johns down to four life, while having Kavu Recluse and Rogue Kavu in play. Johns drew and played Caldera Kavu, with four mana untapped. This left him with no cards in hand. After much deliberation, Pustilnik attacked with both. He traded his Recluse and Scorching Lava for Caldera Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/613.jpg)*Mike Pustilnik*
+![](https://i.ormos.uk/5e/42/5e4275585537216505f5741071f64d852bd4589c2088142d695c6a4652a1c954.jpg)*Mike Pustilnik*
 
 This left Pustilnik with Rogue Kavu as the only non-land permanent in play. He would be able to attack for the kill on the next turn if Johns drew a land. Johns drew a Hooded Kavu and traded it in combat for the Rogue.
 
@@ -80,7 +80,7 @@ On his turn, Johns did indeed attack with both creatures. However, he had anothe
 
 In the third game, Johns came out hard with Lava Zombies and Caldera Kavu. Pustilnik cast a Kavu Recluse and a Thunderscape Battlemage with kicker, but Johns regained card economy by Terminating the Mage when it teamed up with the Kavu to try and block Caldera Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/612.jpg)*Scott Johns vs. Mike Pustilnik*
+![](https://i.ormos.uk/8f/e6/8fe683b0a6d9bb50bf20ace0a7265d5608130196ff5e3ef2ed87a7e742dade40.jpg)*Scott Johns vs. Mike Pustilnik*
 
 Pustilnik cast his second Battlemage and then a Cloud for one, discarding the rest of Johns' hand. However, at the moment Johns already had a Lava Zombie, Caldera Kavu, and five lands in play. Pustilnik drew and cast Do or Die, killing the Zombie. Johns drew a Phyrexian Reaper, but chose to attack Mike down to six rather than cast it.
 

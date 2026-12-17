@@ -448,7 +448,7 @@ When I first saw Nissa, Worldwaker, my first thought was her similarity to [Koth
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terra%20Eternal)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred%20Ground)
+![](https://i.ormos.uk/97/f9/97f9224b94779296128edc107b7385e13c92a15728637802a1f7fbb904ba427a.jpg)
 
 While the deck can beat down with lands, it can also accelerate into ridiculous amounts of mana. Cards like [Comet Storm](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Comet+Storm) and [Banefire](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banefire) offer a secondary route to victory. I also think there will be hilarious games where I just outright win by bloodrushing a [Rubblehulk](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rubblehulk) onto [Inkmoth Nexus](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus). I chose [Marath, Will of the Wild](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marath%2C+Will+of+the+Wild) as my commander for the colors; but he can keep dumping off his +1/+1 counters onto my lands when I don't need him to win on his own. Also amusing that [Feroz's Ban](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feroz%27s+Ban) makes Marath better. 
 

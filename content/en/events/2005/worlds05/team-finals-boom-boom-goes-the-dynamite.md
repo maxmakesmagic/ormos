@@ -86,7 +86,7 @@ render_recovery:
 ---
 This is it - the best player on the best U.S. National Team in years against maybe the best player in the game right now. Masashi Oiso missed a Pro Tour and *still* managed to finish the season mere points away from Player of the Year winner Kenji Tsumura.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/tf_reevesoiso.jpg"></div><div><i>Reeves and Oiso each liked their draft decks.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/5f/3e/5f3e94cafe2e451d0efce9b7bcf7f65545753ffa6145c2b1922df9f6897be487.jpg"></div><div><i>Reeves and Oiso each liked their draft decks.</i></div></td></tr></tbody></table>
 
 During the draft, Oiso managed to put together a solid Dimir deck while Reeves packed in a four-color green deck, continuing a trend of the weekend. With two Last Gasp, two Farseek and a lot of beef, Reeves looked to have a strong base. His double Siege Wurm, Grave-Shell Scarab, and Ursapine all met with Neil's penchant for "boom boom."
 
@@ -100,7 +100,7 @@ Reeves had a turn-three Trophy Hunter squaring off against Terraformer and Morti
 
 Reeves discarded Grave-Shell Scarab and a Forest to the Strands and then shipped his men into the red zone, smashing for five. Oiso got busy on his turn as well, hitting Reeves for six and casting Tidewater Minion. Reeves got in there with Snapping Drake a turn later, adding the hefty Siege Wurm to the board with the life totals showing Oiso at 12 and Reeves at 14. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/tf_oiso.jpg"></div><div><i>Oiso couldn't find enough to stop Reeves in Game 1.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/f4/8c/f48c735f608eb00928d2eff2d64af16b78c01b13f3885a0e8bf962b0318000d3.jpg"></div><div><i>Oiso couldn't find enough to stop Reeves in Game 1.</i></div></td></tr></tbody></table>
 
 Vedalken Dismisser put Snapping Drake back on top of Reeves's library and then an attack by Siege Wurm plus Ribbons of Night removed the Wurm, Mortipede, and the Dismisser from the play area.
 
@@ -120,7 +120,7 @@ Reeves 1, Oiso 0
 
 Reeves again had the first spell in Game 2, casting Transluminant on turn two and Fists of Ironwood (with special Jeroen Remie tokens) on turn three. Oiso still had cast no spells by the time Reeves cast double Farseek on turn 4, but had Neil saying, "Booo, that's not the one I wanted you to play," when he cast Belltower Sphinx on turn five. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/tf_reeves2.jpg"></div><div><i>Despite taking Game 1, Reeves's day ended early when the other two U.S. players lost their matches.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/47/28/47283ec0a799b3319308704b01ddad04aa2b4e496060978f7a8731aed4f88ee4.jpg"></div><div><i>Despite taking Game 1, Reeves's day ended early when the other two U.S. players lost their matches.</i></div></td></tr></tbody></table>
 
 With the weenie brigade now stymied, Reeves made two more men, pitching Snapping Drake and Golgari Brownscale onto the field of battle, giving him a five-to-one creature advantage until Oiso cast Mortipede.
 

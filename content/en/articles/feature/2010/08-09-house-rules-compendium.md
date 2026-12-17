@@ -149,7 +149,7 @@ I looked at her, and she grew thoughtful. We could use spells as land," she said
 
 "For [Fireball](https://web.archive.org/web/20100809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s?" I said hopefully. My vision of free [Polar Kraken](https://web.archive.org/web/20100809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polar+Kraken)s began to fade. The woman next to Anna played a [Boomerang](https://web.archive.org/web/20100809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) on her [Stasis](https://web.archive.org/web/20100809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) and joined the conversation. "I agree with her. It would *completely* change the game dynamics."
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Polar Kraken" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Polar+Kraken"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Stasis" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stasis"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Polar Kraken" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Polar+Kraken"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Stasis" src="https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Anna nodded. "How about if you can put a land token into play by skipping your draw phase? That would be like drawing the land."
 

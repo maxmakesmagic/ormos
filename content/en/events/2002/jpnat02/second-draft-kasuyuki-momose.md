@@ -128,7 +128,7 @@ render_recovery:
   - Centaur Veteran
   occurrences: 111
 ---
-![](http://www.wizards.com/sideboard/images/jpnat02/936.jpg)
+![](https://i.ormos.uk/85/96/8596459a3fc7b5b89b228372a6d1f39507798a2a50fbabde32fb3145ae70d304.jpg)
 
 <table>&#10;  <tbody><tr>&#10;    <td> </td>&#10;    <td>Akira AsaharaW</td>&#10;    <td>Yuusuke Wakisaka</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Shinsuke Hayashi</td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td>Katsuhiro Mori</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Yuusuke Sasaki</td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td>&#10;      <b>Kazuyuki Momose</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td>Tsuyoshi Ikeda</td>&#10;    <td>Noriaki Masui</td>&#10;    <td> </td>&#10;  </tr>&#10;</tbody></table>
 

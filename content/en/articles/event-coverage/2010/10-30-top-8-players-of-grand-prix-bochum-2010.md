@@ -44,7 +44,7 @@ archive_source:
   sha256: 64527b2e94fa2a84b9eeb03fa264aef0dc9553d01550258a14c5c532c63d505e
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpboch10/t8_geertjan_woltjes.jpg)<
+![](https://i.ormos.uk/71/a0/71a077acb72031b63728571dea04fdf0c44cb878f984df88b6d37b207c2979ca.jpg)<
 
 *Geertjan Woltjes*
 
@@ -67,7 +67,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpboch10/t8_martin_juza.jpg)
+![](https://i.ormos.uk/fb/df/fbdf1dd53d9dd8000c9a9aa40efdb16a896b3ef2c28b3ac259ffa8d0a8c387df.jpg)
 
 *Martin Juza*
 
@@ -90,7 +90,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpboch10/t8_matthias_kunzler.jpg)
+![](https://i.ormos.uk/cc/36/cc364a12c3b8f94dae43ec7120edc73832a04b038a4e24f02265a85f224a481c.jpg)
 
 *Mathias Künzler*
 
@@ -113,7 +113,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpboch10/t8_yves_sele.jpg)
+![](https://i.ormos.uk/5e/57/5e576230d426c84b40b57c54c1f6256d0cd669258e6b27b40367c9e44a6eda09.jpg)
 
 *Yves Sele*
 
@@ -136,7 +136,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpboch10/t8_jonas_kostler.jpg)
+![](https://i.ormos.uk/a2/c1/a2c18104cb2519237abf0f7ee6532b055d7c5968699d662b69cf51e368922c2d.jpg)
 
 *Jonas Köstler*
 
@@ -159,7 +159,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpboch10/t8_sok-yong_lee.jpg)
+![](https://i.ormos.uk/ab/1b/ab1b2bdaa50fc683976d734a5997aa45aacf4407eaabf19ea813862e5c3358eb.jpg)
 
 *Sok-yong Lee*
 
@@ -183,7 +183,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpboch10/t8_julien_perez.jpg)
+![](https://i.ormos.uk/44/0f/440ff2afb09fbb8e4da262ec719ec9a3bb7f7afb3bd1fb14d67de7f19f0a8183.jpg)
 
 *Julien Perez*
 
@@ -204,7 +204,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpboch10/t8_manuel_mayer.jpg)
+![](https://i.ormos.uk/ae/cd/aecd83455fceb184840e8d6c2a983f9b262ae642c9789a0536b2a52aab81ea28.jpg)
 
 *Manuel Mayer*
 

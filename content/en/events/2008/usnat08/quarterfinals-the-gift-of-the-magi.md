@@ -83,7 +83,7 @@ render_recovery:
   - Flame Javelin
   occurrences: 65
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/qf1_herberholz2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mark Herberholz and Michael Jacob square off.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/11/d8/11d894bb9b7dd127e59f4ccdd611b704777c15b7aa8046b76e1e7cabfe2452a6.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mark Herberholz and Michael Jacob square off.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Mark Herberholz and Michael Jacob are no strangers to the Sunday stage... or each other. The pair of Michiganites spent much of their time preparing together at R.I.W. Hobbies along with Josh Wludyka, Patrick Chapin, and others. They even had matching shirts.
 
@@ -119,7 +119,7 @@ Speaking of sideboards, Jacob removed his Skreds and traded them for Murderous R
 
 While they shuffled up, Jacob got a bit chatty and mentioned that he had heard Herberholz was just too lazy to go get Wrath of God instead of Damnation for his deck.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/qf_herberholz.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mark Herberholz is playing the five-color Quick ‘n Toast deck...</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d8/5e/d85e06546008d6d01acf81a06d8da899d8f9a07ccef7613db0a69aeca16c0d2b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mark Herberholz is playing the five-color Quick ‘n Toast deck...</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 "Yeah, I already had the Damnations in front of me," said Herberholz, a testament to just how flexible the Quick ‘n Toast mana base can be.
 
@@ -149,7 +149,7 @@ Herberholz again elected to play first, because nothing about **Magic** had chan
 
 Jacobs kept and led with Figure of Destiny, while Herberholz answered with a Wall of Roots. Jacobs simply grew his Figure on the attack and played a Magus of the Scroll while Herberholz evoked a Mulldrifter.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/qf1_jacob.jpg">&#10;        </div>&#10;        <div>&#10;          <i>...but Michael Jacob has toast for breakfast.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/00/be/00beebfbc912d69cb2eebe8841c932e3609dc27acf6e2708534cc29073ef4685.jpg">&#10;        </div>&#10;        <div>&#10;          <i>...but Michael Jacob has toast for breakfast.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 On Jacob’s third turn, he attacked with Magus of the Scroll and a 2/2 Figure of Destiny, which combined with a Flame Javelin to finish the Wall off.
 

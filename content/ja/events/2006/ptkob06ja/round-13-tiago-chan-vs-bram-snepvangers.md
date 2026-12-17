@@ -439,7 +439,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Round%2013%20Tiago.jpg"><br><i>Tiago Chan</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8c/64/8c64d1425cae1e03c62453c5762d34255d4a8f0d8d36cf942321ca57d8018ae7.jpg"><br><i>Tiago Chan</i></td></tr></tbody></table>
 
 2日間の長期に渡って行なわれているプロツアー神戸の予選ラウンドも、最後のドラフトを終え、残り3試合となった。
 
@@ -481,7 +481,7 @@ Tiagoは2ターン目に《森/Forest》をセットから《明日への探索/
 
 試合前の幸せな笑顔はどこへやら気難しげに眉をひそめ、盛んに首をひねるTiago。やはり、Game 1がどうにも納得できなかった様子だ。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Round%2013%20Bram.jpg"><br><i>Bram Snepvangers</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6e/1a/6e1a1fb4ca3beddb5d0c4ee9398b66c2d4e8d3831fea2a54d78c4362ee19187e.jpg"><br><i>Bram Snepvangers</i></td></tr></tbody></table>
 
 ### Game 2
 

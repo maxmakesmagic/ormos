@@ -85,7 +85,7 @@ When I talked to Siron after the draft, he was quite confident. "If I don't win 
 
 Siron won the die roll and elected to play first with a hand of Blademane Baku, Ogre Recluse, Akki Underling, and four Mountains. Oiso, with the less consistent deck, chose to send his hand back, and then kept his six.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/j_qf_oiso.jpg"></div><div><i>An all-too-familiar sight for Masashi Oiso -- not enough land, and a huge grip for Siron.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/fe/f7/fef700f50e1191b30537cd62978012791c2637c50080271f5a71274714ad4c8a.jpg"></div><div><i>An all-too-familiar sight for Masashi Oiso -- not enough land, and a huge grip for Siron.</i></div></td></tr></tbody></table>
 
 Siron curved out with Akki Underling, Blademane Baku, and Ogre Recluse. Oiso had a key Rend Flesh for the Ogre, but no fourth land. Ghost-Lit Raider from Siron added a counter to the Baku and made life difficult for Oiso as it took down a Kami of the Hunt. Oiso still had no fourth land and also had no play on his turn.
 
@@ -109,7 +109,7 @@ Siron 2, Oiso 0
 
 O-Naginata and Petalmane Baku showed up for Oiso, but Siron trumped with a turn-two Akki Underling, a play that's quite powerful on the draw. The Underling cracked in for four on the third turn and Siron summoned the devastating Ghost-Lit Raider. The universe was surely mocking Oiso at this point, as he again stalled on three lands, this time three Forests. He could only make a Kami of the Hunt and add a counter to his Baku.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/j_qf_siron.jpg"></div><div><i>Siron quickly picked off Oiso's threats.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/e2/27/e227a2a0c0d4a568ffdce7b0d09263325bc9789b1a41e86b2e921fe6177d1f34.jpg"></div><div><i>Siron quickly picked off Oiso's threats.</i></div></td></tr></tbody></table>
 
 Siron untapped and lapsed into thought. He tapped three lands, untapped them, then tapped them again and gunned down the Kami of the Hunt. Underling got in for two and Siron chose not to play a land. He had six cards and intended to let the Underling go large again next turn.
 

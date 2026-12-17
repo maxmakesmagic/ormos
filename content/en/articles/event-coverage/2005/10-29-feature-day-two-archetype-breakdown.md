@@ -85,7 +85,7 @@ To the right is the list of every archetype that netted 15 points or more and ma
 
 As expected, Affinity -- the most commonly played Day One deck -- had the most players in Day Two. While there was some variation of lists, the most common decision being Bob or no, all the Affinity lists shared the potential of blistering fast wins. However, the Affinity deck was not the day's most successful archetype. Due to a prevalence of severe sideboard hate, maindeck hate, and mirror matches, Affinity produced only a 40 percent Day Two rate. A respectable showing, but definitely not the most successful of the big archetypes.
 
-![Isochron Scepter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)
+![Isochron Scepter](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)
 
 No Stick, or Scepter Chant, placed 12 players in Day Two out of the 18 total that ran the deck. The 67 percent success rate is quite impressive, especially when one considers it was just as expected as Affinity, and people really like have [Pithing Needle](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)s nearby.
 

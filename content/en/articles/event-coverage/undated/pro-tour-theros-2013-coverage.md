@@ -164,7 +164,7 @@ Jeremy Dezani(Mono-Blue Devotion)vs.(20) Makihito Mihara(Colossal Gruul) (25) Sa
 
 Pierre Dagen(Mono-Blue Devotion)vs.Guillaume Wafo-Tapa(Esper Control) (20) Makihito Mihara(Colossal Gruul)vs. Paul Rietzl(Orzhov Midrange) Jeremy Dezani(Mono-Blue Devotion)vs.(20) Makihito...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/ptthe_hero.jpg)](/en/events/2013/ptthe/quarterfinals-the-heros-quest) 
+[![](https://i.ormos.uk/51/35/51356d58f03acad106f745fc1498b5a1e7491da1cd495040353b0618305c258a.jpg)](/en/events/2013/ptthe/quarterfinals-the-heros-quest) 
 
 [Article](/en/events/2013/ptthe/quarterfinals-the-heros-quest) October 13, 2013 
 
@@ -1336,7 +1336,7 @@ DAY TWO:   [9](https://web.archive.org/web/20160919035438/http://magic.wizards.
 
     Kamiel Cornelissen (Mono-Red Devotion) vs. Jeremy Dezani (Mono-Blue Devotion) (25) Sam Black (Mono-Blue Devotion) vs. Kentarou Yamamoto (Mono-Black Devotion)   Pierre...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/ptthe_hero.jpg)](/en/events/2013/ptthe/quarterfinals-the-heros-quest) 
+[![](https://i.ormos.uk/51/35/51356d58f03acad106f745fc1498b5a1e7491da1cd495040353b0618305c258a.jpg)](/en/events/2013/ptthe/quarterfinals-the-heros-quest) 
 
 [article Pro Tour Theros 2013](/en/events/2013/ptthe/quarterfinals-the-heros-quest) October 13, 2013 
 

@@ -73,7 +73,7 @@ render_recovery:
   - Shock
   occurrences: 21
 ---
-![](https://www.wizards.com/sideboard/images/gputs02/923.jpg)
+![](https://i.ormos.uk/43/40/4340f8989fa19f08e4593452282a3c21bca15742e71979144f042c650af6cbed.jpg)
 
 Rei Hashimoto is a pro player from about four years ago. He was the sort that was always winning qualifiers, but then never attending. The expense and school resposibilities kept him from all but a few tours. He never really left the scene, though, and he's back with a vengeance. His opponent, Masashi Oiso somewhat less of a star, and is frankly blown away by his success thusfar. Coincidentally, these two were the only ones at the table drafting white cards. Hashimoto has the better deck, but it's sure to be a close one. 
 

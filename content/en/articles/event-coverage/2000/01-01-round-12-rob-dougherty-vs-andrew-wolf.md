@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a591.jpg)*Rob Dougherty vs. Andrew Wolf*
+![](https://i.ormos.uk/d7/5d/d75df4ef6f947efc28d1db1fb1025ee4b7bed9b9bb54957d1c0ac1d37740168d.jpg)*Rob Dougherty vs. Andrew Wolf*
 
 Andrew Wolf sees this tournament as the moment his comeback blossoms. On and off the Tour since his 1998 Top 8 in L.A., Wolf is a longtime friend of the Deadguys, and has a reputation as a genuinely nice guy. He's up against one of the game's current strongmen, Rob Dougherty. After the draft, Dougherty made no bones about his deck being awful. Wolf is lucky enough to have one of the table's best deck.
 
@@ -61,7 +61,7 @@ Now Wolf was swinging. The Tiger returned, but met Repel on its next attack. Dir
 
 Dougherty had to content himself with a bunch of small soldiers in the second game. Diligent Farmhand teamed up with Skyshooter in a fabulous display of attacking for two. Dougherty encouraged them, saying "Serve, my little beaters!"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a592.jpg)*Rob Dougherty*
+![](https://i.ormos.uk/af/ce/afce706929b89a941b58cffeccef53aa2197cf8c9a45cf359a89ffe283ffd729.jpg)*Rob Dougherty*
 
 Both players waited. Dougherty's Stalking Tiger came a turn late, and was Aether Bursted. Wolf reclaimed his spell with Scrivener. Dougherty Firebolted and dropped Wolf to eleven. The Tiger came back. Wolf finally found a solid defender in Rotting Giant. Dougherty suicided his Tiger into it, watching Wolf use his Burst for the save. The last of Dougherty's offense was Krosan Beast. He had two cards in his graveyard.
 
@@ -71,7 +71,7 @@ Wolf came down with Dirty Wererat. Dougherty drew Muscle Burst. He Charged up th
 
 Dougherty tried to be happy with his draw of Chatter of the Squirrel, making two tokens. Frightcrawler gave him more evasion problems. He continued to draw land. Gravedigger got Rotting Giant back for more.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a593.jpg)*Andrew Wolf*
+![](https://i.ormos.uk/f0/81/f081d863454de257372102c820ae7c4eb34e2c89fb91268d60a34ed9e3854802.jpg)*Andrew Wolf*
 
 With Wolf at seven and looking strong, Dougherty decided he needed to play to burn him out. He drew Mad Dog, and got the party started by flashing back his Firebolt. Wolf got the Imp back with Morgue Theft. Dougherty drew Rabid Elephant and Charged it up. Later he said he said it was a necessary move, costing Wolf a card in hand. He couldn't play for a long-term surprise Charge, because of Wolf's Aether Burst. Wolf attacked and lost both his Imp and Horror to the Skyshooter.
 

@@ -79,7 +79,7 @@ render_recovery:
 ---
 Tom Harle won English Nationals back when it was just a qualifier event for UK Nationals. The best that he has done at the event since was a 2nd place finish back when Invasion and *Odyssey* block were legal. Now it looks like English Nationals is disappearing in the face of UK Nationals' return, and on 4-0, Tom was keen to secure the title that would last for quite a while.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ennat06/harle.jpg"></div><div><i>Tom Harle, the biggest Hobbit in town</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/42/a2/42a27e51fc77daffb9c20eedc8cc1d72f056caefe6dcc8be984e2af915f81064.jpg"></div><div><i>Tom Harle, the biggest Hobbit in town</i></div></td></tr></tbody></table>
 
 On the other side of the table was Stefano Gattolin, an Italian by birth and World Cup Celebration, but a resident in England for a good few years now. 
 
@@ -115,7 +115,7 @@ Had Stefano had some green mana, he could have mounted a counterattack with his 
 
 For the decider, Stefano elected to go first, and asked his deck for a good hand. Either it wasn't listening or it just didn't care. His mulligan, however, did seem pretty powerful. It contained a certain dragon legend known as Niv Mizzet. If Stefano got to 6 mana, Tom would be in a lot of trouble. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ennat06/gattolin.jpg"></div><div><i>Stefano Gattolin</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/5b/75/5b755998a416f56fc2c163fe87c1d83d01883cf8a7c0c0bbeac5eceadc03435a.jpg"></div><div><i>Stefano Gattolin</i></div></td></tr></tbody></table>
 
 Gattolin led with Izzet Guildmage, while Tom had a Dryad Sophisticate, who remained, for the time being, blockable. Stefano got in one cheeky hit, and played a Surveilling Sprite, before the game stalled a little on the ground thanks to a Carven Caryatid from Tom. 
 

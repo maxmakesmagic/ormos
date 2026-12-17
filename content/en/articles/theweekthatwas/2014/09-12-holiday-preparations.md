@@ -65,7 +65,7 @@ Of course "tearing up the card competition on the Left Coast" was just what Holi
 
 "Who was I paired against? Hall of Famer Brian Kibler! Luckily, I was able to vanquish the giant and win the tournament, but I definitely felt starstruck," admitted Holiday, who then had to get past none other than Eric Froehlich in the semifinals before winning the whole event against Sammy Tukeman.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsd13/trophy.JPG)
+![](https://i.ormos.uk/92/49/9249abe2e30527b61198f801b2971d138ada90ce3d5571a1e5211ad9977becfc.jpg)
 
 *Holiday, after winning GP San Diego 2013*
 
@@ -97,7 +97,7 @@ I am looking forward to seeing what Holiday can accomplish on the Pro Tour and t
 
 # August Player of the Month: Ivan Floch ([#MTGPoM](https://twitter.com/hashtag/mtgpom))
 
-![](http://magic.wizards.com/sites/mtg/files/potm_twtw20140912.jpg)
+![](https://i.ormos.uk/c4/54/c4547e052a137ea74d1c1bee94c1fb7615783d304d451967d00a02001b94dda7.jpg)
 
 There was definitely a call for Owen Turtenwald to emerge as the Player of the Month for August. He had a Pro Tour Top 4 finish and a Grand Prix win, which to some reader's minds eclipsed a "mere" Pro Tour victory.
 

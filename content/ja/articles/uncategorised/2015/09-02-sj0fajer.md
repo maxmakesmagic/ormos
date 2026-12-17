@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/988.jpg)
+![](https://i.ormos.uk/f7/e7/f7e7ece8e4a259ee4a9a0e33a46b5edda87ac35df83fe928ec4918ebc0088154.jpg)
 
 「Destructive Flow は一つのキーポイントになりうるだろう」  
  -Zvi Mowshowitz

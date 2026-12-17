@@ -111,7 +111,7 @@ render_recovery:
 
 **■ゴドー・システム** 
 
-![](http://www.wizards.com/sideboard/images/gpnii05/sf_godo.jpg)
+![](https://i.ormos.uk/42/41/4241bccfd888c21bf61bf98df96d93b44a4ee9bdc8dcf00c80b6384861334886.jpg)
 
 《山賊の頭、伍堂/Godo, Bandit Warlord》  
  ＋《龍の牙、辰正/Tatsumasa, the Dragon's Fang》  

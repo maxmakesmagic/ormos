@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a886.jpg)*Ryan Fuller vs. Brian Hegstad*
+![](https://i.ormos.uk/62/b9/62b98d9396388ed74585898f312714c3e6d1d5f95774288a22bc16bedf4d9b26.jpg)*Ryan Fuller vs. Brian Hegstad*
 
 もはや説明も不要であろうABU（ AlphaBetaUnlimited.com ） の Ryan Fuller 。対するは昨年のアメリカ代表であり、最近好調な Brian Hegstad 。GP 仙台にも遠征してきており、ターボランドを使っていた、と言えば分かる人は分かるだろうか。  
  Fullerが前回のニューオーリンズマスターズの決勝で敗れた Chris Benafel の分まで執念を燃やしている、かどうかは分からない。むしろプロツアーの後に行われるイベントであるため疲れきっている様子である。  
@@ -105,7 +105,7 @@ Fuller
 
 先に土地を引き当て始めたのは Fuller 。 Hegstad は《記憶の欠落/Memory Lapse》を使われていてはいつまでたっても土地を引けないと悟ったか、3 枚抱えている《 Peek / のぞき見 》を使うのをあきらめたのが成功し、遅れてではあるが土地を引き始める。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a885.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/b5/c4/b5c4a1bfcc01876cb3e52ca5291a0c61fd28d33c7bd6bdef2daa98ae76ea82b2.jpg)*Ryan Fuller*
 
 確かに土地を引いてはいるのだが、《サングラスの草原/Sungrass Prairie》、《沿岸の塔/Coastal Tower》と冴えない並び方で、その隙に Fuller が《嘘か真か/Fact or Fiction》。　　Hegstad は《撹乱/Disrupt》を警戒してフィルターランドを使ってまで 1 マナ残しての《記憶の欠落/Memory Lapse》を試みるが、そこでまさかの《 Divert / 方向転換 》。
 
@@ -120,7 +120,7 @@ Hegstad 1－1 Fuller
 
 Hegstad は Fuller よりも土地自体は並んでいるのだが、 2 枚の《サングラスの草原/Sungrass Prairie》が足かせになってしまっている。サイドに《獣群の呼び声/Call of the Herd》や《 Wild Mongrel / 野生の雑種犬 》があるとはいえ、《吸収/Absorb》などの弊害にもなるのに、なぜ白青の方のフィルターランドを使用しないのだろうか？非常に疑問である。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a887.jpg)*Brian Hegstad*
+![](https://i.ormos.uk/82/d8/82d821f4c7b51cf8c901d98c551e2f7ea7c23b6d16625999ec57ddafd0597952.jpg)*Brian Hegstad*
 
 結局先に土地を引き始めたのは Hegstad 。自分から攻められるカードであるはずの《翻弄する魔道士/Meddling Mage》を 2 枚もディスカードしておいて、《嘘か真か/Fact or Fiction》で手札が増えてしまって困っているところでトップデッキ！そのまま Fuller が連打する《Psychatog / サイカトグ》を《記憶の欠落/Memory Lapse》、《Repulse/排撃》などでかわしていく。
 

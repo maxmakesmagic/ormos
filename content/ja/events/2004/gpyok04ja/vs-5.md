@@ -141,7 +141,7 @@ render_recovery:
   - Honor-Worn Shaku
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpyoko04/qf1_1.jpg)
+![](https://i.ormos.uk/e6/d2/e6d2df9e2f04226f98df671240fe37c6f115cb9d9ee118ff03ff4d28d26964d7.jpg)
 
 緊張のロチェスタードラフトを終え、席についた2 人のプレイヤー、森田と加藤。  
  今更ではあるが、彼らの経歴を振り返ってみよう。
@@ -213,7 +213,7 @@ render_recovery:
 
 森田先手でゲームが始まり、山を 3 枚セットから《名誉に磨り減った笏/Honor-Worn Shaku》と、島の引けない森田。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/qf1_2.jpg)
+![](https://i.ormos.uk/1d/b0/1db0eca6bde76a960f15c0413a16bda10f09d5142aa1c0d7959c3f4b216c59a1.jpg)
 
 対照的に加藤は《悪忌の雪崩使い/Akki Avalanchers》、《かまどの神/Hearth Kami》などの軽量クリーチャーをどんどん展開し、森田の赤い除去が飛んでこようとも、それを上回る勢いでクリーチャーを召喚する。
 

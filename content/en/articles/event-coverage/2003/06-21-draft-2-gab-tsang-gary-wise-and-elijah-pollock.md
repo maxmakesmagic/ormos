@@ -44,7 +44,7 @@ archive_source:
   sha256: 5acdddad1bf59e590da7bea0eae1ae35788da59b92628c6a69711faa3e9a6e9a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/a953.jpg)
+![](https://i.ormos.uk/f6/50/f650e41379dc23b05234960bae370f426083a9fe515d37810709cd305ab60524.jpg)
 
 Three players in the draft were firmly u/w within a handful of picks. Two of them were Gary Wise and Gab Tsang who were sitting one seat apart. In between them sat Guillaume Daoust—being fed by Gab—who would be Gab's first round opponent since they were the only two players remaining with 6-0 records.
 

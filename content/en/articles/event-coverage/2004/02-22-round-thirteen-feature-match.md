@@ -44,7 +44,7 @@ archive_source:
   sha256: f1f8b2855d5a33932a97cc9a94c15d01d4793572288804e61bab76b61a621161
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/r14fm1_1.jpg)
+![](https://i.ormos.uk/10/a1/10a1fbf74420b5b191e23d6fac1724e893a43f49d1d85a1f5aae62940544c9bf.jpg)
 
 ### Game 1
 
@@ -60,7 +60,7 @@ Raul Mestre 0 - Raphael Levy 1
 
 Raul's explosive start of two [Vedalken Engineer](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Engineer)s, [Spire Golem](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem), [Cobalt Golem](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobalt+Golem) and [Nim Devourer](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Devourer) had to deal with a Leonin Den Guard equiped with [Vulshok Gauntlets](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Gauntlets).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/r14fm1_2.jpg)
+![](https://i.ormos.uk/07/bd/07bdc602e8361706f08091cfebc9ea86ee9a68477ba28bdaeeac6d2e29ba7131.jpg)
 
 They started a race for damage, with Raphael using an [Essence Drain](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain) on the [Cobalt Golem](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobalt+Golem), an [Echoing Decay](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Decay) on the Nim and Raul casting a [Betrayal of Flesh](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Betrayal+of+Flesh) with entwine on the guard, bringing the Nim back to life.
 

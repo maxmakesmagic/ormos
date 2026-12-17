@@ -421,7 +421,7 @@ render_recovery:
   - Ray of Revelation
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a393.jpg)言うなれば、新旧の「Mr.Extended」対決。
+![](https://i.ormos.uk/ff/7e/ff7e92d0dd3455fefa7c38c62ed73227b69760bd2baafc6b3d608306f11be9f3.jpg)言うなれば、新旧の「Mr.Extended」対決。
 
 青き《Force of Will》時代の王道デッキ、「Oath」をデザインしたのがMaher。そして「Benzo」と「Wild Zombies」によって黒い時代の幕を開いたのがこのDougherty。
 
@@ -476,7 +476,7 @@ Maherは《ドルイド》を失ってしまった直後に《ラノワールの
 
 **Game 2** 
 
-![](http://www.wizards.com/sideboard/images/pthou02/a396.jpg)
+![](https://i.ormos.uk/2a/16/2a1637c8a727224461dda72b6ade989271779786bfed62be8df2426607f7f0ed.jpg)
 
 まったくどうでもいい話なのだが、二人とも日本勢の「ぎゃざ・スリーブ」を使っているようだ。総じて、日本勢のカードサプライ用品はツアーで評判がいい。ちなみに、Phoenix Foundationの面々が愛用しているのがKanon（･･･だったはず）のデッキケースだったりもする。
 
@@ -530,7 +530,7 @@ Doughertyは第1ターンをドローゴーで終え、Maherは第2ターンに�
 
 という5枚をKeepした。
 
-![](http://www.wizards.com/sideboard/images/pthou02/a405.jpg)
+![](https://i.ormos.uk/27/6f/276fcdda06fe7c4040fa82c24b9476f69c4354b16cfe50fc1092e88d8983f508.jpg)
 
 そして、開幕《強迫/Duress》で《次元の狭間/Planar Void》を叩き落すも、《ファイレクシアの抹殺者/Phyrexian Negator》が控えていることを確認することになってしまう。
 

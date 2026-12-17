@@ -152,7 +152,7 @@ My second pick in pack two left me with a choice of [Alhammarret, High Arbiter](
 
 The rest of the pack wasn't great for me, but I did manage to get another [Skaab Goliath](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skaab+Goliath) along with a few other flavorful cards like [Bone to Ash](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+to+Ash), [Returned Centaur](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Centaur), and [Macabre Waltz](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Macabre+Waltz). I also got a [Revenant](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revenant)—not a very good creature in a deck that wanted to remove creature cards from the graveyard for [Skaab Goliath](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skaab+Goliath), but I couldn't pass up on its cool art and flavor text.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Revenant)](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revenant)
+[![](https://i.ormos.uk/2e/16/2e1624c521ba51f7acc5d6470b07eb8e259449db06ebec650b11404c3881a8d6.jpg)](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revenant)
 
 In the end, this was my deck:
 

@@ -52,7 +52,7 @@ Hoaen, who had the chance to watch the end of Olivier's previous match, knew he 
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm3_ruels.jpg)*Back-to-back Ruels in the feature match pit.*
+![](https://i.ormos.uk/41/6c/416c67113da7b9a0b183e30df6eb6c66f5b6609d40058ee2fdc86e00f5c385d7.jpg)*Back-to-back Ruels in the feature match pit.*
 
 Essentially a control-on-control matchup, the first blow landed when Olivier resolved a Gifts at the end of one of Hoaen's turns, revealing [Nightmare Void](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Void), [Sensei's Divining Top](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), Yosei, and [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp). Hoaen let him have the dragon and [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp), but the key moment was next turn, when he was able to use a [Hinder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hinder) to send the [Nightmare Void](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Void) to the bottom when Ruel dredged it up next turn, avoiding what could have been a devastating threat. Kokusho ran into [Mana Leak](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), and Hoaen began to pull away as an active [Jushi Apprentice](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice) began filling his hand. Things got even worse for Ruel when [Azami, Lady of Scrolls](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azami%2C+Lady+of+Scrolls), joined the table.
 
@@ -68,7 +68,7 @@ Everyone that could see the board had a good laugh at that one. Instead, he had 
 
 ### **Game 2**
 
-**![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm3_ruelhoaen.jpg)*A view from high atop the Feature Match bridge.***
+**![](https://i.ormos.uk/7d/c5/7dc5b66b1a3f437d06b04ce5b95990ef4d4b4c64eaf5e30a5ef284ddf92bbcdd.jpg)*A view from high atop the Feature Match bridge.***
 
 **Olivier had a very smooth draw for this one, playing out Top, [Sakura-Tribe Elder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), and then [Kodama's Reach](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), which ran into a [Mana Leak](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). Hoaen was stuck on two land, but had another Leak for Reach No. 2. Things looked up considerably for Rich when he found a [Dimir Aqueduct](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Aqueduct). With only one land untapped he was vulnerable this turn however, but the French player had to settle for a disappointing [Farseek](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek).** 
 
@@ -78,7 +78,7 @@ Everyone that could see the board had a good laugh at that one. Instead, he had 
 
 **He sent Meloku No. 1 to the graveyard, but No. 2 came into play with 3 mana to cover it. Ruel brought back the [Nightmare Void](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Void) to take out the last Meloku, but even though it was [Nightmare Void](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Void) 2, Meloku 1, that single Meloku looked to be more than enough to put the game away.** 
 
-**![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm3_hoaen.jpg)*Rich sported a new blue hairstyle for Worlds.***
+**![](https://i.ormos.uk/38/44/3844f4b4a5746f6d04418f23f2dfbe27fb79ac2b21932a3402abae14308c8dfc.jpg)*Rich sported a new blue hairstyle for Worlds.***
 
 **However, Ruel was able to use shuffle+Top tricks to find a [Putrefy](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) and take out the Meloku that managed to hit play, which resulted in six tokens. As bad as it still looked, it still wasn't over though, as Ruel next had [Hideous Laughter](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter) to wipe the board.** 
 

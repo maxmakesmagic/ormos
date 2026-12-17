@@ -60,7 +60,7 @@ Harvey was not willing to part with his deed. He chose to go down to one life (h
 
 ### Game 2
 
-![Yavimaya Elder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Elder)
+![Yavimaya Elder](https://i.ormos.uk/99/67/99677c5cfe6ec3dc163e04961f7b90d6852c586f5b55eaf788e8dcc3f8c31406.jpg)
 
 Both players took some early damage from their pain lands as Harvey cast a Bird of Paradise on turn 1 and Cunningham matched with [Basking Rootwalla](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla). Harvey used his turn 2 [Yavimaya Elder](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Elder) to block the lizard. Not only did that force Cunningham to tap out, stunting his board development, it also provided Harvey with two more lands, ensuring that he will not be mana-hosed this game. Harvey made things worse yet for Cunningham by summoning [Spike Weaver](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Weaver). Cunningham sent his team up to the air by discarding [Wonder](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) to an [Aquamoeba](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) he summoned on his third turn. Rather than take four points of damage, Harvey took a counter off of his Weaver.
 

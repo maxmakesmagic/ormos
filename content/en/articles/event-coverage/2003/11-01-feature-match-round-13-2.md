@@ -44,13 +44,13 @@ archive_source:
   sha256: df4352f4999a5406a9bd3ff80c63dacd667759ee772516a44f6fb18f384e613c
 render_recovery: []
 ---
-![Feature Match: Thoren vs. Cunningham](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/874.jpg)
+![Feature Match: Thoren vs. Cunningham](https://i.ormos.uk/b3/43/b343dee901d19737a26b96d035ba39ef28718d1b25312380fb280f92d00801e1.jpg)
 
 The mood was rather subdued as the players sat down to shuffle up for this match. Jens Thoren, otherwise known as the [Silent Assassin](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Assassin), was quiet as usual, in addition to looking a little peaked. He claimed it wasn't from a night out on the town, but given that last night was Halloween and we're in New Orleans, who really knows. He brought Team Punisher's build of Blue/Red [Tinker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) Stax to the table. Jeff Cunningham, on the other hand, was playing [Psychatog](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) with a splash of Red.
 
 ### Game 1
 
-![JC is 40% style, 60% substance](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/871.jpg)
+![JC is 40% style, 60% substance](https://i.ormos.uk/d6/1a/d61a3c7ed9df7468e013ec6d713c40e4c9f9b6d8d5889efaed2fd1df356cbbdd.jpg)
 
 Jeff won the right to go first when Jens selected the hand that wasn't holding the glass bead. He led off with [Island](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and passed the turn. Jens had [City of Brass](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass) and a [Goblin Welder](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Welder), which was fine with Jeff as he played [Engineered Plague](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Plague) on turn two off of a [Psychatog](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)-imprinted [Chrome Mox](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox). Jens came back with [Ancient Tomb](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb) into Monolith, which fueled his [Thirst for Knowledge](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) plus [Voltaic Key](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key).
 
@@ -68,7 +68,7 @@ Jens Thoren 1 - Jeff Cunningham 0
 
 ### Game 2
 
-![Jens Thoren, immobile.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/872.jpg)
+![Jens Thoren, immobile.](https://i.ormos.uk/50/04/5004bbeaaf3b98b0d39eb0ef094fe4d5d28fcde1cb57231d6d5722bfcb2ee2f6.jpg)
 
 The next game began with a "Good luck" from Jens and a "Thanks" from Jeff, who then led with an [Island](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). Thoren had [Ancient Tomb](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb) followed by Greaves on his first turn, and Cunningham [Brainstorm](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)ed on end step. This was followed by [Bloodstained Mire](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstained+Mire), which fetched a mountain that was used to pay for an [Ice](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice) on Thoren's land during upkeep. Another uneventful turn passed for Jeff, though on Thoren's turn he killed a [Metalworker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker), this time with the red half of [Fire](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)/[Ice](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice). He then played his fourth land and cast [Fact or Fiction](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) in response to Jens's turn four [Metalworker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker).
 

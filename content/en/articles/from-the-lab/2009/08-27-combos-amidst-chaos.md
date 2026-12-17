@@ -102,11 +102,11 @@ Triple Double
 
 When I read a spoiler for a new set for the first time, I mark the cards that produced a visceral reaction. Some of these cards wind up becoming my favorite cards in the set. Of course, I also take flavor text and art and fun-based playability into account. For an immediate gasp of awe, though, not much beats [Sen Triplets](https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sen+Triplets).
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl53_sen1.jpg)  
+![](https://i.ormos.uk/a5/cf/a5cfee1f9209ffab316c4c23e2a2b2803b93c60bcb2aaa61078b937cc5be1856.jpg)  
 
 Although the ability of [Sen Triplets](https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sen+Triplets) is condensed to one giant text line, there's a lot of things going on with it. Let's go through its mini-abilities one at a time. (I'll use its Oracle text, which isn't much different from the original.)
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl53_sen2.jpg)  
+![](https://i.ormos.uk/ed/16/ed166aff8e3eb29549cee8ba5daccae562945d6c0d3c961a9a8542360718df4b.jpg)  
 
 **At the beginning of your upkeep, choose target opponent.** – This one is necessary, but not exactly combo material. Moving on.
 
@@ -116,7 +116,7 @@ Although the ability of [Sen Triplets](https://web.archive.org/web/2009082700000
 
 **or activate abilities** – This is another method of completely nullifying your opponent on your turn, ensuring that he or she can't even cycle cards or tap permanents.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl53_sen4.jpg)  
+![](https://i.ormos.uk/d2/d1/d2d1e529ead908520dbf07e55697b54843468df6a28484891256c5cf0e1fea13.jpg)  
 
 **and plays with his or her hand revealed. –** So, [Sen Triplets](https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sen+Triplets) is also a pseudo-[Telepathy](https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telepathy). Sure, it only works on your turn, but that should still give you a good idea of what to expect when you pass the turn.
 
@@ -282,7 +282,7 @@ I could go with another relatively straightforward deck based around high-powere
 
 I'm talking about certain creatures from the olden days. Specific creatures that, during combat, gave you a choice between dealing damage or a different effect. For reference, some of the more prominent ones here are [Bone Dancer](https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Dancer) and [Dwarven Vigilantes](https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Vigilantes). Keeper of Tresserhorn goes a step further, and doesn't even give you the option of dealing damage normally.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Dancer"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bone+Dancer"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keeper+of+Tresserhorn"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Keeper+of+Tresserhorn"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Dancer"><img alt="" src="https://i.ormos.uk/d0/4e/d04efb46984c491a0e5fd833932e8bf53aa8e222908b01947c76674c408b4766.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keeper+of+Tresserhorn"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Keeper+of+Tresserhorn"></a></div></div></td></tr></tbody></table>
 
 Often, it was hard to choose between the damage or the effect. Do I [Shock](https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) a creature or hit for 2? Do I [Zombify](https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify) something or hit for 2? And do I really want a 6/6 that casts [Misery Charm](https://web.archive.org/web/20090827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misery+Charm) (the third choice) instead of hitting for 6?
 
@@ -353,4 +353,4 @@ We wind up with a fun Jund-colored deck that uses both old cards and new ones to
 
 See you all next week!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl53_quote.jpg)
+![](https://i.ormos.uk/f1/19/f119783423b748b71bef42c55b864fd67769e69d7ecba07f916b8079cbc8a138.jpg)

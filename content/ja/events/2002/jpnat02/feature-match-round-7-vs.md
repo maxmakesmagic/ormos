@@ -439,7 +439,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpnat02/952.jpg) 　
+![](https://i.ormos.uk/91/83/91834d5ec8516347d89d1aa0189237a9b9385863a4182680d94cdbbdaa965c19.jpg) 　
 
 ダイスロールに勝った藤田は後攻を選択。　《強迫的な捜索/Obsessive Search》、《神秘の使い魔/Mystic Familiar》、《空翼のエイヴン/Skywing Aven》、《鏡の壁/Mirror Wall》と毎ターンマナを使い切る順調なスタート。
 
@@ -455,7 +455,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/jpnat02/950.jpg)
+![](https://i.ormos.uk/00/62/00623d1c70bddd88a8e6afbc8020c62f10f55c7f7a69a24c1608d10ac8a444c0.jpg)
 
 　《強迫的な捜索》があるために島 1 枚スタートの藤田は、2 ターン目に土地を置くことができない。それでも何とか 3 ターン目に平地を引き、《アクアミーバ/Aquamoeba》、《巡視犬/Patrol Hound》と軽量クリーチャーを並べて序盤を耐え切る。
 

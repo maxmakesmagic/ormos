@@ -78,7 +78,7 @@ render_recovery:
 ---
 Mike McGee, one of the most physically unassuming players at U.S. Nationals, sat down across from the one and only Joe Black, who brought not only his love of Friggorid to the table, but his overpowering personality, top-notch game face and *Legions* of screaming fans. Osyp knew he would likely need at least one of the above to give him the edge … which one would be determined by the road hazard that is one Michael McGee.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/fm6_osypmcgee.jpg"></div><div><i>Osyp and Mike battled at top speed for most of the match.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/89/2f/892f295c9547dfeb84466ce77455e773a412c3f67065aa2229b461c1ca7aaf8b.jpg"></div><div><i>Osyp and Mike battled at top speed for most of the match.</i></div></td></tr></tbody></table>
 
 ### Game 1
 
@@ -94,7 +94,7 @@ When your opponent shows you in advance that at least your next three turns are 
 
 McGee, down to one card in hand and virtually no offense (now or for the foreseeable future), could only helplessly ship it back to Sir Joseph Newton Black. Osyp dropped his own Savant, which was much more timely than McGee's, and returned Thrull - gaining a +1/+1 counter from the Squirter for his trouble. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/fm6_mcgee.jpg"></div><div><i>Mike's steely gaze couldn't slow down Osyp's rush.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/85/43/8543c9cfc2f65107f8b899df4c8ccb834837df3782109651b25921da3fd86dd9.jpg"></div><div><i>Mike's steely gaze couldn't slow down Osyp's rush.</i></div></td></tr></tbody></table>
 
 Ragamuffyn showed his face, but before he could nab some much-needed cards for McGee, it got its Faith Fettered. McGee scooped 'em up in the face of such sheer brutality, as Osyp took care of business like he was Bachman and Turner on overdrive. 
 
@@ -108,7 +108,7 @@ Muffy and Minister of Impediments came down, but Osyp's force appeared to be a l
 
 Again McGee was low on cards, due to Osyp's masterful use of both speed and aggression, and he needed to top deck something fierce, but Roofstalker Wight was the best he could find. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/fm6_osyp.jpg"></div><div><i>Osyp rarely hesitated while delivering beat after beat.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/5d/86/5d86b6b36bb4719073e9001a96cff526324f24c84d623d01333ca9ce17acabe4.jpg"></div><div><i>Osyp rarely hesitated while delivering beat after beat.</i></div></td></tr></tbody></table>
 
 A timely (as if Osyp could play it any other way) Seal of Fire left McGee with a lonely Wight to try to deal with what might have been 12 Angry Men across the table, and he turned men sideways. The Minister dropped again next turn and was joined by Rakdos Ickspitter, who for all the world, seemed a day late and a dollar short. 
 

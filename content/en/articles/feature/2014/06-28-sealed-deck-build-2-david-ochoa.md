@@ -102,7 +102,7 @@ Why was Ochoa considering curves in colors so highly? "Having a curve that is pi
 
 "Red is generally the color the sees the least play in *Theros* Sealed. There's no creature that really draws me to red. There's removal in [Magma Jet](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet), but the curve isn't particularly low so you'll be playing against decks with bigger creatures: You're not going to be able to attack very well. Red's pretty much off the table." 
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet)
+[![](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Minotaur+Skullcleaver)](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minotaur+Skullcleaver)
 

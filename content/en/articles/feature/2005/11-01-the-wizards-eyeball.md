@@ -65,11 +65,11 @@ No, the blue thing is *not* his eyeball.
 
 **[Putrefy](https://web.archive.org/web/20051101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy)** uses Golgari guild magic to accelerate the decomposition process to the extreme, causing a creature or artifact to become a dry corpse or broken shell in the blink of an eye. And Jim Nelson's art definitely gets that across:
 
-![Putrefy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Putrefy)
+![Putrefy](https://i.ormos.uk/5a/03/5a030475ee3ce8e64a4ca9d68a2cbc0fc068c743fa729f29cafd3c9eec1e8826.jpg)
 
 The art depicts a hapless wizard being struck by the spell, and he is indeed missing an eye due to the spell. At card size, though, it may be hard to tell that the blue orb to the left is *not* the wizard's missing eyeball. Here's the enlarged art:
 
-[![Putrefy](http://archive.wizards.com/global/images/mtgcom_arcana_939_pic1_en.jpg)](https://web.archive.org/web/20051101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Putrefy)
+[![Putrefy](https://i.ormos.uk/5c/66/5c66a216bd0f4c46208bacb5d9fd87e82da097e50c61782206f61eb9374713d4.jpg)](https://web.archive.org/web/20051101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Putrefy)
 
 The eyeball has popped out just above the eye socket. The blue orb is actually a talisman that used to be around the wizard's neck: it, as well as the wizard's now-tattered robe, serves the useful purpose of showing that [Putrefy](https://web.archive.org/web/20051101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) can "decompose" artifacts, as well.
 

@@ -278,7 +278,7 @@ render_recovery:
   - Nullmage Advocate
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a794.jpg">&#10;        <i>Zvi</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/2d/1c/2d1c6a4cdbe8a98704ed7aac1d2c2884dc942f4463b4589fb769cf7dbf449fc3.jpg">&#10;        <i>Zvi</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　Raphael , Zvi の並びで座った一番テーブル。Raphael が赤緑なら、Zvi は青白。Raphael が火力偏重なら Zvi は飛行過多。はたしてどちらのテーマが勝利するのか。
 

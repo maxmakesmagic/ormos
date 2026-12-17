@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## Shuffology
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcol04/db1.jpg)
+![](https://i.ormos.uk/7f/63/7f63c94dac9442ec97353bd5ab5e3f38c9a61398d2d15a182d82b912e8651f82.jpg)
 
 As anyone who has ever played Sealed Deck well knows, shuffling your deck is one of the most vital processes a player faces every round. A quick walk around the play area saw players groaning as they laid down their third swamp and gripping a pair of [Tangle Golem](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem)s or mulliganing when their initial seven featured the only two [Mountain](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s in their deck and none of their red spells.
 

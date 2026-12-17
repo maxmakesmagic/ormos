@@ -84,7 +84,7 @@ That booster, in what would set a trend for the first packs, had no obvious bomb
 Tom's wheel was impressive: Recoil and Pouncing Kavu. Surprisingly this set the drafting colors for the first few packs. Menno was rewarded with a Ghitu Fire in one of his team's booster, still giving Jos a Glimmering Angel and Bram a Tribal Flames. During one of the next review periods Snepvangers flipped over a card and pointed at the mana symbols to signal to his teammates that he intended to dip into Black as well.
 
 Jos opened a Charging Troll, that he took giving Bram a Keldon Necropolis, Menno wheeled a Kavu Aggressor and a Kavu Climber after Kamiel grabbed a Glimmering Angel. So after those few picks the table looked something like this:  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/r7draft.jpg)
+![](https://i.ormos.uk/59/88/598812846a8a0d6c7c08b9caa62b1bfa66a2db7fef5dc6284c770a0eb9ebb168.jpg)
 
 Then Tom went into Recoil mode getting his second and third and decided it was high time someone opened a big rare, apart from Menno's Ghitu Fire. So he opened a Blazing Specter. This increased the good mood at the table with the always smiling six Dutches playing around as Jos and Bram tried to cover the Blazing Specter or convince Tom to pick the Agonizing Demise.
 
@@ -99,7 +99,7 @@ Planeshift was also very kind to Menno who got the biggest round of applause whe
 Bram Snepvangers was destined to suffer during the whole draft having to counterdraft a Cavern Harpy to keep the bouncing troublemaker from the other side of the table. After the Soul Burn dilemma he was again involved in another when he opened a Questing Phelddagrif, while drafting a Green-Red-Black deck. Much discussion ensued with Bram finally taking a Sparkcaster to the mild despair of his teammates. The Phelddagrif ended up in Kamiel's pile which later gained another rainbow monster: Ertai, the Corrupted.
 
 In the end the table looked like this:  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/r7drafta.jpg)
+![](https://i.ormos.uk/5a/f3/5af373df29c0790b258c7c26e5912caf2a482194eeaf52f81b051c1a7520883f.jpg)
 
 And these were the highlights of their decks:
 

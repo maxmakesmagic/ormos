@@ -147,7 +147,7 @@ Because delve isn't an alternative cost, it can be used in conjunction with alte
 
 Some spells just don't stay buried. The dredge keyword, originally featured in the *Ravnica: City of Guilds* set, lets you trade cards from your library to return a card from your graveyard.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
+[![](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
 
 Life from the Loam  
  1G  
@@ -486,7 +486,7 @@ If a card in a player's hand has X in its mana cost, X is considered to be 0.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Apprentice+Necromancer)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apprentice+Necromancer)
+[![](https://i.ormos.uk/58/73/58734459cb1cbdc854385ee36484149779230779acabfdbf53c03e5dc0cf2457.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apprentice+Necromancer)
 
 Apprentice Necromancer  
  1B  
@@ -641,7 +641,7 @@ If Celestial Colonnade can't attack unless you pay a cost that includes a mana p
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Circular+Logic)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic)
+[![](https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic)
 
 Circular Logic  
  2U  
@@ -801,7 +801,7 @@ If you activate Deranged Assistant's ability while casting a spell, you can't ch
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Druid)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)
+[![](https://i.ormos.uk/51/50/51504193dfd85615743abda88d8e719e8711757b984f310f43e52fc249572d2c.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)
 
 Devoted Druid  
  1G  
@@ -816,7 +816,7 @@ If you can't put -1/-1 counters on Devoted Druid (due to an effect such as that 
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disrupting+Shoal)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupting+Shoal)
+[![](https://i.ormos.uk/65/3b/653b8da7603cbe673b39b8842e673fd627fd4918e6a82f9e117e9ac88df4a473.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupting+Shoal)
 
 Disrupting Shoal  
  XUU  
@@ -894,7 +894,7 @@ A token has a converted mana cost of 0 unless it is copying something else.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness)
+[![](https://i.ormos.uk/5e/28/5e288c7e1c36642158fa8cf3829a70afc300be64482df08ab6820f82bdc545fa.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness)
 
 Eternal Witness  
  1GG  
@@ -923,7 +923,7 @@ If the target permanent is an illegal target by the time Faith's Fetters tries t
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fecundity)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity)
+[![](https://i.ormos.uk/d4/8c/d48c10c79a99cbd4e4dcc095baa22bb58e690ee4cb9494e6ae36e60230f5f37c.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity)
 
 Fecundity  
  2G  
@@ -992,7 +992,7 @@ Firewing Phoenix's ability can be activated only if Firewing Phoenix is in your 
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flight+of+Fancy)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flight+of+Fancy)
+[![](https://i.ormos.uk/b2/7b/b27b7b0b9182136177804f7fdbaadb80d54663862c07bd5debb08e3f9027ffc6.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flight+of+Fancy)
 
 Flight of Fancy  
  3U  
@@ -1499,7 +1499,7 @@ If you win the flip, Molten Birth goes directly from the stack to its owner's ha
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Servitor)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Servitor)
+[![](https://i.ormos.uk/8d/9f/8d9fd5f58b5d32983d21dca3d330ed0099564bceca572ed80632c2967957aac4.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Servitor)
 
 Myr Servitor  
  1  
@@ -1660,7 +1660,7 @@ If you target two creatures and they're both illegal as Repel the Darkness resol
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
+[![](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
 
 Reveillark  
  4W  
@@ -1735,7 +1735,7 @@ You must choose the name of a card, not the name of a token. For example, you ca
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seismic+Assault)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault)
+[![](https://i.ormos.uk/14/3b/143b138d84505cf123364870df9bd45abe50d4adb12a9167c0febc3c3e5a91fc.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault)
 
 Seismic Assault  
  RRR  
@@ -1777,7 +1777,7 @@ If the target creature is an illegal target by the time Shielding Plax tries to 
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shirei%2C+Shizo%27s+Caretaker)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shirei%2C+Shizo%27s+Caretaker)
+[![](https://i.ormos.uk/bb/e0/bbe0f5bc742040ef2f99a8628cca34a191577dd21089e52fb641e9c356655c6a.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shirei%2C+Shizo%27s+Caretaker)
 
 Shirei, Shizo's Caretaker  
  4B  
@@ -1940,7 +1940,7 @@ You don't have to choose the name of a card that's still in your library, or eve
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squee%2C+Goblin+Nabob)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+Goblin+Nabob)
+[![](https://i.ormos.uk/bc/de/bcdea8213de7ad2e94585aa03a02cfc122b892f1213f09da8a1c5fe74da2733f.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+Goblin+Nabob)
 
 Squee, Goblin Nabob  
  2R  
@@ -2011,7 +2011,7 @@ Talrand's triggered ability resolves before the spell that caused it to trigger,
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 Tarmogoyf  
  1G  
@@ -2184,7 +2184,7 @@ If you somehow manage to cast Urban Evolution when it's not your turn, you'll dr
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urborg%2C+Tomb+of+Yawgmoth)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth)
+[![](https://i.ormos.uk/e2/c8/e2c8d392c84a19cc618b13bfdbbfdfb04857c1a592da7732e22154330cedcd59.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth)
 
 Urborg, Tomb of Yawgmoth  
  Legendary Land  
@@ -2300,7 +2300,7 @@ If the chosen target becomes an illegal target for Warleader's Helix, the spell 
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wickerbough+Elder)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wickerbough+Elder)
+[![](https://i.ormos.uk/a4/0a/a40a21729c128d3d81d601614b9117cda3c28a0447fc39447621538889710fa3.jpg)](https://web.archive.org/web/20181129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wickerbough+Elder)
 
 Wickerbough Elder  
  3G  

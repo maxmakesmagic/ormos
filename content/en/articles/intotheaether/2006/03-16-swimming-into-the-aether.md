@@ -451,7 +451,7 @@ Last queue of a long and enjoyable day of ***Magic** Online* tournament play sta
 
 *Finally* I had the board free and clear for my [Phyrexian Arena](https://web.archive.org/web/20060316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena)s... but by that point I had all of two life. New. Plan.
 
-![Orzhova, the Church of Deals](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhova%2C+the+Church+of+Deals)
+![Orzhova, the Church of Deals](https://i.ormos.uk/5b/e0/5be0b22afb2778a0c957cda1d99402135ff2a279b31ec1d6a67fdc38552b2795.jpg)
 
 I learned from my previous error and immediately Extracted [Ghost Council of Orzhova](https://web.archive.org/web/20060316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova). Even with cards in hand, he was essentially in topdeck mode, as he just didn't have a threat. He didn't have the traditional kind of threat, anyway. The Cranial showed me that he had two [Shining Shoal](https://web.archive.org/web/20060316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shining+Shoal)s and two Pillories in hand... How was I going to win? I certainly couldn't deploy the Ink-Eyes I had been holding or I would have lost to either card.
 

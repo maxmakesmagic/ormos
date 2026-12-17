@@ -87,7 +87,7 @@ render_recovery: []
 ---
 It's been a year since we made any big modifications to the [**Magic** rules](https://web.archive.org/web/20040712000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules) – the last time was the *Eighth Edition* changes in July 2003. Recently, we've tried to limit major rules changes to once every two to four years, but sometimes, someone comes up with an idea that we absolutely must implement. In this case, the idea was to design and write official rules for playing multiplayer **Magic** games.
 
-![A new chapter for the Magic Comprehensive Rules](http://archive.wizards.com/global/images/mtgcom_feature_220_pic1_en.jpg)
+![A new chapter for the Magic Comprehensive Rules](https://i.ormos.uk/cf/07/cf07480c1ceca64c72857920a97059ba2b34f86a8047a369a0d7053c5b8b07c6.jpg)
 
 There are several good reasons for creating official multiplayer rules. The first is that if we publish a set of official rules, then you will be able to more easily join a new multiplayer group. The second is that, with official rules, our customer service staff will be better able to answer your questions on multiplayer rules. The third is that our R&D staff will be able to use those rules to create cards that work especially well in multiplayer games. Our rules and templating teams will be able to fix problems with cards that don't work well enough in multiplayer games.
 
@@ -166,7 +166,7 @@ If you're not in the game, you shouldn't be allowed to do anything that affects 
 
 > *102.6d If an object requires a player who is not in the game to make a choice, the controller of the object must choose a new player to make that choice. If the original choice was to be made by an opponent of the controller of the object, the controller must choose another opponent if possible.*
 
-![Liz Danforth](http://archive.wizards.com/global/images/mtgcom_feature_220_pic2_en.jpg)  
+![Liz Danforth](https://i.ormos.uk/bc/4c/bc4caa5919a199999b461f94ff7794a74ec74cacd753d9d4ef89ff4c6e58e776.jpg)  
 *[Hymn to Tourach](https://web.archive.org/web/20040712000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=hymn%2Bto%2Btourach2) art by Liz Danforth*
 
 ### Spell Range

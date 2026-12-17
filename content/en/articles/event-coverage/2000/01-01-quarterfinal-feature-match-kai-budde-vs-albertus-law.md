@@ -44,7 +44,7 @@ archive_source:
   sha256: b361f26eb4f748bf777fc182d4386c98104f38234dab7d0807b0c3407a336481
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/507.jpg)*Albertus Law vs. Kai Budde*
+![](https://i.ormos.uk/9e/59/9e59fc97e1af30fee74cfd31f8e756b0d8df421315e266fe9893d7f1575c3878.jpg)*Albertus Law vs. Kai Budde*
 
 Kai Budde and Albertus Law had previously tangled in Round 13, and Law took the match. This forced Budde, who began the draft needing only one win, to play his last match under the gun. To miss Top 8 after such a spectacular start would have been a double-stack of sadcakes. 
 
@@ -60,7 +60,7 @@ Budde thought hard before granting his whole team protection from black and drop
 
 Budde played Sawtooth Loon and chose to get rid of Hunting Drake and a land, his hand containing Razorfoot Griffin and Voice of All. He gated his Lancer back to hand, destroying the Mourning, and replayed it. Law gated a Cavern Harpy and replayed his Toad. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/498.jpg)*Albertus Law*
+![](https://i.ormos.uk/76/8d/768de1287a02980d14be894124ad357bab5bf2799a6ad98d9e16008c85aa9336.jpg)*Albertus Law*
 
 Still, Budde was well ahead. He pressed with Lancer and Loon. Law blocked with Harpy and Toad. The two ground-pounders traded, the Harpy bounced, and Budde used his Pilgrim to save the Loon. He shelled the table with Razorfoot and pro-black Voice. Six power worth of fliers to Law's eight life. Law kicked up a Vodalian Serpent and passed the turn.
 
@@ -72,7 +72,7 @@ His advantage mounted while Law scrambled for mana. He added a pro-black Voice o
 
 Unfortunately for him, Budde's position was strong enough that he could afford to pay for his Angel and Drake. He knocked Law to nine. Law mustered temporary aerial defense with Cavern Harpy and Urborg Drake, but Budde's tapper smoothed the way for his Razorfoot.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/506.jpg)*Kai Budde*
+![](https://i.ormos.uk/af/5c/af5c22e5146e0cb0f04fc5421c88a655c6d96cabad92d885a58d5dcac3178d00.jpg)*Kai Budde*
 
 Law untapped and tried to put Mourning on the Tower Drake, but Budde Prohibited. The Urborg Drake couldn't help but send, and Budde tag-teamed it with the Angel and Drake. Law chose to kill the Drake, but could have instead activated his Visionary to make the Drake green, killing the Angel. He made a second Harpy, which was tapped at end of turn.
 
@@ -84,7 +84,7 @@ Not that Exclude went to waste, it isn't exactly a carton of milk. It stopped La
 
 Law sat back and let Budde summon Aurora Griffin and Hunting Drake without a play of his own. He drew Traveler's Cloak and decided to race, dropping it on his Shambler and going to town. It was fourteen to twelve in Law's favor.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/502.jpg)*Kai Budde vs. Albertus Law*
+![](https://i.ormos.uk/8e/33/8e333638cb1dfd53ea32e4129e29376bb09686253d5f8f26eb36c1cb98637fd5.jpg)*Kai Budde vs. Albertus Law*
 
 Budde swung with his Attendant and Fliers. The Bloodstock dove for the Attendant and axed the Griffin on its way out. Budde made a pro-black Voice and turned it over to Law. Law needed defenders to get in the three attacks that would win him the game, but his Shambler made it doubly difficult. He hit Budde to eight and made a Tidal Visionary.
 

@@ -50,7 +50,7 @@ De Rosa's opponent is youthful Australian Justin Cheung, who described himself a
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/fm15_derosa.jpg)*Antonino De Rosa had his eyes on his first Top 8.*
+![](https://i.ormos.uk/5f/34/5f348d594c80c5300e35bbc5702dfc7302e00c6fff2470a5a972fc841fe763d1.jpg)*Antonino De Rosa had his eyes on his first Top 8.*
 
 De Rosa mulliganned his first hand, but then they were off. De Rosa cast a turn 2 [Mourning Thrull](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mourning+Thrull), while Cheung ramped to a turn 3 [Mortipede](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede) via [Rakdos Signet](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Signet). Cheung added additional pressure by casting a [Vinelasher Kudzu](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vinelasher+Kudzu) directly behind it, while De Rosa defrayed at least two of the damage each turn with a Guardian's Magemark on his Thrull. Unfortunately De Rosa found no further action aside from some bounce spells and card drawing, and while it wasn't quick, he died to Cheung's relentless attack a few turns later. The mulligan hand was particularly unkind to the big man.
 

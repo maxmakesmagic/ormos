@@ -187,7 +187,7 @@ Depending on needs and format constraints, you can see ostensibly eyebrow-raisin
 
 *Play This, Not That*
 
-<table><tbody><tr><td><div><div><img alt="Birds of Paradise" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Birds+of+Paradise"></div></div></td><td><img src="https://i.ormos.uk/9f/03/9f034ec4348d461097242c9a7f8773845feba005d28abf500dfc185250324f73.jpg"></td><td><div><div><img alt="Utopia Tree" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Utopia+Tree"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Birds of Paradise" src="https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg"></div></div></td><td><img src="https://i.ormos.uk/9f/03/9f034ec4348d461097242c9a7f8773845feba005d28abf500dfc185250324f73.jpg"></td><td><div><div><img alt="Utopia Tree" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Utopia+Tree"></div></div></td></tr></tbody></table>
 
 *An extra mana is a huge leap for cards in this class, especially seeing how their purpose is to speed you up. If you pay a second mana (or more) for an acceleration creature, you had best be getting something awesome.*
 
@@ -201,7 +201,7 @@ One mana is an important casting cost for point removal. The short answer is tha
 
 [Lightning Bolt](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) might be the best red card of all time. Formats where Lighting Bolt are legal demand special attention to 3 versus 4 toughness in creature selection because higher mana investments are simply pointless in the face of this fantastically versatile spell. That "lesser" versions of [Lightning Bolt](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) like [Shock](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) (2/3 a [Lightning Bolt](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) for the same cost), [Lightning Strike](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) (exactly [Lightning Bolt](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) for twice the cost), or even [Volcanic Hammer](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) (a slow version of [Lightning Strike](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike)) are all staples in their respective Standard formats really cements this card's place as a benchmark card.
 
-![Lightning Bolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
   
 
@@ -234,7 +234,7 @@ One-mana ![Blue mana](/assets/mana/blue.svg) cards that say "draw a card" at bot
 
 *Play This, Not That*
 
-<table><tbody><tr><td><div><div><img alt="Serum Visions" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Serum+Visions"></div></div></td><td><img src="https://i.ormos.uk/9f/03/9f034ec4348d461097242c9a7f8773845feba005d28abf500dfc185250324f73.jpg"></td><td><div><div><img alt="Telling Time" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Telling+Time"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Serum Visions" src="https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg"></div></div></td><td><img src="https://i.ormos.uk/9f/03/9f034ec4348d461097242c9a7f8773845feba005d28abf500dfc185250324f73.jpg"></td><td><div><div><img alt="Telling Time" src="https://i.ormos.uk/f8/97/f897e48a0b4257409e1999d969ae8613acbc2011ff8a58923454f88fc05f2d82.jpg"></div></div></td></tr></tbody></table>
 
 *Although [Telling Time](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling+Time) is legal in the Modern format, at two mana, it is too expensive to flip [Delver of Secrets](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) in many deck; the slightly less flexible (but less expensive) [Serum Visions](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) is the [Insectile Aberration](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insectile+Aberration)-flipper of choice.*
 
@@ -249,7 +249,7 @@ The opposite number of blue draw and filter, black one-mana spells like the abov
 
 *Play This, Not That*
 
-<table><tbody><tr><td colspan="2"><div><div><img alt="Inquisition of Kozilek" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Inquisition+of+Kozilek"></div></div></td><td colspan="2"><img src="https://i.ormos.uk/9f/03/9f034ec4348d461097242c9a7f8773845feba005d28abf500dfc185250324f73.jpg"></td><td><div><div><img alt="Addle" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Addle"></div></div></td><td><div><div><img alt="Coercion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Coercion"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td colspan="2"><div><div><img alt="Inquisition of Kozilek" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Inquisition+of+Kozilek"></div></div></td><td colspan="2"><img src="https://i.ormos.uk/9f/03/9f034ec4348d461097242c9a7f8773845feba005d28abf500dfc185250324f73.jpg"></td><td><div><div><img alt="Addle" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Addle"></div></div></td><td><div><div><img alt="Coercion" src="https://i.ormos.uk/6c/0c/6c0c55aff344800f8ea8f112fb041b8278622baf4e7dcc0f8fdc70d58e082c57.jpg"></div></div></td></tr></tbody></table>
 
 *[Addle](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Addle) and [Coercion](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coercion) have seen play in very small formats (with commensurately fewer options). For discard spells to warrant two or more mana, they tend to be very high-impact, like [Hymn to Tourach](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach) or [Blightning](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning).*
 
@@ -281,7 +281,7 @@ Playable black point removal is more or less pegged at two mana, perhaps most ic
 
 All of these cards are basically worse than [Lightning Bolt](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)... but the effect is so potent that two mana is acceptable... even for the slowest version, [Volcanic Hammer](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer)!
 
-![Volcanic Hammer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Hammer)
+![Volcanic Hammer](https://i.ormos.uk/58/20/5820e796130d4274abfd7a93b1384981b0f212997f8a91f28c31caeeae7ff39c.jpg)
 
   
 
@@ -311,7 +311,7 @@ Part of what makes these so compelling is that they answer so many different kin
 
 *Play This*
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
   
 
@@ -370,7 +370,7 @@ Effects like this at ![1 generic mana](/assets/mana/colorless1.svg)![Green mana]
 
 Remember how we started this article? On [Gray Ogre](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Ogre)? You will often see cards like [Gray Ogre](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Ogre) (2/2 creatures for three mana) played as long as they do a little something extra, generally promoting card advantage. In some formats, analogues that don't *quite* produce card advantage, like [Man-o'-War](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War), still see play.
 
-![Man-o'-War](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Man-o%27-War)
+![Man-o'-War](https://i.ormos.uk/5a/d4/5ad406ffcd9553cf9ecff507ef76366375e401a59cb5e21316c51a24159da4af.jpg)
 
   
 
@@ -429,7 +429,7 @@ Three mana is also home to a number of hard-to-categorize creatures that comingl
 
 Four is the cost you most typically pay for any and all creatures on the battlefield.
 
-![Damnation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)
+![Damnation](https://i.ormos.uk/08/8d/088d5b345d9733384d8a905759a5ccb37ad5c482ac122eec38e7a1c010bac470.jpg)
 
   
 
@@ -441,7 +441,7 @@ Four is the cost you most typically pay for any and all creatures on the battlef
 
 Cards in this class are often 4/4 creatures that somehow bestow 4 life.
 
-![Loxodon Hierarch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Hierarch)
+![Loxodon Hierarch](https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg)
 
   
 

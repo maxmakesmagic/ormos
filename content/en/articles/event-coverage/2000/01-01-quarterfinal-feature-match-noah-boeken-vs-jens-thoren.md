@@ -44,7 +44,7 @@ archive_source:
   sha256: 52fe4dff3ad5bfcbb1ed196c5833536e7a2fc5cd96ca673afc2da2dc9d81564a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/852.jpg)*Jens Thoren*
+![](https://i.ormos.uk/e1/90/e1902eca2faa5c141201e0cb627a71b258ccb473273a6c0d8359b3e4ce4ca70c.jpg)*Jens Thoren*
 
 In this match, broken Boeken played broken Jens. Jens received his name after winning three out of the four scheduled magic events at the largest gaming convention in Sweden last spring. Both players were silent during the shuffling trying to focus on the important match. Jens won the coin flip and chose to draw increasing his chances of a good mana draw with his three-colored deck.
 

@@ -76,7 +76,7 @@ archive_source:
   sha256: 87c8af84887b9d1737b608a25b8398ba9df459e1a7f95eeb6dc7b5cf142cc10e
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm3)
 
   
 [Hong Kong  
@@ -86,7 +86,7 @@ Denmark
 vs.  
 Hungary
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/tflegacy)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/tflegacy)
 
   
 [Fujimoto Tomoya  
@@ -97,7 +97,7 @@ Hungary
 
 For the last team round, we see Denmark versus Hungary. These two European teams are still well positioned late into the tournament, with just this round and the Modern part of the event to try to lock up a slot in the Top 2 team playoff on Sunday.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/teams_r4_denmark_vs_hungary.jpg)
+![](https://i.ormos.uk/15/5e/155ea664d3e2618020bbae84b50938c94162a13c623402a6e1e4dcba00916af6.jpg)
 
 *In a battle between two countries that are still well positioned to finish in the Top 2, who will come out on top?*
 
@@ -113,7 +113,7 @@ Kofoed was stuck without red mana, and gradually getting beaten down by one mana
 
 Modern saw Aik Petersen versus Gabor Kocsis locked in a [Splinter Twin](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) mirror. Both had early [Spellskite](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite)s, which would grind the first game down to a crawl if it was to be a combo race. Petersen elected to simply run out a [Pestermite](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) and start swinging. Kocsis had one of them too, and the faeries soon traded off. It seemed that Kocsis had the run of things, soon building up two copies of [Spellskite](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) to Petersen's one. When he found a [Deceiver Exarch](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) too, he gradually seemed to be pulling ahead. A [Blood Moon](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) meant that Petersen was a little short of blue mana, which gave Kocsis exactly the time he needed to draw into removal for [Spellskite](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite), and a [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker), to let him combo off, creating a massive amount of copies of [Deceiver Exarch](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) to end the game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/teams_r4_hungary.jpg)
+![](https://i.ormos.uk/be/c8/bec84846fa609419eef43b9bd079fe6fe596a4d6c0c4fdfc6c88a1e7aa7db386.jpg)
 
 *Gabor Kocsis takes over game one of the Modern match-up with an army of [Deceiver Exarch](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch)s.* 
 
@@ -133,7 +133,7 @@ The Modern match was a little more cat and mouse than the other two, with some j
 
 It was Petersen's time to go for it. He cast an end of turn [Deceiver Exarch](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), then used [Gitaxian Probe](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) to make sure the path was clear before casting [Splinter Twin](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin). Kocsis cast a [Pestermite](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) to tap down [Deceiver Exarch](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), but didn't have a [Mountain](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) to secure the kill, meaning that just as soon as Petersen untapped for his next turn, he was able to go off and tie the game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/teams_r4_denmark.jpg)
+![](https://i.ormos.uk/1b/74/1b741acf41670c5c2972a115f4e5008f075c1353bc255fe6bf7bbb679279659f.jpg)
 
 *Denmark evens up the score. It's all coming down to the final game in two matches!*
 

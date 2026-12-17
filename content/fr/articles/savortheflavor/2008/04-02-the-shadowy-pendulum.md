@@ -259,7 +259,7 @@ Il y a d’autres exemples de **Magic** retournant sur d’anciens plans. Durant
 
 ### [L’anthologie Sombrelande](https://web.archive.org/web/20080402000000/http://ww2.wizards.com/books/Wizards/Products/?doc=218577400) !
 
-[![](http://ww2.wizards.com/global/images/products_magicant_218577400_smpic.jpg)](https://web.archive.org/web/20080402000000/http://ww2.wizards.com/books/Wizards/Products/?doc=218577400)
+[![](https://i.ormos.uk/3b/31/3b3149f55bd8361fd7c72c850730f3e2c12c4b631ee6542256ab5073519997d7.jpg)](https://web.archive.org/web/20080402000000/http://ww2.wizards.com/books/Wizards/Products/?doc=218577400)
 
 Voici une note finale partiellement intéressée, l’anthologie *Sombrelande* sort cette semaine ! Elle débute par une nouvelle de 88 pages des auteurs des romans *Lorwyn* et *Lèveciel* Scott McGough et Cory Herndon, qui continue l’histoire de ces deux romans tandis que le plan est recouvert d’ombres par l’Aurore. En outre, il y a huit contes effrayants prenant place sur le monde de Sombrelande (dont un que j’ai écrit, et un autre par l’ancien auteur de Taste the Magic Matt Cavotta), chacun soulignant une troupe différente de personnages de ce plan hanté. J’ai entendu dire qu’il est désormais en stock *dès aujourd’hui* à de nombreux endroits – vérifiez auprès de votre magasin de jeux local ou de votre librairie.
 

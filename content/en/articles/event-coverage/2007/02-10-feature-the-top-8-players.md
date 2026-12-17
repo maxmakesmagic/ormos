@@ -44,7 +44,7 @@ archive_source:
   sha256: df92f7fe93ee579327edf376b2cc7ed0f5191cfb2c71098e21caf398f5abdf3b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/top8_osawa.jpg)
+![](https://i.ormos.uk/f3/4a/f34a8dd80e104ce73e9b796449b738160b7a28422c9985d69c314beb14f2e49a.jpg)
 
 ### Takuya Osawa
 
@@ -86,7 +86,7 @@ render_recovery: []
 
 **Record vs. Top 8:** 3-1-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/top8_herold.jpg)
+![](https://i.ormos.uk/7f/57/7f5758647d6ac828e35296cc39d7223b451d5e28fb272b4cf0dfa5477d297a62.jpg)
 
 ### Jim Herold
 
@@ -136,7 +136,7 @@ render_recovery: []
 
 **Record vs. Top 8:** 1-2-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/top8_lybaert.jpg)
+![](https://i.ormos.uk/d8/6c/d86cf2ab7aab8b4ac86b6ebc041b59aeb10939c446a1a3a53e8ad5c3ebdd9454.jpg)
 
 ### Marijn Lybaert
 
@@ -188,7 +188,7 @@ render_recovery: []
 
 **Record vs. Top 8:** 0-0-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/top8_tormos.jpg)
+![](https://i.ormos.uk/2d/46/2d46b03888ed3f6a8526ba2fe693a78b1b601e4cd8e84c7ed3fd793d5c346f6c.jpg)
 
 ### Ervin Tormos
 
@@ -241,7 +241,7 @@ render_recovery: []
 
 **Record vs. Top 8:** 0-0-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/top8_kurihara.jpg)
+![](https://i.ormos.uk/12/35/1235d37dcc1566eda99fdf120e80d09d1a5075a452669513dc934610f95090bd.jpg)
 
 ### Shingo Kurihara
 
@@ -290,7 +290,7 @@ render_recovery: []
 
 **Record vs. Top 8:** 0-0-0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/top8_hron.jpg)
+![](https://i.ormos.uk/e4/bb/e4bb7732580298d5598713bfced1217c1260923da72e0d26384612d1e1e31fee.jpg)
 
 ### Michael Hron
 
@@ -339,7 +339,7 @@ render_recovery: []
 
 **Record vs. Top 8:** 1-2-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/top8_edel.jpg)
+![](https://i.ormos.uk/1a/e3/1ae3ad2d08412f13e78531757229cebba5af2fd4659c9f1ebb1ac2f5f391f331.jpg)
 
 ### Willy Edel
 
@@ -389,7 +389,7 @@ render_recovery: []
 
 **Record vs. Top 8:** 0-1-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/top8_tsumura.jpg)
+![](https://i.ormos.uk/c8/bd/c8bd5751975587c6bdc423f8ffadbcd9ab14a9094d8027d12584346ebb633a19.jpg)
 
 ### Kenji Tsumura
 

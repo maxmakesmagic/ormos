@@ -84,7 +84,7 @@ render_recovery:
   - Psychic Overload
   occurrences: 54
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/fin1_1.jpg) Tuomo was playing a blue and red deck based on affinity, while his opponent Jesse took a black/blue artefact-build into the field.
+![](https://i.ormos.uk/18/26/182694fd4cd43736f014f0d6465bf3054b62d8bde2060196803fd0e7b2a05284.jpg) Tuomo was playing a blue and red deck based on affinity, while his opponent Jesse took a black/blue artefact-build into the field.
 
 ### Game 1
 
@@ -108,7 +108,7 @@ Jesse started with a Bonesplitter, but Tuomo played the first creature - a Silve
 
 Jesse now attacked with the Behemoth after equipping it. Tuomo took the damage, but sent the Behemoth back with a Echoing truth at the end of the turn. In his turn he sacrificed the Sun Droplet to the Rust Elemental and played a Drill Skimmer. Jesse made a Frogmite and cast the Behemoth again, equipping the Frogmite before passing the turn back to Tuomo. The Fin sacrificed his Myr, going down to the Drill Skimmer as the only food for the Elemental, and attacked Jesse down to five. 
 
-![](https://www.wizards.com/sideboard/images/gpboc04/fin1_2.jpg)
+![](https://i.ormos.uk/df/1e/df1e11f21d7bacb52d7a4a703bc6a6d6024b104d50372438c6fa2b86790cdb3f.jpg)
 
 The Dutch sent in both his creatures - Tuomo being at nine - and threatened to deal eight points of damage or ten, if he used the Thunderstaff. Tuomo didn\`t block with the Drill Skimmer - he would have died from the Rust Elemental in his next upkeep. Jesse used the staff, increasing the power of his attackers, and took the chance of losing parts of his defence. But Tuomo didn´t have anything and it was game, set, match for Jesse and Team Schietkoe.
 

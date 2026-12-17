@@ -54,7 +54,7 @@ Jake: "Those 2/3 first strike flying guys."
 
 Andrew: "I can't remember, I'd have to say none of them."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsyd03/905.jpg)
+![](https://i.ormos.uk/93/64/9364e937f2c491f2ad186df83f690928821286230ee05756dc5b7f8ca7fbd800.jpg)
 
 Once they get the decks back, Jake riffle shuffles so Andrew can see the bottom cards of his deck. Andrew just stares back into Jake's eyes and then executes a complicated pile shuffle on Jake's deck. Jake chooses to play, and then checks out his opening hand.
 
@@ -76,7 +76,7 @@ Jake comes out of the gates with a Mountain and a [Pyrite Spellbomb](https://web
 
 Jake plays another Island and passes it back. Struggling to keep up with my notes, I tell Jake that I like his turns best.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsyd03/911.jpg)
+![](https://i.ormos.uk/55/d2/55d22fa0c448831ed4b2735f34bc93a6ba2068339d1b44e00a1d27f1c621277f.jpg)
 
 "I just keep it simple" he tells me, and barely bats an eyelid as Andrew taps his Myr to bring out a turn 4 [Ogre Leadfoot](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Leadfoot). It seems that Jake has one of his own on his fifth turn however, but Andrew is quick to point out that his is bigger.
 

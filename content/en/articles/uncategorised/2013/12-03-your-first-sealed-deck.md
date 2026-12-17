@@ -55,7 +55,7 @@ render_recovery: []
 
  
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/sideboard/images/ptven03/953.jpg"></td>&#10;		</tr><tr><td>Pro Tour-Venice, 2003</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8b/75/8b75a7c8bcc2b1b211bdbc2ea094c0166ef92b04a5162a4312c6a9af19ff3d1b.jpg"></td>&#10;		</tr><tr><td>Pro Tour-Venice, 2003</td>&#10;		</tr></tbody></table>
 
 Along the way, I have introduced a countless number of players to the game—including both of my brothers, now strong tournament players in their own right—and have helped many players, new and established, understand the game better. I guess taking the slow road helps one appreciate the scenery; I find that I can identify with players located all over **Magic's** long learning curve, can fathom many tenets of the game, and have, simply, developed a strong instinct for what works. I have played with, and against, the best, and I have watched them closely.
 
@@ -69,7 +69,7 @@ There is something immensely satisfying in watching your theories grow and becom
 
 ### Your First Sealed Deck
 
-![](http://archive.wizards.com/global/images/mtgcom_academy_14_picMain_en.jpg)
+![](https://i.ormos.uk/f0/b7/f0b7f2ba0e883d212aa2f8a77d4d2a8b680b652d75b7c2f0cdda12b33ffde5a1.jpg)
 
 Sealed deck is a prehistoric format. It is the format that most closely emulates what playing **Magic** was like around the time of its inception. Nowadays the constructed formats have been divided into Standard, Classic, and everything in-between, are highly evolved, and often viciously quick. Because of the Internet, everyone knows which cards are available, and uses them to their fullest. I'm not knocking this—it's great—but what I like about Sealed Deck is that it's pretty much the same experience it was when I began playing.
 
@@ -93,7 +93,7 @@ Oh, and about the 40-card thing: Though there is no maximum to deck size, you're
 
  
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/magic/images/academy/14_elves.jpg"></td>&#10;		</tr><tr><td>Having additional sources of mana can sometimes allow you to play fewer lands in your deck.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5c/c4/5cc43f2020c5ced2c8ddd719c1ac9d32bc34230f3477c36aa99f23bec13f9436.jpg"></td>&#10;		</tr><tr><td>Having additional sources of mana can sometimes allow you to play fewer lands in your deck.</td>&#10;		</tr></tbody></table>
 
 **2\. 17 land +/- 1**
 
@@ -115,7 +115,7 @@ We'll be talking more about building your mana base late, but for now keep in mi
 
  
 
-With all that in mind, splash cards will also normally have only one mana symbol of the color you're splashing. Trying to support a ![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif) splash spell in a primarily blue-white deck, for example, is much more difficult to pull off than splashing a spell with just a single ![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif) in the casting cost. While building your Sealed Deck, it's important to approach your mana-base as reasonably as possible, acknowledging the value of a good solid foundation. While you can often count with clarity the games a specific card wins you (Blaze!), the games a good mana base wins you, just as valuable, are more difficult to glean.
+With all that in mind, splash cards will also normally have only one mana symbol of the color you're splashing. Trying to support a ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) splash spell in a primarily blue-white deck, for example, is much more difficult to pull off than splashing a spell with just a single ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) in the casting cost. While building your Sealed Deck, it's important to approach your mana-base as reasonably as possible, acknowledging the value of a good solid foundation. While you can often count with clarity the games a specific card wins you (Blaze!), the games a good mana base wins you, just as valuable, are more difficult to glean.
 
 You will occasionally have to play a Sealed Deck that is less 2-colors-and-a-splash, and more fully 3-colors, but this is not optimal. (Again, remember that we're dealing in generalities here. With some sets 3 colors may be the norm, but generally speaking you'll normally want to aim for 2 colors or 2 colors and a splash.)
 
@@ -162,7 +162,7 @@ What else should we look for in creatures? Cutting from 90 cards to 40, here's a
 
 However, several 1 drops are playable. You're going to want an ability that has a relevant effect on more expensive cards. (Festering Goblin, Llanowar Elves, and Infantry Veteran are good examples of what you might look for in a 1 mana spell).
 
-![](http://archive.wizards.com/global/images/mtgcom_academy_14_pic1_en.jpg)
+![](https://i.ormos.uk/0a/bc/0abccd12170e02b93fbf623f1fb60a61bf784dc0e3404130b41b5ea89cbbfe9f.jpg)
 
 2cc: A good solid deck will have 3 or 4 good two drop creatures. The golden standard here is typically a 2/2 for 2 mana, but 2/1 is generally fine as well. Barring that, we again look for any creature with a relevant ability. Anything less than that is usually not worth playing here.
 
@@ -247,7 +247,7 @@ Once you have an idea of something that might work, assuming you have some time 
 
 **8\. Mana Curve** 
 
-![](http://archive.wizards.com/global/images/mtgcom_academy_14_pic2_en.jpg)
+![](https://i.ormos.uk/8f/8d/8f8db1c4b6502af34639e1a614201d68131fc93d027f65ada56a5cdbb68ea292.jpg)
 
 We place a high emphasis on managing cards' mana costs, and being able to play our spells regularly and efficiently. The best way to appreciate these things when looking over a potential deck is by laying it out according to the turns on which we would cast spells.
 

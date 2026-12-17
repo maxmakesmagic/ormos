@@ -99,21 +99,21 @@ Of course, when I got an email from coverage manager Greg Collins a month ago as
 
 I knew upon being greeted at reception that I needn't have worried.
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/458_receptiondragon.jpg"></td>&#10;		</tr><tr><td>For a gamer, this is actually a friendly face.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b4/ad/b4ad83a8f77de41fd3885af3d940cc0a09122d7a65fb326563e115a0c32d62c0.jpg"></td>&#10;		</tr><tr><td>For a gamer, this is actually a friendly face.</td>&#10;		</tr></tbody></table>
 
 A mini-sized [Shivan Dragon](https://web.archive.org/web/20080519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) smiled down on me, wings spread wide as if to say "Welcome to the best job ever, kid!" As I waited in the reception area to start my first week with the company, I took a quick survey of my surroundings. Gaming products virtually filled the walls of the entranceway, with **Magic** decks, boosters, and boxed sets I was familiar with and other games with which I wasn't. Instead of the usual outdated copies of National Geographic and Time magazine I would have expected to see in most reception rooms, I was met with issues of every gaming magazine you can imagine.
 
 Little did I know that this gamer's dream of a reception area wasn't the only warm welcome accorded to fresh faces around the Wizards offices. After a brief tour of the building our small group of new hires settled in for our orientation meeting where we were each rewarded with a swag bag. Here's what was inside mine:
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/458_swagbag2.jpg"></td>&#10;		</tr><tr><td>Not too bad for a pre-day's work!</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2e/92/2e92029da5af03bd413e9e5302f5ce64ebbec1b484f74f2da9b742ff334c4582.jpg"></td>&#10;		</tr><tr><td>Not too bad for a pre-day's work!</td>&#10;		</tr></tbody></table>
 
 After three days of travel from my native Iowa to the west coast I was pretty exhausted. Fortunately, the Wizards of the Coast corporate offices aren't without forms of nourishment for the low employee price of just $0.25.
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/458_cheapsodacloseup.jpg"></td>&#10;		</tr><tr><td>Exactly what an intern needs for those late night R&amp;D drafts.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/84/35/84351f08d06de674430d481a4ffa5193ce8f2ce4d8fca1c0554c6092e315385b.jpg"></td>&#10;		</tr><tr><td>Exactly what an intern needs for those late night R&amp;D drafts.</td>&#10;		</tr></tbody></table>
 
 That wasn't all, I quickly found out. If I ever get bored with playing *just* **Magic** (as if)? As a new employee of Wizards of the Coast, I am also eligible to take advantage of the video game lounge, library, and game systems. Talk about awesome.
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/458_videogames.jpg"></td>&#10;		</tr><tr><td>I wonder if being here counts as 'working.'</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/76/68/766881448f5d9fd3b12a193e37f6e4840f962253d59d166dc74c13ac935c6b04.jpg"></td>&#10;		</tr><tr><td>I wonder if being here counts as 'working.'</td>&#10;		</tr></tbody></table>
 
 Awesome free stuff before you've even done a lick of work *and* super-cheap soda? This job is going to *rock*.
 
@@ -128,23 +128,23 @@ As fun as all of those things are, having the members of **Magic** R&D just a fe
 
 Did I mention as an intern you get to see all the cards from the sets in development that haven't been released yet?
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/458_holycow.jpg"></td>&#10;		</tr><tr><td>They're printing WHAT???</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/30/ee/30ee491ae94cf143b6da24a94e1c887f64da87bd2deaecd673eb1ff066dd7a67.jpg"></td>&#10;		</tr><tr><td>They're printing WHAT???</td>&#10;		</tr></tbody></table>
 
 Not only do you get to *see* the cards that will reshape **Magic: The Gathering** in the months to come, but you actually get to play them against some of the world's best players. Just a seat or two away from my desk sits my boss Scott Johns, a former Pro Tour champion and the first player to Top 8 three Pro Tours in a row (the first three he played in!). Downstairs from us sits Randy Buehler, Pro Tour champion and webcast commentator, and over in R&D there's the aforementioned Mike Turian, Erik Lauer, and Aaron Forsythe. Suffice to say over the course of six months an intern can expect to get an education not just in game design but in how to *play* games better as well.
 
 What's that? Curious as to what the office environment of Wizards actually looks like? See for yourselves.
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/458_dakkonblackblade.jpg"></td>&#10;		</tr><tr><td>Dakkon Blackblade makes for an imposing entryway guard.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b6/71/b6714b240943063b38e295d5ee09b4c1c21e97af83628f6730880c743a5d3474.jpg"></td>&#10;		</tr><tr><td>Dakkon Blackblade makes for an imposing entryway guard.</td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/458_wallhanging.jpg"></td>&#10;		</tr><tr><td>Way cooler than your normal office wall hanging.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4a/20/4a20d2b345d926e86f8460996734e3f65fce2769380488c6d3446cbc0a89d88b.jpg"></td>&#10;		</tr><tr><td>Way cooler than your normal office wall hanging.</td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/458_alphasheet.jpg"></td>&#10;		</tr><tr><td>Quite possibly Magic's holy grail: an uncut set of Beta.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a2/38/a2380284e67a7954044ba36a95519f6afa4871866856d89b6775df5ffbc78978.jpg"></td>&#10;		</tr><tr><td>Quite possibly Magic's holy grail: an uncut set of Beta.</td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/458_boss.jpg"></td>&#10;		</tr><tr><td>I've been told this is who I have to report to when I mess up.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/89/90/8990f8fb3795ce6263e9d356cc9a2eecef1a76c60cc9bad8c266f573c01e1341.jpg"></td>&#10;		</tr><tr><td>I've been told this is who I have to report to when I mess up.</td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/458_kokusho.jpg"></td>&#10;		</tr><tr><td>That doesn't just look like Kokusho, it IS Kokusho: the original art by Tsutomu Kawade.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/92/c6/92c65a296bacccddabe5f3222a791133de5b82bbdbfb66a65891979b65c08243.jpg"></td>&#10;		</tr><tr><td>That doesn't just look like Kokusho, it IS Kokusho: the original art by Tsutomu Kawade.</td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/458_blankpage.jpg"></td>&#10;		</tr><tr><td>Of course, not every space is occupied by something awesome.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d3/8b/d38b231150ff2c775475faf397b55cd3e150db2a801dd67ad27b0a2135c1455e.jpg"></td>&#10;		</tr><tr><td>Of course, not every space is occupied by something awesome.</td>&#10;		</tr></tbody></table>
 
 It's always an enjoyable thing to work with like-minded individuals if for no other reason than that you have lots to talk about during lunch. Any worries I had that gaming would be the only common ground shared with my coworkers evaporated within the first few days. This was a result of any number of conversations which included:
 
@@ -156,7 +156,7 @@ Then there was the weekly **Magic** meeting, held every Tuesday. Each week, all 
 
 Being an intern at Wizards isn't completely perfect, however. You do have to give up DCI sanctioned events, meaning no Regionals, FNMs, PTQs, GPs, or PTs. I'm a longtime tournament player, and a part of me definitely misses those events, but I can rest happy knowing that I get to play **Magic** daily as part of my job description as well as joining weekly staff drafts and other events (did you know Wizards of the Coast has an internal Prerelease just like the ones in the "real" world?).
 
-[![Mountain3](http://media.wizards.com/legacy/magic/images/cardart/10e/mountain3.jpg)](https://web.archive.org/web/20080519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)
+[![Mountain3](https://i.ormos.uk/39/7a/397a21a31642214473bf7476a318db97f6a254c3dffde5231640c406f3ff7555.jpg)](https://web.archive.org/web/20080519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)
 
 And there was the drive to Seattle. From my home in Iowa City, Iowa it took nearly thirty hours to drive all the way out to Washington through South Dakota, Wyoming, Idaho, and Montana. In an effort to karmically balance out my good fortune for receiving my new job the universe saw fit to dump rain on me for most of the ride. Also, as a long time Midwesterner used to a world with ground that is flat, flat, flat, I have to admit it was a bit unnerving driving through terrain that kept getting higher and higher until I was finally driving up and down actual mountains. And driving to work with an oceanfront view every day? That's going to take some getting used to.
 
@@ -172,4 +172,4 @@ I would have to say working at Wizards of the Coast isn't exactly like I imagine
 
 Somehow I think it's going to be a good six months.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/458_billtheintern.jpg)
+![](https://i.ormos.uk/05/4b/054b00d69c091723d3eb380f39712d2a500f9769d69a2245beae4bd5e75f9faa.jpg)

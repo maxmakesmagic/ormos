@@ -101,7 +101,7 @@ Taking the theft as an omen, I knew **Magic** was a bad idea, and gave it up whe
 
 I immediately went about getting my hands on as many cards as I could, gutting people in trades, playing for ante and what have you, and three months later, with my brand new Chaos Orb in tow, I headed back to Toronto to duel with Shawn. I dropped the Orb destroying the eighteen lands he had sitting in a pile. Three months later, Shawn quit playing **Magic**. In the year and a half before I left Toronto, I think I got together with him once. I wish I had let him win a few more games, but the competitive fire was burning. That's my biggest regret from my time in this game.
 
-![](http://www.wizards.com/sideboard/images/GPAMS01/993.jpg)
+![](https://i.ormos.uk/5d/1a/5d1a1019bb871021847942b55a5aab07a003bba4f4318a7a3361e29aef201309.jpg)
 
 Pretty soon, I was going to **Magic** tournaments, and when I did, I took them pretty seriously. Everything I did was tactical, from conversing about deck preferences to dancing on tables, in my mind, there was a reason for doing so that might draw me one insignificant step closer to victory. 
 
@@ -123,7 +123,7 @@ Early in 2001, I was in a match where my opponent lied to a judge, costing me th
 
 I was interviewed by a number of television reporters at Worlds 2001, being the local pro, and when I watched the video late that night, I noticed that for the first time in as long as I could remember, I was playing in a Pro Tour without having shaved the night before. In the past, I would never have let the little things like that slip. I've always been a firm believer in maintaining a positive self image going into tournaments and doing all the little things you have to do to make that possible, and there I was, half a week's growth, playing the first day of World Championships. I hardly recognized myself.
 
-![](http://www.wizards.com/sideboard/WORLDS2000/images/243.jpg)
+![](https://i.ormos.uk/45/f5/45f51844c93e910cc6b66e86577b115a41d5d976a67e28c47ae2d82bcd4d75e9.jpg)
 
 For the past few Pro Tours, I've found myself sitting at the table playing my games, but my focus has been left wanting. It seems that the politics of the game have become paramount and the game itself secondary, and I know that isn't the way it should be. For any player worth a lick, regardless of their skill level, **Magic** should be more than a game: it should be a passion. I think it's time for me to try and rekindle that passion. 
 
@@ -135,7 +135,7 @@ I think I'm pretty much ready with regards to the format. I know the cards, have
 
 I think I'm a pretty good **Magic** player when I can cut through the crap, and while I haven't done a good job of that lately, I'm focused on doing so this time. If I don't make Top 48, I'll just redouble my efforts and keep fighting my way back, but if all goes according to plan, none of that will be necessary. I have a good team and good friends around me, and they make weakness an impossibility: As long as my head is in the game, I'll survive and I'll thrive.
 
-![](http://www.wizards.com/sideboard/images/MI00/941.jpg)
+![](https://i.ormos.uk/12/91/12919ce60e2a4f2d74061c6556a8c6ff991c948ed7aa9dcffba9101f9e27f930.jpg)
 
 Mine is not the most riveting of stories going into San Diego. Kai and Mikey P are on major hot streaks, CMU has been drafting as well as any team I can remember, and there's a Masters to keep track of, but when you're checking out the *Sideboard's* coverage, if you're passing the time and you're curious, you can hit control + f, type Wise and see how I'm doing. I'll do a post San Diego report next week, but drama always seems like it's a lot more fun when watching it unfold. Really, it isn't drama if you know how it ends. 
 

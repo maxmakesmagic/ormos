@@ -1067,7 +1067,7 @@ Two-for-ones are great in general anyway; there aren't a lot of ways to gain car
 
 Brad: I opened a pool today I would have gone infect with, but had to pass it. You need a decent curve and at least 10 infect guys I think, some removal and equipment too. You need a bomb, a [Contagion Engine](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Engine), a Skithiryx, something to push it over. It's hard for the infect guys to push through without the equipment and removal because everyone is going to play defensive spells. [Corpse Cur](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur) is another card I think you need. A chain of [Corpse Cur](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur)s can just whittle down a person's board compared to two [Gravedigger](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger)s, which couldn't.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/gpnash_nelson.jpg"></div>&#10;&#10;			<div><i>Brad Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a2/a6/a2a6fd6100d144143de20c3f7f441465607649cd7804c75e40e5b82942f8d6a5.jpg"></div>&#10;&#10;			<div><i>Brad Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -1118,7 +1118,7 @@ As an amateur, coming to a Grand Prix can be daunting. With tons of players, ton
 
 ### Game 1
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm3sieber.jpg"></div>&#10;&#10;			<div><i>Jon Sieber</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/2e/26/2e26b23cac3b7e9f0226f1dce1eac2ebf0b6b99734e1cf86a2cdec2e4d7ade63.jpg"></div>&#10;&#10;			<div><i>Jon Sieber</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Osyp won the dice roll and elected to draw. "It's good to know you're not playing infect," Sieber quipped. A turn-two [Myrsmith](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myrsmith) for Sieber was joined by a [Glint Hawk Idol](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk+Idol) (+1 Myr from the smith). He sent the 2/1 in to take Osyp to 18 while Osyp answered with a [Moriok Reaver](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Reaver).
 

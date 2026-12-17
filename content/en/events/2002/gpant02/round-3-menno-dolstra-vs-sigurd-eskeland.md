@@ -91,7 +91,7 @@ Eskeland 1-1 Dolstra
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a976.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sigurd Eskeland</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/08/35/083507a8eef9d18c475c297d7056bf8e2b49edca066ddaf5b91fa7d932900846.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sigurd Eskeland</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Eskeland -- "Think I have to make you go first as your mana's so bad."
 

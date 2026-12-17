@@ -205,7 +205,7 @@ Although Wise played first, Thoren was the first to summon a creature. Wise tapp
 
 Unphased, Wise attacked again and summoned a Mistform Shrieker. Thoren cast Crown of Suspicion on it and sacrificed it to make it 4/2 and kill Mistform Dreamer. Wise was tapped out and could not change their creature types in response. Thoren then attacked with Skirk Commando, forcing Wise to make the trade, and finally morphed another creature. Wise morphed a creature of his own and blocked Thoren's. Thoren tapped out to unveil Skittish Valesk. Really down on the card economy, Wise summoned a Goretusk Harrier, really hoping he would win the coin flip. He did not, and Valesk brought him down to ten life. Thoren then went on to morph two more creatures, down to one card in hand.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a915.jpg)
+![](https://i.ormos.uk/47/df/47df46817650d20348fe16a563757095aa90b53a3951fdd409948fd739e9ecf5.jpg)
 
 Wise enchanted the Harrier with Crown of Awe – certainly a good card against Thoren's black and red creatures. Wise attacked with his creature, representing Inspirit. Thoren lost the coin flip so Valesk got flipped back down, and attacked with his entire team. Wise cast his Inspirit and spent some time trying to choose which surprise monster to block. He chose one of the unknowns and had Thoren morph the Valesk on him, dealing eight points of damage. Although Thoren lost a Haunted Cadaver in the exchange, he now had Wise down to one life point, with a tapped Shepherd of Rot in play. 
 

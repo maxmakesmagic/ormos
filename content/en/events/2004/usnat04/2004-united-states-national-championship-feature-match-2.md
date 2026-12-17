@@ -84,7 +84,7 @@ render_recovery:
   - Ferocious Charge
   occurrences: 49
 ---
-![Peter Swarowski](http://www.wizards.com/sideboard/images/usnat04/fm10_1.jpg "Peter Swarowski") Peter Swarowski was paired versus Mike Hall in a match that featured two of the three undefeated Limited players left in US Nationals. Patrick Sullivan, the only other undefeated Limited player, was paired versus Osyp Lebedowicz. Mike Hall flew in from Portland, Oregon without even being qualified for US Nationals. He took his Affinity deck all the way through the Grinder to qualify for the big event. Swaroski's most recent success came when he made Top 8 of Grand Prix Los Angeles. Both players went 1-2 in Constructed before their amazing 6-0 Limited performances placing them both at 7-2 overall.
+![Peter Swarowski](https://i.ormos.uk/86/51/8651d8d4a6427af4177838c951052dad526980ce85752beb98f75e8950edcfd4.jpg "Peter Swarowski") Peter Swarowski was paired versus Mike Hall in a match that featured two of the three undefeated Limited players left in US Nationals. Patrick Sullivan, the only other undefeated Limited player, was paired versus Osyp Lebedowicz. Mike Hall flew in from Portland, Oregon without even being qualified for US Nationals. He took his Affinity deck all the way through the Grinder to qualify for the big event. Swaroski's most recent success came when he made Top 8 of Grand Prix Los Angeles. Both players went 1-2 in Constructed before their amazing 6-0 Limited performances placing them both at 7-2 overall.
 
 ### Game 1
 
@@ -104,7 +104,7 @@ While the two players were shuffling for the second game Patrick Sullivan lost h
 
 Swaroski opened up his original hand to find only one land and a Copper Myr; after some thought he decided to mulligan and then kept his 6-card hand. Once again Swarowski played a turn 2 Vedalken Engineer but this Engineer met with a Lose Hope. After Hall finished scrying he played out a Darksteel Pendant. Besides being down a card from the mulligan Swarowski's draw for game 2 appeared to be the same as game 1 when he played down a turn 3 Cathodion. During his upkeep Hall dug into his deck with the Darksteel Pendant to find a Forest. Satisfied with what he saw on top of his library he kept the card and flicked the Forest into play along with a Sylvok Explorer.
 
-![Mike Hall](http://www.wizards.com/sideboard/images/usnat04/fm10_2.jpg "Mike Hall")
+![Mike Hall](https://i.ormos.uk/18/c0/18c011919f6566158dd505636e382a954932d914abd7a3bb1105e7ca2daf1a92.jpg "Mike Hall")
 
 Swarowski attacked with the Cathodion and cast a Guardian Idol and Copper Myr. Hall cast a Dross Golem, which then traded with the Cathodion. Swarowski only had one card left in his hand when he played a Neurok Prodigy. Echoing Decay dispatched the Prodigy. Hall played a Nim Abomination and continued to develop his board position. With Swarowski having no cards in hand he looked to his deck for an answer to Hall's threats. Swarowski's deck would only provide him land, however. Hall killed the Guardian Idol with a Creeping Mold. Two turns later he showed Swarowski Ferocious Charge. Because the third Limited 6-0 lost this round as well, Mike Hall can start calling himself 2004 US National Limited Champion, the only player to run the format with an impressive 7-0 draft record!
 

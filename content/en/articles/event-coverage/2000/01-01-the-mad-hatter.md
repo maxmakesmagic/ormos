@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/125hatter.jpg)
+![](https://i.ormos.uk/43/36/433629ff9b9933c7fd933062fe1297d2d2037be2caa74522715d057c2ad33b6e.jpg)
 
 The Mad Hatter has been a lot of things during his life: tournament organizer, judge, store owner, player, Wizards employee. Through it all he has always been a lover of goblins. Here's the deck that he played at GP Denver:
 

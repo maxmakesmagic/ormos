@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Luis Neiman*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/LAC00/images/sun173.jpg)
+![](https://i.ormos.uk/d6/f3/d6f371653d4297149597c6e34c966d0da44e9360df80655671fbbc1eb3c44fa4.jpg)
 
 Rafaël Le Saux was probably the revelation of the tournament, being the only Chilean making it into the Top 8 at this year's Magic: The Gathering Latin America Championship.
 

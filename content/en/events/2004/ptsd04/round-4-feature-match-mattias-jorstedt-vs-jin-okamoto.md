@@ -423,7 +423,7 @@ render_recovery:
 ---
 * * *
 
-![Jin Okamoto](http://wizards.com/sideboard/images/ptsd04/fm8_1.jpg)
+![Jin Okamoto](https://i.ormos.uk/d1/50/d150d40bef0ab56a95a9e5af37b011b34dcb3cab0c9ba737f73ceb44950c3360.jpg)
 
 The conversation opened with Mattias and Jin trying to remember what round they had played each other in the recent Magic Invitational. Neither could remember, but when Mark Rosewater walked over it turned into a strategy discussion about the Pack Draft format, where players were able to draft packs from different sets and then later create sealed decks with them. Mattias started out the draft with three packs of *Scourge* and finished up with a Darksteel and a 7th Edition, but he was now thinking that he should have switched to *Legions* once the *Scourge* dried up.
 
@@ -471,7 +471,7 @@ Pteron Ghost snuck in for one and Mattias was done. He looked to be in trouble w
 
 He could only play a Cub and end his turn. Jin played out the Tangle Spider on end step. Slug attacked for another four, making the life totals 12 to 8, and he played a Fangren Hunter and Silver Myr, looking like he was in firm control of the game at this point. Mattias, who had a fairly useless Altar's Light in hand, cast a Taj-Nar Swordsmith and pondered whether to search out an equipment to thin his deck. He chose not to.
 
-![Mattias Jorstedt](http://wizards.com/sideboard/images/ptsd04/fm8_2.jpg)
+![Mattias Jorstedt](https://i.ormos.uk/be/30/be30d747a649dd9a9460da85752691e679ba68e6f942b24fc6bd273669557a0a.jpg)
 
 Jin played an eighth land, with three cards in hand, and sent the team. Mattias quad-blocked the Slug with a team of Joiner, Shikari, Cub, and Swordsmith (a combined 7/9 creature). Slug was targeted with Predator's Strike, making it 7/9 as well. Everything but the Joiner and the Slug hit the graveyard, as the Slug put another three notches in its tally of kills. Jin made an Ageless Entity, with Grab the Reins still in his hand, and Mattias could do nothing but scoop.
 

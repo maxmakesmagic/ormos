@@ -50,7 +50,7 @@ I watched the draft at table 3, where all eight players had 24 points. Whoever s
 
 Complete draft details are available in the accompanying [article](https://web.archive.org/web/20000101000000/http://archive.wizards.com/article.asp?x=PTLA01%5C829d4p3), but the Reader's Digest version of this draft as I see it goes something like this:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/draft4a.jpg)
+![](https://i.ormos.uk/48/f9/48f987610e076805d9d6ef82b3faa3ba60386bc51cdd2461c28bdcec6f121006.jpg)
 
 *   Seat 1: Eric Froehlich red/green/white
 *   Seat 2: Allan Christensen green/white/black

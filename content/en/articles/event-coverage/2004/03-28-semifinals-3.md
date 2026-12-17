@@ -52,7 +52,7 @@ archive_source:
   sha256: fe888186bbe7a62b5217074ee031b31ed614be74fe4ede3672c0797b8266bcb2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/sf2_1.jpg)
+![](https://i.ormos.uk/fd/23/fd23f3764d948b424593cfc293a5a0bd2b34bb605c0bce1e841f1bdd520a7e8e.jpg)
 
 Frankie K, the man from the Netherlands. Praised and respected by his peers, amongst whom none other then Kai Budde himself, has mostly gone unnoticed by the fans. Renee has made two GP top 8's, one team, on individual, but is otherwise mostly unknown to this reporter.
 
@@ -77,7 +77,7 @@ Feeling that his luck couldn't last, and the fact that Renee was playing first t
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/sf2_2.jpg)
+![](https://i.ormos.uk/58/77/5877f526d3f89915b717be116da37c1b5e8acdc31e78d1e1cd0d3a17da21a298.jpg)
 
 Renee decided to go first, and kept his hand, while Frankie took another trip to Paris. The action was on immediately because Renee [Shatter](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)ed Franks turn one [Pyrite Spellbomb](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb), clearly not wanting his turn three Lasher to get killed. Frank was stuck on two mana after that though, being able to muster nothing more than a Morningstar and a [Shatter](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) on Renee's [Goblin Replica](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica). The [Vulshok Gauntlets](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Gauntlets) that followed for Frank looked terrible though, but Renee had no more gas either. Just his 1/1 Lasher, beating down. Frank finally found his third land and played his most drafted *Mirrodin* card on Magic Online, [Elf Replica](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elf+Replica). Renee then found a third [Swamp](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and played his bomb, [Greater Harvester](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Harvester). Sure, he would have to sac some stuff too, but he had nothing but land and a useless Lasher. Frank still only had three land and the best he could do was equip his [Elf Replica](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elf+Replica) with [Vulshok Gauntlets](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Gauntlets), hoping that Rene wouldn't have any removal in his hand. Rene had a [Shatter](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) though and Frank sacked his two equipments to the Harvester. That left him with just three lands in play; not a good board against the Harvester. After chump-blocking a couple times, Frank simply scooped up his cards and that was it.
 

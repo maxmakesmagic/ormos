@@ -86,7 +86,7 @@ The best way to start winning packs of *Vintage Masters* in the draft queues is 
 
 **Key Uncommons:** [Lightning Rift](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift), [Astral Slide](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide), [Stoic Champion](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Champion)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning%20Rift)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Rift)
+[![](https://i.ormos.uk/d9/8d/d98d84ff7379799ae65ef49f8bbad3bfcd5993146dff4c0b3c69f535d9014add.jpg)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Rift)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solar%20Blast)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar%20Blast)
 
@@ -104,7 +104,7 @@ The best way to start winning packs of *Vintage Masters* in the draft queues is 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dreampod%20Druid)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreampod%20Druid)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deftblade%20Elite)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deftblade%20Elite)
+[![](https://i.ormos.uk/7b/d4/7bd42d2c978704b7ae9272e496da97f610b627f79bb590e76f24b354f3b8fb64.jpg)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deftblade%20Elite)
 
 **Mono-Black Aggro**
 
@@ -116,9 +116,9 @@ The aggressive black deck is a lot better than most people give it credit for. C
 
 **Best Uncommons:** [Hymn to Tourach](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach), [Chimeric Idol](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimeric+Idol)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hymn%20to%20Tourach)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn%20to%20Tourach)
+[![](https://i.ormos.uk/98/15/981550afb15b8fe3af4121676c4ed91026374e3503c4e5c742600ada6df88dc1.jpg)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn%20to%20Tourach)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Carnophage)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage)
+[![](https://i.ormos.uk/68/b1/68b1b9b5275f2fb6bb0a77f370ce64811c9798ae54f3d97ae7375e602db6c917.jpg)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage)
 
 **White Weenie**
 
@@ -146,7 +146,7 @@ The Goblins deck is brutally fast and very difficult for most decks to contend w
 
 [**Key Uncommons:**](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+%5B%22Vintage+Masters%22%5D&subtype=+%5B%22Goblin%22%5D&cmc=+%3C%3d%5B3%5D) [Goblin Warchief](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief), [Goblin Ringleader](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ringleader) 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin%20Warchief)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin%20Warchief)
+[![](https://i.ormos.uk/32/d7/32d76413ac394f369a9f3fa40e6f5b81d5d1b4eb32469b04fa435b30d31c6e52.jpg)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin%20Warchief)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin%20General)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin%20General)
 
@@ -162,7 +162,7 @@ The most hyped archetype of *Vintage Masters* can be very good at times, but the
 
 **Key Uncommons:** [Roar of the Wurm](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm), [Waterfront Bouncer](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waterfront+Bouncer)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild%20Mongrel)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild%20Mongrel)
+[![](https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild%20Mongrel)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Roar%20of%20the%20Wurm)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar%20of%20the%20Wurm)
 
@@ -178,7 +178,7 @@ It's a trap! Drafting Storm in *Vintage Masters* is like searching for buried tr
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brain%20Freeze)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain%20Freeze)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
+[![](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
 
 *Vintage Masters* drafts are some of the most fun I've ever had playing *Magic*. Come [join me and thousands of others on *Magic Online*](https://web.archive.org/web/20140731000000/http://magic.wizards.com/en/content/download) for your chance to open power and play the best Limited format in recent memory! This weekend, I'll be traveling to Portland, Oregon, to do coverage of Pro Tour *Magic 2015*. There will be [live coverage streaming all weekend](https://web.archive.org/web/20140731000000/http://magic.wizards.com/en/content/fact-sheet-pro-tour-magic-2015). Be sure to join us to learn all of the exciting new Standard technology that will be unveiled!
 

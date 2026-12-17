@@ -91,7 +91,7 @@ Gary Wise has a **Magic** resume that any player in the game would kill to have:
 
 Yet it may have been Gary's contributions outside of the red zone that led to his first-ballot election into the Hall of Fame. Gary was one of the most influential writers in the game. He was one of the first players to write about, and embrace, the Pro Tour lifestyle. He also was the first writer to tackle Limited formats on a regular basis, and was even banging the drum about up-and-coming Japanese Pros long before anyone else inked their names into the collective **Magic** consciousness.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a891.jpg)
+![](https://i.ormos.uk/c6/e3/c6e3d8be0c829d0091ad61afcb7ec1d0fa70375558e9cfbd3631b8583b381d73.jpg)
 
 During the first year of the Hall of Fame's existence Gary continued to exert his influence on the game through punditry. He was a vocal advocate for the voting process and helped shape public perceptions of what the Pro Tour Hall of Fame was and should be about going into the future. It was disappointing but understandable when Gary chose not to be as vocal during Year Two. Gary chose not to write about the Hall this year because he felt he was already going to be drawing a lot of support based on his written contributions and did not want to exert any undue influence over the process. 
 

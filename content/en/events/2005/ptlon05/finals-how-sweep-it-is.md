@@ -81,7 +81,7 @@ render_recovery:
   - Scaled Hulk
   occurrences: 61
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptlon05/fin_siron.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Siron railroaded his first two opponents to make Sunday's final.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e7/5f/e75f25264ae85505cdc9cbc1f0188d80c4d5ee709dbade66501eff62679c8f4c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Siron railroaded his first two opponents to make Sunday's final.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 And we're down to one final match. Both players have played on Sunday before, but neither has taken home the trophy and big check yet. For Fujita in particular there's a chance to rewrite history, as he makes his second attempt to become Pro Tour Champion. His first time out he was smoked by Zvi Mowshowitz and "The Solution," a deck that became legendary, and partly at his expense.
 
@@ -105,7 +105,7 @@ Siron thought about this one a *long* time, and who could blame him. The card is
 
 Over the next couple turns, Underling kept coming in for 2 and Fujita kept saying go. Once he hit nine mana an Elder Pine came to play, *again* leaving up six mana. But, now Siron had seven cards in hand for his turns, which meant his Akki Underling was a far more serious clock. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fin_fujita.jpg"></div><div><i>'Does he think this is a counterspell? Let's hope so.'</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/c3/fd/c3fd6dd8812c5e24cad12798560863c57ab68e2045a12dd4193c17b12a2cc22c.jpg"></div><div><i>'Does he think this is a counterspell? Let's hope so.'</i></div></td></tr></tbody></table>
 
 Siron brawled in with Akki Underling and Kami of Fire's Roar. Fujita gang-blocked the Kami with Elder-Pine and the Kannushi while Child of Thorns stepped in front of the Underling. First strike damage was assigned and the Child was sacrificed to pump the Elder-Pine, but Siron cast Barrel Down on it in response, sending it off to the graveyard, which left just the Kannushi in front of the Kami, causing the Kannushi to die as well. Fujita was able to soulshift his Child of Thorns back, but now he was *way* behind in position and would have to make a move. 
 
@@ -121,7 +121,7 @@ Fujita chose to play for this one, starting with River Kaijin and then again cas
 
 At this point Fujita was in real trouble, because the Underling meant he couldn't just play the waiting game while setting up his best monsters. One weakness of playing this kind of control deck is that it can be very difficult to deal with early beaters if something slips through your defenses. Tap out to stabilize and suddenly you could face something unbeatable. Most draft decks can't punish you for this in just one card, but Siron's deck isn't most draft decks by any stretch of the imagination, something that was surely on Fujita's mind as he tried to figure out how to get out from under the situation. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fin_siron_fujita.jpg"></div><div><i>The stage was looking lonely for Fujita.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/fe/1d/fe1dad05a46bb7923ba3a1d6fa04c22fc532584d8512489a114d0e2d375c52f5.jpg"></div><div><i>The stage was looking lonely for Fujita.</i></div></td></tr></tbody></table>
 
 On the next turn, rather than play a creature and potentially walk into Intellect, Siron went with the great plan of instead playing Captive Flame, making any of his creatures threaten massive damage, and again forcing Fujita into a position of having to respond with an answer. This time, however, Fujita had it, in the form of Pithing Needle. The problem was that while Captive Flame was now in check, the Underling definitely wasn't. Worse, it was joined next turn by Ronin Houndmaster, dropping Fujita to just 8. 
 
@@ -151,7 +151,7 @@ Fortunately for Fujita he had Pithing Needle next turn which, if I had to guess,
 
 At this point the situation was slipping away for Fujita and only going downhill from there. Siron pinged the Hulk with his Honden, which Fujita acknowledged with another knowing smile. Spellblade got pumped up, Yamabushi's Flame finished off the Scaled Hulk, and Siron's creatures came over to make it 14-9 Siron. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fin_hands.jpg"></div><div><i>The inevitable became clear and Fujita extended the hand.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b5/0b/b50bd2936b9a2b9e0f2c1872496b7b5eb15875d062e40f9a3516380caf931057.jpg"></div><div><i>The inevitable became clear and Fujita extended the hand.</i></div></td></tr></tbody></table>
 
 Fujita summoned a Springcaller and Promised Kannushi, but at this point there was no coming back, and his amused expression communicated volumes. Harbinger fell to Honden, Spellblade double pumped, Frostling came out to keep the Kannushi from blocking thanks to the Kami of Fire's Roar, Springcaller took one for the team by stepping in front of the Spellblade, and the Kami took Fujita to 7. 
 

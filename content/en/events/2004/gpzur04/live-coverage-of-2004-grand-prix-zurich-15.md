@@ -79,7 +79,7 @@ render_recovery:
   - Plated Slagwurm
   occurrences: 47
 ---
-![](http://www.wizards.com/sideboard/images/gpzur04/fm10_1.jpg) Matteo is the only undefeated player in the tournament and his Shard-powered deck has been the talk of the tournament. Accross the table is one more challenge. Bucher is defending his country from this Italian who appears keen on sweeping the Swiss portion of the tournament.
+![](https://i.ormos.uk/e4/9a/e49a5bc4ed7bb169722a5f0f213c270002db3070cf166e27e6749c83267559f1.jpg) Matteo is the only undefeated player in the tournament and his Shard-powered deck has been the talk of the tournament. Accross the table is one more challenge. Bucher is defending his country from this Italian who appears keen on sweeping the Swiss portion of the tournament.
 
 ### Game 1
 
@@ -121,7 +121,7 @@ Again, Bucher's mana fail him. He was still at five. He blew the Stone and tried
 
 The Troll Astetic kept on pounding, while Matteo battled to keep any blocker out of the way. Manuel tried Duplicant next and again Matteo had an answer: Condescend.
 
-![](http://www.wizards.com/sideboard/images/gpzur04/fm10_2.jpg)
+![](https://i.ormos.uk/46/c8/46c8cad41bf8335fbd6d1e63bc33ff3154e52512a1c3b3ff5aa43c48ffdf8579.jpg)
 
 he was four turns away from riding the Troll all the way. Bucher found another land and tried Triskelion. Matteo had Annul. The Swiss went to five. He tried Plated Slagwurm, and the Italian had ANOTHER Condescend.
 

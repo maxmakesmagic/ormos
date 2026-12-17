@@ -149,4 +149,4 @@ But those printing traditions are tangential matters, as far as this column is c
 
 Next week: you, me, a whole bunch of your letters, and an Elemental Ox!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/MTGOReleaseM11ArticleBanner.jpg)](https://web.archive.org/web/20100728000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)
+[![](https://i.ormos.uk/16/db/16dbe0ac881e02a455caf551c7488edc692e5d8c3ea4a7254bdaa6679a535bd9.jpg)](https://web.archive.org/web/20100728000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)

@@ -44,7 +44,7 @@ archive_source:
   sha256: 0c5a9ba386e0829886c9450f9dd3134d379f58163c32fc6ea6f235a5a2820d62
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/915.jpg)
+![](https://i.ormos.uk/00/c6/00c688cc670b25dc9e3069954d6c0d973c8e4f896529aae2f1a1d3c05d0f3c02.jpg)
 
 Even though old friends and teammates David Kwan and Kelvin Hoon did not relish the idea of playing one another so soon in the Top 8, there was lots of friendly banter in the air as they shuffled up the decks that had brought them so far. David Kwan was a participant in PT NY 99 and had previously also made money by placing top 8 in the 1999 Singapore Open tournament which was held in conjunction with the APAC championships that year. Slightly newer to the limelight, Kelvin Hoon gained his fame earlier this year by winning the Malaysia open event in Kuala Lumpur, also in conjunction with the APAC Championships.
 
@@ -52,7 +52,7 @@ Kwan was armed with Liquid Tempo, a deck similar in design to Dave Price's "Monk
 
 Winning to die roll which decided who would play first, Kwan brought out the first bear by summoning a Gaea's Skyfolk on turn two, which met a horrible demise by Fire. Kwan passed his third turn with an Exclude in hand hoping to nab some card advantage by countering Hoon's next play, a Goblin Legionnaire, only to have Hoon foil his plan by casting a Disrupt. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/914.jpg)
+![](https://i.ormos.uk/cb/62/cb6220243083857cc8b65fe89b4a95b1b5fc23267021bf6bc25fa6c15fd882e5.jpg)
 
 Now on the defensive, Kwan summoned a Blurred Mongoose which was used to trade with the Legionnaire, however his problems were far from over, as Hoon had the beatdown advantage with a Lightning Angel on turn four. With the beatings from the skies beginning to worry him, Kwan tried to retaliate by summoning a kicked up Kavu Titan. Hoon however seemed to have an answer for whatever Kwan could dish out as he laid his 5th land on turn five and cast a Meddling Mage which was chanting so loudly that Kavu Titans could no longer be called to the fore and then followed that up by Repulsing Kwan's lone Titan. 
 
@@ -72,7 +72,7 @@ Hoon began the servings first by putting the Jungle Barrier on Ice and swinging 
 
 After a turn where Kwan played no spells and Hoon's Knight stared at the Jungle Barrier, the aggressive Hoon made another Knight. Kwan then took that chance to cast a Prophetic Bolt at Hoon's head which brought his opponent to 13 life and nabbed him a Flametongue Kavu, which was ultimately useless versus Hoon's pair of Galina's Knights. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/913.jpg)
+![](https://i.ormos.uk/15/8c/158c0916bb7de545c97b735ed576d0cd9624c0f7edf00ccb7f689b0b533feed0.jpg)
 
 Kwan then untapped into his own turn where he once again threw a Bolt at Hoon bringing him down to nine. Hoon looked worriedly at his own dwindling life total and decided to press the damage by casting a Repulse on Kwan's Jungle Barrier and then swinging in for damage. 
 

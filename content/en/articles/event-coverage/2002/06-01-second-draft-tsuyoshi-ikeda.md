@@ -53,7 +53,7 @@ render_recovery:
 ---
 ### Pod
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat02/934.jpg)
+![](https://i.ormos.uk/3f/16/3f165ff192b25570134608c3934ef5435f97472a0223f630767e74bd8660d178.jpg)
 
 <table><tbody><tr><td> </td><td>Akira Asahara</td><td>Yuusuke Wakisaka</td><td> </td></tr><tr><td>Shinsuke Hayashi</td><td> </td><td> </td><td>Katsuhiro Mori</td></tr><tr><td>Yuusuke Sasaki</td><td> </td><td> </td><td>Kazuyuki Momose</td></tr><tr><td> </td><td><b>Tsuyoshi Ikeda</b></td><td>Noriaki Masui</td><td> </td></tr></tbody></table>
 

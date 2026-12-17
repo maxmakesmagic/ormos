@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a949.jpg)
+![](https://i.ormos.uk/12/88/128887fd88a6fde989c1947aea6cfeed0519abf63b94eb76e31fb350b4aca7f0.jpg)
 
 In a clash of fashion statements we have a German Pro Tour, and Masters, champion wearing a French football jersey (current world champions by the way) against a sandal-wearing, dragon-loving American famous for his deckbuilding skills.
 
@@ -82,7 +82,7 @@ Baberowski seemed out of steam but he had a surprise in store: Aboshan. The lege
 **Dirk:** "It isn't actually doing a lot."  
 **Brian:** "Yup, but I AM at one."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a948.jpg)
+![](https://i.ormos.uk/8f/d9/8fd98635016e68daea154df0824a145e0299633400906ccf7a22dead4f5fd0fb.jpg)
 
 The American was now walking a fine line. He kept sending his fliers in trying to finish Dirk before he could mount on last, and fatal, attack. One of them got removed by [Second Thoughts](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Thoughts).
 
@@ -128,7 +128,7 @@ This time Kibler came out with a vengeance, playing a turn two [Mystic Visionary
 
 He [Repel](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repel)led the Looter but the American already had a [Patrol Hound](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patrol+Hound) in action. Baberowski needed a good blocker and he got it in the shape of [Cephalid Aristocrat](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Aristocrat). With the ground locked Kibler played [Aven Cloudchaser](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Cloudchaser) to keep the pressure.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a953.jpg)
+![](https://i.ormos.uk/e9/e1/e9e16eb2644d424032b08c61ac651a97178284645c49294310551eff4e0f449c.jpg)
 
 Still Dirk was on the comeback trail. He followed Aristocrat with Aboshan but Kibler was ready with the [Stupefying Touch](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stupefying+Touch). That would have put a dent on Baberowski's defensive plans. But the German was ready for it and played his own Cloudchaser to free up the legendary Aboshan.
 

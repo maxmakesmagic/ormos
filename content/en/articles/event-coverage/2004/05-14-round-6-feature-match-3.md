@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## Gerard Fabiano vs. Ben Seck
 
-![Ben Seck](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm11_1.jpg)
+![Ben Seck](https://i.ormos.uk/3f/e1/3fe19ac44d412c6df20b796f8a02cddb1784a850ccde3587d54ccd22f0998dd2.jpg)
 
 Both players were 5-0 at this point. Seck was sitting to Fabiano's right in the [draft](/en/articles/event-coverage/2004/05-14-draft-2-report-ben-seck), and both had great decks. They had looked through each other's decks prior to the match, and Seck believe Gerard to be a significant favorite.
 
@@ -64,7 +64,7 @@ Gerard Fabiano 1 - Ben Seck 0
 
 Gerard had a good hand and played Myr on turns two and three. Seck had kept a six-land [Electrostatic Bolt](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt) hand and needed to draw good cards to win. It didn't happen--Gerard played two Myr and ramped out a quick [Rustmouth Ogre](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rustmouth+Ogre), followed by [Triskelion](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) and [Mirror Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Golem).
 
-![Gerard Fabiano](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm11_2.jpg)
+![Gerard Fabiano](https://i.ormos.uk/6c/b9/6cb9ae96a4b07793d9a3fdfcaa0771fddd95b3d9d278153ad68ee0b737397056.jpg)
 
 Seck's poor hand didn't get better… [Yotian Soldier](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) chumped-blocked the Ogre, the Bolt took out the [Triskelion](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion), but he had nothing after that. Gerard flashed the Warhammer in his hand, and Seck scooped up his cards.
 

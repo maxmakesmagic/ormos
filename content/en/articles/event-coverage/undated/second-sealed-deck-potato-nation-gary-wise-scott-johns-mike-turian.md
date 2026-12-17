@@ -41,7 +41,7 @@ render_recovery: []
 
 *   [The Card Pool](https://web.archive.org/web/20211127123254/http://archive.wizards.com/eventarticle.asp?event=PTNY0001&name=941sd3decks#potato)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/797.jpg)
+![](https://i.ormos.uk/b9/ec/b9ecdfd73e4796502fd5a87cc0ea386a85feb137888c88de619b4f954d6412b1.jpg)
 
 The inhabitants of Potato Nation are Gary Wise, Scott Johns, and Mike Turian. 
 
@@ -49,7 +49,7 @@ They began to split the cards. Power Matrix was the first card off the top of th
 
 Gary Wise began building the green/black, and decided that the color combination is deep, too deep to play together. They have a Desert Twister, which is wasted with the removal already in the deck, and Gary suggested a possible repairing of the colors. The black is switched with the red in Mike Turian's deck, allowing the black creatures to fill out the blue base a little. Gary took some of the red removal, including Thunderclap and Seal of Fire, and adds the Power Matrix to his already considerable creature base (Blastoderm, two Silt Crawlers, and Silverglade Elemental). Scott Johns' rearranged his red/white to have a low mana curve, heavy in the two- and three-casting-cost slots, and finished it off with Volcanic Winds. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/796.jpg)
+![](https://i.ormos.uk/4c/49/4c496e1934d94181328203d97cb8f0a598cdf9111ffad5730cefc688e5bef101.jpg)
 
 The team next discussed the proper placement of the Power Matrix. It appeared that, with the already sizeable creatures in Gary's deck, that the Power Matrix might be better put to use with Scott's smaller creatures, allowing him to break through and get in the necessary damage. The Power Matrix ended up in Scott's deck, and Gary took Warmonger from Scott to balance it out. The Warmonger had less potential to do damage to Gary's own creatures, plus combined nicely with the Saber Ants and Spidersilk Armor already present. Gary also took the Rishadan Port, because of the high mana count he planned on using. 
 

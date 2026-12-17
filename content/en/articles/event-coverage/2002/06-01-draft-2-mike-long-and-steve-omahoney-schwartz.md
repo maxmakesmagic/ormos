@@ -44,7 +44,7 @@ archive_source:
   sha256: 56d0307bcc4f2a3ce33f5b87f56f66c95c9af6c9641e94b4ebb550413ffded71
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a833.jpg)
+![](https://i.ormos.uk/aa/38/aa385c026455211865e1c60c83969c4fd8058e95afcaeac5da5ee1bb69f1bf59.jpg)
 
 Mike Long and Steve O'Mahoney-Schwartz have been playing this game for a long time, but I'm sure they still felt the butterflies as they sat down at table 3 to draft with Top 8 of US Nationals on the line. Long has just two losses so far this weekend and has always considered Nationals to be "his" tournament. I can imagine no better stage for him to attempt to return to the spotlight. OMS, meanwhile, has never left the stage and doesn't want to. If he doesn't make the US National team, though, he'll find himself without an invitation to Worlds for the first time since elementary school. He just ended best friend Jon Finkel's run in the previous round and with a 6-2-1 record he had no room for another loss. Long fed OMS during the draft and was being fed by Bill Stead. Dave Humpherys and Osyp Lebedowicz were on the other side of the table.
 

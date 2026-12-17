@@ -221,7 +221,7 @@ render_recovery:
   - Swallowing Plague
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpyoko04/jfm8_3.jpg)
+![](https://i.ormos.uk/c3/8a/c38aa980f5bf0b0391ef4802628688efd78fe7955050fd610a332c2d2403dbaf.jpg)
 
 本日の予選ラウンド最終戦。  
  この試合を以って今大会のシールド部門は終わり、明日からはロチェスタードラフトがプレイヤー達を待ち構えている。
@@ -278,7 +278,7 @@ render_recovery:
 
 窮地に立たされた中村。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/jfm8_4.jpg)
+![](https://i.ormos.uk/63/54/635432df9e4074d5c9009e33f3e93e5f08b01bc7383006a6c40b86c9074211e2.jpg)
 
 ひとまず《手の檻》を戻し、《空民の鏡術士》へ 5 点の《食い込む疫病/Swallowing Plague》を打って除去し、後に引く除去を有効活用できるような場にすることは無かったのだが、如何せん引けども引けども土地ばかりの中村。
 

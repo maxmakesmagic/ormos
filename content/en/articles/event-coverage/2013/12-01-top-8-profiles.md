@@ -45,7 +45,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/t8_dezani.jpg)
+![](https://i.ormos.uk/5f/bb/5fbbc93ee6280db1488e50ad0b2534b8369075deb43b8358d543bdff7767bbb3.jpg)
 
 ### Jérémy Dezani
 
@@ -71,7 +71,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/t8_dolar.jpg)
+![](https://i.ormos.uk/d3/fb/d3fbc0380700e0cf9e02721974bf4b6c949873db66180357e9b667f184d5272f.jpg)
 
 ### Robin Dolar
 
@@ -97,7 +97,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/t8_staciwa.jpg)
+![](https://i.ormos.uk/78/01/7801a244aa0c29e3b4b9cc6992ea0d102609bb4d52c1e59eaca1840efc1484cd.jpg)
 
 ### Marcin Staciwa
 
@@ -123,7 +123,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/t8_polak-rottmann.jpg)
+![](https://i.ormos.uk/3c/37/3c37f0c0ec6b7e1b6294137501c0fc4cf819ec8ec8a0d56f644baeda78f74547.jpg)
 
 ### Oliver Polak-Rottmann
 
@@ -149,7 +149,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/t8_cecilia.jpg)
+![](https://i.ormos.uk/54/bb/54bbb4765427a4010b7d67367f5c4e41b1f2f74ad594c3efd69e21b2a3d6d79d.jpg)
 
 ### Manuel Cecilia
 
@@ -175,7 +175,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/t8_cifka.jpg)
+![](https://i.ormos.uk/22/66/2266351d5aae5471d993c96424dbe6e7c79374196ab175c8551de4e57f8341b0.jpg)
 
 ### Stanislav Cifka
 
@@ -201,7 +201,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/t8_kaltenboeck.jpg)
+![](https://i.ormos.uk/62/c6/62c6676db5c3bf482ecb9cb9233f8ee5074fff98e51b90e3b6d7ae6b738e26dc.jpg)
 
 ### Niklas Kaltenböck
 
@@ -227,7 +227,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/t8_prinzell.jpg)
+![](https://i.ormos.uk/8a/b0/8ab02a41d2af989495c169c42adfe4fc537d8cae41b7777932e6bc80538a9c73.jpg)
 
 ### Johan Prinzell
 

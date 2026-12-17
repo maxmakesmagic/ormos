@@ -109,7 +109,7 @@ What I looked for are the commons you will find yourself using again and again, 
 
 Here we go...
 
-![Sakura-Tribe Elder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
+![Sakura-Tribe Elder](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)
 
 **1\. Sakura-Tribe Elder**
 
@@ -119,13 +119,13 @@ Play with or against [Sakura-Tribe Elder](https://web.archive.org/web/2005050900
 
 Most importantly, he does all of these things at the same time. Let me tell you how frustrating it was with [my Demon deck](/en/articles/buildingonabudget/2005/05-02-dark-devotion-a-demonic-epic) to power out a [Scourge of Numai](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Numai) only to have it meet an Elder blocker. Not only did I do no damage for a turn (except maybe to myself during next upkeep), but my opponent effectively tutored-for and played an extra land. That's a very good deal for two mana. 
 
-![Kodama's Reach](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
+![Kodama's Reach](https://i.ormos.uk/ab/b8/abb81cd9cde15d28ba6359e85a971d68e1c805193fc0e435ed81ac7b795e50ae.jpg)
 
 **2\. Kodama's Reach**
 
 A distant second in green is *Kamigawa's* “other” mana acceleration, [Kodama's Reach](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach). The Reach doesn't have the benefit of being a creature and it has the slightly-stressful stigma of being a three-cost mana-acceleration card when many decks stall at two land. That said, the ability to thin a whopping two land from your deck is obscenely good. Multicolor decks absolutely love [Kodama's Reach](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), and it has become a staple of decks wanting lots of mana. It reminds me of one of my favorite uncommons of all time, [Explosive Vegetation](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation), except that [Kodama's Reach](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) a) costs one less, b) often allows you to put one of the lands into play untapped, and c) is arcane. This last point matters, especially for the increasingly-popular decks of all flavors trying to abuse the splice mechanic. 
 
-![Glacial Ray](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Ray)
+![Glacial Ray](https://i.ormos.uk/42/e0/42e008163446a9b3377ae8d6d30d328248f6e85f90a93ee57a9c37da6531ec21.jpg)
 
 **3\. Glacial Ray**
 
@@ -133,7 +133,7 @@ The only reason [Glacial Ray](https://web.archive.org/web/20050509000000/https:/
 
 The reason [Glacial Ray](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray) is so good has to do with the aforementioned splice mechanic. Almost any deck wanting to use lots of arcane cards needs to at least consider splashing red, often for [Glacial Ray](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray) alone.
 
-![Rend Flesh](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rend+Flesh)
+![Rend Flesh](https://i.ormos.uk/95/af/95afc3a8ef0eb22c3ffdb4aa7a852c3f74c3d07a3dec817ab176d29c08b7b92b.jpg)
 
 **4\. Rend Flesh**
 
@@ -151,7 +151,7 @@ It's no [Mogg Fanatic](https://web.archive.org/web/20050509000000/https://gather
 
 The point is that [Frostling](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling) is often going to give you a two-for-one trade, killing something in combat, then killing an opposing weenie. It will almost always give you a one-for-one trade with a two-toughness creature, which is excellent for a one-mana creature. Being a first-turn creature, it can grab a [Bonesplitter](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) and start hammering damage to your opponent's face directly. Also, it's right behind [Sakura-Tribe Elder](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) and [Myr Retriever](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever) as one of Standard's best chump-blocking speedbumps when the time comes. If your deck is aggressive and at least half red, you probably want to use [Frostling](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling).
 
-![Distress](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Distress)
+![Distress](https://i.ormos.uk/80/04/80045cc3a63046a553e4a9c7e13b83e862941c213a715f73537aeb84bc21cf3a.jpg)
 
 **6\. Distress**
 
@@ -169,7 +169,7 @@ I've spent as much time analyzing [Hearth Kami](https://web.archive.org/web/2005
 
 There has been a subtle raising of enchantments' relevance in Standard deckbuilding. The Hondens, [Ghostly Prison](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison), [Heartbeat of Spring](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring), and [Night of Soul's Betrayal](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+of+Soul%27s+Betrayal) will all show up in decks from time to time. Add these to longtime staples (either casual or competitive) like [Glorious Anthem](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem), [Death Pit Offering](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Pit+Offering), [Call of the Wild](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Wild), [Confusion in the Ranks](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks), [Curiosity](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curiosity), [Grave Pact](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact), [Fecundity](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity), [Phyrexian Arena](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena), [Blanchwood Armor](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blanchwood+Armor), [March of the Machines](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines), [Story Circle](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Story+Circle), [Worship](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship), and [Megrim](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim), to name a few. Then add sideboards into consideration ([Blood Moon](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), Circles of Protection), and fighting enchantments becomes even more useful. [Wear Away](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+Away) takes all of the threat of enchantments plus the daunting presence of artifacts and gives your deck an easy, instant answer to both. Decks without a heavy green component will still prefer [Naturalize](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize), but if the double-green mana requirement isn't a problem then [Wear Away](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+Away) is almost strictly better because of splice. 
 
-![Reach Through Mists](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reach+Through+Mists)
+![Reach Through Mists](https://i.ormos.uk/da/f4/daf47059e69d6de71b3d7747811a2334c926b19b3fab87e13172c1d55b8fd07b.jpg)
 
 **9\. Reach Through Mists**
 
@@ -177,7 +177,7 @@ Speaking of splice, everyone's favorite splice target seems to be [Reach Through
 
 There's another reason you will often find yourself using [Reach Through Mists](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+Through+Mists), though. Blue has recently found its card-drawing becoming more expensive and slower. Right now blue only has two one-mana options for card-drawing: Serum Visions and Reach. [Serum Visions](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) is great, but it's neither arcane nor an instant. Gone are the days of [Opt](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opt), [Peek](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peek), [Obsessive Search](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obsessive+Search), and even [Disrupt](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupt). Now [Reach Through Mists](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+Through+Mists) is one of the single best options you have for cheaply sifting through your deck.
 
-![Stone Rain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stone+Rain)
+![Stone Rain](https://i.ormos.uk/2c/c7/2cc760f259a60b408d21b0cf9ba2ad8d65bb9b79468f0609d2222ea7cfc57d57.jpg)
 
 **10\. Stone Rain**
 
@@ -191,7 +191,7 @@ In fact, I seriously considered adding [Stone Rain](https://web.archive.org/web/
 
 Two mana for a 2/2 is very respectable and makes [Kami of Ancient Law](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) a legitimate threat to either put an opponent quickly on the defensive or stall an opponent's initial attack. [Grizzly Bears](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) are 2/2 for two mana, though, and don't get used a lot. No, what makes [Kami of Ancient Law](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) so spiffy is that it has all the stats of [Grizzly Bears](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) with a dynamite ability. Just like [Sakura-Tribe Elder](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), the Kami's ability is free, can't be stopped, can be used while your creature is tapped, and will often result in a two-for-one trade. Enchantments still don't have the panache in Standard of artifacts, but this doesn't mean that [Kami of Ancient Law](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law)'s ability is irrelevant (see [Wear Away](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+Away) above). And that's without pointing out the Kami's creature type, which can also come in handy for many decks. 
 
-![Counsel of the Soratami](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counsel+of+the+Soratami)
+![Counsel of the Soratami](https://i.ormos.uk/94/8e/948ee7663825fd245a33f1c84f7881cfd63e5acefbd86dcaa8aeffc956ac6088.jpg)
 
 **12\. Counsel of the Soratami**
 

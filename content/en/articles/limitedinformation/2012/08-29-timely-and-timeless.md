@@ -131,7 +131,7 @@ No, you don't want to play [Veilborn Ghoul](https://web.archive.org/web/20120829
 
 Cheap, high-quality removal spells like [Searing Spear](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear), [Murder](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder), and [Oblivion Ring](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) are always going to be great additions to your Limited deck. But there's a limit to how many five- and six-mana creatures you need (regardless of how good they are).
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Murder" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Murder"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Oblivion Ring" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Oblivion+Ring"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Murder" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Murder"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Oblivion Ring" src="https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 So when you're drafting a format that has a lot of good expensive creatures (such as ***Magic** 2013*), you will be able to wait a while before you start picking plus-sized creatures, as you will know that you will eventually get passed cards that are worth filling out the top of your curve with.
 
@@ -149,7 +149,7 @@ Don't autopilot your way into a bunch of avoidable losses because you won't let 
 
 When it's in play, [Wind Drake](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake) is a better creature than [Walking Corpse](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Corpse), but that shouldn't stop you from blocking an incoming [Walking Corpse](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Corpse) with your 2/2 flier. Any time you're behind in the race, and you don't have a way to neutralize your opponent's "worse" creature anytime soon, then you should be happy to make that type of trade.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Wind Drake" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wind+Drake"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Walking Corpse" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Walking+Corpse"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Wind Drake" src="https://i.ormos.uk/9c/97/9c979765e19c3fdd753b672435a63e90609b24efc78b7840070dfc20a635b84c.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Walking Corpse" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Walking+Corpse"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Just make your play decisions based on the potential that the creatures in question are demonstrating in ***this*** game, and not an abstract idea of how good certain cards are.
 

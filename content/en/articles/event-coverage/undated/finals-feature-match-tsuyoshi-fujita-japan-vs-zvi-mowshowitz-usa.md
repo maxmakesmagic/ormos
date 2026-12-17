@@ -49,7 +49,7 @@ Mowshowitz mulliganed in Game 1, keeping a one-land hand. He stalled at two. Whi
 
 But Mowshowitz had gained ground. With five land in play he was able to drop a pro-black Voice of All and a Stormscape Apprentice. Fujita held back. Mowshowitz tried to replay the Knight, walking into Fujita's Undermine and falling to two. He played another.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/653.jpg)*Tsuyoshi Fujita*
+![](https://i.ormos.uk/80/b0/80b0f05690742723553e7a10a0e16c6b20dcc5056072a984fd13cd722a9f5dd2.jpg)*Tsuyoshi Fujita*
 
 Fujita played a main-phase Fact or Fiction, looking for the tools to finish Mowshowitz. The cards were Urborg Shambler, Exclude and three Islands. He got the Shambler, but didn't have the mana to get it into play. Mowshowitz preempted this threat with a second pro-black Voice. He attacked with his Knight. Fujita double-blocked, killing it.
 
@@ -63,7 +63,7 @@ Here, Fujita seemed to make a second mistake. He replayed the Rats instead of th
 
 Now Fujita was under a very fast clock. He Recoiled his Agenda to try and get back in the game, playing out Ravenous Rats and an unkicked Scuta, but it didn't matter. The twin angels needed only two more attacks to finish him. Mowshowitz's Meddling Mage took away the only weapon he had left to combat them: Repulse. He scooped.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/652.jpg)*Zvi Mowshowitz*
+![](https://i.ormos.uk/08/df/08dfc7e03db9dee63f8b34baa1a51ed31ccffbec5b46bffbd9955fa976ed4d5c.jpg)*Zvi Mowshowitz*
 
 The players' sideboarding for Game 2 was very interesting. Fujita transformed his deck into a near-creatureless version, ending up with only four Nightscape Familiars and a Ravenous Rats. He traded the other creatures for Gainsays.
 
@@ -77,7 +77,7 @@ It didn't matter that Mowshowitz's next Galina's Knight got Maliced. He had done
 
 Mowshowitz left did not modify his deck going into game 3. Fujita's only change was to swap the Rats for a Scuta. He played out a Nightscape Familiar, which was some defense against Mowshowitz's early Galina's Knight. He Addled for blue and saw a nightmare ahead of him. Mowshowitz's only blue card was Repulse. He also held two Crusading Knights and a Pure Reflection. The Reflection entered play next turn. Fujita Recoiled a Coastal tower to buy time.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/645.jpg)*Pro Tour Champion Zvi Mowshowitz*
+![](https://i.ormos.uk/16/f8/16f8f9ae9c6f4e73ea48f31d5d78ea8dd7e0fba4b0bf11fae66c51f0e999e2f2.jpg)*Pro Tour Champion Zvi Mowshowitz*
 
 Mowshowitz cast one of his Crusading Knights. Fujita Prohibited it, but still faced a 4/4 token. Mowshowitz kept the pressure up. His Galina's Knight was Gainsaid, but he succeeded in casting a Voice of All. Now Fujita was taking four a turn, his Familiar busy blocking the giant Reflection token. He couldn't find any board control fast enough and died to two successive attacks.
 

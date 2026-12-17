@@ -44,7 +44,7 @@ archive_source:
   sha256: 4befb083e5be06d4511b267c430def6c6997897771dc016686995177d4b4cbc3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/907.jpg)
+![](https://i.ormos.uk/99/15/9915cf46d8fcd883df8c9adba7859b7db185dea98e50bc92623ad0230eb9ebeb.jpg)
 
 Cael McGann was playing the most popular deck of the tournament: Fires. His opponent for the first of the quarterfinal rounds was Andrew Gordon, who was playing Blue Skies.
 
@@ -56,7 +56,7 @@ Andrew managed to build up enough mana to cast a Spiketail Hatchling, but it did
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/906.jpg)
+![](https://i.ormos.uk/74/2c/742c291086cd7c44a76f63ad2007edcf739aa45eea83629c51bad6e9d3139eb8.jpg)
 
 The second game was heavily delayed while the judges reviewed Cael's sideboard cards for sleeve markings. Cael's deck eventually passed the sleeve test and he began with a first turn Birds of Paradise. He used the accelerated mana and played a second turn Fires of Yavimaya. Andrew meanwhile only dropped land on each of his turns. Cael attempted to use his sideboard card, Boil, to take the mana away from his opponent, but Andrew had other ideas. He used his Thwart, paying the alternate cost of returning 3 Islands to his hand, and stopped the Boil. This still left him with no mana in play, however.
 

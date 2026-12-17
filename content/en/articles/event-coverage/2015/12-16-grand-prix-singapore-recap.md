@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Omeed Dariani* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING00/982.jpg)
+![](https://i.ormos.uk/f4/77/f477d7f9de3e6c1fbf4f200c549b888988f7fe7c46dce7090cc4e2912982aca5.jpg)
 
 Sam Lau, from Singapore, won GP Singapore, defeating Jonathan Chan in the finals, 2-0. He played Trix to a near perfect record in the Swiss, placing him as the fifth seed going into the Top 8. Jonathan Chan made 2,200 USD, while the runner up Sam Lau walked away with 1,700 USD. Runner up Chan, also from Singapore, played a Sligh/Ponza hybrid deck that performed well for him until he met Sam Lau in the finals. Grand Prix Singapore was very positive, with a large audience following the standings and observing the tournament. 
 

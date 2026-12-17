@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jtop.jpg)
+![](https://i.ormos.uk/b2/39/b23976ba2887de05db2b90e133c65490ac685eb53a58422742bc8ac5a67650b0.jpg)
 
 **石田 格**のデザインした”Dredge-a-Tog”を操る**津村 健志**（広島）、一大センセーションを起こした”Boros Deck Wins”を作り上げた**藤田 剛史**（大阪）、**鍛冶 友浩と斉藤 友晴**の”Scepter-Chant”をシェアされた**有田 隆一**（東京）。
 
@@ -204,7 +204,7 @@ Billy Moreno, 3-2
 ## BLOG
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jqf1_1.jpg)*三人の日本人が準々決勝へと臨む。*
+![](https://i.ormos.uk/9a/6a/9a6a48cc3e7580685fe93ccf241c83541607a06997912ff5eb06aa53042a1c2f.jpg)*三人の日本人が準々決勝へと臨む。*
 
 いよいよベスト8の戦い。この週末ずっとプロツアー会場の話題の的になっていたデッキである”Boros Deck Wins”を操る藤田は、フランスのAntoine Ruelと対決することとなった。Antoineのデッキはサイカトグ。
 
@@ -237,7 +237,7 @@ Billy Moreno, 3-2
 
 《今田家の猟犬、勇丸》は続くターンで《恐ろしい死/ [Ghastly Demise](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Demise) 》され、続いて出した《戦争の報い、禍汰奇/ [Kataki, War’s Wage](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kataki%2C+War%E2%80%99s+Wage) 》も除去される。藤田はさらに後続の《今田家の猟犬、勇丸》を出すが、それも《恐ろしい死/ [Ghastly Demise](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Demise) 》、《サバンナ・ライオン/ [Savannah Lions](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions) 》は《対抗呪文/ [Counterspell](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) 》と、1戦目とは打って変わって藤田が繰り出すクリーチャーに次々と対処していくAntoine。なかなか藤田の場でクリーチャーが生き残ってくれない。それでも何とかと藤田は直接火力や《溶鉄の雨/ [Molten Rain](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain) 》などを駆使してAntoineのライフを6まで削っていく。しかしクリーチャーが場にいないのはなんとも辛い。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jqf1_2.jpg)*ルーエル兄、ことAntoine*
+![](https://i.ormos.uk/40/98/40986cb66b30a1485ae1eb18626daf449622095b66389024d3ed54b7d7e376cc.jpg)*ルーエル兄、ことAntoine*
 
 と、ここでAntoineの《強迫/ [Duress](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) 》で《粛清/ [Purge](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purge) 》が藤田の手札から落ちる。これには藤田もちょっと驚いた顔。藤田の手札を確認したAntoineは、いよいよ満を持して《サイカトグ/ [Psychatog](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) 》御大を場に登場させる。墓地はかなり増えているが、まだ一気に藤田のライフを削り切るには足りないようだ。
 
@@ -261,7 +261,7 @@ Billy Moreno, 3-2
 
 Antoineは《サイカトグ》でアタック。墓地と手札の枚数を数えて計算する藤田。土地を4枚立てながらAntoineはニヤニヤと笑いを浮かべている。何か手札にあるぞと言わんばかりだ。結局藤田は《サバンナ・ライオン》でこれをチャンプブロック。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jqf1_3.jpg)*藤田 剛史*
+![](https://i.ormos.uk/f8/0d/f80d7daf0c96563200b74fd8e74d94f97dc85b4ec0bf5f9b9afe140310d016ee.jpg)*藤田 剛史*
 
 返しの藤田のターンエンドでAntoineが《嘘か真か/ [Fact or Fiction](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) 》。《対抗呪文/ [Counterspell](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) 》、《暗黒破/Darkblast》、《曇り鏡のメロク/ [Meloku the Clouded Mirror](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror) 》、《留意/ [Mental Note](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note) 》、《強迫/ [Duress](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) 》というかなりの豪華メンバーが並ぶ。藤田は悩んだ末に《対抗呪文》とそれ以外に分割。ちなみにこの時点でAntoineのライフは6まで減っている。
 
@@ -430,7 +430,7 @@ Antoineは《サイカトグ》でアタック。墓地と手札の枚数を数�
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jqf2_1.jpg)*コロンバスに続いてエクステンデッドで大活躍の有田 隆一*
+![](https://i.ormos.uk/3e/92/3e9252295812f60b8ce532dcd55ec447170f6c47c1320fc7adf81ecc37a663b0.jpg)*コロンバスに続いてエクステンデッドで大活躍の有田 隆一*
 
 「この試合はたぶんレッドゾーンいらないよね」
 
@@ -462,7 +462,7 @@ Antoineは《サイカトグ》でアタック。墓地と手札の枚数を数�
 
 そして、有田は8マナを確保したところで、とうとう《等時の王笏/ [Isochron Scepter](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) 》をプレイ。津村はこれにレスポンスして《狡猾な願い/ [Cunning Wish](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) 》を唱えて「ウィッシュボード」から《酸化/ [Oxidize](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize) 》を手にする。そして、この”Stick”こと《等時の王笏》は解決され、《火+氷/ [Fire](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire) + [Ice](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice) 》が刻印される。
 
-![Prohibit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prohibit)
+![Prohibit](https://i.ormos.uk/14/d6/14d68d2c8af51fdc7b5a1cc5c69147637a1fdc241f2cc1636ad5586c0fc30803.jpg)
 
 もちろん、このアーティファクトの最初の起動に対して津村は《酸化》を使用し、有田の《対抗呪文/ [Counterspell](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) 》を《対抗呪文》で返して、《王笏》破壊に成功した。
 
@@ -510,7 +510,7 @@ Antoineは《サイカトグ》でアタック。墓地と手札の枚数を数�
 
 **津村 健志 1-1 有田 隆一**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jqf2_2.jpg)*津村 健志は暫定ながらシーズンMVP争いの首位にたっている*
+![](https://i.ormos.uk/8e/6f/8e6f20210e0cb594ad970518d23a67249e0b97c9a2e9d933d91e0c8060f84400.jpg)*津村 健志は暫定ながらシーズンMVP争いの首位にたっている*
 
 ### Game 3
 
@@ -536,7 +536,7 @@ Antoineは《サイカトグ》でアタック。墓地と手札の枚数を数�
 
 しかし、最初にアクションを起こせたのは、やはり勢いに勝る津村だった。字面通りの悪辣なる黒魔法、《強迫/ [Duress](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) 》の詠唱。ここで有田も《禁制/ [Prohibit](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prohibit) 》で応じるが、津村はここにグサリと《魔力の乱れ/ [Force Spike](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) 》が刺さる。この《強迫》で《神の怒り/ [Wrath of God](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) 》《狡猾な願い/ [Cunning Wish](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) 》《金属モックス/ [Chrome Mox](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) 》2枚の《マナ漏出/ [Mana Leak](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) 》という有田の手の内が明らかにされ、《マナ漏出》の1枚が墓地に送られた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jqf2_3.jpg)*Dredge-a-Tog”が”Scepter Chant”を破る結末となった*
+![](https://i.ormos.uk/90/6f/906f80c8a3a4e7fb9b09195ee7a893361cc6eafe93c41ad929139c591b799290.jpg)*Dredge-a-Tog”が”Scepter Chant”を破る結末となった*
 
 そして、《狡猾な願い》を《マナ漏出》でカウンターさせておいて、**津村 健志**は《サイカトグ/ [Psychatog](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) 》を通した。
 
@@ -785,7 +785,7 @@ out：《クローサ流再利用/ [Krosan Reclamation](https://web.archive.org/
 
 サイカトグが1点づつ何回か殴った後に、再びAntoineが《強迫/ [Duress](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) 》。《狡猾な願い/ [Cunning Wish](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) 》2枚、《サイカトグ》から《狡猾な願い》が墓地に落ちる。もう1枚の《狡猾な願い》を津村がエンドで使用するが、これをAntoineは《堂々巡り/ [Circular Logic](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) 》。津村もなかなか思い通りには動かせてもらえない。
 
-![Pernicious Deed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pernicious+Deed)
+![Pernicious Deed](https://i.ormos.uk/49/96/4996b657b30ecacff0c75dce95da832a1220d13fdd57272918be747c553f7fdd.jpg)
 
 それでも《破滅的な行為》がある津村はじっとドローゴーしながらしばらく堪え忍ぶ。その間には手札には着々とカウンター呪文がたまっていくが、直接サイカトグに対処できるカードはまだ引けていない。津村自身の手札にも《サイカトグ》があるが、《破滅的な行為》が場に出ている以上、自分も出すというわけにはいかない。その間にもAntoineは1点ずつ、静かに津村のライフを削っていく。Antoineの手札も着実に増えていく。
 
@@ -973,7 +973,7 @@ out：《クローサ流再利用/ [Krosan Reclamation](https://web.archive.org/
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jf1.jpg)*Ruel兄弟、Antoine（手前）とOlivier（奥*
+![](https://i.ormos.uk/fd/d6/fdd6602b829b6b71e575cfac2d08c42e9c288f01629ceb0e45e0ff32965390fd.jpg)*Ruel兄弟、Antoine（手前）とOlivier（奥*
 
 世界を旅するフランスのルエル・ブラザーズから、今回は兄の**Antoine Ruel**が栄冠に挑戦することになった。彼らは兄弟揃ってマジック・インビテーショナル（オールスターゲーム）に選出されるようなスタープレイヤーだ。
 
@@ -1019,7 +1019,7 @@ Antoineは《知識の渇望/ [Thirst for Knowledge](https://web.archive.org/web
 
 **Antoine Ruel 1-0 Billy Moreno**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jf2.jpg)*RuelとMorenoが栄光のプロツアーチャンプを賭けて闘う*
+![](https://i.ormos.uk/cf/f1/cff1ff00f95c0820f8061899b918ffb73cc01134064e835e541065df7c917bb4.jpg)*RuelとMorenoが栄光のプロツアーチャンプを賭けて闘う*
 
  
 
@@ -1091,7 +1091,7 @@ Morenoは《壌土からの生命/ [Life](https://web.archive.org/web/2005101900
 
 Morenoは《壌土からの生命》から土地を回収し、サイカトグと雑種犬でアタック。1体のトークンがエイトグをその身で受け止め、雑種犬が少し巨大化して4点のダメージを与えた。ライフは8対12（Antoine vs. Moreno）だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jf3.jpg)*Antoine Ruel, Pro Tour Los Angeles 2005 Champion !!*
+![](https://i.ormos.uk/36/60/36605165897b93db868f9d7e082e92e567945b4c554e9048f7b33624a8c84aef.jpg)*Antoine Ruel, Pro Tour Los Angeles 2005 Champion !!*
 
 そして、Antoineはメロクからトークンを5体作り出し、全軍をレッドゾーンへと送り込んだ。これを受けてMorenoはフェッチランドを起動し（残り11）、《セファリッドの円形競技場》起動。《日を浴びるルートワラ/ [Basking Rootwalla](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) 》を場には出せたが、ここで《不可思議/ [Wonder](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) 》は墓地に行かず、ブロックは不可能。残りライフ4点。
 

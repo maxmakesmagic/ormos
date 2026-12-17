@@ -103,7 +103,7 @@ render_recovery:
   - Blazing Salvo
   occurrences: 90
 ---
-![](http://www.wizards.com/sideboard/images/gpkl02/a942.jpg)
+![](https://i.ormos.uk/27/ef/27ef543ee00c28bf42f9c04dc6eaedf3a653432c865d67aa6460053c757be177.jpg)
 
 Grand Prix - Kaohsiung Champion Tobey Tamber's deck is B/G with Chainer and Roar of the Wurm. Shih Chien's deck is a top-heavy R/G with 18 land, featuring copious amounts of burn and Chainflinger. The winner of this match will get to fight it out for the big bucks in the Top 8.
 
@@ -120,7 +120,7 @@ Sideboarding: Tamber: -1 Chainer -1 Sandstone Deadfall +2 Innocent Blood
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpkl02/a943.jpg)
+![](https://i.ormos.uk/8e/cd/8ecd2db9cc537ec07d1c9cb28793845b2acbf1f2871a819ef317dd57d218907c.jpg)
 
 Chan started with Skyshooter on turn two and Krosan Constrictor on turn four. Combined, they played havoc with Tamber's life total and he was brought down to 12 before he stabilized with Nantuko Calmer, Nantuko Disciple and Innocent Blood. The advantage still remained with Chan however as these were the only spells he had for about five turns - apparently Chan's mana flood was contagious.
 
@@ -130,7 +130,7 @@ Tamber 1 Chan 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpkl02/a944.jpg)
+![](https://i.ormos.uk/0f/9c/0f9ca4539fc2f1128965caec3564b363442430fc51129fc86c4247f4b1daa761.jpg)
 
 Tobey Tamber's attentive sideboarding was key in this game. He used the two Innocent Bloods in his opening hand to dispose of Shih Chien's Wild Mongrel and Seton's Scout. He followed up the second Blood with Mesmeric Fiend, hoping to further blunt Chan's attempts at being the aggressor. He chose to remove Magma Vein over Elephant Ambush. Knowing Chan's hand, on his next turn he enchanted the Fiend with Shade's Form. An elephant token came into play on Chan's side and started the beatdown. Tamber took the damage and played Werebear and Diligent Farmhand. He send the Fiend in and pumped it with all the Black mana he had, which was growing by the turn.
 

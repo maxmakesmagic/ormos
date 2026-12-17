@@ -51,7 +51,7 @@ archive_source:
   sha256: f62e12c0dd8173982cc18a4f0418539b0bdd3a52c87ff0add514eb56f07ee266
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a725.jpg)
+![](https://i.ormos.uk/0f/ee/0feeaa2e0b0d3f0d8e5c23e315f13e0f189bbbe204425747d475ddf72f9105b5.jpg)
 
 Bob Maher に 99 年のPT シカゴでの決勝戦で敗れてしまって以来、Brian Davis にとっては長く辛い忍耐の日々となった。彼はツアー常連としてシーンに定着していたものの、3 年前の快挙以来とんとご無沙汰だったのだ。
 

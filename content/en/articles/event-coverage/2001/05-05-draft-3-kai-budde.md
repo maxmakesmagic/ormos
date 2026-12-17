@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/621.jpg)*Kai Budde*
+![](https://i.ormos.uk/8a/44/8a44223582e5fe6a9b35001ec6e18af4316e522a084a04c1da71b8ff8cf68242.jpg)*Kai Budde*
 
 Sometimes a player can do everything right, and still end up with a poor deck. Kai Budde clearly knows how to draft - his previous tournament record and his 7-0 performance yesterday can attest to that. The draft you are about to examine, was probably one of his worst.
 

@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 16
 ---
-![](http://wizards.com//mtg/images/daily/events/gpabq13/winner.jpg)  
+![](https://i.ormos.uk/20/f7/20f7e31ce2f69f38fd784f0cfb31a1031e497b850400b36f1c998d338963acd7.jpg)  
 
 Congratulations to Owen Turtenwald, Winner of Grand Prix Albuquerque! 
 
@@ -81,7 +81,7 @@ Samuel PardeeSam BlackJoseph NixAndrew HansonTodd AndersonOwen TurtenwaldValenti
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpabq13/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -92,7 +92,7 @@ Samuel PardeeSam BlackJoseph NixAndrew HansonTodd AndersonOwen TurtenwaldValenti
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
   

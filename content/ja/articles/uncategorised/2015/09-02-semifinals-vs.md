@@ -60,11 +60,11 @@ archive_source:
   sha256: 81fe4d220cf76322bf7d2683bd0acebd4192546b291f1a171acb0dbfc75419b2
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/829.jpg)
+![](https://i.ormos.uk/9d/f8/9df86e6aed688ccf328b71ed122916142b0facbb809ebe2c1ff96aef16ff188b.jpg)
 
 大きな大会では好位置にいながらもタイトルに恵まれないこの 2 人。中村が純粋なステロイドに対して、池田はタッチカラーで青を加えているバージョンだ。ペインランドのダメージが気になるところだが、基本的にはほぼ互角の戦いと言えるだろう。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/830.jpg)
+![](https://i.ormos.uk/3c/71/3c7106e5dd3fd1273d77d89729e1010581b104eace67164bb58920a4089fd7f3.jpg)
 
 ### Game 1
 
@@ -72,7 +72,7 @@ render_recovery: []
 
 中村 1-0 池田
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/831.jpg)
+![](https://i.ormos.uk/63/9b/639b9a6c1510f895f12cc067c9a812c694a6cd28b55edd6f99ae968b187582c7.jpg)
 
 ### Game 2
 

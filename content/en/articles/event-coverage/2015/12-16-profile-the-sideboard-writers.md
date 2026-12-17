@@ -48,7 +48,7 @@ render_recovery: []
 
 ## Yohan Allouche
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/215.JPG)First Name: Yohan 
+![](https://i.ormos.uk/9c/c4/9cc4b0c88ed4a9cc1d8ee93b87edaeb6cb6a54badf7072d8768d8c83a160fcef.jpg)First Name: Yohan 
 
 Last Name: Allouche
 
@@ -82,7 +82,7 @@ Lucien Bui
 
 ## Monty Ashley
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/Monty.JPG)First Name: Monty 
+![](https://i.ormos.uk/1a/64/1a64cec1aab9ea2f0e8f13e3b0c0ac02ca6cc5f8a23db2ca8e2cd7b875dc205f.jpg)First Name: Monty 
 
 Last Name: Ashley
 
@@ -116,7 +116,7 @@ Noah Boeken, although I should point out that I'm writing this just after Boeken
 
 ## Davide "Tolle" Bonati
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/321.JPG)First Name: Davide "Tolle"
+![](https://i.ormos.uk/41/a7/41a79f8e780eeea7ce4c93f20081e4b24101683fed98425fc92de898aa66409c.jpg)First Name: Davide "Tolle"
 
 Last Name: Bonati
 
@@ -150,7 +150,7 @@ Marco Makuz
 
 ## Randy Buehler
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/188.JPG)First Name: Randy 
+![](https://i.ormos.uk/68/77/68775a116a0250a02f4d655ceb413e4eb52a4b5e123bd36fb4e7d19289906d11.jpg)First Name: Randy 
 
 Last Name: Buehler
 
@@ -184,7 +184,7 @@ Someone from the European Alliance.
 
 ## Jeff Donais
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/245.JPG)First Name: Jeff 
+![](https://i.ormos.uk/d8/32/d8328a027709c6fd081f2b610d86d18cf403c99ca1ee14e70a1834329df340a2.jpg)First Name: Jeff 
 
 Last Name: Donais
 
@@ -218,7 +218,7 @@ I think Noah Boeken will win.
 
 ## Kim Eikefet
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/300.JPG)First Name: Kim 
+![](https://i.ormos.uk/44/22/44222990b85f269d4721b9d8cf2b487824dbcc2e908d03b1bbfd38c324673a16.jpg)First Name: Kim 
 
 Last Name: Eikefet
 
@@ -252,7 +252,7 @@ A Norwegian. "We kind of agreed that Bjorn Petter, the current national champion
 
 ## Brian Hacker
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/153.JPG)First Name: Brian 
+![](https://i.ormos.uk/ce/a5/cea5ed3bc09711d4195fd7a3cf307948a027bd3873b061777019e8f7fbf52454.jpg)First Name: Brian 
 
 Last Name: Hacker
 
@@ -286,7 +286,7 @@ Noah Boeken + Mike Sochon.
 
 ## Collin Jackson
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/150.JPG)First Name: Collin 
+![](https://i.ormos.uk/4b/ff/4bffdbe668619e3227160addcf837ea4956a61d8f2521c47b017c46dd2894a46.jpg)First Name: Collin 
 
 Last Name: Jackson
 
@@ -322,7 +322,7 @@ I don't really know any European players, Kai Budde maybe?
 
 ## Vicky Korstanje
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/241.JPG)First Name: Vicky 
+![](https://i.ormos.uk/a9/2f/a92f9936b3e9581f0ecd6cb0cafa694fa134e356cc04daac538c6ba03340f0b6.jpg)First Name: Vicky 
 
 Last Name: Korstanje
 
@@ -356,7 +356,7 @@ Ben Ronaldson
 
 ## Jérome Mioso
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/190.JPG)First Name: Jérome 
+![](https://i.ormos.uk/79/76/79761b95109ef58c4b20bc7140a7b71717510ed43c20bec78f608571ebd682b1.jpg)First Name: Jérome 
 
 Last Name: Mioso
 
@@ -390,7 +390,7 @@ Jacques Chirac for the annual 14th of July speech! The guy with the red clown's 
 
 ## Pete Norris
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/162.JPG)First Name: Pete 
+![](https://i.ormos.uk/16/22/16224a700797ff8333998f2bd359c00d980690abf7c4c70bf41015f65020374f.jpg)First Name: Pete 
 
 Last Name: Norris
 
@@ -424,7 +424,7 @@ Noah Boeken
 
 ## Ilja Rotelli
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/185.JPG)First Name: Ilja 
+![](https://i.ormos.uk/18/fe/18fe03517842d4225be89d275cdc2b7dff695fc4b0e7d0944ff18a7060597d03.jpg)First Name: Ilja 
 
 Last Name: Rotelli
 
@@ -458,7 +458,7 @@ Marco Makuz (he's on my team) !
 
 ## Alex Shvartsman
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/184.JPG)First Name: Alex 
+![](https://i.ormos.uk/7d/27/7d27013e756dca244072fe89fbec4015313935f879138b3f3df99e925663d809.jpg)First Name: Alex 
 
 Last Name: Shvartsman
 
@@ -492,7 +492,7 @@ I'm voting for my teammates from the European Alliance. I would also like to see
 
 ## Julien Silverstone
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/186.JPG)First Name: Julien 
+![](https://i.ormos.uk/32/7b/327b77df1ff5c86572f732501c417b34a1d767181e64c1787b4166fc48e130cc.jpg)First Name: Julien 
 
 Last Name: Silverstone
 
@@ -526,7 +526,7 @@ The guy from ZZ Top.
 
 ## Victor Van den Broeck
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/214.JPG)First Name: Victor 
+![](https://i.ormos.uk/55/7a/557a6e79f54ec6fad9d4bfb35544725447159ca5d81491f2261cc5c0ea328405.jpg)First Name: Victor 
 
 Last Name: Van den Broeck
 
@@ -562,7 +562,7 @@ would be a pity to see Norway win Euro's three times.
 
 ## Mark Wraith
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/263.JPG)First Name: Mark 
+![](https://i.ormos.uk/40/62/4062548a00917cb2bcdc4d41ea8449b8aad3c09a437ed83347134702ef228d96.jpg)First Name: Mark 
 
 Last Name: Wraith
 

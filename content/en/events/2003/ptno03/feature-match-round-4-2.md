@@ -94,7 +94,7 @@ render_recovery:
   - Naturalize
   occurrences: 75
 ---
-![Round 4 Feature Match: Shvartsman vs. Thoren](http://www.wizards.com/sideboard/images/ptno03/956.jpg "Round 4 Feature Match: Shvartsman vs. Thoren")
+![Round 4 Feature Match: Shvartsman vs. Thoren](https://i.ormos.uk/4a/9b/4a9bdae936148cd4d5074e889fc41c764e55badcd8e3cef4aa34af5b5efa1aaf.jpg "Round 4 Feature Match: Shvartsman vs. Thoren")
 
 Both of these players are pretty big wheels down at the cracker factory. Alex Shvartsman, game store owner and Pro Tour Niceguy, has been putting up the big finishes on the Tour and the Grand Prix Circuit since practically forever. His opponent, the always-stoic Jens Thoren, was recently immortalized on the card Solemn Simulacrum (or The Thorenator), his prize for winning last year's **Magic** Invitational. Thoren is with the Scandanavian red-blue Welder deck, and Shvartsman is naturally with YMG Oath.
 
@@ -102,7 +102,7 @@ Both of these players are pretty big wheels down at the cracker factory. Alex Sh
 
 Thoren looked at a hand of Ancient Tomb, City of Traitors, Grim Monolith, Tangle Wire, Masticore and two Goblin Welders. He shipped it back. His next was far worse, and he didn't give it a second thought. He stopped at five, with two land, Thirst for Knowledge, Chromatic Sphere and Voltaic Key.
 
-![Jens Thoren, sans Borg implants](http://www.wizards.com/sideboard/images/ptno03/957.jpg "Jens Thoren, sans Borg implants")
+![Jens Thoren, sans Borg implants](https://i.ormos.uk/9a/93/9a930f2fe8ced54f2a75b35504d170024febbd50ecebb60df50f59ce59035348.jpg "Jens Thoren, sans Borg implants")
 
 Shvartsman opened with the Reef and Brainstormed after Thoren played Great Furnace and Chromatic Sphere. No lands came. He played a Chrome Mox, imprinting Fire/Ice and waited on Counterspell mana. Thoren popped his Sphere and played a Key. Another Brainstorm, and still Shvartsman had no lands. Thoren got his third mana and resolved a Thirst for Knowledge on Shvartsman's end step. He pitched Mindslaver.
 
@@ -126,7 +126,7 @@ Thoren 1 - Shvartsman 0
 
 ### Game 2
 
-![Alex Shvartsman is in a muddle](http://www.wizards.com/sideboard/images/ptno03/958.jpg "Alex Shvartsman is in a muddle")
+![Alex Shvartsman is in a muddle](https://i.ormos.uk/8e/fc/8efcccb6689b97111783db62348790172d31676ee99d3fd25b21aa9e264d1f8d.jpg "Alex Shvartsman is in a muddle")
 
 Both players kept their opening hands and were off. Shvartsman blazed out with Shivan Reef, Chrome Mox imprinting Cognivore, and Isochron Scepter on Brainstorm. Thoren's Reef, Welder wasn't nearly as explosive. He tried a turn-two Tangle Wire, but Shvartsman had Counterspell ready. The following turn he tried Metalworker. Shvartsman, with only one card in hand, turned on his Scepter and kept Naturalize and Oath of Druids.
 

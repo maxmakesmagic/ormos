@@ -53,7 +53,7 @@ archive_source:
   sha256: 1d66a295e846a062d4d27ddb8951c05c02e2e1bd7afcd40dff75d239322f131b
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/frnat04/day1.jpg)
+![](https://i.ormos.uk/d2/05/d20584a220e7124134353cbf84870d716e92445b92ed0c9e589e959ab204cd50.jpg)
 
 The city of Tours, around 200 kilometres from Paris plays host to this years French Nationals. It is held in the Vinci congress centre, the same venue that saw Alex Shvartsman triumph in a Grand Prix many years ago. The highest finishing Frenchman that day was Franck Canu in 4th, it is likely that a French player will win this weekend. But not certain ! That itinerant Argentinian, Jose Barbero has managed to secure an invite to play in this Nationals by virtue of having lived in Paris for the past fifteen months or so.
 

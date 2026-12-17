@@ -44,7 +44,7 @@ archive_source:
   sha256: e053c34e8d575035fe4c47f5631d6f1c6b163e23eb29398c744e6895e727d8a4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a852.jpg)Nicolas finished second at Pro Tour-Rome in 1998 and finished 8th at Worlds 2000.  
+![](https://i.ormos.uk/50/71/5071097c2987683d68a014033cc0e6391bf40d40888c434587eacf4b43f7788a.jpg)Nicolas finished second at Pro Tour-Rome in 1998 and finished 8th at Worlds 2000.  
  Carloswas 11th at the 2000 European Championship. Both players chose red-green beatdown for the constructed part of the tournament.
 
 ### Game 1
@@ -61,7 +61,7 @@ Barrado 1 - Labarre 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a853.jpg)
+![](https://i.ormos.uk/fd/53/fd53e1d24e4885d6b37f47d28ee8476204fcba5ad22413d913695fd696b9da57.jpg)
 
 Seeing how Nicolas' removal department had trouble with big creatures, Carlos sided in his Shivan Wurms. With muffled voices the adversaries exchanged comments while sideboarding took some time.
 

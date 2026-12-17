@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Everybody knows that the people in South America are extremely friendly. Over there staying and talking with friends until sunrise is a way of being. 
 
-![](http://www.wizards.com/sideboard/images/MI01/798.jpg)
+![](https://i.ormos.uk/80/bb/80bbc647c0f9aa649939a0a5cb56281d8ad76b473b0dbc54a9a5edff4763bc61.jpg)
 
 I was born in New Zealand. Everybody knows that talking in New Zealand is the best way to get in trouble. You just keep things to yourself as much as you can. Of all **Magic** players, I think Gary Wise would blend into Uruguay quite better than I do, but he would be a real foreigner in New Zealand, if you know what I mean...
 
@@ -212,7 +212,7 @@ For the Uruguayan players:
 
 \- I beat the "big" Ruel that was playing Thallids and Gary Wise with his land deck. They just couldn't handle the power of the Dwarves.
 
-![](http://www.wizards.com/sideboard/images/MI01/797.jpg)
+![](https://i.ormos.uk/0a/0a/0a0ae9b6a5bc37e95184be62f158c7b420100892c8cabd7689747cc42c7e7fba.jpg)
 
 \- Then, well, then there was Kai and I promise, he knows, I could have defeated him. I was just there, you know...
 

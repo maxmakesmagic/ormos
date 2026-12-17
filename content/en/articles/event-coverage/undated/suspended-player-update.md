@@ -43,7 +43,7 @@ The DCI made a [strong statement](https://web.archive.org/web/20050124054105/htt
 
 Both Ryan Fuller, third all-time on **Magic's** lifetime earnings list, and Bob Maher, Jr., a past Pro Tour champion, were handed suspensions by the DCI Penalty Committee that are effective January 28, 2002.
 
-![](http://www.wizards.com/sideboard/images/PTSD02/464.jpg)
+![](https://i.ormos.uk/9a/72/9a72d231bcff470f0ad9b7e3977aa915f4cedadf17b5ee7c08b45fc02fa7a057.jpg)
 
 Fuller, formerly a prominent member of Team AlphaBetaUnlimited.com, made his mark by winning several high-profile events including Canadian Nationals 2000, the Masters events in Tokyo and San Diego, and Grand Prix - Prague and Moscow. He is now suspended for one year for what amounts to a aggregate of several infractions, all of which combine to mark him as one of the more disruptive players on the Pro Tour. Included in the litany of charges against Fuller over the past few seasons are a disqualification from Pro Tour Los Angeles 2000 for attempted collusion, unsporting conduct at Grand Prix - Curitiba, many infractions relating to playing cards improperly, and the accumulation of more warnings at Premier Events than any other player over the past two years (just ahead of expatriate [Trey Van Cleave](about:blank)). The proverbial back-breaker came when Fuller consciously did not participate in a sealed deck swap at the beginning of Grand Prix - Cape Town.
 
@@ -53,7 +53,7 @@ Bob Maher, winner of [Pro Tour - Chicago 1999](https://web.archive.org/web/20050
 
 Butterfield was the official Tournament Organizer of these activities, and Moungey also used his inflated rating to secure PT invites; the two of them received the standard five-year suspensions for tournament fraud, a la Theron Martin. Maher received a reduced six-month suspension thanks to the DCI's "whistleblower" clause.
 
-![](http://www.wizards.com/sideboard/images/PTSD02/652.jpg)
+![](https://i.ormos.uk/c2/89/c28966cf7700d8f081693b65e1b9ae5e23b11358fa4ad75c378f9bbfd55d7feb.jpg)
 
 The whistleblower clause allows people to come forward to the DCI regarding any tournament fraud they may have committed or been involved in. They must do so with 100% disclosure and full honesty, and then, depending on other variables, their suspensions stand to be much smaller than peoples' who do not turn themselves in.
 

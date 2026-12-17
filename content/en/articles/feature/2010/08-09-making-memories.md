@@ -115,7 +115,7 @@ How bad was the idea the first time? And was the idea what turned off players? I
 
 The vast majority of cards that see play in Eternal formats are made like any other card. Every once in a while when designing a card we become aware of its potential use in a Vintage format and push it in a certain direction. (Examples are [Mindbreak Trap](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindbreak+Trap) and [Chalice of the Void](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void).)
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Mindbreak Trap" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mindbreak+Trap"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Chalice of the Void" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chalice+of+the+Void"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Mindbreak Trap" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mindbreak+Trap"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Chalice of the Void" src="https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 > ![](https://i.ormos.uk/e4/ad/e4ad28959aa69cecb7c160bcf9c8b6094b582fadf2c0f1c516195df8cfd05d85.jpg)
 >

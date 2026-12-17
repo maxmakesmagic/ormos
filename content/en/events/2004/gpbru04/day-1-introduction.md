@@ -61,7 +61,7 @@ render_recovery:
   - Grab the Reins
   occurrences: 3
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/day1.jpg) 
+![](https://i.ormos.uk/04/d9/04d9109f9449c6f10da114c2886ad913cebb7f1cc1509975703dd8aff3a0902b.jpg) 
 
 Welcome to Grand Prix Brussels!
 

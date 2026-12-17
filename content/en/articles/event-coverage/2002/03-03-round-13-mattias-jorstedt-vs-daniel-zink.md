@@ -44,7 +44,7 @@ archive_source:
   sha256: 25d5695441a2364bfaf110c0cf20a2add58b5ce74762f0e9f131a83de794ae77
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a890.jpg)*Mattias Jorstedt*Daniel Zink and Mathias Jorstedt have played each other twice already this tournament. Zink won both matches and is the only person to have beaten Jorstedt over the weekend. Now they are playing for a place in the top 8. Could the German Champion deny the Swede for a third time?
+![](https://i.ormos.uk/26/b6/26b6a4fdcf2c364b2b4e46e941e66e6425abf129027840640af2193c41ef5820.jpg)*Mattias Jorstedt*Daniel Zink and Mathias Jorstedt have played each other twice already this tournament. Zink won both matches and is the only person to have beaten Jorstedt over the weekend. Now they are playing for a place in the top 8. Could the German Champion deny the Swede for a third time?
 
 ### Game 1
 
@@ -66,7 +66,7 @@ Zink had a much better start in game 2 with successive Squirrels in the first tw
 
 Burn just kept coming from Jorstedt's deck as Zink's little critters continually got crispy fried and all the while the Swede was hitting away with a Mad Dog. A Dreamwinder was on hand in case anything nasty came Jorstedt's way.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a889.jpg)*Daniel Zink*Zink did fight back by summoning a Frenetic Ogre and slinging it in with Reckless Charge. Jorstedt could afford to take the five damage and then used a Violent Eruption to fish the Sylvan Might out of Zink's graveyard. The Ogre only won a temporary reprieve as a Fiery Temper send it the graveyard in flames.
+![](https://i.ormos.uk/3f/d9/3fd952faf054e335b54702b5cd720a4db0f19d473087ce9ddb78c7b6704f3820.jpg)*Daniel Zink*Zink did fight back by summoning a Frenetic Ogre and slinging it in with Reckless Charge. Jorstedt could afford to take the five damage and then used a Violent Eruption to fish the Sylvan Might out of Zink's graveyard. The Ogre only won a temporary reprieve as a Fiery Temper send it the graveyard in flames.
 
 The Mad Dog finally went when Jorstedt decided five damage was too much from a Blazing Salvo at that point. A Scrivener brought back the Violent Eruption and when Jorstedt decided it was time for the Dreamwinder to attack, Zink couldn't hold it back. Violent Eruption provided the *coup de grace.*
 

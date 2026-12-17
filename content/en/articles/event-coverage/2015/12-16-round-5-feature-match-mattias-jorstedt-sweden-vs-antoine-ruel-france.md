@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Jamielynn* 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPFLO00/140.jpg)
+![](https://i.ormos.uk/21/45/21453deca5bda46d8dea46869df5306a6b1d88af371bdeb422d664285832de28.jpg)
 
 Mattias Jorstedt is a solid player from Sweden. He won this year's Nordic Championship, made top 16 at 2000 GP Manchester, and came fifth at the 1999 European Championship. Jorstedt thinks that Trix is the best deck right now, and since he "always plays the best deck," he's playing Trix this weekend. 
 

@@ -100,7 +100,7 @@ render_recovery:
   - Massacre
   occurrences: 168
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a904.jpg)
+![](https://i.ormos.uk/c2/ea/c2ea636695fa22652ca599e6c6f995ed276d2d74398f800ba3bf590cb6c7da29.jpg)
 
 John is the only person left in this Top 8 who can stop team Your Move Games from totally sweeping the Pro Tour. Your Move Games is 9-0 in games so far, and Justin Gary is looking to make sure that's going to be 12-0. For Justin, things look pretty bright, as John commented before the match that this might just be ugly for him.
 
@@ -137,7 +137,7 @@ Justin Gary 1 – John Larkin 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/pthou02/a905.jpg)
+![](https://i.ormos.uk/d6/3f/d63fe9e1969fea5db91111602b2f531c41d220b5e2960824538be1616c0aff95.jpg)
 
 Justin sides in one of his Powder Kegs and a Gilded Drake, taking out two Fact or Fictions. John goes takes out his Wonder, Thrashing Wumpus, and two of his Careful Studies and a Vampiric Tutor for a Gilded Drake, Llawan, 2 Cabal Therapies and a Gainsay.
 
@@ -151,7 +151,7 @@ Justin Gary 2 – John Larkin 0
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/pthou02/a906.jpg) Rushing River, Gilded Drake, Mesmeric Fiend, Brainstorm, Reanimate and two Swamps. That's what John traded in for 6 new cards – but those contained no land so he went down to 5. That hand contained Duress, Careful Study, Brainstorm and a Llawan, Cephalid Empress. He Duressed Justin, showing a mediocre hand of Force Spike, Brainstorm, Powder Keg, Accumulated Knowledge, two Treetop Villages and a Polluted Delta. After trying to get the Delta, John took the Brainstorm. Justin plays an Island, revealing the card he drew that turn, and plays an Underground River, giving him at least a small chance at this game. He draws two Entombs and a Swamp and puts back one of the Entombs and the Llawan. Justin plays the Polluted Delta and passes the turn. John Entombs his Visara, making him feel a bit more confident after the double mulligan he had to endure this turn. Justin plays the Accumulated Knowledge at the end of John's turn, hoping to improve his pretty poor draw. 
+![](https://i.ormos.uk/f2/cf/f2cf770e1447668a217ad6b5de7ceb41fdd19bcbd27acc50565e9dd12fb8b69f.jpg) Rushing River, Gilded Drake, Mesmeric Fiend, Brainstorm, Reanimate and two Swamps. That's what John traded in for 6 new cards – but those contained no land so he went down to 5. That hand contained Duress, Careful Study, Brainstorm and a Llawan, Cephalid Empress. He Duressed Justin, showing a mediocre hand of Force Spike, Brainstorm, Powder Keg, Accumulated Knowledge, two Treetop Villages and a Polluted Delta. After trying to get the Delta, John took the Brainstorm. Justin plays an Island, revealing the card he drew that turn, and plays an Underground River, giving him at least a small chance at this game. He draws two Entombs and a Swamp and puts back one of the Entombs and the Llawan. Justin plays the Polluted Delta and passes the turn. John Entombs his Visara, making him feel a bit more confident after the double mulligan he had to endure this turn. Justin plays the Accumulated Knowledge at the end of John's turn, hoping to improve his pretty poor draw. 
 
 John plays a Careful Study, commenting how that's his third mulligan this game, drawing Entomb and Reanimate while discarding two Swamps. He plays a Polluted Delta, and then Reanimates his Visara. Justin all of a sudden turns quiet, showing quite obviously this game is not going exactly the way he had hoped. He Brainstorms at the end of John's turn, plays Living Wish and fetches Gilded Drake to take the Visara. John draws a land, knowing that he needed the Gilded Drake or a reanimation spell to stay in this game. He attacks with his Drake, in a last-ditch effort to deal some damage to Justin.
 

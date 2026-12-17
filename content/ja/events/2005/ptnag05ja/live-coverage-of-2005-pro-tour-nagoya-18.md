@@ -160,7 +160,7 @@ render_recovery:
 　予選ラウンド最終戦。  
  　ここを勝てばベスト 8 確定と、最後まで気を抜けない Fatouros と塩津。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm15_3.jpg">&#10;      <i>塩津</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d8/54/d85416ac5e131bc18b6c77cd87f6c0db35bab2c1874873a70a88cc641cd31ff7.jpg">&#10;      <i>塩津</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　この Fatouros だが、いろんなプレイヤーに聞いても話題が出てこず、スタッフサイドに問い詰めてみたところ、なんとギリシャのプレイヤーで、ここで勝てば、ギリシャ人初のプロツアーベスト 8 となり、今、話題の人である事が分かった。
 
@@ -201,7 +201,7 @@ render_recovery:
 
 　塩津は後手を選択し、運命の 3 本目が始まる。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm15_4.jpg">&#10;      <i>Vasilis</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ce/d6/ced6f4e58dd6cf385896878139b6ef1a766ff6f96b69f9d071058bd2a0349329.jpg">&#10;      <i>Vasilis</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　またもパッとしない手札なのか Fatouros 、その顔に違わず 3 ターン目に《川の水神》、《ねじれた鏡映の神/Kami of Twisted Reflection》と出すが、後続を引いてこないようである。  
  　  

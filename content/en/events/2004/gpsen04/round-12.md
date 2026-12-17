@@ -90,7 +90,7 @@ render_recovery:
   - Viridian Longbow
   occurrences: 53
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/r12fm1_1.jpg) Let's be honest here. A lot of the time, someone unexpected has a really good day one, especially at a limited Grand Prix. We hype him up and speculate that he's going to live out the impossible dream and make Top 8, but that often doesn't happen. Why? It's easy for some random guy to get a broken sealed deck and go undefeated, but it's far harder to draft well. Hiroto Yasutomi is not that random guy. He went 2-1 in his first pod today, and is in prime position to make Top 8 and make a great deal of money from both the amateur prize bonus and the main payout.
+![](https://i.ormos.uk/f5/40/f540bacbd9c8d52fd6cb479c461c69e10ca0c1f85ac4196cbf552805bf5a47c4.jpg) Let's be honest here. A lot of the time, someone unexpected has a really good day one, especially at a limited Grand Prix. We hype him up and speculate that he's going to live out the impossible dream and make Top 8, but that often doesn't happen. Why? It's easy for some random guy to get a broken sealed deck and go undefeated, but it's far harder to draft well. Hiroto Yasutomi is not that random guy. He went 2-1 in his first pod today, and is in prime position to make Top 8 and make a great deal of money from both the amateur prize bonus and the main payout.
 
 In his way this round, however, is "The Last Emperor" Jin Okamoto. If you're Yasutomi, this is not the guy you want to play when you're aiming for your first big tournament accomplishment. To make matters worse, Okamoto has Pentavus, Solar Tide and Betrayal of Flesh.
 
@@ -114,7 +114,7 @@ Yasutomi- 1 Okamoto- 1
 
 Once again, Okamoto mulliganed down to six. He played Pteron Ghost, and Yasutomi had Neurok Prodigy. The Ghost got through for a point, and Okamoto played the Emissary. The Prodigy got past it for two damage, and Yasutomi played Drill-Skimmer. The Emissary came through for damage, and Okamoto played a Skyhunter Cub. Yasutomi cast Blinding Beam with entwine to tap down Okamoto's creatures, and attacked for four before playing Auriok Glaivemaster. The following attack was for five, and Yasutomi kept the pressure coming with Steelshaper Apprentice. Okamoto swung back with his team, dealing five and gaining one off the Emissary. He then cast Solar Tide, wiping all the creatures off the board. He had been setting up for it and had Pentavus ready to charge onto the empty battlefield, but Yasutomi used Altar's Light to deal with it. 
 
-![](https://www.wizards.com/sideboard/images/gpsen04/r12fm1_2.jpg)
+![](https://i.ormos.uk/c4/85/c485302a95978f5189434db17aac944cab2e0384128e2baac6ff233f6a8b0ced.jpg)
 
 Okamoto played Frogmite, but Yasutomi was able to recover a little better, playing Arcbound Bruiser and giving it a Bonesplitter. Frogmite blocked it, and became 5/5 thanks to Test of Faith. Yasutomi played Viridian Longbow, and put it on the Bruiser. Okamoto attacked for five with the Frogmite, and the Bruiser came right back for five. Thanks to a Morningstar, Okamoto made his Frogmite 7/7, which was good enough to win the race.
 

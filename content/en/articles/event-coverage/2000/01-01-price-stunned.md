@@ -44,7 +44,7 @@ archive_source:
   sha256: 6223ee7793abe1cca91ec8089ba9d8449c6c07e0867528ab19b77d1af7081af3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/167PriceStunned.jpg) Dave Price was stunned when the Top 8 was read out. He had been in 8th place before the last round and then he won his match. However, his previous opponents really let him down. Several of them took intentional draws and most of the rest lost. So Prices tiebreakers plummeted and he wound up *9th!* 
+![](https://i.ormos.uk/28/5c/285c1e906aa8160914b3e2fd4352b0430a55056f837cc2ea88bd2688ab4160af.jpg) Dave Price was stunned when the Top 8 was read out. He had been in 8th place before the last round and then he won his match. However, his previous opponents really let him down. Several of them took intentional draws and most of the rest lost. So Prices tiebreakers plummeted and he wound up *9th!* 
 
 "That's the most ridiculous thing I've ever heard," said the normally sedate Price upon first learning what happened to him. "I won and I dropped a spot? What the f&^%?!" Price was actually remarkably calm, considering the mathematical fluke that had just happened to him. He seemed more shocked that upset, and eventually accepted his fate with a (confused) smile.
 

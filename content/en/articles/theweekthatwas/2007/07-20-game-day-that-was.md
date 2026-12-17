@@ -645,7 +645,7 @@ Another element of the event was to provide a social experience that rewarded mo
 
 Personally, I thought the opportunity to localize the prerelease experience was an exciting opportunity not only to make the game more accessible to more people, but to provide literally thousands more opportunities around the globe to get a taste of victory (if you are into that sort of thing). 
 
-<figure class="card-frame"><a><img alt="Citanul flute" src="http://www.wizards.com/global/images/magic/general/Citanul_flute.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Citanul flute" src="https://i.ormos.uk/be/91/be9133229dfa092fe80859ec08e7a2149e556b955689c851021ffe18245d8475.jpg"></a></figure>
 
 *jazzman20: This was the first sealed event I've ever outright won! I ran a black/green deck that featured Citanul Flute (foil!), Mantis Engine, Troll Ascetic, and two each of Llanowar Sentinel, Afflict, Assassinate, and Essence Drain.*
 

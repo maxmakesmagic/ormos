@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/247.JPG)
+![](https://i.ormos.uk/60/da/60da8f3da3030e852c5cfd2b460b9fba341b34e8c5c8c669f7c77a30f573095b.jpg)
 
 After the draft portion of the 2000 European Championship, 20 year old Jean-Louis D'Hondt from Belgium unexpectedly found himself undefeated. "I hadn't expected this at all. I like draft, but I'd never thought I'd go 6-0. Maybe a good result like 4-2 or 5-1, but to go 6-0 you have to be lucky," he smiles.
 

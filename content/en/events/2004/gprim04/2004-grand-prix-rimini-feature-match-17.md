@@ -75,7 +75,7 @@ render_recovery:
   - Thirst for Knowledge
   occurrences: 24
 ---
-![](http://www.wizards.com/sideboard/images/gprim04/fm13_1.jpg) Both players have three losses and have to win out to have a shot at top 8 and both of them are running the KCI (Krark-Clan Ironworks) combo deck.
+![](https://i.ormos.uk/91/57/9157c4e8ff0bb1c14e31bd2fa4c91ee95af79a1eab2900ae21a9196acca67a62.jpg) Both players have three losses and have to win out to have a shot at top 8 and both of them are running the KCI (Krark-Clan Ironworks) combo deck.
 
 They both kept their opening hands, Summersberger taking a little longer to decide himself.  
  But it was Jose who missed two land drop after sacking a Chromatic Sphere and casting a Serum Visions, while the Austrian player got a leonine Elder and a prism out. He safely played an Ironworks next while Jose was still stuck on one land, helpless. The Argentinean finally drew a second land and tried to summon his own Elder of his Talisman of Dominance but I just couldn't let that happen. It didn't matter anyway as Summersberger had the Fabricate to end the game on the next turn.
@@ -92,7 +92,7 @@ It turns out Barbero wanted to make sure he could kill the Austrian with Goblin 
 
 Helmut Summersberger 1-1 Jose Barbero
 
-![](http://www.wizards.com/sideboard/images/gprim04/fm13_2.jpg)
+![](https://i.ormos.uk/4b/71/4b71baeaa087da7c982496fc133e76222ebe5118ecf2283c2246fb7a518351eb.jpg)
 
 Both players once again kept their opening hands, and the Austrian player lead off with Chromatic Sphere. Barbero had a more explosive start with Turn one Chrome Mox, Talisman and Chromatic Sphere but Summersberger had his own Mox to ramp up to three manas on turn two. Barbero played a Serum Visions on his second turn, keeping one card on top before playing another Talimsan. Summersberger had an EoT Thirst for Knowledge. He untapped and cast Ironworks and Incubator, and Barbero, with his usual class act, pumped the fist when the Austrian passed the turn tapped out with just enough mana to sac his Incubator. He had all three pieces of the combo and Summersberger extended the hand when he saw the Fabricate.
 

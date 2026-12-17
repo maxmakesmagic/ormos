@@ -62,7 +62,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8duke1.jpg)
+![](https://i.ormos.uk/9e/2b/9e2b9c5fc34c2721f90ee02fef4c692162214d47aaa26b456071a55c545f32d6.jpg)
 
 ### Reid Duke
 
@@ -91,7 +91,7 @@ render_recovery: []
  I would be very proud to be Vintage Champion. It would prove that I can apply my skills and experience in other formats to any kind of *Magic*.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8pentycofe1.jpg)
+![](https://i.ormos.uk/a6/81/a68156654a89f8b3dc42d12d995afc9c769f68ae3a2ea852d321335ada78bf40.jpg)
 
 ### Erik Pentycofe
 
@@ -123,7 +123,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8pratt1.jpg)
+![](https://i.ormos.uk/b1/71/b1718ab32fa3e01c0cba2cc32fa12d07275adca4438a9ad662cf5925ac2415a7.jpg)
 
 ### Taylor Pratt
 
@@ -155,7 +155,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8grasso1.jpg)
+![](https://i.ormos.uk/5c/37/5c37281bf2c7e787145ae91c620eadd151c57ce8a1ec01cdd1382d3a662a500f.jpg)
 
 ### AJ Grasso
 
@@ -187,7 +187,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8cron1.jpg)
+![](https://i.ormos.uk/31/5d/315d867bd04f44b689b839f5ecec37f9ba26a1ccbb50acc291022c8bdd72f70f.jpg)
 
 ### Kevin Cron
 
@@ -219,7 +219,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8donais1.jpg)
+![](https://i.ormos.uk/33/f8/33f84d7dfd1900031f334a0772d852e2c0d9ff314263253d267f3d5fe488a9ce.jpg)
 
 ### Benjamin Marleau Donais
 
@@ -251,7 +251,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8fenton1.jpg)
+![](https://i.ormos.uk/ef/2c/ef2c59116461f8019da392244de149449e681723c13863f006768f4eb78158ac.jpg)
 
 ### Greg Fenton
 
@@ -283,7 +283,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8lim1.jpg)
+![](https://i.ormos.uk/14/55/145563c70e6c1a911fb54effcc7e7288a57a091ed6b6ccd8f3f9beecfe336fd4.jpg)
 
 ### Joel Lim
 

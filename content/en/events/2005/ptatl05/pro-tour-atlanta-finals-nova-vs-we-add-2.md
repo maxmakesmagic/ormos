@@ -73,7 +73,7 @@ render_recovery:
 ---
 A Jacksonville player who made a U.S. Nationals Top 8 appearance in 1998, Andrew Pacifico hasn't been heard of much since. He was seen last year in Seattle trying to grind into the Pro Tour with good friend Ken Krouner, but was knocked out of the competition in the Top 4, just missing out on the main event. This year they had a bit more luck in running the gauntlet, winning an LCQ slot and then becoming the first Last Chance players ever to appear in a Pro Tour Sunday.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/finals_rood.jpg"></div><div><i>David Rood made a worthwhile trip to Atlanta.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/79/9d/799d7cec0d0a51e1c52ee4066e8fa673d1d66a23c37400f80420c439c6938061.jpg"></div><div><i>David Rood made a worthwhile trip to Atlanta.</i></div></td></tr></tbody></table>
 
 This particular composition of We Add almost didn't happen. Pacifico and Don Smith were always a lock to play together, having been friends for about a decade, but Adam Chambers was a slightly different story. Chambers was always planning to come down and play, but when Terry Soh decided to try and put together a team at the last minute, he asked this reporter for help. 
 
@@ -89,7 +89,7 @@ Before we sat down, David told me about this little detail from Day 1.
 
 "When we were 2-2, Gab Tsang said 'Just get me to the finals and we'll win.' I hope we win this for him."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/finals_pacifico.jpg"></div><div><i>Would a Myojin be enough for Pacifico?</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/f3/fd/f3fdacf1ac3c79ce7115039663803c6b67578bb5da48fc875396f5f64b2586c4.jpg"></div><div><i>Would a Myojin be enough for Pacifico?</i></div></td></tr></tbody></table>
 
 Rood's deck is an intriguing piece of work -- it's all creatures plus a Phantom Wings and a Petals of Insight. Thankfully for Rood, those creatures are awesome sights such as Meloku, Jetting Glasskite, a host of flyers and a few ninjas and Zuberas as well. In contrast, Pacifico has both spells and creatures, but aside from his expensive bombs -- Myojin of Cleansing Fire and Yosei -- his deck is mostly defensive in nature. It's difficult to see how he's going to mount much of an offense, so he may just have to wait for one of his bombs and hope for the best.
 

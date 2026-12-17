@@ -66,7 +66,7 @@ render_recovery:
 
 160チームが7回戦のシールド戦を経て20チームに絞りこまれ、**Triple Mulligan**が首位に輝いた。これは[2004年のプロツアーシアトルでベスト4に輝いた**S.A.I**.](/ja/articles/event-coverage/2004/07-09-live-coverage-of-2004-pro-tour-seattle-22)の**有田 隆一**が率いるチームというわけだが、完全なるワントップのチームというわけではない。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/day2.jpg)*初日全勝をおさめたチームTriple Mulligan。左から秋山 貴志（千葉）、有田 隆一（東京）、下地 愛（東京）。*
+![](https://i.ormos.uk/4d/14/4d14e6649853e0e305564e205e599f7e22985a5b5da36acfc6cdf9e14fcf7b52.jpg)*初日全勝をおさめたチームTriple Mulligan。左から秋山 貴志（千葉）、有田 隆一（東京）、下地 愛（東京）。*
 
 「S.A.Iのときのイチロー君がそうやったけど、やっぱりチーム戦で勝つには勢いのあるコを引き抜いてくるのがマジで一番なんやって！」
 
@@ -89,22 +89,22 @@ render_recovery:
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/jb2.jpg)
+![](https://i.ormos.uk/3e/51/3e51765c3d6c6d6b756cc4446dab79d3a7c8f49f6d38955f2d62a4cf5a7131fd.jpg)
 
 大久保氏と近藤氏による立体カードの実演製作と展示もこのグランプリ会場で行われている。ちなみに、近藤氏は大久保氏に技法を学んだお弟子さんだとか。大久保氏の作品は2004年度の世界選手権サンフランシスコ大会でも紹介され、やはり大好評であった。
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/jb1.jpg)
+![](https://i.ormos.uk/90/fe/90fe8b222c8e7c7c135a18c64958575f63510a6efe107b9e5702cdc811b20740.jpg)
 
 多くのファンが《降る星、流星/[Ryusei, the Falling Star](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ryusei%2C+the+Falling+Star)》を手に**Nottsuo**氏のサイン会へとやってきた。
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/jb3.jpg)
+![](https://i.ormos.uk/bb/4a/bb4a78733028d6a846b56556cb43a8afa13067923ce1d30ccad9e7c1ececd600.jpg)
 
 大久保氏と近藤氏の立体カード展示作品の中にはライフカウンターの姿も。カードの継ぎ目に金属のボルトを使用することによって安定感が増し、より実用的になったとか。これも匠の技。
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/jb4.jpg)
+![](https://i.ormos.uk/6b/0e/6b0efb00d787b53ab44c783cfbeca0068ebf3e91541c19cebb4fba1684eef06f.jpg)
 
 初日全勝チームの**Triple Mulligan**に**下地 愛**（東京）の姿があったように、チームイベントということで女性プレイヤーの姿はふだんのプレミアイベント以上に多かったようだ。写真の**Team Valkyries**（東京）はアメリカから取材にやってきた**Ted Knutson**を大いに驚かせ、喜ばせた。「アメリカでもチーム戦で女性は活躍できていたけど･･･日本も負けてないね」
 
@@ -123,7 +123,7 @@ render_recovery:
 
 のどれかを基本的なチームのスタイルとしてロチェスターを行うことになる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/jb5.jpg) *ASAYAN、左から小倉 陵、高桑 祥広、大澤 拓也*
+![](https://i.ormos.uk/95/8f/958f4b89e08e8ea0e9684d2f66bb72a69a46a2050cdfaeca946ccd047c0c46d8.jpg) *ASAYAN、左から小倉 陵、高桑 祥広、大澤 拓也*
 
 「ワントップ」の代表例はプロツアーシアトルで準優勝を飾っている**shop-fireball**（石田 格、池田 剛、岡本 尋）で、ここは**石田 格**の卓越したセンスを最大限に活かすことを第一義としており、池田などに言わせると「我々の価値観は石田 格とイコール」ということになる。
 
@@ -155,7 +155,7 @@ A:黒田 正城 vs. 中島 主税
  B:森 勝洋 vs. 三津家 和彦  
  C:森田 雅彦 vs. 石川 錬
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/jb6.jpg) *FireballはTriple Mulliganをスィープでくだして最終戦へ。*
+![](https://i.ormos.uk/c4/4a/c44a2b562e9d77b7948f46bc946a2ce09146be2134caff2d1c97b8fd1f4fdfca.jpg) *FireballはTriple Mulliganをスィープでくだして最終戦へ。*
 
 戦前の予想としては、B卓三津家が3枚の《氷河の光線/[Glacial Ray](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray)》と《鏡割りのキキジキ/[Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker)》、それに2枚の《山崎兄弟/[Brothers Yamazaki](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki)》がデッキに入っており黒田、森田が必勝ということになった。
 
@@ -182,7 +182,7 @@ A:岡本 尋 vs. 秋山 貴志
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/jb7.jpg)*ジュニアオープンのチャンピオン、竹中 雄飛（15歳）*
+![](https://i.ormos.uk/6f/8f/6f8f9e7c1458ecb70273e63ec0fa3a271c0e216b7a9dabf9cd7e043bd24ee1ce.jpg)*ジュニアオープンのチャンピオン、竹中 雄飛（15歳）*
 
 フィフスドーンが発売したあたりからのマジックキャリアであるという**竹中 雄飛**（中学三年生/大阪）が大阪ジュニアオープンで優勝した。スイス式の5回戦がフォーマットで、もちろん竹中はこのイベントに全勝している。
 

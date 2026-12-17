@@ -790,7 +790,7 @@ Van de Logt's last few picks in *Odyssey* included two Seafloor Debris, a Predic
 
 Eugene stuck to his guns at the beginning of *Torment*, taking a Seton's Scout, Arrogant Wurm, and Aquamoeba. But then his colors dried up again, and he had to start counterdrafting—first a Violent Eruption, then a Sickening Dreams, and later a Pitchstone Wall.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a890.jpg)
+![](https://i.ormos.uk/fc/18/fc189b362448333f0c12ce847f3bb97724f2a46cdfcd6fde65eee444c6d00493.jpg)
 
 The Violent Eruption pick proved to be particularly bad for Eugene. Van de Logt had started taking red cards early in *Torment*; after his first-pick Deep Analysis he took a Fiery Temper, and later a Grim Lavamancer. Had Eugene shipped the Eruption, Tom would have certainly cemented himself in red and probably abandoned blue.
 

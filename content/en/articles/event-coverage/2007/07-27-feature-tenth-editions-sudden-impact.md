@@ -58,7 +58,7 @@ Hron opined that the immediate impact of the new core set was not what had rotat
 
 Interested to see if others echoed his sentiments, I asked 2006 U.S. National Team member Luis Scott-Vargas the same question. "Everyone could have used more time, but that's not necessarily a bad thing," he said. He felt that with fewer decks for people to copy, innovators are probably rewarded by the new schedule.
 
-![Treetop Village](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treetop+Village)
+![Treetop Village](https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg)
 
 Coverage powerhouse Brian David-Marshall said that people had mostly just slotted new cards into old decks—[Incinerate](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate), [Mogg Fanatic](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic), [Treetop Village](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)—but that those new cards were catching some players unawares.
 

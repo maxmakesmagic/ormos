@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Whine and Cheese's Chris Cade is one of the forum moderators for the popular Magic parody site MiseTings. "I also used to write a lot of strategy articles," Chris comments. "Some people think I got [Hymn to Tourach](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach) restricted in Type 2 back in 1995."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a997.jpg)
+![](https://i.ormos.uk/e3/5a/e35acffa1f8e69eaede5b90c20163b6a6701c98fd56cc5ca67f20ed7dacfdf41.jpg)
 
 Marari boasts a Turian in its ranks. Not the famous Mike Turian who may resemble a potato, but his father Rich. Also, they have one of the only female players in the tournament: the lovely Rachel Reynolds. "I'm 0-1 lifetime versus Rachel," Tom Martell remarks from Whine and Cheese's B seat. 
 
@@ -80,7 +80,7 @@ Both Rich and Chris open with some small creatures, but the game doesn't really 
 
 "That's what I'm hoping for," Chris adds. Unfortunately for Rich, he has one morph creature in play and keeps shaking his head at the cards in his hand. He finally finds a [White Knight](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) and a [Doomed Necromancer](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Necromancer), but those may not help him much.
 
-![Grinning Demon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinning+Demon)
+![Grinning Demon](https://i.ormos.uk/c3/0c/c30ccb510802df0ac34017590ebf585d6e102b2a1e521b6d951fc41804a32e80.jpg)
 
 Rich plays a morph creature, but is forced to block with it. He flips it over, revealing [Grinning Demon](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Demon). When Chris plays [Feral Throwback](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Throwback) and reveals two more Beasts, Rich is in some serious trouble. Chris' [Fierce Empath](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fierce+Empath) is making things terrible for Rich, as he contemplates blockers and shakes his head some more.
 
@@ -101,7 +101,7 @@ Whine and Cheese 1 – Marari 1
 
 On Mark and Tom's Game 3, Tom finds a mountain on the fourth turn. He has a couple of blue creatures in play, and they're joined by an [Ascending Aven](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascending+Aven). Mark's keeping up very well, though, with a morph creature and a veritable red army. That morph creature turns out to be a [Spitting Gourna](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Gourna), but Mark's only managing to play catch-up all game. "I missed my third land drop and he beat me down with flyers," Mark said after the match.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a996.jpg)
+![](https://i.ormos.uk/87/1c/871c5077f0e5aecfdfe417054a24a93253b9c8371ec86b46430e5ca600b8584b.jpg)
 
 Chris and Rich are on a pivotal Game 3, where, oddly enough, nothing happens until Rich plays [Grinning Demon](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Demon) face-down and Chris [Shock](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s it. I guess Rachel didn't get all the red removal after all! I have to wonder where Chris' offensive Beast army is, since we're not seeing any of it this game. He does unmorph [Treespring Lorian](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian) after it attacks, which is a good start, but Rich has a [Screeching Buzzard](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Buzzard) that's making short work of Chris' life total.
 

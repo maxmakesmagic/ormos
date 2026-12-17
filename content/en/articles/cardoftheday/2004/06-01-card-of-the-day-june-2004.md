@@ -226,7 +226,7 @@ Guiding Spirit has the distinction of being the smallest angel. (Angelic Curator
 #### Yawgmoth's Bargain
 
 *Urza's Destiny* rare.  
- Intended as a fixed Necropotence, the original version turned in by the design team cost ![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif)![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif)![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif) but required 2 life per card. 
+ Intended as a fixed Necropotence, the original version turned in by the design team cost ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) but required 2 life per card. 
 
 **Card of the Day - mercredi 2 juin 2004**
 

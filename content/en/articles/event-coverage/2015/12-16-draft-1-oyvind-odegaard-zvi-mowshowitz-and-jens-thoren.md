@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Scott Wills* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/127.jpg)
+![](https://i.ormos.uk/97/62/97627d7df58757395b2ba6c0daaa85b80024979156b64a7ac53db76943590eb4.jpg)
 
 These players found themselves sitting at table two at the start of day two here in Helsinki. Seating within the pod was random and Jens got the unlucky position of seat one, which is typically not a favourite position amongst most players. Zvi was sitting to Jens' right in seat eight, and Oyvind to Zvi's left in seat seven. 
 

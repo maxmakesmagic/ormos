@@ -103,7 +103,7 @@ render_recovery:
   - Simoon
   occurrences: 60
 ---
-![](http://www.wizards.com/sideboard/images/canat02/a966.jpg)
+![](https://i.ormos.uk/36/f1/36f198a068f068ee137d89a7b9499207d51f811d04700bbb2f5202d1dcda00f2.jpg)
 
 I saw these two playing in the finals of a practice draft last night, and Zadjner's U/G/r deck beat Cunningham's R/G in three. Would it be foreshadowing? Zadjner is playing blue and red again, with some wacky version of Psychatog featuring tons of burn, Merfolk Looters, Flametongues, and just enough black for Recoil and the 'Tog; Cunningham is with the R/G beats – his main deck is a card-for-card copy of the deck that won the JSS Championships in Orlando.
 
@@ -113,7 +113,7 @@ Cunningham started with a Grim Lavamancer and a Volcanic Hammer to the dome. Zaj
 
 Cunningham 1 – Zadjner 0
 
-![](http://www.wizards.com/sideboard/images/canat02/a965.jpg)
+![](https://i.ormos.uk/60/e7/60e7e947006f5c660867e7fbb1e5e42ac4663ee11d8bb4d09be7b971e2f085a1.jpg)
 
 Cunningham played no green lands and showed no green spells in Game 1, prompting Zadjner to say, "I thought you were playing red/green originally. This match-up is a little worse for me. Well, maybe you are red/green and I just didn't see it."
 
@@ -134,7 +134,7 @@ Cunningham drew a Reckless Charge and used it to give his Barbarian +3/+0. Zadjn
 
 Zadjner: "I feel like I'm down card advantage, but I'm really ahead in some sick way."
 
-![](http://www.wizards.com/sideboard/images/canat02/a964.jpg)
+![](https://i.ormos.uk/9c/04/9c042d7f0fac4a5212fade0d471f130a29a96ae6460a1b51d86a7478028913aa.jpg)
 
 Cunningham tried a Violent Eruption to the face on his next turn, but Zadjner had Divert to send it back. On his next turn, Cunningham Firebolted Zadjner twice, taking him to 7. Zadjner then played a Pyschatog.
 

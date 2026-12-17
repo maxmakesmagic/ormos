@@ -50,7 +50,7 @@ Ik bedoel.
 
 Postema then asked me to give a shout out to his sponsor, ManaMaze. I told him only if he buys me dinner. I think he agreed, but how should I know? I don't speak Dutch!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm17_karstenpostema.jpg)*Postema and Karsten share a laugh. Paul is left out of the joke.*
+![](https://i.ormos.uk/26/bb/26bbe9ff50d7f6a9c807dd8633fefadf237671186c473584d324f1a341a389c6.jpg)*Postema and Karsten share a laugh. Paul is left out of the joke.*
 
 Karsten is playing the awesome CAL (Confinement/[Assault](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault)/[Life](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life)) concoction, while Postema has brought Boros Deck Wins, and they are both in great shape to make Top 8.
 
@@ -60,7 +60,7 @@ Karsten started off with the turn-one [Birds of Paradise](https://web.archive.or
 
 Postema's creatures crashed in and the Elder blocked [Savannah Lions](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions), with [Putrefy](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) being aimed at [Silver Knight](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Knight). Karsten fell to 18. He searched up a [Mountain](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), with his mana base now having one each of four different land types. Postema tapped three for [Pillage](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillage) and paused, shaking his head. Karsten just grinned. Postema took down the [Forest](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), correctly worrying about [Life from the Loam](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm17_karsten.jpg)*You sure you want to keep playing?*
+![](https://i.ormos.uk/fb/98/fb9833a265b067bf6e94c1218ed2abf6516063b2db8893b6a1729ae41db7170e.jpg)*You sure you want to keep playing?*
 
 I might have floated a mana, flashed back [Lava Dart](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Dart) to clear out the Elder, and then [Pillage](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillage)d before attacking so as to attack for four and keep an extra creature, but what do I know? To be fair, he didn't have another land in his hand. And anyway, he owes me dinner.
 

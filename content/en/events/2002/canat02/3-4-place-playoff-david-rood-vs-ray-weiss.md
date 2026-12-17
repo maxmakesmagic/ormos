@@ -79,7 +79,7 @@ render_recovery:
   - Circular Logic
   occurrences: 24
 ---
-![](http://www.wizards.com/sideboard/images/canat02/a869.jpg)
+![](https://i.ormos.uk/1d/9a/1d9aa122fa27d96cbe3a07f55d165e18aba5fd0d5d448099bf46fc4dd7d6b1d9.jpg)
 
 Ray Weiss and David Rood came to the Top 8 full of hope. Now only one of them can make the team. Rood is the young hotshot from Quebec; Weiss, an up-and-comer from Manitoba. Weiss is with Squirrel-Opposition, and Rood is running the same red-green deck as the rest of the Quebec contingent.
 
@@ -125,7 +125,7 @@ Rood tried to think a way out of the situation. He decided to work on generating
 
 Rood 1 - Weiss 2
 
-![](http://www.wizards.com/sideboard/images/canat02/a874.jpg)
+![](https://i.ormos.uk/ae/d6/aed6ecc5ed880cbe5616d6bdd69726613af85a4c656563a711828921e8d072d9.jpg)
 
 Rood started Game 4 with Grim Lavamancer and Basking Rootwalla, walking right into Weiss's Fire/Ice. He played Call of the Herd and was matched by Wild Mongrel. Rood flashed it back to keep the pressure up. Weiss tried to put a stop to that with Opposition. Rood busted out Hull Breach and Meteor Storm.
 
@@ -141,7 +141,7 @@ Rood 2 - Weiss 2
 "Everyone's cheering for you." - Ray Weiss  
  "Yeah, where are your supporters? Don't you have any friends?" - David Rood
 
-![](http://www.wizards.com/sideboard/images/canat02/a875.jpg)
+![](https://i.ormos.uk/e8/1e/e81e642bcba629089cb5710701bcb428ba5db4e0e6a8572e76a41fd81db15bbe.jpg)
 
 Rood's draw was sluggish for the deciding game. Weiss got two Birds and a Mongrel on the board while he just sat there. Without a fourth land, Weiss chose to make Llanowar Elf over Opposition. Rood's only play was Call of the Herd.
 

@@ -37,7 +37,7 @@ archive_source:
   sha256: 02ee43c5eb420c94d691e85f1fc125a8820d690d97f23fa8875ae96dc40d80a7
 render_recovery: []
 ---
-This draft table was nuts: ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/draft3a.jpg)
+This draft table was nuts: ![](https://i.ormos.uk/7b/13/7b13b30facc2abfc0aa1c796d67947e862815374f16be1e8726a427f513de3e3.jpg)
 
 Kyle Rose had come into this tournament on the back of his Top 8 finish in L.A. looking for a repeat performance, but it was going to be tough running on this table with a 5-2 record. To his right and left Rade and Dougherty were both two famous names in the game, with the former beginning to show signs of a resurgence in the last few months.
 
@@ -55,7 +55,7 @@ Plague Spores, Kavu Chameleon, Mourning, Kavu Climber, Recover, Yavimaya Barbari
 
 ### Booster 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/672.jpg)*Kyle Rose and Rob Dougherty study their next picks*
+![](https://i.ormos.uk/d0/3b/d03b53e47dac14bde7f2d63a641c1e28e059210aec148442c82d7ca52538b2c4.jpg)*Kyle Rose and Rob Dougherty study their next picks*
 
 Explosive Growth, Recoil, Fires of Yavimaya, Opt, Yavimaya Barbarian. Seeing that there were three playable cards in green, Kyle then decided that maybe black was the right choice and took the Recoil whilst Rade was relieved to get a Galina's Knight and Dougherty picked up a Plague Spores.
 
@@ -87,7 +87,7 @@ He then managed to pick up a Kavu Scout and a Sulphur Vent for the rest of this 
 
 This is how the colours varied around the table after the first set of boosters:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/draft3.jpg)
+![](https://i.ormos.uk/e4/31/e431c06ec2a17035f3934673c620405a8c1352c07e67d813857d1561b085c153.jpg)
 
 So there were three red-black players in a row and a total of five at the table although four of them were playing a third colour. From this positioning, one can imagine that Alexander Witt would end up with an insane white-green deck and that Olle Rade, with four blue picks to his right would also end up strong. On the downside Rob Dougherty, despite opening well, well stuck in the middle of the r-b and might not do too well as he was not playing a third color.
 

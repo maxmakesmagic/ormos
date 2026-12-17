@@ -44,7 +44,7 @@ archive_source:
   sha256: ebc38aa704e8f8c4d03371e4b69da342de9e3f5333e1edb6a81169701354ed38
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/12_finkel.jpg)
+![](https://i.ormos.uk/85/33/853316b76f5245248eb597441692788d40cf5ef308ffb3b4db0df2d5bdbcd185.jpg)
 
 **Country**: United States of America   
 **Invitation Source**: Top Pro Points, At-Large   

@@ -45,7 +45,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/t8_wurmitzer.jpg)
+![](https://i.ormos.uk/55/3d/553d9956125f4b0a494ca70b4a4865b4001c21aa69368fe71f43ded9c9c9106d.jpg)
 
 ### Bernhard Wurmitzer
 
@@ -71,7 +71,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/t8_giusti.jpg)
+![](https://i.ormos.uk/e4/45/e44500d5a76d9978af1122ad5737bf454c78a3b1a7e4e485dfc3f64fe8743880.jpg)
 
 ### Emanuele Giusti
 
@@ -97,7 +97,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/t8_kachapow.jpg)
+![](https://i.ormos.uk/ab/6c/ab6c37dc8098609156214d60e7fa942bf6f833dbfdbf64e22c707d0bebe33344.jpg)
 
 ### Marcel Kachapow
 
@@ -123,7 +123,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/t8_dolar.jpg)
+![](https://i.ormos.uk/a7/89/a789cf74fa758cd2ebda4aceb838f46543a379f13fc35e29aef08d744b2f953d.jpg)
 
 ### Robin Dolar
 
@@ -149,7 +149,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/t8_moral.jpg)
+![](https://i.ormos.uk/6f/9c/6f9c106649497953f1164a966a7a442a6bb26b4d366288400c0288346c1059d4.jpg)
 
 ### Carlos Moral
 
@@ -175,7 +175,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/t8_rutar.jpg)
+![](https://i.ormos.uk/60/d7/60d7ae7be0915d19d005e59919f6a559b4bd76b961d91933f2f10730d67e48a9.jpg)
 
 ### Andrej Rutar
 
@@ -201,7 +201,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/t8_dezani.jpg)
+![](https://i.ormos.uk/c8/7d/c87d27e4d377b8ace3c9589e9f0932d8f399e4973bea35f5bff56b2fce3c969e.jpg)
 
 ### Jérémy Dezani
 
@@ -227,7 +227,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/t8_horvat.jpg)
+![](https://i.ormos.uk/d9/66/d966636efdb773dc57c62a682e3bb440833aa378b1961bb2124921fceea5f95b.jpg)
 
 ### Vjeran Horvat
 

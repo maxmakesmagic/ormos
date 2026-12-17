@@ -100,7 +100,7 @@ During [one of the quick questions segments](/en/articles/event-coverage/2008/05
 
 Aside from Bram, who is famous for his incredibly unconventional but successful approaches to Limited, each player chose [Oona, Queen of the Fae](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae) as the best rare and [Incremental Blight](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Blight) as the best uncommon.
 
-![Antoine Ruel](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru08/qq_antoineruel.jpg)
+![Antoine Ruel](https://i.ormos.uk/21/7d/217d21b8777fe19f0e0bab1949db1fc5320991e8fbd2dbe3118684050f55693b.jpg)
 
 Of those questioned, Antoine Ruel was fortunate enough to receive a Sealed pool that contained both [Oona, Queen of the Fae](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae) and [Incremental Blight](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Blight). If you take a close look at the picture of Antoine in this section, you can see him proudly displaying his [Oona, Queen of the Fae](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae) and his [Incremental Blight](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Blight). Not one to disappoint, Antoine made the most of his bombs, building a powerful, defensive blue-black deck that he piloted to an undefeated Day 1 record.
 
@@ -511,7 +511,7 @@ Speaking of Auras, last week I asked you what you thought the best *Shadowmoor* 
 
  
 
-![Shield of the Oversoul](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+of+the+Oversoul)
+![Shield of the Oversoul](https://i.ormos.uk/34/09/3409ba6607915b6f5e2226e0306a7b011190362eba5be55f02b41a6451b17d2c.jpg)
 
 [Shield of the Oversoul](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+the+Oversoul) edged out [Steel of the Godhead](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+of+the+Godhead) by a fairly small margin. I was confident that [Shield of the Oversoul](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+the+Oversoul) and [Steel of the Godhead](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+of+the+Godhead) were going to take the top two slots, I just wasn't sure which order they would finish in. It turns out that the LI audience would slightly prefer to make an indestructible flier to an unblockable lifelinker.
 

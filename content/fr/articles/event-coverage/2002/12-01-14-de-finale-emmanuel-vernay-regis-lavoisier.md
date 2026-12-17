@@ -46,7 +46,7 @@ render_recovery: []
 ---
 **Vernay, l'homme en noir**
 
-![Draco](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draco)
+![Draco](https://i.ormos.uk/73/61/7361173fb2e8a6dad9468e3e5650d5021e3deb8221f6e112d7d6b351cb965ad7.jpg)
 
 Régis a créé la surprise du Grand Prix en emmenant son jeu [Draco](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco) Explosion en Top 8. L'air de rien, le pari était audacieux. Emmanuel est, quant à lui, arrivé là en jouant Noir Suicide, un jeu qu'il a découvert quelques jours avant le Grand Prix. Il fallait tout son talent pour réussir cet exploit en partant avec zéro bye. Du grand Vernay. Et un match qui réunit autour de lui la plupart des spectateurs...
 

@@ -173,7 +173,7 @@ Unlike in other drafts, there is nothing that makes "early picks" anything speci
 
  
 
-![Oblivion Ring](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+![Oblivion Ring](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 
 When Rich saw a single pile with [Hillcomber Giant](https://web.archive.org/web/20071020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hillcomber+Giant), [Avian Changeling](https://web.archive.org/web/20071020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avian+Changeling) and [Giant's Ire](https://web.archive.org/web/20071020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant%27s+Ire), it looked like a pretty strong signal. He took it with little hesitation. From here, the amount of "first picks" that Hoaen had the option on rose greatly. In Winston, there's not so much the decision of "is this a first pick," it is simply just a question of yes or no... and from here, Rich had plenty of Yes cards to add to his pile. [Changeling Berserker](https://web.archive.org/web/20071020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Changeling+Berserker) was a pretty solid choice, and it was followed by an [Oblivion Ring](https://web.archive.org/web/20071020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) which came off the top of the deck after all three piles didn't make the cut.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 3e4d8d6ee5b583f3e46564f893072e358a836a5e1fb027d7bb433114c9f6ad33
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/552.jpg)*Terry Tsang vs. Tomi Walamies*
+![](https://i.ormos.uk/86/16/86165b7b23f23e4765f69e8eb394c132adea52ab04eb82e0745bf0d415d4f734.jpg)*Terry Tsang vs. Tomi Walamies*
 
 Gab's playing red-black, as is Tomi, but during the draft Tomi picked up a few Acolytes to make the matchup more interesting. Terry had to put an accent on the green cards, to avoid as many Acolyte issues as possible, or at least so he claimed. Tomi elected to draw first, and both players keep their hands. Terry played a mountain and Bloodfire Dwarf, while Tomi had a plains. Gab attacked with the Dwarf, then played a swamp, and passed the turn. Tomi's second land was a mountain, and Terry got to play another swamp and a Quirion Druid before Tomi got a spell in edgewise. Tomi then played a swamp and Caldera Kavu, and Terry attacked with both of his creatures, offering the trade with the Kavu, dropping Tomi to fifteen life. Terry then played another mountain and an Ancient Kavu, and Tomi then played an Obsidian Acolyte and immediately put Squee's Embrace on it. Terry attacked with his Kavu, dropping Tomi to twelve life, and played a mountain and Duskwalker, with kicker.
 

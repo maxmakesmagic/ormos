@@ -357,7 +357,7 @@ render_recovery:
   - Thran Foundry
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gphir03/a964.jpg) *「ただのゴブリンやったら夢見れるのにな～」* 
+![](https://i.ormos.uk/3d/b8/3db8718cefb70a1fa2b4288bb3399f0a857d46cb59fdab7eab220b2e83f0990a.jpg) *「ただのゴブリンやったら夢見れるのにな～」* 
 
 と、中野は呟いた。
 
@@ -377,7 +377,7 @@ render_recovery:
 
 **Game 2** 
 
-![](http://www.wizards.com/sideboard/images/gphir03/a963.jpg)再び中野の先攻で始まる。
+![](https://i.ormos.uk/cc/2a/cc2a0bc534009dc8704782d10da36d4e280071afb665454c38b90fca569c30e0.jpg)再び中野の先攻で始まる。
 
 1本目と同じく《カーノファージ》からゲームがスタート。返しで召喚された東野の《ジャッカルの仔/Jackal Pup》と相打ちをして《ダウスィーの殺害者》をキャスト。東野が《モグの狂信者/Mogg Fanatic》と《渋面の溶岩使い/Grim Lavamancer》を召喚した返しの3ターン目、中野が《陰謀団式療法/Cabal Therapy》をキャスト。指定は《火山の鎚》だったのだが東野は持っていなかった。
 

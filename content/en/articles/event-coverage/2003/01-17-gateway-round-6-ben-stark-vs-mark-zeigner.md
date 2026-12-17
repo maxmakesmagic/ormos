@@ -99,7 +99,7 @@ Ben was still glowing: "So...what are you going to do? Play or draw?
 
 "That's what I thought. I wasn't sure. If I had won Game 1 I would have followed whatever you did Game 2 for this game. But I had to guess last game."
 
-![Read the Runes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Read+the+Runes)
+![Read the Runes](https://i.ormos.uk/97/78/97785c75e2f96407ea3ee05836a42d701f0e5ee6b94e0408ddab237b18a07069.jpg)
 
 Ben played a turn two [Compulsion](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion) and Mark answered with a [Grim Lavamancer](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer). The red mage started going to work on Ben's life totals--swinging with the Lavamancer and [Volcanic Hammer](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) were his tools. [Cunning Wish](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) found Ghastly demise and Ben put an end to the [Grim Lavamancer](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) shenanigans toot sweet.
 

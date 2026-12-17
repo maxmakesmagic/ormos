@@ -44,7 +44,7 @@ archive_source:
   sha256: ee9658a19000a2c4f8af56892aab863c9f7aa9040bdedb7606b60e2c1392c5f9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/aunat04/fm1_1.jpg)
+![](https://i.ormos.uk/66/53/6653d65ad543d93a6d3dc5ff044739c14bc551adf1dffef5e0f23c2ccc68458c.jpg)
 
 Ben Seck has come to the feature match area equipped with a nice earflap hunting hat. He says that's the key for him, keeping him on his toes and that it makes him feel like a character from Fargo. Chris Allen on the other hand says that it's no big deal as he's played Satoshi before, a player famous for his hats. Allen reflects for a moment, "Hey wait…. he beat me… maybe it was the hat".
 
@@ -64,7 +64,7 @@ Allen leads 1-0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/aunat04/fm1_2.jpg)
+![](https://i.ormos.uk/f7/ad/f7adfd6c08984d8f40de746951108b5e108bf894b86bfcd9a9f0257be838d3bf.jpg)
 
 Seck once again elects to play first but Allen decides to send his hand back. After seeing his next grip Allen comments "worst 6 ever" sending them back too. Seck starts out with a [Chrome Mox](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), imprinting [Thoughtcast](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast), and then plays out a Dwarven Blastminer first turn, hoping to destroy Allen's mana base. Allen plays out a [Welding Jar](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) and a Nexus, using the [Welding Jar](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) to protect his Nexus from an upkeep happy Blastminer. He doesn't draw the red land to make bolting the miner possible and passes he turn after playing out his [Vault of Whispers](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+of+Whispers). Seck drops out two [Frogmite](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)s and then once again uses the Blastminer to eat a land, this time it works destroying the Vault. Allen plays out a [Seat of the Synod](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod) and then an Arcbound worker, Taking 5 as the Nexus from Seck and the two [Frogmite](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)s crunch in. 
 

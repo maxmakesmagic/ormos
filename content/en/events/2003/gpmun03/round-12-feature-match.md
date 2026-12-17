@@ -81,7 +81,7 @@ render_recovery:
   - Copperheaf Vorrac
   occurrences: 24
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/fm122_1.jpg) Previously we covered the draft of the second pod and it was predicted that local amateur Hannes Scholz would 3-0 his draft with his affinity deck. So far he's been confirming the facts, having won both of his matches. His opponent, Michal Drahokoupil left the draft table with a less spectacular green-black-red deck, and few expected him to be playing for the victory in the draft, but it has served him well, since it has shortened the distance to the Top 8.
+![](https://i.ormos.uk/e4/29/e429a645452ea60a6c6b34ab38cd90c09f7cb390df946969a4b6d4608d2fbdcf.jpg) Previously we covered the draft of the second pod and it was predicted that local amateur Hannes Scholz would 3-0 his draft with his affinity deck. So far he's been confirming the facts, having won both of his matches. His opponent, Michal Drahokoupil left the draft table with a less spectacular green-black-red deck, and few expected him to be playing for the victory in the draft, but it has served him well, since it has shortened the distance to the Top 8.
 
 ### Game 1
 

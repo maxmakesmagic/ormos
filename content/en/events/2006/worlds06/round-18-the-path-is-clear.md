@@ -77,7 +77,7 @@ render_recovery:
   - Dredge
   occurrences: 23
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/R18_Edel_Ogura_1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>For at least one of these players, this would be the final match of the event.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/75/6a/756a8c17296320f32756f3536d813c96b37dbd44bf01c6caa812c67bd81c8d7c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>For at least one of these players, this would be the final match of the event.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 When it comes to the pairings, sometimes you end up with a player who could possibly make the Top 8 playing someone who definitely could not. Going into the last round, Ryou Ogura was hoping for a win and some miracles involving his tiebreakers for a shot at the Top 8, while Willy Edel is looking for a shot at the Top 16. If Edel were to win this match, he would pocket a bit more money, and most people would never about it. But if Ogura were to pull off the win and his 'breakers were to break with him, then it would be the upset come-from-behind the Japanese spectators are looking to see.
 
@@ -85,13 +85,13 @@ Edel's Grim Lavamancer was very quickly starring down a Zombie Infestation thank
 
 In Game 2 Ogura answered Edel's turn one Savannah Lions with the innocuous play of Polluted Delta, go. Edel then dropped an Umezawa's Jitte, which seemed to cause Ogura to subconsciously thumb the Ancient Grudge sitting in his hand. Ogura fetched an Overgrown Tomb at the end of Edel's turn, before again dropping a Zombie Infestation. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/worlds06/R18_Edel.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Edel's excitement at the Infestation was palpable. Or something.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/14/b4/14b4df8757b14c4289a565678e7dba562d18ab678707b80c2d81c8678d25b058.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Edel's excitement at the Infestation was palpable. Or something.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 Edel elected to leave his Lions at home and instead bolstered his army with a Goblin Legionnaire. Ogura made a Zombie at the end of turn, dropping two Stinkweed Imps right where he wanted them. He untapped and dredged one of the Imps back, revealing a Darkblast and a Golgari Grave-Troll before passing the turn back to Edel with his mana open. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/R18_Ogura.jpg">&#10;      </div>&#10;      <div>&#10;        <i>With a possible Top 8 on the line, Ogura and his zombies were ready for the challenge.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/60/9d/609dfe610d350170dc6b6f6d03cfbf4183fa358f22c37a61474f153191c2769b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>With a possible Top 8 on the line, Ogura and his zombies were ready for the challenge.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Edel walked right into the trap by throwing a Lightning Helix at the Zombie before equipping the Jitte to his Legionnaire and swinging into the Infestation. Ogura discarded the Ancient Grudge to make a new Zombie, and flashed it back to shatter the Jitte. The Zombie then traded with the Legionnaire, leaving Edel with only a Savannah Lions in play. Ogura untapped and made a Psychatog, with more than enough Dredge cards in his graveyard to make things messy for Edel. The Brazilian untapped, made a fifth land and passed back the turn with a shrug. As Ogura reached for his Grave-Troll at the start of his turn, Edel just extended his hand with a smile.
 

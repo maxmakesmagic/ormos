@@ -320,7 +320,7 @@ The series is geared towards ***Magic** Online* players, and the deck prices ref
 
 Even though this series is for the online players, many people have emailed me with their off-line paper copies of the decks. They often make for good Friday Night **Magic** decks and Multiplayer decks…I have written a lot about tribal decks. So all of you casual and FNM players out there keep an eye out - you never know when your next big idea might be sparked from one of these decks!
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkc03/732.jpg"><br><i>Nate and Antonio De Rosa, GP Kansas City 2003</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b0/c9/b0c9f5cc59d0757cbd884f745edaf1bbbb447c5903ecd640d4bc130058c15b58.jpg"><br><i>Nate and Antonio De Rosa, GP Kansas City 2003</i></td></tr></tbody></table>
 
 Before I delve into things I would like to say a few words about myself so you know who I am. Many of you will recognize my name from the multitude of other sites and magazines I have written for, and a few of you might even recognize it from my tournament finishes. Granted, I don't have the best success as a Pro **Magic** player, but my best finishes are probably 2nd place in Grand Prix Kansas last year and 13th place in PT Rome back when people were still reading The Dojo for their content. I'm a longstanding member of Team CMU – the same people who brought you Randy Buehler and Aaron Forsythe, which you will recognize from this very site as Wizards employees who were hired away from the team at some point. [Aaron's articles](/en/articles/latestdevelopments/2004/02-13-the-life-and-times-of-autospell) will actually be appearing right next to mine in the Friday slots here on the new site.
 

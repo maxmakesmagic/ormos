@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Michael Turian](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/dr2_1.jpg)
+![Michael Turian](https://i.ormos.uk/22/5f/225f6c42c76041f5f5121fc94618593f8b3f2ddcc5eb172f2433015259d091a1.jpg)
 
 This is Mike Turian's swan song. After a long career with plenty of impressive finishes on the Pro Tour and Grand Prix circuits, he's "hanging up the wand". This is not to say that success is all that defines him, as Turian's significance on the tour has been relevant far beyond just his finishes. In fact, he was a member of the old and new CMU teams, from the old group featuring Randy Buehler and Erik Lauer to the CMU/TOGIT conglomerate that included Osyp Lebedowicz and Eugene Harvey. With that kind of history and a resume of money finishes Turian has nothing to prove. Still, he'd certainly like to finish on a high note this weekend.
 

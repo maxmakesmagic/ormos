@@ -54,7 +54,7 @@ Watching this draft was like watching a low-scoring game in baseball. There aren
 
 Last time that Nova was covered, they were all playing red but this time the draft followed a more normal progression. Komuro opened to start the draft off and took a [Rend Spirit](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Spirit). Shimura continued to pull black from the pack with a [Devouring Greed](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Greed).
 
-![Devouring Greed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devouring+Greed)
+![Devouring Greed](https://i.ormos.uk/d7/35/d735bd05184144482e383dc011a872cbc5626a12ff939c749f981153d5d3641d.jpg)
 
 [Devouring Greed](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Greed) is one of the top black cards in draft; however on Saturday, a few teams have expressed their distaste for the card in Team Rochester. With so many players drafting black, teams are finding it hard to pick up the necessary Spirits to power [Devouring Greed](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Greed).
 

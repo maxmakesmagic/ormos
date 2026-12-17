@@ -179,7 +179,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/bigcup02/966.jpg)後手吉岡の《日を浴びるルートワラ/Basking Rootwalla》によるスタート。
+![](https://i.ormos.uk/c9/7b/c97b1ef148ed55bfc1fe286eb00054b96463d5953d13f0358849f6fb8ec8c2c7.jpg)後手吉岡の《日を浴びるルートワラ/Basking Rootwalla》によるスタート。
 
 吉岡《怒り狂うカヴー/Raging Kavu》 2 回の《火炎舌のカヴー/Flametongue Kavu》キッカー《カヴーのタイタン》と畳み掛けるのを大塚が 2 回ずつの《対抗呪文/Counterspell》《堂々巡り/Circular Logic》ときっちりシャットアウトする。
 

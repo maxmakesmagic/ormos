@@ -141,7 +141,7 @@ Welcome to my first article as the author of Top Decks! Every week, I'll be delv
 
 Of course, today isn't a normal article, either, as I get to kick things off with a preview card from *Born of the Gods*! I find it fitting that the card I'm previewing is just brimming with value (or is that Brimaz with value?), providing a king's ransom worth of power for a meager three mana: 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/i4NkDCksvL_EN.jpg) 
+![](https://i.ormos.uk/0e/6e/0e6e828e85e5abf3578fe48a7cd977671381312f5696c57616089c788bc8b4c4.jpg) 
 
   
 

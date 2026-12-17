@@ -50,7 +50,7 @@ Five players sat at 33 points heading into Round 15, with a thicket of 30-pointe
 
 Peebles-Mundy kicked off with lands fixing and turns two and three [Hearth Kami](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hearth+Kami)s. Ruel had the [Mana Leak](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) for the first one, but the second one resolved. Ruel decided turn three was soon enough so he tapped out for his deck's namesake, [Psychatog](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm15_mundy.jpg)*Peebles-Mundy saw too many 'Togs across the table.*
+![](https://i.ormos.uk/2d/84/2d8494c7a1658c9a9178c7bdd8e5be4d53a6053d5db8c55eecbef5f6b637ae65.jpg)*Peebles-Mundy saw too many 'Togs across the table.*
 
 Peebles-Mundy, stuck on two lands, was forced to [Firebolt](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) the handsomer Ruel's face and send back the turn. Antoine's end step Fact or Faction promised big trouble for Peebles-Mundy. A second [Psychatog](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) from Ruel allowed the first to begin his hungry assault. It attacked for 1…this time. As expected, Ruel's second 'Tog was staying untapped for D.
 
@@ -68,7 +68,7 @@ Ruel brought in a vicious nine cards, including [Ghastly Demise](https://web.arc
 
 Peebles-Mundy started with the powerful [Grim Lavamancer](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) and a second-turn [Hearth Kami](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hearth+Kami). A second Lavamancer from Peebles-Mundy met with a counter.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm15_antoine.jpg)*Ruel was poised for his first Top 8 since San Diego in 2004.*
+![](https://i.ormos.uk/89/f5/89f560de201c6c09126d9d2a1cfd3bbf95828eb7ae2c09d024ad07bbb3ae41b4.jpg)*Ruel was poised for his first Top 8 since San Diego in 2004.*
 
 Ruel once again decided a [Psychatog](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) in play was worth more than anything Peebles-Mundy could cast and tapped out to play his on turn three. Ruel's decision was justified when Peebles-Mundy passed the turn back without playing a spell or attacking with any creature.
 

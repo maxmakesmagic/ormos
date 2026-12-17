@@ -44,7 +44,7 @@ archive_source:
   sha256: 8eaf23e23a02b5d2ba4a1ce3c37d24af275511abc670e9699faf8cb35a9f645a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fm11_1.jpg)
+![](https://i.ormos.uk/21/f6/21f61bb2d2e6a7e3da93c4cf2852c33d6387a159ca4a67ce5f3e37d5dc808cca.jpg)
 
 Bram Snepvangers from toernooicentrum.nl/faal has made Top 8 at Pro Tour Nice and Pro Tour Chicago. The Max Fischer Players' Igor Frayman was best known for teaming with Brian Hacker and Gab Tsang, but he would have been happy to make his first Top 4 with any two teammates.
 
@@ -75,7 +75,7 @@ Frayman's turn four was as unimpressive as his third. For the second-straight tu
 
 Turn five again saw no play from Frayman. Snepvangers kept spending his mana and making threats while Frayman hadn't cast a spell since the [Cranial Plating](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) on turn two. Snepvangers brought down [Nim Shambler](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shambler) and finally Frayman cast a spell, [Trinket Mage](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage). The Mage let him fetch Aether Spellbomb but Frayman didn't have the crucial third spell to finish off [Blind Creeper](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Creeper).
 
-![Blind Creeper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blind+Creeper)
+![Blind Creeper](https://i.ormos.uk/98/23/98238cdb76781b2872f454f718cf709a5e47db0517453efc90d565a558928594.jpg)
 
 Frayman had only 8 life remaining when Snepvangers began his turn. Snepvangers played down [Cranial Plating](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating), a nice spell in combination with [Spikeshot Goblin](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin). In response to the equipping, Frayman used Aether Spellbomb to send home the Goblin. Snepvangers attacked with his remaining three creatures, sending Frayman went to 3 life. Frayman finally cast the [Rustspore Ram](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rustspore+Ram) to destroy Snepvangers' [Cranial Plating](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating). Snepvangers sent Frayman to 1 with his attack and recast [Spikeshot Goblin](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin). Frayman had no more tricks up his sleeve and extended his hand.
 

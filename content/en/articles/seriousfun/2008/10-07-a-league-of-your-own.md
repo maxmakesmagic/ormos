@@ -161,7 +161,7 @@ We're tracking wins and losses, but not on any formal system, and we don't have 
 
 Our method of tracking wins and losses? A simple whiteboard:
 
-![Monty's winning!](http://wizards.com//mtg/images/daily/sf/sf7_record.jpg)  
+![Monty's winning!](https://i.ormos.uk/74/e4/74e4c5ec9ad7bc4b2e267065e5d476a957fd1f2fbc2ece51464c9ce735221347.jpg)  
   
   
 
@@ -169,31 +169,31 @@ Everybody's name is recorded on both axes, with some boxes blanked out because p
 
 I haven't gotten to actually play any games yet—see my earlier comment about grabbing games as we can. In fact, I haven't even built my deck yet. But I sat down and opened half of my card pool (with the rest reserved for a little Sealed Deck before it goes in the pile), and I liked what I saw.
 
-![](http://wizards.com//mtg/images/daily/sf/sf7_pool.jpg)  
+![](https://i.ormos.uk/49/c8/49c893a778cdc5462d3c00c9dce90c4a243a026dcdfa536554d7d9526645972b.jpg)  
   
   
 
 I started by pawing through my three-color cards, hoping that some ridiculous stuff there would give me a direction. There are a few compelling reasons to build a Jund deck...
 
-![](http://wizards.com//mtg/images/daily/sf/sf7_jund.jpg)  
+![](https://i.ormos.uk/fe/99/fe992cea925bb10897d0dcddc7dfea4242278c7eca8b78d53e7c7c97985abe96.jpg)  
   
   
 
 ...some awfully tempting stuff over in Esper...
 
-![](http://wizards.com//mtg/images/daily/sf/sf7_esper.jpg)  
+![](https://i.ormos.uk/e4/61/e46156fef3e5f56f4a78d5fa31178c9d1ee8af52539a68cc797d0707f65586a9.jpg)  
   
   
 
 ...a solid little spread in Bant, even if [Clarion Ultimatum](https://web.archive.org/web/20081007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clarion+Ultimatum) isn't going to be very useful until I've picked up some more duplicates...
 
-![](http://wizards.com//mtg/images/daily/sf/sf7_bant.jpg)  
+![](https://i.ormos.uk/9e/9f/9e9f64293d07c990294f2521dc1d868abc67f818b6a3ec93e14124817fee25e4.jpg)  
   
   
 
 ...a *really* lovely pile of cards over in Naya...
 
-![](http://wizards.com//mtg/images/daily/sf/sf7_naya.jpg)  
+![](https://i.ormos.uk/4b/4d/4b4d5daa19c029a310864ef40b8ef5c42f9daeaa433ebc4ca8580c1f8e17065d.jpg)  
   
   
 

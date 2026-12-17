@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is *Judgment's* **[Dwarven Bloodboiler](https://web.archive.org/web/20051125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Bloodboiler)** by Arnie Swekel. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_957_pic1_en.jpg)
+![](https://i.ormos.uk/95/cf/95cf9a5633a5e723c8e46e034e91065fdead0f5275c78293d17617a4ddd422cc.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_DwarvenBloodboiler_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_DwarvenBloodboiler_1024x768.jpg)  

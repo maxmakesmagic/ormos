@@ -102,7 +102,7 @@ We've already told you how Olivier Ruel and Bernardo Da Costa Cabral have been i
 
 Perhaps the most startling choice this weekend was made by TOGIT players Osyp Lebedowicz and Adam Horvath, who arrived in Japan on Thursday night and then posted 5-1 records in their first two drafts before making some fatigue mistakes in the final hours of Day 1. Horvath made a brutal mistake in the last round of Day 1 that was clearly caused from being tired. Sitting at six, Adam let his opponent's green Kodama through, thinking that the attack would drop him to two life after damage. It wasn't until his opponent appeared confused that Adam looked at the card a second time and realized that he had just lost the game to [Kodama of the North Tree](https://web.archive.org/web/20050131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree) instead of his slightly smaller South-side brother. Fellow TOGITer Craig Krempels also pointed out that Adam passed a [Painwracker Oni](https://web.archive.org/web/20050131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painwracker+Oni) for a [Brutal Deceiver](https://web.archive.org/web/20050131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brutal+Deceiver) in the last back, in spite of being in the colors.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/b9.jpg)*A tougher fight -- Magic or jet lag? Osyp battles both.*
+![](https://i.ormos.uk/d1/9b/d19b4ccc3569028105fbbcabd42388160f037a3de189115fa0f92b87bdcf551e.jpg)*A tougher fight -- Magic or jet lag? Osyp battles both.*
 
 Antonino De Rosa chimed in while Krempels was telling me that story to inform me he was so tired during one draft yesterday that he inadvertently chose [Iname, Death Aspect](https://web.archive.org/web/20050131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname%2C+Death+Aspect) thinking it was the much more busty [Kokusho, The Evening Star](https://web.archive.org/web/20050131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho%2C+The+Evening+Star). In Osyp's final match of the day against Masahiro Kuroda, he also made a mistake caused by being tired. When Kuroda blocked with his [Teller of Tales](https://web.archive.org/web/20050131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales) in Game 2 and then saved it with [Indomitable Will](https://web.archive.org/web/20050131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Will) when damage was on the stack, Osyp had a [Kodama's Might](https://web.archive.org/web/20050131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Might) in hand.
 
@@ -118,7 +118,7 @@ We'll have to wait and see if fatigue plays a factor in the results the foreign 
 
 There are two more drafts left Saturday before we know what the Top 8 will look like, but now seemed as good a time as any to promote Sunday's webcast. Those of you who have been following previous Pro Tours know that our webcasts have been getting bigger and better with each new Pro Tour, and Sunday will continue that trend when we simulcast Japanese and English coverage live from dueling coverage booths.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/b8.jpg)*Yes, this man knows what he's doing.*
+![](https://i.ormos.uk/92/d5/92d5b7182be170872bab8935ab574088c15cbe29fe3897ee58b0519d2a6ed67c.jpg)*Yes, this man knows what he's doing.*
 
 Recent color commentary addition Mike Flores stayed home to be with the wife and his baby this weekend, but rumor has it that we actually found someone older and just as knowledgeable as Mike to fill in -- namely, awesome coverage reporter Brian David-Marshall. Brian has been around the game from the very start, and if you're lucky he might even relate some of his recent exploits in Japan, including the discovery of Toto, a very special turtle. Ask him about it in the message board of his column!
 
@@ -287,7 +287,7 @@ Here are the two juggernauts' draft 3 decklists:
 
 In round 11 there were three Canadians sitting in the feature match area. Rich Hoaen took down Tsuyoshi Ikeda courtesy of some speedy red/white beats and a [Lava Spike](https://web.archive.org/web/20050131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike), splicing [Glacial Ray](https://web.archive.org/web/20050131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray) for the final few points of damage. Located across the feature match area from those two players was the round 11 Canadian Death Match, featuring Murray "The Mauler" Evans vs. Mark "Scrubby Z" Zajdner. Zajdner mulliganned all three games, but was able to split the first two before Murray's ridiculous blue-red deck bashed him into oblivion with help from [Earthshaker](https://web.archive.org/web/20050131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker) and a bounty of spliced arcane spells.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/b10.jpg)*Is this the Betrayer of Kamigawa?*
+![](https://i.ormos.uk/b6/d9/b6d98a25f3670b2c619ec19f9fda9e494870a0115330e1c1377bcc6f42f1a102.jpg)*Is this the Betrayer of Kamigawa?*
 
 Staying in North America for the moment, Adam Horvath has surfaced as **the** *Betrayer of Kamigawa*. After losing to TOGIT teammate Joshua Ravitz on Day 1, he's dispatched both Ravitz and Jonathan Sonne on Day 2, destroying their chances of making the Top 8 in order to keep his own hopes alive. After putting four players near the top table at 5-1 on Day 1, Team TOGIT has taken some rough beats, with only Horvath and Osyp Lebedowicz still in the running for a final day appearance.
 
@@ -305,7 +305,7 @@ After losing to Masashiro Kuroda in the matchup of juggernauts, Anton Jonsson dr
 
 Murray Evans is a drafting enigma. All weekend his opponents have come back from the draft table saying things like "God, Murray is so bad!" or "I have no idea what he was doing at the table. Does he even have a deck?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/b11.jpg)*Murray Evans drafts like no other.*
+![](https://i.ormos.uk/5c/1a/5c1a6a2c6ebdd17777cce199fc0e99e2a5f49ed0cc8ce5e4e891eda15bc5f20f.jpg)*Murray Evans drafts like no other.*
 
 In three of his four drafts this weekend, the answer has been a resounding "yes" as he 3-0'd each of them (with a forgettable 0-3 implosion mixed in). Curious about exactly why this particular player is throwing people for a loop, I asked Murray for his thoughts on the draft format.
 

@@ -170,7 +170,7 @@ What's in artifacts? [Jade Idol](https://web.archive.org/web/20041021000000/http
 
 ### Top of the Morning
 
-![Sensei's Divining Top](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
+![Sensei's Divining Top](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)
 
 Adrian Sullivan's column [this week](https://web.archive.org/web/20041021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/as37) is about the many uses of [Sensei's Divining Top](https://web.archive.org/web/20041021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). It's a testament to the robustness of this annoying little card (as well as a testament to my luckiness) that he didn't exhaust all of them. I have a Top deck that exploits an additional trick brought to my attention by N.K.S that Adrian didn't use at all. So while it could have looked as though Adrian and I don't communicate about what we'll each be writing about or, worse, that I just copied his ideas, it instead looks as though we cooperatively collaborated so my column dovetails nicely with his. Let's just say that's what happened.
 

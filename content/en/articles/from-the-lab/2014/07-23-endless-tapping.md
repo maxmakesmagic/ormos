@@ -73,7 +73,7 @@ The Costs They are A-Changin'
 
 While refreshing my memory on all of the [convoke cards printed to date](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=+%5Bconvoke%5D), one in particular stood out as potentially abusable: [Sprout Swarm](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm). While convoke may not have Johnny tendencies, buyback certainly does, and I've taken advantage of the mechanic a number of times.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprout%20Swarm)](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout%20Swarm)
+[![](https://i.ormos.uk/63/f2/63f2ebd1e8a8f0b908c9d0edaa32581ec82add4decaa53fcd74a243446477e4c.jpg)](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout%20Swarm)
 
 The best part about [Sprout Swarm](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm) is that it gets progressively easier to cast each turn as you build up an army of tokens. Even in the same turn, it effectively costs one less since you can use the token from the previous [Sprout Swarm](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm) to pay for the next. In fact, that's where the idea for the deck came from. What if we took that aspect of the spell and cranked it up to 11?
 
@@ -153,9 +153,9 @@ Here's the plan: Sacrifice the [Doomed Traveler](https://web.archive.org/web/201
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Martyr%27s%20Cause)](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr%27s%20Cause)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saffi%20Eriksdotter)](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi%20Eriksdotter)
+[![](https://i.ormos.uk/54/be/54be7f3601f6893e4ef5d8d1294f535a7a61d1a43dbb177d33477596fa7d943d.jpg)](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi%20Eriksdotter)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal%20Witness)](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal%20Witness)
+[![](https://i.ormos.uk/5e/28/5e288c7e1c36642158fa8cf3829a70afc300be64482df08ab6820f82bdc545fa.jpg)](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal%20Witness)
 
 Since the combo requires approximately a million pieces to work, I'll toss in a healthy suite of tutors to give you a chance of putting it together. [Buried Alive](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive) is the best choice, as it searches up three of the creatures you need for just three mana. [Gamble](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gamble) is another good option, since many of the cards in the combo can be discarded without repercussion. [Eladamri's Call](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eladamri%27s+Call) is a very cheap way to grab [Eternal Witness](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) or another creature you need, and [Rhystic Tutor](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhystic+Tutor) can grab any card so long as you wait for the opportune moment.
 
@@ -242,9 +242,9 @@ You can also use that one mana to cast [Springleaf Drum](https://web.archive.org
 
 Although a first-turn [Myr Enforcer](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) is a pretty good start, the deck will need a more reliable win condition. [Cranial Plating](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) has been a staple of affinity decks since it was first printed, and it does a fine job here as well, although you'll need to produce actual mana to be able to equip it.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr%20Enforcer)](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr%20Enforcer)
+[![](https://i.ormos.uk/c4/c5/c4c58b328465826a40a5d9664ce8642332788a1b4da57758a6cf3df8a2215759.jpg)](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr%20Enforcer)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial%20Plating)](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial%20Plating)
+[![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial%20Plating)
 
 [Steel Overseer](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) and [Master of Etherium](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium) round out the deck, pumping up all your creatures to make them more effective in combat. [Steel Overseer](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) is better at boosting the team, but [Master of Etherium](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium) give you the additional benefit of a giant creature to attack with.
 

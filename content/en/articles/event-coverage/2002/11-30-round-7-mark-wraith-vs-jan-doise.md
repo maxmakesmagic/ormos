@@ -67,7 +67,7 @@ Mark went beatdown with a turn 3 Baloth and a turn 4 [Genesis](https://web.archi
 
 ### Game 3
 
-![Genesis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis)
+![Genesis](https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg)
 
 A flurry of [Birds of Paradise](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) kicked off game 3 with Mark playing a turn 3 [Genesis](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) and Jan taking the more conservative route with a Wall and a [Birds](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds). Jan then played a turn 4 [Genesis](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) and they traded the next turn with no creatures to actually recur yet. It seemed that whoever drew their Elder first would have a great advantage. Mark drew and cast a [Vampiric Tutor](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) getting a [Living Wish](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish) to tutor up a [Crypt Creeper](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Creeper) instead of just getting an Elder and trying to win the card advantage war. There are good arguments for both options here and we'll just have to wait and see how the Creeper plan works out.
 

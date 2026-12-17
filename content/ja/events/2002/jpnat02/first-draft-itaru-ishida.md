@@ -718,7 +718,7 @@ render_recovery:
 ---
 ### ■Pod
 
-![](http://www.wizards.com/sideboard/images/jpnat02/953.jpg)
+![](https://i.ormos.uk/41/ed/41ed311122f56d6ad93ca2d55ffc808428a9a6c281bb0f9435c82d3b4ad503a0.jpg)
 
 <table><tbody><tr><td> </td>&#10;<td>東野将幸</td>&#10;<td>　山田遥平</td>&#10;<td> </td>&#10;</tr>&#10;<tr><td>笹原靖史</td>&#10;<td> </td>&#10;<td> </td>&#10;<td>中野圭貴</td>&#10;</tr>&#10;<tr><td><b>石田格</b></td>&#10;<td> </td>&#10;<td> </td>&#10;<td>　脇坂祐介</td>&#10;</tr>&#10;<tr><td> </td>&#10;<td>佐藤大</td>&#10;<td>　三津屋和彦</td>&#10;<td> </td>&#10;</tr>&#10;</tbody></table>
 

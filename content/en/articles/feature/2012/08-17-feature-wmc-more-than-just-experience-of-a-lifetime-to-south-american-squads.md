@@ -83,7 +83,7 @@ The trip hasn't been entirely magical for the foursome. Martin Castillo, who has
 
 "It was scary for him," Betschart said, "but funny for us."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/uruguay.jpg)
+![](https://i.ormos.uk/d4/53/d453f8dcac0e5f85d3b7f72cd64d064ab9226c3cd47177063f9c322e5bb02ea4.jpg)
 
 *Team Uruguay easily takes the best dressed title this weekend.* 
 
@@ -115,7 +115,7 @@ That didn't stop the squad from a marathon playtesting session yesterday that st
 
 In that way, it's been a bonding experience for the four players, Navarro said. None of them really knew each other before this weekend, but they've quickly grown together after traveling and staying with one another so far.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/elsalvador.jpg)
+![](https://i.ormos.uk/41/4d/414d37db51fde584a2ff7645c69dbb48b8cfe15511b8cfd3ee0b916ac82cb063.jpg)
 
 *Team El Salvador has quickly bonded over their shared experience at the World *Magic* Cup.* 
 

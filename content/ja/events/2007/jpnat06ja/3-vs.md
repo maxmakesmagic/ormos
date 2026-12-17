@@ -94,7 +94,7 @@ render_recovery:
   - Indrik Stomphowler
   occurrences: 116
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/jpnat06/3_Katayama.jpg">&#10;      </div>&#10;      <div>&#10;        <i>片山 英典</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/dd/32/dd32e3a42e28c0eef50e9bd7aafc1cb4af00e1fa4c1c888d356a1098802d75ed.jpg">&#10;      </div>&#10;      <div>&#10;        <i>片山 英典</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 普段のプレミアイベントでは行われない、3位決定戦。
 
@@ -164,7 +164,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/jpnat06/3_Ishimaru.jpg">&#10;      </div>&#10;      <div>&#10;        <i>石丸 健</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b5/64/b56458d6dad73221f2bcd3574cc30f91a8ca10620a28fdd612d0d143f71ffbfb.jpg">&#10;      </div>&#10;      <div>&#10;        <i>石丸 健</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 奇跡の勝利に俄然意気上がる石丸なのだが、マリガン後の6枚にも苦笑を浮かべる。それでもキープするしかない。石丸の《極楽鳥/Birds of Paradise》に対し、片山は第2ターン《闇の腹心/Dark Confidant》という、先ほどを思わせる順調な滑り出しである。
 
@@ -230,7 +230,7 @@ X=7の大火力と、《炎の印章/Seal of Fire》が石丸を焼いた。
 
 **片山 3-1 石丸** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/jpnat06/NatTeam.jpg">&#10;      </div>&#10;      <div>&#10;        <i>2006年度日本代表、片山 英典</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/4f/ee/4fee1071164ecdb83dc6345f4976eed773e96589ad7510f5e134de04f0d52841.jpg">&#10;      </div>&#10;      <div>&#10;        <i>2006年度日本代表、片山 英典</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 第4ゲーム、沈黙してしまった石丸の初手は、《香杉の源獣》《悪魔火/Demonfire》2枚、そして《迫害/Persecute》2枚に土地2枚だったという。
 

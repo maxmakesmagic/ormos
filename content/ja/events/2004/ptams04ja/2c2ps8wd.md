@@ -317,7 +317,7 @@ render_recovery:
   - Leonin Den-Guard
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm16ja_1.jpg)
+![](https://i.ormos.uk/7c/0c/7c0caa55c76f73a4561b37f25d05bb355eaa05638a15bcc4b4201c5d9dbc21bb.jpg)
 
 栄光の日曜日、世界最高峰の舞台へようこそ。いずれ劣らぬ強豪の中、この舞台まで上り詰めた8人の勇者たち。4つの試合はどれも素晴らしい組み合わせですが、その中でフランスのFarid MeraghniとノルウェーのNicolai Herzogの一戦をお送りします。
 
@@ -356,7 +356,7 @@ Meraghniは何やらジャッジにルールを確認した後、総攻撃で《
 
 その後も膠着は続き、Nicolaiは相手の《真珠の破片》《ヴァルショクの篭手/Vulshok Gauntlets》を壊していくのだが、やはりこのマッチアップにおける《テル＝ジラードの射手》は堅い。
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm16ja_2.jpg)
+![](https://i.ormos.uk/42/cb/42cb0b6ac87841278ee213b6afc78dd7abd163380d4dff305f19f7889ea4d0ad.jpg)
 
 Meraghniは手札に強力なスペルを抱えており、《テル＝ジラードのトロール》には《拘引/Arrest》、《クラーク族の兵卒/Krark-Clan Grunt》の全力アタックには《畏敬の一撃/Awe Strike》、《テル＝ジラードの流刑者/Tel-Jilad Exile》には《魂の閃き/Soul Nova》と、Herzogの動きをいなしていく。
 
@@ -390,7 +390,7 @@ Meraghniも例によって《畏敬の一撃》《魂の閃き》と持っては
 
 しかしその動きは無駄というわけではなかった。《トゲ撃ちゴブリン/Spikeshot Goblin》を出したはいいものの、マナベースが微妙に不足し動きが鈍いHerzog。その間に、Meraghniは《ヴァルショクの篭手》を引き込み、出してあった《レオニンの居衛/Leonin Den-Guard》に装備させ6/6のモンスターを誕生させる。これはいけるか。
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm16ja_3.jpg)
+![](https://i.ormos.uk/a0/72/a072dd149b1ccd067ac939c6214ac0771e9fb5206f24c03b0a0f865e1894a3b3.jpg)
 
 Herzogも苦しい台所事情ながら《氷の干渉器》を間に合わせ、このモンスターに対処していく。こうなってくると、《ヴァルショクの篭手》は重荷になってしまう。  
  そうなると今度はMeraghniが我慢する番になる。極端に大きなクリーチャーはないものの少しずつ追い詰めてくるHerzogに対し、《ヴィリジアンのシャーマン》で《氷の干渉器》を壊すなど、なんとか場を持たせて手札の《生きている蟻塚》に望みをかけようとする。8マナはまだか！

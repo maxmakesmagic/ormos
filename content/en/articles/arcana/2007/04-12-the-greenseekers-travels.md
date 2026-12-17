@@ -75,7 +75,7 @@ In the flavor text of [Firewake Sliver](https://web.archive.org/web/200704120000
 
 In the flavor text of [Evil Eye of Urborg](https://web.archive.org/web/20070412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evil+Eye+of+Urborg), we see Aznaph respond to Edahlis that he wishes they had never left Yavimaya. No green to seek in Urborg, hapless greenseekers—after all, it's the [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth), a "wound in the universe" where Yawgmoth's blood "infects the land with his final curse."
 
-![Needlepeak Spider](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Needlepeak+Spider)
+![Needlepeak Spider](https://i.ormos.uk/ff/25/ff25d30af5a237486e937539d321545eb848aa75a14ba1e7ee60faefa7c8db5f.jpg)
 
 Among other creatures they encounter in their travels, Aznaph and Edahlis run into a type of spider that lives among the eroded, spirelike crags of Dominaria.
 

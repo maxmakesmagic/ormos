@@ -48,7 +48,7 @@ The pressure's off me now… the plan was to go 1-2 in constructed then 6-0 the 
 
 'I've got to work out if John was running the bluff - I saw him playing a green white deck in the hotel yesterday. I'm just playing the most fun deck in the format. Again'
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/hopkins.jpg)*John Hopkins*
+![](https://i.ormos.uk/62/dd/62dddade90321bcafdf456a6f09898b2d008f6f5e66d1ed3a85dd3457f3d148f.jpg)*John Hopkins*
 
 Last year, after grinding into Nationals, Richard Moore went and won Nationals with a white weenie deck he put together only minutes before the tournament. This time he had a good week, having been beaten up by snakes on Magic online, and deciding that it was a lot more fun being the beater than the beatee. 
 
@@ -68,7 +68,7 @@ John was down to just 2 life, and surveyed the board with a sigh. He had a littl
 
 During sideboarding, Richard explained his decision to play snakes. 
 
-![Patagia Viper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patagia+Viper)
+![Patagia Viper](https://i.ormos.uk/4b/32/4b3296e7557dcc718cc17ae5763d00ed0e5cbfd7578a9eed252c852af83aad1b.jpg)
 
 'We actually have pretty similar decks, only my deck is good against yours, while yours is good against Gruul Beats.' Richard had made a bold metagame call - expecting plenty of control, and it would be interesting to see how this would fare for him.
 
@@ -104,7 +104,7 @@ Hopkins was doing better than ever before in the battle to get the most 1/1s in 
 
 When Hopkins went for it with a [Simic Sky Swallower](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower), Richard had a [Voidslime](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidslime) ready. There would be no sky eating today. Meanwhile the slithery beats continued. A [Patagia Viper](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patagia+Viper) and one of the recursed Summons meant that Mooreo's board was almost lethal. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/moore.jpg)*Richard Moore*
+![](https://i.ormos.uk/ef/4c/ef4cb37acb3867174d6e682732e8388a7cf32fdf9ce84ffc6f01fefd2cb53f3b.jpg)*Richard Moore*
 
 Hopkins had a [Wrath of God](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), but in the face of Summons advantage from Moore, it didn't look overly hot. Richard simply played a Sakura Tribe Elder, Summons and a Jitte. Nice Wrath.
 

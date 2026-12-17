@@ -44,7 +44,7 @@ archive_source:
   sha256: f5b6a6f42270bfe9f76628a5cf0787b0cad3fa4c175e7bf392f75131483b5874
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a927.jpg)
+![](https://i.ormos.uk/ef/73/ef73f5fd7d6ac12a3690139644ec08a3884820883a7d020426a6b9b803ab5910.jpg)
 
 Rookie of the Year Leader Masashi Ooiso of Japan is in good shape to put even more distance between him and his rivals. His blue-red deck has given him a 3-0 start to the day. Now he faces none other than The Man himself, Kai Budde. Though he'd describe his green-black deck as "awful" the German Juggernaut has steered it to a 2-1 record. A win here would give him a big leg up to Day 2 and a potential Top 8.
 
@@ -64,7 +64,7 @@ Ooiso 1 – Budde 0
 
 Ooiso had a second-turn [Sparksmith](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) again in the second game, and Budde was not thrilled. He held back on three mana, and answered Ooiso's morph with one of his own. Ooiso showed him [Flamestick Courier](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamestick+Courier) and tried to gun the morph down. Budde was ready with [Vitality Charm](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitality+Charm). Ooiso swung in and Budde was happy to trade.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a926.jpg)
+![](https://i.ormos.uk/4d/7a/4d7a0d1d293ce532052d5cabb24cd527a6809b49180e998d36e41484eda5e2d0.jpg)
 
 He played another morph, quickly shot down by Ooiso who added a [Magma Sliver](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Sliver) to his board. [Needleshot Gourna](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needleshot+Gourna) gave him pause. He swung in with just the Sliver and Budde declined the block. [Synapse Sliver](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Synapse+Sliver) joined his party. Things were getting desperate for the German. He made no play and gave it back.
 
@@ -84,7 +84,7 @@ Ooiso 1 – Budde 1
 
 Ooiso opened the deciding game with [Goblin Taskmaster](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Taskmaster). Budde showed it the door with [Vitality Charm](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitality+Charm) on the next attack, and when no [Sparksmith](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) followed he breathed a sigh of relief. As did Buehler, who was ready to flee the Feature Match area if it showed. They paired off morphs, but the Ooiso spent his fourth turn flipping [Mistform Seaswift](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Seaswift) and serving for three. Budde hit back for two and made a [Wirewood Savage](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a928.jpg)
+![](https://i.ormos.uk/5f/9e/5f9ee38ef9dbb887b7753891f6f9738643809b12a637c9298979ff097f1b55ed.jpg)
 
 Ooiso played his fifth land and considered his options. He chose to hit for three and drop [Glintwing Invoker](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glintwing+Invoker). Budde sent both his creatures. Oosio blocked the morph. Budde let it die, then tapped five to bring out [Noxious Ghoul](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Ghoul), wiping Ooiso's side of the board. Ooiso could only smile and nod.
 

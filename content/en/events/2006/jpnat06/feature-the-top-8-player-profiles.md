@@ -66,7 +66,7 @@ render_recovery:
 ---
 ### Takahiro Suzuki
 
-![](http://www.wizards.com/sideboard/images/jpnat06/T8suzuki.jpg)
+![](https://i.ormos.uk/7d/a4/7da40522318d7e46899921c94aa83fe54092ab5abc46e33e1080e9ce81e598b3.jpg)
 
 **Please tell us about yourself (age, where you live, what you do).**  
  I'm 18 years old. I live in Cyberspace, and I'm a member of the Ghost Council of Orzhova.
@@ -91,7 +91,7 @@ render_recovery:
 
 ### Katsuhiro Mori
 
-![](http://www.wizards.com/sideboard/images/jpnat06/t8mori.jpg)
+![](https://i.ormos.uk/76/d6/76d6f883e3e2b0d55617ae1adf62fa3c34be5557b012519debfd438cef56c356.jpg)
 
 **Please tell us about yourself.**  
  I'm 23-years-old, and I live in Tokyo.
@@ -185,7 +185,7 @@ render_recovery:
 
 ### Ken Ishimaru
 
-![](http://www.wizards.com/sideboard/images/jpnat06/t8ishimaru.jpg)
+![](https://i.ormos.uk/cf/73/cf731d3ac2d227a862597872ca927b10e77829a381e98d89fd7f6bffd7d6b813.jpg)
 
 **Please tell us about yourself.**  
  I'm a 33-year-old company worker from Kumamoto.
@@ -210,7 +210,7 @@ render_recovery:
 
 ### Tomoharu Saitou
 
-![](http://www.wizards.com/sideboard/images/jpnat06/t8saito.jpg)
+![](https://i.ormos.uk/3f/63/3f637fbfd6cca9cadae8f1521a9ef02d035aaaf31d4824d062336f0d6ab02dea.jpg)
 
 **Please tell us about yourself.**  
  I'm 22 years old, and a professional card gamer from Tokyo.
@@ -235,7 +235,7 @@ render_recovery:
 
 ### Shouhei Yamamoto
 
-![](http://www.wizards.com/sideboard/images/jpnat06/t8yamamoto.jpg)
+![](https://i.ormos.uk/a1/2f/a12fe59798f7721196d3804ed195b3868274f8307d53122097aa14eff02d1b38.jpg)
 
 **Please tell us about yourself.**  
  I'm a 23-year-old student from Hiroshima.

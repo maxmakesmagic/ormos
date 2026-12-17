@@ -73,7 +73,7 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg) **EEF**—Ethan Fleischer, *Amonkhet* co-lead designer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_monsjohnson.jpg) **MJJ**—Mons Johnson, *Duel Masters* designer and *Magic* playtester
+![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) **MJJ**—Mons Johnson, *Duel Masters* designer and *Magic* playtester
 
 ![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg) **ID**—Ian Duke, developer
 
@@ -85,7 +85,7 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg) **ELI**—Eli Shiffrin, rules manager
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg) **AP**—Adam Prosak, developer
+![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) **AP**—Adam Prosak, developer
 
 ![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_timaten.jpg) **TJA**—Tim Aten, former editor and seven-day *Jeopardy!* Champion
 
@@ -306,7 +306,7 @@ In case you were wondering, we did realize that this would work with [Ancestral 
 
 **Unburden**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unburden)](https://web.archive.org/web/20170505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburden)
+[![](https://i.ormos.uk/49/be/49be50438afba5b7648ff96783e834fbe88c66a916e0f2573ba50b27d0e34a04.jpg)](https://web.archive.org/web/20170505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburden)
 
 ID: As president of the [Mind Rot](https://web.archive.org/web/20170505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot) fan club, I love this reprint.
 

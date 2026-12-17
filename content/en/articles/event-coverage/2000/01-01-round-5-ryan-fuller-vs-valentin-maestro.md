@@ -44,7 +44,7 @@ archive_source:
   sha256: a66867d5cfed2e5cfd571c6400013e424c2a71ce0401fd482fd7909051c6b88f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/970.jpg)
+![](https://i.ormos.uk/ec/7f/ec7f213f11d817b9dd22ed394d38e64f7191236bb802e8d5a5855eaccbd18553.jpg)
 
 In this feature match, Ryan Fuller, a well-known Canadian player now residing permanently in Holland, took on Valentin Maestro, one of the remaining Spanish players still unbeaten. 
 
@@ -62,7 +62,7 @@ Maestro removed the Urborg Emissary, but was unable to deal with Crosis, which c
 
 **Game Two** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/972.jpg)
+![](https://i.ormos.uk/df/3e/df3ef01618a089f5079b5f1f9fe035d54d5f9a855c798da67b7b3f390483e981.jpg)
 
 Valentin chose to go first for this game, and this time it was Ryan who had to take a mulligan, with a hand full of white cards and only one Swamp and one Island for mana. His six card hand was much more satisfactory however. 
 
@@ -74,7 +74,7 @@ Bizarrely, the Spaniard played Pouncing Kavu without kicker, despite having enou
 
 His entire offense was immediately halted by the 3 / 4 Ertai. Ryan appeared confused by his opponent's rapidly accumulating selection of dubious plays, but with a hand as good as his was at this point - and facing no sort of attack - he seemed to be firmly in control. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/971.jpg)
+![](https://i.ormos.uk/75/be/75be7312ac72c3928d04c2a01ba220d57cc2c69935194e3ce233966b6d042abb.jpg)
 
 A Yavimaya Barbarian did manage to get past the Fuller defenses, bringing him to 17, and he was forced to sacrifice his Samite Pilgrim to prevent Valentin gaining five 1/1s from a Saproling Symbiosis. Ryan's defensive position continued to improve as he played a Prison Barricade. Perhaps he was marking time until he drew a Mountain so that he could get maximum benefit out of Ordered Migration. It was immediately sacrificed, however, to prevent Ertai being Plague Spored. 
 

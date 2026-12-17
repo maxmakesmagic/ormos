@@ -437,7 +437,7 @@ render_recovery:
   - Thermal Blast
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a867.jpg">&#10;        <i>石田格</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/35/02/3502e087bef15c1211fbcbd603b6c4d79eed6a8c7a6b55a769df66068ae6d31f.jpg">&#10;        <i>石田格</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　プロツアー・ロサンゼルスのチャンピオン、Michael Pustilnik との対戦をフューチャーされた石田格。初日のスタンダードを《狩猟場/Hunting Grounds》デッキで 3-3 としてしまっているだけに、なんとか得意のドラフトで巻き返しをはかりたいところだろう。
 
@@ -461,7 +461,7 @@ render_recovery:
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a869.jpg">&#10;        <i>日本勢には「タダナカ」の愛称で親しまれるMichael Pustilnik。生粋のゲーマーだ。</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/57/c0/57c0d8c21289011f91f63ba43a31a1f02dc3a2afdf2711085a7c49fc9a05d86d.jpg">&#10;        <i>日本勢には「タダナカ」の愛称で親しまれるMichael Pustilnik。生粋のゲーマーだ。</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Pustilnik の《飛びかかる虎/Springing Tiger》を石田が《顔なしの解体者/Faceless Butcher》するというスタート。ここで Pusilnk は《のぞき見/Peek》で《はじけるこん棒/Crackling Club》、《秘儀の教示/Arcane Teachings》、《追い返し/Repel》、《集中砲火/Flame Burst》という石田のハンドを確認してから、《ナントゥーコの鎮め役/Nantuko Calmer》を展開した。
 

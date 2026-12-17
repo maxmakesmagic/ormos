@@ -44,7 +44,7 @@ archive_source:
   sha256: 06f79e1872bca74f78a168089f63a5761f1b961116c2c8e9ba9a7b738a8fab86
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/sf1a.jpg)*Dan Clegg*
+![](https://i.ormos.uk/6e/eb/6eeb81df7d29fa370e36ed539c7f39f2c3adeb9aeb5bf7bbea0d2c794109b389.jpg)*Dan Clegg*
 
 Parker came out quickly, using a Visionary to gate in a Silver Drake. Clegg's offense consisted of Thornscape Apprentice and Quirion Sentinel. He added an Amphibious Kavu, which hit twice before the Visionary came online and made attacking a liability.
 
@@ -54,7 +54,7 @@ Things got worse for Clegg when his draw yielded nothing and he had to watch Par
 
 Clegg had white mana early in Game 2, but his draw was slow. He made a Samite Pilgrim while Parker turned a Dream Thrush into a Silver Drake. Clegg didn't have another play. Parker replayed his Thrush and added an unkicked Prison Barricade.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/sf1b.jpg)*Brock Parker*
+![](https://i.ormos.uk/f1/2f/f12f48458a908f826c7ccc6656ded264997cc0a9cb367570e5b56c9599b8ee71.jpg)*Brock Parker*
 
 Clegg hit five mana and played a kicked Sunscape Battlemage, taking down the Drake. Parker's Thrush got him a Swamp, and he used the mana to summon Ertai, the Corrupted. Clegg only had one turn before Parker could dictate which spells he could cast. He made a Serpentine Kavu and hasted it up for four points.
 

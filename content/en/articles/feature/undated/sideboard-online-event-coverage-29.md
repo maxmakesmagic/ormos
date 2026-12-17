@@ -64,7 +64,7 @@ render_recovery: []
 
 **Jacob Dunning vs Jay Elarar**
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/JSS99/images/R1Elarar.jpg)
+![](https://i.ormos.uk/51/7f/517fa37745097127d2cc3ac934fb8894bb2f0c6023bddbfd8dbd92d8a5fbc6f2.jpg)
 
 Dunning is playing a Necro deck complete with some metagame decisions - it uses Black Knight in addition to Skittering Skirge as well as main-deck Persecutes. He is up against some serious opposition this round, facing Jay Elarar - the Canadian player who won the 14 and under JSS division last year.
 

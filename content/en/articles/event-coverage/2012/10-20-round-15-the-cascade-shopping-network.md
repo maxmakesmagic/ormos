@@ -63,7 +63,7 @@ With around 30% of the field playing Jund, it's safe to say there's been a few J
 
 Matthew Costa and Willy Edel have been playing near each other enough this weekend that they know what each other is playing, and they know what they're going to be in for. Both players are 11-3 with two rounds to go, so a loss for either of them would mean watching the Top 8 play without them tomorrow.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r15_costa_edel.jpg)*Matthew Costa and Willy Edel get settled in for a rousing game of cascade chronicles in this Jund mirror match.* 
+![](https://i.ormos.uk/19/33/19333dd157ac231c5ff1f99f52238e4f1f038846beac37d84542fada42e40ec8.jpg)*Matthew Costa and Willy Edel get settled in for a rousing game of cascade chronicles in this Jund mirror match.* 
 
 ### Game 1
 
@@ -75,7 +75,7 @@ Edel finally found his fourth land and used it to buy the hot, new [Bloodbraid E
 
 This looked dicey for Edel from his delicate position on 3 life, but Costa felt that letting the Confidant live would be even more dangerous, and attacked in, letting Edel trade his team for the last of Costa's.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r15_edel.jpg)*Edel's [Bloodbraid Elf](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) comes with plenty of free goodies. Unfortunately, his life total was on a limited time offer.* 
+![](https://i.ormos.uk/01/3f/013fb815ea2b626781bbade178091b2b00b73757aacd22c74babc23d93c77acf.jpg)*Edel's [Bloodbraid Elf](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) comes with plenty of free goodies. Unfortunately, his life total was on a limited time offer.* 
 
 With the board now clear, Edel was able to start attacking back with his [Raging Ravine](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine). He followed it up with a [Kitchen Finks](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) to bring him up to 5 life. Costa found a [Terminate](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) to take out the Ravine, and a [Bloodbraid Elf](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) was waiting on top of his deck, bringing with it a...
 
@@ -109,7 +109,7 @@ Matthew Costa 1, Willy Edel 1
 
 After using [Terminate](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) on Costa's opening [Tarmogoyf](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), Edel tapped out for a [Thrun, the Last Troll](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll). Costa had missed his third land drop the turn before, but tore a fetch land off the top, allowing him to summon [Liliana of the Veil](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) to take care of the Troll, before he could post anything inflammatory on Costa's life total pad, which was already a little tender, thanks to Costa's typical Modern mana base.
 
-![Kitchen Finks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)
+![Kitchen Finks](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)
 
 Edel bounced right back with a [Bloodbraid Elf](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf), brought to you by *Alara Reborn* Inc! The purveyors of fine multi-colored cards. If you call within the next 10 minutes, you'll get a complimentary...
 

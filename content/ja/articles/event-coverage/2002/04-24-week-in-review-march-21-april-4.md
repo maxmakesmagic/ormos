@@ -122,7 +122,7 @@ render_recovery:
 ---
 ### グランプリ－バルセロナ
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPBAR02/917.jpg"><br><i>日の当たる場所に躍り出た Noah Boeken。</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/78/b4/78b470635730e43eec899bbc7daaed30cdcb892202a403086a9a6785b1429711.jpg"><br><i>日の当たる場所に躍り出た Noah Boeken。</i></td></tr></tbody></table>
 
 プロツアー大阪が終わって間もないこともあって、グランプリ常連の多くがグランプリ－バルセロナの参加を見送っていた。 私はアジアへの長旅の準備に追われていたし、Kai は自宅で猫にエサをやってのんびりしていた。 それにもかかわらず、700人を超えるプレイヤーがトーナメントに参加していたのだ。 プレイヤーの多くはスペインとポルトガルからで、フランスや他のヨーロッパ各国から数名のプレイヤーが参加していた。 アメリカからは Ed Fear と Andy Stokinger が参加していたが、2 人とも初日敗退で涙を飲んだ。
 
@@ -138,7 +138,7 @@ Top 8 に入ったフランス勢は、プロツアーではわりと顔の効�
 
 今回トーナメントに参加したのはわずか 240 人。 昨年 9 月のグランプリ－シンガポールは 300 人集まっていたこともあり、かなり期待はずれな人数だった。 香港、台湾、日本からのグランプリ常連プレイヤーの多くが姿を見せず、国際色が見られずさみしかったように感じる。 シンガポールからは自動車で来れる距離ということもあってか、かなりのプレイヤーが参加していた。 実際ランキングの上位を支配していたのは彼らで、Top 8 のうち 4 つまでがシンガポール勢であった。 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPKL02/923.jpg"><br><i>Ding Yuen Leong</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a8/89/a889822bf2645507080d9cd462d979efddee92e960e2c62eda65bc7e7d796766.jpg"><br><i>Ding Yuen Leong</i></td></tr></tbody></table>
 
 チャンピオンとなった Ding Yuen Leong は、シンガポール代表チーム入りを 2 度経験し、昨年のグランプリ－シンガポールでは 3 位になっている。 そのときの Top 8 には、今回準優勝した Chag Chua がいた。 シンガポールの Yujian Zhou、タイの Vee Sirilertvorakul、フィリピンの Edsel Alvarez の 3 人は今回初めての Top 8 を経験した。 名が通っているプレイヤーでは、私と Nick Wong、それに Tobey Tamber が Top 8 入りしている。
 
@@ -213,7 +213,7 @@ Alex は Magic Online の Standard でプレイしていた。 彼の対戦相�
 
 ### 今週の珍プレイ ― Bad Play of the Week
 
-![](http://www.wizards.com/sideboard/images/PTSD02/a551.jpg)
+![](https://i.ormos.uk/fd/68/fd6895d7d9e38f7fa4f2b65477d1aaf5b7714e9be24dd3d78e8aaa0fb33aec25.jpg)
 
 プロツアーサンディエゴチャンピオン Farid Meraghni はプロツアー大阪に参加しなかった。 「ボクのプロポイントはニースマスターズに参加するには十分足りているからね」 そう語っていた。 「ポイントが足りなくて落ちちゃったら、ニースで回復して次のマスターズに参加するから大丈夫だよ。 とにかく、ボクは Constructed が好きじゃないし、大阪までのチケットがとにかく高いから、今回は参加するつもりはないよ」 
 

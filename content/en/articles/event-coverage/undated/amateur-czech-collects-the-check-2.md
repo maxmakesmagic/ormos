@@ -340,7 +340,7 @@ The Legionnaire got some [Pollenbright Wings](https://web.archive.org/web/202106
 
 ## Sunday, Oct 16: 9:21 pm - Quarterfinals: Nikola Vavra vs. Ricard Tudori
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnott05/qf_vavra.jpg)*Nikola Vavra*
+![](https://i.ormos.uk/0f/fe/0ffef3f79417e0bdf646cae8f2ff055a2e4ac3f0b917859e81e2c2f512195a23.jpg)*Nikola Vavra*
 
 This quarterfinals features two relatively unkown players in a Top 8 devoid of big-name players. Ricard, who is from Spain, drafted a Dimir mill deck. Nikola, who is from the Czech Republic, brings a Selesnya/Golgari deck to the table.
 
@@ -461,7 +461,7 @@ Vavra "topdecked" Big Drools and played it. Next turn, Eigner swung with [Civic 
 
 Unsurprisingly, Vavra "topdecked" [Woodwraith Corrupter](https://web.archive.org/web/20210615001206/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodwraith+Corrupter) and played it. Eigner cast [Flight of Fancy](https://web.archive.org/web/20210615001206/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flight+of+Fancy) on his [Civic Wayfinder](https://web.archive.org/web/20210615001206/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder) and attacked for 5 with his two evasion guys. Also, a [Strands of Undeath](https://web.archive.org/web/20210615001206/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strands+of+Undeath) was attached to [Sewerdreg](https://web.archive.org/web/20210615001206/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sewerdreg), maing Vavra discard two lands. Not as spectacular as the last time Strands was played this match.
 
-![Woodwraith Corrupter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodwraith+Corrupter)
+![Woodwraith Corrupter](https://i.ormos.uk/ff/2c/ff2ce551b98029fa2074aa4bae48303d0cc5fbc9e43ddc175c145bad2b0d3a90.jpg)
 
 Now Vavra had to draw a random card, as he ran out of Congregation at Dawn guys. He found [Ivy Dancer](https://web.archive.org/web/20210615001206/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivy+Dancer), played it and swung with his two fatties ([Drooling Groodion](https://web.archive.org/web/20210615001206/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drooling+Groodion) and [Woodwraith Corrupter](https://web.archive.org/web/20210615001206/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodwraith+Corrupter)). Eigner chumped one of them. Vavra then played [Keening Banshee](https://web.archive.org/web/20210615001206/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Banshee) to kill the flying [Civic Wayfinder](https://web.archive.org/web/20210615001206/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder).
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: c4bcd0c8efd90a2f3156750bddb92bc51a051e585649ec621208e58a7ebd5d65
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/208.jpg)**Name:** Paco Llopis  
+![](https://i.ormos.uk/e1/59/e159d9116dcc9afaca5d6d51807dd76731b5983c1f4af2b26ab33bd0ce8e9766.jpg)**Name:** Paco Llopis  
 **Age:** 22  
 **Location:** Valencia, Spain  
 **Occupation:** Student/Audiovisual  

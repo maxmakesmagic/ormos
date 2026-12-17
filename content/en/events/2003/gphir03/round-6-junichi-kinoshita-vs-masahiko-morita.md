@@ -80,7 +80,7 @@ render_recovery:
   - Jackal Pup
   occurrences: 36
 ---
-![](http://www.wizards.com/sideboard/images/gphir03/a978.jpg)
+![](https://i.ormos.uk/20/bb/20bb701729a2e305f76e53de63901e1fea2a97d7ca997315988820e4d1315efc.jpg)
 
 Junichi Kinoshita is one of Japan's rising stars, with two Grand Prix Top 8's to his name as well as a Top 2 at one of Japan's largest events, called The Finals. Today he sits opposite "Mister Second Place" himself, Masahiko Morita. He's more than just a pretty face carried to Grand Prix gold by his teammates on P.S.2. He's looking to add to his string of finals defeats and is playing an unorthodox Blue-Green Tradewind-Opposition deck. Kinoshita is with mono-red beats.
 
@@ -102,7 +102,7 @@ Morita 1 – Kinoshita 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gphir03/a977.jpg)
+![](https://i.ormos.uk/82/91/82915b4f3c65c13f16e9eabe44a78cdc89437d500c65a3bb4eddac6707103a0b.jpg)
 
 Game 3 was not to be a repeat of Game 2. Morita had double Wall of Blossoms to start. Kinoshita got a pair of Sparksmiths on board to cut into the problem, but Morita followed up with Opposition. Kinoshita waited. Morita made a Deranged Hermit.
 

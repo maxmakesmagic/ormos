@@ -89,7 +89,7 @@ render_recovery:
 ---
 Grace has made the trek over from New Zealand to attempt to become the champion of GP Sydney, a title which would go nicely with his current one of New Zealand champion. Varga on the other hand is the current Australian National champion and is looking to make up for a poor showing at worlds. Grace won the roll and elected to draw first.
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/a979.jpg)
+![](https://i.ormos.uk/12/e1/12e1e1408c7e4be16f08bd99b22f955942394808f8c7daf62ae61d904e5d0675.jpg)
 
 ### Game One
 
@@ -105,7 +105,7 @@ Varga sideboarded in a Talisman, an Ancient Den, a Plains and an Arrest for two 
 
 ### Game Two
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/a980.jpg)
+![](https://i.ormos.uk/cf/69/cf697103ae973735c21b690775396c54a03f135577b170f71089bc474c1c7e18.jpg)
 
 Varga was once again forced to play first and Grace parised away his first hand electing to keep his second hand, with a sub-optimal 5 land one spell. Neurok Spy was the first spell of the game from Varga but with no artifacts in play on Grace's side his ability isn't active. A Krark-Clan Grunt from Grace was unwilling to take a hit for the team and he took two damage, staring down a Goblin War Wagon that Varga had cast.
 

@@ -1456,7 +1456,7 @@ Most Extended formats come down to beatdown, control, and dirty combo archetypes
 </div>
 </section>
 
-<figure class="card-frame"><a><img alt="Life From the Loam" src="http://www.wizards.com/global/images/magic/general/Life_From_the_Loam.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Life From the Loam" src="https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg"></a></figure>
 
 Kenji Tsumura's Dredgatog takes the classic Psychatog archetype and adds several layers of intricacy and power. The card Life from the Loam is utterly broken in this deck, combining with Gifts Ungiven, Barren Moor, Tranquil Thicket, and Lonely Sandbar to become an inexorable long game draw engine.
 

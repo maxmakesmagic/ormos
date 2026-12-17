@@ -95,9 +95,9 @@ Now the key to a good Bosh deck is having some big artifacts to toss around. The
 
 [Grim Poppet](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Poppet) has nice, high mana cost at seven. And before it dies, it can throw three -1/-1 counters around however you like, permanently shrinking your opponents' creatures. [Myr Battlesphere](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Battlesphere), [Pentavus](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus), and [Triskelavus](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelavus) can all make some tokens before you sacrifice them, with the latter allowing you to cash those tokens in for damage at any time.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Workhorse)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Workhorse)
+[![](https://i.ormos.uk/d9/95/d995d82af8a7cefb07abd17cce4debf159149add2aa52009ab0b9c0299d0bfa6.jpg)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Workhorse)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim%20Poppet)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim%20Poppet)
+[![](https://i.ormos.uk/9b/81/9b81578689d2302d99e1a16ab0542e03209a17954bb2684d21a67e9fda93af02.jpg)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim%20Poppet)
 
 [Duplicant](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant) doubles as removal and Bosh fodder. You can exile an opposing creature when it enters the battlefield. then fling it at your opponent's face for six damage. With all the ways to make copies of a creature, [Duplicant](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant) can also put quite the stranglehold on your opponents.
 
@@ -111,7 +111,7 @@ Sacrificing expensive stuff gives you a lot of damage through Bosh, but it also 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Feldon%20of%20the%20Third%20Path)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feldon%20of%20the%20Third%20Path)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki,%20Mirror%20Breaker)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki,%20Mirror%20Breaker)
+[![](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki,%20Mirror%20Breaker)
 
 [Mimic Vat](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat) can save the template of one of your creatures and make copies each turn for just three mana. Although it exiles the creature instead of sacrificing it, you can still give the token to Bosh to make sure you don't miss out on a sweet modular trigger.
 
@@ -123,7 +123,7 @@ In addition to making token copies of your artifacts, the deck can also just bri
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prototype%20Portal)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prototype%20Portal)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul%20Foundry)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%20Foundry)
+[![](https://i.ormos.uk/c5/04/c504814585d2456acbb37700ba2bd5fb63c7ac97d4a9dd5aa148cc05fbb1ef5b.jpg)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%20Foundry)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scarecrone)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scarecrone)
 
@@ -143,7 +143,7 @@ If it wasn't obvious by this point, this deck requires an absurd amount of mana 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilded%20Lotus)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded%20Lotus)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana%20Vault)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana%20Vault)
+[![](https://i.ormos.uk/e7/56/e756a7a449b459e2cd352636bf1b0ff04d334afc934871fb880e9a11c1dc45ee.jpg)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana%20Vault)
 
 [Clock of Omens](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clock+of+Omens) can untap any of them using artifacts that don't have tap abilities, if which there are plenty in the deck. It can also tap itself as one of the two artifacts. The Clock also works quite nicely with [Blinkmoth Urn](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Urn), allowing you to prevent anyone else from getting free mana.
 
@@ -153,9 +153,9 @@ Speaking of lands, there are plenty of ways to make those produce more mana in a
 
 [Krark-Clan Ironworks](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks) allows you to sacrifice all your artifacts in preparation for [Scrap Mastery](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrap+Mastery), and can turn the tokens from cards like [Myr Battlesphere](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Battlesphere) into extra mana if you need it. It also has a few ways of giving you infinite mana. [Nim Deathmantle](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Deathmantle) plus [Myr Battlesphere](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Battlesphere), [Pentavus](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus), [Triskelavus](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelavus), or [Workhorse](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Workhorse) can do it. You can also use the [Junk Diver](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Junk+Diver)/[Myr Retriever](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever) loop if you have a [Cloud Key](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Key) to reduce the cost.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gauntlet%20of%20Might)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet%20of%20Might)
+[![](https://i.ormos.uk/33/ac/33ac6082c4a9cd80f96e3be363e05407f638f747304a692901ce774637fe643b.jpg)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet%20of%20Might)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark-Clan%20Ironworks)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan%20Ironworks)
+[![](https://i.ormos.uk/70/58/7058699f9b7e0edf41f5b9e4183b7a757d050d51dd129987bde09b64e133560d.jpg)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan%20Ironworks)
 
 # Notable Exceptions
 
@@ -179,7 +179,7 @@ Card advantage is pretty important in Commander, and although this deck can prod
 
 [Vedalken Orrery](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Orrery) lets you keep your options open until the last second, which can go a long way in a deck that spends as much mana as this one does. You'll often be using all the mana you have, so waiting until just before you untap prevents your opponents from making you regret your decisions. When combined with [Unwinding Clock](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unwinding+Clock), you can fill the battlefield with artifacts alarmingly quickly, casting spells on each opponent's turn.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken%20Orrery)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken%20Orrery)
+[![](https://i.ormos.uk/e6/91/e6914d9fc0a6bf4cc4fa8a6bb91432f0bc49eb91039683d4be703c0e0b3f31ef.jpg)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken%20Orrery)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unwinding%20Clock)](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unwinding%20Clock)
 

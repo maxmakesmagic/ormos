@@ -89,7 +89,7 @@ render_recovery:
   - Strength of Lunacy
   occurrences: 84
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a921.jpg)
+![](https://i.ormos.uk/89/4f/894fb3e1ba5e68d4cd3fba54da6784b117bb23e27108c6ccc8d4105d7c7e3615.jpg)
 
 Bob Maher, Jr has won a Pro Tour and a Grand Prix with multiple Top 8 finishes in a variety of premiere events. But that it is his non-performance over the past six months that has drawn people's attention this weekend. This is Bob's first Pro Tour event since serving a six-month ban from sanctioned play. Many people wondered if he would be up to the challenge. 
 
@@ -132,7 +132,7 @@ Bob finally got his Chainflinger into play and passed the turn. Paul attacked Bo
 
 Bob went to 8 on his next turn as he flashed back Crippling Fatigue and used his Chainflinger to finish off the Aven. He added a Rotting Giant to his side of the board. Paul was happy to make a Devourer and discard a Looter.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a922.jpg)
+![](https://i.ormos.uk/fe/bd/febde77b72ee2a1b49abd319e816e113eb61529214c77b5ca4d2b5df38c69ddb.jpg)
 
 Bob had two turns to live and attacked with everybody, bringing Paul to 11. He played a Gravedigger and picked up a Dusk Imp to serve as a fog next turn. Paul took him down to 4 with the Devourer and played a Wonder. Bob used his Chainflinger to take Paul down to 10.
 
@@ -164,7 +164,7 @@ Josh Ravitz had won both games against Gary Wise in less time than it took Matt 
 
 Both players kept their opening seven and there was actually some play on the first few turns for a change. Paul peeked at the end of Bob's turn and saw Chainflinger, Morgue Theft, Sonic Seizure, Dirty Wererat and three Swamps. 
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a923.jpg)
+![](https://i.ormos.uk/a0/92/a092d6ef77c4f6a283acfadf6bec110ce4bb823ef92dfe6db27dc4496a15f125.jpg)
 
 Paul's Mesmeric Fiend took the Chainflinger and it had a Sonic Seizure EOT—Bob discarded Swamp.
 

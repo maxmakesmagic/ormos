@@ -91,7 +91,7 @@ We begin with 24 of the finest *Magic* players doing battle across seven rounds 
 
 **Four More Title Holders**—It isn't just at Pro Tours where players strut their stuff. Israel's Shahar Shenhar comes to Nice as [the defending World Champion](https://web.archive.org/web/20141201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/welcome). Reid Duke initially made his reputation as a [*Magic Online* Champion](https://web.archive.org/web/20141201000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds11/mocsfinal). Lars Dam is the current [*Magic Online* champion](https://web.archive.org/web/20141201000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/other/03312014/mocchamp), and Sam Black is a Team World Champion from [Memphis in 2008](https://web.archive.org/web/20141201000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds08/welcome).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wc13/trophy.jpg)
+![](https://i.ormos.uk/0d/e8/0de8e154898dc8ee8a741d38e19fc91749f9964f74b67964f383daac5570d6c6.jpg)
 
 *Defending World Champion, Shahar Shenhar*
 
@@ -167,7 +167,7 @@ Seeding Matters.
 
 Each team in the pool plays each other team once, for a total of three rounds. At the end of the three rounds, the top two teams will advance to the Top 16. How do we split teams on the same record, say, 2–1 (two wins and one loss)? By seeding. Any time there are two teams on the same record, the higher seed holds the tiebreak. What that means in practical terms is that it is an *enormous* deal if you can finish in the Top 16 on Friday. This guarantees you one of the top two seeds for Saturday morning, and *that* guarantees that a 2–1 record will be enough to get you into the Top 16. (Even in a three-way 2–1 split in a group, as the number two seed in the pool there's bound to be at least one team with a lower seeding than you in that three-way tie, and they'd be the ones to miss out, not you.)
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/trophy.jpg)
+![](https://i.ormos.uk/b2/e5/b2e5162ba7749597f2735e481b3530767d109de05f108fdca83cdb90a4ededca.jpg)
 
 *2013’s World Magic Cup Champions, France!*
 

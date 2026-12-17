@@ -99,7 +99,7 @@ render_recovery:
   - Pitchstone Wall
   occurrences: 45
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a143d1tsang.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Terry Tsang</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e9/4f/e94fb7ed32db10519c521d82f5055a1bae1a87ae8cd4a170ae2e9f341cf09ccf.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Terry Tsang</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Terry's opening pack contained just a couple of great picks, but the standouts were Aether Burst, Aven Windreader, and Wild Mongrel. Tsang took the Mongrel and ran with it, following the hound up with a Rabid Elephant, Werebear, Firebolt, and another Werebear in the first pack.
 

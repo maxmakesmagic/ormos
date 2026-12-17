@@ -63,7 +63,7 @@ render_recovery: []
 ---
 ### David Williams vs. Tomomi Otsuka
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/855.jpg)
+![](https://i.ormos.uk/8f/e2/8fe214356f0d2ce930778142a1517f0408f8aaf075500bd04b4f08b4078816c7.jpg)
 
 To start the Finals, head judge Takashi Aida introduced each of the six competitors to applause from the crowd. It was a little muted as David Williams had stepped away from the table to freshen up, and everybody was waiting. He got a big, if somewhat sarcastic, round of applause when he showed up and things could finally start.
 
@@ -83,7 +83,7 @@ Otsuka leads, 1-0
 
 A fourth-turn [Lobotomy](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lobotomy) by Williams pulled a [Trench Wurm](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trench+Wurm) and showed him a hand with Swamp, [Scorching Lava](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorching+Lava), [Agonizing Demise](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agonizing+Demise), and [Nightscape Apprentice](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Apprentice). Williams took his time going through Otsuka's deck, preparing himself for what she might bring at him.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/857.jpg)
+![](https://i.ormos.uk/4e/aa/4eaa89160583a6cbc994016d4e53f94641cd4b92eb018c3dc458547090c173d1.jpg)
 
 Otsuka held onto a handful of removal spells ([Terminate](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate), [Scorching Lava](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorching+Lava), [Agonizing Demise](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agonizing+Demise)) for as long as possible while Williams attacked her with a Bloodstock and a Reaper. On Otsuka's side were a [Nightscape Apprentice](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Apprentice), [Slingshot Goblin](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slingshot+Goblin), [Morgue Toad](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morgue+Toad), and a [Phyrexian Bloodstock](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Bloodstock) of her own.
 

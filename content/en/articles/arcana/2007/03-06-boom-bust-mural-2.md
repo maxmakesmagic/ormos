@@ -63,7 +63,7 @@ render_recovery: []
 ---
 S[plit cards](https://web.archive.org/web/20070306000000/http://ww2.wizards.com/gatherer/index.aspx?term=//&Field_Name=on&setfilter=All%20sets) debuted in *Invasion*. In most split cards, the mini-cards on each side do something quite different from each other, so their illustrations are correspondingly unrelated.
 
-<table><tbody><tr><td>&#10;							<div><div><img alt="Fire // Ice" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fire+%2F%2F+Ice"></div></div>&#10;						</td><td>&#10;							<div><div><img alt="Crime // Punishment" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Crime+%2F%2F+Punishment"></div></div>&#10;						</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;							<div><div><img alt="Fire // Ice" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fire+%2F%2F+Ice"></div></div>&#10;						</td><td>&#10;							<div><div><img alt="Crime // Punishment" src="https://i.ormos.uk/ff/43/ff43b5555cd2250f51d92634c3765ddb07a3e10d4d85a90e909a57aae8696417.jpg"></div></div>&#10;						</td></tr></tbody></table>
 
 This held true for two of *Planar Chaos*’s “vertical cycle” of red split cards: the common Dead // Gone and the uncommon Rough // Tumble. For the rare, however, things were a bit different. 
 

@@ -57,7 +57,7 @@ Both players are piloting Naya-colored decks with [Wild Nacatl](https://web.arch
 
 De Jesus Freitas is playing slower, but more powerful, threats such as [Voice of Resurgence](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence), [Tarmogoyf](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Knight of the Reliquary](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary), while Alejandro has the more aggressive approach as characterized by his creature choices of [Goblin Guide](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide), [Monastery Swiftspear](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) and [Eidolon of the Great Revel](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Nacatl)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)
 

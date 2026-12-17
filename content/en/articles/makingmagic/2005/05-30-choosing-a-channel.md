@@ -154,7 +154,7 @@ As I've mentioned many times, I talk a lot about the designs I do not out of an 
 
 As I write this column it is Thursday, May 12th. I'm going to be out of the office next week (last week for you) running [the **Magic** Invitational](/en/events/2005/mi05/soh-rides-online-skills-to-victory) and thus I had to write my article for two weeks away (this week for all of you) before I left for Los Angeles. I wrote next week's column (which you might like to think of as last week's column – isn't this fun?) last night. Now, normally I have a week's respite between columns but traveling (which is something I've cut way back on – a side effect of having three kids) causes a little extra work before you leave (or sometimes when you return). Anyway, I had decided to write this week's article about the channel mechanic. I thought it was a neat mechanic. (If you haven't seen it, here's a quick peek)
 
-<figure class="card-frame"><a><img alt="Jiwari, The Earth Aflame" src="http://www.wizards.com/global/images/magic/general/Jiwari_The_Earth_Aflame.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Jiwari, The Earth Aflame" src="https://i.ormos.uk/cb/ea/cbea91dea10afe2b24d09e9cd32714717d1d53f0c33611c358e8e9785f9e5f0f.jpg"></a></figure>
 
   
   

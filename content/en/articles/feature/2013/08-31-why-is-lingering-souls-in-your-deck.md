@@ -65,7 +65,7 @@ During the Ironroot Challenge, The Wizard wandered the floor and asked the compe
 
 In between the 2nd, and 3rd round – The Wizard found Sam Stoddard and asked him to explain why [Lingering Souls](https://web.archive.org/web/20130831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) was included in his [Angelic Accord](https://web.archive.org/web/20130831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Accord) + [Strionic Resonator](https://web.archive.org/web/20130831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strionic+Resonator) deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup13/interrogation.jpg)  
+![](https://i.ormos.uk/3a/38/3a388d76f937436b7051cb06977323a8059748f3c6f3d7bf7c7b399c7d54e282.jpg)  
 *The Wizard Interrogating Sam Stoddard* 
 
 > Sam Stoddard: "Well, do you know [Bogbrew Witch](https://web.archive.org/web/20130831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogbrew+Witch)?"  

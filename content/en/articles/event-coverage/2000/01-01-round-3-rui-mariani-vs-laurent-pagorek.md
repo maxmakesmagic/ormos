@@ -44,7 +44,7 @@ archive_source:
   sha256: 2d40f18d41acdc9569624327eae2b828e9fdd3f8af90aae5376e8b2f2d256646
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/963.jpg)*Rui Mariani*
+![](https://i.ormos.uk/c4/14/c41479556a9cfc05251c1591c8895758bafddcac1352172fa577347d17c8b77d.jpg)*Rui Mariani*
 
 Two old-timers crossed paths in this third round feature match. Rui Mariani is one of Portugal's most famous players, mostly known for his Pro Tour Rome Top 32 and several Grand Prix Top 8s. Laurent is a perennial French player who most would recognize since he has attended almost every European Grand Prix.
 

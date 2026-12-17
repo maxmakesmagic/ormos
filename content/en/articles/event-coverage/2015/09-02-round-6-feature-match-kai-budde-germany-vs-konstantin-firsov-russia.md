@@ -66,7 +66,7 @@ Budde 0 - Firsov 1
 
 The second game brought more creature and removal action. Budde chose to have Firsov play first in the second game, and the Russian kept a hand with four lands, a Morgue Toad, a Nightscape Familiar and a Volcanic Imp. He got a pretty fast start, playing a second turn Nightscape Familiar and a third turn Morgue Toad. His Volcanic Imp was Excluded though, and then Budde played a Tower Drake. Needless to say though, Firsov had a removal spell, and he Sparked the Drake. Budde then played a Sea Snidd, and Firsov cast a Hunting Drake.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/959.jpg)*Konstantin Firsov vs. Kai Budde*
+![](https://i.ormos.uk/b1/aa/b1aafaf6e7d961be685dcb17913a2bfba48d80d5c59f0d568bbeded7e48f5c1c.jpg)*Konstantin Firsov vs. Kai Budde*
 
 During his next turn, Firsov attacked with his Familiar, the Toad and the Drake. Budde blocked the Toad with his Snidd, but Firsov had a trick up his sleeve -he put damage on the stack, then he sacrificed the Toad to get mana to Zap the Snidd. Budde had a trick too though. He Repulsed the Hunting Drake, and then he cast Bog Down with kicker, emptying Firsov's hand.
 
@@ -86,7 +86,7 @@ Konstantin let Kai play first in the third duel, but both players got really slo
 
 Firsov's answer to the Djinn was to play his 4/2 flying, first-striking Tek, but Budde wasn't worried. First, he cast Bog Down with kicker, taking two swamps and a Hunting Drake from Firsov's hand. Then he played Flametongue Kavu and killed Tek before sending his Djinn over.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/961.jpg)*Kai Budde*
+![](https://i.ormos.uk/ae/ce/aece20e6e603114c9dd1ce94284af745a0c1dce235e234c5ba6538eaf0bc4ce6.jpg)*Kai Budde*
 
 The Djinn died during Firsov's next upkeep after a Spark hit it in the head. Then, the Flametongue Kavu died when it got blocked by the Plague Spitter. Then, Konstantin got out a Duskwalker with kicker, and he started attacking.
 

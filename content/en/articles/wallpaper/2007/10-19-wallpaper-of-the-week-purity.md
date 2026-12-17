@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Warren Mahy's **[Purity](https://web.archive.org/web/20071019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purity)** from the *Lorwyn* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1444_pic1_en.jpg)
+![](https://i.ormos.uk/a1/32/a132f0df018664a7a49807d02859759f914f59ba57a9db1722e4b440941de9f8.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Purity_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Purity_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Purity_800x600.jpg)
 
-![Purity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Purity)
+![Purity](https://i.ormos.uk/1e/f3/1ef35d0332ff97004350a01c423200e84d01dbe10d8708f74f743f9897f8f54a.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20071019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

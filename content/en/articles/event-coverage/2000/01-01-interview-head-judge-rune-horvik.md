@@ -44,7 +44,7 @@ archive_source:
   sha256: 2577b34859f19bcc726af665c2befcfbad91d125d74a745e9054246e72857b79
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a932.jpg)
+![](https://i.ormos.uk/d7/e6/d7e62630bc7f0e305daa35149c93692a9a451b38448f8a661ad9a9c460932f20.jpg)
 
 Chris Zantides, ex-Sydney resident and ex-Australian Organized Play manager, was penciled in as head judge for Grand Prix Brisbane. Unfortunately Zantides's new job at Wizards of the Coast, helping to stop the spread of cheaters and fight for the common good of all honest magic players in the world, had kept him too busy to take the long flight down to Australia from Seattle. Instead, 26 year old Rune Horvik, from Oslo, Norway, a level three judge, was lucky enough to be called up to be the number one judge at the Grand Prix, and at the same time enjoy the great weather Brisbane had to offer.
 
@@ -52,7 +52,7 @@ One of the most common questions players ask of judges, besides rulings during p
 
 So was Rune a player before he became a judge? "I considered myself to be a medium player. I liked to travel around to play in events, but I don't have any outstanding results" commented Rune. Rune's is most proud of his performance at GP Birmingham, where he nearly made day two, placing 66th. He also mentions a couple of PTQ top 8s as significant achievements in his career as a Magic player.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a931.jpg)
+![](https://i.ormos.uk/70/92/709299a83bdfa28a7f6358b8c61afcdacee9f4df1246ca4352e7d3390b2af642.jpg)
 
 However when Rune was asked why he decided to become a judge you realize how important he is to Oslo Magic and how self sacrificing a person he is "There weren't any other judges in the area, so I decided to become one. Without judges you don't have a competitive magic scene, so someone had to step up and move from player to organizer and judge". What keeps Rune motivated? Well as a level three judge he is one of the top judges, however Rune believes there should be more level fours "I am trying for level four. There is a need for levels fours so they can help make more level threes". You have to wonder though, as really there are very few extra perks for judges at higher levels. "No, there aren't a lot (perks). I get more support to get more work. But I enjoy the work, so it's not a bad thing".
 

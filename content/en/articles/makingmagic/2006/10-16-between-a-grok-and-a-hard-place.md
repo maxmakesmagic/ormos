@@ -171,7 +171,7 @@ So how does a designer make a card feel like one thing? By grouping the items on
 > 
 > **Flavor** – Another reason that [Vicious Hunger](https://web.archive.org/web/20061016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vicious+Hunger) and [Sift](https://web.archive.org/web/20061016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sift) work is that the overall flavor of the cards from the name to the art to the flavor text reinforces what the card is about. This is where card concepting becomes so important. If you want your direct damage and healing effects to feel linked, you have to create a feel for the card that interlinks the two.
 
-![Truth_or_Tale](http://www.wizards.com/magic/images/cardart/TSP/Truth_or_Tale.jpg%0A%09%09%09)
+![Truth_or_Tale](https://i.ormos.uk/17/6b/176b5eeb79973b509392a21476dd973333c9574b4c63563b6939fef83ad4fc27.jpg)
 
 ![Truth_or_Tale](https://i.ormos.uk/17/6b/176b5eeb79973b509392a21476dd973333c9574b4c63563b6939fef83ad4fc27.jpg)
 

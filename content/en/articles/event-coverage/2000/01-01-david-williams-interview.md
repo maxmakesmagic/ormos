@@ -44,7 +44,7 @@ archive_source:
   sha256: 95b70961dd4dabafabc42a5c93d9389ae7f83a103a52f8c06f8aad37b1822933
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/909.jpg)*David Williams*
+![](https://i.ormos.uk/d2/aa/d2aa01afaf5f1fa6984d51b0d255f68eaa6266834757e183130ef4495bac5e77.jpg)*David Williams*
 
 When I sat down to watch David Williams's first round match against Tom Swan, I thought I had him all figured out. Brilliant, arrogant and competitive, I expected the interview following the match to be one of the toughest I'd ever have to write. I was wrong.
 

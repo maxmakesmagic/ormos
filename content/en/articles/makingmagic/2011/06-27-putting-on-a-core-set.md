@@ -91,7 +91,7 @@ As Head Designer I tend to be on the vast majority of design teams. Other than *
 
 **Mark Globus (lead)**
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_MarkGlobus.jpg)
+![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)
 
 One of my favorite stats from 2011 is this. Every design in 2011 (all five of them) was lead by a Ken or a Mark. Ken Nagle led the design of *New Phyrexia* and ***Magic: The Gathering** Commander*. (More on him below.) Mark Gottlieb led the design of *Mirrodin Besieged*. I led the design of *Innistrad*. (Must resist... desire to give away... amazing details...) ***Magic** 2012* was lead by the third and final Mark: Mark Globus.
 
@@ -117,7 +117,7 @@ Doug delivered yet again for ***Magic** 2012*, so much so that there just might 
 
 **Aaron Forsythe**
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_AaronForsythe.jpg)
+![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)
 
 Aaron has done so many good things for **Magic**. (For those who somehow aren't in the loop, Aaron is the current director of **Magic** Ramp;D, a.k.a. my boss) If I was forced to pick the one that I feel is his greatest contribution, I would say ***Magic** 2010*. Aaron revolutionized the core set and turned it from being an afterthought to being something that drove **Magic** into its current form. It brought back a **Magic** that had drifted away since *Alpha* and reinvigorated the brand.
 
@@ -127,7 +127,7 @@ Aaron + core set = amazing, so the success of his involvement on this team reall
 
 **Ken Nagle**
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_KenNagle.jpg)
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)
 
 Recently Brian Tinsman left Wizards to pursue his passion for game design elsewhere. The day after he left, I realized that, save for myself, Ken had become my most senior designer. How did that happen? How did the scrappy GDS candidate end up as a premier **Magic** designer? (You have to now imagine the song "Sunrise, Sunset" from *Fiddler on the Roof* playing as a montage of images of Ken doing design work flash by.)
 
@@ -230,4 +230,4 @@ Until then, may you answer the following question: where can I play ***Magic** 2
 
 ![](https://i.ormos.uk/8b/b1/8bb1514434d03f5c7657795e0f85266b424dfa24a81d5b70be739ff057ea3e58.png)![](https://i.ormos.uk/1c/81/1c8195ce1a8b449975fa1ac645d73f0ae8e0c2a000a3357f7170096e8a0dd9b7.png)![](https://i.ormos.uk/0f/9a/0f9a62031a3329cc4f623c962ef9df551170ecf0d634d5fa017a34f8d18d493e.png)
 
-![](http://wizards.com//mtg/images/daily/features/Banner_M12_ArticleFooter_PRE_top_ver1.jpg)[![](http://wizards.com//mtg/images/daily/features/Banner_M12_ArticleFooter_PRE_button_StaticX.jpg)](https://web.archive.org/web/20110627000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2012)![](http://wizards.com//mtg/images/daily/features/Banner_M12_ArticleFooter_PRE_BottomRight_ver1.jpg)
+![](https://i.ormos.uk/cc/cc/cccce6b3683fe3bde7c46d0ab1e2d6fa162a7e998c4245eb688e959249256b51.jpg)[![](https://i.ormos.uk/26/e4/26e4ca8a1e0cc0e62ca5c18f66b78475a9e79b1a1d54da8c6de3e4aa1c95ce7e.jpg)](https://web.archive.org/web/20110627000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2012)![](https://i.ormos.uk/af/c5/afc5929347498c2c2e6a1e3b3236214a90ebdb91fe40fb935c9d0b84b876d133.jpg)

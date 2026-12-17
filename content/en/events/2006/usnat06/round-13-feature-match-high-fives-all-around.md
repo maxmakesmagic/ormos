@@ -53,7 +53,7 @@ Regular readers of The Week That Was may remember Conrad from my Regionals wrap-
 
 Conrad downplayed the achievement but Ant was leery. "I don't know…It is pretty impressive. I made Top 8 of Regionals maybe once in my life."
 
-![](https://www.wizards.com/sideboard/images/usnat06/Comic1_DeRosa.jpg)
+![](https://i.ormos.uk/6b/26/6b26270eb443c75868657a5a4f357993cbf760dd46132381577a0feda0292c6d.jpg)
 
 ### Game 1
 
@@ -87,7 +87,7 @@ De Rosa passed his next turn with no play and fell to 12 solely on the wings of 
 
 He untapped into Jitte, which drew a "wow" from Conrad as well as Remand. Ant replayed the equipment but did not have the mana to equip. He equipped the following turn and Conrad had to double block the Watchwolf. Ant killed the Ape and got two tokens on Jitte. Ant fumbled for change for the two counters but Conrad simplified matters for him: "Just kill my elf and you will only need one." De Rosa obliged him.
 
-![](https://www.wizards.com/sideboard/images/usnat06/Comic2_Kolos.jpg)
+![](https://i.ormos.uk/a2/2e/a22e57d6276db344df90c460973ab601f768402563c3b5694868db172aeae65d.jpg)
 
 Congregation at Dawn was Mana Leaked at the end of Conrad's next turn. It didn't matter as De Rosa was already holding the Yosei. When he played it, Conrad high-fived the confused Champ.
 
@@ -127,7 +127,7 @@ Conrad obliged.
 
 "Worse," grimaced Conrad, pushing his glasses up the bridge of his nose. "An economist."
 
-![](https://www.wizards.com/sideboard/images/usnat06/Comic3_DeRosa.jpg)
+![](https://i.ormos.uk/f0/d1/f0d167b6431b090f8aea6ffce01055c882893333cf3e937067babbe0c74ca34a.jpg)
 
 Ant led off with Llanowar Elf while Conrad took two from Breeding Pool, showing/bluffing Spell Snare. Ant eyed him for a read but decided to avoid the issue and summoned Wood Elves. He got another high-five from Conrad.
 

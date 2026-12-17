@@ -86,7 +86,7 @@ Upon hearing Gerry's name, Williams flashed a smile of his own. "You must be a F
 **Game 1**  
  
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r1_scheel.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brandon Scheel isn't playing Faeries.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/43/f7/43f76d025db2ccdaad58e33568e274fae876f3462454aa503eb0379c44801e4a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brandon Scheel isn't playing Faeries.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
  Brandon Scheel showed early on in the match that Williams' read was off with a turn-two Wall of Roots, powered by a Reflecting Pool and Grove of the Burnwillows. The Wall stopped Williams's Llanowar Elves in its tracks until he decided to Terror it on the following turn. Now that the path was clear, Williams added to his army with a pumped-up Tarmogoyf.
@@ -103,7 +103,7 @@ Williams started out of the gates in fast fashion again, this time making a Llan
 
 When Williams attempted a Chameleon Colossus on the following turn, Scheel Time Walked him with a Venser, Shaper Savant. Scheel then untapped and dropped a Reveillark into play. Now it seemed it was he who was on the offensive. Williams wasn't having any of that, though, and used a Profane Command to kill the 'Lark before it could do anything dumb, getting back his Tarmogoyf in the process.  
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/usnat08/r1_williams.jpg"></div><div><i>David Williams isn't playing Mono-Red.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/57/2d/572d0ac960326b17c6e92b50d9e33ce89393911c1dcf37b339cb06ac0253bd95.jpg"></div><div><i>David Williams isn't playing Mono-Red.</i></div></td></tr></tbody></table>
 
 With Williams again gaining the offensive upper hand, Scheel was forced to wipe the board with a second Firespout. His deck is incredibly well-suited to recovering after a wipe of the board, since all it really takes is a Reveillark or Body Double to get the ball rolling. Apparently, Williams's deck was well-suited to recovering after a Firespout, too, since he just played a Wren's Run Vanquisher and a Tarmogoyf to replace the creatures he had just lost. Scheel, as has become the theme so far this game, just untapped and played a *third*Firespout to clear the board yet again.
 

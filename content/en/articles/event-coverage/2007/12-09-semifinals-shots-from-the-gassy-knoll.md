@@ -168,7 +168,7 @@ Chapin 2, Nassif 2
 
 [.](https://www.youtube.com/watch?v=CmB0nlpz_2Y)
 
-[![](https://media.magic.wizards.com/image_legacy_migration//vi/CmB0nlpz_2Y/0.jpg)](#)
+[![](https://i.ormos.uk/a1/c7/a1c7d9d3cfc3d3d535e9c4d6e4b5ec7e89618b94f8dc311ec997b3f65756d79e.jpg)](#)
 
 ### Game 5
 

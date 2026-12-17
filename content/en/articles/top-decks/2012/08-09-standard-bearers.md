@@ -472,7 +472,7 @@ Although the aforementioned Charles Gindy ended up winning [Pro Tour Hollywood](
 
 Personally, I found the card [Mistbind Clique](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) extremely frustrating, especially in concert with [Bitterblossom](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom). [Mistbind Clique](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) made it difficult to play a decent game of **Magic**, and although R&D tried to give players tools like [Jund Charm](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+Charm) and [Volcanic Fallout](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Fallout) to defend themselves from the little Fae, the tribal stamp on [Bitterblossom](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) made it almost impossible to play around the Clique.
 
-<table><tbody><tr><td><div><div><img alt="Mistbind Clique" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mistbind+Clique"></div></div></td><td><div><div><img alt="Bitterblossom" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bitterblossom"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Mistbind Clique" src="https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg"></div></div></td><td><div><div><img alt="Bitterblossom" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bitterblossom"></div></div></td></tr></tbody></table>
 
 **Why People Hated Faeries:**
 
@@ -555,7 +555,7 @@ When [Tooth and Nail](https://web.archive.org/web/20120809000000/https://gathere
 
 Soh's version was one of the first to play a semi-transformational sideboard. If an opponent were gearing to anti-combo [Tooth and Nail](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) itself (or attack the Tron on the table) he or she would be sorely against the wall fighting [Iwamori of the Open Fist](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iwamori+of+the+Open+Fist) and [Troll Ascetic](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic). This deck could down-shift to a midrange green control.
 
-<table><tbody><tr><td><div><div><img alt="Sakura-Tribe Elder" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sakura-Tribe+Elder"></div></div></td><td><div><div><img alt="Sylvan Scrying" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sylvan+Scrying"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Sakura-Tribe Elder" src="https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg"></div></div></td><td><div><div><img alt="Sylvan Scrying" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sylvan+Scrying"></div></div></td></tr></tbody></table>
 
 **Why People Hated Tooth and Nail:**
 
@@ -634,7 +634,7 @@ And it's not like it was short of card quality. Every single kind of artifact la
 
 [Arcbound Ravager](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), [Disciple of the Vault](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault), and Æther [Vial](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vial) were all banned in some format or other. I'd have named [Skullclamp](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp), too... but by the time Hall of Famer Kamiel was fielding this deck, that card had *already* been banned!
 
-<table><tbody><tr><td><div><div><img alt="Disciple of the Vault" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Disciple+of+the+Vault"></div></div></td><td><div><div><img alt="Arcbound Ravager" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Arcbound+Ravager"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Disciple of the Vault" src="https://i.ormos.uk/67/ab/67ab66e332d265eb9cbd11644914bae0d358752d2fafeb292e93fcd3ce9ecb7f.jpg"></div></div></td><td><div><div><img alt="Arcbound Ravager" src="https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg"></div></div></td></tr></tbody></table>
 
 **Why People Hated Ravager Affinity:**
 
@@ -715,7 +715,7 @@ Nine mana, [Upheaval](https://web.archive.org/web/20120809000000/https://gathere
 
 [Psychatog](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) just played to get to this position with all its card drawing, then executed. The deck had plenty of counterspells and removal to get it there.
 
-<table><tbody><tr><td><div><div><img alt="Upheaval" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Upheaval"></div></div></td><td><div><div><img alt="Psychatog" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Psychatog"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></div></div></td><td><div><div><img alt="Psychatog" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Psychatog"></div></div></td></tr></tbody></table>
 
 **Why People Hated Psychatog:**
 
@@ -804,7 +804,7 @@ Turn-one [Birds of Paradise](https://web.archive.org/web/20120809000000/https://
 
 [Fires of Yavimaya](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fires+of+Yavimaya) gave [Blastoderm](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm)—for the first time—a way to deal 20 damage by itself.
 
-<table><tbody><tr><td><div><div><img alt="Fires of Yavimaya" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fires+of+Yavimaya"></div></div></td><td><div><div><img alt="Blastoderm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blastoderm"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Fires of Yavimaya" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fires+of+Yavimaya"></div></div></td><td><div><div><img alt="Blastoderm" src="https://i.ormos.uk/0a/37/0a375641b71d42f2fb82ca97edefcaf902083f523378ce3f199dbc2921403867.jpg"></div></div></td></tr></tbody></table>
 
 **Why People Hated Fires:**
 
@@ -896,7 +896,7 @@ What turn, you ask?
 
 *One.*
 
-<table><tbody><tr><td><div><div><img alt="Tolarian Academy" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tolarian+Academy"></div></div></td><td><div><div><img alt="Time Spiral" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Time+Spiral"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Tolarian Academy" src="https://i.ormos.uk/13/61/1361ba4eb1011f6790b227560f8a78ccd090d23a440170f425f6c0834a253395.jpg"></div></div></td><td><div><div><img alt="Time Spiral" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Time+Spiral"></div></div></td></tr></tbody></table>
 
 **Why People Hated Academy:**
 
@@ -965,7 +965,7 @@ Turn one! (as above)
 
 Deadguy Red was the predecessor to Red Deck Wins... but could [Fireblast](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast) you to death on turn four.
 
-<table><tbody><tr><td><div><div><img alt="Ball Lightning" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ball+Lightning"></div></div></td><td><div><div><img alt="Fireblast" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fireblast"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Ball Lightning" src="https://i.ormos.uk/6f/36/6f368c542dab242a49ebb6f6cd35ab0a911284a9a51f901662c4eb82793038e8.jpg"></div></div></td><td><div><div><img alt="Fireblast" src="https://i.ormos.uk/26/f5/26f5d045ae87182a1c16b69a80422abb33e07938f430804657dd2f78260aaba0.jpg"></div></div></td></tr></tbody></table>
 
 **Why People Hated Deadguy Red:**
 
@@ -1127,7 +1127,7 @@ Quite simply, [Necropotence](https://web.archive.org/web/20120809000000/https://
 
 ...they had the greatest card-drawing engine of all time to fall back on.
 
-<table><tbody><tr><td><div><div><img alt="Necropotence" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Necropotence"></div></div></td><td><div><div><img alt="Hymn to Tourach" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hymn+to+Tourach"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Necropotence" src="https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg"></div></div></td><td><div><div><img alt="Hymn to Tourach" src="https://i.ormos.uk/98/15/981550afb15b8fe3af4121676c4ed91026374e3503c4e5c742600ada6df88dc1.jpg"></div></div></td></tr></tbody></table>
 
 **Why People Hated Necro:**
 

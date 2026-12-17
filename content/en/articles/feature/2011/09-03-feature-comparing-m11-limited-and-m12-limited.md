@@ -65,11 +65,11 @@ Over the past several years, core set Limited formats have been getting a lot of
 
 When core set Limited began gaining a bigger and bigger presence at every stage of the game, there were some skeptics. After all, one of the things that makes Limited so interesting is that you find yourself playing completely different formats from year to year... and if core set Limited formats are basically rehashes of older core sets, won't it just feel like you're drafting the same set you were drafting a year ago?
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/line_upper.png)
+![](https://i.ormos.uk/52/c7/52c75ef6e8f1b9aa20237fcd7666103561b3abcee1b2b08fb0fbbc0ff175feed.png)
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/616_logo_kgmak10bnx.jpg)
+![](https://i.ormos.uk/fe/18/fe182b2df35303adf5a2d3b4f5d1a7156bd36a705dd2258e5ba33973af885297.jpg)
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/line_lower.png)
+![](https://i.ormos.uk/57/7b/577b14cb673dfadd42109c974342e63d2c3698cac7b7090b2218b5f0bcbda6b0.png)
 
 While core sets do share a lot of cards with one another, each core set format since *Magic 2010* has had a very distinct feel to it—to the point where even a completely vanilla card like [Goblin Piker](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piker) can change wildly in value from *Magic 2011* to *Magic 2012*.
 
@@ -79,7 +79,7 @@ To get a better understanding of the differences between *M11* Limited and *M12*
 
 ### Patrick Chapin
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featureCompare_Chapin.jpg)
+![](https://i.ormos.uk/7e/86/7e864bfaae15262084d18ea033d22d5bf4043a8559e40173f0b7611484416f99.jpg)
 
 *Patrick Chapin*
 
@@ -105,7 +105,7 @@ Before I let Chapin go, I asked him what his thoughts were on [Goblin Piker](htt
 
 ### Luis Scott-Vargas
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featureCompare_Scott-Vargas.jpg)
+![](https://i.ormos.uk/34/3d/343d78d9e75b53ab9005d7ff4c6d66d1fa72e4ece60c3ff0e8e2424f03f3802d.jpg)
 
 *Luis Scott-Vargas*
 

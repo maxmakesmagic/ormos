@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Raphaël Levy
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a893.jpg)**Age:** 20
+![](https://i.ormos.uk/7a/e6/7ae64c73992c83faa569649658dd414fe6ef4b85948c434fd288064e45243c34.jpg)**Age:** 20
 
 **Occupation:** Student
 
@@ -73,7 +73,7 @@ render_recovery: []
 
 ### Olivier Ruel
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a890.jpg)**Age:** 20
+![](https://i.ormos.uk/9a/54/9a54374fbfbce53e811d4decc897c7f8d0dc4947f1d33f3ae3daf50f377d618f.jpg)**Age:** 20
 
 **Occupation:** Student
 
@@ -100,7 +100,7 @@ render_recovery: []
 
 ### Kai Budde
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a895.jpg)**Age:** 22
+![](https://i.ormos.uk/20/c4/20c45839089342c718e3e5ce4783dff8b44db8e5c309fe3c7be78641f76e9dca.jpg)**Age:** 22
 
 **Occupation:** Gaming
 
@@ -127,7 +127,7 @@ render_recovery: []
 
 ### Christoph Lippert
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a894.jpg)**Age:** 22
+![](https://i.ormos.uk/37/62/3762cde51edcc78c8f8698516e195e02431870474071f471b2d7a03afd729b48.jpg)**Age:** 22
 
 **Occupation:** Student
 
@@ -154,7 +154,7 @@ render_recovery: []
 
 ### Iwan Tan
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a892.jpg)**Age:** 34
+![](https://i.ormos.uk/29/5b/295baf93c78cbc19d884751bfed698bd28a25dfdbfa507744d70e710b2d93047.jpg)**Age:** 34
 
 **Occupation:** Business consultant 
 
@@ -181,7 +181,7 @@ render_recovery: []
 
 ### Pierre Malherbaud
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a887.jpg)**Age:** 27
+![](https://i.ormos.uk/df/fc/dffc168df5e11156a950a3d0f7012b70d1f593719df693191e43abab79d11646.jpg)**Age:** 27
 
 **Occupation:** PRD student (Economics)
 
@@ -207,7 +207,7 @@ render_recovery: []
 
 ### Patrick Mello
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a886.jpg)**Age:** 25
+![](https://i.ormos.uk/c0/a5/c0a584be59bbe4bcfdb0a32cdd5343332e968452633b08ad3a77d8d165cbbdc7.jpg)**Age:** 25
 
 **Occupation:** Student, pro magic player
 
@@ -238,7 +238,7 @@ render_recovery: []
 
 ### Jelger Wiegersma
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a891.jpg)**Age:** 20
+![](https://i.ormos.uk/2b/e3/2be344db9501a506ed304057c951e4cc240c6fcc779aa7032523ffedc6c3e6a0.jpg)**Age:** 20
 
 **Occupation:** Student
 

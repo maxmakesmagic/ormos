@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Grand Prix Minneapolis will go down as one of the smoothest events in the history of competitive **Magic**. After a rough start, the remainder of the season's final *Invasion* Block Constructed tournament went of without a hitch.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/992.jpg)
+![](https://i.ormos.uk/93/cb/93cb9e883260ca26bbe6055daa33542196fc9767da0f723f3ff47bcc63ea8aca.jpg)
 
 An administrative problem led to the event to start a bit late, but that was the end of the difficulties. The crowd of 410 players played through 13 rounds without a single disqualification or major incident. The players were extremely well-behaved, polite, and sportsmanlike.
 

@@ -91,7 +91,7 @@ We'll have to watch the coverage to find out for sure, but in the meantime, let'
 
 Allies are significantly easier to find in *Worldwake* than they are in *Zendikar*. This could have a number of different effects. If people don't adjust their expectations, and continue drafting Allies in the same way that they did in triple *Zendikar*, then that will open the doors for some pretty powerful Ally decks. But if people start overdrafting Allies, that could be pretty devastating for everyone trying to grow their [Oran Rief-Survivalists](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran+Rief-Survivalists), [Umara Raptor](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umara+Raptor)s, and [Hada Freeblade](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hada+Freeblade)s.
 
-![](http://wizards.com//mtg/images/daily/li/li78_allyCross.jpg)  
+![](https://i.ormos.uk/fd/8a/fd8a39350586b5b7afb95886d8712e80036f0e6595fbc1da8af0b0ca5f040bb1.jpg)  
 
 How do you think Ally strategies will perform in San Diego? Do you think they will be overdrafted and unremarkable, leaving a bunch of people with four to six Allies in their decks? Or do you think that this weekend's tournament will resemble the last time the Pro Tour [visited San Diego](https://web.archive.org/web/20100216000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtgevent/ptsdg07/welcome), with tribal strategies dominating the event from start to finish?
 
@@ -99,7 +99,7 @@ How do you think Ally strategies will perform in San Diego? Do you think they wi
 
 The most powerful colors to base Sealed and Draft decks around in *Zendikar* were black, red, and white. While *Worldwake* gives green a bit of a boost, it still isn't an ideal base color—that is, unless everyone around you feels the same way, in which case you might be in a prime position to take advantage of an underdrafted color.
 
-![](http://wizards.com//mtg/images/daily/li/li78_BRWCross.jpg)  
+![](https://i.ormos.uk/1b/e7/1be76cd7331dcea175292c5469c566e40fd8c94284bf63353f829ea6365b02f8.jpg)  
 
 If we draw one lesson from Sealed Deck play over the past months, it's that black has remained the most powerful color in *Zendikar* / *Worldwake* limited. But in Draft, unlike in Sealed, just because a color is relatively quite powerful does not mean that you need to play it. Once *Zendikar* Limited reached maturity, I felt that black was heavily overdrafted. I wound up having far more winning green decks than black decks because the color of the undead was being dipped into so heavily. 
 
@@ -115,7 +115,7 @@ I'll admit that I don't usually look to see a particular Limited archetype do we
 
 While mono-red beatdown got worse as it caught on, base white beatdown got significantly better as *Zendikar* Limited reached maturity. I had initially strongly disliked white in *Zendikar*, it didn't seem like a great base color and it tended to be a pretty poor support color. When old school pro Ben Farkas told me that he was having a ton of success with white beatdown, I was skeptical. When he kept winning online with the deck, I became very intrigued.
 
-![](http://wizards.com//mtg/images/daily/li/li78_3Cards1.jpg)
+![](https://i.ormos.uk/0f/df/0fdf93a323a1cb029c20804f966445e220e96b3b95b2a1efd3050188a6cc2ee2.jpg)
 
 Turns out, the deck was (is?) awesome. By hopping into fourth gear on white from the get-go, you get to put together a powerful, focused beatdown deck with very, very good mana. Base white beatdown is definitely a deck to watch this weekend. 
 
@@ -127,7 +127,7 @@ Now that we've gone over the colors, let's take a look at some specific cards to
 
 The greater density of Vampires in *Worldwake* than in *Zendikar* means that [Feast of Blood](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feast+of+Blood) is significantly more draftable than it used to be. You generally need at least six or seven vampires in your deck for [Feast of Blood](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feast+of+Blood) to be good. While you would have to get lucky to pick up even a couple of Vampires in a pack of *Zendikar*, with [Quag Vampires](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag+Vampires), [Ruthless Cullblade](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Cullblade), and even the humble [Pulse Tracker](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+Tracker) at common, not to mention [Bloodhusk Ritualist](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodhusk+Ritualist) at uncommon and many powerful rare Vampire creatures, you can pretty reliably expect to be able to pick up two or three Vampires in your *Worldwake* pack.
 
-![](http://wizards.com//mtg/images/daily/li/li78_feast.jpg)  
+![](https://i.ormos.uk/d3/4d/d34de5fb0feb372a8cd499dd51af0c2a8637bd53273c80ff4a1b89ccfb90752c.jpg)  
 
 So if you have two Vampires when you see that [Feast of Blood](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feast+of+Blood) in the first pack, or three-four when you see it in the second pack, grab it! You're probably going to be able to make it work.
 
@@ -141,7 +141,7 @@ If black ends up being underdrafted in San Diego, [Feast of Blood](https://web.a
 
 I played in a Launch Party Draft at Head 2 Head Games in Irvington, NY the weekend before last. It was a nice store with a good atmosphere, the tournament ran smoothly, and there weren't any surprises. Except for one: Nobody seemed to like [Dead Reckoning](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+Reckoning)!
 
-![](http://wizards.com//mtg/images/daily/li/li78_dead.jpg)  
+![](https://i.ormos.uk/91/1a/911a78473d445c1f260929162aae1369a9b30d1f1a66e8abb34bb977120021ab.jpg)  
 
 I remember looking at a third pick and debating between taking a [Dead Reckoning](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+Reckoning) and a [Vastwood Animist](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Animist) for my black-green deck. After a bit of deliberation, I decided that I had to go with the Ally. Even though I feel that [Vastwood Animist](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Animist) is a weaker card on its own, it gave my deck enough of a boost that I couldn't pass it up. Needless to say, I was very pleasantly surprised when the [Dead Reckoning](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+Reckoning) made its way back to me. 
 
@@ -155,7 +155,7 @@ I think that [Dead Reckoning](https://web.archive.org/web/20100216000000/https:/
 
 If you were playing way back during *Mirrodin* block, you probably already have a pretty good sense of how good [Permafrost Trap](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Permafrost+Trap) is thanks to your experience with [Blinding Beam](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam). While [Permafrost Trap](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Permafrost+Trap) isn't quite as good as the entwined tapper (mostly because it doesn't lock down all of your opponents tapped creatures), it's still really good. 
 
-![](http://wizards.com//mtg/images/daily/li/li78_permafrost.jpg)  
+![](https://i.ormos.uk/e7/b6/e7b6eb65c49648a5cf258f068dfc73d6df459953a49dd75ca955fc13d44b519c.jpg)  
 
 Now, you might want to compare it to [Sleep](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep) in ***Magic** 2010*, but [Permafrost Trap](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Permafrost+Trap) is actually much better than [Sleep](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep) was in context. While [Sleep](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep) would be a preferable card in *Zendikar* / *Worldwake* to [Permafrost Trap](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Permafrost+Trap), in M10 games tended to be longer, more drawn-out affairs, where [Sleep](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep) would occasionally be a game breaker but would just as often leave you feeling completely underwhelmed.
 
@@ -169,7 +169,7 @@ When you're racing as much as you are in *Zendikar* / *Worldwake* however, [Perm
 
 In formats past, [Iona's Judgment](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%27s+Judgment) would have been a very solid removal spell. Sure it costs five and it's a sorcery, but being able to exile any creature or enchantment would have been more than worth that price. But in *Zendikar* / *Zendikar* / *Worldwake* Limited, is [Iona's Judgment](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%27s+Judgment) even worth playing? In such a fast format, is it worth it to spend five mana on a card that will frequently be used to remove something that cost considerably less?
 
-![](http://wizards.com//mtg/images/daily/li/li78_iona.jpg)  
+![](https://i.ormos.uk/4b/21/4b2183f012dab969ab38123e117b2dc5f1b7e4e79d9187fb15da120aab220a1f.jpg)  
 
 The short answer is yes, it is playable, but no, it isn't great.
 
@@ -185,7 +185,7 @@ You see, even though [Iona's Judgment](https://web.archive.org/web/2010021600000
 
 [Join the Ranks](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Join+the+Ranks) might be the most exciting Limited card in *Worldwake*. There are plenty of situations where it's completely and utterly ridiculous, triggering multiple Allies and giving you a couple of valuable extra creatures that might go on to supercharge other Allies such as [Vastwood Animist](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Animist), or [Halimar Excavator](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halimar+Excavator), or ....
 
-![](http://wizards.com//mtg/images/daily/li/li78_ranks.jpg)  
+![](https://i.ormos.uk/99/25/9925973e35f0ab0bdf9f090b8e01f1ef63f0d2880a3723fd3cddfc5816da5174.jpg)  
 
 But then there are going to be plenty of times where it simply acts as a very good trick, one which is difficult, but possible to play around. If your opponent fails to play around [Join the Ranks](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Join+the+Ranks) properly, his or her board position might suddenly deteriorate to next to nothing. But if your opponent plays in fear of a [Join the Ranks](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Join+the+Ranks) that you don't have, you might be able to punch through for a bunch of extra damage (or save a bunch of damage) while you wait to draw the additional Allies that will allow you to completely dominate the game.
 
@@ -197,4 +197,4 @@ Note that [Join the Ranks](https://web.archive.org/web/20100216000000/https://ga
 
 You will almost surely see this type of sequence of plays in San Diego this weekend. As a reader at home, I know that I can look forward to some great moments—such as players getting lured into gigantic, devastating traps—being captured in the coverage.
 
-[![](http://wizards.com//mtg/images/daily/li/li78_sanDiego.jpg)](https://web.archive.org/web/20100216000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtgcom/protour/sandiego10)
+[![](https://i.ormos.uk/ae/d1/aed10d9c25894cf9559d503b2816882773d724a00f9ffb623ae826a7bac986de.jpg)](https://web.archive.org/web/20100216000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtgcom/protour/sandiego10)

@@ -273,7 +273,7 @@ render_recovery:
 
 There were lots of angles coming into this round of action - the first round with fresh new draft decks. A member of the U.S. National team, Neil Reeves has helped push the Americans to the top of the team leaderboard on the strength of his 3-0 performance in the first draft pod.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm10_reevestsmura.jpg"><br><i>Neil and Kenji had contrasting decks.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/26/d0/26d02fe90c5163244265d0b4ca8cc237b977ded1f9376e5a6c836e8d996c8e1d.jpg"><br><i>Neil and Kenji had contrasting decks.</i></td></tr></tbody></table>
 
 While Kenji Tsumura was not a member of his national team, he was focused on surpassing Olivier Ruel in the Player of the Year race. He was also being chased by Masashi Oiso, who was a member of the Japanese National team. The National team competitors have an opportunity to pick up as many as six extra Pro Points via that exclusive day of action, so Kenji could not be too upset that his countrymen hit a little bump in the road. 
 
@@ -291,7 +291,7 @@ Neil Reeves slid onto his feature match mat and shook his head at the 40 cards s
 
 This game was played at an almost blistering pace by Reeves, who won the die roll and led off with Terrarion and Thundersong Trumpeter. Neil was looking forward to getting in for two and frowned at Kenji's Dimir Infiltrator. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm10_tsumura.jpg"><br><i>Kenji was behind the pace from early in the game.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b7/db/b7db7357bc658cf8454db92bed7aae009eda2000e9f4497a4d46654fdfeee2f4.jpg"><br><i>Kenji was behind the pace from early in the game.</i></td></tr></tbody></table>
 
 "Man! What a blowout that guy is," said Reeves.
 
@@ -329,7 +329,7 @@ Neil safely played a Trumpeter on turn two. Kenji was holding Convolute but deci
 
 Kenji passed the turn with five mana up. Neil tried to play Veteran Armorer before combat but Kenji Covoluted his plans. Neil simply swung with the Trumpeter since he had tapped his white mana and was not prepared to trade the Commando for the Entrancer. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm10_reeves.jpg"><br><i>Neil was actually happy with his deck, contrary what you see here.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d2/dc/d2dc1f8b84f3af08e7e3183362d5c9aa56ec3dc81974ed30034a3e721b3517e5.jpg"><br><i>Neil was actually happy with his deck, contrary what you see here.</i></td></tr></tbody></table>
 
 Kenji blocked the Trumpeter with his Entrancer and Last Gasped it. Neil sent it to a Fiery Conclusion and killed the Drift in response. Kenji had a Dimir House Guard but had almost no way out of the situation since Neil was going to dredge his Cloak back and put it on the Commando. Two turns later, Neil was 4-0 on Day Two. 
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Raphaël, with two Pro Tour Top 4 is one of the most respected player on the tour. However, it has been a long time since Grand Prix Lyon's champion has won anything, or even won money in a Grand Prix. Today has definitely been a good day for him since he went on 5/0 before drawing intentionally in last round. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/867.jpg)*Raphal Lvy*
+![](https://i.ormos.uk/9d/c5/9dc54dba1e4ff9ad2d3a0e51385e78311b3f5c01017d87d7f40a29117415bdec.jpg)*Raphal Lvy*
 
 Before the final draft started, the Frenchman's strategy was to go on U/W/G. And he is probably very happy with this choice right now. What a good idea to take an Armadillo Cloak over Do or Die! He then picked Stormscape Apprentice, Sabertooth Nishoba, Plague Spitter (combo with Cloak), Sabertooth Nishoba again, Thornscape Apprentice, Glimmering Angel, Nomadic Elf. 
 

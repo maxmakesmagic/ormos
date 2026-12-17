@@ -68,7 +68,7 @@ Bennett played a land and passed, then immediately cursed. "I may or may not hav
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/playoffs.jpg"></div>&#10;&#10;			<div><i>Maitland Cameron and Andrew Bennett duke it out for third place.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/9b/cf/9bcfc627ab2c69f9b85607eefe63d73bb88840d894ec1ed4a1ffc413ff349c67.jpg"></div>&#10;&#10;			<div><i>Maitland Cameron and Andrew Bennett duke it out for third place.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

@@ -313,7 +313,7 @@ Paul Cheon is not only one of the best and most well known players at this tourn
 
 And when Cheon flashed a Mistbind Clique while shuffling, Black returned the favor by blatantly shuffling his deck toward Cheon.  
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/sf2_black_cheon.jpg"><br><i>Paul Cheon and Sam Black are aiming for the Finals, and the only thing in their way is one another.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/46/2d/462d1be70179596fa7c2cc6745a296fc3b7afc1bdda316cbde35f064dd4b5bf2.jpg"><br><i>Paul Cheon and Sam Black are aiming for the Finals, and the only thing in their way is one another.</i></td></tr></tbody></table>
 
   
 
@@ -389,7 +389,7 @@ Black took his time on his turn, rearranging his lands a bit before eventually o
 
 Slaughter Pact in the upkeep dealt with Razormane Masticore after Cheon discarded a Bitterblossom, and suddenly Black’s board position looked as good as it had before the Cryptic Command turn.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/sf2_black.jpg"><br><i>Black’s usually quiet demeanor gives in to the barrage of Cheon chatter.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cc/5c/cc5ccfdf15bdc7bca42847b649e08dee5266a6028230b5673f747eb6d81af7ce.jpg"><br><i>Black’s usually quiet demeanor gives in to the barrage of Cheon chatter.</i></td></tr></tbody></table>
 
 Two Faeries attacked, putting life totals at 15-12 in Blacks’ favor. Murderous Redcap came in and killed a Civic Wayfinder.
 
@@ -441,7 +441,7 @@ Again, Cheon ran the math and moved around his creatures. He eventually attacked
 
 The life totals stood at 9-3 in Black’s favor as Cheon passed the turn without any further plays.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/sf2_cheon.jpg"><br><i>Cheon’s still smiling.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/92/60/92608e01ca7c485a6449406a4aa2692ec026ab53112c701452a092612d5fe8b8.jpg"><br><i>Cheon’s still smiling.</i></td></tr></tbody></table>
 
 Then it was Blacks’s turn to think about his attack back. With Cheon at 3 and still with a Bitterblossom in play, Black animated two Treetop Villages and attacked with them alongside Wren’s Run Vanquisher. Before blockers, Black cast Nameless Inversion targeting the untapped Shadowmage Infiltrator.
 
@@ -505,4 +505,4 @@ In need of another small miracle, Cheon’s Infiltrator attack yielded the Bitte
 
 Sam Black defeats Paul Cheon 3-2 and advances to the Finals!
 
-![](http://www.wizards.com/sideboard/images/usnat08/sf2_shake.jpg)
+![](https://i.ormos.uk/b3/49/b349365a90726f1930eb69eb677fca21d189aebee7b76b3f77467269fae1f5f2.jpg)

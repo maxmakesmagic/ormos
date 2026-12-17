@@ -93,7 +93,7 @@ As I was trying to figure out what to write my column about this week, I was rev
 
 Legends are some of the coolest **Magic** cards we produce. Normally our legends are creatures that are so powerful that they are one of a kind. Whether they are characters from the novels or other unique creatures from the world, they are always big and splashy. However, this is yet another one of our "rules" that we broke in *Mirrodin*. *Mirrodin* has a card that we turned into a legend mostly just because we couldn't figure out what would happen if there were two of them in play at the same time:
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_rb90_pic1_en.jpg)
+![](https://i.ormos.uk/39/f8/39f8cd9c32500211700bd0989b14aabf15039e2272e1361205facc31bc9b3cdb.jpg)
 
 Don't get me wrong, it makes perfect sense for [Krark's Thumb](https://web.archive.org/web/20030926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Thumb) to be a legend. After all, there's only one Krark and he only had two thumbs. When our creative team was handed this card mechanic, they even suggested to the development team that we turn it into a legend so their "Krark's Thumb" concept would be stronger. The development team initially decided not to make that change because the card didn't seem special enough to be worthy of legendary status and we also thought it would be kind of cool to have people design coin-flip decks that wanted to get multiples copies of this card into play. Our creative guys were ok with that, reasoning that there could be hundreds of goblins running around all of whom thought they were the proud owner of Krark's lucky thumb, but in fact none of them had the real deal.
 
@@ -115,7 +115,7 @@ In any case, I still believe everything I wrote about lands last year; I just th
 
 The Talismans weren't the only example in *Mirrodin* of cards turning into artifacts simply to fit into the environment a little better. Jens Thoren's Invitational card made a very similar transition.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_rb90_pic2_en.jpg)
+![](https://i.ormos.uk/8b/04/8b04914a32b45fa4ee01ee93c249b186b798445285685528d94a89a056bbceb6.jpg)
 
 When Jens won the **Magic** Invitational and earned the right to design his own **Magic** card, he submitted "Forestfolk," which was essentially the same card we wound up printing, except it cost ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg) to play (and the "draw a card" ability triggered whenever it left play instead of just when it went to the graveyard). We knew right away that we didn't want to have any "gold" cards in *Mirrodin* (and we also thought the card wouldn't be very exciting if you had to have both blue and green mana before you could play your mana-fixing card) so we turned it into a monogreen card as soon as we put it into the set. We were also concerned that four mana total was a pretty steep price to pay for a mana-fixer, so our initial testing was done with a version that cost ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg) and gave you a 2/1 creature.
 

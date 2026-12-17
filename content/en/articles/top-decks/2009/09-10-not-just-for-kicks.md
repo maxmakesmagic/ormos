@@ -85,11 +85,11 @@ render_recovery:
 Remember [Kavu Titan](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan)?
 
   
-![](http://wizards.com//mtg/images/daily/td/td55_kavuTitanSplash.jpg)  
+![](https://i.ormos.uk/c3/7b/c37b2770eefae25f96bca167c720d52b3b97c0b68f3c1562c4dd652d65759897.jpg)  
 
 [Kavu Titan](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan) was a creature that for ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) was basically a [Grizzly Bears](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) ... Kind of what you would expect for ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg), maybe a little bit lower on the totem pole (even for the time), strictly speaking, than you would typically *want* for ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg), but still pregnant with the possibilities of card text.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kavu+Titan)](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan)
+[![](https://i.ormos.uk/9c/b4/9cb4b62bee08fbd42feb34aa668152cf91c2fd3ce759f76643c173b609ced3f3.jpg)](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan)
 
 You see, [Kavu Titan](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan) was one of the premiere creatures with kicker, which was at the time one of the coolest, most interesting, and most skill-rewarding mechanics of the *Invasion* block. While [Kavu Titan](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan) was a [Runeclaw Bear](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) on ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg), it could also be a 5/5 trampling creature for ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg). I don't know that many players—green mages in particular—would be battering down the gates to the city for a 5/5 for five (even with trample) ... but there you had it, [Kavu Titan](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan), one of the coolest showcases of one of the coolest abilities ever to make a comeback in *Zendikar*.
 
@@ -105,7 +105,7 @@ Kicker was an ability that could make deck design easier, or at least soften som
 
 How about [Desolation Angel](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Angel)?
 
-![](http://wizards.com//mtg/images/daily/td/td55_desolationAngelSplash.jpg)  
+![](https://i.ormos.uk/0b/d3/0bd3219c196b2d68c1f90f70419ed1b57d89b03e93c4ace5c782c64d3964aacb.jpg)  
 
 I confess that I have tried to race with [Desolation Angel](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Angel) on five mana (one failed attempt), but I figure that is rare. However, on seven mana, [Desolation Angel](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Angel) was basically a game-ending flagship. Now this was a really good seven that people would build decks around ... really good decks, in fact, that utterly dominated environments.
 
@@ -117,7 +117,7 @@ I confess that I have tried to race with [Desolation Angel](https://web.archive.
 
 *Zendikar* brings us a host of new kicker cards; Sphinx of Lost Truths just happens to be one of the most unique.
 
-![Sphinx of Lost Truths](http://wizards.com//mtg/images/tcg/products/zendikar/8vf23o19sa_EN.jpg)  
+![Sphinx of Lost Truths](https://i.ormos.uk/e8/5f/e85fa0769e0a219b658c9d73e64aaf25b96c35b78222128bdc055bc73b2bc89a.jpg)  
 
 Here is a card that combines some of the things we looked at with the previous kicker set. Sphinx of Lost Truths is versatile; I would put it specifically on being a versatile blocker. This is a card that blue mages will run out on five mana to contain onrushing bears. 
 
@@ -125,7 +125,7 @@ They might not be overjoyed to tap out for a 3/5 flyer (without the big potentia
 
 Sphinx of Lost Truths will probably never contend for [Desolation Angel](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Angel)'s level of format dominance, but as a five-or-seven, I think that it compares reasonably well. Sphinx of Lost Truths is actually much better on five mana than [Desolation Angel](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Angel) was, and even if it doesn't win the game immediately on seven mana, giving a blue deck three extra cards at that stage of the game, while helping improve its board position, is basically a disaster anyway.
 
-![](http://wizards.com//mtg/images/daily/td/td55_sphinxOfLostTruthsSplash.jpg)  
+![](https://i.ormos.uk/e6/36/e63617147a305341a8c18bbe44c0814e2e79f49aa97a38f70112b62433294b7e.jpg)  
 
 One thing to think about with Sphinx of Lost Truths (versus other kicker cards) is that *some* ability *always* triggers when it hits the battlefield. You don't have to pay the kicker to effect some effect .... It's just that the more favorable one costs an extra two mana. So even just on five mana you have a body that is comparable to [Air Elemental](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental) (which was, believe it or not, once upon a time a proud member of the blue air force) ... but you get to improve your hand along the way. That means that if you reanimate a Sphinx of Lost Truths from the graveyard (possibly discarded via a previous Sphinx of Lost Truths), you draw three cards and discard three cards. It also means that if you combine Sphinx of Lost Truths with any kind of bulk card advantage—even something as seemingly innocuous as an [Armillary Sphere](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armillary+Sphere)—the net effect can be tremendously advantageous, especially at that earlier point on the mana curve.
 
@@ -149,4 +149,4 @@ The fact that one of these spells sticks means, usually means, that the opponent
 
 Sphinx of Lost Truths, as a seven, is its own big threat. Not an automatic game winner, no, but big enough that the three cards will usually be enough. Look for this Sphinx to be kicking its way up the standings, whichever the mana cost … provided there’s a post-rotation control deck to put it in, that is.
 
-[![](http://wizards.com//mtg/images/daily/ads/zen_Pre.jpg)](https://web.archive.org/web/20090910000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
+[![](https://i.ormos.uk/f5/d2/f5d2351effafc4036062c01c861e22090bf6bdb9ec724eb31794629038e43392.jpg)](https://web.archive.org/web/20090910000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)

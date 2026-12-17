@@ -228,7 +228,7 @@ Originally this card cost ![7 generic mana](/assets/mana/colorless7.svg) and mad
 
 So this card came about because we were trying once again to make a card that allowed [Giant Growth](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) effects to become permanent. I say again, because last time we went down this path I made a card that got kicked off to *Unhinged*.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Staying+Power)](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staying+Power)
+[![](https://i.ormos.uk/0e/b8/0eb891561dc532ee68a16a08edb7968001136af95407155e321ad7f68a1a5137.jpg)](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staying+Power)
 
 While trying to create this card, I started riffing on other designs that had a similar effect. [Ooze Garden](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ooze+Garden) was the result of that labor. I was instantly smitten with the card (and I should note that as someone who makes a lot of **Magic** cards I am not smitten with the majority of cards I design—yes, I know my column does not support this truth) because I loved how it tickled my inner Johnny. The card just cried out, "What can you do with me?"
 

@@ -102,7 +102,7 @@ render_recovery:
   - Psychotic Haze
   occurrences: 68
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a893.jpg)
+![](https://i.ormos.uk/f7/c5/f7c52405bf07c3bd6639d8d299211cd0c0c01eb889aa77be0140080a70b1ed2e.jpg)
 
 This match was joined in progress. Game 1 featured a bit of a beating to the dome of the Pro Tour Regular Brian Davis. Jeremy Pinter was playing his dream matchup in the Quarters with his Green White deck, and Bdavis would have to do everything he possibly could to stave off the up-and-comer's reckless charge into the next bracket of the Top 8. 
 
@@ -116,7 +116,7 @@ Davis opted to kick off the second game and after no mulligan, led off with a sw
 
 During his next turn Jeremy decided that he hated to play land. Hated it more then anything in this world. To show how much he hated it, he did not play another one until his eighth turn. Phantom Centaurs, Glory, and several other cards rested in his land screwed hands as he drew, sighed, discarded, and passed turn. 
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a889.jpg)
+![](https://i.ormos.uk/16/02/160221d9859c71f8407dd73f40a016f2610bff968c64cc5f155e6e2fd5ba6457.jpg)
 
 Of course, Bdavis also decided that he did not want to do anything but draw cards and discard them as well. It was clear that he was looking for part of his combo, and when a Zombie Infestation came into play, (This Infestation was of no danger, as Ray of Revilation destroyed it before it could do much damage.) it was certain that Upheaval was the card he be searching for. 
 
@@ -138,7 +138,7 @@ After thinking very hard for an even longer period time, Davis cast Cunning Wish
 
 Finally, the untap phase has come back....to Brian Davis's sixth turn. 
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a886.jpg)
+![](https://i.ormos.uk/1b/b5/1bb57392b77771be7d655f1b63edbf30881e802d1e7e318a4984ca41bf14d8fb.jpg)
 
 He played a land, and watched as Pinter phased out his hopper with a Glory and a Ray of Revalation. Unphased the 'hopper knocked Brian to eight, and an end of turn Skeletal Scrying (which took less time then the previous end of turn.) knocked Brian to two. Edict finally killed off the hopper, but when Spurnmage Advocates threatened to knock davis to one, Aether Bursts ended that. Circular logic finally got rid of the advocate, and things looked great for Brian. 
 

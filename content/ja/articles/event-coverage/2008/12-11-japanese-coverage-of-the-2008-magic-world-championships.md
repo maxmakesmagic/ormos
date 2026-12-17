@@ -2025,7 +2025,7 @@ Cheonの手札は6枚。
 
  
 
-![Time Vault](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Vault)
+![Time Vault](https://i.ormos.uk/f3/54/f354f4d5df286d9ca8ac47772ba870c971f89bcf318daefe54443c830a50fb51.jpg)
 
 ***浅原**　「基本的には《Time Vault》(タップすると、1ターンを追加できるが、アンタップするにはターンを飛ばさなければ行けないアーティファクト)と《求道者テゼレット》の+1能力(アーティファクトを2つまでアンタップ)のコンボですね」*
 

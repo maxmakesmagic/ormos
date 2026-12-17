@@ -44,7 +44,7 @@ archive_source:
   sha256: 073cf3e08e926f4aad46bb5117e6e555f03033b231f893caa6da36a72aebb7d7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a958.jpg)
+![](https://i.ormos.uk/29/07/2907584ca35b7e55e39fc8b15145e470c50b59511a83997f3bf40f78b0ab5d1b.jpg)
 
 Asian Grand Prix fixture Alex Shvartsman is in a bit of a bind. After dropping the unlosable match to teammate Nick Wong last round he has to draft himself a 3-0 deck in order to make Top 8. He summoned his concentration, and set about that task with a look of grim determination.
 
@@ -60,7 +60,7 @@ Shvartsman was visibly frustrated by his inability to open bombs. He had to take
 
 He also scored [Hallowed Healer](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Healer), [Blessed Orator](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Orator) and a crucial [Psionic Gift](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psionic+Gift). He was also very happy to see [Graceful Antelope](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graceful+Antelope) come around twelfth. The goods in this pack really helped make up for his dodgy start.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a956.jpg)
+![](https://i.ormos.uk/c5/ca/c5cad1ec35e5c04e4dabd695b883119f72dcd7b4f8c5d18ff7b7819ab6535f1e.jpg)
 
 Torment again let Shvartsman down in the bomb department. His first-pick options were [Balshan Collaborator](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balshan+Collaborator) or [Skywing Aven](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven). Shvartsman took the Collaborator hoping for some good black, but in the worst case he could splash the Desire and run a couple of swamps. That aside, he brightened when he was passed [Angel of Retribution](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Retribution). It didn't even sting that much to pass [Hydromorph Gull](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hydromorph+Gull).
 

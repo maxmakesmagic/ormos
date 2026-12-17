@@ -295,7 +295,7 @@ render_recovery:
 ---
 The Finals 2004 ベスト4、 グランプリ大阪ベスト 4 と、最近調子を上げてきた斉藤 友晴。海外のプロツアーへも直前予選に出向くなど、最近のマジックにかける情熱は日本一とも言っていいだろう。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jd3.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/5e/85/5e85d7e35d81fc56602229aaa42ede574083617483db5b561a54ff0e8d8ecd31.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 斉藤はグランプリ・シンガポールで初日全勝の実績があるだけに、このフォーマットにおける期待は非常に大きい。そんな、2nd ロチェスター2番卓6番席に座った斉藤のドラフティングを見てみよう。
 

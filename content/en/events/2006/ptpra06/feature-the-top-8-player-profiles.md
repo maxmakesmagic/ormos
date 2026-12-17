@@ -54,7 +54,7 @@ render_recovery:
   - Mourning Thrull
   occurrences: 3
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptpra06/t8_sibast.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rasmus Sibast</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b6/07/b60714912c0af8da3af2c29bd24340024528ceaa7afb41367979145b0c5c4080.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rasmus Sibast</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Rasmus Sibast
 
@@ -102,7 +102,7 @@ Ogre Savant
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptpra06/t8_nakamura.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shuhei Nakamura</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a8/65/a865ecd59bb7fa9f92fe5309eaf33d92e80ca730de8e613f7fd93b5964ca7c93.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shuhei Nakamura</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Shuhei Nakamura
 
@@ -150,7 +150,7 @@ WB-x with some two-mana creatures like Ghost Warden, Mourning Thrull, and if I'm
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptpra06/t8_derosa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino De Rosa</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/03/63/0363152d3e4d0a427e17e3cd35b2028a450371a13678739cb6bcbb0e723754ad.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino De Rosa</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Antonino De Rosa
 
@@ -198,7 +198,7 @@ Draft what comes, and don't be afraid of higher costs; 7/8/9 cost things are rea
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptpra06/t8_brackmann.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Aaron Brackmann</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/74/b1/74b1b4e5e3a344bfe4a692c2b314d03acf51bc4069fba338e8d14cbf14630a6d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Aaron Brackmann</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Aaron Brackmann
 
@@ -246,7 +246,7 @@ Red/Green/Blue and Black/White
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptpra06/t8_huttenberger.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Christian Huttenberger</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/da/5c/da5c886c62f66dcb2cc45b797f055d66e86eb19b2f4300a11cc6bc482cd3ef63.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Christian Huttenberger</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Christian Huttenberger
 
@@ -294,7 +294,7 @@ Black/White.
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptpra06/t8_osawa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Takuya Osawa</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a4/e8/a4e8b92b351db6ba9976f7353ff71010bfce10cb340df32cf9d5fe3ea559f204.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Takuya Osawa</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Takuya Osawa
 
@@ -340,7 +340,7 @@ RGb with bloodthirst creatures.
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptpra06/t8_crosby.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Joseph Crosby</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/8a/3b/8a3bb687b30fa972c07edf81ae0894d150a45899aac437269feee93ca91052f5.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Joseph Crosby</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Joseph Crosby
 
@@ -384,7 +384,7 @@ U/G/R, with Peel From Reality from Ravnica, setting up to get good Izzet in pack
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptpra06/t8_martin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Quentin Martin</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/62/84/6284545447d48569a819a86aeb90bb6e2fa46ae591495dfcf2a1384243a54c4e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Quentin Martin</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Quentin Martin
 

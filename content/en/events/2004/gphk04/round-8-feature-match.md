@@ -447,7 +447,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/gphk04/r8fm1_1.jpg)
+![](https://i.ormos.uk/54/b0/54b0acfe2000445e086c1716af5e5adea23f738363151663cae683de1314dc75.jpg)
 
 Both of these players are known for their Invitational cards. Jens Thoren is the secret identity of the Solemn Simulacrum and last year's Invitational winner. Jens' passion for the game has been on the decline over the past year and has hinted at retirement. He did seem reinvigorated after a week of drafting at local Hong Kong shops and claimed that if they had similar stores in Sweden his perspective on the game would likely be different.
 
@@ -477,7 +477,7 @@ Jens had to mulligan again and laughed as he drew up his next six. He decided to
 
 Olivier recovered his Replica with a Moriok Scavenger. He followed up with a Pewter Golem on the next turn. Jens had only a Leaden Myr with Specter's Shroud and Viridian Longbow when Olivier attacked with his team. Jens made a Tangle Spider and jumped the Needlebug. Olivier had the Chittering Rats on the next turn.
 
-![](http://www.wizards.com/sideboard/images/gphk04/r8fm1_2.jpg)
+![](https://i.ormos.uk/12/9a/129a4028682acee14828856313f877aae715fbbcc303b4767af92da9e9a1009f.jpg)
 
 Jens threatened to climb out of the hole he was in with his Longbow but Olivier dropped him to one with a Warhammer on the Scavenger. Jens fortified for a last stand with an Oxidda Golem but Olivier had the seventh land to play and activate the Goblin Replica he had been holding.
 

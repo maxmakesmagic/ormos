@@ -79,7 +79,7 @@ render_recovery:
 ---
 * * *
 
-[![Player Rewards program (click for more info)](http://www.wizards.com/dci/images/Magic_PlayerRewards_Logo.jpg "Player Rewards program (click for more info)")](https://web.archive.org/web/20030611000000/http://www.wizards.com/dci/rewards.asp?x=rewards)
+[![Player Rewards program (click for more info)](https://i.ormos.uk/bb/58/bb5837ceaa7e1394a9d29d1a1fb8bac68c4915f3ca99939e09e8e6c7db069316.jpg "Player Rewards program (click for more info)")](https://web.archive.org/web/20030611000000/http://www.wizards.com/dci/rewards.asp?x=rewards)
 
 Two new tokens have been created for the Magic Player Rewards program, and those of you that have played in several tournaments lately may have gotten some in the mail already.
 

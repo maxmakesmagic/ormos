@@ -415,7 +415,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Jin.jpg"><br><i>ラストエンペラー</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a5/56/a55639f3341e50be372a99511ad23380bef47b2ee35e50b3ce8161f572b060ec.jpg"><br><i>ラストエンペラー</i></td></tr></tbody></table>
 
 ファーストドラフト最終戦、ここで2-0同士のマッチとして呼び出されたのは、「タイムシフトプレイヤー」のひとり、ご存知「ラストエンペラー」岡本 尋。
 
@@ -507,7 +507,7 @@ render_recovery:
 
 そんな逢坂のデックは、待機を中心にピックし、《ジョイラの時虫/Jhoira's Timebug》で「ブイブイ」いわせる、人気のアーキタイプである。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Osaka.jpg"><br><i>逢坂 有祐</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a1/b4/a1b476184bd380ae6c3a1a26ace886e7d6bc7b17e627200ebe0d829b7d2ead6d.jpg"><br><i>逢坂 有祐</i></td></tr></tbody></table>
 
 ### Game 2
 

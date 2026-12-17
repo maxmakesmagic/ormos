@@ -58,7 +58,7 @@ One of the most bizarre team formations of Pro Tour-Atlanta is Gabriel Nassif te
 
 Of all the teams in the Pro Tour, only two had their decks laid out in front of the whole team instead of individually. Itaru Ishida sat in front of his team's entire card pool. Jin Okamoto and Tsuyoshi Ikeda just watched and made small comments as Ishida divided up the card pool.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/f1_ishida.jpg)*Itaru Ishida is an undisputed deckbuilding master.*
+![](https://i.ormos.uk/38/e5/38e57f3ac4df0662ee44cb3c2ffa432781100714c874a8c58914e0e0abc53bbd.jpg)*Itaru Ishida is an undisputed deckbuilding master.*
 
 Ishida was pointing out the nonbo (not a combo) of Kami of Fire's [Roar](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar) and [Ogre Recluse](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Recluse). Their new team name Fireball.Pros will fool no one here; they are still the same team that were runners-up in Seattle last season.
 

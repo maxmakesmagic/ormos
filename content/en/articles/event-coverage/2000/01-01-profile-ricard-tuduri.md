@@ -44,7 +44,7 @@ archive_source:
   sha256: d227335ece7216fc026f4d130ff3359dc746cd7705280fde95c75076efe2a125
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/883.jpg)**Name:** Ricard Tuduri  
+![](https://i.ormos.uk/ab/2f/ab2ffa79e64d37e7db1bc078626fec12d4d817761dcf6ca946f11ce9de4acd58.jpg)**Name:** Ricard Tuduri  
 **Age:** 20  
 **Location:** Barcelona (Spain)  
 **Occupation:** Architecture student at college  

@@ -86,7 +86,7 @@ render_recovery:
   - Zombie Cutthroat
   occurrences: 48
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a847.jpg)
+![](https://i.ormos.uk/9e/bc/9ebcb341d6b69a9d1f7ba2e583cc5d87f082746b382001022d1beada9fd39dc1.jpg)
 
 Brian Kibler and Steven Wolfman opened bombs. Kibler led off the draft with an Exalted Angel while Wolfman had a choice between Kamahl and Sparksmith out of the second pack. He chose to take the common and drafted a pretty reasonable blue-red deck around it and the Lightning Rift he took in the first pack. Kibler was playing black-white with few answers for the powerful goblin.
 
@@ -110,7 +110,7 @@ Kibler – 0 Wolfman – 1
 
 Kibler led off with a White Knight and began chanting, "No Sparksmith," as Wolfman took his second turn. On the next turn it was Wolfman's turn to worry when Kibler played a morph, "Angel?" 
 
-![](http://www.wizards.com/sideboard/images/worlds03/a846.jpg)
+![](https://i.ormos.uk/5d/ca/5dca0ecd37fd4401e0c53a4e3bf16f637ff5c26d592124b08e937ff8c14a1cb7.jpg)
 
 He played a Mistform Wall and sent it back bracing for the Angel but it wasn't coming and Kibler played another morph and a Barren Moor as his fourth land. Wolfman would have to worry again next turn. Wolfman played a Keeneye Aven.
 
@@ -132,7 +132,7 @@ Wolfman got in for some damage with his face down guy and used a Spark Spray to 
 
 Wolfman went to work and played a face-up Marauder to shoot the Buzzard. He had to discard a card but held onto Frozen Solid for the 3/3 flier. Brian was holding the Angel but could not play it because of the Pitmage. He main phase cycled a Gempalm Avenger and found the land but it would have to wait until next turn.
 
-![](http://www.wizards.com/sideboard/images/worlds03/a845.jpg)
+![](https://i.ormos.uk/e6/99/e699bc0179aa700f56a754b2125c76b4fb84901d9829c748d1526230c917d86c.jpg)
 
 Wolfman sent in a Blade Sliver, Skirk Marauder and a Morph and took Brian from twelve to five. With the extra land Brian could safely pay for the Angel and he did so. When Wolfman attacked only with the Blade Sliver next turn, Kibler let out an audible sigh. He could not give up the Angel to the Sparksmith and 3/2 sliver but also chose not to chump block with his Spiritualist and fell to a precarious two.
 

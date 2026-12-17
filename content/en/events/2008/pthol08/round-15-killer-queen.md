@@ -102,7 +102,7 @@ Aaron chose to play first for Game 2. The action began with a second-turn Though
 
 Nicastri paused on his next turn, pondering a Nameless Inversion in his hand and Guillaume’s now-smaller Kitchen Finks. Wafo-Tapa had Cryptic Command mana untapped, so what was the best way to handle the turn? He chose to first declare his attacking creatures, then played Nameless Inversion on the Finks before Guillaume declared blockers. Aaron’s trepidation was validated when Guillaume did protect his Finks with a Cryptic Command, then used it to trade for his opponent’s Finks. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/pthol08/r15_wafo-tapa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>...but Guillaume Wafo-Tapa beseeches the Queen.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/68/b0/68b0ab8242dcf34f1e49ec1b49df482d7aee12c54bfb83f58963bb7baef07706.jpg">&#10;        </div>&#10;        <div>&#10;          <i>...but Guillaume Wafo-Tapa beseeches the Queen.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Guillaume rebuilt with a Mulldrifter, but Aaron had a five-mana Elemental of his own in the form of Shriekmaw that cleared the way for his second Kitchen Finks to keep attacking. Guillaume, still at an impressive 16 life, dropped the bombshell: Oona, Queen of the Fae. Aaron’s eyes widened as he sat up in his chair. Oona is immune to Shriekmaw and Nameless Inversion, so there wasn’t much Nicastri could do about it other than race.
 

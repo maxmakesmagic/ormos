@@ -72,4 +72,4 @@ Maher 2 - Jens 1
 
 Bob was later seen showing the replay of the [Turf Wound](https://web.archive.org/web/20040511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turf+Wound)/[Creeping Mold](https://web.archive.org/web/20040511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Mold) game to his giddy pals. It certainly feels good when your 23rd card wins the game. Maher ended up 3-0 in the pack draft format with sets (Invasion and Seventh Edition) that other players stayed away from.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi04/fm3_1.jpg)
+![](https://i.ormos.uk/ce/66/ce66b3878634494072e220f1cdd4e268fa96d15b6f4e9dd411122c186af5abfa.jpg)

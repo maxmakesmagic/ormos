@@ -48,7 +48,7 @@ Tsuyoshi "Mr. Rolly" Fujita is having his usual good tournament weekend. His rec
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyok03/a920.jpg)
+![](https://i.ormos.uk/ee/16/ee16e78b21e1be3b7f11cf6be89b96872f205200976e68fe35578a0ed84c4b2d.jpg)
 
 Howa had to send back a hand of goblins and swamps, but his next was acceptable, if a little slow. Fujita made matters worse with a pair of [Silver Knight](https://web.archive.org/web/20030823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Knight)s, blunting Howa's Sledder, Warchief opening. However, Fujita sent one of the Knights in for damage, so Howa was able to make a turn four [Siege-Gang Commander](https://web.archive.org/web/20030823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) and swing in for six damage, saving the blocked Commander with the Sledder's ability. Fujita held back. 
 
@@ -58,7 +58,7 @@ Howa 1 – Fujita 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyok03/a921.jpg)
+![](https://i.ormos.uk/63/99/6399edb43694d53de23e60a4db6d7d6866703516cfe2b76b0cd470c0c0026ed7.jpg)
 
 Howa kept a hand short on early action, but [Smother](https://web.archive.org/web/20030823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)ed Fujita's [Silver Knight](https://web.archive.org/web/20030823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Knight) and started to beat with [Clickslither](https://web.archive.org/web/20030823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clickslither). He followed up with [Siege-Gang Commander](https://web.archive.org/web/20030823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander), to which Fujita responded with a [Starstorm](https://web.archive.org/web/20030823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm). The following turn he tried a [Clickslither](https://web.archive.org/web/20030823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clickslither), and again [Starstorm](https://web.archive.org/web/20030823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm) shut him down. He kept the pressure up with a [Goblin Warchief](https://web.archive.org/web/20030823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief), but Fujita had the third Storm to clear them out.
 

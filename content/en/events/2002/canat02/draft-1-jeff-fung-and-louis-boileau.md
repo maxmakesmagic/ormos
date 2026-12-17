@@ -148,7 +148,7 @@ render_recovery:
   - Whipkeeper
   occurrences: 142
 ---
-![](http://www.wizards.com/sideboard/images/canat02/a951.jpg)
+![](https://i.ormos.uk/58/dc/58dcb3d76484c13c97145ca77581fc56ef7cea3a18ae63aaaae39f297e2d6f33.jpg)
 
 Thousands of miles normally separate these two players – Jeff Fung from Vancouver and Loius Boileau from Quebec – but today they are side-by-side at table 1. The battleground is *Odyssey*/*Torment*/*Judgment* booster draft, a format still in its infancy. Have these two figured it out in time?
 
@@ -184,7 +184,7 @@ Boileau stuck with green in the next few packs – Arrogant Wurm, Acorn Harvest 
 
 Boileau and Fung passed a lot of blue in *Torment*, and David Sonnenberg, two to Fung's right, was the recipient. His blue/green deck was coming together quite nicely.
 
-![](http://www.wizards.com/sideboard/images/canat02/a950.jpg) *Judgment* started out looking like a disaster for both Fung and Boileau. Fung did get a first-pick Phantom Centaur, but his next three picks were Nullmage Advocate, Cabal Trainee (eeewwww), and Earsplitting Rats. Boileau's picks were even worse: Sudden Strength first, followed by Nantuko Tracer, Anurid Swarmsnapper (over Giant Warthog), Serene Sunset, and Dwarven Scorcher. Ugh.
+![](https://i.ormos.uk/63/8a/638ab8c2363cd724d5f44f5d431b4c992f739b0d697254bbf5e746c73e71b46d.jpg) *Judgment* started out looking like a disaster for both Fung and Boileau. Fung did get a first-pick Phantom Centaur, but his next three picks were Nullmage Advocate, Cabal Trainee (eeewwww), and Earsplitting Rats. Boileau's picks were even worse: Sudden Strength first, followed by Nantuko Tracer, Anurid Swarmsnapper (over Giant Warthog), Serene Sunset, and Dwarven Scorcher. Ugh.
 
 Things picked up in the middle of the packs for the two of them. Fung got back-to-back Tracers and then a gift 7th-pick Guiltfeeder. Someone upstream vastly underestimated that card. Boileau grabbed two copies of Barbarian Bully (one chosen over Firecat Blitz), an Anger, and a Browbeat.
 

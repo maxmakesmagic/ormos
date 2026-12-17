@@ -68,9 +68,9 @@ render_recovery: []
 
 　彼はまた「これがなければその方針には行かないほど強力なカード」として、《 [激動](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E6%BF%80%E5%8B%95) 》、《 [生ける屍](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E7%94%9F%E3%81%91%E3%82%8B%E5%B1%8D) 》、《 [精神を刻む者、ジェイス](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E7%B2%BE%E7%A5%9E%E3%82%92%E5%88%BB%E3%82%80%E8%80%85%E3%80%81%E3%82%B8%E3%82%A7%E3%82%A4%E3%82%B9) 》、そして《 [ラノワールの使者ロフェロス](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E3%83%A9%E3%83%8E%E3%83%AF%E3%83%BC%E3%83%AB%E3%81%AE%E4%BD%BF%E8%80%85%E3%83%AD%E3%83%95%E3%82%A7%E3%83%AD%E3%82%B9) 》を挙げた。
 
-![Opposition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
 
-![Living Death](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living+Death)
+![Living Death](https://i.ormos.uk/6f/20/6f20b606d92fc6d1d5dd72ec33c6f9e65f142407de9a170eb1bacd8369379591.jpg)
 
 　他のプロも多くがこの意見に賛同したが、わずかに違う意見も少なからずある。
 
@@ -115,11 +115,11 @@ render_recovery: []
 
 　ジョン・フィンケル/Jon Finkelは道しるべをたくさん見かけた。《 [対立](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E5%AF%BE%E7%AB%8B) 》と《 [ハルマゲドン](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E3%83%8F%E3%83%AB%E3%83%9E%E3%82%B2%E3%83%89%E3%83%B3) 》が最初のパックで彼にスタート地点を与え、２パック目の初手《 [解放された者、カーン](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E8%A7%A3%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%80%85%E3%80%81%E3%82%AB%E3%83%BC%E3%83%B3) 》が、マナ・ソースはなんでも取る、という方針をしっかり固めた。《 [解放された者、カーン](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E8%A7%A3%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%80%85%E3%80%81%E3%82%AB%E3%83%BC%E3%83%B3) 》に続いて２手目に《 [パラジウムのマイア](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E3%83%91%E3%83%A9%E3%82%B8%E3%82%A6%E3%83%A0%E3%81%AE%E3%83%9E%E3%82%A4%E3%82%A2) 》をピックすると、フィンケルはパック中盤に《 [金粉の水蓮](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E9%87%91%E7%B2%89%E3%81%AE%E6%B0%B4%E8%93%AE) 》や《 [Basalt Monolith](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basalt+Monolith) 》、《 [目覚めの領域](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E7%9B%AE%E8%A6%9A%E3%82%81%E3%81%AE%E9%A0%98%E5%9F%9F) 》と猛烈に取り続け、終盤は《 [対立](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E5%AF%BE%E7%AB%8B) 》、《 [ハルマゲドン](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E3%83%8F%E3%83%AB%E3%83%9E%E3%82%B2%E3%83%89%E3%83%B3) 》そして《 [解放された者、カーン](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E8%A7%A3%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%80%85%E3%80%81%E3%82%AB%E3%83%BC%E3%83%B3) 》と上手く機能するピックをした。彼は３つ目のパックでも４手目、５手目に《 [冷鉄の心臓](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E5%86%B7%E9%89%84%E3%81%AE%E5%BF%83%E8%87%93) 》と《 [清純のタリスマン](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E6%B8%85%E7%B4%94%E3%81%AE%E3%82%BF%E3%83%AA%E3%82%B9%E3%83%9E%E3%83%B3) 》まで取った。
 
-![Opposition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
 
 ![ç›®è¦šã‚ã®é ˜åŸŸ](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E7%9B%AE%E8%A6%9A%E3%82%81%E3%81%AE%E9%A0%98%E5%9F%9F)
 
-![Armageddon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armageddon)
+![Armageddon](https://i.ormos.uk/99/48/9948575d3a03b391e675bc1395aec70777e19c5d00f4bcbaf09ef69959901db8.jpg)
 
 　もちろん、常に上手くいくわけではない。リード・デュークは充実したエスパー・コントロール・デッキを組み上げたが、途中、彼は１パック目８手目に《 [生ける屍](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E7%94%9F%E3%81%91%E3%82%8B%E5%B1%8D) 》を取った。それはドラフトが始まる前にデュークがくさびだ、と言っていたカードのひとつだった。しかしながら、単純にデッキに入るカードではなく、彼が必要に迫られた場合に《 [生ける屍](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E7%94%9F%E3%81%91%E3%82%8B%E5%B1%8D) 》デッキをサポートするものも一切見当たらなかった。この例では、彼は道しるべを見つけ出してそれに従ったのだが、最終的には違う道で終わっていた、ということだ。
 

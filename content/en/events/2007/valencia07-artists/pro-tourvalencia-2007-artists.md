@@ -55,7 +55,7 @@ render_recovery: []
 ---
 ### Terese Nielson
 
-![](http://www.wizards.com/events/images/Terese_Nielsen.jpg)
+![](https://i.ormos.uk/24/43/2443b4b346e7247406f8dd9ff0a8dfe782240ae43d359872dcc16bb3d735f45d.jpg)
 
 Terese Nielsen has become one of the most recognized names in fantasy art. Her work has captured the imaginations and hearts of many as they are continually enchanted by powerful, inspiring images on everything from superhero trading cards to collectible card games, video game packaging, book covers and more. She has received many honors, awards and recognitions for her achievements.
 
@@ -71,7 +71,7 @@ For more information check out her website: [www.tnielsen.com](https://web.archi
 
 ### Jim Nelson
 
-![](http://www.wizards.com/events/images/Jim_Nelson.jpg)
+![](https://i.ormos.uk/3e/89/3e89a8b09063cbd8ab5ef8fd49d53efe1e99515baefbbc0675b7704807649d58.jpg)
 
 Jim Nelson received a B.F.A. in Drawing from Northern Illinois University. His work has appeared in numerous games, books, and magazines and he has been represented in the juried annual "Spectrum: The Best in Contemporary Fantastic Art" as both an artist and art director. Jim is also an award-winning graphic designer and a die-hard football fan. His artistic influences range from Rembrandt to Mignola, and contemporary fantastic artists like De Es Schwertberger and Zdzislav Beksinski rank among his favorites. Jim lives and works in Chicago, Illinois.
 
@@ -83,7 +83,7 @@ Jim Nelson received a B.F.A. in Drawing from Northern Illinois University. His w
 
 ### Rebecca Guay
 
-![](http://www.wizards.com/events/images/Rebecca_Guay.jpg)
+![](https://i.ormos.uk/20/db/20dbc112d568df63cfda79e95cbf3c2e34419db3eb6af317c5210253add19256.jpg)
 
 Rebecca Guay began her career in illustration after graduating from Pratt Institute in 1992. By the summer of 1993 she was working as a full time penciller for DC/Vertigo's monthly series Black Orchid, as well as painting trading cards for both DC Comics and Topps Inc and publishing regularly with Cricket Magazine and other children's publications. After Black Orchid she moved on to painted comics.
 

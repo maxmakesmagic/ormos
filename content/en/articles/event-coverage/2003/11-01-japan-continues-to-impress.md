@@ -48,7 +48,7 @@ Ever since Tsuyoshi Fujita made history at Pro Tour - Tokyo by becoming the firs
 
 Now, with just one round of play, there are five Japanese players in the Top 16, all sitting 11-4 or better. What makes it even more shocking is that they're playing four different decks.
 
-![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
+![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)
 
 Perhaps speaking to the strength of the archetype, the only deck they double up on is [Tinker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker). Reigning Rookie of the Year Masashi Ooiso chose artifacts, and look where it got him. His design is somewhat retro, taking home only the biggest of *Mirrodin*'s threats, [Mindslaver](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver). This is a symptom of his relatively small playtest group. His preparation for this Pro Tour consisted of games with his local Hiroshima crew, one not lettered with Pro Tour success. He's shown the same skill he displayed last season. It's clear his rookie title was no fluke.
 
@@ -56,7 +56,7 @@ Also playing the blue menace is 2003 Japanese National Top 8'er Kazumasa Shiki, 
 
 Tomohiro Kaji represents the new generation of Japanese players. With nothing but a PTQ victory under his belt he rose to the challenge of the big leagues. He did it with Angry Hermit, but not your garden variety. His sports [Krosan Cloudscraper](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Cloudscraper)s, allowing for a quick [Buried Alive](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive) kill. He even has [Ancient Tomb](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb)s and Cities of Traitors to speed up the whole process. In behind it is traditional Angry Hermit brutality.
 
-![Isochron Scepter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)
+![Isochron Scepter](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)
 
 The same can be said of Tomohiro Yokosuka, another new face. He showed up with an [Isochron Scepter](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)[Psychatog](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) deck very similar to the best designs out there. As it stands, he's a draw away from keeping the string of Japanese Top 8's alive.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 0077b3e8569e80a0d91c366a56a2d8bb24318c2144cfc832b34cff1a273d9e29
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/894.jpg)*Thomas Preyer*
+![](https://i.ormos.uk/01/4f/014f6c97ec2451fff2601ca4a0af2b953962e043744cb76c7e3e90302df6a2b3.jpg)*Thomas Preyer*
 
 **Game 1**
 
@@ -58,7 +58,7 @@ Once again the Thomas started off with a good hand playing a 3/3 flyer on his th
 
 The Austrian had two Silver Drakes and returned the freshly played Dromar to his opponent's hand with Barrin's Unmaking. Martin seemed to be in deep trouble having only three life facing two flyers that could finish him off single-handedly. He had to play something to stop two flyers and he did, by playing two flyers: Tower Drake and Sapphire Leech. His opponent attacked and he blocked one Drake with both creatures. Before damage resolved he played a Pollen Remedy to prevent one damage to his Leech and two to himself.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/892.jpg)*Thomas Preyer vs. Martin Lamr*
+![](https://i.ormos.uk/7f/d0/7fd0819aeeee8b5fd01b0e6dd8d1f0253e9c1293aa416a8c2ffa44853040b5e2.jpg)*Thomas Preyer vs. Martin Lamr*
 
 Preyer then pumped up his Drake with his Weaver thereby saving it. The Czech replayed Dromar and that was when his opponent stopped attacking. 
 
@@ -68,7 +68,7 @@ Once again Thomas attacked with his two flyers trying to get two more damage pas
 
 Thomas seemed to have lost the control over the game as he only drew land and no answer for the Dragon and the Angel. Probably the first time in this Grand Prix where I got to see two legends in play. He seemed a little bit frustrated looking at the board, looking for a way through all those defenses. After using a Sawtooth Loon he found a Hobble to enchant the Dragon with.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/893.jpg)*Martin Lamr*
+![](https://i.ormos.uk/2b/f1/2bf126f16db2ffdd421227fe56c2ac200e8585fe78210cf70c328dd951e31ffa.jpg)*Martin Lamr*
 
 Martin had eleven creatures in play, seven of them having flying. Four minutes left on the clock and nobody was attacking. Martin only had few cards in his deck and did not know if he should attack or not. Meanwhile his opponent got out a Benalish Trapper and a Stormscape Apprentice. Preyer only had three cards in his library while his opponent had seven. 
 

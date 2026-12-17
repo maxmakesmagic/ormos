@@ -203,11 +203,11 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20040327000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Echoing+Ruin)
+*   ![](https://i.ormos.uk/53/6f/536f21f00887be4b4a3e8cd2318b3839ded010643fddce26412c3b6939964d4b.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leonin+Bola)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Reclaimer)
+*   ![](https://i.ormos.uk/a5/18/a518031596e42f6710c6035a0ab540b8fd991b0a77a86141f7b1d5f7bd77b96a.jpg)
+*   ![](https://i.ormos.uk/90/ec/90ecf665b02577067f1498a7e52ad135cb600effb4053b63be1c4bcec87c5137.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
 
@@ -325,11 +325,11 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20040327000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Echoing+Ruin)
+*   ![](https://i.ormos.uk/53/6f/536f21f00887be4b4a3e8cd2318b3839ded010643fddce26412c3b6939964d4b.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leonin+Bola)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Reclaimer)
+*   ![](https://i.ormos.uk/a5/18/a518031596e42f6710c6035a0ab540b8fd991b0a77a86141f7b1d5f7bd77b96a.jpg)
+*   ![](https://i.ormos.uk/90/ec/90ecf665b02577067f1498a7e52ad135cb600effb4053b63be1c4bcec87c5137.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
 

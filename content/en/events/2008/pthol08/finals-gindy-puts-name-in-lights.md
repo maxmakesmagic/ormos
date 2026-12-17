@@ -436,7 +436,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/f_reuss.jpg"><br><i>Jan Reuss represents Germany—and Merfolk—in the Finals.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/18/e6/18e6e1bf82a79d0445321c669297ea58ec6cadb5f9f2883b2b56fb0f55dad623.jpg"><br><i>Jan Reuss represents Germany—and Merfolk—in the Finals.</i></td></tr></tbody></table>
 
 After making his first Pro Tour Top 8, Charles Gindy “celebrated” with an early evening of Panda Express takeout and testing with friends at his hotel. The fortune cookie from the evening had been a fortuitous one reading, “You will make a name for yourself.” Whether the American could accomplish that in the face of stiff competition from German Jan Ruess remained to be seen, but Gindy was no doubt happy to have gotten past a tough Semifinals matchup against Yong Han Choo’s Reveillark deck.
 
@@ -460,7 +460,7 @@ The sideboarding mannerisms of the two players between games spoke volumes about
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/f_gindy.jpg"><br><i>Charles Gindy could give the U.S. its second champion in as many Pro Tours.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b7/a4/b7a4d387b7fe748e7440f67810709d574e906b9f8cb3279e2d4611a4cea83d17.jpg"><br><i>Charles Gindy could give the U.S. its second champion in as many Pro Tours.</i></td></tr></tbody></table>
 
 Perhaps the German should have taken his American opponent up on the offer to draw first, as he started off their second game with a mulligan before making a two-drop in the form of Lord of Atlantis. Gindy one-upped Ruess by playing a two-drop of Wren’s Run Vanquisher revealing a lord of his own in the form of Imperious Perfect for the reduction in the Vanquisher’s cost. Gindy had no three-drop but did play a Mutavault for his land. The open mana seemed to intimidate Gindy, who played Imperious Perfect but opted not to attack his opponent with his now 4/4 Vanquisher. The play seemed odd, but the American had demonstrated a clear affinity for the Elves so far on the weekend.
 
@@ -478,7 +478,7 @@ Grinning, his opponent replied, “Yeah, I guess I do. Who knew? I certainly did
 
 ### Game 3
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/f_crowd.jpg"><br><i>And the crowd goes wild!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c7/2e/c72e6708472b800808fa3221360ea83dc9ba5d99a45ef22941751cb17d05c38b.jpg"><br><i>And the crowd goes wild!</i></td></tr></tbody></table>
 
 Both players started the third game of their match with creatures that let them accelerate. Gindy made his on the first turn in the form of Llanowar Elves, while Ruess played a Stonybrook Banneret on turn two. Neither was on the board long, as Jan opted to trade them when Charles aggressively moved the Llanowar into the red zone. On his third turn, Ruess revealed why he was so willing to make the trade as he played a second copy of the card to go alongside a Mutavault.
 
@@ -492,7 +492,7 @@ Charles turned his Colossus, Vanquisher, and a Mutavault sideways, leaving his I
 
 It turns out Charlie Gindy’s midnight trip to Panda Express was fortuitous indeed.
 
-![](http://www.wizards.com/sideboard/images/pthol08/trophy.jpg)
+![](https://i.ormos.uk/7c/50/7c501e6135778a4215eb1d76931a644fd8bcedbd12aa9a6e06cccc804ef29195.jpg)
 
 Charles Gindy defeats Jan Ruess 3-0 to become your Pro Tour–Hollywood champion!
 

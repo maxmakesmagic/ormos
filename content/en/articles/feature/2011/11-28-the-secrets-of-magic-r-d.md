@@ -89,7 +89,7 @@ During the Designer Search, I was working based on some obsolete assumptions. No
 
 Cards in *Time Spiral* block were overly complex on a card-by-card basis. Developer Tom LaPille uses [Riftmarked Knight](https://web.archive.org/web/20111128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftmarked+Knight) as a great example of cards that are excessively difficult to parse. Protection is a pretty complicated mechanic, an archaic holdover from the wild old days of Alpha. Flanking is a bit bizarre and unintuitive. Suspend is pretty hard to understand. This card has all three abilities. But wait! When it enters the battlefield from suspension, you get a token version of it that has the colors reversed! By the time *Lorwyn* block was being made, R&D had begun to understand that this sort of complexity had to be toned down if the game was to be accessible. But *Lorwyn* block revealed a different kind of complexity, one that couldn't be ascertained by looking at individual cards.
 
-![Riftmarked Knight](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Riftmarked+Knight)
+![Riftmarked Knight](https://i.ormos.uk/98/af/98af28ccf1ede88fe8f5ea235f921107a36b0476aad3c138503dc5e81c604655.jpg)
 
  
 

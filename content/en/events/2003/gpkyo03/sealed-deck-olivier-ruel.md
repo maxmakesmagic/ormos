@@ -145,7 +145,7 @@ render_recovery:
   - Zombie Brute
   occurrences: 105
 ---
-![](http://www.wizards.com/sideboard/images/gpkyo03/a996.jpg)
+![](https://i.ormos.uk/62/63/6263d2b961eff79b2993cd0044eaf85fc8648be57e538f166f9b26767823f555.jpg)
 
 His Winnie the Pooh backpack over one shoulder, and the rest of his worldly possessions in a duffel bag over the other, Ruel is the picture of the weary traveler. Still, he manages to sport his trademark sly grin, and has a wink for anyone passing within range. "I don't have a hotel yet," he says, gesturing to his heavy load "but Tsuyoshi Ikeda has booked one for me." 
 

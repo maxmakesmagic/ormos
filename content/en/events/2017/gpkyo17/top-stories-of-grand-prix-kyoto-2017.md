@@ -152,7 +152,7 @@ Parker's deck was defined by two copies of [Fraying Sanity](https://web.archive.
 *   [![Seer of the Last Tomorrow](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seer+of+the+Last+Tomorrow)](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seer+of+the+Last+Tomorrow)
 *   [![Compelling Argument](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Compelling+Argument)](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compelling+Argument)
 *   [![Adorned Pouncer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adorned+Pouncer)](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adorned+Pouncer)
-*   [![Renewed Faith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Renewed+Faith)](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith)
+*   [![Renewed Faith](https://i.ormos.uk/65/e2/65e2f922498f43fcfb95be6aabaab89cd755561b3428f2c60a4beac3674047f4.jpg)](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith)
 *   [![Sunset Pyramid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunset+Pyramid)](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunset+Pyramid)
 *   [![Strategic Planning](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strategic+Planning)](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strategic+Planning)
 

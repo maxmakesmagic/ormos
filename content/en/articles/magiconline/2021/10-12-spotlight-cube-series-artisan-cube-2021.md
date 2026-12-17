@@ -93,7 +93,7 @@ Before we delve into the card list, I want to point out that this cube has an em
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistmeadow+Witch)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistmeadow+Witch)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudgoat+Ranger)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger)
+[![](https://i.ormos.uk/f6/22/f622d28d1a74079826f5b97e0a266b015abb549ebbd488743d69018e559463af.jpg)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Control+Magic)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Control+Magic)
 
@@ -153,7 +153,7 @@ You can also play a control role in these colors with tons of high-value creatur
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Guttersnipe)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guttersnipe)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ninja+of+the+Deep+Hours)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours)
+[![](https://i.ormos.uk/fb/b3/fbb30a0319159e505ef72334a41b01c428bceb2e625f082485837d59ffa25ad7.jpg)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours)
 
 My personal favorite color combination, blue-red may be best fit to play a tempo role here. The archetype is full of spells that replace themselves, such as [Electrolyze](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze), [Exclude](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude), and [Repulse](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse), and creatures that deal direct damage to your opponent, such as [Electrostatic Field](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Field), [Thermo-Alchemist](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist), and [Guttersnipe](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guttersnipe). And finally good 'ol value with cards like [Cloudkin Seer](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudkin+Seer), [Fire Imp](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Imp), [Ninja of the Deep Hours](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours), and [Jhessian Thief](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jhessian+Thief).
 
@@ -163,11 +163,11 @@ Be no sleeper on this color combination's ability to shift into a full-on contro
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plague+Mare)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Mare)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Masked+Admirers)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masked+Admirers)
+[![](https://i.ormos.uk/d2/59/d259b7baa24e8e72f185f17a923ca9e5647bdd11c67e0a422c775947f341ab19.jpg)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masked+Admirers)
 
 Black-green has staying power and a knack for never running out of things to do with cards such as [Centaur Glade](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Glade). [Baloth Null](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baloth+Null) is a great embodiment of how this archetype packs a punch with its large body, yet fully invests in the turns to come. It's hard to out-grind this archetype when utilizing cards such as [Masked Admirers](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masked+Admirers) and [Slimefoot, the Stowaway](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slimefoot%2C+the+Stowaway). This may be the most resilient color combination in the whole cube.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame-Kin+Zealot)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame-Kin+Zealot)
+[![](https://i.ormos.uk/47/0a/470a00cb39f229da42871ccd3ab6a62f0f945150d48a9599c0e5a3eec3bee96e.jpg)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame-Kin+Zealot)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adanto+Vanguard)](https://web.archive.org/web/20211012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adanto+Vanguard)
 

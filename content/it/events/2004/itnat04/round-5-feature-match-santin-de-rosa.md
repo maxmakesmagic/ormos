@@ -66,7 +66,7 @@ render_recovery:
   - Oxidda Golem
   occurrences: 10
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm6_1.jpg)
+![](https://i.ormos.uk/91/97/9197118d352fb54b83791528ae153450c9b7bcbfae3dbca33d18fe61c177c1a6.jpg)
 
 Per la serie "Il Tavolo della morte", altro Feature Match per Andrea contro il nostro italoamericano preferito. Andrea è andato GR nel draft, ma con molte scelte dettate dalla pochezza delle buste aperte. Antonino invece gioca WR.
 
@@ -85,7 +85,7 @@ Andrea "che fa Slobad?"
  Antonino "I miei artefatti non moriranno..."  
  Andrea "ah..."
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm7_2.jpg)
+![](https://i.ormos.uk/99/e0/99e0f59e0e57890a3954033558baec593558af90a522566f9543b404d0705c8b.jpg)
 
 Unforge su Mazzafrusto e Slobad si salva grazie alla sua abilità, e poi, equippato dai nuovi Sostegni Opalini, si lancia all'attacco, mentre Andrea, sempre inchiodato a tre terre, si vede calare nel turno successivo uno Stendardo Leonino, cominciando ad intuire che il manascrew lo sta mettendo nei guai. Arriva, finalmente per il triestino, la quarta terra, e con essa il Tangle Golem che nelle intenzioni di Andrea dovrebbe tenere a bada l'intraprendente goblin, ma una fattucchiera per Antonino spazza via quella di Andrea; ancora Slobad va all'attacco, ma stavolta si schianta contro il Golem e le due creature ci lasciano. Ma qui Antonino prova ad equippare la maga e l'artiglio ne lascia solo il ricordo. Battipista per Andrea e Bonesplitter per Antonino, poi un Oxidda Golem scende e insieme all'elfo protetto dagli artefatti va a trovare Antonino. Ormai è quasi finita, ed una pescata fiacca di Antonino lo convince a lasciare perdere ed ammucchiare le sue carte.
 

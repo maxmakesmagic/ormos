@@ -185,7 +185,7 @@ Weissmanはカードアドバンテージの父だ。彼がこのコンセプト
 
 **革新したもの：ビートダウン**
 
-![](http://www.wizards.com/sideboard/GPSD99/images/gpsd12.jpg)
+![](https://i.ormos.uk/31/0a/310aae4f4e197fd74ca09139a0faedd6b1582f3329c90871ff9c83c7f56fbccb.jpg)
 
 それぞれの名前では余り知られていないが、DKLAはJusticeがその代表者としての役割を始めたときにそれを採用した。この４人のカリフォルニア人は、その突飛な行動と言う点で似たもの同士であったGab Tsang、Igor Frayman、Gabe Higa、Sigurd Eskelandが後に加入したが、人々にこのゲームの楽しみと、そして同時にマジックにはカードアドバンテージによって対戦相手をコントロールする以上のものがあるのだということに対する理解をもたらした。
 
@@ -195,7 +195,7 @@ Weissmanはカードアドバンテージの父だ。彼がこのコンセプト
 
 **革新したもの：トラッシュ・トーク**
 
-![](http://www.wizards.com/sideboard/images/USNAT01/929.jpg)
+![](https://i.ormos.uk/56/85/5685d705786a3bbcf83b0f12d584c080bcca8f0b1cfe6e5437cafb66bebfea57.jpg)
 
 オーケー、もちろんHammerがマジックというゲームにトラッシュ・トークというものを持ち込んだと言うわけではないよ。彼は初めてそれを使った人でもないし、かといって最後の人ではない。でも一番は誰かといったら・・・彼に刃向かうのは難しいだろうね。
 
@@ -213,7 +213,7 @@ HammerことShawn Regnierは一番初めのプロツアーでベスト８に入�
 
 **革新したもの：ルールの解釈**
 
-![](http://www.wizards.com/sideboard/images/GPdal00/fm3place.jpg)
+![](https://i.ormos.uk/c3/d5/c3d5391fc51ab5cd170ad734d5fb2ea56c7a9b4f00cf223398d854a8ed51eedb.jpg)
 
 もちろんPlaceがこれ自体を発明したわけではない。PCLとTongoは創世記からこれをやっていたが、しかしMattはいわばマスターだった。中西部の新顔の子供であったPlaceは、プロツアーが始まる前、その地域のトーナメントシーンを牛耳っていた。それを成し遂げたのは、実質トータルで３回しかドラフトを練習しなかったにもかかわらずプロツアー・マインツに勝利したときで、これが彼の持つ才能を示していると言える。
 
@@ -235,7 +235,7 @@ Alanが作ったのにはGodzillaもあればTurbo Xeroxもある。彼はミラ
 
 **革新したもの：ヨーロッパの強さ**
 
-![](http://www.wizards.com/sideboard/images/gppra01/867.jpg)
+![](https://i.ormos.uk/a1/5e/a15e314febbfaa0e0bd2a10568e6d071275426cb33d3141d6657445e35b5515d.jpg)
 
 もう一人このゲームを非常に楽しんでいた人間であるJakub Slemrはこのゲームの初期からのプレイヤーだ。確かに、Olle RadeやFrank Adlerの様な、他のアメリカ人でないプレイヤーもビッグタイトルを獲得はしていたが、しかしJakubが世界選手権で優勝したとき、それはさながらアメリカにおける目覚まし時計のようなものだった。もはや戦いは世界全体で行われているのだ、と。
 
@@ -245,7 +245,7 @@ Alanが作ったのにはGodzillaもあればTurbo Xeroxもある。彼はミラ
 
 **革新したもの：チーム**
 
-![](http://www.wizards.com/sideboard/PTNY0001/images/528.jpg)
+![](https://i.ormos.uk/78/b8/78b8d597977f65880606bb389d3f1871710513cd9d41ed921756ed7968ed6157.jpg)
 
 YMG（Your Move Games）、Jumble、Godzilla、Mogg Squad、Deadguy、Punisher、その他もろもろの前には、PCLがあった。プロツアー時代における最初の真の偉大なチームであるPCLはかつて、メインイベントとサイドイベント両方において猛威を振るっていた。彼らは他の誰よりも数の強さというものの重要性を理解していた。彼らがもたらした前例は、現在のプロツアーにおける最高のチームに受け継がれており、近い将来においてもそれは続いていくことだろう。
 
@@ -255,7 +255,7 @@ PCLはJusticeとPoulterをプロツアー・ニューヨークのベスト8 に�
 
 **革新したもの：インターネットの活用**
 
-![](http://www.wizards.com/sideboard/images/PTCHI00/921.jpg)
+![](https://i.ormos.uk/22/c3/22c3990a8a08e6150c986a552604396f39ad2ecc42e2409cb6e372de96a0707e.jpg)
 
 彼自身がプロプレイヤーなわけではないが、Frank Kusumotoはこのリストの中で最も重要な革新をもたらした人物かもしれない。海軍士官でありマジックの熱狂的なファンであるFrankは、ニュースグループでHackerやWeissmanなどがニュースグループにもたらした、このゲームに関する論理的な説明のトレンドのようなものに気づき、よりよい考えをまとめ上げて自分のウェブサイトであるwww.thedojo.com（訳注：現在はすでに閉鎖されています）に掲載した。ちょっとした趣味で始まったものが、情報に飢えたゲーマーが増えるに従って、次第にその時間のほとんどを要するようになり、その言葉は群をなして広がっていった。
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: a46eb5d245961cdb7db991db796d6d5f837bca3423cb5256e7a7e832e27738bf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/spnat04/dr3_1.jpg)
+![](https://i.ormos.uk/be/d4/bed425a4a3b632cdb5537afaba549a64854bc6f1ae7a478dd35bfdeef564eafb.jpg)
 
 *MIRRODIN*  
 [Skyhunter Patrol](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Patrol) sobre [Shatter](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter), [Great Furnace](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace), Myr Rojo  

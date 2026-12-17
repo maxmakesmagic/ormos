@@ -69,7 +69,7 @@ render_recovery:
   - Arcanis, the Omnipotent
   occurrences: 14
 ---
-![](http://www.wizards.com/sideboard/images/mi02/a980.jpg)
+![](https://i.ormos.uk/49/42/4942535e3a82a14f39920fc2b72151bb92dbdfcdb8d9480561ecd8b18d218038.jpg)
 
 Initially derided as the format that received the least playtesting, Two-Headed Giant Sealed turned out to be a bigger success than any of the players expected. Even getting past the griping about monstrous card pools and the hassle of passing priority so often, it was far from a chore.
 
@@ -87,11 +87,11 @@ Insurrection
 
 When Dave Price read this card, he practically fell out of his chair. Not only would it, in all likelihood, give him enough creatures to swing for the win in one go, it would also leave his opponents unable to block. Though he never got to swing for the win with it, he did turn it over with Goblin Machinist for big damage.
 
-### Syphon Mind  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### Syphon Mind  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Eivind Nitter took a second look at this card and started demanding that they not only run it, but its father Syphon Soul. Cooler heads prevailed, and only the Mind ended up making the cut, but wow does this card come home big in multiplayer. Ditto for Screeching Buzzard, who even as a chump blocker churns out the card advantage.
 
-### Blatant Thievery  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### Blatant Thievery  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 The common consensus is that you really need something special to play blue, and even then you might end up doubling-up on the wrong commons, like Airborne Aid instead of Ascending Aven. For instance, Brian Kibler couldn't even be swayed by Arcanis, the Omnipotent. But, provided you had the strength in blue, Blatant Thievery was a card you wanted to see. Sadly, Eivind Nitter never drew the one he ended up playing.
 

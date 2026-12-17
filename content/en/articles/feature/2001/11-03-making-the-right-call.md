@@ -78,7 +78,7 @@ This article is intended to give new judges some frame of reference from which t
 
 I'll begin by discussing some of the principles on which I base many of my decisions, followed by some practical examples of situations that have come up in my own experience. I'll describe how I handled the situation and discuss what did or did not work in the ruling -- why it was effective, fair, or logical or perhaps why it was complete and utter trash. I invite anyone with their own ideas or interpretations to email me at jbness@msn.com if you'd like to discuss them further.
 
-![](http://archive.wizards.com/sideboard/images/CANNAT01/939.jpg)  
+![](https://i.ormos.uk/16/d2/16d2307a50a7f0aa7aac8e216d324b13f9e155e8a095cd8e725a3619c61603e2.jpg)  
 *Jason Ness shares his insights in this very helpful article*
 
 ### Advantage Gained/Lost
@@ -168,7 +168,7 @@ At one point a question came up regarding Jolrael, Empress of Beasts from Prophe
 
 This year at Canadian Nationals I came to Ottawa expecting to be a model for good judging and a shining example of consistent, confident, and correct rulings. Once again humility found a way to beat me in the head. On day 1, I was atrocious
 
-![](http://archive.wizards.com/sideboard/images/CANNAT01/969.jpg)  
+![](https://i.ormos.uk/12/16/12167d83323dda7efebb9fde30498f28eef4ac318918200e3b6050d304dadf18.jpg)  
 *Judges supervise the draft at the Canadian Nationals.*
 
 *   During the draft, I mistakenly thought that a player had missed a pick, and I tried forcing him to "goof grab."  

@@ -97,7 +97,7 @@ render_recovery:
   - Ray of Revelation
   occurrences: 69
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a753.jpg)
+![](https://i.ormos.uk/a1/d2/a1d23f38e93520d529a8423413ece3e8d931cbc79090268d5be193d19fafa186.jpg)
 
 How fitting that these two should find themselves across from each other on Day 3, the Block Constructed day. They last met in The Pit at Pro Tour - Osaka, where Davis took the match with Psychatog against Kibler's crazy blue-black-red control deck. Today Davis is with Speculation Blue-Green, and Kibler is running Mono-Black.
 
@@ -107,7 +107,7 @@ He also didn't have Envelop for the Mutilate that cleared his board. Deep Analys
 
 Mirari hit, and now Davis was in trouble. He busted out Mongrel and Roar token, and a pair of Edicts brought him down to just Roar. Davis brought Kibler to two and thought hard. Another Speculation got him Krosan Reclamation and two Analyses.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a752.jpg)
+![](https://i.ormos.uk/9b/86/9b868150b928cfbac8453610f11fd0b1ceba4cef556dc9e861117c378460d468.jpg)
 
 Kibler untapped, then activated his Coffers for six. Rancid Earth hit both untapped Islands with the help of Mirari. Davis floated one. Kibler entered his attack step. Davis put the Edict back with Reclamation. Kibler just Tutored twice, getting Innocent Blood and Tutor, finishing off the token.
 
@@ -117,7 +117,7 @@ Kibler 1 - Davis 0
 
 Davis had no play for his first two turns, while Kibler got his Nantuko Shade out. Davis matched with Wild Mongrel, Enveloping a Chainer's Edict. Then he tapped out for Wonder. Hardly the best beatdown draw ever.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a751.jpg)
+![](https://i.ormos.uk/22/5b/225b0326ad6289862a63c05e059cb2ddf89e0856c4512050e2a1dbe4fdbca9d0.jpg)
 
 Kibler hit for four and dropped a second Shade. Davis's men returned the favor. Quiet Speculation got him two Roars and a Deep Analysis. Aquamoeba joined his squad. Kibler laid a fifth land and served. Davis let them through. That let Kibler use his mana to play Haunting Echoes, stripping Davis's whole game.
 

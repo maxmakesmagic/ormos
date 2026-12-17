@@ -65,7 +65,7 @@ render_recovery: []
 
 After going 8-0 on Day 1, ABU led the pack as the only undefeated team, but Absolute was hot on their heels at 7-1.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/898a.jpg)
+![](https://i.ormos.uk/05/0e/050e40ee07bb5d0dd5738ba2c067e58773ef7e2e0312d06bc3c16d1fc6937b05.jpg)
 
 By the time any of the other games on the table had seen a land played, Fuller had already seen his [Kavu Aggressor](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Aggressor) die, leaving him a [Nomadic Elf](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomadic+Elf), while Hiroto had an Island, a Plains, a Forest, and a Mountain out, a very impressive spread of mana. Fuller's [Frenzied Tilling](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Tilling) barely put a dent in the mana development, but it gave Fuller enough mana to bust out a [Verdeloth the Ancient](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdeloth+the+Ancient), with kicker 4 (putting out four 1/1 Saproling tokens that Verdeloth made into 2/2s).
 

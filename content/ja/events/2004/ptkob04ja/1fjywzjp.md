@@ -373,7 +373,7 @@ Peset は 3 本目のサイドボードで《静電気の稲妻/Electrostatic Bo
 
 先程の負け方もあり、荒れる Fiori 。
 
-![](https://www.wizards.com/sideboard/images/ptkob04/qf3_1.jpg)
+![](https://i.ormos.uk/f5/83/f58398e19c4ea469c0137db278bcc0a70aa9a828de204da423c72e18c641ea9b.jpg)
 
 出来る事といえば、《炎歩スリス》を走らせてみることくらいだが、これはあっさり《静電気の稲妻》で墓地へ送られる。対照的に軽快に攻撃をする Peset 。
 

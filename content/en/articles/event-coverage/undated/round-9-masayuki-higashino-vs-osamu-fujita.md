@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/932.jpg)*Masayuki Higashino vs. Osamu Fujita*
+![](https://i.ormos.uk/26/e7/26e7197c7837327a87a3726a6b4ba406ac4925ef92ec6964de7e312ba9b5f83f.jpg)*Masayuki Higashino vs. Osamu Fujita*
 
 Looking at these two combatants, it seemed as if they had dressed with the intention of facing each other in the Feature Match area. Masayuki Higashino, Champion of Grand Prix - Hiroshima, dressed in his trademark all-black outfit, complete with blazer and black mana symbol T-Shirt. Osamu Fujita, best known as a member of new Japanese powerhouse Anchans, was clad in denim, head to toe.
 
@@ -54,7 +54,7 @@ Higashino thought hard before choosing to keep a hand of green cards, Patchwork 
 
 Fujita lay in wait, playing out Hallowed Healer. Higashino hit again and made a second Squirrel. With the Healer online, Fujita was happy to swing with Visionary and Lunatic. The squirrels and Visionary went to the graveyard. Fujita showed no sign of slowing down, playing Dwarven Strike Force.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/931.jpg)*Osamu Fujita*
+![](https://i.ormos.uk/f4/10/f4107f2a9ee16703f3a2d48ab324618edc0bd6adbd65cea20cce0af45f68c125.jpg)*Osamu Fujita*
 
 Higashino was now on the defensive. He made a Wild Mongrel and held back. Fujita reinforced that idea with Savage Firecat. 7/7 was a little more than Higashino could handle. He added a Lithatog to his team, and soaked seven damage. An end-of-turn Blazing Salvo on the Healer did five to Fujita, knocking him to eleven.
 
@@ -66,7 +66,7 @@ Even if Fujita blew up the Gnomes with his Lunatic and prevented damage with his
 
 Still reeling from the surprise loss, Fujita mulliganed in game two, then kept his mediocre six-card hand. Higashino also went for seconds, but his was gangbusters. He had Druid Lyrist to start the beatdown, Engulfing Flames for Fujita's Barbarian Lunatic, and then Patchwork Gnomes to keep the hits coming. Fujita's next play was a woefully inadequate Ember Beast.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/930.jpg)*Masayuki Higashino*
+![](https://i.ormos.uk/ad/c5/adc5e23fffe724ca35464ede70584cf83b628ad838f26591041117c810771667.jpg)*Masayuki Higashino*
 
 Higashino showed no mercy. Down came Barbarian Lunatic, and when Fujita had no further play, he swarmed the Red Zone. Fujita's Blazing Salvo played Lava Axe, doing nothing to protect him. When Fujita finally found a plains to cast Mystic Visionary, readying the Ember Beast for defense, Higashino's deck was all to happy to offer up the fourth land necessary to bring back Engulfing Flames for an encore.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 14642c949e3f53edf8a2fd5d1ef6b03d54fab760f3115c2c96aa7a7c03ce6cdf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/itnat04/dr3.jpg)
+![](https://i.ormos.uk/d9/8c/d98cd29ec35d51a3cf16fa6900f280f5104b98f43789dc6663c5d65384acbc11.jpg)
 
 Nel tavolo 1 dei Nazionali Italiani abbiamo uno dei giocatori più skilled in limited a punteggio pieno. 
 

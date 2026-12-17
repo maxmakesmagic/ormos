@@ -1915,7 +1915,7 @@ PTサンディエゴ。
 
 ### 山本 賢太郎(東京)
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/Yamaken.jpg"><br><i>シールド構築する山本 賢太郎</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/33/4f/334f36342ae70ff3c70478c5102bc1735c25ce4daf466eacfcb2a94b45128f72.jpg"><br><i>シールド構築する山本 賢太郎</i></td></tr></tbody></table>
 
 **山本**　「まぁ、弱いんじゃないですかね」
 
@@ -1939,7 +1939,7 @@ PTサンディエゴ。
 
 ### 金子 真実(埼玉)
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/Kaneko.jpg"><br><i>フィレンツェで個人タイトルも獲得した金子</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e7/d1/e7d1e855dac13c5b0665f5e6bf6b57a6a79d60ab7e0ad633504efcc1daee94b4.jpg"><br><i>フィレンツェで個人タイトルも獲得した金子</i></td></tr></tbody></table>
 
 **金子**　「テンポ勝ちは選択肢に無い。基本はレアをはじめとしたパワーカードを軸に構築するべきですね。」
 
@@ -1955,7 +1955,7 @@ PTサンディエゴ。
 
 ### 樽 元気(神奈川)
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/Taru.jpg"><br><i>神奈川の古豪、樽</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/84/5d/845ded1c3b8f4dafaa9d7cc075fc1fb4c5c916c7fb67da9602b5290b798b9fee.jpg"><br><i>神奈川の古豪、樽</i></td></tr></tbody></table>
 
 **樽**　「多色にこだわるより、できるなら少な目の色でまとめたい。多くても2色にタッチ1色が限界かな。」
 
@@ -1989,7 +1989,7 @@ PTサンディエゴ。
   
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/Mitchell.jpg"><br><i>レベル3ジャッジ、ミシェル・ヴァルドバウアー（福岡）</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7d/8b/7d8bc018d8b7467d9d3168e14bf89b532243859464af00f328a8f5e40f5831e4.jpg"><br><i>レベル3ジャッジ、ミシェル・ヴァルドバウアー（福岡）</i></td></tr></tbody></table>
 
 プロプレイヤークラブの設立以来、洋の東西を問わずして強豪たちは世界中を飛びまわるようになった。中村 修平の旅行記（[マジックプレイヤー的地球の歩き方](https://web.archive.org/web/20071113234426/http://www.wizards.com/leaving.asp?url=http://mtg.takaratomy.co.jp/others/column/nakamura/arukikata/index.html&origin=mtgevent_gpkit07_jblog1)）などを読んでいただけると、そのライフスタイルがどんなものか、おわかりいただけるだろう。
 
@@ -2009,7 +2009,7 @@ PTサンディエゴ。
 
 「日本で暮らしながら日本語のスキルを磨いて、ゆくゆくは翻訳や通訳といった仕事にたずさわれるようになりたいです。予定では、少なくとも2年くらいは日本で暮らしてみようと思っています」
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/Mitchell2.jpg"><br><i> 「英語のわかるジャッジ！」と引っ張りだこのヴァルドバウアー</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3a/9b/3a9b73db47ea7ea3346639780a02f4fa540e2fcf8f80b14144f9623ab63e67af.jpg"><br><i> 「英語のわかるジャッジ！」と引っ張りだこのヴァルドバウアー</i></td></tr></tbody></table>
 
 まだ日本に渡ってきたばかりのヴァルドバウアー。そんな彼がアメリカ人として強く感じていることが「たてまえ」の難しさだ。
 
@@ -2028,7 +2028,7 @@ PTサンディエゴ。
 
 **斎藤 友晴(東京) vs. 大澤 拓也(神奈川)**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/r4_saito_osawa.jpg"><br><i>斎藤 友晴 vs. 大澤 拓也</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/91/e5/91e533383decefe8a1e272dc2daa1c3ef5d53b10e7520f188ad78c9476be1db6.jpg"><br><i>斎藤 友晴 vs. 大澤 拓也</i></td></tr></tbody></table>
 
 まず、最初に目をつけたのは、Player of the Yearレースを単独トップで走っている「ストンピーの貴公子」斎藤 友晴(東京)と、今シーズン最初のPTジュネーブでの不遇だか自業自得だかの準優勝による大量得点で今シーズンの目標である「まったりとレベル5」をなんとか達成出来そうと言う「リミテッドの王者」大澤 拓也(神奈川)による対戦。
 
@@ -2068,7 +2068,7 @@ Vividランドセットから、《森林の変わり身Woodland Changeling》�
 
 **三田村 和弥(千葉) vs. 三原 槙仁(東京)**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/r4_mihara_mitamura.jpg"><br><i>三原 槙仁 vs. 三田村 和弥</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0c/0e/0c0ef18313d05df51a2fd2eaa543a3e928f69e5d9e6a1bce0411a4159c21483f.jpg"><br><i>三原 槙仁 vs. 三田村 和弥</i></td></tr></tbody></table>
 
 さて、ここで別のテーブルに目を向けてみよう。
 
@@ -2112,7 +2112,7 @@ Vividランドセットから、《森林の変わり身Woodland Changeling》�
 
 *三原　1－2　三田村*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/r4_komuro_nakajima.jpg"><br><i>小室 修 vs. 中島 主税</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/eb/f1/ebf1c72c3eef4ddf7a6c03860aa5eff779dcebdc5e59b84a9873d46ff4fc84bf.jpg"><br><i>小室 修 vs. 中島 主税</i></td></tr></tbody></table>
 
 三原・三田村のGame 3があまりにもあっという間に終わってしまい時間が余ったので、「華麗なる天才」小室 修(東京)の華麗な美技に酔いしれておこう。
 
@@ -2147,7 +2147,7 @@ Game 1を《誘惑蒔きSower of Temptation》によるボードアドバンテ�
 
      *By Naoaki Umesaki*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/R4_Coimbra.jpg"><br><i>Andre Coimbra（ポルトガル）</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ac/70/ac70e42cae12ea31f6c2ac1c99e24109eadaa29509c00081ded83f93e17ee585.jpg"><br><i>Andre Coimbra（ポルトガル）</i></td></tr></tbody></table>
 
 世界中のイベントを回りながらマジックを楽しんでいる旅人系プロプレイヤーであるアンドレ・コインブラ（Andre Coimbra/ポルトガル）に、このグランプリが行われている九州を代表して熊本在住の石丸 健（熊本）が立ちはだかる。
 
@@ -2159,7 +2159,7 @@ Game 1を《誘惑蒔きSower of Temptation》によるボードアドバンテ�
 
 **Game 1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/R4_Ishimaru.jpg"><br><i>石丸 健（熊本）</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/05/1e/051e642f113252808e5ba52a7c1ea7165d2602c90c5ff495724dbd30e9868b55.jpg"><br><i>石丸 健（熊本）</i></td></tr></tbody></table>
 
 石丸が小気味良い展開から4ターン目に《突風粉の魔道士/Galepowder Mage》を場に繰り出してゲームの流れをつかむかと思われたが、対するコインブラは《突風粉の魔道士》を《木化/Lignify》で対処し、《エルフの小間使い/Elvish Handservant》を覇権しての《レンの地の群れ使い/Wren's Run Packmaster》を場に繰り出し、そのトークン製造能力で反撃に出る。
 
@@ -2196,7 +2196,7 @@ Game 1を《誘惑蒔きSower of Temptation》によるボードアドバンテ�
 
      *By Daisuke Kawasaki*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/French.jpg"><br><i>Olivier Ruel と Raphael Levy</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d1/1f/d11faeb92241a6611280fc5ec6a56f0909b4c2229fb0eb69c34deffd1d8a4292.jpg"><br><i>Olivier Ruel と Raphael Levy</i></td></tr></tbody></table>
 
 いわゆるサーキット(=遠征)組を中心に日本人が世界各地のグランプリをまわり成績を残していくのが当たり前の風景となった昨今。すでに日本勢の実力は世界の認めるところとなっているのは周知のことだろう。
 
@@ -2273,7 +2273,7 @@ Levyは具体例を挙げながら説明してくれた。
 
 いまや、プロツアー王者、Player of the Yearといった一流の肩書きをもった強豪たちがひしめきあうマジック大国となった日本。そんな中でも、ひときわ大きな存在感と伝説を輝かせる二人のプレイヤーのマッチアップをお届けしよう。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/R5_Kuroda_Fujita.jpg"><br><i>黒田 正城 vs. 藤田 剛史</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7f/44/7f44c7e47e97251d52de6960a34dde57f5b846ece30d5aef9241b0f3f8c8f7fe.jpg"><br><i>黒田 正城 vs. 藤田 剛史</i></td></tr></tbody></table>
 
 プロツアー神戸（ミラディン・ブロック構築）において日本人初のプロツアー王者となった黒田 正城。対するは、今年12月にニューヨークで開催される世界選手権で第三期マジック殿堂入りを果たすことになる藤田 剛史。超一流の、そして友人同士としても知られる二人である。
 
@@ -2325,7 +2325,7 @@ Levyは具体例を挙げながら説明してくれた。
 
 **津村**　「久也さんは当時から活躍してて、雑誌とかにも載っていて存在を知っていたから対戦の時は凄く緊張したんですよ」
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/R5_tsumura_tanaka.jpg"><br><i>津村と田中の試合は昔話からはじまる和やかなものとなった</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/13/99/13999cb439c942a9a269278be8e8406c99831ded8924908723e13c9173406322.jpg"><br><i>津村と田中の試合は昔話からはじまる和やかなものとなった</i></td></tr></tbody></table>
 
 昔懐かしい話で、空気が和む。  
  そんな時間はあっという間に過ぎ、デッキチェックの終了と同時にお互い戦闘モードに入り戦いが始まった。  
@@ -2377,7 +2377,7 @@ Levyは具体例を挙げながら説明してくれた。
 
 と、いつものごとく、謙虚だか慢心だかわからないコメントの森。とはいえ、ここまで全勝で進めてきているあたり、復帰戦としてはまずまずの滑り出しと言えるのではないだろうか。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/R6_mori_kobouchi.jpg"><br><i>森 勝洋 vs. 窪内 直樹</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/10/0d/100d37dbfcf867a002d99db720c07657bf21454f58394ac9cd9581d4c107e864.jpg"><br><i>森 勝洋 vs. 窪内 直樹</i></td></tr></tbody></table>
 
 そんな森を迎え撃つのが、窪内 直樹(千葉)。
 
@@ -2454,7 +2454,7 @@ Game 1を制した《増え続ける成長/Incremental Growth》も《妖精の�
 
 全勝卓から、浅原 晃vs.Tsai Chi-Chunの戦いをお届けしたい。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/R7_Asahara_Tsai.jpg"><br><i>浅原 晃vs.Tsai Chi-Chun</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1d/23/1d231c2a24513c31ef80cf370ee29b59ecfa08acc28f7b0033fea01375726a7e.jpg"><br><i>浅原 晃vs.Tsai Chi-Chun</i></td></tr></tbody></table>
 
 Tsaiは台湾から東京の学校に留学してきている学生で、関東圏のイベントではよくその顔を見るプレイヤーだ。今日は、地元・台湾から遊びにきている台湾のプレイヤーの通訳としても、大活躍である。デッキは、青赤タッチ白黒。
 
@@ -2501,7 +2501,7 @@ Tsaiは苦笑しながら「ありがとうございました」と投了を宣�
 
 *By Daisuke Kawasaki*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/7-0Players.jpg"><br><i>ここまで7戦全勝、（左から）浅原、今川、Park(朴)、津村、三田村、山下</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f3/15/f315230aeedc1a0a8a0ebb2b18a490e976a20ea26d5c0c048c31b434b5de7b78.jpg"><br><i>ここまで7戦全勝、（左から）浅原、今川、Park(朴)、津村、三田村、山下</i></td></tr></tbody></table>
 
 デック構築の方法論にも諸説飛び交い、過去屈指の難易度を誇ったこのローウィンシールド。
 
@@ -2585,7 +2585,7 @@ Tsaiは苦笑しながら「ありがとうございました」と投了を宣�
 
 壮絶なトップデック合戦。だが、浅原のライフにはまったく余裕が無いため、ちょっとの優位をも許せない状態だ。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/8-0.jpg"><br><i>初日全勝の栄誉を掴んだのはPark（朴）、津村、今川！</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2e/a8/2ea89562b4d3eb61d49b61d588a8ac84a1c2df98954025eb5d10ad01c627c9ae.jpg"><br><i>初日全勝の栄誉を掴んだのはPark（朴）、津村、今川！</i></td></tr></tbody></table>
 
 結果《泥棒スプライト/Thieving Sprite》が浅原の最後のライフを削りきった。
 
@@ -2610,7 +2610,7 @@ Tsaiは苦笑しながら「ありがとうございました」と投了を宣�
 
 **ローウィンのシールド戦って？**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/MoritaSealed.jpg"><br><i> 森田 雅彦</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/66/0a/660a6adcfda161b446a84e4ffc9658324d8c601bd1d66dd1efe7196b401d8fac.jpg"><br><i> 森田 雅彦</i></td></tr></tbody></table>
 
   
 
@@ -2636,7 +2636,7 @@ Tsaiは苦笑しながら「ありがとうございました」と投了を宣�
 
 **大会開始、そしてデッキ構築**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/MoritaSealed2.jpg"><br><i> 森田のシールド構築術は二色をベースに除去をタッチするスタイルだ</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/df/b0/dfb03da877ccca91dc004f7f085b23fd0544b0317fe5e11ef631812a5569050c.jpg"><br><i> 森田のシールド構築術は二色をベースに除去をタッチするスタイルだ</i></td></tr></tbody></table>
 
   
 
@@ -2862,7 +2862,7 @@ Tsaiは苦笑しながら「ありがとうございました」と投了を宣�
 **Draft Report: 第１ドラフト1番卓**  
 **By Naoaki Umesaki**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/DRAFT1_POD1.jpg"><br><i> 栄光の1番卓、（左上から時計回りに）森、川田、Tsai、今川、Park、三田村、浅原、津村</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/77/b9/77b9e1131f8e01bf3cff90dac15e54823215f0df39b327e83a6132e12cea6f46.jpg"><br><i> 栄光の1番卓、（左上から時計回りに）森、川田、Tsai、今川、Park、三田村、浅原、津村</i></td></tr></tbody></table>
 
   
 
@@ -2890,7 +2890,7 @@ Tsaiは苦笑しながら「ありがとうございました」と投了を宣�
 
 **1 Pack目**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/draft04.jpg"><br><i> 今川は《白熱の魂炊き》からスタート！</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a8/28/a82877eb684fd249c6856a410b7cbfd18be67147cde7ee00d73e0438c90dbed3.jpg"><br><i> 今川は《白熱の魂炊き》からスタート！</i></td></tr></tbody></table>
 
   
 
@@ -3057,7 +3057,7 @@ Tsaiは苦笑しながら「ありがとうございました」と投了を宣�
 
 今川の上席であるPark,Jun-Youngのデッキは、序盤からのビートダウンすることを意識した感じの綺麗な緑白ツリーフォーク／エルフ。  
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/draft05.jpg"><br><i> 朴は緑白エルフ／ツリーフォーク</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/37/5c/375c7893a3acc2b25e03467a5f6c90f44979905517a803803522fd5717fe93d5.jpg"><br><i> 朴は緑白エルフ／ツリーフォーク</i></td></tr></tbody></table>
 
   
 
@@ -3133,7 +3133,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 
 **今川 浩正(大阪) vs. 朴 俊英(韓国)**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/R9_park_imagawa.jpg"><br><i>全勝の二人が直接対決: 朴 vs. 今川</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dd/fd/ddfd2bcc418f8a2bec8eee675c77fb2538477253c177bcc3ec36e742bb29724d.jpg"><br><i>全勝の二人が直接対決: 朴 vs. 今川</i></td></tr></tbody></table>
 
 *今川: 赤黒タッチ青／エレメンタル*  
 *朴: 白緑／ツリーフォーク・エルフ*
@@ -3180,7 +3180,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 
 **栗原 伸豪(東京) vs. 森田 雅彦(大阪)**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/R9_morita_kurihara.jpg"><br><i>グランプリ・バンコク勝の再現: 森田 vs. 栗原</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8d/61/8d61cfa728753d2e48624457c7964389a2feffc16d301a06855ff028776cae8d.jpg"><br><i>グランプリ・バンコク勝の再現: 森田 vs. 栗原</i></td></tr></tbody></table>
 
 *森田:緑黒／エルフ*  
 *栗原:赤タッチ白／巨人*
@@ -3195,7 +3195,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 
 *By Daisuke Kawasaki*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/TheNortrious4.jpg"><br><i>勢揃いした強豪たち、（左から）森、津村、浅原、三田村</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1b/b8/1bb8360265898f54369220d76d3b8e2949502f1402a0ccc2d6bec7fb9602bd29.jpg"><br><i>勢揃いした強豪たち、（左から）森、津村、浅原、三田村</i></td></tr></tbody></table>
 
 1 今川 浩匡(大阪)  
  2 Tsai Chin-chun(台湾)  
@@ -3302,7 +3302,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 
 **三田村**　「クリーチャー少ないですねぇ...しかも全体的に線が細い...厳しいですね。」
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkit07/draft01.jpg"><br><i>森 勝洋</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/20/bd/20bd2ab75afbacf99cf873ad9ae1ce6574ee82c972c15e4b3d60e36bb5023355.jpg"><br><i>森 勝洋</i></td></tr></tbody></table>
 
 この4人に関しては、完全に卓上の支配者であった森 勝洋は、ここで《名も無き転置/Nameless Inversion》をファーストピック。この《名も無き転置》と《黄金のたてがみのアジャニ》という2枚のファーストピックをタッチしたほぼ赤単の巨人デックを構築する。
 

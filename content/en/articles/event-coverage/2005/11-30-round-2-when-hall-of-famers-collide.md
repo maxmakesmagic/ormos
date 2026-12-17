@@ -58,7 +58,7 @@ I'm going to spare you the lengthy introductions and simply direct you to the [H
 
 As the competitors shuffled up, Darwin asked about Alan's first round. It was an unorthodox tale involving [Early Harvest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest)-fueled shenanigans culminating in a giant [Maga, Traitor to Mortals](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maga%2C+Traitor+to+Mortals) that ended Alan's life in one fell swoop. At the end of the story, he shrugged. "The problem was I didn't know it was combo, so I tapped out," he added with a sheepish grin.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r2_rings.jpg)*Rings, my precious….*
+![](https://i.ormos.uk/7d/d3/7dd33cdf99f292768693ba0d60a6f57e9a0e76ffdf86e2a18821113b1b155936.jpg)*Rings, my precious….*
 
 Meanwhile, Alex Schvartsman wandered over, his eyes drawn by a pair of gleaming objects on the side of the table. "Are those actually Hall of Fame rings?" he asked, envious. They handed him one and he looked it over, clearly impressed.
 
@@ -74,7 +74,7 @@ However, Darwin still had no lands, even after digging with his Top. "Wow, we su
 
 Eventually he found a third land, but Darwin had now found a fourth, and was able to play a [Sakura-Tribe Elder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) into [Remand](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) and then replay him immediately. Alan, even with the extra card, was still stalled on three and had to discard yet again. From the bridge (the spectators were standing on a Japanese-themed bridge), Scott Johns called down "I told you 17 lands wasn't enough!"(This was, of course, a reference to Alan's long history of playing constructed decks with only that many lands.)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm2_comer.jpg)*Alan clearly was enjoying himself Wednesday.*
+![](https://i.ormos.uk/e4/7d/e47d1bfcd729597169f8e3f14f00a40eee7ede49c76bcc253ad6d55310e6024d.jpg)*Alan clearly was enjoying himself Wednesday.*
 
 Alan discarded [Eye of the Storm](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm) and quickly handed it to Darwin, who paused, eventually admitting, "Wow, okay, I don't…really want to know." He clearly wasn't used to seeing that card in an opponent's deck (and honestly, who is?).
 
@@ -114,7 +114,7 @@ Unfortunately, he couldn't find a way to deal with the [Naturalize](https://web.
 
 Alan Comer 1, Darwin Kastle 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm2_kastle2.jpg)*Darwin battled back for a Game 2 win.*
+![](https://i.ormos.uk/6c/90/6c90cf93ff6a80bfaa6873f67040d7ed93f7548a9e96f995dbcb141e76f02aed.jpg)*Darwin battled back for a Game 2 win.*
 
 ### Game 3
 
@@ -137,7 +137,7 @@ Interestingly, Darwin was already at 9 from painland damage.
 
 Going back to what he knew, he attacked for two with his Elders, but soon he had to decide what to do with the rest of his turn. He started mumbling under his breath, "If I play this, and you have a counter…(mumble mumble, mumble mumble mumble)…If I play this…hmm, this has got to be the right play."
 
-![Eye of the Storm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eye+of+the+Storm)
+![Eye of the Storm](https://i.ormos.uk/3b/f0/3bf0b51c5d235de4178ce84c6647a0fb5217e86c5357bd9a788a494b2deb3849.jpg)
 
 He announced [Persecute](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) targeting Alan, who allowed [Eye of the Storm](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm) to remove it from the game. Alan then responded with [Remand](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) targeting the copy of [Persecute](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute). Darwin paused. He asked a 10-minute question that I half wish I could remember from memory, but honestly, you're probably better off worrying about more important things. Alan answered succinctly, "Yes."
 

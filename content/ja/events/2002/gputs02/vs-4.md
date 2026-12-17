@@ -121,7 +121,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gputs02/925.jpg">&#10;        <i>グレイビーかマスターズか</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/af/06/af0661e291c5d7d933face356abfd254c3e37e09087926d14826fabfca8881f7.jpg">&#10;        <i>グレイビーかマスターズか</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 「なかしゅうがマリガンした上で、事故れば勝ち目あるやろ」と、藤田談。
 

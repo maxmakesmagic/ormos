@@ -88,7 +88,7 @@ render_recovery:
 ---
 ## It is what?
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa185_picMain_en.jpg)
+![](https://i.ormos.uk/eb/45/eb459a03dbd9f6de8353bab759edd80f1a8b18fde2b13c35e260aa8aed52b317.jpg)
 
 Thanks to my readers for seeing this article all the way through! I know it was probably difficult at times, but I'm sure now you agree it was worth it.
 
@@ -165,7 +165,7 @@ Another complication will come as your group struggles to remember that your [Ra
 
 But maybe you're more pleasant than I am. If so, you're in luck: you can still play this format. Just replace the word "draw" in the rules (and on any cards) with "pull at random from your graveyard to your hand".
 
-![Crucible of Worlds](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible+of+Worlds)
+![Crucible of Worlds](https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg)
 
 Even with those caveats, it's natural to ask: how on earth will I draw anything? More to the point, how will I play lands? Personally, I'd recommend a "free" [Crucible of Worlds](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) for the entire table – but otherwise make people start with the seven cards they have, and that's it. How they get access to the rest of their cards is up to them. What are we, holding hands here? Sure, it gives black and green an unfair advantage. And [Morality Shift](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morality+Shift) becomes a "bomb". So? Cry me a river.
 
@@ -177,7 +177,7 @@ Okay enough teasing, here's the format: you play with regular decks, except…oh
 
 Before we get into the meat of the article, I'd like to present this caveat: not every format I suggest will be a raging success. No doubt you'll spot some seams in the format that need sealing. (Maybe some of you already have! Hey, no peeking!) But there are at least five reasons you'll love this format. I promise – you can't miss them.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa185_pic1_en.jpg)
+![](https://i.ormos.uk/1b/41/1b4119a1fc23e76417896f6e00ea0f5f945441995f19401f324b6312ebdbb163.jpg)
 
 I loved the *Seinfeld* episode that did this. If you haven't seen it, you should. But even more amazing to me was the movie Memento. I highly recommend it – one of the best-written scripts of the past decade (adapted from a short story by Jonathan Nolan; his brother Christopher did the script…Christopher Nolan is now better known this year as the director who saved the *Batman* movie franchise…which means this entire digression is appropriate for this week's article, since *Batman Begins* is technically *Batman 5*, but it starts at the beginning rather than preserving any conventional chronological order).
 

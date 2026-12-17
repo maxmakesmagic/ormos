@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/270.JPG)
+![](https://i.ormos.uk/86/be/86befe6b64f828d9779a9cfdd2359c21bdc4e67848ce6dd6e4b62e9cdf57426e.jpg)
 
 Kai Budde showed up for Saturday with a pretty cool black/blue Tinker deck. He's got all the usual artifact mana plus Duress, Vampiric Tutor and 4 copies of Perish in his sideboard. He felt really good about those Perishes when Nicolai Herzog sat down across from him for a round 7 feature match. Nicolai Herzog played Stompy when he won the Euro championship last summer and then played the same Stompy deck when he made Top 8 at Worlds.
 

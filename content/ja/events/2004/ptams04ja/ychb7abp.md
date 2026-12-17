@@ -309,7 +309,7 @@ render_recovery:
   - Scale of Chiss-Goria
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm17ja_1.jpg)
+![](https://i.ormos.uk/e2/ea/e2eafc1765f96d6eb305ddd644d07f0e83fc038abf92d34c10c664d7de609052.jpg)
 
 　日本勢、プレミアイベント五回連続最終日進出。さらりと書くが一昔前の状況を知っているプレイヤーなら、これがどれだけ凄い事かお解り頂けると思う。このアムステルダムの地で連続進出記録を増やしたのは、最近その安定した成績ぶりから「世界のイチロー」と呼ばれる藤田修だ。  
  　藤田のここ最近の活躍はご存知の通り。日本選手権で準優勝すると、世界選手権では後一歩という 14 位。そして今回のトップ 8 だ。
@@ -435,7 +435,7 @@ Game 1
 
 　藤田が動いた。アーティファクトが十分にある事を示しながら、《チス＝ゴリアの鱗/Scale of Chiss-Goria》を場に出す。必殺であったはずの《トゲ撃ちゴブリン/Spikeshot Goblin》が繰り出す炎は確かに《マイアの処罰者/Myr Enforcer》の身を焦がしたものの、鱗の力が、仮初めの魂を持つ機械を、危機一髪のタイミングでそして最も絶妙なタイミングで救出する事に成功した。
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm17ja_2.jpg)
+![](https://i.ormos.uk/e3/df/e3dfac82232746b9e583a359d5ee4d2bba4f9c522fa5feefd3ce8551863bd538.jpg)
 
 　Kamiel からは息を飲む音が、観客からは歓声が。  
  　  

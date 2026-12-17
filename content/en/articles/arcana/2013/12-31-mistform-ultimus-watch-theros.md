@@ -79,7 +79,7 @@ render_recovery: []
 
   
 
-![Mistform Ultimus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Ultimus)
+![Mistform Ultimus](https://i.ormos.uk/30/87/3087f145c633a2d785ea85162d13b2eaf85b47499b2ea6a89d9e0294b8a60b91.jpg)
 
 Well it’s been over a year since our last [Mistform Ultimus](https://web.archive.org/web/20131231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) check-in, so I think it’s about time we see how *Return to Ravnica*, ***Magic** 2014*, and *Theros* have been treating it. 
 

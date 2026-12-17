@@ -80,7 +80,7 @@ render_recovery:
 ---
 Katsuhiro Mori cannot be stopped. His lengthy resume speaks for himself. Among Japanese pros, Mori consistently gets props for his rapid, virtually error-free play style. This is the first time for the former Rookie of the Year to play on a Sunday at a Pro Tour.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/qf_nakamuramori.jpg"></div><div><i>Two of Japan's four Top 8 competitors met in the quarterfinals.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/f8/b9/f8b9b7395f4f281be76e4ef40ba3bc5bd26b44b692ab254364958b01a0b01f9d.jpg"></div><div><i>Two of Japan's four Top 8 competitors met in the quarterfinals.</i></div></td></tr></tbody></table>
 
 Shuhei Nakamura, on the other hand, has experience under the hot lights. Having helmed aggro decks to his previous high finishes, he was glad to be playing control for once. He griped to the Japanese reporter, noting that Mori's sideboard was going to wreck him. If by chance Nakamura could pull out a match win, he expected to play another torturous mirror match against Kaji. Mori just smiled. 
 

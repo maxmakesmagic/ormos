@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/971.JPG)
+![](https://i.ormos.uk/7a/a4/7aa434082ce55d2e117ac549f965da694d9312c9893cf043f999a78c00f37404.jpg)
 
 Round 4 is when the stars come out, and this match was evidence of that. On one side, Asian Grand Prix mainstay Alex Shvartsman. On the other, Japanese rising star Osamu Fujita, slowly building a name for himself in singles competition after a successful stint teaming up with Itaru Ishida and Katsuhiro Mori. The two meet today in a near-mirror, both running versions of the deck Mike Pustilnik used to win Grand Prix - Las Vegas. In fact, Shvartsman is using Mikey P's deck itself, having borrowed it from him before leaving for Japan.
 
@@ -61,7 +61,7 @@ The two played mirror Spike Feeders, but Fujita escaped the stalemate with Ranco
 
 However, Fujita drew a Weaver of his own, and though Shvartsman had a second Feeder to get ahead on counters, it looked like he was behind. Fujita's Birds grew to four power thanks to a generous Feeder. Shvartsman let it hit him while he whittled Fujita's defenses and accumulated counters on his Weaver.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/972.JPG)
+![](https://i.ormos.uk/20/4c/204c8900ea7fba68adca4039566678f6a463f4d2d674f79b9dd5e92ec20496e1.jpg)
 
 Soon, however, he was forced to start weaving. His draws were worse than mediocre. Three lands, a Bird and a Feeder were not what he was looking for. Fujita played Pernicious Deed and Vampiric Tutor to fetch a Spiritmonger. Still, he was willing to play the slow game, winding down Shvartsman's Weaver.
 
@@ -69,7 +69,7 @@ Shvartsman drew more land and a Weaver. Fujita drew Phyrexian Plaguelord. Shvart
 
 Shvartsman was in full control in Game 2. He had Duress for Diabolic Edict, Dust Bowl for Volrath's Stronghold, and then tapped out for Spiritmonger. Unfortunately for him, he'd forgotten about the Perish he'd seen in Fujita's hand. Had he waited a turn to Duress again, he would have been in the clear.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/973.JPG)
+![](https://i.ormos.uk/36/f5/36f530d5a3d85316290b0f5d0e7e4090be733d7f4007fcce0042800c84408103.jpg)
 
 However, this just let Fujita extend with Phyrexian Negator right into Shvartsman's Living Death. Spiritmonger came back for its encore. Fujita held it off with Masticore, but Shvartsman was content to wait him out. When Fujita went down to one card for Weaver, Shvartsman Duressed away Living Death to force the death of the Masticore.
 

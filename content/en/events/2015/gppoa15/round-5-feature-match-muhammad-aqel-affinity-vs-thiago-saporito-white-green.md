@@ -67,7 +67,7 @@ It wasn't long before [Slippery Bogle](https://web.archive.org/web/2015103100000
 
 Spider Armor and [Gladecover Scout](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout) combined, allowing it to attack past [Ornithopter](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) and despite being on a rather high life total, Aqel wisely decided to chump before it was too late. Having not drawn into a [Cranial Plating](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) that would allow him to race, Aqel saw no way out and scooped up his cards.
 
-**![](https://media.magic.wizards.com/images/hero/gppoa15_005Aqel.jpg)**  
+**![](https://i.ormos.uk/72/22/7222e0f07e0f7d0bc05cd7cde70adca2dc24072af4166d9551ee06190b0ef449.jpg)**  
 *Muhammad Aqel smiles, despite being one game down.*
 
 # Game 2

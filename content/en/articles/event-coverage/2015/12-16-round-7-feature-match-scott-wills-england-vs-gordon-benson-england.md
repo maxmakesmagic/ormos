@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Craig Jones* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/129.jpg)
+![](https://i.ormos.uk/6d/87/6d87018a071aa608fda7391d03f9b304153428fa3dc101e03a12863d4d41da70.jpg)
 
 Crunch time as Round 7 and the cut off point approaches. This time a feature match between two respected UK players. Scott Wills has been on the national team twice and at Worlds this year was the Standard champion with a 6-0 record on day 1. Gordon Benson is well known around the UK circuit and has a top 8 appearance in GP Barcelona to his credit. Both used to be on the same team (Spike) but now only the winner can make the second day. 
 

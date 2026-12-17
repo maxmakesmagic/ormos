@@ -194,7 +194,7 @@ render_recovery:
   - Dwell on the Past
   occurrences: 153
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gptam02/a137fm7fear.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ed Fear</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/13/6b/136bae767fc0d3a7158b6f53a4899b3bb0b4d3d9a18ac4bc7cbc181cc91a4117.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ed Fear</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Round 7 at a Grand Prix is always full of tight matches. No one wants to do all that traveling and fail to make day 2. Worlds 2001 runner-up Alex Borteh and Ed Fear found themselves in exactly that situation when they collided in a feature match. Only one of them gets to keep playing.
 
@@ -202,7 +202,7 @@ Borteh kept a one-land draw while going second in the first game. He played his 
 
 Llawan was much kinder in game 2. After Fear established a nice offense with Psychatog and Aven Windreader, he unsummoned Borteh's team with the Cephalid Empress. Borteh had to play Crippling Fatigue twice just to be able to play creatures again, but he was way too far behind and they were on to game 3.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gptam02/136fm7borteh.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Alex Borteh</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a5/12/a51258531659a789914810bed8cfc0141c1f88dfba917c812c0e86a3de0bdb82.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Alex Borteh</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The pressure was on in game 3. Each player agonized over each move, knowing it might be the difference between success and elimination. They traded creatures and removal for many turns, each winding up at 9 with an empty board. Fear was quite happy to keep trading cards, because he was the one who had an Organ Grinder in hand. It looked like the Grinder was going to outrace Borteh's Balshan Collaborator, but Borteh finally drew the second swamp he needed for Morbid Hunger. As time expired, Fear had a top-deck of his own: Skywing Aven could hold off the Collaborator as long as necessary.
 

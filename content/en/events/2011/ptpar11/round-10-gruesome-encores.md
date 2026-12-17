@@ -80,7 +80,7 @@ Groundhog Day ended as early as turn one though, when Stark played a turn one [S
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r10_stark.jpg"></div>&#10;&#10;			<div><i>Ben Stark tries to put on his thinking cap and game face at the same time; the results are mixed.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/fd/ea/fdea2c6723b1819e30a18578e3a82f1a54d0a92d6d096d90888dcfa1650e235e.jpg"></div>&#10;&#10;			<div><i>Ben Stark tries to put on his thinking cap and game face at the same time; the results are mixed.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -104,7 +104,7 @@ The second game started with beats from Chapin, who had a turn-two [Sunspear Shi
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r10_chapin.jpg"></div>&#10;&#10;			<div><i>A dapper-looking Patrick Chapin keeps the pressure on.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/29/1c/291c032b31201f5e0f17cb1bb39c1ee37f0a0465aad5fde82912a33a769a69c2.jpg"></div>&#10;&#10;			<div><i>A dapper-looking Patrick Chapin keeps the pressure on.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

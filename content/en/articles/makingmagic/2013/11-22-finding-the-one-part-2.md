@@ -263,7 +263,7 @@ I still wanted one more -1/-1 mechanic. This quest was solved by asking the foll
 
 The earliest concept of wither was meanness. Creatures with this ability fought dirty, and if you got into a fight with one, you were going to leave hurt for good. Our first attempt had a number, and if that creature was blocked, instead of damage the blocking creature got that many -1/-1 counters. It was eventually [Mark Gottlieb](https://web.archive.org/web/20131122000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Gottlieb) who suggested the idea that the damage of a creature with wither was dealt in the form of -1/-1 counters. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juvenile+Gloomwidow"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Juvenile+Gloomwidow"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%27s+Gatewarden"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Oona%27s+Gatewarden"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juvenile+Gloomwidow"><img alt="" src="https://i.ormos.uk/48/23/48234de8b369a46a06c98e26487d82bc6ed1fdcb91b13474d8386bd1794fe0ae.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%27s+Gatewarden"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Oona%27s+Gatewarden"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -356,9 +356,9 @@ This is the first in a new series looking at the *Duelist*/**Magic** Invitationa
 
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131122000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131122000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 

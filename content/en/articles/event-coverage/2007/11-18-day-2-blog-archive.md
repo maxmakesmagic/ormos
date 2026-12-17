@@ -459,7 +459,7 @@ Looking over the three decks there was one thing that leapt out at me immediatel
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpday07/rd-10-nassif.jpg) As I walked over to cover the first match of the day Gabriel Nassif was lamenting his deck, which was apparently all over the place. According to Gabe Walls, Nassif went into the draft as a black hole for good cards and took everything that passed his way. His picks included [Wort, Boggart Auntie](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wort%2C+Boggart+Auntie) , [Brion Stoutarm](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm) , Syggg River Guide, and [Changeling Titan](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Changeling+Titan) – call it five-color Merfolk.
+![](https://i.ormos.uk/a3/78/a3784e95794b84779802145e4392915595ebcae0996774be5730d8ac3a39197c.jpg) As I walked over to cover the first match of the day Gabriel Nassif was lamenting his deck, which was apparently all over the place. According to Gabe Walls, Nassif went into the draft as a black hole for good cards and took everything that passed his way. His picks included [Wort, Boggart Auntie](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wort%2C+Boggart+Auntie) , [Brion Stoutarm](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm) , Syggg River Guide, and [Changeling Titan](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Changeling+Titan) – call it five-color Merfolk.
 
 Ben, a member of last year's U.S. National team liked his deck, which also featured [Brion Stoutarm](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm) , but did not want to get overconfident against this opponent. "You can still outplay me..."
 
@@ -491,7 +491,7 @@ That was enough for Ben who could only lament, "I should have killed the Judge."
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpday07/Rd-10-Lundquist.jpg)
+![](https://i.ormos.uk/b7/b1/b7b1fe333db28d26c5f8b1a41dadddbdd96ef71d07cd729d26817da493ff6931.jpg)
 
 [Springleaf Drum](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) for Ben followed by [Smokebraider](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider) gave him plenty of mana. Gab had Sygg but had to use counter from his [Vivid Creek](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Creek) to find the white. Ben made a turn thee [Lowland Oaf](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lowland+Oaf) . Gab found the Plains a turn later and conjured up [Judge of Currents](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge+of+Currents) and [Goldmeadow Harrier](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldmeadow+Harrier) .
 
@@ -525,11 +525,11 @@ Final result: Gabriel Nassif and Ben Lundquist drew with one win apiece.
 
 ### Round Ten: Seth Manfield vs. Kyle Miller
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpday07/manfield_v_miller.jpg)*Neither of these players had picked up a loss to this point but Kyle Miller lost in two games to young Seth Manfield.* 
+![](https://i.ormos.uk/b5/cf/b5cf320015936bd43c7a8939d0a450a29d0b434941cfb46610fc6704010d7e17.jpg)*Neither of these players had picked up a loss to this point but Kyle Miller lost in two games to young Seth Manfield.* 
 
 ### Round Ten: Tomoharu Saito vs. Luis Scott-Vargas
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpday07/saito_v_vargas.jpg)*After being knocked off this round by Luis Scott-Vargas it was starting to look like Tomoharu Saito was going to have to settle for another two point performance at a GP.*
+![](https://i.ormos.uk/f7/15/f715f8274d90a21f1b8370e1b154fdc15f10ad903a75c12a62f39e11a4454cc5.jpg)*After being knocked off this round by Luis Scott-Vargas it was starting to look like Tomoharu Saito was going to have to settle for another two point performance at a GP.*
 
  
 
@@ -543,7 +543,7 @@ Game 1
 
 Chris, who led things off with [Elvish Harbinger](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Harbinger) [Eyeblight's Ending](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeblight%27s+Ending) , sounded horrible and raspy as he has been slowly succumbing to a bad cold that will no doubt have swept through the Magic community by the time Worlds rolls around. Paulo, who had mulliganed, had no play until a turn three [Streambed Aquitects](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Streambed+Aquitects) . [Lys Alana Huntmaster](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lys+Alana+Huntmaster) came down for Chris. A turn later he tutored for [Nameless Inversion](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) with [Treefolk Harbinger](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treefolk+Harbinger) .
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpday07/rd-12-Vitorb.jpg)
+![](https://i.ormos.uk/41/58/4158962864bf2d8d8626ee5240d96f9400bc8321c5bda30659b653120483dac5.jpg)
 
 Paulo passed the turn with five mana and no play. Chris punished the merfolk for its lack of elfiness and made a token. [Elvish Branchbender](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Branchbender) made another on his turn. Paulo played [Silvergill Douser](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Douser) and [Merrow Harbinger](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Harbinger) for another Aquitect. Paulo could not fight off an 8/8 Forest and they were quickly on to Game 2.
 
@@ -559,7 +559,7 @@ Paulo mulliganed again and made turn three [Streambed Aquitects](https://web.arc
 
 [Treefolk Harbinger](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treefolk+Harbinger) for [Timber Protector](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timber+Protector) opened the game for Chris while Paulo had his traditional turn three [Streambed Aquitects](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Streambed+Aquitects) opening. He was able to [Faerie Trickery](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Trickery) a [Bog-Strider Ash](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog-Strider+Ash) on turn four and had [Shriekmaw](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw) at the ready for the [Timber Protector](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timber+Protector) 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpday07/rd-12-chris.jpg)
+![](https://i.ormos.uk/ca/95/ca95b5e73922168c7b08dd8315c264978aaf5efeeab4841da97e2c5f9795f518.jpg)
 
 Chris's [Lys Alana Huntmaster](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lys+Alana+Huntmaster) yielded an elf token when Paulo attacked for three and forced Chris to use his [Nameless Inversion](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) . He made Chris' lone Swamp an Island during combat. He then played Consuming to kill the Huntmaster. [Lowland Oaf](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lowland+Oaf) was next for Paulo but it was quickly exchanged for a token and [Moonglove Extract](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonglove+Extract) .
 
@@ -657,7 +657,7 @@ Yesterday we presented you Shingou Kurihara’s card pool for this tournament an
 
 *by Andre Coimbra*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpday07/drafting-with-nassif.jpg)
+![](https://i.ormos.uk/3d/04/3d04a537b5f3f651aba7fd9d7218fe2a75d5d4e876b88ea7fc9c259130745c1b.jpg)
 
 Drafting on the first table of a Grand Prix might be scary for some players, but not for Gabriel Nassif. He may be known as a Constructed master but it was in Limited where he earned both his first Pro Tour Top8 and his Pro Tour win, proving to be a real master of the game.
 
@@ -738,7 +738,7 @@ Paulo Victor Damo da Rosa 2 Gabriel Nassif 0
 
 *by Andre Coimbra*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpday07/bragg-lieberman-chambers-hill.jpg)
+![](https://i.ormos.uk/9b/ab/9babc28fd86488b130702755b7e10c37aad86bee59f5c57cde3e444ebd7bec58.jpg)
 
 On one side of the Feature Match area, Tillman Bragg, playing his White/Red Kithkin/Giant deck defeated Alex Lieberman, playing Blue/Black, 2-1 with a pair of blistering Kithkin starts. On the other side of the Feature Match area, Adam Chambers, playing Black-Red Goblins, won 2-1 against Zac Hill who was playing White/Green Kithkins. This time the Kithkins lost due to the massive card advantage that the Goblins engine provided.
 
@@ -748,7 +748,7 @@ On one side of the Feature Match area, Tillman Bragg, playing his White/Red Kith
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpday07/rd-15-chambers.jpg)
+![](https://i.ormos.uk/cd/d1/cdd1cc78e06c82174b9a174014eff744fa350246283454fa95aa90b78a7dbf05.jpg)
 
 Andre Coimbra came up to me after covering a Feature Match and said, "That Adam Chambers is pretty good." Andre was impressed by how crisply the Pro Tour Atlanta semifinalist played while still having the ability to slow things down and think about the correct play when he needed to figure something out.
 
@@ -790,7 +790,7 @@ Adam used Perstermite to tap the Oaf after it was equipped and had another [Pest
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpday07/rd-15-grace.jpg)
+![](https://i.ormos.uk/8e/a5/8ea583a35f3e00fb97529ecdc7484533cb804d0f770f005cd720c84c0a250c74.jpg)
 
 "It's been a couple of blowouts...let's play some Magic this game," suggested Tannon before wishing Adam luck in the final game.
 
@@ -816,13 +816,13 @@ Final result: Tannon Grace wins two games to one over Adam Chambers.
 
 *by André Coimbra*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpday07/rd-15-wolansky.jpg)
+![](https://i.ormos.uk/be/6c/be6c7ca6adef4040dde215dafe96b2a2e189e1db1070c74ee630f3215d67031f.jpg)
 
 The winner of this match gets a seat in the Top8 Draft. While the other player might still earn an invite to Kuala Lumpur, adding a Grand Prix Top 8 to one of those young players resume is something that they are both really aiming for. Jeremy was from Madison, Wisconsin and was playing a Blue/Red Faeries deck, featuring multiple copies of [Boggart Sprite-Chaser](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Sprite-Chaser) . His opponent was Wolansky, a local player representing the Blue/Black Faeries archtype. Steven was also looking to make up some ground in the Rookie of the Year race and vowed that if he won this event he would actually playtest Constructed for the first time in his career for the next two weeks until Worlds.
 
 The first game was mostly an attrition war, with lots of removal and some counterspells from both sides. Jeremy got stuck on three lands for some turns and the game ended when Steven got his opponent down to 5 damage and [Fodder Launch](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fodder+Launch) ed for the win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpday07/rd-15-shapiro.jpg)
+![](https://i.ormos.uk/34/7a/347ae4c1f33a2a8a7ae5c8ef627dac3e5eac779d914c2dec59bc7eb59aaf9be9.jpg)
 
 The second game was more interesting, as Jeremy, on his fourth turn had in play two copies of Boggart Sprite Chaser and one Fire-Belly Changelling, while Steven had just lands. However a [Final Revels](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Revels) reset the game and it was the time for Steven Wolansky to create an army of flyers, featuring two [Dreamspoiler Witches](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamspoiler+Witches) and [Sentinels of Glen Elendra](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinels+of+Glen+Elendra) . He got massive card advantadge from the Witches and once again the kill spell was [Fodder Launch](https://web.archive.org/web/20071118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fodder+Launch) .
 

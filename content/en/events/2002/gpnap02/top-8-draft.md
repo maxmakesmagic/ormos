@@ -71,7 +71,7 @@ render_recovery:
   - Iridescent Angel
   occurrences: 13
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a884.jpg)
+![](https://i.ormos.uk/9e/11/9e11f117971208a8c0c1eb069d27794a532eb942f0e5fa35b58dcfff34b817b8.jpg)
 
 The Top 8 draft at Grand Prix-Naples was full of established players, the 218 Italians in attendance being unable to secure a spot. Instead the table was comprised of four Germans, three Frenchmen, and a single Dutchman.
 
@@ -89,7 +89,7 @@ Kai's remarkable winning streak will likely not continue through Naples, his red
 
 Raphaël Lévy's deck is better than Kai's to be sure, but also itself lacks a lot of substance. His blue-white-black deck ended up a little light on creatures and missing and clear way to win. Lévy will most likely defeat Budde in the quarterfinal, but whomever wins will almost certainly kneel before Mello and the pope in the semis.
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a885.jpg) **Christoph Lippert vs. Jelger Wiegersma** 
+![](https://i.ormos.uk/37/35/37351c5b0c6e7e40c5a4c733fe96c9a3401806de1d35588bc5e56ff323539695.jpg) **Christoph Lippert vs. Jelger Wiegersma** 
 
 Lippert first picked a Morbid Hunger but had the discipline to abandon it as it turned out to be impossible to draft black seated to Mello's left. He ended up with a very strong green-red deck with several strong cards including Roar of the Wurm, but many of his spells cost four or more mana. Should his matches go long though he should likely be in very good shape.
 

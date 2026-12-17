@@ -169,7 +169,7 @@ render_recovery:
 
 **森 勝洋 2-1 中村 修平**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r13_nakamura.jpg)*中村 修平*
+![](https://i.ormos.uk/2b/23/2b235a475f3f43d4f1232fd319526625d2d2500cf048f6fc6749d9fafd79a1cb.jpg)*中村 修平*
 
 ３デュエル目は通常のプレイヤー同士であれば３０分はかかるであろう内容の試合なのだが、５分間で試合は終了する程に二人のプレイは早かった。筆者もデュエルの内容を目で追うのに必死だった。
 

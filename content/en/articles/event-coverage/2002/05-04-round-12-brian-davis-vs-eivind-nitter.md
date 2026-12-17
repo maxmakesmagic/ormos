@@ -81,7 +81,7 @@ Davis 1-0 Nitter
 
 In game 2 Nitter found land and held off Davis's early beats in the form of [Organ Grinder](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Organ+Grinder) and [Crypt Creeper](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Creeper) with a [Phantom Whelp](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Whelp) and [Dreamwinder](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamwinder).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a759.jpg)
+![](https://i.ormos.uk/7e/62/7e62eee1456b3f401cf7889b0490fb92ce20a0c7a580122e0cef5903955db3bf.jpg)
 
 Davis sac'ed off a [Diligent Farmhand](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diligent+Farmhand) to find his second swamp so he could cast his [Carrion Wurm](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm). Normally it would be a problem but Nitter had the [Kirtar's Desire](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kirtar%27s+Desire) to neutralise it.
 
@@ -117,7 +117,7 @@ Davis continued to pose problems as a [Painbringer](https://web.archive.org/web/
 
 Finally Nitter found a 5th land and could think about offence as [Hydromorph Gull](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hydromorph+Gull) swooped into play. Defence was more of a problem though as Davis sac'ed the Creeper to remove the [Repel](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repel) in Nitter's graveyard and give him a card in his own graveyard to feed the [Painbringer](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painbringer) so it could remove the Monk.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a762.jpg)
+![](https://i.ormos.uk/cf/84/cf84a399098b785e5718b8b101510eba954c9088be820fb656ef5e7b5791c7bc.jpg)
 
 The [Carrion Wurm](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm) wandered into the red zone and was pumped by the Nantuko disciple for a fat 8 points of damage to drop Nitter to 3.
 

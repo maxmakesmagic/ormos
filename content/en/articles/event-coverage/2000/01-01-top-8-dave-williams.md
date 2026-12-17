@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/718.jpg)*Dave Williams*
+![](https://i.ormos.uk/37/12/3712a54264a58fb2842475f8f78d4ac596e5d74fd965d66e88cb927a2d389b69.jpg)*Dave Williams*
 
 This success still feels somewhat unbelievable to Dave Williams, one of Magic's most popular pro players. Outspoken, sometimes brash, and always colorful, Dave Williams' rise to the Top 8 of this Tour is seen by many as a long time in the coming. Williams top finish in a Pro Tour is 20th, and though he has had a lot of success on the Grand Prix circuit, he has yet to have a victory. The final round was somewhat upsetting to the Texas superstar, where he played against long-time friend and fellow Texan Bryan Hubble for the position in the Top 8.
 

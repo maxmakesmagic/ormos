@@ -56,7 +56,7 @@ Ben: So what are you guys up to, in real life?
  Ben: Is he really?  
  Dave: Sure, why not.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj02/964.jpg)
+![](https://i.ormos.uk/f4/32/f432adb608ca4bf79cb736d4bedf2d36e5981b6d48b3e6b4504fc0f62ec643d6.jpg)
 
 TEAM GROUCH (Feming Chan, Mike Lucarello, Andy Longo)--More Jersey players from the Outer Realms/Neutral Ground area.
 
@@ -79,7 +79,7 @@ Ben: Hey guys, what's going on?
  Ben: What about you, Andrew?  
  Andrew: I'm a mergers and acquisitions lawyer.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj02/977.jpg)
+![](https://i.ormos.uk/87/f1/87f12930b7b8814eaf6d51d9ffbb520d2ee36134782cd6da2da957b5a00736ae.jpg)
 
 It seems as if all the old New York players/former Jersey Kids are either heavy into the financial sector or lawyering. I guess all those years of playing **Magic** paid off for them, using the mental skills they honed through learning the rules of **Magic** and applying them to banking and legal systems. But what about the grandfather of all comebacks, and king of money drafts? I speak of none other than Brian Hacker, from California.
 

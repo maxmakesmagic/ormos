@@ -96,7 +96,7 @@ render_recovery:
   - Mind Sludge
   occurrences: 41
 ---
-![](http://www.wizards.com/sideboard/images/gpmil02/940.jpg)
+![](https://i.ormos.uk/19/41/1941818a8145192e52302cdd9f4b5527594a68c50e277ef47fe0b0b7a94fffe0.jpg)
 
 Not much is happening here in the final round. The folks at the top of the standings are all playing, but they're all guaranteed to advance. The middle bunch all played it safe - 22 matches intentionally drew. Only two matches are really on the cusp, and this is one of them.
 
@@ -122,7 +122,7 @@ Price's opening hand in game 2 was very slow, and McClasky's turn-2 and 3 double
 
 Price 1 - McClasky 1
 
-![](http://www.wizards.com/sideboard/images/gpmil02/944.jpg)
+![](https://i.ormos.uk/b4/7a/b47a50676ab467bc9d02ede658db230ef780b62f60b46da1a2aa7fce326d68ed.jpg)
 
 It was obvious from Price's face that he had no real answers to Compost, and he just had to hope McClasky didn't draw so many of them.
 

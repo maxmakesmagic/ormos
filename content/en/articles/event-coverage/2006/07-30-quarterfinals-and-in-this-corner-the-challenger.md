@@ -48,7 +48,7 @@ render_recovery: []
 
 Antonino De Rosa is the reigning National Champ, but he had to run the table Saturday just to give himself a shot at repeating that feat. He's facing a pretty bad matchup here in the quarterfinals, a deck wielded by the man De Rosa called the best player in this Top 8 - Luis Scott-Vargas. De Rosa's GhaziGlare was a good choice against the rest of the field, but with the Top 8 sporting heavy control and the matches playing out as the best three out of five, it would take more than a fair share of luck for De Rosa to lead the U.S. National team in Paris this November.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/QFDeRosa.jpg)*'But what you're forgetting, Mr. Bond…'*
+![](https://i.ormos.uk/aa/5d/aa5d4b1903242cc20a7ffda785a1d9ac87dac20fbab297a58dde3c538775a4fb.jpg)*'But what you're forgetting, Mr. Bond…'*
 
 De Rosa had to mulligan his opening hand, and then gave the tiniest fist pump when Scott-Vargas had to do the same. A first-turn Llanowar Elf was a good start for Ant. Scott-Vargas laid a pair of lands on his first two turns, while De Rosa cast another Elf and [Umezawa's Jitte](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). One attack with the Elves succeeded, but a second one met [Mortify](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify) after De Rosa chose to pump it twice.
 
@@ -67,7 +67,7 @@ De Rosa played [Miren, the Moaning Well](https://web.archive.org/web/20060730000
 
 De Rosa 1 - Scott-Vargas 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/QFScottVargas.jpg)*Luis Scott-Vargas stares down the reigning National Champion.*
+![](https://i.ormos.uk/a4/66/a466b6d962028e658ebe85235208df45a1051fe7f297ad50acd463abdf9fae40.jpg)*Luis Scott-Vargas stares down the reigning National Champion.*
 
 ### Game 3
 
@@ -79,7 +79,7 @@ Game 3 kicked off with De Rosa casting a turn-two Jitte and turn-three [Wood Elv
 
 De Rosa cast [Kodama of the North Tree](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree) and then tutored up three [Yosei, the Morning Star](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yosei%2C+the+Morning+Star) to the top of his deck with [Congregation at Dawn](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregation+at+Dawn). One Yosei bit it to [Condemn](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn), but obviously De Rosa had more where that came from. Scott-Vargas cast Kokusho a turn later, then attacked the next turn and Wrathed the board clear. De Rosa tried to hamper Luis with Hokori, but Scott-Vargas had a host of Signets on the board plus [Azorius Chancery](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Chancery), so Hokori was little more than a nuisance.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/Qfderosascottvargas.jpg)*De Rosa fell prey to his own Hokori plan.*
+![](https://i.ormos.uk/d9/0f/d90f17d07fd211e38cdf6db316b24b859bf829d916cfd09b8ddaaeed639ed0c4.jpg)*De Rosa fell prey to his own Hokori plan.*
 
 Scott-Vargas untapped and cast [Angel of Despair](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair), killing De Rosa's final Yosei - willing to bleed a bit in favor of getting a big threat on the board. Now it was De Rosa who was being hampered by Hokori. [Selesnya Guildmage](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage) was [Remand](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)ed, and Scott-Vargas followed his next untap with Kokusho, getting a frown from the big man. One more untap from De Rosa and Scott-Vargas was up two games to one, leaving De Rosa shaking his head after an epic Game 3. "I screwed up… man, I am so bad!"
 

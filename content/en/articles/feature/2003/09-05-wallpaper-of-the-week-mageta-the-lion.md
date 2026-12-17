@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is the white Spellshaper Legend from *Prophecy*, [Mageta the Lion](https://web.archive.org/web/20030905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mageta+the+Lion) by Brom. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_410_pic1_en.jpg)
+![](https://i.ormos.uk/77/8e/778eba87d668733abe56d36a06cf5f279a44ef02f5363f0d8dab843bc81ed3f9.jpg)
 
 [1024x768](https://web.archive.org/web/20030905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_Mageta_1024x768.jpg)  
 [800x600](https://web.archive.org/web/20030905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_Mageta_800x600.jpg)

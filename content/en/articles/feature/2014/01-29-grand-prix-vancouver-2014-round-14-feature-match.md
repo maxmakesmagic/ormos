@@ -60,7 +60,7 @@ Smith and Jensen faced off Islands, then Robert Smith started the aggression wit
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r14_jensen.jpg)
+![](https://i.ormos.uk/64/be/64bed0f07efad62c09a56f11ef61a05dade2aeac1f6bfc0966257741c80d957e.jpg)
 
   
 *William Jensen* 
@@ -90,7 +90,7 @@ In the second game, Jensen again stopped early aggression from Smith with ease. 
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r14_smith.jpg)
+![](https://i.ormos.uk/1a/81/1a815c4e779f6396d19d9f23ed6d7edfcccec2bada4ad5e25eb072fd318267be.jpg)
 
   
 *Robert Smith* 

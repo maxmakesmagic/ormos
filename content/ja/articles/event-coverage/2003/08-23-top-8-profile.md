@@ -100,7 +100,7 @@ render_recovery: []
 
 ■　中村　修平 (大阪) 赤白コントロール
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyok03/a901.jpg)
+![](https://i.ormos.uk/3f/3d/3f3dcc86df0cfea5d351fa093ae4ce68a0c68ecf1671a8176f2829ffd85b9863.jpg)
 
 　2001年の GP 神戸、2002年の GP 宇都宮。森田雅彦・藤田修という二大シルバーコレクターの座を虎視眈々と付け狙うのが、しゃみしゅーの愛称で呼ばれる中村修平だ。
 

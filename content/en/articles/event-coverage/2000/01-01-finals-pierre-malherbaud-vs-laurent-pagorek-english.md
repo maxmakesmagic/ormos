@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mark Wraith*
 
-The setting for the final was amazing, as the tables were located from inside the hall to outside on the terrace overlooking the river Rhone. Pierre Malherbaud looked particularly dashing smoking a cigarette and wearing a pair of Aviator sunglasses as he perused his opponent's decklist. There was only a very light breeze so no danger of players cards blowing away, and still at least two hours of daylight left. It probably wasn't bright enough to need the sunglasses. Spectators could watch the game from the terrace, or from a nearby staircase leading up to the roof of the Palais des Papes.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/862.jpg)
+The setting for the final was amazing, as the tables were located from inside the hall to outside on the terrace overlooking the river Rhone. Pierre Malherbaud looked particularly dashing smoking a cigarette and wearing a pair of Aviator sunglasses as he perused his opponent's decklist. There was only a very light breeze so no danger of players cards blowing away, and still at least two hours of daylight left. It probably wasn't bright enough to need the sunglasses. Spectators could watch the game from the terrace, or from a nearby staircase leading up to the roof of the Palais des Papes.![](https://i.ormos.uk/e6/63/e663680cf175b1bb887395fecd415ce3689f99285a880cd56f9567623e7fae61.jpg)
 
 Game One 
 

@@ -1205,7 +1205,7 @@ render_recovery:
   - Viridian Acolyte
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/db3_1.jpg)
+![](https://i.ormos.uk/a2/f9/a2f9cb5064f5203d95152fe2270abf4021bda4b96f0b0daefeb4406aaebf83c3.jpg)
 
 いわずとしれた浅原晃。
 
@@ -1392,7 +1392,7 @@ render_recovery:
 
 全体的にまとめてみると、左右との色の兼ね合いもうまくいき、親和デッキとしては非常に完成度の高い物だと考えらるが、相手の行動を阻害する要素が非常に少ないのだけが非常に気になる。また、十分集まったと私は思っていたアーティファクトランドに関しても、
 
-![](https://www.wizards.com/sideboard/images/gpsen04/db3_2.jpg)
+![](https://i.ormos.uk/48/fe/48fe250b128d147b216be5411960b8136ffd47f2a2e2736652688935eac53be1.jpg)
 
 「５枚じゃ足りない。７枚は欲しかった」
 

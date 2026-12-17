@@ -85,7 +85,7 @@ Sitting down for the finals of Pro Tour Paris, these two friends were all smiles
 
 This finals match-up against Ben Stark is the first one he's faced in this Top 8 where Paul Rietzl hasn't felt like an underdog. He played against the white-blue Caw-Go deck a great deal in the Swiss, which was just one of the factors in him making the Top 8 in the first place. His Boros deck has all the tools to defeat white-blue, assuming reasonable draws.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/f_rietzl_stark.jpg"></div>&#10;&#10;			<div><i>Americans in Paris: Ben Stark and Paul Rietzl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/cb/8c/cb8c8afa86658d4816df99a08817337929e5eb24a96a716d3341ec874ebc3c1f.jpg"></div>&#10;&#10;			<div><i>Americans in Paris: Ben Stark and Paul Rietzl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Ben Stark had an easier run in Top 8 than Paul, but acknowledged that this match could be a tough one for him. He remarked that of all the people in the Top 8 (apart from, we must presume, himself), that he was most happy to see Paul in the final, as a potential worthy winner.
 
@@ -121,7 +121,7 @@ That turn-one [Steppe Lynx](https://web.archive.org/web/20110213000000/https://g
 
 Again Stark had the [Oust](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oust) for [Steppe Lynx](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx). Rietzl just beat in with what he had, and cast a couple of extra copies of [Squadron Hawk](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk). He already had the Squadron in hand, so he didn't need to worry about searching, and shuffling away that [Lynx](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lynx).
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/f_rietzl3.jpg"></div>&#10;&#10;			<div><i>It's been a long day for Paul Rietzl. Can he finish it out the way he wants to?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/36/7d/367df24a14e179a01878ceea8b223c5467690b5ef290166e8e1f4ec8a1ba2e1f.jpg"></div>&#10;&#10;			<div><i>It's been a long day for Paul Rietzl. Can he finish it out the way he wants to?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Stark had a [Squadron Hawk](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) of his own, but with all those copies of [Oust](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oust) he certainly didn't seem like the beatdown. Rietzl cast a [Stoneforge Mystic](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) to fetch [Adventuring Gear](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventuring+Gear). He resolved it without issue, equipped, and attacked with his flying team after playing an [Evolving Wilds](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds). This was enough to prompt a chump block from Stark, who was stuck on just three lands. Stark cast another Hawk and passed, falling further and further behind in the game.
 
@@ -153,7 +153,7 @@ Rietzl kept his seven for this game, and again had turn-one [Steppe Lynx](https:
 
 Ben cast another [Squadron Hawk](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) and a [Sylvok Lifestaff](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Lifestaff), tapping out. He wasn't dead, but he never got to equip that lifestaff, as the hawk had to chump block in the face of a [Teetering Peaks](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teetering+Peaks). He still went to 4 from Rietzl's attacks. [Day of Judgment](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) cleared Rietzl's board, then [Jace, the Mind Sculptor](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) dealt with the lone [Plated Geopede](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Geopede) that Rietzl followed up with. He nodded sagely, and cast the Geopede again, along with a couple of copies of [Squadron Hawk](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk).
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/f_stark1.jpg"></div>&#10;&#10;			<div><i>Ben Stark has been grinding again after a long absence, and this could be his weekend</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/94/0c/940c14574e44a7af2d059da419a440cb89531b46a87c414f7ded621803b6d1fa.jpg"></div>&#10;&#10;			<div><i>Ben Stark has been grinding again after a long absence, and this could be his weekend</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Stark was creeping back in. He used Jace's [Brainstorm](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) ability, followed by casting [Gideon Jura](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura), to force attacks. Rietzl duly did so, but not before fetching a [Sword of Body and Mind](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Body+and+Mind) to swing with. Rietzl was able to swing [Gideon Jura](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) down to one loyalty—too low to use Gideon's -2 [Assassinate](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) ability.
 
@@ -181,7 +181,7 @@ Rietzl was on the play in this one. As tends to be his custom, he took his time 
 
 There was no turn-one [Steppe Lynx](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx) for Game 4, but [Goblin Guide](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) was a fair substitute, running in for 2.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/f_rietzl2.jpg"></div>&#10;&#10;			<div><i>The pressure's on for Paul Rietzl.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/6b/4c/6b4c82ffe51ebce24a0a0068e81926556acd9255a2ebb315efd2b384acb882c3.jpg"></div>&#10;&#10;			<div><i>The pressure's on for Paul Rietzl.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 "So you have three cards in hand?" asked Stark.
 
@@ -215,7 +215,7 @@ As Stark resolved a Jace [Brainstorm](https://web.archive.org/web/20110213000000
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/f_stark2.jpg"></div>&#10;&#10;			<div><i>A good deck and a good smile will get you far.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/5d/cd/5dcd14c2e994fac34781b1034fba245e506fec4855510e1c4520c802d238ad23.jpg"></div>&#10;&#10;			<div><i>A good deck and a good smile will get you far.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -223,7 +223,7 @@ It seemed unlikely the game would go on for thirteen more turns. Stark cast [Ban
 
 Jace started fatesealing, and Paul knew it was over. He didn't need to wait to see what he drew when the card stayed on top. Ben cast another [Baneslayer Angel](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) and Rietzl extended his hand.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/f_shake.jpg)
+![](https://i.ormos.uk/fa/7a/fa7a2ede65b845787e2090f007d7de39c954e796e65a3bd956d7239a6256e6b1.jpg)
 
  
 
@@ -235,8 +235,8 @@ Ben Stark defeats Paul Rietzl 3-1 to become the Pro Tour Paris Champion!
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/f_friends.jpg)
+![](https://i.ormos.uk/12/20/1220f60c81fb64d17b0368b274d70dcc1b91dddedfcbd73e8cf777fd04f1fc2c.jpg)
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/f_trophy.jpg)
+![](https://i.ormos.uk/10/46/1046f824394f068e347aaea75963dbbf366922e863718defa34acf2d4843d56b.jpg)

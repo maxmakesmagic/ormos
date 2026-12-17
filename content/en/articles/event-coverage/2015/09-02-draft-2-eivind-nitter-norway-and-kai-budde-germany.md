@@ -44,7 +44,7 @@ archive_source:
   sha256: 99c364ebbad2b7648656abdc3e858b306493f4602169883e1709b5c89e2f62a7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/911.jpg)*Kai Budde, reporter Kim Eikefet, and Eivind Nitter*
+![](https://i.ormos.uk/9a/28/9a28cce9d0dff8c2966a0995e2f9b8ac932814e8693cd8a757cb8ed646b492fa.jpg)*Kai Budde, reporter Kim Eikefet, and Eivind Nitter*
 
 Eivind Nitter from Norway and Kai Budde from Germany sat next to each other in the second draft of 2001 Grand Prix Gothenburg. While Budde is one of the top 8 veterans with two Pro Tour wins, three Grand Prix wins, Nitter hasn't made it all the way to the top yet. Several times, he has been in contention but then failed, but with a 9-0-1 record after the first ten rounds he needed only one more win to make it to the final playoff. In the draft, he sat to the left of Budde, meaning that the German would feed him for two sets of packs.
 

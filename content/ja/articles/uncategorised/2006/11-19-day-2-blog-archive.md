@@ -119,7 +119,7 @@ render_recovery:
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Sealed%20Hoaen.jpg)
+![](https://i.ormos.uk/c1/dd/c1ddbf7d14f5e559e6c08af3603fb5fd91aaeb03c55b167e4a5cd6bdf6d563ef.jpg)
 
 *リミテッドマスター、リッチー・ホーエン*
 
@@ -164,7 +164,7 @@ render_recovery:
 
 青を見てみればコモン界の空の帝王《遍歴のカゲロウ獣/[Celestial Crusader](https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Crusader)》がサポートする充実ぶり。赤、黒、緑にも現実的なクリーチャーたちが並んでいる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Hoaen%20Kenji.jpg)
+![](https://i.ormos.uk/b2/20/b2208afd6dc27aba66c3d0e465c53cc1cc85825f135ea6778007240094532668.jpg)
 
 *不戦勝ボーナスラウンドのうちにリッチーチェックを受ける津村*
 
@@ -326,7 +326,7 @@ render_recovery:
 
 **■Round 4, vs. Kim Minsu**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Round%204%20Hoaen.jpg)
+![](https://i.ormos.uk/58/5f/585fa0c93d34ed5e98c0f4099593a10ccf2de61515039b6c452d83e67e91b9a2.jpg)
 
 *不戦勝明けのリッチー vs. 金 民守*
 
@@ -402,9 +402,9 @@ render_recovery:
 
 ### 今週のmagicthegathering.comは「時のらせん」のレジェンドがテーマでした。あなたが好きな一枚を教えてください。
 
-<table><thead></thead><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Ogura.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Jelger.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Saitou.jpg"></td>&#10;		</tr><tr><td><b>小倉 陵（初日全勝）:</b></td>&#10;			<td><b>Jelger Wiegersma（初日全勝）:</b></td>&#10;			<td><b>齋藤 友晴（初日全勝）:</b></td>&#10;		</tr><tr><td>&#10;			<p>《練達の育種師、エンドレク・サール/<a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder">Endrek Sahr, Master Breeder</a>》。昨日は活躍してくれましたから</p>&#10;			</td>&#10;			<td>&#10;			<p>《無慈悲なる者ケアヴェク/<a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless">Kaervek the Merciless</a>》。これで今（第9回戦）オグラに勝ったからね！</p>&#10;			</td>&#10;			<td>&#10;			<p>《深き刻の忍者/<a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder">Endrek Sahr, Master Breeder</a>》は面白いです。</p>&#10;			</td>&#10;		</tr></tbody></table>
+<table><thead></thead><tbody><tr><td><img src="https://i.ormos.uk/e5/01/e501a723b95bfdcd5babdd0bb1a646eaad582c8a34eb7b3b16a6af24fd86e37d.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/4b/38/4b387d059da9b44945f443748f97fbc46b8f9d6fe6d94734f437a3cf75a15b68.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/ed/f1/edf1e4432c0ffa0ad3589b34841b292d1efee965e1a539b3a5302f27cfde353d.jpg"></td>&#10;		</tr><tr><td><b>小倉 陵（初日全勝）:</b></td>&#10;			<td><b>Jelger Wiegersma（初日全勝）:</b></td>&#10;			<td><b>齋藤 友晴（初日全勝）:</b></td>&#10;		</tr><tr><td>&#10;			<p>《練達の育種師、エンドレク・サール/<a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder">Endrek Sahr, Master Breeder</a>》。昨日は活躍してくれましたから</p>&#10;			</td>&#10;			<td>&#10;			<p>《無慈悲なる者ケアヴェク/<a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless">Kaervek the Merciless</a>》。これで今（第9回戦）オグラに勝ったからね！</p>&#10;			</td>&#10;			<td>&#10;			<p>《深き刻の忍者/<a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder">Endrek Sahr, Master Breeder</a>》は面白いです。</p>&#10;			</td>&#10;		</tr></tbody></table>
 
-<table><thead></thead><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Morita.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Asahara.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Tiago.jpg"></td>&#10;		</tr><tr><td><b>森田 雅彦（初日全勝）:</b></td>&#10;			<td><b>浅原 晃:</b></td>&#10;			<td><b>Tiago Chan:</b></td>&#10;		</tr><tr><td>《トロウケアの敷石/<a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flagstones+of+Trokair">Flagstones of Trokair</a>》！　クリーチャーじゃないけど、伝説は伝説ということで。</td>&#10;			<td>背景世界と物語のファンであり、カマールのファンである自分としては、彼の親友である《クローサの英雄、ストーンブラウ/<a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonebrow%2C+Krosan+Hero">Stonebrow, Krosan Hero</a>》がとうとうカード化したことは喜ばしいですね。三国志でいう張飛的な感じのキャラで、たしかカローナとの戦いの最中に死んでいたような気もするんですが…（以下割愛）</td>&#10;			<td>《影魔道士の浸透者/<a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator">Shadowmage Infiltrator</a>》。少なくともJon Finkelはレジェンドですから。</td>&#10;		</tr></tbody></table>
+<table><thead></thead><tbody><tr><td><img src="https://i.ormos.uk/c5/1a/c51a3810a2be2035c6942fa49b2c7b72f7c24ee78a8c9aec1c1ad7a6244cf0a1.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/ef/17/ef17972ee65311e7259cc99a8f346e7d19561f7ac5d21fb4dfaaff0ce2583180.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/ab/3b/ab3bdccf55a7760a8bd11bc6064afb884c8f336d17fc02e93214bbddc1b5f7c1.jpg"></td>&#10;		</tr><tr><td><b>森田 雅彦（初日全勝）:</b></td>&#10;			<td><b>浅原 晃:</b></td>&#10;			<td><b>Tiago Chan:</b></td>&#10;		</tr><tr><td>《トロウケアの敷石/<a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flagstones+of+Trokair">Flagstones of Trokair</a>》！　クリーチャーじゃないけど、伝説は伝説ということで。</td>&#10;			<td>背景世界と物語のファンであり、カマールのファンである自分としては、彼の親友である《クローサの英雄、ストーンブラウ/<a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonebrow%2C+Krosan+Hero">Stonebrow, Krosan Hero</a>》がとうとうカード化したことは喜ばしいですね。三国志でいう張飛的な感じのキャラで、たしかカローナとの戦いの最中に死んでいたような気もするんですが…（以下割愛）</td>&#10;			<td>《影魔道士の浸透者/<a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator">Shadowmage Infiltrator</a>》。少なくともJon Finkelはレジェンドですから。</td>&#10;		</tr></tbody></table>
 
   
   
@@ -415,7 +415,7 @@ render_recovery:
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R9%20Ogura.jpg)
+![](https://i.ormos.uk/5e/fc/5efc21366c19edc2fe91f2a28936655130ec2b997321ada70147160de906e69e.jpg)
 
 *イェルガー・ウィーガーズマ(手前) vs. 小倉 陵*
 
@@ -437,7 +437,7 @@ render_recovery:
 
 一方そのころ、東西の雄によるもうひとつの全勝対決では**齋藤 友晴**（緑白黒）が緑使いとしての面目躍如となる素晴らしいビートダウンを見せつけた。ともに、大軍での攻勢によって**森田 雅彦**(青白)を追い詰め、第1ゲームでは《版図の踏みつけ/[Strength in Numbers](https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+in+Numbers)》が決定打となった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R9%20saito.jpg)
+![](https://i.ormos.uk/5e/7a/5e7a98676aa47b2810a0c05fc7bf8c1dcc0e3fdd752faf75e7d0086c5c105310.jpg)
 
 *森田 雅彦(左) vs. 齋藤 友晴*
 
@@ -462,7 +462,7 @@ clearbreak/&gt;
 
 *by Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/r10%20Saitou.jpg)
+![](https://i.ormos.uk/fd/66/fd661265a7dc650e1f51d2617cfe3608e43ae51b2d649d228fbcad8e91ae7c31.jpg)
 
 *齋藤 友晴(左) vs. イェルガー・ウィーガーズマ*
 
@@ -542,7 +542,7 @@ Jelgerのデックの除去の厚さが目立った1本。
 
 二日目を迎えたGP山形。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/draft%20yaso.jpg)
+![](https://i.ormos.uk/55/5b/555b414dd01b97685bbf717893fee74005c3944e9cf1dc3ff8881ba0c8cda710.jpg)
 
 *Players of the Year候補ひしめく5番卓*
 
@@ -598,7 +598,7 @@ PT神戸で真木がリッチーのドラフトを追った記事でも明示さ
 
 青緑か黒緑かは2パック目次第といった風情の津村だったが、ここでの初手で《絞殺の煤》をピックできたことを受けて、黒緑にほぼ決定したようだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Draft%20rich.jpg)
+![](https://i.ormos.uk/a3/a5/a3a51b933415348b0338ecdf1dfedc8b1eab08c0d370bf8c5ee86e89fdc678b2.jpg)
 
 *リッチーと津村が並ぶ*
 
@@ -678,9 +678,9 @@ PT神戸で真木がリッチーのドラフトを追った記事でも明示さ
 
 ### 二人チーム方式、双頭巨人戦で行われる来期のプロツアー・サンディエゴ、誰と組んで出場する予定ですか？　あるいは、誰と組んでみたいですか？
 
-<table><thead></thead><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Ogura.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Jelger.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Saitou.jpg"></td>&#10;		</tr><tr><td><b>小倉 陵（初日全勝）:</b></td>&#10;			<td><b>Jelger Wiegersma（初日全勝）:</b></td>&#10;			<td><b>齋藤 友晴（初日全勝）:</b></td>&#10;		</tr><tr><td>&#10;			<p>大澤（拓也）に誘われているので、たぶん一緒に組むだろうと思ってます。</p>&#10;			</td>&#10;			<td>&#10;			<p>Richard Hoaen と組むことが決まっています。</p>&#10;			</td>&#10;			<td>&#10;			<p>もちろん（と、鍛冶 友浩を指差す）</p>&#10;			</td>&#10;		</tr></tbody></table>
+<table><thead></thead><tbody><tr><td><img src="https://i.ormos.uk/e5/01/e501a723b95bfdcd5babdd0bb1a646eaad582c8a34eb7b3b16a6af24fd86e37d.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/4b/38/4b387d059da9b44945f443748f97fbc46b8f9d6fe6d94734f437a3cf75a15b68.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/ed/f1/edf1e4432c0ffa0ad3589b34841b292d1efee965e1a539b3a5302f27cfde353d.jpg"></td>&#10;		</tr><tr><td><b>小倉 陵（初日全勝）:</b></td>&#10;			<td><b>Jelger Wiegersma（初日全勝）:</b></td>&#10;			<td><b>齋藤 友晴（初日全勝）:</b></td>&#10;		</tr><tr><td>&#10;			<p>大澤（拓也）に誘われているので、たぶん一緒に組むだろうと思ってます。</p>&#10;			</td>&#10;			<td>&#10;			<p>Richard Hoaen と組むことが決まっています。</p>&#10;			</td>&#10;			<td>&#10;			<p>もちろん（と、鍛冶 友浩を指差す）</p>&#10;			</td>&#10;		</tr></tbody></table>
 
-<table><thead></thead><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Morita.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Asahara.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Tiago.jpg"></td>&#10;		</tr><tr><td><b>森田 雅彦（初日全勝）:</b></td>&#10;			<td><b>浅原 晃:</b></td>&#10;			<td><b>Tiago Chan:</b></td>&#10;		</tr><tr><td>ゴウ・アナン !</td>&#10;			<td>いつかは、尊敬するマーク・ジャスティスさんか佐々木 将人さんと組んでみたいですね。いっそのこと、ジャスティス＆佐々木とか実現したらファンタジーなんですが。さすがに無理ですかね？</td>&#10;			<td>多くのプロたちからオファーをもらっていますが、こう言って返事を保留しています。私がレベル5に到達できたら、最近勝ち星に恵まれていない友人であるFrederico Bastosを招待したいのでお断りすることになります。しかし、それがかなわなかった場合はご一緒できるかもしれません。</td>&#10;		</tr></tbody></table>
+<table><thead></thead><tbody><tr><td><img src="https://i.ormos.uk/c5/1a/c51a3810a2be2035c6942fa49b2c7b72f7c24ee78a8c9aec1c1ad7a6244cf0a1.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/ef/17/ef17972ee65311e7259cc99a8f346e7d19561f7ac5d21fb4dfaaff0ce2583180.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/ab/3b/ab3bdccf55a7760a8bd11bc6064afb884c8f336d17fc02e93214bbddc1b5f7c1.jpg"></td>&#10;		</tr><tr><td><b>森田 雅彦（初日全勝）:</b></td>&#10;			<td><b>浅原 晃:</b></td>&#10;			<td><b>Tiago Chan:</b></td>&#10;		</tr><tr><td>ゴウ・アナン !</td>&#10;			<td>いつかは、尊敬するマーク・ジャスティスさんか佐々木 将人さんと組んでみたいですね。いっそのこと、ジャスティス＆佐々木とか実現したらファンタジーなんですが。さすがに無理ですかね？</td>&#10;			<td>多くのプロたちからオファーをもらっていますが、こう言って返事を保留しています。私がレベル5に到達できたら、最近勝ち星に恵まれていない友人であるFrederico Bastosを招待したいのでお断りすることになります。しかし、それがかなわなかった場合はご一緒できるかもしれません。</td>&#10;		</tr></tbody></table>
 
   
   
@@ -693,7 +693,7 @@ PT神戸で真木がリッチーのドラフトを追った記事でも明示さ
 
 *by Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R12%20Levy.jpg)
+![](https://i.ormos.uk/81/3e/813e0873d5d715dac1940d0ad98d642089f016d6d0ee9089595d6993c19777a0.jpg)
 
 *ラファエル・レヴィ*
 
@@ -727,7 +727,7 @@ Levyの《アーボーグの吸魂魔道士/[Errant Ephemeron](https://web.archi
 
 村上　1-0　Levy
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R12%20Murakami.jpg)
+![](https://i.ormos.uk/5b/e9/5be989e44243720adc97e1a9b9fbe1f8fc63bb90f2ffa0ac8606b6179e643cec.jpg)
 
 *村上祐樹*
 
@@ -765,7 +765,7 @@ PT神戸でもトップ8を筆頭に最近絶好調の鈴木の前に立ちは�
 
 鈴木　1-0　金
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R12%20Suzuki.jpg)
+![](https://i.ormos.uk/f7/6c/f76c029abd290d9ab1607c348e20c86bc2683979557439a2d70b6b5d875a275c.jpg)
 
 *鈴木(左) vs. 金*
 
@@ -791,7 +791,7 @@ PT神戸でもトップ8を筆頭に最近絶好調の鈴木の前に立ちは�
 
 今季新人王（Rookie of the Year）レースで好位置につけている鈴木 貴大(東京)とMVP(Player of the Year)レースで奮闘しているJelger Wiegersma(オランダ)が第13回戦でマッチアップされた。ここまで12連勝を果たしてすでにベストエイト入りを確定させているWiegersmaは海外遠征組の友人のためにも日本人選手を蹴落としておきたいところで、他方の鈴木もあと一勝でベストエイト入りが確定するため、是が非でも勝ちたいところ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/How%20Lucky.jpg)
+![](https://i.ormos.uk/0f/2d/0f2da4b3a917bb646c5655e6fe4460edcf934629c6cfe1b0747ec00f570dcf0d.jpg)
 
 *ラッキーマン鈴木*
 
@@ -831,7 +831,7 @@ Wiegersma　「もういいや、投了、投了。気分転換してきます�
 
 *小倉 陵(愛知) vs. 小澤 毅(岩手)*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R13%20Ozawa.jpg)
+![](https://i.ormos.uk/80/dc/80dceb75d80e03e8cd1329338ec30fd89fa19a7d8213abde28d76bd1b0770d0d.jpg)
 
 *小澤 毅*
 
@@ -857,7 +857,7 @@ Quentinが《明日への探索》によるジャンプアップによって場�
 
 Quentin　1-0　森
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R13%20Mori.jpg)
+![](https://i.ormos.uk/ab/cc/abcc79c49a7a168e249e68f1322c71dc8ddcd640e8baeff00f86522d68166795.jpg)
 
 *Quentin Martin vs. 森 勝洋*
 
@@ -906,7 +906,7 @@ Quentin　1-2　森
 
 *by Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R14%20Kaji.jpg)
+![](https://i.ormos.uk/22/25/222583e3d6b0e640e7b07cc46b77893a71ce948dbda646b7f4947ce17da52fbe.jpg)
 
 *鍛冶 友浩*
 
@@ -934,7 +934,7 @@ Quentin　1-2　森
 
 鍛冶は手札に《突然の死/[Assassinate](https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate)》と除去を抱えているものの、《高位の秘儀術師、イス》を除去するに十分な土地は用意することができなかった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R14%20Mori.jpg)
+![](https://i.ormos.uk/cd/12/cd12ccc9df930137eea125c57317455f9f50c037c724f136bbaa15a06feefead.jpg)
 
 *森 勝洋*
 

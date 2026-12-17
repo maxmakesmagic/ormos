@@ -50,7 +50,7 @@ Two men enter, one man leaves. But unlike Thunderdome, there will be no busted d
 
 The match got off to a strange start. Thaler got out a fast [Goblin Fireslinger](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Fireslinger) and started whittling Sjöblom's life total, but had no follow-up for turns two and three. Meanwhile, Sjöblom had kept a two-lander with [Merfolk Looter](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter), but despite Looting away first [Harbor Serpent](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbor+Serpent) then [Armored Warhorse](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armored+Warhorse), he could find no third land.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r9_sjoblom_thaler.jpg)
+![](https://i.ormos.uk/40/a7/40a7f81ed080fd5293f8d90f8b11e4a1306d406800eaa2a3216ff8d9a9642a7d.jpg)
 
 *Max Sjöblom and Sebastian Thaler have not yet tasted defeat this weekend.*
 
@@ -68,7 +68,7 @@ Sjöblom 1, Thaler 0
 
 Thaler found his fast start for the second game, opening with [Llanowar Elves](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), [Crimson Mage](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Mage), and then an [Incinerate](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) for Sjöblom's [Merfolk Looter](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter). He stalled on land for a turn, and Sjöblom resolved [Griffin Sentinel](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Sentinel) for defense. Luckily for Thaler, a [Forest](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) was waiting on top of his deck, letting him bust out [Cudgel Troll](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cudgel+Troll), which sauntered past the [Sentinel](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel) and allowed a bloodthirsted [Gorehorn Minotaurs](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gorehorn+Minotaurs). The bad news was that Sjöblom had the [Flashfreeze](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r9_thaler.jpg)
+![](https://i.ormos.uk/d4/1c/d41cf3ddb5416bbc58f1d9ce7da60d42111f0145ca61a65f3f2618be5b1635c0.jpg)
 
 *Thaler burns up the feature match arena.*
 
@@ -88,7 +88,7 @@ Thaler balked twice before finally moving [Crimson Mage](https://web.archive.org
 
 Sjöblom hit for three in the air and cast [Timely Reinforcements](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements) for three Soldiers. All Thaler could add to the board was an unaugmented [Blood Ogre](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Ogre). Sjöblom hit for 3 again and passed with two cards in hand. Thaler played another [Blood Ogre](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Ogre). Another hit from the Griffin left him at 7. Sjöblom looked the board over and decided he didn't want to take any chances. He stole one of the Ogres with [Mind Control](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Control).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r9_sjoblom.jpg)
+![](https://i.ormos.uk/db/26/db26669ca25176a42a1760bada9a522f9253877bd32a5fc2a73b938cd262ddd1.jpg)
 
 *Max takes it home.*
 

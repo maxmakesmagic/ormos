@@ -349,7 +349,7 @@ render_recovery:
   - Threaten
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a862.jpg"><br><i>Budde vs. Rolly</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ff/37/ff3720fec2d2e0a004a71c315792eb2be9eb353ca1b71cd33707cac4d46ba90e.jpg"><br><i>Budde vs. Rolly</i></td></tr></tbody></table>
 
 4-2-1という崖っぷちラインからのサブマリン大作戦を狙う二人、世界最強のKai Buddeと藤田剛史がマッチアップされた。
 
@@ -382,7 +382,7 @@ render_recovery:
 
 **Kai Budde 1-1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a865.jpg"><br><i>Tsuyoshi Fujita</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/53/15/53153288d854ea6f7785f71cd2f9dc24cfd6207eb3ff54346baeb4eaa64a73c4.jpg"><br><i>Tsuyoshi Fujita</i></td></tr></tbody></table>
 
 **Game 3**
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: 773930192029fa57e86a983f372f341aeded352ca60d222341a07c9508ec2781
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gplyo03/a912.jpg)
+![](https://i.ormos.uk/77/86/7786d07033ec4af989df5d17fe77bea270c19fac2f39461a139265e606f0c401.jpg)
 
 Grand Prix Lyon broke the European record, but while a lot of the Pro's got to register their decks and then head back to the hotel for a couple of hours kip, some players had no byes and had to play right through from 11 to midnight tonight. One of those players was ten-year-old Renaud Libralesso.
 

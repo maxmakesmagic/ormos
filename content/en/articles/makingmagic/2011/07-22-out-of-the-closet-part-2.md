@@ -113,7 +113,7 @@ This shirt was given out to all Wizards of the Coast employees in 1998. (You can
 
 For trivia buffs, the original Wizards of the Coast logo looked like this:
 
-![](http://wizards.com//mtg/images/daily/mm/mm153_wizardsLogoOld.jpg)  
+![](https://i.ormos.uk/ea/8b/ea8b6426b7b507b63fad82fda29f7ce88603ad856ad662271cb0b44aedf0b263.jpg)  
 
 Since that time, Wizards has never again made a T-shirt with just its logo. I wear this shirt all the time because I'm proud to work at Wizards of the Coast and I like having a shirt that says so plain and simply.
 
@@ -269,7 +269,7 @@ It was an important lesson, and I feel the emotional response carries over to th
 
 Anyone who knows me shouldn't be surprised by the #1 pick. I wear this shirt all the time. One of the reasons I can is that I actually own more than one. This was the prerelease shirt given away at the only *Unglued* prerelease ever, held at GenCon in August of 1999. Yes, this is the event that I head-judged dressed as a giant chicken. (For how that happened, see [this article](https://web.archive.org/web/20110722000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr137) on *Unglued* design.) 
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr108_pic3_en.jpg)  
+![](https://i.ormos.uk/7e/2f/7e2f77016c64c766e02abc5c686fa6f190bbd5b7315a01b5efecd5d3aeb40872.jpg)  
 
 This shirt gets the #1 slot for several reasons. One, *Unglued* is one of my favorite sets I've ever designed. Two, the *Unglued* Prerelease is one of my favorite events I've ever run. Three, I really like the color purple. Four, I'm a big fan of the art for [Jester's Sombrero](https://web.archive.org/web/20110722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jester%27s+Sombrero) (one of the other three original pieces of art I own).
 
@@ -289,4 +289,4 @@ Until then, may you feel free to audible every once in a while.
 
 * * *
 
-![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_MTGO_top_ver1.jpg)[![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_MTGO_button_Static.jpg)](https://web.archive.org/web/20110722000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_MTGO_BottomRight_ver1.jpg)
+![](https://i.ormos.uk/c6/17/c617e5598e47128480771c97136f8761ad6b126cdefb862c25340baf8c4de470.jpg)[![](https://i.ormos.uk/b3/cd/b3cdcfe51cee2ee7bfe9cf66f0d9db4d2dc779ceb7f9a5579e3d9285b8412185.jpg)](https://web.archive.org/web/20110722000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)![](https://i.ormos.uk/e8/2f/e82f4a9d74b7161dee79b5d9e81ed2ee7dc7376b8bc1b871be37586dac6b7fe7.jpg)

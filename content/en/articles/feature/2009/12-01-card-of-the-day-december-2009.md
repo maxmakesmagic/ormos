@@ -77,7 +77,7 @@ render_recovery: []
 
 **[Stream Hopper](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stream+Hopper)** – *Eventide* common. The phrase "better half" usually refers to one's spouse. In the flavor text for [Stream Hopper](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stream+Hopper), however, it appears to have been used literally. Just what made the missing left arm and leg better is left unexplained.
 
-![Squee, Goblin Nabob](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squee%2C+Goblin+Nabob)
+![Squee, Goblin Nabob](https://i.ormos.uk/bc/de/bcdea8213de7ad2e94585aa03a02cfc122b892f1213f09da8a1c5fe74da2733f.jpg)
 
 **[Squee, Goblin Nabob](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+Goblin+Nabob)** – *Tenth Edition* rare. Squee is many things: a member of the *Weatherlight* crew, a Vanguard card, comic relief, a combo enabler, a nabob ... the list goes on and on. But he rarely gets credit for being responsible for one of the great Stealth Puns in **Magic** history: the squeeze toy called [Squee's Toy](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%27s+Toy).
 
@@ -101,7 +101,7 @@ render_recovery: []
 
 **[Soulsworn Jury](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulsworn+Jury)** – *Dissension* common. The [Soulsworn Jury](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulsworn+Jury) acts as bodyguards for [Grand Arbiter Augustin IV](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Arbiter+Augustin+IV), who can be seen in the background of the Jury's art.
 
-![Counsel of the Soratami](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counsel+of+the+Soratami)
+![Counsel of the Soratami](https://i.ormos.uk/94/8e/948ee7663825fd245a33f1c84f7881cfd63e5acefbd86dcaa8aeffc956ac6088.jpg)
 
 **[Counsel of the Soratami](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counsel+of+the+Soratami)** – *Tenth Edition* common. After its first appearance in *Champions of Kamigawa*, [Counsel of the Soratami](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counsel+of+the+Soratami) had a brief run in the core set, showing up in both *Ninth Edition* and *Tenth Edition*. It was replaced by the less Kamigawa-specific [Divination](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination) in ***Magic** 2010*.
 
@@ -117,6 +117,6 @@ render_recovery: []
 
 **[Standing Troops](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standing+Troops)** – *Classic Sixth Edition* common. The name of [Standing Troops](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standing+Troops) is kind of a joke. See, because the cards doesn't tap to attack, it stays vertical, or "standing". Hilarious!
 
-![Werebear](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Werebear)
+![Werebear](https://i.ormos.uk/b1/dc/b1dc36b7cf63d98fe8217b38c232f30256529f9acb92bdff2ef36e7510a4a7b3.jpg)
 
 **[Werebear](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear)** – *Odyssey* common. Mark Rosewater is [proud of Werebear](/en/articles/makingmagic/2002/07-29-when-bad-things-happen-to-good-cards) because it was the rare green mana producer that's good enough to stand next to [Birds of Paradise](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and [Llanowar Elves](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves).

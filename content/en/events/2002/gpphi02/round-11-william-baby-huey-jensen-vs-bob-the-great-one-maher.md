@@ -196,7 +196,7 @@ Jensen fell to twelve, and then to seven as Maher attacked again. Jensen kept ac
 
 Finally, Jensen blocked with his Wall of Mulch, staving off the Beast assault, then cast leery Fogbeast and Nosy Goblin, hoping to raise his army to a point where all the tricks in the world couldn't save Maher from his Wave. 
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a904.jpg)
+![](https://i.ormos.uk/70/25/702522c7e097be9e56d2849067352bdc90fe290533f8bdbe51ff49acc1e236cd.jpg)
 
 Maher unmorphed Commando and Craghorn, cycled a Forgotten Cave, then kept up his single-Beast assault with the Crowned Symbiotic Beast. Huey tapped his creatures significantly one by one, trying to figure out which one he'd have to lose... Or could he afford to not block, take the damage, and then perhaps fall to a Solar Blast? He counted Maher's graveyard, trying to figure out how many Blasts were left, then chumped with the Goblin.
 

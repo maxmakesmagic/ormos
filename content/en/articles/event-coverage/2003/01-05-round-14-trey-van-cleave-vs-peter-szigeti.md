@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a939.jpg)
+![](https://i.ormos.uk/a1/e8/a1e81f40e3ef048a6edc1dc5ca7ed649eaf1df135f803de897931eb39e15c56c.jpg)
 
 After a long debate whether or not to draw, PTR and TVC sat down to game. These two have a long and sordid history with each other. As recently as GP Los Angeles (Trey's return to Magic after a DCI-enforced sabbatical), Szigeti went out of his way to antagonize and harass. If these two drew, they would both most likely make the top 16, but if they played, one had an outside chance to make the top 8. This seems like the perfect opportunity for Van Cleave to take revenge on his outspoken nemesis.
 
@@ -73,7 +73,7 @@ PTR: "Why should it matter if I pick one?"
 
 Trey's slow and methodical play, especially given that he was playing an aggressive red deck, seemed to grow on PTR's patience. Szigeti scowled, even as flashing back [Deep Analysis](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) and getting [Aquamoeba](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) + [Basking Rootwalla](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) into play. Even as Trey tapped mana to activate his artifact again, Szigeti angrily snatched the die off the table. In response, Trey repeatedly asked to see Szigeti's graveyard. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a941.jpg)
+![](https://i.ormos.uk/7c/8a/7c8aff953f2e3e17e75c5d1f6778d048ca4de73d5c133796e3f41a2301bfc529.jpg)
 
 The game ground to even more of a halt as Van Cleave attempted to cast a second [Cursed Scroll](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) with Peter at eight life. Peter responded with [Intuition](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition) (which brought [Roar of the Wurm](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm) to his hand and sent two [Wonder](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder)s to the bin). This allowed him to cast [Circular Logic](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) with enough cards in graveyard to stop the bleeding. It also made his [Aquamoeba](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) a 3/1, allowing Trey to clear the board with a Scroll activation plus a [Mogg Fanatic](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic). 
 
@@ -91,7 +91,7 @@ A second [Mogg Fanatic](https://web.archive.org/web/20030105000000/https://gathe
 
 [Arrogant Wurm](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm) once again came down for five mana, except this time it swung across and empty board. Trey began building up his side again with a second Scroll and a [Powder Keg](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg) of his own. After a couple of swings, the burn deck found a [Volcanic Hammer](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) to combine with the one casting cost artifact to kill the big creature. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a940.jpg)
+![](https://i.ormos.uk/f7/18/f718a00a58c57dfeea9b3f0e649b9f262df14f1e9aa3e74b7f5d1b180852d376.jpg)
 
 The whole while, Trey decided to hold back putting counters on his own [Powder Keg](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg). This gave Szigeti the opportunity to draw a [Powder Keg](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg) of his own, which summarily dismissed [Cursed Scroll](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) from the game. If Van Cleave had put even a single counter on his Keg, he would have been able to save his more important artifact. It took an [Aquamoeba](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) (the first play of the game after several turns of land-laying) to finally prompt Van Cleave to build up his boom-device.
 

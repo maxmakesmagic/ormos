@@ -61,7 +61,7 @@ archive_source:
   sha256: 9edca30a2e6d7dc9fba227d9bec2f022044cd6cd636b5af371a4526b69e91fa9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/929.jpg)*The Ken Ho All-Stars led after Day 1*
+![](https://i.ormos.uk/b6/eb/b6ebbcf4e7a698c4570c6aaff105e3129cc027e107186d9e422a2756a10629cc.jpg)*The Ken Ho All-Stars led after Day 1*
 
 164 teams competed on day 1 of Grand Prix Columbus. Pro Tour champions, Grand Prix champions, and thousands of PT points were in the house. After 7 rounds, only the Ken Ho All Stars had a perfect record. Ken Ho, Lan Ho and Dan Clegg have been friends for years and they've only drafted together once. Clegg has been having a great season so far, including his first two Pro Tour Top 8's (the team PT as a member of Rolled Up Aces along with Barcelona), a couple Grand Prix Top 8s, and a win last weekend in Taipei as a member of AlphaBetaUnlimited.com. Lan Ho is a long-time PT occasionally and a very popular character. Ken Ho is in second place in the current Rookie of the Year race and a good finish here could put him in position to make a run at Lawrence Creech at Worlds.
 
@@ -69,7 +69,7 @@ Lurking just one match win behind them are a lot of familiar names. Matt Viennea
 
 Antoine Ruel, Olivier Ruel, and Raphael Levy made the trip from France to North America for Worlds a week and a half early so they could play this Grand Prix. They're making the most of their opportunity (or making the least of it if they were hoping to get some sightseeing in) as they went to bed Saturday night in 4th. Right behind them, and desperately seeking an invitation to the Pro Tour, are Brian Hacker, Gab Tsang, and Ben Rubin (playing as "Dynasty"). The trend of familiar names in new lineups continued throughout the Top 10 with Huey, Brock, and Linde (Billy Jensen, Brock Parker, and Matt Linde); A Little too Sick (Kyle Rose, Kamiel Cornelissen, Eric Froehlich); The Hubbsucker Proxy (Brian Hubble, Brian Selden, Peter Szigeti), and Thanks Craig and Seth (Adrian Sullivan, Brian Davis, and James Bradley).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/947.jpg)*The Ancient Kavus*
+![](https://i.ormos.uk/50/56/50565966fc21c5fb0c6120fb97c991af238ead4b9ada277dab262a2134ca633d.jpg)*The Ancient Kavus*
 
 The teams in the second 10 need to get very hot tomorrow, but a 3-0 record could catapult any one of them into the Final Four. The teams most likely to pull off this run are probably Your Move Games (PT champions Darwin Kastle, Dave Humpherys, and Rob Dougherty) and AlphaBetaUnlimited.com. ABU has put up two firsts and a second so far this GP season and their lineup for this weekend is Chris Benafel, Dave Williams, and Maher. Ever brash, Williams assured me after the final standings were put up on Saturday evening that he and Benafel had this format all figured out and they were sure to 3-0.
 

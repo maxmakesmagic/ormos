@@ -52,7 +52,7 @@ render_recovery: []
 
 **Steve O'Mahoney-Shwartz vs. Darwin Kastle** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/USNAT99/images/R3KastleOMS.JPG)
+![](https://i.ormos.uk/0c/f2/0cf2a3a082ee0e76d84a86c51cf0c6a864ccc3e989fa0ef0a459b6c67cc1fd3a.jpg)
 
 With both Steve and Darwin still smarting over their first losses, these two titans were pitted against one another in the crucial third round. 
 

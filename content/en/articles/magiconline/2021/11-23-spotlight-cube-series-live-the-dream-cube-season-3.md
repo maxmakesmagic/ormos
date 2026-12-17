@@ -182,7 +182,7 @@ The last two iterations focused on creatures in the graveyard. This time, we're 
 *   [![Blasphemous Act](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blasphemous+Act)](https://web.archive.org/web/20211123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act)
 *   [![Ill-Tempered Loner](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ill-Tempered+Loner)](https://web.archive.org/web/20211123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ill-Tempered+Loner)
 *   [![Boros Reckoner](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Reckoner)](https://web.archive.org/web/20211123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner)
-*   [![Swans of Bryn Argoll](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swans+of+Bryn+Argoll)](https://web.archive.org/web/20211123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll)
+*   [![Swans of Bryn Argoll](https://i.ormos.uk/3a/06/3a06f01ef8ef1c08ad617d97bf7acc5f2758a1e94004ac918dfc1898a53d4bb2.jpg)](https://web.archive.org/web/20211123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll)
 
 The most unique color pair in the cube is back! Get a creature that *wants* to be dealt damage, then cast a chonky damage spell (if you can draft one away from the blue mages) to, for all intents and purposes, win the game! In this intensive combo-ish archetype, wraths are wincons, you'll target your own creatures, and Boros can do something other than just efficiently attack!
 
@@ -213,7 +213,7 @@ And those are just the fully supported archetypes! There are many other color co
 *   [![Kaalia of the Vast](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kaalia+of+the+Vast)](https://web.archive.org/web/20211123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaalia+of+the+Vast)
 *   [![Prime Speaker Vannifar](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prime+Speaker+Vannifar)](https://web.archive.org/web/20211123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prime+Speaker+Vannifar)
 *   [![General Ferrous Rokiric](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=General+Ferrous+Rokiric)](https://web.archive.org/web/20211123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=General+Ferrous+Rokiric)
-*   [![Captain Sisay](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Captain+Sisay)](https://web.archive.org/web/20211123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Sisay)
+*   [![Captain Sisay](https://i.ormos.uk/1d/5e/1d5e5747de16013fe491f88ce06eb8630ebb72cee357de2e6f8181054ef7cd0c.jpg)](https://web.archive.org/web/20211123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Sisay)
 *   [![Lier, Disciple of the Drowned](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lier%2C+Disciple+of+the+Drowned)](https://web.archive.org/web/20211123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lier%2C+Disciple+of+the+Drowned)
 *   [![Tergrid, God of Fright](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tergrid%2C+God+of+Fright)](https://web.archive.org/web/20211123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tergrid%2C+God+of+Fright)
 

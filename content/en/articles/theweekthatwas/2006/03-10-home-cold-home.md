@@ -77,7 +77,7 @@ archive_source:
   sha256: 2df1e933b501e9daf001522d10ba1d275f5d5fe43d83b6dfd9d85e6d15ecb86f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/hs_dancing2.jpg)
+![](https://i.ormos.uk/c9/de/c9de8f1110dfec31b1629236ed062e3dcb5bc25475917bba2b1e295c64ab154b.jpg)
 
 It has been a rough adjustment getting reacquainted with the East Coast Winter after spending nine days in Hawaii. Between the cold weather and the jet lag it has been a struggle to get myself in front of a keyboard despite having such an interesting and exciting Pro Tour to follow-up on. 
 
@@ -89,7 +89,7 @@ The problem is that if you keep your hand on the front of your hat people think 
 
 As my wife and I were getting ready to go home I realized I would have to wear the hat home, having no way to pack it other than on top of my head. I looked at the outerwear I was also going to be sporting as we approached the colder climes and quickly realized that while the Panama hat works pretty well (and if you disagree keep it to yourself) with shorts, Hawaiian shirts, and sandals you pretty much look like a horse's hindquarters wearing it with a long black trench coat. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/b_bdm.jpg)
+![](https://i.ormos.uk/c9/b9/c9b93217b526a1bd93325c338ec2b0aa40da7840536bd8c60b801b1587918daf.jpg)
 
 My solution was to buy a case of clearly marked Hawaiian pineapples in the airport and carry them at all times until I climbed into my cab home -- and it worked. I had several people point and stare to their significant other as I walked through Newark only to have my pineapples pointed out followed by an understanding nod. 
 

@@ -108,11 +108,11 @@ render_recovery:
 ---
 This is a key match for both Ootsuka (25 points) and Okamoto (24 points). A win for either will essentially guarantee a berth in the Top 8. Okamoto is a long-time player from the Osaka region who consistently posts good results, but has yet to make a Top 8. Ootsuka is fresh off his victory in April's Big Cup, which earned him 400,000 yen in prize money, and is looking to prove that he has what it takes to play in the big leagues.
 
-![](http://www.wizards.com/sideboard/images/jpnat02/927.jpg)
+![](https://i.ormos.uk/50/a9/50a991208dfe610308408431e79f96f1515eb97a684867844f8de8c43722c4f5.jpg)
 
 Playing first, Okamoto played a second turn Phantom Nomad. Ootsuka responds with a Harvester Druid, but Okamoto deals with it quickly by putting a Psionic Gift on the Nomad. Looking to start some kind of offensive before Okamoto's control deck established itself, Ootsuka plays a Mad Dog, but Okamoto continued to solidy his defense with a Mystic Zealot. Ootsuka's offensive sputtered out at this point when he stalled at three lands, and conceded when Okamoto played Mirror Wall.
 
-![](http://www.wizards.com/sideboard/images/jpnat02/926.jpg)
+![](https://i.ormos.uk/b2/a7/b2a76b2a7f0b8bbc825d1c7b640a251b5ed302e824331f932757decb7dde997a.jpg)
 
 The second game saw both players take a mulligan. Okamoto again led off with a second turn Nomad. Ootsuka came up with a Barbarian Lunatic, and traded with the Nomad. Okamoto played the Mystic Zealot, and Ootsuka's deck stalled again, not producing the right lands. Staring at a hand of spells he couldn't cast, Ootsuka passed. Showing that UW can be more than just defensive, Okamoto made a Mirror Wall and started swinging, keeping up the pressure by playing Commander Eesha. Ootsuka tried to put up some resistance with Jeska, Warrior Adept, trading with the Wall. Although Ootsuka was eventually able to produce some blockers and stabilize the ground, he was already down to 6 life. Unable to remove Eesha, he scooped.
 

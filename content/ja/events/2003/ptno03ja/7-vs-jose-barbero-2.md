@@ -236,7 +236,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptno03/928.jpg"><br><i>藤田剛史</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c0/7f/c07f830e2b31ec3a125737a3ae5d82ed770cf46124e121213802adda5a1401de.jpg"><br><i>藤田剛史</i></td></tr></tbody></table>
 
 このプロツアー・ニューオーリンズでは、ともかくスピードという面に特化したデッキとコンボデッキで溢れかえっている。中でも、1ターン・キルが可能であることが知れ渡った藤田剛史のデッキと中村聡の「世界中で絶対に彼しか作れっこない」デッキの二つは話題の種である。
 
@@ -267,7 +267,7 @@ render_recovery:
 
 藤田は《金粉の水蓮/Gilded Lotus》を二回《ぐるぐる/Twiddle》し、ランドからのマナとあわせてストーム=3での《精神の願望/Mind's Desire》をプレイ。ここでライブラリーからめくられたのは《古えの墳墓/Ancient Tomb》、《金属モックス/Chrome Mox》、《渦巻く知識/Brainstorm》、《修繕/Tinker》の4枚だった。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptno03/927.jpg"><br><i>Jose Barbero</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5d/c8/5dc86409937057d90dfa08ae17adac7a068ced581a2d5d760fea72f68a6b7660.jpg"><br><i>Jose Barbero</i></td></tr></tbody></table>
 
 藤田は《精神の願望/Mind's Desire》の効果によってマナコストのかからない《渦巻く知識/Brainstorm》でハンドを整理してから《金粉の水蓮/Gilded Lotus》をこれまたマナのかからない《修繕/Tinker》によってあらたな《金粉の水蓮/Gilded Lotus》へと変え、さらに《金属モックス/Chrome Mox》をプレイすることによって要求されるストームの回数を満たし、《苦悶の触手/Tendrils of Agony》を本体へと叩き込んだ。
 

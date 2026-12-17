@@ -121,7 +121,7 @@ Here we go.
 
 The most dramatic art swap in *Shards of Alara* started with a card whose playtest name was Armageddon Man. You now know this land-swallowing behemoth as [Realm Razer](https://web.archive.org/web/20081112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Realm+Razer). Originally, that card had this art:
 
-![](http://wizards.com//mtg/images/daily/stf/stf12_Knight_of_the_White_Orchid.jpg)  
+![](https://i.ormos.uk/e3/7a/e37a46d46308acbb506b69f51e45b41e9d8d1c50fdc57213511faaad535ce574.jpg)  
 
 That's because it was originally a 2/2 that cost 4WW, and its art description was for a Bant knight. See how it's pointing up into the clouds, causing a rumbling storm that would eventually wipe out all the lands? That's what we thought at the time, anyway. 
 
@@ -129,11 +129,11 @@ All those Banty plans changed when the card's cost became 3RGW. See, those are N
 
 To start the chain of art dependencies, we gave the newly Naya-fied critter this art.
 
-![](http://wizards.com//mtg/images/daily/stf/stf12_Resounding_Roar.jpg)  
+![](https://i.ormos.uk/97/90/97905c48e99854ec6e2e58c6f3f21a06aaeb005c30a69371fccf30759a0c3549.jpg)  
 
 This Nacatl warrior art had been hanging out on a fierce 3-color vanilla critter. The Nacatl warrior that had this art, meanwhile, had been getting larger and larger, and eventually became so large it needed other, more beastly art. To remedy this, it got this piece swapped onto it:
 
-![](http://wizards.com//mtg/images/daily/stf/stf12_Woolly_Thoctar.jpg)  
+![](https://i.ormos.uk/a0/55/a055c71da6e904fde3ac495a69c1d27b138f7b2039a8674a1183cecfded3437c.jpg)  
 
 That piece came from a mono-green monster that was actually getting smaller and smaller. It was now a 2/2 vanilla, a Grizzly Bear, a simple card which was a big help with mana curves and mana bases in complex *Shards of Alara* Limited play.
 
@@ -141,19 +141,19 @@ But now we had a problem. The "Grizzly Bear" creature that once had the Thoctar 
 
 Enter this elf.
 
-![](http://wizards.com//mtg/images/daily/stf/stf12_Cylian_Elf.jpg)  
+![](https://i.ormos.uk/0c/c6/0cc6a8f81dffe1ab548fba9235284da0e773b7df7c2c979bc0a732e8c776edad.jpg)  
 
 She was originally concepted for the card that is now [Steward of Valeron](https://web.archive.org/web/20081112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steward+of+Valeron). She looks like a vigilant mana-creator, doesn't she? She's up there in her sunsail tents in Naya's canopy, watching over the valley of Progenitus, making mana and not tapping to attack. That swap is perhaps the saddest part of this huge swapportunity, I think, since she really fits that mechanic. But since the 4WW [Armageddon](https://web.archive.org/web/20081112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)-critter changed from Bant to Naya, we needed some card to go back the other way, from Naya to Bant.
 
 The elf in the sunsail tents moved into the 2/2 Grizzly Bear slot. But now we had a 2/2 vigilance mana-maker for GW. We filled that slot with this art:
 
-![](http://wizards.com//mtg/images/daily/stf/stf12_Steward_of_Valeron.jpg)  
+![](https://i.ormos.uk/a1/c0/a1c09eef6b1e225316a3a4f71a91c1953642511eb271eb3e22c4f932f042d3ab.jpg)  
 
 That was the art that was originally on the 2/2 knight that fetched a plains, the card now known as [Knight of the White Orchid](https://web.archive.org/web/20081112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+White+Orchid)! The knight on leotau-back, with his lance pointed up into the air, became the plains-fetcher (I actually like him better there) and this mighty knight on the greenish background became our vigilant mana-maker. "Human Druid Knight" is a little forced, I admit. But Valeron *is* home to the famous Sun-Dappled Court, a grove of twelve time-honored trees, which definitely has a green mana connection. With much soul-searching, I decided it was best that this 2/2 for GW be the fellow who "crossed shards" from Naya into Bant, and put the staunch, green-hued knight art above onto him, dubbing him [Steward of Valeron](https://web.archive.org/web/20081112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steward+of+Valeron).
 
 This huge art-swap tale was nearing its end. The only detail was that Armageddon Man, who was now a Cat Shaman, had become 4/3 or thereabouts, which was a little bit too large for your average leonin shaman. Meanwhile, the art of the cycling [Giant Growth](https://web.archive.org/web/20081112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) spell, now known as [Resounding Roar](https://web.archive.org/web/20081112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resounding+Roar), had come back looking more like a critter and less like a spell. It looked thusly:
 
-![](http://wizards.com//mtg/images/daily/stf/stf12_Realm_Razer.jpg)  
+![](https://i.ormos.uk/fe/57/fe570fe2adb9772f7caadb532181d9a31453494a026d8b239bee8d6f348f224a.jpg)  
 
 So we made that final swap. We took the Nacatl warrior art and put it on [Resounding Roar](https://web.archive.org/web/20081112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resounding+Roar) (which *totally* fits in my opinion—of course, the name helped) and put this enormous horned beastie onto Armageddon Man. Development wanted to make Armageddon Man smaller again (since it's important to be able to easily kill a critter that eats everybody's lands—and indeed, I don't know how many times I've floated mana to [Magma Spray](https://web.archive.org/web/20081112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray) that thing) but I pleaded for it to stay bigger than the 2/2 humanoid range. Ultimately it stayed at 4/2 to justify remaining a land-stomping Beast, and the swap was finally complete.
 

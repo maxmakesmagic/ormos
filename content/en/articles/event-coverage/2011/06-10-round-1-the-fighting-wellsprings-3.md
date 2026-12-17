@@ -75,7 +75,7 @@ Paulo Vitor started on [Plains](https://web.archive.org/web/20110610000000/https
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/fm1ros.jpg"></div>&#10;&#10;			<div><i>Paulo Vitor Damo da Rosa is one of the most formidable pros playing today.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/cf/59/cf595702e95ae09d5bc22aed18e88780ec267301837e4719c017cccb7d9524a5.jpg"></div>&#10;&#10;			<div><i>Paulo Vitor Damo da Rosa is one of the most formidable pros playing today.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -91,7 +91,7 @@ Facing an early-round defeat after the first game, Paulo found his chances dimin
 
 The American used a [Contagion Clasp](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp) to take out a [Memnite](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) from his opponent, firmly establishing control as Paulo Vitor missed third-turn action and could only watch in horror as a [Tezzeret, Agent of Bolas](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%2C+Agent+of+Bolas) hit for his opponent and began turning artifacts into 5/5 attackers. Desperately trying to come up with some type of game plan, Damo da Rosa cast [Leonin Relic-Warder](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Relic-Warder) to exile a 5/5 Wellspring.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/fm1hun.jpg"></div>&#10;&#10;			<div><i>Matthias Hunt plays a little pest control.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/29/f9/29f925f81166b848677345606264c4eb74153dfda1d718ac9e5429a0c29d5f31.jpg"></div>&#10;&#10;			<div><i>Matthias Hunt plays a little pest control.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 The play did little to impede Matthias, who continued to dominate the battlefield. He switched gears using his Tezzeret to begin digging for artifacts, then cast a [Consecrated Sphinx](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx) to draw himself even more cards. A [Hero of Bladehold](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold) for his opponent allowed the white deck to knock the Tezzeret out but at the cost of the 3/4 itself via a block from [Consecrated Sphinx](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx). The 4/6 flyer took to the air the following turn, allowing Matthias to dominate the red zone, and a [Black Sun's Zenith](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith) allowed him to ensure he maintained control when his opponent finally resolved a few creatures in a meek attempt at a second uprising.
 

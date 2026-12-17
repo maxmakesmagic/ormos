@@ -44,7 +44,7 @@ archive_source:
   sha256: 70738397cc4606f98925acb63e2de596aa9602eff17fa7e1242b254beb228bc1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a979.jpg)
+![](https://i.ormos.uk/0e/8f/0e8f6abfee13c6c588f5c322eac8c596599190d4fcb1ac20dec4c2a63d91c9a6.jpg)
 
 The fix is apparently in this weekend. Following on the heels of the unfortunate friendship matchup of Doctor Wong and Tzu Ching Kuo, we have a pair of Singapore's brightest lights fighting against each other. Sam Lau is a former National Champion as well as Grand Prix Champion, and Chang Chua recently finished second at Grand Prix - Kuala Lumpur.
 
@@ -54,7 +54,7 @@ Now Lau was in a bind. He got set back when his Burning Wish met Memory Lapse. T
 
 He tried to tie up all of Chua's mana with a Fire on each of his Familiars. Chua stopped him with Circular Logic. Lau's Logic played Force Spike, so he only had three mana left when Lau untapped and played Burning Wish. Chua let it go. Lau fetched Pyroclasm, and Chua's only response was to rescue a Familiar. He drew a second to keep things even. But he hadn't drawn any more land, and was pinched for blue.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a977.jpg)
+![](https://i.ormos.uk/13/c7/13c702c5d2b74472ea2e5a551820edfc7a89c2231c9a1b4c191dbfd3115b9025.jpg)
 
 Lau kept things going, resolving Fact or Fiction with a Memory Lapse on Chua's Counterspell. He scored Circular Logic, Island and Flametongue Kavu over Psychatog and Memory Lapse. Overuse of painlands and Deep Analysis had taken its toll, however. Lau's life total was just four. Chua hit with both Familiars to bring him to three, holding Fire/Ice. Lau dissolved that idea by playing out a second 'Tog and a Familiar of his own, with painless mana to regenerate it.
 
@@ -64,7 +64,7 @@ Lau 1 - Chua 0
 
 With just eleven minutes remaining in the round, Chua was forced to move at light speed. Lau, naturally, remained leisurely. Chua kept a two island draw, and was rewarded with two Shivan Reefs off the top. That allowed him a fourth-turn Fact or Fiction in response to Lau's endstep Ice. He scored Merfolk Looter and two desperately needed black-producing lands.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a978.jpg)
+![](https://i.ormos.uk/7b/ca/7bcad1ad8db4e0a70624e47ba546128ccc9474120b5b35e85b898d0f70b272cf.jpg)
 
 He followed up with Nightscape Familiar. Lau tried to Fire it. Chua Memory Lapsed. Lau tried again. This time, Chua saved with Repulse. On the way back down, Lau stopped it with Counterspell and Memory Lapse getting past Counterspell. Chua kept up with Merfolk Looter. Lau had had about enough. Chainer's Edict sent it packing, and he got a Familiar working.
 

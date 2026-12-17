@@ -56,7 +56,7 @@ Hi,
 
 First, let me introduce myself. My name is Tom van de Logt. I'm a 20 year old student in Logistics and Economics. I live in Groesbeek, a small town in the Netherlands. I have been playing Magic for about five or six years and I've been to several Pro Tours, with mixed results. I first made my first Pro Tour Top 8 at Worlds 2000 and I was able to draw in to the Top 8 of Worlds again this year. I never expected to win it all but when I did, I knew I was qualified for the Invitational and would get to visit the sunny continent of Africa.
 
-![](http://www.wizards.com/sideboard/images/MI01/966.jpg)
+![](https://i.ormos.uk/b4/d2/b4d2ec4008a423723eb27cb7f7830a35199f0679478a1b92b4842a8e5c94f148.jpg)
 
 I didn't have much time to prepare for the event. I built a 5-Color deck with my good friend Kamiel Cornelissen and I made sure I took a lot of Standard cards with me. I didn't have any Odyssey cards but Mark Rosewater would have a lot of the cards from Odyssey with him (I hoped). 
 

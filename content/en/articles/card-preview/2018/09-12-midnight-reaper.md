@@ -66,7 +66,7 @@ Black loves the Faustian bargain. It is the color that can offer you the most po
 
 Some of my favorite cards are what I think of as "Faustian agents":
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)](https://web.archive.org/web/20180912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
+[![](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)](https://web.archive.org/web/20180912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glint-Sleeve+Siphoner)](https://web.archive.org/web/20180912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Sleeve+Siphoner)
 

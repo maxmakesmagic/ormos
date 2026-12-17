@@ -98,9 +98,9 @@ Our first memorable game was a battle of titans. Jon Finkel, regarded by many as
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Colossus)](https://web.archive.org/web/20160830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Colossus)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voltaic+Key)](https://web.archive.org/web/20160830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key)
+[![](https://i.ormos.uk/e5/ea/e5eaca9a08e32023e5d507b348b9d6838fd1eceeac56c285bc768769f40a2b91.jpg)](https://web.archive.org/web/20160830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tangle+Wire)](https://web.archive.org/web/20160830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire)
+[![](https://i.ormos.uk/83/d6/83d653ade8f7fe33b7324eb4b48998a4fc9ac3e582bbc0fe1c11460dd8a44203.jpg)](https://web.archive.org/web/20160830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire)
 
 When Finkel won this match, he joined Tommi Hovi as the only player to win more than one premier-level event at that time.
 

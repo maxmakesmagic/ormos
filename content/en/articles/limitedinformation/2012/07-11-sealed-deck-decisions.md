@@ -120,7 +120,7 @@ When you sit down to build your sealed deck, there are a number of questions you
 
 If your answer to both of these questions is "no," then you should see if you can rebuild your deck so you can answer "yes" to at least one of them.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Dryad"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Quirion+Dryad"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intrepid+Hero"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Intrepid+Hero"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Dryad"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Quirion+Dryad"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intrepid+Hero"><img alt="" src="https://i.ormos.uk/d9/79/d979893e201483552002ddb900df7f9336cbd9e68a11c4da6d2c034e6c5e3a90.jpg"></a></div></div></td></tr></tbody></table>
 
 The fact is, if your deck is slow, lacking in answers, and has very few effective threats in it, you probably aren't going to do a lot of winning.
 
@@ -159,7 +159,7 @@ If you are (reasonably) confident you can kill your opponent quickly, or you're 
 
 Alternatively, if you can tell your opponent is getting off to a big lead and you just need to preserve your life total long enough for your card-drawing or your big threats to take over the game for you, then go ahead and kill that [Centaur Courser](https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Courser) that's breathing down your neck.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Murder"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pacifism"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Murder"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism"><img alt="" src="https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg"></a></div></div></td></tr></tbody></table>
 
 But if you aren't in danger of dying any time soon, and it's unlikely you're going to be able to kill your opponent quickly, then don't waste your removal just to punch through a few extra points of damage.
 

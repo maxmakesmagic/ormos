@@ -105,7 +105,7 @@ Jan 1-0 Frederico.
 
 Bastos had to think hard on his second turn Fiend and he ended up settling on a [Peek](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peek), hoping Jan would miss a few land drops. He followed that up with [Unhinge](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unhinge) and [Pardic Firecat](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pardic+Firecat) before Tomcani found a blocker: [Teroh's Faithful](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teroh%27s+Faithful).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a924.jpg)
+![](https://i.ormos.uk/82/32/8232445fbce29c6636842835ad65f05c6345a81bff8aa60e541994c8e73be16e.jpg)
 
 The Portuguese dropped a [Sadistic Hypnotist](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sadistic+Hypnotist) and sacrificed it along with the Firecat to empty Tomcani's hand. But the Slovakian wasn't about to go down without a fight.
 
@@ -147,7 +147,7 @@ Still he brought it down with his [Zombie Assassin](https://web.archive.org/web/
 
 The Portuguese finally found his [Sadistic Hypnotist](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sadistic+Hypnotist), just as time was called and used it to remove Tomcani's entire hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a922.jpg)
+![](https://i.ormos.uk/37/55/375552ac0c90f60a2f54fcea425d3e08fc4a6a47cddb394b0267df63044c5f64.jpg)
 
 Frederico: "I don't think I can win this one. Can you?"
 

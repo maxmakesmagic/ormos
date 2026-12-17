@@ -99,7 +99,7 @@ Origins 1996 gave birth to the legend of Olle Rade, the diminutive Swede who wou
 
 Meanwhile, in the juniors (this is back before the JSS, when the Junior and Master Pro Tours were played simultaneously), two friends were renewing an old rivalry. Paul McCabe, who'd finished second at PT Los Angeles, managed to repeat the feat, losing to classmate Terry Borer. Both would go on to be Masters level Pro Tour champions. U.S. Nationals, meanwhile, produced arguably the best U.S. national team ever, with national champion Dennis Bentley flanked by George Baxter, Matt Place and Mike Long (who popularized Turbo Stasis in this tournament). Necro players felt the effects for more than a year.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptcol05/feat3_1.jpg"><br><i>Mike Turian hoists his trophy from Grand Prix-Columbus</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9e/88/9e886604739c17a7e9607c19d402deebb704f32e5e835b21775048ffa6d05e09.jpg"><br><i>Mike Turian hoists his trophy from Grand Prix-Columbus</i></td></tr></tbody></table>
 
 While that event, which will heretofore be known as Columbus 1, was the only Pro Tour held in the city until now, Columbus has also played host to two massive Grand Prix hosted by Mike Guptil and PES (Professional Event Services). The first of these saw Team Your Move Games storm the field, defeating the Ken Ho All-Stars to take home the big prize. Then earlier this year, it was Mike Turian, on one of many legs of his triumphant goodbye tour, defeating CMU-TOGIT teammate Craig Krempels in the finals.
 

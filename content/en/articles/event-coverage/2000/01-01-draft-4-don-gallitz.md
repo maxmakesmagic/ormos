@@ -44,7 +44,7 @@ archive_source:
   sha256: 0040fe4cc85f98eb0be4de361d5b279cc11c471f9f92cf28d688dbf676618e32
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a600.jpg)*Donnie Gallitz*
+![](https://i.ormos.uk/e0/67/e067ce82fc665908c13127a7df5c7204ed88042c3cd81c0e96e8181ad4c5d9a7.jpg)*Donnie Gallitz*
 
 Many players consider Don Gallitz to be the best player to never make a Top 8. In fact, he has more Pro Tour points and has appeared at more Pro Tours than any other player who has not made Top 8. For the last draft of the swiss portion of Pro Tour San Diego, he found himself in position to make a run at Top 8, with a 2-1 record necessary to play in front of the cameras for the first time in his Magic career.
 

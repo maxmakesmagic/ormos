@@ -244,7 +244,7 @@ So why are these Jaya's goggles and not Chandra's goggles? The answer was origin
 
  
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jaya+Ballard%2C+Task+Mage)](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaya+Ballard%2C+Task+Mage)
+[![](https://i.ormos.uk/a9/96/a99670529fa85475ab0bd0f3e52e5565cbde4b8652759f241c016093c0e9fb23.jpg)](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaya+Ballard%2C+Task+Mage)
 
 * * *
 

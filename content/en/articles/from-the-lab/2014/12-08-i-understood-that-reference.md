@@ -312,7 +312,7 @@ The most difficult character to match was Allan Quartermain but the [Jeskai Elde
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Captain+of+the+Mists)](https://web.archive.org/web/20141208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+of+the+Mists)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pirate+Ship)](https://web.archive.org/web/20141208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pirate+Ship)
+[![](https://i.ormos.uk/39/97/39974cafe15df02668dbef72fe8517babd61f5575325b0824eeead0cfe84a6f7.jpg)](https://web.archive.org/web/20141208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pirate+Ship)
 
 # What's a Kino?
 

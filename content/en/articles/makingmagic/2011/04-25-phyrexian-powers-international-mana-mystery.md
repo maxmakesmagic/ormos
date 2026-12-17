@@ -91,7 +91,7 @@ As always, I want to start by introducing you to the *New Phyrexia* Design Team:
 
 Ken Nagle (lead)
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_kennagle.jpg)
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)
 
 I still like to think of Ken as the "new designer," but the day Ethan (Fleischer, the GDS2 winner and my new intern) showed up, I realized that Ken has been working at Wizards for over *four* years! Yes, somehow when I wasn't looking, Ken became a design veteran. (They grow up so fast.) The reason we picked Ken as the lead designer of *New Phyrexia* is that we knew that it had the potential to be one of the griefer-iest (yeah, I'm not afraid to make up words) **Magic** sets possibly of all time. After all, the Phyrexians are not known for playing nicely with others. And no one in the offices (well, except perhaps **Magic** digital studio director Worth Wollpert) enjoys griefing more than Ken, so we knew he was our man. (Aaron is also up there, which is why we made him the lead developer of the set.)
 
@@ -107,7 +107,7 @@ Dave's favorite question is "Why?" as in "Why do we have to do it that way?" Dav
 
 Joe Huber
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_JoeHuber.jpg)
+![](https://i.ormos.uk/a6/9b/a69b8f96b4334fa9be457263aedbd202b3069b044c5c6d09416afe6660240f81.jpg)
 
 Every once in a while I get to introduce you all to someone you've never heard of before. So who is Joe Huber? Joe is a designer in Ramp;D. Believe it or not, Wizards of the Coast makes games other than **Magic** (shocker, I know), and we hire people to design them. Joe is one of those people. But he is in the building and he does have design skillz (yeah, that's a z), so we put him on a **Magic** design team so he could show us what he's got. Turns out, quite a bit.
 
@@ -115,7 +115,7 @@ It's interesting to have a designer try his hand at **Magic** with the vantage p
 
 Matt Place
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_MattPlace.jpg)
+![](https://i.ormos.uk/ea/a3/eaa36db8b94a55ec752ca93412586ac318b349d51a69f2f46c61d00f9c6668ab.jpg)
 
 Here's what I had to say about Matt in his *Scars of Mirrodin* design team bio:
 
@@ -251,4 +251,4 @@ That's all the time I have for today. Join me next week when I'll explore some o
 Until then, may you enjoy the commingling of flesh and metal.
 
   
-[![](http://wizards.com//mtg/images/daily/features/Banner_NPHArticleFooter_140MM.jpg)](https://web.archive.org/web/20110425000000/http://archive.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/newphyrexia)[![](http://wizards.com//mtg/images/daily/features/Banner_NPHArticleFooter_Preview_140MM.jpg)](https://web.archive.org/web/20110425000000/https://magic.wizards.com/en/articles/archive/making-magic/mtg/daily/feature/140)
+[![](https://i.ormos.uk/ac/3d/ac3d92ae1d57b2807c8069cef6040eb3707112c6ba394d2a5d3124ff9c0d5c02.jpg)](https://web.archive.org/web/20110425000000/http://archive.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/newphyrexia)[![](https://i.ormos.uk/c4/82/c4827da263dd8d870cd0538e357355e51c328f6b92f8fd8a0eeb658196113416.jpg)](https://web.archive.org/web/20110425000000/https://magic.wizards.com/en/articles/archive/making-magic/mtg/daily/feature/140)

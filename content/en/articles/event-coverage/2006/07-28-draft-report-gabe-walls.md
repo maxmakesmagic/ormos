@@ -55,7 +55,7 @@ You are Gabe Walls. You are young, brilliant, and one of the most popular player
 
 To get in the right frame of mind for the draft, you walk up to Osyp Lebedowicz, who has just sat down at his draft pod and embarrass him by "bare assing" him, causing the Ukrainian to run screaming from his table, and later swear about the things he would do to avenge such em-bare-ass-ment. Having witnessed this first hand, I wish I could say I was joking. Anyway, this is what your pod looked like and how your *Ravnica* Block Draft unfolded.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/draft1_walls.jpg)*C'mon Gabe, it's not that bad…*
+![](https://i.ormos.uk/fc/a4/fca4e3cf5d8e946f4826d5be59340126220e8ab4e1e03ef5eec7272aec50510c.jpg)*C'mon Gabe, it's not that bad…*
 
 **Pod 2**  
  1 Meyer, Justin R  

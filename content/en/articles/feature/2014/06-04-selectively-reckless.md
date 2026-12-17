@@ -92,8 +92,8 @@ render_recovery:
 ---
 #### Selectively Reckless
 
-*   [![Boards](http://archive.wizards.com/Magic/Assets/icon_boards.gif)](https://web.archive.org/web/20140604000000/http://community.wizards.com/forum/daily-mtg-article-discussion/threads/4096986 "Click to visit the message boards.")
-*   [![Print](http://archive.wizards.com/Magic/Assets/icon_print.gif)](https://web.archive.org/web/20140604000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/302&print=true "Click to view printer friendly page.")
+*   [![Boards](https://i.ormos.uk/4e/16/4e1647c1869409886049caca2f92ae5a2cbd3cd0798c6875f74b8e0357209449.gif)](https://web.archive.org/web/20140604000000/http://community.wizards.com/forum/daily-mtg-article-discussion/threads/4096986 "Click to visit the message boards.")
+*   [![Print](https://i.ormos.uk/0c/80/0c80169d18970ef85aa60fe66d69298589d553569fa9866cc90e1c597f0cd4e6.gif)](https://web.archive.org/web/20140604000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/302&print=true "Click to view printer friendly page.")
 
 Iremember my first foray back into **Magic** quite vividly. I had been playing older, more serious card games for years since I left **Magic** and found it a fun and challenging break from the grind I had grown accustomed to. It didn't take long for my brain to start reworking problems that I had never even addressed back in the day.
 
@@ -196,7 +196,7 @@ Until next week!
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Marshall Sutcliffe](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_marshallsutcliffe.jpg "Marshall Sutcliffe")
+![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg "Marshall Sutcliffe")
 
 <table><tbody><tr><td><b>Marshall Sutcliffe</b> <br><a href="https://twitter.com/marshall_lr">@Marshall_LR</a> <br><a href="https://web.archive.org/web/20140604000000/http://archive.wizards.com/company/emailtoauthor.asp?author=Marshall%20Sutcliffe&amp;amp;headline=%5BSelectively%20Reckless%5D">Email Marshall</a></td>&#10;			<td><a href="https://web.archive.org/web/20140604000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=marshall%20sutcliffe">Author Archive</a> <br><a href="https://web.archive.org/web/20140604000000/http://archive.wizards.com/magic/magazine/archive.aspx?tag=limited%20information&amp;description=limited%20information">Limited Information Archive</a></td>&#10;		</tr></tbody></table>
 

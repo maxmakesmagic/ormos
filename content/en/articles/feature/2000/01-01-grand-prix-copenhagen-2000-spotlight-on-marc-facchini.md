@@ -65,7 +65,7 @@ Head Judge **Thomas Bisballe** (L4, Denmark) approached me during a lull in roun
 
 Since I don't speak Danish, I enlisted the help of Danish Level 3 (and well-known Internet presence) **Michael Kastberg**. Kastberg talked to Marc for a while and came back to deliver the interview answers to me.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/marc.gif)Marc's father is originally from Italy, and learned the game while he was there. Around one and a half years ago, he decided to teach **Magic** to his son, so they could play together. The two build decks together for the tournaments, and frequently attend the Saturday events at Mekka, the Copenhagen gaming center. Marc, in turn, teaches his friends to play the game.
+![](https://i.ormos.uk/83/5f/835f60dd8a75d3d552c42d25df857b6a70d3d9b1138863aea925aa3c879860a1.gif)Marc's father is originally from Italy, and learned the game while he was there. Around one and a half years ago, he decided to teach **Magic** to his son, so they could play together. The two build decks together for the tournaments, and frequently attend the Saturday events at Mekka, the Copenhagen gaming center. Marc, in turn, teaches his friends to play the game.
 
 Marc's claim to fame is his amazing performance in the Nyk bing Falster Regionals in Denmark. He finished the swiss rounds at first place of forty players with a burn deck that was weeks ahead of its time. He didn't go on to qualify for Danish Nationals this year, but he did qualify last year and hopes to go on to qualify again next year.
 

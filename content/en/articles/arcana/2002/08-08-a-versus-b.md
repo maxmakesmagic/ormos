@@ -75,13 +75,13 @@ Some people consider *Arabian Nights* to be a 78-card set, since there are 78 un
 
 Eleven of the twelve commons that have generic mana in their mana costs appear in two versions, with [Desert Nomads](https://web.archive.org/web/20020808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert+Nomads) being the only exception. An example is shown below.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_156_pic1_en.jpg)
+![](https://i.ormos.uk/8b/d0/8bd0c395a1b87ba06d5678fa3b2c0bfa9c1b2c727438f08d2283084870bbfde1.jpg)
 
 Note that one version has a small, dark generic mana symbol, and one has a "normal looking" symbol.
 
 In addition, three other commons--[Hasran Ogress](https://web.archive.org/web/20020808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hasran+Ogress), [Nafs Asp](https://web.archive.org/web/20020808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nafs+Asp), and [Stone-Throwing Devils](https://web.archive.org/web/20020808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone-Throwing+Devils)--were printed with slightly different colored mana symbols; these differences are very subtle.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_156_pic2_en.jpg)
+![](https://i.ormos.uk/a4/88/a488940a67ccf8582e78f45e7a441d2b13bb2e2653a6e3aa71ba8cec9d6287eb.jpg)
 
 The cards with smaller, darker symbols are known as the "a" variations, and the normal-looking cards are known as the "b" variations.
 

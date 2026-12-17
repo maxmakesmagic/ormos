@@ -64,7 +64,7 @@ render_recovery: []
 Learn more about the Grand Prix Atlanta 2014 Top 8 Competitors in the information below. 
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_stern.jpg)
+![](https://i.ormos.uk/7e/d5/7ed58564e7caa71b47f2b1535cf5e4105ed75121fc9efb2378cb8450d131f9d6.jpg)
 
 ### Jon Stern
 
@@ -84,7 +84,7 @@ Learn more about the Grand Prix Atlanta 2014 Top 8 Competitors in the informatio
  Dawnbreaker Charioteers, White/Black, 2-0-1
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_jensen.jpg)
+![](https://i.ormos.uk/cd/a5/cda554632ceee4eb85323c3a78883874359ff46b1490ee5f86c0ef9254b51db4.jpg)
 
 ### William Jensen
 
@@ -104,7 +104,7 @@ Learn more about the Grand Prix Atlanta 2014 Top 8 Competitors in the informatio
  Silence the Believers. White-Black. 2-0-1
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_majlaton.jpg)
+![](https://i.ormos.uk/20/f2/20f2aec938e963d5fe51980003012ce5602768392a40b045c3071f8c7b810137.jpg)
 
 ### Alex Majlaton
 
@@ -124,7 +124,7 @@ Learn more about the Grand Prix Atlanta 2014 Top 8 Competitors in the informatio
  Aqueous form, Blue/Red, 2-1
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_mclaren.jpg)
+![](https://i.ormos.uk/0c/19/0c1935a3786657aeb40ed27b1e746411d3807f356c01a164a28f2414007c74fb.jpg)
 
 ### Shaun McLaren
 
@@ -144,7 +144,7 @@ Learn more about the Grand Prix Atlanta 2014 Top 8 Competitors in the informatio
  Bident of Thassa was the MVP, but most powerful was probably Eidolon of Countless Battles. I had a lot of good cards. 3-0
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_fennell.jpg)
+![](https://i.ormos.uk/96/0c/960c13052ee64fbb4c61e642c5b2720efd01fc8b761971569061f30b6cf7449b.jpg)
 
 ### Chris Fennell
 
@@ -164,7 +164,7 @@ Learn more about the Grand Prix Atlanta 2014 Top 8 Competitors in the informatio
  Daring Thief. People keep passing me Daring thief and regretting it. Green/Blue. 3-0.
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_wijaya.jpg)
+![](https://i.ormos.uk/9c/07/9c073d11177858935cdd5e3b5fba3f7ebf5def842c96fc3117ec904bfac5a3ca.jpg)
 
 ### Vidianto Wijaya
 
@@ -184,7 +184,7 @@ Learn more about the Grand Prix Atlanta 2014 Top 8 Competitors in the informatio
  Agent of the Fates. Rakdos. 3-0.
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_saito.jpg)
+![](https://i.ormos.uk/2c/f2/2cf2474b5526ed01e95439dfb91093b19830b4a1cc0eeb553c6e872805af61ee.jpg)
 
 ### Tomaharu Saito
 
@@ -204,7 +204,7 @@ Learn more about the Grand Prix Atlanta 2014 Top 8 Competitors in the informatio
  King-Macar, the Gold-Cursed again! Black/Blue, 2-1
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_murdock.jpg)
+![](https://i.ormos.uk/32/ff/32ff0987beb192d3ad23a5d2c511c99d43c38a10a634f21610d0544810d53bab.jpg)
 
 ### Charley Murdock
 

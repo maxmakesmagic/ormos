@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a975.jpg)*Ben Seck*
+![](https://i.ormos.uk/95/f9/95f95d8d3863c554b31acd5a4a3a51c3f71fc8338ee1d4a1ede7648c14bd0778.jpg)*Ben Seck*
 
 The ever smiling Sydneysider, fresh from his triumph in Cape Town has backed up for a second GP in two weeks. Now the top ranked APAC player in the format, Ben is one of the players that we expect to see later in Day 2.
 

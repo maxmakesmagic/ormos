@@ -200,7 +200,7 @@ I particularly like how this card gets better in multiplayer formats. If I'm goi
 
 [Akroma's Vengeance](https://web.archive.org/web/20140325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) is the first Wrath effect on the list that takes out artifacts and enchantments as well. This is handy versatility, particularly in a multiplayer game, since artifact mana and effects from enchantments are common problems. The Vengeance does cost a little more, but six mana is a small price to pay to eliminate three different types of permanents! 
 
-![Akroma's Vengeance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%27s+Vengeance)
+![Akroma's Vengeance](https://i.ormos.uk/f8/d4/f8d4fa6c45455c9cd497152c1efd22b8f14e509f58bceb07e64ebeef410cae27.jpg)
 
   
 
@@ -274,7 +274,7 @@ Thus, the importance of [Supreme Verdict](https://web.archive.org/web/2014032500
 
 When [Wrath of God](https://web.archive.org/web/20140325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) first appeared, it felt like a shutdown card. You killed all the creatures. The board was clear. Nothing would be coming back. 
 
-![Final Judgment](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Final+Judgment)
+![Final Judgment](https://i.ormos.uk/2d/5c/2d5c1dbe7f8ad0f2af2d9e22584bf8f0d0d2744269eae6ff310dce2c123c13fa.jpg)
 
   
 
@@ -288,7 +288,7 @@ When you exile creatures, they aren't coming back. Sure, the Commander will be b
 
 This fine card is widely recognized as one of, if not the greatest, multiplayer card of all time, and for good reason. It wipes out artifacts and enchantments, along with creatures, so it offers that flexibility that helps make a Wrath effect so good. It can take out everything or just the smaller permanents that are in the way.
 
-![Pernicious Deed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pernicious+Deed)
+![Pernicious Deed](https://i.ormos.uk/49/96/4996b657b30ecacff0c75dce95da832a1220d13fdd57272918be747c553f7fdd.jpg)
 
   
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Though both are established pros at this point, these two have never played each other before, not counting an intentional draw in Mexico City. Both players are 3-1, so the winner from this match will be in excellent position going into the final round of the day.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm5_nuijtenfabiano.jpg)*Fabiano and Nuijten in the Feature Match pit.*
+![](https://i.ormos.uk/77/81/7781da415732228902024729e294b7dea3f7eb53ed30c3601435192f4629d062.jpg)*Fabiano and Nuijten in the Feature Match pit.*
 
 Reigning World Champion Julien Nuijten is playing a monoblue deck that splashes black for Bob Maher's card from the Magic Invitational, [Dark Confidant](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), a card that many have predicted would have enormous impact on both constructed formats. So far the deck has served him well, and there is already buzz about this talented young player perhaps being the first to finally land a back-to-back World Championship title.
 
@@ -56,7 +56,7 @@ If this bizarre deck sounds like something he might have made the morning of the
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm5_nuijten.jpg)*Was there another Worlds Top 8 in Julien's future?*
+![](https://i.ormos.uk/f8/64/f86462003a449947020fadd122d1e9ab7f55e11a2c5bdd655f449ff163375430.jpg)*Was there another Worlds Top 8 in Julien's future?*
 
 Julien won the flip, decided to play, and both players kept their opening hands. From the start, this was a battle of card advantage. Julien looked strong with a turn-two [Jushi Apprentice](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice), but Gerard looked much better with the dreaded second-turn [Hypnotic Specter](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter).
 
@@ -70,7 +70,7 @@ Julien stole an elf with [Threads of Disloyalty](https://web.archive.org/web/200
 
 As with Game 1, this one was a duel of card advantage engines right from the start. This time it was [Dark Confidant](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) versus turn-two specter (off an [Elves of Deep Shadow](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elves+of+Deep+Shadow)). On his third turn Julien thought a very long time but just ended up playing a third land and saying go. Gerard shot him a look.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm5_fabiano.jpg)*Gerard brought the pain down on Julien.*
+![](https://i.ormos.uk/05/5e/055eceef0ebc028d5e2f1cdf327351bdc8cc52f46f9e3922405a30cf4d1ead46.jpg)*Gerard brought the pain down on Julien.*
 
 "Go? Wow."
 

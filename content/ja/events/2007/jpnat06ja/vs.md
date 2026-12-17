@@ -405,7 +405,7 @@ render_recovery:
   - Thoughts of Ruin
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/QF_Suzuki.jpg">&#10;      <i>鈴木 貴大</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/f2/f3/f2f374a4af2cf89b3c5e8a4410438f1464c8b11f632c9c73d620c19201c16113.jpg">&#10;      <i>鈴木 貴大</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 メタゲームとは、生き物である。
 
@@ -473,7 +473,7 @@ PTチャールストン8位入賞、GP広島トップ4、そして今、日本�
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/QF_Yamamoto.jpg">&#10;      <i>山本 昇平</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/74/2e/742e7bfa4caf55e604f4f772fdfd59f20c9840f19ecb14aa731fec116f2e7dfe.jpg">&#10;      <i>山本 昇平</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 鈴木の初手には3枚の土地。
 

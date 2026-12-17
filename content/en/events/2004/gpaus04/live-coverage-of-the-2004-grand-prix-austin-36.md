@@ -53,7 +53,7 @@ archive_source:
   sha256: cb1063f3c6ca4092a2ba8802bb1ccd77b8be42d586da0739e5880ba93b73f593
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpaus04/sonne.jpg)
+![](https://i.ormos.uk/58/8d/588da97493124914ef03f9cc6ce0dae1394c4ab7bff867bd32130903a1683a3f.jpg)
 
 **Name:** Jonathan Sonne
 
@@ -113,7 +113,7 @@ render_recovery: []
 
 * * *
 
-![](https://www.wizards.com/sideboard/images/gpaus04/prochak.jpg)
+![](https://i.ormos.uk/45/4e/454e4b2e062d2659efafcfca0e659144e38df654621020d2c594d95e3ad20dd5.jpg)
 
 **Name:** Chris Prochak
 
@@ -143,7 +143,7 @@ render_recovery: []
 
 * * *
 
-![](https://www.wizards.com/sideboard/images/gpaus04/thompson.jpg)
+![](https://i.ormos.uk/81/49/81490391307cadd83fbec1a4d3e5ee520de7dbf3122f248ba3f0e924200c0698.jpg)
 
 **Name:** Gerry Thompson
 
@@ -173,7 +173,7 @@ render_recovery: []
 
 * * *
 
-![](https://www.wizards.com/sideboard/images/gpaus04/levin.jpg)
+![](https://i.ormos.uk/0d/58/0d58e37e718ce62added8e1909d67225156fc032f63b1243356eec7ca32f2f6f.jpg)
 
 **Name:** Eugene Levin
 
@@ -203,7 +203,7 @@ render_recovery: []
 
 * * *
 
-![](https://www.wizards.com/sideboard/images/gpaus04/jacob.jpg)
+![](https://i.ormos.uk/1c/29/1c29f3a746650ce5ca2e62ad37a58d487e46faa66a4c27a13c313f0526b404e7.jpg)
 
 **Name:** Michael Jacob
 
@@ -263,7 +263,7 @@ render_recovery: []
 
 * * *
 
-![](https://www.wizards.com/sideboard/images/gpaus04/mthompson.jpg)
+![](https://i.ormos.uk/ce/4e/ce4ed4a2993076e180fc9ce7aa4961e7335b77fd165d001e585bb2c480a691d0.jpg)
 
 **Name:** Mike Thompson
 

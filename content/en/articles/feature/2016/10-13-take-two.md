@@ -128,7 +128,7 @@ When you're playing with card draw and ways to see huge chunks of your deck, suc
 
 A finisher is one place this commonly manifests. Let's take [Akroma, Angel of Wrath](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) as an example.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Wrath)](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)
+[![](https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg)](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)
 
 When it comes to super pricy finishers like this legendary Angel, you will have plenty of time to try and find one. You definitely don't want it sitting in your hand early, and it's resilient to removal so you're unlikely to want a second because it's legendary. This is the kind of card you could certainly play two copies of in addition to something else.
 

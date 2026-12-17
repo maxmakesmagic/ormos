@@ -155,7 +155,7 @@ render_recovery:
 
 **ローウィンのシールド戦って？**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/MoritaSealed.jpg) *森田 雅彦*
+![](https://i.ormos.uk/66/0a/660a6adcfda161b446a84e4ffc9658324d8c601bd1d66dd1efe7196b401d8fac.jpg) *森田 雅彦*
 
 まずトーナメント開始前、森田にローウィンの限定戦について簡単に印象を聞いてみた。
 
@@ -179,7 +179,7 @@ render_recovery:
 
 **大会開始、そしてデッキ構築**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/MoritaSealed2.jpg) *森田のシールド構築術は二色をベースに除去をタッチするスタイルだ*
+![](https://i.ormos.uk/df/b0/dfb03da877ccca91dc004f7f085b23fd0544b0317fe5e11ef631812a5569050c.jpg) *森田のシールド構築術は二色をベースに除去をタッチするスタイルだ*
 
 ヘッドジャッジによる開会宣言で大会がスタート。353名による戦いが始まった。  
  いよいよパックが配布され、デッキ構築がスタートする。
@@ -430,7 +430,7 @@ render_recovery:
 
 **■朴 俊映(韓国)**
 
-![Garruk Wildspeaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Wildspeaker)
+![Garruk Wildspeaker](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)
 
 韓国籍の朴 俊映ではあるが、十二分に日本語でコミュニケーションが可能だったため、インタビューは非常にスムーズに行われた。
 
@@ -466,7 +466,7 @@ render_recovery:
 
 **■今川 浩匡(大阪)**
 
-![Shriekmaw](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shriekmaw)
+![Shriekmaw](https://i.ormos.uk/5f/38/5f38fa50ea4b5be0e49cb5d7de77a33887262f0e21041236ec6cb8abebc44704.jpg)
 
 大阪の若手として「うみんちゅう」の愛称で知られる今川 浩匡。浅原 晃(神奈川)との最後のトップデック合戦に関して「はずかしいからあんま書かんといてください」と笑いながらインタビューに答えてくれた。
 
@@ -533,7 +533,7 @@ render_recovery:
 **Draft Report: 第１ドラフト1番卓**  
 **By Naoaki Umesaki**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/DRAFT1_POD1.jpg) *栄光の1番卓、（左上から時計回りに）森、川田、Tsai、今川、Park、三田村、浅原、津村*
+![](https://i.ormos.uk/77/b9/77b9e1131f8e01bf3cff90dac15e54823215f0df39b327e83a6132e12cea6f46.jpg) *栄光の1番卓、（左上から時計回りに）森、川田、Tsai、今川、Park、三田村、浅原、津村*
 
 1日目を勝ち残った64名の選手達による2日目が始まった。 2日目のフォーマットであるドラフト戦は、1日目のフォーマットであったシールド戦とは大きく違い、ドラフトでのピック選択によって戦略的にデッキに使うカードを集められるので、真の意味で種族がメインテーマであるローウィン限定戦（リミテッド）の腕が問われる勝負となる。
 
@@ -559,7 +559,7 @@ render_recovery:
 
 **1 Pack目**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/draft04.jpg) *今川は《白熱の魂炊き》からスタート！*
+![](https://i.ormos.uk/a8/28/a82877eb684fd249c6856a410b7cbfd18be67147cde7ee00d73e0438c90dbed3.jpg) *今川は《白熱の魂炊き》からスタート！*
 
 **1手目⇒《白熱の魂炊き/[Incandescent Soulstoke](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incandescent+Soulstoke)》**  
  他の候補:《外身の交換/[Crib Swap](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crib+Swap)》《エレンドラ谷の衛兵/[Sentinels of Glen Elendra](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinels+of+Glen+Elendra)》
@@ -739,7 +739,7 @@ render_recovery:
 </section>
 
 今川の上席であるPark,Jun-Youngのデッキは、序盤からのビートダウンすることを意識した感じの綺麗な緑白ツリーフォーク／エルフ。  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/draft05.jpg) *朴は緑白エルフ／ツリーフォーク*
+![](https://i.ormos.uk/37/5c/375c7893a3acc2b25e03467a5f6c90f44979905517a803803522fd5717fe93d5.jpg) *朴は緑白エルフ／ツリーフォーク*
 
 下席のTsai Chih-chunのデッキは、ほぼ白単気味のキスキンデッキとなっており、赤が火力のためにタッチされているというこちらも綺麗なデッキだ。
 
@@ -821,7 +821,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 
 **今川 浩正(大阪) vs. 朴 俊英(韓国)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/R9_park_imagawa.jpg)*全勝の二人が直接対決: 朴 vs. 今川*
+![](https://i.ormos.uk/dd/fd/ddfd2bcc418f8a2bec8eee675c77fb2538477253c177bcc3ec36e742bb29724d.jpg)*全勝の二人が直接対決: 朴 vs. 今川*
 
 *今川: 赤黒タッチ青／エレメンタル*  
 *朴: 白緑／ツリーフォーク・エルフ*
@@ -868,7 +868,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 
 **栗原 伸豪(東京) vs. 森田 雅彦(大阪)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/R9_morita_kurihara.jpg)*グランプリ・バンコク勝の再現: 森田 vs. 栗原*
+![](https://i.ormos.uk/8d/61/8d61cfa728753d2e48624457c7964389a2feffc16d301a06855ff028776cae8d.jpg)*グランプリ・バンコク勝の再現: 森田 vs. 栗原*
 
 *森田:緑黒／エルフ*  
 *栗原:赤タッチ白／巨人*
@@ -883,7 +883,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/TheNortrious4.jpg)*勢揃いした強豪たち、（左から）森、津村、浅原、三田村* 1 今川 浩匡(大阪)  
+![](https://i.ormos.uk/1b/b8/1bb8360265898f54369220d76d3b8e2949502f1402a0ccc2d6bec7fb9602bd29.jpg)*勢揃いした強豪たち、（左から）森、津村、浅原、三田村* 1 今川 浩匡(大阪)  
  2 Tsai Chin-chun(台湾)  
  3 河田 千尋(東京)  
  4 森 勝洋(大阪)  
@@ -988,7 +988,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 
 **三田村**　「クリーチャー少ないですねぇ...しかも全体的に線が細い...厳しいですね。」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/draft01.jpg)*森 勝洋*
+![](https://i.ormos.uk/20/bd/20bd2ab75afbacf99cf873ad9ae1ce6574ee82c972c15e4b3d60e36bb5023355.jpg)*森 勝洋*
 
 この4人に関しては、完全に卓上の支配者であった森 勝洋は、ここで《名も無き転置/[Nameless Inversion](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion)》をファーストピック。この《名も無き転置》と《黄金のたてがみのアジャニ》という2枚のファーストピックをタッチしたほぼ赤単の巨人デックを構築する。
 
@@ -1011,7 +1011,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 *森: 赤タッチ黒白／巨人*  
 *浅原: 青黒／フェアリー・ゴブリン*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/R10_asahara_mori.jpg)*浅原 晃 vs. 森 勝洋*
+![](https://i.ormos.uk/5a/51/5a51894c61be2928cb6b6f97d2f52aae0db297bfe838a778e66f712b30745866.jpg)*浅原 晃 vs. 森 勝洋*
 
 津村 健志(広島)が関東に、特に古淵の中島 主税(神奈川)の家によく停留しているというのはよく知られた事実であると思う。だが、果たして津村ほどのプレイヤーが、わざわざ関東にまで来る理由はなんなのだろうか？
 
@@ -1126,7 +1126,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 *平林:白青／キスキン*  
 *高橋:青黒*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/R11_hirabayashi_takahashi.jpg)*平林 和哉(神奈川) vs. 高橋 優太(東京)*
+![](https://i.ormos.uk/83/dc/83dc02f4319bea1e8a694d2d126c0a56c455b9168abaac3699975243cb915551.jpg)*平林 和哉(神奈川) vs. 高橋 優太(東京)*
 
 平林 和哉のデッキは、青白キスキン。1Pack目の初手で《皺だらけの主/[Wizened Cenn](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizened+Cenn)》を取り、2手目に《忘却の輪/[Oblivion Ring](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)》を取って白単気味にピックを進めてキスキンを主体とした青白になったという。「戦略的に、白単か青単気味にピックして行きたいと考えていた」と語る平林。 その理由を聞いてみたところ、「早い段階でデッキの色を2色とも決めてしまうと上席と被ってしまう可能性があるし2・3Pack目で違う色の強いカードを引いた時にそれを取り入れやすいし、デッキを多色にしたくないのと白・青が環境的に優秀だと思っているのでそうなることが多い」という返答が返ってきた。
 
@@ -1164,7 +1164,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 
 *By Naoaki Umesaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/KenjiDraft2.jpg)*津村 健志のドラフトに注目しよう*
+![](https://i.ormos.uk/fb/98/fb985e11255971d7230e91d83865d6f2def46640b6584d73b02a746332f32077.jpg)*津村 健志のドラフトに注目しよう*
 
 第2ドラフトから、第2テーブルの津村のドラフトをレポートしたい。
 
@@ -1309,7 +1309,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 
 1・2手目で念願の除去カードを獲得。残るピックは、デッキの仕上げといったところである。これまでのピックを見る限り、かなり強力なツリーフォークが完成してそうだが、はたして？
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/tsumura_draft02.jpg)*津村 健志　「ツリーフォーク最高！」*
+![](https://i.ormos.uk/d2/c0/d2c03726bdc04a69128ccd550810d0d1f56b316ca28b2a41c5c14ca69be48ab0.jpg)*津村 健志　「ツリーフォーク最高！」*
 
 **津村**　「返ってこいって祈ってたらね、全部返ってきて6枚も集まったんですよ。デッキリストに6って数字を書くのはコールドスナップ以来ですね（笑）」
 
@@ -1387,7 +1387,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 *津村:緑タッチ黒白／ツリーフォーク･エルフ*  
 *高橋:青白／マーフォーク*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/R12_takahashi_Tsumura.jpg)*高橋 優太 vs. 津村 健志*
+![](https://i.ormos.uk/6e/ed/6eedf9c415a0300e4b1452809b182acca0665a3bc014c5fcbd7a7fdda4d3d2eb.jpg)*高橋 優太 vs. 津村 健志*
 
 Player of the Yearレースのためにもこの大会ではぜひともポイントを稼いでおきたい津村 健志(広島)。そんな津村の前に立ちはだかるのは、関東でも有数の負けず嫌いで知られる高橋 優太(東京)。
 
@@ -1425,7 +1425,7 @@ Player of the Yearレースのためにもこの大会ではぜひともポイ�
 
  
 
-![Doran, the Siege Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran%2C+the+Siege+Tower)
+![Doran, the Siege Tower](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)
 
 双方マリガンからのスタート。
 
@@ -1518,7 +1518,7 @@ Player of the Yearレースのためにもこの大会ではぜひともポイ�
 
  
 
-![Rebellion of the Flamekin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rebellion+of+the+Flamekin)
+![Rebellion of the Flamekin](https://i.ormos.uk/37/8d/378d8d4ed8a6be58d700cf38188a20f915c03333cc146f706694c9ef47cc481d.jpg)
 
 「フェアリーが一番やりたい部族ですね」といった理由から、そもそもの単純な強さから、《誘惑蒔き/[Sower of Temptation](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation)》をピックしてドラフトをはじめたという浅原。第1パック終盤で見かけた《炎族の反乱/[Rebellion of the Flamekin](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebellion+of+the+Flamekin)》を、「もしかしたら行けるかも」くらいの淡い期待とともにピックしている。
 
@@ -1544,7 +1544,7 @@ Player of the Yearレースのためにもこの大会ではぜひともポイ�
 
 そんな中、「歴史と伝統の男」浅原 晃(神奈川)と「機械割原理主義者」平林 和哉(滋賀)がIDによってTop8一番乗りを揃って決めた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/ID_in_Round_13.jpg)*決勝進出一番乗りを果たした浅原と平林*
+![](https://i.ormos.uk/77/29/7729156e764b1f6a4d9b25e3907a467ddec08ed1f3659376f76081ffa71774a0.jpg)*決勝進出一番乗りを果たした浅原と平林*
 
 さて、浅原が神奈川の、特に古淵を主な活動拠点としているのは周知であろうが、実は平林も、先日の日本選手権終了後からGPバンコクまでの約2ヶ月間、古淵の中島邸に停留していた。
 
@@ -1557,7 +1557,7 @@ Player of the Yearレースのためにもこの大会ではぜひともポイ�
 *八十岡:赤タッチ黒／巨人*  
 *中野:青緑／マーフォークメインの軽量ビートダウン*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/R13_nakano_yasooka.jpg)*中野 vs. 八十岡*
+![](https://i.ormos.uk/33/29/3329f81063b98e48b108958680e7e0844472731beead1cfa468bb746123c5134.jpg)*中野 vs. 八十岡*
 
 **Game 1**
 
@@ -1581,7 +1581,7 @@ Player of the Yearレースのためにもこの大会ではぜひともポイ�
 
  
 
-![Silvergill Douser](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silvergill+Douser)
+![Silvergill Douser](https://i.ormos.uk/58/4b/584b25a9ba14bf5cd054a596d3b3059abc30a4ae5c94434c469bde461d8a0769.jpg)
 
 《バネ葉の太鼓/[Springleaf Drum](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum)》《キスキンの短刀挑み》《川床の水大工/[Streambed Aquitects](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Streambed+Aquitects)》と流れるようなマナカーブを描く中野だが、しかし土地が2枚で止まってしまう。
 
@@ -1619,7 +1619,7 @@ Player of the Yearレースのためにもこの大会ではぜひともポイ�
 
 このうち、栗原 伸豪(東京)と三原 槙仁(千葉)のマッチアップは、勝利してもTop8の可能性がない三原が栗原に投了するという形になり、残った4つのマッチアップがここフィーチャリングエリアに呼ばれることとなった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/Round14.jpg)*最後に笑うのは誰だ!?*
+![](https://i.ormos.uk/46/5a/465ac1d7245f26f1344b7e4c6f7169fa567b9ce097d4cc0f6a2efb1edf9922af.jpg)*最後に笑うのは誰だ!?*
 
 非常に興味深いマッチアップの中でも、勝利でオポーネントマッチパーセンテージでの勝負を待たずにTop8を確定させる八十岡 翔太(東京)と、復帰戦ながらも圧倒的な「センス」で快進撃を見せる森 勝洋(大阪)のマッチアップをお送りしたい。
 
@@ -1675,7 +1675,7 @@ Player of the Yearレースのためにもこの大会ではぜひともポイ�
 
 **森田 雅彦(大阪) vs. 川中 義明(福岡)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/Kawanaka.jpg)*地元勢として奮闘する川中 義明*さて、森が破れたことにより、八十岡の無条件Top 8が決定してしまったため、オポーネントマッチパーセンテージでは勝負にならない形になってしまったのが、この対戦。とはいえ、ここでの勝敗が最終順位に大きく影響するのは間違いない為、やはり気の抜けない対戦となっている。
+![](https://i.ormos.uk/f6/f0/f6f01da83fd5d9792b418489bbe6e0fdbbaa32e97423e9fc22f088b8f2f2e8ec.jpg)*地元勢として奮闘する川中 義明*さて、森が破れたことにより、八十岡の無条件Top 8が決定してしまったため、オポーネントマッチパーセンテージでは勝負にならない形になってしまったのが、この対戦。とはいえ、ここでの勝敗が最終順位に大きく影響するのは間違いない為、やはり気の抜けない対戦となっている。
 
 森田 雅彦(大阪)は、過去3回の九州で行われたグランプリのうち、2回でTop 8入りを果たしていることからもわかるように、非常に九州という土地と相性がよいという。さらに、この環境のリミテッドではすでに先日のGPバンコクでの優勝と大きな実績を残している。
 
@@ -1720,7 +1720,7 @@ Player of the Yearレースのためにもこの大会ではぜひともポイ�
 
 Top8への最後の関門である2nd Draftの裏で、この大会の目玉のひとつである回顧レガシー大会のRound 2が開始されようとしていた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/KurodaHaradaMontage.jpg)*回顧レガシー大会より、原田 vs. 黒田*
+![](https://i.ormos.uk/a8/fb/a8fbc9a6c07ed4d496e8bbfedeb22d5cacb7ffb15de0a128b2ea66a0099fe6bc.jpg)*回顧レガシー大会より、原田 vs. 黒田*
 
 参加者14名の4回戦、Top 4によるシングルエリミネーションで行われているこの大会。まずは参加者全員に、今では希少価値の**Portal Second Age**日本語版のブースターパックが振舞われたというから驚きだ。
 

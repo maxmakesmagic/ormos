@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a921.jpg)
+![](https://i.ormos.uk/d7/a0/d7a0916f7df6d08167caa24141e4cd499ae5ab7d3446002ec9a40dd99a340a83.jpg)
 
 　PT 東京準優勝以降、世界のトップ中のトップしか権利を得ることのできない Masters シリーズに継続参戦を果たしている藤田剛史。Gary Wise などは Wise Word で森勝洋のことを強くプッシュしていたが、やはり国際的な観点から「日本の第一人者」を選出するならこの藤田剛史をおいて他ないだろう。ただ、せっかくの「獲得賞金Double Up Game」であるMasters シリーズで今ひとつ勝ちきれていない藤田であるだけに、そろそろ次なるビッグウェーブの到来に期待を賭けたいものである。  
  　  
@@ -78,7 +78,7 @@ render_recovery:
 　《島/Island》をセットしてしまった Jafari を前に、藤田が怒涛の大攻勢に出た。  
  　そう、石田格が「般若の面」と名づけたデッキに酷似したそれは、強烈な青メタデッキなのだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a920.jpg)
+![](https://i.ormos.uk/83/0b/830b06020d13a111ac2cc64cbdbe3e31ab476d5fbfaaa7865337b5c6970eb85f.jpg)
 
 Turn 2《ヤヴィマヤの蛮族/Yavimaya Barbarian》。  
  Turn 3《Raging Kavu / 怒り狂うカヴー》。  
@@ -107,7 +107,7 @@ Turn 2《ヤヴィマヤの蛮族/Yavimaya Barbarian》。
  　  
  そして、Jafari が調子付いてきただけに正念場となりそうな藤田のターン。しかし、ここでちょっとしたトラブルがおこってしまう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a919.jpg)
+![](https://i.ormos.uk/7b/4d/7b4daaad31ccbe28af5aaa3b8dd0913f48b29d6d53730dad03794f33906c3699.jpg)
 
 まず、藤田が《野生の雑種犬/Wild Mongrel》を召喚し、ハンド 3 枚の状態から藤田の召喚してきた《野生の雑種犬/Wild Mongrel》を《記憶の欠落/Memory Lapse》する Jafari。そして、Jafari はさらに藤田がハンドから召喚した《野生の雑種犬/Wild Mongrel》 2 体目に「スタックして」《殺戮/Slay》を《Raging Kavu / 怒り狂うカヴー》に打ってしまう。どうやら、ここで藤田の残り 1 枚しかないハンドを脅威ではないと感じたのか、本来エンドステップまで待たなければならない《殺戮/Slay》を反射的に打ってしまったようだった。藤田は《たい肥/Compost》によって、Jafari はキャントリップによって、それぞれカードを 1枚ドローしたところで、藤田はハンドに眠っていた《火炎舌のカヴー/Flametongue Kavu》を召喚する。ここで Jafari が「おいおい、もうオレのターンになるんだろ...！」と騒ぎ立てた。
 

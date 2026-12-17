@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a714.jpg)
+![](https://i.ormos.uk/e4/9c/e49c6870a1a461337386b3840e3557747e469f1d41b683db82f8ca5f9b511e97.jpg)
 
 　決勝進出を賭けた大一番。一昨年の世界選手権ベスト８、昨年優勝者と世界選手権で異様な強さを誇る Tom 。対するはマジック界最高の頭脳の持ち主と噂される YMG の David 。Tom が王道を行く黒コントロールを、David は青緑の高速ウイニー形態。プロツアー大阪の決勝を思わせる勝負だ。
 
@@ -75,7 +75,7 @@ render_recovery:
 
 　それはすぐに明らかになる。Tom のヘドロが炸裂。既に六枚の土地が並んでいるにも関わらず、手札には土地二枚と《霊気の噴出/[AEther Burst](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=AEther+Burst)(OD)》が一枚。なるほど動けないわけだ。
 
-![Diabolic Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic+Tutor)
+![Diabolic Tutor](https://i.ormos.uk/87/10/87100fde905159cf7f9c9a05f41546784a44f34e99824a2e14f62530dea5ceae.jpg)
 
 　だが、ここから David の引きが強い。もともと土地の少ないデッキ。これだけ土地を引いてしまえばライブラリーの濃さは満点。引き当てた《不可思議/[Wonder](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder)(JU)》を出しながら、すぐさま《行き詰まり/[Standstill](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill)(OD)》で封を施す。
 
@@ -108,7 +108,7 @@ render_recovery:
 
 　Tom は腹をくくる、いや開始前からくくり終わっている。ミラーリを起動し、腐臭の地で David に残された唯一の島と、森を破壊する。一枚毎に臭気が二人を襲い、そのライフを抉る。Tom 3。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a715.jpg)*David Humpherys 「現在、世界一周中」*　0 と 1 の差。
+![](https://i.ormos.uk/ed/de/eddeb580b887747e9b4a764d549de77be684c737d03a03b24a4b49ff089ccbb8.jpg)*David Humpherys 「現在、世界一周中」*　0 と 1 の差。
 
 　David が攻撃手段を見出せない間に、Tom が引いたカードとは。再びがしゃりとミラーリの起動音。ターゲットは二枚の森。そう、再び土地に瘴気が渦巻き、その破壊臭が体を蝕む。
 

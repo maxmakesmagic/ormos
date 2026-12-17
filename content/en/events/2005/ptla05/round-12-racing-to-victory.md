@@ -65,7 +65,7 @@ Coming straight off of his Top 8 performance at the Limited format Pro Tour-Lond
 
 Fresh off a Top 8 at the last Constructed Pro Tour (Philadelphia), Mark Herberholz showed up to the event with a deck from Nick West. Nick made Top 8 in the Extended format Pro Tour-Columbus. Nick gave Mark a Gifts Domain deck designed by Stewart Wright. Mark was looking to improve on his 27 Pro Tour points this year.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm12_herberholz.jpg"></div><div><i>Game 1 raced past Herberholz.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/51/f7/51f7cd8169e613f1b6a68571fc60c8fc41bd32deefa167e29bb21285b27cae50.jpg"></div><div><i>Game 1 raced past Herberholz.</i></div></td></tr></tbody></table>
 
 ### Game 1
 
@@ -79,7 +79,7 @@ During Mark's end step Arnost threw a Char at Mark and a second Char, after Mark
 
 Arnost 1, Mark 0
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm12_zidek.jpg"></div><div><i>The fires of Boros Deck Wins burned in Zidek's eyes.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/79/14/7914f1a178ccaa1ef9c17669ebafa1e25099618be0f5988f0471a0e2b00c69e2.jpg"></div><div><i>The fires of Boros Deck Wins burned in Zidek's eyes.</i></div></td></tr></tbody></table>
 
 ### Game 2
 

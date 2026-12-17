@@ -108,7 +108,7 @@ render_recovery:
   - Unforge
   occurrences: 67
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/sfd1_1.jpg)
+![](https://i.ormos.uk/f8/8a/f88a4ba9b702c0f0942f6368b1f5530f3d4aaee55314587e89171c0a0c9a5f21.jpg)
 
 The Unusual Suspects sind Dirk Hein, Reinhard Blech und David Brucker, ihnen gegenüber im Halbfinale saß Team Burkas mit Nicolai Herzog, Anton Jonsson und Tuomo Nieminen.
 
@@ -134,7 +134,7 @@ Dritter Booster
 
 Tuomo machte dann in seinem Boosterpack ein Savage Beating auf, was er natürlich nehmen musste. Am Ende spielte er in seinem Deck zwar etwas Rot, aber nicht genug, um das Savage Beating zuverlässig bezahlen zu können. 
 
-![](https://www.wizards.com/sideboard/images/gpboc04/sfd1_2.jpg)
+![](https://i.ormos.uk/9c/51/9c51a3605c7fc6b0641454402f98ab5ddf908509574d0d103f8ef676eb84fdd7.jpg)
 
 Die anderen Booster und Picks verliefen recht unspektakulär und boten die altbekannten Kreaturen, und jeder konnte sein Deck noch gut auffüllen. Besonders die Golems wurden gerne gepickt. Spoiler gab es jedoch keine mehr; interessant war nur, dass David Unforge sehr hoch draftete - um ihn seinem Deck in der dritten Farbe zu splashen. Aber er überlegte sich wohl zu recht, dass Unforge gegen Nicolai eine tödliche Waffe sei.
 

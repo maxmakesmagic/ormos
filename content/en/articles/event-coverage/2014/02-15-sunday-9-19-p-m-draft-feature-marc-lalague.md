@@ -50,7 +50,7 @@ With his spot in the Top 8 secured, you'd think a lot of the pressure would be o
 
 Well, about that...
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/lalague_top81.jpg)
+![](https://i.ormos.uk/36/17/36178eda0da11581343ac2b51d19fa46bd2399f9f71f430add6409050ab8d0c2.jpg)
 
 *Marc Lalague*
 
@@ -66,7 +66,7 @@ The draft started off well, with Lalague picking up the powerful [Fall of the Ha
 
 That is, at least, until things started drying up. While Lalague was able to pick up an on-color scry land thanks to [Temple of Enlightenment](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Enlightenment), the pickings for red and blue were slim. Unbeknownst to him, his right neighbor, Hugo Araiza, was dabbling in both colors as a potential splash to go with his base green deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/lalague_top82.jpg)
+![](https://i.ormos.uk/dc/c3/dcc32b2e51679b753b0ca7d97c574dbe2ac3e9b2ad58962c762866ec3f66279c.jpg)
 
 *Marc Lalague*
 

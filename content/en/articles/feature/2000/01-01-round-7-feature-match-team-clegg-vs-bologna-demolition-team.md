@@ -61,7 +61,7 @@ archive_source:
   sha256: 156503f1975608ee49da54bf6e7803131ffc7782896954dbd0aa36259907f5a3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/round7featteabaggin.jpg)*Team Clegg*
+![](https://i.ormos.uk/a3/03/a303241217cd945fe2b542b4ba399b402d8364082201fc3426f8ec487edb5b8b.jpg)*Team Clegg*
 
 ### Team Clegg
 
@@ -94,7 +94,7 @@ Parkers deck was great with 2 Galinas Knight, 2 Benalish Trapper, 3 Tower Drake,
 
 The Betti, Szigeti match was quite even with Betti's deck featuring Namata and Rith and Szigeti deck a 5 color green deck full of solid cards like Armadillo Cloacks, Flametoungue Kavu, 2 Tribal Flames, Urzas Rage and many solid green creatures. His Blue and Black where Teferis Moat, Slay, Hunting Drake, and 2 Darigaazs Charms. If Szigeti dosent get mana screw he should be in good shape but you never know.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/round7featBologna.jpg)*Bologna Demolition Team*
+![](https://i.ormos.uk/35/5b/355bf90d3f1a5f0dabcb978ef214c32b6922980f8c02531ba2c9e531e042525e.jpg)*Bologna Demolition Team*
 
 ### Clegg vs. Paselli
 

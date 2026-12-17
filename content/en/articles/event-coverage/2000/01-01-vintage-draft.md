@@ -44,7 +44,7 @@ archive_source:
   sha256: 44734f5e9a4d3b82de8278b4ccd776718da4ba6516331c26420f8261b064adae
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/506.jpg)
+![](https://i.ormos.uk/58/2b/582b1d5577fc261499752c320e7975fa68bb0fced489f94a72b3eef049d7e21d.jpg)
 
 Over the course of the World Championship week in Toronto, Wizards of the Coast ran a number of exciting tournaments for Magic players who weren't qualified for Worlds but were willing to travel to Toronto anyway. Among them were a number of $800 tournaments in formats such as Extended and Classic. Throughout the week, there were also eight tournaments that were a part of a "Road to Worlds" promotion.
 
@@ -55,7 +55,7 @@ These players were presented with a unique opportunity to open some very rare, o
 
 Ragnar Kjartansson was the first to open a pack, revealing a mint beta . . . Healing Salve. Spectators crowded the table, and each new card was revealed to "ooh's" and "aah's" of the crowd. The spectators wanted to see some excellent rares opened - and the packs did not disappoint. Kjartansson opened a Vesuvan Doppelganger. The streak of rares that followed was no less impressive. In order, Savannah Lions, Royal Assassin, Crusade, Lich, Birds of Paradise, and Gauntlet of Might were opened. The only unlucky player to open a mediocre rare was Mike Foley, who ended up picking Llanowar Elves as the potential card to keep over his rare - The Hive.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/508.jpg)*Birds of Paradise*
+![](https://i.ormos.uk/83/f5/83f51c87dc0e99de0ab43a99c40e62c8b36f98378b2170ca3fa988277280c403.jpg)*Birds of Paradise*
 
 The only somewhat disappointing detail about the beta packs was the ever-present basic lands. Each pack contained between three and six basic lands. "In the early days of Magic," explains Wizards of the Coast staffer Reid Schmadeka "we did not have a very good way of randomizing the cards that come in booster packs. Thus, many packs would come with as many as five or six basic lands." Basic lands were inserted in booster packs up to and including Revised, and were removed in favor of more common cards based on popular demand. In Seventh Edition, the basic lands returned, but only at one per pack.
 

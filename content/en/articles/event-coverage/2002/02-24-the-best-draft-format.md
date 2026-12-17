@@ -60,7 +60,7 @@ I polled quite a number of Magic players about their favorite draft format in Ma
 
 **Eric Kesselman:** Invasion, because you could draft literally any color combination, and they were all viable. There was just so much versatility and so much power.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a147d1kibler.jpg)*Brian Kibler***Brian Kibler:** Invasion only. I loved attacking with Nomadic Elf, and Yavimaya Barbarian, and Llanowar Knight, and every other green 2/2 creature I could draft.
+![](https://i.ormos.uk/e8/a2/e8a2c9e628a7ca0bf9b9a406fbdddc9a83bac2df3d2601312dd756a9e8f7d1b4.jpg)*Brian Kibler***Brian Kibler:** Invasion only. I loved attacking with Nomadic Elf, and Yavimaya Barbarian, and Llanowar Knight, and every other green 2/2 creature I could draft.
 
 **Sean McKeown:** Saga block. I had a really cool blue deck I liked to draft, and I could draft it every time.
 
@@ -72,7 +72,7 @@ I polled quite a number of Magic players about their favorite draft format in Ma
 
 **Alex Shvartsman:** Saga block, for sure. It was fun, balanced, and fairly powerful. I absolutely hated Tempest block.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a132fm6turian.jpg)*Mike Turian***Tony Tsai:** Invasion block, and I always drafted 6-color decks.
+![](https://i.ormos.uk/ff/8a/ff8ad2c24ddd2cd1caab9590a694e6521257bdfe5096a9d88a97c305fc49e047.jpg)*Mike Turian***Tony Tsai:** Invasion block, and I always drafted 6-color decks.
 
 **Mike Turian:** Straight Tempest. I could draft lots of Rootwallas.
 

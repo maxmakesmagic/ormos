@@ -70,7 +70,7 @@ render_recovery: []
 > "Say the magic words!"  
 >  "But what do they *mean*?"
 
-![Thran_Tome](http://archive.wizards.com/magic/images/cardart/WL/Thran_Tome.jpg) **Magic** , like many games and subcultures, is filled with jargon, or words that are often impossible to understand when not faced with an avalanche of context. This article is designed to provide you with at least one set of meanings for many pieces of **Magic** jargon and slang. Note, however, that language usage adapts and morphs at lightning speed, so if you are reading this from the future, it's possible that some of these definitions have changed since this article was written. This is by no means comprehensive, but it should be a solid primer on most of the basics. With this guide in hand hopefully you should be able to get through the majority of the articles out there. 
+![Thran_Tome](https://i.ormos.uk/bb/44/bb4405e9dbd32be5ed005254a5045818c7a65641f6ae39b42612b78f1ec9091f.jpg) **Magic** , like many games and subcultures, is filled with jargon, or words that are often impossible to understand when not faced with an avalanche of context. This article is designed to provide you with at least one set of meanings for many pieces of **Magic** jargon and slang. Note, however, that language usage adapts and morphs at lightning speed, so if you are reading this from the future, it's possible that some of these definitions have changed since this article was written. This is by no means comprehensive, but it should be a solid primer on most of the basics. With this guide in hand hopefully you should be able to get through the majority of the articles out there. 
 
 ### Mana Abbreviations
 
@@ -90,7 +90,7 @@ The shorthand letters are also used for costs, or anything else with mana symbol
 
 *Alpha Strike* - To attack with *all* of your creatures. Usually this is done in the hope of pushing enough damage through to win this turn or next. 
 
-![Team_Spirit](http://archive.wizards.com/magic/images/cardart/UG/Team_Spirit.jpg)*Animals* - Another word for creatures. 
+![Team_Spirit](https://i.ormos.uk/05/4d/054dd61b2154daa07bf1234be2b5c9505adff59de971f7ee1a1c2b3c83ea11d2.jpg)*Animals* - Another word for creatures. 
 
 *Awkward* - This one is pretty straightforward. It is typically used as a single word to describe situations that become uncomfortable. 
 
@@ -115,7 +115,7 @@ The shorthand letters are also used for costs, or anything else with mana symbol
 
 > "[Boomerang](https://web.archive.org/web/20131203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) is the archetypical bounce spell."
 
-![](http://archive.wizards.com/magic/images/academy/9_bounce.jpg)
+![](https://i.ormos.uk/cd/bb/cdbbf70c104a4b3b38305c96bf1aa85da9b1ed19de1657fb73896f55c0a03522.jpg)
 
 *Burn* - Slang term that most people use in place of the more technically correct "direct damage." (See [Incinerate](https://web.archive.org/web/20131203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate), [Fireball](https://web.archive.org/web/20131203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), etc.) 
 
@@ -160,7 +160,7 @@ The shorthand letters are also used for costs, or anything else with mana symbol
 
 *Dual Lands* - Originally used to refer to the cycle of lands from Alpha through Revised that produced two colors ([Taiga](https://web.archive.org/web/20131203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taiga), [Underground Sea](https://web.archive.org/web/20131203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+Sea), etc), this term has morphed over the years to become the generic category for all lands that produce two colors. 
 
-![](http://archive.wizards.com/magic/images/academy/9_duals.jpg)
+![](https://i.ormos.uk/a6/7e/a67ed89ba62a8abdace814e5c8bd1d1e001dff5d60a32b69564776273fa86a85.jpg)
 
 *EOT* - Shorthand for End of Turn. 
 
@@ -247,7 +247,7 @@ This is also an advanced **Magic** concept where you build/choose decks based on
 
 *Painland* - Blanket category for the cycle of *Ice Age* and *Apocalypse* lands that do one point of damage to a player in exchange for producing a particular color of mana. [The *Ice Age* cycle](https://web.archive.org/web/20131203000000/http://ww2.wizards.com/gatherer/index.aspx?term=deals+1+damage+to+you&field_name=on&field_rules=on&field_type=on&setfilter=iceage) covered allied-color pairs, and [the *Apocalypse* cycle](https://web.archive.org/web/20131203000000/http://ww2.wizards.com/gatherer/index.aspx?term=deals+1+damage+to+you&field_name=on&field_rules=on&field_type=on&setfilter=apocalypse) covered the five enemy-color pairs. 
 
-![](http://archive.wizards.com/magic/images/academy/9_pain.jpg)
+![](https://i.ormos.uk/28/b5/28b51b4b28e24096a9ee93611b8650bf909d0220cf3dcff54935856c56ee0e13.jpg)
 
 *Permission* - Another name for countermagic or decks that play a lot of counterspells. "My combo deck lost badly to a permission deck in round 1." 
 

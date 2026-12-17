@@ -267,17 +267,17 @@ Aminatou's +1 is "blinking," for which Esper has ample support.
 
 But blinking is really only as good as the creatures we will be blinking. Esper has a host of amazing creatures to blink.
 
-*   [![Reveillark](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
+*   [![Reveillark](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
 *   [![Lavinia of the Tenth](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lavinia+of+the+Tenth)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavinia+of+the+Tenth)
-*   [![Karmic Guide](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karmic+Guide)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karmic+Guide)
-*   [![Angel of Despair](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+Despair)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair)
+*   [![Karmic Guide](https://i.ormos.uk/4c/40/4c40ffbc78456cb8d3fbba1e68777750416126bb4afd232b32d9d9e8fb9ba21e.jpg)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karmic+Guide)
+*   [![Angel of Despair](https://i.ormos.uk/91/b7/91b7de13ea714b2853fb3f021b85173ee2e7f5f7564ca592e74cbd771db60457.jpg)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair)
 *   [![Ashen Rider](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashen+Rider)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen+Rider)
 *   [![Reflector Mage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reflector+Mage)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage)
 *   [![Naru Meha, Master Wizard](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Naru+Meha%2C+Master+Wizard)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naru+Meha%2C+Master+Wizard)
 
 *   [![Gonti, Lord of Luxury](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gonti%2C+Lord+of+Luxury)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gonti%2C+Lord+of+Luxury)
 *   [![Magister Sphinx](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magister+Sphinx)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magister+Sphinx)
-*   [![Mulldrifter](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulldrifter)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)
+*   [![Mulldrifter](https://i.ormos.uk/dd/f8/ddf8567dd1b0ab15bc8f6d14661e007a5da32454377c4f6d3da6a22a97bc0773.jpg)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)
 *   [![Ravenous Chupacabra](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Chupacabra)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Chupacabra)
 *   [![Mournwhelk](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mournwhelk)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mournwhelk)
 *   [![Baleful Strix](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Baleful+Strix)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Strix)
@@ -291,7 +291,7 @@ It is clear that one strong direction for Aminatou to take is even more focused 
 
 Because of Aminatou's "exile target permanent you own," we can easily regain control of any permanent of ours that an opponent currently controls. We can use her blink in combination with a host of spells that exchange permanents.
 
-*   [![Avarice Totem](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avarice+Totem)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice+Totem)
+*   [![Avarice Totem](https://i.ormos.uk/c9/fa/c9fab171be1c9326e5dcc7e8c98ef7897e1771068adb5c8c56e5b2fa6e77fe39.jpg)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice+Totem)
 *   [![Perplexing Chimera](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Perplexing+Chimera)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perplexing+Chimera)
 *   [![Shrewd Negotiation](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shrewd+Negotiation)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrewd+Negotiation)
 *   [![Conjured Currency](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conjured+Currency)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjured+Currency)
@@ -307,10 +307,10 @@ Manifest turns the top card of your deck into a creature. There is good support 
 There are plenty of strong Esper morphing creatures.
 
 *   [![Bane of the Living](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bane+of+the+Living)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bane+of+the+Living)
-*   [![Willbender](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Willbender)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)
+*   [![Willbender](https://i.ormos.uk/f8/6d/f86dea3e9da7ff5b29efe5138d47611fddf14b6991d9a4105643b28542adc1fe.jpg)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)
 *   [![Dermoplasm](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dermoplasm)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dermoplasm)
 *   [![Aven Liberator](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Liberator)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Liberator)
-*   [![Mischievous Quanar](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mischievous+Quanar)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mischievous+Quanar)
+*   [![Mischievous Quanar](https://i.ormos.uk/62/29/6229a533fac66d0b629f93ce7773f2aaf38b630cba94b2f272091eabd1f9e5ba.jpg)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mischievous+Quanar)
 *   [![Brine Elemental](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brine+Elemental)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental)
 *   [![Thousand Winds](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thousand+Winds)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand+Winds)
 

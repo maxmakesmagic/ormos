@@ -92,7 +92,7 @@ When your life total suddenly switches from your life pad to the cards in hand, 
 *   [![Steam Vents](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Vents)](https://web.archive.org/web/20181110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents)
 *   [![Overgrown Tomb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)](https://web.archive.org/web/20181110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb)
 *   [![Sacred Foundry](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)](https://web.archive.org/web/20181110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry)
-*   [![Temple Garden](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)](https://web.archive.org/web/20181110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden)
+*   [![Temple Garden](https://i.ormos.uk/b7/3e/b73e172e4466b28bfba6617d5c277a3e7e445395090016e1c411e417395492b1.jpg)](https://web.archive.org/web/20181110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden)
 
 So why was Elsik excited to see a metagame filled with Golgari Midrange and aggressive decks?
 

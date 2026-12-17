@@ -50,7 +50,7 @@ The combination of explosive artifact mana and the powerful [Tinker](https://web
 
 ### Game 1
 
-![Antoine Ruel cuts](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/990.jpg)
+![Antoine Ruel cuts](https://i.ormos.uk/28/7d/287d4611c7458678b267423bb7b3c1a6225a58e2914a0021e823937f152446d8.jpg)
 
 Antoine looked at his opening hand and then remembered to offer last season's rookie of the year good luck. Both players were content with their opening hands and Antoine opened with a [Grim Monolith](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith) off of a [City of Traitors](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors) and had a [Voltaic Key](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key). He rooted for his opponent to be playing something other than [Tinker](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker), "C'mon, Plains...go!"
 
@@ -76,7 +76,7 @@ Antoine sided out his Chalices and [Masticore](https://web.archive.org/web/20031
 
 The [Ancient Tomb](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb) was locked down during his upkeep but Ruel had a [City of Traitors](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors) and played a [Thran Dynamo](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thran+Dynamo). Ooiso came back with a [Metalworker](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker). When the turn came back to Ruel it was his turn to go off. He played a key and was able to play and activate his [Mindslaver](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver). Ooiso had the [Stifle](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) though and it was a null turn for Ruel.
 
-![Rookie of the Year Masashi Ooiso](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/991.jpg)
+![Rookie of the Year Masashi Ooiso](https://i.ormos.uk/83/c5/83c50ae618f228156d42c0982d89420068676204991e685271eac758a7efc937.jpg)
 
 Ooiso was able to play and activate his own [Mindslaver](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) on his next turn and when he saw Ruel's hand he had a [Tinker](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker), [Annul](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul), and [Null Brooch](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Null+Brooch) to work with. The draw added a Monolith to the mix. Ooiso's first item of business was to [Tinker](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) the Dynamo. Antoine watched him paw through his deck and gloated, "It is not in there." 
 
@@ -86,6 +86,6 @@ On Ooiso's own turn he made eight mana with his Metalworker and showed a Tinker.
 
 Ruel 0 - Ooiso 2
 
-![MINDSLAVERED!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/989.jpg)
+![MINDSLAVERED!](https://i.ormos.uk/70/21/702176763f1efbf8b6d6dc94d6f2d472fb7bab628218c36c70cc1357dedbeeed.jpg)
 
 Ruel shook his head at the main deck Processor in Ooiso's deck as the two players desideboarded. "You're playing that card main deck? It is so bad in the mirror. Like you take their turn with [Mindslaver](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) and [Tinker](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) it up and make them pay twenty. You are supposed to lose if you have that main!"

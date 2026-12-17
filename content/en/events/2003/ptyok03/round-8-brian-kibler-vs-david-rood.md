@@ -86,7 +86,7 @@ render_recovery:
   - Barkhide Mauler
   occurrences: 46
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a855.jpg)
+![](https://i.ormos.uk/74/7a/747ade3578f2171ec332b64050fb2213083bcdb5c90236e43dfa6340b19842ec.jpg)
 
 There were some snickers in the back room over Brian Kibler's first pick Battlefield Medic but the Dragonmaster is confident in the cleric archetype. He looks very confident clad in Superman t-shirt with his high-end headphones blaring what could be virtually any style of music. Rood is also confident and no one is making fun of his first picks in *Onslaught*—Exalted Angel and Insurrection. 
 
@@ -102,7 +102,7 @@ Kibler – 1 Rood – 0
 
 There were no mulligans this time and Rood played a third turn morph as did Kibler. Dive Bomber and Vile Deacon were the fourth turn plays and Rood dealt first blood with his flier and followed it up with Snapping Thragg. Kibler played an Akroma's Devoted and sent his Vile Deacon upright into the red zone. 
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a857.jpg)
+![](https://i.ormos.uk/a7/d5/a7d591cb33cefa4a9a06b0f3e70f0d61d484b9f58c68aec9b3ce56feec1a615e.jpg)
 
 Rood sent his Thragg and a morph at Kibler. The Dive Bomber stayed back to deal with the Deacon. Kibler put his morph and Devoted in the way of the beast and it ate the mystery man—a Wingbeat Warrior. Rood followed up with a pair of morphs. Daunting Defender negated the Dive Bomber and the Devoted and Deacon—can you call it swinging if they don't tap?—swung into the red zone.
 
@@ -119,7 +119,7 @@ Kibler clearly had something up his sleeve when he attacked with his Sandskinned
 
 Rood was concerned about the Entangler and was playing out all of his lands leaving him devoid of cards in hand to mount a bluff. With the Deacon gone he was able to get in for two with the Bomber and took Kibler to a tantalizing six. Kibler couldn't break through and played another Deacon rather than trying, which prompted a "Dear God" form Rood. A Battering Craghorn was unveiled EOT.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a856.jpg)
+![](https://i.ormos.uk/5d/e9/5de92ed2bdaf88277e17a1c5796db42e0d1429596b9f56effa3c75dc862c5e1e.jpg)
 
 During his next turn's upkeep Rood invoked the Canadian patron saint of topdecks with a, "C'mon Fung!" his deck only offered Mountain, which he played to keep up with the Entangler. Kibler played Sootfeather flock.
 

@@ -89,7 +89,7 @@ render_recovery:
   - Darksteel Colossus
   occurrences: 56
 ---
-![](https://www.wizards.com/sideboard/images/canat04/fm1_1.jpg) Louie Boileau was playing Tooth and Nail. The Montreal player made a name for himself with Top 8 appearances in Grand Prix Detroit and Montreal as well as a Top 16 finish at Pro Tour Nice. Murray "The Mauler" Evans burst onto the Canadian Magic scene when he finished second at 2001 Nationals. He appeared on the Pro Tour six times before a Top 64 at Amsterdam, which was followed by a disappointing San Diego. Murray was splaying Affinity and both players were 2-0.
+![](https://i.ormos.uk/4b/b3/4bb38c0e5b2a42e3edeb4ad6dc7850f2594cade925ad1a9a5c9724028f9192b6.jpg) Louie Boileau was playing Tooth and Nail. The Montreal player made a name for himself with Top 8 appearances in Grand Prix Detroit and Montreal as well as a Top 16 finish at Pro Tour Nice. Murray "The Mauler" Evans burst onto the Canadian Magic scene when he finished second at 2001 Nationals. He appeared on the Pro Tour six times before a Top 64 at Amsterdam, which was followed by a disappointing San Diego. Murray was splaying Affinity and both players were 2-0.
 
 ### Game 1
 
@@ -123,7 +123,7 @@ Louie - 1 Murray - 1
 
 Louie was happy with his openers for the rubber game but Murray took his chances with six fresh cards and was content with them. Louie's sideboarded Pyroclasm went one-for-one with turn two Ravager. Murray came back with Worker, Disciple, and Frogmite. Louie just played his second Tower to accompany his Power Plant. 
 
-![](https://www.wizards.com/sideboard/images/canat04/fm1_2.jpg)
+![](https://i.ormos.uk/1d/7f/1d7fc84401005ff8f6db9aa32b01f52e39301e2ad5cea257a846db0027e2669a.jpg)
 
 Murray got Louie to fifteen on his next attack but a Tel-Jilad Justice took out the Frogmite EOT and with an Urza's Mine on turn five--he had also Baubled into two green over the early turns--he was able to entwine a Darksteel Colossus and Triskelion into play. Murray did not even bother to untap.
 

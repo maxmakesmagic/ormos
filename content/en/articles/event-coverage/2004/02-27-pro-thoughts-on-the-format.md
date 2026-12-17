@@ -44,7 +44,7 @@ archive_source:
   sha256: db5791f2032c3d8dbec507e4234030831f1dc9aaad987ac5a4f77352054b2246
 render_recovery: []
 ---
-![Skullclamp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullclamp)
+![Skullclamp](https://i.ormos.uk/27/4b/274b1cfd715d39ffe4a8ed729300a76848c1737ceaf494a24ebea6bb59dfed7b.jpg)
 
 Block constructed is usually a mixed bag, mainly because of the limited card pool you have to work with. The best cards tend to overshadow the rest, which can lead to a lack of diversity and a stale environment. For example, many players complained that the *Odyssey* Block format only had two viable decks, blue-green and mono-black. With *Mirrodin* and Darksteel heavily focused on artifacts, the block would seem to have the potential to fall into the same traps due to extreme focus. Yet, there was diversity today, with the [Pristine Angel](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel) and Tooth and Nail decks surprising many. Whether or not the format is healthy is still up for debate, but as I walked around the convention center it seemed that many Pros had already made up their minds.
 

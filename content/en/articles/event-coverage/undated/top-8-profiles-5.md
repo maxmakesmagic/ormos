@@ -37,7 +37,7 @@ archive_source:
   sha256: 67c8bebf62fe7c645370882187889e9410b2139a0118ecd82eca39619cf18b06
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a899.jpg)*Alex Shvartsman***Name:** Alex Shvartsman  
+![](https://i.ormos.uk/51/6c/516cddb2efa2ec9cfa937ae8d61ee2f74201c59f33736f5bcc49f3582e22202d.jpg)*Alex Shvartsman***Name:** Alex Shvartsman  
 **Age:** 26  
 **Location:** NYC, USA  
 **Occupation:** Journalist  
@@ -56,7 +56,7 @@ render_recovery: []
 **What's your favorite card in this format?**  
  Meddling Mage
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a900.jpg)*Jelger Wiegersma***Name:** Jelger Wiegersma  
+![](https://i.ormos.uk/98/95/9895cb4756156a8a677f7f6df22455bc879f4e37235226564df40154809831f0.jpg)*Jelger Wiegersma***Name:** Jelger Wiegersma  
 **Age:** 20  
 **Location:** Eindhoven, The Netherlands  
 **Occupation:** Student  
@@ -76,7 +76,7 @@ render_recovery: []
 **What's your favorite card in this format?**  
  Oath of Druids
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a902.jpg)*Kai Budde***Name:** Kai Budde  
+![](https://i.ormos.uk/9a/82/9a82979f34c41f754609471be451cb08887a5dd31f5ad6a28dabf6c9ba31ad9e.jpg)*Kai Budde***Name:** Kai Budde  
 **Age:** 22  
 **Location:** Hamburg  
 **Occupation:** Student and Magic professional  
@@ -97,7 +97,7 @@ render_recovery: []
 **What's your favorite card in this format?**  
  Swords to Plowshares
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a897.jpg)*Márcio Carvalho***Name:** Márcio Carvalho  
+![](https://i.ormos.uk/ba/ad/baad76f6e8a539f6ac83975ff7f27c848287c7ee7205c9ac6b26e42507cb5285.jpg)*Márcio Carvalho***Name:** Márcio Carvalho  
 **Age:** 16  
 **Location:** Lisbon, Portugal  
 **Occupation:** Student  
@@ -116,7 +116,7 @@ render_recovery: []
 **What's your favorite card in this format?**  
  Wasteland!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a901.jpg)*Olivier Ruel***Name:** Olivier Ruel  
+![](https://i.ormos.uk/ea/ad/eaad5e9fd2e13279add6556fe073b14228039bd01264a1f4fc8c9bb58c708ea7.jpg)*Olivier Ruel***Name:** Olivier Ruel  
 **Age:** 20  
 **Location:** Aubervillers  
 **Occupation:** Student  
@@ -136,7 +136,7 @@ render_recovery: []
 **What's your favorite card in this format?**  
  Mind Harness!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a896.jpg)*Patrick Mello***Name:** Patrick Mello  
+![](https://i.ormos.uk/f6/3a/f63a9387f5dd251d4f0a7fc8d8e248984a23a21d88891638df2bdd2bf60edf81.jpg)*Patrick Mello***Name:** Patrick Mello  
 **Age:** 25  
 **Location:** Hamburg, Germany  
 **Occupation:** Student  
@@ -156,7 +156,7 @@ render_recovery: []
 **What's your favorite card in this format?**  
  Recurring Nightmare, unfortunately it's pretty bat at the moment.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a898.jpg)*Stefano Fiore***Name:** Stefano Fiore  
+![](https://i.ormos.uk/bf/d0/bfd0817b80c92085df09c2bea0f27d80403c2899cb03b3bafc0155cefbfda725.jpg)*Stefano Fiore***Name:** Stefano Fiore  
 **Age:** 20  
 **Location:** Rome, Italy  
 **Occupation:** Student  
@@ -175,7 +175,7 @@ render_recovery: []
 **What's your favorite card in this format?**  
  Force of Will
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a903.jpg)*Tom van de Logt***Name:** Tom van de Logt  
+![](https://i.ormos.uk/2f/e1/2fe112579a89b61839279dc7d1cdb7c9541da636b31b468a8f759a68bf719694.jpg)*Tom van de Logt***Name:** Tom van de Logt  
 **Age:** 20  
 **Location:** Groesgeek, Netherlands  
 **Occupation:** Student  

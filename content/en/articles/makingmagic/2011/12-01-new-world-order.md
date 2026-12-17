@@ -86,7 +86,7 @@ As our story is all about solving a problem, I believe the best place to begin i
 
 We studied the problem and found a culprit that I often talk about: complexity creep. Let me show you what I'm talking about.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm172_graph.jpg)
+![](https://i.ormos.uk/7d/0b/7d0ba10a77948fd4ddd9f701dcb0c554011fda4327a8a31232e96c986af5a8df.jpg)
 
 The green line marks the complexity of the game over time. (Note that this chart is for explanation purposes and does not reflect any actual data.) *Magic* is a trading card game, which means each year we introduce new cards and new mechanics and new concepts and new themes. As we do that, complexity slowly creeps upward as the game keeps adding components.
 
@@ -106,7 +106,7 @@ What we learned was that there are three types of complexity in a game:
 
 This type of complexity has to do with the players understanding what a card does. Quite bluntly, can the players read the card and know how it works in the game? This might sound silly, but *Magic* has definitely veered hard into this category in its history. For instance, let's take the suspend mechanic from *Time Spiral* block.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Errant%20Ephemeron)](https://web.archive.org/web/20111201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant%20Ephemeron)
+[![](https://i.ormos.uk/2c/d8/2cd80c001c3b311f67f296664f8c13ff249dd1b752d43ef5767e2430fc7deabf.jpg)](https://web.archive.org/web/20111201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant%20Ephemeron)
 
 It's a perfect example of a mechanic that seems easy if you get it but proved to be a major stumbling block for many players. Design pursued this mechanic because "paying time instead of mana" seemed like a cool and grokable idea, but the manipulation required along with the changing of zones and the lengthy and complicated text overwhelmed a lot of people.
 
@@ -114,7 +114,7 @@ This was the type of complexity *Lorwyn* went after.
 
 Note that time has shown us a second facet of comprehension complexity, a subset I call intuitive comprehension. Here's an example:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scornful%20Egotist)](https://web.archive.org/web/20111201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scornful%20Egotist)
+[![](https://i.ormos.uk/fa/2e/fa2e0045e531d02632d0014cc22603e06c55c789bdb7cccaf31af15f8d7c7d3e.jpg)](https://web.archive.org/web/20111201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scornful%20Egotist)
 
 [Scornful Egotist](https://web.archive.org/web/20111201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scornful+Egotist), from *Scourge*, isn't confusing in what it says. It's a 1/1 with morph for 7U. The problem is that many players didn't understand the eight-mana cost. For those unfamiliar with *Scourge*, it had a "converted mana cost matters" theme. [Scornful Egotist](https://web.archive.org/web/20111201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scornful+Egotist)'s high converted mana cost was considered a bonus for the card (you got it into play using the morph). Unfortunately, this theme didn't draw as much attention to itself as it could and the card just ended up baffling many players because they couldn't comprehend why the card was doing what it did.
 
@@ -138,7 +138,7 @@ This complexity is all about maximizing a card's usefulness, about understanding
 
 Sometimes it helps to lay out a problem when you're trying to solve it. Here's what we knew: We had to bring down the level of barrier to entry. It had simply gotten too high. The game was filled with all sorts of complexity, which was pushing it up. On the flip side, though, we had the established players. Much of what was creating the complexity stemmed from things that were important to keep our existing players. *Magic* has to keep adding new elements. Expansions have to have new mechanics and new keywords and new themes and new strategies. How could we possibly make all the parties happy?
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm172_common.jpg)
+![](https://i.ormos.uk/2e/0b/2e0bbaeb987d281345c365e08c408b2f446ad7d7c92dc203b1f433ce1dab35ae.jpg)
 
 The solution ended up being a tool that trading card games had always had: rarity. How could we get things into the hands of the experienced players without overwhelming the less experienced players? We simply had to keep it out of common. We knew that beginning players buy fewer boosters. This means that the percentage of relevant cards they own that are common is simply much higher.
 
@@ -156,7 +156,7 @@ Another big jump was the realization that not all complexity is the same. Compre
 
 New World Order required a radically different way of looking at *Magic* expansions, but once R&D shifted our mindset, we found something even more exciting. When we started playing with the New World Order-shifted sets, we discovered that they were more fun. I'm not talking about for beginners; I'm talking about for R&D, a very established group of longtime *Magic* players. Why? Simply put, New World Order brought clarity to the game. (I termed this phrase because I believe strongly that you need language to guide behavior. If you can't talk about something it's hard to think about it. The term helped cement the concept for R&D.)
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm172_time.jpg)
+![](https://i.ormos.uk/d0/ff/d0ff3921675f41aa4d3bbcbb1f4236b7c8f7571905e0f474fbdafdec870b4de9.jpg)
 
 To understand what was going on let's jump away from *Magic* design to design in general. Last year I wrote a two-part article talking about the Ten Principles of Design by a famous industrial designer named Dieter Rams ([Part 1](https://web.archive.org/web/20111201000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/89), [Part 2](https://web.archive.org/web/20111201000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/91)). Principle Number 10 was "Good design is as little design as possible."
 
@@ -180,7 +180,7 @@ In many ways, the excitement of New World Order for R&D has been the complete re
 
 The real lesson of today's story hits another common theme of this column: the holistic nature of design. R&D set out to solve an acquisition problem and ended up with a way to refresh the essence of the game. Making the game better for one section of the audience led to making it better for all sections.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm172_allied.jpg)
+![](https://i.ormos.uk/41/db/41dbefd82992dabb9939f4d8d72019b882e9e61b399a8f5f5770246afe317e10.jpg)
 
 I encourage feedback on today's article. Write me an email, send me a tweet (@[maro254](http://twitter.com/maro254)). Write to me on [Tumblr](http://markrosewater.tumblr.com/) or [Google+](https://plus.google.com/107824009487778543249/posts). Respond in the thread to this column. I'm curious to see what you think about the current state of *Magic* .
 

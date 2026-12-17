@@ -53,7 +53,7 @@ render_recovery:
 ---
 Normally jovial and talkative, both David Williams and Brian Kibler sat down to Round 12 of Pro Tour Philadelphia in stoic silence. They surely had the same thought on their mind: making the Top 8. With only two losses a piece, they were well within reach, but both were capable players and knew their run would be a tough one. They probably needed to win the round, then two following it, to move to the final table.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r12_kibler_williams.jpg)
+![](https://i.ormos.uk/1e/e8/1ee8cbe31c2018322d8420bb1dbee8a88b722b8d284e136e2c4d0c925190d944.jpg)
 
 *This might be the most solemn photo of Brian Kibler and David Williams that has ever been taken.*
 
@@ -63,7 +63,7 @@ Brian opened on [Noble Hierarch](https://web.archive.org/web/20110903000000/http
 
 Working on building his ground forces, Brian cast a [Tarmogoyf](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) to get his beat going while Dave focused on continuing to build his side of the battlefield and to come up with a solution to [Gaddock Teeg](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg) or a means of beating through it. He also had a [Glimmerpost](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmerpost) to recoup some of his life lost to the [Tarmogoyf](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and then an [Oracle of Mul Daya](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya) to help with land drops; after careful consideration Brian used [Path to Exile](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) to take the 2/2 out forever.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r12_kibler.jpg)
+![](https://i.ormos.uk/0d/26/0d26b924660a3729a7e39b101473052cdb04b890b2225071cfa0ae9c216fd2af.jpg)
 
 *Kibler deploys The Gaze.*
 
@@ -91,7 +91,7 @@ With the turn back, Brian worked to undo his opponent's gains. Did he have [Path
 
 Dave drew [Scapeshift](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift), worthless with his opponent's Teeg on the table, and tried to figure out his turn. He moved to his combat step, but Kibler revealed he did indeed have the Path, and sent the Titan packing. That meant Dave couldn't get two more [Cloudpost](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost)s with the 6/6 to fuel an [Eye of Ugin](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) search and hardcast [Emrakul](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul) all in the same turn. Instead, he played the Eye and passed at 14 life, hoping he could survive the next turn.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r12_williams.jpg)
+![](https://i.ormos.uk/b3/93/b39387246f10231bb3cbf4fc0ffe0eed409924b578851ac6cf73096511ed8bde.jpg)
 
 *Williams does the math.*
 

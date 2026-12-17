@@ -70,7 +70,7 @@ Game 2 was not close. Eivind kept a hand of 5 land, [Firebolt](https://web.archi
 
 Nitter 1 – Talim 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a696.jpg)
+![](https://i.ormos.uk/0d/98/0d986bbcd51ec14a0658382c1ef7b1a6bd190537d84f4420d6f8934d17e178ca.jpg)
 
 Eivind's poor luck continued into the start of game 3; he had to mulligan a 0-land draw. Talim started quickly with a turn-1 Rootwalla, a [Firebolt](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) for Eivind's [Krosan Avenger](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Avenger), then a [Spark Mage](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spark+Mage).
 
@@ -86,7 +86,7 @@ Talim had the Rites in hand and claimed he would have won on the next turn, but 
 
 Nitter 2 – Talim 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a701.jpg)
+![](https://i.ormos.uk/be/f4/bef4e52661316f7c51e4627a7780ac8541eaae4eded0d970cd5e54b3f48dd4b9.jpg)
 
 This was best-of-five, so there was still more Magic to be played. Nitter sided in two [Nantuko Calmer](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Calmer)s for a [Cartographer](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartographer) and a [Krosan Archer](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Archer); he was clearly getting tired of dealing with Talim's [Squirrel Nest](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest).
 

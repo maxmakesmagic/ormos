@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/964.JPG)
+![](https://i.ormos.uk/cc/08/cc08b56244135eec1446d18cc9b3fa7c6b7114b315419568e9006e45afa77265.jpg)
 
 It doesn't get much more all-star than this: Grand Prix - Kobe Champion and all-around brainiac Itaru Ishida versus Japan's favorite scarf-wearer, Pro Tour - Tokyo Finalist Tsuyoshi Fujita.
 
@@ -61,7 +61,7 @@ However, he wasn't out of the woods yet. Ishida played Zombie Infestation and Wi
 
 It was all downhill for Fujita from there. His Spiritmonger was very pretty, but did little against Ishida's tidal wave of zombies.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/963.JPG)
+![](https://i.ormos.uk/0c/47/0c477f1f04b37dfc6b8d2ec40f60e70734a2e982b18568a7296d9fa31f971db2.jpg)
 
 Fujita kept a one-land, Birds of Paradise hand and did not draw more. Still, what he did have was strong. Ishida made a Zombie Infestation and passed it back. Fujita Duressed, forcing Ishida to make a zombie out of his Firestorm and Ashen Ghoul. Then Fujita played his silver bullet: Phyrexian Furnace. 
 

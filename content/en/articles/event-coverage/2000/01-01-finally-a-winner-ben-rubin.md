@@ -50,13 +50,13 @@ After three second places, Ben Rubin got yet another shot at a championship titl
 
 The 17-year old player from San Francisco, California went into the second Masters Series tournament with pretty low expectations. "I hadn't played the format enough to master it, and I hadn't been very successful when practicing it," Rubin says. However, before the tournament started, his good friend Casey McCarrel passed on some advice from Trevor Blackwell - that the trick was to try and force green and white as everybody else would try to draft blue and black. And since Rubin hadn't been successful during playtesting, he went for it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/784.jpg)
+![](https://i.ormos.uk/9c/0c/9c0c3b88f00522e1bdf259b2b747b926553dcbfe2b22cb5339d6f2faab71d9b4.jpg)
 
 His first draft went extremely well, and Rubin easily advanced to the Top 8. He wasn't that satisfied with his second draft though. Ben was fed by Alex Shvartsman, who went into green, blue and white - the same colors as Rubin had chosen. "I took worse white cards in order to cut out white. Then in the second pack I got extremely good cards; I got a Benalish Trapper fourth pick and a Wings of Hope twelfth pick. So I was able to do alright although I was in a tough spot," he says.
 
 Rubin's deck featured a couple of cards that are considered not to be top-notch. Still, Ben thought the deck was good. His three Glimmering Angels and three strong creature enhancers were the key cards in the deck. "I had the opportunity to get a creature my opponents wouldn't be able to deal with," Ben says, and he won five out of six games with a Strength of Unity'd Glimmering Angels. "Some of the cards are certainly not staples, and they are not always good," he admits. "But the Cameos were very good in my deck, they fitted into my mana curve and I was able to get my mana more consistent. And I could see myself in a situation where I'd be low on life and where I could use a Benalish Trapper or an Acolyte to get through with the Horned Cheetah."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/661.jpg)
+![](https://i.ormos.uk/5a/93/5a939100348ed76177327bdad4433927cb3f43c90d0e56b8e5de9dd78f0c4b40.jpg)
 
 During the final match, the two commentators commented on Rubin's poker face. The statement 'He looks miserable, so he must have a really good hand' made the audience laugh, although Rubin reveals that he doesn't really do it deliberately. "I try not to let my hand affect the way I play, and I make sure my mood doesn't change. So I'm always very careful, even when I'm winning," he explains - although he admits that he has won a couple of times because he was able to bluff his opponent by showing an unconfident face.
 

@@ -73,7 +73,7 @@ Geoffrey and Paul seemed content to skip their match, perhaps hoping their team'
 
 Geoffrey was playing a very aggressive red-black-green-white deck, against Paul's five-color "good stuff" deck. In the first game, Geoffrey started out strong with a couple of creatures, who quickly got blown away by a Savage Twister. A Blind Hunter came down on Geoffrey's side, which fell to Wrecking Ball. At this point, all Geoffrey had in play was a single Seal of Fire to Paul's plentiful kill spells.
 
-![Lightning Helix](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)
+![Lightning Helix](https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg)
 
 Unfortunately for Paul, his deck wasn't able to provide him any kind of creature to take advantage of Geoffrey's empty hand. With no time constraints, Siron was able to put together a rather effective burn suite. After many turns of draw-go, Geoffrey blasted Paul with Lightning Helix, Lightning Helix; untap, cast Char and use Seal of Fire for the win.
 

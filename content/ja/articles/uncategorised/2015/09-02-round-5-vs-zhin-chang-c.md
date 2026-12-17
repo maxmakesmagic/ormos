@@ -60,7 +60,7 @@ archive_source:
   sha256: a984d4b3ce6977cd1f8bcb3becf0d01c83f90afcd3e2a771838809ef44f0822e
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/948.jpg)
+![](https://i.ormos.uk/84/17/84171091d458d1a99013a1e9199bc851114aef2af51096213dd8f85ab46a60ef.jpg)
 
 ### Game 1
 
@@ -82,7 +82,7 @@ Zhin の場には Desolation Angel が 1 体いて、ライフが 8 。
 
 中村 1 - 0 Zhin
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/944.jpg)
+![](https://i.ormos.uk/8f/49/8f491ebcee39000e2b1b5aeefe5dc59c2e5f0fcfe96ed7c9b13537c582e3a982.jpg)
 
 ### Game 2
 
@@ -102,7 +102,7 @@ Zhin のデッキをカウンターデッキと読んでのサイドであり、
 
 Zhin 1 - 1 中村
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/943.jpg)
+![](https://i.ormos.uk/3a/1e/3a1e582605a97edfcb8d8c0de5b2feb5f1605338b00f3f2dfb8a607ff5f5ca48.jpg)
 
 ### Game 3
 

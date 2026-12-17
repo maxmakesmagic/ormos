@@ -85,7 +85,7 @@ This was an excellent question that Tim Willoughby, of coverage fame, posed to m
 
 Brought back into light by the newest PT winners forcing Slivers, this is a draft theory of great depth. On the surface, it seems like it is an all-or-bust play. Given that so much of drafting hinges on your subjective reaction to the drafter on your right, the obvious conclusion is that forcing will only work if it does not conflict with the dominant player to your right.; if he is in the colours, or theme, and you are forcing, then you are, seemingly, doomed. This analysis is the simplest theory to apply to the various strategies of forcing. It will, taking into account slightly more complex factors, show you whether or not forcing a particular idea is something you might be interested in.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a981.jpg)
+![](https://i.ormos.uk/ba/2a/ba2a0eea027c7e009c81c879935af09c25fa0af25f17323be08a5f9413d97929.jpg)
 
 The easiest example to look at is forcing a particular colour, as Hron did in Pro Tour–Geneva and, more famously, Zvi Mowshowitz's PT–Nice T-shirt proclaiming his gambit of drafting white. There must, it should be reasoned, be two reasons as to why you would want to force a colour—either that it is simply too powerful and therefore negative EV (expected value) to not draft it or, rather, that the colour is so underdrafted that it will always be positive EV to draft it. 
 

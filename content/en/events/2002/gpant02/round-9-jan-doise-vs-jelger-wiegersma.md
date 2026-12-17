@@ -53,7 +53,7 @@ archive_source:
   sha256: 285d4f394e61392419b6bb8d3d35c719e061210aaa83cfe84ca012f24c3e4ee9
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpant02/a929.jpg) [The Draft: Jelger Wiegersma and Jan Doise](/en/events/2002/gpant02/draft-1-jelger-wiegersma-and-jan-doise) 
+![](https://i.ormos.uk/49/4f/494f8b111b9bf17f9649fdc173b431cf6cb89fac70764db679c3844e6a6de3f5.jpg) [The Draft: Jelger Wiegersma and Jan Doise](/en/events/2002/gpant02/draft-1-jelger-wiegersma-and-jan-doise) 
 
 "No, not a feature match", lamented Jan Doise at the start of the round. "I'm 0-8 in feature matches". Online coverage really seems to influence Jan's performance. Yesterday, his sealed deck was considered to be an 8-0 deck but when Cathy Nicoloff wrote an article about it, Jan promptly went 0-2.
 

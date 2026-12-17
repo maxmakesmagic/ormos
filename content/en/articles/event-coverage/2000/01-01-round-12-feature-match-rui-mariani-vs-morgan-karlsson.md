@@ -44,7 +44,7 @@ archive_source:
   sha256: c28a9a52a745c13ef921045a8318e318a13f1c0722910bdd21b56d6460be6e37
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/885.jpg)*Morgan Karlsson*
+![](https://i.ormos.uk/b4/e1/b4e1892ff8ff80cd8c5c026826c3e9cee77906b2eba855eaa6c711872c2e1095.jpg)*Morgan Karlsson*
 
 **Game 1**
 
@@ -58,7 +58,7 @@ After some thinking the Swedish player decided to play Restock on the Charm and 
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/884.jpg)*Rui Mariani*
+![](https://i.ormos.uk/02/70/02704b79867c6d035d4c203c4c9c91dec35dcf7cd10b660996c4234e8a5af84d.jpg)*Rui Mariani*
 
 Both players started well off by playing a familiar each. Morgan then plays another familiar so that he then controlled two familiars. Mariani cast a Phyrexian Slayer and ended his turn. His opponent although, played a Pouncing Kavu and immediately attacked him with it. Mariani played a Faerie Squadron followed by a March Crocodile returning the Faeries to his hand. He then swings for three. Karlsson cast in the meantime a Serpentine Kavu, gave it haste and brought the Portuguese down to thirteen. Morgan attacked yet again and cast his first creature with flying, Angel of Mercy. Rui was at nine life and went into a defensive stance. The Portuguese player was holding four very powerful cards like Plague Spores but had no red mana to cast it. Rui is getting annoyed at his deck since he wasn't getting any red mana. That cost Mariani the game. He just didn't draw any Mountain.
 

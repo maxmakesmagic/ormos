@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm4)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm4)
 
   
 [Shuuhei Nakamura  
@@ -66,7 +66,7 @@ Jon Finkel
 Shouta Yasooka  
 (R/G/U Control)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm6)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm6)
 
   
 [Alexander Hayne  
@@ -84,7 +84,7 @@ Speaking of records (that's called a transition, boys and girls), both players h
 
 And while three victories don't make you a champion, it's better than three defeats.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r5_finkel_v_yasooka.jpg)
+![](https://i.ormos.uk/b0/6f/b06fab476f22db08f28c791a6a6c66accbb1f91d15ddd6aef5a1b84ca808bb67.jpg)
 
 *While Jon Finkel's record against most players in attendance this week was not above 50%, that wasn't the case against Japanese superstar Shouta Yasooka.* 
 
@@ -100,7 +100,7 @@ One of those surprises came the following turn when [Snapcaster Mage](https://we
 
 As a follow up, a Vialed in [Vendilion Clique](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique+) allowed Finkel to keep three lands, [Kitchen Finks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks+) , and a redundant [Geist of Saint Traft](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft+) , and Yasooka seemed to be putting this one away. Any time someone looks at your hand and says "Yeah, you can keep all those," you're probably in trouble.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r5_yasooka.jpg)
+![](https://i.ormos.uk/f0/0f/f00f36113cd355d87c14ff6ae6627f2f68a6918b2649994da81e826489a2c17e.jpg)
 
 *'Yeah, you can keep all those,' is one of the last things you want to hear from a player after they resolve [Vendilion Clique](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique+) .* 
 
@@ -128,7 +128,7 @@ The first Vial brought in a [Tarmogoyf](https://web.archive.org/web/201208290000
 
 Finkel used the opportunity to resolve a [Vendilion Clique](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique+) , forcing it through with [Spell Snare](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare+) as Yasooka tried the Vial/Snapcaster/ [Mana Leak](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak+) sequence.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r5_finkel.jpg)
+![](https://i.ormos.uk/82/58/82580312715609898190c141a82f6c8c01d86361bfd3c0619711c7e01db564d9.jpg)
 
 *Finkel forces through some creatures despite Yasooka's tricky [Æther Vial](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial+) action and Snapcaster action.* 
 

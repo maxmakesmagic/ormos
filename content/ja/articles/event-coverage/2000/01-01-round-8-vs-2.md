@@ -44,7 +44,7 @@ archive_source:
   sha256: 3f83e71a675a1018d7691c827cddf855941ae863e63724bac5540d954e1ac147
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/948.JPG)
+![](https://i.ormos.uk/b3/7e/b37ef515ed927282c5f7a298b85491d5f5bd6cba4b41c0fc671c78300b5a348a.jpg)
 
 本日 3 回目の登場、石田本人は嘆いていましたが対戦が良いのだから仕方なし。  
  対戦相手は GP Finalist 2 回 日本代表経験も有る西の雄、森田雅彦これを Feature しない理由無し。  
@@ -72,7 +72,7 @@ render_recovery: []
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/949.JPG)
+![](https://i.ormos.uk/11/09/11093fddaac1cb79fd77209392b21d3ca70d7ce2f9efce1e2ce00a606d7c8915.jpg)
 
 共にマリガンなし先攻石田は《 Duress / 強迫 》で《 Duress / 強迫 》と《 Vampiric Tutor / 吸血の教示者 》の 2 択で将来《 Pernicious Deed / 破滅的な行為 》を持ってこられると困るので《 Vampiric Tutor / 吸血の教示者 》を抜く。  
  森田も《 Duress / 強迫 》を打ち《 Perish / 非業の死 》を抜き《 Birds of Paradise / 極楽鳥 》を出す。  

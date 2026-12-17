@@ -71,7 +71,7 @@ That's right. Get your [Chaos Confetti](https://web.archive.org/web/201504010000
 
 The Un-Pro Tour will take place April 1–3, 2016, in the beautiful but humble confines of Richard Garfield, Ph.D.'s home in Washington, where over 350 of the world's best *Magic* players will gather for three days of [Ass Whuppin'](https://web.archive.org/web/20150401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ass+Whuppin%27).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Richard+Garfield%2C+Ph.D.)](https://web.archive.org/web/20150401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Richard+Garfield%2C+Ph.D.)
+[![](https://i.ormos.uk/e1/9c/e19c2a8849377371d8fbb8157a94f421bd4c91a3a8fc5e06391d2d5c6064cc0c.jpg)](https://web.archive.org/web/20150401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Richard+Garfield%2C+Ph.D.)
 
 *Richard Garfield, creator of Magic and Pro Tour show host.*
 

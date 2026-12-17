@@ -44,7 +44,7 @@ archive_source:
   sha256: 77f019760eb9884377ce3e29c2f63fd145ab3bb9e845d0dadd421f2bb8c82c6b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a952.jpg)*Matt Place*新旧対決という言葉のお手本のようなマッチアップが実現し、世界選手権の緒戦で特設会場へと招待された。
+![](https://i.ormos.uk/a3/e6/a3e67aff5e54e689842e0866fedf9f50f89198f1bb71d040e4c93606e7916c1a.jpg)*Matt Place*新旧対決という言葉のお手本のようなマッチアップが実現し、世界選手権の緒戦で特設会場へと招待された。
 
 Matt Placeといえばかつてのプロツアー・マインツ王者であり、マジックというゲームを支配していた「強いアメリカ」時代の生き証人のようなプレイヤーである。ちなみに、圧倒的な強さでプロツアー・マインツを優勝したPlaceはその後忽然とプロ・マジックの世界に姿を見せなくなったのだそうだ。Placeはスライをセレクトしており、それは一部のファンやライターを大いに喜ばせた。
 
@@ -92,7 +92,7 @@ Placeの第3ターンは《ゴブリンの群衆追い/[Goblin Piledriver](https
 
 Matt Placeは第2、3ターンに《ゴブリンの群衆追い/[Goblin Piledriver](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver)》を連続展開して淡々と攻撃を加えつつ...本体に《火山の鎚/[Volcanic Hammer](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer)》。Krempelsも《新たな信仰/[Renewed Faith](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith)》をサイクリングしてから第5ターンの《神の怒り/[Wrath of God](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)》でワンテンポ遅れながらも盤面を一掃。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a950.jpg)*Krempels vs. Place*しかし、そのタップアウトを狙い済ましたかのようなタイミングで...Placeは効果覿面の一枚、《硫黄の渦/[Sulfuric Vortex](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfuric+Vortex)》を《ゴブリンのそり乗り/[Goblin Sledder](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder)》とともにプレイすることに成功した。
+![](https://i.ormos.uk/08/27/08277effb98cc6c92f1abd1a4dc957f10ba8f3374f5628dbde5b88dcda676e5a.jpg)*Krempels vs. Place*しかし、そのタップアウトを狙い済ましたかのようなタイミングで...Placeは効果覿面の一枚、《硫黄の渦/[Sulfuric Vortex](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfuric+Vortex)》を《ゴブリンのそり乗り/[Goblin Sledder](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder)》とともにプレイすることに成功した。
 
 この《硫黄の渦/[Sulfuric Vortex](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfuric+Vortex)》というのはある程度のライフゲインをあてにしているWakeデッキにとってはかなりの痛手といえるものだった。というか、《神の怒り/[Wrath of God](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)》で盤面を一掃した上で手札の《賛美されし天使/[Exalted Angel](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel)》によってライフを安全圏まで押し上げてやろうというKrempelsの目論見は崩れ去ってしまったのである。
 

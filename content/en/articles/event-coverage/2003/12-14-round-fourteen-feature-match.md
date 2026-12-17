@@ -67,7 +67,7 @@ Terry held up a Canadian coin and offered to flip, "[Call](https://web.archive.o
 
 David led off with a land and a [Chrome Mox](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox). Terry had only an [Ancient Tomb](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb) and that was promptly [Wasteland](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland)ed on David's second turn. Terry had no second land and played a [Chrome Mox](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) imprinting [Trade Secrets](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trade+Secrets).
 
-![Grim Monolith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Monolith)
+![Grim Monolith](https://i.ormos.uk/ac/24/ac24bfaa1dd8165a7917f7b12186f566c484fbad54bf1142456be3f60e728d28.jpg)
 
 David put out a clock in the form of a [Jackal Pup](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup) and used the [Shattering Pulse](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattering+Pulse) in his hand to smoke the [Grim Monolith](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith) that Terry played on the next turn. David played a morph. Terry played a Sapprazan Skerry but it was fated to be [Pillage](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillage)d.
 
@@ -81,7 +81,7 @@ Remember Terry's *Legions* of supporters? After seeing Terry pull off the combo 
 
 Terry did not keep his hand, which contained a pair of Tendrils. He kept his next one but he David came out armed for bear this game. He opened with Port and [Chrome Mox](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) and had a second turn [Stone Rain](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) for Terry's Sapprazan Skerry. Terry had another. David played a [Grim Lavamancer](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) and tapped the Skerry on his upkeep. Terry had no second land.
 
-![Chrome Mox](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chrome+Mox)
+![Chrome Mox](https://i.ormos.uk/d7/02/d702d789dcce6ff9bd109d667b1758e8a953a274195f538c9ac2891c7b0b3e52.jpg)
 
 David made a [Slith Firewalker](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Firewalker) and sent it into the red zone with the Lavamancer. He then [Wasteland](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland)ed the Skerry. Terry discarded on his next turn and took three on David's next attack step.
 

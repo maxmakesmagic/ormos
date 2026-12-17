@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Pete*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/219.JPG)
+![](https://i.ormos.uk/f2/f4/f2f4b1e3e7220fde29fd7af14570c58c435a2a188b7ed8eced06b695c80a6d49.jpg)
 
 In booster 1 Svend was faced with a pretty tough choice between 3 good blue cards, a Waterfront Bouncer, a Drake Hatchling and a Dehydration. He took the bouncer and passed the Hatchling to Marcio Rodrigues the player on his left. He was then passed another very strong blue booster with both another drake hatchling and an Aerial Caravan. Svend took the Caraven and passed Marcio yet another hatchling, almost certainly fixing them both in blue. However Papp Gabor on Svend's right was also drafting blue and the colour soon dried up, Svend only getting a Saprazzan Legate and a Darting Merfolk to augment his strong start. Svend took some strong cards in other colours including Shock Troops and Deepwood Legate, but ended his first booster very much open on his second colour.
 

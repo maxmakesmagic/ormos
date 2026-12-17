@@ -50,7 +50,7 @@ The reality is apart from both of those. The new card pool has drummed up new de
 
 **Morphling**
 
-![Morphling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morphling)
+![Morphling](https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg)
 
 Poor, poor Superman. There's just no place for the "Best Creature Ever Printed" these days. The shortage of blue pure control decks (though there are a few, such as Ed Fear's) means that their kill card of choice just isn't showing up. Meanwhile, The Rock dominates by throwing out Spiritmongers, a creature that barely saw play in Standard Constructed when it was legal. How times have changed.
 
@@ -62,13 +62,13 @@ Speaking of which, didn't this guy get crammed into any Standard deck that could
 
 **Tradewind Rider**
 
-![Tradewind Rider](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tradewind+Rider)
+![Tradewind Rider](https://i.ormos.uk/a1/72/a1720d2b1c5cbdf4ec3bff823dbdbcce67572c6f5a06868dcbadec5b701a4f5d.jpg)
 
 Remember when William Jensen won the Extended Masters with Tradewind-Survival? Ok, maybe examples involving a snapped-in-half card like Survival of the Fittest isn't the best way to sell Tradewind Rider. The thing about Tradewind is that it's a fan favorite, and though everybody knows that it doesn't give enough bang for its four mana price tag, they've still got rose-colored memories of frustrating opponents with it. It has been seen in some rebel decks, but even the Awakening decks have left their Tradewinds at home. 
 
 **Wild Dogs**
 
-![Wild Dogs](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Dogs)
+![Wild Dogs](https://i.ormos.uk/49/3f/493fa834c50962882385681222bf5bdef9b73848ad09ebe14cee36d326aef173.jpg)
 
 And what happened to Stompy? The release of *Onslaught* and its new fetchlands had lots of players guffawing about the possibility of a 3-Land Stompy, but it just never came together. The loss of Winter Orb hurt the most, turning its disruptive plan into "Make guys, attack with them". That sort of thing is best left to Sligh.
 
@@ -80,7 +80,7 @@ Alan Comer's little monster that could defined last year's Extended Qualifier se
 
 **Armageddon**
 
-![Armageddon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armageddon)
+![Armageddon](https://i.ormos.uk/99/48/9948575d3a03b391e675bc1395aec70777e19c5d00f4bcbaf09ef69959901db8.jpg)
 
 After Reanimator and Aluren, the best decks are mid-range control decks. That must mean that Armageddon is a good tool against them. The problem is that The Rock has eight mana creatures and Yavimaya Elder, so even against such a painfully slow deck you'll have to work to get the most out of blowing up their lands. Compounding the issue is that aggressive decks, the decks that could best exploit Armaggeddon, are having a tough time overall. 
 
@@ -104,6 +104,6 @@ This card used to be the number one killer. Everyone was dual land crazy, splash
 
 **Powder Keg**
 
-![Powder Keg](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Powder+Keg)
+![Powder Keg](https://i.ormos.uk/52/78/52788e972e094734ec4fac3fd29713395106d8ddc868f559169c0779c16e78cc.jpg)
 
 The New School board sweeper is also taking the weekend off. For one thing, the best aggressive decks are starting off with eight mana Verdant Forces instead of Jackal Pups and Mogg Fanatics. Also, it's just inferior to Pernicious Deed in a lot of situations. Unless mono-blue counter decks lose their fear of goblins don't expect to see many Kegs.

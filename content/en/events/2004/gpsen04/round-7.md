@@ -81,7 +81,7 @@ render_recovery:
   - Barter in Blood
   occurrences: 32
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/r7fm1_1.jpg) Both of these players came into this round with 4-2 records, making a win critical.
+![](https://i.ormos.uk/ad/4b/ad4bffe192386b13608541139ceff967174cff4779980c376d35c65a051164a1.jpg) Both of these players came into this round with 4-2 records, making a win critical.
 
 ### Game 1
 
@@ -93,7 +93,7 @@ Shiki- 1 Yamashita- 0
 
 Shiki brought out the equipment early, and had Bonesplitter and Mask of Memory in play by turn two. Yamashita played Fireshrieker, and Shiki had no creature to put all that hardware on. Yamashita had no such problem, playing a Tangle Golem. Shiki summoned Somber Hoverguard on turn four, but with the Fireshrieker out he wouldn't have much room to work with. It went on the Tangle Golem, dealing ten damage. Yamashita added a Nim Replica to his side, and Shiki switched to Plan B. He kept his creatures back, and brought out Molder Slug. The Replica died, and the Hoverguard chump blocked the Golem. Yamashita summoned Karstoderm, and Shiki began to stabilize a bit with Neurok Prodigy and Iron Myr. Molder Slug caused Yamashita to sacrifice the Fireshrieker, making the Golem far less intimidating. Shiki chose to sacrifice the Mask instead of the Myr, allowing him to bring out Trolls of Tel-Jilad. 
 
-![](https://www.wizards.com/sideboard/images/gpsen04/r7fm1_2.jpg)
+![](https://i.ormos.uk/3a/e2/3ae29e17c011eee60b9d23067dc9534cc8495932eb9f412b3ef5dfadf4723e1e.jpg)
 
 Yamashita played Moriok Scavenger, which brought back a Nim Replica that could at least provide a threat to the Prodigy. Meanwhile, the green fat kept attacking, and the Trolls made combat a bad proposition. The only out Yamashita had was the Barter in Blood in his hand, but for it to be effective Shiki would need to have only two creatures in play- as long as the Trolls were around with the current board position, it would be impossible to win. It didn't happen, and Shiki took the match.
 

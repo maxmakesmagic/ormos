@@ -44,7 +44,7 @@ archive_source:
   sha256: 3078b43976699d1c3c55a3628553b2ac853a979be58b0c00624b9b20dd621156
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/739.jpg)
+![](https://i.ormos.uk/1f/cc/1fccf1ace676bcddbdacd020e9c141a746fb9dbebb26c0697fc778a5cbab1d40.jpg)
 
 Kyle Rose was American National Champion in 1999 and won Pro Tour London in 1999. Johann Sadeghpour is a strong Norwegian player, and he's trying to make his first Pro Tour Top 8. Kyle is likely to make Top 8 regardless of the outcome of this game, but Johann needs a win to make Top 8. 
 
@@ -52,7 +52,7 @@ Kyle opened up game one with a turn two Quirion Elves. Johann, noting that Kyle 
 
 Johann laid a Kavu Scout, and Kyle played a Sunscape Apprentice. Johann attacked with the Scout, and Kyle blocked with his Apprentice, and traded an Aggressive Urge and Orim's Touch for the Kavu. On Kyle's next turn, he summoned a Thornscape Apprentice that didn't live longer than a turn, as Johann blew it away with a Plague Spores. Kyle had more things to do though, as he played an Armadillo Cloak on his Spider, but it didn't last for long, as Johann tried to use Agonizing Demise on it (with the kicker) but Kyle moved it out of the way with his Sunscape Apprentice. This denied Kyle a draw phase, which didn't help him deal with the Urborg Shambler and Duskwalker that Sadeghpour was attacking with. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/740.jpg)Game 1 to Sadeghpour 
+![](https://i.ormos.uk/48/4d/484d95d66e6b3e25c86636b1c23c08b74f655f593bcbf7397449dd93d2dae09f.jpg)Game 1 to Sadeghpour 
 
 Kyle didn't like his opening hand in game two, but kept it anyway, hoping to draw into the mana he needed. He again laid a turn two Quirion Elves (naming white), and used it on his third turn to play out a Llanowar Knight and a Thornscape Apprentice on turn three - without playing a third land. Johann tried to take advantage of the mana problems that Kyle was experiencing, so he cast a Zap. When he laid the card out on to the red zone, he pointed first at the Thornscape Apprentice, then pointed at the Quirion Elves saying "This one." Kyle wasn't pleased with this, and a judge was called over to sort out the situation. He simply had the players back up and start over. The Quirion Elves hit the graveyard. 
 
@@ -60,7 +60,7 @@ Kyle was annoyed. He drew his card for the turn, threw it down on to the table, 
 
 Game 2 to Rose 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/741.jpg)Johann had to mulligan to open game three, but kept his second hand. Kyle loved his opening hand. Here's why:  
+![](https://i.ormos.uk/8b/e1/8be15b9b8bd425ba4a77a62194b5c31123fa248c10590cf093a239edfb0136d3.jpg)Johann had to mulligan to open game three, but kept his second hand. Kyle loved his opening hand. Here's why:  
  Turn 2 Llanowar Knight  
  Turn 3 Armadillo Cloak  
  Turn 4 Armadillo Cloak  

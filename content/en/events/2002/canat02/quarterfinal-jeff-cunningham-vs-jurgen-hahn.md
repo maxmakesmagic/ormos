@@ -72,7 +72,7 @@ render_recovery:
   - Roar of the Wurm
   occurrences: 14
 ---
-![](http://www.wizards.com/sideboard/images/canat02/a900.jpg)
+![](https://i.ormos.uk/d9/fb/d9fb5c56a752ad01b79bcf42f4100c8693cf409ce4e8343939841bfb07c591e2.jpg)
 
 Jeff Cunningham has done nothing by play red and green spells all weekend – six rounds of "JSS red/green" on day one, and two red/green draft decks on day two.
 
@@ -88,7 +88,7 @@ Cunningham pitched a Violent Eruption to his Mongrel on his next turn, killing t
 
 Cunningham had no way to kill the Looter, so he just attacked Hahn down to 7 and cast Call of the Herd. Hahn Repulsed the token and drew a second Fire/Ice.
 
-![](http://www.wizards.com/sideboard/images/canat02/a883.jpg)
+![](https://i.ormos.uk/9f/85/9f85680eca2ed1876ddeb8e217dac300df8a0edf3681e33d2fb8ae86df6b4dc3.jpg)
 
 When Cunningham went to attack on the following turn, Hahn Iced the Mongrel and Fired the Barbarian, keeping his life total safe. Cunningham recast his Call, but Hahn Looted away a Circular Logic.
 
@@ -116,7 +116,7 @@ Hahn 2 – Cunningham 1
 
 Hahn's opening hand in Game 4 was non-aggressive: four land, Looter, Logic, Fire/Ice. But Cunningham had to mulligan and didn't look happy with the six-card grip either, but chose to keep it.
 
-![](http://www.wizards.com/sideboard/images/canat02/a882.jpg)
+![](https://i.ormos.uk/03/5e/035ebbae0e7155feae1be65e1b6045590ee80e158ce2697427144587d5385aaa.jpg)
 
 Hahn went first, and put out his Looter on turn two, forcing Cunningham to spend his second turn Firebolting it. Hahn had no turn-3 play, but had a Flametongue on turn 4 for Cunningham's Mongrel. Cunningham let it die, then Firebolted the FTK and played a Rootwalla on his next turn. Hahn Fired the Rootwalla, but then neither played out any creatures over the next few turns.
 

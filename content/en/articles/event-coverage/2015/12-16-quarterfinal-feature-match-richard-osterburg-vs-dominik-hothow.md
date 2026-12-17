@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Ben Ronaldson* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/167.jpg)
+![](https://i.ormos.uk/43/f7/43f7c827cf73347cb73f14f4214cfe45e26a7124eca8bc8dfdf6f7032394696d.jpg)
 
 Dominik went into the draft intending to go white/blue and was handed it on a plate: neither of the players to the side of him drafted blue and only one of them drafted white - and then only as a splash. The draft progressed well for him as he managed to pick up no less than 10 fliers and an Ordered Migration, with some good blue control cards. Two Probes and a Recoil tempted him to play a couple of swamps and Treva (the dragon!) also convinced him to play a forest. The only thing he felt was missing from his deck was the Master Decoys that were few and far between in the draft. 
 
@@ -72,7 +72,7 @@ Richard does not sideboard at all. His deck was stretched and was already optima
 
 Dominik sideboards out the Dragon, which seems reasonable as he only has three ways to cast it and is facing a beatdown deck. As a result he also sides out his random forest for another land and he also chooses to take out Kangee, adding a Mourning and a Metethran Transport (to deal with the Phyrexian Slayers). However, he does not choose to side in his second Attendant which might have proved to be crucial in this match up as Osterberg had 3 Hooded Kavu which can only be blocked by those guys! I spoke to him afterwards and he was not aware that his opponent actually had three. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/165.jpg)
+![](https://i.ormos.uk/4e/fb/4efbcea277acd79eed6e3c4a3e094872a35716e82dcc531e9abc2d3d7c397873.jpg)
 
 Dominik elects to play first and surprisingly quickly chooses to keep his seven card hand which contained 6 land (none of which were white) and a Razorfoot Griffin (he figured that at least he would be able to cast anything he drew and his 2 Probes might be really good if he drew them). 
 

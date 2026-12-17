@@ -78,7 +78,7 @@ render_recovery:
   - Syncopate
   occurrences: 41
 ---
-![](http://www.wizards.com/sideboard/images/gpham02/971.jpg)
+![](https://i.ormos.uk/0a/08/0a08294f9861a7fad0a0b5c866a897d92ba82b871fa40575b146664e1706b6dd.jpg)
 
 Svante Landgraf is a Swedish player known for his deck building skills who managed a top 8 at GP Oslo last year with an unorthodox Dark Solution deck. Jan Tomcani is a solid player from the Slovak Republic who made the top 8 of world’s last year.
 
@@ -88,7 +88,7 @@ Tomcani took a look at his opening hand and immediately tossed it straight back.
 
 This left Landgraf with just a swamp open and Tomcani took the opportunity to fill up a monster graveyard with two Quiet Speculations. A Wurm was the first to hit the table, with Mongrel as edict bait. Now Landgraf didn’t look too comfortable and cycled cards off Compulsion to find answers.
 
-![](http://www.wizards.com/sideboard/images/gpham02/970.jpg)
+![](https://i.ormos.uk/c7/24/c7248a98b388ade546dcf51d55564bff0336d1ea744a2e6cf51538bcfcdde3bd.jpg)
 
 Two Edicts did the job and an Envelop was on hand to take down a Grizzly Fate. A Logic took down a second the turn afterwards but as he was stuck on one island the Swede couldn’t gain a card off it. Tomcani was always careful to leave an island open to Envelop any possible Upheaval.
 

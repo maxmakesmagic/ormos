@@ -58,7 +58,7 @@ Over the last year, Budde has been as close to unstoppable as any player has bee
 
 So who seems most likely to put an end, even if only temporary, to Kai's little string? I've compiled a list of the most likely candidates:
 
-![](http://wizards.com/sideboard/images/PTBAR01/829.jpg)
+![](https://i.ormos.uk/ca/5d/ca5d25fd04cb7863aa656257e1478d3c2c90552edc15a71294bfafcf6b97ea75.jpg)
 
 **Bob Maher** - It's been a while since the last Extended Pro Tour, but back in December of 1999, Bob Maher changed his Pro Tour status from has-been (his own words) to superstar, notching a victory in Chicago that proved decisive in that year's Player of the Year race. Playing his now famous Oath deck, Bob cut a path through the opposition, defeating a now-defunct Necro-based archetype in the final. Whether he'll be able to play Oath again is questionable (he played a Recur-Survival deck in the Masters at PT-NY 2000), but surrounded by a number of strong pro players in Madison, Wisconsin and possessing strong contacts in the Jumble, you can be sure that he'll be playing a strong deck backed by formidable knowledge of the format and play skill to boot. 
 
@@ -70,7 +70,7 @@ So who seems most likely to put an end, even if only temporary, to Kai's little 
 
 **Jon Finkel** - With Kai doing what he's been doing, it's easy to remember that before him, there was another guy hanging around who wasn't doing too badly in professional **Magic** tournaments. Finkel's 'off year' last season included two Top 8's, a Master's final and a Master's semifinal, and until a poor performance on Day 3, looked like it would include his second straight Worlds Top 8. Of course, the format of Day 3 was Extended, but now he'll have an opportunity to pick and choose from the best of those decks played in Toronto, and that means he'll be able to let his unsurpassed play skill take over. That could be bad news for the rest of the Pro Tour. 
 
-![](http://wizards.com/sideboard/images/PTTOK01/823.jpg)
+![](https://i.ormos.uk/1a/a0/1aa04d997dca24ec55302ce670e90055a9c642c83c8a40c344f1e4b5a15eee13.jpg)
 
 **Billy Jensen** - While Maher won the last Extended Pro Tour, since then there's been one premier level Extended event: The Masters at 2000 PT-NY, and it was Baby Huey who won the whole thing with the now-defunct Tradewind-Survival archetype. Jensen hasn't had the best of seasons, but his taking home the $25,000 first prize in an Extended tournament just over a year ago gets him on this list by default. Look for Jensen, who built the deck played by the majority of the Jumble at Worlds, to show up with something a little different this time, with teammates Ben Rubin and Brian Kibler on the case, trying to find something new to destroy the opposition.
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by James White* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270111.jpg)
+![](https://i.ormos.uk/2f/7e/2f7e08631f3ed3a9a47aa0507372d258453de9377fcf80e103c97e4f5ea29103.jpg)
 
 This round featured top pro Alex Shvartsman against current Japanese National Champion Tsuyoshi Doyama. Alex is playing black/blue/white and is quoted as saying 'I actually have to think today, I'm playing Plains'. Tsuyoshi is playing white/blue/black/green with some very powerful rares, including Dromar and Tsabo's Assassin. 
 
@@ -54,7 +54,7 @@ Game one started out with Alex winning the die roll and playing. His opening han
 
 A Tsabo's Assassin helps to clear out the blockers and when Alex triple blocks the Cloaked Angel with Faerie Squadron and two Dream Thrush, Doyama Spite/Malice on the squadron taking out all three of Alex's creatures. Alex scoops. 
 
-<table><tbody><tr><td>&#10;<img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270107.jpg"></td></tr><tr><td><div><i>Why is this man smiling?</i></div>&#10;</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;<img alt="" src="https://i.ormos.uk/59/c0/59c0a8e996888262fe8a1605edb757a76ef04098d3be24807e9224911b8a86f9.jpg"></td></tr><tr><td><div><i>Why is this man smiling?</i></div>&#10;</td></tr></tbody></table>
 
 Game two is the most epic game of the day. Alex sideboards in one Armadillo Cloak, one Wax/Wane and one Forest (plus he has Dream Thrush). Alex gets off to a good start with 1st turn Tidal Visionary and 2nd turn Benalish Trapper. Doyama's first three turns are forest, forest, plains, harrow, setting his mana base up nicely. A Glimmering Angel joins Doyama's forces on turn four and he summons a tapper of his own, Stormscape Apprentice. Doyama's Glimmering Angel is comes to a painful Demise and Alex casts a Samite Archer which is going to control the board. In due course the Apprentice gets pinged and Alex slowly but surely is depleting Doyama's life. It is Doyama's turn to Probe this time, forcing Alex to discard a well held back Swamp and Plains.
 
@@ -66,7 +66,7 @@ The heralds are gaining Doyama crazy card advantage and he plays a Pincer Spider
 
 Doyama decides it is time to lay the smack down so brings it with everything. At this point things get interesting. We have Dromar, Benalish Heralds with an Armadillo Cloak on them and kicked Pincer Spider coming over. Dromar gets tapped by Stormscape Apprentice, Faerie Squadron Blocks the cloaked Heralds and Armored Guardian Blocks the spider. Alex then gives the heralds protection from green making the Armadillo Cloak fall off, or so you would think, but Armored Guardian can only give your creatures protection from a color. This was not pointed out until after the game had finished so it could not be taken back and corrected. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270110.jpg)
+![](https://i.ormos.uk/23/00/2300a9f5236b916882bb5f9eb4b80e408bf9154051e733855de4a36c8ad331a0.jpg)
 
 Doyama had been going crazy with the heralds and only had 6 cards left in his deck so he was on a seven turn clock despite having board advantage. This was only this 16th turn and during the end step of Alex's turn Doyama cast Repulse on his Stormscape Apprentice, going to five cards in his library. 
 

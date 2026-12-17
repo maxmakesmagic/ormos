@@ -84,7 +84,7 @@ Oops, looks like some Friday Nights spilled into this episode of Walking the Pla
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Nathan Holt and Shawn Kornhauser](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_nathanholtandshawnkornhauser.jpg)**Nathan Holt and Shawn Kornhauser**  
+![Nathan Holt and Shawn Kornhauser](https://i.ormos.uk/f4/bb/f4bb382501e4a3704eb00763ebb4da231d6187878cf4f3d2d5c8c31beadbd794.jpg)**Nathan Holt and Shawn Kornhauser**  
 [@WalkThePlanes](https://twitter.com/WalkThePlanes)  
   
   

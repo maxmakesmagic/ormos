@@ -76,7 +76,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/wc13/trophy.jpg)  
+![](https://i.ormos.uk/0d/e8/0de8e154898dc8ee8a741d38e19fc91749f9964f74b67964f383daac5570d6c6.jpg)  
 
 Congratulations to Shahar Shenhar, **Magic** World Champion. Check out the complete event coverage right [here](https://web.archive.org/web/20130805000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/welcome). 
 

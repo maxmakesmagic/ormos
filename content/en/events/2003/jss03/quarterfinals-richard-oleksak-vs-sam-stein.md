@@ -146,7 +146,7 @@ Sam led with three Llanowar Elves in two turns, and while he was playing with hi
 
 The Engineered Plague was joined a turn later by Psychatog, which isn't an elf. The 'tog was used as a blocker to stop an Elephant Token beatdown show, and Richard appeared to be in good shape. Even when the Elephant token returned a turn later, thanks to the flashback on Call of the Herd, Richard appeared unconcerned.
 
-![](http://www.wizards.com/sideboard/images/natus03/a720.jpg)
+![](https://i.ormos.uk/cb/f4/cbf41099be23fd869687039824394e400dec3db4de05748b98fec6068c849ca6.jpg)
 
 "Concentrate," Richard announced. Without counter magic in his red-green beatdown deck Sam could do nothing but nod. It was the second Concentrate that Richard had played, refilling his hand and leaving Sam with only one card in hand. Despite the presence of three creatures on his side of the table Sam couldn't make enough damage come through that an attack phase would be worth his time.
 
@@ -168,7 +168,7 @@ During the shuffling Sam asked the most crucial question of the game so far. "Ho
 
 The early going was a little slow, as Sam played creatures and Richard destroyed them. For three consecutive turns this pattern continued. A Llanowar Elves got Smothered. A Grim Lavamancer got Edicted. A Basking Rootwalla also felt Chainer's wrath. Finally though Sam was able to a get creature to stick to the table, a Phantom Centaur hit the table and stayed. Then a Grim Lavamancer joined it. Richard cast Hibernation and asked Sam to pick up his Phantom Centaur though moments later.
 
-![](http://www.wizards.com/sideboard/images/natus03/a722.jpg)
+![](https://i.ormos.uk/37/0f/370fa046b985a5dd71ee72b03278eb84d5a4f60c1d8fa2c78d0b70dbf40a1784.jpg)
 
 Richard appeared to be a little nervous around this time. He had missed three consecutive land drops, leaving him with only two Islands and a single Swamp on the table. Finally a fourth land came off the top of his deck. The problem was that that land was a Polluted Delta, and with his life total at only eight he had to be concerned about running headlong into burn.
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Josh Bennett* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/869.jpg)
+![](https://i.ormos.uk/7c/c6/7cc641d8a2db5f8b2ebef3fc37cc73cd6090e4a5dfd3d0708feaacf08e940cba.jpg)
 
 Ryan Fuller is the reigning Canadian National Champion, and competed at the most recent Magic Invitational. His opponent, Niels Jensen (no relation to William Jensen) enjoyed his first championship last year, winning Grand Prix Copenhagen. Jensen's deck boasts multiples of the stock U/W creatures, as well as an unlikely pair of Blind Seers. Fuller's deck is a very solid R/B, with a number of power rares of his own. 
 
@@ -58,7 +58,7 @@ Fuller had the ten mana needed to table his entire army on his next turn. Jensen
 
 Game two began with Fuller on the horns of a dilemma. Having mulliganed once, he now stared at a one-land hand, and he was going first. He decided to keep, and was exposed when he missed his second land drop. His deck started cooperating, though, giving him first a Mountain to Lightning Dart Jensen's Tower Drake, and then a Swamp to go on the offensive with Urborg Phantom. Maniacal Rage meant Jensen's Razorfoot Griffin wouldn't be blocking, except in desperation. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/868.jpg)
+![](https://i.ormos.uk/25/00/2500804eff00cbebafcd25b1686201e08d575379bdbf0ca8bc57da03ce9c5633.jpg)
 
 Jensen bounced the monster with an Angelic Shield. Fuller's deck delivered Swamp number two, and he cast Tsabo's Assassin. Jensen drew and passed the turn. The Assassin deep-sixed the Griffin, and Fuller thought hard before bringing out a Shivan Zombie. This color imbalance enabled Jensen to summon a Blind Seer, and to follow it up with a kicked Lancer and enough mana to keep the color-switching ability online. 
 
@@ -70,7 +70,7 @@ He decided not to block, falling to five. Jensen cast a Samite Archer. Fuller at
 
 Early in game three, Jensen had a Trapper and an unkicked Lancer to Fuller's four land. Fuller played a fifth and summoned a Pouncing Kavu, and then a Kavu Monarch while Jensen stalled at four Plains. Plague Spores reduced that number to three, and freed Fuller's creatures from the Trapper. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/870.jpg)
+![](https://i.ormos.uk/cd/e0/cde02544d1ce5cc3e42ee5fa2818759b1638e037c630f3714439233ce0ac7e76.jpg)
 
 Jensen finally found an Island to go with his hand of blue cards and made a Galina's Knight. Fuller untapped and cast Tsabo's Decree: Knights, removing the Merfolk and the Lancer. Maniacal Rage on his Monarch knocked Jensen to three. 
 

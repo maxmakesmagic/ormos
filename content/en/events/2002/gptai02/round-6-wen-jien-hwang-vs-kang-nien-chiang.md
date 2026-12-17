@@ -53,7 +53,7 @@ archive_source:
   sha256: 2c1d01e64491c35c34a3b3a83c0bbdae18e48ed806db4f89e8be997199285954
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gptai02/a975.jpg)
+![](https://i.ormos.uk/12/88/12882a9ddfb98889e26a48587b37ddb4052df11bca1458f36855ff7cd92707ea.jpg)
 
 This round saw a pair of Taiwan's lesser known commodities face-off at 5-0. Wen Jien Hwang is running a souped-up red-green deck that has a secret weapon should something go wrong: Ensnaring Bridge. An abundance of burn lets him win at his leisure. Kang Nien Chiang is playing a Green-Blue-Red Squirrel-Opposition deck that draws added firepoewr from Phantom Centaur.
 

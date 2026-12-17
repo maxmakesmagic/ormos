@@ -129,7 +129,7 @@ What makes **Magic** the game it is isn't that tapped blockers don't deal damage
 
 Ten years ago I fought to keep mana burn because it was part of the game as I knew it. This time, I approached it from a very different vantage point. Instead of assuming it had to stay, I wondered what would happen if it left. After much thought I came to the following conclusions:
 
-![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
+![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)
 
  
 
@@ -163,7 +163,7 @@ But **Magic** is an awesome game. How would we ever stop attracting new players?
 
 But things rotate out, you say. If a beginner sticks to Standard, then the vast majority of the game's complexity is hidden away where they won't see it. Ah, but here is the problem. New things drift from expansions to base sets. Some things even become evergreen, meaning they start appearing in every set. Inertia pushes the line up.
 
-![Shivan Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Dragon)
+![Shivan Dragon](https://i.ormos.uk/79/b4/79b4b2a0e690df9ff151d48ea8237d8c4d9b7d1b119eb4e6f8850d04165d87f6.jpg)
 
 How does R&D fight this? How do we keep the line within the appropriate range? The answer is twofold. First, we make the best use of intuition that we can. Second, we remove things. The first part of this answer works as such: How do you make it easier to teach new players? Make the answers what they would assume them to be. The reason flying is such a great mechanic is that its flavor explains itself. When I teach flying for the first time, I know the beginner's eyes will light up when I say, "It flies."
 

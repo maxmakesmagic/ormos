@@ -48,7 +48,7 @@ render_recovery: []
 
 今回もなるべく青赤をやりたいとのことだが・・・・
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a741.jpg)-オンスロート 1 パック目
+![](https://i.ormos.uk/85/b2/85b2e8cf2370a1940b2d745f0fa93716a67d2b4e7d0251594db0185f1a9b79ee.jpg)-オンスロート 1 パック目
 
 1\. 《輝きを放つ者/[Glarecaster](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glarecaster)》《カタパルト兵団/[Catapult Squad](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Squad)》《上昇するエイヴン/[Ascending Aven](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascending+Aven)》
 

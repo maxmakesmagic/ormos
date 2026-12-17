@@ -53,7 +53,7 @@ archive_source:
   sha256: 92390a20fefe11d27ddeb0038b3f71f8ba09f2672a71249371676ae148de22b4
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpphi02/a989.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Greg Swan and older brother Brad</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/88/d7/88d7c7b3a84fe9622a989c26778d88f277f0e32736aaa5c2a1b6ae8cc5843573.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Greg Swan and older brother Brad</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 With a scant 8 hours until GP Philly, I was asked to give a quick rundown of the local talent in and around Philly. Unfortunately, much of the Philly scene is either casual, or dependent on NY or MD for competitive play, but there are a few names you may have heard of and a few that may be new to you, but that have the potential to make some noise this weekend (or in the future!).
 
@@ -65,7 +65,7 @@ Perhaps the strongest player you may not have heard of, unless you are from the 
 
 One other local has cracked the vaunted Pro Tour Top 8; **Paul Ferker**, now assumed to be retired, made the quarterfinals at PT Paris years ago (the format was Mirage block constructed.) He has been seen on Magic Online lately, so there is a chance he'll dust off his pro game and show up.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpphi02/a991.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rich Frangiosa</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3d/53/3d5308f44b4950affe7dc1a95d54ebc4d1a65f69d9e477998ae35dbd5a3fd2e9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rich Frangiosa</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Other local players with quality GP or PT experience include **Ed Linskey**, with a top 16 finish in GP Detroit (2 byes on rating), **Chris Manning**, formerly of Boston and with connections to YMG (rated in excess of 1900 and staggeringly consistent), who is attending school in Philly, **Dan Bridy** (Top 32 in GP Milwaukee at the hands of a mirror match loss to Brian Kibler), **Scott Landis** (with number of pro tours and two solid Nationals performances) who has made top 8 in every *Onslaught* event he has played this season, the ever lovable **Richie Frangiosa** (Gle8 on IRC), a one time Pro Tour regular coming off a work-imposed year long magic hiatus and yours truly, **Jon Becker**, formerly of powerhouse team Tongo Nation (and posterboy for Chronic Mana Difficulty) with a Worlds '98 appearance and seven pro tours – I'll be the one with the tiny good luck (s)Ting Ray on my head.
 

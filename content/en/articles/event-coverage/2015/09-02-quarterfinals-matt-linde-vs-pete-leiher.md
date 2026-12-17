@@ -48,7 +48,7 @@ render_recovery: []
 
 In an eerily similar rematch of 1998 US Nationals, Peter Leiher met Matt Linde in the quarterfinals. As in that match, Linde played an aggressive deck with many small creatures, while Leiher played a deck with many powerful blue and black spells, card drawing and few sources of damage. Of course, that was Standard and this is Limited. This time, Linde's deck was a red and green beatdown machine, while Leiher had a slower blue and black deck with great spells but weak creatures. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t8leiher.jpg)
+![](https://i.ormos.uk/10/21/1021882d3bb4cd3c9084360d95a45610aa3f2efa65a2584830f63eb72e4ee594.jpg)
 
 Linde won that match in 1998, and went on to win Nationals. The young player has been a fixture on the Pro Tour ever since. Pete Leiher has been around even longer; he was a member of the US National team way back in 1995 and made the top eight in US Nationals two other times, as well as attending most of the Pro Tours since the Tour began. 
 

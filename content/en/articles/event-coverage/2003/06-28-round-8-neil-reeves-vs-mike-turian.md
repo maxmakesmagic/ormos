@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a820.jpg)
+![](https://i.ormos.uk/d1/a2/d1a28f122d358ee0176dd5db60d550124bc5639b404ea18ab306b083a4864bcb.jpg)
 
 Reeves wasn't too happy with how [his draft turned out](/en/articles/event-coverage/2003/06-28-draft-2-neil-reeves). He ended up sitting across from Gerard Fabiano, Mike Turian and Craig Krempels, TOGIT teammates who sat next to each other and essentially controlled and dominated the draft. As a result, Reeves was less than enthusiastic about his chances, and is certainly not very confident about his chances against Turian. It is worth pointing out that Reeves and Turian are two of the country's top Limited players.
 

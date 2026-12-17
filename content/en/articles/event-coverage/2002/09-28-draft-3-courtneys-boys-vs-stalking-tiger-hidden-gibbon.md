@@ -44,7 +44,7 @@ archive_source:
   sha256: 298982cc2e2e5686cf19c522122fe97dee1fd94b3dc27afb14d2df445f35dcaf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a857.jpg)
+![](https://i.ormos.uk/8d/74/8d74da1f79cc9a44c83eebf860f0ff3f923ac20f2a16e4e6716064a0b95d7d6f.jpg)
 
 <table><tbody><tr><td>Courtney's Boys</td><td>Stalking Tiger Hidden Gibbon</td></tr><tr><td>Gary Wise</td><td>Joshua Ravitz</td></tr><tr><td>Neil Reeves</td><td>Matthew Urban</td></tr><tr><td>Bob Maher, Jr.</td><td>Paul Jordan</td></tr></tbody></table>
 
@@ -73,7 +73,7 @@ The first *Judgment* pack gave Urban [Masked Gorgon](https://web.archive.org/web
 **Maher:** Oh, he seemed thrilled. I was just laughing on the inside.  
 **Reeves:** I was laughing on the outside.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a856.jpg)**Sideboard:** Gary, are you going to splash black?  
+![](https://i.ormos.uk/36/a1/36a14ffce662fc6a2082f800b3648847fd2128f234bdda8dd8be48b8c1cfc272.jpg)**Sideboard:** Gary, are you going to splash black?  
 **Wise:** I have a lot of cards here. I don't think it's going to be necessary.
 
 **Sideboard:** I noticed that during the first pack you took [Dirty Wererat](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirty+Wererat) over [Whispering Shade](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispering+Shade). Is that something that you think is just better for the black on black matchup?  

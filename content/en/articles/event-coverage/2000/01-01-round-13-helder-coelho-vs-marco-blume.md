@@ -44,7 +44,7 @@ archive_source:
   sha256: 30ba0756d057b17f4725c79d11d5a7bdeb7c4054c55fc2e4b362a4429fced6c6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a919.jpg)*Marco Blume*
+![](https://i.ormos.uk/c2/28/c228d2a3a13485820043cff1ea6d3380b50ad571e996171009e9d7d594fa700d.jpg)*Marco Blume*
 
 Despite his having won a Pro Tour this season, few people know Marco Blume, the former German National Champion. When I asked him what he was famous for, Marco replied "Because I am cool", he continued to add, "I think people know who I am because I am friends with Kai Budde". He then looked at his opponent and said "You want to be Friends with Kai B too don't you, admit it"
 
@@ -86,7 +86,7 @@ Marco 1 - 0 Helder
 
 Again both players kept their hands, and Helder opened with a Flood plains, and an Island, and then made a Meddling Mage naming Powder Keg. Marco Brainstormed at end of turn, looking for a Swords or Pyroblast with which to deal with the Mage. Indeed he found one, and cast it on his turn while Daze proof.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a920.jpg)*Helder Coelho*
+![](https://i.ormos.uk/e5/49/e549005e2d5d15946f5b296eca52c2f8c7ee9fa9d3147999d4750b476167a4ec.jpg)*Helder Coelho*
 
 Helder revealed his hand the next turn to cast Land Grant, and showed Wax/Wane Sleight of Hand, Savannah, Hidden Gibbons. Helder's Hidden Gibbons Resolved and next turn Marco made a Powder Keg to deal with Winter Orbs and other 2 mana threats.
 

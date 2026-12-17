@@ -78,7 +78,7 @@ Looking for the [most current stories](https://web.archive.org/web/2006072900000
 
 Thursday night during the grinders, Chris Suarez approached me. "Has anyone ever made the Top 8 of U.S. Nationals from Puerto Rico?" he asked. I thought about it for a short time and could not come up with anyone.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/blog_pr2.jpg)*Chris Suarez, left, and Josue Arroyo hope to put Puerto Rico on the Magic map.*
+![](https://i.ormos.uk/f6/6e/f66e4e047bf4460dd52ae0f17878e2bc439739f98125b310abbe4350881d954a.jpg)*Chris Suarez, left, and Josue Arroyo hope to put Puerto Rico on the Magic map.*
 
 "That's okay," he smiled. "I have two friends you should keep an eye on tomorrow. They are going to do big things."
 
@@ -104,7 +104,7 @@ Arroyo was pumped to get his first premiere event win, especially against such a
 
 Nathan Zamora has gotten his fair share of press over the last couple of premier events starting back in Honolulu when he was doing well with his counter-heavy Magnivore deck. He was not qualified for Nationals but attended because his employer, a dealer at the shows, was going to be set up here.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/blog_zamora.jpg)*Zamora shows off some French tech.*
+![](https://i.ormos.uk/01/1e/011ef32789316a3c2f7e6c9abd865e4c4c8ee9f8415f86d556800d812f2cd99a.jpg)*Zamora shows off some French tech.*
 
 Why not grind?
 
@@ -130,7 +130,7 @@ In the final round he squared off with Cedric Phillips. "He was the only guy in 
 
 Most people think the headline on this entry means something entirely different than what it meant in Ervin Tormos's first match of the day. Ervin is what those of us in the coverage game like to refer to as a character. He is always hopping around, trying to glom onto anyone's computer to play **Magic** *Online*, and leaving a trail of chaos in his wake.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/blog_ervin.jpg)*A foreign deck nearly bamboozled Ervin.*
+![](https://i.ormos.uk/d2/fc/d2fc9886efa3a9997714fe7bc32fa56b80ca78d6c0927a4dcd85b6ded4238ab7.jpg)*A foreign deck nearly bamboozled Ervin.*
 
 He got up a little late for the event this morning and dashed to the site. He just made it in time but when he sat down for his first round of Standard he had had no idea what he was playing - not a clue. A friend handed the deck and completed decklist off to him just before he planted himself in his seat and the list was collected. He barely had time to flip through his cards to learn he was playing blue-red Tron before it was off to round one.
 
@@ -152,7 +152,7 @@ The judge explained that it was a Mine despite the fact that the art depicts a t
 
   
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/blog_alan.jpg)*Alan Comer, smiling to the beat of a different Thrummer.*
+![](https://i.ormos.uk/67/d1/67d1b0900dd71eba468c6b728760bfa7e648c0add68d8218c1ee18f785f61478.jpg)*Alan Comer, smiling to the beat of a different Thrummer.*
 
 Alan Comer was somewhat chagrined by the list that was ultimately [posted in my column today](https://web.archive.org/web/20060729000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd238). He had been working on the deck throughout the day and was trying to locate [Counterbalance](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance)s to squeeze into the deck but had only secured one at the point I typed up the list - and had not actually taken anything out for it.
 
@@ -261,7 +261,7 @@ When it was all tallied there were 10 different archetypes winning 16 seats for 
 
 Sean Inoue last appeared in the Tournament Center when he advanced as far as the quarterfinals of the 2005 Junior Super Series. He was also the highest finishing 14-year-old in the tournament, which would lead you to think he was going to come back bigger and badder this time out.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/blog_inoue.jpg)*Sean Inoue has put the JSS in his past.*
+![](https://i.ormos.uk/fc/2c/fc2c79110930aea1e4f339c87dfee8ca0f7776f933811d578924ec6be0b14bcd.jpg)*Sean Inoue has put the JSS in his past.*
 
 Well, a funny thing happened on the way to the JSS. The New Mexico-based player picked up his first career Pro Point when he and two buddies qualified for Pro Tour-Charleston. If he was going to play in a premier event during Magic Weekend, he was going to have to do it on the Senior Circuit.
 
@@ -289,7 +289,7 @@ Ant tries to talk a good game pretending that he does not like all the attention
 
 Of course, the one time no one stopped him to take a picture was when I had a professional photographer trailing him for the photo within a photo op. Instead we snapped this pic of Ant sizing up this year's U.S. Championship trophy.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/blog_antonino.jpg)*Mine's bigger!*  
+![](https://i.ormos.uk/2e/bc/2ebcee5a1bb3482f28bc152a43f1fc4ddfc63303ecd72ab78943801306e017e9.jpg)*Mine's bigger!*  
 
 ## Friday, July 28: 6:46 pm - Where in the World is Billy Moreno?
 
@@ -301,7 +301,7 @@ The answer to that question would be, "in the feature match area running his Day
 
 What is a Kyle Sanchez to do? Kyle teamed with Billy at this year's Texas Two-Headed Giant Champs. When more than 50 teams queued up for the 2HG tournament on Friday and Billy looking like the odds on favorite to Top 8, Kyle was left without his more hirsute head. Kyle has done pretty well solo these days. He finished in the semis of Grand Prix Toronto and just missed the cut to the Top 8 in St. Louis. But this is 2HG and it was going to require another head.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/blog_2hg.jpg)*Sanchez, left, fit well with his new head, J. Evan.*
+![](https://i.ormos.uk/64/41/64413410823239115117f098ec81f4e7f24f756e07247cb5b7d75be296f945b9.jpg)*Sanchez, left, fit well with his new head, J. Evan.*
 
 With Billy unavailable Kyle found the next best thing, Billy Moreno Fan Club president, J. Evan Dean. Evan is on a nomadic Magic journey that took him from St. Louis to Atlanta and will lead him back to Canada for his country's Nationals next week.
 

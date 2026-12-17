@@ -477,7 +477,7 @@ render_recovery:
   - Viridian Shaman
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r6_kuroda.jpg">&#10;      <i>プロツアー神戸王者・黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d9/65/d96553296f150db757d4e68a4c9915c3eedf86167e7fa778512c743b38709c30.jpg">&#10;      <i>プロツアー神戸王者・黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ２勝２敗１分けからのフューチャーマッチはPT神戸優勝者で今年度行われたPT名古屋でもベスト８に入賞した強豪である「国内プロツアー向かうところ敵なし」**黒田 正城**（大阪）と今年度インビテーショナル参加者の**Sam Gomersall**（イングランド）の対決。
 
@@ -517,7 +517,7 @@ Samのデッキは《燎原の火/Wildfire》や《荒廃の思考/Thoughts of R
  ＋１《頭蓋の摘出/Cranial Extraction》  
  ＋１《霊光の追跡者/Ghost-Lit Stalker》
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r6_gomersall.jpg">&#10;      <i>Sam Gomersall</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/97/66/9766fb739beea0c42de2dd90b6f57d6c2f3130dbc6b7b115456f26a6849d5e9d.jpg">&#10;      <i>Sam Gomersall</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 

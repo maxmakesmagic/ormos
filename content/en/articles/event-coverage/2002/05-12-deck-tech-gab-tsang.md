@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/929.jpg)
+![](https://i.ormos.uk/25/92/2592826caf7702ebe848bc03bf91b3e49db2d248ba045e37821792e0ec1a9d05.jpg)
 
 Long time pro player from Canada Gab Tsang showed up at GP Milwaukee with an exciting new deck called Zombies Online! On the surface it appears to be a typical BUG deck, but after further inspection you notice that it doesn't run cards typical of that deck such as [Pernicious Deed](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) and [Spiritmonger](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger). Instead, Zombies Online takes massive advantage of the madness mechanic from *Torment*. I sat down to discuss his deck build with him between rounds nine and ten.
 
@@ -63,7 +63,7 @@ Long time pro player from Canada Gab Tsang showed up at GP Milwaukee with an exc
 
 **G:** I'm playing **Magic** Online a lot these days, and I saw someone running a similar deck in a premier tournament. He had the usual Green/Blue but was running Black for [Zombie Infestation](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Infestation), and it seemed really good to me. So I took the specs of the deck, and changed it around a bit. I kept testing it, and I assumed there would be a lot of [Psychatog](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog), Trenches and Green/Blue, so I metagamed against those decks.
 
-![Zombie Infestation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zombie+Infestation)
+![Zombie Infestation](https://i.ormos.uk/3b/d7/3bd7604569e47eb48fb87171cfa52b8662bf2f0b3d87b63082817676c20766cd.jpg)
 
 **B:** What cards did you change for that?
 

@@ -257,7 +257,7 @@ For this Grand Prix, Noorlander registered a list that still differed several ca
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)](https://web.archive.org/web/20161203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20161203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20161203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 First of all, Noorlander runs 1 [World Breaker](https://web.archive.org/web/20161203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker) maindeck instead of 1 [Kozilek's Return](https://web.archive.org/web/20161203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return). "[World Breaker](https://web.archive.org/web/20161203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker) is good against White-Blue Flash and fine in the mirror match, and they get a lot better with the four-mana Chandra than with the six-mana Chandra. I don't think [Kozilek's Return](https://web.archive.org/web/20161203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) is that good."
 

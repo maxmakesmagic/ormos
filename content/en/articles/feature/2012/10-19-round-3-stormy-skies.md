@@ -73,7 +73,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm2)
 
   
 [Ivan Floch  
@@ -90,7 +90,7 @@ Shahar Shenhar
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm4)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm4)
 
   
 [Christian Calcano  
@@ -105,7 +105,7 @@ Grand Prix Salt Lake City 2012 winner Shahar Shenhar was looking to establish a 
 
 William Jensen, who missed making it into the Hall of Fame this year by the narrowest of margins, was on a different plan entirely. His Blue-Red Storm deck aims to achieve a critical mass of spells as fast as possible, generally ignoring any of that silly "interaction" nonsense.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r3_jensen_vs_shenhar.jpg)
+![](https://i.ormos.uk/4a/ed/4aedcff69ff0e0a927ab51390cfca0cc776e470f46b6dafb850754349423603a.jpg)
 
 *William Jensen is hoping to blow past the disruption of Shahar Shenhar's Delver deck for a speedy victory.* 
 
@@ -115,7 +115,7 @@ Shenhar came screaming out of the gates with a [Steppe Lynx](https://web.archive
 
 "Hopefully," Jensen replied, paying two life to cast [Gitaxian Probe](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), and then [Grapeshot](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot)'ing Shenhar's team. Shenhar rebuilt his offense with a [Geist of Saint Traft](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), now at 14 from his own lands, while Jensen was at 12 from a combination of paying life instead of mana for his spells and lands, and one feisty cat (now deceased).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r3_jensen.jpg)
+![](https://i.ormos.uk/cc/22/cc220c657ec6e109621aa55148a4b5d271abce9b5476c6e19d1af0c37d77c273.jpg)
 
 *Buying time is the name of Jensen's game.* 
 
@@ -135,7 +135,7 @@ William Jensen 0, Shahar Shenhar 1
 
 Jensen began game 2 with some [Sleight of Hand](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand), while Shenhar just played a [Steam Vents](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) untapped. Jensen then [Gitaxian Probe](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe)d Shenhar the slow way, but passed back his third turn without a third land. Shenhar's turn two [Steppe Lynx](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx) jumped into action, a [Scalding Tarn](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn) fetching a [Sacred Foundry](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry), dropping Shenhar to 13 life, as he attacked Jensen to 16.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r3_shenhar.jpg)
+![](https://i.ormos.uk/f7/9b/f79bf18805fc488764b749958a77bf9c3d3e6c8438c0373655da699bda228a36.jpg)
 
 *Backed with explosive starts featuring aggressive creatures, Shenhar wants to end things before Jensen assembles the perfect storm.* 
 

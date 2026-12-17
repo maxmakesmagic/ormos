@@ -73,7 +73,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf4)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf4)
 
   
 [Kelvin Chew  
@@ -90,7 +90,7 @@ Yuuya Watanabe
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/sf2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/sf2)
 
   
 [Stanislav Cifka  
@@ -105,7 +105,7 @@ As much as I had hoped that the last match of *Magic* that these two had played 
 
 Lucky for them, I suppose. Not so lucky for me. Oh well, so much for the sweet connection. At least both players were spotted this weekend wearing the awesome monogrammed hoodies they got there.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/sf_ochoa_watanabe1.jpg) *David Ochoa and Yuuya Watanabe clash in a Jund mirror match that would have also been fitting for the *Magic* Players Championship two months ago.* 
+![](https://i.ormos.uk/ef/65/ef65e76b90a1c00d80cf37a80a183e4aa0e31fda1a098f0be643491883a1b081.jpg) *David Ochoa and Yuuya Watanabe clash in a Jund mirror match that would have also been fitting for the *Magic* Players Championship two months ago.* 
 
 ### Game 1
 
@@ -113,7 +113,7 @@ As the higher seed, Ochoa had earned the right to go first. After passing his fi
 
 In a stroke of luck, Ochoa's deck coughed up a second copy of the [Dark Confidant](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), allowing him to get it into play alongside the Goyf on the following turn. Watanabe used his turn to play a [Liliana of the Veil](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil), forcing Ochoa to choose between his creatures, making the obvious choice to keep the Confidant around. On the following turn, he drew a land off the Confidant and added a [Bloodbraid Elf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) to his team. The Elf brought a [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) along with it, and Ochoa attacked Watanabe with the Elf while the Confidant finished off Liliana.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/sf_ochoa1.jpg) *David Ochoa runs some numbers on how to best stay ahead against Watanabe's threats.* 
+![](https://i.ormos.uk/4c/0e/4c0e740309fcbf0f2d14c2a60b3b7ae094902e47ea9cadd381fb8d5b4e995723.jpg) *David Ochoa runs some numbers on how to best stay ahead against Watanabe's threats.* 
 
 Watanabe closed the gap some with a [Bloodbraid Elf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf)/[Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) cascade of his own, and Ochoa dropped to 17. A second Bloodbraid from Ochoa grabbed a [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), finishing off Watanabe's copy. Ochoa thought hard before sending in his entire team. Watanabe blocked the Confidant with his Shaman, dropping to 5 in the process. When Ochoa played a [Thoughtseize](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) after combat, Watanabe laughed as he splayed his four-land hand on the table, drawing a chuckle from Ochoa as well. After the humor of the situation had passed, Watanabe decided that he'd had enough, picking his cards up.
 
@@ -127,7 +127,7 @@ For the second game, Watanabe would get to play first, and he led off in a fairl
 
 Considering that Watanabe's opening lands were [Overgrown Tomb](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb), double [Treetop Village](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village), and a [Blood Crypt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Crypt), the Mage looked like it could really do some harm. Still, Ochoa chose not to fire it off, waiting for a better circumstance. When Watanabe fired of a [Bloodbraid Elf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) into a [Liliana of the Veil](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil), he appeared to take a slight lead. Rather than attack with the Elf, he left it back to defend, wanting to keep Liliana safe. Watanabe activated Liliana's first ability, discarding a [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) to Ochoa's [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth). Despite his best attempts to defend Liliana's dishonor, Watanabe lost his Bloodbraid to a [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), clearing the way for [Fulminator Mage](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fulminator+Mage) to knock her down to two loyalty.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/sf_watanabe1.jpg) *Watanabe presses his advantage with a cascaded [Liliana of the Veil](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil).* 
+![](https://i.ormos.uk/bd/2f/bd2f0aea490269f49b8c4ac1aae2109ffcf987d269e3b94975f791945f46790d.jpg) *Watanabe presses his advantage with a cascaded [Liliana of the Veil](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil).* 
 
 Watanebe continued to activate her first ability, hitting lands from Ochoa while pitching removal spells himself. Afterward, he added the terribly relevant [Batterskull](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) to his side. An absolute monster in this matchup, the [Batterskull](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) would surely win the game for Watanabe unless it was dealt with soon. Ochoa fired a [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) to finish off Liliana before playing [Bloodbraid Elf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) and cascading into a 4/5 [Tarmogoyf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), which Abruptly Decay'd into dust. Watanabe attacked with his [Batterskull](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull), and Ochoa blocked with his Mage, sacrificing it before damage to destroy Watanabe's Treetio Village and deny him the life gain. After combat, Watanabe added a [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) to play and passed the turn.
 
@@ -145,7 +145,7 @@ I noticed the Azorius pin on the lapel of Ochoa's shirt while he was shuffling u
 
 Watanabe made a [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) to open the game, but it didn't last long. As a Jund player himself, Ochoa knows how foolish it is to ignore the Birds of [Lavamancer](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer). A [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) dispatched it with a tremendous amount of haste. With the Shaman dead to a [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) played off of a fetched out [Blood Crypt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Crypt)s, the [Tarmogoyf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) Ochoa added to his team on turn two was a 3/4. Not a terrible way to open the game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/sf_watanabe2.jpg)
+![](https://i.ormos.uk/77/96/77965ed8e34dd9c3ad65e6c10faa34b56222c0402290aa04150fb3eb4aefab0f.jpg)
 
 *Watanabe had a brutal board in the previous game. [Batterskull](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) lives up to its name.* 
 
@@ -153,7 +153,7 @@ Watanabe thought for some time about how to best play his turn. With a [Thoughts
 
 Ochoa's Goyf smashed, in every sense of the word, dropping Watanabe to 13. Watanabe had [Abrupt Decay](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay)s in his deck, but no green mana with which to cast it. He found some in the form of a [Treetop Village](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village), but it was going to be one more beat before he could cast it. Fortunately, he had a [Terminate](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) to kill it instead, staying safe. Ochoa didn't have a fourth land, and things looked like they may be starting to turn. He couldn't get either the Baloth or Bloodbraid into play, and it looked like Watanabe was going to get the important first crack at a Bloodbraid.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen%20Finks)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen%20Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen%20Finks)
 
 Or at least so I thought. Watanabe simply untapped, added a fourth land to play and cast a [Kitchen Finks](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks). When Ochoa failed yet again to play a fourth land, he simply tried for a [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) to serve as a proxy, but it was killed with [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). Watanabe pressed his advantage with a [Tarmogoyf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), threatening to kill Ochoa in two turns. The Californian still failed to find that fourth land, and he looked in dire straits. When Watanabe cast a [Bloodbraid Elf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) on the following turn, the game was over, Watanabe having broken serve, going up two games to one.
 
@@ -165,7 +165,7 @@ Ochoa was not unfamiliar with the position of being down in a Jund mirror match.
 
 Ochoa decided to play first, but chose to do so with a hand he didn't seem incredibly pleased with. Still, he opened with a [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman), losing it to an immediate [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). He followed that with a second, but not a second land. When Watanabe used a second [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), things started to look problematic for Ochoa. Fortunately, Ochoa found himself a second land with which to cast his [Dark Confidant](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), hoping it could dig him out of his early resource hole. Watanabe matched it with his own, accompanied by a [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman). Showing why he refers to his deck as Jund(stice), Ochoa found himself able to aim a pair of [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s at Watanabe's creatures, clearing his side of the board. After combat, a third [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) came down for Ochoa hoping to avoid the same fate as all of the others.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/sf_ochoa2.jpg)
+![](https://i.ormos.uk/33/32/3332cd9648f2c96550f5b0fd2b03d91c704d4c8c16d090256636ae066f9a9deb.jpg)
 
 *Ochoa works to push the match into five games.* 
 
@@ -185,7 +185,7 @@ Watanabe started off with a first-turn [Deathrite Shaman](https://web.archive.or
 
 Ochoa was without a third land and in need of options. He dropped his [Dark Confidant](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), but it was not going to be enough. Liliana finished off the Confidant, and then Watanabe's massive team smashed over to drop Ochoa to 5. One more turn, and Ochoa was unable to create a miracle, making to the Semifinals but no further in his first Pro Tour Top 8.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/sf_ochoa_watanabe2.jpg)
+![](https://i.ormos.uk/ca/25/ca25b0b2c6fe7b51103cf054096be74fd48dd6dadaa0a2624d0cf1e93476e7ec.jpg)
 
 *Ochoa had virtually no way to recover from the speedy start of his opponent, as Watanabe advances to the Finals.* 
 

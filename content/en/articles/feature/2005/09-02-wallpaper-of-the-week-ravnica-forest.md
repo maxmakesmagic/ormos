@@ -63,12 +63,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper, following up on [Monday's](https://web.archive.org/web/20050902000000/https://magic.wizards.com/en/articles/archive/basics-setting-2005-08-29) and [Wednesday's](https://web.archive.org/web/20050902000000/https://magic.wizards.com/en/articles/archive/basics-setting-part-ii-2005-08-31) basic land art previews, is Stephan Martiniere's **[Forest](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)** from the *Ravnica: City of Guilds* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_898_pic1_en.jpg)
+![](https://i.ormos.uk/38/3f/383fb8aee2baea4547d5fd0716ee20f30a518fa8c818c6c90a57e6dee027ed73.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_RavnicaForest_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_RavnicaForest_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_RavnicaForest_800x600.jpg)
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana300/RavnicaForest_3538960.jpg)
+![](https://i.ormos.uk/9f/26/9f26affbbaf63a19eb33211e283cc488d35e52b518867b6b7a8ba01d88829b07.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20050902000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

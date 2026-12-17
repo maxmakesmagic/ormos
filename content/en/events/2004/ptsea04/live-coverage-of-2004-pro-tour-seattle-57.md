@@ -72,7 +72,7 @@ render_recovery:
   - Vedalken Engineer
   occurrences: 18
 ---
-![](http://www.wizards.com/sideboard/images/ptsea04/dr4_1.jpg) When talking to The American Way before the draft, the first thing they explained was that Jon Sonne was in charge. It seems that during the twenty-plus practice drafts they did at TOGIT in preparation for this event, they figured out that each player had a very different idea as to what the decks should look like, and it was causing problems with both their communication and the quality of their decks. After winning their first four practice drafts, they then went on a twenty-match losing streak (and they said this number was exact), losing to practically everybody and their dog along the way. So coming into the tournament, they had decided to stop fighting about picks and leave it to John to make the tough decisions.
+![](https://i.ormos.uk/35/07/3507532e0339270528143d916b5379d2cb14ef40deb18e294daffffac7a3779d.jpg) When talking to The American Way before the draft, the first thing they explained was that Jon Sonne was in charge. It seems that during the twenty-plus practice drafts they did at TOGIT in preparation for this event, they figured out that each player had a very different idea as to what the decks should look like, and it was causing problems with both their communication and the quality of their decks. After winning their first four practice drafts, they then went on a twenty-match losing streak (and they said this number was exact), losing to practically everybody and their dog along the way. So coming into the tournament, they had decided to stop fighting about picks and leave it to John to make the tough decisions.
 
 When asked about their strategy, they explained they wanted to put Green in seat A, heavy White with Red in seat B, and Blue/Black in seat C. This strategy was subject to change though, depending not on what their opponents were playing, but more on what strong cards were being opened. This left them with a general strategy to pursue, but enough flexibility to still draft strong decks, even if the packs weren't going their way.
 
@@ -111,7 +111,7 @@ Bob also felt his deck was very weak and would have a hard time with Gerard's ca
 
 From their perspective, Bob's matchup is almost unwinnable, Neil's is almost unwinnable, and Dave's deck is mediocre. "We're in real trouble."
 
-![](http://www.wizards.com/sideboard/images/ptsea04/dr4_2.jpg)
+![](https://i.ormos.uk/89/47/89470918d7ddaa1c45eb54405c8b65356487c6e132e033cea2f7508ef5805a54.jpg)
 
 **Analysis from The American Way**  
  Craig Krempels summed things up this way: "Our decks are good, but we don't feel like we slaughtered them here. Like, Jon's deck is good, but three Blinding Beams are still going to be hard to play through. I think Gerard has a good matchup against Bob, and I'm not sure how I'm going to do. Well, that's not true… I'm *obviously* going to win because I'm the great Craig Krempels, but you know, Dave's deck isn't awful."

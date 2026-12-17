@@ -67,7 +67,7 @@ Nguyen's [Delver](https://web.archive.org/web/20131102000000/https://gatherer.wi
 
 "That [Wasteland](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) was pretty good," Nguyen said after the game. Greenbaum had an [Æther Vial](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) that he was able to get into play, but it was far too slow to keep up, especially when Nguyen added a 4/5 [Tarmogoyf](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) to his side. Two turns later, and Greenbaum packed his cards in.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/qfnguyengreenbaum.jpg)
+![](https://i.ormos.uk/ea/0c/ea0c20543de291956df3eb691aa034468236a443989b48dab6e453c46b1bc43f.jpg)
 
   
 *Richard Nguyen vs. Micah Greenbaum* 
@@ -82,7 +82,7 @@ In the final game of this match, things went incredibly well for Greenbaum, but 
 
 Lebedowicz thought he had the advantage in this matchup, as his mana is much better than that of Jarman's RUG [Delver](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver) deck. While that may be the case, it was Lebedowicz's aggression that carried the day in the first game, quickly overrunning Jarman with creatures.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/qfjarmanlebedowicz.jpg)
+![](https://i.ormos.uk/11/47/11479e7c54fce507dbc08f85f41ead9e6170e83ce4933c07e970fc55503d2f07.jpg)
 
   
 *Brad Jarman vs. Osyp Lebedowicz* 
@@ -99,7 +99,7 @@ Tocco's first game in the Top 8 was anything but standard. Since this is Legacy,
 
 In the next game, Price did draw his powerful hate cards, landing both a [Chalice of the Void](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) for one and a [Trinisphere](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere). This would have been enough to lock up the game if it weren't for the pair of [Abrupt Decay](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay)s in Tocco's hand. This gave him a glimpse of light in an otherwise dark game, but the light was soon snuffed out. A second [Chalice of the Void](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) for one delayed Tocco just long enough that Price's [Kuldotha Forgemaster](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Forgemaster) was able to put out a hasty [Sundering Titan](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan), clearing Tocco's board.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/qftoccoprice.jpg)
+![](https://i.ormos.uk/2d/81/2d81b88a85a52e9be2895fb581846d9c572883d03b76e314068ed0cb67975997.jpg)
 
   
 *Matt Tocco vs. Greg Price* 
@@ -114,7 +114,7 @@ In the final game, Price once again found the right cards to deal with the situa
 
 Lax said earlier that his deck was about not allowing his opponent to actually play **Magic**, and he set up the first game of his quarterfinal match with that in mind. Against Lynch's Miracles control deck, Lax set up a pretty silly cycle with [Mangara of Corondor](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara+of+Corondor) and [Karakas](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karakas), where he was able to exile one of Lynch's lands every turn without losing his Mangara. With an [Æther Vial](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) on three counters, this was able to continue until Lynch had had enough.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/qflaxlynch.jpg)
+![](https://i.ormos.uk/8a/5c/8a5cfb032769aa33884d764fa30a69573b17ab5aa2ff35c84627943b674fb96b.jpg)
 
   
 *Ari Lax vs. Paul Lynch* 
@@ -123,4 +123,4 @@ Lax said earlier that his deck was about not allowing his opponent to actually p
 
 In the second game of their match, it all came down to one tense turn. Lax had managed to deal with all of the major threats that Lynch was able to play. The only thing left on Lynch's side of the table that wasn't a land was a seemingly useless [Rest in Peace](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace). On the final turn of the game, Lynch managed to find a [Helm of Obedience](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Obedience), which would combo with the [Rest in Peace](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace) to completely mill Lax out. When he went for it, Lax used [Æther Vial](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) to slip in a [Flickerwisp](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flickerwisp), resetting the [Rest in Peace](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace) and giving him the breathing room. Lax had a [Sword of Fire and Ice](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Fire+and+Ice) for his [Mirran Crusader](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader), representing approximately a billion damage. Lynch took a swing with his Helm, looking for a creature that would allow him to block, surviving the turn and giving him the chance he needed to get to the [Terminus](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) on the top of his deck. Instead, he found a [Wasteland](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland). Game and match to Lax.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/qfend%20of%20lax.jpg)
+![](https://i.ormos.uk/6a/31/6a31014d7264f0b0be3e2a740d6c908b2035cae9f1b08ae1243ae7f848dcb501.jpg)

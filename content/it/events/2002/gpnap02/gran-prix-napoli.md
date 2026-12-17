@@ -45,7 +45,7 @@ archive_source:
   sha256: 708c96587c3b4f657a9f999f7250df9a8793190d803dd5ce46f7fccbf6bd2b1e
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a981.jpg)Il Gran Prix torna in Italia, dopo la sua ultima apparizione torinese.  
+![](https://i.ormos.uk/d2/de/d2def926cc5f36edd15c6058500215cbb3dda39236b67379c119e69894445143.jpg)Il Gran Prix torna in Italia, dopo la sua ultima apparizione torinese.  
  Quest'anno ad ospitare la manifestazione sarà lo splendido palcoscenico di una della città più belle del mondo, Napoli.  
  Il torneo avrà il suo svolgimento all'interno della Città della Scienza, struttura situata nel ex quartiere industriale di Bagnoli.  
  I giocatori si daranno "battaglia" in uno dei formati più affascinanti ed avvincenti come il Sealed.  

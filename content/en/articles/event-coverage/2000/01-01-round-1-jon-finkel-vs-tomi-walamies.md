@@ -59,7 +59,7 @@ Also happening on Sunday is the long-awaited Finkel-Garfield showdown with the d
 
 Jon Finkel, the long-time (but former) "best player in the history of the game," spent most of Thursday wandering around the tournament sight, watching the gateway, playing a bit, and claiming that he had no deck for the Standard format Masters Series event hat started Thursday night. In the end, he elected to play a controllish blue-black-white Go-mar deck, fairly similar to the one he piloted deep into the Barcelona Masters, but now it includes Finkel's Invitational card, Shadowmage Infiltrator. His first-round opponent was Tomi Walamies, currently second in the Player of the Year race thanks to his second place finish at the most recent PT. Walamies is also playing a control deck that includes "Finkel" but his is only two colors.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a916.jpg)*Jon Finkel*
+![](https://i.ormos.uk/19/75/1975de3bbf80d28df3b2e6805f3adfeeeedb6622d0b26e4e912ab7c974638af4.jpg)*Jon Finkel*
 
 Game 1 was a savage beating. Nightscape Familiar gave Walamies a mana advantage for the entire game and he as able to keep serving with his own Finkel while Repulsing and then Memory Lapsing Jon's. Jon's Spectral Lynx just watching helplessly as Walamies sent his Infiltrator in. A pair of Probes with the kicker then cleared out Finkel's entire hand and Walamies was quickly up a game.
 

@@ -661,7 +661,7 @@ render_recovery:
   - Patriach's Desire
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnice02/a992.jpg"><br><i>Drafting Hatman</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4d/6f/4d6f06b4ec4f776dec056e3b9f6dc5ffc6f873e57b24650e5a05f20de4ac5fc8.jpg"><br><i>Drafting Hatman</i></td></tr></tbody></table>
 
 　ちょうど一年前ほど時を遡ると、中村聡は日本勢の旗手たるポジションに君臨していた。
 

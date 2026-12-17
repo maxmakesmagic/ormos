@@ -277,7 +277,7 @@ For two-thirds of the colors of the Abzan Houses, Andrew and Bobby covered a lot
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathreap%20Ritual)](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathreap%20Ritual)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fecundity)](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity)
+[![](https://i.ormos.uk/d4/8c/d48c10c79a99cbd4e4dcc095baa22bb58e690ee4cb9494e6ae36e60230f5f37c.jpg)](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity)
 
 While individual cards can be exciting to build an engine around, there are some mechanics that draw cards, too. Cycling, typically a one-for-one exchange of a card in hand for one drawn from the library, can be used to our advantage.
 

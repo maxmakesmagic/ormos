@@ -47,7 +47,7 @@ The first few boosters that Gary looked at didn't really give him a chance to sw
 
 He didn't have to at all, though - the booster with nothing was merely an anomaly as his next two picks were Plague Spores and another Tower Drake, and then a very late eighth pick Duskwalker. Gary was suffering from having two people removing black cards from boosters, but his deck was still satisfactory - and he had a potentially nice combo with late picks of Tidal Visionary and Spreading Plague.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/921.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/e7/48/e74815921767303fdd0f27d6c127a0a23c89275c491174deb7f2fcc1f25b7bfb.jpg)*Antoine Ruel*
 
 Of course, the fact that three people in a row were picking similar colors should have meant that they were very well cut off, and Gary should have been rewarded in the second booster by plenty of quality cards.
 
@@ -71,7 +71,7 @@ He was shown the error of his ways immediately as Antoine played a Mountain on h
 
 When he played an Island he had all three colors of land in play. Wise started to attack with a Phyrexian Slayer and held the Metathran Zombie back to block. After sucking up two hits from the Slayer, Ruel Repulsed it before playing Thunderscape Battlemage with kicker to empty Gary's hand of all but two cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/922.jpg)*Gary Wise*
+![](https://i.ormos.uk/75/9d/759dfc31cc7bdc00510f4bffe44e72cc6c2f4d84eeba7bfe1313de3810a8d1f7.jpg)*Gary Wise*
 
 Wise retaliated by Magma Bursting Ruel's two creatures, and playing a Slingshot Goblin. This was perhaps a little aggressive, but Gary had a Yawgmoth's Agenda in hand he could cast on his next turn. However, the board advantage once again swung Ruel's way as he used Plague Spores to destroy the Goblin and the Island. He played a Vicious Kavu, used a second Plague Spores to remove Gary's Mountain and Metathran Zombie, and started to swing with the Kavu.
 

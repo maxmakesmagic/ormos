@@ -80,11 +80,11 @@ This is part two of my interview with Your Move Games owner and perennial pro pl
 
 **Wachter:** What do Dave Humpherys and Darwin Kastle bring to the table? Is there something that each of them is specifically good at?
 
-![](http://www.wizards.com/sideboard/WORLDS2000/images/227.jpg)
+![](https://i.ormos.uk/3b/ef/3bef686b37d968a7d74ab3b0efcb2509b6e242568cb8edc84175e787763209aa.jpg)
 
 **Dougherty:** Kastle is a really good deck tuner. He's probably best in a known environment. If the environment is old and it consists of a set number of known decks, Kastle is the person to break it. He can look at the field of set decks and figure out an unorthodox deck which is playing with janky cards, which just happens to kick the crap out of the three decks that the environment is made out of. If someone comes along with a rogue deck, there's a good chance they'll smash it, but if they're playing one of the known decks, he's going to win. He also has very good mana intuition. He's very good at just sort of figuring out how many sources of each color are necessary by intuition, that sort of thing. 
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/763.jpg)
+![](https://i.ormos.uk/26/9a/269a98285343702e7de91e374a7a1dfa73c6bbf82a366db0b4539da5c108fcfe.jpg)
 
 Humpherys is obviously an amazing player; I would say he's the best of the three of us as far as straight play skill goes. He does a lot of homework. He'll be the one to figure out what's going to be out there in the field, he'll dig up the tournaments in every country and figure out what decks are out there, and give us a good idea of what the competition is. Obviously he's a good deck designer as well, but I don't think he has a specific deck design strength. He's more universally good in deck design, and not concentrated in any one area. 
 
@@ -106,7 +106,7 @@ Humpherys is obviously an amazing player; I would say he's the best of the three
 
 **Wachter:** What goes into wearing a Your Move Games shirt? Is it an honor, or advertising, or both?
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPVAL01/974.jpg"><br><i>The shirt.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cf/22/cf22d8d0ab73e1431bcccb379db9cb2dc4ed46fbabbe0662255addb6ef319be5.jpg"><br><i>The shirt.</i></td></tr></tbody></table>
 
 **Dougherty:** I hope a little bit of both. Clearly there's an advertising element. Anybody can buy a shirt, but the people I give shirts to wear, which is basically the minimal level of sponsorship... the free t-shirt for coming to the event, people who I like. So, I hope that they play with some level of honor and I'm certainly not a big fan of the rampant cheating that goes on in professional events, and I certainly would never sponsor someone who is going to be cheating at an event.
 

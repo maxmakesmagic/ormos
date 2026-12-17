@@ -75,7 +75,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a950.jpg)
+![](https://i.ormos.uk/a2/f1/a2f1277d882acd49f36d4e6f1a02c084bd8c5b499bf655e86ad75c6f10a0918f.jpg)
 
 After a slow start things got pretty exciting this game. With a couple of early creatures that just stayed at bay Scott decided it was time for Centaur Glade. He then played a Chain of Plasma. It went over and over and when both players were empty handed the board was cleared except for lands and Scott's Centaur Glade Drik joked: "No cards in hand and the whole board is empty... except for Centaur Glade? Not a good position to be in."
 

@@ -483,7 +483,7 @@ It is interesting to note that despite many 'the sky is falling' protestations i
 
 Somewhere in the middle rounds last night of the Grand Prix it looked like Geddes Cooper's tournament was just about over. He had only Kabuto Moth that been enhanced to a 2/3 thanks to Otherworldly Journey, Honden of Infinite Rage, and seemingly infinite mana facing off against his opponent's Master Yamabushi, Frost Ogre, and Ember-Fist Zubera. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/geddes_cooper.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Geddes Cooper drew pure gold.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/9f/02/9f0248bda219b065ced5992a900dfab906dbe242fe849547553666a66a43f0b9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Geddes Cooper drew pure gold.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Geddes opponent, who had played Mr. Yamabushi the previous turn, untapped and attacked with everything. Geddes looked over the enemy position and was relieved to see that there were still only five lands on the other side of the table. He slammed a Silverstorm Samurai in the path of the bomb rare and drew a whoop of joy from the onlookers huddled around their table. "You have just played the only good Silverstorm Samurai in the history of Betrayers."
 
@@ -496,7 +496,7 @@ Geddes still had to deal with the Frost Ogre but the top of his deck continued t
 *   **Saturday, April 23: 10:44 am - First Pick**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/chris_rush.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Artist Christopher Rush.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/df/b6/dfb6ce510b9f5aa0f616273b28f46755b07760b225f65fe3063b50f215262ea4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Artist Christopher Rush.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 After some minor travel snags involving connecting flights, Grand Prix Detroit Guest of Honor Christopher Rush arrived safe and sound this morning to sign cards for his adoring fans. The first card he signed this weekend?
 
@@ -508,7 +508,7 @@ A Black Lotus.
 *   **Saturday, April 23: 11:09 am - Pulling Double Duty**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/dutch.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Yes, I said supersquad.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/0c/b2/0cb249d02c2ea5d3f126b0174d16e4f7befe5ba259a863f3e5af1ac55b6b7acf.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Yes, I said supersquad.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Members of the TOGIT/Dutch/EverybodybuttheJapanese Supersquad take a break from playtesting Block Constructed to put their Sealed Decks thought their paces. 
 
@@ -518,7 +518,7 @@ Members of the TOGIT/Dutch/EverybodybuttheJapanese Supersquad take a break from 
 *   **Saturday, April 23: 11:30 am - PEST Control**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/pest.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Toddler not included.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d2/20/d220a83070529b9ce9e96dda11dd0c9f680f7c7bc5b672f122575c81fad36fb8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Toddler not included.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 It is impossible to go to a Professional Event Services tournament without having to navigate a small army of children belonging to the staff, judges, and Mike and Denise Guptil. The PES staff clothes their kids in bright green T-shirts (as modeled by Halley Guptil) that label them as Professional Event Services Toddlers or PEST for short. The T-shirts also advise, "If found wandering please return to PES. Thank You."
 
@@ -527,13 +527,13 @@ It is impossible to go to a Professional Event Services tournament without havin
 *   **Saturday, April 23: 12:02 pm - Feature Match Themes**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/wagner_johnson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bob Wagner vs. Matt Johnson.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/13/3c/133c33c20fe6f73b2156d251c6ac1215e83b55243abf7477c99faf08d5fdc5b9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bob Wagner vs. Matt Johnson.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 When the PES staff chose the features for round two they went with a theme. They chose two of the more…ummmm…errrr…let us call them deliberate players in the field today. Bob Wagner is a veteran of the both the PT and PTQ circuit and has likely gone to time on his matches more often that any player in the game's history. His opponent this round was Matt Johnson. The match concluded within the allotted time with Matt taking it down two games to none.
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/doshi_germar.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Vishu Doshi vs. Richard Germar.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e1/01/e101fd8d6f741ab16aec98522edc5947c21afc544386435e767042109cf86dc2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Vishu Doshi vs. Richard Germar.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 On the other side of the divider Vishu Doshi was squaring off with Richard Germar. Vishu is young player who has been making a name for himself east of the Mississippi the past couple of seasons while also giving Bob's unofficial record a run for the money. Call him Cal Ripkin to Bob's Lou Gehrig. Their match pushed right up against the time limit with Richard pulling it out in the third and final game. 
 
@@ -544,7 +544,7 @@ On the other side of the divider Vishu Doshi was squaring off with Richard Germa
 
 No one seemed to know that Gadiel Szleifer was even in the room. It was actually pretty funny. By shedding what could easily be ten pounds of hair Gadiel's silhouette looked dramatically different. Without that trademark mop sticking out from under the bill of his cap and an almost-preppy polo shirt he barely resembled the surly looking kid who made the Top 8 of Pro Tour Columbus at the start of this PT season. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/gadiel_db1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Gadiel Szleifer sports his new look.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/49/85/4985f9df08bfe73c2fd440ab271d88eb30e4f5d296a5caa9b9404e3006e059a0.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Gadiel Szleifer sports his new look.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 It is always interesting to talk to Pros about their approach to building Sealed Decks since they rarely have to use that skill in their Magic pursuits. Team Sealed is a completely different animal from the individual variety and that is the only time Sealed Deck is used on the Pro Tour. Usually the only time they have to build a Sealed Deck is for a Grand Prix like this one. One would think that PTQ regulars would have a slight experience edge in that arena. 
 
@@ -554,7 +554,7 @@ That is not the case with Gadiel. He has played in countless Sealed Deck qualifi
 
 Gadiel chose to let black removal cards suffice in order to allow him to stick to two colors. He was featuring a couple of slower white cards in his six-hole including Silverstorm Samurai and Kami of the Palace Fields. While these cards will often sit on the bench in draft formats they certainly make the cut for Gadiel in the slower Sealed Deck format. "They're not great but I didn't have any big drops. I would much rather play a bad 6-drop than two 3-drops on turn 6."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/gadiel_db2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Not even these direct damage threats could temp Gadiel to splash red.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c3/a7/c3a7220311bbb2e44e811598cda0ed090189c137a647d0e29df1b6593b2f98e4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Not even these direct damage threats could temp Gadiel to splash red.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 While they might seem like ideal cuts to make to accommodate the two red removal spells, Gadiel disagreed. "I am a big fan of staying two colors. Plus I have three cards in each of my colors that require double colored mana. I'm also not lacking in removal."
 
@@ -646,7 +646,7 @@ It is hard to resist a pairing of two of the more entertaining players on the Pr
 
 "How could you do this to me BDM?!? I told you how bad my deck is!"
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/gerard.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Gerard Fabiano.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f8/64/f864c71bc9c2ec09c2e7bb6cc9d8a42340d87b35bb31793f020fd7cb6d788799.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Gerard Fabiano.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 As the two players shuffled and argued about whether or not Zajdner's deck could actually be as bad a s advertised, Mark looked back over his should and cautioned the spectators. "Hey! If you are going to look at my hand you can't laugh at the cards I draw!" No promises were made but everyone agreed to do their best. 
 
@@ -698,7 +698,7 @@ Gerard looked hurt, "Really?"
 
 "You said we would still be friends."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/zajdner.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mark Zajdner.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/2e/9b/2e9b12ea7c9cf49d1ea1249396e8d689b99ac57bf31d2be23c0d1c53110bcf25.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mark Zajdner.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Gerard announced he was going to draw and also announced that he would be keeping while Mark was still agonizing over his hand -- which had two lands, 4-drop, 7-drop, Hankyu, Commune with Nature, and a Honden. "The hell with it maybe I'll get lucky."
 
@@ -725,7 +725,7 @@ Final result: Gerard Fabiano -2 Mark Zajdner - 1
 *   **Saturday, April 23: 6:29 pm - Round Five Feature Wrap-Up**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/braymore_walls.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nathon Braymore and Gabe Walls.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/12/66/12661d72bdd6c11aadbd12e35548cf639999c218a4793f318f1b08965706c48e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nathon Braymore and Gabe Walls.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Antonino DeRosa and Gabe Walls found themselves in an unexpected situation this weekend. For the first time in as long as either player could remember, neither one of them had the maximum number of byes for a Grand Prix. They each had to start playing in round three and it prompted a friendly wager between the two friends as to who would be the first of the pair to be seated in the feature match area. When both players were paired up against PES mainstays in the fifth round it seemed like a perfect time to feature them both. As an added bonus I would get to see how they tried to settle their wager. 
 
@@ -739,7 +739,7 @@ To add insult to injury Antonino had to play this bad deck starting the third ro
 
 DeRosa is one of the more accomplished Grand Prix players in the world. Although he does not have the gaudy numbers of Alex Shvartsman, Kai Budde, or any of the Japanese GP monsters he has reached the elimination rounds six times. Last year in Kansas City he won a Limited GP but has seen a little dip in his results since then. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/derosa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino DeRosa.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/77/85/77858772de6e7166c7ae5187bea6e209f5125f1843f0e40ab3cf0feba7be2ccc.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino DeRosa.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 DeRosa evened up the game score despite never looking to be in control of the game thanks to Blood Rites, plenty of mana, and ample cannon fodder to get in the way of attacking creatures and launch themselves at Arthurs. For Game 3, Marshall chose to draw and both players seemed fine with their initial seven.
 
@@ -749,7 +749,7 @@ DeRosa sighed as he looked at the expensive cards in his hand and the absence of
 
 Ant equipped his Nagao with Blinding Powder and unattached it and moved it onto his Ronin. He sent both of his nigh invulnerable men into battle. Marshall had a Rend Flesh for the Nagao and took the damage from the Ronin. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/derosa_marshall.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino DeRosa vs. Marshall Arthurs.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d5/4b/d54bfdefe3fcfa80b08bb748dac499983254fe6d3177b8cb3fa94054fc84b11a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino DeRosa vs. Marshall Arthurs.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Marshall seemed to have nothing but lands and he passed his next turn without any action. He used his Waxmane Baku to keep the Ronin at bay on Ant's next turn and DeRosa added a Frost Ogre. Marshall used his Kite and Antonino reminded him of the Land tax rule -- whenever you thin your deck of lands the next card you draw always seems to be more land. Marshall sank a little bit in his chair as this proved to be true. 
 
@@ -762,7 +762,7 @@ He waited to see if there was a Shining Shoal in his future, and when there was 
 *   **Saturday, April 23: 7:47 pm - Round Six: Jeroen Remie vs. Craig Krempels**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/remie_cap.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The Captain was here. The other one.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5b/ec/5bec56d71c8c61a7afa6dc569f5d2fe32ad9bc7e917d4c556f40bdfc3d74d104.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The Captain was here. The other one.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Craig Krempels may be the U.S. National Champion, but could there be a more American player in the room than Jeroen Remie in his Captain America jersey? I think not. The two players are actually working on the same side for the upcoming Pro Tour. Craig is one of the mainstays of the TOGIT team and Jeroen has brought his Dutch squad into the TOGIT fold. In addition to himself, Jeroen has included Julien Nuijten, Kamiel Cornelissen, Ruud Warmenhoven, and Jelger Wiegersma (who was also here playing this weekend) into the supersquad that has formed to tackle the block constructed format for PT Philly. 
 
@@ -778,7 +778,7 @@ Craig added Thief of Hope and Jeroen bragged as he put down Order of the Sacred 
 
 Krempels looked to stabilize with a Ronin Cliffrider and had to take a little bit of a beating as Jeroen bashed across with the green team. He made no play. When Craig sent in the Cliffrider and the Thief, Jeroen used the Miko to save itself. Craig killed the Order with Crushing Pain -- and triggered the Thief. He summoned an Initiate of Blood in his second main phase.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/remie.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jeroen Remie hates math.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/bf/82/bf8213f4aa25418f01e5cd1790bf76bc4b2ef0a4f9c8d45401a9b9b73a9fbb10.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jeroen Remie hates math.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Jeroen sent in the Mass and Craig fell to eight and added Burr Grafter. Craig sent in the Cliffrider and the Thief. Miko saved itself. Before blocks Craig used the Initiate to shoot the Burr Grafter. Jeroen sacrificed it and fell to seven. With only one creature left back to block Jeroen sent in the Gnarled Mass and the Miko showing Strength of Cedars. Jeroen seemed surprised when it resolved and Craig scooped up his cards. He had exactly enough lands in play to kill Krempels.
 
@@ -800,7 +800,7 @@ With the combo of Ronin Cliffrider and Frostwielder in play, the tide shifted in
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/krempels.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Craig Krempels is the US National Champion and semi-pro arm wrestler.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/65/13/65136d254161d3688e17662902baaeb5da920e404977aba3cbff1612eb7f361d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Craig Krempels is the US National Champion and semi-pro arm wrestler.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The two friends punched their fists and wished each other luck for the third game. Jeroen kept his hand on the play but Craig had to throw back a one-lander. Craig took that opportunity to send out a little love, "I would like to give a shout-out to my boys back in Detroit…oh wait."
 
@@ -816,7 +816,7 @@ Jeroen drew and played a topdecked Earthshaker. Craig was stunned and Jeroen loo
 
 Craig made a 3/3 mountainwalker and lost his Cliffrider when Jeroen played a Blademane Baku. The Bruiser got to do three damage. Craig tried to mount a board with Cunning Bandit and Kami of the Waning Moon. Jeroen attacked with his Earthshaker and Craig opted not to block. Jeroen sheepishly showed him the Devouring Rage that added up to exactly the right amount of damage. "I am not too proud to admit that I am a very lucky man."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/gadiel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Did I mention that Gadiel Szleifer got a wicked awesome haircut?</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/40/1c/401c67c448869d131691c2b0def96391733f574433ed84b3280c26786b868a59.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Did I mention that Gadiel Szleifer got a wicked awesome haircut?</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Craig was flabbergasted. In both games that he lost, Jeroen had the exact cards he needed and was able to get in just the right amount of damage with not a point more than was necessary. 
 
@@ -829,7 +829,7 @@ Gadiel was playing one table over and had just made short work of his opponent t
 *   **Saturday, April 23: 8:34 pm - Round Eight: Sam Stein vs. Craig Krempels**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/krempels2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Craig Krempels has seen better days.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b5/d5/b5d582958a19a7a6b8865e52d4224a291b423a5caaed33c83cf20ecf6aee362f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Craig Krempels has seen better days.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Reigning U.S. National Champion Craig Krempels was not having a good day. "Its been rough. My opponents have not played a good card against me yet. Last round my opponent mulliganed on the play and just smashed me."
 
@@ -845,7 +845,7 @@ Krempels summoned a Thief of Hope and it was dispatched with Rend Spirit. Craig 
 
 Dripping-Tongue got his beat on and was joined by Humble Budoka. Craig made a Frostwielder. Sam attacked with both of his slight green men and Frostwielder stepped in the way of the Zubera. Sam let it bounce and played Gutwrencher Oni. Craig knew there was a Unchecked Growth in hand and had to use Torrent of Stone on the Demon during his own turn with his opponent tapped out. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/stein.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sam Stein has a promising future.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5e/8f/5e8fe1cc2d31b8eeb363d841931fe87e6e5843ab3ad1956682b6eb970e45b306.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sam Stein has a promising future.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 When Stein untapped and played Kokushu, the Evening Star Craig threw his hands up in disgust -- and defeat.
 
@@ -867,7 +867,7 @@ Sam Stein had no play and passed the turn. Craig equipped the Cliffrider and sen
 
 Sam put the damage on the stack and then used Shining Shoal to kill the Cliffrider. Craig followed up with Brutal Deceiver. Sam still had no played on his next turn. Craig equipped the Deceiver and Sam tapped it with his Waxmane. He took three from the Bruiser. Brothers Yamizaki joined the party.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpdetr05/norris.jpg">&#10;      </div>&#10;      <div>&#10;        <i>James Norris, no relation to Chuck.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/34/ed/34edc8cebb5d8242fa173f11509680315d24c791d8957701d32ed52b3faa0238.jpg">&#10;      </div>&#10;      <div>&#10;        <i>James Norris, no relation to Chuck.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Burr Grafter allowed Sam to tap the Deceiver and block the Bruiser. He was able to kill it with a boost from Unchecked Growth. Krempels returned the favor with Crushing Pain. Kami of the Waning Moon came down. Sam untapped and did a five point Swallowing Plague on the Deceiver to stay in the game. 
 

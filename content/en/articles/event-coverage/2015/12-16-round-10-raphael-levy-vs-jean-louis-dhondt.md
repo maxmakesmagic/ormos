@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/307.JPG)
+![](https://i.ormos.uk/32/29/322931e1f6f9c651ea6cedf9f74994d46ae64fa656e62599b3b006951dfaceaf.jpg)
 
 Raphael Levy and Jean-Louis D'Hondt sat down for round ten with 8-1 records. Each had lost to Noah Boeken, and only to Noah Boeken (who had yet to lose to anyone). The winner of this match should be able to draw in to the Top 8. The match was surprisingly friendly, with both players teasing each other constantly in French. Levy is running Replenish while D'Hondt is playing a Control Black variant with Mishra's Helix, Phyrexian Processor, and significant artifact mana.
 

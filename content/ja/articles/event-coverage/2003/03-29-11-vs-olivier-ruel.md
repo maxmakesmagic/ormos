@@ -44,7 +44,7 @@ archive_source:
   sha256: f79ee3b35eda3aa6ef75406064e800187e6106dcd3fd37f60ab810efb774379d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkyo03/a935.jpg)*Shinsuke Hayashi in his Round 11*4 敗。ベスト8へ目の無いラインでの試合ではあるが、日本の若年層第一人者の林と世界のRuel兄が対決することとなった。
+![](https://i.ormos.uk/33/14/33148a555f094c596fb305ee532b760be6c1dc777f3b9ffe32ed1a0b976bbfad.jpg)*Shinsuke Hayashi in his Round 11*4 敗。ベスト8へ目の無いラインでの試合ではあるが、日本の若年層第一人者の林と世界のRuel兄が対決することとなった。
 
 **Game 1**
 

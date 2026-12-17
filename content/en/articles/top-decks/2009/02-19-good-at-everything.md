@@ -189,7 +189,7 @@ Speaking of [Glen Elendra Archmage](https://web.archive.org/web/20090219000000/h
 
 [Tarmogoyf](https://web.archive.org/web/20090219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) has somehow gone from being a ubiquitous Extended two-drop to barely played at all. Ellis's deck plays the superb two-drop and ... and .... That's about it. [Tarmogoyf](https://web.archive.org/web/20090219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) is quite good.
 
-![Troll Ascetic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Troll+Ascetic)
+![Troll Ascetic](https://i.ormos.uk/13/dd/13dd451afa5921347af2d3461a243b5c6ab3287bf7335db36348b7b0155eda58.jpg)
 
 [Troll Ascetic](https://web.archive.org/web/20090219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic) is a different story. I have always considered the Ascetic overrated (in particular it is a poor blocker the first turn out), but there is no denying its effectiveness with a good piece of Equipment. Ellis's deck is close to being a legitimate good Equipment deck, and therefore [Troll Ascetic](https://web.archive.org/web/20090219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic) can potentially shine. More specifically, Faeries still looks to be the most popular deck in the format, and Faeries can really only beat [Troll Ascetic](https://web.archive.org/web/20090219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic) by racing. If there is an active [Sword of Fire and Ice](https://web.archive.org/web/20090219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Fire+and+Ice) in the mix .... There isn't even that option.
 

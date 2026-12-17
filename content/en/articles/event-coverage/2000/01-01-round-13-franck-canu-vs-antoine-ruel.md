@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a904.jpg)*Franck Canu vs. Antoine Ruel*
+![](https://i.ormos.uk/20/29/20292dd255470144c2df5ac1c51a3f8e45ed47913b286ceb4b9a625f308ecd65.jpg)*Franck Canu vs. Antoine Ruel*
 
 Franck was the first to make a play with a turn 2 Gaea's Skyfolk. Antoine responded swiftly with Pyre Zombie and Franck was left without another play, leaving mana open for a potential Repulse if Antoine tried to kill the Skyfolk. Antoine chose not to and simply summoned another Zombie during his next turn. Franck was only too happy to use a Fire to dispose of both of them as Antoine didn't have enough mana to sacrifice the Zombie in response.
 
@@ -59,7 +59,7 @@ Antoine tried to return and recast the Zombie but it was met first by Mystic Sna
 
 Franck 1 - Antoine 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a903.jpg)*Franck Canu*
+![](https://i.ormos.uk/69/34/6934897dbcaf858b50f09a2c44f7e513139cbc91a4fa05895a7258222c0fe3de.jpg)*Franck Canu*
 
 This time, the first creature to enter play was one of Antoine's Pyre Zombies when all Franck could do was play lands. Antoine tried for a kicked Skizzik next turn which was countered with Mystic Snake. Antoine played a Phyrexian Rager but Franck simply responded with Fact or Fiction which left Antoine with the unpleasant choice of two Jade Leeches, a Jilt and 2 Land. Antoine split it with the two forests in one pile as Franck was slightly tight on mana; sure enough, Franck took them and during his next main phase played a kicked Kavu Titan.
 
@@ -67,7 +67,7 @@ Antoine simply tossed a Terminate across the table at it and next turn attacked 
 
 Antoine 1 - Franck 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a902.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/cd/6e/cd6eeb9005aa8e8bde54fb8904f2d116d20d98b94c5c9cf69e4f96a80797d723.jpg)*Antoine Ruel*
 
 Franck played first and brought out a Gaea's Skyfolk but didn't look too happy when Antoine made a Nightscape Familiar and sat thinking, looking at his cards for a long time. Franck played a Jungle Barrier to hold off the Familiar and any other potential attackers but this was met by a swift Void from Antoine which also took a Jade Leech and Mystic Snake from Franck's hand.
 

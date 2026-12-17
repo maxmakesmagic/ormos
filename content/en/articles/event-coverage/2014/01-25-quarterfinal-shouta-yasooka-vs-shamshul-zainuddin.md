@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Zainuddin powered out of the gate early with a Satyr Wanderer. Yasooka tried to off it with a [Magma Jet](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet), but Zainuddin kept it around with a timely [Feral Invocation](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/sf_yasooka.jpg)
+![](https://i.ormos.uk/0f/02/0f02ed538a1dd5efea523ff9a2996a20c823125be81cda2310c3c21b33342966.jpg)
 
 *Yasooka contemplates his opponent's growing army*
 
@@ -60,7 +60,7 @@ Zainuddin led things off earl with a [Vaporkin](https://web.archive.org/web/2014
 
 Yasooka used a [Time to Feed](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+to+Feed) on his [Staunch-Hearted Warrior](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staunch-Hearted+Warrior) to take out Zainuddin's Hippocamp, gaining some precious life in the race. Yasooka's Courser kept nibbling away, while Zainuddin went all-out offensive with both his fliers. Zainuddin had a [Nylea's Disciple](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple) to gain a few precious life points, hoarding a [Sea God's Revenge](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+God%27s+Revenge) in his hand for another turn on the premise that Yasooka couldn't break through just yet.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/sf_zainuddin.jpg)
+![](https://i.ormos.uk/1d/9e/1d9ef0e427854a67c1352bdb5d2f354effa593b754f865c90345e7cc0acad236.jpg)
 
 *Zainuddin plots his path to victory*
 

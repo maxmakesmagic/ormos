@@ -44,7 +44,7 @@ archive_source:
   sha256: c3edab62ffd01564af08b03dcb8cb46de1974bae4ae4346cf5c1da55a0c2b121
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/r12fm2_1.jpg)
+![](https://i.ormos.uk/31/87/31878e6b81708e72832e80e66a5fc6d6dcdbda16af89c8e7b86b102f46eef143.jpg)
 
 Thomas Gundersen is the only undefeated player in the tournament and they're playing to decide who wins the table.
 

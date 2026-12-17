@@ -166,7 +166,7 @@ For example, let's say you're playing against a very quick aggressive deck and y
 
 Conversely, if my opponent is a slower, controlling Draft deck I will happily bring in card-advantage spells. [Mind Rot](https://web.archive.org/web/20170713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot), for example, is going to be solid at most points in the game against control and will help fight their resources. More big creatures are something you might want access to if the game is going to be prolonged as well. Counterspells can help push back on the cards they've built their deck around.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Rot)](https://web.archive.org/web/20170713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot)
+[![](https://i.ormos.uk/15/a6/15a6b6097189a8ea85a92c3b3e66333b461f64bb8b3daca0005b3a1d3b396405.jpg)](https://web.archive.org/web/20170713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cancel)](https://web.archive.org/web/20170713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)
 

@@ -257,7 +257,7 @@ Olivier Ruel defeats Santiago Guzzetti 2-1.
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/0d/18/0d183a18e73842ef73ec0d4fcc6ff246a3575929099f87d4b93e8cece6eea555.jpg">&#10;          </div>&#10;          <div>&#10;            <i>American Brett Blackman with Chilean friend Julio Bernabe</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://www.wizards.com/sideboard/images/gpba08/Eat-Your-Heart-Out,-MODO.jpg">&#10;          </div>&#10;          <div>&#10;            <i>We hope that price is in pesos...</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/00/62/006279ebd10db5313ba8c285ab148fc7ae6cf926ab54c9d30bf1cbe9f2d6d0a3.jpg">&#10;          </div>&#10;          <div>&#10;            <i>We hope that price is in pesos...</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/0c/86/0c86c7f12814365e72957f885496c993036aa8b3619572f39ab6d3a215dc4172.jpg">&#10;          </div>&#10;          <div>&#10;            <i>How Sistine...</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
@@ -699,7 +699,7 @@ Julio Bernabe defeats Brett Blackman 2-1.
 
     *by Nate Price*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/1+2+1+1-is.jpg">&#10;        </div>&#10;        <div>&#10;          <i>1+2+1+1 is. . .</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/35/58/35583b50060287c3212bfa02c901acddf59729609e9b703572f8cc28bea2cb42.jpg">&#10;        </div>&#10;        <div>&#10;          <i>1+2+1+1 is. . .</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Felipe Alves was a man on a mission. He came into this event with no byes and sits here just two wins away from a Top 8 finish. Not bad for the man they call Fanfarrão in Brazil. The first hurdle he has to overcome in these final rounds is a man who refuses to be beaten *or* out-nicknamed. Eduardo "Shooter" Borges (fyi, everyone in Brazil has a nickname) was looking to head off Alves and etch his own name on a seat at the final table.
 

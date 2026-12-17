@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/149.jpg)
+![](https://i.ormos.uk/78/2a/782add35de293c47e365ed5da6b043e5ac8fc1516456d5ba682a376e338dfc21.jpg)
 
 In the second round of the first draft, Darwin Kastle faced the young and talented Tom Harle from England. Darwin had a powerful black, blue and red deck, while Tom had a white and green deck with at least one basic land of each type. 
 

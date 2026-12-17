@@ -71,7 +71,7 @@ render_recovery: []
 
 ***Tzu-Ching Kuo**: Silence the Believers and Mana Confluence.* 
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/lee.jpg)
+![](https://i.ormos.uk/a5/c8/a5c832f32db9f08df377fdf1aceabf3d09578fd5b8733fa8907b2a1396c7bdb3.jpg)
 
 ***Shi Tian Lee**: Setassan Tactics. In Limited, especially, it is not even close to a fair **Magic** card. I'm also looking forward to Ajani, but mostly because I want a chance to [Skullcrack](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcrack) when someone tries to ultimate it. [Skullcrack](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcrack), effectively dealing 103 damage!* 
 

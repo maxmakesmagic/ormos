@@ -63,12 +63,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Mark Poole's **[Storm Seeker](https://web.archive.org/web/20040528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Seeker)** from the *Legends* set. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_575_pic1_en.jpg)
+![](https://i.ormos.uk/ca/dc/cadceabb137568d7c1e2ef268707fb856a2e0d50479facc592a5febf89022a0e.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_StormSeeker_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_StormSeeker_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_StormSeeker_800x600.jpg)
 
-![Storm Seeker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Storm+Seeker)
+![Storm Seeker](https://i.ormos.uk/3a/c9/3ac9f0ca8e161ca5e2f6283cd1cd43c993a1818ad2274b4c9738015af3e29723.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20040528000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -289,7 +289,7 @@ Here the other half of Berkowitz's plan became clear. Gabrenja's pick of Kai ind
 
 Ostrovich naturally moves to black for his Clerics, and Romao makes the shift to red.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a872.jpg) **Pack 4:** 
+![](https://i.ormos.uk/cf/db/cfdb1760b7773c35842ea2f77a2d0b5a61085d94af5ecb43e954eec3d806d3bc.jpg) **Pack 4:** 
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Ostrovich</b>&#10;    </td>&#10;    <td>&#10;      <a>Daru Lancer</a>&#10;    </td>&#10;    <td>&#10;      <a>Sandskin</a>&#10;    </td>&#10;    <td>&#10;      <a>Demystify</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Romao</b>&#10;    </td>&#10;    <td>&#10;      <a>Venomspout Brackus</a>&#10;    </td>&#10;    <td>&#10;      <a>Reckless One</a>&#10;    </td>&#10;    <td>&#10;      <a>Discombobulate</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Hron</b>&#10;    </td>&#10;    <td>&#10;      <a>Cover of Darkness</a>&#10;    </td>&#10;    <td>&#10;      <a>Taunting Elf</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Walls</b>&#10;    </td>&#10;    <td>&#10;      <a>Wirewood Pride</a>&#10;    </td>&#10;    <td>&#10;      <a>Charging Slateback</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Gabrenja</b>&#10;    </td>&#10;    <td>&#10;      <a>Symbiotic Elf</a>&#10;    </td>&#10;    <td>&#10;      <a>Mage's Guile</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -337,7 +337,7 @@ Hron needed to be shown his two Vorines to be convinced to take the Murlodont, a
 
 Berkowitz was so busy arguing Walls's and Hron's picks that he didn't have much time to make his decision. Afterwards he was kicking himself for letting the Wall of Deceit get away. Walls emphatically took the White Knight as an answer to Vile Deacon, and forced Hron to cut the Rockshard Elemental.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a871.jpg) **Pack 12:** 
+![](https://i.ormos.uk/79/29/79291332d12dc1951217c89639a5aeee153b76c08da50bd87bd4e25685b14f2e.jpg) **Pack 12:** 
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Walls</b>&#10;    </td>&#10;    <td>&#10;      <a>Daru Stinger</a>&#10;    </td>&#10;    <td>&#10;      <a>Goblin Grappler</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Hron</b>&#10;    </td>&#10;    <td>&#10;      <a>Bane of the Living</a>&#10;    </td>&#10;    <td>&#10;      <a>Hundroog</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Romao</b>&#10;    </td>&#10;    <td>&#10;      <a>Noxious Ghoul</a>&#10;    </td>&#10;    <td>&#10;      <a>Infernal Caretaker</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Ostrovich</b>&#10;    </td>&#10;    <td>&#10;      <a>Daru Mender</a>&#10;    </td>&#10;    <td>&#10;      <a>Wingbeat Warrior</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Gabrenja</b>&#10;    </td>&#10;    <td>&#10;      <a>Mistform Seaswift</a>&#10;    </td>&#10;    <td>&#10;      <a>Hunter Sliver</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Berkowitz</b>&#10;    </td>&#10;    <td>&#10;      <a>Embalmed Brawler</a>&#10;    </td>&#10;    <td>&#10;      <a>Akroma's Devoted</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -54,7 +54,7 @@ Don't worry, I'll let you know if anything exciting happens...
 
 Romão cast [Visions of Beyond](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visions+of+Beyond) unopposed. Both players laid some lands. Some more lands. At seven mana, Romão cast [Call to Mind](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+Mind), which was met with [Mana Leak](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). Romão could pay, but chose not to. Enthralling stuff, right? Wait, here's a highlight reel: Labruna *not laying a land*.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/fm11%20leonardo%20labruna.jpg)
+![](https://i.ormos.uk/e5/34/e534527edb4a183abe326fe6e9a3e5405a7e17be52018566dde0399e1596bb49.jpg)
 
 *Leonardo Labruna*
 
@@ -72,7 +72,7 @@ It had started out slowly, but it ended with fireworks.
 
 Romão 1 - 0 Labruna
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/fm11%20romao%20in%20action.jpg)
+![](https://i.ormos.uk/d0/60/d060c3720ea2809b520d10c730e0520c76bb7ed4e9808e93145804ede41a8e6c.jpg)
 
 *Carlos Romão in action*
 
@@ -88,7 +88,7 @@ Romão landed [Pyromancer Ascension](https://web.archive.org/web/20110918000000/
 
 Romão 1 - 1 Labruna
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/fm11%20ready%20for%20game%203.jpg)
+![](https://i.ormos.uk/23/3c/233c3ccd2532c59e82b28991d8a920bc6f0e2e19aae19d6bf90b1dca256f992f.jpg)
 
 *Ready for Game 3*
 

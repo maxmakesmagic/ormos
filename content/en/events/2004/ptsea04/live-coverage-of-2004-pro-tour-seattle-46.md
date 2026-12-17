@@ -53,7 +53,7 @@ archive_source:
   sha256: 6b3f823e9b6a7c722fc9f5afc101b6820d56fadee2fb824b6565db30107da3bc
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/ptsea04/feat6_1.jpg) Conventional wisdom suggests that to succeed in a Pro Tour event, you need to have the backing of a large team. Usually that team is so big that it tends to be spread out over large regions. Because of the Internet, this usually isn't a problem for large teams to prepare but the Team Rochester format is unique.
+![](https://i.ormos.uk/97/12/97126864edff9bdedeea107e4b26a5da6c3db26784a224b526beee5722c1c22d.jpg) Conventional wisdom suggests that to succeed in a Pro Tour event, you need to have the backing of a large team. Usually that team is so big that it tends to be spread out over large regions. Because of the Internet, this usually isn't a problem for large teams to prepare but the Team Rochester format is unique.
 
 This leads to mercenary teams coming together, either out of old friendships or PT point necessity. Teams made up of players in the same region have an advantage of being close enough so that they can get numerous practice drafts in, and get them in earlier than the day before the event starts. Some Pro Tour teams are fortunate enough to fit into both categories. 
 

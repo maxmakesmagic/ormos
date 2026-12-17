@@ -44,7 +44,7 @@ archive_source:
   sha256: 4df06d00b8fd064de92542bfe5723d551bbcfe246caecc5b680805b486467be0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm142.jpg)
+![](https://i.ormos.uk/e5/b8/e5b8408ef10e5dc52bcc5d52016ed4153b9bd12d429ff485e4625941ba76f96c.jpg)
 
 These two are playing for the Top 8. At thirty-one points they have a good chance of sneaking in. The last time I saw Blech in a Feature Match table he was crushing Jan Doise on the way the Grand Prix Genova title. Today he is fighting for another Top 8.
 
@@ -76,7 +76,7 @@ With a shrug Reinhard played another Tel-Jilad Archers. Adam flashed a sad smile
 
 The crowd groaned. The Spikey tag-team worked their magic on the Skyhunter and Reinhard again had a crowd pleaser with [Plated Slagwurm](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Slagwurm). With this amazing barrage of plays Adam went from leading the game to staring in disbelief at Reinhard's army. Blinding Beam brought him some breathing room but he had to let Reinhard untap without any major plays.
 
-![Plated Slagwurm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plated+Slagwurm)
+![Plated Slagwurm](https://i.ormos.uk/8a/28/8a280ff7c44171ddb5ffabd2c52d88ba2ac3f77f8ed05a58a2cf0b03151812f3.jpg)
 
 The Plated Slagwurm started working its magic. Adam cycled [Pyrite Spellbomb](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) looking but all he got was a chance to play [Skyhunter Patrol](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Patrol) with [Electrostatic Bolt](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt) in hand. Things where quite grim for the Polish player. Again, the Plated Slagwurm attacked. This time eating up Soldier Replica. Reinhard dropped [Stalking Stones](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Stones). Adam laughed.
 

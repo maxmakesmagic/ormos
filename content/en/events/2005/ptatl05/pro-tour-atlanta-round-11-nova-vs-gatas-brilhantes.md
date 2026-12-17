@@ -75,7 +75,7 @@ render_recovery:
 ---
 This is it folks, the best players in the world laying it all on the line for a shot at the Top 4, thousands of dollars and another entry into the **Magic** annals of history riding on the results of you and your two good friends. In this case we have Player of the Year Gabriel Nassif and his cohorts David Rood and Gab Tsang facing off against Pro Tour-Nagoya champion Shu Komuro and teammates Ichiro Shimura and Tomohide Sasagawa. Nassif, Rood and Shimura all have previous Team Limited Top 4s to their names, so there's a lot of experience and star power in this huge elimination match.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/fm11_shimura.jpg"></div><div><i>Gatas Brilhantes' fate lay in the hands of Shimura.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/fa/da/fada761e622adb70fedb409bb1eb65704c44b4a949a52c2b2c42e78ec65e40aa.jpg"></div><div><i>Gatas Brilhantes' fate lay in the hands of Shimura.</i></div></td></tr></tbody></table>
 
 The draft went as expected for both teams, though it looked like the French Canadian connection may have come out ahead in overall deck power. Talking to Mike Turian, who did the draft analysis, he felt the five Hondens that the Japanese team drafted would come up huge here and perhaps give the match a nod in their direction. 
 
@@ -107,7 +107,7 @@ Nassif kept a hand with both Swamps and Plains for Game 3, playing Kitsune Divin
 
 "No Blademaster, No Blademaster!" came the cry from Nassif as he looked to continue his beatdown start. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/fm11_nassif.jpg"></div><div><i>Pondering every move, Nassif hunted for a spot in Sunday's Top 4.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/16/65/1665755b1f303476e83e65e328d55d1eb9f40d8f7620bdd2c14c287eea244120.jpg"></div><div><i>Pondering every move, Nassif hunted for a spot in Sunday's Top 4.</i></div></td></tr></tbody></table>
 
 Cage of Hands was the play instead, but Nassif kept mashing with the rest of his crew looking to put this one in the bag quickly. Shimura had no real plays aside from a Honden of Night's Reach on turn four, but Nassif plucked Ornate Kanazashi right off the top, just in time to cast it and allow him a huge game win and a boost into the Top 4 -- until a second Honden hit the board for Shimura, this time of the Cleansing Fire variety. Uhhhhh oh -- this one could go long again. While all this was happening, David Rood defeated Komuro 2-1 to put Nova up a match.
 

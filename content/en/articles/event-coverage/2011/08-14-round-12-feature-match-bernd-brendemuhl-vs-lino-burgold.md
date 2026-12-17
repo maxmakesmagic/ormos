@@ -54,7 +54,7 @@ Brendemühl summoned [Grim Lavamancer](https://web.archive.org/web/2011081400000
 
 Lino Burgold 0 – 1 Bernd Brendemühl
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/fm12_brendemuehl.jpg"></div>&#10;&#10;			<div><i>Bernd Brendemühl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/b2/14/b214e32e66969fadee4b881cc0960a8516fc82d1adc268a61d7d1f4a80494d13.jpg"></div>&#10;&#10;			<div><i>Bernd Brendemühl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Two
 
@@ -74,7 +74,7 @@ Burgold had [Llanowar Elves](https://web.archive.org/web/20110814000000/https://
 
 Bernd Brendemühl 1 – 1 Lino Burgold
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/fm12_burgold.jpg"></div>&#10;&#10;			<div><i>Lino Burgold</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/94/65/9465c98aed8c799be3d4faf2492ef34504d2b1423717f76208a46dae09d7b48a.jpg"></div>&#10;&#10;			<div><i>Lino Burgold</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Three
 

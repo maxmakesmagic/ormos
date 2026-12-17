@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Rui Oliveira*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/163.jpg)
+![](https://i.ormos.uk/88/82/88828ccbeb8705c65041258dfad040e430efb1949fb1d3d8291f3d01795ff1a7.jpg)
 
 Sometimes even the Pros step into the Twilight Zone. If you don't believe me you can ask David Price. Little did the King of Qualifiers know what he was about to face as he walked to his first Draft. Sitting on the third seat Price had a Portuguese player to his right who is a very young local Constructed player, he had never played Draft before and he could not understand English, his name: Marcio Carvalho. 
 

@@ -95,7 +95,7 @@ render_recovery:
   - Fortify
   occurrences: 83
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/R13_Martin_Osyp.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Quentin Martin and Osyp Lebedowicz appear to be up to no funny business… at the moment.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/17/09/17099cc4ac8d40db224ddc2982ac2c42dd7081e90b5ec9cde865fb78ba4eabe9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Quentin Martin and Osyp Lebedowicz appear to be up to no funny business… at the moment.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Both Quentin Martin and Osyp Lebedowicz are known on the Tour for their tall tales, and both players have found themselves in the final draft of the day with just 3 losses, meaning that 3 wins, or perhaps 2 wins and a draw, will see them into the top eight. I sat down to cover the match to ensure that you heard it exactly how it went down.
 
@@ -137,7 +137,7 @@ Resident Genius.
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R13_Osyp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>'Osyp attempts to use his mental powers…'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/52/b8/52b8cedd28de3a739fa0ae81c2be3a34c3741b2cbe402535f79f2b7c3f3f81d6.jpg">&#10;      </div>&#10;      <div>&#10;        <i>'Osyp attempts to use his mental powers…'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 For the second game, Quentin had a double mulligan on the draw, while Osyp had a pretty strong start, suspending a turn-one Ivory Giant and having a Dreamscape Artist for the second turn. Quentin simply suspended a Riftwing Cloudskate and passed. 
 
@@ -161,7 +161,7 @@ For the third game, Quentin elected to draw first, and both players kept. There 
 
 Osyp played out a Benalish Cavalry to Quentin's Synchronous Sliver, and started beating with the Cavalry and the Peregrine, quickly taking Quentin to 15. Quilled Sliver seemed a pretty good answer to this, when it came online, but for another turn the Englishman was faced with some big attacks. He used Temporal Isolation on Duskrider Peregrine and took just 2, before Osyp suspended Riftmarked Knight. Quentin, meanwhile, went in with his vigilant Slivers and made a Venser's Sliver and a Sidewinder Sliver, suddenly having the sort of nice synergistic board that seems inevitable with his draft strategy for this draft.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R13_Martin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…but Quentin pretty much always looks this confused.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/7f/a8/7fa80f777594e01d0081487b96b70109631668391bbbfdd0e8d5de066fcdb947.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…but Quentin pretty much always looks this confused.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Osyp drew and passed, allowing Quentin to play Screeching Sliver and swing in with everyone - though his Venser's Sliver was hit by a Temporal Isolation. Witch Hunter then came out to play. At the end of turn, Quentin milled Osyp for five.
 

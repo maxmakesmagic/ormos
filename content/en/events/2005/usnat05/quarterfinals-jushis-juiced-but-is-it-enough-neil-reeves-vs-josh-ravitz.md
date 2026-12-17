@@ -75,7 +75,7 @@ render_recovery:
   - Hinder
   occurrences: 54
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/qf_reevesravitz.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ravitz, center, and Reeves faced off with an invite to Worlds on the line.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/22/81/2281d6f526673a9da5c307a9ac660119fdde2f1cee08b3c383b9d6986b515d43.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ravitz, center, and Reeves faced off with an invite to Worlds on the line.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *"I'm like 70-30 preflop. After sideboarding I am like a 60-40 dog. It's like he has two undercards and flops a pair." -- Neil Reeves* 
 
@@ -113,7 +113,7 @@ Neil Condescended an Arc-Slogger and took Josh to one with his next attack. Josh
 
 Josh mulliganed his opening hand but kept the next set of six, which included a first-turn Divining Top. Neil seemed fine with his hand and made the oh-so-surprising play of "Island, go."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/qf_ravitz3.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Very few smiles crossed Ravitz's face on Sunday.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d2/13/d2139e5d1e5c2ac34a03446998c96d546b73dd4db95c0d33fc07596c4ebe2f1c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Very few smiles crossed Ravitz's face on Sunday.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Josh's turn-two play was Wayfarer's Bauble while Neil had the Jushi Apprentice, which could only mean one thing. Josh shrugged and announced, "Upkeep," as he Magma Jetted the Jushi. Neil slumped and tossed the card out of the Feature Match pit to Jeroen Remie. 
 
@@ -139,7 +139,7 @@ There were nothing but lands and Wayfarer's Baubles waiting on top of his deck a
 
 Josh led off with Bauble and Neil had Jushi Apprentice. He picked up the card and gestured with it toward his graveyard.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/qf_reeves.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Reeves interacted with the crowd for much of the match.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1d/cb/1dcb33d819f0ca7874b69073d4020c10782b2f4cb30d9457320f824e7be91145.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Reeves interacted with the crowd for much of the match.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Josh nodded gravely, "Yeah it's gone."
 

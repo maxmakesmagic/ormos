@@ -209,7 +209,7 @@ I'm an ambitious person, but even I wouldn't go that far. (Well, I might.) And f
 
 Yes, [Doomsday](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomsday).
 
-![Doomsday](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doomsday)
+![Doomsday](https://i.ormos.uk/13/b7/13b78f6ca91fa5328fa6e2aba858832c36cd2aea037ce51d0b92bb64aa51c98c.jpg)
 
   
 

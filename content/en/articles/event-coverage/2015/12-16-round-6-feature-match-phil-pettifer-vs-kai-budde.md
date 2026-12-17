@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/154.jpg)
+![](https://i.ormos.uk/8e/e2/8ee286543a025c7c94c9d7b11ee3c86ab0cd354da81cd09890ea1c2e6dff0ba8.jpg)
 
 In the sixth round, Phil Pettifer from the United Kingdom faced former World Champion and Pro Tour Player of the Year, Kai Budde from Germany. The two players were both at 12 points and needed to win to stay in contention for top 64. 
 
@@ -62,7 +62,7 @@ In the second game, it was Pettifer's turn to stall on lands. He failed to draw 
 
 Fortunately, Pettifer drew the third land, and he got out his Alabaster Wall and the Nightwind Glider. But Budde continued the beats by casting a Gerrard's Irregulars, and a Lunge took care of the Glider. After blocking, the German also used his Shock Troops to finish off the Alabaster Wall, and things looked bad for Pettifer. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/153.jpg)
+![](https://i.ormos.uk/b2/d1/b2d1364d0ffd831b0b98af07ef0746e4b536961d3bc6f188be3037c140c0f7d6.jpg)
 
 But the Englishman hung in there, he summoned a Bog Smugglers and then an enormously important Troubled Healer along with an Undertaker. Budde got out his Coastal Hornclaw, attacked once and got Pettifer down to two measly life - but that was it. 
 

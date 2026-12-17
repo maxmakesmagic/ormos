@@ -74,7 +74,7 @@ This is a pretty important round for each of these players. For Roel, a win here
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r14_vanHeeswijk.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Roel van Heeswijk forces a random discard.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2c/ed/2cedef7d61bd8ffb3763f9397fe13455f8e23b71a7bd100778ccbe1ea2e43fee.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Roel van Heeswijk forces a random discard.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Levy won the coin flip, and led off with a fetchland into Nimble Mongoose, flying the flag of the Threshold deck with his very first play. Roel began with a Dark Ritual into Hymn to Tourach, knocking out Force of Will and Swords to Plowshares. Levy had the ideal engine to recover from losing a few cards in the form of Dark Confidant, but this was taken out by Dark Ritual and Vindicate from Roel, who had taken mana burn from his Dark Rituals two turns in a row.
 
@@ -108,7 +108,7 @@ van Heeswijk 1, Levy 1
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r14_levy.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Raphael Levy fights hard, on the cusp of Level 6</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3c/15/3c15dec07362b8d7fb3dd8c758146d27a0257299cd0072a7821d68f68676bffd.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Raphael Levy fights hard, on the cusp of Level 6</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 On the play for the first time, Roel led with Thoughtseize, seeing Polluted Delta, Underground Sea, Dark Confidant, Daze, Brainstorm, and two copies of Threads of Disloyalty. One of the Threads got hit by the sorcery, while Roel, who had used a fetchland on his opener, started the game on 17 life before Levy had even taken a turn.
 

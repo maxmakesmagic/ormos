@@ -85,13 +85,13 @@ Simic experiments are well known for their unique types. Of any group in **Magic
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/arc1225_cardback.jpg)
 
-![Coiling Oracle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coiling+Oracle)
+![Coiling Oracle](https://i.ormos.uk/01/69/01697972ceea82ab2ebf67a089fb9eb5a18ee2d1572c4a95aa900af0d88dc62b.jpg)
 
 **[Legendary Creature — Ooze Mutant](#)**
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/arc1225_cardback.jpg)
 
-![Experiment Kraj](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Experiment+Kraj)
+![Experiment Kraj](https://i.ormos.uk/fc/dd/fcddbbe266e2d266cace6859a5be3103b57148041b0e74b04309f632f00f3f77.jpg)
 
 **[Snow Artifact Creature — Juggernaut](#)**
 

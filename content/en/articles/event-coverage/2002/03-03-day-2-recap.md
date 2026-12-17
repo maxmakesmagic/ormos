@@ -44,7 +44,7 @@ archive_source:
   sha256: 2ccf51aca4cc50f982e9c361fa254636611d64daa485865b11658e3c199cf9be
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a874.jpg)*The Top 8*The Grand Prix came home to Antwerp at Hanger 26 on the bank of the river Schelde, a mere ten minutes away from WotC's European Headquarters. A total of 615 competitors, mainly from Belgium, France, Germany and the Netherlands turned up for another chance to battle it out with the "black" set. Surprisingly, none of the high profile American players chose to make the journey.
+![](https://i.ormos.uk/b5/e3/b5e34ea37e7d691240dbd0e62ab1f187280a0ee5394f516c0d0e3e7c35682f72.jpg)*The Top 8*The Grand Prix came home to Antwerp at Hanger 26 on the bank of the river Schelde, a mere ten minutes away from WotC's European Headquarters. A total of 615 competitors, mainly from Belgium, France, Germany and the Netherlands turned up for another chance to battle it out with the "black" set. Surprisingly, none of the high profile American players chose to make the journey.
 
 There were heartbreaks for some players as Frank Karsten, leading the tournament after round 11 with a perfect record, conceded to a countryman and then slipped to 11-3 and tenth place as the pairings wouldn't allow him to draw in. Johan Kennes looked as though he'd provide the home nation with a representative in the top 8 after a last round victory, only for all the other results to go against him to leave him stranded in ninth place. At least he could console himself with USD 1500 for being the highest placed finisher in the Amateur Division.
 

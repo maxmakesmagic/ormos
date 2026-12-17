@@ -182,7 +182,7 @@ render_recovery:
 
 ### ■　檜垣貴生　(Reanimator 3-2、Turbo Upheaval 4-0-1)
 
-![](http://www.wizards.com/sideboard/images/jpfin02/947.jpg)
+![](https://i.ormos.uk/cb/82/cb8267ec81816f397afccc52cac804773d453edfe008b445ee77b8fbd5b13b69.jpg)
 
 　宇都宮 Best 32、Pro Tour Houston、Boston で連続二日目に進出している檜垣。Team Hato Beam を宇都宮で Best 8 入りしている大磯と共に牽引している。現在練習に使っているのは、皆でお金を出し合って借りているアパート。以前に使っていたお店が無くなってしまったためということだが、その行動力が今回の成績に繋がったのではないだろうか。
 
@@ -193,7 +193,7 @@ render_recovery:
 
 ### ■　加藤一貴　( mk2 Cycling 4-1、mk2 Oath 3-1-1)
 
-![](http://www.wizards.com/sideboard/images/jpfin02/948.jpg)
+![](https://i.ormos.uk/6a/4d/6a4d568f02ad9bfa21341e5aae3e63056d2f767b2da04d56e2242fc713b45a5b.jpg)
 
 　Big Magic 名古屋店を拠点とする加藤。普段は、大塚高太郎、小倉・塩津といった名古屋勢と共に遊んでいる高校一年生。
 
@@ -210,7 +210,7 @@ render_recovery:
 
 ### ■　八朔人平　（ サイカトグ　4-1、サイカトグ 3-0-2（1 ID ））
 
-![](http://www.wizards.com/sideboard/images/jpfin02/938.jpg)　Houston 24位(draco)、Grand Prix 九州　Best 32
+![](https://i.ormos.uk/df/31/df31688327cceb6cc1b1f307300ad96e91bf2c1e3e47b9a7bd2c3eae3b4a3761.jpg)　Houston 24位(draco)、Grand Prix 九州　Best 32
 
 　普段遊んでいるのは、京都の喜久屋書店。八朔のホームページ上で良く登場する北条なおまさ（Pro Tour Chicago 57位）等が調整相手。勿論、Finals の調整もこの店で行われた。
 
@@ -232,7 +232,7 @@ render_recovery:
 
 ### ■　小栗文明 ( 信下白緑 5-0 、信下マルカ 2-1-2 )
 
-![](http://www.wizards.com/sideboard/images/jpfin02/945.jpg)　今回がメジャー大会で初のベスト 8 。普段は、FireBall 大垣店で遊んでいる小栗は、信下順と微妙な繋がりを持っているらしい。聞くと今回使用したデッキは二つとも信下の調整色が入っているらしいが、ひょっとするとこれはいつもの
+![](https://i.ormos.uk/5c/c3/5cc3f391e51086c0158e77f5ca768f23d5dc6f8222cd23b3d844a1c4712c67bc.jpg)　今回がメジャー大会で初のベスト 8 。普段は、FireBall 大垣店で遊んでいる小栗は、信下順と微妙な繋がりを持っているらしい。聞くと今回使用したデッキは二つとも信下の調整色が入っているらしいが、ひょっとするとこれはいつもの
 
 　「本人がそう言えと」
 
@@ -242,7 +242,7 @@ render_recovery:
 
 ### ■　中村修平　（黒コン 3-2、サイカトグ 4-0-1）
 
-![](http://www.wizards.com/sideboard/images/jpfin02/944.jpg)
+![](https://i.ormos.uk/17/0b/170b2c12422155b2a7c403a304be543df97d17d72e66aee0f31ad9608ff132c1.jpg)
 
 　Grand Prix 宇都宮で準優勝。Grand Prix 名古屋を S.S.D で準優勝、Grand Prix 福岡 でベスト 8。森田雅彦とシルバーコレクター戦線デッドヒート中なのが中村修平。
 
@@ -261,7 +261,7 @@ render_recovery:
 
 ### ■　西村徳仁　（ Cycling 4-1、青緑 3-2 ）
 
-![](http://www.wizards.com/sideboard/images/jpfin02/939.jpg)
+![](https://i.ormos.uk/a5/57/a55707dce47927d317a7fe5b40b5437a268c879e342ac925fc3a4c7b73d962dc.jpg)
 
 　レベッカ杯二位に入っている西村は現在高校三年生。大阪のチーム、バクライ所属。バクライは高校選手権三位の広沢や、昨年優勝高の内田などが所属している若手で構成された強豪チーム。詳しくチェックしている人なら覚えがあるんじゃないでしょうか。
 
@@ -271,7 +271,7 @@ render_recovery:
 
 ### ■　野道英穀（ サイカトグ 4-1、サイカトグ 3-0-2 ）
 
-![](http://www.wizards.com/sideboard/images/jpfin02/941.jpg)　最近は忙しくてあまりマジックを出来てなかったんですよ。実はオンスロートもあんまり持ってません。こんな正直な感想を語ってくれた野道。大阪予選を通過したレシピも岡山の友達から貰ったらしい。
+![](https://i.ormos.uk/4e/6e/4e6e21146276c352a96e2ba94d18d760666ab8f9206a93a258e0ae7b155bd862.jpg)　最近は忙しくてあまりマジックを出来てなかったんですよ。実はオンスロートもあんまり持ってません。こんな正直な感想を語ってくれた野道。大阪予選を通過したレシピも岡山の友達から貰ったらしい。
 
 　勝因は何だったの？
 
@@ -290,7 +290,7 @@ render_recovery:
 
 ### ■　浅原晃　（ みのむしぶらりんしゃん ver 5 2-1-2、サイカトグ 4-0-1）
 
-![](http://www.wizards.com/sideboard/images/jpfin02/942.jpg)　「みのむしぶらりんしゃん」の由来は、かまいたちの夜２に出てくる童歌。  
+![](https://i.ormos.uk/24/ef/24efcf31c46fd860cc1328b7bee0f4e1cb2630e052beaac6e083fda2dd0fc37d.jpg)　「みのむしぶらりんしゃん」の由来は、かまいたちの夜２に出てくる童歌。  
  　ここでその遍歴を。
 
 　ver.1　世界選手権で三津家が使用した4cB。

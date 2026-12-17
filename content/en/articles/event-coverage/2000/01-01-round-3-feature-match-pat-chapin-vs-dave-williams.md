@@ -44,7 +44,7 @@ archive_source:
   sha256: e76ac9714e17a00a8f012c11f197250df038a13d3c14966388825db64e7307e7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/911.jpg)*Pat Chapin vs. Dave Williams*
+![](https://i.ormos.uk/5a/fa/5afa5d19d59f5b8c2016fc62d7d419cedc036fd42a713d797aa0512e39f760d8.jpg)*Pat Chapin vs. Dave Williams*
 
 Chapin's recent return to Magic was widely celebrated by the players on the Tour. The flamboyant player had taken a break from the game for over a year, and returned in 2000 for Pro Tour New York. Known for his creative deckbuilding, Pat's deck for this Pro-Tour was a bit more reserved. His 3-color Crosis Control deck (dubbed 'Lake Drain 2001) was played by fellow Michagan Player Eric 'edt' Taylor. His opponent, Dave Williams, was playing a Black/Red control deck, splashing Green to power the Thunderscape Battlemage's destroy enchantment ability.
 
@@ -56,7 +56,7 @@ Williams waited out the Agenda, and soon Pat's graveyard was mostly empty, left 
 
 Williams finally makes his move with a Thunderscape Battlemage with Kicker for discard (pointedly not killing the Agenda) and a Bog Down with Kicker, leaving Pat with only a single card in hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/910.jpg)*Dave Williams*
+![](https://i.ormos.uk/9a/c0/9ac018a8bd8db6984195a64912205733934de90cc24c141b981955ad40b6d2eb.jpg)*Dave Williams*
 
 Pat draws a Crosis and laid it on the table, but Williams attacked with a Battlemage, bluffing a Ghitu Fire. Knowing he would die if Williams has the Ghitu Fire, Pat blocks with Crosis, and Williams Flametongue Kavu'd the Crosis to kill it. Pat needs something to get out of this situation.
 
@@ -70,7 +70,7 @@ Williams *triple* mulliganed before finally settling on a 1 land hand.
 
 On turn three, Williams played his next land (a second Mountain), and followed it up in the next two turns with another Mountain, and then a Swamp. Chapin had been developing his own mana, but had yet to cast a spell. With the first swamp, Williams attempted to Addle, but was Undermined. He then followed up with a Blazing Specter, which was also Undermined, and finally on the next turn, cast Bog Down. In response, Chapin played Fact or Fiction and chose two Yawgmoth's Agenda over Urza's Rage and two land.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/909.jpg)*Pat Chapin*
+![](https://i.ormos.uk/8c/3c/8c3c616114626405c47c0acddb00d243042ec76a7eb9abf73b2535bdfd60c788.jpg)*Pat Chapin*
 
 Chapin went hunting with a Void for five, getting none of Dave's cards, but then lost two of his own cards to Dave's Thunderscape Battlemage. Chapin dropped the Agenda to recover from the discard, and Williams peeled Skizzik off the top of the deck, attacking to bring Chapin to 13.
 

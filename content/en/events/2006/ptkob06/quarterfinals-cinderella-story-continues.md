@@ -95,7 +95,7 @@ render_recovery:
 ---
 Jan-Moritz Merkel, having made the Top 8 of his very first Pro Tour, squares off against Japan's own Tomoharu Saito. Merkel's draft had wandered around a bit after his first-pick Call of the Herd, but he settled into a strong green-blue deck on the back of some great late picks - Mystic Snake, Fathom Seer, and his second Errant Ephemeron.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/qf_saitomerkel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Speak no evil, hear no evil.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e3/1c/e31cf5b8b6d3e629db42ee35ca4ee0cf2e1a7ad3642b68ce0fb76fac517e7e56.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Speak no evil, hear no evil.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Saito, meanwhile, went for the consistency of mono-black with Tendrils of Corruption and Bad Moon, but he had to include some apparent filler like Magus of the Mirror and Drudge Reavers to do it.
 
@@ -153,7 +153,7 @@ Saito activated the Totem and attacked with it, the Magus, the Syphon-Mage, and 
 
 Merkel 1 - Saito 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/qf_saito.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Saito was looking for back-to-back PT wins.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/29/1a/291a1a7ffddbf441b8b675b6cf2b68e1667d634e530878ec8a4b0329e3346a13.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Saito was looking for back-to-back PT wins.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 3
 
@@ -215,7 +215,7 @@ Saito kept seven on the play, but Merkel shook his head. "Mully-gan," he said un
 
 A judge informed Saito that both of the other Japanese players had lost, and Saito slapped his face and exclaimed in Japanese. The judge translated for me: "No, no, I am the last! I must win!"
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/qf_merkel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Was the pressure getting to Jan-Moritz?</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/02/4d/024ddd7800e0c8f7a686b7e7328780a2195576bd67ad40cae35da2638eac4450.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Was the pressure getting to Jan-Moritz?</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 If the pace of play had been fast before, now it was frenetic. Merkel suspended an Errant Ephemeron and Saito laid a Trespasser il-Vec before I could catch up. Merkel answered with Prodigal Sorcerer - seems okay.
 

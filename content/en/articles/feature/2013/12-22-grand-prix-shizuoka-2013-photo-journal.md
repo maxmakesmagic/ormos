@@ -134,7 +134,7 @@ With the fever of Grand Prix Kyoto still lingering, 1784 players have gathered f
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpshi13/d1_kaizyou11.jpg)
+![](https://i.ormos.uk/3e/38/3e38bf0b694937e0a8b3e0171e2fc8146b337a30deffb2b0ac6356daa523ed7b.jpg)
 
   
 *Inside the event hall, many shadow-art cards are on display.* 
@@ -182,7 +182,7 @@ With the fever of Grand Prix Kyoto still lingering, 1784 players have gathered f
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpshi13/d1_kaizyou17.jpg)
+![](https://i.ormos.uk/7f/d5/7fd5e3665d5aad2125cace279843b9d970ccca2442e61ca39e5af9357ba9dde5.jpg)
 
   
 *Because it is Christmas time a present has been prepared: an uncut foil sheet of *Theros* rares! Out of everyone in attendance, one lucky winner will walk away with it.* 
@@ -190,7 +190,7 @@ With the fever of Grand Prix Kyoto still lingering, 1784 players have gathered f
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpshi13/d1_kaizyou18.jpg)
+![](https://i.ormos.uk/81/dc/81dc3e14105924a7f7c8410926f494b680dc8af333ac27564f888d5c8e90834a.jpg)
 
   
 *Further, a 20 year anniversary cake has been prepared. It will be cut up and distributed to hungry players.* 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Gary Krakower*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/SMgabevans2.jpg)
+![](https://i.ormos.uk/70/7c/707cf5647d3d558dde29f13dc5e5e3b01e5bfd03ae11c0f7f1af1dab2512c6e9.jpg)
 
 This match was a contrast in style in just about every way. Murray "The Mauler" Evans is a 13 year old who may weigh 80 pounds while soaking wet. He played a fairly aggressive Stompy-type deck which featured 4 Blastoderms in the main deck.
 
@@ -56,7 +56,7 @@ The only thing these two competitors shared were intimidating nicknames. Given t
 
 GAME 1:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/SMmauler.jpg)
+![](https://i.ormos.uk/e4/29/e429aff704f7c1dcd3a019c1feaa54d22e4cee7709cc78695acfc72b84987209.jpg)
 
 This game showed the speed of Stompy and the power of Gaea's Cradle. Evans dropped a turn 2 Troll. The turn 3 Rancor was countered but Evans dropped the Cradle and was prepared to go off next turn - Cradle-style. Turn 4 featured a Wild Dogs that stuck, an Elvish Lyrist which was countered and then a Tangle Wire hit the table. Though Gab played another land or two, the game was over as he was locked under the Tangle Wire.
 
@@ -86,7 +86,7 @@ While statistics were on Gab's side, luck was not. Turn 4 Splinter. Gab continue
 
 GAME 5:
 
-T![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/SMevansbeats.jpg)his game decided who would go to the finals and who would continue to try to compete for a spot on the team. Evans mulliganed and got off to a fairly slow start with a turn 1 Elf and a turn 2 Treetop Village. Gab played a turn 3 Masticore, and it looked all but over for Evans. Evans played a turn 4 Elf which the Masticore enjoyed as an appetizer and Gab countered a turn 5 Blastoderm. All along the Masticore was hitting Evans for 4 points a turn.
+T![](https://i.ormos.uk/db/14/db141a3528c83abb728be182a6971bc3c07518dc02e1972742769fb2d6ff58d9.jpg)his game decided who would go to the finals and who would continue to try to compete for a spot on the team. Evans mulliganed and got off to a fairly slow start with a turn 1 Elf and a turn 2 Treetop Village. Gab played a turn 3 Masticore, and it looked all but over for Evans. Evans played a turn 4 Elf which the Masticore enjoyed as an appetizer and Gab countered a turn 5 Blastoderm. All along the Masticore was hitting Evans for 4 points a turn.
 
 Gab was Masticore-locked, but he still had two cards in hand and good mana. He had 4 turns to draw an extra counterspell for any potential single threat. One of the two cards was a Seal of Removal which if played could have provided protection for the Masticore if needed. Gab elected not to play it and unfortunately while the math was on his side, the luck once again turned its back on Gab. Evans played his single Splinter and eliminated the Masticore's threat.
 

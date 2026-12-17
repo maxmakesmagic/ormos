@@ -509,7 +509,7 @@ render_recovery:
   - Demolish
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a519.jpg)　ついに夢は現実となる。  
+![](https://i.ormos.uk/af/8c/af8ce7254ddb7aaa4d6ec99889bd0123cee3bbb164c91aad031819bbf0e1bffb.jpg)　ついに夢は現実となる。  
  　今年は日本にとって最も偉大な一年となった。Pro Tour では藤田剛史に続く三人の Top 8 プレイヤー（鹿島・大礒・池田）が誕生し、Venice では P.S.2（黒田・森・森田） がマスターズ優勝を成し遂げた。また、大礒が Pro Tour 準優勝を引っ提げ Rookie of the Year を獲得。これまでの苦戦が嘘のような大ブレイクだ。
 
 　そして、2003年08月10日。初めての日本人が世界選手権最終日に登場する。
@@ -605,7 +605,7 @@ render_recovery:
 
 　否。せっかく《最後の儀式/Last Rites》を異界より入手した Kroger だが、幾ら世界選手権 Best 8 の彼であっても 2 マナじゃ《最後の儀式/Last Rites》は使えない。
 
-![](http://www.wizards.com/sideboard/images/worlds03/a532.jpg)　この悲劇は数ターンに渡り続いてしまい...
+![](https://i.ormos.uk/50/6f/506f629e725666576d0b88170bec1a127eb4b10a63b73468192ad093a1c9f1b2.jpg)　この悲劇は数ターンに渡り続いてしまい...
 
 　最後まで Kroger がこの呪文を使用する事は無かった。
 
@@ -645,7 +645,7 @@ render_recovery:
 
 　Kroger も必死に《縫合/Stitch Together》で《共生のワーム/Symbiotic Wurm》を指定するが、勿論尋は《クローサ流再利用/Krosan Reclamation》を使用する。対象は《共生のワーム/Symbiotic Wurm》と《幻影のニショーバ/Phantom Nishoba》の二枚。
 
-![](http://www.wizards.com/sideboard/images/worlds03/a531.jpg)
+![](https://i.ormos.uk/cc/c1/ccc144f2b3a6c15f4175b67e57137e59fdc92bdd1ac2e62d95cab384593bd70f.jpg)
 
 　そこまでは Kroger も計算済みだ。《クローサ流再利用/Krosan Reclamation》の解決前、まだフラッシュバックが出来ない時を狙って《宿命のネクロマンサー/Doomed Necromancer》を起動する。祈りを受けたワームが冥界から復活に向け動き出す。
 

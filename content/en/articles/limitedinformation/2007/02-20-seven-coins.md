@@ -488,7 +488,7 @@ After de-sideboarding, of course.
 
 There are at least two players playing a game at any given time, but I'll bet you like one more than the other. That's okay - you really should be hoping you triumph over the opponent. The problem, and it's a small issue really, is that your opponent is doing his or her very best to stop you. Focusing on yourself seems less relevant when there's a crazed planeswalker summoning Heroes and Pegasi to beat you down. Maybe give that opposing wizard some attention?
 
-![well_laid_plans](http://www.wizards.com/magic/images/cardart/IN/well_laid_plans.jpg)
+![well_laid_plans](https://i.ormos.uk/90/a8/90a8a52afc0e31d68df5701668aa24077d1871282cf4382c8d757144eb26d960.jpg)
 
 People like to focus on their own plans. To be more precise, people like to make plans and then focus on them to the exclusion of all else. In an interactive card game, with hidden information no less, that's not the ticket to success. Your opponent provides scads of information to the observant player, including but not limited to: what they draw and how they're going to try to kill you. To tell the truth, I'm not a fan of plans in general. It's so rare they take into account what the other person is doing. For example, my G/U draft deck may have the scheme of "play guys and attacking." That sounds nice and reasonable except for the times my opponent interferes, which is all the time. The strategy of "win" usually turns more specific when faced with opponent opposition.
 

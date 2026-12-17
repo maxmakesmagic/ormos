@@ -192,7 +192,7 @@ My one great failing of *Gatecrash*, by the way, is that I forgot to make an Ooz
 
 This card started as a repeat of [Pillory of the Sleepless](https://web.archive.org/web/20130128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillory+of+the+Sleepless) from *Guildpact*.
 
-![Pillory of the Sleepless](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pillory+of+the+Sleepless)
+![Pillory of the Sleepless](https://i.ormos.uk/23/51/235162930be3f05838b8d12fb31af262fb57c7da86f36277880347d02bbc07a6.jpg)
 
  
 

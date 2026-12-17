@@ -44,7 +44,7 @@ archive_source:
   sha256: 0e5eddf8d2fea42cf4a053107bb1e513bd7ac7b53e9b613c7e6f35af90b798db
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a828.jpg)*Car Acrobatic Team vs. Monkey Dog*
+![](https://i.ormos.uk/5e/bd/5ebd845ac5c492de8f431ddbd1519779d4e606fa13ff592899cfe2e1560c5eff.jpg)*Car Acrobatic Team vs. Monkey Dog*
 
 With just three rounds left in the Swiss, the pressure was really starting to build at Pro Tour New York. The Car Acrobatic Team - which finished second last year - was right in the thick of things and undefeated on the day. Monkey Dog was also 2-0 and with all the Grudge Matches being won by Neutral Ground, is it any surprise that Brian David-Marshall's team is the store-owner threatening to make day 3, and not Rob Dougherty's?
 
@@ -56,7 +56,7 @@ David-Marshall opened an insane pack in Planeshift and I'm not sure anyone has e
 
 In the end, Forsythe wound up with a nice Red-Black-white deck. He's even got a pair of Dega Disciples, which can be quite naughty when you have access to all three of those colors. He drafted a pair of Phyrexian Bloodstocks, but only got one Aurora Griffin to combo with them (and has the only white creatures in his matchup) so he left them on the sideline. His opponent is David-Marshall, who likes to stick as close to two colors as possible and pulled it off this draft. However, BDM's 2-color aggro deck has very little removal and he could be in trouble in Forsythe draws Blazing Specter or Nightscape Master.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a829.jpg)*Car Acrobatic Team*
+![](https://i.ormos.uk/54/50/54501bbd84337490b472bbc81f1826341adeada006d8b34abd159f6268a3ef63.jpg)*Car Acrobatic Team*
 
 Cuneo has 5-color green with multiple Battlemages and a solid aggressive green creature set. He wound up with very few spells (not counting mana fixers) and his deck is basically "monsters plus a Consume Strength." He'll take on Brook North, who managed to survive into Apocalypse with only an Armadillo Cloak as a good card that wasn't blue or white. He thought about splashing black, drafted a Vindicate, but then got Suffocating Blast so he went red. He wound up with two Blasts and a Razorfin Hunter.
 
@@ -68,7 +68,7 @@ Kesselman got all tricky when Johnson played an early Probe with kicker in their
 
 The amazing Planeshift pack that still had the players buzzing during deck construction played itself out during the David-Marshall/Forsythe match. Forsythe was looking good early thanks to Flametongue Kavu, but BDM destroyed him with Tahngarth and got a game win for Monkey Dog.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a830.jpg)*Monkey Dog*
+![](https://i.ormos.uk/2e/a1/2ea1d773da8aff244612e73ecfac311c4f41e6a61faaa34965d7a48daaac58c9.jpg)*Monkey Dog*
 
 Johnson and Kesselman played a real game in their second try. Johnson played a Volcano Imp and played Ordered Migration for 3. Kesselman attacked back on the ground as hard as he could. The race was tight, especially when Kesselman played Vodalian Serpent with kicker, but Johnson had just enough chump blockers to survive Kesselman's last attack phase and the Acrobats took a one match lead.
 

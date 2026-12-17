@@ -100,7 +100,7 @@ Good night from a snowy Renton, Washington!
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/sss14/day2a) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -111,7 +111,7 @@ Good night from a snowy Renton, Washington!
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
 
@@ -121,7 +121,7 @@ Good night from a snowy Renton, Washington!
 
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></td><td></td><td> Streaming video coverage of the Super Sunday Series provided by Marshall Sutcliffe, Pro Tour Hall of Famer Randy Buehler, Rashad Miller, and Garth Avery. For a complete playlist of all the matches, visit <a href="https://www.youtube.com/playlist?list=PLXvWVmmqyaqjXj_C0cDsqMoB-xavDKi1t">ggslive's YouTube page</a>. </td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></td><td></td><td> Streaming video coverage of the Super Sunday Series provided by Marshall Sutcliffe, Pro Tour Hall of Famer Randy Buehler, Rashad Miller, and Garth Avery. For a complete playlist of all the matches, visit <a href="https://www.youtube.com/playlist?list=PLXvWVmmqyaqjXj_C0cDsqMoB-xavDKi1t">ggslive's YouTube page</a>. </td></tr></tbody></table>
 
   
   

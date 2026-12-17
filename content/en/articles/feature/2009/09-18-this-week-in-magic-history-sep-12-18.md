@@ -63,7 +63,7 @@ render_recovery: []
 ---
 ### September 12-14, 2003: Brockafellars Blast Boston!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/772.jpg)
+![](https://i.ormos.uk/0a/b8/0ab82f942f722cde9876baf5df7ff598bfd0c7f3efb2dabdbef7cd4f8bccafeb.jpg)
 
 On this week six years ago, The Brockafellars became the 2003 Pro Tour–Boston champions! Armed only with their inborn talents and vast experience in Limited they edged out the Sealed deck portion with a 4-2 perfomance. Round seven was their first-ever Onslaught Block Team Rochester, but when you're William Jensen, Brock Parker and Matt Linde, though, you can get away with forgoing practice drafts.
 

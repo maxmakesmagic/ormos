@@ -76,7 +76,7 @@ No. Between applying damage and sending creatures to the graveyard, the only leg
 
 Yes. As soon as [Halls of Mist](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halls+of+Mist) leaves play, its effect ends. 
 
-![Mana Vault](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Vault)
+![Mana Vault](https://i.ormos.uk/e7/56/e756a7a449b459e2cd352636bf1b0ff04d334afc934871fb880e9a11c1dc45ee.jpg)
 
  
 
@@ -90,7 +90,7 @@ Yes, he takes 1 damage. You can't end your upkeep with an untapped [Mana Vault](
 
 Yes. Once a creature is blocked, it stays blocked. Giving the attacker an evasion ability after blocking is declared has no effect. 
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Nevinyrral's Disk" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nevinyrral%27s+Disk"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Thrull Retainer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thrull+Retainer"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Nevinyrral's Disk" src="https://i.ormos.uk/91/99/9199a1fb5658a27fb3dc8880d771cebe5ede3932a0573a576c6df42b6594acf7.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Thrull Retainer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thrull+Retainer"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 5\. When [Nevinyrral's Disk](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk) (destroys all creatures, enchantments, and artifacts) is activated, can a creature be regenerated with [Thrull Retainer](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrull+Retainer) (sacrifice [Thrull Retainer](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrull+Retainer) to regenerate the creature it enchants)? 
 
@@ -104,13 +104,13 @@ No, The creature and the Retainer go to the graveyard simultaneously, and you ca
 
 Yes. Untapping a creature does not remove it from the combat or prevent it from dealing damage unless the card says so.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Ashes to Ashes" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ashes+to+Ashes"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Armor Thrull" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Armor+Thrull"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Ashes to Ashes" src="https://i.ormos.uk/9e/2b/9e2bfe8e46fd133f1ba4ab6ea79f75cea07ff1fad2dd362c19fb51aece61755c.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Armor Thrull" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Armor+Thrull"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 7\. A player casts [Ashes to Ashes](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashes+to+Ashes), targeting an opponent's creature and his own [Armor Thrull](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armor+Thrull). He then sacrifices the Thrull in response to give a +1/+2 bonus to one of his creatures. Does the spell still work? 
 
 Yes. As long as at least one target reamins, the spell still resolves successfully. If both targets are gone, it will fizzle. Note that the player still takes 5 damage. 
 
-![Pestilence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pestilence)
+![Pestilence](https://i.ormos.uk/a6/7d/a67d79bfcbf5377eb5cd3877dfdfc65ca78640cab8859ac2c6ae7491484b4aad.jpg)
 
  
 
@@ -124,7 +124,7 @@ No. Once the player has said "done" he can't do anything else during his turn un
 
 Player A. Banding among blockers is only checked for when damage is assigned, not when blocking is declared. 
 
-![Mishra's Factory](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s+Factory)
+![Mishra's Factory](https://i.ormos.uk/02/83/0283b1535c3f80b3e678e02095e0d8b381528ac0ab380e2a72fbebaf3d988d98.jpg)
 
  
 
@@ -140,7 +140,7 @@ No. Converting the Factory to an Assembly Worker is a fast effect, so it's illeg
 
 Yes. Both players can look through the "removed from game" pile at any time. 
 
-![Ray of Command](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ray+of+Command)
+![Ray of Command](https://i.ormos.uk/e5/bb/e5bbb7e18143ee7cdf0debd74b1c09fd29aba412190ebf66921ec2cf6c418314.jpg)
 
  
 
@@ -148,7 +148,7 @@ Yes. Both players can look through the "removed from game" pile at any time.
 
 No. [Ray of Command](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Command) only allows the creature to ignore summoning sickness. It doesn't let you attack on your opponent's turn, let a wall attack, or allow you to break any other rule. 
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Fireball" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fireball"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Power Sink" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Power+Sink"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Fireball" src="https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Power Sink" src="https://i.ormos.uk/21/49/2149eadf6fa0b668628956095e437b5a2b6208886a1b1bacc0a88c862b215f87.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 13\. Player A casts [Fireball](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball). Player B interrupts with [Power Sink](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Sink). Player A pays enough mana to satisfy [Power Sink](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Sink). Player B interrupts the same [Fireball](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) with a second [Power Sink](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Sink). Is this legal?
 

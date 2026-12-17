@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Kev Walker's **Grim Poppet** from the *Shadowmoor* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1567_pic1_en.jpg)
+![](https://i.ormos.uk/cf/89/cf89ef145c539a86adccc6ec1529afee77dd0b09430fb77f519b55794a9d0e76.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GrimPoppet_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GrimPoppet_1024x768.jpg)  

@@ -44,7 +44,7 @@ archive_source:
   sha256: 4f55309c20b02ce2b58d7e7709aa8c227ca33b1f01099e6a7a10df1f7602106f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a715.jpg)
+![](https://i.ormos.uk/e4/9e/e49e5076efc6970bd03601af1da78b0ee958d603dc2db37eba48c298601e7d5e.jpg)
 
 Without a doubt, Kai Budde is "the man". In the past Pro Tour season, he has won another two Pro Tours to bring his total to five. He has made Magic players around the world ask "Finkel who?" as he tears through tournament after tournament, showing the world that there are two levels of play skill: Kai, and everyone else. So, when Kai made it to the Top 8 yesterday, the general consensus was that he was by far the odds on favorite to leave Nice with the championship yet again. Besides being the undisputed best player in the world, he has also never lost on a Pro Tour Sunday. Would the streak be broken, or would Kai have to figure out how to make more space in his trophy case?
 

@@ -382,7 +382,7 @@ The most obvious way to take Rebels Unite is simply to make a better, tighter Re
 
 Anyway, assuming you want to depart from the traditional Rebel view, here are a few additional ideas from which to leap...
 
-![Calciderm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Calciderm)
+![Calciderm](https://i.ormos.uk/45/31/4531366acbcfde0f6b271de8d897c0269dcf7864dbef5366540cf714a34c77d2.jpg)
 
 *Rebel-Light, Heavy White*: There is a reason that White Weenie is the longest-standing archetype in **Magic**. You may find yourself more attracted to the idea of quick, aggressive white creatures than Rebels, and if so you can easily add more Knights and more [Blade of the Sixth Pride](https://web.archive.org/web/20070514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+of+the+Sixth+Pride) to go along with your [Savannah Lions](https://web.archive.org/web/20070514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions), [Leonin Skyhunter](https://web.archive.org/web/20070514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter), [Calciderm](https://web.archive.org/web/20070514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm), and the like. It would be interesting to either keep a splash of Rebels via [Amrou Scout](https://web.archive.org/web/20070514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Scout), a splash of black, or both, to see what happens, but you can forge Rebels Unite into a straightforward weenie rush deck.
 

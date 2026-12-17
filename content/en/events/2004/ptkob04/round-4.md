@@ -74,7 +74,7 @@ render_recovery:
   - Viridian Shaman
   occurrences: 19
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r4fm1_2.jpg) These two were teammates last season along with Bob Maher at Pro Tour Boston, where they placed in the Top 4. Wise and Reeves are primarily known as being limited specialists, but their constructed skills shouldn't be underestimated either. Both came into this round with 3-0 records.
+![](https://i.ormos.uk/87/de/87de32cd29924f32e55c32a5d4c03810305b9e3deacb7e674a2302b8b38e059c.jpg) These two were teammates last season along with Bob Maher at Pro Tour Boston, where they placed in the Top 4. Wise and Reeves are primarily known as being limited specialists, but their constructed skills shouldn't be underestimated either. Both came into this round with 3-0 records.
 
 ### Game 1
 
@@ -88,7 +88,7 @@ Wise summoned a Worker, and Reeves had a first turn land destruction spell in De
 
 Wise - "You're going to completely screw me up with that three damage card."
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r4fm1_1.jpg)
+![](https://i.ormos.uk/c9/65/c9658c79c7c2fac44083f19a72b62b7016e6cc37349240d9d08140d1386d9396.jpg)
 
 Reeves didn't have Flamebreak, and Wise continued to build up his board with another Dsiciple, Frogmite and Ornithopter. Trinisphere slowed things down a bit, but Wise already had plenty of threats in play. His attack brought Reeves down to seven, and Furnace Dragon came out to completely annihilate the board. Wise only had two Disciples and a new Ornithopter to Reeves' 5/5 flier, and Viridian Shaman made things even worse. Flamebreak left Wise with no permanents out at all, and he conceded.
 

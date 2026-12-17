@@ -151,7 +151,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpfin02/934.jpg"><br><i>準々決勝</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a1/ee/a1eeaf8d85dea5cdc22f553db65430e5f33810aeff47e539e642d47bb4009ea0.jpg"><br><i>準々決勝</i></td></tr></tbody></table>
 
 　先手の中村が《強迫/Duress》を撃ち、小栗の初手に 2 枚しか土地が無いのを確認するところから 1 本目が開始。
 
@@ -179,7 +179,7 @@ render_recovery:
 
 ### Game 3
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpfin02/945.jpg"><br><i>小栗</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5c/c3/5cc3f391e51086c0158e77f5ca768f23d5dc6f8222cd23b3d844a1c4712c67bc.jpg"><br><i>小栗</i></td></tr></tbody></table>
 
 　再び先手は中村に移り、小栗の 1 ターン目《極楽鳥/Birds of Paradise》からの、《藪跳ねアヌーリッド》、《貪欲なるベイロス/Ravenous Baloth》と展開する間に、中村が《罠の橋》、《もぎとり》と、強固な砦を築き上げる。
 

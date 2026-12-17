@@ -44,7 +44,7 @@ archive_source:
   sha256: 49596efd7878372abea8d2c62d693c08737b67ccad9b3eddf415e562f08e5834
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/166.jpg)**Name:** Noah Boeken  
+![](https://i.ormos.uk/27/32/27327f0c19b7a1b391cd36d0ababce9620e5306e524bbc5424d4bc05fac20483.jpg)**Name:** Noah Boeken  
 **Age:** 19  
 **Location:** Amsterdam, Netherlands  
 **Occupation:** Pro Magic Player  

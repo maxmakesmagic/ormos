@@ -44,7 +44,7 @@ archive_source:
   sha256: 5cfe24f79b92875813cb72d2e835b572875ad162eb7937d0d6d8b376e4788633
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a918.jpg)
+![](https://i.ormos.uk/a9/ed/a9ed0db6d6c74619089aa224252ada4f73e9b42b29092de80f0bfb977d353c9f.jpg)
 
 Advancing to day 2 requires a 4-2 record at this event, and both of the illustrious teams decided to pick up their two losses early just to make things interesting, and are now playing for their lives.
 
@@ -56,7 +56,7 @@ The middle match was over the quickest. Kibler's deck was not at all built to ha
 
 Things went poorly for Kibler when Kamiel [Syncopate](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate)d his turn-3 [Cephalid Looter](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter). Kamiel then untapped and played a [Think Tank](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Tank), sort of a poor man's Looter, but card filtering nonetheless. The filtering made all the difference; as the game progressed, Kamiel had out three fliers and a Gifted [Shieldmage Advocate](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shieldmage+Advocate) to Kibler's random ground creatures. Kibler fell quickly.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a920.jpg)
+![](https://i.ormos.uk/8d/22/8d22521cbb8a6183bb0a78cb7eed318d282de22cc9a03330d6ef849df0551411.jpg)
 
 Kibler had a good defensive opening in the second game, with a [Kirtar's Desire](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kirtar%27s+Desire) for Kamiel's [Dreamwinder](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamwinder), a [Syncopate](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) for his [Aven Cloudchaser](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Cloudchaser), and a [Fervent Denial](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fervent+Denial) (from the sideboard) for his [Skywing Aven](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven). But when it came time to put out his own creatures, he had nothing left. Kamiel eventually drew a couple little guys, two [Psionic Gift](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psionic+Gift)s, and a [Battle Screech](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Screech), and Kibler was left holding a bunch of tricks like [Embolden](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embolden) and [Aven Warcraft](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Warcraft). It wasn't even close.
 
@@ -80,7 +80,7 @@ Back in the black/blue match, Froehlich started off with a bomb – [Possessed A
 
 Froehlich 1 – Ho 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a919.jpg)
+![](https://i.ormos.uk/1f/56/1f5660edc7207206621048679a23689157f86f3b3d86e4f920cba3e05f7318d0.jpg)
 
 Game 2 in the red green match came down to one player drawing good cards and the other not. Rubin put out a [Krosan Archer](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Archer), [Brawn](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brawn), and a [Dwarven Strike Force](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Strike+Force) and got a free one-for-zero when Noah bluffed and attacked with a [Nantuko Tracer](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Tracer) into the Archer and didn't have a combat trick to back it up.
 

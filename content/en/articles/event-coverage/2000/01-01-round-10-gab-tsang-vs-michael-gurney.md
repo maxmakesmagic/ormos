@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/849.jpg)*Gab Tsang vs. Michael Gurney*
+![](https://i.ormos.uk/33/de/33deec022059c9ebe77babe2d3315a74fdf58790aed6c802c3a2bd652cbcc277.jpg)*Gab Tsang vs. Michael Gurney*
 
 Gab Tsang is one of those old-school players well known throughout the Pro Tour. Perhaps best known as part of the money draft team including Igor Frayman and Brian Hacker, Tsang's best finishes herald back to 1997, where he finished 1st in the swiss at both Worlds and Pro Tour New York that year. Gurney is a new name to the Pro Tour scene, finishing in the Top 8 at the last Pro Tour Los Angeles. Both players are playing what are essentially control decks, though of very different varieties.
 
@@ -69,7 +69,7 @@ Tsang wasn't without choices. Holding back on the rebel chain, he placed his fir
 
 Tsang started over with a new Sergeant, and Gurney refilled with a Fact or Fiction, claiming a single Absorb for his trouble. A Vindicate answered the Sergeant, and an Absorb and Dromar's Charm took out the next Rebels, but Tsang still had a Lin Sivvi held back, prompting a surprised curse from Gurney. Gurney had the counterspell for it, but it drained him off his last counterspell.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/850.jpg)*Gab Tsang*
+![](https://i.ormos.uk/13/a0/13a0b2f593a00d1b5f3cb1fdd5d41f5ec38203b13ee648227c2c4dc971ca7dee.jpg)*Gab Tsang*
 
 Going for the beatdown, Gurney dropped a second spirit, only to have a Parallax Wave hit play to take out his spirits. Low on life, Tsang still had to worry about the Death Grasp he knew to be in Gurney's hand, but he could only draw answers and no threats to turn the game around. When the Nether Spirits began their relentless march, Tsang could only scoop to continue to the next game.
 
@@ -89,7 +89,7 @@ With no threats in play, and Gurney sitting behind four mana, and Countermagic, 
 
 A Brainstorm spelled bad news for Tsang. While his opponent had no cards in hand, he would have to spend the next two turns with only land in hand and on top of his deck. This gave Gurney a bit of breathing room, and he dropped a Nether Spirit onto the table, and used a Death Grasp to take out the Meddling Mage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/851.jpg)*Michael Gurney*
+![](https://i.ormos.uk/04/e5/04e5e3c7346f7fdb1b07fb64b51413604710cb29c7e82abb63eebd678df702c3.jpg)*Michael Gurney*
 
 Tsang continued to sit on land and Gurney used a Fact or Fiction from the top to refill his hand with a punishing pair of Wrath of God and an Absorb revealed. Gurney ended up with the Absorb and a pair of land, and Tsang continued to draw yet more land. Even after drawing his first threat, he was still in trouble, knowing that an Absorb sat to protect Gurney from it. Another Nether Spirit joined the first, and Gurney played a Probe with Kicker to continue his assault. An impotent Ramosian Sergeant pulled one counter out of Gurney, and Lin Sivvi hit the table, though did not block the incoming Nether Spirits, just to stay safe from potentially damning Dromar's Charm. Hungry for more cards, Gurney used a Dismantling Blow with Kicker to destroy his own Juntu Stakes, and Tsang pulled back into contention able to use Lin Sivvi at will.
 

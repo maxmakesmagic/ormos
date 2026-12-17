@@ -44,7 +44,7 @@ archive_source:
   sha256: dfabe653b062b0ec98104fcf1e6ba2732459e15ddfb82c8afd4723767bc8ec6c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/800.jpg)*Gary Wise vs. Terry Tsang*
+![](https://i.ormos.uk/53/02/53028af92d7855ffd4cf11fa5b7ec21b5a0ebe1821db4bc2830e5fb1d5629a39.jpg)*Gary Wise vs. Terry Tsang*
 
 Both of these players won their first match, and are looking for a win here to advance to the finals. While shuffling, Gary joked, "I told someone last night that every time you mulliganed, I was going to pump the fist . . . .I will not do that."
 
@@ -62,7 +62,7 @@ Wise- 0 Tsang- 1
 
 Gary went first this time, and Terry played a second turn Waterfront Bouncer, which had an easy time resolving since Wise had drawn and played Coastal Tower on turn two. A second Bouncer came out on the next turn, and was countered with Absorb. Wise now untapped, and summoned Defiant Falcon. Terry bounced the Falcon on his turn, and missed his third land drop. On Tsang's next draw step he tapped his deck, obviously looking to draw a land, while Gary pointed at the deck and shouted "No!" It didn't come, and Terry bounced the Falcon once again. The next turn saw Terry finally draw a third land, and Wise commented, "Horse . . . .dash, dash, dash . . . for the Sideboard." Meanwhile, he was having his own mana problems, as he was stuck at three lands.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/802.jpg)*Terry Tsang*
+![](https://i.ormos.uk/2b/77/2b7732d74a65856d36d344b613965e73346aafeb36faa5c30752768ca985dcb9.jpg)*Terry Tsang*
 
 Terry now used Gush, and Gary cycled a Disrupt. He bounced back the Falcon with the Bouncer, discarding Stinging Barrier. Wise was a little disturbed by this, as he noted "That's disturbing". Lin Sivvi came out on the next turn, in addition to the Falcon. Wise would now get to start searching out a Rebel army, and he played Meddling Mage, naming Static Orb. Stinging Barrier was summoned by Terry on the following turn, and Gary didn't seem to mind. Another Falcon was searched out, and both Birds attacked for two points of damage. Mageta, the Lion then showed up, and resolved. Terry tried to get some offense going, as he summoned Troublesome Spirit and bounced back Mageta.
 
@@ -74,7 +74,7 @@ Wise- 0 Tsang- 2
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/801.jpg)*Gary Wise*
+![](https://i.ormos.uk/27/13/2713492dddee93a3e47ac5cb4001ee9708290b55fa34213ddef9f88113047466.jpg)*Gary Wise*
 
 Wise now had his back to the wall, and had to win the next three games to advance to the finals. Tsang mulliganed his opening hand, and kept the next six. Tsang summoned Spiketail Hatchling, and Wise countered it with Memory Lapse. It came back out on turn three, and was countered with Absorb. Gary then played Lin Sivvi on turn three, commenting "I guess that's why I countered it." Tsang decided to go "balls out", and returned every land he had in play to Thwart Sivvi. This left him with no permanents in play, and Wise played another Sivvi on the following turn, but it was countered with Foil. Unnatural Selection hit play on the next turn, and Meddling Mage followed the turn after, naming Wash Out.
 

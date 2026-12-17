@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm1)
 
   
 [Netherlands  
@@ -77,7 +77,7 @@ Malaysia
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm3)
 
   
 [Greece  
@@ -95,7 +95,7 @@ Singapore and Malaysia have something of a friendly regional rivalry, as Malaysi
 
 The teams acknowledged beforehand that the Singapore player base was much stronger than Malaysia's, but with Terry "[Rakdos Augermage](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Augermage)" Soh pacing the Malaysians, it was certainly anyone's game at this point.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Mal-Sing2.jpg)
+![](https://i.ormos.uk/70/a2/70a239ba6575d0f06b8c483e3205dc56077727576e113dab9a8f11ee2d819ec8.jpg)
 
 *Elimination match! Malaysia (left) vs. Singapore is something of a friendly rivalry. No doubt whoever wins here will have bragging rights for some time.* 
 
@@ -121,7 +121,7 @@ As the back and forth continued, Soh played a [Deadly Recluse](https://web.archi
 
 [Odric, Master Tactician](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odric%2C+Master+Tactician) changed all of that immediately. If Soh didn't have an answer immediately, he wouldn't have any control over combat at all. On a clogged board, that could mean a quick death.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Mal-Sing3.jpg)
+![](https://i.ormos.uk/16/ba/16baac3dfa76edb15cbafe0436e948d23f43917031293a6094693119acbb1884.jpg)
 
 *So, I should probably attack with [Odric, Master Tactician](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odric%2C+Master+Tactician) and three other creatures." "I agree."* 
 
@@ -163,7 +163,7 @@ Hiew, though, didn't need any help. A pair of [Welkin Tern](https://web.archive.
 
 That shifted everyone's attention to the C seat, where the fate of the round rested on a tense second game. Luo was still up a game, but had fallen to 2 life as Wong had started out aggressively. He fought back with a few timely trades and some removal, and then found some breathing room with an [Essence Drain](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain) to at least put him out of [Chandra's Fury](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Fury) range. The [Essence Drain](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain) cleared out the last of Wong's board, but a few timely draws let him reload with a [Krenko, Mob Boss](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%2C+Mob+Boss) and a [Centaur Courser](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Courser).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Mal-Sing.jpg)
+![](https://i.ormos.uk/c8/6b/c86be1ecd5063ec6178a4ba933887d1f092ad276997442b1cdd2f385290f209a.jpg)
 
 *Malaysian Kenneth Wong needed all the help he could get from his teammates as his make-or-break match went down to the wire.* 
 

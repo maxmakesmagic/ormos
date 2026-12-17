@@ -93,7 +93,7 @@ archive_source:
   sha256: 1a75a3c504eef20738f6e8add41cc79079df8fa13b1569765b3bd26dae2f800b
 render_recovery: []
 ---
-[![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af106_picmain_en.jpg)](https://web.archive.org/web/20060217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle%20Sengir)
+[![](https://i.ormos.uk/a9/3f/a93f605bbe65b540804570d9f8aaa93e6de20fcad9c513cbf91b3827b9fc7412.jpg)](https://web.archive.org/web/20060217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle%20Sengir)
 
 *How many [Scryb Sprites](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Sprites) does it take to kill a first-striking [Sengir Vampire](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire) in combat?*
 
@@ -109,7 +109,7 @@ There was something very sexy about that first [Sengir Vampire](https://web.arch
 
 On top of that, he was—at the time—a good card. And he stayed good for the entire time he remained in print, which was up through Fourth Edition. As [Mike Flores chronicled](https://web.archive.org/web/20060217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf81), Sengir had a good working relationship with [Necropotence](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence), [Dark Ritual](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual), [Hypnotic Specter](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter), and [Hymn to Tourach](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach), which are arguably some of the most powerful Black cards of all time. It flew (which was more relevant than you might imagine), and it survived [Lightning Bolt](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and [Hammer of Bogardan](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer+of+Bogardan).
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af106_pic1_en.jpg)
+![](https://i.ormos.uk/93/8a/938a6859525eca7813e54503e76d9b26c4d267d1632ce2f1ecae5c765ab9f0bf.jpg)
 
 Maybe, you naysayers may point out, he was simply the best of a bad crop. Black was lacking in the semi-efficient fatties department (especially those without drawbacks) and the Vampire was the only card to fill that need. Maybe, maybe not. [Juzam Djinn](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juzam+Djinn) might have filled that role if he were legal. [Ihsan's Shade](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ihsan%27s+Shade) did a bit of work as the fatty-of-choice in Necro decks, and even [Nightmare](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare) was recruited to serve the finisher role for a period of time. But the fact that [Nightmare](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare) has been legal in Standard literally forever and was passed over in favor of Sengir in the early days hints that Sengir actually had it going on.
 
@@ -121,7 +121,7 @@ Yet even with all of this dead weight dragging him down, [Sengir Vampire](https:
 
 ### Fifth Edition Farewell
 
-![](http://media.wizards.com/legacy/global/images/magic_expansion_beatdown_famous2largepic_en.jpg)
+![](https://i.ormos.uk/f3/4d/f34d59013e44851ca9372325dd9969b0a0bd7456b1b5ba76b19a2f4871852f2c.jpg)
 
 Much has been said about the removal of [Serra Angel](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) from the Core Set in Fifth Edition due to power-level concerns—development's reasoning back then was that she set the bar too high for White five-mana creatures. Less fuss was made about the removal of [Sengir Vampire](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire) at the same time, and I'm not sure why. Maybe Serra had eclipsed Sengir as the cooler creature. Maybe Sengir *was* generally accepted as too powerful, whereas Serra was not. In any event, Sengir slunk off into the shadows, replaced by [Fallen Angel](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Angel) as the marquis Core Set Black uncommon flyer.
 

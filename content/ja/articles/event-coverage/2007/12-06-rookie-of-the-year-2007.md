@@ -44,7 +44,7 @@ archive_source:
   sha256: e57291c7c5955da82b1670b3d667135bf04296547a902d0f934a6f732245bfb6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/worlds07/RoY.jpg)
+![](https://i.ormos.uk/11/ff/11ff51ae68bf0994c0acf7eaeda3a9d3ad93afdf5c1ebbcdc753a3e8609ca0d9.jpg)
 
 2007年度プロツアー新人王に輝いたのは、神奈川県からやってきた18歳の高校生だった。
 

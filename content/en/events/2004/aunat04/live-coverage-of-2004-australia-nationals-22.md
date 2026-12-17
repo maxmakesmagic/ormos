@@ -83,7 +83,7 @@ After winning the coin flip Doecke gets to play first but starts off the first g
 
 Doecke plays out an Urza's Tower first turn while Grain plays out a first turn Pyric Spellbomb off a Great Furnace. Doecke follows up with a turn two forest and Vine Trellis. Grain has no turn two play and Doecke plays out two Talisman of Impulse and another Vine Trellis before passing the turn. At the end of the turn Grain elects to Magma Jet Doecke and then plays out a Nexus and once again passes the turn.
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm2_1.jpg)
+![](https://i.ormos.uk/bf/b1/bfb1ef6eb6398b0542407fac97cd4ddec9b566751e185598c15b91ab5d31bb44.jpg)
 
 Reap and Sow with entwine deals with the Nexus and fetches Urza's Mine. Grain floats a mana into his pool in response while he waits for Doecke to finish shuffling. At the end of the turn he uses the mana to Magma Jet Doecke again, adding a Shock to the damage pile. Dropping down a morph ends the next turn for Grain as Doecke plays out a Solemn Simulacrum. Grain drops down Sulfuric Vapors putting Doecke on a short clock and passes the turn. Doecke hard casts his Darksteel Colossus and passes the turn back on a dangerous 8 life after being shot by the Spellbomb. 
 
@@ -95,7 +95,7 @@ Doecke leads 1-0
 
 Grain begins the second game with a mulligan but starts out strongly with another first turn Pyric Spellbomb. Doecke plays out an Urza's Tower and Grain explodes his Spellbomb to draw a card in his main phase, playing down a Wooded Foothills. Doecke plays out a Foothills of his own and sacrifices it for a Forest, using the freshly found land to cast a Talisman of Impulse. Grain chooses to search after his draw phase fetching a mountain and dropping out a Slith Firewalker, boosting its power after the attack phase. Reap and Sow from Doecke knocks out one of Grain's mountains before passing the turn. 
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm2_2.jpg)
+![](https://i.ormos.uk/be/3f/be3fa7e0e7293e399ce5b437de882f6fe0524cbb81fe5b47bc8a33211aa10717.jpg)
 
 Once again the Firewalker comes in for an attack and Grain plays down Great Furnace to make up for the land he's just lost. Vine Trellis and an Oblivion Stone come into play for Doecke and he is hit in the face with Magma Jet as a reward for ending his turn. Firewalker charges headlong into the Vine Trellis and it is finished off with a freshly summoned and sacrificed Pyric Spellbomb. Doecke passes the turn and when the Firewalker comes in again Doecke explodes the stone. 
 

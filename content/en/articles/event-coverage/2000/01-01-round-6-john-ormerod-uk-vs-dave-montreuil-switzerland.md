@@ -44,7 +44,7 @@ archive_source:
   sha256: 6fecc3044fe9585097bf9622b675c88f7a1dda1fdf249ebd54edfa28f1aac3ac
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/943.jpg)*Dave Montreuil*
+![](https://i.ormos.uk/a6/cb/a6cba9676850b7587b9dde5ff65a7fc198d5c0ad2ccdcf3874e7b7d7e17853ce.jpg)*Dave Montreuil*
 
 ### Pre-Game
 
@@ -64,7 +64,7 @@ Ormerod stabilized the table and was ready to begin attacking after having summo
 
 Unfortunately for Montreuil, Ormerod drew a Counterspell before he had a chance to draw a threat. Ormerod also had his Static Orb/Opposition combo at the ready, and used it to lock Montreuil up. He would tap all the permanents that his opponent untapped during the untap step, then tap his own Static Orb at the end of his opponent's turn. Very soon, Ormerod was able to attack for four points every turn, sending Blind Seer and Thieving Magpie in. Unable to do anything further, Montreuil had to concede the first game and hope that the inherent matchup advantage will carry the day for him over the next two games.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/957.jpg)*John Ormerod*
+![](https://i.ormos.uk/93/e0/93e078904de6f361dd3eca4f6f4dd1c650958f56a1b2351a10c129f381af6d6c.jpg)*John Ormerod*
 
 ### Sideboard
 
@@ -102,7 +102,7 @@ Ormerod summoned Blind Seer, but even Urza in disguise could not save him. Ironi
 
 Montreuil kept a one-land hand, which worked out just fine - he ended up not missing a land drop for several turns. Some direct damage took care of a pair of Spiketail Hatchlings, but he did not get to cast a creature until the fourth turn, when he managed to summon a Firebrand Ranger.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/942.jpg)*John Ormerod vs. Dave Montreuil*
+![](https://i.ormos.uk/71/42/7142d40e6f058bd6cf0b6facad8d548cc25c8b21100e2958bfff5bd5ba27d495.jpg)*John Ormerod vs. Dave Montreuil*
 
 Urza's Rage took out a Thieving Magpie, clearing the way for the Ranger and a Mogg Sentry that joined it soon after. Ormerod played out a pair of Glacial Walls, prompting one of the spectators to comment "Shields Up!" as Montreuil no longer had ground offense. Ormerod was also forced to Thwart a Chimeric Idol, allowing his opponent's Blood Oath to become useful and deal six points of damage, naming lands.
 

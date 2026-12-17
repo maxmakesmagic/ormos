@@ -79,7 +79,7 @@ render_recovery:
   - Flayed Nim
   occurrences: 28
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/r10fm1_1.jpg)
+![](https://i.ormos.uk/7b/f8/7bf880dc6d017c58a4e3917378a3f53a9bebfaeab08cdde2d238e795dfa171ea.jpg)
 
 ### Game 1
 

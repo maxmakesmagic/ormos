@@ -448,7 +448,7 @@ This leads me into one of my pet theories about how I believe cards are perceive
 
 In addition, I believe it is the outliers that most create memorable moments. The many games that my Fungusaur stays a 1/1 all become a blur. The one game it was a 15/15? That is the memory of the card that stays with you. For example, see this card?
 
-<figure class="card-frame"><a><img alt="CHAMELEON COLOSSUS" src="http://www.wizards.com/global/images/magic/general/CHAMELEON_COLOSSUS.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="CHAMELEON COLOSSUS" src="https://i.ormos.uk/bf/16/bf1637adaf7db7923936c4a498364d744df3021d518f2187283c3409de43ba6a.jpg"></a></figure>
 
 As far as I'm concerned, it will forever be a 27,648/27,642. (Click [here](/en/articles/makingmagic/2007/12-17-seeing-the-forest-for-the-treefolk) if you have no idea what I'm talking about.) 
 
@@ -476,7 +476,7 @@ These cards use the +1/+1 counter as a means to permanently grow something else 
 
 The next innovation was on these two cards:
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/36/9d/369dd4998783571a1890bfff2a9bf3cca66d5c7afa061baea56d083549d539a0.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/aq/Triskelion.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/36/9d/369dd4998783571a1890bfff2a9bf3cca66d5c7afa061baea56d083549d539a0.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/ba/d6/bad6f508fdb5d65d3dc39b35ef25b1600fb0ca115d17745c7d9c599f019f3dea.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 These cards used the tech from Rock Hydra and Clockwork Beast but added a very interesting component. These creatures could consciously shrink themselves as a cost for an effect. (Tetravus even had a means by which the counters could be reclaimed.) From a design innovation standpoint, this one's a big one and is a tool that certain designers (myself in particular) will use again and again.
 

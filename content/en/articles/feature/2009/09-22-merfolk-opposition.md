@@ -132,6 +132,6 @@ render_recovery:
 
   
 
-![Opposition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
 
 Alex Borteh made the Top 8 of U.S. Nationals, then a few months later repeated the feat at the World Championships with his innovative Merfolk Opposition deck. Early Merfolk backed by a smattering of counters allowed him to control the battlefield. His end game featured [Opposition](https://web.archive.org/web/20090922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) to lock his opponent out of the game. [Read more about the event in the official event coverage archives](https://web.archive.org/web/20090922000000/http://www.wizards.com/sideboard/event.asp?event=Worlds2001).

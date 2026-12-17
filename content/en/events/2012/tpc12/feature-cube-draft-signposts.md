@@ -76,7 +76,7 @@ That's the problem that our sixteen player field faced as they sat down for the 
 
 Many of the players, having practiced with the Cube, came in with preferences for archetypes, but many said that they were looking for certain cards to jump out and enable whole decks. They were looking for signposts.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/duke_cube.jpg)
+![](https://i.ormos.uk/e7/47/e7470aebe8f76ddba11ca396f755ce8be81e3f6a8af7211b188552ffda73c040.jpg)
 
 *Reid Duke has his eye on a few key cards that will shape his Cube draft.* 
 
@@ -96,7 +96,7 @@ Many of the other pros agreed with this sentiment, but often with slight variati
 
 "The important cards are cheap enablers," Alexander Hayne said, "like [Joraga Treespeaker](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Treespeaker), [Mother of Runes](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes), and [Goblin Guide](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/hayne_signposts.jpg)
+![](https://i.ormos.uk/a3/99/a3998eace1f9d7a407fd88d29577d1f06b445f910d48de0fb00640cceccb77e3.jpg)
 
 *Pro Tour *Avacyn Restored* champion Alexander Hayne sees the cheap enablers like [Goblin Guide](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) and [Mother of Runes](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes) as the true signposts.* 
 
@@ -132,7 +132,7 @@ But he stuck by his guns, picking up [Forbid](https://web.archive.org/web/201208
 
 Shuhei Nakamura also first-picked [Jace, the Mind Sculptor](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), but found the blue cards much more forthcoming. However, he also opened [Skullclamp](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) in pack 2, giving another signpost pointing him along the way. That led to him drafting cards such as [Werebear](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear), [Fyndhorn Elves](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fyndhorn+Elves) and, importantly, [Trinket Mage](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) eighth in that same pack. [Trinket Mage](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) is a darling here because, not only did it search for [Skullclamp](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) and wear it nicely, but it also gave the deck another shuffling mechanism for Jace.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/nakamura_cube.jpg)
+![](https://i.ormos.uk/c7/1f/c71fc93a25df192439975ec0d4fb7be0b79081c11b8a791f9b6ba31f713d7409.jpg)
 
 *Even with the best cards surrounding it, or perhaps because of it, [Jace, the Mind Sculptor](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) is still insane.* 
 

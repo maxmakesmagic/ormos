@@ -77,7 +77,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/garza.jpg)
+![](https://i.ormos.uk/f9/9b/f99babc820a58b6950beb789e12f1aa0554afb619007623e8c5100ed57994b29.jpg)
 
 It was only a few months ago that if you found yourself facing Jeff Garza you might have used the term “some kid” to describe your opponent. After this weekend I don't know if there is anyone who can use that term without a subtle shift of emphasis and not a just a little awe considering what he has accomplished this summer. 
 
@@ -139,7 +139,7 @@ I had the opportunity to sit down with the young Dutch player and talk to him ab
 
 **BDM**: You certainly are on everyone's radar these days. I have even heard the Vial Affinity listing commonly referred to as Karsten Affinity. How did the deck you played in Zurich come about?
 
-<table><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpzur04/fm7_1.jpg"><br><i>GP Zurich, ‘04</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e4/9f/e49f022fee858378fb573c9bbe1bf64bf01c5c3152caff381cacddeead13e84b.jpg"><br><i>GP Zurich, ‘04</i></td></tr></tbody></table>
 
 **FK**: I was in a testing group for Pro Tour Kobe and—I think—Zvi Mowshowitz came up with the Vials. At first we were skeptical about them but after testing for a while most of us liked the Vials and we played them. Jelger Wiergesma finished in the Top 8 with the deck—I finished in the forties with it.
 
@@ -167,7 +167,7 @@ And then I suddenly finished third. I think the deck is still really good. I loo
 
 **BDM**: There is so much hate out there for the Affinity decks. What do you say to everyone who claims to have the perfect foil deck for Affinity?
 
-<table><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a876.jpg"><br><i>GP London ‘03</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/90/d0/90d02befdf501680341079dec2a22dd2e3544ee04282668f6e01946ed0d5b652.jpg"><br><i>GP London ‘03</i></td></tr></tbody></table>
 
 **FK**: I don't believe them. You might get a deck that beats affinity 50% of the time. Maybe red-green if tuned perfectly against affinity but still I think that is the best you can get. If played well, regular hate can't really stop it. All the red-green deck does is trade one for one and the affinity deck is just faster and those decks can't keep up.
 
@@ -299,7 +299,7 @@ Thanks for the info Justus! Here are the results from the North American PTQs th
 
 ### Play of the Week
 
-<table><tbody><tr><td>&#10;						<img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a872.jpg"><br><i>Josh Rider, GP London ‘03</i></td></tr></tbody></table>
+<table><tbody><tr><td>&#10;						<img src="https://i.ormos.uk/6d/98/6d980ee82c89322378033a5ec65efd51aae892619ff1255ea0879da6d1c3ae88.jpg"><br><i>Josh Rider, GP London ‘03</i></td></tr></tbody></table>
 
 Josh Rider was playing his Blue-Red Cheesequake deck against Paul Russell with Big Red during the Grand Prix. It was game three and Josh had tossed away game two when he failed to [Condescend](https://web.archive.org/web/20040819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend) a [Shrapnel Blast](https://web.archive.org/web/20040819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) that took out his [Arc-Slogger](https://web.archive.org/web/20040819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger). He had three mana open and Russell had tapped out. 
 

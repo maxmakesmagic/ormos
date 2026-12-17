@@ -85,7 +85,7 @@ render_recovery:
   - Electrostatic Bolt
   occurrences: 53
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r1fm2_1.jpg) Eugene was playing affinity and sent back his initial seven when he saw no lands. Williams laughed, "There is going to be a lot of that this weekend. PT Mulligan. Everyone is cheating on lands playing sixteen--even fifteen lands."
+![](https://i.ormos.uk/3b/27/3b276288f2452182c77062b5f99bc62736cb61a0cc1ba95d5b8e0f620cca5e09.jpg) Eugene was playing affinity and sent back his initial seven when he saw no lands. Williams laughed, "There is going to be a lot of that this weekend. PT Mulligan. Everyone is cheating on lands playing sixteen--even fifteen lands."
 
 While Eugene shuffled in hope of a better six cards, Dave watched the nearby match between Kibler and Kastle. "I can't believe that I am playing on a Pro Tour were 1/1s for one and Ornithopters are good." Dave's mulligan prediction bore true when he looked at his hand and sent it back as well. Dave was playing red-green anti-affinity with Furnace Dragons.
 
@@ -117,7 +117,7 @@ Dave kept his openers but Eugene shipped his back for the second time in the mat
 
 Dave kicked off with a Mountain and Eugene played a Citadel, Ornithopter and a pair of Chiss-Goria parts. Dave Bolted the Ornithpter EOT. Dave played a Talisman and a Trinisphere. Eugene played another Ornithopter and a Frogmite. When Dave played an Arc-Slogger on the next turn he could only attack for one with the Ornithopter. Dave followed with a Solemn Simulacrum. Eugene paid three mana to Terror the beast and sent his Frogmite across the red zone. Dave put his Simulacrum in the way and Eugene saved it with a Scale. 
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r1fm2_2.jpg)
+![](https://i.ormos.uk/bf/58/bf5880fbb19b186b57be8e64c475f90e65784335566e573adfa45260eee98fff.jpg)
 
 He played another Simulacrum on his next turn and Eugene followed by paying three for a Broodstar. Dave passed his next turn without any play and took eight from the flier. He used Electrostatic Bolt on his own Simulacrum EOT to find some answer but he found only land. He laid the lands in hand out before Eugene and extended his hand.
 

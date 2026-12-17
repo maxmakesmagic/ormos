@@ -57,7 +57,7 @@ Netherlands
 vs.  
 Taiwan
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm2)
 
   
 [Japan  
@@ -66,7 +66,7 @@ Taiwan
 
 The Netherlands is a country with a long successful history in *Magic*, including in the Worlds team competition, which was won by the powerhouse team of Julien Nuijten, Robert van Medevoort and Kamiel Cornelissen in 2006. Back then they faced Japan for the title. Now a Dutch team of Peter Kesteloo, Nick Bresser and Ruben Snijdewind is facing off against Taiwan (Tzu-Ching Kuo, Chun Bo Ruad and Huo Shan Huang).
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/team_r1_netherlands_vs_taiwan.jpg)
+![](https://i.ormos.uk/39/d5/39d59a116fd2da9d0a620b3117701cd91649e8efc0c07350d02f6c8407c85eb6.jpg)
 
 *The Netherlands Team put themselves in a quick lead against the Taiwan Team.*
 
@@ -92,7 +92,7 @@ In Legacy there was again a dreaded [Delver of Secrets](https://web.archive.org/
 
 A [Doomsday](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomsday) came on the clutch turn, when there was little time left. Could the Dutchies clinch the win without having to get to the Standard decider? Tai had different ideas though. A [Lightning Bolt](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) shortened the clock just enough to square the match by winning Legacy for Taiwan.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/Netherlands.jpg)
+![](https://i.ormos.uk/ad/53/ad53d1b100a42fcd29f9e0a4c28cf575a36a5f2e2a1b439459ffd03e7b822a0b.jpg)
 
 *Netherlands takes it in the Standard match to win their first round of team battles!*
 

@@ -298,7 +298,7 @@ Krouner- "I've got some bad news Mike...I've yet to lose a match where I lost th
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/worlds02/a776.jpg)
+![](https://i.ormos.uk/4f/0a/4f0adbf49c25a7268870c3f7c28788b4327302a444b477679d130143d35e2ed5.jpg)
 
 Pustilnik mulliganed his opening hand once again. Krouner started with Careful Study, discarding another Careful Study and Roar of the Wurm. Quiet Speculation on the following turn got the other three Roars into the graveyard, and Krouner was in prime position to start spitting out 6/6 monsters every turn once he got to four lands. 
 
@@ -316,7 +316,7 @@ Pustilnik- 1 Krouner- 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/worlds02/a777.jpg)
+![](https://i.ormos.uk/72/df/72dfb7d61476c5e59477cb743bafb44bd85123e39c05fc1fcadf3dd1d33934ae.jpg)
 
 Krouner's first turn Careful Study got Wonder in the graveyard, while Pustilnik cast Wild Mongrel. Krouner answered back with Werebear, and got threshold rather easily thanks to Mental Notes. A Mongrel joined his side, and Pustilnik gained some card advantage with Deep Analysis. Pustilnik then put Wonder and Roar into his graveyard with the help of Careful Study, and had just enough mana to flashback the Roar right away. Aether Burst killed it off, and Pustilnik was visibly frustrated; he had Sylvan Safekeeper in hand, and had taken a gamble that didn't pay off. 
 

@@ -89,7 +89,7 @@ If you have been paying any attention to the Pro Tour over the past year or so (
 
 There have been big showy changes, such as bringing players to far-flung locations such as Honolulu, Prague, Kobe, and Paris for Pro Tour events. In addition to moving the Pro Tour to these highly desirable vacation spots, players who qualify for the Pro Tour on the Pro Tour Qualifier level get their airfare paid for as part of the PTQ prize – a far cry from the insufficient travel vouchers of days gone by. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/pthon06/hs_think.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Players gave a big thumbs up to Pro Tour-Honolulu.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/0a/d5/0ad5af4585722bd329fa936dc24ad4e4490d0d761a6ccbecc0e915b8820fd17c.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Players gave a big thumbs up to Pro Tour-Honolulu.</td>&#10;    </tr>&#10;  </tbody></table>
 
 The Pro Tour itself has become a more user-friendly experience for attendees. Players attending Hawaii were treated to a luau, received a goodie bag of stuff that included a Hawaiian competitor shirts, and got a draft set on top of all that. Perhaps as important as the draft set there were also land stations set out to fill out draft decks. Free land might not sound like a big deal, but if you've ever had to scavenge for land on the Thursday night before a Pro Tour, you appreciate the simple, inexpensive, common-sense gesture immensely.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 5c19726b46f736ddc2f56a3d6d77ec99e884f5f90d5da57fb69d575926cea196
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsev03/a978.jpg)*Nicolai Herzog is always a happy camper!*
+![](https://i.ormos.uk/39/20/392054cc23dc522f29240acb4d178b19d235835739d9f6b9563c8f23ae94224e.jpg)*Nicolai Herzog is always a happy camper!*
 
 ### Game 1
 
@@ -54,7 +54,7 @@ Nicolai: "You never know if you should block in these situations."
 
 [Airdrop Condor](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Airdrop+Condor) joined the German side and the Herald jumped in front of the morph, fetching [Wirewood Savage](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage). That elf entered play as well, followed by Needleshot Gourma and [Barkhide Mauler](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barkhide+Mauler). Herzog, was not about to be outdone. He flipped his morph revealing a [Skirk Marauder](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Marauder) to kill the Savage in response to the first Beast and played his own huge beast: an apptly named [Enormous Baloth](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth).
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsev03/a977.jpg)*Iwan Tan is all business.*That he sent into the Red Zone along with a [Skirk Outrider](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Outrider). The Outrider traded with the Mauler but Nicolai Herzog was far from being out of steam: in came a [Krosan Tusker](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker). Falling behind in the damage race, Iwan Tan sent in his flyer and played [Taunting Elf](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf), not for his usual use but for the far uglier purpose of chumping.
+![](https://i.ormos.uk/3e/8d/3e8d1aae1b654cbea58ca525b3328a84b5c5c95c07bddf73dc9be170cc51316f.jpg)*Iwan Tan is all business.*That he sent into the Red Zone along with a [Skirk Outrider](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Outrider). The Outrider traded with the Mauler but Nicolai Herzog was far from being out of steam: in came a [Krosan Tusker](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker). Falling behind in the damage race, Iwan Tan sent in his flyer and played [Taunting Elf](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf), not for his usual use but for the far uglier purpose of chumping.
 
 Still it was to no avail, as Herzog used [Vitality Charm](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitality+Charm) to trample over to take the first game.
 
@@ -68,7 +68,7 @@ They started Game 2 on a much smaller creature race: Goblins. A Sledder and a Ta
 
 Nicolai: "That's pretty dangerous!"
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsev03/a976.jpg)*Are you looking at me?!*Despite the comment the German refused to block either of the morphs. The German sent his two creatures in and provoked the first morph. The elf tapped to protect the Vorine and the Norwegian revealed a Marauder, targeting the Elf. But Tan had a backup plan and revealed his own morph as a Patron to save the Elf.
+![](https://i.ormos.uk/73/49/73493ca5fb3120d7047f4b68dae1867fb6fc67e0bfeb9eb650b2c0f38e9313e0.jpg)*Are you looking at me?!*Despite the comment the German refused to block either of the morphs. The German sent his two creatures in and provoked the first morph. The elf tapped to protect the Vorine and the Norwegian revealed a Marauder, targeting the Elf. But Tan had a backup plan and revealed his own morph as a Patron to save the Elf.
 
 If you thought that was a pretty good play wait until you see the next. Herzog sent his remaining morph in revealing Skirk Comando to terminate the annoying Elf.
 
@@ -81,7 +81,7 @@ The German found a curious source of damage in the Herald the Norwegian refused 
 
 Nicolai: "It seems our decks are quite similar."
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsev03/a979.jpg)*Yes, the game is about to end.*Each turn was now considerably more complicated with a large amount of math to work out. Iwan played his [Wirewood Savage](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage), hoping for more Beasts and Herzog took to the skies with [Airdrop Condor](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Airdrop+Condor). Herzog groaned when he saw the next creature. It was quite small yet bot defied his Invoker plan and promised to drag the game: [Wellwisher](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher). Herzog killed it in a split second.
+![](https://i.ormos.uk/81/31/8131e6c0a2704c0f8f72799225b1cb36299945ced23bdbfa6f3c69dde1cbac54.jpg)*Yes, the game is about to end.*Each turn was now considerably more complicated with a large amount of math to work out. Iwan played his [Wirewood Savage](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage), hoping for more Beasts and Herzog took to the skies with [Airdrop Condor](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Airdrop+Condor). Herzog groaned when he saw the next creature. It was quite small yet bot defied his Invoker plan and promised to drag the game: [Wellwisher](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher). Herzog killed it in a split second.
 
 The Condor came in and Iwan Tan begged his deck for something to solve the game. Apparently nothing came. The German studied the board, found it quite bad and sent his whole army in. Nicolai smiled, picked his blocks and accepted Tan's extended hand.
 

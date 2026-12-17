@@ -135,7 +135,7 @@ render_recovery:
 ---
 2020（マスターズ・ヴェニス準優勝） の David Rood と アメリカが誇るデッキビルダー Brian Kibler との対決。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a856.jpg"><br><i>David Rood</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5d/e9/5de92ed2bdaf88277e17a1c5796db42e0d1429596b9f56effa3c75dc862c5e1e.jpg"><br><i>David Rood</i></td></tr></tbody></table>
 
 Rood のアーキタイプは白赤兵士で、レアも満載のパワーデッキ仕上がりになっており、対する Kibler も素晴らしいレアカードがあるわけではないが、白黒の非常にまとまったクレリックデッキである。
 
@@ -164,7 +164,7 @@ Rood のアーキタイプは白赤兵士で、レアも満載のパワーデッ
 　再び先手の Rood は変異の連打からゲームを開始。  
  　だが、 Kibler の早々に配備されるクレリック軍団がその進軍を許さない。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a857.jpg"><br><i>Brian Kibler</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a7/d5/a7d591cb33cefa4a9a06b0f3e70f0d61d484b9f58c68aec9b3ce56feec1a615e.jpg"><br><i>Brian Kibler</i></td></tr></tbody></table>
 
 　常に優位を保ちつつゲームを展開してゆく Kibler だが、ここでまた Rood の変異が本来の姿を現す事によって、 Kibler は顔をしかめる。
 

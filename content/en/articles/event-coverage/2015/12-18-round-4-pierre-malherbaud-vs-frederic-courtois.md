@@ -44,7 +44,7 @@ archive_source:
   sha256: 806e11b1d52d769c0535a2b85e83a306d208bfe54af5c120a4a9e048135752ed
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a961.jpg)*Frédéric Courtois*
+![](https://i.ormos.uk/ba/05/ba05022d846c2cec7297581b0988b949e1dc71244ed278ebb21fa6c8a11311a4.jpg)*Frédéric Courtois*
 
 What better way to open the feature match table than with an all-French feature match. Pierre Malherbaud is the current French Champion and Frédéric is one of the best players in France.
 
@@ -76,7 +76,7 @@ A Refresh saved the Windreader, with Courtois still joking about Malherbaud's lu
 
 Unaffected Courtois sent the whole team in bouncing the Devourer to save his Windreader. When the flying Beast tried to make a comeback he was ready with a Syncopate. Then his second Aether Burst bounced the Zoologist along with a Springing Tiger to send his two creatures in.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a962.jpg)*Pierre Malherbaud*
+![](https://i.ormos.uk/63/35/6335fb75fae90ebd8027d56b9d8513e9d252942d24cb6278438bc60b3a08fc2b.jpg)*Pierre Malherbaud*
 
 Still, the advantage on Malherbaud's side seemed immense as he replayed his creatures. What he didn't have was a lot of life to play with. The Windreader brought him down eleven and while he had Courtois at seven he was facing a Cartographer and a Lithatog as potential blockers.
 

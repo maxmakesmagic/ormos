@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/915.jpg)  
+![](https://i.ormos.uk/5c/dd/5cdd39da2db2d79eab1fb663d86e41cef7f9fa1a137b736fe3bbce8f527fc923.jpg)  
 *Ben Rubin vs. Josh Smith*
 
 Ben "Superman" Rubin may not have had the best results on the Tour recently, but his Masters victories speak of his place as one of the game's best. Today he is with Super-Gro, a modification of Alan Comer's Miracle-Gro deck that includes white for Swords to Plowshares and Mystic Enforcer. Unfortunately, he's run into a nightmare matchup in Josh Smith. The Bostonian is playing a unorthodox blue-black-green control deck designed to smash Gro in all its forms. These two met during round ten, and Smith demolished Rubin 2-0.
@@ -85,7 +85,7 @@ Rubin Plowed it at end of turn, stopping Counterspell with Force of Will. He sma
 
 On the ropes, Smith played Fact or Fiction. It was not gangbusters. He was given the option of Edict, or three land and Disrupt. He chose the larger pile, fearing Rubin's full hand. He Submerged the Bear to buy time. Rubin replayed it. Smith stalled with Submerge again, and managed to find a Force in time to stop Quirion Dryad, and a Deed to take out the Bear, but Rubin didn't stop drawing threats. A second Bear went the distance.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/917.jpg)  
+![](https://i.ormos.uk/cb/73/cb73107476237abba59e7bf172524c2bacf9ecb73d43b36348a18b678b2a92bc.jpg)  
 *Josh Smith*
 
 Brian Kibler drifted past before Game 3, cheering Rubin on with hopes of an "All Super-Gro Finals". Rubin concurred, but his heart wasn't in it.

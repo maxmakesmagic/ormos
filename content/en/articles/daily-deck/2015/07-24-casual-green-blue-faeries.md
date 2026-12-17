@@ -77,7 +77,7 @@ Jackie's most memorable deck was a Green-Blue Faerie deck that utilized the most
 > 
 > Back then, I had a black-red deck, a white-blue deck, and a green deck—because I had the most green cards. The first deck I built with a goal in mind was Bant Walls, an assortment of creatures including [Wall of Wood](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Wood), [Glacial Wall](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Wall), and [Wall of Swords](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Swords). I thought I could just hold off every creature the opponent played and wait for my win condition: A-hah! My deck was 70 cards, not 60!
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faerie+Squadron)](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Squadron)
+[![](https://i.ormos.uk/3f/9e/3f9ea8e4f6db4befc81e9f8119ecad96cf31290477fa5bcdd41b9e32047a568c.jpg)](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Squadron)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hermetic+Study)](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermetic+Study)
 

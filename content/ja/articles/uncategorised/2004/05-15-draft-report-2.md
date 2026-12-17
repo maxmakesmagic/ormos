@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm4_1.jpg)
+![](https://i.ormos.uk/6f/46/6f469031f49ba7772cc88ed6011cd243823572ec5258ebd45954330780ea0ee7.jpg)
 
 2回のドラフトが終了し、この段階で12点（4勝2敗ないし3勝3分）未満のプレイヤーたちはプロツアー・サンディエゴの舞台を去らねばなくなってしまった。そんな中、岡本尋が4勝2分の14点、大礒正嗣が5勝1敗の15点という具合であり･･･日本勢インビテーショナル参戦組は実に上々の戦果を挙げている。ここでは、栄えあるファーストポッドへと選出された大礒のピックを見てみよう。
 
@@ -218,7 +218,7 @@ render_recovery:
 **SB**:結局、大礒さんの意を汲んで、下のSeckはその緑役を引き受けてくれましたね。  
  大礒:そうですね。でも。緒戦であたるかもしれないんだったら、あそこまでダダ漏れにはしなかったとは思います（笑）
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/ja_dr2_1.jpg)
+![](https://i.ormos.uk/f4/fe/f4fe1623b020734d4fcccb4fffb71834d4352a90b6b2169d4da2f02831ec1b21.jpg)
 
 **SB**:実際にはどのあたりのピックがその「ダダ漏れ」なんでしょう？  
 **大礒**:1パック目の《エルフの模造品/[Elf Replica](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elf+Replica)》をとったとき、とかですね。特にデッキに入るカードをとるというわけでもないのに、こっちとしては対処しにくい《テル＝ジラードの流刑者/[Tel-Jilad Exile](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Exile)》を流してます。まあ、《ダークスティールの鋳塊/[Darksteel Ingot](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Ingot)》がらみでたまにエンチャントわれたりするかもしれないカードですけれど。

@@ -44,7 +44,7 @@ archive_source:
   sha256: 68e89747dc85ef06370225a619ef02b72b7f7524ccd915eb546d74a8f5e534d5
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/STC01/999.jpg)*Rory Walker*
+![](https://i.ormos.uk/bb/ba/bbba318a9182b712ec71f988aed6a2c30e31bb7c06b99d32fc403a14555a4103.jpg)*Rory Walker*
 
 This match offered spectators a glance at The New Extended. Unfortunately, with so little time to test, its players had not incorporated much Apocalypse into their decks. Rory Walker played a fairly standard Oath deck, and Jason Rose brought a post-banning Donate/Illusions deck.
 
@@ -54,7 +54,7 @@ Rory Impulsed at the end of Jason's turn, finding an absolutely incredible Waste
 
 Jason paid the upkeep for only one turn, Rory dug a little deeper with Brainstorm, finally finding a Force of Will. Unfortunately, he was stuck at three lands, and had to wait Jason out. Jason patiently rebuilt his mana base, and used Merchant Scroll to fetch Capsize.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/STC01/997.jpg)*Jason Rose*
+![](https://i.ormos.uk/a8/32/a8321023cc74015dd0a4b70a01ecee6995679787529eb887507da32cbd418aca.jpg)*Jason Rose*
 
 He struck. At the end of Rory's turn he tapped out (taking more damage from his second Tomb) to bounce Rory's Treetop Village. Rory calmly laid Disrupt on the table. Jason Forced, removing Frantic Search. Rory Disrupted again. Jason Forced again. Capsize resolved, but Jason's hand was nearly empty.
 

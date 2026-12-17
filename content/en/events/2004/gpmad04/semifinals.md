@@ -84,7 +84,7 @@ render_recovery:
   - Skyhunter Cub
   occurrences: 42
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/sf2_1.jpg) This is a classic match-up between speed and control. Hein's deck is all about fast, small "reusable" creatures (ie, Arcbound buddies) while Cabral's is all about Crystal Shard, Oblivion Stone, Barter in Blood and the like. Let's see who comes out on top of this eternal clash, this time with a Grand Prix finals slot on the line.
+![](https://i.ormos.uk/8a/78/8a78daaafe5f8d0cb95d2ac50f8b6ddca8f62b0031bb933379720e2534d3b214.jpg) This is a classic match-up between speed and control. Hein's deck is all about fast, small "reusable" creatures (ie, Arcbound buddies) while Cabral's is all about Crystal Shard, Oblivion Stone, Barter in Blood and the like. Let's see who comes out on top of this eternal clash, this time with a Grand Prix finals slot on the line.
 
 ### Game 1
 
@@ -111,7 +111,7 @@ Both players mulligan their hands.
 
 Now it was Dirk's turn to have mana problems. And Bernardo's Crystal Shard didn't help matters. Luckilly for him, all the pressure he recevied was from a measly Neurok Familiar. But then Bernardo started drawing lots of cards with the Skullclamp, playing real threats and making cool plays.
 
-![](https://www.wizards.com/sideboard/images/gpmad04/sf2_2.jpg)
+![](https://i.ormos.uk/89/3f/893fdd1d98f1e7012583a556e18fc111afeac6d090e141eb2c2e02e8d8b4aff1.jpg)
 
 First he returned the Overseer to his hand and cast Barter in Blood, killing his Skullclamped Steel Wall and Dirk's two creatures. The following turns saw him play the Overseer, a Steel Wall, Spire Golem and Disciple of the Vault. Dirk had a Bonesplittered Skyhunter Cub, a Pteron Ghost and Arcbound Stinger.
 

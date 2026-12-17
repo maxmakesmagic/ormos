@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Matthew D. Wilson's **[Dragon Mage](https://web.archive.org/web/20040409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mage)** from *Scourge*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_542_pic1_en.jpg)
+![](https://i.ormos.uk/7d/6a/7d6a3487e53d2c9f182236235e950c5233c0c7b3ebde31a7d9521126aee7d022.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_DragonMage_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_DragonMage_1024x768.jpg)  

@@ -80,4 +80,4 @@ Now for the new FNM Promo which you haven't seen before! It is the *Theros* card
 
 Find an FNM Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Active.png)
+![](https://i.ormos.uk/af/38/af38e8a9b1844d35e358c8e59cd2aee4f5efcd2da1d41a63b54cc37f78af4d39.png)

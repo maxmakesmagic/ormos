@@ -54,7 +54,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFBelgiumFrance)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFBelgiumFrance)
 
   
 [Team Czech Republic  
@@ -67,7 +67,7 @@ vs.
 Team Hungary  
 (Unified Standard)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/SFFranceIceland)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/SFFranceIceland)
 
   
 [Team France  
@@ -79,7 +79,7 @@ Last year marked a watershed moment in Hungarian *Magic*. Their national team, h
 
 Standing in their way in this endeavor was Pro Tour *Return to Ravnica* champion and World Championship competitor Stanislav Cifka and the Czech Republic. Consistently dispatching opponents throughout the weekend, the real highlight from the Czech team has been their unorthodox choices for the Unified Constructed potion of the tournament. They were one of the few teams in the tournament to skip the two largest decks in the tournament, UWR Flash and Jund.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/sf_czech_hungary.jpg)  
+![](https://i.ormos.uk/ed/a1/eda1c480a1a54bcc80721ef0bcfc6aa9f352979506b330fdb482d74d8ac28e04.jpg)  
 *Would Hungary be able to redeem themselves after an unceremonious exit from last year's World *Magic* Cup semifinals, or would Stanislav Cifka and the rest of Team Czech Republic advance?* 
 
  
@@ -90,7 +90,7 @@ Running the team from the middle, Cifka opted for the unorthodox UB Control arch
 
 One of the most important things in a control matchup is completing land drops. Mana is key in battles of permission and card drawing, where the inability to cast multiple cards in each turn really makes permission wards impossible to win. Cifka began his match with a reasonably good open, matching Hosszú [Think Twice](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) for [Think Twice](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice). Where Hosszú's spells garnered more lands, Cifka drew more and more spot removal. He stalled out on lands in the early part of the middle game, first getting stuck at four, then five, then six. With Hosszú sitting on twelve lands, Cifka finally drew his seventh. The advantage Hosszú had in mana manifested itself when Cifka picked a fight over a [Restoration Angel](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) that would flicker an [Augur of Bolas](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/sf_czech.jpg)  
+![](https://i.ormos.uk/45/ab/45ab5dc4a3e275b2b14e361035e20241fa1b68789de49aaaab248f89f7e80985.jpg)  
 *Cifka looks for a way past the multiple angles of attack that Hosszú has been presenting.* 
 
  
@@ -103,7 +103,7 @@ The second game brought the other side of the coin to light, as Cifka drew far t
 
 Right next to Cifka, Michal Mendl was embroiled in a punchy match with Gabor Kocsis. Gruul Aggro is capable of some of the fastest starts in Standard, but between [Loxodon Smiter](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter) and [Voice of Resurgence](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence), Selesnya Aggro is one of the best decks in the format at blunting assaults.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/sf_hungary.jpg)  
+![](https://i.ormos.uk/f6/20/f6207c7549ed6727b9284e1d4dbe88000568e3173205713b6ba1202772ebac22.jpg)  
 *Kocsis looks for a way through in a battle of aggressive green decks.* 
 
  
@@ -120,7 +120,7 @@ In the end, it all came down to the final match between Korbl's Jund deck and th
 
 Fortunately for the Czech side, fate felt it fair to intervene. With Kopecky showing clear signs of disappointment as he mulliganed to five yet again, he set aside the top five cards of his deck, putting them into his hand one at a time, revealing the absolute best five cards he could ask for. He opened with an [Invisible Stalker](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker), the perfect creature to carry the auras and race against Jund's creatures, which excel at messing up combat, even against a Hexproof deck. With his torchbearer in play, Kopecky added an [Unflinching Courage](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage), [Increasing Savagery](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Increasing+Savagery), and [Rancor](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) on three consecutive turns, turning his [Invisible Stalker](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker) into a 10/8 unblockable, hexproof lifelinker. Korbl didn't draw the all-important [Liliana of the Veil](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) or [Barter in Blood](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood), and he fell quickly to an incredible five-card start.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/sf_czech2.jpg)  
+![](https://i.ormos.uk/a4/0a/a40aa532893ff26bc2b267cb35889786cdebd3a59691aeec43815da48fca336b.jpg)  
 *Kopecky's Hexproof deck shows how resilient the deck is to mulligans as he brings the team match to one final game with an explosive five card hand.* 
 
  
@@ -133,7 +133,7 @@ He opened the final game with the same [Invisible Stalker](https://web.archive.o
 
 Korbl added a [Huntmaster of the Fells](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) to his side of the board. This would prove to be the key turn in the match. Kopecky began the process of loading his troops on the bus, adding [Unflinching Courage](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage) and [Ethereal Armor](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Armor) to his Paladin and beginning to bash. Unable to profitably block, Korbl just took the damage. [Thragtusk](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) brought him back up and gave him another creature to attempt to race with. The swings continued. Huntmaster transformed on Korbl's next turn, and a [Vampire Nighthawk](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nighthawk) and [Farseek](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) allowed him to transform yet again, gaining 2 life and a 2/2 Wolf token. Another passed turn resulted in a flipped Huntmaster, once again hitting Kopecky for 2. This time, Korbl played a pair of [Vampire Nighthawk](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nighthawk)s to turn the Rampager of the Fells back into a Human, again bolstering his army and life total.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/sf_hungary2.jpg)  
+![](https://i.ormos.uk/0c/72/0c728b3306802a5939cb74d1333737f0dbe093918855568a62bf8cf76331e3e5.jpg)  
 *Hungary's teammates look on and offer their support as Korbl moves into the final turns of the match.* 
 
  

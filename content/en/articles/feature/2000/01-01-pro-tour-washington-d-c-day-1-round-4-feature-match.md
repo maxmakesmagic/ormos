@@ -63,16 +63,16 @@ render_recovery: []
 ---
 Pairings: Mark Le Pine vs. Dan O'Mahoney-Schwartz, Nate Clarke vs. Steve O'Mahoney-Schwartz, David Bachmann vs. Jon Finkel
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/ClarkLifeTotal.jpg)
+![](https://i.ormos.uk/b0/42/b0420e871bb4dc0b694f3139c333c58d0f01e988b95e2cf20a241f81a51ac4b7.jpg)
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/ClarkNotEnough.jpg)  
+![](https://i.ormos.uk/1a/6e/1a6e8e36d6f37c029fdb7c15ef69665448caa04570541604f32231f5d9ec94d6.jpg)  
   
  Even drawing a Lightning Dragon can't save Clarke - He loses to O'Mahoney-Schwartz, 2-0.  
   
  Nate Clarke's life total has just moved down to 0 in his match against Steve O'Mahoney-Schwartz.  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/FinkelAllproblack.jpg)
+![](https://i.ormos.uk/c6/25/c625b757103ab60b52adc4fe56993848a977659101ade707ba3c27752eb3c2a8.jpg)
 
   
  Jon Finkel has more creatures than David Bachmann. And as if that isn't enough, they've all got Protection from Black. In two turns, Finkel will draw his Dragon Blood and kill Bachmann with the Raven Familiar. Team Antarctica wins, 2-0.

@@ -82,7 +82,7 @@ render_recovery:
   - Screams from Within
   occurrences: 38
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/fm3_1.jpg) It probably won't get any better than this for round 5, when 1141 Lifetime Pro Tour Points show up at the feature match area. Phoenix Foundation needs no further introduction, so we'll advance straight ahead to Burkas. Burkas are Nicolai Herzog, Tuomo Nieminen and Anton Jonsson, the star-packed team from Scandinavia that are more than able to stop Marco, Kai and Dirk now and here before things will get out of hand again…  
+![](https://i.ormos.uk/7e/76/7e767c32d7803f599551fa2826f00fc0862f1bf25ef27103f2a7892517a3ea13.jpg) It probably won't get any better than this for round 5, when 1141 Lifetime Pro Tour Points show up at the feature match area. Phoenix Foundation needs no further introduction, so we'll advance straight ahead to Burkas. Burkas are Nicolai Herzog, Tuomo Nieminen and Anton Jonsson, the star-packed team from Scandinavia that are more than able to stop Marco, Kai and Dirk now and here before things will get out of hand again…  
  Both teams are 4-0.
 
 We sat down at Marco's and Nicolai's table to watch a match that would be short but sweet.
@@ -117,7 +117,7 @@ More lands were dropped and Nicolai made Sundroplet, but every turn Marco's army
 
 Game 3: Game 3 would not be played in the same fashion as the prior games; both Dirk and Kai won their matches against Tuomo and Anton, so Nicolai and Dirk made their match into some sort of decktest session.
 
-![](https://www.wizards.com/sideboard/images/gpboc04/fm3_2.jpg)
+![](https://i.ormos.uk/5e/6c/5e6cc93a6b775eb2020b3717458700feb052dafdab4cc7c1af9b1e4d4ee54f96.jpg)
 
 Some nice plays were still made; Marco made a turn 3 Quicksilver Behemoth and Nicolai Chittered Rats Marco on turn 4. Carry Away stole a Vulshok Battlegear from Nicolai, so Sword of Light and Shadow was set on Recurring Rats Mode, but Marco thwarted that plan and destroyed the Sword. Nicolai tried Screams from Within on an equipped Myr and when the Myr got unequipped, it died on the spot. Last lesson we learned was that Screams on a Behemoth gets rid of the Screams, but that's always better than to put it on one of your own creatures. Still, Nicolai won the playtest match.
 

@@ -84,25 +84,25 @@ render_recovery:
 Quick. What color is this card?
 
   
-![](http://wizards.com//mtg/images/daily/stf/stf96_soulbound.jpg)
+![](https://i.ormos.uk/5b/35/5b35d312c62dc20379802efce543cc5fcd12357f252cd5d4f6227466ce6891b8.jpg)
 
 Soulbound Guardians | Art by [Erica Yang](https://web.archive.org/web/20100623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Erica+Yang%22%5D)
 
 What about this one?
 
-![](http://wizards.com//mtg/images/daily/stf/stf96_forked.jpg)
+![](https://i.ormos.uk/27/e3/27e3ca35c54a4fde9488df8ce5abe9482f714e725163153a7db7a0a5e8919805.jpg)
 
 Forked Bolt | Art by [Tomasz Jedruszek](https://web.archive.org/web/20100623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Tomasz+Jedruszek%22%5D)
 
 What about this one?
 
-![](http://wizards.com//mtg/images/daily/stf/stf96_zone.jpg)
+![](https://i.ormos.uk/14/de/14de42034c73b981094e61caf922a97abbf4b5aef107979bd6924feac89a4900.jpg)
 
 Awakening Zone | Art by [Johan Bodin](https://web.archive.org/web/20100623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Johann+Bodin%22%5D)
 
 All fantastic pieces of art. All in deep blues, magentas, and turquoises. *None* of them blue cards.
 
-![](http://wizards.com//mtg/images/daily/stf/stf96_3Cards1.jpg)  
+![](https://i.ormos.uk/33/1f/331f403de300c2b48b4c8dba472d0a81e7aa8067a3ee3f556464346a12eb8c02.jpg)  
 
 In each case, the *palette*—the artist's selection of colors—doesn't match the colors of the card on which the art appears. So what gives? Don't the artists *know* what colors their cards are? Why does the art diverge so far from the color of the card?
 
@@ -118,7 +118,7 @@ We don't ... we don't do that anymore.
 
 Today we look at the reasons why.
 
-![](http://wizards.com//mtg/images/daily/stf/stf96_theFrame.jpg)  
+![](https://i.ormos.uk/f2/b9/f2b92876fb73e4a10a53bf85c1a09a76479c8144af1340ff778a98b0de939c7a.jpg)  
 
 When we say "card frame" or simply "frame," we mean the sum of all the visual elements that contain the card's game text, creative text, symbols and art (but that aren't these elements themselves). The frame includes the textured rectangle just inside the black border; the subtler texture that you see behind the name bar, type bar, rules text box, and power/toughness box; and the thin pin lines that run around and between all of those spaces.
 
@@ -140,7 +140,7 @@ But the thing is, we already constrain our artists puh-lenty. These poor, courag
 >  Action: A human or elf nature mage has just had his/her spell foiled, and the spell's remnants have exploded like a paint bomb. The nature mage stands in front of a rock face, bracing from the blasted-apart spell, and the "spell-stuff" is splashed all over the mage and the rock face behind him/her. The splashed stuff gives the impression of a radial splatter painting, and the splatter, through some kind of strange magic, forms a rough, partial landscape "painting" from the spashes of spell goo.  
 >  Focus: The exploded spell and the 'art' it has created
 
-![](http://wizards.com//mtg/images/daily/stf/stf96_deprive.jpg)
+![](https://i.ormos.uk/d5/f3/d5f3324880b8f1bc2bfbfc6c01502104e1defe14e003b0943d90d2b37b99727d.jpg)
 
 [Deprive](https://web.archive.org/web/20100623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deprive) | Art by [Izzy](https://web.archive.org/web/20100623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Izzy%22%5D)
 
@@ -164,9 +164,9 @@ Palette is a sledgehammery way to express a card's color. But "color" means a lo
 
 *In fact, even if all **Magic** art were grayscaled into black-and-white, I'll bet you could usually still tell what color a creature was.*
 
-![](http://wizards.com//mtg/images/daily/stf/stf96_gray1.jpg)  
-![](http://wizards.com//mtg/images/daily/stf/stf96_gray2.jpg)  
-![](http://wizards.com//mtg/images/daily/stf/stf96_uiyfv45dfgherv.jpg)  
+![](https://i.ormos.uk/08/d7/08d71f3407b838151bfedf0658c5365dbf0236650eae5319ce670142c370eb49.jpg)  
+![](https://i.ormos.uk/66/ab/66abce83cc33c4ce9ff109d377bfe78f4edcd3200dbf8a99672f4b7795d35157.jpg)  
+![](https://i.ormos.uk/99/0c/990c89e824ffca9848f025d9060356671bcb5326f1bfe7d39e090819c6e4e568.jpg)  
 
 Color palette is a great tool for expressing mana color, and having the two match satisfies most players' expectations. But we find it much more powerful to focus on matching up a card's color with subject matter that expresses that color's values. It's more subtle, but in the long run it can create deeper, more meaningful, more long-lasting impressions of the **Magic** Multiverse.
 
@@ -184,7 +184,7 @@ If you're illustrating a "green creature" in a "forest," you're probably natural
 
 When it's important, we do sometimes ask the artist to use colors that *contradict* the "color line" or "location line" in the art description. The Eldrazi, for example, are defined in part by their surreal, otherworldly magentas and teals and royal blues, frame color be damned. That helps them look distinct from the more traditional Zendikarian creatures and spells in those "brood lineage" colors—and just helps them feel like Æther-born weirdos.
 
-![](http://wizards.com//mtg/images/daily/stf/stf96_3Cards2.jpg)  
+![](https://i.ormos.uk/97/a6/97a6bbec40602856f9dbeab12d3bd6ba322a066ff9b002abddeee70330df7cb9.jpg)  
 
 A card's mana color and its art's color palette are different things. We learned to decouple the two from each other, and **Magic** is richer for it. 
 
@@ -198,7 +198,7 @@ Letter of the Week
 
 Good question, Pye—and I've gotten a similar question from several readers. The designers set out to make four decks for *Archenemy*—four, which is a number that happens to be conspicuously *not five*. I'm not privy to all the details of how decisions like that "four" get made; there's a delicate mathematical dance to weigh all the costs and benefits of all our products, and I'm not one of the dancers (which suits me). But I believe *Archenemy* was largely set up to fit the model that *Planechase* provided, and four worked well last time, so four it was. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf96_arch.jpg)  
+![](https://i.ormos.uk/bf/b4/bfb4f55d76f9832c5be237f1013bf036587431ffd3357e418f3d18ef741788fc.jpg)  
 
 Once we knew that four was to be the number to count—and that the number of the counting would be four—we created a list of fun, villainous scenarios to give identity to the decks and to flavor their infamous schemes. Although schemes are colorless and can be paired up with wickedness of any color, the flavor scenarios that we liked the best tended to fall along color lines—ferocious dragons, the restless dead, nature run wild, and mad artifice. And although we like how good and evil can appear in *every* color, white's color values do tend to overlap with traditional morality a lot of the time, and so the white-aligned scenarios we came up with didn't have the same recognizable villain-punch as the others. So, even though the color white appears in the [Trample Civilization Underfoot](https://web.archive.org/web/20100623000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/467) deck and the [Assemble the Doomsday Machine](https://web.archive.org/web/20100623000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/462) deck, the number of the counting was four, and so white was the color that was "left out" of having its own villainous-scenario-slash-game-pack.
 

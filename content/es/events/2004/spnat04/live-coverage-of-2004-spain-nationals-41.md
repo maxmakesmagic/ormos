@@ -58,7 +58,7 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/spnat04/fm2_1.jpg)
+![](https://i.ormos.uk/de/15/de1510253fc354eb3ad87a97a1f2b939fc3b0d48b0e429867f3794a2b55b08ab.jpg)
 
 Se enfrentan en la segunda ronda un jugador habitual de Pro Tours que ha logrado buenos resultados últimamente, Javier Pérez, contra Ángel Perez, reciente TOP8 del PT San Diego. 
 

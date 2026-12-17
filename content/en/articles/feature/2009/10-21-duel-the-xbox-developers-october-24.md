@@ -52,7 +52,7 @@ archive_source:
   sha256: 090f92e1668856621f5442f260f44928651909bb22a07f82990e9d5f9592ad6a
 render_recovery: []
 ---
-### ![](http://archive.wizards.com/mtg/images/daily/features/feature43c_dotpLogo.jpg)Xbox LIVE® Arcade – Game with Developers – October 24, 2009
+### ![](https://i.ormos.uk/f0/bc/f0bc9c00c15285a839805ed6b8b984c79708a89b1c5e30d21cf4d73f9213319f.jpg)Xbox LIVE® Arcade – Game with Developers – October 24, 2009
 
 Team members from Stainless Games, Ltd., Wizards of the Coast, Microsoft, and other **Magic** developers behind [**Magic: The Gathering Duels of the Planeswalkers**](https://web.archive.org/web/20091021000000/http://archive.wizards.com/Magic/Digital/DuelsOfThePlaneswalkers.aspx) Expansion Pack 1 will play Xbox LIVE® Gold Members on Saturday, October 24.
 

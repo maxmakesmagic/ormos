@@ -73,7 +73,7 @@ Michael Sigrist went first, and, subverting all expectation, started very slowly
 
 Sigrist cast a [Steel Overseer](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) and accepted the trade Chackonal offered him when a plated-up [Memnite](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) marched into the red zone. Though the Overseer was often the key to the match, the [Cranial Plating](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) required Sigrist to save all the damage he could and hope to attrition out Chackonal. However, it didn't look like Chackonal was planning on slowing up.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/sf_sigrist.jpg)  
+![](https://i.ormos.uk/fa/88/fa88419a8fbbf272399e2b5e50c815b2852f40b0aa71cb43abc5681eb139e508.jpg)  
 *Michael Sigrist* 
 
 Chackonal continued to gas out with [Arcbound Ravager](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) and [Ornithopter](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter). He equipped the [Signal Pest](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) with the [Cranial Plating](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) and offered second trade with [Vault Skirge](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge). It was again accepted.
@@ -88,7 +88,7 @@ Even more "flurrious" than the flurries before, artifacts flew around the battle
 
 **Vipin Chackonal 1 – 0 Michael Sigrist**
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/sf_chackonal.jpg)  
+![](https://i.ormos.uk/9f/c4/9fc4f05f1dafa76cbb5205eb761fa7174adf61234f6060fbee403d08a4c01de7.jpg)  
 *Vipin Chackonal* 
 
 **Game Two**

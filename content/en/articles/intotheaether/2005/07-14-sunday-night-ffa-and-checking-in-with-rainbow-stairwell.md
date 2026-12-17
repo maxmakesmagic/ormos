@@ -1723,7 +1723,7 @@ If you're curious, they have a great archive of all the past winning decklists a
 
 ### Behind the Curtain: Decks that Wizards Plays – Alan Comer
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/Worlds2001/958.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>At Worlds '01, having a blast as always.]</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/5c/95/5c9589a9db8d044dcc4926d554c67a341bdf3e99287284272cdcf504f577867d.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>At Worlds '01, having a blast as always.]</td>&#10;    </tr>&#10;  </tbody></table>
 
 Alan Comer contacted us and wanted to share one of his recent deck concoctions. I'm hoping that this might inspire other Wizards employees to share their decks on Into The Aether periodically (hint hint)! Let us know if you'd like to see more of this sort of thing.
 

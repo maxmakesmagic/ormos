@@ -94,7 +94,7 @@ render_recovery:
   - Kagemaro's Clutch
   occurrences: 65
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptlon05/f2_hoaen.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rich Hoaen carries a powerful Limited reputation.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a5/3f/a53fd80aecae255aea4c8380c2061b7cfef5273331a38b418c51bc7797388cec.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rich Hoaen carries a powerful Limited reputation.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 When I wrote my preview for this tournament, there were two clear favorites coming into the weekend - Anton Jonsson and Richie Hoaen. Scott Johns covered Anton's draft while I perched behind Richie (with an eye on Josh Ravitz, who was stationed one player removed to Richie's right). Hoaen and I had a friendly wager going for this weekend as to who was going to finish higher in the standings, Josh or Nicolai Herzog, and I was going against the man Mike Flores has dubbed "Rabbit."
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 93edce858e6986fcbfc6367be962574531818cb89c6339390e98abfe1cfd1e14
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/582.jpg)
+![](https://i.ormos.uk/c1/3b/c13b6520489a97855ad7df7c623feb6860c5ebf32f9761c3fa72a999d920e36f.jpg)
 
 日本対台湾とお隣同士の対戦となった 3 回戦。  
  同じ青白対決となった森田対 Weng またの名を Dr.Wong 、戦前の予想では Sunscape Battlemage や Mystic Snake のあるぶん Weng が有利と思われたが果たしてアジアトップの意地を見せられるか？
@@ -60,7 +60,7 @@ Weng マリガン
 
 森田 1-0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/581.jpg)
+![](https://i.ormos.uk/ec/59/ec591fd95cf9c1831296ef58f22064cf14548259cf342b596b843461fb899d94.jpg)
 
 2 本目
 
@@ -74,7 +74,7 @@ Weng マリガン
 
 Weng マリガン
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/580.jpg)
+![](https://i.ormos.uk/fb/69/fb696e4a2a224345084625b39a6131a8b45f40cb3bc6a1160e0441f61f97ef00.jpg)
 
 3 本目は Weng が Thornscape Apprentice 森田が Phyrexian Rager と互角の展開、しかし今度は Weng がクリーチャーを引かない、一方の森田も Helionaut 以外の攻撃クリーチャーを引かず Weng のライフが一点ずつ減っていくという地味な展開、しかし Weng は Sunscape Battlemage を引き当ていっきに場、手札とも Weng 有利へと傾いていく。 Weng はさらに Jungle Barrier 、 Penumbura Bobcat と召喚し、場を完全に支配して遂には攻撃クリーチャーである Steel Leaf Paladin を召喚、しかも手札に Mystic Snake を返して、である。森田は Sunscape Familier に Wing of Hope のエンチャントを試み、その Wing of Hope を巡るカウンター合戦により Mystic Snake を Prohibit でカウンターする事に成功する。なんとか Steel Leaf Paladin が止まったかに見えたがすぐに Rushing River で Wing of Hope ははがされ、またも窮地に立たされた森田だった、が Aurora Griffin 、 Dromar's Attendant と引き当て、何とか場を膠着させる事に成功しつつあった。そして場が膠着しつつあったそのとき、何を思ったか突然 Weng は全軍アタックをする。しかし森田の手には隠し持っていた Jilt が・・・、この Jilt により相手の場はいっきに崩壊、結果的にこの無謀とも言えるアタックにより崩れた場を Weng は立て直す事ができず、自滅した格好となった。
 

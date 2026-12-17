@@ -67,7 +67,7 @@ render_recovery: []
 
 さて、この久々のアトランタでのプロツアーはチーム戦フォーマットで行われるわけだから、本稿では注目すべきいくつかの有力チームについて皆さんに予習していただこうと思う。ただ、一番に取り上げさせていただくトピックは「とある強豪チームが解散してしまった」というニュースになってしまった。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos03/810.jpg">&#10;        <i>在りし日のPhoenix Foundation、（左から）Baberowski、Blume、Budde</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/29/7a/297a57ba5c849180df389882da329651bb5c1d6f40b83c2b168b120479d08d0b.jpg">&#10;        <i>在りし日のPhoenix Foundation、（左から）Baberowski、Blume、Budde</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **・Phoenix Foundation**（ドイツ）…トリオ解消  
 **Kai Budde  
@@ -111,7 +111,7 @@ BuddeとJorstedtが組んだ新チームが注目の存在であることは間�
 
 残念ながら、国内各地のプロツアー予選を突破したチームの参戦状況は把握できていないが、強豪たちのラインナップについて小室 修から情報を提供してもらうことが出来た。もちろん、プロツアー名古屋で優勝を飾った小室もプロツアー・アトランタに参戦するそうだ。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gposaka05/t4_fb.jpg"><i>www.shopfireball-pros.comの(左から)石田、池田、岡本</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/37/2e/372e60abc0d599aaa381d9605ba6e5912ff2857a699ef51d3b7eba6cdb75118a.jpg"><i>www.shopfireball-pros.comの(左から)石田、池田、岡本</i></td></tr></tbody></table>
 
 **・www.shop-fireball-pros.com  
  石田 格（東京）  
@@ -122,7 +122,7 @@ BuddeとJorstedtが組んだ新チームが注目の存在であることは間�
 
 彼らと国内で双璧をなすライバルチームの「**P.S.2**」が**黒田 正城**の仕事の都合で参戦できない以上、「Fireball」は事実上の日本勢大本命チームと言っていいだろう。石田の非凡さばかりが強調されるが、ともに個人戦プロツアーで決勝ラウンドを経験している両翼の力強さを決して忘れてはならない。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gposaka05/t4_gb.jpg"><i>GatosBrilhantes（左から）の志村、小室、笹川</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d2/fe/d2feeaa970dd1634953748e1bc08a7c226e0c213ff60358f3d9896dbcfff223a.jpg"><i>GatosBrilhantes（左から）の志村、小室、笹川</i></td></tr></tbody></table>
 
 **・Gatos Brilhantes  
  笹川 知秀（山梨）  
@@ -135,7 +135,7 @@ BuddeとJorstedtが組んだ新チームが注目の存在であることは間�
 
 今の段階では国際的には「小室のチーム」という見方をされていることだろう。しかし、小室と志村はこのチームのことを「笹川のためのチーム」と断言しており、**笹川 知秀**がそんな仲間たちの期待に応えることが出来れば、このチームはさらに一段上の高みへとのぼれるはずだ。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gposaka05/feat14_2.jpg"><i>Hanatakkadakaの（左から）東野、藤田（剛史）、藤田（修）</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ba/d0/bad0c264900ec8761a6f2b4232a8c85eeb7c870af93bc7bd44a33ad1c27f2f47.jpg"><i>Hanatakkadakaの（左から）東野、藤田（剛史）、藤田（修）</i></td></tr></tbody></table>
 
 **・Hanatakkadaka  
  藤田 剛史（大阪）  
@@ -150,7 +150,7 @@ BuddeとJorstedtが組んだ新チームが注目の存在であることは間�
 
 アトランタでこのチームが大きな成果を挙げたとしても、それが「波乱」と呼ばれることは決して無いだろう。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gposaka05/t4os.jpg"><i>One Spinの（左から）斉藤、津村、鍛冶</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e3/36/e33674e529ca090bf927cbff9cb9d40f1283246cf7b4c04a58bad4c56dc03583.jpg"><i>One Spinの（左から）斉藤、津村、鍛冶</i></td></tr></tbody></table>
 
 **・One Spin  
  鍛冶 友浩（埼玉）  

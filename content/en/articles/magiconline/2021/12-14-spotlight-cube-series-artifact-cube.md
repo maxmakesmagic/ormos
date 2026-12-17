@@ -73,7 +73,7 @@ Welcome to *Artifact Cube*! This will be the *Magic Online*'s spotlight cube run
 
 *   [![Digsite Engineer](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Digsite+Engineer)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Digsite+Engineer)
 *   [![Master Transmuter](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+Transmuter)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter)
-*   [![Disciple of the Vault](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disciple+of+the+Vault)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault)
+*   [![Disciple of the Vault](https://i.ormos.uk/67/ab/67ab66e332d265eb9cbd11644914bae0d358752d2fafeb292e93fcd3ce9ecb7f.jpg)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault)
 *   [![Bludgeon Brawl](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bludgeon+Brawl)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bludgeon+Brawl)
 
 *Artifacts-matter cards as Richard Garfield intended.*
@@ -95,7 +95,7 @@ Cubes generally exist on a spectrum, with "good stuff" on one end and "synergy" 
 *   [![Ingenuity Engine](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ingenuity+Engine)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ingenuity+Engine)
 *   [![Coveted Jewel](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coveted+Jewel)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coveted+Jewel)
 *   [![Prototype Portal](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prototype+Portal)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prototype+Portal)
-*   [![Mycosynth Golem](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mycosynth+Golem)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem)
+*   [![Mycosynth Golem](https://i.ormos.uk/83/d2/83d277e57f85842531f238f04c8a62efc32022e8e0dcf9636bcb06b5e5557234.jpg)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem)
 
 Artifact Cube *asks the simple question: what will you create?*
 
@@ -136,7 +136,7 @@ So now that you know the deal, how does this dang thing actually work? Most of o
 And while that's sometimes true in this environment, the one thing every color cares about is . . . artifacts! That leads to a much less "on rails" environment. Each draft of 45 cards will have an *extremely* high amount of playables, in part because over half the cube is colorless, but also because there are only four colors present to begin with.
 
 *   [![Signal Pest](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Signal+Pest)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest)
-*   [![Krark-Clan Ironworks](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark-Clan+Ironworks)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks)
+*   [![Krark-Clan Ironworks](https://i.ormos.uk/70/58/7058699f9b7e0edf41f5b9e4183b7a757d050d51dd129987bde09b64e133560d.jpg)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks)
 *   [![Academy Manufactor](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Academy+Manufactor)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Manufactor)
 *   [![Phyrexian Triniform](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Triniform)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Triniform)
 *   [![Nettlecyst](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nettlecyst)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettlecyst)
@@ -158,7 +158,7 @@ It's a school of thought that when all your special pieces are similar, none are
 *   [![Trickster's Talisman](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trickster%27s+Talisman)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickster%27s+Talisman)
 *   [![King Macar, the Gold-Cursed](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=King+Macar%2C+the+Gold-Cursed)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Macar%2C+the+Gold-Cursed)
 *   [![Goblin Engineer](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Engineer)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Engineer)
-*   [![Welding Jar](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Welding+Jar)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar)
+*   [![Welding Jar](https://i.ormos.uk/d4/30/d430904ef31c442e677bde5fb3f524e52ef81b14d9c8e9247aedc037fb5613cc.jpg)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar)
 *   [![Breya, Etherium Shaper](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breya%2C+Etherium+Shaper)](https://web.archive.org/web/20211214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breya%2C+Etherium+Shaper)
 
 *And, finally, just some more sweet cards to show you as a send-off.*

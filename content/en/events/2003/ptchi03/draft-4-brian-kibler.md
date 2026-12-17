@@ -55,7 +55,7 @@ render_recovery: []
 ---
 Pod:
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a773.jpg) 
+![](https://i.ormos.uk/13/13/1313b4516a937470058f59d3be94c744f14fcbf85a0c8344a5d171e9e3612a29.jpg) 
 
 1.  Bram Snepvangers
 2.  Ben Rubin
@@ -85,7 +85,7 @@ There seemed to be a great deal of cooperation going on, as Kibler wheeled Profa
 **Sideboard:** And what was your response?  
 **Kibler:** Oh, my response was that I was drafting basically me, Ben and Chris against the rest of the table. We didn't have any agreements going in, but we pretty much had the understanding that we were drafting for at least one of us to make Top 8. So, we were drafting to make at least one of our decks 3-0. Benafel's deck is very, very, very good. I haven't seen many better decks in this format. I think my deck is also very good, but it's not on par with triple Sparksmith and the rest of the gas he has.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a789.jpg) **Sideboard:** I'm hoping you have some sort of split with Benafel, because otherwise...  
+![](https://i.ormos.uk/00/d1/00d1e9c46af8ea34de81fa19fd33601fed3c031adf87bcfe67e9417efb44486a.jpg) **Sideboard:** I'm hoping you have some sort of split with Benafel, because otherwise...  
 **Kibler:** We actually didn't have anything pre-arranged, but I don't imagine that I will be disappointed if he happens to 3-0 partly due to my drafting.
 
 **Sideboard:** You were going to force white from the start, right?  

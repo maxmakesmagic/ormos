@@ -75,7 +75,7 @@ When asked if I would like to do another etymological Arcana I didn't hesitate t
 
 There's no reason not to start with the obvious choice. The word *annihilation* entered English in the 1630s and came to us from Late Latin via Middle French. It derives from *annihilate*, which comes from Latin *ad* (to) + *nihil* (nothing). And the cheery word root "nihil" itself appears in [seven card names](https://web.archive.org/web/20150325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+%5bnihil%5d) in *Magic*, including, of course, [Decree of Annihilation](https://web.archive.org/web/20150325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Annihilation):
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree%20of%20Annihilation)](https://web.archive.org/web/20150325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree%20of%20Annihilation)
+[![](https://i.ormos.uk/11/06/1106ec5c8947821503634eb666814b474f37aab3ab88790c2f8a8e7de44cdab3.jpg)](https://web.archive.org/web/20150325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree%20of%20Annihilation)
 
 The *cata*\- word element is found in the names of two different board wipes in *Magic*, Cataclysm and Catastrophe. Today, of course, I'm talking about Cataclysm.
 

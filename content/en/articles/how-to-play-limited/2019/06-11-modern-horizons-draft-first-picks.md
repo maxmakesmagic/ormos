@@ -84,7 +84,7 @@ Today, we are going to look at where you want to be when starting a *Modern Hori
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fallen+Shinobi)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Shinobi)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis)
+[![](https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giver+of+Runes)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giver+of+Runes)
 
@@ -98,7 +98,7 @@ These are the cards you hope to see when you crack your pack. This category has 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kess%2C+Dissident+Mage)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kess%2C+Dissident+Mage)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)
+[![](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pashalik+Mons)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pashalik+Mons)
 
@@ -108,7 +108,7 @@ These are the cards you hope to see when you crack your pack. This category has 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battle+Screech)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Screech)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Future+Sight)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight)
+[![](https://i.ormos.uk/d1/65/d1656d7bd7ccc5fdb9916a43e68fbd1571f02d05297fd948c5937f930b4b232e.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mist-Syndicate+Naga)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mist-Syndicate+Naga)
 
@@ -152,7 +152,7 @@ Cards from this list make me quite happy as well. Here, we've got a collection o
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Cultivator)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Cultivator)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exclude)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude)
+[![](https://i.ormos.uk/ec/ab/ecabed9670bb29e13d032247496e68c3a361e722d8b7e8fa5f37e537d692111d.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spiteful+Sliver)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteful+Sliver)
 
@@ -170,7 +170,7 @@ Cards from this list make me quite happy as well. Here, we've got a collection o
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graveshifter)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveshifter)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firebolt)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt)
+[![](https://i.ormos.uk/77/67/7767d544abaf71ee5807fb15adfddd92d442ba9c5770d8dc21afbb64abccb165.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Conviction)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Conviction)
 
@@ -192,11 +192,11 @@ Cards from this list make me quite happy as well. Here, we've got a collection o
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rain+of+Revelation)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rain+of+Revelation)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Man-o%27-War)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
+[![](https://i.ormos.uk/5a/d4/5ad406ffcd9553cf9ecff507ef76366375e401a59cb5e21316c51a24159da4af.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyrophobia)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrophobia)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Rage)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)
+[![](https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trumpeting+Herd)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trumpeting+Herd)
 
@@ -252,7 +252,7 @@ This category is made up of your good commons, solid uncommons, and middle-of-th
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Webweaver+Changeling)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Webweaver+Changeling)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Blossoms)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms)
+[![](https://i.ormos.uk/41/76/4176734f6dc82de9ab770c3f08ea63828a5e477012cfdfa6e328ee62e6dfa834.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Irregular+Cohort)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irregular+Cohort)
 

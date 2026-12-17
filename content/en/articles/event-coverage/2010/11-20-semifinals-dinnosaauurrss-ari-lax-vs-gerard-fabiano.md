@@ -56,7 +56,7 @@ As Gerry Thompson shambled by Ari Lax he loudly grumbled, "DINOSAUURSS." Lax lau
 
 A [Kemba's Skyguard](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kemba%27s+Skyguard) died to a quick [Galvanic Blast](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast), and Lax smiled as still had a [Gold Myr](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) alone on the board. Fabiano's [Strider Harness](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strider+Harness) follow-up wasn't incredible against a turn-four [Molder Beast](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Beast). "And so it begins," Lax said as his Beast attacked. Post-combat he cast an even-bigger [Alpha Tyrranax](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Tyrranax). It was 20-16 in Lax's favor. DINNOSSAAUURRSS!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/sffabiano.jpg)
+![](https://i.ormos.uk/f4/0c/f40ca9880fa1bafdf41c3f84ddb3af4b84690117f7c80bab60223c1ddb95a113.jpg)
 
 *Random Tokens!*
 
@@ -84,7 +84,7 @@ Gerard continued to play with his opponent in-game to the point where I could ba
 
 "They're all in my hand," he mused. "Hey, how are you going to cast [Molder Beast](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Beast) turn four without your Myr?"
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/sfari.jpg)
+![](https://i.ormos.uk/08/1b/081b2f6a50fc6906dbaa22bca2ae76e466156f1baa38b58899365ca4a3637e19.jpg)
 
 *Molder Beasts!*
 

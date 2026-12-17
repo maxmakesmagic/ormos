@@ -69,17 +69,17 @@ The images available are Dragon Mage by Matt Wilson; Soul Collector by Matt Wils
 
 ### Exclusive *Scourge* Desktop Images
 
-![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/scourge/images/wallpaper/sc_wallpaper_1_thumbnail.jpg)
+![](https://i.ormos.uk/a9/ce/a9cec60b633afed62d59f272f4fc6ef910351d00e9b60d45964ec0e464442486.jpg)
 
 [1024x768](https://web.archive.org/web/20030508000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/scourge/images/wallpaper/sc_wallpaper_1_1024x768_en.jpg)  
 [800x600](https://web.archive.org/web/20030508000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/scourge/images/wallpaper/sc_wallpaper_1_800x600_en.jpg)
 
-![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/scourge/images/wallpaper/sc_wallpaper_2_thumbnail.jpg)
+![](https://i.ormos.uk/be/78/be781fa824f721e03bebfb8f3772c43d72faa58d07f5d344f9c68bd007845b65.jpg)
 
 [1024x768](https://web.archive.org/web/20030508000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/scourge/images/wallpaper/sc_wallpaper_2_1024x768_en.jpg)  
 [800x600](https://web.archive.org/web/20030508000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/scourge/images/wallpaper/sc_wallpaper_2_800x600_en.jpg)
 
-![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/scourge/images/wallpaper/sc_wallpaper_3_thumbnail.jpg)
+![](https://i.ormos.uk/8d/1d/8d1dcd5297636fd5d97e8f66a8d2bab5aa18a302cdcc68ecead638e7914d6771.jpg)
 
 [1024x768](https://web.archive.org/web/20030508000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/scourge/images/wallpaper/sc_wallpaper_3_1024x768_en.jpg)  
 [800x600](https://web.archive.org/web/20030508000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/scourge/images/wallpaper/sc_wallpaper_3_800x600_en.jpg)

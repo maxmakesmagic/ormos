@@ -71,7 +71,7 @@ Soon after, each of Huang's threats were deftly maneuvered, one after another. [
 
 When [Jace, Architect of Thought](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) flipped over another [Sphinx's Revelation](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), it was enough to convince Huang to pack up his cards. There was no way he was beating another seven cards.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/qf_wei.jpg)  
+![](https://i.ormos.uk/a9/92/a9922f628433f07c1d5890f1af110922ea0152b77a64d3db93bb8c1b6e861179.jpg)  
 *Wei buries Huang with card advantage, gifted by [Sphinx's Revelation](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation).* 
 
 **Game Two**
@@ -80,7 +80,7 @@ Huang mulliganed again but managed to put up a strong start comprising [Sylvan C
 
 When Huang summoned a potentially lethal [Ghor-Clan Rampager](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager), Wei countered it with [Syncopate](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate), before untapping to drop [Elspeth, Sun's Champion](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion). However, Huang was ready with another copy of the bloodrush creature, allowing his trio of Satyrs to trample past Wei's soldiers for the win.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/qf_huang.jpg)  
+![](https://i.ormos.uk/99/2e/992e8b8c99464c78da0dc46be2a79a36b820bebffea776057f468ed3b1c2b9c9.jpg)  
 *Huang equalizes the score, with the aid of Xenagos in both his incarnations.*
 
 **Game Three**
@@ -91,6 +91,6 @@ The attrition tango started once again, and Wei proceeded to nullify each of Hua
 
 With Wei sitting at ten lands, either of the [Sphinx's Revelation](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation)s in his hand would seal the deal for him. Refusing to concede, Huang lay in wait as he gradually got overwhelmed by [Jace, Architect of Thought](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) and [Elspeth, Sun's Champion](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/qf_board.jpg)
+![](https://i.ormos.uk/4d/13/4d1395db11d0c0fb378c0e3fa9eb6b71e6a284504baab30c3dace519f6804977.jpg)
 
  **Wei Yifan defeats Huang Hao-Shan 2-1 on the back of his [Sphinx's Revelation](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation)s and advances to the semifinals.**

@@ -357,7 +357,7 @@ render_recovery:
   - Static Orb
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpmil02/916.jpg)
+![](https://i.ormos.uk/ed/45/ed451ec7b6c390e04d566e1d09aeb2b64f279609b6c4dd0e035143432c7642a8.jpg)
 
 Patrick Chapin, who has two PT Top 8s and an invite to the Invitational under his belt, came to the table with a blue-green deck boasting Squirrel Nest, Opposition, Wild Mongrel, countermagic, and other good cards that could slam the opponent down or gain control of the board. On the other side of the table was man on a roll Eric Taylor with the red-white-blue Goblin Trenches deck. Chapin and Taylor are long-time friends and playtest partners from the Detroit region, and I'm sure they would have like to avoid this pairing.
 
@@ -367,7 +367,7 @@ Taylor's painlands (Shivan Reef and Adarkar Wastes) started to haunt him as he a
 
 Patrick Chapin - Eric Taylor 1-0
 
-![](http://www.wizards.com/sideboard/images/gpmil02/917.jpg)
+![](https://i.ormos.uk/17/15/1715d573cb6847002319d2f1c9a997ec2143f07babb9a0c77bd053a8a0109d02.jpg)
 
 Taylor sideboarded in his Gainsays, Lightning Angels, and Meddling Mages. But Chapin had his own token generator up his sleeve, Bearscape.
 
@@ -379,7 +379,7 @@ A Goblin Trenches sealed the game. Despite having oodles and oodles of cards in 
 
 Patrick Chapin - Eric Taylor 1-1
 
-![](http://www.wizards.com/sideboard/images/gpmil02/918.jpg)
+![](https://i.ormos.uk/46/4d/464d9606bcedb3c41a97682056c4274a7bb7d3d01f3fccde7dcbe62fdd98336a.jpg)
 
 Chapin enjoyed the playing-first advantage in game 3. Yet again, he played a Merfolk Looter on the second turn. Taylor was not amused. "Just more of the same." He Counterspelled a Wild Mongrel, and waited until Chapin used the Looter at the end of his fourth turn. Chapin asked "are you the type of guy who has a Flametongue Kavu?" But it was Fire that fried the fish and tied the game at 19-19. 
 

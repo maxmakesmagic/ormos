@@ -44,7 +44,7 @@ archive_source:
   sha256: d94542e84773bf961645860d708aa9ed7d10c298569fcec8e8d56f857c63cf04
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnor01/a722.jpg)
+![](https://i.ormos.uk/55/10/5510016f98c83dc8067d63b6f2360dca0cb2cc9f17e0c363f0816f18a0f7abd0.jpg)
 
 　プロツアーロサンゼルスのチャンピオン Michael Pusilnik とABU のレギュラーメンバー Noah Boeken との一戦。 Pustilnik は緑赤白。 Boeken は緑黒青。
 
@@ -56,7 +56,7 @@ render_recovery: []
 
 Pustilnik 1 - 0 Boeken
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnor01/a723.jpg)
+![](https://i.ormos.uk/fa/95/fa95cdb6d1d8a8ec985ca62ee0d5969484c54846581124d2a51d67ba45e24c0b.jpg)
 
 ### Game 2
 
@@ -70,7 +70,7 @@ Pustilnik 1 - 1 Boeken
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnor01/a721.jpg)
+![](https://i.ormos.uk/b7/eb/b7eb4886fb3f5355078481a55e61d98bc37f7f705c16c38e238933900852e79c.jpg)
 
 　前のゲームの嫌な負け方を振り払うかのようにPustilnik が序盤からクリーチャーを召喚し続け、Boeken を激しく攻撃する。《野生の雑種犬》を始めとする軽量クリーチャーから、フラッシュバックで出した《ワームの咆哮》まで、大小様々なクリーチャーで Boeken を攻めたてる。結局このゲームは Boeken がほとんど何もできず、そのまま Pustilnik が勝つこととなった。
 

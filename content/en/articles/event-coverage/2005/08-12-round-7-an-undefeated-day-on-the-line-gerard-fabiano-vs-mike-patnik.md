@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Standing atop the field at a perfect 18 points is Mike Patnik. Rewarded with a 3-0 performance from his White Weenie deck, Mike went into Round 7 in first place. A graduate of Pitt (the University of Pittsburgh, aka an institution attended by Magic's grand poobah, Randy Buehler - though he is technically still on sabbatical), Patnik is currently a graduate student in electrical engineering at CMU. He had no satisfactory answer when asked why he had yet to be recruited into Wizards' R&D.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm7_fabianopatnik.jpg)*Gerard Fabiano, left, and Mike Patnik sat near the top of Friday's standings.*
+![](https://i.ormos.uk/63/74/6374b572e57167659d4f8a339b4ae6e954a035a52899327a7ce5efb4b5b744da.jpg)*Gerard Fabiano, left, and Mike Patnik sat near the top of Friday's standings.*
 
 Across the table sat Gerard Fabiano. At 5-1, Gerard - one of the Seven Kings - was paired against Mike due to the oddity of four-round booster draft pods… *somebody* had to get paired up (and down).
 
@@ -72,7 +72,7 @@ Turn seven saw the first attack of this Defender vs. Cleric battle. Mike came in
 
 On Gerard's sixth turn, he revealed his insidious plan. Down came a [Swamp](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), his sixth land; down came [Haru-Onna](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haru-Onna). The descendant of Striped Bear replaced itself in Gerard's hand. Immediately afterward, the world's most lethargic [Petalmane Baku](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petalmane+Baku) finally made an appearance, bouncing the [Haru-Onna](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haru-Onna) back to Gerard's grip, readying her for next turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm7_patnik2.jpg)*Patnik missed a few key land drops in Game 1.*
+![](https://i.ormos.uk/62/3b/623b17ebec9df9c71828851e5025a8a759b2b6a4987ae539b20820807345b48c.jpg)*Patnik missed a few key land drops in Game 1.*
 
 Facing off against a board of [Traproot Kami](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traproot+Kami) and [Petalmane Baku](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petalmane+Baku), Mike elected not to attack. He missed yet another land drop.
 
@@ -100,7 +100,7 @@ Gracefully Patnik conceded. "I just wanted to see more of your deck."
 
 Though Patnik chose to kick off, the first play of the game was Gerard's second-turn [Dripping-Tongue Zubera](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dripping-Tongue+Zubera). Mike had a [Split-Tail Miko](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Split-Tail+Miko) on turn three, but the usually effective defensive creature could not prevent a hit for one the next turn. Gerard's third turn play, though, demanded attention: [Thief of Hope](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope)!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm7_fabiano2.jpg)*Fabiano's big eyes spotted a Round 7 victory.*
+![](https://i.ormos.uk/c8/cb/c8cb0c9b77d4b8dd9f89bbfc394dc53d1a451ad1ca510b2f5d1ed871a877b37a.jpg)*Fabiano's big eyes spotted a Round 7 victory.*
 
 Mike Passed the fourth turn, but Gerard had [Gibbering Kami](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Kami) on his fourth, triggering the [Thief of Hope](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope) for the first time. After Miko mitigated a little damage, Mike met his fifth turn with 17 life to Fabiano's 21. He once again played land and passed.
 
@@ -120,7 +120,7 @@ Gerard unsuccessfully flipped [Hundred-Talon Strike](https://web.archive.org/web
 
 Patnik came across the Red Zone, milking his slight advantage on the board. [Ashen-Skin Zubera](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen-Skin+Zubera) stole a [Plains](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) from him by jumping in front of [Torii Watchward](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torii+Watchward). Mike followed up with his [Descendant of Kiyomaro](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descendant+of+Kiyomaro) - this time he did have more cards.
 
-![Ornate Kanzashi](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ornate+Kanzashi)
+![Ornate Kanzashi](https://i.ormos.uk/ee/d7/eed7edb0cc303227a1b46561f1222d75669a64e3b36b5b034e9c5854194b4936.jpg)
 
 [Ornate Kanzashi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornate+Kanzashi) betrayed Gerard once again, flipping [Kitsune Blademaster](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Blademaster), another uncastable white spell. At least Patnik wasn't going to get it. This time when he came in with [Kami of the Waning Moon](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Waning+Moon), though, Gerard *did* show his opponent [Okiba-Gang Shinobi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi). Irony of ironies, the Okiba-Gang cleared its ninjutsu-enabling Kami once the Waning Moon returned to Patnik's hand.
 

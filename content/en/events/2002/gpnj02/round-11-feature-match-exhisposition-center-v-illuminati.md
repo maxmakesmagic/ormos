@@ -266,7 +266,7 @@ render_recovery:
   - Volcanic Spray
   occurrences: 292
 ---
-![](http://www.wizards.com/sideboard/images/gpnj02/882.jpg)
+![](https://i.ormos.uk/cd/fc/cdfc0613ed715b4d2f911ef93d9938713cc7732bf3ccecc57bae10244cf825cb.jpg)
 
 There is a time during every premiere event when the players come to the table to put their hopes and hearts on the line. With one more win ensuring a Top 4, these players had everything to lose, and everything to gain. A win here by either team will put them in the Top 4, and from there, the sky is the limit. For Illuminati, it would be just another trip to the money rounds. For Exhisposition Center, it would be a chance of a lifetime. With so much on the line there is no room for error, no room for mishap, and no second chances. It was truly a matter of sink or swim.
 
@@ -274,7 +274,7 @@ In the center of each team were the two most accomplished players for their resp
 
 The run down of the matchups were anything but atypical. BDM against Shvartsman was the blue/black mirror match. Zvi had a monstrosity four color green, against McKenna's green/black deck with a splash of white for Phantom Nishoba. At the ends, PJ and Justin Gary were both white, with red and black respectively. 
 
-![](http://www.wizards.com/sideboard/images/gpnj02/883.jpg)
+![](https://i.ormos.uk/45/ef/45ef0b97ece57684bf6de514485a511146d45c7694b198c712359771b80e34d0.jpg)
 
 I chose to watch the center match, as it promised lots of savage bashing with monsters, and who doesn't love monsters? In fact, game one was a savage bashing, but only one player really had monsters. Zvi came out blazing fast with Diligent Farmhand and Wild Mongrel, destroyed a Basking Rootwalla with a Crackling Club, and followed up with a Krosan Archer. Meanwhile, McKenna did, well, nothing. He was land flooded, and the game ended before turn ten.
 
@@ -284,7 +284,7 @@ On my left, BDM had just taken a game from Shvartsman by smashing into four 2/2s
 
 Games two was a bang up, as BDM never got past three mana, so this match came down to a crucial game three. With PJ having won his first game, and having a favorable match up, the Top 4 would come down to the winner of Shvartsman and BDM.
 
-![](http://www.wizards.com/sideboard/images/gpnj02/884.jpg)
+![](https://i.ormos.uk/02/7d/027d5e0c05b0068d96d90fd825e5c317967e4d10620fc2c6787c44a38a5d77a5.jpg)
 
 Alex's game was golden, or at least golden for his deck. Starting off with a Filthy Cur against BDM's slower deck is just fine. Enchanting said Filthy Cur with Arcane Teachings is a little bit better than just fine- I would go so far as to say it was perfect. BDM was under extreme pressure, but had to find an answer, digging with Deep Analysis. He dug even deeper when he flashed it back, trying to find some sort of bounce spell. The game seemed to have settled down, and BDM resolved Mesmeric Fiend, taking Shvartsman's Spelljack and letting his Masked Gorgon resolve. Shvartsman had the Repel and BDM was running out of time. A Last Rites was Spelljacked, letting BDM take out a newly summoned Psychatog, but the last card in Shvartsman's hand was Ghostly Wings. A 5/5 flying Filthy Cur is still a 5/5 flying creature, and BDM extended the hand.
 

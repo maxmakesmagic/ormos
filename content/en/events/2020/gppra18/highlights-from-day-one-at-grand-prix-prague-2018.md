@@ -83,7 +83,7 @@ Ever had the dilemma of having to choose between playing in Day Two at a Grand P
 
 "It's actually my pet card and I put it in every deck. It feels great to finally qualify because playing at the Pro Tour is the achievment that everyone wants to do and this means that I finally get to do it", said the German.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grafted+Wargear)](https://web.archive.org/web/20180825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafted+Wargear)
+[![](https://i.ormos.uk/0d/6b/0d6bb64743587d99fe274031fc4b67a92afeb8cfad385dd770853ab8096da595.jpg)](https://web.archive.org/web/20180825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafted+Wargear)
 
 The rest of the deck? Well of course:
 

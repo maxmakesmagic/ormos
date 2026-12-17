@@ -196,7 +196,7 @@ The next pack complicated the issue for Price; Tachasukjai opened at took Slice 
 
 After Price laid out the next pack, he fanned his drafted cards out on the table for all to see. Such behavior is probable cause for a warning from the judge, but no judge saw it. Price took a second Solar Blast, cementing himself in red/white. Mariani took a Nantuko Husk over Wirewood Savage, much to the chagrin of Nishioka; the Savage went all the way to Finkel.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a985.jpg)
+![](https://i.ormos.uk/c3/d9/c3d94a91f7d7e4e860e11a66cad6d35f57ef9cbee7d3e196d9b6d08f8f3de8b9.jpg)
 
 At this point, most of the table was set in their colors. Price was white/red, Mariani green/black, Ziegner blue/red, Nishioka white/black, Finkel green/red, and Williams white/black. All known archetypes, and a nice alternation between red and black. Williams and Nishioka were a little too close to be drafting the same deck, however, and Finkel stood to benefit.
 
@@ -204,7 +204,7 @@ Chapman and Tachasukjai, however, we in a real mess. It looked like Chapman was 
 
 Tachasukjai was looking good sticking to red, however. In the second set of packs he opened another Slice and Dice. But in the third go-around, he couldn't resist Visara the Dreadful. With his assortment of Krosan Tuskers and Birchlore Rangers, it will be interesting to see if he plays Visara and the Demon in his red/green deck. I'd consider doing so a mistake, but some players can't resist raw power.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a984.jpg)
+![](https://i.ormos.uk/90/8b/908b68a8f7c3737b627a399bda92e53fdcdda7aaee664d7bfbc3fc5d42ed885f.jpg)
 
 The rest of the draft wrapped up normally. Finkel nabbed a slew of Beasts, including two Venomspout Brackuses and three Tuskers. Williams got a pair of Glarecasters, which look to be his best chance of winning games. Chapman may end up having to play blue in his red/black deck. Price's deck is solid if unspectacular; he did get two Sparksmiths back-to-back at one point, which should give him hope. Mariani's green/black is not bad; his multiple Cruel Revivals can clear the way for his monsters. Ziegner's blue/red looked scarier than it ended up; even though he has two Lavamancer's Skills, a Lightning Rift, and Arcanis the Omnipotent, the rest of his cards are poor. And Nishioka's can stall with the best of them, but may have a hard time killing anyone.
 

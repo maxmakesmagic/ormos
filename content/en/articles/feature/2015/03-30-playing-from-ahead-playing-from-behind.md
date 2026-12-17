@@ -106,7 +106,7 @@ Instead, Craig thought through his possible paths to victory, and decided that t
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Char)](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)
+[![](https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg)](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)
 
 An *out* is a card or situation that you need to show itself in order for you to win. When you're losing a game, your focus needs to change from simply making obvious, sensible plays, to considering your outs. Figure out what your outs are, and play assuming that one of them will come up. If you successfully draw the card you need, you want to be in the best possible situation to take advantage and turn a loss into a win. If you don't, then the outcome will be the same as it would have been otherwise.
 

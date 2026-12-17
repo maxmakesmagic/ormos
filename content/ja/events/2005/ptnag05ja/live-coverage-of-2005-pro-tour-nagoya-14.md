@@ -167,7 +167,7 @@ render_recovery:
 ---
 　5 - 3 のラインで対峙する森田と小倉。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm9_1.jpg">&#10;      <i>森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/15/10/1510b57ac6736a3a2dd871373062d53554379c2d86fe86c2a2343ac6a56f9afc.jpg">&#10;      <i>森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　先日のグランプリ大阪にて、堂々の優勝を果たした **P.S.2** のメンバーが森田。  
  　森田の実力もさることながら、 P.S.2 のチームメイトである**森 勝洋**や**黒田 正城**も今大会の 2 日目に参加しており、その実力に偽りなしと言った所だろうか。
@@ -233,7 +233,7 @@ render_recovery:
 
 　引いて来た《手の檻/Cage of Hands》を森田が追加で出していた《血に飢えた大峨》に張って攻撃。これまた森田が出していた《残忍な詐欺師/Feral Deceiver》がいるも、これと《火の咆哮の神》が相打ち。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm9_2.jpg">&#10;      <i>小倉 陵</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c4/ea/c4eaa4e74a9f4e8c1cf5554aab1874d966941ed0af15cc430777df9c7bc513fa.jpg">&#10;      <i>小倉 陵</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　無理矢理と突破口を切り開こうとする小倉だが、《伍堂の大槌、天鎖/Tenza, Godo's Maul》を引いて更に押し込もうとするが、森田が引く後続の方が一枚上手で、小倉のクリーチャー群がことごとく相打ちにとられてゆく。
 

@@ -48,7 +48,7 @@ render_recovery: []
 
 You may remember John Sittner from Pro Tour-Charleston as a member of the Jack Stanton-led team that was near the front of the standings seemingly all weekend. They had appeared to be a lock for Sunday until a couple of inconvenient pairings found them on the outside looking in. Sittner - who prefers to be called Alex - was the resident genius on that squad and built all of their decks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/QF_Sittner.jpg)*John 'Alex' Sittner tips his hand.*
+![](https://i.ormos.uk/7a/55/7a55469c78056eab8a6f60498ba8e3c87a78d8f18462b7490d09c9ed105526e7.jpg)*John 'Alex' Sittner tips his hand.*
 
 Alex was playing in his first U.S. Nationals this weekend and qualified for the event via Pro Points. His deck was a black-white Hand-in-Hand-ish concoction. For his deck the two hands in the title might stand for [Hand of Cruelty](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Cruelty) and hand destruction. He was packing plenty maindeck including Rats, Grotesque, and [Cry of Contrition](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cry+of+Contrition). He had even more after board.
 
@@ -86,7 +86,7 @@ Alex mulliganed into a turn-two [Hand of Cruelty](https://web.archive.org/web/20
 
 He played the two Signets and an [Orzhov Basilica](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Basilica). Another [Cry of Contrition](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cry+of+Contrition) took the [Wrath of God](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) he had tried to save. Paul's mana investment paid dividends when he used [Angel of Despair](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair) on Alex's lone white source, knocking him down to two mana. [Godless Shrine](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) showed up the following turn. [Persecute](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) on black took out [Okiba-Gang Shinobi](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi), but [Condemn](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn) kept his Angel in the upright position.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/QF_Choen.jpg)*Paul Choen plays it close to the vest.*
+![](https://i.ormos.uk/d4/91/d491f38c070d060b4525ea7766fa5056acc62cb938cc0a48d0690beb1f19645d.jpg)*Paul Choen plays it close to the vest.*
 
 [Court Hussar](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Hussar) dug up a fresh card for Cheon, but he did not have the mana to cast his second Angel. It was binned by [Shrieking Grotesque](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Grotesque) and Cheon could do nothing about the Hand. [Mortify](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify) felled the Angel and Sittner swung for 4, but Cheon had a [Condemn](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn) of his own to save 2 and send the Grotesque to the bottom.
 
@@ -120,7 +120,7 @@ Cheon 2, Sittner 0
 
 Paul seemed unfazed by the flurry of discard and played Meloku.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/QF_Choen_Sittner.jpg)*Cheon closes in.*
+![](https://i.ormos.uk/1a/ed/1aedaba1969f19ec73d5397efc02ef5729eee361a9e053d1cf2aa4b4d6102d64.jpg)*Cheon closes in.*
 
 "Aggressive," commented Alex.
 

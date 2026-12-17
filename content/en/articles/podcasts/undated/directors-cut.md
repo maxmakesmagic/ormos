@@ -37,7 +37,7 @@ archive_source:
   sha256: b78050f82a4e9c7d44b0e1dd4fb01326a23d10d503e197e988960818d2647004
 render_recovery: []
 ---
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_richhagon.jpg)  
+![](https://i.ormos.uk/77/1e/771e6aefb64ef06d54885d6abef35f0d879dff4ddba1b1e1e8fd8aef788aa520.jpg)  
 **Rich Hagon  
  Saturday, June 23, 2007**
 

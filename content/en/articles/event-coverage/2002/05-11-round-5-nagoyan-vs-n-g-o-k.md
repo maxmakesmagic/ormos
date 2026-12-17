@@ -44,7 +44,7 @@ archive_source:
   sha256: 7363c4df4e116661f47c93ba694c0c2d7a49df30d78e8c525761e5bd77763e5b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a971.jpg)
+![](https://i.ormos.uk/58/68/5868aa029753191ae12dddca059b8614169d16f8edad145107ddea74143cc869.jpg)
 
 The hometown heroes Nagoyans are looking to paint the town red this weekned. Though fairly unsung, Ryo Ogura, Ryoma Shiozu and Koji Nose are equipped to do so. They've drawn stiff competition for this round, however. They face the mixed-bag that is N.G.O.K. It's the unlikely alliance between Master Thug Masayuki Higashino, Japan's Poster Boy Tsuyoshi Fujita, and Hanger-On Takayuki Nagaoka. They're looking to crush Nagoyan's dreams right here.
 
@@ -56,7 +56,7 @@ Shiozu couldn't believe his bad luck against Fujita. The board was pretty even, 
 
 And just as that was wrapping up, Ogura's team of Werebear, Wild Mongrel and Firecat swung, and he pitched to hit threshold. The next attack would kill Nagaoka. He stared at the cards in his hand looking for a way around it, but there was no out. He scooped it up.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a972.jpg)*N.G.O.K.*Shiozu was having trouble finding blue mana against Fujita in their second game. Fujita's Petravarks made sure he wouldn't be able to keep any of it. Shambling Swarm was contained by Fujita's Pilgrim of Virtue.
+![](https://i.ormos.uk/72/da/72da110d8a4af2d9f4c97c11fdf98576d175a8b0c60fed62859e3dcae9812399.jpg)*N.G.O.K.*Shiozu was having trouble finding blue mana against Fujita in their second game. Fujita's Petravarks made sure he wouldn't be able to keep any of it. Shambling Swarm was contained by Fujita's Pilgrim of Virtue.
 
 Nose's second game against Higashino was an even bigger beating, this time due to mana problems. Higashino stole Angelic Wall with Mesmeric Fiend, and Nose never got to more than three mana. The lack of defenders was sorely felt as a pair of Barbarian Outcasts took big bites of his life total. Firebolt finished him off.
 

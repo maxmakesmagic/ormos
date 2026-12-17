@@ -61,7 +61,7 @@ archive_source:
   sha256: 52e1d51126a4715e96a650179bc4a8c09a85287ec43196295b24587c0ae9a9c4
 render_recovery: []
 ---
-![Scragnoth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scragnoth)
+![Scragnoth](https://i.ormos.uk/06/db/06dbd34bfc4c43f6a23795d6d395e750d9ee740b6eda3504c2bfeb7e7468f833.jpg)
 
 Here's a rules question for you. Can you use [Dragon Blood](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Blood) to put a +1/+1 counter on [Scragnoth](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scragnoth)? After all, it says it can't be countered. :)
 

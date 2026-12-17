@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm16)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm16)
 
   
 [Richard Bland  
@@ -74,7 +74,7 @@ David Caplan
 Janus Kofoed  
 (Bant-Zoo)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm18)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm18)
 
   
 [Nico Bohny  
@@ -89,7 +89,7 @@ First, we had Janus Kofoed. After finishing second at Danish Nationals this year
 
 To my right sat David Caplan. After completing a 6-0 run in the Standard portion of Worlds, Caplan scooted off to the *Magic Online*Championship, where he is a competitor. That's right, he's spearheading the contingent of MOCS players that are crushing the top tables of Worlds. In addition to the six rounds of play for Worlds, each of the MOCS competitors put in four rounds of play in the evening, requiring some severe mental endurance. Despite this incredibly heavy workload, Caplan is still excelling, and playing against competition this tough can only help prepare him more for the Modern portion of the MOCS, starting just after next round.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r17_caplan_vs_kofoed.jpg)
+![](https://i.ormos.uk/f5/35/f53535d423163ff9f1cd16cfaefd49a9700423c4afe5e03e8b2ffae746bb88c8.jpg)
 
 ***Magic Online** Championship competitor David Caplan squares off against Janus Kofoed, who may have a shot at Rookie of the Year if he Top 8s.* 
 
@@ -100,7 +100,7 @@ To my right sat David Caplan. After completing a 6-0 run in the Standard portion
 
 Caplan started things first, cracking an [Arid Mesa](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa) to fetch a [Hallowed Fountain](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain). It came into play untapped, effectively [Lightning Bolt](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)ing himself. He played a [Loam Lion](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loam+Lion), displaying his Zoo affiliations. Kofoed revealed that he too was an animal lover, with a 2/2 [Wild Nacatl](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl), thanks in part to a [Temple Garden](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden). Caplan played a [Stomping Ground](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)s and attacked, his 2/3 waltzing past Kofoed's 2/2. After combat, he made a 3/3 [Wild Nacatl](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) of his own. Kofoed made a [Stomping Ground](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)s of his own, powering up his [Wild Nacatl](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) and swinging at Caplan. Kitties traded, and Kofoed replaced his after combat.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r17_kofoed.jpg)
+![](https://i.ormos.uk/61/9e/619eb5a373a5737352cc4a5a199108ad83f49355c9c90284eefa3cb0737836e7.jpg)
 
 *Kofoed trades cat for cat, hoping his Zoo deck will come out on top.*
 
@@ -121,7 +121,7 @@ Kofoed was the first to play this game, dropping a [Birds of Paradise](https://w
 
 "It's the best I could have hoped for."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r17_caplan.jpg)
+![](https://i.ormos.uk/1e/5b/1e5bba2e411e69bdf10ca3d5e66151cb31d80c741535746e538bbb79de7e1d39.jpg)
 
 *Caplan mulligans to five, but that's not slowing him down against Kofoed's [Rhox War Monk](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+War+Monk)s.* 
 

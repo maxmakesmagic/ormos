@@ -45,7 +45,7 @@ archive_source:
   sha256: 37de614050d1d95790b4bdb7ed4e913d45b3987b19b8a99cbbced7fcd8c7f24b
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/jpnat06/champ2.jpg)
+![](https://i.ormos.uk/17/9d/179dc4c8cb2b2631be8062070280f1a0782ae902583175fddccef82fcb0701fb.jpg)
 
 ### ■ 森 勝洋/Katsuhiro Mori – National Champion
 
@@ -60,7 +60,7 @@ render_recovery: []
 
 ### ■ 山本 昇平/Shouhei Yamamoto – National Team Member
 
-![](http://www.wizards.com/sideboard/images/jpnat06/natteam_yamamoto.jpg)
+![](https://i.ormos.uk/95/a0/95a0143196ec2cc711876bd8ecbb3f34d6b09a3acc3031451d6d08f16daa6292.jpg)
 
 「8位？　ジョークでしょ？」
 
@@ -74,7 +74,7 @@ render_recovery: []
 
 ### ■ 片山 英典/Hidenori Katayama – National Team Member
 
-![](http://www.wizards.com/sideboard/images/jpnat06/natteam.jpg)
+![](https://i.ormos.uk/4f/ee/4fee1071164ecdb83dc6345f4976eed773e96589ad7510f5e134de04f0d52841.jpg)
 
 「このデッキで頑張りましたよ！」  
  1日目の終了時、片山は嬉しそうに、顔見知りである筆者に話しかけてくれた。そこで見せてくれたデッキは、お世辞にも強力とは言いがたいもので、成績も2-2であったという。スタンダードでは仮想敵を割り切った赤黒バーンで好成績を挙げた後だけに、気落ちしてもおかしくない。しかし、散々なドラフトから2勝を挙げられたということに手ごたえを感じ、次の日への切り替えをできているようだった。その後の快進撃はご存知のとおりである。  
@@ -82,7 +82,7 @@ render_recovery: []
 
 ### ■ 石丸 健/Ken Ishimaru – National Team Reserver
 
-![](http://www.wizards.com/sideboard/images/jpnat06/t8ishimaru.jpg)
+![](https://i.ormos.uk/cf/73/cf731d3ac2d227a862597872ca927b10e77829a381e98d89fd7f6bffd7d6b813.jpg)
 
 「これで、気が少しは楽になりました」
 

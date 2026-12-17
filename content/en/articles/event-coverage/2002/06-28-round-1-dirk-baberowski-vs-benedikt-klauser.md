@@ -55,7 +55,7 @@ Dirk was playing U/W/R while his Klauser drafted B/W/U. These two players know e
 
 ### Game 1
 
-![Faceless Butcher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faceless+Butcher)
+![Faceless Butcher](https://i.ormos.uk/87/ff/87ff642542a46397f4181248b7dee298f0e26fad3ea7445ab3c5275559fa3b9a.jpg)
 
 Both players started aggressively with creatures on both sides. Klauser then cast a Faceless Butcher but removes only his own Auramancer after his opponent sacrificed his benevolent Bodyguard. Afterwards, it's enchanted with Ghostly Wings, as is Dirk's Mystic Zealot. After some thought Benedict attacked leading the damage race but has a Second Thought in hand to control that same race. Dirk then returned his Zealot to hand, thereby countering the Thoughts and the Zealot hit the table once again. The Zealot was not meant to be and got Wasted Away. A Border Patrol on Dirk's side was not able to stop the 3/4 flying Butcher.
 

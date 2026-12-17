@@ -50,7 +50,7 @@ Now that we know who is in the Top 8 and what decks they're playing, I figure it
 
 (1) David Rood vs. (8) Boyd Hardie
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a962.jpg)*David Rood*Rood went 6-0 in the Swiss portion of the tournament, the only person to do so. His red/green deck is solid against jus about anything. It doesn't sell out for speed with Reckless Charge, meaning it can handle other creature decks quite well. Boyd Hardie is running a slightly more eccentric concoction, red/green splashing blue for Ceta Sanctuaries.
+![](https://i.ormos.uk/40/6e/406e28f0dd1bc11f359526941963e723bf98faa8946ffc09f4c5d4b823a0f5dd.jpg)*David Rood*Rood went 6-0 in the Swiss portion of the tournament, the only person to do so. His red/green deck is solid against jus about anything. It doesn't sell out for speed with Reckless Charge, meaning it can handle other creature decks quite well. Boyd Hardie is running a slightly more eccentric concoction, red/green splashing blue for Ceta Sanctuaries.
 
 Don't get me wrong, I love the idea of Ceta Sanctuary. It is possibly the most high-yield madness enabler available, and unlike Merfolk Looter, it isn't going to die to Firebolt. But the Sanctuary costs three mana, meaning a turn must be given up for future gains, and against a deck like Rood's Boyd will need to remain rooted in the present. The Sanctuary also forces Boyd to run extra painlands (10 vs. Rood's 4) and Birds of Paradise, fragile creatures that don't attack. In this new age of Firebolt and Fire/Ice, Birds of Paradise seem almost like a bad idea.
 
@@ -62,7 +62,7 @@ Prediction: Rood advances 3-1.
 
 (5) Richard Hoaen vs. (4) Jon Stern
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a913.jpg)*Richard Hoaen*Neither of these players did superbly well in the constructed portion of this tournament. Hoaen went 4-2 with Eugene Harvey-like Squirrel/Opposition, and Jon Stern went a mediocre 3-3 with red/green. They can both draft, but what happens when they play constructed?
+![](https://i.ormos.uk/9c/9d/9c9d725bf4f427f20fec5468741266c637898cf0aff99bc168bc9ef8f8db56f4.jpg)*Richard Hoaen*Neither of these players did superbly well in the constructed portion of this tournament. Hoaen went 4-2 with Eugene Harvey-like Squirrel/Opposition, and Jon Stern went a mediocre 3-3 with red/green. They can both draft, but what happens when they play constructed?
 
 Stern's red/green deck is not ideally built to handle Opposition – it has Birds, Reckless Charge, and City of Brass. That could make the deck bad enough to lose to Opposition, a match red/green should normally win, especially if it has more burn. Opposition may lock up the main phase, but burn can bypass the lock, and Stern's deck is a little lacking in that department. He doesn't have Simoon in his sideboard, either, a card that has proven its usefulness against Opposition at various times throughout the tournament. What he does have, however, is four Yavimaya Barbarians and two Engulfing Flames main, both of which are good, if not great, against Hoaen. His sideboard options include 3 Hull Breaches, 3 Spellbane Centaurs, another Flames, and a Thunderscape Battlemage, but I can't see how he's supposed to squeeze it all in. He also has Shivan Wurm as some sort of back-up plan, but the five mana fatty seems poor against Opposition.
 
@@ -80,7 +80,7 @@ Prediction: Weiss 3-0, no problem
 
 (7) Jurgen Hahn vs. (2) Jeff Cunningham
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a988.jpg)*Jurgen Hahn*This is a tough match to figure out – Cunningham's "JSS Red/Green" versus Hahn's U/G/R madness machine. Each player has a few things working against him.
+![](https://i.ormos.uk/d0/0d/d00d9637a752cdd23d63093160e625c1cd86983949a4c1e9c8b312e3778f6419.jpg)*Jurgen Hahn*This is a tough match to figure out – Cunningham's "JSS Red/Green" versus Hahn's U/G/R madness machine. Each player has a few things working against him.
 
 Hahn's mana base is shaky; ten painlands will take a toll on any man's life total. The double-(triple)-red Violent Eruption is a bear to cast, even with madness. Merfolk Looter, the key cog in the machine, is dead before it ever taps most of the time. And without madness, his deck is just a bunch of Durkwood Boars and Pyrotechnics.
 

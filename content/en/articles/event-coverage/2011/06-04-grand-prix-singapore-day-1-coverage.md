@@ -964,7 +964,7 @@ Taiwan's Hao-Shan Huang defeated Martin Juza in two straight games. Huang's thre
 
 *by Pip Hunn* 
 
-![Bitter Ordeal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bitter+Ordeal)
+![Bitter Ordeal](https://i.ormos.uk/c5/f1/c5f1cbfa470766bc2180bfbfb98f9081e1c09642b074eaa69bd7bd0dd74bd762.jpg)
 
 Daarken is a popular Fantasy artist who has worked for Wizards of the Coast as well as creating art for the popular Warhammer and Warcraft games. A student of the Academy of Art University in San Francisco, Daarken is a talented, flexible artist with a penchant for drawing deltoids. He graciously answered a few questions in between scribbling out sketches for a seemingly endless line of fans.
 

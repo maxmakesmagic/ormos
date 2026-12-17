@@ -87,13 +87,13 @@ In my column from that week, I asked the exact same question. The short version 
 
 First Draft
 
-![](http://wizards.com//mtg/images/daily/mm/mm83_pennState.jpg) Before I jump into the design issues, I first wanted to talk about the history of drafting in **Magic**. It's become a giant part of the game. How did it come about? To answer this question I did something that I luckily have the ability to do: I called Richard Garfield. I asked Richard how drafting started. Richard's memory was that it began with the "Penn group." The "Penn group" is another name for the team that designed *Mirage* and *Visions* (Bill Rose, Joel Mick, Charlie Catino, Don Felice, Howard Kahlenberg, and Elliott Segal), called such because the majority of the team attended University of Pennsylvania. It appeared the answer I needed was available within the walls of Wizards.
+![](https://i.ormos.uk/ed/dd/eddd1b89adaee6b6860cf2801d758eef63df382a066d076798258fc35fd4f203.jpg) Before I jump into the design issues, I first wanted to talk about the history of drafting in **Magic**. It's become a giant part of the game. How did it come about? To answer this question I did something that I luckily have the ability to do: I called Richard Garfield. I asked Richard how drafting started. Richard's memory was that it began with the "Penn group." The "Penn group" is another name for the team that designed *Mirage* and *Visions* (Bill Rose, Joel Mick, Charlie Catino, Don Felice, Howard Kahlenberg, and Elliott Segal), called such because the majority of the team attended University of Pennsylvania. It appeared the answer I needed was available within the walls of Wizards.
 
 I asked Bill for details and here's what I found out. A number of the Penn group—Bill, Charlie, Howard and Don—were not only gamers but also fans of baseball. As such, one of the games they played was Strat-o-matic Baseball. For those unaware of the game, it allows players to choose actual baseball players to field a fantasy team with. Each player is represented by a card, and the way you choose the players is to lay them all out and draft them, much like major sports team hold drafts every year.
 
 It's common for gamers to cross breed games, so it didn't take long for Bill and the rest to start drafting **Magic** cards. Here's a good trivia question for your fellow **Magic** players? What was the first draft format used in **Magic**? The answer is Rotisserie draft. Yes, the wacky format we talk about from time to time in [feature articles](https://web.archive.org/web/20100322000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/13) and [Serious Fun](https://web.archive.org/web/20100322000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/40) (pushed into the limelight by its inclusion in [a **Magic** Invitational](https://web.archive.org/web/20100322000000/http://archive.wizards.com/sideboard/article.asp?x=mi01%5C865rotointro)). The very first draft mimicked a Start-o-matic Baseball draft with all the cards available placed face up on the table with a snake-like drafting pattern.
 
-![](http://wizards.com//mtg/images/daily/mm/mm83_rochester.jpg)  
+![](https://i.ormos.uk/f7/8c/f78c9a34c6a83aa509c3322860095db1c793c25126fff6564bb135a7ee5403c7.jpg)  
 
 As some point Richard thought about how to sell the cards and thus figured out the 15-card booster pack. Once the booster pack was a known thing, Richard began handing out cards in packs to better simulate the real game. The next evolution was Rochester draft (supposedly named, by the way, because it the first draft of this kind was done in Rochester, New York). Instead of drafting everything at once, the draft went pack by pack.
 
@@ -103,7 +103,7 @@ Now that I've admitted not to officially know, let me give you my best educated 
 
 The next leap I'm guessing was the idea to keep the cards in one player's hands rather than put cards on the table face down. Opening a pack and choosing a card feels pretty elegant. At some point, I'm sure they realized that one player could open a booster pack and pass it around. The next step was to let everyone do it at the same time to cut down on how long it took to draft.
 
-![](http://wizards.com//mtg/images/daily/mm/mm83_crib.jpg)  
+![](https://i.ormos.uk/70/74/70748b21bd4cf34f0082083a8652b99b21863b1b35b5123a0d879f02978cb6dc.jpg)  
 
 What is known is that over time, the Alpha playtesters stumbled upon this way of drafting and drafted as such before the game was ever released. It's funny that when the Pro Tour started (in early 1996), Ramp;D pushed booster and Rochester drafts into the spotlight. We knew in the end one format would end up being the preferred one, but at the time we thought it was going to be Rochester as it's open information allowed for more skill. Ironically, in the end, it was the surplus of information (and longer drafting time) that did Rochester in.
 
@@ -117,17 +117,17 @@ I've briefly talked about this concept before, but today you'll get the more in-
 
 To understand why, let's look through each extreme through the eyes of drafting. The first extreme creates a draft environment that is one note. Once the players figure out how that one idea plays, the draft is figured out and quickly gets stale. In short, it would be an environment that players didn't want to draft for long. The second extreme creates a draft where there are no inherent strategies. The set has no identity or cohesion and, as such, there are no through-lines to draft. No cards change value based upon deck types, and the draft boils down to taking the best cards, all of which are basically the same to each player. This extreme also creates a draft environment without legs that players stop drafting after a short time.
 
-![](http://wizards.com//mtg/images/daily/mm/mm83_terra.jpg)  
+![](https://i.ormos.uk/56/96/5696b9b2e005a1cd9c4ac5f487725b3219ee7afffd52c85fa683740017b0b240.jpg)  
 
 This axis is very important to designers because we have to understand how many ideas to pack into any particular set. We don't want the set becoming boring or lacking identity, so we have to create a balance between having enough for variety but not so much that it keeps the set from having cohesion. Be aware that there is no one number. I can't tell you exactly how many ideas have to go into a particular set, because it has to do with numerous factors that vary depending in the theme and mechanics.
 
 The general key thought is this. A set has to have a major focus. That focus is going to be larger than anything else. A set at its core cannot be equally about two things, something has to pull focus and thus exist in larger quantity and mindspace. What I mean by mindspace is how much an idea captures the audience of a set. In *Alliances*, as an example, pitch cards ([Scars of the Veteran](https://web.archive.org/web/20100322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scars+of+the+Veteran), [Force of Will](https://web.archive.org/web/20100322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), [Contagion](https://web.archive.org/web/20100322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion), [Pyrokenesis](https://web.archive.org/web/20100322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrokenesis), and [Bounty of the Hunt](https://web.archive.org/web/20100322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounty+of+the+Hunt) ) were only five cards in the set, but their share of the mindspace was huge. Once you have your major focus, you then need to find things that tie into that focus but pull the game into other directions. These extra things exist in various numbers, none higher than the main focus. 
 
-![](http://wizards.com//mtg/images/daily/mm/mm83_5Cards1.jpg)  
+![](https://i.ormos.uk/22/d1/22d1f2d27c53ec3d162dd1a68590a49004220fad42450ae4a4b6e9b7f5844bf0.jpg)  
 
 As an example, let's look at *Zendikar*. *Zendikar*'s main focus was lands; you can think of it as "lands matter" if you like. From the land focus came both the concept of adventure world and the need to use excess mana. The first grew from the explanation of why land mattered more than normal creatively. The second came from the reality of what happen in an environment where land is prioritized. Adventure World led to traps and quests and allies. Extra mana led to kicker, bigger activations, and more expensive spells (*Rise of the Eldrazi* runs with this last one). 
 
-![](http://wizards.com//mtg/images/daily/mm/mm83_5Cards2.jpg)  
+![](https://i.ormos.uk/87/04/8704c1081aec0d42bba29db8bcad4d318916bf0e08fe18eee6d8e1c30ea6e75c.jpg)  
 
 These extensions exist in different numbers much for the same reason that different hairs are cut at different lengths in a haircut. In a haircut, hair is layered to create more volume, to create a look that ties the hair together as a single entity. In card design, effects are layered, well, pretty much for the same reason. When I was creating *Zendikar*, for instance, the goal of each mechanic wasn't to make it stand out but to use it as a piece to enhance the overall feel of the set.
 
@@ -135,7 +135,7 @@ Another key importance of layering, one that has a big impact on drafts, is that
 
 In addition, the mechanics each have a particular function and thus need a different size to accomplish that task. Secondarily, although very important for draft, creating various sizes for different mechanics changes up how much they show up. This variance makes for a much more compelling draft experience. For example, let's say a set has five key components A, B, C, D amp; E (sets, especially large ones, often have more than five components, but the math is easier to demonstrate with five). 
 
-![](http://wizards.com//mtg/images/daily/mm/mm83_5Cards3.jpg)  
+![](https://i.ormos.uk/1a/b7/1ab74b8c500ed06ed64c8c5528fd7b0a879b11348ec14c526b0af898a1d05898.jpg)  
 
 If all five components were the same size, you would get exposed to them in pretty equal numbers. There would be some variance, but players more or less would be exposed to them at the same basic volume. If a particular player is more disposed to play mechanic C (and make no mistake, most players are predisposed to play certain mechanics, specifically the ones that tie closer to their psychographic) then many more drafts would involve C. Now, bring up A bit and take down D and E, and you start creating a system with much greater swing. Yes, A shows up in most drafts (as the major focus should; this is balanced by a number of the factors I talk about below), but D and E can be absent from time to time and B and C have some swing from being minor components to being major ones. In short, there is more variance and the drafts have more replay value as there is more uniqueness from draft to draft.
 
@@ -145,7 +145,7 @@ Layering is a tricky design element as it's most noticeable when it isn't there.
 
 So a set wants different elements in different volumes, but the needs don't stop there. These different elements cannot each exist in a vacuum separated from one another. No, each element has to exist in a larger structure that connects them. A key part of designing a **Magic** set is making sure that there are different facets to explore but that those facets have some relation to one another, that they have (well, the header gave this away) synergy.
 
-![](http://wizards.com//mtg/images/daily/mm/mm83_brothers.jpg)  
+![](https://i.ormos.uk/4b/41/4b4142a1b5d8115e52fbc081386e2c259ef836b9af2d48ab1304bb927d41404b.jpg)  
 
 Why do these different pieces have to fit together? The same reason all the seemingly unconnected elements in a story always come together. When players buy a set they aren't just looking for individual cards (okay, they are *also* looking for individual cards; for most this actually isn't their main motivation), they are looking for an experience. A set is much more than a sum of its parts. This means as the designers of **Magic** with each set we have to deliver something more. (Speaking of that, if you happened to miss the announcement of the fall set in **Magic** Arcana last week, [take a peek](https://web.archive.org/web/20100322000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/409). I can't comment on it yet other than to say my lip is bleeding from how hard I'm biting down on it not to say anything.)
 
@@ -159,7 +159,7 @@ When used correctly, synergy creates a jigsaw puzzle effect for draft. Different
 
 This brings us to a connected topic: a design element I call branching. This term is derived from another game term, a decision tree. In gaming, a decision tree is a path of what players can choose to do. A game with an extensive decision tree gives its players lots and lots of decisions. A game with a smaller decision tree limits the players choices down to a few key options. In game design, games tend to want to start with a pretty simple decision tree and build as the player advances in the game. 
 
-![](http://wizards.com//mtg/images/daily/mm/mm83_canopyCover.jpg)  
+![](https://i.ormos.uk/1d/91/1d917e6c357615731d8cb6a729790e7e4fe547075d1ee7fd2aaba5a57365b5aa.jpg)  
 
 Note that decision trees exist in many facets of the game. Individual games have a decision tree, many cards (mostly permanents) have a decision tree, metagames can have a decision tree and, of course, drafting has a decision tree. (The reason booster draft is the default and not rotisserie, by the way, has a lot to do with the former having a much smaller decision tree at the start. ) The point of all this is that design has to be very conscious of its decision tree. 
 
@@ -181,7 +181,7 @@ There are tons of reasons other than drafting that sets want linear themes, so i
 
 I said early that few cards are designed specifically for draft. Few means though that there are, well, a few. The most common card designed for draft is what I call a "build around me." These cards usually go in uncommon and their role is to create a draft deck. The idea is that if players draft this early, they will be set up to draft around it. Decks built around these cards won't happen often, but when they do they allow players to explore completely different facets of the set. 
 
-![](http://wizards.com//mtg/images/daily/mm/mm83_3Cards1.jpg)  
+![](https://i.ormos.uk/3a/a5/3aa5af9312c1a6f569832926d41c1a9f88fda0bde63b97aaa1706c3ca0f3cc79.jpg)  
 
 The most common trick in a "build around me" is to make the card cares about something plentiful in the set, but not something any other card cares about. This ensures that there is draft potential while not repeating draft themes already in the set.
 
@@ -189,7 +189,7 @@ The most common trick in a "build around me" is to make the card cares about som
 
 The final tool I'll talk about today is really a developer's tool as much as a designer's tool, but we use it plenty so I feel fine talking about it. One of the ways to goose draft is to take a card that normally might sit at rare and move it down to uncommon. Obviously the card cannot be too complicated. The idea is to take a card that might be interesting in draft and lower its rarity so it actually has a larger impact on draft. Cards in this category tend to be very in-theme for the set, as the focus on the theme allows us to justify making it appear more than normal.
 
-![](http://wizards.com//mtg/images/daily/mm/mm83_wwkSymbols.jpg)  
+![](https://i.ormos.uk/69/fc/69fc568f29128a835bf5a4cd154011e7d87132040779aba82e659690e834ff59.jpg)  
 
 Final Draft
 

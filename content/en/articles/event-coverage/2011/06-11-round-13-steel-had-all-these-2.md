@@ -69,7 +69,7 @@ A [Glint Hawk](https://web.archive.org/web/20110611000000/https://gatherer.wizar
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/fm13gra.jpg"></div>&#10;&#10;			<div><i>Pro Tour San Diego Top 8 competitor Daniel Gräfensteiner could make another Top 8 run.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/f8/49/f8495a766e392f32ac67b294ce479df3a991d91485449051c169c4f95fc7cfd9.jpg"></div>&#10;&#10;			<div><i>Pro Tour San Diego Top 8 competitor Daniel Gräfensteiner could make another Top 8 run.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -85,7 +85,7 @@ Gräfensteiner 1, Neeman 0
 
 Neeman opened the second game with a couple of [Vault Skirge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge)s and a couple of [Origin Spellbomb](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Origin+Spellbomb)s, while Gräfensteiner had a [Vault Skirge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), a [Spined Thopter](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spined+Thopter) and a turn-three [Tempered Steel](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel).
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/fm13nee.jpg"></div>&#10;&#10;			<div><i>Antipodal hero Jeremy Neeman tries to keep the wheels on.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/46/49/4649394a382b0f8b0ed93dd1e9c78fd6d6d2f05517f495cec39993448a78b963.jpg"></div>&#10;&#10;			<div><i>Antipodal hero Jeremy Neeman tries to keep the wheels on.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 After taking a big hit from Gräfensteiner's [Tempered Steel](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel)–enhanced army, Neeman attacked with two [Vault Skirge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge)s and a Myr token, only to see them all fall to a [Marrow Shards](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marrow+Shards) from the tapped-out Gräfensteiner.
 

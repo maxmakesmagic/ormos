@@ -44,7 +44,7 @@ archive_source:
   sha256: 762e573e6e3a28fb815f6c77866eea8b8fb0803cf9d9b928a4a22ad514f4b11a
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon02/974.jpg)
+![](https://i.ormos.uk/0d/9b/0d9b7f78a8f0e45f2cb4b8dfe8621d6847e93a0e36b742d692493714845ea9ae.jpg)
 
 Both Mattias Jorstedt and Florent Jeudon are familiar faces on the Grand Prix circuit. Jorstedt made top 8 in this years Swedish Nationals and is part of the Scandinavian Punisher team that came up with the White Weenie deck for the block portion of this years World Championships. Jeudon is a French player better known in the team trios format through his successes with the Ruel Brothers. At Grand Prix Antwerp this year he found individual success by finishing runner up behind Kai Budde.
 
@@ -56,7 +56,7 @@ Jeudon found a third land to make a [Divine Sacrament](https://web.archive.org/w
 
 Jorstedt 1-0 Jeudon
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon02/975.jpg)
+![](https://i.ormos.uk/9c/67/9c67261a2624470ce0c168e7d3ab9d77cdd621e0ac0c0450c77be8cc6dcbaf80.jpg)
 
 This time it was Jorstedt's turn to mulligan and his only early offence was an [Aquamoeba](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba). He used an [Aether Burst](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst) to return Jeudon's [Beloved Chaplain](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beloved+Chaplain) and followed with a [Wild Mongrel](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). The Swede's hand was running down though.
 

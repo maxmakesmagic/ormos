@@ -76,7 +76,7 @@ render_recovery:
   - Krark-Clan Grunt
   occurrences: 19
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/fm12_1.jpg) Well, these two are certainly not used to the Feature Match playmat. Comparing it to **Pokémon** didn't help. They are virtually unknown as far as premier events go but right now they are very much in the hunt for this Grand Prix Top 8. And that is all that counts.
+![](https://i.ormos.uk/48/08/4808ac338a6bbfbe86a27d802ace3b7aabb708112a427c088b4f2ea2a2a34eb6.jpg) Well, these two are certainly not used to the Feature Match playmat. Comparing it to **Pokémon** didn't help. They are virtually unknown as far as premier events go but right now they are very much in the hunt for this Grand Prix Top 8. And that is all that counts.
 
 ### Game 1
 
@@ -118,7 +118,7 @@ To even things out Schatz played Sword of Kaldra. Gortzen was far from happy. He
 
 He played Banshee's Blade and gave it to his Skyhunter Cub. A almost full-team strike brought Markus down to eleven. Schatz played a Krark-Clan Grunt and let it have the legendary sword. That gave him two big creatures to slow Simon Gortzen down.
 
-![](http://www.wizards.com/sideboard/images/gpmun03/fm12_2.jpg)
+![](https://i.ormos.uk/28/30/283067535d1878328b18f65f40b319e615d143966850d8ef25056a2c1a304a4b.jpg)
 
 Only problem he had right now was the flying Skyhunter Cub. His opponent kindly reminded him of it by attacking with it on the following turn. Schatz stumbled down to six. On the following turn he sent the whole crew in. Gortzen buried his head in his hands and began the blocking dance.
 

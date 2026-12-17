@@ -342,7 +342,7 @@ Tsumura Topped up a Sakura-Tribe Elder, played it, and passed it back. Szleifer 
 
 Tsumura plucked Hana Kami and got his Kodama's Reach back, since the top of his deck had no action. Szleifer busted out Ink-Eyes, but Tsumura was ready with Final *Judgment*. He also had Sakura-Tribe Elder, in case his deck needed to be worked over. Meanwhile, Szleifer had to shuffle his Top back into his deck just to get some mana with Kodama's Reach. Tsumura dug himself up a Heartbeat of Spring with his Elder, then untapped.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptphi05/fin_szleifer.jpg"><br><i>Gadiel wanted to Take Back Sunday for the U.S. Magic scene.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3b/1c/3b1c0301821eea37a207ae6d0204a56beb5fa24e5e5beab9c76cb0d5fb4428db.jpg"><br><i>Gadiel wanted to Take Back Sunday for the U.S. Magic scene.</i></td></tr></tbody></table>
 
 He rained on Szleifer's play by tapping out for Myojin of Seeing Winds. Szleifer dug up a Gifts Ungiven and got himself Hana Kami and Stir the Grave, putting Cranial Extraction and Soulless Revival in the yard. Szleifer passed it back.
 
@@ -397,7 +397,7 @@ Tsumura started with a Top and watched as Szleifer pounded out Elder (which he k
 
 Szleifer hit for one again and tapped his five mana for Kodama of the North Tree. Tsumura sent them both home with one of his own, though he needed to slow his mana with a dual to do it. Szleifer finally searched out a land, untapped, and dropped Meloku, recharging his Ice Bridge to make a spirit.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptphi05/fin1.jpg"><br><i>The finalists' combined age is 34.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/33/e7/33e7faf8f3bcb019e285c4932ddd4bca9af8de96604cb85a16687dc403f66882.jpg"><br><i>The finalists' combined age is 34.</i></td></tr></tbody></table>
 
 Tsumura's next play was a disappointing Cranial Extraction on Extraction. Szleifer revealed a busty hand of Keiga, Ink-Eyes and Graverobber. He made another token before untapping, then swung in and snuck out Ink-Eyes, earning himself a North Tree in the process. Tsumura packed quickly.
 
@@ -425,7 +425,7 @@ Tsumura frowned at the Ink-Eyes in his hand and his single swamp before firing h
 
 Neither player made a move. They kept digging. Finally, Szleifer blinked. He sent his Top back onto his deck to get at a Cranial Extraction, and fired it off looking for the North Tree. He saw in Tsumura's hand Ink-Eyes, Time Stop, and Final *Judgment*.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptphi05/fin_tsumura.jpg"><br><i>Kenji used Time Stop well all weekend.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7f/a4/7fa4d15d1cb2fd9eb0bad76940bd58bb2b35f9bed5fdffe1f6be902a341c44f5.jpg"><br><i>Kenji used Time Stop well all weekend.</i></td></tr></tbody></table>
 
 Down came Ink-Eyes. Szleifer played his Top and looked at three more cards. He had no answer. Tsumura hit and got himself an Elder for free. All Szleifer could do was summon an Elder of his own, sparing himself five points. Tsumura took the opportunity to Extract all of Szleifer's copies of the legend and sat back on Time Stop. He caught himself a Meloku.
 

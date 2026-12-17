@@ -94,7 +94,7 @@ render_recovery:
   - Transcendence
   occurrences: 177
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a518.jpg)
+![](https://i.ormos.uk/f7/0e/f70eb375923e27677cf05c36fe486b2dbb8b6eda9a0ebfc8f014226f16eebb32.jpg)
 
 With four Mirari's Wake decks in the top 8 there was bound to be a mirror match in the quarterfinals. Usually such a mirror match ends up as quite a coinflip but these two decks had quite a different character. Remie's deck had four Decree of Justice maindeck where Zink only had two but Zink had Mirari. This should make Zink the control player as he had less threats but more answers to Remie's oncoming soldiers. After sideboarding however, this would be a whole different ballgame. Remie had Call of the Herd to bring in and Zink could sideboard in Brushhoppers and Exalted Angels. 
 
@@ -114,7 +114,7 @@ Remie 1 – Zink 0
 
 Sideboarding:
 
-![](http://www.wizards.com/sideboard/images/worlds03/a529.jpg)Remie: -3 Moment's Peace, -3 Renewed Faith, +3 Call of the Herd, +2 Ray of Revelation +1 Stifle  
+![](https://i.ormos.uk/05/68/0568c52d10e8111f0c94281617078045b112add4843a6e9e9e6a36c1e1d63dfe.jpg)Remie: -3 Moment's Peace, -3 Renewed Faith, +3 Call of the Herd, +2 Ray of Revelation +1 Stifle  
  Zink: -2 Vengeful Dreams, -3 Renewed Faith, -1 Moment's Peace, -1 Wrath of God, +3 Anurid Brushhopper, +2 Exalted Angel, +2 Ray of Revelation.
 
 ### Game 2
@@ -138,7 +138,7 @@ Remie started off with a Coastal Tower, Krosan Verge and Sungrass Prairie while 
 
 The German did draw a Plains on his turn, and got to attack with his Brushhopper again. At the end of Zink's turn Remie cycled his Decree of Justice, creating one token and he drew the land he was looking for. A Krosan Verge came down and Remie chumpblocked with his Soldier next turn. He also Cunning Wished for a Mana Leak, to allow him to win a counter war should they come up. Anurid Brushhopper just attacked again next turn and Zink passed the turn right back to Remie. 
 
-![](http://www.wizards.com/sideboard/images/worlds03/a530.jpg) Mirari's Wake was the Dutchman's next spell, but it was countered as Zink had both a Mana Leak and Circular Logic to counter the Wake and Remie's Mana Leak. Zink played and flashbacked Deep Analysis to make sure he could keep the pressure up. Remie tried to put an end to the beating by Zink's Anurid Brushhopper when he cast Wrath of God next turn, but Zink saved it by discarding two land. Remie then cast Call of the Herd. The Hopper took Remie down to 5 life during the next attack phase and was joined by another Brushhopper.
+![](https://i.ormos.uk/29/fb/29fb2bd20ebdc7d67e9395965daaef263b25cd8fd98be2a7749eeb6a3aac3ffa.jpg) Mirari's Wake was the Dutchman's next spell, but it was countered as Zink had both a Mana Leak and Circular Logic to counter the Wake and Remie's Mana Leak. Zink played and flashbacked Deep Analysis to make sure he could keep the pressure up. Remie tried to put an end to the beating by Zink's Anurid Brushhopper when he cast Wrath of God next turn, but Zink saved it by discarding two land. Remie then cast Call of the Herd. The Hopper took Remie down to 5 life during the next attack phase and was joined by another Brushhopper.
 
 The Dutchman was running out of time and had to settle for cycling a Decree of Justice, creating four Soldiers, one of which chumpblocked a Hopper and one of the other Soldiers joined Remie's Elephant in an attempt to finish off a Brushhopper. Zink decided not to save his Brushhopper, instead playing out a Morph. Wrath of God was Remie's answer, but Zink decided to save his Brushhopper this time around. The Beast went into the Red Zone once again, taking Remie down to two life. The Dutchman Cunning Wished for Moment's Peace next and played out Compulsion on his own turn. Zink's next attack was Moment's Peaced, and Remie refreshed his hand with Deep Analysis on his own turn. Remie tried to Moment's Peace Zink's next attack as well but the German had a Mana Leak, making sure the Brushhopper went all the way.
 

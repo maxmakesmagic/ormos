@@ -48,7 +48,7 @@ Hello, this is roving Grand Prix reporter Craig Jones here and I'm about to fill
 
 No, it is not Japan vs. the United States. This is far more important than that. It's England versus Scotland. This is a grudge match folks and be warned, it might not be pretty.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm20_jones.jpg)*This seemed like a good idea at the time.*
+![](https://i.ormos.uk/b3/d1/b3d16602d2f745311deb206b5d421615b755c19ab1f2de5b84cacce783d401d7.jpg)*This seemed like a good idea at the time.*
 
 To be brutally honest, old Britannia has not been much of a **Magic** stronghold in recent times (or ever for that matter). So if you want to read about which nation will be storming up the rankings to lose to USA in the finals, I'd probably go elsewhere. Ever since 2000, when the UK nationals were broken up into separate nationals for each of Scotland, Wales and England, there has been a friendly rivalry between the countries to see which can finish higher at the World Championships. On paper it always seems like it should be England, but it is rarely the case (apart from the one year we actually did quite well, although that year our national champion was actually a Finn so it probably shouldn't count).
 
@@ -60,7 +60,7 @@ In the other corner we have Scotland and while their team lacks what would be de
 
 The dirty tricks war had already been going on for some time. Last night Joules attempted to sabotage the Welsh performance by going off on a bender with Madog Williams that saw both players arrive straight from a bar about seven minutes before the first draft. This does give the English a slight advantage if Joules should happen to breakdown at some point during his match.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm20_scotland.jpg)*Pregame shenanigans did little to rattle either side.*
+![](https://i.ormos.uk/7d/7a/7d7af9ff9b282b7b2bb22070ec0cf2e966eca5d7774fed497d815b6b9fc9c56b.jpg)*Pregame shenanigans did little to rattle either side.*
 
 During the first round, the English mounted regular excursions into the Scottish match to knock over their flags. Joules responded by trying to run off with the English flag. At the beginning of the draft Sam Gomersall let rip with a putrid fart that missed its intended target and took out half of the Malaysian team behind instead.
 
@@ -74,7 +74,7 @@ Gomersall's matchup was a Dimir mirror against Nick Taylor that's being covered 
 
 Joules Jardine had a black-green-deck splashing blue while his opponent, Mark Knight, ran a Selesnya deck. Apparently there were nine [Greater Mossdog](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Mossdog)s opened in the draft and most of these are in this match. It might last some time.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm20_moore.jpg)*That's not a bad beard, Mr. Moore.*
+![](https://i.ormos.uk/b7/af/b7af393e2ea7d3245ba76f2f1aff7bb131eecc83a1bbde4bf33796c4bfbc561c.jpg)*That's not a bad beard, Mr. Moore.*
 
 I opted to cover the Battle of the Beards between champions Ben Sanders and Richard Moore. Richard Moore was referred to as a mini-Gandalf in an article from a National newspaper around the time of Pro Tour-London. In this matchup he was under a distinct disadvantage as Sanders clearly had him out-bearded by around a foot.
 
@@ -84,7 +84,7 @@ I was going to cover this match, but then it was announced they were going to be
 
 So there were two matches that hadn't started while Gomersall was already down 1-0 after drawing 13 land and one creature.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm20_sanders.jpg)*Now that's a beard to be proud of!*
+![](https://i.ormos.uk/3c/0c/3c0c738c566bd761ee24999e0883cac35304ade983dad835394b68c62a4f69c6.jpg)*Now that's a beard to be proud of!*
 
 Back to the Battle of the Beards. Sanders' early offense of two [Courier Hawk](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courier+Hawk)s and a [Veteran Armorer](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorer) quickly stalled in the face of a lot of excess land and first a [Junktroller](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Junktroller) and then a back-breaking [Ghosts of the Innocent](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghosts+of+the+Innocent). It is so hard for an aggressive red-white deck to win when all damage is halved, rounding down. That was the [Courier Hawk](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courier+Hawk)s out of action in any case. The Ghosts were still pretty large and so Sanders kept them at bay with [Faith's Fetters](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters). He probably regretted it when Moore brought out Razia on the following turn.
 

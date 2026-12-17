@@ -56,7 +56,7 @@ Running away with the show are the mono-red goblin decks. Before the event, the 
 
 It's the deck that everyone knew about going into this weekend, and many call it the most powerful. Founded on the interaction between [Astral Slide](https://web.archive.org/web/20030322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) forcing players to commit more to the board and multiple [Wrath](https://web.archive.org/web/20030322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath) effects, Slide seeks to survive, and then once its enchantments are in place, it lets [Exalted Angel](https://web.archive.org/web/20030322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) or [Jareth, Leonine Titan](https://web.archive.org/web/20030322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jareth%2C+Leonine+Titan) take over. However, the number of Goblin decks seems to have caught them off-guard. The early designs of Slide trounced Goblins so thoroughly, and Slide started being metagamed against the new crop of decks. However, Goblins had more game than expected, and the modern Slide deck isn't as equipped to handle them. There's even a version that splashes blue for [Complicate](https://web.archive.org/web/20030322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Complicate).
 
-![Patriarch's Bidding](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patriarch%27s+Bidding)
+![Patriarch's Bidding](https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg)
 
 **[Patriarch's Bidding](https://web.archive.org/web/20030322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Bidding) – 14**
 
@@ -70,7 +70,7 @@ This deck could just as easily be called Red-Green Vegetation, because that's it
 
 Not to be confused with the Bidding deck that just happens to run a lot of beasts, this deck is much closer to its green-white-red Standard counterpart. Running such surprise hits as [Canopy Crawler](https://web.archive.org/web/20030322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Crawler), [Vitality Charm](https://web.archive.org/web/20030322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitality+Charm) and [Tephraderm](https://web.archive.org/web/20030322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tephraderm), the beast deck aims to rule the table early. Its men might not be as impressive as some of the creatures being cast this weekend, but it has game against a lot of different decks. Some versions sport maindeck tricks like [Nantuko Vigilante](https://web.archive.org/web/20030322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Vigilante) and [Lightning Rift](https://web.archive.org/web/20030322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) to get a leg-up in the Slide matchup. Others touch white.
 
-![Gempalm Polluter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gempalm+Polluter)
+![Gempalm Polluter](https://i.ormos.uk/d7/88/d788a085ba913a511425dc11e95d00dd824d34395e4d88c3f9fca5434ab7bf1b.jpg)
 
 **Zombies – 7**
 

@@ -82,7 +82,7 @@ render_recovery:
   - Contested Cliffs
   occurrences: 35
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a981.jpg)
+![](https://i.ormos.uk/63/ea/63eab3087bd70d1b9127e306bb59bee3807a7af9f9ae61f968bafd2bc03cd495.jpg)
 
 Round 1 of a constructed Pro Tour is always a fun one. All the players have put in months of work and everyone has their opinion on what's actually good in the new format. Everyone has their deck that they think can carry them to Sunday, but at the same time everyone wonders in the back of their mind if they might have missed something. Round one means all the preparations are over and the test is beginning.
 
@@ -100,7 +100,7 @@ Herzog played out his last monster – a Wretched Anurid – but Chain of Plasma
 
 Game 2 started out similarly, with Herzog playing a turn 2 Withered Wretch and Ostrovich cycling a Tusker. However, this time Herzog was able to take advantage of the amplify ability of his Brawler, revealing two zombies to make it a 4/4. Herzog also had a Gempalm Polluter this time around and he his Unholy Grotto allowed him to keep getting it back. Ostrovich gummed up the ground war with a Broodhatch Nantuko, but that Polluter meant that Herzog didn't really need to deal damage by attacking. He cycled the Polluter for 3, put it on top with the Grotto, drew it again, and then cycled it into itself for the final points of damage.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a982.jpg)
+![](https://i.ormos.uk/83/d7/83d72e3465cd3753aa4222cab96c77ea25a69fdbe26945fef4ba6291c02a8a50.jpg)
 
 Herzog took his third mulligan in three games before the decided duel, and this was also the first duel where Ostrovich got to go first. Chain of Plasma knocked off Herzog's turn 3 Wretched Anurid and Herzog sent Visara to the yard just to knock Ostrovich down to 17. Things continued to go well for Ostrovich as he had plenty of time to cycle a Tusker and then play out a pair of Ravenous Baloths. Herzog did play Cover of Darkness, making all zombies fearsome, but all that did was turn Ostrovich's two Baloths into attackers. Cruel Revival dealt with one of the Baloths, but Contested Cliffs soon ended all of Herzog's hopes and Lightning Rift sped up the kill.
 

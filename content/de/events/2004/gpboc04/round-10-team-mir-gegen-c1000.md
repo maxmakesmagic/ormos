@@ -84,7 +84,7 @@ render_recovery:
   - Quicksilver Behemoth
   occurrences: 47
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/fm8gr_1.jpg)
+![](https://i.ormos.uk/1e/09/1e09b8a46d8d91c468acc793a07233340922e94705b94cf992feb1d0b74eaf38.jpg)
 
 Daniels Team hatte vor diesem Event immerhin vier Probedrafts gemacht, während das gegnerische Team nicht einen Draft getestet hatte.  
  Nach dem Verlauf des Drafts gefragt sieht Tim auch deshalb leichte Vorteile bei dem Team des Weltmeisters. Tim spielt mit Schwarz/Grün gegen Daniel mit einem schwarz/blauen Artefakt-Deck.
@@ -100,7 +100,7 @@ Daniel Zink 1 – Tim Claessen 0
 
 Spiel Zwei
 
-![](https://www.wizards.com/sideboard/images/gpboc04/fm8gr_2.jpg)
+![](https://i.ormos.uk/33/71/33712dbec9bf70511ccfaac081776ac75c014bdbb99878545bd8ccb8096ecdf6.jpg)
 
 Tempo ist angesagt - Tim beginnt mit einem Leaden Myr, und Daniel legt eine grüne Spellbomb und einen Bonesplitter, hat aber keine Mana-Beschleunigung. Tim spielt einen Scavenging Scarab, und Daniel einen Somber Hoverguard. Ein Tel-Jilad Wolf verstärkt Tims Team, Daniel spielt einen Neurok Familiar und bleibt mit seinen Jungs in der Defensive. Tim spielt einen Creeping Mold auf den Bonesplitter und greift mit seinen Leuten an, woraufhin der Hoverguard mit dem Scarab tauscht. Daniel ist bei drei Ländern stecken geblieben, und kann nur einen Leaden Myr und einen Neurok Hoversail legen. Aber auch Tim kann nicht viel machen: er aktiviert nur seine Stalking Stones und macht damit etwas Schaden.  
  Daniel kann dann einen Quicksilver Behemoth legen und damit den Boden dicht machen. Da ist auch schon die Zeit der Runde vorbei, und die fünf Extra-Runden beginnen. Die reichen aber nicht mehr aus, um das Spiel zu entscheiden. 

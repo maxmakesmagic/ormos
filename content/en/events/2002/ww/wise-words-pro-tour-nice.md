@@ -96,7 +96,7 @@ Much has been made of the lack of a European 'qualifier', but in reality, it's h
 
 So, with the Masters developments coming down as they did, a chain reaction was set off that saw those teams trying to qualify for Masters on rating like YMG, suddenly left without that responsibility. That means that those teams will likely remain intact, in turn meaning that those players who thought they might fit into those teams' alternative plans are now left to find themselves new team ups.
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/831.jpg)
+![](https://i.ormos.uk/df/63/df63b2f50fef438d0240543ae2f4f2f04e2ebbfc6344293377c33e05afb1c410.jpg)
 
 Two developments of a more personal nature came to the front in Nice to head the Boston news front. The first of these was Mike Turian's decision to end his Potato Nation affiliation. Turian is considered by many to have a better understanding of the team format than anyone else on the planet, and with Scott Johns taking a step back from the game to take care of his infant son Blake while I chose to live an ocean away, it seemed to Mike that it would only make sense to get things a little bit closer to home.
 
@@ -112,7 +112,7 @@ BJG - Gab Tsang and Brian Hacker have been teaming up for everything from Pro To
 
 The Ruels - Questions had been asked as of late as to whether Antoine and Olivier would be teaming up with old Black Ops partner Florent Jeudon, but they put those questions to rest, assuring me that the team up would be maintained. Jeudon had moved away from the game, but recent rededication has paid off, most notably with his second-place finish at Grand Prix-Antwerp.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/Worlds2001/921.jpg"><br><i>Go Speed Racer?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/31/a6/31a613d81b53a1d0f8bbbd393e82dba83c9fb07fc804411bf2215e03750ed33c.jpg"><br><i>Go Speed Racer?</i></td></tr></tbody></table>
 
 Car Acrobatic Team - With Forsythe gone, the two-time Sunday finishers need to find someone with very large feet in a hurry, and all signs are pointing towards Patrick Mello. Mello, presently without a team, has been one of the Tour's most consistent performers over the last couple of years, but is the odd man out on Godzilla's German connection, with Baberowski, Blume and Budde having found no reason to not play together again this year.
 

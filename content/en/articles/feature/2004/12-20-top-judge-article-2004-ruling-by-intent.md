@@ -97,9 +97,9 @@ Ruling by intent is the thing to do here and you should allow the player to sear
 
 ### Optional trigger
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disciple+of+the+Vault)](https://web.archive.org/web/20041220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault)
+[![](https://i.ormos.uk/67/ab/67ab66e332d265eb9cbd11644914bae0d358752d2fafeb292e93fcd3ce9ecb7f.jpg)](https://web.archive.org/web/20041220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic+Sphere)](https://web.archive.org/web/20041220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere)
+[![](https://i.ormos.uk/23/b4/23b44e7e2cd6c147b30cf0d053b0aa57eb74ad5523dc248167d7bbba61eb10f0.jpg)](https://web.archive.org/web/20041220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere)
 
 Player A controls Disciple of the Vault, Player B controls Chromatic Sphere.  
  B sacrifices the Sphere for U, draws a card and plays Thoughtcast.  

@@ -277,7 +277,7 @@ render_recovery:
   - Opaline Bracers
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/dr2_1.jpg)
+![](https://i.ormos.uk/24/78/2478d49d34bfaec658d0431a49bfc50f16959c3b046314c90c492319f3babf9c.jpg)
 
 開始前には「 5 色になれば勝率 8 割」と語っていた岡本。フィフスドーン入りの今回のドラフトは色が増えれば増えるほど勝率が増えると心強いコメントだ。
 

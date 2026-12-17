@@ -44,7 +44,7 @@ archive_source:
   sha256: b971974abf3956a25f2a1c412bfefc5707553e93d6e56cb1f87fe74d996a3b22
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/dr2_1.jpg)
+![](https://i.ormos.uk/a0/9c/a09ce708361fdc7f9a666d81d1d253108426d2a58111b09677d8add4ba3ce9bc.jpg)
 
 These 2 teams were both at 22 points, in a good position to make it to the top 4. Team $MIR is formed of Andre Muller, Hans Joachim Hoh (aka HaJo), and current World Champion Daniel Zink. Team C 1000 is formed of Sven Martineau (aka MiniSven, since he is rather young and tiny), Bas Knapen, and Tim Claessen: three pretty much unknown players from the Netherlands, but they all are fine players with the occasional PT qualification under their belt. While Team $MIR already has enough pro points between them to be qualified for the team pro tour, Team C 1000 is still hungering for that invite.
 
@@ -108,7 +108,7 @@ During deck construction I asked the teams how they felt about the draft.
  Sven: "We didn't really know what we were doing, we just picked some cards. I don't feel we drafted well but it was only the 2nd team draft in our lives".  
  Andre:" Our opponents were clearly inexperienced. They focused more on what they wanted for their own decks than on what the right pick was for the whole team. They didn't hatedraft much either."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/dr2_2.jpg)
+![](https://i.ormos.uk/17/69/176920209643a7ecb072e8600a6539fc999c60b7bc5d1519f583ee79ed0acde8.jpg)
 
 Sven's matchup seems pretty lopsided. His opponent HaJo has 2 Tel-Jihad Chosen and 3 [Tangle Spider](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Spider) and it's hard for him to get through that defence. He actually put [Whispersilk Cloak](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak), [Dross Prowler](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Prowler), Vermiculus, and [Shriveling Rot](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriveling+Rot) in his deck to have an out against a [Tangle Spider](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Spider).  
  Bas VS Andre Muller seems like an interesting matchup. Both have very decent White/Red decks with the occasional bomb, and I don't think there is a clear favorite here. 

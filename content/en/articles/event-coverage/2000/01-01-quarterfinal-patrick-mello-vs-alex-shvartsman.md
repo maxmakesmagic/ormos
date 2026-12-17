@@ -44,7 +44,7 @@ archive_source:
   sha256: 6706b018f087dbbb0901c9de699a5d7f1dcae4a9564011778f0155d48e9ead2f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a894.jpg)*Alex Shvartsman*Alex Shvartsman is no stranger to Grand Prix Top 8's, in fact including Lisbon, Alex has appeared in no less than fifteen Grand Prix Top 8's. Add to this the Pro Tour Top 4 that he shared with Zvi Mowshowitz and Justin Gary, and you have a very well-rounded player whose performances speak for themselves.
+![](https://i.ormos.uk/34/3a/343a4123e3dcad31901ea43ebd722b949b53a404666409c5b93aa454143df3f3.jpg)*Alex Shvartsman*Alex Shvartsman is no stranger to Grand Prix Top 8's, in fact including Lisbon, Alex has appeared in no less than fifteen Grand Prix Top 8's. Add to this the Pro Tour Top 4 that he shared with Zvi Mowshowitz and Justin Gary, and you have a very well-rounded player whose performances speak for themselves.
 
 His opponent is no slouch either, with two Pro Tour Sunday performances to his credit, and two Grand Prix Top 8's, Patrick Mello is without question, one of the best players to come out of Germany in the modern game. Working with Team Godzilla (including Kai), and his friends Marco Blume and Dirk Baberowski, the Germans (and Ben Ronaldson) came with a metagamed version of Oath of Druids. None of these players finished outside the Top 32.
 
@@ -118,7 +118,7 @@ Alex started with a Tropical Island, and it was wasted. Alex then played a Flood
 
 Patrick Blessinged back the Wasteland on the next turn, but didn't draw it off the top.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a893.jpg)*Patrick Mello* Alex failed to lay a land for the next four turns, while Patrick developed his board with Powder Keg and Oath, although Alex sacrificed his Flood Plains so he could Brainstorm, and then Daze or Force of Will. He chose the Force of Will and left his land in play and he resolved a Seal of Cleansing on his turn.
+![](https://i.ormos.uk/d4/66/d4668ccf7f593b8755c3e576ca474c1d5a1d0ee7ae126d7209e12ff6bf52f1b5.jpg)*Patrick Mello* Alex failed to lay a land for the next four turns, while Patrick developed his board with Powder Keg and Oath, although Alex sacrificed his Flood Plains so he could Brainstorm, and then Daze or Force of Will. He chose the Force of Will and left his land in play and he resolved a Seal of Cleansing on his turn.
 
 Patrick hard cast his Spike feeder on his turn, desperately looking to punish Alex's screw. Alex Gushed on his turn, and then resolved a Meddling Mage naming Oath of Druids, before Cleansing the Powder Keg.
 

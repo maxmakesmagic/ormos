@@ -44,7 +44,7 @@ archive_source:
   sha256: ca020dadf51722a75b8d8378a5e0115a5a7801c7972e867d4ef8cf9d79893e5b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gputs02/967.jpg)
+![](https://i.ormos.uk/84/5d/845d61fa9b6408d2326501f19f7ac15dbbbe4668f76783487ef86e0650bf917c.jpg)
 
 This was easily the most high-powered table of the first draft. Ikeda, Fujita and Okamoto would be a safe bet to run an average table, and now they had to contend with each other. Rochester Draft is easily derailed, and there were bound to be some shenanigans what with Onslaught being so new. At least Okamoto could rely on Tsuyoshi Fujita on his right to co-operate. Jin Okamoto, the last APAC Champion, is one of Japan's hot commodities and an odds-on favorite to be the next Japanese player to crack a Pro Tour Top 8. It's his draft that I'll focus on.
 
@@ -54,7 +54,7 @@ Fujita dipped into blue with just one other blue drafter at the table, and Kubot
 
 Things started to get snarled on the other side, with neighbors fighting over colors, and it started to spill into Fujita, whose neighbor Fujishiro started stealing his blue. Players picked up on the shortness of green and red drafters, and things started to get really messed up. Okamoto stuck to his guns, drafting only green and black, insulated by Fujita and Kubota who refused to fight with him.
 
-![Future Sight](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Future+Sight)
+![Future Sight](https://i.ormos.uk/d1/65/d1656d7bd7ccc5fdb9916a43e68fbd1571f02d05297fd948c5937f930b4b232e.jpg)
 
 His first opened pack gave him [Nantuko Husk](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk), but what was interesting was that the [Future Sight](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight) flowed all the way around the table to Fujita, whose eyes grew wider with every drafter who refused to cut him off. He hurriedly put it in his pile before they realised their mistake.
 

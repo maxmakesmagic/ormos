@@ -335,7 +335,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds03/a557.jpg)
+![](https://i.ormos.uk/82/10/821017c5394a95903f54950717d6613b6383429182462dd89c668671a8c9ab31.jpg)
 
 Both of these teams need a win here to have a chance to make the finals. The Americans are looking to continue their tradition of dominance in this event, and take the title back from Germany. There's probably less pressure on Wagener, Walls and Gary than there has been on past American teams since the precedent has already been set that they can lose, but it'll certainly be a disappointment if they do. Gary particularly has a vested interest in winning this weekend, since he was the National champion on the 1997 American team, the first one to lose at Worlds. The Japanese players are looking to make a strong statement as well, by winning and capping off what has been a great season for the country on the Pro Tour. Jin Okamoto already has a ticket to Sunday for the individual competition and a shot at becoming World Champion, and Ootsuka, Fujita and Tanaka would like to join him there and play for the team championship.
 
@@ -343,7 +343,7 @@ Ootsuka had a third turn Mistform Dreamer, while Wagener made a Boneknitter. The
 
 Fujita mulliganed his opening hand, as Walls turned to his teammates and said, "We've got hope boys! Two more mulligans and I've got him!" Fujita looked at his next six with a pained expression, and Walls chanted, "Throw it back! Throw it back!" Indeed, that was decision, and he went to five. Walls had a start that included Dive Bomber, Coast Watcher and Stoic Champion, while Fujita had two morphs and a Goblin Brigand. One morph flipped over to reveal Skirk Marauder, which killed the Bomber.
 
-![](http://www.wizards.com/sideboard/images/worlds03/a558.jpg)
+![](https://i.ormos.uk/89/31/8931d0dd9fe9351e015fab4caa4c86e87c5a168abec94c0a93c3101bce8d02f2.jpg)
 
 The Champion traded with the Brigand, and suddenly Fujita seemed to have a chance despite starting with only five cards. He attacked with Avarax, and it was blocked by a Dreamer, Coast Watcher, a morph. Damage was put on the stack, and the morph flipped over to reveal Daru Sanctifier, so the two fliers went to the graveyard along with the Avarax. This cleared the way for a big attack, and three morphs flipped over, all Skirk Marauders (one had been bounced by Temporal Fissure) to deal six to Walls and win.
 

@@ -130,7 +130,7 @@ render_recovery:
   - Syphon Soul
   occurrences: 110
 ---
-![](http://www.wizards.com/sideboard/images/gpphi02/a851.jpg)
+![](https://i.ormos.uk/f9/d2/f9d2e56e0c7989006bcf249938cf8743a6c96d90b8e752864fd699856f66999e.jpg)
 
 Eli Aden broke through at this tournament, hailing from the University of Tennessee in Knoxville. He's best known for attending tournaments and trading cards. Last year he earned three byes for GP Atlanta, but didn't do too well. At GP New Orleans, he finished just outside the top 64. His main goal this weekend was to come away with an amateur prize—finishing in the top eight certainly fulfilled this wish. 
 

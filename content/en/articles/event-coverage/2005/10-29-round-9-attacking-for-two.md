@@ -44,7 +44,7 @@ archive_source:
   sha256: d4832adcabac596af9f38ad3bc86c3df3b4a75f8efb8d48206f64e67f8781584
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm9_fujita.jpg)*Fujita had plenty of answers in his deck.*
+![](https://i.ormos.uk/d8/3b/d83b2474d7b531cd1fb8db07b041fe00740ea2eb7db4a50e6e5bdb7699e988bb.jpg)*Fujita had plenty of answers in his deck.*
 
 Call it a battle between the fair decks.
 
@@ -56,7 +56,7 @@ Tsuyoshi Fujita was playing Richmond Shogun, a modern retelling of the story of 
 
 Levy led off with a pretty black-bordered Bird of Paradise. Fujita decided to start at 17 in order to play [Isamaru, Hound of Konda](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda). No fancy-pants dredging for Levy, who played [Call of the Herd](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) on turn two, just like god intended the format to be played. [Firebolt](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) shot the bird out of the sky but [Hypnotic Specter](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter) came online a turn later. Fujita was stuck on his one land and lost [Lightning Helix](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) to the reprint. Levy flashed back the [Call](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm9_levy.jpg)*Levy needed more than chump blockers.*
+![](https://i.ormos.uk/54/34/5434ece6d93be95abe36f92a7ab1b8506ad021d27443aa46eb1d84288af61c91.jpg)*Levy needed more than chump blockers.*
 
 Fujita found land No. 2 and suddenly the momentum swung around in the Japanese player's direction. He killed the freshly flashed back [Call](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call) token with [Lightning Helix](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) and swung over for four points of attack. Levy cast [Cabal Therapy](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) naming [Lightning Helix](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) and saw two [Goblin Legionnaire](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire)s and two land destruction spells. 
 

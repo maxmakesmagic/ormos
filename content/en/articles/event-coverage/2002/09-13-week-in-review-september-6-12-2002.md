@@ -174,7 +174,7 @@ render_recovery:
 ---
 ### Grand Prix-Cleveland
 
-![](http://www.wizards.com/sideboard/images/gpcle02/870.jpg)
+![](https://i.ormos.uk/45/41/45419dd5c6a27ed8757492bf000275a5d5798e75e832ccd7b09244040bc7d844.jpg)
 
 An American of Russian descent won Grand Prix-Cleveland with a monoblack control deck... and, no, it wasn't me. Amateur Valentin Moskovich played out the entire tournament (he had zero byes), taking down big name players and other amateurs alike and winning any number of seemingly unfavorable matchups to earn the trophy. I watched several of Moskovich's matches while helping *Sideboard* with the coverage and must say that his play impressed me. I would not be surprised to see him more and more often at pro events.
 
@@ -188,7 +188,7 @@ The most important thing about GP-Cleveland to me was that it proved OBC to be a
 
 ### Magic Invitational
 
-![](http://www.wizards.com/sideboard/images/MASTERSBAR01/944.jpg)
+![](https://i.ormos.uk/29/cb/29cb006ee0391cdd20c81ea5933442f6f38d98f5e28856414c768bc52ffac404.jpg)
 
 The votes are in! Surprising no one, Jon Finkel was the most popular player with the voters. Shadowmage Inflitrator helped, and so did the "Finkel vs. Garfield" gift box that came out last Christmas. Finkel may have had the worst season of his career, but he more than deserves these votes and the opportunity to play at the Invitational.
 

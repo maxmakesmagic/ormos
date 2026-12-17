@@ -655,7 +655,7 @@ render_recovery:
 
 **■1st Pack**
 
-![Oblivion Ring](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+![Oblivion Ring](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 
 **1手目：《忘却の輪/ [Oblivion Ring](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) 》**  
 *他候補：《眼腐りの終焉/ [Eyeblight’s Ending](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeblight%E2%80%99s+Ending) 》*
@@ -741,7 +741,7 @@ render_recovery:
 **1手目：《群れの侮蔑/ [Pack’s Disdain](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack%E2%80%99s+Disdain) 》**  
 *他候補：《ツキノテブクロの変わり身/ [Moonglove Changeling](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonglove+Changeling) 》*
 
-![Pack's Disdain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pack%27s+Disdain)
+![Pack's Disdain](https://i.ormos.uk/89/46/8946220587b85908d3f26885524de96de209e06acb09656a4091392a304bb2e2.jpg)
 
 逆順になれば、今度は上2人がまったく青に触っていないだけに流れに期待したいところ。まずは、初手でデックに足りない除去を《群れの侮蔑》で補う。
 
@@ -1184,7 +1184,7 @@ render_recovery:
 **高橋 純也のピック譜　（カッコ内は他のピック候補）**  
 **第2パック：ローウィン**
 
-![Guile](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Guile)
+![Guile](https://i.ormos.uk/ab/63/ab633c8109865b684ebba88ab93cb8da632730552919edf0e136e618ad7ae5f5.jpg)
 
 **2-1《熟考漂い/ [Mulldrifter](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) 》**  
 **2-2《川床の水大工/ [Streambed Aquitects](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Streambed+Aquitects) 》**（《茨歯の魔女/ [Thorntooth Witch](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thorntooth+Witch) 》、《皺だらけの主/ [Wizened Cenn](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizened+Cenn) 》、《リス・アラナの狩りの達人/ [Lys Alana Huntmaster](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lys+Alana+Huntmaster) 》、《アメーバの変わり身/ [Amoeboid Changeling](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling) 》）  

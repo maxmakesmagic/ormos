@@ -85,7 +85,7 @@ render_recovery:
 
 Eskeland won the roll and kept his hand but Gomersall decided to double mulligan. Eskeland's deck produced a turn two Merfolk Looter, turn three Wild Mongrel. An end of turn Looter activation got him another card and a Basking Rootwalla. Pumped to three the Rootwalla and Mongrel dealt five damage and then a Quiet Speculation stocked the graveyard. Gomersall could only laugh as he finally drew a third land which was the comes into play tapped Lonely Sandbar. 
 
-![](http://www.wizards.com/sideboard/images/euro03/a890.jpg)
+![](https://i.ormos.uk/94/15/941567c033fdad72b6383e654d97c4cbbf6c3163ff942a5d6cbceca53f74cb81.jpg)
 
 "I need a Choking Tethers" he quipped.
 
@@ -101,7 +101,7 @@ Gomersall decided to play and both players kept their opening hands. The first a
 
 First blood went to the Norwegian as his Rootwalla's attacked for two followed up by a Quiet Speculation for Roar of the Wurm, Deep Analysis and Ray of Revelation which was immediately used to destroy Compulsion. On his turn Gomersall flashed back Deep Analysis, played another land and cast Wrath of God. Eskeland decided to Counterspell the Wrath but even though he had mana open Gomersall had no response, suggesting he was fishing for the Counterspell. Eskeland attacked for two and cast Upheaval which was met by a Memory Lapse confirming the Englishman's plan. Now with the big Norwegian tapped out he could cast Mirari's Wake giving him lots of mana and great board position.
 
-![](http://www.wizards.com/sideboard/images/euro03/a892.jpg)
+![](https://i.ormos.uk/31/ab/31ab169af16ef15aebc6382dbe8a432837772be4bedca413e6784333f60cdcc5.jpg)
 
 Eskeland once again attacked for two and tried to Upheaval but again a Memory Lapse did it's job. Gomersall now just draws a card and passes. For the third time Eskeland casts Upheaval and it is met with yet another Memory Lapse. Gomersall Mirari's an Unsummon at EOT then drew and passed unable to find anything else to do. Eskeland casts Upheaval for the fourth time but it is finally counterspelled and the Englishman could sigh with relief that the danger had passed.
 

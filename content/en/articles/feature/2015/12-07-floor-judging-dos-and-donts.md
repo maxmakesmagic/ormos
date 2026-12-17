@@ -100,7 +100,7 @@ For the above items, you may want to try watching for these things from a distan
 *   Players who make a constant effort to conceal the number of cards in their hand. While players often do this inadvertently, players that are finding ways to draw extra cards will often make attempts to conceal the fact.
 *   a player that spends a lot of time counting graveyards, organizing cards in play, thinking, etc. These are a few stall tactics that players will use in no-win situations. Watch for this especially in latter stages of a round. If you suspect it, get beside that table immediately. It is very difficult to make a slow play or a stalling ruling when you've only been watching a match for 30 seconds.
 
-![](http://www.wizards.com/sideboard/images/CANNAT01/939.jpg)  
+![](https://i.ormos.uk/16/d2/16d2307a50a7f0aa7aac8e216d324b13f9e155e8a095cd8e725a3619c61603e2.jpg)  
 *It's clear that Jason Ness enjoys judging*
 
 On that vein...

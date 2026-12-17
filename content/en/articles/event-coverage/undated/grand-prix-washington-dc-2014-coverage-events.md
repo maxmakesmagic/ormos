@@ -182,7 +182,7 @@ As one of the most prestigious players in modern Magic, 11th-ranked Yuuya Watana
 
 What decks did the Top 8 competitors at Grand Prix Washington DC 2014 draft up? Find out below! Charles...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/chasing_the_train_hero.jpg)](/en/articles/uncategorised/2014/06-29-chasing-the-train) 
+[![](https://i.ormos.uk/9a/14/9a145fea115c85989111387ecfcf2f408db6dd9b079783d64df422296c73481c.jpg)](/en/articles/uncategorised/2014/06-29-chasing-the-train) 
 
 [Article](/en/articles/uncategorised/2014/06-29-chasing-the-train) June 29, 2014 
 
@@ -412,7 +412,7 @@ Mariah Boehm's brownies were the talk of the rehab wing last week. She made them
 
 When this Sealed pool was opened, it was hard not to marvel at the sheer power of some of the rares.Polukranos, World Eater. Hydra Broodmaster. ">\[autocard\]Hunter's Prowess. A trio of powerful...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/deck_build_seminar_hero.jpg)](/en/articles/uncategorised/2014/06-28-duke-jensen-host-deck-building-seminar) 
+[![](https://i.ormos.uk/c0/2e/c02ef2d2d8a96a59732dadfdac61596789c5af787d73764fe296741e7ee6fb54.jpg)](/en/articles/uncategorised/2014/06-28-duke-jensen-host-deck-building-seminar) 
 
 [Article](/en/articles/uncategorised/2014/06-28-duke-jensen-host-deck-building-seminar) June 28, 2014 
 
@@ -1127,7 +1127,7 @@ Charles League
 
 ## TOP 8 PLAYERS
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_sigrist_1.jpg)
+![](https://i.ormos.uk/53/78/53784d47cf71281f20c70488b6742885a913138db4c4438e17a2dd16c2a26522.jpg)
 
 1st Place $4,000 
 
@@ -1135,7 +1135,7 @@ MIKE SIGRIST
 
 [See Profile](https://web.archive.org/web/20161008040229/http://magic.wizards.com/node/229866#5) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_watanabe2.jpg)
+![](https://i.ormos.uk/36/41/36411daf01d9b928f3f2302c6ed343a2487d8c0682c8849cb29bff88cf4a2289.jpg)
 
 2nd Place $2,700 
 
@@ -1143,7 +1143,7 @@ Yuuya Watanabe
 
 [See Profile](https://web.archive.org/web/20161008040229/http://magic.wizards.com/node/229866#6) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_yam_0.jpg)
+![](https://i.ormos.uk/11/f7/11f7a43003dc9a0e2b0490f44843e3c001c400da0a9d01bbb197ed6683c422f7.jpg)
 
 3rd Place $1,500 
 
@@ -1151,7 +1151,7 @@ Wing Chun Yam
 
 [See Profile](https://web.archive.org/web/20161008040229/http://magic.wizards.com/node/229866#8) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_john_0.jpg)
+![](https://i.ormos.uk/a6/f8/a6f8e2ef60f6c664e5e581b06bc340e6a02e9959d8d880855837060fd08a192f.jpg)
 
 4th Place $1,500 
 
@@ -1159,7 +1159,7 @@ Alex John
 
 [See Profile](https://web.archive.org/web/20161008040229/http://magic.wizards.com/node/229866#1) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_jensen_1.jpg)
+![](https://i.ormos.uk/60/c8/60c8d25371d4168b0cc071776e0beda1faaa07cb7ae4d0d0875a19bd2d12b47b.jpg)
 
 5th Place $1,000 
 
@@ -1167,7 +1167,7 @@ William Jensen
 
 [See Profile](https://web.archive.org/web/20161008040229/http://magic.wizards.com/node/229866#3) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_calcano_1.jpg)
+![](https://i.ormos.uk/68/82/68828d313f9e5d273bf74e951e5d003adeeae7fc36ba7ba7f0ade21a9b706be5.jpg)
 
 6th Place $1,000 
 
@@ -1175,7 +1175,7 @@ Christian Calcano
 
 [See Profile](https://web.archive.org/web/20161008040229/http://magic.wizards.com/node/229866#7) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_league2.jpg)
+![](https://i.ormos.uk/2a/84/2a8409334f390a47aec4e6e06b6101cb710fd5f396681dd4176f51827a76179d.jpg)
 
 7th Place $1,000 
 
@@ -1183,7 +1183,7 @@ Charles League
 
 [See Profile](https://web.archive.org/web/20161008040229/http://magic.wizards.com/node/229866#2) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_fulk_0.jpg)
+![](https://i.ormos.uk/24/d6/24d6903f0fb33ee5424875fdeadb7736e27720669344460f311f24a6265bf402.jpg)
 
 8th Place $1,000 
 
@@ -1339,7 +1339,7 @@ DAY TWO    [10](https://web.archive.org/web/20161008040229/http://magic.wizard
 
 Every format has its key cards, whether it's the pillars of Modern and Standard or the common and uncommon glue of Limited. At Grand Prix Washington D.C. there were cards that rose above the rest,...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/finals_hero_27.jpg)](/en/articles/feature/2014/06-30-finals-11-yuuya-watanabe-vs-mike-sigrist) 
+[![](https://i.ormos.uk/5a/1e/5a1eaf44d38561b3f9c0fba566cc93d32de96177db50e625fdcbc7b2c2b8b76e.jpg)](/en/articles/feature/2014/06-30-finals-11-yuuya-watanabe-vs-mike-sigrist) 
 
 [article GRAND PRIX WASHINGTON DC 2014](/en/articles/feature/2014/06-30-finals-11-yuuya-watanabe-vs-mike-sigrist) June 30, 2014 
 
@@ -1419,7 +1419,7 @@ As one of the most prestigious players in modern Magic, 11th-ranked Yuuya Watana
 
 What decks did the Top 8 competitors at Grand Prix Washington DC 2014 draft up? Find out below! ...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/chasing_the_train_hero.jpg)](/en/articles/uncategorised/2014/06-29-chasing-the-train) 
+[![](https://i.ormos.uk/9a/14/9a145fea115c85989111387ecfcf2f408db6dd9b079783d64df422296c73481c.jpg)](/en/articles/uncategorised/2014/06-29-chasing-the-train) 
 
 [article GRAND PRIX WASHINGTON DC 2014](/en/articles/uncategorised/2014/06-29-chasing-the-train) June 29, 2014 
 
@@ -1439,7 +1439,7 @@ While much of the attention was rightfully focused on those competing for the To
 
 How were their Sealed decks? How did their drafts turn out? Learn more about the Top 8 competitors of Grand Prix Washington DC 2014 competitors in the profiles below! Alex John Hometown:...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/rd14_fm_hero_0.jpg)](/en/articles/feature/2014/06-29-round-14-william-jensen-vs-wing-chun-yam) 
+[![](https://i.ormos.uk/74/ca/74ca513a0e17c31533b8d77aebdb0054251202547c70a6edcc535441a824b3ff.jpg)](/en/articles/feature/2014/06-29-round-14-william-jensen-vs-wing-chun-yam) 
 
 [article GRAND PRIX WASHINGTON DC 2014](/en/articles/feature/2014/06-29-round-14-william-jensen-vs-wing-chun-yam) June 29, 2014 
 
@@ -1449,7 +1449,7 @@ How were their Sealed decks? How did their drafts turn out? Learn more about th
 
 His record still unblemished, Wing Chun Yam looked to maintain his standing and battle it out in the penultimate round of Swiss. His Red-Green deck was packed with fatties and burn, and already...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/only_undefeated_hero.jpg)](/en/articles/uncategorised/2014/06-29-the-only-undefeated-wing-chun-yam) 
+[![](https://i.ormos.uk/c8/f6/c8f6368f23a932136319682deab60ae00f2841f8004dea85811430a872b28d06.jpg)](/en/articles/uncategorised/2014/06-29-the-only-undefeated-wing-chun-yam) 
 
 [article GRAND PRIX WASHINGTON DC 2014](/en/articles/uncategorised/2014/06-29-the-only-undefeated-wing-chun-yam) June 29, 2014 
 
@@ -1529,7 +1529,7 @@ Seated in pod 8 on Day 2 of Grand Prix Washington D.C., David Ochoa looked for a
 
 Christian Calcano, Blue-Green ...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/bursting_the_bubble_hero.jpg)](/en/articles/feature/2014/06-29-bursting-the-bubble) 
+[![](https://i.ormos.uk/79/56/795633e8721814d8f00a5f22072501887bbf3b5431ff0332b1cbcbfa65f72261.jpg)](/en/articles/feature/2014/06-29-bursting-the-bubble) 
 
 [article GRAND PRIX WASHINGTON DC 2014](/en/articles/feature/2014/06-29-bursting-the-bubble) June 29, 2014 
 
@@ -1539,7 +1539,7 @@ Christian Calcano, Blue-Green ...
 
 During most of the Grand Prix, the attention is focused at the top tables, watching players vie for undefeated records or a Top 8 berth. But in the final round of Day 1, the most exciting action...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/kings_and_glory_hero.jpg)](/en/articles/feature/2014/06-29-on-kings-and-glory-going-undefeated) 
+[![](https://i.ormos.uk/f7/f2/f7f25f62ecedb2ee153abcf7527093b426d122e4f107c3446b191e581217f864.jpg)](/en/articles/feature/2014/06-29-on-kings-and-glory-going-undefeated) 
 
 [article GRAND PRIX WASHINGTON DC 2014](/en/articles/feature/2014/06-29-on-kings-and-glory-going-undefeated) June 29, 2014 
 
@@ -1619,7 +1619,7 @@ Mariah Boehm's brownies were the talk of the rehab wing last week. She made them
 
 When this Sealed pool was opened, it was hard not to marvel at the sheer power of some of the rares. Polukranos, World Eater. Hydra Broodmaster. ">\[autocard\]Hunter's Prowess. A trio of powerful...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/deck_build_seminar_hero.jpg)](/en/articles/uncategorised/2014/06-28-duke-jensen-host-deck-building-seminar) 
+[![](https://i.ormos.uk/c0/2e/c02ef2d2d8a96a59732dadfdac61596789c5af787d73764fe296741e7ee6fb54.jpg)](/en/articles/uncategorised/2014/06-28-duke-jensen-host-deck-building-seminar) 
 
 [article GRAND PRIX WASHINGTON DC 2014](/en/articles/uncategorised/2014/06-28-duke-jensen-host-deck-building-seminar) June 28, 2014 
 

@@ -114,7 +114,7 @@ Alpha rare.
 #### Shifting Wall
 
 *Stronghold* uncommon.  
- This is the first card to ever have a mana cost of ![X Mana](https://magic.wizards.com/images/Symbols/X_mana.gif). 
+ This is the first card to ever have a mana cost of ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif). 
 
 **Card of the Day - mercredi 19 novembre 2003**
 

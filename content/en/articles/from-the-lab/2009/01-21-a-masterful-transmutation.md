@@ -90,7 +90,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](http://wizards.com//mtg/images/daily/ftl/ftl22_halfcard.jpg)
+![](https://i.ormos.uk/9f/37/9f37700db35b28cdbee95db53346c00e451f2099e353d9184cdb560e7f1ea9ad.jpg)
 
 As artifacts have become just as important as the other card types (a process that began in earnest in the Fall of 2003 with *Mirrodin* block), we as **Magic** players have seen the "artifact versions" of casual staples printed and used in various ways. [Verduran Enchantress](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verduran+Enchantress) got a metal-based face lift for its counterpart [Vedalken Archmage](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Archmage). [Kismet](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kismet) was reduced in cost by one and received the colorless treatment to become [Orb of Dreams](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orb+of+Dreams). You get the picture.
 
@@ -100,7 +100,7 @@ A simple color-shift to blue and replacing the word "creature" with "artifact" m
 
 Click here:
 
-![](http://wizards.com//mtg/images/tcg/products/conflux/5dkgud41y_EN.jpg)  
+![](https://i.ormos.uk/60/53/605315562ce12198e49564d1ee27543abcebebb7f766c60b647a0354642cd7cb.jpg)  
   
 
 And here's the official FAQ on this baby.
@@ -117,7 +117,7 @@ Make sure to read those rules closely as Master Transmuter, despite its awesomen
 
 Transmutatstic
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl22_trans.jpg)  
+![](https://i.ormos.uk/c7/e2/c7e249ba878f09d2c75db07b4cd9e1487a0197f6f4dd462e71299646711b144a.jpg)  
 
 Master Transmuter screams broken so loud a five-star repairman halfway around the world will faintly hear her and wake up, thinking he was having a nightmare about something unfixable. (The horror!) By forcing a bounce of one of your own artifacts to your hand, Master Transmuter is ripe with synergies and flat-out combos. Of course, it's not broken to an instantly game-altering extent, but you have to admit the Transmuter has serious skills.
 
@@ -125,7 +125,7 @@ Before we get to some decks and such, I want to take a paragraph and discuss Mas
 
 Straightforward ... Maybe?
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Piper)](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper)
+[![](https://i.ormos.uk/b1/a5/b1a5fe1f624c5794b649e2404ee4134f688d75180c5658f192bd753f6067bf8b.jpg)](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper)
 
 When dealing with an open-ended card such as Master Transmuter, it's helpful to start with the easy path and progress to the more complex strategies. To begin, let's go back to Master Transmuter's elvish ancestor, [Elvish Piper](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper). Something fun and interesting that the Piper does is, well, pop big creatures into play. 
 
@@ -139,7 +139,7 @@ With both a "comes into play" effect and a "leaves play" effect, tacked onto a 7
 
 Here's another path to victory: playing and replaying [Jester's Scepter](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jester%27s+Scepter). It's a bit slower, but milling five cards a turn (plus your opponent's draw of one every turn) adds up quickly.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl22_scepter.jpg)  
+![](https://i.ormos.uk/28/57/2857f8300d18f9250956c107a27f0fe1b7ff61c4d55b39d37885475799a37088.jpg)  
 
 Controlling the board is also a priority. Bouncing and popping [Duplicant](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant) into play can clear away (and copy) any creatures that pose a problem. [War Barge](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Barge) becomes a kooky, "![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg), tap: Target creature gains islandwalk. Then destroy it." 
 
@@ -147,7 +147,7 @@ An amazing creature to pop into play with Master Transmuter is [Epochrasite](htt
 
 Besides [Sundering Titan](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan), there are other fine metal fatties to transmute into play. Consider [Triskelion](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion), which debuted alongside [Tetravus](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tetravus), which inspired [Pentavus](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus), all of which definitely inspired [Triskelavus](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelavus). Burn all their +1/+1 counters away for various effects, then bounce and replay them with Master Transmuter. You've basically just clicked Refresh.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl22_threecards.jpg)  
+![](https://i.ormos.uk/c5/44/c5443d95e4a427f5f4c5ff9713c19f0af45516522eb5b22da07dad500391ab9e.jpg)  
 
 [Serum Tank](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Tank) can build up crazy amounts of charge counters with all the bouncing, and it can refill your hand with more tasty artifacts. Mana artifacts, such as the *Mirrodin* Talismans or the *Ravnica* block signets, are great as either bouncing fodder or just acceleration material (the best of these, I'd say, is the mighty [Coalition Relic](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic)). A card from the *Conflux*[Visual Spoiler](https://web.archive.org/web/20090121000000/https://magic.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/conflux/spoiler) on the [minisite](https://web.archive.org/web/20090121000000/https://magic.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/conflux), which debuted last week, Esperzoa, could possibly be a powerhouse here, with even more bouncing attached to a 4/3 body.
 
@@ -215,13 +215,13 @@ Here's the deck. I've outlined a ton of routes you could take with this, which e
 
 Muted Kings
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl22_artifact.jpg)  
+![](https://i.ormos.uk/8c/66/8c66639c8e0ee342899ece3dd0aa2675e9853296fc1d8eb48571faab5ec732f0.jpg)  
 
 No, I'm not talking about the dreadful Sacramento Kings. I'm talking about the Standard possibilities of playing Master Transmuter alongside the Scarecrow tribe. The real inspiration for doing came dually from two all-star *Shadowmoor* cornfield stalkers. [Grim Poppet](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Poppet) seems like a great artifact to bounce and replay, as it turns Master Transmuter into a [Puncture Blast](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puncture+Blast) on a stick. [Reaper King](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King), meanwhile, is prone to casting [Vindicate](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) every time a Scarecrow comes into play. With all the masterful transmuting, advise your opponent to say goodbye to their best permanents.
 
 Which other Scarecrows to use? [Scuttlemutt](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt) is an automatic four-of, but apart from him, most of the Scarecrows are decent enough together that you can customize your own mix. I personally take a shine to underused cards, so I'll go with [Wicker Warcrawler](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicker+Warcrawler). It definitely qualifies as a fatty, and if it gets saddled with too many -1/-1 counters, give it a transmutation to wax it brand-new. [Scarecrone](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scarecrone) is the second Scarecrow lord of sorts, and [Pili-Pala](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pili-Pala) is cheap and fixes your colors of mana. Name blue with [Lurebound Scarecrow](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurebound+Scarecrow) for some cheap fat. (Turn-three [Etherium Sculptor](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etherium+Sculptor), Turn-four double [Lurebound Scarecrow](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurebound+Scarecrow)? Risky, but pretty cool.)
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl22_sigil.jpg)
+![](https://i.ormos.uk/15/ba/15ba0ef24df26e46a7648471fc86bd8e104d60888aa4ddb2c547ab99589ded36.jpg)
 
 This deck wants to be Scarecraggro, so I added the favorite weapon of the citizens of Bant: [Sigil of Distinction](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+Distinction). After a while, when most of its charge counters have worn away in battle, you can return it to your hand with the Transmuter. However, do not choose the Sigil to return to play, as it will henceforth have zero charge counters. Choose to pop a random Scarecrow into play, then replay the Sigil the old-fashioned way.
 
@@ -270,7 +270,7 @@ Don't Gild the Filigree
 
 Infinite mana time. To those familiar with infinite mana engines, the pieces I'm using won't be too out of the ordinary. A cheap and repeatable way to untap Master Transmuter ([Freed from the Real](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freed+from+the+Real)) and an artifact that taps for at least three blue mana ([Gilded Lotus](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus)) are the ingredients for a massive tidal wave of blue mana.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl22_combo.jpg)
+![](https://i.ormos.uk/83/d5/83d5f17434d31e48a75e8c8df1a819b64f9c138c792e5b37eb9f12d55d2fab9e.jpg)
 
 For those unfamiliar with these pieces, here's the lowdown. Enchant Master Transmuter with [Freed from the Real](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freed+from+the+Real), so it can untap for ![Blue mana](/assets/mana/blue.svg). Have [Gilded Lotus](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus) in play. Tap the [Lotus](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus) for ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg). Spend ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) to bounce and pop the [Lotus](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus) back into play (untapped). Repeat, gaining a profit of ![Blue mana](/assets/mana/blue.svg) every time. Funnel it all through [Goblin Cannon](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Cannon) for the victory. (Remember, you can stack [Goblin Cannon](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Cannon) triggers to deal 20 or more damage with it.) For alternate funneling, use [Dimir Guildmage](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Guildmage)'s first ability and keep targeting your opponent until he or she is decked.
 
@@ -335,4 +335,4 @@ I picked out [Silent Arbiter](https://web.archive.org/web/20090121000000/https:/
 
 I hope you enjoyed this look at *Conflux*. I'll see you all next week, sans preview (sad face) but un-sans wackiness (happy face!) I'm absolutely sure I missed a ton of nifty ideas and combos with Master Transmuter (so ... many ... possibilities), so be sure to send them in!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl22_quote.jpg)
+![](https://i.ormos.uk/62/4b/624b67031d0ad3ca3bda5b3fbf6fedbbbebef7cc55f9987de1616abc0a691b60.jpg)

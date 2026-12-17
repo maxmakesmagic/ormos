@@ -55,9 +55,9 @@ render_recovery: []
 ---
 In Alpha, green got a vanilla 2/2 called [Grizzly Bears](https://web.archive.org/web/20030526000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grizzly%2BBears) which has appeared in every basic set. White also has a 2/2 for a converted mana cost of ![2 generic mana](/assets/mana/colorless2.svg). Unlike green, its "bear" has had numerous incarnations.
 
-![Knight Errant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+Errant)
+![Knight Errant](https://i.ormos.uk/5a/d4/5ad4e257be3420ff50d6909a46d56cc1e223b3cc3273afa5325c55bbdf57f98d.jpg)
 
-![Knight Errant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+Errant)
+![Knight Errant](https://i.ormos.uk/5a/d4/5ad4e257be3420ff50d6909a46d56cc1e223b3cc3273afa5325c55bbdf57f98d.jpg)
 
 ![Fresh Volunteers](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fresh+Volunteers)
 

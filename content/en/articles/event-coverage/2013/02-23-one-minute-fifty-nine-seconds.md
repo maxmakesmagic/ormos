@@ -50,7 +50,7 @@ With both players on the Junk Reanimator plan which is so popular in Standard ri
 
 Holm had an excellent opening hand, and with [Somberwald Sage](https://web.archive.org/web/20130223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somberwald+Sage) in play on turn three, he was ready to unleash all kinds of savagery on Butakov, with a likely turn four [Angel of Serenity](https://web.archive.org/web/20130223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Serenity) about to utterly destroy the Russian board.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mocs12/malte-finals.jpg)  
+![](https://i.ormos.uk/57/9e/579eb145a41e25fe19df732570b492f45c22f5b6b636638066412a3e9acf512d.jpg)  
 *Malte "Malteko" Holm* 
 
  
@@ -67,7 +67,7 @@ Holm needed a strong start in game two, and a mulligan to six, and then to five,
 
 Holm did manage a land and a creature. The land, should you care, was [Godless Shrine](https://web.archive.org/web/20130223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) - the creature, [Deathrite Shaman](https://web.archive.org/web/20130223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman). Butakov certainly didn't care, not one bit. He had the kind of mana acceleration that Holm would have sold his grandmother for, and when Butakov reached five mana he pulled the trigger on an [Acidic Slime](https://web.archive.org/web/20130223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) that took out Holm's pitifully thin chances at a stroke, sending [Godless Shrine](https://web.archive.org/web/20130223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) to the yard. And what of that [Deathrite Shaman](https://web.archive.org/web/20130223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman)? Butakov had plans for that too, delivering the final blow with stunning, er, finality. [Orzhov Charm](https://web.archive.org/web/20130223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Charm) destroyed the Shaman, Butakov taking the title against a board with zero permanents.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mocs12/dimitriy-finals.jpg)  
+![](https://i.ormos.uk/2d/3e/2d3ef8fa47dc8eb7e23e191356b73d808a7b4347a7858af90c090e4e90a59344.jpg)  
 *Dmitriy "Butakov" Butakov* 
 
  

@@ -79,7 +79,7 @@ render_recovery: []
 ---
 If you've been playing **Magic** for more than a few months, you've probably met someone who hasn't been playing as long as you have. Every month, **Magic: the Gathering** gets a new injection of players – friends of friends who love the game, returning veterans who've heard something new they might like about the game they used to play, and of course kids who just got old enough to figure out the rules.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JSS01/298.jpg)
+![](https://i.ormos.uk/a1/82/a182028ba108861266633e4a78ad3385a1f7dafb65e3fb84840f90a716356a10.jpg)
 
 It's this last group I want to spend some time on today. Casual players have many roles to play in the **Magic** world; but perhaps the most important is taking the time to help out those younger players who are still getting their feet wet. It's not that tournament players aren't capable – they're quite available, and often willing, and certainly good enough – but casual players are usually *more* available. They also tend to be more willing, since they're at the local shop to play around with any deck and any player, rather than test for the next tournament with a specific deck or strategy in mind. And they're also certainly good enough, because you don't have to win a Pro Tour to share your enjoyment of the game with someone who wants to learn.
 

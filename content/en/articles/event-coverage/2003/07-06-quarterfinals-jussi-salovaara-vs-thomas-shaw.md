@@ -53,7 +53,7 @@ render_recovery:
 ---
 Ah, the final eight. After fourteen rounds of swiss in different formats, the best of Europe gain the right to fight it out for the ultimate glory. These guys have proved their worth...but who on earth are they?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a862.jpg)
+![](https://i.ormos.uk/53/eb/53eb94decc7ac7d50e3d0e2a00e13ada142195fc48c54fc832f1effc1e70bee2.jpg)
 
 Thomas is from France, and has been playing since *Antiquities*. He is a regular teammate of Pierre Malherbaud in team events since 1999, and they finished seventh in Boston this season with Karim Aouidad. This is apparently not the finest thing with the team, though, as Pierre told me very happily that they always make it to the semifinals of the French team nationals (?). Jussi is a Finn (Yeah!), and started playing during Revised. His accomplishments include top 64 at Pro Tour Nice and top 16 at Grand Prix Oslo 2001. He also sings in the church boy choir Cantores Minores, which is quite popular in Japan.
 
@@ -74,7 +74,7 @@ Thomas 1 – 0 Jussi
 
 Thomas finds it funny that Jussi got flooded so much, as in his testing group the Zombie deck required more than 24 lands.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a861.jpg)
+![](https://i.ormos.uk/00/5b/005be3f77191ccf8fbc156ea5c744be81a18a258f858d3ceb039ce780b9caa5f.jpg)
 
 There are many different ways for both players to sideboard. Thomas can simply take in all eight creatures and two Plagues, or opt for the [Persecute](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute)s instead. Jussi brings in Sludges and Edicts, but whether he should have Echoes or some additional [Smother](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) depends on how Thomas boards. But what happened was the following:
 
@@ -112,7 +112,7 @@ He then passes the turn without removing the Edict. [Visara](https://web.archive
 
 Thomas 1 – 2 Jussi
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a860.jpg)Jussi: -1 [Visara](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara) +1 Edict  
+![](https://i.ormos.uk/57/d9/57d9de320e9477cabd4d9bccfee9208cbe3d1776da0cc60d5f732c8075c021de.jpg)Jussi: -1 [Visara](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara) +1 Edict  
  Thomas: -1 [Visara](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara) -1 Shade -1 Muse +1 [Persecute](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) +1 [Coffers](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coffers) +1 Tutor
 
 Thomas was unhappy with how his opening hand got discarded, and Jussi says that he drew no early discard in the first two games. Then both players start singing and discussing David Bowie.

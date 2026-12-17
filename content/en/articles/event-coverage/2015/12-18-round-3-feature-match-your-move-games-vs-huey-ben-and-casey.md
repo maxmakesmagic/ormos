@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPITT00/Images/FMhbc.jpg)
+![](https://i.ormos.uk/f3/5c/f35c59187b388f2c3183e22d80c0b7709cb2d2d678559211f766be3cfcc59b33.jpg)
 
 The feature matches for this event have been amazing so far: Potato Nation vs 2 Lawyers and a Leiher, Car Acrobatic Team v Egghead Games, and in round 3 it was Your Move Games against Huey, Ben, and Casey.
 

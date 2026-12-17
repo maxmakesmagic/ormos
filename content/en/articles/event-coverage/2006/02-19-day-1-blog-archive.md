@@ -144,7 +144,7 @@ render_recovery:
 ## BLOG
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b1.jpg)*New Guy Hanno Terbuyken*
+![](https://i.ormos.uk/a8/fa/a8fa434b7c864743e1acaa77d0952036746c00d8b0b3f12639bada90d8203cff.jpg)*New Guy Hanno Terbuyken*
 
 Only three weeks ago, in Hasselt, Belgium, I was the new guy learning the tricks of the trade from coverage-dinosaur Craig Jones. Today, I will try to pass on the bits that got stuck in my brain to the next new guy, Hanno Terbuyken from Leipzig, Germany.
 
@@ -154,7 +154,7 @@ Unlike many of us, he actually has a formal education in writing, as he is a stu
 
 ## Saturday, February 18: 10:17 a.m. - Feedback appreciated
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b2.jpg)*Check out the forums!*
+![](https://i.ormos.uk/d7/3a/d73aed3566c3b73ac7b020319b25421796bd316dfc2a0c51b97edced7e80c4a9.jpg)*Check out the forums!*
 
 As we are two guys doing the coverage today, we wanted to try something new. We will open a thread in the forums and give you guys the opportunity to tell us how extremely thrilled you are to read our deep, well-written, and humorous articles. In the unlikely case that there is something you don't like about our pieces, you are welcome to write that as well. And most importantly, the thread will give you the chance to make a wish about the content of the coverage. So if you have any ideas for wacky reports, requests for certain players to be featured or just general suggestions for improvement, feel free to create an account for the forum (if you haven't already done so) and voice your opinion. We will follow the thread closely, although we may not reply a lot - after all, we are here to write coverage. However, we promise to read everything you write, and will try to fulfill as many wishes as possible at this or one of the following Grand Prix.
 
@@ -186,7 +186,7 @@ The Guildmage would have had only one card to copy anyway, since [Lightning Heli
 
 The silver lining in Aaron's deck might be the [Sword of the Paruns](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Paruns) he had in his pool. But asked what he expected from his deck, Brackmann only looked dejected and predicted: "With no signets, and no dual lands? I expect a 2-2-drop result, nothing more."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b5.jpg)*A downcast Aaron Brackmann is sleeving up his deck.*
+![](https://i.ormos.uk/c9/85/c98567846c3cbdc3d74c0cfd6d162d27e457849e644b94b96bb181bf7120a9c8.jpg)*A downcast Aaron Brackmann is sleeving up his deck.*
 
 On the same table, Shuhei Nakamura showed how things could go better. [Blazing Archon](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Archon) and [Firemane Angel](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemane+Angel) clearly pointed to Red-White, but he also had the much-lauded [Lurking Informant](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Informant), putting him into the eternal dilemma of Ravnica-Guildpact Sealed: Which bomb to cut? Why, none of course, of your name is Shuhei Nakamura and you have received a [Godless Shrine](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) in your card pool! [Dimir Aqueduct](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Aqueduct), [Gruul Turf](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Turf) and an [Izzet Signet](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Signet) complemented Shuhei's mana. From that point, he concocted a four-color cocktail full of chocolate, cream and a cherry on top.
 
@@ -198,7 +198,7 @@ Will the heavy requirements on colored mana in his deck work out for Shuhei Naka
 
 ## Saturday, February 18: 1:12 p.m. - Unpleasant Surprise
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b6.jpg)*Marijn, \*I\* am your father*
+![](https://i.ormos.uk/0a/75/0a7535e9b32bac455648105e130e5f0714434a9d59c1f785f8159d6896183e17.jpg)*Marijn, \*I\* am your father*
 
 Imagine yourself playing a Grand Prix with over 1000 participants. You find your name in the first-round pairings, fight through the masses to get to your table, sit down, look up at your opponent - and see your father. Not how most people would like to start their day, but this is how it started for 16-year old Marijn Vanden Berge from Belgium.
 
@@ -208,7 +208,7 @@ Both players played their best game, shuffled each others decks, and even had to
 
 ## Saturday, February 18: 1:55 p.m. - Different Kinds of Hard Choices
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b7.jpg)*Julien Nuijten couldn't find a color combo he liked*
+![](https://i.ormos.uk/0b/55/0b550a8f2804477079df833a1e00e30cdde78d3042a37d3b9b6d387af2fa6d92.jpg)*Julien Nuijten couldn't find a color combo he liked*
 
 As many of you will know by now, sealed deck construction in the Ravnica-Guildpact format can be quite daunting. The Dutch had created a system, which was featured in the Grand Prix Richmond coverage. Frank Karsten didn't really need it this time, though. [Glare of Subdual](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual), [Tolsimir Wolfblood](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood) and [Selesnya Evangel](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Evangel) made green and white easy choices. Blue was out of the question for the third color, and the black cards were just superior to the red ones. So the deck almost built itself - but Frank still spend almost the entire deck-construction time trying to find out what the last few cards would be. He contemplated using black only as a splash, or as a main color, and he put in some weaker cards to try to go easy on his mana, as he was left without mana-fixers. Even a calculator was deployed in his search for the perfect build. In the end, he found a configuration he liked, and was very satisfied with the outcome.
 
@@ -218,7 +218,7 @@ Julien Nuijten had difficulties of another kind. None of the color-combinations 
 
 ## Saturday, February 18: 3:03 p.m. - Ruel Rules the Vote
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b8.jpg)*Olivier Ruel pulling a funny face with the crowd - as always - behind him*
+![](https://i.ormos.uk/33/63/3363e4671ff5e5f7b3dd8d40ae346348c3346188cb9520e25daa93f00a54cf9f.jpg)*Olivier Ruel pulling a funny face with the crowd - as always - behind him*
 
 French pro and crowd favorite Olivier Ruel is not only a very good Magic player, but also a media pro. When I asked him for a short interview, he immediately agreed and turned his attention away from the testing match with Kenji Tsumura that he had just completed. Naturally, the topic was the voting for the Magic Invitational, taking place in Seattle this May.
 
@@ -228,7 +228,7 @@ French pro and crowd favorite Olivier Ruel is not only a very good Magic player,
 
 ## Saturday, February 18: 3:49 p.m. - Artist on Duty: Chippy
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b9.jpg)*Chippy*
+![](https://i.ormos.uk/13/bf/13bf012cd8653f379f911249fb3e3c8cb31cb2216ecbf3688211a74d2d82d33d.jpg)*Chippy*
 
 At most Grand Prix, Wizards of the Coast invites a Magic-artist to sign their cards for the fans. This time, it is Chippy, who has been around for quite some time. His first illustrations were for Mirage, and since then he has been asked to do more on a regular basis. Over the years, his paintings have appeared on 43 cards, among them a few that will see heavy action today: [Faith's Fetters](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) and [Greater Mossdog](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Mossdog). He started on the job when the company he worked in was purchased by Wizards of the Coast UK.
 
@@ -238,7 +238,7 @@ Unsurprisingly, Chippy isn't his real name: As a kid, he loved the "cars" that h
 
 ## Saturday, February 18: 4:34 p.m. - Jaap Brouwer's Day Off
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b10.jpg)*Jaap Brouwer, left, vs. Marcus Reissenberger*
+![](https://i.ormos.uk/d1/15/d1157a7c1c990d846cafb02bb6fb4c83123754bc9e0f349d4272bfd90ca72199.jpg)*Jaap Brouwer, left, vs. Marcus Reissenberger*
 
 Not many great names were playing in the second round, but we found one for the spectators to watch.
 
@@ -256,7 +256,7 @@ Game 2 was dominated by Jaap's [Stratozeppelid](https://web.archive.org/web/2006
 
 ## Saturday, February 18: 4:57 p.m. - Round Three: Andreas Kruschel vs. Hans-Joachim Höh
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b11.jpg)*Hans-Joachim Hoh*
+![](https://i.ormos.uk/b6/80/b68027f3bcfbe4834dabd705106b06e904eaabdc77b2f410d1a34dd28141bc24.jpg)*Hans-Joachim Hoh*
 
 Arriving five minutes after the round started, Hans Joachim Höh and Andreas Kruschel are already in full swing. Andreas, with a Gruul/Selesnya deck, brings the beats on with a [Ghor-Clan Savage](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Savage) and has a [Nullmage Shepherd](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Shepherd) to back him up, whereas Hans-Joachim's board looks fuller indeed: [Vedalken Dismisser](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser), Dimir House-Guard, [Mortipede](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede) and a [Snapping Drake](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake) for offense in the air stand on his side to defend against Andreas' mighty army of one.
 
@@ -276,7 +276,7 @@ Fortunately for Andreas, he has a Fiery Temper to deal five to Hajo's long-haire
 
 While Hajo keeps his initial seven, Andreas should know his way around Paris by now, taking his third trip to the French capital in this match. He seems to like it there, as yet another mulligan takes him to the back alleys of town.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b12.jpg)*Andreas Kruschel*
+![](https://i.ormos.uk/48/f5/48f5928c64b40c9ca5e76bafc78cc88574d49322eb2609939a6ab4ab793160c6.jpg)*Andreas Kruschel*
 
 Both players don't look happy after their initial plays of [Mortipede](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede) and [Centaur Safeguard](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Safeguard), but Hajo seems to be more confident, as the double mulligan Andreas had to take puts him in a favorable position. [Fists of Ironwood](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fists+of+Ironwood) on the [Mortipede](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede) further cements his stake in this game. [Mortipede](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede) and the enchantment go down against the Safeguard, but Hajo has two tokens left to savagely beat down with. [Recollect](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recollect) gets back the Fists, and Andreas faces a little horde of pro player cards imitating Saproling tokens. [Scatter the Seeds](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds) and [Nullmage Shepherd](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Shepherd) bring Andreas into the Saproling war, but still Hajo has more cards in hand. The crowd around the feature match area is slowly gathering, as these two don't really want to hurry up and trade token beats instead.
 
@@ -290,7 +290,7 @@ With five minutes left in the round, Andreas concedes with the comment "I have n
 
 For the home country players the feature match tables hold a tasty match this round: German national champion Hannes Scholz versus his countryman Andre Müller, eternal trash talker and pro player.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b13.jpg)*An entertaining pair of Germans: Andre Müller and Hannes Scholz.*
+![](https://i.ormos.uk/21/50/2150aeca34f6e2346285f02bd0f3ab32004ac65411edc39503a0786fa1c52f44.jpg)*An entertaining pair of Germans: Andre Müller and Hannes Scholz.*
 
 The first game went to Hannes without a fight, as Andre had mis-registered his deck and received a game loss. He had noted only 38 cards instead of the 40 he brought to the table, forgotten his two blue Guildpact cards. Müller is bringing a Dimir-Izzet combination to the table, while Hannes has a Dimir-Orzhov creation with [Mark of Eviction](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+Eviction) and [Three Dreams](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Three+Dreams) to take this game. The second game was Müller's, after [Faith's Fetters](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) locked out Hannes' offense.
 
@@ -306,7 +306,7 @@ Hannes Scholz beats Andre Müller 2-1, and Müller storms off in rage. Hannes Sc
 
 ## Saturday, February 18: 6:16 p.m. - Round Four: Two Juliens in the Extra Turns
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b14.jpg)*Two Juliens locked in concentration.*
+![](https://i.ormos.uk/4a/6a/4a6a06484ebb698c8a08f6785fb429e42f9ff0497bd960d76e2cd568e4358123.jpg)*Two Juliens locked in concentration.*
 
 Julien Nuijten (Netherlands) and Julien Goron (France) have just gone into the extra turns on the second feature match table. Nuijten had two [Steamcore Weird](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamcore+Weird)s in play, but Goron managed to clear the board, only to find himself up against a [Blind Hunter](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Hunter), a [Belfry Spirit](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belfry+Spirit) and a [Nullmage Shepherd](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Shepherd) threatening to smash him as he has nothing to defend with.
 
@@ -319,7 +319,7 @@ He sacrificed the newly cast Rotwurm to the Guildmage and got back a [Steamcore 
 
 ## Saturday, February 18: 6:27 p.m. - The Japanese on the Circuit
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b15.jpg)*Tsumura, Masashi and Nakamura (from left) enjoy their game*
+![](https://i.ormos.uk/9d/02/9d02fbc76b1d5a2f8ad280599209e892a9ec870923d48204433ba063e307eb3c.jpg)*Tsumura, Masashi and Nakamura (from left) enjoy their game*
 
 Probably the most attention on this Grand Prix goes to the three Japanese pros who have made the trip to Europe on the bac k of their level six benefits from the Pro Players Club: Worlds T8-competitor Shuhei Nakamura, Team World Champion Masashi Oiso and Player of the Year Kenji Tsumura. The three have been hanging around with Olivier Ruel mostly, no wonder since the Road Warrior has stayed with the Japanese a couple of times. Kenji Tsumura's feature match just drew the biggest crowd so far.
 
@@ -329,7 +329,7 @@ Seeing them play, the three Japanese players are really into this game. Even bef
 
 ## Saturday, February 18: 7:06 p.m. - Round Six: Rasmus Sibast vs. Olivier Ruel
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b16.jpg)*Rasmus Sibast*
+![](https://i.ormos.uk/a1/a6/a1a629a985d6d3a60cb8c25d7d9aabb4170c79b1caaa8be655bc7dc1ae5038b6.jpg)*Rasmus Sibast*
 
 Olivier Ruel should need no introduction, but Rasmus Sibast might not be a name to recognize immediately. He is the current Danish National champion and has a Grand Prix Top 8 under his belt which propelled him up to level three in the Pro Players Club. Sibast brings a Selesnya-Orzhov deck to the table, whereas Ruel has a Selesnya-Boros deck full of flying creatures.
 
@@ -355,7 +355,7 @@ Ever the joker, Ruel then proceeds to tell me a story of Belgium's Geoffrey Siro
 
 ## Saturday, February 18: 7:38 p.m. - Round Five: Kenji Tsumura vs. Manfred Hermann
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b19.jpg)*The judges inspect the decks*
+![](https://i.ormos.uk/79/b4/79b453f9ccc5efbf5c37362c252f42a02fdda31d52ddd25c1611f556653e2467.jpg)*The judges inspect the decks*
 
 I showed up a tad late at the feature match table, but it didn't matter, as the players were deck-checked. After more than fifteen minutes of waiting, it became apparent that there were some issues with one of the decks. Both players were a bit nervous because they didn't know who's deck had the problem. Finally, the judges arrived. They had investigated for marked cards, but in the end, it wasn't so bad as it initially seemed, so both got to play without penalties.
 
@@ -389,7 +389,7 @@ Most guys around here don't like losing. But losing to a girl half their size an
 
 ## Saturday, February 18: 9:01 p.m. - Round 8: Andreas Ganz vs. Bernardo Da Costa Cabral
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b21.jpg)*Andreas Ganz, left, vs. Bernardo Da Costa Cabral*
+![](https://i.ormos.uk/0c/6c/0c6c894f7561aa42632c735cfb4de36e7cc9b10b9aba962630832b642e98aa9d.jpg)*Andreas Ganz, left, vs. Bernardo Da Costa Cabral*
 
 Bernardo, the Grand Prix veteran, was playing little-known Andreas Ganz from Switzerland. Again, I had gotten the feature match that was deck-checked, but this time the judges didn't have to discuss anything, and the players could start rather fast.
 
@@ -415,7 +415,7 @@ Frank explains his success in the voting process with his performance last seaso
 
 ## Saturday, February 18: 10:22 p.m. - Round Seven: Frank Karsten vs. Stefan Rentzsch
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b22.jpg)*Stefan Rentzsch*
+![](https://i.ormos.uk/ac/fc/acfcfaaa6d697473fef627ca64f4710b8eefc2c91224b6dc73724a4c89b5739b.jpg)*Stefan Rentzsch*
 
 Newly voted invitationalist Frank Karsten (Netherlands) faces off against Stefan Rentzsch from Dresden (Germany). Both have Selesnya-based decks, Frank with black supplementing his green-white guild and Stefan with red cards rounding out his 40-card deck.
 
@@ -441,7 +441,7 @@ Stefan leads 1-0, and with just 11 minutes left on the clock, the two players sh
 
 Again, Frank choses to go first, and this time ships his hand. The six cards he receives next he keeps, as does Stefan with his initial seven. Land drops dominate the forst couple of turns until a [Boros Guildmage](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage) for Stefan and [Selesnya Sagittars](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sagittars) start the dance on the green-red battlefield of the feature match table. [Thundersong Trumpeter](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundersong+Trumpeter) and [Moldervine Cloak](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak) make Stefan dangerous, which is why [Absolver Thrull](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absolver+Thrull) from Frank takes doen the cloak but can't stop the [Selesnya Evangel](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Evangel) Stefan has.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b23.jpg)*Frank Karsten*
+![](https://i.ormos.uk/38/8a/388adc36e050827e682d4ef036a11fd89fc0f38abff55719b79999183b501417.jpg)*Frank Karsten*
 
 [Drooling Groodion](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drooling+Groodion) comes to Frank but [Galvanic Arc](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Arc) from Stefan immediately ends its existence in this game. Frank's attacking Absolver Thull meets its demise at the hands of a [Seeds of Strength](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeds+of+Strength), but Frank follows with [Divebomber Griffin](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divebomber+Griffin) to continue the flying beats. Stefan gets a [Selesnya Evangel](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Evangel) and a Glare, again potentially spelling the Dutchman's doom. [Faith's Fetters](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) takes Frank up to 19 life against Stefan's 15, and [Pillory of the Sleepless](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillory+of+the+Sleepless) threatens to damage Stefan seriously. He draws the [Sundering Vitae](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Vitae) that kills Fetters dead, though, and time is called.
 
@@ -457,7 +457,7 @@ Both players agree that the first one was "a crazy game", and Frank summarizes t
 
 On the green side, it looked like 19 points and a decent opponent's score would be required for day two. Four name players still didn't know if they had to be at the site again early next morning:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b24.jpg)*Raphael Levy squeeked into Day 2*
+![](https://i.ormos.uk/0e/35/0e35f463ea38aa5988bfe4fbc11bf92a97bde6c8ae362d9cd72ecaef58a41c71.jpg)*Raphael Levy squeeked into Day 2*
 
 Bram Snepvangers from the Netherlands had 16 points and needed a victory and a little luck to make it to day two. His opponent was Hendrik Delakowitz from Germany. Bram won a game where he double mulliganed, mostly because of [Vulturous Zombie](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie) and [Moldervine Cloak](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak), but Hendrik had a spoiler of his own and won the other games with [Glare of Subdual](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual).
 
@@ -616,7 +616,7 @@ Raphael Levy was paired up against Marti Danti from Holland, and didn't get to d
 
 ## Saturday, February 18: 11:41 p.m. - Blue Bracket Bubbles
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b26.jpg)*They could be twins; Frank Karsten, left, was knocked out by Tobias Rasir.*
+![](https://i.ormos.uk/88/ca/88ca8f55d13536148fd8b59467ec5264d2e7f3282e0a6d60cdb7cc65761ddbbb.jpg)*They could be twins; Frank Karsten, left, was knocked out by Tobias Rasir.*
 
 The bubble matches for day two on the blue side of the tournament are over. Probably the fastest advance came from Michael Diezel, a Grand Prix veteran from Leipzig (Germany), who finished his opponent Pavel Matousek from the Czech Repubblic in 13 minutes and finished the day on 21 points.
 
@@ -630,7 +630,7 @@ Another German Grand Prix mainstay, Luc Ta, made day two in a 2-1 nail-biter aga
 
 French player Olivier Ruel also made day two with a 2-0 sweep over Johan Verhulst from Belgium, but did not knock the Belgian out, who finished the day in 55th place. Fellow Frenchman Amiel Tenenbaum nearly earned himself a warning in his match against Eugen Perman (Germany), because he was humming and singing to himself. Not only did that earn Amiel a reprimand from a floor judge, but also a strong complaint from Andre Müller, who was losing his match at the table next to the French singing sensation. Tenenbaum and Perman took an intentional draw when their match was tied 1-1, and both ended up in the Top 64 of the GP's blue half.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b25.jpg)*Up and down the tables, players tried to get into day two, like Amiel Tenenbaum, left, who succeeded.*
+![](https://i.ormos.uk/da/0d/da0d545e34fe9b337523f51d7462b49499c72418b6e362aec171c05d7dc710da.jpg)*Up and down the tables, players tried to get into day two, like Amiel Tenenbaum, left, who succeeded.*
 
 Rosario Maji (Germany) lost his match against Karl-Heinz Rohde (also Germany) with 0-2. Both players were happy with that result, as they both will be back to play tomorrow.
 

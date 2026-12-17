@@ -44,7 +44,7 @@ archive_source:
   sha256: e87bea260ad3ebd88c75e3ff183c0c088b30dff463b08770f8222e3bd4f13dca
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/dr4_1.jpg)
+![](https://i.ormos.uk/9b/fb/9bfb5854fb06870cc637eacfe432650276cbb7ae4dc3d2bcb74c06319e662503.jpg)
 
 Both players 2-1'd their first pod and are still in contention for top 8 even though it will be way easier for Mattias who only needs a win out of the two first rounds to be able to ID into top 8 will Jose probably needs to win both first rounds.
 

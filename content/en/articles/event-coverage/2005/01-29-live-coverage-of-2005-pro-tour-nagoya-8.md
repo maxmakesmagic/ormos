@@ -48,7 +48,7 @@ render_recovery: []
 
 That's the first thing that comes to mind when you see him at this table. Losing what by all accounts was an amazing match against Shu Komuro (where Anton was paired down), his entire demeanor now sags with frustration and baggage. Formerly undefeated at 9-0, and then joking about [the curse](/en/articles/event-coverage/2005/01-31-magic-the-gathering) Osyp had laid on him earlier in the day, he's lost an amazing four times since, while only picking up one more win in the process. With just this round and one more to go, the winner of this one is likely to make Top 8, while the loser will probably need to win out **and** hope on tie-breaks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/fm14_2.jpg) *Karsten drives a hard bargain with his red-white deck.*
+![](https://i.ormos.uk/52/39/523970c5e78134345dafdcc88dbd88eb4ea5bc03d5056fd190309c65b539675e.jpg) *Karsten drives a hard bargain with his red-white deck.*
 
 And right now, Anton isn't exactly oozing hope.
 
@@ -58,7 +58,7 @@ Why? Well, in addition to everything else that's gone wrong for him this afterno
 
 Anton rolled his eyes in slight disappointment when he lost the die roll to go first by one with a look that said "yet another thing to go wrong," but he was surely feeling better when Karsten quickly mulliganned his first draw. Karsten pitched his second hand as well, which contained two lands but was bogged down with several spells he was unlikely to have the time or mana to cast. As Karsten shuffled you could almost see a gleam of hope in Anton's eye.
 
-![Kitsune Blademaster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitsune+Blademaster)
+![Kitsune Blademaster](https://i.ormos.uk/fd/16/fd1611fdada7de8ad832199e17232b63005f1e6bc07c81ac09168bd6780526e3.jpg)
 
 It didn't last long. Looking for a fast start, aggression was exactly what Karsten found when he got his third starting hand of the game, opening with [Kitsune Blademaster](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Blademaster), then [Ronin Houndmaster](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Houndmaster) swing for 4. Turn five was an attack into Anton's creatures, aided by a surprise [Call to Glory](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+Glory), and Anton looked positively disgusted when next turn Karsten played out both Eight-and-a-Half Tails **and** a red Honden that was sure to mow down his creatures.
 

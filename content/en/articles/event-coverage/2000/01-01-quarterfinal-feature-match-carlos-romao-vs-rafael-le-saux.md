@@ -44,7 +44,7 @@ archive_source:
   sha256: 5b79bb808c143dbbe6fe4ace1afb23ba295437aeff2e0eb660e23c1b81a1fe0a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/905.jpg)*Carlos Romao vs. Rafael Le Saux*
+![](https://i.ormos.uk/fa/99/fa992256b1702f2e28da683bee4b87b3449b36955b72f66d32eaaa96609b5e1c.jpg)*Carlos Romao vs. Rafael Le Saux*
 
 It has been a grueling day, but both Romao and Le Saux were chock full of adrenaline and ready to roll with their Quarterfinals match. Even with all that was at stake they still took the time to wish each other good luck, shaking hands and trading stories about Magic. Romao was especially nervous before the match despite his huge size and experience.
 
@@ -58,7 +58,7 @@ He did drop a huge creature called Serpentine Kavu and the two armies started ig
 
 Carlos added another blocker to his wall: Kavu Recluse. The Chilean dropped a Fires of Yavimaya and a Nomadic Elf trying to break through before the minion would finish him. The Black clock would tick only three more times, since Rafael was at seven. Rafael was there with him. With so many creatures on the table it was easy to see the complex math going through Rafael's already tired head.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/908.jpg)*Carlos Romao*
+![](https://i.ormos.uk/7e/c1/7ec11ae0d9de9395eddfae1237a7578df4a59a871e4d0e309eddb94f335154e3.jpg)*Carlos Romao*
 
 Since there is no time limit in the Top 8 of a Grand Prix Rafael calmly took his time and finally swung with his four creatures lapsing Carlos into deep thought and mumbling. The Greevil blocked the Djinn and Kavu Recluse blocked the Benalish Lancer.
 
@@ -78,7 +78,7 @@ This made Rafael slow down a bit but he still took the time to bounce the Flamet
 
 Rafael's back was now pressed against the bitter wall of defeat. He lost the Quirion Sentinel blocking, played an Aurora Griffin and removed another creature with a Assault. Then the big boys came in: Duskwalker, Serpentine Kavu and Cinder Shade on Romao's side and a Halam Djinn from Rafael's hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/911.jpg)*Rafael Le Saux*
+![](https://i.ormos.uk/3b/0a/3b0a20723a044a612df1aae0fe7c99c7a02796fdde92c4f31a58e7f5cd136ca0.jpg)*Rafael Le Saux*
 
 The clock was ticking once again for the Chilean and again he lapsed into deep thought playing a Rampant Elephant and redoing his math. The Aurora traded blows with the Serpentine Kavu and Duskwalker. Romao played an extra blocker to try to overwhelm the Elephant's Luring ability.
 

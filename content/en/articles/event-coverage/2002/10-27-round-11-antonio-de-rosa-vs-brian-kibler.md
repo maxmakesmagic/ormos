@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a902.jpg)
+![](https://i.ormos.uk/50/f0/50f00b708e30b54d4fb0419fe87efa8cffdd43bac323512b26a7fdd43998f9bc.jpg)
 
 Brian Kibler entered round 11 at 8-2, and he was looking to make top 8. He has a great history of doing very well at Grand Prix, almost always making top 16 and often making top 8. He has a top 8 at PT Chicago 2000 and he won Grand Prix Toronto, a Mirage Block Constructed event. Antonio De Rosa has been doing very well as of late. Teaming with the Italian pros and members of Team TOGIT, he has put together a great resume of very high finishes. At 7-2-1, he needs to win out and hope the tiebreakers are kind in order to make top 8. 
 
@@ -67,7 +67,7 @@ Brian tried to slow Antonio's attack with a Morph of his own, but Antonio's [Sho
 
 Eventually, Antonio saw his opening and attacked with both Morph creatures and the [Daunting Defender](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daunting+Defender). One Morph was blocked by a [Gravel Slinger](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravel+Slinger) and [Glory Seeker](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker) while Brian's [Dive Bomber](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber) blocked the other. Before damage went on the stack, Antonio revealed the Morph being double blocked: [Crude Rampart](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crude+Rampart). Combined with the [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith), it managed to kill off the two soldiers while the other Morph traded with the [Dive Bomber](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a900.jpg)
+![](https://i.ormos.uk/0e/54/0e542e144ca02933f5a6ee6d02e922d884f99d8ff54661ea8129dce3f5533208.jpg)
 
 That attack simply destroyed Brian's board position, and he conceded the next turn.
 
@@ -81,7 +81,7 @@ Brian chose to play first. He had no turn 2 play, but Antonio did: [Sparksmith](
 
 Both players played turn 3 Morphed creatures, but this game Antonio had a second goblin allowing [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) to dominate the board. Making things even worse for Brian, it was [Embermage Goblin](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embermage+Goblin). Able to do three damage to any creature on the board, Antonio was in complete control.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a901.jpg)
+![](https://i.ormos.uk/7a/3e/7a3e2cfcccaabf8b9c5180006e2755e1e3954db727cc21448209701e59aa909e.jpg)
 
 The one creature Antonio could not shoot down was Brian's Illusionary Wall. Brian chose to nip in for a few damage with the wall by changing its creature type to his favorite: dragon. Even with a u/w deck in a format with only one dragon and one enchantment that makes dragons, Brian Kibler attacks with dragons.
 

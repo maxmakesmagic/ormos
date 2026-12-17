@@ -44,7 +44,7 @@ archive_source:
   sha256: d141b08c739d17f78a663158acff0bb0182649e1dbd3ba0163ddfebb3bc4d118
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a569.jpg)
+![](https://i.ormos.uk/53/1d/531d9cdd910b7a37a0069214ab9f39bd36452f540cadf0c2b4730225f9ebca3f.jpg)
 
 世界選手権を髣髴とさせる Swiss 最終戦 Feature Match だ。  
  OP%次第だが岡本にはまだ十分にベスト 8 のチャンスがある。  
@@ -71,7 +71,7 @@ render_recovery: []
 
 瞬く間に一本目を先取されたHiltonenだが二本目は一本目とは打って変わって快調な滑り出しを見せる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a570.jpg)
+![](https://i.ormos.uk/69/84/6984ba81697d0f579f9fc3fd998fe8a223ca9939fd11c3e46cac23aed55cc6e8.jpg)
 
 《 Mad Dog / 狂犬 》スタートの岡本に対し、Hiltonenは《秘教の幻想家/Mystic Visionary》、《夢繰り/Dreamwinder》と軽快にクリーチャーを召喚し攻勢をしのぐ。
 
@@ -90,7 +90,7 @@ Hiltonen　 1－1
 2ターン目3ターン目と《野生の雑種犬/Wild Mongrel》が岡本の場に登場し、Hiltonen  
  の顔が苦々しいものへと変わってゆく。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a571.jpg)
+![](https://i.ormos.uk/b4/c2/b4c2dffe35a8ffef5465af084495a3ce0988acc2dfbc365665c32c7142521901.jpg)
 
 4ターン目に召喚した《 Mad Dog / 狂犬 》こそ《中略/Syncopate》でカウンターされたものの、次ターンには満を持して《 Lithatog / リサトグ 》を召喚し残り10まで減ったHiltonenのライフを削りにかかる。
 

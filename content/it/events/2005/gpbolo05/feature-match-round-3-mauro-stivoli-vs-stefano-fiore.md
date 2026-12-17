@@ -63,7 +63,7 @@ render_recovery:
   - Sideswipe
   occurrences: 13
 ---
-![](http://www.wizards.com/sideboard/images/gpbolo05/fm3.jpg)
+![](https://i.ormos.uk/d0/92/d092884a1615d1f16a2cee01d091ce1cff637895bf3d6fe36699c6546bb67c29.jpg)
 
 Mauro e' qualificato al prossimo Pro Tour Londra, e ha gia' fatto tappa nel circuito professionistico con quello di Columbus, due anni fa. Stefano ha vinto I nazionali nel 2002 e ha nel suo carniere svariate partecipazioni a Pro Tour e piazzamenti in varie occasioni negli eventi internazionali.
 

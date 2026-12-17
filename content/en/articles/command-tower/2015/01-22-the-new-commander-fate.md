@@ -102,7 +102,7 @@ Many of you pondered the mysteries of our fateful friends, as Travis did about [
 
 For a long time, I've been trying to build a Dragon Commander deck with [Bladewing the Risen](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladewing+the+Risen) but I haven't had the inclination to go for it. Now, finally, I'm going to do it with an interchangeable commander (and probably the one I'm going to end up with) with [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%2C+the+Storm%27s+Fury).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bladewing+the+Risen)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladewing+the+Risen)
+[![](https://i.ormos.uk/96/83/968322bc35e06e092b6f859880a8e35af38639a0c7ee3d67440760a0dd1b82ce.jpg)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladewing+the+Risen)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kolaghan%2C+the+Storm%27s+Fury)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%2C+the+Storm%27s+Fury)
 
@@ -240,7 +240,7 @@ There are 3 main portions to the deck along with a few staples to deal with arti
 
 1) A high concentration of Dragons. It sounds obvious but I wanted to make sure that I would have enough dragons to make Atarka's double-strike ability relevant.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Dragon)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon)
+[![](https://i.ormos.uk/79/b4/79b4b2a0e690df9ff151d48ea8237d8c4d9b7d1b119eb4e6f8850d04165d87f6.jpg)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moonveil+Dragon)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonveil+Dragon)
 

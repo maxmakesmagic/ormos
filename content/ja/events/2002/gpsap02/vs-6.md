@@ -373,7 +373,7 @@ render_recovery:
   - Upheaval
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a938.jpg">&#10;        <i>石田格</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/b5/f5/b5f5774e8deeb72dc8e7541393824a400d6233e06192186dae1478c723186f3e.jpg">&#10;        <i>石田格</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 開始の段階のデッキチェックで、木下のデッキリストが《島/Island》《森/Forest》ともに 9 枚ずつだったのが実は《島/Island》 10 枚、《森/Forest》 8 枚だったことが発覚した。
 
@@ -385,7 +385,7 @@ render_recovery:
 
 **《入念な研究/Careful Study》から《ワームの咆哮/Roar of the Wurm》をディスカードして緑マナを探す木下だが見つからず。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a935.jpg">&#10;        <i>木下淳一</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/c6/f1/c6f11effcd948affef3f7166e3428323f79e7161aa99441f3585d47b51f75517.jpg">&#10;        <i>木下淳一</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 だが 2 ターン目に待望の《ケンタウルスの庭園/Centaur Garden》をドローすると、石田の《敬愛される司祭/Beloved Chaplain》に対しては《留意/Mental Note》で《不可思議/Wonder》を墓地に落とすなど、マリガン後とは思えない展開を見せる。
 

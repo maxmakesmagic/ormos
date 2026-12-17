@@ -80,7 +80,7 @@ render_recovery:
 ---
 Richard Hoaen is known in many circles as a Limited master. Ever since Pro Tour-Chicago (January 2003), where he finished in 22nd, he has finished in the top 16 of every single Limited Pro Tour. Add a Top 8 from Yokohama, and he has one of the most impressive Limited resumes of any player today. On top of that, he is currently 5-0 and hasn't lost a single game all day long. With a solid monoblack deck at his fingertips, it seemed like things were unlikely to change
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm6_hoaenharvey.jpg"></div><div><i>One player would be saddled with his first loss.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b2/1a/b21a0ff4e038de262ecbcabe2840f204acc943ca35731445f39723e063d9cb88.jpg"></div><div><i>One player would be saddled with his first loss.</i></div></td></tr></tbody></table>
 
 If there were one man to stop him Friday, though, it would be Eugene Harvey, former U.S. National Champion and one of the top players in the game. He's on a hot streak Friday with decks packed full of rares, from Undying Flames to Jugan, the Rising Star, to Umezawa's Jitte. He's also at 5-0 but doesn't quite have the perfect record; he's dropped two games thus far.
 
@@ -90,7 +90,7 @@ Good lucks were exchanged and Hoaen proceeded to put his deck on the wrong side 
 
 Hoaen opened with Raving Oni-Slave and Eugene matched with Ishi-Ishi, Akki Crackshot. On his next turn he tapped three. "How lucky, a spell. Oh, \[Kodama's\] Reach. That's not a spell," said Hoaen, happy to still have a clear path. He summoned Akuta, Born of Ash and piled on the beats.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm6_hoaen.jpg"></div><div><i>Hoaen loses himself in deep concentration.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/7b/ff/7bffe3fc676627b648e2475713bcafcbfef269cca47963012791625c5337c51e.jpg"></div><div><i>Hoaen loses himself in deep concentration.</i></div></td></tr></tbody></table>
 
 Unfortunately for him, Spiraling Embers took down the Oni-Slave and an attack then knocked him to 10. At this point the game bogged down a little, with creatures being added and removed on both sides. Eventually Hoaen had a Kuro's Taken and Eugene simply had a Stampeding Serow with no other men to return. A fresh Kashi-Tribe Warriors (not quite the card you expect to see at the 5-0 table) was quickly Befouled.
 
@@ -120,7 +120,7 @@ Richard Hoaen 1, Eugene Harvey 1
 
 Eugene had first-turn Commune with Nature for…well, he missed. He followed it up with a second-turn Promised Kannushi. The hits continued as Hoaen played third-turn Skull Collector on his empty board and Eugene took the turn off to Kodama's Reach.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm6_harvey.jpg"></div><div><i>Eugenius tends to his meticulous graveyard.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/a0/cf/a0cf5a82ca6a1ae26035c70d19cb613a739246d9eb218d6f4dced0225fb1206e.jpg"></div><div><i>Eugenius tends to his meticulous graveyard.</i></div></td></tr></tbody></table>
 
 …
 

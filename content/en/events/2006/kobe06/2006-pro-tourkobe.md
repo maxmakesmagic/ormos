@@ -118,4 +118,4 @@ Friday (October 20th) – Sunday (October 22nd)
 
   
   
-![](http://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2006/scene.jpg)
+![](https://i.ormos.uk/78/a5/78a5ee3bd7d3c08810f65ab0c2ade5be93461dcc816e45eaca303cefef67a4dc.jpg)

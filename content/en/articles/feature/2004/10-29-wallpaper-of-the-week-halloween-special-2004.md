@@ -63,15 +63,15 @@ render_recovery: []
 ---
 This week, in honor of Halloween, we have a special gift for you: THREE spooky desktop wallpapers, including one based on Puddnhead's creepy art for the *Ninth Edition* [Grave Pact](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact). Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_681_pic1_en.jpg)
+![](https://i.ormos.uk/3c/dc/3cdc55aabb08b12eb29899fbcceeddd41eab09a82f35cfbbf81d0aa361ca7d6a.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AllHallowsEve_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AllHallowsEve_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AllHallowsEve_800x600.jpg)
 
-![All Hallow's Eve](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=All+Hallow%27s+Eve)
+![All Hallow's Eve](https://i.ormos.uk/ce/88/ce88dfd99bc7285d19a9700dac477f51e1750705ca8b336213c73e91098b8f0a.jpg)
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_681_pic2_en.jpg)
+![](https://i.ormos.uk/bc/92/bc9210430e598ec55ea7def0165de7d243c20dc5d2f0a9d4ca278a49d02b6f10.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Gravestorm_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Gravestorm_1024x768.jpg)  
@@ -79,7 +79,7 @@ This week, in honor of Halloween, we have a special gift for you: THREE spooky d
 
 ![Gravestorm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravestorm)
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_681_pic3_en.jpg)
+![](https://i.ormos.uk/0e/41/0e4164a79c52f0bd5c5c7dc4e8e05e74ae36f4a32a9d89463edaa317fb8f53c4.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GravePact_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GravePact_1024x768.jpg)  

@@ -80,7 +80,7 @@ render_recovery:
   - Proclamation of Rebirth
   occurrences: 56
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Round5_Nassif_Rade.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olle Råde, long famous for his flowing blond hair, switches strategies, attempting to blind Gabriel Nassif.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e8/fe/e8fe6a09638252b7d837f868ac0d9b99198955a5b0d455736507bf139fa645c6.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olle Råde, long famous for his flowing blond hair, switches strategies, attempting to blind Gabriel Nassif.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Two big names met in Round 5, ready to add some impressive **Magic** to their impressive resumes. Olle Rade was in the first Hall of Fame class, and came back to dish out his best with a storm deck based not around Dragonstorm, but Ignite Memories instead. Gabriel Nassif needs no big introduction either: He is a man whose next Sunday appearance should be due any event now. Both players were on a 3-1 record coming into this match.
 
@@ -92,7 +92,7 @@ Another Compulsive Research from Gabriel was met by Remand from Olle, who banked
 
 That meant 17 damage to Gabriel, who could do nothing but take it like a pro. He raised his eyebrows as he looked at his hand. Compulsive Research and a white Martyr made his board, while Olle yet again suspended the dynamic duo of Lotus Bloom and Ancestral Visions. Looking quietly confident, he watched Gabriel play a second Martyr.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Round5%20Nassif.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hmmmm…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/67/8b/678bef142a61ca47290f6c2ed8bfdfa79d77ceffb4c6115930a526c21a9949eb.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hmmmm…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Muse Vessel from Gabriel fell to Remand, and the two Martyrs went beatdown. On the second try, the Vessel resolved, followed by a third Martyr. Olle was reduced to draw-go, but never lost his smile, even when Remand hit his Ancestral Vision. With the Martyrs on beatdown mode and two Ancestral Visions suspended, Olle asked Gabriel to play a bit faster. The Frenchman complied, taking Olle to 6, then to 3, with his little white men.
 
@@ -106,7 +106,7 @@ The two players didn't think long about their sideboarding strategies. Gabriel b
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Round5_Rade.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olle plots a course.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/96/ee/96ee2335357ccef245a26cde21ccf4b1fc6c19c14af052de6fa8b60ded8d7e9f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olle plots a course.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Both players declined to go to Paris - no small wonder, since they were already there - but opted for power starts instead. Olle, playing first, suspended Ancestral Visions on turn one and on turn two. Gabriel's Martyr of Sands and Compulsive Research looked pale in comparison, but when the first Ancestral Visions was about to resolve, Gabriel had Spell Burst with buyback! Nice play against the suspend spells without an actual mana cost. Olle attempted to Trickbind the buyback, which obviously does not work, so the Visions was gone. The very same Spell Burst nixed the next Ancestral Visions, but not the Rift Bolt that killed Gabriel's Martyr.
 

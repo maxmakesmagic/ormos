@@ -99,7 +99,7 @@ render_recovery:
   - Reclaim
   occurrences: 155
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a405.jpg)
+![](https://i.ormos.uk/27/6f/276fcdda06fe7c4040fa82c24b9476f69c4354b16cfe50fc1092e88d8983f508.jpg)
 
 With Justin Gary's victory over John Larkin, it guaranteed an all-YMG finals. It turned out he would face Rob Dougherty and his mono-black Reanimator. He was confident his Cogniv-Oath would be up to the task. That's the thing about Justin Gary, he's always confident. Dougherty, veteran of countless Top 8's, was much more laid-back about the whole affair. 
 
@@ -173,7 +173,7 @@ Gary 1 - Dougherty 1
 
 No Change
 
-![](http://www.wizards.com/sideboard/images/pthou02/a379.jpg)
+![](https://i.ormos.uk/fe/a5/fea534f86eabaef4e05d2cb961208dae3565fc1e8ca698f57b57a011f047ac73.jpg)
 
 Gary kicked off Game 3 with island, go. Dougherty's swamp, go was just as impressive. However, he was glad to see no turn-two Oath hit the table. Gary had an Accumulated Knowledge at end of turn, then tapped out for Pernicious Deed. Dougherty's Phyrexian Negator got ready to force it off the table. He had one mana open after stopping the incoming Negator, but Dougherty could not, or chose not to take advantage.
 
@@ -247,7 +247,7 @@ Gary untapped and played Oath.
 
 Neither player budged for a turn, when Dougherty Tutored up Entomb, untapped, and then Cabal Therapied away Accumulated Knowledge from Gary while seeing Palinchron and Living Wish. Gary did nothing with his next turn, and Dougherty Entombed Nether Spirit. That let Dougherty get rid of Living Wish.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a439.jpg)
+![](https://i.ormos.uk/27/31/2731c33da2e83f071e632abdb2cedd7417aaf816b4c8ad1258a03e1ee499f7d8.jpg)
 
 Again, Gary drew a land. Dougherty didn't have anything to do with his Spirit so he left it in the graveyard. Both players drew and played lands. Gary hit seven. He tapped out for Palinchron. With its come into play ability on the stack Dougherty Edicted it. He Edicted Gary's incoming Treetop Village for good measure.
 

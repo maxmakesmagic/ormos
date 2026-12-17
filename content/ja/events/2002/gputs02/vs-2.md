@@ -379,7 +379,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gputs02/927.jpg"><br><i>単色倶楽部</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d6/32/d632462438abea39267468c0e82c046b3f6bbd3b3e9985913e5c153f625aa17e.jpg"><br><i>単色倶楽部</i></td></tr></tbody></table>
 
 発売されたばかりの新セット、オンスロートを使用し行われた世界初のグランプリ。その記念すべき決勝ドラフトには日本を代表する二人のプロプレイヤーの姿が。プロツアー大阪で準優勝という輝かしい成績を誇る藤田剛史。ラストエンペラーの異名を持つ最後のアジア選手権の覇者、岡本尋。
 
@@ -461,7 +461,7 @@ Turn 2、Turn 3 と岡本がアヌーリッドを連続召還。いきなり並�
 
 失意の岡本が《うろつくセンザンコウ/Prowling Pangolin (ON)》を召還する。これにより、岡本のライフが 9。そして、藤田がその誕生を阻止するべく二体の生物を生け贄に捧げる。その内の一体が、先に召還していた共生する獣。生を終えた獣の躯が、わらわらと四体の虫に転生していく。アヌーリッドが雄叫びをあげる。
 
-![](http://www.wizards.com/sideboard/images/gputs02/942.jpg)岡本のライフが理不尽に 5 へと。
+![](https://i.ormos.uk/08/78/08787609bab0b7d91a7e3c627d1cd04b80e196b3264e12017849a5de3819961b.jpg)岡本のライフが理不尽に 5 へと。
 
 再び騎手が駆ける、岡本 2。
 

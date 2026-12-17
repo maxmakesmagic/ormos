@@ -44,7 +44,7 @@ archive_source:
   sha256: 1cc4fad8eeab5c616c9fb5ff98461b42ab882749b6a3bdc8da33e1445860d8b5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/932.jpg)*Elijah Pollock*
+![](https://i.ormos.uk/29/d6/29d69ceb22a1498960a6e4b1bd58902c54288d2b589f7267e2199fa4cb8ba3f7.jpg)*Elijah Pollock*
 
 Elijah Pollock was one of the few undefeated players in the Standard portion of the tournament, double drawing into the top 8 with his Counter-Rebel deck. The 21-year old student at York University went 5-1 in the draft, but this isn't the first time that he has been successful. Elijah is a two time top 8 finisher at the Junior Pro-Tour. His success don't stop there, however. Pollock also has some high finishes at Pro-Tour, but no break out success. He finds it exciting to have a chance at this year's Canadian National Team.
 

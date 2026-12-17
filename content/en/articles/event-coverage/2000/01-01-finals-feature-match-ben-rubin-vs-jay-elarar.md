@@ -64,7 +64,7 @@ Another Fact or Fiction gave Ben Questing Phelddagrif and a second Collective Re
 
 Ben Rubin 1 - Jay Elarar 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/461.jpg)*Ben Rubin*
+![](https://i.ormos.uk/14/93/1493db3732f18a4575b2c57cb2baeadf3d90390138d7caa07fd38db72cd80e78.jpg)*Ben Rubin*
 
 **Game 2**
 

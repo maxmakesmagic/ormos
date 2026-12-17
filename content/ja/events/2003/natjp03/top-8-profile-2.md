@@ -229,7 +229,7 @@ render_recovery:
   - Ravenous Baloth
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/natjp03/a951.jpg)去年、一昨年と日本選手権に参加し、そして今年やっと念願のベスト 8 に進出できた志岐和政。
+![](https://i.ormos.uk/e9/f2/e9f2ee0890196efa375b18421b5f77c4facdccdb0c77115484373dff365d7879.jpg)去年、一昨年と日本選手権に参加し、そして今年やっと念願のベスト 8 に進出できた志岐和政。
 
 インタビュー中も終始丁寧な口調で話を続ける彼だが、そのプレイングにはそんな印象など吹き飛ばされてしまいそうな勢いがある。
 

@@ -47,7 +47,7 @@ render_recovery: []
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a951.jpg) 互いに 1 敗 1 分け、決勝ラウンドへの進出を賭けての予選ラウンド最終戦。
+![](https://i.ormos.uk/6d/9e/6d9e766ea9f9b7b9f68a8d6096fe71fabc472ac67b0c60dd0e792e4265d04142.jpg) 互いに 1 敗 1 分け、決勝ラウンドへの進出を賭けての予選ラウンド最終戦。
 
 今回のグランプリで再びブレイクを果たした"八王子組" Pi-taso 、藤田"ローリー"剛史と東野将幸のコンビに"教祖様"長岡崇之を加えた N.G.O.K が激突することになった。
 

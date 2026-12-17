@@ -37,7 +37,7 @@ archive_source:
   sha256: 34f9391a374f320b705f9bdc19d36c541c594687ad200df4d7e4ec440d8cf8e2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a920.jpg)
+![](https://i.ormos.uk/4c/e0/4ce03349c3fdddacc6d678272477f8af134d9becbb0ff63e36fc01e3438c0e74.jpg)
 
 **Potato Nation**  
  Pleyre A:Michael Turian  
@@ -64,7 +64,7 @@ Dream Thrush で沼を書き換えて、微妙にダメージを減らすが、�
 
 Fuller 1 - 0 Wise
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a919.jpg)
+![](https://i.ormos.uk/54/4e/544e73f3778be8e4f1c0eda14b693b918c1f56d39c4d97f8d1cc517529c1c659.jpg)
 
 ### Game 2
 
@@ -77,7 +77,7 @@ Scorching Lava でとりあえず Tower Drake を除去した Fuller は、 Hood
 まだまだ大丈夫な顔をしている Fuller は黒キックの Thunderscape Battlemage を呼び、Wise の手札からは 先程の Faerie と、AEther Mutation が零れ落ち、半分、諦め顔でエンドを宣言。  
  フライングがどうにもならない Fuller に対して、Razorfoot Griffin を呼び、更に制空権を得たところで、 Fuller は Bloodfire Kavu を出して、少しでも挽回を図ろうとするが、赤マナの無いタイミングに Wise の hunting Drake が Bloodfire Kavu をライブラリの上に戻し、それでこの勝負は終わり。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a915.jpg)
+![](https://i.ormos.uk/99/39/993922b1f851e53b0fea17e65227f62a4d0bb1cc79344c0a30ab1b54c94edc1a.jpg)
 
 Wise 1 - 1 Fuller
 
@@ -88,7 +88,7 @@ Wise 1 - 1 Fuller
 Fuller の先手、あまり手札が良くなさそうな為、笑いながらプレイを進めるところで、 Wise は 1 ターン目にやる気まんまんの Faerie Squadorn を呼び、2 ターン目には Standard Bearer を呼び、約束どおり 3 ターン目には Silver Drake が姿を表す。  
  対する Fuller は 2 ターン目に呼んだ Yavimaya Barbarian がひょっこり顔を現すだけである。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a913.jpg)
+![](https://i.ormos.uk/2f/79/2f795e12f3f64494b89594f156a9b591081b8d7d346dbfd21e201fa8ecbe70e9.jpg)
 
 空からの攻撃には事欠かなくなり、後は地上を固めたいところなのだが、 Fuller が Serpenting Kavu や Goham Djinn を呼ぶ間に、 Wise の土地は 3 枚から増えていない。  
  手札に溢れるパワーカードたちを使う事が出来ないまま、Life / Death で土地を全てクリーチャーに変え、 Wise のライフが 1 になったところでやっと 4 枚目の土地を引いてくるが、撃てるのは Reviving Vapors しかない。  

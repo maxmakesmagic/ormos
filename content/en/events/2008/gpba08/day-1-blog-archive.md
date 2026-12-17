@@ -161,7 +161,7 @@ Eddie was happy enough with his starting seven cards, but Pablo did a little tra
 
 An Imperious Perfect from Eddie made his Vanquisher a four-powered attacker, and Pablo was dropped to an effective 14. Pablo pondered a bit before deciding to play a Sower of Temptation to steal Eddies Tarmogoyf. Eddie replaced his rogue Tarmogoyf on the following turn, and sent his vanquisher in to eat a token. Pablo was losing two a turn from his Bitterblossoms, but was able to start attacking Eddie now to at least return some of the pressure. Pablo sent a Faerie token and is Sower of Temptation in to smack Eddie down to 17. He then doubled up with a second Visions to count down. All Eddie did was make an Elf token with his Perfect and untap his team.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/fm1-Eddie_Bontkowski.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Eddie Bontkowski</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e7/d2/e7d2d5a08afc53333bff6b38aab5865a466d9668537aa69fdc59a65de9b610a1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Eddie Bontkowski</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Eddie thought for a few minutes before deciding to activate his Treetop Village and send it in alongside his Vanquisher and Elf token. Pablo decided to activate his Conclave and block the elf, and he threw his tokens in front of the Vanquisher and Village. This attack dropped him to ten, which would become eight during his upkeep. He was holding a Rune Snag and Spellstutter Sprite in his hand after his draw step, which wouldn't really do much since Eddie had a veritable army on his side, and a factory in the form of his Perfect. Pablo's first Visions was slated to come off o f suspend on the following turn, but being at eight made his options fairly slim. He chose to make the same attack he had on the previous turn, and Eddie dropped to 14.
 
@@ -188,7 +188,7 @@ Pablo: -4 Rune Snag
  +3 Squall Line - Um, Faeries fly.  
  +1 Cloudthresher
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/fm1-Pablo_Persello.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pablo Persello</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/cb/44/cb449c28411750fc6113b7b0a57146bab3e5f4b3211f1292a6eca32bfecd33fe.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pablo Persello</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The second game did not start out well for Pablo, as he was forced to go down to four cards after drawing three successive hands without lands. Sick variance. His four-carder provided him a Faerie Conclave and an Island off the top. When he didn't draw a third land, he was forced into a decision between suspending the Ancestral Visions he would need to climb out of the hole, of sitting on the Flashfreeze to stop Eddie from playing anything. He opted to wait for the Flashfreeze, and it caught a Civic Wayfinder, which effectively stole Eddie's turn. His deck provided him a third land on the following turn, and he used it to get the Visions counting down.
 
@@ -204,7 +204,7 @@ Pablo Persello 0 - Eddie Bontkowski 2
 
 After winning the first round these two South American natives squared off in the feature match area for the first time. Gustavo hailed from neighboring Uruguay but it was Sebastian who had home field advantage, living just an hour from the tournament site in Buenos Aires, Argentina. With their friends crowding around to take photos, the two turned to the business at hand and prepared to play.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/FM2_Sebastian-Rakier.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Buenos Aires native Sebastian Rakier settles in for a long match</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/b8/3eb87242bf6f55aef0907e5d6985b5c49dd17fde8e81685eac8e2e630bc28d79.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Buenos Aires native Sebastian Rakier settles in for a long match</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 After winning the roll, Sebastian quickly revealed himself to be playing a UW Reveillark deck. His opponent, opening on a Vivid Creek and Reflecting Pool appeared to be playing the French Pro Tour-Hollywood concoction dubbed "Quick 'N Toast." The deck features a plethora of lands that can produce all five colors of mana and packs in nearly every single powerful card available in the format.
 
@@ -224,7 +224,7 @@ Gustavo Fischer: 1, Sebastian Rakier: 0
 
 With twenty minutes left on the clock, the players tried to move quickly in an effort to get a full match in. Gustavo came out of the gates with a second turn Bitterblossom, but his opponent was ready with a Rune Snag and a turn three play in the form of an evoked Mulldrifter. With sufficient cards and sufficient lands, both players fell back into their rhythm of draw-go.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/FM2_Gustavo-Fischer.jpg">&#10;        </div>&#10;        <div>&#10;          <i>It's a bird, it's a plane, its... Zur the Enchanter?</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f3/ef/f3efc8676c7423f608a68df419a1c8d92436fb9c89fe71c873cbf8c1b30e29b3.jpg">&#10;        </div>&#10;        <div>&#10;          <i>It's a bird, it's a plane, its... Zur the Enchanter?</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 It was Gustavo's next play that drew some odd looks from the audience. Using four mana from a number of rainbow lands he made a Zur the Enchanter. The crowd pressed in to get a look at it. When the 1/4 legend headed into the red zone unimpeded the following turn, Fischer tutored up a Steel of the Godhead to give his attacker +2/+2, make it unblockable, and give it lifelink. Sebastian didn't seem that worried, using a Wispmare to deal with the Godhead but still needing to find a way to answer his opponent's 1/4.
 
@@ -257,42 +257,42 @@ The trip in was pretty cool. The area between Buenos Aires and the airport is a 
 
   
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://www.wizards.com/sideboard/images/gpba08/Dinner.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Dinner</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/50/6c/506c09dd473d825f97c1867b0d63179975a9c680437e60d1c59e56dd2798f149.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Dinner</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
 As we got into Buenos Aires proper, I began to see what he meant. The city reminded me a great deal of the cities I'd been to in Italy. The streets were fairly narrow, the traffic was bustling, and people swarmed. It was just like walking through Rome, which was very cool. After meeting up with the other Americans, we set off to get some food. We heard stories of a very good Argentinean restaurant near our hotel, but Steve and Bill had eaten there the night before. We saved it for later and just found a small Italian café near the event site. The food was pretty good, and they have this beer called Iguana that has a hint of a citrus flavor. It was quite tasty. As our pilot had explained to us upon landing, "Argentina is one of the last places on Earth which is still three to one with the dollar," so our large Italian meal only set us back about $10 US. Pretty savage.
 
   
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://www.wizards.com/sideboard/images/gpba08/Tiny-Jacket.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Tiny Jacket</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/44/4e/444e7a648f28bfe85267be7b5d6277e7511c7922ad946a39820333cd3a3eaee9.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Tiny Jacket</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
 After a brief stop at the event site, we turned to our guide for the weekend, Steve Sadin, asked him where we should head next, and, with a glint in his eye usually reserved for Christmas and birthday parties, he quite simply said "the Leather District." Steve was a man possessed. We got in our cabs and made the trip out to the Leather District on the other side of Buenos Aires. With each passing street, Steve grew visibly more excited until it ultimately reached a fever pitch. Upon exiting the cab, I actually felt a twinge of his excitement creep into me. I have never been surrounded by so many leather shops in my entire life. It was like the Village People, Hell's Angels, and all of West Hollywood had relocated to South America.
 
   
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://www.wizards.com/sideboard/images/gpba08/The-Bomber-Brothers.jpg">&#10;          </div>&#10;          <div>&#10;            <i>The Bomber Brothers</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/2f/11/2f111153f4a7910c8010a3e0a993337db1d89c2607e98c47271ba34e325be912.jpg">&#10;          </div>&#10;          <div>&#10;            <i>The Bomber Brothers</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
 Apparently, upon entering the district, everyone had caught the fever and wanted to buy something. The fact that the goods were high quality and about half the price of American goods didn't hurt. Steve and Brandon tried on matching Bomber jackets, causing us to call them the "Bomber Brothers" for the remainder of the day. Brett bought a nice pair of leather gloves for his mother. Bill bought himself a new wallet. Laden with our new leather goods, we took off and came back to the event site.
 
   
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://www.wizards.com/sideboard/images/gpba08/Shuhei-and-Olivier.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Shuhei and Olivier</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/96/40/96408e90b223f8a032e426c7dfcabba1958df8e218b29bf77691fced25b92f98.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Shuhei and Olivier</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
 Sadly, the one thing we didn't get to do was visit the Tango district. Yes, there is an entire district devoted to the Tango here in Buenos Aires. We've planned to go before we leave, but the Japanese players beat us to it. When I found Shuhei Nakamura and asked him how he had spent his trip thus far, his eyes got wide, and he nearly breathlessly uttered "Tango show!" Apparently, he and Tomoharu Saito had trekked out to the Tango district and taken in a show. Anything that can leave the normally talkative Nakamura nearly speechless should be incredibly entertaining. He and Saito are going to be in town until late Monday, and are intent on enjoying themselves. This is the second leg of a western trip for the two Japanese players. They spent the previous week in Indianapolis being entertained by Gabe Walls, practicing for this event, and participating in the Limited Grand Prix that took place. Not a bad vacation for two of the most travelled players on the Tour.
 
   
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://www.wizards.com/sideboard/images/gpba08/The-Frenchies.jpg">&#10;          </div>&#10;          <div>&#10;            <i>The Frenchies</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/d5/47/d547fddacd724394773f840b196f8d441c0ec10498db824f1fd2dffc433bf50e.jpg">&#10;          </div>&#10;          <div>&#10;            <i>The Frenchies</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
 It's hard to mention travelling and not discuss the French. Raphael Levy, Remi Fortier, Guillaume Wafo-Tapa, and Olivier Ruel made a stop here in Buenos Aires after Indianapolis as well. In fact, they had stopped in Iguazú, which is on the Brazillian border, for a little relaxation beforehand. Upon arriving, they noticed the abundance of soccer, pardon me *football*, fields as well, and even managed to take in a game with Argentinean Pro player Diego Ostrovich. Antoine even got to play a little before the Grand Prix. "I played enough that my leg kind of hurts today," he said with an exhale and a bit of a laugh. The French players are planning on staying here in Argentina until Tuesday, and then they're going to continue their South American trek with a trip to Uruguay.
 
   
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://www.wizards.com/sideboard/images/gpba08/Kinda-Like-Rome-Too.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Kinda Like Rome Too</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/cf/96/cf964f4e79e436308e28bb0ab6473079fa39588a9ed858b80d635b3366ba75a2.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Kinda Like Rome Too</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
 Travel is our theme of the weekend, here at Grand Prix - Buenos Aires, and these Pro players are shining examples of the avenues that **Magic** can open to you. The Grand Prix circuit is so expansive and world-encompassing that you could play **Magic** virtually anywhere in the world. Check out the Grand Prix schedule and make some travel plans for yourself. You'll create some unforgettable memories for yourself and, who knows, you may come back a champion.
@@ -325,7 +325,7 @@ The aforementioned Argentinean Diego Ostrovich is unquestionably the most famous
 
 There was one final question for Ostrovich before he turned to get some breakfast, making good use of his two rounds of byes. Did having an event at home, just a 15 minute drive away, hold any special significance for him? "Yeah. It's always a great feeling, having people from other countries come visit and showing them your home city. It's really, really great."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/Paulo-Vitor.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pro Tour-Hollywood Top 8er Paulo Vitor</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e9/bb/e9bbe020c6cecf5333366fa53c1962e245d015e9732c6d3f22c044c2f0f85f26.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pro Tour-Hollywood Top 8er Paulo Vitor</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The final player in the interview queue was Brazil's Paulo Vitor Dama da Rosa. The level 7 mage has been the face of Brazilian **Magic** since Romao's win in 2002 and is hot off the heels of a Pro Tour-Hollywood Top 8 performance piloting Faeries. When asked if that performance played a role in determining whether or not he would make an extra effort to attend the Summer Series Grand Prixs he replied "Yeah, probably."
 
@@ -348,7 +348,7 @@ AS the players run out of byes, we begin to see some of the more established nam
 
 Rafael won the die roll and chose to go first. Diego was a bit unhappy with his opening seven cards, and decided to try his luck with another six. His following six provided him with a far superior hand and he went with them. Rafael got the first game underway with a first turn Mutavault that attacked Diego for two on the following turn. Diego decided to get back the card he lost and then some with a turn one Ancestral Visions. His second turn brought him a Cursecatcher, which could ultimately prove quite annoying for Rafael.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/Rafael.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rafael</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/99/95/999515eba40c12056b3c8545b6203017d5f9fe194e02363a94000756e2812ae0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rafael</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Rafael added a Scion of Oona to his board, and Terrored the Merrow Reejeery Diego played on his following turn. He attacked with the Scion, but chose not to pump it with his Pendelhaven, signaling a probable Rune Snag. Diego just shrugged, and kept the pressure up by attacking with his own Mutavault.
 
@@ -403,7 +403,7 @@ A 13 point attack left the totals 20-5 in Llorente’s favor and after drawing a
 
 Damian Llorente: 1, Guillaume Wafo-Tapa: 0
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/FM4_Damian%20Llorente.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Magus of the Moon assists Damian Llorente</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d3/94/d394ddbca77deffc2ee8bb5cbc82760689849e2196c980784235dec922425cf9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Magus of the Moon assists Damian Llorente</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Missed land drops from the first game were compounded for Guillaume Wafo-Tapa as he quickly sent his opener back for a new hand of six. Luckily for him his opponent wasn’t far behind, opting to cash his seven in for one fewer as well. Both happy with second chance hands Guillaume led the board with plays landing a turn 3 Kitchen Finks. That simply opened up the door for Damian to play a trump in the form of Magus of the Moon. The 2/2 Future Sight rare would, temporarily at least, stunt Guillaume’s mana development as each of his lands was turned into a Mountain.
 
@@ -462,7 +462,7 @@ This is only a collection of early impressions, and we’ll see which decks rise
 
     *by Nate Price*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/Daversa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Venezuela's champion, Daversa.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b6/0d/b60da1e1a190722bb5d79a0aab3c5151390771a99cb793062a045813ccd499b2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Venezuela's champion, Daversa.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The international flavor keeps on flowing here in Buenos Aires. Tomoharu Saito is a phenomenal Japanese player who has been putting up consistently good finishes for a while now. He’s been making his way all the way around the Grand Prix circuit, as well as the Pro Tour, and taking in the sights around the world. “I want to see all the countries of the world,” he told me as we talked. He’s been quite the globetrotter as of late, with Buenos Aires being the second leg of a western Grand Prix swing starting last week in Indianapolis.
 
@@ -484,7 +484,7 @@ He did have an Incinerate for the Goyf, but had no guaranteed answer for the Way
 
 Ghitu Encampment got to prove his value on the following turn, as Daversa chose to send his hammer-wielding Troll over to have a chat with Saito. Daversa had to regenerate his Troll, removing it from combat, but tying up two of Saito’s mana. He followed his attack up with a Tarmogoyf, which was large enough to get over the Encampment. Saito had another waiting to come into play, and Daversa just passed the turn back to Saito after equipping his Goyf with the Warhammer. Saito was content to just play his lands and start aiming his Magus and burn spells at Daversa’s face. A demigod of Revenge from the Japanese player left him with a huge body, as well as mana available to activate both his Ghitu Encampment and Magus of the Scroll. Daversa went deep in the tank before deciding to activate a Treetop Village and give it the Hammer. He chose to send the Treetop in and let Saito figure things out. Saito did some quick math and decided to just take the damage, which knocked him to 14, and put Daversa up to 21. This was not going to be a fun race for Saito, and he had some serious thinking to do on his next turn. Ultimately, he untapped his lands and simply said go with two cards in hand and two untapped Encampments.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/Daversa%20vs%20Saito.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Saito puts the heat on.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1f/93/1f934df9728d4835ee481a225434044d8e16ae6cbce5ea02d53402abbc06d3c9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Saito puts the heat on.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 It was now up to Daversa to figure things out. He couldn’t send his Treetop into two Ghitu Encampments, so he decided to just equip his Troll Ascetic and pass the turn back. Saito kept shooting away with his Magus of the Scroll, and dropped Daversa to 17 at the end of his turn. He decided it was time to begin the beating, and sent his Demigod over to chat with Daversa. After combat, he did a bit more math and decided to play the copy of Demigod of Revenge he had just drawn. Now, even though, he couldn’t activate both of his Encampments, he could just block with his Demigod to kill the offending Village and potentially get it back later with another copy of Demigod.
 
@@ -499,7 +499,7 @@ Daniele Daversa 0 – Tomoharu Saito 2
 
 **If you could arrange a Grand Prix anywhere in the world to give you a reason to vacation, where would you go?** 
 
-**Steve Sadin** – Definitely Tokyo![](http://www.wizards.com/sideboard/images/gpba08/The%20Pros.jpg)
+**Steve Sadin** – Definitely Tokyo![](https://i.ormos.uk/b8/e3/b8e3457b4ca326bec326c7a2f3f0d21737f3af72661ee3f915c1ec1d01890f2b.jpg)
 
 **Carlos Romao** – French Polynesia. It’s perfect, but I don’t know if I’d make it to the tournament if I was there.
 
@@ -518,7 +518,7 @@ Daniele Daversa 0 – Tomoharu Saito 2
 
 As the feature match was announced for round 6, a chorus of voices arose from the crowd in support of Buenos Aires’ own Nicolas de Nicola, though as level 7 mage Paulo Vitor headed over to the match he claimed “I heard one guy yell ‘Go Paulo!’” The two players remained silent as they shuffled, a curious crowd of onlookers pressing in to watch a big international name do battle with a big local name.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/FM6_Paulo%20Vitor%20Dama%20da%20Rosa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Level 7 Paulo Vitor Dama da Rosa.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f1/c3/f1c3eae987a25c3829abe8fc44987d7849294abfeec432634f09c045952e346d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Level 7 Paulo Vitor Dama da Rosa.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Paulo was quick to play first after winning the die roll. The Brazilian superstar had brought the deck that served him so well during Pro Tour-Hollywood, Faeries. As the highest finishing proponent of the Fae during that event, it was no surprise to see him sticking to his tribal guns for Grand Prix-Buenos Aires.
 
@@ -534,7 +534,7 @@ Both players started on a mulligan for the second game, with Nicolas coming out 
 
 Things were spinning wildly out of control for the Brazilian, and even a Razormane Masticore didn’t look like it could provide any help. With his opponent tapped out from playing the mechanoid monster, Nicolas wasted no time in resolving a Chameleon Colossus. Struggling but still in it, Paulo promptly made a Sower of Temptation and stole the 4/4.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/FM6_Nicolas%20de%20Nicola.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Buenos Aires resident Nicolas de Nicola.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/14/b3/14b3b8e3bc1a4e04f4b064dafc64d8a8e2ab0c468873da04719c41e7fa90748e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Buenos Aires resident Nicolas de Nicola.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 With the totals at 14-6 in favor of Nicolas, Paulo moved in with his Sower and a stolen Chameleon Colossus. The Argentinean was able to nullify the attack by simply blocking the 4/4 with his Kitchen Finks; the two points of life gain canceled out the Sower’s damage. Nicolas then continued applying pressure with two Faerie Rogue tokens that munched Paulo to 4. Da Rosa had managed to keep the Faerie count low thanks to his Razormane, but he didn’t have a lot of room left to maneuver.
 
@@ -587,7 +587,7 @@ Da Rosa started out his second game with a mulligan to six. His six card hand of
 
 Da Rosa was now facing down a formidable army, and was unable to play any of his spells. This is not usually a position from which one wins games. However, da Rosa remained unfazed as his Ancestral Visions became unsuspended. He drew some cards, played an Island, and plopped a Razormane Masticore into play. That would make quick work of the Magus of the moon, and give da Rosa complete control after a few turns. However, Saitou had a Flame Javelin and a Shock to take the kitty down.
 
-![](http://www.wizards.com/sideboard/images/gpba08/Saito-san.jpg)
+![](https://i.ormos.uk/2d/fd/2dfd167061fbbb524bab4b340e469210ebd6e0d596ab11076876e45106b3f85a.jpg)
 
 Not ready to give up yet, da Rosa played Slaughter Pact to kill the Magus, giving him a chance to get back into the game. With his life total at three, he managed to get a Mistbind Clique into play to champion his Bitterblossom. His life total was no longer bleeding away, but now he had to get rid of Saitou before Saitou got rid of him. A Rune Snag ate a Demigod of Revenge, and a Terror scared the Sulfur Elemental away. When he followed all this up with a Razormane Masticore, Saitou could see the game slipping away. All he could manage was to play another Ashenmoor Gouger. Mistbind Clique was taking four point chunks out of his life, and that pool was going to be dry soon. 
 
@@ -610,7 +610,7 @@ He then untapped, replaced his Blood Knight, and used his Magus to successfully 
 
 Fernando Orge extended the option to draw to his opponent, American Steve Sadin, as he sat down to the table but Sadin politely turned the ID down. A twelve hour plane flight, one would imagine, left Sadin with the desire to actually play **Magic** this weekend.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/FM8_Steve%20Sadin.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Steve Sadin came to play!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/30/8a/308a0d33f6f66a4ce2087cb0255c95e7998208e3c0584e5cc9357480c61720c5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Steve Sadin came to play!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Steve was the first one on the board with a Kitchen Finks, but his opponent focused on building up his manabase with Coldsteel Heart set to blue. It appeared the Buenos Aires native was playing Reveillark, but it wasn’t completely clear. A Bonded Fetch from the Argentinean spelled things out a bit louder.
 
@@ -624,7 +624,7 @@ Fernando Orge: 1, Steve Sadin: 0
 
 A Thoughtseize from Steve nabbed his opponent’s Teferi’s Moat, and a turn 3 Doran, the Siege Tower put out a hefty clock. Unfortunately for Steve, Fernando had managed to draw a Sower of Temptation which stole the 0/5. Steve had a follow-up Chameleon Colossus, but it was looking like taking the draw might have been a better play for the New Yorker.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpba08/FM8_Fernando%20Orge.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Fernando Orge remained unintimidated</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1a/f7/1af7acfbfa9f0345f7e92041c8513e7b79cc1137fc4bc60005f5dfb4ab87255c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Fernando Orge remained unintimidated</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Back-to-back Mulldrifters kept Fernando loaded with cards while Steve had to contend with the fact he knew his opponent was holding at least one counter in the form of a Pact of Negation Sadin saw on his first turn Thoughtseize. Sure enough when the American attempted a Mind Shatter for four his opponent used the Pact. A Mulldrifter and a Sower of Temptation kept attacking through the air and Steve was at a paltry 5 life.
 

@@ -98,7 +98,7 @@ render_recovery:
   - Ancient Ooze
   occurrences: 60
 ---
-![](http://www.wizards.com/sideboard/images/gppit03/a968.jpg)
+![](https://i.ormos.uk/4b/7f/4b7ffe798f9436673feb95ae06db89924b7edf25bf466fd7eb2a26683ea7af63.jpg)
 
 "So we've got the New Jersey hookup versus the poker kids," Ted Knutson comments, watching the match. When asked where his team name came from, Scott said, "We pulled 3 cards out of a box, and they were Slay, Pillage, and Massacre. When we replaced one of the members, it became Slay, Pillage, Gerard." Scott also volunteers that his team's most significant Magic-related accomplishment was finishing in the Top 8 at Pro Tour: Boston last year. "I'd travel more for Magic," Scott said, "but unfortunately, I have a real job and can't do that all the time."
 
@@ -116,7 +116,7 @@ Huey Smothers one of Gerard's small creatures and then plays a Vile Deacon, but 
 
 Jon and Matt have started already, with Matt playing the first morph creature of the game. He takes the lead early, as his morph creature trades with Jon's Smokespew Invoker.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a970.jpg)
+![](https://i.ormos.uk/8d/12/8d129e062386b12f011003ec5abe5d8abab695709d64b0996411309d4b214082.jpg)
 
 Matt attacks with Battering Craghorn and a morph creature, making Jon think hard about blocking. He trades with Matt's creatures, then plays a Putrid Raptor. Matt reads it, but remains unfazed.
 

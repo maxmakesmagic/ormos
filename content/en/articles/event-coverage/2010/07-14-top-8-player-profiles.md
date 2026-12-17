@@ -44,7 +44,7 @@ archive_source:
   sha256: 7ab6594a9141e6033aeee88a5b108835da12d3f5875cbce0470ef01b122967b2
 render_recovery: []
 ---
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gpman10/t8_liu.jpg"></div>&#10;&#10;			<div><i>Yuchen Liu</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/61/04/6104477c26fd3d3afe80f1b99a64fcb0345e8f9040e426a7154a4f201052a4a8.jpg"></div>&#10;&#10;			<div><i>Yuchen Liu</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Yuchen Liu  
 **Hometown:** Beijing, China  
@@ -59,7 +59,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpman10/t8_marasigan.jpg"></div>&#10;&#10;			<div><i>Adrian Marasigan</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/20/ae/20aed6e9383a2d18f42db7659c8f42c9193447404170b62d4e64dee32a0f8350.jpg"></div>&#10;&#10;			<div><i>Adrian Marasigan</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Adrian Marasigan  
 **Hometown:** San Pablo City, Laguna, Philippines  
@@ -74,7 +74,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpman10/t8_takahashi.jpg"></div>&#10;&#10;			<div><i>Yuuta Takahashi</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a5/31/a531991f022d5ed8a4a2dfb0642dc30712c085fc4feaeb848ab4dee60b7c2d9e.jpg"></div>&#10;&#10;			<div><i>Yuuta Takahashi</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Yuuta Takahashi  
 **Hometown:** Tokyo  
@@ -89,7 +89,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpman10/t8_manansala.jpg"></div>&#10;&#10;			<div><i>Bayani Manansala</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/51/65/5165ab115c16741fd242006bf8f40dc07b386041d5c2a86963134f3927a33905.jpg"></div>&#10;&#10;			<div><i>Bayani Manansala</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Bayani Manansala  
 **Hometown:** Manila, Philippines  
@@ -104,7 +104,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpman10/t8_nakada.jpg"></div>&#10;&#10;			<div><i>Naoki Nakada</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/e7/5f/e75f7a5a2796a6ce5e5d6ed8bbed7e376bbc9f631f3fedc634ce7366c6b36f8a.jpg"></div>&#10;&#10;			<div><i>Naoki Nakada</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Naoki Nakada  
 **Hometown:** Aichi-Ken, Japan  
@@ -119,7 +119,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpman10/t8_indrakesuma.jpg"></div>&#10;&#10;			<div><i>Taufic Indrakesuma</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/87/30/87309ce227165baeb90ef8d095129f04e079e14e7337f9ded4083a16ad843c00.jpg"></div>&#10;&#10;			<div><i>Taufic Indrakesuma</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Taufic Indrakesuma  
 **Hometown:** Jakarta (I’m actually Indonesian!)  
@@ -134,7 +134,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpman10/t8_camangon.jpg"></div>&#10;&#10;			<div><i>Gerald Camangon</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/b9/ee/b9ee06ffef64b9794e8f269ec3e7225f75e2de9281e233c7f95d017886a7ad92.jpg"></div>&#10;&#10;			<div><i>Gerald Camangon</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Gerald Camangon  
 **Hometown:** Manila  
@@ -149,7 +149,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpman10/t8_watanabe.jpg"></div>&#10;&#10;			<div><i>Yuuya Watanabe</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/1d/26/1d26f933a197a1cec3e50388ca9e1729a4869208bd93cebeb84de46a95950173.jpg"></div>&#10;&#10;			<div><i>Yuuya Watanabe</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Yuuya Watanabe  
 **Hometown:** Kanagawa, Japan  

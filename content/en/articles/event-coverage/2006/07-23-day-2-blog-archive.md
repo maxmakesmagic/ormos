@@ -142,7 +142,7 @@ render_recovery:
 ## Sunday, July 23: 10:18 a.m. - There's no Business Like Snow Business
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/sadeghpour.jpg)*Johan Sadeghpour is all smiles*
+![](https://i.ormos.uk/0c/5e/0c5eff2f434c761d7762fca2e9c5f2be3dc5f3a57a646488cd9e44642c569a67.jpg)*Johan Sadeghpour is all smiles*
 
 There are a lot of great things about being among the first to cover triple *Coldsnap* draft at a major event. Firstly, I get to stake my claims to puns such as the one above before any pun gazumpers (I don't believe BDM to be one, but I'm sure there are some out there… I'm looking at you Mark Rosewater), and secondly I get to relate how a format forms. This is the time of daring experiments, costly mistakes, and, as some players catch on quicker than others, some truly ridiculous decks.
 
@@ -166,7 +166,7 @@ Johan was quietly confident in his deck's abilities. He was a little concerned t
 
 ## Sunday, July 23: 11:37 a.m. - Oots, I win. How lucky!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/oots.jpg)*Big Oots is having a big weekend*
+![](https://i.ormos.uk/51/8c/518c7ade87a163d566a868d39776b4baa7ef05620c637b4023c934add0cc5e9e.jpg)*Big Oots is having a big weekend*
 
 Right off his top eight performance in Prague, Rasmus Sibast, known as Big Oots, is having a pretty good weekend. At every European Grand Prix, players have the opportunity to fill out a form to be entered into a competition with the grand prize being a trip to the next Grand Prix.
 
@@ -182,7 +182,7 @@ Lucky.
 
 ## Sunday, July 23: 11:55 a.m. - Mists and Martyrs
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/jelger.jpg)*Jelger Wiegersma is 9-0 coming into R10*
+![](https://i.ormos.uk/3d/8e/3d8ed2aa72ebffc5a7c4e17ab158d952445653e093e147ee26c73adcfff89dca.jpg)*Jelger Wiegersma is 9-0 coming into R10*
 
 Two men sat down for round 10 undefeated. Only one would walk away with such an accolade.
 
@@ -228,7 +228,7 @@ He played a [Martyr of Ashes](https://web.archive.org/web/20060723000000/https:/
 
 'All red' replied Andre, in what I would read to have been a slightly overplayed bluff. With one blocker on the board, it didn't actually matter if it was a bluff from Coimbra, as Jelger didn't have a clear path to deal the 10 damage he wanted to, at which point the decision for him was a little more straightforward. He had to do what he had to do.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/andre.jpg)*Andre Coimbra keeps the steamroller rolling*
+![](https://i.ormos.uk/08/ef/08ef7bd6cd53a5b7567a9f56e178d80d9dc6176b885351162befbd11800d50e1.jpg)*Andre Coimbra keeps the steamroller rolling*
 
 A [Gelid Shackles](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelid+Shackles) on the Martyr was it. This forced the Martyr to get activated prematurely, and as it happens, Andre did have two red cards to take down Jelger's team, at which point it was merely a formality for Andre to finish things off in the air.
 
@@ -386,7 +386,7 @@ Probably wise.
 
 ## Sunday, July 23: 1:35 p.m. - The Wrath of Marit Dave
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/hump.jpg)*Dave Humphries shows his devilish side*
+![](https://i.ormos.uk/c1/e7/c1e742c894e4b462dc2d15ecbff1da21c591d65a647668ed063bfaf7ad9df89d.jpg)*Dave Humphries shows his devilish side*
 
 For those playing in *Coldsnap* release events around the world this weekend, there is the exciting prize of an exclusive new Marit Lage token, as produced by [Dark Depths](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths). This one token is pretty game breaking, if it ever gets into play, and it was with heavy heart that I found myself unable to get my hands on one through playing in such a tournament.
 
@@ -449,7 +449,7 @@ Johan 2-1 Frank
 
 ## Sunday, July 23: 2:09 p.m. - How Many is Too Many?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/ripple.jpg)*Best Ripple Ever!*
+![](https://i.ormos.uk/d2/6d/d26d9be826368f3057e47e3356a2de736467bccf66b85d1cc00abf45e4f8e7ec.jpg)*Best Ripple Ever!*
 
 After the second draft, Frank Karsten sidled over to the coverage table with a little smile on his face. He posed a relatively straightforward question.
 
@@ -486,7 +486,7 @@ Haste is really good, but only if you read that it exists on the card. Anton Jon
 
 After doing a number on Bernardo Da Costa Cabral last turn fate decided to give me a savage kicking this round.
 
-![Surging Might](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Surging+Might)
+![Surging Might](https://i.ormos.uk/61/f5/61f5dc7821310ba9825f03f689ea946a5986415a5011ee64e281c9fc9cda2e13.jpg)
 
 Game 1 was a pure race with my Windform and Snow Raptor racing his two [Simian Brawler](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Brawler)s. It looked like I had the edge as I had a couple of Taskmages to chump if necessary. Unfortunately he played [Surging Might](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Might) and hit a second on the fourth card down.
 
@@ -518,7 +518,7 @@ The *Coldsnap* draft format is still young, but there already seem to be some ar
 
 Red/blue with efficient flyers, good quality removal, and haste with which to generate a surprising reach once an opponent is on low life totals has been ridden to considerable success by both Rasmus Sibast and Andre Coimbra today.
 
-![Ronom Hulk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ronom+Hulk)
+![Ronom Hulk](https://i.ormos.uk/09/0d/090d00726685eba3e5d12a47513e225118ff3d463ece84f2e8d131842dd10a1e.jpg)
 
 Some of the key cards in the deck to pick up in multiples are [Krovikan Mist](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krovikan+Mist)s and [Frost Raptor](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Raptor). These two tend to represent your clock on opponents, while [Rimewind Taskmage](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimewind+Taskmage) and [Martyr of Ashes](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Ashes) are both strong methods of holding up ground assaults. The deck can produce fair amounts of damage from out of nowhere, often thanks to the various common red snow creatures that can gain haste with a bit of snow power (presumably sliding down mountains to pick up speed).
 
@@ -532,7 +532,7 @@ Finally, there are the good old fashioned green beatdown decks, which are most o
 
 ## Sunday, July 23: 3:33 p.m. - Is it pronounced Wessel like Vessel, or Wessel like Chekov says Vessel?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/oots.jpg)*Big Oots*
+![](https://i.ormos.uk/51/8c/518c7ade87a163d566a868d39776b4baa7ef05620c637b4023c934add0cc5e9e.jpg)*Big Oots*
 
 When Wessel Oomens sat down with a smile and started singing, all Rasmus 'Big Oots' Sibast could do was sigh.
 
@@ -546,7 +546,7 @@ Going into turn three, Rasmus started what would be a chant to be heard througho
 
 Wessel didn't have a soldier, but he did have a [Gelid Shackles](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelid+Shackles) for Sibast's mage, and a [Squall Drifter](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Drifter). When Oots tried for a [Frost Raptor](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Raptor), Wessel had a [Skred](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) to take it down.
 
-![Gelid Shackles](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gelid+Shackles)
+![Gelid Shackles](https://i.ormos.uk/69/b2/69b276c920abd01c76e55b6ec99d9b5ae6efe03ccf1b50c87d5bc6f2eb0a39df.jpg)
 
 Oots snuck in with a hasty [Goblin Rimerunner](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rimerunner), to which Wessel had his first Soldier, a [Surging Sentinels](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Sentinels) that missed any of it's friends with it's ripple.
 
@@ -568,7 +568,7 @@ Blows were traded, with the level of beatings only being kept roughly even by We
 
 Wessel kept on the pressure. He played a [Field Marshal](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Field+Marshal)l and attacked with his Sentinels, daring Sibast to block and lose a creature to the combined first strike damage, and potential Javelineer damage if necessary.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/oomens.jpg)*Big Oomens*
+![](https://i.ormos.uk/61/eb/61ebfd1e689a266c1dcffdab0520a1c143fdf381af4961b6954c8609b0540cac.jpg)*Big Oomens*
 
 After much thought, Rasmus blocked with an [Ohran Yeti](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ohran+Yeti), giving it first strike. Wessel used his Javelineer. Rasmus played a [Surging Aether](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Aether) on the Javelineer, hoping that the way the rules worked on the Javelineer ability would mean that the Javelineer wouldn't deal it's 3 damage to the Yeti if it had been bounced. He rippled into another copy, to bounce [Field Marshal](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Field+Marshal)l, but had to wait on the judges to find out whether or not his play ultimately worked.
 
@@ -717,7 +717,7 @@ Frank 2-1 Craig
 
 ## Sunday, July 23: 5:01 p.m. - Win and in!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmalm06/jelger2.jpg)*Jelger cracks his Top 8 smile*
+![](https://i.ormos.uk/36/f3/36f39491a65d42bafaebd6dee0fffd2e4d988992d95ccb485fb3731c91c97fdd.jpg)*Jelger cracks his Top 8 smile*
 
 Jelger Wiegersma is paired down and need a win to make top 8 but only need a draw to make it. Kim Sommerseth Orud is a player from Norway who hasn't been playing for the last 3 years and needs a win to make it
 

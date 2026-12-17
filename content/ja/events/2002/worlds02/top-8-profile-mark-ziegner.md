@@ -74,7 +74,7 @@ render_recovery:
   - Grizzly Fate
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a591.jpg)
+![](https://i.ormos.uk/3c/00/3c00a8107a1ccbef32691fec062556977d35ba33b33281aa251f8876f7f7791c.jpg)
 
 この世界選手権に参加する段階での Mark Ziegner は、それこそ Kai Budde にくっついてきたおまけ、程度にしか認識されていなかった。Kai Budde のチームメイトになれたということは、つまり自動的に決勝戦まで連れて行ってもらえるラッキーガイということになるからだ。たしかに、ドイツ代表が前評判どおりに日曜日まで勝ち進めたという意味で「幸運」なのは今でも変わらないかもしれない。しかし、今大会の Ziegner は Budde の影にかくれるどころか、スポットライトの下で戦う権利を奪い取ってしまうという大活躍を果たしているわけである。
 

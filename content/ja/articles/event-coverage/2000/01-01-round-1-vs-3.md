@@ -192,7 +192,7 @@ render_recovery:
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/982.jpg)
+![](https://i.ormos.uk/a4/16/a4164b5c482cb506dd64a70f5f096567637b0f865a019c6e924db2a926ad8c7d.jpg)
 
 今年の日本選手権に出場し、グランプリ神戸でも好成績を収めた井村。  
  対するは奈良のプレイヤー、野瀬である。  

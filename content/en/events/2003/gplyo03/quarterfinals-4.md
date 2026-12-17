@@ -90,7 +90,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a826.jpg) Before the match started, Jelger paid respect to the deck Bruno is playing; he stated that it's the best deck in the top-8. Bruno won the toss and decided to play.
+![](https://i.ormos.uk/d6/a4/d6a4fb7ac0143dcdd92a8ae1ae1fcc38465b69f8115749af2e1b03ab0a0d42c5.jpg) Before the match started, Jelger paid respect to the deck Bruno is playing; he stated that it's the best deck in the top-8. Bruno won the toss and decided to play.
 
 Jelger started with a Silver Myr. Bruno reacted with a Lumengrid Sentinel. The Sentinel tapped the Myr, but Jelger played a Needlebug as an instant. Both the mentioned creatures attacked and score was 19 Jelger, 18 Bruno.
 
@@ -109,7 +109,7 @@ Alpha Myr entered play and Sentinel tapped the Wizard Replica.
 
 Jelger ceased to attack again, after Icy tapped his Spy, but made a third Silver Myr. Skyhunter on Bruno's side brought Jelger to 9. Crystal Shard and another Spellbomb made up for defense along with the Alpha Myr and Sentinel. Neurok Familiar delivered Jelger a Myr Enforcer, but when he attempted to play it, it met an Annul.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a827.jpg) Alpha Myr got returned to Bruno's hand with the Shard and tapped the Wizard Replica with the help of Sentinel and Bruno made a Somber Hoverguard.  
+![](https://i.ormos.uk/a5/db/a5db4487ac2ef4a251d49d6564387c50a980a70e9c51b1cc6e41fca36fe3a8ae.jpg) Alpha Myr got returned to Bruno's hand with the Shard and tapped the Wizard Replica with the help of Sentinel and Bruno made a Somber Hoverguard.  
  Jelger was at 7,thanks to a attacking Skyhunter Patrol. 
 
 End of turn, we saw the bouncing of the Alpha and the tapping of the Wizard again, and now Bruno attacked with all his fliers to bring Jelger to 1.  
@@ -138,7 +138,7 @@ Wurmskin Forger made Jelgers Spy a good 5/5 and brought Bruno to 7. Jelger was s
 
 Bruno decided to play first and Jelger's "Have fun !" is met by Bruno's "You too...".
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a828.jpg) Bonesplitter was Jelger's first play and was backed up by Talisman and a Longbow. Bruno cast a Slith Ascendant and Jelger played Thoughtcast and Wizard Replica, only to have the Replica bounced by a played and activated Crystal Shard. So the Slith got a +1/+1 bonus while attacking and was followed by an Icy Manipulator.
+![](https://i.ormos.uk/4d/44/4d447b4e13014c06432a68b1c84d16e711959dbfa6293178871aeb377da4a8d2.jpg) Bonesplitter was Jelger's first play and was backed up by Talisman and a Longbow. Bruno cast a Slith Ascendant and Jelger played Thoughtcast and Wizard Replica, only to have the Replica bounced by a played and activated Crystal Shard. So the Slith got a +1/+1 bonus while attacking and was followed by an Icy Manipulator.
 
 Jelger thought hard and let the Wizard attack with some help of the Bonesplitter. Exile was played on Jelger's side, while Bruno got to attack with Ascendant again and played a Lumengrid Sentinel. Icy tapped the Wizard, but the Exile took over and brought Bruno to 15.
 

@@ -351,7 +351,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Finals_Merkel_Edel.jpg"><br><i>Jan-Moritz Merkel(左) vs. Willy Edel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6a/8c/6a8c67b9d849dc9d837eb499fea4ee70d4d38bb83bf7fc5fb1bb94f696de2a5d.jpg"><br><i>Jan-Moritz Merkel(左) vs. Willy Edel</i></td></tr></tbody></table>
 
 プロツアー神戸の最後を飾る決勝は、新星・**Jan-Moritz Merkel(ドイツ)**と**Willy Edel(ブラジル)**の対決となった。
 
@@ -371,7 +371,7 @@ render_recovery:
 
 「時のらせん」の構造を解き明かし、新たな時代の幕開けを告げるのはどちらか。さあ、熱戦に目を移そう。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Finals_Edel.jpg"><br><i>Willy Edel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ac/24/ac247dbcfc76a47672b126aa1b6d2ac6ca4921d837abbbe0c088112beb3f59ca.jpg"><br><i>Willy Edel</i></td></tr></tbody></table>
 
 ### Game 1
 
@@ -390,7 +390,7 @@ Edelの手札には《絞殺の煤/Strangling Soot》と《ぶどう弾/Grapesho
 
 **Merkel –1 Edel –0**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Finals_Merkel.jpg"><br><i>Jan-Moritz Merkel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e4/66/e46645ddc2c6a50145a8ab866908005cb53cc8625e5d067319ad31d243e4ca2d.jpg"><br><i>Jan-Moritz Merkel</i></td></tr></tbody></table>
 
 ### Game 2
 
@@ -521,7 +521,7 @@ Edelの最後の総攻撃を検証すると、あのとき攻撃しなければ�
 
 そして、Jan-Moritz Merkelにとっては、プロツアー初参戦にしていきなり優勝の栄冠を勝ち取ることになった。流れる時の中で、高らかに新時代の到来を告げたのだ！
 
-![](http://www.wizards.com/sideboard/images/ptkob06/Finals_Trophy.jpg)
+![](https://i.ormos.uk/a6/07/a60701036be4d87b3f69dc50552d6a57cdd96f5256f746eaa06c34cf46c8a54f.jpg)
 
   
 

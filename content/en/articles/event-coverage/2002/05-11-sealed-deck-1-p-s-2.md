@@ -44,7 +44,7 @@ archive_source:
   sha256: 3d69c1d51950385470094ad4903b33df9ec5d4a7d182e0a10b095a1ce9ed20a4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a998.jpg)
+![](https://i.ormos.uk/c2/d2/c2d23508e64c72037aa1870958d881b34b5ba81d5e8e7f16c0f65c1cc04b979f.jpg)
 
 No, that's not just copyright infringement. In this case it also stands for "Poor Shark 2". The original Poor Shark were Masashiro Kuroda, Tomomi Ootsuka and Masahiko Morita, and on the strength of their three talents they took Grand Prix - Yokohama by storm last year, losing in the finals to ABU. Ootsuka scored a moral victory there, defeating Dave Williams after he scoffed that his would be the easiest match because he was playing a girl. She took him down a peg.
 

@@ -221,7 +221,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R3_Yasooka.jpg">&#10;      <i>八十岡 翔太</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/1e/95/1e9511bb26aecaa466f6364b4b53721a361d94c4360030096d7c4b64370727c5.jpg">&#10;      <i>八十岡 翔太</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 先攻は八十岡。
 

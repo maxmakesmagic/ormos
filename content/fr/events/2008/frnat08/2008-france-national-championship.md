@@ -151,13 +151,13 @@ Parmi les *decks* les moins joués, se trouve le deck aggro-contrôle Vert/Noir/
 
     *by Event Coverage Staff*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/frnat08/The-new-deck-white-control.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The new deck white control</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/88/86/88864b3da133bf278a09288b40cfc2afff4a45dd2f16dcff396e067e29d432bf.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The new deck white control</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Les tournois qualificatifs de la dernière chance en format Standard sont l’occasion de se faire une idée sur les *decks* les plus joués, mais aussi de repérer certaines créations originales, exploitant notamment les cartes de l’extension *Eventide* (Coucheciel).
 
 Les tables sont principalement peuplées de jeux déjà bien connus, majoritairement Faerie et Elfes Vert-Noir, mais également des recettes gagnantes telles que Burn Storm, Quick n’ Toast, ou Doran. Mais d’autres jeux moins connus sont également joués et tentent de surprendre, avec notamment un jeu de contrôle principalement blanc complétant ses Wrath of God (Colère de Dieu) par le nouvel Hallowed Burial (Enterrement sacré), une adaptation en Standard du succès Bloc Kithkin, ainsi qu’un deck Zur basé sur la créature légendaire Zur the Enchanter (Zur l’enchanteur) et une boîte à outil comprenant les puissantes auras hybrides de Shadowmoor (Sombrelande). Enfin, l’un des jeux les plus populaires semble être mono-rouge, renforcé par des nouveautés Coucheciel telles que Stigma Lasher (Flagellateur stigmatique) et Figure of Destiny (Représentation de la destinée).
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/frnat08/classicfaeries.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Classic faeries.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/93/20/9320afaf1f2b062778c5b8bd8965dbd88470317b8ff19249445063f188a3db42.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Classic faeries.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
  
 *   **Un championnat de France plus surprenant que les autres ?**

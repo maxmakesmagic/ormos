@@ -312,7 +312,7 @@ Jund has continued to perform well in a number of forms, but the more consistent
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrupt%20Decay)](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt%20Decay)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk%20Wildspeaker)](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%20Wildspeaker)
+[![](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%20Wildspeaker)
 
 Word on the street is that this deck has been tier 1 in the Japanese Modern scene for some time. It only makes sense that this would hold true elsewhere.
 
@@ -539,9 +539,9 @@ Blue Moon
 
 Blue Moon was one of the big decks at the Modern Pro Tour, but it seemed to fall into obscurity afterward as the format evolved. At the Pro Tour, Blue Moon was able to prey on [Scapeshift](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) and Tron strategies that didn't exist immediately afterward. Now, the targeted enemy of Blue Moon is back in the format and the deck seems well-poised for a comeback. [Vedalken Shackles](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) in particular seems like it could be very strong in the current Modern metagame.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood%20Moon)](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood%20Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood%20Moon)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken%20Shackles)](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken%20Shackles)
+[![](https://i.ormos.uk/15/2d/152d7deb831e8f898ca77ff4b48fb580eef3fab838df692f6b63f2d3302bbcf0.jpg)](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken%20Shackles)
 
 [Lightning Bolt](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and [Snapcaster Mage](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) are likely the best two cards in Modern and it's probably wise to respect any deck that's playing both.
 
@@ -712,7 +712,7 @@ Again, we see a Jund evolution. We've dropped [Lightning Bolt](https://web.archi
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lingering%20Souls)](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering%20Souls)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk%20Wildspeaker)](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%20Wildspeaker)
+[![](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%20Wildspeaker)
 
 Modern will continue to grow and evolve with time. The format is incredibly diverse and there are countless competitive strategies. As always, I recommend learning a single deck very well and sticking with it for a long period of time. With the knowledge in this article and a studious eye on *Magic Online* results, we should be well-prepared for the remainder of Modern Season.
 

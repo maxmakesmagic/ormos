@@ -48,7 +48,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpsyd10/t8_tanahashi.jpg)
+![](https://i.ormos.uk/b8/16/b816d22e3d7d7df428b73254d242dcaa8120b6e8414f8dff1857c1d1f64d5596.jpg)
 
 **Name**: Masayasu Tanahashi  
 **Hometown**: Japan  
@@ -68,7 +68,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpsyd10/t8_zhang.jpg)
+![](https://i.ormos.uk/8b/cd/8bcd33464f92d084490c59cf647754269bb9779e9bef7fe7527c9dc1c3c5fd35.jpg)
 
 **Name**: Jacky Zhang  
 **Hometown**: Sydney, Australia.  
@@ -88,7 +88,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpsyd10/t8_egan.jpg)
+![](https://i.ormos.uk/35/74/3574c32e08954a26248aee0fdc44393a1a94d0988e26c0aa57afd394cc9739bf.jpg)
 
 **Name**: Isaac Egan  
 **Hometown**: Melbourne, Australia.  
@@ -108,7 +108,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpsyd10/t8_watanabe.jpg)
+![](https://i.ormos.uk/49/e0/49e063638cfaf675a359784b5db62a4efe4c13fd6411ff07f4299d11e919124c.jpg)
 
 **Name**: Yuuya Watanabe  
 **Hometown**: Kanagawa, Japan  
@@ -128,7 +128,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpsyd10/t8_puszet.jpg)
+![](https://i.ormos.uk/5f/b5/5fb5806224004125ea1db15acc3d2ce4052c521d1205302cb00e978aebbdbf60.jpg)
 
 **Name**: Jarron Puszet  
 **Hometown**: Melbourne, Australia  
@@ -148,7 +148,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpsyd10/t8_dao.jpg)
+![](https://i.ormos.uk/b4/64/b464b821c882f8d542a50cdb12c339a3ea0cb6c2aa5db3d33cf6d2ba411ab74f.jpg)
 
 **Name**: Michael Dao  
 **Hometown**: Blacktown, Australia.  
@@ -168,7 +168,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpsyd10/t8_neeman.jpg)
+![](https://i.ormos.uk/8c/87/8c870d910969bcd466ccb5ad2eb247c8c5c26ad78b740690083d11df7ff58675.jpg)
 
 **Name**: Jeremy Neeman  
 **Hometown**: Canberra, Australia.  
@@ -188,7 +188,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpsyd10/t8_lsv.jpg)
+![](https://i.ormos.uk/98/fb/98fb9b7cfcd70877f7aeb22f3ddc500243a92efbd2de6ba2fc96fcd8fbd367df.jpg)
 
 **Name**: Luis Scott-Vargas  
 **Hometown**: Oakland, USA.  

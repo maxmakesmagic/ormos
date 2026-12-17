@@ -97,7 +97,7 @@ Ruud Warmenhoven vs. Paul Cheon
 
 "This is the dumbest way I have ever lost a Game 1," remarked an incredulous Ruud Warmenhoven.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R7_Cheon.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paul Cheon, jovial as always.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/90/78/90785a908e4a86d6d95ee59dab3e9a4426ffef761a55c888acaefc89da8ae5f1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paul Cheon, jovial as always.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Ruud started Game 1 powerfully with Knight of the Holy Nimbus, who on turn three got given a boost with Griffin Guide. That he had Calciderm to help out pretty much made it the perfect White Weenie start. Unfortunately for him, even when he made a second Calciderm shortly after, the game was not all over. Across from Warmenhoven, Paul Cheon was building up mana with his red-blue deck, and drawing cards with an Aeon Chronicler who knocked Ruud down to 15 before sitting back on defence. 
 
@@ -121,7 +121,7 @@ For turn four, Ruud rumbled in for 6 thanks to pumps on his Shade and suspended 
 
 Calciderm traded with Sulfur Elemental, and then the Thief turned up. Paul was at 2, but life totals seemed kind of irrelevant for him. His life was in the hands of a thief; a thief that was forcing the fastest game of "draw, go" that Ruud had ever played. He knew his outs, and just had to find them. Meanwhile, Paul was busy building up his board. Teferi, Mage of Zhalfir was pretty crucial, but there were no attacks to be had from Cheon, who faced down a bevy of big blockers.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R7_Warmenhoven.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ruud Warmenhoven plays it cool.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3c/34/3c3496bb14c6fb987676274e260d2940e901ee5a1930095cb7a44b98ef26b967.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ruud Warmenhoven plays it cool.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "I feel like I won both games, but I'm losing this match," laughed Ruud. Paul was cursing his inability to draw gas, only to find an Urza's factory. The attacking would come soon enough. Ruud went through the motions of getting Paul to 1 by attacking with a Serra Avenger. Paul had a Mystical Teachings to find Spell Burst.
 

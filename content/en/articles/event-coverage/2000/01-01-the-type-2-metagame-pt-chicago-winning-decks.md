@@ -58,7 +58,7 @@ This is basically a red-green beatdown deck that uses Fires of Yavimaya to furth
 
 The Mogg Squad version, represented in this Top 8 by Zvi Mowshowitz, is notable for two major changes. The most controversial is the lack of River Boas. Mogg Squad swears by this decision, claiming that River Boas have not been very good against any of the other major decks in the matchup. Most other pros (this reporter among them) feel that Boas are a crucial part of the deck. They are important in the mirror matchup and a necessary two casting cost threat that helps overrun the control decks and especially NetherGo. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Cards/MM/Two-Headed_Dragon.jpg)
+![](https://i.ormos.uk/23/d4/23d4fec6d83d93b401bbb9a7d00a117aa3007c570c678db5e8da107521eb23c9.jpg)
 
 The other interesting tweak to the deck is the Two-Headed Dragon. This creature has several things going for it. First of all, it is capable of finishing the game within two attack steps almost every time. Second, it is very difficult for a Rebel deck to stop the Dragon, because it cannot be blocked by only one creature. Finally, it does not get destroyed via Perish - a powerful sideboard card against the deck. 
 
@@ -72,7 +72,7 @@ The most original Fires version in this Top 8 is designed and played by Mike Pus
 
 Brian Kibler is playing a red-green-white deck as well, but he is not bothering to use Fires of Yavimaya. Instead, Kibler chooses to utilize large creatures, and plenty of them. With no enchantments in his deck, Kibler leaves many of his opponents with dead cards in their deck game one. After sideboard, Kibler has been dominating the other Fires decks with his sideboard tech of Armadillo Cloak - an enchantment that not only makes his creature very difficult to stop, but also makes it impossible for an opponent to simply try and win the damage race. Armageddon helps Kibler win the control matchups. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Cards/Nemesis/Lin_Sivvi_Defiant_Hero.jpg)
+![](https://i.ormos.uk/ab/57/ab571146b8f3921aaf6a84ffe48e29b9c4bc863d1f528db109550b34ac756f4c.jpg)
 
 The second most popular deck archetype in this Top 8 are the Rebel strategies. Played by Cornelissen and Budde, their two decks represent the two schools of thought behind designing a Rebel deck in this format. Most of the successful Rebel decks are splashing another color - not so much for the spells this additional color might provide, but to protect themselves from Flashfires, or even an early Massacre. Most players opted to splash blue for this purpose. My own Rebel deck played 4 Adarkar Wastes, 3 Coastal Tower and 4 Rishadan Port, while playing 3 Power Sinks as the only blue cards in the main deck. Tony Dobson chose to splash black for Vampiric Tutor and Tsabo's Decree. Finally, Budde himself splashed green for Wax/Wane. Budde's deck is somewhat less protected against Flashfires than similar versions, but it certainly has worked well for him. 
 

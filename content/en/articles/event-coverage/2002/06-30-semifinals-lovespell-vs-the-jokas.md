@@ -53,7 +53,7 @@ render_recovery:
 ---
 [Draft Coverage](https://web.archive.org/web/20020630000000/http://archive.wizards.com/default.asp?x=sideboard/gpnj02/t4draft1)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj02/874.jpg)
+![](https://i.ormos.uk/8a/29/8a290953b2d497d577688fab79af3ee472f0f4c87a9d78af2411114cee755233.jpg)
 
 Here were two teams that knew what they were playing for. The team of Benafel, Froehlich, and Borteh was as good as it gets. The star of The Jokas is Kyle Rose, but his teammates were not scrubs. In fact, they played up to, if not past, their well known opponents.
 
@@ -63,7 +63,7 @@ A [Pardic Lancer](https://web.archive.org/web/20020630000000/https://gatherer.wi
 
 Froehlich played a quick [Floating Shield](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floating+Shield), naming red, and used it to kill the [Arcane Teachings](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Teachings). Woods came back with [Acorn Harvest](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acorn+Harvest) and an [Anurid Barkripper](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Barkripper). All Froehlich had to follow up with was a [Shieldmage Advocate](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shieldmage+Advocate), and Woods took the opportunity to cast a [Vivify](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivify) and make an alpha strike. They completely forgot about the attacking land, and since I noticed this, I told a judge. The judge gave a ruling and Froehlich appealed to the Head Judge. The ruling was that too much time had passed and people had made decisions based on life total, so the mistake stood.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj02/872.jpg)
+![](https://i.ormos.uk/6e/b7/6eb7638744fa52ec73181f18f469783a29458bbc07edb22c68e29649bc2def57.jpg)
 
 While the Judge was ruling, I took a look around. Benafel and Rose were facing off with an even board, until [Narcissism](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcissism) hit the table for Benafel. At the end of the table, Borteh had lost the first game, and they were shuffling.
 
@@ -73,7 +73,7 @@ By this time, game one of Benafel and Rose was over. Benafel played [Narcissism]
 
 Norman Wood came out blasting this game. Turn two [Forcemage Advocate](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forcemage+Advocate), turn three [Anurid Barkripper](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Barkripper), [Nantuko Calmer](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Calmer), a [Springing Tiger](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springing+Tiger), and an [Acorn Harvest](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acorn+Harvest). Froehlich's draw was not up to the task, as he was overwhelmed by his opponent's creatures, and a key [Flairing Pain](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flairing+Pain) in response to [Pay No Heed](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pay+No+Heed). As such, game two went to Norman Woods. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj02/873.jpg)
+![](https://i.ormos.uk/00/61/00614bc8f552b69e0a54fe83af2b9253dc6c9cf30a91f069447e3d2d4291ed13.jpg)
 
 The next game started just as Benafel lost game two. Froehlich once again was short on land, and Woods had the first play, a [Phantom Tiger](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Tiger). The Tiger was hit by [Chastise](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chastise), and a [Nantuko Calmer](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Calmer) took its place. Woods then swung with the Calmer, and cast an [Acorn Harvest](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acorn+Harvest). He then flashed it back, giving him a good amount of creatures. All Froehlich had was a [Vigilant Sentry](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigilant+Sentry), and this slowly went through the squirrels, one turn at a time. Woods has nothing really, until he drew a Barkripper, with threshold. Froehlich had to waste a [Dematerialize](https://web.archive.org/web/20020630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dematerialize), just to survive the turn. 
 

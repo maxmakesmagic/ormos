@@ -158,7 +158,7 @@ One of the conventions of the set was that we would be looking at many possible 
 
 Two cards, though, stood out as being the ones that most seemed to promise something coming sooner rather than later. The first was this card:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goldmeadow+Lookout)](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldmeadow+Lookout)
+[![](https://i.ormos.uk/6b/8a/6b8affc94de1c63b673e8b2d1a7feafde00964e4c05d6bb1174b5e5aba1bf12e.jpg)](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldmeadow+Lookout)
 
   
 
@@ -176,7 +176,7 @@ Note that [Goldmeadow Lookout](https://web.archive.org/web/20120402000000/https:
 
 [Goldmeadow Lookout](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldmeadow+Lookout) was actually the tamer future-hinting card. The more radical one went on to be the breakout card of the set (not for the future-hinting quality but for power level).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
   
 

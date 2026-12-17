@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Alex Shvartsman*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/313.JPG)
+![](https://i.ormos.uk/93/56/9356fda6f7b4e79eceee693dbcb710ab2ff3b5717b67aea96494c879cc913f71.jpg)
 
 Pro Tour-New York winner Sigurd Eskeland is doing fairly well in this tournament. He is probably out of mathematical contention for the top 8, but doing well in the last few rounds will certainly give him a top 16 finish. This round he is facing Jan Tomcani from Slovakia. Tomcani is playing a Control Black version very similar to the original designed by Mike Flores. Eskeland is playing a copy of Red Deck Wins 2000 with maindeck Pillages.
 

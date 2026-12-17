@@ -44,7 +44,7 @@ archive_source:
   sha256: 9498e4d08c6abacdc6a2e6e26ea266bcc3f4a5e2bc23eb866404ec39509ba14b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/940a.jpg)
+![](https://i.ormos.uk/07/17/0717ea3d603853f2dd3b8ca03f660e2c5518280775978d3b77ba271e1905a371.jpg)
 
 El argentino Diego Ostrovich, subcampeón Latinomaricano, se enfrenta con su variante de Dark Domain al chileno Sebastian Suter, con su UGr aggro.
 

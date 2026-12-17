@@ -2011,7 +2011,7 @@ render_recovery:
   - 《翻弄する魔道士/Meddling Mage》
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpno03/922.jpg) エクステンデッドシーズンも中盤戦。  
+![](https://i.ormos.uk/e5/4e/e54eca02b606b7bf1f60671167174c53df8a41ac070cdfca0e16523d1b32175b.jpg) エクステンデッドシーズンも中盤戦。  
  Finals'02 を経て、グランプリ広島へと着実に時間は過ぎていきます。
 
 プロツアーヒューストンでのコントロール。  

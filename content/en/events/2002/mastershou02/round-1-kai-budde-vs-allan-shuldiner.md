@@ -135,7 +135,7 @@ render_recovery:
   - Threaten
   occurrences: 122
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a977.jpg)
+![](https://i.ormos.uk/b5/b4/b5b415306e1f89b2abd51f4542a68942cbf84d06d3a20958b10cdd84de7a922e.jpg)
 
 Allan Shuldiner achieved something phenomenal today: He became the first amateur to grind into the Masters. With the invitations shifting from rating to Pro Points, it only made sense to offer Gateway qualifications based on rating. Shuldiner was here this weekend courtesy a Qualifier victory and decided to run it. Now he's two thousand dollars richer and within reach of more.
 

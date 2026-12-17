@@ -88,7 +88,7 @@ render_recovery:
 ---
 Welcome to the Quarterfinals of PT–Valencia. Coming into the Pro Tour one of the prevailing theories was that the Extended metagame was so wide open that it would be difficult for control decks to thrive facing so many different threats to try and contain. This hasn't proved to be the case as the aggro decks mostly got eaten alive with only an Affinity and a Zoo deck surviving to the final stages.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/qf_fortier_rus.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Remi Fortier and Tine Rus stand in each other's way to the Semifinals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8e/6c/8e6ce865638b8192dfd150cc5d2a7e4b65d9a28612c6de2fe4c789aa0b79da6a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Remi Fortier and Tine Rus stand in each other's way to the Semifinals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This Quarterfinal pits two previously unknown players, Remi Fortier of France and Tine Rus of Slovenia, against each other. Initially I'd been told this was a Gifts Rock mirror and I was tempted to bring in a pillow or possibly a heavy injection of caffeine to get me through the long protracted war of attrition that would have meant. Fortunately the information was incorrect. Fortier is running a Counterbalance / Sensei's Divining Top control deck with Dark Confidants and Tarmogoyfs. When I asked him beforehand he didn't feel too confident about the matchup. Counterbalance isn't so good when your opponent's threats are fairly expensive, and Pernicious Deed is rather one-sided when it only blows up your stuff.
 
@@ -114,7 +114,7 @@ Fortier fetched Sensei's Divining Top with the ever-useful Trinket Mage. His sec
 
 At the end of Rus's turn Fortier tried to find a bit of gas with Thirst for Knowledge. Rus took the opportunity of his opponent being tapped out to fire off a second Gifts Ungiven. This gave Fortier the choice of Collective Restraint, Loxodon Hierarch, Cabal Therapy and Eternal Witness. The Therapy and Witness were sent to the bin.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/qf3_fortier.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Fortier made a 2-0 run…</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4d/3e/4d3e79ebb60616712e7393edbcb89b4a1a148c5585bfe91c252e4e668eee908d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Fortier made a 2-0 run…</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Rus went for an Indrik Stomphowler, I'm guessing with the aim of taking out Fortier's Divining Top with his Deed in response to the Fortier trying to save it. There was no need for any of that nonsense as Fortier was on hand with Venser. Even with the security blanket of the Deed Rus had to be a little careful. The motley Wizard beats had dropped him to a fragile 3 life. In his turn he floated white mana with the Birds of Paradise and then flashed back Cabal Therapy (naming Counterspell) to clear the way. He went for the risky play of a big Dragon: Teneb, the Harvester.
 
@@ -164,7 +164,7 @@ Fortier 2, Rus 2
 
 There was no explosive start for Fortier in the decider, and Rus again fired off a Cabal Therapy in search of Dark Confidant. It missed but quickly came back to take out a lone Counterspell.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/qf3_rus.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rus countered with a 2-0 of his own…</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2f/4d/2f4db341acf8fbfd6cb30aff33971422fb8892841729b5bc916189bc1b068748.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rus countered with a 2-0 of his own…</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Lacking artifacts, Fortier was forced to throw both a Tarmogoyf and Dark Confidant to Thirst for Knowledge. The second Tarmogyf appeared and was joined by a Top-fetching Trinket Mage. The 'Goyf hadn't quite grown up yet, though, and Rus was still free to get some swings in with a Loxodon Hierarch. He brought a second to the party, sniffing a place in the Semifinals.
 
@@ -212,6 +212,6 @@ A thriller.
 
 Fortier 3, Rus 2
 
-![](https://www.wizards.com/sideboard/images/ptval07/qf3_handshake.jpg) 
+![](https://i.ormos.uk/7a/1d/7a1d00b78614abfdb4a804c335991db3ab134173de808d21a0b29076f1aee200.jpg) 
 
 Remi Fortier advances to the Semifinals.

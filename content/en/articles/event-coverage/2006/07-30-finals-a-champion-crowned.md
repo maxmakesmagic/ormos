@@ -68,7 +68,7 @@ Cheon took the gamble in game 2, keeping the one land + Signet hand after a mull
 
 Lundquist 2, Cheon 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/f_cheon.jpg)*Cheon had some thinking to do if he wanted to dig out of a two-game hole.*
+![](https://i.ormos.uk/b5/9e/b59ef2d5d079ea6630e57849a5b8d4e5fa9e4313a804fc65f4bfda0acfaf1c9e.jpg)*Cheon had some thinking to do if he wanted to dig out of a two-game hole.*
 
 ### Game 3
 
@@ -115,7 +115,7 @@ After the match, I grabbed the celebrating Cheon and Luis Scott-Vargas to find o
 **So… how does it feel?**  
  Luis Scott-Vargas (LSV): Awesome. This weekend went far better than we ever expected. In fact, I tried to cancel my flight before this event, but it was too late. I'm pretty happy with that fate now.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/f_cheontrophy.jpg)*Cheon shows of his new shiny toy.*
+![](https://i.ormos.uk/5f/f4/5ff4ff8081094c19dd1f7f80eb835cc3ca99ec1780fbd6c0135d837774e64164.jpg)*Cheon shows of his new shiny toy.*
 
 Paul Cheon (PC): I'm living in the moment here. Woooo!
 
@@ -133,4 +133,4 @@ Paul Cheon (PC): I'm living in the moment here. Woooo!
 
 **Good luck in Paris guys, and congrats on earning your U.S. National Team slot. At least testing for Team Rochester should be pretty easy for you two.**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/f_usateam.jpg)*Your 2006 U.S. National Team: Luis Scott-Vargas, Paul Cheon, and Ben Lundquist.*
+![](https://i.ormos.uk/d4/bf/d4bf35875d86e705f0679dae75f50c015f7ccb3b2899fc97c94d0bc3e884302e.jpg)*Your 2006 U.S. National Team: Luis Scott-Vargas, Paul Cheon, and Ben Lundquist.*

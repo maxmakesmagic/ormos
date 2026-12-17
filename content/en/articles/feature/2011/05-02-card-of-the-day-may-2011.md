@@ -65,7 +65,7 @@ render_recovery: []
 
 **[Remember the Fallen](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remember+the+Fallen)** – *New Phyrexia* common. From the [@dailymtg](http://twitter.com/#!/dailymtg) Twitter feed: "(Kelly) Hey, remember [The Fallen](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Fallen)? You could return it to your hand with [Remember the Fallen](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remember+the+Fallen), if you wanted."
 
-![Little Girl](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Little+Girl)
+![Little Girl](https://i.ormos.uk/3e/79/3e7909027e6c53b7b29e0b6eeccd21ec2be2ac65c8b9ec86819198b3e7e4415a.jpg)
 
 **[Little Girl](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Little+Girl)** – *Unhinged* common. [Little Girl](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Little+Girl) has the smallest unique mana cost in **Magic**. It's also the answer to a lot of "smallest non-zero" trivia questions.
 
@@ -81,7 +81,7 @@ render_recovery: []
 
 **[Cathedral Membrane](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathedral+Membrane)** – *New Phyrexia* uncommon. [Cathedral Membrane](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathedral+Membrane) shows that Phyrexians don't build things out of wood. And why would you, when you can combine the dark Phyrexian metal with the porcelain-like material that gives the white Phyrexian faction such an attractive aesthetic? It also helps that there isn't any wood on the metallic world of Mirrodin.
 
-![Hazezon Tamar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hazezon+Tamar)
+![Hazezon Tamar](https://i.ormos.uk/d4/a7/d4a7d8e1a4dcb5d2cbd353211c3fbbadd734ade87ea4f033e13e6b7f7c855414.jpg)
 
 **[Hazezon Tamar](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazezon+Tamar)** – *Legends* rare. For a long time, [Hazezon Tamar](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazezon+Tamar) was the sole reason for the Sand creature type. When *Guildpact* was released, [Dune-Brood Nephilim](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dune-Brood+Nephilim) added a second way to have Sand creatures.
 

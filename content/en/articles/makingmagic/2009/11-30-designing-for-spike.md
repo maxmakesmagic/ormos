@@ -117,7 +117,7 @@ To understand how to design for a psychographic you have to understand how that 
 
 Cream of the Crop
 
-![](http://wizards.com//mtg/images/daily/mm/mm67_creamofthecrop.jpg)
+![](https://i.ormos.uk/42/31/42310df39b2facdcb93bc2a7b7d8ea5e9f84b98be8d2e2653935e15dca5e5a82.jpg)
 
 When Timmy looks at a card, he asks himself, "Would I like to play with this?" When Johnny looks at a card, he asks himself, "What can I do with this?" When Spike looks at a card, he asks himself "**Should I play this card?**" Timmy and Johnny evaluate cards to figure out whether or not they can achieve what they want with it. The cards are more of a means to an end. Spike, on the other hand, is interested in understanding the value of the card unto itself. Is this card a good deal? Does the combination of all its parts make it good enough that it will perform to the level that Spike needs? To use a metaphor, Timmy looks at a car and imagines what fun he will have driving it. Johnny looks at a car and imagines what he can do to it to make it something he can show off. Spike cares about how it drives. If the car in the next lane wants to race, can Spike win?
 
@@ -167,25 +167,25 @@ Another way to play into the Spike mindset is to understand what excites Spike a
 
 First there is the card with modal choices. The poster child for this card is any of the charm cycles we've done.
 
-![](http://wizards.com//mtg/images/daily/mm/mm67_charms.jpg)  
+![](https://i.ormos.uk/c7/ab/c7ab492e9ef3680aaea0951b5ba4541a9875ff722ca505ee7af4e321228855df.jpg)  
 
 The charms give the player three different options. Usually these options are not interconnected, meaning the card has a variety of uses. Cards like this are popular with Spike because they allow so much flexibility to respond to the situation at hand.
 
 Another popular choice card is what I'll call the additive choice. This can best be seen in mechanics like kicker, buyback, replicate and entwine.
 
-![](http://wizards.com//mtg/images/daily/mm/mm67_mechanics.jpg)  
+![](https://i.ormos.uk/b2/6c/b26c747b9ba26bb97863e5421810fe19a598e482d1798ae0ba8578be1b55eab1.jpg)  
 
 This choice is one of being able to opt into a more powerful version of the spell later in the game, usually because the player has access to mana. The choice here is choosing whether to use the lesser version early or wait for the more powerful version later.
 
 Another popular choice is the alternate choice. Examples of this would be cycling, evoke or reinforce.
 
-![](http://wizards.com//mtg/images/daily/mm/mm67_mechanics2.jpg)  
+![](https://i.ormos.uk/6c/a2/6ca290c60d87a318d77561d197748729480a6a1c38a70ec967fb3bfa54d3ee3c.jpg)  
 
 These cards allow you a choice to do something other than the base effect, sometimes a lesser, cheaper version of it. These cards give you an out if the main use of the card isn't handy or playable right now.
 
 Next we have cards that allow you choices when playing the card that affect what the card is. Although an old example, my go-to for this is [Primal Clay](https://web.archive.org/web/20091130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Clay). I could just as easily use any card with imprint or one that forces you to choose a color when played.
 
-![](http://wizards.com//mtg/images/daily/mm/mm67_cards.jpg)  
+![](https://i.ormos.uk/4c/47/4c47ee6e228f92419b4e9e8160783cccce7fc309e34fbc326512defbe4a284b0.jpg)  
 
 These cards build the choice of what the card is into the playing of the card. This allows Spike to have options of what exactly the card will do. A very popular subset of this for Spikes (and, interestingly enough, Johnnies) are clone cards that allow the player to copy something already in play.
 

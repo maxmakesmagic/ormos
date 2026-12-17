@@ -44,7 +44,7 @@ archive_source:
   sha256: 4aa8e44ee2fe4fe817c97d4fffae8f9e46550d26f36b541aaa4186bd8d613659
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a686.jpg)
+![](https://i.ormos.uk/9e/ad/9eadabb88cad3886df1778d8051ae1e2cd27921a306fb3fb7bcaeeaf3084b384.jpg)
 
 初日最終戦。
 
@@ -79,7 +79,7 @@ Polin Justin 1-1
 安藤はハンドに《一瞬の平和/Moment's Peace》が 2 枚あったために 2 体の《雲を追うエイヴン/Aven Cloudchaser》でビートダウンに走った。  
  そして、安藤も《ゴリラのタイタン/Gorilla Titan》を引き当てたことでこれらが相打ち、安藤優位となる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a687.jpg)
+![](https://i.ormos.uk/6f/6c/6f6c9887c6ef920f083f1911a110b5e31294f609311686609934a4a7ec8be628.jpg)
 
 Polin もここで《野生の犬/Wild Dogs》、《モルグの窃盗/Morgue Theft》した《ナントゥーコの信奉者/Nantuko Disciple》、フラッシュバックの《象の待ち伏せ/Elephant Ambush》と連打したのだが、安藤は《一瞬の平和/Moment's Peace》のマナを残したままの状態で《むら気な天使/Wayward Angel》！
 
@@ -108,7 +108,7 @@ Polin もここで《野生の犬/Wild Dogs》、《モルグの窃盗/Morgue Th
 
 さらに、安藤はここで《一瞬の平和/Moment's Peace》までを引き当ててきた。もはや勝利は確定的かとさえ思えたが、ライフトータルを先に 0 にされてしまったのは他ならぬ安藤玲二なのだった。一方、制空権をとった安藤に殴れ続けられながらも、フラッシュバックの《象の待ち伏せ/Elephant Ambush》などを連打して地上に軍勢を集結させていく Polin。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a688.jpg)
+![](https://i.ormos.uk/09/6a/096a2ec30190add33886a062d91c42d9b7190a995fef39bc298e4f1bd89d0297.jpg)
 
 Polin は《不屈の部族/Tireless Tribe》を《恐ろしい死/Ghastly Demise》で、《雲を追うエイヴン/Aven Cloudchaser》を《総帥の願望/Patriarch's Desire》で除去し、...それでも安藤が《秘教の盲信者/Mystic Zealot》を展開しつつ《玉虫色の天使/Iridescent Angel》でのアタックを継続してきたに及んで、ついに決起した。
 

@@ -178,7 +178,7 @@ render_recovery:
 ---
 Pro Tour Rochester drafters are a stubborn bunch, and that stubbornness manifested itself in a big way on table 3 of the first draft of day 2. The culprits:
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a849.jpg) 
+![](https://i.ormos.uk/a5/d3/a5d31db765aec1751bf279cd2c50860103149f25c2629ce404c9d459e4d25de7.jpg) 
 
 1.  Ben Rubin (USA)
 2.  Jens Thoren (Sweden)

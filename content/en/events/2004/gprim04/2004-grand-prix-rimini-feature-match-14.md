@@ -78,7 +78,7 @@ render_recovery:
   - Annul
   occurrences: 37
 ---
-![](http://www.wizards.com/sideboard/images/gprim04/fin1_1.jpg) The tournament has been all Domingo Ottati's so far. The young Italian player finished day one at the top of the standings. The first points he dropped was a draw in round 13 that guaranteed to put him into the top 8. Now one match is all that's stands between him taking the whole title. Florian Pils of Germany might have something to say about that though. Despite the dominance of Affinity, once again - as in Zurich - it is blue-green control versus Tooth and Nail.
+![](https://i.ormos.uk/c2/42/c242beb363c9d6005ec6cfc6e6dbea6236cb85b04f7ca089e119797d799e0511.jpg) The tournament has been all Domingo Ottati's so far. The young Italian player finished day one at the top of the standings. The first points he dropped was a draw in round 13 that guaranteed to put him into the top 8. Now one match is all that's stands between him taking the whole title. Florian Pils of Germany might have something to say about that though. Despite the dominance of Affinity, once again - as in Zurich - it is blue-green control versus Tooth and Nail.
 
 Ottati went first and nothing happened for the first few turns as both players laid out lands. Pils went for a Solemn Simulacrum on turn 4, only for it to run foul of a Condescend. A second Serum Visions gave Ottati control over his card quality.
 
@@ -112,7 +112,7 @@ Two turns for Ottati to find an answer. He went searching with a Spellbomb and t
 
 Viridian Shaman was however, and that looked to change the games' complexion. Pils tried to seize control again with a *Darksteel* Colosuss. Ottati met it with an Annul and took a point from the Nexus to drop to four life.
 
-![](http://www.wizards.com/sideboard/images/gprim04/fin1_2.jpg)
+![](https://i.ormos.uk/5e/23/5e23c173c45c93adb74cadc835e711a9ea55dcfd2deb08a09a6f1d1abdc33c9c.jpg)
 
 The next turn Ottati tapped nine land for Rude Awakening with Entwine.
 

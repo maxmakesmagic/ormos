@@ -223,7 +223,7 @@ Sure enough, his list contains a bunch of hate cards, which he feels is very wel
 
 “It's Modern, and there are a lot of unfair decks. With Modern being so diverse, I really think it's not a good time to be playing fair decks. For example, you could be killed on the spot if you tap out for something like [Siege Rhino](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), and that card doesn't even do a single thing against more than half the decks in Modern. I would assume most people to want to play unfair. This is why I think that my deck is well-positioned. It won't do very well against the fair decks though, so my choice today is strictly a metagame call.”
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)
+[![](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellskite)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite)
 

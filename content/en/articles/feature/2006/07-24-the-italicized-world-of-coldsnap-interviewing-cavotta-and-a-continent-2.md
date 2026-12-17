@@ -65,7 +65,7 @@ render_recovery: []
 
 **Doug**: My guest today is Matt Cavotta, the man who coordinates the flavor text writers and is the go-to man for all creative text on cards. Today we're talking *Coldsnap*. Matt, let's jump right in. If the storyline for *Ice Age* was already set, and in *Alliances* everything started to melt, why did *Coldsnap* come out a cold set?
 
-![](http://media.wizards.com/legacy/magic/images/cardart/csp/heidar_rimewind_master.jpg)
+![](https://i.ormos.uk/62/08/62082566e6135c0feb5dd9654c296bd36f4589e1ae5162fb744fc52321b1685c.jpg)
 
 **[Heidar, Rimewind Master](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heidar%2C+Rimewind+Master)** : Move over Cavotta, I'll take this one. The reason is because Alliances was filled with mud and plague and gorillas – and nobody wants to see more of that. It's like seeing a fabulously dressed emperor, clad in silver and ivory and December ermine, stripped bare with his blotchy skin, sagging flab, warts and matted body hair. In *Coldsnap* we did *not* want to see the emperor's new clothes, we wanted to see more of his old ones - his wondrous, wintry old ones.
 
@@ -81,7 +81,7 @@ As for Heidar's army marching across refrozen Adarkar, it is not described on ca
 
 **Doug**: There are some obvious themes there—the power-lust of Heidar, the artificiality of the oncoming cold, the desperation of heroic characters rising to fight. Did you prepare the flavor text writers to incorporate these themes in their submissions, or did they arise as part of the creative process?
 
-![](http://media.wizards.com/legacy/magic/images/cardart/csp/woolly_razorback.jpg)
+![](https://i.ormos.uk/d2/d5/d2d52c11c7b6fdebfede76165cf361e55a84d62ccbdb17f306db14a270f9e7a4.jpg)
 
 **Heidar**: You speak as if the lust for power is a negative. Fool. And the "artificiality" of the cold? Nothing is more real than the cold. Anyone who knows anything about nature knows that all things from beast to molecule come to rest in a state of immobile cold. Just look at the [Woolly Razorback](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Razorback), or even [Marit Lage](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=121155). It takes effort to be warm, to move. The world *wants to be cold*.
 
@@ -137,7 +137,7 @@ Back to [Jokulmorder](https://web.archive.org/web/20060724000000/https://gathere
 
 **Matt**: New Argive is the nation created by the union of Kjeldor and Balduvia.
 
-![](http://media.wizards.com/legacy/magic/images/cardart/csp/mishras_bauble.jpg)
+![](https://i.ormos.uk/fa/66/fa668b392df5a719e4b4f8ac7f99ec4073495e32219c61137c5bdff743ac6843.jpg)
 
 **Doug**: [Mishra's Bauble](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Bauble)
 
@@ -189,7 +189,7 @@ Who's [Lovisa Coldeyes](https://web.archive.org/web/20060724000000/https://gathe
 > *“They're not easily trained. Fortunately, they already know how to kill.”  
 >  —Lovisa Coldeyes, Balduvian chieftain*
 
-![](http://media.wizards.com/legacy/magic/images/cardart/csp/lovisa_coldeyes.jpg)
+![](https://i.ormos.uk/16/a8/16a8ce79b08c5ab42a2b4e9e77a302d3b04a1c20d11ba9cc844d34e49e3cf2ee.jpg)
 
 **Matt**: Well, actually…
 
@@ -239,7 +239,7 @@ Who's [Lovisa Coldeyes](https://web.archive.org/web/20060724000000/https://gathe
 
 **Matt**: I actually think this a good time for a little lesson for everybody. Just because something is not specifically stated on cards doesn't mean that it does not happen at all. For example, nowhere on the cards does it say that Garza Zol rules the plague-ridden husk of a town called Krov.
 
-![](http://media.wizards.com/legacy/magic/images/cardart/csp/garza_zol_plague_queen.jpg)
+![](https://i.ormos.uk/e1/8a/e18a08c2029e6ed01633fc27439a7a3cc2f4f239396aeafacd59def8c8e18541.jpg)
 
 **Garza Zol**: But I do.
 
@@ -277,7 +277,7 @@ Who's [Lovisa Coldeyes](https://web.archive.org/web/20060724000000/https://gathe
 
 **Lothar**: What are you talking about?
 
-![](http://media.wizards.com/legacy/magic/images/cardart/csp/balduvian_rage.jpg)
+![](https://i.ormos.uk/76/2c/762cc7a7a02613b92e9eef708ce04d6a4fa085df5d8e3ec70732eadbd49ec895.jpg)
 
 **Doug**: Well, this is *Magic* world-building happening literally as we speak. That's the power that a novelist, creative text writer or flavor article author wields.
 
@@ -309,7 +309,7 @@ Who's [Lovisa Coldeyes](https://web.archive.org/web/20060724000000/https://gathe
 
 **Thangbrand**: Why aren't there any bodies to look at? You know, for evidence and stuff.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_348_picmain_en.jpg)
+![](https://i.ormos.uk/a0/05/a005f0d7aa129eabd029f35202677f554c47e6d4ae909c7d67fe9d038bb24709.jpg)
 
 **Matt**: That's a good question, and it brings up an important point about *Magic* Creative. One interesting, yet extremely hard to control aspect of *Magic* Creative is that it cannot unravel chronologically. Most often, players get their cards in random order and learn of events equally out of order. That player might read a short story and learn of the death of a character, like Lovisa, before cracking a booster pack and staring her in the face, reading her mighty words, and summoning her to battle in a duel. Because of this, *Magic* creative tends to leave the chronological telling of story off of the cards in lieu of building on setting and character, with a few plot points thrown in for titillation. This being the case, we all have to be open to processing the story out of order, as we just did with Heidar and Lovisa. You see, now that we know they died out on the frozen fields of Terisiare, there's no way they could have been here with us at Starbuck's.
 
@@ -357,7 +357,7 @@ Now witness the firepower of this fully armed and operational feature article!
 
 **Thangbrand**: What?
 
-![](http://media.wizards.com/legacy/magic/images/cardart/csp/deathmark.jpg)
+![](https://i.ormos.uk/06/69/0669be53072e7196818974f874d9df747cb08c4beb0110dfc2fb0b15dee54889.jpg)
 
 **Matt**: Look at Taaveti. Doesn't he look a bit familiar? *(Doug waves his arms and mumbles a bit, unleashing a deadly pulse of power from directly above Taaveti's head. The gore radiates out from his body, and then it disappears.)*
 

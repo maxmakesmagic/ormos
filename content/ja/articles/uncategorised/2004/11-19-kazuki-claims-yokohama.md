@@ -752,7 +752,7 @@ render_recovery:
 
 **浅原**「なにもないパックをあけちゃいまして。一巡目の自分のパックの初手で《木霊の手の内/[Kodama's Reach](https://web.archive.org/web/20041119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach)》を。で、（浅原は8番席であるため）返しの流れの、二順目の最初のパックでも初手にスーパーカードはなく《木霊の手の内/[Kodama's Reach](https://web.archive.org/web/20041119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach)》をピックするハメに。2連続ピックでしたね。こうなったら、あとは騙し騙しマナだけを伸ばそうかなと。」
 
-![Kodama's Reach](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
+![Kodama's Reach](https://i.ormos.uk/ab/b8/abb81cd9cde15d28ba6359e85a971d68e1c805193fc0e435ed81ac7b795e50ae.jpg)
 
 **森**「なるほど、それでは、3人いる緑の中でも浅原さんは『そういうデッキ』をアピールしていけたわけですね。ビートダウン系カードにさわらないことで、苦しいながらも緑のカードプールを分け合ったと言うか、マナソースだけ拾っていったというか。しかし、《風見の本殿/[Honden of Seeing Winds](https://web.archive.org/web/20041119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Seeing+Winds)》なんか、よくとれましたね。青い人が流してくれるとも思いませんし」
 
@@ -952,7 +952,7 @@ render_recovery:
 
  
 
-![Reach Through Mists](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reach+Through+Mists)
+![Reach Through Mists](https://i.ormos.uk/da/f4/daf47059e69d6de71b3d7747811a2334c926b19b3fab87e13172c1d55b8fd07b.jpg)
 
 デッキリストは真実を雄弁に語ってくれている。
 
@@ -982,7 +982,7 @@ render_recovery:
 
 **森**「なるほど。ときに、**石田 格**さんなんかは今回の高桑さんのデッキを見て『このアーキタイプを知っている相手と戦うにはちょっとつらい出来なんじゃないか』という見解をだしてくれているんですが、高桑さんはどう思いますか？　あと、このデッキの理想系も教えていただけたら幸いです」
 
-![Dampen Thought](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dampen+Thought)
+![Dampen Thought](https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg)
 
 **高桑**「そうっすね。色では青赤とか最高なんですけどね。《氷河の光線/[Glacial Ray](https://web.archive.org/web/20041119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray)》さえあれば、それと《伝承の語り部/[Teller of Tales](https://web.archive.org/web/20041119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales)》とのコンボだけでダメージレースで勝てちゃったりもしますしね。まあ、そういう意味でこのデッキで緑っていうのはあんまりいい色じゃないですね。実際クリーチャー8体も入ってますからね。成績もなんだかんだで2-1で、3勝しないといけなかったわけっすから。あ、白も悪くない色です、時間を稼ぎやすいですからね」
 

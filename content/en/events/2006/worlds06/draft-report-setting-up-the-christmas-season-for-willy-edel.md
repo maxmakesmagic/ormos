@@ -293,7 +293,7 @@ Another 6-0 player, and another big name, sat to Edel's right in the first draft
 
 The draft Edel did was an exercise in giving and receiving signals. Edel kicked things off with a Greater Gargadon and a Viscerid Deepwalker, looking to be in his favorite color combination, blue-red. He gave up Lightning Angel and Amrou Scout for his first-pick Gargadon, led solely by his color preference. Subterranean Shambler made his pick three, but when pick four of pack one arrived, Edel was reading white as open. No blue card, no red card, but Soltari Priest was in there and not much else.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/Edel.jpg"><br><i>Wily Edel carefully considers his signals.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d8/bc/d8bc04ee4a7e9258919b3dd5d4edc21a8771eecbccb7422491ee69e747036a93.jpg"><br><i>Wily Edel carefully considers his signals.</i></td></tr></tbody></table>
 
 The Brazilian pro jumped on the opportunity. He knew he had shipped an Amrou Scout to Yamamoto, likely putting him or the next player down the line into white, but also banking on Fujita not taking white. His plan was to keep taking white and red in the rest of pack one, concentrate on red as his second color in pack two (because Yamamoto would pick off the good white cards), and hope for Fujita's white cards in pack three. The blue option was not there because Edel had not seen a single even remotely playable blue card.
 

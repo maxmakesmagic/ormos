@@ -46,7 +46,7 @@ archive_source:
   sha256: bf0482b1f23a31bf87a8be580b0ba35b4c99ca18856c2c8d9e1ec7e359ecb34c
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a783.jpg)
+![](https://i.ormos.uk/f4/ce/f4ceacc890ce51afc00f1c548b5e01759b0fbe666fcc532043dbe8aa6cda5f9a.jpg)
 
 Diese Europameisterschaft ist neben einem 2. Platz im Teamwettbewerb auf der Weltmeisterschaft 1999 sicherlich David\`s groesster Erfolg in seiner Karriere. Christophe hat erst vor kurzem seine erste Pro Tour gespielt, Pro Tour-Osaka. Da erreichte er auch dirket die Top 8, wo er gegen Rob Dougherty verlor. Dann spielte er ein aehnliches blau/gruenes Madness-Deck auf den franzoesischen Meisterschaften und wurde dort 3., qualifizierte sich fuer die Weltmeisterschaft und das franzoesische Nationalteam. Auf seinem dritten grossen Turnier hat Christophe nun wieder die Final 8 erreicht und ist in dem Match gegen David Brucker\`s Psychatog-Deck mit seinem gruen/blau/roten Madness-Deck sicherlich der Favorit, da David ziemliche Probleme mit Merfolk Looter hat, den er vor dem Sideboarden nicht direkt entsorgen kann.
 
@@ -62,7 +62,7 @@ Am Ende von David\`s Zug benutzt Christophe dann den Looter und schickt eine Vio
 
 Christophe reagiert dann auf das Edict mit dem Looter und versucht, einen Arrogant Wurm ins Spiel zu bringen. Das wird allerdings mit einem Lapse verhindert. 
 
-![](http://www.wizards.com/sideboard/images/euro02/a782.jpg)
+![](https://i.ormos.uk/86/d1/86d1bec59f6bcd6852650ae48ef01cf6afac5f8c19687622552794828d23e30e.jpg)
 
 Christophe opfert dann den anderen Wurm und David greift fuer einen Schaden mit seinem Atog an. In seinem Zug versucht Christophe ein weiteres Mal, den Wurm ins Spiel zu bekommen, aber David benutzt seinen zweiten Lapse. In David\`s Upkeep benutzt Haim ein Fire/Ice, um den Atog zu tappen, obwohl David schon eine Fact or Fictino von oben ziehen muesste, um mit seinem Psychatog genuegend Schaden zu machen. Er zieht allerdings Upheaval nach. Zuerst flashbacked er aber sein Edict und erledigt den Looter. Allerdings hat David seinen Turn ziemlich hastig abgegeben und das achte Land gelegt, dass er fuer Upheaval und Psychatog braucht.
 
@@ -78,7 +78,7 @@ Ausnahmsweise muss David\`s Gegner heute mal einen Mulligan nehmen, erst der sec
 
 Der Franzose beginnt das Spiel dann mit zwei Islands und einem Merfolk Looter, der auch resolved. David hat zwar ein Ghastly Demise, aber noch keine Karten im Friedhof. Christophe benutzt dann den Looter, um einen Roar of the Wurm in den Friedhof zu legen. David countert dann aber seine Aquamoebia und kann so in seiner Runde den Looter mit dem Demise aus dem Weg raeumen. Leider hat er keine direkte Antwort auf den Roar of the Wurm, da er seine beiden Upheavals im Deck nachgezogen hat, die mit vier Laendern im Spiel doch eher sinnlos sind. Christophe spielt dann eine Deep Analysis, anstelle den Wurm zu flashbacken, da er wohl Angst vor einem counter hat, den David\`s Hand allerdings gar nicht bietet. Christophe flashbacked die Analyse und legt einen weiteren Merfolk Looter nach. David zieht einen Counterspell, kann aber gegen den Looter nichts ausrichten. David\`s Atog wird von einem Flametongue beantwortet, den David versucht, mit einem Counterspell zu beschuetzen aber der Franzose hat ein Gainsay und David discarded eins seiner Upheavals und removed seinen gesamten Graveyard vom Spiel und rettet den Atog.
 
-![](http://www.wizards.com/sideboard/images/euro02/a775.jpg)
+![](https://i.ormos.uk/0a/78/0a78266643c34ac169bbc285625f34c22367039617fb45ee6bc0c41899d5ab75.jpg)
 
 In seiner Runde legt er dann ein Land und spielt das zweite Upheaval. Allerdings faengt Christophe jetzt in diesem \`neuen Spiel\` an und David\`s Hand besteht aus sechs Laendern und dem Atog. Der Looter kommt wieder auf Haim\`s Seite ins Spiel und wird auch aktiv. Der folgende Wild Mongrel wird von Memory Lapse eine Runde verhindert, aber David kann sich auch nicht trauen, seinen Atog zu legen, da Christophe ja noch den Flametongue Kavu in der Hand hat.
 
@@ -100,7 +100,7 @@ David nimmt den einen Duress wieder raus. Eine gute Wahl, fast haette er damit e
 
 ### Spiel 4
 
-![](http://www.wizards.com/sideboard/images/euro02/a773.jpg)
+![](https://i.ormos.uk/da/97/da974d7995930b4832b3a3c3dbec7dc12a3c15e62bfd5f213378ffffbb9850a9.jpg)
 
 Erstaunlicherweise kann Christophe seine Starthand halten. Das gilt auch fuer David, der zwar keinen Kartenzieher aber dafuer ein Demise und ein Edict hat.
 

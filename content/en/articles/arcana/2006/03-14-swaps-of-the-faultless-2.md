@@ -86,7 +86,7 @@ But then the final art came in, and the "zombies" had more of an ethereal look t
 
 The flavor text got a quick revision -- "empty forms" substituted for "rotting flesh" -- but was otherwise left alone. That's how [Souls of the Faultless](https://web.archive.org/web/20060314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Souls+of+the+Faultless) came to be the card you know today. 
 
-![Souls of the Faultless](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Souls+of+the+Faultless)
+![Souls of the Faultless](https://i.ormos.uk/b4/44/b444bd081f0be91ee50abddcf0c66db334c2c45f8062dda59c2f75856280edb5.jpg)
 
 Note that the premium foil version of the card has foil "hot spots" over the eyes of the three most prominent ghosts in the art. You'll have to see it for yourself to get the full effect -- noble eyes indeed!
 

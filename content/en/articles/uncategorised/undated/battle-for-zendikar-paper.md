@@ -40,13 +40,13 @@ render_recovery:
 ---
 ## Products
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/EN_BFZ_Magic_Booster_1.png)
+![](https://i.ormos.uk/8c/a7/8ca73e09b1a7cb0d69c0a48bb08ee44fecd72526378ea3b8b2b80ce5af64c7d2.png)
 
 # BOOSTER PACKS
 
 Each booster pack includes 15 cards to add to your collection—and you can expect one of those 15 to be a rare or mythic rare. Some packs even contain a premium foil card!
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/EN_BFZ_Magic_FatPack_2.png)
+![](https://i.ormos.uk/44/6e/446e919c28bbeba2a87025c7750f0b4b4359dfe952f8416c77a863f902ea8457.png)
 
 # FAT PACK
 
@@ -58,7 +58,7 @@ Includes a Player's Guide with pictures of all cards in the set as well as two f
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, two sealed 15-card booster packs, a strategy insert, and a Magic learn-to-play guide.
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/EN_BFZ_Magic_EventDeck.png)
+![](https://i.ormos.uk/33/15/3315f27accab7ca74a3bb7b0bc113f5366e066268c2c9b04320a9e72a0e5c564.png)
 
 # EVENT DECK
 

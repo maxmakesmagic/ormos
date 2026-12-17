@@ -44,7 +44,7 @@ archive_source:
   sha256: bef0554a5ea430c8c6cd6341420ae6d12df561ec7ad16e25d053726a5794cb4a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/774.jpg)
+![](https://i.ormos.uk/2f/f8/2ff885056b5bf92e4bbfd541d687e69f2439d44ca9fd278026d9482c50425042.jpg)
 
 By now, few fans of professional Magic haven't heard of the exploits of current World Champion Jon Finkel. Many fewer would have heard of Michel Gurney, who has attended five Pro Tours, but only has a best finish of Top 96 at Chicago '98. He may be outclassed in terms of Pro Tour records, but today, they have identical match records, and are on equal footing.
 

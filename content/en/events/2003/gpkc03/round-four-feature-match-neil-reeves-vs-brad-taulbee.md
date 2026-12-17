@@ -145,7 +145,7 @@ render_recovery:
   - Wanderguard Sentry
   occurrences: 91
 ---
-![](http://www.wizards.com/sideboard/images/gpkc03/a963.jpg)
+![](https://i.ormos.uk/ad/f7/adf7eca1521fbe3ef6dd67b2f11893154e654c3ba08ffc4d2019168f967ff1d3.jpg)
 
 It’s finally on. The pro players and the winners of the various trials have joined the massed players who have already fought through three rounds.
 
@@ -177,7 +177,7 @@ Brad Taulbee 1 – Neil Reeves 0
 
 ### Game Two
 
-![](http://www.wizards.com/sideboard/images/gpkc03/a965.jpg)
+![](https://i.ormos.uk/23/98/23981472a382969eb9840e717f1176fe8930b53170fd351327f6948f6abba4b0.jpg)
 
 Brad opened game two with Bonesplitter. “Oh, you got one of those too,” Neil said. Neil could only play a Talisman of Progress on turn two, then follow it up with Spikeshot Goblin.
 
@@ -207,7 +207,7 @@ Brad seemed to be frozen on three lands, and Neil continued to keep one of Brad�
 
 Neil looked to slow down Brad a little further when he cast Regress on his Mountain. It didn’t matter to Brad as he sent the Transfixer into the red zone yet again, this time bringing Neil down to eight life.
 
-![](http://www.wizards.com/sideboard/images/gpkc03/a964.jpg)
+![](https://i.ormos.uk/19/bb/19bba8e2a2fd04273e9be03630082e9706131620942a7c2ec4acd710ff584e5d.jpg)
 
 Neil added a Cobalt Golem to his side of the table, then used all of those artifacts on the table to play Thoughtcast for the bargain basement price of one blue mana, almost Ancestral Recall like. The benefits of the Thoughtcast were not immediately known as Neil was unable to play anything else.
 

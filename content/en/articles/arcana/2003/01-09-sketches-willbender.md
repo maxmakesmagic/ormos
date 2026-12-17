@@ -84,4 +84,4 @@ Here is a large version of the final piece. The spell is clearly being deflected
 
 Finally, here is the card as you'll see it at the prerelease.
 
-![Willbender](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Willbender)
+![Willbender](https://i.ormos.uk/f8/6d/f86dea3e9da7ff5b29efe5138d47611fddf14b6991d9a4105643b28542adc1fe.jpg)

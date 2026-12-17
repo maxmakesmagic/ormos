@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Dan Clegg Uncut is a team of three Pro players: Noah Boeken and Alex Witt of the Netherlands and Brock Parker of USA. Boys of Summer is the surprise Belgian package of Mats Clays, Johan Kennes and Marijn Lybaert that stormed to the top of the rankings yesterday.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpams03/a911.jpg)
+![](https://i.ormos.uk/b0/bd/b0bd2efcdca4814cebe04a746a476771ad831b0c2e70841c8b68b894cc470eca.jpg)
 
 The winner here will be virtually guaranteed a place in the top 4.
 
@@ -96,7 +96,7 @@ Boeken continued draw mountains but was able to enchant a [Symbiotic Elf](https:
 
 Clays retaliated by adding both his morphs to the assault on the next turn. Boeken had to play a game of guess the morph. He got the wrong block and a [Snapping Thragg](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Thragg) picked off the [Battering Craghorn](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battering+Craghorn) while a facedown [Woodcloaker](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodcloaker) traded with the Vorine.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpams03/a906.jpg)
+![](https://i.ormos.uk/88/10/8810346b43b3237efac5bcdb6ec06a80befe0e8b4bfae86f34e9152669616b21.jpg)
 
 It hurt but Boeken had to cycle a Tusker in search of a second forest. The extra card didn't help as Boeken tried to think of a way out. He passed the turn and Clays beat him to 5 with the Gourna.
 

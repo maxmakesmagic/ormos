@@ -44,7 +44,7 @@ archive_source:
   sha256: 71a379ad68561c24bb5153999382fdd405cb8750654c6f3ba38e7df64d43117c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/723.jpg)
+![](https://i.ormos.uk/cf/05/cf05abe349e6024765275ab7e4d502186c7049d1e3adf8b2a103462a1d648293.jpg)
 
 Like the veteran juggernaut Kyle Rose, Lawrence Creech lives in Chester, Virginia. The eighteen year old student of Colonial Heights High School has been doing very well for his fledgling Magic career, despite his young age; in only his second Pro Tour, this Top 8 finish is an impressive follow up to his 28th place finish at Pro Tour Chicago.
 
@@ -56,7 +56,7 @@ Maybe, but it takes a little more than a good shuffle to do well in 4 Pro Tour R
 
 "I had a lot of monsters. A lot of big ones - Dromar, Sabertooth Nishoba, that kind of thing. I even was able to get Armored Guardian more than once. I was really excited to get a shot at those creatures. But, I kept trying to get the creatures first. Things like Lancers and Serpents are great."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/691.jpg)
+![](https://i.ormos.uk/b2/2c/b22cc39d59034ca60eb79fb8c61a7c7002d941bc735fb8789531950affb37814.jpg)
 
 Like Kyle Rose, Creech didn't do very much preparation for the event. He only had a few booster drafts of Invasion under his belt, and no Rochester drafts at all. This inexperience didn't seem to bother Creech too much.
 

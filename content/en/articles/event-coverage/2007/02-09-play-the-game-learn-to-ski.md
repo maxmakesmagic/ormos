@@ -48,7 +48,7 @@ The player rewards program started with players getting given free token creatur
 
 After Pro Tour-Honolulu, with the sun, the sea, the sand, and no doubt some other excellent things beginning with an 'S', Geneva is quite different as the luxury stop on tour this year, but for the fact that it also has something excellent beginning with an 'S'… snow. With Wizards of the Coast laying on a ski trip for players and staff the day before the Pro Tour, there was yet another great example of the 'play the game, see the world' idea in action, where 'seeing the world' doesn't necessarily mean looking at cards in a tournament venue. There were a lot of Snow-Covered [Mountain](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s in the Alps, but the only ones I saw don't (as far as I'm aware) tap for mana.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/banner_ski.jpg)
+![](https://i.ormos.uk/01/e7/01e703de73eab78fa1aaca39699a4de4da6c4135c7bc18e03f06a4b9016d31f7.jpg)
 
 This was my first-ever skiing experience. As exciting as this was, it was also pretty terrifying. I heard a lot of horrifying statistics on injuries skiing, and couldn't help but worry that I might find myself in some sort of cast. I went as far as writing a little affirmation note on my hand 'Note to self: Don't Break Leg'. For the first time in my life I took out health insurance, but couldn't help but think that if I broke my leg, having a pile of money wouldn't really help me climb any stairs. 
 
@@ -56,7 +56,7 @@ I just kept reading the note.
 
 Along with quite a lot of the players heading up above the snow line, I was going with the full package of being taught how to ski, starting on the baby slopes, and seeing where that took me - ideally hoping I wouldn't fall off a mountain and end up in Lake Geneva. It was the first time that Paulo Vitor Damo Da Rosa had even *seen* snow. Now, I've thrown the odd snowball, but in this instance I felt just as if I'd been thrown in the deep end as he probably did. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/ski.jpg)*My only advice to follow.*
+![](https://i.ormos.uk/5d/65/5d657c13b4a883f57b6d01d34657327cc04c47db78da11aabccd19c5e39b6d6e.jpg)*My only advice to follow.*
 
 Learning to ski first requires one to learn to walk again. As I don't recall how I learned to walk in the first place, this was a little tricky. Learning to walk up and down slippery hills with sticks attached to one's feet was enough for Randy. He became a drafter. I, on the other hand, am stubborn.
 

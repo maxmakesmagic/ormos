@@ -83,7 +83,7 @@ In addition to the staples like Phoenix Foundation and Your Move Games there wer
 
 Tommi Hovi, the first player to win two Pro Tours, back before anyone had heard of Kai, was playing with Mattias Jorstedt and Raphael Levy. This international team finished just out of the money in 23rd place.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fm11_1.jpg)
+![](https://i.ormos.uk/21/f6/21f61bb2d2e6a7e3da93c4cf2852c33d6387a159ca4a67ce5f3e37d5dc808cca.jpg)
 
 Chris Pikula showed up with another **Magic** dinosaur Igor Frayman. They joined a more current **Magic** player Josh Ravitz as team Max Fischer Players. Despite their lack of experience with the new cards this team was in contention for day 3 right up to the last match of the swiss. They placed eighth overall.
 

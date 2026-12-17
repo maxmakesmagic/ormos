@@ -44,7 +44,7 @@ archive_source:
   sha256: 7b2a85da6132b7ae065212568fc87a6188a0d0eb9856fa6a7f76efb33a8b2908
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a974.jpg)*Vitor Franco*
+![](https://i.ormos.uk/72/fa/72fafe21e122e0e1d042ff796ef71726e2579daffec8c72bfa154f8ba8f59359.jpg)*Vitor Franco*
 
 The first one is Spanish, the second one is Portuguese. Neither of these players is very famous but they have a 1-1 record in common.
 
@@ -56,7 +56,7 @@ Juan, who goes first on Game 1, is running a four-color control deck. Vitor is p
 
 Did I say 'traditional Sligh'? I apparently didn't take one of our two format breakers in account, since Vitor eventually draws his first creature, a Savage Firecat, who gets countered by Juan's Force of Will. At this time he is all tapped and Vitor jumps on the opportunity to play a Price of Progress, which, added to three Barbarian Rings, lets Tavira go down to one.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a975.jpg)*Juan Tavira*
+![](https://i.ormos.uk/96/fd/96fde002514dea667a02110dc5a6784451904219c67dc6b9becb44979e7e08cb.jpg)*Juan Tavira*
 
 In the following turns, a couple of other blasts force him to sacrifice the Gnomes to stay alive. Then Franco plays a Chimeric Idol, and despite his seven lands doesn't attack. He asks if he can pay for the Propaganda before the attack. The answer is no. So he says 'go' twice in a row and loses two turns, in which Finkel comes into play and Dromar's Charm gets top-decked. Seemingly understanding that there's a way to attack, Vitor calls over a judge to ask him how he can possibly do it. The judge comes back after a ten-minutes break and ... gives him the explanation! Even after that, he chooses not to attack. The Price of Progress he just drew is countered by the Charm and Juan seems to be back in the game as he plays a Fact or Fiction, which gives him Counterspell and Force of Will. Vitor suddenly wakes up and decides to attack. On the next turn, he wins the game.
 

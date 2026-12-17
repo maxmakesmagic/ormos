@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm11)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm11)
 
   
 [Shouta Yasooka  
@@ -64,7 +64,7 @@ Martin Juza (Jund)
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/sf1)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/sf1)
 
   
 [Semifinals:  
@@ -78,14 +78,14 @@ Juza, however, was in the tougher spot. He had been on 18 points for the past tw
 
 Damo da Rosa also lost last round, but had been fighting his way back from the middle of the pack all day and was now relying on his menagerie of Zoo creatures to secure his place playing tomorrow
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r12_pv_vs_juza.JPG)  
+![](https://i.ormos.uk/44/0e/440eae772b565b7f12dc303a54244e213d7dfeace86aa6b291fd07f545aa0e9a.jpg)  
 *While the math was tough, the bottom line was clear: win and you're probably in. Lose and you were clearly out.*
 
 ### Game 1
 
 Damo da Rosa didn't waste any time trying to march his way to the Top 4, curving [Kird Ape](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) into [Qasali Pridemage](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage) plus a [Tribal Flames](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames) to put Juza to 8 life before he could even cast a spell. And when Damo da Rosa fired a [Lightning Bolt](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) directly at Juza's dome, even a [Kitchen Finks](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) couldn't save him from a swift and merciless end. [Snapcaster Mage](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) for [Tribal Flames](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames) sealed the deal.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r12_juza.JPG)  
+![](https://i.ormos.uk/cc/5a/cc5aa15c3d8930f83317cdf480245e5ca0a00924779ab3734e1e6627f3003f2c.jpg)  
 *Martin Juza's had luckier days.*
 
 "What a great day," Juza said. He had dropped his last two rounds to fall back to the pack when a win in either of them could have sent him to the Top 4.
@@ -104,7 +104,7 @@ Juza started defending himself with [Tarmogoyf](https://web.archive.org/web/2012
 
 As predicted, [Path to Exile](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) cleared out the [Tarmogoyf](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) while Damo da Rosa's pair of 2/3s took him down to 12 life.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r12_pv.JPG)  
+![](https://i.ormos.uk/e4/fb/e4fb32e153f8595277777ca8d360b4aecfa75a27f332e829cdc50a648da69345.jpg)  
 *Paulo Vitor Damo da Rosa has his eyes on the prize, and a sliver of hope that he can make it in to the Top 4 playoffs.*
 
 [Liliana of the Veil](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil), however, killed the [Loam Lion](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loam+Lion) before dying to [Kird Ape](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) the following turn. Without black mana, Damo da Rosa couldn't flash back [Lingering Souls](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls). Instead, he simply lost his [Kird Ape](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) to a [Terminate](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) and cast a [Steppe Lynx](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx).

@@ -117,7 +117,7 @@ To solve the finisher problem, De Rosa simply shuts the door on their mana base 
 
 Additionally, [Death Cloud](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) gets to play the spell that De Rosa says is the "best card drawing spell in the format" in [Eternal Witness](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featureControl%20De%20Rosa.jpg)
+![](https://i.ormos.uk/77/fb/77fbff86fc619cc97e4046139d5082c9966a2f18a0b06144d50e2f2cde140486.jpg)
 
 *The face of [Death Cloud](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud).*
 

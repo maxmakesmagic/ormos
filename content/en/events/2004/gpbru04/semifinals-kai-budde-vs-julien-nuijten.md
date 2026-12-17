@@ -71,7 +71,7 @@ render_recovery:
   - Disciple of the Vault
   occurrences: 21
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/sf2_1.jpg) This semifinal sees the veteran of the game versus one of it´s youngest stars. This is not your average ´best player of the world versus new guy that nobody knows´ Well, actually it is, but Julien is no slouch. He does repeatedly well in Dutch tournaments and is seen by the Dutch pro scene as their youngest addition and is tipped off by many to win his Nationals this year.
+![](https://i.ormos.uk/60/4a/604a9e611531375cd6d6384d7eac37326504b77ed220cbdb2ee28d8bce30eb8f.jpg) This semifinal sees the veteran of the game versus one of it´s youngest stars. This is not your average ´best player of the world versus new guy that nobody knows´ Well, actually it is, but Julien is no slouch. He does repeatedly well in Dutch tournaments and is seen by the Dutch pro scene as their youngest addition and is tipped off by many to win his Nationals this year.
 
 About Kai… well he just wanted to mention that the German national soccer team is terrible since they couldn´t even beat Iceland in the qualifiers for the European Championship. Oh, and he won some tournaments over the years.
 
@@ -91,7 +91,7 @@ Kai 1 - Julien 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpbru04/sf2_2.jpg)
+![](https://i.ormos.uk/56/6e/566e1f486b4d0cd82b06d61c984e65f3710c5743051f5fa6cfebbd48c6490796.jpg)
 
 In the deciding game of this nailbiter semifinal Julien is faced with yet another tough mulligan, shipping away a removal heavy hand with only one land for a nice Skullclamp fueled package. Kai gets a clamp of his own so the unfairness of this format can now begin. Clamping up his Workers gets Kai to a clamped Frogmite, with a Welding Jar protecting both. Julien clamps his way to a clamped Warchief. With Kai having a full hand it does look dangerous for the youngster, even though he is well on his way to one of his sideboarded Furnace Dragons. Kai in the meantime is looking for a way to deliver the final points of damage, probably with Ravager/Disciple. So the race is on, Furnace Dragon versus Ravager, who´ll draw it first?
 

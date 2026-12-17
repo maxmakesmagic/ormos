@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a600.jpg)
+![](https://i.ormos.uk/92/00/9200bf6d213db6eef1d25e4ef4996e6333e94890420bee8a5129db0ffc5d7a35.jpg)
 
 They weren't supposed to be here, right? I mean, come on, this US Team was the worst ever by far. Sure, Eugene Harvey has been to the top of the Worlds Team mountain, but this team is even less experienced than the Justin Gary-led squad that fell in '97.
 
@@ -79,7 +79,7 @@ The first *Judgment* pack gave Harvey a [Wormfang Drake](https://web.archive.org
 
 The Danes made a bad pick when they gave Laier a [Fledgling Dragon](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Dragon), and allowed [Filth](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filth) to get to Ranks. [Filth](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filth) is insane in the black mirror, and is clearly better than a 2/2 flier.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a601.jpg)
+![](https://i.ormos.uk/44/7f/447f7452e9e3c54906468a412710d01ebf71598b034ffce94b5f48d966691d51.jpg)
 
 Franz ended up with a few [Arcane Teachings](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Teachings)—key to the white/red archetype. The Danes ended up with some real hefty rares by draft's end—[Silver Seraph](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Seraph) for Cleeman and [Thriss, Nantuko Primus](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thriss%2C+Nantuko+Primus) for Laier.
 

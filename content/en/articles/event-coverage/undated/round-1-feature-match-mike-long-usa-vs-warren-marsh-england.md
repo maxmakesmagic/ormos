@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Josh Bennett* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/924.jpg)
+![](https://i.ormos.uk/83/af/83af79aaa02db38c5a74d56388c2ca0d7b1d2cebcfaa64a91c86e97a5fed1505.jpg)
 
 A strange contrast could be seen between the draft decks of Mike Long and Warren Marsh. During registration and construction, Long's G/W/r beatdown deck practically fell out whole. Boasting seven two-power two-drops, five instant creature pumpers, and two Armadillo Cloaks, one might have mistaken it for a Constructed deck. It had that kind of redundancy. Marsh, on the other hand, drafted a deck with the consistency of fruit salad. He had a solid core of red cards, topped by the golden Tsabo Tavoc and Crosis, the Purger, but struggled to find the appropriate blue and black cards to support them. 
 
@@ -49,7 +49,7 @@ That illusion was shattered when Marsh tapped out for Barrin's Spite, targeting 
 
 Long played Nomadic Elf and brought the Weaver again. When Marsh retaliated with the Aggressor, Long blocked with his fresh elf and cast Wax to save it. Marsh was unfazed. He tapped out to cast his dragon. Long had the Explosive Growth to get rid of the problem, but was mana-shy and had to settle for a Kavu Climber and bide his time. That time ran short when Crosis purged his hand for green and left him with nothing. Marsh shored up the ground front with a Kavu Scout. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/926.jpg)
+![](https://i.ormos.uk/a3/ad/a3adc78e13cfd4941a1926d0bc1827340dafde7e8c84c81a236be64076f8ce20.jpg)
 
 Long's position went from bad to worse, first drawing a land and then watching as Marsh cast Traveler's Cloak on his Scout, attacking for lethal damage. 
 

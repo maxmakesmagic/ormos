@@ -63,7 +63,7 @@ Noah Barnett 1 – Steven Gutierrez 0
 Game 2  
  The sideboarding started immediately after Steven packed up his cards following Game 1. Sideboarding on his side appeared to be a pre-made decision. Mono-black has been all over Nationals, and Steven seems to have made his sideboarding decisions before this event even began.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a869.jpg)
+![](https://i.ormos.uk/be/3f/be3f2fa721f7fa4730e5dcc1ea3ab00ad39616a2546088c6a62eb8783aa7bf77.jpg)
 
 Steven pulled [Mirari](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) and [Compulsion](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion) out of his deck, adding in two copies of [Chastise](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chastise).
 
@@ -83,7 +83,7 @@ Following combat, Noah cast [Cabal Therapy](https://web.archive.org/web/20030628
 
 Noah adds a [Graveborn Muse](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse) to the table, and things appeared to be going his way. An [Oversold Cemetery](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversold+Cemetery) is also added to the table, but it was useless at this point. The real problem for Steven was that Noah was drawing two cards a turn from the Muse and then getting another one from his draw step. When Wake gets outdrawn by mono-black, it tends to lose.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a870.jpg)
+![](https://i.ormos.uk/93/d1/93d19ee4749913216b10ef72f99e7161cbbce22b6bf4cef480bff1cd832b3962.jpg)
 
 "[Cabal Therapy](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)," Noah announced. It was greeted with a [Counterspell](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) from Steven though. "Sacrifice him," Noah announces, holding his [Withered Wretch](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withered+Wretch) in the air. "I'll name [Chastise](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chastise)," he finished.
 

@@ -279,7 +279,7 @@ render_recovery:
 ---
 ### ・OPEN予選からの快挙！
 
-![](https://www.wizards.com/sideboard/images/natjp03/a958.jpg)最初にベスト8を確定させたプレイヤーが出たとき、会場内でその名を知るものはほとんどいなかった。
+![](https://i.ormos.uk/c9/72/c9726ad12a9223437dd139301245ccdab4c86b09f6bdd455390e0d7a7c79662c.jpg)最初にベスト8を確定させたプレイヤーが出たとき、会場内でその名を知るものはほとんどいなかった。
 
 「ヤマモトヨウヘイ」
 

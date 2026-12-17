@@ -149,7 +149,7 @@ render_recovery:
   - Brainstorm
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a859.jpg)　ここまで順調に勝ち進んできた Alexander Witt と Jens Thorne 。  
+![](https://i.ormos.uk/c3/aa/c3aaa24eac2266673981fb00b2505c9dc2a8665ce72334b0f640053882edcf15.jpg)　ここまで順調に勝ち進んできた Alexander Witt と Jens Thorne 。  
  　  
  　既に 7000 USD を確定させた 2 人は更なる名誉と賞金を追い求めてこの準々決勝に  
  望む事となる。
@@ -181,7 +181,7 @@ Witt 1 - 0 Thoren
 　先手の Thoren は 2 ターン目に《火薬樽》をセット。  
  　これを Witt に対する抑制力とし、攻めにくい Witt を横目に《直観/Intuition》からの《蓄積した知識/Accumulated Knowledge》へと繋ぎ、アドバンテージに差をつけていく。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a862.jpg)　サイドボードでコンボパーツを全て抜き、《変異種/Morphling》で勝負をつけるモードに変更した Thoren 。  
+![](https://i.ormos.uk/0b/c3/0bc30fd4c0110e88f7dafbf4296a36249e6835529140bd02b280dccb8a6678d9.jpg)　サイドボードでコンボパーツを全て抜き、《変異種/Morphling》で勝負をつけるモードに変更した Thoren 。  
  　この既に基本かもしれない奇襲サイドだが、これは今回の試合では確実に効いている。  
  　まずは Witt が並べるクリーチャーを《火薬樽》で流し、返すターンに《浄化の印章/Seal of Cleansing》を軽々スルー。
 
@@ -205,7 +205,7 @@ Game 3
 
 　カウンター合戦が終わり、無事に《浄化の印章》を通す事の出来た Witt は、この後に《手練/Sleight of Hand》を使って Witt は大きくなった《ドライアド》で Thoren に 3 点のダメージを与える。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a860.jpg)　どうやら Thoren の不安が的中してしまったらしい。  
+![](https://i.ormos.uk/ad/cd/adcdd4636a2c6c78ce781446bca55f0e5fe0699eca0d30004eb45a3c80745946.jpg)　どうやら Thoren の不安が的中してしまったらしい。  
  　その後に《渦巻く知識/Brainstorm》、《手練》と撃ち、次は 5 点で《ドライアド》が殴ってくる。  
  　その様を眺めながらこの状況を打開するカードを考えてみるが、次のターンに《火薬樽》を引き、それが通った上で、これ以上《ドライアド》が育たなければ勝ち目はある、等の夢を見なければ行けない状況。
 

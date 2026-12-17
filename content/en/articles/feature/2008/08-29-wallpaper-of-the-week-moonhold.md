@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Mike Dringenberg's **[Moonhold](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonhold)** from the *Eventide* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1666_pic1_en.jpg)
+![](https://i.ormos.uk/95/11/95113e9283dc2bafc37d8fcfdd61cb198a8515d84097c945ff60b4e2fb0eb96a.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Moonhold_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Moonhold_1024x768.jpg)  

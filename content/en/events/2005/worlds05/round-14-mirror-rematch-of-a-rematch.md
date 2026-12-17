@@ -257,7 +257,7 @@ Katsuhiro Mori and Tomohiro Kaji are tearing up this tournament. At 13-1 and 12-
 
 *\[Warning: This feature match report includes lengthy descriptions of a match between two decks with very few win conditions, many counterspells, Sensei's Divining Tops, and Wrath of Gods. Continue at your own risk.\]*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm14_mori.jpg"><br><i>Mori had Kaji's number at Worlds.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/25/4a/254a7de668f18f4c2132095cd9733aeb1b9a6b72a712d8429e233b4fb1093df8.jpg"><br><i>Mori had Kaji's number at Worlds.</i></td></tr></tbody></table>
 
 ### Game 1
 
@@ -293,7 +293,7 @@ Kaji contemplated sided in his Katakis to go for some early beatdown, but eventu
 
 Mori took full advantage of playing first and resolved a turn-two Scepter imprinting Counterspell. Kaji had a land and Scepter but no good imprint targets and had to pass the turn back. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm14_kajimori.jpg"><br><i>Mirror, mirror…hey look, a counterspell!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6c/86/6c8659af781e722cffae9fcf3ca157d29f6cf83fcf63b3530103422a84582e53.jpg"><br><i>Mirror, mirror…hey look, a counterspell!</i></td></tr></tbody></table>
 
 They each headed straight to five lands. On end step, Kaji kicked up Orim's Chant and Mori hit it with Counterspell. Kaji then tried Thirst of Knowledge and Mori let it resolve, perhaps not wanting to tap out. Or perhaps he had no countermagic, because Kaji untapped and resolved a Scepter imprinting Fire/Ice.
 
@@ -305,7 +305,7 @@ Kaji's next play was obvious: Isochron Scepter imprinting Counterspell. He used 
 
 You can't imagine how fun this match was to watch. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm14_kaji.jpg"><br><i>Hey Paul, watch the match!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/40/59/40598feff929b3027db008ae729ad879fc89e847631244838d8a7bf8150f7ce7.jpg"><br><i>Hey Paul, watch the match!</i></td></tr></tbody></table>
 
 Anyway, there was some more Fact or Fictioning, and Mori cycled Slice and Dice to kill the soldier and stay above 10 life. He clearly had other problems though, as evidenced by the round timer slowly ticking away and his dwindling library. 
 

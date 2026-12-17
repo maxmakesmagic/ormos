@@ -44,7 +44,7 @@ archive_source:
   sha256: 1327b3946a504717920fa9b9de5fa5c368f9352d297034f0e80baf9395d34622
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm6_1.jpg)
+![](https://i.ormos.uk/04/8c/048c4af4c51034789e6b13d9d5a687a28d4041b024624131da46da3e89f0a03d.jpg)
 
 Think fast, what was the last Limited Pro Tour to feature an American player in the finals?
 
@@ -91,7 +91,7 @@ The top of Levy's deck rewarded him with an artifact and he was able to kill the
 
 ### Game 2
 
-![Wizard Replica](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wizard+Replica)
+![Wizard Replica](https://i.ormos.uk/de/74/de74de1cffd26288bc2d9c82e30a3a34fa02899b79f9145ea95250a998bb82fb.jpg)
 
 Rather than bolster Levy's confidence, the win just seemed to highten his anxiety. "I have won every single Game 1 so far..."
 
@@ -115,7 +115,7 @@ Levy untapped and plopped freshly drawn Bopnesplitter into play, "How lucky!" He
 
 Jelger assured him, "You are."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm6_2.jpg)
+![](https://i.ormos.uk/87/b9/87b948510b4af0758436e09f81e4ba0f6c9aefddb97aed9154134e21449f71f3.jpg)
 
 "Sure I am. If I am lucky this will be a good card."
 

@@ -122,7 +122,7 @@ With Katsuhiro opening the first pack, the first bombs on the table went to the 
 
 In those first picks, the general tendency of the draft already showed: The Japanese drafters would get better opens than the Dutch, but there were some interesting picks along the way to their final decks. Early on, Julien picked Sudden Shock over Empty the Warrens, because he was looking to be red-white and the Goblin generator is not at its best in that archetype - but that enabled the blue-red Katsuhiro to get that Warren and two more along the way.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/T3_JPN_Draft.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hidenori Katayama, Katsuhiro Mori, and Shouhei Yamamoto draft tightly and skillfully.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f5/3c/f53c32fd7c2ddb4cb499a2b2e437f1bd72f9881cd81366904d514ac892df0665.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hidenori Katayama, Katsuhiro Mori, and Shouhei Yamamoto draft tightly and skillfully.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Shouhei also got lucky and opened Spectral Force, gladly claiming it. Even when Kamiel opened well, the Japanese still got their share. Strangling Soot put Kamiel on possible black (which he accepted). But even when Robert opened a welcome Sporesower Thallid, the next three picks went to the Japanese: Dark Withering to Hidenori, Orgg to Katsuhiro, and Vesuvan Shapeshifter to Shouhei. Why Katsuhiro did not take the Shapeshifter for his blue-red deck instead of passing it to Shouhei, who had no blue cards at all, remained a mystery.
 
@@ -134,7 +134,7 @@ The next round of packs fell out better for the Netherlands team. When Hidenori 
 
 Both sides got yet more presents in the draft: Julien ended up with two Phthisis and two Conflagrates. Katsuhiro got a total of three Empty the Warrens. Katayama was happy about four Corpulent Corpses in his final deck. And even though Kamiel got a Sol'Kanar the Swamp King and Julien a Pardic Dragon, the card quality was higher on the Japanese side. Katsuhiro had a pack where he opened his second Errant Ephemeron and shipped Verdant Embrace to Hidenori, and also opened Magus of the Scroll.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/T3_NLD_Draft.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Julien Nuijten, Kamiel Cornellisen, and Robert van Medevoort concetrate intently on their picks.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/14/e6/14e6fb4e36086106b9ba1c3d5c2d326880610ca9a00eeea496bb702cb48e2374.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Julien Nuijten, Kamiel Cornellisen, and Robert van Medevoort concetrate intently on their picks.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 One interesting pack was pack 14, close to the end of the draft, where Shouhei (passing to Julien on his left) opened Firemaw Kavu, Mystic Enforcer, Phthisis, Merfolk Looter and Saffi Eriksdotter. The Japanese player took the Firemaw Kavu that would certainly not make his deck to prevent it from getting to the other team, nicely illustrating that sometimes you have to sacrifice a pick to save the day. Julien got his second Phthisis, Kamiel took the Looter and Robert with his green-white deck welcomed the Mystic Enforcer.
 
@@ -152,7 +152,7 @@ Seat A: Hidenori Katayama vs. Julien Nuijten
 
 The draft did go better for the Japanese team than for the Dutch players, and the first few turns of their matches confirmed that. Hidenori's Corpulent Corpses served him well, and two of them put pressure on a mana-screwed Julien Nuijten, who was stuck with two Swamps when the first Corpse came into play.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/T3_JPN_NLD.jpg">&#10;      </div>&#10;      <div>&#10;        <i>An intense match unfolds.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/79/fe/79fefa97fb63927437e2e74d55b02e9a97b8d2cf54640d9363aacba658b44d2a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>An intense match unfolds.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Katsuhiro did similarly well, putting eight Goblins into play with Empty the Warrens. The short suspend wait on Keldon Halberdiers and Rift Bolt provided the necessary energy. But Kamiel had anticipated this and built his deck accordingly, having Subterranean Shambler to stave off the Goblin beatings.
 
@@ -165,7 +165,7 @@ Hidenori Katayama 1 - 0 Julien Nuijten
 
 Hidenori held a hand that contained both of his land destruction spells against Julien. The hand had merely one Swamp, but his offense would be that very Swamp into *double* Corpulent Corpse - again. Julien suspended an early Phthisis against that, and this time his mana gave him the red he'd needed for his removal, with added Mindstab suspense.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/T3_Mori.jpg">&#10;      </div>&#10;      <div>&#10;        <i>As Team Captain and reigning World Champion, Katsuhiro Mori guides his team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ad/49/ad4955517af8ddd607998323547b7c590ba1252643aa329da485459a2e61fe4f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>As Team Captain and reigning World Champion, Katsuhiro Mori guides his team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Katsuhiro, as the center player, aided Shouhei in his decision to keep the hand of six and suspended first an Errant Ephemeron, then a Deep-Sea Kraken. With a hand of Rift Bolt, Cancel and Teferi, his game against Kamiel seemed all but over. I got a glimpse at Kamiel's five cards, and they were nothing more than Subterranean Shambler and Sol'Kanar the Swamp King. That could just not be enough against Katsuhiro's gas.
 
@@ -178,7 +178,7 @@ Hidenori Katayama 1 - 1 Julien Nuijten
 
 The decider between Julien and Hidenori started off with yet another suspend battle: Corpulent Corpse on the Japanese side, and Phthisis on the Dutch side. Kamiel looked over from the middle seat. The Dutch champion's face was flushed; he had just had six minutes' time with the table judge over the question if Katsuhiro had blocked with the Teferi he had plunked down during combat. Katsuhiro had moved the Teferi into the red zone as if to block the attacking Skulking Knight, but had pulled the card back before releasing it from the touch of his hand. The ruling was "no block," but Kamiel clearly didn't like that.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/T3_Cornellisen.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Five-time Pro Tour Top 8er (and one-time Pro Tour Champion) Kamiel Cornellisen leads an impressive team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/55/c2/55c245b4b300518e5b2e6890d9ca26b0f181e045885b6453d3188997a01fe6f1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Five-time Pro Tour Top 8er (and one-time Pro Tour Champion) Kamiel Cornellisen leads an impressive team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Julien had also called a judge, indicating two accidentally marked cards in Hidenori's deck. The judge replaced these two with proxies and play resumed. Kamiel (on 16 life) had gotten Katsuhiro down to six and a lethal attack on the board. Katsuhiro flashed out a Viscerid Deepwalker that threw itself in the way of the attack and prolonged his death for another turn.
 

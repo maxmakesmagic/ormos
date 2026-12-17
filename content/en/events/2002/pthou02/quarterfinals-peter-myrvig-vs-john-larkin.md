@@ -92,7 +92,7 @@ render_recovery:
   - Squirrel
   occurrences: 89
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a383.jpg)
+![](https://i.ormos.uk/a0/0a/a00a2e16ee958c573319215d4cbbad944417398328124e6dd66eb5ad3c4aea99.jpg)
 
 It's the vet versus the newcomer in this battle between two Europeans. Ireland's John Larkin is making his third Top 8 appearance, whereas Denmark's Peter Myrvig is having his best Pro tournament ever.
 
@@ -128,7 +128,7 @@ The only land Larkin's four card hand had was Volrath's Stronghold, and he never
 
 Larkin 1 – Myrvig 2
 
-![](http://www.wizards.com/sideboard/images/pthou02/a381.jpg)Further sideboarding ensued.  
+![](https://i.ormos.uk/98/9d/989deeb3a37052d0793940d04b999e627894aaa6a27ec96997799fd195f0df5f.jpg)Further sideboarding ensued.  
  Larkin in: Careful Study. Out: Volrath's Stronghold.  
  Myrvig in: 4 Memory Lapse. Out: 2 Gainsay, 2 Engineered Plague.
 

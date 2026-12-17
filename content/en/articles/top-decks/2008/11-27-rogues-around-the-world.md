@@ -275,7 +275,7 @@ For the most part, the true control decks are vulnerable to planeswalkers; these
 
  
 
-<table><tbody><tr><td>&#10;							<div>&#10;								<div><img alt="Garruk Wildspeaker" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Garruk+Wildspeaker"></div>&#10;							</div>&#10;						</td>&#10;						<td>&#10;							<div>&#10;								<div><img alt="Hallowed Burial" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hallowed+Burial"></div>&#10;							</div>&#10;						</td>&#10;					</tr></tbody></table>
+<table><tbody><tr><td>&#10;							<div>&#10;								<div><img alt="Garruk Wildspeaker" src="https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg"></div>&#10;							</div>&#10;						</td>&#10;						<td>&#10;							<div>&#10;								<div><img alt="Hallowed Burial" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hallowed+Burial"></div>&#10;							</div>&#10;						</td>&#10;					</tr></tbody></table>
 
 Nathan's deck ran not just [Wrath of God](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) but [Hallowed Burial](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Burial), [Naya Charm](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naya+Charm), and even [Oblivion Ring](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) (which can kayo other people's planeswalkers). So the forward-moving parts of this deck are all about planeswalker offense; the balance is creature defense.
 
@@ -840,7 +840,7 @@ Being both green and white, creatures like [Rhox War Monk](https://web.archive.o
 
  
 
-<table><tbody><tr><td>&#10;							<div>&#10;								<div><img alt="Stoic Angel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stoic+Angel"></div>&#10;							</div>&#10;						</td>&#10;						<td>&#10;							<div>&#10;								<div><img alt="Wilt-Leaf Liege" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wilt-Leaf+Liege"></div>&#10;							</div>&#10;						</td>&#10;					</tr></tbody></table>
+<table><tbody><tr><td>&#10;							<div>&#10;								<div><img alt="Stoic Angel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stoic+Angel"></div>&#10;							</div>&#10;						</td>&#10;						<td>&#10;							<div>&#10;								<div><img alt="Wilt-Leaf Liege" src="https://i.ormos.uk/71/86/718634ab8f7f56d125876fba01366e09787e1c0187c19534b143633042120768.jpg"></div>&#10;							</div>&#10;						</td>&#10;					</tr></tbody></table>
 
 [Wilt-Leaf Liege](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege) is also very powerful against the card we have been fixated on from a strategic standpoint for the majority of our Standard discussions, [Cruel Ultimatum](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum). Can you imagine the horror a Five-Color Control player would experience if you sacrificed, say, a [Kitchen Finks](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) and discarded one—or more—[Wilt-Leaf Liege](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege)s?
 

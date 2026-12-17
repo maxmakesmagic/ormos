@@ -86,7 +86,7 @@ Eric Froelich designed an Extended version of [Battle of Wits](https://web.archi
 
 Eric did emerge from the tournament with an invite but he would be playing short-stacked since he could not scrape together a third copy of the deck. At 4:30 a.m., he was just far too bleary to possibly make the translation from Standard to Extended and instead was handed a deck by one of his many friends in attendance - Balancing Tings. One small problem though…Eric has no idea how the deck works.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/blog_bennett.jpg)*Hey Geordie! Guess who couldn't find the fourth Genju?*
+![](https://i.ormos.uk/df/7d/df7dee1ae4cb3796362e8cdf77765b3cf481b11f2bff7fcfa84313a64f17226d.jpg)*Hey Geordie! Guess who couldn't find the fourth Genju?*
 
 I wish I could tell you that in a Josh "David" Bennett vs. Patrick "PTQ Goliath" Sullivan footrace to the finish that OMC won the slot, but it would be foolish to bet against Patrick when there is a blue envelope to be won. Patrick played - sit down now, I don't want to surprise anyone - a mono-red deck that was designed to punish the mana-hungry control decks from Champs. The most interesting additions to his red army were [Frenzied Goblin](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Goblin) and [Boros Guildmage](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage). Hmmm…I wonder what deck Patrick will playing in the PT?
 
@@ -104,7 +104,7 @@ Just following up on some of the players mentioned in the preview article…
 
 Mike Flores was going to play blue-green threshold right up until the last minute but audibled into black-white Gladiator control. He won his first round against [Dragonstorm](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) and headed over to the feature match area in Round Two to scuffle with the king of threshold, Raphael Levy. Two early [Hypnotic Specter](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter)s were shredding Mike's hands when I turned away from Game 1 to pay some attention to the rest of the impressive Feature Match area roster.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/blog_floresfm.jpg)*Coverage regular Mike Flores made an appearance in the feature match pit as a player.*
+![](https://i.ormos.uk/95/6a/956aad87057160f2be58f89cf1daf83225cf0be3a02d0542ecbcb10d604112c1.jpg)*Coverage regular Mike Flores made an appearance in the feature match pit as a player.*
 
 Gabe Walls peered over his 250-card deck at Eugene Harvey, who worked with Mike in preparing for this event. Eugene was running the BobFinity list - or TGA for The Great Affinity. The deck incorporates [Dark Confidant](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), Erayo, and cheap hand destruction spells. It plays more like a black-blue aggro list than a traditional affinity build and it is more resilient against artifact hate that other builds.
 
@@ -802,13 +802,13 @@ Sorry this took so long, but that's what happens in formats with [Battle of Wits
 *by Brian David-Marshall*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/blog_nassif.jpg)*The Player of the Year was on the verge of Day One elimination.*
+![](https://i.ormos.uk/5a/12/5a121722302397e171812f9d2d751d8a5cff07b7962eca1429b3977d7a75dceb.jpg)*The Player of the Year was on the verge of Day One elimination.*
 
 There was plenty of star power illuminating the bubble matches in the last round of Day One. Everyone was looking for the necessary five wins in order to advance, although technically speaking they needed 15 points so it was possible to go undefeated with four wins and three draws. Frank Karsten and Kai Ikeda presumably ID'd in the last round to achieve their undefeated 15-point records.
 
 Gabriel Nassif, Masashi Oiso, Adam Chambers, Craig Krempels, Carlos Romao, Tomohiro Kaji, Jose Barbero, Murray Evans, Pierre Canali, Paul Rietzl, and Dave Williams were just a few of the former Pro Tour winners, multiple Pro Tour Top 8ers, Player Card personalities, National Champions, World Champions and WSOP finalists who were scrabbling for their Day Two lives in Round 8 against less illustrious -- but no doubt up-and-coming -- competition. Nassif, Oiso, Chambers, Krempels, Romao, Kaji, Barbero, and Williams were all successful in their efforts.
 
-![Orim's Chant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orim%27s+Chant)
+![Orim's Chant](https://i.ormos.uk/39/df/39df0b1948489c7bf790d2bce95c6278317e33fc8bc907756c27874ee9852bd5.jpg)
 
 One of the more interesting bubble matches was between Akira Asahara and Neil Reeves. Asahara was playing Balancing Tings as designed by Masashi Oiso. Reeves had beaten Oiso earlier in day with his [Dredge](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge)-a-Tog list, largely on a read of an Oiso bluff. Oiso had tried to [Orim's Chant](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orim%27s+Chant) Reeves in order to bait a counterspell. Reeves felt that Oiso had "the stone cold nothing" and he saved his hard counter for later in the match.
 

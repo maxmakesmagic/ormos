@@ -116,7 +116,7 @@ render_recovery:
   - Wrath of God
   occurrences: 127
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a941.jpg)
+![](https://i.ormos.uk/65/96/6596505ecab4fff0b3b25cb7ed0e01554c2d3e604e2e0d3e291b0b329aa4a875.jpg)
 
 Your Move Games' Dave Humpherys is in the middle of a literal "Around the World in 80 Days" excursion. Having just received his doctorate in biology from MIT, Humpherys is now enjoying a little R&R, and has been to the British Isles, Tunisia, Scandinavia, and Southeast Asia, among other places, and is spending a week here in Australia before continuing on to New Zealand, Hawaii, and Alaska.
 
@@ -136,7 +136,7 @@ Nitter Persecuted, but Hump found a Memory Lapse with his Opt. "How lucky!" shou
 
 Humpherys countered Burning Wish and revealed a hand of all land when Nitter Recouped his Persecute. The door was open for Nitter to deliver the killing blow—Haunting Echoes—but he didn't have it in his hand. Instead he was holding two Vindicates and a Gerrard's Verdict that he couldn't cast due to a lack of white mana.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a943.jpg)
+![](https://i.ormos.uk/9e/ac/9eacfad89d61891373253d39dc4caf40e5ff880b8d2b665178f3049b54ac37e1.jpg)
 
 Humpherys flashed back his Deep Analysis and drew another. He refilled his hand and was ready with a Counterspell when Nitter finally drew the Echoes. Humpherys wished for his sideboarded Fact or Fiction and cast it, then cast another, and soon had the perfect hand. He threw out a Nightscape Familiar and a Psychatog and let the both die to Chainer's Edicts before wishing for a Mana Short to basically Time Walk on Nitter's next turn. Nitter asked if Humpherys had another 'Tog and a Circular Logic, and Humpherys showed him the goods. Nitter scooped.
 
@@ -152,7 +152,7 @@ Humpherys stopped at two land and frowned when his Nightscape Familiar was kille
 
 Nitter resolved two Wishes, then two Addles, then a Recoup and two more Addles. Humpherys was way behind. But regardless of how much card advantage Nitter could generate, his only way to win was by decking augmented with Haunting Echoes, an unrealistic goal in a sixty-minute round against the methodical Humpherys.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a942.jpg)
+![](https://i.ormos.uk/5f/4a/5f4a2af1ab41cab3ed5fb33e97a5cb625dbf4616a5a7a58fff115f61bcb1145b.jpg)
 
 Humpherys managed to resolve a pair of his own Wishes, one to Recoil the Mirari and another to Coffin Purge a Recoup target. He was making life difficult for Nitter. But then Nitter Duressed Humpherys, found no counters, and cast Haunting Echoes, fully expecting Humpherys to scoop. But Humpherys looked at all his options, and tapped his last mana to flashback Coffin Purge on his own Psychatog, forcing Nitter to leave the other three in his deck. Nitter's eyes bugged out of his head and he muttered to himself in Norwegian. He cast his other Mirari and bore down, trying to finish Humpherys off.
 

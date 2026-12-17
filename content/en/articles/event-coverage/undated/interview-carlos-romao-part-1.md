@@ -83,7 +83,7 @@ render_recovery:
 
 When you think of the term "**Magic** World Champion", dominance comes to mind. True superstars such as Kai Budde and Jon Finkel highlighted their legendary careers by winning the one tournament that confirmed them as the best in the world. This isn't surprising, since the format lends itself to skill more than any other tournament. With eighteen rounds and three different formats, there is a lot more room for losses to mana screw and bad matchups than at your usual Pro Tour. As a result, the Top 8 is usually filled with plenty of veterans, battling among each other for the game's biggest honor. 
 
-![](http://www.wizards.com/sideboard/images/worlds02/507.jpg)
+![](https://i.ormos.uk/ab/e4/abe4ab13e7c0b2bca6747b5dd2d37dad9f2cf64585a68de9bcd4610430b78633.jpg)
 
 This year in Sydney, however, things were much different. Carlos Romao, who had a fair share of success with a Latin American Championships Top 4 and a Grand Prix Championship under his belt, shocked the world by taking the World Championship trophy to Brazil. Argentinean player Diego Ostrovich made Top 4 in the same tournament, placing South America on the map. Suddenly, an area that was never considered much of a threat showed the world they were not to be taken lightly. Yet, in the aftermath of Sydney, many issues remain up in the air. Was this tournament a fluke, or will Latin America and Carlos Romao continue to have success? How has the economic situation within Latin America affected the **Magic** community? I sat down with Carlos at Pro Tour-Boston, and fellow Brazilian player and teammate Victor Galimbertti served as a translator for some questions. He also added some thoughts to the interview, providing a second perspective on the state of Latin American **Magic**.
 
@@ -185,7 +185,7 @@ Galimbertti: I think we would, but after the Championships, not before.
 
 **Sideboard:** What is **Magic** like in Brazil?
 
-![](http://www.wizards.com/sideboard/images/worlds02/518.jpg)
+![](https://i.ormos.uk/1e/04/1e04464b4f18c5af1e79a1ec175dd171d0d02a740162407e2272d82ec240f48c.jpg)
 
 **Romao:** The players are serious about the game, but they have other priorities. They have to study or work, and do a lot of other things. So, **Magic** starts to be a hobby. Life being harder there means you have less time to play **Magic**. I can focus on **Magic** now because I have the time. I won the World Championship so now I have money to travel. Money is a problem for **Magic** players in Brazil, because it's very expensive to travel to America or Europe for a Pro Tour. Players don't work too hard to qualify because they're going to have to spend lots of money to go, so they're not as excited about it.
 
@@ -201,7 +201,7 @@ Galimbertti: I think we would, but after the Championships, not before.
 
 **Romao:** No, I think it's a problem for the country. If the country grows, more **Magic** players will arrive. Before Grand Prix, you see people playing a lot more, because it costs very little money to play, and there's a good prize. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds02/544.jpg"><br><i>Ostrovich vs. Romao</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cb/95/cb958badc98208b4c7556a4dba63c572ff9f256e48934faaf1dc73ece7e0410d.jpg"><br><i>Ostrovich vs. Romao</i></td></tr></tbody></table>
 
 **Sideboard:** Latin America is an area that wasn't really on the map for **Magic** until you won Worlds, and Diego Ostrovich placed in the Top 4. Aside from being a personal victory, you must be very proud to have elevated Brazil and Latin America at the same time.
 

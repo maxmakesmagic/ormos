@@ -69,7 +69,7 @@ render_recovery:
 ---
 ### February 9-11, 2007: Mike Hron Wins Pro Tour–Geneva 2007
 
-![Mike Hron, winner of Pro Tour–Geneva](http://wizards.com/sideboard/images/ptgen07/F_Trophy_Hron.jpg "Mike Hron, winner of Pro Tour–Geneva")
+![Mike Hron, winner of Pro Tour–Geneva](https://i.ormos.uk/65/da/65dac9cddac436d754a5d9713e1dcddc5b89d3d5f80c962bba0e3e562926f56a.jpg "Mike Hron, winner of Pro Tour–Geneva")
 
 It had been over six years since an American had won a Limited Pro Tour. But Wisconsin's Mike Hron turned that around with his virtuoso performance in *Time Spiral* Booster Draft.
 

@@ -132,7 +132,7 @@ As [Sam Black said in a (premium) article yesterday](http://www.starcitygames.co
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vizier+of+Remedies)](https://web.archive.org/web/20170525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Druid)](https://web.archive.org/web/20170525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)
+[![](https://i.ormos.uk/51/50/51504193dfd85615743abda88d8e719e8711757b984f310f43e52fc249572d2c.jpg)](https://web.archive.org/web/20170525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)
 
 Persist combos have long been a part of Modern. First [Kitchen Finks](https://web.archive.org/web/20170525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)/[Murderous Redcap](https://web.archive.org/web/20170525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) and [Viscera Seer](https://web.archive.org/web/20170525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Seer) combined with [Melira, Sylvok Outcast](https://web.archive.org/web/20170525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast). Then [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20170525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+Kin-Tree+Spirit) arrived and replaced some number of Melira. But now they've both been overshadowed by the Vizier, who does the same thing those two do in the combo while also adding another infinite mana combo alongside it.
 

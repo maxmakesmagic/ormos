@@ -833,7 +833,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/protour/images/reg_lg.jpg)
+![](https://i.ormos.uk/06/a7/06a776874263f40e547274abdb9df5d7c81a6877a1c39f11f005a0b36f3cc9a4.jpg)
 
 Last weekend, North American players took the first steps on what has become known as the Road to Worlds. All across the U.S. and Canada – and even as far off as South Korea – players vied for invites to U.S. and Canadian National Championships. The format for Regionals was post-*Dissension* Standard, which made these events the first Constructed tournaments featuring the ultimate expansion in the *Ravnica* block. 
 
@@ -1137,7 +1137,7 @@ Thanks again to Joe, Albert and Conrad for sharing their Regionals experiences. 
 
 ### No One Puts Olivier in The Corner
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/fm8_oruel.jpg"><br><i>Ask and he'll answer.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e5/c0/e5c025db6bcb3ac90d39346221508b7974290ee173a24daee25b745c9c6b2bb4.jpg"><br><i>Ask and he'll answer.</i></td></tr></tbody></table>
 
 Olivier Ruel is coming out of his corner to [answer your questions](/en/articles/askthepro/2006/06-01-ask-the-pro-june). Some of you may have seen Olivier's Corner, which was a feature on the European version of the site leading up to Pro Tour-Prague. His column is morphing into a new feature where readers ask questions for him to answer from a Pro perspective – and really, there are not many better Pros to be fielding questions for an "Ask the Pro" feature than Mr. Road Warrior.
 

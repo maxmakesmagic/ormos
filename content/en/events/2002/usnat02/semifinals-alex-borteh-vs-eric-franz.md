@@ -53,7 +53,7 @@ archive_source:
   sha256: 82085936cfc2e8fc7c211484874cbc9daa3e1cc7d7621c8981bd3c3f4d65c3a3
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a712.jpg)
+![](https://i.ormos.uk/91/1d/911de4bbeca149fb0a8cc65a3373eb7b385c1a2417ed31b9599c0b1b80795beb.jpg)
 
 Ohio's Alex Borteh missed out on being on the National team last year, and he doesn't want it to happen again. His opponent, Oregon's Eric Franz, is a newcomer to the big tourney scene, and wouldn't mind making a name for himself at US Nationals, a la Justin Gary, Matt Linde, and Eugene Harvey.
 
@@ -110,7 +110,7 @@ Franz 2 – Borteh 1
 
 ### Game 4
 
-![](http://www.wizards.com/sideboard/images/usnat02/a714.jpg)
+![](https://i.ormos.uk/11/0e/110e308f90109ad7e76a50e2002b1b1034f4fb8431b33c42c6915a60b4e9d876.jpg)
 
 Borteh ripped the Nightscape Familiar with his first draw and played it right away to start game 4. Franz was again strapped for black mana, stuck with two Islands.
 

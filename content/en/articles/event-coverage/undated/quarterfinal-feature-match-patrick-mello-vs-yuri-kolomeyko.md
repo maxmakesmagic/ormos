@@ -37,7 +37,7 @@ archive_source:
   sha256: f7f27c06851868992c1d54c50fd30e1b1d60a7b6bd56ed44577d055affb44f7c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/494.jpg)*Patrick Mello vs. Yuri Kolomeyko*
+![](https://i.ormos.uk/0b/db/0bdbfef773c063b7e38281e0ad98f6bfb054a82c4aabb9d6ad5f5dd4cdb328f2.jpg)*Patrick Mello vs. Yuri Kolomeyko*
 
 **Game 1**
 
@@ -55,7 +55,7 @@ Mello boarded out a Chromatic Sphere for an extra Singe, expecting to see a lot 
 
 Both players kept their hand in the second game once again. Kolomeyko had a first turn creature play this time, casting a Stormscape Apprentice. Mello played a Rage Weaver, prompting Kolomeyko to begin using his tapper. Caldera Kavu and Rainbow Crow entered play on opposite sides of the table.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/492.jpg)*Yuri Kolomeyko*
+![](https://i.ormos.uk/5f/56/5f5613f0ba2aa0c8d6ae6e82bed7233b65b7c7126f90c41b8b9970c518457290.jpg)*Yuri Kolomeyko*
 
 Mello sent his two creatures into the Red Zone, and Kolomeyko unexpectedly blocked Rage Weaver with his Apprentice. Mello replaced the Weaver with Kavu Aggressor.
 
@@ -87,7 +87,7 @@ Mello finally got some game when he drew and played a Phyrexian Slayer. Its abil
 
 Griffin and Slayer were off to the races. A problem with this situation for Kolomeyko was that Mello could just Alpha Strike (attack with all of his creatures) in just a few turns.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/495.jpg)*Patrick Mello*
+![](https://i.ormos.uk/b7/f4/b7f4c354c4543a574aebd9a47478d132497529eb35f38306463facd514b50216.jpg)*Patrick Mello*
 
 Trying to find some answers, Kolomeyko used his Aggressive Urge to deal an extra point of damage to Mello with the Griffin. It paid off, as he drew and cast Stormscape Apprentice. Mello, realizing that his Slayer could not be attacking for very much longer now, used a Singe at the end of Kolomeyko's turn to make him tap his Sunscape Apprentice, untapped, and sent all of his creatures except the Hobbled Caldera Kavu into the red zone.
 

@@ -160,4 +160,4 @@ Customizin'
 
 I hope you like all these formats, and feel free to customize them as you will. Add *Planechase*! Make all the decks EDH! Play [Two-Headed Giant](https://web.archive.org/web/20100722000000/http://archive.wizards.com/dci/downloads/2HG_FAQ_1May07_EN.txt) with Mind Swap **Magic** and let opposing teammates swap! Hopefully, as always, I got your mind churning with ideas! Until next time!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/MTGOReleaseM11ArticleBanner.jpg)](https://web.archive.org/web/20100722000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)
+[![](https://i.ormos.uk/16/db/16dbe0ac881e02a455caf551c7488edc692e5d8c3ea4a7254bdaa6679a535bd9.jpg)](https://web.archive.org/web/20100722000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)

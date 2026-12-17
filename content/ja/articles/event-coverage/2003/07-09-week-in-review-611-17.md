@@ -351,7 +351,7 @@ Week in Reviewへようこそ。
 
 ### メキシコ選手権
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/LAC00/images/sun206.jpg"><br><i>2003年のメキシコ・ナショナルチームはGustavo Chapela、Ivan CortesそしてJose Luis Lealとなった。</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1c/aa/1caad837098a159f3c441f69251fe8d7a73fe3afd7b8a6942bc52683014243a4.jpg"><br><i>2003年のメキシコ・ナショナルチームはGustavo Chapela、Ivan CortesそしてJose Luis Lealとなった。</i></td></tr></tbody></table>
 
 メキシコ選手権は先々週の週末に、良く晴れた……メキシコで行われた。78人のプレイヤーが参加したが、プレイしたのは77人だけだった。どうも、この残り１人はデッキを家に忘れてきてしまったそうなのだが、はっきりしたところはよく分からない。細かいことは分かり次第お伝えすることになると思う。
 
@@ -485,7 +485,7 @@ Carlos Romaoはこのトーナメントで初めてマッチを落としたの�
 
 ### 注目ニュース：
 
-![](http://www.wizards.com/sideboard/images/gpnj02/858.jpg)
+![](https://i.ormos.uk/7d/13/7d133891be2777c2cb34ac452245304a90e174f2b78627493e8f9e3e778aa341.jpg)
 
 ・Gary TalinとPhil Freneauはプロツアーにおける3人目のメンバーとしてBrian Davisをやめて、かわりにKyle Roseを選ぼうとしている。Roseの普段の所属チームであるJokasはグランプリ・ニュージャージーで優勝したことがあるが、現在プロツアー・ボストンに出場するにはプロポイントが不足している。そういうわけで現在彼は引く手あまたというわけだ。良くない方の話を言うと、Kyle Roseは去年のアメリカ選手権チャンピオンなのだが、彼は今年のアメリカ選手権でそのパフォーマンスを再び発揮することはないだろう。彼は参加しないのだ。
 

@@ -78,7 +78,7 @@ For some it is all about creating a routine that they stick to, such that it is 
 
 This show his song is Concrete Angel by Gareth Emery, but really what the song is doesn't matter so much as what it does for Kibler. It is just part of what affords him a consistency that pays dividends across a long tournament like a Pro Tour.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/kiblersong.jpg)
+![](https://i.ormos.uk/42/88/4288e9691524b01451fd0fee79ce5dbf4bc18a75122fdb7366279e18cd7e2733.jpg)
 
 *Gareth Emery's latest track, Concrete Angel, helps Brian Kibler focus before every round.* 
 
@@ -86,7 +86,7 @@ Back at the last Pro Tour Honolulu we saw an impressive swansong from Zac Hill b
 
 However, all was not plain sailing for Hill. At 9-0 he was superbly close to locking things up early on Day Two. At that point, he went 0-3 in his next three matches, suddenly exposed to the chance of losing it all. Hill, in a pivotal moment for his tournament, knew he could "tilt": let his emotions take over and wreck his chances in the final stages of the event. Rather than allowing himself to fall into this trap, Zac went out of the venue and took a breather away from the event after his third loss. That pause to refocus was exactly what Zac needed to power on through and crash into Top 8. Recognizing when your mind is not in the right place is part of the battle, and Zac caught himself before he went into freefall.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/zachill.jpg)
+![](https://i.ormos.uk/6d/6d/6d6d4acd06c78ba53809d1fd034551bb21a3df19263d682a940c9349da2ffc01.jpg)
 
 *Focus On What You're Doing Right Now.* 
 

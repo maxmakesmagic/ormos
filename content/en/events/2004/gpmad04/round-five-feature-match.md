@@ -79,7 +79,7 @@ render_recovery:
   - Blinding Beam
   occurrences: 33
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/r5fm1_1.jpg) It wouldn't be a Spanish Grand Prix without Roc. He's practically part of the staff around here. Although he might not have a lot of top finishes in his curriculum he is still a force to be reckoned with in his home country. Sam is known, of course, from his Pro Tour results.
+![](https://i.ormos.uk/0f/13/0f13be631ca5f8833fc02a4ec9958e20532a8568341c49a57a2cfdbe60873a99.jpg) It wouldn't be a Spanish Grand Prix without Roc. He's practically part of the staff around here. Although he might not have a lot of top finishes in his curriculum he is still a force to be reckoned with in his home country. Sam is known, of course, from his Pro Tour results.
 
 ### Game 1
 
@@ -118,7 +118,7 @@ The Stinger stepped in the way of the Condor and Test of Faith turned it into a 
 
 Sam: "Don't worry. You are still going to win."
 
-![](https://www.wizards.com/sideboard/images/gpmad04/r5fm1_2.jpg)
+![](https://i.ormos.uk/1e/1c/1e1c42d36914bd3093ac1a3516d49a176d064f7fd16e763edf6be9db396c064e.jpg)
 
 The Scales went away but down came Arc-Slogger. Still somewhat lost in the game Pont tried use Blinding Beam on Stinger. He ended up playing a Myr and burning for two. Auriok Transfixer entered the game briefly (the Arc-Slogger promptly sent it away) but it was too little, too late.
 

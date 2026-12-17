@@ -44,7 +44,7 @@ archive_source:
   sha256: 232b8ab773b24db141d28f0694ec193bfe31de2c53b2007b16fdc590ca79e9a3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/3po_1.jpg)
+![](https://i.ormos.uk/49/7f/497fa85bb674acad4ef9b76b0cb1c6fba94a7054e6e6971c407c24907eaff7ff.jpg)
 
 This match would determine the player who would join Jingpeng Zhang and Murray Evans to represent Canada at Worlds this year. Before Rood finished his semifinal against Zhang, Thicke acknowledged that his matchup against Rood was better, but that he still hoped for Rood to win, since Rood deserves a spot on the National Team. That goes a long way to showing the kind of man that Thicke is.
 
@@ -72,7 +72,7 @@ Rood 1 - Thicke 2
 
 Rood started with Vault and Disciple, then had his Ravager [Annul](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul)led. Thicke played his second land and waited on [Mana Leak](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). Rood gave him a target in Disciple number two, but Thicke didn't bite. A [Serum Visions](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) on his turn revealed a [Pyroclasm](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), just the thing for clearing up Rood's board. Rood hit for two and gave it back.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/3po_2.jpg)
+![](https://i.ormos.uk/18/c9/18c97ec410862b89eb3833fe7c49f5a87ba3a1f42fae684d359ae2489b057297.jpg)
 
 Thicke held back on his spells. Rood tried a [Cranial Plating](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating), and that merited the Leak. Rood didn't argue. Down came a [Temple of the False God](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+the+False+God) and Thicke [Pyroclasm](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)ed with insurance against [Mana Leak](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). Rood [Shrapnel Blast](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)ed him while he could still get points out of his Disciples.
 

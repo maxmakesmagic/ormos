@@ -565,7 +565,7 @@ The first time I noticed Exile Into Darkness was when I glanced at the spoiler. 
 
 "But it's kinda fun," I thought, and I started working on a little somethin-somethin for this week that included it.
 
- ![Exile Into Darkness](https://www.wizards.com/global/images/magic/general/Exile_Into_Darkness.jpg) 
+ ![Exile Into Darkness](https://i.ormos.uk/5e/91/5e917b14cc232c3fe8c61362349ec6f73d34c94d8ed987e04eb5a19de5eaf036.jpg) 
 
 ### Kinda fun
 

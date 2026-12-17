@@ -63,7 +63,7 @@ render_recovery:
   - Child of Thorns
   occurrences: 14
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbolo05/qf_panara.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bruno Panara</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/88/d0/88d051db0008b4757c0ff8738c8437950f52909507b0ad87b05cef3602c45f73.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bruno Panara</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 In un mirror di RG si affrontano nei quarti lo svizzero, top8 al GP Zurigo dello scorso giugno (Block Constructed) e il romano Panara, sorpresa di giornata, che scherzando mi fa sapere di avere vinto l'ultimo torneo al pre-release di Champions of Kamigawa.
 

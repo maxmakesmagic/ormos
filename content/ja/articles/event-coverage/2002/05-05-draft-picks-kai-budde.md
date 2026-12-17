@@ -65,7 +65,7 @@ render_recovery:
 
 **First Pack:*Odyssey***
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a723.jpg)1st:《エイヴンの魚捕り/Aven Fisher》  
+![](https://i.ormos.uk/23/20/2320d1b2f6615d970c3e771c6b42042ecffa307aff132d7ad46b0b3d5f3d6470.jpg)1st:《エイヴンの魚捕り/Aven Fisher》  
  他の選択肢：《陰謀団の先手ブレイズ/Braids, Cabal Minion》《グレイブディガー/Gravedigger》《集中砲火/Flame Burst》
 
 2nd:《霊気の噴出/AEther Burst》  
@@ -211,7 +211,7 @@ Budde 、初手にとんでもないパックをつかまされる。
 **Anton Jonsson （黒赤）**  
  《恐ろしい死/Ghastly Demise》《チェイナーの布告/Chainer's Edict》《一時的狂気/Temporary Insanity》《炎の稲妻/Firebolt》《顔なしの解体者/Faceless Butcher》《陰謀団の先手ブレイズ/Braids, Cabal Minion》《狂気を操る者チェイナー/Chainer, Dementia Master》 3 体の《蛮族ののけ者/Barbarian Outcast》
 
-![Firebolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firebolt)
+![Firebolt](https://i.ormos.uk/77/67/7767d544abaf71ee5807fb15adfddd92d442ba9c5770d8dc21afbb64abccb165.jpg)
 
 **Evind Nitter （赤緑）**  
  《一時的狂気/Temporary Insanity》《一時的狂気/Temporary Insanity》《炎の稲妻/Firebolt》《獣の襲撃/Beast Attack》《リスの巣/Squirrel Nest》
@@ -222,7 +222,7 @@ Budde 、初手にとんでもないパックをつかまされる。
 **Svend Gertsen （青黒）**  
  《集中/Concentrate》《よろめく大群/Shambling Swarm》《ラクァタスのチャンピオン/Laquatus's Champion》
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a715.jpg)**Brian Davis （白赤）**  
+![](https://i.ormos.uk/e4/9e/e49e5076efc6970bd03601af1da78b0ee958d603dc2db37eba48c298601e7d5e.jpg)**Brian Davis （白赤）**  
  《癇しゃく/Fiery Temper》《炎の稲妻/Firebolt》
 
 **Gary Talim （赤緑）**  

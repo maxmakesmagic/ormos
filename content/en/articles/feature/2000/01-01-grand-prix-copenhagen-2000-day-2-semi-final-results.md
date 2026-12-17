@@ -61,4 +61,4 @@ archive_source:
   sha256: 5c9156132510f059ce7a310061f8710f0bcb48e46902a78fb1edff021622eb34
 render_recovery: []
 ---
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/niels.jensen3.gif"><br>&#10;			Niels Jensen beat<br>&#10;			Noah Boeken 2-0</td>&#10;			<td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/danoms.gif"><br>&#10;			Daniel O'Mahoney Schwartz beat<br>&#10;			Franck Canu 2-1</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/ab/c3/abc3c8ca20dc7d2c24bdec37240b596b7c9c41c1522957ef3f1f5b8f3e60a0d2.gif"><br>&#10;			Niels Jensen beat<br>&#10;			Noah Boeken 2-0</td>&#10;			<td><img alt="" src="https://i.ormos.uk/de/be/debe9a99583ad76014ad94f10bcc90abee71c1da9b5e2613683872e4b953ee6b.gif"><br>&#10;			Daniel O'Mahoney Schwartz beat<br>&#10;			Franck Canu 2-1</td>&#10;		</tr></tbody></table>

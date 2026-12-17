@@ -67,7 +67,7 @@ You'll note that the contributions from *Saviors of Kamigawa* to the Standard sc
 
 Perhaps *Saviors'* scariest impact came in the form of two [Maro](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro)-style spirit legends:
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Adamaro, First to Desire" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Adamaro%2C+First+to+Desire"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Kagemaro, First to Suffer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kagemaro%2C+First+to+Suffer"></div></div>&#10;					</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Adamaro, First to Desire" src="https://i.ormos.uk/da/22/da2238b45717345757782bcd5d9f971ed0e416569aef9ec414389b882c1fd8ab.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Kagemaro, First to Suffer" src="https://i.ormos.uk/0c/a5/0ca52abdf23af557ffe989754c05ca3096f2b92c1bcf786c727d6758aed1690c.jpg"></div></div>&#10;					</td></tr></tbody></table>
 
 Hand size matters, all right, and in almost opposite ways for these two \*/\* fatties. [Simon Cadorette](/en/articles/event-coverage/2005/06-28-2005-regionals-17) Q'd in Montreal on the back of [Kagemaro, First to Suffer](https://web.archive.org/web/20050630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kagemaro%252C%2BFirst%2Bto%2BSuffer)'s board-clearing addition to his G/B Rock deck, as did [Bryan Chu](/en/articles/event-coverage/2005/06-28-2005-regionals-19) in Burnaby, B.C. with his innovative U/B control deck.
 

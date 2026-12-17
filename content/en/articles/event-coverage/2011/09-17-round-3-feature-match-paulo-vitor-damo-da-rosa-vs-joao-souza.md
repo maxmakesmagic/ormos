@@ -52,7 +52,7 @@ The Pro Tour Champion began the match with [Halimar Depths](https://web.archive.
 
 Following a [Ponder](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), da Rosa found himself with lots of cards, but under pressure. He laid a second [Halimar Depths](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halimar+Depths), sitting at 15 life and facing five damage already on the table. In came the [Stormblood Berserker](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormblood+Berserker) and [Goblin Guide](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide), with Souza adding to the board with [Grim Lavamancer](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer), still with two mana open. Da Rosa dropped to nine when he cracked [Scalding Tarn](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn) for a [Mountain](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), and he was back into digging mode, using [Preordain](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) to search further. He was rapidly running out of time, casting [Grim Lavamancer](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) as presumably little more than a chump blocker (although he had plenty of ammunition in his graveyard.)
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/fm3%20jaoa_souza.jpg)
+![](https://i.ormos.uk/58/95/5895131393b661f5618e6608e4e4f4a769af05110f534286b5e085cfd542619a.jpg)
 
 *Joao Souza*
 
@@ -70,7 +70,7 @@ While many of us know all about da Rosa, Souza has also played on the Pro Tour. 
 
 Da Rosa opened on [Preordain](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain), but it was Souza's opening turn that was going to be more relevant. [Goblin Guide](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)? No, [Teetering Peaks](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teetering+Peaks), which is about as poor an opening as da Rosa could have hoped to see from his opponent. Da Rosa followed up his [Preordain](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) with a turn two [Ponder](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), while Souza had [Torpor Orb](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torpor+Orb) out of his sideboard.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/fm3%20paulo_vitor_damo_da_rosa.jpg)
+![](https://i.ormos.uk/8f/a5/8fa5850bdf974a60f1ed19a0820e41af7f0e98d04c3e9a63bd6e00c1670d8d1c.jpg)
 
 *Paulo Vitor Damo da Rosa*
 

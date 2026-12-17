@@ -70,7 +70,7 @@ render_recovery: []
 
 **緑黒ロクソドン**
 
-![Loxodon Warhammer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Warhammer)
+![Loxodon Warhammer](https://i.ormos.uk/04/d4/04d4d316ef40c33bb78d68fcee4ed503fb6425282b3e13ea242cf58cd868c9af.jpg)
 
 さて、まず目についたのは、若山 史郎(東京)の使用している緑黒デック。
 

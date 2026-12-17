@@ -129,7 +129,7 @@ Probably the right play in this situation was to use the [Pyroblast](https://web
 
 ### Call of the Herd
 
-![Call of the Herd](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+of+the+Herd)
+![Call of the Herd](https://i.ormos.uk/e5/7a/e57afb2e089a41e99b656eb1f17cea8ce6ad66831d626e53aea2f6fc0d42eb09.jpg)
 
 [Call of the Herd](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) is another one we have mentioned before. While best as a potential late-game threat after being set up by a devastating turn-three [Fallow Earth](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallow+Earth), the merry elephants can play remainder to a [Thornscape Battlemage](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Battlemage), [Uktabi Orangutan](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Orangutan), or [Pyknite](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyknite). 
 
@@ -169,7 +169,7 @@ Just cycle your ![6 generic mana](/assets/mana/colorless6.svg)![Green mana](/ass
 
 ### Grizzly Fate
 
-![Grizzly Fate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grizzly+Fate)
+![Grizzly Fate](https://i.ormos.uk/63/7b/637ba52e2fdb42b61bf8f60e585df1be6af4716e95be42e9970bbf3a6ca223f3.jpg)
 
 This card, like in the regular **Magic** game, is pure power. You cast it, and it wins the game for you. In Mental **Magic**, this is even more true, because played from the graveyard, [Grizzly Fate](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Fate) is very often the remainder of a [Stunted Growth](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stunted+Growth) or [Plow Under](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Under) (either one of which will generally set up a very favorable game position in and of itself when successfully cast). 
 
@@ -187,11 +187,11 @@ For now, just be aware that this is arguably the most important flashback card t
 
 There are tons of other flashback spells available, and the ones mentioned in this article simply represent some of the most common that show up in a battle between two experienced Mental Magicians, as well as some convenient ways to get them into your graveyard while generating card advantage along the way. I leave you with my favorite flashback spell of all: 
 
-![Alter Reality](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alter+Reality)
+![Alter Reality](https://i.ormos.uk/58/46/5846fd66236e950cc84e7266a7d662b2c398ad33056b73574a0e2a31683783c3.jpg)
 
 ### Alter Reality
 
-![Alter Reality](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alter+Reality)
+![Alter Reality](https://i.ormos.uk/58/46/5846fd66236e950cc84e7266a7d662b2c398ad33056b73574a0e2a31683783c3.jpg)
 
 The power of this card stems from its innocent face. It doesn't do *anything* does it? Nope, [Alter Reality](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alter+Reality) doesn't do anything except win the counter war that would have ended with [Burnout](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burnout); counter [Execute](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Execute), [Perish](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perish), [Soul Rend](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Rend), and [Slay](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slay); and generally leave your opponent tapped out in the middle of his own turn. One of the great joys in Mental **Magic** is walking your opponent into an unwinnable counter war in which you are going to fight that impending [Red Elemental Blast](https://web.archive.org/web/20030523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Elemental+Blast) with a card in the graveyard that he or she ostensibly already dealt with. 
 

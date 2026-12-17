@@ -121,7 +121,7 @@ One of the most common comments I made on the first Design Challenge submissions
 
 A simpler way to think of it is this. If you showed your design to a player that has never seen it before, would they understand what it does at first glance, in under a minute. I'm not asking would they understand the impact on the game or how to play it correctly, just do they understand what actions the mechanic is doing. If the answer is no, then the mechanic probably doesn't want to be at common.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20101129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gathan+Raiders"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gathan+Raiders"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20101129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Cliffhaven"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Knight+of+Cliffhaven"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20101129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gathan+Raiders"><img alt="" src="https://i.ormos.uk/e7/d3/e7d3e46ba045c9a952177dd175643bdd68e9e98a5e9eb2c1505ca6bd3afce839.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20101129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Cliffhaven"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Knight+of+Cliffhaven"></a></div></div></td></tr></tbody></table>
 
 But wait, doesn't a mechanic like level up or morph break that rule? They both do. Putting level up at common was a giant fight during *Rise of the Eldrazi* development, and if morph were introduced today there would be long talks about what to do with it (the mechanic requires volume to do what it wants to do). There are times when we will push the boundaries at what's common and I'll talk more about that below.
 
@@ -129,7 +129,7 @@ Reason #2: Lowering "As Fan"
 
 Developer Erik Lauer hates talking about making guidelines based on rarity because to him (a very mathematically minded person) the issue at hand today isn't rarity but what we in Ramp;D call "as fan." To give an example: Let's take the expansion *Champions of Kamigawa*. Of the 301 cards in the expansion, how many are legendary cards? The answer is 85. Using my handy calculator (I studied words in college, remember?), I discover that legendary cards make up just over twenty-eight percent of the set. So, if I open a pack of *Champions of Kamigawa*, I should expect on average of having four legendary cards (just over twenty-eight percent), right?
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brothers+Yamazaki)](https://web.archive.org/web/20101129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki)
+[![](https://i.ormos.uk/d5/bb/d5bbc1fabbc1690ae9b4ee70ccb5372de864531796efc428014558b71d64d905.jpg)](https://web.archive.org/web/20101129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki)
 
   
 
@@ -171,7 +171,7 @@ Which brings us back to imprint, and mechanics like it. These kinds of mechanics
 
 Imprint is what I like to think of as a "spice mechanic." That is, it adds flavor and seasoning. You don't want too much in your "dish" but a little can go a long way. In fact, the beautiful thing about imprint is that all it takes is one card to do wonderful things. Imprint started with [Soul Foundry](https://web.archive.org/web/20101129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry) (originally called Clone Machine) back in *Urza's Saga* design. 
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Foundry)](https://web.archive.org/web/20101129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry)
+[![](https://i.ormos.uk/c5/04/c504814585d2456acbb37700ba2bd5fb63c7ac97d4a9dd5aa148cc05fbb1ef5b.jpg)](https://web.archive.org/web/20101129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry)
 
   
 

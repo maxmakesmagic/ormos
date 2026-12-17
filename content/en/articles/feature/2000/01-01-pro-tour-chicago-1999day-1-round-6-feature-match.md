@@ -63,7 +63,7 @@ render_recovery: []
 ---
 **Terry Lau vs. Peter Radonjic**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/R6Feature3LauWastelands.JPG)
+![](https://i.ormos.uk/4c/c6/4cc6f5a1668f4f720004b2ca56444fec021ddb460951dea908d91d40be16c594.jpg)
 
 The "eh"s were flying as these two Canadians at 3-1-1 asked Mark Rosewater to verify that the pairings were correct before being forced to attack each other to the death and a guaranteed day 2. Lau mulliganed on a no land draw (with 3 land on top of his deck causing a howl of anguish), then repeated the process, sparing himself the pain of looking ahead. Radonjic decided to mulligan as well "just to be fair," but only once.
 

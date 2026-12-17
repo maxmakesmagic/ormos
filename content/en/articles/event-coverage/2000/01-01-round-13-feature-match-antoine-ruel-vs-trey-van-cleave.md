@@ -44,7 +44,7 @@ archive_source:
   sha256: a75b48262f5bffcbdb791639f7b9288a4b3df4cc87195db89a7da848f749d53b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/878.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/b4/e8/b4e80ed89b5629cf1808017d3e77ef3c15a96adf206d895eb43a151798fadca0.jpg)*Antoine Ruel*
 
 **Game 1**
 
@@ -56,7 +56,7 @@ Antoine tried to get back into the game by casting a regenerator that could bloc
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/879.jpg)*Trey Van Cleave*
+![](https://i.ormos.uk/ca/12/ca12b9cc4a43c115cad33455c95100362f65ffdb002746a1ba7d1715c3dbb954.jpg)*Trey Van Cleave*
 
 Ruel started better this game with a second turn Nightscape Familiar followed closely by a Stormscape Apprentice and an Artic Merfolk. Trey just played a Hooded Kavu and ended his turn. The Frenchman then played the Sunscape and the Nightscape Familiar. Trey tried to attack with the Slayer he had just cast but Antoine tapped it as Trey stepped into his attack phase. Both players kept exchanging damage.
 

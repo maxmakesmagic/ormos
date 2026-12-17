@@ -66,7 +66,7 @@ render_recovery:
   - Starstorm
   occurrences: 12
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fm10_1.jpg) Both players are with goblins here in the final round of day one. When asked for accomplishments Stefane mentioned his two 2 GP top 8s (Lisbon and Genoa) while Vasilis has only a PTQ win. Not a fair match-up if you look at it that way…
+![](https://i.ormos.uk/43/1e/431eb65c2c5b05e7450df6df5a0760e455d482d5b648f112171058e18829c9e8.jpg) Both players are with goblins here in the final round of day one. When asked for accomplishments Stefane mentioned his two 2 GP top 8s (Lisbon and Genoa) while Vasilis has only a PTQ win. Not a fair match-up if you look at it that way…
 
 ### Game 1
 
@@ -82,7 +82,7 @@ Stefano 1 - Vasilis 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fm10_2.jpg)
+![](https://i.ormos.uk/5e/62/5e620ca1971c183b654f30659fafdfa17f530bf14fccee6311d188b60d06baff.jpg)
 
 Just like the first two games (and in fact any other goblin mirror) both players are busy the first couple of turns with killing each other's stuff. This all changes on turn five when Stefano gets stuck on four lands and has nothing more than a Goblin Goon, while the Greek side of the board is getting stuffed with guys. Starstorm clears a few away, but an oversized Clickslither gets through for enough damage with a little help of yet another Siege Gang Commander.
 

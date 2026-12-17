@@ -61,7 +61,7 @@ archive_source:
   sha256: fa49b2701b222cc31883c41ecdd9a9a8142d2d5b24b1f153c78e74af9da590e8
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/tcg/products/riseoftheeldrazi/expsplash_w012z8vbfw_EN.jpg)
+![](https://i.ormos.uk/93/2e/932e369c41010926379fcc52d2852dca628880b95a9467b58f584a372c6dba71.jpg)
 
 ### Eaters of Worlds
 
@@ -69,7 +69,7 @@ Each of the three colossal Eldrazi spawns its own "brood lineage." The three bro
 
 **Emrakul**
 
-![](http://archive.wizards.com/mtg/images/tcg/products/riseoftheeldrazi/f3_j5wrn6ewsx.jpg)
+![](https://i.ormos.uk/b8/73/b87376d1569a24b6acbe829c60276dbefcd75748e85a34cc65c17c0d4ad8e702.jpg)
 
 Art by [Mark Tedin](https://web.archive.org/web/20120101000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22mark+tedin%22%5D)
 
@@ -79,7 +79,7 @@ The Emrakul lineage is characterized by fleshlike lattice structures, uneasy bil
 
 **Kozilek**
 
-![](http://archive.wizards.com/mtg/images/tcg/products/riseoftheeldrazi/f3_ro6lamlh0c.jpg)
+![](https://i.ormos.uk/46/2e/462ef8e16735cf8f03421669752a3cefe85a28d3948fe9dedf4769b2b8d327bf.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20120101000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22michael+komarck%22%5D)
 
@@ -89,7 +89,7 @@ Eldrazi of the Kozilek brood lineage have many eyes growing near joints or along
 
 **Ulamog**
 
-![](http://archive.wizards.com/mtg/images/tcg/products/riseoftheeldrazi/f3_ensve77onn.jpg)
+![](https://i.ormos.uk/1e/07/1e0748de04802a68d1515b1202da723911b19b2ac3c7f544bc42dbc102f4f27d.jpg)
 
 Art by [Aleksi Briclot](https://web.archive.org/web/20120101000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22aleksi+briclot%22%5D)
 

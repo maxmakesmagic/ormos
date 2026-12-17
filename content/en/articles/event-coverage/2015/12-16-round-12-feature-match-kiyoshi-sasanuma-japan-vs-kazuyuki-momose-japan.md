@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Yaro Starak*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/fm12pic1.jpg)
+![](https://i.ormos.uk/6b/c3/6bc3c198c3b0d3d59a52e55c6fb127eaa16310224b1429c3b6808d7310fc952b.jpg)
 
 Kiyoshi Sasanuma was on top of the Swiss when he met Kazuyuki Momose in the twelfth round. Kazuyuki Momose was in third place. 
 
@@ -60,7 +60,7 @@ Game Result: Kiyoshi Won
 
 **Game Two** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/fm12pic2.jpg)
+![](https://i.ormos.uk/fb/0a/fb0ac5053405a05bd930e8a1282ebbff7c214ba9d736e91b2b2453cb73be6cf4.jpg)
 
 The second game's early moments featured a third turn Lightbringer and a fourth turn Charmed Griffon on Kazuyuki's side of the table. Kiyoshi attempted to play a Hunted Wumpus and a Blaster Mage, but they are countered by a well placed Daze and Counterspell respectively. Kiyoshi managed to drop a Scoria Cat without it being countered, which left only the Charmed Griffin to deal with. 
 
@@ -70,7 +70,7 @@ Game Result: Kazuyuki Won
 
 **Game Three** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/fm12pic3.jpg)
+![](https://i.ormos.uk/5c/f9/5cf934fdf1f8235b4a8dc53828971be39af64be33be9d2f77e3af19102060656.jpg)
 
 Kazuyuki dropped a first turn Seal of Removal followed by Defiant Falcon and Trenching Steed. Kiyoshi opened with a second turn Pygmy Razorback. Kazuyuki followed up with a Lightbringer and started the beatdown with his Steed and Falcon. Next Kiyoshi attempted to play a Whip Sergeant, but Kazuyuki was quick to Counterspell it. This left the path open for Latulla to be safely played. 
 

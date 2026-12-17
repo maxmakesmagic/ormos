@@ -82,4 +82,4 @@ Here is a large version of the final piece. The change from sketch to painting i
 
 Finally, here is the card as it appears in the set.
 
-![Read the Runes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Read+the+Runes)
+![Read the Runes](https://i.ormos.uk/97/78/97785c75e2f96407ea3ee05836a42d701f0e5ee6b94e0408ddab237b18a07069.jpg)

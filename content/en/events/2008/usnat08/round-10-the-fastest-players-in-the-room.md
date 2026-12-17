@@ -85,7 +85,7 @@ render_recovery:
 ---
 While Shaheen Soorani waxed philosophical about his "Middle Eastern shuffling" tactics against Paul Cheon's more standard, boring shuffling style, the two fast-playing 8-1s, mentally sized up one another's decks. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r10_cheon.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Cheon is running the popular mono-red deck.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/84/63/8463d53aef400fe022d2a30d5381ae8407e1ed6d7e921527cb4d129d3718bfab.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Cheon is running the popular mono-red deck.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Soorani knew the match was in Cheon's favor. His beast of a red deck comes out of the gates blazing and only seems to gain momentum with each turn. Soorani said that Puncture Bolt, Flame Jab and a Fire at Will were his only hopes, as his two-drop suite is basically summed up by Devoted Druid, and that doesn't bode well against an Intimidator Initiate / Mudbrawler Cohort on the play.
 
@@ -105,7 +105,7 @@ That roller coaster of a game had both players wildly riffling through their sid
 
 They both kept again, and sadly for Cheon, he had no turn-one play. Though his Riverfall Mimic was quickly Jabbed, Crag Puca brought his fevered dream down on turn three, keeping some sort of pressure on. And when all Soorani could retort was a Hoof Skulkin, the Puca started looking pretty good.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r10_soorani.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shaheen Soorani holds the fort.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1f/04/1f047433e28db94f5dfb6824051495d0998b151f4e61e9004961008ed138ab66.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shaheen Soorani holds the fort.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The pace was considerably slower than the last game, each player jostling with what appeared to be less than optimal hands. A fashionably late Initate and a Puca attacked later, putting it at 16-20 in favor of Cheon. Soorani apologized for taking so long deciding what card to discard to Flame Jab to kill the Initiate. He ultimately decided on Howl of the Night Pack before Cheon pointed out its nonland status. Let the mind games begin. Both players shook their heads and Soorani passed.
 

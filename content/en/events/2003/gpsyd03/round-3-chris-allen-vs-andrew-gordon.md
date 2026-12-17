@@ -94,7 +94,7 @@ Doesn't it always seem to be the case? You come to a big tournament with your te
 
 Allan won the die roll and elected to draw and Gordon decided to even the score by forcing the play mat to be flipped. After a small amount of deliberation the two players kept their hands and Gordon lead with a Viridian Longbow. Allen had no turn two play and Gordon continued to improve his board with the protection from artifacts backed Tel-Jilad Chosen. Granite Shard was the first play from Allen and he sent the turn back, allowing Gordon to attack with a Battlegrowthed Chosen. Gordon failed to play a third land and pushed the turn back across. Seeking to capitalize on the situation, Allen used Creeping Mold to destroy one of Gordon's forests. All Gordon could do was attack with his Chosen, dropping Allen to 14 life and pass the turn, now with only a single land. 
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/a988.jpg)
+![](https://i.ormos.uk/07/60/0760073731b780b6d343c9376ea86b7796e9da3bde861d0e88ad51733dab9347.jpg)
 
 Allen continued to gain control of the board, using Arrest on the Chosen and then pinging Gordon at the end of the turn when he once again failed to play a land. Allen played out Leonin Sun Standard with only a solitary plain in play, despite never missing a land drop. He then brought down his first creature, an Elf Replicant, and passed the turn. Gordon managed to find an Island but with only two lands had no play. The Elf crashed into the zone and was backed up by a Clockwork Condor. Gordon was still stuck on two lands and played out the card he drew, Leonin Scimitar. The Condor and Replicant entered the red zone and get pumped by the Standard. Failing to draw anything worthwhile Gordon conceded game one.
 
@@ -108,7 +108,7 @@ Gordon elected to draw in the second game, mirroring the decision of his teammat
 
 Clockwork Vorrac joined play on Allen's side and in came the little Myr again. Gordon shut down the board with his Tel-Jilad Archers and all Allen could do was summon a Bottle Gnomes and pass the turn. Gordon cast Serum Tank and then Viridian Longbow, dropping another counter onto his tank. Allen cast Molten Rain on a forest, cutting Gordon down to a single forest and three Mountains. Using his Serum Tank to draw a card, Gordon refused to die to mana screw again, dropping down another forest. Allen had no play on his turn and when Megatog entered play for Gordon it looked like he might be in some trouble, but at least his Clockwork Vorrac was growing.
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/a987.jpg)
+![](https://i.ormos.uk/fa/d2/fad20d5bd2faf293c021151db8ef61682b4c4b7341ca9d084e898ae95d8e8f02.jpg)
 
 Hematite Golem entered play, putting a counter on the tank for Gordon and Allen passed the turn. Gordon dropped down a Granite Shard giving him a win condition, all be it a 20 turn one. Clockwork Condor entered play for Allen and it continued to fuel the tank, which was active for Gordon, drawing him a card a turn. Gordon used the tank again in his main phase and then strapped the Longbow onto his Megatog, cutting the time clock in half. Gordon sent his archers into the red zone and then backed them up with another one.
 

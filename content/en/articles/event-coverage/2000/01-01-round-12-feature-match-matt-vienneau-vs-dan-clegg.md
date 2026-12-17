@@ -44,7 +44,7 @@ archive_source:
   sha256: d55e3431983f57aecb7800436bbd11aa67556089cbce822a92d557de36cc7c79
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/184.jpg)*Dan Clegg*
+![](https://i.ormos.uk/6a/65/6a65c21f4fd0e7216e4f3c054d5b3a070ec3e2b7433b5ff0b668181e47335f22.jpg)*Dan Clegg*
 
 ### Game 1
 
@@ -58,7 +58,7 @@ Clegg was in a bit of trouble, despite holding a handful of broken cards. Still,
 
 On his turn, Clegg tapped four mana and put two lands in his graveyard. "That's gonna suck," commented Vienneau. Indeed it did. Lava Zombie and Caldera Kavu were now both in the graveyard. Clegg finally went on the offensive. He enchanted the Treefolk with Armadillo Cloak, and Mountainwalked for four. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/182.jpg)*Matt Vienneau vs. Dan Clegg*
+![](https://i.ormos.uk/67/67/6767e87fbd9d7e97a0bec2d651e44a11bc32bccca9c1031bec6d70f5a45b8adb.jpg)*Matt Vienneau vs. Dan Clegg*
 
 Vienneau used up a Mire Kavu and a Scorching Lava to finally take out the Spider. A few attacks later Vienneau, now without any non-land permanents in play, packed it up.
 
@@ -76,7 +76,7 @@ Down to seven life. Clegg finally went for it, Cloaking up Benalish Trapper. Vie
 
 Despite having little time left, Clegg asked the judge to shuffle his deck, after Vienneau was done shuffling it. "Vienneau manascrews his opponents somehow every time," commented Clegg. His judge-shuffled hand wasn't amazing either, as it only included two lands and he failed to draw more over the first few turns. Although Clegg failed to play a third land, he summoned a Quirion Elf, naming white. Vienneau had an opportunity to cast Terminate on it and try to manascrew his opponent, but chose not to. Instead, he Terminated an Ancient Spider that came out a turn later.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/183.jpg)*Matt Vienneau*
+![](https://i.ormos.uk/4f/fc/4ffcd8eb2cd4830bb6e748a882f3d248eaaec96360720a0a135acc59ee912d97.jpg)*Matt Vienneau*
 
 Vienneau gained some card advantage by casting Ravenous Rats, then followed it up with Mire Kavu. He then gated the Rat with Lava Zombie and recast it, gaining further advantage. Clegg traded a Stone Kavu in combat for Mire Kavu, then used Thornscape Battlemage to take out the Rat. Vienneau enchanted Lava Zombie with Sinister Strength, attacked for seven, and summoned Caldera Kavu. 
 

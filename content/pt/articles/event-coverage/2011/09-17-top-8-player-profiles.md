@@ -44,7 +44,7 @@ archive_source:
   sha256: f91c793c779223198662d9b1508a0ae484642a6ce49c200a2581a4e6373aeb15
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/t8%20guilherme%20medeiros%20merjan.jpg)
+![](https://i.ormos.uk/af/31/af3160857d6bc441f54d1669cfcbaa123511c23ce952330ff24c04008c4781e0.jpg)
 
 *Guilherme Medeiros Merjan*
 
@@ -91,7 +91,7 @@ What was your record in Draft/Qual foi seu resultado no Draft?
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/t8%20reinaldo%20da%20silva.jpg)
+![](https://i.ormos.uk/54/3a/543a0e65b544a9265befb480fde1c1bf20909b30fe02b920c54b33c9a328e970.jpg)
 
 *Reinaldo da Silva*
 
@@ -138,7 +138,7 @@ What was your record in Draft/Qual foi seu resultado no Draft?
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/t8%20igor%20sousa.jpg)
+![](https://i.ormos.uk/e4/03/e4036a2b160962d258300806c3fadcd1f3e1143fb69ec6938be9ed87278ccbfd.jpg)
 
 *Igor Sousa*
 
@@ -185,7 +185,7 @@ What was your record in Draft/Qual foi seu resultado no Draft?
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/t8%20marcus%20camargo.jpg)
+![](https://i.ormos.uk/82/ae/82aee99b95a8d757acd089b8c313a49615696cd1740797f469b88b03ebd81760.jpg)
 
 *Marcus Vinícius Camargo Prates*
 
@@ -233,7 +233,7 @@ What was your record in Draft/Qual foi seu resultado no Draft?
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/t8%20allison%20abe.jpg)
+![](https://i.ormos.uk/49/39/4939342897c9835a3ee23b8a66b9384cad898044c5b5fc34fa9f60e96ffc04c8.jpg)
 
 *Allison Abe*
 
@@ -281,7 +281,7 @@ What was your record in Draft/Qual foi seu resultado no Draft?
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/t8%20jonathan%20melamed.jpg)
+![](https://i.ormos.uk/38/1a/381a6b84a1dc9727748366b67687611fd313cd7aa07fd78ebe2d9efcfc09956d.jpg)
 
 *Jonatham Melamed*
 
@@ -328,7 +328,7 @@ What was your record in Draft/Qual foi seu resultado no Draft?
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/t8%20luiz%20henrique%20miguel.jpg)
+![](https://i.ormos.uk/86/5a/865ac5c0329f7c9d1dfea98d053c0783a2d6ffe2fac1eec4ff48335727fecbc5.jpg)
 
 *Luiz Henrique Miguel*
 
@@ -376,7 +376,7 @@ What was your record in Draft/Qual foi seu resultado no Draft?
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/t8%20marcus%20pacheco.jpg)
+![](https://i.ormos.uk/50/3f/503f5632fd98ceb680dc4cb15b0cccc9187946151bf939c444cfb70526f42410.jpg)
 
 *Marcos Vinicius Azevedo de Oliveira Pacheco*
 

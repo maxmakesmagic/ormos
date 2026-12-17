@@ -44,7 +44,7 @@ archive_source:
   sha256: 360fbdef973fb92b13fcbb8f3d15ebfa46f9bee875273bbad693416f2dc11f91
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm16_1.jpg)
+![](https://i.ormos.uk/5a/4c/5a4c1944cae0417bf88d6434ddf52bbfb5be5279bad6b6fe5b0a17a0ff663522.jpg)
 
 Marc is twenty-nine years old and lives in Paris while Julien is only fifteen and comes from the Netherlands. Marc has been to a couple of limited Pro Tours and was already 8-0 in GP London with Goblins before having a bad day two. Julien has got a single PT point lifetime that he earned recently in the Team GP in Bochum. They are both playting this round to clinch top 8 and are both at the head of an army of little green men.
 
@@ -60,7 +60,7 @@ Julien 1-0 Marc
 
 Both players keep their opening hand this time and Marc has only a turn two [Skirk Prospector](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Prospector) while Julien gets out a Sledder and a Prospector in the meantime. Marc just lays a Burrow and says go on turn three and Julien sends his two 1/1's in. Marc blocks and Julien chose to save the Prospector and plays a Sharpshooter. Marc plays a [Clickslither](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clickslither) and swings but Julien has his own [Clickslither](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clickslither) and Marc goes down to fifteen. Marc is once again in trouble as he has no way to deal with the Shooter and is more or less stuck with his Siege-Gang and his Warchief in hand. He finally decides to cast the Warchief and swing with both creatures taking down Julien's life total down to twelve. Its Julien's turn to start thinking for a while and after a minute or two, he decides to sac his Prospector, killing Warchief in the process, play a land, cast a [Sparksmith](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) and a second [Clickslither](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clickslither) swinging with both Insects bringing Marc down to nine. Marc plays a Siege-Gang on his sixth turn but after a sends the [Clickslither](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clickslither) in. In the end, he's only able to deal 10 damage and extends his hand in concession.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm16_2.jpg)
+![](https://i.ormos.uk/e3/05/e3055c4a0e9a7425e1fd291179ae62dcce94ebe0ca3b46cb18ce7f64a4a8f39d.jpg)
 
 Julien 2-0 Marc
 

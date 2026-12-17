@@ -96,7 +96,7 @@ Unfortunately, there aren't a lot of abilities that produce mana and have a targ
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilded%20Lotus)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voltaic%20Key)
+![](https://i.ormos.uk/e5/ea/e5eaca9a08e32023e5d507b348b9d6838fd1eceeac56c285bc768769f40a2b91.jpg)
 
 If I activate the Key targeting [Gilded Lotus](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus), I can use Kurkesh's trigger to copy that ability and change the target to [Voltaic Key](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key). When the abilities resolve, the Key will untap itself as well as the Lotus. Tap the Lotus for three red mana and do it all again, with a net gain of one mana each time. To finish the game, I'll employ a classic infinite-mana win condition. [Banefire](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banefire) is a major upgrade to the old-school [Fireball](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball). It protects itself from both counterspells and damage prevention, making it almost completely certain your opponent will die, outside of shenanigans like [Seht's Tiger](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seht%27s+Tiger) that prevent your opponent from being a legal target.
 
@@ -169,7 +169,7 @@ There's still the issue of untapping [Mimic Vat](https://web.archive.org/web/201
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Composite%20Golem)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clock%20of%20Omens)
+![](https://i.ormos.uk/d7/5c/d75cff6131286b1f04344dadb91a5182fb79867de50c7ac5bac8a54b140d53f1.jpg)
 
 This deck also makes infinite mana and therefore could use the same win conditions as the previous one. However, I wanted to show off some other options as well. [Sands of Delirium](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sands+of+Delirium) is an excellent choice, particularly if your opponent has a way to survive being dealt an arbitrarily large amount of damage. I also added in [Moonlit Wake](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonlit+Wake). Although it doesn't win outright, it does make it almost impossible for your opponent to do so unless he or she is playing an infinite combo as well.
 
@@ -235,17 +235,17 @@ Further Exploration
 
 Of course, these two ideas are far from the only things you can do with a card as open-ended as Kurkesh, Onakke Ancient. In fact, there are literally hundreds of artifacts that are willing to work with the Ogre. I'll quickly run through a few of my favorites to perhaps lubricate a few of those mental gears and help you come up with your own decks.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron%20Scepter)
+![](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)
 
 [Isochron Scepter](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) is just as open-ended has Kurkesh is, giving you hundreds of options to work with. With all those cheap instants to choose from, I'm sure there are more than a few that can lead to some fantastic shenanigans.
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prototype%20Portal)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul%20Foundry)
+![](https://i.ormos.uk/c5/04/c504814585d2456acbb37700ba2bd5fb63c7ac97d4a9dd5aa148cc05fbb1ef5b.jpg)
 
 [Prototype Portal](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prototype+Portal) and [Soul Foundry](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry) can be used to make token copies of a permanent, similar to [Mimic Vat](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat). However, these copies stick around permanently. If the artifact you make with the *Portal* also has an activated ability, Kurkesh can copy that as well.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legacy%20Weapon)
+![](https://i.ormos.uk/c3/5e/c35e4825eb199ada434d00cf5126e957919876594ba307d7d624aaffde4f1064.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sword%20of%20the%20Ages)
 
@@ -253,7 +253,7 @@ Of course, these two ideas are far from the only things you can do with a card a
 
 Believe it or not, there are even some cards without imprint that can work with Kurkesh. [Legacy Weapon](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legacy+Weapon) can exile two permanents at once for just one extra red mana, and Sword of Ages can deal twice as much damage as it normally would. [Keening Stone](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Stone) can get rid of your opponent's library extremely quickly by copying the ability. You'll mill three times as many cards as you would with just one activation.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mycosynth%20Lattice)
+![](https://i.ormos.uk/77/00/77005619e6a9b1fe21a56b52e20166e95dc11d4d6cc2dcef0a1df4e5182c95e3.jpg)
 
 You can also do some other tricks to increase your options even further. Using a card like [Mycosynth Lattice](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice) opens up Kurkesh to all the possibilities [Rings of Brighthearth](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rings+of+Brighthearth) has access to, while still retaining the one-mana trigger cost. Even Planeswalker abilities can be copied. Although it won't add more loyalty counters, since that's the cost to activate the ability rather than its effect, it won't remove any more either, and you'll still get an extra copy of the ability.
 

@@ -82,7 +82,7 @@ render_recovery:
   - Aquamoeba
   occurrences: 24
 ---
-![](http://www.wizards.com/sideboard/images/canat02/a933.jpg)
+![](https://i.ormos.uk/03/9d/039d64bff3f28901bfeb15f0478999134626fe4fd5e581284ca105e5f4935084.jpg)
 
 Pete Radonjic was once one of the top players in Canada. His accomplishments from back in the day include a Top 8 PT Columbus, a Canadian National Championship in 1998, and another appearance on the team in 1996. But after Nationals in 2000, he took quite a vacation. He's only here today because his friend Terry Lau called him to tell him he was qualified via rating. Radonjic then went on a four-week crash course of the last seven expansions in constructed and the entire *Odyssey* Block in draft.
 
@@ -94,7 +94,7 @@ Radonjic sat and thought for a long time about whether to mulligan his three-Isl
 
 His first play was a Wormfang Turtle, which doesn't help with mana issues. The 2/4 did a good job of holding off everything Fung put out, including Nullmage Advocate, Gravegouger, and Nantuko Tracer. But Radonjic had nothing to do except put out a Cephalid Scout that was dispatched with a Chainer's Edict.
 
-![](http://www.wizards.com/sideboard/images/canat02/a935.jpg)
+![](https://i.ormos.uk/f3/66/f366a60badea3a5b373acf79601ed2e432a398137b94aa0d3dc2a21421a96b9f.jpg)
 
 Fung grew tired of the Turtle and hid it under a Faceless Butcher. Radonjic didn't want to get hit, so he used Deluge as a Fog. Radonjic eventually drew a Swamp and used it to Toxic Stench the Tracer, and then Waste Away the Butcher mid-combat, wiping out a good portion of Fung's team. But Fung had more guys, and Radonjic had no life to play with. He came very close to stabilizing, but was eventually overrun. Those early turns of doing nothing really hurt.
 
@@ -117,7 +117,7 @@ Radonjic put out a Childhood Horror for offense and the Wormfang Turtle to play 
 
 Both players kept putting out ground creatures, and the Childhood Horror chipped away at Fung in the air. Fung eventually dealt with it with a Patriarch's Desire, but Radonjic put out another flier – Cephalid Scout – and enchanted it with Shade's Form.
 
-![](http://www.wizards.com/sideboard/images/canat02/a934.jpg)
+![](https://i.ormos.uk/8e/8b/8e8baf3613a39d5d4c9f8b6fd1a41c346eb1f22136011734e9446cd0d4b238ab.jpg)
 
 Fung put out a Nullmage Advocate with hopes of destroying the Shade's Form. It wouldn't be enough, however, as Radonjic had drawn a Gravedigger and used it to salvage the Childhood Horror. The Horror came back down, and Radonjic pitched a bunch of cards to his Earsplitting Rats to achieve threshold. Fung had no answers.
 

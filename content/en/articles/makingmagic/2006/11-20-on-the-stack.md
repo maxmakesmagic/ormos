@@ -89,7 +89,7 @@ Thereare a lot of positive things I can say about [The Great Designer Search](ht
 
 You see, the very first week of the GDS, the judges were reviewing the applicants' original card design tests, and a number of them had cards that referenced The Stack in their text. Universally, Aaron, Devin, Gleemax and I (the judges) said that it was a big no-no. That would have been the end of it had we not gotten a reaction I honestly hadn't expected. The public came out of the woodwork asking why. Not a quiet little "Oh, by the way we were wondering," but more of a "What kind of an idiotic rule is that?"
 
-![Time_Machine](http://www.wizards.com/magic/images/cardart/UNH/Time_Machine.jpg%0A%09%09%09)
+![Time_Machine](https://i.ormos.uk/52/96/52960331046cc0369d0837b99bec70c8f28d4948dc5aa105a675a492ba95600a.jpg)
 
 ![Time_Machine](https://i.ormos.uk/52/96/52960331046cc0369d0837b99bec70c8f28d4948dc5aa105a675a492ba95600a.jpg)
 

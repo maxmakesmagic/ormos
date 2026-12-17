@@ -135,7 +135,7 @@ render_recovery:
 
 *By Tim Willoughby* 
 
-![](https://www.wizards.com/sideboard/images/gpshi08/DoubleHeader.JPG)
+![](https://i.ormos.uk/55/e2/55e2a86ccef5f3f3c09753d21f90844cfe423b2c9fb0099572970f84a25fa8fa.jpg)
 
 I am writing the first leg of the coverage for GP Shizuoka from Heathrow Airport in England. There are those that have suggested that I am crazy for flying for a total of 24 hours to cover a Grand Prix, but the more I think about it the more I have come to the conclusion that given the opportunity, I would have been crazy not to. The one Standard Grand Prix before Pro Tour Hollywood? Located in the country that is not just a hotbed of innovation in constructed formats, but also one of my favourite places on the planet? I was always going to be a lock to be at this event when the opportunity arose. Next week I'll be in Vienna looking at Extended. In between I'll be back in England playing for my local shop in the first of a 'Grudge Match' style series, where the valiant heroes from Eclectic Games try to show those filthy curs at They Walk Among Us how to play Magic. I guess this must be what it feels like to be a Pro. 
 
@@ -163,7 +163,7 @@ If your traditional tournament report begins with the travel, then I can only re
 
 *By Tim Willoughby* 
 
-![](https://www.wizards.com/sideboard/images/gpshi08/Olivier1.jpg)
+![](https://i.ormos.uk/e1/dc/e1dceffc49e75323ae697c64cf6a2f383814d90ae0c52a6db6cb6dfc4b0eb4c6.jpg)
 
 While most of the players here in Shizuoka are relatively local, we do have one pro who has traveled slightly further for the event. Olivier Ruel made the big flight, and is staying with Masashiro Kuroda for the weekend to battle against Japan's best. When I asked him what he'd be doing for his three byes, he pulled out a book on how to write Japanese; following all his great experiences on the Pro Tour over here, he is now doing a degree in Japanese, and would be hard at work trying to get practice in between rounds. After having had a fairly easy semester studying English, a language in which he is already fluent, Oli is now working on something a little harder.
 
@@ -187,7 +187,7 @@ Nakano led off with a Treetop Village before powering out both Boreal Druid and 
 
 Heritage Druid? Fujita strikes again. 
 
-![](https://www.wizards.com/sideboard/images/gpshi08/R3_Yamaoka.jpg)
+![](https://i.ormos.uk/38/08/3808b2ad30a878ee06365d9f12a72d4e9ed6fe84627001a5392214631aef23db.jpg)
 
 While Yamaoka had a Bitterblossom off Island and Swamp, he looked a little on the back foot as Nakano played both Bramblewood Paragon, and Elvish Champion on turn 3. The Champion is exceptionally powerful against green decks, especially with a relatively low number of basic Forests in this variation on the elf deck. Against Yamaoka, the forestwalk would not be relevant, though the same could not be said for the size bonus that the champion granted.
 
@@ -195,7 +195,7 @@ Prior to the Nakano's next attack step, Namaoka had Pestermite to tap down Bramb
 
 Yoshitaka Nakano 1 - 0 Naoki Yamaoka
 
-![](https://www.wizards.com/sideboard/images/gpshi08/R3_Nakano.jpg)
+![](https://i.ormos.uk/87/e5/87e5e4c0d6e16fc205ee0d3ccf98102efc4bd2a1b8e5b66ff4b606349955ee27.jpg)
 
 While Yamaoka was on the play for Game 2, it was again Nakano who took the initiative, leading off with Boreal Druid, and following up with Heritage Druid and a second Boreal Druid. When he tried for an Elvish Champion as well, he was thwarted by Flash Freeze, but he still had a substantial amount of mana available fore future turns with which to deploy other threats. This new version of elves could definitely be explosive. 
 
@@ -249,9 +249,9 @@ Kenji had a Mind Stone and a second Cloudskate to suspend, while Naoki was the b
 
 The life totals were 20 to 15 in Shimizu's favour, but Kenji had a plan to redress this balance. First he swung in unimpeded with his Riftwing Cloudskate, then he played Aven Riftwatcher. Particularly good against burn, the 2/3 flyer is also a solid inclusion thanks to his higher than average toughness, holding off any number of otherwise awkward 2/2 flyers.
 
-![](https://www.wizards.com/sideboard/images/gpshi08/R5_Shimizu.jpg) Naoki, looking dapper in a suit and tie, calmly cast Into the North, thinning his deck and building his mana base along the way. With the Mouth of Ronom that he fetched, he would be safer from whatever tricks were on the way from Tsumura. Kenji played Body Double, copying Mulldrifter, and was responded to by Shimizu with a Makeshift Mannequin to get back his Mulldrifter. Everyone drew a lot of cards, and generally felt quite pleased with themselves. Kenji was behind slightly on life (11 to 16) but had more damage on the board, along with a large stack of lands with which to cast the cards in his hand. Initially at least, he held back, allowing a Makeshift Mannequin to get back Mulldrifter again, and only playing Venser later, to kill it once it was in play. Nothing Kenji had was stopping the Shriekmaw, who would continue to rumble in for three, getting past Kenji's team thanks to its fear ability.
+![](https://i.ormos.uk/3b/b2/3bb2effc2a583618fdd48458fb15cab0f74a3335ee12ea533eb5d0b5a7024d94.jpg) Naoki, looking dapper in a suit and tie, calmly cast Into the North, thinning his deck and building his mana base along the way. With the Mouth of Ronom that he fetched, he would be safer from whatever tricks were on the way from Tsumura. Kenji played Body Double, copying Mulldrifter, and was responded to by Shimizu with a Makeshift Mannequin to get back his Mulldrifter. Everyone drew a lot of cards, and generally felt quite pleased with themselves. Kenji was behind slightly on life (11 to 16) but had more damage on the board, along with a large stack of lands with which to cast the cards in his hand. Initially at least, he held back, allowing a Makeshift Mannequin to get back Mulldrifter again, and only playing Venser later, to kill it once it was in play. Nothing Kenji had was stopping the Shriekmaw, who would continue to rumble in for three, getting past Kenji's team thanks to its fear ability.
 
-![](https://www.wizards.com/sideboard/images/gpshi08/R5_Kenji.jpg)
+![](https://i.ormos.uk/d8/ba/d8bace29515d8a9c43c955e8adb8f2f85ee9fceb3255570ff688be801a227995.jpg)
 
 Naoki Evoked a second Shriekmaw, choosing not to play it so that presumably he could keep Mouth of Ronom mana up. This plan was thwarted though, by a Rune Snag, forcing Shimizu to pay if he wanted to off Venser. Shimizu did so, attacked, and passed the turn. Kenji cast Reveillark. While down on life, he was fast in a position to cause all manner of trouble, with both Reveillark and Body Double on the board. 
 
@@ -275,7 +275,7 @@ Kenji Tsumura wins 2-0!
 
 *By Tim Willoughby* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpshi08/Kenji-meets-Aleksi.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji meets Aleksi</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/53/68/536803d5bf89302c151642d09533e2da668ba53d5608a7a75de280bd20e2e0b6.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji meets Aleksi</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Right now, Alexi Briclot might be the busiest person at GP Shizuoka. As a Magic artist, he began work in Ravnica block with parts of the guildmage cycle amongst others. I recall interviewing him at GP Malmo, where he said that he had 'something special' coming up in a set that had yet to come out.
 
@@ -285,7 +285,7 @@ With the planeswalkers, and the chase rare of the set in Thoughtseize, Lorwyn ha
 
 Not only did he get a stack of planeswalkers signed by the Frenchman Briclot, but he also had a very special bit of art modification on his foil Garruk Wildspeaker. The eyes have it...
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://www.wizards.com/sideboard/images/gpshi08/artist0.jpg">&#10;          </div>&#10;          <div>&#10;            <i>One step above foil</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/b7/bc/b7bc7443745774789d1386a52ec35c3cbafad7907f147fb04fc4dd4b73694c69.jpg">&#10;          </div>&#10;          <div>&#10;            <i>One step above foil</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
   
@@ -333,7 +333,7 @@ Olivier Ruel 1 – 0 Ryuuichi Arita
 
 In preparation for the GP, Olivier had done some last minute testing of his deck in the trials on Friday in Shizuoka. There he had come to the conclusion that he was highly favoured against Reveillark decks, because, in his own words "You start the Game 2 turns before they do." With persistent threats like Bitterblossom, along with the distruption of countermagic, this seems like a reasonable assertion, and one that could mean a good metagame call from the Frenchman, who finds himself in a field where Reveillark decks are proving quite popular.
 
-![](https://www.wizards.com/sideboard/images/gpshi08/R8-Olivier.jpg) Ruel had the first play of Game 2, a Thoughtseize that took Mulldrifter over both Wrath of God and Body Double from a hand otherwise clogged with lands from Arita. One of those lands was a Mutavault, so Arita's turns weren't a complete waste. Olivier knocked on the top of his deck, fanned the top card with Anan Go's name card (from a previous feature match), looked at it and smiled. He played Bitterblossom and passed. He had a Rune Snag for Body Double when it came along, but was still worried about his draw. He played a Pestermite to keep Arita off Wrath of God mana, but Arita trumped, with a Reveillark, who looked troublesome given Arita's graveyard. It wasn't until a turn later that Arita played Wrath, now getting the benefit of Reveillark, who brought back Body Double and Mulldrifter, with the Body Double conveniently becoming a new Reveillark. 
+![](https://i.ormos.uk/31/5c/315c319a66ecd0e18149b3bae41fe2bf2e7468343c5467021fe7625f010ca23f.jpg) Ruel had the first play of Game 2, a Thoughtseize that took Mulldrifter over both Wrath of God and Body Double from a hand otherwise clogged with lands from Arita. One of those lands was a Mutavault, so Arita's turns weren't a complete waste. Olivier knocked on the top of his deck, fanned the top card with Anan Go's name card (from a previous feature match), looked at it and smiled. He played Bitterblossom and passed. He had a Rune Snag for Body Double when it came along, but was still worried about his draw. He played a Pestermite to keep Arita off Wrath of God mana, but Arita trumped, with a Reveillark, who looked troublesome given Arita's graveyard. It wasn't until a turn later that Arita played Wrath, now getting the benefit of Reveillark, who brought back Body Double and Mulldrifter, with the Body Double conveniently becoming a new Reveillark. 
 
 Oli was stuck on three lands, and when he drew Faerie Conclave, it wasn't exactly what he wanted to see. Arita attacked with a Mutavault and his two flyers, countering a Scion of Oona along the way. Body Double (pretending to be Reveillark) got double blocked, killing off two of Olivier's creatures, before dying and bringing back Body Double itself. Arita looked at Kazuya Mitamura in the crowd. They both turned back to Olivier and started laughing. 
 
@@ -351,7 +351,7 @@ Olivier carefully looked at his sideboard. Sower of Temptation would have been a
 
 After a mulligan, Olivier had a turn two Bitterblossom, but now turn 3 land. There was a Rune Snag to take out an evoked Mulldrifter, and the following turn he did find land, allowing a Pestermite to keep Arita off blue mana for a turn. The race was on, with Olivier at 12 from Bitterblossom and Mutavault, while Arita was at 15 from faerie beats. A Spellstutter Sprite on Careful Consideration bought a lot of tempo for Oli, who got to beat Arita down to nine before Wrath of God. Oli had a Cryptic Command, but there was a Rune Snag ready, and his board disappeared. 
 
-![](https://www.wizards.com/sideboard/images/gpshi08/R8-Arita.jpg) The board still contained Bitterblossom though, and soon it was joined by a second. Olivier dropped to 8 on his turn from his enchantments, but as Arita was on 7, he could probably leverage those creatures for enough to get there. The following turn he was on 6 life, but had 4 Faeries. At the end of turn, Arita played Venser, bouncing Ruel's Faerie Conclave. For Ruel, things looked tight. He would need a little more of that luck if he were to get there, especially after Arita followed up with Reveillark. 
+![](https://i.ormos.uk/5a/53/5a53beaac8a8e86d1f8823950ffcfceb431465bbeba95edf4ee133c0f5160668.jpg) The board still contained Bitterblossom though, and soon it was joined by a second. Olivier dropped to 8 on his turn from his enchantments, but as Arita was on 7, he could probably leverage those creatures for enough to get there. The following turn he was on 6 life, but had 4 Faeries. At the end of turn, Arita played Venser, bouncing Ruel's Faerie Conclave. For Ruel, things looked tight. He would need a little more of that luck if he were to get there, especially after Arita followed up with Reveillark. 
 
 For this game, Olivier had drawn more lands than he would have liked, and with each successive draw step he was a little lower on life, and a little more distressed about his position. 
 
@@ -367,7 +367,7 @@ Ryuuichi Arita wins 2-1
 
 *By Tim Willoughby* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpshi08/R9_kenji.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji Tsumura: just lucky?</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8c/a2/8ca262d0c0f2b3b3e1b311be8d2f50caba312671b853937904d076e3924854f6.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji Tsumura: just lucky?</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Kenji Tsumura long ago added the word 'lucky' when people describe him as a master, but it reaches a point where you have to think that there is more going on than luck. Thus far at GP Shizuoka, he has yet to drop a *game* with the Reveillark deck supplied to him by Shingo Kurihara. Kurihara himself sits on 6-2 going into the final round, where he will really need to win to ensure a day two appearance. Kenji is going for the day one sweep.
 
@@ -379,7 +379,7 @@ Ishimura played both Llanowar Elves and Bitterblossom before dropping to 9 on at
 
 Shintarou Ishimura 0 – 1 Kenji Tsumura
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpshi08/R9_ishimura.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shintarou Ishimura</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/35/55/3555fe5ec021bd75f89d7087caec384c307ecb93ec5ad1c5d4bb80f727f5e092.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shintarou Ishimura</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Following a mulligan from Ishimura, he had another great start with a turn 3 Doran, the Siege Tower. Kenji had a suspended Riftwing Cloudskate, but was short on land, and quickly dropped into single digits as Doran powered in alongside Treetop Village. The manland got bounced by Riftwing Cloudskate, and Kenji evoked Mulldrifter, still digging for his fourth land. In his discard step he got rid of two copies of Wrath of God – not a great sign.
 

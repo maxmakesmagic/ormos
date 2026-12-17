@@ -335,7 +335,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/draft_dutch.jpg"><br><i>The Netherlands came dressed for success.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/78/ae/78ae2897020567151e368665315e83b52598352f1706da95e8de0ad45cac474e.jpg"><br><i>The Netherlands came dressed for success.</i></td></tr></tbody></table>
 
 I am picking Netherlands for being the most prepared team this year, mostly because their striking orange team shirts complete with names embroidered upon the breast. If you look snappy, you play snappy. Right now Douwe van Noordenburg is leading his teammates Bas Postema and Wessel Oomens to a potentially strong finish, as they sit in fourth place. Standing in their way in third place is Team Norway. Not nearly as coordinated in their costumes, but Nikolas Nygaard, Tommy Hammer and Eivind Nitter are still clearly on top of their game just five points behind Portugal for second place, and seven from Team USA in first.
 
@@ -403,7 +403,7 @@ The Boros soldiers then swung in and had a good ol' punch-up with the Saprolings
 
 "Can you trade a Glare to me? I'll give you every rare I got. You sign it, I want a story to tell," Oomens laughed.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm19_norneth.jpg"><br><i>'Thanks for the memories…'</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/09/5c/095c4c217c57b2a5b83b82f70a7cad268237af5446ae8a56001ee12a25d74f74.jpg"><br><i>'Thanks for the memories…'</i></td></tr></tbody></table>
 
 "Nooo!" Nitter cried, shaking his head "…have you got a pen?"
 

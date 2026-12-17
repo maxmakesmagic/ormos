@@ -97,7 +97,7 @@ Just because the players to your immediate right are drafting black heavily does
 
 If you can feel that black is being cut off in the first pack, that means that your neighbors to your left can too. That means that you might be able to pick up a couple of good black cards in pack 2.
 
-<table><tbody><tr><td><div><div><img alt="Assassinate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Assassinate"></div></div></td><td><div><div><img alt="Gravedigger" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gravedigger"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Assassinate" src="https://i.ormos.uk/8b/fa/8bfafe80727c74b3ecd6f9688ed7d24ea262e15154def219342a280937261a1d.jpg"></div></div></td><td><div><div><img alt="Gravedigger" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gravedigger"></div></div></td></tr></tbody></table>
 
 You might get an [Assassinate](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) and a [Gravedigger](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) that you can play off of a [Terramorphic Expanse](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse) and 2 [Swamp](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s in your blue-white deck. Or you might be able to play a slightly larger black splash in your nearly mono-white deck.
 
@@ -107,7 +107,7 @@ In a *Shards* block draft you would care about how many people were in specific 
 
 But in M10 Limited, it doesn't matter all that much what color combinations the people at your table are drafting. You pretty much only care about how heavily each color is being drafted and whether those colors are being drafted as base colors or splash colors.
 
-<table><tbody><tr><td><div><div><img alt="Consume Spirit" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Consume+Spirit"></div></div></td><td><div><div><img alt="Tendrils of Corruption" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tendrils+of+Corruption"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Consume Spirit" src="https://i.ormos.uk/43/e1/43e16c5c96ae28727879e04750b92961b669d19748a5d733ee5115a789484327.jpg"></div></div></td><td><div><div><img alt="Tendrils of Corruption" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tendrils+of+Corruption"></div></div></td></tr></tbody></table>
 
 There might be a bunch of people at your table that are looking to splash black for Assassainates and [Doom Blade](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)s, but if none of them are playing black as a base color you'll be able to watch the [Consume Spirit](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit)s and [Tendrils of Corruption](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption)s fall into your lap.
 
@@ -147,7 +147,7 @@ The [Silvercoat Lion](https://web.archive.org/web/20090721000000/https://gathere
 
 How do you decide if and when it's worth switching into that underdrafted color that you've been passing all sorts of good cards in? Well, that's a tough question to ask, and it's especially tough when you have to make your pick in less than 30 seconds. 
 
-![Llanowar Elves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
+![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)
 
   
 
@@ -169,7 +169,7 @@ Yes, it sucks to sit back and watch as you see the deck that you could've drafte
 
 Sometimes you have to switch. For example, if you get a fourth-pick [Overrun](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun), you have to take it. I don't care if your first three picks are [Air Elemental](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental), [Vampire Nocturnus](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nocturnus) and [Consume Spirit](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit), which you passed three great green cards to take. You just take the [Overrun](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun). 
 
-![Overrun](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overrun)
+![Overrun](https://i.ormos.uk/8e/c8/8ec83d49de1aafb982ae43db9a5046c13881f7405abc65ee9cc85727965c7f11.jpg)
 
   
 
@@ -179,7 +179,7 @@ The card is just so good on its own, and when you get it fourth, you are getting
 
 [Overrun](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) is amazing. Even though it has three green mana symbols in its casting cost, I will do a dance for joy if I open it. But not all color intensive cards are powerful enough to bring about a jig.
 
-![Consume Spirit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consume+Spirit)
+![Consume Spirit](https://i.ormos.uk/43/e1/43e16c5c96ae28727879e04750b92961b669d19748a5d733ee5115a789484327.jpg)
 
   
 

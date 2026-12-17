@@ -389,7 +389,7 @@ render_recovery:
   - Wing Shards
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r16_okamoto.jpg">&#10;      <i>ラストエンペラー岡本 尋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/3b/42/3b4269e119a05f7fa0b85c03a5a8a5ce8fcb31c32e61c3b97d33f86dc857f3f6.jpg">&#10;      <i>ラストエンペラー岡本 尋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 １０勝４敗２分けという成績の二人には、ベスト８に進出する可能性は残されていないが、残りすべてに勝利するとベスト１６に入る事ができる。２００３世界選手権で準優勝した**岡本 尋**（愛知）と２００４世界選手権で６位だった**Terry Soh**(マレーシア)の熱い試合だ。
 
@@ -456,7 +456,7 @@ Sohが《嘘か真か/Fact or Fiction》をキャストし、《邪魔/Hinder》
 
 Sohはアップキープに《永遠のドラゴン/Eternal Dragon》を回収し、《陰謀団式療法/Cabal Therapy》を岡本に向けてキャストする。指定は先ほど確認した《ウルザの激怒/Urza's Rage》で、岡本の手札は《火+氷/Fire+Ice》と《金属モックス/Chrome Mox》２枚という寂しい状態になる。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r16_soh.jpg">&#10;      <i>Terry Soh</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/16/4f/164fae5fd1e4cbc23c3c9da78166984ef46909376359c7fa3420142a8d11d4b8.jpg">&#10;      <i>Terry Soh</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 そして、Sohが次のターンに《永遠のドラゴン/Eternal Dragon》をキャストしたところで時間切れ。岡本のターンを１とした延長追加５ターンに入る。一本取られている岡本は勝利しても引き分けにしかならないが、既に２回の引き分けをしているために、ここで３回目の引き分けをすると１回勝利した分のポイントを手に入れることとなる。
 

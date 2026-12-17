@@ -241,7 +241,7 @@ Sitting down at the feature match area, I was eagerly anticipating seeing the de
 
 His opponent this round is one of the best players on the planet. Period. He has amassed such a large number of Pro Points it's almost hard to believe that he has yet to crack the Sunday stage of a Pro Tour. If his Dredge deck can continue to churn out turns like it did in the last round, he may be able to do more than Top 8.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptval07/r2fm_lachmann_morita.jpg"><br><i>Chris Lachmann is playing fair, but Masahiko Morita's dredge deck is playing a different game altogether.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/be/35/be35824ec81b2d7cc2dbbe6a05988e90e613b846ef6c9b79112977efe6f12449.jpg"><br><i>Chris Lachmann is playing fair, but Masahiko Morita's dredge deck is playing a different game altogether.</i></td></tr></tbody></table>
 
 Lachmann won the die roll and decided to play first. Die rolls can mean so much in this format with the overwhelming aggressiveness of some of these decks, and in this matchup in particular. After both players decided to keep their opening hands, Lachmann started the game with a Temple Garden and an Isamaru, Hound of Konda. Morita considered his options a while before deciding on a Watery Grave-fueled Careful Study. After doing a bit of homework, Morita sent a Stinkweed Imp and a Wonder to his graveyard.
 

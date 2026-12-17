@@ -48,7 +48,7 @@ Before the start of the game Trey was complaining about how he had been screwed 
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/887.jpg)*Trey van Cleave*
+![](https://i.ormos.uk/6b/97/6b979b4e748b907d55cea3ea2af39f2b5062830779da51733124e1ad40d69546.jpg)*Trey van Cleave*
 
 Trey thought for a long time about his opening draw going second in the first game, and decided to keep a one-land hand. Without drawing another one by his second turn he had to discard, and meanwhile Ryan had summoned a Rogue Kavu and cast Armadillo Cloak on it on his third turn.
 
@@ -66,7 +66,7 @@ Fuller cast Pouncing Kavu. "Is he swinging?" asked Trey. "No". "Oh he's just chi
 
 Despite this, Fuller was far from finished, as he removed the Slayer with Tribal Flames and played Power Armor. He also had Nemata, Grove Guardian and Questing Phelddagrif, but he had to discard these to Trey's Hypnotic Cloud with kicker, and Trey was certainly in trash talking mode, swinging in with the Hooded Kavu every turn and deriding everything Fuller cast, since it could not block his Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/886.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/93/aa/93aa2870d6cdd16cb3b3a0a307edb840a7915fd52bc8770452cba7c10975e92d.jpg)*Ryan Fuller*
 
 After a few turns of attacks with the Hooded Kavu, Ryan was forced to concede as he could not draw a removal spell for it - and the top card of his library was the Tribal Flames. It almost certainly could not have helped him since Trey had by then drawn a Recover for his Phyrexian Slayer or Kavu if it died.
 

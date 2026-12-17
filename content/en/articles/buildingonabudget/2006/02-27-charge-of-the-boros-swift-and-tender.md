@@ -87,7 +87,7 @@ render_recovery:
 ---
  
 
-![Skyknight Legionnaire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyknight+Legionnaire)
+![Skyknight Legionnaire](https://i.ormos.uk/17/c6/17c6546e93123d9bdd712b34e98bae97173394bcb24a3ea335d97dc5f2b7234a.jpg)
 
 Greetings and welcome to my last preconstructed deck evolution! I enjoyed the debate on last week's Message Boards about which one should be the focus of this last experiment. Some said it should be Night Terrors, [the deck we created](/en/articles/buildingonabudget/2005/10-10-interlude-my-mirage-precon-part-2). Others said the last deck should be Domain or Sunburst, to embrace the five colors of **Magic**. Still others said I should let my hair down to embrace big spells a la Pulverize or Wicked Big. Most people picked out the preconstructed deck that they associate with their introduction to **Magic**. Very little consistency existed among the decks people discussed.
 
@@ -107,7 +107,7 @@ For those of you new to the column who don't know what I mean when I say “prec
 
 Remember - these are guidelines, not rules. I can decide to violate them on a whim, and if past experience is any guide, I'm almost sure to add more than five cards at some stage in this series. Why have guidelines at all, then? For me, these guidelines are a way of taking my time, going slow, and savoring each change to the deck. For you, it's a rare opportunity to watch someone plod his mental way through a deckbuilding process and see what choices he makes and why. You won't always agree with my choices (in fact, I hope you don't), but even disagreement is instructive. The best possible outcome for these articles is for you to be inspired to make your own deck, following your own path. My only request is that if you make a different deck that seems to work for you, please post it on the Message Boards so that others can benefit from it.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_jm141_picMain_en.jpg)
+![](https://i.ormos.uk/45/9e/459ed4fe75cab03b7cd4f5dc4ab1d73b5db47e7ac08c6203d16189cac09cecfc.jpg)
 
 ### Charge of the Boros First Takes
 
@@ -192,7 +192,7 @@ What's interesting about tackling a deck that has been in **Magic's** collective
 
  
 
-![Lightning Helix](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)
+![Lightning Helix](https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg)
 
 *4) Power*: Both rares are solid but certainly not bombs. [Lightning Helix](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) is far and away the best spell in the deck, and a well-timed Helix will make up for a lot of ills. Still, the number of generally-accepted Constructed cards like [Boros Swiftblade](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Swiftblade), [Skyknight Legionnaire](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire), and [Bathe in Light](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bathe+in+Light) are far outweighed by the anemic likes of [Dogpile](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dogpile), [Ordruun Commando](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordruun+Commando), and [War-Torch Goblin](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War-Torch+Goblin). I'm not sure this makes the Boros deck any less powerful than the other precons in *Ravnica*, but it certainly means that you can expect changes to the existing cards in the deck.
 
@@ -210,7 +210,7 @@ Ready? Steady? Go!
 
  
 
-![Glacial Ray](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Ray)
+![Glacial Ray](https://i.ormos.uk/42/e0/42e008163446a9b3377ae8d6d30d328248f6e85f90a93ee57a9c37da6531ec21.jpg)
 
 *Game 1: Red/Green/Blue Kamigawa*
 
@@ -240,7 +240,7 @@ Okay, 3-2 is a better start than I expected, although all playtesting results in
 
 ### When Inspiration Double Strikes
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_jm141_pic1_en.jpg)
+![](https://i.ormos.uk/55/64/5564cd6e4cf7dd23988a572b2932adff5f05e541d7fd586ab635c62f7024e4a6.jpg)
 
 The question is... Changes to what end? I've said that I don't want to make a generic Boros Aggro deck, but what else is there to do with this deck? For a minute or two, I toyed with taking a radical left turn and embracing a Flowstone deck. I also thought about centering the deck around [Rally the Righteous](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Righteous) for a tricky “surprise untap” deck. Honestly, I didn't think either of these ideas had enough legs to survive. Basically I was afraid that I would eventually hit a dead end, which would be a shame in my last series.
 

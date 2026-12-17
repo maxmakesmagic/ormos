@@ -37,7 +37,7 @@ archive_source:
   sha256: 0d1061f7f008684c417b344035dc9015f5626cdb7a382904ee76dcc16df8ca22
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/711.jpg)
+![](https://i.ormos.uk/f8/0a/f80a8b6c528b1d70f6461dfef100e3ab97b268b07d8cc21bca02540b98590171.jpg)
 
 Austria's Benedikt Klauser rolled into the Pro Tour LA semi-finals by pushing past Finland's Erno Ekebom in the longest of the quarter-final matches, 3 games to 1. Despite two mulligans, Klauser consistently developed better and faster than Ekebom, leading a mostly one-sided match.
 
@@ -49,7 +49,7 @@ Ekebom's first creature was again a Metathran Zombie, to which Klauser responded
 
 The two traded a few attacks, but when Ekebom summoned his second Shoreline Raider, his plan started falling into place. Stalling Klauser's two beefy Kavu on the board and bouncing the rest of what the young Austrian played, Ekebom pecked away at his life total. Klauser looked to equalize when he played for the second time a kicked Benalish Lancer and then on the ensuing turn played on it an Armadillo Cloak. Unfortunately for him, Ekebom targeted the Lancer with Agonizing Demise. The response was a scoop.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/713.jpg)
+![](https://i.ormos.uk/cf/7e/cf7e87e293113388237a1510d026c7bb6360ec414768037d701b637bbb4f91b4.jpg)
 
 Game 3 was an interesting affair that saw multiple momentum shifts. When it came to sideboarding, Klauser thought long about returning the Djinn to the mix, but eventually decided not to. He bluffed a mulligan, long considering his excellent starting hand, which included two Angels, a Thornscape Apprentice, an Explosive Growth and a Might Weaver. Ekebom played a Duskwalker without kicker, but lost it when he tried to trade for the attacking Apprentice. Klauser used the non-Kicked Growth, and was off to the races.
 
@@ -61,7 +61,7 @@ On his own turn, Ekebom returned the Mourning to his hand and put it on the Ange
 
 On his turn, Ekebom thought for a long time. His Attendant attack was uncontested, dealing his first damage of the game to Klauser. He then played a Swamp and Yawgmoth's Agenda. With a graveyard full of goodies (two Recoils, Wash Out, Probe, Fact or Fiction, Duskwalker, and Shoreline Raider), it seemed as though he might be able to equalize the match. It was not to be. The combination of the Apprentice's tapping ability and the Nomadic Elf's mana-washing ability were too much. The Apprentice allowed attacks to go through; the Elf kept the Angel untargetable, when Ekebom tried to play Agonizing Demise on it during Klauser's upkeep. When Klauser said "Wash," Ekebom said "scoop."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/715.jpg)
+![](https://i.ormos.uk/02/55/02554ba76e9690e6912f91929bfb9c19b8e89f6db0115fa982dfffaf1a5b8baf.jpg)
 
 Game 4, even with a Klauser mulligan, was never close. After having finally decided his Serpentine Kavu was useless against the multiple Shoreline Raiders, he sided it out and brought back in the Ruham Djinn. The Djinn showed up in his initial hand, but was the only non-land - none of which were white. His next draw was far better: 2 land, Angel, Acolyte, Cloak and Lightning Dark. On turn 3, he Cloaked the Acolyte; on turn 4 the Angel showed up. Turn 5 another Angel and the Apprentice showed up. This could have made him vulnerable to Wash Out, but Klauser obviously smelled blood. Two turns and a Might Weaver later, the life totals stood 32-2. Ekebom in desperation played Probe, hoping to find an answer. Recoil was all he could muster, playing it on the Armadillo Cloak when facing down an all-out attack. It didn't matter. Klauser saw that the Weaver could give an Angel Trample, dealing the killing blow.
 

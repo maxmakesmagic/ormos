@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## Manuel Bucher vs. Marco Cirigliano
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpzur04/fin1.jpg)
+![](https://i.ormos.uk/8e/61/8e6107f8a8aca845b97516a8c94a659ca16bd78823ebacfed85d708f8eb111b7.jpg)
 
 It's been a long, hot weekend and everyone is just about aching to leave this tournament. But they still have one battle to win. Will the hometown hero Manuel Bucher, he of "mulligan to five and still steamroll you" quarterfinals keep the trophy home or will Marco Cirigliano, he of "I love playing tricks with [Crystal Shard](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard) while cruising through the tournament" fame make the Italians every more noisy than they are right now?
 

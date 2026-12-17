@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/172.jpg)The Final between Noah Boeken (NL) and Erno Ekebom (FIN) 
+![](https://i.ormos.uk/b4/65/b465bca31028cbd2b66dce3925d5177d6386fd395ec902f3dc4d43111696ba56.jpg)The Final between Noah Boeken (NL) and Erno Ekebom (FIN) 
 
 Noah was playing a red/green/white deck with questionable mana distribution. An example of this would be having only 4 white mana producers for a turn 2 Llanowar Knight (of which he had 2). The Knights were in the main deck primarily because his first opponent was black, but he kept them in after boarding most of the time anyway. He had a fairly even mana curve though with a couple of great cards in this match-up: an Angel of Mercy and a Verdeloth the Ancient. 
 

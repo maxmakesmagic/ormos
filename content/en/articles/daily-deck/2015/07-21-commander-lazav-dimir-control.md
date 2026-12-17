@@ -81,7 +81,7 @@ When *Gatecrash* was released, there was a small amount of hype for Lazav but he
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whispering+Madness)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispering+Madness)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memory+Jar)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar)
+[![](https://i.ormos.uk/37/4c/374ca96e0fa01f2fd11b74c502a81cae97d5a660bb4584b46d71f7c73f740e07.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Notion+Thief)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Notion+Thief)
 

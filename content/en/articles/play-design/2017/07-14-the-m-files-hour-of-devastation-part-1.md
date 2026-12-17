@@ -80,7 +80,7 @@ If you'd like to put a face with each name, click below to meet our commentators
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF** – Ethan Fleischer, designer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg)**AP** – Adam Prosak, developer
+![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP** – Adam Prosak, developer
 
 ![](http://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT** – Melissa DeTora, playtester
 
@@ -96,7 +96,7 @@ If you'd like to put a face with each name, click below to meet our commentators
 
 ![](http://media.wizards.com/2017/images/daily/authorpic_natmoes.jpg)**NKM** – Nat Moes, editor
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_monsjohnson.jpg)**MJJ** – Mons Johnson, *Duel Masters* designer and *Magic* playtester
+![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ** – Mons Johnson, *Duel Masters* designer and *Magic* playtester
 
 ![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR** – Jules Robins, designer
 

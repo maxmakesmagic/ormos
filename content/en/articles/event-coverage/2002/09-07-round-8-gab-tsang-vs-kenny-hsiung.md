@@ -52,7 +52,7 @@ archive_source:
   sha256: 65f8bbdf9521e0f6eb8b01dd42de439c6b3f55f8dfddd53fb7b7782cd4b636ad
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a940.jpg)
+![](https://i.ormos.uk/96/df/96df8b46b791607e54675ab73200629f876cddd1778cddf9d02c4cea69550fc9.jpg)
 
 "Is it nine o'clock?" said Gab, smiling. "It feels like four! I'm having fun."
 
@@ -78,7 +78,7 @@ Gab Careful Studied into a double-[Wonder](https://web.archive.org/web/200209070
 
 Tsang 0 - Hsiung 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a941.jpg)
+![](https://i.ormos.uk/c2/ea/c2eabea71fafe2be1e386cd4dabb73713d329f9c49849fc28276133ff803419e.jpg)
 
 Neither of them mulliganed, and they looked like a mirror match for a second with two islands staring at each other... But Gab didn't [Careful Study](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study), instead choosing to drop a [Catalyst Stone](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catalyst+Stone). "Sure," said Kenny, fingering his cards.
 
@@ -92,7 +92,7 @@ Gab went for Spec #2, which met Kenny's [Envelop](https://web.archive.org/web/20
 
 Anyway, the Judge concurred with Gab's deep analysis of the situation; Kenny should just pay the mana and received a Procedural Warning. Since he had no previous warnings, this meant bupkiss. The game continued.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a944.jpg)
+![](https://i.ormos.uk/56/40/564011a187efc25a874450bd223e438fe8c64d541df5a1b44a0f1cc4ac66ecf0.jpg)
 
 The Mongrel continued its assault, snapping and biting Kenny down to six. Gab cast [Wonder](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) to add pressure, but it met a [Ghastly Demise](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Demise) the moment it hit the board. Unfortunately, Kenny's hand was the control player's nightmare: He had a hand full of Logics and [Envelop](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop)s, but nothing to deal with the threat that was actually on the board. Gab attacked, and though he could drop his whole hand and end the game right here, he didn't know that; rightfully afraid of a well-timed Burst, he gave Kenny another turn to draw an answer. His answer, however, was, "A quick and merciful death"... And the next turn, Gab dropped the two cards to the Mongrel for the win.
 

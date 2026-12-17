@@ -50,7 +50,7 @@ Johan Sadeghpour of Sweden is used to being the highest-placed representative fr
 
 "Kenny is the coming thing in Swedish **Magic**," says the affable Johan. "He constantly wins the Swedish PTQs, and then builds his own control decks—he just loves control. Unfortunately his studies mean that he isn't always able to devote time to test for big events."
 
-![Goblin Sharpshooter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
+![Goblin Sharpshooter](https://i.ormos.uk/b2/6a/b26af3ba349483528fc8c3a3bd96adae62a00ee9100441d03eb0dd40c6c6d7b5.jpg)
 
 As for Sadeghpour, he finds himself at 7-2 after a Round 9 victory this morning. And his deck? Well, it's been around forever, it's popular with every level of player, with something to offer Timmy, Jonny and Spike. Here at the Pro Tour of course, Spike is the one that matters. And for Sadeghpour, the arrival on the scene of Elves! in such high numbers is music to his ears.
 

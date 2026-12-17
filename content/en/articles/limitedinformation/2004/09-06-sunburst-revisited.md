@@ -293,7 +293,7 @@ This is a good example of a deck that is part Affinity and part Sunburst.
 
 This draft started with the [Icy Manipulator](https://web.archive.org/web/20040906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator) and quickly got more into Blue with the Hoverguard and the [Domineer](https://web.archive.org/web/20040906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer). A [Juggernaut](https://web.archive.org/web/20040906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) and some Myrs were picked early but the pickings were fairly slim after that. The two artifact lands were taken above various playable and semi-playable cards in other colours. 
 
-![Leonin Bola](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leonin+Bola)
+![Leonin Bola](https://i.ormos.uk/a5/18/a518031596e42f6710c6035a0ab540b8fd991b0a77a86141f7b1d5f7bd77b96a.jpg)
 
 I first-picked the Bola with the intention of grabbing all the [Trinket Mage](https://web.archive.org/web/20040906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage)s I could get in *Fifth Dawn*. After cutting Blue/Affinity heavily in *Mirrodin* the blue cards came my way in *Darksteel* with the Engineer, [Spire Golem](https://web.archive.org/web/20040906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem) and the Behemoth all making their way to me in the first few packs.
 

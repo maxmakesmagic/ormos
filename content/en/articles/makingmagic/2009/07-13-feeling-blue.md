@@ -118,7 +118,7 @@ Here's how my list is going to work. I'm going to group mechanically identical c
 
 All four of us wanted a one drop 1/1 Faerie. The main difference is that two of us had been Head Developer and two of us hadn't. The ones with heavy development experience were aware that [Flying Men](https://web.archive.org/web/20090713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flying+Men) was acceptable. Brian and I, not aware of this, assumed we'd have to have a drawback, "high flying" being the obvious choice. This card made it into the set as [Zephyr Sprite](https://web.archive.org/web/20090713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zephyr+Sprite).
 
-![Merfolk Looter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)
+![Merfolk Looter](https://i.ormos.uk/36/c9/36c92bca6d3cb3d2a8a42540a8538ba6eebc849741f9b62fb3b3ddb73a8ff3f8.jpg)
 
 > **Merfolk Looter /\[Researcher\]** (Aaron, Brian, Devin & Mark)  
 > 1U  
@@ -152,7 +152,7 @@ The majority opinion, and the reason [Divination](https://web.archive.org/web/20
 
 ### 3 Votes
 
-![Horned Turtle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horned+Turtle)
+![Horned Turtle](https://i.ormos.uk/17/b6/17b687e0f34ccb2c852e6da7ae7811b61ba844826e7cfb2a785aff9fc2a524e8.jpg)
 
 > **Horned Turtle** (Aaron, Brian & Devin)  
 > 2U  
@@ -190,7 +190,7 @@ Here is another card that made it all the way to print. Everyone but myself put 
 > 2/2  
 > Flying
 
-<table><tbody><tr><td><div><div><img alt="Snapping Drake" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapping+Drake"></div></div></td><td><div><div><img alt="Wind Drake" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wind+Drake"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Snapping Drake" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapping+Drake"></div></div></td><td><div><div><img alt="Wind Drake" src="https://i.ormos.uk/9c/97/9c979765e19c3fdd753b672435a63e90609b24efc78b7840070dfc20a635b84c.jpg"></div></div></td></tr></tbody></table>
 
 Devin was the odd man out on this card. Why? Because common blue has a fork in the road. Which common flier do you want, [Snapping Drake](https://web.archive.org/web/20090713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake) (3/2) or [Wind Drake](https://web.archive.org/web/20090713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake) (2/2)? Devin obviously went for the [Wind Drake](https://web.archive.org/web/20090713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake). The reason the rest of us went for [Snapping Drake](https://web.archive.org/web/20090713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake) is twofold. First, there are more interesting ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg) 2/2 choices in blue common. Second, [Snapping Drake](https://web.archive.org/web/20090713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake) is a better card for Limited, and blue has some recurring Limited issues that forces us to push areas in blue common that are good in Limited (counterspells are not that good in Limited most of the time). Interestingly, the final call was to put both into the set.
 
@@ -464,7 +464,7 @@ Devin liked shrinking enough that he included an Aura and an instant. The instan
 
 I've always talked about how blue had a larger slice of the color pie than other colors. Here's yet another ability of blue that we couldn't fit in the set, color changing.
 
-![Negate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)
+![Negate](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)
 
 > **Mana Leak** (Brian)  
 > 1U  
@@ -497,7 +497,7 @@ For some reason, I seemed really gung-ho on blue being able to let creatures unt
 
 This turned into the slightly more powerful [Convincing Mirage](https://web.archive.org/web/20090713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Convincing+Mirage).
 
-![Ponder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
+![Ponder](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)
 
 > **Ponder** (Aaron)  
 > U  

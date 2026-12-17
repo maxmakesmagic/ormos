@@ -252,7 +252,7 @@ render_recovery:
   - Thought Nibbler
   occurrences: 312
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a617.jpg)
+![](https://i.ormos.uk/7c/c7/7cc793ab8a07870761c92fa4a7683b7b7a34010d2fa517637ae0ff83c7aad87e.jpg)
 
 If history has taught us one thing, it is to never count out the United States team. Last year, the accomplished Trevor Blackwell came to Worlds with two unknown commodities in Eugene Harvey and Brian Hegstad. On day one they had a combined record of 6-12, headed by Blackwell's 0-6 record. After spectators and participants alike had counted out the Americans, they went on a 16-2 tear in draft on their way to Sunday and a surprising victory. 
 
@@ -264,7 +264,7 @@ Ranks stopped a Barbarian Lunatic cold with Phantom Tiger, and Otarian Juggernau
 
 Franz started off with an impressive board of Militant Monk and Ember Beast, but Ross had the ever-annoying Shieldmage Advocate hanging around. It was joined by Possessed Nomad, then Battlewise Aven and Benevolent Bodyguard to make the concept of coming through for damage very foreign to Franz. Balshan Griffin added more offense in the sky, and a second Advocate made things even worse. With a draw of eleven land and five spells, Franz was ill-equipped to deal with Ross' draw and lost. 
 
-![](http://www.wizards.com/sideboard/images/worlds02/a618.jpg)
+![](https://i.ormos.uk/81/ca/81ca608b72ca8b1c8f273a6cbb5e900cbeb0ee4c4b859690e5e569ee800faf64.jpg)
 
 Penman's Frightcrawler and Basking Rootwalla were doing a bad job of holding off Harvey's Possessed Centaur and Aquamoeba with Ghostly Wings. Execute did deal with Harvey's Hallowed Healer, and Acorn Harvest provided a little more to work with. Harvey Spelljacked a Boneyard Slasher, and eventually cast it when Aquamoeba got him to threshold. That flying team was good enough to give Harvey the first game. 
 

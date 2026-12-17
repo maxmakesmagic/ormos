@@ -460,7 +460,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpnat02/953.jpg) 両者、がっちりと握手して試合開始。先行は東野。
+![](https://i.ormos.uk/41/ed/41ed311122f56d6ad93ca2d55ffc808428a9a6c281bb0f9435c82d3b4ad503a0.jpg) 両者、がっちりと握手して試合開始。先行は東野。
 
 静かな立ち上がりから先に動いたのは後攻の石田。《虚無魔道士の代言者/Nullmage Advocate》を召還。これに対し東野は《土喰い豚/Petravark》を召還、石田の森を隠す。
 
@@ -506,7 +506,7 @@ render_recovery:
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/jpnat02/951.jpg) 東野の先行で 3 本目スタート。
+![](https://i.ormos.uk/e4/64/e464fa3bc27ae99ab0e2abd14c13abb40de78640e1d379377cf134e863863377.jpg) 東野の先行で 3 本目スタート。
 
 東野は《陰謀団の拷問者/Cabal Torturer》、《囁く影/Whispering Shade》と連打。
 

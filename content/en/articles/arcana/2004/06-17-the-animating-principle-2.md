@@ -73,7 +73,7 @@ Planeswalkers have been animating enormous artifacts since the time of the *Limi
 
 *   **[Karn, Silver Golem](https://web.archive.org/web/20040617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem)** - Fast forward to Urza's block. This Golem Legend brings with it the power to awaken massive armies of artifacts for temporary but powerful swings into combat. From this point on, artifact-animating spells in **Magic** all allow the artifact to keep its prior abilities.
 
-![Karn, Silver Golem](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karn%2C+Silver+Golem)
+![Karn, Silver Golem](https://i.ormos.uk/1f/36/1f3665e8f66e5a230b9105b0d253d9f8e6180a43dafbf74115646693274bcb32.jpg)
 
 *   **[Karn's Touch](https://web.archive.org/web/20040617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%27s+Touch)** - The appropriately-named instant from *Mercadian Masques* is a one-off effect of the pacifistic golem.
 

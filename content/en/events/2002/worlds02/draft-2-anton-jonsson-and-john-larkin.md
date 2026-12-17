@@ -679,7 +679,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a828.jpg)
+![](https://i.ormos.uk/05/8e/058e3b9f148233bbd3f399df52067a8624b78fc646c99b89f628b0142119606c.jpg)
 
 Anton Jonsson and John Larkin had to be thinking about the national team competition when they sat down for the second draft on Thursday. Their 7-2 records earned them a seat on table 2, but even more important they are each national champions and their countries sit first and second in the team competition. Larkin's Irish squad is a slim one point against of Jonsson's Swedes. Jonsson has been on quite a tear this season, with two Top 8's and counting for the rising star of Team Punisher.
 

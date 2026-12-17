@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *Por Alejo Zagalsky*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/LAC00/images/sat90.JPG)
+![](https://i.ormos.uk/78/eb/78eb152c85f9d19237d9d4f966bf77ab74d06f7ac3bcc2d1be21e69733be91f3.jpg)
 
 Thomas es uno de los 4 Brasileros que pasaron al Top 8, y está jugando con el mazo mas popular del momento: Replenish.
 

@@ -574,7 +574,7 @@ Speaking of Pro Tour and writing (gosh, my segue ways are fabulous this week), I
 
 **3\. Sam Gomersall**. Although I don't know him very well personally, I love the *idea* of Sam Gomersall. He's a guy that lays it all on the line for the enjoyment of **Magic**. He's constantly drafting online and when he isn't, he's on a plane somewhere to an event. I've heard tales of him turning pocket change into money for dinner by winning bets at pool and **Magic**, and he mentioned in one of his online reports that he blew his entire stash of winnings on ***Magic** Online* drafting five colored Aura decks just for kicks. Sam really captures the ups and downs of the “professional gamer” in my eyes.
 
-![](http://www.wizards.com/sideboard/images/usnat05/t8_reeves.jpg)
+![](https://i.ormos.uk/e8/c7/e8c73d384243cefcade74651d590be6bf65a1ef7b16f442d5306c7ebccb8ef59.jpg)
 
 **2\. Tsuyoshi Fujita.** Fujita has several years on most of the guys on this list, but those years have given him the wisdom to really contribute to **Magic** on many levels. In this age of net-decking, Fujita upholds the importance of the deckbuilding visionary, continually investing hours and hours of his own time to come up with creations that the rest of us can enjoy. Without people like Fujita, Magic would be a much more boring game.
 

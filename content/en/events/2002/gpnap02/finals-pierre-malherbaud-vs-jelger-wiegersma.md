@@ -83,7 +83,7 @@ render_recovery:
   - Ghostly Wings
   occurrences: 42
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a871.jpg)
+![](https://i.ormos.uk/22/c9/22c956e7717f06d7f211f6f13666c3fc796ea0f32413308470dccba42ae54cf8.jpg)
 
 Only one match left to decide the champion of Grand Prix-Naples. On one side is an in form Dutch player – Jelger Wiegersma, with a Top 8 in Grand Prix-Heidelberg already in this format. On the other is the two-time French Champion Pierre Malherbaud, who has already completed the difficult task of knocking Kai Budde out of a Top 8.
 
@@ -129,7 +129,7 @@ Millikin was first on the rack and a Farmhand went hunting for land before it wa
 
 Malherbaud summoned a Crashing Centaur and now Wiegersma had only one nervous looking Dreamwinder to hold off that, a Wild Mongrel and two chattering Squirrels.
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a866.jpg)
+![](https://i.ormos.uk/6b/d5/6bd523d0635c6bea3abc37d0663d2e5ce8dc10ad2efd8010d2e8da27689de281.jpg)
 
 Wiegersma wasn't afraid to use massive overkill as Waste Away sent the annoying Torturer to the graveyard and also gave Wiegersma Threshold to improve a Seton's Scout that galloped out of his hand.
 

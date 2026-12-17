@@ -79,7 +79,7 @@ archive_source:
   sha256: e19a49b4a40d642b1a06651cf88556aefd920b5d3e1e7140b02bc5f323babd97
 render_recovery: []
 ---
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/images/worlds04/trophy_money.jpg) Pro Tour Philadelphia will experiment with a radically new payout schedule when it happens May 6-8. Instead of basing prize winnings on the final standings, players will be playing for a certain set amount of cash in each and every round. Loosely based off of the "skins" style payouts seen sometimes in sports like golf or bowling, this change should make for a very exciting event.
+![](https://i.ormos.uk/39/94/3994d762a403443c2a9b2e184742360211d1b3fb1e20290f1379143f842fe0c6.jpg) Pro Tour Philadelphia will experiment with a radically new payout schedule when it happens May 6-8. Instead of basing prize winnings on the final standings, players will be playing for a certain set amount of cash in each and every round. Loosely based off of the "skins" style payouts seen sometimes in sports like golf or bowling, this change should make for a very exciting event.
 
 Here's how the experimental payout will work:
 

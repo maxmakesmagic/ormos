@@ -44,7 +44,7 @@ archive_source:
   sha256: 6ff896e204f198fdb28557114adc7bf2430fcfb660f1e1c1c9865d4612ddb050
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdet03/a930.jpg)
+![](https://i.ormos.uk/c1/64/c164375d5802460af8837e8a6549ffd384afc3741a400b8736904db5915b4863.jpg)
 
 Former National Champ Eugene Harvey never looks like he’s having a good time, not even when he’s winning. A model of concentration, he never so much as cracks a smile. This weekend he’s playing Slide, and needs to win out to make Top 8, thanks to an unintentional draw. His opponent is former JSS’er Max McGuffin, who is running an atypical Goblins build that boasts Bloodstained Mires to enable Cover of Darkness out of the sideboard.
 
@@ -54,7 +54,7 @@ It looked like it would be enough, since McGuffin still couldn’t find a third 
 
 Harvey 1 – McGuffin 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdet03/a932.jpg)
+![](https://i.ormos.uk/72/b3/72b3bec29c64d4d87adfe9d927c732f8b9a37c020f21508871ec0c50911d8296.jpg)
 
 After extensive shuffling, they were ready for game two. McGuffin got in with Goblin Piledriver, but Harvey had the Silver Knight on turn two to stop it in its tracks. McGuffin went a different route, busting out Sulfuric Vortex. Harvey swung in with his Knight and fronted Wing Shards. McGuffin looked at his Goblin Warchief and agonized. He cast it, but held back, passing the turn to Harvey, who Carbonized the Warchief.
 

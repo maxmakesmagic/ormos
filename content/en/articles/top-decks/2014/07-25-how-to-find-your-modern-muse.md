@@ -85,7 +85,7 @@ Once you become more comfortable with the format and the various decks it contai
 
 On to some sweet decks!
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki,%20Mirror%20Breaker)
+![](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birthing%20Pod)
 
@@ -188,7 +188,7 @@ Overall, it is close between the two decks, although Melira is more consistent, 
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snapcaster%20Mage)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning%20Bolt)
+![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restoration%20Angel)
 
@@ -350,7 +350,7 @@ If you want to play beatdown but don't want to get your hands dirty with one-dro
 
 The last deck I want to talk about is truly a labor of love, and the best example I can use of just playing a deck you really want to play.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s%20Tower)
+![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unburial%20Rites)
 

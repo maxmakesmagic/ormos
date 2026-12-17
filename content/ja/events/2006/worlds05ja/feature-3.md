@@ -51,7 +51,7 @@ render_recovery: []
 
 三日目に日本勢が獲得した合計点数は、281点。これは三日間で最も少ない数字だが、三日目ともなると、目の無くなったプレイヤーがドロップしたり、必要に応じてIDを選択するので、一概に比較できないものだ。そこで、参考資料として、上位20名に限った数字を調べてみよう。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/jtop8.jpg">&#10;      <i>The Top 8!</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/5d/a8/5da8ac89544bfbbcc3a9f27299eb4bbf03967e398a1899044d71f658fbadb2f6.jpg">&#10;      <i>The Top 8!</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 20名の合計得点は213点。一人辺りの平均得点は約10.7点。初日に行ったスタンダードの11.9点には及ばないが、ほぼ平均して４勝している計算なので、十分な成績だといえる。
 
@@ -92,7 +92,7 @@ Olivier Ruel ３点
  津村 健志 ７点  
  大礒 正嗣 ３点
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/jpoy.jpg">&#10;      <i>The Player of the Year 2005</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/42/5f/425fb70c49edb33be0cfc54230ab998c8443eed172e71a12037fde0b99f11e46.jpg">&#10;      <i>The Player of the Year 2005</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 これに、世界選手権開始時点でのポイントを加算する。
 

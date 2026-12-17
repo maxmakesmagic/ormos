@@ -89,13 +89,13 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](http://wizards.com//mtg/images/daily/ftl/ftl21_numbercrunch.jpg)  
+![](https://i.ormos.uk/39/20/392088e87720cac24f3d0d11137548dabe4efa78331b37acc7bedbb0b0f28cdc.jpg)  
 
 Hello all! Welcome back to the Lab, where I've cooked up some material that's a little off the beaten path for today. Now, anyone intimately familiar with playing **Magic**, whether it be through a computer or in person, is aware that most of the game play involves numbers. Whether it is 5 damage to the dome ([Lava Axe](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe)), drawing 4 cards ([Tidings](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidings)), or creating 3 Saproling tokens ([Scatter the Seeds](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds)), numbers are everywhere. But not only are numbers rampant in **Magic**, but patterns as well. For instance, those three card examples all have a converted mana cost of 5. Now, that might seem a tad cheesy, since I just created that pattern, but if you look hard enough, patterns of numbers lie in the game right before your eyes. (For instance, [Pattern of Rebirth](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pattern+of+Rebirth) can be played upon a creature, only to be [Number Crunch](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Number+Crunch)ed ... Okay, that one stinks.)
 
 The Whole Melvin Yards
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl21_sunset.jpg)  
+![](https://i.ormos.uk/73/5b/735b2531a7fc0f32e9c318f64ce932ce4ba8105ff65040143cded14b3d1a18eb.jpg)  
 
 So why am I using up a column to talk about numbers and patterns, when the latest expansion set, *Conflux*, looms on the horizon like the rising sun? Simple, really. To keep with today's miniature theme, let's look at it like a pattern:
 
@@ -105,7 +105,7 @@ Whew, that was exhausting, was it not? In normal people speak (in case your Babe
 
 Disassembling Sangrite Surge
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl21_surge.jpg)  
+![](https://i.ormos.uk/19/35/1935b5966ecc55d83f95c0f9c528ffb968b88bac57397900a005cdd79a603a12.jpg)  
 
 Let's eliminate the wordy intros now and get right to it. [Sangrite Surge](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sangrite+Surge), according to the Oracle rulings, costs ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg). It is a sorcery, and it is uncommon. Its effect gives one target creature +3/+3 and double strike until the end of the turn. I begin with [Sangrite Surge](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sangrite+Surge) because it is an easy place to start this exercise. It is a two-colored spell that gives two different upgrades to a creature.
 
@@ -123,7 +123,7 @@ Fortunately, a creature exists in Standard that can replicate one half of [Sangr
 
 [Hungry Spriggan](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungry+Spriggan) costs ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg) for a [Giant Growth](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) every time it attacks. Thus, we can erase the ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg) from [Sangrite Surge](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sangrite+Surge), giving us a "![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)[Double Cleave](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Cleave)."
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl21_surgeformula.jpg)  
+![](https://i.ormos.uk/31/4f/314f4f07c5a2cd37a00fec511f64df4170126ac7223ef78c46a4f9595fa1501a.jpg)  
 
 Another example is with [Springjack Knight](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springjack+Knight), which brings us into even weirder territory. Excluding the clash ability for the moment, [Springjack Knight](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springjack+Knight) attacks for a free [Double Cleave](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Cleave). Here's where the hybrid cost on [Double Cleave](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Cleave) matters. Instead of thinking of it as ![Red mana](/assets/mana/red.svg), now we're shifting it to ![White mana](/assets/mana/white.svg). Once again, in clearer terms:
 
@@ -146,7 +146,7 @@ Exhausting, eh? Personally, I find tinkering around like this a neat way to thin
 
 Deconstructing Kiss of the Amesha
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl21_kiss.jpg)  
+![](https://i.ormos.uk/9a/e2/9ae27d5841e2f2667e8692ddb130205842115931f9549bc99a4a46f5ff6b7527.jpg)  
 
 This one is another relatively simple example. For creativity's sake, I'm going to look at [Kiss of the Amesha](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiss+of+the+Amesha) through a different thought process. Remember, I'm trying to be as Standard legal as possible, as **Magic** has evolved numerous times over its lifespan. 
 
@@ -154,13 +154,13 @@ This one is another relatively simple example. For creativity's sake, I'm going 
 
 Now I must match the effects with the new costs. Life gain and card draw have always been rooted in white and blue, respectively. So, that gives us "You gain 7 life" for ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg), and "You draw two cards" for ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg).
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl21_kissformula.jpg)  
+![](https://i.ormos.uk/16/63/1663b484cda627b9f333457568197bc7a45638f07acc5b795ef9751255b57670.jpg)  
 
 The next step is to use the benchmark costs for these effects and subtract from my created mana costs. [Counsel of the Soratami](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counsel+of+the+Soratami) is perfect as a ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg), "Draw two cards." Unfortunately, there is no effect in Standard that results in a gain of 7 life outside of [Primal Command](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Command), which is not only green but incredibly complicated in itself. Thus, we've reached our conclusion slightly more easily this time: According to Standard, [Kiss of the Amesha](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiss+of+the+Amesha) minus [Counsel of the Soratami](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counsel+of+the+Soratami) equals a ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg) spell that says, "You gain 7 life." Could it be an instant? Sure! [Kiss of the Amesha](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiss+of+the+Amesha) has a bigger effect, and thus is a sorcery, but I'm willing to create a "given" in this experiment, and that could be: instant + instant = sorcery. As you can infer, this given formula also applies to the [Sangrite Surge](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sangrite+Surge) example above.
 
 Rarity level has a similar formula: common + common = uncommon. This also works in the [Sangrite Surge](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sangrite+Surge) example.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl21_rarityformula.jpg)  
+![](https://i.ormos.uk/e8/53/e85378033faac58d0a445b74c0b1c245404bc7f29422618ad4c4622c6fabc7ae.jpg)  
 
 We can even create a name for our new life-gain card based on the two cards already in existence! Both cards have the same name formula ("blank of the blank"). Since [Kiss of the Amesha](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiss+of+the+Amesha) is the root card, and [Counsel of the Soratami](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counsel+of+the+Soratami) is kind of like a common factor, naming the ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg) 7-life gainer works like this:
 
@@ -176,7 +176,7 @@ To branch out even further, using this conclusion, our ![2 generic mana](/assets
 
 Blowing Up Bull Cerodon
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl21_cerodon.jpg)  
+![](https://i.ormos.uk/fa/0f/fa0f77c9aa24d9ba205405264bc25c14379c7103943bf468ffb4daf2e8d09b84.jpg)  
 
 I bet you all have arrived at a conclusion of your own: This guy is the definition of nuts. At least, that's what Limited enthusiasts commonly say about [Bull Cerodon](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bull+Cerodon). Big, fast, and vigilant, it's a surefire bomb in Sealed Deck or *Shards of Alara* Booster Draft. 
 
@@ -188,11 +188,11 @@ I'll focus on the vigilance creature first. The most basic white creature with v
 
 Let's try beginning with haste this time. A longstanding benchmark of quick haste is [Raging Goblin](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Goblin). Subtracting a [Raging Goblin](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Goblin) from [Bull Cerodon](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bull+Cerodon) gives us a ![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg) vigilant guy that's a 4/4. We'll dub him Bull Sentinel.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl21_twocards.jpg)  
+![](https://i.ormos.uk/3e/89/3e892c03c7c84daf99bfef8588cdf2ed19839c45827c474ff401c24e93311876.jpg)  
 
 Now, [Bull Cerodon](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bull+Cerodon), the existing beatstick that he is, is a 5/5 hasty and vigilant creature for ![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg). Adding together Raging Cerodon and Bull Sentinel, however, gives you a 6/7 hasty and vigilant creature for ![5 generic mana](/assets/mana/colorless5.svg)![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg), which seems very good. Subtracting this ![5 generic mana](/assets/mana/colorless5.svg)![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg) guy from the real [Bull Cerodon](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bull+Cerodon) leaves us with a +1/+2 boost for ![White mana](/assets/mana/white.svg). Hmm ... one white mana, +1/+2, testing everything in Standard ... Aha! All this figuring has led us to none other than [Holy Strength](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holy+Strength). It just goes to show that one never knows what he or she will wind up with during this experimentation.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl21_day.jpg)  
+![](https://i.ormos.uk/3b/c3/3bc3f16ed4b9442346a76daac76b386045e63fbd359b604c70daf2adef018d56.jpg)  
 
 Cult Following
 
@@ -268,4 +268,4 @@ I wanted to cap off today with a hilarious email I received from Aaron Fernandez
 
 Aaron, you win numerous awesome points. See you all next week!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl21_quote.jpg)
+![](https://i.ormos.uk/19/30/193086e5f7cc3a2713970220b0ea8f404bc64acb015dfcc697c2b1c8dc8c10af.jpg)

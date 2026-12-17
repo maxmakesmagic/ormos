@@ -44,7 +44,7 @@ archive_source:
   sha256: 0e9ce3ccb14fc61e6d21751fbd66011f48af59ae22cac79361e6d71f9a5076fe
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/887.jpg)*Scott Wills*
+![](https://i.ormos.uk/0a/cf/0acf82f220ceda9bdbf021b1c56656c7de0be41c1d7f8cd4b777e23d319fdc65.jpg)*Scott Wills*
 
 The winner of this match would probably make the Top 8, and both players had to like their chances. Scott had a really strong green/white deck with a splash of red, and Mikael had an unbelievable black/white/blue deck. They both had several creatures that can allow them to get a real jump on their opponent. Scott's deck had two Benalish Trappers, and a Thornscape Apprentice. Combine these with his quick creature base, and Mikael could take a lot of early damage. Mikael had two Benalish Heralds, which, if left unanswered, would give him enough card advantage to beat just about anything.
 
@@ -62,7 +62,7 @@ Scott Wills 1-0
 
 With so little time left to win two games, Mikael needed to change his approach to the match. His deck was good for the long game, but cards like Benalish Heralds become less powerful when you have to kill in eight minutes. Scott ponders sideboarding in Winnow, and to my surprise doesn't despite his opponents three Benalish Lancers and two Benalish Heralds. Leaving in a Pollen Remedy instead.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/886.jpg)*Mikael Magnusson*
+![](https://i.ormos.uk/ff/9e/ff9eec48c4dc484719a726038da15741a7cae20408b7cdf24c2e65c05dd529bf.jpg)*Mikael Magnusson*
 
 Although Scott was going second, he came out of the gates fast. He played a first turn Sunscape Apprentice and a second turn Benalish Trapper. Mikael's first creature was a Tower Drake. On Scott's third turn, he played a Rith's Grove, a Fertile Ground, and dropped a Nomadic Elf. This fiery start was quickily extinguished by a Benalish Herald. The next creature to see some game time was Scott's largest, Jade Leech. Mikael had all the answers this game, and cast Slay on it. The ground locked up almost instantly, and the match turned into an aerial battle. Mikael played a Faerie Squadron and a Dream Thrush, and Scott played a Thornscape Apprentice and a Voice of All, choosing blue. 
 

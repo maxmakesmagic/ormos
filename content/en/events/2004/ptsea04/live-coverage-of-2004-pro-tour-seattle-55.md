@@ -94,7 +94,7 @@ render_recovery:
   - Guardian Idol
   occurrences: 56
 ---
-![The American Way.](http://www.wizards.com/sideboard/images/ptsea04/fm4_1.jpg "The American Way.") The American Way is the most-recent incarnation of the team that started as Slay, Pillage, and Massacre. Jon Sonne is the only current member of that team on the new version, as he has now been joined by fellow TOGIT member Gerard Fabiano and U.S. National Champion Craig Krempels. The team (whatever its composition) has a long history of strong finishes at Team Limited events, and looks to extend that streak after a 3-0 start. Also at 3-0 is Must Be a Pro!, a West Coast team composed of two current Grand Prix winners (Ken Ho and Ben Rubin, who also own a Pro Tour and two Masters titles between them), and California pro Gary Talim. A win for either team would guarantee them a place in day 2, while the losing team would be left with some work to do to reach the drafting portion of the tournament.
+![The American Way.](https://i.ormos.uk/37/60/37602fab395015c12914650711e475a2b5e2dbf2bd5d3bf7c65f9e8a457c7437.jpg "The American Way.") The American Way is the most-recent incarnation of the team that started as Slay, Pillage, and Massacre. Jon Sonne is the only current member of that team on the new version, as he has now been joined by fellow TOGIT member Gerard Fabiano and U.S. National Champion Craig Krempels. The team (whatever its composition) has a long history of strong finishes at Team Limited events, and looks to extend that streak after a 3-0 start. Also at 3-0 is Must Be a Pro!, a West Coast team composed of two current Grand Prix winners (Ken Ho and Ben Rubin, who also own a Pro Tour and two Masters titles between them), and California pro Gary Talim. A win for either team would guarantee them a place in day 2, while the losing team would be left with some work to do to reach the drafting portion of the tournament.
 
 ### Game 1
 
@@ -134,7 +134,7 @@ As Krempels was Parising to six, Fabiano evened up his match. A third-turn Dross
 
 "Not this time," was Talim's response, as he merely cast a Leonin Bola, attacked with the Prowler and passed the turn. Terror from Krempels killed the Prowler, as Talim cast Electrostatic Bolt on Dross Golem in response. The board reformed with a Cackling Imp for Krempels and a Hematite Golem for Talim. Since Krempels' evasion creatures kept drawing him cards (with a little help from Mask of Memory), Talim needed to do something or run the risk of falling vastly behind.
 
-![Must Be a Pro!](http://www.wizards.com/sideboard/images/ptsea04/fm4_2.jpg "Must Be a Pro!")
+![Must Be a Pro!](https://i.ormos.uk/90/54/9054e4cf84055cbe6fd4fe6002f972922cbfc0ac42c4745aaf482b4c5b4294db.jpg "Must Be a Pro!")
 
 That something came in the form of Loxodon Stalwart, but Krempels countered it by sacrificing a fresh Wizard Replica. A Somber Hoverguard increased Krempels' air force, adding additional unblockable damage. Altar's Light finally got rid of the Mask, but Krempels kicked things up another notch with Mephidross Vampire. Grafted Wargear made yet another appearance, but it wasn't enough, as Krempels was able to attack Talim down to three on the next turn, and throw an Essence Drain at Gary's dome to seal the win.
 

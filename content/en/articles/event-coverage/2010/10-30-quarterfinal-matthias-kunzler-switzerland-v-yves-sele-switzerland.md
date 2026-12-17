@@ -56,7 +56,7 @@ After one of the longest pauses in recent memory for a four mana spell, Künzler
 
 Sele 1 – 0 Künzler
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpboch10/qf%20-%20yvess_vs_matthiask.jpg"></div>&#10;&#10;			<div><i>Matthias Künzler v Yves Sele</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/05/ac/05ac33df8dac7bf8206aca8c52391eb22a207db22bba02d5cf12253609fa96d7.jpg"></div>&#10;&#10;			<div><i>Matthias Künzler v Yves Sele</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 In a move that was simultaneously rubbish for flavorful reporting and the improvement of my German language skills, the players remained silent between games, possibly contemplating Martina Hingis, army knives, and Nico Bohny (Switzerland's three best-known exports).
 

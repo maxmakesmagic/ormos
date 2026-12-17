@@ -44,7 +44,7 @@ archive_source:
   sha256: cd59263f6ed4cb62ee4d390f719b8f8edf579600ccdba14adbf66e49ea89db7e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/195.jpg)*Ben Stoll*
+![](https://i.ormos.uk/cc/01/cc0167ee7ffb9d8eb74497f823a6245c4c31a57cf838c94bb85e7fcf3ee952bf.jpg)*Ben Stoll*
 
 This match paired two of the youngest players in the room together for some exciting Magic action. Ben Stoll, from Louisville Kentucky, is 15 years old, while Ben Stark, from Fort Lauderdale, FL, is 17. The two are playing for a spot in the top eight with the winner being guaranteed a spot, and the loser needing good tiebreakers and a load of help from other players. 
 
@@ -66,7 +66,7 @@ The game play stalled for a bit at this point. With all of Ben Stark's creatures
 
 Ben Stoll took control of that game soon after that point. He played a Thunderscape Battlemage with Black Kicker, and Ben Stark had to look off the top of his deck for answers. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/190.jpg)*Ben Stoll vs. Ben Stark*
+![](https://i.ormos.uk/e0/34/e034357a00154c1a43230a5241994333df7f1b22a38e77c59aa9ddab4bf95dc5.jpg)*Ben Stoll vs. Ben Stark*
 
 Stark kept missing out on chances to return to the game. Peeling land after land from the top of his deck, he was able to cast a Kavu Titan, in hopes of it hanging around long enough to be a blocker. However, Ben Stoll kept rolling with the answers, and an Urborg Emissary with kicker allows him to attack Stark to critical life. Peeling yet another land, Stark recasts the Titan. During Stark's end phase, the Titan was recoiled, and Stoll came out of game one with a victory.
 
@@ -82,7 +82,7 @@ Ben Stark finally swung with his entire army and Stoll in a desperation move, Re
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/191.jpg)*Ben Stark*
+![](https://i.ormos.uk/2f/57/2f57b6046e7c3de2a2e6e857c74a94702a82a4e9a1eea87ffd868ea927e17ff6.jpg)*Ben Stark*
 
 Stoll opted to draw; Stark started off some near mint bashings with a Crimson Acolyte. Stoll had the answer though, and hit it with an Exotic Curse. Stoll had some fresh beats in his hand as well, as the Vodalian Zombie hit play in his next turn. At this point Ben Stark was losing control of the game and seemed mana flooded. In desperation, Stark cast a Titan without kicker, and then returned it to play a Horned Kavu. It was here that the game changed, and went further downhill for Stark. Stoll was winning the creature race, and all of his dorks were efficient. They either had a protection, or they had a come into play ability. This was further evident in the fact of Stoll's next creature, Marsh Crocodile. He played it, returned the Urborg Emissary, and bounced away a Kicked up Kavu Titan. 
 

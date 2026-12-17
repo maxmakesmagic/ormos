@@ -61,7 +61,7 @@ archive_source:
   sha256: 6f08aacf896b764d57d526a9090e9c5f56408251cf6c0a4eec46a636b50c31c6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/digital/D14/Inside%20Headers/EN_DE_ES_FR_IT_PT_RU_D14_InsideHeader_Now.jpg)
+![](https://i.ormos.uk/53/54/53540f58f3f6ed86ce2e809eeaf9970f2f327456bad8027d4757e197152ed16d.jpg)
 
 Ignite Your Spark with ***Magic** 2014*—*Duels of the Planeswalkers* and join Chandra Nalaar in a quest for revenge, introducing you to new stories and new characters! This latest version of **Magic**'s hit *Duels of the Planeswalkers* video game franchise introduces players to the new sealed play game mode and makes **Magic** available for the very first time on Android tablet devices. 
 

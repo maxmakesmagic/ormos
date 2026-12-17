@@ -80,7 +80,7 @@ render_recovery:
   - Vault of Whispers
   occurrences: 41
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r9fm1_1.jpg) This season, France has truly shined in the realm of constructed. At Pro Tour New Orleans, it was the French Goblin Charbelcher/Mana Severance "Clock" deck that was the most successful, putting three of its players into the Top 8. Two of those competitors were Gabriel Nassif, and Nicolas Labarre. The French haven't disappointed once again, as many are playing a Tooth and Nail deck that generated quite a bit of buzz yesterday. Using mana acceleration and land tutors for Cloudposts, the deck can cast Tooth and Nail to get board dominating creatures like Darksteel Colossus and Platinum Angel into play, or can simply hard-cast them from the hand. Nassif is playing the deck this weekend, while Labarre is running the more typical Affinity deck. Both players come into this round at 6-2, and are looking for a win to bring them one step closer to another constructed Pro Tour Top 8.
+![](https://i.ormos.uk/2a/2d/2a2d5e2e2d5a8ff005ce1c66d82d0d5ae3451cc640aa865da427a1eff176fd06.jpg) This season, France has truly shined in the realm of constructed. At Pro Tour New Orleans, it was the French Goblin Charbelcher/Mana Severance "Clock" deck that was the most successful, putting three of its players into the Top 8. Two of those competitors were Gabriel Nassif, and Nicolas Labarre. The French haven't disappointed once again, as many are playing a Tooth and Nail deck that generated quite a bit of buzz yesterday. Using mana acceleration and land tutors for Cloudposts, the deck can cast Tooth and Nail to get board dominating creatures like Darksteel Colossus and Platinum Angel into play, or can simply hard-cast them from the hand. Nassif is playing the deck this weekend, while Labarre is running the more typical Affinity deck. Both players come into this round at 6-2, and are looking for a win to bring them one step closer to another constructed Pro Tour Top 8.
 
 ### Game 1
 
@@ -92,7 +92,7 @@ Nassif- 1 Labarre- 0
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r9fm1_2.jpg)
+![](https://i.ormos.uk/29/98/29987344be93e5e9a9ad5f8822fab7cc2a290e162578d280ff9a5bab72c0b831.jpg)
 
 Labarre had a rough start on this one, as he had to mulligan down to four. He still managed to have a second turn Frogmite, but it died to Oxidize. Nassif played Chalice of the Void set to one, and started to accelerate with Sylvan Scrying, getting Cloudpost. Labarre had a Stinger in the air, and used Dismantle to destroy the Chalice, putting the counter on his Stinger and getting a big laugh out of the crowd. Another Scrying put a second Cloudpost into play, and Reap and Sow with entwine got a third. Tooth and Nail followed, putting Leonin Abunas and Platinum Angel into play. There was enough mana left to kill Labarre's Vault of Whispers with Reap and Sow, leaving him with one land in play. He played a Blinkmoth Nexus, and ended his turn. Nassif cast a second Tooth and Nail, getting two Viridian Shamans, and Labarre conceded.
 

@@ -79,7 +79,7 @@ After duplicating some rodents, McGlaughlin reached for his sideboard and Nam wa
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/qf_mcglaughlin.jpg)  
+![](https://i.ormos.uk/95/18/951845ec3426caa4789397d71ac785938cb77f5cd09a0f283c7e27158e41f88c.jpg)  
 *McGlaughlin tried to fight back after a double mulligan to no avail.* 
 
 **Game Two**
@@ -88,7 +88,7 @@ McGlaughlin retaliated in Game two, opening aggressively with triple [Cloudfin R
 
 With two [Mutavault](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s on his side, there was a good chance Nam could outrace McGlaughlin's flyers. Nam made a copy of [Pack Rat](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), and then another. Suddenly, McGlaughlin was facing a horde of 5/5s when turn 5 rolled around, and offered the handshake soon after.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/qf_nam.jpg)  
+![](https://i.ormos.uk/24/dd/24dd1b2a161afa8a81063224e5c63e0f9ca9e51dda4c43b42ea080a3821d7500.jpg)  
 *Nam Sung-Wook* 
 
 **Nam Sung-Wook defeats Luke, McGlaughlin and advances to the semifinals.**

@@ -50,7 +50,7 @@ Brian Davis' career began at Pro Tour-Chicago 1999. He made finals in his very f
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a731.jpg)
+![](https://i.ormos.uk/c8/cb/c8cbcfc63a75cf6062192b55d4d69916263c9dfa6d373a930fa07441659b49e1.jpg)
 
 Jonsson won the coin flip, choosing to play first. Both players kept slow hands in the opening bout of the match, resulting with no creatures being played until Davis's third turn. Davis summoned [Militant Monk](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Militant+Monk), only to lose it immediately to [Engulfing Flames](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engulfing+Flames). Although Jonsson was not casting any creatures, he was easily able to keep up with Davis as he used [Chainer's Edict](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict) to take out the [Petravark](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark) on the following turn.
 
@@ -85,7 +85,7 @@ Jonsson never got to cast another spell that game. Davis attacked again, activat
 
 ### Game 4
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a714.jpg)
+![](https://i.ormos.uk/62/54/6254943ab3932b1f7325a7fafd6654825b9e908a1d573465f0e532eafa0b8a7a.jpg)
 
 Unlike the previous game, Jonsson got a perfect opening hand. He summoned [Barbarian Outcast](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Outcast) and then cast [Volcanic Spray](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Spray) to take out a Visionary. He was sitting on more creature removal but did not have the attackers, as Davis used [Firebolt](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) to take out the Outcast. He finally drew [Morgue Theft](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morgue+Theft) to reanimate the Outcast. Davis got stuck on four mana holding a number of expensive cards in hand, but was able to summon [Pardic Arsonist](https://web.archive.org/web/20020505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pardic+Arsonist). 
 

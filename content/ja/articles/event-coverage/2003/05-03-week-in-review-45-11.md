@@ -220,7 +220,7 @@ render_recovery:
 
 ### プレイヤー・オブ・ザ・イヤー争い
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/ptven03/935.jpg"><br><i>ドイツ人とアメリカ人がこのレースを支配している。</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/04/c7/04c76f4da2a5f94b447c43dd58997a250def442f419b626fe136235f6e18ca47.jpg"><br><i>ドイツ人とアメリカ人がこのレースを支配している。</i></td>&#10;</tr>&#10;</tbody></table>
 
 もはや誰も驚かないだろうが、Kai Buddeが再びこのレースにおいてかなりのリードを確保している。彼は現在69点で、2位である彼のチームメイトDirk Baberwoskiはわずか48点だ --- プロツアーでの2位に当たる分だけKaiの後ろにいることになる。BaberowskiとBuddeは共にこのシーズンをチーム・プロツアーでの優勝という形でジャンプスタートし、それ以来確実にポイントを獲得し続けている。彼らの3人目のチームメイトであるMarco Blumeは現在33ポイントで第9位だ。
 

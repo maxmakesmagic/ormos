@@ -73,7 +73,7 @@ Burning of Xinye
 
 Cataclysm
 
-[![](http://magic.wizards.com/sites/mtg/files/images/card/0004_MTGV14_EN_HRR.png)](https://web.archive.org/web/20160715101537/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Alara) 
+[![](https://i.ormos.uk/b4/90/b490d63525fdd1d66c3c0eb0bdb274e6fefa33559dba4375bcc7fedc465f5569.png)](https://web.archive.org/web/20160715101537/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Alara) 
 
 Child of Alara
 
@@ -81,7 +81,7 @@ Child of Alara
 
 Decree of Annihilation
 
-[![](http://magic.wizards.com/sites/mtg/files/images/card/0006_MTGV14_EN_HRR.png)](https://web.archive.org/web/20160715101537/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firespout) 
+[![](https://i.ormos.uk/00/ad/00ad50946baef3e1dcaf1811317dc938029920e8afae6f55a9afda19692e794d.png)](https://web.archive.org/web/20160715101537/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firespout) 
 
 Firespout
 
@@ -101,7 +101,7 @@ Martial Coup
 
 Rolling Earthquake
 
-[![](http://magic.wizards.com/sites/mtg/files/images/card/0011_MTGV14_EN_HRR.png)](https://web.archive.org/web/20160715101537/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokestack) 
+[![](https://i.ormos.uk/3f/3c/3f3ccfb51fb62846abff0a849ed8022f889475141f48790a98b59cc314d082cc.png)](https://web.archive.org/web/20160715101537/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokestack) 
 
 Smokestack
 

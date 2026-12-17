@@ -66,7 +66,7 @@ render_recovery: []
 
 プロツアーロサンゼルス以来、久々に三人が同一会場に登場。そして、そのまま三人ともが誰が脱落することなく、トップ８まで駆け抜ける。しかも、そこからの組み合わせも最高だ。まず準々決勝でトップのOlivier と津村が激突し、Olivier が津村を崖に叩き落とすと、次の準決勝では三位の大礒がOlivier に襲いかかる。今度は大礒に軍配が上がった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/ppgraph.jpg)
+![](https://i.ormos.uk/b6/fa/b6fa26e7f5ca323e42554df91cd8a09adb45d11d4ca9c111e0f95a518f90a0a2.jpg)
 
 世界選手権開始時点
 

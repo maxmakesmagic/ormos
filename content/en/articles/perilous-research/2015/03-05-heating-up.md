@@ -77,11 +77,11 @@ I remember when I first started winning games of *Magic*. My older brother and h
 
 They were all busy using their time to activate [Thawing Glaciers](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thawing+Glaciers). Their counterspells and removal all cost two or three mana. I decided that I wanted to go underneath them. I traded classmates at school for four copies of [Cursed Scroll](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) and filled my deck with [Jackal Pup](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)s and [Mogg Fanatic](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)s. Suddenly, I was beating my brother and his friends.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursed+Scroll)](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)
+[![](https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg)](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jackal+Pup)](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)
+[![](https://i.ormos.uk/9a/df/9adfe400efb8f21f5026ef0d6c2c78eb671c741c102e7099ffc848cfb688389b.jpg)](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Fanatic)](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)
+[![](https://i.ormos.uk/9d/b7/9db77fe89f00b9dc6c57401ee9f5968665cad7e9442ff63a42f32e3a8028e163.jpg)](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)
 
 The victory lap was short-lived and my brother's friends started putting [Chill](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chill) in their decks when they played against me, but I knew that I had bested them. I went underneath a bunch of people that were playing lands that came into play tapped and successfully won the deck-building war.
 

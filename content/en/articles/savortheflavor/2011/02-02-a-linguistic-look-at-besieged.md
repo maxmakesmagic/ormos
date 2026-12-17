@@ -93,17 +93,17 @@ But this time, a twist! I will not didactically *heave* this lore upon you—no.
 
 I'll give you a word that's used somewhere on a *Mirrodin Besieged* card, either in a card name or in flavor text. You'll categorize each word we examine as either Okra, Twinkie, or Tofu. We define these terms as follows: 
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_okra.jpg)
+![](https://i.ormos.uk/b9/12/b9127fa66398220a9d0e37b92d2c88b8a2fb4a863cb2e1b4825e79180c106143.jpg)
 
 **Okra** words are words that are actually real but may seem fake, such as obscure and archaic English words or words borrowed from other languages.
 
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_twinkie.jpg)
+![](https://i.ormos.uk/a7/b9/a7b9c3301af5b55be34f00b431f5a3ba554df04a128ebf2dd4abd221f5b03f95.jpg)
 
 **Twinkie** words are completely fake and not of this world—fantastic neologisms made up to fit a particular purpose in the setting.
 
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_tofu.jpg)
+![](https://i.ormos.uk/08/ad/08ad0cbc63b0cf4dd140d55164481bc745ce47373e580b0ba357e912c0b01319.jpg)
 
 **Tofu** words are made up of real stuff but may seem bizarre and alien, such as newly-created compound words or alterations of real words.
 
@@ -116,7 +116,7 @@ Cryptoplasm
 ![](https://i.ormos.uk/44/7b/447b6fd5c079d07e0f8c01110a74121abc0c32ebb6379c3f28e978ed7dcf8628.jpg)  
 *Answer*  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_tofu.jpg)
+![](https://i.ormos.uk/08/ad/08ad0cbc63b0cf4dd140d55164481bc745ce47373e580b0ba357e912c0b01319.jpg)
 
 This isn't an English word, but it's derived from honest-to-goodness, real-world roots—classic Tofu. The combining form "-plasm" means "tissue" or "living substance," and the "crypto-" part means "hidden" or "secret." A [Cryptoplasm](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptoplasm), then, is a living substance that is hidden or secret. Indeed, this card represents a Mirran agent who infiltrates Phyrexian compounds by magically changing its own shape. In the art, you can see that the Phyrexian-looking figure in the foreground has taken the shape of the fallen Phyrexian in the background—the survivor is the Mirran spy, the [Cryptoplasm](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptoplasm).
 
@@ -129,7 +129,7 @@ Shrike
 ![](https://i.ormos.uk/cb/a2/cba2107df1cc90a71f7476cbc842d3b3e0748d10d7dac9eed96c946a0ae69f2e.jpg)  
 *Answer*  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_okra.jpg)
+![](https://i.ormos.uk/b9/12/b9127fa66398220a9d0e37b92d2c88b8a2fb4a863cb2e1b4825e79180c106143.jpg)
 
 "Shrike" sounds like a cool made-up word, but it's real—Okra all the way. A shrike is a type of songbird that lives in steppes and savannahs. Fun fact: the name for the family of shrikes, *Laniidae*, is from the Latin word for "butcher," and the birds are commonly called "butcher birds." That's because they catch insects and other small animals and impale them on thorns, barbed wire, or other sharp implements! Phyrexia would definitely approve. The other part of this card's name, "Tine," refers to this white-aligned Phyrexian's metallic beak and talons. "Tine" just means a sharp projection or prong, like the tines of a fork.
 
@@ -142,7 +142,7 @@ Norn
 ![](https://i.ormos.uk/96/29/96293dcf8ab1adf6a4e6e62f1686b9994882d5f1ef8ccd560303e601cd501604.jpg)  
 *Answer*  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_twinkie.jpg)
+![](https://i.ormos.uk/a7/b9/a7b9c3301af5b55be34f00b431f5a3ba554df04a128ebf2dd4abd221f5b03f95.jpg)
 
 Nothing real here—this term is completely made up. "Norn" refers to Elesh Norn, an important figure in the Phyrexian hierarchy. But the term has no roots in English or any other Earth languages—it's all chemicals and filler.
 
@@ -157,7 +157,7 @@ Gnathosaur
 ![](https://i.ormos.uk/d3/d6/d3d62d2fa8ee8e0631fcfde1635a33b82fe0d73ef5a4d3a789a3275cd8507bf2.jpg)  
 *Answer*  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_tofu.jpg)
+![](https://i.ormos.uk/08/ad/08ad0cbc63b0cf4dd140d55164481bc745ce47373e580b0ba357e912c0b01319.jpg)
 
 The root "gnatho-" is from the Greek, meaning "jaw." "Saur" is from the Greek for "lizard." The combination of the two results in a big Mirran lizard that loves to snap its jaw down on Phyrexians. Crunchy, crunchy Phyrexians. It's the combination of natural elements into a peculiar form—Tofu!
 
@@ -170,7 +170,7 @@ Mitotic
 ![](https://i.ormos.uk/03/52/0352d58c1f66eedba7be2542375ac0cdf85d706a41ddaa6d2ed58f2e1a1942c0.jpg)  
 *Answer*  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_okra.jpg)
+![](https://i.ormos.uk/b9/12/b9127fa66398220a9d0e37b92d2c88b8a2fb4a863cb2e1b4825e79180c106143.jpg)
 
 "Mitotic" is a regular old dictionary word, although not one in regular use by most of us. It refers to mitosis, the process by which cells divide. This spell allows you to cause one of your permanents to divide into a duplicate—as long as you flip it up in one of your top seven cards. At worst, you'll probably get an [Island](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)—but maybe you'll get a duplicate [Stasis Cell](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Cell)! *O-ho!* A cell division joke. *That's* why they pay me the medium bucks.
 
@@ -183,7 +183,7 @@ Compleat
 ![](https://i.ormos.uk/eb/a9/eba917acef15c583b1bd1f504087ea6756b75fe750bed12cef87d9e192f6d729.jpg)  
 *Answer*  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_okra.jpg)
+![](https://i.ormos.uk/b9/12/b9127fa66398220a9d0e37b92d2c88b8a2fb4a863cb2e1b4825e79180c106143.jpg)
 
 This archaic spelling of "complete" may seem exotic, but it's all-natural. In English, the adjective "compleat" means "highly skilled and accomplished in all aspects," or "complete and total," as in "the compleat actor" or "the compleat athlete" whose breadth of talent spans all of his or her chosen profession. In **Magic**, "compleat" can also be a verb—and not a nice one. It's the term for the process of causing someone to become Phyrexian, or the state of being "perfected" by Phyrexia. Phyrexia is not just a civilization of necrotech horrors—it's also a way of thinking, a perspective on organic flesh and on what makes an organism the best it can be. Phyrexians absorb and transform their victims not just to rule the plane, but for a cause—because they see non-Phyrexians as partial, imperfect, and *incompleat*.
 
@@ -196,7 +196,7 @@ Flensermite
 ![](https://i.ormos.uk/a9/7c/a97c0721af3007ca10d7fa2b9cbf9c90470f78c75f93db7ceed764517e75f98b.jpg)  
 *Answer*  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_tofu.jpg)
+![](https://i.ormos.uk/08/ad/08ad0cbc63b0cf4dd140d55164481bc745ce47373e580b0ba357e912c0b01319.jpg)
 
 This is Tofu territory—an odd compound word that's made up of fully natural ingredients. Well, "fully natural" might be pushing it; the root "flenser" is firmly rooted in nasty territory. To "flense" means to "strip the blubber or skin from," as you might do to a whale or seal—or in Phyrexia's case, people. "Mite" is more familiar, meaning simply "a very small object" or "a very small creature." [Flensermite](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flensermite) is a little Phyrexian gremlin with blades for fingers, which it uses to flay organic tissue from its victims. Now you know where you got that point of life, if you attacked with [Flensermite](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flensermite) at the Prerelease! Gruesome, but linguistically fascinating.
 
@@ -210,7 +210,7 @@ Pistus
   
 *Answer*  
   
-![](https://i.ormos.uk/65/8c/658c714af1ad4451bf9669d8fe7006e6b488cfaf17139e443862ee4656bf33af.jpg)![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_twinkie.jpg)
+![](https://i.ormos.uk/65/8c/658c714af1ad4451bf9669d8fe7006e6b488cfaf17139e443862ee4656bf33af.jpg)![](https://i.ormos.uk/a7/b9/a7b9c3301af5b55be34f00b431f5a3ba554df04a128ebf2dd4abd221f5b03f95.jpg)
 
 This word is the fakest of fakery, but it's a neat bit of world building. In the style guide, pistus flies are mosquito-like flying insects that feed on the fluids of living beasts. In recent times they've become an unwitting ally of Phyrexia, as they are capable of slurping up and then spreading the Phyrexian contagion to other creatures. A sufficiently hungry swarm of pistus flies can even take down a dragon—and leave enough traces of Phyrexian oil in their wake to leave you a droplet of poison too.
 
@@ -225,7 +225,7 @@ Oculus
 ![](https://i.ormos.uk/f7/99/f7997f691f7e75649e31275ed066e730c815bf483ec875a75d4c8b03c0a72e91.jpg)  
 *Answer*  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_okra.jpg)
+![](https://i.ormos.uk/b9/12/b9127fa66398220a9d0e37b92d2c88b8a2fb4a863cb2e1b4825e79180c106143.jpg)
 
 I wouldn't have blamed you for guessing Tofu here—this word sounds like it's been modified from words like "ocular" and "oculocutaneous" (which I'm sure come up all the time for you). But oculus is an English word in its own right. It means simply "eye," and this Phyrexian homunculus certainly has a prominent one. In architecture, an oculus can also mean a circular opening, such as at the top of a dome. The creature design of this [Oculus](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oculus), which you can see in the art, is a shape we've been moving toward using more consistently for the Homunculus creature type; you can also see that "eye for a face" design on such magically-created servant creatures as [Bonded Fetch](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Fetch) and [Sneaky Homunculus](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneaky+Homunculus). Of course, Phyrexianizing a Homunculus takes all the *cute* out of it. Well, most of it anyway. Koochie koo.
 
@@ -238,7 +238,7 @@ Galvanoth
 ![](https://i.ormos.uk/62/16/62167ff7dcbb29fa249677f92082a72037c243e59d16227d7e4ec94ee5deb8f4.jpg)  
 *Answer*  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_tofu.jpg)
+![](https://i.ormos.uk/08/ad/08ad0cbc63b0cf4dd140d55164481bc745ce47373e580b0ba357e912c0b01319.jpg)
 
 I rate this one as Tofu, although its origins are roundabout enough that it's close to the Twinkie Zone. The first part, "Galva," comes from "galvanic" or "galvanism," which have to do with chemically-induced electricity. But those terms are themselves derived from [Luigi Galvani](http://en.wikipedia.org/wiki/Luigi_Galvani), the guy who used electric current to make the muscles twitch in the legs of dead frogs. (We don't always use roots derived from real-world persons, but there was precedent in Galvanic Key and Galvanic Arc, and artifact blocks can always use more words that have to do with electricity.) The second part, "-noth," is part of a slight tradition in **Magic** of big creatures having "-oth" at the end, such as [Aboroth](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aboroth), [Baloth](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baloth), [Grozoth](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grozoth), or [Verdeloth](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdeloth). But that tradition, in turn, is likely derived from words like "mammoth," which has a Russian root, and "behemoth," which surprisingly comes from a completely different source—the plural for the Hebrew word for "beast." Together they form "[Galvanoth](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanoth)," a word for a Mirran beastie that roots around looking for nodes of energy, releasing a burst of pyrotechnic magic whenever it finds a pure source.
 
@@ -251,7 +251,7 @@ Mortarpod
 ![](https://i.ormos.uk/53/16/5316e84564c4ee733b549846c19c62d1b763cfe70b54c6b9b7ca7fdaeb4c75e8.jpg)  
 *Answer*  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_tofu.jpg)
+![](https://i.ormos.uk/08/ad/08ad0cbc63b0cf4dd140d55164481bc745ce47373e580b0ba357e912c0b01319.jpg)
 
 Many of the creepy Phyrexian "living weapon" artifacts in *Mirrodin Besieged* are named with compound words. The living weapons are Phyrexian devices that come pre-loaded with tiny Phyrexian "germs," which are immature Phyrexians recruited to fight early in their life cycle. [Mortarpod](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod) is the combining form "-pod," meaning "one having a foot" from the Greek "podos," plus the word "mortar," for a short cannon used to fire shells at high angles—resulting in a cannon-like weapon that has spidery legs that can move it around. Interestingly, the word "mortar" comes from a Latin term for "bowl," as in "mortar and pestle;" the oldest historical mortar weapons were not much more than shallow iron bowls, similar to the "mortar" bowls used in kitchens and apothecaries. There you have it—an odd term, but cooked up from ordinary ingredients.
 
@@ -264,7 +264,7 @@ Decimator
 ![](https://i.ormos.uk/95/4f/954f1654c7b136accb6067b4b1acb4be7c053457d0e5a6dec3bf8f41b22f2b5a.jpg)  
 *Answer*  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_okra.jpg)
+![](https://i.ormos.uk/b9/12/b9127fa66398220a9d0e37b92d2c88b8a2fb4a863cb2e1b4825e79180c106143.jpg)
 
 "Decimate" is not that uncommon of a word, and is actually already 
 

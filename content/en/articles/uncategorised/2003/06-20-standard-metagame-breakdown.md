@@ -148,7 +148,7 @@ The deck performs well against most others in the field, but like any deck, it h
 
 ### • REANIMATOR 4 players
 
-![Buried Alive](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Buried+Alive)
+![Buried Alive](https://i.ormos.uk/a3/0e/a30e872f7c6522e339f35b2b73986b01f9bd65e81fa72ba68b99266572f1dcbb.jpg)
 
 The deck was first popularized on Magic Online, and has since made the leap to the analog world, gaining notice when it did well at German Nationals. However, there are only 4 Japanese players using this weekend, all from the Osaka area.
 

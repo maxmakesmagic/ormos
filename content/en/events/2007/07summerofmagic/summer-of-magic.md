@@ -67,7 +67,7 @@ If you enjoyed [**Magic** Game Day](/en/events/2007/07gameday/magic-the-gatherin
 
 ### Prizes
 
-<table><tbody><tr><td><img src="https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2007/SoM_treetop.jpg"></td><td><img src="https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2007/SoM_faerie.jpg"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/45/ab/45ab9db31b6d43cfdfa8b703f3eef8ebb4f86c15fcd64b8e9d2954f49ba5db87.jpg"></td><td><img src="https://i.ormos.uk/8c/b1/8cb194c65c5454e9dcc9bbc9f3bcf5a9f6f48a0cbf5cf60df2c515047b9000e0.jpg"></td></tr></tbody></table>
 
 *   Foil Treetop Village and Faerie Conclave promo cards
 *   First place wins a promo card of his/her choice

@@ -58,7 +58,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran,%20the%20Siege%20Tower)](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran,%20the%20Siege%20Tower)
+[![](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran,%20the%20Siege%20Tower)
 
 *Khans of Tarkir* is coming to Standard! Three-color wedges are about to make their way into Standard, but by no means will they be new to tournament *Magic*. This week, we will look at Pro Tour–winning decks that have been based in one of the wedges from *Khans of Tarkir*.
 

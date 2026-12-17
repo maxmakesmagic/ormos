@@ -105,4 +105,4 @@ Quite departure from the first sketch, as you can see. And this is not so much a
 
 And here's the card in its final state, as you can see in booster packs of *Guildpact*. Whip up some instant-speed, cloud-faced, Weird guardians (with a little help from Hideaki Takamura) with [Thunderheads](https://web.archive.org/web/20060316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderheads)!
 
-![Thunderheads](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thunderheads)
+![Thunderheads](https://i.ormos.uk/78/bc/78bc017be05768de2c3cbc3d92c695b525ab1b01f01314ecf8248816258f8480.jpg)

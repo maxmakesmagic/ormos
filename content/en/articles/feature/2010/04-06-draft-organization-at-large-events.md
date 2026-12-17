@@ -111,7 +111,7 @@ All this preparation and all these measures you've been thinking of are great, b
 
 You've sorted product, you found deck lists, and your tables are set up. Your draft can start! Right? Well, there are a few things left to do!
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ordered+Migration)](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordered+Migration)
+[![](https://i.ormos.uk/58/ff/58ffcd372d295d1ce5b25f434dcaa9940cbf2503f62e824f3b0a1bec5b720693.jpg)](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordered+Migration)
 
 *For one, you still need to put the product on the tables. Note that you want to clear the area of players while distribution is being carried out, just to prevent product from magically disappearing from the tables or getting moved around. Unless you lack both time and manpower, you'll want to put the boosters in the correct spot on the table, rather than leave a single stack of 24 boosters per table. This will help players find their seats and will diminish confusion. While you're distributing product, you should also be putting the small in-pod seating sheets on the pod tables. These show each player in which seat within the pod he or she should sit. Unless you know players are really used to this and will be able to sort their seatings on their own (and even if this is the case), you may want to have a judge check on each table that the seating has been done correctly, checking the positions of each player. Again, this depends on staffing.*
 

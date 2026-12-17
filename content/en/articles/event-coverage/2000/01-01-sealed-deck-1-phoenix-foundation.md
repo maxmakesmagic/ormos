@@ -44,7 +44,7 @@ archive_source:
   sha256: cf52ffede01734c62a53867655d1b64c383334844de6d5abb3e0f3f9ce83ba28
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a985.jpg)*Anchans*
+![](https://i.ormos.uk/01/45/0145a729860de91b4b8ea5f031f745b2b88c11170482202c11a6769cc437c140.jpg)*Anchans*
 
 2001 Player of the Year Kai Budde and his two henchmen, Dirk Baberowski and Marco Blume, wasted no time in coming up with their initial builds after the colors sorted themselves out. Plenty of blue-black gold cards discounted the possibility of a blue-white deck, and so all the pure black and blue were sequestered. Green, traditionally resigned to getting the best of what's left, was well suited to its role. It had fixers until Sunday and enough quality green creatures to stand without much help. That left the unlikely duo of red and white.
 

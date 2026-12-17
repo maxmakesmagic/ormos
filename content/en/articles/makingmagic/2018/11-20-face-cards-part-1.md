@@ -142,7 +142,7 @@ When we made the card, we knew that Mirri was slated to die, but the fact that C
 
 Mirri would show up on two later cards.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirri+the+Cursed)](https://web.archive.org/web/20181120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirri+the+Cursed)
+[![](https://i.ormos.uk/5a/a0/5aa06c1fcecd59ff728bd73114d2ef82082240411dd96f74a8656a688e36b327.jpg)](https://web.archive.org/web/20181120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirri+the+Cursed)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirri%2C+Weatherlight+Duelist)](https://web.archive.org/web/20181120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirri%2C+Weatherlight+Duelist)
 

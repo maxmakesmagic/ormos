@@ -89,7 +89,7 @@ render_recovery:
 ---
 In this Round 5 battle of past Pro Tour winner Shuu Komuro and past World Champion Julien Nuijten, it was Nuijten who won the die roll and was able to start. He is one of many pros running mono-red today, in reaction to the white weenie decks that were much hailed as being the big deck in the format. His opponent, Shuu Komuro, had a deck all about gaining card advantage through big spells like Damnation, then winning with big beaters like Bogardan Hellkite.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R5_Komuro_Nuijten.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Julien Nuijten and Shuu Komuro are no strangers to the Feature Match area.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/da/a8/daa863c4db491ac281c522878434177b99688e6c58469537d10407ca830b5794.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Julien Nuijten and Shuu Komuro are no strangers to the Feature Match area.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 When Komuro played a Swamp on turn one, Julien knew that he didn't have his easiest matchup, but nonetheless, his start was a good one, with a turn-two Keldon Marauders, who managed to do their full potential of 5 damage over the opening turns. 
 
@@ -107,7 +107,7 @@ Komuro 1, Nuijten 0
 
 For turn one of Game 2, Julien had a Rift Bolt to suspend, which was followed up by Keldon Marauders-the most aggressive of starts. Shuu simply had Plague Sliver. Julien was facing a clock now, but he had his opponent down pretty low and had an Avalanche Riders to both take out Molten Slagheap (leaving just a pair of Swamps and a Prismatic Lens) and to potentially block if the 5 points a turn looked concerning. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R5_Komuro.jpg">&#10;      </div>&#10;      <div>&#10;        <i>'These aren't the cards you're looking for.'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/7d/be/7dbe6fc21481c60569acf998f29e92be7efe99f616a129db12613027ccd6d1f8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>'These aren't the cards you're looking for.'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Before attacking, Shuu played a Psychotic Episode, looking to kit something good and get some more information. He saw a Disintegrate on top of Nuijten's deck and another Avalanche Rider's in his opponent's hand, along with a pair of land. After a little thought, he put the Riders on the bottom and elected not to attack. Nuijten chose to pay echo, drew, played a land, and passed. 
 

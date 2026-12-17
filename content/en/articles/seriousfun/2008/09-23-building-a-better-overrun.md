@@ -88,7 +88,7 @@ render_recovery:
 ---
 As a dedicated lover of all things green, I'm a huge fan of [Overrun](https://web.archive.org/web/20080923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) and its ilk, as you'd probably guess.
 
-<table><tbody><tr><td><div><div><img alt="Overrun" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Overrun"></div></div></td><td><div><div><img alt="Tromp the Domains" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tromp+the+Domains"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Overrun" src="https://i.ormos.uk/8e/c8/8ec83d49de1aafb982ae43db9a5046c13881f7405abc65ee9cc85727965c7f11.jpg"></div></div></td><td><div><div><img alt="Tromp the Domains" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tromp+the+Domains"></div></div></td></tr></tbody></table>
 
 I played significantly more than the recommended daily allowance of *Time Spiral* Draft during that format's time in the sun, and there were few cards I was happier to see in my first pack than [Tromp the Domains](https://web.archive.org/web/20080923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tromp+the+Domains). I don't think I ever passed one, honestly, and occasionally you could even catch me sneaking in basic lands for colors I wasn't even playing, just to make darn sure all my little Saprolings got that extra +1/+1.
 
@@ -146,7 +146,7 @@ But there's one word on Titanic Ultimatum that might look a little funny to peop
 
 *Lifelink.*
 
-![Loxodon Warhammer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Warhammer)
+![Loxodon Warhammer](https://i.ormos.uk/04/d4/04d4d316ef40c33bb78d68fcee4ed503fb6425282b3e13ea242cf58cd868c9af.jpg)
 
 In a duel, putting lifelink on a game-winning bomb is like putting rocket thrusters on a toaster; sure, it's kind of awesome, and it'll get the neighbors talking, but you're never actually going to use it for anything. (Unless you want your toast to be very, very far away when it's done, and possibly on fire, but that's really where the metaphor breaks down.)
 

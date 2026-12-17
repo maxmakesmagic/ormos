@@ -84,4 +84,4 @@ Here is a large version of the final piece. The only noticeable change from the 
 
 Finally, here is the card as it appears in the set.
 
-![Visara the Dreadful](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Visara+the+Dreadful)
+![Visara the Dreadful](https://i.ormos.uk/42/31/423182919565f099682aa8f6adbd3e5aff6a3044930937283770f819cf604e67.jpg)

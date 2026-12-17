@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/230.jpg)
+![](https://i.ormos.uk/5e/6b/5e6bece2bc0b74b5f347dca7869b95f90a9f24290f8d4a22eddfa2bb50e5b9e2.jpg)
 
 Grand Prix Porto became the first major tournament ever to see two brothers pitted against each other in the finals. Antoine (20) and Olivier (19) Ruel both made their way to the finals, and in spite of what they both expected, it was the older brother Antoine who could walk away with the title. "I will first give him a few days to make sure he isn't crying anymore. Then I'll tease him a little bit. But we have done something together here and it's incredible," Antoine says. 
 

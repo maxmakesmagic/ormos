@@ -220,7 +220,7 @@ Of course, whenever you need help you can always contact customer support. We ha
 
 # #MTGO Social Media & Video Streaming
 
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/twitter_60px.png)](http://twitter.com/magiconline)
+[![](https://i.ormos.uk/4b/f6/4bf6e1bf74bce1bb6f300e82b09cdbc05f2129487f8328a012d8fcbbbc6f942d.png)](http://twitter.com/magiconline)
 
 *Magic Online* is on social media. Our Twitter account is [@magiconline](http://twitter.com/magiconline). Here, you can get news when we post it right away, and engage with the Twitter-verse's *Magic Online* players.
 

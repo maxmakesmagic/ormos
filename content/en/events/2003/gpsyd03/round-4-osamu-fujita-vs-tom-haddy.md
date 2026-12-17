@@ -70,7 +70,7 @@ render_recovery:
   - Viridian Shaman
   occurrences: 15
 ---
-![](https://www.wizards.com/sideboard/images/gpsyd03/a982.jpg)
+![](https://i.ormos.uk/3f/7b/3f7b6f5641d3fa6b2edebbfffbb6a610711ad08c0284e3724cb5dadfd9b7741b.jpg)
 
 Fujita won the toss and elected to play, mulliganing away his first hand. Happy with his next 6, and with Haddy content to play, we began.
 
@@ -84,7 +84,7 @@ Haddy spread his equipment over his newly cast Goblin War Wagon as he sat back i
 
 With nothing more from the top of his deck, Haddy moved to the second Game #2.
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/a983.jpg)
+![](https://i.ormos.uk/ed/df/eddf59eccff60d2ff77d918a4ce56356bd36edc193a8136a2e0badcf60487dee.jpg)
 
 Fujita 1 - Haddy 0
 

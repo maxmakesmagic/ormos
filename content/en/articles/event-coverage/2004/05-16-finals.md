@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Nicolai Herzog vs. Antoine Ruel
 
-![Antoine Ruel](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fin1_1.jpg)
+![Antoine Ruel](https://i.ormos.uk/86/95/86952dd558b7434286954d80156897b2857273d18a271d4093ed70b1edd788e2.jpg)
 
 Nicolai Herzog was looking to go back-to-back in Limited Pro Tours. He may not have opened [Molder Slug](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug) this time around but his deck may be more formidable than the one he had in Amsterdam. His black-red powerhouse featured abundant removal and the still-underrated [Panoptic Mirror](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror). In one game of the quarterfinals he had a Mirror out with [Terror](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror), [Electrostatic Bolt](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt), and [Echoing Ruin](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin) all imprinted on it. And that only scratched the surface. His best card may have been [Granite Shard](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granite+Shard) for this finals match-up.
 
@@ -91,7 +91,7 @@ Herzog - 1 Ruel - 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fin1_2.jpg)
+![](https://i.ormos.uk/05/a3/05a3132cd937896004fe6f2adf8de86555e41e21c0fedd5b30c705aaab354dc5.jpg)
 
 Nicolai brought in [Culling Scales](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Scales) and [Irradiate](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate) and took out [Death-Mask Duplicant](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death-Mask+Duplicant) and [Ogre Leadfoot](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Leadfoot).
 
@@ -135,7 +135,7 @@ He cast [Greater Harvester](https://web.archive.org/web/20040516000000/https://g
 
 Herzog lost a [Swamp](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and attacked for five. Ruel elected not to block and lost a pair of [Plains](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains). Herzog added a [Grimclaw Bats](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimclaw+Bats) to the board. Ruel had no play and no attack. Herzog shot him EOT. He lost the Bats to the Harvester's upkeep and this time the Berserkers got in the way. Herzog played [Iron Myr](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr).
 
-![Nicolai Herzog](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fin1_3.jpg)
+![Nicolai Herzog](https://i.ormos.uk/57/22/5722a4dfcaaef5986b142ed7ab8f40e33d8aba8fd4ed6d682a073b1fd32a2f28.jpg)
 
 Ruel offered a [Gold Myr](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) and it fell to the [Granite Shard](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granite+Shard). Herzog's next attack was for nine and Ruel was left with only a [Plains](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains). Nico extended his hand but Ruel good-naturedly would not concede. He knocked on his deck and played the [Leonin Scimitar](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Scimitar) he was hoping would arrive on turn two just once.
 

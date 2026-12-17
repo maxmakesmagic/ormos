@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## Billy Moreno vs. Osyp Lebedowicz
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/R2FM_Lebedowicz_Moreno.jpg)*Osyp Lebedowicz and Billy Moreno provide their own color commentary.*
+![](https://i.ormos.uk/2d/5d/2d5d0051ddd12009adadd85e992d89138f1d6cb797baa707fcc073d05fee19b3.jpg)*Osyp Lebedowicz and Billy Moreno provide their own color commentary.*
 
 This was sure to be an "entertaining" feature match as two of the more colorful characters in **Magic** sat down to battle. In front of me sat Osyp Lebedowicz, one of the most boisterous and outspoken members of the tour. Anyone who has ever heard a story told by, or even just involving, Osyp isn't soon to forget it. His opponent this round is Billy Moreno, most recently making headlines as the creator of the Hulk Flash deck that took the recent Legacy Grand Prix by storm. Billy come to the table with a little less hair than I'm used to seeing on him (well his head at least) as he' s sporting a brand new 2007 model mohawk. As if the contents of this feature match weren't enough, playing right next to them at the table was Antonino DeRosa. Ant is a big man with a big mouth and truly one of the funniest people I've ever had the pleasure of talking to. He's one of those people that you can't help but like. As they wound up for the beginning of the match, and while the pair I was covering had their decks checked, the trio began a bit of friendly banter.
 

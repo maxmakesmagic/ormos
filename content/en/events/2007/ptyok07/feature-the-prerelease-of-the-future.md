@@ -63,23 +63,23 @@ This weekend Magic unveiled Mark Rosewater and company’s latest insanity—Fut
 
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptyok07/8188.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Bram Snapplebangers flashes the future of blue.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bd/4b/bd4b082c4244f4b8280919707981a1d25dc825a24d5fd7878e5778ba77dcf24d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Bram Snapplebangers flashes the future of blue.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptyok07/8224.jpg">&#10;        </div>&#10;        <div>&#10;          <i>In the future, being indestructible will still be awesome.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e2/61/e2615ee4e412746cd92c3a7e0fdc8644d7e0a849b46a4224906e50b46604ad24.jpg">&#10;        </div>&#10;        <div>&#10;          <i>In the future, being indestructible will still be awesome.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptyok07/8254.jpg">&#10;        </div>&#10;        <div>&#10;          <i>In the future, Magic players will be veeeery very tiny.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1f/f5/1ff5b8d0cc0ef1e83248777c149a0659a9d5a5d21a92184b8452ae66657fcd62.jpg">&#10;        </div>&#10;        <div>&#10;          <i>In the future, Magic players will be veeeery very tiny.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptyok07/boy.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Cards, however, will still be normal size.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/84/13/84134719a7be176f9b1e4f68940f94381e31b87f0f14a276606ffca95e0a6d0a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Cards, however, will still be normal size.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptyok07/8294.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Judges have been guarding this set with their lives! I know this because I had to kill two to get a hold of product for last night's draft.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a5/71/a5716dcd4dec2c9fba03071d5e6bfe0d11462f1a73e3e33b0e4c3db8d1061e59.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Judges have been guarding this set with their lives! I know this because I had to kill two to get a hold of product for last night's draft.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 

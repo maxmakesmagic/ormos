@@ -44,7 +44,7 @@ archive_source:
   sha256: f063f23c357833140c52337295649a90293718223d735f69566a0137ecf4171c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/734.jpg)
+![](https://i.ormos.uk/7d/7d/7d7d8c2b2815118b2612eea67814a52c98564b53eff82361a116f5153e59764e.jpg)
 
 PT バルセロナでの準優勝で久々にトップシーンでの活躍を見せつけた Alan Comer。日本勢には中村聡のデッキとして馴染みの深い Turbo-Land Counter Oath デッキを今回は選択している。Zvi Mowshowitz のバージョンをチューンした、とのこと。  
  対する森雅也は藤田剛史謹製の White Weenie である。
@@ -91,7 +91,7 @@ Comer は 2 枚目の Horn of Greed までを出して「やりたい放題」�
 
 Alan Comer 1-0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/735.jpg)
+![](https://i.ormos.uk/84/bb/84bb08832c1d137af73ac3808e95224833609358da0049750f5d5262618d5b06.jpg)
 
 Game 2
 

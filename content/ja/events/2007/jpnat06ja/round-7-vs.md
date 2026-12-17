@@ -517,7 +517,7 @@ render_recovery:
   - Bathe in Light
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R7_Hirayama.jpg">&#10;      <i>平山 大輔</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/65/cb/65cb505f78544ee8912602847e5a7b83df3c64284408b09661f8015a4203f54b.jpg">&#10;      <i>平山 大輔</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 11連勝の男がいる。
 
@@ -646,7 +646,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R7_Shiozu.jpg">&#10;      <i>塩津 龍馬</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b5/db/b5db86b43c0f49741831fc49217613bff6409d97b1efea9541a0e657056bbb34.jpg">&#10;      <i>塩津 龍馬</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 気を取り直して塩津先攻。
 

@@ -868,7 +868,7 @@ render_recovery:
   - Lobotomy
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/PTNice02/742.jpg)
+![](https://i.ormos.uk/b2/e5/b2e5f1a7eef91c8d566b0501cbff0f2d5524b7b691ca01c04cc1ffc42056c390.jpg)
 
 Fresh off of a Top 32 at Pro Tour-Nice, but arriving less than triumphantly from Grand Prix-Milwaukee, a despondent Zev Gurwitz slumped onto his bed and started trying to make the modifications for his potential U.S. Nationals deck. Despite having three byes, despite playing - let's be honest, himself developing - the "best deck", Zev failed to make Day 2 of GP-Milwaukee. He looked up to his roommate, noted *Sideboard* writer Toby Wachter, and said:
 

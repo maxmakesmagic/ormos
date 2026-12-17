@@ -85,7 +85,7 @@ render_recovery:
 ---
 Ben Lundquist, described by Antonino De Rosa as the "future of American Magic," faced Alex Kudlick in the quarterfinals. Kudlick was armed with Ghost Husk, a deck designed to deploy black and white monsters, fill up with Bob, and explode with a gigantic Nantuko Husk courtesy of Promise of Bunrei tokens. Lundquist wielded blue-red Tron, a blue-red control deck willing to blow up the world with Wildfire thanks to its high-powered Urza land and signet mana base, then clean up with Keiga, the Tide Star and, if necessary, Demonfire.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/QF_Lundquist.jpg"></div><div><i>Not just another pretty face: Ben Lundquist, 'the future of American Magic.'</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/a2/d7/a2d769a885b327119601f7a8255491b62ab216718dd657e9381a119919e9d637.jpg"></div><div><i>Not just another pretty face: Ben Lundquist, 'the future of American Magic.'</i></div></td></tr></tbody></table>
 
 ### Game 1
 
@@ -115,7 +115,7 @@ Lundquist, way ahead on mana, calmly Wildfired the board.
 
 Kudlick was in dire straits with only Swamp for seven turns, eventually discarding Pontiff, Husk times two, Bob, and Eight-and-a-Half-Tails before finally finding a bounceland. Meanwhile Lundquist was content to rebuild his mana and hand and wait for action to counter.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/QF_Kudlick.jpg"></div><div><i>Alex Kudlick Castigates his opponent, but doesn't like what he sees.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/de/08/de0877cc65eb4981d835303f9472183c8e410d50bb485a44fee19567ba1dab57.jpg"></div><div><i>Alex Kudlick Castigates his opponent, but doesn't like what he sees.</i></div></td></tr></tbody></table>
 
 Kudlick tried Bob: Remand. He tried Bob and Isamaru: Mana Leak and Mana Leak. Lundquist refueled with Compulsive Research, discarding Wildfire and Spell Snare, yet still had Spell Snare for Kudlick's Castigate. His mana recovered, Kudlick tried to fight the card advantage war with a resolved Okiba-Gang Shinobi, but Lundquist had Volcanic Hammer and Mana Leak for the Shining Shoal meant to protect it. A second Shinobi met a second Hammer, and then Lundquist launched a Demonfire for 13, and followed up with a second one the next turn for the rest.
 
@@ -127,7 +127,7 @@ Kudlick mulliganed to six, but opened with Isamaru and a Castigate. Shown an int
 
 Kudlick put the pedal down with Dark Confidant and Promise of Bunrei. Lundquist cast Compulsive Research, discarding Minamo, and then completed the Urzatron the next turn and dropped a Hammer on Bob's head. The enchantment made good its Promise of four spirits.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/QF_Kudlick_Lundquist.jpg"></div><div><i>Kudlick's team faces off against an army of one.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/a2/8b/a28bc3acbd578599a041212d327aa40e1ea7729180418a49c378d84fecce250b.jpg"></div><div><i>Kudlick's team faces off against an army of one.</i></div></td></tr></tbody></table>
 
 Isamaru and spirits crashed in for 6, bringing Lundquist to 6, and Husk joined them. But Lundquist had Shivan Reef, his crucial second red mana, and Wildfired. Only Husk survived on Kudlick's board.
 

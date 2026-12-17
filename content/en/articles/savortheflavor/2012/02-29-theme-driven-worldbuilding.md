@@ -97,7 +97,7 @@ How far in the future do you develop Magic worlds?
 
 Pretty far. Years. Typically, by the time you're opening a booster pack of an October set, **Magic**'s creative team (of which I am one of the writers) is already largely done fleshing out the *next* setting after the one that's out. That's just the time frame that makes all the schedules work. The worldbuilding has to get done in time for the world guide (also known as the style guide) to be completed, the world guide has to get done in time for the artists to use it as a reference for their art assignments that will illustrate the cards, the art has to get done in time to get laid out on the cards, the cards have to get done in time for them to be printed and distributed, and the printing and distribution have to get done in time for you to bust packs of that set at the Prerelease. If we didn't work on the worldbuilding that far out, the pipeline would break down and we couldn't make all the moving parts of this crazy machine come together on time.
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf184_sight.jpg)
+![](https://i.ormos.uk/2b/1e/2b1e26900b96f34b6e46651e709799ebd5f135e1ccae474589e967350d8213c8.jpg)
 
 [Future Sight](https://web.archive.org/web/20120229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight) | Art by [Matt Covatta](https://web.archive.org/web/20120229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Matt+Covatta%22%5D)
 

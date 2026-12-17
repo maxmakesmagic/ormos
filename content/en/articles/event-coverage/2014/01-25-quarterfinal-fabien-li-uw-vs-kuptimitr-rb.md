@@ -56,7 +56,7 @@ Fabien, however, appeared unperturbed and simply played [Chosen by Heliod](https
 
 Sensing a window to seal the game, Kuptimitr stole the Snarecaster with [Portent of Betrayal](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Portent+of+Betrayal) and sent his team in for what he hoped to be the final alpha strike. Fabien, however, had the backbreaking [Triton Tactics](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) to gain sufficient tempo to take the game on the back of his lifelink flyer.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/q_kuptimitr.jpg)
+![](https://i.ormos.uk/fa/da/fadab61d4790dc0b9ab41f8a6b175989c076ee336a15218e97f8b74927ba3ba4.jpg)
 
 *Kuptimitr in an alpha strike*
 
@@ -68,7 +68,7 @@ Kuptimitr started on the backfoot with a pair of mulligans, but still managed [I
 
 [Ember Swallower](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Swallower) was similarly tapped by [Fate Foretold](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Foretold) on Triton and [Dauntless Onslaught](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauntless+Onslaught) on the merfolk extended Fabien's lead.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/q_fabien.jpg)
+![](https://i.ormos.uk/1c/03/1c03ab56c04fb45030caae1dfa7ca0dcfef2ffb4a50da72079398ab4d9c14350.jpg)
 
 *Fabien beginning to take control*
 

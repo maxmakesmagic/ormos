@@ -47,7 +47,7 @@ render_recovery: []
 ---
 *By Alex Shvartsman* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/150.jpg)
+![](https://i.ormos.uk/52/62/5262b39109938e9d5f68fb0ab538877bae5d4215e5f6eb8dd46ab526c10798ab.jpg)
 
 This round feature match is an East European special. World champion Jakub Slemr from the Czech Republic faced the Russian national champion Konstantin Firsov. 
 

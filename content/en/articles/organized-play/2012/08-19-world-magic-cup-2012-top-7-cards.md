@@ -127,7 +127,7 @@ These days, it's hard to write a Top Cards feature without including the ubiquit
 
  
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)
+[![](https://i.ormos.uk/27/2f/272f8d2eb526299086c65cb312c5711a87298ccf5ac3a2af92bad1e573401445.jpg)](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)
 
 ### 2\. [Rancor](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)
 

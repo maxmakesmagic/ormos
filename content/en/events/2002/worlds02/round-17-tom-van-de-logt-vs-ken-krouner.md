@@ -343,7 +343,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a777.jpg)
+![](https://i.ormos.uk/72/df/72dfb7d61476c5e59477cb743bafb44bd85123e39c05fc1fcadf3dd1d33934ae.jpg)
 
 After "Good Man" Ken Krouner started the tournament 0-3, his playtest partner Mike Turian pulled him aside and told him that he was horrible and then he'd better get his act together.
 
@@ -365,7 +365,7 @@ Unfortunately for Tom, that card was Envelop.
 
 Krouner 1 – van de Logt 0
 
-![](http://www.wizards.com/sideboard/images/worlds02/a734.jpg)
+![](https://i.ormos.uk/d5/d9/d5d9026376ba2fe0b481b7dce17cf2a06ec3857a1b14c3ecda8680ad3369b3d2.jpg)
 
 Van de Logt started in with the beats in the second game with a turn-2 Shade and an Edict for Krouner's Werebear. Krouner cast Quiet Speculation for three Roars on his next turn, and the dropped a Bearscape. Van de Logt kept attacking with the Shade.
 

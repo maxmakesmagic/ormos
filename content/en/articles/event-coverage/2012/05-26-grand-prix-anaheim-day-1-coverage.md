@@ -374,7 +374,7 @@ Guillerm drew his card for the turn, which was an unofficial miracle of its own 
 
 Turtenwald brought Guillerm down to eight life then passed it back. It looked as though Guillerm might have regained control. He cast [Blasphemous Act](https://web.archive.org/web/20120526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act) with more than enough to pay for both it and the [Dissipate](https://web.archive.org/web/20120526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate) in hand. Turtenwald did indeed have the third [Dissipate](https://web.archive.org/web/20120526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate), forcing one of Guillerm's own. Ultimately, the Act had to resolve... An end of turn [Restoration Angel](https://web.archive.org/web/20120526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) from Turtenwald followed by a [Temporal Mastery](https://web.archive.org/web/20120526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Mastery) threatened to all but seal the game for Turtenwald. Guillerm slumped in his seat as he thought he saw the writing on the wall.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpana12/Round%205%2C%20Steve.JPG)
+![](https://i.ormos.uk/c9/28/c928f77b7ee9fa5b1046713521c8e0db9dfe0df18303c1def4f057fcd4609358.jpg)
 
 *Steve Guillerm*
 
@@ -588,7 +588,7 @@ Neal pulled the trigger and Bonfired for three then attacked for another three, 
 
 A [Fiend Hunter](https://web.archive.org/web/20120526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter) for Lee took the Ranger out of the equation and the board looked a little more even. Three lands in hand for Neal meant this might be Lee's opportunity to mount a come back.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpana12/Round%206%2C%20Chris%20Neal.jpg)
+![](https://i.ormos.uk/2c/07/2c07251d08b16d49d3bac88a501bcadbbdbb6f42bb65be93c4ebe60d12871589.jpg)
 
 *Chris Neal* 
 
@@ -612,7 +612,7 @@ Neal 1, Lee 0
 
 Lee decided to play first and they both verbally hoped she would draw some red mana sources this game. They kept their openers and Neal led with an [Avacyn's Pilgrim](https://web.archive.org/web/20120526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim) while a turn two [Cloistered Youth](https://web.archive.org/web/20120526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloistered+Youth) from Lee threatened to lay the beats.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpana12/Round%206%2C%20Jackie%20Lee.jpg)
+![](https://i.ormos.uk/86/80/8680bbcb266243d0ad0715a9f5fe2b4b790988696c2045a071ef699ed7040f75.jpg)
 
 *Jackie Lee* 
 
@@ -836,7 +836,7 @@ Froehlich 1, Linzi 0
 
 "Seems like it. I needed to apply pressure against you, but you just had the Temblor, which is great against me," Linzi replied.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpana12/Round%209%2C%20Eli%20Linzi.jpg)
+![](https://i.ormos.uk/39/6f/396fc68317aba8fb4ba25be3737f60523216e3d5057ca889db58234ea21dfc2d.jpg)
 
 *Eli Linzi plays first in Game 2* 
 
@@ -874,7 +874,7 @@ A [Geralf's Messenger](https://web.archive.org/web/20120526000000/https://gather
 
 The game went on as a race, with each player trying to find enough burn for the other. Linzi found another Messenger which dropped Froehlich to six, but [Terminus](https://web.archive.org/web/20120526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) was still a real thing.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpana12/Round%209%2C%20Eric%20Froehlich.jpg)
+![](https://i.ormos.uk/a1/d5/a1d5e2d1ca37e52ad198a910198358a14f19d449521da69755f7b6b6bb6c4383.jpg)
 
 *Congratulations to Eric Froehlich, who finishes Day 1 with a perfect recrod* 
 

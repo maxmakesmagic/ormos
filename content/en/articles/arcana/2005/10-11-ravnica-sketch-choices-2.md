@@ -62,7 +62,7 @@ How closely does your artistic eye match the art director's? Can you tell which 
 ![Sketch choice](https://i.ormos.uk/53/3f/533f5e4ce5cc5c0393a2b1002425e3dc8ed459635a18483fb19e9502707f4b47.jpg)![Sketch choice](https://i.ormos.uk/70/02/70029b43c665c2da8dd57e1de6cc3bb0fc56c24a29a27fb0c2493384cbb141a8.jpg)  
 *Sketches by Zoltan Boros & Gabor Szikszai*
 
-<table><tbody><tr><td><div id="1a"><b><i>Incorrect!</i></b></div></td>&#10;			<td><div id="1b"><b>Correct!</b>&#10;			<div>&#10;			<div><img alt="Glare of Subdual" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Glare+of+Subdual"></div>&#10;			</div>&#10;			</div></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><div id="1a"><b><i>Incorrect!</i></b></div></td>&#10;			<td><div id="1b"><b>Correct!</b>&#10;			<div>&#10;			<div><img alt="Glare of Subdual" src="https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg"></div>&#10;			</div>&#10;			</div></td>&#10;		</tr></tbody></table>
 
 ![Sketch choice](https://i.ormos.uk/70/ca/70cab3421f15caac637d30f8731a974c8333b49f472bc125429fe17ccfe1d6cd.jpg)![Sketch choice](https://i.ormos.uk/21/54/2154cce74e7f9ca26da974f685c169ef863e718f176374f903d9f02568f04b3f.jpg)  
 *Sketches by Paolo Parente*

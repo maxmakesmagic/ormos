@@ -107,7 +107,7 @@ render_recovery: []
 
 #### Orcish Artillery
 
-Alpha uncommon. One of the cards left to have made every core set from Alpha to *Ninth Edition*, the Alpha version of this card was misprinted with the incorrect casting cost of just ![1 Mana](https://magic.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](https://magic.wizards.com/images/Symbols/red_mana.gif)! 
+Alpha uncommon. One of the cards left to have made every core set from Alpha to *Ninth Edition*, the Alpha version of this card was misprinted with the incorrect casting cost of just ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)! 
 
 **Card of the Day - mercredi 20 juillet 2005**
 

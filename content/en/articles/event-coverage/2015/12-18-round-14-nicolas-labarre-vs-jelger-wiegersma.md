@@ -44,7 +44,7 @@ archive_source:
   sha256: 4b18db6346b43c450ea32814d2951987f47a516d63fac73fcd6a98f4b3454e67
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a889.jpg)*Alex Shvartsman vs. Mattias Jorstedt*
+![](https://i.ormos.uk/f6/1b/f61b25ec3494da906a9759bce42ca085d285d63bb52e742bff1924f43a5ef73c.jpg)*Alex Shvartsman vs. Mattias Jorstedt*
 
 The final round. Initially, this was a report between Alex Shvartsman and Mattias Jorstedt and here is a little excerpt of how it would have read: 
 
@@ -66,7 +66,7 @@ Labarre then casts another Hallowed Healer, an Escape Artist and a Mystic Zealot
 
 Jelger Moment's Peaces in desperation as the Zealot and Escape Artist beat him down; Labarre able to use the Disciple's ability with the Seafloor Debris he has in play to kill the Angelic wall he so generously donated to Jelger earlier.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a887.jpg)*Nicolas Labarre vs. Jelger Wiegersma*
+![](https://i.ormos.uk/9e/84/9e841bc0c05b4c14f6b67a463042c8f54f4d4ca86301a52fe07febbe0a7f9083.jpg)*Nicolas Labarre vs. Jelger Wiegersma*
 
 Jelger's not going down without a struggle. He draws and successively casts an Elephant Ambush twice before sending them in backed up by the now 3/3 Mongoose. This seems an act of desperation but could prove deadly with Labarre on seven. An Elephant is Second Thoughted whilst another is Refreshed out of combat to keep it alive. Despite the now thresholded Healer, Labarre falls to a measly one point of life.
 

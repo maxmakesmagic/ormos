@@ -44,7 +44,7 @@ archive_source:
   sha256: 4697cd674aa6dc56e7bf051e5cd9128c4b973f19f6fab727ffbcb60d229c3574
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/R10_Canali.jpg)*When things look bad, Pierre Canali just undoes another button.*Ben Rubin is back on the Pro Tour with his Hall of Fame year fast approaching, and after a rough journey to Switzerland, he's proving that a little time hasn't taken the edge off his game. The two-time Masters Series winner is still well in contention for a Top 8 following his extended break, and after a sleepy but successful day on Friday, he is hoping for more of the same, only a little more awake. His opponent, Pierre Canali, was charged last night by BDM with the task of winning the Pro Tour. After his breakthrough performance in Columbus, Pierre has been building a name for himself on the tour, not just as "Pedro" the salsa dancing ladies' man, but also as a formidable drafter - good enough that he is in BDM's picks for Top 8.
+![](https://i.ormos.uk/cd/6e/cd6e6f6237afd6f4c3a5847f763d1ff3e434fdc090695782ce2674f1b94f77cb.jpg)*When things look bad, Pierre Canali just undoes another button.*Ben Rubin is back on the Pro Tour with his Hall of Fame year fast approaching, and after a rough journey to Switzerland, he's proving that a little time hasn't taken the edge off his game. The two-time Masters Series winner is still well in contention for a Top 8 following his extended break, and after a sleepy but successful day on Friday, he is hoping for more of the same, only a little more awake. His opponent, Pierre Canali, was charged last night by BDM with the task of winning the Pro Tour. After his breakthrough performance in Columbus, Pierre has been building a name for himself on the tour, not just as "Pedro" the salsa dancing ladies' man, but also as a formidable drafter - good enough that he is in BDM's picks for Top 8.
 
 ### Game 1
 
@@ -56,7 +56,7 @@ Canali simply drew, played a land and said "go." When Ben went for a shot to the
 
 Pierre simply swung back with his [Basal Sliver](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basal+Sliver) and played a [Rathi Trapper](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rathi+Trapper). The life totals were 15 to 12 in Ben's favour, and he had a commanding board presence as well. A swing took Canali to 7, then [Conflagrate](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) proved to be a one-sided Wrath of God.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/R10_Rubin.jpg)*Ben Rubin tries to smooth things over with some kissy-faces.*
+![](https://i.ormos.uk/ce/ad/cead3b44fffa0be767890b6093376fb34639c217f3f00cd190195822bbf46253.jpg)*Ben Rubin tries to smooth things over with some kissy-faces.*
 
 Canali drew and scooped up his cards, shuffling in the hand full of red spells that he'd been stuck with for the entire game.
 

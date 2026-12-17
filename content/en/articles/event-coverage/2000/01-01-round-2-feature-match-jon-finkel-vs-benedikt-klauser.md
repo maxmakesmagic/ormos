@@ -44,7 +44,7 @@ archive_source:
   sha256: 0f466bfd507a521bb3a6a1fde36e1a08a89a5ce75ac9e9d6c66065053d2c4518
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/949.jpg)*Jon Finkel vs. Benedikt Klauser*
+![](https://i.ormos.uk/df/91/df9198fa22aeade3c284e7075d03f438ae00f91c9e5faa53b57701c901c5b2db.jpg)*Jon Finkel vs. Benedikt Klauser*
 
 Jon Finkel seemed to be playing the villain as he sat down for this match, what with his black sweater and threatening Van Dyke-style beard. He even had Dan OMS at his right hand, lackeying. This left Benedikt Klauser, his top button rakishly undone, to play hero.
 
@@ -84,7 +84,7 @@ Now things were solidly in Klauser's favor, with Darth Finkel stripped of his cl
 
 Klauser's Allied Strategies yielded another Rith that Finkel was unable to counter. It hit next turn, and now Finkel made scooping motions for his own benefit.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/944.jpg)*Jon Finkel*
+![](https://i.ormos.uk/29/cb/29cb006ee0391cdd20c81ea5933442f6f38d98f5e28856414c768bc52ffac404.jpg)*Jon Finkel*
 
 After a quick break to register for the Pro Tour, and under warnings that the building would close in half an hour, the two shuffled for the deciding game.
 
@@ -108,7 +108,7 @@ Super Hippo took it down when it attacked the next turn, giving Finkel two 1/1s,
 
 Klauser looked to cement victory with Restock on his next turn, protecting it from Finkel's counters by responding to it with Worldly Counsel. He got back the fallen hippo and a Fact or Fiction. This last he used to lock Finkel for a turn, and found a second on in the process.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/948.jpg)*Benedikt Klauser*
+![](https://i.ormos.uk/1f/29/1f29ed57588820a761f419a968b77d7d6ff5ab415e5e54968ff1b9db7105c637.jpg)*Benedikt Klauser*
 
 Finkel returned the favor with Dromar's Charm during his upkeep. Klauser kept up the trend with another Fact or Fiction to shut down Finkel's next turn. He picked up a Chromatic Sphere and land. He put the Sphere into play on his next turn, and after a moment's pause, Finkel Absorbed.
 

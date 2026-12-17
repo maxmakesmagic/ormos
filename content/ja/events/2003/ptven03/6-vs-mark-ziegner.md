@@ -185,7 +185,7 @@ render_recovery:
 
 森田先手マリガン。しかし普通に《ゴブリンのそり乗り/Goblin Sledder》からスタートし、 Mark の《火花鍛冶/Sparksmith》を《ショック/Shock》で除去しつつ、《スカークの探鉱者/Skirk Prospector》につなげる。
 
-![](http://www.wizards.com/sideboard/images/ptven03/a911.jpg)
+![](https://i.ormos.uk/c6/15/c615e2d6cca2ac67b7a2dc13c54a79fdac00b4efd41d9f9910eb84e36dbcd46e.jpg)
 
 Mark は 3 マナの時点で《ゴブリンの群衆追い/Goblin Piledriver》、《そり乗り》と並べる。
 
@@ -228,7 +228,7 @@ Mark は 3 マナの時点で《ゴブリンの群衆追い/Goblin Piledriver》
 
 正念場の 3 本目なのだが、奇妙な自体が起こる。 1 ターン目の《ゴブリンの闘士》と《探鉱者》が相打った後、お互いに何も出ないまま 4 ターン目まで来てしまった。もっとも、森田は《火花鍛冶》を持ってはいたのだが、《宝石の手の焼却者》で焼かれるのを嫌ってのことである。
 
-![](http://www.wizards.com/sideboard/images/ptven03/a910.jpg)森田が先に動く。何もいない場に《うすのろ》が登場すると、妙に頼もしい。
+![](https://i.ormos.uk/41/6a/416abb32939f45904b0f78d04ef750615a0a7bd46da4718b59519bce9352485a.jpg)森田が先に動く。何もいない場に《うすのろ》が登場すると、妙に頼もしい。
 
 Mark は《テフラダーム》で応戦。
 

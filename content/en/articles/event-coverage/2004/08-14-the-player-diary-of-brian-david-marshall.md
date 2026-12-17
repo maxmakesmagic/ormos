@@ -205,7 +205,7 @@ Play Trix.
 
 Play Affinity.
 
-![Ankit Desai has a big ol' die.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/bdm3.jpg)
+![Ankit Desai has a big ol' die.](https://i.ormos.uk/18/70/1870b874edfc28cbede1d993507386aa74f165150d9c593d8d234b3d3e0a6339.jpg)
 
 Don't play some deck that you cobbled together late the night before because you are bored with playing the best deck. I had posted a 12-4 record in the last two PTQs I played with Affinity and knew how to avoid the mistakes I had made in those two events. I knew what cards belonged in my sideboard and I knew which cards to swap out for them.
 
@@ -254,7 +254,7 @@ I think if I had sat back on my Angel, I stood a chance of winning the long game
 
 It turns out that Brad was not playing Arc-Slogger--or any creatures other than Firewalkers and Solemn Simulacrum. He was playing a Big Red deck that eschewed the Sloggers to splash Terror and Echoing Decay in anticipation of the mirror.
 
-![Pat is thinking about BDM and DDR and trying not to smile.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/bdm2.jpg)
+![Pat is thinking about BDM and DDR and trying not to smile.](https://i.ormos.uk/e3/e6/e3e6d14c416834fff1cb82b9df5f050c59330627766ad0e5dec0837094533460.jpg)
 
 On the plus side the DDR machine will be free next round and I can get on it while waiting for my pairing at table four hundred and fifty-something to be posted down there. I have yet to see Affinity and it is my guess that there will be little of that archetype in the 400 table numbers.
 
@@ -268,7 +268,7 @@ Go Pat!
 
 This will either be a rousing tale about a relatively new deck archetype or an object lesson on what happens when you veer from playing the best deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/bdm1.jpg)
+![](https://i.ormos.uk/11/19/11194bd7b53957ebb936692c875264d87b67a569a34363e9b9b66ebb1460dbc3.jpg)
 
 Matt Boccio - "When I woke up this morning I told John Fiorello that I was going to play red-green. He threw me against the wall and told me 'NO!' Sometimes you need your friends to keep you in line."
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 94981766de7078008ccc37d82416c5653b42343e721f5d418f692c847a017e1a
 render_recovery: []
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/PTNY01/801.jpg"><br><i>Forsythe, Cuneo and Johnson</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a7/d6/a7d6e5f79f94e889abbd9316a36b57ea976f9fa56bf5bceeb307d3c060e927d4.jpg"><br><i>Forsythe, Cuneo and Johnson</i></td></tr></tbody></table>
 
 Aaron Forsythe, Andrew Johnson, and Andrew Cuneo. These three **Magic** players of Team CMU have performed an astounding feat matched by no other team in the history of **Magic**. They teamed up on a chance to go to a qualifier one fateful day over a year ago and created Car Acrobatic Team... now, two Team Pro Tours and a whole lot of money later, Car Acrobatic Team is the only team to make two Top 4s at the Team Pro Tour. Oh yeah, and they were consecutive.
 
@@ -58,7 +58,7 @@ Now for a look into the minds of the most successful team on the Pro Tour today,
 
 **Andy Johnson:** It's a reference to the bad guys in Speed Racer. Aaron thought it up, and it was better than Cuneo's vote for Myth Science Arkestra.
 
-![](http://www.wizards.com/sideboard/images/PTNY01/805.jpg)
+![](https://i.ormos.uk/20/4e/204e928deafcbe9c2c1fca7d7230142555706ea403687c764b5fb2bd86f5de85.jpg)
 
 **Aaron Forsythe:** I wanted a team name that was a pop culture reference with the word "team" in it. Other than "The A-Team" this was all I could think of. The C.A.T. are the villains from old Speed Racer cartoons. I never really thought we'd need the name this long - I made it up for a PTQ last year.
 

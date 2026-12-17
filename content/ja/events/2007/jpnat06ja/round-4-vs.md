@@ -197,7 +197,7 @@ render_recovery:
   - Bathe in Light
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R4_Shimura.jpg">&#10;      <i>志村 一郎</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/00/8d/008d4bb77bcbd9164ffe67fee8304a5ee6c2214d3fa1d88b00871d240d46a350.jpg">&#10;      <i>志村 一郎</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 タレントぞろいの、8番卓、どこをとってもフィーチャリングマッチになるんじゃないかと思われるこの卓から、ラウンド4はこの対戦をフィーチャリング。
 
@@ -258,7 +258,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R4_Komuro.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/99/25/99257af46371db5d02debba66b64a3e5b81d2aa2bf3dd95e62dbf836b682a484.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 先攻の志村の初手は、3枚と十分な土地があるものの、その全てが《島/Island》であり、青いスペルはゼロと、後の展開に不安が残る構成。しかし、Game 1を、マリガン分の枚数差で落とした事が頭をかすめたのか、この初手をキープ。序盤の爆発力がキーとなるデックだけに、この選択が吉とでるか凶と出るか。
 

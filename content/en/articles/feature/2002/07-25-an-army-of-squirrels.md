@@ -96,7 +96,7 @@ I also use at least two copies of [Acorn Harvest](https://web.archive.org/web/20
 
 After that, my choices vary widely. [Druid's Call](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid%27s+Call) and [Nantuko Shrine](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shrine) can combine with other tricks to produce ridiculous amounts of Squirrels. I won't discuss or use [Nantuko Shrine](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shrine) today simply because I have [featured it before](https://web.archive.org/web/20020725000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/jm9), but many Squirrel decks can be built on the shoulders of the Shrine alone. 
 
-![Krosan Beast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Beast)
+![Krosan Beast](https://i.ormos.uk/d7/bd/d7bd9bb2f0b508d344f3cec800a238c74a44e5f24b86f872277cd3366ae5faf4.jpg)
 
 [Krosan Beast](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Beast) is terrific if you can reasonably expect to reach threshold. The problem is that it works at cross-purposes with the flashbacking [Chatter of the Squirrel](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chatter+of+the+Squirrel) and [Acorn Harvest](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acorn+Harvest), so you have to work to keep your graveyard full. 
 

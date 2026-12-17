@@ -213,7 +213,7 @@ render_recovery:
   - Shattering Spree
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R1_Oiso.jpg">&#10;      <i>大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/65/91/659195d9482ab67e44e7c3c5c1a31bed55c493428cb1b15579c65318e8f92b8c.jpg">&#10;      <i>大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 [昨年度の日本代表](/ja/events/2005/jpnat05ja/feature-2005)は、本当にすごかった。
 
@@ -257,7 +257,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R1_Asahara.jpg">&#10;      <i>浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/83/98/8398766a67a7a3763061cccdc9e66f5019d36b38c58d6c7ef067b693a3ca7000.jpg">&#10;      <i>浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 さて、浅原と言えば、名言とも迷言ともとれる様々なコメントを残してきたことで知られているが、大礒もまた一般に知られていないだけで、多くの素晴らしいコメントを残してきている。
 

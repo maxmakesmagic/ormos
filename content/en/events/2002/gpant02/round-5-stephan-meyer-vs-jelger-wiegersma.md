@@ -53,7 +53,7 @@ archive_source:
   sha256: 88e8bbef627b5258918bd181b0ba86b3d6c014d4c8759d54b7343b16b146a128
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a955.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jelger Wiegersma vs. Stefan Mayer</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ab/c8/abc828a71d71128178d7648e44ec80790d902c130ace9baf4cf4ed7efcfa8e43.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jelger Wiegersma vs. Stefan Mayer</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Stephan Meyer is the young German player who swept the top 8 in Grand Prix-Vienna with an ultra-aggressive red-green deck. He'd also taken the amateur prize despite being previously qualified for a Pro Tour as an absent team-mate had prevented him from competing. Jelger Wiegersma is a strong Dutch player who finally got his breakout performance with a top 4 at PT New Orleans. A recent top 8 at Grand Prix-Heidelberg shows he's on form with this format.
 
@@ -63,7 +63,7 @@ Game 1 was short and bloody. Meyer's turn 2 Barbarian Outcast was sent straight 
 
 By this time Wiegersma was nibbling for two through the air with a Skywing Aven and had a Chainflinger on the ground. He matched Meyer's Lancer with a Zombie Assassin.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a959.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Stefan Mayer</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/db/54/db5482d850d7b2dd04b61a76bc0f7d1cd79fabd7e07010d1bcef6cddf7dd90ee.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Stefan Mayer</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Unperturbed Meyer sent the Lancer into the red zone and added a second. The Firebolt swung back to take care of that and Wiegersma served for seven.
 
@@ -79,7 +79,7 @@ Wiegersma cast Deep Analysis and then flashed it back while Meyer was finally ab
 
 Psychatog in combination with a Flame Burst bust though the wall and then the card advantage from the Deep Analysis started to show as Wiegersma sent in the 'tog with a full hand of seven cards to back it up.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a960.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jelger Wiegersma</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1a/10/1a104fb934ae34add96a36be6a503442ebc0e1e51b6d67ade9af7e91a4c2a8b8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jelger Wiegersma</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Meyer wasn't about to let that cow him and smashed it with a Muscle Burst enhanced Assassin. Wiegersma let the 'tog die and summoned a Chainflinger. Meyer took that down with a Torturer and Afflict. A Firebolt soon got rid of the nuisance Torturer.
 

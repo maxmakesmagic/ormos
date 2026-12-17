@@ -296,7 +296,7 @@ Justiceは大多数のプレイヤーと同じようにネクロデッキを使�
 
 ### ロス暴動
 
-![](http://wizards.com/sideboard/images/PTTOK01/833.jpg)
+![](https://i.ormos.uk/ef/3c/ef3c63e633dde2e031ae6543ac9c46851c4abef1a6d14ae81d954de30136b4de.jpg)
 
 二回目のプロツアーロサンジェルスまでは、Tommi Hoviが何を聞いても短く一言で簡単に答えを終わらせたその時までは、Mark Rosewaterは毎回決勝前に愉快なインタビューを行っていた。その様子はプロツアー会場全体に大きなスクリーンで映し出されており、しまいにRosewaterがちゃんと答えてくれとお願いし出すに至って、会場中はピリピリしたムードに包まれた。
 

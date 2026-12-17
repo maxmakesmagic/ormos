@@ -87,7 +87,7 @@ render_recovery:
 ---
 Forty-One," said Antonino De Rosa, telling Shuhei Nakamura that he was indeed playing one more card than the minimum in his draft deck. "I couldn't figure out what to cut, so I had to play one more."
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/qf_derosa2.jpg"></div><div><i>Antonino was all smiles before the match.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/44/38/443831f85c0c26c16c4d1157c9322437a4b437b02753ca4fbb7bb306f370374f.jpg"></div><div><i>Antonino was all smiles before the match.</i></div></td></tr></tbody></table>
 
 Nakamura took this to mean bad things for his chances of advancing out of the quarterfinals, but had he known De Rosa's deck contained no bounce lands, Signets, or mana-fixing of any kind, he might have been more confident.
 
@@ -117,7 +117,7 @@ Another Weird targeted the Master, but Fiery Conclusion made sure it flamed De R
 
 De Rosa cast a turn-three Silkwing Scout only to see it die immediately to a Darkblast. Train of Thought let the big man draw two cards, and then Steamcore Weird made sure Squealing Devil shuffled off to a quick end. Nakamura traded a Freewind Equenaut with Snapping Drake, and De Rosa kept the pressure on, casting Tidewater Minion and Beacon Hawk a turn later. 
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/qf_derosa.jpg"></div><div><i>The comeback continued for De Rosa.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/8e/b5/8eb5ab8c78fd8999f389e840a99a8ebfe31c68538fb171db079dc9a85c6a1a28.jpg"></div><div><i>The comeback continued for De Rosa.</i></div></td></tr></tbody></table>
 
 Sadly for the big man, Kindle the Carnage showed exactly how wicked it could be, clearing the board at the low, low cost of a discarded Petrahydrox. Wakestone Gargoyle kept the pressure on, but Shuhei was rapidly evening the life race via smashing with first one, and then a pair of Ordruun Commandos. 
 
@@ -129,7 +129,7 @@ Sabertooth Alley Cat from Nakamura showed how scruffy his creature base really w
 
 De Rosa cycled a Train of Thought on turn two to start the third game, his back clearly against a wall and Nakamura's mangy mongrels threatening to rip out his throat before sending Shuhei on to the semis. Benevolent Ancestor provided a damage sponge, while Snapping Drake and Steamcore Weird brought the noise. Nakamura cast a Thundersong Trumpeter to slow down De Rosa, but Antonino's freshly sideboarded Palliation Accord made sure every tap of the Boros band member would cost him a damage of his own. The board was soon clogged with creatures, and the action slowed to a crawl as each player looked for advantages. Petrahydrox was merely bait for De Rosa to tap his Tidewater Minion, thus allowing Nakamura to kill one of De Rosa's Drakes. Shuhei was clearly playing well.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/qf_nakamura.jpg"></div><div><i>Nakamura changed around his deck after Game 3.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/2c/79/2c790d9280d40cb826277518fcf2bb915a6ba821bb65cf41215bf820f92dfe88.jpg"></div><div><i>Nakamura changed around his deck after Game 3.</i></div></td></tr></tbody></table>
 
 The game entered a new phase of complexity when Nakamura cast Gruul Guildmage, just after De Rosa bounced Master of Impediments. Now, however, De Rosa had enough creatures on the board to get through Nakamura's interference, and a few attacks later Nakamura was sitting at 7, searching for answers. 
 

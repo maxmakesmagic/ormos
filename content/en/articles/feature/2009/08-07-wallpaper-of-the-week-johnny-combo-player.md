@@ -71,6 +71,6 @@ It's Johnny Week, so this week's desktop wallpaper features Kensuke Okabayashi's
 [2560x1600 pixels](https://i.ormos.uk/9d/08/9d08241501a5b0a75447524d9e3ed58e1c6463db6af9e8bece229b5c3f664db5.jpg)  
 [320x480 pixels (iPhone)](https://i.ormos.uk/78/c3/78c34c094cf69366bc0ad0ddfa45459d3622f46a7eff928e01d1301eeb49facc.jpg)
 
-![Johnny, Combo Player](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Johnny%2C+Combo+Player)
+![Johnny, Combo Player](https://i.ormos.uk/13/b7/13b7ef40e7ff58c5db6abacada28f2d76412db8ef70208c68d78fa30d1735c4b.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20211205012256/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23)

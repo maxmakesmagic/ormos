@@ -87,7 +87,7 @@ render_recovery:
   - Tromp the Domains
   occurrences: 52
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Kenji.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji Tsumura might go all the way.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/95/0f/950f2afd7df21b3655195204d140ab756f5872610e0c4469bc808fe5e369c6d9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji Tsumura might go all the way.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Kenji Tsumura might just be the most transformational **Magic** player alive. Following a heartbreaking near-miss at the Finals in the team competition at Worlds in 2004, he dedicated himself to the game and produced an incredible four Pro Tour Top 8s in the following two seasons. Next, when faced with the fact that he had very little game in Limited, he studied up and won himself a pair of Grand Prix before doing the incredible yesterday and going 8-0 on Day Two here in Kobe. The deck he drafted today was yet another study in how much he has improved. Pack 1 put him solidly in white-red with a splash of blue, but a flood of white and no red in pack 2 forced him to shift gears and draft white weenie with blue and no red, abandoning many of his early picks. His deck appears good enough to win the whole thing, but **Magic** is never won on the basis of decklists alone.
 
@@ -97,7 +97,7 @@ Tsumura's opponent is youthful Frenchman Bastian Perez. Only 19 years old, Perez
 
 Tsumura won the roll and chose to play, an obvious choice with his aggressive deck. Perez started well on the first two turns with Search for Tomorrow and Gemhide Sliver, while Kenji cast a turn-two Stormscape Familiar and turn-three Cloudchaser Kestrel. Perez then used the suspended Search for Tomorrow plus Sprout to create *six* goblin tokens with Empty the Warrens, but Kenji cast a D'Avenant Healer and suspended Viscerid Deepwalker, keeping the board stable despite being stuck on only three lands. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Perez.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bastien Perez poses for a classic Kubrick shot.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d0/0c/d00ca5205f7ddd6393dbed7cca62edb9193907c7691c79fadc80dd2124698450.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bastien Perez poses for a classic Kubrick shot.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Perez attacked with his squad of 1/1s, casting Strength in Numbers on his Gemhide Sliver to trample over the Kestrel for 7 and dealing 7 more with his unblocked tokens. This dropped Tsumura to 6, an incredible total so early in the game when Kenji appeared to have a solid board position. Castle Raptors from Tsumura replaced the Kestrel, deferring Perez's attacks, while Herd Gnarr was quickly ready to roll but did not yet have an opening. Perez continued to threaten, dropping a Weatherseed Totem down. At this point Kenji was just praying to live a couple more turns so he could make a game of it. Phantom Wurm for Perez and then a Void for five a turn later finished Game 1 in startling fashion.
 
@@ -109,7 +109,7 @@ Both players kept their hands for Game 2, and they were back in the fray. Turn t
 
 Perez 2 - Tsumura 0
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Kenji_Perez.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji and Bastien play fast but not loose.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/16/80/16805cbab0483df2b07735e718d1548b5eda09b512bbc0bcf39bc9c680ef3b2e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji and Bastien play fast but not loose.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Perez finally had a moderately slow start in Game 3, mostly as the result of a mulligan. Tsumura again suspended Duskrider Peregrine on turn 2, and Perez again summoned forth one of his Gemhide Slivers. Kenji struck back with Opal Guardian, but Perez had the answer in Penumbra Spider. Zealot il-Vec went down in flames to Sudden Shock, but Kenji's Rebels were ready with reinforcements, and down came another Zealot and Knight of the Holy Nimbus a turn later. Celestial Crusader after blockers had Perez picking up his cards this time, the victim of another wicked aggro smashing. The format is somewhat fast, but these two decks and these two players are making for absurdly quick games.
 

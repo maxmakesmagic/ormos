@@ -40,7 +40,7 @@ render_recovery: []
 ---
 *by Collin Jackson* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/667.jpg)
+![](https://i.ormos.uk/63/1c/631c48803035d2cd728fcf0bd57531bc08fd3277099c3063dcd45e234a3cd7fd.jpg)
 
 Dutchman Kamiel Cornelissen faced off against Boston player and tournament organizer Rob Dougherty in the semifinal match of Pro Tour: Chicago 2000. Dougherty planned to defeat Cornelissen with a quick beatdown from his red/green Fires of Yavimaya deck. Cornelissen hoped that his white/blue Rebel deck would prevail by controlling the board and riding the Rebel chain to victory. 
 
@@ -48,7 +48,7 @@ The first game began and Dougherty tried to quickly cut off Cornelissen's Rebel 
 
 Cornelissen wasn't impressed. A pair of timely Fact or Fictions yielded him six more cards, and he used his advantage to regain control of the game. He played Dismantling Blow on the Idol and countered everything else that Dougherty cast. Jhovall Queen and Ramosian Sky Marshall quickly came in and the first game went to Cornelissen. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/666.jpg)
+![](https://i.ormos.uk/a6/ff/a6ff0021ea6ef1ebff43705691349d7c291040e17433ee6ea022a2306f4cedb2.jpg)
 
 Dougherty sideboarded out four Fires of Yavimaya, two Birds of Paradise, and two Jade Leeches. He brought in four Kavu Chameleons, two Earthquakes, and two Hurricanes. Cornelissen sided out two Fact or Fictions, Sky Marshall, Rebel Informer, and Dominate in favor of two Disenchants, two Circles of Protection: Green, and a Wrath of God. 
 
@@ -56,7 +56,7 @@ Dougherty got off to a good start in the second game, casting a Chimeric Idol an
 
 Dougherty became frustrated as his green creatures were unable to deal the final six points of damage. He cast a six-point Earthquake, but it was countered. Eventually, Cornelissen brought out an army of Rebels that he rode to victory, earning him a 2-0 lead in the best-of-five match. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/665.jpg)
+![](https://i.ormos.uk/31/ee/31ee389b6f29a0b2a539117a2fdf2ac2eb7206768507b0431b14171242b065ff.jpg)
 
 Dougherty was stuck at two lands for most of the third game, but he struggled valiantly to control all of Cornelissen's threats. Earthquake removed Ramosian Sergeant, while Hurricane destroyed Defiant Falcon. His two lands couldn't deal with Cornelissen's sixth-turn Jhovall Queen, however. 
 

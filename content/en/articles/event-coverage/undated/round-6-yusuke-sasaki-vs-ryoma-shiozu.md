@@ -44,13 +44,13 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/955.jpg)*Yusuke Sasaki vs. Ryoma Shiozu*
+![](https://i.ormos.uk/4b/07/4b07c2924b5665382db9b006cdbf2a5a0c4affbc7f8687dd6cac95319621eac6.jpg)*Yusuke Sasaki vs. Ryoma Shiozu*
 
 Nagoya's Ryoma Shiozu is on a hot streak as of late, with Top Eights at GP: Yokohama and GP: Kobe. His opponent is Yusuke Sasaki made it to Pro Tour New York 2000 (well remembered as Pro Tour: Lin Sivvi) and has been working on making his way back to the Pro Tour circuit.
 
 Shiozu kicked off with a light speed victory in Jan-ken-pon to defeat Sasaki's rock with his mighty paper. Shiozu opted to play first. The two were content with their opening hands, and Shiozu opened with a first turn Diligent Farmhand. He attacked with it, then sent it to the great big cornfield in the sky as he fetched out a second island. Sasaki groaned as Shiozu played a turn 3 Nantuko Disciple.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/954.jpg)*Ryoma Shiozu*
+![](https://i.ormos.uk/2d/ba/2dba5955196b841becf1fa6a82558fdf9e469b7eecc41d5e3756c4b8b6f70391.jpg)*Ryoma Shiozu*
 
 Shiozu continued to invade Sasaki's table with the Nantuko Disciple and a Spellbane Centaur. Sasaki managed to play his own Nantuko Disciple, but the beats just didn't stop coming, Gorilla Titan stomped onto the table on Shiozu's side, and the Spellbane Centaur knocked Sasaki down into single digits. A Disciple-boosted Twigwalker cleared the Centaur off the board, but that wouldn't solve the question the Gorilla Titan posed. A Muscle Burst exchange polished Sasaki off. Sasaki's Thermal Blast in hand would have taken a lot of pressure off him in the slow paced game, but he never found a mountain.
 
@@ -58,7 +58,7 @@ Ryoma Shiozu 1 - Yusuke Sasaki 1-0
 
 Game 2 had Sasaki starting. He dropped a turn 2 Werebear. Shiozu had forest, then island, but no play. Sasaki then made a key error by attacking with the Werebear, then casting Krosan Avenger. If he had thrown out the Avenger earlier, the Werebear could have saved him from a 1 strength Syncopate. This chastisement was only the beginning of Sasaki's downfall.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/953.jpg)*Yusuke Sasaki*
+![](https://i.ormos.uk/a1/9e/a19e9e2ff375f118f9af22de96c2299973b63ed1e0a519822673de9dbcecfb08.jpg)*Yusuke Sasaki*
 
 With no further mana commitments, Shiozu dropped a Leaf Dancer. The two players then drew land, lots and lots and lots of land. For five turns no plays aside from Werebear and Leaf Dancer playing tit for tat happened. It was as if the mana had suddenly turned off. Unfortunately for Sasaki, he had yet to draw a red mana source to power the Thermal Blast and Chainflinger in hand.
 

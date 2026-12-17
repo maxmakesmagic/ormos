@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Tom Martell arrived to the feature match area like a rock star. A line of spectators held their hands up and excitedly high-fived the Pro Tour *Gatecrash* Champion as he made his way to the table. Philip Yam walked around the table, sat down, and pensively studied his opponent's decklist. This may have been Yam's first Grand Prix Top 8, but he showed no sign of nervousness.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/f_martell.jpg)
+![](https://i.ormos.uk/e8/17/e8171b6a8f251528d22117ca066889898ad9fb7113f67b2d8f8f9d3f5fd1bab8.jpg)
 
 **Game 1:**
 
@@ -68,7 +68,7 @@ Yam's lifetotal was getting dangerously low, especially considering the [Scholar
 
 Both players remained silent between games.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/f_yam.jpg)
+![](https://i.ormos.uk/cb/25/cb25dc27235aa8d11f2bba2400133fe6981592b257c7103dcda7b2e697e4d7be.jpg)
 
 **Game 2:**
 

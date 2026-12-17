@@ -71,7 +71,7 @@ Teammates and close friends. Playing for Top 8. Perhaps it could be worse, altho
 
 One could feel the frustration between the players, although they've been there and done that and know that it's better than them both being 3-9. With them apples aside, Paul and Sam, who have tested and teamed together ad nauseum, let the good times roll. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round13_Choen_Stein.jpg"></div><div><i>Paul Choen and Sam Stein, close friends, face the prospect of knocking each other out of contention.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/e9/5d/e95d02e90e233b6b9c0e32ed302fc32eb366905995f665535a8f3080db1b6664.jpg"></div><div><i>Paul Choen and Sam Stein, close friends, face the prospect of knocking each other out of contention.</i></div></td></tr></tbody></table>
 
 ### Game 1
 
@@ -97,7 +97,7 @@ Sam drew his seven, sighed "This is going quite well," and then shipped it back.
 
 Hand of Honor hit on turn two for Sam, and then a turn three faux pas Persecute was "put into play" when he meant to cast Phyrexian Arena. Oops, and is there anything you can do, with this inside look, Paul?
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round13_Choen.jpg"></div><div><i>Hmm… The Force is strong with this one.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/e4/f0/e4f026807dda9fe8fb2ea7a92a8921f35db20703b3c4a140ed26149031055bd8.jpg"></div><div><i>Hmm… The Force is strong with this one.</i></div></td></tr></tbody></table>
 
 Descendant of Kiyomaro hit on Paul's side, perhaps lessening the effect of the bet-yer-ass turn-four Persecute. 
 
@@ -121,7 +121,7 @@ Castigate showed Paul's grip to be two textless Zombify, Wrath, and Condemn, wit
 
 Ten minutes into the game, and it was unclear who had the advantage, though Sam's grip was twice as large as Paul's. Again, Dark Confidant hit, and his best buddy Umezawa's Jitte came down beside.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round13_Stein.jpg"></div><div><i>Stein consults with his friends Bob and Bob.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/90/b1/90b1510a1ff1665cfeeb426507cecb7c782239acd07a5bbb48dc662c564ff0a1.jpg"></div><div><i>Stein consults with his friends Bob and Bob.</i></div></td></tr></tbody></table>
 
 Paul Compulsed another Research and cast Wrath, with two added bonuses of keeping counters off Jitte and extra cards from Sam's hand. Hand of Honor and Arena joined Sam next turn, which left Paul in the unenviable position of having to answer virtually the same noise again.
 

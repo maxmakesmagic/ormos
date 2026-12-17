@@ -44,17 +44,17 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/930.jpg)
+![](https://i.ormos.uk/ad/c5/adc5e23fffe724ca35464ede70584cf83b628ad838f26591041117c810771667.jpg)
 
 関西の「黒」対「赤」。今回はその色での対戦ではなく、赤緑対赤白の戦いとなった。ドラフト時にも隣同士で協調した分、お互いにデッキの内容はほぼ把握していると思われる。色の違いから、入っているクリーチャーこそ異なるが、基本的にはどちらが先に≪ Rites of Initiation ≫と≪ Demoralize ≫のコンボを決められるかにかかっているだろう。
 
 ### Game 1
 
-先手の東野は初手に森がなく、 1 ターン目からの攻撃を開始できなかったが、 3 ターン目に≪ Patchwork Gnomes ≫を出して藤田のクリーチャーをくい止める。その後 4 ターン目にようやく森を引き当て、≪ Chatter of the Squirrel![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/931.jpg) ≫でリストークンを出した。藤田のクリーチャーはタフネス 1 のものばかりなので、これでも十分なブロッカーになっている。藤田は≪ Mystic Visonary ≫をリスと引き替えにして、ひとまず場を綺麗にした。この時点で東野の場には≪ Patchwork Gnomes ≫ 1 体、藤田の場には≪ Hallowed Healer ≫ 1 体だけである。そのあとで、藤田は≪ Dwarven Strike Force ≫、≪ Savage Firecat ≫と続けざまに召還。東野のデッキは、赤緑という色からして、このサイズのクリーチャーに対処するのが非常に難しい。 7 / 7 クリーチャーと≪ Hallowed Healer ≫の組み合わせで藤田が押し切るかと思われたが、ここで東野が≪ Lithatog ≫、≪ Wild Mongrel ≫、≪ Demoralize ≫のコンボで一挙に 15 点のダメージを叩き出し、まさにスーサイドブラックのような破壊力を持って藤田を瞬殺した。
+先手の東野は初手に森がなく、 1 ターン目からの攻撃を開始できなかったが、 3 ターン目に≪ Patchwork Gnomes ≫を出して藤田のクリーチャーをくい止める。その後 4 ターン目にようやく森を引き当て、≪ Chatter of the Squirrel![](https://i.ormos.uk/f4/10/f4107f2a9ee16703f3a2d48ab324618edc0bd6adbd65cea20cce0af45f68c125.jpg) ≫でリストークンを出した。藤田のクリーチャーはタフネス 1 のものばかりなので、これでも十分なブロッカーになっている。藤田は≪ Mystic Visonary ≫をリスと引き替えにして、ひとまず場を綺麗にした。この時点で東野の場には≪ Patchwork Gnomes ≫ 1 体、藤田の場には≪ Hallowed Healer ≫ 1 体だけである。そのあとで、藤田は≪ Dwarven Strike Force ≫、≪ Savage Firecat ≫と続けざまに召還。東野のデッキは、赤緑という色からして、このサイズのクリーチャーに対処するのが非常に難しい。 7 / 7 クリーチャーと≪ Hallowed Healer ≫の組み合わせで藤田が押し切るかと思われたが、ここで東野が≪ Lithatog ≫、≪ Wild Mongrel ≫、≪ Demoralize ≫のコンボで一挙に 15 点のダメージを叩き出し、まさにスーサイドブラックのような破壊力を持って藤田を瞬殺した。
 
 東野 1 - 0 藤田
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/932.jpg)
+![](https://i.ormos.uk/26/e7/26e7197c7837327a87a3726a6b4ba406ac4925ef92ec6964de7e312ba9b5f83f.jpg)
 
 ### Game 2
 

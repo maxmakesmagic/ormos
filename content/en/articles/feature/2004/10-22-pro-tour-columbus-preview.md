@@ -63,7 +63,7 @@ Speaking of rating, it is the third and final way to qualify for the Pro Tour. T
 
 Once a player’s quest to qualify for the Pro Tour is complete, he would be well advised to match the feeling of accomplishment with at least some anxiety. He is now set to face off against several hundred of the world’s best **Magic** players, many of whom will have spent hours to prepare for the event.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj02/976.jpg)
+![](https://i.ormos.uk/e1/bf/e1bf868e1b977e4c5b98e24c5380a340e69d4a35cfad4bbf5c9a9d4a05148da3.jpg)
 
 It is this preparation that is largely responsible for how well you might do on the Tour. Most players work in teams – some well known groups include TOGIT and Your Move Games. Teamwork is extremely important as no one player can truly understand the format on their own within a few short months allotted. A great success story of such teamwork is that of team Bandana that was formed by the South American players, originally to practice for the 2002 World Championship in Sydney. Pros from Argentina, Brazil, Chile, Uruguay and Venezuela practiced together to prepare for this tournament’s multiple formats. In the end, it was Brasil’s Carlos Romao taking home the trophy and his teammate Diego Ostrovich coming in third (the two faced each other in the semi-finals). Bandana members’ deck of choice for Standard was Psychatog. Although this was a very well known archetype, top 8 match coverage showed that they were extremely adept at playing the deck and it was their understanding of the mirror matchup that gave them a significant advantage over the better-known pros they faced along the way.
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: dcd9153aa7575386c1c0cdff1e4cc66887663479318c9c9d51058b4100124e57
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpkyo03/a963.jpg)
+![](https://i.ormos.uk/f1/fe/f1fe3f607a4102221ac13647de70a7cbf504b84521945b6acb19713c5f5256f4.jpg)
 
 Both of these two had won their respective Feature Matches this afternoon, but now the teammates of the highly successful PS2 would face each other in the Pit. There was no talk of intentional draws. It was far too early and a win and loss served them both better. Besides, these two didn't become Masters Champions for no reason. Even with a loss they'd be expected to scrape together a Day 2.
 
@@ -67,7 +67,7 @@ Kuroda 1 – Morita 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpkyo03/a965.jpg)
+![](https://i.ormos.uk/5d/5b/5d5b834ed23d9ed8703120fc2f2607e57e476127c73c98ea612064310496b6d3.jpg)
 
 Morita could only purse his lips as he sent his hand packing for Game 2. Kuroda simply passed his "Neil Reeves Sytle" toothpick from one corner of his mouth to the other. Morita had some good early answers, but was definitely behind. He shocked Wirewood Elf but had no immediate answer to Kuroda's morph. Kuroda added Screeching Buzzard and his morph fell to Erratic Explosion.
 

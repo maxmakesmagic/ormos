@@ -277,7 +277,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/898.jpg) 先行は藤田。  
+![](https://i.ormos.uk/5e/cb/5ecb0f5818b3bddccda3b1af0d357e2bfa11d1e4983d0f8261ca9a900c74f5e0.jpg) 先行は藤田。  
  石田は 2 ターン目に幸先よく《巡視犬/Patrol Hound》のキャストに成功。その後も《ティーロの信者/Teroh's Faithful》、《秘教の盲信者/Mystic Zealot》と展開していく。しかし、藤田も《ナントゥーコの鎮め役/Nantuko Calmer》をキャストして攻撃を通さない。
 
 《追い返し/Repel》《公証人/Scrivener》コンボで時間を稼いだ藤田は、《樹上の歩哨/Treetop Sentinel》をキャスト。上空からの攻め手を確保し、攻めに転じようとする。
@@ -297,7 +297,7 @@ render_recovery:
 
 先行は石田。
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/897.jpg) 3 ターン目に黒黒黒と揃えて《ゾンビの先駆者/Zombie Trailblazer》をキャスト。3 色デッキの藤田の土地を縛りに行く。藤田も順調に土地を引くが、ここで 1 ターンほど展開が遅れてしまった。石田がキャストした《取り憑かれた遊牧の民/Possessed Nomad》は《セファリッドの貴族/Cephalid Aristocrat》で合い打ちするも、これをすぐさま《グレイブディガー/Gravedigger》で拾われるという、ありがちといえばありがちだがかなりイマイチな展開。
+![](https://i.ormos.uk/d9/45/d94500737dd6fda5329444ffa656556e2e8708a03c1fe4525ae03a2fdcf614ce.jpg) 3 ターン目に黒黒黒と揃えて《ゾンビの先駆者/Zombie Trailblazer》をキャスト。3 色デッキの藤田の土地を縛りに行く。藤田も順調に土地を引くが、ここで 1 ターンほど展開が遅れてしまった。石田がキャストした《取り憑かれた遊牧の民/Possessed Nomad》は《セファリッドの貴族/Cephalid Aristocrat》で合い打ちするも、これをすぐさま《グレイブディガー/Gravedigger》で拾われるという、ありがちといえばありがちだがかなりイマイチな展開。
 
 藤田は《エイヴンの風読み/Aven Windreader》を展開して上空からの攻撃にかけるが、すぐに《カーターの願望/Kirtar's Desire》を貼られてしまい、《かそけき翼/Ghostly Wings》で一旦手札に戻すことを余儀なくされる。
 

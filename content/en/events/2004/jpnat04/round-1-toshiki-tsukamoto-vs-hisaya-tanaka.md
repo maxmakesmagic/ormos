@@ -62,7 +62,7 @@ render_recovery:
   - Chrome Mox
   occurrences: 4
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/fm1_1.jpg) Toshiki Tsukamoto was not only the first Japanese National Champion, but has held the title on two occasions. He had quit Magic for a while, but now he's back and looking to reclaim the tournament that once belonged to him. Hisaya Tanaka came in fourth at this tournament last year, and was able to play on the national team as an alternate when Toru Maegawa couldn't make the trip to Berlin. He's playing control white, while Tsukamoto is running Goblin Bidding with Obliterate, splashing for Read the Runes in maindeck, and March of the Machines in the sideboard.
+![](https://i.ormos.uk/de/14/de1473f8727b5071791f9580962af6aa63d367df087746c125a3c71a231a5879.jpg) Toshiki Tsukamoto was not only the first Japanese National Champion, but has held the title on two occasions. He had quit Magic for a while, but now he's back and looking to reclaim the tournament that once belonged to him. Hisaya Tanaka came in fourth at this tournament last year, and was able to play on the national team as an alternate when Toru Maegawa couldn't make the trip to Berlin. He's playing control white, while Tsukamoto is running Goblin Bidding with Obliterate, splashing for Read the Runes in maindeck, and March of the Machines in the sideboard.
 
 ### Game 1
 

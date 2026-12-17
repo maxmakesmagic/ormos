@@ -117,7 +117,7 @@ render_recovery:
   - Heart Warden
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a935.jpg">&#10;        <i>Tribute: Kai Budde</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/f0/32/f0320a0b8a54784aa5826837ab7282548bfebac1fbf86ba89489a03843026181.jpg">&#10;        <i>Tribute: Kai Budde</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　ベニスへの国内最終登竜門。広島に集合した約400名のマジック野郎。その中から僅か 八つの席を勝ち取った勇者達。そんな彼等を今回のデッキ選択理由を含めて紹介しよう。
 
@@ -125,7 +125,7 @@ render_recovery:
 
 　■　**木下淳一**（Goblin Burn）
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a968.jpg">&#10;        <i>とーれたーてぴーちぴち</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/05/0a/050a4578271ccdc8d4bda4b2e63f24283962601ac080eab39d15813db0ee6bfd.jpg">&#10;        <i>とーれたーてぴーちぴち</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　札幌 6 位、宇都宮 8 位に続き、三回連続グランプリベスト 8 入りを果たした木下。[木下と言えば蟹](/ja/events/2002/gpsap02/top-8-profile)であり、木下と言えばデッキ登録ミスであったりするのだが、何故か蟹を食わなかった今回はデッキ登録ミス無しに一番手でベスト 8 入りを決めている。
 
@@ -135,7 +135,7 @@ render_recovery:
 
 　■　**藤田剛史**（Goblin Burn）
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a994.jpg">&#10;        <i>準々決勝のマッチアップはいじめや</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/1d/43/1d438f5848adec86575a7e6e4ee6c2cd7113779bbcc2b16e1099bd34d773e4b4.jpg">&#10;        <i>準々決勝のマッチアップはいじめや</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　男には勝たねばならない時がある。  
  　  
@@ -160,7 +160,7 @@ render_recovery:
 
 　■　**東大陽**（Enchantress）
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a925.jpg">&#10;        <i>本日の風雲児</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/6c/3f/6c3fe67bfa97bcfeb15b4591613f0fbeb2775952f5e1cf23e20ac24b6fcef85e.jpg">&#10;        <i>本日の風雲児</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　最終戦まで全勝、ポール・トゥ・ウィンを目指す木下に対して最後の難関となったのが東だ。大量のエンチャントとエンチャントレスを利用し、とどめにリミテッド環境では「何これ？」と言われる《気流の言葉/Words of Wind》を決め技に用いている。例えば、《肥沃な大地/Fertile Ground》をセットしてはその分のドローを《気流の言葉/Words of Wind》で変換し、エンチャント自体を手札に返し、戻したエンチャントをセットしては再び変換して手札に戻す。これの繰り返しにより相手の全てのパーマネントを戻した上で、完全なるのどかな圧殺を。なんとも恐ろしく面白いデッキである。
 
@@ -178,7 +178,7 @@ render_recovery:
 
 　■　**檜垣貴生**（Turbo Upheaval)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a957.jpg">&#10;        <i>この顔にピンと来たら Upheaval</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/34/68/3468b6826d90f70cf4a0bb1a0130e902a2c73b6c199e79512cb58da59e6e9de6.jpg">&#10;        <i>この顔にピンと来たら Upheaval</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　PT Houston 72 位、Finals 2002 準優勝。現エクステンド環境で、じっくりとこの "Turbo Upheaval" デッキを温めてきたのが檜垣だ。檜垣といえばこのデッキ。そして開催地広島は檜垣のお膝元。
 
@@ -194,7 +194,7 @@ render_recovery:
 
 　■　**藤田修**（Steroid)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a923.jpg">&#10;        <i>ふじしゅーは赤単だと信じていたのに</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/c1/ac/c1ac117b17261ecf404e2e4f91eee57f316bf92143e7e4f457285b3e23c16f09.jpg">&#10;        <i>ふじしゅーは赤単だと信じていたのに</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　*「個人戦でベスト 8 入るの凄い久しぶりですよ。」*
 
@@ -210,7 +210,7 @@ render_recovery:
 
 　■　**田淵厚志**(BG Reanimate)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a929.jpg">&#10;        <i>愉快な堅実派</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/4e/cd/4ecd14b4f0ad74b2a50bf584bf7a9cec33cce02e77999e4de40dacacd7dc99c6.jpg">&#10;        <i>愉快な堅実派</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　*「アデプト潰れて以来、ほとんど大会出てません。」*
 
@@ -228,7 +228,7 @@ render_recovery:
 
 　■　**康志相**(Aluren)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a937.jpg">&#10;        <i>友の為</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/42/f7/42f767ea72ef4c501ce37c6339f726474574ca37580c6f686c96611838465824.jpg">&#10;        <i>友の為</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　99年の世界選手権、昨年の GP 福岡に続いて三度目の来日となる康。  
  　今回がメジャートーナメントで初のベスト 8 入りとなる。しかし、それを決めた最終ラウンドには隠されたドラマが。
@@ -241,7 +241,7 @@ render_recovery:
 
 　■　中野圭貴（Black Deck Loose 2003)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a964.jpg">&#10;        <i>次は試合前に聞くからね</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/3d/b8/3db8718cefb70a1fa2b4288bb3399f0a857d46cb59fdab7eab220b2e83f0990a.jpg">&#10;        <i>次は試合前に聞くからね</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　始めに。
 

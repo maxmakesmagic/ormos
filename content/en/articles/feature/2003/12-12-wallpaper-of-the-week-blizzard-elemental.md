@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Thomas M. Baxa's **[Blizzard Elemental](https://web.archive.org/web/20031212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blizzard+Elemental)** from *Urza's Destiny*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_469_pic1_en.jpg)
+![](https://i.ormos.uk/27/96/27966bca4a38644dd9b8045ce63be4614499769676c0110045fccd2af891c31e.jpg)
 
 [1024x768 pixels](https://web.archive.org/web/20031212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_BlizzardElemental_1024x768.jpg)  
 [800x600 pixels](https://web.archive.org/web/20031212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_BlizzardElemental_800x600.jpg)

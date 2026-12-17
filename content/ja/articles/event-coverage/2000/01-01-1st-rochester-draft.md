@@ -58,7 +58,7 @@ render_recovery:
 
 ### Invasion
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/844.jpg)
+![](https://i.ormos.uk/c1/9c/c19c2b357d76d52975219bf918d7fab80e8c69e57144c787ea9fd7bec57ca9c7.jpg)
 
 結論から先に言ってしまうと、Dragon クラスのクレイジーレアはほとんど出現せず、せいぜい Sabertooth Nishoba が印象的であった程度の Invasion。コモンからも Agonizing Demise 、Armadillo Cloak 、Exclude といったカードが一枚も現れなかったものである。
 

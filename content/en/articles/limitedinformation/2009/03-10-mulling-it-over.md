@@ -162,7 +162,7 @@ It's your first match and you're playing against a player from across the table,
  2 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)  
  1 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)
 
-![](http://wizards.com//mtg/images/daily/li/li29_hand1.jpg)  
+![](https://i.ormos.uk/7f/0b/7f0b5d0e15748dd06d59e33c6336a836c7c7382bcf1a65cf13318b06c979a127.jpg)  
 
 Do you keep or mulligan this hand?
 
@@ -174,7 +174,7 @@ Because we don't have many creatures in our hand, even if we do draw a blue sour
 
 This fact shouldn't tip the scales too far on deciding whether or not to mulligan a hand, but it's important to note that when you have to use a lot of your removal early to stay in the game, you become much more susceptible to whatever your opponent tries to do. So, we have a hand that's virtually down a card that we need to get lucky with to even be able to play a game.
 
-![](http://wizards.com//mtg/images/daily/li/li29_suicidalCharge.jpg)
+![](https://i.ormos.uk/11/45/11451756ba4b9a91e2207b50235f70b175eab963d5018e1a33f5c717c08f62c8.jpg)
 
 We can't keep this if we're on the play against LSV or on the draw against a guy who was rare-drafting every chance he got. 
 
@@ -198,7 +198,7 @@ For example, if I'm playing an aggressive white-green deck and my hand consists 
 [Sanctum Gargoyle](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Gargoyle)  
 [Angelic Benediction](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Benediction)
 
-![](http://wizards.com//mtg/images/daily/li/li29_hand2.jpg)  
+![](https://i.ormos.uk/73/cf/73cfcd77a822df95135bd36865b5b4398ffd7d92709ac7b66ae7b667e6331f2c.jpg)  
 
 ... then I'm going to seriously consider keeping my hand.
 
@@ -220,7 +220,7 @@ Let's look at our bonus exercise hand, but change the [Zombie Outlander](https:/
  2 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)  
  1 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)
 
-![](http://wizards.com//mtg/images/daily/li/li29_hand3.jpg)  
+![](https://i.ormos.uk/80/b9/80b99e01fb281221598d5d99291a91eff903c1b934be818dd246b4a1a958a61b.jpg)  
 
 I still mulligan the hand. This has a lot to do with the [Cancel](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) problem causing us to functionally have a six card hand, but it still boils down to the fact that even if we draw a blue source, we aren't necessarily ahead. 
 
@@ -232,7 +232,7 @@ But if we make one more minor tweak to the hand, swapping [Cancel](https://web.a
  2 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)  
  1 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)
 
-![](http://wizards.com//mtg/images/daily/li/li29_hand4.jpg)  
+![](https://i.ormos.uk/3c/1f/3c1f2fdcbfb0769831d2d92c34c87b392da91526b4382eafbfefcf436bdc83bc.jpg)  
 
 ... now we've got a hand that's really worth talking about.
 
@@ -322,13 +322,13 @@ And you draw an opening hand that consists of:
 [Forest](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)  
 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)
 
-![](http://wizards.com//mtg/images/daily/li/li29_hand5.jpg)  
+![](https://i.ormos.uk/77/1b/771b4d42b4faf3ef6e5ea6b936b4eba07937179e5333464173181b1253c8da3e.jpg)  
 
 This deck has a lot of big, powerful cards, but it also has some pretty significant curve issues (so many expensive spells!). I've heard people use this as a defense for why they should keep hands like the one in question, saying things like "I have a bad curve, so I kept because that's just how my deck is." However, that logic just doesn't hold. If your deck has curve issues, that means you're pretty unlikely to draw out of this situation in a favorable way.
 
 This hand is a clear mulligan no matter how you look at it. Even if you draw a bunch of lands to cast your spells, you still probably won't be in good shape because you aren't playing a spell until turn four (unless you draw one of your five red sources / landcyclers).
 
-![](http://wizards.com//mtg/images/daily/li/li29_kezzerdrix.jpg)
+![](https://i.ormos.uk/e9/cf/e9cfae4471695ff0624ea9577cd95012520e6c91870c6c0bbaee61c3d69a381a.jpg)
 
 If you're on the draw, then (thanks to the cycling [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Dragger)) the math almost works out for you to be able to cast your spells in a timely fashion. But you really don't want to make your first play on turn four when you're on the draw, and if you have to get lucky to even be able to do that, well ....
 
@@ -348,13 +348,13 @@ Let's say your opening hand consists of:
 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)  
 [Naya Panorama](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naya+Panorama)
 
-![](http://wizards.com//mtg/images/daily/li/li29_hand6.jpg)  
+![](https://i.ormos.uk/4f/aa/4faa28ed8f935ea441af4514a3ed0ac27e916183107f34efba008c362396d469.jpg)  
 
 With a lot of decks I'd keep that hand. It's not amazing, but it has a lot of good defense that will allow me to get deep into the game—unless my opponent is playing a deck with a lot of evasion or really big creatures, that is.
 
 But if my deck is very aggressive, then I just can't keep this hand. I'll keep this hand if I expect my future draws to be as good or better than my opponent's.
 
-![](http://wizards.com//mtg/images/daily/li/li29_5PowerCross.jpg)  
+![](https://i.ormos.uk/f0/9c/f09c35dd4813e31d47ee8a19ac4a29bc3fb7d5fce51e375ff254939664f74813.jpg)  
 
 If my deck is focused on using cheap, aggressive, creatures to get out ahead of my opponent, then my draws probably aren't going to be up to the same level as my opponent's. If I'm drawing Cylian Elves while my opponent is drawing [Jungle Weaver](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Weaver)s, then I'm probably going to lose.
 
@@ -376,7 +376,7 @@ So, if you're playing a blue-black red deck with a 6 [Mountain](https://web.arch
 [Puppet Conjurer](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppet+Conjurer)  
 [Blister Beetle](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blister+Beetle)
 
-![](http://wizards.com//mtg/images/daily/li/li29_hand7.jpg)  
+![](https://i.ormos.uk/b2/56/b256fd934182d191129385ad143e5f86291b34b991bb36f30ea63425ab4808df.jpg)  
 
 ... then I'd probably keep.
 

@@ -1103,7 +1103,7 @@ render_recovery:
 ---
 ### Neil Reeves vs. Matt Vienneau
 
-![](http://www.wizards.com/sideboard/images/gpcol04/fm1_2.jpg)
+![](https://i.ormos.uk/ca/42/ca421e42a87451b493d57392b5b31f1bae499ef751bca84ba33abc1fcc3e6bcb.jpg)
 
 Matt Vienneau won Grand Prix: Toronto many years ago. More recently he made the finals of Grand Prix Boston during *Odyssey* block. Once a vocal advocate for the players of the game, Matt has been quiet of late and mostly plays online. An opportunity he pointed out he rarely has these days since Darksteel came online.
 
@@ -1189,7 +1189,7 @@ Neil kept digging with Pendant and chipping away with his Stinger. He kept up th
 
 Neil activated his Pendant on upkeep and pushed what he saw to the bottom. "I still have not seen any of my three best cards." He kept a Barbed Lighting but it looked to not be enough. The Abunas kept him from taking the Needlebug out of the equation and he could not get any damage through.
 
-![](http://www.wizards.com/sideboard/images/gpcol04/fm1_1.jpg)
+![](https://i.ormos.uk/e0/24/e024919a5af6b5e49372ec4fb1d6aa1dd4ba514b73d46a4a599be391cf837e52.jpg)
 
 Matt played a Chittering Rats and Neil responded to the effect by entwining the red damage spell to kill it and do three to Matt but it was just short of enough and the game ended in a draw. 
 

@@ -82,7 +82,7 @@ Shenhar stormed on to the Pro Tour scene at Pro Tour Paris 2011, and has racked 
 
 Duke also pointed out the differences with last year. "Last year at the Players Championship, if you look at the results, it felt like it was the old man's game: The top six players were either Hall of Famers or players with a Hall of Fame-worthy resume," he said. "But this year is different."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r8_duke_shenhar.jpg)  
+![](https://i.ormos.uk/c1/95/c195904d389cb0b53c99509db0803b0257e4b2b4b0b28161023ce1505c60a8cc.jpg)  
 *Both Reid Duke and Shahar Shenhar have been proving this weekend that the *Magic* World Championship is being led by the youngest generation competing, as we witness two future legends battle it out.* 
 
  
@@ -95,7 +95,7 @@ The drafts and decks
 
 Shenhar had drafted a blue-white deck with lots of flying creatures and the potential for a turn four [Serra Angel](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) with [Warden of Evos Isle](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+Evos+Isle). "That Warden is so good in my deck," Shenhar mentioned.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r8_duke.jpg)  
+![](https://i.ormos.uk/a6/2d/a62dffedfe190144d5152898cf3700533cf1229bd750ce391508f4e67e61380f.jpg)  
 *Duke is on a mission to go from worst to first, following last year's rocky Players Championship outing with an astounding showing in this year's *Magic* World Championship.* 
 
  
@@ -108,7 +108,7 @@ The match convincingly handed the victory to Duke in two quick games. "I thought
 
 Both times, he had a [Kalonian Tusker](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalonian+Tusker) on turn two, which got promptly [Disperse](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disperse)d back to his hand by Shenhar. "If I don't bounce it there, I'm going to take too much damage," Shenhar explained after the match. "I felt like I couldn't turn [Disperse](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disperse) into a combat trick, so I used it as a tempo play to prevent damage. [Kalonian Tusker](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalonian+Tusker) is so good against me. If Reid didn't have it, I might have won those games."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r8_shenhar.jpg)  
+![](https://i.ormos.uk/42/db/42db6f299e1930707624b07aa5c8f9d58dc5d5da7e6883fce378a3b58b2a4e42.jpg)  
 *Second-turn [Kalonian Tusker](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalonian+Tusker)s make Shenhar sad.* 
 
  

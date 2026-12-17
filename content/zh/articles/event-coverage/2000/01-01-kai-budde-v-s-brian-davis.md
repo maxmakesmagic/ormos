@@ -49,7 +49,7 @@ archive_source:
   sha256: 38a7eae3193d46531fbe239703255c21cbbb8262af0d27b41e37c1310bf250de
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/799.jpg)*Kai Budde vs. Brian Davis*
+![](https://i.ormos.uk/b0/76/b076d9cf8bc15ab19e1635548747d11d7d954acb396e9cf46e4e5cf447f0f555.jpg)*Kai Budde vs. Brian Davis*
 
 ### 背景资料
 
@@ -61,7 +61,7 @@ Brian Davis去年在世界大赛拿到第九名，并且获得去年的最佳新
 
 ### 对局过程
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/801.jpg)*Brian Davis*
+![](https://i.ormos.uk/4a/2d/4a2d0dae9e3fef500ed9bc1d5e167e6bc34f6d109d83b6c2b1f8762c3d57c21e.jpg)*Brian Davis*
 
 Brian最早的生物是《翔阳兵》，带来此场战斗的步调将会相当迅捷之预兆。但在它打了两次后，Kai便以《微光天使》，《掌旗兵》，《行猎龙兽》（将Brian的《罗堰骑士》回手）及《曙光狮鹫》巩固战线。
 
@@ -71,7 +71,7 @@ Brian的中期生物群-《宾纳里亚布陷兵》，《原型卡甫》，《�
 
 由于上一盘中Kai选择后手，在第二盘中Brian也决定后手；但并没多大帮助。到第六回合为止，Kai共使用了：
 
-*   ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/800.jpg)*Kai Budde*《海岸龙兽》
+*   ![](https://i.ormos.uk/ba/6f/ba6ff004342fa523b9b66095434e685ca54bee20b0f4292e579dccdaedb82cf9.jpg)*Kai Budde*《海岸龙兽》
 *   《联盟仪队兵》
 *   《行猎龙兽》（谁教Brian打出《乌尔博格地精》）
 *   《行脚巨人》

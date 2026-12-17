@@ -44,7 +44,7 @@ archive_source:
   sha256: 8defe7402c4d0f61192bc88d5da97866af0a9edb7642c53e2decd746ff7fb16f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/892.jpg)*Louis Boileau*
+![](https://i.ormos.uk/68/07/68074c1aaa8b377f7912df255f400d3632964ce25034397656916653ceb08613.jpg)*Louis Boileau*
 
 Two players were undefeated going into Saturday: Terry Tsang and Louis Boileau. While Terry Tsang may be a better known player, Boileau has shown that he is more than capable of doing well at major events. He placed in the Top 8 of Grand Prix: Detroit, which was Invasion Limited. Add this to his undefeated record on Friday, and it becomes apparent that the eighteen year old student from Montreal has quite a bit of talent at Limited.
 

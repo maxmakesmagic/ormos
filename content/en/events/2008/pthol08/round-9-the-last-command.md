@@ -445,7 +445,7 @@ render_recovery:
 
 Guillaume Wafo-Tapa is quite probably the best Constructed player on the planet. The last time he lost a match at a Pro Tour to someone not named Jon Finkel was Round 4 in Kuala Lumpur. Additionally, by some reasonable guesstimates, it’s possible that he’s approaching the highest Constructed ELO rating ever. The current holder of that title is Gabriel Nassif at 2318 way back at [Kobe–2004](/en/events/2004/ptkob04/live-coverage-of-2004-pro-tour-kobe). With Wafo-Tapa starting the event at 2156 and currently at 8-0 on the weekend, it’s entirely possible that he could eclipse Nassif’s record... if he keeps on winning.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r9_van%20der%20velden_wafo-tapa.jpg"><br><i>Guillaume Wafo-Tapa and Stan van der Velden both have records that look like Force of Savagery's stats.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/94/17/9417f828846d5e33003619acfda8157904a34508b52f56d46ba752b234bfc19a.jpg"><br><i>Guillaume Wafo-Tapa and Stan van der Velden both have records that look like Force of Savagery's stats.</i></td></tr></tbody></table>
 
 Standing in his way is the other 8-0 player on the weekend, long-time Belgian "semi-pro" Stan van der Velden. Where Wafo-Tapa is quite and thoughtful, van der Velden loves to play to the crowd. His chatter is generally amusing and inoffensive, and often somewhat self-derisive when he’s losing, but he has yet to do that this weekend. Unfortunately for him, he’s now facing his toughest test against a deck designed to beat his piloted by the hardest man to beat on the planet. Good luck, Stan!
 
@@ -459,7 +459,7 @@ The Finks beatdown began that same turn, with Stan’s life total going down by 
 
 Was this a mistake from the great Wafo-Tapa? Rich Hagon, the #1 fan of Wafo-Tapa in the world and chairman of the Guillaume Wafo-Tapa Fan Club (he may have even written Wafo-Tapa’s theme song—think "Crazy Train" but not crazy and very French) would be appalled. 
 
-![](http://www.wizards.com/sideboard/images/pthol08/r9_van-der-velden.jpg)
+![](https://i.ormos.uk/dd/ec/ddecad99a5233fad58a06ad8a50699dea2f0ff60d4ed3aed9f7901b128429c5e.jpg)
 
 In reality, Guillaume felt that he would simply lose if the Clique resolved, so with Careful Consideration in hand, he decided to take the risk that he would not draw any black mana sources the next turn in order to give himself a chance to win the game. He didn’t find what he needed from Consideration and his next draw and lost, but he said he probably would have lost the other way as well, so it was better to take the chance.
 
@@ -489,7 +489,7 @@ Every opening hand thus far had been an agonizing decision for the Belgian, and 
 
 "Every time, baby," responded Stan. "Every time..."
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r9_wafo-tapa.jpg"><br><i>Wafo-Tapa’s commanding presence is hard to overcome.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e7/2c/e72c3d73957f7ef7e726f7b12968de9615e096daf548e25c54f4bbfce59ca53d.jpg"><br><i>Wafo-Tapa’s commanding presence is hard to overcome.</i></td></tr></tbody></table>
 
 While van der Velden was playing the crowd, Wafo-Tapa was dropping Walls on his board to accelerate his mana, as Ancestral Vision ticked away, each turn one step closer to possibly giving Stan an overwhelming advantage. Play was very cagey during these turns, and when Vision finally hit the stack, Wafo-Tapa threw Cryptic Command at it, giving van der Velden a few moments of pause. He eventually chose to allow it to counter the card drawer despite two counterspells in his hand, presumably because he knew he’d need them for Wafo-Tapa’s real spells and because he already had three Faeries on the board. Mistbind Clique at the end of Guillaume’s turn (with only one mana open for Stan) was a big gambit that failed, but it drew a second Command out of Guillaume’s hand and nearly tapped him out.
 

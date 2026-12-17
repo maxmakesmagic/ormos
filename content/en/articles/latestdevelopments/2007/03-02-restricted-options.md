@@ -111,7 +111,7 @@ March 1st, here we go again. This time, the set on the Restricted List chopping 
 > *   [Threads of Disloyalty](https://web.archive.org/web/20070302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threads+of+Disloyalty)
 > *   [Umezawa's Jitte](https://web.archive.org/web/20070302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)
 
-![Umezawa's Jitte](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+![Umezawa's Jitte](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 
 Finally, [Umezawa's Jitte](https://web.archive.org/web/20070302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)'s four-of days are over, and there was much rejoicing! The overbearing equipment has been simultaneously one of the most loved and hated cards in Constructed play for the past two years, although recent sentiment has been more hateful than loving. Hopefully its effect on games will be mitigated now that decks can only play a single copy, although I'm not holding my breath; after all, we all face [Skullclamp](https://web.archive.org/web/20070302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) day in and day out, and the fact that there's only one copy of *that* card per deck doesn't make it hurt any less.
 
@@ -136,7 +136,7 @@ The cards on this list have been spotted in tournament decks multiple times over
 
 ### Additional Restricted *Champions of Kamigawa* Cards
 
-![Jugan, the Rising Star](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jugan%2C+the+Rising+Star)
+![Jugan, the Rising Star](https://i.ormos.uk/9f/33/9f33e0575a58319bd4ad0bd7e1b798f26fb7fa991287889e7803bb426c3c3b0f.jpg)
 
 The following *Champions of Kamigawa* cards are being added to the Restricted List, as they have been showing up in multiples in various players' tournament decks. We either overlooked these cards the first time around, or their increased play is due to similar, more powerful cards being restricted previously.
 

@@ -302,13 +302,13 @@ Rounding out the deck are a few ways to produce some extra mana. [Devoted Druid]
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mycoloth)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted%20Druid)
+![](https://i.ormos.uk/51/50/51504193dfd85615743abda88d8e719e8711757b984f310f43e52fc249572d2c.jpg)
 
 # The Big Cheese
 
 Finally, I couldn't let Annihilation Week pass by without making a deck that uses [Decree of Annihilation](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Annihilation), and I already had the perfect combo in mind. [Decree of Annihilation](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Annihilation) does something pretty unique. In addition to exiling just about every permanent on the battlefield, it exiles hands and graveyards as well, basically resetting the game from scratch. I say almost every permanent because there is one major hole in the Decree's destructive capabilities: Enchantments.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree%20of%20Annihilation)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possibility%20Storm)
+[![](https://i.ormos.uk/11/06/1106ec5c8947821503634eb666814b474f37aab3ab88790c2f8a8e7de44cdab3.jpg)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possibility%20Storm)
 
 Red has a hard time dealing with enchantments, as they aren't physical things. Red is good at breaking objects, but not magic. [Decree of Annihilation](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Annihilation) reflects this weakness. However, this weakness can easily be turned into a strength with a little help from white.
 
@@ -316,7 +316,7 @@ Red has a hard time dealing with enchantments, as they aren't physical things. R
 
 The Decree does have one glaring problem, and that's the fact that it costs approximately a ton of mana. Fortunately we have ways around that. The first one that came to mind is [Spellshift](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellshift). [Spellshift](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellshift) is essentially a [Polymorph](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph) for instants and sorceries, which can be an easy way to cast an expensive spell for free. The only problem is that you can't really choose what you hit with it unless there are no other instants and sorceries in the deck.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The%20Cheese%20Stands%20Alone)
+![](https://i.ormos.uk/e2/25/e225ca5a6efa1e39bb3ba22b61b4f977fd32931e9e8532c1b2cdfac8151d746e.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellshift)
 

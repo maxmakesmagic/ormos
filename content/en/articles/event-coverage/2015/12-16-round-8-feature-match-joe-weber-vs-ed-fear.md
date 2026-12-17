@@ -48,7 +48,7 @@ render_recovery: []
 
 Good friends Joe Weber and Ed Fear faced off in this feature match pitting Joe's Necro-Donate Deck vs. Ed's lake fueled Hatred Deck. Ed remarked in the early beginning that this match was basically decided on who won the coin flip given the extremely quick nature of both decks. Unfortunately for Ed, Joe won the flip and started off game 1. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/fm8d.jpg)**Game 1** 
+![](https://i.ormos.uk/e8/c3/e8c353237f1b8879cd7b7772cdc4cd393076e1fe5904211ccbb13e4d1e762d7a.jpg)**Game 1** 
 
 Joe started off playing a gemstone. Ed responded by laying a swamp and unmasking Joe discarding a Dauthi Slayer. The Unmask was Force of Willed by Joe. Joe then laid a swamp and passed the turn, not the lightning quick start that was advertised before the match. Ed continued his assault on Joe's hand by laying another swamp and Duressing Joe. Joe responded by consulting for a Necropotence (getting it about 8 cards down into his library), then brainstorming and then finally showing Ed 4 land. 
 
@@ -56,7 +56,7 @@ On Joe's next turn, he draws the Necropotence that he hid using the brainstorm, 
 
 Joe then went for the kill, casting a Mox Diamond discarding a badlands, playing an Underground Sea and casting an Illusions of Grandeur. He promptly used the lifegain to draw another 20 cards and then using his excess cards to Firestorm the lone Dauthi Slayer and Ed for 2. On his turn, Ed laid a swamp, consulted for an unmask, sacrifices the swamp to the lake of the dead and cast another unmask in the hope of snatching the donate. However, Joe had his 3rd Force of Will ready for the unmask. After a donate from Joe, Ed conceded. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/fm8e.jpg)**Game 2** 
+![](https://i.ormos.uk/75/1c/751c2710cfab41ae8dbabde43dd46852d8325cd14ce42d48db1385ac1134336a.jpg)**Game 2** 
 
 Ed started game 2 off with unmask, removing snuff out from the game. (which incidentally was the only one left in his deck after sideboarding) Joe shows 2 Vampiric tutors, a brainstorm, a donate and some land. Ed takes the donate and then plays a swamp and a Carnophage. Joe top decks a mana accelerating Mox diamond, plays it discarding a gemstone mine and then plays an underground sea. Ed responds by attacking with his Carnophage, and then playing a swamp and Dauthi slayer. During Ed's end step, Joe Vampiric tutors for a firestorm, then brainstorms to get it into his hand. He then laid a swamp during his turn and passed to Ed. 
 

@@ -85,7 +85,7 @@ If the answer to both questions wasn't “yes”, I'd have a short column this w
 
 ### Why Cycling Is Almost Always Good
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa116_picMain_en.jpg)
+![](https://i.ormos.uk/e2/e5/e2e5ca7ed358d8a1017935b47ebbf545033a01b020bce6923bc1787550cd29cc.jpg)
 
 I think I can be short here, because the case is pretty simple and only the newest among you need to learn this. Cycling allows you to take a card that may be useless in some situations and turns it into a card that's *always* useful. (The card you draw off the cycling may be useless, but that's not the fault of the poor first card. Don't get angry at it!)
 
@@ -137,7 +137,7 @@ Very, very little happens on my turn. The deck has an amazing record – maybe f
 
 **3\. You learn mana curves.** If you haven't done this yet, build your next deck this way: group all your cards by converted mana cost. Put the [Mogg Fanatic](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)s and [Shock](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s in the first column to the far left, the Goblin War Buggies and [Incinerate](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate)s in the next column to the right, the [Suq'ata Lancer](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suq%27ata+Lancer)s and [Viashino Sandstalker](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Sandstalker)s in the third column, and the [Keldon Champion](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keldon+Champion)s and [Skizzik](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik)s in the fourth.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa116_pic1_en.jpg)
+![](https://i.ormos.uk/92/de/92de4b729243b1f5d35e7c0be623a2f8205177d51029ecb72656e7ebe1fe78ca.jpg)
 
 Once I've done this, I pull down the non-creature spells so that they're all still in the correct columns – just separate from the creatures. Now I can see when the deck is likely to get crowded (does the fourth column have all my creatures?), and when it's likely to be sitting and doing nothing (do I even have anything in the first two columns?).
 
@@ -153,7 +153,7 @@ You don't have to be perfect here. By forcing yourself to *think* about when you
 
 But without thinking about stuff like this, you'll never know – and you'll keep wondering why you're losing. Are we having fun yet?
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa116_pic2_en.jpg)
+![](https://i.ormos.uk/36/37/3637a8af70ed45142f7c776e8499fbd1158e0601a3393fb0be7b02739297eb32.jpg)
 
 **4\. You access cards and strategies you'd otherwise ignore.** For example, [Invigorating Boon](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorating+Boon). [Invigorating Boon](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorating+Boon) doesn't look like much – certainly nothing like [Astral Slide](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) – until you start thinking about cards like [Spike Feeder](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Feeder), [Spike Weaver](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Weaver), and [Forgotten Ancient](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient). And once you start thinking about those cards, you also think about neat stuff like [Mindless Automaton](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindless+Automaton), [Pentavus](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus), and [Triskelion](https://web.archive.org/web/20040323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion).
 

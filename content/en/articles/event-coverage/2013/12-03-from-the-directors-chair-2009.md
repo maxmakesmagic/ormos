@@ -44,7 +44,7 @@ archive_source:
   sha256: afa4765503187af89748f23856a22698974b47f1ee31e5559f484b1e099fdf43
 render_recovery: []
 ---
-Welcome to 2009! It has been a long arduous road to get here but, man, am I glad to be here! ![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds08/ptk_16.jpg)
+Welcome to 2009! It has been a long arduous road to get here but, man, am I glad to be here! ![](https://i.ormos.uk/82/78/8278d3d3b9126d01297f5587879ac82ed5f5971e4990a3c81efa129c99bbf184.jpg)
 
 When I left the office on December 10th for the [**Magic** World Championships](https://web.archive.org/web/20131203000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds08/welcome), I was desperately in need of a break. While the day-to-day part of my job that involves overseeing the creation of **Magic** sets is as fun as ever, the "business side" of the job has been getting progressively more sobering as the world's economic state worsens. I'm sure our situation at Wizards of the Coast is no different than that at any other entertainment or consumer goods company, but constant talk of reforecasting and restructuring can put a drain on one's soul and take the shine off of what should be a super-fun job.
 
@@ -54,7 +54,7 @@ Worlds did exactly that, and more. All that was good about **Magic** was on disp
 
 Games of **Magic** across all manner of formats were being played—Standard, Extended, Booster Draft, and even Legacy in the main event, Sealed Deck and Vintage in the Public Events area, Elder Dragon Highlander in the hotel lobby, and even some I'd not been previously aware of, like Alpha-only Constructed and [the paper version](https://web.archive.org/web/20131203000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds08/beat-the-champs) of "Momir Basic" were seen floating around the gunslinging tables.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds08/momir1.jpg)
+![](https://i.ormos.uk/26/f0/26f0c377e89073f5dd2122ba155b88f7198befd68dd6a453b4de96c443179bef.jpg)
 
 *Momir Basic for paper **Magic**. Really!*
 
@@ -66,7 +66,7 @@ It was all very uplifting—exactly what I needed to refocus as I headed back to
 
 In his most recent article on StarCityGames.com, Ben Bleiweiss commented that, after Worlds, he was "as confident as ever that the game is in the hands of people who are truly passionate about the product they are putting out to the marketplace. Everyone really cares about making **Magic** a success, not only financially, but as something that we, the players, will enjoy." It was very gratifying to read that, as I know first-hand that I and the people I work with have our jobs for one simple reason—we fell in love with **Magic** as players and we wanted to be a part of its continued success. **Magic** has faced many challenges in the past—from those wanting to question the game's values, to competitors within the genre, to the rising popularity of online gaming—and we've stared them all in the face. I'm positive, knowing the people I have by my side and the passion of our audience, that any hiccups caused by today's economy will be similarly vanquished. May we never speak of it again!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/20_conlogo.jpg)
+![](https://i.ormos.uk/a4/ca/a4ca514bebe43536d4a07725f9c4816784b9739fa37698d6d2619a08b10744d9.jpg)
 
 In fact, 2009 will be a fantastic year for **Magic** on all fronts. On the product side, we have four great releases scheduled. First up is *Conflux,* set two of three in the Alara block. This set, lead designed by VP of R&D Bill Rose and lead developed by [PT Hall of Famer](https://web.archive.org/web/20131203000000/http://archive.wizards.com/magic/magazine/halloffame.aspx?x=mtgevent/hof/welcome) Mike Turian, mixes together all the goodness from *Shards* with some popular mechanics from the game's past, with a tasty splash of [the villainous](https://web.archive.org/web/20131203000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1739) Nicol Bolas thrown in to spice things up. Previews for the set start here on **magicthegathering.com** in just two weeks—look for lots of fun new cards as well as a healthy dose of power that is sure to shake up the Standard metagame!
 
@@ -76,7 +76,7 @@ In July comes **Magic**'s next Core Set which promises its fair share of surpris
 
 Rounding out the 2009 expansions is the large set codenamed "Live." Head designed by the master himself, Mark Rosewater, and lead developed by veteran Henry Stern, Live begins a new block with a bang, breaking new ground with both mechanics and flavor.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/20_ddlogo.jpg)
+![](https://i.ormos.uk/d7/98/d7989b119efd0c6636aa64f94946697c397823a66f65c14c17453da3f100bd92.jpg)
 
 Besides our normal schedule of card sets, we are also offering a bunch of other fun ways to play the game in 2009, headlined by [*Duel Decks: Divine vs Demonic*](https://web.archive.org/web/20131203000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1737) in April. Our most recent Duel Decks product, *Jace vs Chandra*, has been very well received, and this next installment promises to be just as exciting. On top of that, look for another edition of *From the Vault* sometime in the summer, full of awesome collectibles, new artwork, and gleaming foil hotness. Other side projects for 2009 are also in the works, so stay tuned for details.
 
@@ -84,7 +84,7 @@ Our Organized Play department has been busy ramping up for 2009 as well. One of 
 
 On a more local scale, [the Wizards Play Network (WPN)](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=dci/wpn/main) continues to blossom with testimonials coming in from all corners regarding emerging or reinvigorated communities thanks to this new program. Plus, we continue to hone our Prerelease tournament structure to better accommodate all segments of the audience, based largely on feedback from our players and organizers. Be sure to check out the *Conflux* events on January 31st and February 1st.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/ld/ld17_mol.jpg)
+![](https://i.ormos.uk/f8/56/f856ce07e75bd02792e212f0dfd5e5b59dcfc2d24735aa69318bda961ee4ac6d.jpg)
 
 We're making great progress on the digital front with **Magic** as well. [*Duels of the Planeswalkers*](https://web.archive.org/web/20131203000000/http://archive.wizards.com/magic/digital/article.aspx?x=mtg/digital/duels/whatis) for Xbox Live Arcade—a great introduction to all the intricacies of **Magic** gamepley—has been met with resounding enthusiasm at every event where we've shown off the preliminary builds. I greatly anticipate its release this spring (as should any of you excited by the idea of a foil alternate art Garruk Wildspeaker—the promo card associated with the game). As for **Magic** Online, we have a talented UI team in-house now that is putting countless hours into improving the customer experience. With the recent release of *Tempest* and the introduction of the "Pauper" format, we are dedicated to serving all facets of the **Magic**-playing audience with this wonderful product. Look forward to other sets and formats online in 2009.
 

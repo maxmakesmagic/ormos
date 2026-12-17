@@ -157,7 +157,7 @@ render_recovery:
 ---
 ### Pro Tour-Osaka
 
-![](http://www.wizards.com/sideboard/images/PTOSA02/677.jpg)
+![](https://i.ormos.uk/e2/e0/e2e066c73270a657b8fe10ae8f7270286525f0f430901f1da100756410707a06.jpg)
 
 It has been exactly a year since American players won a Pro Tour (although to be fair, Kai won more PTs than any continent in that time). Ken Ho, who only played in his first Pro Tour last season and was in solid contention for the Rookie of the Year title in 2000-2001, brought the trophy home. Ho tested with The Magic Colony for this Pro Tour, but when the Canadians left for Vancouver, he went with them. He played the same deck as Terry Tsang and Jeff Fung, and was the only Colony affiliate to make Top 8. In fact, the only other Colony resident to finish in the money was Jeff Cunningham.
 
@@ -165,7 +165,7 @@ If the Colony experiment did not work out as well as its residents may have hope
 
 Speaking of archetypes, u-g and monoblack dominated this Pro Tour. Psychatog and monogreen were present on Day 2, but their numbers were dwarfed by what are clearly the two best decks in the format. Final match was between Ho's u-g deck (different from most of the archetype in that it ran Squirrel Nest main deck) and Olivier Ruel's monoblack deck. This is Ruel's best finish in a Pro Tour to date. Until now, his brother was the top magician of the family thanks to Antoine's Top 8 finish at Worlds. Now they are again on an equal footing.
 
-![](http://www.wizards.com/sideboard/images/PTOSA02/699.jpg)
+![](https://i.ormos.uk/2c/a2/2ca2b178545eab3d013d0ee8a6a253530bcd946443aa91b238b729685847aa5a.jpg)
 
 Antoine and Olivier Ruel both qualified for the **Magic** Invitational six months ago, but it was not one of their most successful tournaments. The brothers shared 16th place. That is not all that bad - over the last few years, a player who came in last at the Invitational always came back to win a Pro Tour over the course of the next season. Did Ken Ho break this streak? Antoine and Olivier have two more chances to keep it alive before this season ends.
 
@@ -173,7 +173,7 @@ Ruel was representing the most successful country at this Pro Tour. France manag
 
 Another rookie to make Top 8 at Osaka was Osyp Lebedowicz. A Neutral Ground player, he got a deck from Team CMU and navigated it to their best finish (CMU's best finish was 18th place by Brian Davis). Lebedowicz started playing on the Pro Tour this season and is in a solid contention for the Rookie of the Year title with a string of money finishes. 
 
-![](http://www.wizards.com/sideboard/images/PTOSA02/714.jpg)
+![](https://i.ormos.uk/92/74/9274491880d60354892653943ca7a07693a5cdeb94d193e0f03b1f8dd7c9f4ed.jpg)
 
 Rounding out this Top 8 are veterans Jens Thoren and Rob Dougherty. Both placed in Top 4. Thoren placed second in San Diego and followed it up with an excellent finish, coming into a well-deserved second place of the Player of the Year race. Although he is 10 points ahead of me (I retain third place, though competition is edging closer) - he is still far enough behind Kai. Thoren would need to win one of the two remaining Pro Tour events this season AND outperform Kai at a number of GPs and the other Tour in order to take the title. Finally, Your Move Games' Rob Dougherty earned his fourth Pro Tour Top 8. He designed the successful Reanimator deck that placed two of his teammates in Top 8 of Pro Tour-San Diego, but lost to Dave Humpherys in a match that would determine which of them was to advance to the Top 8 there. Luckily for Dougherty, he faced no teammates in the final round, and advanced to place in the Top 4.
 
@@ -181,7 +181,7 @@ Among Japanese players, Tsuyoshi Ikeda and Tsuyoshi Fujita placed 13th and 14th 
 
 Osaka was a success story for Gary Wise and Dave Price. Both of these popular players have recently struggled to remain on the gravy train. Wise's second Top 16 finish in a row takes care of any worries he may have had and launches him closer to the Masters. Price needed a Top 32 finish and earned it, qualifying for yet another Pro Tour. Kai Budde was looking like he was about to have a second finish out of the money in a row as he barely made Day 2, lost his first round and then actually got a bye. He rallied, winning most of his remaining round to finish in a very respectable 24th place, further separating himself from the competition in the Player of the Year race.
 
-![](http://www.wizards.com/sideboard/images/MASTERSOSA02/477.jpg)
+![](https://i.ormos.uk/37/8a/378ade030eca3f92cd1f3931eae7c513a5bdcc2589e68d20cf4fe8dc36b9c51b.jpg)
 
 Budde and teammates Baberowski and Blume were far more successful in the Masters, where they took down Panzer Hunters in the finals. Hunters repeated their story of barely making it to the Masters but then going all the way to the finals from last year. Will the DCI points they earned here qualify them for next year? 
 
@@ -189,7 +189,7 @@ Notoriously absent from Osaka were New Orleans finalist Tomi Walamies and San Di
 
 ### Player of the Year Race
 
-![](http://www.wizards.com/sideboard/images/PTOSA02/821.jpg)
+![](https://i.ormos.uk/58/0a/580a203b9f0de6d451e78affba1b38474d4a3a960c926279a39a739b1a7a2a16.jpg)
 
 <table><tbody><tr><td>Kai Budde</td>&#10;<td>Germany</td>&#10;<td>90 </td>&#10;</tr>&#10;<tr><td>Jens Thoren</td>&#10;<td>Sweden</td>&#10;<td>58 </td>&#10;</tr>&#10;<tr><td>Alex Shvartsman</td>&#10;<td>United States</td>&#10;<td>48 </td>&#10;</tr>&#10;<tr><td>Olivier Ruel</td>&#10;<td>France</td>&#10;<td>45 </td>&#10;</tr>&#10;<tr><td>Ken Ho</td>&#10;<td>United States</td>&#10;<td>43 </td>&#10;</tr>&#10;<tr><td>Gabriel Nassif</td>&#10;<td>France</td>&#10;<td>42 </td>&#10;</tr>&#10;<tr><td>Farid Meraghni</td>&#10;<td>France</td>&#10;<td>39 </td>&#10;</tr>&#10;<tr><td>Dirk Baberowski</td>&#10;<td>Germany</td>&#10;<td>38 </td>&#10;</tr>&#10;<tr><td>Marco Blume</td>&#10;<td>Germany</td>&#10;<td>37 </td>&#10;</tr>&#10;<tr><td>Robert Dougherty</td>&#10;<td>United States</td>&#10;<td>36</td>&#10;</tr>&#10;</tbody></table>
 
@@ -199,7 +199,7 @@ European players at the top of the standings are likely to gain a few points ove
 
 ### Rookie of the Year Race
 
-![](http://www.wizards.com/sideboard/images/PTSD02/460.jpg)
+![](https://i.ormos.uk/d0/ac/d0ac6d77246997ebbdb3e44475a7ffd9cc2a599db821d3548139cc068efc4196.jpg)
 
 <table><tbody><tr><td>Farid Meraghni</td>&#10;<td>France</td>&#10;<td>39 </td>&#10;</tr>&#10;<tr><td>Amiel Tenenbaum</td>&#10;<td>France</td>&#10;<td>28 </td>&#10;</tr>&#10;<tr><td>Osyp Lebedowicz</td>&#10;<td>United States</td>&#10;<td>24 </td>&#10;</tr>&#10;<tr><td>Shuuhei Nakamura</td>&#10;<td>Japan</td>&#10;<td>16 </td>&#10;</tr>&#10;<tr><td>Gerard Fabiano</td>&#10;<td>United States</td>&#10;<td>14 </td>&#10;</tr>&#10;<tr><td>Takayuki Nagaoka</td>&#10;<td>Japan</td>&#10;<td>14 </td>&#10;</tr>&#10;<tr><td>Christophe Haim</td>&#10;<td>France</td>&#10;<td>13 </td>&#10;</tr>&#10;<tr><td>David Kuykendall</td>&#10;<td>United States</td>&#10;<td>12 </td>&#10;</tr>&#10;<tr><td>Nikolaj Wolkoff</td>&#10;<td>Denmark</td>&#10;<td>12 </td>&#10;</tr>&#10;<tr><td>Giulio Barra</td>&#10;<td>Italy</td>&#10;<td>11</td>&#10;</tr>&#10;</tbody></table>
 

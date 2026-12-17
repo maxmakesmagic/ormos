@@ -77,7 +77,7 @@ render_recovery:
   - Thirst for Knowledge
   occurrences: 33
 ---
-![](http://www.wizards.com/sideboard/images/gprim04/fm7b_1.jpg) Georgios kept an artifact removal less hand against Jose's Ironworks deck and kicked off with Forest while Jose played a Darksteel Citadel and a Chromatic Sphere. The Red/Green player just played a Mountain on his second turn and Magma Jet'ed Jose on his end of turn after he played a Thoughtcast followed by a Chrome Mox imprinted with a Fabricate, which he used to play Serum Visions. Georgios just had a Witness on his third turn and Jose was able to play Krark-Clan Ironworks and Myr Incubator with enough artifacts left to sacrifice the Incubator. After taking a look at what Jose removed from the game, Giorgios conceded in the face of a horde of Myrs.
+![](https://i.ormos.uk/76/0e/760e52a0fac5edadfaaf383775920ad44289e34493d67d989d5949f8ef7fe5de.jpg) Georgios kept an artifact removal less hand against Jose's Ironworks deck and kicked off with Forest while Jose played a Darksteel Citadel and a Chromatic Sphere. The Red/Green player just played a Mountain on his second turn and Magma Jet'ed Jose on his end of turn after he played a Thoughtcast followed by a Chrome Mox imprinted with a Fabricate, which he used to play Serum Visions. Georgios just had a Witness on his third turn and Jose was able to play Krark-Clan Ironworks and Myr Incubator with enough artifacts left to sacrifice the Incubator. After taking a look at what Jose removed from the game, Giorgios conceded in the face of a horde of Myrs.
 
 Jose Barbero 1 - 0 Georgios Kapalas
 
@@ -87,7 +87,7 @@ Jose played turn one and two Citadel along with a Chromatic Sphere which he used
 
 Jose Barbero 1 - 1 Georgios Kapalas
 
-![](http://www.wizards.com/sideboard/images/gprim04/fm7b_2.jpg)
+![](https://i.ormos.uk/7a/0d/7a0d0b3dcc47b2d7dac7cf7bffdf8c4c6368347e9b0c639b45de9d7f7f1f4fa4.jpg)
 
 Both players kept their opening hands and Jose had an explosive turn 1 with a Mox, a land, a Talisman and a Welding Jar. The Greek player had an Oxidize for Jose's Mox, but it didn't seemed to bother the Argentinean too much as he was able to play a Thoughtcast, lay a Seat of the Synod and play Thoughtcast number two. Georgios had a second Oxidize for the Seat but no second land unfortunately for him. Jose then played a land and a Talisman leaving three mana open for an end of turn Thirst for Knowledge. Georgios found a second land on his third turn, but could only cast a Magma Jet while Jose went off with more card drawing and set up the combo pieces easily against his mana hosed opponent. There was nothing the Greek player could do to prevent the bloodbath.
 

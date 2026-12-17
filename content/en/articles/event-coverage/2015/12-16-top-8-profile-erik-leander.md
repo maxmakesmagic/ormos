@@ -44,7 +44,7 @@ archive_source:
   sha256: ee423d520c4c13dda46e72fafd7c62ea421b3b541485c4df93eb656edf5108ca
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/168.jpg)**Name:** Erik Leander  
+![](https://i.ormos.uk/6c/9b/6c9bfc7ae8bb9f4a47ae8e1fa9b247a73d4647c7575397113472ae17e549dde5.jpg)**Name:** Erik Leander  
 **Age:** 34  
 **Location:** Tranemo, Sweden  
 **Occupation:** Teacher  

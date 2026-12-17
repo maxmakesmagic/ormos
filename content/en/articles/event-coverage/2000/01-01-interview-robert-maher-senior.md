@@ -44,7 +44,7 @@ archive_source:
   sha256: 5f726dade1a89a4f0d4ea34256f4a5867b846291b00d9dadf4281e2674314f1b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/738.jpg)*Robert Maher, Senior*
+![](https://i.ormos.uk/c5/73/c5735b24220d9a3fa84b7645904e943460dbe7c650794072be228950dead29ff.jpg)*Robert Maher, Senior*
 
 I'm not too experienced with interviewing people, much less interviewing people who I, and most people in the Magic community, consider a legendary figure. Pro Tour Winner and Player of the Year Bob Maher started playing Magic with his father when he was 13, back in 1993.
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by James White* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270075.jpg)
+![](https://i.ormos.uk/8e/ad/8eadf4b933d1a51cae4cad5292ceed1937fdf8344cb245ddce728b1d37b4ca91.jpg)
 
 After paper0scissors-rock to get things started, Masaei choose to play first and kept a hand with two mountains. Masaei is an up and coming player who is eleven years old. He is playing black/red/blue, the most popular combination amongst players today and he was facing off against the green/white/blue deck of Keitaro. 
 
@@ -54,7 +54,7 @@ After two turns of laying lands from Masaei this unfortunately was where his lan
 
 Game two preparation from Masaei included bringing out the lucky charms, waving a small gold coin on a chain above his deck for good luck and then above his opponents deck, in hope of avoiding mana screw this game. After the game I asked him about this interesting ritual and was told it was his own creation he used to bring him luck. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270084.jpg)
+![](https://i.ormos.uk/cc/ac/ccacdce87cfedc3ff22a5dc1ace82e15fd09afabf8738d0c71576b9baeb743fe.jpg)
 
 Masaei sideboarded in an exclude, which I am surprised he is not maindecking as well as an Urborg Skeleton obviously to stop some of the fat green creatures that pummeled him in the first game. Keitaro did not sideboard for the 2nd game. 
 
@@ -62,7 +62,7 @@ Masaei's opening hand looked a lot better than game one with mana of all three c
 
 On the next turn Keitaro played Armadillo Cloak on the spider and this is where the game swung Keitaro's way, especially the turn following when the Armadillo Cloak was joined by a Traveler's Cloak making this well-wrapped- up spider king of the table. In a matter of 4 turns the spider had gone all the way, as blockers no longer mattered. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270085.jpg)
+![](https://i.ormos.uk/69/80/69807c52b5d070676d2790d0747ed0a6077fbf8cf06d204a9dd7c9718cadce88.jpg)
 
 Ironically Masaei's final draw was another mountain to go with the other two land he was holding in hand. Luck was not with Masaei for this round despite his best efforts. 
 

@@ -149,7 +149,7 @@ As before, we each added one card to each of the piles in front of us.
 
 Billy decided that he wanted a second virtual Dragon, and took the pile with the [Morbid Plunder](https://web.archive.org/web/20110520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morbid+Plunder).
 
-![](http://wizards.com//mtg/images/daily/ld/ld143_3CardsNew.jpg)  
+![](https://i.ormos.uk/17/9d/179d59f616d55bce257085d8192d39ab8a299ea8a22eaca0e31745917c81f2a9.jpg)  
 
 We each dealt out two more cards.
 
@@ -295,7 +295,7 @@ We continued like this until all 84 cards were drafted. Here are the decks we en
 
 In the first game, we had a bit of a standstill that he broke decisively with a huge [Bonehoard](https://web.archive.org/web/20110520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonehoard) and a [Bladed Pinions](https://web.archive.org/web/20110520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladed+Pinions). In the second game, I wore him down with a [Phyrexian Hydra](https://web.archive.org/web/20110520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Hydra), followed by a second thanks to [Phyrexian Metamorph](https://web.archive.org/web/20110520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Metamorph). Dealing with those got him low enough on cards that he couldn't break a stall while my [Trespassing Souleater](https://web.archive.org/web/20110520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trespassing+Souleater) combined with my miser's [Island](https://web.archive.org/web/20110520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) ground him out. In the third game, I got a fast aggressive draw that I backed up with two removal spells and killed him before he got anything going.
 
-![](http://wizards.com//mtg/images/daily/ld/ld143_2CardsNew.jpg)  
+![](https://i.ormos.uk/72/49/7249ddd62153b2a5d8c88f4a59914309b938b9caaa48a88c43d44e3619c698b7.jpg)  
 
 Why Winchester?
 

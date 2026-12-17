@@ -44,7 +44,7 @@ archive_source:
   sha256: 20c4fcc0530902cd108f3cd228ef75771fbc76d03c44eded73e6bc3d3e9d0492
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/536.jpg)*Albertus Law*
+![](https://i.ormos.uk/5c/a0/5ca07ba274a77be7d6a8aa9c00a37079f6b9a0625a5a9de497f21e71c107a19b.jpg)*Albertus Law*
 
 Readers with a keen eye for names might remember Albertus from the last Pro Tour. In Tokyo, he fought his way to a very respectable 13th place and came out to Barcelona to prove that it was no fluke. After his great result in a Constructed Pro Tour, he showed everyone that he can handle Limited as well by reaching Barcelona's Top 8.
 

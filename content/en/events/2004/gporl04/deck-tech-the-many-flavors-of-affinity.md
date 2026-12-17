@@ -291,7 +291,7 @@ Most of the Pros agree that in spite of all the hate out there, Affinity remains
 
 ### Matt Boccio
 
-![](http://www.wizards.com/sideboard/images/gporl04/feat1_2.jpg)
+![](https://i.ormos.uk/e6/53/e653ce875934ff43059418ad99d8b56cb694cef8e8ae47be0d93cd64d3866d55.jpg)
 
 Matt Boccio won a Neutral Ground PTQ last weekend with Frank Karsten's Vial Affinity deck, with his only loss on the day coming to mono-Red. He added three Somber Hoverguards to the main, taking out 2 Myr Enforcers and a Cranial Plating because he didn't find Myr Enforcer that exciting at the PTQ, while Hoverguard seems really good against the Green decks since they have no real way to deal with it. He also dropped a Myr Retriever for a second Atog for the Red matchup, saying "Almost every time you cast Atog, it is game over for the Red decks, and I was having more trouble with that matchup that when I was playing Green." He also added a Glimmervoid and took out a Blinkmoth Nexus to make it easier to cast the extra colored spells. In the sideboard he packs an extra Glimmervoid plus three Shatters and three Shrapnel Blasts.
 
@@ -362,7 +362,7 @@ Matt Boccio won a Neutral Ground PTQ last weekend with Frank Karsten's Vial Affi
 
 ### Marc Herberholz
 
-![](http://www.wizards.com/sideboard/images/gporl04/feat1_1.jpg)
+![](https://i.ormos.uk/70/d3/70d370e33e4205d72de14b0d76eb71e10a2f7f697df1ab11924cc9ff57577d1b.jpg)
 
 Pro Tour: San Diego top 8 competitor Marc Herberholz apparently kicked off a trend last night while testing and converted Brian Kibler, Brock Parker, edt, and William "Huey" Jensen (among others )to his cause in the process. He's playing the "Mantle Affinity" deck that exchanges some staple Affinity cards in favor of the equipment that turns every one of their creatures into a Birds of Paradise. He swears he didn't actually brainwash anyone into thinking the Mantle is good, but it's hard to believe how many players switched over to Herberheezy's decklists at the last minute. Marc explained the reasoning behind his decision to us this way:
 

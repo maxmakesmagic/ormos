@@ -52,7 +52,7 @@ Ben Seck qualified for APAC by making the top 8 at Australian Nationals, but he 
 
 Sitting two players to Ben's right was Jun Nobushita, who has made two Grand Prix top 8s - both a team and an individual. Jun opened first and revealed Zanam Djinn, Probe, Lightning Dart, Harrow, Exotic Curse and Explosive Growth. Nobushita kept his options open by selecting the easily splashable Djinn and Higashino followed up with Exotic Curse, no doubt with an intention to go Black-Red behind the Djinn. Seck, seeing this, quickly grabbed the Harrow giving him lots of options, the most obvious of which is a green-white base. The Probe went next, followed by the Lightning Dart and then Explosive Growth. After the first pack Ben has no green or white players anywhere near him!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/997.jpg)*Ben Seck drafts*
+![](https://i.ormos.uk/f8/a3/f8a360ba64f5e8bbe0f94bfc1048a74f503187ef0517924800d1820527645202.jpg)*Ben Seck drafts*
 
 What spectators didn't know at the time was that Ben can't stand playing green-white! He finds that the lack of kill and dependency on tappers makes the color combination very week in an environment with Flagbearers so he refuses to draft it unless he can pick up black kill. With a black player on his immediate right and potentially his left, he didn't think he would ever get any decent spells in those colors and was already aiming green-red.
 

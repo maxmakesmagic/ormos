@@ -65,7 +65,7 @@ render_recovery: []
 
 Now that Pro Tour–Kyoto is over, it's time to think about Standard Pro Tours of years past. In 2006, [Honolulu was the site](/en/articles/event-coverage/undated/living-on-heezy-street-2) of Mark Herberholz's Gruul-fueled victory as he piloted a deck crafted at the now-legendary Beach House.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/f_champ.jpg)
+![](https://i.ormos.uk/e0/ef/e0ef03b9561b34ec271e4894a9b2902ddbdaff359349326dcbdcc47df44864d6.jpg)
 
 But that's not all that happened at Honolulu. Last weekend, Gabriel Nassif had possibly [the greatest topdeck](/en/events/2009/ptkyo09/quarterfinals-ridiculous) in Pro Tour history. The other candidate? Craig Jones's [semifinal rip](/en/articles/event-coverage/2006/03-05-semifinals-topdeck-of-the-ages) of a [Lightning Helix](https://web.archive.org/web/20090306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) against Olivier Ruel.
 

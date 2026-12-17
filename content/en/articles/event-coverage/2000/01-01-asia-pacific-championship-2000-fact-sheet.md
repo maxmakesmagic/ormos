@@ -91,7 +91,7 @@ Plaza Hollywood is situated directly above Diamond Hill MTR and a public transpo
 
 **Location of Tournament at Plaza Hollywood Mall, Stars Atrium, Level 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/Worlds/images/apac_3.jpg)
+![](https://i.ormos.uk/87/ea/87eae939f0f94020ded7d7d26b8f108f07159eba26c4a91a5a16c18fee6ad98e.jpg)
 
 **Travel & Hotel Information:**  
   

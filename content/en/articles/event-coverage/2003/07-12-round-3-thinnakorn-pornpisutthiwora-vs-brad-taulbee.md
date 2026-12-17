@@ -55,7 +55,7 @@ Thinnakorn Pornpisutthiwora is a highly regarded local player who found himself 
 
 ### Game 1
 
-![Shadowmage Infiltrator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadowmage+Infiltrator)
+![Shadowmage Infiltrator](https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg)
 
 Brad played first and opened with a turn two [Compulsion](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion). He followed up with a [Shadowmage Infiltrator](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator) that would not be long for the game. Thinnakorn's hand was full of removal. The only problem was that he was light on lands. He missed his third land drop but was still able to dispatch Johnny Magic with an [Innocent Blood](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood).
 
@@ -75,7 +75,7 @@ Thinnakorn did not keep his opening hand and kept the next six. He was faced wit
 
 Thinnakorn saw an [Upheaval](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval), [Counterspell](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), [Circular Logic](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) and another [Duress](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) and took the [Upheaval](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval). Thinnakorn drew into another [Duress](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) and Brad used the [Counterspell](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell).
 
-![Stifle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stifle)
+![Stifle](https://i.ormos.uk/4c/15/4c15f78b29b0c861e46d4aa270e6ad48d699bd5b649b6d98cfc4dcb4e784b2ea.jpg)
 
 Thinnakorn attempted an early Tog that was countered and then both players laid lands and said, "Go" for awhile. Things got interesting when Thinnakorn attempted a [Deep Analysis](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis). "Time for a rules question." Brad called a judge to find out if he could [Stifle](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) the card draw from [Deep Analysis](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis). He did not ask the question in a way that the judge could answer it and Brad decided to throw caution to the wind, "I will target the card draw and if it is not a legal target I will have to take it back."
 

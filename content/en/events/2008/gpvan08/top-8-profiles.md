@@ -79,7 +79,7 @@ I prepared by myself on Magic Online.
 
   
 
-![](https://www.wizards.com/sideboard/images/gpvan08/T8_Bonnefoy.jpg) **Name: Marc Bonnefoy**  
+![](https://i.ormos.uk/09/8d/098db69d75d9355c0e8b4cbf4402f66345fffd16365756f90a4bdb39d9e23517.jpg) **Name: Marc Bonnefoy**  
  **Age: 22**  
  **Hometown: Winnipeg, Canada** 
 

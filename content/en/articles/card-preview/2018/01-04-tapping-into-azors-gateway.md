@@ -100,7 +100,7 @@ However, making Azor's Gateway work best comes with some strict requirements.
 *   [![Vizier of Tumbling Sands](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vizier+of+Tumbling+Sands)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Tumbling+Sands)
 *   [![Paradox Engine](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Paradox+Engine)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Engine)
 *   [![Eager Beaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eager+Beaver)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eager+Beaver)
-*   [![Voltaic Key](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voltaic+Key)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key)
+*   [![Voltaic Key](https://i.ormos.uk/e5/ea/e5eaca9a08e32023e5d507b348b9d6838fd1eceeac56c285bc768769f40a2b91.jpg)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key)
 *   [![Coral Trickster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coral+Trickster)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Trickster)
 *   [![Emerald Charm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emerald+Charm)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emerald+Charm)
 *   [![Tidal Force](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tidal+Force)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidal+Force)
@@ -109,7 +109,7 @@ However, making Azor's Gateway work best comes with some strict requirements.
 
 *   [![[Cut] [//] [Ribbons]](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cut+%2F%2F+Ribbons)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5BCut%5D+%5B%2F%2F%5D+%5BRibbons%5D)
 *   [![Nissa, Steward of Elements](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Steward+of+Elements)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Steward+of+Elements)
-*   [![Fireball](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)
+*   [![Fireball](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)
 *   [![Sphinx's Revelation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sphinx%27s+Revelation)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation)
 *   [![Animist's Awakening](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Animist%27s+Awakening)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animist%27s+Awakening)
 *   [![Entreat the Angels](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Entreat+the+Angels)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels)
@@ -124,10 +124,10 @@ So where can all of these requirements be met? While I'm obviously a fan of most
 *   [![Whir of Invention](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whir+of+Invention)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whir+of+Invention)
 *   [![Fabricate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fabricate)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate)
 *   [![Dig Through Time](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dig+Through+Time)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time)
-*   [![Horn of Greed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horn+of+Greed)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horn+of+Greed)
+*   [![Horn of Greed](https://i.ormos.uk/6c/ff/6cff494a84cd7041ec3bcf605d6019fedcb4e7097ef624325832d9a274228d95.jpg)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horn+of+Greed)
 *   [![Faithless Looting](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless+Looting)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting)
 *   [![Smuggler's Copter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smuggler%27s+Copter)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter)
-*   [![Sylvan Library](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Library)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library)
+*   [![Sylvan Library](https://i.ormos.uk/c5/81/c5810955ab414c83f5eee56a2c472ee06227d97e00a85119dcd24cbaa80db6f8.jpg)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library)
 
 **You have more time to set up your plays.** Generally speaking, Commander games are longer and lean toward big and flashy effects we love. Azor's Gateway needs time to transform, even if your deck can get multiple uses in one turn. That time is something you get more of in Commander. While multiple opponents means multiple players that could destroy our artifact, it also means multiple players that could be targeted instead of you. If you don't look threatening, you increase your odds of visiting your Sanctum of the Sun. Let someone else draw attention, and keep your explosive plays secret until it's time to use them.
 
@@ -135,10 +135,10 @@ So where can all of these requirements be met? While I'm obviously a fan of most
 
 *   [![Oloro, Ageless Ascetic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oloro%2C+Ageless+Ascetic)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oloro%2C+Ageless+Ascetic)
 *   [![Thragtusk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thragtusk)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk)
-*   [![Sun Droplet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Droplet)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet)
+*   [![Sun Droplet](https://i.ormos.uk/f8/69/f869e089618d30bc0df2ed7c2e9cb4d720e0bc2dda434e21b07c11a6ba5eca24.jpg)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet)
 *   [![Beacon of Immortality](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beacon+of+Immortality)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Immortality)
-*   [![Feudkiller's Verdict](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Feudkiller%27s+Verdict)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feudkiller%27s+Verdict)
-*   [![Kitchen Finks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+*   [![Feudkiller's Verdict](https://i.ormos.uk/a2/a8/a2a81640b29995c18cd501bd9039d2da008d53e14f257f1e1404ab4f6aae3437.jpg)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feudkiller%27s+Verdict)
+*   [![Kitchen Finks](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 *   [![Exsanguinate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exsanguinate)](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exsanguinate)
 
 # Unlocking the Gateway

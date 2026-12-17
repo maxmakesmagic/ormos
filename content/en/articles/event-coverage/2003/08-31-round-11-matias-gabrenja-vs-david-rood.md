@@ -55,7 +55,7 @@ render_recovery:
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl03/a916.jpg)
+![](https://i.ormos.uk/77/e2/77e27a6835ddaa349cb1b0ac2233e80afb0c51ada4a03acb498a8daa19096809.jpg)
 
 Both players decided to keep their hands. "You can tell me all the mistakes I make after the match," Rood quipped, as he played a [Cabal Therapy](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) and named [Rotlung Reanimator](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator). He missed completely, as Gabrenja revealed a Plaguelord and a [Graveborn Muse](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse), with a full complement of swamps. Rood's next play was a [Rotlung Reanimator](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator) of his own, which Gabrenja allowed.
 
@@ -89,7 +89,7 @@ Yes, folks, it's been positively a-Muse-ing here in Atlanta today.
 
 Gabrenja next played a [Rotlung Reanimator](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator), which Rood promptly [Smother](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)ed. Unfazed, Gabrenja played a [Nantuko Shade](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade). Rood shuffled his cards back and forth on his turn, then attacked with the Muse, which Gabrenja chose not to block. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl03/a917.jpg)
+![](https://i.ormos.uk/4f/e4/4fe4ff6aa8c96701b30fc625897e54010e7e9f6297763724d2fc110963198635.jpg)
 
 Rood was left with two cards in his hand, which Gabrenja [Blackmail](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blackmail)ed away. Rood [Smother](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)ed the Shade, but Gabrenja had another one right away. Rood flashed back [Chainer's Edict](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict) to kill Gabrenja's Zombie token (an unfortunate card from the Ophidian card game), and passed the turn unhappily. 
 

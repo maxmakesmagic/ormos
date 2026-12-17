@@ -69,11 +69,11 @@ render_recovery: []
 
 **[Vedalken Heretic](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Heretic)** – *Alara Reborn* rare. The art for [Vedalken Heretic](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Heretic) shows a [Lorescale Coatl](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorescale+Coatl), which (not so coincidentally) works very well with the heretic in play.
 
-![River of Tears](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=River+of+Tears)
+![River of Tears](https://i.ormos.uk/60/1b/601bb4618615200e34f11dd7d4c2112dba620949d6b836bf07ab0445a9cea386.jpg)
 
 **[River of Tears](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+of+Tears)** – *Future Sight* rare. [River of Tears](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+of+Tears), like the other *Future Sight* dual lands, comes from its own strange alternate reality. All we know about that plane is what we can deduce from the art, namely that it's pretty.
 
-![Avarice Totem](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avarice+Totem)
+![Avarice Totem](https://i.ormos.uk/c9/fa/c9fab171be1c9326e5dcc7e8c98ef7897e1771068adb5c8c56e5b2fa6e77fe39.jpg)
 
 **[Avarice Totem](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice+Totem)** – *Fifth Dawn* uncommon. Like the Jinxed artifacts ([Jinxed Choker](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jinxed+Choker), [Jinxed Idol](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jinxed+Idol), and [Jinxed Ring](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jinxed+Ring)), [Avarice Totem](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice+Totem) tends to change sides a lot in the course of a game. But *unlike* them, it brings joy and goodness instead of pain and misery.
 
@@ -85,7 +85,7 @@ render_recovery: []
 
 **[Wanderlust](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wanderlust)** – *Limited Edition Alpha* uncommon. [Wanderlust](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wanderlust) is one of the few cards to have exactly the same name in English and German. This makes perfect sense, of course, when you consider that the word "Wanderlust" was originally German. (It means "a strong desire or impulse to wander").
 
-![Devoted Druid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Druid)
+![Devoted Druid](https://i.ormos.uk/51/50/51504193dfd85615743abda88d8e719e8711757b984f310f43e52fc249572d2c.jpg)
 
 **[Devoted Druid](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)** – *Shadowmoor* common. The flavor behind [Devoted Druid](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid) is "coaxing mana from a meager source". The druid in the art is concentrating on a desolate patch of land, but still creating growth. This effort has a physical effect on her, as shown by the -1/-1 counters.
 
@@ -129,7 +129,7 @@ render_recovery: []
 
 **[Limited Resources](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Limited+Resources)** – *Exodus* rare. You think [Armageddon](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) is an unfriendly form of land destruction? Check out *Exodus*'s [Limited Resources](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Limited+Resources), which (with a few [Stone Rain](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain)s or [Frenzied Tilling](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Tilling)s) can actually prevent further lands from being played at all!
 
-![Flame Wave](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame+Wave)
+![Flame Wave](https://i.ormos.uk/3e/5c/3e5c69d85d3714c769c67096e7951114593c09b877f0eafb158d94978db8e7dd.jpg)
 
 **[Flame Wave](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave)** – *Stronghold* uncommon. There's something cool in the art for [Flame Wave](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave), but you have to look really, really closely. For a better look at it, check out [this Arcana](https://web.archive.org/web/20090601000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/115)!
 
@@ -137,7 +137,7 @@ render_recovery: []
 
 **[Giant Shark](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Shark)** – *The Dark* common. [Giant Shark](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Shark) once was on a list of "Sea Serpent" variants for use in **Magic Online** *Masters Edition* sets. Despite its awesome name and flavor (it gets a bonus against wounded creatures!), [Giant Shark](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Shark) still waits on the sidelines while [Red Cliffs Armada](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Cliffs+Armada) and [Vodalian Knights](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vodalian+Knights) have been printed online.
 
-![Coalhauler Swine](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coalhauler+Swine)
+![Coalhauler Swine](https://i.ormos.uk/10/19/1019cc7e1049d10cf7a0bd1e8828becf404b335303a96577c464ebcb7e6e45cf.jpg)
 
 **[Coalhauler Swine](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalhauler+Swine)** – *Ravnica: City of Guilds* common. When the Grand Creature Type Update came around, the [Coalhauler Swine](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalhauler+Swine) got a more specific creature type. No longer a mere "Beast", it became a much more classy "Boar Beast".
 

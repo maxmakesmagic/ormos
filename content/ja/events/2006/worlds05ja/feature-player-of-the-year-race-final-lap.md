@@ -77,7 +77,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/worlds05/ppgraph.jpg) 
+![](https://i.ormos.uk/b6/fa/b6fa26e7f5ca323e42554df91cd8a09adb45d11d4ca9c111e0f95a518f90a0a2.jpg) 
 
   
 

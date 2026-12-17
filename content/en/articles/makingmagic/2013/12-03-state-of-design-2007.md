@@ -87,7 +87,7 @@ Let me start by asking my traditional question: **Magic** design, how is it goin
 
 **#1 – Continue with Goals from Last Year (a.k.a. from the first State of Design column)**
 
- ![Vedalken_Plotter](http://archive.wizards.com/magic/images/cardart/GPT/Vedalken_Plotter.jpg)
+ ![Vedalken_Plotter](https://i.ormos.uk/48/2c/482cfb45cc967c5e75a5056c26968044f2cbe3c8439969c106742cd34489414b.jpg)
 
  Every year I give myself three goals. This goal was kind of like a wish asking for more wishes in that it got me past the limit of three. Although unlike the sneaky "more wishes" wish, I don't know if having five goals instead of three was actually to my benefit. Nonetheless, let's walk through each of these subgoals:
 
@@ -109,7 +109,7 @@ The thing that excites me most about this goal is the task of this upcoming year
 
 **#2 – Embrace the Tools of the Past**
 
- ![Verdant_Embrace](http://archive.wizards.com/magic/images/cardart/TSP/Verdant_Embrace.jpg)
+ ![Verdant_Embrace](https://i.ormos.uk/ca/f9/caf9bbfc6beeb0cd190894d1d733fcf9b3c8a2c34ff6bfb4bf88587f261268a6.jpg)
 
  Here's where you can see that I also use the State of the Design column to give a few hints as to where design is going. *Time Spiral* block has its flaws (and yes, I'm getting to those), but not embracing the tools of the past was not one of them. In fact, this was probably where *Time Spiral* excelled the most, using past successes (and a few failures—hey, we can't resist trying to correct past mistakes) to build the present.
 
@@ -143,7 +143,7 @@ The oddest part about this was that *Planar Chaos* was a much harder set to desi
 
 **Lesson #3 – Watch Complexity**
 
- ![Bureaucracy](http://archive.wizards.com/magic/images/cardart/UG/Bureaucracy.jpg)
+ ![Bureaucracy](https://i.ormos.uk/e4/19/e419f1a4cf0ad42acb46a2911b35d5dad3833c5b6269b041795fb08bba7a75c2.jpg)
 
  I talked about the disconnect *Time Spiral* had with some newer players because they didn't "get" what was being referenced. The problem actually went much deeper than that. The entire design of the block hinged on things being familiar. For example, we would never have a set with the number of keywords that appeared in *Time Spiral* (eleven I think) if the keywords were new. Why? It would be too confusing. Now let's approach the set with new player eyes. To them, it *is* that confusing. There *are* eleven new keywords.
 
@@ -185,7 +185,7 @@ The lesson I took away from *Coldsnap* (and to a much lesser extent *Time Spiral
 
 ****Goal #1 – Go Back to Our Roots**** 
 
- **![Roots](http://archive.wizards.com/magic/images/cardart/HM/Roots.jpg)It's very easy in design to get lured away by the new and flashy. Why stick in the box when there's so much cool "out of the box" stuff to find? I feel like the design of the last year was definitely pulling in this direction. For *Lorwyn* and "Jelly" blocks, we're making a concerted effort to reexamine the basics. For this next year I want to shave away some of the complexity for complexity's sake and get back to simple, clean design.** 
+ **![Roots](https://i.ormos.uk/fd/76/fd767cc9a2fb5adcc322a93bbda1e587479b5ee171d1dc016234c9c8f3090204.jpg)It's very easy in design to get lured away by the new and flashy. Why stick in the box when there's so much cool "out of the box" stuff to find? I feel like the design of the last year was definitely pulling in this direction. For *Lorwyn* and "Jelly" blocks, we're making a concerted effort to reexamine the basics. For this next year I want to shave away some of the complexity for complexity's sake and get back to simple, clean design.** 
 
 **The best metaphor I can give for this idea is, of all things, **Magic** design. (How many other authors have you read that use the same topic to make a metaphor?) When a new designer starts working on **Magic**, they often seem very focused on making elaborate rares. They want splashy, cool rares that draw attention. With time, though, they learn that the real challenge of design isn't the wacky rare but rather the simple yet innovative common. Finding new design space for basic elements of the game while being concise and elegant is by far the greater challenge.** 
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/123.jpg)
+![](https://i.ormos.uk/55/6c/556c94d37b1fcdb881ff6fed0009e8cc21434a01557c330f4776070aec92a259.jpg)
 
 In the sixth round, the most recognized Welsh player, Richard Edbury faced the 1998 Pro Tour Los Angeles Champion David Price. The two of them were both undefeated and ready for day two, but naturally they both wanted to go into the second day with the best possible records. Dave had a pretty good green, white and red deck with one blue card, a Zanam Djinn, while Richard was with blue, green and white. 
 
@@ -56,7 +56,7 @@ Dave only got four lands into play, but he didn't really need more. He added to 
 
 Price 1 - Edbury 0 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/127.jpg)
+![](https://i.ormos.uk/70/7a/707aebcd6a791fdbf400d49f0d19c4bd6c077e37d8c26350da73b2c168386543.jpg)
 
 The second game wasn't much exciting. Dave mulliganed once, but he then dropped four lands and a Rooting Kavu. Richard on the other hand, stalled on two lands and discarded for two turns before finally getting a third land. 
 

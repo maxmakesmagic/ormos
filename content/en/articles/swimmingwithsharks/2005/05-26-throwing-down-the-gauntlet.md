@@ -396,7 +396,7 @@ Star Wars Kid only has the [Goblin Charbelcher](https://web.archive.org/web/2005
 </div>
 </section>
 
-![Thieving Magpie](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thieving+Magpie)
+![Thieving Magpie](https://i.ormos.uk/0d/b3/0db319309d088f3a3e1507cf8ad1608d37be51e6a87b34e39722f47cdd71f15d.jpg)
 
 Even if he hadn't posted a 3-0 in the Invitational, I would have selected Nassif's deck for this gauntlet. Nassif played a similar build to second place at this year's Paris Regionals. His deck differs from earlier versions of Mono-Blue Control in its use of four [Thieving Magpie](https://web.archive.org/web/20050526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie)s as the primary card drawing and exploitation of main-deck [Bribery](https://web.archive.org/web/20050526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bribery). [Bribery](https://web.archive.org/web/20050526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bribery) makes Nassif's matchup against Tooth and Nail much friendlier in Game One (but note how Soh's use of a second [Sundering Titan](https://web.archive.org/web/20050526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan) and no [Darksteel Colossus](https://web.archive.org/web/20050526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) takes a lot of oomph out of this strategy).
 

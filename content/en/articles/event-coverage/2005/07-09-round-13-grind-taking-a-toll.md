@@ -44,7 +44,7 @@ archive_source:
   sha256: 279c4f1cc947eb4c03d0a3991b235f3c606cca0692198ceb4527c7ab3898dd48
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm13_aten_cunningham.jpg)*Two of North America's finest Magic writers battled it out.*
+![](https://i.ormos.uk/7b/ff/7bff0e31756856b2b6635e8d47c51a9837325ac7cd2d88a1c18f8bd07521c14d.jpg)*Two of North America's finest Magic writers battled it out.*
 
 Tim Aten is coming off an appearance at the **Magic** Invitational and has an impressive 9-3 record here in London. His other accomplishments include a self-deprecating personality and winning Grand Prix-Chicago as a member of the team :B. Jeff Cunningham, or "Ffej" as he's known to his friends, has been a solid player on the Tour for a good number of years. He has one Pro Tour and three Grand Prix Top 8s to his name.
 
@@ -66,7 +66,7 @@ Between games Tim brought in [Psychic Spear](https://web.archive.org/web/2005070
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm13_aten.jpg)*Tim Aten, coming straight at you.*
+![](https://i.ormos.uk/ae/20/ae2043d9c9e8c72593ce3f2ccdade12923cd30bc344de4d9bc7583e66fa7d6e0.jpg)*Tim Aten, coming straight at you.*
 
 Cunningham mulliganed to start the game, then led with [Island](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and a [Dreamcatcher](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamcatcher). Tim compounded his problems by Psyching Spearing him for [Spiraling Embers](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiraling+Embers), leaving him with [Eye of Nowhere](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere) and lands. His only option was to run the turn two [Eye of Nowhere](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere) on Tim's [Swamp](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), cashing in the [Dreamcatcher](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamcatcher) for a card. He found [Blademane Baku](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blademane+Baku).
 

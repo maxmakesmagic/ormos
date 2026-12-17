@@ -144,7 +144,7 @@ Daily Wrap-ups: [Friday](http://www.youtube.com/watch?v=aojNViI8bwg) | [Saturday
   
  
 
-![](http://www.wizards.com/sideboard/images/EN2007season.jpg)
+![](https://i.ormos.uk/21/2a/212a3858f463c86607ce7783450b2bcbbe8811f5c10a1a2f030040a37a323e42.jpg)
 
 [**2007 World Championships**](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3) (December 6-9, 2007)
 
@@ -234,7 +234,7 @@ Prelude to a Championship: [15 MB zip](https://media.ormos.uk/56/99/569969f41fe6
 
 Daily Wrap-ups: [Day One](https://media.ormos.uk/7c/cd/7ccdc6b5f9421b017b872f6b679901cd7b02da867b7f2dbebe101134fec2294e.mp4) (32 MB zip) | [Day Two](https://media.ormos.uk/f7/c7/f7c7f95327c854f8588582a8da312284d5e0d0a18fa7a668e824ebf68388b59a.mp4) (40 MB zip) | [Day Three and Awards Ceremony](https://media.ormos.uk/e3/71/e371499283b6686fa16754a10e30e42b3b08cabae04f0e25b051fce208ed804f.mp4) (10 MB zip)
 
-![](http://www.wizards.com/sideboard/images/EN2006season.jpg)
+![](https://i.ormos.uk/6a/6a/6a6a7cf434f86f88556bfb2696c39779f4274994beed3b12bf9368f10ffe87e4.jpg)
 
 [**World Championships**](/en/events/2006/worlds06/mihara-dutch-crowned-world-champions) (Paris, France, Nov. 29-Dec. 3, 2006)
 
@@ -320,7 +320,7 @@ Daily Wrap-ups: [Day One](https://media.ormos.uk/12/46/1246af112d20e597b3ee6202f
 
   
   
- ![](http://www.wizards.com/sideboard/images/EN2005season.jpg)
+ ![](https://i.ormos.uk/55/e2/55e2bf89e790ada82c42520fb762d3e6b92850aec5b77c646a03e63e49f47ef1.jpg)
 
 [**World Championships**](/en/events/2005/worlds05/worlds-2005-japans-crowning-achievement) (Yokohama, Japan, Nov. 30-Dec. 4, 2005)
 
@@ -450,7 +450,7 @@ Daily Wrap-ups (WMP): [Day Three](https://media.ormos.uk/23/e8/23e89455b5355fac0
 
 Daily Wrap-ups (WMP): [Day One](https://media.ormos.uk/32/52/32525575132a1ca19fa65796097892677ebe69718bc4549cc10b44b423a11ab1.mp4) (5.5 MB) | [Day Two](https://media.ormos.uk/b8/25/b825e3319c936c8b32885eb5e6456dd1f96221b2ceee2d442e6c0f85c823fcb0.mp4) (4.1 MB) | [Day Three](https://media.ormos.uk/3e/4e/3e4e6048547a333406e356b3379f382c62ae608d77ad0b5a02209be56c130bbe.mp4) (5.3 MB)
 
- ![](http://www.wizards.com/sideboard/images/EN2003_2004season.jpg)
+ ![](https://i.ormos.uk/74/76/7476590616d0384dd9ebac0e7bc921eab66e5e540f50367e9d3dd60a0c0dacca.jpg)
 
 [**World Championships**](/en/events/2004/worlds04/nuijten-nassif-dominate-worlds) (San Francisco, Sept. 1-5, 2004)
 

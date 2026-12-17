@@ -61,15 +61,15 @@ By the end of this season, the Pro Tour will have stopped in 29 cities over 11 y
 
   
 
-![](https://www.wizards.com/sideboard/images/pthon06/pt10f_map.jpg)
+![](https://i.ormos.uk/b5/45/b54535e1746d71fecd7917b82de6a8170945ed18f8a012e147a5b844069718d1.jpg)
 
 But the most eye-catching feature at the event is this enormous collage picturing all of the Pro Tour champions crowned over the past ten years. 
 
-![](https://www.wizards.com/sideboard/images/pthon06/pt10f_wall.jpg)
+![](https://i.ormos.uk/5f/77/5f77daf9fe3fb0ca94f260717f8508f54837bf8a6801bc68c4d17578b22fd88e.jpg)
 
 Despite that long stretch of time, many of the champions from that collage are here this weekend, participating in the event either as competitors or even employees of Wizards of the Coast. 
 
-![](https://www.wizards.com/sideboard/images/pthon06/pt10f_crowd.jpg)
+![](https://i.ormos.uk/4c/60/4c601e41349c5f32cda564b4be4ed37209d2074e2ac6a0e606ab8722007098d7.jpg)
 
 Pictured above are Pro Tour champions Mike Turian, Matt Place, Scott Johns, Randy Buehler, Kamiel Cornelissen, Osyp Lebedowicz, Robert Dougherty, Darwin Kastle, Shu Komuro, Gabriel Nassif, Jeroen Remie, Antoine Ruel, Geoffrey Siron, Gadiel Szleifer, and Jelger Wiegersma. Our original idea was to try and show all the PT Champions pointing at the city where they won, but the crowd was so big we couldn't pull it off. 
 

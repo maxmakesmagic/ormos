@@ -44,7 +44,7 @@ archive_source:
   sha256: ae06831b4e1bfb29fb2261279879e90a85ab9e2f41e656ce9b3b5da6cfe2102f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/884.jpg)
+![](https://i.ormos.uk/1a/e3/1ae3de22439c7d84681ba2663ff02ba52a7e6630d8b460d2e3caaae5d67085b3.jpg)
 
 2 人のドラフトは始まりこそ堂山《 Mystic Zealot / 秘教の盲信者 》Olivier が《 Scrivener / 公証人 》と共に WU を選択する流れだったが結果は対照的だった。  
  上下共に RG を選択し WU の有効カードがおいしく流れてくる位置取りとなった堂山と違い Olivier は上下共に色が被ってしまった苦しい展開、結果しっかりとした WU が組めた堂山対してカードが足りずに 4 色というハンデ背負ってしまった Olivier 。  
@@ -52,7 +52,7 @@ render_recovery: []
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/883.jpg)
+![](https://i.ormos.uk/99/e8/99e80d251ceb8958c697e4c295afcdb99e5f06da42501d3acd6b47b1e7446bb7.jpg)
 
 堂山先手ランドはあるのだが島ばかり、手札は真っ白!苦い顔しながらもスタート。  
  対する Olivier は順調な滑り出し 2 ターン目に《 Mystic Visionary / 秘教の幻想家 》を出す。  
@@ -68,7 +68,7 @@ Olivier 1 - 0 堂山
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/885.jpg)
+![](https://i.ormos.uk/cb/ae/cbaea12f05107e4165fddb5c2fb0795e8da2f0b42d0a56e9f13d5ce24d4909f8.jpg)
 
 後手 Olivier はマリガンを宣言、やはり 4 色は辛いのか。  
  堂山は《 Mystic Visionary / 秘教の幻想家 》を出し攻めたい所なのだが、《 Beloved Chaplain / 敬愛される司祭 》が出てしまい何もできなくなる。  

@@ -284,7 +284,7 @@ Souza later explained that he had originally planned to avoid White, since after
 
 He followed up with a [Master of Arms](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Arms) in a fairly empty pack, reasoning that, since [Master of Arms](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Arms) was very, very good, it was possible Red was wide open to his right. It also let him hedge a little bit if he opened something like a [Krenko, Mob Boss](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%2C+Mob+Boss) in the second pack.
 
-![Master of Arms](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Arms)
+![Master of Arms](https://i.ormos.uk/67/b5/67b568318ee4ea31b8ac8cb999890dcbe4c20fb258f72c3198bee88d421fb958.jpg)
 
 He didn't end up getting much more Red after that, but it did cause him to consider a [Mogg Flunkies](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Flunkies) over [Crusader of Odric](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusader+of+Odric). But when he figured that Flunkies is terrible with Exalted, he passed on it for the White beater, a card he said was very good for him in sealed.
 

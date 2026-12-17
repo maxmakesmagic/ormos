@@ -44,7 +44,7 @@ archive_source:
   sha256: 12d3035d204c5d4b1feb0a372b4fb661116b1acf8a11ba117c177cb4052e7f2c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm4_1.jpg)
+![](https://i.ormos.uk/0c/a5/0ca53798e1aacecb3b7d30aa0a60eb1ad09784ef2951f97c0eb2fea5256dfe40.jpg)
 
 ### Game 1
 
@@ -78,7 +78,7 @@ Following the pattern of the first game, Olivier again made a Vulshok Morningsta
 
 His turn spent, Wenzel passed and Olivier immediately sent in his team. Wenzel blocked the [Solemn Simulacrum](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), but didn't have enough mana to use the [Soldier Replica](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+Replica)'s Ability, and dropped to 7 from the Den-Guard and Spy. Olivier followed up with a [Quicksilver Behemoth](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Behemoth), which solicited an unhappy grunt from Wensel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm4_2.jpg)
+![](https://i.ormos.uk/55/07/5507c690e71f6738c6fdd77df1ddc841855d1a55298e298fb6f8e5a12972f7c4.jpg)
 
 The Hybrid dropped Olivier to six, and Wenzel played out a lowly [Leaden Myr](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr), this time leaving 1W open for his Solider Replica's ability, Olivier thought some, and untapped. His strong four-card grip included an [Arrest](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) which swiftly made it's way onto the [Soldier Replica](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+Replica). Wenzel looked on glumly as again Olivier's entire team came crashing in. Wenzel was forced to chump the Bohemoth with his Myr. Olivier passed and Wenzel untapped and drew only to find another Myr, this one Copper, to join the redundant [Razor Golem](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem) and [Darksteel Gargoyle](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Gargoyle) in his hand. Out of options, Wenzel extended the hand.
 

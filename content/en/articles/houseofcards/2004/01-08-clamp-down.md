@@ -104,7 +104,7 @@ As you can see, jacking into a creature's medulla oblongata makes the creature m
 
 ### What is Skullclamp good with? Yotian Soldier.
 
-![Yotian Soldier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yotian+Soldier)
+![Yotian Soldier](https://i.ormos.uk/11/c2/11c2e338830066fcf82bdc542a4b5c7e8a911879ae1288131b1b36074fcdce7a.jpg)
 
 On its own, a [Yotian Soldier](https://web.archive.org/web/20040108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) can plink away for some damage sometimes while holding off a small attacker. Put the Clamp on it and it becomes a nearly unblockable 2/3 guy that will also deter an army from attacking. I've played **Magic** before, so I know that your opponent does not want to give you two cards. A Clamped [Yotian Soldier](https://web.archive.org/web/20040108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) is a mini [Browbeat](https://web.archive.org/web/20040108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Browbeat)-on-a-stick: When you send it in, your opponent has to choose whether to take damage or give you cards. Either way, you're happy! Even if the Soldier is taken down, the cards you get in return probably contain another creature to Clamp up. On defense, a Clamped 2/3 will probably off a 6/6 for quite some time. These situations are fun because every move your opponent makes is wrong.
 
@@ -234,7 +234,7 @@ In the early going, swing with your Elves. Later on, Clamp the Elves until you f
 
 With one Skullclamp, this critter is a 3/1 that, when destroyed, gains you three cards. With two Skullclamps, you can Clamp it to death to draw five cards! But come on, how likely is that? To draw half your Skullclamps, you'd have to be playing with some sort of card-drawing... hmmmmm...
 
-### ![Wizard Replica](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wizard+Replica)
+### ![Wizard Replica](https://i.ormos.uk/de/74/de74de1cffd26288bc2d9c82e30a3a34fa02899b79f9145ea95250a998bb82fb.jpg)
 
 What is Skullclamp good with? Wizard Replica.
 

@@ -413,7 +413,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/qf1_mihara_reuss.jpg"><br><i>2006 World Champion Makihito Mihara impassively faces off against level 4 pro Jan Reuss of Germany.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1d/d7/1dd7ff5d193733431046d36c2c5c6c855947a6324fb686938b9f5fe2f6e63148.jpg"><br><i>2006 World Champion Makihito Mihara impassively faces off against level 4 pro Jan Reuss of Germany.</i></td></tr></tbody></table>
 
 Ruess got out of the gates quickly, looking to put Mihara on the defensive as fast as possible. His Cursecatcher managed to attack for one, but his turn-three Silvergill Adept never got online. Mihara's second-turn Mutavault kept the Merfolk at bay. Ruess had a Reejerey in his hand and didn't want to frivolously throw his men away if he would be able to force much worse trades in turns to come. Mihara's third turn brought him a Bonded Fetch, which would help him improve his card quality as well as preparing his graveyard for a potential Reveillark.
 
@@ -437,7 +437,7 @@ Jan Ruess 1, Makihito Mihara 1
 
 ### Game 3
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/qf1_mihara.jpg"><br><i>Mihara makes the magic happen.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c6/c7/c6c76f4e595e4429b08d02aec593f7821bad8b9621d83b80a2852cd1a05b20a9.jpg"><br><i>Mihara makes the magic happen.</i></td></tr></tbody></table>
 
 Ruess mulled for a minute before deciding to keep his starting seven. Mihara started building his mana early with a turn-two Mind Stone. It didn't stick around for long, though, as he was forced to sacrifice it on the following turn in an attempt to find a third land. His deck wasn't up for cooperating, though, and he had to ship the turn back to Ruess.
 
@@ -461,7 +461,7 @@ This match had essentially become a best of three series. Two games lost to extr
 
 ### Game 5
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/qf1_reuss.jpg"><br><i>Reuss catches all the curses he can.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/25/69/25698134c0769686ef00a12ecc6d89be15966f02c63dc598888da1daab725920.jpg"><br><i>Reuss catches all the curses he can.</i></td></tr></tbody></table>
 
 Ruess started out with his Game 2 all-star: Cursecatcher. When he followed that up with a second copy and a Tideshaper Mystic, he seemed poised for a little Reejerey action. Mihara played his second land and passed the turn back to Ruess with Rune Snag mana available. Not wanting to get Snagged (and wanting to maintain *his* ability to counter something), Ruess just attacked and returned the turn to Mihara. Mihara drew his card and then studied his hand for a solid minute. Eventually, he decided it was worth running his Bonded Fetch into a potential counterspell. Ruess chose not to counter the Fetch, which would provide Mihara both a way to improve his card quality and a blocker for Ruess's men. Mihara let out a little sigh of relief as the Fetch hit the table. He knew that it was going to slowly allow him to start making up some ground.
 

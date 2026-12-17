@@ -44,7 +44,7 @@ archive_source:
   sha256: 229aa7896888e9795dd2287e4abdf77df7d5989655b62d99079ff129c87228f1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a857.jpg)
+![](https://i.ormos.uk/14/c0/14c0e6bc1ab86afc5092ce0cc063c9ac91ddb9c753f9948fa52718a5eb8e9da2.jpg)
 
 During the lunch break just before this round the two players had already played some games against each other, so it was a little anti-climatic that they would have to play each other for real this time. Tom played a blue-green madness deck with some late game through cards like Bearscape and Upheaval. This deck was originally built by a group of players for the Dutch Nationals, but it didn't really shine there because of a less than stellar match-up against decks like Psychatog and Kibler's red-blue-green. Frank played red-green like most of the Dutch players here. His only tech is two main deck Meteor Storm, otherwise it's a pretty standard version. Everybody knows Tom for his consistent finishes at Worlds and various other high level tournaments. Frank Karsten is a little less known even though he came ninth at Euros in 2000 and made several Grand Prix Top 8s. 
 
@@ -79,7 +79,7 @@ Both players sideboarded as many "dikzakken" ("fatties" for those of you who don
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a864.jpg)
+![](https://i.ormos.uk/26/f4/26f443c5da13984551aa5ec147c0580470b4b9ad6a42f480096b44c94fdafad5.jpg)
 
 Frank had to mulligan again and kept a prety mediocre hand but did manage to play consecutive Mongrels and a Call of the Herd, but stalling on three lands. In the mean time Tom started pretty ideal with a turn 2 Mongrel and a turn 3 Arrogant Wurm which kept Franks forces at bay. 
 

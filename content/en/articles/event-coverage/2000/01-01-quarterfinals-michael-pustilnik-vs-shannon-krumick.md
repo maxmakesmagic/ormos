@@ -46,7 +46,7 @@ render_recovery: []
 ---
 This quarterfinal matchup pits Pro Tour Champion Mike Pustilnik (#6 after Swiss) against local hero Shannon Krumick (#3). "Dr. P", as he is often called on the Pro Tour, is playing a Green/Black deck popularized by Sol Malka at Pro Tour New Orleans as well as last season's World Championships. The deck has been enjoying a real rise in popularity in the last couple weeks, and seems to do an excellent job of straddling an environment which sports such an incredible diversity of deck styles. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/166QFkrumick.jpg)
+![](https://i.ormos.uk/d4/ff/d4ff4712afe4c7f87061f3349f948b3abe18a8e310bb4d11c32a2d0455dbb242.jpg)
 
 Krumick is running the latest incarnation of the popular "PT Junk" archetype. This deck is Green/Black/White, and boasts an excellent creature array (including Call of the Herd, Boas, Lynx, Mongers) backed up by Swords, Gerrard's Verdict, Deed, and Tithe.
 
@@ -54,7 +54,7 @@ Though the players have not played each other this weekend, Pustilnik lost in Ro
 
 Pustilnik won the roll and, after some deliberating, decided to draw first. The extra card paid off when he was forced to mulligan his initial hand, which had no green mana. His second hand was far better, and saw a turn 3 Yavimaya Elder, a card that can really make a difference in this battle of resource exhaustion. Krumick missed his 3rd land drop, and Pustilnik furthered the problem by playing and using a Dust Bowl to bring his opponent's mana base down to just a Treetop Village, which soon found itself in the graveyard as well. A second Village came down next turn for Krumick, but that too fell to Pustilnik's Dustbowl, which was amply supplied with fodder lands via the sacrifice of his Elder. Krumick managed to get out of the immediate situation by playing a Scrubland and Tithing in response to the Dustbowl, and then playing a Wasteland next turn to take it out, but the difference in development between the two sides was dramatic: Pustilnik had 4 lands (including 2 Treetop Villages) and a Weaver to Krumick's one land. On the next turn a Phyrexian Plaguelord joined the party on Pustilnik's side of the table, and Krumick conceded after his next turn, unable to halt the avalanche of damage aimed at his face. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/168QFPustilnik.jpg)
+![](https://i.ormos.uk/ad/61/ad61cf388e7b0056f2b941b309d7baa6e2bbf144a631eaae00d1d9833a2046a3.jpg)
 
 Game 2 opened with a Duress on Krumick, who also chose to draw first, revealing 3 land, Tithe, Lynx, Verdict, and River Boa. Unfortunately for Krumick, none of the lands were white-producing, so the hand looked to be fairly mediocre. However, he was able to get the white land he needed turn 1, allowing him to play out his Lynx and then Tithe for two lands on his third turn. Free land was the order of the day on both sides though, as Pustilnik played out an Elder, which was able to sacrifice for a card and two much needed land. With a Feeder and Bird against Lynx, Village and Boa, Pustilnik was lagging in the life race, but his hand of three Spiritmongers looked it might be able to buy him the time he needed. 
 

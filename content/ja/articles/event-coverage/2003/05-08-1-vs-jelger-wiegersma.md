@@ -64,7 +64,7 @@ GP 京都を優勝で飾った浅原と、見事オランダ選手権を準優�
 これによって浅原のライフが 13 。  
  Wiegerasma はノーガードとなるも、次なる浅原の攻撃も《締めつける綱》でもう一度回避。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a971.jpg)*GP Kyoto Champion Akira Asahara*そして、次ターン。  
+![](https://i.ormos.uk/67/f5/67f53bb65b544c6892e4d6f087c325c591e095c816b737f9963046eccc2b162e.jpg)*GP Kyoto Champion Akira Asahara*そして、次ターン。  
  Wiegerasma は手札からぽろっと《刃の翼ロリックス/[Rorix Bladewing](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing)》を落とし、7 + 6 点できっちり浅原のライフを削りきってみせたのだ！
 
 一瞬の逆転劇に、浅原の顔に冷や汗が流れる。

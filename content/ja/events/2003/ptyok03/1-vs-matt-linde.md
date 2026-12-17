@@ -150,7 +150,7 @@ render_recovery:
 
 **Game 2**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a966.jpg"><br><i>Round 1 Feature Match</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/43/21/43218a2a454b502f257066e08ae7172545fe1bdbff69aeeee6675b814e8adfc7.jpg"><br><i>Round 1 Feature Match</i></td></tr></tbody></table>
 
 後手のLindeは1マリガンで開始。藤田は2ターン目《卑劣なアヌーリッド/Wretched Anurid》を出すが3ターン目にクリーチャーを出せず4ターン目に《岩石樹の発動者/Stonewood Invoker》、5ターン目《切り刻まれた軍勢/Severed Legion》とかみあわないスタート。
 
@@ -160,7 +160,7 @@ render_recovery:
 
 《岩石樹の発動者/Stonewood Invoker》を失うも、戦闘後に《有毒グール/Noxious Ghoul》をプレイしてこれを除去する。...が Linde も《ダールのとげ刺し/Daru Stinger》を増幅２で召喚（3/3）し、戦線の崩壊を食い止めにかかる。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a965.jpg"><br><i>Matt Linde</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4d/a1/4da147414a249f16917289bd852a309c492baba673d83e4217ab40b25a456c73.jpg"><br><i>Matt Linde</i></td></tr></tbody></table>
 
 藤田のライフは最初に出した《卑劣なアヌーリッド/Wretched Anurid》により減少しているため、《超大なベイロス/Enormous Baloth》を展開して一気に勝負をつけようとするが...Linde は《疾風衣の侵略者/Gustcloak Harrier》で空から殴りながら、地上に《鉄拳の破壊者/Ironfist Crusher》を追加する。
 

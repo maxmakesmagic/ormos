@@ -65,7 +65,7 @@ Katsuhiro reached four mana and dropped [Possessed Centaur](https://web.archive.
 
 He did his best to stop Mori´s monsters but with Seton´s Desire now pumping the remaining squirrel things were looking very grim for the Dutch. A timely [Aether Burst](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst) turned a gang block into a disaster. In a few turns the Dutch was out of creatures and the game was over.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a869.jpg)
+![](https://i.ormos.uk/5c/e4/5ce4351a1a96201e0a9fdd4e5669c674fde21c8968a62f360c79791d1dd0c9f0.jpg)
 
 It was that fast. The round had only started four minutes ago and they were already reaching for the sideboards. 
 
@@ -79,7 +79,7 @@ The Aristocrat got ganged by [Skywing Aven](https://web.archive.org/web/20020503
 
 Flooded in lands Katsuhiro flashbacked Analysis before playing Squirrel´s Nest and Chatter of Squirrels. Boeken couldn´t sneak through on the ground so he played a [Gravedigger](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) preparing for the long battle.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a870.jpg)
+![](https://i.ormos.uk/d5/c0/d5c08ae094a61f8bb1fa3881a4de003561ea7c6dfe856958a0200f6e5b847ae8.jpg)
 
 The hyperactive Japanese watched as Noah Boeken dropped creature after creature taking to the skies with [Skywing Aven](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven) and hoping to hold back the incoming flood of tokens.
 

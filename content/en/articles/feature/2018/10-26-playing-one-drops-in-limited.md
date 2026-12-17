@@ -166,7 +166,7 @@ Something like [Typhoid Rats](https://web.archive.org/web/20181026000000/https:/
 
 And then, of course, there is [Llanowar Elves](https://web.archive.org/web/20181026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)](https://web.archive.org/web/20181026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
+[![](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)](https://web.archive.org/web/20181026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
 
 On turn one, this card is just so impactful: it puts you ahead a mana on your opponent, meaning you can be a step ahead for the rest of the game. It adds late game utility by being relevant for the whole game. And while, yes, it's a weak topdeck late in the game, it's tremendous strength early on is worth the risk of drawing it late—which is really all you can ask for in a one-drop. There are very few one-mana plays that are stellar on turn ten, so often the question is, "How strong is this in the first few turns?"
 

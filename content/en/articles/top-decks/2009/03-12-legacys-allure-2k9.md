@@ -185,7 +185,7 @@ The thing that makes a deck like this viable is the land mix. [Tundra](https://w
 
 In Extended, the peers are [Hallowed Fountain](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain) or [Temple Garden](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden) ... and we have a deck archetype that plays every single color and routinely gets five different basic land types into play. But the cost is great. We joke about Zoo-style decks "starting on 14," which can be lethal in a fast-damage format like Extended (at least sometimes). But in Legacy, there is very little life downside beyond breaking the *Onslaught* dual lands for a mere one life. In fact, the presence of [Brainstorm](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and [Ponder](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) (and [Counterbalance](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) in other decks) makes things infinitely more interesting, not at all prohibitive.
 
-<table><tbody><tr><td><div><div><img alt="Brainstorm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Brainstorm"></div></div></td>&#10;					<td><div><div><img alt="Ponder" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ponder"></div></div></td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Brainstorm" src="https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg"></div></div></td>&#10;					<td><div><div><img alt="Ponder" src="https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg"></div></div></td>&#10;				</tr></tbody></table>
 
   
 
@@ -195,7 +195,7 @@ This Legacy land flexibility makes so many different things possible. We have no
 
 The same format gives players the opportunity to play all-in attack decks, offensively overloaded discard decks, lightning-quick combination decks, and of course the darling of the format, [Counterbalance](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) + [Sensei's Divining Top](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) decks of every spot and stripe.
 
-<table><tbody><tr><td><div><div><img alt="Counterbalance" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Counterbalance"></div></div></td>&#10;					<td><div><div><img alt="Sensei's Divining Top" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sensei%27s+Divining+Top"></div></div></td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Counterbalance" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Counterbalance"></div></div></td>&#10;					<td><div><div><img alt="Sensei's Divining Top" src="https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg"></div></div></td>&#10;				</tr></tbody></table>
 
   
 
@@ -277,7 +277,7 @@ The lands in this deck tend to "do something" beyond just tapping for mana. [Bar
 
 And it has a basically inexorable card-drawing engine in Life from the Loam.
 
-![Life from the Loam](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)
+![Life from the Loam](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)
 
 [Life from the Loam](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) works here much as it does in Extended decks, *Onslaught* duals like [Wooded Foothills](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills) plus *Onslaught* cycling cards like [Tranquil Thicket](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquil+Thicket), and it's doubly effective here due to the ability to play more lands while drawing lands and sometimes spells. Typically playing [Gamble](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gamble)—especially for a key card like [Life from the Loam](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)—is a gamble ... but since your hand will be mostly lands (which can be recouped with [Life from the Loam](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) if you are forced to discard it) or [Life from the Loam](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) itself (which doesn't care if it is in the graveyard) there is little down side.
 
@@ -699,7 +699,7 @@ By now we all know the synergies.
 
 The cool feature of this deck is that [Trygon Predator](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon+Predator). [Trygon Predator](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon+Predator) is a three-mana spell, and therefore not automatically so easy to counter with [Counterbalance](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance). Once it is in play, Nassif would have a recurring source of [Counterbalance](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) or [Umezawa's Jitte](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) suppression.
 
-![Trygon Predator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trygon+Predator)
+![Trygon Predator](https://i.ormos.uk/6f/5a/6f5a6036a4ed25bd235eb553a6bb0f00e19b4a33ab62000631a0dfd1ac4f1edf.jpg)
 
 And as for the 15 one-ofs in the sideboard? I have nothing to say about those beyond the jaw dropping admiration you already had yourself.
 
@@ -924,7 +924,7 @@ A modern update to a Legacy favorite. Great guys. Great manipulation. Counterspe
 
 Cool here is the ability to use your own [Blood Moon](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon). Sure, it's bonzer to play a first turn something awesome with your [City of Traitors](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors) ... What's even cooler is following up with a [Blood Moon](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) so that when you play your next land your City doesn't die.
 
-<table><tbody><tr><td><div><div><img alt="Blood Moon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blood+Moon"></div></div></td>&#10;					<td><div><div><img alt="City of Traitors" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=City+of+Traitors"></div></div></td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Blood Moon" src="https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg"></div></div></td>&#10;					<td><div><div><img alt="City of Traitors" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=City+of+Traitors"></div></div></td>&#10;				</tr></tbody></table>
 
   
 
@@ -1006,7 +1006,7 @@ He beat almost every kind of deck over the course of the day, up until his night
 
 Josh's deck features a number of cards that should be staple in a Faeries-style deck if you want to be successful at this stage of the PTQ season. First of all there are lots of [Riptide Laboratory](https://web.archive.org/web/20090312000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Riptide%2BLaboratory) in this deck; I actually think that four copies is probably right due to being so important in the mirror match. In particular, [Riptide Laboratory](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Laboratory) can suppress the effectiveness of [Sower of Temptation](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation), which can potentially produce large swings in board position (imagine the nightmare of having *Teferi* wiggle over to the other side). Previously we thought of Storm as being a difficult deck for Faeries to beat, but between 4 [Thoughtseize](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and 4 [Vendilion Clique](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique), that kind of a combo deck is pretty manageable. The Edison PTQ was a week where we predicted heavy Affinity activity, which explains Josh's many [Hurkyl's Recall](https://web.archive.org/web/20090312000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hurkyl%2527s%2BRecall) in the side. I don't know that he would repeat those given the lower Affinity tenor of recent Top 8s.
 
-<table><tbody><tr><td><div><div><img alt="Teferi, Mage of Zhalfir" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Teferi%2C+Mage+of+Zhalfir"></div></div></td>&#10;					<td><div><div><img alt="Riptide Laboratory" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Riptide+Laboratory"></div></div></td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Teferi, Mage of Zhalfir" src="https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg"></div></div></td>&#10;					<td><div><div><img alt="Riptide Laboratory" src="https://i.ormos.uk/f0/f8/f0f859424b391e7200e6468b446666b68c67390c7bc598460b8870c2aefe4c9f.jpg"></div></div></td>&#10;				</tr></tbody></table>
 
   
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: b276aba9ca18c3d640452d71a5c87b649470de242bfdf60bd25969550ca778a7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm9_1.jpg)
+![](https://i.ormos.uk/33/06/3306e235233f3e68f5875a2dd29fde53031c03efd04ba539a138dc59189e7f6c.jpg)
 
 So here we are, the deciding round. The winner gets six rounds and two drafts tomorrow but the loser gets the bitter taste of falling on the last possible hurdle. With such a large player field, cutting down to sixty-four contenders is very, very tough. Still, it's not surprising to find one of the few players who has won a GP, PT and Masters playing for the right to come back tomorrow.
 
@@ -52,7 +52,7 @@ Across the table sits Frank Karsten. He's Dutch. That means he is a good Magic p
 
 ### Game 1
 
-![Gold Myr](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gold+Myr)
+![Gold Myr](https://i.ormos.uk/4b/1e/4b1e468ad4bf874426ef1c47e5b4159419b26275b24eb7e662e552bdab78684c.jpg)
 
 Things got off to a junky start, with no one seizing the game right away. Pustilnik played [Serum Tank](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Tank), [Sun Droplet](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet) and [Gold Myr](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) while Karsten played [Krark-Clan Grunt](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Grunt) and [Granite Shard](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granite+Shard). Gabriel Nassif leaned over the barrier to warn them Pustilnik had missed something on Serum Tank.
 
@@ -93,7 +93,7 @@ On and on Karsten thought about the situation. Either Pustilnik had made a mista
 
 Karsten: "You must have a cunning plan."
 
-![Myr Enforcer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Enforcer)
+![Myr Enforcer](https://i.ormos.uk/c4/c5/c4c58b328465826a40a5d9664ce8642332788a1b4da57758a6cf3df8a2215759.jpg)
 
 Finally he decided to play it. He Domineered the Myr Enforcer. Pustilnik untapped, got his Gauntlets back and played a second one. The huge Steelshaper stepped into the Red Zone. At fourteen Karsten could afford to take one hit (ten damage) and strike back for the win. Unless Pustilnik had a way to deal four damage - something like Shrapnel Blast.
 

@@ -84,7 +84,7 @@ render_recovery:
   - Sudden Strength
   occurrences: 25
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a985.jpg)
+![](https://i.ormos.uk/93/b8/93b8e3c906fb477e66e77820856e630ba9f438404293dead5650661efbacf586.jpg)
 
 Eivind Nitter was an obvious pick for the first draft report. Not only is he the current European Champion and the winner of the last Booster Draft Pro Tour but this weekend he is facing his worst handicap. A huge handicap in fact. For someone who enjoys the finer things of life as much as Nitter, Amsterdam is surely the apex of temptation.
 

@@ -175,9 +175,9 @@ Thanks again to Christian Goldie for letting me share his Ten Commander Commandm
 
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131124000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131124000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20])
 
@@ -185,7 +185,7 @@ Thanks again to Christian Goldie for letting me share his Ten Commander Commandm
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Bruce Richard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_brucerichard.jpg)**Bruce Richard**  
+![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  
 [Email Bruce](https://web.archive.org/web/20131124000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Bruce%20Richard%1Aamp;amp;headline=[Ten%20Commander%20Commandments] "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131124000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Bruce%20Richard)  
   

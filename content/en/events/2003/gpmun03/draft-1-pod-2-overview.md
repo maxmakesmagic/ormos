@@ -149,7 +149,7 @@ For Gabriel, however, the final part of the draft wasn't nice to him. Gabriel dr
 
 ### Draft Decks and Predictions
 
-![](http://www.wizards.com/sideboard/images/gpmun03/d1_pod2_2.jpg)
+![](https://i.ormos.uk/1e/5e/1e5ee2c9f9586de8194b67c23c709be427f5df825302b51c8ec479023f52b2a0.jpg)
 
 Antoine Ruel: We've seen much better black red decks in *Mirrodin*, but everyone also saw much worse. His deck has the traditional formula of some not very expensive guys that attack while the removal clears the way. He has 2 Irradiates, 1 Pyrite Spellbomb and 1 Granite Shards. Antoine still thinks the Shatter was a good pick despite being cut of red, because in his opinion, Shatter was the best card in the pack, and he was always going to play it, even as a splash.
 

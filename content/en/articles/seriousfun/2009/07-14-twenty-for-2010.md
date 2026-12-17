@@ -95,7 +95,7 @@ Despite the new cards, ***Magic** 2010* is a core set, and nearly half the set i
 
 **1\. [Lightning Bolt](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
   
 
@@ -117,7 +117,7 @@ Speaking of single untapped lands being menacing, in this day and age, a [Forest
 
 **3\. [Darksteel Colossus](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Colossus)](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus)
+[![](https://i.ormos.uk/cc/35/cc3585d34d350e81ddd6aa0827080bc872927beb9b1e4fb7d7ffbde16ca34b1a.jpg)](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus)
 
   
 
@@ -125,7 +125,7 @@ Hoo boy! One of *the* iconic multiplayer creatures makes its triumphant, twenty-
 
 **4\. [Whispersilk Cloak](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whispersilk+Cloak)](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak)
+[![](https://i.ormos.uk/29/f0/29f020717d27cb5100feee9c2576da66f4218efd3b200b6846adf869eaebd887.jpg)](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak)
 
   
 
@@ -133,15 +133,15 @@ Yes, really! I know it was just in *Tenth Edition* and isn't quite on a level wi
 
 **5\. [White Knight](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) amp; [Black Knight](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight)**
 
-![](http://wizards.com//mtg/images/daily/sf/sf47_knights.jpg)  
+![](https://i.ormos.uk/1c/45/1c4548690b99fb552961a490d3736c525b686b7312e8fda0ff143ea29bce3fdd.jpg)  
 
 Whoa! There are two guys I did not expect to see facing each other again. They are just really solid creatures, nothing too fancy. They are, however, Knight creatures, and that makes them subject to a small but relatively powerful set of Knight tribal effects. In white, the big one is [Kinsbaile Cavalier](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Cavalier); in black, it's [Haakon, Stromgald Scourge](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haakon%2C+Stromgald+Scourge). I could even try to support both in the same deck, but more likely there would be a white Knight deck and a black Knight deck. And [Stillmoon Cavalier](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stillmoon+Cavalier) would be in both of them.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=White+Knight"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Black+Knight"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=White+Knight"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight"><img alt="" src="https://i.ormos.uk/17/50/1750195d76eaa87841be199286c7878621ae46a86eb8e968a24e9839ed8a3a4e.jpg"></a></div></div></td></tr></tbody></table>
 
 **6\. [Bogardan Hellkite](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bogardan+Hellkite)](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)
+[![](https://i.ormos.uk/e9/ce/e9cea74bdd84f190830bb2b227d8a979ae7ce4c401bb0018540d82d96fbfb995.jpg)](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)
 
   
 
@@ -149,7 +149,7 @@ Out in Extended, there could still be [Dragonstorm](https://web.archive.org/web/
 
 **7\. [Fireball](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)
+[![](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)
 
   
 
@@ -159,7 +159,7 @@ This is another one that hasn't been out too long, but somehow it feels incredib
 
 Yes, [Siege-Gang Commander](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) was in *Tenth Edition*. No, I don't have any special love for it, although historically it has been very, very good. I just want to stress that with the [rules changes](https://web.archive.org/web/20090714000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/42a) meaning that you can no longer sacrifice your Goblins with damage on the stack and have them still deal combat damage, this card is ... still very, very good. And now there's [Goblin Chieftain](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chieftain), a Goblin lord that gets along with [Siege-Gang Commander](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) and its tokens better than [Goblin King](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King) ever did. Twelve hasty power of Goblins for ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg), and explosive potential besides? Sounds good to me.
 
-![](http://wizards.com//mtg/images/daily/sf/sf47_siegeAndFriends.jpg)  
+![](https://i.ormos.uk/21/6c/216ce1598aede45aa1c3e83ca069211c38e430bfc1f656e0bb1f93b8c75e2c31.jpg)  
 
 **9\. [Time Warp](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp)**
 
@@ -169,7 +169,7 @@ Yes, [Siege-Gang Commander](https://web.archive.org/web/20090714000000/https://g
 
 Taking extra turns is boring if you do it too much, but every once in a while, even just one extra turn can do some amazing things. Since [Time Walk](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) does not appear on most people's list of options, this is pretty much the next best thing. And the new art is awesome, too.
 
-![](http://wizards.com//mtg/images/daily/sf/sf47_timeWarpSplash.jpg)  
+![](https://i.ormos.uk/02/3b/023bb16a4aa352bcbbb43bc646b0f58eefa95d253b9ecc8443748564c380b66c.jpg)  
 
 **10\. [Stone Giant](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Giant)**
 
@@ -179,11 +179,11 @@ Taking extra turns is boring if you do it too much, but every once in a while, e
 
 I probably won't put [Stone Giant](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Giant) in deck (although I might). I love it anyway, and I'm glad to see it back; it's one of those cards that made early **Magic** so flavorful and enticing. That weird "toughness less than [Stone Giant](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Giant)'s power" rule is junky-looking, but it's also what sells the flavor—this Giant is throwing your poor hapless creature at the opponent. Before [Brion Stoutarm](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm), before [Lowland Oaf](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lowland+Oaf), before [Fling](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) ... there was [Stone Giant](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Giant).
 
-![](http://wizards.com//mtg/images/daily/sf/sf47_3Cards1.jpg)  
+![](https://i.ormos.uk/7a/34/7a34a3e3b7f2e1513bfcb08e7d263006e217b14ec0c69e9ff8a9bdc6d9a7cf21.jpg)  
 
 And now that I'm reading it again, since it's based on toughness, you can fling about [Ball Lightning](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning) (or [Thunderblust](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderblust)) with no problem. Bam!
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ball+Lightning"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderblust"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thunderblust"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning"><img alt="" src="https://i.ormos.uk/6f/36/6f368c542dab242a49ebb6f6cd35ab0a911284a9a51f901662c4eb82793038e8.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderblust"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thunderblust"></a></div></div></td></tr></tbody></table>
 
 New Friends
 
@@ -195,7 +195,7 @@ For the first time since the first time, a **Magic** core set has new cards. Wel
 
 Let's start simple. [Rise from the Grave](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) can pluck the best dead creature from any graveyard, not just your own, and that's a lot more exciting when there are five or six graveyards than it is where there are only two. But what really makes this shine in my eyes over something like [Beacon of Unrest](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Unrest) (besides the slightly friendlier mana cost) is that wacky, flav-o-riffic clause that turns the creature you bring back into a black Zombie in addition to whatever else it was.
 
-![](http://wizards.com//mtg/images/daily/sf/sf47_riseShivanRise.jpg)  
+![](https://i.ormos.uk/4c/2d/4c2ddf9178952c019eaa92a41321a0b104aad59a07ed4d939bce44990cbe33dd.jpg)  
 
 The color element might be relevant, especially in a mono-black deck, thanks to cards like [Ascendant Evincar](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascendant+Evincar). But it's this Zombie thing that really intrigues me. In a dedicated Zombie deck, I would aim to never use this on my own creatures—I want *your* creature to stir in its grave and rise to fight for me as an unholy Zombie Dragon (or Zombie Giant or whatever), with all the tribal benefits I can pile on it. It's fighting for our side now.
 
@@ -211,11 +211,11 @@ Meanwhile, the rest of us will probably want some [Great Sable Stag](https://web
 
 **3\. The Duals ([Glacial Fortress](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Fortress), [Drowned Catacomb](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowned+Catacomb), [Dragonskull Summit](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonskull+Summit), [Rootbound Crag](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootbound+Crag), and [Sunpetal Grove](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunpetal+Grove))**
 
-![](http://wizards.com//mtg/images/daily/sf/sf47_fiveCards.jpg)  
+![](https://i.ormos.uk/3c/08/3c08a313b04b66c6c5c74f5d8e684148f2697f5f4377b51a01ca75475f224bf5.jpg)  
 
 You've probably heard the spiel about how dual lands are good and you should get them, so I'll spare you. What I like about these duals is that they fit best in two-color decks with lots of basic lands, rather than five-color tossed-salad mana bases—in other words, they work well in the kinds of decks I tend to make. The fact that they don't cause life loss certainly helps in multiplayer, where a low life total is blood in the water. They also play very friendly with the *Ravnica* "shocklands" if you're playing with older cards.
 
-![](http://wizards.com//mtg/images/daily/sf/sf47_shockLands.jpg)  
+![](https://i.ormos.uk/0a/e0/0ae04a3d3318c51491199bd6fa81ed2872274e3a40b2f99804c5f61b6574efc3.jpg)  
 
 **4\. [Vampire Nocturnus](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nocturnus)**
 
@@ -257,7 +257,7 @@ I have to give huge props to [Indestructibility](https://web.archive.org/web/200
 
 ***Magic** 2010* contains a small Soldier subtheme that can combine well with Soldier helpers from the past—or Soldier generators, for that matter. I especially like the way [Catapult Squad](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Squad) and [Catapult Master](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Master) go with vigilance. As for Soldier generators ... [Captain of the Watch](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+of+the+Watch) would be a pretty crazy play the turn after [Martial Coup](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martial+Coup) for 5 or greater, wouldn't it? [Rise of the Hobgoblins](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+of+the+Hobgoblins) is another fine source of Soldiers ... even if they are Goblins.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Squad"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Catapult+Squad"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martial+Coup"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Martial+Coup"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Squad"><img alt="" src="https://i.ormos.uk/ac/56/ac56f264a892df7f231dd1577263eb7527c48388f4a42423e2d8536e2f2c4f94.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martial+Coup"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Martial+Coup"></a></div></div></td></tr></tbody></table>
 
 **9\. [Master of the Wild Hunt](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Wild+Hunt)**
 
@@ -267,7 +267,7 @@ Wow, I love the flavor here. This guy brings a pack of wolves to the table, and 
 
 The thing is, the Master's Wolves are a little slow to arrive, so there's something to be said for having a pack pre-planted when he joins the battle. [Wolf-Skull Shaman](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolf-Skull+Shaman) and [Wren's Run Packmaster](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%27s+Run+Packmaster) cement the alliance of creature types that end in "lves" when pluralized, and [Howl of the Night Pack](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howl+of+the+Night+Pack) or [Fable of Wolf and Owl](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fable+of+Wolf+and+Owl) are higher-end options for making many Wolves. [Tolsimir Wolfblood](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood) makes one Wolf many times, giving you a 4/4 to throw at things as often as you need to. [Wren's Run Packmaster](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%27s+Run+Packmaster) has a steep price in its champion requirement, but giving all Wolves deathtouch is just totally crazy, letting even a lone Wolf take out nearly anything.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%27s+Run+Packmaster"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wren%27s+Run+Packmaster"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tolsimir+Wolfblood"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%27s+Run+Packmaster"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wren%27s+Run+Packmaster"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood"><img alt="" src="https://i.ormos.uk/82/8b/828b49fc2799d45565c97dc72df63cb7a50be7fc95aeacd9eebea45a52b83a07.jpg"></a></div></div></td></tr></tbody></table>
 
 But the biggest Wolf of them all is [Chameleon Colossus](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus), which is happy enough to grow to enormous size, step on some opposing creature, and even shrug off the damage if the creature is black. Note that it doesn't matter if your Wolf just came into play that turn; the Master is using a ![Tap](/assets/mana/tap.svg) ability, but the Wolves are just getting tapped. Also note that you can do this whenever—even when, say, the Wolves are blocking.
 
@@ -279,7 +279,7 @@ But the biggest Wolf of them all is [Chameleon Colossus](https://web.archive.org
 
 I can't figure out what to do with this card, but whatever it is, it's going to be crazy. Once upon a time, [Replenish](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish) was a much-feared card, and I have it in my Uril deck; [Open the Vaults](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults) is more expensive but also more extensive. The fact that it gets back both artifacts and enchantments could earn this a place in both my Uril deck and my Sharuum deck. The fact that it gets back everybody's artifacts and enchantments, not just mine, should make things interesting. Although now I'm having a vision of [March of the Machines](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines), [Opalescence](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opalescence), and some way of casting [Gather Specimens](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+Specimens) in the same turn ....
 
-![](http://wizards.com//mtg/images/daily/sf/sf47_3Cards3.jpg)  
+![](https://i.ormos.uk/0b/46/0b465d60b261d27e1b45692d5a7f3cab20dde589a5309bc4463dab7d3389fde9.jpg)  
 
 A Good Year
 
@@ -287,4 +287,4 @@ Oh, was that twenty already? I didn't even get to [Protean Hydra](https://web.ar
 
 That's not even my top twenty—it's just twenty cards off the top of my head that get me excited. What new cards are you looking forward to trying? What old cards are you happy to see return? And if you went to the Prerelease, do you have any good stories about those cards in action? Let me know!
 
-[![](http://wizards.com//mtg/images/daily/ads/m10_launch2.jpg)](https://web.archive.org/web/20090714000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/releases)
+[![](https://i.ormos.uk/22/af/22af3a35c76742e6f9469d12618c4ebaf4850de9fc8a93e09002e5deff78c428.jpg)](https://web.archive.org/web/20090714000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/releases)

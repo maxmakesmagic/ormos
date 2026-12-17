@@ -68,7 +68,7 @@ As I have been anticipating this showdown it got me to thinking about some of th
 
 A showdown between two enshrined Hall of Famers is coming in at number five? You have to keep in mind that while Kai Budde was already known as the German Juggernaut by the time this Standard Pro Tour rolled into the Windy City, Kamiel Cornelissen was hardly a household name at this point. This was the Dutch player's breakout performance—although he did finish one win out of the Top 8 in his Pro Tour debut during the Masques Block Constructed Pro Tour in New York—and his path to the finals was littered with the bodies of Hall of Famers Jon Finkel and Rob Dougherty before he ran afoul of Budde in the finals.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://www.wizards.com/sideboard/images%5CPTCHI00%5C646.jpg"></div>&#10;&#10;			<div><i>Kai Budde, Sheldon Menery, and Kamiel Cornelissen.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/32/c5/32c5d92eb9b586de257e3837e55425dc4e70121e770d5c682188b94196d8100a.jpg"></div>&#10;&#10;			<div><i>Kai Budde, Sheldon Menery, and Kamiel Cornelissen.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -158,7 +158,7 @@ Hall of Famer Randy Buehler got to call this match for ESPN2 and he vividly reca
 
 "Bob then won the next two games—one blow-out and one mana screw—but Jon came back with some quick 19/19 Processor tokens in Game 4. Of course this match was destined to go to Game 5, right? The final game was another good one with Bob establishing a tenuous amount of control thanks to a [Tangle Wire](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire) that tapped down Jon's [Phyrexian Colossus](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Colossus). However, some nifty brainstorming from Jon allowed him to get [Voltaic Key](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key) down and untap his Colossus without having to pay any life. Bob then tried to come up with the three blockers he needed, but Jon's own [Tangle Wire](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire) iced the game and completed the greatest run of Jon's career, making him the second ever two-time Pro Tour winner, and the first to ever win both the individual and team World Championships at the same time."
 
-<table><tbody><tr><td>&#10;			<div><img src="http://www.wizards.com/sideboard/worlds2000/images/478.jpg"></div>&#10;&#10;			<div><i>Jon Finkel, 2000 World Champion</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/0a/26/0a26ce25c6c10a5f3db3eb56c5bec1f10cb83bfeb0fa45ca93514180e3594262.jpg"></div>&#10;&#10;			<div><i>Jon Finkel, 2000 World Champion</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
   
  Make sure to tune in next Saturday for the live webcast of an unprecedented showdown between two of today's top players as they vie for the unresolved title of Player of the Year—plus there is gonna be coverage of a whole Pro Tour and Grand Prix to boot! Join us for [*Magic* Weekend Paris](/en/events/2010/paris11/magic-weekend-paris-event-information)

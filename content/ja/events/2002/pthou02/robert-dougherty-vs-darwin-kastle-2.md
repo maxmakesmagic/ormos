@@ -381,7 +381,7 @@ render_recovery:
   - Urborg Shambler
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a903.jpg)King of Extended。
+![](https://i.ormos.uk/d7/5e/d75e07793ec4454cc49b6fae0ee48c3458fbaf1a963b46ed548c8b0b64d9b40a.jpg)King of Extended。
 
 いまや世界最高峰のExtended Playtest TeamがYour Move Gamesであるということに異議を唱えるものはいない。栄光の準決勝に勝ち進んだプレイヤーは4名で、そのうちの3名までもが赤いドラゴンのエンブレムのシャツを纏っているのだから。
 
@@ -404,7 +404,7 @@ Doughertyは第1ターンをドローゴーで終え、そこにKastleは召喚�
 
 ちなみに、《新緑の魔力》というのは《魂売り/Spiritmonger》という最大の問題に直面せずにすむ限りは「The Rock」に対する最良のクリーチャーである。《破滅的な行為/Pernicious Deed》で排除するには大きすぎるキャスティング・コストだし、量産されるトークンは一点豪華主義デッキの天敵である《悪魔の布告/Diabolic Edict》をも無力化するからだ。
 
-![](http://www.wizards.com/sideboard/images/pthou02/a902.jpg)ともあれ、ここでDoughertyはノーハンドとなる。  
+![](https://i.ormos.uk/8c/2d/8c2d32ba6eea2562263f74907092dea034987df75ad47255a98174bc8508c9d3.jpg)ともあれ、ここでDoughertyはノーハンドとなる。  
  そう、お互いがそのTop Deckの能力を競うこととなるのだ。
 
 そして、Kastleは展開した《エルフ》でささやかなビートダウンを展開だけだったのだが、一方でDoughertyは《共生のワーム/Symbiotic Wurm》を《納墓》で墓地へ埋め込み･･･そして、直後に《再活性》をTop Deckしたのだ!
@@ -439,7 +439,7 @@ Kastleもなんとか《魂売り/Spiritmonger》を展開して状況打開を�
 
 Doughertyがこの《ワーム》をリアニメイトした次のターンのKastleの行動は、《陰謀団式療法/Cabal Therapy》で《納墓/Entomb》を捨てさせて《極楽鳥/Birds of Paradise》を召喚。
 
-![](http://www.wizards.com/sideboard/images/pthou02/a899.jpg)
+![](https://i.ormos.uk/01/72/01723add776ada1cf68688c538ff9b9b7786b9f2befd1400b7ab1d16446a7e27.jpg)
 
 **Kastle:**1マナしかないし、ここでフラッシュバックさせて《抹殺者》を捨てさせる必要もないか･･･。1ターン待つのが正解だな。
 
@@ -487,7 +487,7 @@ Doughertyはなんとか《陰謀団式療法》によって《破滅的な行�
 
 ここで《悪魔の布告/Diabolic Edict》を警戒したKastleが2/3一体でのアタックを行ってDoughertyは残りライフ5。･･･Dougherty、絶体絶命。
 
-![](http://www.wizards.com/sideboard/images/pthou02/a405.jpg)
+![](https://i.ormos.uk/27/6f/276fcdda06fe7c4040fa82c24b9476f69c4354b16cfe50fc1092e88d8983f508.jpg)
 
 しかし、ここでDoughertyは起死回生の《顔なしの解体者/Faceless Butcher》!　しかし、戻ってきた《新緑の魔力/Verdant Force》は《悪魔の布告/Diabolic Edict》によって生贄にささげられることに。
 

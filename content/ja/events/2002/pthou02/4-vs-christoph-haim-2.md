@@ -253,7 +253,7 @@ render_recovery:
   - Skeletal Scrying
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthou02/a558.jpg">&#10;        <i>Christoph Haim</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/2c/fb/2cfb2ffc4992fe81fc2dd878c8b4177ef6a2e10d637cda8e4235fa5194bff614.jpg">&#10;        <i>Christoph Haim</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　《魔の魅惑/Aluren》コンボデッキのミラーマッチを戦うこととなったHaimと岡本。ちなみに、
 
@@ -278,7 +278,7 @@ render_recovery:
 
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthou02/a556.jpg">&#10;        <i>岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/5b/b1/5bb11aec979f4a485405af433dcb347b1e4f5b6bc3e0dd576bacd9d132fa48aa.jpg">&#10;        <i>岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 ･･･そうなると、最終的には3枚ならんでしまった《エラダムリーのぶどう園/Eladamri's Vineyard》のマナバーンをいかにおさえるかという勝負となった。
 

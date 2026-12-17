@@ -76,7 +76,7 @@ So, now that we’ve figured out that the Japanese are actually human, going thr
 
 **Osamu Fujita** – Another long time PT denizen, Osamu is known throughout Japan for his insatiable Magic appetite. The man cannot get enough. It doesn’t matter who you are or what you’re playing for, if your team needs a third or your draft an eighth, this Kyoto native is the man to call, because it seems like regardless of location, this Fujita will make the trip.
 
-![](http://www.wizards.com/sideboard/images/PTTOK01/654.jpg)
+![](https://i.ormos.uk/9e/d8/9ed83be618f6b9a042ed16591bc27c3b1e8b58ba4dde8f8b9b6fa674f24fbdf6.jpg)
 
 **Tsuyoshi Fujita** – Probably Japan’s most famous Magic player now, it was Tsuyoshi who became the first Japanese player to reach a Pro Tour Top 8, making it all the way to the finals at 2001 PT-Tokyo. As important as that footnote in history is, Tsuyoshi’s more important contribution may be his efforts in the social arena, where his demeanor and approachability at the 2001 Invitational allowed a number of top pros to get to know a Japanese player for the first time. Primarily a Constructed force, Tsuyoshi is referred to by Okamoto as Japan’s best tournament player, and his numbers hardly disagree. Hailing from Kyoto, Tsuyoshi does a large portion of his extensive playtesting with Masahiko Morita and the other members of PS2.
 
@@ -84,7 +84,7 @@ So, now that we’ve figured out that the Japanese are actually human, going thr
 
 **Tsuyoshi Ikeda** – Owner of a PT Semifinal appearance courtesy of Yokohama, Ikeda’s been on tour for over four years now. Before that tournament, Ikeda’s best finish was sixteenth at PT-Osaka, suggesting this is a player hindered more by jetlag than inadequacies in his game. A card shop owner, like many of his ilk, Ikeda plays everything from Magic to tic tac toe, which he may well be doing soon with his newborn child.
 
-![](http://www.wizards.com/sideboard/images/mi02/950.jpg)
+![](https://i.ormos.uk/75/39/75396d2a715504df3f4cca0936f2526772207d41ec2a5fc94221d71fd3780061.jpg)
 
 **Itaru Ishida** – Tokyo’s silent assassin, Ishida has been on the Pro Tour almost as long as there’s been one, and shows no signs of slowing down. Becoming famous for his successes early on - while still a teenager - throughout the Japanese game community, Ishida manages to crack PT Top 16s, but never the Top 8 barrier. Winner of the 2001 end of year tournament, while his skills as an individual are obviously impressive, it’s in the team arena that he does his best work, doing the brunt of the drafting for the Panzer Hunters, who have made two straight Masters finals and ended Phoenix Foundation’s team Rochester streak in Venice. One could definitely argue that this Tokyo native is Japan’s finest player, with most counter arguments coming from the Okamoto and Tsuyoshi Fujita camps.
 
@@ -92,7 +92,7 @@ So, now that we’ve figured out that the Japanese are actually human, going thr
 
 **Masahiro Kuroda** – Along with PS2 teammates Masahiko Morita and Katsuhiro Mori, Kuroda hold the distinction of being the first Japanese player to win a truly international Premiere-level event. A Constructed specialist, Kuroda’s Magic time is split between the table and the computer terminal, where he does a fair amount of work for Sideboard Japan. A former national team member, Kuroda hails from Tokyo.
 
-![](http://www.wizards.com/sideboard/images/gputs02/970.jpg)
+![](https://i.ormos.uk/6b/7f/6b7f6b26328a7a30621def99a9a017147f39a7d5580c2639bd9e81a33c719168.jpg)
 
 **Koichiro Maki** – If you want proof that not all Japanese players fit the same mold, here it is. Maki, a one time Invitational invitee, may be as well known for the skull rings he wears around his fingers as for his play, but as a six year veteran of the Pro Tour wars, both probably deserve equal recognition. More of a Limited player than Constructed, Maki was once a member of team Skull, but now affiliates himself with Kenichi Fujita and Itaru Ishida in the comfort of the Tokyo games center. Oh yeah, and I once cast Equilibrium against him at a PT when he had Rathi Dragon.
 
@@ -100,7 +100,7 @@ So, now that we’ve figured out that the Japanese are actually human, going thr
 
 **Masahiko Morita** – Despite Mori’s obvious strength, it’s Morita who many refer to as PS2’s strongest player. Called “the pure player” by many in Japan, Morita is as identifiable for his crazy hairdos as for his strong play, which has resulted in his making a number of GP finals. After PS2 won the Masters, Morita took the money and ran all of about three feet before he started throwing it around, to the point where by the time Yokohama had come around, his $20,000 share was spent with little to show for it other than good times. One might think his plan involved eventually getting more.
 
-![](http://www.wizards.com/sideboard/images/PTTOK01/907.jpg)
+![](https://i.ormos.uk/f1/8d/f18d07a5857d3d1b92c1e4eb30355c5a48b8f8ffa9a4e7c9d52373cee31c901d.jpg)
 
 **Satoshi Nakamura** – The living legend of Japanese Magic, Satoshi is the bridge between the old and new guards. A fantasy writer known for his crazy hats, “fu man chu” facial hair and colorful ice cream erasers, Satoshi’s popularity in Japan became so pronounced that his likeness was used to represent the Duel Master in a Japanese Magic comic. With multiple Top 16s and masters to his credit, Satoshi’s career is undoubtedly the most complete of any Japanese player to date. 
 
@@ -108,7 +108,7 @@ So, now that we’ve figured out that the Japanese are actually human, going thr
 
 **Jun Nobushita** – No player received higher praise from Okamoto than Nobushita, the man Jin beat to win the last APAC Championships. Each community has a few players that provide the foundation and Nobushita is that to Japan, a very giving player who helps his teammates in any way possible. Okamoto credits Nobushita with much of his success, and the two are now teammates as a result of their symbiotic relationship.
 
-![](http://www.wizards.com/sideboard/images/pthou02/967.jpg)
+![](https://i.ormos.uk/09/94/0994db3dd306f3cf6bf6bc81512931a5810772a8f68c3a34e27c73411772c65d.jpg)
 
 **Jin Okamoto** – Ask the players of Japan which one player is the best in the country, and many will name this man, the eerily silent former rice house waiter turned Magic pro, who can’t win at home. Time and again, Jin has made his way to Japanese tournaments and failed to succeed in them, but put him on a plane and he turns to gold, earning the victory at the 2001 APAC Championships and a 9th place finish at 2001 PT-San Diego. Jin’s silence is explained by friends who suggest he’d rather let the cards do the talking. A regular Sideboard Japan contributor, Jin is now playing full-time.
 

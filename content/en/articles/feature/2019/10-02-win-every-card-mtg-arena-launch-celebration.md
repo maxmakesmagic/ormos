@@ -300,7 +300,7 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20191002000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
+*   ![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crackling+Drake)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Epiphany)
@@ -402,7 +402,7 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20191002000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knights%27+Charge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
+*   ![](https://i.ormos.uk/86/6c/866c76ce5e6da4044ee0a49d385a3c2163d5bdcdeba414cff7d40b769258706e.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Acclaimed+Contender)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blacklance+Paragon)

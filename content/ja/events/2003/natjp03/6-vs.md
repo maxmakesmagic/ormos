@@ -241,7 +241,7 @@ render_recovery:
 
 ### Game1
 
-![](https://www.wizards.com/sideboard/images/natjp03/a971.jpg)
+![](https://i.ormos.uk/2f/ea/2fea0e3514dee81e46c574a6fc4f662bb4e3f5d42a9ec1bf9e545b6b2d8d6a98.jpg)
 
 先手の佐藤は《熟達の刃の精鋭/Deftblade Elite》、変異と出すと大塚も《映像の造形者/Imagecrafter》、変異と出す。
 

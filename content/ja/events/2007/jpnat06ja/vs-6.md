@@ -397,7 +397,7 @@ render_recovery:
   - Pithing Needle
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/QF_Kurihara.jpg">&#10;      <i>栗原 伸豪</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/00/a3/00a39837d8324c93a7a46948c6b884bda67f4b74240997ffb781199d7ce183e2.jpg">&#10;      <i>栗原 伸豪</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 さて、準々決勝から東京の栗原と大阪の片山の一戦をお送りしよう。
 
@@ -466,7 +466,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/QF_Katayama.jpg">&#10;      <i>片山 英典</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c3/31/c3318ff369ea857f65e3fc316d4dc04e3861972cf4cf0a7f94aaf0715573474b.jpg">&#10;      <i>片山 英典</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 またしてもマリガンスタートを余儀なくされる栗原だが、6枚から《極楽鳥/Birds of Paradise》《羽ばたき飛行機械/Ornithopter》のスタート。これに対し片山は《炎の印章/Seal of Fire》をプレイしたが、《極楽鳥》を焼くことなくそのままターンを返す。
 

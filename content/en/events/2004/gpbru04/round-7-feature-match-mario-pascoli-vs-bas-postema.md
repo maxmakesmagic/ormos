@@ -67,7 +67,7 @@ render_recovery:
   - Duplicant
   occurrences: 16
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fm8_1.jpg) Both players come into this round with perfect 6-0 records and are already sure of a place in tomorrow's competition. Mario is playing the Italian Elf and Nail deck and Bas is running the Dutch Goblin deck; a real battle between countries.
+![](https://i.ormos.uk/f1/7e/f17ea1ecdf67217efb3fb8211537b6b6b9cee01b6ec8f11ea23ba6fb5ad5cb9d.jpg) Both players come into this round with perfect 6-0 records and are already sure of a place in tomorrow's competition. Mario is playing the Italian Elf and Nail deck and Bas is running the Dutch Goblin deck; a real battle between countries.
 
 ### Game 1
 
@@ -87,7 +87,7 @@ Bas has to mulligan his opening 7 but seems happy with his next 6. No turn 1 or 
 
 Mario on the other hand starts off just fine again with a turn 3 Vernal Bloom. This makes him play a Triskelion on turn 4. The Triskelion takes out a Warchief and a Sharpshooter and Mario plays a Skullclamp and a Wood Elves. 
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fm8_2.jpg)
+![](https://i.ormos.uk/e8/76/e87673413bb22ec05feebced824ff10872e0c54799ed427daf66cbdd5ad06f0f.jpg)
 
 Things look very bad once again for Bas, especially when Mario plays a Tooth and Nail next turn to put a Duplicant, targeting Clickslither, and yet another Triskelion into play. Bas still tries to put up a fight but it's useless as Mario's draws have just been too good this match. 
 

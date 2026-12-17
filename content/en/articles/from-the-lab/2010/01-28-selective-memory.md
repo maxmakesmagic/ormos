@@ -277,7 +277,7 @@ This last idea is slightly related to the previous one. Instead of exiling every
 
 Assuming I can draw it and cast it, I'll take another turn while the Beacons gets shuffled into my land-only library. On my new turn, all I have to do is find it and cast it to repeat the cycle. What card can help me pull this off? [Abundance](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abundance).
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Beacon of Tomorrows" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Beacon+of+Tomorrows"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Abundance" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Abundance"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Beacon of Tomorrows" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Beacon+of+Tomorrows"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Abundance" src="https://i.ormos.uk/35/d9/35d9a1712a6a481f4ccd433df4d546e869e9da016593deddec09c98dc74299f0.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 As long as I name "nonland," I'll flip right to [Beacon of Tomorrows](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Tomorrows) once it is the last nonland card in my library. Assuming I have eight mana, I can just cast it and take another turn, knowing I'll draw into it again.
 

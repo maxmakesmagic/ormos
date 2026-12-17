@@ -261,7 +261,7 @@ In order to fit it into the set though, I had to find a way to evolve poison. To
 
 Those of you that are familiar with *Future Sight* know these two cards:
 
-<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Snake Cult Initiation" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snake+Cult+Initiation"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Virulent Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Virulent+Sliver"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
+<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Snake Cult Initiation" src="https://i.ormos.uk/41/b5/41b5c4d9c66b5500ffd1d39142d678c4136c24272b76f310cbbaade1a845e63a.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Virulent Sliver" src="https://i.ormos.uk/90/35/9035eddc32c9ec5e1bb379c24c029f91b65668eb9bb72c1c83ae36a38dc08d23.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 What you might not know (or know if you read Aaron Forsythe's [articles](https://web.archive.org/web/20140110115401/http://www.wizards.com/magic/magazine/archive.aspx?author=aaron%20forsythe)) is that I put a third poison card in the design:
 

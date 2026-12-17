@@ -44,7 +44,7 @@ archive_source:
   sha256: f71509eed04e37d774314d183e52f3e9cdfb07c6fea4025b3155d397c7c667a8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/dr7_1.jpg)
+![](https://i.ormos.uk/34/22/342276902e14b539744d435293a34aa8ee911a4f93d8d2c009e9951f8704520a.jpg)
 
 The team Von Dutch boasts Dutch powerhouses with oodles of top 8 appearances between them. Jeroen Remie, Jelger Wiegersma, and Kamiel Cornelissen came into this match needing one more win to guarantee a spot on the final day. So far they were 3-0 in drafts using a strategy of having base-White in the middle seat (seat B), base-Green on the left (seat C), and Black/Red on the right (seat A).
 

@@ -109,7 +109,7 @@ Speaking of which…
 
 Just about any viable multiplayer discard deck should contain at least one of the following four cards. Certainly there are decks without them; but the smart money is on inclusion. In increasing order of power:
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa171_picMain_en.jpg)
+![](https://i.ormos.uk/13/b8/13b8f879589f20d0a5f541fc2ce8b93298b0560e458eacf8d470da55149a8cdb.jpg)
 
 **[Syphon Mind](https://web.archive.org/web/20050413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syphon+Mind)**. To paraphrase former Presidential candidate Ross Perot, that sucking noise you hear is the sound of cards leaving your opponents' hands and coming to yours. The overall effect is not devastating to your opponents – but this is one of the few discard spells that does not result in effective card *disadvantage* in group play. Consider it the standard multiplayer discard spell – what we should consider the "average" card in a decent multiplayer discard deck.
 

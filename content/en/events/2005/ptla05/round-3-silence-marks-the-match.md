@@ -76,7 +76,7 @@ render_recovery:
 ---
 As those who were having their Battle of Wits lists deck checked watched on, the competitors in this match shuffled up in silence. Both players have played in many Tours and have emerged as true professionals. Where younger, more care-free players would engage in witty banter and wear the game state on their faces, these two were all business. A majority of the words spoken might have been "go" as both took everything in stride and kept their heads in the game.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm3_itarucunningham.jpg"></div><div><i>Veterans of the game, Jeff and Itaru played on in quiet concentration.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/16/66/16668a14ed6cdd3b653abbea99560103f94f25dcff4cb90300d2d6cbbee0da02.jpg"></div><div><i>Veterans of the game, Jeff and Itaru played on in quiet concentration.</i></div></td></tr></tbody></table>
 
 ### Game 1
 
@@ -92,7 +92,7 @@ Ishida 1 - Cunningham 0
 
 Both decks were set up well for this matchup, with Ishida going so far as to maindeck Oxidize, so neither devoted much sideboard space to it. Jeff could have brought in any number of cards, but knew better than to damage his Affinity engine. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm3_cunningham.jpg"></div><div><i>Jeff got off to a quick start thanks to Dark Confidant</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/8e/6e/8e6ea9cac5fc3390a3bf464a0c3e6bd8c65e5074297aaea99a6f71668498748e.jpg"></div><div><i>Jeff got off to a quick start thanks to Dark Confidant</i></div></td></tr></tbody></table>
 
 Game 2 represented the opposite scenario. Cunningham led out with a first-turn Dark Confidant thanks to Chrome Mox. Going second, Ishida needed a quick start to prevent being overwhelmed by a combination of card advantage and pure speed but could only play a Lonely Sandbar on turn one. 
 
@@ -106,7 +106,7 @@ The final game opened with a Cabal Therapy on Last Gasp, which missed revealing 
 
 Meanwhile, Ishida Putrefied the Chrome Mox o leave Cunningham with only two mana and used Darkblast and Life from the Loam to start his engine running. An Arcbound Worker went to work using a Blinkmoth Nexus as cover against a potential Darkblast but it could only do one damage per turn. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm3_itaru.jpg"></div><div><i>Ishida needed help to get his Life of the Loam engine going.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/f6/fe/f6fe1931053e5f815b085fdafc4aad3ebe84e297cc0f621d77232be1639d7938.jpg"></div><div><i>Ishida needed help to get his Life of the Loam engine going.</i></div></td></tr></tbody></table>
 
 Ishida, however, was running into a problem: He had been forced to put his cycling lands into play earlier, and while he was rapidly establishing a strong mana base he was unable to turn his Life from the Loam engine into extra draws from his deck. 
 

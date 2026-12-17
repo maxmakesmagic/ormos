@@ -44,7 +44,7 @@ archive_source:
   sha256: cb946941b572786909cfc5b4a76cd4429a4775c941ee5e09616d68e17277e38a
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkyo03/a933.jpg)
+![](https://i.ormos.uk/4a/eb/4aeb83c70df6fd5bafaf9e2baafb6a7b8aec859d69e7fa576b0d0ff7aaec4c1f.jpg)
 
 Tarou "John" Kageyama is better known for his work in a Sideboard Japan shirt than in his competitor's clothes. He cajoled Satoshi Nakamura into an ID to ensure his Day 2, and has been having a rough go of it. Likewise for Akihiro Kashima, who's more used to sixty-card decks. Last weekend at Pro Tour - Venice he hit the Top 8. Now he can't go anywhere without hearing congratulations. Poor guy. Kashima is with a standard red-green deck, Kageyama is with a defensive-minded blue-white that splashes red for [Lightning Rift](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) and [Flamewave Invoker](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamewave+Invoker).
 
@@ -70,7 +70,7 @@ Kageyama 1 – Kashima 1
 
 ### Game 3
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkyo03/a932.jpg)
+![](https://i.ormos.uk/bb/f3/bbf3947203bba0b7340bdd85f85cb0251125ddc31aa57199ec7fb0628d43d910.jpg)
 
 Kashima had a slow start for the third game, which delighted Kageyama. [Wall of Mulch](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Mulch), then morph, then [Timberwatch Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf) was decidedly manageable. Kageyama sat back on a morph of his own and five mana. Kashima dropped [Crown of Fury](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Fury) on his morph and swung. Kageyama had no trouble trading his [Daru Lancer](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Lancer) for it. It turned out to be [Nantuko Vigilante](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Vigilante).
 

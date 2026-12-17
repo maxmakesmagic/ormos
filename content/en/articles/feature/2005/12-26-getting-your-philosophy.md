@@ -153,7 +153,7 @@ The XXXXXXXXXXX design foundation for *Control* is the guild model, or in broade
 
     Once we decided to have a strict parallel structure, we started looking at how to execute it:
 
-    ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/ctrlfeature_undeadringer.jpg)
+    ![](https://i.ormos.uk/29/bb/29bb800998307a195bfb8e0956d13297c81529b7e56b3a875c80065afd154478.jpg)
 
     What we're about to get to is one of the most important elements of the design philosophy. The reason it's so important is that it sets up how we structured the guilds both for mechanical definition and to help the creative team figure out which cards were supposed to represent the guilds. Later it would also help with figuring out which cards got the guild watermark.
 
@@ -169,7 +169,7 @@ The XXXXXXXXXXX design foundation for *Control* is the guild model, or in broade
 
     > **Level 3** – These are cards that only require one color of a guild to play, but are associated flavor-wise with the guild. These cards benefit from playing both guild colors only in the fact that there might be synergy in numbers. The best example of this level are the keyword mechanics. For example, if you want to build a crittercast deck, it will be optimized in green/white.
 
-    ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/ctrlfeature_pegasusrider.jpg)
+    ![](https://i.ormos.uk/dc/1b/dc1b4af826fa48a44171b3307b7dad1273c43384395247cd653ff71c1ec01910.jpg)
 
     This is the level that causes the most confusion. Level 3 is the first that has a connection to the guild but yet doesn't require playing both of the guild's colors to maximize the card's effect. In my mind, it is this level which was fundamental to making the guild model work. If each guild card was only playable in its own guild, the block would be too fragmented to work. Each guild just wouldn't have enough space to breathe. The guilds would be strangling one another for cards. The key to making it work was to have a section of cards that felt connected to a particular guild but was playable with other guilds.
 
@@ -179,7 +179,7 @@ The XXXXXXXXXXX design foundation for *Control* is the guild model, or in broade
 
     While [Raise Dead](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+Dead) is not an incorrect example, it is far from the best I could have given. Better examples would include green's token production or blue's milling.
 
-    ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/ctrlfeature_skyelemental.jpg)
+    ![](https://i.ormos.uk/66/b0/66b0712b0070c0d079b474a282473b4d783cb4f4358a81b8d87b3ef201478a97.jpg)
 
     > **Level 5** – These are cards that have no synergy with any guild.
 
@@ -211,7 +211,7 @@ The XXXXXXXXXXX design foundation for *Control* is the guild model, or in broade
 
     One of the cycles that fell by the wayside was a big guy/little guy theme that ran in common and rare in all the multi-color cards. While the cycle went away, one copy from each cycle did manage to stay in the file. They are: [Dimir Cutpurse](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Cutpurse), [Flame-Kin Zealot](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame-Kin+Zealot), [Selesnya Evangel](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Evangel), and [Vulturous Zombie](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie).
 
-    ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/ctrlfeature_biglittlecycle.jpg)
+    ![](https://i.ormos.uk/a2/fe/a2fee415d79969c8805d51ea2701acc8732c531c9f9089c5c514b985bbf0fc7c.jpg)
 
     > Keywords (2) – Each guild has two common multi-color cards with the guild's keyword.
 
@@ -233,7 +233,7 @@ The XXXXXXXXXXX design foundation for *Control* is the guild model, or in broade
 
     The legendary creatures proved to be important to the set for two reasons. First, legendary creatures are very flavorful and did a good job of helping define the guilds. Second, it was my goal to make *Ravnica* block blend as well as possible with *Champions* block. To do this I felt that *Ravnica* had to have a minimum amount of legendary creatures.
 
-    ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/ctrlfeature_rwlegends.jpg)
+    ![](https://i.ormos.uk/8c/7c/8c7cdf2a69497f2ae48f82195c91263998c3302db820745f53a0ffb02def1793.jpg)
 
     > Big Guy – This is the legend that is the companion to the little guy. He has a larger version of the same mechanic. Flavorwise, he will be the person who the little guys follow. How they do this will, of course, vary by guild.
     >
@@ -279,7 +279,7 @@ The XXXXXXXXXXX design foundation for *Control* is the guild model, or in broade
 
     The spirit of this cycle moved to rare in multi-color where there is a cycle of cards that encourage you to play cards of the guild's two colors: (taking over the role of the non-guild leader legendary creature) [Agrus Kos, Wojek Veteran](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agrus+Kos%2C+Wojek+Veteran); [Circu, Dimir Lobotomist](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circu%2C+Dimir+Lobotomist); [Savra, Queen of the Golgari](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savra%2C+Queen+of+the+Golgari); and [Tolsimir Wolfblood](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood).
 
-    ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/ctrlfeature_legends.jpg)
+    ![](https://i.ormos.uk/74/5c/745c699c1cdcbfbbfcbe4357875a3a8af24d13fd4fa03b4efc94ee74485c001b.jpg)
 
     > Boostable Spells (2) – These are spells that have a second ability if you used the affiliated guild color when playing the spell. These cards were designed such that you quite often will play them without the second color. Having the guild colors turns these from good cards to great cards. This is the kind of a cycle that heavily pulls you to play the second color.
 
@@ -321,7 +321,7 @@ The XXXXXXXXXXX design foundation for *Control* is the guild model, or in broade
 
     Most of this will seem a bit repetitive if you read “City Planning, Part III”. The cool part was how much all of the individual guild philosophy was traced back to design. The one fun part will be to see how the keyword mechanic is described, as there were a number of changes with the keywords in development.
 
-    ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/ctrlfeature_stylesketchub.jpg)
+    ![](https://i.ormos.uk/8d/18/8d185ab6c3406dcc36d889cd728c36205dfeadac9b0a082e2d1cb8b1be766a12.jpg)
 
     > **Blue/Black (U/B)** – U/B is the sneaky, shadow guild. They are power-hungry and secretive. They want to control the world but behind the scenes. Of all the guilds, it's the one you least want to piss off because they will definitely retaliate but not in a way you'll see coming. U/B is the most mental guild. They're greatest weapon is their mind. They're smart and resourceful. As such, they're favorite target for attack is the opponent's mind.
     >
@@ -337,7 +337,7 @@ The XXXXXXXXXXX design foundation for *Control* is the guild model, or in broade
 
     The one interesting note to this section is that design's “milling level” proved to be a little too high and was brought down by development (although still at a level where it will matter).
 
-    ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/ctrlfeature_stylesketchgw.jpg)
+    ![](https://i.ormos.uk/53/f9/53f9de09ac27b1733a124b4526b9894e94aa043b659fe79877fb0f58c54c8b46.jpg)
 
     **Green/White (G/W)** – G/W is the guild that most associates itself with the group. The two least selfish colors, G/W thinks of itself as if it were a single entity. Its actions are all aimed towards improving the group. A key factor of this is taking whatever steps it can to enlarge the group and thus strengthen it.
 
@@ -351,7 +351,7 @@ The XXXXXXXXXXX design foundation for *Control* is the guild model, or in broade
 
     Not much to add here. Everything said above ended up in the final version.
 
-    ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/ctrlfeature_stylesketchbg.jpg)
+    ![](https://i.ormos.uk/d8/ec/d8ec6b42bcc732250685497263070050e33e208f8d9a1ab7127547081ab04ccc.jpg)
 
     > **Black/Green (B/G)** - B/G is the creepy guild that wants to infect the world with its own twisted sensibility. Like a disease or fungus, B/G promotes growth as a means to establish control. B/G sees life and death as tools in its quest.
     >
@@ -365,7 +365,7 @@ The XXXXXXXXXXX design foundation for *Control* is the guild model, or in broade
 
     Remember that at this stage, the milling cost for dredge (then reclaim) had not yet been added.
 
-    ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/ctrlfeature_stylesketchrw.jpg)
+    ![](https://i.ormos.uk/93/54/9354cc0df4af209f9293afe0a3b84b95552a22d4531beda85fb46baa42bda066.jpg)
 
     > **Red/White (R/W)** – R/W is the fighting guild. R/W is always itching for a fight. It likes to solve its conflicts with its fists. But R/W has a conscience and as such tries to find proper ways to use its force. R/W tends to find a good cause and then pursue it with any means necessary. They are vigilantes but with heart.
     >

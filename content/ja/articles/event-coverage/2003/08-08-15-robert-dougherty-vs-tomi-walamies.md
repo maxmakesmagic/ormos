@@ -44,7 +44,7 @@ archive_source:
   sha256: a3115f93615614ebcf7a56441abed42fb339196d16735a3eedeb788fa2049699
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a735.jpg)
+![](https://i.ormos.uk/ce/e5/cee50854443245af102973a50ebfe517e9f178111d34063d0948d81e5ee0679d.jpg)
 
 プロツアー・ニューオリンズで青白緑のアグロコントロールデッキをデザインして準優勝を飾った"Jelly"Walamiesと、これまた今季のプロツアー・ヒューストンで準優勝のRobert Dougherty。世界トップクラスのデッキデザイナー、それもともにエクステンデッドを得意とする二人がこの15回戦のフューチャーマッチに選出されたのだった。
 
@@ -56,7 +56,7 @@ Walamiesが典型的な赤単色スライ、Doughertyは彼の分身ともいう
 
 そんなわけで、第2ターンのアップキープステップという段階で先手のRobert Doughertyの場には《冥界のスピリット/[Nether Spirit](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Spirit)》が登場。Doughertyはまず《強迫/[Duress](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)》でWalamiesのハンドがクリーチャーだらけであることを確認し、2体くすぶっていた《モグの狂信者/[Mogg Fanatic](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)》を《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》で叩き落した。Walamiesはせっかくの《ゴブリンの従僕/[Goblin Lackey](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey)》がだんまりのため、2マナ支払って《ゴブリンの群衆追い/[Goblin Piledriver](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver)》を展開して第2ターンを終える。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a736.jpg)
+![](https://i.ormos.uk/cb/1b/cb1bcde78bd66c27d43e64c833a7a66883dcda53ae790cb09e0b14c3cd9839a3.jpg)
 
 Doughertyは3ターン目に《汚染/[Contamination](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contamination)》をドローしたのだが、マナをたてたままターンエンド。相手の動きを見つつエンドステップに行動しようということだろうが、Walamiesが《炎の印章/[Seal of Fire](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire)》をトップデッキしたことにより《冥界のスピリット/[Nether Spirit](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Spirit)》が一時退場。2体のゴブリンによって4点のダメージがあたえられるとともに、《ゴブリンの従僕/[Goblin Lackey](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey)》の能力が誘発されてハンドから《包囲攻撃の司令官/[Siege-Gang Commander](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander)》が展開されてしまい、さらに《ジャッカルの仔/[Jackal Pup](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)》までが登場してしまう。
 
@@ -66,7 +66,7 @@ Doughertyは第4ターンになってから《汚染/[Contamination](https://web
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a737.jpg)「カードなんて三枚ありゃいいのさ」
+![](https://i.ormos.uk/d4/65/d465157895fb517b8adddfd97e0c895ee0a57a51ae71a07538e75ecaf7095435.jpg)「カードなんて三枚ありゃいいのさ」
 
 なんてうそぶいていたRobert Doughertyは...先攻で4回マリガン。3ターン目まで土地をおけない立ち上がりとなった。
 

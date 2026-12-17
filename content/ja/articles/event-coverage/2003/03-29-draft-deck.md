@@ -169,7 +169,7 @@ render_recovery:
 
 15 [Elvish Pioneer](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BPioneer)
 
-![Sparksmith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparksmith)
+![Sparksmith](https://i.ormos.uk/b7/14/b71403b9d189ab647e55dafdb8a9b0e601375cda3ca8b0376be4effaa78135a1.jpg)
 
 運良く 2 体目の《火花鍛冶》は手に入れるも、やはり火力は流れてこない。  
  ただ緑は卓に少ないらしく、《ワイアウッドの野人》がかなり遅めで手に入った。

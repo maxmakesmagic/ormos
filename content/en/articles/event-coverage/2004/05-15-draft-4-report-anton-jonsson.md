@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Anton Jonsson](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/jonsson.jpg)
+![Anton Jonsson](https://i.ormos.uk/7f/45/7f45caf1e9e667521ac4a8da6837267fe28b88c76ad0e1b3718a1c5188920af0.jpg)
 
 Anton Jonsson started today as one of three players with a 7-0 record. After a messy draft three that saw him sitting last along a three player string of green drafters he found himself dropping his first two matches today. Now only Antoine Ruel remained undefeated and Anton had slipped back into a pack of twenty-two players with 7-2 records. It's possible he could only afford to take one more loss for the remainder of the day if he hoped to make the Top 8. If he accomplished that feat it would be his fourth Top 8 out of eight Day Two appearances--a pretty heady batting average.
 

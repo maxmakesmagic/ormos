@@ -89,7 +89,7 @@ render_recovery:
   - Faceless Butcher
   occurrences: 52
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a958.jpg)
+![](https://i.ormos.uk/2a/4e/2a4eec013c9ba64273547cab191ed2ec2bd43f6934aa0123a0a985ab9e4ed652.jpg)
 
 This round featured the unstoppable party machine, known to mere mortals as current European Champion Eivind Nitter, fighting against Stan van der Velden. An up-and-coming Dutch player looking for a serious ranking boost to qualify for the European Championship, Stan went as far as giving up his one bye in Antwerp to squeeze out a few extra ranking points.
 
@@ -144,7 +144,7 @@ Eivind: "He drew Words again..."
 
 The Gnomes came in to fuel the Giant's attacks while Stan played a Looter. Together they attacked several times while the Dutch tried to come with a business spell. When Eivind tried to Muscle Burst one of the attackers Stan was ready with a Divert.
 
-![](http://www.wizards.com/sideboard/images/gpbar02/a959.jpg)
+![](https://i.ormos.uk/cd/01/cd01b5744cd7d2df4383dd710e5551a79363eb5070141393bb32ded32b4eae65.jpg)
 
 Finally van der Velden found a good blocker: Soul Scourger. The problem was Nitter had the Circular Logic and happily lost two cards to counter it with the help of the overworked Gnomes.
 

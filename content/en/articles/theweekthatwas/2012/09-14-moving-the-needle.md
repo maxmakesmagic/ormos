@@ -95,7 +95,7 @@ Now you can name Underworld Connections with [Pithing Needle](https://web.archiv
 
 [Pithing Needle](https://web.archive.org/web/20120914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) affects cards regardless of what zone they're in. This includes cards in hand, cards in the graveyard, and exiled cards. For example, a player can't cycle [Eternal Dragon](https://web.archive.org/web/20120914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon) or return an [Eternal Dragon](https://web.archive.org/web/20120914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon) from his or her graveyard to hand if [Pithing Needle](https://web.archive.org/web/20120914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) naming [Eternal Dragon](https://web.archive.org/web/20120914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon) is on the battlefield.
 
-<table><tbody><tr><td><img alt="Underworld Connections" src="https://i.ormos.uk/02/46/02462579508e9125126d6fc622af97e8d293c84fe198a1ce6d3949c5fe958506.jpg"></td><td><div><div><img alt="Eternal Dragon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Eternal+Dragon"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Underworld Connections" src="https://i.ormos.uk/02/46/02462579508e9125126d6fc622af97e8d293c84fe198a1ce6d3949c5fe958506.jpg"></td><td><div><div><img alt="Eternal Dragon" src="https://i.ormos.uk/df/ff/dfffa845c1601932931a9864c222ea0b94bb9a3b1a83177b6c0563ce3dcf980e.jpg"></div></div></td></tr></tbody></table>
 
 ### 2005-06-01, Gatherer Rulings
 

@@ -51,7 +51,7 @@ archive_source:
   sha256: bbc94b9b06f1f1ba0eeeabd6137c2753bb704f4e9a853cc3c3ed1cd94c58ad18
 render_recovery: []
 ---
-![](http://wizards.com//mtg/images/daily/events/ptq_2012.jpg)
+![](https://i.ormos.uk/3d/90/3d90a348d4be6750ba03bbe13702113c7137cf8269bac132a0809d2e7bbe8736.jpg)
 
 The Pro Tour Qualifier season for Pro Tour *Journey into Nyx* is under way. This is your chance to test your Standard Constructed skills, because invitations and tickets to Pro Tour *Journey into Nyx* go to PTQ winners! 
 
@@ -59,7 +59,7 @@ Look through the events below for Top 8 Standard decklists. You can test each de
 
 Decklists will be updated weekly during the PTQ season. The new season runs December 2, 2013 - March 9, 2014. For more information about the PTQ season, [click here](https://web.archive.org/web/20140106000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/protour/qualifiers/atlanta14). 
 
-<table><tbody><tr><td><div><div><img src="http://archive.wizards.com/mtg/images/widgets/storelocator/PTQ.png"><p>Find an Qualifier Near You!</p></div><img src="http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png"></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img src="http://archive.wizards.com/mtg/images/widgets/storelocator/PTQ.png"><p>Find an Qualifier Near You!</p></div><img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png"></div></td></tr></tbody></table>
 
 December 7: [Standish, Maine](https://web.archive.org/web/20140106000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/journeyintonyx14ptq/1207standish): Nicholas Heal (Attendance: 169)  
 

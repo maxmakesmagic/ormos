@@ -89,7 +89,7 @@ render_recovery:
   - Goblin War Wagon
   occurrences: 54
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/qf2.jpg) Im Viertelfinale treffen hier zwei deutsche Amateure aufeinander, die sich somit über doppeltes Preisgeld freuen können. Der Sieger dieser Partie trifft entweder auf Hannes Scholz oder Reinhard Blech, so dass ein deutscher Finalist bereits garantiert ist!
+![](https://i.ormos.uk/ee/17/ee174a4c0a8e12281875727c9f37df7898097a54408aa5d6f04570f2e5801311.jpg) Im Viertelfinale treffen hier zwei deutsche Amateure aufeinander, die sich somit über doppeltes Preisgeld freuen können. Der Sieger dieser Partie trifft entweder auf Hannes Scholz oder Reinhard Blech, so dass ein deutscher Finalist bereits garantiert ist!
 
 Das Spiel findet in lockerer Atmosphäre statt. Beide Spieler freuen sich über das, was sie bereits erreicht haben, insbesondere über die Qualifikation für Amsterdam.
 

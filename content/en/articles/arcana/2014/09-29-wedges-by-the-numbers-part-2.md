@@ -142,7 +142,7 @@ But with the actual release of *Khans of Tarkir* this past week, those numbers h
 
 # All Five Wedges
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran,%20the%20Siege%20Tower)](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran,%20the%20Siege%20Tower)
+[![](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran,%20the%20Siege%20Tower)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fungal%20Shambler)](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungal%20Shambler)
 

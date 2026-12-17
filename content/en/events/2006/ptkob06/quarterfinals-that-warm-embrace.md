@@ -315,7 +315,7 @@ After the rush of making the final cut on Saturday, many players say they have t
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Suzuki_Edel.jpg"><br><i>Takahiro Suzuki and Willy Edel fight for a shot at the semifinals.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/22/35/2235325098ce30f7a2ba006f5019d357fc60a39a3274a5a349989076cce9c583.jpg"><br><i>Takahiro Suzuki and Willy Edel fight for a shot at the semifinals.</i></td></tr></tbody></table>
 
 Both players began with suspend creatures on turn one; a Viscerid Deepwalker for Takahiro and a Durkwood Baloth for Edel. Suzuki continued efficiently using his mana for several turns, playing Mogg War Marshal, then next turn paying the upkeep and using a third mana to suspend a Keldon Halberdier. Edel looked a bit clunkier by missing his two-drop, followed by successive Ironclaw Buzzardiers. Takahiro began firing off Think Twice to smooth out his draw, but everything came apart at the seams next turn when Edel dropped Verdant Embrace on a Buzzardiers, sending it in for 5 and taking command of the game.
 
@@ -325,7 +325,7 @@ Edel 1 - Suzuki 0
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Suzuki.jpg"><br><i>Suzuki passes the turn.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/35/08/35087593a7cae920fa43975b42c36403bfda9301c3cc17cca0006c757d717c0f.jpg"><br><i>Suzuki passes the turn.</i></td></tr></tbody></table>
 
 Edel mulliganed this one but was able to keep the 6-card version. He had a turn-one suspended Search for Tomorrow, but Takahiro had a much better-looking suspended Ephemeron. Next up was Foriysian Totem for Takahiro, while Edel suspended a Nantuko Shaman with the help of the extra land from Search for Tomorrow. Those turns meant both players had five mana for their fourth turns. For Suzuki that meant Viscerid Deepwalker, while Edel played Sporesower Thallid. The Deepwalker charged into the Thalid and traded, but Takahiro then suspiciously just said go with lots of mana up. Edel thought about it for all of a moment or two, then went for it and tried to get Verdant Embrace on his Shaman. Takahiro nearly came out his chair, whipping a Sudden Shock onto the table and causing an actual cringe by Edel. Clearly taken aback and still shaking his head, Edel was forced to pass the turn.
 
@@ -360,7 +360,7 @@ Takahiro sent in the Shambler to drop the Brazilian to 8 then added a Keldon Hal
 
 A screwy thing happened just prior to this one. After sideboarding, but before presenting his deck, Edel shuffled up his deck but then went through it briefly, moving a couple cards around, presumably to avoid clumps or something. However, he shuffled only minimally after this and then presented his deck. The table judge rightly stopped the game and issued a warning for insufficient randomization, because it doesn't matter how much you shuffle prior once you stop and look at what's in your deck. This was the first such warning for Edel, so no further penalty was required. But players a chuckle at the circumstances that had been surrounding this crazy match so far, and we were off to the decider.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Edel.jpg"><br><i>The piercing gaze of Willy Edel.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0c/8e/0c8e9a665b346a7ee69014d091a26ff3a64c4699fdca28d032f7a45536cd95ae.jpg"><br><i>The piercing gaze of Willy Edel.</i></td></tr></tbody></table>
 
 For this one Takahiro had to mulligan, but his draw looked pretty fluid, suspending Viscerid Deepwalkers on turns two and three followed by Foriysian Totem. For Edel, playing first, it was Thallid Shell-Dweller, Thallid Germinator, and then Penumbra Spider. Taking advantage of his Totem acceleration, Takahiro was able to cast a fourth-turn Stormcloud Djinn, but the tapped-out Japanese player looked very tense as he passed the turn, surely bracing himself for the feared Verdant Embrace. It didn't happen, though. Instead, it was Cockatrice along with an attack that put Takahiro at 14. 
 

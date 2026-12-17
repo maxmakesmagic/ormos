@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a906.jpg)*Franck Canu vs. Ryan Fuller*
+![](https://i.ormos.uk/33/5c/335ce95ca17b6cc570c4fd01941ccbbd0961348e3b52b40a3fb109804c763c32.jpg)*Franck Canu vs. Ryan Fuller*
 
 Fuller is running the blue/black Psychatog deck, which is the big story to come out of this tournament. The deck uses the usual assortment of countermagic and card drawing, but also contains plenty of cantrips such as Opt and Peek, which helps feed Psychatog for a massive attack after bouncing potential blockers. Fuller is even running Predict in his version, to get more cards into the graveyard. Canu is playing another surprising deck to emerge today: five color green, with Mystic Enforcer and Shadowmage Infiltrator.
 
@@ -61,7 +61,7 @@ Play was slow for the first few turns, as both competitors played blue mana sour
 
 The piles presented were Memory Lapse/Counterspell and Psychatog, two Peeks. Fuller took the three card pile. A Peek told Fuller that Canu had only an Elf and land in hand, and he wrote down this information, to the confusion and amazement of Canu. Psychatog was played, and Canu responded by pointing to his 3/3 flying, pro-black creature and flexing. The Enforcer came through for three points once again, and Canu flashed back Call of the Herd. Fuller responded with Peek, and saw Canu's one card hand of Birds of Paradise. The Bird resolved, giving Canu another chump blocker for the potentially huge Psychatog.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a904.jpg)*Franck Canu*
+![](https://i.ormos.uk/b0/88/b0881471b8fcb06ea7559e7298453cd2017ce061a546c898e4086b7384e10a17.jpg)*Franck Canu*
 
 Fuller stopped the Enforcer beats with Aether Burst, and it was Counterspelled when it came back down. A second Enforcer was Counterspelled as well, and Repulse/Aether Burst finished up the job, clearing the way for Psychatog.
 
@@ -75,7 +75,7 @@ Contrary to what others might tell you, the worst combo in Magic history isn't N
 
 Canu mulliganed his opening hand, as did Fuller. A first turn Bird was summoned, and neither player did anything until Fuller targeted the Bird with Slay on turn six. Canu Counterspelled it, and Fuller decided this was a war worth fighting. He added Memory Lapse to the stack, leaving only a Cephalid Coliseum untapped for mana. Canu then played Gainsay, and Fuller cast Disrupt. The huge stack now resolved, and Slay was countered; a lot of fuss over a little Bird.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a905.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/cd/4b/cd4bf0c770a1f75d43bf80924aabb46b98029e613b7a2740c2ed5c4706410436.jpg)*Ryan Fuller*
 
 Fuller used Peek to look at Canu's hand and saw Counterspell, Gainsay, Persuasion, Fact or Fiction and two Mystic Enforcer. Canu did not have a white source available to cast the Enforcers. Slay targeted a Bird again, and Canu responded with Fact or Fiction. A counterwar resulted, and Fact or Fiction resolved, while Slay was countered. Fuller then played his own Fact or Fiction, and the piles presented were Fact or Fiction/Divert and two land/Psychatog. Fuller took the Psychatog pile. Mystic Enforcer was summoned, and resolved. Psychatog showed up, and resolved after a counterwar. Canu summoned a second Enforcer, and played Shadowmage Infiltrator, which was Counterspelled.
 

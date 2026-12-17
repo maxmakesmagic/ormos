@@ -44,7 +44,7 @@ archive_source:
   sha256: 831b36fc5364a384354c9910ccea60e4000949fef462802add3cc7bd9493689f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/378.JPG)
+![](https://i.ormos.uk/c5/3b/c53b647f65c2d9e1151a79b7f7c550aeb308c11828a68d45884aa0aecdc17522.jpg)
 
 C'est le top 8, c'est le top 8 ! ! ! 
 
@@ -52,7 +52,7 @@ Raph rencontre le Suédois Franzen. Ils se sont déjà rencontrés dans les rond
 
 Raph gagne le toss et choisit de jouer, l'autre une mulligan. La main de Raphaël n'est pas excellente mais celle de Johan est encore pire. Il n'a pas de Montagnes mais 2 Désert de Poussière et un Port. Raph prend donc son temps et va chercher Réglage. Avec un nouveau Tuto, il pioche puis défausse Opalescence préparant ainsi son Replenish. Johan ralentit Raph avec ses Ports mais il ne peut rien contre Frantic Search. Cela permet au Toulousain de jouer son Replenish. Il remonte ainsi Opalescence, 3 Vague de Parallaxe, 2 Réglage, un Sceau de Nettoiement. Johan essaye de sauver la partie en jouant 2 Cave-In et 2 Choc, mais Raph fait phaser ses permanents et vient à bout du Suédois. 1-0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/376.JPG)
+![](https://i.ormos.uk/99/9f/999f44248548a5622da811897882a4e4ae2894ac1815090fee54f35de8d1ef02.jpg)
 
 Johan décide de commencer. Il se lance dans le mode casse-terrain ce qui ralentit beaucoup Raphaël (qui a tout de même beaucoup de terrains dans sa main). Johan a alors 6 terrains et se prend une Hébétude sur son Masticore pour le bonheur du public qui crie pendant les phases finales, ce qui agace un peu les joueurs. Le Suédois pioche un nouveau Masticore mais le temps a joué en faveur de Raphaël qui a commencé les Réglages. Il joue alors sa Frantic et ramène tous ses enchantements via un Replenish 2-0
 

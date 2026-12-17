@@ -380,7 +380,7 @@ I haven't been to school in quite a while, so I don't write papers anymore. I've
 
 Winning isn't what this tournament is truly about though. Granted, I wanted to win. I wanted to win bad. When Kai drew that Tinker in the last game of the tournament, my heart sunk. The main reason I wanted to win, though, was so I could come back next year. The whole experience was so much fun; I definitely recommend it to each and every one of you. The good folks showing us around Cape Town did everything they could to make it great, and they succeeded. Thanks a lot, guys.
 
-![](http://www.wizards.com/sideboard/images/MI01/795.jpg)
+![](https://i.ormos.uk/58/ce/58ce8c90b60e899f39d850b44c19df37bfb195c5dc2485e6e6366b20b53b4c27.jpg)
 
 It all started off in the Atlanta airport, where I was to meet Brian Kibler and Chris Benafel. When I got there they were playing their 5-Color decks. At this point, I didn't yet have a 5-Color deck. Peter Szigeti (you may know him as ptr, the baddest man on the planet) sent me a 5C deck to play in the tournament, but it didn't get there in time. So I was going to have to do some serious scrounging in order to get a deck, but as Chris Benafel says, things tend to work out. I tried not to worry about that too much, and had a great breakfast and chatted with Brian and Chris. If you're ever in the international terminal of the Atlanta Airport, head over to the Chinese food place there for some killer egg sandwiches; they are truly the best in the world (and I think my man Brian will back me up on this).
 

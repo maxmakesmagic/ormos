@@ -37,7 +37,7 @@ archive_source:
   sha256: 76990de36d4df55b80ba0944fa7f9057e6a11050f058b7c2cf6e7ac8b51415f7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/670.jpg)
+![](https://i.ormos.uk/73/4e/734e949719e4f250c4493f54a903ad48b2b34cb8bfd18d6fcf4c34b025dfd1de.jpg)
 
 The Buffalo Bills. The Minnesota Vikings. Hubert Humphrey. Ben Rubin. Add to that list of talented bridesmaids waiting to be brides Kamiel Cornelissen, who fell in the Finals for the second consecutive Pro Tour stop.
 
@@ -49,7 +49,7 @@ Mikey P. evened the score in a long Game 2. After agonizing over his choices, he
 
 Game 3 saw a rare "what does that do again?" moment in a Pro Tour final. After getting Pustilnik to tap his 1-power Benalish Trapper, Cornelissen played Juntu Stakes ("Creatures with power 1 or less don't untap during their controller's untap step"), causing Mikey P. to grab the card and scratch his head. When, on the following turn, Cornelissen brought out an Ancient Kavu, it looked as though he was in complete control. The turn afterward, his Power Armor looked as if it was going to completely shut the door. During Cornelissen's End of Turn Step, however, Pustilnik played Dismantling Blow, complete with Kicker, on the Juntu stakes, untapping his tapper and gaining two cards as well.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/663.jpg)
+![](https://i.ormos.uk/03/cf/03cf77032bc3fe4956d54b57c15515c2f9fd5b0cf31d585859e2c7f5ef44fd4b.jpg)
 
 The momentum shifted 180 degrees. Cornelissen had stalled on four lands, and now it was an obvious liability - accentuated when he played Meteor Storm. He had knocked Pustilnik down to 9; with more mana, he might have had a chance. Any hopes of trying for the victory via Meteor Storm were dashed when the Stormscape Master showed up again. Facing the possibility of the multiplicity of life loss for him/life gain for his opponent, he had to use his last two cards to kill the Master. Pustilnik pressed the advantage. A Faerie Squadron closed out the game, giving him a 2-1 lead.
 
@@ -59,7 +59,7 @@ Game 5 saw huge momentum swings. Once again, Cornelissen seized the early advant
 
 Cornelissen made an effort to break out with a Serpentine Kavu on the next turn. Mikey P. had a Exclude ready. The Dutchman took advantage of the fact that there was no counterspell mana left by killing the Apprentice with Tribal Flames. It was his last moment of glory.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/667.jpg)
+![](https://i.ormos.uk/4c/ee/4cee8a79f1e873afbc2245f6533ff3c69ee2600c3d406272341a15b12bc5bc71.jpg)
 
 On his turn, Pustilnik played Ravenous Rats, Cornelissen having only one card in his hand. The play became larger when that card was revealed: the Finkel-smashing Rith, the Awakener. Without hyperbole, Mikey P. uttered "Best Rats ever." The crowd exploded. Adding insult to injury, Pustilnik then brought out his Stormscape Master, eliciting another roar from the faithful, and a frown to his opponent's face. The Kicked Faerie Squadron on the following turn was mere icing on the cake, and last Pro Tour on The Boat came to a close.
 

@@ -80,7 +80,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a905.jpg)
+![](https://i.ormos.uk/18/ac/18acc8400582697d20b64a4980055760d52bbbf7f00cb3b42dd726a94af2a9ed.jpg)
 
 Ruel went on the offensive first, summoning a turn 2 Wild Mongrel. Lévy blocked with Dilligent Farmhand and used it to get himself another land, while Ruel summoned a Nantuko Mentor, which could make life very difficult for Lévy unless he drew a direct damage spell.
 
@@ -92,7 +92,7 @@ Ruel did not draw a Forest, thus failing to play his Mongrel on turn 2. He cast 
 
 In the meantime, Ruel pitched a Basking Rootwalla to Compulsion, and after drawing a third land, did the Obsessive Search/Compulsion combo to finally find a Forest, cast Wild Mongrel, and enchant it with Ghostly Wings. Ruel kept riding Compulsion hard, discarding another Basking Rootwalla to it and then casting Bearscape. He also summoned Puppeteer and Metamorphic Wurm, making Lévy's position less than secure.
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a906.jpg)
+![](https://i.ormos.uk/b8/24/b8247fcaa59ef4fa65f9a34a19596ffb55f5269a7bffa144611546da644ce8fd.jpg)
 
 Lévy was trying to play for his Vengeful Dreams, holding most of his cards in hand and allowing Ruel to put more and more creatures into play. He eventually tapped four mana to cast Mystic Zealot, leaving two lands untapped. Ruel cast Churning Eddy, returning the Blessed Orator and one of the lands – thus preventing the Dreams) and attacked with everything. Lévy was forced to lose several creatures in combat, and be left with just Werebear and Mystic Zealot in play. 
 

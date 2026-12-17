@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Carlos Romao vs. Brian Hacker
 
-![Brian Hacker](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm2_1.jpg)
+![Brian Hacker](https://i.ormos.uk/60/9d/609d246939397edc1e9559f13e87dc5080ab379a0a48ea060e3d92936ca43880.jpg)
 
 Newcomers to the professional Magic scene might not recognize the name Brian Hacker, but back when the game was played with cave paintings, Hacker was one of the best. He's often called "The man who taught the world how to draft", and boasts Top 8's at Pro Tour - Dallas and Worlds 1998.
 
@@ -91,7 +91,7 @@ Romao 1 - Hacker 1
 
 Hacker had to send his first hand back in favor of a better six. He matched Romao's [Gold Myr](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) with [Pteron Ghost](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pteron+Ghost) and the two traded. Romao then added [Neurok Spy](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy) and [Moriok Scavenger](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Scavenger) to his team while Hacker's board was an anemic [Wizard Replica](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica) and [Nemesis Mask](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nemesis+Mask). Romao hit for two more and added Myr, Spellbomb and [Arcbound Worker](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker) to the table.
 
-![Carlos Romao](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm2_2.jpg)
+![Carlos Romao](https://i.ormos.uk/27/bf/27bf3987f9da58eb4c84d9a4e5a6319e1667f3b04d89846154422f0db4c4b6e7.jpg)
 
 Hacker frowned and looked at his cards. He stemmed the beats somewhat with a [Myr Enforcer](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) thanks to [Tree of Tales](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tree+of+Tales). The Spy continued to hit, and Romao had [Pewter Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) next. That forced Hacker to Lure up his Enforcer and swing to take down the mighty regenerator before it could get online. He smashed up the Worker in the process. Romao was undaunted. [Goblin Dirigible](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dirigible) gave him more aggression. Hacker stared at a hand of [Echoing Ruin](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin)s and pleaded for a mountain. None came. Romao showed him another Spy, and Hacker extended the hand.
 

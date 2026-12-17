@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mark Wraith*
 
-After a great 8-1 start, Olivier had to win just one out of his last three matches, but he managed to lose the last two in a row so he only had one chance left. His opponent is a former National Champion of Scotland, where he spent a year studying, and he was also in the position of needing to win to make the Top 8.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/886.jpg)
+After a great 8-1 start, Olivier had to win just one out of his last three matches, but he managed to lose the last two in a row so he only had one chance left. His opponent is a former National Champion of Scotland, where he spent a year studying, and he was also in the position of needing to win to make the Top 8.![](https://i.ormos.uk/a2/6e/a26e62d0500732b7e6c4e175e107cb8f8415149fe09e1d5d3d4eadbb75e240e1.jpg)
 
 Game One 
 

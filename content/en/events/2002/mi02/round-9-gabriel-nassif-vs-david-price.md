@@ -74,7 +74,7 @@ render_recovery:
 ---
 Deadguy David Price is smiling just a little wider this afternoon. He's 2-0 on the day so far, and is getting to smash with giant monsters. Nassif is also 2-0, and apparently apprenticing at his school. These two bought beatdown decks at opposite extremes. Nassif got the "good" one, mono-red "R", but it cost him a starting hand of six cards and a starting life total of just nine. Price got the "bad" one, the "J" deck that really needs to draw its heavy-hitting Jade Leeches and Jeskas. However he starts at a healthy seven cards and twenty life.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/pricenassif1.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/apricenassif1.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/pricenassif1.jpg">&#10;            <img src="https://i.ormos.uk/63/86/6386b234f2a2b377762d874d323a8850ab70044c1e88fe99da151d74f08f1b65.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
  Nassif got a pretty good start of Raging Goblin, Goblin Raider and Reckless Charge, but he was stuck at two land. Price had Jailer ready to trade with the Raider, and then answered Firebrand Ranger with Jeska, Warrior Adept. Things were not going well for Nassif.
@@ -95,7 +95,7 @@ Price had to mulligan in the second game, earning a cheer from Nassif. His next 
 
 Two more Weavers followed while Price suffered from Tome Overlaod. Otarian Juggernaut kept the pain to a minimum, but he was still at eight. Another assault put him at two, and facing a lethal assault. Jeska rose to the challenge of protecting him.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/mi02/a599.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Price</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/73/68/73680d0e3f261053fd8d671c19722ad71d7651b88a5cfceb3ac069c1ccb199a2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Price</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 He was already despondent. Nassif had a Barbarian Ring out, and to survive the attack Price would send three more cards to his graveyard, putting him one card off of threshold. If he had any spell he would win. Price gamely went through the motions, but accidentally activated his Jeska instead of blocking with it. Fortunately, Nassif had a spell in hand, so the error didn't matter.
 
@@ -107,7 +107,7 @@ Now it was Nassif's turn to mulligan. Price smelled blood as soon as Nassif fail
 
 Price's hand was gangbusters: Two forests, a mountain, Jeska and Jade Leech. If he could draw a land, the game was his. Nassif led with second-turn Raging Goblin, not auspicious. Price put it on ice with Juntu Stakes. He failed to draw land number four, but he got ready for the worst with Jalum Tome.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/mi02/a982.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gabriel Nassif (on the right)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7c/0a/7c0acf04d49671a1d6b7b1d904fa9e0d82d1d1d94c982ea0d11c35e86e6d88cc.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gabriel Nassif (on the right)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Well, it was the worst. He drew a non-land, then cycled into a non-land. His draw for the following turn: Not land.
 

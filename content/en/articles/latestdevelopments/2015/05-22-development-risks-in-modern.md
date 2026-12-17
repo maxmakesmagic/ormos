@@ -86,9 +86,9 @@ It's also important for us to not allow the possibility of problems in Modern to
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Preordain)](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
+[![](https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg)](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
+[![](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
 
 I've heard arguments that cards like [Preordain](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) are needed to make control work in Modern, but realistically, they would be much more powerful in combo decks than the control decks. This is one of the risks of having cheap card filtering, and one of the reasons we moved away from doing it in Standard. We print cards like [Anticipate](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate), but I don't think we will make another one-mana cantrip with card selection attached to it any time soon. It just doesn't incentivize the kinds of games we want to see play out.
 
@@ -191,7 +191,7 @@ I don't foresee fast mana being a thing that we take out of the game entirely—
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=4753)](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=4753)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flashfires)](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfires)
+[![](https://i.ormos.uk/4a/ba/4aba8744639e3bbe5f0d6017a9e814f2df26dd824d2b54918687f8b9f4b9f966.jpg)](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfires)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=15873)](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=15873)
 

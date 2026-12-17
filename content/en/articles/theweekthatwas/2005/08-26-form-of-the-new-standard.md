@@ -168,7 +168,7 @@ But if you scratch the surface of the Top 8, a new deck archetype took 5th, 6th,
 
  
 
-![Krark-Clan Ironworks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark-Clan+Ironworks)
+![Krark-Clan Ironworks](https://i.ormos.uk/70/58/7058699f9b7e0edf41f5b9e4183b7a757d050d51dd129987bde09b64e133560d.jpg)
 
 While the deck was capable of casting its eponymous spell on the fourth turn, about two-thirds of the time they were intrigued by its power but wary of artifact removal. When *Ninth Edition* was released they were able to forgo their reliance on the Ironworks for acceleration and turn to the source all good red mages have relied upon for their [Arc-Slogger](https://web.archive.org/web/20050826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger)s since Pro Tour-Kobe – [Seething Song](https://web.archive.org/web/20050826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song).
 
@@ -192,7 +192,7 @@ The secret to winning the [Tooth and Nail](https://web.archive.org/web/200508260
 
  
 
-![Form of the Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Form+of+the+Dragon)
+![Form of the Dragon](https://i.ormos.uk/b2/c7/b2c7d784761a15ee9d2cc3ff15a84744dcbeff47c975500ef0b9070ab61a7c3b.jpg)
 
 While the deck is the first exciting development for the new Standard format its poor matchups against monoblue and BlueTooth may relegate the deck to Tier 2 status in the coming weeks if Islands continue to be a popular strategy.
 

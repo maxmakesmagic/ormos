@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Anthony Alongi* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/957.jpg)
+![](https://i.ormos.uk/3a/01/3a01d79ae594c6fdc3288807d75b9ccfeec6a0b284ecd471f411812e55175ad9.jpg)
 
 ### THE MATCHUP
 

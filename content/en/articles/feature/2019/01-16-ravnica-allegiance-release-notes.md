@@ -277,7 +277,7 @@ Thrash
 
 There are five nonbasic lands in the *Ravnica Allegiance* set that each have two basic land types.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)](https://web.archive.org/web/20190116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine)
+[![](https://i.ormos.uk/86/6c/866c76ce5e6da4044ee0a49d385a3c2163d5bdcdeba414cff7d40b769258706e.jpg)](https://web.archive.org/web/20190116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine)
 
 Godless Shrine  
  Land — Plains Swamp  

@@ -97,7 +97,7 @@ render_recovery:
 
 Zipping around the tables for the first draft of the day there were a few spicy little stories coming from the draft tables today
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/table8.jpg)*It's tough at the bottom.
+![](https://i.ormos.uk/d5/97/d5975881504bc6061fd389d98bf1c2e1e9a985bb8d17525ca57f5971b693a266.jpg)*It's tough at the bottom.
 
 *   The bottom draft pod for day two was probably one of the most powerful of any in the room for the first draft of the day. For those amateurs that just sneaked in it must have been a little overwhelming to find Raphael Levy, Olivier Ruel, Rogier Maaten and Quentin Martin all cracking packs at the same table.
 *   The brothers Ruel are both officially addicted to dragons. Antoine took a [Vorosh, the Hunter](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorosh%2C+the+Hunter) early in *Planar Chaos*, and was soon shipped two copies of [Oros, the Avenger](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oros%2C+the+Avenger). Not to be outdone, Olivier has a Vorosh of his own, along with Numot, The Devastator. With a [Body Double](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Body+Double) to effectively bring his count to three too, he seemed pretty happy with his deck. There was even Jhoira in there to allow him to suspend his massive flyers and avoid their awkward mana costs.
@@ -127,7 +127,7 @@ Raphael Levy 0 - 1 Quentin Martin
 
 Levy had the unsurprising turn 2 suspend of [Giant Dustwasp](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Dustwasp) to start, while Quentin was all for some suspending himself, with Knight of Sirsi. Raph's draw left him without a play for turn five, having played a [Nessian Courser](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser) on turn three, but not being able to effectively swing into the face of [Oriss, Samite Guardian](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oriss%2C+Samite+Guardian), and later [Poultice Sliver](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Poultice+Sliver).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r10levy.jpg)*Levy wonders, 'So where are my Dustwasps?'*
+![](https://i.ormos.uk/ad/fb/adfbc40538b50f9ecb8fe09d8d569ce2329210be31c38631adfd68cee9400823.jpg)*Levy wonders, 'So where are my Dustwasps?'*
 
 When [Lucent Liminid](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lucent+Liminid) came along, Raph looked in a bit of a spot. Oriss would make for some very sticky combats for him, and Quentin had enough creatures to both keep back blockers and come in for a little each turn. Raph used [Reality Acid](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Acid), then [Dream Stalker](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Stalker) to bounce his [Reality Acid](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Acid) to take down the 3/3 Enchantment Creature, and passed.
 
@@ -146,7 +146,7 @@ Quentin Martin wins 2-0!
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r11Mattias.jpg)*Mattias Kettil*
+![](https://i.ormos.uk/aa/b4/aab4056fc5645c660146be7357470a96cd68eecc8803df81a3bfe4246c6568ca.jpg)*Mattias Kettil*
 
 While Mattias is a native Swede, his opponent came a long way to battle this weekend, and has no intention of losing now that he is here. Now, there are a lot of good intentions around, but Kenji Tsumura has all the tools to back them up with action. Widely regarded as one of the best players on tour, Kenji shows no signs of slowing down
 
@@ -170,7 +170,7 @@ Kenji played a [Pallid Mycoderm](https://web.archive.org/web/20070506000000/http
 
 Mattias refilled with [Brain Gorgers](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Gorgers) and a morph, and was able to double block [Sporesower Thallid](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sporesower+Thallid), but was stopped by [Pallid Mycoderm](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pallid+Mycoderm)'s ability and a [Feebleness](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feebleness). Sensing the kill was near, Kenji dropped a second [Pallid Mycoderm](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pallid+Mycoderm) into play. Even without the much talked about [Sprout Swarm](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm), he was playing dirty pool with his Saproling generators.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r11tsumura.jpg)*Kenji Tsumura*
+![](https://i.ormos.uk/cf/af/cfafe4be67b112bbc82e9bbfd79a592d6160bc527f1cbc09732a9ad3695cf4d6.jpg)*Kenji Tsumura*
 
 Kettil wanted in on this action, and used [Enslave](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enslave) to steal [Sporesower Thallid](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sporesower+Thallid), who remained tapped, and as such couldn't stop Kenji's next swing dropping Kettil to 2. When Kenji played another creature, there was no way the lone stolen fungus would be enough.
 
@@ -191,7 +191,7 @@ Kenji Tsumura wins 2-1!
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/redbull.jpg)
+![](https://i.ormos.uk/69/68/6968ca0f0589535865719d2b88cd34bade33f762a9ad551e6894d0b7132da9c4.jpg)
 
 Rich Hoaen is pretty lucky to be here today. His performance yesterday is in no doubt, but after some celebrations running late into the night, he rocked up to his hotel room around 2am. Knowing he needed to be at the venue for 8am on Sunday, he called down to front desk to set an alarm call. There was no reply. He tried to set his phone alarm, but fell foul of time differences and no reception in Europe.
 
@@ -208,7 +208,7 @@ Now he's got his Red Bull, and is doing just fine.
 *by Julien Nuijten*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r12Mueller.jpg)*Andre Mueller*
+![](https://i.ormos.uk/5c/ee/5cee7a716d65440daab4af4c838d1fdb89f54e2cf6e1be84bc4a8b604dc6bdb2.jpg)*Andre Mueller*
 
 We're in round twelve and it's Andre "TrashT" Mueller from Germany against the guy with many names all the way from Brazil. They are right at the top of the tables, and another win here would put them in great shape for a top eight berth, going into drafts 2 and 3.
 
@@ -218,7 +218,7 @@ Andre Mueller 0 - 1 Paulo Vitor Damo Da Rosa
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r12darosa.jpg)*Paulo Vitor Damo Da Rosa*
+![](https://i.ormos.uk/4c/b5/4cb5a13c61fb38ca7e5198b13ac06a5d5c5f684517715f94a0db9282075acec3.jpg)*Paulo Vitor Damo Da Rosa*
 
 Andre played first and both players kept again. Andre played out a third turn morph, but Paulo had the better start again with a suspended Shades of Trokair, [Sinew Sliver](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sinew+Sliver) and then a [Poultice Sliver](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Poultice+Sliver).
 
@@ -626,7 +626,7 @@ Three players went undefeated on day one. Here are their decklists (with full si
 *by Julien Nuijten*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r13Nieminen.jpg)*Tuomo Nieminen*
+![](https://i.ormos.uk/df/d1/dfd16883439835918c0d9840a92fa47bd976bd8a4ccb29ac0ad801539d62bd4f.jpg)*Tuomo Nieminen*
 
 Tiago Chan has quite the **Magic** resume, but somehow or other he hasn't managed to tick off 'Grand Prix Top Eight' on his big list of things to do. For yet another GP he's fighting in good position to get there though, and this round he found himself playing a green deck, in spite of his dislike for the color, against Tuomo Nieminen.
 
@@ -640,7 +640,7 @@ He started off with [Blind Phantasm](https://web.archive.org/web/20070506000000/
 
 Tuomo played first again but had to mulligan, and wasn't liking Tiago's first turn [Mindstab](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindstab).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r13chan.jpg)*Tiago Chan*
+![](https://i.ormos.uk/e5/30/e5303994869f6a3cef2bb862a647650f68a0b92e68afc4af2bc489fa3ae4bd6b.jpg)*Tiago Chan*
 
 Tiago got even further ahead when his [Riftsweeper](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftsweeper) shuffled back Tuomo's [Veiling Oddity](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veiling+Oddity), but he wasn't out of gas yet. He played [Blind Phantasm](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Phantasm), Dream Stalking, Gosammer Phantom and a morph, but then lost his hand to [Mindstab](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindstab) while Tiago had a full grip.
 
@@ -673,7 +673,7 @@ As the final matches fell out, there was good news for some, worse for others. B
 *by Julien Nuijten*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r15bas.jpg)*Bas Postema*
+![](https://i.ormos.uk/a4/22/a422e226d3b882dbe438f576a935c4091f2250334c6c105f6e9cf11d8f5d6d34.jpg)*Bas Postema*
 
 It's the hometown hero playing the old veteran in what looked to be a last-round win-and-in. Bas hasn't really been playing **Magic** recently, but he show up for **Magic** tournaments every now and then and usually performs very well. Samuel won the roll but had to mulligan, and both players had a very slow start, the first plays being Bas cycling Marshaling Cry and Boom/Bust on a land of both players. Llanowar Empath for Bas was the target of Dead(/Gone), and then Bas started to play some creatures while Samuel didn't have anything at all. Essence Warden, Nessian Courser, Stonecloaker, Mistmeadow Skulk and another Llanowar Empath all joined Bas' side of the board while all Samuel could do was Leaden Fists the Stonecloaker. He had a Havenwood Wurm when he got to seven mana, but Bas had been alpha striking for a couple of turns already and the Wurm was irrelevant.
 
@@ -683,7 +683,7 @@ Samuel played first, and kept his hand saying that he might do something this ga
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r15samuel.jpg)*Samuel Korsell*
+![](https://i.ormos.uk/b7/7d/b77d6482cd1df2db48ace62c8d2ac193440b303e01870e1fb4495231bb00d8c4.jpg)*Samuel Korsell*
 
 Bas played first this time and lead off with a Durkwood Baloth and a fifth-turn Herd Gnarr while Samuel had Cloudseeker, Serendib Sorceress and Durkwood Tracker. Bas made sure with the judge that his Gaea's Anthem keeps his sorceressed guys 1/3 before he played it, and had Nacatl War-Pride while Samuel played a Phantom Wurm. The board was really complex at this point, and this turn took about 8 minutes. Bas was now attacking with Durkwood Baloth, Herd Gnarr, War-Pride and 4 copies of War-Pride (using Julien Nuijten player cards as tokens, apparently his favorite, FYI), all powered up by Gaea's Anthem. On Samuel's side of the board, Phantom Wurm, Durkwood Tracker and Cloudseeker were blocking tokens and Serendib Sorceress was tapped, shrinking the Herd Gnarr. Durkwood Tracker tried to kill the War-Pride, but Bas had a Momentary Blink to save it. Ovinize prevented some damage and after everything resolved, Samuel was at seven and had lost his Cloudseeker. Samuel didn't have anything in his turn, and Bas repeated the alpha strike, finishing his opponent off.
 

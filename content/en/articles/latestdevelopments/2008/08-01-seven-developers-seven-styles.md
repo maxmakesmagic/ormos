@@ -97,7 +97,7 @@ There is a lot of good teamwork there, and the whole is even greater than the su
 
 ### Matt Place
 
-![Matt Place](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl48_MattPlace.jpg)
+![Matt Place](https://i.ormos.uk/d7/f5/d7f585cb17813c8005ecd7a3b2139eb34cadcf20facb580348eb161a2804eeff.jpg)
 
 Name: Matt Place  
  Hometown: Kansas City, MO  
@@ -125,7 +125,7 @@ Name: Matt Place
 
 ### Nate Heiss
 
-![Nate Heiss](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl48_NateHeiss.jpg)
+![Nate Heiss](https://i.ormos.uk/6b/f6/6bf6516105f96d6407f86d39b7dd8ae61274baca927ff0f0c62ecb940f31d87c.jpg)
 
 **Name:** Nate Heiss  
 **Hometown:** Pittsburgh, PA  
@@ -155,7 +155,7 @@ Name: Matt Place
 
 ### Erik Lauer
 
-![Erik Lauer](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl48_ErikLauer.jpg)
+![Erik Lauer](https://i.ormos.uk/bc/16/bc16121539fc53a9898ab2ef28643389e4091dec92486e8f50d7b302587b064c.jpg)
 
 Name: Erik Lauer  
  Hometown: Wilton, CT  
@@ -183,7 +183,7 @@ Name: Erik Lauer
 
 ### Kenneth Nagle
 
-![Ken Nagle](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl48_KenNagle.jpg)
+![Ken Nagle](https://i.ormos.uk/b8/4d/b84d798c45e8f96b906844ae355f07d1dd747f7a5b8b998d262b8d1a675d073a.jpg)
 
 Name: Kenneth Nagle  
  Hometown: Huntsville, AL  
@@ -215,7 +215,7 @@ Name: Kenneth Nagle
 
 ### Mike Turian
 
-![Mike Turian](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl48_MikeTurian.jpg)
+![Mike Turian](https://i.ormos.uk/19/4c/194cf5c1a6794d11836a6531e31ce6112f74324e000042aa702506468b3bee91.jpg)
 
 Name: Mike Turian  
  Hometown: Pittsburgh, PA  
@@ -251,7 +251,7 @@ Name: Mike Turian
 
 ### Mons Johnson
 
-![Mons Johnson](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl48_MonsJohnson.jpg)
+![Mons Johnson](https://i.ormos.uk/3e/ab/3eab67245d637c22c0a414196a555b316e0a197e2f966c74cbf3283b7b09d7ba.jpg)
 
 Name: Mons Johnson  
  Hometown: Portland, OR  
@@ -279,7 +279,7 @@ Name: Mons Johnson
 
 ### Steve Warner
 
-![Steve Warner](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl48_SteveWarner.jpg)
+![Steve Warner](https://i.ormos.uk/c1/dd/c1dd8bfb6565e3b9b835aa6f3d8a95e4aab95e7bbc468504b7e9b3c19ab77d8f.jpg)
 
 Name: Steve Warner  
  Hometown: Seattle, WA  

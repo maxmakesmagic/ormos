@@ -451,7 +451,7 @@ Game 8: Phoenixbrose (R/G [Stuffy Doll](https://web.archive.org/web/200703260000
 
 Game observer Nick Carraway comments: *There's something uniquely and exquisitely ironic about a stuffy doll on one side of the board and [The Rack](https://web.archive.org/web/20070326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Rack) on the other.*
 
-<table><tbody><tr><td><div><div><img alt="The Rack" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=The+Rack"></div></div></td><td><div><div><img alt="Stuffy Doll" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stuffy+Doll"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="The Rack" src="https://i.ormos.uk/b7/d0/b7d037958b0561ac388019d69eabce0771beb09c97d965fc6a5d88d99a31c316.jpg"></div></div></td><td><div><div><img alt="Stuffy Doll" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stuffy+Doll"></div></div></td></tr></tbody></table>
 
 Indeed!
 

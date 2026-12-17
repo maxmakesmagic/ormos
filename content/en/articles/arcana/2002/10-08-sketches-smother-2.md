@@ -84,4 +84,4 @@ Here is a large version of the final piece. The gnats are much more visible at t
 
 Finally, here is the card as it appears in the set.
 
-![Smother](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smother)
+![Smother](https://i.ormos.uk/73/73/73736a9c1336884ab913a4ecd82750f875f96f66e6a0be85cfa29412e43b1833.jpg)

@@ -192,7 +192,7 @@ render_recovery:
 
 ### ■諸藤 拓馬/Takuma Morofuji
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat05/t8_morofuji.jpg">&#10;      <i>■諸藤 拓馬</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/44/5d/445d5f72e0b1975219d663afbf0d3195d578e6ba429e0c854def90586a5c13ac.jpg">&#10;      <i>■諸藤 拓馬</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **居住地**：福岡  
 **職業**：薬剤師
@@ -214,7 +214,7 @@ render_recovery:
 
 ### ■信下 淳/Jun Nobushita
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat05/t8_nobushita.jpg">&#10;      <i>■信下 淳/</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/34/e3/34e3ce5564605fcd677e166f0d22cbf568cfe4eedc8b91cebf2c456d2929e728.jpg">&#10;      <i>■信下 淳/</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **年齢**：31歳  
 **居住地**：岐阜  
@@ -238,7 +238,7 @@ render_recovery:
 
 ### ■志村 一郎/Ichiro Shimura
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat05/t8_shimura.jpg">&#10;      <i>■志村 一郎</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/a0/68/a068fcd2e7e66a7eb696f70854a10a7cbdb249ecbf1a4bc2252620c2df931763.jpg">&#10;      <i>■志村 一郎</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **年齢**：23歳  
 **居住地**：茨城  
@@ -262,7 +262,7 @@ render_recovery:
 
 ### ■彌永 淳也/Jun'ya Iyanaga
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat05/t8_iyanaga.jpg">&#10;      <i>■彌永 淳也</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/16/b5/16b5972522c7d86c65e1938b56794f89ab577562912eaf9e4698f8d5f29fa2b1.jpg">&#10;      <i>■彌永 淳也</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **年齢**：18歳  
 **居住地**：東京  

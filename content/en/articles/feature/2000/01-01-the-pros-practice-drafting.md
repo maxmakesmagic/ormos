@@ -63,7 +63,7 @@ render_recovery: []
 ---
 *by Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/USNAT00/images/ProDraft.jpg)
+![](https://i.ormos.uk/47/18/47183bf3f6d6a8fce0b9e94e28aece7ae8b73cdcca0c1feca3af2951aa046ceb.jpg)
 
 With Meatgrinder #1 starting in the main tournament area, many American Pro Tour regulars began arriving at the tournament site. Everyone wants to take a look at the constructed decks being played in the 'Grinders. And there's no better way to pass time between laps through the 'Grinder tables than by doing 8-man booster drafts.
 

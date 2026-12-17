@@ -104,7 +104,7 @@ Brian Davis' career began at Pro Tour-Chicago 1999. He made finals in his very f
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a731.jpg)
+![](https://i.ormos.uk/c8/cb/c8cbcfc63a75cf6062192b55d4d69916263c9dfa6d373a930fa07441659b49e1.jpg)
 
 Jonsson won the coin flip, choosing to play first. Both players kept slow hands in the opening bout of the match, resulting with no creatures being played until Davis's third turn. Davis summoned Militant Monk, only to lose it immediately to Engulfing Flames. Although Jonsson was not casting any creatures, he was easily able to keep up with Davis as he used Chainer's Edict to take out the Petravark on the following turn.
 
@@ -139,7 +139,7 @@ Jonsson never got to cast another spell that game. Davis attacked again, activat
 
 ### Game 4
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a714.jpg)
+![](https://i.ormos.uk/62/54/6254943ab3932b1f7325a7fafd6654825b9e908a1d573465f0e532eafa0b8a7a.jpg)
 
 Unlike the previous game, Jonsson got a perfect opening hand. He summoned Barbarian Outcast and then cast Volcanic Spray to take out a Visionary. He was sitting on more creature removal but did not have the attackers, as Davis used Firebolt to take out the Outcast. He finally drew Morgue Theft to reanimate the Outcast. Davis got stuck on four mana holding a number of expensive cards in hand, but was able to summon Pardic Arsonist. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: e4bdd897e1e1ea5c8f4742830a0681ffb5f142b4a0b59ff49bd3056a7d27179c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a867.jpg)
+![](https://i.ormos.uk/a2/f4/a2f464ee235dc4da82bfe55ebf9ab2738e229608bd5102d3f25d936e10f7a66b.jpg)
 
 Nicolai havde brug for mindst eet point for at komme i top 8. Peter kunne nok ikke nå det, men sejr ville sandsynligvis kvalificere ham til Pro Tour Chicago. 
 
@@ -56,7 +56,7 @@ Peter startede igen. Han så ud som om han havde en dårlig hånd, men han havde
 
 1-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a868.jpg)
+![](https://i.ormos.uk/5d/62/5d625a9c5b7687561c2546c9ef99d20498fdd4f232988e652a4e5eda94af90db.jpg)
 
 Der var kun 9 minutter tilbage da de to gik igang med sidste spil, og Peter prøvede at motivere Nicolai til at spille hurtigt. Det gjorde Nicolai så. I tur to lagde han [Shepherd of Rot](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot) og i tur tre [Rotlung Reanimator](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator), mens Peter lagde [Goblin Sledder](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder) og et morphdyr. Reanimatoren byttede med goblinen, og Nicolai lagde en [Spined Basher](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spined+Basher), da han ikke havde fået et land. Nicolai pressede Peter hårdt ved hele tiden at bruge sin Shepherd for tre samt ved at angribe med sin Basher, der havde fået en krone på. Den blev godtnok slået ihjel i et stort angreb, men den kom tilbage med en [Aphetto Dredging](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphetto+Dredging). Nicolai fortsatte med at bruge Shepherd selv efter Peter lagde sin [Wellwisher](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher), og kunne vinde kampen på 1 liv efter han lagde [Lightning Rift](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) og cyklede [Swat](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swat). 
 

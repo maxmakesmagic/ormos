@@ -80,7 +80,7 @@ As far as Magic tournaments go, I've never really believed in home court advanta
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/qf1sha2.jpg"></div>&#10;&#10;			<div><i>David Sharfman's draft goes smoothly.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/aa/60/aa604e16b6b97289b53e9a233cdd612d3d9189cdd84f4a982ede40cbecc7ea1b.jpg"></div>&#10;&#10;			<div><i>David Sharfman's draft goes smoothly.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -88,7 +88,7 @@ Despite my refusal to believe, two Japanese players are fighting for the title o
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/qf1fuj2.jpg"></div>&#10;&#10;			<div><i>Tsuyoshi Fujita drafts what he would later call his worst deck of the tournament.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ad/dc/addcde7808c4da11bf911ca92a0ae3f64190921c2056d521f8887f8abdd2cd11.jpg"></div>&#10;&#10;			<div><i>Tsuyoshi Fujita drafts what he would later call his worst deck of the tournament.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -108,7 +108,7 @@ Sharfman 1, Fujita 0
 
 Fujita decided to play first again with his aggressive deck, bucking the drawing trend that so many payers had been making in this oft attrition-based format. Unfortunately, his keep was fairly passive. He had only a [Rusted Slasher](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rusted+Slasher) for his first four turns while Sharfman built an Occulus and a [Spin Engine](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spin+Engine). When Sharfman made a [Blisterstick Shaman](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blisterstick+Shaman) to deal with the Slasher, Fujita looked to be in dire straits early into the second game. He stabilized a touch with a [Loxodon Partisan](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Partisan) to stave off the bulk of Sharfman's troops, but the [Spin Engine](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spin+Engine) kept trucking, dropping Fujita to 12. He added a Blade [Sentinel](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel) to his team after combat, bringing him to four creatures.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/qf1sha.jpg"></div>&#10;&#10;			<div><i>Sharfman has a great big American grin for the cameras.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ef/91/ef914f23f6dcd25bd5f0ecbdb46129cf837e31b241280519363aefdaef7e871d.jpg"></div>&#10;&#10;			<div><i>Sharfman has a great big American grin for the cameras.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Fujita thought for a while before deciding to play a [Sky-Eel School](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky-Eel+School) and a [Flayer Husk](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Husk) on his team. He was inching closer to matching the board position that Sharfman displayed, and Sharfman couldn't justify spending most of his mana on the [Spin Engine](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spin+Engine), so he was happy to stop attacking and massage the board. Fujita took advantage of the lull to attack with his Sky-Eels, dropping Sharfman to 17 and adding a [Slash Panther](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slash+Panther) to his team after combat. Sharfman used an [Into the Core](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Core) to stop the Panther and [Flayer Husk](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Husk) cold, but Fujita kept the Husk around with an [Apostle's Blessing](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apostle%27s+Blessing), presumably to equip at a later time to his [Sky-Eel School](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky-Eel+School).
 
@@ -120,7 +120,7 @@ Sharfman 2, Fujita 0
 
 Fujita wasted no time in destroying the [Spin Engine](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spin+Engine) Sharfman played on his third turn, using [Divine Offering](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Offering) to make sure he wouldn't meet the same fate as last game. Unfortunately, he did waste time building a board position. He didn't make a nonland permanent until a [Sky-Eel School](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky-Eel+School) on turn five. Meanwhile, Sharfman had cast [Vault Skirge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), [Blade-Tribe Berserkers](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade-Tribe+Berserkers), and [Auriok Replica](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Replica). Fujita's life slowly ticked down. He attacked with his Eels and added a [Leonin Skyhunter](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter) to his team, but declined to block any of Sharfman's creatures on their next attack. Fujita dropped to 14. Fujita swung with his team, dropping Sharfman to 11.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/qf1fuj.jpg"></div>&#10;&#10;			<div><i>Fujita's face falls along with his fortune.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/d7/2d/d72da93da475e885ab81e9d177e630d366af1c5ee42fa4ecf318e0d1b5d1dc01.jpg"></div>&#10;&#10;			<div><i>Fujita's face falls along with his fortune.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 After untapping, Sharfman went for a huge life swing, using [Vapor Snare](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snare) to bounce Fujita's [Loxodon Partisan](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Partisan). He also aimed a [Blisterstick Shaman](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blisterstick+Shaman) at Fujita himself and swung into a tapped board. Fujita had a [Vapor Snag](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) to bounce the [Berserkers](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+194165), saving himself some damage, but he still dropped to 7. Sharfman rebuilt his berserkers and passed the turn. Fujita's swing back with the Skyhunter dropped Sharfman to 9.
 
@@ -128,7 +128,7 @@ Sharfman once again sent his whole team, but not before blowing up Fujita's Part
 
 "This was my worst deck of the tournament," Fujita said with a smile as he shook Sharfman's hand and wished him luck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/qf1shak.jpg)
+![](https://i.ormos.uk/7a/04/7a04c60a7cba11e88521b84ab2751dccd7f895272c791279f57b1c8c80bd74e5.jpg)
 
 **David Sharfman defeats Tsuyoshi Fujita 3-0 and advances to the semifinals!**
 

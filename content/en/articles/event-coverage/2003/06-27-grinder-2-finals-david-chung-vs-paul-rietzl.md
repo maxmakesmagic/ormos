@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Soul Collector](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Collector)
+![Soul Collector](https://i.ormos.uk/8f/6c/8f6c281c514862b3dfbb8c9f1cd833111f6b20dc949660aa445cdac20b769013.jpg)
 
 The last time Dave Chung was featured here on the Sideboard it was in the finals of the Neutral Ground/ Your Move Games $5000 Grudge Match. After four consecutive seasons of Neutral Ground winning local bragging rights, Chung let the final season's title fall into the hands of up and coming Lucas Galvin.
 

@@ -250,7 +250,7 @@ Click [here](https://web.archive.org/web/20140528000000/http://archive.wizards.
 Win Qualifying Points (QPs) from participating events between 05/28/2014 and 06/25/2014. All players who earned at least 15 Season 7 QPs will receive the Season 7 promo, Gaea's Cradle, on 06/25/2014.   
   
 
-<table><tbody><tr><td colspan="2"><b>Season 7 Promo Card</b> (05/28/2014 to 06/25/2014)</td>&#10;		</tr><tr><td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/card_promo_gaeas_cradle_calendar_nofoil.jpg"><br>&#10;			Gaea's Cradle</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td colspan="2"><b>Season 7 Promo Card</b> (05/28/2014 to 06/25/2014)</td>&#10;		</tr><tr><td><img src="https://i.ormos.uk/87/54/8754d0dd5bf27dc3047660e014f58de7693bf5bcf4e5d0c163bbecb48cd48f29.jpg"><br>&#10;			Gaea's Cradle</td>&#10;		</tr></tbody></table>
 
  **Magic Online Player Rewards**
 
@@ -258,7 +258,7 @@ Win Qualifying Points (QPs) from participating events between 05/28/2014 and 06/
 
 The **Magic: The Gathering** Online Player Rewards program (MOPR) offers players the chance to earn digital promo cards for their monthly **Magic Online** activity. This activity includes playing in tournaments of a sufficient size and/or making purchases in the **Magic Online** Store. [Complete MOPR Rules](https://web.archive.org/web/20140528000000/http://archive.wizards.com/magic/magazine/article.aspx?x=magic/online/rewards/welcome).
 
-<table><tbody><tr><td colspan="2"><b>JUNE</b> from 05/28/2014 to 06/25/2014</td>&#10;		</tr><tr><td><b>Event Participation Promo</b><br><img src="http://archive.wizards.com/mtg/images/digital/magiconline/card_promo_squelching_leeches_calendar.png"><br>&#10;			Squelching Leeches</td>&#10;			<td><b>Store Activity Promo</b><br><img src="http://archive.wizards.com/mtg/images/digital/magiconline/card_promo_dictate_of_kruphix_calendar.png"><br>&#10;			Dictate of Kruphix</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td colspan="2"><b>JUNE</b> from 05/28/2014 to 06/25/2014</td>&#10;		</tr><tr><td><b>Event Participation Promo</b><br><img src="https://i.ormos.uk/f3/93/f393c27efbf98a54b1cfc5dde7fd8ec3d5e6105b9be44cee9d58d28f666bd009.png"><br>&#10;			Squelching Leeches</td>&#10;			<td><b>Store Activity Promo</b><br><img src="https://i.ormos.uk/a7/74/a77450fac2e9f34c89f8e27f979c1cea7703187ace7368491f100833446a85ce.png"><br>&#10;			Dictate of Kruphix</td>&#10;		</tr></tbody></table>
 
  **Magic Online Product Release & Redemption**
 

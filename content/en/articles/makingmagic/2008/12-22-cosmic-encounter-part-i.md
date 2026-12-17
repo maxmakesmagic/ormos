@@ -261,7 +261,7 @@ Here's the lesson for card design: Details matter. While everyone doesn't pay at
 
 On both the *Un*-set designs, for example, I crammed the cards full of as many jokes as I possibly could. (Many of *Unglued*'s jokes are explained [here](https://web.archive.org/web/20081222000000/https://magic.wizards.com/en/articles/archive/get-it-2004-08-16-0).) I knew the key to humor was exploiting each and every opportunity.
 
-![Rocket-Powered Turbo Slug](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rocket-Powered+Turbo+Slug)
+![Rocket-Powered Turbo Slug](https://i.ormos.uk/2d/be/2dbe32c79ec0a6d30083bc590e1e1e798b78d7a2b8e0d1e405ee2d9abb1a0357.jpg)
 
 One of my favorites was in the layout for [Rocket-Powered Turbo Slug](https://web.archive.org/web/20081222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rocket-Powered+Turbo+Slug); the Slug is running so fast that it mixes up the words to the flavor text. If you take the time to unscramble the letters to recreate the flavor text you get: "Did you go through all that trouble just to read this?" Did I have to go to that level of detail, a joke designed only if players are willing to descramble it? Yes, I believe I did. I believe the set is that much better a design for me taking the time to weave the theme down to the minutiae. Little things *do* mean a lot.
 

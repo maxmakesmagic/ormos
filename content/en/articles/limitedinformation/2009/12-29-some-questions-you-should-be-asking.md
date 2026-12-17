@@ -95,7 +95,7 @@ render_recovery:
 >  "Should I [Shock](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) my opponent's [Llanowar Elves](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)?"  
 >  "Should I sacrifice all my artifacts to [Thopter Foundry](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry) to try to kill my opponent next turn?"*
 
-![](http://wizards.com//mtg/images/daily/li/li45_topsOfCards.jpg)  
+![](https://i.ormos.uk/73/4b/734b256016fa4c3a8c6bbb208ee65631e962e2e80f4347e3c5229970d04ac1be.jpg)  
 
 I'm sure you both hear and ask yourself questions like these all the time when you play limited. Why am I sure? Because every one of these questions need to be answered in order for your game (or draft, or deck construction) to progress.
 
@@ -105,7 +105,7 @@ To put it in non-card terms, if someone asked you "Should I drop out of Harvard 
 
 These questions are questions about what you must choose to do, not why you should make decision A or decision B (or perhaps a non-obvious decision C). 
 
-![](http://wizards.com//mtg/images/daily/li/li45_whatIf.jpg)
+![](https://i.ormos.uk/75/7e/757e96f17261a9cac72a8e82c0cb52dfc7a77dc9ceb462dcdf045d7945c8a0b1.jpg)
 
 In order to make proper decisions, you need to ask the right questions. So, instead of asking yourself "Should I [Giant Growth](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) here?" you should ask yourself things like "Is there a better time for me to cast this [Giant Growth](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth)?" and "What happens if my opponent also has a trick?" 
 
@@ -113,7 +113,7 @@ So join me for a stroll down Abstract Lane, and hopefully you'll see some new wa
 
 Questions in Deck Building
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Naturalize)](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)
+[![](https://i.ormos.uk/75/fe/75fe769346e233b72857b52a2af805f0fbe07b38ae7c574cee107410e3a42ff0.jpg)](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)
 
 You're playing in the Booster Draft Top 8 of a [Grand Prix–Boston](https://web.archive.org/web/20091229000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/boston09) Trial. The pack prizes don't really matter for you; ultimately you are just concerned with winning the event and getting those three coveted byes.
 
@@ -133,7 +133,7 @@ But if you have a normal deck that is neither particularly strong or weak agains
 
 You need to decide if it's worth having a card that might not be particularly relevant against most of your opponents, but will be excellent against your probable finals opponent, or a card that will always be mediocre.
 
-![](http://wizards.com//mtg/images/daily/li/li45_postsNaturalized.jpg)  
+![](https://i.ormos.uk/c3/24/c3241cd0c63ddfaf630a8a840192c3002e873c698fb2e54bbbbf871c8f1ed402.jpg)  
 
 If you passed a lot of Borderposts, that might tip the balance in [Naturalize](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)'s favor because it will have blowout potential against a good portion of your opponents (can you imagine how far behind your opponent would be if you [Naturalize](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)d their Borderpost and then played a three-drop when they had a mere one land in play? Ouch!). If you get passed a ton of good Jund cards really late, that also might tip the balance in [Naturalize](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)'s favor as it suggests that there are probably a number of blue and white drafters at the table, colors that are known for having above-average amounts of artifacts in *Shards of Alara* Block Limited.
 
@@ -141,7 +141,7 @@ But, if your deck has someone questionable mana, then that might tip the balance
 
 "Should I Use my Giant Growth Here?"
 
-![](http://wizards.com//mtg/images/daily/li/li45_gg.jpg)
+![](https://i.ormos.uk/3d/c2/3dc2bb258ef6da8e23c3f10417c1ee03852d63a8993fdbc4f62049114eb1ada4.jpg)
 
 Whenever you are considering using a combat trick, you have to ask yourself "What's the worst thing that could happen?" and "Is it actually even that good for me if my opponent has nothing?"
 
@@ -153,7 +153,7 @@ If you have two 2/2 creatures blocking a 5/4, then you would almost never want t
 
 Why? 
 
-![](http://wizards.com//mtg/images/daily/li/li45_gameState1.jpg)  
+![](https://i.ormos.uk/28/ea/28ea485734946f823e4cb8aa4a5f6e9968206a1f5b0c4843928997b01bb9dcaf.jpg)  
 
 Because even if everything goes well, and your opponent does not have a trick to destroy you with, then it's not even clear that anything good has happened to you. In most mid- to late-game situations, a [Giant Growth](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) is worth more than a 2/2. So this is a clear example of a situation where the risk outweighs the reward.
 
@@ -163,7 +163,7 @@ Imagine that you can use a [Giant Growth](https://web.archive.org/web/2009122900
 
 What do you do?
 
-![](http://wizards.com//mtg/images/daily/li/li45_gameState2.jpg)  
+![](https://i.ormos.uk/8a/fc/8afcbc9dc45d29db6b43c213199aaafb35123d7541b61c4d641e68fb70cb78a2.jpg)  
 
 There's no one right answer to this type of question, especially when it's as abstract as the one that I've just posed.
 
@@ -185,7 +185,7 @@ Interestingly enough, this question is a lot harder to address in the abstract t
 
 If you have a strong preference for drafting either white or black, and the pack isn't particularly heavy in the color that you prefer, then you should just follow your preference.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Terror"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pacifism"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Terror"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism"><img alt="" src="https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg"></a></div></div></td></tr></tbody></table>
 
 Let's say you don't really have any preference between the two (your preferred decks to draft might be blue-white and blue-black) then you should look at the pack to know which way you should go with your pick. Pay particular attention to what the third best card in the pack is. If the third best card in the pack is white, then you should almost certainly take the [Terror](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) as it's likely that the person two to your left will take the other white card.
 
@@ -193,7 +193,7 @@ But without a clear indicator, this pick could definitely go either way. But eve
 
 When Statistics Don't Matter
 
-![](http://wizards.com//mtg/images/daily/li/li45_falloutSplash.jpg)  
+![](https://i.ormos.uk/7a/93/7a93f1ddfd9e118f71763af32e106ac1f5f2f93bf67be3609b53d222a552d764.jpg)  
 
 You can calculate the odds of whether or not your opponent has his or her only [Volcanic Fallout](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Fallout). But the odds themselves don't always matter. If your opponent is playing like he or she has [Volcanic Fallout](https://web.archive.org/web/20091229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Fallout), then you need to respect that. 
 

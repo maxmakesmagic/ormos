@@ -68,7 +68,7 @@ archive_source:
   sha256: d32a5f75cc11b77dc2a31f9256ca56436d46d4d5a911a1a305348a7aa9620381
 render_recovery: []
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm5)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm5)
 
   
 [Pat Cox  
@@ -80,7 +80,7 @@ vs.
 Kai Budde  
  (Draft) 
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm7)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm7)
 
   
 [Shouta Yasooka  
@@ -97,7 +97,7 @@ Both players in this feature match have impressive histories. Brad Nelson burst 
 
 Budde, on the other hand, has probably had more words written about him than any player not named Jon Finkel or Brian Kibler. Other than Jon Finkel, no player has ever been as dominant or as unbeatable as the man nicknamed the German [Juggernaut](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut). Despite retiring from the game for work, Budde has still popped up at the occasional event, taking advantage of his Hall of Fame status, not to say that he wouldn't be qualified by other means if he needed to be. I mean, the man won seven Pro Tours, seven Grand Prix, and was Player of the Year four times. Summed up: he is not bad at *Magic*.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r6_budde_vs_nelson.jpg)
+![](https://i.ormos.uk/17/c5/17c51333d1ecced2aa1b69d10bde5ef8c39dba9b1482a418c2270c9a6c3f0cbe.jpg)
 
 *Kai Budde, the German juggernaut, goes up against Magic Online juggernaut Brad Nelson.*
 
@@ -111,7 +111,7 @@ Nelson added the first creature to the board, playing a [Crypt Creeper](https://
 
 Budde did a good job of delaying its impact on the board, using [Vanishment](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vanishment) to put it on the top of Nelson's library. He also began attacking with a [Gryff Vanguard](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gryff+Vanguard). When he added a [Lunar Mystic](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lunar+Mystic) to his team, Nelson went to work. Sacrificing his Executioner to a [Bone Splinters](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters), Nelson killed the [Flowering Lumberknot](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowering+Lumberknot) and Vanguard on Budde's side, drawing himself three cards in the process. He added a couple more creatures to his side and began to attack. Budde was running thin on creatures and had to try and stay alive as best he could. He used [Crippling Chill](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Chill) to stop the Harvester for a couple of turns, using his Mystic to draw into an extra card. Unfortunately, it wasn't anywhere near enough. With the Harvester out, Nelson had no reason to avoid overextending, and he came out ahead on cards every time a creature died in combat. Budde was in no shape to fight that and conceded within two turns, facing down seven creatures from Nelson: one for each life point he had left.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r6_nelson.jpg)
+![](https://i.ormos.uk/b4/27/b427694b4d44049c0048d5119bbe2f97cdf30cbf986f46de70301ca57a9cf43c.jpg)
 
 *Nelson havests some cards and a win, giving him a leg up in his match against his Hall of Fame opponent.*
 
@@ -125,7 +125,7 @@ Nelson once again got a long sigh out of the German [Juggernaut](https://web.arc
 
 Budde wasn't without hope, though. He made a [Flowering Lumberknot](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowering+Lumberknot) and enhanced it with a [Druid's Familiar](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid%27s+Familiar) on the following turn, giving him a thirteen point attack. Nelson decided to chump block the Knot with his Traders. Just as things were swinging in Budde's favor, a haymaker swung it firmly back into Nelson's. [Undead Executioner](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Executioner)s were played and immediately sacrificed for a [Bone Splinters](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters), killing both the Knot and the Familiar, drawing three cards in the process. Nelson attacked, dropping Budde to 5. Budde kept trucking, however, attacking Nelson down to nine with his two fliers before playing a third [Gryff Vanguard](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gryff+Vanguard). All of a sudden, Nelson was one attack away from dying! Despite the absolute glut of cards that he had been drawing, they were almost entirely lands. Even after a series of backbreaking plays from Nelson, he could do nothing to stop Budde's nine power of fliers and conceded after drawing his card. Even Budde was stunned as Nelson began to quietly scoop up his cards.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r6_budde.jpg)
+![](https://i.ormos.uk/cc/4c/cc4c9c952e6c8249942b953958f663b17d34d151d94af3aeeaca8786d407cdef.jpg)
 
 *Kai Budde: "He's not bad at Magic."*
 

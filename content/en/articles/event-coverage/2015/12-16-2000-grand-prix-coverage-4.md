@@ -44,7 +44,7 @@ archive_source:
   sha256: 0c34ed0839c1a7c5d85efcc792663ff5a864909e00a211574d36093a17ea4010
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBA00/879.jpg)
+![](https://i.ormos.uk/f7/fd/f7fd0611ed88582f6eea46c1c65c5f5cfffe54c06d75f1a8c50f7520dcfc4828.jpg)
 
 "This is a dream come true" were te first words out of Hugo "Ocho" Araiza's mouth upon winning his final match against Chilean Walter Witt. "I'll never forget this day." At 27, Ocho, a native of Mexico City, Mexico, began late in the game, starting just three years ago in his hometown's top gaming store, Necro Tower. 
 

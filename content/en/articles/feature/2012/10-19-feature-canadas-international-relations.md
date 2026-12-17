@@ -67,7 +67,7 @@ For Canada's Alexander Hayne, despite winning Pro Tour *Avacyn Restored* earlier
 
 Until now, Mana Deprived has been a purely Canadian team. The Home of Canadian *Magic*, even! But Hayne decided it was time for them to diversify.
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/hayne_ptrtr.jpg"></td>&#10;			<td><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/kuo_ptrtr.jpg"></td>&#10;		</tr><tr><td colspan="2"><i>Alexander Hayne and the rest of Team Mana Deprived have expanded their roster outside of Canadian borders, as Tzu-Ching Kuo and Hao-Shan Huang (not pictured) have joined up with the Canadians to prepare for upcoming events. </i></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/hayne_ptrtr.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/22/78/22782ef1df438de5655af0c9888c826d42b2b5d334f330630e550c02143cbdbf.jpg"></td>&#10;		</tr><tr><td colspan="2"><i>Alexander Hayne and the rest of Team Mana Deprived have expanded their roster outside of Canadian borders, as Tzu-Ching Kuo and Hao-Shan Huang (not pictured) have joined up with the Canadians to prepare for upcoming events. </i></td>&#10;		</tr></tbody></table>
 
  
 

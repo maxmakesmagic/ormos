@@ -106,7 +106,7 @@ Borut tried to cycle for help but it was really impossible. Another [Necro](http
 Borut: "Nothing else?"  
  Pierre: "I think this might be good enough."
 
-![Haunting Echoes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Haunting+Echoes)
+![Haunting Echoes](https://i.ormos.uk/44/15/4415850aee19fb9ec1315a9084e469dfd5343789ef7cad83eb3e2c19f3f87bf1.jpg)
 
 Two cycling lands briefly too [Arcanis](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis) out of the table but a glimpse at Pierre's hand showed that wouldn't last long. Another [Necro](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necro)mancer brought [Arcanis](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis) back.
 

@@ -98,7 +98,7 @@ render_recovery:
   - Reprocess
   occurrences: 85
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a901.jpg)
+![](https://i.ormos.uk/0d/6e/0d6ecf74445ef24e656fbb9b1fe5548c794879be6477f95677bd000d4d819cf4.jpg)
 
 All four of the Round 6 Feature Matches are between undefeated players to see which four of them will get to go to sleep tonight without a loss in the Standard format. 
 
@@ -110,7 +110,7 @@ Both players are playing Psychatog decks—Carlos has the more traditional build
 
 Jin kept looking for land with cantrips, mainly two Repulses on the Nightscape Familiar Carlos kept playing, and another Ice on a land. Jin finally got his land situation straightened out, but not before Carlos got both the Familiar and a Psychatog in play.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a900.jpg)
+![](https://i.ormos.uk/a7/e1/a7e1b3fe82cd6e36d0ffb2401e96bde0a833226037e086efcbb38c395d460923.jpg)
 
 Jin got out his own Familiar to stem the bleeding, but his attempt at a Flametongue Kavu was nullified by a Circular Logic. On Carlos's following turn, Jin tapped out to Ice one of the Brazilian's seven lands, and then was forced to chumpblock the Psychatog with his own Familiar for fear of dying to a Fact or Fiction-fed monster. Had he simply tapped the 'Tog, he could have kept his Familiar.
 
@@ -120,7 +120,7 @@ Both players spent the next few turns trying to build ideal hands, playing in vi
 
 Carlos Eduardo Romao 1- Jin Okamoto 0
 
-![](http://www.wizards.com/sideboard/images/worlds02/a899.jpg)
+![](https://i.ormos.uk/4c/a5/4ca5c7fafc92291773b3f5c99cbf28560f148f572e3dc4112f93ec2f319851a4.jpg)
 
 Romao sideboarded in a handful of Duresses for Game 2, and they came in handy. He cast one on each of the first two turns, nabbing a Counterspell and a Circular Logic. Jin put out a Nightscape Familiar, but the Carlos flipped over five cards in a nightmarish Fact or Fiction: two lands, two more Facts, and a Deep Analysis. Jin shook his head, sighed, and then split the piles. Carlos kept a Fact and the lands.
 

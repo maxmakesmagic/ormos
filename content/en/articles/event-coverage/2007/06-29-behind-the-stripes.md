@@ -80,7 +80,7 @@ Looking for [the latest stories](https://web.archive.org/web/20070629000000/http
 
 Welcome to the other side of the curtain!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/Gavin.jpg)
+![](https://i.ormos.uk/28/3b/283b4ca7cb5018ddb3266e7a8da58f7f807e41106ba3b7ca54491198672581d4.jpg)
 
 Just like that proverbial wizard in the emerald city, the judge program works hard to provide for you, our players… but the inner workings are shrouded in mystery. There's no good reason for it really; many players have just developed a long-distance relationship with their striped counterparts. This weekend, we're going to take a trip behind the curtain (both physically and metaphorically), and show you why judging a Pro Tour (and judging in general) is the best gig in town.
 
@@ -90,7 +90,7 @@ So… on to Pro Tour-San Diego!
 
 Just like the players, top judges from all over the world… no less than 65 of them… have descended en masse on sunny San Diego for the PT this weekend. From an administration perspective, the Two-Headed Giant format is a little … "unruly," let's say… so with that in mind Wizards has provided an exceptionally large and experienced crew to help things go smoothly.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/judges.jpg)*Your Pro Tour-San Diego judging staff.*
+![](https://i.ormos.uk/2d/dd/2ddd8639085a4c0ea9b6bdc3b7c936d810c7320f83e3c5c94861780e0a3c905d.jpg)*Your Pro Tour-San Diego judging staff.*
 
 The upshot is that a lot of interesting things have already happened this weekend from a judging perspective, and it's only going to get more intense. Hopefully, we'll get some crazy stories from judges about their travel adventures en route to the venue, wacky after-hours drafts, the Elder Dragon Highlander league, fancy dinners, 2HG rules oddities, and a look at why the heck people travel thousands of kilometers to put on the stripes (Hint: it's all about the people!). I say hopefully because Pro Tours are high-pressure, high-energy, high-tempo events… even with a staff of 65 we can never be sure how it's going to shake out. Instead, I'll just let you know what happens, as it happens, from our perspective on stage.
 
@@ -112,7 +112,7 @@ The relevance was immediately obvious today when a team was effectively eliminat
 
 Most of the excitement of a Pro Tour happens at the venue itself, but for a "lucky" few the adventures start even earlier… before they arrive. In San Diego this weekend, we have judges from as far away as England, Australia, Spain, Korea, Japan, Finland, Mexico and Argentina (among others). With this many people traveling that far, some mishaps are inevitable… but this weekend has been a bit fubar. A number of bad storms in the U.S. on Wednesday night resulted in a cascade of canceled and delayed flights. The end result is that we've lost a couple of staff members completely, stuck overseas for more than a day, and a few more aren't arriving till this evening.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/camel.jpg)*Fortunately, nobody had to get too creative.*
+![](https://i.ormos.uk/ff/5b/ff5bfc5efa34b9a2be05c826014ab92d0c515a05e3f5831135b9da7a1f04b3df.jpg)*Fortunately, nobody had to get too creative.*
 
 Nicholas Glick, a friend of mine from Spain, spent twelve hours getting here… three of them being delays in his flight out of Philly. Fortunately, the trans-Atlantic span was spent chatting up two girls in the seats next to him; the DCI takes such good care of us.
 
@@ -126,7 +126,7 @@ Me, I got off lucky. The delays out of Toronto (the penultimate leg of my five-c
 
 ### Friday, June 29: 4:30 p.m. - A Thousand Damage to the Dome
 
-![Volcano Hellion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcano+Hellion)
+![Volcano Hellion](https://i.ormos.uk/35/f7/35f741e7363660b68d207760382572b8925c7dd2a83b50c0bac8f64a6f973025.jpg)
 
 One of the fun (if a little vicarious) things about judging is the opportunity to see truly spectacular, or spectacularly goofy, plays from a good vantage. Usually, judges watching a match aren't watching the play itself, but rather things like the players' hands, tapping of lands, pace of play, etc. When something interesting happens, though, the macro view of the game comes into view.
 
@@ -148,7 +148,7 @@ Normally, this phase passes quickly as teams are eliminated from the main event.
 
 ### Friday, June 29: 9:00 p.m. - Two-Headed Giant Judge Draft
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/JD1.jpg)*Lee Sharpe complains that his MTGO hax don't work in paper.*
+![](https://i.ormos.uk/f2/44/f244ce278b132f8f3909e0cc5c1804644c12e6f1bd5274b496d44a90f84d5108.jpg)*Lee Sharpe complains that his MTGO hax don't work in paper.*
 
 "You should put that on there."  
  "Okay. Now get in there with that."  
@@ -158,13 +158,13 @@ Normally, this phase passes quickly as teams are eliminated from the main event.
 
 Head judge Toby Elliott has made teambuilding one of his primary goals for the weekend, and he kicked it off with a private judge draft Thursday night. Ostensibly, the point was a little last-minute familiarization with the format, but really it was just a chance to sit down with old and new friends for a few hours and smash face. The pairings were engineered for maximum fun, and with the exception of a few sugar-induced draft violations by yours truly, and the fact that every team drafted at least 4 copies of Snapback, it went off without a hitch.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/JD2.jpg)*Unlike nearly every other match in our tournament, this table featured double-digit pro points. Yikes.*
+![](https://i.ormos.uk/0c/9a/0c9aeb7c05d14b00847a7e05a9b508a772c411e671f78f91830b69dae662fcb0.jpg)*Unlike nearly every other match in our tournament, this table featured double-digit pro points. Yikes.*
 
 It goes without saying that most judges aren't pro-caliber players, but a few of the participants sport a PT history from the floor; unbeknownst to him, there was a small conspiracy to make sure Duncan McGregor's team went down in flames.
 
 One really good thing about the practice draft was the revelation many of us had about the timing. 40 seconds just isn't very long… at all. True, it would have been easier with proper card valuations done ahead of time, but most of us were struggling to think things through in time.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/JD3.jpg)*What judging the PT is all about: new and old friends, from far away.*
+![](https://i.ormos.uk/76/fb/76fb45d3822fc121fa10900eeb10bb7a0d0b8b9b68c244030fe322b0f32fca86.jpg)*What judging the PT is all about: new and old friends, from far away.*
 
 An hour and a half of laughing and stumbling along later, we had our decks built and the judge battle ensued. The 2-0 teams were Adam Shaw and Johanna Virtanen, Will Colley and Eric Shukan, and Tony Mayer with … sigh… Duncan McGregor. Diane Colley and I went 1-1 with green-white and black-red, running the heavy sliver gambit, but we blame our loss on (\*Rolls a die\*) … mana flood.
 

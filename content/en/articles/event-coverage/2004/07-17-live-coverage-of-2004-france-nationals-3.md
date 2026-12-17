@@ -44,7 +44,7 @@ archive_source:
   sha256: 64c94b86f4ba606f6b437c98df1fa4d083985d12275177fff5e9677a5fa12845
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/frnat04/fm5_1.jpg)
+![](https://i.ormos.uk/8e/94/8e94f1f5aea48cd76f9fa1ac34c00e2a8bc9425b1861d0c985e275aac8cee9df.jpg)
 
 This match between two of France's top players will not only determine who moves to 4-1 but also help decide who's the best player in their apartment - they are flatmates !
 

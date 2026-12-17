@@ -127,7 +127,7 @@ The Izzet deck is all about utilizing instants and sorceries to great effect, es
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Street Spasm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Street+Spasm"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Eternal Witness" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Eternal+Witness"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Street Spasm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Street+Spasm"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Eternal Witness" src="https://i.ormos.uk/5e/28/5e288c7e1c36642158fa8cf3829a70afc300be64482df08ab6820f82bdc545fa.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 I managed to drop an overloaded Street Spasm on Mark during our second game, clearing his board. Now, admittedly, his deck was quick to reload by his casting [Eternal Witness](https://web.archive.org/web/20120827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) and retrieving Jarad. But, considering I had killed four of his creatures with the Spasm, I managed to get the win in both of our games.
 
@@ -161,7 +161,7 @@ To my chagrin, though, he proceeded to use Dreg Mangler to great effect in bashi
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Dreg Mangler" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dreg+Mangler"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Dissipate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dissipate"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Dreg Mangler" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dreg+Mangler"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Dissipate" src="https://i.ormos.uk/24/19/24193a272ff6adb9dbe73a3286df65b0cf32c292aa36b261cf0e1a823b1550c0.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 It's a three-mana 3/3 that lets you scavenge for 5 when it dies. Scavenge is the new mechanic in *Return to Ravnica* for Golgari, and it basically reads as a variation on flashback. With this creature in the graveyard, you spend five mana and exile it to put +1/+1 counters on a creature equal to the creature's power. You can only do it as a sorcery, so it isn't a combat trick, but it is still very relevant in its ability to make your creatures bigger.
 
@@ -221,7 +221,7 @@ Then Robert got his engine going with a [Brainstorm](https://web.archive.org/web
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Goblin Electromancer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Electromancer"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Brainstorm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Brainstorm"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Goblin Electromancer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Electromancer"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Brainstorm" src="https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 The Electromancer is definitely stronger in the early game as a way to help you cast your spells for cheap, but it has a definite impact as it gives the Izzet deck that much more mana to play with. It doesn't make Replicate costs any cheaper but it doesn't need to; they've got plenty of ways to do crazy things.
 

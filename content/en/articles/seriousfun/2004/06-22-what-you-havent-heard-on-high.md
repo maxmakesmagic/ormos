@@ -124,7 +124,7 @@ Many veterans played this with [Caltrops](https://web.archive.org/web/2004062200
 
 ### 5\. Crypt Angel
 
-![Crypt Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crypt+Angel)
+![Crypt Angel](https://i.ormos.uk/cd/b1/cdb1383615e702c8bc84ff8132e503d48517d50bc36cb6f3957a37f9fcd64c02.jpg)
 
 It's not always easy to remember some angels *don't do white*. [Crypt Angel](https://web.archive.org/web/20040622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Angel) is a heck of a bad girl, and she's only going to get worse as more red and blue creatures show up with comes-into-play or leaves-play abilities. [Flametongue Kavu](https://web.archive.org/web/20040622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) was an early favorite, but you don't have to stop there. More recent cards (or reprints) include [Clone](https://web.archive.org/web/20040622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone), [Sage Aven](https://web.archive.org/web/20040622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+Aven), [Goblin Pyromancer](https://web.archive.org/web/20040622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Pyromancer), and [Embermage Goblin](https://web.archive.org/web/20040622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embermage+Goblin)...and those are just the ones that fit neatly in the four-mana slot...
 

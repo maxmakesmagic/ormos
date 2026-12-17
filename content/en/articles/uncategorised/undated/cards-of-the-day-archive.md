@@ -42,7 +42,7 @@ render_recovery:
 
 Select a year
 
-July 2016 ![](http://magic.wizards.com/sites/mtg/files/item-01.png)
+July 2016 ![](https://i.ormos.uk/81/9b/819bd9ae5ea62b2e81d76bcf895a474a1a8e6bbb4b4fb285eef20698c982b19e.png)
 
 ![](http://media.wizards.com/2016/ouhtebrpjwxcnw5_EMN/en_pS4NZMSg9x.png)
 
@@ -112,9 +112,9 @@ Garruk has always been a mighty hunter, but after he was cursed by the Chain Vei
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Apex+Predator)
 
-June 2016 ![](http://magic.wizards.com/sites/mtg/files/item-01.png)
+June 2016 ![](https://i.ormos.uk/81/9b/819bd9ae5ea62b2e81d76bcf895a474a1a8e6bbb4b4fb285eef20698c982b19e.png)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crovax+the+Cursed)
+![](https://i.ormos.uk/bd/21/bd21d9dae05ce0e1586917d70255f9c604f8845b6462d40d142545d29113a3e9.jpg)
 
 June 30, 2016
 
@@ -254,7 +254,7 @@ Given that you're probably not playing this in a deck without other Spirits, the
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apothecary+Geist)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Werebear)
+![](https://i.ormos.uk/b1/dc/b1dc36b7cf63d98fe8217b38c232f30256529f9acb92bdff2ef36e7510a4a7b3.jpg)
 
 June 10, 2016
 
@@ -334,7 +334,7 @@ An enduring favorite from original *Innistrad*, as well as a near-perfect inters
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Slip)
 
-May 2016 ![](http://magic.wizards.com/sites/mtg/files/item-01.png)
+May 2016 ![](https://i.ormos.uk/81/9b/819bd9ae5ea62b2e81d76bcf895a474a1a8e6bbb4b4fb285eef20698c982b19e.png)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avarax)
 
@@ -386,7 +386,7 @@ Save your own legendary creatures, remove your opponent's threats, or just produ
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karakas)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sneak+Attack)
+![](https://i.ormos.uk/6e/eb/6eeb503d3a34b4947174e9b93c0c01df5d95222dd5963295a098edbf172d0770.jpg)
 
 May 24, 2016
 
@@ -396,7 +396,7 @@ As fun as it is to go "Boo! It's Emrakul!" or "Surprise! Heeeeere's Griselbrand!
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
+![](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)
 
 May 23, 2016
 
@@ -406,7 +406,7 @@ You don't want to play any spells, right? Oh, you do, so you waited until your o
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Worldgorger+Dragon)
+![](https://i.ormos.uk/0e/c8/0ec83415d59d10c667e064441f844d5179e605f7f3759c3cd8cadc90b6b7db38.jpg)
 
 May 20, 2016
 
@@ -416,7 +416,7 @@ Given its potential to create an infinite loop of devouring and barfing up all y
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldgorger+Dragon)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Over+Matter)
+![](https://i.ormos.uk/e4/c8/e4c80fc8ba8e240d0cc3908295049e37859a76c41287659d65f7b3a58b215520.jpg)
 
 May 19, 2016
 
@@ -556,7 +556,7 @@ We've seen a lot of full graveyards lately, which is probably why the Marauder i
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveblade+Marauder)
 
-April 2016 ![](http://magic.wizards.com/sites/mtg/files/item-01.png)
+April 2016 ![](https://i.ormos.uk/81/9b/819bd9ae5ea62b2e81d76bcf895a474a1a8e6bbb4b4fb285eef20698c982b19e.png)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Altered+Ego)
 
@@ -754,7 +754,7 @@ You can attach the epic power of the legendary Geist to any creature now! Better
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invocation+of+Saint+Traft)
 
-March 2016 ![](http://magic.wizards.com/sites/mtg/files/item-01.png)
+March 2016 ![](https://i.ormos.uk/81/9b/819bd9ae5ea62b2e81d76bcf895a474a1a8e6bbb4b4fb285eef20698c982b19e.png)
 
 ![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_uzrxu3ajLR.png)
 
@@ -910,7 +910,7 @@ It's a giant rolling blob of Myr, probably held together by magnets or something
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Battlesphere)
 
-February 2016 ![](http://magic.wizards.com/sites/mtg/files/item-01.png)
+February 2016 ![](https://i.ormos.uk/81/9b/819bd9ae5ea62b2e81d76bcf895a474a1a8e6bbb4b4fb285eef20698c982b19e.png)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Five-Alarm+Fire)
 
@@ -1040,7 +1040,7 @@ Today is World Day of the Sick. May you be able to cycle your illnesses into hea
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sicken)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akuta%2C+Born+of+Ash)
+![](https://i.ormos.uk/1f/3a/1f3aa2784d783e6d609fe889cbd07ceb75fda34099f734e88f7fa125307d91b6.jpg)
 
 February 10, 2016
 
@@ -1070,7 +1070,7 @@ Happy Chinese New Year! May the Year of the Monkey bring you many walks through 
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zodiac+Monkey)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
 February 5, 2016
 
@@ -1090,7 +1090,7 @@ I guess when you're spitting out fiery Elementals in Modern, you just don't need
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 February 3, 2016
 
@@ -1110,7 +1110,7 @@ Snapcaster Mage is named for its ability to snap back spells, and for the infini
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)
+![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)
 
 February 1, 2016
 
@@ -1120,7 +1120,7 @@ Arcbound Ravager has been ravaging formats since it was printed. Nowadays, it ca
 
 [Learn More](https://web.archive.org/web/20160712042645/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
-January 2016 ![](http://magic.wizards.com/sites/mtg/files/item-01.png)
+January 2016 ![](https://i.ormos.uk/81/9b/819bd9ae5ea62b2e81d76bcf895a474a1a8e6bbb4b4fb285eef20698c982b19e.png)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ayli%2C+Eternal+Pilgrim)
 

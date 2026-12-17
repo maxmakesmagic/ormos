@@ -121,7 +121,7 @@ render_recovery: []
 ## BLOG
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b14.jpg)*Werner Cloete*
+![](https://i.ormos.uk/c7/79/c779b59e05709403120af0a1bafc6b078a999b790a4d39dd6992791b0b872c30.jpg)*Werner Cloete*
 
 Urgh, this is early. Correction. This is damn early. It feels like an hour earlier. Oh hell it is an hour earlier. The clocks went forward an hour last night so we all lost an hour's sleep.
 
@@ -137,11 +137,11 @@ It has been pointed out that I may have unfairly denigrated Cardiff yesterday. T
 
 Anyway so I've been ordered to sex Cardiff up a little so here's something for all those fans of Olivier Ruel out there. I'm never letting him near an ink stamp again.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b15.jpg)*Sexy*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b16.jpg)*Not Sexy - Jonny Chapman*  
+![](https://i.ormos.uk/2b/df/2bdffadfe6efae3c349c602cb4865542ac627e6baa8cc14d454a09e7565a3b8a.jpg)*Sexy*![](https://i.ormos.uk/d0/8d/d08df48c0f446b075f5d8dc19cb5bcd20007ed6bab9f9fa6bf983be59c9bdf38.jpg)*Not Sexy - Jonny Chapman*  
 
 ## Sunday, March 26: 10:17 am - Draft One Coverage
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b19.jpg)*Draft One*
+![](https://i.ormos.uk/9f/d7/9fd72a128117cb9783e3c2643b6bbfed37de9d4d7646ba2ace5abf027a296270.jpg)*Draft One*
 
 Since the clock went forward by an hour today and it's 8 o'clock in the morning this promises to be a long day for both players and reporters.
 
@@ -153,7 +153,7 @@ Geoffrey Siron and Frank Karsten were seated next to each other, with Frank on t
  This is probably the problem with this format as the pro's seem to love drafting B/U/r.  
  Frank almost moved into green as he got a [Drooling Groodion](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drooling+Groodion) but the pick after he shipped a [Transluminant](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transluminant), picking [Dimir Infiltrator](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Infiltrator) signaling that he also wanted B/U.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b20.jpg)*Table 1*
+![](https://i.ormos.uk/f0/26/f026645b451bea20436039f9d0fca95757575d06923fdd75c8e3f396ef061e08.jpg)*Table 1*
 
 Pack 2 was a bit more rewarding for the Fanatic as he got 2 [Compulsive Research](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) and 2 [Snapping Drake](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake).  
  Geoffrey on the other hand opened a [Moroii](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moroii). A nice first pick but after that and a [Halcyon Glaze](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halcyon+Glaze) pack 2 totally dried up for him, mainly because Frank took all the goodies and they didn't come in doubles.
@@ -170,7 +170,7 @@ Pack 3 promised to be a good one for both players as everyone in the world seems
 
 Well Quentin has been begging me to cover one of his feature matches all weekend. Now he's 8-0 going into day two I suppose I'd better oblige. His opponent Alex Yatsenko, is a Russian player who is familiar on the Grand Prix circuit as both a player and level three judge. My loyalty is actually torn for this match. Quentin is a fellow Englishman, but Alex always brings vodka to the judge meetings on the Friday before a tournament.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b17.jpg)*Quentin Martin*
+![](https://i.ormos.uk/91/4d/914d34ecb03e6acf0024d856d700568b07b21de561b4a889408cea49a9b8de0b.jpg)*Quentin Martin*
 
 Both players are running blue black with a red splash for Martin and white splash for Yatsenko. They've also got some spicy Dimir rares to bring to the table including the guildmaster Szadek himself.
 
@@ -216,7 +216,7 @@ Souls and the Guildmage threw themselves in the way of the Mass. Martin then com
 
 "That was not good," Yatsenko said.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b18.jpg)*Alex Yatsenko*
+![](https://i.ormos.uk/c4/41/c441705e438929769442915699c0d4e2285e59415964a19534645b65f2184419.jpg)*Alex Yatsenko*
 
 The Russian wasn't out of it yet though. [Mindleech Mass](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindleech+Mass) slurped in only to be ambushed by [Thunderheads](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderheads).
 
@@ -234,7 +234,7 @@ Quentin Martin beats Alex Yatsenko 2-1
 
 ## Sunday, March 26: 11:08 am - Round 9: Rogier Maaten vs. Bram Snepvangers
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b21.jpg)*Rogier Maaten*
+![](https://i.ormos.uk/c2/09/c209cddcb47118242f3dcb375cb1975aef50a091ec099a5772cf8e9a60de5822.jpg)*Rogier Maaten*
 
 These dutch pro's are playing in pod 4; quite the spicy one featuring other players like Julien Nuijten, Ben Ronaldson and Jose "must be nice " Barbero. Helmut Summersberger was supposed to be in this draftpod as well but like a couple of other players failed to make it in time this morning.
 
@@ -258,7 +258,7 @@ After the first game's beating Bram still thinks it's best to let Rogier start t
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b22.jpg)*Bram Snepvangers*
+![](https://i.ormos.uk/16/4b/164bee735773da01b3ab01d7220f04e7d64e7f5e6528c802713a667a5cd31532.jpg)*Bram Snepvangers*
 
 Rogier still decided it was best to go first himself.  
  No mulligans again and Rogier had an [Elves of Deep Shadow](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elves+of+Deep+Shadow) turn one and a turn 3 Gristelback. Again his board is forced to stay on defence against Bram's board of [Ghost Warden](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Warden) and [Veteran Armorer](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorer).  
@@ -278,7 +278,7 @@ After the match I asked Bram why he let Rogier start. He thought that both playe
 
 ## Sunday, March 26: 11:40 am - Seeing Double
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b23.jpg)*Like a real-life Tomax and Xamot*
+![](https://i.ormos.uk/1f/86/1f866b26d584aec148737c1e17cae747d742b43c46429ec1e8f39c991190e28e.jpg)*Like a real-life Tomax and Xamot*
 
 This was a round 10 match that was pointed out to me. Nuno Costa and Frederico Costa are twins that have traveled over from Portugal. Portuguese Magic is enjoying some good results of late and these two are both riding high in the standings after drafting in the second pod.
 
@@ -291,7 +291,7 @@ And the result. Nuno won, or was it Frederico?
 Again a clash between old and new: Richard used to be called the best Welsh player and Olivier needs little introduction.  
  Both players have 8-2-1 records going in to this round and probably need 2 more wins in order to make top 8.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b24.jpg)*Olivier Ruel vs. Richard Edbury*
+![](https://i.ormos.uk/5d/66/5d669a3a5782d14413c8807a7aa9a9783a0dfd44f4b4a1e1631f8701f3dd2696.jpg)*Olivier Ruel vs. Richard Edbury*
 
 Richard won the toss and elected to play first.  
  First play of the game was a compulsive research by Richard. He has to discard a [Douse in Gloom](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Douse+in+Gloom) and a [Convolute](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Convolute) indicating he didn't have any additional lands or [Swamp](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s.  
@@ -313,7 +313,7 @@ Richard Edbury beats Olivier Ruel 2-0
 
 I caught you Knutson!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b25.jpg)*Martin Dingler and Lian Pizzey*
+![](https://i.ormos.uk/86/e7/86e7f92b383fa32b833033ed90a1875af549628b88b6a36163d81a7b3a2e47c5.jpg)*Martin Dingler and Lian Pizzey*
 
 "There are a scary number of English names in the Top 16 over in Cardiff. Wasn't that a Limited event?"
 
@@ -329,7 +329,7 @@ Take that Knutson!
 
 ## Sunday, March 26: 1:33 pm - Dragons for drafting
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b26.jpg)*Dragons for Drafts*
+![](https://i.ormos.uk/22/7d/227d5aab7b45e99ad1599c4c2de478763fc1dbc6be70a4eb07a114157b5b4c8a.jpg)*Dragons for Drafts*
 
 To commemorate the, well, Welshness of the event this weekend there is an added twist to the side events. Any player winning a draft gets to take home a little pet dragon. Win five drafts and you get to trade in five little dragons for a big dragon.
 
@@ -339,7 +339,7 @@ Aww. Don't they look cute? Wouldn't you just like to take a blowtorch to one.
 
 ## Sunday, March 26: 1:52 pm - Dragon Challenge
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b27.jpg)*Chris Stocking*
+![](https://i.ormos.uk/f7/0e/f70ec48691f8c1c539fcde589b882959a60546ebdef76ea543df60fc516e25f5.jpg)*Chris Stocking*
 
 There are a number of interesting side tournaments being held today to give those players who failed to make day two something interesting to do. Aside from the 128 player PTQ there is a special 15 card highlander dragon challenge. The rules are simple. Each player has a fifteen card highlander deck that is extended legal and must also include a dragon card. Each player has a three card sideboard. A player doesn't lose if they can't draw a card and the game continues until lethal damage is inflicted.
 
@@ -349,7 +349,7 @@ The prize for the winner is a very fancy dragon sculpture provided by Julian Jar
 
 ## Sunday, March 26: 2:30 pm - Army of Dragons
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b28.jpg)*Run away!*
+![](https://i.ormos.uk/98/6b/986b7f9a10d73e76726c65db6eb727be70fbfe83f8f85fdff5bac4688cfd13c3.jpg)*Run away!*
 
 Hmm, I think they heard me diss Wales. I think they might also have heard me threaten one of their number with a blowtorch.
 
@@ -363,7 +363,7 @@ I'm very scared.
 
 ## Sunday, March 26: 2:55 pm - Draft 2 report, pod 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b29.jpg)*Draft 2*
+![](https://i.ormos.uk/83/e0/83e01debb38a0fecee9d61b45c403ac5a831f0da28ab3e7067cce68411eacb3d.jpg)*Draft 2*
 
 Draft 2 of GP Cardiff and the top 10 players are within 3 points of each other.  
  I've sat down next to Antoine Ruel and Roel van Heeswijk. Both players have 27 points going into the draft and most likely will need a 2-1 performance in order to make top 8.  
@@ -385,7 +385,7 @@ Antoine felt he would be rewarded this pack but the opposite was true.
 
 Pack 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b30.jpg)*Antoine Ruel builds his deck*
+![](https://i.ormos.uk/09/89/09890e26dce60779687e62875dd47d49a5cca79e9bb362e18866100a6ef0b4eb.jpg)*Antoine Ruel builds his deck*
 
 Guildpact was going to prove itself to be really nice for Roel: he opened a Debtor's Knell, arguably the best rare in Guildpact. Then he picked up consecutive [Shrieking Grotesque](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Grotesque), [Blind Hunter](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Hunter), [Ostiary Thrull](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ostiary+Thrull) and [Daggerclaw Imp](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daggerclaw+Imp).  
  Antoine must have felt to be in the biggest struggle of his magic career so far as he as well tried to draft the Orzhov guild in Guildpact. That didn't work out too well for Antoine as Roel picked up all the goodies from that guild
@@ -401,7 +401,7 @@ Roel seems to be fine and should be able to muster a 2-1 record.
 
 How nice is it to beat a professional at a game? It's probably the best thing for a tennis player to beat Roger Federer once, or beat Gary Kasparov at chess if you like chess. Well wake up, it ain't gonna happen.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b31.jpg)*Antti Malin gunslings*
+![](https://i.ormos.uk/9c/4c/9c4c71018fadc9b8e000bb2dfd8d4388cc42cc006c17d97a6f426a37a1c879ac.jpg)*Antti Malin gunslings*
 
 Beating magic pro's on the other hand is far more easy. You just let them build a sealed deck, take your own highly tuned constructed deck, totally kick their asses, tell all your friends at home, and you even earn a booster along the process.
 
@@ -413,7 +413,7 @@ Bernardo da Costa Cabral, Anti Malin, Maximilian "bauer" Bracht and yours truly 
 
 ## Sunday, March 26: 4:50 pm - Round 12: Martin Dingler vs. Wesimo Al-Bacha
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b32.jpg)*Wesimo Al-Bacha*
+![](https://i.ormos.uk/31/51/31512471b97a175e1ac176dda11464949119f962a798486e022052ec25311b7b.jpg)*Wesimo Al-Bacha*
 
 It's round 12 and we have two players on the cusp of top 8. Martin Dingler has been writing articles for a while about his attempts to make the Pro Tour and finally won a PTQ for Prague a few weeks back. Now he's determined to cash in his amateur status in style in the month or so it's left to him. As he has the most ridiculous red-green deck with two (yes two!) [Rumbling Slum](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Slum), [Moldervine Cloak](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak) and [Savage Twister](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister) I think he probably has a good chance.
 
@@ -441,7 +441,7 @@ I thought the Groodion would be enough to swing it for the German but then Dingl
 
 Al-Bacha had to pass the turn and then Dingler crashed in with everything for the win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b33.jpg)*Martin Dingler*
+![](https://i.ormos.uk/4e/5e/4e5e8cd37603ec2362a718f1c827a7ebd49cba57d5c91226029a955d0f10dc82.jpg)*Martin Dingler*
 
 Wow, that was a real slugfest.
 
@@ -490,7 +490,7 @@ Now it's time for Raphael to start and mulligan. First play of the game was a tu
 
 Roel's first play was a [Castigate](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate) revealing [Ogre Savant](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Savant), [Necroplasm](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necroplasm), [Douse in Gloom](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Douse+in+Gloom) and [Clinging Darkness](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clinging+Darkness). The Savant get's removed from the game since it could spell a lot of trouble for Roel as there is a Curio in play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b34.jpg)
+![](https://i.ormos.uk/65/af/65afe5c2c4e5744e2d26311cda39a77c15a5209b2c6f8beaae9cb3f0bbe99c2a.jpg)
 
 Douse hit's a [Screeching Griffin](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Griffin) and Roel came back with [Blind Hunter](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Hunter) and [Ostiary Thrull](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ostiary+Thrull). Raphael is getting tricky with a Strands of the Undead on his [Necroplasm](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necroplasm); this might allow him to kill Roel his 4 mana creatures as [Necroplasm](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necroplasm) could survive it's own ability.
 
@@ -505,7 +505,7 @@ Roel van Heeswijk beats Raphael Levy 2-0 and advances to top 8.
 
 ## Sunday, March 26: 6:33 pm - Round 14: Richard Edbury vs. Loeb Davy
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b35.jpg)*Richard Edbury*
+![](https://i.ormos.uk/65/32/6532893879537343bd8c195c544c56dca0e46011037d61f9efd155fe7557f778.jpg)*Richard Edbury*
 
 Richard, as you probably now from the previous coverage, is one of the best Welsh players. Davy is a very good player - living in Poland, but coming from France. If he manages to win this game, he might be in the Top 8 (which would be his first Top 8 ever). Richard also hasn't had any Top 8 GP appearances, but his average finish at a PT level is 58th, which is pretty nice. If Richard wins, he is definitely in.
 
@@ -519,7 +519,7 @@ Richard had to think a lot, but then decided to keep. Davy kept too and the matc
 
 The cards are really similar to the previous match, since Davy played again [Siege Wurm](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm). The difference is that Richard had some defence now, currently strengthened with [Drooling Groodion](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drooling+Groodion). Davy answered with Oathsword Giant and attacked with his [Siege Wurm](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm) for 5. The life totals were 11 to 9 for Richard. Next turn, Richard "got rid of" the [Siege Wurm](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm) with [Clinging Darkness](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clinging+Darkness).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b36.jpg)*Loeb Davy*
+![](https://i.ormos.uk/5f/70/5f70d4d9bd8309c54ce847a3f87eb3f1fa68db3ae35f901974d73ed5fbab3931.jpg)*Loeb Davy*
 
 The breakthrough came with [Primeval Light](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Light) (yes, you don't see this card played very often…, but it destroys all enchantments target player controls), and the result was a destroyed Pillory, Fist of Ironwood and [Clinging Darkness](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clinging+Darkness)! Davy then attacked with the Wurm and the Ally dealing Richard 5 more damages (6 - 9 to Davy). In Richard's turn, he only attacked with a flying token from the [Transluminant](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transluminant) that blocked Ally last turn
 
@@ -539,7 +539,7 @@ Bram is actually in with a draw but Jules Jardine is not sure, so they'll have t
 
 First action is on Jules with a [Wild Cantor](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Cantor) and a Suforger. Meanwhile Bram has a [Lurking Informant](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Informant) and enchants the [Sunforger](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger) with a [Faith's Fetters](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b37.jpg)
+![](https://i.ormos.uk/70/63/70632177775b122ff31d4e85f0b4ba621e529c35e21cbcf997d495a79c8374d8.jpg)
 
 After getting bounced by Bram's [Ogre Savant](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Savant) Jules finally got to attack with [Greater Forgeling](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Forgeling). Then things got messy: Bram double blocked with his Ogre and the Informant and when Jules tried to [Wildsize](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildsize) his Forgeling this was denied by Bram with [Bathe in Light](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bathe+in+Light). Time for plan B for Jules: he aimed a [Cleansing Beam](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleansing+Beam) at the [Lurking Informant](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Informant) which was answered by Bram with a [Withstand](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withstand). When the dust cleared only the [Lurking Informant](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Informant) remained standing.
 
@@ -559,7 +559,7 @@ During sideboarding Jules decided that he didn't want to run the risk of not qua
 
 Hmm, this was a complex one to figure out. Usually a few ID's and then straight knockouts between tables 4 and 5 are enough to settle a top 8, but this one was all over the shop.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b38.jpg)*Wiegersma - Hopkins*
+![](https://i.ormos.uk/1a/a6/1aa61dee913b1df01ec8fe7fadc46bf541770e45ce1a5db069e532037e0ef9aa.jpg)*Wiegersma - Hopkins*
 
 Martin Dingler and Wesimo Al-Bacha were both in win, lose or draw and obligingly scooped to Raphael Levy and Antoine Ruel. Roel van Heeswijk, a limited player rated highly in the Netherlands but not so well known on the world stage, and Quentin Martin, he who managed to both brave and defeat the English curse were the only table safe to draw.
 

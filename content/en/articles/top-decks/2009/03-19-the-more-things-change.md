@@ -215,7 +215,7 @@ It's the middle ability that justifies Tezzeret's slightly pricier mana cost. Ga
 
 ### Something Old, Something New, Something Borrowed, Something Blue
 
-![Future Sight](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Future+Sight)
+![Future Sight](https://i.ormos.uk/d1/65/d1656d7bd7ccc5fdb9916a43e68fbd1571f02d05297fd948c5937f930b4b232e.jpg)
 
 Even more exciting on five mana than [Tezzeret the Seeker](https://web.archive.org/web/20090319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret+the+Seeker)—at least arguably so—is a new addition to the sideboard: [Future Sight](https://web.archive.org/web/20090319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight). [Future Sight](https://web.archive.org/web/20090319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight) is old enough that it will be rotated with next season's Extended changes, but it is new in the sense that Faerie Wizards dusted it off only recently to play among themselves. [Future Sight](https://web.archive.org/web/20090319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight) is exciting in a similar way to Tezzeret: you tap five mana, you get to play not just the most popular tech in Faerie Wizards sideboarding, but whatever you like, over and over.
 

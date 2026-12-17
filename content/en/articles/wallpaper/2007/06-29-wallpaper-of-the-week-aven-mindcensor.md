@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Rebecca Guay's **[Aven Mindcensor](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor)** from the *Future Sight* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1366_pic1_en.jpg)
+![](https://i.ormos.uk/8f/7c/8f7c068cd99f55c992031dec1d58c6aa8b90c5ba42df7da390e6d697d749eb0d.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_avenmindcensor_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_avenmindcensor_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_avenmindcensor_800x600.jpg)
 
-![Aven Mindcensor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Mindcensor)
+![Aven Mindcensor](https://i.ormos.uk/a7/f5/a7f5530b533afb367ef8eacaec39c7c6b794a0dc7c5c6fd97e216c83545430f2.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20070629000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

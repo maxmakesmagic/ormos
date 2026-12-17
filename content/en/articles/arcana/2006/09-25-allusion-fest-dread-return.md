@@ -68,6 +68,6 @@ Check out what’s doing the dreadful returning in the art. Need a hint? It’s 
 
  
 
-![Mindslicer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslicer)
+![Mindslicer](https://i.ormos.uk/56/23/562346a3a9f79056c50fdc5933863de270b4d902057e6c060cff2b2a53e71d43.jpg)
 
 It’s an undead [Mindslicer](https://web.archive.org/web/20060925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslicer)! You might want to [Zombify](https://web.archive.org/web/20060925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify) your already-sac’ed [Mindslicer](https://web.archive.org/web/20060925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslicer)s, or sacrifice one to trigger its vicious ability again… Mmm, artistic combo!

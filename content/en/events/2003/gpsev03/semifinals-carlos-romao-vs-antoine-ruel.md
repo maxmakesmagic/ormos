@@ -172,7 +172,7 @@ render_recovery:
 ---
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpsev03/a891.jpg"><br><i>A difference of side but not of skill.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d4/57/d457e84b9246ce22554d3a8232229c4ef457efdf437c7a779d8a8c8774b60bbb.jpg"><br><i>A difference of side but not of skill.</i></td></tr></tbody></table>
 
 Antoine played first and Carlos had to take a mulligan.
 

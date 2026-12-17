@@ -369,7 +369,7 @@ After[watching Nicolai Herzog select](/en/events/2005/worlds05/draft-report-nico
 
 For Round 7, Nicolai was matched up against Tiago Chan of Portugal, an up-and-comer who has put in some solid finishes lately. For his opening hand Herzog opened up five land, Elves of Deep Shadow, and Bathe in Light. After just a brief moment of consideration he tossed it back, peeking at the next three cards, which turned out to be an unimpressive Plains, Elves of Deep Shadow No. 2, and Last Gasp. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fh_herzog.jpg"><br><i>Mulligans plagued Nico in Round 7.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5c/a7/5ca765b1fdeabb8322e274698372b30cad0940b7cbd13921d9da18386f322fc1.jpg"><br><i>Mulligans plagued Nico in Round 7.</i></td></tr></tbody></table>
 
 The next one turned out to be good enough to use. He was able to Last Gasp Chan's Selesnya Evangel, but didn't have anything for the second one that followed it up, and the Watchwolf that came next made for an impressive board and a ground force that Nicolai wouldn't be getting through anytime soon. When the Watchwolf hit play, Nico laughed. "That went all the way around the table?" 
 
@@ -437,7 +437,7 @@ Game 1 was a rapid affair as the deck just didn't show up to play, sputtering on
 
 That brings us to Round 9 and Tomoharu Saito. Saito was above Nicolai at 6-1-1 after a 1-0-1 start with his draft deck, so a win here for Nicolai would drop one of the table's leaders below him. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fh_herzogsaito.jpg"><br><i>Nico faced a tough opponent in Tomoharu Saito in Round 9.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/46/67/466781d4d41efc93634deb96fadb9dceccd32815a44672ac2778ddc975cf9f8b.jpg"><br><i>Nico faced a tough opponent in Tomoharu Saito in Round 9.</i></td></tr></tbody></table>
 
 Nicolai's deck showed up to this match with a vengeance. He began on the play with Evangel, Veteran Armorer, and then a convoked Root-Kin Ally. Stuck on three lands for a couple turns, this was nonetheless a very strong start while his opponent had a very slow opening developing his mana with a Signet and Spectral Searchlight. 
 

@@ -55,7 +55,7 @@ render_recovery: []
 ---
 ### ■ 大混戦
 
-![](http://www.wizards.com/sideboard/images/jpnat02/920.jpg)
+![](https://i.ormos.uk/71/6c/716cae46cac283297d834086261bbb650b1239bf1f55de24cd67180f59f8321e.jpg)
 
 勝利をおさめ、栄光を勝ちとる。
 
@@ -69,7 +69,7 @@ render_recovery: []
 
 ### ■ Second Tie-Breaker
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpnat02/925.jpg"><br><i>森は、わずかなゲーム獲得パーセンテージに泣いた</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a6/61/a661536d9cd1a97b031cfb49c2a3339ce2c2b17c4902adeb11d37ea9c9a21b59.jpg"><br><i>森は、わずかなゲーム獲得パーセンテージに泣いた</i></td></tr></tbody></table>
 
 そして、我々は「セカンド・タイブレイカー」という耳慣れない言葉に遭遇する。
 

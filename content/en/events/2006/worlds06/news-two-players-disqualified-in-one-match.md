@@ -62,7 +62,7 @@ render_recovery:
 ---
 While there have been plenty of big stories already as the wild formats of this event begin to play out, one of the stranger events in Worlds history happened in Round 2 today, as German national team member Amiel Tenenbaum and Haluk Ornek of Turkey were both disqualified from the event without prizes after a draw on time. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Jaap.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Level 5 Judge Jaap Brouwer</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/24/8e/248e59d95c9fe8b71d1daca00ca86ae082269f3c745e5f45bc69d4be3e448199.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Level 5 Judge Jaap Brouwer</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 To find out more, I was fortunate enough to have Level 5 judge Jaap Brouwer sit down with me for a bit and walk me through the details of this strange event. Jaap is the head judge for Worlds this year, so it was a great chance to find out from the source what had happened. 
 

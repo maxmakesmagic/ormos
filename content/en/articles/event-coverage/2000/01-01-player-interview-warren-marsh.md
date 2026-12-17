@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Michelle Bush* 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/MASTERSCHI00/926.jpg)
+![](https://i.ormos.uk/a3/ad/a3adc78e13cfd4941a1926d0bc1827340dafde7e8c84c81a236be64076f8ce20.jpg)
 
 Warren Marsh was looking dapper in his signature sleek, black suit when I caught up to him at the end of Day 1 to request an interview. To my surprise, the tall Englishman's first reply was "Do you want an interview with naked Warren or Warren in a suit?" Not to be outdone, I asked him what exactly an interview with naked Warren entailed. After thinking for quite a while, he admitted that he wasn't quite sure. "I'll have to get back to you on that one," he grinned. Mr. Marsh still hadn't worked out the details of his nude persona when we met to finish the interview today after round nine, but he assures me he's working on it. Fortunately, he did have a few minutes to talk to me about Magic, fashion, and his hopes for this Pro Tour. 
 

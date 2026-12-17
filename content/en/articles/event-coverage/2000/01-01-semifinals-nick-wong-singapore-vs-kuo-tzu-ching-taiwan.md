@@ -44,7 +44,7 @@ archive_source:
   sha256: 1caf35e8652089bcec9ceed6205e598945599c82f71ab05387192a13531ae540
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPKAO01/a916.jpg) These players last locked horns in the Top 8 of Grand Prix Singapore. Kuo was the victor then, and Wong was hungry for revenge. Truth be told, both players were hungry for sleep. 
+![](https://i.ormos.uk/54/bd/54bdcb047fe5b38e7b8e2b2e7581b7f15b4d436b033081e063cdf6e9c308de80.jpg) These players last locked horns in the Top 8 of Grand Prix Singapore. Kuo was the victor then, and Wong was hungry for revenge. Truth be told, both players were hungry for sleep. 
 
 Wong set up his defenses fast with a pair of Samite Pilgrims. His first heavy hitter was a Questing Phelddagrif. Kuo played a Thornscape Apprentice and had Quirion Elves to power its tapping ability. 
 

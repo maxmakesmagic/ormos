@@ -293,10 +293,10 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20081001000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudgoat+Ranger)
+*   ![](https://i.ormos.uk/f6/22/f622d28d1a74079826f5b97e0a266b015abb549ebbd488743d69018e559463af.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goldmeadow+Stalwart)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+of+Meadowgrain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+of+Meadowgrain)
+*   ![](https://i.ormos.uk/89/46/89463ab1a3814c2a9b5dee32f4f99804fbfb0da40986c50f93a480455161a8d2.jpg)
+*   ![](https://i.ormos.uk/89/46/89463ab1a3814c2a9b5dee32f4f99804fbfb0da40986c50f93a480455161a8d2.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wizened+Cenn)
@@ -406,8 +406,8 @@ Sort by:
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goldmeadow+Stalwart)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goldmeadow+Stalwart)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goldmeadow+Stalwart)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Goldmane)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Goldmane)
+*   ![](https://i.ormos.uk/ef/b1/efb1d86d3740ca9fde052540a8ba027bc37c44c3061cee80209af882ff3203ac.jpg)
+*   ![](https://i.ormos.uk/ef/b1/efb1d86d3740ca9fde052540a8ba027bc37c44c3061cee80209af882ff3203ac.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wizened+Cenn)
 
@@ -843,13 +843,13 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20081001000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+of+Meadowgrain)
+*   ![](https://i.ormos.uk/89/46/89463ab1a3814c2a9b5dee32f4f99804fbfb0da40986c50f93a480455161a8d2.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spectral+Procession)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrorweave)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rustic+Clachan)
+*   ![](https://i.ormos.uk/ff/14/ff1438fb5356e7e7d3aee215144fd283515fb9d4fc5360b5eff2e617a6a2ac9a.jpg)
+*   ![](https://i.ormos.uk/62/09/620987a94017f3b0172726536fc7b1f50e1ebdd886e41c2c178ce8b991cdb0d0.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burrenton+Forge-Tender)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burrenton+Forge-Tender)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rustic+Clachan)
+*   ![](https://i.ormos.uk/62/09/620987a94017f3b0172726536fc7b1f50e1ebdd886e41c2c178ce8b991cdb0d0.jpg)
 
 a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mutavault";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rustic Clachan";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Windbrisk Heights";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Burrenton Forge-Tender";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cloudgoat Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Figure of Destiny";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Goldmeadow Stalwart";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Knight of Meadowgrain";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thistledown Liege";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wizened Cenn";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ajani Goldmane";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mirrorweave";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Spectral Procession";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Unmake";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Moonglove Extract";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Oversoul of Dusk";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stillmoon Cavalier";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Wispmare";s:22:"field\_card\_image\_front";a:0:{}}}} 
 
@@ -969,7 +969,7 @@ Sort by:
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Grove)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Grove)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Creek)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firespout)
+*   ![](https://i.ormos.uk/7f/55/7f552ddad5a0d0cab6561a900a930392948a4207eb88929aeb564d27f5ed1431.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cryptic+Command)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Broken+Ambitions)
 

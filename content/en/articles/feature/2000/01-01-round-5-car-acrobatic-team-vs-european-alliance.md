@@ -61,7 +61,7 @@ archive_source:
   sha256: 9ef858dc9db082b6c88d4f0f6d7271b34f539c722e228afa9e7d64ee1439af7f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/930.jpg)*Car Acrobatic Team vs. European Alliance*
+![](https://i.ormos.uk/b9/0d/b90d816fa4e794541acb007552557b9575218b844f36020ee44402c9170340d2.jpg)*Car Acrobatic Team vs. European Alliance*
 
 Now *this* is a feature match. The Car Acrobatic Team (Aaron Forsythe, Andrew Cuneo, and Andrew Johnson) finished 2nd at Pro Tour New York and 3rd at the Tokyo Masters. This is their format. The European Alliance (Sigurd Eskeland, Patrick Mello, and Kai Budde) is a great collection of individual talent, with 4 Pro Tour wins between them, but they've never played together as a team before. Each team was 3-1 as they sat down and the odds of making day two at 4-2 are not good. It will be a long weekend for whoever loses this match.
 
@@ -69,7 +69,7 @@ Once the European Alliance had settle on the basic designs for their three decks
 
 So the Euros played the metagame. They put their blue-black touch red deck into the middle seat (Mello's seat) because it looked amazing against control (two Sleepers Robes, lots of Banishings and card advantage). They put their blue-white deck into Kai Budde's hands because he expected to face opposing green mages. And they gave Sigurd Eskeland the 5-color green beatdown deck full of protection-from-black Llanowar Knights and other cards they expected to be good against black-red.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/931.jpg)*European Alliance*
+![](https://i.ormos.uk/f3/ef/f3ef290b53cb3d8ef43417d14016f96e5d7ee51afeebedbdc17d1b4ad4a7fc52.jpg)*European Alliance*
 
 CAT played right into their hands - handing each team member the archetype they liked to draft - and the Euros got precisely the three matchups they wanted. Eskeland did lose game 1 because he drew too many mana cards and not enough business spells (that will happen when you play 16 land, two Fertile Grounds, and multiple Elves), but the other two game 1's went according to schedule. Johnson's 5-color green didn't come out fast enough to scare Budde and Mello destroyed Cuneo.
 
@@ -77,7 +77,7 @@ Budde drew his only mountain as one of his only two lands in game 2 and died bef
 
 In game 3 between Budde and Johnson, it wasn't at all obvious that Budde's blue-white deck was the one they wanted to send into battle against green. Johnson's 5-color green decks are always full of expensive bombs, not bears. His mana base exploded and then he showed off Tek and Death Mutation. Rushing River cleared a path and then Johnson came in for like a million damage. Budde did have a trick up his sleeve though - [Captain's Maneuver](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain%27s+Maneuver) redirected enough damage to also kill Johnson! They consulted with head judge Nat Fairbanks who confirmed that the Maneuver is a replacement effect and so the remaining combat plus the Maneuver damage resolved simultaneously and the match was a draw.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/932.jpg)*Car Acrobatic Team*
+![](https://i.ormos.uk/f6/93/f693937450e2f8b1339932a7a5d000bd6e143daa39c6df6f2326a9dc969c12ef.jpg)*Car Acrobatic Team*
 
 Eskeland did obscene things with Ceta Sanctuary and Kavu Chameleon in his game 3 against Forsythe, turning his Chameleon red after the Sanctuary loaded onto the stack but before it resolved so he could draw an extra card each turn. Forsythe couldn't deal with the card advantage and soon Cuneo was playing for the 1-1-1 draw while Mello was playing for the 2-0-1 win.
 

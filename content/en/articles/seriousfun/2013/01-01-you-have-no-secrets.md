@@ -251,7 +251,7 @@ There's a very different way to make tricks happen with Lazav.
 
 Who cares what our opponent's plans are when we can simple sculpt it to our desires? Whatever our opponent tries with \[CENSORED\], we can interdict our will with [Doom Blade](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), [Go for the Throat](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Go+for+the+Throat), [Ultimate Price](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price), and [Fleshbag Marauder](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder)s. [Reassembling Skeleton](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reassembling+Skeleton) and [Psychic Drain](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Drain) play along, giving us time to ramp up our mana with [Dimir Signet](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Signet) and Dimir Keyrune. And after some [Careful Consideration](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration) I'm confident that [Attrition](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attrition) or [Dimir House Guard](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+House+Guard) will give us the edge. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Signet"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dimir+Signet"></a></div></div></td><td><img src="http://media.wizards.com/images/magic/tcg/products/gtc/4pij2wdr3y_en.jpg"></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Signet"><img alt="" src="https://i.ormos.uk/f7/ae/f7aeed61cf64568cab40dd78b5f7be5b388ee4070934a8ee8bfd99db03ea52c4.jpg"></a></div></div></td><td><img src="http://media.wizards.com/images/magic/tcg/products/gtc/4pij2wdr3y_en.jpg"></td></tr></tbody></table>
 
 Final Instructions
 
@@ -307,7 +307,7 @@ It doesn't matter how our opponent's \[CENSORED\] end up where they lie, Lazav w
 
 Ninja and Faeries are fearsome friends, but here it works. [Faerie Impostor](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Impostor) resets an otherwise "spent" ninjutsu, and [Grim Roustabout](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Roustabout) can enjoy the bouncing, too. A combination of creatures that draw cards and [Rogue's Passage](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue%27s+Passage) should help keep our hand of knowledge full. [Sakashima the Impostor](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakashima+the+Impostor) and Lazav, Dimir Mastermind are cut from a similar cloth, although they're doing their thing in different ways. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Impostor"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Faerie+Impostor"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ninja+of+the+Deep+Hours"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Impostor"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Faerie+Impostor"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours"><img alt="" src="https://i.ormos.uk/fb/b3/fbb30a0319159e505ef72334a41b01c428bceb2e625f082485837d59ffa25ad7.jpg"></a></div></div></td></tr></tbody></table>
 
 In our case, whatever our opponents' \[CENSORED\] may be—in play or not—we'll have ways to take advantage of them. And if they don't have creatures we can just attack them to death. I hear that's fun too.
 
@@ -361,9 +361,9 @@ Join us next week when we get a little greedy in the second week of *Gatecrash* 
 
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg)
 

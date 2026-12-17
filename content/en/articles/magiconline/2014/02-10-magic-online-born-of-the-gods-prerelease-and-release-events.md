@@ -64,7 +64,7 @@ Prerelease events begin on Friday, February 14, at 10:00 AM PST (18:00 UTC), and
 
 In *Born of the Gods,* players will continue their heroic path by choosing their Destiny. [A Destiny entry object](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#prerelease) can be purchased from the Magic Online store for $5.00 starting Wednesday, February 12, following downtime. These will grant access to Prerelease Events.
 
-![Nyxborn Shieldmate](http://archive.wizards.com/mtg/images/digital/magiconline/img_shieldmate.jpg)
+![Nyxborn Shieldmate](https://i.ormos.uk/f9/1a/f91a501c3bcfb9329da1b9bec413fc8bbd33768f83f16bfa00cd6cb8e8971b96.jpg)
 
 We continue to optimize **Magic Online** events based on player feedback and trends we observe in player activity. We have restructured *Born of the Gods* [16-Player Sealed Release Events](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel16sealed), greatly increasing the number of booster packs awarded (an additional 30 booster packs per event as compared to *Theros*). To make this possible, we increased the entry requirement by six Event Tickets per player to 26 Event Tickets.
 
@@ -78,27 +78,27 @@ Happy Playing!
 
 **Quick Links**
 
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_18.png) Products](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#products)  
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_18.png) New Event Participation Avatars](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#avatars)
+[![](https://i.ormos.uk/a0/0f/a00f8d13025430824231ae9670ba8d3595c277d1770a0365d4aa8ad3ca43d907.png) Products](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#products)  
+[![](https://i.ormos.uk/a0/0f/a00f8d13025430824231ae9670ba8d3595c277d1770a0365d4aa8ad3ca43d907.png) New Event Participation Avatars](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#avatars)
 
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_18.png) Prerelease Events](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#prerelease) Updated!
+[![](https://i.ormos.uk/a0/0f/a00f8d13025430824231ae9670ba8d3595c277d1770a0365d4aa8ad3ca43d907.png) Prerelease Events](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#prerelease) Updated!
 
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_18.png) Prerelease Sealed Event Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#presealed)  
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_18.png) Prerelease Swiss Draft Event Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#predraft)
+[![](https://i.ormos.uk/a0/0f/a00f8d13025430824231ae9670ba8d3595c277d1770a0365d4aa8ad3ca43d907.png) Prerelease Sealed Event Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#presealed)  
+[![](https://i.ormos.uk/a0/0f/a00f8d13025430824231ae9670ba8d3595c277d1770a0365d4aa8ad3ca43d907.png) Prerelease Swiss Draft Event Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#predraft)
 
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_18.png) Release Events](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#release)
+[![](https://i.ormos.uk/a0/0f/a00f8d13025430824231ae9670ba8d3595c277d1770a0365d4aa8ad3ca43d907.png) Release Events](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#release)
 
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_18.png) Release 8-4 Single-Elimination Draft Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel84draft)  
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_18.png) Release 4-3-2-2 Single-Elimination Draft Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel4322draft)  
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_18.png) Release Swiss Draft Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#reldraft)  
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_18.png) Release 16-Player Swiss Sealed Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel16sealed)  
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_18.png) Release *Born of the Gods*-Only 8-4 Single-Elimination Draft Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#relbngonly84)  
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_18.png) Release *Born of the Gods*-Only Swiss Draft Event Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#relbngonlydraft)
+[![](https://i.ormos.uk/a0/0f/a00f8d13025430824231ae9670ba8d3595c277d1770a0365d4aa8ad3ca43d907.png) Release 8-4 Single-Elimination Draft Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel84draft)  
+[![](https://i.ormos.uk/a0/0f/a00f8d13025430824231ae9670ba8d3595c277d1770a0365d4aa8ad3ca43d907.png) Release 4-3-2-2 Single-Elimination Draft Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel4322draft)  
+[![](https://i.ormos.uk/a0/0f/a00f8d13025430824231ae9670ba8d3595c277d1770a0365d4aa8ad3ca43d907.png) Release Swiss Draft Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#reldraft)  
+[![](https://i.ormos.uk/a0/0f/a00f8d13025430824231ae9670ba8d3595c277d1770a0365d4aa8ad3ca43d907.png) Release 16-Player Swiss Sealed Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel16sealed)  
+[![](https://i.ormos.uk/a0/0f/a00f8d13025430824231ae9670ba8d3595c277d1770a0365d4aa8ad3ca43d907.png) Release *Born of the Gods*-Only 8-4 Single-Elimination Draft Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#relbngonly84)  
+[![](https://i.ormos.uk/a0/0f/a00f8d13025430824231ae9670ba8d3595c277d1770a0365d4aa8ad3ca43d907.png) Release *Born of the Gods*-Only Swiss Draft Event Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#relbngonlydraft)
 
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_mythic.png) Release Premier Events](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#premier)
+[![](https://i.ormos.uk/2a/4b/2a4b7e3c58e0bcb4345f10177dc26a1b2aea2fa051308ce2293077a118a40303.png) Release Premier Events](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#premier)
 
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_mythic.png) Release 64-Player Draft with Top 8 Premier Event Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel64draft)  
-[![](http://archive.wizards.com/mtg/images/digital/magiconline/icon_bng_mythic.png) Release Sealed Swiss with Top 8 Premier Event Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#relsealedprem)
+[![](https://i.ormos.uk/2a/4b/2a4b7e3c58e0bcb4345f10177dc26a1b2aea2fa051308ce2293077a118a40303.png) Release 64-Player Draft with Top 8 Premier Event Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel64draft)  
+[![](https://i.ormos.uk/2a/4b/2a4b7e3c58e0bcb4345f10177dc26a1b2aea2fa051308ce2293077a118a40303.png) Release Sealed Swiss with Top 8 Premier Event Details](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#relsealedprem)
 
 *Born of the Gods* Products
 
@@ -116,14 +116,14 @@ Happy Playing!
 
 Participate in the *Born of the Gods* Prerelease and Release Events, and you can earn new avatars, and Prerelease promo cards!
 
-New AvatarEvent Participation![Brimaz, King of Oreskos avatar](http://archive.wizards.com/mtg/images/digital/magiconline/avatar_brimaz.jpg)  
- Brimaz, King of OreskosParticipate in a *Born of the Gods* [Sealed Prerelease Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#presealed) or [Swiss Draft Prerelease Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#predraft).![The General avatar](http://archive.wizards.com/mtg/images/digital/magiconline/avatar_general.jpg)  
- The GeneralParticipate in a *Born of the Gods* [8-4 Draft Release Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel84draft).![The Savant avatar](http://archive.wizards.com/mtg/images/digital/magiconline/avatar_savant.jpg)  
- The SavantParticipate in a *Born of the Gods* [4-3-2-2 Draft Release Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel4322draft).![The Tyrant avatar](http://archive.wizards.com/mtg/images/digital/magiconline/avatar_tyrant.jpg)  
- The TyrantParticipate in a *Born of the Gods* [Swiss Draft Release Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#reldraft).![The Warmonger avatar](http://archive.wizards.com/mtg/images/digital/magiconline/avatar_warmonger.jpg)  
- The WarmongerParticipate in a *Born of the Gods*-only [, Single-Elimination 8-4 Draft Release Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#relbngonly84).![The Explorer avatar](http://archive.wizards.com/mtg/images/digital/magiconline/avatar_explorer.jpg)  
- The ExplorerParticipate in a *Born of the Gods* [16-Player Sealed Release Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel16sealed).![The Provider avatar](http://archive.wizards.com/mtg/images/digital/magiconline/avatar_provider.jpg)  
- The ProviderParticipate in a *Born of the Gods*-only [Swiss Draft Release Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#relbngonlydraft).![The Vanquisher avatar](http://archive.wizards.com/mtg/images/digital/magiconline/avatar_vanquisher.jpg)  
+New AvatarEvent Participation![Brimaz, King of Oreskos avatar](https://i.ormos.uk/d1/1f/d11f1058062f1ffd326672ddb69f3ce5e061bfcd3a75c016f2042a4c6d149023.jpg)  
+ Brimaz, King of OreskosParticipate in a *Born of the Gods* [Sealed Prerelease Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#presealed) or [Swiss Draft Prerelease Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#predraft).![The General avatar](https://i.ormos.uk/29/8d/298dc73e08948e7a9838098372d8f3a8a058d94995c527a564d11ebcccffa2c4.jpg)  
+ The GeneralParticipate in a *Born of the Gods* [8-4 Draft Release Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel84draft).![The Savant avatar](https://i.ormos.uk/80/03/800324377c5c79985f45af99810b93f6423e9e4cf0d3f93f4acd631967f12b99.jpg)  
+ The SavantParticipate in a *Born of the Gods* [4-3-2-2 Draft Release Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel4322draft).![The Tyrant avatar](https://i.ormos.uk/f9/5c/f95c2c587b4808ea796970fa9759218899bae7e1641c3de2875a8ff8ec8af291.jpg)  
+ The TyrantParticipate in a *Born of the Gods* [Swiss Draft Release Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#reldraft).![The Warmonger avatar](https://i.ormos.uk/6d/1d/6d1df0def99ced1f62a880286524c75b26eb27fa31cf082e82bef0f7b462edc3.jpg)  
+ The WarmongerParticipate in a *Born of the Gods*-only [, Single-Elimination 8-4 Draft Release Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#relbngonly84).![The Explorer avatar](https://i.ormos.uk/a6/36/a636cb013c3c0428240b2c0c2d395765ad8c0b488465ef0561dec4bb2891a133.jpg)  
+ The ExplorerParticipate in a *Born of the Gods* [16-Player Sealed Release Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel16sealed).![The Provider avatar](https://i.ormos.uk/ab/21/ab21737918e8145f563fbd534782abd1d0b63aabb96d240aefc3060bec042396.jpg)  
+ The ProviderParticipate in a *Born of the Gods*-only [Swiss Draft Release Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#relbngonlydraft).![The Vanquisher avatar](https://i.ormos.uk/86/48/864876946ae69d546bef5c951a0f861c38936ffe56f3b1c34a3000bb7827f953.jpg)  
  The VanquisherParticipate in a *Born of the Gods* [64-Player Draft Release Premier Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#rel64draft) or [Sealed Release Premier Event](https://web.archive.org/web/20140210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014#relsealedprem).
 
 *Born of the Gods* Prerelease Events | February 14 - February 17
@@ -133,15 +133,15 @@ Update: Now that the Prerelease cards for *Born of the Gods* have been previewed
 For *Born of the Gods,* players may purchase a Prerelease **Hero's Destiny** to participate in Prerelease Events. There are five of these, each corresponding to a **Magic** color alignment. The Hero's Destiny will determine the seeded pack a player will receive as part of their six Prerelease Sealed Event booster packs:
 
 DestinyPrerelease Promo CardDestined to Lead  
-![](http://archive.wizards.com/mtg/images/digital/magiconline/bng_heroic_white.png)![](https://i.ormos.uk/c9/80/c98064eeed8621e6d8e2fc15cdbf62fb28b46eb6beb5080f0049322d9db3876c.jpg)  
+![](https://i.ormos.uk/c6/00/c60063cae76d50a0a6abb3f1422db5429b962fcb254fbc3bc9e69907026a6cbf.png)![](https://i.ormos.uk/c9/80/c98064eeed8621e6d8e2fc15cdbf62fb28b46eb6beb5080f0049322d9db3876c.jpg)  
 *Silent Sentinel*Destined to Outwit  
-![](http://archive.wizards.com/mtg/images/digital/magiconline/bng_heroic_blue.png)![](https://i.ormos.uk/58/0b/580b51b8e268ea1771348267be6a0f92dcae50a9f8dc44fe42a35719db5a5bde.jpg)  
+![](https://i.ormos.uk/aa/18/aa18ecb5a014cd2fc503f6a0e7b44b5829fc07f5989813debf6a16a115ee5f46.png)![](https://i.ormos.uk/58/0b/580b51b8e268ea1771348267be6a0f92dcae50a9f8dc44fe42a35719db5a5bde.jpg)  
 *Arbiter of the Ideal*Destined to Dominate  
-![](http://archive.wizards.com/mtg/images/digital/magiconline/bng_heroic_black.png)![](https://i.ormos.uk/8c/71/8c711130f97f21ff83896cdde7b9668f525e780cf72fd61b4513c60c1d0bab61.jpg)  
+![](https://i.ormos.uk/1a/aa/1aaa970210fbe42a139a5a77735fed848f6617438645d0cad407cf2d67c1b60f.png)![](https://i.ormos.uk/8c/71/8c711130f97f21ff83896cdde7b9668f525e780cf72fd61b4513c60c1d0bab61.jpg)  
 *Eater of Hope*Destined to Conquer  
-![](http://archive.wizards.com/mtg/images/digital/magiconline/bng_heroic_red.png)![](https://i.ormos.uk/3b/f1/3bf127d1893556f6f68b6c25ee2b4b9de1088004cfdc1e44bd427437cf76f28c.jpg)  
+![](https://i.ormos.uk/1d/92/1d92d2b4f257f491faa3382f1c27aa71681f8b78646e27260f9228c66d44122c.png)![](https://i.ormos.uk/3b/f1/3bf127d1893556f6f68b6c25ee2b4b9de1088004cfdc1e44bd427437cf76f28c.jpg)  
 *Forgestoker Dragon*Destined to Thrive  
-![](http://archive.wizards.com/mtg/images/digital/magiconline/bng_heroic_green.png)![](https://i.ormos.uk/d0/b0/d0b0e2fe66e2ece14076d37a69c0a29772ba27e4c310d875cd4e36bc06397b3c.jpg)  
+![](https://i.ormos.uk/b5/00/b5000869999836bc0902042643a0e394ee4a9525481235de2a7ca3dba04b6b83.png)![](https://i.ormos.uk/d0/b0/d0b0e2fe66e2ece14076d37a69c0a29772ba27e4c310d875cd4e36bc06397b3c.jpg)  
 *Nessian Wilds Ravager*
 
 Players can purchase their Destiny entry object, which is untradeable, from the **Magic Online** Store for $5.00 USD from 1:00 PM PST (21:00 UTC) on Wednesday, February 12, until 10:00 AM PST (18:00 UTC) on Monday, February 17.

@@ -44,7 +44,7 @@ archive_source:
   sha256: 4b06af49f8d1c323029f63d29956ccc9a2c83347a871cb594167babb95574662
 render_recovery: []
 ---
-![Brian 'Bandana' Kibler](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/sf1_1.jpg)
+![Brian 'Bandana' Kibler](https://i.ormos.uk/d7/9e/d79e179de2358147a91adaa568183c9f2100b8019530f925f5ed4f3060d2eb78.jpg)
 
 Wow! No one would have expected that this battle of Magic titans would come from a Grand Prix that started out with almost a thousand players, nor that it might be nearly matched in star power by the other semifinal between Pro Tour: Seattle and Dutch National champion Jeroen Remie and, and U.S. JSS champion and back-to-back Grand Prix top 8 competitor Jeff Garza.
 
@@ -58,7 +58,7 @@ After a Harvey mulligan, game 2 was similar to game 1 in its start, except inste
 
 [Electrostatic Bolt](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt) from Kibler took out an attacking Enforcer, and the game again hit a stall, a relative rarity in the Affinity mirror. Since Kibler had a two-card advantage, this obviously favored the Dragon Master, giving him time to draw out of a minor case of mana screw and find a [Disciple of the Vault](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault). Kibler then began attacking with a [Myr Retriever](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever), plinking away at Eugene's life with a creature that is essentially unblockable unless Eugene wants to give Brian his Ravager back. Eugene allowed Brian to do exactly that on the next attack, signaling he had an [Oxidize](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize) in hand. In fact, the quiet piano player had two in hand, crushing the Ravager and the target of its three counters on the next turn and severely diminishing Brian's board.
 
-!['Mean' Eugene Harvey](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/sf1_2.jpg)
+!['Mean' Eugene Harvey](https://i.ormos.uk/82/10/8210934ec040ac35a0d575dc60b297af9a72440f4df51cb96f94ca3a239f9c39.jpg)
 
 A 5/5 [Arcbound Worker](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker) and a [Myr Enforcer](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) entered the red zone, as Brian looked to force Eugene into some bad blocks with a little help from [Electrostatic Bolt](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt). Eugene read the possible trick, but still lost three creatures to Kibler's one and dropped to nine life. [Thoughtcast](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) from Kibler found a [Relic Barrier](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+Barrier), and suddenly Eugene was in a very precarious situation. Kibler attacked with the Worker and a [Frogmite](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) this time, forcing Eugene to chump with the Worker with his own Frog
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 336989c9b43e82e3377c87fa2d4492bdc8d66cb64af3d85dd7745fbbd56a49a0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/998.jpg)*Joe Connolly*
+![](https://i.ormos.uk/bd/85/bd85bd1dbb6f67243763d731dacdb85cfa48660a499c8ba56e16356d16523ed2.jpg)*Joe Connolly*
 
 Joe begins the interview by admitting that he hasn't done much testing for Nationals this year because he's been occupied with other activities such as playing Counter Strike online. An 18 year old student from Melbourne, Joe began playing back when Visions was first released and has been playing competitively ever since. His finest hour was when he piloted a copy of the Turbo-Obliterate deck to the top 4 of GP Sydney 2000, which showed everyone that he was an up and coming force to look out for.
 

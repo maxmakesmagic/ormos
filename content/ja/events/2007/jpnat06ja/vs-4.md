@@ -102,7 +102,7 @@ render_recovery:
   - Yosei, the Morning Star
   occurrences: 81
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/jpnat06/SF_Ishimaru.jpg">&#10;      </div>&#10;      <div>&#10;        <i>石丸 健</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/4d/3a/4d3ab4c8566beb524c404b01b896b76aa3e90dec6e23d625eea60a1533557ecf.jpg">&#10;      </div>&#10;      <div>&#10;        <i>石丸 健</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **石丸**　「このマナバランス、構成。凄いデッキです。さすが、鍛冶さん（鍛冶 友浩（埼玉）最終成績16位）のデザインしたデッキ……」
 
@@ -170,7 +170,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/jpnat06/SF_Mori.jpg">&#10;      </div>&#10;      <div>&#10;        <i>森 勝洋</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/21/e3/21e324dac293cc9d5f7c336d99a63484dde0ec371cadae81f34f7cac7654a3c2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>森 勝洋</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 第1ゲームの間に、反対側のテーブルでは山本の勝利が告げられていた。それを知った森が言う。
 

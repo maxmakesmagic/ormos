@@ -96,7 +96,7 @@ This week I talked with a pair of players who resisted the call of the Fae, igno
 
 Kiki-Jiki Combo
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw32_kikMite.jpg)  
+![](https://i.ormos.uk/91/3b/913b14e833a7528a7674485f47563f4b4713bd48ca87276fa5b1aa2e3d0c1706.jpg)  
 
 Mike Flores wrote about Jonathan Loucks's Kiki Mite Get There deck in [last week's Top Decks](https://web.archive.org/web/20090403000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/31), and regular readers of this column may recognize his name from an early season attempt to get to Hawaii with a [Martyr of Sands](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands) / [Proclamation of Rebirth](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proclamation+of+Rebirth) deck that featured an array of unexpected cards. He also was one of the progenitors of the Mannequin decks that swept through Standard a couple of State Championships back. 
 
@@ -196,7 +196,7 @@ Mike Flores wrote about Jonathan Loucks's Kiki Mite Get There deck in [last week
 
 As MartyrProc decks became more popular—with vocal advocates like Bill Stark and Mike Flores picking up variations on the deck—Jonathan found he needed to build a different deck. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw32_jonathan.jpg)
+![](https://i.ormos.uk/cb/5c/cb5ccec7c4ece242949e90fbe2d020b71b6fb9e301acc80ae203afd49eab7a17.jpg)
 
 "That deck became less and less viable, what with Zoo running [Sulfuric Vortex](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfuric+Vortex) now, and Loam and Wizards everywhere," explained Loucks, saying that he then went into the tank with his testing partner Zaiem Baeg. They were trying to find a deck that did not relay on Storm or the graveyard. "[Stuffy Doll](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll) and [Guilty Conscience](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guilty+Conscience) seemed poorly positioned, and I didn't like the idea of trying to cast [Tooth and Nail](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail), but the [Kiki-Jiki](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki) win condition of [Tooth and Nail](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) was appealing. I had always wanted a [Gifts Ungiven](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) and [Reveillark](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark) deck, so that idea was floating in the back of my mind when I thought of [Kiki-Jiki](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki). The two seemed like a natural fit, so I made the deck."
 
@@ -204,7 +204,7 @@ Early versions of the deck featured green for cards like [Wall of Roots](https:/
 
 "I trimmed the deck down to its basic elements—blue for [Pestermite](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite), white for [Reveillark](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark), and red for [Kiki-Jiki](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki)—and it became a lot smoother. I felt like I was missing an early way to impact the board that worked well with the rest of the deck—[Mulldrifter](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) was just too slow—and then Gavin \[Verhey\] suggested [Trinket Mage](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage). From there it was trimming and smoothing."
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kiki-Jiki%2C+Mirror+Breaker"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pestermite"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker"><img alt="" src="https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pestermite"></a></div></div></td></tr></tbody></table>
 
 I have been a fan of the [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) / [Pestermite](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) combo since Zeilend Powell rode it to Day Two of [Grand Prix–Philadelphia](https://web.archive.org/web/20090403000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpphi08/welcome) and was featured in my column but to compare that deck with this one is to compare a bowl of vanilla ice cream with a Banana Split with all the toppings. 
 
@@ -214,11 +214,11 @@ I have been a fan of the [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web
 
 [Trinket Mage](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) ended up being an MVP for Loucks during the tournament—finding artifact lands more often than not—and his unsightly sideboard worked very well with his [Gifts Ungiven](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) at giving his opponent difficult-to-answer questions in Games 2 and 3—questions they did not study for during playtesting. Loucks found tremendous value in having a deck that players were not prepared for even if they could figure out what was going on pretty quickly.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw32_3CardsAcross.jpg)  
+![](https://i.ormos.uk/98/a8/98a8c27a861f979c37f2241fd88852383a8e7b94cfbec0a85e6d8c979799b3d3.jpg)  
 
 "I never caught a person completely off-guard with the combo; they usually knew what was up once they saw a [Pestermite](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) or [Kiki-Jiki](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki)," said Loucks of his PTQ opponents. "Instead, almost the opposite effect happened, where instead of being caught off-guard they switched to defense mode, determined not to let you go off. This works in your favor because it makes the game go longer, and you've got a lot of inevitability with [Gifts Ungiven](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) and [Reveillark](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)."
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw32_jonathan2.jpg)
+![](https://i.ormos.uk/2f/be/2fbe220afe6ed785c8406ab97aaa081d049a67e34349c1d7219cc9ace6d59909.jpg)
 
 "The other bonus to playing a deck like this late in the season is that everybody else has really tight, specific sideboards," continued Loucks, who has written an in-depth tournament report for the new strategy site ChannelFireball.com. "They don't know how to sideboard against you, have to make due with cards that are intended for other matchups, and are usually focused on the combo. Meanwhile, you bring in [Shatterstorm](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatterstorm) against Affinity, or [Tormod's Crypt](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormod%27s+Crypt) against Loam, or [Wrath of God](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) against Bant. While they are mangling their main deck trying to figure out how to beat you, you're bringing in trump cards for the matchup."
 
@@ -226,13 +226,13 @@ Loucks has always been drawn to offbeat decks, going back to his early infatuati
 
 "I also really liked a [Mishra, Artificer Prodigy](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%2C+Artificer+Prodigy) deck early in the *Time Spiral* Block season. It has everything I love in a deck. It is midrange with efficient creatures—[Shadowmage Infiltrator](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator), [Epochrasite](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epochrasite)—it is deep with cards that have multiple roles like the four [Tolaria West](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolaria+West) it ran, and it has combo elements: Mishra. Give me efficient spells that snowball in advantage, and you've hooked me. I've been known to reanimate a [Mulldrifter](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) or two, and that's all that deck was: efficiency."
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%2C+Artificer+Prodigy)](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%2C+Artificer+Prodigy)
+[![](https://i.ormos.uk/68/9f/689faaab2e9522ee8dd377b67e7da9d0b898e9cb4383ae7345df24b5664dc5a7.jpg)](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%2C+Artificer+Prodigy)
 
   
 
 Pro Tour–Honolulu will be the first Pro Tour for Loucks, and he is looking forward to tackling the Block Constructed format and making sure his first time is not his last. Besides trying to give Maelstrom Angel haste, what strategies have piqued his interest in the partially completed format?
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw32_honoluluCTA.jpg)  
+![](https://i.ormos.uk/93/b1/93b1e2bb02a6825cfb0f9830733f384533b54f0282e2968ec9a4127f19acf494.jpg)  
 
 "I'm really glad I get to play in the Block format. The cards and strategies seem fun, and the fact that it should be a completely undefined format really excites me. I think there is a lot of room to do something powerful. It looks like planeswalkers are going to play a huge role, so I'm looking for a strategy that's powerful enough to just ignore them," said the ever-rogue Loucks. "I really like the look of [Master Transmuter](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter). That's definitely the card at the top of the list of cards to try. Sure, you've got to get it to stick, but once you do ... oh man. I figure with [Sanctum Gargoyle](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Gargoyle) and [Sharuum the Hegemon](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sharuum+the+Hegemon) you just keep trying until you succeed.
 
@@ -393,7 +393,7 @@ Another exciting deck was the one featured in the Daily Deck List earlier this w
 
 "During my search for cards I quickly realized that black was only good for [Tombstalker](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tombstalker) in Extended, so I settled on red and ran across the seldom-played gems [Thoughts of Ruin](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughts+of+Ruin)s and [Boom // Bust](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boom+%2F%2F+Bust). A trickledown effect led me to most of the card choices with things like [Flagstones of Trokair](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flagstones+of+Trokair) and [Knight of the Reliquary](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) sending me into white over blue. I originally left out [Path to Exile](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) from the deck because I was worried about the clashing \[of land destruction\] with it, but have since realized that this was wrong and would change the [Jitte](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jitte)s to Paths."
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw32_3CardsAcross2.jpg)  
+![](https://i.ormos.uk/24/5e/245e7786626969070a4dae46185fd5e6102c295234338871690a69de96d99bca.jpg)  
 
 Being able to use [Boom // Bust](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boom+%2F%2F+Bust) on turn two targeting your Flagstones is one of the more appealing aspects of this deck but, much like the deck we looked at earlier, the synergies run deeper than what you might see at first glance. 
 
@@ -401,7 +401,7 @@ Being able to use [Boom // Bust](https://web.archive.org/web/20090403000000/http
 
 If you have the ability to create a competitive deck that is unexpected by the other PTQ competitors, Conley will be one of the first players to tell you that there is a lot of value of going off-road in a mapped field. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw32_conPic.jpg)
+![](https://i.ormos.uk/d3/ca/d3ca87d0dfa9380a79fca99fb3912e80cb9ea0360cfb8f4ba07055a3744227d9.jpg)
 
 "I find there to be a huge edge in taking an original deck to a tournament anytime, although it has extra merit during an already explored metagame," he explained. "It invalidates the playtesting of other individuals. Playtesting is used to A) master your deck of choice, and B) learn how to play against the other popular decks. When an entire portion of it is removed, in that they have no or little idea on how to play against you, players often make small mistakes that contribute to a win for the opponent. Playtesting gets a player comfortable with situations they may encounter and playing an unknown deck removes that comfort zone. In addition, you often can get players to sideboard incorrectly—if they even have sideboard cards for you at all. I had a player at the PTQ bring in [Pithing Needle](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) against me and promptly set it for [Seismic Assault](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault). A fine guess on his part, but no dice. I had created real and virtual card advantage just by sleeving up a unique 75."
 
@@ -610,13 +610,13 @@ And it was not the first time one of his creations made the front page of the we
 
 "In general you will find me playing some off-the-wall deck in most formats, like the Blood Cloud deck at GP–LA earlier this year," said Conley of his unconventional deck choices. "I no longer force myself to play bad decks as in years past, but if I can find a deck that is at least as good as the other Tier 1 decks but still unknown then I will play it for the surprise factor. Generally, if you take enough time to break down any metagame, there will be a better deck out there somewhere—with a few exceptions such as during the Affinity Standard. People tend to grow content with the current available decks and stop innovating, whereas I try to continue doing so at all times."
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw32_cross1.jpg)  
+![](https://i.ormos.uk/f4/96/f4965f54014f49ad653a0741111f2532208867751c5d7eac50b77539cc303aee.jpg)  
 
 Despite his penchant for the offbeat, that has not been what has kept Conley off of the Pro Tour. The financial burden of higher education has kept him from attending most of the Pro Tours he has qualified for either through PTQs or continued success at the Grand Prix level. 
 
 "I did attend Worlds 2007 in New York and both of the last two Nationals," said Conley of the events he has attended. "I was qualified for Pro Tour–Yokohama, Valencia, Kuala Lampur, Kyoto, and I believe Berlin, but never managed to go. The American Pro Tours have seemed to evade me due to strange events, including large ratings hits after Day Two of a Grand Prix. I have Day Twoed every Grand Prix I have ever attended, however (I believe six or seven) and have only missed the money one time, at Grand Prix–LA where I had a horrible Day 2."
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw32_crossPW.jpg)  
+![](https://i.ormos.uk/63/28/6328e90fa7c754eb4e9c092d701f5f7f1982b2f577b01c860c4b9e9c32515dae.jpg)  
 
 With only two of the three sets revealed so far, Conley did not want to speculate on the upcoming Block format beyond saying, "Planeswalkers seem to dominate the current Block format, and I can't see that changing too much even with a new sets release. I am really excited by the slower format though, as I am a control player at heart and the door is just opened so much wider in these types of situations."
 
@@ -690,11 +690,11 @@ Former Rookie of the Year Sebastian Thaler earned more than one raised eyebrow w
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/twtw/twtw32_fnmFoil.jpg)  
+![](https://i.ormos.uk/83/21/8321d468b05698c979067fd2e8f393419bdea85b006566b918a120ce5bf5a746.jpg)  
 
 Firestarter: When to Go Rogue?
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw32_boggartArsonist.jpg)  
+![](https://i.ormos.uk/e1/55/e155bbb5e11a0b7bf3064b819fda5705a9e4b17b1a2b539a58c35aaa8a719224.jpg)  
 
 Off-roading has certainly worked for these two guys but the road to the Top 8 of any PTQ is littered with the husks of rogue decks that did not get there. What do you do when you go to play in an event—do you take the best deck and achieve mastery over it, or are you more the mad scientist type? Head to the forums and share your approach to Constructed tournament preparation there, and good luck to everyone playing in the final weeks of the PTQ season.
 

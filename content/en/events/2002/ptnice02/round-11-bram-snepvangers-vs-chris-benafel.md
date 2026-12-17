@@ -91,7 +91,7 @@ render_recovery:
   - Ghostly Wings
   occurrences: 80
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a790.jpg)
+![](https://i.ormos.uk/6d/69/6d69302346c8c7b2b0f44d7b8c6edbda03dfdebe12653a58576ebc1ddaf9dc34.jpg)
 
 At this stage neither player could reach top 8, and Chris had suffered a bit of a raw deal this round as he had been paired up against the winner of the draft having gone 1-2 himself.
 
@@ -110,7 +110,7 @@ Despite this huge card advantage the Wererat was doing a good job of stabilizing
 
 Unfortunately for the American his Wererat had approached threshold and became unable to block, so he started swinging with it instead – realizing he had to start racing. This rapidly became an unrealistic prospect though as Bram had summoned a Skywing Aven and a Chamber of Manipulation which was making things incredibly difficult for Benefal. When Chris tried to cast Gallantry on his Patrol Hound, Bram used the Chamber to remove it from combat – so Chris was not entitled to draw the card as the Patrol was no longer blocking.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a791.jpg)
+![](https://i.ormos.uk/6f/f3/6ff31f1ac797eed9ba0381344b48ee9480bb0cc5d98901135b30dd5272640d8a.jpg)
 
 Once again the Chamber of Manipulation was used to great effect as an attempted Shelter on a freshly laid Auramancer was effectively countered as Chris no longer had control of the creature when the Chamber was used.
 
@@ -132,7 +132,7 @@ Deciding it was time for the beats to commence, Chris swung across with two 2/3 
 
 At this stage Bram had 3 cards in his hand to Chris's none, but was facing down two 4/5 regenerators. He rallied with a Gravedigger, which fetched an Organ Grinder. Chris swung again with the rats – one of which was double blocked, but he had drawn a great card for the situation – a Shelter, so no cards were lost from his hand as the Rotting Giant sailed to his opponent's bin.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a792.jpg)
+![](https://i.ormos.uk/31/f3/31f37cb1b689b7e2fae61c8528cf7cf07c50aa3d7dfc14d8b733d281b3127796.jpg)
 
 Still on heavy defense Bram made a Thought Eater and a second Aquamoeba, then chumped a rat with a Gravedigger.
 

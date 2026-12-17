@@ -55,7 +55,7 @@ Many expected Jordan to sit alongside Josh on the U.S. National Team, but Justin
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl03/a912.jpg)
+![](https://i.ormos.uk/61/c4/61c4d5f21760c49f167d308a5c26f32c6bc2472e11420c6b9a56e7e78d3daf79.jpg)
 
 "He's the luckiest person I know," Josh said of the playtesting. Josh then stared at the cards in his hand for several moments, before finally deciding to mulligan.
 

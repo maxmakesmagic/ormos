@@ -290,7 +290,7 @@ He hits me down to nine for a third turn in a row, and then casts [Moss Kami](ht
 
 **Game 7: Andrewsuber1234 ([Stampeding Serow](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Serow))**
 
-![Gleancrawler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gleancrawler)
+![Gleancrawler](https://i.ormos.uk/49/c4/49c46e1b28920d8bfeb268068592bcb782e560e50286bb7a62f5d1f3397b1e56.jpg)
 
 Andrewsuber1234 challenges me to a game against his [Stampeding Serow](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Serow) deck, and who am I to refuse? He gets a first turn [Sensei's Divining Top](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), and sets up [Wood Elves](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) on turns 3 and 4. I cast [Azorius Herald](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Herald), Ninja it, cast it again, and then drop Isperia.
 
@@ -334,7 +334,7 @@ His turn 3: [Godless Shrine](https://web.archive.org/web/20060724000000/https://
 His turn 4: Forest, attack with [Sakura-Tribe Elder](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) (18-20), [Farseek](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) ([Godless Shrine](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine)), done. (4 cards in hand).  
  My turn 4: Draw ([Faith's Fetters](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters)), Plains, [Icy Manipulator](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator), go. (6 cards in hand).
 
-![Kokusho, the Evening Star](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kokusho%2C+the+Evening+Star)
+![Kokusho, the Evening Star](https://i.ormos.uk/70/d3/70d3428dd332ce2ac26fdc265d25ce43a074f70c021c9da1ca454e824a7c20b7.jpg)
 
 His turn 5: [Godless Shrine](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) (Untapped, 18-18), Kokusho the Evening Star. Attack with [Sakura-Tribe Elder](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) (17-18), done. (3 cards in hand).  
  My turn 5: Draw ([Azorius Herald](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Herald)), [Azorius Herald](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Herald) (21-18), [Azorius Chancery](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Chancery) (return Plains), go (6 cards in hand).

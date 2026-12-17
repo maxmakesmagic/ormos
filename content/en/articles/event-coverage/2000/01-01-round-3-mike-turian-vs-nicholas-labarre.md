@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a747.jpg)*Mike Turian vs. Nicholas Labarre*
+![](https://i.ormos.uk/2f/d4/2fd4d34e5212cd95240befe5543fb4e15edac60dc1cb408a5d4b82436bc655c8.jpg)*Mike Turian vs. Nicholas Labarre*
 
 [Read about Turian's draft.](https://web.archive.org/web/20000101000000/http://archive.wizards.com/article.asp?x=PTSD02%5C699dr1a)
 
@@ -65,7 +65,7 @@ Turian played a turn-4 [Pardic Firecat](https://web.archive.org/web/200001010000
 
 Turian made an odd play on his next turn, tapping his [Hallowed Healer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Healer) in his main phase to shield itself. His plan became clear when he cast [Volcanic Spray](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Spray) and then flashed it back, killing Labarre's [Cartographer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartographer) and forcing him to pitch a card to his Mongrel. Turian then followed it up with a [Firebolt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) to the Mongrel, daring Labarre to discard his last two cards to save it. The Frenchman declined, and Turian swung with his Firecat.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a748.jpg)*Nicholas Labarre*
+![](https://i.ormos.uk/36/88/3688bdbe23fc017a5067d439f917aa9fe4a356bdc5cd24cef9fda63b46a2e76c.jpg)*Nicholas Labarre*
 
 Turian added an [Ember Beast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast) to his side, and Labarre tried to stem the assault with [Elephant Ambush](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elephant+Ambush) and [Mad Dog](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mad+Dog), but Turian's Healer and an [Embolden](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embolden) made it impossible for Labarre to get favorable trades in combat. [Reckless Charge](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge) helped end it quickly.
 
@@ -85,7 +85,7 @@ Labarre had to mulligan again. "I should learn to shuffle," he lamented.
 
 Game 3 started off slowly as well - the only spell cast in the first three turns was Turian's [Hallowed Healer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Healer), which he followed with an [Ember Beast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast). Labarre did nothing on turn 4, and Turian correctly predicted [Elephant Ambush](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elephant+Ambush), so he left his Healer and [Ember Beast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast) back, summoning a [Barbarian Lunatic](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Lunatic) and saying go.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a749.jpg)*Mike Turian*
+![](https://i.ormos.uk/c7/4c/c74c4dce040fb2e5cd9679e8ae2bf6c205a370d279a3bff0e51f6b8cb723577a.jpg)*Mike Turian*
 
 Labarre made his Elephant token on Turian's turn and summoned a [Pardic Firecat](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pardic+Firecat) on his own.
 

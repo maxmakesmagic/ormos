@@ -44,7 +44,7 @@ archive_source:
   sha256: 7011224ef684122f9aa7925c74a3fccdbe8e7aaea6189d9aae8c2420da8f7cfb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/949.jpg)*Oscar Carismo vs. Alex Shvartsman*
+![](https://i.ormos.uk/03/6b/036b5ef89c14ca22b42f4a4558790d69d8cf0af9e8e6a2ed77ddb4cb7227422d.jpg)*Oscar Carismo vs. Alex Shvartsman*
 
 Siguiendo con la cobertura de un favorito, tenemos a Alex Shvartsman, que juega contra un jugador no demasiado conocido en el plano internacional, el Argentino Oscar Carisimo, quien con un solo bye logró un interesante 6-1 el primer día.
 

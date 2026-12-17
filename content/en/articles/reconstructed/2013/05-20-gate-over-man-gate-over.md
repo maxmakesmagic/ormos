@@ -208,7 +208,7 @@ In addition to both being enchantments that go with [Sphere of Safety](https://w
 
 As a side note, if you have access to the fourth [Possibility Storm](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possibility+Storm), I would do the same with that card. [Possibility Storm](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possibility+Storm) is actually quite interesting, as it helps you find your business enchantments and works well with otherwise unimpressive late-game [Mana Bloom](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Bloom)s. (And if you [Possibility Storm](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possibility+Storm) into a [Mana Bloom](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Bloom), the [Mana Bloom](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Bloom) conveniently returns to your hand to Storm into something else!) I won't actually add it because I don't want to add in any extra rares, but keep this option in mind. 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)
+[![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)
 
 One difficult balancing act with a deck that has this many enchantments is finding ways to keep troublesome permanents at bay. If your opponent lands a Planeswalker that is giving you trouble, there aren't many answers you can have which are also enchantments. [Oblivion Ring](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) does this admirably, keeping everything from Liliana to [Lightning Mauler](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Mauler) at bay. I definitely want to keep all four, and would consider playing [Detention Sphere](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) as well if you have access to it. 
 
@@ -1084,7 +1084,7 @@ Gavin
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
 
-![Gavin Verhey](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_gavinverhey.jpg)**Gavin Verhey**  
+![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  
 [Email Gavin](https://web.archive.org/web/20130520000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Gavin%20Verheyamp;amp;headline=%5BGate%20Over%20Man,%20Gate%20Over!%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20130520000000/http://staging.wizards.com/Magic/Magazine/Archive.aspx?author=Gavin%20Verhey)  

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/856.jpg)*Yasuhiro Doiuchi vs. Itaru Ishida*
+![](https://i.ormos.uk/92/f9/92f93dcf30c73d3efd2b8176b8a9f5d540b6f09c819f2564d5b12e03d2f9841e.jpg)*Yasuhiro Doiuchi vs. Itaru Ishida*
 
 More and more spectators massed around the Feature Match area, as Top 8 spots were on the line. Tokyo's Itaru Ishida's controlling White-red-blue deck, called by some the "Patriot" (though not in Japan), represented the Superego, hoping to quash the motivated Ego of Yasuhiro Doiuchi's Go-mar. The stakes on the line are nothing less than hundreds of dollars and a Pro Tour invitation.
 

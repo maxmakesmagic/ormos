@@ -67,7 +67,7 @@ Scanning through the list of names, there are a number of high profile captains.
 
 The next name that caught my eye is a biggie. Paulo Vitor Damo da Rosa is the representative from Brazil, as well as the Latin American representative in the Players Championship. But Brazil isn't the only team with a Hall of Famer as their National captain. The United States has Brian Kibler hoisting the flag in Indianapolis later this year. At Worlds in San Francisco, Kibler revealed that the thing that saddened him the most was that he might have missed his chance to carry his country's flag as the captain. Now he gets his chance at the World *Magic* Cup. He'll also be sleeving opposite Damo da Rosa in the Players Championship a couple of weeks later.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/levy.jpg)
+![](https://i.ormos.uk/e1/c2/e1c2f00532a8472d80e3e3bf944bf90444786eb832e3762c5386e2ac087ab6cf.jpg)
 
 *Globetrotting Hall of Famer Raphael Levy is one of many Hall of Famers who will be representing their country in the World Magic Cup.* 
 

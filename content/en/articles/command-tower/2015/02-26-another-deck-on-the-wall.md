@@ -224,7 +224,7 @@ One of the best games of Commander I ever played was one that I won. Not for the
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rhys+the+Redeemed)](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Defense+of+the+Heart)](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+of+the+Heart)
+[![](https://i.ormos.uk/21/30/2130ec655ee5c4861c76b87508244017a8d286d2cf2ef9e4b8ae732bdbb93258.jpg)](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+of+the+Heart)
 
 Making changes to improve a deck is more than just finding the next best card. Westin found reasons to add multiple angles to his Commander deck:
 

@@ -101,13 +101,13 @@ Thankfully, we've learned our lesson and have passed on drawing the game and mov
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battle+of+Wits)](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coalition+Victory)](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Victory)
+[![](https://i.ormos.uk/20/4f/204f39dbedaa08343214b94f4d95d55d789bbbb40ea1eb2888988e4bd082905c.jpg)](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Victory)
 
 . . . or making target player lose the game.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+Destiny)](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Destiny)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Door+to+Nothingness)](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness)
+[![](https://i.ormos.uk/8c/e4/8ce442f53ea1faebf6ff4ed9406853943aeb2c857c43180eb386b55b85862ed1.jpg)](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Triskaidekaphobia)](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskaidekaphobia)
 
@@ -115,7 +115,7 @@ You jump through some hoops, meet some challenges, play the game from a differen
 
 But there's another subset of these cards that take their queues from [Divine Intervention](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Intervention) and [Celestial Convergence](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Convergence). The kind that simply ask you to be patient. Protect yourself. Protect the card. Eventually, you'll get to win.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Reactor)](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Reactor)
+[![](https://i.ormos.uk/01/bd/01bdfc2c9dda5adc7e42503fa943814b3cc75f3b49f12b4ea3d7761bb74e0cac.jpg)](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Reactor)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azor%27s+Elocutors)](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azor%27s+Elocutors)
 

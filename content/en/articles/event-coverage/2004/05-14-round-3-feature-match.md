@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Masashi Ooiso vs. Ben Rubin
 
-![Masashi Ooiso](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm4_1.jpg)
+![Masashi Ooiso](https://i.ormos.uk/6f/46/6f469031f49ba7772cc88ed6011cd243823572ec5258ebd45954330780ea0ee7.jpg)
 
 In just a short period of time Masashi Ooiso has burst upon the competitive Magic scene, playing his way to two Pro Tour Top 8's. As last season's Rookie of the Year, he received a title to go along with his accomplishments, but don't let that fool you into thinking Ooiso is "potential". He's the real deal, and is sure to be a force on the Pro Tour for years to come. His opponent this round, Ben Rubin, is probably the youngest veteran in the game. Placing in two Pro Tour finals as a young teenager, he went on to win two Masters events. He seems to be less enthusiastic about Magic these days, but still manages to do well, particularly in Grand Prix events. He hasn't been on the Sunday stage of a Pro Tour in a while however, and is looking to return this weekend.
 
@@ -67,7 +67,7 @@ Oiso- 1 Rubin- 0
 
 ### Game 2
 
-![Ben Rubin](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm4_2.jpg)
+![Ben Rubin](https://i.ormos.uk/b4/49/b449e64ed715d6f6ba6ba45a77fc413e9faa78eaa92ad344b54ea1d233b74e49.jpg)
 
 Ooiso opened with [Leonin Scimitar](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Scimitar), and played a third turn [Darksteel Ingot](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Ingot), which was [Annul](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul)ed. Rubin played [Hematite Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem), and Ooiso played [Tangle Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem) for three mana, giving him enough left over to hand it the Scimitar. Rubin played an [Arcbound Stinger](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Stinger), which chump blocked the Golem. Ooiso improved his side with [Tel-Jilad Chosen](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen), and Rubin played [Vedalken Archmage](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Archmage). [Deconstruct](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct) destroyed the Golem, and Ooiso played a second [Tangle Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem). All Rubin could muster to stay in the game was a Hoverguard, and Ooiso once again had [Predator's Strike](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%27s+Strike) to finish it.
 

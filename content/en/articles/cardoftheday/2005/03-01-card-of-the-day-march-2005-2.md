@@ -171,7 +171,7 @@ render_recovery: []
 
 #### Eternal Witness
 
-*Fifth Dawn* uncommon. During design this was a 2/2 but had a casting cost of ![3 Mana](https://magic.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](https://magic.wizards.com/images/Symbols/green_mana.gif)![Green Mana](https://magic.wizards.com/images/Symbols/green_mana.gif)! During development it was lowered to four and then to the casting cost on the printed version. At ![1 Mana](https://magic.wizards.com/images/Symbols/Symbol_1_mana.gif)![Green Mana](https://magic.wizards.com/images/Symbols/green_mana.gif)![Green Mana](https://magic.wizards.com/images/Symbols/green_mana.gif) she’s amazing, but it’s hard to imagine paying 2 more mana just for 1 extra point of toughness. 
+*Fifth Dawn* uncommon. During design this was a 2/2 but had a casting cost of ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)! During development it was lowered to four and then to the casting cost on the printed version. At ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) she’s amazing, but it’s hard to imagine paying 2 more mana just for 1 extra point of toughness. 
 
 **Card of the Day - jeudi 10 mars 2005**
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: ab64ddf15a8b7f26fce10ef4636f39e91de6af8e2381cf64214bcfe6efda03b5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a907.jpg)
+![](https://i.ormos.uk/aa/27/aa273b0742e4a54de8dfb8fad03d2e3703b5832c335ee827703715a4ad8db8d8.jpg)
 
 Both Regis Lavoisier and Fabien Francois are good French players. Both are relatively unknown outside of their country as they don't often travel much. Today they are still in contention for top 8 with 10-2 records. Francois is running another deck popular with the French today, blue-green madness, while Lavoisier is running the crazy red-blue [Draco](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco) explosion deck the Japanese debuted at PT Houston.
 
@@ -62,7 +62,7 @@ While this didn't kill Francois it left him at a precarious 1 life. He countered
 
 Lavoisier 1-0 Francois
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a908.jpg)
+![](https://i.ormos.uk/31/20/31206c3ee26e12dac12ec88fdf68e181c42a385b0df81b3480b3c51453398873.jpg)
 
 Francois found an early forest this time and started with the UG classic of turn two [Wild Mongrel](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) followed by turn 3 [Arrogant Wurm](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm).
 
@@ -76,7 +76,7 @@ Game 3 Francois pulled off a [Brainstorm](https://web.archive.org/web/2002120100
 
 Both players proceeded to build up their hands, Francois with [Deep Analysis](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), Lavoisier with an amazing 3 [Accumulated Knowledge](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge). A [Mongrel](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mongrel) from Francois met with a [Counterspell](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), but he could still make a [Rootwalla](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootwalla).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a909.jpg)
+![](https://i.ormos.uk/61/a2/61a2369144e75b2b307a35051aaae13b8f4ef91551da766aff680036990b0701.jpg)
 
 The turn after Francois went to add an elephant token to the mix with [Call of the Herd](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd). This sparked an interesting exchange as Lavoisier went for his 4th [Accumulated Knowledge](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge) in response. Francois attempted to [Logic](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Logic) it, this was countered and then Lavoisier dealt with the elephant token with a [Chain of Vapor](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+of+Vapor). A [Scroll Rack](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Rack) looked good for Lavoisier with all the cards he'd drawn.
 

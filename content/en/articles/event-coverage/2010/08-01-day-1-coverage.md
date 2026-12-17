@@ -832,7 +832,7 @@ As hard as it is for players to keep on top of the changes in a format, dealers 
 
 Pete Hoefling, from Star City Games, has become something of an expert in the field of Legacy preparation. In the past year, his tournament series, the StarCity Games.com open series has really blown up, recording record numbers for attendance at each stop. The stops feature both a Standard tournament and Legacy tournament, for which Hoefling has to make sure he is stocked. Having to stay stocked for each event and making sure that any changes are noticed can be a trying task, but one Hoefling admits he doesn't suffer through alone.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/hoefling.jpg)
+![](https://i.ormos.uk/9b/4e/9b4ec7909d999e43639986ee7a9d52b84d8171ef2dad90e25ac6952b5c89156a.jpg)
 
 "It's not like we have something secretive or special that we have access to. What we do is the same thing that all of the other dealers have to go through to prepare for a tournament."
 
@@ -876,7 +876,7 @@ Deroos was first on the board as he hard cast a [Merfolk Sovereign](https://web.
 
 All that build up led to some pretty explosive turns. Sadin used [Æther Vial](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) to put [Goblin Warchief](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief) onto the battlefield, followed by [Goblin Lackey](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey) and a cycled Gem Palm Incinerator on the Sovereign. Steve though for a moment, contemplating various attacks in the face of two untapped Vials on one and two, but ultimately decided to attack with everything, two tokens, the Warchief and the Lackey. A [Cursecatcher](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursecatcher) jumped out of Deroos hand and in the way of the Lackey, but the other little green men ran in unabated.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/round%203%20deroos.jpg)
+![](https://i.ormos.uk/b8/03/b803d3234de1bba4beeb866461e6e340db119ec92a2d71eb97d0a304d6210443.jpg)
 
 Deroos, well up on cards in hand over Sadin, merely upped both Vials to two and three, then cast another Sovereign before passing.
 
@@ -926,7 +926,7 @@ The move paid off as he drew one of his outs, tapping three of his lands and cas
 
 **Cory Deroos 1 – Steve Sadin 2**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/round%203%20sadin.jpg)
+![](https://i.ormos.uk/a8/4a/a84abe45a557de3c83428f9c71b9cd265e99bc013d2ced918d8aa0bb2e734c99.jpg)
 
 With no good attacks on the ground, Deroos was only able to attack with Kira and pass back after playing a Jitte he couldn't equip.
 
@@ -988,7 +988,7 @@ By this point, both of these players have become household names in the world of
 
 "You knew!? That's pretty impressive!"
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/fm4table.jpg"></div>&#10;&#10;			<div><i>Adam Yurchick (Left) and Brad Nelson (Right)</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/27/ee/27ee218a5237b14554e47ed04af65d4582fe4ede522f10aa886cbc4a382675e7.jpg"></div>&#10;&#10;			<div><i>Adam Yurchick (Left) and Brad Nelson (Right)</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Nelson's first seven cards didn't even spend two full seconds in his hand before returning to the deck. Finding his second hand more to his liking, he started things off with a [Sensei's Divining Top](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). Yurchick made a Top of his own to match Nelson's and passed the turn. Nelson used his Top on his upkeep to search for a second land, finding a [Karakas](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karakas). Meanwhile, Yurchick wasted no time assembling the combo with a second-turn [Counterbalance](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance). Nelson dug for a third land, finding a [Scrubland](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrubland) to power out a [Hymn to Tourach](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach). Yurchick's blind [Counterbalance](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) revealed a [Force of Will](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) to come, but the Hymn hit, forcing him to discard an [Enlightened Tutor](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) and [Daze](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze).
 
@@ -1000,7 +1000,7 @@ When Yurchick just responded with a quizzical glance, Nelson just prodded him wi
 
 "I had planned on it," Yurchick responded with a chuckle.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/fm4yurchick.jpg"></div>&#10;&#10;			<div><i>'I promise...'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/bb/b7/bbb7db49b2435870b82e65db3f1e72764c7b8be8aed99190ca5d243ea3c163c2.jpg"></div>&#10;&#10;			<div><i>'I promise...'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Without missing a beat, Nelson scooped up his cards.
 
@@ -1018,7 +1018,7 @@ Both players kept their opening draws. Nelson started with another Top in the se
 
 All of Nelson's lands were locked under [Back to Basics](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Basics). This gave Yurchick the time he needed to dig for a [Swords to Plowshares](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) to kill the 'Goyf before it killed him. A couple of turns later, he searched up a [Counterbalance](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) to put Nelson in the lock. Mr. DC refused to go down without a fight. He found a [Marsh Flats](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Flats) to search up a basic [Swamp](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), allowing him the ability to Top each turn. He had gotten Yurchick to a low three life, but Yurchick soon found a way out of the hole. A [Thopter Foundry](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry) provided him a way to gain a little extra life if necessary.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/fm4nelson.jpg"></div>&#10;&#10;			<div><i>Nelson has seen enough.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/f9/4a/f94a900bb1ee5c98101fe171d1f7507df086a475de0666c9c584cff1441c94e2.jpg"></div>&#10;&#10;			<div><i>Nelson has seen enough.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Stuck under the lock, Nelson had his [Hymn to Tourach](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach) countered by [Counterbalance](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) even with Yurchick tapped out. [Duress](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) met a [Sensei's Divining Top](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). With the lock in place, Yurchick began the long road to victory. He sacrificed his tapped [Seat of the Synod](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod) to make a 1/1 flying Thopter. After a couple more turns of being locked out, Nelson scooped up his cards.
 
@@ -1074,7 +1074,7 @@ The instants let the [Tarmogoyf](https://web.archive.org/web/20100801000000/http
 
 **Kyle Boggemes – 1 Josh Utter-Leyton – 0**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/fm5boggemes.jpg"></div>&#10;&#10;			<div><i>Kyle Boggemes</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/d3/eb/d3ebd4540abea7d4c1ef616d6ee4bdf1aff08ec7a6f90e7268b9a3d2483e6953.jpg"></div>&#10;&#10;			<div><i>Kyle Boggemes</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Game 2**
 
@@ -1096,7 +1096,7 @@ Boggemes tried the EE trick again, with Sunburst=2 and X=4. It resolved. However
 
 **Kyle Boggemes 1 - Josh Utter Leyton 1**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/fm5leyton.jpg"></div>&#10;&#10;			<div><i>Josh Utter-Leyton</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/07/98/0798692d82adc409d44988f1bb56f7caf72a4e61ef3958f0c6fcb984235c8ab1.jpg"></div>&#10;&#10;			<div><i>Josh Utter-Leyton</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Game 3**
 
@@ -1162,7 +1162,7 @@ On his turn, Walls cracked his [Scalding Tarn](https://web.archive.org/web/20100
 
 "Yes. [Path to Exile](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)."
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/fm6tokens.jpg"></div>&#10;&#10;			<div><i>Some people are content just playing Goblins. Noah Swartz wants to be one.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/59/35/5935b0b5702aaf7c866f38cde97c97451cd0ec64b438e7b2366a7bd458bf007b.jpg"></div>&#10;&#10;			<div><i>Some people are content just playing Goblins. Noah Swartz wants to be one.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Unfortunately , Walls didn't find his "[Path to Exile](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)" and was forced to settle for a [Sensei's Divining Top](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) instead. On the following turn, Swartz exploded. A [Goblin Lackey](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey) allowed him to put a [Goblin Warchief](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief) into play, enabling him to cast two [Mogg War Marshal](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal)ls into play off of his two [Mountain](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s. Walls simply Topped at end of turn, untapped, played a land, and passed. Swartz paid the echo on his War Marshall before sending his Goblins over for seven. Walls dropped to nine.
 
@@ -1172,7 +1172,7 @@ Noah Swartz 1 – Gabe Walls 0
 
 As soon as the game finished, Walls reached into his pocket for his Luis Scott-Vargas approved Cheat Sheet™ to figure out how to sideboard the matchup. The oversized blueprint-for-success brought a chuckle from Swartz.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/fm6walls.jpg"></div>&#10;&#10;			<div><i>'What? I said don't judge.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/60/dc/60dc64d25999af3c0b4197f7399de2801dd292f1d96f9ac29830d57dd6e1720f.jpg"></div>&#10;&#10;			<div><i>'What? I said don't judge.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 "Don't judge," Walls said with a laugh of his own.
 
@@ -1188,7 +1188,7 @@ Walls started the second game with an immediate [Pithing Needle](https://web.arc
 
 [Swords to Plowshares](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) took care of the Piledriver, leaving Swartz with only the Incinerator in play. A [Goblin Ringleader](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ringleader) met an immediate affirmation by Walls, knowing that there weren't any four drops on top of his deck. A second Swords put Swartz back down to his Incinerator, though the Ringleader had wrangled up a [Mogg War Marshal](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal)l for him. A second Ringleader added even more gas to his hand. Walls had his back up against the wall. He had a [Force of Will](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) to stop Swartz's attempt at a [Goblin Warchief](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief), but the ensuing attack dropped him to five. The final [Wasteland](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) dropped Walls to a mere [Plains](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and [Island](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). With no way to clear the board available to him, Walls conceded.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/fm6swartz.jpg"></div>&#10;&#10;			<div><i>'And I will call him…Mini-Me.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ce/ca/ceca0c78f73bd4460dbdfda0b2c4a444b9724bf00776ff17a20ca98acf46d029.jpg"></div>&#10;&#10;			<div><i>'And I will call him…Mini-Me.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 "Oh, math and **Magic**."
 
@@ -1212,7 +1212,7 @@ Most players are Grand Prix competitors who just didn't have that *Magic* touch 
 
 "It's the randomness of it. Who knows what your opponents are going to play?" said Spencer Donaugh, who was one of the players who checked the drop box for the Grand Prix.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/blog1edh.jpg"></div>&#10;&#10;			<div><i>Only in EDH, one of the many side events available at Grand Prix Columbus</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/64/d8/64d8429d5b94a34b94578ce3d33c08a25780d6d3076f722deb02d0a7050952b9.jpg"></div>&#10;&#10;			<div><i>Only in EDH, one of the many side events available at Grand Prix Columbus</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Then again, one of his opponents, Nishu Doshi, simply showed up to sell some cards and play in some side events. His EDH deck was the only deck he brought with him.
 
@@ -1292,7 +1292,7 @@ If game one was fast, game two was even faster. Blackman played a few spells ear
 
 Both players mulliganned their opening draws. Then their next.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/fm8lundquist.jpg"></div>&#10;&#10;			<div><i>'Lundquist is unhappy about his mulligan to five. I don't blame him.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/fa/01/fa0109d08e5199f0f388ba69f165210106250d6d22da9d5f4b1881e6c58c5ab6.jpg"></div>&#10;&#10;			<div><i>'Lundquist is unhappy about his mulligan to five. I don't blame him.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 "What do we have mulligan disease over here? It must be spreading," Bertoncini joked. "This is going to be the most epic match ever. All these mulligans, they're just the calm before the storm.
 
@@ -1304,7 +1304,7 @@ Lundquist added a [Crystal Vein](https://web.archive.org/web/20100801000000/http
 
 **Ben Lundquist 0 – Alex Bertoncini 1**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/fm8bertoncini.jpg"></div>&#10;&#10;			<div><i>You'd be smiling, too, if you were up a game.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/33/21/3321cb94b5cce6dd527222b93696d022a379215d6d1c3e45df69c69e5ae69add.jpg"></div>&#10;&#10;			<div><i>You'd be smiling, too, if you were up a game.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Hands were a little better for the second game, both players sticking on their original seven. Lundquist led with a [Ponder](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), trying to set up his combo. A [Cursecatcher](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursecatcher) from Bertoncini gave him a little protection, and the second copy on the following turn, coupled with the [Wasteland](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) to kill Lundquist's [Underground Sea](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+Sea), equaled a lot of protection.
 

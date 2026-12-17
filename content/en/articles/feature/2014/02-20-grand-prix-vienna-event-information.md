@@ -116,13 +116,13 @@ Entry into the Grand Prix event venue is free of charge.
 Many Grand Prix offer additional services to participants, such as Sleep-In Specials and VIP packages. Sleep-In Specials allow players with byes to skip the player meeting on Saturday and arrive shortly before their first round begins. VIP packages provide various perks such as complimentary bottled water, special seating, and exclusive artist signings. Details of these services vary from event to event; please check the organizer's site for specifics.
 
   
-![](http://wizards.com//mtg/images/daily/events/promo/batterskull.jpg)
+![](https://i.ormos.uk/fc/56/fc56e675557ef92063e8a461daf557e6f3a3d37fbcfde13eb0f38c6849cd8ccb.jpg)
 
 Once again Vienna hosts a European Grand Prix and with the format as *Theros* Block Sealed, it should prove to be very popular. However we also have loads of extras for you to enjoy such as artist signing, free seminars and shows plus tonnes of great side events such as the Super Sunday Series, Rebound event and discount drafts. 
 
 But there is also the great city of Vienna to enjoy with is great history, coffee houses and exciting night life. So make sure that you preregister to guarantee that you will have a place at Grand Prix Vienna.
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/gp_logo.jpg"></td><td></td><td> Follow live streaming video coverage of Grand Prix Vienna at <a href="https://web.archive.org/web/20140220000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a> and <a href="http://www.twitch.tv/magic/">Twitch.tv</a> with Marijn Lybaert, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming. The live video stream will start at approximately 1 p.m. local time / 7 a.m. ET / Noon GMT. </td><td><a href="http://www.twitch.tv/magic"><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></a></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/01/39/01390cbc0a895cb35d74157deadb47fc6a020897ee828ddf9466c1b146c90722.jpg"></td><td></td><td> Follow live streaming video coverage of Grand Prix Vienna at <a href="https://web.archive.org/web/20140220000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a> and <a href="http://www.twitch.tv/magic/">Twitch.tv</a> with Marijn Lybaert, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming. The live video stream will start at approximately 1 p.m. local time / 7 a.m. ET / Noon GMT. </td><td><a href="http://www.twitch.tv/magic"><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></a></td></tr></tbody></table>
 
   
 
@@ -218,7 +218,7 @@ Other Grand Prix Vienna Trials will be run at WPN locations in the weeks leading
 
 Find a Trial Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Byes earned through Planeswalker Points are calculated using the Planeswalker Point totals from all reported events as of the Wednesday immediately before the Grand Prix. (For Grand Prix Vienna, the cutoff date will be March 19th.) Points earned in tournaments held at the Grand Prix event site do not count toward earned byes at that Grand Prix. Byes will be given to players in the Grand Prix based on the following criteria: 
 

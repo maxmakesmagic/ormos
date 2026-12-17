@@ -1296,7 +1296,7 @@ Tukeman was able to stay on his original seven cards for the second game and was
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic%20Star&options=)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus%20Bloom&options=)
+![](https://i.ormos.uk/52/20/5220e336f37f0e177c9a2b42bcdc1129eec8d6b4ef53e44ece23e0e8e9582515.jpg)
 
 By the time he cast the next [Faith's Reward](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Reward) , the returning pile was:
 
@@ -1306,13 +1306,13 @@ By the time he cast the next [Faith's Reward](https://web.archive.org/web/202112
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding%20Tarn&options=)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus%20Bloom&options=)
+![](https://i.ormos.uk/52/20/5220e336f37f0e177c9a2b42bcdc1129eec8d6b4ef53e44ece23e0e8e9582515.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic%20Star&options=)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic%20Star&options=)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic%20Sphere&options=)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conjurer%27s%20Bauble&options=)
+![](https://i.ormos.uk/23/b4/23b44e7e2cd6c147b30cf0d053b0aa57eb74ad5523dc248167d7bbba61eb10f0.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conjurer%27s%20Bauble&options=)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conjurer%27s%20Bauble&options=)
 
@@ -1346,7 +1346,7 @@ Still, there were many differing opinions about the card amongst the players in 
 
 ### 3.) [Lightning Bolt](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning%20Bolt&options=)
+![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
 At the beginning of the weekend, we set out to get an idea of what people felt was powerful in this current iteration of Modern. What we found was an overflowing love for a little one-mana instant from *Alpha*. Numerous players we talked to listed it as one of the best cards in the format, putting it alongside cards like [Deathrite Shaman](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) and [Thoughtseize](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) . Despite the prevalence of obviously powerful cards like many of the others on this list, [Lightning Bolt](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) seemed a bit out of place. It is a simple effect that lacks the ridiculous game-changing power of [Scapeshift](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) , the crushing advantage of [Lingering Souls](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) , the explosive potential of [Reshape](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape) , and the ability to lock a game down like [Ajani Vengeant](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant) . It seems like it should be *under*powered if anything.
 
@@ -1356,7 +1356,7 @@ In the Top 8, things were no different. It helped Eric Froehlich get past his qu
 
 ### 2) [Scapeshift](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift&options=)
+![](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)
 
 There was talk, not too long ago, about the death of the deck that takes in namesake from this card. But it takes much more than preparation and knowledge of the opponent's deck to keep a one-card combo out of a format. [Scapeshift](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) , since its Modern unbanning, has shown that it is about exactly as good as its supposed to be—powerful, but not unbeatable. There were [Scapeshift](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) decks at or around the top tables all weekend, and even put David Sharfman into the Semifinals. The deck that's job is to survive until seven land has proven rather resilient and adaptable. The [Clutch of the Undercity](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clutch+of+the+Undercity) version swaps stable mana for some versatility, and Ben Stark and Baby Huey's version traded stable mana for an incredible sideboard and a [Sphinx's Revelation](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) .
 
@@ -1364,7 +1364,7 @@ Though the format has added tricks and pitfalls— [Aven Mindcensor](https://web
 
 ### 1) [Reshape](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reshape&options=)
+![](https://i.ormos.uk/67/15/6715947d5071d0d2c03e81cd4d7b9cf8144f7f7705686f4c56d1e053a0981f35.jpg)
 
 “...because two mana [Tinker](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) for [Black Lotus](https://web.archive.org/web/20211222014500/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) is a legal play.” - GP Champion Nathan Holiday on why he played Eggs.
 

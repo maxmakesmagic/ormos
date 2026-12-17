@@ -78,7 +78,7 @@ So it's up to the Swede to stop the World Champion from simply crossing the Atla
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a888.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The crowd gathers to watch the final chapter of the weekend.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/59/1b/591b1783f9d34d5c7fb1cea1c315b22b344b64e79bfcd4e38f563a446014a836.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The crowd gathers to watch the final chapter of the weekend.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Anton certainly started with a bang, with a turn two Sparksmith. He then took a big risk sending his creature in when Carlos had no play. Sure enough the big Brazilian had Vitality Charm. Out went the annoying Goblin.
 
@@ -101,7 +101,7 @@ Anton 1-1 Carlos.
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a886.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anton Jonsson is in a hurry.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fb/3a/fb3a5ab8b71fd946bcfd81e70fa688fec3a3e4a5469cfc8844116cb3023c9335.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anton Jonsson is in a hurry.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 In the decisive game of the whole weekend Anton Jonsson started with Battlefield Medic. He thought before attacking with it, fearing Vitality Charm. When Carlos didn't play it he hooted his delight. The Brazilian played Timberwatch Elf and a morph while Jonsson unloaded Gustcloak Sentinel and the usual two Gustcloak Harriers.
 

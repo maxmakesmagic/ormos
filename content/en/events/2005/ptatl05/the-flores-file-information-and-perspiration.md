@@ -345,7 +345,7 @@ render_recovery:
 
 While Day One of Pro Tour Atlanta 2005 was a battle of Sealed Decks, Saturday's competition was Team Rochester Draft, considered by many to be the most skill-testing format in all of tournament **Magic**. In Team Rochester, each of the three players on both squads drafts a deck for a single battle - a fight against the man (or in this year's tournament, one of two women) sitting directly across the table.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/ff_pon.jpg"><br><i>Oiso, Mori and Morita knew how to help each other out.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/60/67/60676c661e83aaef03676394615e8944973af450690251cd2cc11350dadf42c3.jpg"><br><i>Oiso, Mori and Morita knew how to help each other out.</i></td></tr></tbody></table>
 
 Team Rochester is a challenging format because it doesn't just ask a player to put together a great stack of 40 cards for himself, but to anticipate the strength of his deck against the one being simultaneously prepared by his opponent. It is not just about taking the best cards for one's own deck, but about watching what the opponent is taking. More than just worrying about one matchup, Team Rochester is very much a *team* effort. Not only are players asked to win to contribute to the team's success with a win, but to make sometimes self-sacrificing picks that help out a teammate instead of their own decks. Here are two great examples:
 
@@ -371,7 +371,7 @@ All of that said, most teams I talked to try to set up a green-on-green matchup.
 
 "It's hard for green to beat other colors," said Osyp Lebedowicz of NFC. "White has tons of 1/4 and 2/4 creatures that are hard to bust through, and Split-Tail Miko and Waxmane Baku are impossible. Even Hundred-Talon Strike -- white's worst trick -- destroys green; you really want to get green-black against their green."
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/ff_osyp.jpg"><br><i>Osyp and his team NFC knew the power -- and limitations -- of drafting green.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/20/3b/203b119942ecbb41aea581062e6fca7587465fe57e1b1e091330b29f2099c0a7.jpg"><br><i>Osyp and his team NFC knew the power -- and limitations -- of drafting green.</i></td></tr></tbody></table>
 
 Like Hankyu in blue-on-blue, Green has secret one-drops that the best-prepared teams know to take. 
 
@@ -405,7 +405,7 @@ Atlanta is a return to Day Three play for Benjamin Caumes of Les Baltringues de 
 
 The fan favorites going into Sunday are probably Nova, a squad that includes team star Dave Rood, reigning Player of the Year Gabriel Nassif, and Magic's original juggernaut, Gab Tsang. The most decorated competitors in Sunday's competition, every member of Nova has battled under the Day 3 lights.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/ff_onespin.jpg"><br><i>The play of One Spin shined on Saturday.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/38/07/3807071c1f13b4b2ec4a86708a5920edd5dc9f12eec1e4d6d95645f3ccc4c88b.jpg"><br><i>The play of One Spin shined on Saturday.</i></td></tr></tbody></table>
 
 My personal favorite team to watch on the day has to be One Spin. Early Saturday, Tomohiro Kaji made a play to take a tough match that would have made Jon Finkel nod in appreciation.
 

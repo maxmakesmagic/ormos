@@ -50,7 +50,7 @@ Our round 6 feature match features reigning National Champion Rich Moore, facing
 
 Rich - "I don't see how I can keep this hand. Keep!"
 
-![Selesnya Guildmage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Guildmage)
+![Selesnya Guildmage](https://i.ormos.uk/b6/ec/b6ec8c6c0e11c39f9913f74c3acd8332c9f64a46d5ea25d5bc70920d507056d2.jpg)
 
 Richard's opening hand of three [Plains](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Selesnya Guildmage](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage), [Bathe in Light](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bathe+in+Light), [Silkwing Scout](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwing+Scout) and [Electrolyze](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze) was apparently just crazy enough.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 7b992de98a28dcb1e93d4a36322f1b56631af7ef2f8be55ef6e95f28c8a1e310
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a950.jpg)
+![](https://i.ormos.uk/cd/ea/cdea5dc35792eba50bd6b584ae9bd174afad59bf8642956f5b481b366cca4ea4.jpg)
 
 After Khoo defeated Seck in the final game for the last team place at nationals Seck has been biding his time waiting for his chance to pay him back. With both players sitting on 4-2 records the only way that they would be advancing would be via a win, with the loser feeling the sting of being one of the few name players not to be sitting down drafting Odyssey tomorrow morning.
 
@@ -58,7 +58,7 @@ When faced with the decision to play or draw Khoo decided to let Seck go first, 
 
 When Khoo attacked a turn later, Secks plan came into fruition trading the Muscle Burst for the Minotaur, with nothing left to do he passed the turn. Seck attacked back with his minions, and summoned a Krosan Archer. Just when it seemed Khoo would lose control of the board he cast a Ghastly Demise on the Juggernaut and played a Krosan Archer of his own. A Chainflinger joined Khoos side of the battle and Seck added his second Krosan Archer and a Nantuko Disciple. Not to be outdone Khoo cast a Dirty Wererat and passed the turn back to Seck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a951.jpg)
+![](https://i.ormos.uk/f1/c6/f1c682d379ec3e64879cf7d1e062bdfb15410cd48fdde5292e74e7993360ff27.jpg)
 
 Figuring that it was up to him to take charge Seck sent his two archers and patrol into the fray. When the smoke cleared Khoo only lost two life to an unblocked archer, using the Ember Beast to block a pumped Krosan Archer, and his own pumped Krosan Archer blocking the Patrol Hound with +2/+2 from the Nantuko Disciple. Khoo then attacked back with all his men reducing Seck to 8 life, and then sat behind his minions as a thresholded Chainfliger took 4 turns to finish the job.
 

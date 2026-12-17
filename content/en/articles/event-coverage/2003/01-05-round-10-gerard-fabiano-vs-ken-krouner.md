@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a953.jpg)
+![](https://i.ormos.uk/3f/b1/3fb1eb29edacc07bda1a40c7f7af76a2331eb9d4844c910b82d2071d1d398fb5.jpg)
 
 As we all sat down in the feature match area, Gerard Fabiano bemoaned the lack of name recognition of both himself and his friend (and now opponent) Ken Krouner. "Nobody every knows who we are, even though we've been doing well for a while now. We play together all the time and usually test for the Tour together. Just tell everyone that I finished in the top eight of worlds and then lost because I played horribly", said Fabiano. "And tell them that I finished in the top four at the last team Pro Tour", joked Ken Krouner. 
 
@@ -67,7 +67,7 @@ Ken attempted to get into high gear with a [Jackal Pup](https://web.archive.org/
 
 Gerard Fabiano 1 – Ken Krouner 0.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a952.jpg)
+![](https://i.ormos.uk/21/e8/21e82371fbbdead95254c8c6ae0ec5870d9816c78dad9b475fa669d54516855d.jpg)
 
 "I've never beat Gerard before.", bemoaned the tall, bleached-blonde Krouner. "Pro Tours, qualifiers, anywhere, I can't win. I don't think I've even beaten him ever in a money draft." "Well," replied Gerard, "I remember back when I first started playing, I thought you were Jon Finkel because of your hair. I watched the decks you were playing, and then went home and copied them."
 
@@ -95,7 +95,7 @@ Ken: "I can feel it—I can feel my first win against you ever Gerard. I can sme
 
 Once again, Gerard led with a first turn [Duress](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), this time sending [Tangle Wire](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire) to the grave. This left Ken with double [Jackal Pup](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup), Lavamancer, [Mountain](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), [Blistering Firecat](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Firecat) and [Rishadan Port](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port). The first doggy died to [Smother](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother), the Lavamancer kicked the bucket a-la [Terror](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror), and Gerard established an early defense with [Yavimaya Elder](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Elder), [Wall of Blossoms](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms) and [Bottle Gnomes](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a951.jpg)
+![](https://i.ormos.uk/f2/5f/f25f6c3da4ba08a13fc415dcc4f32675aae13db4e099611307ef2076f088d3c0.jpg)
 
 Meanwhile in Kenland, [Mountain](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s were not generously forthcoming. Two Firecats were forced to come into play face down, one of them eventually trading for a newly cast [Genesis](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis). Suddenly, Gerard called a judge over to the match.
 

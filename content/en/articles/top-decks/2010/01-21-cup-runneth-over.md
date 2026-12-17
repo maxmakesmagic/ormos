@@ -92,7 +92,7 @@ render_recovery:
 Last weekend I was reminiscing with Osyp Lebedowicz about the age of the Signet.
 
   
-![](http://wizards.com//mtg/images/daily/td/td74_signetCross.jpg)  
+![](https://i.ormos.uk/29/66/2966297a4d0085098e1d86327346b287e65f6e5453f7136a5b0d63e75f6a3a44.jpg)  
 
 Do you remember Signets? The main ones that people played were [Azorius Signet](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Signet), [Izzet Signet](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Signet), [Dimir Signet](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Signet), and to a lesser extent [Simic Signet](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Signet) (green decks would typically rather play [Farseek](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) or [Sakura-Tribe Elder](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), unless they were trying to 'Tron out a [Simic Sky Swallower](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower)). You would sometimes see an [Orzhov Signet](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Signet) setting up a Desolation Angel, but for the most part people played Signets in blue decks. 
 
@@ -378,7 +378,7 @@ What if they got a little bit (and by "a little bit" I mean sometimes a *lot* bi
 
 What do you think about Everflowing Chalice?
 
-![Everflowing Chalice](http://wizards.com//mtg/images/tcg/products/worldwake/t1n0y4xnm3_EN.jpg)  
+![Everflowing Chalice](https://i.ormos.uk/8c/11/8c11df17034802b315d2c2c066afd01ea59c12e4743d17667094102953232aa5.jpg)  
 
 Go ahead and absorb that one for a moment. 
 
@@ -553,7 +553,7 @@ For reference:
 
 As you can see, Kai played [Fire Diamond](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Diamond), which was in a monochromatic deck arguably just a worse card than a mono-kicked Everflowing Chalice; but in addition, he played *both*[Worn Powerstone](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worn+Powerstone) and [Thran Dynamo](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thran+Dynamo) ... *in a deck that already had access to [Grim Monolith](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith)!*
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Diamond"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fire+Diamond"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grim+Monolith"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Diamond"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fire+Diamond"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith"><img alt="" src="https://i.ormos.uk/ac/24/ac24bfaa1dd8165a7917f7b12186f566c484fbad54bf1142456be3f60e728d28.jpg"></a></div></div></td></tr></tbody></table>
 
 What can we take away from this?
 
@@ -563,10 +563,10 @@ I mean this wasn't some regular, garden-variety Pro Tour champion. This was Kai 
 
 Six mana is a little much for a realistic *planned* mana expenditure (unless you are looking ahead to some sort of [Seething Song](https://web.archive.org/web/20100121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song)s). However, it (and its cousin eight mana) will probably come up at least sometimes, maybe a couple of times a tournament ... so you don't want to forget what you might have the option to greater and greater expenditure.
 
-![](http://wizards.com//mtg/images/daily/td/td74_uyvda7s6rvtbaa.jpg)  
+![](https://i.ormos.uk/0a/bb/0abb750af1cc91dd2f4337acf249971cf11eb288831ca136dc3c1039f3dd1300.jpg)  
 
 No, this card isn't flashy in an obvious and dramatic way like Novablast Wurm. You don't scratch your head and wonder the same way you do looking at a Kor Firewalker. While its potential is long and deep, Everflowing Chalice doesn't demand the kind of wowed concern that Abyssal Persecutor will ... but none of that means that this latest addition to the Signet family won't be a fine, upstanding—and, in the long run—pretty commonly played puzzle piece that will give us some different looks for blue mana ... and just might give rise to a "brand new" (old) style of—increasingly layered and challenging—deck design.
 
 (And if you haven't yet pondered Novablast Wurm, Kor Firewalker, Abyssal Persecutor, and the rest of the new crew, click the banner below to head to the product page.)
 
-[![](http://wizards.com//mtg/images/daily/ads/WWK_ArticleBanner_Pre.jpg)](https://web.archive.org/web/20100121000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/worldwake)
+[![](https://i.ormos.uk/a9/4d/a94d970addf8a06940d62e6102b659280c5c0d1f6887810c418e59702b7861c0.jpg)](https://web.archive.org/web/20100121000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/worldwake)

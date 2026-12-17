@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *Last Updated 9/24/00* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/KatsuhiroMori1.jpg)**Birthdate:** Febuary 22, 1983  
+![](https://i.ormos.uk/5b/7a/5b7afad7512284f81bc498afb60a692fd0125c1e9c8ca248bde219c64eedfa0d.jpg)**Birthdate:** Febuary 22, 1983  
 **Birthplace:** Fukuoka, Japan  
 **Residence:** Tokyo, Japan  
 **Languages:** Japanese  
@@ -102,7 +102,7 @@ render_recovery: []
 
 "Sengir Autocrat/Delraich deck, I won a lot using the deck." 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/KatsuhiroMori2.jpg)**Greatest Magic Accomplishment** 
+![](https://i.ormos.uk/49/0b/490b3fce38f8643088421b1e049d3f03cacb21888589ff293c10ab7512b98457.jpg)**Greatest Magic Accomplishment** 
 
 "Performance in today's Grand Prix-Sapporo." 
 

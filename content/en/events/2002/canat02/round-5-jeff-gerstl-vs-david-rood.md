@@ -84,13 +84,13 @@ render_recovery:
   - Ensnaring Bridge
   occurrences: 53
 ---
-![](http://www.wizards.com/sideboard/images/canat02/a961.jpg)
+![](https://i.ormos.uk/d3/9f/d39fbd53739604452540892b9eb2ea9270e828216dc82d31b60da890f53de9f3.jpg)
 
 On one side of this match was David Rood of Quebec, whose top finishes at northeast Grand Prix have people talking. On the other was Jeff Gerstl, a strong Ontarian, who is as surpsied as anyone to see himself at 4-0, but he's not complaining. Rood is playing the deck of choice for all Quebecers this weekend: red-green beats. Gerstl is also with red-green, but his deck sports some unorthodox choices.
 
 Rood opened with Grim Lavamancer, and he was matched by Gerstl. Gerstl was uninterested in trading, but soon thought better of it, seeing trouble in the form of Rood's second Lavamancer and Basking Rootwalla. Gerstl made a Call of the Herd token to stand in the way. Rood built up a force of two Yavimaya Barbarians.
 
-![](http://www.wizards.com/sideboard/images/canat02/a963.jpg)
+![](https://i.ormos.uk/2a/72/2a7214145ef549515fe9b9f91e907cb07210d9909697f8c3541e01535997d330.jpg)
 
 Now Gerstl was faced with a choice. He was holding Violent Eruption but was one red mana short. He could play a Birds and hope it survived, or he could flash back his Call and hope to draw red mana. He played the Birds. Rood came overtop and wrecked him with an Eruption of his own, leaving his board bare.
 
@@ -98,7 +98,7 @@ But Gerstl was not out. Like a champ he ripped Karplusan Forest and offed Barbar
 
 Rood 1 - Gerstl 0 
 
-![](http://www.wizards.com/sideboard/images/canat02/a962.jpg)
+![](https://i.ormos.uk/40/6e/406e28f0dd1bc11f359526941963e723bf98faa8946ffc09f4c5d4b823a0f5dd.jpg)
 
 If the seven-minute Game 1 was brisk, then the second game was like lightning. Gerstl got in with Wild Mongrel and seemed to be doing fine when Rood could only muster Basking Rootwalla. He ate an Urza's Rage, but things seemed to be going according to plan. Then he missed his fourth land drop.
 

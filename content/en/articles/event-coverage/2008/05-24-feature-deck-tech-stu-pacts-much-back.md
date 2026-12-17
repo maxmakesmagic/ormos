@@ -122,7 +122,7 @@ Name: “I don’t have one. It’s just a black-red tokens deck to me.”
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/wright.jpg)
+![](https://i.ormos.uk/2e/0c/2e0c4e7c7890c3421a969a35a3f13124236af911efbb951118d67302952ad7a8.jpg)
 
 **Plan**: It’s like a [Grave Pact](https://web.archive.org/web/20080524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact+) deck without the Pact. The idea is just to play lots of tokens and things that benefit from having a bunch of creatures on the board. The concept is simple, but the synergies in the deck make it complicated and powerful to play.
 

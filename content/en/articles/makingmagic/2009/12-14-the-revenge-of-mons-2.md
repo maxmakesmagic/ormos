@@ -1256,7 +1256,7 @@ Anyway, it felt wrong to write a column for Goblin Week without involving Mons, 
 
 8\. Ravenous Baloth – Any large creature that gains life is no friend to goblins!
 
-![Ravenous Baloth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Baloth)
+![Ravenous Baloth](https://i.ormos.uk/15/24/15244dae93ddaf6eeebb19e7de5bbac8e146d8c2d34983ceb195a52643dd48f6.jpg)
 
  
 
@@ -1274,7 +1274,7 @@ Anyway, it felt wrong to write a column for Goblin Week without involving Mons, 
 
 5\. Pyroclasm – Red is supposed to help Goblins!
 
-![Pyroclasm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroclasm)
+![Pyroclasm](https://i.ormos.uk/9b/cb/9bcb04b532d753aafc1d5b00f41a573928525a1d61815b1d85944a78452ac273.jpg)
 
  
 
@@ -1300,7 +1300,7 @@ Anyway, it felt wrong to write a column for Goblin Week without involving Mons, 
 
 Tivadar of Thorn – Why are you such a hater, Tivadar? Don't expect a Christmas present from the Goblin Defense Fund!
 
-![Tivadar of Thorn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tivadar+of+Thorn)
+![Tivadar of Thorn](https://i.ormos.uk/cd/af/cdafa38114516db1b324e5f036d2b9384c8839d94e7910faec49cb5e84322ae4.jpg)
 
  
 
@@ -1312,7 +1312,7 @@ Burrenton Forge-Tender – Even stops one of the goblins' favorite spells, Light
 
 Goblin Pyromancer – Fine fellow when used for the forces of goblinkind, bad when misused for evilness.
 
-![Goblin Pyromancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Pyromancer)
+![Goblin Pyromancer](https://i.ormos.uk/b7/f5/b7f50d66be8d41f3360ded41fefb310496ea71013e90291ee975561d9369afef.jpg)
 
  
 
@@ -1594,13 +1594,13 @@ Here are some more design stories about goblins:
 
 **Hatchet Bully (*Eventide*) –** When a set goes from design to development some change is certain to happen. Occasionally that change is the weeding out of some element of the set that you liked (obviously—that's why you put it in the file in the first place). As you see this subtheme slipping away, you fight to save whatever portion of it you can, quite often ending up with a single card. Hatchet Bully is one such example. *Shadowmoor* block made use of -1/-1 counters, and as such I was trying hard to find uses for them that allowed us to do things we normally couldn't. One such idea was shrinking your own creatures as a cost. Yes, you can get this effect but one of your creatures will be forever weakened for it. My design had numerous cards in a number of colors that used this "cost." When the set got to development, it was disliked because the developers felt that players wouldn't want to shrink their own creatures. My response was that we constantly allowed them to sacrifice their own creatures as a cost. Surely, this was far better than that. I obviously didn't win this argument.
 
-![Krark-Clan Engineers](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark-Clan+Engineers)
+![Krark-Clan Engineers](https://i.ormos.uk/17/9a/179a254384d3d5849c6b2e596b70bf98373f1255d9d05e420b5d4adee4cc7649.jpg)
 
  
 
 **Krark-Clan Engineers (*Fifth Dawn*) –** I've explained numerous times that designers have pet mechanics that they like to include in their sets. This card plays up one of my favorite little design touches. I love what I call entropy—that is, effects that self limit themselves because their cost is more than their effect (twice is my favorite for the aesthetics). It's hard to explain why I like it so much—it just tickles my design funny bone.
 
-![Siege-Gang Commander](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege-Gang+Commander)
+![Siege-Gang Commander](https://i.ormos.uk/59/81/598138026e78552accaff6dba9b1dc49ded1cc713a2c0b18d4755e1e52750f52.jpg)
 
  
 
@@ -3877,7 +3877,7 @@ M▄ŧə ▄n rh*i*š ▀Ãŧd *i*n Ã b*i*r.
 
 8\. ŦÃ**v**ən▄üš BÃl▄rh – Ãny lÃŧgə ▀ŧəÃrüŧə rhÃr gÃ*i*nš l*i*fə *i*š n▄ fŧ*i*ənd r▄ g▄bl*i*nš!
 
-![Ravenous Baloth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Baloth)
+![Ravenous Baloth](https://i.ormos.uk/15/24/15244dae93ddaf6eeebb19e7de5bbac8e146d8c2d34983ceb195a52643dd48f6.jpg)
 
  
 
@@ -3895,7 +3895,7 @@ M▄ŧə ▄n rh*i*š ▀Ãŧd *i*n Ã b*i*r.
 
 5\. Pyŧ▄▀lÃšm – Ŧəd *i*š šüpp▄šəd r▄ həlp G▄bl*i*nš!
 
-![Pyroclasm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroclasm)
+![Pyroclasm](https://i.ormos.uk/9b/cb/9bcb04b532d753aafc1d5b00f41a573928525a1d61815b1d85944a78452ac273.jpg)
 
  
 
@@ -3921,7 +3921,7 @@ M▄ŧə ▄n rh*i*š ▀Ãŧd *i*n Ã b*i*r.
 
 r*i***v**ÃdÃŧ ▄f rh▄ŧn – Why Ãŧə y▄ü šü▀h Ã hÃrəŧ, r*i***v**ÃdÃŧ? D▄n"r əxpə▀r Ã ▀hŧ*i*šrmÃš pŧəšənr fŧ▄m rhə G▄bl*i*n Dəfənšə Fünd!
 
-![Tivadar of Thorn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tivadar+of+Thorn)
+![Tivadar of Thorn](https://i.ormos.uk/cd/af/cdafa38114516db1b324e5f036d2b9384c8839d94e7910faec49cb5e84322ae4.jpg)
 
  
 
@@ -3933,7 +3933,7 @@ Büŧŧənr▄n F▄ŧgə-rəndəŧ – ə**v**ən šr▄pš ▄nə ▄f rhə g�
 
 G▄bl*i*n Pyŧ▄mÃn▀əŧ – F*i*nə fəll▄w whən üšəd f▄ŧ rhə f▄ŧ▀əš ▄f g▄bl*i*nk*i*nd, bÃd whən m*i*šüšəd f▄ŧ ə**v***i*lnəšš.
 
-![Goblin Pyromancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Pyromancer)
+![Goblin Pyromancer](https://i.ormos.uk/b7/f5/b7f50d66be8d41f3360ded41fefb310496ea71013e90291ee975561d9369afef.jpg)
 
  
 
@@ -4215,13 +4215,13 @@ Həŧə Ãŧə š▄mə m▄ŧə dəš*i*gn šr▄ŧ*i*əš Ãb▄ür g▄bl*i*n
 
 **HÃr▀hər Bülly (*əvənridə*) –** Whən Ã šər g▄əš fŧ▄m dəš*i*gn r▄ də**v**əl▄pmənr š▄mə ▀hÃngə *i*š ▀əŧrÃ*i*n r▄ hÃppən. ▄▀▀Ãš*i*▄nÃlly rhÃr ▀hÃngə *i*š rhə wəəd*i*ng ▄ür ▄f š▄mə ələmənr ▄f rhə šər rhÃr y▄ü l*i*kəd (▄b**v***i*▄üšly—rhÃr"š why y▄ü pür *i*r *i*n rhə f*i*lə *i*n rhə f*i*ŧšr plÃ▀ə). Ãš y▄ü šəə rh*i*š šübrhəmə šl*i*pp*i*ng ÃwÃy, y▄ü f*i*ghr r▄ šÃ**v**ə whÃrə**v**əŧ p▄ŧr*i*▄n ▄f *i*r y▄ü ▀Ãn, №ü*i*rə ▄frən ənd*i*ng üp w*i*rh Ã š*i*nglə ▀Ãŧd. HÃr▀hər Bülly *i*š ▄nə šü▀h əxÃmplə. *šhÃd▄wm▄▄ŧ* bl▄▀k mÃdə üšə ▄f -1/-1 ▀▄ünrəŧš, Ãnd Ãš šü▀h *I* wÃš rŧy*i*ng hÃŧd r▄ f*i*nd üšəš f▄ŧ rhəm rhÃr Ãll▄wəd üš r▄ d▄ rh*i*ngš wə n▄ŧmÃlly ▀▄üldn"r. ▄nə šü▀h *i*dəÃ wÃš šhŧ*i*nk*i*ng y▄üŧ ▄wn ▀ŧəÃrüŧəš Ãš Ã ▀▄šr. Yəš, y▄ü ▀Ãn gər rh*i*š əffə▀r bür ▄nə ▄f y▄üŧ ▀ŧəÃrüŧəš w*i*ll bə f▄ŧə**v**əŧ wəÃkənəd f▄ŧ *i*r. My dəš*i*gn hÃd nüməŧ▄üš ▀Ãŧdš *i*n Ã nümbəŧ ▄f ▀▄l▄ŧš rhÃr üšəd rh*i*š "▀▄šr." Whən rhə šər g▄r r▄ də**v**əl▄pmənr, *i*r wÃš d*i*šl*i*kəd bə▀Ãüšə rhə də**v**əl▄pəŧš fəlr rhÃr plÃyəŧš w▄üldn"r wÃnr r▄ šhŧ*i*nk rhə*i*ŧ ▄wn ▀ŧəÃrüŧəš. My ŧəšp▄nšə wÃš rhÃr wə ▀▄nšrÃnrly Ãll▄wəd rhəm r▄ šÃ▀ŧ*i*f*i*▀ə rhə*i*ŧ ▄wn ▀ŧəÃrüŧəš Ãš Ã ▀▄šr. šüŧəly, rh*i*š wÃš fÃŧ bərrəŧ rhÃn rhÃr. *I* ▄b**v***i*▄üšly d*i*dn"r w*i*n rh*i*š Ãŧgümənr.
 
-![Krark-Clan Engineers](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark-Clan+Engineers)
+![Krark-Clan Engineers](https://i.ormos.uk/17/9a/179a254384d3d5849c6b2e596b70bf98373f1255d9d05e420b5d4adee4cc7649.jpg)
 
  
 
 **KŧÃŧk-▀lÃn əng*i*nəəŧš (*Fifrh DÃwn*) –** *I*"**v**ə əxplÃ*i*nəd nüməŧ▄üš r*i*məš rhÃr dəš*i*gnəŧš hÃ**v**ə pər mə▀hÃn*i*▀š rhÃr rhəy l*i*kə r▄ *i*n▀lüdə *i*n rhə*i*ŧ šərš. rh*i*š ▀Ãŧd plÃyš üp ▄nə ▄f my fÃ**v**▄ŧ*i*rə l*i*rrlə dəš*i*gn r▄ü▀həš. *I* l▄**v**ə whÃr *I* ▀Ãll ənrŧ▄py—rhÃr *i*š, əffə▀rš rhÃr šəlf l*i*m*i*r rhəmšəl**v**əš bə▀Ãüšə rhə*i*ŧ ▀▄šr *i*š m▄ŧə rhÃn rhə*i*ŧ əffə▀r (rw*i*▀ə *i*š my fÃ**v**▄ŧ*i*rə f▄ŧ rhə Ãəšrhər*i*▀š). *I*r"š hÃŧd r▄ əxplÃ*i*n why *I* l*i*kə *i*r š▄ mü▀h—*i*r ſüšr r*i*▀kləš my dəš*i*gn fünny b▄nə.
 
-![Siege-Gang Commander](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege-Gang+Commander)
+![Siege-Gang Commander](https://i.ormos.uk/59/81/598138026e78552accaff6dba9b1dc49ded1cc713a2c0b18d4755e1e52750f52.jpg)
 
  
 

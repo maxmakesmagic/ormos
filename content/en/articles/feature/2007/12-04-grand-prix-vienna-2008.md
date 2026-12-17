@@ -61,7 +61,7 @@ archive_source:
   sha256: 8afbcacd7ddf24a039bf682d201103022151267b39e3d38dcad89d75093996c4
 render_recovery: []
 ---
-![](http://archive.wizards.com/global/images/mtgcom_grandprix_vienna08_pic1_en.jpg)
+![](https://i.ormos.uk/c5/78/c578deb15499d2d49418eef13267689bef0c95bc321299b4366b94b7a28dd7c3.jpg)
 
 ### 15th & 16th March 2008
 

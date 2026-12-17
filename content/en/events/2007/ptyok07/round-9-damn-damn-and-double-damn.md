@@ -82,7 +82,7 @@ render_recovery:
   - Calciderm
   occurrences: 52
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R9_Olivier.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel is an old hand…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f9/6c/f96cd1ad0ef0ee9a8d124b9f83a89e4c0ca069ea06ffe5d8a3971c3c03f2ff32.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel is an old hand…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Olivier Ruel sat down in Round 9 of Pro Tour—Yokohama for what is approximately the eleventy billionth feature match of his **Magic** career. For Will, it was the very first. He has only played a couple of PTQs, and after winning out with Scepter Chant, he was on his way to Japan. On Day 1, his Sliver deck picked up only a single loss, beating both White Weenie and Teferi Control with equal ease. For his matchup against Olivier, he would have to deal with a full four Damnation main, and three copies of Snapback that could potentially break up the Sliver synergy.
 
@@ -102,7 +102,7 @@ Ruel 1, Lowry 0
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R9_Lowry.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…while Will Lowry is a fresh face.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3d/e3/3de376449a506490d0914f7f6afe9e431eb33c384e5a7b4b9cee83db5b4e3b1c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…while Will Lowry is a fresh face.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Will began by suspending Rift Bolt, and went to the dome with it before playing Cautery Sliver, swiftly dealing the first 5 points, but losing it and a Sidewinder Sliver to a turn three Damnation of a Prismatic Lens from Ruel. Void came next turn, which went in for three and saw Calciderm, Disintegrate and Bonesplitter Sliver. Lowry didn't have the land he needed to play his creatures though, and for the next couple of turns lived off the top of his deck, with Sedge Sliver and Cautery Sliver. These still did an ample job of attacking, taking Olivier to 10 before he played another Damnation. 
 

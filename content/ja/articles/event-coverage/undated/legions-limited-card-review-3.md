@@ -522,7 +522,7 @@ render_recovery:
 
 ### ―――――　アンコモン　――――
 
-<figure class="card-frame"><img alt="Aphetto exterminator" src="http://www.wizards.com/global/images/magicjp/general/Aphetto_exterminator.jpg"></figure>
+<figure class="card-frame"><img alt="Aphetto exterminator" src="https://i.ormos.uk/83/24/8324ef7b744b94b330eb1fe4bcc5bc8527e1e8875bbadd4abb3b8d66219d17b2.jpg"></figure>
 
 《アフェットの駆除屋/Aphetto Exterminator》
 

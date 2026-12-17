@@ -117,7 +117,7 @@ From the official Oracle web page: *“The Oracle card reference lists the text 
 
 The best place to view the information contained in Oracle is through our very own card database—[Gatherer](https://web.archive.org/web/20060714000000/http://ww2.wizards.com/gatherer/). You can access Gatherer via the link at the top right of the *magicthegathering.com* home page. Of course, the easiest way to access it is to click on any of the hyperlinked card names or images that appear anywhere on the site, like this one: [Cyclone](https://web.archive.org/web/20060714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclone).
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af127_picmain_en.jpg)
+![](https://i.ormos.uk/94/47/9447a91502f1e0b40534759bfc8bd54672b2540f913b534cdc3cc8bf06410e7d.jpg)
 
 If you clicked on that card link, you would open a window that looks like the one above. On the left is a picture of the card [Cyclone](https://web.archive.org/web/20060714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclone), complete with its card wording “as written.” On the right is the card's “Oracle text,” which is the wording as we'd print it today—and the wording you should be using if you ever play this card; in other words, that is Cyclone's “current official wording.” (Isn't [Cyclone](https://web.archive.org/web/20060714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclone) a neat example? It was first printed in *Arabian Nights*, long before the *Ice Age* set came out, but its ability exactly mimics cumulative upkeep. The current wording simply gives the card cumulative upkeep, and hence it uses age counters instead of chips.)
 
@@ -125,7 +125,7 @@ You can type any card name into the search box in the Gatherer window to see the
 
 ### Why Did We Make This Latest Batch of Changes?
 
-![Etched Oracle](http://media.wizards.com/legacy/magic/images/cardart/5dn/etched_oracle.jpg)
+![Etched Oracle](https://i.ormos.uk/3c/1e/3c1e1f92209de6dbf244a02617bf3e056215b0ad3dc3f7a4747f113c42156c65.jpg)
 
 Over the years, the sheer number of rules revisions and changes of rules managers the game has undergone—as well as unintended consequences that arise when new mechanics and card abilities are unleashed each set—has led to cards slipping through the cracks. As the evil genius currently in charge of maintaining Oracle, *Magic* rules manager and former cult-leading columnist Mark Gottlieb is a strong, strong believer that cards should have functionality that matches their *printed intent* as often as possible.
 

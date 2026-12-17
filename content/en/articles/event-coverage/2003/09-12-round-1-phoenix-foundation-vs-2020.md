@@ -48,7 +48,7 @@ Everyone wants an easy matchup their first round, but someone's got to play Phoe
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a967.jpg)
+![](https://i.ormos.uk/22/4a/224ae4bce05b5f4ab2135eb9eb814548ed9412475161a04bd437220daa087ea6.jpg)
 
 The first match off the blocks was Dirk Baberowski against Elijah Pollock. Pollock's red-black deck blazed out of the gates with Carrion Feeder and Festering Goblin leading a charge of morphs, but Baberowski shut him down with a mighty three-turn sequence. First it was turning up Wall of Deceit to ambush the 2/2 Feeder, then Crude Rampart, and finally Noble Templar. With the ground locked up, Baberowski's blue-white looked like it would have no trouble winning.
 
@@ -83,7 +83,7 @@ Blume and Wolfman were on to their second game, only this time after a few early
 Blume 1 - Wolfman 1  
  Phoenix Foundation 0 - 2020 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a966.jpg)
+![](https://i.ormos.uk/2e/f3/2ef337d6f5624f916eaa587e87b13b909ebf8ed63a80d2c07dc808e5821540af.jpg)
 
 Budde and Rood hit a midgame stall after Budde's Pinpoint Avalanche took care of a 3/3 Stinger. Rood broke it with Crowd Favorites and swung into Budde's pair of 1/1's. Budde blocked and hardcast Decree of Savagery. Rood turned over an Oblation for the big save. The cards were no good, and the Favorites went the distance.
 
@@ -108,7 +108,7 @@ He was his usual model of confidence. He played a pair of morphs versus Rood's b
 
 "That thing has to go." -- Kai Budde
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a964.jpg)
+![](https://i.ormos.uk/c5/9d/c59d99dd3f8f416e899b217bed53af02f016cd5f0d6bc76ffce28c42bf7a7f84.jpg)
 
 He piled on another morph. Rood suited his morph up with Dragon Scales and dropped Sandskin on one of Budde's morphs, earning a laugh from the German. He swung in and showed Venomspout Brackus when the Scales'd creature blocked. Shoreline Ranger brought back the enchantment, but Rood was unwilling to risk his beast against Budde's 5/5.
 

@@ -84,4 +84,4 @@ Here is a large version of the final piece. The plants aren't quite so noticeabl
 
 Finally, here is the card as you'll see it at the prerelease.
 
-![Seedborn Muse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seedborn+Muse)
+![Seedborn Muse](https://i.ormos.uk/82/35/823505da37f8655a345389a3f9608fb226df48d4cf54c7eb610538e6223d13d3.jpg)

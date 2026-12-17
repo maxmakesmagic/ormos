@@ -73,7 +73,7 @@ That all changed when the format switched from Extended to the brand-new, untest
 
 "It seemed like a deck builder's paradise, and I figured there might be some opportunity to break it," Karsten said.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featureKarsten.jpg)
+![](https://i.ormos.uk/0f/00/0f005a747f94021a3546186b102b75c3d1ff2f45dd9d5cb8553000e55156c345.jpg)
 
 *The [Gifts Ungiven](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) master himself is answering the question "What's better than [Gifts Ungiven](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)?" Double Gifts.*
 

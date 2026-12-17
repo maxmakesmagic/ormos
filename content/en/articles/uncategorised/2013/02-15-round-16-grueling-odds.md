@@ -72,7 +72,7 @@ And it's true. The reward for making the Top 8 was substantial. Shenhar, who cam
 
 Mann, meanwhile, was playing the Canadian Midrange Jund deck that had served so many players well this weekend. He had a sneaky amount of life-gain between [Vampire Nighthawk](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nighthawk), [Huntmaster of the Fells](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) and [Thragtusk](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk), plus a plethora of removal. If he could survive Shenhar's early onslaught, his chances at a win looked pretty good.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r16_mann_shenhar.jpg)  
+![](https://i.ormos.uk/10/6e/106ed10e113539f588f9059e719bcfcf4ef4789ab0f13b1587dec2f8a5bd39ea.jpg)  
 *Stephan Mann and Shehar Shenhar's odds for a Top 8 were slim, but when there's a possibility, you've got to go for it!* 
 
 His chances at the Top 8? Well, if Zvi Mowshowitz puts him at 30 percent, you have to like those odds...
@@ -95,7 +95,7 @@ He started quickly again, with a [Rakdos Cackler](https://web.archive.org/web/20
 
 But Shenhar kept on coming. Two [Flinthoof Boar](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flinthoof+Boar)s helped put Mann to just 2 life before he could try and stabilize with a [Dreadbore](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadbore) into a [Huntmaster of the Fells](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells). Even then he was precariously at just 4.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r16_shenhar.jpg)  
+![](https://i.ormos.uk/e5/7b/e57bd41c09c85b8e1d49e232d7e66d57dffb6e83de2a0ab50070c292b2978a27.jpg)  
 *Despite back-to-back mulligans, Shenhar's Gruul deck is still capable of some frighteningly fast opening hands.* 
 
 Shaking his head, Shenhar played a [Lightning Mauler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Mauler) and immediately paired it to attack Mann down to just 1 life, trading both halves of his [Huntmaster of the Fells](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) away.
@@ -118,7 +118,7 @@ That [Farseek](https://web.archive.org/web/20130215000000/http://gatherer.wizard
 
 Shenhar, meanwhile, was once again short on land, missing his third land drop, but managing to put a [Volcanic Strength](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Strength) on a [Lightning Mauler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Mauler) to try and put a dent in Mann's life total again.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r16_mann.jpg)  
+![](https://i.ormos.uk/84/72/8472283667b3a53bf009f55ff7307a2af0fa203712155fce7771cd39b061d733.jpg)  
 *Mann's Jund deck puts up a fight, as he chases his chance for a Pro Tour Top 8 finish.* 
 
 But the one attack only amounted to a small dent, as [Victim of Night](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Victim+of+Night) saved some life and netted Mann some more breathing room. Once again Shenhar was back to an empty board.

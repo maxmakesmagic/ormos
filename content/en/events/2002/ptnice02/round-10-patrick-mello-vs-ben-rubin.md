@@ -135,7 +135,7 @@ render_recovery:
   - Zombie Infestation
   occurrences: 113
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a797.jpg)
+![](https://i.ormos.uk/4d/64/4d64529de433861f2d3f99544deecd4ee95a7d713e24438679b1ad0f82cd9e39.jpg)
 
 Patrick Mello is one of Germany's top players and is having a good year at the moment with multiple Top 8's in the Grand Prix and high finishes on the Tour. His opponent, the American Ben Rubin, is going through lean times at the moment.
 
@@ -153,7 +153,7 @@ Mello summoned a Zombie Assassin that Rubin neutralised with a Kirtar's Desire. 
 
 Rubin thought for long time to try and find an answer. Eventually he decided to attack with the Face of Fear and Mello blocked with the Desired Assassin. Rubin looked so despondent about his lack of good cards he put the Face of Fear even before Mello got round to activating the Torturer to finish it off. It meant Rubin's Hallowed Healer would survive for an extra turn though.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a798.jpg)
+![](https://i.ormos.uk/d7/a7/d7a739e15f7e98ff34242ce2ded19a484d9715fbe6cf88d09729b9670f99f54d.jpg)
 
 It was not looking good though when Mello summoned a Whispering Shade.
 
@@ -173,7 +173,7 @@ Mello managed to find a Cephalid Scout to break out of a land glut, but only got
 
 Rubin found a Hallowed Healer and was disappointed as Mello dropped a second Gift on the Shade and nipped off the Healer before it could get active.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a796.jpg)
+![](https://i.ormos.uk/4a/df/4adf2e4cb25cb962dbaff89d4ff3a170f3f4b3d31c4a870b3cbb833304a5af42.jpg)
 
 It didn't really seem fair on the American as his Face of Fear got sucked under a Butcher. Even when he tried to cycle Equal Treatment this gave Mello the opportunity to ping him for 2 instead of 1 with the Gifted Shade.
 

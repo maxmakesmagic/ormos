@@ -85,7 +85,7 @@ render_recovery:
 
 Breadth
 
-![](http://wizards.com//mtg/images/daily/stf/stf49_hungryCard.jpg)  
+![](https://i.ormos.uk/b4/fd/b4fd6122ace5b9405d712ba8712b9390771a81e2cc77f622671303552d3312c0.jpg)  
 
 **Magic** is a slavering flavorvore. We spawn hundreds of hungry baby cards a year, each of which has to be fed a piece of art, a card name, and (usually) a line or two of flavor text before it's satisfied. These ravenous little monsters consume everything we throw at them—new settings, new legends and planeswalker characters, new themes and emotional overtones, new fantasy races, new magical styles, new concept illustrations for costuming and gear, new legendary artifacts complete with ready-made backstories, new proper names of mage academies and druidic splinter groups and goblin holidays, new surprises and weirdnesses to tickle and stimulate the mind in countless ways—and yet every year they still point their index fingers at their open mouths again, ready for more.
 
@@ -97,17 +97,17 @@ Because of this huge demand for detail, the god of Breadth exerts crushing press
 
 In art terms, the style guide provides most of that breadth. One of my favorite pages of the Alara style guide is a page of Richard Whitters's design ideas for Naya behemoths. Since Naya had its 5-power matters mechanical theme, we knew that there would be a lot of big monsters in that shard, so our concept illustrators came up with a *lot* of answers for "what should a 5/3 on Naya be?"
 
-![](http://wizards.com//mtg/images/daily/stf/stf49_behemoth1.jpg)  
+![](https://i.ormos.uk/99/83/998304df4fac57beb5592fa01464631244922be9d5aa1b8dd7ce98f70f70846b.jpg)  
 
 In worlds where there can't be as much racial variety, we crank up the breadth in other ways. Here's two pages from the *Shadowmoor* style guide devoted *solely to kithkin gear and weaponry*. This allowed *Shadowmoor* artists to mix and match kithkin gear as they worked, and allowed our team to pick and choose gear to work into art descriptions, so that the look of each kithkin would vary from one to the next.
 
-![](http://wizards.com//mtg/images/daily/stf/stf49_weapons.jpg)  
+![](https://i.ormos.uk/db/0c/db0c63461c535353d4deef7a8b447dc2cdaffd3f450cafd86ea8594f33143390.jpg)  
 
 But we don't build all the multiversal detail just to make our jobs easier. That's not even the primary reason. We don't even think about this reason very often—but we do it because it's fun.
 
 **Breadth for Fun**
 
-![](http://wizards.com//mtg/images/daily/stf/stf49_coin.jpg)  
+![](https://i.ormos.uk/0d/dc/0ddca6a362a315083172ad97cde542f2d4bc9fe48379cbadad6a18318accb0ac.jpg)  
 
 Part of what got me hooked on **Magic** back in the twentieth century was the experience of riffling through my friend's collection. My brain couldn't yet contain all the information that my eyes were taking in, but I got wisps of imagery and strange words — [grim knights](https://web.archive.org/web/20090729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=grim+knights), [warrior angels](https://web.archive.org/web/20090729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=warrior+angels), somebody named Mishra with [an ankh](https://web.archive.org/web/20090729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=an+ankh) — the sensation must be like that of having gold coins poured on you. There's no counting, no sorting, not even mental spending—it's just the feeling of overabundance, and the promise of some good things to come later when you can get your brain around it all. And just when you think you do have your brain around it all, **Magic** grows, giving you even more shiny coins to waterfall over your head. That's the fun of breadth. It's the never-ending surprises, the wealth of micro-discoveries in every booster pack, library, or opening hand. **Magic** is a mind indulgence, a way to give your brain continual challenge and stimulation, a nonstop march of boggarts and behemoths and battlemages and Blood Ridge berserkers to give you just the right kind of *too much*.
 
@@ -115,7 +115,7 @@ Part of what got me hooked on **Magic** back in the twentieth century was the ex
 
 But the god of Breadth, while greedy for useful and fun detail, has its problems. Flavor breadth is like firing a shotgun—it gives you a short, intense blast of flavor-buckshot, but then it's gone. It must be constantly reloaded. That's part of why we planeswalk from setting to setting each year—The Cards eat up all the detail we made for that year, so we have to go someplace new to generate fresh flavor content for them to consume. But there's consequences. We as players enjoy becoming experts in the feel and flavor and terminology of a setting, but then **Magic** whisks us away to a new plane, leaving our expertise sort of stranded. The newness fills our limitless appetites, but it doesn't stay with us, grow with us, become familiar. It's the journey of the planeswalker, essentially. No roots put down in any one place. No flavor-hometown to chain your heart to while you watch the seasons tick by across the same familiar view. No anniversaries, no reunions.
 
-![](http://wizards.com//mtg/images/daily/stf/stf49_planeswalking.jpg)  
+![](https://i.ormos.uk/da/82/da82406de667e5ebd87c2221796ca0e9def9eb511e2abf0aa3185db48be8bae5.jpg)  
 
 So maybe we should be doing something different?
 
@@ -123,15 +123,15 @@ Depth
 
 At the same time, there's another god, the god of Depth, that tugs **Magic** in a different direction. Depth eschews newness in favor of intimacy, variety in favor of familiarity, the waterfall of detail in favor of the maturation of existing relationships. Whereas breadth is the shotgun blast, depth is the slow burn. It lasts, intensifies, ripens. The more you [learn about Garruk Wildspeaker](https://web.archive.org/web/20090729000000/http://archive.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/49a), the stronger your bond with his character and the events of his life. The more you read about the travails of afflicted Dominaria, the more you appreciate the institutions of its cultures and the patterns in its history.
 
-![](http://wizards.com//mtg/images/daily/stf/stf49_comicSlice.jpg)  
+![](https://i.ormos.uk/e0/b7/e0b7853112300d28a884524e5fd3332e481f8e6012e2de6f6217a71cc836ac20.jpg)  
 
 We use a variety of methods to extend **Magic**'s depth, both within the cards and without. Card illustrations link to underlying themes of settings, building on one another, such as the look of etherium providing a clue to the underlying mission of Esper. Card names reference mysterious proper nouns that connect us to the world on the other side of the cardboard. Flavor text provides insights and snippets of world detail that broaden our understanding of the multiverse beyond the creature types and the keyword mechanics and the mana costs. Products like *Duel Decks* spotlight the conflicts between enemy factions and rival planeswalkers.
 
-![](http://wizards.com//mtg/images/daily/stf/stf49_garrukLilianaCross.jpg)  
+![](https://i.ormos.uk/71/67/71673e60ec2ec588b587766a6fcba67232a6c14b6a48dbafeaa07bccb6151e23.jpg)  
 
 Beyond the cards, there's other media that deepen **Magic**'s flavor. [Savor the Flavor](https://web.archive.org/web/20090729000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=SavortheFlavoramp;description=Taste%20the%20Magic), [Magic Arcana](https://web.archive.org/web/20090729000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=arcanaamp;description=arcane), the [Multiverse section](https://web.archive.org/web/20090729000000/http://archive.wizards.com/Magic/Multiverse/Default.aspx) of the web site, the [planeswalker web pages](https://web.archive.org/web/20090729000000/http://archive.wizards.com/magic/multiverse/planeswalkers.aspx), the series of [web comics](https://web.archive.org/web/20090729000000/http://archive.wizards.com/Magic/Multiverse/planeswalkers.aspx?x=mtg/multiverse/webcomics/main). There's the [novels](https://web.archive.org/web/20090729000000/http://archive.wizards.com/Magic/Novels/Default.aspx), providing backstory for all the imagery you see on cards, developing and intertwining the fates of the movers and shakers of the Magic multiverse, building on legends both tragic and extraordinary. There's nonfiction publications like art books and [*A Planeswalker's Guide to Alara*](https://web.archive.org/web/20090729000000/http://archive.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/aplaneswalkersguidetoalara); video games such as [**Duels of the Planeswalkers**](https://web.archive.org/web/20090729000000/http://archive.wizards.com/Magic/Digital/DuelsOfThePlaneswalkers.aspx); the [storyline forums](http://forums.gleemax.com/forumdisplay.php?f=456) and player-run storyline info sites and wikis. And if I had my way there'd be an amazing **Magic** movie (trilogy) or TV series already, telling the deep, complex, empowering story behind **Magic** in living visuals. And across all of these media and all of their respective creators, we work to make Jace the same crafty mind mage he's always been, Nicol Bolas the same power-hungry villain, the five colors their same unique perspectives on reality, mana the same force for magical potential, the spark and planeswalking and summoning and spellcasting and mana bond creation the same magical phenomena—no matter who's reading it and who's creating it. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf49_globes.jpg)  
+![](https://i.ormos.uk/fe/2f/fe2f404c2ae54384aee950bb133d32a355148528714bb31e134f023a678eb259.jpg)  
 
 All these vectors into **Magic** contribute to the feel of a rich, time-honored, focused flavor phenomenon that grows along with your knowledge and rewards your investment in the game. It does more than that—it provides access to the story behind the game. It allows you to abstract from the details of the game to the level of themes and universals, to find parallels with history and great literature and with your own life. **Magic**'s planeswalkers are a powerful metaphor for our trek through life, battling challenges and learning new aptitudes, honing our talents and relying on our ingenuity to forge a lasting success.
 
@@ -147,11 +147,11 @@ The Spiral
 
 So, yes, it's a balancing act. We of course try to incorporate both breadth and depth. We satisfy the needs of the cards and the appetite of the players by broadening like crazy, blasting the game with a cannonload of detail-shrapnel every year. We satisfy the yen for familiarity and depth with stories that connect and interweave, revealing motifs and patterns and deep artistic parallels to our lives. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf49_spiralSplash.jpg)  
+![](https://i.ormos.uk/bd/62/bd62074ffff43171390625e4df2a90c6bed75d61a6fdcf9d1a0718f24a0e8ed6.jpg)  
 
 We're fond of talking about pendulums on this site, the go-to metaphor for how we emphasize one element of **Magic** for a while and then swing back in another direction the next year. But I'm taken with the (not dissimilar) symbol of the widening spiral. As **Magic** goes around and around, it revisits the same flavor elements. But as it progresses through time, it both deepens and widens, carving out a coil that gets broader and broader.
 
-![](http://wizards.com//mtg/images/daily/stf/stf49_creatureCross.jpg)  
+![](https://i.ormos.uk/01/f5/01f50db429aa5458afad0fd176b1963e648a47ed30cc1dffd41a081867dfa5ba.jpg)  
 
 Imagine if there were only five races in **Magic**—leonin, merfolk, zombies, goblins, and elves, say. Imagine these five races as dots on a rough circle—the points of a curvy pentagon. If we printed more and more cards with these same five races every year, you would see the game hit those same races again and again, and you would learn more and more about them, coming back to the same points on the pentagon, but further along in time—like a temporal corkscrew. Now imagine that initial circle was filled up with everything in Alpha—basilisks, [Lightning Bolt](https://web.archive.org/web/20090729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s, sea serpents, Mishra, Circles of Protection, the *Necromancer's Handbook*. For Beta and Unlimited, that circle was retraced almost exactly—but when *Arabian Nights* came along, that circle would have expanded in diameter by a significant amount, but also coiling out through time, widening as it went. **Magic**'s earlier flavor elements, like magical artifacts, djinns, war elephants, exotic locations, ogres, offensive and defensive spellcraft—all that got revisited, but the circle was also expanded with the sights and flavors of Rabiah.
 
@@ -172,7 +172,7 @@ A couple of letters this week.
 
 There are definitely some judgment calls on individual cards. But in general, [Construct](https://web.archive.org/web/20090729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;subtype=+%5B%22Construct%22%5D) is the type we use for mechanical, moving-part artifact creatures (that don't have some other specification). Think gears, wheels, levers, joints. They still run on magic, but some part of their creation probably involved a good amount of engineering and assembly. (Note that [Thopter](https://web.archive.org/web/20090729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;subtype=+%5B%22Thopter%22%5D) and [Juggernaut](https://web.archive.org/web/20090729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;subtype=+%5B%22Juggernaut%22%5D) are special cases that are broken out with their own types. Thopters fly. Juggernauts are big, unwieldy, usually wheeled siege machines that tend to be hard to stop.) [Golems](https://web.archive.org/web/20090729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;subtype=+%5B%22Golem%22%5D), on the other hand, are awakened through runes and rituals, and are living artifacts usually made of a single substance. Other general rules of subtyping do apply, such as whether the creature has "Golem" in the name (has to be a Golem then) or whether the subtype has some tribal interactions with nearby cards (I don't think this has come up yet for Golems or Constructs, but it has for [Scarecrows](https://web.archive.org/web/20090729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;subtype=+%5B%22Scarecrow%22%5D)), but those are the basic criteria.
 
-![](http://wizards.com//mtg/images/daily/stf/stf49_mindlessAutomatonBoshCross.jpg)  
+![](https://i.ormos.uk/8c/f2/8cf29cd76f7fd66f9ff6b5eebf72f4812868b5b0d6877d62cc55ddd1c9c306ce.jpg)  
 
 I wanted to include another letter, less to answer it than to give credit to a well-reasoned and well-argued email. This one's about [Runeclaw Bear](https://web.archive.org/web/20090729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear).
 
@@ -195,6 +195,6 @@ I wanted to include another letter, less to answer it than to give credit to a w
 
 Thanks for your email, Dan and Steve! You definitely bring up some good points. We agonized over exactly the same kinds of issues you guys discuss here—there *is* value in baseline flavor and reference points being in the game, and while we were happy with how [Runeclaw Bear](https://web.archive.org/web/20090729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) in particular came out, honestly some decisions in creating any **Magic** set, especially in the aesthetic realm of flavor, come down to 60/40 judgment calls rather than slam dunks. But I'm glad to hear you're enjoying the set overall, as many, many have—I don't think it's news to tell you that ***Magic** 2010* is selling very, very well.
 
-![](http://wizards.com//mtg/images/daily/stf/stf49_behemoth2.jpg)  
-![](http://wizards.com//mtg/images/daily/stf/stf49_behemoth3.jpg)  
-![](http://wizards.com//mtg/images/daily/stf/stf49_weapons2.jpg)
+![](https://i.ormos.uk/72/88/7288166e213d0333c0ae8dba63bd9c74448c8b6cfc9cd942035f3709f77aaae1.jpg)  
+![](https://i.ormos.uk/02/a5/02a530032d6fba0993207c1358bf4d212c682ec2252d2684ef6f1f2ec465f125.jpg)  
+![](https://i.ormos.uk/49/ed/49ed6af577e3e0eb9f9ab9dad9d69ddeb3196b201ecd2df610360d532d864faf.jpg)

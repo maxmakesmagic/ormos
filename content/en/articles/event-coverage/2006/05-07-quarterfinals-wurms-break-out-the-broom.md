@@ -44,7 +44,7 @@ archive_source:
   sha256: 3daf1d9bfb47e4e2ef909067bac6f65429c9449411fc486e14804c34c19dfa73
 render_recovery: []
 ---
-For two first-time Top 8ers, this would be a classic East meets West, aggro meets control matchup. Takuya Osawa's base Gruul deck squared off against Joe Crosby's base Azorius blue/black/white build with a spot in the semifinals on the line. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/qf_crosby.jpg)*Longtime player Joe Crosby was in his first Pro Tour Top 8.*
+For two first-time Top 8ers, this would be a classic East meets West, aggro meets control matchup. Takuya Osawa's base Gruul deck squared off against Joe Crosby's base Azorius blue/black/white build with a spot in the semifinals on the line. ![](https://i.ormos.uk/b5/4f/b54fb9f4691e66515344756a22d47f6ba8c8714d20a401343fbad8a122ed0a10.jpg)*Longtime player Joe Crosby was in his first Pro Tour Top 8.*
 
 ### Game 1
 
@@ -72,7 +72,7 @@ He attacked with everyone but his [Simic Initiate](https://web.archive.org/web/2
 
 For the return swing Crosby had a [Surveilling Sprite](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surveilling+Sprite) to activate his Glaze, then attacks from it and the Herald. The [Simic Initiate](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Initiate) got some help from his buddies, jumping to block the Glaze thanks to the spider, and regenerating thanks to the troll.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/qf_osawa.jpg)*Takuya's graft engine proved hard to stop.*
+![](https://i.ormos.uk/53/d8/53d89176574e989a144293ea9239e14bb3161a66e8667b654c88c5db0849375d.jpg)*Takuya's graft engine proved hard to stop.*
 
 Osawa then rushed in dealing two between blocks from the Entrancer and Sprite.
 
@@ -106,7 +106,7 @@ Osawa had no turn-three play beyond a [Swamp](https://web.archive.org/web/200605
 
 Joseph brought a [Surveilling Sprite](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surveilling+Sprite) to join the fun, and after a little thought Osawa tapped out for a [Streetbreaker Wurm](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Streetbreaker+Wurm), who resolved without issue.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/qf_wurms.jpg)*That's a lot of wurms turned straight in Crosby's direction.*
+![](https://i.ormos.uk/4f/fe/4ffeba1614c2b3f346837253e26b16d8065fdafad1ea8c847a6827a761de7c34.jpg)*That's a lot of wurms turned straight in Crosby's direction.*
 
 A [Compulsive Research](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) discarding a [Plains](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) kept Crosby stocked up, and the air beats continued quite effectively, while Osawa's best attempts at attacking were hit with impediments.
 

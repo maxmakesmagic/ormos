@@ -189,7 +189,7 @@ Affinity – Artifacts (*For each artifact rune you have in play, CARDNAME costs
 
 I thought this card was clever. With four artifacts in play, I can sink for five for ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg). Having ![X generic mana](/assets/mana/x.svg) in an affinity for artifacts spell proved to be a tad confusing.
 
-![Reconstruction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reconstruction)
+![Reconstruction](https://i.ormos.uk/b6/f7/b6f740e1423ff5606acdebe91f9eda83791ba700427eb9d92e4de52e9c1a285c.jpg)
 
 **Reconstruction**  
 ![Blue mana](/assets/mana/blue.svg)  
@@ -363,7 +363,7 @@ Flying
 
 The Replica cycle was in *Mirrodin* since the first playtest. Somehow turning into a wizard from a bird got the creature an extra toughness. Hmm, perhaps proof of Wizards' greater conspiracy to keep birds down? (Just take a look at [Kangee, Aerie Keeper](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kangee%2C+Aerie+Keeper) if you want more proof.)
 
-![Crystal Shard](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crystal+Shard)
+![Crystal Shard](https://i.ormos.uk/a9/4e/a94ec36951b9aa8a96753d242d375801f52048ea14108f5bfeaf1fe3241c1439.jpg)
 
 **Blue Scepter**  
 ![3 generic mana](/assets/mana/colorless3.svg)  

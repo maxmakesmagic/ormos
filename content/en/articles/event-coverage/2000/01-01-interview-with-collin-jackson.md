@@ -44,7 +44,7 @@ archive_source:
   sha256: afcff7dd2bdfbd81b462be555669e7a4d3a044fe791828560aa66f56526bdee6
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/883.jpg)*Collin Jackson*
+![](https://i.ormos.uk/ca/c1/cac1f115b22d5b7a114387b35176f8fc54f685da3d4337de4c952168d4c642e7.jpg)*Collin Jackson*
 
 With announced Head Judge Chris Zantides absent, Collin Jackson, a student as Yale, was the only level IV judge available to work US Nats, and he inherited the job of head judge for the tournament. Collin was the tournament's head judge last year, and he also held the position at PTLA.
 

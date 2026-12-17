@@ -70,11 +70,11 @@ render_recovery: []
   
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/global/images/magic_products_8eSKU_pic1_en.jpg"></td>&#10;<td><b>Booster Packs</b><br>Each booster pack contains 15 cards from <i>Eighth Edition</i>, with randomly inserted premium black-bordered cards.<br></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e5/c1/e5c1312640b97f7d866d64eb1546e37de0277f2a757856d630e0d19f4c38e396.jpg"></td>&#10;<td><b>Booster Packs</b><br>Each booster pack contains 15 cards from <i>Eighth Edition</i>, with randomly inserted premium black-bordered cards.<br></td>&#10;</tr>&#10;</tbody></table>
 
   
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/global/images/magic_products_8eSKU_pic3_en.jpg"></td>&#10;<td><b>Theme Decks</b><br>Each theme deck contains a 40 card premade deck using <i>Eighth Edition</i> cards, as well as a strategy guide on how to play the deck and add cards for advanced deck building.<br></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/88/32/88320a8ef5340132f2d949fa7a3df040401cd7c211f7ed323f3d4a72349ce08f.jpg"></td>&#10;<td><b>Theme Decks</b><br>Each theme deck contains a 40 card premade deck using <i>Eighth Edition</i> cards, as well as a strategy guide on how to play the deck and add cards for advanced deck building.<br></td>&#10;</tr>&#10;</tbody></table>
 
 [Back to *Eighth Edition* Home Page](https://web.archive.org/web/20080501082339/http://www.wizards.com/default.asp?x=magic/expansion/8e)

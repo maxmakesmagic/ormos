@@ -58,7 +58,7 @@ Hegstad replayed his team and took another round from the Battleflies. He untapp
 
 Hegstad sent both his creatures and Harvey pushed his Battleflies in the way of the Coastal Drake. Hegstad tapped out and windmilled Explosive Growth, taking the first game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/739.jpg)*Brian Hegstad vs. Eugene Harvey*
+![](https://i.ormos.uk/d4/47/d447caa7c51f4ac8cfead664f80263836389e634d21576159549b414e9e76bdd.jpg)*Brian Hegstad vs. Eugene Harvey*
 
 > "Well, that wasn't much of a game." -- Eugene Harvey  
 >  "Those 'flies were working hard." -- Brian Hegstad
@@ -81,7 +81,7 @@ Harvey began Game 3 with Quirion Explorer, but was outmatched by Harvey's Viciou
 
 > "I'm not going to do this, am I? I am. Sylvan Messenger." -- Brian Hegstad
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/743.jpg)*Brian Hegstad*
+![](https://i.ormos.uk/d4/13/d413c2f1307f65a2b4e0711e7df6b43dcf70d1daf245eb42e9616fcf60c3ff11.jpg)*Brian Hegstad*
 
 Sinister Strength came down on the Vicious Kavu, making it even more so. Hegstad took seven. He untapped, brawled for two, then mustered a Savage Gorilla to stand in the way of Sid Vicious. Harvey Illuminated it, and knocked him to six. He passed the turn back, saying "That's all I got." to which Hegstad replied, "Oh, THAT'S all you have. You don't have any more?"
 

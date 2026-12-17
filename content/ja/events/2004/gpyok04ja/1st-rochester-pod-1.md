@@ -885,7 +885,7 @@ render_recovery:
   - Keiga, the Tide Star
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpyoko04/dr1_1.jpg)
+![](https://i.ormos.uk/f9/a0/f9a0f27c501edab8a9f3845e7bdd9a2eb17311ab5493d5ee80c4c97a5c8bc318.jpg)
 
 初日を全勝で折り返した5名のプレイヤーが、同じテーブルで顔を合わせる。そして、その中で3人が連続して並ぶ事となった。**橋本 玲**・**高桑 祥広**・**三原 槙仁**のピック譜をお届けしよう。
 
@@ -912,7 +912,7 @@ render_recovery:
 
 高桑も第1パックから一貫して白緑を主張しており、そのままの流れで最後まで突き進んでいる。しかし、2つ上の覚前と2つ下の森田が緑を選択しており、間に挟まれた形の高桑はデッキを白主体にした上で、《桜族の長老/Sakura-Tribe Elder》と2枚の《木霊の手の内/Kodama's Reach》に導かれた《黄昏の守護者、秘加理/Hikari, Twilight Guardian》《苔の神/Moss Kami》といった主力に繋ぐ戦いを目指したいところだ。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/dr1_2.jpg)
+![](https://i.ormos.uk/5b/83/5b8304017a505c3d9b15f6ee00c02b1e9d65f7cbb9eb08e7f358a29bca8b2f02.jpg)
 
 最後に三原だが、苦しいドラフトを強いられながらもしっかりと「デッキ」を組み上げてきたという印象だ。《夜の星、黒瘴/Kokusho, the Evening Star》を始めとして、《激憤の本殿/Honden of Infinite Rage》《夜陰の本殿/Honden of Night's Reach》の"ダブル本殿"と、単体のパワーで圧倒できるカードをしっかりとピックしており、2枚の《鼠の殺し屋/Nezumi Cutthroat》と3枚の《残酷な詐欺師/Cruel Deceiver》が2枚の《抑えきれない怒り/Uncontrollable Anger》で猛進して、長い勝負は避ける展開に持ち込むのが三原の勝利の方程式になるだろう。
 

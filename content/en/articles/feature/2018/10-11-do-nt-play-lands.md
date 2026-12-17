@@ -146,7 +146,7 @@ Let's start with looking at your deck.
 
 A simple example is this card:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blaze)](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze)
+[![](https://i.ormos.uk/c5/3d/c53d8cea587a60ab87f1aa959aa35c24d5bdc769a2c06dc2540f3fc07414fa54.jpg)](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze)
 
 If you start holding multiple lands and then you draw a [Blaze](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze) and need to cast it for a higher number, you're going to be pretty sad you didn't put out more lands. Knowing that this is a card in your deck will impact this decision. You're still okay to hold one land with a [Blaze](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze), but holding two could prevent you from getting maximum damage out of it.
 
@@ -192,7 +192,7 @@ Spells that return permanents to your hand, "soft counterspells," like [Mana Lea
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fall+of+the+Thran)](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Thran)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
+[![](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
 
 In Limited especially, keep in mind what your opponent has played in previous games and what's at common in the set; that can really help inform your decisions.
 

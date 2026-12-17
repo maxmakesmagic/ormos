@@ -61,7 +61,7 @@ archive_source:
   sha256: 81279765851e4e7482ad1c6f1a06a872d362a33a9ba5966c4daa427086ebf7cd
 render_recovery: []
 ---
-![Rocket-Powered Turbo Slug](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rocket-Powered+Turbo+Slug)
+![Rocket-Powered Turbo Slug](https://i.ormos.uk/2d/be/2dbe32c79ec0a6d30083bc590e1e1e798b78d7a2b8e0d1e405ee2d9abb1a0357.jpg)
 
 **[Rocket-Powered Turbo Slug](https://web.archive.org/web/20100104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rocket-Powered+Turbo+Slug)** – *Unhinged* uncommon. This card got into *Unhinged* after it got rejected from *Unglued* for rules concerns. Three years later, *Future Sight*'s [Pact Cycle](https://web.archive.org/web/20100104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&name=+%5Bpact%5D&set=%7C%5B%22Future%20Sight%22%5D) would put it into real **Magic** at last.
 
@@ -117,7 +117,7 @@ render_recovery: []
 
 **[Wake of Vultures](https://web.archive.org/web/20100104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wake+of+Vultures)** – *Visions* common. [Wake of Vultures](https://web.archive.org/web/20100104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wake+of+Vultures) got promoted from "Creature–Vulture" to "Creature–Bird" in the Great Creature Type Update. This change also meant that [Soraya the Falconer](https://web.archive.org/web/20100104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soraya+the+Falconer) gives it a bonus. "Soraya the Vulturer" doesn't have the same ring to it.
 
-![World-Bottling Kit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=World-Bottling+Kit)
+![World-Bottling Kit](https://i.ormos.uk/42/49/424967e9d20cddba15cbc939f1f4adf9b542f10354bafd69c5e04f836b82988e.jpg)
 
 **[World-Bottling Kit](https://web.archive.org/web/20100104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World-Bottling+Kit)** – *Unhinged* rare. This *Unhinged* card is a reference to [Apocalypse Chime](https://web.archive.org/web/20100104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apocalypse+Chime), [City in a Bottle](https://web.archive.org/web/20100104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+in+a+Bottle), and [Golgothian Sylex](https://web.archive.org/web/20100104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgothian+Sylex). Mark Rosewater tried very hard to get it into *Mirrodin*, but eventually gave up and saved it for an *Un-*set.
 

@@ -50,7 +50,7 @@ Lucas gana el dado y hace mulligan, Dupuy se queda su mano.
 
 Abren con [Preordain](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) y [Hedron Crab](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab) respectivamente, para el segundo turno, Lucas descubre tres fetchland, un [Evolving Wilds](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) y dos [Lotus Cobra](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) en la mano de Dupuy gracias a [Gitaxian Probe](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), y finaliza con [Shrine of Piercing Vision](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Piercing+Vision), este último juega Evolving y deckea seis a su rival cayendo un [Deceiver Exarch](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) como carta relevante.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/spnat11/CIMG1995.jpg"></div>&#10;&#10;			<div><i>El que antes combe o deckee, gana</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/fe/53/fe53e291936b33d8540a94ea3c09402a186034307804033816f6122a72fb843e.jpg"></div>&#10;&#10;			<div><i>El que antes combe o deckee, gana</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -62,7 +62,7 @@ Entonces encuentra Lucas el ansiado [Splinter Twin](https://web.archive.org/web/
 
 Lucas Mercader gana 1-0.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/spnat11/CIMG1996.jpg"></div>&#10;&#10;			<div><i>Alejandro Dupuy hizo 6-0 en el draft, al igual que Calafell</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/dc/be/dcbe8dc3bbb604e60fdfac5eb9431d6f87bef8effd0899530da85b0cb15a13b2.jpg"></div>&#10;&#10;			<div><i>Alejandro Dupuy hizo 6-0 en el draft, al igual que Calafell</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -74,7 +74,7 @@ Tras fetchland para UG y [Ponder](https://web.archive.org/web/20110814000000/htt
 
 Alejandro Dupuy logra el 1-1.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/spnat11/CIMG2000.jpg"></div>&#10;&#10;			<div><i>Dos jóvenes jugadores, solo uno irá a San Francisco</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/4e/6f/4e6f7ef10edf27b3e9365b7f264c120321b1ff694110abd30eb3abfd3490f5a2.jpg"></div>&#10;&#10;			<div><i>Dos jóvenes jugadores, solo uno irá a San Francisco</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

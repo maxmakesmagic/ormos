@@ -44,7 +44,7 @@ archive_source:
   sha256: 255324c3079338a984bda9a7697bdb1bc22c2e27bbdddcff1e36b9d8cec190bf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsp02/962.jpg)*The silent Marcos Tanaka*Marcos Tanaka is a former Brazilian national champion. Dressed in dark clothes, serious and silent he is almost the complete opposite of his opponent. Olivier Ruel is known as one of the most energetic players in the Tour.
+![](https://i.ormos.uk/fd/b2/fdb28009e66d8373c3b01d78f887814269b8f1ca975b94e6ecfb99f754b7694a.jpg)*The silent Marcos Tanaka*Marcos Tanaka is a former Brazilian national champion. Dressed in dark clothes, serious and silent he is almost the complete opposite of his opponent. Olivier Ruel is known as one of the most energetic players in the Tour.
 
 The real story here is the same story you keep hearing on the last round of the first day of any Grand Prix: whoever wins might make day two. The loser gets to play in the cheap side events and cheer from the sidelines.
 
@@ -68,7 +68,7 @@ Marcos 1-0 Olivier
 
 ### Game two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsp02/961.jpg)*Olivier Ruel had more than his share of mulligans today.*Again Tanaka had the second turn Familiar but his second Blue source came into play tapped. This gave Olivier a chance to [Duress](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) getting [Upheaval](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) over two [Chainer's Edict](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict) and seeing [Psychatog](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog).
+![](https://i.ormos.uk/62/65/6265a53e28e15d7ac9cd4d892b7f907df89b5f2737efe286c040022442029342.jpg)*Olivier Ruel had more than his share of mulligans today.*Again Tanaka had the second turn Familiar but his second Blue source came into play tapped. This gave Olivier a chance to [Duress](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) getting [Upheaval](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) over two [Chainer's Edict](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict) and seeing [Psychatog](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog).
 
 Marcos' next draw was a second familiar and he immediately played it. Knowing the coast was clear Ruel played [Allied Strategies](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Allied+Strategies) for four. He liked that so much he followed it with [Fact or Fiction](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) and [Worldly Counsel](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Counsel) setting up a brutal hand.
 
@@ -84,7 +84,7 @@ Marcos 1-1 Olivier.
 
 ### Game three
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsp02/960.jpg)*The crowd enjoying the match.*With sixteen minutes in the clock they retouched their sideboards - by now Tanaka had figured his [Chainer's Edict](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict)s weren't very useful - and shuffled in a hurry. A draw would do neither of them any good.
+![](https://i.ormos.uk/98/6f/986f551e3bb5a07f958ebdf67c301529bcfe769ee5df38e467339de590ad2062.jpg)*The crowd enjoying the match.*With sixteen minutes in the clock they retouched their sideboards - by now Tanaka had figured his [Chainer's Edict](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict)s weren't very useful - and shuffled in a hurry. A draw would do neither of them any good.
 
 The first to blink was Ruel in the second turn. He tried [Worldly Counsel](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Counsel) but Tanaka had the [Force Spike](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike). Marcos tried [Fact or Fiction](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) and the French returned the favour with [Evasive Action](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evasive+Action).
 

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Here's the overview of what colors everyone drafted and how they did in the pod that was featured on the [draft viewer](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=08_01_2013_1).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/table.001.jpg)
+![](https://i.ormos.uk/ea/30/ea307729927b6b6d43dffef73e9cc676e15cedb35f88fa5263a40db1a623385d.jpg)
 
 At this draft table, there were three good stories: Brian Kibler's song, Ben Stark going 3-0, and Willy Edel going 0-3.
 
@@ -73,7 +73,7 @@ Hall of Famer Brian Kibler is known for many things: his Pro Tour trophies, his 
 
 For the World Championship, Kibler selected "Clarity" by Zedd. All week, he had been jamming to it on his headphones. "It's one of my favorite songs right now. Perfect energy, good build, sweet chorus," he said.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/kiblersong.jpg)  
+![](https://i.ormos.uk/50/34/50344a942058d4caa35c4ed88c9a2cb1f7293d582a3d600c454869f75be3a34b.jpg)  
 *Brian Kibler, known for having a "song" for every event that he listens to before each round, had been playing "Clarity" by Zedd throughout the weekend... as all the other World Championship competitors learned round after round.* 
 
 All week, Kibler has had a somewhat loud volume set on his headphones. Typically, that wouldn't be a big issue, but because the relatively empty hall is quite silent, all World Championship competitors have been able to hear Kibler's song being played over and over again. Ben Stark in particular was horrified that Kibler was listening to the same song all the time. "The song is fine; it's just strange that we're hearing it for the nth time," Stark said. "I mean, not even a new song for Day Two?"
@@ -96,7 +96,7 @@ The next difficult choice came in the sixth booster of the second pack: Stark fa
 
 After that, Stark did not receive any more notable green cards, and the eventual deck he registered was nearly mono-red, only splashing two black cards. He splashed black over green because his black cards, [Vampire Warlord](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Warlord) and [Gnawing Zombie](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnawing+Zombie), only cost a single black mana, whereas his best green cards all cost double green. Moreover, the black cards allowed him to sacrifice a creature that got stolen by [Act of Treason](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason), one of his two [Dragon Egg](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Egg)s, and his [Pitchburn Devils](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pitchburn+Devils).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/starkdraft.jpg)  
+![](https://i.ormos.uk/5f/c7/5fc7cfb43a5d1a19a03a16ddc3d7d008a8506b97c38a0dfae5739d725d8decc9.jpg)  
 *The *M14* draft was yet another example of the sheer mastery that Ben Stark displays in Limited.* 
 
 Stark's consistent mana, correct read that red was under-drafted at the table, and sacrifice synergies provided him with an impressive 3-0 in *M14* draft. This brought him to a 6-0 record in the two draft portions overall. There's a reason why Stark is considered by many to be one of the best Limited players in the world.
@@ -105,7 +105,7 @@ Stark's consistent mana, correct read that red was under-drafted at the table, a
 
 With eight amazing players sitting down at the draft table, one of them has to end up with the dreaded 0-3 record. In this pod, Willy Edel was that player. If you watched his draft on the draft viewer, this might surprise you, as Edel managed to pick up three amazing mythic rares: [Archangel of Thune](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+of+Thune); [Jace, Memory Adept](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept); and [Windreader Sphinx](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windreader+Sphinx). So what went wrong?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/edeldraft.jpg)  
+![](https://i.ormos.uk/3c/03/3c03f483fb574d724c99d5f973b1c2a48c9eda180ec97e40ccfe67ba48a0f015.jpg)  
 *Willy Edel's notable mythics were unable to carry him through the *M14* draft with a single match win, primarily due to some regrettable picks throughout the draft.* 
 
 According to Edel, the blame fell on himself. "I made a lot of mistakes in my picks. Most importantly, my curve was way too high. I was taking [Siege Mastodon](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Mastodon) over early drops, which I greatly regret. Also, I picked [Illusionary Armor](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Armor) and [Auramancer](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer) too highly. I thought they would make for a good combo, but my deck was not aggressive, and those cards don't help me survive until my mythic rares can take over. Similarly, I mis-valued [Path of Bravery](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+of+Bravery). It might be good in an aggressive deck, but not in my mine. I've been boarding it out all the time."

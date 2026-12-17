@@ -44,7 +44,7 @@ archive_source:
   sha256: 68ccc37d5ff26ea76a63a16c601c4b50cfbb63e8d26a4aca3cfd5b2ea5ef5ff0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/934.jpg)*Matt Vienneau*
+![](https://i.ormos.uk/8a/b2/8ab29f682bcecf85530e44332c57eb3ee30d2f82f65745d969c4a3ad859a1ebe.jpg)*Matt Vienneau*
 
 Gab Tsang and Terry Tsang joined Jeff Cunningham and Matt Vienneau's table to make it one of the hardest tables of the tournament. Matt Vienneau's draft skills had brought him to two Grand Prix Championships. Jeff Cunningham was looking to retry for his shot at the Canadian National Team - his close call Top 8 performance in 1999 was one of his highest tournament finishes for the young player otherwise known for his performance at the Junior Super Series and a single Top 32 at Pro Tour.
 

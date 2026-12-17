@@ -44,7 +44,7 @@ archive_source:
   sha256: f2d96ad6eca9eff125d539a6b1bf0b9fe9623df3e2306d75d831c6bee2fda5be
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/891.jpg)*Jakub Slemr*
+![](https://i.ormos.uk/c0/4a/c04a325c05096949761c58059f14221f34f228f74f2a2f2b5895c50c6fffb5a3.jpg)*Jakub Slemr*
 
 ### Game 1
 
@@ -60,7 +60,7 @@ Jakub Slemr 1 - Martin Grimm 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/890.jpg)*Martin Grimm*
+![](https://i.ormos.uk/ce/00/ce0021103beaceb5e887645d5259877f7d6afcc54f43ea02047ad8c79bb49345.jpg)*Martin Grimm*
 
 Unfazed by Jakub's lightning quick draw, Martin still chose to go second and managed to draw a better hand. This time when Jakub busted out a Patrol Hound and a Fledgling Imp, Martin had the incredible Call of the Herd to make two 3/3 tokens in a row and go on the offensive himself.
 

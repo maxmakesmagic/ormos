@@ -48,7 +48,7 @@ Unified Modern, the new kid on the block. Going into this round, the Community w
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/722.jpg"></div>&#10;&#10;			<div><i>The board did not look like this before Multiball. MULTIBAALLLLL!!!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/d8/a7/d8a780b555e04b0e14a7c42b2fe40ec68f9f1afceba55330f8f32a5dd1ce9566.jpg"></div>&#10;&#10;			<div><i>The board did not look like this before Multiball. MULTIBAALLLLL!!!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -56,7 +56,7 @@ There was a lot of trash talk before the event, with most of it coming from Dave
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/721.jpg"></div>&#10;&#10;			<div><i>Screw you, Skynet!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/84/15/8415f83d174409aa1fc3f793e9f398453f401b4db0cef037e9e8aef5ccd86336.jpg"></div>&#10;&#10;			<div><i>Screw you, Skynet!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -66,7 +66,7 @@ Luis Scott-Vargas and Bing Luke, who were the primary builders of the Modern dec
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/735.jpg"></div>&#10;&#10;			<div><i>Some of the minds behind the first Modern tournament.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3c/15/3c15a866f7b019656258ce53be11a84ded296026c5237a3f00d553db88818fa0.jpg"></div>&#10;&#10;			<div><i>Some of the minds behind the first Modern tournament.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -78,7 +78,7 @@ The first round saw a slight changing of the tides, and a return to excellence f
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/727.jpg"></div>&#10;&#10;			<div><i>Max was not the only Wizards player to say this in Round 1.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/68/ce/68ce4f345a8fa8fd20eb3095702d231cc7a36ce8cd0a4bc999ed08b4ff654653.jpg"></div>&#10;&#10;			<div><i>Max was not the only Wizards player to say this in Round 1.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -86,7 +86,7 @@ And surge they did! They absolutely *dominated* the Wizards team in the second r
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/734.jpg"></div>&#10;&#10;			<div><i>Your powers combined, I am Captain Community!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/50/e3/50e3dd918fca6f9d2f0367a70728a8aac1d09a0ac021bc321476eea2ccb533a8.jpg"></div>&#10;&#10;			<div><i>Your powers combined, I am Captain Community!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -96,4 +96,4 @@ Looking at the decks presented by both teams, there were many similarities. Both
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/741.jpg"></div>&#10;&#10;			<div><i>Wizards is going to have to break out the brooms tomorrow if they want to avoid the threepeat!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/42/22/4222c50ff952a3459331835cdc83a6f8c05736c2a626d919532f4009a13289e2.jpg"></div>&#10;&#10;			<div><i>Wizards is going to have to break out the brooms tomorrow if they want to avoid the threepeat!</i></div>&#10;			</td>&#10;		</tr></tbody></table>

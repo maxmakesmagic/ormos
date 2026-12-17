@@ -44,7 +44,7 @@ archive_source:
   sha256: efe6158be3beaf2519454c8924576628e136c1a02626f88b9dabc9ab6a959dca
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/661.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/fb/d2/fbd24d47f48ff38da39d3c0b73c39720f8db944f600fbc980c7cbc5b683927b2.jpg)*Ryan Fuller*
 
 Ryan Fuller is on fire. Coming into his finals match against Kazayuki Momose, Fuller was on a 38-2-1 streak that included his victory at GP Prague and his historic 14-0 finish in this weekend's Pro Tour stop in Tokyo. It was Momose's job to put an end to Fuller's winning ways, but in the end, he became just another notch on the Canadian's belt.
 
@@ -58,7 +58,7 @@ The rest of the duel was a massacre. As Momose played a Forest or Swamp every tu
 
 Game two didn't go much better for the Panzer Hunter. With Fuller once again having an excellent mana draw that saw him with all three colors in turn two, the Canadian played a second turn Thornscape Familiar, which was promptly Lightning Darted, followed by a fourth turn Glimmering Angel and 5th turn Kavu Climber. Momose had answers of his own, however. Before the Angel came into play, the Japan native played his own 2/2 flyers, Volcano Imp and followed this with Darigaaz, the Igniter. Fuller was visibly shaken.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/663.jpg)*Kazuyuki Momose*
+![](https://i.ormos.uk/6b/48/6b48b3379a3e7a0611a6dcdf9a51db1de45cc840ca166e03dbca87983a466063.jpg)*Kazuyuki Momose*
 
 "That's a good card," Fuller communicated through Koichiro Maki, serving as table judge for the match. Fuller drew, and with six mana available to him, attacked with the Climber. With Fuller holding five cards, Momose decided it safer not to block and took the three, but after drawing, decided that the potential for Explosive Growth that had scared him on Fuller's turn was irrelevant and attacked. Fuller blocked the dragon with his Glimmering Angel and indeed did have the Growth, causing Darigaaz to die without dealing a point of damage.
 

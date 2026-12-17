@@ -59,7 +59,7 @@ render_recovery: []
 3) ¿Qué te parece el actual formato Estándar tras las prohibiciones y el lanzamiento de *M12*?
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/martinez.jpg)
+![](https://i.ormos.uk/c1/7d/c17d730007f4f3141973970dad9deb1369797c553b57384c710707e56e452e2b.jpg)
 
  
 
@@ -74,7 +74,7 @@ render_recovery: []
 3) Acertaron con las prohibiciones, se pueden jugar muchas estrategias y [Caw](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=208279) ya no es tan dominante.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/alberto%20saval.jpg)
+![](https://i.ormos.uk/50/90/5090a74d4f8152685d2e17e37fe314cad93af5884d7ea60921ce14608ac1ed70.jpg)
 
  
 
@@ -89,7 +89,7 @@ render_recovery: []
 3) No me gusta el formato, estoy de acuerdo con la prohibición de la [Stoneforge Mystic](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) pero a Jace lo podían haber dejado, solo eran dos meses.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/martin%20scheinin.jpg)
+![](https://i.ormos.uk/f2/52/f2528073536d7d0ca90ad9c82247b7c3e9a5def1c79e98d89aba5088f1115e8b.jpg)
 
  
 

@@ -141,7 +141,7 @@ render_recovery:
   - Goblin Warchief
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a735.jpg)
+![](https://i.ormos.uk/ce/e5/cee50854443245af102973a50ebfe517e9f178111d34063d0948d81e5ee0679d.jpg)
 
 プロツアー・ニューオリンズで青白緑のアグロコントロールデッキをデザインして準優勝を飾った"Jelly"Walamiesと、これまた今季のプロツアー・ヒューストンで準優勝のRobert Dougherty。世界トップクラスのデッキデザイナー、それもともにエクステンデッドを得意とする二人がこの15回戦のフューチャーマッチに選出されたのだった。
 
@@ -153,7 +153,7 @@ Walamiesが典型的な赤単色スライ、Doughertyは彼の分身ともいう
 
 そんなわけで、第2ターンのアップキープステップという段階で先手のRobert Doughertyの場には《冥界のスピリット/Nether Spirit》が登場。Doughertyはまず《強迫/Duress》でWalamiesのハンドがクリーチャーだらけであることを確認し、2体くすぶっていた《モグの狂信者/Mogg Fanatic》を《陰謀団式療法/Cabal Therapy》で叩き落した。Walamiesはせっかくの《ゴブリンの従僕/Goblin Lackey》がだんまりのため、2マナ支払って《ゴブリンの群衆追い/Goblin Piledriver》を展開して第2ターンを終える。
 
-![](http://www.wizards.com/sideboard/images/worlds03/a736.jpg)
+![](https://i.ormos.uk/cb/1b/cb1bcde78bd66c27d43e64c833a7a66883dcda53ae790cb09e0b14c3cd9839a3.jpg)
 
 Doughertyは3ターン目に《汚染/Contamination》をドローしたのだが、マナをたてたままターンエンド。相手の動きを見つつエンドステップに行動しようということだろうが、Walamiesが《炎の印章/Seal of Fire》をトップデッキしたことにより《冥界のスピリット/Nether Spirit》が一時退場。2体のゴブリンによって4点のダメージがあたえられるとともに、《ゴブリンの従僕/Goblin Lackey》の能力が誘発されてハンドから《包囲攻撃の司令官/Siege-Gang Commander》が展開されてしまい、さらに《ジャッカルの仔/Jackal Pup》までが登場してしまう。
 
@@ -163,7 +163,7 @@ Doughertyは第4ターンになってから《汚染/Contamination》をキャ�
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/worlds03/a737.jpg)「カードなんて三枚ありゃいいのさ」
+![](https://i.ormos.uk/d4/65/d465157895fb517b8adddfd97e0c895ee0a57a51ae71a07538e75ecaf7095435.jpg)「カードなんて三枚ありゃいいのさ」
 
 なんてうそぶいていたRobert Doughertyは...先攻で4回マリガン。3ターン目まで土地をおけない立ち上がりとなった。
 

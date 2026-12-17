@@ -62,7 +62,7 @@ render_recovery:
   - Skullclamp
   occurrences: 5
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm6_1.jpg)
+![](https://i.ormos.uk/91/97/9197118d352fb54b83791528ae153450c9b7bcbfae3dbca33d18fe61c177c1a6.jpg)
 
 Per il quarto turno le partite "calde" sono Raffale Lo Moro (terzo ai Mondiali del 1999) e Andrea Santin (terzo ai Mondiali del 2001), sull'aptro tavolo invece ci sono Mario Pascoli (2 top 32 e 1 top 8 ai Gran Prix, quest'anno) e Luigi sbrozzi (top 8 al Pro Tour kobe di quest'anno, primo nella svizzera).
 
@@ -108,7 +108,7 @@ Andrea Santin-Raffaele Lo Moro: 1-0
 
 Secondo game, parte Lo Moro.
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm6_2.jpg)
+![](https://i.ormos.uk/a9/d1/a9d121c00ce607c38fd16228b3be329abc4923884bfa7e1ccbae409474ea2d14.jpg)
 
 Palude e passo.  
  Montagna, Bolas e go.  

@@ -56,7 +56,7 @@ render_recovery:
 
 **Members:** Benjamin Caumes, Nicolas Bornarel, Camille Fenet
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptatl05/top4_lupidia.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Benjamin Caumes, Nicolas Bornarel, Camille Fenet</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/56/7b/567bec334fa4f13315fdf0517817df6997b7add9b377bae3ab2cb0af25be6e8b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Benjamin Caumes, Nicolas Bornarel, Camille Fenet</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **What is the story behind your Team Name?**  
  It is the name of the store we own in Ludipia, and a joke based on a not-real name between us. 
@@ -157,7 +157,7 @@ Pro Points and GP Top 8s
 
 **Members:** Gabriel Nassif, David Rood, Gab Tsang
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptatl05/top4_nova.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Gab Tsang, David Rood, Gabriel Nassif</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/de/08/de0845362bc1f29d29eaae5a953284a7d3e934dc5e42aea6a8c598afcc68f82f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Gab Tsang, David Rood, Gabriel Nassif</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **What is the story behind your Team Name?**  
  It's the name of Tsang's and Rood's World of Warcraft guild.
@@ -212,7 +212,7 @@ Pro Points and GP Top 8s
 
 **Members:** Adam Chambers, Andrew Pacifico, Don Smith
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptatl05/top4_weadd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Don Smith, Andrew Pacifico, Adam Chambers</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/03/7b/037b9d8bf52600b552896d9a46dbec293602f9115295904d2ecac4413e2d403d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Don Smith, Andrew Pacifico, Adam Chambers</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **What is the story behind your Team Name?**  
  After three hours of sleep, what's better than adding?

@@ -44,7 +44,7 @@ archive_source:
   sha256: cdb0cb18c7c72aef1d0931a014ddd754f1f1583c8e3bcf48697f348766621027
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a876.jpg)*Joost Vollebregt*
+![](https://i.ormos.uk/d6/06/d606405c6f93ee92c8315265782f422f4a0059e21547eb1246f6cf83bcf724e7.jpg)*Joost Vollebregt*
 
 **Name:** Joost Vollebregt  
  **Age:** 22
@@ -76,7 +76,7 @@ render_recovery: []
 **Did you enjoy this Grand Prix?**  
  Yes, although I got little sleep
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a883.jpg)*Alexander Witt*
+![](https://i.ormos.uk/f4/58/f4584f8944d1d4d2eacba8d0dec9bf453271103f40579698c20f418a1b1133bc.jpg)*Alexander Witt*
 
 **Name:** Alexander Witt
 
@@ -111,7 +111,7 @@ render_recovery: []
 **Did you enjoy this Grand Prix?**  
  YES!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a880.jpg)*Nicolas Labarre*
+![](https://i.ormos.uk/e7/a2/e7a219128d52f4b0996f3f2865f283c71c29883bf3e54f110866484fc62af233.jpg)*Nicolas Labarre*
 
 **Name:** Nicolas Labarre
 
@@ -144,7 +144,7 @@ render_recovery: []
 **Did you enjoy this Grand Prix?**  
  Tremendously
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a877.jpg)*Alexis Dumay*
+![](https://i.ormos.uk/64/10/6410f6f01715416fdd0c390fede4d0ca9b5aaeac38e5735520aaf1878823e45d.jpg)*Alexis Dumay*
 
 **Name:** Alexis Dumay
 
@@ -175,7 +175,7 @@ render_recovery: []
 **Did you enjoy this Grand Prix?**  
  How couldn't I enjoy a Grand Prix where I reached the Top 8?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a884.jpg)*Kai Budde*
+![](https://i.ormos.uk/99/5b/995b1374583c8475366337083ce28f414b220672930c76a110f9a47c1394bdf2.jpg)*Kai Budde*
 
 **Name:** Kai Budde
 
@@ -206,7 +206,7 @@ render_recovery: []
 **Did you enjoy this Grand Prix?**  
  Yes
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a881.jpg)*Ferran Vila*
+![](https://i.ormos.uk/79/37/7937da3880d801e43a18285ccf507650ddbfded14f590d01e7bded55e896c81a.jpg)*Ferran Vila*
 
 **Name:** Ferran Vila
 
@@ -239,7 +239,7 @@ render_recovery: []
 **Did you enjoy this Grand Prix?**  
  Yes, everyone was very friendly
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a879.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/3d/5c/3d5cbaa8f9f838dcf9b9be5b499c000cca0225a116a8c1b6c1fbb4f1d60f2ec3.jpg)*Olivier Ruel*
 
 **Name:** Olivier Ruel
 
@@ -276,7 +276,7 @@ render_recovery: []
 **Did you enjoy this Grand Prix?**  
  Not for a single moment, it was definitely too easy. I'm starting to understand how Kai Budde and Jon Finkel feel when they play on a tournament
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a882.jpg)*Lucio Moratinos*
+![](https://i.ormos.uk/37/d1/37d16833a0bce6afa6cd99246b91c09f9f9bc0e947fa2323e1d6f1257c3bd88e.jpg)*Lucio Moratinos*
 
 **Name:** Lucio Moratinos
 

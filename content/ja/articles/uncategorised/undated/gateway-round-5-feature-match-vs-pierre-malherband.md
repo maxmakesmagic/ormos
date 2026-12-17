@@ -53,7 +53,7 @@ archive_source:
   sha256: b302f7a934b518b3e00c625a6a709fcad0b2d06f34d67fac0cba848a314194e9
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/MASTERSBAR01/984.jpg)*Domain Smasher 中村聡 !!*
+![](https://i.ormos.uk/d7/d4/d7d4b4c7008606ab8f76acc29d664b4ddbce979ab868cf14f0f3719419486465.jpg)*Domain Smasher 中村聡 !!*
 
 中村聡にとっては 4 連続での対"Domain"戦となった 5 回戦。  
  まったくの同一フォーマットであった PT 東京で中村自身が使っていたデッキがこの"Domain"デッキで、彼は散々な結果に終わってしまっている。そして今、度重なる"Domain"退治によって中村は"Domain-Smasher"なる二つ名を頂戴しているという次第だ。  

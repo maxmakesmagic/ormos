@@ -74,7 +74,7 @@ At a point during the discussion Noah Boeken said: "My deck is already done". Wh
 
 The other top player having a great draft was Olivier Ruel. Boeken and Ruel where the only two plays drafting green, and more importantly, they were the only two players NOT drafting black! To give you a better view of the trouble black players were in, here is the color breakdown of the table:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/draft1.jpg)
+![](https://i.ormos.uk/9e/98/9e98b6895623518ca36d3e5cd87373961c9de19c69852ab4dbf9aaf8ed130ee0.jpg)
 
 As you can see Ruel and Boeken had green's monopoly and Ruel's white had a good cushion on either side (two players on his left and one player on the right side). Blue and red were divided between four players. Paco Llopis opened a Treva in his first booster but he didn't want to settle on the colors so soon so he took a Annihilate instead to keep his options open. Ruel saw the dragon and he never looked back.
 

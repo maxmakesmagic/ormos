@@ -99,7 +99,7 @@ Two pseudo-retractions from last week:
 
   
 
-![](http://wizards.com//mtg/images/daily/td/td80_fogey.jpg) 1) I am officially old. I know that the prospect of turning 34 (as I will later this month) would probably have steered most of my younger readers in the direction of that opinion already, but I am well and truly and objectively old—an "Old Yorker" as my daughter Bella would say—and here's proof: One stereotype of the doddering ancient dementor is that uncanny superpower to remember with vivid clarity what he had for breakfast on any given Tuesday 69 years earlier ... combined with the stark inability to recall, say, the name of the current president of these United States. Reader Stephen Patterson revealed my **Magic** history "old man" equivalent when he pointed out that while I claimed that the red-green finish at PT–Tokyo (four copies of one team's deck in the Top 8, led off by a proto-LSV Swiss string by Ryan Fuller) was "probably the single best showing for a deck ever" ... I could have looked no further than the PT that LSV actually won himself last year to espy a six-Elves Top 8. Old.
+![](https://i.ormos.uk/c2/e6/c2e68849082c580960444cc36d4d76062aec114101fa9abc9e429aa82a4ef137.jpg) 1) I am officially old. I know that the prospect of turning 34 (as I will later this month) would probably have steered most of my younger readers in the direction of that opinion already, but I am well and truly and objectively old—an "Old Yorker" as my daughter Bella would say—and here's proof: One stereotype of the doddering ancient dementor is that uncanny superpower to remember with vivid clarity what he had for breakfast on any given Tuesday 69 years earlier ... combined with the stark inability to recall, say, the name of the current president of these United States. Reader Stephen Patterson revealed my **Magic** history "old man" equivalent when he pointed out that while I claimed that the red-green finish at PT–Tokyo (four copies of one team's deck in the Top 8, led off by a proto-LSV Swiss string by Ryan Fuller) was "probably the single best showing for a deck ever" ... I could have looked no further than the PT that LSV actually won himself last year to espy a six-Elves Top 8. Old.
 
 2) While I think that the [Thopter Foundry](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry) + [Sword of the Meek](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Meek) / [Vampire Hexmage](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hexmage) + [Dark Depths](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) hybrid combo deck is well and truly the single strongest archetype among the current Extended options, it is certainly not the only deck you can play. So the rest of this article is going to be devoted to all kinds of decks that have won PTQs over the past couple of weeks ... that include not one [River of Tears](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+of+Tears)!
 
@@ -171,7 +171,7 @@ Two pseudo-retractions from last week:
 
 Alex Winston won a recent Lincoln, Nebraska PTQ with my favorite Extended deck, Red-Green [Valakut](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut)!
 
-![](http://wizards.com//mtg/images/daily/td/td80_valakut.jpg)  
+![](https://i.ormos.uk/75/d5/75d54e22222039f7bc85a1d125913617b0a341d73f1188fde5a9bc07241fa066.jpg)  
 
 This deck has three big things going for it:
 
@@ -179,7 +179,7 @@ This deck has three big things going for it:
 
 Red-Green [Valakut](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut) is not 100% as good, maybe, but it is pretty good in terms of an offensive creature deck. [Kitchen Finks](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) and [Tarmogoyf](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) + [Umezawa's Jitte](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) actually make it a favorable midrange vs. beatdown option against Zoo variants, The Rock, and so on. You can just get some [Jitte](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jitte) counters and ride them like it's 2006. Or you can draw a [Sakura-Tribe Elder](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) into a [Kitchen Finks](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) and basically auto-win against a fair number of the aggressive decks in the format (sad but true).
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Valakut%2C+the+Molten+Pinnacle"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Umezawa%27s+Jitte"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Valakut%2C+the+Molten+Pinnacle"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte"><img alt="" src="https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg"></a></div></div></td></tr></tbody></table>
 
 *2) You have [Bloodbraid Elf](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) and [Punishing Fire](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire) + [Grove of the Burnwillows](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows).*
 
@@ -204,7 +204,7 @@ One of the things I really love about this deck is how you can play it as a stra
  3) Warp in [Forest](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest); play [Bloodbraid Elf](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf), flipping over [Search for Tomorrow](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow), search up [Swamp](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp); play [Treetop Village](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village); attack for 3.  
  4) Play [Grove of the Burnwillows](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows), tap all your lands leaving three in pool; play [Scapeshift](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) sacrificing all of them ... 18+ to the opponent when [Valakut, the Molten Pinnacle](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) comes into play alongside a varied stack of [Mountain](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s.
 
-![](http://wizards.com//mtg/images/daily/td/td80_5Mountains.jpg)  
+![](https://i.ormos.uk/60/a5/60a5407bdcfa75204b6e58e039a3f6580ff075b7ff27e10a99c1d9c778ac8028.jpg)  
 
 **Reasons to Play Red-Green Valakut**
 
@@ -212,7 +212,7 @@ This deck is quite good against most Zoo decks.
 
 It has some problems with [Negate](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) variants, but the combination of being able to play "fair" with [Umezawa's Jitte](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) and [Kitchen Finks](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) while keeping par with [Tarmogoyf](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and potentially dominating with [Punishing Fire](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire) allows the deck a very favorable day against opposing [Wild Nacatl](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)s.
 
-![](http://wizards.com//mtg/images/daily/td/td80_nacatlFired.jpg)  
+![](https://i.ormos.uk/83/ed/83ed91340db1911a3684c57122ee24371e97e6c109fb52c9a19dd6ea90d2c51c.jpg)  
 
 So for the fair number of players who put Zoo on even or better footing in Extended relative to Thepths, you have a nice chance. As a good combo deck as well as a pretty good beatdown deck, you can of course beat anything.
 
@@ -319,7 +319,7 @@ Because this deck plays main-deck [Blood Moon](https://web.archive.org/web/20100
 
 Subtly, this is one of the key cards that can quietly push Zoo over the top against either the [Thopter Foundry](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry) + [Sword of the Meek](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Meek) or the [Vampire Hexmage](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hexmage) + [Dark Depths](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) side of the blue-black combo deck.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damping+Matrix)](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix)
+[![](https://i.ormos.uk/6e/59/6e59c7af0328f9b56a835f7332e9798180cad1236690293201ee9935a4b4814d.jpg)](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix)
 
   
 
@@ -402,7 +402,7 @@ Anyway, back to the present, back to the Zoo.
 
 This kind of deck pulls back from the Rubin Zoo / Saito Zoo variants, cutting the somewhat defining [Baneslayer Angel](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) and allowing the deck to play 22 rather than 24+ lands. [Woolly Thoctar](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar) steps (or in this case more like "thunders") up to the 5 power slot.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Woolly+Thoctar"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Negate"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Woolly+Thoctar"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate"><img alt="" src="https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg"></a></div></div></td></tr></tbody></table>
 
 Elements from Saito Zoo that are present include [Bant Charm](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant+Charm) and [Negate](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), with the latter being upgraded to the main deck.
 
@@ -482,7 +482,7 @@ A similar deck that pushes [Ranger of Eos](https://web.archive.org/web/201003040
 
 Notice how this deck pushes past [Wild Nacatl](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) and foregoes [Noble Hierarch](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) for the classic modern Zoo opening. It really just wants to go 2-3 power creature on the first turn, then two more on the second turn, for an attack for 6 or more on the third. This deck's Rangers have just one job: offense.
 
-![](http://wizards.com//mtg/images/daily/td/td80_rangerAndFriends.jpg)  
+![](https://i.ormos.uk/65/92/6592852bf2a21b391a737e4dbd7d9dc623aa27ec6bd8194d07e12c031b6e87fa.jpg)  
 
 And lest we set up Extended as mono-[Stomping Ground](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)s, we'll settle for mono-[Tarmogoyf](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf):
 
@@ -564,13 +564,13 @@ Most of the rest of the deck taxes the opponent's resources. [Smallpox](https://
 
 The card quality in this deck is deceptively high ... and deceptive. This is one of the few decks that can—perhaps by virtue of being "only" two colors—play four copies of [Treetop Village](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village). It also plays three [Mutavault](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s!
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Treetop+Village"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mutavault"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village"><img alt="" src="https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mutavault"></a></div></div></td></tr></tbody></table>
 
 Like many of the decks we've looked at, this one leans on [Damping Matrix](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix) against a variety of spoilers, but probably most notably against the two "Thepths" combinations. 
 
 Surprise, surprise ... [Damnation](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)! Even more surprising than the fact that [Wrath of God](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) also comes in black is the notion that an aggressive creature deck might be a [Damnation](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) candidate. News flash to the unwitting opponent: Hi, I'm the control. Ting!
 
-![](http://wizards.com//mtg/images/daily/td/td80_damnation.jpg)  
+![](https://i.ormos.uk/53/78/53780b16c7cea660fa1544213d369ad8cf6c9f83106dd9c5d3f5b13cb243d9cf.jpg)  
 
 Especially if you are concerned with beating combo decks, Don's discard deck is something worth looking at. It is less dominating against other, often more offensively efficient, creature decks. 
 
@@ -578,4 +578,4 @@ So there you have a fair variety of decks that are either far afield of everythi
 
 Good luck tomorrow (even if you elect to play Thepths or some similar filthy combo deck).
 
-[![](http://wizards.com//mtg/images/daily/ads/WWK_Game_Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100304000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts%20)
+[![](https://i.ormos.uk/5e/32/5e3290dee782c9ac8ca5a482206365d0efc643773751b5072579572723f1f8d4.jpg)](https://web.archive.org/web/20100304000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts%20)

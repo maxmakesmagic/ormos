@@ -48,7 +48,7 @@ Takayuki Nagaoka is used to wading through big events. At the monstrous Grand Pr
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyok03/a965.jpg)
+![](https://i.ormos.uk/d3/31/d33164bae71cf5abc69a6643da0941acc911bb63e326e16881a8a9b39a3b4b59.jpg)
 
 Hayashi started with a strong opener of Sledder and Piledriver. Unfortunately, his mana base got the better of him, and a [Grand Coliseum](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Coliseum) slowed his third turn. Meanwhile, Nagaoka got out a Rift and took care of the Sledder using a [Chartooth Cougar](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chartooth+Cougar). Hayashi hit and added a Goon to the table. Nagaoka cycled to get rid of the Piledriver, and took his pain.
 
@@ -62,7 +62,7 @@ Hayashi's black splash wasn't online in Game 2, when he had no [Smother](https:/
 
 Hayashi went for the gusto, sacrificing both his Prospectors for [Rorix Bladewing](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing) and a pair of pings. Sure enough, Nagaoka had the [Wing Shards](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wing+Shards), and Hayashi was set back. Nagaoka made a Rift. Hayashi made a [Goblin Warchief](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief). Nagaoka was short on red mana, so he couldn't [Starstorm](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm) the board. Instead, he [Shock](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)ed the Warchief and played an [Astral Slide](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide). Hayashi brought out a second Sharpshooter. That got Nagaoka thinking. He could cycle his [Starstorm](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm) to shoot one of them down, or he could gamble on drawing a mountain. In the end, prudence won, and he cycled to kill one of them. Assisting his decision were the pair of [Exalted Angel](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel)s in his hand just begging for a sixth mana.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyok03/a964.jpg)
+![](https://i.ormos.uk/2a/d0/2ad0b74567cc26c9beab32b532482b8fa54b3281ce09871754db425009039a50.jpg)
 
 The cycled [Starstorm](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm) served it up, and Hayashi failed to find land number five. Two Biddings mocked him from his hand. Nagaoka played one Angel, then a second. Finally, Hayashi pulled a land, and slammed down the Bidding. He got back two Sharpshooters, a Warchief and two Prospectors. He agonized over the math, but couldn't assassinate both Angels. He shot one down and gave it back, burning for two thanks to the sacrificed Prospectors.
 

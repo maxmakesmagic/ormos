@@ -53,7 +53,7 @@ render_recovery:
 ---
 In the waning days of 7th Edition Standard, Tsuyoshi Fujita of Japan caught the Magic community's attention with his Goblin Bidding deck at Grand Prix: Bangkok, a deck previously played at European Championships by Wolfgang Eder. What made his deck different from previous builds was the inclusion of [Goblin Matron](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Matron), a long overlooked card from 7th Edition. 
 
-![Goblin Recruiter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Recruiter)
+![Goblin Recruiter](https://i.ormos.uk/b7/87/b7873004a9082925dce0236757c80eb29f93c1e84118850c46f3d41036b7217b.jpg)
 
 A new Extended Japanese goblin deck was the talk of the World Championships this weekend. It not only featured the Matron but the [Goblin Recruiter](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Recruiter) and the [Goblin Ringleader](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ringleader). It was honed by the Fireball Pro team led by Tsuyoshi Ikeda. People may have been expecting goblins but they weren't expecting THESE goblins.
 

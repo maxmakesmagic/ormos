@@ -50,7 +50,7 @@ Luis Scott-Vargas is in his second Nationals Top 8 in a row, representing his te
 
 Quickly jumping out to a lead on mana Bennett made two [Birds of Paradise](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) before playing a [Loxodon Hierarch](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch). Scott-Vargas, in contrast, simply made three land drops before finding a [Wall of Roots](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) just in time to start blocking the 4/4 Elephant. A second Hierarch, however, earned a [Rune Snag](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag) from Scott-Vargas, placing a -0/-1 counter on his Wall. Bennett missed the fact that his original 4/4 pachyderm would be lethal for the 0/4 and declined to attack. When he noticed the play on his opponent's turn, he chastised himself, but it was too late as LSV had already played a second Wall, this one a 0/5. Bennett matched the play on his turn with a Wall of his own.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/SF2_Bennett_Scott-Vargas.jpg)*Newcomer Michael Bennett and returning U.S. National Team member Luis Scott-Vargas battle for a chance at the Finals.*
+![](https://i.ormos.uk/e0/7c/e07c45a1781437128c153fa8e0d5bf18f0ffaea03f164f800ee9becce38913ca.jpg)*Newcomer Michael Bennett and returning U.S. National Team member Luis Scott-Vargas battle for a chance at the Finals.*
 
 LSV considered his options, then made a [Crovax, Ascendant Hero](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crovax%2C+Ascendant+Hero). Bennett, who's Hierarch was now a 5/5 thanks to Crovax, attacked. LSV blocked with his legend, stacked damage, then paid a life to return the 4/4 (and leave Hierarch similarly sized). With damage on the stack Bennett attempted a [Chord of Calling](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) for two, which received tacit approval from Scott-Vargas. [Saffi Eriksdotter](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter) was the tutor target, and Bennett used her to target his Hierarch, returning it to play. Luis simply replayed his Crovax.
 
@@ -68,7 +68,7 @@ Luis Scott-Vargas 1, Michael Bennett 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/SF2_Bennett.jpg)*Bennett goes into the tank.*
+![](https://i.ormos.uk/e5/ce/e5cef2c7b42c1db219cfbd869223ee0e52170cd0f897347346d0bb79dfcc2433.jpg)*Bennett goes into the tank.*
 
 Bennett made a solid turn-two play in [Dark Confidant](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) to start the second game, but Scott-Vargas had a trump in [Spell Snare](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare). When Bennett tried for a [Glittering Wish](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glittering+Wish) a few turns later, Luis showed he had the second copy of the spell as well. A turn-three Hierarch met a [Rune Snag](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag), and things weren't starting off very well for Mike Bennett. The only nonland card he had managed to resolve was the [Wall of Roots](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) which allowed him to attempt the turn-three Hierarch. Scott-Vargas made a morph which attacked the following turn into Bennett's now 0/3 Wall. Bennett shrugged and blocked, but Scott-Vargas showed he wasn't bluffing post-combat with a [Serrated Arrows](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serrated+Arrows).
 
@@ -94,7 +94,7 @@ Luis Scott-Vargas 2, Michael Bennett 1
 
 ### Game 4
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/SF2_Scott-Vargas.jpg)*Luis Scott-Vargas chuckles his way to the top.*
+![](https://i.ormos.uk/1a/12/1a12fe8510b16c44a1051faa0f5c7fd09884ce4f25091e6f0c550f5f96827555.jpg)*Luis Scott-Vargas chuckles his way to the top.*
 
 Bennett started the game off with a mulligan, but revealed an all-land hand at six. He sent that back and, from five, opted for a four-card hand. Things were just not looking good on Bennett's end for what looked to be shaping up to be the final game of the match. Looking at a hand of no lands, Bennett cashed in his four cards for three cards.
 

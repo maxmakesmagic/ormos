@@ -381,7 +381,7 @@ render_recovery:
   - Swamp
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/draft1_table1.jpg">&#10;      <i>左から森、Karsten、鍛冶、Ruel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b0/a6/b0a6075b465f810bbd74f48aca100a5ce3caac3c3662ebfc0f4cdeaa541d09ba.jpg">&#10;      <i>左から森、Karsten、鍛冶、Ruel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 「できることなら青黒をやりたい」
 

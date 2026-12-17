@@ -353,7 +353,7 @@ I’ve got a lot of e-mails asking about our draft strategy for this tournament.
 
 With slightly over 200 teams in attendance, GP Bochum in Germany was the only other Team GP this year and it took place on the same weekend. Perhaps the biggest news of this tournament was that Phoenix Foundation did not win. In fact, they were unfortunate enough to lose their last three matches and miss out on day 2 altogether. Although I cannot be sure, it seems like that this is the first time Phoenix Foundation had to sit out day 2 in a team event.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpboc04/susps.jpg"><br><i>The Unusual Suspects</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e2/db/e2db7258cae2450a7fb6490910f9508f2d0f955178df3ffb181164f4a606ec69.jpg"><br><i>The Unusual Suspects</i></td></tr></tbody></table>
 
 There were plenty of other high profile teams in day 2 however. In Bochum they played one more round (as they had more players) and even so no team with two losses had a shot at top 4. The only German team to make it to the single elimination rounds was The Unusual Suspects, featuring Dirk Heim, David Brucker and Reinhard Blech.
 

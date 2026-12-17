@@ -137,7 +137,7 @@ render_recovery:
   - Quicksilver Behemoth
   occurrences: 114
 ---
-![](http://www.wizards.com/sideboard/images/gpboc04/dr5_1.jpg) The beginning of this round was quite hectic. Schietkoe and Team Burkas went for the ID on table 1, securing the top 4 for both of them. This reporter was originally assigned to table 2, where the German team The Unusual Suspects was paired against the French team NPC all Stars. They were discussing a draw for a while.
+![](https://i.ormos.uk/a0/75/a0758611e098170572e4c30c7a385660365580ab0b54dc7036831ebfb27ae3e5.jpg) The beginning of this round was quite hectic. Schietkoe and Team Burkas went for the ID on table 1, securing the top 4 for both of them. This reporter was originally assigned to table 2, where the German team The Unusual Suspects was paired against the French team NPC all Stars. They were discussing a draw for a while.
 
 The top of the standings at the beginning of this round was as follows:
 
@@ -192,7 +192,7 @@ Booster 16 was deep. Daniel took Fireball and Andre picked Leonin Shikari. Both 
 
 Andre first picked Vulshok Morningstar out of his booster, leaving Pteron Ghost for Ruud, Wand of the Elements for Bram and Barbed Lightning for Didier in the booster. The only playables left for HaJo and Daniel to pick were three green cards. HaJo picked Tangle Spider and Tel-Jihad Wolf for himself and let Daniel hate Tanglewalker.
 
-![](http://www.wizards.com/sideboard/images/gpboc04/dr5_2.jpg)
+![](https://i.ormos.uk/88/5b/885be509cb378b75f120cfd44092be6294fdb6577c9e2f943d9cf5661c70f2ee.jpg)
 
 The last booster of this draft was opened by Ruud. Toernooicentrum was presented with Test of Faith, Razor Golem, Vulshok Morningstar and Quicksilver Behemoth as good cards. Ruud selected Test of Faith over the Golem and the Morningstar went to Didier. Bram felt that he needed Whispersilk Cloak for his Nim deck more than any of the 'convential good picks' and chose the equipment for his deck, leaving some good cards for $MIR.
 

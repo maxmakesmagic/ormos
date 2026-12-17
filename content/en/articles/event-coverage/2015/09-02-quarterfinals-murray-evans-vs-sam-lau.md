@@ -46,13 +46,13 @@ render_recovery: []
 ---
 *By Del Laugel*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/QFEvansLau.jpg)
+![](https://i.ormos.uk/f5/f3/f5f33a0fb60c438dffcb858c4becd7218c7f805f546b486fc21a0b7584c9d240.jpg)
 
 You could tell that this match didn't include any of the Pro Tour regulars in the Top 8 just from watching the pre-game shuffling. This is the 13 year old Murray Evans's first top-level tournament success (although he has done reasonably well at the JSS), and Sam Lau doesn't have Pro Tour experience. Unlike the more experienced players' rigorous shuffling of their opponents' decks, this match started out with a much more laid-back tone.
 
 Murray Evans was playing one of the two Stompy decks in the field yesterday (the other was Ryan Fuller's, and he also made the Top 8). Stompy seemed to be a good call considering the large number of monoblue decks being played. Sam Lau was playing one of those accelerated blue decks, with Masticores and Grim Monoliths to get them out faster. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/QFEvans.jpg)
+![](https://i.ormos.uk/9f/a6/9fa62410e3dbc917237058bd7e8d5e33589e470e4636729bd9e5e8f7012be53e.jpg)
 
 Murray Evans won the die roll and went first. He had a slow start, playing Treetop Villages on his first two turns (He's playing four Treetop Villages, compared to Ryan Fuller's two.) He also had a Pouncing Jaguar, but Lau got the start he was hoping for: second turn Grim Monolith, third turn Masticore. Evans got in six points of damage with small creatures and Rancor before Lau cleared the board by stealing a Rancored Pouncing Jaguar with Treachery and the shooting the rest of Evans's critters with Masticore. Evans got out a Tangle Wire, but Lau had enough permanents in play that he could still attack the next turn with Masticore . . . and then he played a Rishadan Port. For Murray, the overall effect was similar to playing Armageddon after his opponent had played an Ernham Djinn. Not good. Lau got in enough damage before Evans recovered that his Faerie Conclave could finish the game. Evans was a bit flustered by the end of this game -- he played Rancor on a just-summoned River Boa and then tried to attack with it on his last turn.
 
@@ -60,7 +60,7 @@ Lau 1, Evans 0
 
 Between games, the players made small talk about their activities of the previous evening. Evans had played five games against a copy of Lau's deck, winning three of them. Lau took the night off and went to see the Canada Day fireworks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/QFLauEvans.jpg)
+![](https://i.ormos.uk/8c/0b/8c0bae17c54528c0f8b54afa01a7ae2c069c48a6b628d70678a7104dc334bf96.jpg)
 
 Evans went first in the second game, and put Lau on the defensive. Lau played Hibernation on Evans's fourth turn in response to a Rancor, but Evans's Gaea's Cradle let him replay both his creatures that turn. Lau looked like he might be able to get back into the game when he played a sixth-turn Masticore, leaving two islands untapped. Evans played Rancor on his Wild Dogs. Lau though for a few minutes before letting that resolve. He was at 9 life, facing two Wild Dogs and an Elvish Lyrist. He had to let the Rancor resolve so he wouldn't lose if Evans had a Giant Growth. Evans attacked with everything. Lau blocked the Wild Dogs without Rancor and asked if Evans had any effects. Evans played Giant Growth on his Rancored Wild Dogs! Lau thought long and hard, and then spent his last two mana to shoot the Dogs in response, knowing that Evans only had two copies of Giant Growth in his deck. Unfortunately for Lau, that Giant Growth was in Evans's hand, and the match was tied up at one game apiece.
 
@@ -70,7 +70,7 @@ The third game was really short. Evans mulliganed to six cards, but Lau didn't p
 
 Lau 1 Evans 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/QFSam.jpg)
+![](https://i.ormos.uk/f7/3c/f73c24f905a75e02096e91190c8910a2368fa1f3bb2f4d63419c9de83417279f.jpg)
 
 In the fourth game, Evans kept a one-land hand that would have been devastating if he were going first: it included a couple Elves, Wild Dogs, Hidden Gibbons, and Rancor. Unfortunately, he was going second. On his first three turns, Lau played Faerie Conclave, Powder Keg, and a Rishadan Port. By Evans's main phase on his fourth turn, he only had a tapped forest in play, and he'd taken one hit from his own Wild Dogs. Lau drew a second Port, and locked up the game while his Faerie Conclave served every turn. At 6 life, Evans conceded when Palinchron hit the table. He had only a forest and an inactive Hidden Gibbons in play.
 

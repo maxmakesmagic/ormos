@@ -97,7 +97,7 @@ There will be no Saturday registration for this event.
 Many Grand Prix offer additional services to participants, such as Sleep-In Specials and VIP packages. Sleep-In Specials allow players with byes to skip the player meeting on Saturday and arrive shortly before their first round begins. VIP packages provide various perks such as complimentary bottled water, special seating, and exclusive artist signings. Details of these services vary from event to event; please check the organizer's site for specifics.
 
   
-![](http://wizards.com//mtg/images/daily/events/promo/batterskull.jpg)
+![](https://i.ormos.uk/fc/56/fc56e675557ef92063e8a461daf557e6f3a3d37fbcfde13eb0f38c6849cd8ccb.jpg)
 
 [ChannelFireball.com](http://www.channelfireball.com/) and Cascade Games are proud to present Grand Prix Phoenix! 
 
@@ -109,7 +109,7 @@ Located in the heart of the Arizona State Capital, the Phoenix Convention Center
 
 Never experienced a Grand Prix? No problem! There will be a free instructional seminar Friday afternoon with Team ChannelFireball members to prepare you for the main event. Team members will also be taking part in the Foiled Again Bounty Event on Friday to help you hone your skills. All this and more will make Phoenix the perfect event to experience your first Grand Prix! 
 
-<table><tbody><tr><td><img src="http://staging.wizards.com/mtg/images/daily/events/gp_logo.jpg"></td><td></td><td>Follow live streaming video coverage of Grand Prix Phoenix at on <a href="http://www.twitch.tv/channelfireball">Twitch.tv</a>, <a href="https://web.archive.org/web/20140116000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a>, and <a href="http://www.channelfireball.com/">ChannelFireball.com</a> with Pro Tour Hall of Famer Luis Scott-Vargas and Matt Sperling. The live stream will begin at approximately 12:30 p.m. local time / 3:30 p.m. ET / 7:30 p.m. GMT.</td><td><a href="http://www.twitch.tv/channelfireball"><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></a></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/01/39/01390cbc0a895cb35d74157deadb47fc6a020897ee828ddf9466c1b146c90722.jpg"></td><td></td><td>Follow live streaming video coverage of Grand Prix Phoenix at on <a href="http://www.twitch.tv/channelfireball">Twitch.tv</a>, <a href="https://web.archive.org/web/20140116000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a>, and <a href="http://www.channelfireball.com/">ChannelFireball.com</a> with Pro Tour Hall of Famer Luis Scott-Vargas and Matt Sperling. The live stream will begin at approximately 12:30 p.m. local time / 3:30 p.m. ET / 7:30 p.m. GMT.</td><td><a href="http://www.twitch.tv/channelfireball"><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></a></td></tr></tbody></table>
 
   
 
@@ -119,7 +119,7 @@ Never experienced a Grand Prix? No problem! There will be a free instructional s
 
 * * *
 
-![](http://wizards.com//mtg/images/daily/events/gpphx14/playmat_phx14.jpg)  
+![](https://i.ormos.uk/7c/f5/7cf56dd72b126c231d2fc4ec317eb5481134ab7c1c9046f967dabb8fddd5442b.jpg)  
 
 * * *
 
@@ -200,7 +200,7 @@ Other Grand Prix Phoenix Trials will be run at WPN locations in the weeks leadin
 
 Find a Trial Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Byes earned through Planeswalker Points are calculated using the Planeswalker Point totals from all reported events as of the Wednesday immediately before the Grand Prix. (For Grand Prix Phoenix, the cutoff date will be April 2nd.) Points earned in tournaments held at the Grand Prix event site do not count toward earned byes at that Grand Prix. Byes will be given to players in the Grand Prix based on the following criteria: 
 

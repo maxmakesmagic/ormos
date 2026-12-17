@@ -496,7 +496,7 @@ Dominguesは続くターン、《起源》を使わずにマナを温存し、�
 
 **津村 –0 Domingues –1** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r18_domi.jpg">&#10;      <i>Domingues</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/f2/39/f2397532bc49fc9d360d22068bed2a00bb083979ade7f087bcdf5f813f67ae3b.jpg">&#10;      <i>Domingues</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 

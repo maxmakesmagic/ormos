@@ -57,7 +57,7 @@ render_recovery: []
 
 これがどれだけ試合に影響を及ぼすか解らないが、これから PT NY の決勝戦が開始される。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a762.jpg)
+![](https://i.ormos.uk/62/b8/62b849fb8adb26c1dab2b2cc6d858f7bbb3b4a0808ab89a9cdecd06de7a7c9e3.jpg)
 
 ### Game 1
 
@@ -86,7 +86,7 @@ Dirk の事故により 1 本取った Gabriel は、なんとここにきてダ
 
 Dirk 1 - 1 Gabriel
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a756.jpg)
+![](https://i.ormos.uk/61/42/61426f88d10c5362a0b196e8b7741a297c7e2116c6e27244f72fc43ee1a3f496.jpg)
 
 ### Game 3
 

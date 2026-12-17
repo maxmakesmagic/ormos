@@ -89,7 +89,7 @@ Still needing more options Levy flashed back the second [Deep Analysis](https://
 
 Cunningham 1-0 Levy
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a951.jpg)
+![](https://i.ormos.uk/0a/f1/0af13b429d51d1467b81386376a89d31a96eac58f9b5f5bc9f40c1cc2ec7b704.jpg)
 
 Cunningham had another zippy start as [Filthy Cur](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filthy+Cur) came in on turn 2. A [Peek](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peek) revealed the curve was there and sure enough Cunningham dropped [Gravegouger](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravegouger) and then Wererat.
 
@@ -111,7 +111,7 @@ Cunningham 1-1 Levy
 
 Cunningham repeated game 2 with a turn 2 [Filthy Cur](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filthy+Cur). He followed it with a threatening looking [Ember Beast](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a950.jpg)
+![](https://i.ormos.uk/98/76/98761ee1b56d110c26e66308ed7d543ca45ef65a347c24e7a0cc8372b5760600.jpg)
 
 Levy couldn't remove the Cur directly and had to look to a [Skywing Aven](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven) to block it. Cunningham had a back up creature in the form of a Wererat to ensure the [Ember Beast](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast) would keep coming. Then a [Cabal Torturer](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Torturer) appeared after it to neutralise Levy's [Skywing Aven](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven).
 

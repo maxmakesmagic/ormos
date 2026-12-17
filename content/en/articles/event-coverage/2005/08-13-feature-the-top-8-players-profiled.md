@@ -44,7 +44,7 @@ archive_source:
   sha256: 00dd5060a61dc4f1b58f35af01ab3d52f76fa570a30f9c24f0dbb7b1d755ffb0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/t8_reeves.jpg)*Neil Reeves* 
+![](https://i.ormos.uk/e8/c7/e8c73d384243cefcade74651d590be6bf65a1ef7b16f442d5306c7ebccb8ef59.jpg)*Neil Reeves* 
 
 ### Neil Reeves
 
@@ -74,7 +74,7 @@ render_recovery: []
 **What would being a member of the U.S. National team mean to you?**  
  Sense of accomplishment and a little pride.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/t8_patnik.jpg)*Michael Patnik* 
+![](https://i.ormos.uk/6d/15/6d157c7afcd42011e8fc22c3e4cca1eefc24412f9247b275867cd1fd7828d9e8.jpg)*Michael Patnik* 
 
 ### Michael Patnik
 
@@ -104,7 +104,7 @@ render_recovery: []
 **What would being a member of the U.S. National team mean to you?**  
  It'd mean a lot. I've been qualified for different Pro Tours on and off for five years, but I've never made money. It'd make me try harder to prepare than usual because of the National team.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/t8_derosa.jpg)*Antonino De Rosa* 
+![](https://i.ormos.uk/b2/bc/b2bc99b2c6844fb321547e7fd61f93387fe9e25bd93d9fb27e35ff9d91cc5067.jpg)*Antonino De Rosa* 
 
 ### Antonino De Rosa
 
@@ -134,7 +134,7 @@ render_recovery: []
 **What would being a member of the U.S. National team mean to you?**  
  Soooooooooo much honor.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/t8_lieberman.jpg)*Alex Lieberman* 
+![](https://i.ormos.uk/df/c3/dfc3df2ef5a3bae36fc2992ca8aa35820ce881351e101c9799898c8d666c37fc.jpg)*Alex Lieberman* 
 
 ### Alex Lieberman
 
@@ -194,7 +194,7 @@ render_recovery: []
 **What would being a member of the U.S. National team mean to you?**  
  Respect, and a chance to win at Worlds.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/t8_goodman.jpg)*Kyle Goodman* 
+![](https://i.ormos.uk/a7/2e/a72ed711a600c87529d23cc943c349562582ca59916e699e015237192b3b9df5.jpg)*Kyle Goodman* 
 
 ### Kyle Goodman
 
@@ -224,7 +224,7 @@ render_recovery: []
 **What would being a member of the U.S. National team mean to you?**  
  It would be AWESOME!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/t8_manning.jpg)*Chris Manning* 
+![](https://i.ormos.uk/c7/a6/c7a6078a294bf444ce6932f58398a1e04ee7cf78bbaeb321281add360a67a482.jpg)*Chris Manning* 
 
 ### Chris Manning
 
@@ -254,7 +254,7 @@ render_recovery: []
 **What would being a member of the U.S. National team mean to you?**  
  It would be an honor, something I've only dreamt about.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/t8_ravitz.jpg)*Josh Ravitz* 
+![](https://i.ormos.uk/c1/d7/c1d7eba53b15e18dfcbaa554edb9a38bb3ca90d9634eeda7963e5f8f220361a6.jpg)*Josh Ravitz* 
 
 ### Josh Ravitz
 

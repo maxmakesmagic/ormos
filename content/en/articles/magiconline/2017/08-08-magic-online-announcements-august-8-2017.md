@@ -128,7 +128,7 @@ The August MOPR period runs from July 26 to August 30. On August 31, the [MOPR c
 
 Event and Store Promo
 
-![](https://media.magic.wizards.com/images/hero/Fatal_Push_Promo.png)
+![](https://i.ormos.uk/6c/37/6c370134a2095b2a827582576c3def7217881f8b02e6ab2c8f5f18b193173934.png)
 
 [Fatal Push](https://web.archive.org/web/20170808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push)
 

@@ -98,7 +98,7 @@ The next pack, though, was the one that made both of our jaws drop. After an una
 
 The picks refused to get worse, though, and the next four picks saw an [Arctic Nishoba](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arctic+Nishoba) (over a second [Juniper Order Ranger](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juniper+Order+Ranger)), a [Snow-Covered Island](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Island) (to help his splash for Faerie), a [Ronom Hulk](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronom+Hulk), and an *eighth pick* [Diamond Faerie](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diamond+Faerie).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/braymore.jpg)*It's always the second Wrath that gets ya.*
+![](https://i.ormos.uk/77/ce/77ce72766348954b68d9c9ac74d916fee79d7a333064d7f9465f2a181e99fe01.jpg)*It's always the second Wrath that gets ya.*
 
 Braymore was understandably enthused after the draft and considered the deck to be very strong.
 
@@ -150,7 +150,7 @@ Guillaume Daoust defeated Doug Potter 2-1
 
 ## Saturday, August 5: 12:48 p.m. - Round 8: Rich Hoaen vs. Brandon Brager
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/r8_brager.jpg)*The youthful Brandon Brager.*
+![](https://i.ormos.uk/92/b4/92b47ef89dbbbcad43e9590204361c5c99e2e2fa3a6560cfad2384a65b42445b.jpg)*The youthful Brandon Brager.*
 
 Rich Hoaen picked up his third loss last round, meaning his back is now firmly against a wall. One more loss and he'll be dropping from the tournament, before taking his frustrations out on hapless victims on Magic Online. Across from his is 17-year-old Brandon Brager, another Toronto player who managed to qualify for Nats via rating. Brager's *Coldsnap* deck is green and black, with a decent helping of moo cows (Aurochs), and some minor acceleration plus [Grim Harvest](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Harvest) recursion. Hoaen's deck is blue-black-red snow, the favored archetype among most of the pros, provided people don't gobble up your snow lands.
 
@@ -160,7 +160,7 @@ To give you an idea of the pace of play in that one, it ended in under 7 minutes
 
 Hoaen 1 - Brager 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/r8_hoaen.jpg)*Hoaen's win keeps him alive.*
+![](https://i.ormos.uk/60/1a/601aee4dcd460b059f0b9ffbce4a228bba3a82861b86a6edd2120afa131cf3f0.jpg)*Hoaen's win keeps him alive.*
 
 Brager opened the action in game 2 with a second turn [Into the North](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+North), and third turn [Sound the Call](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sound+the+Call), which died immediately to [Surging Flame](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Flame). Hoaen cast [Frost Raptor](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Raptor) and [Zombie Musher](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Musher) to give himself some board presence, while Brager put a [Disciple of Tevesh Szat](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Tevesh+Szat) on the board and cast his second [Sound the Call](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sound+the+Call). Hoaen made sure the Disciple would not be a problem by freezing it solid. Brager failed to have any other notable action, clearly drawing the bad half of his deck, and died very quickly. The win keeps Hoaen in the tournament with four rounds left to play.
 
@@ -170,7 +170,7 @@ Hoaen 2 - Brager 0
 
 ## Saturday, August 5: 1:51 p.m. - Round 9: Nathon Braymore vs. Benjamin Page
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/page.jpg)*Nick Page*
+![](https://i.ormos.uk/1f/1f/1f1f5333ae9bc70116382fc6415af890502077aa718dfbd15299f83bb2e58f59.jpg)*Nick Page*
 
 As the draft portion of the event winds down, we find ourselves following Nathon Braymore on his quest for the perfect 9-0 record. His opponent, Benjamin Page, hailing from Moncton, has a 6-2 record and is hoping to win out to make the cut. He has his work cut out for him, though, as Nathon's deck bears a number of bomb cards, the highlights of which are *two* [Sunscour](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscour)s. We'll see how the match unfolds…
 
@@ -182,7 +182,7 @@ Braymore 1 - Page 0
 
 Both players kept quickly and their starts were identical-forest, [Boreal Druid](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Druid). Page maintained his Boreal theme with a Centaur of the same type, while Braymore established his early game survival plan with a [Kjeldoran Outrider](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Outrider). With an untap, the soldier was capable of holding off the [Bull Aurochs](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bull+Aurochs) Ben played on the following turn, and with only [Forest](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s in play, there was little he could do to break through.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/braymore2.jpg)*Braymore locks up his second Nats Top 8*
+![](https://i.ormos.uk/c6/c7/c6c7006876228d214ae65dcb519c47a4ca345104c6139d95bbdf7bf1850979ea.jpg)*Braymore locks up his second Nats Top 8*
 
 A [Juniper Order Ranger](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juniper+Order+Ranger) came down on the next turn for Nathon and the game looked worse and worse for the Moncton denizen. [Boreal Griffin](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Griffin) and [Aurochs Herd](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aurochs+Herd) came down, fetching another Herd, who joined his friend. All Page could do was draw land and sigh as he brought out his box of counters that would only fortify his opponent's creatures. The fatties continued to pour out and the Ranger continued to grow.
 
@@ -202,7 +202,7 @@ These two players have met before at Canadian Nationals. They were both defeated
 
 Guillaume decided to play first, but unfortunately he didn't get to much playing. Hoaen had a land-destruction-heavy draw, playing [Eye of Nowhere](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere), [Stone Rain](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain), [Stone Rain](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain), [Demolish](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demolish), and [Demolish](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demolish). Daoust also had mana denial in his deck, but it was little more expensive and came in enchantment form ([Annex](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annex), [Dream Leash](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Leash), and [Confiscate](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscate)). He never got a chance to play any of these cards because by turn six, Daoust had no permanents and a [Firemane Angel](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemane+Angel) in his graveyard keeping his lands company.
 
-![Wildfire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wildfire)
+![Wildfire](https://i.ormos.uk/3b/66/3b66b0ace65f13b799af6b277178ffbbe3a4035cb53f5466e742313c5208b3a7.jpg)
 
 One hit from a 10/10 [Magnivore](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) and one draw step later, Guillaume conceded.
 
@@ -220,7 +220,7 @@ Richard Hoaen 2 - Guillaume Daoust 0
 
 ## Saturday, August 5: 3:37 p.m. - Round 11: Duncan McGregor vs. Nick Page
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/r11mcgregor.jpg)*Duncan McGregor*
+![](https://i.ormos.uk/ed/ce/edce97e451904219f8d2cd605790889acd5ba11523cd54148e9bf9b2afc9098e.jpg)*Duncan McGregor*
 
 Nick Page is a 26-year-old customer support representative from Waterloo, Ontario, who just happened to be the lucky recipient of the last ratings invitation to Canadian Nationals. He also collaborated for this event with the man sitting across from him this round, fellow Waterloo resident and last year's 9th place finisher, Duncan McGregor. The deck matchup for this battle pits McGregor's Ghost Husk deck against Page's [Magnivore](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore).
 
@@ -228,7 +228,7 @@ McGregor opened the game with [Dark Confidant](https://web.archive.org/web/20060
 
 McGregor 1 - Page 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/r11page.jpg)*Nick Page*
+![](https://i.ormos.uk/c8/88/c88865a943723b5cedb74909d3fc0ac8f96ffffe963a7d1090b55549dc7ce778.jpg)*Nick Page*
 
 Both players kept their opening hands for game 2. McGregor's second turn [Castigate](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate) hit a [Spell Snare](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare), but Duncan followed that a turn later with [Paladin en-Vec](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paladin+en-Vec), while Page did strangely nothing. Page missed his land drop on turn 5, countering [Umezawa's Jitte](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) from Duncan with another [Spell Snare](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare). Turn 6 brought another mana whiff, but [Goblin Flectomancer](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Flectomancer) showed up in his funny hat, looking to party. McGregor's fresh [Nantuko Husk](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) died to [Volcanic Hammer](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer), and the subsequent Prmise of Bunrei tokens disappeared too via [Pyroclasm](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), while the Paladin continued to plink away at Page. [Dark Confidant](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) gave McGregor a source of heavy card advantage, and managed to deliver a [Mortify](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify) off the top exactly on time, killing a [Meloku the Clouded Mirror](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror), while the attack left Page at 6. Page found himself unable to find an answer in his next card and was forced to pack it up. The win assures McGregor of avoiding last year's fate, and means you'll see his name in at least a quarterfinal matchup tomorrow.
 
@@ -238,7 +238,7 @@ McGregor 2 - Page 0
 
 ## Saturday, August 5: 3:51 p.m. - Bytown Flavo(u)r
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/mall.jpg)*Part of the sprawling Parliament mall. Look, castles!*
+![](https://i.ormos.uk/da/6e/da6ed4128c704402d51e04ff36606cab7ab42d680cdf0908bf21f0b57703622f.jpg)*Part of the sprawling Parliament mall. Look, castles!*
 
 If you don't count Toronto (and who would?), Ottawa is the best national capital in all of Canada. Nicknamed "Bytown" because of its proximity to a town, Ottawa is quite a city. Home to a whole host of buildings with the word "National" in the title, including the National Gallery of Canada, the National Arts Centre, the National Archives, and the National Taco Bell. It just makes sense that the Canadian National Championships for Magic are held here, in the aptly titled Ottawa Congress Centre. Located alongside the scenic Rideau Centre Plaza in the heart of downtown Ottawa, the Congress Centre is only walking distance from a number of the city's major attractions.
 
@@ -246,7 +246,7 @@ While Canada is mostly known for hewers and canoers, you won't find too many ax-
 
 At Grand Prix - Toronto, Scott Larabee told me that Ottawa played host to the best Canadian Nationals ever. Why was it the best? It may or may not have had something to do with the Byward Market, located only a block away from the Congress Centre. The Market, as it called by local abbreviators, is, shockingly, an open market where food lovers can purchase fresh berries, fresh fish, and some seriously fresh beets. You may also be able to pick up some fat beets, but I haven't been able to verify that. Once the sun goes down, the Market is buzzing with ax-wielding portagers and party-goers in equal measure, since it's also the home of most of the city's hot night spots, including the intergalactically famous Zaphod Beeblebrox Nite Club.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/canal.jpg)*And rivers!*
+![](https://i.ormos.uk/39/c7/39c72d78832a83be2e134bf93aa5e7a679513a98d8e4f6e5f037ab9276a80385.jpg)*And rivers!*
 
 Abutting the Market is the borderline-naughty Sussex Drive. If you continue down Sussex, you'll find the U.S. Embassy (if you have trouble finding it, just look for the building with a moat), followed a little further down by the aforementioned National Gallery. Home to the works of some of Canada's most famous artists like my personal favourite, Lawren Harris, the gallery is impossible to miss because of the 30-foot high metal spider sculpture right outside the building. I'm not sure if this particular spider can block flyers, but it *is* covered with pigeon "leavings." Continue down Sussex and you'll eventually bump into the Prime Minister's castle. At least, I'm pretty sure it's a castle. I'll get Goodman to fact-check that.
 
@@ -258,7 +258,7 @@ In summary, Ottawa is pretty happenin' place and I wouldn't cut the "g" off that
 
 ## Saturday, August 5: 7:24 p.m. - Round 12: Jeffrey Szelzki vs. Guillaume Cardin
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/szlezki.jpg)*Jeffrey Szelzki*
+![](https://i.ormos.uk/7e/ba/7eba9fdd4d454b539e13485ed1bbdcf7267e7c359ee4e4f55cf808bf420d3884.jpg)*Jeffrey Szelzki*
 
 Jeffrey Szelzki and Guillaume Cardin are on the bubble in this match-the loser gets to sleep in tomorrow and the winner gets to play for an invite to Paris and the glory of national championship. Guillaume is trying to repeat his performance three years ago of grinding in to the Top 8, and he's already done the first half by grinding in today. Szelzki, on the other hand, is looking for his first trip to the elimination rounds in a major event, and he's only one match away.
 
@@ -270,7 +270,7 @@ The progression of this match could best be described as "uneventful", as it rev
 
 Guillaume played his ninth land after working the top end step and it looked like he was ready to finish this off. [Heartbeat of Spring](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring) entered play to a dejected sigh and a "yup" from Jeff. [Early Harvest](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) floating nine resolved, Muddle transmuted to get [Weird Harvest](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weird+Harvest), [Weird Harvest](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weird+Harvest) was cast for six fetching two [Drift of Phantasms](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drift+of+Phantasms), a [Maga, Traitor to Mortals](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maga%2C+Traitor+to+Mortals), and three [Sakura-Tribe Elder](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)s, and at this point it was all but over. Two Elders fetched a [Mountain](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) and a [Swamp](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), massive amounts of mana were added to Cardin's pool, and [Remand](https://web.archive.org/web/20060806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)s weren't enough to stop a Maga for about a million points of damage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/cardin.jpg)*Cardin in action!*
+![](https://i.ormos.uk/37/e1/37e1e41d2ce20a97b62345ca51323d39c1e30142322d16eb2b2a84a6811dda62.jpg)*Cardin in action!*
 
 Guillaume Cardin leads the match 1-0.
 

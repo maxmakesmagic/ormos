@@ -317,7 +317,7 @@ render_recovery:
   - Skullclamp
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/jpnat04/fm17_1.jpg)
+![](https://i.ormos.uk/61/d2/61d25d057b2054dc4557538bead0d609e97eaa0b8b705550edae768cec72b516.jpg)
 
 Hiroshima's Kenji Tsuruma has managed to qualify for the Pro Tour not once, but five times before the age of 18. But he's never made it past day 1 at that stage. At 8-3, he needs to win to stay alive in the tournament. His opponent, Osaka local Teruya Kakumae, has had few major Magic accomplishments of late, but he'd like to change that. Both players are 17 and have yet to graduate high school. Tsuruma brought the much-loved and much-maligned Ravager Affinity to play while Kakumae has a Big Red deck similar to that of Masahiro Kuroda's at PT Osaka.
 
@@ -329,7 +329,7 @@ Kakumae's Blinkmoth Nexus kept the offensive up, but it was a half-hearted effor
 
 Kenji Tsuruma 1 - Teruya Kakumae - 0
 
-![](http://www.wizards.com/sideboard/images/jpnat04/fm17_2.jpg)
+![](https://i.ormos.uk/6d/d0/6dd09d801b9408fe8ad386667e9c98e41e7e210d1ed667204ee0aacc37de4081.jpg)
 
 Kakumae started off with a mulligan, then played a Blinkmoth Nexus. Tsuruma dropped a Great Furnace, a pair of Welding Jars, and a Chromatic Sphere. Kakumae untapped and Detonated the Great Furnace. Tsuruma declined to save the land with a Welding Jar. He untapped and played a Vault of Whispers. On his fourth turn, Kakumae played a Solemn Simulacrum, fetching another Mountain. Tsuruma dropped a Myr Enforcer, but kept it home over the next few turns. He didn't want Kakumae drawing any more cards. Tsuruma built up his potential offense with a Somber Hoverguard, and then made a pair of Arcbound Ravagers. Kakumae was sitting pretty on defense, and was waiting to draw a Furnace Dragon. But none made it in time as Tsuruma played not one but two Disciples of the Vault and launched a lethal attack. 
 

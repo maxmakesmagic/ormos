@@ -44,7 +44,7 @@ archive_source:
   sha256: f3b3b050710bb63c15bb0285fc1d0eade5b3ab6b4e2ba5089cbf14e20d925753
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fm6_1.jpg)
+![](https://i.ormos.uk/27/6e/276e352e199b509844e1bc2912a76ea0f233949090bbe33a74d4819654fd78d0.jpg)
 
 Antoine Ruel is one of the few pro's who made the trip down to Rimini today. His opponent, Enrico Nai, finished 6th in this year's Italian nationals. Nai is running Affinity while Ruel has a [Tooth and Nail](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) deck splashing one plain to cast Abunas.
 
@@ -72,7 +72,7 @@ Nai 1-1 Ruel
 
 Nai sent his no land hand back without too much deliberation. His second hand wasn't too exciting for Affinity - only an [Atog](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog) on the second turn. Ruel smashed a [Great Furnace](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace) with a Tel-Jihad Justice and Nai stalled badly, stuck with only a [Blinkmoth Nexus](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus). To make it worse Ruel fetched the Justice back. It smashed up a Worker.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fm6_2.jpg)
+![](https://i.ormos.uk/c3/42/c342093c51cd3dac6f2eb0c297fbee49f1e19732669cd28209b797126a5c371c.jpg)
 
 This time Ruel had all the answers. Nai found a second land and tried to mount an offence with the Nexus. Ruel shot that down with an Oxidise and blew up the Furnace with a Justice.
 

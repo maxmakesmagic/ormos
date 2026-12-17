@@ -105,8 +105,8 @@ There are as many knock-down, drag-out fights with as many iron-hard adherents a
 
 The combatants:
 
-![](http://wizards.com//mtg/images/daily/td/td50_cross1.jpg)  
-![](http://wizards.com//mtg/images/daily/td/td50_cardsWithStats.jpg)  
+![](https://i.ormos.uk/f0/3a/f03af117d7fc7af6df64a6fa4a1ff7ceb6bc40b48da0e161769e7cbf1d226035.jpg)  
+![](https://i.ormos.uk/50/ea/50eab6fed1ab2beae51139fa60ef1d33845b0c5a29e726517fdb26fce184e3da.jpg)  
 
 [Broodmate Dragon](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon) has a bit more pedigree due to having been around since States 2008, whereas [Baneslayer Angel](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) is quite fresh, vying for the title of M10's rookie of the year. [Broodmate Dragon](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon), then, has had the chance to participate in more high finishing Constructed decks; this seems to be the most important for the 2009 Championship season (so far):
 
@@ -264,7 +264,7 @@ Check out Brian Kibler's take on Five-Color Control:
 
 Of all people to turn down a Dragon, Kibler—long heralded as the DragonMaster for his first Pro Tour Top 8 sporting the ravaging [Rith, the Awakener](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rith%2C+the+Awakener)—chose to go with [Baneslayer Angel](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)s over the more established Dragon set. While Brian did not follow up his [Pro Tour–Honolulu](https://web.archive.org/web/20091231000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtg/eventcoverage/main) Top 8 with another historic finish at Nationals, he did open up the tournament with a flawless 4-0 Constructed salvo behind this [Baneslayer Angel](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) build.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversoul+of+Dusk"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Oversoul+of+Dusk"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Reveillark"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversoul+of+Dusk"><img alt="" src="https://i.ormos.uk/19/3a/193aa9f0e14a4e75448dccd1e6f8ef395de19422488028ec53541558ce6f14d4.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark"><img alt="" src="https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg"></a></div></div></td></tr></tbody></table>
 
 According to Brian, and especially going into U.S. Nationals, [Baneslayer Angel](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) had more potential "to win games that were otherwise unwinnable" than did [Broodmate Dragon](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon). Even in the situation where one of Brian's opponents immediately had a removal spell—if that spell were [Path to Exile](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)—it could ramp him directly to [Cruel Ultimatum](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) mana (from five to seven provided Brian had a land in hand). And the games where the opponent did not have the removal spell? Kibler considered it not up for debate whatsoever. [Baneslayer Angel](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) allowed him to shrug off [Oversoul of Dusk](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversoul+of+Dusk) (typically a hard critter—or god—to beat for anyone save [Reveillark](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark), once resolved) to [Anathemancer](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anathemancer) (historically poison for Five-Color Control decks). And heads-up, unopposed? Angel obviously has the edge over [Broodmate Dragon](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon) there.
 
@@ -275,7 +275,7 @@ Aside #1: Pilferers, Plunderers, Pirates ... and Pickpockets
 
 One of the strategic principles that Kibler's statement pulls us back to is this notion of stealing games that don't belong to us; surely the idea of grabbing additional share—rather than just upholding the real estate that we are theoretically entitled to—is a concept that many of us will be willing to warp our deck designs to accomplish.
 
-![](http://wizards.com//mtg/images/daily/td/td50_cross2.jpg)  
+![](https://i.ormos.uk/c8/26/c82669c042c74a706571cfc1b45238099e47d48e0b26831cf2d93e5aec4d0493.jpg)  
 
 I can remember back ten years or so to Urza Block Constructed and playing main-deck [Hush](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hush) and [Lull](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lull) in my StOmPy (Mono-Green Aggro) deck. Two of the top decks at the time were [Sneak Attack](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) and [Replenish](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish). [Lull](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lull)—a cycling [Fog](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) variant—allowed the StOmPy deck to steal games from [Sneak Attack](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) when the opponent would commit tons of resources to setting up one or two brutal attacks; by cancelling damage when the opponent thought there would be a tremendous return for cards spent (that is, usually the win), the simpler StOmPy could outlast the Attack; [Lull](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lull) could also help to win combats despite an opposing StOmPy's [Might of Oaks](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Oaks) or similar pump spell. [Hush](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hush)—a cycling [Tempest of Light](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+of+Light)—could cancel out the tremendous card advantage of the [Replenish](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish) deck's position on the board.
 
@@ -309,7 +309,7 @@ Though I was an early adopter of [Broodmate Dragon](https://web.archive.org/web/
 
 We have sometimes hinted at the significance of small mana steps when actually under pressure. Think about all the times in Limited you kept two, got stuck on two, and lost with a hand full of three-mana spells. The jump from five to six is even more challenging than two to three; while both have a difference of only one land-drop, the gulf to six mana feels five lands deep. This is especially true for a strategy with so many Vivid lands. You might actually *have* the sixth land drop, but if your land enters the battlefield tapped, you won't be able to enjoy it. Your six-mana spells will still be stuck in hand while you take a pounding. 
 
-![](http://wizards.com//mtg/images/daily/td/td50_mana.jpg)  
+![](https://i.ormos.uk/9d/66/9d66d7589ef0fbfdf63aeb712ec04634664c3a0db228c7307ae10bb94cb9f133.jpg)  
 
 On top of that, [Baneslayer Angel](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)—to my mind at least—is not quite so delicate a flower as some of her critics seem to believe. Her bountiful backside complicates the durability argument depending on who is on the other side of the table. For example, she is quite unattractive a target for [Bituminous Blast](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bituminous+Blast) players (which is ironic, in a sense). While she may be more vulnerable to [Terminate](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) and [Doom Blade](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), [Baneslayer Angel](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) has a comparative edge in durability, at least in these cases. Her five-toughness rear end not only shrugs off [Bituminous Blast](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bituminous+Blast), but many similar 4-damage spells; even if [Broodmate Dragon](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon) doesn't go down to just one removal spell, two [Flame Javelin](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin)s can take it out, clearing the path for whatever mischief is already afoot on the battlefield.
 
@@ -317,7 +317,7 @@ Aside #2: Red Deck Caucus
 
 This is one of my favorite Pro Tour anecdotes, so please forgive me if you've heard or read it before.
 
-![](http://wizards.com//mtg/images/daily/td/td50_pic.jpg)
+![](https://i.ormos.uk/28/e3/28e3cc449c99fdd82b6dafe6dbccfdd0aec1028ecc3378ba46f17e7f61f8f00a.jpg)
 
 A few years ago at [Pro Tour–Charleston](https://web.archive.org/web/20091231000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/welcome), my friend Patrick Sullivan and I were having a heated debate over the last slot in the Budget Boros deck that we both liked to play on **Magic Online**. Patrick played with another set of small white creatures (I think he was running [Leonin Skyhunter](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter)), whereas I liked to play with another burn spell (I had either [Seal of Fire](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) or [Volcanic Hammer](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) where psulli had his 2/2s).
 
@@ -331,13 +331,13 @@ End aside.
 
 Kibler himself recently speculated that [Broodmate Dragon](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon) may now be the clear better choice simply because of a shift in the metagame. He did not necessarily prepare for the Conley Woods Mannequin deck (not a known quantity pre-Nationals), but as Jund Mannequin cements itself as a factor in this metagame—bringing with it a rise in [Shriekmaw](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw)s—[Baneslayer Angel](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) gets progressively less attractive.
 
-![](http://wizards.com//mtg/images/daily/td/td50_twitter.jpg)
+![](https://i.ormos.uk/a1/63/a1637915eec99da0595125b29f33a5ce89edbb35385035041645536c85bdeb96.jpg)
 
 A fair number of the Twitter respondants copped out, saying they would play "both" either as a solution to [Thought Hemorrhage](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Hemorrhage), or [Broodmate Dragon](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon)s main (because they are better) and [Baneslayer Angel](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)s in the side (for the mirror).
 
 One clever nonconformist (we'll call him Jonny, in light of the theme week) dodged entirely. While a Dragon (and potentially meat at the end of [Baneslayer Angel](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)'s sword), he advocated [Bogardan Hellkite](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite). The Hellkite is only trumped if the opponent can get [Baneslayer Angel](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) in play, and with the Hellkite, a Five-Color Control player can hang back, and play all-instants, you know, no better than Fae.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bogardan+Hellkite)](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)
+[![](https://i.ormos.uk/e9/ce/e9cea74bdd84f190830bb2b227d8a979ae7ce4c401bb0018540d82d96fbfb995.jpg)](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)
 
   
 
@@ -347,13 +347,13 @@ On the other end of the spectrum, there are those who will point to the impressi
 
 Does [Baneslayer Angel](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) top this tournament flagship?
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
+[![](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
 
   
 
 How about this one?
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudgoat+Ranger)](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger)
+[![](https://i.ormos.uk/f6/22/f622d28d1a74079826f5b97e0a266b015abb549ebbd488743d69018e559463af.jpg)](https://web.archive.org/web/20091231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger)
 
   
 

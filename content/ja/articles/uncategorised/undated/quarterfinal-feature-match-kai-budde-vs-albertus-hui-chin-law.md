@@ -53,7 +53,7 @@ archive_source:
   sha256: 08da16f042c8c76b3afff8419e2676fdb58288a41337ee615da7e8bab46fcfce
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/506.jpg)
+![](https://i.ormos.uk/af/5c/af5c22e5146e0cb0f04fc5421c88a655c6d96cabad92d885a58d5dcac3178d00.jpg)
 
 　かたや、世界選手権とプロツアーの二冠を抱き、もはや押しも押されぬマジック界のビッグネームである Kai Budde 。かたや、 Tom Chanpheng 、藤田剛史に続いて、三番目にベスト 8 に名乗りをあげた Albertus Hui Chin Law 。 Law もまた、2000 年度マレーシア・ナショナル準優勝、PT 東京 13 位、GP クアラルンプール・ベスト 8 などの実績を誇るプロツアーの常連である。プロツアー東京に引き続き、アジア旋風が巻き起こるか、興味のつきない対戦が始まった。
 
@@ -64,7 +64,7 @@ render_recovery: []
  　やむを得ず Traveler's Cloak を敵 Acolyte につける Law。このカードがデッキに入っていること自体がドラフト失敗を匂わせる上に、最初の呪文がサイクリングのためだけに唱える Cloak というのはまさに暗雲立ち込めるスタートと言えるだろう。  
  　その後も、Kai は Benalish Lancer (2/2)や Stormscape Apprentice を展開。さらに Exclude と Repulse、Acolyteの能力によってブロックを封じて、ライフ差を 20 対 9 まで大きく広げる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/498.jpg)
+![](https://i.ormos.uk/76/8d/768de1287a02980d14be894124ad357bab5bf2799a6ad98d9e16008c85aa9336.jpg)
 
 　第 11 ターン。Law に待望のドローが訪れる。Mountain !!! 手札に腐っていた Magma Burst が天敵 Acolyte と Apprentice を一掃し、 形勢は一気に逆転。Duskwalker を始めとするクリーチャーが猛然と反攻に転じはじめる。  
  　しかし、戦況はここから一気に混戦模様を呈する。Acolyte のくびきを逃れた黒呪文を使えるようになった Law と、Sawtooth Loon で手札を整えた Kai の両者が手札をダンプしはじめたからである。しかし、この混戦を制したのは、やはり序盤に圧倒的なライフ差を稼いでいた Kai であった。Law の Cavarn harpy、Vodarian Serpent という優秀なブロッカーも、Kai の切り札 Voice of All の猛攻を防いではくれなかったのである。
@@ -82,7 +82,7 @@ Kai 2 - Law 0
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/502.jpg)
+![](https://i.ormos.uk/8e/33/8e333638cb1dfd53ea32e4129e29376bb09686253d5f8f26eb36c1cb98637fd5.jpg)
 
 　幾度見直しても、サイドボード候補の中にも救世主は見当たらない。逆転の可能性を信じて先手を取った Law のドローは、またしても苦渋に満ちたものであった。 　6 枚の土地と、Urborg Shambler。Game 2 で土地不足に苦しんだ Law はこの手札を受け入れることを選択した。  
  　マナには困らない。あとは、優秀なカードをドローすることができれば…。  

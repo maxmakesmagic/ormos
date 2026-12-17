@@ -74,7 +74,7 @@ render_recovery:
   - Moment's Peace
   occurrences: 32
 ---
-![](http://www.wizards.com/sideboard/images/gpham02/907.jpg)
+![](https://i.ormos.uk/ac/68/ac680874cc1b0b02230888d2398a6867db0f1f659d506c0d7d7824e8bb942d25.jpg)
 
 With three rounds to go both of these German players are in very strong positions. Arndt Meier stands at 10-1 while his opponent Dennis Schmitz is on 9-1-1. Meier is running G/W while Schmitz is running a U/G deck focused around threshold.
 
@@ -96,7 +96,7 @@ Schmitz got off to a flier game two with Rootwalla, and two successive Wild Mong
 
 “What is that?” Schmitz said turning the card to read it.
 
-![](http://www.wizards.com/sideboard/images/gpham02/906.jpg)
+![](https://i.ormos.uk/87/fe/87fede3b33d40840f626209f4ea0251993e47d1a5a5d792c0f966693315f8ddc.jpg)
 
 He attacked anyway, happy to trade an excess Island in his hand to keep the damage going. His deck was running out of steam as he could only summon a Wonder. Meanwhile Meier had found the fat flier portion of his deck as his own incarnation, Glory, entered play.
 

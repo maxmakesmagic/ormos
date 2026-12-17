@@ -81,7 +81,7 @@ render_recovery:
   - Grab the Reins
   occurrences: 43
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm4ja_1.jpg) Each of these two competitors have had tremendous success in Grand Prix competition. Ben Stark has gone on 8-0 runs in his last two events and made the Top 8 of each. Osamu has made the Top 8 of almost every Grand Prix he has played in. He only failed to make the Top 8 of Shizuoka when he chose to concede Ken'ichi Fujita and Koichiro Maki so they could make the Top 8 and qualify for this event.
+![](https://i.ormos.uk/21/02/2102b8f364314d481cdf7dc4c150d15d343e9b462589da0587d4b7879ae7cd99.jpg) Each of these two competitors have had tremendous success in Grand Prix competition. Ben Stark has gone on 8-0 runs in his last two events and made the Top 8 of each. Osamu has made the Top 8 of almost every Grand Prix he has played in. He only failed to make the Top 8 of Shizuoka when he chose to concede Ken'ichi Fujita and Koichiro Maki so they could make the Top 8 and qualify for this event.
 
 Neither of them has played in the Top 8 of the Pro Tour and at identical 5-1 records thjey were each in good shape to make a run at it this weekend. They were each relying on busty rares-Bosh for Osamu and Broodstar for Stark-to carry them through the draft.
 
@@ -129,7 +129,7 @@ Ben could not find anything that could get around the four point ping machine an
 
 Ben opened with a Talisman and a Mask of Memory on turn three but no third land or creatures. Fujita had the third turn Spikeshot but no equipment. Ben's land came back and he was able to play a Cobalt Golem. Fujita responded with a Clockwork Condor.
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm4ja_3.jpg)
+![](https://i.ormos.uk/c4/91/c49121e180d3a407e8ad74fbb389a0f948ad551e8b5ea3cadfe8a2d55f9217b3.jpg)
 
 Stark played his own Spikeshot and sent the turn back to Fujita who promptly bolted the opposing Goblin and played a Joiner. Ben played a 5/5 Broodstar and sent the turn back to Osamu who could only muster a Talisman.
 

@@ -93,7 +93,7 @@ render_recovery:
   - Spike Feeder
   occurrences: 91
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a376.jpg)
+![](https://i.ormos.uk/9c/45/9c4523a426407a55fead2ac836212a21855d971e464ef03058e0aed4e8c4f339.jpg)
 
 Justin Gary and his Your Move Games teammates have been the belles of the ball this weekend. Justin has been here before as a competitor and has an impressive career that anyone who follows competitive magic should be familiar with. His opponent Jeroen Remie from the Netherlands has been quietly having an incredible year. After a top 32 finish in San Diego, Jeroen skipped Osaka—because he doesn't care for constructed formats much. He followed up with another top 32 finish in Nice and then a 10th place performance at Worlds. Somewhere in there he nabbed a top 16 at Euros and now he is qualified for the Masters Series by virtue of his performance this weekend.
 
@@ -137,7 +137,7 @@ Justin patted his deck, "This has been known to draw more cards." He then cast A
 
 "I would take it back if I could."
 
-![](http://www.wizards.com/sideboard/images/pthou02/a377.jpg)
+![](https://i.ormos.uk/d2/24/d224b910d766d9a53d28eeb2e20a3e2ae93055f46b95122404c30b8d44162750.jpg)
 
 Justin got in some beats with a Village until Jeroen played a Dustbowl and traded a Forest for it. Justin played a Pernicious Deed and Jeroen continued to attack his non-basics but he could not afford to play a creature thanks to the looming Oath of Druids.
 
@@ -165,7 +165,7 @@ Remie mulliganed once again and led off with a Cabal Therapy naming Oath of Drui
 
 Remie's third land was a Dustbowl that he Living Wished for and he used it to attempt Pernicious Deed but Justin used Mana Leak. Jeroen missed his next land drop and could not power up his Bowl. Justin beamed as he ripped his own Dustbowl off the top of his deck and he made a sound like a mortar shell landing behind enemy lines when he played it and ate Jeroen's only source of green, a Llanowar Wastes.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a378.jpg)
+![](https://i.ormos.uk/9e/be/9ebe5465a629efd901f2167c4323f3361d40e669968bd472b935e9b2527bf89c.jpg)
 
 Jeroen missed his next two land drops and Justin played back-to-back Treetop Villages aka The Back-up Plan. Justin had Intuitioned for AK's before his opponent found a third land but Justin let one of his Villages get its long awaited revenge when he used it eat his opponent's Dustbowl. To add insult to injury, Justin drew three cards EOT and FoF'd the next turn while Jeroen still sat on two lands. 
 

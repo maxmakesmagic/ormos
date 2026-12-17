@@ -71,7 +71,7 @@ While Antonino sideboarded, some of the spectators were asking again about them 
 
 ### Game 2
 
-![Spikeshot Goblin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spikeshot+Goblin)
+![Spikeshot Goblin](https://i.ormos.uk/d2/7d/d27dd0087d067cf12fc45f12e567cf291203da0b40e571d00261ce6eeb290d83.jpg)
 
 Antonino led with a [Mountain](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain). Ken found a turn one play this game, with [Bonesplitter](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) off [Seat of the Synod](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod). Antonino played a [Talisman of Unity](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Unity) on turn two. Ken found a [Welding Jar](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) and an [Iron Myr](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr). Antonino powered out a third-turn [Vulshok Berserker](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Berserker) and hit Ken for three.
 

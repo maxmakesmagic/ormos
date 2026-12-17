@@ -149,7 +149,7 @@ The Imp nibbled away and a Faceless Butcher was on hand to take care of the firs
 
 Scrivener fetched back the Logic and Boeken swung back with the Imp and Butcher to knock Thoren to 8 life.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a969.jpg)
+![](https://i.ormos.uk/b9/50/b95067437a9da2a6d097fee67f6c20dc723e6d03b944dd7f43171b1ab00f8d5b.jpg)
 
 The Swede replied by nipping off the Scrivener with a Firebolt and sending the Beast in to knock his Dutch opponent down to 12.
 
@@ -183,7 +183,7 @@ Boeken was stuck with only one island and a choice.
 
 That guess proved horribly wrong as Thoren tapped 5 mana for the broken spell. But Boeken wasn't finished as he revealed what the forest was for.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a972.jpg)
+![](https://i.ormos.uk/03/7e/037e54f9f6f07a76baad3b8f58eee106839f24c37f85ef8939c0948c405c6519.jpg)
 
 "There's the sideboard, right there!" Boeken whooped as he tapped the forest and played Moment's Peace, completely nullifying what should have been Thoren's match winning attack.
 

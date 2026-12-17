@@ -65,7 +65,7 @@ render_recovery: []
 
 **Jun Nobushita vs. Derik Hon**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPKL00/images/R9FeatureMatch1.JPG)
+![](https://i.ormos.uk/16/d2/16d25a9d7739b10b12f93a45d228bfffdb2bce303e312df12aadbbcd6cf118f6.jpg)
 
 Jun Nobushita, playg the consensus "best" deck in Extended, Necro-Donate, faced Derik Hon in the Round Nine feature match. Hon was playing the most popular deck, Sligh.
 
@@ -73,7 +73,7 @@ It's not entirely clear why Necro-Donate wasn't played by more people, consideri
 
 Nobushita elected to play first, and started with a Dark Ritual and a Necropotence. Hon's start was equally typical for his deck: Mountain, Jackal Pup.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPKL00/images/R9FeatureMatch2.JPG)
+![](https://i.ormos.uk/61/1f/611f4aadf4b431436ba95f9176d8f565f56e6e4d42e02f0fc68aa0aecd2fa40e.jpg)
 
 On his second turn, Nobushita already had a Force of Will, Illusions of Grandeur, and a Donate. Playing a Peat Bog, he Vampiric Tutored and ended his turn. Hon attacked with his Pup, and got Nobushita down to 9, thanks to all the life he paid to Necropotencec. After playing a Mogg Fanatic and another Jackal Pup, Hon declared his turn over. Nobushita's next turn included Illusions of Grandeur, Contagion (killing the Jackal Pups), and a large number of cards from Necropotence. Hon got him down to 18 with the Mogg Fanatic, but could do nothing to stop the Illusions of Grandeur from being Donated on turn four.
 

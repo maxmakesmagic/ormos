@@ -53,7 +53,7 @@ archive_source:
   sha256: 932904cc2d0a8958e7cbb63ba9b4166c1c47d90bf0f4d41dfbbb79b0a0b034a1
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a999.jpg)
+![](https://i.ormos.uk/1f/47/1f4734acde0b9d979a86fbec60db7226c0ab7e9e0c0a06c9a1f592ee2acc5fe5.jpg)
 
 An experiment is brewing in San Diego. For the first time at US Nationals, Sideboard is tracking the results of each of the Regionals teams that were fielded from around the country. Most Regionals earn eight players a berth at Nationals and after three days of competition the team with the highest four performances will be awarded the title of Nationals Team Champions and all the players on that team will win a box of *Scourge*.
 

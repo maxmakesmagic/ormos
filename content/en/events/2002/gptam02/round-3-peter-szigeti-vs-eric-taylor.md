@@ -185,7 +185,7 @@ render_recovery:
   - Invigorating Falls
   occurrences: 168
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a118fm3ptr.jpg">&#10;        </div>&#10;        <div>&#10;          <i>ptr</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a3/3d/a33d955945851a143777e1366ec4ecc65c19c45a398c031d12fca0972f24beab.jpg">&#10;        </div>&#10;        <div>&#10;          <i>ptr</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Peter Szigeti "PTR" and Eric Taylor "EDT" are much more known by their initials than by their full names, making it very easy for a reporter, like myself, to refer to them with just three keystrokes. This "Initials Match" pitted PTR's very solid black/blue deck against EDT's black/blue/green.
 
@@ -197,7 +197,7 @@ PTR 1-EDT 0
 
 Game 2 started with EDT casts a Rites of Spring and a Krosan Restorer, helping out his "tough mana," while PTR simply played a pair of Islands and a Swamp. EDT surprised the crowd a bit, searching out a Mountain with his Rites, apparently sideboarding out his blue.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a119fm3edt.jpg">&#10;        </div>&#10;        <div>&#10;          <i>edt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b9/ba/b9ba3118eb3986ba4a028320a3b65aeef0957bf49e0d0446dfaedf5244cf772b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>edt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The game was tight, with PTR rolling for a while, until EDT got his Swampwalking Krosan Constrictor. EDT's Patriarch's Desire disposed of the Soul Scourge that had been slowly taking down his life, but with PTR at three, after early damage taking its toll, EDT failed to attack with the Constrictor. "Free turn! Free turn!" PTR shouted, and took full advantage. After being attacked to one the following turn, PTR got to see an extra card and ripped Morbid Hunger.
 

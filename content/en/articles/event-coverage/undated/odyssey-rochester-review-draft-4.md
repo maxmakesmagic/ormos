@@ -193,7 +193,7 @@ render_recovery:
 ---
 ### 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/PTSD02/685.jpg"><br><i>Drafting is about signals.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/38/6a/386a07dc227d78ba2660ea41158b4a05da3bcc04eaf1bf63f272ba904e37e875.jpg"><br><i>Drafting is about signals.</i></td></tr></tbody></table>
 
 My final draft at Pro Tour-San Diego had a lot of top players in it, including Kai Budde, Ryan Fuller and Kamiel Cornelissen. The first section of the table seemed normal. A blue card went first, then Scott Richards took the first card for what it quickly became clear was a red-green deck. Kamiel went white, and just like in draft three I saw my chance. If nothing white was taken between Kamiel in seat 3 and me in seat 7, I was definitely going white along with him. This time, however, things got pretty murky. Ryan took a black card behind Kamiel's white card, which is problematic. What are Ryan and Kamiel's plans here? Kamiel is behind Scott Richards, and if as expected Scott goes red-green then the only way Kamiel doesn't take black himself is to go blue-white.
 

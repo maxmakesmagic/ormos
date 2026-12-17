@@ -257,7 +257,7 @@ Think about how powerful going first would become if you could play all your lan
 </div>
 </section>
 
-### ![Necropotence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
+### ![Necropotence](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)
 
 Necropotence
 
@@ -354,7 +354,7 @@ Here is one of the earliest competitive Necro decks, which is filled with cheap 
 </div>
 </section>
 
-### ![Yawgmoth's Will](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth%27s+Will)
+### ![Yawgmoth's Will](https://i.ormos.uk/96/cd/96cd3b02dc70b36df37841b6bffec0ae3c7ba134fee7f35b9b74dc91265ef0e0.jpg)
 
 Yawgmoth’s Will
 

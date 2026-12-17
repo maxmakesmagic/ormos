@@ -67,7 +67,7 @@ render_recovery:
   - Gravedigger
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a732.jpg)
+![](https://i.ormos.uk/92/17/9217cd96fd7d514c147fbf237a2a941d35efa3c90465b81cb0c1dca5708617ae.jpg)
 
 Benjamin Niedrig にとって、ニースで過ごしたこの週末の出来事は驚きと歓びに満ち満ちたものとなった。そう、人口わずか 4000 人ほどという規模のスイスの静かな街で暮らす 21 歳の若者にとって、今大会がプロツアー初体験だったのだ。普段、彼はどのようにしてマジックとつきあっているのだろうか？
 

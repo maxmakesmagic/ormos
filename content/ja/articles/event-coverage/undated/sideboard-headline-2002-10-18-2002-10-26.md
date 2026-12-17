@@ -56,7 +56,7 @@ render_recovery: []
 
 　オークションは実際に Magic Online を使用し行われた様子。その[ログ](/en/events/2002/mi02/auction-of-the-people-log)が公開されています。このフォーマットの味噌は、それぞれのデッキがどの程度までハンデを負って戦えるかの見極めです。例え、自分に使うつもりが無くとも、誰が本気なのかを読みながら、ダミーのビッドで敵の資源を削ぐ。ただし、その臨界点を誤って見定めると良く解らない条件で闘わなければならないのが難しいところ。
 
-![](http://www.wizards.com/sideboard/images/mi02/a599.jpg)
+![](https://i.ormos.uk/73/68/73680d0e3f261053fd8d671c19722ad71d7651b88a5cfceb3ac069c1ccb199a2.jpg)
 
 　オークションでいい味を出していたのが、King of Beatdown こと David Price。その素晴らしいコメント集をお楽しみ下さい。
 
@@ -115,7 +115,7 @@ render_recovery: []
 ![](https://i.ormos.uk/63/62/63627cc3040d30392f0c1a78784f69eca0660de4badb50964806a7b4131f65cb.jpg)　1 ターンに二匹ずつ産まれる騎馬軍団にもへこたれず、ついには **10 体の兵士**が場にずらりと。  
  　**もぐら叩き**かと思いました。
 
-<table><tbody><tr><td><a href="http://www.wizards.com/sideboard/images/gpphi02/invitational_horse_vs_soldier.gif"><img src="http://www.wizards.com/sideboard/images/gpphi02/a101.gif"></a><br><i>(click to open full-size in a new window)</i></td></tr></tbody></table>
+<table><tbody><tr><td><a href="https://i.ormos.uk/33/1d/331d8c0dcfaf3ec9704f1ca94f790be18cf56217bcf300cb82159ac7a8441b41.gif"><img src="https://i.ormos.uk/75/ea/75ea72bf8e5f59006d476b8327f75548555ed184a9baa23d8a1961cab8737e8f.gif"></a><br><i>(click to open full-size in a new window)</i></td></tr></tbody></table>
 
 　**「Final」**
 
@@ -142,7 +142,7 @@ render_recovery: []
 
 　んな訳も無く。
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a882.jpg)
+![](https://i.ormos.uk/68/d2/68d213c90252775fb969e85c95940a12b86ad3791fcdf4fa51feeb02ee3bd149.jpg)
 
 　Eisel, Nick。この名前を見てピンとくる人はほぼ皆無だと思います。しかし実は彼こそが、リミテッド部門で世界第一位の選手だったりします。Magic Online 上で。彼のユーザーネームは、ThatsGameBoys。はまってる人は、この名前でならご存じかも。そんな彼は電脳世界だけでなく、実際のカードを用いたゲームでも俺は強いんだぜってことを力強く全世界にアピール。今後はこんな形で、Online 上から飛び出してくる選手が増えてくるのかもしれません。
 
@@ -162,9 +162,9 @@ render_recovery: []
 
 　いかなる心境の変化か、はたまた**髪型の変化**が彼をそうさせたのでしょうか。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptbos02/a752.jpg"><br><i>使用前</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f1/c0/f1c07f75ff5af512764070fac78ea5c268d5c50cb9440940b04f8f91a66666b4.jpg"><br><i>使用前</i></td></tr></tbody></table>
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpphi02/a988.jpg"><br><i>使用後</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fd/a9/fda92bae14c781646641250a5bf676578e9adec36db6fae2a0503ef52e2c900d.jpg"><br><i>使用後</i></td></tr></tbody></table>
 
   
 

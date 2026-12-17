@@ -44,7 +44,7 @@ archive_source:
   sha256: f5a6ce2750dfa56618216f172e9144609537ac4b5e9e363620d235a386d2a88f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/964.JPG)
+![](https://i.ormos.uk/cc/08/cc08b56244135eec1446d18cc9b3fa7c6b7114b315419568e9006e45afa77265.jpg)
 
 ここまでの点数が、両者共に二敗一分の25点。勿論ベスト８入りを望まぬ者などいるわけも無く、決して負けられない一戦だ。
 

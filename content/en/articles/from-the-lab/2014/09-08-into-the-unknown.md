@@ -94,9 +94,9 @@ Of course, we can do far better than two-mana 2/2s. How about 4/4s instead? [Mur
 
 Although not nearly as effective as the Petroglyphs, [Ixidor, Reality Sculptor](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidor%2C+Reality+Sculptor) can also pump up your guys. He makes all face-down creatures a bit larger, and gives you a flat three-mana cost to flip up any morph creature.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Muraganda%20Petroglyphs)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda%20Petroglyphs)
+[![](https://i.ormos.uk/bf/0c/bf0cdfbf761f32f7e910412d4c961ccbfce4e054296177563defeb1073bcb80e.jpg)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda%20Petroglyphs)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ixidor,%20Reality%20Sculptor)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidor,%20Reality%20Sculptor)
+[![](https://i.ormos.uk/c7/83/c7836c635258c5ab71df91eaa261930e15998cadf9569833727f0eb705965345.jpg)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidor,%20Reality%20Sculptor)
 
 Now, what morph creatures to include? My first instinct was that it didn't matter, since the deck plans on keeping them face down most of the time. However, playing blue for Ixidor means we also have access to a nice suite of morph guys that you can break in case of emergency.
 
@@ -108,7 +108,7 @@ If the creature that's going to kill you is already on the battlefield, [Echo Tr
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voidmage%20Prodigy)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidmage%20Prodigy)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Willbender)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)
+[![](https://i.ormos.uk/f8/6d/f86dea3e9da7ff5b29efe5138d47611fddf14b6991d9a4105643b28542adc1fe.jpg)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)
 
 I wanted some way to use all of those lands you'll be getting to end the game, and Biomass Mutation seemed like a great fit. Cards like [Overrun](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) wouldn't be particularly effective, as they would negate the +2/+2 bonus from [Muraganda Petroglyphs](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda+Petroglyphs) by giving the creatures an ability. Biomass Mutation not only avoids this, but you can pump as much mana as you have into it, potentially making your creatures far larger than a spell like [Overwhelm](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelm) could do.
 
@@ -170,13 +170,13 @@ Now let's take a look at the second ability on Trail of Mystery. Whenever you tu
 
 My first thought was [Master of the Veil](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Veil). For three mana it can turn face up, then flip right back down. However, a bit more research led me to [Mischievous Quanar](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mischievous+Quanar). Although significantly more expensive to turn face down, it does have an ability when it flips, and a rather good one at that.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mischievous%20Quanar)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mischievous%20Quanar)
+[![](https://i.ormos.uk/62/29/6229a533fac66d0b629f93ce7773f2aaf38b630cba94b2f272091eabd1f9e5ba.jpg)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mischievous%20Quanar)
 
 The ability to copy an instant or sorcery spell means you just need to find one that produces eight mana. Then you can flip the Quanar back and forth indefinitely, copying the original spell each time while it's still on the stack. The easiest way to make eight mana with an instant or sorcery is probably [Rude Awakening](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening). It untaps all your lands, so as long as you have at least eight you can combo off. [Early Harvest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) will also work, but it also means you can't have any nonbasic lands on the battlefield.
 
 After all that turning face up, the Quanar will be pumped to absurd proportions by Trail of Mystery, at which point you can attack for an absurd amount of damage. Of course, if you have even one more land than the requisite eight, the combo also produces infinite mana. I've added in [Helix Pinnacle](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helix+Pinnacle) as an additional win condition that's more difficult to disrupt, even if it might take a bit longer.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rude%20Awakening)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude%20Awakening)
+[![](https://i.ormos.uk/06/40/064030e9dd249c7ee3535d47c50c02072ab4642267e82cb09ddf6c83477d5aa6.jpg)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude%20Awakening)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helix%20Pinnacle)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helix%20Pinnacle)
 
@@ -184,7 +184,7 @@ You'll need a way to get to eight lands safely. [Sakura-Tribe Elder](https://web
 
 On the staying-alive front, counterspells are always a great way to do that, and the deck is already playing blue. [Mana Leak](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) is a cheap and easy way to counter most spells. Although it can be circumvented with enough mana, it only needs to delay your opponent long enough, not stop every threat completely. [Voidslime](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidslime) is another great option for green-blue decks, since it can counter abilities in addition to spells.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe%20Elder)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe%20Elder)
+[![](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe%20Elder)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voidslime)](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidslime)
 

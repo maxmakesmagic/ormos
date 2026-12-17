@@ -63,7 +63,7 @@ render_recovery: []
 ---
 *by Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTLA00/images/D4SeldensHand.jpg)
+![](https://i.ormos.uk/de/5d/de5d5926137796b0e259582a6713df5cec4db4e78f882c94c07bce4c4901ce74.jpg)
 
 Going into the final draft Brian Selden was in 7th place at 8-2-1. He was feeding Christer Ljones, who was 4th at 9-2 (the only 9-2, oddly enough). At their previous tables, Selden had drafted green/red while Ljones drafted green/black. Selden's first pack had Cateran Overlord, War cadence, Rishadan Commander, Groundskeeper, and Nightwind Glider. Selden went for the Overlord. I talked to him before the draft and he explained how blue and white seem to be overdrafted and thus anyone who drafts it winds up with a weak deck. Ljones (on his left) also took a first pick black card -- he drafted Snuff Out over Snorting Gahr. When Selden's opening pack got passed to Christer, Christer demonstrated the same callousness toward white that Selden did. He passed on both the Glider and the Commander, instead putting Groundskeeper into his pile. Selden, meanwhile, took Cateran Brute in an effort to cut off black and prevent his neighbor from fighting him for it, which is in fact exactly what Christer was thinking about doing.
 

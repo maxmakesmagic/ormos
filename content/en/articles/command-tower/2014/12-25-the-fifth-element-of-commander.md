@@ -148,9 +148,9 @@ I've had the pleasure of playing many games of Commander with Scorekeeper Extrao
 
 We had one particularly memorable game at Grand Prix Daytona Beach where Nick landed a [Confusion](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion) in the Ranks and, for some reason, nobody could find enchantment removal. That card stayed in play for more than an hour and turned the board into an assortment of random permanents. Toward the end, I drew [Man-o'-War](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War). 2U: gain control of any creature on the board (you target the [Man-o'-War](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War) with its ability).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Confusion+in+the+Ranks)](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks)
+[![](https://i.ormos.uk/a1/a1/a1a1ef7531f0b07f3af1ca14edad51319bb5892e659ad1dbcca0b3910b87a985.jpg)](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Man-o%27-War)](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
+[![](https://i.ormos.uk/5a/d4/5ad406ffcd9553cf9ecff507ef76366375e401a59cb5e21316c51a24159da4af.jpg)](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
 
 That's not the worst of all time, though. That honor may go to the game featuring [Confusion](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion) in the Ranks, [Grip of Chaos](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Chaos)...and [Mycosynth Lattice](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice). Play a permanent, roll a d100 to see what you get.
 
@@ -190,7 +190,7 @@ It depends what you want your Goblins to do, and a Krenko deck should look prett
 
 The "correct" Goblin to head up a Goblin army is, of course, [Squee, Goblin Nabob](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+Goblin+Nabob). He's the truly Legendary Goblin. I also can't help but notice that [Grenzo, Dungeon Warden](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grenzo%2C+Dungeon+Warden) is a Goblin, and he seems like someone who might be a lot of fun to explore.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squee%2C+Goblin+Nabob)](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+Goblin+Nabob)
+[![](https://i.ormos.uk/bc/de/bcdea8213de7ad2e94585aa03a02cfc122b892f1213f09da8a1c5fe74da2733f.jpg)](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+Goblin+Nabob)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grenzo%2C+Dungeon+Warden)](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grenzo%2C+Dungeon+Warden)
 

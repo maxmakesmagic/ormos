@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals1)
 
   
 [Finals  
@@ -79,7 +79,7 @@ Tzu Ching Kuo
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals3)
 
   
 [Finals  
@@ -101,7 +101,7 @@ A [Vendilion Clique](https://web.archive.org/web/20120819000000/https://gatherer
 
 Now that Chinese Taipei had close to perfect knowledge of what was coming, it meant resolving the big threats would be tough. A [Path to Exile](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) took out [Blinkmoth Nexus](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) without even getting Iramain a land, as he already had his basics in play, slowing Iramain's attack to a crawl. While he was able to get one [Vault Skirge](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) down, a second was stopped by [Spell Snare](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare) as [Snapcaster Mage](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) allowed flashback of the powerful counter.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial%20Plating)](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial%20Plating)
+[![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial%20Plating)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Path%20to%20Exile)](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path%20to%20Exile)
 
@@ -109,7 +109,7 @@ The third [Vault Skirge](https://web.archive.org/web/20120819000000/https://gath
 
 A [Dismember](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) killed off [Vault Skirge](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), and there was yet another [Spell Snare](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare) for [Arcbound Ravager](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). While the Puerto Rican had a [Shrapnel Blast](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) for [Restoration Angel](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel), he was still in rough shape for the first game. A [Remand](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) on [Arcbound Ravager](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) was enough to lock up the first game in Chinese Taipei's favor.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Kuo.jpg)
+![](https://i.ormos.uk/13/eb/13ebb45508edf06d16cd209fd0a014479a544e98a4fa8c78ad28bc4d0b70fd76.jpg)
 
 *Tzu Ching Kuo controlled the first game of the match, bringing him to victory in Game 1.* 
 
@@ -129,7 +129,7 @@ Iramain let out a laugh as Kuo quickly played an [Island](https://web.archive.or
 
 Kuo's hand was stacked but impotent in the face of [Blood Moon](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon). Two copies of [Kitchen Finks](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) and a [Threads of Disloyalty](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threads+of+Disloyalty) were all useless with just one [Plains](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and one [Island](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). An attack and a [Galvanic Blast](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) were enough to square the match at 1–1.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Iramain.jpg)
+![](https://i.ormos.uk/15/56/1556e3747a9de4a4193f3e22398dd65467809640868b79afdf64f105aae81ccc.jpg)
 
 *A fast start backed by a [Blood Moon](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) helped Jorge Iramain even up his match with a Game 2 victory.* 
 

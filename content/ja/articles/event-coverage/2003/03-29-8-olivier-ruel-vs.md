@@ -44,7 +44,7 @@ archive_source:
   sha256: 1bf13a206ce56eb5b05e6874ace3f77aa13afa6aed7644830412055b41de3bc0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkyo03/a957.jpg)*Olivier Ruel*本日最終戦のフィーチャーマッチは、 5 勝 2 敗ラインの勝てば明日の目があるかも知れない所で対峙するのは Ruel と田村。
+![](https://i.ormos.uk/6a/11/6a111d9d0ea2662a9043770038dec1b608c22a580f4ad0e4f54de2b5b1ab745b.jpg)*Olivier Ruel*本日最終戦のフィーチャーマッチは、 5 勝 2 敗ラインの勝てば明日の目があるかも知れない所で対峙するのは Ruel と田村。
 
 **Game 1**
 

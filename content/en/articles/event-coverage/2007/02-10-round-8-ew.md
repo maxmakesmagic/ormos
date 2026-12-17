@@ -44,7 +44,7 @@ archive_source:
   sha256: aa316380b549ace1b1ff218d777a1b925c29172ca14b445e92fde766f988fb95
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/R8_Hoaen_Sadeghpour.jpg)*Rich Hoaen and Johan Sadeghpour are both recognized as formidable drafters.*For the first round of Day 2, the feature match area was replete with great matches to choose from, with the likes of Ben Rubin, Katsuhiro Mori, Kenji Tsumura, and Takuya Osawa all battling in the spotlight. Finding a good match to watch would not be tough. Two players who are particularly noted for their drafting skills were in the feature match area too, though, with 6-1 records this weekend. Johan Sadeghpour finished in the Top 8 of Pro Tour - London, and has continued to shine in draft formats ever since. Rich Hoaen, meanwhile, has made a name for himself as being the player on the Tour who drafts more than any other, with formidable results. While he has yet to win a draft Pro Tour, he hasn't missed high money at one for a very long time.
+![](https://i.ormos.uk/e7/2c/e72ca95527931431dfed67d64cced05ae4747e2febf36094d6b7f8ac0fb0a259.jpg)*Rich Hoaen and Johan Sadeghpour are both recognized as formidable drafters.*For the first round of Day 2, the feature match area was replete with great matches to choose from, with the likes of Ben Rubin, Katsuhiro Mori, Kenji Tsumura, and Takuya Osawa all battling in the spotlight. Finding a good match to watch would not be tough. Two players who are particularly noted for their drafting skills were in the feature match area too, though, with 6-1 records this weekend. Johan Sadeghpour finished in the Top 8 of Pro Tour - London, and has continued to shine in draft formats ever since. Rich Hoaen, meanwhile, has made a name for himself as being the player on the Tour who drafts more than any other, with formidable results. While he has yet to win a draft Pro Tour, he hasn't missed high money at one for a very long time.
 
 Rich won the die roll and chose to play first. There was a quick break for a deck check, in which both Kenji Tsumura and Katsuhiro Mori won their respective Game 1s with super-fast starts. Rich and Johan watched the games, remarking on the raw power of Kenji's deck and thinking about how they might have played it. 
 
@@ -60,7 +60,7 @@ Now that this [Shaper Parasite](https://web.archive.org/web/20070210000000/https
 
 When [Stonebrow, Krosan Hero](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonebrow%2C+Krosan+Hero) came down for Sadeghpour, it met with a small "Ew…" from Rich. He had the [Wipe Away](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wipe+Away) though, and untapped into Vorosh the Hunter in reply. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/R8_Dragon.jpg)*'…Would you like fries with that?'*
+![](https://i.ormos.uk/1c/d2/1cd2d32dcbc85831db5eac342e8f49137605d2e52e0c33e833673f92242b7d7a.jpg)*'…Would you like fries with that?'*
 
 The dragon swung and went super-sized, causing Sadeghpour to suddenly look very carefully at the board before swinging. He was in a race against a flying 12/12, but he had quite the head start. He swung with everyone, and even after blocks took Rich down to 6, before making the potentially game-winning [Penumbra Spider](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Penumbra+Spider).
 
@@ -94,7 +94,7 @@ When Johan attacked, Hoaen blocked with every untapped creature he had… just i
 
 The Dryad knocked Rich down to 3, and then Johan looked very carefully at the board, trying to work out what was going on. He hit [Herd Gnarr](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herd+Gnarr) with [Magus of the Scroll](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll), to guard against a big turn from the Canadian, and passed. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/R8_Hoaen.jpg)*Hoaen gets focused.*
+![](https://i.ormos.uk/97/c7/97c715703c7118a449c0a053020788566edf96200568c5bae7520decd358de7b.jpg)*Hoaen gets focused.*
 
 For his turn, Rich sent everyone but his Drakeling into the red zone. Johan was at 12, and there were 10 power of creatures coming his way, in the form of two Wurms (5/5 and 3/3), a [Citanul Woodreaders](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Citanul+Woodreaders), and [Dream Stalker](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Stalker). Sadeghpour carefully considered his blocks. He had just a 2/4 Spider token and a [Thallid Shell-Dweller](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid+Shell-Dweller), and blocked such that he didn't lose anyone but did get taken to 6. Rich played a morph and passed.
 
@@ -124,7 +124,7 @@ When Hoaen played a [Herd Gnarr](https://web.archive.org/web/20070210000000/http
 
 Rich unmorphed [Vesuvan Shapeshifter](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter) as [Magus of the Scroll](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll) and tried to kill the original with his copy, naming [Island](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) but revealing [Tolarian Sentinel](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Sentinel). His [Herd Gnarr](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herd+Gnarr) beat Johan down to 16, and Rich passed. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/R8_Sadeghpour.jpg)*Sadeghpour plays the board.*
+![](https://i.ormos.uk/a6/db/a6dbeff4923779338c9195c6dbea40462fa0b18ef76baea4f1217b9832f4e464.jpg)*Sadeghpour plays the board.*
 
 Johan bashed with his team to take Rich to 14, then played [Cockatrice](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cockatrice). Rich, meanwhile, made that [Tolarian Sentinel](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Sentinel) and used his Shapeshifter again as a Magus to kill the opposing Magus. Time was running tight and play was fast when Johan dropped his bomb - [Pyrohemia](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrohemia).
 

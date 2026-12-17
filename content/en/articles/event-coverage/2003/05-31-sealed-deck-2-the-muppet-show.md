@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a983.jpg)
+![](https://i.ormos.uk/c8/89/c889a7483ab85580794fa038c9ec79341600cdfb8ac69f02ff05b415584ac005.jpg)
 
 Mike Turian swears the name "The Muppet Show" wasn't his idea, although it is goofy enough to be his. He claims Jeff Cunningham and Eugene Harvey came up with it, and now each of them is supposed to be one of the Muppets. Mike was originally Fozzie Bear, but he really wanted to be Gonzo. So now Jeff has assumed the role of Fozzie. Eugene, of course, is Kermit the Frog.
 
@@ -65,7 +65,7 @@ They immediately discounted black-white Clerics since there were no good black C
 
 They did have 24 playable black cards, including big beaters like [Nefashu](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nefashu) and Phage. Turian wanted to put blue with the black, keep red-green, and make red-white as well. Cunningham felt they'd be better of splitting the white with black and blue to make a [Soldier](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier) deck and a Cleric deck, and keeping the red-green. They tried those combinations.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a982.jpg)
+![](https://i.ormos.uk/66/22/6622e7c93101978965a2c5c5a5b01f6c09bb9023e4a15f4bf9a8f66d7493e0fc.jpg)
 
 With the three decks partially built, Mike asked Jeff how the white-black deck looked.
 
@@ -86,7 +86,7 @@ They turned their attention to the blue-black deck.
 
 Lacking confidence in all their current builds, they agreed to switch again. This time black-red, red-white, and blue-green. Convention be damned.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a981.jpg)
+![](https://i.ormos.uk/71/af/71af6a346274016229f607cdddf1905b91583729ab11c264dc050aa6c5f2146e.jpg)
 
 Turian's newest deck was black with five red cards; it tried to be a fast deck, but it really wasn't. Eugene, meanwhile, was cobbling together a red-white Goblin theme with an out-of-place [Cloudreach Cavalry](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudreach+Cavalry), and a blue splash of just [Aven Fateshaper](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fateshaper).
 

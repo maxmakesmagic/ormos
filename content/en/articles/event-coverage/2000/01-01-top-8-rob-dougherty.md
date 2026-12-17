@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/702.jpg)
+![](https://i.ormos.uk/cb/e9/cbe9ac94b8158941cf7e5cf918e1a7da1abf9ccf895c8c439e817bdbae114fd2.jpg)
 
 Rob Dougherty of Your Move Games made Top 8 in 1999 Pro Tour New York. Since then, he has had some top performances with his team, although he has lacked the top individual finishes. "This whole year, my best individual performance was Top 64 at Worlds. It's good to have a really good individual performance again," the 31-year old says. 
 

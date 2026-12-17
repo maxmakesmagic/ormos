@@ -44,7 +44,7 @@ archive_source:
   sha256: 9703bd3256e1cfd3c136b36f8f2def4372a4a9b5442595b119f0b67f6827e9ae
 render_recovery: []
 ---
-![Arcbound Ravager](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)
+![Arcbound Ravager](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)
 
 One of the questions coming into the tournament was just how big a part of the metagame Ravager Affinity decks would be. U.S Nationals often has a lot of hate for the best deck(s) coming out of Regionals, and the best deck this time was clearly the one that won more than 50% of the slots. Therefore, choosing to run "the best deck" would place you in a precarious position, as current Affinity decks have little variation in their design, which would make them easy to plan for.
 

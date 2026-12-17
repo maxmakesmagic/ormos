@@ -61,7 +61,7 @@ render_recovery:
   - Mountain
   occurrences: 2
 ---
-![](http://www.wizards.com/sideboard/images/gpcol04/db1.jpg) As anyone who has ever played Sealed Deck well knows, shuffling your deck is one of the most vital processes a player faces every round. A quick walk around the play area saw players groaning as they laid down their third swamp and gripping a pair of Tangle Golems or mulliganing when their initial seven featured the only two Mountains in their deck and none of their red spells.
+![](https://i.ormos.uk/7f/63/7f63c94dac9442ec97353bd5ab5e3f38c9a61398d2d15a182d82b912e8651f82.jpg) As anyone who has ever played Sealed Deck well knows, shuffling your deck is one of the most vital processes a player faces every round. A quick walk around the play area saw players groaning as they laid down their third swamp and gripping a pair of Tangle Golems or mulliganing when their initial seven featured the only two Mountains in their deck and none of their red spells.
 
 Are those draws the result of true randomization or poor randomization? It is impossible to tell but if you watched these players shuffle ferociously for the next game you could tell what they thought was to blame. For most players shuffling is a cocktail of mathematics and superstition and we talked to some of the players in attendance what pregame rituals they went through to achieve true randomization.
 

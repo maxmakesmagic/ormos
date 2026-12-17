@@ -53,7 +53,7 @@ archive_source:
   sha256: fd5796599a94b985f39622e8f60aa623f38e613048bf2b57c58b6406509618c9
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a907.jpg)
+![](https://i.ormos.uk/69/06/6906f85bc3f065611e043f1dfd1352ab16bb24a0f945650c3fa42b70ec686861.jpg)
 
 Sometimes creativity can give you the edge in an uncertain metagame, and sometimes it just gives you a bad deck. Rob Dougherty is playing a brand new deck he concocted before the tournament called "Umbrella Corp" (A tribute to Resident Evil) based on Zombie Infestation, Obliterate, and Bearscape. He's gotten one win for his efforts and sits at 1-3-1.
 
@@ -64,7 +64,7 @@ Wolf: "This is the pity feature match."
 
 Dougherty, sporting the brand new gold wedding band, led off with an Underground River. "What's so weird about that?" asked Wolf. Dougherty played a Yavimaya Coast second and Wild Mongrel. "That's a little weirder, ok, not that weird," said Wolf, still wondering what all the hullabaloo around Dougherty's deck was.
 
-![](http://www.wizards.com/sideboard/images/usnat02/a911.jpg)
+![](https://i.ormos.uk/74/2e/742e8b9057e02e5eb885ee40a80c00da979d0d1447ecc1b071505a1cbbbb7f91.jpg)
 
 Wolf had a very aggressive start – a Nightscape Familiar and a turn-3 Possessed Aven. Dougherty then started building his combo – Zombie Infestation then Bearscape. Wolf hung tight with his familiar and kept attacking in the air.
 
@@ -80,7 +80,7 @@ Dougherty 0 – Wolf 1
 
 Rob led off with a Llanowar Wastes and passed the turn. Andrew played a Swamp and a Duress, revealing Zombie Infestation, 2 Chainer's Edicts, a Blurred Mongoose, a Bearscape, and a Deep Anlysis. "Look at all this interesting stuff—hey, there's no more land in here!" He chose the Infestation.
 
-![](http://www.wizards.com/sideboard/images/usnat02/a912.jpg)
+![](https://i.ormos.uk/28/e0/28e0e9b02b290dec2d20900578876a7b55d91a773c1d1f5bf52b08686c23fff7.jpg)
 
 Dougherty drew a bunch of land in a row, and started casting spells – Mongoose, Edict the Nightscape Familiar, Bearscape, Deep Analysis, and Duress one of Wolf's THREE Fact or Fictions.
 

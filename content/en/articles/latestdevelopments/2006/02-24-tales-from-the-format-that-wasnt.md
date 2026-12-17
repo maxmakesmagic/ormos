@@ -103,7 +103,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Promise%20of%20Bunrei)](https://web.archive.org/web/20060224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise%20of%20Bunrei)
+[![](https://i.ormos.uk/bc/23/bc236b59834efae0334717094533827ef31c97c6d2fb4a5014e7c4acc67452e7.jpg)](https://web.archive.org/web/20060224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise%20of%20Bunrei)
 
 Before the Izzet copied their first spell, before the Golgari dredged their first corpse or the Selesnya grew their first Saproling, R&D had to figure out just what the *Ravnica* block should bring to the table in Constructed play.
 
@@ -253,7 +253,7 @@ What we learned from this deck was that we wanted Boros and Selesnya aggro decks
 </div>
 </section>
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kokusho,%20the%20Evening%20Star)](https://web.archive.org/web/20060224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho,%20the%20Evening%20Star)
+[![](https://i.ormos.uk/70/d3/70d3428dd332ce2ac26fdc265d25ce43a074f70c021c9da1ca454e824a7c20b7.jpg)](https://web.archive.org/web/20060224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho,%20the%20Evening%20Star)
 
 Here's the deck that eventually dethroned White Weenie. While nowhere near the sleek, tuned machine that Frank Karsten took the finals of Worlds last year, this deck did a good job on capitalizing on the [Greater Good](https://web.archive.org/web/20060224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good)/Dragon interaction and staying alive until it could get there.
 

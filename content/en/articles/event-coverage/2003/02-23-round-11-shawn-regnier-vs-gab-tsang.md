@@ -46,7 +46,7 @@ render_recovery: []
 ---
 It’s a clash of the Old School Titans! The original Juggernaut, Gab Tsang, has been tearing up limited tournaments since way back, and now makes his home on Magic Online while showing up at occasional tournaments to post strong finishes. Shawn Regnier is less habitual about his top-level competition, having all but retired ages ago. Still, he likes to come back and shoot spells with the best of them, and never fails to draw a crowd of spectators when he does.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a933.jpg)
+![](https://i.ormos.uk/88/8e/888e50f284e88949b14ae1626b4ff47aedd2827b8aeffb8dfa0a613af9fea88c.jpg)
 
 Tsang came out, guns blazing with a [Goblin Sledder](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder). Regnier matched with [Birchlore Rangers](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers). Already, it was obvious that draft is a much, much faster format than Sealed Deck. Regnier continued his mana curve when Tsang missed his, tapping out on his second turn for a Wirewood Harvester. Tsang made a creature with everybody’s favourite turn three play, which Regnier’s [Elvish Warrior](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior) simply laughed at. The Insect that the Harvester made was just gravy.
 
@@ -57,7 +57,7 @@ The morph ([Patron of the Wild](https://web.archive.org/web/20030223000000/https
 *“You played that as a sixth? I would’ve saved that for cycling.”* – Shawn Regnier  
 *“Oh, really?”* – Gab Tsang
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a936.jpg)
+![](https://i.ormos.uk/54/6b/546b76b41efa7e9c718fd87385d197ef500e393f0be054602f1a18409e7c6336.jpg)
 
 The sixth land allowed Tsang to play his Polluter, while the Buzzard served through the air. The ground was locked- a replacement [Elvish Warrior](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior) and Gourna for Regnier; a [Gempalm Polluter](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Polluter), morph and [Gluttonous Zombie](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gluttonous+Zombie) for Tsang. A second morph joined the first on Tsang’s side. Buzzard and [Gluttonous Zombie](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gluttonous+Zombie) traded blows. Then Tsang tapped seven. [Kilnmouth Dragon](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kilnmouth+Dragon) hit the table.
 
@@ -71,7 +71,7 @@ Once again, [Birchlore Rangers](https://web.archive.org/web/20030223000000/https
 
 *“Who doesn’t have morph in their hand?!”* – Guess who.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a935.jpg)
+![](https://i.ormos.uk/2a/1f/2a1fc35c54b74e3e94ea32688f56f8e2f5229ad9026e6226c977e8532504d5b8.jpg)
 
 Unlike Regnier, Tsang did have a morph, which, when twice as large as one of Regnier’s creatures, forced him to now consider alternate routes. Regnier played a Plains, bringing out “Hmmm…” from Tsang, but it was only used to bring out a [Screeching Buzzard](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Buzzard). [Embermage Goblin](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embermage+Goblin) came out to try and pick off Regnier’s army, but Regnier tapped six and played [Brontotherium](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brontotherium) on turn five (Rangers). It was a question of “Avalanche or no?”, and Tsang’s expression evidently said “No.”
 

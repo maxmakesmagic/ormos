@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_14)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_14)
 
   
 [Mamoru Nagai  
@@ -76,7 +76,7 @@ Samuele Estratti
 Paulo Vitor Damo da Rosa  
 (Wolf Run Ramp) 
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_1)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_1)
 
   
 [Quarterfinal  
@@ -97,7 +97,7 @@ Well, after Samuele Estratti started this weekend with a 9-0 record (making some
 
 But if he's going to earn his second Pro Tour Top 8, he's going to need to beat a player who nobody wants to face in order to get there. Paulo Vitor Damo da Rosa (PV), an all-time great who now finds himself within arm's reach of the ninth Pro Tour Top 8 of his career.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r16_estratti_vs_PV.jpg)
+![](https://i.ormos.uk/bc/b4/bcb4e0cde1c295ae606d9a22c04fb14ee71c72080664cabde13410fd3f8016ee.jpg)
 
 *Samuele Estratti wants to prove that his Pro Tour win could be done again. Paulo Vitor Damo da Rosa wants to add a ninth Pro Tour Top 8 to his record. And in the final round, only one of these players will make their way onto the Sunday stage.*
 
@@ -115,7 +115,7 @@ A second [Huntmaster of the Fells](https://web.archive.org/web/20120210000000/ht
 
 A ninth land off the top of his deck and an [Inferno Titan](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) (that PV could now resolve through Estratti's [Mana Leak](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)) changed all that.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r16_pv.jpg)
+![](https://i.ormos.uk/27/7d/277de329a9ea7043b9b7fdab818b08e712fb0b302dea27cda0e95474dc8fbb67.jpg)
 
 *PV turns things around with an [Inferno Titan](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan).* 
 
@@ -137,7 +137,7 @@ Estratti's next attack left PV at 5 and forced the Brazilian Pro to pass a turn 
 
 Realizing that he needed to make a move fast, PV again tried to resolve an [Inferno Titan](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan), this time with three extra mana available that he could use to pay for a [Mana Leak](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r16_estratti.jpg)
+![](https://i.ormos.uk/b6/be/b6be750ad0d046c36fabfb123bc14fd452f91d81ab32f383857fe4fbdfa51786.jpg)
 
 *Estratti puts his opponent in a bind* 
 

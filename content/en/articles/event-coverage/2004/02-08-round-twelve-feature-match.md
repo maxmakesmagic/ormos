@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Ellis shows off his Reed Richards impression.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/r12fm1_1.jpg)
+![Ellis shows off his Reed Richards impression.](https://i.ormos.uk/be/56/be56c81d555b5b30cbd4ba42cbfe4cb559a2b3c385bb5391e8ebfef36b640abf.jpg)
 
 Chad Ellis recently returned to shores of this country after a job assignment relocated him to Germany for the last few years. Without the camaraderie of his YMG teammates and combining the rigors of a new job and the attentions of a new bride he found little time for Magic. He is back in the New England area and is collaborating with old teammate Rob Dougherty to publish a board game in the near future.
 
@@ -119,7 +119,7 @@ Walls - 1 Ellis - 0
 
 Gabe opened on the draw with an [Auriok Transfixer](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Transfixer) after Chad opened with Seat of they Synod. Chad played a Morningstar and Gabe had a [Copper Myr](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr). Chad played a [Frogmite](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) but Gabe had the Longbow and killed the Worker making a 3/3 [Frogmite](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite). 
 
-![Trustworthy gentleman or tricksy tricksy? You decide.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/r12fm1_2.jpg)
+![Trustworthy gentleman or tricksy tricksy? You decide.](https://i.ormos.uk/0a/23/0a234e0422e15eb733eeae97d407e980a88c841c06bab157f5f3f32165551087.jpg)
 
 Chad had a [Wizard Replica](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica) and Gabe played a [Skyhunter Cub](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub). Chad got in for one with his Replica and then Consumed the Spirit of the [Auriok Transfixer](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Transfixer). Gabe [Arrest](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest)ed the [Wizard Replica](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica) and played out his hand-a Glavemaster and [Pteron Ghost](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pteron+Ghost). 
 

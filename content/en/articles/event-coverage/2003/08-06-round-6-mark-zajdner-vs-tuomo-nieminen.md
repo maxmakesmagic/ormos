@@ -44,7 +44,7 @@ archive_source:
   sha256: 0e577b62bc378722a24f368c725f205811c487bb5c6327e627a1b01e9c5d7f51
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a875.jpg)
+![](https://i.ormos.uk/eb/ea/ebeaae3de2b8ea39401828a3dc7c2427eba87d58def6330625cb7d65cb623006.jpg)
 
 Mark Zajdner is an up and coming player from Canada. Mark is a Pro Tour cut-up and he is better known for his off the field antics than his play right now but players who know him are waiting for his bust out performance. He is sitting on a 5-0 record playing Red-White Slide with [Burning Wish](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish). 
 
@@ -56,7 +56,7 @@ The most interesting thing about the first few turns of this game was that Tuomo
 
 [Temple of the False God](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+the+False+God) gave Mark enough mana to pick up the [Dragon](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon) and play it the next turn. In between those turns, Tuomo played a [Mirari's Wake](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) and began to cycle with his [Compulsion](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion) in search of an answer. With [Astral Slide](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) on the table he needed to get rid of that before he could deal with the dragon so he cycled away a pair of [Wrath](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath)s.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a877.jpg)
+![](https://i.ormos.uk/0c/6f/0c6f133adb04cf9ebbb0516cd96431512691f72c8d5b147cc76fa862d75290d9.jpg)
 
 Tuomo bought turn after turn with [Moment's Peace](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace) cast from his hand. Mark made seven soldiers EOT and hoped for the best. After a [Moment's Peace](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace) was flashed back Mark tried to count how many were played from his hand, "Can I see your graveyard? Yup, more where that came from." He played another [Eternal Dragon](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon).
 
@@ -82,7 +82,7 @@ Tuomo doesn't say much but when he does... "Actually I have already done it a th
 
 Zajdner kept his openers but when Tuomo wavered Mark prodded him. "You like what you see? So-so?" After some debate he mulliganed and kept his next six cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a876.jpg)
+![](https://i.ormos.uk/b3/b8/b3b89a386d6a312b968c412a54f26143323e0c3294e0502ba69b0939bedfd5ba.jpg)
 
 Zajdner played an [Astral Slide](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) and a few turns later made three tokens with a Decree. When his opponent cast [Wrath of God](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), Zajdner—never one to miss a gag--cycled a [Dragon](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon) and removed a token from the game with his Slide. He cycled a Steppe EOT as well.
 

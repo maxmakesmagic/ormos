@@ -44,7 +44,7 @@ archive_source:
   sha256: 43133437331e172aa2f148fa73241bd85b3ba9efa6a1301381d51c03afba3f94
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a956.jpg)
+![](https://i.ormos.uk/9d/3f/9d3f9c1b92dd17dc2a5644f23e0d3e6c9afa355951250f0a5a6685e780cc7eee.jpg)
 
 We started this round with an example of good sportsmanship between both players, who were laughing and joking with each other. Christophe Haim made his first Pro Tour Top 8 last week in Osaka.
 
@@ -64,7 +64,7 @@ Good mood was still present at the table and both players kept talking about the
 Amiel decided to go first and kept his hand, while Haim took a mulligan.  
  After some land dropping, Christophe started the hostilities with [Seton's Scout](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%27s+Scout). A Hydromorphic Guardian joined his forces. On the other side of the table, a [Possessed Centaur](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Centaur) and a [Carrion Wurm](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm) had been cast. Tenenbaum then cast [Crippling Fatigue](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Fatigue) twice to clear the table and attacked with his beasts.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a957.jpg)
+![](https://i.ormos.uk/3a/fe/3afedef427b6462864497c6b7d416cd46baa8d6500afec2afa2fdb35adbd3d26.jpg)
 
 A Petravrak removed a land on Tenenbaum's side and hoped for reinforcements. A Kamahl then hit the ground on Haim's side to kill the Centaur while a Waste away took care of the pit fighter. At eight life Haim decided to let the [Carrion Wurm](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm) deal no damage by removing three cards from his graveyard.
 

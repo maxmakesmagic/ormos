@@ -44,7 +44,7 @@ archive_source:
   sha256: 293ace896bc359a81c9c4bbac8d58a992981680f4ec5093f2103291a9f8d4be5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/346.JPG)
+![](https://i.ormos.uk/78/b3/78b347d675dca8c7bd443c48b5b6b99a2d6f5e833d2644856c75a12b39f5d2e9.jpg)
 
 When Johan Franzén came to the 2000 European Championship, his goal was to make top 64 so that he would make some money. The 20 year old Swede ended up making money, but a lot more than he had expected. After finishing in the top 8, Johan will take home at least 2000 dollars. Not bad, considering the fact that he didn't playtest at all.
 

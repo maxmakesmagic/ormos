@@ -213,7 +213,7 @@ render_recovery:
   - Giant Solifuge
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R4_Mitsuya.jpg">&#10;      <i>三津家 和彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e5/f2/e5f25f0d605ea21c9e0e75a64b66c6ae333d955b053099297a17b0b3a480f537.jpg">&#10;      <i>三津家 和彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 日本王者の登場だ。現・日本王者の諸藤 拓馬（福岡）が参戦していない今大会。スポットを当てたのは[2002年日本選手権](/uzb/articles/event-coverage/2002/05-30-2002-japan-nationals)の王者、三津家 和彦である。
 
@@ -258,7 +258,7 @@ render_recovery:
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R4_Saito.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b0/41/b041c3f953152aa1df937316152a234bd1c5fccb837af9091767ddb8a6ffa581.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **齋藤**　「グルールビートダウン！」
 

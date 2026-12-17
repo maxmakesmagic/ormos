@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/r7fm1_1.jpg)
+![](https://i.ormos.uk/41/21/4121dc4696019317f711d3abd6378053ba4980a928098026d37a416edbbffd81.jpg)
 
 For the last few years Itaru Ishida was the favorite to break the Japanese drought at the Pro Tour. Whenever talk turned to who would be able to break through and finally win Japan a Pro Tour, Ishida's name would always end up on a very short list. Now that Kuroda had taken the pressure off with his historic win in Kobe perhaps Ishida can start to experience the same type of success that he has had on The GP circuit--he has made the Top 8 of almost every Grand Prix he has taken part in.
 
@@ -77,7 +77,7 @@ Ishida - 1 Chua - 0
 
 Chang sighed as he looked at one land in his opening seven. Down a game and on the play there was no chance he would keep it. Despite that logic he kept the next six and opened with [Krark-Clan Shaman](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Shaman) with only a [Mountain](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) and a hope for more.. The two players shared a grin when Ishida played his own Shaman.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/r7fm1_2.jpg)
+![](https://i.ormos.uk/d8/22/d822dbb8bdcdc1e355b6d48b0d89b08c6af754a7adc48b899d18794b38ffbfce.jpg)
 
 Chang Bolted the Shaman and got in for one. He only had one land and Ishida had [Arcbound Worker](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker) and [Hematite Golem](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem) on the board before Chua found land number two and made a [Silver Myr](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr). Ishida played an [Ogre Leadfoot](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Leadfoot) after getting on for two.
 

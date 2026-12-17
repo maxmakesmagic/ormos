@@ -77,7 +77,7 @@ Lands' basic idea is "who needs spells when you can continuously play lands with
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible+of+Worlds)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)
+[![](https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)
 
 Ordinarily, decks require spells and lands to cast those spells. This deck shows strength in that it fulfils both roles with lands.
 

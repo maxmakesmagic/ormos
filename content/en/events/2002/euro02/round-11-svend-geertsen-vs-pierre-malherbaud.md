@@ -55,7 +55,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/euro02/a858.jpg)
+![](https://i.ormos.uk/bf/60/bf6030123c9a590bdfdb7f3251d138f02e7222081f2be5c15ea93471411c4e3d.jpg)
 
 Both players kept their hands and just dropped lands for a couple of turns until Svend broke the ice on turn two with a Wild Mongrel.
 

@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Mason Peatross* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/801.jpg)
+![](https://i.ormos.uk/ea/1c/ea1caadb50051a9f64400de3ad00dd2d53de99e9e83692f5c90f2dad9591eae8.jpg)
 
 In a Mark Rosewater special, all four matches this round feature top Japanese players. Billy Jensen found himself squaring off against Grand Prix Hiroshima winner Masayuki Higashino. Higashino is playing a controllish blue/black/white deck with multiple tappers and Probes, while Huey is playing the ultimate in creature destruction and quick beats - "red/black attack." 
 

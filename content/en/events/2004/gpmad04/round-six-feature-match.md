@@ -85,7 +85,7 @@ render_recovery:
   - Slith Bloodletter
   occurrences: 42
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/r6fm1_1.jpg) Gutierrez is another trial winner riding his deck to a perfect score so far. Across from him sits a player we have been calling a veteran for years. Levy is a perennial top finisher in European Grand Prix's and was one of the victims of the huge crowd in Grand Prix Munich (where despite over one thousand players only sixty-four reached the second day, meaning a 7-1-1 score was NOT enough for day two).
+![](https://i.ormos.uk/20/05/2005d744e4822b87d73f36311d9330f39a3d80dd96f256672910a78217dd92e2.jpg) Gutierrez is another trial winner riding his deck to a perfect score so far. Across from him sits a player we have been calling a veteran for years. Levy is a perennial top finisher in European Grand Prix's and was one of the victims of the huge crowd in Grand Prix Munich (where despite over one thousand players only sixty-four reached the second day, meaning a 7-1-1 score was NOT enough for day two).
 
 ### Game 1
 
@@ -125,7 +125,7 @@ The only plan Demetrio could come up with was to swarm Levy. He played Cobalt Go
 
 But the Spanish wasn't out of it yet. He tapped six mana and showed his own power rare: Prismatic Angel. Glissa ate up the last artifact and Chittering Rats took the last card out of Gutierrez's hand.
 
-![](https://www.wizards.com/sideboard/images/gpmad04/r6fm1_2.jpg)
+![](https://i.ormos.uk/a7/f9/a7f948ed8f9dd02e7ab2af511d3a45acdeaa60c49c84eb6df31c75575b9659ba.jpg)
 
 With the table under control Levy started dropping creatures, staring down the lone Angel. Eventually he sent Slith Bloodletter, Chittering Rats, Copper Myr and Acrbound Crusher into the Red Zone. Demetrio sank to five.
 

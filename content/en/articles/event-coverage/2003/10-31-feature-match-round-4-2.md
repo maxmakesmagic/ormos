@@ -44,7 +44,7 @@ archive_source:
   sha256: a854cee1945f7762d8ffef6b5bbc88d27a9c0a1a9d912b0b6de5610aa938023c
 render_recovery: []
 ---
-![Round 4 Feature Match: Wise vs. Baberowski](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/953.jpg)
+![Round 4 Feature Match: Wise vs. Baberowski](https://i.ormos.uk/62/75/6275dedc844294369dcd134fcf78c6bdcf133e825253f86561c103a5dbd89c6a.jpg)
 
 Gary Wise and Dirk Baberowski are former teammates meeting for the fifth time at the Pro Tour. Wise is up 3-1 in the series, although Dirk has the momentum with the most recent one being decided in his favor. At Pro Tour Chicago in 2000, Dirk actually taught Gary how to play his blue/white deck in the hallway before the tournament started. Specifically, he told him to bring in his [Disrupting Scepter](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupting+Scepter)s against Green/Red because you needed to knock out the [Obliterate](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate)s from their hand.
 
@@ -62,7 +62,7 @@ Gary won the right to play first, but had to throw his first seven back. Dirk, i
 
 Gary, suitably impressed, responded with, "Could anything in Magic be more profound?"
 
-![Dirk Baberowski, unshaven, unkempt](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/954.jpg)
+![Dirk Baberowski, unshaven, unkempt](https://i.ormos.uk/c5/1b/c51b560c807b72c522ca67b822ff6e45df07ce5fba01da9be4c8e1f830e38d86.jpg)
 
 Gary kept the new hand and led with [Ancient Tomb](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb) followed by a [Chalice of the Void](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) set to one. The players simply laid lands and said go for a few turns, until Gary [Tinker](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)ed away his Chalice, finding a [Gilded Lotus](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus). Dirk could now play his [Voltaic Key](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key) but still had nothing beyond that.
 
@@ -101,7 +101,7 @@ He [Tinker](https://web.archive.org/web/20031031000000/https://gatherer.wizards.
 Dirk: "Tap everything, take four \[from the Tombs\]. My turn."  
  Gary: "That's fair."
 
-![A petulant Wise](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/952.jpg)
+![A petulant Wise](https://i.ormos.uk/c1/f0/c1f02bdced8b52dfe24e7ee9d21beaf3b30d3738be75b90ef8086e905fa9f160.jpg)
 
 Dirk then cast [Urza's Blueprints](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Blueprints), a key card in the matchup. Gary still had no blue mana, and when he did draw a [Seat of the Synod](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod), Dirk had the [Gainsay](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) for his [Tinker](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker). He briefly considered using [Voltaic Key](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key)s to cast [Stroke of Genius](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stroke+of+Genius) that same turn, but opted not to as the damage from his [Ancient Tomb](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb)s would take him down to two. Instead he untapped, made ten mana (falling to four life), and cast [Stroke of Genius](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stroke+of+Genius) for seven cards, followed by "Done."
 

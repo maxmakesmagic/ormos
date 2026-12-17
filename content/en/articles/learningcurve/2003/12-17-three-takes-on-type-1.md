@@ -459,7 +459,7 @@ Finally, I turned to Scott McCord who has turned his attention from playing high
 
  
 
-![Brainstorm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
+![Brainstorm](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)
 
 The deck is easily capable of winning on turn two although it is vulnerable to targeted hand destruction and mana disruption. A couple of well-aimed [Wasteland](https://web.archive.org/web/20031217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland)s can ruin its whole game. I found it interesting that Scott, Steve and Mike all played four copies of the innocuous looking [Brainstorm](https://web.archive.org/web/20031217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm). Scott claimed it was the most powerful card in Type 1 that is not restricted—especially since the introduction of the fetch lands. he related a story about Mikey P playing Type 1 against Brian Weissman in San Diego at this past US Nationals.
 
@@ -475,7 +475,7 @@ To close my talks with each player I asked them to identify the top 20 cards in 
 
  
 
-![Mana Drain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Drain)
+![Mana Drain](https://i.ormos.uk/7c/1f/7c1f2ee3b55541af5716e42e23fbc41210127e7ecacf43b03a6da8423a86da08.jpg)
 
 1 [Mana Drain](https://web.archive.org/web/20031217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain)  
  2 [Ancestral Recall](https://web.archive.org/web/20031217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall)  
@@ -536,7 +536,7 @@ To close my talks with each player I asked them to identify the top 20 cards in 
 
  
 
-![Black Lotus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)
+![Black Lotus](https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg)
 
 1 [Black Lotus](https://web.archive.org/web/20031217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)  
  2 [Ancestral Recall](https://web.archive.org/web/20031217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall)  

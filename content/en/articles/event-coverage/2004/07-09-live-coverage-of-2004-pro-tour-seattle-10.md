@@ -50,7 +50,7 @@ Team[www.ImpulseMagic.com](http://www.impulsemagic.com/) was once known as Alpha
 
 Fuller and De Rosa found themselves watching their teammates play their matches as they were informed that they will be deck checked. When Fuller found out about the deck check, he responded "Oh, that's funny! Just me right? Not the whole table, huh."
 
-![Heartseeker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartseeker)
+![Heartseeker](https://i.ormos.uk/47/d3/47d3b18384ba436dbc41abb8bdb97dafd4ea5634d06bc1b84def1425833054db.jpg)
 
 Boeken had already finished beating Stark in Game 1 before either of the other games began. The combination of [Slith Ascendant](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Ascendant), [Raise the Alarm](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm), [Soldier Replica](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+Replica) and [Blinding Beam](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam) had fought off Stark's [Grab the Reins](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins) to win the first game of the match for [www.ImpulseMagic.com](http://www.impulsemagic.com/).
 

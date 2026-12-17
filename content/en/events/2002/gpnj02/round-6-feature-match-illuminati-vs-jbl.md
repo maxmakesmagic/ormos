@@ -303,7 +303,7 @@ render_recovery:
 ---
 Zvi built up his defense right from the start, with Patrol Hound and Hypochondria. Phantom Nomad made things even better, and Berkowitz only had two gray ogres out as defense. They swung back and forth for four damage total, and Berkowitz brought out a strong defender in Dreamwinder. Zvi summoned a second Phantom Nomad and ended his turn, content to halt Berkowitz's attack. Frightcrawler was able to get through Zvi's defenses a bit, and was joined by Zombie Assassin. Zvi brought out Dwarven Driller, which is either great, horrible or underrated depending on who you talk to. Berkowitz took the first game.
 
-![](http://www.wizards.com/sideboard/images/gpnj02/916.jpg)
+![](https://i.ormos.uk/f9/c6/f9c6aa87c54804dd440e87569de1bcf73bee4eae6a90c8b793bf6d1f696de5d0.jpg)
 
 Landis opened against Gary with Stern Judge and Militant Monk, while Gary cast Chatter of the Squirrel twice, followed by Rabid Elephant. Landis' board became more impressive, as he brought out Teroh's Faithful, Cephalid Inkshrouder and Mystic Zealot. Prismatic Strands stopped a Morbid Hunger's attempt at removal, and Kirtar's Desire nullified the Elephant. Landis' defense locked up the board, and he easily took the first game.
 
@@ -335,7 +335,7 @@ Landis had a Stern Judge, and played Chainmail on it. Gary swung with his team a
 
 Gary- "Two Faceless Butchers is pretty good. He tends to win games."
 
-![](http://www.wizards.com/sideboard/images/gpnj02/917.jpg) Wormfang Turtle held down the ground even more for Shvartsman, and was followed by a huge Breakthrough. Wormfang Drake and Aven Windreader came out soon after. Bridy busted through with an attack, and Shvartsman lost both of them, and was left with Aven Flock. However, he untapped and summoned Mystic Zealot and Vigilant Sentry, and had threshold. Bridy scooped soon after.
+![](https://i.ormos.uk/83/b6/83b60c6fef780927ded87dce99fd0862842df2d316708a3955250386dd5af497.jpg) Wormfang Turtle held down the ground even more for Shvartsman, and was followed by a huge Breakthrough. Wormfang Drake and Aven Windreader came out soon after. Bridy busted through with an attack, and Shvartsman lost both of them, and was left with Aven Flock. However, he untapped and summoned Mystic Zealot and Vigilant Sentry, and had threshold. Bridy scooped soon after.
 
 Gary mulliganed down to four, yet he put up a fight. His Nantuko Calmer held down the ground, and Faceless Butcher removed Angelic Wall. Thought Eater left Landis with no cards in hand.
 

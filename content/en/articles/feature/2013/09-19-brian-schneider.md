@@ -61,7 +61,7 @@ render_recovery:
 ---
 ### Brian Schneider, Wizards R&D/Former Pro Tour Player
 
-[![Magic Pro Tour Hall of Fame](http://archive.wizards.com/magic/images/tournamentcenter/halloffame.jpg "Magic Pro Tour Hall of Fame")](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg "Magic Pro Tour Hall of Fame")](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hof/welcome)
 
 *Editor's note: Over the course of the voting, we will occasionally be posting ballots of voters who wish to make their choices public, along with any additional analysis they used to come to their decisions. If other Selection Committee members wish to provide analysis and explanation of their votes for publication, click here.*
 

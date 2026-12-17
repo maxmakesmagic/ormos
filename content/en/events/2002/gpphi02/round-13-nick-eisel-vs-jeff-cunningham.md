@@ -128,7 +128,7 @@ render_recovery:
   - Spy Network
   occurrences: 119
 ---
-![](http://www.wizards.com/sideboard/images/gpphi02/a880.jpg)
+![](https://i.ormos.uk/13/ab/13abf5584a554cebe5ca5be34fd71555fd2ba57cdbcdaa3317f2260795dcbeb3.jpg)
 
 Nick Eisel has been making waves in the Grand Prix today, both for his success as the #1 ranked player on Magic Online, but for his sometimes-startling Rochester picks that have ruffled the feathers of more than a few pods. Still, it's really hard to argue with success - and success is his watchword today, with a 12-0-1 record. He's almost certainly guaranteed a berth in the Top 8, win or lose - he's just in it for the ratings points.
 
@@ -156,7 +156,7 @@ Cunningham laid a Nantuko Husk and began to cast another spell, hoping to throw 
 
 "You could still make it," Eisel said with the air of a coach bucking up his players for the Homecoming game, convincing Cunningham that the Top 8 didn't really depend on pulling out a win here. "You *could!*" 
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a881.jpg)
+![](https://i.ormos.uk/78/ab/78ab3fc9b253da4c2b0d56f743864a9aa94fe7d538556bd13ee1a29d0d697f22.jpg)
 
 Cunningham chose to go first, and led off with the ever-popular Wretched Anurid; Eisel responded with a Wirewood Herald, which chumped and died the next turn, only to go fetch a Wellwisher to stave off the early beats. Cunningham created a Nantuko Husk, fetching an appreciative "Nice" from Eisel.
 
@@ -172,7 +172,7 @@ Cunningham sacrificed the Goblin to the Husk to remove the last creature, the lo
 
 Eisel laid a morph, and the Husk became a wall come Cunningham's next attack phase. The two morphs traded without the slightest sign of demorphing, while Mauler and Elf dropped Eisel to eight; he thumped his deck, looking for an answer. He laid a Spitting Gourna, which may not have been the answer he wanted; Cunningham sent with just the beast, daring Eisel to lose his only defense. Eisel declined, dipping into four life. 
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a882.jpg)
+![](https://i.ormos.uk/68/d2/68d213c90252775fb969e85c95940a12b86ad3791fcdf4fa51feeb02ee3bd149.jpg)
 
 The long stare of life then came, as it was Eisel's turn to decide if there was a way of could survive the next turn, let alone win. He laid a Mistform Wall, passing straight into Cunningham's combat phase; the Gourna and Wall blocked the Mauler, leaving a very lonely wall of defense - a defense that looked even smaller when Cunningham created a Symbiotic Elf. Eisel decided that he didn't want a lonely wall, so he summoned an Arcanis to go along with it; the next attack brought the *second* Symbiotic Elf, making things very difficult - as Eisel was now at a slender one, with only two blockers between himself and certain death.
 

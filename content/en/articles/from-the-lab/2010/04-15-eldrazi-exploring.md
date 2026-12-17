@@ -91,7 +91,7 @@ render_recovery:
 ---
 Hello and welcome back to the Lab! Today, I have good news and bad news. The bad news is I don't have a preview for *Rise of the Eldrazi* today. The good news, however, is that I don't need one; the entire set is up for your viewing pleasure in the [*Rise of the Eldrazi* product section](https://web.archive.org/web/20100415000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/riseoftheeldrazi)! I'm going to be talking about some of these newly revealed cards today, so head over to the full list if you want to keep up. If not, that's fine; I can definitely respect the feeling of opening a pack to discover the new goodies.
 
-[![](http://wizards.com//mtg/images/daily/ftl/ftl86_spoilerBanner.jpg)](https://web.archive.org/web/20100415000000/https://magic.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/riseoftheeldrazi/spoiler)  
+[![](https://i.ormos.uk/50/3d/503dd030209116a5de149eec4c6db9d284171ab44372bf461e621a49b59f4c3d.jpg)](https://web.archive.org/web/20100415000000/https://magic.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/riseoftheeldrazi/spoiler)  
 
 Now, I usually try to refrain from injecting my personal opinions on sets as a whole, or **Magic**al issues of various types, but *Rise of the Eldrazi* has finally caused my Splurging Meter to bubble over. I am personally more excited about *Rise of the Eldrazi* than I have been for a set in quite a while. As someone who values creativity in all aspects, I am frankly tickled pink by levelers, rebounders, totem armor Auras, defenders, Eldrazi Spawn tokens, and of course, the big bad devourers of the multiverse themselves, the Eldrazi.
 
@@ -103,19 +103,19 @@ Instead, I'm going to discuss two cards that are certainly Johnnytastic, and don
 
 Today's first card will be Lightmine Field.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl86_jensd9slsa.jpg)  
+![](https://i.ormos.uk/c1/31/c131d111146d6e92c37ed6a852c69f436753ef4ce8e2447d3e7dc9d7bcce40ca.jpg)  
 
 Minesweeper, Lite
 
 Lightmine Field is a very cool defensive enchantment that does something usually out of white's comfort zone: directly deal damage to opposing creatures ([Sunlance](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunlance) aside). However, the damage is worded in an interesting way. It's not "X damage to each creature" (a la numerous red sweepers such as [Pyroclasm](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)) but "X damage to X attacking creatures." So, the more your opponent swarms you, the more damage Lightmine Field dishes out. 
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl86_textBoxCloseUp.jpg)  
+![](https://i.ormos.uk/cb/b2/cbb21517f96981c35611f5354a52838c86dab28391089b451e9a276f2a4cf519.jpg)  
 
 Even if your opponent's strategy only involves attacking with one big creature, like a [Baneslayer Angel](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) or [Goliath Sphinx](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goliath+Sphinx), you can still bring the Lightmine pain. When the [Goliath Sphinx](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goliath+Sphinx) attacks by itself, it'll be assigned 1 damage. Then, surprise your opponent with a [Snakeform](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snakeform)! Already a great combat trick, [Snakeform](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snakeform) combines with Lightmine Field to instantly kill any attacking creature. [Ovinize](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ovinize) works as well. And if your opponent has a deck with a healthy amount of attacking creatures, Lightmine Field should trip up that plan enough all by itself. If you wanted to tattoo the word "Rattlesnake" on your forehead in a group game, you could pair Lightmine Field with [Death Pits of Rath](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Pits+of+Rath) and watch the groans. Or you could just wait for a giant attack and cast [Shriveling Rot](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriveling+Rot), which would be akin to getting that tattoo at instant speed. Ouch (for both parties).
 
 Of course, Lightmine Field can cause equal discomfort to your attacking forces. It's easiest to play a spell-heavy deck when building with Lightmine Field, as a creature-heavy build will probably self-destruct. The only exception to this would be to also use [Light of Sanction](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Light+of+Sanction). Since Lightmine Field is a source you control, you can throw those two enchantments in a white token deck if you wanted.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl86_minefield.jpg)  
+![](https://i.ormos.uk/21/8c/218cf0fce5adf3002676cb77a6e3fd739a81ba9a53884f927f0820fab6780c80.jpg)  
 
 I wonder, though, if there's any way I can proactively take advantage of Lightmine Field damage to my own forces. My first idea is to use creatures such as [Zealous Inquisitor](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Inquisitor). Swing once with the Inquisitor and pay ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg), and I get to ping something. Unfortunately, there aren't that many creatures like [Zealous Inquisitor](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Inquisitor). I initially thought I had struck gold with the Kor (of *Stronghold*, not *Zendikar*), but [Nomads *en*-Kor](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomads+en-Kor), for example, will only redirect damage to other creatures you control.
 
@@ -178,7 +178,7 @@ A Shiny New Stone
 
 Training Grounds is a gleaming update of that crucially Johnny card, [Heartstone](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone), and it excites me to no end. Item One: [Heartstone](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone) costs 300% as much as Training Grounds. Item Two: Training Grounds reduces activation costs 200% as much as [Heartstone](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone). In fact, the only item [Heartstone](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone) retains is blissful colorlessness, but these days it's quite easy to splash for ![Blue mana](/assets/mana/blue.svg). Basically, Training Grounds is the new [Heartstone](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone). 
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl86_tGikDp0132ssa.jpg)  
+![](https://i.ormos.uk/2f/c0/2fc007041dd101ec560262d047b06d7c18ba613b73880be3953a260f023b82f3.jpg)  
 
 What you should note when dealing with either card is that whatever activated ability you choose to lower the cost of, you can't lower it to "less than one," or zero. I guess technically that could mean .5, but fractions don't exist in **Magic** outside of *Un*-land. (Here's what I want to see in *Un*-3: Four-and-a-Quarter-Tails, which would have "{.5}: Target creature or permanent becomes half-white until end of turn.")
 
@@ -192,7 +192,7 @@ Back to Training Grounds. So to build around this enchantment, your activated ab
 
 **[Sliver Overlord](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Overlord):** I know we just talked Slivers. But one mana to find any Sliver is pretty crazy.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Overlord)](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Overlord)
+[![](https://i.ormos.uk/2b/b4/2bb4cf0286fcfc3b6e9726707a3dd7c7c277e81cd37e008f76cf127412dcde60.jpg)](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Overlord)
 
   
 
@@ -200,7 +200,7 @@ Back to Training Grounds. So to build around this enchantment, your activated ab
 
 **[Izzet Guildmage](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Guildmage):** For ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg), you can deal 15 damage with one [Lightning Bolt](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Izzet+Guildmage)](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Guildmage)
+[![](https://i.ormos.uk/b5/a7/b5a728596aa6c54712b47cf0e2ebcfb366e205f81b120d3a4a1372dcac152845.jpg)](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Guildmage)
 
   
 
@@ -208,7 +208,7 @@ Back to Training Grounds. So to build around this enchantment, your activated ab
 
 **[Dimir Guildmage](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Guildmage):**![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg) to draw a card over and over.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Guildmage)](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Guildmage)
+[![](https://i.ormos.uk/15/d4/15d4cf81d28ecd04a744b6a60f7431704a23e6834ba9b87b9d9e76be87222c67.jpg)](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Guildmage)
 
   
 
@@ -282,4 +282,4 @@ I packed most of the above into that deck list. You could go for the Metathran k
 
 Have fun at this weekend's Prerelease, and we'll see each other next week!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/PRE_ROE-Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100415000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)
+[![](https://i.ormos.uk/78/cc/78cc04a59f7a623fda0aa1814549ce495d7b9501cda25c783bb1c5958872cd4e.jpg)](https://web.archive.org/web/20100415000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)

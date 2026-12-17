@@ -70,7 +70,7 @@ render_recovery:
 ---
 If you're looking for the theme for this round, call it the World of Warcraft matchup. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/fm8_crowd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A sizeable crowd gathered around Kai and Simon.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1c/c5/1cc5bd60f7cea096c1c8d6b4922884d3b1a5750e9986efc4aed81dd288c0b7d4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A sizeable crowd gathered around Kai and Simon.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Carlsson said at dinner Friday night that his playtesting time was radically diverted by the addictive online game in the last two weeks before the Pro Tour, but it hasn't affected his performance at all. He still ended up with a very solid White Weenie deck designed by the remnants of former Scandinavian superteam, Team Punisher. Kai has been known to game a bit himself in the online world of Azeroth, but the German Juggernaut tends to show a bit more restraint than some of his brethren and was instrumental in his design of the Black-White Kite Engine Control deck that has done so well for him thus far this weekend. 
 
@@ -90,7 +90,7 @@ Carlsson 1, Budde 0
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/fm8_carlsson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Simon's White Weenies proved too much to handle.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/cd/e9/cde98ee85ad6bdb74dbacaa40a654e91f93b8cc52e4adb9a5da2e6ed133f3435.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Simon's White Weenies proved too much to handle.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The second game kicked off with a flurry of action, as Budde used early pinpoint removal spells to try and stave off Carlsson's tempo until Kai's bigger spells came online. Tallowisp plus a subsequent Kami of Ancient Law and a Lantern Kami let Carlsson search out Cage of Hands and Indomitable Will while rebuilding his forces. 
 

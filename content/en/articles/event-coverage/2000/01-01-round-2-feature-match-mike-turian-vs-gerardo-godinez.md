@@ -44,7 +44,7 @@ archive_source:
   sha256: 954481f5ee1fd57e5c8fd67a373d569b1e492eec93bde713f37ba9505cd31ad3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/932.jpg)*Mike Turian vs. Gerardo Godinez*
+![](https://i.ormos.uk/d1/19/d11916eeb3ee3465a2d59ec95f2c51bacb965b7479071d9efe3018eec1171323.jpg)*Mike Turian vs. Gerardo Godinez*
 
 Few surprises in deckbuilding have appeared in this tournament so far, but Mike Turian came sporting one of the more interesting decks by far. With seven Familiars including four Nightscapes and three Sunscapes, Turian is able to support high-powered spells such as Probe, Fact or Fiction, Rout, and round his creature base out with Ertai(now corrupted) and Dromar the Banisher. Gerardo brought one of the more common decks to the table using the powerful red and green creatures like Skizzik and Thornscape Familiar as well as the oft-used red burn Ghitu Fire and Urza's Rage. His sideboard, however, held the unique surprise of Bend or Break along with the more common Overabundance. The classic battle of control versus beatdown went to three games, but alas, none of the three were even close.
 
@@ -54,7 +54,7 @@ Turian-Godinez 1-0
 
 The tables turned in game two with Godinez choosing to play first. Godinez came out fast with a turn two Familiar and a turn 3 Raging Kavu. Godinez attacked Mike down to 10 and loosed the Blurred Mongoose on his fourth turn. Trying to buy some time to get set up, Mike Repulsed the Familiar at the end of Godinez's turn. It seemed questionable though that he let the Familiar stay in play through Gerardo's turn, as a kicked Skizzik would have ended the game in a timely fashion. Mike missed a land drop on his own fourth turn. Godinez again sends Fast Kavu and the Goose, and Mike has a Dromar's charm for the 3/1, so only gets knocked to 8. Godinez then has his chance to make a questionable play as he lays a Forest before he casts the sideboard technology he brought, Bend or Break. This caused him to lose and extra land, but it mattered little as the Goose kept pecking and burn soon toasted Mike.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/931.jpg)*Gerardo Godinez*
+![](https://i.ormos.uk/42/67/42673751c9b43e430e6db8955366ef71c2fc89c9581e741e5da7b8815df44374.jpg)*Gerardo Godinez*
 
 Godinez-Turian 1-1
 

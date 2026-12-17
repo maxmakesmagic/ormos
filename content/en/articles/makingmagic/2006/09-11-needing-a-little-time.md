@@ -135,7 +135,7 @@ Suspend is odd in that it is both very simple and very complex at the same time.
 
 ### Birth of a Notion
 
-![Undying_Flames](http://www.wizards.com/magic/images/cardart/SOK/Undying_Flames.jpg%0A%09%09%09)
+![Undying_Flames](https://i.ormos.uk/08/c7/08c7807f4e18be26f1cb5e0f6448f8447c077d8be172b79f12c922a44ea099f7.jpg)
 
 ![Undying_Flames](https://i.ormos.uk/08/c7/08c7807f4e18be26f1cb5e0f6448f8447c077d8be172b79f12c922a44ea099f7.jpg)
 

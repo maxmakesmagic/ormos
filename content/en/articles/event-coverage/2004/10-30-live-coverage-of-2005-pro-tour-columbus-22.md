@@ -65,7 +65,7 @@ Eight different decks, five countries represented, two first-time Pro Tour playe
 **What do you think of your chances in the Top 8?** Pretty good  
 **Fun fact from the weekend:** I won against turn 1 [Phantom Nishoba](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Nishoba).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/west.jpg)*Nicholas West* 
+![](https://i.ormos.uk/22/f6/22f67384eb4f0c45a3b6c79c7c52a1b8e51932cf18930ed62c8065f1988ef0e6.jpg)*Nicholas West* 
 
 ### Nicholas West
 
@@ -103,7 +103,7 @@ Eight different decks, five countries represented, two first-time Pro Tour playe
 **What do you think of your chances in the Top 8?** I'll win the quarters but lose the semis to a horrible matchup.  
 **Fun fact from your Magic career:** I slept through day 2 of GP Oakland
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/ooiso.jpg)*Masashi Ooiso* 
+![](https://i.ormos.uk/b2/de/b2dee85ff6cd264814b62299464562cd89bfd0c431e3bfe3acdb88f927e11207.jpg)*Masashi Ooiso* 
 
 ### Masashi Ooiso
 
@@ -141,7 +141,7 @@ Eight different decks, five countries represented, two first-time Pro Tour playe
 **What do you think of your chances in the Top 8?** I really like my first matchup, but even if I lose, it'll be to Oiso, which I don't really mind.  
 **Fun fact from the weekend:** In both French Nationals and this tournament, I hated all the decks except for Goblins because I never tested Goblins. Yann gave me the deck the night before and my first round was my first game. Oh and I won French nationals.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/nakamura.jpg)*Shuhei Nakamura* 
+![](https://i.ormos.uk/62/cc/62cc620c40974556496fcacd7ee6313bc9d931698f547f9b4691cb15fc669631.jpg)*Shuhei Nakamura* 
 
 ### Shuhei Nakamura
 

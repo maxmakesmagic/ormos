@@ -85,6 +85,6 @@ As cool as that was, the Rosewater match that drew the most spectators was again
 
 Rosewater was in trouble as early as turn four, when Hovdenes rolled up a Lumbering Satyr. Naturally, Rosewater was the only player with a Forest. Hovdenes’s little creatures bashed him about the face and neck while the bigger ones held the fort, making racing impossible. Facing lethal damage, Rosewater needed a big score on his seven-cost creature. He rolled and consulted the list: Phage the Untouchable.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phage+the+Untouchable)](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable)
+[![](https://i.ormos.uk/b3/cf/b3cfc1d79c6ebd9a0d68138969948c75be534810d7341cf9fe1a4f792d4ab05f.jpg)](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable)
 
 *   [Complete coverage of the 2008 World Championships](https://web.archive.org/web/20081214000000/https://magic.wizards.com/node/351186)

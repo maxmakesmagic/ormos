@@ -93,7 +93,7 @@ render_recovery:
   - Neurok Prodigy
   occurrences: 58
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/r13fm2_1.jpg)
+![](https://i.ormos.uk/a4/fd/a4fd6c195049f1ea713ff5a3a82dce66c88bfb6f077f77ff3820d6920bdf75c6.jpg)
 
 ### Game 1
 
@@ -115,7 +115,7 @@ Shimura- 1 Yamanaka- 1
 
 Shimura played Leonin Scimitar, and his Copper Myr was killed with Echoing Decay. Yamanaka's four swamps made Grimclaw Bats a significant threat, and Shimura played a cheap Frogmite thanks to his artifact lands, and made it bigger with the Scimitar. Essence Drain dealt with that threat, and the Bats attacked for one. Shimura played Wizard Replica, and gave it the Scimitar. Yamanaka attacked with the Bats and pumped it twice, then played Skeleton Shard. Shimura attacked for two with the Replica, and put a War Wagon on the ground. Consume Spirit killed it, and the Bat attacked for another point of damage. Another Replica attack brought Yamanaka down to twenty, and Shimura played Neurok Spy, giving it the Scimitar. The Bats attacked for three, and Yamanaka played Scavenging Scarab. Shimura's attack dealt four, and he played Quicksilver Behemoth along with Neurok Prodigy. 
 
-![](https://www.wizards.com/sideboard/images/gpsen04/r13fm2_2.jpg)
+![](https://i.ormos.uk/e2/3c/e23c33218123b94d0a8539af06e3f155cd17e2cad650ccc88edbff102db1c08b.jpg)
 
 Yamanaka finally found an artifact creature to abuse with Skeleton Shard, and it was a good one- Death-Mask Duplicant. Still, Shimura's side was all evasion, and could easily get past it. The Spy, Prodigy and Replica dealt six damage total, bringing Yamanaka down to eight. Shimura added Vedalken Engineer and Krark-Clan Stoker to his side, providing a little more defense. The next attack brought Yamanaka down to one, and thanks to Betrayal of Flesh on the following turn, he was able to stabilize by killing the Neurok Spy just in time. They were in extra turns, but Shimura was ahead in the numbers game by one creature. On the fifth and last extra turn, he had more attackers than Yamanaka had blockers, and won the match.
 

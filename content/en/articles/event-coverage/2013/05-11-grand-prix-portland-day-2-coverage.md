@@ -500,7 +500,7 @@ Simon drew. "That's pretty good!" said Simon, paying three mana to play [Gnaw to
 
 The Clique continued to attack in, bringing Simon to 13, while Simon started playing his creatures the hard way, hard-casting [Pale Recluse](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pale+Recluse). A seventh land was added to the board, and [Electrolyze](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze) dropped Simon to 11. Simon's attacks were halted by Simon's reach creature, and he passed back, while Simon set up for a big turn with a suspended [Living End](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End). At the end of the turn, Romero attempted [Aven Mindcensor](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor), and Simon responded with a cracked [Verdant Catacombs](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Catacombs) for an untapped [Blood Crypt](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Crypt)s, and a second [Gnaw to the Bone](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnaw+to+the+Bone) put Simon to 22 life.
 
-![Aven Mindcensor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Mindcensor)
+![Aven Mindcensor](https://i.ormos.uk/a7/f5/a7f5530b533afb367ef8eacaec39c7c6b794a0dc7c5c6fd97e216c83545430f2.jpg)
 
 Not seeing another way out, Romero started playing his creatures, added two [Lightning Angel](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel)s to the table, while Simon did the same with a [Jungle Weaver](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Weaver) and another [Pale Recluse](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pale+Recluse). [Counterflux](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterflux) shut down the [Living End](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) when it fell off of suspend.
 
@@ -686,7 +686,7 @@ And as Finkel paid 2 for [Gitaxian Probe](https://web.archive.org/web/2013051100
 
 First up was [Gitaxian Probe](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe).
 
-![Serum Visions](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)
+![Serum Visions](https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg)
 
 Second up was [Serum Visions](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions).
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/543.jpg)
+![](https://i.ormos.uk/14/58/145805701cf3ac742b687133149ca1c6bf7875d6443c8aec50d51d20995444b4.jpg)
 
 "It is such a relief to win a Top 8. This is one of the most amazing days of my life," Scott Johns almost whispers. After an agonizing match against Andrew Johnson and the Car Acrobatic Team, Scott and Potato Nation could lift the trophies as 2000 Team Pro Tour New York Champions. "I've been close to many times, this is my fifth top 8. To finally get the monkeys off my back..." 
 

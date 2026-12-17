@@ -69,7 +69,7 @@ render_recovery:
   - Barbed Lightning
   occurrences: 12
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r13fm2_1.jpg) Fujita and Mori are easily two of the best players from Japan. Fujita is the notorious "Silver Collector" who has plenty of strong finishes all in second place, while Katsuhiro Mori is a former Rookie of the Year who has just come back from a short retirement. Fujita is looking to add another Pro Tour Top 8 to his resume, while Mori would like to reach that point for the first time and make a statement that he is back, and a force to be reckoned with. With records of 8-4, however, neither player can afford a loss here.
+![](https://i.ormos.uk/12/87/12875b6d7ebf274de505fab793647dbad6cf599f3005b367542aee7a07b71afe.jpg) Fujita and Mori are easily two of the best players from Japan. Fujita is the notorious "Silver Collector" who has plenty of strong finishes all in second place, while Katsuhiro Mori is a former Rookie of the Year who has just come back from a short retirement. Fujita is looking to add another Pro Tour Top 8 to his resume, while Mori would like to reach that point for the first time and make a statement that he is back, and a force to be reckoned with. With records of 8-4, however, neither player can afford a loss here.
 
 ### Game 1
 
@@ -79,7 +79,7 @@ Fujita mulliganed his opening hand, and Mori opened with Vault of Whispers, Orno
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r13fm2_2.jpg)
+![](https://i.ormos.uk/bd/a2/bda27c4ce6cc981c7930e998cca4c4a9501aaedef488beae0d3981a805de3998.jpg)
 
 Mori opened with Ornithoper and Skullclamp, while Fujita had a second turn Talisman. Forgmite came out for free on the following turn, and Mori cast Oxidize off a Sphere to destroy the Talisman. He soon got to work, playing a Disciple and a pair of Arcbound Workers. Skullclamp killed one to provide two cards and make the Ornithopter bigger, and the momentum swung heavily in Mori's favor. Fujta's draw didn't offer up much resistance, although he was able to kill the Disciple with Barbed Lightning. Still, Mori dealt more damage and gained more cards with every passing turn. Eventually a massive attack with a pumped Ravager took the game, as Mori's gamble paid off- despite having all his mana open during Mori's attack, Fujita had no answer.
 

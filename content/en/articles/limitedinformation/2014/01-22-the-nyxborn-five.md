@@ -123,7 +123,7 @@ This cycle of common Nyxborn creatures will push these boundaries.
 
 Let's look at each one individually.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/oqoKAhnhtO_EN.jpg)
+![](https://i.ormos.uk/1e/0a/1e0aff6918bfc5f85113475db73a68d8f5fae3fa8b4de29e8c570a1715befdd1.jpg)
 
   
 
@@ -143,7 +143,7 @@ My guess is correct. Bestow cost of ![4 generic mana](/assets/mana/colorless4.sv
 
 Playing both sides of the field, Nyxborn Triton seems like a perfectly balanced bestow creature.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/3lOyidEB8L_EN.jpg)
+![](https://i.ormos.uk/90/9e/909e102abdc188a628163e73ab137e3929d8e5dc3f34bbefdc803e70627c0af4.jpg)
 
   
 
@@ -184,9 +184,9 @@ I'm pretty sure I'll be taking most of these quite highly and feeling good about
 Until next week.  
 [@Marshall\_LR](https://twitter.com/Marshall_LR)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20140122000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140122000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
@@ -195,7 +195,7 @@ Until next week.
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Marshall Sutcliffe](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_marshallsutcliffe.jpg)**Marshall Sutcliffe**  
+![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg)**Marshall Sutcliffe**  
 [@Marshall\_LR](https://twitter.com/marshall_lr)  
 [Email Marshall](https://web.archive.org/web/20140122000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Marshall%20Sutcliffeamp;headline=%5BThe%20Nyxborn%20Five%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20140122000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Marshall%20Sutcliffe)  
 [Limited Information Archive](https://web.archive.org/web/20140122000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=Limited%20Informationamp;description=Limited%20Information)  

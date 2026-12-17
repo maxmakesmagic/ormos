@@ -77,7 +77,7 @@ render_recovery:
   - Ninja of the Deep Hours
   occurrences: 49
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptlon05/fm3_jonsson_arita.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jonsson and Arita were off to slow starts.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/75/bc/75bc9f5f15901986bd68c2a74bec8c669c41acda63ab508119b3d88ec1d81604.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jonsson and Arita were off to slow starts.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Day One had been pretty rough on the Class of Nagoya through the first two rounds of the tournament. Of the seven players from the Top 8 of that event here in London, only one of them was not facing virtual elimination in the final round of the first draft pod.
 
@@ -89,7 +89,7 @@ Ryuichi struggled with his mana throughout this game while Anton mounted an army
 
 The Spear hit Thief of Hope but also revealed Oboro Envoy, which hit play a turn later. A third land let Arita get in for six with the Genju and Anton played out his hand with Ghost-Lit Warder and Deathmask Nezumi. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm3_arita.jpg"></div><div><i>Arita faced land problems in Game 1.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/80/8f/808f8299ae1f9ddb48bddcb4b5d9d40aaa224376941b55c6df3e050bbebc64d7.jpg"></div><div><i>Arita faced land problems in Game 1.</i></div></td></tr></tbody></table>
 
 Arita not only needed more land, he needed the right land; a second Swamp to be precise. He was holding Hideous Laughter from his opening draw and it promised to wipe out all of Anton's squad except the Envoy.
 
@@ -119,7 +119,7 @@ Arita fanned through his cards and it looked like he was going to have to ship b
 
 Anton's Callous Deceiver kept the Underling at bay until Arita got it full strength. Though once that happened, Anton foiled his hard work with Mystic Restraints. Anton was not doing much of anything either and passed the turn to a frustrated Arita, who pounded on the table when he missed another land drop. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm3_jonsson.jpg"></div><div><i>Was victory in the cards for Anton?</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/ea/21/ea21ebcee1fe818ea1bcbc31f66ae68ff0cb0a15e729488b90cc2cbedb72ea43.jpg"></div><div><i>Was victory in the cards for Anton?</i></div></td></tr></tbody></table>
 
 Blademane Baku was countered by Anton's Hisoka's Defiance. The next one was not. Deathmask Nezumi came down for Anton. 
 

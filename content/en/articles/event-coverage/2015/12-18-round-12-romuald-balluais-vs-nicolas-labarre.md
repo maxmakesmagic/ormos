@@ -44,7 +44,7 @@ archive_source:
   sha256: 2b342e9943ff1520905227738ebb529faa2619224d0872b2f97dffb37180840f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a897.jpg)*Romuald Balluais vs. Nicolas Labarre*
+![](https://i.ormos.uk/2e/97/2e975c939c68f978980967698e35a14e5e05121ed5febac0638650622d6caffb.jpg)*Romuald Balluais vs. Nicolas Labarre*
 
 We have known Nicolas Labarre since he made the perfect metagame call in Pro Tour Rome 1999 (also known as Pro Tour Academy). His Merfolk deck was perfect for a room full of Combo and only Tommi Hovi was able to stop him, in the finals.
 

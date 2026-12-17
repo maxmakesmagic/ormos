@@ -188,7 +188,7 @@ By the same token, without the kicker [Jilt](https://web.archive.org/web/2003081
 
 ### 41\. Day of the Dragons
 
-![Day of the Dragons](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Day+of+the+Dragons)
+![Day of the Dragons](https://i.ormos.uk/81/b3/81b308b34fa32edd49834c437915f873682fcc3019dc910a45e62d41867f705b.jpg)
 
 *(Onslaught/Legions/Scourge)*
 
@@ -236,7 +236,7 @@ Some blocks are about tempo, and others are about the swing factor. Urza's limit
 
 ### 35\. Palinchron
 
-![Palinchron](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Palinchron)
+![Palinchron](https://i.ormos.uk/f9/28/f928996e7ed6cdb2cf1db49fa8ce591397e4a98065076b08e14d366df950b783.jpg)
 
 *(Saga/Legacy/Destiny)*
 
@@ -244,7 +244,7 @@ Some creatures were meant to kill, and others were born to be killed. [Palinchro
 
 ### 34\. Fact or Fiction
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
 *(Invasion/Planeshift/Apocalypse)*
 
@@ -260,7 +260,7 @@ Many of you who are reading this column might not have been around for *Tempest*
 
 ### 32\. Counterspell
 
-![Counterspell](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)
+![Counterspell](https://i.ormos.uk/be/e2/bee221747817537867b2c0273a776d682d82a6f07225ffe9b67fb36bcd98107b.jpg)
 
 *(Ice Age/Alliances, Tempest/Stronghold/Exodus, Masques/Nemesis/Prophecy)*
 
@@ -300,7 +300,7 @@ Evasion creatures win limited games, since there are few ways to block them. In 
 
 ### 27\. Rush of Knowledge
 
-![Rush of Knowledge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rush+of+Knowledge)
+![Rush of Knowledge](https://i.ormos.uk/f8/61/f861163fdb1b5f873fe2705ee819065dcb7e756d979f5d87a904e2843fded03e.jpg)
 
 *(Onslaught/Legions/Scourge)*
 
@@ -324,7 +324,7 @@ Buyback was supposed to be a *Tempest* Block mechanic, but [Disappear](https://w
 
 ### 24\. Coastal Piracy
 
-![Coastal Piracy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coastal+Piracy)
+![Coastal Piracy](https://i.ormos.uk/82/40/82404ed6639b5967642aeb539ba34f967889f8ddc7a2d4a9d74169dfbfc11fc6.jpg)
 
 *(Masques/Nemesis/Prophecy)*
 
@@ -340,7 +340,7 @@ Curiosity from *Exodus* just barely missed making the list. [Coastal Piracy](htt
 
 ### 22\. Willbender
 
-![Willbender](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Willbender)
+![Willbender](https://i.ormos.uk/f8/6d/f86dea3e9da7ff5b29efe5138d47611fddf14b6991d9a4105643b28542adc1fe.jpg)
 
 *(Onslaught/Legions/Scourge)*
 
@@ -358,7 +358,7 @@ In both sets, these cards served a similar purpose: kill small creatures or allo
 
 ### 20\. Ovinomancer
 
-![Ovinomancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ovinomancer)
+![Ovinomancer](https://i.ormos.uk/ba/e0/bae03612db341c7714010b976df275a3f49a9cf87467f43b066bfe15ab481862.jpg)
 
 *(Mirage/Visions/Weatherlight)*
 
@@ -374,7 +374,7 @@ Black and Red might get reusable creature kill, but those usually are the only t
 
 ### 18\. Cephalid Looter
 
-![Cephalid Looter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Looter)
+![Cephalid Looter](https://i.ormos.uk/c9/9d/c99d921a561ce26f77ab3ecabba6f41845679de6f475227a3e4d20882d195dd1.jpg)
 
 *(Odyssey/Torment/Judgment)*
 
@@ -382,7 +382,7 @@ The defining common for blue in *Odyssey* Block, [Cephalid Looter](https://web.a
 
 ### 17\. Callous Oppressor
 
-![Callous Oppressor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Callous+Oppressor)
+![Callous Oppressor](https://i.ormos.uk/5c/3f/5c3f20d1be7fbe872154f0fb14be040f0577a7527289ed5833d9a242af8e8170.jpg)
 
 *(Onslaught/Legions/Scourge)*
 
@@ -422,7 +422,7 @@ Each block has a different threshold of development. This means that by turn "X,
 
 ### 13\. Wizard Mentor
 
-![Wizard Mentor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wizard+Mentor)
+![Wizard Mentor](https://i.ormos.uk/dc/f4/dcf45d14369e707f17b1a92aa29e8322250f3b8caef516ef36dd7d6af8040c5f.jpg)
 
 *(Saga/Legacy/Destiny)*
 
@@ -430,7 +430,7 @@ An interesting thing occurred at the last third of *Urza* Block limited: Wizards
 
 ### 12\. Man-o'-War
 
-![Man-o'-War](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Man-o%27-War)
+![Man-o'-War](https://i.ormos.uk/5a/d4/5ad406ffcd9553cf9ecff507ef76366375e401a59cb5e21316c51a24159da4af.jpg)
 
 *(Mirage/Visions/Weatherlight)*
 
@@ -438,7 +438,7 @@ Undo and [Man-o'-War](https://web.archive.org/web/20030815000000/https://gathere
 
 ### 11\. Exclude
 
-![Exclude](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exclude)
+![Exclude](https://i.ormos.uk/ec/ab/ecabed9670bb29e13d032247496e68c3a361e722d8b7e8fa5f37e537d692111d.jpg)
 
 *(Invasion/Planeshift/Apocalypse)*
 
@@ -454,7 +454,7 @@ We're into the top ten now, and here comes the bounce full force! In most limite
 
 ### 9\. Tradewind Rider
 
-![Tradewind Rider](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tradewind+Rider)
+![Tradewind Rider](https://i.ormos.uk/a1/72/a1720d2b1c5cbdf4ec3bff823dbdbcce67572c6f5a06868dcbadec5b701a4f5d.jpg)
 
 *(Tempest/Stronghold/Exodus)*
 
@@ -486,7 +486,7 @@ For all this talk of curve, first turn of creature threshold, and the such, I've
 
 ### 5\. Opposition
 
-![Opposition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
 
 *(Saga/Legacy/Destiny)*
 
@@ -494,7 +494,7 @@ Now this is everything that Aboshan wasn't: unkillable tapping creatures on a ra
 
 ### 4\. Ray of Command
 
-![Ray of Command](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ray+of+Command)
+![Ray of Command](https://i.ormos.uk/e5/bb/e5bbb7e18143ee7cdf0debd74b1c09fd29aba412190ebf66921ec2cf6c418314.jpg)
 
 (*Ice Age/Alliances* & *Mirage/Visions/Weatherlight*)
 
@@ -502,7 +502,7 @@ The quintessential combat trick in all of limited **Magic**, [Ray of Command](ht
 
 ### 3\. Upheaval
 
-![Upheaval](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upheaval)
+![Upheaval](https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg)
 
 *(Odyssey/Torment/Judgment)*
 
@@ -510,7 +510,7 @@ The quintessential combat trick in all of limited **Magic**, [Ray of Command](ht
 
 ### 2\. Morphling
 
-![Morphling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morphling)
+![Morphling](https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg)
 
 *(Saga/Legacy/Destiny)*
 
@@ -518,7 +518,7 @@ Every format has a couple of bomb rares where \*THAT CARD\* is the one card they
 
 ### 1\. Capsize
 
-![Capsize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Capsize)
+![Capsize](https://i.ormos.uk/8d/a5/8da51858c5bc0f29fd479eb07d078226aa07b28940f5af9357f3b922a3bb9466.jpg)
 
 *(Tempest/Stronghold/Exodus)*
 
@@ -559,13 +559,13 @@ Anyhow, onto this list!
 
 ### 49\. Palinchron
 
-![Palinchron](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Palinchron)
+![Palinchron](https://i.ormos.uk/f9/28/f928996e7ed6cdb2cf1db49fa8ce591397e4a98065076b08e14d366df950b783.jpg)
 
 (Combo, Creature)
 
 ### 48\. Hurkyl's Recall
 
-![Hurkyl's Recall](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hurkyl%27s+Recall)
+![Hurkyl's Recall](https://i.ormos.uk/8f/18/8f1855d31c6571cb7f91dcd4ee81ff459650ba31af432810b76df04cede11e20.jpg)
 
 (Combo)
 
@@ -639,7 +639,7 @@ Perhaps the best non-basic land hoser in all of **Magic**, depending if you cons
 
 ### 36\. Forbid
 
-![Forbid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forbid)
+![Forbid](https://i.ormos.uk/b9/a8/b9a87e7ca985f8cf82684717b0e136cac69f0b89b08fc62364fe69486c36bf96.jpg)
 
 (Counter)
 
@@ -655,19 +655,19 @@ Grouped together because they are virtually indistinguishable in purpose, even t
 
 ### 34\. Mystical Tutor
 
-![Mystical Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Tutor)
+![Mystical Tutor](https://i.ormos.uk/8d/74/8d7491fc2b2774b10422c0af22092f1699a00f4b32d1f33838d8ba7f266e5b3a.jpg)
 
 (Tutor)
 
 ### 33\. Circular Logic
 
-![Circular Logic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Circular+Logic)
+![Circular Logic](https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg)
 
 (Counter)
 
 ### 32\. Cunning Wish
 
-![Cunning Wish](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cunning+Wish)
+![Cunning Wish](https://i.ormos.uk/b2/a5/b2a57a434eedc1f8327146a2ee5cafe25dc912e1dcfb59106a23e50620914394.jpg)
 
 (Tutor)
 
@@ -679,7 +679,7 @@ Grouped together because they are virtually indistinguishable in purpose, even t
 
 ### 30\. Mind Over Matter
 
-![Mind Over Matter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Over+Matter)
+![Mind Over Matter](https://i.ormos.uk/e4/c8/e4c80fc8ba8e240d0cc3908295049e37859a76c41287659d65f7b3a58b215520.jpg)
 
 (Combo)
 
@@ -697,7 +697,7 @@ Grouped together because they are virtually indistinguishable in purpose, even t
 
 ### 27\. Serendib Efreet
 
-![Serendib Efreet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serendib+Efreet)
+![Serendib Efreet](https://i.ormos.uk/6a/ef/6aef1d56f874acc5cab5642c46c0c017c61c1c98d88a1d2be90df622440f842f.jpg)
 
 (Creature)
 
@@ -705,7 +705,7 @@ So good that it was banned along with [Juggernaut](https://web.archive.org/web/2
 
 ### 26\. Gush
 
-![Gush](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gush)
+![Gush](https://i.ormos.uk/67/36/67363fe16c04dd4f523859287404efb0ad5b980d615016666d6a0bf0423cbdee.jpg)
 
 (Draw)
 
@@ -723,7 +723,7 @@ So good that it was banned along with [Juggernaut](https://web.archive.org/web/2
 
 ### 23\. Mind's Desire
 
-![Mind's Desire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%27s+Desire)
+![Mind's Desire](https://i.ormos.uk/f0/fd/f0fd23eddee6bc4d278684a12318d83a029317a68b9948b4e7c2e8ec533d412d.jpg)
 
 (Combo, Draw)
 
@@ -737,19 +737,19 @@ Restricted in Type 1 before it was even tournament legal. Not yet broken in any 
 
 ### 21\. Brainstorm
 
-![Brainstorm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
+![Brainstorm](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)
 
 (Draw)
 
 ### 20\. Impulse
 
-![Impulse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)
+![Impulse](https://i.ormos.uk/5d/69/5d6968aa043ffac3bf3ade494de6095671183eeee0c9c800ee6c7ce579e1c341.jpg)
 
 (Draw)
 
 ### 19\. Dream Halls
 
-![Dream Halls](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dream+Halls)
+![Dream Halls](https://i.ormos.uk/d4/44/d44471dde23eafa03eb00c05ef63ff0c3c4e2a93c141c584b5ae8ae13b3bb9c9.jpg)
 
 (Combo)
 
@@ -763,31 +763,31 @@ Long ago, *InQuest* Magazine rated this as the worst card in *Stronghold*. Zvi M
 
 ### 17\. Tradewind Rider
 
-![Tradewind Rider](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tradewind+Rider)
+![Tradewind Rider](https://i.ormos.uk/a1/72/a1720d2b1c5cbdf4ec3bff823dbdbcce67572c6f5a06868dcbadec5b701a4f5d.jpg)
 
 (Bounce, Creature)
 
 ### 16\. Opposition
 
-![Opposition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
 
 (Hoser)
 
 ### 15\. Upheaval
 
-![Upheaval](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upheaval)
+![Upheaval](https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg)
 
 (Hoser)
 
 ### 14\. Fact or Fiction
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
 (Draw)
 
 ### 13\. Stasis
 
-![Stasis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stasis)
+![Stasis](https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg)
 
 (Hoser)
 
@@ -795,21 +795,21 @@ Probably the single most frustrating card in **Magic** to play against that does
 
 ### 12\. Capsize
 
-![Capsize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Capsize)
+![Capsize](https://i.ormos.uk/8d/a5/8da51858c5bc0f29fd479eb07d078226aa07b28940f5af9357f3b922a3bb9466.jpg)
 
 (Bounce, Combo)
 
 ### 11\. Misdirection
 
-![Misdirection](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misdirection)
+![Misdirection](https://i.ormos.uk/72/54/72547e52dbb0bc7b69593b3515abfd11e9a1f25937ec650365973b02ef359ff1.jpg)
 
 (Counter, Hoser, Steal)
 
 ### 10\. Donate/Illusions of Grandeur
 
-![Donate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Donate)
+![Donate](https://i.ormos.uk/12/64/12646ac80c4d0b102703a1287247c6abbf3e5cf15512759d8cad05f9f767aa2f.jpg)
 
-![Illusions of Grandeur](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Illusions+of+Grandeur)
+![Illusions of Grandeur](https://i.ormos.uk/a2/12/a212585827a4d56da26fdff17e803728625cb2d468dd2a842a52e6d2c68f94ff.jpg)
 
 (Combo)
 
@@ -823,7 +823,7 @@ Individually, both of these cards wouldn't even be in the Top 50. They have fed 
 
 ### 8\. Timetwister
 
-![Timetwister](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timetwister)
+![Timetwister](https://i.ormos.uk/ef/fe/effef5704451cac3ff6495e46c53f454ed95f1170c5dd6d2ac13126407a12a10.jpg)
 
 (Draw)
 
@@ -835,13 +835,13 @@ Individually, both of these cards wouldn't even be in the Top 50. They have fed 
 
 ### 6\. Tinker
 
-![Tinker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tinker)
+![Tinker](https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg)
 
 (Tutor)
 
 ### 5\. Morphling
 
-![Morphling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morphling)
+![Morphling](https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg)
 
 (Creature)
 
@@ -849,7 +849,7 @@ One of the best five creatures in **Magic**, but only the fifth best blue card. 
 
 ### 4\. Counterspell
 
-![Counterspell](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)
+![Counterspell](https://i.ormos.uk/be/e2/bee221747817537867b2c0273a776d682d82a6f07225ffe9b67fb36bcd98107b.jpg)
 
 (Counter)
 
@@ -857,7 +857,7 @@ Remained in print way longer than most cards at this power level.
 
 ### 3\. Mana Drain
 
-![Mana Drain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Drain)
+![Mana Drain](https://i.ormos.uk/7c/1f/7c1f2ee3b55541af5716e42e23fbc41210127e7ecacf43b03a6da8423a86da08.jpg)
 
 (Counter, Steal)
 
@@ -865,7 +865,7 @@ R&D once said that they would all need to be run over by a bus before they repri
 
 ### 2\. Force of Will
 
-![Force of Will](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
+![Force of Will](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)
 
 (Counter)
 

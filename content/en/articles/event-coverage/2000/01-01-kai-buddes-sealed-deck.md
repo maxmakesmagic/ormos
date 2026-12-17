@@ -53,7 +53,7 @@ render_recovery:
 ---
 *by Mark Wraith*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/994.jpg)
+![](https://i.ormos.uk/0d/47/0d47ce6908494339a3029c48fa1fb145338271d469b51166b39a4d2032c02769.jpg)
 
 As most of you will be aware, day one of Grand Prix Amsterdam is Sealed Deck format. Many players dislike this format for the luck element inherent in it, but despite being one of the world's top Magic players, Kai Budde still enjoys playing this format.
 

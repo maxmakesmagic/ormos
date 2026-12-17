@@ -210,7 +210,7 @@ render_recovery:
 > *And all the drafters say*  
 > *I'm pretty fly for a white guy*
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a991.jpg)
+![](https://i.ormos.uk/24/41/2441e8ce2a868df2580ee1ac292b8a6d4a956aeeac60919b9858a5c8beca6a80.jpg)
 
 That's what the back of Zvi Mowsowitz's shirt said. The front had a picture of Teroh's Faithful with a circle around the white mana symbol in the upper right hand corner and the words "Hint, Hint." Scott Johns was wearing the same shirt and both are gambling that no one else at the Pro Tour will want to fight them for the format's worst color. By advertising their color preference ahead of time, they're surrendering a lot of flexibility and opening themselves up to abuse by anyone who wants to take advantage of the free information. But at the same time it just might work.
 
@@ -220,7 +220,7 @@ The real hook-up never came, though, because Peter Szigeti cut him off. Before s
 
 Zvi got a little lucky in the second pack of *Odyssey*, though. Julien Colomb opened up Pianna, Nomad Captain right next to PTR, but it got passed in the opposite direction, all the way around the table to Zvi. Not a bad 5th pick, eh? Here were Zvi's picks in the second *Odyssey* pack (in order): Shelter, Shelter, Hallowed Healer, Hallowed Healer, Pianna, Aven Cloudchaser, Shelter, Aven Cloudchaser. Then he got a 3rd Cloudchaser with his 13th pick of the pack.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a981.jpg)*Torment* put PTR back in good position, but there isn't exactly a lot of white in *Torment* and neither Zvi or PTR fared particularly well.
+![](https://i.ormos.uk/ba/2a/ba2a0eea027c7e009c81c879935af09c25fa0af25f17323be08a5f9413d97929.jpg)*Torment* put PTR back in good position, but there isn't exactly a lot of white in *Torment* and neither Zvi or PTR fared particularly well.
 
 After the draft I talked to Zvi and he seemed pretty happy he smiled, tapped his shirt, and declared "Mission accomplished!" He did complain that no one passed him any color to go with white and so he predicted only a 3-1 record for himself because "white can't do it alone." Zvi was pretty excited about the prospects of building an aggressive red-white deck when he got passed 9th pick Dwarven Strike Force, followed by a Reckless Charge, late in the first pack. But he never got any more red. "Just give me two Crackling Clubs and I'm a happy man," but he never saw any worthy red at all. He picked up a late Sickening Dreams in *Torment* and wound up splashing 3 mountains and 3 swamps for those 3 non-white cards.
 

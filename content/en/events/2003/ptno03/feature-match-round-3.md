@@ -311,7 +311,7 @@ render_recovery:
 ---
 * * *
 
-![Round 3 Feature Match: Ken Krouner vs. Jeff Cunningham](http://www.wizards.com/sideboard/images/ptno03/967.jpg "Round 3 Feature Match: Ken Krouner vs. Jeff Cunningham")
+![Round 3 Feature Match: Ken Krouner vs. Jeff Cunningham](https://i.ormos.uk/cc/02/cc02279687826e083deb13418f9e900c9bd5078df388da6b59128fe887783a9d.jpg "Round 3 Feature Match: Ken Krouner vs. Jeff Cunningham")
 
 Each round in the feature match area the competitors were greeted with tiny candy pumpkins courtesy of Mark Rosewater. Jeff and Ken quietly ate theirs and settled in to listen to the antics of the others around them. By others I am of course referring to Osyp Lebedowicz and Antonino DeRosa. 
 
@@ -339,7 +339,7 @@ When he quietly contemplated his next set of cards Jeff suggested shipping it ba
 
 "That is not a question. The question is will these six cards kill me?"
 
-![Ken Krouner in Olde Tyme Styles](http://www.wizards.com/sideboard/images/ptno03/968.jpg "Ken Krouner in Olde Tyme Styles")
+![Ken Krouner in Olde Tyme Styles](https://i.ormos.uk/db/1e/db1e6cd913abe359aa35fd93ca28c4ccb3c1f05a3a0f5619be52a2e5bb7ff4c8.jpg "Ken Krouner in Olde Tyme Styles")
 
 Ken ultimately decided to keep his six and Jeff was content with his seven cards. Ken opened with a Rishadan Port but had no second land. Jeff cycled a Lonely Sandbar is if to taunt Ken with his abundance of lands and made a Psychatog on turn two courtesy of Chrome Mox.
 
@@ -359,7 +359,7 @@ Jeff - 1 Ken - 0
 
 Ken mulliganed again this game but was comfortable keeping his six-card hand. Jeff was only holding one land himself but he did have a Chrome Mox and was on the draw. He kept as well.
 
-![Cunningham. A study in frustration](http://www.wizards.com/sideboard/images/ptno03/966.jpg "Cunningham. A study in frustration")
+![Cunningham. A study in frustration](https://i.ormos.uk/3f/27/3f2777005fa6e7ef81da28643009b4630656f07e2160a7d3250a260e2453e4ff.jpg "Cunningham. A study in frustration")
 
 Ken opened with a City of Traitors and a Grim Monolith. Jeff pitched a Tog to his Chrome Mox, which would allow him to cast either Vampiric Tutor or the Counterspell in his hand. Ken showed his rust on the next turn when he played an Island and forgot to tap his City of Traitors before he sacrificed it. Jeff countered the Thran Dynamo that Ken attempted and he drew another land to play on turn two.
 

@@ -75,7 +75,7 @@ render_recovery:
   - Magma Jet
   occurrences: 18
 ---
-![David Weitz](http://www.wizards.com/sideboard/images/gpnj04/fm14_1.jpg "David Weitz") David Weitz is a 28-year-old from Youngstown, Ohio who has been on the Pro Tour four times before -- mostly in the olden days. His opponent is none other than the Dragon Master, Brian Kibler. Kibler is one of the more prominent faces of Magic these days, and is coming off a strong Top 8 finish at U.S. Nationals. Lately he has been complaining about playing poorly, but as of right now he still has a chance to Top 8.
+![David Weitz](https://i.ormos.uk/4f/43/4f430b8c4a88ad1c14b4becceda8f4671bb04c97852a0e9d927622aa3e5a0bc8.jpg "David Weitz") David Weitz is a 28-year-old from Youngstown, Ohio who has been on the Pro Tour four times before -- mostly in the olden days. His opponent is none other than the Dragon Master, Brian Kibler. Kibler is one of the more prominent faces of Magic these days, and is coming off a strong Top 8 finish at U.S. Nationals. Lately he has been complaining about playing poorly, but as of right now he still has a chance to Top 8.
 
 With two more rounds of swiss to go, each of these players probably need to win out in order to make the top 8 (the size of the tournament has definitely done a number on everyone's math calculations for the top 8). Interestingly, neither Weitz nor Kibler has a loss yet today. Both players won elimination matches to end Day 1 and have run the table ever since. Weitz was playing the G/R Freshmaker deck designed to hate away Affinity, while Kibler chose to run the pro's gold standard of Vial Affinity.
 
@@ -89,7 +89,7 @@ Game 2 started out solidly for Kibler, but he lacked most of the action cards Af
 
 "This is not so fresh," complained Weitz, as he was forced to Fireball away Kibler's Frogmite. "I'm just happy you haven't exploded yet."
 
-![Brian 'The Boss' Kibler](http://www.wizards.com/sideboard/images/gpnj04/fm14_2.jpg "Brian 'The Boss' Kibler")
+![Brian 'The Boss' Kibler](https://i.ormos.uk/c2/16/c216d1415ff5e965c4d9d9a72bbb4e8791b78c39351ca52e07f541eda8fd6c9f.jpg "Brian 'The Boss' Kibler")
 
 "Oh, I'm about to." Kibler cast two Thoughtcasts, then cast an Arcbound Ravager to go along with his Disciple that was already on the board. Weitz cast a Simulacrum and passed the turn. Kibler untapped, counted the artifacts on the board (seven), and showed Weitz the Shrapnel Blast in his hand, doing exactly enough damage to make sure Weitz would not get to draw another card.
 

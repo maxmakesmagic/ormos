@@ -77,15 +77,15 @@ archive_source:
   sha256: 71f86049f020ee886d73fdd4cb11a945e451855a85a4bfb77bb70824608a047c
 render_recovery: []
 ---
-![](http://wizards.com//mtg/images/daily/stf/roePWGuideHeader_ver3.jpg)
+![](https://i.ormos.uk/2c/6e/2c6e22c4ab39b6e5297f5335698ce1435a1cced8919cebafa9bce1f5ea55f3ad.jpg)
 
  
 
-![](http://wizards.com//mtg/images/daily/stf/stf82_w.png)
+![](https://i.ormos.uk/23/e1/23e190de0589e33be14be3c95e324e0653c359aafa5303c10cf6450ce20774e7.png)
 
 hen Emrakul, Ulamog, and Kozilek walked the plane the first time thousands of years ago, the epic destruction they wreaked was the stuff of legend. We know that those legends [became distorted over time](https://web.archive.org/web/20100414000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/82), eventually giving rise to the merfolk deities Emeria, Ula, and Cosi.
 
-![](http://wizards.com//mtg/images/daily/stf/stf86_luminarch.jpg)
+![](https://i.ormos.uk/09/2d/092de9e19b4531a663fae5967cfd2b195c09ce6e5f6063a24d093e8b68d5435d.jpg)
 
 [Luminarch Ascension](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminarch+Ascension) | Art by [Michael Komarck](https://web.archive.org/web/20100414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BMichael%5D+%5BKomarck%5D)
 
@@ -101,7 +101,7 @@ Awkward indeed. Imagine if you were a being created from the purity of white man
 
 But that's not exactly how it happened for the angels of Zendikar. In fact, the tale of the angels stretches as far back as the first days of the Eldrazi's presence on the plane—a tale of pain, abandonment, and redemption.
 
-![](http://wizards.com//mtg/images/daily/stf/stf86_shepherd.jpg)
+![](https://i.ormos.uk/0a/d6/0ad6769467e4c3abd0d067995cae6c8ef83015207bacea1521b5cc64f96903fa.jpg)
 
 [Shepherd of the Lost](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+the+Lost) | Art by [Kekai Kotaki](https://web.archive.org/web/20100414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BKekai%5D+%5BKotaki%5D)
 
@@ -121,13 +121,13 @@ But despite their unearthly power, the Eldrazi failed to wipe out the angels com
 
 The angels of Zendikar bear a harsh, bizarre reminder of their early opposition to the Eldrazi. Each angel's halo is worn down over her eyes, symbolizing her mystical blindness to the Eldrazi's atrocities and her powerlessness to aid her world. The halo stings when worn this way, letting the angel see only stark, glaring whiteness and barring her from coming to the aid of the Eldrazi's hapless victims. Ultimately the halo serves as a shameful kind of leash, shackling her to acquiescence, preventing her from interfering with the destructive progress of the Eldrazi.
 
-![](http://wizards.com//mtg/images/daily/stf/stf86_cross1.png)
+![](https://i.ormos.uk/8f/6d/8f6d06bbe39a9dbbf3d615204ea4f5749fbf074965a646636a9aaac14ab70ee1.png)
 
 The symbolism of the halos was not lost on those who looked up at them, but their meaning was misinterpreted. The denizens of Zendikar beheld the angels and saw justice in their haloed indifference, mistaking the halos for signs of equity and impartiality. Over time the angels' forced aloofness was even incorporated into the world's religions. The "deity" Emeria, for example, was conceptualized as a great angelic being, an impartial refuge in a dangerous world—her halo a sign of hope, not of separation.
 
 As the memories of the Eldrazi faded over time, the mythology of Emeria and the other deities grew. Nostalgia painted a golden halo around Zendikar's disastrous past. And the terrible silhouette of Emrakul against the sky became Emeria, a vision of salvation on white-feathered wings.
 
-![](http://wizards.com//mtg/images/daily/stf/stf86_emeriaAngel.jpg)
+![](https://i.ormos.uk/a2/20/a22028262f9a47e4de58492c141a6302b7e3795fe8e544b0fbda699df8f7cfac.jpg)
 
 [Emeria Angel](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria+Angel) | Art by [Jim Murray](https://web.archive.org/web/20100414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BJim%5D+%5BMurray%5D)
 
@@ -135,7 +135,7 @@ As the memories of the Eldrazi faded over time, the mythology of Emeria and the 
 
 But the truth about the Eldrazi found a way to survive. Locked away for centuries like a precious treasure, the memory of the Eldrazi's destructiveness and the angels' responsibility to Zendikar persisted inside a few select angels. These greater archangels were powerful enough to resist the Eldrazi's reign and maintain their sight, their loyalty to the downtrodden, and their ability for voluntary action.
 
-![](http://wizards.com//mtg/images/daily/stf/stf86_shieldOfEmeria.jpg)
+![](https://i.ormos.uk/04/83/0483f158fd3549ad3c282f977ed7dd128bf2b9bbc1cea21d36b2968eb7803b9f.jpg)
 
 [Iona, Shield of Emeria](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%2C+Shield+of+Emeria) | Art by [Jason Chan](https://web.archive.org/web/20100414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BJason%5D+%5BChan%5D)
 
@@ -149,7 +149,7 @@ It is one of this new generation who I reveal today. She's a perfect expression 
 
 *   Linvala, Keeper of Silence
 
-![](http://wizards.com//mtg/images/daily/stf/stf86_me9xDDs8a.png)
+![](https://i.ormos.uk/20/e7/20e72d6a0dfe6cd86b37dcc2c7f4eed3986f96e5996bb7fb11f6f419560630bf.png)
 
 Check her out. Linvala lays down the law, making your opponent's side of the battlefield a decidedly more civilized place, shutting down entire strategies with her angelic presence. Your opponents' creatures' activated abilities—those abilities that have colons that separate their costs from their effects—violate Linvala's decree. So your foes' [Putrid Leech](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Leech)es, [Vampire Hexmage](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hexmage)s, and [Cunning Sparkmage](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Sparkmage)s will cease their infernal tricks. [Ant Queen](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ant+Queen) and [Merfolk Looter](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) will lose their best tricks. [Arcanis the Omnipotent](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent) will become much less ... Omnipotent. And that mighty [Thornling](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornling) will become a lowly [Durkwood Boars](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Durkwood+Boars).
 
@@ -161,7 +161,7 @@ All *your* creatures' tricks, however, still all work. Linvala is an angel who p
 
 Wait—Student of Warfare? Linvala stops *levelers* from *leveling*? Isn't she on the adventurers' side?
 
-![](http://wizards.com//mtg/images/daily/stf/stf86_levelers.png)
+![](https://i.ormos.uk/54/0e/540e820c43373847e078156a3b6afb41be3cca7bc0c4cdb9e344867e11873f13.png)
 
 She's certainly on the side of *your* Transcendent Masters and Beastbreakers of Bala Ged. But it's an interesting thing about Linvala—her power can be used *against* any strategy involving tricky creatures. She can join the fight against an Eldrazi-centric deck that is trying to pop a bunch of Eldrazi Spawn or activate the dread Spawnsire of Ulamog. Or she can shut down a deck full of levelers, stranding them at weak lower levels before they can match her own 3/4 frame.
 
@@ -171,7 +171,7 @@ Keep in mind that Linvala does nothing to stop static abilities or triggered abi
 
 But you can use that to your advantage. Want to get truly *mean* with Linvala? Like mustache-twirling, Schadenfreude-snickering mean? Think how similar [Dryad Arbor](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor) is to [Llanowar Elves](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves). Linvala prevents your opponents' creature lands from activating (tapping) for mana, as long as they're creatures. So why not give the gift that *stops giving forever*, and animate all your opponents' lands? Cast a [Nature's Revolt](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Revolt) or [Living Plane](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Plane) to make everyone's lands come alive, handing your opponents an army of small creatures, but effectively [Armageddon](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)ing them into oblivion. You could also try this trick with [Quirion Druid](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Druid), [Spike Tiller](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Tiller), [Verdant Touch](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Touch), [Kormus Bell](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kormus+Bell) (combined with [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth)), or a stream of [Kamahl, Fist of Krosa](https://web.archive.org/web/20100414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl%2C+Fist+of+Krosa) activations. No matter how you accomplish it, Linvala turns your opponents' animated lands into broken, mana-blind brutes, incapable of fueling their masters' magic.
 
-![](http://wizards.com//mtg/images/daily/stf/stf86_2Cards1.png)
+![](https://i.ormos.uk/79/c3/79c38a97ee254052b43d911417039da7e7b4a35fa08e10f14d10f99dc3f26bcf.png)
 
 It's a little like what the Eldrazi did to the angels. Sounds like appropriate payback to me.
 
@@ -179,13 +179,13 @@ It's a little like what the Eldrazi did to the angels. Sounds like appropriate p
 
 Linvala may be a sign of a bright future for Zendikar. Her weapon is a subtle but powerful one—it is silence, the power to halt the noise of evil powers. She's helping forge a new world with this gift of silence, cutting off the roars of the oppressors, letting gentler voices be heard.
 
-![](http://wizards.com//mtg/images/daily/stf/stf86_flavor.png)
+![](https://i.ormos.uk/ee/6d/ee6d57f6e9175dec7fb8d0f559302e0102d72d854ced8981e1807795ba1bc645.png)
 
 Her gift is welcome, because it's a brutal time to live on Zendikar. The adventurers who once tested their skill against pit traps and cobwebbed secrets now must measure up against ancient horrors from the Blind Eternities. The fierce creatures and land elementals of the plane must now face the very threats that gave rise to their plane's famous ferocity. And the angels, their halo-blinders broken, must now behold the raucous, slithering, Eldrazi disaster zone their world has become.
 
 But every disaster is an opportunity. For the angels, the desperate battle against the Eldrazi is a chance to rectify the mistakes of the ancient past. They may have been prevented from coming to their world's aid when the Eldrazi first rose, but they will not fail Zendikar again.
 
-![](http://wizards.com//mtg/images/daily/stf/stf86_uyfn6ghmsidfisdjfs.jpg)
+![](https://i.ormos.uk/91/c3/91c3e4b7cccdd30beae7bcfff2656e843405bdc1a56b478142e1bd2275e5f3bf.jpg)
 
 Art by [Igor Kieryluk](https://web.archive.org/web/20100414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BIgor%5D+%5BKieryluk%5D)
 
@@ -195,14 +195,14 @@ The Eldrazi may be mighty, and their presence may have shattered the plane's tra
 
 Or at least she'll let you lock out your opponents' mana and snicker.
 
-![](http://wizards.com//mtg/images/daily/stf/stf86_yfdb4erdfguhijsdfds.jpg)
+![](https://i.ormos.uk/96/bd/96bd3089fe7a0719b0a41ffc59d4ecf450ac6bf3208095901b882b9cd914ed10.jpg)
 
 Art by [Chippy](https://web.archive.org/web/20100414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BChippy%5D)
 
-![](http://wizards.com//mtg/images/daily/stf/roePWGuideFooter.jpg)
+![](https://i.ormos.uk/14/2c/142c761601655f21d1d3d3d9c781f9e83719eb54122f7c59bed1d751cdaf2082.jpg)
 
   
-![](http://archive.wizards.com/mtg/images/daily/stf/stf86_book.jpg)
+![](https://i.ormos.uk/a0/fd/a0fd3932ae1091d7c5c8ee64b29b0e99c70a06318e3aab0efbae730277a228bc.jpg)
 
 *   Zendikar: In the Teeth of Akoum
 
@@ -211,4 +211,4 @@ As a reminder, you can now get your unspeakable tendrils on the official tale of
 Maybe you can even pick up the book at the same store (or regional event) where you attend a [*Rise of the Eldrazi* Prerelease](https://web.archive.org/web/20100414000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) this weekend! Hope you get to do some annihilating, some leveling up, and maybe even some silencing!
 
   
-[![](http://archive.wizards.com/mtg/images/daily/features/PRE_ROE-Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100414000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)
+[![](https://i.ormos.uk/78/cc/78cc04a59f7a623fda0aa1814549ce495d7b9501cda25c783bb1c5958872cd4e.jpg)](https://web.archive.org/web/20100414000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)

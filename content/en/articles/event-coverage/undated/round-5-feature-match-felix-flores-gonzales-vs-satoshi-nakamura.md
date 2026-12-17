@@ -37,7 +37,7 @@ archive_source:
   sha256: f688bdf110ca6232ac192fe3c3cb50bba47e6731d5b06972460b23dd9564cea1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/875.jpg)*Felix Gonzales vs. Satoshi Nakamura*
+![](https://i.ormos.uk/e8/8e/e88e29b33589b78dcd09b4d214376d7f1d33806afc3b1120075cbcb858c88915.jpg)*Felix Gonzales vs. Satoshi Nakamura*
 
 Nicknamed "The Hat Man" because of the array of original hats he wears to Magic tournaments, Satoshi Nakamura is perhaps the best-known Japanese player outside of his country. Having represented Japan at the Magic Invitational in Barcelona, Nakamura gained respect of spectators and fellow competitors alike despite the minor language barrier. In this round, faces Felix Flores Gonzales, an up-and-comer from The Philippines.
 
@@ -45,7 +45,7 @@ Game 1 was all about the 1/1's. Nakamura busted out with a horde of them over th
 
 At the end of Nakamura's turn, Gonzales attempted to return the Snake to his hand via Rushing River. In response, Nakamura cast Jilt, killing the Snake and bouncing the Treefolk. Gonzales sacrificed Tinder Farm to generate white mana and summoned a Charging Troll. Nakamura cast a Slingshot Goblin, completing a powerful combo. Nakamura was able to use the Slingshot Goblin/Tidal Visionary/Razorfin Hunter combination to take out the Troll and threaten to take out any other three toughness creatures in the same fashion.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/874.jpg)*Felix Flores Gonzales*
+![](https://i.ormos.uk/84/70/84709324f46bf7506ff8bb38e60faf007ad5f9a44dbabd5fa8f3c92a5add6090.jpg)*Felix Flores Gonzales*
 
 Gonzales bought himself a turn by using a Hunting Drake to return Slingshot Goblin onto the top of Nakamura's deck. He desperately needed white mana to cast an Armadillo Cloak he was holding, but none was coming. He bought more time by casting another Rushing River to bounce the Goblin. White mana never came, and Gonzales was forced to concede the game two turns later.
 
@@ -55,7 +55,7 @@ Gonzales summoned a Samite Pilgrim followed by Ana Disciple. Nakamura was holdin
 
 Nakamura finally drew a mountain - his fourth land - and cast a Coalition Honor Guard only a turn before Gonzales would have enchanted his flying ship with Armadillo Cloak. This option no longer available to him, Gonzales had to decide between keeping his mana open for Mystic Snake or Rushing River in his hand, or casting Kavu Climber. He chose to summon the Climber. Nakamura made a Slingshot Goblin, which could pose a very serious problem in combination with his Disciple of Kangee. Nakamura used this combo to kill the Samite Pilgrim. At the end of that turn, Gonzales attempted to cast Rushing River with kicker, but Nakamura was ready for him with a sideboarded Gainsay. He then proceeded to take out Urborg Elf and Ana Disciple in similar fashion.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/873.jpg)*Satoshi Nakamura*
+![](https://i.ormos.uk/6a/a2/6aa2d138c10ba7bbf7d99e8352463283945327c026f029223b76990f5339859d.jpg)*Satoshi Nakamura*
 
 Gonzales used Mystic Snake to counter Razorfoot Griffin, but Nakamura remained firmly in control of the game, despite being mana-shy. He summoned another Benalish Trapper, a Coastal Drake, and Raka Disciple. Gonzales was able to get his Snake back by casting an Arctic Merfolk with kicker. Kicker cost cannot be responded to by instant-speed effects, and so the Snake was safe from the clutches of Slingshot Goblin for now.
 

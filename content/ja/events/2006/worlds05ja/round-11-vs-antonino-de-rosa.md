@@ -399,7 +399,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/r11_fujitaderosa.jpg"><br><i>藤田とDe Rosaが対決</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/95/08/9508c0ff6990b83f98e64987844e44b646574d63cd45c770734bb492ad424f4c.jpg"><br><i>藤田とDe Rosaが対決</i></td></tr></tbody></table>
 
 このラウンドでは躍進著しい日本勢の中にあって、今やベテランとなった感のある**藤田 修(京都)**の戦いに注目しよう。
 

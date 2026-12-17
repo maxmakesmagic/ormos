@@ -56,7 +56,7 @@ render_recovery: []
 ---
 **Derek Rank vs. Andre Konstanczer**
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/R5FeatureC.JPG"><br>Derek Rank</td>&#10;		</tr><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/R5FeatureKonstanczer.JPG"><br>Andre Konstanczer</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/c5/f5/c5f567d8983c1cce9c34abbfeb4e38eb3d6de01395c2977302d297308464311e.jpg"><br>Derek Rank</td>&#10;		</tr><tr><td><img alt="" src="https://i.ormos.uk/3d/bd/3dbd9a10f5dd03a472ee1ee362defc07c52c280ac2b88108e9c1d9ed70f8f3f8.jpg"><br>Andre Konstanczer</td>&#10;		</tr></tbody></table>
 
 Rank, lifetime 0-6 in feature matches, won the toss and chose to play first. He started with islands and a powder keg, matched by Konstanczer's Thawing Glaciers and islands, dropping a keg of his own a couple turns later. Konstanczer found a waste for Rank's Thawing Glacier, but Rank couldn't answer back. For several turns both players jostled back playing nothing but land and killing each others' Powder Kegs and Nevinyrral's Disks. Eventually, Konstanczer thawed out a Forest, and a few turns later showed his first green card -- a Gaea's Blessing. Both players cast several Impulses looking for cards until Rank cast a Morphling with Konstanczer allowed to resolve, disappointing Rank. Konstanczer came back on his turn with an Oath of Druids and Sylvan Library and used the oath to come up with a Spike Feeder and, eventually, a Spike Weaver, causing Rank to concede.
 

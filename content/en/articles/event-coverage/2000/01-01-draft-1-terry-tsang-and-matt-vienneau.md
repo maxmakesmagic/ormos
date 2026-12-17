@@ -44,7 +44,7 @@ archive_source:
   sha256: 1b1d525d7141570c3d2ae3bd4a89cce9edbfe0e13b0dd3823d4229686d5b3a5f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/987.jpg)*Matt Vienneau drafted some creatures.*
+![](https://i.ormos.uk/a1/a1/a1a13d04230a27d8efbadb3e137ff1ca39fbea491d414193f5e4f7493d201629.jpg)*Matt Vienneau drafted some creatures.*
 
 Going into the draft, Pro Tour players Terry Tsang and Matt Vienneau were friendly and talkative with the rest of their table. Joking aside, these guys have some strong skills between them. Vienneau is a two-time Grand Prix Champion, both times winning a limited Grand Prix, and Tsang has a Top 8 Pro Tour finish on his resume. Terry Tsang's plan in the draft was to go after Blue. "I want Blue/White, Blue/White/Red, or Black/Blue/Red." Vienneau's plan on the other hand was more esoteric. "Grand Prix Canada. That's what I want. I don't have a particular color combination I'm after."
 

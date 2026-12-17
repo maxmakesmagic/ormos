@@ -198,11 +198,11 @@ When the original *Ravnica* came out, I was a touch underwhelmed. Not because th
 
 Izzet was my true love at the time, even before I knew it. And *Ravnica* had released a card that had caught my imagination even before Izzet came around.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindmoil)](https://web.archive.org/web/20180226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindmoil)
+[![](https://i.ormos.uk/f7/cf/f7cf020f361c2c71a7de4bc4b0aa5361cba7ccc976efc54992c6310586c02cf3.jpg)](https://web.archive.org/web/20180226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindmoil)
 
 [Mindmoil](https://web.archive.org/web/20180226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindmoil) didn't draw extra cards, but it did let you look at most of your deck over just a few turns if your *other* cards drew cards. [Compulsive Research](https://web.archive.org/web/20180226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research), [Tidings](https://web.archive.org/web/20180226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidings), and friends let you positively tear through your deck to find whatever you needed. Assuming you had a ton of mana. Fortunately (well, for me), these cards were Standard-legal at the time:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20180226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+[![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20180226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)](https://web.archive.org/web/20180226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine)
 

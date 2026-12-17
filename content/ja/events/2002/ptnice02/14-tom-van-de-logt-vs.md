@@ -45,7 +45,7 @@ archive_source:
   sha256: 4468431d896879297a5179afced2e8fee31d228943c76e3c9915b1412f4b5599
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a737.jpg)4th Draft 1-1 というライン上で森勝洋と Tom van de Logt がマッチアップされた。  
+![](https://i.ormos.uk/eb/92/eb92258027af48de4f1c37938b6c3d1bd908f03b0280f092f4e77f828b69ce12.jpg)4th Draft 1-1 というライン上で森勝洋と Tom van de Logt がマッチアップされた。  
  両者ともに青黒デッキであり、ともに Top 8 進出の目はない。一般論では上家だった森が有利なのだろうが、対戦相手は天下の世界王者様であるだけに、予断を許さない状況だ。
 
 **Game 1**
@@ -54,7 +54,7 @@ render_recovery: []
 
 　《ダークウォーターの卵/Darkwater Egg》などを使って必死に《島》を引き当てようとする黒単色状態の Tom を尻目に、《屍肉ワーム/Carrion Wurm》をはじめとした攻撃陣が一気に展開されてしまうのだった。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a736.jpg)　世界王者だろうが、事故ればそこまでだ。
+![](https://i.ormos.uk/b9/00/b90031ece4109ca5d44dbade74d91adfdc479022e1d7f3a3e5e79de1d1282935.jpg)　世界王者だろうが、事故ればそこまでだ。
 
 森勝洋 1-0
 
@@ -64,7 +64,7 @@ render_recovery: []
 
 　しかし、ここで Tom は《エイヴンの風読み》を《霊気の噴出/AEther Burst》して《最後の儀式/Last Rites》x=3 キャスト...と戦況を一変させようとした。バウンスからのディスカードというのは黒青デッキの戦略としてはそう珍しいものではないだろう。しかし、《ゾンビ化/Zombify》、《エイヴンの風読み》、《公証人/Scrivener》、《霊気の噴出》というすさまじい森のハンドを目にして世界王者も思わず苦笑。それにしても、二人ともマネードラフトなどを通じての親交があるだけに、プロツアー最終戦ながら終始和やかなムードだった。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a735.jpg)
+![](https://i.ormos.uk/ba/d5/bad5fe14157fe2b4d767ca8c3a9cef4cc2c1ef65b277c43c707da330f8af1c68.jpg)
 
 　結局、ここで森のハンドには《霊気の噴出/AEther Burst》が残されることとなり、このバウンススペルが間もなく戦況を決定付けた。Tom van de Logt は潔く敗北を認め、さわやかな握手で彼らの Pro Tour Nice は締めくくられた。
 

@@ -61,7 +61,7 @@ render_recovery:
   - Wirewood Symbiote
   occurrences: 2
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/day0.jpg) 
+![](https://i.ormos.uk/fe/d1/fed119185539ac8d0d416d733728b025bbb848ba3b3f99801573bd3a69d59824.jpg) 
 
 Welcome to Day two of Grand Prix Brussels. 734 players showed up to play yesterday and after a day of carnage there are now only 64 remaining. Six rounds will be played today followed by a top 8 knockout to decide the champion of GP Brussels.
 

@@ -37,7 +37,7 @@ archive_source:
   sha256: 82935570361aebb191391421af391b49c953c79bea938650b26a24a0111a78ea
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/APAC01/878.jpg)*Saito Tomoharu, the leader after Day 2*
+![](https://i.ormos.uk/e9/0d/e90d0b26ebe6548ceeebe0ddb7a1d598d4b2c98c848721cfed87005a926689f0.jpg)*Saito Tomoharu, the leader after Day 2*
 
 In the wake of US Nationals, many competitors had the current Standard environment figured out. Though over thirty percent of the field decided that Fires was the best deck, by the end of the day, it was the innovators who stood on top.
 

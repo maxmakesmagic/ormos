@@ -44,7 +44,7 @@ archive_source:
   sha256: f679d4e59aeffc5b07f97d949f30a5a1d4ae6bfc5dc7d3a83074428473982011
 render_recovery: []
 ---
-### ![](https://media.magic.wizards.com/image_legacy_migration/mpr/images/gp.gif)
+### ![](https://i.ormos.uk/fa/c5/fac5df1002e7a3436400d30e7f0c6285cf38df85a32025b62a58a2d94bc84a79.gif)
 
 **Grand Prix - Göteborg Byes**
 

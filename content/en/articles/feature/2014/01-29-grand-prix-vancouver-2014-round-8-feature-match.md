@@ -64,7 +64,7 @@ Calcano untapped and dropped [Bident of Thassa](https://web.archive.org/web/2014
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/R8_Calcano.jpg)
+![](https://i.ormos.uk/c0/2d/c02d7de1e4f4fedb2767469cfdc5850a5e98eadf657a754bbddb2ee6342c4e6b.jpg)
 
   
 *Christian Calcano* 
@@ -89,7 +89,7 @@ Again Heiszler was forced to go to six cards. Calcano was on the play, but his o
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/R8_Heiszler.jpg)
+![](https://i.ormos.uk/06/dd/06dd8549d6e245481e12a655bff17d209b5b00654e89041193c69ff4425e0b6b.jpg)
 
   
 *Matt Heiszler* 

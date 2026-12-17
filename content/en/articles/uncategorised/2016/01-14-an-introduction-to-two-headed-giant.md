@@ -84,7 +84,7 @@ We usually talk about card synergies when we try to pinpoint what in-game situat
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Two-Headed+Sliver)](https://web.archive.org/web/20160114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Two-Headed+Sliver)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Virulent+Sliver)](https://web.archive.org/web/20160114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Virulent+Sliver)
+[![](https://i.ormos.uk/90/35/9035eddc32c9ec5e1bb379c24c029f91b65668eb9bb72c1c83ae36a38dc08d23.jpg)](https://web.archive.org/web/20160114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Virulent+Sliver)
 
 *These Slivers are relevant both thematically and historically!*
 

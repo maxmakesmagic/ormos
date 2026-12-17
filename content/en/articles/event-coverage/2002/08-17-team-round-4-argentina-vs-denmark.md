@@ -44,7 +44,7 @@ archive_source:
   sha256: bb1180e472f25e9b6e568563fb8e4c85ff7b4fdd16fe15fa44dd45218c897949
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a605.jpg)
+![](https://i.ormos.uk/07/ee/07ee0ea7754446b43fc42327e4dca2881c36e09a0f37b19010f3c5fab47dddfc.jpg)
 
 The Argentinean team is riding high this weekend. Captain Diego Ostrovich is in the Top 8 of the singles competition, and now they are just a match win away from an appearance in the Team Finals as well. They, along with Top 8 competitor Carlos Romao of Brazil, are the symbol of the rise in skill among the Latin American pro community. 
 
@@ -60,7 +60,7 @@ In the final seat Gabriel Caligaris of Argentina had his quick start of [Phantom
 
 Back in the first match Christiensen counterattacked, leaving Ostrovich at 5. He played a [Petravark](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark) and passed it back. Ostrovich had just one card in hand. If it was removal, he would win. He swung with just Scourge and passed it back, signaling that he had nothing. Christensen swung in, and pumped the shade for lethal damage. First blood went to Denmark.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a606.jpg)
+![](https://i.ormos.uk/56/0b/560b1af64bbfda575a9cc54317f4553d5c688966e7b8880e3f67f3fd79f4d74f.jpg)
 
 Next door, Cleeman had played the tempo game, using [Prismatic Strands](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Strands) to buy two turns of attacks, leaving Michelena at 4. Fortunately, Michelena had [Repel](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repel) to stop the lethal attack. However, he didn't have a permanent answer. At two, he swung in with all his creatures. Cleeman blunted the attack, and swung for the win. You could see the effect of the Danes' advantage on both teams. Denmark's spirits rose and high-fives were exchanged. The Argentineans redoubled their concentration.
 
@@ -84,7 +84,7 @@ Cleeman was facing the same army of monsters he outraced in Game 1. Again he had
 
 The attrition game worked to Laier's advantage, and he eventually ran Caligaris out of blockers, taking the first game. Denmark had four unanswered game wins.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a607.jpg)
+![](https://i.ormos.uk/3a/82/3a822fbea182effb6c185f08750d4f4f7e35e1b71cc576490dde0c1a610c03a9.jpg)
 
 The next game he had a quick start while Caligaris drew unspectacular creatures. He was firmly on the back foot, working his defense as best he could, but four power worth of fliers was making things difficult.
 

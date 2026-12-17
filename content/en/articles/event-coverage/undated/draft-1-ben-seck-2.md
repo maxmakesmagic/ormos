@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/983.jpg)
+![](https://i.ormos.uk/18/d5/18d539d302429e6c607735fd1e82ed074a63db902b79cc23d236c9cd18160760.jpg)
 
 Ben Seck was seated in 2nd place for the first draft on day 1 of the 2001 Australian National Championships. Ben ended up with a solid Black/Blue deck that he was very pleased with. As usual Ben is never short on comments on how the draft went, and this time was no different. "Late in the second Invasion pack a Void went to the player to my right. Even though it was late in the draft it influenced the Planeshift packs. He started drafting more Black to go with the Void so that hurt a bit, but my deck is still strong".
 
@@ -52,7 +52,7 @@ Up to that point Ben had been drafting some solid Blue creatures and Black take 
 
 "Earlier on I wanted white as an option, which may have caused me to make a mistake taking an Ordered Migration. I probably should have picked the Tidal Visionary", Ben explained. Black was really good throughout the draft however, with multiple copies of Reckless Spite and Annihilate. "What was really amazing was the Sleepers Robe that went all the way back to me as a second last pick. That was crazy". 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/982.jpg)
+![](https://i.ormos.uk/f9/aa/f9aa0042a04d8f4912a8b92714295a3382683a97f45bb558d6304055e1cf5804.jpg)
 
 While Invasion was solid for most players, the Planeshift boosters turned out comparatively weak. Ben was forced to take a Slay for his sideboard when he opened up his booster. Ben had this to say about the Slay pick. "Slay is an awesome sideboard card, but it's unfortunate that that was my best option for a first pick." To rub salt into the wound, in the next Planeshift pack opened by Pohlman, a Waterspout Elemental was among at least 4 solid Blue picks available.
 

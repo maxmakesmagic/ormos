@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/144.jpg)
+![](https://i.ormos.uk/e8/61/e861b89ef8032b8b41c7717e01e8bdacde4f52da1c61b916729fd11b4892869b.jpg)
 
 In the first round of the second day, Erno Ekebom from Finland faced Grand Prix Porto Champion, Antoine Ruel from France. Erno was with a green, white and blue deck based on beatdown creatures and tappers, while Antoine had a black, blue and white deck with solid creatures and some removal along with a Nightscape Master. 
 
@@ -64,7 +64,7 @@ But Erno had more tricks, he tapped the Master and Shackled it down. He also pla
 
 Ekebom 1 - Ruel 0 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/145.jpg)
+![](https://i.ormos.uk/fd/43/fd43d335be9dbeb94d907555a38ad17fe60ed504455ce1010b1a19b7be148c2b.jpg)
 
 The second game was even shorter than the first one. Antoine chose to play, and he summoned a turn two Nomadic Elf that he traded for Erno's turn two Nomadic Elf. He then played a Sparring Golem and started attacking. 
 

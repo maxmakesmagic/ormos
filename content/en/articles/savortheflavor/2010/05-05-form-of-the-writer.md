@@ -89,7 +89,7 @@ Everybody in Ramp;D wears a lot of hats, changing roles as needed for the sake o
 
 Everybody in Ramp;D is a *shapeshifter*. We're all creatures capable of rearranging their bones and organs to become the organism physiologically best suited to the task at hand.
 
-![](http://wizards.com//mtg/images/daily/stf/stf89_shapeshifterHats.jpg)  
+![](https://i.ormos.uk/8e/9c/8e9c02327059b801fa88a1b7ff6fd2430ac7e2bbaadc6dc25be1ba408d53d4f5.jpg)  
 
 Now we're talking.
 
@@ -103,7 +103,7 @@ We on the **Magic** creative team spend a lot of time occupying the shape of a s
 
 Flavor text is **Magic**'s minimalist poetry, a series of tiny textual windows opened only a crack, allowing a tiny glimpse into another world. The length is short and the content must be snappy. Rules text often constrains flavor text length, making the literary bull's-eye a tough target to hit, but even the text box of a vanilla creature—the most flavor text room allowed on a **Magic** card—is not much space to work with. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf89_ft.jpg)  
+![](https://i.ormos.uk/d0/75/d075ed5fc966cf152ec21813aebc19da118150bf0ac8938d3f56f00e883adde0.jpg)  
 
 So this kind of writing demands the writer morph into a weird fusion of slogan-writer, comedy writer, and poet. It's less about context or character or plot, and more about crafting the perfect one-line zinger that stabs the reader with a moment of emotion or inspires a thoughtful image. 
 
@@ -115,7 +115,7 @@ But taking the shape of the short-form writer is not just about cards. There are
 
 > *In their quest to uncover ancient treasures, Planeswalkers have awakened the Eldrazi—parasitic titans of the Æther, imprisoned on Zendikar for thousands of years. Seemingly unstoppable, these world-eaters threaten the entire Multiverse, and their very presence has changed everything you know about Zendikar. To survive, you'll have to be at the very top of your game.*
 
-![](http://wizards.com//mtg/images/daily/stf/stf89_fatPack.jpg)  
+![](https://i.ormos.uk/f2/a7/f2a74110bfdb375a679986a72ab3a7139ee98876f8abf2bf23a7873019521bcb.jpg)  
 
 That encapsulates the story behind *Rise* in a bit over fifty words. It's designed to show off the highlights of the set ("unstoppable" monsters, threats to "the entire Multiverse"), hint at the new game-play features the set offers ("world-eaters" that change "everything you know about Zendikar"), and put the set in a well-understood storyline context (the link to Zendikar with "ancient treasures," and the nod to **Magic**'s protagonists, "Planeswalkers")—all while being accessible and appealing to a broad variety of **Magic** players. If you aren't already drawn in by the splashy art of Sorin, Nissa, and an Eldrazi horror, or have your eyeballs caught by the dramatic *Rise* logo, we hope that you'll flip it over and be enticed by the words there. Writing such a piece of text may not have the glamour of writing flavor text for a splashy rare, but it needs to get written, so a malleable writer comes along and hammers him/herself into the man/woman for the job.
 
@@ -135,7 +135,7 @@ I've [written before](https://web.archive.org/web/20100505000000/http://archive.
 
 **Names**
 
-![](http://wizards.com//mtg/images/daily/stf/stf89_cardname.jpg)
+![](https://i.ormos.uk/1c/de/1cde6e7f462f620c0c1e1e3cbab9ceeeee762ed36da7bf08b77d55d8a8dc52f2.jpg)
 
 Of course the naming of cards is an entire sub-craft, also worthy of many articles all by itself (see, for example, [Monday's feature article](https://web.archive.org/web/20100505000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/89) by new creative team intern Adam Lee). Card names make the game go and are among the most important pieces of text we write. The Namer shape is a solemn responsibility, and cards frequently get the benefit of its powers. But we suit up in our Namer forms for non-card tasks as well.
 
@@ -155,7 +155,7 @@ Another shape we frequently embody is what I think of as the "medium-form" write
 
 **Player's Guide and Product Section Text**
 
-[![](http://wizards.com//mtg/images/daily/stf/stf89_playersGuide.jpg)](https://web.archive.org/web/20100505000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/404)
+[![](https://i.ormos.uk/b3/e8/b3e87e69fc33f893c7dea260630b2983f2b7b2efca5536217bff9782a3ca5b4e.jpg)](https://web.archive.org/web/20100505000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/404)
 
 Each set's Fat Pack comes with a player's guide with lore about the set and a visual spoiler of all the cards in it. One of the first features inside that player's guide is a summary of the flavor and storyline of the set. It's almost like a little essay on the setting. Space is still limited, but there's enough room to bring up some specifics and delve into examples—that's where you can get into some meaty, juicy flavor. Shapeshifters in this form don't have to rush to the point quite as fast, which lets them lose the "movie announcer voice" that accompanies a lot of packaging text and craft some real fantasy writing. Once we write this part of the player's guide, we often repurpose some or all of that text in the set's [product section](https://web.archive.org/web/20100505000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=mtg/tcg/riseoftheeldrazi/flavor1) on the web—what serves as flavorful background in the player's guide becomes juicy preview content in the weeks leading up to a set's release. Note that the voice here is narrative and fully "in-setting": It relates a micro-tale about characters, locations, and events—not explanations of mechanics or lists of combos.
 
@@ -163,7 +163,7 @@ Each set's Fat Pack comes with a player's guide with lore about the set and a vi
 
 I've written recently [about the kind of organism](https://web.archive.org/web/20100505000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/stf/72) one must transform into when writing scripts and dialogue for our [Planeswalker web comics](https://web.archive.org/web/20100505000000/http://archive.wizards.com/Magic/Multiverse/planeswalkers.aspx?x=mtg/multiverse/webcomics/main). When we started doing them, that kind of writing was a new challenge to me—it combines the storytelling of long-form narrative with the visually-oriented word choice of art descriptions with the snappy, condensed dialogue of flavor text. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf89_web.jpg)  
+![](https://i.ormos.uk/ea/4e/ea4ef1103ec9f7f47cdf03a7e8d378df5ccb4c0a4d1987a80ba5fdb5efd64e49.jpg)  
 
 **Web Articles**
 
@@ -178,7 +178,7 @@ Savor the Flavor is a whole other ball of wax, and it often strains my shapeshif
 
 and include lots of art.
 
-![](http://wizards.com//mtg/images/daily/stf/stf89_layBare.jpg)
+![](https://i.ormos.uk/d6/28/d6288078047de2389489d3751e45516655e83481e647b7825df3c0d5ba63c65a.jpg)
 
 [Lay Bare](https://web.archive.org/web/20100505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+Bare) | Art by [Chippy](https://web.archive.org/web/20100505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BChippy%5D)
 
@@ -190,17 +190,17 @@ Long form: World-Building Writing, Stories, and Novels
 
 This is the big-leagues—shapeshifting into the long-form writer. This is one of the most difficult forms to warp oneself into. It's when you put away the word-sprinter and bring out the long-distance tale-weaver. Settle in. Explore ideas to their deepest point. Build worlds and characters. Create and sometimes *end* lives. Changing into this form is like what a changeling feels when it's in the same room with Akroma.
 
-![](http://wizards.com//mtg/images/daily/stf/stf89_akromas.jpg)  
+![](https://i.ormos.uk/59/53/5953e6768b561719ed3a5c91ab1d91b986641b4c7c56979e83743caa07688eb6.jpg)  
 
 **World-Building**
 
 Style guides tell artists and other writer-shapeshifters all about a setting. Those style guides aren't just pretty pictures; they're also composed of voluminous lore about the world, from the races, cultures, and magic of the world down to what its tiniest jagwasps eat. (Goblins.) This kind of writing is not really story, although some historical background is often part of a world's style guide. It gathers together a locale and its denizens, sprinkles in various forms of conflict, tops it all with a liberal helping of magic—it sets the stage for epic things to happen. You can see a lot of the results of this kind of writing in [*A Planeswalker's Guide to Alara*](https://web.archive.org/web/20100505000000/http://archive.wizards.com/magic/novels/product.aspx?x=mtg/novels/product/aplaneswalkersguidetoalara) and [*A Planeswalker's Guide to Zendikar*](https://web.archive.org/web/20100505000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/55).
 
-![](http://wizards.com//mtg/images/daily/stf/stf89_style.jpg)  
+![](https://i.ormos.uk/04/96/0496092e389045cbf92f52f04f95290d665031b0c9999a56be4616acee5871ab.jpg)  
 
 **Novels**
 
-[![](http://wizards.com//mtg/images/daily/stf/stf89_unbroken.jpg)](https://web.archive.org/web/20100505000000/http://archive.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/alaraunbroken)
+[![](https://i.ormos.uk/d5/51/d5519683e01527dded1ade3155de8b58c4276b6f18a4bc6b9e3de9b6c00362ee.jpg)](https://web.archive.org/web/20100505000000/http://archive.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/alaraunbroken)
 
 As I spend most of my time crafting names and flavor text, I'm no expert at this longest form, but I know enough to know that writing a novel is not just its own specialized shape. In truth it's more of a *shape library*, a costume department stuffed with forms to adopt day after day (or in *Alara Reborn*'s case, night after night) as the writer plays the parts of every character in the story. 
 
@@ -233,7 +233,7 @@ Letter of the Week
 
 Thanks for your questions, Graeme! The question of power is an interesting one—when the Eldrazi aren't restricted to their manifested, physical forms, are they even more powerful than their titanic, Zendikar-annihilating forms? Certainly they would be bad news if you, a roving planeswalker, encountered them in the spaces between planes—but it's not even clear what you would count as powerful in the Blind Eternities. I think the Eldrazi's Ætheric nature, like the Blind Eternities themselves, would be incomprehensible to the point of madness. Normal intelligences just wouldn't have the capacity even to measure them. It'd be like taking a tabletop scale and dropping a blue whale on it—what does the scale read? Does it even matter? It's *tooheavy*.
 
-![](http://wizards.com//mtg/images/daily/stf/stf89_allIsDust.jpg)  
+![](https://i.ormos.uk/bc/ef/bcef3324c6234a38da007856dca9f50adeec255769b92274d16866552213aa6e.jpg)  
 
 My guess is that the Mending, which affected the nature of the spark, won't have done much to the Eldrazi. They don't have planeswalker sparks, and they don't planeswalk from world to world the way planeswalkers do. They are native to the spaces between worlds—to them, planes are fuel to be consumed from the outside, not worlds to be lived in from the inside (which is why being trapped on Zendikar is so strange for them). Being freed to the Blind Eternities would be like a fish being dropped back in the river—they're home.
 

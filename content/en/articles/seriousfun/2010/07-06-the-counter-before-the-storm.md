@@ -184,7 +184,7 @@ That means fellow ***Magic** 2011* newcomer Diminish and classics like [Humble](
 
   
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lord+of+Atlantis"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halimar+Wavewatch"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Halimar+Wavewatch"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis"><img alt="" src="https://i.ormos.uk/7d/2f/7d2f52a185898e1ccf20f0163fc795fef2d5330ac6137856f0c89ffc0c49110f.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halimar+Wavewatch"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Halimar+Wavewatch"></a></div></div></td></tr></tbody></table>
 
 Just when you thought it was safe to go out into the water the unsafe water goes out to get you. Sygg and his many Merfolk friends create a ground presence to be reckoned with. [Silvergill Adept](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Adept) and Merrow Reejery set an aggressive tone, with [Sejiri Merfolk](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sejiri+Merfolk) and [Lord of Atlantis](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) providing even more bodies. The real kicker comes in two ways:
 
@@ -295,4 +295,4 @@ If you're itching to get the heads-up on how ***Magic** 2011* actually feels in 
 
 And that's where I'll leave you this week. Join me next week when you I show you some of the wonderous things I—and I hope you—encountered this weekend! See you then (or sooner)!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/PrereleaseM11ArticleBanner.jpg)](https://web.archive.org/web/20100706000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)
+[![](https://i.ormos.uk/60/c8/60c852c400d9fbe775708fbd01d92e843e51c781c01d7375f2d78c82ab1446f3.jpg)](https://web.archive.org/web/20100706000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)

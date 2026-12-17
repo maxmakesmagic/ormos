@@ -717,7 +717,7 @@ render_recovery:
   - Wanderguard Sentry
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptsd04/fin1_1.jpg)
+![](https://i.ormos.uk/86/95/86952dd558b7434286954d80156897b2857273d18a271d4093ed70b1edd788e2.jpg)
 
 ついに 2 連続リミテッドプロツアー優勝を射程圏内に捉えた Herzog 。かの Budde 御大ですらチーム戦以外は連続優勝したことがあるわけではない。そう、記録まで後一歩。
 
@@ -739,7 +739,7 @@ Ruel は除去が多い Herzog には効かないと踏んだか《ヴァルシ�
 
 Ruel が《金のマイア/Gold Myr》、 Herzog が《鉛のマイア/Leaden Myr》と出し合う立ち上がり。その 2 体がいきなり衝突し、 Ruel は《オーリオックの長刀使い》《翼竜の幽霊》を追加して装備品待ち。《翼竜の幽霊》は《静電気の稲妻》されるものの、次ターンには《オーリオックの鋼打ち/Auriok Steelshaper》、次々ターンには《空狩人の巡回兵/Skyhunter Patrol》と並べるのだがこのタイミングで Herzog は《花崗岩の破片》！装備が引けず苦しい Ruel 。
 
-![](https://www.wizards.com/sideboard/images/ptsd04/fin1_2.jpg)
+![](https://i.ormos.uk/05/a3/05a3132cd937896004fe6f2adf8de86555e41e21c0fedd5b30c705aaab354dc5.jpg)
 
 それでも攻め続けるしかない Ruel は《クラーク族の兵卒》《トゲ撃ちゴブリン/Spikeshot Goblin》と並べ続け、Herzog が《モリオックのゴミあさり/Moriok Scavenger》で《鉛のマイア》を回収、《花崗岩の破片》で Ruel のクリーチャーを撃ち続ける中ひたすらに押しまくる。だがその攻勢も短い間のことだった。 Herzog が《本質の吸収/Essence Drain》を《空狩人の巡回兵》に、《浴びせかけ/Irradiate》を《トゲ撃ちゴブリン》にと除去を連発すると、あっという間に Ruel の場は綺麗さっぱり。
 
@@ -771,7 +771,7 @@ Ruel も Herzog のライフを 5 まで削る健闘は見せたのだが、最�
 
 だがまだ世界選手権、そして例年には無かったチーム戦がもう一つ。 Budde のチーム戦の戦績は皆さんご存知の通りであり、今年のレースは次のシアトルが終わるまで行く末はまだ分からないのかもしれない。ただ迎え撃つ Herzog が予定しているチームも Anton Jonsson 、 Tuomo Niemenen と北欧最強チームであり、他にも今期限りで引退する Gary Wise もチーム戦でのトップ 4 を 3 回と間違いなく優勝争いにからんでくるだろう。
 
-![](https://www.wizards.com/sideboard/images/ptsd04/fin1_3.jpg)
+![](https://i.ormos.uk/57/22/5722a4dfcaaef5986b142ed7ab8f40e33d8aba8fd4ed6d682a073b1fd32a2f28.jpg)
 
 トピックスとしてはルーキーレースもある。暫定トップの志岐和政と現状 2 位だった Alexander Peset （プロツアー神戸トップ 4 ）の差はこのサンディエゴでほとんど無くなった。またグレイビーに乗り損ね、直前予選にも失敗した鍛冶知浩だが、プロツアーシアトルに出れば世界選手権に参加することが出来る。はたして志岐、鍛冶の両者は日本人が苦手とするチーム戦で結果を残すことが出来るだろうか？ 参考までに付け加えておくと、 Peset はヨーロッパのチーム戦グランプリでトップ 4 に残っている。
 

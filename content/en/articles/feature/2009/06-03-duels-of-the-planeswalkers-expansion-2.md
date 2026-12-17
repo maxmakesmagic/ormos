@@ -75,7 +75,7 @@ Features:
 
 ### Achievements
 
-<table><tbody><tr><td> </td>&#10;			<td><b>Name</b></td>&#10;			<td><b>Description</b></td>&#10;			<td><b>Points</b></td>&#10;		</tr><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/digital/dotp/EN/exp2_ach1.jpg"></div>&#10;			</td>&#10;			<td>Last One Standing</td>&#10;			<td>Win a 3- or 4-player Xbox LIVE match</td>&#10;			<td>15</td>&#10;		</tr><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/digital/dotp/EN/exp2_ach2.jpg"></div>&#10;			</td>&#10;			<td>Overflowing Harvest</td>&#10;			<td>Put 8 lands onto the battlefield in one turn</td>&#10;			<td>15</td>&#10;		</tr><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/digital/dotp/EN/exp2_ach3.jpg"></div>&#10;			</td>&#10;			<td>Everything At Stake</td>&#10;			<td>Defeat Sorin Markov in the single-player campaign (Expansion 2)</td>&#10;			<td>20</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td> </td>&#10;			<td><b>Name</b></td>&#10;			<td><b>Description</b></td>&#10;			<td><b>Points</b></td>&#10;		</tr><tr><td>&#10;			<div><img src="https://i.ormos.uk/9a/04/9a04e1f7bf2b89a1aae82af6b3e18e5871d5a92536e1f6cc399c698d20699bbb.jpg"></div>&#10;			</td>&#10;			<td>Last One Standing</td>&#10;			<td>Win a 3- or 4-player Xbox LIVE match</td>&#10;			<td>15</td>&#10;		</tr><tr><td>&#10;			<div><img src="https://i.ormos.uk/1e/1b/1e1b69eecb1c91d6d1dcbe2f7d8b15084e310213eb9ebfbfabe95603153c2684.jpg"></div>&#10;			</td>&#10;			<td>Overflowing Harvest</td>&#10;			<td>Put 8 lands onto the battlefield in one turn</td>&#10;			<td>15</td>&#10;		</tr><tr><td>&#10;			<div><img src="https://i.ormos.uk/80/86/8086e3c690e156098932027791c78122159e23c62dbba5bd03c0ec4401af608a.jpg"></div>&#10;			</td>&#10;			<td>Everything At Stake</td>&#10;			<td>Defeat Sorin Markov in the single-player campaign (Expansion 2)</td>&#10;			<td>20</td>&#10;		</tr></tbody></table>
 
  
 
@@ -97,10 +97,10 @@ Features:
 *   [Heart of Worlds - Rhys the Redeemed](https://web.archive.org/web/20090603000000/http://archive.wizards.com/magic/digital/duelsoftheplaneswalkers.aspx?x=mtg/digital/dotp/miniguides#rhys)
 *   [Heat of Battle - Chandra Ablaze](https://web.archive.org/web/20090603000000/http://archive.wizards.com/magic/digital/duelsoftheplaneswalkers.aspx?x=mtg/digital/dotp/miniguides#chandra2)
 
-![](http://archive.wizards.com/mtg/images/digital/dotp/EN/DotP_Expansion2_Attire.jpg)
+![](https://i.ormos.uk/d3/89/d3894a75f2d7b7419c34d4c75ed060095572d4d0dfeb24da6d7c13874ae214fe.jpg)
 
  
 
-<table><tbody><tr><td><a href="http://www.esrb.org/esrbratings_guide.asp#symbols"><img src="http://archive.wizards.com/mtg/images/digital/dotp_ESRB_RatingIcon.jpg"></a></td>&#10;			<td><a href="http://lt.dell.com/lt/lt.aspx?CID=60223&amp;LID=1521136&amp;DGC=BA&amp;DGSeg=DHS&amp;DURL=http://www.alienware.com/"><img src="http://archive.wizards.com/mtg/images/digital/logo_alienware.jpg"></a></td>&#10;			<td><a href="http://www.astrogaming.com/"><img src="http://archive.wizards.com/mtg/images/digital/logo_astro.jpg"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="http://www.esrb.org/esrbratings_guide.asp#symbols"><img src="https://i.ormos.uk/93/f5/93f5b7f2c33f9954933bd887b1ec003b2e7454258b46fe75239dffc13f78806a.jpg"></a></td>&#10;			<td><a href="http://lt.dell.com/lt/lt.aspx?CID=60223&amp;LID=1521136&amp;DGC=BA&amp;DGSeg=DHS&amp;DURL=http://www.alienware.com/"><img src="https://i.ormos.uk/a8/a9/a8a945dfad30a501537321bce0c7c6b28eb0bd507be36bf0cf7373f200a9292e.jpg"></a></td>&#10;			<td><a href="http://www.astrogaming.com/"><img src="https://i.ormos.uk/c9/6f/c96fee292c4ac1a662a3f4724260618c5914c83c49578b8545a2a4e781c951ba.jpg"></a></td>&#10;		</tr></tbody></table>
 
 <table><tbody><tr><td>Alienware and the Alienware logo are registered trademarks and trademarks of Alienware Corporation.</td>&#10;			<td>© 2010 Astro Gaming. All Rights Reserved</td>&#10;		</tr></tbody></table>

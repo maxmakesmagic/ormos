@@ -271,7 +271,7 @@ render_recovery:
   - Words of Wisdom
   occurrences: 293
 ---
-![](https://www.wizards.com/sideboard/images/gpnj02/880.jpg)
+![](https://i.ormos.uk/f3/2f/f32fb1c6d20d5f43d53ffcbfc6866843157590b258bb6becbc0e491af39fdbeb.jpg)
 
 No one should be surprised to see Lovespell in the Top 4. Eric Froehlich, Alex Borteh and Chris Benafel are three relatively young, yet very accomplished players. Borteh and Benafel have earned quite a bit of money over their careers, and Froehlich burst upon the Pro Tour scene with a Top 8 finish at Pro Tour San Diego. Consistent finishes since then have caused Randy Buehler to call Froehlich "the hottest player in America today". On the other hand, The Jokas are a bit less known. Eric James and Norman Woods aren't familiar names to the average Pro Tour fan. In fact, Kyle Rose may not be either. Even though Rose has quite the resume with a National Championship and Pro Tour Championship under his belt, his presence is not quite as strong as other personalities on the circuit. Still, his skills should not be underestimated, and his accomplishments speak for themselves.
 

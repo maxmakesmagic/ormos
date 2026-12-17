@@ -58,7 +58,7 @@ Adam Chambers is a Pro Tour regular who can usually be found working with the li
 
 On the question of whether or not one should play eighteen lands in their draft decks or risk trimming one or two to squeeze in extra playables, Chambers came down firmly on the side of caution. "I find that I'd much rather play eighteen lands than some card that isn't meant to be in my deck or isn't going to be very good." He admitted that occasionally he'll trim a single land if he feels his curve is low, he's playing lots of cantrips, or he has lots of additional mana fixers, but his lists will usually feature the full eighteen mana sources.
 
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/worlds07/blog_chambers.jpg) And on drawing or playing first?
+![](https://i.ormos.uk/5c/53/5c53e80809038175380096674a4ed636912c307617608b6e378ba4d5d08e2d7b.jpg) And on drawing or playing first?
 
 "I always draw first, no matter what. I like to have more information as you need to know what to kill to win the matchup and you simply have more cards than your opponent."
 

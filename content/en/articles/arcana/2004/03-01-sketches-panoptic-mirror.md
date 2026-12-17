@@ -99,4 +99,4 @@ Note how, in the final sketch, Glen Angus's initials are now upside-down! (You h
 
 Finally, here is the card as you can see it in booster packs.
 
-![Panoptic Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Panoptic+Mirror)
+![Panoptic Mirror](https://i.ormos.uk/30/5b/305be86d5736d62f371c6376e393abd11c45729c6611e48ae89fd829413ef198.jpg)

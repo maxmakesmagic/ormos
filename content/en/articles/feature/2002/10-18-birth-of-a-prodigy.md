@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The 2002 *Magic* Invitational starts today so I thought now would be a fine time to tell the story of last year’s card. The story begins in Capetown, South Africa, where Kai Budde [Tinker](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)ed out a [Jeweled Bird](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeweled+Bird) to [win the deciding third game](https://web.archive.org/web/20021018000000/http://archive.wizards.com/sideboard/article.asp?x=mi01%5C796finals5) of the deciding fifth match of a marathon finals against Dan Clegg.
 
-![Kai Budde, last year's Invitational winner](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb42_pic1_en.jpg)
+![Kai Budde, last year's Invitational winner](https://i.ormos.uk/ff/77/ff77337aed97eb3ea4599e5ab166115d53142d0f24909b49618f90b1683877db.jpg)
 
 Kai was fresh off his team’s (first) win at the Team Pro Tour and the Invitational gave Kai one of the few meaningful titles that he had not yet won. It also signaled the beginning of the end of Jon Finkel’s reign as “Best Player in the World.” When I was asked around that time what Kai had to do to finally supplant Jon as the consensus best-player-who-ever-played I joked “win New Orleans” (which was the very next Pro Tour). He did. And then he won Player of the Year (for a third time -- no one else has won twice), and then he won German nationals, and then the World Team Championship, and then he repeated as Team PT champion, notching his 6th PT win (no one else had won two, except for Budde’s teammate Dirk Baberowski, who now has three.) He now has more career earnings than Finkel, too, and the coronation is complete.
 
@@ -71,7 +71,7 @@ Meanwhile, Kai’s card just came out in *Onslaught*: [Voidmage Prodigy](https:/
  U, sacrifice Wisedrafter’s Will: Draw a card.  
  UU, sacrifice Wisedrafter’s Will: Counter target spell.
 
-![Nemesis Seals](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb42_pic2_en.jpg)
+![Nemesis Seals](https://i.ormos.uk/0b/9b/0b9bdfd8e046b24997e5fbbb30550ad7e48a3770ab7a40feaa7c3b569b387c83.jpg)
 
 The idea of a “Seal of Counterspell” was actually kind of cool, but it needed to cost more than this. It also didn’t need two other abilities randomly tacked onto it.
 
@@ -95,7 +95,7 @@ All in all I’m really happy with the way the card’s mechanics turned out. I 
 
 As far as the art goes … I’m not going to comment.
 
-![Voidmage Prodigy](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb42_pic3_en.jpg)
+![Voidmage Prodigy](https://i.ormos.uk/fb/ed/fbed14b01abe1a313d43c2ed2843c2d202c3b5078179737a306687865ddde2de.jpg)
 
 So who’s going to get to make a card for “Bacon?” We’ll find out this weekend, and this year it’s a lot easier for you to watch the Invitational than it has ever been before. This year the event is being held on *Magic Online*. Click **[here](https://web.archive.org/web/20021018000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/magiconline/inv02replay)** to find out how to watch the event itself and click **[here](https://web.archive.org/web/20021018000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/mi02)** if you just want to read the usual coverage on the Sideboard.
 

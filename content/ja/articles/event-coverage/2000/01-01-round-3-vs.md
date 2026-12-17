@@ -44,7 +44,7 @@ archive_source:
   sha256: 615e69ee6b1f52ff3e0048d358b2c1780e2a788b0c16a101f02b51619399a1e9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/980.JPG)
+![](https://i.ormos.uk/23/d9/23d9486a23a15ffda115f2ca060fb99c64298df980a508a291f0a4518f39a33b.jpg)
 
 第 3 ラウンド、ここでなかなかの好カードの試合が始まる。  
  小宮忠義と、森田雅彦の同チーム対決だ。  
@@ -66,7 +66,7 @@ render_recovery: []
  ドローをはじめてしまえばもう先は見えている。  
  森田の《Rancor》つきのクリーチャーを《Wrath of God / 神の怒り》、《Swords to Plowsharse / 剣を鋤に》などで丁寧に除去し、もう無理と思ったところで、ここから小宮が勝ちに行くには時間ががかかりそうと判断した森田は投了を宣言した。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/981.JPG)
+![](https://i.ormos.uk/e6/a4/e6a441ff3b56bfa7796c3487b2e320c213ab0232453c9eae8a6cf8b6aa1cf94f.jpg)
 
 小宮 1 - 0 森田
 
@@ -82,7 +82,7 @@ render_recovery: []
 
 小宮 1 - 1 森田
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/982.JPG)
+![](https://i.ormos.uk/73/a3/73a3bdb309fe6455c445646752539520dba853dbbac1d86187c7af52b3490deb.jpg)
 
 ### Game 3
 

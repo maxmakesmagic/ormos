@@ -122,7 +122,7 @@ Another difficulty when attacking this kind of card is how versatile it is by it
 
 What we had to do in order to attack the issue, then, was sit down and map out everything that Snapcaster was doing. What we came to realize very quickly was that [Mana Leak](https://web.archive.org/web/20120420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) was almost as savage a culprit as good ol' Tiago himself.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)](https://web.archive.org/web/20120420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
+[![](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20120420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
 
 One of the problems is that [Mana Leak](https://web.archive.org/web/20120420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) is simply a much more powerful card than we would be comfortable printing under modern development rules. Similar to why the Swords are so powerful—their costs were locked in before people really understood how to price Equipment—[Mana Leak](https://web.archive.org/web/20120420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) is a relic of a bygone era.
 

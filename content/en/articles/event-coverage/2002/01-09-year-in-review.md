@@ -120,7 +120,7 @@ This was an exciting year, with plenty of stories to add to the ongoing saga of 
 
 ### January
 
-![](http://www.wizards.com/sideboard/images/USNAT01/922.jpg)
+![](https://i.ormos.uk/92/e0/92e089b40dbb9b27bb38598fda718253c4f3d4af85fddfc710c8bf24b3babf38.jpg)
 
 The *Invasion* Limited season had begun. Because of Pro Tour-Columbus being removed from the 2000-2001 season roster, there would be two Limited seasons in a row, to the joy of many pro players who prefer drafting to any other form of playing Magical cards. Grand Prix-New Orleans was the first event of the year, the Cajun city luring the more party-minded players with promises of some excellent nightlife. Bill Stead won the tournament, but it was the finalist Michelle Bush who stole the spotlight, becoming the first female player to place in the Top 8 of an individual Grand Prix. 
 
@@ -128,7 +128,7 @@ For those who did not get enough partying done in New Orleans, the next weekend 
 
 ### February
 
-![](http://www.wizards.com/sideboard/images/USNAT01/849.jpg)
+![](https://i.ormos.uk/26/0a/260a16aa886974a056a001a0779d4ccea7c1fa607dc0fbffa53dfac94be82f98.jpg)
 
 Michael Pustilnik took home the gold at the Rochester Draft Pro Tour in Los Angeles. A veteran player from New York, Pustilnik had two previous Pro Tour Top 8 finishes, including one at PT-Chicago in December 2000. Pustilnik was not the only player to earn back to back Top 8's on the Boat - Jon Finkel and Kamiel Cornelissen both reached the single elimination rounds as well. At the time, the debate raged across the tournament community as to whether Cornelissen might challenge Finkel as the best player in the game. Budde was just reaching the end of his year-long dry spell and would not join the race until a few months later in the year. Cornelissen however seemed like a top contender, as he busted onto the Pro Tour with a string of very impressive finishes and became a finalist both at PT-Chicago and PT-Los Angeles, defeating Finkel in both of those Top 8's. A number of other well-recognized names earned Top 8 finishes, including Kyle Rose and Benedikt Klauser. Lawrence Creech's Top 8 performance put him in the lead of the Rookie of the Year race.
 
@@ -144,13 +144,13 @@ For the third time in a row, there were two Grand Prix played at the same time o
 
 Jos Shreurs from The Netherlands won GP-Gothenburg, Sweden a few weeks later. Finally, Matt Vienneau won GP-Detroit on the last weekend of the month, his second GP win in Invasion Limited. 
 
-![](http://www.wizards.com/sideboard/images/pttok01/690.jpg)
+![](https://i.ormos.uk/f2/be/f2bee6e658412eb14f07aa1596af8ed572a11470f8f3509a3acb8ca7d2afb843.jpg)
 
 The important event of the month was, of course, Pro Tour-Tokyo. For the second PT in a row, New York won the title, with Zvi Mowshowitz earning his first PT win. Zvi played a blue-white weenie deck titled "The Solution" and designed by John Ormerod that performed extremely well in the metagame heavily slanted toward r-g. Mowshowitz defeated Tsuyoshi Fujita in the finals, who became the first Pro player from Asia to earn a Pro Tour Top 8. The most successful group of players that weekend was team AlphaBetaUnlimited.com. They fought their way through the Gateway tournament to qualify for the Masters series and won that event. They also placed Ryan Fuller, Chris Benafel, Lucas Hager, and Philip Freneau in the Top 8, making it the best weekend in their team's career. Fuller also set another record by being the first player to ever go undefeated through the entire Swiss portion of the Pro Tour, winning 14 rounds in a row. 
 
 ### April
 
-![](http://www.wizards.com/sideboard/images/GPMOS01/868.jpg)
+![](https://i.ormos.uk/57/18/5718e7bc14ab13dd76876fb0aa8242ec97f5cb14a3bdfd997b140bc4caa897b5.jpg)
 
 Tournament players got a chance to take a break in April. There was only one Grand Prix this month - in Moscow. This was scheduled as a Standard tournament that would qualify players for PT-Columbus. Since that Pro Tour was cancelled, most Grand Prix for the season were either cancelled (explaining the uneventful month of April) or switched to Limited. GP-Moscow was the only event to survive the purge, and its format was changed to Invasion Block Constructed.
 
@@ -158,7 +158,7 @@ Ryan Fuller, fresh off a win in Prague and a great run in Tokyo, displayed his m
 
 ### May
 
-![](http://www.wizards.com/sideboard/images/GPGOT01/961.jpg)
+![](https://i.ormos.uk/ae/ce/aece20e6e603114c9dd1ce94284af745a0c1dce235e234c5ba6538eaf0bc4ce6.jpg)
 
 Year of the Kai officially began in the early days of May, when he defeated Alan Comer in the finals of booster draft Pro Tour-Barcelona. If it was up to Budde, he would have never played this final match though. He offered to concede to his roommate Patrick Mello when they faced each other in the Top 4. This was extremely generous of Kai. By winning this Pro Tour he would have made history - becoming the first player to ever win three Pro Tours and likely the first player to ever earn the Player of the Year title twice. However, he was willing to forgo that to help his friend gain the additional Pro points needed to get on the Masters Series. The judges did not allow the concession, so Kai had to 'settle' for winning the PT instead. Albertus Law of Singapore became the second Asian player to earn a Top 8 finish, while Yuri Kolomeyko became the first player from the former Soviet Union (Ukraine) to hold that honor.
 
@@ -168,7 +168,7 @@ May also signaled the start of the Team Limited season, a season that would come
 
 ### June
 
-![](http://www.wizards.com/sideboard/images/USNAT01/818.jpg)
+![](https://i.ormos.uk/3f/98/3f98d3a79580ca04cf2da22e3d33222c0d65cf7cce60c875fd29d3c4f3435528.jpg)
 
 Players took a two-month break from the Grand Prix circuit to participate in National and Continental championships. Since North America does not have a Continental Championship tournament, U.S. Nationals commends the attention - and the prize money - normally due to one. This time around the two dominant archetypes in Standard proved to be Fires and u-w control - which met in the finals of U.S. Championships to no one's surprise. Trevor Blackwell defeated Brian Hegstad, so the top slot went to the Fires deck. Eugene Harvey battled his way into a third place finish, and a spot on the U.S. National Team.
 
@@ -218,7 +218,7 @@ The first of the *Odyssey* Limited Grand Prix were held the same weekend, with A
 
 ### November
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/993.jpg)
+![](https://i.ormos.uk/b3/45/b345d9fe07c7533b4ba7ab950ae097b3a1f17afbb80f3bb41b2414488843a4d2.jpg)
 
 Pro Tour-New Orleans was very exciting - featuring the total reinvention of the Extended format. New and fun archetypes abounded, but it was the same old Kai who took the gold again. Budde played a modified Donate deck, splashing red mostly for Pyroblast and Fire/Ice. He defeated Tomi Walamies in the finals, who played an original control deck featuring a cool Intuition/Call of the Herd combo. 
 
@@ -230,7 +230,7 @@ With the summer over, Grand Prix were back with a vengeance! Jeff Fung, who has 
 
 ### December
 
-![](http://www.wizards.com/sideboard/images/MI00/801.jpg)
+![](https://i.ormos.uk/8c/1f/8c1fcde134be6fee4529e8b7ce942986262c5f6be90dbb6644a6919fd5d093af.jpg)
 
 As the year wound down, an Extended qualifier season began with Grand Prix in Vegas and Curitiba. In Brazil, Guilherme Svaldi used an original 5-color green deck to defeat me, playing a Finkula deck. Meanwhile, Pustilnik won Grand Prix-Las Vegas with a copy of "The Rock and his Millions" - a pet deck of Sol Malka. 
 
@@ -260,7 +260,7 @@ Over the last year and a half Netherlands have emerged as one of the best places
 
 **MiseTings.com will replace The Dojo in the hearts of Magic players**
 
-![](http://www.wizards.com/sideboard/images/misetingslogo.jpg)
+![](https://i.ormos.uk/70/ec/70ec77286ba057bb973801b473dfc8f0cfb85546a2f4c32436772b6c73507917.jpg)
 
 In the age of commercially dominated web sites, MiseTings.com is the first really great **Magic** web site in ages that does not pay for submissions yet gets plenty of high-quality ones and is maintained for love rather than money by pro player Mike Bregoli.
 

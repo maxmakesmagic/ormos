@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a954.jpg)*Jan Doise*The first step in any sealed deck victory is to open a decent deck. The next step is to defeat all of your opponents 2-0 in fifteen minutes or less. This is the road that Jan Doise of Herent, Belgium has chosen today.
+![](https://i.ormos.uk/d8/04/d80407f3ad4973116f0a4f0a8824a7136ba54e67c605413fe936fc1c955a8690.jpg)*Jan Doise*The first step in any sealed deck victory is to open a decent deck. The next step is to defeat all of your opponents 2-0 in fifteen minutes or less. This is the road that Jan Doise of Herent, Belgium has chosen today.
 
 Jan is well-known to the community of Dutch and Belgian players that hang out on IRC. He's known as the seventeen year old kid in constant motion, taking beatings from his pals for being too hyper, too talkative, too young. Today, Jan is definitely the one handing out the beatings, and his friends are talking in awed whispers about his deck. "I wish I had his skills," lamented pal Stan van der Velden.
 

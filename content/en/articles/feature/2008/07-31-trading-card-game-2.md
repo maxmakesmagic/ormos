@@ -52,9 +52,9 @@ archive_source:
   sha256: c6f0ecc2f2873d570d60f5aa5b10102791b478c3a9e666fcc44babe7aca6d7c3
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/tcg/products/bng/iaxsknaw98922/CTA/EN_BNG_LargeCTA_PRE_Static.png)](https://web.archive.org/web/20080731000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)
 
@@ -64,14 +64,14 @@ render_recovery: []
 
 [![](http://media.wizards.com/images/magic/tcg/products/bng/iaxsknaw98922/CTA/EN_BNG_LargeCTA_Game_Active.png)](https://web.archive.org/web/20080731000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 amp;et=' + eventString + ',amp;pm=' + promoString + ',amp;a=searchamp;brand=magic'; window.parent.location=wizardsModuleWidgetSearchURLEndpoint; } function InputTextClicked(){ document.getElementById('txtWizardsModuleWidgetSearch').style.color ="#000000"; document.getElementById('txtWizardsModuleWidgetSearch').value=""; } function searchKeyPress(e) { if (e.keyCode == 13) { AddSearchTerm(); return false; } }
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/tcg/products/m14/CTALarge/EN_M14_LargeCTA_FNM.jpg)](https://web.archive.org/web/20080731000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm) -->

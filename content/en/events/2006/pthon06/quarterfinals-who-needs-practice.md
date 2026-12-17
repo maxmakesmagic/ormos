@@ -215,7 +215,7 @@ Tiago was also playing a deck he hadn't practiced-a very basic Owling Mine deck 
 
 Before the match, Ruud was curious as to what Tiago though about the matchup.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/qf_chan.jpg"><br><i>Chan's lack of testing didn't seem to bother him</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6a/90/6a90963eed9aa69bd5f3a2096648e49c17d06c1aafb9411270f438d55c700eb4.jpg"><br><i>Chan's lack of testing didn't seem to bother him</i></td></tr></tbody></table>
 
 "I didn't test that much \[last night\]," responded Tiago, "and although I don't know you very well, from what I do know about you, I don't think you tested that much either." 
 
@@ -259,7 +259,7 @@ Chan 2 - Warmenhoven 0
 
 ### Game 3
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/qf_ruud.jpg"><br><i>Warmenhoven failed to draw enough answers against Chan</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ba/b4/bab44a12682a2d6ac4a64f24490225747d348a3a30a963c63ac12dca814034ba.jpg"><br><i>Warmenhoven failed to draw enough answers against Chan</i></td></tr></tbody></table>
 
 As the match was moved to the front table for the purpose of showing the players in action during the webcast, Ruud lamented the fact the Tiago was able to snatch Game 2 from him. Would his fortune turn on camera?
 

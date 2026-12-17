@@ -44,13 +44,13 @@ archive_source:
   sha256: 05ec2c17af8ffeae618801aa85bd304475b205b4a4e43ad4c5749d85226d83ee
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/131.jpg)*Bob Maher*
+![](https://i.ormos.uk/0c/fc/0cfc04d65b2798f59e755a3ca28129e5d0f71c563f708cd6b0e0842d0f0f8f45.jpg)*Bob Maher*
 
 Justin Schneider laughed when he sat down for a round 4 feature match against reigning Player of the Year Bob Maher, shaking his hand and saying, "Congratulations - I'm not kidding, you're gonna laugh when you see what I'm playing." Schneider was once a PT wunderkind, winning the Junior World Championship back in 1996 playing a Prison deck handed to him by his mentor, Mike Long. Schneider walked away from the game for a while, but reading event coverage on the Sideboard got him excited again. Two Grand Pris later and he's not just requalified for the Pro Tour, but appearing in Sideboard coverage of his own.
 
 Justin also congratulated Maher on Bob's upcoming wedding next weekend. Justin commented that his own brother - Wizards R&D member Brian Schneider - is also getting married soon and so the pressure is off him. "I can be the bad son now!" Justin ran a controllish white/blue/black sealed deck with lots of fliers against Maher's black/red/green.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/126.jpg)*Justin Schneider*
+![](https://i.ormos.uk/e2/c7/e2c7e53135052e117a5c2ed185b50ef3120de8c4e88433fd11c5f0e33033bb5f.jpg)*Justin Schneider*
 
 Schneider's deck looked perfectly reasonable early in game 1 -- turn 2 Dream Thrush, turn 3 Hobble (on Yavimaya Barbarian), and turn 4 Razorfoot Griffin put Maher on a fast clock. Sea Snidd came down to block on the ground and then Justin used Dream Thrush to create a Forest so he could play Ordered Migration for four! Lava Zombie and Duskwalker just couldn't race Schneider's 7 power worth of fliers, especially since Schneider had Prohibit in his hand and plenty of mana untapped.
 

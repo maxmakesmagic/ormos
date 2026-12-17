@@ -44,7 +44,7 @@ archive_source:
   sha256: 9a638ea7bb6b34266a5805e8022b2e74194c775f5dc9e9e10023aeb84b1f8f08
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/750.jpg)*Sam Lount*
+![](https://i.ormos.uk/e0/03/e00332edb1703d923d2ec15f9209eb031bf95d26ecc0132aa909c619c9aa984e.jpg)*Sam Lount*
 
 This match was in the finals of the loser's bracket, and would determine the third member of the Canadian National team. Terry Tsang and Elijah Pollock had already earned the right to represent their country, and either Lount or Wong would join then in Toronto.
 
@@ -68,7 +68,7 @@ Lount- 2 Wong- 0
 
 Wong had to mulligan his opening hand once again, but kept the second one. Lount mulliganed down to six as well. A first turn Ramosian Sergeant was summoned by Wong. Unfortunately, Wong stalled at two lands, and could not start searching with the Sergeant. Lount wasn't doing much better, as he had already played three lands and nothing else. He cast a Thornscape Battlemage on turn four with red kicker to take out the Sergeant, which searched out a Lieutenant before going to the graveyard. Still, Wong was stuck at three mana. If Lount could kill off the Lieutenant on the next turn, he would be able to cut off the Rebel chain from progressing. Wong did his best to prevent this from happening, as he played a Meddling Mage on Thornscape Battlemage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/755.jpg)*Benny Wong*
+![](https://i.ormos.uk/75/85/758580129f900d6a12a167b7ef25489030d78c5ecab0888a52fafad7deee5fa0.jpg)*Benny Wong*
 
 The Battlemage already on the table attacked for two damage, and Lount used Ghitu Fire to kill off the Lieutenant. Meddling Mage swung back, and Wong finally found a fourth land. Saproling Burst was cast by Lount on the following turn, but Wong dealt with it right away thanks to Disenchant. Wong then cast a Falcon, while Lount played Spiritmonger. Spiritmonger and the Battlemage attacked on Lount's next turn. Meddling Mage blocked and traded with the Battlemage, and a Sergeant was searched out to chump block Spiritmonger. With Wong mostly tapped out, Lount had his opening and used Ghitu Fire to take out the searcher.
 

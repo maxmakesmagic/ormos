@@ -44,7 +44,7 @@ archive_source:
   sha256: c8792579dff5194dbf63a42cc353eac4949b145dfbce2bff717624ee259c4295
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a798.jpg)
+![](https://i.ormos.uk/2c/81/2c811693f5814c9581e5a5fa5e49a2132e4bab9819f790aba02d0551a675730e.jpg)
 
 This match looked like it was going to start off slowly with a deck check, but the time used for inspection proved entertaining thanks to Gary Wise and Mark Rosewater. Gary was introduced as a living legend, whom the gamers might recognize from Wise Words. When told this, Forrest asked in an excited voice, "Is that the guy that does the trivia?" Poor Gary, he gets no respect. Rosewater joined in at the mere mention of trivia, and offered the question of what the first card to make squirrel tokens was. The answer: Leige of Hollows from Weatherlight. All this, and they hadn't even shuffled!
 

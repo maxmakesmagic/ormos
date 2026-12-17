@@ -69,7 +69,7 @@ Along the weekend, through fifteen rounds of Sealed and Draft, many interesting 
 
 However, neither of them would claim it. The trophy ultimately went to a longtime player Brandon Nelson. The Grand Prix regular from St. Paul, Minnesota, has maintained a stellar career win rate at Grand Prix, winning 65.9% of his GP matches going into the last Pro Tour, but only had one GP Top 8 to show for it before last weekend. No more. Nelson's hard work and consistency finally earned him a second Grand Prix Top 8, along with the title at Salt Lake City.
 
-![](http://magic.wizards.com/sites/mtg/files/images/hero/op20140910_nelson.jpg)
+![](https://i.ormos.uk/27/7b/277b792a59138133c86f511787f53555d2a3ec28868a46cc12af2f2e9b0698d6.jpg)
 
 *Brandon Nelson* 
 

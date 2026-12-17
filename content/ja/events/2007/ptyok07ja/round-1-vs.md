@@ -221,7 +221,7 @@ render_recovery:
   - Teferi, Mage of Zhalfir
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R1_Nakamura.jpg">&#10;      <i>中村 修平</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/7a/c7/7ac7195656a334417ef49a5ddb75285617472f6c0fbe44bf9176413538ca3436.jpg">&#10;      <i>中村 修平</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ついにスタートしたプロツアー横浜。この横浜の地でどのようなストーリーが紡がれていくのか。
 
@@ -263,7 +263,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R1_Saito.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b0/9a/b09ab52d0b8f441c747fa5d0fab2cc1e386ba21b30a77e0fb8c4a8370d6fd6f3.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 今回は、2ターン目にきっちり《虹色のレンズ/Prismatic Lens》によるマナ加速を果たした中村。3ターン目には《影魔道士の浸透者》をキャストし、ほぼ理想的といえる展開を見せる。
 

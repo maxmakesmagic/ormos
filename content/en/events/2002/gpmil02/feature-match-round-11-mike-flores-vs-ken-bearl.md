@@ -349,7 +349,7 @@ render_recovery:
   - Roar of the Wurm
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpmil02/913.jpg)
+![](https://i.ormos.uk/b0/f7/b0f7b2d605ba8d41774dcb84c8926ee8bc333d34554b6f663cd15e4d9f56ca2d.jpg)
 
 Friendly banter abounded as Ken and Mike sat down across from one another to begin the home stretch towards the top 8. Bearl, who received his first lost last round was playing Psychatog, while Flores had a Madness Opposition deck teaming with monsters. They rolled a die, Ken won, and they started the game at a sign from head judge James Lee.
 
@@ -361,7 +361,7 @@ Flores opened up his turn by casting Deep Analysis from the graveyard, Ken had a
 
 Ken once again did a spellbinding nothing on his turn, giving the turn back to Mike. Flores once again led with Deep Analysis, only to have it countered once again by Circular Logic. The Mongrel got in one more smack before being Aether Bursted back to Flores's hand at the end of his turn.
 
-![](http://www.wizards.com/sideboard/images/gpmil02/914.jpg)
+![](https://i.ormos.uk/6a/c3/6ac3f9befb078f7d564b8aec09ee5c89cd3a8b35d1113a50a6075aef5648f5a5.jpg)
 
 Ken actually cast a spell on his turn this time, summoning the Nightscape Familiar. Flores recast the Mongrel, Ken countered with, well, Counterspell, which left Flores open to drop a Merfolk Looter. The looter was Repulsed before it became active, and Ken tapped out to cast an end of turn Fact or Fiction. Flores took that opportunity to Fire the Familiar, but couldn't stop FOF from resolving, and gave Counterspell and Fact or Fiction to Bearl while a Psychatog and two land went to the discard pile. 
 
@@ -371,7 +371,7 @@ Flores tried once again to play an Opposition, this time the spell resolved, des
 
 On Ken's turn, the Tog was tapped by the Looter, and another Upheaval came down from Ken's hand, sending everything back, as Flores scooped. 
 
-![](http://www.wizards.com/sideboard/images/gpmil02/915.jpg)
+![](https://i.ormos.uk/15/f7/15f77fc75690e5fe1c9d64b636920120e2105434174adb4522294ee78925eade.jpg)
 
 Ken showed me his hand at the beginning of game two. Three Upheavals and a Ghastly Demise, admittedly not what he wanted to draw. Flores started off the game with a turn two Mongrel, turn three Mongrel, counter Ken's Counterspell with Circular Logic after having discarded a land. Flores followed up with a turn four Opposition, while all Ken could play was a Nightscape Familiar. 
 

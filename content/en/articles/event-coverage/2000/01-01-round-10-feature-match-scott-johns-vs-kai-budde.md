@@ -44,7 +44,7 @@ archive_source:
   sha256: 8e5bd7b516f58c5e8049043ae00c4130315191349eb8e27136bcc36bda00d1b1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/619.jpg)*Scott Johns vs. Kai Budde*
+![](https://i.ormos.uk/db/d2/dbd2f92b7298ee64e77ba381963c4d3b7086980169f192f63df3015872c6022f.jpg)*Scott Johns vs. Kai Budde*
 
 When these two faced off they both knew there was more than three points at stake. Scott and Kai, lying 5th and 4th respectively in the Pro Tour Player of the Year Race were not only contending for this but also the possibility of being the first player ever to have won two Pro Tours in one season. Despite the obvious importance of this round the atmosphere was extremely relaxed due to their team affiliation - both players having worked together since two months before PT Tokyo.
 
@@ -70,7 +70,7 @@ Kai elected to play first, but yet again Scott was faced with an ugly seven card
 
 Scott did manage to drop a second land on turn 2 after having dropped his Battleflies on the first, but with only two swamps on the table he could not mount an offense at all until he drew a mountain on turn 6. So the Flies kept nipping in - getting Repulsed on turn 3 and then getting joined by a Nightscape Apprentice. Kai then bounced it with an Urborg Emissary, which ended up trading with the Apprentice, Recovered the Emissary, then bounced a second black Apprentice that Scott had drawn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/620.jpg)*Scott Johns*
+![](https://i.ormos.uk/6d/c2/6dc286549e0f8487d56e005819f079597db0f7a4c4cc117be703009182c8e527.jpg)*Scott Johns*
 
 Finally Scott managed to make a real threat - a Lava Zombie on his seventh turn, but it was Recoiled immediately, then Excluded the turn afterwards. The real blow for Scott then came when his Terminate on a Phyrexian Bloodstock was Disrupted! A freshly-cast Lava Zombie and Nightscape Familiar then traded with the Bloodstock and the Emissary. The board situation at this stage was Scott: Nightscape Apprentice + 3 cards in hand; Kai no creatures and 5 cards in hand. Kai then cast Bog Down with kicker, and laid a Metathran Zombie - removing a Lava Zombie, Soul Burn and Hooded Kavu from Johns's hand.
 
@@ -82,7 +82,7 @@ With no answer for the 2/2 flier Scott swept and they went to game 3.
 
 Scott chose to go first but was exasperated when once again he had to mulligan, but his six card hand was quite strong.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/621.jpg)*Kai Budde*
+![](https://i.ormos.uk/8a/44/8a44223582e5fe6a9b35001ec6e18af4316e522a084a04c1da71b8ff8cf68242.jpg)*Kai Budde*
 
 His turn one Battleflies was immediately Cursed with a Fleshy disease, as both players has come to realize that the match came very heavily down to controlling the skies. Amusingly Kai then cast the second creature - a Dream Thrush. In fact this match was almost totally decided by the air battle for supremacy. The ground became stalled very quickly as the Caldera Kavu Scott had played was Recoiled and Excluded, then both players sat there with regenerators and equally sized creatures.
 

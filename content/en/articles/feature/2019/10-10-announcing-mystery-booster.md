@@ -71,6 +71,6 @@ render_recovery: []
 ---
 Huh, what's this mysterious thing?
 
-![](https://magic.wizards.com/sites/mtg/files/EBdt8UydSs.png)
+![](https://i.ormos.uk/a4/3c/a43ca5eac4d253f19bd66d02b64a6519432c81f739b92160df04fa7cd8603948.png)
 
 Find out more at [MagicFest Richmond](https://www.cfbevents.com/mystery), November 7–10.

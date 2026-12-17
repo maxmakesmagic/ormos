@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a670.jpg)*Justin Gary vs. Alan Comer*
+![](https://i.ormos.uk/77/97/77972d30e15254e1a6f62e18c1537869e9a59c8de4d18354fe3491313c10884b.jpg)*Justin Gary vs. Alan Comer*
 
 Your Move Games's enforcement arm, Justin Gary, kicked his Day 2 off with a relaxing match against the lord of the crazy limited deck, Alan Comer. Both sported double-bagged eyes, a sure sign of a late night and too early morning. Comer's crazier-than-usual hair seconded the motion. Gary was with removal-heavy red-black, and Comer had a rather pedestrian green-red build.
 
@@ -59,7 +59,7 @@ Before the match began, Comer discovered one of his sleeves had a huge scratch o
 
 Gary went first, but left the board clean. Comer made a Spellbane Centaur. Gary responded with Dirty Wererat. Comer hit and made a Springing Tiger. Gary added Chainflinger. Comer attacked with both, using Refresh to keep his Spellbane alive. Gary pitched Last Rites to regenerate.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a669.jpg)*Justin Gary*
+![](https://i.ormos.uk/99/ba/99ba047ace3d6f5c7e2e19ff1c959e15e116a2b7cffdb4040ea140a4d8f6fe87.jpg)*Justin Gary*
 
 Gary fell to twelve. Liquid Fire took care of the Tiger but tapped Gary out. He took another three. Thermal Blast ended the Wererat. Anarchist returned Liquid Fire, which would have been much scarier if Gary hadn't been so low. Barbarian Lunatic axed the Anarchist, and Gary fell to five.
 
@@ -71,7 +71,7 @@ Gary instinctively flexed his muscles after his surprising victory. Comer mullig
 
 Comer started with a lackluster Skyshooter. Gary remained passive, watching Springing Tiger come into play. He hit four mana and made a Chainflinger. Comer swung in for five with Pardic Firecat. Firebolt and Chainflinger tag-teamed the Tiger.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a671.jpg)*Alan Comer*
+![](https://i.ormos.uk/b2/2e/b22e9ad8be96bf6ee45ac96dc3be5f414f9953ae785fef5270dfc36b84b3d683.jpg)*Alan Comer*
 
 Comer kept up the pressure with Nantuko Disciple. Gary chose to Flame Burst it at end of turn rather than Firebolting to keep his mana free. That let him stop a Seton's Desire on the Skyshooter with Thermal Blast. Comer had a Flame Burst for the Chainflinger, but was clearly behind. 
 

@@ -64,7 +64,7 @@ Brian Davis and David Humphreys finished ninth and tenth respectively, both cont
 
 ### Grand Prix-Shizuoka
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPSHI01/878.jpg"><br><i>Champion Kohei Yamadaya</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/76/43/76437e324ade536956b9c1f1feac6581e527d1e5421e9a769de67af4b799a931.jpg"><br><i>Champion Kohei Yamadaya</i></td></tr></tbody></table>
 
 The greatest question for anyone following the tournament circuit about the upcoming GP-Shizuoka was: will it become the second Japanese Grand Prix in a row to entice over 1000 participants? The answer was no, but Shizuoka did attract about 750 players - a fairly standard-sized tournament for Japan. Experts say that we might see over 1000 people show up at the next one, in Sendai.
 
@@ -74,7 +74,7 @@ Other notable Top 8 finishers include Tsuyoshi Douyama and rookie of the year Ka
 
 ### Grand Prix-Brisbane
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPBRI01/a897.jpg"><br><i>Richard Johnston with a HUGE trophy.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/77/b0/77b09bd391d65753626d6d1ff7b76fc1cc9ef0ffde91e2fbb3aee24d816e7879.jpg"><br><i>Richard Johnston with a HUGE trophy.</i></td></tr></tbody></table>
 
 The smallest of the Grand Prix held in recent weeks, GP-Brisbane gathered around 200 players - most from Australia, with around 30 people traveling from New Zealand. Brisbane's resident and the one-time World Champion Tom Champheng did not attend the tournament, and neither did Sam Ward. Most of the other Australian players known outside of their country were present. Rod Ho earned a 12th place finish despite being out of the game for a while. Dane Coltman was not as fortunate, finishing at the bottom of the standings on Day 2. Ben Seck, the most heavily favored Australian player, fell victim to poor mana draws and missed Day 2.
 
@@ -82,7 +82,7 @@ I managed a 3rd place finish, breaking an almost year-long dry streak of missing
 
 ### Aaron Forsythe to Join Wizards of the Coast Staff
 
-![](http://www.wizards.com/sideboard/images/PTNY01/782.jpg)
+![](https://i.ormos.uk/f4/da/f4da1eaa91efc3a77412e0fca855dae45a690bc12590ad33d14d5dfec0555f4d.jpg)
 
 Team CMU's Aaron Forsythe is putting an end to his Pro Tour career in order to start a new life as a Media Content Manager at Wizards of the Coast. Forsythe's career highlights include making Top 4 of two Team Pro Tours in a row with teammates Andrew Johnson and Andrew Cuneo, and making Top 8 of the U.S. Nationals two years ago. Forsythe will certainly be missed from the Tour, but he is likely to remain an active part of the online **Magic** community as his new job will involve running an upcoming **Magic** web site, the details of which will be revealed in the near future.
 
@@ -90,7 +90,7 @@ Team CMU's Aaron Forsythe is putting an end to his Pro Tour career in order to s
 
 On a sadder note, **Magic's** premier digest site MeridianMagic.com has closed its doors for the second time. 
 
-![](http://www.wizards.com/sideboard/images/meridian_logo.jpg)
+![](https://i.ormos.uk/13/1b/131bd5c9e57ea0ced548443cdceb3047e203d5f8791650d2950bf2389bb74c64.jpg)
 
 MTGNews.com editor Ray Yu, as a free service to the **Magic** community, hosted Meridian Magic. Ray was no longer able to provide his resources to MM, and the site's owner Cathy Nicoloff decided to close it for now rather than move to a different server. Meridian Magic was closed once before, then returned after about a six-month sabbatical. There is some possibility of it making another comeback in the future.
 
@@ -102,7 +102,7 @@ MTGNews.com editor Ray Yu, as a free service to the **Magic** community, hosted 
 
 Although many have said that Kai Budde is the best player in the game now, Jon Finkel still leads the money-earner's pack by having won very close to a quarter of a million dollars. Budde is approaching 150k, while Rubin, Mowshowitz and Rose round up the elite group of players who earned over 100k. I am chugging along at around 50k. Here is the list of top 10 money earners in the game. Special thanks to Andy Heckt for providing this information.
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/664.jpg)Jon Finkel $249,227  
+![](https://i.ormos.uk/51/bc/51bc9f9d102423eab3181828dc6ad312a07dd23a3bd6bcc62f1dad05a6386da4.jpg)Jon Finkel $249,227  
  Kai Budde $144,425  
  Ben Rubin $119,470  
  Zvi Mowshowitz $108,320  

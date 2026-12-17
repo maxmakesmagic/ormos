@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/941.jpg)*Tsuyoshi Fujita vs. Tobey Tamber*
+![](https://i.ormos.uk/98/89/988960481edca90c8cff2ca66c5a8afde34d96af2c56280b2ad8819ea0b47599.jpg)*Tsuyoshi Fujita vs. Tobey Tamber*
 
 It's 5-2. Winner makes Day 2. Loser doesn't. Any questions?
 
@@ -54,7 +54,7 @@ Tamber came to the table bearing strange aliens, Psyduck, and an injured arm. He
 
 Fujita stalled at two land for two turns, but by that point Tamber had already cast Aven Fisher. Fujita then untapped his Ravaged Highlands and dropped Leaf Dancer. Tamber answered that with a Rabid Elephant and swung with the Fisher. Fujita's freshly played Sandstone Deadfall might have offered a brief respite from the Elephant, but at the cost of losing precious land. Just in case Fujita might do something to his initial pachyderm, Tamber added a second to the table. The resulting fat was too much for the Japanese idol to handle.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/942.jpg)*Tsuyoshi Fujita*
+![](https://i.ormos.uk/89/15/8915937bef1fb18a70ec187e9389a795a47581b807a007728d0ed4ae96ad4fc9.jpg)*Tsuyoshi Fujita*
 
 Tobey gasped and stage whispered to the crowd that it was his first game one win all day. He also commented that he was playing at a major disadvantage since he was using his bad right hand to cast spells.
 
@@ -62,7 +62,7 @@ Tobey gasped and stage whispered to the crowd that it was his first game one win
 
 Fujita opted to play first. His hand was Rabid Elephant, Nantuko Disciple, Escape Artist, Aven Fisher, Springing Tiger, and two plains. Conventional wisdom says that this hand should mulliganed on sight. Fujita, perhaps feeling lucky, ran with it. Tamber kept his hand as well, and played a Diligent Farmhand, who was given a chance to do one point of damage before being sent packing.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/943.jpg)*Tobey Tamber*
+![](https://i.ormos.uk/b8/30/b830484c98e76e4517387c8d39424779bf14d1ef5f10a64279df08ba5035dd8e.jpg)*Tobey Tamber*
 
 With mutterings about the previous match, Fujita again suffered the indignity of mana screw. Tamber used this window of opportunity to drop an Aven Fisher. Fujita recovered from screw by dropping a Plains and Hallowed Healer. Tamber threw a Psionic Gift at his Aven Fisher, who attacked and suddenly seemed smarter than Fujita's Aven Fisher. Tamber dropped a Rabid Elephant, and Fujita made sure the second Elephant to show was his own. Tamber attacked to bring Fujita to 13, and dropped a big Crashing Centaur.
 

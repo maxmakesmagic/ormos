@@ -59,7 +59,7 @@ render_recovery:
   - Cabal Patriarch
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a731.jpg)
+![](https://i.ormos.uk/c8/cb/c8cbcfc63a75cf6062192b55d4d69916263c9dfa6d373a930fa07441659b49e1.jpg)
 
 ほんの少し前まで、 Umeå はマジックの世界地図には記されていない土地だった。そう、プレイヤーはストックホルムまで足をのばすしか方法が無かったわけだ。しかし、今や Umeå でも PTQ が開催されるようになり、Jens Thoren というスターがツアーに登場し、Anton Jonsson がこのプロツアーニースで同一シーズン中で二度目となる Top 8 進出を果たしたことになる。
 

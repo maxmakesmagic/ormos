@@ -485,7 +485,7 @@ render_recovery:
   - Umezawa's Jitte
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r18_mori.jpg">&#10;      <i>勝負はすべてこのマッチに集約される！</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/16/95/169565aa9a197cfe91afd98b88d6d21aaa019fb8f0b900c2142acd4da1acd7b0.jpg">&#10;      <i>勝負はすべてこのマッチに集約される！</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **森 勝洋**は１３ラウンド終了時に、１２勝１敗という成績で断トツの１位で５ラウンドのうちどこかで一勝すれば良い状態だったわけだが、そこから不調が続き、３敗１分けしてしまい、１２－４－１という崖っぷちまで追い詰められてしまった。しかし、この試合に勝てば、森が夢にまで見たという、世界選手権のベスト８に入ることができる。
 
@@ -531,7 +531,7 @@ Basサイドボード：
 
 「大好きなら試合に負けて森をトップ８に送り込んでくれ」と心の中で言ってみた。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r18_mori2.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d4/a3/d4a3591096924a64ff822baa7c7ff1c422865fac387fb52e6f4252b9e0c6bfca.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 
@@ -581,7 +581,7 @@ Bas先攻でマリガン。
 
 返すBosの２体アタックを受け、森のライフは再び２という危険水域まで落ちた。やはりBosは動けずに、ターンを終了すると、森は素早く土地と《賛美されし天使》をアンタップし、即座にアタック。Basのライフは５になり森は６。Basはエンドステップに《樹木茂る山麓/Wooded Foothills》を起動した上で、森本体に《稲妻のらせん/Lightning Helix》を打ち込む。これは通され、森のライフは３に。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/t8_katsu.jpg">&#10;      <i>森が念願のベスト8進出！</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e5/bf/e5bf23ea10f03538623bfd92e1a1a17ba2f927f579af1d6a6648b2f945787591.jpg">&#10;      <i>森が念願のベスト8進出！</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Basはカードを引いた直後に２体で攻撃を宣言。森は決意を固めた後にフルタップで《正義の命令/Decree of Justice》をサイクリングで２体のトークンを出した。《サバンナ・ライオン/Savannah Lions》と《銀騎士/Silver Knight》をブロックし、第二メインに戻ってから深く考え込むBas。Basは《炎の稲妻/Firebolt》を森の本体に打ち込み、森のライフを１にし、なんと、エンド宣言をした。
 

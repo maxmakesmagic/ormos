@@ -138,7 +138,7 @@ Turian: “[Spirit Loop](https://web.archive.org/web/20061212000000/https://gath
 
 That's quite a disparity of scores. I've seen people try to make this card work, but no notable successes spring to mind. People whose opinions I respect have said this card is better than it looks on paper, Mike being the most recent. I see its value as a narrow sideboard card, although I could be convinced it's more flexible than I'm giving it credit for. Right now, [Spirit Loop](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Loop) doesn't have the chops to get me interested. I'd just rather have another guy. 
 
-### ![Evangelize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evangelize)
+### ![Evangelize](https://i.ormos.uk/66/3c/663c1f537d5b8e4abeedcc813e2084ef3e477aaf40560d014cb2cca40e3d41d1.jpg)
 
 Evangelize
 
@@ -176,7 +176,7 @@ Turian: “The only reason I didn't point this higher (and 2.9 was my original r
 
 A few weeks ago I asked some pros their opinion on the number one blue uncommon in *Time Spiral*. Opinions were surprisingly varied. [Careful Consideration](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration) was a popular answer, but [Fledgling Mawcor](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Mawcor) and even [Brine Elemental](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental) had their supporters. My answer, and one some people agreed with, was our friend [Riftwing Cloudskate](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate). Mike nailed all its benefits perfectly, emphasizing its true strength in relation to *Time Spiral* Limited. The final kicker is that these guys get even better in multiples (scarily so), making me want to draft them very highly indeed. 
 
-### ![Draining Whelk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draining+Whelk)
+### ![Draining Whelk](https://i.ormos.uk/47/e0/47e0a76857a3588590bfc438c2d963e555296c679172095e3d739a5dbf71377f.jpg)
 
 Draining Whelk
 
@@ -242,7 +242,7 @@ I'm with the readers here. [Draining Whelk](https://web.archive.org/web/20061212
 
 If you manage to draft two [Mystic Snake](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) and a [Draining Whelk](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk), I recommend something similar. Wow, did this deck hum.
 
-### ![Assassinate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Assassinate)
+### ![Assassinate](https://i.ormos.uk/8b/fa/8bfafe80727c74b3ecd6f9688ed7d24ea262e15154def219342a280937261a1d.jpg)
 
 Assassinate
 
@@ -254,7 +254,7 @@ Turian: “Once again my original rating… Removal is great in Limited, and bla
 
 *2.0: If I'm playing this color I'm usually playing these*. Maybe, but I'm not happy about it. [Assassinate](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) has two strikes: the creature gets to hit at least once, and it doesn't remove blockers. That puts you in a far more defensive position than I like in Limited. It's still removal, and those [Durkwood Baloth](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Durkwood+Baloth)s have to die somehow. My score does rise if you can combine [Assassinate](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) with [Coral Trickster](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Trickster). As is, I think the reader's score is just too high. Black can do better.
 
-### ![Phthisis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phthisis)
+### ![Phthisis](https://i.ormos.uk/cb/f5/cbf5679309974c7f28b024e5a4c5ac35b1ba33542e88d12689315428ed1a7e5d.jpg)
 
 Phthisis
 
@@ -310,7 +310,7 @@ Cards like these can be tricky to play because they involve an awful lot of jugg
 
   
 
-### ![Disintegrate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disintegrate)
+### ![Disintegrate](https://i.ormos.uk/d4/e6/d4e697879300d7e7916fecde4655070e49987e6e79003c31f40f89f783fb0f9c.jpg)
 
 Disintegrate
 
@@ -326,13 +326,13 @@ X spells are flexible, almost by definition. This particular X spell promotes ex
 
 However it's not a 5.0, and it doesn't go into *every* deck. Almost every deck certainly, every red deck definitely, but not quite automatically into every possible color combination. To explain why, let's go back a few years to Rath block. *Tempest*, the first set of the block, had a little common called [Rolling Thunder](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder):
 
-![Rolling Thunder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rolling+Thunder)
+![Rolling Thunder](https://i.ormos.uk/ce/6f/ce6fc62475d45608067a324444ba78713b4fff24d87d2c5548c446db3804bdff.jpg)
 
 [Rolling Thunder](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder) remains one of the best commons in the game, a title shared by [Pestilence](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence) and for similar reasons. Roll was incredible beyond belief, but it was a touch mana-inefficient. [Rolling Thunder](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder) wasn't a card you wanted in your opening hand, but rather drawn off the top after you had played out the rest of your lands and creatures. In that way you'd maximize the effect without actually drawing the clunkiness too early. 
 
 As for *Time Spiral*, if [Disintegrate](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate) is your splash card that means you're playing slightly worse mana to make it work. If you draw the big D before you found your splash land, than it's a dead card. There are some draft decks that cannot give up their mana base or endure the potential for a dead draw. I made mention of a triple [Tendrils of Corruption](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption)/triple [Fathom Seer](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Seer) deck for the former, and there are some highly aggressive white decks for the latter. It's rare but it happens, and in that rare case, [Disintegrate](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate) must be passed. If you automatically take the X spell you're doing yourself a disservice, even though 99 times out of 100 you'd be correct. For that possibility, [Disintegrate](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate) does not score a 5.0. It remains absurd.
 
-### ![Ashcoat Bear](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashcoat+Bear)
+### ![Ashcoat Bear](https://i.ormos.uk/2c/86/2c8638a2988ec48131a7ec019c07d731b64d1443e7775458d8b5a1274e55f00d.jpg)
 
 Ashcoat Bear
 
@@ -400,7 +400,7 @@ Turian: “This card is best when playing against an opponent with the same colo
 
 Look at those score differences! This was another card where I really liked the design and wanted to enjoy, but it just doesn't hold up. Giving up your fourth turn is gigantic, and the life gain just won't give you enough time back. You can make it the last card you play, except than you're cutting into the +life, and you really don't need acceleration anyway. Unlike the Locket, there are genuine scenarios where this comes in from the side, or once in a very great while, can be played main. A rating of 2.7 implies putting it into a deck 95% of the time, which is completely absurd. If you need the acceleration that badly, you're drafting too many high-mana spells. You want your cards to actually do something substantial, especially at four mana. If you do want mana fixing, at least try to use the version that's cheaper than your creatures. 
 
-### ![Lotus Bloom](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Bloom)
+### ![Lotus Bloom](https://i.ormos.uk/52/20/5220e336f37f0e177c9a2b42bcdc1129eec8d6b4ef53e44ece23e0e8e9582515.jpg)
 
 Lotus Bloom:
 

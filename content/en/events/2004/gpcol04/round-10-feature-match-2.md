@@ -91,7 +91,7 @@ render_recovery:
   - Arcbound Fiend
   occurrences: 75
 ---
-![](http://www.wizards.com/sideboard/images/gpcol04/dr1_2.jpg) After having drafted next to each other Eugene and Mike now had to play each other for the first round on Sunday. Mike enlisted the aid of onlookers to get his deck sleeved in time, and then won the die roll, choosing to go first. Both players kept their opening hands.
+![](https://i.ormos.uk/5c/06/5c06f844c0658797ab5366ba557df0571090a50e7eeb2a0705a40ef4b0bb810b.jpg) After having drafted next to each other Eugene and Mike now had to play each other for the first round on Sunday. Mike enlisted the aid of onlookers to get his deck sleeved in time, and then won the die roll, choosing to go first. Both players kept their opening hands.
 
 Mike started the match with an Island and a Pyrite Spellbomb, giving Eugene a good look at his colors. Eugene answered with an Island of his own and a Steel Wall. Mike continued to build up with another Island and a Leaden Myr, while Eugene also developed with a Seat of the Synod and a Talisman of Dominance.
 
@@ -123,7 +123,7 @@ Eugene dropped a Scale of Chiss-Goria during Mike's end step, then played a Swam
 
 Mike drew a card with the Aether Spellbomb, then played another Mountain and Detonated the Stinger. His fliers took Eugene down to fourteen, while the Enforcer picked up the Stinger's counter. Eugene's counterattack hit Mike for five, and he played a land and a Welding Jar. Mike swung back with the Spire Golem and then played an Arcbound Fiend, which Eugene picked up and read to make sure he remembered it correctly.
 
-![](http://www.wizards.com/sideboard/images/gpcol04/dr1_1.jpg)
+![](https://i.ormos.uk/43/40/43405a99c78c01c534f79ed0441f56f7b872d88f6ba86fda272006e7d9671bc3.jpg)
 
 Eugene still had no plays other than land, and had to watch as the Fiend stole the counter from the Enforcer. The fliers took Eugene to nine, and Mike continued to build up with a Pyrite Spellbomb and a Wizard Replica. Eugene's play of Steel Wall didn't help any, and when Mike finally found an Island to play his Looming Hoverguard, Eugene conceded.
 

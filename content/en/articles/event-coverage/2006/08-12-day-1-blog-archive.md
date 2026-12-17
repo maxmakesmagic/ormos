@@ -101,7 +101,7 @@ render_recovery:
 
 ## Friday, August 11: 10:21 a.m. - Looking Ahead to What Awaits
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/reg.jpg)*Giving out competitor's shirts at registration. These shirts are also the ticket to the player's party, so expect a sea of white on Saturday night.*
+![](https://i.ormos.uk/0a/b3/0ab34549985191806fd2a3823bd42e79cdc6f7c7a373d08f9f2aae52fbc6a19a.jpg)*Giving out competitor's shirts at registration. These shirts are also the ticket to the player's party, so expect a sea of white on Saturday night.*
 
 German Nationals is the one tournament in the year where the entire German Magic scene meets. All the players and all the judges will be here in Aschaffenburg this weekend, meeting old friends and enemies. Old connections as well as long-harbored grudges will surface this weekend, and everybody wants to be a part of it!
 
@@ -119,7 +119,7 @@ The best eight players after Swiss have the chance to win themselves a free trip
 
 ## Friday, August 11: 10:36 a.m. - The German Train
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/bracht.jpg)*Level 3 Maximilian Bracht, ready to compete for a slot on the National team.*
+![](https://i.ormos.uk/83/03/8303dac01d6b9ca21e2e0e4d0df347ee364064c163ad1203c99e44398585097b.jpg)*Level 3 Maximilian Bracht, ready to compete for a slot on the National team.*
 
 This year's crop of German Pros certainly showed up on the map. Maximilian Bracht's breakout performance at PT Honolulu put the first German this season into a PT Top 8. Bracht had also designed the Standard deck of last year's national champion Hannes Scholz. This year the question is: Will the Bavarian let his heart beat the combo tune? Or has Bracht found a better deck than the one he says only he can play perfectly? Bracht currently has 20 Pro Points.
 
@@ -147,7 +147,7 @@ Here's the deck breakdown from the first three Standard grinders:
 
 … and 19 other decks that came in threes, twos and singletons. Among them were such highlights as the one Owl deck (which made it to the finals of one grinder, see below), one [Biorhythm](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm) deck, and two Ghazi-Glares. I guess that Craig Stevenson's win in England (with the Glare deck) didn't really make an impact, but we'll have to wait for the breakdown of the Standard portion of the main tournament to judge.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/bernd.jpg)*'EvilBernd' being thoughtful and watched by no less than three judges, who enjoyed the entertainment.*
+![](https://i.ormos.uk/b9/5d/b95d7662ec3d6e2e3abf9d4ef7055970cd2c71638edeb38edc04d357336abb06.jpg)*'EvilBernd' being thoughtful and watched by no less than three judges, who enjoyed the entertainment.*
 
 One of the six players who managed to qualify via the grinders was Klaus-Michael Bredt, better known as "EvilBernd", administrator of one of Germany's biggest community sites. He is a very entertaining player to watch, talking as witty as he writes. In his semifinal match, he had a [Hand of Honor](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Honor) and a dark Confidant in play, and an equipped Jitte with two counters. His opponent playing Vore had a [Magnivore](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) in play and nothing of relevance in hand, because Bredt had castigated him earlier. Bredt, fearing instant bounce, did not attack for three turns while making another Hand and two Paladins en-Vec, all the while entertaining the audience with his antics, getting a slow play warning and slow-rolling the kill to finally advance to the grinder finals.
 
@@ -941,7 +941,7 @@ And here are the six winning decks plus the finalists of the Standard grinders, 
 
 ## Friday, August 11: 12:31 p.m. - The Cards Point to Snow
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/dealer.jpg)*Torsten Dallmann peeking out from a heap of Coldsnap sales.*
+![](https://i.ormos.uk/11/fb/11fb1198d0833ec088e219d59e66eff7e7ad1e2f461ab75b17292fb5a6722c53.jpg)*Torsten Dallmann peeking out from a heap of Coldsnap sales.*
 
 Dealers in singles are a veritable information mine for what the players like. This morning, though, sales were all over the board, as Torsten Dallmann reports. He is the dealer on site and told me that he sold over 30 [Scrying Sheets](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrying+Sheets) this morning. Unfortunately, no conclusions for the standard metagame can be drawn from that, because *Coldsnap* is not legal yet.
 
@@ -989,7 +989,7 @@ Maximilian cracked for one with the Initiate, enabling bloodthirst on his new [S
 
 [Gruul Scrapper](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Scrapper) traded with [Aquastrand Spider](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquastrand+Spider), and Andreas took out Maximilian's [Boros Guildmage](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage) with [Keening Banshee](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Banshee). Unrelenting, the Bavarian kept churning out one- and two-drops, while Andreas had nothing. The unblockable Pit-Skulk came in for another three, taking Andreas to ten, and Maximilian still had 20 life to work with.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/kruschel.jpg)*Andreas Kruschel, on the other hand, suffers from Pit-Skulk damage.*
+![](https://i.ormos.uk/e3/7a/e37a1059751307304f24036f3468119ef248e5ebcd44029ca6692843f9b20d3e.jpg)*Andreas Kruschel, on the other hand, suffers from Pit-Skulk damage.*
 
 "This is like Christmas, when you're waiting for the presents", said Maximilian as he waited for Andreas to transmute a Drift. It got [Civic Wayfinder](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder), which got a [Mountain](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain). The unblockable Pit-Skulk took Andreas to seven. Did he have removal? No, but a [Streetbreaker Wurm](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Streetbreaker+Wurm) and [Trygon Predator](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon+Predator) made things look a little better.
 
@@ -1005,7 +1005,7 @@ Maximilian Bracht 2 - 1 Andreas Kruschel
 
 It's *Ravnica* draft time! The decks the players pick out of the boosters have to carry them through the next four rounds. Simon Görtzen was part of the team "Schere, Stein, Papier" that came fifth in Pro Tour Charleston, and came off a 3-0 record in Standard with his Heartbeat deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/gortzen.jpg)*It could have gone better: Simon Görtzen contemplating how useful his three Magemarks will really be.*
+![](https://i.ormos.uk/57/c6/57c68ad9d9145c43534ea3a283ee9741f5e580d1eaa69236e517c1668912c49c.jpg)*It could have gone better: Simon Görtzen contemplating how useful his three Magemarks will really be.*
 
 His draft did not go as smooth as his Standard performance, though. He opened up with a first pick that he afterwards did in fact doubt: He took a [Hex](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hex), over [Galvanic Arc](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Arc), [Civic Wayfinder](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder), Fists of the Ironwood, [Snapping Drake](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake) and Dimir House-Guard. After the draft, Simon commented: "I maybe should have taken the Arc, but I don't want the [Hex](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hex) against me if I want to go 4-0."
 
@@ -1112,7 +1112,7 @@ The third pick gave him black again, with [Demon's Jester](https://web.archive.o
 
 ## Friday, August 11: 6:00 p.m. - Poker skills ain't always Good
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/flixx.jpg)*You can't really see it in this picture, but these sunglasses hid Felix Schneider's emotions while mirroring his cards in hand.*
+![](https://i.ormos.uk/2a/b0/2ab0629d1f0dd89f8dc502b5096dcdce9896ec1d907777616bfbf5d5c931e753.jpg)*You can't really see it in this picture, but these sunglasses hid Felix Schneider's emotions while mirroring his cards in hand.*
 
 First, apologies for not talking about Standard yet. I have only snapped up little tidbits, but no conclusive picture yet. I'll try to find some qualified opinions and I'll bring you those as soon as possible. But to keep you entertained, here's another story from the floor:
 
@@ -1136,7 +1136,7 @@ Alexander Schröder 0 - 1 Aaron Brackmann
 
 Given the choice, Alexander let Aaron go first, who led with a [Boros Signet](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Signet) off [Island](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and [Plains](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), establishing all his colors. Alexander had a first-turn Voyager staff, but Aaron chose to [Repeal](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal) his [Gruul Signet](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Signet) instead, deploying [Izzet Boilerworks](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Boilerworks) afterwards. Guardian of the *Guildpact* from Aaron was met with [Viashino Fangtail](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Fangtail) from Alexander to equal the board. Lifegain abounded when Aaron immobilized the Fangtail with [Faith's Fetters](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) and Alexander played [Paladin of Prahv](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paladin+of+Prahv), making Aaron think.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/fm6.jpg)*Somebody is looking forward to the Coldsnap draft, and happy he won this match to go to 5-1 on the day.*
+![](https://i.ormos.uk/e6/c2/e6c293e925cb8a41e3d5266b1c2f8fc9e5a9e0bbe621fe18d72f44756578a7b5.jpg)*Somebody is looking forward to the Coldsnap draft, and happy he won this match to go to 5-1 on the day.*
 
 [Hypervolt Grasp](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypervolt+Grasp) on [Beacon Hawk](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+Hawk) marked the next play from Aaron, giving him a potent pinger, but Alexander was able to deal with the Fetters on his Fangtail via [Absolver Thrull](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absolver+Thrull), pinged the Hawk (which tried to save itself) and dealt a killing blow with [Orzhov Euthanist](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Euthanist), taking Aaron's board down to just a Guardian of the *Guildpact*. Aaron decided to shoot the Fangtail with the Hawk in response and not return the Grasp. He needed the blue mana to [Electrolyze](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze) the [Viashino Fangtail](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Fangtail).
 
@@ -1166,7 +1166,7 @@ Two more folks who we'd have liked to see here are Hans-Joachim Höh and Hall-of
 
 ## Friday, August 11: 9:09 p.m. - Last man standing
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/holger.jpg)*Holger Althues*
+![](https://i.ormos.uk/34/c9/34c9871c8f4557807abb3dca8d26d7983f098163cf226e28466f1bf19cfe16a5.jpg)*Holger Althues*
 
 Only one man has made it through the day unscathed: Holger Althues is the only player on 21 points. He cleaved his way through the Standard field with an [Enduring Ideal](https://web.archive.org/web/20060812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal) deck which earned him a 3-0 record. He doesn't want to spill the exact contents of his deck yet, but it is his own creation: "When I started playing the deck in MTGO 8-man-tournaments, I've won 20 matches in a row. That basically convinced me to play the deck at Nationals", Holger commented with a big smile on his face. His girlfriend will be happy - she is following the coverage at home, checking how he's doing, so here's a big wave and smile from Holger!
 

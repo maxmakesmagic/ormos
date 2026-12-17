@@ -105,7 +105,7 @@ The biggest problem I had when approaching Classic was an immense pool of cards.
 
  
 
-![Skullclamp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullclamp)
+![Skullclamp](https://i.ormos.uk/27/4b/274b1cfd715d39ffe4a8ed729300a76848c1737ceaf494a24ebea6bb59dfed7b.jpg)
 
 In the end, I took a look at which cards tickled my fancy in the common and uncommon slots from each color. Red in particular stuck out in my mind, in one of two forms—either as a Goblin deck or as a straight burn deck. There are a lot of amazing common burn spells available right now ([Incinerate](https://web.archive.org/web/20080109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate), [Lightning Bolt](https://web.archive.org/web/20080109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), [Fireblast](https://web.archive.org/web/20080109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast), [Rift Bolt](https://web.archive.org/web/20080109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt)) which made red burn a very attractive, appealing, cheap choice. By the same token, the Goblin engine is almost exclusively made up of commons and uncommons ([Goblin Warchief](https://web.archive.org/web/20080109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief), [Goblin Ringleader](https://web.archive.org/web/20080109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ringleader), [Skirk Prospector](https://web.archive.org/web/20080109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Prospector), [Goblin Matron](https://web.archive.org/web/20080109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Matron)), making a budget version of a Goblin deck (no Piledrivers, no fetch lands) a possibility.
 
@@ -253,7 +253,7 @@ Record: 2-0
 
  
 
-![Goblin Grenade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Grenade)
+![Goblin Grenade](https://i.ormos.uk/c4/8e/c48eddb797c5cfa699025ffd978eeb060fa5de0ec19a3f08c29910a429215c8b.jpg)
 
 **Game 3: cookiemnstr (Mono-Red Burn)**
 
@@ -343,7 +343,7 @@ Match Record: 0-1
 
  
 
-![Mishra's Factory](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s+Factory)
+![Mishra's Factory](https://i.ormos.uk/02/83/0283b1535c3f80b3e678e02095e0d8b381528ac0ab380e2a72fbebaf3d988d98.jpg)
 
 **Game 8: Game 2 vs. Quel ([Pox](https://web.archive.org/web/20080109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pox))**
 
@@ -451,7 +451,7 @@ Record: 2-1
 
  
 
-![Fireblast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireblast)
+![Fireblast](https://i.ormos.uk/26/f5/26f5d045ae87182a1c16b69a80422abb33e07938f430804657dd2f78260aaba0.jpg)
 
 **Game 4: TJLAPEYROUSE (Griffins)**
 

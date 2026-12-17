@@ -503,7 +503,7 @@ render_recovery:
 
 Many anticipated seeing this match under the lights on Sunday, but it came too soon for Jon Sonne, Neil Reeves, and Antonino De Rosa. The top-ranked American team came into the Rochester Draft tournament with a lot of confidence, but they were facing the team they least wanted to see. Ichirou Shimura, Takuma Morofuji, and Masashi Oiso came into the tournament lacking confidence in their practice and communication, but they managed to pull two decisive wins to get here. With a win, Japan could keep its hopes of making the team finals.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/draft_usjapan3.jpg"><br><i>The crowd gathered for the matchup of the day.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/34/ad/34ad101aa834e655d42be7f28b243a1296e98bb8b95c1b1db16ead5f55e2fff1.jpg"><br><i>The crowd gathered for the matchup of the day.</i></td></tr></tbody></table>
 
 Each team stayed with the same strategy from their previous rounds. Japan chose to kick off to the U.S. The Americans were glad to settle into their preferred colors. Mori drafted Dimir to counter Reeves' Selesnya/Golgari deck, and Shimura drafted Golgari with a light splash of Selesnya to overwhelm Sonne. Mori took an early Glare of Subdual from the second pack, and considered switching colors with Shimura or splashing the powerful enchantment in a blue-green deck to abuse the card so dominant in Wednesday's Standard rounds, but there ended up being too much black, pulling Oiso's deck back into a Dimir base. 
 
@@ -523,7 +523,7 @@ Knowing that any of these three matchups could be the decider, we put a man on e
 
 For the first game, after stalling on three Swamps for a turn, Sonne's deck finally coughed up the Island he needed to stop trading guys, and start racing Shimura's Golgari Grave-Troll. After a Ribbons of Night on Shimura's Root-Kin Ally, Sonne took the battle to the air with his Snapping Drake and a Halcyon Glaze. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm22_shimurasonne.jpg"><br><i>Shimura and Sonne battled to a quick end.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/af/01/af01f0b0980a4f9ef07fa6900256ee901905ef89eceb4a4d1ec78fba9d3556b6.jpg"><br><i>Shimura and Sonne battled to a quick end.</i></td></tr></tbody></table>
 
 Shimura fought back by adding a Guardian of Vitu-Ghazi and a Transluminant to his team, and after a timely Sundering Vitae on the Glaze and a Putrefy on a Tattered Drake, Sonne was left running the math of who needed to race and who needed to chump. Shimura sealed the game when, after blockers were announced, he threw down a second Sundering Vitae on the Clinging Darkness enchanting his Guardian.
 
@@ -535,7 +535,7 @@ Shimura bluffed not having a Sundering Vitae when he attacked into Sonne's Stink
 
 The Reeves-Oiso matchup features one of the classic battles of *Ravnica* draft. Oiso's Dimir-based deck will look to use a combination of bounce, tricks, and disruption to get to the end game, where it's well-suited to win a resource war. Reeves has a base green deck with elements of Selesnya and Golgari. There's nothing tricky about this deck. It's all about making monsters of increasing size and swinging in repeatedly until everything on the opposite side of the table stops moving. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm22_reevesoiso.jpg"><br><i>Reeves knew he had to avoid the Hex.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/56/cb/56cbe96e52ff432218d8ca171228fccaf9bf2fef4d686f5ef84643f4ef663774.jpg"><br><i>Reeves knew he had to avoid the Hex.</i></td></tr></tbody></table>
 
 That's the way this normally plays out. But, there's a big twist for this particular match-up: in addition to the usual suspects in terms of tricks, Oiso is also packing Hex, an utter wrecking ball against Reeves should it resolve. As Neil put it, "I can't not make six men!" 
 
@@ -561,7 +561,7 @@ To give a good idea of the kinds of things Neil had to endure, here's a sample t
 
 The two National Champions sat down and shook hands amicably. Morofuji was smiling, but De Rosa didn't seem too thrilled at his chances. De Rosa wanted to do his part for the team. His determination didn't cower Morofuji. Whether it's because the Japanese champion has nerves of steel or because of the language barrier, I don't want to speculate. Morofuji won the die roll. De Rosa had to take a mulligan. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm22_antfuji.jpg"><br><i>De Rosa and Morofuji got more serious as the match went on.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0d/ed/0deddab8c0d411443a64adb6a18e6a787ad702abc524c39d906c3b31fc168538.jpg"><br><i>De Rosa and Morofuji got more serious as the match went on.</i></td></tr></tbody></table>
 
 Morofuji 's deck started out with a steady assault. He kept throwing down Nightwatch Patrols, Veteran Armorers, and De Rosa's Caregiver and Viashino Slasher couldn't stop the beats. The game slowed down as Morofuji sat on a Flash Conscription and Devour in Light, and De Rosa, wisely, avoided walking into the trap. Morofuji announced every untap and each step verbally. Antonino was getting cross. Why was Morofuji so happy?
 

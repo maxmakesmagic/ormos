@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/927.jpg)
+![](https://i.ormos.uk/25/84/2584d2bb5d85a50cd1dea78a3395e8a9d6ff20733e8ca6f6f1a227dae322bcac.jpg)
 
 2 日目の開幕には、まず昨日の全勝の 2 人の試合を取り上げなければいけないだろう。  
  名古屋の塩津と千葉の鈴木の対決。  
@@ -70,7 +70,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/928.jpg)
+![](https://i.ormos.uk/4d/38/4d38da6fae36114a664683bb2b15ea2101c10f7600eebd2872f2416cfb4ff601.jpg)
 
 ここで塩津はマリガンを宣言。  
  ランドが 1 枚しかないのであれば、まぁ仕方がないだろう。  
@@ -88,7 +88,7 @@ render_recovery:
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/929.jpg)
+![](https://i.ormos.uk/c3/f9/c3f96317e0017613f1338b9cd9b8ce098bdb83135bf70b41c91e7378e4850fef.jpg)
 
 今回は塩津の先手でゲームが開始。  
  滞りなく、 3 マナ 2/2 ゾーンのクリーチャーを呼び、《 Ember Beast 》などでビートダウンを開始。

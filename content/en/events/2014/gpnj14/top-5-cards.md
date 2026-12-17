@@ -94,7 +94,7 @@ Treasure Cruise has been well-explored at this point, but the Delve mechanic is 
 
 **#1 Chalice of the Void**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+the+Void)](https://web.archive.org/web/20141117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
+[![](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)](https://web.archive.org/web/20141117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
 
 Chalice of the Void where X equals one is pretty close to game-over for a lot of the Delver strategies in Legacy. A lot of players took advantage of Chalice of the Void this weekend, but none more than Joseph Santomassino, who showed up to his first Grand Prix with a big mana artifact deck that took advantage of Chalice of the Void. After fifteen rounds of swiss, Santomassino found himself in the Top 8 of the largest Legacy event in history thanks to the power of Chalice of the Void.
 

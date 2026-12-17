@@ -53,7 +53,7 @@ archive_source:
   sha256: 5f9be22596409bee97880ab1868548d554ead136dd23b6980da6963e98270c2e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/630.jpg)
+![](https://i.ormos.uk/1e/67/1e67bbf4dfbfc715e791f4e8aeaffddadfa55782d9b285cbf9bbc51c2ad6f3bb.jpg)
 
 青黒赤の素晴らしいデッキをドラフトした斎藤友晴。  
  日本勢が低迷気味ということもあり、若く突進力のあることで知られる齋藤には期待したいものだ。  
@@ -82,7 +82,7 @@ Thunderscape Apprentice 、Yavimaya Barbarian 、Thornscape Familiarと続けた
 
 Hubble 1-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/631.jpg)
+![](https://i.ormos.uk/b0/c7/b0c72936a3f289e68c21d3ffc33e25ab43b522cad50285fe946176f97f2bdb8c.jpg)
 
 **Game 3**
 

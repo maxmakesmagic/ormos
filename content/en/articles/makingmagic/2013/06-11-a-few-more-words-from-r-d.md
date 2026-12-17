@@ -275,7 +275,7 @@ To get a sense of how exciting the rare and mythic rares of a set are, we send a
 
 This is a tool that got created when we started doing New World Order (see above). Part of the process is laying down a series of rules about what shouldn't be done at common without us making a conscious decision to do so. Any card that breaks one of these rules is considered red flagged, which means it cannot stay in the file without the design or development team signing off on it. Red flags are a tool to make sure we are aware when we are breaking our own rules.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skulking%20Ghost)](https://web.archive.org/web/20130611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulking%20Ghost)
+[![](https://i.ormos.uk/4e/d4/4ed41e498d94fb859b57ecaa3d916b76cfda8763616381a60476355d39523243.jpg)](https://web.archive.org/web/20130611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulking%20Ghost)
 
 ### Skulking
 
@@ -323,7 +323,7 @@ Once a week, everyone in R&D who has anything to do with *Magic*,as well as peop
 
 A virtual vanilla creature is one that, after the first turn it's on the battlefield, basically functions like a vanilla creature. Most often, virtual vanilla creatures have "enters the battlefield" effects or have flash or haste. (And yes, haste can matter in corner cases, but the vast majority of the time haste is meaningless past the first turn.) And yes, this means that there is a term "virtual French vanilla creature" for a creature that is essentially a French vanilla creature after the first turn.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin%20War%20Drums)](https://web.archive.org/web/20130611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin%20War%20Drums)
+[![](https://i.ormos.uk/55/62/5562d13effd1f7c0e57d00025eaa79003fe15f1867c314a713492e0c488b6aeb.jpg)](https://web.archive.org/web/20130611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin%20War%20Drums)
 
 ### War Drums
 

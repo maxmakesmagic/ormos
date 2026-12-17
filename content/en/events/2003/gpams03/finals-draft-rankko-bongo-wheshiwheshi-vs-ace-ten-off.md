@@ -80,7 +80,7 @@ render_recovery:
   - Daru Stinger
   occurrences: 25
 ---
-![](http://www.wizards.com/sideboard/images/gpams03/a861.jpg)
+![](https://i.ormos.uk/fc/e9/fce95dc5c1f9c178a8e742823253d690db52c48538a5e710b2ac35f76c8955e4.jpg)
 
 Both of these teams had two Americans and a European. RBW have south Americans Jose Barbero and Carlos Romao and Frenchman Wilfried Ranque. Ace Ten off have US players Jon Finkel, and Eric Froehlich and Dutchman Kamiel Cornelissen. Both teams only lost one match all weekend so far. RBW were beaten by Boys of Summer, and Ace Ten off were slightly outkicked by French amateurs R21 managers.
 
@@ -90,7 +90,7 @@ Eric's Black-white deck is helped significantly by everyone's favorite Gorgon, V
 
 With this in mind he tried to make his deck as quick as possible. He has two Noxious Ghouls and two Vengeful Deads to support a decent Zombie Tribe. Strangely Eric took Zealous Inquisitor over Consumptive Goo allowing Barbero to grab the Goo. This seems like it ought to be quite a powerful card in the matchup, as Eric has no removal apart from Visara.
 
-![](http://www.wizards.com/sideboard/images/gpams03/a862.jpg) **Prediction:** Jose Barbero wins
+![](https://i.ormos.uk/c0/08/c008f90100dc69ab637b82e4e7431258ca80562e76ffad2b9b3221ade8125944.jpg) **Prediction:** Jose Barbero wins
 
 **Kamiel Cornelissen versus Wilfried Ranque** 
 
@@ -100,7 +100,7 @@ His bombs include Timberwatch Elf and Canopy Crawler. He also has a Form of the 
 
 **Prediction:** Kamiel Cornelissen wins
 
-![](http://www.wizards.com/sideboard/images/gpams03/a863.jpg)
+![](https://i.ormos.uk/7c/e1/7ce190c71df33b89770e3aac9cc6ac41c5a6c4abed4e424e807fcc2c57e6a623.jpg)
 
 Jon Finkel's red-green deck looks very good. He started the draft with a Venomspout Brackus as his first pick, and continued to draft beast throughout. Since he knew he was playing Carlos' virtually mono-white deck, he didn't draft as much fat as red-green usually plays. In *Scourge* he picked up two Goblin Brigands over better cards overall, showing that he intended to go for speed. Like Wilfried, he also has a Timberwatch Elf. Other cards of note are Skirk Marauder, Extra Arms, and Hundroog!
 

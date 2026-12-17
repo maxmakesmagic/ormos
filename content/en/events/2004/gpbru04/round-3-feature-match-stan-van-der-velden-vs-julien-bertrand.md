@@ -68,7 +68,7 @@ render_recovery:
   - Pulse of the Fields
   occurrences: 22
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fm1_1.jpg) One of Belgium's finest Stan van der Velden brought an eccentric March of the Machines deck to the table. Julien is with a red/green land destruction deck.
+![](https://i.ormos.uk/77/a4/77a4292356ba5af270e5413e6863c8ebe947ced8625e58bd539b00ade8d2d83e.jpg) One of Belgium's finest Stan van der Velden brought an eccentric March of the Machines deck to the table. Julien is with a red/green land destruction deck.
 
 ### Game 1
 
@@ -85,7 +85,7 @@ Stan's opening hand, consisting of 3 Plains, Leonin Abunas, Thirst for Knowledge
  Julien's hand was fairly good too, since he accelerated into a turn 3 Ravenous Baloth on the verge of Birds of Paradise. A second Baloth quickly joined, putting Stan under some pressure. Stan looked unfazed and with a blocking Leonin Abunas and Pulse of the Fields he made sure that his life total wouldn't drop.  
  When Stan hit 6 mana he put out Mycosynth Lattice. Julien read it a couple times on his turn, and then attacked with both of his Baloths. Stan blocked one with his Abunas and dropped to 8 life. Pyroclasm got rid of the Abunas after the attack, but Julien lost a Ravenous Baloth and the Birds of Paradise in the meanwhile.
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fm1_3.jpg)
+![](https://i.ormos.uk/1a/24/1a24f43b068383176af6b9e3f015e184f312c07e819faf628edc2b5929cd8942.jpg)
 
 Julien's next 2 turns featured a Viridian Shaman to kill the Lattice and Ravenous Baloth. Stan could only muster a March of the Machines in the meanwhile, but had no artifacts to go with it. Stan worked on his life total with the Pulse and played a business card: Future Sight. Julien had to Creeping Mold it, but with only 4 lands on his side of the table that meant he was tapped out. Without fear of an instant Naturalize, Stan could now safely play Mycosynth Lattice to get his lock in play. Julien took his turn and realized that he was beaten. When he tried to scoop up his cards he realized that all of his lands were already in the graveyard, so he just shook Stan's hand.
 

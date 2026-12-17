@@ -44,7 +44,7 @@ archive_source:
   sha256: 2a76612f34706cf31f0198f87743e7ac2130528c23b401796bab341810983222
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a958.jpg)
+![](https://i.ormos.uk/a0/09/a009f545fbd7083a908ec25e400ddc6e9a1d7fb901cd22b54a470e8b7bd4d6f7.jpg)
 
 These two seasoned veterans will be playing each other at least one more time today. They are scheduled to fight it out in the semi-finals of the Masters series to see who will get to face Gabriel Nassif in what amounts to a $15,000 ante match. The loser of the semi-final match will have to console himself with a meager $6,500.
 
@@ -60,7 +60,7 @@ With the games before the game out of the way Darwin and Bob were finally ready 
 
 Both players kept their openers and Bob came out of the gate with a [Goblin Sledder](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder). He had not follow up until turn four because his next two land drops were [Forgotten Cave](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Cave)s. The Sledder got in its beats until Darwin played a third turn mystery man. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a959.jpg)
+![](https://i.ormos.uk/5f/17/5f17b982be3e6e5b2f316eb6d68cc10a84bd0b620edff7b376d227cd138e1d7d.jpg)
 
 Bob played a face up [Battering Craghorn](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battering+Craghorn) and Darwin answered with an [Akroma's Devoted](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Devoted). Bob missed his fifth land drop but played a [Festering Goblin](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin) and sent his Craghorn into the red zone and Darwin fell to 15. [Blade Sliver](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Sliver) joined Bob's side and he passed the turn back to Darwin who was reading and rereading his morph appreciatively, signaling that something was coming.
 
@@ -84,7 +84,7 @@ Despite a number of misplays and overly cautious non-attacks with his [Daunting 
 
 "What a turn two play," complained a visibly aggravated Bob when he played a [Goblin Sledder](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder). Darwin's turn two play was a [Shepherd of Rot](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot) that was killed by Bob's cycled [Gempalm Incinerator](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Incinerator). Bob's third land was a [Forgotten Cave](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Cave) and that would be it for the next few turns. He played a [Blade Sliver](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Sliver), which traded in combat with a [Whipgrass Entangler](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipgrass+Entangler) when Darwin double blocked with it and an [Akroma's Devoted](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Devoted). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a960.jpg)
+![](https://i.ormos.uk/52/fa/52fa7e18de8b30d91cc80bde082ae5f21b61793b45ff2a324acbcd29f8c9efdc.jpg)
 
 While Bob stalled on three land for two turns , Darwin just kept playing lands and creatures. 'God you peel lands so much better than I do!" Bob cycled into lands when Darwin played a [Shepherd of Rot](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot) and a morph—[Solar Blast](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast) took down the Zombie. [Soulless One](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+One) and [Nantuko Husk](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) joined the party but Bob had no attacks thanks to [Shieldmage Elder](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shieldmage+Elder).
 

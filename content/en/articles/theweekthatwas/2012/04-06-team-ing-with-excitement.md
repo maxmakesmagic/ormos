@@ -97,7 +97,7 @@ Obviously, holding a Grand Prix for the first time in Costa Rica is cause for ex
 
 Three-person team Limited is easily my favorite format in the history of **Magic**. Limited is pretty amazing to begin with, but then add in two friends and it just gets better. This has been a rumored event for the past two years, but it was not until the advent of the expanded Grand Prix schedule that Wizards of the Coast was able to take a chance on a format that has not always pulled the same numbers as individual Grand Prix. I spoke with **Magic** Organized Play Program Manager Scott Larabee about how formats are assigned to specific cities.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw189_ins.jpg)![](http://archive.wizards.com/mtg/images/daily/ftl/Sun_ArtTransformButton_Active.png)![](http://archive.wizards.com/mtg/images/daily/ftl/Moon_ArtTransformButton_Static.png)
+![](http://media.wizards.com/images/magic/daily/twtw/twtw189_ins.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 [Instigator Gang](https://web.archive.org/web/20120406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instigator+Gang) and [Wildblood Pack](https://web.archive.org/web/20120406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildblood+Pack) | Art by [Greg Staples](https://web.archive.org/web/20120406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Greg+Staples%22%5D)
 
@@ -151,7 +151,7 @@ It is not just the opportunity to try out new formats that makes the expanded Gr
 
 "There's a big demand for these kinds of events!" agreed Forsythe. "The attendance hasn't really slowed down even though we're running so many now. The Top 4 invitations will take some getting used to—the weight of history is strong—and we have to iron some stuff out with the number of byes versus the number of rounds we're running. But these are all good problems to have. There's a lot of good **Magic** being played, great coverage, and a lot of compelling stories."
 
-![](http://archive.wizards.com/mtg/images/daily/twtw/twtw189_cobra.jpg)  
+![](https://i.ormos.uk/09/9d/099d5f0272cbfc3a5467a5b6b18998274ad0d84a35942856d6d54b8b4c650d3d.jpg)  
 
 It is a pretty exciting [Grand Prix announcement](https://web.archive.org/web/20120406000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04062012) for me for multiple reasons. While I impatiently wait for October to get here, I will spend the summer collecting my play set of promotional [Lotus Cobra](https://web.archive.org/web/20120406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra)s—one of my all-time favorite cards—which are being given away starting with Grand Prix Atlanta over the June 30–July 1 weekend. Maybe I can take them to Chicago or Toronto to play in a Modern Grand Prix. What Grand Prix will you be attending? You can find the [entire schedule here](https://web.archive.org/web/20120406000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=grandprix/welcome#2012). Whether you decided to play Limited, Standard, Modern, or Team Limited, I am sure I will see you somewhere soon!
 

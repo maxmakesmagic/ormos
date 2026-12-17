@@ -1061,7 +1061,7 @@ render_recovery:
   - Myr Landhaper
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpboc04/db1_1.jpg)
+![](https://i.ormos.uk/63/8a/638af3150b5a75eae26b02d2cc7c4e88325283805cc3ba5493790c3c75e0ce64.jpg)
 
 The weekend started with me finding my way to sit down with team Von Dutch. Jeroen Remie, Jelger Wiegersma and Kamiel Cornelissen decided to team up when the various Dutch teams they were in stopped playing together. The most memorable team who hadn't survived the split-ups in Holland was Jelgers former team: team Starmaker.com/lap aka team Lowlands: Sideboard Online reporter Victor v/d Broek, Jelger and Frank Karsten were considered the # 2 team in the World, but failed to finish on top on some occasions.
 
@@ -1088,7 +1088,7 @@ Also, a Stalking Stones was tried in all three of the decks, but due to the land
 
 Myr Incubator also got his share of debate, but with more than 15 artifacts in the blue/black deck, he got his chance, but only because of the Vedalken Engineers. 
 
-![](http://www.wizards.com/sideboard/images/gpboc04/db1_2.jpg)
+![](https://i.ormos.uk/10/14/10148088fb686c005fcb1794004b437d4ad926c337ecd9a7dd4a4d9dca8d4e30.jpg)
 
 When the dust of deckbuilding settled, Jeroen got the best deck and mentioned that you should always give the bad player the good deck. In this situation, the red/white deck was given to Jeroen, but in teams like this it's hard to point out the weaker player, so our guess would be Jeroen was kidding a little…
 

@@ -85,7 +85,7 @@ It was a pretty exciting Nationals season with France's freshly minted Hall of F
 
 When you look into the future at the year-by-year Hall of Fame eligibility of players who have crossed the 100-point threshold there are only a few that you know are "mortal locks" to be inducted no matter how the voting may change. Just like Jon, Bob, and Kai, there are certain players who demand your attention. While he may not have been the first Japanese player to make a Pro Tour Top 8 or the first to win a Pro Tour, Oiso was the player that people pointed to in the early part of this decade and realized that Japan was going to be a major **Magic**al force on the Pro Tour for a long time.
 
-![](http://wizards.com//sideboard/images/gpmats05/t8_oiso.jpg)
+![](https://i.ormos.uk/65/55/655518b894148032c932bbb80ea1f77145af46ccfb2f91ab565d747bd584d587.jpg)
 
 While the Hall of Fame class of 2012 has swelled to a whopping nine players, when the Hall was first announced Oiso was his year's lone potential candidate for induction. Masashi has always let his excellence speak for itself and has never been the international ambassador that players like Shuhei Nakamura and Kenji Tsumura have become or a showman like Tomoharu Saito. That is why people were so surprised when the six-time Pro Tour Top 8 competitor guaranteed a return to victory for the Japanese National team at this year's World Championship. 
 
@@ -105,7 +105,7 @@ Making it to the Team Day at Worlds is a tough mountain to climb in the first pl
 
 **BDM**: What is the level of this year's Team Japan? Who's on the team, and how good are they?
 
-![](http://wizards.com//sideboard/images/gpkyo07/champ.jpg)
+![](https://i.ormos.uk/8b/8f/8b8f621c665e1aaf35101fefa1d38cef6449cf8b21a100bfea6462178e5f76f8.jpg)
 
 **Oiso**: Yuuya Watanabe is the King of Standard. The fact that he is the current Rookie of the Year should be more than enough proof of his talent. Akihiro Takakuwa is a madman. His Constructed decks are always on target for the metagame, and are something that only a genius could come up with.
 
@@ -189,7 +189,7 @@ I quickly chatted Raph up for Five Questions about his attempt to dress up the P
 
 **1: Where did the idea for Suit Up in Berlin come from?**
 
-![](http://wizards.com//sideboard/images/worlds02/a783.jpg)
+![](https://i.ormos.uk/19/f3/19f34c4377bee652fa2d09ef62119896b45982052d54e6d19d2978bf73dbe4e4.jpg)
 
 **Raph**: I first played in a suit on the day of my Hall of Fame induction and I wore it again in Dallas for the GP. I liked the feeling of actually being dressed up for a tournament. The game suddenly looks more serious and professional when you sit down at the table and take off your jacket. Players look like gentlemen and not like kids anymore (I have yet to see a girl wearing a suit at the tournament, but I'm sure the ladies qualified for the PT will find something nice to wear!). Players in suits always have this kind of awe around them.
 
@@ -213,10 +213,10 @@ Double Foil Goodness
 
 *Editor's note: A shift in the [Friday Night **Magic**](https://web.archive.org/web/20081003000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm) promotion schedule led to November's foil being revealed as October's. The October promo foil is [Serrated Arrows](https://web.archive.org/web/20081003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serrated+Arrows).*
 
-![Serrated Arrows](http://wizards.com//magic/images/tournamentcenter/2008/fnm_oct.jpg)
+![Serrated Arrows](https://i.ormos.uk/97/b2/97b2129cdb32d82ca972c6bdf1bbd646127aa804de321b25581cb8814dc76fc3.jpg)
 
 November's Friday Night Magic foil is an Extended staple that I have seen imprinted with everything from [Counterspell](https://web.archive.org/web/20081003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) to [Lightning Helix](https://web.archive.org/web/20081003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix). The so-called "stick" of No-Stick decks, [Isochron Scepter](https://web.archive.org/web/20081003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) is what's in store for you if you head to your local shop next month to take part in FNM. My personal favorite use for the Scepter was in the early days of Affinity when players would imprint [Shrapnel Blast](https://web.archive.org/web/20081003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) to throw land after land in an effort to eat 25% of their opponent's life total each turn, with the last five often coming from the Scepter itself being sacrificed. 
 
-![Isochron Scepter](http://wizards.com//mtg/images/daily/twtw/twtw6_scepter.jpg)
+![Isochron Scepter](https://i.ormos.uk/8f/ed/8fed91aeea83f234910b5898963eeb99c7a255fdf6c37b6cd80067f86e9d7e21.jpg)
 
 *Shards of Alara* Launch Parties are this weekend, October 3-5, at stores worldwide, and you won’t want to miss them. Get your chance to buy *Shards of Alara* cards as soon as they go on sale, play the new set with your friends, and get a foil, alternate-art [Ajani Vengeant](https://web.archive.org/web/20081003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant) promo card!

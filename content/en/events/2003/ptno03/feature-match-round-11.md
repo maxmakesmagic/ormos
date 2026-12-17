@@ -279,7 +279,7 @@ render_recovery:
 ---
 * * *
 
-![Feature Match: Osamu Fujita vs. Kai Budde](http://www.wizards.com/sideboard/images/ptno03/891.jpg "Feature Match: Osamu Fujita vs. Kai Budde")
+![Feature Match: Osamu Fujita vs. Kai Budde](https://i.ormos.uk/59/dc/59dcca3dbf5abaa60aa6cc8fdf21cb0f511b34b3c11340b3445b6a85b9dfe50b.jpg "Feature Match: Osamu Fujita vs. Kai Budde")
 
 Kai Budde needs no introduction. He's largely considered to be the best Magic player of all time and he has the finishes and money winnings to back it up. Osamu Fujita isn't quite as well known, but he's running one of the most talked about decks of the tournament: Mind's Desire powered by Twiddle. Kai is running the German version of Tinker.
 
@@ -291,7 +291,7 @@ Good luck was exchanged, and the players began.
 
 Osamu drew a hand with Seat of the Synod, Meditate, Gilded Lotus, Tinker, Dream's Grip, Mystical Tutor, Tendrils of Agony and lapsed deep into thought. In the end, he had to send it back for a new six: Sarpazzan Skerry, Chrome Mox, Gilded Lotus, Twiddle, Dream's Grip, and Mind's Desire. He kept. Kai also mulliganed, and also liked his next six.
 
-![Osamu Fujita is up to something sneaky](http://www.wizards.com/sideboard/images/ptno03/894.jpg "Osamu Fujita is up to something sneaky")
+![Osamu Fujita is up to something sneaky](https://i.ormos.uk/83/38/8338f686b27ee6c6b8176650929d8e0f0d37e2a4a9221343370038953710386f.jpg "Osamu Fujita is up to something sneaky")
 
 Osamu led with the Skerry and passed the turn. Kai had City of Traitors, Grim Monolith, Metalworker, which is certainly one of the better Tinker starts. Osamu still hadn't drawn a second land and had to pass the turn back. On his turn Kai tapped his City, played an Island, tapped that and Tinkered away Grim Monolith for a quick Clockwork Dragon. He then used his Metalworker to power out a Thran Dynamo.
 
@@ -319,7 +319,7 @@ Kai Budde 1 - Osamu Fujita 1
 
 ### Game 3
 
-![Winning is SUCH a chore](http://www.wizards.com/sideboard/images/ptno03/892.jpg "Winning is SUCH a chore")
+![Winning is SUCH a chore](https://i.ormos.uk/e9/1e/e91e710b756ccb111ef4c6415df231e345d534c0e90a8990f11a58f28568354f.jpg "Winning is SUCH a chore")
 
 This time, though, Tinker was playing first. Kai kept his hand, which included a very important Annul, while Osamu kept a hand of Sarpazzan Skerry, City of Traitors, two Twiddles, two Mind's Desires, and Grim Monolith.
 

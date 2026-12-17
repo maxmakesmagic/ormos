@@ -53,7 +53,7 @@ archive_source:
   sha256: 9c5cc8833edbbbc7b633e00e644765e86bd5e8b52a4f954be344a9e5802c0471
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a861.jpg)
+![](https://i.ormos.uk/14/f9/14f9f84f334e0c9bd28ba7220f33e109c62a61774d5c136587686c1eed626dfc.jpg)
 
 Very few Magic-players are popular enough to get their own fan clubs. In Nice, however, the "Menno D Fanclub" did their first public appearance to cheer on the Dutch player Menno Dolstra. The exclusive club, whose members include Magic profiles like Kai Budde, Gary Wise and Tom van de Logt, have even printed their own Menno D t-shirts. "I paid for a lifetime membership, and it came with a free t-shirt," Frank Karsten says, proudly displaying a special trophy: "I even got it signed by the Menno!"
 

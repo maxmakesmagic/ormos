@@ -543,7 +543,7 @@ The third game of the match started similarly to the first two, with Lybaert acc
 
 If Choo was perplexed by that play, he didn't let on, simply attacking with his Reveillark before playing a second 'Lark and yet another nonbasic land. A Magus from Marijn would leave Choo with access to just a single white mana, and Marijn looked to capitalize by playing a Cloudthresher at the end of his opponent's turn, putting the life totals at 16-14 in Choo's favor. Lybaert moved to go on the offensive, playing a Skred to kill the untapped Reveillark, then activating two Treetop Villages and attacking with both of them and the Cloudthresher.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/qf3_choo.jpg"><br><i>Yong Han Choo is the first player to represent Singapore in a Pro Tour Top 8 since Ding Leong at Worlds 2005.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/16/5e/165e1795a103ab665985b100b2da0b09facc37ef18b98e92176de0608fa7bcff.jpg"><br><i>Yong Han Choo is the first player to represent Singapore in a Pro Tour Top 8 since Ding Leong at Worlds 2005.</i></td></tr></tbody></table>
 
 Choo had to think. His opponent was at just 14 life, and he had accrued enough permanents to bring the Greater Gargadon into play at will. He was at risk of taking 13 damage, which would leave him at 3 against an opponent who was tapped out. Or he could all-in on his Gargadon, saccing most of his lands and not being able to play additional spells for the duration of the game, but killing a Treetop and dropping his opponent to 1 on the return swing. Eventually Choo decided to simply take the damage, falling to 3.
 
@@ -565,7 +565,7 @@ That didn't seem likely to happen, however, as Yong revealed the top card of his
 
 "Not again!" Marijn said as he grimaced at what his opponent's fortunate top of the deck might provide *this* turn. Apparently nothing, as Yong knocked the table in slight frustration before considering his attacks. His Aven Riftwatcher had removed its final vanishing counter during the upkeep, putting him at 4 life but costing him the second flying attacker that would have allowed him to swing for the win. After checking the life totals and reconsidering the math, he used Momentary Blink on his Sower of Temptation to steal his opponent's Magus of the Moon. That forced Marijn to chump-block the Greater Gargadon when it attacked and left him unable to swing back for the win. Instead he simply played a 4/5 Tarmogoyf and passed.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/qf3_shake_choo_lybaert.jpg"><br><i>Choo and Lybaert shake on it as Choo heads to the Semis.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/35/64/35648e4f62c42b35efd21861627a48546bcc8019e87d34e801686b05bb270b1e.jpg"><br><i>Choo and Lybaert shake on it as Choo heads to the Semis.</i></td></tr></tbody></table>
 
 Choo moved in again with Greater Gargadon and Sower of Temptation. Marijn shrugged and chumped the 9/7 with his Kitchen Finks, falling to 1. Lybaert then attacked with his Tarmogoyf, which died to a block from Greater Gargadon that Choo effectively untapped using the flashback on Momentary Blink. With his own Magus of the Moon preventing him from using Mouth of Ronom to kill any of Yong's creatures, Lybaert finally had to concede.
 

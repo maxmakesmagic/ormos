@@ -69,7 +69,7 @@ It’s not just the art of *Planar Chaos*’s timeshifted cards that look back i
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Ana Battlemage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ana+Battlemage"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Anavolver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Anavolver"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Ana Battlemage" src="https://i.ormos.uk/a4/e5/a4e5e0e2a3db24506e906e610caba54b0ec716adc9c2d130dd9f17ea49ffa65d.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Anavolver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Anavolver"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

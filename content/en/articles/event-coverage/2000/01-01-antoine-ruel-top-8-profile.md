@@ -46,7 +46,7 @@ render_recovery: []
 ---
 **by Sideboard Staff** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/858.jpg)**Name:**Antoine Ruel  
+![](https://i.ormos.uk/f4/1d/f41dd77a9944095dd8dabb4c9a024d2ca77d77e15644d583f744eee4893af81e.jpg)**Name:**Antoine Ruel  
 **Age:** 21  
 **Location:** Aubervilliers France  
 **Occupation:** Student  

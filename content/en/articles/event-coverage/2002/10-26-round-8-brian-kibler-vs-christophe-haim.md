@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a931.jpg)
+![](https://i.ormos.uk/f2/7d/f27d740d4f458394cb45971c7a79cad26b674f517f8cc9554e8a83e9b55c110f.jpg)
 
 Brian "Dreamboat" Kibler is one of the more prominent players in Magic today; not only is he a respected deckbuilder, internet writer, and the man who ushered Dragons into Standard, but he is also the only known Pro Tour regular who has a fan website that talks about how good-looking he is. 
 
@@ -87,7 +87,7 @@ Kibler conceded.
 
 "That's actually the second time I've died when I flipped a fourth-turn Demon," Kibler said. "Actually, it's about the second time I've died." Haim remained quiet, wearing a blue scarf and staring at his cards seriously.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a933.jpg)
+![](https://i.ormos.uk/91/7b/917bcd8241259db4a8a3e6b68417009cae2d1812a5288e297a3d5b807a0941a8.jpg)
 
 Kibler went first and kept... But once again, Haim was looking at a two-land hand, this time both plains. Kibler cycled his [Barren Moor](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Moor)e and laid a [Mountain](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain).
 
@@ -99,7 +99,7 @@ Haim laid a [Nantuko Husk](https://web.archive.org/web/20021026000000/https://ga
 
 Haim hesitated briefly before attacking his Anurid, turning it back and forth but not letting his fingers slip off of it - before he finally twitched the Husk into place next to it and flicked them forward. The Craghorn nearly first-struck the Anurid out of existence, but it was sacrificed in the nick of time to save the Husk from the Buzzard.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a932.jpg)
+![](https://i.ormos.uk/e3/3d/e33d57ae7e8e709a836be3b65f74bd0ac2f58c88e6dddcaf751b7ccdb290ff4f.jpg)
 
 He laid [Catapult Squad](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Squad) and J. Random Morph. Brian shrugged and sent in the Slateback, which Haim met with another shrug, throwing the Squad in front of it. Life totals were two to seven now... And Haim attacked, presenting damage that, no matter how he blocked, would still leave Kibler as demonfood the next turn. 
 

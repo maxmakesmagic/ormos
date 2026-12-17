@@ -44,7 +44,7 @@ archive_source:
   sha256: 160bce0bf048bf2a8c8b1717cc714f8be5fe95b2baa1c172177fb5eeeded7472
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/dr1_1.jpg)
+![](https://i.ormos.uk/56/8a/568abc2ed427eb55aa245f6e1b329b0561cff96a6257b126703a6977be89b990.jpg)
 
 Arguably, Masashi Oiso is the best Magic player in Japan at the moment. With three Pro Tour Top 8 finishes in two seasons and a Rookie of the Year title, he's been incredibly consistent, and proven himself to be among the elite. This weekend, another big finish will give him the opportunity to not only add more to his individual accomplishments, but to represent Japanese Magic at the game's biggest event. Thus far he is well on his way to that accomplishment, starting out the day with a 3-0 record in the Standard rounds. At his draft pod, he had Kazumasa Shiki and Tsuyoshi Ikeda to his left.
 

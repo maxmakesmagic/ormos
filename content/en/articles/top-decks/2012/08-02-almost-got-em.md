@@ -173,7 +173,7 @@ Joseph Snyder earned Top 8 in the TCGPlayer event with a new take on some fairly
 
 Snyder's deck has a strong hand destruction theme. He can start on turn one with a [Duress](https://web.archive.org/web/20120802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), then make you discard again with his [Ravenous Rats](https://web.archive.org/web/20120802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats). You are annoyed and you kill it; or maybe he gets a trade against your one-drop to boot. Did you play another creature? Bam! [Smallpox](https://web.archive.org/web/20120802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox)!
 
-<table><tbody><tr><td><div><div><img alt="Ravenous Rats" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ravenous+Rats"></div></div></td><td><div><div><img alt="Smallpox" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Smallpox"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Ravenous Rats" src="https://i.ormos.uk/79/1f/791ff633146acc44c39db17eabafe873e705ed4c9348b49b29854a17be1efd7e.jpg"></div></div></td><td><div><div><img alt="Smallpox" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Smallpox"></div></div></td></tr></tbody></table>
 
 Perhaps he re-plays his third land and goes for the lockdown with [Liliana of the Veil](https://web.archive.org/web/20120802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil).
 
@@ -318,7 +318,7 @@ Given sufficiently critical mass, Ezuri is no less lethal than [Craterhoof Behem
 
 You know how [Overrun](https://web.archive.org/web/20120802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) is often game-over? What about if you can cast the [Overrun](https://web.archive.org/web/20120802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) not just because you got lucky and topdecked it? If you have Ezuri on the battlefield, every five mana you make is like an over—and over—and over again 'run. Every five mana will make *all* your potential attackers +3/+3.
 
-<table><tbody><tr><td><div><div><img alt="Ezuri, Renegade Leader" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ezuri%2C+Renegade+Leader"></div></div></td><td><div><div><img alt="Overrun" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Overrun"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Ezuri, Renegade Leader" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ezuri%2C+Renegade+Leader"></div></div></td><td><div><div><img alt="Overrun" src="https://i.ormos.uk/8e/c8/8ec83d49de1aafb982ae43db9a5046c13881f7405abc65ee9cc85727965c7f11.jpg"></div></div></td></tr></tbody></table>
 
 Now, assuming you have some potential Elves to attack with (and that you got here with one or more big and profitable [Genesis Wave](https://web.archive.org/web/20120802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave)s), you might have plenty of Archdruid mana and tons of fodder to help it along.
 

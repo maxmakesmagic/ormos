@@ -37,12 +37,12 @@ archive_source:
   sha256: dc0d9a910220aa1cedc1827d5af614581dfac37664f39cd7b72eb6e1419020d5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/881.jpg)
+![](https://i.ormos.uk/c4/7b/c47bccfd2212e2e5d01bba63b5cfa06327969cd9d4f3858915e16a4205d61677.jpg)
 
 今大会一貫して赤緑のビートダウンスタイルを貫いてきた森田は、決勝ドラフトでも  
  理想のデッキを作ることに成功した。対する加藤も緑を選択しているが、こちらは青を 2 色目に選択し、≪ Psionic Gift ≫などの間接的なカードを多数投入している。森田のデッキにはタフネス 1 のクリーチャーが多く入っており、一度≪ Psionic Gift ≫がエンチャントされてしまうと苦戦を強いられることになるだろう。しかしこのデッキは≪ Rites of Initiation ≫と≪ Demoralize ≫のコンボを強力な勝ち手段の一つとして持っており、これをくい止められるデッキはトップ 8 の中にもほとんど無いので、これが決まるかどうかが勝負の鍵になるだろう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/880.jpg)
+![](https://i.ormos.uk/08/c4/08c4c72a1513f1e4fc20fdb191757b72a50d313803cd5babf352b880ffc8533c.jpg)
 
 ### Game 1
 
@@ -50,7 +50,7 @@ render_recovery: []
 
 森田 1 - 0 加藤
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/882.jpg)
+![](https://i.ormos.uk/2b/1e/2b1e313a8a6d0f89cb8d16a1a528c79f01658bab4f0309cbcad5566d9c76e73c.jpg)
 
 ### Game 2
 

@@ -105,7 +105,7 @@ Welcome to the *Time Spiral* edition of the [Lexicon](https://web.archive.org/we
 
 1.  A hideously ugly vampire.
 
-![Pentarch Paladin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pentarch+Paladin)
+![Pentarch Paladin](https://i.ormos.uk/82/61/82618e1e15b0d137deb252822e22c70942e0c792b02525f8f55a237726f288d9.jpg)
 
 **pen•tarch**  
 *noun*
@@ -129,7 +129,7 @@ pentarchy
     2.  The grayish marginal portion of a sunspot.
 2.  A shadowy, indefinite, or marginal area.
 
-![Phthisis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phthisis)
+![Phthisis](https://i.ormos.uk/cb/f5/cbf5679309974c7f28b024e5a4c5ac35b1ba33542e88d12689315428ed1a7e5d.jpg)
 
 **phthi•sis**  
 *noun*
@@ -137,7 +137,7 @@ pentarchy
 1.  A wasting away.
 2.  Pulmonary tuberculosis; consumption.
 
-![Scion of the Ur-Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scion+of+the+Ur-Dragon)
+![Scion of the Ur-Dragon](https://i.ormos.uk/77/9b/779ba258087b2d0a767844e55c188efe09f46b135c3bc06702c872598befa9e9.jpg)
 
 **sci•on**  
 *noun*

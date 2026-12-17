@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Antoine Ruel sat down for his feature match with a Sway the Stars deck and ridiculous pink hat. Despite solid performances by both Antoine and Olivier Ruel, the supersquad members were unaware of precisely what deck Antoine was playing. They could not help but take notice of his headgear, though. Gabe Walls leaned over and teased, "Nice hat, Frenchie."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm5_aruel.jpg)*A nice hat indeed.*
+![](https://i.ormos.uk/d4/d4/d4d4111c3ef2b2d7c3f54055af73349a62dbb9c5425d45183e309d160cbd46f0.jpg)*A nice hat indeed.*
 
 "Thank you," Antoine preened. 
 
@@ -84,7 +84,7 @@ Antoine was crestfallen as Rich had drawn the legend somewhere in the last two t
 
 Rich grinned wider, "Thanks!"
 
-![Yosei, the Morning Star](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yosei%2C+the+Morning+Star)
+![Yosei, the Morning Star](https://i.ormos.uk/a5/f0/a5f0617b267ad2176883b73bc50fa43270aabffff6c5090f686c4967a84958e7.jpg)
 
 The parade of legends continued with [Myojin of Cleansing Fire](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Cleansing+Fire) on the French side and Yosei on the other. Meloku joined the mix for Antoine. [Umezawa's Jitte](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) threatened to swing the game in Rich's favor but Antoine was able to [Time of Need](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) for his own Dragon and banish the original. Antoine made a couple of tokens in response to his lands getting tapped and both players were tapped down for a turn. 
 
@@ -96,7 +96,7 @@ Richie still had his Jitte looming if he could ever get a creature to stick arou
 
 Richie still had no idea what Antoine was playing. "What do you want to draw here? Another Myojin?"
 
-![Sensei's Divining Top](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
+![Sensei's Divining Top](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)
 
 [Sensei's Divining Top](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) gave Antoine hope. [Heartbeat of Spring](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring) was first and then he played and activated the Top. He revealed the cards off the top of his deck one by one - if there were no Sway, he would lose. Sway was two cards down.
 
@@ -122,7 +122,7 @@ Antoine beamed, "Skills?"
 
 They announced the result of Kai's feature match. He had advanced to 5-0. Antoine mock-gnashed his teeth and cursed the German's good fortune at having been the beneficiary of a free win last round, "Bah! A bye!"
 
-![Hisoka's Defiance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hisoka%27s+Defiance)
+![Hisoka's Defiance](https://i.ormos.uk/e2/e4/e2e4e50d2cacc400971848c9ab21125866af0ec47b41ffa6434df70d45d21e00.jpg)
 
 Rich came out with early plays of Divining Top and [Sakura-Tribe Elder](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder). Antoine's first play was to counter Rich's [Kodama's Reach](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) with [Hisoka's Defiance](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance) and play his own on the next turn, which left him tapped out. Rich made sure he stayed that way with Hokori Dust Drinker. 
 
@@ -133,7 +133,7 @@ Rich was also rigging his deck with Top and he conjured up [Final *Judgment*](ht
 
 Antoine took it down with [Hero's Demise](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Demise) and Kodama rumbled over for six. Rich played and equipped Meloku - he had a free turn thanks to the Yosei effect. The score was nine to six in Antoine's favor and the game would have been gaining traction in his favor as he thinned his deck and spun his Top if not for Meloku. He ended up making a somewhat defensive Sway the Stars with two green floating.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm5_hoaen.jpg)*Hoaen hoped for a 4-2 finish Friday.*
+![](https://i.ormos.uk/34/b4/34b4e71a856e7c20feac4cf62bbe4a0010c0904e9605378e8d4567fa05df8c60.jpg)*Hoaen hoped for a 4-2 finish Friday.*
 
 At this point he was hoping to find an Elder, Sustainer, or in a best-case scenario play a land and [Kodama's Reach](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach). Instead his only possible play for the turn was a land and [Heartbeat of Spring](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring), which would give Rich first crack at the mana advantage every turn. He passed the turn and burned down to five from the floating mana. 
 

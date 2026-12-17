@@ -82,7 +82,7 @@ render_recovery: []
 
 二日目に生き残った3チームの日本人たちが続々と会場に戻ってきた。そんな中で、日本のプロプレイヤーの次代を担う人材たちと期待されている**「One Spin」**に私はロチェスター戦略を尋ねてみることにした。金曜日の戦いで、**Kai Budde**（ドイツ）、**Murray Evans**（カナダ）、**Antonio De Rosa**（アメリカ）、**Eugene Harvey**（アメリカ）といったビッグネームたちと彼らは戦って、そして勝ち抜いてきているのだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_onespin.jpg) *One Spin、左から鍛冶 友浩、津村 健志、斉藤 友晴*
+![](https://i.ormos.uk/0c/83/0c83cea1614bda8156a5904a58f46f69d6b8dd2cf8f7be41aea1e69be2533fda.jpg) *One Spin、左から鍛冶 友浩、津村 健志、斉藤 友晴*
 
 残念ながら**津村 健志**（広島）はまだ会場に来ていなかったが、その津村が北米遠征しているあいだに日本で神河ブロックを研究していたという埼玉勢コンビ――**斉藤 友晴**と**鍛冶 友浩**――から貴重な話を聞かせてもらった。はたして、**神河謀叛**がはいったチーム・フォーマットを彼らはどのように料理するのだろうか。
 
@@ -106,7 +106,7 @@ render_recovery: []
 
 ### ・ピックのポイント
 
-![Matsu-Tribe Sniper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Matsu-Tribe+Sniper)
+![Matsu-Tribe Sniper](https://i.ormos.uk/b0/e5/b0e5f8c7a1bffef602f34345da0929b651b2a2f2c1004dd8cd8159fcb9797888.jpg)
 
 それでは、基本的に彼らの望むような上記どおりの色配分でドラフティングが進んでいくとして、注意すべき点はどこにあるだろうか？　
 
@@ -158,7 +158,7 @@ render_recovery: []
 
 ### Player C Match: 森田 雅彦（白黒） vs. Kamiel Cornelissen（白青）
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_pon.jpg)*初日でポン、手前から森田 雅彦、森勝洋、大礒 正嗣*
+![](https://i.ormos.uk/94/c0/94c0e908cbdf9eb55e6186ce370af06e1ebc4bf706ea704485431c4c46ae6687.jpg)*初日でポン、手前から森田 雅彦、森勝洋、大礒 正嗣*
 
 **中村 修平**のアドバイスに従って、C卓のゴージャス対決に着目してみよう。
 
@@ -194,7 +194,7 @@ render_recovery: []
 
 どうしたものかと森田の手札をのぞいて見たら、そこにはバウンスされたぶんとあわせて2枚の《百爪の神/[Hundred-Talon Kami](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Talon+Kami)》と「黒バク」こと《骨鬣の獏/[Skullmane Baku](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullmane+Baku)》といった5マナ圏のカードばかりだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_kc.jpg)*チーム名のもとになったブランドのTシャツに身を包むKamiel Cornelissen* 
+![](https://i.ormos.uk/17/31/173197d72d2d4fc6b660f76f33c7b82c862c43f82b8fb7b3844a95a5ec3ed5ab.jpg)*チーム名のもとになったブランドのTシャツに身を包むKamiel Cornelissen* 
 
 そして、対する**Kamiel Cornelissen**はご丁寧に《密の反抗/Hisoka's Defiance》というカウンター呪文まで握っていて、マナをしっかりと残しながら盤面に《古の法の神/[Kami of Ancient Law](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law)》を呼び出してくる始末だ。
 
@@ -212,11 +212,11 @@ render_recovery: []
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_site.jpg)*今回のイベント会場となった、ジョージア州アトランタのガレリア・センター*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_lounge.jpg)*名古屋から実施されているプロツアーラウンジ・サービス。今回も軽食や飲み物、高速回線に接続されたインターネット環境、大きなソファといった設備が整った特設エリアとしてプレイヤーたちを迎えている。*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_gametable.jpg)*今大会のラウンジにはビリヤード台が新設されていて、これがなかなか好評のようだ。*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_pizza.jpg)*プレイヤーたちを一番喜ばせたのが、今回からケータリングサービスに暖かいピザを提供されるようになったことだ。間違いなく、ラウンドの合間に気軽にラウンジに立ち寄るプレイヤーたちは名古屋よりも増えたようだ。*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_scoreboard.jpg)*観客にもイベントの進行状況が一目瞭然。ここで掲載したスコアボードは初日が終了した時点のものだ。*  
+![](https://i.ormos.uk/39/d0/39d092985ca39b461bf08d4f993bdd0c9794d138659a138f1a6fee7295c35b2e.jpg)*今回のイベント会場となった、ジョージア州アトランタのガレリア・センター*  
+![](https://i.ormos.uk/89/cd/89cd4905595287d044f642ef64c5b0e3d4ba2dc305a0f18bd259716168a07351.jpg)*名古屋から実施されているプロツアーラウンジ・サービス。今回も軽食や飲み物、高速回線に接続されたインターネット環境、大きなソファといった設備が整った特設エリアとしてプレイヤーたちを迎えている。*  
+![](https://i.ormos.uk/9a/9e/9a9e5f65ee21338d158af7c4e9d21689554038d57c353f0885ce8d7d03fbe249.jpg)*今大会のラウンジにはビリヤード台が新設されていて、これがなかなか好評のようだ。*  
+![](https://i.ormos.uk/e1/f0/e1f00669d56d27d40e0248afe9434dff538a623ff0d7cb1048a84a5cd4dc797c.jpg)*プレイヤーたちを一番喜ばせたのが、今回からケータリングサービスに暖かいピザを提供されるようになったことだ。間違いなく、ラウンドの合間に気軽にラウンジに立ち寄るプレイヤーたちは名古屋よりも増えたようだ。*  
+![](https://i.ormos.uk/e0/ab/e0abb0f01b480bb6ea46b8f77717ef0ffd77bfed017bd25ad43327b47ffd4f0f.jpg)*観客にもイベントの進行状況が一目瞭然。ここで掲載したスコアボードは初日が終了した時点のものだ。*  
   
  
 
@@ -226,7 +226,7 @@ render_recovery: []
 
 二日目に勝ち残った三つの日本チームは揃って第7回戦を白星で飾ることになった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_komuro.jpg) *Gatas Brilhantesの小室 修*
+![](https://i.ormos.uk/f2/6a/f26abf7b63b9f72ce401af458cfe48564963b1e6ce41e6e59bae8cca0ee84d88.jpg) *Gatas Brilhantesの小室 修*
 
 本日の最初のBlogで**「One Spin」**を、先ほどの第7回戦では**「初日でポン」**を取り上げたので、この第8回戦では残る**「Gatas Brilhantes」**を紹介しよう。
 
@@ -252,7 +252,7 @@ render_recovery: []
 
 ### Game 2
 
-![Heartless Hidetsugu](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartless+Hidetsugu)
+![Heartless Hidetsugu](https://i.ormos.uk/f1/e8/f1e8f832f26fc01315073e70950b54d284526fd28723892427557e80c0d338d2.jpg)
 
 第2ゲームでも**小室 修**は2ターン目に召喚した《空民の雲乗り/[Soratami Cloudskater](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Cloudskater)》のアタックからの「忍術」起動で《深き刻の忍者/[Ninja of the Deep Hours](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours)》を展開するという軽快な立ち上がりを見せ、要所で《樫族の肉裂き/[Kashi-Tribe Reaver](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kashi-Tribe+Reaver)》に《邪魔/[Hinder](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hinder)》を炸裂させ、ゲームを有利なペースで進めていった。
 
@@ -288,7 +288,7 @@ render_recovery: []
 
 もちろん、それだけの大人数が毎回同じテーブルについていたというわけではなく、数箇所に分かれての練習会というのが多かったようだ。たとえば、PTQ会場に集まって、ツアー参戦権を持ったものたちが集まって練習はじめるとか、場合によっては誰かの自宅に集合することもあったようだ。また、石田は仕事の関係で週末にしか参加できない場合がほとんどだったという。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_itaru.jpg)*石田 格*
+![](https://i.ormos.uk/fe/ca/feca60ce6304fdff500de701f502546df06fbdaab4b39149074273652be60a0b.jpg)*石田 格*
 
 「でも、うちのチーム（**「Stardust Boys」浅原 晃**、**大澤 拓也**、**八十岡 翔太**）なんかは権利取ったのも遅かったし、格さんにはかなり教えてもらった感じがしますよ。いつもこのメンバーでっていうのはなかったですけど、今は関東に（トーナメント・マジックに対する）やる気が多いのが集まってますから、チーム戦なんて練習できる環境があるだけでも恵まれてるとは思いますけどね。格さんとかがいてくれるんで、ホント底上げされてきた感じですね」と**八十岡 翔太**。
 
@@ -308,7 +308,7 @@ render_recovery: []
 
 り、順位表では第2位。最終ラウンドを前にして、いわゆる「勝てばベスト4進出確定」という2チームがマッチアップされたのだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb6_1.jpg) *LES BALTRINGUES DE LUDIPI* 
+![](https://i.ormos.uk/27/63/2763a3809ca7979a488f573363b067229370d298d81d531f9a4af3be33fc2346.jpg) *LES BALTRINGUES DE LUDIPI* 
 
 ちなみに**、「LES BALTRINGUES DE LUDIPI」**はここまでを8勝1分であるため、すでに「引き分けても決勝ラウンド進出」という状態である。当然**「One Spin」**にIntentional Drawを申し込んできたのだが、日本勢は固い意思でこれを断った。
 
@@ -350,7 +350,7 @@ Nicolasはそこから《深遠の覗き見/[Peer Through Depths](https://web.ar
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb6_2.jpg)*One Spin*
+![](https://i.ormos.uk/7c/7f/7c7fdd9050f5eb7aad18883a711263f38434ab56b16a77c742fad1a484d2d0c1.jpg)*One Spin*
 
 ここでNicolasが後手を選んできたため、津村は3本連続しての先攻スタートとなった。そして、2ターン目と3ターン目に《浮き夢のずべら/[Floating-Dream Zubera](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floating-Dream+Zubera)》を、4ターン目には《空民の鏡守り/[Soratami Mirror-Guard](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mirror-Guard)》を召喚するというスタートを迎えた。
 
@@ -380,7 +380,7 @@ Nicolasはそこから《深遠の覗き見/[Peer Through Depths](https://web.ar
 
 ### Player B: 津村 健志（青白） vs. Roel Heeswijk（黒白）
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_r11.jpg)*「One Spin」の津村 健志（左）はチームの運命をかけた戦いに挑む。*
+![](https://i.ormos.uk/c6/70/c670a24d84a05241374c58af042759319a9d3a2a2054db0b40373711984d914b.jpg)*「One Spin」の津村 健志（左）はチームの運命をかけた戦いに挑む。*
 
 A席の**鍛冶 友浩**が敗れ、C席の**斉藤 友晴**が勝利し、このB席はここまで1勝1敗。
 
@@ -410,7 +410,7 @@ A席の**鍛冶 友浩**が敗れ、C席の**斉藤 友晴**が勝利し、こ�
 
 戦闘後、《鏡守り》を出した津村が2マナしか残っていないため、**Roel Heeswijk**は《食い込む疫病/[Swallowing Plague](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swallowing+Plague)》によって《空民の学者/[Soratami Savant](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Savant)》を除去し、なおかつライフを安全水準へと近づけようとした。
 
-![Hisoka's Defiance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hisoka%27s+Defiance)
+![Hisoka's Defiance](https://i.ormos.uk/e2/e4/e2e4e50d2cacc400971848c9ab21125866af0ec47b41ffa6434df70d45d21e00.jpg)
 
 しかし、そこで津村は残された2マナを勢いよくタップする。
 

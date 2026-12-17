@@ -168,7 +168,7 @@ Not the best start, surely.
 
 Your opening hand is [Springleaf Drum](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum), [Memnite](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite), and [Mox Opal](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Springleaf+Drum)](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum)
+[![](https://i.ormos.uk/64/5b/645b440831ecd9af0be65431302af53a68ab9f80b1ceac55948c55f035fac102.jpg)](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum)
 
  
 
@@ -192,7 +192,7 @@ On the flip side, some of Affinity's greatest weaknesses are the powerful cards 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stony+Silence)](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hurkyl%27s+Recall)](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurkyl%27s+Recall)
+[![](https://i.ormos.uk/8f/18/8f1855d31c6571cb7f91dcd4ee81ff459650ba31af432810b76df04cede11e20.jpg)](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurkyl%27s+Recall)
 
 If you keep playing for just a single action more, your opponent is going to know what deck you are and sideboard in any of these cards that they have. It's going to make your Game 2 a lot harder to win—and subsequently, the match.
 
@@ -230,7 +230,7 @@ Flash forward two games from now. You're in a similar position: you have a pair 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alpine+Grizzly)](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpine+Grizzly)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wind+Drake)](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake)
+[![](https://i.ormos.uk/9c/97/9c979765e19c3fdd753b672435a63e90609b24efc78b7840070dfc20a635b84c.jpg)](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake)
 
 You're at 4, he's as 8. It's been a tight race. However, if he attacks, he will kill you.
 

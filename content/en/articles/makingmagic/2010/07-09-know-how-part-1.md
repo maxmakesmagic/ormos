@@ -69,7 +69,7 @@ From time to time I like to do letter columns where I answer questions sent to m
 
 To get my questions I went to my Twitter feed (@[maro254](http://twitter.com/maro254)) and wrote the following:
 
-> ![](http://wizards.com//mtg/images/daily/mm/mm42_01.jpg)
+> ![](https://i.ormos.uk/af/62/af62c7550bdc7668d3c8cd55fd920024d6097531614e1dbbc89c9b82349ffda5.jpg)
 >
 > [maro254](http://twitter.com/maro254) I need your help for a new Twitter (answer) column. I'm looking for single tweet questions starting with "How"
 
@@ -144,7 +144,7 @@ When nothing else will fit. As I explained in my [design skeleton article](https
 >
 > [Twinblaze2](http://twitter.com/Twinblaze2) @[maro254](http://twitter.com/maro254) How do you decide whether it's worth moving away from precedents to allow for an out-of-the-box design?
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boom"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Boom"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crime+%2F%2F+Punishment"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Crime+%2F%2F+Punishment"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boom"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Boom"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crime+%2F%2F+Punishment"><img alt="" src="https://i.ormos.uk/ff/43/ff43b5555cd2250f51d92634c3765ddb07a3e10d4d85a90e909a57aae8696417.jpg"></a></div></div></td></tr></tbody></table>
 
 Here's my belief on "out-of-the-box" design. You go out of the box only when it provides you something that cannot be done "in the box." Sometimes that is a design element and sometimes it is an overall aesthetic. Split cards could have been written as normal **Magic** cards but they just felt better in their current incarnation. The form helped explain the function in a very natural way. One of the biggest flaws of new designers is to try to do "out of the box" design solely to be "out of the box" rather than from some necessity of the design.
 
@@ -158,7 +158,7 @@ One of my themes today is that there is no one way design is done. The same is h
 >
 > [Jethro\_Harrup](http://twitter.com/Jethro_Harrup) @[maro254](http://twitter.com/maro254) How do you make bad cards? Is it deliberate or do you make cards intending them to be good so they end up bad when players don't use?
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=One+with+Nothing)](https://web.archive.org/web/20100709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing)
+[![](https://i.ormos.uk/c2/9f/c29f50bbdea92556ebd5aee5b2e2cb9a6258400d2fa1e94447a3a424c9c26098.jpg)](https://web.archive.org/web/20100709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing)
 
   
 
@@ -182,7 +182,7 @@ Very carefully.
 >
 > [nick\_at\_nite](http://twitter.com/nick_at_nite) @[maro254](http://twitter.com/maro254) How do you decide when to make a functional reprint as opposed to an actual reprint, e.g. [Evolving Wilds](https://web.archive.org/web/20100709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds)?
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Evolving+Wilds"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Terramorphic+Expanse"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Evolving+Wilds"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse"><img alt="" src="https://i.ormos.uk/0b/57/0b57301b6f917ace9b39c054a7e00b182e1157ae93b3130281f0e3e5d15c6b53.jpg"></a></div></div></td></tr></tbody></table>
 
 There are two main factors. First, is having access to more than four of the card in any format a problem? If so, we cannot reprint it with a new name. If not, we might want a new name to enable more copies. Second, is the creative team okay with the name and card concept in the current world. Often the card's name is changed because the answer is no. [Evolving Wilds](https://web.archive.org/web/20100709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) name was changed because we thought it would be neat to allow players access to eight of the card.
 

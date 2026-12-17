@@ -61,7 +61,7 @@ Do "Rogue" last, though, because your reward will be... a Fascinating Piece of T
 
 ### Shaman
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana1000/1535_shaman.jpg)
+![](https://i.ormos.uk/e8/0d/e80de7c349ed774d24ba29c5702e47e147b1be1a6188c14b5e7c4693803d3609.jpg)
 
 The word "Shaman" appears in the flavor text of [34 cards](https://web.archive.org/web/20080227000000/http://ww2.wizards.com/gatherer/index.aspx?term=Shaman&Field_Flavor=on&setfilter=All%20sets), including [Spikeshot Goblin](https://web.archive.org/web/20080227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin), [Storm Spirit](https://web.archive.org/web/20080227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Spirit), and [Didgeridoo](https://web.archive.org/web/20080227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Didgeridoo).
 
@@ -69,7 +69,7 @@ The word "Shaman" appears in the flavor text of [34 cards](https://web.archive.o
 
 ### Soldier
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana1000/1535_soldier.jpg)
+![](https://i.ormos.uk/df/62/df62559ea52d193466014c50f9fe48479aabaffb6ebe0d5e97ade39a484f1416.jpg)
 
 The word "Soldier" appears in the flavor text of a whopping [96 cards](https://web.archive.org/web/20080227000000/http://ww2.wizards.com/gatherer/index.aspx?term=Soldier&Field_Flavor=on&setfilter=All%20sets), including [To Arms!](https://web.archive.org/web/20080227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=To+Arms%21), [Marsh Viper](https://web.archive.org/web/20080227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BViper), and [Breathstealer's Crypt](https://web.archive.org/web/20080227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breathstealer%27s+Crypt).
 
@@ -77,15 +77,15 @@ The word "Soldier" appears in the flavor text of a whopping [96 cards](https://w
 
 ### Wizard
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana1000/1535_wizard.jpg)
+![](https://i.ormos.uk/b9/02/b90217ff25446e5f91a9a465de3720ac8f3dfd71626a2ba060b16199e8fa5742.jpg)
 
 The word "Wizard" appears in the flavor text of [85 cards](https://web.archive.org/web/20080227000000/http://ww2.wizards.com/gatherer/index.aspx?term=Wizard&Field_Flavor=on&setfilter=All%20sets), which is actually not that much for a game called "**Magic: The Gathering**". The cards include [Ward Sliver](https://web.archive.org/web/20080227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ward+Sliver), [Sideswipe](https://web.archive.org/web/20080227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sideswipe), and [Giant Badger](https://web.archive.org/web/20080227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Giant%2BBadger). But for some reason, not [The Ultimate Nightmare of Wizards of the Coast Customer Service](https://web.archive.org/web/20080227000000/http://ww2.wizards.com/gatherer/CardDetails.aspx?&id=9757).
 
-![Book Burning](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Book+Burning)
+![Book Burning](https://i.ormos.uk/69/56/695657a7eb6570dd7c678d67c99a3759b3503282b9abb5b0b3e1166d12b124e3.jpg)
 
 ### Warrior
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana1000/1535_warrior.jpg)
+![](https://i.ormos.uk/bf/ec/bfecf32a2a8b4d3854e8782cc504787cb013eeb3258c4efface2062efefbfb81.jpg)
 
 The word "Warrior" appears in the flavor text of [84 cards](https://web.archive.org/web/20080227000000/http://ww2.wizards.com/gatherer/index.aspx?term=Warrior&Field_Flavor=on&setfilter=All%20sets), including [Kabuto Moth](https://web.archive.org/web/20080227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth), [Final Judgment](https://web.archive.org/web/20080227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment), and [Defiling Tears](https://web.archive.org/web/20080227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defiling+Tears).
 
@@ -93,7 +93,7 @@ The word "Warrior" appears in the flavor text of [84 cards](https://web.archive.
 
 ### Rogue
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana1000/1535_rogue.jpg)
+![](https://i.ormos.uk/fd/e8/fde84a86e17ce72c198454325f50297df83319a6bbaa0d9869fb998b1560e2cd.jpg)
 
 You want to know how many cards have the word "rogue" in their flavor texts? **ZERO.** Not a single one. Maybe a different form of the word, like "Roguish"? None. This *Morningtide* class (which is also this week's theme!) does not appear at all. "Thief" appears [six times](https://web.archive.org/web/20080227000000/http://ww2.wizards.com/gatherer/index.aspx?term=thief&Field_Flavor=on&setfilter=All%20sets) and [assassin](https://web.archive.org/web/20080227000000/http://ww2.wizards.com/gatherer/index.aspx?term=assassin&Field_Flavor=on&setfilter=All%20sets) nine, but that still doesn't seem like very much, does it? According to flavor text, there are more [diplomats](https://web.archive.org/web/20080227000000/http://ww2.wizards.com/gatherer/index.aspx?term=diplomat&Field_Flavor=on&setfilter=All%20sets) than rogues! And the world of flavor text positively overflows with [farmers](https://web.archive.org/web/20080227000000/http://ww2.wizards.com/gatherer/index.aspx?term=farmer&Field_Flavor=on&setfilter=All%20sets)!
 

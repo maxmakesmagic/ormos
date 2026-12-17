@@ -63,7 +63,7 @@ render_recovery: []
 
 Tomi Hovi (Something Cool)
 
-![](https://www.wizards.com/sideboard/images/ptsea04/feat1_1.jpg)
+![](https://i.ormos.uk/34/f5/34f514b521abfeda173a66851d0beb369f922c0cb3b6c9fab2e5d594a2708bd5.jpg)
 
 複数のプロツアー・イベントに世界で始めて勝利したことで知られる男は、軍隊に入るためにここ数年マジックから遠のいていました。そして、スウェーデンの強豪Mattias Jorstedt（マタイアス・ヨーステッド）とフランスのRaphael Levyとをお供にしてこの週末になって帰ってきたのです。Hoviがかつての水準のプレイスキルを取り戻しているなら、このチームは今週末の注目株のひとつとなりそうですね。
 
@@ -81,7 +81,7 @@ GaryとEugene Harveyは今シーズン最初のチーム戦であったプロツ
 
 Chris Pikula (The Max Fischer Players)
 
-![](https://www.wizards.com/sideboard/images/ptsea04/feat1_2.jpg)
+![](https://i.ormos.uk/1c/3b/1c3b6ff57cc8af15e0e5885c5cc917b2deab532cb4c5f018d8fababe9d7004ce.jpg)
 
 《翻弄する魔道士/Meddling Mage》が若きJosh Ravitzと旧友Igor Fraymanを伴ってこのプロツアーへとやってきました。私がRavitzと話をしてみたところ、彼のチームメイトたちは初日のフォーマットであるシールドの練習はたくさんこなしてきたものの、準備万端とまではいえないかもしれないということで、とりあえず初日を突破することを目標とするそうです。
 

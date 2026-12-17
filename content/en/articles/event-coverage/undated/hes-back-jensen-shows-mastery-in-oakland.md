@@ -1356,7 +1356,7 @@ Described as a [Lava Axe](https://web.archive.org/web/20221005003305/https://gat
 
  
 
-![Opportunity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opportunity)
+![Opportunity](https://i.ormos.uk/bd/b2/bdb280250ca034cd7745e98e51370b47ba0472dd310d0fca107791e8a031f7d6.jpg)
 
  
 

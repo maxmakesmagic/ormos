@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkc03/a987.jpg)
+![](https://i.ormos.uk/89/a8/89a80a54d9df813fe90585e2e09270c9553f4080295ffb8d612144e99c847646.jpg)
 
 Gabe was here from Omaha, Nebraska with zero byes and zero expectation about ending up at the Feature Match area. He has only been playing Magic for about a year after a group of friends thrust the game upon him. He has played in a handful of qualifiers and prereleases but this was by far the biggest event he had entered to date. He won his first round and seemed a little daunted about playing in the feature match area.
 
@@ -61,7 +61,7 @@ His opponent, internet scribe Tim Aten may not have been daunted but he certainl
 
 Gabe was playing first and opened with a Slagwurm Armor. Tim showed blue with an Island and passed the turn back. Nothing of note happened until the third turn when both players dropped Shards. Gabe was showing mono-red when he played a Granite Shard. Tim answered with the more powerful Crystal Shard—he was showing blue-black. 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkc03/a984.jpg)
+![](https://i.ormos.uk/59/21/592123baf25e9572f0809fa988e1fb11c94b84d5d48dc3d69dba02a9d6869cf1.jpg)
 
 Tim played a Neurok Familiar revealing a Vault of Shadows. Gabe responded by shooting it and Tim returned the flier to his hand. He played the land and passed the turn back. Both players played Hematite Golems but Tim had the Shard to return Gabe’s and played out a pair of Neurok Familiars, milling a pair of lands into his yard.
 
@@ -81,7 +81,7 @@ A Chromatic Sphere from Gabe was met by a Bonesplitter from Tim. On turn two Gab
 
 Tim played an Icy Manipulator and tried to tie up Gabe’s mana but he managed to play a Hematite Golem thanks to an Iron Myr from the turn earlier. Gabe managed an Ogre Leadfoot on the next turn. Tim proceeded to build the savagest Myr ever with Bonesplitter and Fireshrieker but Gabe played a Granite Shard and put it down. Tim tapped the Ogre Leadfoot on the Myr’s way out and Shattered the Hematite Golem.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkc03/a985.jpg)
+![](https://i.ormos.uk/a5/d5/a5d5e1060bf97e6923738f2586ef5278affb73480f6764449f60f592cad9ed51.jpg)
 
 Muriok Scavenger regrew Tim’s Cobalt Golem and was quickly outfitted with the new Rancor. Gabe took Tim down to ten with his Tooth and a Myr—Tim was able to keep the Leadfoot at bay with the Icy. Tim got in for eight with his black creature when it acquired the double-strike equipment. 
 

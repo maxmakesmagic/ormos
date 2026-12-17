@@ -75,7 +75,7 @@ render_recovery:
   - Goblin Replica
   occurrences: 24
 ---
-![](http://www.wizards.com/sideboard/images/gplyo03/a856.jpg)
+![](https://i.ormos.uk/a0/52/a052419fd2df4e2a95482dec6dd5abc08a5a2eb74d2ca26543c163d442176fa7.jpg)
 
 After two long days this is it. The final round. Winner makes top 8, loser makes top 16 at best. Yann Hamon is trying to continue his GP success after his second place performance at GP London while Robert Will is trying to make his first international top 8. 
 
@@ -85,7 +85,7 @@ Robert won the toss and decided to play. He kicked things off with a mulligan bu
 
 On turn 6 Yann finally played an Arc Slogger that held off Robert's creatures for the next couple of turns. A Fangren Hunter for Robert and a Clockwork Vorrac for Yann couldn't manage to break the impasse and it seemed only a matter of time before Yann's extra cards from the Thoughtcasts and the mulligan were going to do Robert in. An Irradiate took care of the Archers and a Neurok Spy and a Cobalt Golem provided the extra pressure Yann was looking for. After two turns of attacking with his team the Slogger mercifully ended the life of the mana flooded Robert and the two players were on to Game 2.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a858.jpg)Yann 1 – Robert 0
+![](https://i.ormos.uk/e1/d2/e1d2af877722103bbe0f5fa95b7faeacbbc10ae08fec2e3096964c4f19f59670.jpg)Yann 1 – Robert 0
 
 ### Game 2
 

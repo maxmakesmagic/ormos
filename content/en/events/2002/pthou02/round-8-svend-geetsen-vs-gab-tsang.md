@@ -82,7 +82,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/pthou02/a513.jpg)
+![](https://i.ormos.uk/3e/b7/3eb75863eb099135c2308a59a05d38bb7545f4a228c918b7f225e9e66b8ea990.jpg)
 
 Svend won the flip, but had to mulligan his first hand, which only had a Mogg Flunkies as a creature in it, and some burn. His second hand wasn't much better though, with a Raging Goblin and a Shock as only non-land cards. After that he got another hand with just a Mogg Flunkies but had to keep that to have a shot at winning this game. It left him without a turn one play and had to settle with Mountain, go.
 
@@ -92,7 +92,7 @@ Svend replaces the Lackey and Gab replaces his Pernicious Deed as well. He activ
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/pthou02/a514.jpg)
+![](https://i.ormos.uk/12/f5/12f53df888c169c644604264155d434346614d83eb369818651df795773fb89f.jpg)
 
 No mulligans this time and a Goblin Cadets give Svend a pretty good start. Gab doesn't have an Elf or Bird, and Mogg Flunkies join the Goblin Cadets. In Svend's next attack step Gab plays a Diabolic Edict on Svend who sacrifices his Flunkies to it. Two Mogg Fanatics hit the board next and they get wiped away by an Engineered Plague on Goblins from Gab. Just a Seal of Fire is next for Svend, who gets to face a Ravenous Baloth on Gab's side. Svend himself answers that with a might 0/1 Piledriver and Gab just plays another Baloth after attacking. Svend plays another Piledriver but a second Engineered Plague on Goblins kills both of them off. From that point on the match was pretty much lost. Svend takes his time killing off the Baloths, but when a Spiritmonger pops up on Gab's side he knows it's all over.
 

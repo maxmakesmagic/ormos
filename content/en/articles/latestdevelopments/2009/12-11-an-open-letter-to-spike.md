@@ -89,7 +89,7 @@ If you weren't so smart, my job wouldn't be so hard. Unfortunately, you're brill
 
 It wouldn't be so bad for me if it was just you. **Magic** developers are pretty smart, and we're also pretty good at **Magic**. Each of us has played in multiple Pro Tours and countless Grand Prix. If it were just us and the rest of the Future Future League playtest team making the game for only you, and you were working alone, we wouldn't have any trouble at all keeping up with you. 
 
-![](http://wizards.com//mtg/images/daily/ld/ld68_brain.jpg)  
+![](https://i.ormos.uk/43/80/438028e64db1d56a24c3897d2cf5e54ac9eca047403acc73b94ed409156aee4d.jpg)  
 
 Unfortunately, that's not how this works. You're hardly alone, Spike. There are millions of you. And you talk to each other. For many years in **Magic**'s early history, that communication was mostly limited to live conversations between small groups of people. That helped you some, but you still didn't figure everything out too quickly. 
 
@@ -99,7 +99,7 @@ Imagine for a moment that you, too, are a **Magic** developer. That shouldn't be
 
 Let's extend this metaphor a little. Rather than a metaphorical world of cards, let's pretend that **Magic** developers built a physical world. We do our best to fill that world with fun and interesting areas to explore; jungles full of exotic vegetation, windswept cliffs leaning precariously over churning seas, mountain ranges with fiery volcanoes that might erupt at any time. We try to make this a world you're happy to visit over and over again, one that will not run out of interesting things to see and do. 
 
-![](http://wizards.com//mtg/images/daily/ld/ld68_land.jpg)  
+![](https://i.ormos.uk/c5/1b/c51b68c714182255f9021c1ea2761830e6f0788aaa329dc23012a4ae7618310f.jpg)  
 
 However, we don't make the inhabitants of this world, and that's where you and the rest of the **Magic**-playing community comes in. When we're done terraforming, we invite you to see what we've made. And, because you love **Magic** so much, you do. **Magic** players invade, crawling across the surface of the world. Many players are happy just to see what we've made, and there's nowhere in the world that doesn't get explored. They want to see all the exotic plants in the jungles, the heights of the cliffs, and the splendor of exploding volcanoes, and it's all there for them to see.
 
@@ -107,7 +107,7 @@ But, Spike, that's not what you do. You want to find what's powerful. Rather tha
 
 Spike, you and your brethren do almost exactly this, but in the reverse direction. You land somewhere in our world, perhaps on a calm sandy beach, or in a grand canyon that stretches as far as the eye can see. But you are not content to stay there. No, you, too are explorers, but unlike many **Magic** players, you are driven simply to climb. You want to move higher and higher, to reach the highest points of power in the world we have made. You may reach the summit of the tallest peak in a mountain range, but, unsatisfied with the knowledge that off in the distance, there is another mountain that appears twice as high, you may trudge back down and hike toward that higher peak.
 
-![](http://wizards.com//mtg/images/daily/ld/ld68_elf.jpg)  
+![](https://i.ormos.uk/02/60/0260ed6f9a9471e840ec4592b8ac25d3d7ad4a5fcd3ee4eb8b951766d698a464.jpg)  
 
 It is sometimes a solitary road you walk, as many of your fellow **Magic** players are not as interested in climbing as you are. However, Spike, you are not truly alone. There are many of you, and through communication over the internet on websites and forums, you leave signposts for each other—marks carved into trees, signals made of wood on the ground, or even flags thrust into the ground—that guide you to the heights you aspire to reach. 
 
@@ -115,7 +115,7 @@ And, although I speak of you as though I am not one of you, I was once. Before I
 
 Spike, we know that no matter what we make our world look like, as soon as you get inside, you and your friends will start your slow journey to the peaks. It's our job to make sure that your inevitable journey to the top is an enjoyable one. We need to create high regions of many different varieties: molten volcanoes, barren cliffs, snowy mountains. We also need your journey from the low parts of the world to the heights to have some variety. If one of our mountains is a barren, rocky, and snowless peak, it would not do to put it in the center of a desert. Far better to place it in the center of a lush forest, so that the mountain itself is a fresh change of scenery rather than yet another hot, dry, stark area to travel through.
 
-![](http://wizards.com//mtg/images/daily/ld/ld68_emeria.jpg)  
+![](https://i.ormos.uk/37/86/37862e910095293f666f755ab4865e80816b73afa1583f07b272b072e1b32c87.jpg)  
 
 That kind of variety of experience is exactly what we look for when we playtest constructed **Magic**. Although it isn't something that players often think about, we care a lot as developers that the journey from the beginning of a **Magic** format to the end of it is an enjoyable one. If reaching the highest peaks requires scaling sheer cliffs from which falling would be near-certain death, the climb will cease to be fun and will become drudgery. On the other hand, if the highest points in the world are mere hills, the journey will not be challenging enough. We work to make sure that the process of discovery of a new set is enjoyable enough that you want to do it set after set.
 
@@ -123,7 +123,7 @@ We also care a lot about what the peaks themselves are. The Future Future League
 
 You might wonder at this point why I say we can't know exactly what our **Magic** metagames look like. There are only a handful of **Magic** developers, and another few handfuls of people who help with Constructed and Limited playtesting. If that small group of people knew exactly what a **Magic** metagame looked like, it would take barely any time for the millions of you Spikes out there in the world to figure it out, and that would be no fun at all for you. I know it's hard to keep perspective while you're actually playing a game of **Magic**—I was one of you before I started working here, and all I cared about once a game started was beating my opponents. However, we all play games because they're fun, and it's more important to us that you enjoy our game than it is that we understand it perfectly. So as it is, we're always doing a little bit of educated guessing. 
 
-![](http://wizards.com//mtg/images/daily/ld/ld68_shardCon.jpg)  
+![](https://i.ormos.uk/f9/6c/f96ca23267f567422adf4728c5fccac6e9899f9a16a69d32d85b6bf672ef6fde.jpg)  
 
 We only get four chances each year to change the world of **Magic**, so the time following a new set's release is both exciting and stressful. We're excited to see what our new cards do to the world when they leave the building, but we also worry. What if something went wrong, and we won't get another chance to change what the world looks like for another three months? Sometimes we're thrilled with what we see after things settle down, and sometimes we aren't. And whether or not we are happy, we'll be holding our breaths in anticipation again three months later. 
 

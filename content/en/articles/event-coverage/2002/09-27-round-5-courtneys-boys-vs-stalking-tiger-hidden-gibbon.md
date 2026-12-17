@@ -44,7 +44,7 @@ archive_source:
   sha256: 8ac73f91bf8b9b999f8decf1ab61135c86ccb92011b62366844a3bd32d5ee864
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a921.jpg)
+![](https://i.ormos.uk/89/4f/894fb3e1ba5e68d4cd3fba54da6784b117bb23e27108c6ccc8d4105d7c7e3615.jpg)
 
 Bob Maher, Jr has won a Pro Tour and a Grand Prix with multiple Top 8 finishes in a variety of premiere events. But that it is his non-performance over the past six months that has drawn people's attention this weekend. This is Bob's first Pro Tour event since serving a six-month ban from sanctioned play. Many people wondered if he would be up to the challenge. 
 
@@ -87,7 +87,7 @@ Bob finally got his [Chainflinger](https://web.archive.org/web/20020927000000/ht
 
 Bob went to 8 on his next turn as he flashed back [Crippling Fatigue](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Fatigue) and used his [Chainflinger](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger) to finish off the Aven. He added a [Rotting Giant](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotting+Giant) to his side of the board. Paul was happy to make a Devourer and discard a Looter.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a922.jpg)
+![](https://i.ormos.uk/fe/bd/febde77b72ee2a1b49abd319e816e113eb61529214c77b5ca4d2b5df38c69ddb.jpg)
 
 Bob had two turns to live and attacked with everybody, bringing Paul to 11. He played a [Gravedigger](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) and picked up a [Dusk Imp](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dusk+Imp) to serve as a fog next turn. Paul took him down to 4 with the Devourer and played a [Wonder](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder). Bob used his [Chainflinger](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger) to take Paul down to 10.
 
@@ -119,7 +119,7 @@ Josh Ravitz had won both games against Gary Wise in less time than it took Matt 
 
 Both players kept their opening seven and there was actually some play on the first few turns for a change. Paul peeked at the end of Bob's turn and saw [Chainflinger](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger), [Morgue Theft](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morgue+Theft), [Sonic Seizure](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sonic+Seizure), [Dirty Wererat](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirty+Wererat) and three [Swamp](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a923.jpg)
+![](https://i.ormos.uk/a0/92/a092d6ef77c4f6a283acfadf6bec110ce4bb823ef92dfe6db27dc4496a15f125.jpg)
 
 Paul's [Mesmeric Fiend](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend) took the [Chainflinger](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger) and it had a [Sonic Seizure](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sonic+Seizure) EOT—Bob discarded [Swamp](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp).
 

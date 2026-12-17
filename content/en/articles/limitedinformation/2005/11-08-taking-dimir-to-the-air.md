@@ -118,7 +118,7 @@ My choice here is [Moroii](https://web.archive.org/web/20051108000000/https://ga
 
  **[Watchwolf](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf)**
 
-![Watchwolf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watchwolf)
+![Watchwolf](https://i.ormos.uk/57/f8/57f8846de5cf104d146eb0ce84b61c611401c93a9bae60ec03003e1d39633d67.jpg)
 
 Only really [Stinkweed Imp](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp) from this pack would allow me to stay on colour and I'm not ready to take that guy as a second pick. It's too early to read any signals into this pack and it's therefore wise just to go with the best card. It's a close tie between [Conclave Equenaut](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Equenaut) and [Watchwolf](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf) for me but [Watchwolf](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf) is just amazing on turn two in this format. Equenaut is great too, but I think there's a better chance of filling its role with Equenauts and [Screeching Griffin](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Griffin)s later on if we do end up green-white. Great two-drops on the other hand are very hard to come by and I think it's a better pick at this point in time for that reason.
 
@@ -366,7 +366,7 @@ It's always nice to open a great rare in your colours. [Psychic Drain](https://w
 
 [**Hex**](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hex)
 
-![Hex](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hex)
+![Hex](https://i.ormos.uk/78/52/78525ac5ec3596c2ab98805601419de9ab609fdaeaa1f7622e511efa11181e14.jpg)
 
 One good rare deserves another it seems! I can definitely see passing this third pack if you're a Boros deck although I'm sure the player on my right hated to do that. [Hex](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hex) is just an amazing card in this format. Sometimes you can't cast it because there are too few creatures around but when you can, it wins the game. I've heard rumours of games won through an opposing [Hex](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hex) but I've never witnessed such an event myself.
 
@@ -564,7 +564,7 @@ Just as I was planning to activate the Glaze the second came off the top! I obvi
 
 ### Round 3
 
-![Hex](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hex)
+![Hex](https://i.ormos.uk/78/52/78525ac5ec3596c2ab98805601419de9ab609fdaeaa1f7622e511efa11181e14.jpg)
 
 The first game was all about setting up [Hex](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hex). I drew it on turn two while casting my [Surveilling Sprite](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surveilling+Sprite). I had another Boros opponent this round but his [Boros Recruit](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Recruit) and [Veteran Armorer](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorer) stayed at home when a third turn Infiltrator came down for me. A [Skyknight Legionnaire](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire) started hitting and then a second showed up to join it. I took the damage for one turn while making a [Dimir House Guard](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+House+Guard) of my own. My opponent was then kind enough to make a [Viashino Fangtail](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Fangtail) that allowed me to [Hex](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hex) away all five of his men along with my [Surveilling Sprite](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surveilling+Sprite). Hopefully no further explanation is required as to the outcome of that game!
 

@@ -297,7 +297,7 @@ render_recovery:
 
 Throughout its history, **Magic** has been defined by monumental clashes. It's what makes the Pro Tour so appealing. A former U.S. National Champion versus the first Japanese player to ever win a Pro Tour. Control versus agro in their most distilled forms. Even the ever-popular Islands versus Mountains. These battles are \*gasp\* Epic (I'll never get tired of that gasp.)
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptval07/r5fm_cheon_kuroda.jpg"><br><i>Paul Cheon and Masashiro Kuroda loom large in the feature match area.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cc/99/cc99534d583aa8620541d7fe20959f5493bfad75df3f975d0a0492fc7f6bb8b2.jpg"><br><i>Paul Cheon and Masashiro Kuroda loom large in the feature match area.</i></td></tr></tbody></table>
 
 In this script performance of Clash of the Titans, the part of the control-playing former American champion will be played by Paul Cheon. Paul is looking to continue his recent string of tournament successes with another strong finish here. Playing the part of the first Japanese Pro Tour winner is, surprisingly enough, the first Japanese player to win a Pro Tour—Masashiro Kuroda. Talk about a good casting director. Kuroda has been playing strong for a few years now, and he's looking to return to the Sunday stage, something he hasn't been able to do at a Pro Tour since Nagoya in 2005. But don't let that fool you. He's one of the best.
 

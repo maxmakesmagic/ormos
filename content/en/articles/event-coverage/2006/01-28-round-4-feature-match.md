@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Round 4 and now everybody gets to play. One of the interesting and welcome tidbits from this Grand Prix is that there are a number of Russian players present today. Denis Tagunov's profile for the Moscow 9th Edition was singled out for some mirth by the rest of the world team, but he went on to vindicate his appearance by making the quarter-finals of that event. At Hasselt he's been thrown straight into the fire though as his fourth round opponent is possibly one of the best limited players in the world: Anton Jonsson from Sweden.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm4_1.jpg)*Denis Tagunov perfects his scowl*
+![](https://i.ormos.uk/2b/70/2b705faac5b777890e022886ffd182fd4fe8a86d766d67c1920d4a6c5803ba53.jpg)*Denis Tagunov perfects his scowl*
 
 These players have crossed paths twice before. Jonsson was victorious in Grand Prix Helsinki while Tagunov got his revenge at the Moscow invitational.
 
@@ -68,7 +68,7 @@ Tagunov 1-1 Jonsson
 
 Game 3 and now Jonsson would have to lead off. It was still Tagunov who ended up mulliganning though. The six-carder seemed pretty good though, as he summoned first an Evangel and then a [Transluminant](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transluminant). Jonsson ramped up with [Farseek](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), but then missed his normal land drop. He managed a [Transluminant](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transluminant) of his own and both of the Dryad shamans headed off to the spirit world together after a collision in the red zone.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm4_2.jpg)*Everytime Anton Jonsson smiles a kitten dies*
+![](https://i.ormos.uk/d9/25/d9252c3f9af69a3e1ec8840d065be2aa42d280fa36a57dd760e14e94f825f162.jpg)*Everytime Anton Jonsson smiles a kitten dies*
 
 Land number four put in an appearance and Jonsson was able to bring a [Loxodon Hierarch](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) into play. His mana woes continued though as his deck failed to cough up another land. Tagunov pushed his advantage in board position by adding [Ordruun Commando](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordruun+Commando), [Screeching Griffin](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Griffin). A [Sunhome, Fortress of the Legion](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome%2C+Fortress+of+the+Legion) compounded Jonsson's troubles and made blocking impossible.
 

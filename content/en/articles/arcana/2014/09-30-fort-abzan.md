@@ -104,7 +104,7 @@ Walls are a bit less common these days than they used to be, but *Magic 2015* ce
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall%20of%20Limbs)](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall%20of%20Limbs)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall%20of%20Mulch)](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall%20of%20Mulch)
+[![](https://i.ormos.uk/c6/85/c685c6d0c8b62a3e2d75ce17df6d8c801dee08ae80787c61ab963b0767b4a6f5.jpg)](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall%20of%20Mulch)
 
 No soldiers pacing the tops of these three, but between the five walls we've looked at here, it's actually possible to build a pretty passable defensive fort in Standard worthy of the Abzan clan. Although, interestingly enough, there are more blue walls in Standard (three—[Mnemonic Wall](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mnemonic+Wall), [Wall of Frost](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Frost), and [Coral Barrier](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Barrier)) than any other color. Maybe blue has a bit of Abzan running through its veins after all.
 

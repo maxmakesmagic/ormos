@@ -94,21 +94,21 @@ Today’s tokens represent a slightly odder group of creature types from last ti
 
 We begin with a reference to a recent card preview. 
 
-![](http://www.wizards.com/magic/magazine/magic/images/mtgcom/arcana1000/1163_token1.jpg)  
+![](https://i.ormos.uk/87/01/87019868019ec7dcce877d102a14283bb8614d578a2ed7667cd012467feff10e.jpg)  
  *Thrull token art by Mark Tedin* 
 
 Check out the art of [Endrek Sahr, Master Breeder](https://i.ormos.uk/ac/0b/ac0b4981b18566281f95164b206d0b15b74670be82009e8f4d0c6d76504594dd.jpg) in Jeff Till’s [preview puzzle solution](/en/articles/feature/2006/09-13-magic-the-puzzling-a-time-spiral-sneaky-preview-solutions). Endrek Sahr, courtesy of Dominaria’s thrashing temporal rifts, is back to his fleshcrafting ways once again. Mark Tedin painted the legend and the token he generates. Note the throwback look—these are not your [*Ravnica* thrulls](/en/articles/arcana/2006/02-09-the-return-of-thrulls). (By the way, Endrek Sahr isn’t the only card in *Time Spiral* that creates thrull tokens.) 
 
 How about another creature of the night? 
 
-![](http://www.wizards.com/magic/magazine/magic/images/mtgcom/arcana1000/1163_token2.jpg)  
+![](https://i.ormos.uk/0f/b1/0fb11dee9f5afee68a8797528b2a13ce480506a0cb0763d17498a2dba22ebab9.jpg)  
  *Bat token art by Mark Poole* 
 
 There’s more to this bat than meets the eye. It may have something to do with somebody shown on one of the [*Time Spiral* booster packaging designs](/en/articles/arcana/2006/08-09-time-spiral-product-shots).
 
 Ready to earn your Dominarian citizenship? 
 
-![](http://www.wizards.com/magic/magazine/magic/images/mtgcom/arcana1000/1163_token3.jpg)  
+![](https://i.ormos.uk/ee/bb/eebbfc2cec3a4a0e00e60fa989620f576108a786b4b48efa9f6b04b71b2d28c5.jpg)  
  *Citizen token art by Michael Phillippi* 
 
 This poor soul has been displaced in time from his native Icatia, and he’s not happy to see the state of his surroundings. What has happened to his home? What has happened to the *plane*? Why was he summoned here? We can tell you that this fellow is depicted in the background of the *Time Spiral* card that does the summoning. Maybe you’ll open it up for use in your sealed deck at the [prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)!

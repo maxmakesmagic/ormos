@@ -57,7 +57,7 @@ render_recovery: []
 
 *Dan Paskins* 
 
-![](https://www.wizards.com/sideboard/images/gplon02/900.jpg)
+![](https://i.ormos.uk/e8/ef/e8ef26e55deb57e60868591d8442c2e24686302794aeab54e78673a478d7bf52.jpg)
 
 Jakub has been one of the top Magic players in the world for an awfully long time. Way back in 1997, before Tempest was released, Jakub won the World Championships with a four color black deck. Since that time he has posted a number of impressive finishes, with many top eight finishes in Grand Prixs and Pro Tours, though it has been a little while since his last big success.
 
@@ -71,7 +71,7 @@ Jakub doesn’t know which Extended deck is best in the new format, and confesse
 
 *Dan Paskins* 
 
-![](https://www.wizards.com/sideboard/images/gplon02/893.jpg)
+![](https://i.ormos.uk/8c/31/8c315b0a3162f31f9ad2663a80312815a573c4f8824d23fecc06623a6b43d081.jpg)
 
 One of the joys of any European Grand Prix is that a previously unknown German player is guaranteed to turn up and crush everyone. This weekend, it has been Christoph Hoelzl, who at the time of writing this won his quarter-final after posting a reasonably impressive 14-0 record in the main section of the tournament.
 
@@ -87,7 +87,7 @@ Christoph may not yet be ready to take the title of ‘the next Kai Budde’, bu
 
  *Mattias Jorstedt* 
 
-![](https://www.wizards.com/sideboard/images/gplon02/895.jpg) **Age:** 27
+![](https://i.ormos.uk/d9/80/d980f208e05848025dec40bd444380018db852c01b8f8ed4245497ca34054afe.jpg) **Age:** 27
 
 **Occupation:** Legal secretary
 
@@ -118,7 +118,7 @@ Christoph may not yet be ready to take the title of ‘the next Kai Budde’, bu
 
 *Dan Paskins* 
 
-![](https://www.wizards.com/sideboard/images/gplon02/894.jpg)
+![](https://i.ormos.uk/1d/6c/1d6ceb575d2e0fcf3901a96fb563cae079cf5fc7b22be92cb083e6460eba2f0a.jpg)
 
 Craig came to the tournament with no byes and after three rounds rang his brother, who lives in London, to explain that when he suffered a second match loss (he was on 2-1), he would drop out and go for a drink. His brother is still waiting, as Craig won the next five matches to finish the day on 7-1, and continued to storm through the second day, ending up in 6th place after the fourteenth round.
 
@@ -134,7 +134,7 @@ Going into this tournament Craig’s favorite color was green, but after the eve
 
 *Dan Paskins* 
 
-![](https://www.wizards.com/sideboard/images/gplon02/896.jpg)
+![](https://i.ormos.uk/78/93/7893ff55fc61f77c99ac035a3a8a59622992e34da4f3a619661a30d2578b93ee.jpg)
 
 Gerard, a 27 year-old French player, took his Blue-Black Braids deck to the top eight, squeezing past England’s Gary Wise to take eighth place after the fourteenth round. This is Gerard’s first Grand Prix top eight, with his previous best accomplishments being a top 32 at Grand Prix Tours and an appearance at Pro Tour New Orleans.
 
@@ -148,7 +148,7 @@ In Extended his favorite deck is the version of Trinity Green with Armageddons t
 
  *Mark Wraith* 
 
-![](https://www.wizards.com/sideboard/images/gplon02/898.jpg) **Age?** 17
+![](https://i.ormos.uk/4b/1e/4b1e6dac48d9d3ac935b8fca1c40d134788d40430777c431e3b0e2f59b386e17.jpg) **Age?** 17
 
 **Job?** I’m a student
 
@@ -173,7 +173,7 @@ In Extended his favorite deck is the version of Trinity Green with Armageddons t
 
 *Mark Wraith* 
 
-![](https://www.wizards.com/sideboard/images/gplon02/899.jpg) **Age?** 16
+![](https://i.ormos.uk/34/d8/34d86865040bbb242567c081a7d9d44891969d03afb48c508b762b3b6d9cc983.jpg) **Age?** 16
 
 **Job?** Student
 
@@ -200,7 +200,7 @@ In Extended his favorite deck is the version of Trinity Green with Armageddons t
 
 *Quentin Martin* 
 
-![](https://www.wizards.com/sideboard/images/gplon02/897.jpg)
+![](https://i.ormos.uk/24/23/2423e1dc59ea67f69e0f4dd7d05e9acdb7e18383bb055a068992264a7eb36272.jpg)
 
 I managed to corner Christophe after he had unluckily lost his quarter-final match. Though unhappy he was willing to spare some time to answer a few questions:
 

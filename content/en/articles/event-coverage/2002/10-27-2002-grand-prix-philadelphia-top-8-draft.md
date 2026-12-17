@@ -44,7 +44,7 @@ archive_source:
   sha256: 53b7d47d73c12d54844893bac6793ecfe2247222047a60db08565df35e83f42f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a863.jpg)
+![](https://i.ormos.uk/82/a6/82a6be41558c7881cdbf1e6a928730b362bd71857a2cd7e8eec259074a2558c3.jpg)
 
 The Top 8 Of Grand Prix Philly sat down to sort out some unopened packs, and grab some cash if they could. Sitting at the table was Pro Jeff Cunningham, for whom this was just another grand prix top 8, sitting on either side of Cunningham were two New Jersey players, both wearing "TOGIT" shirts, and hometown favorites Craig Krempals and Patrick Sullivan. Pittsburg local Nick Eisel, and Virginian Morgan Douglass are opposite each other, Eli Aden, a Knoxville, TN, gamer, Jacob Rabinowitz from Boston and Shawn Doran of Rochester, NY, round out this very young Top 8.
 
@@ -54,7 +54,7 @@ The players shifted who opens and the colors of each deck began to develop. Morg
 
 After the first round of packs the colors came out to...
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a864.jpg)Cunningham Black/Green  
+![](https://i.ormos.uk/81/81/81810d4c17d62b0e1ceab11f2abdfc549a7ea70447c073ed7083dddd0875d9b0.jpg)Cunningham Black/Green  
  Krempals Blue/white or black  
  Eisel Green/Red  
  Aden White/Black  
@@ -67,7 +67,7 @@ The second round of packs kicked off in the other direction with Jacob Rabinowit
 
 The drafters settled into archetypes based on their colors and which ever creature type that those colors best support. The Blue white drafters were taking Clerics and Illusions, the black red players were picking up goblins, while the green drafters were taking beasts and the beasts best buddy [Wirewood Savage](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage). The red players were just hopping to open up the sets best common, [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith), eventually. Krempals played red for [Lavamancer's Skill](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill) in his blue white deck, Rabinowitz had multiple [Solar Blast](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast)s and [Skirk Commando](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Commando)s in his solid red green deck, Cunningham ended up with a [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) and a solar blast but chose not to play them in his green black deck, and Morgan Douglas found double Pinpoint avalanche, double [Erratic Explosion](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion), and superstar [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) in his tight black red deck. Eisel went bombalicious in the last few packs, slamming down [Gigapede](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigapede) and [Silvos, Rogue Elemental](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvos%2C+Rogue+Elemental). Shawn Doran ended up with Triple [Pacifism](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) to go along with his Angel and Replicator.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a865.jpg)
+![](https://i.ormos.uk/24/70/2470ffec69b65e2907aaf1cc4e20a5eea8568203783e9d9966acf6b8b3fefaea.jpg)
 
 In the end the deck will shape up as follows...
 

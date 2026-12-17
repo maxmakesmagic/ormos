@@ -61,7 +61,7 @@ render_recovery:
   - Oxidize
   occurrences: 4
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm10_1.jpg)
+![](https://i.ormos.uk/c6/3f/c63f13758b5e91e80b7603d96664a9aeb17092200f28c07e87a70b9ef02dbce4.jpg)
 
 Al sesto ed ultimo turno di questo day 1 si incontrano Dario "Sbiru" Parazzoli (il giocatore italiano più volte qualificato al Pro Tour dopo i soli Lo Moro e De Rosa) che guida la classifica con uno scintillante 5-0 ed il promettente Mauro stivoli.
 
@@ -101,7 +101,7 @@ Parte di nuovo Stivoli: isola e go per Parazzoli.
  Sbiru gioca un Dominatore Slith (Mauro nn è per niente contento), poi passa.  
  Mauro attacca con il Myr (Sbiru va a 17), poi cala Darksteel Ingot e gioca Oxidize sulla bombetta rossa. La partita si scalda.  
  Nel proprio turno Sbiru fa, penso, il massimo danno possibile: prima gioca Bozzolo di stasi sul Myr, poi gioca uno Scudiero Leonid, recuperando la bombetta rossa (vantaggio carte), infine attacca con lo Slith che diventa un 2/2 (Mauro va a 19), poi passa.  
-![](http://www.wizards.com/sideboard/images/itnat04/fm10_2.jpg) Dopo un paio di minuti di riflessione (era indeciso tra un Prodigio Neurok ed un Demonietto Ghignante), Mauro gioca il Demonietto e passa.  
+![](https://i.ormos.uk/12/16/12161dfeb4295d810901e61eecf93c9ac193082efdba3b49a1c7b222177aa55c.jpg) Dopo un paio di minuti di riflessione (era indeciso tra un Prodigio Neurok ed un Demonietto Ghignante), Mauro gioca il Demonietto e passa.  
  Sbiru gioca la bombetta, spara al Demonietto, attacca con tutto (Mauro va a 15), mette un altro segnalino sullo Slith (che ora è diventato un 3/3), poi cala Mazzafrusto e passa.  
  Mauro tenta un disperato break giocando Prodigio Neurok e Fattucchiera Vulshok e passando (tapped out col mana).  
  Sbiru va ancora in "disastrino-mode": prima equippa Slith con Mazzafrusto, poi equippa Scudiero con Bolas e tappa Prodigio, poi attacca facendo 5 danni (Mauro va a 10), mette il segnalino sullo Slith (ora di base è un 4/4 con Mazzafrusto 6/6), poi riequippa di Bolas lo scudiero e passa. Alla fine del turno Mauro spara 1 danno a Sbiru.  

@@ -60,7 +60,7 @@ archive_source:
   sha256: 645aef5ac8450127c9f0dd9ca475db78f19a4fe6b61a0bcfa64b0b86556a53ff
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/10_Watanabe.jpg)
+![](https://i.ormos.uk/6d/fb/6dfb9479fbf66c7dc642638664c42eeafb8d6df3d8c75ff19f1d8caeaadba032.jpg)
 
 **Country**: Japan   
 **Invitation Source**: Top Pro Points, Japan   

@@ -605,7 +605,7 @@ render_recovery:
   - Voyager Staff
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/team_morofuji.jpg">&#10;      <i>個人戦、団体戦ともにパフォーマンスで日本を牽引した諸藤</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/48/12/48129bfcb719a9db602e84d24740ff9507f2a469290353576956811c93a33e87.jpg">&#10;      <i>個人戦、団体戦ともにパフォーマンスで日本を牽引した諸藤</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 天才は忘れた頃にやってくる。
 
@@ -667,7 +667,7 @@ render_recovery:
 
 諸藤の空気にのまれている事を。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/team_derosa.jpg">&#10;      <i>Antonino De Rosa</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e1/43/e14371e33ffd7eeb95a43cbad1ce90ca97ec40779927694f118b09c799cb8d1c.jpg">&#10;      <i>Antonino De Rosa</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 
@@ -703,7 +703,7 @@ render_recovery:
 
 《ヴィーアシーノの牙尾/Viashino Fangtail》を２体並べた諸藤は、アタック宣言でDe Rosaに《ゴブリンの洞窟探検家/Goblin Spelunkers》をタップさせると、そのまま手札に温存していた《正義の再興/Rally the Righteous》で最高の栄冠を手に入れた。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/team_japan.jpg">&#10;      <i>日本代表が念願の優勝を果たした！</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/21/dd/21dd4af09f44ef46ecb1a7cd4d640a07c42d67bb7833bfcd6acb3cae24341ce9.jpg">&#10;      <i>日本代表が念願の優勝を果たした！</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **De Rosa 1-2 諸藤** 
 

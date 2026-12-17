@@ -56,7 +56,7 @@ Nearly 1,700 players started the main event at Grand Prix Washington D.C. but th
 
 What is a Cube Draft? "A cube is a custom set of cards that you use for drafting," explained ardent cube drafter Eric Klug. "It's unique in that there's only one copy of each card. A big draw is you get to be the designer for once, and the ability to replay is good. Once you make that initial investment you can keep playing."
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/klug.jpg)
+![](https://i.ormos.uk/a3/25/a325f2ccc53b9d2aa892960bf71d66ce6300c135a53f61a83ebc3c1d4adad4d2.jpg)
 
   
 *Eric Klug is renown for his carefully maintained cubes: Both common/uncommon and Zombie-themed varieties.* 
@@ -67,7 +67,7 @@ Why would someone want to play with a cube at a Grand Prix? "I don't necessarily
 
 Klug wasn't the first to adventure down the road of building their own Limited set: A name familiar in the halls of **Magic** R&D tipped Klug off to the fun available. "Tom Lapille, **Magic** developer and Ohio native, introduced me to the idea in the early 2000's," said Klug. "After enjoying his cube I decided I wanted to start my own. My cube is consists of just cards printed at common and uncommon, and the idea is that when I first started building my cube I didn't want to make a gigantic investment. Obviously that has changed."
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/cube.jpg)
+![](https://i.ormos.uk/58/ae/58ae44866123551b37dbd726b823ca20e2bb6b2682e63317030a934961e3df09.jpg)
 
   
 *The ability to find unique and rare versions of cards for one's cube is personalization shared with formats like Commander.* 

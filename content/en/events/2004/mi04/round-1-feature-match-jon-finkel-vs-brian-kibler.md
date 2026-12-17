@@ -83,7 +83,7 @@ render_recovery:
   - Stone Kavu
   occurrences: 54
 ---
-![](https://www.wizards.com/sideboard/images/mi04/fm1_1.jpg) For the Pack Draft event both of these players ended up with similar sets to build from. Finkel had PS/PS/AP/8/OD to Kibler's PS/PS/IN/8/SCG
+![](https://i.ormos.uk/9a/a0/9aa00db5b0b6daea293d6cd757a557f55330b04753dc51dfd69fbf10f8e70281.jpg) For the Pack Draft event both of these players ended up with similar sets to build from. Finkel had PS/PS/AP/8/OD to Kibler's PS/PS/IN/8/SCG
 
 ### Game 1
 
@@ -97,7 +97,7 @@ Jon chose to go first and was greeted with an opening hand that included Forest,
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/mi04/fm1_2.jpg)
+![](https://i.ormos.uk/c6/8c/c68ccb69c05ffb6cb0792e0d53a0a5accecf6ad05b75c4f598bf70f2a4d2abc0.jpg)
 
 Finkel started out with a nice defensive body this game, dropping turn 2 Canopy Spider. On turn three he got to switch to offense though, playing out Wild Mongrel. On Kibler's side of the table it was all fat, with turn 4 Mire Kavu (with a Swamp in play), turn 5 Hill Giant followed by a mystery morph. A Magnigoth Treefolk from Finkel looked like it might gum the board up but Kibler kicked up a Pouncing Kavu and sent the team. Finkel spent a long time figuring out his blocks and when the dust cleared both Kavu were in Kibler's 'yard as was Finkel's Spider, while the morph turned out to be Zombie Cutthroat. The race was on, with Finkel at 14 and Kibler at 13. Play swung back and forth as the race continued, but as soon as Finkel hit 6 mana a Confiscate on Zombie Cutthroat had Kibler on the ropes. Both players continued dumping out creatures and Kibler was able to stabilize a bit with Hill Giant, Mire Kavu, and a Hunting Drake that sent a Stone Kavu back to Finel's deck. Kibler was back in it, but with only 2 life to Finkel's 14. Kibler's board improved even more next turn, when a Cavern Harpy bounced his Hunting Drake, allowing him to send the Stone Kavu to the deck yet again. Kibler was finally back on offense, but he was down to just 1 life to Finkel's 8. Jon put up what defense he could, but in the end his color splashing got the better of him, stranding 3 uncastable cards in his hand as Nightscape Master came down to finish him off.
 

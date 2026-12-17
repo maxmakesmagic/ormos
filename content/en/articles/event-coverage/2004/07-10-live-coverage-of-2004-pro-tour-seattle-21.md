@@ -44,7 +44,7 @@ archive_source:
   sha256: b3d68d89cc3a0a3897da79d3b73dd3282fb8dd100f79ff174487be1934f8fa62
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fm8_1.jpg)
+![](https://i.ormos.uk/99/4a/994abfd2b6b59ece5b636900a6765f3d994728e41c3247e9f73651636f4abdc3.jpg)
 
 While Ichiro Shimura may not be a household name, his team was where every team hoped to be -- 7-0. Tim Aten sat down talking about how his team, :B, qualified for PT Seattle. At Grand Prix Washington D.C., :B qualified when the last slot passed down to eighth place. Aten also spoke about being frustrated by the *Fifth Dawn* packs. He felt his deck was very good until *Fifth Dawn*, and then the lack of cards in black and red really hampered him. Shimura (winner of Grand Prix Sendai) and his teammates, Masami Ibamoto and Ryuuichi Arita, laughed about how in the two drafts they hadn't seen a single [Spikeshot Goblin](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) but had seen four [Pulse of the Forge](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Forge)s and four [Fireball](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s.
 
@@ -90,7 +90,7 @@ Whatever Shimura drew caused the spectators to laugh. Shimura decided to send hi
 
 Aten drew and went into think-tank mode. Both teams gathered around this crucial game. If S.A.I. won, they would move to 8-0. However, :B could put themselves at 7-1 and in great shape for making Top 4.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fm8_2.jpg)
+![](https://i.ormos.uk/eb/01/eb017c1de5de400a20755ddfb904af4f7f090b067a043963b1fbcc2df6563e00.jpg)
 
 Aten had three cards in his hand and continuously shuffled them. Aten thought for so long that it felt as if he was trying to make Shimura forget about the Imp's special ability. Eventually, Aten decided to play out [Moriok Scavenger](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Scavenger), returning Oxxida Golem.
 

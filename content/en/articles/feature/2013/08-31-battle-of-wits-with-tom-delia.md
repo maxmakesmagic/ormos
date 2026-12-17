@@ -70,7 +70,7 @@ render_recovery:
 ---
 Only one of the competitors at the 2013 *Magic Online* Community Cup chose to play more than 2 ingredients during the Ironroot Chef challenge: Tom @mtgradio Delia. Tom chose to fill his deck with 4 copies of each of the 5 ingredients: [Goblin Test Pilot](https://web.archive.org/web/20130831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Test+Pilot), [Angelic Accord](https://web.archive.org/web/20130831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Accord), [Feed the Pack](https://web.archive.org/web/20130831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feed+the+Pack), [Conjured Currency](https://web.archive.org/web/20130831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjured+Currency), and [Strionic Resonator](https://web.archive.org/web/20130831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strionic+Resonator).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup13/tom.jpg)  
+![](https://i.ormos.uk/7f/ae/7faeea080dd5d23285f11afd66a71a058d327366126e577759b48d745a407b17.jpg)  
 *Tom Delia* 
 
 In addition to these 20 cards, Tom filled out his deck with 232 other cards to build a [Battle of Wits](https://web.archive.org/web/20130831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) deck.
@@ -87,7 +87,7 @@ While they have acknowledged the fact that almost all of the pieces in the deck 
 
 "I feel like you stapled 5 ingredients onto [Battle of Wits](https://web.archive.org/web/20130831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits), and that [Battle of Wits](https://web.archive.org/web/20130831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) is the theme of the deck."– The Wizard
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup13/wizard.jpg)  
+![](https://i.ormos.uk/c9/03/c903833886fde632f51c5e252ce1fd191d789c63c99aef66eb16180e74a0399f.jpg)  
 *The Wizard is a harsh judge.* 
 
 Will Tom's deck be able to win? Will it be deemed flavorful enough by the judges?

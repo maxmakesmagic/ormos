@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm14)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm14)
 
   
 [Anton Jonsson  
@@ -74,7 +74,7 @@ Luis Scott-Vargas
 Paulo Vitor Damo da Rosa  
 (CounterCat)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm16)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm16)
 
   
 [Richard Bland  
@@ -89,7 +89,7 @@ And to make it even more intriguing, if that was even possible, the teammates we
 
 This round's feature match arena was positively littered with kitties thanks to the fact that a number of teammates all sporting the same or similar Zoo decks were all paired at the top of the standings and seeing success. The Blue Zoo or CounterCat deck, updated from Pro Tour Philadelphia with [Snapcaster Mage](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and [Tribal Flames](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames), was the most played deck at the top tables.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r15_scott-vargas_vs_vitor.jpg)
+![](https://i.ormos.uk/9d/29/9d2923e18e81e165ad2b755fd3bf3fbbc40ca9098de90acf9c94cabc058daefb.jpg)
 
 *Two players (make that teammates), known as among the best players in the game, are pitted against each other in a fight to stay in Top 8 contention.*
 
@@ -118,7 +118,7 @@ Now it was da Rosa's time to pause and think. He played [Scalding Tarn](https://
 
 Now with life totals tied at 7, Scott-Vargas played another [Scalding Tarn](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn) and attacked with both of his [Steppe Lynx](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx)es, either of which could grow to 6/7. Da Rosa was forced to chump block with both his [Tarmogoyf](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Knight of the Reliquary](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary). Scott-Vargas fetched up an untapped [Blood Crypt](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Crypt) and a tapped [Breeding Pool](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool) before casting [Kird Ape](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) and falling to 3 from fetching.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r15_pv.jpg)
+![](https://i.ormos.uk/17/f1/17f115d315dd61e689ef655241793a6cdaa98106772fb6db7351b29588b882c3.jpg)
 
 *Cat fight!*
 
@@ -162,7 +162,7 @@ Vitor Damo da Rosa 1 – Scott-Vargas 1
 
 Both kept for the deciding game between two of the world's absolute best. And it would not disappoint, as this was one of the most back and forth, everything dies matches of *Magic* this coverage reporter has ever seen.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r15_lsv.jpg)
+![](https://i.ormos.uk/43/86/4386351f914adc0783e7887aa8ea744d489be286d1eab93c4a3acb3020a92f6a.jpg)
 
 *Many cats died to keep Luis Scott-Vargas moving toward a possible Player of the Year title.*
 

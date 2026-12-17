@@ -59,7 +59,7 @@ Mike is from Minnesota and he has been making a pretty decent run at the GPs him
 
 **Game 1**
 
-![Hermit Druid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hermit+Druid)
+![Hermit Druid](https://i.ormos.uk/74/84/74843cc40b2b926fe85676d9b542aae18e6b0165b5a4cb5039a61ab60f81709e.jpg)
 
 Most of the room was moving in slow motion. Everyone was trying to adjust to the idea of playing Magic at 8am and both competitors were cold and tired. "Did you get some good sleep there, Ben?"
 
@@ -89,7 +89,7 @@ Mike was already changing lanes, "Are you excited about Lord of the Rings movie?
 
 "I'll see it…"
 
-![Platinum Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Angel)
+![Platinum Angel](https://i.ormos.uk/4a/1e/4a1efd6f21907eadf3489f18f913d178589f1a7107f8b5f0676546f36c546405.jpg)
 
 It was Mike's turn to nod, "I know what you mean. I'm much more excited about the Cat in the Hat. Dr. Seuss is the man! I am all about the Cat in the Hat."
 
@@ -127,7 +127,7 @@ Mike had to mulligan again but was unconcerned, "I don't mind mulliganing with t
 
 Ben agreed, "It's meaningless. You just play a turn one [Hermit Druid](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid) and say go."
 
-![Buried Alive](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Buried+Alive)
+![Buried Alive](https://i.ormos.uk/a3/0e/a30e872f7c6522e339f35b2b73986b01f9bd65e81fa72ba68b99266572f1dcbb.jpg)
 
 Mike did not have that play and put out two [City of Brass](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass) while Ben put out a Monolith and an [Ancient Tomb](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb) in between. Ben laid another Tomb and hard cast a [Platinum Angel](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) on turn two-who needs [Tinker](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)!
 

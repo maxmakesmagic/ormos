@@ -112,7 +112,7 @@ render_recovery:
 ---
 Last year, Maher and Reeves made Top 4 with Gary Wise. This year, they're one match away from repeating, this time with good friend Dave Williams. On the other side of the spectrum, Original Slackers is a team from Norway without any major Pro Tour accomplishments, although they have been around competitive **Magic** for a while and Osterberg has three GP Top 8s with one win. A win here would put all three players on the map.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a818.jpg)
+![](https://i.ormos.uk/f3/ca/f3ca31110af13898f2b93ad98a94d468099ee44df8db028c7c09c3b917061e29.jpg)
 
 Maher's creatures were held back by Crnobori's Beast team, which included Needleshot Gourna. Timberwatch Elf was out and active as well, making life difficult as always. Maher did have the Wall of Deceit - Aphetto Runecaster combo going, but needed to find an answer to the Timberwatch. Eventually he had to start chump blocking, until he unmorphed Titanic Bulvox on end step, untapped, and summoned Spitting Gourna, *and* put Alpha Status on his Bulvox to make it a deadly trampling machine. Crnobori was able to absorb the attack and take down the Bulvox, then summoned Dragon Mage to push through the rest. 
 
@@ -120,13 +120,13 @@ Reeves won the first game easily by putting on quick pressure and gaining tempo 
 
 In the other match, Osterberg's Lightning Rift would have been trouble, if not for Williams's Daru Sanctifier. Still, Osterberg gained the advantage in the air with Swooping Talon and an Aven Farseer that became 3/3. Dragon Scales enchanted the Talon and made it a removal machine, taking down Williams's creatures one at a time until he conceded.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a819.jpg)
+![](https://i.ormos.uk/07/c7/07c79dcb2781168d9cf08a1d95431bee527c712ef26f5f6272d24777f38b1b75.jpg)
 
 In game 2, Williams could only muster a 2/2 Daru Stinger, but he had a Warchief to make it a little more threatening. Not helping matters was the fact that Osterberg drew his Lightning Rift, although while the Warchief was out, Williams's creatures would at least be a little harder to kill. It wouldn't take much to handle the problem, as Osterberg put his Catapult Squad in front of the Stinger and used Pinpoint Avalanche to destroy the Daru Warchief. He improved his position a little more with Gempalm Avenger, but Williams handled the threat with Pacifism. Osterberg couldn't get the threats he needed, although he did draw plenty of land to power his Flamewave Invoker. Over the course of the next turns, Williams played a second Whipgrass Entangler along with Ascending Aven and Zombie Cutthroat, while Osterberg got to eight lands. Williams went for an all out attack to bring Osterberg to 1 life point, but there was an out left. Osterberg played Decree of Annihilation to reset the game, leaving him with a Lightning Rift. Both players rebuilt, with Williams playing a morph, and Osterberg having the right answer in Glory Seeker to stay alive. Williams had a Pacifism, however, played it, and forced through the last points of damage to win the game.
 
 A pair of Scattershots helped Crnobori deal with some of Maher's creatures, leaving Bob with only a Needleshot Gourna to a Goblin Sledder and morph creature. Still, Maher was able to force through significant damage before that point, bringing Crnobori down to seven life points. Crnobori had only a Wirewood Elf and a morph, which was taken care of thanks to Frozen Solid. The Gourna attacked twice more to bring Crnobori down to one, and on the next attack Crnobori blocked with two Wirewood Elves and a morph, then used Carbonize to take the 3/6 down. He started to stabilize with a Needleshot of his own, but Maher had Threaten to take it and get through the last points of damage.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a820.jpg)
+![](https://i.ormos.uk/1e/15/1e1582fb54772368fa5578b05e6611c904a7c02c14b9a6afdff562b3843a39e6.jpg)
 
 Crnobori mulliganed down to five, and Maher went to six. Maher summoned a morph, and Crnobori missed his fourth land drop, but kept pace thanks to Wirewood Elf. Battering Craghorn, Skirk Outrider and Needleshot Gourna kept the pressure on, while Maher's draw offered little resistance. Accelerated Mutation finished him off, leaving the Top 4 berth to be decided between Williams and Osterberg.
 

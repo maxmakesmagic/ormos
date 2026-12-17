@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Jeff Fung*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/d2gab.jpg)
+![](https://i.ormos.uk/98/ae/98aeba628453dc09632c445ed3d8b11bc9ad952c290f13e937810ae6afbc2871.jpg)
 
 Gab Tsang, everyone's favorite Juggernaut, was able to go 3-0 in his last draft pod with a stellar green/white starring Jolrael, Empress of Beasts. For Gab to be sitting at the top table was no surprise to me, and it was also no shock that I wanted to do a draft analysis on him as well.
 
@@ -54,7 +54,7 @@ Gab started off opening a pack containing: Sever Soul, Shock Troops, Arrest and 
 
 Disaster did strike for Gab in the Nemesis pack. Gab's opening pack didn't have any playable cards in Gab's colors so he first-picked a Rusting Golem, a subpar card at most. None of the Nemesis green that Gab was anticipating came: he saw no Blastoderms, no Treetop Bracers and only one Seal of Strength. He didn't even get to take the Seal of Strength because came there was a Nesting Worm in the same pack. He got a second Wurm three picks later. Gab did snatch a fifth pick Ensnare for his deck, but that was all for Nemesis.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/dr2gabca.jpg)
+![](https://i.ormos.uk/02/ca/02caf21bffeb653b277de1f86e39e7e9d14ff92ff5e9246d5ade55c46087edb7.jpg)
 
 Prophecy proved to be the saving grace for Gab's deck. He snagged three Silt Crawlers, the best green common in Prophecy. That seemed really strange to me since Roland Aw, who was picking right before Gab, was also playing green. I asked Roland after the draft what he had taken over those two Silt Crawlers (Gab first-picked one). He took a Vintara Elephant over the first the first (Gab's 5th pick) and a Rib Cage Spider over the second (Gab's 8th pick). In my opinion, both those cards are vastly inferior to the Silt Crawlers. Gab also grabbed some much-needed evasion in the form of Avatar of Will, Stormwatch Eagle, Spiketail Hatchling and a Coastal Hornclaw. Thank heavens for Prophecy.
 

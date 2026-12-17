@@ -178,7 +178,7 @@ However, Rietzl has a very strict pick order as well as an ideal curve for the d
  *1. [Mugging](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mugging)*  
   
 
-![Skyknight Legionnaire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyknight+Legionnaire)
+![Skyknight Legionnaire](https://i.ormos.uk/17/c6/17c6546e93123d9bdd712b34e98bae97173394bcb24a3ea335d97dc5f2b7234a.jpg)
 
  *2. [Skyknight Legionnaire](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire)*  
   

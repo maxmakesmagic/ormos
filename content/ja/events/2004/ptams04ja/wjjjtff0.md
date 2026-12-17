@@ -623,7 +623,7 @@ render_recovery:
   - Welding Jar
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/turian.jpg) Turianのマジック・プレイヤーとしての「タイムリミット」はすぐそこまで迫っている。どういうことかというと、TurianはDCIルールによってまもなくプロツアー出場資格を失ってしまうことになるのである。TurianのフィアンセがWizards社でMagic Onlineのプログラマーとしてのキャリアをスタートさせることになる予定で…「Wizardの社員と同居するプレイヤーはプロツアー参加資格を失う」というルールが彼に適用されることになる。そんなわけで、世界屈指のリミテッダーとして知られているTurianとしては引退前に最後の花道を飾りたいところであった。そしてTurianは決勝でも得意とする赤白のビートダウンを構築し、世界でもっとも有名な兄弟プレイヤーでもあるRuel BrothersのOlivierとマッチアップされることとなった。
+![](https://i.ormos.uk/73/1b/731bc3a1877aaf27bbe2ba08c2269e30daf74e9018367584e407e8d44ac576d7.jpg) Turianのマジック・プレイヤーとしての「タイムリミット」はすぐそこまで迫っている。どういうことかというと、TurianはDCIルールによってまもなくプロツアー出場資格を失ってしまうことになるのである。TurianのフィアンセがWizards社でMagic Onlineのプログラマーとしてのキャリアをスタートさせることになる予定で…「Wizardの社員と同居するプレイヤーはプロツアー参加資格を失う」というルールが彼に適用されることになる。そんなわけで、世界屈指のリミテッダーとして知られているTurianとしては引退前に最後の花道を飾りたいところであった。そしてTurianは決勝でも得意とする赤白のビートダウンを構築し、世界でもっとも有名な兄弟プレイヤーでもあるRuel BrothersのOlivierとマッチアップされることとなった。
 
 ところで、この勝負の見所はすばやい展開からの《爆片破/Shrapnel Blast》などでTurianが押し切ることになるか、はたまた緑白タッチ青のRuelがサイズ勝負まで持ち込めるか、というところだろう。マナベースがそれぞれのデッキの立場を明確に主張しているわけで、Turianは徹底したマナカーブ管理によって土地14枚マナ・マイアもタリスマンも投入していないという超攻撃的内容であるのに対して…Ruelは土地17枚にマナ・マイアが3枚という具合だ。ちなみにRuelがタッチしている青は《水晶の破片/Crystal Shard》のためである。
 
@@ -703,7 +703,7 @@ Turianは1/3アタックから《トゲ撃ちゴブリン/Spikeshot Goblin》召
 
 攻勢に出たRuelは《テル＝ジラードの流刑者/Tel-Jilad Exile》、6/6、6/4、2/3《タージ＝ナールの剣鍛冶/Taj-Nar Swordsmith》でフルアタック。
 
-![](https://www.wizards.com/sideboard/images/ptams04/ruel.jpg)
+![](https://i.ormos.uk/ad/79/ad793b0a8e5ba1d315a39f659d0c025bc8ae0085989cfade6fbe2835fcacd969.jpg)
 
 2/3を《レオニンの居衛/Leonin Den-Guard》で、6/4を《ヨーティアの兵/Yotian Soldier》と《チタンのゴーレム/Titanium Golem》のダブルブロック宣言を行うTurian。
 

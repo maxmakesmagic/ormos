@@ -261,7 +261,7 @@ Wait, proliferate? Again? Yep. Proliferate is a five-star mechanic that still bl
 
 One of my favorite unknown cards is [Rakdos Riteknife](https://web.archive.org/web/20110317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Riteknife). From the devilish art (and its implied background) to the gory text box to its final bloody blast, I like this Equipment more than the average bear. Of course, my intentions here are obvious: to pile on the blood counters, with proliferate to help out, and unleash the Riteknife and dissolve my opponent's board.
 
-![Rakdos Riteknife](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Riteknife)
+![Rakdos Riteknife](https://i.ormos.uk/a5/04/a5048cf9e4a7a2b6c3d73baa013cf323a3b39e57d327bf47ff3009e51ec4cf82.jpg)
 
   
 
@@ -273,7 +273,7 @@ A proliferator that I have yet to use is [Core Prowler](https://web.archive.org/
 
 Who's holding the knife? (Besides [Lyzolda, the Blood Witch](https://web.archive.org/web/20110317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lyzolda%252C%2Bthe%2BBlood%2BWitch), I mean.) Have [Rakdos Guildmage](https://web.archive.org/web/20110317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage) wield it, not just for thematic points, but because of its nice Goblin making ability. (Just in case there's nothing left to sacrifice.) A wonderful find was [Phyrexian Broodlings](https://web.archive.org/web/20110317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Broodlings), providing both a key three-drop and a sacrifice outlet (and counters to proliferate!).
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Rakdos Guildmage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rakdos+Guildmage"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Phyrexian Broodlings" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Phyrexian+Broodlings"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Rakdos Guildmage" src="https://i.ormos.uk/44/9f/449ff658a9cdebc36488579c4852459b15a1c67e8954d7edb381070070251bf1.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Phyrexian Broodlings" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Phyrexian+Broodlings"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 While I'm performing these antics, I need to keep my opponent off my back. Good old [Grave Pact](https://web.archive.org/web/20110317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) forces a sacrifice every time I sacrifice (which will be quite a bit.) [Contagion Clasp](https://web.archive.org/web/20110317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp) and [Contagion Engine](https://web.archive.org/web/20110317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Engine) obviously contribute to both antics and removal.
 

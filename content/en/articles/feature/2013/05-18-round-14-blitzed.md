@@ -110,7 +110,7 @@ Duke certainly agreed, but he pointed to one key moment that prevented him from 
 
 "The key turn in that game was when he managed to kill my Jace before I could get any card advantage off of it," he said.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r14_duke.jpg)  
+![](https://i.ormos.uk/fc/f9/fcf9c656b578da649926413567b1cfc644032e19468f027893253f5c9e1d0167.jpg)  
 *Duke tried to stay in the game, but his draws were unable to provide him the defense needed to stave off his opponent's attacks.* 
 
  

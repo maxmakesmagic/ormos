@@ -91,7 +91,7 @@ As the Swiss rounds of the 2007 **Magic** World Championships drew to a close, t
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r15_levy.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Raphael Levy is usually the only Hall of Famer in his match.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/86/f5/86f560cb1f178f39ebcd52219b9a232e0f5d94f57c0f2967c5e81819cc92b3f8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Raphael Levy is usually the only Hall of Famer in his match.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Zvi won the die roll and opted to play. Word going into the event was that the deck designer extraordinaire had spent most of his testing time on Legacy, and it was certainly going to be interesting to see what he had managed to cook up. Levy had to open on a mulligan then be reminded to draw during his first turn's draw step. Once he had that formality out of the way he cracked a Flooded Strand for Underground Sea.
 
@@ -131,7 +131,7 @@ Raphael didn't look happy while sideboarding, and his end-game grimace from the 
 
 Levy opened on Thoughtseize again, putting himself at 17 in the process. Zvi revealed a hand of Wasteland, Mishra's Factory, Flooded Strand, two Sensei's Divining Top, Brainstorm, and... Circle of Protection: Green? Raphael couldn't believe it either but was forced to nab it with his sorcery. Spectators had to lean over the railing to verify that the card in Zvi's graveyard was what they thought it was.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r15_zvi.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Zvi Mowshowitz is smiling because he is going to kill you.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/36/f8/36f8bb0656cfd90c9164730458b6842e5d390e10ea8043eb1216aee8762e2e39.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Zvi Mowshowitz is smiling because he is going to kill you.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Zvi played an Island he had drawn, then played one of his Divining Tops. Raphael Levy followed his first turn Thoughtseize with a Dark Confidant which managed to resolve against Zvi's Force of Will-less hand. He did have a chance to prevent the pesky Wizard from drawing Raph any cards, however, by Brainstorming into a Swords to Plowshares and cracking his Flooded Strand for a Plains to kill the 2/1. It looked like that was the play as the HoFer played the Brainstorm, then cracked his Strand for the Plains, but the removal spell wasn't forthcoming.
 
@@ -163,7 +163,7 @@ Levy shrugged and smiled.
 
 "I thought I was getting a free hit!" Mowshowitz added, commenting on the attack that cost him a Mishra's Factory.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r15_levy_zvi.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A meeting of formidable intellects and credentials</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/38/b3/38b3501852ee92f1f64f27a47e255b5e74a26e4675fbb82cc5dd48de417b96c9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A meeting of formidable intellects and credentials</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 A judge announced five minutes left in the round, and Levy played a second Nimble Mongoose. Neither could get through with two untapped Factories able to pump each other so he simply passed the turn after that. Surprisingly Zvi wasn't willing to stay on defense, getting his Eternal Dragon back on upkeep before playing the Island stranded in his hand. Levy took the opportunity to bash with all three of his creatures, the Dark Confidant and both Nimble Mongeese,, leaving the life totals at 13–12 in Zvi's favor.
 

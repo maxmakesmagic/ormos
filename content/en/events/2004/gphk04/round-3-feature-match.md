@@ -471,7 +471,7 @@ render_recovery:
 ---
 ### Akira Asahara vs. Chen Yen-Hao
 
-![](http://www.wizards.com/sideboard/images/gphk04/r3fm1_1.jpg)
+![](https://i.ormos.uk/7f/08/7f0853b556cad0b3570a92f3d2a88dd7f1e4ab002bad040698976aa1bc133cb1.jpg)
 
 With over half the players in this Grand Prix coming to the event from outside Hong Kong's borders it was a United Nations of Magic players at the convention center. While there were players from as far off as Europe and the United States the majority of the players came from Asian countries.
 
@@ -505,7 +505,7 @@ He allowed Asahara to attack with the Juggernaut and put his Retriever in the wa
 
 Chen's fourth land fueled an Arcbound Crusher but Asahara had a Barter in Blood. Chen cycled his spell bomb on the next turn but found nothing. Asahara had an two-mana Oxidda Golem and a Goblin War Wagon. Chen played Skeleton Shard and Vulshok Gauntlets on his turn and fell to eleven on Asahara's next attack. The Japanese player confidently taped seven mana and plopped down his deck's big gun--Pentavus. 
 
-![](http://www.wizards.com/sideboard/images/gphk04/r3fm1_2.jpg)
+![](https://i.ormos.uk/62/73/6273c2edd8a0634cef8cc360dcb1566807b37791c2b60816dfde596b1f176bac.jpg)
 
 Chen hoped for an answer off the top with his opponent tapped out. He played a Chromatic Sphere and popped it for red hoping to draw the Shatter or Dismantle. He had to use the mana to regrow his My Retriever and played the 1/ 1 and hoped for the best next turn. Asahara sent in everyone and the 1/1 jumped in the way of the Pentavus. He fell to five and picked up the Chromatic Sphere. 
 

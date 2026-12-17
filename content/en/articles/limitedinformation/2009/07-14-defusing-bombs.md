@@ -182,7 +182,7 @@ DON'T DO IT!
 
 The fact that your opponent did not cast anything on his or her first three turns means your opponent probably has a [Seismic Strike](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Strike), or a [Lightning Bolt](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), or something else that will ruin your day.
 
-<table><tbody><tr><td><div><div><img alt="Seismic Strike" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seismic+Strike"></div></div></td><td><div><div><img alt="Lightning Bolt" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Bolt"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Seismic Strike" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seismic+Strike"></div></div></td><td><div><div><img alt="Lightning Bolt" src="https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg"></div></div></td></tr></tbody></table>
 
 If you wait till the next turn (or some turn in the not too distant future), after your opponent has tapped low to cast something, then you can cast your [Oakenform](https://web.archive.org/web/20090714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oakenform) and wallop your opponent. However, this is an example where your opponent has given you a lot of information that you can use to help you calculate the riskiness of your play. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: a2678a3ce746fcb3a9ca652d7361b2b3d44e54335bdb768c787cf6c1535a6a7c
 render_recovery: []
 ---
-![Neurok Prodigy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neurok+Prodigy)
+![Neurok Prodigy](https://i.ormos.uk/0c/ac/0cac7e58d3b63928919e04fca7870d39f02266891c842933814c108fb8598bff.jpg)
 
 ### Game 1
 

@@ -138,7 +138,7 @@ Token-making effects are plentiful in every color except blue, but black-red mak
 
 **Red-Green Tokens**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scion+of+the+Wild)](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+the+Wild)
+[![](https://i.ormos.uk/81/75/8175df5326bd5e41beaf95de7c5d48760bb8b4d6a454600ec24693923b66ae09.jpg)](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+the+Wild)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dynacharge)](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynacharge)
 
@@ -210,7 +210,7 @@ While tokens are certainly part of red-white decks—[Borrowed Grace](https://we
 
 Don't let a clear focus on two-color decks deter you from exploring what's possible. Over the years, there's been just about every kind of deck you can imagine.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cavern+Harpy)](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Harpy)
+[![](https://i.ormos.uk/9f/39/9f396799a3337b6d5c813a49ab292282a26072b0929f0b91fc1d7d85d0c6ce5d.jpg)](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Harpy)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormscape+Apprentice)](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormscape+Apprentice)
 
@@ -258,11 +258,11 @@ Likewise, cards banned in the Pauper Constructed format—namely [Treasure Cruis
 
 Replicating what Tron, Affinity, or Elves do wasn't possible, but some of your favorite interactions and staples will be ready for you to use in new ways.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disenchant)](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant)
+[![](https://i.ormos.uk/03/4c/034c19b9addc7146c66b9c079f199be7fd42623614cf7b0f8b3027ce4e3b07df.jpg)](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shatter)](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Naturalize)](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)
+[![](https://i.ormos.uk/75/fe/75fe769346e233b72857b52a2af805f0fbe07b38ae7c574cee107410e3a42ff0.jpg)](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)
 
 One of the decisions that went into the cube years ago was a move away from "best in your sideboard" cards. While having a [Disenchant](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) effect for when your opponent gets [Pestilence](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=5619) going, or a [Shatter](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) option to side in against a [Bonesplitter](https://web.archive.org/web/20200310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter), seems great because the power level across commons is somewhat flat, the choice was made to focus on every card in the cube being a card that can reasonably be put into your main deck. You'll find you draft a "playable" deck easier and earlier than other Draft formats, letting you instead focus on choosing cards that best synergize or improve what you want to do with your deck already.
 

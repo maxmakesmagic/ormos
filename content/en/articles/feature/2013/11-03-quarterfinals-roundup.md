@@ -65,7 +65,7 @@ render_recovery: []
 
 Pentycofe jumped out to an incredibly early lead with a pair of [Bazaar of Baghdad](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bazaar+of+Baghdad)s. Between the two of them, he was able to dredge to a majority of his deck, putting some thirty cards into his graveyard, and a pair of [Narcomoeba](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)s into play. While he didn't have the components to outright kill Fenton, he was able to generate four Zombie tokens with a pair of Cabal Therapies, cleaning out Fenton's hand. With no business left, and facing down a sure kill on the following turn, Fenton simply conceded the first game to Pentycofe. This was the point where things would get interesting, as most decks come incredibly prepared to deal with Dredge after sideboarding.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/qffenton1.jpg)
+![](https://i.ormos.uk/22/1f/221f551be16866e21216bad438c5fddc1620025bb86a1cb1ba49da3fbf8f3e25.jpg)
 
   
 *Wait...how many cards in your graveyard?* 
@@ -74,7 +74,7 @@ Pentycofe jumped out to an incredibly early lead with a pair of [Bazaar of Baghd
 
 Fenton began the second game with a [Leyline of the Void](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) in play, a backbreaking card against Dredge.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/qfleyline1.jpg)
+![](https://i.ormos.uk/c3/0f/c30f76c1ff402b487eab35eefd45644482e4e40ecb77a15fa5f803b45b51f4b8.jpg)
 
   
 *This is how you beat Dredge.* 
@@ -83,7 +83,7 @@ Fenton began the second game with a [Leyline of the Void](https://web.archive.or
 
 Pentycofe immediately removed the Leyline with a [Chain of Vapor](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+of+Vapor), once again freeing his graveyard.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/qfchain1.jpg)
+![](https://i.ormos.uk/cb/34/cb346033820a080f5574a749b97f1ef2eb15afac2fa6abb8abba56ed150626b5.jpg)
 
   
 *This is how it fights back.* 
@@ -96,7 +96,7 @@ Fenton had been generating all of his mana thus far off of a [Forbidden Orchard]
 
 The final game was an exercise in how bad things can be for Dredge after sideboarding. Fenton managed to get two copies of [Leyline of the Void](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) into play, as well as a [Pithing Needle](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) on [Bazaar of Baghdad](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bazaar+of+Baghdad). To make matters worse, he was able to play [Jace, the Mind Sculptor](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor). Jace went into fateseal mode, looking at the top card of Pentycofe's deck. It appeared that the game was soon going to be over as Fenton uttered the worst words you can hear from a fatesealing Jace: "You can keep it."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/qflockdown1.jpg)
+![](https://i.ormos.uk/51/82/5182d77c772746cc5eae5d52ab63cfcf3d792fb7b7c1b4b1a2092853400035f1.jpg)
 
   
 *Fenton's hand proved nearly impossible to fight through.* 
@@ -111,7 +111,7 @@ The first game of this [Delver](https://web.archive.org/web/20131103000000/https
 
 Donais was a little slower to the board, opting to assume the control role. He fought a heavy counter battle over the burn spells set to kill [Tarmogoyf](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), ending the turn with a dead 'Goyf and no cards in hand for Grasso. Donais had drawn a tremendous number of card drawing spells, and he was well ahead of Grasso's position. Even though Grasso had a second 'Goyf, Donais finally matched it, but he had far more cards in hand. With that advantage, he managed to pull ahead, eventually summoning more creatures that Grasso, including a [Vendilion Clique](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) that washed away a [Young Pyromancer](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer). In the end, it was enough to take Grasso down.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/qfgrasso1.jpg)
+![](https://i.ormos.uk/81/16/8116539d5e0ec8f9c508865735815e10e44650d92ce8a9e80e6e3a0ac8db8048.jpg)
 
   
 *AJ Grasso fell a bit behind in Game 1...* 
@@ -120,7 +120,7 @@ Donais was a little slower to the board, opting to assume the control role. He f
 
 Game 2 began in a very similar fashion, with Grasso taking the early lead on the board. And again, just as in the last, his early creatures were removed by a more controlling Donais. This came to a head when a [Snapcaster Mage](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)-powered double [Lightning Bolt](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) took out a [Tarmogoyf](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), leaving Donais with the only creature on the table. Donais broke things open further with an [Ancestral Recall](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall), putting him ahead of Grasso in cards, if only barely. This also found him a [Tarmogoyf](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), giving him the superior board.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/qfdonais1.jpg)
+![](https://i.ormos.uk/96/fb/96fb775253481f49f743c30b5555aa16f81d4d0d4433d0ce2f719701901aa8e5.jpg)
 
   
 *And Donais looked to take control again in the second...*
@@ -129,7 +129,7 @@ Game 2 began in a very similar fashion, with Grasso taking the early lead on the
 
 Against the wall, Grasso fought back. He resolved a [Gush](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush), floating a red mana from his lone [Volcanic Island](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Island). That allowed him to replay it and get a second red mana, allowing him to double [Lightning Bolt](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) Donais's 'Goyf. He also found himself a [Delver of Secrets](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) to hold the [Umezawa's Jitte](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) he had resolved far earlier in the game. The combination of [Delver](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver) and Jitte soon took over the board, leaving Grasso firmly in the driver's seat. By the time that Donais found some creatures to fight back, the Jitte had an overwhelming number of counters on it. It didn't take long from that point for the powerful artifact to send the match into Game 3.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/qfjitte1.jpg)
+![](https://i.ormos.uk/cb/f8/cbf8af862c6bd96f99ff36c3fd58ed4cc64fa9991ee8646f8fdacd2c2d8ceae5.jpg)
 
   
 *But Grasso's Jitte ultimately carried him to victory.*

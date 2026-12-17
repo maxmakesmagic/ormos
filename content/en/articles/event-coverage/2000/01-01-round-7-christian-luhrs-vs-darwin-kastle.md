@@ -44,13 +44,13 @@ archive_source:
   sha256: 6a86759b36f0f25f72bbd9f874bda84cdd84674d6d1d0b7d8136914eab55d21d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/836.jpg)*Christian Lührs vs. Darwin Kastle*
+![](https://i.ormos.uk/14/6a/146aa3eab9b83dea128edc2b012e20e1157f966e5ae8124f793c39bf29df9efd.jpg)*Christian Lührs vs. Darwin Kastle*
 
 Darwin Kastle won the die roll and chose to play first, stating that it was probably the right move given Christian's deck. Darwin kept his first hand and played a swamp, and Christian played a forest. Darwin then played a mountain, while Christian played a swamp and Llanowar Dead. Darwin drew for the turn and followed it with his 'thinking phase', then played his Terminal Moraine. Christian played a mountain and entered the Red Zone with the Dead, then cast Phyrexian Rager.
 
 Darwin used Terminal Moraine at end of turn to get an island, then on his turn played a second swamp and a kicked-up Phyrexian Scuta. Christian said "Okay, let's go," and swung with his creatures, and the Scuta blocked Llanowar Dead. Gaea's Might turned that into a trade with the Scuta, and Christian then played a forest and Quirion Explorer. Darwin dropped another swamp and his Phyrexian Reaper, which was met by Tribal Flames, then the Quirion Explorer helped to put down a Sparkcaster, both for the mana and gating requirements. The Sparkcaster hit Darwin for a point before the Rager attacked again, dropping Darwin to ten life altogether.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/837.jpg)*Christian Lührs*
+![](https://i.ormos.uk/df/05/df054794aa76761fe12b32425b19b4266899e42823b4cf92b710033152082afe.jpg)*Christian Lührs*
 
 With a few threats facing him down and failing life totals, Darwin played a Tribal Flames on the Sparkcaster, and his Lord of the Undead, which is 'not bad' with the Phyrexian Scuta and Phyrexian Reaper in his graveyard. The Rager attacked relentlessly and offered the trade, knocking Darwin to eight life, but when the trade was refused Christian used his Terminate to destroy the threat, then replayed the Explorer. Darwin played a second island and a Stormscape Familiar, then Dodecapod. The Rager swung once again, not wanting to be slowed down by such miniscule things as 'blockers', and Dodecapod blocked, so Christian started with an Aggressive Urge, then took the trade. Christian then played a Stone Kavu, which was quite the threat considering how many mountains Christian controlled. Darwin had nothing on his turn, and his Familiar chumped the Kavu. He succumbed to the pumped Kavu on Christian's next turn.
 

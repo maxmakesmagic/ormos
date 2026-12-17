@@ -2627,7 +2627,7 @@ This style of specifically this archetype is the control killer. Stock Solar Fla
 </div>
 </section>
 
-<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/TSP/smallpox.jpg"></a></figure>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/b8/fa/b8fa75706751de5b64df26693ca737f31e19b65fffffbf0a27ed8dd43d7a45fe.jpg"></a></figure>
 
 Finally we have the Star City Games Champion, and oh what a champion it is.
 

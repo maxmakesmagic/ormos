@@ -44,7 +44,7 @@ archive_source:
   sha256: 5a88837352ffc2c93ecb7cffe0e31d9d6cbc30b0aafb3dcded2a11fd9f596156
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a893.jpg)*Kai Budde vs. Rene Kraft*
+![](https://i.ormos.uk/23/98/23983d3a2c1b1ec09781f3c7733d8e5446105ee6156f548d52e35f8467ad6cb2.jpg)*Kai Budde vs. Rene Kraft*
 
 Both players entered this match still reeling from the crushing defeat their football side had taken the previous day. (*Editor's note: this article was written by an Englishman*).
 
@@ -70,7 +70,7 @@ Kai won the first game.
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a885.jpg)*Kai Budde*
+![](https://i.ormos.uk/63/e3/63e3b9ebd959530f123869c695f6619c5321e5ca237dcb9996119bbe9af85b4d.jpg)*Kai Budde*
 
 Rene managed to make a turn 3 Goblin Trenches and Disrupted a Worldly Counsel, then Kai cast Void for 2, but saw only 2 Absorbs, an Exclude (dead card) and 2 Prophetic Bolts. Kai then cast Worldly Counsel for 4 and took an Allied Strategies, then forced an Absorb out of his opponent's hand with a Goblin Trenches, then another Absorb with an Allied Strategies.
 
@@ -92,7 +92,7 @@ Rene kept his sideboarding the same as the last game.
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a886.jpg)*Rene Kraft*
+![](https://i.ormos.uk/b7/e7/b7e7d2414a392139be2992f8be2b313113cc9d78aa3809d7d22b4ce8055d7732.jpg)*Rene Kraft*
 
 Interestingly, Kai chose to draw in this game claiming he hated to mulligan in such a situation. As luck would have it Rene in fact did have to mulligan his starting hand.
 

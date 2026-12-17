@@ -67,7 +67,7 @@ Yuuki Hirabayshi and his teammates at "Chagam Fireball" have become a regular si
 
 Of course, when you put up a 10-1 record, you start running into Bosses. Facing down Tzu Ching Kuo of Team MTG Mint Card (whose roster includes Shi-Tian Lee and Shouta Yasooka) is a far cry from busting your buddies' heads in a pick-up draft.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/R12_kuoVShirabayashi.jpg)  
+![](https://i.ormos.uk/c9/e5/c9e5ede2f4fe7d40ed4f3280a42e5026f24e8cea9e22f6ce378b1270d809e2ee.jpg)  
 *Yuuki Hirabayashi vs. Tzu Ching Kuo* 
 
 Both are 2-0 and looking to complete the sweep of Draft 1.

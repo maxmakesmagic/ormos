@@ -66,7 +66,7 @@ Things didn't always start off easy for Nam though. "*Mirage* was when I first l
 
 "When *Tempest* was released, I found the combo of [Winter Orb](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb) and [Propaganda](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propaganda). My win condition was a single [Rainbow Efreet](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rainbow+Efreet). I won my first tournament with the Prison Orb deck." Back in those days, there was no such thing as online databases and players mostly relied on the grapevine to keep in touch with the metagame. The effect was amplified by the fact that most Koreans had no habit of rummaging for English online content and they were pretty much shut out. Word of a "broken and oppressive lockdown deck" spread like wildfire and soon everyone in South Korea was copying Nam's decklist!
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Winter%20Orb)](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter%20Orb)
+[![](https://i.ormos.uk/7f/cb/7fcb0c40bd4b336282986707bccc1eef812925d0cee1e37797e4f13c37ca3dc5.jpg)](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter%20Orb)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Propaganda)](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propaganda)
 

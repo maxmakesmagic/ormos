@@ -94,7 +94,7 @@ The players shuffled their decks and then presented them to each other for furth
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/QF1_Krempels_Scott-Vargas.jpg">&#10;      </div>&#10;      <div>&#10;        <i>2006 U.S. National Team member Luis Scott-Vargas faces former U.S. National Champion Craig Krempels, while fellow former U.S. National Champion Antonino De Rosa plays out his match in the background.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e0/19/e01957ad43445207a37de14685a8fa4d5bab27d62127711ec26c534d1c89dbbc.jpg">&#10;      </div>&#10;      <div>&#10;        <i>2006 U.S. National Team member Luis Scott-Vargas faces former U.S. National Champion Craig Krempels, while fellow former U.S. National Champion Antonino De Rosa plays out his match in the background.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Luis started the game off with a Calciform Pools, which met an "It doesn't even produce colored mana!" from Craig. "You've already messed up." Craig then gave a little cheer when Luis missed his third turn land drop. He was quieted a bit when Luis managed to get the next two lands in a row. "Man, two in a row! I wanted the easy one!"
 
@@ -146,7 +146,7 @@ Both players were happy with their hands for this fourth game of the match. When
 
 Craig continued to develop his mana with a Signet and some more lands, while Luis stumbled around on two lands for a couple more turns. His deck did finally cough up a land, though, and it was the perfect on in a Calciform Pools. Now he could play lands without actually playing lands. Craig was way ahead, though, and he keep the pressure on by suspending an Aeon Chronicler for one and sending it back to Luis. Luis started to build up his own board with a morph, but he was still stuck on only three lands.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/QF1_Krempels.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Krempels takes careful notes while resolving Castigate.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6c/bd/6cbd54f90d4996affc8caf05cb6081f996a4cef061c6b73c3fb6c341e0f7b8a1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Krempels takes careful notes while resolving Castigate.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 When Craig Castigated Luis on his next turn, he saw a hand that had gotten an additional Remand and a Rune Snag, but not much in the way of business. It also still contained two Shapeshifters, meaning that the morph in play was either a third, or something else. Krempels took the Venser, since it would buy Luis some extra time here in a few turns if it hit play. Craig was so far ahead in mana sources that the Snags wouldn't hurt him too much, especially since he knew to play around them. Craig kept beating with his Chronicler and dropped Luis to 10.
 

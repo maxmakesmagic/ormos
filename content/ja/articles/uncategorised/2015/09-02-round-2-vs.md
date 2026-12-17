@@ -62,7 +62,7 @@ render_recovery: []
 ---
 藤田修と言えば「赤」使いとしてその名を轟かせる関西の強豪である。その藤田が選択したデッキはやはりステロイド。対する河合のデッキは赤青白のウィニーバーンでトリコロールと呼ばれるタイプのものだ。対抗色による三色デッキの為、河合のダメージランドが勝負の鍵を握るだろう。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/987.jpg)
+![](https://i.ormos.uk/94/7d/947ddab1e130f0315f802ac6d7520ec261f57acd8cc944b5bf5226ca3c6f9919.jpg)
 
 ### Game 1
 
@@ -73,7 +73,7 @@ render_recovery: []
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/986.jpg)
+![](https://i.ormos.uk/ec/73/ec73fc4486c9859a51d3ec07efd62d5e8109dbf389416b2c373ca3d96f6f0734.jpg)
 
 又も先手の藤田だが、今度は思うようにクリーチャーが展開できない。  
  河合が４ターン目に Angel をサモンして来た返しでキッカー Skizzik を出せればどうにかなりそうだったものの、また山が引けない藤田。  

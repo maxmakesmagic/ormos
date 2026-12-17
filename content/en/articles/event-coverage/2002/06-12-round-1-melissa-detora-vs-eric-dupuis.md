@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nec02/004.jpg)
+![](https://i.ormos.uk/2c/a2/2ca21c3fdd79b7c414d81e39eda1a406851aed212c35b20d110170ae92b4c1f2.jpg)
 
 Detora summoned a Merfolk Looter on the second turn, only to have it immediately Edicted away. She countered Pernicious Deed, but had no answer to a turn 5 Spiritmonger, other then to cast Fact or Fiction. Dupuis offered her the choice of Counterspell and three lands, or Opposition. Although the other pile was certainly attractive, Detora needed the answer to a giant monster already in play, and settled for getting only one card out of her FoF. 
 
@@ -74,7 +74,7 @@ Dupuis now had a pair of Elephants in play and they were the only permanents he 
 
 Down to eight life points, Detora finally drew a useful spell – Fact or Fiction. Dupuis split Fire/Ice versus three lands and Rushing River – a third 4:1 split of the match, and the second very questionable split during the course of this game. Detora was happy to take Rushing River and the lands. In fact, she probably would have been happy to take just Rushing River. She cast River with kicker to take out both Elephant tokens – choosing that over the option of holding the bounce spell and using it to save Static Orb in response to Dupuis eventually activating the Deed. No matter – she drew another Orb on the following turn. 
 
-![Pernicious Deed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pernicious+Deed)
+![Pernicious Deed](https://i.ormos.uk/49/96/4996b657b30ecacff0c75dce95da832a1220d13fdd57272918be747c553f7fdd.jpg)
 
 Detora summoned Wild Mongrel, finally causing Dupuis to use his Deed. Having Addled a few turns earlier, he was aware of a pair of Squirrel's Nests in her hand and used the Deed for two only – leaving the Orb/Opposition combo but also his Engineered Plague in play. Dupuis summoned Spiritmonger and Detora failed to draw a creature to tap it with over the course of the next two turns. An amazing comeback after a mulligan to five.
 

@@ -99,7 +99,7 @@ render_recovery:
   - Sylvan Safekeeper
   occurrences: 66
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a904.jpg)
+![](https://i.ormos.uk/db/bb/dbbb587f81dedc4e54bf818b382adb62a2e3f9f1e57f811c3f7712b5913ec3d0.jpg)
 
 It is do or die time for the two competitors, as the winner of this match will advance to their first Grand Prix top 8. Moskovich is playing the ever-popular mono-black control deck, while Dove brought a white-green creature deck to the table.
 

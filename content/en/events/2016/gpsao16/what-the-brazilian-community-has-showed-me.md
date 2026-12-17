@@ -74,7 +74,7 @@ It's a spiritual relationship we share with every *Magic* player we encounter, w
 
 The Brazilian community has taught me that one we face is a result of being part of the web that bonds us together. My home is 10,000 miles away. To be honest, some of these folks I'll never meet again, but the chance encounter is something that we can seek to build upon. These aren't just random people, or stepping stones on the way to a Grand Prix trophy. These are people to whom we have karmic connections with.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 We may not all speak the same language, but at least we all know what [Lightning Bolt](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) does. Doesn't that mean anything?
 

@@ -199,7 +199,7 @@ render_recovery:
 ---
 GP大阪からずっと日本にいる、フランスの親日派**Olivier Ruel**。陽気なキャラクターで人気者だ。これまで日本各地を渡り歩いており、広島に住む大礒の自宅に滞在したこともあるという。それもあって、開始前は広島ローカルトークで盛り上がる。アンタ何者だ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm4.jpg">&#10;      <i>生き残りをかけて強敵と戦う大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c5/80/c580d025cc145277e56595bbff5c892631132b1bbb132837301c5383dcfbcd22.jpg">&#10;      <i>生き残りをかけて強敵と戦う大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 しかし、これは生き残りを賭けたマッチなのである！
 

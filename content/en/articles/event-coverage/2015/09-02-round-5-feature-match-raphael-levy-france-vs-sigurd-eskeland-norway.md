@@ -44,7 +44,7 @@ archive_source:
   sha256: b273ef1077b876075f66cf92d941676cad94d5c45f9dc1c58d85f4a7628de0ab
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/973.jpg)*Sigurd Eskeland*
+![](https://i.ormos.uk/2c/09/2c09efef5e19782928b4e18d292bc861eaaab03cf7f5f6fece7975a873755602.jpg)*Sigurd Eskeland*
 
 After some technical problems, round five finally could start. At the feature match table, Raphaël Lévy from France faced Sigurd Eskeland from Norway. Eskeland, who chose not to go to Tokyo, had constructed a black, blue and red deck with good creatures and some removal. Lévy had chosen the same color combination.
 
@@ -62,7 +62,7 @@ Lévy 0 - Eskeland 1
 
 Lévy did some heavy sideboarding in between the games, and he then chose to play first. His opening hand revealed the change - he had turned his deck into a five-colored deck instead of the red/blue/black version.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/971.jpg)*Raphal Lvy*
+![](https://i.ormos.uk/e6/bb/e6bb190e40ee86dd73aa358c1e6c5b3dad4ba63591c179bbfad9d6547fad17db.jpg)*Raphal Lvy*
 
 The Frenchman cast a first turn Tidal Visionary, but it was Singed away by Eskeland. He then played a Sunscape Familiar, which surprised the Norwegian, and when Lévy then dropped a Tinder Farm, he chuckled when Sigurd looked slightly puzzled. Sigurd just went about doing his stuff though. He played a Tower Drake and started attacking.
 

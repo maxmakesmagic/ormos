@@ -303,4 +303,4 @@ Join me next week when I talk about the praetor good (or possibly the praetor ev
 Until then, may you have some fun being just a little bit evil.
 
   
-[![](http://wizards.com//mtg/images/daily/features/Banner_NPHArticleFooter_141mm.jpg)](https://web.archive.org/web/20110502000000/http://archive.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/newphyrexia)[![](http://wizards.com//mtg/images/daily/features/Banner_NPHArticleFooter_Preview_141mm.jpg)](https://web.archive.org/web/20160809183833/http://magic.wizards.com/en/articles/archive/making-magic/mtg/daily/feature/141)
+[![](https://i.ormos.uk/68/31/683180485556630a4ad4f5f9909c4dc476663317a534ec1b30352f17e3dea3fb.jpg)](https://web.archive.org/web/20110502000000/http://archive.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/newphyrexia)[![](https://i.ormos.uk/4b/c6/4bc68425f5159b9a83e69c64e95df5fb17d7a40d8d7d34c91738832b38e206df.jpg)](https://web.archive.org/web/20160809183833/http://magic.wizards.com/en/articles/archive/making-magic/mtg/daily/feature/141)

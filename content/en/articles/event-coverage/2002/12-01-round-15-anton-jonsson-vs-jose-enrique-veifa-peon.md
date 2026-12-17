@@ -44,7 +44,7 @@ archive_source:
   sha256: a8469d727101b89b6e3b26c39fa1acf8e7dbed4f0c3867179a98c5992e59cba9
 render_recovery: []
 ---
-![Goblin Patrol](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Patrol)
+![Goblin Patrol](https://i.ormos.uk/35/cf/35cf9cf006be22695699980c8c4facc41d7be8f555ad471a176dd184fa607306.jpg)
 
 Anton is playing a fairly standard [Psychatog](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) and Jose is playing a Goblin deck, but with a few non-standard cards like [Goblin Patrol](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Patrol) and a blue splash as well. They are playing for the top eight
 
@@ -58,7 +58,7 @@ Anton Jonsson 1 – Jose Peon 0
 
 ### Game 2
 
-![Jackal Pup](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jackal+Pup)
+![Jackal Pup](https://i.ormos.uk/9a/df/9adfe400efb8f21f5026ef0d6c2c78eb671c741c102e7099ffc848cfb688389b.jpg)
 
 Jose had to start the second game with a mulligan. He got a reasonable draw from the six cards, playing a [Mogg Fanatic](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic), and then giving it a [Reckless Charge](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge) to attack for four. This was followed up by an [Ice](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice) to slow Anton down, and a [Jackal Pup](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup), while the Swede still had nothing on the table.
 

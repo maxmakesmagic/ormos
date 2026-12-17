@@ -90,7 +90,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a872.jpg)
+![](https://i.ormos.uk/3d/b6/3db6043aa756190e40581a9fe7046c4c66a7050570c19c4fa9820d564136572d.jpg)
 
 Wiegersma kept a hand with Islands only on strength of Obsessive Search, but it was not until turn four that he drew a Forest. Ruel got a turn two Minotaur Explorer into play and got to attack with it once, before Wiegersma cast a Dreamwinder. Ruel, who was stuck on two lands while holding some very impressive cards, cast Hypochondria, which allowed his Minotaur Explorer to sneak damage past the Dreamwinder.
 

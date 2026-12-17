@@ -1955,13 +1955,13 @@ David isn't in attendance this weekend, but his contributions to the name of Tex
 
 The new face of competitive success on the Pro Tour for Texas, bad boy Hunter Burton was the sole hometown hero in the Top 8 of the last Pro Tour held in the Lone Star State: Pro Tour Austin. Ultimately he couldn't hold on to keep the title on home soil, but the entire Texan community was behind him throughout his Sunday performance.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/gpkc03/959.jpg"></div><div><i>Jeff Zandi</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/db/02/db023ff7fd1ece57b64bb76dffacc848fa7dedb8ad86371f3b170fceb52812db.jpg"></div><div><i>Jeff Zandi</i></div></td></tr></tbody></table>
 
 One of the Texas community's biggest supporters is long time **Magic** player Jeff Zandi. Jeff has been a part of the game almost since its beginning, and while he might not have a Pro Tour Top 8 on his resume (yet!), it's difficult to deny the important role he has played in the development of the Texas gaming community. After Wizards of the Coast introduced the Pro Tour in 1996, Jeff and a group of friends organized a team they named "The Texas Guildmages." The group's meetings have become legendary and include roll call that allows them to track their history and members (including the aforementioned David Williams). Jeff is battling at the Grand Prix this weekend, hoping to pick up a big individual performance.
 
   
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptla05/top8_moreno.jpg"></div><div><i>Billy Moreno</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/aa/48/aa48179c21c908094cd7bfd21b7a69534c66258ed27dd7bcf2354c887657d5b7.jpg"></div><div><i>Billy Moreno</i></div></td></tr></tbody></table>
 
   
 
@@ -1979,7 +1979,7 @@ A Grand Prix and Pro Tour veteran with a Top 8 at Grand Prix Toronto, Kyle Sanch
 
 A modern day Jeff Zandi of sorts, Justin Corbett contributes to the Texas **Magic** community by running the website Texas **Magic** Zone, a large public forum for players to network in the state. Considering how large Texas is (the biggest continental member of the Union!), that ability is a key part of the Texan community's success on the competitive stage. When Justin isn't busy helping everyone around him running his site, he can be found at the Pro Tour, or competing at other events like Grand Prixs and the StarCityGames.com Open Series.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/natus03/886.jpg"></div><div><i>Neil Reeves</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b4/6d/b46d8b5d82cefb149648563527de1cda2c5c94fc20a9bfe2d0dd7918592cb5eb.jpg"></div><div><i>Neil Reeves</i></div></td></tr></tbody></table>
 
 Last but most certainly not least is Neil Reeves. Yet another Texan with a Pro Tour Top 8 on his resume, Neil was at one point believed to be the best Limited player in the world (often splitting the title with Richard Hoaen). Before leaving the game to raise a family, Neil was a regular on the Pro Tour playing alongside Hall of Famer Bob Maher and David Williams, both friends. He also has the honor of having represented the United States as a member of the U.S. national team at the World Championships in 2005.
 

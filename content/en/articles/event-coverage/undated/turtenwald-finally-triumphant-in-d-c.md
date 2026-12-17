@@ -1681,7 +1681,7 @@ A pair of [Wasteland](https://web.archive.org/web/20210503154158/http://gatherer
 
 "That was unexpected," the Dredge player said as he used the artifact to help power up a [Cephalid Coliseum](https://web.archive.org/web/20210503154158/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Coliseum) sitting in play. Suddenly he was off and running.
 
-![Ichorid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ichorid)
+![Ichorid](https://i.ormos.uk/34/b9/34b9418b597e384cab8371b8c23a24971ed9e0d88876027f964426ba89775834.jpg)
 
 Unexpected, and possibly deadly, as [Narcomoeba](https://web.archive.org/web/20210503154158/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba) leapt into play and immediately back into the graveyard for a [Cabal Therapy](https://web.archive.org/web/20210503154158/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) and two Zombie tokens (courtesy of [Bridge from Below](https://web.archive.org/web/20210503154158/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bridge+from+Below)). McCluskie slumped in his chair a bit as the best he could muster was an [Abrupt Decay](https://web.archive.org/web/20210503154158/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) on a Zombie token.
 
@@ -1826,7 +1826,7 @@ And when Boettcher used [Show and Tell](https://web.archive.org/web/202105031541
 
 Boettcher, aware that wasn't good news for him, mouthed something I can't print. Suffice to say, he was less than thrilled.
 
-![Cephalid Coliseum](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Coliseum)
+![Cephalid Coliseum](https://i.ormos.uk/a8/de/a8deed9db4077fbec6fccf3fb7b347de3d82b776d1e72c5d9337edff899f0bb4.jpg)
 
 And the reason why was apparent right away, as Tunison gave him a difficult decision, playing [Cephalid Coliseum](https://web.archive.org/web/20210503154158/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Coliseum) and [Lion's Eye Diamond](https://web.archive.org/web/20210503154158/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond).
 

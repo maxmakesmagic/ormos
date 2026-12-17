@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r6_kuroda.jpg)*プロツアー神戸王者・黒田 正城*
+![](https://i.ormos.uk/d9/65/d96553296f150db757d4e68a4c9915c3eedf86167e7fa778512c743b38709c30.jpg)*プロツアー神戸王者・黒田 正城*
 
 ２勝２敗１分けからのフューチャーマッチはPT神戸優勝者で今年度行われたPT名古屋でもベスト８に入賞した強豪である「国内プロツアー向かうところ敵なし」**黒田 正城**（大阪）と今年度インビテーショナル参加者の**Sam Gomersall**（イングランド）の対決。
 
@@ -91,7 +91,7 @@ Samのデッキは《燎原の火/[Wildfire](https://web.archive.org/web/2005113
  ＋１《頭蓋の摘出/[Cranial Extraction](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction)》  
  ＋１《霊光の追跡者/[Ghost-Lit Stalker](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost-Lit+Stalker)》
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r6_gomersall.jpg)*Sam Gomersall*
+![](https://i.ormos.uk/97/66/9766fb739beea0c42de2dd90b6f57d6c2f3130dbc6b7b115456f26a6849d5e9d.jpg)*Sam Gomersall*
 
 ### Game 2
 
@@ -113,7 +113,7 @@ Samはライブラリーの上から《化膿/[Putrefy](https://web.archive.org/
 
 そんな黒田が《花の神》でチャンプブロックした次のターンに祈るように引いた一枚は《化膿/[Putrefy](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy)》だった。黒田が《化膿》をキャストすると、Samは嫌な顔。
 
-![Wildfire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wildfire)
+![Wildfire](https://i.ormos.uk/3b/66/3b66b0ace65f13b799af6b277178ffbbe3a4035cb53f5466e742313c5208b3a7.jpg)
 
 ２ターン後にSamが《悪夢の虚空/[Nightmare Void](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Void)》を発掘してキャストすると、スタックで黒田は《けちな贈り物/[Gifts Ungiven](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)》。《師範の占い独楽/[Sensei's Divining Top](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)》、《鬼の下僕、墨目/[Ink-Eyes, Servant of Oni](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni)》、《夜の星、黒瘴/[Kokusho, the Evening Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho%2C+the+Evening+Star)》、《御霊の復讐/[Goryo's Vengeance](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance)》の４枚から前の２枚を渡され、《悪夢の虚空》で《鬼の下僕、墨目》を捨てられ、結局黒田の手札に残ったのは《師範の占い独楽》のみ。
 

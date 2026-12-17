@@ -87,7 +87,7 @@ So, clearly, that left Boggemes to resolve an Elspeth of his own. Because mirror
 
 With both players committed to tapping out on their own turns in order to resolve crucial spells, each player started throwing haymakers back and forth. [Sphinx's Revelation](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) begat another which begat an [Ætherling](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) on Boggemes side of the board. Far from an uneasy detente with untapped mana and itchy trigger fingers, these two were quickly headed toward a nuclear apocalypse.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/f_nelson.jpg)  
+![](https://i.ormos.uk/64/6b/646b995eba0027410e02924257c96e9bbbd2babe872a222c4443db5243c931b4.jpg)  
 *Brad Nelson sat just inches from yet another Grand Prix trophy in Standard. His mastery of the format is never in doubt, but his ability to grab the Cincinnati championship hung precipitously in the air throughout the course of the finals.* 
 
  
@@ -104,7 +104,7 @@ What he had was a second Elsepth, enabling him to emblem-up ahead of schedule. N
 
 "I need one too," Nelson said, motioning to an Elspeth emblem. Quietly, the judge restocked a third emblem token. Just in case.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/elspeth.jpg)  
+![](https://i.ormos.uk/21/41/2141516231144240e8a2abb5f95ca9481d727163c1a1d499bbab35965a7518bd.jpg)  
 *Because this happens all the time.* 
 
  
@@ -119,7 +119,7 @@ The second game settled more into the draw-go fashion we all come to expect in t
 
 It was Boggemes who fired the first shot once the pair had settled in, with a [Sphinx's Revelation](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for two. That netted him a [Thoughtseize](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and a second Revelation, and set off a counter war over the [Thoughtseize](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/f_boggemes.jpg)  
+![](https://i.ormos.uk/1d/39/1d392ddef4573c54161d9cc86d1c5edeeae711d3eb00a7db808fa6d261fde4c3.jpg)  
 *It took a long time to get here, but with another trophy in sight, Kyle Boggemes finally claimed a title all his own.* 
 
  

@@ -554,7 +554,7 @@ To ease our sorrows, we went out to dinner that night to a nice - albeit slow - 
 
 My illness, however, decided that was not the correct plan, and kept me up most of the night with coughing fits. What little sleep I managed to get ended at around 6 AM, when I found myself entirely unable to stay in bed anymore, so I got up and got on Ben's laptop. I spent much of the morning chatting with friends from home, who encouraged me and wished me good luck despite my uninspiring start. It's always nice to have people who believe in you, especially when you're having trouble believing in yourself. Thanks, everyone. You know who you are.
 
-![](http://wizards.com/sideboard/images/worlds02/a588.jpg)
+![](https://i.ormos.uk/08/e1/08e17f7d2a769e4fa1874c43fe534cfffbf5c2dc6282c6accaefabe5fadc8fd0.jpg)
 
 I go out to a nearby café for breakfast with Ken Krouner, Peter Szigeti, Alex Borteh, Brian Hegstad, the Maryland crew of Huey, Brock, and Linde along with the ever-present Tammy Ehrhart, and the ever-late Dan Clegg, who walks in to jokes about his "bum jacket". This jacket looks like something one might find at the local homeless shelter, and combined with Dan's usual disheveled appearance created quite the amusing sight. While we were eating, I made a comment to Ken Krouner - who usually practices veganism - about how his toast was slathered in butter, to which he replied "Yeah, and this is an egg sandwich". Ken explained that keeping vegan while traveling is quite difficult, and that he had given up after the first day of Worlds. Apparently animal products grant Ken superpowers, because after he started scarfing them down on Day 2, his performance sure seemed to improve.
 
@@ -634,7 +634,7 @@ And ship he did. A first pick Cabal Torturer found company in the form of a Carr
 
 ### Round 10 - Peter Szigeti
 
-![](http://wizards.com/sideboard/images/worlds02/a818.jpg)
+![](https://i.ormos.uk/e8/8b/e88bd7c60dfe45e9af8e40b2e71b5a575f47349cb00c32d7f84e527eac788be7.jpg)
 
 This was a Feature Match, covered on the *Sideboard*[here](/en/events/2002/worlds02/round-10-peter-szigeti-vs-brian-kibler). Game one was rather frustrating, as despite Peter's miserable start I could not capitalize due to drawing something like eleven lands. He actually might have won the game if he'd cast his Arcane Teachings on his Balthor rather than Gravegouger, since I couldn't have sacrificed my Pilgrim of Virtue to keep my Torturer alive for another turn in order to kill him, and I really didn't have any way to deal with the pinger beyond killing him that turn. Game two and three didn't have any especially interesting moments worth mentioning that the coverage doesn't illustrate, so I'll use this space to talk about PTR for a bit instead. 
 

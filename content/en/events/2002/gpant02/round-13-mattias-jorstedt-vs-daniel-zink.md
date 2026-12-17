@@ -53,7 +53,7 @@ archive_source:
   sha256: 871b52f2eb858cc7e334e99829a8cccfc0e21ea6d7eda60dfc447305f9661332
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a890.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mattias Jorstedt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/26/b6/26b6a4fdcf2c364b2b4e46e941e66e6425abf129027840640af2193c41ef5820.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mattias Jorstedt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Daniel Zink and Mathias Jorstedt have played each other twice already this tournament. Zink won both matches and is the only person to have beaten Jorstedt over the weekend. Now they are playing for a place in the top 8. Could the German Champion deny the Swede for a third time?
 
@@ -77,7 +77,7 @@ Zink had a much better start in game 2 with successive Squirrels in the first tw
 
 Burn just kept coming from Jorstedt's deck as Zink's little critters continually got crispy fried and all the while the Swede was hitting away with a Mad Dog. A Dreamwinder was on hand in case anything nasty came Jorstedt's way.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a889.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Daniel Zink</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3f/d9/3fd952faf054e335b54702b5cd720a4db0f19d473087ce9ddb78c7b6704f3820.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Daniel Zink</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Zink did fight back by summoning a Frenetic Ogre and slinging it in with Reckless Charge. Jorstedt could afford to take the five damage and then used a Violent Eruption to fish the Sylvan Might out of Zink's graveyard. The Ogre only won a temporary reprieve as a Fiery Temper send it the graveyard in flames.
 

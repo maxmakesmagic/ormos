@@ -193,9 +193,9 @@ Until next week,
 
 [@Marshall\_LR](https://twitter.com/Marshall_LR)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20140129000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140129000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
@@ -204,7 +204,7 @@ Until next week,
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Marshall Sutcliffe](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_marshallsutcliffe.jpg)**Marshall Sutcliffe**  
+![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg)**Marshall Sutcliffe**  
 [@Marshall\_LR](https://twitter.com/marshall_lr)  
 [Email Marshall](https://web.archive.org/web/20140129000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Marshall%20Sutcliffeamp;headline=%5BTo%20New%20Beginnings%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20140129000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Marshall%20Sutcliffe)  
 [Limited Information Archive](https://web.archive.org/web/20140129000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=Limited%20Informationamp;description=Limited%20Information)  

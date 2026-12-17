@@ -44,7 +44,7 @@ archive_source:
   sha256: e6ea6fba14803dae3a6ef0f8310a05a07b91e363269f1227db1376e82929078c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/556.jpg)*Eugene Harvey vs. Olivier Ruel*
+![](https://i.ormos.uk/62/4b/624be979ee329c05a6f706863a5b7b86d4d3510a6f463632e8aa1d8b75d02793.jpg)*Eugene Harvey vs. Olivier Ruel*
 
 "You know, a lot of people are picking France to win. Does that intimidate you?"
 
@@ -52,7 +52,7 @@ Eugene Harvey had to smile at this half-joke from the ever-charismatic Olivier R
 
 Ruel mulliganed, but had won the flip and given Harvey the lead-off position. Harvey made good use of it, using Lay of the Land to fix his mana and summoning a Thornscape Familiar. Ruel was not idle. He dropped Ana Disciple and Crimson Acolyte. But when Harvey played out Lashknife Barrier and Thornscape Apprentice Ruel was visibly shaken.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/557.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/ef/4f/ef4f051f9ca0211dcfc826923d1937b53e459e8ed497bee70b689753559fa6cd.jpg)*Olivier Ruel*
 
 He had no play on his third and fourth turns. Harvey had meanwhile brought out a Coalition Honor Guard and thumped him good. Rith's Attendant joined his amateur mob. Ruel used Terminal Moraine to fetch a swamp and bring his Disciple online. He added a Thornscape Familiar to the mix and the beats slowed. Still, after the Attendant clobbered again, he was at nine.
 
@@ -60,7 +60,7 @@ He played a mountain and tapped out for Darigaaz, the Igniter. Harvey was unconc
 
 Harvey led again, and played a first-turn Thornscape Familiar. Ruel matched him with Necra Disciple, and then turned the tapper off with Standard Bearer. While Harvey collected colors of mana, Ruel dropped Pincer Spider and started swinging. Harvey resigned himself to playing Agonizing Demise on the Flagbearer. This freed up his Scorching Lava for Ruel's next play of Glimmering Angel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/558.jpg)*Eugene Harvey*
+![](https://i.ormos.uk/72/7e/727e45ae8d3e1a44f3622725d43778c08b1f8e0f168328e6b137d82cf7952e49.jpg)*Eugene Harvey*
 
 Ruel spilled guys on the board, adding Quirion Explorer and Thornscape Familiar. Harvey shut them down with Penumbra Kavu. He also cast Rith's Attendant, grabbing the ball and running downfield. For two turns he crashed Ruel's party. Ruel took the damage, forgetting to use his Necra Disciple to save himself some pain. He did manage to dispatch the golem with Gaea's Might.
 

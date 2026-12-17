@@ -61,7 +61,7 @@ archive_source:
   sha256: 6850ddbeaac361594640458c78989a8fda9421b9d9aba7d3390919d5fd3d62a8
 render_recovery: []
 ---
-![Platinum Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Angel)
+![Platinum Angel](https://i.ormos.uk/4a/1e/4a1efd6f21907eadf3489f18f913d178589f1a7107f8b5f0676546f36c546405.jpg)
 
 **[Platinum Angel](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel)** – ***Magic** 2010* mythic rare. In the Gatherer comments for [Platinum Angel](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel), Studoku thinks outside the box: "Giving it indestructability is not bad, but a bit dull. Personally, I like the idea of putting two in play and using [Master Transmuter](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter) to bounce and return them if they're in danger. "
 
@@ -73,7 +73,7 @@ Got a comment on [Platinum Angel](https://web.archive.org/web/20090701000000/htt
 
 Got a comment on [Doom Blade](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)? Head to Gatherer and [start commenting](https://web.archive.org/web/20090701000000/http://gatherer.wizards.com/Pages/Card/Discussion.aspx?multiverseid=190535)!
 
-![Terramorphic Expanse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
+![Terramorphic Expanse](https://i.ormos.uk/0b/57/0b57301b6f917ace9b39c054a7e00b182e1157ae93b3130281f0e3e5d15c6b53.jpg)
 
 **[Terramorphic Expanse](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse)** – ***Magic** 2010* common In the Gatherer comments for [Terramorphic Expanse](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse), Ace Rimmer has a plan: "Great card especially with the M10 duals. crack this to make sure the dual in your hand comes in untapped, and thins your deck. very nice."
 
@@ -103,7 +103,7 @@ Got a comment on [Deathmark](https://web.archive.org/web/20090701000000/https://
 
 **[Chaos Confetti](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Confetti)** – *Unglued* common. Have you ever noticed that the bottom of [Chaos Confetti](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Confetti)'s text box is full of bits of paper torn by the giant hands in the art?
 
-![Shivan Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Dragon)
+![Shivan Dragon](https://i.ormos.uk/79/b4/79b4b2a0e690df9ff151d48ea8237d8c4d9b7d1b119eb4e6f8850d04165d87f6.jpg)
 
 **[Shivan Dragon](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon)** – *Limited Edition Alpha* rare. When [Shivan Dragon](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) first appeared in Alpha, there was no context for the word "Shivan". It wasn't until *Urza's Saga* that "Shiv" appeared appeared on its own, clearly referring to a specific mountain range.
 
@@ -111,7 +111,7 @@ Got a comment on [Deathmark](https://web.archive.org/web/20090701000000/https://
 
 **[Silhouette](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhouette)** – *Legends* common. [Silhouette](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhouette) was illustrated by Kaja Foglio, who, at [sixty cards illustrated](https://web.archive.org/web/20090701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kaja+Foglio%22%5d) is slightly ahead of her husband Phil Foglio, who's done only [forty-seven](https://web.archive.org/web/20090701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Phil+Foglio%22%5d). Even if you include the nine [Claymore J. Flapdoodle](https://web.archive.org/web/20090701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Flapdoodle%22%5d) cards, Kaja's still in the lead!
 
-![Crash of Rhinos](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crash+of+Rhinos)
+![Crash of Rhinos](https://i.ormos.uk/00/f7/00f74a57878b88370286b0c770969fc87f29957e56c6c9ceabccbbefd0b559e6.jpg)
 
 **[Crash of Rhinos](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crash+of+Rhinos)** – *Mirage* common. [Crash of Rhinos](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crash+of+Rhinos) was, believe it or not, a key part of a competitive deck called "Strands of Rhinos", which used the Gerrard [Vanguard](https://web.archive.org/web/20090701000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg_tcg_vanguard_productinfo) card (Draw 2 cards a turn, but with a maximum hand size of 4) and [Strands of Night](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strands+of+Night) for early Rhino-bashing.
 
@@ -143,11 +143,11 @@ Got a comment on [Deathmark](https://web.archive.org/web/20090701000000/https://
 
 **[Lithatog](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lithatog)** – *Odyssey* uncommon. The original art for [Lithatog](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lithatog) was deemed "not cartoony enough" (something we very rarely say) and had to be assigned to a different creature. While the new art is clearly an atog, you can see what happened to the original on [Chainflinger](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger) (which was originally a dwarf).
 
-![Helium Squirter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helium+Squirter)
+![Helium Squirter](https://i.ormos.uk/cc/e5/cce56f4b473c62cbb808ba33e9c508bb89fb00f8f13f326cafa3a61ed22370d0.jpg)
 
 **[Helium Squirter](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helium+Squirter)** – *Dissension* common. The way that the [Helium Squirter](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helium+Squirter) grants flying is simplicity itself: it spits cytoplast slugs full of helium onto its targets. The residents of Ravnica have very sensibly harnessed the squirters instead of allowing them to roam the rooftops, splattering passersby with cytoplast.
 
-![Vigean Hydropon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vigean+Hydropon)
+![Vigean Hydropon](https://i.ormos.uk/be/34/be34c75cdc429bb8adf059574f688e6083208e4623c5a7638e13d4a934b35d91.jpg)
 
 **[Vigean Hydropon](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigean+Hydropon)** – *Dissension* common. [Vigean Hydropon](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigean+Hydropon) is the only creature in **Magic** that can't attack but doesn't have defender (unless you count creatures like [Magus of the Moat](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Moat)). This is because "Vigean Hydropon can't attack or block" just looked more sensible than having a defender that couldn't block.
 

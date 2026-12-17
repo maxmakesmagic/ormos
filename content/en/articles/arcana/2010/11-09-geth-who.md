@@ -173,7 +173,7 @@ Here are the pre-*Scars of Mirrodin* flavor text references to Geth.
 
 ### *Fifth Dawn*
 
- ![Devour in Shadow](http://www.wizards.com/global/images/magic/general/Devour_in_Shadow.jpg) 
+ ![Devour in Shadow](https://i.ormos.uk/db/24/db2465fae752ac5dc9656152b01721891b1325091f76f9494ca8804ca2020728.jpg) 
 
   
 

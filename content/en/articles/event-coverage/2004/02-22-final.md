@@ -44,7 +44,7 @@ archive_source:
   sha256: 2ec3524e4b546e63f5e3f19bbc4aae3375165bacc7df8eb4d10b2a2aa2b7a913
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/fin1_1.jpg)
+![](https://i.ormos.uk/78/76/78760a3ca65897c1b12e1a1eb859f949059e372c437639af658a296878479eec.jpg)
 
 This is it. The big game. The end of the biggest Grand Prix in the history of the Pro Tour Circuit. Bernardo hardly had time to breath after a grueling long semifinal while Kai has been resting for quite a while after demolishing a very unlucky Raphael Levy in the semifinals in another chapter of the "Levy Losing Streak" (Raphael has lost something like the last NINE matches against Kai Budde).
 
@@ -66,7 +66,7 @@ Bernardo: "We knew it was coming, right?"
 
 Kai sent his whole crew in trying to deal as much damage as possible before the Stone blew his team away. He got Cabral down to four. Cabral played the Stone.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/fin1_3.jpg)
+![](https://i.ormos.uk/08/b5/08b5ecff4af537ed9024b045abe5441d4a2f409c1354000afa9aa9d5d4c8bf44.jpg)
 
 Kai: "Come on, Stifle!"
 

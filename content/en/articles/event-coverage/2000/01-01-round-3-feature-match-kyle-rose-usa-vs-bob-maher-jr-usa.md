@@ -44,7 +44,7 @@ archive_source:
   sha256: 862c64b3b7a4d85fbab144b59b0e1807d0da1bf8d0774c24e4c91f841d1133d8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/779.jpg)
+![](https://i.ormos.uk/36/3f/363f50667470c7c7e3979b5a9053fba813bbd0bf096143e6feb93ac808e96a5f.jpg)
 
 Kyle Rose summed up his deck, his chances in the match, and his overall play style in one sentence: "If I'm not in the red zone, then I'm losing." 'The red zone' refers to the new camera-friendly playmates that are being used in the feature match area and on ESPN2. The middle of the mat is colored red and that's where creature combat takes place, with players physically moving their creatures into the red zone when they want to attack or block. His quarter-final opponent in the Masters Series was Bob Maher, who advanced to the quarters of the last masters - in New York in September - and won the Pro Tour the last time we were all here in Chicago.
 

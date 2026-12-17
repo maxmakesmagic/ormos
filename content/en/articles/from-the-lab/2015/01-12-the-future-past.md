@@ -81,7 +81,7 @@ The downside to [Reset](https://web.archive.org/web/20150112000000/https://gathe
 
 To search for the requisite pieces, I'll turn to some old combo staples. [Mystical Tutor](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor) can grab [Reset](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reset) out of your library, while [Worldly Tutor](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Tutor) searches for Soulfire Grand Master. Now, there's still one thing missing. The deck needs a way to get to seven lands. Given that we're in blue, a control shell is one option, but it's been a while since I've built a hardcore ramp deck, so I'm going to go that direction instead.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Tutor)](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor)
+[![](https://i.ormos.uk/8d/74/8d7491fc2b2774b10422c0af22092f1699a00f4b32d1f33838d8ba7f266e5b3a.jpg)](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=3424)](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=3424)
 
@@ -168,7 +168,7 @@ Manifest cards appear to some degree in every color, so I'll start with the othe
 
 [Brainstorm](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) is another great option, allowing you to put back a Dreadnought you've already drawn. I've also included [Sylvan Library](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library), which makes sure any Dreadnought you would draw before you're ready stays right on top of your library.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Dreadnought)](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)
+[![](https://i.ormos.uk/70/9d/709ddd69808c34a9e8b7c866f9f560c1504c92505c2c9c8f0b1b17b174129533.jpg)](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)
 
 Since these cards put the deck in blue and green, I'll stick to those colors for the manifest cards. Wildcall is the easiest, allowing you to manifest for just two mana if you don't care about getting extra +1/+1 counters. After that, Jeskai Infiltrator seems like the best option. It only costs three mana to cast, and doesn't require any mana at all when you're ready to manifest. Ethereal Ambush is more expensive but, since it's an instant, you can set up a [Worldly Tutor](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Tutor) or two at the end of your opponent's turn and cast it during your upkeep to get your Dreadnoughts.
 
@@ -235,7 +235,7 @@ The plan is simple. Cast [Urza's Incubator](https://web.archive.org/web/20150112
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Incubator)](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Incubator)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Altar)](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Altar)
+[![](https://i.ormos.uk/38/b1/38b16cb15d4636a8f7258301a82877ae49c3da9b5c6d941f9375385f1439d736.jpg)](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Altar)
 
   ![](http://media.wizards.com/2014/ujehvsbfrf153/en_3e6c3lwq0e.png)
 
@@ -247,7 +247,7 @@ Now it occurred to me that [Urza's Incubator](https://web.archive.org/web/201501
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Perplex)](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perplex)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drift+of+Phantasms)](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drift+of+Phantasms)
+[![](https://i.ormos.uk/9f/27/9f277720658aff31051f6926a0425aa35daae84c915e18e152f895da7c9e6505.jpg)](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drift+of+Phantasms)
 
 Now this combo doesn't work unless you have a black or green permanent on the battlefield. [Blood Artist](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) can fulfill that requirement, but it can't be found with the transmute cards. To fix that problem, I added in [Oubliette](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oubliette), an oft-forgotten predecessor to cards like [Oblivion Ring](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring), [Journey to Nowhere](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+to+Nowhere), and [Banishing Light](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light). It's a black permanent, it costs three mana, and it lets you get rid of one of your opponent's creatures. Seems like the perfect card for the job.
 

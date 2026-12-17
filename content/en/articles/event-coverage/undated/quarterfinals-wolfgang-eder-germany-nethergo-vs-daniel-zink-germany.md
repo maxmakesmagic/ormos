@@ -38,7 +38,7 @@ archive_source:
   sha256: 5dd80dfdb22b950a9a07ac6ce65524e3bf2933bb22d2f73255b230a2dff64ef3
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/EURO01/778.jpg)*Daniel Zink vs. Wolfgang Eder*
+![](https://i.ormos.uk/94/5d/945d26af94389565522126ef062ea10f9d44fbca3e9c5d007e0d2125e4e15218.jpg)*Daniel Zink vs. Wolfgang Eder*
 
 The last time these two crossed paths, sixteen year-old Daniel was on course to become the 2001 German National Champion. The match-up, according to most of the top players present, is very tilted towards Wolfgang Eder. The four Tsabo's Decrees, four Juntu Stakes and the four Spite/Malice seem just way too much for Zink to handle.
 

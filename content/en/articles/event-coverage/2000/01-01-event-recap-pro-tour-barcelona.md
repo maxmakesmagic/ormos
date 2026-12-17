@@ -44,7 +44,7 @@ archive_source:
   sha256: 8a4859967a1413dc559a0c6d7a6af3d69fb0bd7e953b5dc08c8ec3b947060073
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/442.jpg)*Masters Champion and the Top 4 of the Pro Tour*
+![](https://i.ormos.uk/a8/c2/a8c23aad842a5c669444d5e3d4cadaed6e9ee0466bd2d9f6147d823049b7988f.jpg)*Masters Champion and the Top 4 of the Pro Tour*
 
 The professionals agree: Invasion Block is one of the most balanced Limited formats of all time. They descended on Barcelona to back up the talk of their game with cold, hard facts. Some had their bubbles burst; some demonstrated their talent, and all of it in pursuit of the title.
 
@@ -60,7 +60,7 @@ The finals saw Budde avoid the dangers of Comer's giant men (he had Verdeloth, M
 
 There was plenty of action at the opposite end of the spectrum. Matt Vienneau's Invasion Block Limited hot streak came to an abrupt halt this weekend. Despite bumbling his way to two Grand Prix titles, he was still a heavy favorite to do well at Barcelona. He failed to live up to the hype, exiting Day 1 with only three match wins. He apologizes to those who chose him for the Fantasy Pro Tour.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/671.jpg)
+![](https://i.ormos.uk/1b/61/1b617130cac2da7d2b92b286d2ed8edaa080103eef6db03595e121ed57cbcd03.jpg)
 
 Nor was he the only upset finish. Sideboard Online Limited specialist Gary Wise made Day 2, but got blown out of the water, finishing one-hundred-forty-eighth. Neither Zvi Mowshowitz nor Tsuyoshi Fujita, the finalists of Pro Tour Tokyo, made Day 2.
 

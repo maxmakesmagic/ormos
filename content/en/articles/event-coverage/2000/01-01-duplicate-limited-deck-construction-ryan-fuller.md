@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Early Nguyen* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/895.jpg)
+![](https://i.ormos.uk/f6/44/f644339701c29c452e0c8f1a73fb5e1767e7e2e82c6a1a1e32cd8a35450f4c40.jpg)
 
 Being Ryan's first Invitational and everyone's first Duplicate Limited, the format had everyone excited and in a buzz. All the cards are printed proxies so it took more time than usual to get reacquainted with the cards. In addition cards have modified casting cost. Three of the cards Ryan noted were: 
 

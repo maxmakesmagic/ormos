@@ -92,7 +92,7 @@ render_recovery:
 ---
 As the players reassemble for the second round of *Coldsnap* draft play, Ian Pirouet is the last undefeated player, sitting on six wins and a Round 1 unintentional draw. Jon Hopkins is on six wins, looking to break that streak.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ennat06/hopkins2.jpg"></div><div><i>Jon Hopkins adds it up.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/5a/d9/5ad9735f92cec6f0f046caa923ba440b6849374543f792ae9093cbe07d3a98cf.jpg"></div><div><i>Jon Hopkins adds it up.</i></div></td></tr></tbody></table>
 
 Ian won the die roll, and chose to play. He laid an Island, Jon replying with a Swamp and Rimebound Dead. Another Island saw an attack for 1 from the Dead, Jon curving up nicely with a Stromgald Crusader. Unfortunately, it turned out that Ians's lack of creatures was entirely deliberate, as he dropped Martyr of Ashes, sacrificing it and revealing a Thermopod to take out the Dead and Crusader while he still could.
 
@@ -114,7 +114,7 @@ Jon paid upkeep on the Phantasm again, dropping land number 6, attacking to take
 
 Ian chose to play, and both players kept their opening 7, with Jon keeping a hand of 2 Swamps, Scrying Sheets, a Snow Covered Mountain, Chill to the Bone, Zombie Musher and Mountain.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ennat06/pirouet.jpg"></div><div><i>Could Ian Pirouet remain undefeated?</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/55/d1/55d17a2c97ccaf40b441aae48b9633cc49cb3a7b0fd19869a8b11d566314ad7e.jpg"></div><div><i>Could Ian Pirouet remain undefeated?</i></div></td></tr></tbody></table>
 
 Both players laid land for the first two turns, a pair of Islands and a Thermal Flux cycled for the card draw for Ian, Swamp and Scrying Sheets for Jon. A third Island from Ian brought a Phyrexian Ironfoot with no snow mana, while Jon had the Snow Mountain and no play. The Ironfoot held back, and was joined by a Frost Raptor, although not a fourth land. Scrying Sheets was activated at the end of Jon's turn, but the Swamp on top of his library had to wait for his draw step. The Swamp hit the board, powering out the currently blockable Zombie Musher. Ian still hadn't found a fourth land, and passed the turn back, a fifth land and second Zombie Musher filling up the other side of the board.
 

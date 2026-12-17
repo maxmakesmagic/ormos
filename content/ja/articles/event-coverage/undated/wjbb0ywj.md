@@ -631,7 +631,7 @@ render_recovery:
 
 うーん・・・、何も変わって無いですねー。しいて言えばサイドボードがほんのちょっと変わったかなぁってぐらいで後はどこから見てもOBCにしか見えない。まぁ今回はオンスロートのカードを一番使った人が予選を抜けれるってルールじゃないので、まっいいでしょ。ただこれだけ何も変わってないと書くこともほとんど無いですねぇ。カードに関しては何も書くことは無いですが１つだけプレイイングに関して補足を。
 
-<figure class="card-frame"><img alt="wild mongrel" src="http://www.wizards.com/global/images/magicjp/general/wild_mongrel.jpg"></figure>
+<figure class="card-frame"><img alt="wild mongrel" src="https://i.ormos.uk/80/81/8081557898e706d1e6803499840a4d8a3177a50196caada3c1817f0a777d08ca.jpg"></figure>
 
 いつもこのデッキを使ってる人を見て自分と違うなぁって思うのが共鳴者の使い方がちょっとみんな適当すぎかな？ってところで、例えば 2 ターン目に《野生の雑種犬/Wild Mongrel》を出して、次のターンアタックが通ったらすぐ《尊大なワーム/Arrogant Wurm》や《不可思議/Wonder》をマッドネスしたりディスカードしたりする人をよく見かけますが、これは手札や場によってはすごく間違っていることがあります。
 

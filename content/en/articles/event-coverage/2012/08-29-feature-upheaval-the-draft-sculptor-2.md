@@ -57,7 +57,7 @@ But there's one two things they can all agree on: [Upheaval](https://web.archive
 
 Let's tackle [Upheaval](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) first. 
 
-![Upheaval](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upheaval)
+![Upheaval](https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg)
 
  *[Upheaval](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)'s idea of a fun party is inviting all of its friends to its house, then telling everyone they have to leave. Well, except for [Psychatog](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog).* 
 
@@ -83,7 +83,7 @@ What two players were fortunate enough to open, in their first pack, nonetheless
 
 Just ask Jon Finkel, who, as anyone who was watching round 1 can attest, was positively trounced by Shouta Yasooka's copy of the planeswalker. And don't get us started on how filthy Jace plus [Forbid](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbid) was. 
 
-![Jace, the Mind Sculptor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+the+Mind+Sculptor)![Forbid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forbid)
+![Jace, the Mind Sculptor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+the+Mind+Sculptor)![Forbid](https://i.ormos.uk/b9/a8/b9a87e7ca985f8cf82684717b0e136cac69f0b89b08fc62364fe69486c36bf96.jpg)
 
  *Good Game.* 
 

@@ -437,7 +437,7 @@ render_recovery:
   - Thoughts of Ruin
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/Fin_both.jpg">&#10;      <i>決勝戦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/9f/96/9f962ff9818f6630aa3855b51b0b5a5a4ccece3e02a254f813618798c3b239fc.jpg">&#10;      <i>決勝戦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 天才とは、**森 勝洋**のための言葉である。
 
@@ -469,7 +469,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/Fin_mori.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/71/af/71af78c82c4eab1513b4ceb759a58d96ef41b630c0c096bc0c3fd380ee49a75f.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ゲーム開始の時点で、山本の手札はすでに4枚。トリプルマリガンからのスタートである。
 
@@ -522,7 +522,7 @@ render_recovery:
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/Fin_Yamamoto.jpg">&#10;      <i>山本 昇平</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/6a/70/6a70a080f6c40885d686907763cb2704f6722ee202b555bec76fdbc71b7fc063.jpg">&#10;      <i>山本 昇平</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 このマッチではじめてお互いにマリガンのないゲームのスタート。
 

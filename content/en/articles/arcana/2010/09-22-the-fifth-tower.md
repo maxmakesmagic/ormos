@@ -76,7 +76,7 @@ Okay, assuming that you've come back and you're still interested in a little *Sc
 
 ### Tower of Murmurs
 
-![Tower of Murmurs](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tower+of+Murmurs)
+![Tower of Murmurs](https://i.ormos.uk/7a/98/7a98f7b5433f7b3a09b37e1c186e10f18ffdcc517c7d5645d65efdfb25326eb1.jpg)
 
   
 ![](https://i.ormos.uk/1e/c6/1ec600f08d9dd52c3dcfa5ad8e27b4dddcedfb1404cc15640c2de4c5f5639b61.jpg)

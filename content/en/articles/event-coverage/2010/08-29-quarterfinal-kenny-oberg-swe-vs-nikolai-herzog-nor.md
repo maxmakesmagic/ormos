@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Two of the veterans of the game, and two of the most successful Scandinavian players of all time, this Quarter Final threw together two players who would be popular champions - Oberg in particular being welcomed to the feature match are by the sort of female screams usually saved for rock stars. There was little doubt that the Swede was the hot ticket for the title as far this feature match crowd was concerned.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/qf1oberg.jpg"></div>&#10;&#10;			<div><i>Blink and you miss it - Kenny Oberg raced to a 1-0 lead</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/79/2c/792cbc828ff4db4a33b01ba51d722bb6fdb5fd335a46bbae95cb9f62132c79d4.jpg"></div>&#10;&#10;			<div><i>Blink and you miss it - Kenny Oberg raced to a 1-0 lead</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Once inside the ropes, the talk between these two seasoned pros turned inevitably towards the coming Pro Tour.
 
@@ -64,7 +64,7 @@ To an audible groan from the crowd Oberg had to begin the match with a mulligan,
 
 **Kenny Oberg (SWE) 1 - 0 Nikolai Herzog (NOR)** 
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/qf1herzog.jpg"></div>&#10;&#10;			<div><i>After a strong showing in the swiss, Nikolai Herzog found his swift defeat hard to swallow.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/52/34/523412b6c8830d174db0e848a3fd8d44ae646399454b87a7813889d73c232961.jpg"></div>&#10;&#10;			<div><i>After a strong showing in the swiss, Nikolai Herzog found his swift defeat hard to swallow.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Before the second game Oberg called for some extra basic land, indicating that he was making some changes to his deck in sideboarding. Sure enough he began the second game with a [Swamp](https://web.archive.org/web/20100829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), although a [Forest](https://web.archive.org/web/20100829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and [Mountain](https://web.archive.org/web/20100829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) suggested he hadn't entirely changed tack. But things had gone from bad to worse for Nikalai Herzog. He was stuck with just three [Forest](https://web.archive.org/web/20100829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s while Oberg played out a pair of [Cudgel Troll](https://web.archive.org/web/20100829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cudgel+Troll)s and a Spectral Wolf.
 

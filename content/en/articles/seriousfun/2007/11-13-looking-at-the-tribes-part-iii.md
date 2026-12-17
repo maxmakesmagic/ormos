@@ -367,7 +367,7 @@ Too bad. I love it in duels.
 
  
 
-![Wort, Boggart Auntie](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wort%2C+Boggart+Auntie)
+![Wort, Boggart Auntie](https://i.ormos.uk/79/77/7977ccf4d5aa8066ffa345d96c9a14bd6ad5e4aff237b579904a1a1508b127cb.jpg)
 
 Let's be honest and say that the Goblins of old have always had problems in multiplayer. The speed and brutality of Goblins could always kill at least one player, but it often was running dangerously low on gas by the time it eradicated player number two. Barring some other infighting where the Goblin deck could pick off the lowest life totals, Goblins didn't fare well in a large-table environment.
 
@@ -415,7 +415,7 @@ This is the litany of Goblins. Hear me growl.
 
  
 
-![Goblin Sharpshooter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
+![Goblin Sharpshooter](https://i.ormos.uk/b2/6a/b26af3ba349483528fc8c3a3bd96adae62a00ee9100441d03eb0dd40c6c6d7b5.jpg)
 
 [Gempalm Incinerator](https://web.archive.org/web/20071113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Incinerator) destroys other creatures. [Goblin Sharpshooter](https://web.archive.org/web/20071113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter) is borderline broken in multiplayer if he gets active, destroying all 1/1s in a single sweep and doing 1 to the face any time anything dies. [Goblin Goon](https://web.archive.org/web/20071113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Goon) is good against control decks that only have a handful of finishing creatures, as is [Goblin Grenadiers](https://web.archive.org/web/20071113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenadiers). [Goblin Swine-Rider](https://web.archive.org/web/20071113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Swine-Rider) is just *awesome*.
 

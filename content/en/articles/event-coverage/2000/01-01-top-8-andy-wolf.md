@@ -44,7 +44,7 @@ archive_source:
   sha256: 65ddd6c2e581d3f17bdb3d7d85b51aa98da9f201f0d97420ce0b91304b61bf61
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a552.jpg)*Andy Wolf*
+![](https://i.ormos.uk/9f/3f/9f3f15d13621fc0bb4fb77e4fa93e748280c0b75aecbb072caf38ac411a12e9a.jpg)*Andy Wolf*
 
 It's unconfirmed, but the initial guess is that Andy Wolf may hold the record for the longest time between Pro Tour Top 8 appearances. Wolf's last - and only other - Sunday matches were played four years ago aboard the Queen Mary with cards like Sarcomancy and Spinal Graft.
 

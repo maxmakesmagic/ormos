@@ -44,7 +44,7 @@ archive_source:
   sha256: 6d3b074aa1709adb72538db5a793efd40a0b1a7268762d13c1994e5a3158bb05
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gporl04/fm13_1.jpg)
+![](https://i.ormos.uk/a0/fa/a0faad7f9015ecc8af7f3258c171421ef1853068fa25c6918ee3f948948d74d6.jpg)
 
 Just before this round, Herberholz walked up to me and said, "More Mantle Affinity decks in the feature matches, please. There are still three of us in contention for the top 8, you know." Well, when we saw the elimination match between these two player who were seemingly separated at birth, Mark got his wish.
 
@@ -58,7 +58,7 @@ While shuffling up, the two players discussed the merits of [Paradise Mantle](ht
 
 Game 2 started well for Herberholz, but Horvath's sideboard kicked into gear and [Viridian Shaman](https://web.archive.org/web/20040725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) plus Ozidize decimated Marc's board. To make matters worse, all Herberholz's deck was giving him was land, frustrating him, as he could see his chances at another GP top 8 slipping away. A few more swings from Horvath's team plus residual damage from every trade due to Horvath's [Disciple of the Vault](https://web.archive.org/web/20040725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault) resulted in a Horvath win, and Herberholz being eliminated from the top 8.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gporl04/fm13_2.jpg)
+![](https://i.ormos.uk/46/9f/469f21dbb9bba59e39aae71c56d836447fcc72713298b0489a80e638b66c3c68.jpg)
 
 Herberholz: "The Dragon plan in our sideboard is probably the best plan for the mirror, but if I had to change things, I'd probably get rid of the [Annul](https://web.archive.org/web/20040725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul)s and use two [Shatter](https://web.archive.org/web/20040725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)s instead."
 

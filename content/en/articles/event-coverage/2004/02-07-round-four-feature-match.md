@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Yo, drop a dime on me.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/r4fm1_1.jpg)
+![Yo, drop a dime on me.](https://i.ormos.uk/73/e0/73e0ed1d82b9d9cd5718523c4bd008c81575dcd8856528410b2d149a03b23e00.jpg)
 
 Round four is one of the most anticipated rounds every Grand Prix. It is the round where all of the name players have to wade in to the sea of players that have been going at it all morning and try and win three rounds to make Day Two.
 
@@ -107,7 +107,7 @@ Ben just smiled and attacked for seven with his Shrieker and War Wagon after pla
 
 Ben attacked PTR down to five and played a [Tel-Jilad Exile](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Exile). PTR equipped his [Frogmite](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite), replayed his Shrieker and passed the turn. Antonino came by and commented on the quality of PTR's cards, "[Crystal Shard](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard), that's not even like playing Magic." Ben sent his War Wagon into the red zone and PTR saved it with his Shard. Ben played a [Clockwork Vorrac](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Vorrac) and sent the turn back with one mana open for the [Crystal Shard](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard).
 
-![Even Ben's ultra-rare 3 card couldn't save him.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/r4fm1_2.jpg)
+![Even Ben's ultra-rare 3 card couldn't save him.](https://i.ormos.uk/f7/bb/f7bbd424e74d08a1c3a67a408e2b37a9f21b36ac2c5d023f4bdb361c9515a07d.jpg)
 
 Both competitors fell into silent mode as the game came down to very precise decisions by both players. PTR's position was fading despite the Shard and a trampling Vorrac could make things tough on him. He tapped out and played Spikeshot and [Frogmite](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) using his last bit of mana to equip the [Frogmite](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite). 
 

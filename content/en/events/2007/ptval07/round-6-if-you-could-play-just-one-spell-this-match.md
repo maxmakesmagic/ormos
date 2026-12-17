@@ -219,7 +219,7 @@ Two of the heavyweights of European **Magic** clash with each other here in Vale
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptval07/r6fm_Karsten_Zidek.jpg"><br><i>Frank Karsten keeps a smile on his face, but Arnost Zidek seems to have an awful lot of creatures in the red zone…</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/07/4f/074f0b50062b600a9c26fcf0347b3fbe2b8b27326c344d45be81db60afd2542d.jpg"><br><i>Frank Karsten keeps a smile on his face, but Arnost Zidek seems to have an awful lot of creatures in the red zone…</i></td></tr></tbody></table>
 
 Arnost spent a good long time mulling over has opening seven cards before choosing to mulligan away what he saw there. He liked what he saw there a bit more, but even so could only start the game with a basic Mountain and not much else. Over to Frank Karsten, and he led with a Sulfur Vent and passed the turn back to Zidek, who returned with a Barbarian Ring and Chrome Mox (removing a Mogg War Marshal) to bring in his Goblin Warchief, which instantly headed over to Frank for 2 damage.
 

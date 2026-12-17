@@ -88,7 +88,7 @@ render_recovery:
 ---
 ### An Eighth-Grade English Lesson
 
-![Vexing Arcanix](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vexing+Arcanix)
+![Vexing Arcanix](https://i.ormos.uk/d3/6b/d36b01e86f2a171e33e5b3f2edbcb35ad1f1e054f218d86f0316d1ff30d83641.jpg)
 
 Just what is an arcanix?
 

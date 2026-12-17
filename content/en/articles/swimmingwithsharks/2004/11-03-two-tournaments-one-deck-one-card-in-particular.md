@@ -435,7 +435,7 @@ The artifact lands are clunky on the colors. You can't really play more than fou
 
 That is not to say that the mana of a three- or even four-color Affinity deck is not a ponderous proposition. It is. You will see lots of hands with Great Furnace and Disciple of the Vault or Tree of Tales and Atog. But that is where Aether Vial comes in!
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptcol05/fin_1.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Pierre Canali, PT Columbus '04 Champion</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/b7/95/b795d75cf750dd4957a6b31d89f756aee08ca680d26ea117aae6a0977706b2be.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Pierre Canali, PT Columbus '04 Champion</td>&#10;    </tr>&#10;  </tbody></table>
 
 I watched Pierre Canali play all weekend. As soon as Pierre locked his spot in the Top 8, I called this rookie as the eventual champion. He led the Pro Tour on Day One and ran through the Top 8, sweeping his worst matchup 3-0 in the finals. Most critics credit Canali's innovations to the Affinity deck -- those same changes that make it look much like a [Dump Truck deck](/en/articles/event-coverage/2003/12-12-live-coverage-of-2003-grand-prix-anaheim) -- as the reasons he was able to do so well. It's hard enough to cast a regular colored spell, but Canali had cards like Meddling Mage supported by two lonely Ancient Dens. Do you think that he would have done so well without those Meddling Mages? Do you think they would have hit the table without Aether Vial?
 

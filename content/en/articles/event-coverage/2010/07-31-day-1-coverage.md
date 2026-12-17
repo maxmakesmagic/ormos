@@ -799,7 +799,7 @@ Dealers always have a unique take on a format since their livelihood literally d
 
 Especially in demand are those niche metagame cards that saw little or no play in Standard or Extended. At Columbus, Merfolk is driving a lot of the dealer sales today, as players stock up on tech both for and against the little blue fish.
 
-![Kira, Great Glass-Spinner](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kira%2C+Great+Glass-Spinner)
+![Kira, Great Glass-Spinner](https://i.ormos.uk/a1/3c/a13cf4b6b246f393acc3dec8f7584c3d6bbec2e119b4de28dceeb432c03324e3.jpg)
 
 [Kira, Great Glass-Spinner](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kira%2C+Great+Glass-Spinner) has begun to catch hold in Merfolk lists as a way to dodge removal and fly over blockers, and has sold particularly well. Merfolk is full of creatures that can look awfully small if their various lords bite the dust, so an extra way to protect those lords, and one that can be vialed in at the three spot, is a welcome addition.
 
@@ -807,13 +807,13 @@ And just to show how fast the metagame can move, players just as quickly snapped
 
 Other archetypes are getting some love as well. [Mother of Runes](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes) has started to reassert itself in decks looking to attack with disruptive white creatures, usually paired with green or blue. [Leyline of the Void](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) , despite its reprinting in M11, has also sold well as various graveyard strategies continue to put up results. And [City of Traitors](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors) is busy fueling any number of broken early plays, from [Seething Song](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song)s to [Show and Tell](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell)s.
 
-![Aluren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aluren)
+![Aluren](https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg)
 
 [Aluren](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren), a deck that has also picked up steam in recent months, has left several dealers sold out of its namesake card. The quick sales of [Aluren](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) are especially impressive considering the price of [Imperial Recruiter](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperial+Recruiter), a key component to the combo deck's kill.
 
 Several dealers also mentioned they were a little surprised at the slow sales for [Force of Will](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), a key cornerstone of the format. However, given the diversity of viable decks available, and the importance of [Force of Will](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), it's possible blue players already had their play sets around.
 
-![Grim Monolith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Monolith)
+![Grim Monolith](https://i.ormos.uk/ac/24/ac24bfaa1dd8165a7917f7b12186f566c484fbad54bf1142456be3f60e728d28.jpg)
 
 Finally, [Grim Monolith](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith), fresh off the ban list has sold well for several dealers as well, though no one agreed exactly what deck they were going into. Still, good card is good, and it wouldn't be surprising to see any number of Monolith-powered decks on Day 2.
 

@@ -37,7 +37,7 @@ archive_source:
   sha256: 379c78395e2a8cd6bb8868c36c84763134b730c5987efd589b54bde920d65d9a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a548.jpg)*Frederico Bastos*
+![](https://i.ormos.uk/cb/e0/cbe0102359560a760bebb32ef2d9911325eab9aab7ac3f2d8c1aee7ca5acc78c.jpg)*Frederico Bastos*
 
 With exactly one previous Top 8 to his name, Portugal's Frederico Bastos is one of the veterans of the bunch. Of the other seven, only Andy Wolf has ever been in a Top 8, and only once as well.
 

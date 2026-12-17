@@ -111,7 +111,7 @@ I’ve talked about this concept of design before, but let me walk you through t
 
 A common occurrence is that everyone playing with a card consistently plays it incorrect. When this happens, do you know what we like to do? We change the card to match everyone’s intuition. Why? To quote a Jim Croce song “You don’t tug on Superman’s cape / You don’t spit into the wind / You don’t pull the mask off the old Lone Ranger/ And you don’t mess around with Jim.”
 
-![Far_Wanderings](http://www.wizards.com/magic/images/cardart/TOR/Far_Wanderings.jpg%0A%09%09%09)
+![Far_Wanderings](https://i.ormos.uk/8f/be/8fbec01a46e67e14883c16871e12ac80f68da8b0bca0fe51c8d4eb44c15acec5.jpg)
 
 ![Far_Wanderings](https://i.ormos.uk/8f/be/8fbec01a46e67e14883c16871e12ac80f68da8b0bca0fe51c8d4eb44c15acec5.jpg)
 
@@ -127,7 +127,7 @@ What this long-winded explanation is all about is this: Fading had a fundamental
 
 Here it is: Players expect for something to happen when you run out of something. Not a turn later. This is why we made suspend “go off” when the last counter was removed. Anyway, when *Time Spiral* design started, we actually put suspend and fading into the set. They seemed like natural bookends, but we quickly found a problem – three problems, actually.
 
-![Morphling](http://www.wizards.com/magic/images/cardart/UZ/Morphling.jpg%0A%09%09%09)
+![Morphling](https://i.ormos.uk/69/5c/695c911ea9005e9ad68e376aace6e38a2d63cd770125457b547d272f2651cb0c.jpg)
 
 ![Morphling](https://i.ormos.uk/69/5c/695c911ea9005e9ad68e376aace6e38a2d63cd770125457b547d272f2651cb0c.jpg)
 
@@ -184,7 +184,7 @@ My point is that there are many facets of design and, as I point out above, you 
 
 ### But Wait, There’s More
 
-![Mind_Bend](http://www.wizards.com/magic/images/cardart/9ED/Mind_Bend.jpg%0A%09%09%09)
+![Mind_Bend](https://i.ormos.uk/99/ab/99abb438f8b1feab866a1c7a361280cbdb7e24f092846af8e0b23b4a3ad9b766.jpg)
 
 ![Mind_Bend](https://i.ormos.uk/99/ab/99abb438f8b1feab866a1c7a361280cbdb7e24f092846af8e0b23b4a3ad9b766.jpg)
 

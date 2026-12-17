@@ -81,7 +81,7 @@ render_recovery:
   - Pulse of the Dross
   occurrences: 42
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/fm11_1.jpg) Masahiko Morita is one of only three Japanese players with a Masters title, as he won the Team Masters event a few years back with Katsuhiro Mori and Masashiro Kuroda as a member of PS2. Mori and Kuroda went on to significant individual success, and while Morita has been solid on Pro Tours and Grand Prix, he has yet to have the same breakthrough events to establish himself as a major force. Jun Nobushita is a veteran who came in second at the last APAC tournament, and is a member of Team Fireball along with Jin Okamoto. He's a staple at Japanese Grand Prix tournaments, and well known in Japan.
+![](https://i.ormos.uk/49/73/4973f51699435307768e16d12acbf272d51c13400fdf421f07d68e0265f2ef40.jpg) Masahiko Morita is one of only three Japanese players with a Masters title, as he won the Team Masters event a few years back with Katsuhiro Mori and Masashiro Kuroda as a member of PS2. Mori and Kuroda went on to significant individual success, and while Morita has been solid on Pro Tours and Grand Prix, he has yet to have the same breakthrough events to establish himself as a major force. Jun Nobushita is a veteran who came in second at the last APAC tournament, and is a member of Team Fireball along with Jin Okamoto. He's a staple at Japanese Grand Prix tournaments, and well known in Japan.
 
 ### Game 1
 
@@ -101,7 +101,7 @@ Morita- 1 Nobushita- 1
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/jpnat04/fm11_2.jpg)
+![](https://i.ormos.uk/09/ba/09ba8730141124d6a146a21436febbbc9c994c0c78822585962c3cd3b240e28f.jpg)
 
 Morita played Battered Golem, and Nobushita played Leonin Squire as a simple Grizzly Bear. They traded, and Morita cast Pulse of the Dross to get Echoing Ruin out of Nobushita's hand. The Pulse went back to Morita's hand, and Nobushita missed his second land drop. Morita played Pewter Golem, and Nobushita was still lacking a third mana source. The Pulse took Tangle Golem, as Morita's Pewter Golem came through for damage. Morita played a Stinger and cast the Pulse once more. Nobushita finally drew a third land and cast Journey of Discovery, but it was too little far too late. A few attacks and an Essence Drain later did the rest. 
 

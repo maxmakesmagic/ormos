@@ -166,7 +166,7 @@ So, often it is the correct play to remove the blocker with the burn instead of 
 
  
 
-![Pulse of the Forge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pulse+of+the+Forge)
+![Pulse of the Forge](https://i.ormos.uk/a2/d6/a2d61330bbc5e2c90594a76bdda449f8743d01186f3a84711e4f23e333ceea3a.jpg)
 
 [Pulse of the Forge](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Forge) would be a huge addition to this deck. One you master its tricks you can almost kill them with a single Pulse via mana burn tricks. More [Beacon of Destruction](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Destruction)s would also be a good add. You can also take a Dragon route with this deck – using [Shivan Dragon](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) and [Rorix Bladewing](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing) and [Dragonspeaker Shaman](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonspeaker+Shaman)s as part of your creature base. Nothing says Red like a [Shivan Dragon](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon)! [Blinkmoth Nexus](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) is a minor add that would be helpful for solving little problems, not to mention it's another artifact that could be sacrificed once you animate it.
 

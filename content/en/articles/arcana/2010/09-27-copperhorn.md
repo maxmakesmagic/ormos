@@ -79,7 +79,7 @@ render_recovery:
 ---
 Do you remember Copperhoof Vorrac? It was one of the three [Vorrac-related cards](https://web.archive.org/web/20100927000000/http://gatherer.wizards.com/pages/search/default.aspx?name=+[%22vorrac%22]) in *Mirrodin*. 
 
- ![Copperhoof Vorrac](http://www.wizards.com/global/images/magic/general/Copperhoof_Vorrac.jpg) 
+ ![Copperhoof Vorrac](https://i.ormos.uk/49/c6/49c66872a6ebe72b9af2486eda498b000145cf560584eef5b88114553c262b4b.jpg) 
 
   
 

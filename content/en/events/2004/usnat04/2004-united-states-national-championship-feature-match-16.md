@@ -87,7 +87,7 @@ render_recovery:
   - Condescend
   occurrences: 43
 ---
-![Gerard Fabiano](http://www.wizards.com/sideboard/images/usnat04/fm5_1.jpg "Gerard Fabiano") If there's something left of last year's Your Move Games/CMU rivalry, this is a good match to represent it. Although Fabiano doesn't have Gary's impressive resume, he's been a constant force on the Pro Tour and Grand Prix circuits during the last few years, collecting solid finishes along the way. He even has a Sunday Team Pro Tour appearance to his credit.
+![Gerard Fabiano](https://i.ormos.uk/d3/d9/d3d931cd7b50aabbfe1fdfb711241f76336f9057681df5e1d42656133ff05007.jpg "Gerard Fabiano") If there's something left of last year's Your Move Games/CMU rivalry, this is a good match to represent it. Although Fabiano doesn't have Gary's impressive resume, he's been a constant force on the Pro Tour and Grand Prix circuits during the last few years, collecting solid finishes along the way. He even has a Sunday Team Pro Tour appearance to his credit.
 
 Fabiano -"Is your deck any good? Mine has six rares. You'd better win quick, they all say 'I win.'"
 
@@ -118,7 +118,7 @@ Gary- 1 Fabiano- 1
 
 Fabiano played a first turn Viridian Acolyte, and charged in for an attack, all but begging out loud for Gary to wreck him with Raise the Alarm. Of course he had it, and Fabiano shrugged it off as he played Sylvok Explorer. Gary played a second turn Talisman, and played a third turn Skirmisher as he missed his third land drop. Fabiano played Dawn's Reflection, and brought out Ensouled Scimitar. Gary couldn't draw another land, so the best he could do was play Thermal Navigator. Fabiano kept building with Wizard Replica, but his draw wasn't aggressive enough to start attacking and punish Gary for his slow start. The third land showed up, and Gary got back into the game with Vedalken Engineer and Pteron Ghost. Fabiano just played another Explorer and said go, while Gary played Drill-Skimmer. 
 
-![Justin Gary](http://www.wizards.com/sideboard/images/usnat04/fm5_2.jpg "Justin Gary")
+![Justin Gary](https://i.ormos.uk/b7/d3/b7d34b4dc16049cd781e7bbc6ee0165f7601bda28e5b23e4082a5471a1efa71f.jpg "Justin Gary")
 
 The stalemate continued, as both players even drew and ended their turns while playing nothing for a period of time. Fabiano looked to shake things up with Mindslaver, and Gary had Condescend for five. Fabiano seemed a bit puzzled, as he realized he could pay five and have his Mindslaver resolve. He asked Gary if he knew that he could pay, and Gary just shrugged. He then asked a judge if Gary's Engineer could pay the two if Wizard Replica countered the Condescend, and that wasn't the case. This gave Fabiano the mana necessary to activate the Mindslaver right away. He took control of Gary's turn, where he saw Arrest, Psychic Overload and Soldier Replica in hand. The Ghost was sacrificed and headed to the graveyard, and all of Gary's artifacts were sacrificed to the Navigator. Soldier Replica was sacrificed to kill an attacking Skirmisher, and Arrest went on the Engineer.
 

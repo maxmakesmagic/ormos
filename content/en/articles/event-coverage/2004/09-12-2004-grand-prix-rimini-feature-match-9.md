@@ -44,7 +44,7 @@ archive_source:
   sha256: d16b9cbd3ff7e3e112148404b698030b227a1c9e34ac871f667e8678ad5f609f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fm13_1.jpg)
+![](https://i.ormos.uk/91/57/9157c4e8ff0bb1c14e31bd2fa4c91ee95af79a1eab2900ae21a9196acca67a62.jpg)
 
 Both players have three losses and have to win out to have a shot at top 8 and both of them are running the KCI ([Krark-Clan Ironworks](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks)) combo deck.
 
@@ -63,7 +63,7 @@ It turns out Barbero wanted to make sure he could kill the Austrian with Goblin 
 
 Helmut Summersberger 1-1 Jose Barbero
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fm13_2.jpg)
+![](https://i.ormos.uk/4b/71/4b71baeaa087da7c982496fc133e76222ebe5118ecf2283c2246fb7a518351eb.jpg)
 
 Both players once again kept their opening hands, and the Austrian player lead off with [Chromatic Sphere](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere). Barbero had a more explosive start with Turn one [Chrome Mox](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), Talisman and [Chromatic Sphere](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) but Summersberger had his own Mox to ramp up to three manas on turn two. Barbero played a [Serum Visions](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) on his second turn, keeping one card on top before playing another Talimsan. Summersberger had an EoT [Thirst for Knowledge](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge). He untapped and cast Ironworks and Incubator, and Barbero, with his usual class act, pumped the fist when the Austrian passed the turn tapped out with just enough mana to sac his Incubator. He had all three pieces of the combo and Summersberger extended the hand when he saw the [Fabricate](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate).
 

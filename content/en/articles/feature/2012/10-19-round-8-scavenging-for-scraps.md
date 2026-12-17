@@ -65,7 +65,7 @@ render_recovery: []
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm7)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm7)
 
   
 [Reid Duke  
@@ -80,7 +80,7 @@ Gaudenis Vidugiris
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm9)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm9)
 
   
 [Paulo Vitor Damo da Rosa  
@@ -94,7 +94,7 @@ Gaudenis Vidugiris
 
 There are very few players that have had as hot a stretch of time as Swede Denniz Rachid had over the previous season. With consecutive Pro Tour Top 8s at Pro Tours *Dark Ascension* and *Avacyn Restored*, Rachid had a run matched only by Jon Finkel himself. Vidugiris is having quite a good run himself, finishing second at Pro Tour *Avacyn Restored* and winning Grand Prix Atlanta a couple of months later.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r8_rachid_vidugiris.jpg)  
+![](https://i.ormos.uk/f2/a4/f2a49a98d41c54ca9e6b9b470142a9a7149d7341d9ef4c8f56c4c7b66f92a4d1.jpg)  
 *Both Denniz Rachid and Gaudenis Vidugiris had phenomenal years with the game, and both were looking to start off the new season strong. A win here would keep that possibility alive.* 
 
  
@@ -105,7 +105,7 @@ Vidugiris began with a mulligan on the play. In this incredibly slow-paced opene
 
 Vidugiris continued to add to his board, making the incredibly tall [Towering Indrik](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Towering+Indrik), which had the perfect power and toughness to force an exact trade with the Racketeer on Rachid's next attack. After placing his creature in the graveyard, Rachid unleashed a [Spawn of Rix Maadi](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawn+of+Rix+Maadi). Vidugiris thought he had a good answer in the form of the deadly [Sluiceway Scorpion](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sluiceway+Scorpion), but a quick [Stab Wound](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stab+Wound) gave the Scorpion an even more lethal sting. Rachid's Spawn dropped the defenseless Vidugiris to 10, but it still wasn't enough to put him ahead. Vidugiris's Mangler had been attacking since the fourth turn, dropping Rachid all the way down to 8 in the interim.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r8_rachid.jpg)  
+![](https://i.ormos.uk/db/96/db9653f312bfb9c801210791b1b4569f1072972ef94f444c02593a8218aeacc5.jpg)  
 *Rachid attempts to dig through a flurry of lizards and gruesome Golgari creatures.*
 
  
@@ -124,7 +124,7 @@ Vidugiris had an incredibly fast start, going with the one-two punch of Dredge B
 
 On his turn however, Vidugiris gave Rachid a portent of things to come, and they were not pretty. Demonic not pretty. A [Grisly Salvage](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grisly+Salvage) found Vidugiris [Desecration Demon](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon), a game-ending bomb. Unable to cast it that turn, Vidugiris simply added a Slitherskull and an unleashed [Grim Roustabout](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Roustabout) to his team. He was leagues ahead in this game and was about to put himself even further.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r8_vidugiris.jpg)  
+![](https://i.ormos.uk/f6/cd/f6cd3be949e2df9aec6f1caeaa09608a2ced64f3c1a2b9899d78f4158a8d7b2c.jpg)  
 *Gaudenis gets grisly.* 
 
  

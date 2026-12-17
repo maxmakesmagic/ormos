@@ -44,7 +44,7 @@ archive_source:
   sha256: 225a82018cafe49bf0f2bb3789231be436b834cf2e97579023fe5bf9f4bcc5a3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/956.jpg)*Carlos Barrado vs. John Ormerod*
+![](https://i.ormos.uk/4d/ba/4dba0e278a5615982219472961c9a838bd821cb45f402bbcdc5196930ae42900.jpg)*Carlos Barrado vs. John Ormerod*
 
 Pro Tour Mainz top 8 finisher John Ormerod, member of England's holy trinity, squared off with Grand Prix Madrid winner Carlos Barrado in a match to see which player would advance to the 4-0 bracket.
 
@@ -70,7 +70,7 @@ With all manner of anti-blue sideboard tech having been inserted into both decks
 
 That's when the Magpie went to town. After Carlos Fact or Fictioned into four lands (which he took instead of Absorb) John started getting his Islands back in play as fast as possible. To find out how bad the Magpie was for him, all one had to do was look at Carlos' face. Once it attacked, then again, combining with the Looter to ensure that the card advantage John was getting was of a high quality.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/957.jpg)*John Ormerod*
+![](https://i.ormos.uk/93/e0/93e078904de6f361dd3eca4f6f4dd1c650958f56a1b2351a10c129f381af6d6c.jpg)*John Ormerod*
 
 Try as he might, Carlos couldn't find a Wrath or a sideboarded Rout, and after John had drawn six extra cards, it appeared the game was all but over, but the Spaniard wasn't going down without a fight. With Ormerod Looting and Milling, his deck was down to 29 cards, and Carlos played a Millstone, which could have turned into a serious threat. The two went to war, casting counterspell, Gainsay, Gainsay and Absorb before the stone resolved, but with the quality of cards in John's hand, it didn't seem to matter all that much. Ormerod cast Blind Seer, resulting in a Counterspell, Counterspell, Counterspell stack that countered it, and then cast Spiketail Hatchling, which he drew off the Magpie. The Hatchling was Foiled.
 

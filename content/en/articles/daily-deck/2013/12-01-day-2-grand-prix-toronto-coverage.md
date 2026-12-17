@@ -64,7 +64,7 @@ render_recovery:
 [![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)  
 Top 8 Coverage](http://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gptor13/welcome) 
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
 Day 1 Coverage](http://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gptor13/day1) 
 
   
@@ -895,7 +895,7 @@ Alexander Hayne, Pro Tour *Avacyn Restored* Champion — *“I think they've all
 
 ![](http://wizards.com//mtg/images/daily/events/gptor13/parke_qh.jpg)
 
-Jamie Parke, [The Man in This Photo](https://archive.wizards.com/mtg/images/daily/events/worlds08/Sunday_08.jpg) — *“I hesitate to say 'Never' but I dislike red-blue.”* 
+Jamie Parke, [The Man in This Photo](https://i.ormos.uk/03/3b/033baf9b4dfb682ed6b45113b5c579a353edfdfd1177f8980c9d3da7fe21d724.jpg) — *“I hesitate to say 'Never' but I dislike red-blue.”* 
 
 ![](http://wizards.com//mtg/images/daily/events/gptor13/wolfman_qh.jpg)
 

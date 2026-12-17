@@ -77,7 +77,7 @@ Unfortunately for Williams, Kate ran the best possible answer for combating a po
 
 Kate's husband, Patrick Sullivan, is the former co-owner of The Only Game In Town - better known as TOGIT - and, ironically, faced off against a TOGIT player in former U.S. National Champion Eugene Harvey. Though they are longtime friends, the deck choices between Pat and the Eugenius could not be more different. Pat, per usual, was attacking with quick red men and Eugene brought the popular new deck of the day: the mighty Blue Urzatron.
 
-![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
+![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)
 
 In Game 1, Harvey had a quick UrzaTron and showed Pat [Mindslaver](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver). The next two games, though, were a flurry of [Slith Firewalker](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Firewalker)s and [Shatter](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)s; Pat's draws, though objectively less *powerful* than Eugene's, had the right combination of speed and relevance to win. In Game 3, Patrick showcased a subtle and highly skilled second turn. Eugene had an [Island](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and an Urza's piece in play when Patrick had his second turn. Correctly reading that Eugene was holding [Condescend](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend), Pat led with "*[Chrome Mox](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)?"*
 
@@ -94,7 +94,7 @@ Gerard Fabiano and Mark Herberholz are two members of the sprawling TOGIT uberte
 
 "Those are my two favorite decks in the format," commented Sam about Gerard's Blue UrzaTron and Mark's White Weenie (Sam made his Nationals team with Blue UrzaTron… and lost to White Weenie).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm2_herberholz.jpg)*Mark Herberholz's White Weenie ran into trouble.*
+![](https://i.ormos.uk/a1/8c/a18c0411547fa2e797224e016d618a99c8be19aa740946cda0d984667d7ae173.jpg)*Mark Herberholz's White Weenie ran into trouble.*
 
 This matchup favors White Weenie, though Gerard is quick to point out that it's about even in Game 1, especially if he is on the play. Mark's potential advantage comes from his four main-deck [Damping Matrix](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix)es. These cards shut down a lot of the artifact-driven power of Blue UrzaTron, giving him exactly the openings he needs to get in there with [Isamaru, Hound of Konda](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda) and the rest of his aggressive squad while the control deck scrambles to answer.
 
@@ -106,7 +106,7 @@ Game 3, though, ended anti-climactically. Gerard had a fast defense and ready Ur
 
 Neil Reeves against Joe Crosby showed us one of the most exciting see-saw duels of the day. Neil brought a Blue Control with main-deck [Jushi Apprentice](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice) and Joe was the Feature Match area's lone [Tooth and Nail](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail). Game 1 was a battle of attrition where neither player had a distinct advantage. Joe connected with [Plow Under](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Under)… but lost [Sundering Titan](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan). Neil had the cards… but Joe had the resources in play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm2_reevescrosby.jpg)*Joe Crosby, left, battled Neil Reeves in a tough Game 1.*
+![](https://i.ormos.uk/67/36/67366cbeb274ec20d134e69c2129a9970505f3d3c01d9514f80c4da454302854.jpg)*Joe Crosby, left, battled Neil Reeves in a tough Game 1.*
 
 On one of the key turns, Crosby sent two [Triskelion](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) counters into a [Jushi Apprentice](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice) and passed. Neil had a rough turn. Though he had several cards and eight mana, Reeves didn't have a counterspell. Neil tapped six of his mana to play two more [Jushi Apprentice](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice)s and [Boomerang](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) Joe's [Vine Trellis](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Trellis), passing with two cards in hand and ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) open. This pretty much signaled that he didn't have a relevant counter, but Randy Buehler pointed out that had Neil tried to bluff with four or more mana in play, he would have just forced Crosby's hand.
 
@@ -118,7 +118,7 @@ Way ahead, Joe followed up with big attacks… inadvertently losing his [Viridia
 
 The second game was far less exciting than the first. Joe had [Sensei's Divining Top](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) to start but was stuck on two lands - duplicate copies of [Urza's Mine](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine). Meanwhile Reeves had a quick [Jayemdae Tome](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jayemdae+Tome) and never lost control of the game. He could have started the [Boomerang](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) sequence at any time, but opted for a methodical card advantage/threat plan that did not take long to elicit a concession from Crosby.
 
-![Plow Under](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plow+Under)
+![Plow Under](https://i.ormos.uk/68/c0/68c04ae711c18a22bbfd569e076f66c4c799ffe83f48c161234e855380df9adb.jpg)
 
 ### Round Three
 
@@ -131,7 +131,7 @@ Game 1 was a strange duel. It looked like Lucas had total control of the game, f
 
 The next two games, though, were all Glavin. In the second, Lucas got off [Kokusho, the Evening Star](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho%2C+the+Evening+Star) and started to connect. Once Gadiel was low enough, Lucas showed him a [Death Cloud](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) for *eight.* In Game 3, the Legendary Black Creature of choice was [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni) instead. Combined with [Hideous Laughter](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter) and Green 187 Ogres, the Rat Ninja made short work of the Pro Tour-Philadelphia Champion.
 
-![Magma Jet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
+![Magma Jet](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)
 
 The opposite Feature Match was all Thompson. In Game 1, Sadin's hand looked superb for beating Aggro Red: land, [Wayfarer's Bauble](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble), [Solemn Simulacrum](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), and eventually [Arc-Slogger](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger). But Gerry had exactly the right answer: a turn-two [Zo-Zu the Punisher](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zo-Zu+the+Punisher). The little Goblin that could put eight points of extra hurt on Sadin, who could not stay in the game once Gerry summoned [Arc-Slogger](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger).
 
@@ -148,7 +148,7 @@ Judging solely on the basis of the early Feature Matches, we could call the foll
 **Big Question Mark**: Blue UrzaTron at 1-1  
 **Other finishes:** [Death Cloud](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud), Jushi Blue, and Rats (winners); Kuroda-style Red, [Tooth and Nail](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail), and Mike Long Homebrew (disappointments).
 
-![Confiscate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Confiscate)
+![Confiscate](https://i.ormos.uk/f0/44/f044dcd56c0ee66e86cb4f6e2fbbd8b435bc650dea50de0135b721b77c50a25b.jpg)
 
 After his 0-1 opening, Dave Williams came back to finish the Constructed portion at 2-1 with his unusual deck. "[Tooth and Nail](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) is a bye," said the World Series of Poker finalist. "They just don't do anything that hurts you."
 

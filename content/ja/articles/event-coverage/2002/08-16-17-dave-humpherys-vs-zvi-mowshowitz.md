@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a725.jpg)*YMG's Mirror Match*　3 日間 18 ラウンド。トライアスロンにもたとえられる過酷な三日間がもうすぐ終わろうとしている。失意に打ちひしがれながら途中棄権したプレイヤーの姿もちらほらとあらわれてきたという中で、トップ 8 入りのチャンスをかけて Your Move Games に所属する二人のプレイヤーのミラーマッチがフューチャーされた。
+![](https://i.ormos.uk/24/73/24739002e7f85c7e1a81053e25bc980d739bef1c3cafc861f7555b49d0549c2b.jpg)*YMG's Mirror Match*　3 日間 18 ラウンド。トライアスロンにもたとえられる過酷な三日間がもうすぐ終わろうとしている。失意に打ちひしがれながら途中棄権したプレイヤーの姿もちらほらとあらわれてきたという中で、トップ 8 入りのチャンスをかけて Your Move Games に所属する二人のプレイヤーのミラーマッチがフューチャーされた。
 
 少し前のラウンドまでは余裕綽々といった感じで「クシシシシシシ...」といつもどおりの大笑いだった Zvi Mowshowitz。 ...だったわけだが、そろそろ尻に火がついてきたような感じだ。どうやら、噂のマレーシアチャンプにやられてしまって以来、どうにもいつものペースではなくなってしまったようだ。それにしても、インテリジェンスあふれる彼の著作と実際の当人のひととなりとのギャップにはいつもながら驚かされる。せっかくのドラゴンのトレーナー、フケまみれの上にヨレヨレではあんまりではないだろうか。日曜日のテレビマッチを迎える前に「風呂に入ってこい、それから着替えもね」などとお説教されるのも世界中で彼くらいのものだろう。
 
@@ -83,7 +83,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a724.jpg)*New YMG member Zvi Mowshowitz*　《入念な研究/Careful Study》で 2 枚の《不可思議/Wonder》を墓地に送りこむ先手 Zvi 。Hunpherys が《野生の雑種犬/Wild Mongrel》2 体に《日を浴びるルートワラ/Basking Rootwalla》と展開して対抗すると、Zvi も《幻影のケンタウロス/Phantom Centaur》召喚で応じる。
+![](https://i.ormos.uk/6b/52/6b52075de1cac221fe35406cf2d564335e41c5fbbe8dfedd4d02a2c6efc8e5d2.jpg)*New YMG member Zvi Mowshowitz*　《入念な研究/Careful Study》で 2 枚の《不可思議/Wonder》を墓地に送りこむ先手 Zvi 。Hunpherys が《野生の雑種犬/Wild Mongrel》2 体に《日を浴びるルートワラ/Basking Rootwalla》と展開して対抗すると、Zvi も《幻影のケンタウロス/Phantom Centaur》召喚で応じる。
 
 　しかし、Humpherys はサイドボードカードである《クローサ流再利用/Krosan Reclamation》で Zvi の墓地に鎮座していた 2 体の《不可思議/Wonder》をライブラリーに送り返し、自軍の《雑種犬》の共鳴者能力の起動コストで《不可思議》をディスカードし、アタックを開始した。そう、これで Ｈumpherys の軍団が一方的に制空権を掌握できるというわけだ。
 
@@ -97,7 +97,7 @@ render_recovery:
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a726.jpg)*YMG きっての知性派、Dave Humpherys*　Humpherys 、ここでエンジン全開。
+![](https://i.ormos.uk/65/82/65828278a11ea4a7365f86506ad558910715579b0d6b65027cf2fae1181b47ac.jpg)*YMG きっての知性派、Dave Humpherys*　Humpherys 、ここでエンジン全開。
 
 　2 ターン目に《野生の雑種犬/Wild Mongrel》召喚というスタートに端を発し、3 ターン目に《留意/Mental Note》から《入念な研究/Careful Study》で、ディスカードが《不可思議/Wonder》と《日を浴びるルートワラ/Basking Rootwalla》マッドネス召喚。さらに、4 ターン目には《熊人間/Werebear》を 2 体追加。...もちろんスレッショルドは簡単に達成しているわけだ。
 

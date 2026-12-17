@@ -85,7 +85,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/860.jpg)*Ben 'TBS' Seck, Worlds ‘02*Ah Spirit Week...the week where everyone gets to talk about Spirits.
+![](https://i.ormos.uk/4a/69/4a6905cbb72931c93f61226b00fb3040e6541dbfd16236e57a526b965ba3e826.jpg)*Ben 'TBS' Seck, Worlds ‘02*Ah Spirit Week...the week where everyone gets to talk about Spirits.
 
 Except me. You see, since this column caters to ***Magic** Online* audiences there are just not enough Spirits for me to work with to make any sort of cool deck. Fear not! Just because we can't play with Spirits doesn't mean that we can't have fun! (And once *Champions* hits ***Magic** Online*, look out!)
 
@@ -172,7 +172,7 @@ This deck has 2 main elements – business spells and mana production. This is a
 
 However, what I propose to use is something far more crafty… 
 
-![Teferi's Puzzle Box](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%27s+Puzzle+Box)
+![Teferi's Puzzle Box](https://i.ormos.uk/3b/c2/3bc274deab12cb3040ebf5edfa6a10da5f8627806c6bd1e0677e054558097ed2.jpg)
 
 The Puzzle Box has some remarkable qualities. First, it really helps you find any particular spell over the course of a game. Second, it gives you a use for that excess land that you have in your hand, since you used your mana accelerators to build your mana base earlier in the game. Third…it's cheap! Good times for the budget mage.
 
@@ -244,7 +244,7 @@ There is another cool trick this deck has up its sleeve, which is [Echoing Coura
 
 ### Tips on Playing the Deck
 
-*   ![Fecundity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fecundity)
+*   ![Fecundity](https://i.ormos.uk/d4/8c/d48c10c79a99cbd4e4dcc095baa22bb58e690ee4cb9494e6ae36e60230f5f37c.jpg)
 
     When you have a [Wood Elves](https://web.archive.org/web/20041015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) and a [Fecundity](https://web.archive.org/web/20041015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity) in hand on the third turn, cast the [Fecundity](https://web.archive.org/web/20041015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity) only if you have another land and a [Beacon of Creation](https://web.archive.org/web/20041015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Creation) in our hand. Otherwise cast the Elves.
 *   Cast Beacon before you cast Puzzle Box. Be very careful to cast the spells you need to cast before putting the Box into play, as they will shuffle in next turn before you can play them. Of course, this is bound to mess up your opponent as well. Watch for opportunities to take advantage of the fact that *you* get to be the one choosing when to unleash the Puzzle Box on the game.

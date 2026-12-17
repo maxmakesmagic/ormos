@@ -69,7 +69,7 @@ I am not alone. In addition to the hundreds of people around the globe that do w
 
 In some places, however, this is not the case. Lee Shi Tian knows this as well as anyone.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/leeshitian.jpg)  
+![](https://i.ormos.uk/dc/34/dc34dcb6523ad37304b1804fb9c17dbc14b04a63f06a406e5fc55301407f0582.jpg)  
 *Lee Shi Tian put Hong Kong on the *Magic* map, and as the region's top player, he continues to strive for perfection and to make *Magic* an accepted lifestyle in Hong Kong.* 
 
 "Hong Kong is one of the financial centers of the world," Lee began. "People there are more concerned with business than their entertainment. When I tell people that I travel for tournaments, they often condemn me and ask how long I'm going to continue to do this."

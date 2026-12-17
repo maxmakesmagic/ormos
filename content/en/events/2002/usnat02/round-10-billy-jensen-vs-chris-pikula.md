@@ -53,7 +53,7 @@ archive_source:
   sha256: 7f7e4c5478de5eda6abf6af80802559b5687691e6b8e27b92360acc11270ff4c
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a819.jpg)
+![](https://i.ormos.uk/86/2e/862e7bebf518edb3ce3a278b273d2220b92ee52882bd229e69e42506a035fcb6.jpg)
 
 Two of the most liked players on the pro tour, Chris Pikula and Baby Huey kidded around before this, the first match of a draft they each needed to 3-0 to make top 8, cut one another and got to playing.
 
@@ -65,7 +65,7 @@ Chris's next play was a laugher, as Earsplitting Rats forced Jensen to discard..
 
 Jensen's next turn saw an attack en masse that saw discards to the Rats and Bully,, with Pikula paying the four life needed to cancel the Bully's ability. Jensen then cast Phantom Tiger, but it wasn't looking particularly strong, as the Fogbringer and Whelp got in four more points of damage before the dog was recast. Jensen cast a second Bully to go with his one Squirrel and two-counter Tiger, but Chris kept coming, this time playing Organ Grinder.
 
-![](http://www.wizards.com/sideboard/images/usnat02/a821.jpg)
+![](https://i.ormos.uk/14/63/1463b6a7cafa5cce5f6521eca8103f77a9257880852dc6b1ec2f8f76aaf1086e.jpg)
 
 With the score 14-9 in Jensen's favor, the big man untapped, drew and activated the Bully before attacking with it, the Squirrel and the Tiger. The two green creatures died as did the Grinder while the Whelp went back to Chris' hand, but Jensen couldn't capitalize, allowing Chris to take him to ten before Aether Bursting the Bully after its activation.
 
@@ -77,7 +77,7 @@ Playing first, Jensen once again had the first turn Chatter, which Chris was for
 
 Chris attacked on his next turn as Jensen struggled, casting Laquata's Disdain on the Beast. Jensen then played Phantom Tiger, which Chris immediately Crippled. Things were looking good for the old-timer as he had four cards to one in hand and the hard to stop Crab in play, and he made things worse for Jensen by playing Hydromorph Gull.
 
-![](http://www.wizards.com/sideboard/images/usnat02/a817.jpg)
+![](https://i.ormos.uk/1f/3b/1f3bec5f91e7fa9da27a3a185ead306bd8cdcbbb8e1c66adeefc911e28e39a7a.jpg)
 
 Jensen drew and thought for a while, prompting Chris to ask how many cards he had. When Jensen replied 'two', Chris asked 'are they good?' and Billy immediately replied 'No.'. With the score at 14-14, Jensen decided to go aggro, casting Firecat Blitz for six, doing four damage in the end as his Walla and Squirrel stayed home. Chris untapped, attacked with the Crab and played Treacherous Vampire, leaving Jensen, with five mountains, in a heap of trouble.
 

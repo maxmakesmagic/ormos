@@ -38,7 +38,7 @@ archive_source:
   sha256: cd8f6c3b97815c52279afad023db4423e44746f25dece7cba9731f244dc951bb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/843.jpg)*AlphaBetaUnlimited.com*
+![](https://i.ormos.uk/e8/49/e8491089310a17b276cf41c07ec64f982029c5258fbf6be0a41d63e740c44d37.jpg)*AlphaBetaUnlimited.com*
 
 This match was buried under the accolades of its competitors. They combine to have twenty-two Grand Prix Top Eights, and that's only in the last twelve months! AlphaBetaUnlimited.com (ABU) each have a title to their name. They busted into this Masters through the Gateway. Black Ops have already demonstrated their skill in this format, winning the Grand Prix Cannes and the New York Masters last year.
 
@@ -56,7 +56,7 @@ Fuller seemed to be taking command of his match. A hasted Serpentine Kavu caught
 
 He turned to Boeken to display the eight land, Harrow and Quirion Elves he had drawn that game, not to mention the two that Harrow pulled out of his library. Boeken gave him a low-five and turned back to winning his own match. He spent one turn assaulting Antoine's hand with Ravenous Rats, bouncing his Harpy to play them twice. Antoine cast a Viashino Grappler, but it didn't matter. Boeken had sickness in hand: A Hunting Drake to go with his Harpy. Boeken couldn't contain his excitement at what looked like a game win, giggling so much he nearly fell out of his seat. Antoine conceded as soon as it hit the table.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/842.jpg)*Team Black Ops*
+![](https://i.ormos.uk/54/4d/544d1274da9fd862c272bb0ec815317e3ef01dad375499ebdc84990939328b33.jpg)*Team Black Ops*
 
 Olivier took two hits from the Caldera Kavu, his unkicked Vodalian Serpent couldn't trade with it. A Treva's Attendant on the other side of the board made things look all the worse. Olivier upgraded his Serpent into a Silver Drake, but wouldn't trade it for either of the monsters, falling to ten. He untapped and kicked his Serpent. He was taken aback when Benafel sacrificed his Attendant to get the mana he needed to Exclude. Benafel Repulsed his remaining blocker and attacked, showing Olivier the Recoil that would win him the game next turn.
 
@@ -70,7 +70,7 @@ Unlikely as it seemed, Jeudon was taking control. Fuller blew a sac-land to get 
 
 Before Black Ops could pick up any motivation from this situation, Antoine crumbled. He had drawn his Mountain, but Boeken had the Hunting Drake again. He sent his fliers over for the win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/835.jpg)*AlphaBetaUnlimited.com's Chris Benafel vs. Olivier Ruel of Team Black Ops*
+![](https://i.ormos.uk/cb/8c/cb8c7ba61f336cda27b8493220ab40a29a0fed33388bf774d962cc80f4cee5b5.jpg)*AlphaBetaUnlimited.com's Chris Benafel vs. Olivier Ruel of Team Black Ops*
 
 At this, Olivier's mood fell. Benafel had a hand full of removal, and started taking his offense apart. Wayfaring Giant looked like it would stop Benafel's ogres, but he Repulsed it once, then ran his creatures into it and played Flametongue Kavu after combat. Olivier scooped his cards.
 

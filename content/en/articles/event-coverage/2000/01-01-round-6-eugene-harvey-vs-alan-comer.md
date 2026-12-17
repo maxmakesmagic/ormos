@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a703.jpg)*Eugene Harvey vs. Alan Comer*
+![](https://i.ormos.uk/f0/a5/f0a54424d90513146217f90c47bf81d1f210a527bd27aeaad34fd214c63ed577.jpg)*Eugene Harvey vs. Alan Comer*
 
 Local superstar Alan Comer and CMU's Eugene Harvey sat down in round six with the whole ball of wax on the line. Both players had 3-2 records and a minimum of 4-2-1 is necessary to advance to Day 2.
 
@@ -61,7 +61,7 @@ After some small talk concerning Comer's failure to ever play in an Invitational
 
 Eugene promptly mulliganed, and stared for a long time at his six-card hand before deciding to mulligan again. He slammed the five-card hand on top of his library in disgust. "One land, one land, no land," said Harvey.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a704.jpg)*Alan Comer*
+![](https://i.ormos.uk/b5/ba/b5ba5b3a2591b4176971323e639461a5332d7dde6c6c9f180e39ad6ddf026c4e.jpg)*Alan Comer*
 
 He sighed, drew four, and was faced with another no-land draw. He mulliganed to three, and his draw of [Seafloor Debris](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seafloor+Debris), [Dirty Wererat](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirty+Wererat), and [Aether Burst](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst) was good enough.
 
@@ -75,7 +75,7 @@ Comer brought out the quick beats with [Crypt Creeper](https://web.archive.org/w
 
 Harvey brought forth three blue weenies - [Cephalid Scout](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Scout), [Phantom Whelp](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Whelp), and [Thought Eater](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Eater) - on his turn. Comer ran into them, trading Creeper for Whelp, and recast the [Dreamwinder](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamwinder) that he had gotten back with [Morgue Theft](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morgue+Theft).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a702.jpg)*Eugene Harvey*
+![](https://i.ormos.uk/8a/cd/8acd8f2a4254c05d93d5652f271b23ac09eb22b74f13fb92e2ca9b3b369f7f50.jpg)*Eugene Harvey*
 
 Comer's Wererat quickly achieved threshold thanks to multiple [Peek](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peek)s and liberal discarding, and Harvey drew little else but land before he succumbed.
 

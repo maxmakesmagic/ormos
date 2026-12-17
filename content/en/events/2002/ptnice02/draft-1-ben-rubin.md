@@ -53,7 +53,7 @@ archive_source:
   sha256: cb990651400fbbbd0be3fd244b87b1aeafe486a922e5b50cab3156e1e87faabe
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a984.jpg)
+![](https://i.ormos.uk/cf/33/cf33d67ecdce4d90c9a8ecd4058cec5028e0359c599097a77262ce51e7083fa2.jpg)
 
 Even though he's still relatively young, Ben Rubin is one of the Pro Tour's most experienced, accomplished and respected veterans. His first Top 8 appearance was back at Pro Tour Los Angeles 98, where he lost in the finals to eventual champion Dave Price. He went on to make yet another finals appearance that year at Worlds. Last season saw him win two Masters tournaments. Needless to say, with a resume like this, it's no surprise that Rubin is considered one of the best players in the world.
 

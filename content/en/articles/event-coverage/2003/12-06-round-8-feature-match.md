@@ -44,7 +44,7 @@ archive_source:
   sha256: 90c5b4083d0299f4e2d3da0069a0706b78c8371f2b678f2f23cabd5356b2dbea
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm8_1.jpg)
+![](https://i.ormos.uk/18/3d/183d9ba14a1ce37de001bdb0e46fa57eda2b11e6cacfcaac92952d9962e63e12.jpg)
 
 I'm not sure I would like to be in Pierre's shoes right now. Sure, being a win and a draw away from day two of the largest European Grand Prix ever must be nice. But he can't be happy about his match. Playing against the World Champion, in his own backyard. With the crowd behind the young German. Still, you don't get to 6-1 without a decent deck and some skills, especially if you don't have three byes.
 
@@ -82,7 +82,7 @@ Pierre played [Somber Hoverguard](https://web.archive.org/web/20031206000000/htt
 
 All the removal in the world won't help you if your whole army is Soldier Replica. Baussaron found [Arrest](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) and a Myr to carry the equipments. Zink answered with [Vulshok Battlegear](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Battlegear) and Ogre Leadfoot. Unfazed the Frenchman dropped the Monkey-copycat, [Viridian Shaman](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) to ice the Battlegear.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm8_2.jpg)
+![](https://i.ormos.uk/66/bf/66bfa4eba432725206f7218e45f3db581e4aa13efacbb74fb2057797790e5a5f.jpg)
 
 The Shaman grabbed the equipment and brought the German crashing down to eight. Afterwards Baussaron played a blocker: Rustmouth Ogre. Daniel slumped in his chair and shook his head. He played Bonesplitter and used [Blinding Beam](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam) to screw up Pierre's math.  
  The Frenchman played another Myr to chump. That convinced Zink to sit back and played [Megatog](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megatog), but as a blocker. Baussaron loaded up his gear on the Rustmouth Ogre and sent it in. Megatog jumped in the way and ate up Zink's two artifacts. The monsters traded and Baussaron played [Tel-Jilad Archers](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Archers).

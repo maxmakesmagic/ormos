@@ -75,7 +75,7 @@ Ozmanozguney's Modern version of [Death Cloud](https://web.archive.org/web/20150
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Utopia+Sprawl)](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utopia+Sprawl)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Wildspeaker)](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker)
+[![](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker)
 
 Planeswalkers have some great synergy with [Death Cloud](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) and I certainly would have played them in my [Death Cloud](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) deck had they existed. Planeswalkers stay on the battlefield after you've cast your [Death Cloud](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) and depleted all of your resources. They provide you card advantage and value while you and your opponent are recovering after [Death Cloud](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud).
 

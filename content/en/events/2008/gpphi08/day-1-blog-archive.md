@@ -218,7 +218,7 @@ Despite many players expecting Dredge to be present only in small numbers, most 
 
 **"In the wake of Grand Prix Vancouver what has changed in the Extended metagame?"** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpphi08/Scott-Vargas.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Luis Scott-Vargas </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/27/8b/278be8a4136cc86c7dbcd555d0c1b50ce54cb7b89b282a96dbb9a9e24b9fbb50.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Luis Scott-Vargas </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Luis: "People are a lot more aware of Tron and TEPS. I expect people to be playing cards like Destructive Flow and Boil. Boil was a great sideboard card against three of the eight decks that made the Top 8 of GP Vancouver and was even good enough against two more – the blue-green Tron decks – if you had didn't have anything better to side in."
 
@@ -233,7 +233,7 @@ Luis: "People are a lot more aware of Tron and TEPS. I expect people to be playi
 
 **"In the wake of Grand Prix Vancouver what has changed in the Extended metagame?"** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpphi08/Van-Lunen.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Jacob Van Lunen </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/66/fd/66fd73c6b0a80d8e67f68c4f78597b5a0de0922576c0ecad8c60f5a56d9cc2a6.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Jacob Van Lunen </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Jacob: "TEPS is a major issue. It is an absurdly powerful combo deck that fell off the radar because of all the attention focused on Dredge. It has Slaughter Pact for Teeg and Pact of Negation for everything else. Those are the two big cards that push it over the top."
 
@@ -260,7 +260,7 @@ Craig was playing a Zoo list which included maindeck Gaddock Teeg. "It's just so
 
 ### Game 1
 
-![](https://www.wizards.com/sideboard/images/gpphi08/Rd4Krempels.jpg)
+![](https://i.ormos.uk/63/8a/638ac03246eec1227e8fa38b3772ea091480282d6bf2ebde230c50b8f70689d1.jpg)
 
 Craig mulliganed to start things off keeping a hand with Isamaru. Ben Ghost Quartered Craig's Temple Garden on turn two and Craig picked up the card to read it and then looked forlornly at the basic land he had just played. "Good thing I drew my one Mountain, huh?" 
 
@@ -274,7 +274,7 @@ Ben had another Mindslaver the following turn and drew a Vindicate that Craig co
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/gpphi08/Rd4Lundquist.jpg)
+![](https://i.ormos.uk/c7/c9/c7c94e4edeb42fd1cacbef6c8ed57776625bda7e4f441b5dedd8786dcf475fa8.jpg)
 
 Ben liked his opening cards but once again Craig sent his first seven back for something else. The next six suited him just fine and he led off with a full-sized Kird Ape. Ben was ready with Repeal to go a card deeper during Craig's attack step. Gaddock Teeg came down for Craig post attack. Ben's Ghost Quarter took out a Temple Garden but this game Craig still had his lone Mountain in his deck to fetch. Tarmogoyf promised to hold the fort for the Tron player while Craig followed up his Teeg with a pair of Kird Apes but he chose not to run them into the 'Goyf, which was joined by another a turn later. 
 
@@ -303,7 +303,7 @@ Both players sat down at 4-0 for this feature match. Jacob Van Lunen was pilotin
 
 Game 1:
 
-![](https://www.wizards.com/sideboard/images/gpphi08/Rd5Pelcak.jpg)
+![](https://i.ormos.uk/c7/0a/c70a997c81e7b69c9ee1d0b40c2fa83d6a1f872b6cf106d7d1b7d7b76c496e85.jpg)
 
 Both players kept their opening hands. Pelcak did the popular turn one play of Lightning Bolting himself, turning a Wooded Foothills into a Sacred Foundry and playing Mogg Fanatic. Van Lunen played a Bloodstained Mire and passed the turn. Pelcak swung with his Fanatic, went to 15 for an untapped Breeding Pool, and dropped Gaddock Teeg. Van Lunen's Bloodstained Mire turned into a (tapped) Godless Shrine, which was then joined by a Forest and Dark Confidant. Another self-Bolt from Pelcak followed, as he went to 12 to play a second Mogg Fanatic to take out Van Lunen's Dark Confidant. Jacob fell to 13 after Pelcak attacked with Teeg and the first Fanatic. Pelcak then played a Tarmogoyf, which Van Lunen tried to answer with Doran. Pelcak pushed all of his men into the red zone, and even Doran could not hold back the Might of Gaea.
 
@@ -315,7 +315,7 @@ Both players pondered their sideboarding decisions quietly before Van Lunen comm
 
 Game 2: 
 
-![](https://www.wizards.com/sideboard/images/gpphi08/Rd5VanLunen.jpg)
+![](https://i.ormos.uk/68/0e/680e980d8d899c93408355e8839f5d91a1daa0df0f1de1731bb8c0f03268c0c4.jpg)
 
 Van Lunen mulliganed to 6, but Pelcak kept his initial 7. Jacob eschewed Bolting himself on the play, turning his Windswept Heath into a Forest and playing Birds of Paradise. Pelcak took 2 for an untapped Blood Crypt and quickly sent the Birds packing with a Mogg Fanatic. On his second turn, Van Lunen couldn't resist taking 3, trading in his second Windswept Heath for Godless Shrine and Dark Confidant. Pelcak, effectively up two cards after his opponent mulliganed, was content to kill another of Van Lunen's creatures, using Tribal Flames to take care of the Confidant. Undeterred, Van Lunen played a second Dark Confidant, which met a swift Demise to Pelcak's Vindicate.
 
@@ -340,7 +340,7 @@ Dan O'Mahoney-Schwartz is a name familiar to anyone who has followed the Pro Tou
 
 Dan took three to lead off with a maxed out Kird Ape. Ben imprinted Wall of Roots on Chrome Mox to power out a turn one Wall of Roots to stymie the gorilla. Dan attacked with his Ape and Ben blocked. Dan took another three from a fetch land and shock land to finish off the wall with Tribal Flames for three. Ben had another to replace it and even used a mana from the fresh wall to send Matuvault in for two damage. Dan added Tarmogoyf to his board.
 
-![](https://www.wizards.com/sideboard/images/gpphi08/rd6strickland.jpg)
+![](https://i.ormos.uk/ed/1f/ed1f3b9b138a59faa29fe06ab70a8b10f543d43e981ab5ec28eaab20657e8f01.jpg)
 
 Ben untapped and played Ravenous Baloth and used Ghost Quarter on Dan's Stomping Ground. Dan found a Mountain but was now without a Forest to pump up his Kird Ape. Dan added Grim Lavamancer and Mogg Fanatic but could not find an attack in that he liked. Ben swung in with his Baloth and now Dan had to see if there were any blocks that he liked. He chose to take four and went to eight. Ben played Garruck after his attack step and made a 3/3 beast that could be conveniently sacrificed to the Baloth for four life. 
 
@@ -403,7 +403,7 @@ We know at least one Trial winner went with a different deck than the one that e
 
     *By Brian David-Marshall*
 
-![](https://www.wizards.com/sideboard/images/gpphi08/WalkingtheToptables.jpg)
+![](https://i.ormos.uk/ad/3e/ad3ebc20f2ce0e72471d1d4587c39b425a035c9d117dc9ce196c995198fba0a5.jpg)
 
 With two-thirds of Day One behind us I decided to walk the top tables and see what decks were doing well. After just looking at the first four seats of undefeated players I can tell you that Luis Scott Vargas' assessment that there were as many as fifteen different decks capable of winning a tournament seems at least half right. There were eight different decks sitting at tables 1 – 4 with 6-0 records – granted many of the players sitting there only had to play half those rounds. 
 
@@ -431,7 +431,7 @@ These two undefeated players brought very different decks to the feature match t
 
 Game 1:
 
-![](https://www.wizards.com/sideboard/images/gpphi08/rd7Berkowitz.jpg)
+![](https://i.ormos.uk/46/bb/46bb42a751b739bd70ef6bde380d986604f415ff0ffab79c2f2fda21da35f11f.jpg)
 
 Both players keep their hands. Jordan played a Bloodstained Mire, fetched a Mountain with it, and had no other first-turn play. Alex played a Sacred Foundry untapped for a Sensei's Divining Top. Jordan dropped a Goblin Piledriver on his turn. He spent some time each turn pondering what his opponent was playing, which caused Alex to urge him along. On his next turn, Jordan summoned a Goblin Warchief and attacked for 5, dropping Alex to 13. Alex went to 12 off a Windswept Heath, played Chrome Mox (imprinting Destructive Flow, giving him three colors to choose from when using the Mox), played another fetchland, and passed. Jordan played Goblin Matron (getting a Goblin Ringleader) and animated his fresh Mutavault, but Alex had Orim's Chant with kicker to stop the Goblin offensive before it could begin.
 
@@ -443,7 +443,7 @@ During sideboarding, Alex again prodded Jordan to hurry. The time spent sideboar
 
 Game 2:
 
-![](https://www.wizards.com/sideboard/images/gpphi08/rd7Kim.jpg)
+![](https://i.ormos.uk/55/91/5591b29fb83de6661a4fd05bed23ca3e57c0997f8c35290a64bc15fa7e1656b8.jpg)
 
 After both players kept their lands, Alex led off with a tapped Sacred Foundry, while Jordan fetched a Mountain and played Skirk Prospector. Alex's second-turn play was another land; on his second turn, Jordan attacked for 1, dropped Mutavault, and played the fearsome Goblin Piledriver. Meanwhile, Alex's only play was to add another land to his uncluttered board. Jordan swung for 4, then played Mogg War Marshal, sacrificing it immediately for the mana necessary to play Mogg Fanatic. Alex cycled Decree of Justice at the end of Jordan's turn, just looking for the extra card. He then played an Isochron Scepter, imprinting Orim's Chant, leaving two mana open again. Jordan activated Mutavault and swung with his team. Unable to stop the attack with Orim's Chant, Alex still had a good play as he removed the Piledriver with Lightning Helix, ending up at 12 after combat. The Scepter-Chant lock then started in earnest, with Jordan playing lands and passing the turn, and Alex using his Top to dig for a threat. He found a Tarmogoyf, which eventually ran into Mutavault, Mogg Fanatic, and two Goblin tokens. That didn't matter, as Alex had a second Isochron Scepter, this time imprinting Lightning Helix. With the Chant lock in place, Jordan's death to the Scepter was academic.
 
@@ -474,7 +474,7 @@ Both players opened on Treetop Village with a Kami of Acient Law for Rashad. The
 
 We had found one point of divergence in the two lists...
 
-![](https://www.wizards.com/sideboard/images/gpphi08/Rd8hansen.jpg)
+![](https://i.ormos.uk/d7/07/d707e969f14600c5548078c755031af99528c690feb7cb1a047beb9b1757dc3e.jpg)
 
 Rashad was able to get in for another five but Phantom Centaur from Cheeks meant no more attacking for the time being. Tarmogoyf and the underwhelming Gaddock Teeg – while an all-star in some other match-ups this guy was a legendary vanilla creature in this one. Rashad could only shake his head as Hansen played a second Phantom Centaur – he had multiple copies of the card waiting in vain for the Intrepid Hero to somehow die. 
 
@@ -488,7 +488,7 @@ Why the late audible to include the Intrepid Hero in his deck? Matt pointed to h
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/gpphi08/rd8miller.jpg)
+![](https://i.ormos.uk/e3/40/e340b8b445ee32aa419c5ea4b5554382135f634de6fd7d15f206a4beb6adf90f.jpg)
 
 Rashad led off with Treetop while Matt thought about his first turn for a while before playing Sungrass Prarie and imprinting Tarmogoyf on a Chrome Mox. 
 
@@ -509,13 +509,13 @@ Final result: Matt Hansen – 2 Rashad Miller – 0
 
 After eight rounds of play there were only six players left with unblemished records; after one final Day One skirmish the number would dwindle to three. Patrick Chapin headlined the undefeated match-ups and lugged his Split Level Blue deck over to the Feature Match tables to square off against Matt "Cheeks" Hansen and the Tallowisp deck. 
 
-![](https://www.wizards.com/sideboard/images/gpphi08/MatthewsvNagy.jpg) 
+![](https://i.ormos.uk/5f/56/5f5633be4e733a2212f0c3555b3e047f9c64efc441d8216dcaadc66642066271.jpg) 
 
 At table two Stephen Nagy, packing Domain Zoo, was playing against Paul Matthews with TEPS. Paul mulliganed in Game 1 and kept a one-land six card hand. He did not want to go to five cards with his combo deck. He was under early pressure from the Zoo player and did not find any other lands to power up his hand. He tried to muster something off the one land with a series of Rituals but when his Peer through Depths whiffed they moved onto Game 2 where his deck performed up to expectations. In the third game Nagy found himself at ten from his manabase and Paul was able to kill him off of a turn of Lotus Bloom, Cabal Ritual, Cabal Ritual, Cabal Ritual, Tendrils of Agony. 
 
 "I have been pretty lucky today," said Paul after the match.
 
-![](https://www.wizards.com/sideboard/images/gpphi08/OMSvCardin.jpg) 
+![](https://i.ormos.uk/c2/28/c228a3a45616aba820173bf616dc1e8bfb1b13a0dbe710ce0def7bdc6d6e27b0.jpg) 
 
 It was hard to tell what was giving Dan O'Mahoney-Schwartz more joy; him continuing to win with his Zoo deck or the frustration of Chris Pikula who played an identical list and could barley scrape together a game win. Dan's opponent in the final round was GP NJ Champion Guillaume Cardin who was playing a Balancing Act deck – possibly identified incorrectly as TEPS earlier. Dan took a quick one game lead but looked to be in for a rubber game as Guillaume had plenty of Invasion sac lands and a Lotus Bloom coming into play but Guillaume seemingly drew nothing but a Moment's Peace to prolong Chris Pikula's agony just a little longer.
 
@@ -534,7 +534,7 @@ It was hard to tell what was giving Dan O'Mahoney-Schwartz more joy; him continu
 
 Two 8-0 records were on the line in this one. Patrick Chapin, known for his love of the levels of Blue, brought a different level of Blue into the match, adding some more aggressive elements to the Counterbalance/Tarmogoyf package. Matt Hansen rescued Tallowisp from the remains of Ghost Dad and was hoping to live the dream of an undefeated first day. 
 
-![](https://www.wizards.com/sideboard/images/gpphi08/rd9Hansen.jpg)
+![](https://i.ormos.uk/26/19/26195c5cac7a2df0c2adb823a2be40e649f8d27b0c412f0b2d224aba21b7934f.jpg)
 
 Matt was on the play Game 1 and shipped his opening seven back for six cards he liked better. He led off with a Treetop Village, while Patrick played a Godless Shrine and Chrome Mox (imprinting Counterspell) to drop Dark Confidant on the first turn. Matt played Gaddock Teeg, which was quickly stolen by Patrick's Threads of Disloyalty. Another land from Matt meant Treetop Village would be a potent blocker, so Patrick passed his next turn without attacking. That gave Matt a window to play Chameleon Colossus, but that was soon pilfered by Sower of Temptation. Matt was allowed to keep his Phantom Centaur, however. On Matt's next draw, Patrick played a timely Vendilion Clique, sending Kami of Ancient Law to the bottom of the deck. Matt played Armadillo Cloak on his Phantom Centaur and passed the turn. While the Centaur itself is quite immune to Vindicate, its Cloak was not. Patrick sent his team into the red zone, and that got the scoop.
 
@@ -554,7 +554,7 @@ Both players made a few sideboard adjustments. Patrick was surprised that Choke 
 
 Game 3:
 
-![](https://www.wizards.com/sideboard/images/gpphi08/LoomingChapin.jpg)
+![](https://i.ormos.uk/f5/62/f5628577ba5ac5aaf7e7f487b8152b3906e05318aedd032cd44c60b75789953f.jpg)
 
 There were no mulligans this time. Both players led off with fetchlands, and Patrick played a Dark Confidant on the second turn. Matt played a Tallowisp, but the pesky Spirit was quickly Vindicated. Dark Confidant kept getting into the red zone, even in the face of a fresh Troll Ascetic when Matt lacked the mana to regenerate. Patrick added a Tarmogoyf to his side. Matt's second Troll was met with a Counterspell from Patrick. Still lacking regeneration mana, Matt chose not to block when Patrick attacked with his Confidant and Tarmogoyf, falling to 8. Patrick had another Counterspell when Matt tried putting Armadillo Cloak on his Troll. The Troll blocked Dark Confidant when Patrick swung again, knocking Matt to 3. Patrick added a Loxodon Hierarch to his team, going up to 16, and played Counterbalance. Needing destroy Patrick's two creatures or play two of his own, Matt tested the Counterbalance waters by playing Gaddock Teeg. Patrick windmilled his top card onto the table, revealing Polluted Delta. Matt got his second creature he needed to block in the form of Kami of Ancient Law.
 

@@ -50,7 +50,7 @@ There was a brief delay for a deck check and O'Connor was entertained by Olivier
 
 ### Game 1
 
-![Grim Lavamancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Lavamancer)
+![Grim Lavamancer](https://i.ormos.uk/95/ad/95adf2b8e8ce61ec8853986b91befd0cbdeac4e363ba4ff16ac8bca3c020c4dc.jpg)
 
 Henstra won the die roll and opted to play first. He started by summoning a Grim Lavamancer and followed it with a Basking Rootwalla. A Wild Mongrel slowed down the Dutch offensive. Henstra ran the Rootwalla into the Mongrel. He was on the receiving end of a monster hand from O'Connor as the Englishman pitched first a Rootwalla and a Roar to keep the Mongrel alive and then a second Roar and Counterspell to keep the Mongrel standing as the Dutchman aimed a Firebolt at its head.
 

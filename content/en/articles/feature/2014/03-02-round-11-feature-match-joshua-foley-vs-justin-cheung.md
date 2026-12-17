@@ -75,14 +75,14 @@ However, Cheung was the one to stumble on land drops, with just two, and allowed
 
 Foley quickly replaced that with [Elspeth, Sun's Champion](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) and Cheung looked like he was in trouble, until he managed to draw a second [Detention Sphere](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) two turns later.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/board.jpg)  
+![](https://i.ormos.uk/29/32/29329f720e1e1a2f0db31c3bcbbb0900335546c5e4f5f4c9df63f69a31558b8a.jpg)  
 *A quad of [Detention Sphere](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere)s keeping opposing Planeswalkers in check.* 
 
 Foley forged ahead with [Sphinx's Revelation](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for 4, restocking his hand while charging in with six Soldier tokens. Cheung was forced to use [Ultimate Price](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) on one of them, signaling that he did not have the [Supreme Verdict](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) to get out of the fix.
 
 He did have his own [Elspeth, Sun's Champion](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) though, and managed to stabilize with [Jace, Architect of Thought](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought). A few Planeswalker activations coupled with a massive Sphinx Revelation put Cheung back into the game but Foley wasn't about to give up, sweeping the board thrice with [Supreme Verdict](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)s before eventually succumbing to the onslaught of 3/3 Soldier tokens.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/cheung.jpg)  
+![](https://i.ormos.uk/17/8c/178c423e9f8022127fc1eff1a667a1d2378cada32df49ab7ee2d7ff1975adf93.jpg)  
 *Cheung recovers from a bad start to take Game One, bringing the epic 35-minute game to an end.* 
 
 **Game Two**
@@ -97,7 +97,7 @@ A brisk counter war ensued when Cheung tried to resolve [Ætherling](https://web
 
 This reduced Cheung to just a single card in his feeble grip and that was enough to convince Foley that Cheung was out of countermagic. Foley fired off [Sphinx's Revelation](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) (for more than I could count) and equalized the score by burying Cheung with card advantage and a duo of [Archangel of Thune](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+of+Thune) and [Mutavault](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/foley.jpg)  
+![](https://i.ormos.uk/3c/a8/3ca844a0e3fc392c05d17f1f6b7a35f345bc3be744d304c6de2a72c08637902c.jpg)  
 *Foley equalizes the score and both players take yet another draw.* 
 
 **Justin Cheung draws with Joshua Foley and are both at an awkward 7-2-2 record.**

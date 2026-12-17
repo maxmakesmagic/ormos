@@ -162,7 +162,7 @@ But a funny thing happened while *Eventide* was getting designed. *Shadowmoor* w
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Nurturer Initiate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nurturer+Initiate"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Safehold Duo" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Safehold+Duo"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Nurturer Initiate" src="https://i.ormos.uk/27/91/27914afe24dbd5d364daf8c69493b085e2ab3b2c28d553a404b355e04c863582.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Safehold Duo" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Safehold+Duo"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 In particular, the Initiate cycle from *Shadowmoor* trigger when a spell of the appropriate color is played and let you pay ![1 generic mana](/assets/mana/colorless1.svg) for a reward. The reward of the green [Nurturer Initiate](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nurturer+Initiate) is even to give a creature +1/+1. There was also too much similarity between Growing Elf and *Shadowmoor*'s Duo cycle, with [Safehold Duo](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safehold+Duo) getting +1/+1 until end of turn whenever you play a green spell.
 
@@ -400,7 +400,7 @@ At this point, Mark turned it into this version:
 
  
 
-![Countryside Crusher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Countryside+Crusher)
+![Countryside Crusher](https://i.ormos.uk/ff/3f/ff3fd4937146a514aec2b6d7c5e9b59df5965013ef08d08b09c5ee95d54d9c1b.jpg)
 
 You don't have to know the Secret Mechanic to know that adding this sac ability made the card better. Of course, if you did know the Secret Mechanic was, you would know that adding this sac ability made the card a *lot* better.
 
@@ -430,7 +430,7 @@ Turn 1: [Figure of Destiny](https://web.archive.org/web/20080829000000/https://g
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Umbral Mantle" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Umbral+Mantle"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Seedcradle Witch" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seedcradle+Witch"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Umbral Mantle" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Umbral+Mantle"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Seedcradle Witch" src="https://i.ormos.uk/af/bf/afbf29634ac3b6413c304fb6b61398b90ecfeeb6903adb87c13a110d5eee893c.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 [Bloom Tender](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloom+Tender) Combo #2:
 

@@ -85,7 +85,7 @@ I had stopped playing **Magic** for a little more than a year when I decided, on
 
 I said "Sure!" and went on my way with him to pay. Another soon-to-be-new friend, Amir, checked me out for the price of a draft but handed me *four* booster packs: two *Shadowmoor* and two *Eventide*. "I think you gave me one too many?" I asked. Dan saw my puzzled look and said, "You'll find out!" as he grinned from ear to ear, something I would soon learn to fear.
 
-![](http://wizards.com//mtg/images/daily/sf/sf72_demon.jpg)  
+![](https://i.ormos.uk/92/dc/92dcb0aa5806759f70eeb9ac9a4e07633d6344b257a722a1f15e2f30dd2ec0c6.jpg)  
 
 I was in for an experience like no other.
 
@@ -97,7 +97,7 @@ What I'm going to talk about today is Group Game Draft.
 
 Group Game Draft, or GGD here on out, is a Limited variant that many of you are no doubt unfamiliar with. A creation of the mixed casual and competitive group that gathers at my local store, Group Game Draft (also known as a free-for-all draft or multiplayer draft) takes drafting to a completely different place.
 
-![](http://wizards.com//mtg/images/daily/sf/sf72_4Packs.jpg)  
+![](https://i.ormos.uk/32/5f/325f7f8ee3ed40dfc0e242bafd991a47908a2975217b6df4f09edb7be3fbd979.jpg)  
 
 If you're unfamiliar with regular drafting (and its own potential fun) check out an article all about it [here](https://web.archive.org/web/20100105000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/11). Here's the scoop on how GGD is different from normal drafting:
 
@@ -112,11 +112,11 @@ There are some subtle implications to all of this and a special rule just for th
 
 Four booster packs is exactly what you think it is: more cards to pick as well as choice of any combination of booster packs to use, though keeping everyone to one set or block is recommended. Like regular drafting, by the third pack you will generally be committed to the colors you're in. However, because of the extra fourth pack, it's a little more forgiving if you don't settle down into your colors right away. For sets that are heavily multicolor, like *Shards of Alara*, you have more opportunities to grab mana fixing or multiples of powerful commons. Remember, you can use any number of a card you draft, so if you can grab a fifth copy or more of a card (like [Torch Slinger](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torch+Slinger) in *Zendikar* or [Soul Warden](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden) in ***Magic** 2010*) ahead and take it! This fourth pack, can lead to some seriously consistent decks. Since the goal is to then play a multiplayer game, the surprising power of the decks is balanced against three, four, or five other players. It only makes it fair after all!
 
-![](http://wizards.com//mtg/images/daily/sf/sf72_soulWardens.jpg)  
+![](https://i.ormos.uk/a3/d1/a3d101a130c458f9592d30959227624f570fe85210a90b4c50ab5678f0958ff7.jpg)  
 
 For those who don't enjoy drafting because they don't get all the cards they want to keep from a pack, adding the fourth pack into the mix gives more chances to pull a card you want that perhaps *doesn't* fit into your deck. Just as you can wait to settle into colors later than you usually would, you can afford to take a detour and pick that [Serra Angel](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) or [Vampire Nighthawk](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nighthawk) you really want even if your deck will be solidly red and green (and there may be added benefits to this, as you'll see later on). The fourth pack also gives you another shot at that one rare you *really* want. When I drafted a quadruple *Conflux* draft I not only got to play a domain-based deck (like everyone else) but also picked up both a [Child of Alara](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Alara)*and*[Maelstrom Archangel](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Archangel). The other bomb rare that made it into my deck was a [Banefire](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banefire) that was passed to me.
 
-![](http://wizards.com//mtg/images/daily/sf/sf72_4Cards.jpg)  
+![](https://i.ormos.uk/a4/f5/a4f571af1622bea7012b3d8a997201717f4ae46b12acf30fba96348dbce16da7.jpg)  
 
 The fourth pack makes a world of difference.
 
@@ -128,15 +128,15 @@ This limit is strictly logistical: seven and eight player games can take a very 
 
 If you're afraid of drafting because you aren't an "expert" you don't need to worry. Multiplayer games are [filled with politics](https://web.archive.org/web/20100105000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/28) that can seriously benefit someone who doesn't have the "best" deck. In fact, players who are better at the game are more likely to try to outmaneuver *each other* first since they know that, well, those other better players may just as well kill them soon. Of course you can't sit with an empty board: as you'll see very soon you'll need to put your own creatures out pretty quickly as well. Just know you're not the only one other players will be looking at when they have an untapped [Flameblast Dragon](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameblast+Dragon) on their turn.
 
-![](http://wizards.com//mtg/images/daily/sf/sf72_pyroOverDoom.jpg)  
+![](https://i.ormos.uk/60/6d/606dc119e7133fd9dada94d2a24c461edcfb0342ef47c33f399d56fbd650388a.jpg)  
 
 As an additional benefit to those unfamiliar to drafting (and we all are at first!) is that the "usual" evaluation of cards in drafting doesn't necessarily apply here. The value of cards in multiplayer can be vastly different than traditional **Magic**, a fact that can be easily missed when looking at a lot of exciting cards. While [Doom Blade](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) is a great card for spot removal, cards like [Pyroclasm](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) and [Marsh Casualties](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Casualties) become far more important since they can destroy many more creatures at once as well as creatures that are otherwise difficult to get rid of, like [Mist Leopard](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mist+Leopard) and Deft Delist. Similarly, [Kelinore Bat](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kelinore+Bat) is usually an okay pick (as it has an evasive ability, flying, and has 2 power so it can "trade up" with a [Snapping Drake](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake)) but [Windstorm](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windstorm) will clear away *everyone's* creatures with flying. Not all cards are looked at differently: [Ant Queen](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ant+Queen) can still almost singlehandedly win you the game. *Almost*.
 
-![](http://wizards.com//mtg/images/daily/sf/sf72_windstormOverBat.jpg)  
+![](https://i.ormos.uk/32/de/32de13710f3479b6a6872ae347025eacc70d41dcf6b79f2bc399dfe85228f0a2.jpg)  
 
 Even better, the opposite can be true as well. Some cards that are fairly weak in a traditional draft become impressively strong—like one-on-one underperformer [Underworld Dreams](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Dreams), which pings each player when they draw—or fantastically cool, like [Lurking Predators](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Predators), which lets me get a either a free creature (awesome!) or the opportunity to choose whether I want to draw the revealed card next if it isn't a creature (also awesome!).
 
-![](http://wizards.com//mtg/images/daily/sf/sf72_predatorWithFree.jpg)  
+![](https://i.ormos.uk/cd/58/cd58b5feb26cd51e933b5b89c830bf7dc9f59934f694027cb0fb655d099081c4.jpg)  
 
 As your group becomes more accustomed to drafting for multiplayer, you will start see cards that are "worth" more outside of multiplayer being passed around later. Not only do the drafts get more exciting when you think you know what others are trying to do, because they will gravitate to the strategies that seem to work better (hint: they don't always work!), but you also have *even more* shots to take a card you need elsewhere for regular **Magic**. I've seen single-target removal, like [Doom Blade](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) and [Hideous End](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+End), go as late as midway through the pack!
 
@@ -146,7 +146,7 @@ As your group becomes more accustomed to drafting for multiplayer, you will star
 
 What this rule really gets at is that you *want* to be attacking to deal damage, dealing damage with [burn spells](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=burn+spells) and [life-draining effects](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=life-draining+effects), or otherwise actively damaging your opponents as often as possible. It's something you probably want to do anyway, but you get a reward for it too. Neat, huh?
 
-![](http://wizards.com//mtg/images/daily/sf/sf72_20.jpg)  
+![](https://i.ormos.uk/13/ad/13ad62a00f76fb6fa9bb2c058299d3a9a3a032588865591e68c855f36bc55047.jpg)  
 
 While the cost of attacking into an opponent is often a risky situation, the Rumble Rule changes this to an advantage—if you hit enough times you can bring out something absurdly good or difficult to cast, or *both*, if you happen to have something like [Progenitus](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus) in your sideboard. Instants and sorceries that are off the colors of your deck but would otherwise be great to play, like [Sleep](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep), can be used to surprise or switch up a situation. You can even grab a land or other mana fixer you need to cast the cards in your hand; fixing some mana troubles can mean the difference between sitting duck and sitting pretty!
 
@@ -174,7 +174,7 @@ So what happened in my first GGD? I ended up drafting a fun but slow blue and bl
 
 Even after assuring everyone at the table that "I'm not the guy you want to kill!" there were two things that everyone agreed on: a 6/6 unblockable creature that rips two cards out of anyone's hand, while drawing myself one, was pretty cool (he was wearing his own helmet after all!), and a 6/6 unblockable creature that rips two cards out of anyone's hand, while drawing myself one, is really, *really* scary for someone to have. Politics unfortunately led to the resolution that before my next turn came around I was to be knocked out of the game, which was an easy task due to my already low life total and lack of a reasonable defense. Looking back now I keep thinking: "If I had only dropped a few more blockers before bringing out the big guns ...."
 
-![](http://wizards.com//mtg/images/daily/sf/sf72_ghastlord.jpg)  
+![](https://i.ormos.uk/b6/83/b68381bfeaf1b611c5bde1c58705bad7d36cb349d9197deb0e410ad08c45834a.jpg)  
 
 After getting finished off, which let my killer Rumble out his [Deity of Scars](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deity+of+Scars), my next draw would have been a well-timed and much-needed [Murkfiend Liege](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murkfiend+Liege).
 

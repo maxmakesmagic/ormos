@@ -172,7 +172,7 @@ render_recovery:
   - Recollect
   occurrences: 343
 ---
-![](https://www.wizards.com/sideboard/images/usnat06/jss_banner.jpg) 
+![](https://i.ormos.uk/70/bf/70bff117a51d6dd40f0a9eca9d9a3f7c8f90d5cb1b97f6c099a2eb700c289cd2.jpg) 
 
 The 2006 Junior Super Series Championship took place alongside U.S. Nationals at The Magic Weekend - a four day convention of everything Magic. There were 220 competitors signed up to vie for $100,000 in scholarship prizes. The field was culled to everyone with a 5-4 record or better after nine rounds. After 13 rounds it was cut to the Top 8 and single elimination.
 
@@ -188,7 +188,7 @@ Pranay Mohan of Austin, Texas - and last year's 13-year-old division winner - wo
 
 ### Top 8 Profiles
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/jss_seaverp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ryan Seaver</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/70/ab/70ab0a010ee98584ccd2b8d3e2da404de74158f3bb7e7f3b014eea5b18f1d031.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ryan Seaver</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Ryan Seaver
 
@@ -231,7 +231,7 @@ Pranay Mohan of Austin, Texas - and last year's 13-year-old division winner - wo
 
 ### Keith Yackley
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/jss_yackleyp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Keith Yackley</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ed/e1/ede15279b94ac7a94bc86d280af0e4ef5b3f6894b50aae493ad1dde0f444014c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Keith Yackley</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:**16
 
@@ -272,7 +272,7 @@ Pranay Mohan of Austin, Texas - and last year's 13-year-old division winner - wo
 
 ### Jacob Gosche
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/jss_goschep.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jacob Gosche</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ab/f2/abf24df747eb466534cb0324a84d3741cd732b5600fca14667765cc8eed7b260.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jacob Gosche</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 15
 
@@ -313,7 +313,7 @@ Pranay Mohan of Austin, Texas - and last year's 13-year-old division winner - wo
 
 ### Blaine Hatab
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/jss_hatabp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Blaine Hatab</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/28/02/2802caa87d8312cd490fd9be7cfdb89d42d154962893a9ded1a0974c6e11671c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Blaine Hatab</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 16
 
@@ -354,7 +354,7 @@ Pranay Mohan of Austin, Texas - and last year's 13-year-old division winner - wo
 
 ### Stuart Benson
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/jss_bensonp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Stuart Benson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/39/26/39267aad5f5a50c053a9d083ace564d842bbb6e8ec04a4e2c27e52b6cb252747.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Stuart Benson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 15
 
@@ -395,7 +395,7 @@ Pranay Mohan of Austin, Texas - and last year's 13-year-old division winner - wo
 
 ### Arthur Stewart
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/jss_stewartp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Arthur Stewart</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/68/da/68dab1743c257f6e19be6eb7ba5d1e64124d20741372b9f1c919bd29c124f0e5.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Arthur Stewart</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 16
 
@@ -436,7 +436,7 @@ Pranay Mohan of Austin, Texas - and last year's 13-year-old division winner - wo
 
 ### Trent Turnbull
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/jss_turnbullp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Trent Turnbull</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/10/7c/107ce95cfd77c3dd3ea1e090c818beaad115e89c651f5d14652c777c31dfc577.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Trent Turnbull</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 15
 
@@ -476,7 +476,7 @@ Pranay Mohan of Austin, Texas - and last year's 13-year-old division winner - wo
 
 ### Sam Todd
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/jss_toddp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sam Todd</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/70/2f/702f0a572a0c5b789b5df59334234087f7685cd039e8ddd9a1c53bbca01aa14d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sam Todd</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 15
 
@@ -1054,7 +1054,7 @@ Pranay Mohan of Austin, Texas - and last year's 13-year-old division winner - wo
 
 ### Quarterfinals: Blaine Hatab (Heartbeat) vs. Stuart Benson (French Weenie)
 
-![](https://www.wizards.com/sideboard/images/usnat06/jss_hatabbenson.jpg)
+![](https://i.ormos.uk/ca/9c/ca9ce99f92b262bd359b5194e46ceeb0618756a913f0792b613c28d8cfd7dbed.jpg)
 
 In the first game of this match the Azorius deck got off to the expected early rush with Hound of Konda and Weathered Wayfarer. Blaine had all the cards in his hand to win but a freshly cast Azorius Guildmage was giving him fits. Blaine was able to resolve Weird Harvest. Although Stuart was able to stifle the first two attempts to transmute Drift of Phantasms, Blaine had more than enough gas to get the first game. 
 
@@ -1064,7 +1064,7 @@ Blaine Hatab defeated Stuart Benson 2 - 0
 
 ### Quarterfinals: Jacob Gosche (French Weenie) vs. Keith Yackley (Solar Flare)
 
-![](https://www.wizards.com/sideboard/images/usnat06/jss_goscheyackley.jpg)
+![](https://i.ormos.uk/ee/30/ee309ffb21b6b1fb76ffbf74e636ca05cbbb236fa5f246c288c3aeb4cd6a3c20.jpg)
 
 Jacob stumbled coming out of the gate in Game 1. Keith got to Angel of Despair - hitting a karoo - before Jacob could mount his own offense. Remand delayed the arrival of Azorius Guildmage long enough for the Angel and Kokusho to swoop in for Game 1.
 
@@ -1076,7 +1076,7 @@ Jacob Gosche defeated Keith Yackley 2-1
 
 ### Quarterfinals: Sam Todd (Solar Flare) vs. Trent Turnbull (Solar Flare)
 
-![](https://www.wizards.com/sideboard/images/usnat06/jss_toddturnbull.jpg)
+![](https://i.ormos.uk/23/ea/23ea868b7b4e0342e939788a65c42b91a07db59bd1267de05ae4e9d65e41d623.jpg)
 
 Uggh! Thankfully the match was only best two out of three. The match only went two games but they were both excruciatingly long wars of attrition. Each player had graveyards taller than their decks and few blows had been struck on either side. IN each game it was the last fattie that finally did it with Trent finding Kokusho in one game and Ink-Eyes in the other. 
 
@@ -1091,7 +1091,7 @@ Trent Turnbull defeated Sam Todd 2-0
 
 Arthur Stewart, the returning third-place JSS finisher from 2005, was ready to try again in the Top 8 for a win this time. They casually talked about what had happened in their past matches, and how they could make this one fun.
 
-![](https://www.wizards.com/sideboard/images/usnat06/jss_stewartseaver.jpg)
+![](https://i.ormos.uk/23/76/2376844f7d492284dc8b8967af5c500c5aa3613f1cc6d4266717def33b39dfd9.jpg)
 
 "I don't think we can draw unless you Shining Shoal me."
 
@@ -1157,7 +1157,7 @@ Last year's finalist, Jason Rosselini was hanging out along the rail to support 
 
 Blaine loved his matchup in the semifinals, having 4-0'd this archetype in the Swiss. In fact, the rise of the Solar Flare deck on MTGO was what led him to audible into Heartbeat only last week. His version of the deck has two copies of Invoke the Firemind and two Mountains instead of splitting up the threats. He had a little something special in mind in case he got Extracted. 
 
-![](https://www.wizards.com/sideboard/images/usnat06/jss_semi2.jpg)
+![](https://i.ormos.uk/2e/bb/2ebb9bf42ef20d09fea743a8a2e8d25034dc45bd9fbd7824b8ca692ed41ef226.jpg)
 
 Despite his positive outlook, Blaine fell in the first game when he could not defend his hand from Persecute. Yosei and Miren the Moaning Well were enough to maker that hole too deep to climb out from although he easily took the second game while I was checking on the other semifinal match. 
 
@@ -1171,7 +1171,7 @@ Blaine Hatab defeated Trent Turnbull 2-1
 
 "I think I am going to need more kiseki," sighed Arthur as he sat down for his match with Jacob. I watched Arthur play against Gavin Verhey in the next to last round of the Swiss. The matchup was the same as the one against his semi's opponent. Referring to Kaji's quote prior to the Charleston finals, Arthur claimed he needed a miracle to win this pairing. 
 
-![](https://www.wizards.com/sideboard/images/usnat06/jss_semi1.jpg)
+![](https://i.ormos.uk/25/ec/25ecb3f8b41ffe1ec8ca7b51a490ca29a50ac56f95c1a31750e8b5708601e8ea.jpg)
 
 One small problem… Arthur had already invoked "Kiseki" when he played Gavin. The win allowed him to draw his final round and assure back-to-back Top 8 appearances in the Championships. Would it work twice?
 
@@ -1193,7 +1193,7 @@ Blaine was afraid of this matchup. Throughout the Top 8 he had been keeping a wa
 
 Blaine won the coin flip, which was essential to his survival in this match. He played a turn two Sakura Tribe Elder. Even as Arthur Boomeranged a land he looked dejected. "You have Kodama's Reach…obvs."
 
-![](https://www.wizards.com/sideboard/images/usnat06/jss_stewartf.jpg)
+![](https://i.ormos.uk/a7/46/a7468a6ede17ac3fba0e0a52ad1613db9cd47f687ac0698494def1f73f010ad0.jpg)
 
 Actually, he had three Kodama's Reaches. Despite another Boomerang, as well as a Stone Rain, Blaine had a ridiculous mana advantage. "You drew three Reaches? Are you a king?"
 
@@ -1207,7 +1207,7 @@ Blaine obliged and they both reached for their sideboards.
 
 "That draw was ridiculous," marveled Arthur.
 
-![](https://www.wizards.com/sideboard/images/usnat06/jss_stewarthatab.jpg)
+![](https://i.ormos.uk/43/d6/43d648787ed1e01922ddc4a7704287b80c02b05d625693e2cebe763946ba9212.jpg)
 
 "It was pretty good against you," conceded Blaine. "Against anyone else it might have been 'eh' but against you it was the nuts."
 
@@ -1223,7 +1223,7 @@ Not far at all.
 
 "I need a good draw," chanted Arthur. "No Reach, no Elders, no counters…"
 
-![](https://www.wizards.com/sideboard/images/usnat06/jss_hatabf.jpg)
+![](https://i.ormos.uk/2f/99/2f99e3cd6c7098e689dd9f5d3787b3f0ce50c97a7914bc3234360724796194a0.jpg)
 
 "So what you really mean is you need me NOT to have a good draw."
 
@@ -1237,7 +1237,7 @@ One uncounterable Wildfire later, he was right.
 
 Congratulations to the 2006 Junior Super Series Champion Arthur Stewart. Arthur won $10,000 in scholarship prizes and also took the trophy for the highest finisher in the 15 and older division. 
 
-![](https://www.wizards.com/sideboard/images/usnat06/jss_stewartcheck.jpg) 
+![](https://i.ormos.uk/13/39/1339dc3ded58b7e009beca609e7689a8bacc5a1d15591ed7b441902b603a9f02.jpg) 
 
 ### Final Standings After 13 Rounds of Swiss
 
@@ -1246,14 +1246,14 @@ Congratulations to the 2006 Junior Super Series Champion Arthur Stewart. Arthur 
   
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/usnat06/jss_hatab.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Blaine Hatab, 2nd (15+) </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/11/29/112980ee69f8a9e7380ac5d3ce2fa0263997d2f47ff9a952164a9bb664cd39c5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Blaine Hatab, 2nd (15+) </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/usnat06/jss_gosche.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jacob Gosche, 3rd (15+)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/35/91/35916bb3256275a9fc781ceb374c8d62973d24baeffb3ad6c5432b7bb3e1eb44.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jacob Gosche, 3rd (15+)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/usnat06/jss_trent.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Trent Turnbull 4th (15+)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/71/d8/71d8c6542b5ecec9f3c43221e1f832420a7ba32b44217fa1c01f8ca7f6e0256e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Trent Turnbull 4th (15+)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/usnat06/jss_pranay.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pranay Mohan 14yo Division Champion (16th overall)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/21/0c/210ce9241c747b5e547074d329b87e471484dee712b8360ab734d3cacee77aa4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pranay Mohan 14yo Division Champion (16th overall)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/usnat06/jss_beeler.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Beeler 13yo Division Champion (11th overall)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/00/83/0083143b798bd226c528628da539bb217abba405c9e445c4dac2d79b74f5dfea.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Beeler 13yo Division Champion (11th overall)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/usnat06/jss_trejo.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Trejo 12yo- Division Champion (46th overall)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2c/04/2c0436aa852a0714014ef8ee38e39679019117d49b10aee324ecb77a089cd894.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Trejo 12yo- Division Champion (46th overall)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>

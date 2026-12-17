@@ -93,7 +93,7 @@ render_recovery:
   - Moriok Scavenger
   occurrences: 68
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/sf1.jpg) As this bracket of the top 8 had four Germans, it was given that one would reach the finals. Reinhard and Stefan are battling for that slot right now. Reinhard won GP Genova a few months ago but Stefan has his first top 8 here. He is also living in Munich and winning a GP in his hometown has to be an additional motivation.
+![](https://i.ormos.uk/eb/23/eb233737b9dd0b0e7cec5f77eeeb5406f9fa6a000aa1d1e5b384604ecab11db8.jpg) As this bracket of the top 8 had four Germans, it was given that one would reach the finals. Reinhard and Stefan are battling for that slot right now. Reinhard won GP Genova a few months ago but Stefan has his first top 8 here. He is also living in Munich and winning a GP in his hometown has to be an additional motivation.
 
 Reinhards deck seems to be superior with Solar Tide, Triskelion and Lodestone Myr along with plenty of artefact removal. Stefan has some power as well with Leonin Sun-Standard and Loxodon Warhammer. Reinhard won the die roll and chose to play first.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a684.jpg)
+![](https://i.ormos.uk/09/63/0963354fb2baeae41d95400b8609f0bd816c786be63e5d0c0b48d76f0cdfc998.jpg)
 
 Pro Tour Sandiego の初日突破ラインは 4-2-1 の 13 point。  
  辛うじてそのライン上に踏みとどまった檜垣は、Standing を確認しながら高ぶる気持ちを抑えられなかったという。
@@ -78,7 +78,7 @@ Pro Tour Sandiego の初日突破ラインは 4-2-1 の 13 point。
 SBJ：今回の Pod が発表されたときの感想は？  
  檜垣：そら、オイシイようなキッツイような複雑な気持ちでした。（苦笑）
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a681.jpg)
+![](https://i.ormos.uk/10/94/109402f3f91bbd1fd8beed3c8d5021c5631931c8a1dd8e0c9b3bb42e5583b805.jpg)
 
 SBJ：なるほど、それで実際はいかがでしたか？  
  檜垣：ローリーさんにアドバイスしていただいたってのもあるんですけど、とにかく徹底した協調ドラフトでした。僕も《リスの巣/Squirrel Nest》を Finkel と Geertseen に配ってますし、そのかわり《操作室/Chamber of Manipulation》がある状況で《獣の墓場/Animal Boneyard》も取らせてもらえたし、Budde から《文化交流/Cultural Exchange》もまわってきましたから。...日本人はクラッシャーで糞野郎というイメージが少しは払拭できたかなあ（笑）

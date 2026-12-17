@@ -1649,7 +1649,7 @@ render_recovery:
 
 This draft was about two very different teams with remarkably similar strategies. Nova is made up of a grizzled Pro Tour veterans including Gab Tsang, who last saw Sunday action in 1997. He was at the forefront of Canadian Magic for many years, and although he does not play nearly as much as he used to, Gab was the only player David Rood would team with besides Gabriel Nassif.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/sf2draft_nova.jpg"><br><i>Tsang, Rood and Nassif confer on colors.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c3/6d/c36d5e8c14bd8000213d2b1b6d5df752f00b4ae31bfe777e6fb66881bda6b232.jpg"><br><i>Tsang, Rood and Nassif confer on colors.</i></td></tr></tbody></table>
 
 The trio approached each draft yesterday in a reactive fashion, preferring to allow their opponents to "kick off" when given the choice. Ideally this allowed them to position their colors based on their match-ups and more than once they were able to make their opponents desert their precious first two picks based on how the packs flowed. 
 
@@ -1673,7 +1673,7 @@ No Spin won the coin toss and elected to receive. The opening pack started out w
 
 The second pack was more challenging as Nassif got the only pick for Nova and there were plenty of staple cards to go around. Nassif looked to his teammates for counsel as to what to take between Honden of Infinite Rage and Ryusei the Falling Star. He took the dragon and the Japanese team swooped up the Honden, Kitsune Blademaster, and Ronin Houndmaster. Gab Tsang stayed the white course with Hundred-Talon Kami while Rood wheeled Brutal Deceiver and Sokenzan Bruiser -- a clear message for Kenji to stay away from red. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/sf2draft.jpg"><br><i>Similar strategies led to mid-draft color shifts.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fe/f1/fef181987e3a484e80adb1ae19a776fb23265fe6bb5a5d2a76c5d86a478b6ac1.jpg"><br><i>Similar strategies led to mid-draft color shifts.</i></td></tr></tbody></table>
 
 Kaji opened up Earthshaker and One Spin had two players vying for red when Saito took Yamabushi's Flame on the other side of the table. Kabuto Moth in the middle of that solidified Kenji with several of the top white commons. Tsang made a move for black with Nezumi Cutthroat and Rood got his favorite card on the weekend -- Soratami Mirror-Guard. Nassif took his third color and with Kami of the Hunt and by the nods of his teammates had found his base color. 
 
@@ -1695,7 +1695,7 @@ Tomohiro Kaji: Red-Black with one Honden in each color and Kumano
  Kenji Tsumura: Blue-white with double Mystic Restraints, Blademaster, Moth, and Soratami Savant.  
  Tomoharu Saito: Black-green, although he had to hope the packs fell his way since he was scrambling after green for only two packs of Champions with six packs of Betrayers to make it happen. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/sf2draft_spin.jpg"><br><i>Kaji, Tsumura, and Saito had to rethink their plan.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/22/5c/225c46ca03f360d19a7c9ccf2b61cf39f01515a1f3fc9502845443f6eecc6e23.jpg"><br><i>Kaji, Tsumura, and Saito had to rethink their plan.</i></td></tr></tbody></table>
 
 Betrayers kicked off with a First Volley for Rood and a defensively drafted Horobi's Whisper for Nassif. It was Cohort, Palliator, and Loam Dweller for the Japanese who may have made a mistake by letting Three Tragedies reach Tsang. On the play it would give him and excellent fifth-turn foil to Kumano. He also picked up a Kami of the False Hope on that wheel. Nova has the little fog guy high in their liquid pick order and claimed to like him better than Waxmane Baku in some matchups. 
 

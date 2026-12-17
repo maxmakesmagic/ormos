@@ -80,7 +80,7 @@ render_recovery:
 ---
 Legacy is a great format with a breadth of options, depending on what you're trying to do. If you're looking to play a combo deck, there are seemingly endless options, ranging from the suicidal "Oops! All Spells" to something a little more resilient, like today's deck.
 
-![Food Chain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Food+Chain)
+![Food Chain](https://i.ormos.uk/86/9e/869ed5a4839e79e9c08ed1e1dd8135bbe1d3670fdca5d60e39e02dd15215c921.jpg)
 
 With [Food Chain](https://web.archive.org/web/20140320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain) and [Misthollow Griffin](https://web.archive.org/web/20140320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misthollow+Griffin) (which is searchable via [Manipulate Fate](https://web.archive.org/web/20140320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manipulate+Fate)), you can create as much mana as you'd like, although you can only cast creature spells with it. As it turns out, there are some powerful creatures available in Legacy! [Tidespout Tyrant](https://web.archive.org/web/20140320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidespout+Tyrant) can bounce all of your opponent's permanents, whereas [Emrakul, the Aeons Torn](https://web.archive.org/web/20140320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) might kill your opponent outright. 
 

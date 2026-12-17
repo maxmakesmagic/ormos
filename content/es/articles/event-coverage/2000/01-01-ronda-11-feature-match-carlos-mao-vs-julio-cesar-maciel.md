@@ -44,7 +44,7 @@ archive_source:
   sha256: 33a05d09137deaaf5371370e56a477ace3ada12f9b25020eaff1076335099119
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/932.jpg)*Carlos Mao vs. Julio Cesar Maciel*
+![](https://i.ormos.uk/e3/1e/e31eaf6abfa9941edf401461c8bb7210c51a12e6521680ba9f7726203a4b5a05.jpg)*Carlos Mao vs. Julio Cesar Maciel*
 
 Duelo de locales en la ronda 11 del Grand Prix, donde se enfrentan el mazo de control Azul-Blanco y Negro de Carlos Mao, contra la agresividad del Rojo-Negro-azul de Julio Cesar.
 

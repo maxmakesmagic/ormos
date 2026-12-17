@@ -77,7 +77,7 @@ render_recovery:
 ---
 While Christoph Huber and Rubens Campana may not be household names just yet, both have managed to put themselves on the top of this year's Worlds standings coming into Round 12 and the first match of Legacy, meaning readers at home might want to take note of them now; either could be the next World Champion. Rubens, a journalist, hails from Brazil, while Christoph, a business student, made the trip to New York from Switzerland.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r12_campana.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brazil's Rubens Campana</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/46/65/4665bdbd3e940a2427d3cf852c4af5e1cd2d60836a931bdbca015f6781c447ac.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brazil's Rubens Campana</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Huber won the die roll and after both players verified the round had begun they had at it. Neither needed a mulligan and Huber led off with a Wasteland though he had no one-drop. Campana did in effect, leading with a Wasteland of his own and using it to destroy his opponent's first land. Flagstones of Trokair was up next for Huber and was matched by a Volcanic Island from Campana. When Huber followed up with a City of Traitors into Crucible of Worlds Campana called for a pause. He Brainstormed, presumably looking for a Force of Will, and went into the tank to consider his options. He put one card back to the top of his deck, then slowly put the second back? Would the Crucible resolve, giving Huber a possible Wasteland lock? A Daze said no but set Rubens back to no land on board.
 
@@ -103,7 +103,7 @@ Christoph opted to bring his Chalices back in for the rubber game, while Rubens 
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r12_Huber.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Switzerland's Christoph Huber </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7a/36/7a364c88087f329f2d31768e43f516769d8351c95270776b8b0798c9ad0cefa8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Switzerland's Christoph Huber </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Neither player needed a mulligan for their final game and Christoph led with Wasteland and Mox Diamond discarding a second Wasteland into no counterspell from Campana. A second Mox Diamond also got the okay from his opponent and a first turn Crucible of Worlds hit play for the Swiss competitor. That did not mean good things for the Threshold player, whose mostly non-basic manabase would suffer from the double Wastelands under Crucible. Rubens did not have a counter, and when Huber re-played a Wasteland from his graveyard and then tried to blow up Campana's Tropical Island on the following turn the Brazilian made Stifle, forcing Huber to go to zero lands by using his second copy of the nonbasic to do the job.
 

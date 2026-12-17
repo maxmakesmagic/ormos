@@ -164,7 +164,7 @@ The deck certainly has some strange choices. I am not a huge fan of two-ofs in a
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Imperious Perfect" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Imperious+Perfect"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Nettle Sentinel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nettle+Sentinel"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Imperious Perfect" src="https://i.ormos.uk/90/91/909140b4304066f2edb9e37502b260621d7e677eaf0ff996079446ce50c76587.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Nettle Sentinel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nettle+Sentinel"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 [Nettle Sentinel](https://web.archive.org/web/20090813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel) is a card that we have seen quite a bit of over the end of last year and much of this year, but this is the first "regular" deck where I, at least, have seriously considered it. The Sentinel is actually an over-performer in this deck, though it can take a moment to understand exactly how it fits into the map of the deck and its game plan.
 
@@ -176,7 +176,7 @@ There are a fair number of two-mana green spells in this deck, but you don't alw
 
 [Nettle Sentinel](https://web.archive.org/web/20090813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel) is also superb with the signature card of this deck, [Giantbaiting](https://web.archive.org/web/20090813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting). I pulled this off only once in the seven tournament matches I played preparing for this article: You can open up on [Nettle Sentinel](https://web.archive.org/web/20090813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel), get in on turn two, and then play another creature (untapping the [Nettle Sentinel](https://web.archive.org/web/20090813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel)). On turn three, you can play [Giantbaiting](https://web.archive.org/web/20090813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting), tapping both creatures to double up the [Giantbaiting](https://web.archive.org/web/20090813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting), and in so doing, untap the [Nettle Sentinel](https://web.archive.org/web/20090813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel). This gives you a hefty 10 power for your turn-three attack, 12 with a [Bramblewood Paragon](https://web.archive.org/web/20090813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon) on the battlefield.
 
-![Bramblewood Paragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bramblewood+Paragon)
+![Bramblewood Paragon](https://i.ormos.uk/ea/b1/eab13e4dbfb5a9130cfc8d36c8e05c0586f4b5d90ef3dba726c8701e32f5dd4e.jpg)
 
  
 
@@ -347,6 +347,6 @@ If you want to try playing this deck, after a dozen or so matches, I can say tha
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Boggart Ram-Gang" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Boggart+Ram-Gang"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Chameleon Colossus" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chameleon+Colossus"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Boggart Ram-Gang" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Boggart+Ram-Gang"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Chameleon Colossus" src="https://i.ormos.uk/bf/16/bf1637adaf7db7923936c4a498364d744df3021d518f2187283c3409de43ba6a.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 I currently have Bob's deck on my very short list (along with the Conley Woods Jund Mannequin deck and Grixis Mannequin) for PTQ play this weekend. The only reservation I have is [Baneslayer Angel](https://web.archive.org/web/20090813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) ... How am I supposed to beat that gal again? Please! Give me a [Broodmate Dragon](https://web.archive.org/web/20090813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon). :)

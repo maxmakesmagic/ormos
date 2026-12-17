@@ -135,7 +135,7 @@ render_recovery:
   - Spy Network
   occurrences: 123
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a947.jpg)
+![](https://i.ormos.uk/93/91/93919ed0eb7f89993ade007fcbc2e56623998434be4c80a496c28f8185d5bfb6.jpg)
 
 Recent Invitational Champion Jens Thoren may not be the most flamboyant player, but his steely-eyed consistency is hard to ignore. That applies equally to Brian Kibler, who likes to spice up his performance with the occasional overbearing shirt. Today Thoren is looking for payback for the 2-1 bashing Kibler handed him in the Online Extended portion of the Invitational. 
 
@@ -157,7 +157,7 @@ Thoren's last out was Shepherd of Rot. He brought Kibler to eight, then four, an
 
 Thoren 1 - Kibler 0 - Draws 1
 
-![](http://www.wizards.com/sideboard/images/pthou02/a962.jpg)
+![](https://i.ormos.uk/b6/73/b673f6db4394bd4aea6dd52fedc1e3b6eee2ef28c8d7a022f14e75c61382d4f7.jpg)
 
 This time around Thoren had to go to six. He started with Taskmaster and Kibler feared Sparksmith. It was just Shepherd of Rot, and then Nantuko Husk. Kibler hadn't done anything on his third turn, prefering to cycle Renewed Faith. Then had nothing on his fourth turn.
 
@@ -175,7 +175,7 @@ Thoren didn't even blink. However, his stoicism was very little help when Kibler
 
 Thoren 1 - Kibler 1 - Draws 2
 
-![](http://www.wizards.com/sideboard/images/pthou02/a960.jpg)
+![](https://i.ormos.uk/04/49/04499c1e415bf210a65e69d05d6f57c9c397a153546988694138cf0d0877b840.jpg)
 
 From the crowd, Zach "The Baby Faced Assassin" shouted: "Kibler! I believe in you!" Jeff Fung countered by removing his visor and donning a Sweden baseball cap.
 

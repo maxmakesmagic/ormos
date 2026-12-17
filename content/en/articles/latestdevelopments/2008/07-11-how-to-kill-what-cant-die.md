@@ -99,7 +99,7 @@ But as I wrote eight weeks ago, "[Answers Need Answers](https://web.archive.org/
 
 In that article I focused mostly on *Shadowmoor* block's wither and -1/-1 counters as answers to persist, as well as white answers like [Oblivion Ring](https://web.archive.org/web/20080711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) and [Condemn](https://web.archive.org/web/20080711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn). Now *Eventide* adds a new answer to persist and other graveyard recursion with a hybrid instant you can play in white decks, black decks, or white-black decks: Unmake.
 
-[![Unmake](http://archive.wizards.com/magic/images/mtgcom/products/Eventide/images/wlws6hd50s_EN.jpg "Unmake")](https://web.archive.org/web/20080711000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/eventide/spoiler)
+[![Unmake](https://i.ormos.uk/ee/58/ee585e90a868dae5a2df1ab7f03b58a202233bbc6297ab2a79e444edbbd418c3.jpg "Unmake")](https://web.archive.org/web/20080711000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/eventide/spoiler)
 
 So a question arises: If R&D makes persist to beat up removal spells, and then we make removal spells to beat up on persist, was there any point to making persist at all?
 
@@ -146,7 +146,7 @@ So what is a good [Wrath of God](https://web.archive.org/web/20080711000000/http
 
 Click here to see it:
 
-![Hallowed Burial](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl45_4kswifyn.jpg "Hallowed Burial")
+![Hallowed Burial](https://i.ormos.uk/3a/3f/3a3fdbd329f873040e30d32bdc02643d13d84845d29781c5a5e911de84d7078c.jpg "Hallowed Burial")
 
 ### Deader than Dead
 

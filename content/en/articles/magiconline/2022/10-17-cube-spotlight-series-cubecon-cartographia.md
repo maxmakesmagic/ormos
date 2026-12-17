@@ -81,7 +81,7 @@ I'm John Terrill of the [*Cultic Cube* YouTube channel](https://www.youtube.com/
 
 *CubeCon Cartographia* is a cube that encourages you to find novel ways of plotting out decks whose pieces work in harmony. The format is defined first and foremost by its deep access to lands. We stray from the path of Cube tradition by breaking Singleton for fetch lands—there are two copies of each fetch land here. Mana fixing is very good! Moreover, we have many lands that *do things*, from destroying permanents and making tokens to buying back your graveyard. This abundance of lands allows more of your draft picks to find their way into your main deck instead of languishing in the sideboard.
 
-*   [![Barbarian Ring](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barbarian+Ring)](https://web.archive.org/web/20221017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Ring)
+*   [![Barbarian Ring](https://i.ormos.uk/51/1f/511fd121ddfcbd56874739f83622d2a8768af49f9576342cc567a637615412cd.jpg)](https://web.archive.org/web/20221017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Ring)
 *   [![Castle Ardenvale](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Castle+Ardenvale)](https://web.archive.org/web/20221017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Ardenvale)
 *   [![Takenuma, Abandoned Mire](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Takenuma%2C+Abandoned+Mire)](https://web.archive.org/web/20221017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takenuma%2C+Abandoned+Mire)
 *   [![417820](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=417820)](https://web.archive.org/web/20221017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=417820)
@@ -96,7 +96,7 @@ A second hallmark of the cube is its number of planeswalkers: zero! Here, you co
 Enchantments run wild across the land of *CubeCon Cartographia,* and the terrain fairly hums with magical energy*.* The enchantress archetype is one that you can absolutely explore here. It's based in Bant colors, but there are deep options for enchantments across the color pie. This strategy can be tuned for explosive, all-in power that suits up enchantment creatures and leverages inexpensive enchantments that affect the board to continue beating down.
 
 *   [![Archon of Sun's Grace](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archon+of+Sun%27s+Grace)](https://web.archive.org/web/20221017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archon+of+Sun%27s+Grace)
-*   [![Rancor](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)](https://web.archive.org/web/20221017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)
+*   [![Rancor](https://i.ormos.uk/27/2f/272f8d2eb526299086c65cb312c5711a87298ccf5ac3a2af92bad1e573401445.jpg)](https://web.archive.org/web/20221017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)
 *   [![Seal of Fire](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seal+of+Fire)](https://web.archive.org/web/20221017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire)
 *   [![Aphemia, the Cacophony](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aphemia%2C+the+Cacophony)](https://web.archive.org/web/20221017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphemia%2C+the+Cacophony)
 

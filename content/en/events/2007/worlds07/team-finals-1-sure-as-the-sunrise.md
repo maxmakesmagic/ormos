@@ -88,7 +88,7 @@ render_recovery:
 ---
 The stress levels were high for the Team 1 half of the Team Championships, but not for reasons one might normally imagine for a game worth thousands of dollars. It seemed the Austrian team had scheduled their flight home for Sunday evening instead of waiting for the more prudent Monday, apparently not expecting any of the four members of the team to be playing on Sunday. That meant the group was at risk of missing their flight and having to re-schedule, a potentially costly move. The Swiss team, on the other hand, was simply under the normal amount of pressure that comes with playing high-profile **Magic**, and it was going to be interesting to see if that played a role in how their match played out.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/tf1_gennari_huber.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Raphael Gennari and Christoph Huber of Switzerland.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/53/f2/53f21f2c62fb49ae2ac9c3a0a642032fd5dc5a871c735941d1d67547010c6d73.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Raphael Gennari and Christoph Huber of Switzerland.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 After the first few turns the boards stood as such: the Austrian players each had three lands with Helmut representing blue-red and Reitback on black-white. David also had the only creature for his team with Burrenton Forge-Tender, which had whittled the Swiss players down to 29. Across the table Gennari and Huber had each managed three land drops as well with a Blind-Spot Giant for Gennari and Woodland Changeling for Huber. The 2/2 had managed to get an attack in putting the Austrians at 28.
 
@@ -102,7 +102,7 @@ The game was quickly turning into a blowout. Switzerland was leading 29–11 wit
 
 In an attempt to get back into things Reitbauer played an Oblivion Ring of his own, targeting the Ring his opponents had played. That returned his Plover Knights and gave him a formidable blocker and all of a sudden, with Helmut’s Silvergill Douser made more potent by a Deeptread Merrow, it looked like they might be able to climb their way back into things.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/tf1_reitbauer_summersberger.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Reitbauer and Helmut Summersberger of Austria.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/75/2d/752d1d0e8c87df71ae31d4945255120c575f93add31f440b753c1b0d7097443c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Reitbauer and Helmut Summersberger of Austria.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Of course, the Swiss certainly weren’t going to do any favors for them. Gennari drew for his turn and quickly showed a Consuming Bonfire targeting the freshly returned Plover Knights. That allowed his team’s creatures to get in for 2, putting the Austrians on a precarious 9 life. When the Swiss players got their next turn they made a Sunrise Sovereign. David and Helmut had little to say on seeing the rare, offering up a simple “Yep” in unison.
 
@@ -110,6 +110,6 @@ The Swiss quickly turned their entire team sideways and the Austrians tried to c
 
 After the match the teams congenially offered each other their decks to review. “No removal!” Helmut complained, motioning to his. The players laughed together about Gennari and Huber’s first picks pack five: Profane Command and Thundercloud Shaman. Needing to catch their flight, the Austrians bowed to take their leave.
 
-![](https://www.wizards.com/sideboard/images/worlds07/tf1_shake.jpg) 
+![](https://i.ormos.uk/87/9a/879a308a415772245f6d77e5a0d9bd3b69b3ce87d5b184025471d71af17a9f47.jpg) 
 
 Switzerland defeats Austria at the Team 1 table, so the results of the match now hinge on what happens at the other table.

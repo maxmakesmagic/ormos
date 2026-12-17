@@ -53,7 +53,7 @@ archive_source:
   sha256: df8ad20f97a046abf329d24063874d6bfd4d71615f17802772e058f285fe45eb
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a947.jpg)
+![](https://i.ormos.uk/85/64/856415c9c0f7f7b676c9e2a4fded9836e2982cec9841196ddf282557b28504df.jpg)
 
 This was a big moment for Shuuhei Nakamura. A longtime disciple of Tsuyoshi Fujita, today they find themselves opposite each other in the "B" seat. Nakamura is joined by his friends Naoki Kabouchi and Kimio Imai, and together they have bested their opposition to win a spot in the Top 4. Fujita is with his perennial sidekick/enforcer, Masayuki Higashino and hope that making their third man Takayuki Nagaoka will reap dividends where none have come before. It's worked so far. Two more match wins will give them another title to add to their resume.
 

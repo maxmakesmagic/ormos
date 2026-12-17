@@ -115,7 +115,7 @@ It's all down to this...eight players per team, three rounds, and a 10-point dif
 
 [.](https://www.youtube.com/watch?v=vt8fmxofuoY)
 
-[![](https://media.magic.wizards.com/image_legacy_migration/vi/JgQW3pVpheU/0.jpg)](#)[![](https://media.magic.wizards.com/image_legacy_migration/vi/vt8fmxofuoY/0.jpg)](#)
+[![](https://i.ormos.uk/37/c3/37c3f3627d3de5c5801d90e07737347c2463ec7d214039737e87d0df02f11b3e.jpg)](#)[![](https://i.ormos.uk/64/5d/645dcf37c8188cbdd6a377fdbd521902b51fd2e6bbbb34fe319d68b787e5c822.jpg)](#)
 
 ## Friday, 1:45 p.m. – Down to the Wire
 

@@ -65,7 +65,7 @@ render_recovery: []
 
 *Terry Mansfield (US Air Force, stationed in Japan)*
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPNAGOYA00/images/sun90.jpg"><br>&#10;			Godzilla drafts in the semifinals.</td>&#10;		</tr><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPNAGOYA00/images/sun94.jpg"><br>&#10;			Godzilla drafts versus Masato Club in the semifinals.</td>&#10;		</tr><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPNAGOYA00/images/sun95.jpg"><br>&#10;			Jun Nobushita drafts in the semifinals.</td>&#10;		</tr><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPNAGOYA00/images/sun96.jpg"><br>&#10;			Mike Long drafts his deck.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/bd/5a/bd5a4b0652c22048cabb6feeb052e741c78fcab7d4e40c4c591d5590f23e26f0.jpg"><br>&#10;			Godzilla drafts in the semifinals.</td>&#10;		</tr><tr><td><img alt="" src="https://i.ormos.uk/c9/aa/c9aaffa25507aced92fb19dbfc1e8ccf0ac6d8aa1f33a20887665d3873cd1cc3.jpg"><br>&#10;			Godzilla drafts versus Masato Club in the semifinals.</td>&#10;		</tr><tr><td><img alt="" src="https://i.ormos.uk/fc/89/fc89dd0b8aacc553de0ccaa9010735a2eff1d7fe544003e92441816d557411f2.jpg"><br>&#10;			Jun Nobushita drafts in the semifinals.</td>&#10;		</tr><tr><td><img alt="" src="https://i.ormos.uk/1a/83/1a83aeae3eddba3b4b9d36760862476a2960a878856b0a69e688256029a87ee1.jpg"><br>&#10;			Mike Long drafts his deck.</td>&#10;		</tr></tbody></table>
 
 **Bob Maher vs. Tadayoshi Komiya**  
  Bob played blue/green and Tadayoshi Komiya played blue/black.

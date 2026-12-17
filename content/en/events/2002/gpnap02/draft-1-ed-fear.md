@@ -119,7 +119,7 @@ render_recovery:
   - Tremble
   occurrences: 98
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a934.jpg)
+![](https://i.ormos.uk/5c/18/5c18f0eef77b6e331975c92819e67d56e3c9d6de98edabb4ba60a29a3d4e5074.jpg)
 
 Although Fear never earned a career Top 8, he was becoming a staple on the Pro Tour a year ago, with a string of solid finishes including a Top 16 placing at the World Championship. Then, at Pro Tour-Chicago, Fear was ejected from the tournament and subsequently suspended by the DCI for a year as he drew a card out of his sideboard. 
 

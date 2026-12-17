@@ -1432,7 +1432,7 @@ render_recovery:
 
 ### 2003 Masters Chicago Final Standing
 
-![](http://www.wizards.com/sideboard/images/ptchi03/224.jpg)**1\. Franck Canu (FRA)-UBG Opposition**  
+![](https://i.ormos.uk/d4/f9/d4f9898ec869aab755f0e17021a94aecfc1d71472c5e5b6819ab3a1ca9d31fd0.jpg)**1\. Franck Canu (FRA)-UBG Opposition**  
 **2\. Ken Ho (USA)-UG Madness**  
 **4\. Antoine Ruel (FRA)-Psychatog**  
 **4\. Neil Reeves (USA)-Psychatog**  

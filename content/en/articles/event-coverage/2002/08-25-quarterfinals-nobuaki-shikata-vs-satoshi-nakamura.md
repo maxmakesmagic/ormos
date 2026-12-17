@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a941.jpg)
+![](https://i.ormos.uk/59/27/59274bec95542def19fa8e7740e2e1af17a57ab8e0237f9c7415d11eec850800.jpg)
 
 Sapporo has to be a lucky city for Satoshi Nakamura. He won the first Grand Prix - Sapporo, and now he's ended a lengthy shortage of top finishes with a Top 8 appearance this weekend. His opponent is Nobuaki Shikata, a powerful Constructed player who has Top 8's at Grand Prix - Hiroshima and "The Finals". He teams with Masashiro Kuroda and Masahiko Morita, and all three brought the same deck to this event. Morita and Shikata made Top 8, with Kuroda finishing in the Top 32. Now he's got a shot to win it all, and take his first premiere title.
 
@@ -69,7 +69,7 @@ Nakamura drew [Aether Burst](https://web.archive.org/web/20020825000000/https://
 
 Shikata 1 - Nakamura 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a940.jpg)
+![](https://i.ormos.uk/00/8a/008a79bf867cd47c4b6517d5f5485170ae4039f4d548a2e16443bc86014a620b.jpg)
 
 Nakamura mulliganed a five land, [Aether Burst](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst), [Envelop](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop) hand to start. He kept three land, [Wonder](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder), [Envelop](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop) and [Aquamoeba](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba). Shikata kept his hand quickly.
 

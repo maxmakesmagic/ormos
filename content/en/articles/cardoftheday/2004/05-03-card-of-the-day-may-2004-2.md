@@ -222,7 +222,7 @@ Serene Sunset's effect is unusual because it gives green the ability to pick and
 #### Future Sight
 
 *Onslaught* rare.  
- The first version of this card was costed at ![Blue Mana](https://magic.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](https://magic.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](https://magic.wizards.com/images/Symbols/blue_mana.gif). In the words of one developer: "That lasted about a day." 
+ The first version of this card was costed at ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif). In the words of one developer: "That lasted about a day." 
 
 **Card of the Day - mardi 4 mai 2004**
 

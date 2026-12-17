@@ -52,7 +52,7 @@ Extended has such a vast card pool, that many serious combo decks can be constru
 
  
 
-![Enduring Ideal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring+Ideal)
+![Enduring Ideal](https://i.ormos.uk/c9/43/c943eaab66c88be220436aff3ecab87e7b4bde97ec806e163dea1f7a5077351d.jpg)
 
 [Enduring Ideal](https://web.archive.org/web/20071013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal), or as the Japanese call it, \*gasp\* Epic (you have to gasp. I swear they do it every time), spends the first few turns of the game building up its mana and resources for one massive turn, usually on turn three or four, in which they play [Enduring Ideal](https://web.archive.org/web/20071013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal) and begin to lock you out of the game. I know what you're thinking. It's only one enchantment a turn. Well, when the first two enchantments in play are [Dovescape](https://web.archive.org/web/20071013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovescape) / Decree of Silence and [Form of the Dragon](https://web.archive.org/web/20071013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon) / [Solitary Confinement](https://web.archive.org/web/20071013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solitary+Confinement), you had better hope you packed your [Indrik Stomphowler](https://web.archive.org/web/20071013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indrik+Stomphowler)s. Form of the "five you" only usually takes three hits to end the game in this format.
 

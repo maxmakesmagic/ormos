@@ -44,7 +44,7 @@ archive_source:
   sha256: 8a4473fb47f809fd4432da16906b74a7683c5546ba2ec70601102b7892229489
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a923.jpg)*Eugene Okin*
+![](https://i.ormos.uk/37/2a/372a3f85e336be21071be8a9405887333ee468b780a5d478ef9c59dcdb831e7f.jpg)*Eugene Okin*
 
 Okin came all the way from Russia with the usual stance for an Eastern player: calm, silent and extremely precise in every move. Alejandro, on the other hand, just had to skip over the Pyrenees to reach Biarritz with his usual Spanish, or better yet, Latin, good humor, dramatic faces and constant comments.
 

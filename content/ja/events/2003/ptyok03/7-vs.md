@@ -269,7 +269,7 @@ render_recovery:
   - Skinthinner
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a885.jpg)本日最後のフィーチャーは今日だけで3回目の大礒と田代。グランプリ京都ベスト8同士の対戦となった。
+![](https://i.ormos.uk/28/b9/28b96dbaacb0738be85c7aa296b2e68f117d0170c6c1627baf35914309e82a0b.jpg)本日最後のフィーチャーは今日だけで3回目の大礒と田代。グランプリ京都ベスト8同士の対戦となった。
 
 2人とも5-1なのでここは勝負を選択、どちらが本日の成績を6-1として明日有利に戦えるようになるか注目の対戦である。
 
@@ -291,7 +291,7 @@ render_recovery:
 
 大礒はマリガンし、マリガン後のハンドは沼1枚のみだがスタート。早速森を引く強運ぶりをみせつけ、《戦慄の葬送歌/Dirge of Dread》サイクリングから3枚目も無事引くが最初に出した《腐れざる喧嘩屋/Embalmed Brawler》は田代の《羽ばたく戦士/Wingbeat Warrior》が表帰り除去される。
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a886.jpg)
+![](https://i.ormos.uk/6e/b6/6eb65447ce2e15b137a0e8acef46b014781b01766c737327b2aab9e51e3274e8.jpg)
 
 大礒は《ワイアウッドの伝令/Wirewood Herald》から《幸運を祈る者/Wellwisher》、変異を呼ぶが田代の陣営は《羽ばたく戦士/Wingbeat Warrior》、《栄光の探求者/Glory Seeker》、《運命の標を示す者/Beacon of Destiny》しかいないためいまいち押し切れない。
 

@@ -73,7 +73,7 @@ Today on Daily Decks, we'll be looking at one of the more hateful strategies you
 
 This deck can lock out the opponent in many other ways besides Chalice. Wasteland plus [Crucible of Worlds](https://web.archive.org/web/20151210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) will ensure your opponent never has lands to cast their spells. Even if they have a few basics in play, [Nether Void](https://web.archive.org/web/20151210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Void) will make it very difficult to resolve spells. [Night of Souls' Betrayal](https://web.archive.org/web/20151210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+of+Souls%27+Betrayal) and [Ensnaring Bridge](https://web.archive.org/web/20151210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) lock out any creature strategy.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+the+Void)](https://web.archive.org/web/20151210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
+[![](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)](https://web.archive.org/web/20151210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chains+of+Mephistopheles)](https://web.archive.org/web/20151210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chains+of+Mephistopheles)
 

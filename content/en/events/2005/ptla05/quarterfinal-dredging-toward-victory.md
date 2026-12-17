@@ -84,7 +84,7 @@ render_recovery:
 ---
 Ryuichi Arita did not get the matchup he was looking for. Kenji Tsumura's elegant Dredgeatog deck has many strong answers for Arita's threats, along with a Life from the Loam card-advantage engine that is almost impossible for Arita to stop. His deck got him this far, but facing down not only Psychatog and counters but Pernicious Deed and Putrefy as well, with Isochron Scepter and Chrome Mox, and taking home three games was going to be even harder.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/q_aritatsumura.jpg"></div><div><i>Two powerful Japanese players battled for the right to move on to the semifinals.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/db/dc/dbdcae61436060ef9883d5c5ef6fb4bcec3860209e2a034464e6e95c2d250116.jpg"></div><div><i>Two powerful Japanese players battled for the right to move on to the semifinals.</i></div></td></tr></tbody></table>
 
 His new weapon was that he has seen Tsumura's exact list, which is far more valuable to him than Arita's relatively conventional list is to Tsumura. Could Tsumura's deck have weaknesses that an aware opponent can exploit? Both players have Cunning Wish sideboards, but even Tsumura's sideboard seemed to anticipate this matchup. While Arita can bring in Exalted Angel, the five cards in Tsumura's sideboard that are not targets for Cunning Wish are Duress and Viridian Shaman - and Tsumura has so few cards to take out that Viridian Shaman would remain in the sideboard. 
 
@@ -104,7 +104,7 @@ Arita had managed to gain a substantial edge on cards and Tsumura used his secon
 
 Arita used Wrath of God to clear away the Psychatog that was nibbling away at him, but with all four copies of Wrath of God gone, he had to Counterspell the Tog's replacement on the next turn. Now his hand had nothing but multiple copies of Mana Leak and Orim's Chant, with his only hope seeming to be the Brain Freeze still sitting in his sideboard. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/q_arita.jpg"></div><div><i>Arita had to churn through the mana math in Game 1.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/09/06/0906db0716eebd92385872efd0156241a98e1ace26c96d680042618a731496d4.jpg"></div><div><i>Arita had to churn through the mana math in Game 1.</i></div></td></tr></tbody></table>
 
 With only six cards in Arita's library, Tsumura went for a Pernicious Deed and Arita went into the tank. He had assembled all of his Orim's Chants and several counters for backup, but did he have enough spells to go through Tsumura's library? A third Psychatog forced a Prohibit from Arita as he continued to dig for the final Cunning Wish. He would need to fire off seven copies of Brain Freeze to pull off the win and had only 14 mana to do it with, but he had assembled his hand carefully the entire game and that would be enough. 
 
@@ -134,7 +134,7 @@ Tsumura traded off cards in rapid fashion and begun using his Life from the Loam
 
 Arita 1, Tsumura 2
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/q_tsumura.jpg"></div><div><i>Tsumura's Psychatog loved seeing Life from the Loam hit play.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/c1/83/c1835a20b01e8edcc52be9c17bcc27f9c52d985dd7eced2d3385bdf3e52e2aa8.jpg"></div><div><i>Tsumura's Psychatog loved seeing Life from the Loam hit play.</i></div></td></tr></tbody></table>
 
 ### Game 4
 

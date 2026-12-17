@@ -44,7 +44,7 @@ archive_source:
   sha256: 5217efabdf64574cb0aff462166f2ab7885d55e7ad3ea73ae21fd6674c80bec0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a184fdkibler.jpg)*Brian Kibler in the final draft*Brian Kibler entered to Top 8 Draft as the 2nd seed. Shortly after the draft completed, the players were seated to begin deck building. I joined Brian just as he began laying out his cards.
+![](https://i.ormos.uk/c1/e7/c1e7e87ae8e40974d7f7fd769dd54bc7532ce95601fca7eba1eac8283a1a9c78.jpg)*Brian Kibler in the final draft*Brian Kibler entered to Top 8 Draft as the 2nd seed. Shortly after the draft completed, the players were seated to begin deck building. I joined Brian just as he began laying out his cards.
 
 **Brian Kibler:** I wanted to force Blue/White, I did that every previous draft. I was sitting with Mike (Emmert) to my right, and I was hoping he'd avoid white because everyone at the table pretty much knew I had a preference for that color.  
 **Ben Bleiweiss:** Well, your deck didn't end up Blue/White at all!

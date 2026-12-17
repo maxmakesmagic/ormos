@@ -52,7 +52,7 @@ Going into this final round of the day, Olivier Ruel is playing for Top 8 … ye
 
 Ruel kept his opening seven while Nakamura had to mulligan. The first play of the game was an [Orzhov Signet](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Signet) from Nakamura, which got hit by a [Repeal](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal) from Olivier. The Frenchman then followed up with a Master of Impediments and passed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/fm15_oruel.jpg)*Olivier had a spot in the Top 8 on the line in Round 15.*
+![](https://i.ormos.uk/d4/fa/d4fa60f43af3e0ff73a26a05a5a205bddc7f4c7201e3308eb2507f594ec90318.jpg)*Olivier had a spot in the Top 8 on the line in Round 15.*
 
 Shuhei ramped up to a [Helium Squirter](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helium+Squirter), but with just the one monster on the board, he was on the back foot against the Master of Impediments and the [Cytoplast Root-Kin](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cytoplast+Root-Kin) that joined it.
 
@@ -70,7 +70,7 @@ The game at this point became draw-go for Olivier, who was rather on the back fo
 
 Both players kept for Game 2, and Olivier had the first play of the game, on the draw, with an [Izzet Signet](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Signet). A [Centaur Safeguard](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Safeguard) came out from Nakamura, and Ruel answered with [Simic Ragworm](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Ragworm).
 
-![Helium Squirter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helium+Squirter)
+![Helium Squirter](https://i.ormos.uk/cc/e5/cce56f4b473c62cbb808ba33e9c508bb89fb00f8f13f326cafa3a61ed22370d0.jpg)
 
 The Ragworm could only trade with Shuhei's Safeguard, and when Nakamura played a [Benevolent Ancestor](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benevolent+Ancestor), it looked that he wouldn't be much good on the attack. The trade looked better and better for Ruel, so he took it, and followed up with a [Silhana Starfletcher](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhana+Starfletcher). This would be good at blocking a flying [Helium Squirter](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helium+Squirter) for Nakamura, and was also Olivier's only black source. He used it the following turn to play [Shambling Shell](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell), who was joined by a [Terraformer](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terraformer). Shuhei, meanwhile, was content to get a monopoly on the air force, with [Freewind Equenaut](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freewind+Equenaut).
 
@@ -85,7 +85,7 @@ Shuhei pulled one back, and it would be the final game for all the marbles.
 
 Olivier had what appeared to be a slightly tricky hand for the third game, as after playing two lands he simply windmill slammed the top card of his deck into play, and luckily for him, it was an [Izzet Signet](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Signet).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/fm15_nakamura.jpg)*Nakamura struck back to win Game 2.*
+![](https://i.ormos.uk/df/bf/dfbf0087980cafb17670e6454de0d922e5e9a933e05b46f6f19f5382a7d8cb07.jpg)*Nakamura struck back to win Game 2.*
 
 Nakamura struck back to win Game 2.
 

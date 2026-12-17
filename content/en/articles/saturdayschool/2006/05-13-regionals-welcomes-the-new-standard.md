@@ -479,7 +479,7 @@ hand and returns before the upkeep is over, it can be forecast again since it's 
 
 * * *
 
-<figure class="card-frame"><a><img alt="Anthem of Rakdos" src="http://www.wizards.com/global/images/magic/general/Anthem_of_Rakdos.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Anthem of Rakdos" src="https://i.ormos.uk/58/2f/582fbbbb3a3312166241856995ef9e92b78dbf8fb22cd0b33346c869fdc5a80f.jpg"></a></figure>
 
 **Q**: What would happen if I had two Anthems of Rakdos out, and attacked with a creature? Would each double the damage dealt by the other infinitely? --Dakota W.
 

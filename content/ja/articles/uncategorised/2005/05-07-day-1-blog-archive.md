@@ -90,7 +90,7 @@ render_recovery: []
 
 フィリーでこれから展開されるブロック構築戦を考える上でのキーワードというのはいくつもあるわけだが、間違いなく日本の皆さんへと真っ先にお伝えすべきはZvi Mowshowitz（アメリカ）という人物のことになる。彼は[プロツアー東京の決勝戦で藤田剛史を退けて](https://web.archive.org/web/20050507000000/http://archive.wizards.com/sideboard/jparticle.asp?x=pttok01/jp29)インベイジョンブロック構築を制覇した稀代のデッキビルダーであり、日本でもDuelist Japan誌などに翻訳稿がたびたび掲載された有名なコラムニストである。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb1.jpg)*フィラデルフィアで我々が注目すべきテーマは…今後の情報戦のあり方だ。*
+![](https://i.ormos.uk/b1/6c/b16c795daef6b09be44f8903df48925714ffb1d53ae67b2584e16798bd20285b.jpg)*フィラデルフィアで我々が注目すべきテーマは…今後の情報戦のあり方だ。*
 
 どうしてそのZvi Mowshowitzがキーワードなのかというと、彼が有料制のフォーラム上で神河ブロック構築のデッキ構築とフォーマット分析の詳細を連載したからだ。
 
@@ -110,7 +110,7 @@ render_recovery: []
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb_karsten.jpg)*Frank Karsten*
+![](https://i.ormos.uk/4e/29/4e29b772def65d729dff7a588bc5d5a038b970df0c37c5a452acab23356bb3bd.jpg)*Frank Karsten*
 
 緒戦ではKarstenが開幕ターンを《今田家の猟犬、勇丸/[Isamaru, Hound of Konda](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda)》からスタートし、2ターン目に《梅澤の十手/[Umezawa's Jitte](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)》、3ターン目にも《八ツ尾半/[Eight-and-a-Half-Tails](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eight-and-a-Half-Tails)》と《灯籠の神/[Lantern Kami](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+Kami)》を追加するという素晴らしい序盤攻勢となった。4ターン目には《灯籠の神》が《十手》を装着し、戦闘後には2体目の《灯籠の神》を追加。5ターン目には《脂火玉/[Tallowisp](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tallowisp)》も登場した。
 
@@ -132,7 +132,7 @@ render_recovery: []
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb_shuhei.jpg)*中村修平は《山賊の頭、伍堂/Godo, Bandit Warlord》を巧みに操って最初の賞金を手にした。*
+![](https://i.ormos.uk/92/41/9241c443fd6ec6ab38269544c230eced3c649db7675730da4163182682f24084.jpg)*中村修平は《山賊の頭、伍堂/Godo, Bandit Warlord》を巧みに操って最初の賞金を手にした。*
 
 二本目を取り返した中村に追い風が吹いたか、あるいはKarstenがツキを手放してしまったか。
 
@@ -150,7 +150,7 @@ Frank Karstenは先手ダブルマリガンを強いられ、5枚のハンドに
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb_nuijten.jpg)*《けちな贈り物/Gifts Ungiven》で2枚の《明神》を出されて困惑するJulien Nuijten*
+![](https://i.ormos.uk/81/95/81958d9fdc251d9849aa7157d3676d08fa9946ee9cc8d4ec816ca0ade2c7550f.jpg)*《けちな贈り物/Gifts Ungiven》で2枚の《明神》を出されて困惑するJulien Nuijten*
 
 世界が注目する藤田剛史のデッキ（をプレイする中村修平）が第1ラウンドでフューチャーマッチに招待されたわけだが、続く第2ラウンドでも今大会の日本勢としては一大勢力となった"KDW"のデザイナーである石田格（東京）がスポットライトの下に呼び出された。相手は昨年度の新人王にして世界王者、オランダのJulien Nuijten少年。ちなみに、ネイティヴな本当の発音ではジュリエン・ナウテンと発音するようだ。
 
@@ -185,7 +185,7 @@ Nuijtenはかなり悩んだ末に青い二枚のカードを石田の手札へ�
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb_ishida.jpg) *Kobito Deck Winsで勝利を飾った石田格*
+![](https://i.ormos.uk/44/27/44273d8b13c95870d9efcf12a98fadf928a60ea20a69ec4cf62491ac978aa2f9.jpg) *Kobito Deck Winsで勝利を飾った石田格*
 
 二本目では双方が《鼠の墓荒らし/[Nezumi Graverobber](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Graverobber)》をサイドインしていたようだが、先にこのシステムクリーチャーを機能させることに成功したのが石田だった。皮肉にも、Nuijtenが《精神の槍/[Psychic Spear](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Spear)》でディスカードさせた《北の樹の木霊/[Kodama of the North Tree](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree)》が墓地からすぐさま《冒涜する者、夜目/Nighteyes the Desecrator》のリアニメイト能力で戻ってきてしまったりするのだ。
 
@@ -208,7 +208,7 @@ Nuijtenはかなり悩んだ末に青い二枚のカードを石田の手札へ�
 
 Gabriel Nassif謹製、噂の《星の揺らぎ/[Sway of the Stars](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars)》デッキをプレイするプロツアー・コロンバス王者のPierre Canaliが日本の藤田剛史とフューチャーマッチで対戦することになった。藤田のデッキは第1ラウンドのフューチャーマッチに招待された中村修平のデッキと同じで、もちろん藤田自身がデザインしたものである。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb4_canali.jpg)*プロツアー・コロンバス優勝のPierre Canali*
+![](https://i.ormos.uk/9e/8c/9e8ca61ca542153be40022a826562e832a062cddb43a894eec049eb4358dc89d.jpg)*プロツアー・コロンバス優勝のPierre Canali*
 
 さて。ダイスロールに勝利して先手を取ったPierre Canaliだったが、ゲームで最初にノンランドパーマネントを設置できたのは後手の藤田剛史で、それは開幕第1ターン目の《師範の占い独楽/[Sensei's Divining Top](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)》だった。しかし、Canaliにとっても最序盤のマナの加速ではまったく申し分の無い展開となり、2ターン目に《桜族の長老/[Sakura-Tribe Elder](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)》を、3ターン目に《木霊の手の内/[Kodama's Reach](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach)》をプレイして![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)と4色のマナを網羅し、4ターン目には《春の鼓動/[Heartbeat of Spring](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring)》を設置してからの《頭蓋の摘出/[Cranial Extraction](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction)》で藤田の《龍の牙、辰正/[Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tatsumasa%2C+the+Dragon%27s+Fang)》を迷わず指定した。そう、もはやお互いの手の内はそれぞれのチームメイト経由の情報で明らかなのだ。
 
@@ -222,7 +222,7 @@ Gabriel Nassif謹製、噂の《星の揺らぎ/[Sway of the Stars](https://web.
 
 …すると、本当にCanaliはここでフィニッシャーを展開できない。《氷の橋、天戸/[Tendo Ice Bridge](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendo+Ice+Bridge)》をセットしてから《木霊の手の内/[Kodama's Reach](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach)》と《頭蓋の摘出/[Cranial Extraction](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction)》をプレイしただけだったのだ。しかも、一度は藤田のライブラリーをしっかりと確認したはずのCanaliがうっかりと《緊急時/[Time of Need](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need)》をここで指定してしまい、《頭蓋の摘出》はいわゆる空撃ちとなってしまう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb4_fujita.jpg)*抜群の勝負強さを見せた藤田剛史*
+![](https://i.ormos.uk/31/d8/31d8f84fca6694d07e36e5bdfee05a3a5266da4f9070359b10cdf28737c356ca.jpg)*抜群の勝負強さを見せた藤田剛史*
 
 これで息を吹き返した藤田剛史は、リセット後の第2ターン（第9ターン）目に《大蛇の支援者/[Orochi Sustainer](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Sustainer)》、第3ターン（第10ターン）目に《木霊の手の内》と経由して《潮の星、京河/[Keiga, the Tide Star](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga%2C+the+Tide+Star)》、《潮の星、京河/[Keiga, the Tide Star](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga%2C+the+Tide+Star)》、《昇る星、珠眼/[Jugan, the Rising Star](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jugan%2C+the+Rising+Star)》とドラゴンを3ターン連続で召喚というモードに突入。絶好調の大攻勢だ。
 
@@ -241,7 +241,7 @@ Gabriel Nassif謹製、噂の《星の揺らぎ/[Sway of the Stars](https://web.
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_buddebye.jpg) *Kai Buddeはなんと第4回戦にByeを獲得。*
+![](https://i.ormos.uk/74/58/7458cbb5ec3f7a92b330c8e2393fb7f635461866fd0f606ae75fc3310b4dd137.jpg) *Kai Buddeはなんと第4回戦にByeを獲得。*
 
 《旅行者の凧/[Journeyer's Kite](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journeyer%27s+Kite)》でマナを加速させる黒白のコントロールデッキで3勝0敗という素晴らしいスタートを果たしたKai Buddeは、なんと第4回戦に不戦勝（Bye）を獲得し、労せず125ドルを掴み取るという幸運に恵まれた。通常のスイス式では不戦勝は下位にしか発生しないわけだから、これこそトリプルエリミネーションならではの椿事といったところだろう。
 
@@ -252,7 +252,7 @@ Gabriel Nassif謹製、噂の《星の揺らぎ/[Sway of the Stars](https://web.
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb6_asahara.jpg)*独自の《明神》デッキで神河ブロック構築へとアプローチしてきた浅原晃*
+![](https://i.ormos.uk/c9/e6/c9e61109da7c360ff6aaf5566c2be4d5627534ca3ab321e5e1db506efdab32b7.jpg)*独自の《明神》デッキで神河ブロック構築へとアプローチしてきた浅原晃*
 
 石田格とはまた違ったアプローチで構築された「明神」デッキの浅原晃が、世界王者のJulien Nuijtenと「生き残りマッチ」を初日最終戦に繰り広げることとなった。ともに3勝2敗というラインであり、コントロールデッキ対決というわけでもある一戦だ。
 
@@ -278,7 +278,7 @@ Gabriel Nassif謹製、噂の《星の揺らぎ/[Sway of the Stars](https://web.
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb6_nuijten.jpg) *Julien Nuijten*
+![](https://i.ormos.uk/2d/10/2d10e85c96ae3f369a0a51a5f3f7a242024112ca5f8a3ac4b7b29ebc593f3d12.jpg) *Julien Nuijten*
 
 かなり大量のカードをサイドボードから投入した浅原は、いわゆる変形サイドボード戦略をとったようだった。
 

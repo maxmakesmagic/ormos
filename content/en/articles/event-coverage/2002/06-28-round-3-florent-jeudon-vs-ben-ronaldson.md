@@ -44,7 +44,7 @@ archive_source:
   sha256: ae1feaf9c7e3fb0f746a42d8ab626cdf25590f1d76611cd51d0e4d1de9dffb6e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a951.jpg)
+![](https://i.ormos.uk/0c/3a/0c3a94a9b87723137b997905a7c7556c6d024f101221ab7b8429334adb620e10.jpg)
 
 They are not only two "household" names in European **Magic**, above all they are known for being two of nicest and politest players in Europe. Florent is mostly known for being a member of Black Ops (along with the Ruel brothers) but is also a very strong Limited player on his own.
 
@@ -76,7 +76,7 @@ Florent took a mulligan. Ben came out strong with Benevolent Bodyguard, Mesmeric
 
 That happened to be Cephalid Aristocrat, which was bigger than Ronaldon's creatures. So the Englishman was forced to sit back and play extra creatures. Florent played Battlefield Scrounger and a second Aristocrat to totally seal the table.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a952.jpg)
+![](https://i.ormos.uk/d5/f4/d5f41e8391de6a6e7bad3a5834882495196f2c107a1a0a2466d31e639405b7d6.jpg)
 
 Having seized control of the table Jeudon tried to get his Execute back by using Patriarch's Desire on the Fiend but Ronaldson saved it with his Bodyguard. When the Florent felt brave enough to swing with everyone Ronaldson looked at his Advocate. 
 

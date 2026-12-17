@@ -44,7 +44,7 @@ archive_source:
   sha256: 6f09d19079f2eb2ec6441a48db971f49f2b2d72a1696b387809a67e65fab624d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a405.jpg)
+![](https://i.ormos.uk/27/6f/276fcdda06fe7c4040fa82c24b9476f69c4354b16cfe50fc1092e88d8983f508.jpg)
 
 With Justin Gary's victory over John Larkin, it guaranteed an all-YMG finals. It turned out he would face Rob Dougherty and his mono-black Reanimator. He was confident his Cogniv-Oath would be up to the task. That's the thing about Justin Gary, he's always confident. Dougherty, veteran of countless Top 8's, was much more laid-back about the whole affair. 
 
@@ -118,7 +118,7 @@ Gary 1 - Dougherty 1
 
 No Change
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a379.jpg)
+![](https://i.ormos.uk/fe/a5/fea534f86eabaef4e05d2cb961208dae3565fc1e8ca698f57b57a011f047ac73.jpg)
 
 Gary kicked off Game 3 with island, go. Dougherty's swamp, go was just as impressive. However, he was glad to see no turn-two Oath hit the table. Gary had an [Accumulated Knowledge](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge) at end of turn, then tapped out for [Pernicious Deed](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed). Dougherty's [Phyrexian Negator](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Negator) got ready to force it off the table. He had one mana open after stopping the incoming Negator, but Dougherty could not, or chose not to take advantage.
 
@@ -192,7 +192,7 @@ Gary untapped and played Oath.
 
 Neither player budged for a turn, when Dougherty Tutored up [Entomb](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb), untapped, and then Cabal Therapied away [Accumulated Knowledge](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge) from Gary while seeing [Palinchron](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron) and [Living Wish](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish). Gary did nothing with his next turn, and Dougherty [Entomb](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb)ed [Nether Spirit](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Spirit). That let Dougherty get rid of [Living Wish](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a439.jpg)
+![](https://i.ormos.uk/27/31/2731c33da2e83f071e632abdb2cedd7417aaf816b4c8ad1258a03e1ee499f7d8.jpg)
 
 Again, Gary drew a land. Dougherty didn't have anything to do with his Spirit so he left it in the graveyard. Both players drew and played lands. Gary hit seven. He tapped out for [Palinchron](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron). With its come into play ability on the stack Dougherty Edicted it. He Edicted Gary's incoming [Treetop Village](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) for good measure.
 

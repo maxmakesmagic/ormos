@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Justin Hovdenes is a level 2 judge from Rapid City, South Dakota. The 27 year old small business owner is also the 2010 Judge Article of the Year winner. His article, which explains how the layers in *Magic* work, earned him the top prize which was full sponsorship to the 2010 World Championships in Chiba, Japan. The reward marked the realization of a longstanding goal of Justin's, which was to visit Japan as a member of the judge program.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds10/judge.jpg)  
+![](https://i.ormos.uk/e0/1a/e01a4fe282b9b043a08fb16b1c34df1ca83fd3a1819725285a390e025d8fe719.jpg)  
 *2010 Judge Article of the Year winner Justin Hovdenes finally made it to Japan.*
 
 I sat down to chat with Justin about his win, the impact of the judge program on his life, and what his trip to Japan has been like.

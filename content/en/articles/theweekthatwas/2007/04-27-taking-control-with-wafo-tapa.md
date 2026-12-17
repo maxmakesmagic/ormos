@@ -87,7 +87,7 @@ render_recovery:
 ---
 The first time I ever remember hearing about Guillaume Wafo-Tapa was after Pro Tour–Columbus in 2005 when Pierre Canali shocked the world with his Affinity deck. In the Top 8 profiles for that event, Pierre shared the design credit for the deck with a pair of Guillaume's, Matignon and Wafo-Tapa (although it was incorrectly transcribed as Wago Tapa at the time.). Two years later, Mssr. Wafo-Tapa was [hoisting his own trophy in Yokohama](/en/articles/event-coverage/undated/wafo-tapa-tops-them-all-2) and was kind enough to spend some time with me discussing how he got from being Canali's lab partner for Columbus to the Yokohama spotlight. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/F_Trophy_Wafo-Tapa.jpg)*Wafo-Tapa went home from Yokohama $40,000 richer.*
+![](https://i.ormos.uk/96/d0/96d04d96da5ce7649279d4d3865d7d30bd07941e9eda6b7515ea66dd872a26c0.jpg)*Wafo-Tapa went home from Yokohama $40,000 richer.*
 
 Like most **Magic** players, the 25-year-old from Nantes, France started playing **Magic** in school. It wasn't long before his group was playing the game every free chance they had, but it wasn't until he graduated high school that he took his play to the next level. 
 
@@ -329,7 +329,7 @@ Next up for Guillaume was Pro Tour–Yokohama. So just how does a Constructed sp
 
 "I like to play with my own decks or at least decks under the radar," he continued. "I saw pretty quickly I could do well with them. I guess that's when I realized I was a good deck builder. I like cards that pose a deckbuilding challenge like [Wild Pair](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Pair) – such an interesting card to build around. I dedicated a lot of time to it but sadly we couldn't find a build that did well against Dralnu in the block.
 
-![Teferi, Mage of Zhalfir](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%2C+Mage+of+Zhalfir)
+![Teferi, Mage of Zhalfir](https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg)
 
 "Like I said, I almost always play control decks. But of course, if one day I think I can break a format with a combo or agro deck, I would play it. And sometimes, even when playing control, you're the beatdown."
 

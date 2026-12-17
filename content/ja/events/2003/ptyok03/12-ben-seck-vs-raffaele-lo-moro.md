@@ -109,7 +109,7 @@ render_recovery:
   - Searing Flesh
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a793.jpg"><br><i>Lo Moro</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/93/5c/935c4c2c8f39f9c5af35c9a82cd1c829d59a2e4fe2daa902be7ee7d16a605ff1.jpg"><br><i>Lo Moro</i></td></tr></tbody></table>
 
 ここは 2 日目のセカンドドラフト第 2 卓目の試合。
 
@@ -139,7 +139,7 @@ Sideboard Writer でもあり GP の優勝経験を持つ Seck と、イタリ�
 
 　だが、この乱暴に行こう大作戦は、今の Seck には非常に効果的な作戦となった。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a792.jpg"><br><i>Seck</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0e/54/0e5412599851da267d2e46c714ce9fb764ee6d76079b3051171489b789bbf8a0.jpg"><br><i>Seck</i></td></tr></tbody></table>
 
 　なんと Seck は 2 ターン目に出した《スカークの教練教官/Skirk Drill Sergeant》以外スペルを持たない手札であった。
 

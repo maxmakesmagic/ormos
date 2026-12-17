@@ -59,7 +59,7 @@ render_recovery:
 
 Akroma, Angel of Fury
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Wrath)](https://web.archive.org/web/20160715101841/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) 
+[![](https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg)](https://web.archive.org/web/20160715101841/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) 
 
 Akroma, Angel of Wrath
 
@@ -91,7 +91,7 @@ Exalted Angel
 
 Iona, Shield of Emeria
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Iridescent+Angel)](https://web.archive.org/web/20160715101841/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iridescent+Angel) 
+[![](https://i.ormos.uk/2c/27/2c274361b77f137fb80f624441c4e92b4c4b7cc47bf3f25ed270c9d2497be4d8.jpg)](https://web.archive.org/web/20160715101841/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iridescent+Angel) 
 
 Iridescent Angel
 
@@ -103,7 +103,7 @@ Jenara, Asura of War
 
 Lightning Angel
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Angel)](https://web.archive.org/web/20160715101841/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) 
+[![](https://i.ormos.uk/4a/1e/4a1efd6f21907eadf3489f18f913d178589f1a7107f8b5f0676546f36c546405.jpg)](https://web.archive.org/web/20160715101841/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) 
 
 Platinum Angel
 

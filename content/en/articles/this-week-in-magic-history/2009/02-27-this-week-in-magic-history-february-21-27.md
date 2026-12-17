@@ -55,7 +55,7 @@ render_recovery: []
 
 This was a great week to have a Grand Prix, with eleven events in the last ten years. Let's count them down!
 
-![](http://www.wizards.com/grandprix/images/NEW_GP.jpg)
+![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
 **February 26-27: 2000 Grand Prix–Cannes**: Team Black Ops (Florent Jeudon, Antoine Ruel, and Olivier Ruel) defeats Team New Wave (Thomas Preyer, Alex Shvartsman, and Bram Snepvangers)
 

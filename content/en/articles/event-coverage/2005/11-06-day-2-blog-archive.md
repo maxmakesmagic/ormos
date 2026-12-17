@@ -94,7 +94,7 @@ render_recovery: []
 
 Both these players managed to run the tables Saturday to pick up perfect 8-0 records. What is more surprising is they both managed it with Affinity in a field full of Boros Deck Wins and the dreaded Kataki.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm9ruel.jpg)*Olivier Ruel.*
+![](https://i.ormos.uk/b4/2c/b42ce37123ba710b6769d6bb18ce65f6ac4e2e3defdadaf70caa03f8b946dd78.jpg)*Olivier Ruel.*
 
 I came in after the first couple of turns to see that Virtanen had won the die roll and got off to a flier with turn one [Pyrite Spellbomb](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) , turn two [Arcbound Ravager](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) and a third turn [Cranial Plating](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) to leave the Frenchman reeling.
 
@@ -152,7 +152,7 @@ Overall the deck archetypes look like their present in roughly the same proporti
 
 One week after his first Pro Tour win, Antoine still hadn’t forgotten how to play extended. He was playing blue/black [Psychatog](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) , and lost only one game yesterday. Wilco brought Tog-madness to the table, one of the stars of the tournament in LA. He only went 6-2 on Saturday, but caught up with Antoine today.
 
-![Cabal Therapy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
+![Cabal Therapy](https://i.ormos.uk/87/f0/87f067a89986c9431f4634e95cf1ce3154eade117ae2ebec0b63730c53fd7066.jpg)
 
 The game was delayed by a deck check, but after Wilco was told to replace one of the sleeves, the players could begin. They wished each other good luck, and Wilco won the coin toss. He started strong with [Rootwalla](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootwalla) and [Cabal Therapy](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) naming [Counterspell](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) , of which Antoine had two, so he was left with three lands, a [Psychatog](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) and a [Force Spike](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) . When Wilco sacrificed the [Rootwalla](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootwalla) the turn after to flashback Therapy and take the [Atog](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog) , Antoine revealed that he had just drawn [Fact or Fiction](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) , probably the best thing to draw with such a weak hand. Wilco kept trying to put on pressure with a Tog of his own and an [Arrogant Wurm](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm) , but the Wurm was countered, and the Tog kept at arms length with Antoine’s second Tog, which he got off the [Fact or Fiction](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) .
 
@@ -174,7 +174,7 @@ Antoine wins 2-1
 
 ## Sunday, Nov. 6: 11 a.m. - Olivier Ruel Goes 11-0!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_ruelback.jpg)*A familiar view for the rest of the Copenhagen field.*
+![](https://i.ormos.uk/51/9d/519d2aa6ddd9d8e8d17db46e8068487b43823b60304373c7e9454ed0b6087f9d.jpg)*A familiar view for the rest of the Copenhagen field.*
 
 Well we’re at the halfway point in Day Two and Olivier Ruel has already booked his place into the Top 8 with a win over Bodo Rösner that takes him to an impressive 11-0. In terms of the Player of the Year race, that allows him to make up some ground on current race leader Kenji Tsumura, who failed to Top 8 at the GP in Kitakyuushuu also taking place this weekend. Ruel is also conscious of Masashi Oiso breathing down his neck in third place. Currently Oiso is through to the semifinals of Kitakyuushuu and Ruel will need to match or better his performance to keep his other Japanese rival from closing the gap.
 
@@ -198,7 +198,7 @@ Now it was Tog Time – with Antoine tapped out, Jelger played the smiliest [Ato
 
 Ruel’s graveyard had grown huge at this point, and a second [Cephalid Coliseum](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Coliseum) showed that wasn’t likely to stop. Finally, the endgame arrived; with both players resources depleted, Antoine dropped a Tog. Jelger tried the same, but those Coliseums turned up gas, and Antoine was able to [Circular Logic](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) the [Psychatog](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) with a second one in hand. The second [Logic](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Logic) stopped Jelger’s [Smother](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) , and Game 2 was on.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm11rueljelger.jpg)*That's a lot of Pro Tour power at one table.*
+![](https://i.ormos.uk/ca/17/ca176fe2b966fd11272af0846269d1a94706618b8bf803d3b244f2ce9d5df87b.jpg)*That's a lot of Pro Tour power at one table.*
 
 There can’t be a whole lot of matchups either player was more familiar with than this one, and sideboarding is quick and confident. The second game began by featuring the black side of each players’ deck; Antoine’s [Duress](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) caught Jelger’s [Life from the Loam](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) , seeing two [Smother](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) , [Psychatog](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) , and three lands including a cycler or two. Jelger doesn’t waste any time, dredging up the [Life](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) as soon as he can cast it and returning two cycling lands and a fetchland. That’s pretty much the tone for the game; Jelger turned virtually all of his regular draws into [Life](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) , which was soon getting three cycling lands. [Ancestral Recall](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall) is still good, even when it you’re paying five mana for it.
 
@@ -206,7 +206,7 @@ With virtually no way to stop it from happening – countering the [Life](https:
 
 Unfortunately, he didn’t have the two black to cast it yet. Jelger discarded [Gifts Ungiven](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) on his turn; who needs it, when you’re drawing three cards? The moment of crisis happened on the next turn when Jelger tried for [Duress](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) ; after two [Counter](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counter) s and a [Circular Logic](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) it sat in the graveyard and Antoine had a window to use the Echoes. A second black mana wasn’t forthcoming, unfortunately, but with six lands in play Ruel had enough to use a Coliseum, play a land, and cast his spell; three more cards don’t give it to him, to his visible frustration. Two turns later he scoops to [Psychatog](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) .
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm11jelger.jpg)*Jelger Wiegersma.*
+![](https://i.ormos.uk/ed/81/ed817388c9b051ff0e4992a9e6d4f288f7ae3c6edb046dd20a5d6e8e16948ed9.jpg)*Jelger Wiegersma.*
 
 Before shuffling up, Antoine showed the audience the Echoes in his hand; Jelger commented that he wanted to see what the fuss was all about, but Antoine said he’d have to wait for the end of the next game. Jelger mulliganed to start, but both decks do exactly what they’re supposed to... which means that, once again, nothing but lands were on the table. Antoine tried a turn three [Psychatog](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) – [Smother](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) . After that, card drawing, card drawing, card drawing; Jelger used [Life](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) for a fetchland and two cyclers every turn, while Antoine built up with FoF after FoF. [Duress](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) es flew – Antoine catching one of the two [Pernicious Deed](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) s in Jelger’s hand, Jelger getting Antoine’s second [Duress](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) .
 
@@ -224,7 +224,7 @@ Jelger Wiegersma beats Antoine Ruel, 2-1
 
 Frank won the die roll, and Tobias started to complain about how he only got to win one roll today. The spectators didn’t take too much pity though, as it was only the third round of the day.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm11karstenhenke.jpg)*Tobias Henke and Frank Karsten.*
+![](https://i.ormos.uk/dc/3a/dc3a7156fc5903d9c448ee742dddc215a815858e042f06e1bf3b8c3499e1a8de.jpg)*Tobias Henke and Frank Karsten.*
 
 Both players had brought Tog decks, Frank had the blue-black-green version, and Tobias with red instead of green, and quite a few artifacts ( [Chrome Mox](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) , [Isochron Scepter](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) and [Engineered Explosives](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) .)
 
@@ -270,7 +270,7 @@ Martin Lindström beats Jussi Timonen, 2-1
 
 One of the stories of this GP that I neglected to talk about (too much to do, too little time, etc, etc) is the presence of a strong Greek contingent here today. 10 Greek players traveled from afar to compete this weekend. Evangelos Papatsarouchas used to live in England as a student but has now returned to Greece. The reason he is here is that he won a free flight to a Grand Prix. In fact the Grand Prix Trial system sounds pretty good in Greece as the winner gets byes plus their travel paid for. This is Papatsarouchas’s second day two from just his third Grand Prix. He’s running Boros Decks Wins and will probably face a tough matchup against World Champion Julien Nuijten’s [Dredge](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge) -a-tog deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm12nuijten.jpg)*Julien Nuijten.*
+![](https://i.ormos.uk/41/cb/41cb4f2b83bf10f7ab48bb7f5b72719a4d1335790269021944575d7f657b79e0.jpg)*Julien Nuijten.*
 
 Papatsarouchas ended up bolting himself early as he used [Wooded Foothills](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills) and [Windswept Heath](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath) to bring out two [Sacred Foundry](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) . Isamaru and [Savannah Lions](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions) gave him some early offence.
 
@@ -320,7 +320,7 @@ These two players were still in contention for Top 8 – it would be the first f
 
 Ulrik was playing the blue-black-green [Psychatog](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) deck that had been so popular at last week’s Pro Tour in Los Angeles, while Jan had a mono-black deck featuring many of the good *[Torment](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torment)* -cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm13lalaktarp.jpg)*Lalák and Tarp were in Top 8 contention.*
+![](https://i.ormos.uk/ec/dc/ecdc6f0f2fdc03e32e6b45cedaf8afceec7f5f1571fa44c83a19cf8a4708f21d.jpg)*Lalák and Tarp were in Top 8 contention.*
 
 Ulrik started the game while Jan was still rummaging through his backpack, but after a while Jan was ready to play as well.
 
@@ -354,7 +354,7 @@ Wessel Oomens defeats Maciej Pasek, 2-0, and gains entry to level 3 in the playe
 
 ## Sunday, Nov. 6: 3:42 p.m. - Going to the Wire
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm14zidekruel.jpg)*Zidek faced a suddenly concerned Olivier Ruel.*
+![](https://i.ormos.uk/d9/22/d92247230f6afc15fdd8c3029d28298c6a3099c2ace4a1c9c1ba0327ff875806.jpg)*Zidek faced a suddenly concerned Olivier Ruel.*
 
 Okay, so we’re going into the last round and this one’s messy. Right, lets start with the easy stuff. After finally getting his anti-tog tech [Llawan](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llawan) into play against Jelger Wiegersma, Julien Nuijten was able to draw in on table one against the only Danish player left in contention, Alexander Ratkcke. Table two also saw a draw between Pasi Virtanen and Kim Valori of Finland.
 
@@ -364,7 +364,7 @@ On table 4 Bodo Rösner is battling Jan Lalák. Rösner is running Tog and will 
 
 Then it gets a little tricky as there are a whole slew of players on thirty points all fighting for the last one or two places.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm14lalakrosner.jpg)*Rösner's Tog faced a tough match against Lalák.*
+![](https://i.ormos.uk/99/34/99347037781c859ea841fcc9712d134640b845a9cebb81cfb8006ecb5d079b0d.jpg)*Rösner's Tog faced a tough match against Lalák.*
 
 Jelger Wiegersma holds the tiebreaker advantage and is definitely in with a win. His opponent, Nikolaos Lahanas of Greece, needs either Ruel or Oomens to win as well as the match go his way to make it in.
 
@@ -376,7 +376,7 @@ On table three Ruel returned to winning form to eliminate Arnost Zidek and open 
 
 On table four Rösner emerged triumphant from what looked like a time-warped Standard game back from *Odyssey* block. From what I could see Lalák failed to resolve a [Phyrexian Arena](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena) and couldn’t cope with Rösner’s superior card drawing (I saw a Skeleton Scrying for around five or six against Lalák’s single [Haunting Echoes](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes) ).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm14jelgerlahanas.jpg)*Wiegersma's tiebreaks looked good, with a win.*
+![](https://i.ormos.uk/e7/d1/e7d12b9a47464b91b17e65f45e8cdb32bc913b0d7119b3d24ee37860d3b7861c.jpg)*Wiegersma's tiebreaks looked good, with a win.*
 
 On table 5 a [Fire](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire) / [Ice](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice) caught Wiegersma napping and allowed Lahanas to slip through a lethal [Balancing Act](https://web.archive.org/web/20051106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balancing+Act) (yes I know I said there were no Tings decks in day two – I missed that list). I missed the second game but it looked equally short and brutal as the table was empty after around 10 minutes.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: fa542ecd47b80ecf1c99c1f5aa7e7f77dcd474c2faf4fc1ccc88a02c45f21522
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/885.jpg)**Name:** Mike Pustilnik  
+![](https://i.ormos.uk/98/86/9886107225cd311f5afef952d6ded9420ed064266136ab6d102df9b38db6ebd3.jpg)**Name:** Mike Pustilnik  
 **Age:** 35  
 **Location:** Brooklyn, New York  
 **Occupation:** Pro Magic Player  

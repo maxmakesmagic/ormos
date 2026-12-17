@@ -63,7 +63,7 @@ render_recovery: []
 ---
 **Justin Gary vs. Matt Vienneau**
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/R5FeatureJustinGary.JPG"><br>Justin Gary</td>&#10;		</tr><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/R5FeatureMattVienneau.JPG"><br>Matt Vienneau</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/ab/22/ab222cefd69c27a5fd7876a90dc42ce190c6b9dd71b260388b70f700f50204c9.jpg"><br>Justin Gary</td>&#10;		</tr><tr><td><img alt="" src="https://i.ormos.uk/39/e3/39e3b88a77d7dca2dd267190c8c71691ff7e283f65fa7259ee4f1461da5f9c54.jpg"><br>Matt Vienneau</td>&#10;		</tr></tbody></table>
 
 Justin Gary and Matt Vienneau both sat down for this match sporting perfect 4-0 records. They also had two of the more interesting decks of the tournament. Justin is playing a Survival/Recur deck with Fruity Pebbles built into it (people have started calling it Trix). The idea is that you take a normal Survival/Recur deck, put in a couple Academy Rectors (which you might have wanted anyway) and then put in one copy each of Enduring Renewal and Goblin Bombardment. Matt is running the Suicide Brown deck that most of Mogg Squad is playing. He and Gary Krakower got the deck from fellow Torontonian Gary Wise. Vienneau and Krakower tweaked the deck a bit by adding two main deck "hosers" that they can Tinker for against certain decks: one Phyrexian Furnace and one Jester's Cap. Going into round 5 they were 4-0 and 3-1 while the Mogg Squad members have records ranging from 3-1 to 1-3.
 

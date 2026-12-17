@@ -58,7 +58,7 @@ Both players met before in round 13, where David's beatdown was too much for Fel
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/885.jpg)
+![](https://i.ormos.uk/26/cc/26cc5f657ff7d4733be627af93c79fa634550c8b2937ed5de88a74f09375af45.jpg)
 
 David won the die roll and after both players decided to keep their opening hands, he started out strong with a Yavimaya Barbarian and a Raging Kavu, which met the hot end of a Fire/Ice. The next turn David played a kicked Thornscape Battlemage, which Felix was unable to counter due to the amount of taplands he was drawing. He did however Rage the Barbarian.
 
@@ -68,7 +68,7 @@ Felix Schneiders 0 - David Linder 1
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/884.jpg)
+![](https://i.ormos.uk/78/ce/78ce1535ddfeee38ea4d8d92c40143c5a6016fe0e08c6f7488babaf8b10e3cc5.jpg)
 
 In the second game, Felix was, after a mulligan, definitely the beatdown with a strike team composed of two Nightscape Familiars and an Emblazened Golem. After Firing away a bear-sized Kavu Titan the only thing David could produce was a Planeswalker's Fury, which was rather unimpressive at the moment. A Penumbra Bobcat tag-team could only halt the assault, and an Undermined Kavu Titan didn't help much either.
 

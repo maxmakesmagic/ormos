@@ -141,7 +141,7 @@ render_recovery:
   - Sword of Light and Shadow
   occurrences: 138
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/sf1_1.jpg) This match pits the Dutch Schietkoe team against the French NPC All Stars. Tom Van De Logt heads the team of two Cornelissen brothers, while the French team consists of Alexandre peset, Sylvain Lehoux and Loic Degrou, the former fresh off a PT Top 8 in Kobe.
+![](https://i.ormos.uk/b6/e4/b6e4122a0c219036ff3e4ba68a10602ea1fa93a251905c3342f988ceac0d7734.jpg) This match pits the Dutch Schietkoe team against the French NPC All Stars. Tom Van De Logt heads the team of two Cornelissen brothers, while the French team consists of Alexandre peset, Sylvain Lehoux and Loic Degrou, the former fresh off a PT Top 8 in Kobe.
 
 The Dutch team won the coin flip and chose to kick off the draft. 
 
@@ -163,7 +163,7 @@ The second round of boosters started with Stijn picking an Electrostatic Bolt. U
 
 Degrou opened the next booster, taking Vulshok Battlegear over Vulshok Berserker, probably a mistake, as the Battlegear is usually a bit slow. Peset took a Moriok Scavenger, and Lehoux got a Blinding Beam. Jesse took Neurok Spy, and Tom Soldier Replica. Stijn then got a decent wheel in Predator's Strike and Trolls of Tel-Jilad. Tom then hated Ogre Leadfoot, and Jesse hated Vulshok Berserker, leaving a Spellbomb for Lehoux. This was probably a mistake, as the Leadfoot isn't all that good, and spellbombs are always a wanted commodity in the affinity deck. Instead, Tom could have hated the Berserker and left the Spellbomb for Jesse. However, the French are getting into trouble here, having no blue mage to pick up the Neurok Spy. Perhaps Peset should have moved into B/U affinity earlier, or maybe Lehoux should have abandoned his red in favor of blue.
 
-![](https://www.wizards.com/sideboard/images/gpboc04/sf1_3.jpg)
+![](https://i.ormos.uk/92/9b/929bae394c03c737970b104e1b9f28e729b59d6028791d73bfde9355e710c744.jpg)
 
 The third booster was a disaster for Peset, only yielding him a red Myr. Again, he could have taken a Somber Hoverguard if he were blue. Lehoux got a much-needed Bonesplitter for his white deck, and the flier went to Jesse. Tom, took an Ancient Den, and Stijn took a Deconstruct. Degrou got a nice wheel of Rustmouth Ogre and Slith Firewalker. Stijn got a Forger on the way back, and Jesse got a nice pick in Seat Of The Synod for his affinity deck.
 
@@ -187,6 +187,6 @@ The penultimate booster gave Degrou a Vulshok Morningstar. Stijn took an Arcboun
 
 In the final booster, Stijn drafted a Dismantle, giving Tom his second Leonin Battlemage. Jesse hate drafted Razor Golem over taking Neurok Prodigy, as he didn't really need any more cards. A Loxodon Mystic went into Lehoux pile, and Peset got another Arcbound Worker, as well as hating the Neurok Prodigy.
 
-![](https://www.wizards.com/sideboard/images/gpboc04/sf1_2.jpg)
+![](https://i.ormos.uk/55/6b/556bf1e4ce00b2663ce1e7ceb6eef8824c8795e306135d96bdf1daa479df51bc.jpg)
 
 All in all, the Dutch had a much better draft than the French. All of the matchups are seemingly in their favor. Jesse's amazing affinity deck is facing off against the artifact-hating R/G deck in Degrou's hands. This should be a slaughter, although Degrou does have some good cards for the matchup - his Tel-Jilad Archers might be able to stall the game to a point where his Rustmouth Ogres can become relevant. He also has plenty of removal for Jesse's Somber Hoverguards. In the end though, he will probably have to mise with Furnace Dragon to win. Alexandre Peset seemingly has no deck, with some small, fast Arcbound beaters and the very powerful Nightmare Lash. Tom has a good black/white deck with double Leonin Battlemage and Sword of Light and Shadow. The final matchup is pretty lopsided, with Stijn's solid R/G deck facing off against Lehoux's red/white deck that never really came together. Lehoux has very few ways to deal with the many fat creatures in Stijn's deck and should crumble quickly. Prediction: Shietkoe wins 2-1 or 3-0.

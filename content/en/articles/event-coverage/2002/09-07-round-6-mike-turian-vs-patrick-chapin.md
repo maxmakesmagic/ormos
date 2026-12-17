@@ -44,7 +44,7 @@ archive_source:
   sha256: b2919e71b6ec96aadc54a0afd1b6a92f9f523af5c40398a6c6645500ca486c4e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a962.jpg)
+![](https://i.ormos.uk/7a/74/7a7442d209465c2a027eb8e5a60ad6e860d2c05ca42abee3c3ba454c87fd6768.jpg)
 
 Pat Chapin has been touting the virtues of his four-color [Mirari's Wake](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) deck since this tournament began, and he has left himself with little breathing room after losing in round 4. His opponent this round is his former teammate, Mike Turian. Turian also has one loss with his [Battle Screech](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Screech) deck, which "splashes" two Cabal Therapies as some tasty targets for [Quiet Speculation](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation).
 
@@ -61,7 +61,7 @@ His new hand gave him a turn-2 [Patrol Hound](https://web.archive.org/web/200209
 
 Turian attacked for three with his Hound, the sacrificed to the Therapy and named [Mirari's Wake](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake). Chapin's hand contained no such card, just a [Moment's Peace](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace), two [Deep Analysis](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), and a land.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a958.jpg)
+![](https://i.ormos.uk/8d/5a/8d5ab8061d40faf98244cb69b6d968923202f6bbd830044027b05db90a0cdf69.jpg)
 
 Turian cast [Breakthrough](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breakthrough) for two, discarding two [Prismatic Strands](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Strands), a [Glory](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory), and another Therapy, then cast and flashed back two Screeches to fill his side of the table. Chapin, meanwhile, had drawn two more [Moment's Peace](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace) and was using them to buy himself a nice amount of time. Eventually he found the elusive Wake, fogged again, then uptapped and cast [Burning Wish](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish) for [Kirtar's Wrath](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kirtar%27s+Wrath). The sorcery killed all of Turian's army, and gave Chapin two 4/4 flying Spirits (their size owed to the Wake and Turian's thresholded Sacrament.) With Chapin's hand full, Turian conceded.
 
@@ -71,7 +71,7 @@ Turian started in with the weenies again in game 2: [Tireless Tribe](https://web
 
 Chapin hadn't cast a single spell until turn five, when he used a [Moment's Peace](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace) to protect his life total. Turian used his second Therapy to steal Chapin's [Kirtar's Wrath](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kirtar%27s+Wrath), but was dismayed to find another [Moment's Peace](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace) in Chapin's hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a959.jpg)
+![](https://i.ormos.uk/78/db/78db1cf9de3b217b73a73a6f6089850bfdd531430c1c863ad72eee30a26ec7d4.jpg)
 
 Pat didn't do much other than fog over the next few turns, but he managed to stay alive until he could Speculate for two MORE [Moment's Peace](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace) and a [Deep Analysis](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis). The fog was thick, and Turian's creatures couldn't see well enough to ever damage Chapin.
 

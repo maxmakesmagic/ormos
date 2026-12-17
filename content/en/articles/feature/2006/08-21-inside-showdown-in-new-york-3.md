@@ -61,7 +61,7 @@ archive_source:
   sha256: 3c5d9e73d8fbf67754f745e5b39f6f74b1dcf86ca94cc82368b1da0e6c63abc6
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_353_picmain_en.jpg)
+![](https://i.ormos.uk/43/31/433151d3c5e89b232cd8a78690d1cd944e66574f0c5f0ff72d2fd80e482e178f.jpg)
 
 Ten years ago Wizards of the Coast took an incredible gamble and launched the *Magic* Pro Tour, starting a phenomenon that would completely change the face of the hobby gaming industry. Since then *Magic* players have traveled the world, made a living playing the game, and taken home well over *twenty-four million dollars* in prize money in the process!
 

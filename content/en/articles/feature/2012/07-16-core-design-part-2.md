@@ -149,7 +149,7 @@ The reason actually goes to a very interesting observation I made many years ago
 
 By robots, I'm guessing you mean artifact creatures. We make sure to do a range of cards from simple to complex. A vanilla artifact creature can be very exciting, especially to a new player who hasn't seen an artifact creature before. We work hard to keep the sets from getting too complex. That means we have to make use of things that are simple yet can still have an impact such as, believe it or not, an artifact creature.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Serra Avatar" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Serra+Avatar"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Phyrexian Hulk" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Phyrexian+Hulk"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Serra Avatar" src="https://i.ormos.uk/3a/bb/3abbd5ea3a7e9e26c4b3e15fcd82aa7dc4d9ad22c21a0070fb94ed3af95e2878.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Phyrexian Hulk" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Phyrexian+Hulk"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 > ![](https://i.ormos.uk/bc/1b/bc1bb41f7ce22d103aaa1ee5199053d5fd69fdeed8ca0e909a1165fc90c4f9a8.jpg)
 > 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 055e19881a0f4f22ac4d1c373a681bb259b3ccf0511270e012177f55c47d0796
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r13fm1_1.jpg)
+![](https://i.ormos.uk/25/e1/25e1b765cbb73606fe384f8983701009935981be56887dd54dd981bddf417d5d.jpg)
 
 They shuffled up in silence while the crowd gathered around. Some people were there to cheer for the Spanish player, some people just wanted a picture of Kai Budde. For Gonzalez it must be strange to play a game surrounded by barriers to keep the crowd back. For Kai Budde is probably just another Feature Match.
 
@@ -71,7 +71,7 @@ Kai 1 - Raul 0.
 
 Again the Spanish had the turn two [Tel-Jilad Chosen](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen) followed by a Myr while Kai dropped two Myrs and [Leonin Den-Guard](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Den-Guard). Gonzalez used [Echoing Ruin](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin) to kill one of the Myrs and [Sylvan Scrying](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Scrying) to fish out an artifact land. The Den-Guard grabbed [Vulshok Gauntlets](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Gauntlets) and Raul laughed.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r13fm1_2.jpg)
+![](https://i.ormos.uk/0b/f2/0bf2e9f7f6d60799887678cac238a3422b9b29aed0ae68e8296e0605c3df3e67.jpg)
 
 Good sport or not, he still had to take the damage. When Kai added [Spire Golem](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem) to the mix the Spanish groaned. At eight he had to find a quick solution or start offering his Myrs to the Chumping Gods. Thankfully he had the answer: [Creeping Mold](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Mold).
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: c9e189692fea9896f306bc497fc4984aacef820aaddfaeb4fcf9557791ba72b5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a918.jpg)
+![](https://i.ormos.uk/a4/3e/a43e5b2dd4d4ab0e68381e9db429cd3bce2d9e1723f498126345181307bd4071.jpg)
 
 Both Jon and Elijah's Magic careers date back to the pre-JSS era Junior Pro Tour days. Since then they have both had some success although it has taken Elijah a little longer to bask in the bright day three lights when he finished in second place at Pro Tour Boston. Jon was in danger of falling off the Tour going into Chicago but his top four finish there has kept in on the tour for another year—much to his chagrin.
 
@@ -58,7 +58,7 @@ Jon; "I honestly don't rememember. I cannot remember matches anymore. I have pla
 
 Jon elected to mulligan and kept his next six and he was drawing. Many non-basic lands were played over the first few turns. Jon had the game's first 'action' when he cycled a [Renewed Faith](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith). Elijah attempted an [Explosive Vegetation](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation) on turn four but Jon had a [Complicate](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Complicate) and cycled it targeting the stunned Elijah's spell. Jon: 'I assume you're done."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a917.jpg)
+![](https://i.ormos.uk/63/36/6336af6dcfcf0306ae073f60523a8a89bd93e72b1f7726855f7dd612f6600d20.jpg)
 
 Elijah did not play a fifth land before attempting a [Ravenous Baloth](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Baloth), which was also met with another [Complicate](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Complicate). When he played a [Tranquil Thicket](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquil+Thicket) the reason was clear. Jon played an [Astral Slide](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) on the next turn and seemed non-plussed when Elijah resolved [Silklash Spider](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silklash+Spider) and a [Ravenous Baloth](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Baloth). Akroma's Venngeance killed Elijah's team at the cost of Jon's enchantment. Both players started the game over with plenty of land in play at 22 life. 
 
@@ -78,7 +78,7 @@ Jon – 1 Elijah – 1
 
 Elijah: "Is your version good in the mirror? 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a916.jpg)
+![](https://i.ormos.uk/47/79/4779473e5777b5a7afab52ecf7101aec495e5e2f948928f9d4f7dc7e933c56f5.jpg)
 
 Jon: "I don't know, I haven't played the deck very much before today. I'm bad at doing things that don't interest me and playtesting constructed formats does not interest me. I am phenomenally good at not doing thing that don't interest me."
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: f092ffba729bc98273537ed3cef91115c339ad6c719d16da6188c86310f8d60f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a884.jpg)
+![](https://i.ormos.uk/2a/12/2a12d3a5a1b304c5bb18f3537898ff153ba3172895027ac37343c52afb642deb.jpg)
 
 This is where going gets really tough. The last few rounds decide who comes back tomorrow to play under the spotlights and who will wander around London for a while before showing up to get some headphones to follow the Top 8.
 
@@ -74,7 +74,7 @@ That opened the way for [Nantuko Shade](https://web.archive.org/web/200307050000
 
 Shaw decided to wait a bit and instead play [Graveborn Muse](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse). Nicolas answered with the potentially unstoppable [Phantom Centaur](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur). The Muse started pumping out cards – acting as a one-sided [Howling Mine](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) – and Shaw cycled [Undead Gladiator](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Gladiator).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a886.jpg)
+![](https://i.ormos.uk/5d/c3/5dc3fa8eef7324c3d276eab4badbc1ea20ad59c28ae86bcaa0a74fdf21fd15be.jpg)
 
 The Centaur entered the Red Zone, Labarre played [Call of the Herd](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) and a [Volcanic Hammer](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) got rid of the Muse.
 
@@ -98,7 +98,7 @@ Thomas: "Nicolas, what kind of hand is that? Are you playing Burning Bridge?! Yo
 
 He settled for a [Volcanic Hammer](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) hoping Labarre would be locked on his two lands. It certainly worked for a while. But two turns later, Nicolas blew up the [Wooded Foothills](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills) to play the second [Hammer](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer). Meanwhile Shaw was going anywhere as well. He was locked at three lands despite continuously cycling [Undead Gladiator](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Gladiator).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a885.jpg)
+![](https://i.ormos.uk/35/48/35487ce90159ffb84a62eb2a777934b96432c1a0752e5a1edd44f71bf91abcfa.jpg)
 
 Labarre played [Wild Mongrel](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) but Thomas had [Innocent Blood](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood). Then he found extra help: [Twisted Abomination](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination). That gave him the fourth [Swamp](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp). Fourth [Swamp](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) meant he could play [Graveborn Muse](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse).
 

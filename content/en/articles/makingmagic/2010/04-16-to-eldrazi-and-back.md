@@ -97,7 +97,7 @@ Goblin Tunneler
 
 One day last month as a treat to **Magic** Ramp;D for our work on *Rise of the Eldrazi* (and **Magic** in general) Aaron set aside a Tuesday afternoon to eat pizza and do a draft with actual *Rise of Eldrazi* cards. While we've done many drafts with the set, nothing compares to doing a draft with actual printed cards, so we're always very excited to get our hands on real cards for the first time. I tweeted a teaser about the draft (slang for posting on Twitter—I'm @[maro254](https://web.archive.org/web/20100416000000/http://magic.wizards.com/en/articles/archive/making-magic/twitter.com/maro254) if you'd like to follow me):
 
-![](http://wizards.com//mtg/images/daily/mm/mm87_tweet.jpg)  
+![](https://i.ormos.uk/12/b8/12b8fd7d47f20dba250661201fb31f8ecaed38c5c6528cedb1c0e1f088b211ac.jpg)  
 
 This was the card I was talking about. The Alpha card was [Dwarven Warriors](https://web.archive.org/web/20100416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Warriors).
 
@@ -247,4 +247,4 @@ That's all I got for today. I hope you enjoyed my jaunt through the cards. Join 
 
 Until then, may you create some stories of your own with *Rise of Eldrazi* cards.
 
-[![](http://archive.wizards.com/mtg/images/daily/features/LAUNCH_ROE-Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100416000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)
+[![](https://i.ormos.uk/e5/d9/e5d94136f4baf0ebf292546217bb8193440b511651adda1efb64f64659aad7ae.jpg)](https://web.archive.org/web/20100416000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)

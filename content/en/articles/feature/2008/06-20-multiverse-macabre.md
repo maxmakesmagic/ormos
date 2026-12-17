@@ -111,7 +111,7 @@ AF: Aaron "Iron Man" Forsythe
 
 ### Cremator Gets Cremated
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl42_faerie.jpg)
+![](https://i.ormos.uk/59/1b/591bdaeda4f9093778f6a1a53897e0e342a67e338a337de998643a828e5d88a4.jpg)
 
 This faerie was born fifteen months ago on March 22, 2007, as a very different card:
 

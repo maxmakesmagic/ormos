@@ -107,7 +107,7 @@ In development, we keep Constructed tempo in mind quite a bit. Below are a bunch
 
 ### Historical Tempo Powerhouses We May or May Not Reprint Again:
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af119_picmain_en.jpg)
+![](https://i.ormos.uk/ab/ed/abedfc40887431f16e1bc792802f2f0e3d151ab23b23bc66b742474cf3e5f054.jpg)
 
 These two cards are similar. Both counter spells—sort of—and maintain card parity with the opponent. One gets you a new card, while the other prevents your opponent from getting a new card. There are differences between the cards—some may even say profound ones, as [Remand](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) has been oft-called “the most important card in Standard”—but for the sake of this discussion they are essentially the same.
 
@@ -173,7 +173,7 @@ That said, because they are cheap and splashable, they may be even better in agg
 
 Without [Winter Orb](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb) around to [Complicate](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Complicate) things, [Remand](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) is clearly the more powerful of the two cards, and we'll be happy to give it a rest once it rotates out. If we feel blue needs another two-mana counter to go with [Mana Leak](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) in the near future, [Memory Lapse](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse) would likely get the nod.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af119_pic1_en.jpg)
+![](https://i.ormos.uk/4c/98/4c988ce193586ad86a1cf8b3eb8149a516c76caaf5d5813a8aca418570a70d1e.jpg)
 
 **[Force Spike](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) and [Daze](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze)**
 
@@ -258,7 +258,7 @@ Counterspell decks are supposed to have holes in their armor, and quick creature
 
 Similarly, free countermagic in tempo-based decks is something we're not fond of. Decks that continually play out threats should be vulnerable to defensive measures—efficient creatures and free counterspells combined almost feel like cheating. Even really cheap counterspells (like a madnessed [Circular Logic](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic)) combined with efficient beatdown (like [Wild Mongrel](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)) is far too difficult for most decks to fight against fairly. So I'd consider [Daze](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) to be currently off limits.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af119_pic2_en.jpg)
+![](https://i.ormos.uk/79/aa/79aa21fac3840336842952d463b9461edc12b93a44443d67c906445fa5c03ec5.jpg)
 
 **[Avalanche Riders](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avalanche+Riders) and [Plow Under](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Under)**
 
@@ -280,7 +280,7 @@ Yes, he is a fantastic tempo card. He's great at keeping you ahead in a creature
 
 So I'll keep exploring the possibility of getting this card reprinted. Heck, it worked for [Hypnotic Specter](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter) once we determined that [Dark Ritual](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) was the real power behind the throne and that the scars associated with the random discard of [Hymn to Tourach](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach) had healed. I think [Man-o'-War](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War) has similarly always been the toady for more super-powered villains like [Winter Orb](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb), [Tradewind Rider](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tradewind+Rider), free countermagic, [Recurring Nightmare](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare), and [Propaganda](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propaganda). If we keep the environment clear of most of those kinds of cards, the jellyfish may indeed return someday. Of course, there is the whole “Creature – Jellyfish” problem that our creative team isn't exactly in love with…
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shining%20Shoal)](https://web.archive.org/web/20060519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shining%20Shoal)
+[![](https://i.ormos.uk/cb/b9/cbb9a695357f0fbcc07902579e5b833e1f178db1686c1e88fc6d4e7beac86c8c.jpg)](https://web.archive.org/web/20060519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shining%20Shoal)
 
  **[Shining Shoal](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shining+Shoal)**
 

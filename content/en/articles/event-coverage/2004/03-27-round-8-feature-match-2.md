@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcol04/fm6_1.jpg)
+![](https://i.ormos.uk/7d/ec/7decad25b0fe46e909639aa4201b7d96e1091514934a996cb7b9175995215d20.jpg)
 
 Jon Sonne has been having a quiet and consistent year. He laughed and described his season of middle of the pack money finishes, "As non-descript as a good professional Magic season can get." The CMU-TOGIT player was sitting at 6-1 and was looking to finish strong to ensure his place near the top of tomorrow's standings.
 
@@ -77,7 +77,7 @@ Jon put out [Leaden Myr](https://web.archive.org/web/20040327000000/https://gath
 
 Mike had a [Yotian Soldier](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) in play on turn three when Jon summoned a [Slith Ascendant](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Ascendant). Mike's [Arcbound Stinger](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Stinger) looked like it could hold off the flier but as most people have always suspected, Jon had [Screams from Within](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screams+from+Within). He killed the Stinger and negated its benefit to the Yoti with the enchantment . Mike popped his [Chromatic Sphere](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) for green and appeared frustrated when he did not draw a fifth land. Instead he manaburned for one and attacked for one with his soldier.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcol04/fm6_2.jpg)
+![](https://i.ormos.uk/35/d4/35d407f4265bffcf7ed08e3e10cd0d57444edcafcbf202c18031720bcf238a89.jpg)
 
 Jon grew his Slith and played a [Loxodon Mystic](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Mystic). Mike passed the turn wit mounting frustration and Jon had a [Bonesplitter](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) for his Slith. Mike found land number five. He had to [Detonate](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detonate) the [Bonesplitter](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) but there was no answer in sight for both the [Slith Ascendant](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Ascendant) and the Mystic that had its back.
 

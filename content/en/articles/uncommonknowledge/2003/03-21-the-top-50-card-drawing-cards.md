@@ -174,7 +174,7 @@ While blue usually draws cards for a mana cost only, black ends up paying life f
 
 ### 43\. Wirewood Savage
 
-![Wirewood Savage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Savage)
+![Wirewood Savage](https://i.ormos.uk/a4/2f/a42ff83ab0f954fb3b76a9c194793a98ee2afe072ce585b5bed91075e5d05be7.jpg)
 
 (Ext, Block?)
 
@@ -190,7 +190,7 @@ While blue usually draws cards for a mana cost only, black ends up paying life f
 
 ### 41\. Cephalid Coliseum
 
-![Cephalid Coliseum](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Coliseum)
+![Cephalid Coliseum](https://i.ormos.uk/a8/de/a8deed9db4077fbec6fccf3fb7b347de3d82b776d1e72c5d9337edff899f0bb4.jpg)
 
 (Ext, S, Block)
 
@@ -216,7 +216,7 @@ You'll notice that there are a few cards on this list which net you fewer cards 
 
 ### 38\. Prosperity
 
-![Prosperity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prosperity)
+![Prosperity](https://i.ormos.uk/66/69/66693ba21f46dec1e231653d2c044c5462c58e55b58923ee6e8b22ed3f68e4de.jpg)
 
 (S, Block)
 
@@ -272,7 +272,7 @@ If any one card in **Magic** is the poster-child for card drawing, it is [Howlin
 
 ### 31\. Horn of Greed
 
-![Horn of Greed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horn+of+Greed)
+![Horn of Greed](https://i.ormos.uk/6c/ff/6cff494a84cd7041ec3bcf605d6019fedcb4e7097ef624325832d9a274228d95.jpg)
 
 (Ext, S)
 
@@ -280,7 +280,7 @@ The engine in the now-famous [TurboLand deck](https://web.archive.org/web/200303
 
 ### 30\. Gaea's Blessing
 
-![Gaea's Blessing](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Blessing)
+![Gaea's Blessing](https://i.ormos.uk/4d/0c/4d0c5adbe143460a65f0994682b4bc1376305832b547b1a8988949c5520c6ad4.jpg)
 
 (T1, Ext, S, Block)
 
@@ -296,7 +296,7 @@ The original card-drawing machine. “The Deck” (the original deck which perso
 
 ### 28\. Shadowmage Infiltrator
 
-![Shadowmage Infiltrator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadowmage+Infiltrator)
+![Shadowmage Infiltrator](https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg)
 
 (Ext, S, Block)
 
@@ -312,7 +312,7 @@ The greatest card-drawing color-hoser in **Magic**, [Compost](https://web.archiv
 
 ### 26\. Gush
 
-![Gush](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gush)
+![Gush](https://i.ormos.uk/67/36/67363fe16c04dd4f523859287404efb0ad5b980d615016666d6a0bf0423cbdee.jpg)
 
 (T1, Ext, S, Block)
 
@@ -330,7 +330,7 @@ So let me get this straight: once I have this untargetable creature in play, I c
 
 ### 24\. Wall of Blossoms
 
-![Wall of Blossoms](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Blossoms)
+![Wall of Blossoms](https://i.ormos.uk/41/76/4176734f6dc82de9ab770c3f08ea63828a5e477012cfdfa6e328ee62e6dfa834.jpg)
 
 (Ext, S, Block)
 
@@ -346,7 +346,7 @@ The highest placing true cantrip on the list, [Wall of Blossoms](https://web.arc
 
 ### 22\. Yavimaya Elder
 
-![Yavimaya Elder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Elder)
+![Yavimaya Elder](https://i.ormos.uk/99/67/99677c5cfe6ec3dc163e04961f7b90d6852c586f5b55eaf788e8dcc3f8c31406.jpg)
 
 (Ext, S, Block)
 
@@ -378,7 +378,7 @@ Turn [Inspiration](https://web.archive.org/web/20030321000000/https://gatherer.w
 
 ### 18\. Merfolk Looter
 
-![Merfolk Looter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)
+![Merfolk Looter](https://i.ormos.uk/36/c9/36c92bca6d3cb3d2a8a42540a8538ba6eebc849741f9b62fb3b3ddb73a8ff3f8.jpg)
 
 (Ext, S)
 
@@ -386,7 +386,7 @@ The little Merfolk who could. Consider the Looter a [Compulsion](https://web.arc
 
 ### 17\. Brainstorm
 
-![Brainstorm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
+![Brainstorm](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)
 
 (T1, Ext, S, Block)
 
@@ -394,7 +394,7 @@ Originally named “the Poor Man's Ancestral,” [Brainstorm](https://web.archiv
 
 ### 16\. Impulse
 
-![Impulse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)
+![Impulse](https://i.ormos.uk/5d/69/5d6968aa043ffac3bf3ade494de6095671183eeee0c9c800ee6c7ce579e1c341.jpg)
 
 (T1, Ext, S, Block)
 
@@ -410,7 +410,7 @@ And here we come to the highest ranking creature on the list. As stated above, t
 
 ### 14\. Sylvan Library
 
-![Sylvan Library](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Library)
+![Sylvan Library](https://i.ormos.uk/c5/81/c5810955ab414c83f5eee56a2c472ee06227d97e00a85119dcd24cbaa80db6f8.jpg)
 
 (T1, Ext, S)
 
@@ -434,7 +434,7 @@ This card seems fair on the surface, but ends up being completely asymmetrical i
 
 ### 11\. Fact or Fiction
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
 (T1, Ext, S, Block)
 
@@ -444,7 +444,7 @@ Oh, and did I mention that if you draw three cards, lose two cards, and have a [
 
 ### 10\. Memory Jar
 
-![Memory Jar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memory+Jar)
+![Memory Jar](https://i.ormos.uk/37/4c/374ca96e0fa01f2fd11b74c502a81cae97d5a660bb4584b46d71f7c73f740e07.jpg)
 
 (T1, S, Ext)
 
@@ -452,7 +452,7 @@ R&D's own Randy Buehler claimed that his [Memory Jar](https://web.archive.org/we
 
 ### 9\. Yawgmoth's Bargain
 
-![Yawgmoth's Bargain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth%27s+Bargain)
+![Yawgmoth's Bargain](https://i.ormos.uk/7d/ca/7dcacb41e44fb16d3e704fc811f4c6c791f4a47bab3b433ee4d84de5c6bd76ee.jpg)
 
 (T1, S, Block)
 
@@ -460,7 +460,7 @@ You'll notice that the Bargain doesn't show up in Extended. This is because Zvi 
 
 ### 8\. Wheel of Fortune
 
-![Wheel of Fortune](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wheel+of+Fortune)
+![Wheel of Fortune](https://i.ormos.uk/33/5f/335fe513eff96c303cb1b9aeb9992865f418fe4d9abb91b654f3381226a80cd9.jpg)
 
 (T1)
 
@@ -476,7 +476,7 @@ The best blue ![X generic mana](/assets/mana/x.svg) card-drawing card in **Magic
 
 ### 6\. Timetwister
 
-![Timetwister](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timetwister)
+![Timetwister](https://i.ormos.uk/ef/fe/effef5704451cac3ff6495e46c53f454ed95f1170c5dd6d2ac13126407a12a10.jpg)
 
 (T1)
 
@@ -492,7 +492,7 @@ The only and highest ranking white card on the list. I wrote a whole lot about [
 
 ### 4\. Library of Alexandria
 
-![Library of Alexandria](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Library+of+Alexandria)
+![Library of Alexandria](https://i.ormos.uk/01/62/0162de25f51aa433d48779350b6a58f6c2c4863d34e442cd4608d6659966e2a1.jpg)
 
 (T1)
 
@@ -500,7 +500,7 @@ The highest ranking land on the list. By today's standards it might seem a littl
 
 ### 3\. Necropotence
 
-![Necropotence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
+![Necropotence](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)
 
 (T1, Ext, S, Block)
 

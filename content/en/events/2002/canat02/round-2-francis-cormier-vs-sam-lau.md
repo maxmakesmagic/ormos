@@ -103,7 +103,7 @@ render_recovery:
   - Slay
   occurrences: 64
 ---
-![](http://www.wizards.com/sideboard/images/canat02/a982.jpg)
+![](https://i.ormos.uk/35/85/3585626cf77c5b7183471ff9d864b40dde0b1cb30e79d45633d8ddbf1b57e633.jpg)
 
 If you pay close attention to event coverage, you may remember Quebec's Francis Cormier as the guy who tried to stop Kai Budde from making Day 2 at [Pro Tour – San Diego](about:blank). Since then, Cormier has been busy helping to shape the current Type 2 metagame.
 
@@ -119,7 +119,7 @@ Cormier cast another Call from his hand. Lau had the Logic, but didn't counter, 
 
 Cormier tried a Firebolt on Lau's Familiar, but Lau Memory Lapsed it. Cormier then cast a third Call from his hand, and I'm sure Lau was quietly wishing for Liquify. He countered the Call with Circular Logic, and then Repulsed the remaining token on his turn.
 
-![](http://www.wizards.com/sideboard/images/canat02/a983.jpg)
+![](https://i.ormos.uk/0e/25/0e25ee78e097e62f47f2a09cd616b3deb5fdd058bf3fe5e5c11d9897830b5bfa.jpg)
 
 Cormier Firebolted the Familiar successfully on his next turn, and tried to flashback a Call, but Lau unloaded the two Force Spikes in his hand to counter it. Lau put out another Familiar on his turn.
 
@@ -141,7 +141,7 @@ Lau was holding at least one Ghastly Demise for the entire game, but for some re
 
 Cormier 1 – Lau 1
 
-![](http://www.wizards.com/sideboard/images/canat02/a985.jpg)
+![](https://i.ormos.uk/a9/a8/a9a8b2bc732fa32ff1c0b938ae42998331033e4f757827b0fbfbc17a3c1a33e1.jpg)
 
 Game 3 started slowly – Cormier put out a Lavamancer on turn one, and Lau Repulsed it on turn three. Cormier then put out a Yavimaya Barbarian and the Lavamancer again, and Lau chose to Fact or Fiction instead of Repulsing the Lavamancer and Demising the Barbarian. He took two Psychatogs over two Islands and a Ghastly Demise since he was holding two lands and a Demise already. The fact that he had played a Cephalid Coliseum on turn 2 made Cormier believe he was scrambling for mana.
 

@@ -65,7 +65,7 @@ Eugene made a Vulshok Morningstar and then [Crystal Shard](https://web.archive.o
 
 Eugene took that window to cast [Arcbound Bruiser](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Bruiser) and supersized it with a Morningstar. Ben had an [Icy Manipulator](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator) ready to go and was able to negate the 5/5 creature. Eugene put the Mask on it anyway with no other critters in sight.
 
-![Barbed Lightning](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barbed+Lightning)
+![Barbed Lightning](https://i.ormos.uk/04/6d/046d0b999359f33f48d2556f9d586a8740ca6bfd1f4abf0f6b2eead5e3eaa59a.jpg)
 
 Rubin was able to get his beat on with the Myr and Eugene fell to fifteen. He fortified with [Nim Replica](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Replica). Eugene used an [Essence Drain](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain) on it and Ben activated the artifact creature's ability to counter the life gain. Eugene still had nothing and rolled his eyes when Ben added an [Arcbound Hybrid](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Hybrid+) to his meager team.
 

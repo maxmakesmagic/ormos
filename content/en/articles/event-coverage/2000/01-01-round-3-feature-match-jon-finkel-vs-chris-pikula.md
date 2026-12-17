@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/862.jpg)
+![](https://i.ormos.uk/54/73/5473212153eb692f18f7c7f6093423fc3812d6926eb2d2e3c6d60da112ab5ca8.jpg)
 
 It was 2-0 versus 2-0 and a rematch of last year's finals when Chris Pikula and Jon Finkel met during round 3. These two teammates and friends played a really fast match with Dave Humpherys watching over Chris's shoulder. 
 
@@ -54,7 +54,7 @@ Finkel mulliganed away a draw with 6 creatures and one land while Pikula seemed 
 
 Game 2 was also fairly quick - the players were very comfortable playing against each other and looking forward to lunch. After they traded Blacksmiths, Finkel played out Aladdin and Maro. Pikula used Avalanche Rider to destroy one of Finkel's two Forests. Finkel promptly dropped Groundskeeper and got it back, beefing up Maro at the same time! When Finkel added Arctic Wolves to his attack, Pikula was complaining about drawing all his Mountains along with only one Swamp and one Forest. Finkel's beatdown was too much, too fast and Finkel completed the sweep. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/860.jpg)
+![](https://i.ormos.uk/66/45/6645e57893a9ca34b685267a20b853a00db3858b2c8ff29b1a8f0e9206fd0e45.jpg)
 
 Jon Finkel is renowned to be a blue player, but he went totally aggro in this format and it was the right call. "I never even drew Wild Mammoth - and that guy is the best card in the format!" With everyone else playing expensive cards and tying to set up various combos, Finkel built a 2-color beatdown deck that just tried to attack for 20 while everyone else worried about their third color or all the expensive cards in their hand. Make no mistake about it - Jon Finkel understands how to win at this game better than anyone else in the world. 
 

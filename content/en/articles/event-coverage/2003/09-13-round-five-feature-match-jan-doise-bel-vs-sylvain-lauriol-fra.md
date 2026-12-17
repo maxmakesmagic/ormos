@@ -48,7 +48,7 @@ Two former National Champions who speak the same language. Thankfully I do under
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpgen03/a981.jpg)
+![](https://i.ormos.uk/56/ed/56edbec8a10f673b76afbd7936f0d1860121ea80dde1b814d8f760ae994d8a8b.jpg)
 
 Sylvain Had to send his first hand back. Still he was the first turn move with a second turn Piledriver. Doise played a first turn Island and went into "Vas-Y" ("Go") mode. He cycled Eternal Dragon for the second Plains to drop Sliver Knight and decided to sit behind it.
 
@@ -66,7 +66,7 @@ Sylvain 1-0 Jan.
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpgen03/a983.jpg)
+![](https://i.ormos.uk/8e/3a/8e3a8ae120299507b5345c415f37462984f8a19ebdfeb7a237af64fc90699099.jpg)
 
 Sylvain's first turn Sledder quickly went to work on the Red Zone but his second creature was the real danger: Interrogator. Doise tried to fight back with a morphed Angel but as any good played Lauriol had the timely Smother.
 

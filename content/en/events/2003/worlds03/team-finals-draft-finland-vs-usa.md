@@ -1655,7 +1655,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds03/a506.jpg)
+![](https://i.ormos.uk/13/4d/134d708aa21911f644737b0fc6d6dcb516f81a20971b3bf8dbe4b314922f00be.jpg)
 
 These players have been seeing a lot of each other this weekend. They met in the first round of the Team competition and Tuomo Nieminen eliminated Gabe Walls from the Top 8 prior to the start of this draft. This was the third time Gabe and Tuomo would face off in less than twenty-four hours. 
 
@@ -1779,7 +1779,7 @@ Gabe: "Yeah but which ones are bad?"
 
 No one would go so far as to say they had a bad match-up but Justin did admit, "My opponent's deck is very good."
 
-![](http://www.wizards.com/sideboard/images/worlds03/a505.jpg)
+![](https://i.ormos.uk/36/ab/36ab3ddda503b3ae7071403f0675b40bf2aa88b68dbfcd718701a1391e686605.jpg)
 
 Josh: "So is mine" Josh was excited about Infest in his match although Tomi did not fear it very much. He was not sure whether or not he should run the Lingering Death when his opponent had two Echo Tracers but his teammates reminded him about the Murkdiver. If Tomi had to bounce and replay his Murkdiver the tempo swing would be tremendous. Tomi was planning on saving the tempo swing for his opponent's Twisted Abominations.
 

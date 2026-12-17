@@ -111,7 +111,7 @@ Pro Tour–Seattle was the 50th Pro Tour event -- and the first one where an Ame
 
 Instead the Top 4 included two Japanese teams, one Dutch squad, and one Canadian team. The presence of two different Japanese teams hopefully put to rest once and for all the myth that the Japanese can’t play Limited -- a myth that even many Japanese teams bought into for this event since there were only five Japanese teams out of 107 in the whole tournament.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fin3_4.jpg)*Jin Okamoto bows in defeat to Kamiel Cornelissen.*The finals came down to a battle of emerging powers with Von Dutch (Jeroen Remie, Kamiel Cornelissen, and Jelger Wiegersma) squaring off with www.shop-fireball.2 (Itaru Ishida, Jin Okamoto, and Tsuyoshi Ikeda). The decisive match came down to Kamiel vs. Jin in a bridesmaid face-off. Both players had multiple second-place Pro Tour finishes, but the monkey could only come off one player's back. That happened to be Kamiel, who shared his first Pro Tour victory with fellow first-timers Jeroen and Jelger.
+![](https://i.ormos.uk/46/87/468727ae844039d42dc20c2da42fd7703fcadd53f5a89cbd11944e106c04ad72.jpg)*Jin Okamoto bows in defeat to Kamiel Cornelissen.*The finals came down to a battle of emerging powers with Von Dutch (Jeroen Remie, Kamiel Cornelissen, and Jelger Wiegersma) squaring off with www.shop-fireball.2 (Itaru Ishida, Jin Okamoto, and Tsuyoshi Ikeda). The decisive match came down to Kamiel vs. Jin in a bridesmaid face-off. Both players had multiple second-place Pro Tour finishes, but the monkey could only come off one player's back. That happened to be Kamiel, who shared his first Pro Tour victory with fellow first-timers Jeroen and Jelger.
 
 This was also the fifth straight Pro Tour to feature a Japanese player on Day 3. The last time a Japanese player failed to make a Sunday appearance was the season-opener in Boston. Before that, you have to go back to Pro Tour–Chicago from the previous season.
 
@@ -197,7 +197,7 @@ Did you ever see Jaws: The Revenge?
 
  
 
-![Meddling Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
+![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)
 
 Convinced that her family is going to be consumed by sharks, the Brody matriarch takes the whole family to the Bahamas in order to get away from the maneaters that plague her family. (One guess who finds his way from off the coast of Amity Island to the Bahamas.)
 

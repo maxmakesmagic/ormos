@@ -156,7 +156,7 @@ I can see where folks would get concerned that I was morphing my way into a Whit
 
 *Add [Loxodon Warhammer](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer)!*
 
-![Loxodon Warhammer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Warhammer)
+![Loxodon Warhammer](https://i.ormos.uk/04/d4/04d4d316ef40c33bb78d68fcee4ed503fb6425282b3e13ea242cf58cd868c9af.jpg)
 
 Four new cards received a lot of support from the Boards. The first is [Loxodon Warhammer](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer), which makes almost every card in the deck scary, is consistent with my deck themes, and is a budget rare (and previously an uncommon from *Mirrodin*). Sounds like a winner.
 
@@ -392,7 +392,7 @@ If you haven't noticed, enchantments are becoming a lot more pesky than artifact
 
 *Sideboard*: 3 [Guerrilla Tactics](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guerrilla+Tactics)
 
-![Guerrilla Tactics](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Guerrilla+Tactics)
+![Guerrilla Tactics](https://i.ormos.uk/5b/db/5bdb906e56864da7d233e6db890fc5e410cc7cf49867b5f41e1db9db2203e103.jpg)
 
 The first reason that [Guerrilla Tactics](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guerrilla+Tactics) goes in against almost any Black deck is obviously discard. Since the Orzhov seems to be a current favorite guild among deckbuilders, an anti-[Ravenous Rats](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats), [Shrieking Grotesque](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Grotesque), and [Okiba-Gang Shinobi](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi) card is welcome. Just as important is the fact that [Guerrilla Tactics](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guerrilla+Tactics) is a way to combat [Hand of Cruelty](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Cruelty), a card that can shut down my deck almost single-handedly.
 
@@ -436,7 +436,7 @@ Whenever you say “lifegain theme” in the same sentence with “Red/White,”
 
 *[Kumano, Master Yamabushi](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kumano%2C+Master+Yamabushi)*
 
-![Kumano, Master Yamabushi](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kumano%2C+Master+Yamabushi)
+![Kumano, Master Yamabushi](https://i.ormos.uk/0f/c3/0fc3c34d597976f2a7214b70b3c5f67fea2447f2a3796913d3cfb6b1efabc4da.jpg)
 
 I really like [Sunhome Enforcer](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome+Enforcer), but I can't help but think that the deck gains enough life that it can afford to drop one or two Enforcers for a scarier creature at the top of the mana curve. To me, that creature would be [Kumano, Master Yamabushi](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kumano%2C+Master+Yamabushi), a card that can dominate a game on its own and takes some of the pressure off of winning via the combat phase. There are other, more expensive, “finishers” like [Yosei, the Morning Star](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yosei%2C+the+Morning+Star) and [Shivan Dragon](https://web.archive.org/web/20060320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon), but to me Kumano fits the overall themes of the deck better without adding much to the top of the manacurve.
 

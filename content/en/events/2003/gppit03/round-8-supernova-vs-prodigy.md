@@ -85,7 +85,7 @@ render_recovery:
   - Ravenous Baloth
   occurrences: 27
 ---
-![](http://www.wizards.com/sideboard/images/gppit03/a966.jpg)
+![](https://i.ormos.uk/a8/cb/a8cbd187945b6176529305466b45d931165d88b6ca4b3e9ccbb2a7d56623752a.jpg)
 
 If you pay attention to Magic, you'll know the members of Supernova. Mike Hron, Matt Severa, and Bob Allbright are part of the bustling Madison, Wisconsin scene, and—to no one's surprise—all three were seen playing the casual 5-color format at various times during the day.
 
@@ -99,7 +99,7 @@ Orellana, meanwhile, ran into a bad matchup. His Goblin Brigand was forced to ru
 
 Across the table, Duguid was trying to sandbag it with his red-green deck so that he could wreck Allbright with Slice and Dice. His plan worked. Allbright attacked Duguid down to 11 and then played the last two creatures in his hand. Duguid knocked on his deck, drew land #6, and played the nasty red Wrath. Allbright realized he should have seen it coming. Duguid followed that with a doubly amplified Glowering Rogon and a slew of other Beasts and was up a game.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a965.jpg)
+![](https://i.ormos.uk/33/23/332346596406127656717afd1a6492b589729d120cd7031b23b81c92079d6ff3.jpg)
 
 In the middle, Gindy was perplexed by Severa's now two Venomspout Brackuses, but Severa's low life total was keeping him on the defensive. Eventually Gindy played the devastating "combo" of Dragon Scales and Jareth, Leonine Titan, and the non-tapping pro-color Lion brought it home.
 
@@ -112,7 +112,7 @@ The first match went to Supernova, but both of Hron's teammates were down a game
 "I won," he said, leaning over.  
  "Trying to raise their confidence, get them to play smarter?" Orellana kidded.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a964.jpg)
+![](https://i.ormos.uk/87/17/8717fe7e682ca8950c91feb5bf7517b167fc158b60fb97259779adc1382e935c.jpg)
 
 Down near seat C, the crowd erupted when Allbright flipped a 7-mana Slipstream Eel when resolving Erratic Explosion against Duguid's potentially game-ending Silklash Spider. Allbright's fliers were free to wreak havoc from then on, and a Lavamancer's Skilled Wizard kept Duguid backpedaling. The Floridian tried to mount a comeback using Ambush Commander, but when Allbright used his Willbender to redirect the +3/+3 ability to his own Mistform Seaswift, the game was over.
 

@@ -328,9 +328,9 @@ Endless Cruelty cast [Rakdos Signet](https://web.archive.org/web/20131111000000/
 
 With both [Frankenstein's Monster](https://web.archive.org/web/20131111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frankenstein%27s+Monster) from *The Dark* and the new monstrosity mechanic from *Theros*, today's article had something old and something new. Join me next week when I complete the pattern with both something borrowed and something blue. Until then, keep those monsters at bay, or better yet, working for your own purposes. See ya!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131111000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131111000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
@@ -342,7 +342,7 @@ With both [Frankenstein's Monster](https://web.archive.org/web/20131111000000/ht
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Mike Cannon](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_mikecannon.jpg)**Mike Cannon**  
+![Mike Cannon](https://i.ormos.uk/ce/8a/ce8a700add8da987aef1b9803600770bb042b7f1e074e7444159aea1108732c1.jpg)**Mike Cannon**  
 [@MTGCannon](https://twitter.com/MTGCannon)  
 [Email Mike](https://web.archive.org/web/20131111000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Mike%20Cannonamp;amp;headline=%5BMonsters%20in%20the%20Closet%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131111000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Mike%20Cannon)  
 [From the Lab Archive](https://web.archive.org/web/20131111000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=FromtheLabamp;description=House%20of%20Cards)

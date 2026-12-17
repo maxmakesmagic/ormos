@@ -63,11 +63,11 @@ render_recovery: []
 ---
 *What's the worst deck you've ever built thinking it would be good?*
 
-![](https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/authorpics/authorpic_JaySchneider.jpg)
+![](https://i.ormos.uk/9b/2c/9b2cff6d16bde7f972b053fc64392c28bc118576bb1eb6f071d8502bb3b2a1b7.jpg)
 
 **Jay Schneider:** That's a tough question! I write down decks before they ever are built, and I tend to keep really good records. To find the answer to your question, I took a stroll through my archives and found the following classic: "Taniwhageddon."
 
-<table><tbody><tr><td><div><div><img alt="Taniwha" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Taniwha"></div></div></td><td><div><div><img alt="Armageddon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Armageddon"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Taniwha" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Taniwha"></div></div></td><td><div><div><img alt="Armageddon" src="https://i.ormos.uk/99/48/9948575d3a03b391e675bc1395aec70777e19c5d00f4bcbaf09ef69959901db8.jpg"></div></div></td></tr></tbody></table>
 
 Taniwhageddon was an Erhnamgeddon variant I built using Diamonds (such as [Sky Diamond](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Diamond)) instead of Elves and [Taniwha](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taniwha) instead of [Erhnam Djinn](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erhnam+Djinn). What could be better than a one-sided [Armageddon](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) and a 7/7 dwarfing the opponent's 4/5? Well, winning is better, for one thing. [Taniwha](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taniwha) was a turn slower than [Erhnam Djinn](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erhnam+Djinn), and it turns out that it's really unlikely to draw the three Diamonds needed to cast [Armageddon](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) the turns your lands are phased out. Back to the drawing board!
 

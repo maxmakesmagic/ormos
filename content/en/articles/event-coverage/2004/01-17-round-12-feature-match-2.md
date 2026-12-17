@@ -44,7 +44,7 @@ archive_source:
   sha256: 4bacf65f5bcb67824b34f10496b34067aa1176c91362aaf7251488d81c780148
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm24_1.jpg)
+![](https://i.ormos.uk/86/22/8622733d4a6b97ce999e19454ab372b4d00758bea9466246a55f001fa780e6e2.jpg)
 
 It's hard not to get excited when two giants of the game sit down to battle. Harvey's resume might not be the world-shaker that Budde's is, but really, it'll be a while before anyone measures up. Even still, the soft-spoken CMU'er is universally seen as one of the game's best. The two shuffled and talked about the tournament so far.
 
@@ -66,7 +66,7 @@ Budde 1 - Harvey 0
 
 Budde's start was less boisterous in the second game. He had a first-turn Transfixer, but nothing to back it up. Harvey dropped a second-turn [Glimmervoid](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmervoid) and [Sun Droplet](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet). Then came [Neurok Spy](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy). Budde could only manage a [Serum Tank](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Tank). And what better weapon for the Spy than [Loxodon Warhammer](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer)?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm24_2.jpg)
+![](https://i.ormos.uk/a7/ba/a7baccd1e1a6cea4597a80efb75e5a9372ed1385a6e32cf3ba1d2f9140cf0787.jpg)
 
 Budde quickly got a [Soldier Replica](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+Replica) on board but had to wait a turn for the mana to activate it. He fell to thirteen. As if in anticipation of this, Harvey's next play was [Slagwurm Armor](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slagwurm+Armor). He didn't have enough mana to get in with it right away, though. Budde drew a card off his Serum tank, untapped, and thought.
 

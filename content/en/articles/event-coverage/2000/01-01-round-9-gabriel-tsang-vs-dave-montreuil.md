@@ -44,7 +44,7 @@ archive_source:
   sha256: 08115f0818838f4bc7c6123e0ea35682d554eb3795d5b863b361f19abd1e2156
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/802.jpg)*Gabriel Tsang vs. Dave Montreuil*
+![](https://i.ormos.uk/d7/b0/d7b0ae18fe54cd537ea223f0faaf5703c401d37da4c380ec09ae861d18c7d537.jpg)*Gabriel Tsang vs. Dave Montreuil*
 
 It's Canada versus Switzerland, though it is Switzerland by way of Canada, as Dave Montreuil has only been living there for the last five months... barely long enough at all to have qualified for Worlds by way of their National Championships. If there is any international strife here it is very well hidden, since last I checked Canada and Switzerland have not fought each other in any wars recently... and it doesn't appear that Dave has picked up too much Swiss pride in the intervening months since leaving Victoria for Switzerland. Nonetheless these two Canadian titans have never met before today, despite being high-caliber Canadian players for many years.
 

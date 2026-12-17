@@ -64,7 +64,7 @@ render_recovery: []
 
 赤単色ゴブリンデッキは6人。RDW(Red Deck Wins)や、Lee Sang Ryeolの"Death-Wish Goblins"をあわせて「赤いデッキ」という風に括るとこれはサイカトグとならぶ堂々の第二勢力といえる。  
 
-![Blood Frenzy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Frenzy)
+![Blood Frenzy](https://i.ormos.uk/75/9b/759bcf679090fe6281e7268a7929f0f3a1c2c90af2f1ab8c7dbbaf0360056dc7.jpg)
 
   
  ちなみに、初日の勝ち組となったゴブリンデッキは藤田剛史のデザインで、そのシークレットテクニックは《すさまじき激情/[Blood Frenzy](https://web.archive.org/web/20040124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Frenzy)》だ。これはテンペストのカードで、「ダメージ軽減ステップ」が存在していた当時のルール下では単なる赤いコンバット・トリックでしかなかったものだが･･･現在はスタック・ルールが採用されているために劇的に強化されているのだ。すなわち、こちらにとって致死量でないダメージがスタックされたあとの《サイカトグ/[Psychatog](https://web.archive.org/web/20040124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》や《野生の雑種犬/[Wild Mongrel](https://web.archive.org/web/20040124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)》にこの《すさまじき激情/[Blood Frenzy](https://web.archive.org/web/20040124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Frenzy)》をプレイしてやれば良いのである。

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 *At what age would you (or did you) start teaching a child to play **Magic**, and why?*
 
-![Elaine Chase](https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/authorpics/authorpic_elainechase.jpg)
+![Elaine Chase](https://i.ormos.uk/78/db/78db1fde7bbfdb4b7f2c45c9a01f5804750681a83e47b8696d75e9a776b8007f.jpg)
 
 **Elaine Chase:** As with most things in life, that really depends upon the person. Our official age-grade is for 13+, which has to do with both the mental skills necessary to comprehend game play as well as the maturity level that is appropriate given some of the card imagery. We find that in general, people get the most out of **Magic** when they start playing in high school. Players younger than 13 (even very intelligent ones) often play a game that is almost the **Magic** we know and love, but with some game-play elements ignored. But there are some extraordinary kids out there who can pick up the full game at a younger age.
 

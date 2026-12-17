@@ -65,14 +65,14 @@ Webster started things off by dropping a trio of Planeswalkers, who were demolis
 
 **Ash Webster 1 - Craig Chapman 0** 
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/qf_webster.jpg)  
+![](https://i.ormos.uk/b2/64/b2648de671c78bb0f28560f71e4ec5e2ee05694835f7ed7e3c208ae5d2d98f61.jpg)  
 *Webster, R/G mage and nominee for 2014's 'Most Egregious Product Placement' award.* 
 
 The second game was Chapman's turn to apply insurmountable pressure. His first [Brimaz, King of Oreskos](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos) bit the dust in short order, but he was able to keep the second around long enough - and steamroll Webster's defences with a few well-timed spells - to ride the powerful 3-drop to victory.
 
  **Craig Chapman 1 - Ash Webster 1**
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/qf_chapman.jpg)  
+![](https://i.ormos.uk/e9/47/e9471ebccd2a278487dbcc436afe5040532f61a0aab52d72cbd1630da906ec85.jpg)  
 *Chapman won the second game so blisteringly fast, we had to go for an 'Action Sideboarding' shot. Note the still-exhilarated judge to one side.* 
 
 Chapman spent the early game gaining a ridiculous amount of life off the combination of [Obzedat, Ghost Council](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council) and [Whip of Erebos](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos). Webster went about demolishing his opponent's life total the only way his deck could: by playing an insane amount of Planeswalkers and creatures, firing off a couple of ultimates, and clobbering the heck out of his opponent, invincible ghost collective or no.

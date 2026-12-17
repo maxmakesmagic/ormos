@@ -52,7 +52,7 @@ THE HASHTAG FOR GRAND PRIX LIVERPOOL IS #GPLIVERPOOL. JOIN THE CONVERSATION.](ht
 
  
 
-[![](https://media.magic.wizards.com/en_hUqPYuc0ly.jpg)![](https://media.magic.wizards.com/en_VMGVCDq3qf.jpg)](https://web.archive.org/web/20210925034819/https://magic.wizards.com/products/core2020?src=en_keyart) 
+[![](https://i.ormos.uk/0c/bc/0cbc97caf712e6ec7eea86b1aa4fa888619bbf5a0e9022bed9eccb597da7ebec.jpg)![](https://i.ormos.uk/89/28/89289189658475e7c810d61e699a449675acf7669c9fb2878d479e02dee6a525.jpg)](https://web.archive.org/web/20210925034819/https://magic.wizards.com/products/core2020?src=en_keyart) 
 
 ## ARTICLES COVERAGE
 

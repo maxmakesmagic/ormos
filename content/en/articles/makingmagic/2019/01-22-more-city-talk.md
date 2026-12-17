@@ -228,7 +228,7 @@ So, when the Design team was trying to figure out what the newest leader of the 
 
 Rakdos is the Demon who founded and runs the Cult of Rakdos**.** He's appeared in every visit to Ravnica, so the key to creating a new Rakdos is making sure we capture the essence of who Rakdos is while ensuring we make a card that plays nicely with the *Ravnica Allegiance* version of the guild.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+the+Defiler)](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+the+Defiler)
+[![](https://i.ormos.uk/b1/2b/b12b32bc5a2e79bc44c0c2613bac57dedf4b3b671ddad513534674c956447612.jpg)](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+the+Defiler)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos%2C+Lord+of+Riots)](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%2C+Lord+of+Riots)
 

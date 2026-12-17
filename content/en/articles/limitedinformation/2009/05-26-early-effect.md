@@ -167,7 +167,7 @@ Your opponent's board consists of [Jungle Shrine](https://web.archive.org/web/20
 
 What do you do?
 
-![](http://wizards.com//mtg/images/daily/li/li40_hand1.jpg)  
+![](https://i.ormos.uk/65/aa/65aaaf705e2f6e761f368afec8576165e4480e8e1ed2843715c8d3a633aa1286.jpg)  
 
 Well, the very first thing you should do is attack with your [Goblin Deathraiders](https://web.archive.org/web/20090526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Deathraiders). If your opponent blocks your 3/1, you can still [Magma Spray](https://web.archive.org/web/20090526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray) their [Druid of the Anima](https://web.archive.org/web/20090526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid+of+the+Anima) and trample over for 3.
 
@@ -217,7 +217,7 @@ Your opponent's board consists of [Jungle Shrine](https://web.archive.org/web/20
 
 What do you do?
 
-![](http://wizards.com//mtg/images/daily/li/li40_hand2.jpg)  
+![](https://i.ormos.uk/eb/f1/ebf17fc79d8eaa22ed650d5a347b8e6e5ff59846f5677658cf8f24f19fec4d99.jpg)  
 
 Like in the last question, the very first thing we should do is attack with our [Goblin Deathraiders](https://web.archive.org/web/20090526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Deathraiders), because we give up nothing to do so.
 
@@ -251,7 +251,7 @@ Your opponent's board consists of [Jungle Shrine](https://web.archive.org/web/20
 
 What do you do?
 
-![](http://wizards.com//mtg/images/daily/li/li40_hand3.jpg)  
+![](https://i.ormos.uk/eb/f1/ebf17fc79d8eaa22ed650d5a347b8e6e5ff59846f5677658cf8f24f19fec4d99.jpg)  
 
 Well, the first thing to notice is that unlike in the previous two scenarios it is not completely free to attack with your creature before making any other plays. It is conceivable that you might want to [Magma Spray](https://web.archive.org/web/20090526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray) the [Druid of the Anima](https://web.archive.org/web/20090526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid+of+the+Anima) precombat in order to get through for two damage with your [Dregscape Zombie](https://web.archive.org/web/20090526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dregscape+Zombie).
 
@@ -291,7 +291,7 @@ Your opponent's board consists of [Jungle Shrine](https://web.archive.org/web/20
 
 What do you do?
 
-![](http://wizards.com//mtg/images/daily/li/li40_hand4.jpg)  
+![](https://i.ormos.uk/12/f1/12f12c8ab20765112582df1558a7f01f5371e6758096787bfad8ebcc2de4bddb.jpg)  
 
 I [Magma Spray](https://web.archive.org/web/20090526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray) the [Druid of the Anima](https://web.archive.org/web/20090526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid+of+the+Anima) here. 
 

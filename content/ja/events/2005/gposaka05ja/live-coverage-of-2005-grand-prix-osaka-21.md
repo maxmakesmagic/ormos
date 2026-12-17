@@ -225,7 +225,7 @@ render_recovery:
 
 東京は板橋で行われている『五竜杯』のスタッフチームである3人。ここまで好調に全勝ときたが、立ちふさがったのは今大会最強チームと言われる**www.shop-Fireballpros.com**。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gposaka05/feat9_1.jpg"><br><i>Toro Toro Demon</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/16/55/1655a5811bf5092603e7d6f3dc1fb6e82dc0941a75df41f65af937622ac44b67.jpg"><br><i>Toro Toro Demon</i></td></tr></tbody></table>
 
 言うならば挑戦者となる3人にコメントを聞いてみると「今年から『五竜杯』は会場が変わるので、よろしくお願いします。２月にはPTQもあります！」とかなり心強いコメントをいただけた。ゲームの方も当然気合十分、健闘を期待したい。
 
@@ -257,7 +257,7 @@ A卓は4枚で土地の止まっている久保田が窮屈そうにプレイし
 1本目に石田が圧勝したC卓はどうなっているだろうか。場を見てみると梅咲の方が《川の水神/River Kaijin》と5マナ。石田が《浪人の犬師/Ronin Houndmaster》と5マナという風になっており、既に何回かの相打ちが行われた後だった。ライフは梅咲13 vs. 石田17。  
  また１から建て直しとなった両陣営だったが、石田の場に《風見の本殿/Honden of Seeing Winds》が登場してドローが倍化。一気に有利となった。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gposaka05/feat9_2.jpg"><br><i> Shop-Fireball.pros.com </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e7/63/e7635e7e470d46b712328951f36a283d2eb418913a14bf6e88254ca44505b02e.jpg"><br><i> Shop-Fireball.pros.com </i></td></tr></tbody></table>
 
 その間に池田が工藤の単発除去でクリーチャーを削られるが、息切れを起こさずに黒緑特有の一撃の重さが光り、そのまま押し切る。（**工藤 1 – 0 池田**）A卓も岡本がようやく引いてきた2枚目の緑マナから《せし郎の息子、そう介/Sosuke, Son of Seshiro》等の蛇軍団を展開。マナがきつきつだった久保田を抑えて1本目を取る。（**久保田 0 – 1 岡本**）
 

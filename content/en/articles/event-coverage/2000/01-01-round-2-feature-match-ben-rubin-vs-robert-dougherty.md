@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Becky Hiebert* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/952.jpg)
+![](https://i.ormos.uk/7b/eb/7bebae65326d6bd18bec5da6451720e34c9729d2eb7279747bfdc20a4402336c.jpg)
 
 Game one, Ben won the coin flip and chose to play first. Upon seeing his opening hand, he mulliganed to six. Ben made a turn two and turn three Obsidian Acolyte before getting stalled at three plains. Rob cast Pincer Spider, Kavu Monarch, and Kavu Aggressor consecutively and in the next turn cast Savage Offensive before his attack step. Ben shrugged and scooped, revealing to me and some onlookers all the blue cards he had in hand, which included two Opts and Faerie Squadron. 
 

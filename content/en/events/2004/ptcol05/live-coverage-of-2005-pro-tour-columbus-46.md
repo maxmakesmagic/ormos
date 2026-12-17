@@ -112,7 +112,7 @@ Arita once again began the game with a mulligan. His deck was looking for specif
 
 Manuel looked at his hand of Sandstone Needle, Crystal Vein, Chrome Mox, Sneak Attack, Gamble, Form of the Dragon, Serra Avatar and Through the Breach and thought for a long time. Normally, this hand would have been good enough for a second-turn kill but the two little creatures on Arita's side were preventing Bevand from winning. Eventually he played just the second Sandstone Needle and passed the turn. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptcol05/fm2_4.jpg"></div><div><i>Ryuuchi Arita, left, and Manuel Bevand</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/4d/51/4d513c53ca9a48f8283e7a471501266eddad5bc82b98466e6cef60274aace8ec.jpg"></div><div><i>Ryuuchi Arita, left, and Manuel Bevand</i></div></td></tr></tbody></table>
 
 Arita used his Starlit Sanctum to gain 2,000,001 life and then attacked with his Nomads en-Kor. "2 million life, that isn't that much," Bevand responded. Bevand had no reason to concede this game because it was the deciding third game. This time Bevand was going to make Arita earn his victory. 
 

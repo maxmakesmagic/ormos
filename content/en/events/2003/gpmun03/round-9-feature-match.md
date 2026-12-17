@@ -85,7 +85,7 @@ render_recovery:
   - Cobalt Golem
   occurrences: 29
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/fm9_1.jpg) So here we are, the deciding round. The winner gets six rounds and two drafts tomorrow but the loser gets the bitter taste of falling on the last possible hurdle. With such a large player field, cutting down to sixty-four contenders is very, very tough. Still, it's not surprising to find one of the few players who has won a GP, PT and Masters playing for the right to come back tomorrow.
+![](https://i.ormos.uk/33/06/3306e235233f3e68f5875a2dd29fde53031c03efd04ba539a138dc59189e7f6c.jpg) So here we are, the deciding round. The winner gets six rounds and two drafts tomorrow but the loser gets the bitter taste of falling on the last possible hurdle. With such a large player field, cutting down to sixty-four contenders is very, very tough. Still, it's not surprising to find one of the few players who has won a GP, PT and Masters playing for the right to come back tomorrow.
 
 Across the table sits Frank Karsten. He's Dutch. That means he is a good Magic player, probably drafting every single week against players as good as you expect in any Grand Prix Top 8. That kind of training only leads to good results.
 

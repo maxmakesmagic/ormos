@@ -47,7 +47,7 @@ render_recovery: []
 ---
 *   [**Lifetime Masters Top 8s by player**](/en/articles/event-coverage/undated/lifetime-masters-top-8-lists)
 
-![](http://www.wizards.com/sideboard/images/EN2002_2003season.jpg) 
+![](https://i.ormos.uk/08/08/08087fdc4f3bc8b5c14245fe1a8fa569930cc0384ae2db946ecbab2d3727d620.jpg) 
 
  **[2002 Masters Houston](/en/articles/event-coverage/2002/11-08-live-coverage-of-2002-houston-masters)**  
  1) Jens Thoren  
@@ -85,7 +85,7 @@ render_recovery: []
  7) Brian Kibler  
  8) Zvi Mowshowitz 
 
-![](http://www.wizards.com/sideboard/images/EN2001_2002_season.jpg)
+![](https://i.ormos.uk/c9/19/c9199997ec7450363d72c6e19dc0bd71a89f4ec457b85cdb67da5b2c6c5cb52f.jpg)
 
  **[2001 Masters New Orleans](https://web.archive.org/web/20130707105107/http://www.wizards.com/sideboard/event.asp?event=MASTERSNOR01)**  
  1) Michael Pustilnik  
@@ -123,7 +123,7 @@ render_recovery: []
  7) Tommi Walamies  
  8) Nicolas Olivieri 
 
-![](http://www.wizards.com/sideboard/images/EN2000_2001_season.jpg)
+![](https://i.ormos.uk/76/3b/763b130103cb0d41165f91e3a7ed4c9f598f2954d5b453faf050a7708961db9d.jpg)
 
  **[2000-01 Masters New York](https://web.archive.org/web/20130707105107/http://www.wizards.com/sideboard/article.asp?x=MASTERSNY00/welcome)**  
  1) William Jensen  

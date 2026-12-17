@@ -44,7 +44,7 @@ archive_source:
   sha256: 0f971fe41ffe54eee1c49f17368c87ad38a3298148875616280f61ecd98ef725
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/756.jpg)**Game 1**
+![](https://i.ormos.uk/46/1b/461bc627fb91781b91ef858fb69e1db3596458d6e7e8eb28645b0c0311834d02.jpg)**Game 1**
 
 Cornelissen won the die roll, and chose to play first. While shuffling, Johns asked Cornelissen why he picked a Tower Drake over a Wash Out in the draft. Cornelissen explained that his deck needed creatures that cost three, and Wash Out wouldn't hurt his deck much. Johns seemed to disagree, pointing out that Wash Out is great against other decks.
 
@@ -62,7 +62,7 @@ Cornelissen- 1 Johns- 0
 
 Mark Rosewater went to adjust the sign at the Feature Match table to mark what the game score was. When he reached to give Cornelissen a game win, Johns commented "He beat me so bad it should count as two." Rosewater gave Johns a look as if to suggest "Are you sure?" Johns quickly responded with "I was joking."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/757.jpg)
+![](https://i.ormos.uk/aa/1c/aa1c4a5014fb286d903b7dc123d090ce7fdea31d207616db500c8300c9d5693c.jpg)
 
 Johns played first this game, and started with a Tidal Visionary. Cornelissen then played an Irrigation Ditch. Johns attacked with the Visionary, and continued his curve with a Galina's Knight. On the following turn, Cornelissen analyzed the board position, and played a Prison Barricade without kicker. Johns made the Barricade Red with his Visionary, and the Galina's Knight came through for two damage. Cornelissen followed up by playing a Shoreline Raider to build up his defense.
 
@@ -94,7 +94,7 @@ Although he had no hand, Cornelissen still had threats Johns could not deal with
 
 Once again, Cornelissen attacked with a Griffin and Panther which both got through for damage. This put Johns at two life. Cornelissen made the situation worse by Recoiling Johns' Tower Drake. Since he had no cards in hand, the Drake was buried. At this point, both players had no cards in their hands, with Cornelissen at 10 and Johns at 2. Johns dealt two damage with his Urborg Drake, and his Trapper was tapped at the end of his turn with Cornelissen's Apprentice.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/758.jpg)
+![](https://i.ormos.uk/58/f0/58f017cabba66b4a8cf57d0b7c37417d2aabab9f22a5ce9c3c62ac82f0287253.jpg)
 
 Cornelissen's Panther was tapped during his attack step, and his Galina's Knight and Razorfoot Griffin attacked. At this point, time was called. Johns blocked the Knight with both Thrushes, and bounced the Griffin with the Angelic Shield. The Thrushes turned both of Cornelissen's Plains into Islands during combat, so the Griffin could not be cast again that turn. Johns then attacked with his Urborg Drake, bringing Cornelissen down to six life points. His Trapper was tapped at the end of the turn by Cornelissen's Apprentice. On the following turn, Johns' Apprentice tapped down the Panther, and Cornelissen replayed his Griffin.
 

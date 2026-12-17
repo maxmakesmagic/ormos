@@ -58,7 +58,7 @@ render_recovery: []
  Feature match  
  Mattias Jorstedt and Niels Sanders Jensen
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/mattias.jorstedt.gif)Niels was undefeated going into this round, as was Mattias who had only one draw.
+![](https://i.ormos.uk/7a/a9/7aa90c01328cd28f60cabe3e58ec848d2323ed0c63e1ac394a3c36eb2306fa15.gif)Niels was undefeated going into this round, as was Mattias who had only one draw.
 
 Mattias had drafted a strong blue/black deck; Neils had a solid, but not as impressive, black/green. Their deck lists can be found on the first draft report.
 
@@ -67,7 +67,7 @@ Mattias had drafted a strong blue/black deck; Neils had a solid, but not as impr
 
 **Game 1 to Jorstedt**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/niels.jensen.gif)Game two started with 2 Spore Frogs by turn two, but a first turn Deepwood Legate stopped any form of amphibious damage. This time Mattias' Smugglers hit the table turn three, and despite the Deepwood Ghoul, Living Terrain and Spidersilk armour he was still looking good when he Flayed the remaining two cards in his opponent's hand (he got another Spidersilk and a Rathi Intimidator!) and dropped the Assassin again. The Assassin managed to kill the living land, but a Spiteful Bully was played by Niels, which then Braced itself and finished the game.
+![](https://i.ormos.uk/3e/a5/3ea548c151573748afbe2a5bd709a40727144bdd9ae92fe2fc78cd3acda86831.gif)Game two started with 2 Spore Frogs by turn two, but a first turn Deepwood Legate stopped any form of amphibious damage. This time Mattias' Smugglers hit the table turn three, and despite the Deepwood Ghoul, Living Terrain and Spidersilk armour he was still looking good when he Flayed the remaining two cards in his opponent's hand (he got another Spidersilk and a Rathi Intimidator!) and dropped the Assassin again. The Assassin managed to kill the living land, but a Spiteful Bully was played by Niels, which then Braced itself and finished the game.
 
 **Game 2 to Sanders Jensen**
 

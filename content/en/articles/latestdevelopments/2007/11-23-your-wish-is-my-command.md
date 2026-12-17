@@ -194,7 +194,7 @@ The Black Choose-Two was always an X-spell; I guess I designed one that way beca
 
 With these changes, the card drifted out of Constructed play. As it sat on the sidelines, complaints started coming in that "gain X life" as a mode felt very out of flavor for black. My argument for including it in the first place was that it allowed you to "build" a [Consume Spirit](https://web.archive.org/web/20071123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) on either a creature or player, much as the blue one let you "build" [Dismiss](https://web.archive.org/web/20071123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismiss) and the white one let you "build" [Akroma's Vengeance](https://web.archive.org/web/20071123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) (initially). But considering the number of people that didn't like it and didn't see it as fitting, it was a wrong choice. Once the life gain was removed and replaced with the "up to X target creatures gain fear" ability ([Mind Twist](https://web.archive.org/web/20071123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist) was a contender for, oh, about an hour), the rest of the card was restored to its original functionality, including making a single player lose X life for ![X generic mana](/assets/mana/x.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg).
 
-![Profane Command](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Profane+Command)
+![Profane Command](https://i.ormos.uk/27/40/2740b8dae0d2bb030af1aebe708dee5a51d425cfb45cf741ed45c31ca7eedd1b.jpg)
 
 ### Incendiary Command
 

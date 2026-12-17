@@ -733,7 +733,7 @@ render_recovery:
   - Yosei, the Morning Star
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R14_Mori.jpg">&#10;      <i>世界王者、森 勝洋が最終戦に勝負駆ける</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/a9/82/a982415aaac56045be0ff9a384a31c60056d83e4a67f47deb814481b31ca19e0.jpg">&#10;      <i>世界王者、森 勝洋が最終戦に勝負駆ける</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 長かった日本選手権も遂に最終ラウンド。
 
@@ -781,7 +781,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R14_Aoki.jpg">&#10;      <i>青木 良輔</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/36/53/36537bfc346bca589403ff517369e2f3ec8a63dd5e8516053a70e16833bde318.jpg">&#10;      <i>青木 良輔</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 青木のデックは、今大会でも注目のデックのひとつである蛇デック。  
  森のデックは鍛冶 友浩提供の青黒白コントロール。「ソーラーフレア」ではない。
@@ -1054,7 +1054,7 @@ render_recovery:
 
 ここで浅原が、残りの7マナをタップしてキャストしたスペルは、エクストラ第1ターンにドローしていたスペルは、すでに書き記していると思う。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/jpnat06/Akiraaaaa.jpg">&#10;        <i>ラマチックなスタック</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/1c/c9/1cc9e810ab56f40865a6432e67d3857f91c03282f42231779c8851fda640b297.jpg">&#10;        <i>ラマチックなスタック</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 《徴用/Commandeer》
 

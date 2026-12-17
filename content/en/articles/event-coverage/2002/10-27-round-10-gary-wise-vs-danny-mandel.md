@@ -111,7 +111,7 @@ And the fourth mountain came down, causing Wise to mutter, "Uh-oh." Gary gamely 
 
 "Do you have an [Akroma's Vengeance](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance)?" asked Danny. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a914.jpg)
+![](https://i.ormos.uk/c1/e2/c1e2ff43dbaf238221212c3f692c0ed5f4eaf86f7212ec9aae31e8225f3f5640.jpg)
 
 "Three," Wise replied. "I can't believe you don't remember that!"
 
@@ -151,7 +151,7 @@ Mandel sent the Spider in, then laid [Flamestick Courier](https://web.archive.or
 
 Mandel used a [Contested Cliffs](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+Cliffs) to try and axe the [Glory Seeker](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker) with the Lorian, but Gary had the [Piety Charm](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Piety+Charm) to force a trade.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a913.jpg)
+![](https://i.ormos.uk/3f/3d/3f3d5afb34c163dc5abdaaea6ebe499a2e93a9e645f35c874bfb393714ef47a1.jpg)
 
 Mandel laid a morph, bringing his total of creatures up to six - half of them red - while Gary had a sole Lancer. He chose not to attack, waiting for the blitz; trying to regain position, Gary laid the 6/6 [Aven Fateshaper](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fateshaper) - which the [Silklash Spider](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silklash+Spider) promptly swept away, and Mandel started in on the assault at last by unmorphing a [Hystrodon](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hystrodon) and sending in with all of his green creatures. Gary had blocked the morph, though, anticipating the move, but still took seven damage.
 

@@ -85,7 +85,7 @@ archive_source:
   sha256: 617cd7493ea066681eb250be4ac507d4b3c0305bbcb300cc98050c79f7090588
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/magic/images/tournamentcenter/2005/invitational_banner.jpg)
+![](https://i.ormos.uk/68/b7/68b7f09b5bda563c13948cc1fb7972d015a698785b982da353c94d823676d09f.jpg)
 
  
 
@@ -131,7 +131,7 @@ The vast majority of the slots were locked slots (meaning there was no voting) t
 
 Here, with some explanation, is the 2005 *Magic* Invitational invite criteria: (note that these are not in the order that they will be voted on.)
 
-![](http://media.wizards.com/legacy/global/images/mtgevent_mi04_welcome_picmain_en.jpg)  
+![](https://i.ormos.uk/1c/ee/1cee869ed087da6d8b682ba8510f84ef51e68ac3717a13826ec4e5545243c383.jpg)  
 *Bob Maher, Winner  
 [Magic Invitational 2004](https://web.archive.org/web/20050131000000/http://archive.wizards.com/Default.asp?x=mtgevent/mi04/welcome)*
 
@@ -179,7 +179,7 @@ Why stop at one slot?
 
 ### Slot 13) Judge's Pick (Group Vote)
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/ptjudges.jpg)
+![](https://i.ormos.uk/11/65/1165eec0cc14b2e27ad88e8b70525e6ebccc1b4643ded5f9200c6b21806f7e71.jpg)
 
 Besides adding more fan votes, we've adding a new type of vote, the group vote. A group vote is a vote given to a specific group that we feel adds value to the game. Each group vote will have a theme that ties into the group voting on it. The first group vote is the Judge Vote. The judges will be selecting a player that they feel exemplifies good sportsmanship.
 

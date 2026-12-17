@@ -44,7 +44,7 @@ archive_source:
   sha256: 7c4ef50fb292ef185f7d6a6493f90b42a68c43b8b5b3ac2e057834d76e46ad06
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/940.jpg)*Radoslaw Gromko vs. Federico Dato*
+![](https://i.ormos.uk/18/80/188017938e9b083265e73a510bb52d843b2254903f801d120dd9c53d59d90fd9.jpg)*Radoslaw Gromko vs. Federico Dato*
 
 Radoslaw is one of Poland's best known players, and he was their only competitor to have a Grand Prix top eight, until a few weeks ago in Warsaw that is. Federico has taken a long break from Magic until quite recently, but he does have a Pro Tour top four from Rome, back in 1998.
 
@@ -58,7 +58,7 @@ Dato had the Ambush but at least Gromko could remove it with Crypt Creeper's abi
 
 Finally Radoslaw found a large enough blocker, paying five mana for a 4/4 Ivy Elemental. After the Elemental blocked the Elephant token, Dato showed that he had been holding combat tricks, playing a Muscle Burst to remove the Elemental, before casting a Leaf Dancer.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/942.jpg)*Federico Dato*
+![](https://i.ormos.uk/d1/42/d1424b47b171bac01f106557e48b0e8a085d51c44c2f69a098472cd0438be44c.jpg)*Federico Dato*
 
 Gromko now played an Ember Beast and a Druid Lyrist, causing Dato to hold back with the Elephant. His Leaf Dancer did attack, however, putting Gromko on eight. Dato had twelve life due to the fairly constant attacks of the Dusk Imp. When Gromko attacked with his Imp and the Beast, Dato had to cast a second Elephant Ambush and double block to kill the 3/4.
 
@@ -76,7 +76,7 @@ Lucky for Gromko that he had gone first, therefore, since he had the opportunity
 
 Dato played a Cephalid Looter and Gromko had a Dirty Wererat. When the Pole attacked with his Mongrel, Federico finally used his Diligent Farmhand. Even after thinning out his deck Dato managed to draw another land, and Radoslaw sensed that Federico's hand wasn't very good when he played a Gorilla Titan. Even at this late stage of the game the Titan was an 8/8 since Radoslaw had no cards in his graveyard.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/941.jpg)*Radoslaw Gromko*
+![](https://i.ormos.uk/ee/32/ee325087bcbb58fd25ad5e544bd06675254e2f2972b990aaa491604e79d668d0.jpg)*Radoslaw Gromko*
 
 Dato had to play Moment's Peace to buy a further two turns, but he had no answer to a Caustic Tar, and had to concede two turns later.
 

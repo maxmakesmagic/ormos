@@ -131,7 +131,7 @@ Another reason is now that I've played on the Pro Tour for a while, I've come to
 **Luis Scott-Vargas, United States**  
  Hall-of-Famer, Platinum Pro
 
-![Luis Scott-Vargas](http://archive.wizards.com/mtg/images/daily/events/wmc12/UnitedStates.jpg)
+![Luis Scott-Vargas](https://i.ormos.uk/63/17/631725b5bd34a443846025c10a91c7eebfd23d52f004a9cb7dc10032f3b13583.jpg)
 
 *Luis Scott-Vargas (second from the left) poses with Team USA in 2012.*
 

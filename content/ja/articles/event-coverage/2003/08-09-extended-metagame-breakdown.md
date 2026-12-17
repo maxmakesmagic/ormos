@@ -55,7 +55,7 @@ render_recovery: []
 
 **Goblins – 78**
 
-![Goblin Warchief](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Warchief)
+![Goblin Warchief](https://i.ormos.uk/32/d7/32d76413ac394f369a9f3fa40e6f5b81d5d1b4eb32469b04fa435b30d31c6e52.jpg)
 
 　エクステンデッドでゴブリンデッキを使うなんてばかげてる。そう思っていた貴方、スカージ参入後のヴァージョンをちゃんとチェックしなきゃダメですよ。いまや《ゴブリンの戦長/[Goblin Warchief](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief)》がすべてを加速しますし、《ゴブリンの従僕/[Goblin Lackey](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey)》から出てきた《包囲攻撃の司令官/[Siege-Gang Commander](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander)》というのも2ターン目の展開としては強烈です。実際のところ、構築された内容は実に様々で、いわゆる「Red Deck Wins」もありましたし、日本のチームFireballがデザインした「[Gob-Vantage](/ja/articles/uncategorised/2003/08-09-extended-get-the-gob-vantage)」のようなセンセーショナルなデザインもあったわけです。
 
@@ -69,7 +69,7 @@ YMGの銘がはいった「Benzo」（黒単色）とKai Buddeをはじめとし
 
 **Mind's Desire – 26**
 
-![Mind's Desire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%27s+Desire)
+![Mind's Desire](https://i.ormos.uk/f0/fd/f0fd23eddee6bc4d278684a12318d83a029317a68b9948b4e7c2e8ec533d412d.jpg)
 
 　さてさて、大本命のはずが第三勢力。このデッキのキーポイントは《フェアリーの大群/[Cloud of Faeries](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+of+Faeries)》や《大あわての捜索/[Frantic Search](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frantic+Search)》、《断絶/[Snap](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap)》のようないわゆる「フリースペル」です。《サファイアの大メダル/[Sapphire Medallion](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sapphire+Medallion)》や、場合によっては《陽景学院の使い魔/[Sunscape Familiar](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscape+Familiar)》とのシナジーで「フリースペル」は少しずつマナを浮かせていくことができるからです。《商人の巻物/[Merchant Scroll](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant+Scroll)》の助けを借りて《直観/[Intuition](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)》と《蓄積した知識/[Accumulated Knowledge](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge)》がライブラリー掘り進み、たいていの場合が簡単に《精神の願望/[Mind's Desire](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)》までアクセスすることができるでしょう。勝ち手段はメインデッキの《苦悶の触手/[Tendrils of Agony](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony)》から《狡猾な願い/[Cunning Wish](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish)》経由の《思考停止/[Brain Freeze](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze)》まで様々です。ディフェンディングチャンピオンだったCarlos Romaoもこの難解なパズルデッキをプレイしていました。
 
@@ -83,7 +83,7 @@ YMGの銘がはいった「Benzo」（黒単色）とKai Buddeをはじめとし
 
 **Angry Hermit – 18**
 
-![Hermit Druid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hermit+Druid)
+![Hermit Druid](https://i.ormos.uk/74/84/74843cc40b2b926fe85676d9b542aae18e6b0165b5a4cb5039a61ab60f81709e.jpg)
 
 プロツアー・ヒューストンで活躍したオランダの名作デッキは*Scourge*というエキスパンションからこれまでにないようなカードの助けをかりられるようになりました。そう、《ドラゴンの息/[Dragon Breath](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Breath)》です。おかげで、《山/[Mountain](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)》と《憤怒/[Anger](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger)》をヘイストのために強引にデッキに入れる必要もなくなりました。ものによっては《ドラゴンの暴君/[Dragon Tyrant](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Tyrant)》や《ドラゴンの影/[Dragon Shadow](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Shadow)》までを搭載しているプレイヤーもいたようです。また、このデッキは《隠遁ドルイド/[Hermit Druid](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid)》が除去されてしまったあとも...マナベースがあやういものの擬似リアニメイトデッキとして機能したりもできますしね。
 
@@ -101,7 +101,7 @@ YMGの銘がはいった「Benzo」（黒単色）とKai Buddeをはじめとし
 
 **Aluren – 4**
 
-![Aluren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aluren)
+![Aluren](https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg)
 
 ヒューストン以来やや廃れ気味とはいえ、《魔の魅惑/[Aluren](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)》で選手権に挑戦しようというプレイヤーもいくらか存在しました。《魔の魅惑/[Aluren](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)》下では《洞窟のハーピー/[Cavern Harpy](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Harpy)》が自身をバウンスして再登場するのを繰り返すだけでストームできる回数を増やせるわけですから、《苦悶の触手/[Tendrils of Agony](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony)》というのも新しい勝ち手段として採用できるようになりましたしね。
 

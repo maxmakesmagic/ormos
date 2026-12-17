@@ -212,7 +212,7 @@ render_recovery:
 
 **・コロンバス・トリオ**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb36.jpg)
+![](https://i.ormos.uk/4d/90/4d90b1b613785bc8537da9c2bbfc51e619233129c0e862ce67813bbccd41d565.jpg)
 
 つい先日、ちょうどアメリカ大統領選挙の直前にオハイオ州コロンバスで行われた[エクステンデッドのプロツアー](/ja/articles/uncategorised/2004/10-29-canali-crushes-columbus)では、トップ8に日本勢3名が勝ち進むという快挙が実現した。まさにノリにノっているであろう彼らをご紹介したい。
 

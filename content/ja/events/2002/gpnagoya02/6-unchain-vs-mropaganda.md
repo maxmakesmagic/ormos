@@ -53,7 +53,7 @@ render_recovery:
   - Propaganda
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpnagoya02/a970.jpg"><br><i>Round 6 Feature Match:Mropaganda vs. Unchain</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/45/1f/451fcc72ba062093de7fd1088579bcce8bc5891108183cbd004d20e9e9c90a21.jpg"><br><i>Round 6 Feature Match:Mropaganda vs. Unchain</i></td></tr></tbody></table>
 
 **Unchain**  
  A:真木孝一郎(青白)  
@@ -109,7 +109,7 @@ render_recovery:
 
 　ともあれ、チーム Unchain としては藤枝が勝って藤田が敗れてしまった。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpnagoya02/a969.jpg"><br><i>Fujieda 'Unchain' Isamu with his team mate Ken'ichi Fujita</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/30/ad/30ad89196d4fbe515b91f1f03f06425a2f18e8a661bf34f03d7c7f9e59a81369.jpg"><br><i>Fujieda 'Unchain' Isamu with his team mate Ken'ichi Fujita</i></td></tr></tbody></table>
 
 　一般的なカードプールを考えれば川口嘉奈子の赤緑は相対的にあまり強くない「ハズ」だろう。何せ、室賀と橋本のデッキに強力なカードがかなり投入されていたからだ。そして、真木には安定した白青の優秀なカードたちと爆弾カードである《激動/Upheaval》が手渡されており、Unchain 優位だろうという先入観が筆者には存在した。
 

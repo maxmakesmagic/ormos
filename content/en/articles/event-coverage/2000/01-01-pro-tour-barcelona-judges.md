@@ -44,7 +44,7 @@ archive_source:
   sha256: e8746ddc91b7c0650227c8ed49b70877f8088317e028b7566c62e8496c3c9eb3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/633.jpg)
+![](https://i.ormos.uk/e9/e1/e9e15595b286e4db0d63ad1fd9d002212725c33ea55652d2c89944d16f563be3.jpg)
 
 ## Senior Staff
 

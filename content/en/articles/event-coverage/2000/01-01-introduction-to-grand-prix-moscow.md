@@ -44,7 +44,7 @@ archive_source:
   sha256: 6380561085b0f3f0f3c910c0cb2d5c48d7daf2bad0ccf44b93071447b7b26236
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/993a.jpg)*Players drove from all over to get to Grand Prix Moscow*
+![](https://i.ormos.uk/e9/6b/e96bea8818f0b7bc8bdda47bca24566b569188fe4306a7654795c3b224323b64.jpg)*Players drove from all over to get to Grand Prix Moscow*
 
 Hot on the heels of the first Grand Prix in Eastern Europe last month in Prague, the premier event circuit is moving this weekend to Russia. Many of the Russian players are looking forward to their first opportunity to prove themselves on an international stage and have been testing hard.
 

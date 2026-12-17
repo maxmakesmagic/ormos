@@ -119,7 +119,7 @@ As for my illness; I am finally feeling better and returned to active participat
 
 **Jon:** I don't even know. You could probably look through old Gray Matter records and find out what I won. Also random Neutral Ground drafts—I used to play in a lot of tournaments there—but the answer is really that I don't know. 
 
-![Jon Finkel and Olivier Ruel](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkl08/olivier_finkel.jpg)*Finkel's gap over Olivier in the all-time Pro Points race widened to 21 points.****BDM**: I always remember you winning the Sealed Deck tournaments we used to run in the morning for a [Juzam Djinn](https://web.archive.org/web/20080222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juzam+Djinn)—back when we all thought Limited was strictly the luck of the draw. It was quite startling to learn that there was skill involved.* 
+![Jon Finkel and Olivier Ruel](https://i.ormos.uk/fa/f4/faf401e46f6b711f13934593c620a65774f5655a82893c60672e164e2abfac59.jpg)*Finkel's gap over Olivier in the all-time Pro Points race widened to 21 points.****BDM**: I always remember you winning the Sealed Deck tournaments we used to run in the morning for a [Juzam Djinn](https://web.archive.org/web/20080222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juzam+Djinn)—back when we all thought Limited was strictly the luck of the draw. It was quite startling to learn that there was skill involved.* 
 
 **Jon:** No one else would get up early enough—I don't even know why I did—and nobody knew how to play Limited at all. The competition in those tournaments was not strong. 
 

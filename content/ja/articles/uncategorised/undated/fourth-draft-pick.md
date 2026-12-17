@@ -60,7 +60,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/598.jpg)
+![](https://i.ormos.uk/7f/88/7f888a99c7200b902c57d8f9eb1e4e13a070b2535590c9221c8841965e9cc97e.jpg)
 
 世界的には正直なところまったくの無名プレイヤーである吉井。  
  国内でも主だったタイトルはまだ無く、「これから」のプレイヤーである。勿論、リミテッド・フォーマットのプロツアーで 11 ラウンドを闘って暫定 6 位というのは立派なものである。何せ、2 勝 1 分でトップ 8 入賞が確定するという位置なのだから。
@@ -124,7 +124,7 @@ render_recovery:
 
 ### 2nd Pack:Invasion
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/591.jpg)
+![](https://i.ormos.uk/38/36/38363b0fbc2297b22a055373a5047cedd8b49f23a604b6d28998537e32be9ad9.jpg)
 
 **1st**:Probe
 

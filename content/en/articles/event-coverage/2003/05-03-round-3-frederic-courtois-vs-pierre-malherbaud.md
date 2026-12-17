@@ -48,7 +48,7 @@ Pierre is the only player to win French Nationals twice, as well as having had a
 
 ### Game 1
 
-![Tephraderm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tephraderm)
+![Tephraderm](https://i.ormos.uk/61/cb/61cb9384298ac6cb6377664c485c5aa715439fa3ee8d90db9efb1b5631c6c5bc.jpg)
 
 Pierre went first and made a morph and a [Skirk Outrider](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Outrider). This was a red-green mirror match. Fred played a turn three [Wirewood Savage](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage) and a turn four [Wirewood Herald](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Herald). Pierre's play of just a morph on his fifth turn suggested his hand wasn't that great.
 

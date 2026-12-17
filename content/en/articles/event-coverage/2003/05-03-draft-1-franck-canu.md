@@ -59,7 +59,7 @@ Franck Canu found himself with only Nicolas Labarre as a recognised player in hi
 7.  Mathias Veron
 8.  Franck Canu
 
-![Arcanis the Omnipotent](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcanis+the+Omnipotent)
+![Arcanis the Omnipotent](https://i.ormos.uk/b0/48/b048385549af936ba517da751c86680b6e9a6d27512c8f637b1846cc31ea3693.jpg)
 
 Sebastian Bernaud opened a booster and took the best card, [Arcanis the Omnipotent](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent), although it's arguably close in power to [Lavamancer's Skill](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill). Nicolas in seat couldn't take the Skill with a blue drafter to his right, so he took [Nantuko Husk](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) and let Gregory grab the enchantment. It was a strong pack, and there was still a [Gustcloak Sentinel](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Sentinel) for Mathias Veron in seat 7. This created a problem for Franck Canu since he had decided to force white, so he wheeled [Mistform Dreamer](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Dreamer) and [Piety Charm](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Piety+Charm) to make his intentions clear and try to make Mathias back down.
 

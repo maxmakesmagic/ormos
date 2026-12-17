@@ -91,7 +91,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-![](http://wizards.com//mtg/images/daily/sf/sf39_scale.jpg)
+![](https://i.ormos.uk/27/a5/27a5e59191e782eff843c7a7a8e10f7462c88a4c367127877dc67b63f5bc4cbb.jpg)
 
 It's Solid Gold Week! What does that mean? No, we're not going to talk about carats and troy ounces (although I did once calculate whether some **Magic** cards might be [worth their weight in gold](https://web.archive.org/web/20090519000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/askwizards/0407#gold)). This week is all about *Alara Reborn*, pretty gold borders, and cards that take two colors to cast.
 
@@ -99,7 +99,7 @@ I've [written in the past](https://web.archive.org/web/20090519000000/https://ma
 
   
   
-![](http://wizards.com//mtg/images/daily/sf/sf39_goldCross.jpg)  
+![](https://i.ormos.uk/bc/4c/bc4c79b29bff60ce8294853061b7f0099be4e43f60ab0e65f248c24078bf4b2f.jpg)  
 
 As you might recall, those decks have a "schtick" above and beyond being (originally) made of cards from just two blocks: every colored card in each deck is exactly two colors.
 
@@ -177,7 +177,7 @@ The Decks
 
   
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Denial"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wall+of+Denial"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Arbiter+Augustin+IV"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grand+Arbiter+Augustin+IV"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Denial"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wall+of+Denial"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Arbiter+Augustin+IV"><img alt="" src="https://i.ormos.uk/a5/7a/a57ac30c3d52b6602772e3bc3bc9d6f8c0a76ea25f552247d18a79b6ef29cc33.jpg"></a></div></div></td></tr></tbody></table>
 
 This deck has improved significantly of late. It gained an [Ith, High Arcanist](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ith%2C+High+Arcanist) and [Grand Arbiter Augustin IV](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Arbiter+Augustin+IV) that I picked up since the decks were made. I'm especially a fan of [Grand Arbiter Augustin IV](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Arbiter+Augustin+IV), even if he does draw major hate. Making every spell in this deck ![2 generic mana](/assets/mana/colorless2.svg) cheaper and all my opponents' spells ![1 generic mana](/assets/mana/colorless1.svg) more expensive is just too much fun. The [Overrule](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrule)s came out in favor of [Offering to Asha](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Offering+to+Asha), the deck picked up Borderposts to help with mana, and, most importantly, four [Wall of Denial](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Denial) came in to significantly bolster its early-game defenses.
 
@@ -457,37 +457,37 @@ All Star
 
 As you may recall, in Star, five players sit in a circle. The two players across from you are your enemies, the two players next to you are your allies, and you win when your two enemies are no longer in the game. In the variant we play, the turn is passed across the circle and to the left.
 
-![](http://wizards.com//mtg/images/daily/sf/sf39_backOfCard.jpg)  
+![](https://i.ormos.uk/4b/ae/4baec0296960ba2d0ce8ae36bed493274768bf4d9ae491597f299f18738b136e.jpg)  
 
 In its most classic incarnation, Star is played with five monocolored decks, arranged as on the back of a **Magic** card. And as on the back of the cards, each color is enemies with the colors across from it and friends with the colors next to it. You can play Star with any decks, but the color-based version is the original.
 
 The two-color pairs—as with the five shards—can easily be arranged in a similar pattern. Green-white is friends with red-green and white-blue, the two pairs it shares a color with, and enemies with blue-black and black-red, the two pairs it doesn't share a color with.
 
-![](http://wizards.com//mtg/images/daily/sf/sf39_star1.jpg)  
+![](https://i.ormos.uk/e3/5d/e35dac86c9a89cdc7dc774a155e9f79de554ccbf64011d12b688099cbf8ef601.jpg)  
 
 (The same principle can be applied to the five enemy-color pairs, although I find that a little harder to wrap my head around. The tricky part is that you could argue either way as far as allies as enemies. It makes sense to say that white-black and red-white are allies because they share a color, but extrapolating that out, you end up with white-black's enemies being the two pairs that contain white and black's common ally, blue. Going the other direction, it would make an inverted sort of sense for white-black to *hate* red-white and black-green—enemy-color pairs are weeeeeird—but the color-sharing method makes more sense to me.)
 
 With the five allied-color decks fully updated, I gathered four friends for a game of Star. I grabbed the green-white deck, since that's my favorite allied-color pair. Laura sat on my right with the red-green deck, and her friend Matt sat on my left with the white-blue deck. Across from me on the left was my co-worker Dave with blue-black, and next to him was another co-worker, confusingly also named Matt. For convenience, Ally-Matt is Matt W., and Enemy-Matt is Matt T.
 
-![](http://wizards.com//mtg/images/daily/sf/sf39_star2.jpg)  
+![](https://i.ormos.uk/ad/e0/ade021f7d4c02e2b46d2d3d0f7b160be9fd0cb035f278d67c06d9c77cc5d8900.jpg)  
 
 We rolled two ten-sided dice to see who would go first. As my roll tumbled, Dave cried, "Multiply!" We all laughed about it and agreed, and I won the right to take the first turn, 32 to 21 to 15 to double zero. ("Multiply" is pretty harsh on standard ten-siders, which go from 0 to 9.)
 
 Almost from the word go, this game of Star had a lot more interaction between multiple players—"multiplayer" activity, if you will—than many others I've played. Dave used [Agony Warp](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agony+Warp) to keep Laura's [Tattermunge Maniac](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattermunge+Maniac) from damaging him while killing my [Qasali Pridemage](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage). Dave then put a [Helm of the Ghastlord](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+the+Ghastlord) on Matt T.'s [Rakdos Guildmage](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage) to help him beat up Matt W. and myself, because, as I mentioned, his deck was very creature-light.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Qasali+Pridemage"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+the+Ghastlord"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Helm+of+the+Ghastlord"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Qasali+Pridemage"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+the+Ghastlord"><img alt="" src="https://i.ormos.uk/14/de/14de63fcd1431cd9e6072d718eb470b397548dbd7f35b853e0f959e82eb6b154.jpg"></a></div></div></td></tr></tbody></table>
 
 Matt W. wasn't a tempting target, having thrown up a [Wall of Denial](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Denial) on turn three, and I was even less so with a [Wilt-Leaf Cavaliers](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Cavaliers). The [Rakdos Guildmage](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage) sat tight. Laura, however, made a run past Matt T.'s [Wall of Denial](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Denial) with [Boggart Ram-Gang](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Ram-Gang), whose wither would bring the Wall down in just a few blocks, while still hitting Dave with [Tattermunge Maniac](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattermunge+Maniac).
 
 Meanwhile, over the course of two turns, I landed and equipped that hammer so big it shares a name with a form of transport, [Behemoth Sledge](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Behemoth+Sledge). But when I sent my 5/6 with trample, lifelink, and vigilance sailing toward Dave, Matt T., his ally and my other enemy, intervened with a timely [Wrecking Ball](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrecking+Ball).
 
-![](http://wizards.com//mtg/images/daily/sf/sf39_wreck.jpg)  
+![](https://i.ormos.uk/cf/4a/cf4a216222ba398aa63f1ac7803427fb9f882e9b9d1c791fa2b61e5ecd4d6b85.jpg)  
 
 As an aside: I love attacking with huge creatures with vigilance. There's something about the way I slide them forward to show that they're attacking that reminds me of battleships setting sail.
 
 After Matt T. sunk my battleship, I tried to reload with [Enlisted Wurm](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlisted+Wurm), but had a somewhat frustrating cascade. I gaped as I flipped up every non–[Enlisted Wurm](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlisted+Wurm) six-drop in my deck—[Pollenbright Wings](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pollenbright+Wings), [Tolsimir Wolfblood](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood), [Pollenbright Wings](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pollenbright+Wings)—before cascading into a slightly disappointing [Selesnya Guildmage](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage).
 
-![](http://wizards.com//mtg/images/daily/sf/sf39_whatthe.jpg)  
+![](https://i.ormos.uk/e4/b5/e4b532f34dbe6908f63e0aa43ed8a39c59d2dfbb1f6e6073e756d994dc2718a4.jpg)  
 
 I equipped my [Enlisted Wurm](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlisted+Wurm) with [Behemoth Sledge](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Behemoth+Sledge) the next turn and attacked, but Matt T. [Terminate](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)d the Wurm. I played the only card in my hand and passed, leaving me with a decidedly unimpressive board of two [Behemoth Sledge](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Behemoth+Sledge)s—high potential awesome, but no actual awesome, leaving me a spectator for the ensuing events.
 
@@ -495,25 +495,25 @@ The armies mustered quickly after that. Matt W. played a [Swans of Bryn Argoll](
 
 Laura tried to suit up one of her (now two) [Boggart Ram-Gang](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Ram-Gang)s with [Runes of the Deus](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runes+of+the+Deus), but Matt W. had [Offering to Asha](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Offering+to+Asha) to stop that potentially punishing play. Laura shrugged, and a few turns later we found out why: [Dragon Broodmother](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Broodmother). Laura opted for the "stream of huge flyers" option, making Dragon tokens on successive upkeeps then devouring them all on the turn before hers.
 
-![](http://wizards.com//mtg/images/daily/sf/sf39_dragonEating.jpg)  
+![](https://i.ormos.uk/0f/52/0f52b4dc0966c04271b682be7d0e40d5707d9f8b10b99a88f67483623fceeb0d.jpg)  
 
 Dave managed to answer the Broodmother with [Deny Reality](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deny+Reality) followed by an attack from [Ghastlord of Fugue](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastlord+of+Fugue) to pluck it out of Laura's hand, but the damage was done. When the baby Dragons were done devouring each other, even with the Broodmother gone, he and Matt W. were still facing down two flyers, one 7/7 and one 5/5.
 
-![](http://wizards.com//mtg/images/daily/sf/sf39_brood.jpg)  
+![](https://i.ormos.uk/a0/7b/a07b0648b239a0d4f70561eb176dd2938130699b4a8b07c0ef287240d1022675.jpg)  
 
 Matt W., however, had built up a brutal air force of his own, with another [Swans of Bryn Argoll](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll) and the other transformed into some kind of crazy super-swans courtesy of [Steel of the Godhead](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+of+the+Godhead) and [Shield of the Righteous](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+the+Righteous).
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+of+the+Godhead"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Steel+of+the+Godhead"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+the+Righteous"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shield+of+the+Righteous"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+of+the+Godhead"><img alt="" src="https://i.ormos.uk/ff/51/ff5110a3acbbff260166cf103cd9af288cad521586c09cbf0bce364d51c63f78.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+the+Righteous"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shield+of+the+Righteous"></a></div></div></td></tr></tbody></table>
 
 Dave, unfortunately for him, had made a sacrifice play taking care of the Broodmother, whose children avenged themselves upon him and his life total of 12, such a convenient match for their combined power. Dave was out, so Laura was halfway to winning—but so was I, in a different direction. All I had to do was take out Matt T.—
 
-![](http://wizards.com//mtg/images/daily/sf/sf39_mattsarmy.jpg)  
+![](https://i.ormos.uk/68/19/68196cd88e9e86b1a71ee225a51b0b224dfa2af3992c5b8d0c4b904ee3f393c5.jpg)  
 
 —who had brought in [Demigod of Revenge](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge) and [Deepfire Elemental](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepfire+Elemental) to go with his [Rakdos Guildmage](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage) and [Rakdos Ickspitter](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Ickspitter)s. My [Behemoth Sledge](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Behemoth+Sledge)s were not going to get the job done, and [Deepfire Elemental](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepfire+Elemental) ensured that if I drew a small creature, it was toast before I could do anything with it.
 
 Matt W. made Laura's half-win moot when he killed her with Swans, gaining a ton of life in the process. That meant it was Matt W. and me against Matt T.—usually a great position to be in. But I wasn't doing anything of note, and Matt T. had added Kaervek the Merciless and [Lyzolda](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lyzolda) the Blood Witch to his team, pretty much locking us down. It was only a matter of time before he killed me with attacks, whittled away Matt W.'s life advantage, and burned him out with [Lyzolda](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lyzolda). Victory to Matt T.!
 
-![](http://wizards.com//mtg/images/daily/sf/sf39_yayMatt.jpg)  
+![](https://i.ormos.uk/20/3d/203d04cfe9b809c3c99e2c5449490637a5b274aabc9faecbe7bf0214bf0fc0fd.jpg)  
 
 And Again?
 
@@ -521,23 +521,23 @@ That really hadn't taken very long, so we tinkered with our decks a bit and laid
 
 Several of us got great openers this time—myself with two [Selesnya Evangel](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Evangel)s that set to work making an army, Dave with [Inkfathom Witch](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkfathom+Witch) and [Wasp Lancer](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasp+Lancer), and Matt W. with not one, not two, but *three*[Wall of Denial](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Denial). Laura wrecked Dave's opener with a [Branching Bolt](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Branching+Bolt), though, and Dave didn't do much else this game besides play [Deny Reality](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deny+Reality) three times on the [Deus of Calamity](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deus+of+Calamity) she coughed up on turn five (cascading into [Agony Warp](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agony+Warp) for [Boggart Ram-Gang](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Ram-Gang) one of those times).
 
-![](http://wizards.com//mtg/images/daily/sf/sf39_voidAndFriends.jpg)  
+![](https://i.ormos.uk/e1/d8/e1d8c15d807dcf8b09c9e0f6c7e4a61f0873bb0f437b1edafe2c4515e2b77957.jpg)  
 
 Matt T. didn't like what he was seeing across from him, so he played [Void](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void) for 3, taking out two Borderposts of mine and all three of Matt W.'s Walls. I was very, very glad he hadn't opted to play [Void](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void) for zero, which would have destroyed six Saprolings at this point and really set me back.
 
 Even down on mana, I was in great shape, landing [Dauntless Escort](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauntless+Escort) to protect my fungal squad and making ever more Saprolings. Laura was making the flashy plays, like suiting up [Deus of Calamity](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deus+of+Calamity) with [his Runes](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=his+Runes) and walloping Matt W.
 
-![](http://wizards.com//mtg/images/daily/sf/sf39_runes.jpg)  
+![](https://i.ormos.uk/6e/71/6e710c64b0e0d89dbd4cc4e7b8317ed005d08d7e128c23bb65abfcf9872eb586.jpg)  
 
 All well and good. Amazing, actually. But the goal in Star is not only to beat your opponents; it's to beat your opponents faster than your allies beat theirs. Laura had also knocked Dave very low while trying to beat Matt—but not quite getting there—and I was able to take advantage of it. Before anyone knew what was happening, I was able to split up a huge assault force at Dave and Matt T., both of whom were at 5. Nobody was able to stop me, so I took out both my opponents in one turn, winning the game. With Saprolings.
 
-![](http://wizards.com//mtg/images/daily/sf/sf39_victory.jpg)  
+![](https://i.ormos.uk/05/25/0525b7e6590417bb4f421eff2cd871e2df0a4a6abf819264577b58fdd95a6ae2.jpg)  
 
 Good Times
 
 As always, Star is a great evening of **Magic**. It's quick, it's brutal, and it's the fun kind of political, at least for me. I highly recommend it in its monocolor, two-color, three-color, or non-color-based incarnations.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boartusk+Liege"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Boartusk+Liege"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+the+Paruns"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pillar+of+the+Paruns"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boartusk+Liege"><img alt="" src="https://i.ormos.uk/bf/96/bf9667bbe2664be2701ba0ef93053067f84f47aa129a980a312812190ab878fd.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+the+Paruns"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pillar+of+the+Paruns"></a></div></div></td></tr></tbody></table>
 
 But these decks are also worth a look. I don't know how appealing it is to any of you out there to build decks that are 100% multicolor, but there is something to be said for decks in which every creature (or nearly every creature) can fully activate a [Shield of the Oversoul](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+the+Oversoul), [Boartusk Liege](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boartusk+Liege), or, in the enemy-colored decks, [Nightsky Mimic](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightsky+Mimic). With *Alara Reborn* filling out the ranks of even enemy-colored gold cards, it's more possible than ever to go solid gold. I love the idea of a five-color, all-gold, all-creature deck packing [Ancient Ziggurat](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Ziggurat), [Pillar of the Paruns](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+the+Paruns), and [Reflecting Pool](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflecting+Pool). I'll have to see if I can scrape that one together.
 

@@ -179,7 +179,7 @@ And that was that. I didn't have sufficient Pro Tour points or rating to play in
 
 ### An Up-and-Down Year
 
-![Pat Chapin and the Dinosaurs](http://www.wizards.com/sideboard/PTDC99/images/ChapinDeckbuild.jpg "Pat Chapin and the Dinosaurs")
+![Pat Chapin and the Dinosaurs](https://i.ormos.uk/68/62/68627c58d200778dd733ec42d22d58f6f9b1c521069e9c75fed4a87ee3e8b8d3.jpg "Pat Chapin and the Dinosaurs")
 
 The first Pro Tour of the 1999–2000 season was something new and different—a three-person team event. Because teams could qualify using the members' combined PT point totals, I was told to make myself available should any teams need another member. I had a handful of points from the previous year even though I wasn't on the "gravy train." Pat Chapin came to Pittsburgh for a while and tried in vain to break up the Buehler / Lauer / Turian team so that he could play with one or more of them, but eventually "settled" with me and Eric Taylor as his teammates. Our team—"Pat Chapin and the Dinosaurs"—won the [first-ever Team Pro Tour feature match](https://web.archive.org/web/20070406000000/http://www.wizards.com/sideboard/article.asp?x=PTDC9900/d1r1feature), a match that nearly never happened because Pat and Eric arrived at the event only moments before it began, having driven all night well over the speed limit from Michigan to Washington D.C. We finished a respectable 18th.
 

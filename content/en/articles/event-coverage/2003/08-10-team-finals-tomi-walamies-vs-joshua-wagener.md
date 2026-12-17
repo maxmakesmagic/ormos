@@ -44,7 +44,7 @@ archive_source:
   sha256: a40a450dc1bdebaf914730561a525bf2af84c3ccb68d6dd70059c36bcfe642a2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a584.jpg)
+![](https://i.ormos.uk/18/db/18dbcb586f5f98f227367e2ee0b35201bfa191cd96c6e897fc3960d14f16b52d.jpg)
 
 Last year, the U.S. team didn't win the team competition at Worlds for the second time. After a brilliant comeback in the Team Rochester Draft portion of the event, Harvey, Franz and Ranks earned a spot in the finals, only to lose to the Germans. It was a disappointment for the Americans, who had traditionally dominated this event. Immediately, talk switched to coming into Worlds in Berlin the following year, and taking back the title. So far, Wagener, Walls and Gary have reached the same spot as last year's team, with one match away from them and the title. Would the Americans come so close only to settle for second place once again, or would the tradition of dominance continue?
 
@@ -63,7 +63,7 @@ Walamies- 1 Wagener- 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a737.jpg)
+![](https://i.ormos.uk/d4/65/d465157895fb517b8adddfd97e0c895ee0a57a51ae71a07538e75ecaf7095435.jpg)
 
 Wagener mulliganed his opening hand. Walamies started with [Carrion Feeder](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Feeder), and Wagener summoned [Smokespew Invoker](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokespew+Invoker), which blocked and traded with the Feeder. Walamies played a morph, and Wagener had another Smokespew. The morph attacked and was not blocked, then flipped over to reveal [Haunted Cadaver](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Cadaver). Wagener lost his three card hand, which contained [Gempalm Polluter](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Polluter), [Reaping the Graves](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaping+the+Graves) and a swamp. Walamies played a morph, and despite losing his hand, Wagener was still very much in the game thanks to drawing [Corpse Harvester](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Harvester).
 

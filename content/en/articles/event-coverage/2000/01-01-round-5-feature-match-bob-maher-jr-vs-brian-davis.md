@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/929.jpg)
+![](https://i.ormos.uk/58/24/58240ce616fb4c63eb852edeec0a9f663789c5ab52436b0d8140c4df739c15c7.jpg)
 
 Round 5 saw a rematch of last year's Pro Tour Chicago championship match with Bob Maher once again taking on Brian Davis. Interestingly, the two of them also met yesterday in the second round of this weekend's Masters Series, with Maher winning that match to run his lifetime record to 2-0 against Davis. (The two have never played anywhere other than here in Chicago.) Davis is running a Rebel deck with a splash of blue for Power Sink - a fairly popular choice this weekend. As of Thursday night, it appeared that half the field would be composed of blue/white control decks. Absorbs were selling for $20 each, if you could find them at all. A number of players audibled into blue/white Rebels thinking that turn 1 Ramosian Sergeant plus Power Sink to stop Wrath of God would be very good against a field full of old school control decks. Maher, on the other hand, is playing a rogue deck - mono-blue with aggressive fliers, Ankh of Mishra, and Parallax Tide. 
 

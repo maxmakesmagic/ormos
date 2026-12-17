@@ -56,7 +56,7 @@ Blume was the first to achieve this, as he drew a mountain and summoned Goblin L
 
 Tenenbaum only had a Dega Disciple untapped, and Blume sent his team into the Red Zone. The Disciple's black ability made the Legionnaire smaller, but a Tundra Kavu and Bloodfire Kavu got through for four damage. The Bloodfire Kavu's special ability was then activated, which produced a strange reaction out of Tenenbaum that confused the judge and Blume. It resolved, and both of Tenenbaum's Disciples headed to the graveyard.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a758.jpg)*Marco Blume*
+![](https://i.ormos.uk/5d/58/5d589c3770c8f83d0cea75be2ca7baba30a0fc9352009586bd1bddcf8e111f12.jpg)*Marco Blume*
 
 The Phyrexian Reaper continued to attack, and Blume was now at six life points. Tenenbaum followed up with Phyrexian Broodlings and commented "Only 3/3 Zombies!" Blume realized he had to go on the defensive, and played Squee's Embrace on his Goblin Legionnaire and ended the turn, leaving the 4/4 back to block. Tenenbaum wasn't intimidated, and sent both his creatures into combat. The 4/4 Legionnaire blocked the Broodlings, and the Tundra Kavu blocked the Reaper. The Tundra Kavu and Broodlings headed to the graveyard, as did the Crimson Acolyte due to the Broodlings' special ability. Tenenbaum then brought out Shivan Zombie, which would be able to get through Blume's monster Legionnaire, or hold it off on defense.
 
@@ -74,7 +74,7 @@ This did leave Blume tapped out and unable to use his Acolyte. Tenenbaum used th
 
 Tenenbaum- 1 Blume- 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a757.jpg)*Amiel Tenenbaum*
+![](https://i.ormos.uk/41/60/41609ca4beb0f9fcf46fa05cca4e4811b28c771a07e7aa0bd467f69d3c629030.jpg)*Amiel Tenenbaum*
 
 ### Game 3
 

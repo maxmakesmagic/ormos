@@ -94,7 +94,7 @@ render_recovery:
 ---
 By this point, you know who these two teams are, even if you didn't know at the beginning of the weekend. If you don't know, please go back and enjoy the rest of our fine coverage before proceeding.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a936.jpg) **Illuminati**:  
+![](https://i.ormos.uk/48/98/4898abbd71a1e5a4d0666a67204b2bd0df41c0e3660087381545ea7a184f7659.jpg) **Illuminati**:  
  A: Justin Gary  
  B: Zvi Mowshowitz  
  C: Alex Shvartsman
@@ -122,7 +122,7 @@ All the players stuck to their colors in the next pack except Shvartsman who too
 
 In pack six, Shvartsman took Prowling Pangolin over Nantuko Husk, shipping the Husk to Duguid. It was a tough pick, especially since the Husk is very good in green-black, but Gary had no problem letting Duguid have the 2/2.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a932.jpg)
+![](https://i.ormos.uk/79/38/7938e724a5bad4aafa9041066fa4258d88e73c196e5d17efc2596eff372ed83d.jpg)
 
 Gary opened the first *Legions* pack and had a slew of good blue-white cards to choose from. He took the rare Essence Sliver, giving Duguid a White Knight and Gindy an Echo Tracer. The next pack was more goods for Prodigy: a Windborn Muse for Orellana and a Frenetic Raptor for Gindy that should be amazing against Zvi's red-green Beasts.
 

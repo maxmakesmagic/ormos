@@ -81,7 +81,7 @@ render_recovery:
   - Galvanic Arc
   occurrences: 27
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/worlds05/fm12_reevesnakamura.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A throwback jersey merits a throwback color scheme.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/99/3d/993d0b94067681f679ebe1624bfd0eec42d5fcdca51ca96b8d8fe73219901232.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A throwback jersey merits a throwback color scheme.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The highly anticipated U.S. Team has had quite a ride so far at this year's World Championships. They started off with an embarrassing 0-3 first round, but then went on to post a phenomenal 12-3 to finish out Thursday. Neil Reeves has been leading the charge with 5-0 performance in draft going into the final round of a day that has seen the U.S. go from fourth place to a commanding first (with breathing space).
 
@@ -97,7 +97,7 @@ Reeves 1, Nakamura 0
 
 Nakamura spent a very long time agonizing over whether to keep his opener for this one. Reeves baited him repeatedly, trying to put him on different hands, eventually deciding he must have two Swamps and no Forests. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm12_reeves.jpg"></div><div><i>Reeves couldn't settle on an answer for Guardian of Vitu-Ghazi.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/eb/ab/ebabd1d730d72b80edd07a073db89cfab3dfd7e23c746116ec478986f9a85152.jpg"></div><div><i>Reeves couldn't settle on an answer for Guardian of Vitu-Ghazi.</i></div></td></tr></tbody></table>
 
 Reeves had Trumpeter on turn two again, followed by Veteran Armorer, but Nakamura had a Vinelasher Kudzu followed by a Nullmage Shepherd by turn four. On his own fourth turn, it was Neil's turn to ruminate, deciding to go with Faith's Fetters on the Nullmage plus a swing for four. 
 
@@ -109,7 +109,7 @@ With a hand of Flame-Kin Zealot and Fiery Conclusion (and six mana in play, but 
 
 And then Savra joined the party too. Next turn, Mortipede, the Guardian, and Savra came over, combat tricks fired on both sides of the table, and when the smoke cleared it was Mortipede, Guardian, and a 7/7 Vinelasher against a lonely (and probably nervous) Trumpeter. One more attack and it was the American's turn to scoop up his cards. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm12_nakamura.jpg"></div><div><i>Nakamura had more than enough gas in Game 3.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/a1/ad/a1ad1cac250fcf1040299a304916a3122aec9f0d2e1655dbfefff3821ac4280c.jpg"></div><div><i>Nakamura had more than enough gas in Game 3.</i></div></td></tr></tbody></table>
 
 Neil shook his head ruefully. "I could have put him on 3 life that time. Being dead is the suck."
 

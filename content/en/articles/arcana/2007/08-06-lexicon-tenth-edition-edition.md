@@ -158,7 +158,7 @@ The goal of the [Lexicon](https://web.archive.org/web/20080427031138/http://www.
 
 * * *
 
-<figure class="card-frame"><a><img alt="Scoria Wurm" src="http://www.wizards.com/global/images/magic/general/Scoria_Wurm.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Scoria Wurm" src="https://i.ormos.uk/48/71/48711bf967230ddf57f8324cc9f714be92e4de4895964eaf2c58a8d85f285db7.jpg"></a></figure>
 
 **sco·ri·a**  
 *noun*

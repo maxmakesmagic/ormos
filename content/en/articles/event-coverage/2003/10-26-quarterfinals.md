@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/a826.jpg)
+![](https://i.ormos.uk/d6/a4/d6a4fb7ac0143dcdd92a8ae1ae1fcc38465b69f8115749af2e1b03ab0a0d42c5.jpg)
 
 Before the match started, Jelger paid respect to the deck Bruno is playing; he stated that it's the best deck in the top-8. Bruno won the toss and decided to play.
 
@@ -67,7 +67,7 @@ Jelger's next attack ended with Bruno [Altar's Light](https://web.archive.org/we
 
 Jelger ceased to attack again, after Icy tapped his Spy, but made a third [Silver Myr](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr). Skyhunter on Bruno's side brought Jelger to 9. [Crystal Shard](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard) and another Spellbomb made up for defense along with the [Alpha Myr](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Myr) and Sentinel. [Neurok Familiar](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Familiar) delivered Jelger a [Myr Enforcer](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer), but when he attempted to play it, it met an [Annul](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul).
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/a827.jpg)[Alpha Myr](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Myr) got returned to Bruno's hand with the Shard and tapped the [Wizard Replica](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica) with the help of Sentinel and Bruno made a [Somber Hoverguard](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard).  
+![](https://i.ormos.uk/a5/db/a5db4487ac2ef4a251d49d6564387c50a980a70e9c51b1cc6e41fca36fe3a8ae.jpg)[Alpha Myr](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Myr) got returned to Bruno's hand with the Shard and tapped the [Wizard Replica](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica) with the help of Sentinel and Bruno made a [Somber Hoverguard](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard).  
  Jelger was at 7,thanks to a attacking [Skyhunter Patrol](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Patrol). 
 
 End of turn, we saw the bouncing of the Alpha and the tapping of the Wizard again, and now Bruno attacked with all his fliers to bring Jelger to 1.  
@@ -96,7 +96,7 @@ Bruno could only make [Raise the Alarm](https://web.archive.org/web/200310260000
 
 Bruno decided to play first and Jelger's "Have fun !" is met by Bruno's "You too...".
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/a828.jpg)
+![](https://i.ormos.uk/4d/44/4d447b4e13014c06432a68b1c84d16e711959dbfa6293178871aeb377da4a8d2.jpg)
 
 [Bonesplitter](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) was Jelger's first play and was backed up by Talisman and a Longbow. Bruno cast a [Slith Ascendant](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Ascendant) and Jelger played [Thoughtcast](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) and [Wizard Replica](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica), only to have the Replica bounced by a played and activated [Crystal Shard](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard). So the Slith got a +1/+1 bonus while attacking and was followed by an [Icy Manipulator](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator).
 

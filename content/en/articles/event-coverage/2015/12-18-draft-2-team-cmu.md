@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl01/908.jpg)
+![](https://i.ormos.uk/14/24/142493eecf9582d1ade7b260ec8b1de1617c0f4a743be888f9e5498b66dc54b9.jpg)
 
 In the second draft at the top table at GP Atlanta, teammates and roommates Andrew Johnson and Eugene Harvey found themselves seated next to each other. This gave Johnson quite an opportunity since Harvey is undefeated so far in the tournament. Eugene probably only needs one draw to get into the top 8. Andrew at 8-1-1 might need as many as two wins. The result was a fine display of team drafting that left both players with most likely the best two decks at the table. 
 

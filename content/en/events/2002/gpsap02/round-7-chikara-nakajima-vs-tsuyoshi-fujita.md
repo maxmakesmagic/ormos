@@ -53,7 +53,7 @@ archive_source:
   sha256: d1c30c1895018cdb9589f3ba9dfa82872469b5b4700abf4d7c1a0e24cf84d449
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpsap02/a969.jpg)
+![](https://i.ormos.uk/da/d0/dad08c0c5d337e2566dff9a1b5fb86419c262e16ca8fb787a09bda0de5f5d838.jpg)
 
 This round was a match between opposite ends of the pro spectrum. On one hand, Tsuyoshi "Mr. Rolly" Fujita, the flamboyant household name after his Pro Tour - Tokyo finals appearance and subsequent attendance of the Magic Invitational. On the other, Chikara Nakajima, an anonymous Pro Tour regular who has yet to make his mark.
 
@@ -65,7 +65,7 @@ He started by Sludging six of Nakajima's seven cards. He kept Aether Burst. Then
 
 Fujita 1 - Nakajima 0
 
-![](http://www.wizards.com/sideboard/images/gpsap02/a970.jpg)
+![](https://i.ormos.uk/3b/2f/3b2f5b21ad975a9ff26891109e702ce52e7c5da624f2478acc84f88e1ca1e898.jpg)
 
 Game 2 started out inauspiciously for Nakajima, thanks to a double-mulligan. His first three plays of Mongoose, Rootwalla and Monogoose met Innocent Blood, Chainer's Edict and Mutilate, respectively. A third Rootwalla got to stay while Fujita fished out a Nantuko Shade with Diabolic Tutor.
 

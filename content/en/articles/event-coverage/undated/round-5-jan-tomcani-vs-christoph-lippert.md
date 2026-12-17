@@ -37,7 +37,7 @@ archive_source:
   sha256: f39ce70f3ed79a6e246833e870a873f7229035520eeeb37a03ae49c4e139e4ff
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/949.jpg)*Jan Tomcani*
+![](https://i.ormos.uk/5d/70/5d7018f777fc7677f8b714a7e833b4ad8babb22f0d84ad17bdbfb0df544afb10.jpg)*Jan Tomcani*
 
 Jan Tomcani had somewhat of a breakout year last season with high finishes in both Barcelona and the World Championships. Lippert is very highly-rated at Limited, with nearly 2100 ranking points, although he is less well-known for his results on the Tour, with his best being 19th in Barcelona this year.
 
@@ -63,7 +63,7 @@ Lippert dealt with the Lieutenant by Second Thoughts, but it was followed by a m
 
 He now had the Treetop Sentinel and the Fisher, to Lippert's Wild Mongrel and Pilgrim of Virtue. The flyers attacked and Jan played an Angelic Wall. Lippert's hand was once again full of land, but at least he could discard it to allow the Mongrel to kill the wall.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/948.jpg)*Christoph Lippert*
+![](https://i.ormos.uk/d6/81/d681e01a98792cfbb7114c9fefd5313f7197f272a3d6b16bb10852969fa8c371.jpg)*Christoph Lippert*
 
 He was only on six, though, with no way to stop the flyers, and Tomcani was still on a fairly stable twelve. Jan played an Aven Cloudchaser to put lethal damage on the table. Lippert's insignificant creatures received a substantial boost, though, as he played Overrun, turning an Elephant Token 6/6, making the Mongrel 5/5, and his Pilgrim 4/6, and attacking for exactly the right amount of damage! Cards like Overrun in this set mean that even hopeless seeming situations can turn to your advantage.
 

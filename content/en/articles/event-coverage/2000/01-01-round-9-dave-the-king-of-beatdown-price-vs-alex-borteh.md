@@ -44,7 +44,7 @@ archive_source:
   sha256: 47e4d9741758d460c411116ad49e27ed011285216cb80daf5820e0e678d0bfad
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/144fm8price.jpg)
+![](https://i.ormos.uk/cf/71/cf71d9c4b432eb7f1a3a716e43ec313f67d6f6985d41d63320ea652c754d3aca.jpg)
 
 Going into the 9th round the World's finalist Alex Borteh and Dave "on the qualifying trail" Price are the only undefeated competitors left. Price is currently unqualified for PT New Orleans, but a Top 8 or better will put him right back on the Tour, so he has a lot invested in remaining undefeated through the swiss today. Borteh has simply been on a tear, his second place finish at Worlds seems to have invigorated him, and with a lot of momentum and fan support he is looking to make Denver another notch in his belt. Each time they have met in the past, Price has won, so Borteh is clearly looking to get some revenge to boot.
 
@@ -62,7 +62,7 @@ Price 1-1 Borteh
 
 As these two undefeated players shuffle up for game three, there is less than 8 minutes on the clock. Both want to remain the last undefeated and virtually assure themselves a top 8 berth. Price is forced to double mulligan, and by the time both are content with their hands, 4 minutes are left. This time has to favor Price as Borteh's deck just doesn't look fast enough to kill in the time left.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/145fm8bortehprice.jpg)
+![](https://i.ormos.uk/6b/97/6b9733595d9f3dad76b757121f2f97aff8d88f3c12d2e22e4bcac06822d193c3.jpg)
 
 Price proves his hand is worthwhile, coming out racing with a pair of [Blurred Mongoose](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blurred+Mongoose)s (Mongeese?) and a certain flying elf that should know better than to challenge a burn player. It gets dutifully [Terminate](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)d, but the gaggle of geese keep applying the beats. Time is called with Alex at 8 life, Price gets one last swing with the Geese, dropping him to 4, but a Void sweeps the board on the 2nd extra turn. On the final turn Dave rips a [Prophetic Bolt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) from the top (which would kill Borteh), but Borteh has the counter and the game ends in a draw. 
 

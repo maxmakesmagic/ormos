@@ -74,7 +74,7 @@ Emmert:
 
 Emmert used Duress to take out his opponent's Fact or Fiction right off the bat. Patel summoned a turn 2 Familiar, prompting his opponent to decide between casting a Psychatog and casting Repulse. Psychatog won out. Patel chose to use his permission spells very aggressively, countering both of his opponent's Repulses. 
 
-![Cephalid Coliseum](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Coliseum)
+![Cephalid Coliseum](https://i.ormos.uk/a8/de/a8deed9db4077fbec6fccf3fb7b347de3d82b776d1e72c5d9337edff899f0bb4.jpg)
 
 Both players drew a lot of cards via Deep Analysis and Fact or Fiction. Emmert attempted to cast Probe with kicker and protect it with Counterspell, but Patel won the bout and left Emmert tapped out. He used a Cephalid Coliseum to try and find something that would help him take advantage of his opponent being tapped out. He found Lobotomy, choosing Nightscape Familiars over Repulses. With two Repulses in Emmert's graveyard already, it was certainly the right choice.
 

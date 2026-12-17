@@ -44,7 +44,7 @@ archive_source:
   sha256: 07931ea37e13617be1fcdb7b9be990333b654345d823701da34ed18722bb9f75
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/899.jpg)*Alex Shvartsman vs. Carlos Romao*
+![](https://i.ormos.uk/66/6f/666fb447f536694a6046adaa647ba8b809d977048f058379cabe3fd5ad7df4e1.jpg)*Alex Shvartsman vs. Carlos Romao*
 
 After two very taxing days of Limited play these two great players sat across each other in the finale, surrounded by a surreal wall of nervous Brazilian fans. They both shuffled silently and with worried looks in their faces. 
 
@@ -60,7 +60,7 @@ Alex finally drew his second land type, an Island, which allowed him to drop a C
 
 Alex then decided it was high time to show what his deck could do. He played a Ravenous Rats, nabbing a Death Bomb, bounced it with a Cavern Harpy and replayed it, this time forcing Carlos to lose a Caldera Kavu. All of a sudden Carlos was faced with a hand stripping machine!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/894.jpg)*Alex Shvartsman*
+![](https://i.ormos.uk/b7/e2/b7e2701c11ee130c72fbf0ad149b7f651e6e78e8308e9651e99c180c502b9f73.jpg)*Alex Shvartsman*
 
 The Greevil got rid of the Restraint, freeing the Brazilian's army and he sacrificed the Quirion Trailblazer to cast a Diabolic Intent. Alex had to read the card and when Carlos passed the turn without casting anything the American murmured "Interesting".
 
@@ -80,7 +80,7 @@ Alex was the first to do something other than drop land when he played a Dream T
 
 His first creature, a Kavu Recluse, went down under an Exotic Curse (with a little help from the Thrush's land changing trick) but the clean-up crew of Caldera Kavu and Cinder Shade stuck around.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/887.jpg)*Carlos Romao*
+![](https://i.ormos.uk/d7/68/d768546943dac5bd003cbf209b680cc64ce76dcf81953aa08873bfee5baac8ec.jpg)*Carlos Romao*
 
 Alex still couldn't draw any powerful spells so he tried to race through the air, to no avail. Romao's huge creatures kept piling on and Alex's best new recruit was a blocking-challenged Urborg Phantom. Alex blocked as best he could to avoid being buried under Carlos' creatures, but a kicked Magma Burst limited his options.
 

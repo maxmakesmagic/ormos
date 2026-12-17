@@ -50,7 +50,7 @@ For David Ochoa this had to fall under the category of just happy to be here -- 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/finals%201.jpg)
+![](https://i.ormos.uk/36/c1/36c19f7ff37707afdbebc8f59daf3d463f3e225fe58ac42cbca71a6c808bfa35.jpg)
 
  
 
@@ -62,7 +62,7 @@ Ochoa found a [Squadron Hawk](https://web.archive.org/web/20110807000000/https:/
 
 Aintrazi played [Jace Beleren](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) and drew a card. Ochoa attacked the Planeswalker down to one loyalty and played another Hawk. He had no fourth land to play the last one in his hand. Ali expended his Jace and played a fresh one. He made both players draw and pushed it to 5 loyalty with 2 Hawks out there.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/finals%202.jpg)
+![](https://i.ormos.uk/b1/50/b1504a08dbf8535395db967bc0584a1bd4c726b2e199b23acab242397d2b4a58.jpg)
 
 Ochoa attacked Jace down to 3, played another Hawk and laid a Colonnade. Aintrazi played another planes walker -- [Liliana Vess](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) -- and plus-oned her to make Ochoa discard a [Timely Reinforcements](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements). Then he had them both draw a card. Ochoa attacked Liliana and played a Jace to nuke the Jace. Ali knew there was still a [Mana Leak](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) in his opponent's hand and played his sixth land and upped Liliana. Ochoa discarded [Dismember](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember). Then he offered up [Solemn Simulacrum](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)...
 
@@ -72,19 +72,19 @@ Ochoa attacked Jace down to 3, played another Hawk and laid a Colonnade. Aintraz
 
 Ochoa sighed and played [Mana Leak](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). Ali used his [Tectonic Edge](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) on the Colonnade to keep him off of killing the Planeswalker in one turn. Ochoa attacked Liliana down to 1, played [Emeria Angel](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria+Angel) and made a bird.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/finals%203.jpg)
+![](https://i.ormos.uk/9b/71/9b714ae1d7698c6a4a9accee0b31b9e64566cc52f03c21193d089a705909fd6b.jpg)
 
 Liliana forced Ochoa to discard [Mana Leak](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). He held onto one card. Ali played Sphinx and during Ochoa's upkeep the ChannelFireball player bounced the Sphinx and drew safely. He attacked Liliana to death and used [Tectonic Edge](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) on Aintrazi's sixth land. Ali had another and replayed the Sphinx.
 
 Ochoa attacked with five 1/1 fliers and the Sphinx ate one of them -- Ali went to 11. On Ochoa's next upkeep he killed the [Emeria Angel](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria+Angel) with [Dismember](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) and took four in the air from the birds. Ali got perilously low from the birds swarming him each turn but he was racking up insane card advantage while the Sphinx lived turn after turn.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/finals%204.jpg)
+![](https://i.ormos.uk/16/86/1686c4162f2eb552389fbe7869db78349208a92481e86b0869a8a87fedfb8281.jpg)
 
 Things looked grim when Ochoa stuck a [Gideon Jura](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) but a timely [Karn Liberated](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) nuked the opposing planeswalker. Ali was at three life but was pulling away quickly. Ochoa kept on fighting but there was little he could do at a three card to one disadvantage every turn.
 
 **Ali Aintrazi - 1 David Ochoa - 0** 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/finals%205.jpg)
+![](https://i.ormos.uk/f3/b1/f3b19a0dd9f8ed648d8976df6c7cc50a086261be97a2d665cb784139ed5ed491.jpg)
 
 ### Game Two
 
@@ -94,7 +94,7 @@ A [Despise](https://web.archive.org/web/20110807000000/https://gatherer.wizards.
 
 **Ali Aintrazi - 1 David Ochoa - 1**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/finals%206.jpg)
+![](https://i.ormos.uk/36/04/3604579a45d3e25da31909fb24a8f74d5fdd51258b8303ae8c7d6bf9b87eebab.jpg)
 
 ### Game Three
 
@@ -102,7 +102,7 @@ Ali played [Inquisition](https://web.archive.org/web/20110807000000/https://gath
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/finals%207.jpg)
+![](https://i.ormos.uk/07/d0/07d055da80202ede91753dadd452f436bfd3dbc1f6344b54a017b97a027665dc.jpg)
 
  
 
@@ -124,7 +124,7 @@ After each player mulliganed Ochoa kicked things off with [Azure Mage](https://w
 
 Jace came down on turn three for Ali and each player drew a card. Ochoa attacked it and played land number four. Ali stuck with the booth players draw plan and played another [Despise](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Despise) to take another Gideon. When Ochoa drew a card with the Mage, Ali [Doom Blade](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)d the 2/1.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/finals%209.jpg)
+![](https://i.ormos.uk/56/df/56dfc2d06f11ee32e72c2dbcf2269ff56fd874d9530e7a8e4363a8540201fdc9.jpg)
 
 Ochoa played both Hawks and a Colonnade while Ali sent his Jace up to 5 loyalty. Ochoa dialed it back down to 2 and Ali bought some time by kicking an [Into the Roil](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) on a Hawk at the end of turn. He landed [Grave Titan](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) and they both drew a card with Jace. Ochoa played a kicked Roil on the [Grave Titan](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) at end of turn.
 
@@ -138,4 +138,4 @@ Congratulations to the new U.S. National Champion Ali Aintrazi and his two teamm
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/finals%208.jpg)
+![](https://i.ormos.uk/b8/c4/b8c4837354db75759bc397ef92e1f6b50b1d4cf67762d4758a5ac062853f554c.jpg)

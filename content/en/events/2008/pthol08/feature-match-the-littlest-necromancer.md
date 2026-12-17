@@ -70,7 +70,7 @@ render_recovery:
   - Mutavault
   occurrences: 22
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/pthol08/gs_beardsley_nagle.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jake Beardsley is determined to even up his game record this weekend against R&amp;D member Ken Nagle.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/48/50/4850745971f9358d1eb976a8e66ab1abc4e52a606dc5574744ac0ed44346dfc2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jake Beardsley is determined to even up his game record this weekend against R&amp;D member Ken Nagle.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Ken Nagle is one of several R&D members here this weekend to battle against all comers and see the sights at the Pro Tour. As I talked to Ken earlier about the gunslinging he was doing, he told me a story about one of the games he played that really stuck out in his mind. He was playing against a pint-sized warrior brandishing a mono-white Kithkin deck. Ken was smiling as he told me how thrilled he was when the little Kithkin lord sent his team in and spent a few seconds eagerly counting out loud how big his Cenn's Heir was. Excitement like that is infectious, and it made an obvious impression on Ken.
 
@@ -82,7 +82,7 @@ Jake is an elfin seven-year-old (he's going to be eight this summer) from Bakers
 
 As Ken and Jake shuffled up for their game, they chatted about the games they'd played so far this weekend.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/pthol08/gs_nagle.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ken summons all the gravitas he possesses.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/04/b5/04b5dd0041cb37c51282095820f59ec539abfd8e44182071e3618dad0c4ff16c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ken summons all the gravitas he possesses.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 "I'm going to get even," Jake confidently informed Ken. He was currently down one game to two, but he came to play today with a plan. As he played his first-turn Swamp, it became clear that his plan was to leave the Kithkin at home and darken things up a little. On turn two, he plopped a second Swamp into play and went for the throat.
 
@@ -102,7 +102,7 @@ At this point, Tim, Jake's dad, asked me if I was managing to get all of Jake's 
 
 Ken replayed his Swans and sent the turn back to Jake, who simply Terrored it again on his turn. He followed that up with a Hypnotic Specter and an attack for 5. Unfortunately for the little Zombie lord, Ken found himself a Chameleon Colossus on his next turn. Jake shrugged and decided not to let the giant monster with protection from his deck faze him. He just untapped, Terrored Ken's Boreal Druid leaving him with only the Colossus, and then ate Ken's graveyard. The Hypnotic Specter swung in and managed to snag a Chameleon Colossus from Ken's hand, which got an emphatic "Yes!" from Jake. The Wretch munched that as well, and it was up to Ken to do his worst with the single unblockable Colossus.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/pthol08/gs_beardsley.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jake, still smiling, sends in his undead minions.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d3/84/d38471792399b8493cc9a5cd7deb2f0cffc576be2b2fff3251d5d6e57590cb97.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jake, still smiling, sends in his undead minions.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 His worst was merely to send in and pump his Colossus, knocking Jake to 10. I'm not sure if it's the Hollywood fever, but Jake managed to channel his inner Bela Lugosi for his next play. "Sengeah Vammmmpiah." It was kinda creepy. His Wretch and Hippie swung in to drop Ken to 5. Ken dropped a Mutavault and swung in with his enlarged Chameleon Colossus, putting Jake on a scant 2 life.
 

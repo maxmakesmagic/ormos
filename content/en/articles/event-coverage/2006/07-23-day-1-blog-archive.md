@@ -99,7 +99,7 @@ render_recovery:
 
 Once they decided that the power would hold out and that the ventilation system would function - thereby avoiding the kilning of a couple hundred Magic players in the Midwest summer heat - there was plenty of Magic to be had. The traditional pre-event Grand Trial had \*120 players vying for three extra hours of sleep on Saturday. Some strategic ebaying on the part of tournament organizer had gathered up Ice Age starters and Alliances boosters for a full block Sealed Deck tournament. But no event drew a bigger crowd than when Gabe Walls busted out the Cube.
 
-![Library of Alexandria](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Library+of+Alexandria)
+![Library of Alexandria](https://i.ormos.uk/01/62/0162de25f51aa433d48779350b6a58f6c2c4863d34e442cd4608d6659966e2a1.jpg)
 
 The Cube is a box of cards that Gabe has culled to create the ultimate draft format. There are no bad cards in the box and they range from power nine - yes there are Moxes, a Lotus, and all the tricky blue stuff - to the karoos from *Ravnica*. Many of the Pro Tour veterans have a Cube but Gabe's is a little different.
 
@@ -119,7 +119,7 @@ If Shuhei was having the best time of anyone all weekend, the second best time w
 
 ## Saturday, July 22: 12:31 p.m. - Alice Snapped
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/alice.jpg)
+![](https://i.ormos.uk/47/31/4731f326f8f8a638245da88afb4b44b411c565e656819aaebfc07e38aba00b51.jpg)
 
 Originally my plan had been to get in Friday, poke around the site a little, then head back to my room, catch up on the Mets game, and get to work on next week's feature article for the site. Then I heard that there would be an Ice Age, Alliances, *Coldsnap* Sealed Deck tournament at 9pm.
 
@@ -251,7 +251,7 @@ With 16 players the tournament was four rounds with the top four players after t
 
 ## Saturday, July 22: 12:57 p.m. - Trial Winners
 
-![Gleancrawler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gleancrawler)
+![Gleancrawler](https://i.ormos.uk/49/c4/49c46e1b28920d8bfeb268068592bcb782e560e50286bb7a62f5d1f3397b1e56.jpg)
 
 There will be plenty of decklists by the time the coverage comes to a close so I will not fill your monitor with additional lists from Friday's Trial. At the same time I feel that after eight rounds of play, which did not conclude until close to 5AM, three byes and a couple hours of catch-up sleep through the first three rounds is not enough reward for their efforts. The least I can do is to give them a little credit here in the blog.
 
@@ -265,7 +265,7 @@ The other two happy winners of the [Gleancrawler](https://web.archive.org/web/20
 
 ## Saturday, July 22: 1:41 p.m. - Scott Marshall's Solo
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/scott.jpg)*Scott Marshall belts out some Journey*
+![](https://i.ormos.uk/a7/24/a724d79cfb21f4bfd8eaafefef5852f00d1e7f87c2cf571f323ef488fbdd024a.jpg)*Scott Marshall belts out some Journey*
 
 Head Judge Scott Marshall made his solo debut this weekend. This is the second Grand Prix he has donned the red shirt but as a Level 3 judge (with a bullet, mind you) his previous efforts were under the watchful eyes of a Level 4.
 
@@ -285,7 +285,7 @@ But that would be in Sunday. Saturday was about *Ravnica* block, mentoring, and 
 
 Shota Yasooka has surged into the lead of this year's Player of the Year race with a win in Charleston but his point total is augmented by three Top 8s on the Grand Prix level. I settled in behind the most influential control player in Japan to see how he approached his sealed deck pool.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/shota.jpg)*Shota Yasooka leads the POTY race*
+![](https://i.ormos.uk/85/fd/85fdf396623942c0d5bd68de21bbe09330e4486392db3c8b3e6f13ba343f1687.jpg)*Shota Yasooka leads the POTY race*
 
 Shota gave the card pool a resounding thumbs down despite being chock full of good solid cards including [Last Gasp](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp), [Keening Banshee](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Banshee), [Peel from Reality](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality), [Vedalken Dismisser](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser), [Rakdos Ickspitter](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Ickspitter), [Daggerclaw Imp](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daggerclaw+Imp), [Civic Wayfinder](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder), [Farseek](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), [Galvanic Arc](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Arc). Certainly more than enough cards to put a smile on the face of any PTQ player but it brought only a disappointed frown to Shota.
 
@@ -421,7 +421,7 @@ After looking at cutting [Scab-Clan Mauler](https://web.archive.org/web/20060723
 
 Most Magic players had never heard of Billy Moreno before he burst onto the Pro Tour scene with his remarkable finals finish against Antoine Ruel in Los Angeles. It has been well established that Neil Reeves is not most Magic players. Neil required no special powers, insightful reads, or crushing table talk to know who Billy Moreno was - all he had to do was be from same state.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/moreno.jpg)*Billy Moreno*
+![](https://i.ormos.uk/d1/3d/d13de32fe8e7e973d9666a494880351c919de8da72133a8e8ce0fb28a86d8c49.jpg)*Billy Moreno*
 
 The two players knew each other from the Texas Magic scene and were both on the guest list at Mike Krumb's pre-GP slumber party which included "every player with more than 20 points in the room" according to Krumb. He was exaggerating but only by a tiny bit. While the players waited on a pre-match deckcheck they discussed the formats of Event Horizons Invitationals gone by.
 
@@ -451,7 +451,7 @@ Billy climbed out of his mulligan with [Simic Growth Chamber](https://web.archiv
 
 "Jeez…" it was too many for Neil's liking - he was practically on empty. Neil suited up his Ragwurm with [Ocular Halo](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ocular+Halo) and drew into a second source of blue mana that he could redeem for additional cards. [Centaur Safeguard](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Safeguard) went down in battle to the combined block of the House Guard and Thrull. Neil untapped his Ragwurm and sent the turn back to Billy. [Faith's Fetters](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) put and end to the card drawing - not to mention the blocking - and Billy got in for three. [Shambling Shell](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell) reappeared.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/reeves.jpg)*Neil Reeves*
+![](https://i.ormos.uk/d0/cc/d0cce70c6c3a7b3b71c068570123515592de46ed0b3cc79d1ccedbeddf737aa3.jpg)*Neil Reeves*
 
 Neil had played a [Lurking Informant](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Informant) a couple of turns back and now began using it on himself - he was looking for additional red mana to play his [Stormscale Anarch](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormscale+Anarch). [Civic Wayfinder](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder) found him his land but the powerful *Dissension* card would have to wait a turn.
 
@@ -465,7 +465,7 @@ Mike Aten was one of the many players who had crowded around the table to watch 
 
 ## Saturday, July 22: 5:59 p.m. - Loose Lips and all that…
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/rietzl.jpg)*Paul Rietzl*
+![](https://i.ormos.uk/74/b9/74b9ddda1f2662247f0ebacaa1befcdde460431d74264a5a1692c29ec1421c12.jpg)*Paul Rietzl*
 
 Paul Rietzl was despondent after round four. He had an amazing deck and felt confident coming out of the bye rounds. With three rounds to talk among the Pros he had been convinced that he should be playing [Bottled Cloister](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottled+Cloister) - a card he relegated to the sidelines when he built his deck. What Paul did not realize is that at the moment he finally capitulated to the groupthink and decided he would start siding it in was that someone was listening to this group of Pros talking about the game.
 
@@ -479,7 +479,7 @@ Guess how that game played out.
 
 ## Saturday, July 22: 6:13 p.m. - Good News/Bad News for Jim Davis
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/kenji.jpg)*Tsumura has a hot hand with back-to-back Limited victories*
+![](https://i.ormos.uk/32/d3/32d3fcc2ad9eec1b9f70f9d2b37404975072c62cf4f330bfcaf07b912794f389.jpg)*Tsumura has a hot hand with back-to-back Limited victories*
 
 The good news for Jim Davis is that the New York area player who has posted some promising finishes in recent events was getting his first ever feature match.
 
@@ -495,7 +495,7 @@ The bad news is that Kenji thinks his own deck is ridiculous.
 
 Game 1 featured Jim coming out of the gates fast with [Selesnya Evangel](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Evangel) and [Thundersong Trumpeter](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundersong+Trumpeter). He convoked out a [Conclave Equenaut](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Equenaut) and seemed like he was in a good position to make a game of it. Kenji had a foily [Putrefy](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) at the ready and shot down the flier. [Gruul Guildmage](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Guildmage) for the Japanese player made the red zone difficult to navigate for Jim - especially once [Siege Wurm](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm) joined Kenji's team.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/token.jpg)*Token Battle*
+![](https://i.ormos.uk/9c/e1/9ce160a02eb08f689685e3f4aa17bb87e7a5ea66fd55f7e3dbb103a5d7083d00.jpg)*Token Battle*
 
 [Fists of Ironwood](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fists+of+Ironwood) meant that Kenji had two tramplers he could pump with his Guildmage. Jim offered to let Kenji use stickers for his band PLMB (apparently it stands for Pathological Lying Mutant Bird but if this section disappears from the coverage it probably meant something else) but Kenji had some customized Morita player cards he preferred to use. Everyone knows Morita never loses as GPs.
 
@@ -505,7 +505,7 @@ Jim opened with a slower draw in Game 2 with [Vertigo Spawn](https://web.archive
 
 Kenji's Enemy of the *Guildpact* could not be tapped by the Minister and it looked as if Jim could hold the board at bay while he dropped his [Skyknight Legionnaire](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire) and [Mourning Thrull](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mourning+Thrull). Kenji used [Fiery Conclusion](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Conclusion) to smoke the tapper with a Fists token.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/davis.jpg)*Jim Davis*
+![](https://i.ormos.uk/23/1c/231c9079ed8c3997fd50edc45ffc0f83f4582baab2d28262a6d750a0b7d175a2.jpg)*Jim Davis*
 
 [Rakdos Ickspitter](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Ickspitter) was a problem for Jim and he attempted to [Sparkmage Apprentice](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkmage+Apprentice) it but Kenji had the bad news [Wildsize](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildsize). Jim was able to Peel 'em both. Kenji was on the offensive though and had other things to worry about besides his pinger. He cracked back to take Jim to ten. The Rotwurm - which had been locked down by a [Vertigo Spawn](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vertigo+Spawn) chump block -- would be fray-eligible next turn. Jim's cards just seemed outclassed at every turn by Kenji and when the PoY [Farseek](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek)ed for [Overgrown Tomb](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb) Jim could only roll his eyes. "Obviously," he smirked.
 
@@ -519,7 +519,7 @@ Ultimately the good news for Jim was that the match was over. It's unlikely he w
 
 Everyone knows Antonino DeRosa. As he and Chris Fennell sat down for their feature match, DeRosa found they were without a randomization implement. No problems. DeRosa just stood up and yelled across the aisle to a couple of players toiling away at the three loss tables.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/derosa.jpg)*Everyone knows Antonino DeRosa!*
+![](https://i.ormos.uk/60/d1/60d18370098b3f27efc9a19722e0a997ff4bedf303c6c4a803632cea463c5f77.jpg)*Everyone knows Antonino DeRosa!*
 
 "Hey buddy! Hey! Buddy! Can we borrow one of your dice?"
 
@@ -567,7 +567,7 @@ It got a little more interesting when Ant put [Galvanic Arc](https://web.archive
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/r7.jpg)
+![](https://i.ormos.uk/f9/d4/f9d45252b9c5a7818f7721fbb7d1a1843bad11baf19eb1af0452627668844791.jpg)
 
 The second game started slow and Chris drew first blood with [Snapping Drake](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake). Ant had spent his turns ramping up his mana and answered with [Gruul Nodorog](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Nodorog).
 
@@ -601,7 +601,7 @@ Chris ultimately sent his Chronarch in alone and DeRosa nudged his Guardian in i
 
 Chris fortified with a Guardian of his own. DeRosa attacked with his Shambler and paid one to trample over the Guardian. [Selesnya Guildmage](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage) joined the team and DeRosa went to graft but Chris responded with [Fiery Conclusion](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Conclusion) to kill the Shambler (at the cost of his Chronarch). DeRosa had floated mana and used it to make a token and play a [Watchwolf](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/fennell.jpg)*But do they know Chris Fennell?*
+![](https://i.ormos.uk/12/fa/12fa666c16d6447c32eea056b1867245aac83013f2f7bebefd43ed84fa8477cd.jpg)*But do they know Chris Fennell?*
 
 DeRosa traded his [Watchwolf](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf) for the Savant. Chris followed his attack step up with [Verdant Eidolon](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Eidolon) and [Bramble Elemental](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramble+Elemental).
 
@@ -617,7 +617,7 @@ Finally, DeRosa swung with everyone. There was no way for Chris to survive.
 
 ## Saturday, July 22: 8:54 p.m. - A Friend in Need
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/gerard.jpg)*A touching moment in Magic*
+![](https://i.ormos.uk/fc/18/fc18a2772a34ac2f934763803d471e8436757878fa689ac5729cd311460773df.jpg)*A touching moment in Magic*
 
 Hysterical with laughter, Gerard Fabiano came over to his friend DeRosa and hugged him. "You helped me win my match and you weren't even there Ant!"
 

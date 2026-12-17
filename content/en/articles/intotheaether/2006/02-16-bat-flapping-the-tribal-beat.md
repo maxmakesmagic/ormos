@@ -201,7 +201,7 @@ The votes are in and the Aether has spoken! The final cut is tough because I lik
 
  
 
-![Glare of Subdual](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glare+of+Subdual)
+![Glare of Subdual](https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg)
 
 At 93, participation was up nearly twenty players from the previous 4x Standard with [Vanguard](https://web.archive.org/web/20060216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/vanguard) on December 31st. There are some other notable differences since a month and a half have passed, not least of which is the rise of Akroma, Angel of Wrath as the powerhouse avatar of Vanguard. Last time there was one Akroma deck in the Top 8 (the winning deck); this time fully half of the decks sport the Ability Queen. It's hard to argue with the extra hand size, the significant life boost, and randomly giving your creatures good abilities for creature decks. One thing I'm curious about is whether Akroma is getting a lot of play volume (and considering the avatar is three years old, I'm not sure if that's the case), or whether the few who have Akroma are just rising to the top, suggesting that Akroma is clearly the most powerful avatar now.
 

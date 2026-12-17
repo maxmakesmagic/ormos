@@ -220,7 +220,7 @@ For something a bit more reasonable, let's say you are playing a blue-red contro
 
 If your hand is full of burn spells that target creatures in this scenario, you can consider 2-for-1ing yourself to kill off creatures. It's okay to trade your two [Shock](https://web.archive.org/web/20170824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s for your opponent's [Heart of Kiran](https://web.archive.org/web/20170824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) because even though it's an unfavorable trade from a number-of-cards-used perspective, you are so far ahead on cards in your hand that you should be leveraging them to help even out the situation.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20170824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20170824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heart+of+Kiran)](https://web.archive.org/web/20170824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran)
 

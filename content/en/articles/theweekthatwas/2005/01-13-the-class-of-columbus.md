@@ -291,7 +291,7 @@ PTQ players have a veritable smorgasbord of decks from which to choose. You need
 
 I chased these guys down all over the globe and I was able to sit seven of them down long enough to answer my questions. Pro Tour Winner Pierre Canali (Affinity), runner-up Shuhei Nakamura (Red Deck Wins), third-place finisher Nick West (Scepter-Chant), fifth-place finisher Gadiel Szleifer (Reanimator), sixth-place finisher Masashi Oiso (Black Desire), seventh-place finisher Ryuichi Arita (Life), and eighth-place finisher Geoffrey Siron (Madness) were all kind enough to discuss the Extended format. (Special thanks to Ron Foster and Raphaël Levy for translation services!)
 
-![](http://www.wizards.com/sideboard/images/ptcol05/t8.jpg)  
+![](https://i.ormos.uk/74/c3/74c304b293b937cb88074b24629bdf512e50b61301c229dc95b84d11beb54a6c.jpg)  
 *The Class of Columbus: Siron, Oiso, Ruel, Nakamura, Arita, Canali, West, Szleifer.*
 
 ***BDM**: When you finally chose the deck that you played into the Top 8 of Pro Tour–Columbus, what were the factors that led you to make that decision? What decks did you expect to see? What kind of metagame were you expecting?*

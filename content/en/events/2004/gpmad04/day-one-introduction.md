@@ -53,7 +53,7 @@ archive_source:
   sha256: c9c485648eafd6e37bd57c0e2447c7739b3905dffd4f090f2389e648309bce5b
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/gpmad04_day1.jpg) It took almost three years, but Europe finally caught up with Japan. One week away from Pro Tour Kobe players showed they might be a bit more interested in the Limited side of *Mirrodin* Block.
+![](https://i.ormos.uk/ed/88/ed887f8dc76a3080916ee98c7e85e7064a2bd16f2fd18028a874d277b78380d9.jpg) It took almost three years, but Europe finally caught up with Japan. One week away from Pro Tour Kobe players showed they might be a bit more interested in the Limited side of *Mirrodin* Block.
 
 Yesterday the Grand Prix attendance world record belonged to Kobe, where Pro Tour players will be playing next week. That magic number was 1348 in August 2001. Today that record fell.
 

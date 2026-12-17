@@ -261,7 +261,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/r9_kajimori.jpg"><br><i>Two of Japan's best were battling it out for draft supremacy.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d5/3d/d53df8447d5c492f958e1022c2acad6dbe8248393ce18d1a0df8faa4a70f97ca.jpg"><br><i>Two of Japan's best were battling it out for draft supremacy.</i></td></tr></tbody></table>
 
 The winner of this match between two of Japan's best young players would receive the honor of sweeping the top draft table and go 3-0 to start Day Two. On top of that, Tomohiro was looking to go 9-0 overall. Katsuhiro had picked up one loss Wednesday and was looking to avoid dropping his second game.
 
@@ -283,7 +283,7 @@ Mori had a mill deck without the traditional millstone on wheels - Vedalken Entr
 
 "Annoying," laughed Mori as Kaji kept the game moving at a glacial pace thanks to his wall. When Kaji tried to kill the seemingly immortal Dismisser with Keening Banshee, Mori had another Peel and picked up his Dismisser and Kaji took back his Junktroller. Kaji attempted to sneak a point in with the Searchlight but Mori used it to pay for Last Gasp on the flier. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/r9_mori.jpg"><br><i>Mori and Kaji played with so much bounce that we actually moved back into the 1950s.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/69/01/69017976a103ce7b66236ebcf83b2377683d432b20d7747004bb34a6df46e8f2.jpg"><br><i>Mori and Kaji played with so much bounce that we actually moved back into the 1950s.</i></td></tr></tbody></table>
 
 Primordial Sage came down ahead of Junktroller. Mori wanted to hold his Induce Paranoia for the wall but counted his opponent's library and decided to counter the six-mana card-drawing monster. Mori sent in his Augermage and Kaji traded his Turnkey for it. Galvanic Arc tried to shoot down the Stinkweed but Kaji had Gather Courage. 
 
@@ -307,7 +307,7 @@ Mori kept the Keening Banshee at bay with Belltower Sphinx but had to take one f
 
 Mori had a plan though and Peeled his Dismisser and the Junktroller. He untapped and played Sadistic Augermage. He blocked Keening Banshee but when Kaji had Gather Courage, his dream of ever countering the Junktroller was destroyed and he had to Induce Paranoia on the mini-Giant Growth. Kaji replayed the Junktroller for what seemed like 12th time in the game. Mori paid 8 life for four cards thanks to Moonlit Bargain during his mainphase.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/r9_kj.jpg"><br><i>Kaji got a lot of mileage out of Junktroller.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cc/d9/ccd978596998559301d08d4a68771dfd992fc1272d2c7543ebf29348c111eb23.jpg"><br><i>Kaji got a lot of mileage out of Junktroller.</i></td></tr></tbody></table>
 
 When Mori attacked with his Sadistic Augermage, Kaji blocked with his Junktroller. Mori beamed and finally - actually - was able to kill the wall with his second Galvanic Arc. Kaji had been dredging very aggressively and just scooped at that point - not even waiting for the Psychic Drain that Mori had looming in the wings. 
 

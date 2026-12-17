@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a890.jpg)
+![](https://i.ormos.uk/4f/e7/4fe7a5e15f90d800b3224ac8c45c08b93b322a0f0ccbd8f46e65f1268607f467.jpg)
 
 Alan Comer is an American who has been around the Pro Tour for forever and is infamous for creating some highly original decks, including bringing about the popularity of Miracle-gro in the recent extended season. He currently runs a deck clinic on the Sideboard website. In limited he likes his big green monsters and they seem to like him as witnessed by his Top 8 deck from Pro Tour Barcelona last year that seemed to have every fat treefolk going. Itaru Ishida is one of the more famous Japanese players with both individual success at recent Grand Prix and as part of team Panzer Hunters.
 
@@ -63,7 +63,7 @@ Comer went first but his deck started slowly – forest, forest, swamp, forest b
 
 Comer followed his [Possessed Centaur](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Centaur) with a trademark Comer-type creature – [Chlorophant](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chlorophant). That sat there quietly growing while a [Krosan Archer](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Archer) stopped the [Gloomdrifter](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gloomdrifter) and a [Morbid Hunger](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morbid+Hunger) took down Ishida's [Dwarven Strike Force](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Strike+Force).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a892.jpg)
+![](https://i.ormos.uk/86/fc/86fc7d6193c2a9f6ef4dbbe9fe6e3f6ccec5d529a838ad02f5dd9b89ebfa2972.jpg)
 
 Ishida summoned a few more monsters but they were only rather unexciting Lunatic's and [Mad Dog](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mad+Dog)'s and a lot smaller than Comer's fatties.
 
@@ -75,7 +75,7 @@ Comer 1-0 Ishida
 
 Game 2 started much more savagely. Turn 1 [Putrid Imp](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Imp) from Ishida was answered with turn 1 [Innocent Blood](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood). Both players had a play for virtually every turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a891.jpg)
+![](https://i.ormos.uk/be/d7/bed7a65be38ea6d68b06507a639067b766cf4aa89621613e320963319103ce0d.jpg)
 
 Comer summoned a [Mesmeric Fiend](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend) on turn 2 and rather than taking the dangerous looking [Rites of Initiation](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Initiation) he chose to take a [Pardic Lancer](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pardic+Lancer) even though it would be a while before that creature hit.
 

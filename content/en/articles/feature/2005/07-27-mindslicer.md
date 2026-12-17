@@ -74,7 +74,7 @@ We are smack dab in the middle of Core Set Week. I, for one, am incredibly pleas
 
 Well, I'm not on R&D and I don't make the decisions about what gets into the sets. That said, I think *9th Edition* is probably the best Core Set we've ever seen. It has an incredible number of tools for everyone. Any set that includes [Form of the Dragon](https://web.archive.org/web/20050727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon), [Biorhythm](https://web.archive.org/web/20050727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm), [Blackmail](https://web.archive.org/web/20050727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blackmail), and all of the pain lands has already got a ton going for it. It even has one of my favorite constructed cards ever, this little guy:
 
-![Mindslicer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslicer)
+![Mindslicer](https://i.ormos.uk/56/23/562346a3a9f79056c50fdc5933863de270b4d902057e6c060cff2b2a53e71d43.jpg)
 
 Okay, well, maybe not so little.
 
@@ -133,7 +133,7 @@ I can't remember who all helped worked on this deck – I want to say Nate Heiss
 
 ### Making that moment
 
-![Akuta, Born of Ash](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akuta%2C+Born+of+Ash)
+![Akuta, Born of Ash](https://i.ormos.uk/1f/3a/1f3aa2784d783e6d609fe889cbd07ceb75fda34099f734e88f7fa125307d91b6.jpg)
 
 A [Mindslicer](https://web.archive.org/web/20050727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslicer) is a beater, and an efficient beater at that. Be that as it may, you don't play a [Mindslicer](https://web.archive.org/web/20050727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslicer) expecting it to live. You play a [Mindslicer](https://web.archive.org/web/20050727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslicer) knowing that it could die at any moment. If you've got a deck running [Mindslicer](https://web.archive.org/web/20050727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslicer), you had better be prepared for it.
 
@@ -149,7 +149,7 @@ There are a few other methods of preparation. Protecting your hand is one way. S
 
 ### Mindslicer as a pawn
 
-![Fling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fling)
+![Fling](https://i.ormos.uk/2f/83/2f8384260d530733aa5c72e07720bbcaeb05822505fdcb38074004428962d490.jpg)
 
 Every creature and every other kind of spell we play could in some way be considered a chess piece. We use them up and hope that they end up serving some kind of greater purpose in the game. When we sacrifice any piece, we hope that we get some greater good out of it, and losing a [Mindslicer](https://web.archive.org/web/20050727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslicer) is no exception – there is just a little bit more at stake when it is sacrificed.
 

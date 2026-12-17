@@ -48,7 +48,7 @@ Nine rounds of action had churned two of the game's very best players to the top
 
 Antoine has been near the top or on top of the Player of the Year standings for something like four consecutive years. As the two players sat down and the judges placed their names on the table, Antoine was taken aback by the "Mr." in front of Osyp's name.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm10_osyp.jpg)*They call him Mr. Lebedowicz*
+![](https://i.ormos.uk/1a/12/1a12c3e66b5556121ddcfa900e30721487fbde75b19f79022959616c399df282.jpg)*They call him Mr. Lebedowicz*
 
 "What is that?" he asked as if to suggest that he too deserved similar respect.
 
@@ -76,7 +76,7 @@ Ruel 1, Lebedowicz 0
 
 Osyp brought in [Annex](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annex) and [Giant Solifuge](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge) while pitching anti-creature cards like [Pyroclasm](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) and [Electrolyze](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze). Antoine brought in [Twincast](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twincast) but I could not get a good glimpse of what other cards he may or may not have sided since both players used the stealthy sideboarding method of shuffling all 15 cards into their 60-card maindeck and taking 15 back out. By using this method you do not give your opponent any information about how many cards you are or are not siding in. It has the downside of being rather confusing for the coverage team, though.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm10_ruelosyp.jpg)*Somebody get BDM a fruity drink!*
+![](https://i.ormos.uk/0f/ee/0fee80d249dd2f32ebe14cfc232f82da8e7b5e84035926545fb1f2e1415babbc.jpg)*Somebody get BDM a fruity drink!*
 
 Osyp drew a big laugh from the swelling crowd along the rail as he tried to figure out how to attack Ruel's deck. "Man, if you win this Pro Tour you are going to make a lot of 12-year olds who play MODO very happy."
 

@@ -1018,7 +1018,7 @@ That said, one deck that rose up in the middle, towards the end, of the season w
 
 Astral Slide got many new tools since its dominance in *Onslaught* Block, including Life from the Loam, which allowed the deck to recourse its Tranquil Thickets and other cycling lands. The deck had the option to play Loxodon Hierarch as a super Teroh's Faithful, which was a fairly late development for the deck (I, for example, was stuck on Pulse of the Fields). The problem match-ups for the deck were Tooth and Nail and Heartbeat of Spring. We eventually went down the road of siding lots of Plow Unders and even Boils. When brainstorming on how to beat Heartbeat, I laid out my deck and said “I think I can slow them down with four Boils and four Plow Unders, but I'm taking out an awful lot of Lightning Rifts to make room. They will be able to come back with mana accelerators and card drawing… How will I win in time?”
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpmil02/927.jpg"><br><i>Tsai, at GP Milwaukee '02</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d3/2f/d32f649c780fe598762b8a08b265e853b20e50a409554b5a8234eb3969167644.jpg"><br><i>Tsai, at GP Milwaukee '02</i></td></tr></tbody></table>
 
 My friend Tony “the Shark” Tsai, one of the big stars of the early Grand Prix circuit smiled and said, “What about the Hierarchs? They do everything!”
 
@@ -1153,7 +1153,7 @@ Not surprisingly, Loxodon Hierarch has shaken the earth in Standard as well as E
 </div>
 </section>
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/mori_trophy.jpg"><br><i>Thanks Hierarch!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/07/99/0799c9648db4f0859b17ff26d280b823eb68a39afb7d57a898337dd59b6f336d.jpg"><br><i>Thanks Hierarch!</i></td></tr></tbody></table>
 
 Four Elephants are once again a key to a successful deck's ability to compete. Initially, I thought that despite the traditional interaction between Red and Green creatures, Boros Deck Wins might be able to overwhelm Ghazi-Glare with beatdown and burn… Until my friend Tim McKenna pointed out Glare's ability to win the game on turn two.
 

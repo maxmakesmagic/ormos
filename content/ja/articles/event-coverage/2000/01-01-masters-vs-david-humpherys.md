@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a899.jpg)
+![](https://i.ormos.uk/05/aa/05aaec346f7952c7e4df2197fadf386df3cca416265651207382a26e35aad45f.jpg)
 
 単刀直入に言えば、《サイカトグ/Psychatog》デッキを食い物にしてきたプレイヤーが勝ち上がってきているこの Masters San Diego。久しく勝ち星に恵まれていなかった Steve OMS と藤田剛史が「Steroid」であり、今回対戦する Humpherys は「YMG Psychatog」デッキをセレクトしてきている。
 
@@ -90,7 +90,7 @@ Humpherysはここで後者を。
 Humpherys、《古き泉/Ancient Spring》をドローしてきてそのままセット。ここでも行動内容に関して長考。  
  そして、とうとう《サイカトグ/Psychatog》を召喚した。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a902.jpg)
+![](https://i.ormos.uk/dd/19/dd19948cbfb7c00ee3134522f6849f2647f215a11a9372c29604974202860d6f.jpg)
 
 藤田はフラッシュバックでの《Firebolt / 炎の稲妻》を本体に打ち込んでターン終了。  
  これでHumpherys 5。  
@@ -134,7 +134,7 @@ Humpherysは続くターンも《Nightscape Familier / 夜景学院の使い魔�
 続くターンHumpherysは《硫黄孔/Sulfur Vent》をセットしただけでターンエンド。  
  何せ、1 コンボ決めたら終わりなのだから。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a900.jpg)
+![](https://i.ormos.uk/18/3a/183a7422a6c3638e95c32a0d388c6e0775492dcc3e1dd5dc194003f7d43a4aa3.jpg)
 
 藤田は《火炎舌のカヴー/Flametongue Kavu》を召喚。それに対して Humpherysは対象となった《Nightscape Familier / 夜景学院の使い魔》を再生させた。  
  《野生の雑種犬/Wild Mongrel》、《疾風のマングース/Blurred Mongoose》がアタック。Humpherysのライフは 4 点減少して 7。ここでさらに《野生の雑種犬/Wild Mongrel》の 2 体目を召喚して藤田はターンを終えた。

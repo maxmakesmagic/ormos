@@ -76,7 +76,7 @@ render_recovery:
   - Viridian Longbow
   occurrences: 30
 ---
-![](https://www.wizards.com/sideboard/images/gplyo03/916.jpg)
+![](https://i.ormos.uk/86/22/8622c68f46566a90be3c8e95f351600e69af886c1ce6537cadf34f4cea94f2e3.jpg)
 
 The very last round today sees two more than accomplished players fighting for a day 2 berth. Rafael Gennari has been a little silent on the Pro Tour scene after his PT top 8 in New Orleans but he's still considered to be Switzerland's best player. Nicolas Labarre is one of the most consistently successful French players in the business with multiple Pro Tour and Grand Prix top 8's.
 
@@ -84,7 +84,7 @@ The very last round today sees two more than accomplished players fighting for a
 
 Rafael won the toss and chose to play.
 
-![Nicolas Labarre](https://www.wizards.com/sideboard/images/gplyo03/918.jpg "Nicolas Labarre")
+![Nicolas Labarre](https://i.ormos.uk/89/7d/897de2b6358e6f387c06d4dadae9cc6e80a4900f5ded3180340afccd25e4faff.jpg "Nicolas Labarre")
 
 Nicolas showed all three of his colors on turn two with a black Myr, a Mountain and an Island. Rafael one-upped him with Empyrial Plate and a Krark-Clan Grunt. It came crashing in for 7 on turn 4.
 
@@ -112,7 +112,7 @@ The Myr got killed the turn after and the Gnomes got into the Red Zone but the d
 
 Suddenly, Nicolas' board didn't look too hot anymore with a Krark-Clan Grunt toting a Warhammer backed with the regenerating Exiles coming his way. A French Shatter came to the rescue killing the Warhammer but there was still the whole regenerator issue. A Clockwork Vorrac seemed like the perfect answer.
 
-![Raphael Gennari](https://www.wizards.com/sideboard/images/gplyo03/917.jpg "Raphael Gennari")
+![Raphael Gennari](https://i.ormos.uk/b0/20/b0207e84f71ce11e27786ab182a149c9d0279857df466a2090d5dce89ad38781.jpg "Raphael Gennari")
 
 A Myr Enforcer and a Viridian Longbow cluttered the board leaving Rafael with no cards in hand and no answer to the self-pumping trampler. It seemed like it would only be a matter of time before the Clockwork monster could come in for the kill, especially when backed up with the Plate.
 

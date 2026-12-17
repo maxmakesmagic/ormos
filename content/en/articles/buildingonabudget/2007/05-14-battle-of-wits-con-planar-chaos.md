@@ -217,7 +217,7 @@ First, I added the [Golgari Signet](https://web.archive.org/web/20070514000000/h
 
  
 
-![Putrefy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Putrefy)
+![Putrefy](https://i.ormos.uk/5a/03/5a030475ee3ce8e64a4ca9d68a2cbc0fc068c743fa729f29cafd3c9eec1e8826.jpg)
 
 Adding green also allows me to up the quality of certain removal spells. For instance, [Putrefy](https://web.archive.org/web/20070514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) is almost universally better than [Dark Banishing](https://web.archive.org/web/20070514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Banishing), so I want to add in a card which can remove both artifacts and creatures, rather than just creatures.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a966.jpg)
+![](https://i.ormos.uk/36/f1/36f198a068f068ee137d89a7b9499207d51f811d04700bbb2f5202d1dcda00f2.jpg)
 
 I saw these two playing in the finals of a practice draft last night, and Zadjner's U/G/r deck beat Cunningham's R/G in three. Would it be foreshadowing? Zadjner is playing blue and red again, with some wacky version of [Psychatog](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) featuring tons of burn, [Merfolk Looter](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter)s, Flametongues, and just enough black for [Recoil](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recoil) and the 'Tog; Cunningham is with the R/G beats – his main deck is a card-for-card copy of the deck that won the JSS Championships in Orlando.
 
@@ -61,7 +61,7 @@ Cunningham started with a [Grim Lavamancer](https://web.archive.org/web/20020614
 
 Cunningham 1 – Zadjner 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a965.jpg)
+![](https://i.ormos.uk/60/e7/60e7e947006f5c660867e7fbb1e5e42ac4663ee11d8bb4d09be7b971e2f085a1.jpg)
 
 Cunningham played no green lands and showed no green spells in Game 1, prompting Zadjner to say, "I thought you were playing red/green originally. This match-up is a little worse for me. Well, maybe you are red/green and I just didn't see it."
 
@@ -82,7 +82,7 @@ Cunningham drew a [Reckless Charge](https://web.archive.org/web/20020614000000/h
 
 Zadjner: "I feel like I'm down card advantage, but I'm really ahead in some sick way."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a964.jpg)
+![](https://i.ormos.uk/9c/04/9c042d7f0fac4a5212fade0d471f130a29a96ae6460a1b51d86a7478028913aa.jpg)
 
 Cunningham tried a Violent Eruption to the face on his next turn, but Zadjner had [Divert](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divert) to send it back. On his next turn, Cunningham Firebolted Zadjner twice, taking him to 7. Zadjner then played a Pyschatog.
 

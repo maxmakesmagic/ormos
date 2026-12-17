@@ -95,7 +95,7 @@ So when last I left you, I was working my way through *Scars of Mirrodin*, card-
 
 **[Copper Myr](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr), [Gold Myr](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr), [Iron Myr](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr), [Leaden Myr](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr), [Silver Myr](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr)**
 
-<table><tbody><tr><td><div><div><img alt="Gold Myr" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gold+Myr"></div></div></td><td><div><div><img alt="Leaden Myr" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Leaden+Myr"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Gold Myr" src="https://i.ormos.uk/4b/1e/4b1e468ad4bf874426ef1c47e5b4159419b26275b24eb7e662e552bdab78684c.jpg"></div></div></td><td><div><div><img alt="Leaden Myr" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Leaden+Myr"></div></div></td></tr></tbody></table>
 
 The most interesting story about this popular returning cycle was that it wasn't in the design file handed over to development. In fact, it was never in the design file at any point. What was? In their place we had a cycle we called "Mocks." They were two-mana artifacts that each tapped for one color of mana and didn't enter the battlefield tapped. Were they too good? We never found out because development decided that they wanted the mana Myr to return.
 
@@ -116,7 +116,7 @@ We had gone back and forth on his rarity in design, so I wasn't surprised by #1.
 
 ### Mindslaver
 
-![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
+![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)
 
   
 
@@ -284,7 +284,7 @@ R&D seldom sets out to make incomplete cycles, but occasionally things turn into
 
 <table><tbody><tr><td><div><div><img alt="Tower of Eons" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tower+of+Eons"></div></div></td><td><div><div><img alt="Tower of Fortunes" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tower+of+Fortunes"></div></div></td></tr></tbody></table>
 
-<table><tbody><tr><td><div><div><img alt="Tower of Murmurs" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tower+of+Murmurs"></div></div></td><td><div><div><img alt="Tower of Champions" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tower+of+Champions"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Tower of Murmurs" src="https://i.ormos.uk/7a/98/7a98f7b5433f7b3a09b37e1c186e10f18ffdcc517c7d5645d65efdfb25326eb1.jpg"></div></div></td><td><div><div><img alt="Tower of Champions" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tower+of+Champions"></div></div></td></tr></tbody></table>
 
 These cards were simply designed as four connected cards with big effects. It never occurred to us that players might associate these effects with four of the five colors. Creature pumping was green and life gain was white. Both card drawing and milling seemed blue to us, but people looking for a cycle will notice that over the years, black's done it's share of milling (usually going after cards in the library, but why quibble). Where was the red tower?
 
@@ -294,7 +294,7 @@ We knew it had to be a red effect, direct damage being the obvious choice. Next 
 
 ### Trinket Mage
 
-![Trinket Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)
+![Trinket Mage](https://i.ormos.uk/f8/f4/f8f49a2e62b218f2a8d051b8f97ceb329c67266fc719fe8b3b002d8adddec601.jpg)
 
   
 

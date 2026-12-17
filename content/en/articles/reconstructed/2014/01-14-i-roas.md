@@ -141,7 +141,7 @@ Things are changing in *Born of the Gods*. If you've been looking to build your 
 
 It's finally the kind of hero your Aura deck deserves. Take a look at Hero of Iroas!
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/nV1WCd9gFZ_EN.jpg)  
+![](https://i.ormos.uk/ef/8c/ef8c82f4a8bed0bbdb43ff54faa73ac8fa75067b277f80849aa34e1e6d468a2b.jpg)  
  
 
 Let's take a moment to let this card sink in.

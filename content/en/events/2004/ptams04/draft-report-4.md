@@ -839,7 +839,7 @@ render_recovery:
 ---
 ### Mike Turian, Osyp Lebedowicz, and Kai Budde
 
-![](http://www.wizards.com/sideboard/images/ptams04/dr8_1.jpg)
+![](https://i.ormos.uk/f2/0c/f20cb717c6a5afe3a7f0a72055f8a31204d34fde5b8d39955ab1cc3898d3a83f.jpg)
 
 As a Top 8 draft table this collection of talent would have been stunning. The fact that they were sitting down to a draft that would determine which of them could make a Top 8 lent this final draft of the day a sense of drama and urgency. Scott Larabee literally had to push spectators back beyond the roped off boundaries as they were clamoring to get a better view.
 
@@ -851,7 +851,7 @@ Mike Turian's first picks were Viridian Longbow, Myr Enforcer, and Loxodon Warha
 
 He pointed to his four Vulshok Beserkers and smiled, "I am pretty happy about these. I really would have liked a Blinding Beam but my only real chance at one was when I had to take Solar Tide over it." Some observers were startled that Nicolai allowed him to get the Solar Tide instead of hating it up. 
 
-![](http://www.wizards.com/sideboard/images/ptams04/dr8_3.jpg)
+![](https://i.ormos.uk/39/cc/39cc028ff166b607d8a939a1024014b32d9e12e7f597fac2c9b456c2818927ce.jpg)
 
 When asked about whether or not they were hating each other Mike was non-commital. "Yes and no. There were times we took cards from each other-like the Nim Shambler I took but not so much. I let him bounce Consume Spirits off of me-I don't even like that card."
 
@@ -865,7 +865,7 @@ Osyp Lebedowicz needed to wrangle only one win and a draw to secure his Top 8 be
 
 Despite his good fortune Osyp was not exuding confidence. Osyp is going to be shedding forty-one Pro Points over the next two events and was concerned about his seat on the gravy train. "I am so nervous that I could honestly not tell you if my deck is good-it may be but I would have liked even one more Myr or Talisman. Affinity likes to have some combination of four Myr/Talisman. I only have two and I have to run a higher land count now to support my bombs. Higher land count could equal mana flood."
 
-![](http://www.wizards.com/sideboard/images/ptams04/dr8_2.jpg)
+![](https://i.ormos.uk/1b/05/1b0572455356b11556efdfaaf66afcd503e345ee8999a578a9f922f5dfa37f0f.jpg)
 
 "It was a tough deck to draft because I was trying to draft for me and look out for Turian at the same time. That is why I moved into black. It turned out well for me because nobody besides Herzog and Budde were playing black."
 

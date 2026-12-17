@@ -67,7 +67,7 @@ There are numerous reasons why we choose to judge DCI-sanctioned events instead 
 
 **Represent**: It's likely that most everyone in your local area knows you're a certified Judge. Carry yourself at all times in a manner that reflects credit upon the DCI Judge Certification program. Don't let your behavior as a player undermine your authority as a Judge.
 
-![](http://www.wizards.com/sideboard/images/usnat02/a996.jpg)  
+![](https://i.ormos.uk/19/7f/197f1fdb764b92a3cdf6495c24ef7d500d20726a3a31b9ec9f8b552817c0211f.jpg)  
 *Sheldon Menery gives good advice to judges who also want to play competitively*
 
 On the flip side, don't try to carry your Judge authority with you into any event. You're not privy to special favors or benefits because you're a Judge. If you're done with your match, don't make rulings; make sure an appropriate judge is called.

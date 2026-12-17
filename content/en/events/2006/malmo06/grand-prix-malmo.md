@@ -151,7 +151,7 @@ Aleksi Briclot
 
 ### Read the Gazetteer
 
-![The Gazetteer](http://www.wizards.comhttp//www.wizards.com/magic/images/ads/Be%20Gazets.jpg)  
+![The Gazetteer](https://i.ormos.uk/55/6f/556f131d976b7f6504345ebbc3cc28885d9bcd27272d755657c82dd7c790fe9d.jpg)  
   
   
   
@@ -235,7 +235,7 @@ click [here](https://web.archive.org/web/20130701180710/http://ww2.wizards.com/S
  e-mail: DCIeurope@hasbro.co.uk**
 
   
- ![Worlds 2006](http://www.wizards.comhttp//www.wizards.com/magic/images/ads/Be%20Worlds.jpg)  
+ ![Worlds 2006](https://i.ormos.uk/ea/86/ea86c8fcb92acbc1000f443bbc4b12c293ddc2ec1df79ed2f6cf96cbbd234c54.jpg)  
   
   
   

@@ -52,7 +52,7 @@ render_recovery: []
 
 **Jon Finkel vs. Brian Selden** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/USNAT99/images/R6SeldenFinkel.JPG)
+![](https://i.ormos.uk/18/2d/182d4a73c7058220c6f8e9d6218b62d1a13448c6c19bf51ac08f5fdbd59f76fa.jpg)
 
 In our final match of the day, Mark Rosewater couldn't resist making PT Player of the Year Jon Finkel's match against World Champion Brian Selden a feature. With both players sitting at 4-1, it was essential for the members of Team Deadguy and Mogg Squad respectively to win this one to position themselves well for tomorrow's Standard rounds. 
 

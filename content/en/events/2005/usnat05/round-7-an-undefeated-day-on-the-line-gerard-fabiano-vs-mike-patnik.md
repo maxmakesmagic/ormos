@@ -83,7 +83,7 @@ render_recovery:
 ---
 Standing atop the field at a perfect 18 points is Mike Patnik. Rewarded with a 3-0 performance from his White Weenie deck, Mike went into Round 7 in first place. A graduate of Pitt (the University of Pittsburgh, aka an institution attended by Magic's grand poobah, Randy Buehler - though he is technically still on sabbatical), Patnik is currently a graduate student in electrical engineering at CMU. He had no satisfactory answer when asked why he had yet to be recruited into Wizards' R&D.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/fm7_fabianopatnik.jpg"></div><div><i>Gerard Fabiano, left, and Mike Patnik sat near the top of Friday's standings.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/63/74/6374b572e57167659d4f8a339b4ae6e954a035a52899327a7ce5efb4b5b744da.jpg"></div><div><i>Gerard Fabiano, left, and Mike Patnik sat near the top of Friday's standings.</i></div></td></tr></tbody></table>
 
 Across the table sat Gerard Fabiano. At 5-1, Gerard - one of the Seven Kings - was paired against Mike due to the oddity of four-round booster draft pods… *somebody* had to get paired up (and down).
 
@@ -109,7 +109,7 @@ Turn seven saw the first attack of this Defender vs. Cleric battle. Mike came in
 
 On Gerard's sixth turn, he revealed his insidious plan. Down came a Swamp, his sixth land; down came Haru-Onna. The descendant of Striped Bear replaced itself in Gerard's hand. Immediately afterward, the world's most lethargic Petalmane Baku finally made an appearance, bouncing the Haru-Onna back to Gerard's grip, readying her for next turn.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/fm7_patnik2.jpg"></div><div><i>Patnik missed a few key land drops in Game 1.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/62/3b/623b17ebec9df9c71828851e5025a8a759b2b6a4987ae539b20820807345b48c.jpg"></div><div><i>Patnik missed a few key land drops in Game 1.</i></div></td></tr></tbody></table>
 
 Facing off against a board of Traproot Kami and Petalmane Baku, Mike elected not to attack. He missed yet another land drop.
 
@@ -137,7 +137,7 @@ Gracefully Patnik conceded. "I just wanted to see more of your deck."
 
 Though Patnik chose to kick off, the first play of the game was Gerard's second-turn Dripping-Tongue Zubera. Mike had a Split-Tail Miko on turn three, but the usually effective defensive creature could not prevent a hit for one the next turn. Gerard's third turn play, though, demanded attention: Thief of Hope!
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/fm7_fabiano2.jpg"></div><div><i>Fabiano's big eyes spotted a Round 7 victory.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/c8/cb/c8cb0c9b77d4b8dd9f89bbfc394dc53d1a451ad1ca510b2f5d1ed871a877b37a.jpg"></div><div><i>Fabiano's big eyes spotted a Round 7 victory.</i></div></td></tr></tbody></table>
 
 Mike Passed the fourth turn, but Gerard had Gibbering Kami on his fourth, triggering the Thief of Hope for the first time. After Miko mitigated a little damage, Mike met his fifth turn with 17 life to Fabiano's 21. He once again played land and passed.
 

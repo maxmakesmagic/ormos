@@ -46,7 +46,7 @@ render_recovery: []
 ---
 There were lots of angles coming into this round of action - the first round with fresh new draft decks. A member of the U.S. National team, Neil Reeves has helped push the Americans to the top of the team leaderboard on the strength of his 3-0 performance in the first draft pod.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm10_reevestsmura.jpg)*Neil and Kenji had contrasting decks.*
+![](https://i.ormos.uk/26/d0/26d02fe90c5163244265d0b4ca8cc237b977ded1f9376e5a6c836e8d996c8e1d.jpg)*Neil and Kenji had contrasting decks.*
 
 While Kenji Tsumura was not a member of his national team, he was focused on surpassing Olivier Ruel in the Player of the Year race. He was also being chased by Masashi Oiso, who was a member of the Japanese National team. The National team competitors have an opportunity to pick up as many as six extra Pro Points via that exclusive day of action, so Kenji could not be too upset that his countrymen hit a little bump in the road.
 
@@ -64,7 +64,7 @@ Neil Reeves slid onto his feature match mat and shook his head at the 40 cards s
 
 This game was played at an almost blistering pace by Reeves, who won the die roll and led off with [Terrarion](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terrarion) and [Thundersong Trumpeter](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundersong+Trumpeter). Neil was looking forward to getting in for two and frowned at Kenji's [Dimir Infiltrator](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Infiltrator).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm10_tsumura.jpg)*Kenji was behind the pace from early in the game.*
+![](https://i.ormos.uk/b7/db/b7db7357bc658cf8454db92bed7aae009eda2000e9f4497a4d46654fdfeee2f4.jpg)*Kenji was behind the pace from early in the game.*
 
 "Man! What a blowout that guy is," said Reeves.
 
@@ -78,7 +78,7 @@ Kenji tried to hide behind [Drift of Phantasms](https://web.archive.org/web/2005
 
 Kenji decided to dredge back the flier and he was able to stem the bleeding. Neil could only get in for two in the air. Kenji had been holding [Induce Paranoia](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Induce+Paranoia) the whole game but never had a turn to use it. He finally had to use it on a [Courier Hawk](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courier+Hawk). He found [Last Gasp](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp) waiting on top of his deck and took out a Trumpeter.
 
-![Peel from Reality](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peel+from+Reality)
+![Peel from Reality](https://i.ormos.uk/e9/d8/e9d8c6a2d2c05235c65ad9f16b3845f7fc20d6d3e18d9be604684f2420959dee.jpg)
 
 When Neil glumly said "go" it looked like Kenji had finally stabilized the board. He added [Lurking Informant](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Informant) to his defensive board and finally had a win condition. Neil drew [Viashino Slasher](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Slasher) and played it with a grumble, knowing that he would not get many quality draws in the future thanks to the Informant.
 
@@ -102,7 +102,7 @@ Neil safely played a Trumpeter on turn two. Kenji was holding [Convolute](https:
 
 Kenji passed the turn with five mana up. Neil tried to play [Veteran Armorer](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorer) before combat but Kenji Covoluted his plans. Neil simply swung with the Trumpeter since he had tapped his white mana and was not prepared to trade the Commando for the Entrancer.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm10_reeves.jpg)*Neil was actually happy with his deck, contrary what you see here.*
+![](https://i.ormos.uk/d2/dc/d2dc1f8b84f3af08e7e3183362d5c9aa56ec3dc81974ed30034a3e721b3517e5.jpg)*Neil was actually happy with his deck, contrary what you see here.*
 
 Kenji blocked the Trumpeter with his Entrancer and [Last Gasp](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp)ed it. Neil sent it to a [Fiery Conclusion](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Conclusion) and killed the Drift in response. Kenji had a [Dimir House Guard](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+House+Guard) but had almost no way out of the situation since Neil was going to dredge his Cloak back and put it on the Commando. Two turns later, Neil was 4-0 on Day Two.
 

@@ -58,7 +58,7 @@ For those of you who are new to the concept of a Cube, the general concept is qu
 
 Regardless of the type of Cube you prefer, the truth remains that Cube drafting is one of the most skill-intensive Limited formats around. The way that Cubes are designed makes it so that each card in the pool is of a fairly similar quality. This creates an unusual situation where every card in all of the packs is at least considerable for a player's deck. You might expect that since each card is relatively good that the decisions are easier since you have more reasonable choices. The opposite is actually true. The relative homogeneity of the power levels means that each choice needs to be tailored to the exact deck you're trying to build. There are going to be cards that are much better in one deck type than another, even though both are still quite good.
 
-![Survival of the Fittest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Survival+of+the+Fittest)![Balance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balance)
+![Survival of the Fittest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Survival+of+the+Fittest)![Balance](https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg)
 
 ![Sulfuric Vortex](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfuric+Vortex)
 

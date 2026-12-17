@@ -666,9 +666,9 @@ It was at this point Becca realized she needed to pull out the stops if she want
 
 Adam opted to play [Pernicious Deed](https://web.archive.org/web/20140916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) to save his skin, once again wiping the board. I wondered if he considered playing it for less and getting rid of just the Pegasus tokens, but he had plenty of mana, so wiping the entire board was not a problem. That was quickly followed up with Kokusho and things were turning dire for the rest of us. Throughout all of this, Andrew was trying to make Adam's life difficult, playing bounce and whatever counters and destruction he had, but it was all delaying. Kokusho was activated twice in the late game, leaving Andrew and me both at less than 10 life.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pernicious%20Deed)](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious%20Deed) 
+[![](https://i.ormos.uk/49/96/4996b657b30ecacff0c75dce95da832a1220d13fdd57272918be747c553f7fdd.jpg)](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious%20Deed) 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kokusho,%20the%20Evening%20Star)](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho,%20the%20Evening%20Star) 
+[![](https://i.ormos.uk/70/d3/70d3428dd332ce2ac26fdc265d25ce43a074f70c021c9da1ca454e824a7c20b7.jpg)](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho,%20the%20Evening%20Star) 
 
 Becca was building up some defenders again, but Adam played [Overwhelming Forces](https://web.archive.org/web/20140916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Forces) against her and left her defenseless once more. I was unable to block the Primordial that had found its way onto the battlefield again and died. Andrew was the next to go, fighting on for another turn or two, hoping Becca would be able to pull off something. Adam then turned his plentiful forces against Becca and, even with her gaudy life total in the 50s, didn't take long to claim victory.
 

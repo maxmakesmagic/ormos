@@ -65,4 +65,4 @@ In case you don't click around to our product pages, this is just a reminder tha
 
 There are wallpapers featuring art from [Doubtless One](https://web.archive.org/web/20021003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubtless+One) and [Grinning Demon](https://web.archive.org/web/20021003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Demon), plus screensavers showcasing art from several cards. [Go check 'em out!](https://web.archive.org/web/20021003000000/http://archive.wizards.com/default.asp?x=magic/products/onslaughtextras)
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_197_pic1_en.jpg)
+![](https://i.ormos.uk/8b/58/8b581238ce2342b5a38c98bb0aa87b5c6bd9ec5e50a902834c16836c5614ca62.jpg)

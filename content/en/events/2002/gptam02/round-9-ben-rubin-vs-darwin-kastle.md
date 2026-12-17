@@ -141,7 +141,7 @@ render_recovery:
   - Invigorating Falls
   occurrences: 86
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a156fm9rubin.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Rubin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/24/16/24162d06e4699c0f4b93fe16d1c484bcea41d411bf41d69b2c406f42f54f77cf.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Rubin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Ben Rubin has been playing Magic long enough that he's considered one of the veterans of the Pro Tour. He's still only 19, but his first Top 8 was four years ago and he's won over $100,000 in his career. Darwin Kastle's resume dates all the way back to the very beginning of the Pro Tour and he's one of the few players from season one still playing regularly. With ten PT Top 8's between them, this was quite a clash of the titans. Rubin drafted blue-white with just a splash of black. Kastle opted for black-blue.
 

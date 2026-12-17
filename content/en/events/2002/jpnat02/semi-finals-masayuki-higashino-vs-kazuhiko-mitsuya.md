@@ -70,7 +70,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat02/914.jpg)
+![](https://i.ormos.uk/45/fc/45fc6de7e3fb83fb4a05b1646e24a4ce4e8d7077cae5acc14c2faf92f76d94dd.jpg)
 
 After debating whether to keep his hand--2 Islands, [Force Spike](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike), [Circular Logic](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic), 2 [Nightscape Familiar](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar)s, [Psychatog](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)--Higashino, playing first, mulliganed. His second hand was even worse, drawing an [Ancient Spring](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Spring) as his only land. Swearing under his breath, he mulliganed again, this time pulling Island, [Deep Analysis](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), Swamp, [Fact or Fiction](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction), and [Circular Logic](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic). Drawing into land, he tried to recover from the double mulligan with [Deep Analysis](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), but Mitsuya frowns on that plan with a counter, tapping out to play his own [Deep Analysis](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) the following turn. Taking advantage of Mitsuya's inability to counter, Higashino played [Fact or Fiction](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) in his main phase the next turn, revealing [Upheaval](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval), [Salt Marsh](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salt+Marsh), 2 Islands, and [Force Spike](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike). Mitsuya puts the Marsh with the [Upheaval](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval), which Higashino takes.
 
@@ -92,7 +92,7 @@ Higashino took a quick lead with a second turn Familiar. A [Duress](https://web.
 
 **Result: Mitsuya 1 - 1 Higashino**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat02/913.jpg)
+![](https://i.ormos.uk/a5/0c/a50cb87cc111499a09c01357eedb85fa38e5f209f109fad82e9dcc3ed4aa2722.jpg)
 
 ### Game 3
 

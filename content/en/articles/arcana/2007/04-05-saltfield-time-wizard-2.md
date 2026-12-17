@@ -55,7 +55,7 @@ render_recovery: []
 ---
 The card [Saltfield Recluse](https://web.archive.org/web/20070405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saltfield+Recluse) was designed to be a throwback to *Urza's Saga's* [Sanctum Custodian](https://web.archive.org/web/20070405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Custodian). Instead of preventing damage, it reduces power, which lets it interact better with [power/toughness switching cards](https://web.archive.org/web/20070405000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1255) such as [Merfolk Thaumaturgist](https://web.archive.org/web/20070405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Thaumaturgist). Render a creature powerless, then flip that zero around to the toughness half of the slash—die, 2-power guy!
 
-![Saltfield Recluse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saltfield+Recluse)
+![Saltfield Recluse](https://i.ormos.uk/41/30/41302dbdaa27a36e726e0ddd03dec8a3568a0f3224e5719dde4acfa971851602.jpg)
 
 The Recluse's flavor text even references the link to [Sanctum Custodian](https://web.archive.org/web/20070405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Custodian)'s "double [Samite Healer](https://web.archive.org/web/20070405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samite+Healer)" ability:
 

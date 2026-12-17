@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Warren Marsh*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/144.jpg)
+![](https://i.ormos.uk/6b/fe/6bfe44ab1d4ff0bb0cfaad1e55af18ec5351b1d4b96e2d24054519f20588a09c.jpg)
 
 This was the third time these two had met, the last time being GP Dallas and those matches had both gone to Matt. 
 

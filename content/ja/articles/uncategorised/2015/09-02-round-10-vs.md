@@ -60,13 +60,13 @@ archive_source:
   sha256: f8106fbda69d500f78cdba06b1ea9bc53cad58c8de92de51796c01c19444d8b6
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/899.jpg)
+![](https://i.ormos.uk/d8/a7/d8a7df175fc4672b840122b4c8ed99fa06197acc94e1cd118322aed86ecbbdbe.jpg)
 
 10 回戦。  
  2 日目の一番初めのフィーチャリングマッチは、「ブルーマスター」として名を馳せ、 2 度のグランプリ優勝経験を持つ小宮忠義と、藤田剛史注目の最近成長中のプレイヤー「まさおちゃん」こと、井村和夫である。  
  小宮は今更語る事など無い有名プレイヤーであるが、井村はここ 1 年間、東野、藤田の両名にスパルタ教育を受け、日本選手権にいけるところまで腕を上げた、サラブレッドである。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/902.jpg)
+![](https://i.ormos.uk/61/ed/61edca8de7d5ef51d4b755bc975b90eb3df9fb289fc844c8184d2c2501e53c2f.jpg)
 
 ### Game 1
 
@@ -77,7 +77,7 @@ render_recovery: []
 
 小宮 1 - 0 井村
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/901.jpg)
+![](https://i.ormos.uk/f2/15/f215b40dddac93700d0fded1e8e330cb2d879a04c3aaa3ba8a8654dd73fa43de.jpg)
 
 ### Game 2
 

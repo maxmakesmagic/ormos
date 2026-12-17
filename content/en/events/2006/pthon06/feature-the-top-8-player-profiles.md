@@ -53,7 +53,7 @@ archive_source:
   sha256: 4942486214e03ede7b97af9e15d7f00da1b3f036361299880db817ad62a438a1
 render_recovery: []
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/pthon06/t8_jones.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Craig Jones</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/9a/c7/9ac775cd8137ea2e481072e63466d2348d7e412bf10a976f366cd58fee28de4e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Craig Jones</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Craig Jones
 
@@ -87,7 +87,7 @@ render_recovery: []
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/pthon06/t8_osyp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Osyp Lebedowicz</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1c/ba/1cbaaa3b5ca999c83ff06bfa144b2beecab04e2ed3cb03690ef71ef8b6632be7.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Osyp Lebedowicz</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Osyp Lebedowicz
 
@@ -121,7 +121,7 @@ render_recovery: []
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/pthon06/t8_chan.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tiago Chan</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e5/d6/e5d6e0d7404b5f66aad946f6d2b4d2a0438703259c20a2cfc892a0b650897a4b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tiago Chan</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Tiago Chan
 
@@ -157,7 +157,7 @@ render_recovery: []
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/pthon06/t8_bracht.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Max Bracht</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f1/af/f1af19d6352f5be9b3ad2685bb222597574b2d20fd22775093c9f7e0eb1296e1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Max Bracht</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Max Bracht
 
@@ -191,7 +191,7 @@ render_recovery: []
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/pthon06/t8_oruel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/8d/50/8d50c499fccd54a33406d2428305c140b71c05dabea6c672ac233ed0808789cf.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Olivier Ruel
 
@@ -225,7 +225,7 @@ render_recovery: []
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/pthon06/t8_ruud.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ruud Warmenhoven</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/50/3a/503abdeea3df1eab25fb7547568719f8f1da20786598e67ba701eade5bd37240.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ruud Warmenhoven</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Ruud Warmenhoven
 
@@ -261,7 +261,7 @@ render_recovery: []
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/pthon06/t8_herberholz.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mark Herberholz</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/89/ca/89caa81078b2ce63c6351a418ca9aa43ef613e655a0f96b2c1c976ff7df3e848.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mark Herberholz</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Mark Herberholz
 
@@ -295,7 +295,7 @@ render_recovery: []
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/pthon06/t8_aruel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antoine Ruel</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/9c/55/9c559781acb47cb75bc163472ef9e1dda2443a286b1ddd66610d612166917122.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antoine Ruel</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Antoine Ruel
 

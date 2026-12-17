@@ -104,7 +104,7 @@ Cheon mulliganed to start and suspended a Corpse. He had a Trespasser il-Vec on 
 
 Cheon drew first blood with Necrotic Sliver and added Poultice Sliver to his board. Ant played a sixth land and a Skirk Shaman. Cheon's Corpse came off suspend, and he attacked with Poultice and Corpse, putting Ant to 13. After combat, Cheon recruited a Quilled Sliver into the Sliver army. Ant got in with Shaman, then bounced Corpse to Cheon's hand with Stingscourger and Emptied the Warrens for four Goblins.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R10_DeRosa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…and Antonino De Rosa, former U.S. National Champion.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f3/19/f3194cdb839dfc056d23a81c7f58f105808a5e111c43e1b2ec10c99ef8f7a689.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…and Antonino De Rosa, former U.S. National Champion.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Cheon drew, thought for a minute, and passed the turn. Ant paid echo and mirrored Cheon's play of "do nothing." Neon played Death Rattle on the Skirk Shaman at the end of the turn and again passed his own turn with no play. Unfortunately for Cheon, Antonino revealed a Sprout Swarm with buyback at the end of Cheon's turn. Ant untapped and played Prodigal Pyromancer, which was promptly hit with Temporal Isolation. Cheon played land #6 and tapped out for Corpulent Corpse. Ant Sprout Swarmed twice at the end of the turn, bringing his board up to seven 1/1 tokens, Stingscourger, and the Isolated Pyromancer.
 

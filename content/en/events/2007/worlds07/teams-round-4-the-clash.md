@@ -94,7 +94,7 @@ render_recovery:
 ---
 While the Swiss continued to run away with first place, this round saw Japan and the Czech Republic battling out with the handful of other teams hoping to score second place in the standings. One one side, it was Shuu Komuro and Masaya Kitayama of Japan, against Vit Vavra and Thomas Langer for the Czechs.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/tr4_langer_vavra.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Vit Vavra and Thomas Langer fight for the Czech Republic.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/96/e0/96e08019bd7b23ba362557448b2d4415a77046e3533973aed04a87cfa4c43a99.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Vit Vavra and Thomas Langer fight for the Czech Republic.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 In the early game, Japan played it defensive, their early Stonybrook Angler and Mudbutton Torchrunner promoting escalation rather than combat. They spent Broken Ambitions keeping Avian Changeling out of the skies, then further cluttered the board with Hornet Harrasser and Lys Alana Huntmaster.
 
@@ -108,7 +108,7 @@ Japan added Deeptread Merrow, Lowland Oaf, and Skeletal Changeling to their boar
 
 They charged in with Aquitects, Rascal, and Briarhorn. Goblin Harbinger and Mudbutton teamed up on the Rascal and the goblin blew up the Daggerdare on its way out. Vavra played a Kithkin Healer hoping to further whittle down the Japanese offense. Japan swung back with the Harbinger and Oaf, putting the scores to 22–13 in their favor. Kitayama was allowed to drop Glimmerdust Nap on the Aquitects, but Weed Strangle on Briarhorn met Scattering Strobe. Neither clash won and all the cards went to the bottom.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/tr4_kitayama_komuro.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Masaya Kitayama and Shuu Komuro battle for Japan.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/61/f8/61f8a5773d19ae91a2a71965bd7de983342d02a8d20bd67861ab6b3c056a5da9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Masaya Kitayama and Shuu Komuro battle for Japan.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Langer traded in his sleepy Merfolk for a Changeling Hero, but the Stonybrook Angler meant it was only a small upgrade in attacking power, and would provide no life-gain. They traded blows from Deeptread Merrow on one side and Faerie Harbinger on the other, but the Japanese were adding to their board and the Czechs were not, and time was running out.
 

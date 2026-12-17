@@ -464,7 +464,7 @@ Ilja noted how nearly all of the Italian pros started or evolved out of City Cha
 
 “The need in the competitive scene that is not being currently satisfied by our existing OP programs is what I mentioned before. The Pro Tour, for most **Magic** players, is perceived as far and apart, and sometimes impossible to get to. That is not the case; it takes commitment and a competitive environment that allows you to grow. The City Championships will be there to inspire that commitment and provide that environment.”
 
-![](http://www.wizards.com/regionals/images/regionals.gif)With the beta season looming, I asked what would constitute a successful launch.
+![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)With the beta season looming, I asked what would constitute a successful launch.
 
 “The goal of this program is to connect a large number of local **Magic** players to all the rest of the OP offerings at regional, national and eventually international level. Success metrics, apart from the obvious increased participation in DCI sanctioned tournaments, include growth in Regionals and PTQs attendance, as the goal of more and more players will become making their way to the bigger game. Obviously it's going to take time and effort, but a few years from now the City Championships could very well be both our most popular tournament program and the central core of the local **Magic** players community, getting new and old players to play their favorite game, test the metagame, and growing their inspiration to excel. We'll certainly do our best to make it happen.”
 
@@ -518,7 +518,7 @@ Personally I have not been this excited about the launch of an Organized Play pr
 
 ### Five Questions with Osyp Lebedowicz
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/pthon06/fm6_osyp.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Osyp shared his thoughts on the new Limited environment.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/99/0e/990ef3def9858d27d198971ae37f65134d67d28e03481a002a34fd68e5e0a950.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Osyp shared his thoughts on the new Limited environment.</td>&#10;    </tr>&#10;  </tbody></table>
 
 One of the players to emerge from the Neutral Ground Grudge Match was Osyp Lebedowicz. While Osyp is rightfully associated with TOGIT as his base of operations, it was at the weekly Grudge Match qualifiers where he honed his tournament chops. Osyp quickly moved from the Grudge Match ranks to the Pro ranks and has the big trophy from Pro Tour–Venice sitting on his proverbial mantle.
 

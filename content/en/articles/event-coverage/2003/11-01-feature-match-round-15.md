@@ -44,7 +44,7 @@ archive_source:
   sha256: aa8bb45d443dff640c7f7a88061e5352b2fac21f127e2f4165b47be7551669ae
 render_recovery: []
 ---
-![Feature Match: Oiso vs. Walls](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/841.jpg)
+![Feature Match: Oiso vs. Walls](https://i.ormos.uk/64/3c/643cbb0435b8706d5e803448c9318268e65c9cb658ffd10832263905d618eb36.jpg)
 
 Both players need a win here, and a win next round to make Top 8. If Walls pulls it off, it will be his third Top 8 in a major individual event in a row- he did it at U.S. Nationals, then at Worlds.
 
@@ -54,7 +54,7 @@ Oiso played [Metalworker](https://web.archive.org/web/20031101000000/https://gat
 
 Walls- "This format is *so* good!"
 
-![Ooiso Ports](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/843.jpg)
+![Ooiso Ports](https://i.ormos.uk/78/d8/78d8f677f288778bb97716ef6a2c43c0179b69f3ffa3b69269c3b566010411ef.jpg)
 
 With all that mana to work with, Oiso played a Dynamo and a Monolith, then summoned a [Masticore](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore) to kill itself off along with the [Metalworker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker), ensuring that the Oath would not trigger. Walls played a [Chrome Mox](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), but missed his third land drop. On the following turn he played [Isochron Scepter](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) imprinted with [Counterspell](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), but Oiso's two [Rishadan Port](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port)s kept it from being a problem. Eventually Walls found a third land, and played a second Scepter set to [Fire](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)/[Ice](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice). Soon he had it running as an [Icy Manipulator](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator), drawing a card with each activation. The game slowed down drastically, as Oiso couldn't do much with Walls' two Scepters active. At this point, the Scepter started to shoot Oiso for two damage a turn. Eventually, he activated his [Mindslaver](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver), as Walls turned to Mark Rosewater and stared him down.
 
@@ -70,7 +70,7 @@ Oiso 0 - Walls 1
 
 ### Game 2
 
-![Gabe Walls prepares to hitchhike home](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/842.jpg)
+![Gabe Walls prepares to hitchhike home](https://i.ormos.uk/33/4f/334fe74adf3438b746434a9edc8eb58bc7675a1ad2e1ef8f6983b036084fb15f.jpg)
 
 Walls played [Treetop Village](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village), and Oiso had [Grim Monolith](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith). [Tangle Wire](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire) came out a turn later, along with [Metalworker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker). This led to [Voltaic Key](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key) and a Dynamo, but Oiso had no threat to take advantage of Walls being tapped out. Walls used [Cunning Wish](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) to search out [Shattering Pulse](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattering+Pulse), and on the next turn Oiso used [Tinker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) to get [Planar Portal](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Portal). He had enough mana left to activate it, and searched up [Welding Jar](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar), which came right into play. Walls took his turn, and played Isochron's Scepter, putting [Shattering Pulse](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattering+Pulse) under it. Oiso used the Portal to get [Tinker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker), which found [Mindslaver](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver). Once it was activated, Walls conceded.
 

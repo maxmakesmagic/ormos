@@ -173,7 +173,7 @@ render_recovery:
   - Overrun
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a967.jpg"><br><i>かなりお気に入りですよ。Berkowitz君」と浅原晃</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cf/aa/cfaaaf8a83e8831070ae24b01da57c40f0fcb5a26ede9b9e94cd25ac596a14cf.jpg"><br><i>かなりお気に入りですよ。Berkowitz君」と浅原晃</i></td></tr></tbody></table>
 
 浅原、なぜか爪楊枝をくわえつつ、フィーチャーテーブルへ。ふと見ると、別のフィーチャーテーブルの黒田も爪楊枝を。
 

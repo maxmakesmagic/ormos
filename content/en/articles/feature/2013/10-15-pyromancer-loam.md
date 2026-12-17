@@ -70,7 +70,7 @@ render_recovery:
 ---
 I like [Life from the Loam](https://web.archive.org/web/20131015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) decks, and I like [Delver of Secrets](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delver%2Bof%2BSecrets) decks, and this is the first time I've seen them combined. [Young Pyromancer](https://web.archive.org/web/20131015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) even enters the fray, making this a pretty cool synergy deck, all told. 
 
-![Life from the Loam](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)
+![Life from the Loam](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)
 
 There are two major parts to the deck, and they both have plenty of pieces that overlap. The first is the [Delver of Secrets](https://web.archive.org/web/20131015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets)/[Young Pyromancer](https://web.archive.org/web/20131015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) contingent, where the deck plays a ton of spells to take advantage of the power of the two Humans. Most of the spells are cheap, draw a card, have flashback, or possess all of the above qualities. That makes it all the more likely that you will find one to flip [Delver of Secrets](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delver%2Bof%2BSecrets) and get to play enough to make a sufficient amount of Pyromancer tokens. 
 

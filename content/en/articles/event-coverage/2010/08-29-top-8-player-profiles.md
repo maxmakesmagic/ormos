@@ -44,7 +44,7 @@ archive_source:
   sha256: d90b28682516617821439d3eaeecc8dee279d27df69d0db03c4273b33138881e
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/top8_rikola.jpg)
+![](https://i.ormos.uk/e8/13/e8131b13509c31e6c04133c0a8b10a3b9245049af605179400afd07aa5aa533d.jpg)
 
 *Markku Rikola*
 
@@ -70,7 +70,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/top8_jonsson.jpg"></div>&#10;&#10;			<div><i>Anton Jonsson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/79/43/794357ada7762029f87229bc5e89379e84d20c985a133055a04a5bfe30830db7.jpg"></div>&#10;&#10;			<div><i>Anton Jonsson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Anton Jonsson
 
@@ -94,7 +94,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/top8_herzog.jpg"></div>&#10;&#10;			<div><i>Nicolai Herzog</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/45/09/450901ecb5bb42d1df471b816748e64f5137361cdc6aa72b23609d4c7a5faaf6.jpg"></div>&#10;&#10;			<div><i>Nicolai Herzog</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Nicolai Herzog
 
@@ -118,7 +118,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/top8_black.jpg"></div>&#10;&#10;			<div><i>Sam Black</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/79/48/794809b48b544cdb5fb508155a714802bff4ed91cf4d6898cc98d4798da751d3.jpg"></div>&#10;&#10;			<div><i>Sam Black</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Sam Black
 
@@ -142,7 +142,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/top8_abe.jpg"></div>&#10;&#10;			<div><i>Allison Abe</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/4b/88/4b88dad65e2bb1298c71070e31ef112a4b65a8dc93e86bb679fc623e5b1c74e2.jpg"></div>&#10;&#10;			<div><i>Allison Abe</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Allison Abe
 
@@ -166,7 +166,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/top8_lybaert.jpg"></div>&#10;&#10;			<div><i>Marijn Lybaert</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/d0/5f/d05fc9a5f842e1a9f979e36fd3aec36a93bbbad38c20cbedbecf4425d31a26d7.jpg"></div>&#10;&#10;			<div><i>Marijn Lybaert</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Marijn Lybaert
 
@@ -190,7 +190,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/top8_hggkvist.jpg"></div>&#10;&#10;			<div><i>Sami Häggkvist</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/db/ae/dbaedfec12aef715429bce8d1170342b674f0e2e12d755f119d0f37465ff6c44.jpg"></div>&#10;&#10;			<div><i>Sami Häggkvist</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Sami Häggkvist
 
@@ -213,7 +213,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/top8_berg.jpg"></div>&#10;&#10;			<div><i>Kenny Öberg</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/d5/9b/d59b95a652f50865ad22a54cb8b137a14275119adbbfc9439dfb105d6a1b739c.jpg"></div>&#10;&#10;			<div><i>Kenny Öberg</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Kenny Öberg
 

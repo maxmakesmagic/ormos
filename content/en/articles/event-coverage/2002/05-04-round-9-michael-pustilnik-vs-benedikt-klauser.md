@@ -59,7 +59,7 @@ Today the Austrian is looking for revenge.
 
 Things didn't start of on a joyful tone as Klauser was forced to take two mulligans before finally keeping a one land hand. Despite the bad start from the European Pustilnik could only cast a creature on his fourth turn.
 
-![Violent Eruption](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Violent+Eruption)
+![Violent Eruption](https://i.ormos.uk/63/7c/637c398447f85d22a94efeffa3c0f2d738fdb5f71d2e2a9202cc23fbac442432.jpg)
 
 By then Klauser had already found two more lands and played a [Wild Mongrel](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) with a [Violent Eruption](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Violent+Eruption) in hand. Sensing the danger Mikey took it away with [Faceless Butcher](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faceless+Butcher).
 

@@ -172,7 +172,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r8_Nakano.JPG)
+![](https://i.ormos.uk/d0/f7/d0f79c41a04bfe0a9376d0d326d6ffc18ccc97f61f99a8a191be3539e44f7a41.jpg)
 
 ダイスロールで志岐先攻。しばしの後「やります」と宣言した志岐に対し、「後手…」とつぶやいた後マリガンを宣言した中野。
 
@@ -193,7 +193,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r8_Shiki.JPG)志岐先攻に代わる第2ゲーム。苦笑い交じりの「やりますっ」は何を意味するのか。中野は静かにキープ。
+![](https://i.ormos.uk/e1/2d/e12db4ad136f540f511a3e05e9efb24a073efba38b54b8a08b0b13ff0ff44f0f.jpg)志岐先攻に代わる第2ゲーム。苦笑い交じりの「やりますっ」は何を意味するのか。中野は静かにキープ。
 
 《教議会の座席/Seat of the Synod》から《電結の働き手/Arcbound Worker》の志岐、《大焼炉/Great Furnace》からの《電結の働き手/Arcbound Worker》の中野。第1ターンは五分。
 

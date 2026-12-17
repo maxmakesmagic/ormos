@@ -746,7 +746,7 @@ Little plays by our friends, especially where they diverge from what we would ch
 
 ### 9\. Jonathan Finkel (Napster) vs. Chris Benafel (Ponza Rotta Red)
 
-![](https://www.wizards.com/sideboard/USNAT00/images/USFFinkelProfile.JPG)
+![](https://i.ormos.uk/48/09/4809e9acf2b93888e383389fbc15db6bc55311af89acb15f2a0160c0696276ad.jpg)
 
 You could make an argument for their U.S. Nationals Finals match, which had more on the line and certainly involved more yelling and cheering (including that famous Buehler/Hacker moment "Why is he cycling that Rapid Decay!?!") and Benafel's plea "You could at least make it look close...", but for my money, it was their clash in the Swiss rounds that the more fun to watch.
 
@@ -761,7 +761,7 @@ Jon opened up with...
 > Persecute,  
 > Skittering Horror!
 
-![](https://www.wizards.com/sideboard/USNAT00/images/USFBenafelProfile.JPG)
+![](https://i.ormos.uk/2f/54/2f542ba7db2386d5fa9b3198ce6d3ddb34c2b798de37ca185e3f84dce2f4495b.jpg)
 
 ... And his second turn play was Rishadan Port!
 
@@ -845,7 +845,7 @@ I guess they're a problem unless the opponent opens with...
 
 McArthur played a Japanese Soul Warden to match his English one and passed the turn.
 
-![](https://www.wizards.com/sideboard/images/pttok01/652.jpg)
+![](https://i.ormos.uk/08/df/08dfc7e03db9dee63f8b34baa1a51ed31ccffbec5b46bffbd9955fa976ed4d5c.jpg)
 
 A turn later, and firmly in control of the game behind Grim Monolith/Voltaic Key, Zvi poked the Japanese Soul Warden with his Masticore. McArthur moved the English one into his graveyard, when Zvi corrected him.
 
@@ -859,7 +859,7 @@ The rest, as they say, is another Worlds win for Team U.S.A.
 
 ### 5\. Brian Kibler (Burned Alive) vs. Jon Finkel (Counterpost)
 
-![](https://www.wizards.com/sideboard/images/pttok01/929.jpg)
+![](https://i.ormos.uk/80/b5/80b5dfe15412940204c5fcca9df30bcda6304931479fb3cc71d38d7fc247cfb5.jpg)
 
 If you are one Jonathan **Magic**, basically no one can defeat you on a consistent basis. To this day, after a year of Kai Budde dominance on the Pro Tour, you still have the best win percentage of anyone to play serious **Magic**. Unless your opponent is heavily armored there is nothing that can stop your blistering offense... but oddly enough, the proper set of armor for Protection from Jonathan **Magic** appears to be a pair of Tevas and a tie-dyed shirt.
 
@@ -879,7 +879,7 @@ Losing to Kibler has over the years become common practice for Jonathan, but thi
 
 ### 4\. Steve OMS (Monoblack) vs. Mike Long (B-g)
 
-![](https://www.wizards.com/sideboard/images/PTCHI00/967.jpg)
+![](https://i.ormos.uk/2f/54/2f54e1f75bcffdef3d34ff103246528af9dae3466b43fd21652daec6aa67329e.jpg)
 
 Even if you didn't know that Steve OMS is a popular guy on the Pro Tour, you would probably be able to infer that for yourself if you watched the Top 8 draft of 1999 PT-LA. *Urza's Saga* was a Limited set "blacker than *Torment*" according to some, but Steve OMS's monoblack deck was protected by what has been understated as "friendly drafting". With Deadguy friends Worth Wollpert and Jon Finkel dedicating themselves to g-r and u-w, Steve had free reign to pick up nothing but Befouls and Corrupts. History tells us that Steve and his perfect black deck prevailed over Jon Finkel in the finals, but along the way, his most impressive match was against Mike Long.
 
@@ -895,7 +895,7 @@ Mike played a forest, and threatened with a Pouncing Jaguar. The Jaguar, a 2/2 f
 
 Just as Mike played that Jaguar, I remember the thought passing through my head I wonder if Steve plays Dark Ritual...
 
-![](https://www.wizards.com/sideboard/WORLDS2000/images/257.jpg)
+![](https://i.ormos.uk/c3/46/c346f431ceba8c82c89ad9f865f0ae7c5d2f9e430470e9712fe5ecbd739e0d9b.jpg)
 
 My question was answered on OMS's second turn, as he played Dark Ritual, and cast the 4 mana Befoul on Mike's only land. Not only was his forest gone, but Mike would not be able to pay echo on the Pouncing Jaguar... he was down to no permanents! A couple of turns later, Mike had a forest once again, and played Acridian, another undercosted echo creature - a 2/4 for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif). Once again, Steve had the Befoul for Mike's only green source!
 
@@ -907,7 +907,7 @@ Then again, it's pretty rare to see a draft deck nearly as good as Mr. OMS's.
 
 ### 3\. Bob Maher, Jr. (Maher Oath) vs. Brian Davis (Free Spell Necro)
 
-![](https://www.wizards.com/sideboard/images/Worlds2001/801.jpg)
+![](https://i.ormos.uk/4a/2d/4a2d0dae9e3fef500ed9bc1d5e167e6bc34f6d109d83b6c2b1f8762c3d57c21e.jpg)
 
 In the days before the discovery of Trix, PT-Chicago's Extended Top 8 was made up of eight great, eight different, decks. On one side of the finals, an unknown teenager from Memphis, TN had beaten Britain's "deck of the tournament", the Skull Catapult, and followed up by taking down France's five-color green. On the other side of the finals table, a hometown favorite had piloted a deck that would eventually be named for him past the previous year's Chicago champion in a pseudo-mirror match, and kept strong against Christian Luhrs's aggressive Sliver deck.
 
@@ -953,7 +953,7 @@ But something happened. Despite Davis's perfect opening, despite his opponent's 
 > Drain Life? *Force of Will*.  
 > Drain Life? *Disrupt*!
 
-![](https://www.wizards.com/sideboard/images/Worlds2001/699.jpg)
+![](https://i.ormos.uk/fd/8b/fd8b6d13c20d35801bc2640045d39260a1ecc5bf71481001b52a63214637eed5.jpg)
 
 Maher's miracle comeback was complete when Davis, now at one life due to a fickle Necropotence, sent his last Corrupt at the eventual champion... unsuccessfully.
 
@@ -967,13 +967,13 @@ Yep, he got the girl, too.
 
 Though it may seem anticlimactic in the face of the previous two matches, both the final battle and this gem from Round Seven of GP-Seattle stick in my mind as some of the most brilliant, eccentric, and eye-opening **Magic** matches I've ever witnessed.
 
-![](https://www.wizards.com/sideboard/images/MASTERSBAR01/541.jpg)
+![](https://i.ormos.uk/71/ed/71ed30c7c0eec05f10d5c97762ec9259ff9e77fe72cdee3fa7c50baaf8725bd6.jpg)
 
 Elarar, who would eventually make Top 8 in this Grand Prix, brought Seth Burn's Chicago deck, Pooh Burn, to Seattle, while Hacker played a "free spell" Necropotence deck similar to the one played by Brian Davis in our previous battle. Game 1 saw Hacker almost recklessly spend his hand on Elarar's creatures, and then Consult for a Dark Ritual with only 2 land and 3 cards in hand. Rather than playing The Skull, California's innovator of beatdown put into play a hand-depleting Masticore! Banking on the theory that Elarar's small creatures and burn would not be able to hang with the 4/4 regenerating monster, despite the fact that it would prevent any future development on the part of Hacker (locking him firmly under his own 'Core), his gambit was rewarded by a win that only Seth himself (later a fan of throwing away all possible resources to win close games with Blue Skies) could appreciate.
 
 Jay came back for Game 2, taking the win with the rather humdrum Sligh draw of Ball Lightning and burn.
 
-![](https://www.wizards.com/sideboard/GPSD99/images/gpsd12.jpg)
+![](https://i.ormos.uk/31/0a/310aae4f4e197fd74ca09139a0faedd6b1582f3329c90871ff9c83c7f56fbccb.jpg)
 
 It was Game Three that showed off Hacker's magic. In a move that would have infuriated Erik Lauer, Hacker sided out half his Necropotences against the burn deck. Jay had shown him something in game one... so Hacker meant once again to win with the Masticore plan. Using his acceleration and manipulation to get a quick 'Core once again in play, Hacker wiped up Jay's board and had him on a clock. Hacker had figured out that Elarar didn't know that he could Incinerate the Masticore to death - the then-young Classic rules seemed to imply that Hacker could respond with a successful regeneration - so it was not likely that Elarar would even try to burn away the Masticore unless he had no other possible play; at that point, under next-to-no board pressure, the San Diego native would almost certainly have 2 mana open. Under Hacker's clock, Elarar drew a sideboard bomb - Spellshock - but unfortunately ended up locking himself under it, unable to Fireblast out his opponent without first killing himself!
 

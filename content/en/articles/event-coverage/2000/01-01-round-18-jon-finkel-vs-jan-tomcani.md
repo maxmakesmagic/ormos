@@ -44,7 +44,7 @@ archive_source:
   sha256: 69f412a69a77e98f000a6c1553facbf621af1982489cafd2d414878239b48cba
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/665.jpg)*Jon Finkel vs. Jan Tomcani*
+![](https://i.ormos.uk/f9/d9/f9d9f14ae91e502b82d657008f93386bcd93874ec2d0693b2dc64acf3c968e10.jpg)*Jon Finkel vs. Jan Tomcani*
 
 Remember Finkel? Well, he's back. This time, he's just one match away from the Top 8 at Worlds. The last job for The Dreamcrusher before waltzing into Sunday was to dispatch Slovak Surprise Jan Tomcani. The completely unsung wunderkind finished ninth and just out of the spotlight at Barcelona this year. He's gotten plenty of limelight this weekend, having 6-0'd Day 1 with Fires.
 
@@ -54,7 +54,7 @@ The pain kept on coming. Viashino Sandstalker was countered, but Pup came in jus
 
 Without a Masticore in his next two draw phases, Finkel checked the prices on farms, and bought one.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/664.jpg)*Jon Finkel*
+![](https://i.ormos.uk/51/bc/51bc9f9d102423eab3181828dc6ad312a07dd23a3bd6bcc62f1dad05a6386da4.jpg)*Jon Finkel*
 
 Finkel mulliganed in game two, and his ordinarily dispassionate expression darkened significantly. He kept his six-card hand, but was clearly unhappy with it. He played out island, City of Traitors, and Powder Keg. Tomcani already had Pup and Scroll on board.
 
@@ -62,7 +62,7 @@ Tomcani took liberties, playing out Rishadan Port to lock down Finkel's lone isl
 
 Tomcani continued to grab the gusto, with a Pillage on the island. Finkel Misdirected to the Port, pitching Boomerang. Tomcani dropped elbows with Pyroblast. Finkel retorted with Force of Will, pitching Thieving Magpie. It was still a knife in Finkel's ribs, as he had only two cards left.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/666.jpg)*Jan Tomcani*
+![](https://i.ormos.uk/5b/c8/5bc8818e1e6a7650a4810e31d4935675ad0db751bea16037da64b955205552e1.jpg)*Jan Tomcani*
 
 One of them was the Ophidian he brought down. Tomcani Raged like it weren't no thing. Finkel checked his life total and popped the Keg. Tomcani came over the top with Viashino Sandstalker.
 

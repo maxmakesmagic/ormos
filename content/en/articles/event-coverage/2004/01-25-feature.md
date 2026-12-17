@@ -44,7 +44,7 @@ archive_source:
   sha256: a68d4e4c6ca1d90224b0d651054c4b2e08f24e3e95c9923b63ca929eb130cb9c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoka04/r11fm2ja1.jpg)
+![](https://i.ormos.uk/8e/aa/8eaa28ed34dba5c30501751f77bf8aa8d923dd361cc12fc6949a11f7c29ca584.jpg)
 
 Without a doubt, the most impressive tech to come out of Grand Prix Okayama is Masami Ibamoto's Loop Junktion life combo deck. It can go off multiple ways, has lots of consistency due to its impressive tutoring capability, and has plenty of "silver bullet" cards to shut down whatever strategy is across the table. What's really impressive about the design is that you can tell a lot of effort went into it, as some otherwise obscure cards are in the deck to deal with specific situations that were either theorized or came up in testing. All that work definitely paid off, as four players ran it yesterday and three of them played today, with Akira Asahara running it in the Top 8. As the Quarterfinals were being played, I sat down and talked to Ibamoto to learn a little more about the deck of the tournament.
 
@@ -62,7 +62,7 @@ Without a doubt, the most impressive tech to come out of Grand Prix Okayama is M
 
 **Ibamoto:** I was tweaking the deck right up to the last minute, because as you said, it was difficult to think of which cards to put in. I was pretty confident about my chances against creature decks, basically you've got that locked down. [Psychatog](https://web.archive.org/web/20040125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) is a little rough, and Goblins can be fast and get the drop on you. The deck has the old [Vampiric Tutor](https://web.archive.org/web/20040125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) philosophy of four tutors and one of each card, but it was difficult to think of which ones to use. Analysis of the metagame was so essential. You have to think, "What decks will be out there?" and then, "What card breaks those decks in the most effective manner?" It was very difficult to come up with that.
 
-![Test of Endurance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Test+of+Endurance)
+![Test of Endurance](https://i.ormos.uk/e5/ce/e5ce0ed8c7eb87fd88fd3461e489e1d03162ba44640015fb63f3124398d6b221.jpg)
 
 **Sideboard:** Now that you've gone through the tournament, what changes would you make to the deck if you could do it over again?
 

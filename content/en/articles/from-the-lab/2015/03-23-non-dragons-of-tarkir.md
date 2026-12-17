@@ -89,7 +89,7 @@ I wanted a way to win without waiting for the following turn, so I included a se
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rite+of+Flame)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Flame)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spiraling+Embers)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiraling+Embers)
+[![](https://i.ormos.uk/db/79/db79d11cf5f977032a5177fcac4ce2da76086eeec9117e080eedab080549bd5e.jpg)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiraling+Embers)
 
 Of course, you can't do any of this without putting [Enter the Infinite](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enter+the+Infinite) into your graveyard. [Entomb](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb) is by far the best card for the job, so I'll be throwing in the full four copies. Blue also has a few tools that this deck can take advantage of. I decided to use both [Thirst for Knowledge](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) and [Fact or Fiction](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction). Although not as reliable as [Entomb](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb), they are more versatile, and can be used to help get other cards you need into your hand.
 
@@ -163,7 +163,7 @@ The first thing I thought of when I read Anafenza was the persist mechanic. When
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anafenza%2C+Kin-Tree+Spirit)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+Kin-Tree+Spirit)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 
 If this all sounds eerily familiar, it's probably because sacrificing [Kitchen Finks](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) was until recently the centerpiece of one of the most powerful decks in Modern. [Melira, Sylvok Outcast](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast) allows the Finks to return to the battlefield free of -1/-1 counters, allowing [Viscera Seer](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Seer) to sacrifice the creature over and over again.
 

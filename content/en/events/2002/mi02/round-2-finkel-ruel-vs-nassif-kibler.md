@@ -90,7 +90,7 @@ Kibler kept a forestless hand and ripped Contested Cliffs and then a pair of for
 
 Hystrodon kept Kibler from maximum bashing for a turn, because the solution lay with Nassif's Pacifism. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/979.jpg">&#10;            <img src="https://i.ormos.uk/42/41/4241981deac1c27e265ab0b2e9c6b7a3bb0703b705137161cd5d6f288a20fdfc.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/12/50/1250a6f744c10bcad414b379b3689b97807b1088686f70a4d37953aa8df37882.jpg">&#10;            <img src="https://i.ormos.uk/42/41/4241981deac1c27e265ab0b2e9c6b7a3bb0703b705137161cd5d6f288a20fdfc.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Nassif's Severed Legion was joined by Gustcloak Harrier, and it looked like they might run away with it. Ruel came down with a massive Righteous Cause. The opposition's spirited beatdown was slashed. Kibler found Wirewood Savage, but had no beasts to kickstart his deck.
 

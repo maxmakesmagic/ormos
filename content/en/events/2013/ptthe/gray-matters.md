@@ -195,7 +195,7 @@ I'm anxious to find out what the pros do in Dublin, and I hope you will join me 
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Marshall Sutcliffe](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_marshallsutcliffe.jpg)**Marshall Sutcliffe**  
+![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg)**Marshall Sutcliffe**  
 [@Marshall\_LR](https://twitter.com/marshall_lr)  
 [Email Marshall](https://web.archive.org/web/20131009000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Marshall%20Sutcliffeamp;amp;headline=%5BGray%20Matters%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131009000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Marshall%20Sutcliffe)  
 [Limited Information Archive](https://web.archive.org/web/20131009000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=Limited%20Informationamp;description=Limited%20Information)

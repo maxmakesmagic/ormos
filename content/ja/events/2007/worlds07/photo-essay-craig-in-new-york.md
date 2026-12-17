@@ -93,7 +93,7 @@ render_recovery:
   - Thoughtseize
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds07/Welcome.jpg) 
+![](https://i.ormos.uk/cd/6a/cd6ad7cd90d4df0e0405f79a41227108eb1776e2491698d897f9d0f4c4d436db.jpg) 
 
   
   
@@ -102,35 +102,35 @@ render_recovery:
 
 開催地はワシンントン・スクエアパーク。
 
-![](http://www.wizards.com/sideboard/images/worlds07/Shuffle.jpg) 
+![](https://i.ormos.uk/14/96/1496090fca62174f56692baec157d3166a921860d4b40319680c51ccac3ca347.jpg) 
 
   
   
 
 寒空の下、巨大カードをまずはシャッフル。
 
-![](http://www.wizards.com/sideboard/images/worlds07/bigmagic.jpg) 
+![](https://i.ormos.uk/13/3d/133dd5608be08e57d7a32c0448f73462528ac8aeaf7bd1675661bd9e9e6dda40.jpg) 
 
   
   
 
 PT横浜では《怒りの天使アクローマ/Akroma, Angel of Wrath》対《憤怒の天使アクローマ/Akroma, Angel of Fury》というカラーシフトなデッキでのエキシビジョンマッチだったわけだが、今回のテーマはエルフ対ゴブリン。
 
-![](http://www.wizards.com/sideboard/images/worlds07/Jarvits.jpg) 
+![](https://i.ormos.uk/9d/18/9d1854f4a0fdf91fd6a6deb24e2817a0c50d3e7943b6adae1ae5c8d9c37d303d.jpg) 
 
   
   
 
 世界選手権をホストしたのはマンハッタン島のど真ん中にあるジェイコブ・ジャービッツ・コンベンションセンター。おなじみの《セラの天使/Serra Angel》が来場者を出迎える。
 
-![](http://www.wizards.com/sideboard/images/worlds07/Platinum.jpg) 
+![](https://i.ormos.uk/db/c1/dbc126daf563996c8464497fabc69c7bad3bc6532c1db710ddc80d2b4e7b5980.jpg) 
 
   
   
 
 場内を少し進むと、そこには《白金の天使/Platinum Angel》の像
 
-![](http://www.wizards.com/sideboard/images/worlds07/match.jpg) 
+![](https://i.ormos.uk/36/63/366356727c611b29c6fc396e94433e11433b365989a6e51dff4380d85d3ba8a4.jpg) 
 
   
   
@@ -139,7 +139,7 @@ PT横浜では《怒りの天使アクローマ/Akroma, Angel of Wrath》対《�
 
 300名を越える参加者が世界中から駆けつけ、四日間にわたる激闘が繰り広げられる。
 
-![](http://www.wizards.com/sideboard/images/worlds07/HOF.jpg) 
+![](https://i.ormos.uk/2a/9e/2a9e2a49b4af4eee208ea45c965fd06c5d209a1282bf70835ff589e1c88f8a56.jpg) 
 
   
   
@@ -148,7 +148,7 @@ PT横浜では《怒りの天使アクローマ/Akroma, Angel of Wrath》対《�
 
 左から、藤田 剛史(日本／大阪)、Nicolai Herzog(ノルウェー)、Kai Budde(ドイツ)、Zvi Mowshowitz(アメリカ)、Randy Buehler(アメリカ)
 
-![](http://www.wizards.com/sideboard/images/worlds07/fujita.jpg) 
+![](https://i.ormos.uk/f6/fe/f6fe40e3e039e5ae08f136b523f1e77f17ec19f6751ba5f8abfce17dce3c9f45.jpg) 
 
   
   
@@ -166,7 +166,7 @@ PT横浜では《怒りの天使アクローマ/Akroma, Angel of Wrath》対《�
 
 左から、北山 雅也(神奈川)、小室 修(東京)、中田 直樹(愛知)、秋山 貴志(千葉)
 
-![](http://www.wizards.com/sideboard/images/worlds07/Swiss.jpg) 
+![](https://i.ormos.uk/a0/56/a0562124934361cf5907e012d167867f4d1959c2cb3670e333ad1cbd694abcac.jpg) 
 
   
   
@@ -175,7 +175,7 @@ PT横浜では《怒りの天使アクローマ/Akroma, Angel of Wrath》対《�
 
 **秋山 貴志**　「とにかく、スイスが強すぎました。もう、スイスという国が怖いです。結局僕らは練習が足りなくて、彼らは練習を積んできた、その差でしたね」
 
-![](http://www.wizards.com/sideboard/images/worlds07/Alex.jpg) 
+![](https://i.ormos.uk/37/c9/37c96173f7dd21b41b5287a3d5d5208be98f0873fcbd734e05b59b91657cee2c.jpg) 
 
   
   
@@ -184,7 +184,7 @@ PT横浜では《怒りの天使アクローマ/Akroma, Angel of Wrath》対《�
 
 日本で行われるグランプリやプロツアーでも人気マジック・アーティストのサイン会が必ず併催されるので、みなさんお見逃しなく！
 
-![](http://www.wizards.com/sideboard/images/worlds07/FF7.jpg) 
+![](https://i.ormos.uk/7c/a9/7ca9d1c361a2433bde952396dfb68ae368a3619799e4b50d7201ed18a168ade3.jpg) 
 
   
   
@@ -195,7 +195,7 @@ PT横浜では《怒りの天使アクローマ/Akroma, Angel of Wrath》対《�
 
 ちなみに、クレッグはコスプレ写真の撮影のお仕事もよろこんでお引き受けするとのこと。興味のある方は日本でプロツアーが開かれる機会に彼に連絡を。
 
-![](http://www.wizards.com/sideboard/images/worlds07/Car.jpg) 
+![](https://i.ormos.uk/24/c3/24c3b1afe71685759dd58b7daf640dadbc6dd2557a1f41251781d14f8dff85bb.jpg) 
 
   
   
@@ -208,7 +208,7 @@ Win a Car !
 
 ちなみに、車をもらっても持ち帰れないor免許が無いという方のために、車or現金20000ドルというオプションもご用意。
 
-![](http://www.wizards.com/sideboard/images/worlds07/pandr.jpg) 
+![](https://i.ormos.uk/1b/bf/1bbfce9e451d8ee8e895581529a5848e8caf4d55c09b16e9190154dcdc248f73.jpg) 
 
   
   

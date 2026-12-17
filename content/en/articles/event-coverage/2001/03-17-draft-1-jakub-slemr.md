@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/906.jpg)*Jakub Slemr*
+![](https://i.ormos.uk/22/e8/22e86c3ae7aa18762034db12cd6066539d3e60e8d47dc80d398915a1c33afefe.jpg)*Jakub Slemr*
 
 Jakub has had lots of success at the Pro Tour in the past, but this is first chance to shine at a Premier Event in his own country. He did well enough on the first day to make it into the Draft day in the second pod. He was drafting between Ryan Fuller and Kristian Kockott, a lesser-known German player, who would be passing to him for the first set of boosters.
 

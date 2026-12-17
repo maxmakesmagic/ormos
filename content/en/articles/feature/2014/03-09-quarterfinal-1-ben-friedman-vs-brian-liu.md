@@ -75,7 +75,7 @@ As the players shuffled up, the competitors commiserated about the incredible am
 
 "Yeah, I don't know why people keep insisting on two of that. That card is uncastable!" Friedman explained.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/qf_friedman.jpg)  
+![](https://i.ormos.uk/5c/c0/5cc085e34a41276dc2d0da5e8940c89321462b5e06336e6848f76dcabd380351.jpg)  
 *Ben Friedman was thrilled to find himself in his third Grand Prix Top 8.* 
 
 Once Friedman kept his six, he led things off with [Noble Hierarch](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch). Liu fetched and shocked himself with [Stomping Ground](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground) to play a [Noble Hierarch](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) of his own. Friedman's turn two was not particularly impressive, missing a land drop and dropping another Hierarch. Liu's was better, dropping [Wall of Roots](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) as well as [Birds of Paradise](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) in addition to [Misty Rainforest](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest).
@@ -86,7 +86,7 @@ Friedman used his turn three to play [Spellskite](https://web.archive.org/web/20
 
 Friedman didn't have a reply.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/qf_liu.jpg)  
+![](https://i.ormos.uk/da/f2/daf2121b57b80f766f46815cb8f685cd19500b396d8dc06f3cfc9eb9c752598b.jpg)  
 *Facing Melira Pod for the first time in the tournament, Brian Liu seemed prepared.* 
 
 To start the second game, Friedman cast [Thoughtseize](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) on turn two and took [Linvala, Keeper of Silence](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linvala%2C+Keeper+of+Silence) from Liu's grip.

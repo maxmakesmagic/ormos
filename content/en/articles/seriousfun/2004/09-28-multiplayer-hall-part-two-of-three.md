@@ -110,7 +110,7 @@ I've talked about most of these cards by now – and what I haven't discussed, o
 
 Here are "ten plus" common & uncommon staples for black mages, based on primary strategy:
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_aa143_picmain_en.jpg)
+![](https://i.ormos.uk/2d/f9/2df9c907160da73055b738b02e868b1e8c92ca0c3ad1a6d40a51a4b8418c3743.jpg)
 
 **Utility - Spot Removal**: [Terror](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) is the baseline. [Seal of Doom](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Doom) can be several times more effective in most situations – you can't even measure how many [Terror](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror)s it actually saves you from having to cast. [Bone Shredder](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Shredder) attaches removal to a creature, an increasingly common tactic for black. [Befoul](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul) is likely to stay strong as Wizards continues to enhance lands and multi-colored strategies.
 
@@ -143,7 +143,7 @@ This site hasn't touched much on either card yet, so a few notes on each:
 
 Blue's "staples" include some of the best cards in the game:
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_aa143_pic1_en.jpg)
+![](https://i.ormos.uk/3d/1a/3d1add2818002a6c0ad735450eaf292e55f0a6717fe77251b2334eb7a08b9d8d.jpg)
 
 **Utility – Countering**: I find variants like [Exclude](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude) and [Dismiss](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismiss) more useful than the original [Counterspell](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), since they replace themselves and give you a greater shot at keeping up with the board. In a recursion-heavy environment, [Syncopate](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) and now [Hinder](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hinder) are worth a look.
 
@@ -188,7 +188,7 @@ But then, you think about stuff like this:
 
 Here are staple cards to consider for green:
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_aa143_pic2_en.jpg)
+![](https://i.ormos.uk/76/31/7631c6eedf97380e3206aad0465b90bde419c90eda4a1954cf694d1d727bea88.jpg)
 
 **Utility – Permanent Removal**: Most people have come to accept [Naturalize](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) as being in the "right" color (as opposed to [Disenchant](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant)), and in mono-green decks there's no reason not to substitute [Wear Away](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+Away). [Desert Twister](https://web.archive.org/web/20040928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert+Twister) at 4GG sounds slow, but it does hit *any* type of permanent. And let's not forget how good Splinter still can be, with *Mirrodin* block cards still running around.
 

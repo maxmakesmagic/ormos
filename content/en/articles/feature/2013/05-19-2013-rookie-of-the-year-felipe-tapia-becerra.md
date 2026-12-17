@@ -65,7 +65,7 @@ Felipe Tapia Becerra is the first Latin American Rookie of the Year, joining the
 
 "When I arrived in San Diego, I saw it on the website after Rich Hagon told me," Becerra explained. "I was first in the running and was excited." Becerra was thrilled that his rookie year's 25 Pro Point total catapulted him close to all-time Chilean points leader, and Pro Tour Yokohama 2007 ninth place finisher, José Luis Echeverría Paredes.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/rookieofyear.jpg)  
+![](https://i.ormos.uk/96/ea/96ea02569b1df311840aa514aeb01a40155faaa98d5f9eae7a27a62e5513a3a9.jpg)  
 ***Congratulations to Felipe Tapia Becerra, Rookie of the Year for the 2012-2013 season!*** 
 
  

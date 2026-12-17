@@ -37,7 +37,7 @@ archive_source:
   sha256: 31d876dc4c00db5a53b9431100c5fd548d0e4eef5fddc93e8e499a78b6ffc56e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a789.jpg)
+![](https://i.ormos.uk/20/df/20df0eb6c7d4b416d91cffadb87463315b9bec993196d01280c9b6aa6756668f.jpg)
 
 Illuminati  
  Player A: Gary, Justin  
@@ -66,7 +66,7 @@ Gary, Justin vs. Tenenbaum, Amiel
 
 　ご注目あれ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a787.jpg)
+![](https://i.ormos.uk/3e/60/3e605050a4e790f0971fbe4a5d83dfff7c4340a7ed5ae9e2d05a54c2f86a4638.jpg)
 
 ### Game 1
 
@@ -99,7 +99,7 @@ Gary, Justin vs. Tenenbaum, Amiel
 　Gary は次なるゲームに向け新たに闘志を燃やしシャッフルを始めた。  
  　まだまだ彼のデッキには秘められたテクが満載されているのだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a785.jpg)
+![](https://i.ormos.uk/71/5c/715c32abe6192f134eb4378402e6a92de087e491c199787527517f7bacb6ef39.jpg)
 
 ### Game 2
 

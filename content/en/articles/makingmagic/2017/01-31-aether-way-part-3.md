@@ -154,7 +154,7 @@ Hopefully this means I can stop getting all the "Where's [Ornithopter](https://w
 
 **Shock**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 I know many players were *shocked* to see this card return. Direct damage (aka spells that directly damage creatures and/or players, mostly seen in red) hasn't been all that strong recently, so what gives? The answer to this question relies on understanding a fundamental developmental issue. We want to make exciting, powerful cards. To do that we often have to push in areas we haven't pushed before. The problem is if we keep the status quo on everything else and push in new areas, we're inflating the overall power level of the game.
 

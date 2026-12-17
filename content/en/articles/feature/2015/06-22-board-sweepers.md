@@ -149,7 +149,7 @@ Second, the control (or midrange) deck often does not have enough spot removal t
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)](https://web.archive.org/web/20150622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20150622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20150622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 For these reasons, Game 1s often come down to the "do you have the board sweeper or not?" situation, and board sweepers are at their most powerful. After sideboarding, the dynamic changes. Creature decks know that they must be prepared to beat board sweepers after sideboarding, so they adjust their game plans. They diversify their threats using Planeswalkers, dash creatures, or any other tools they have access to. Sometimes, they might bring in direct answers to the board sweepers such as cards like [Thoughtseize](https://web.archive.org/web/20150622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) or [Negate](https://web.archive.org/web/20150622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate).
 

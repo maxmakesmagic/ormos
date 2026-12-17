@@ -79,7 +79,7 @@ The Prerelease is an excellent opportunity for you to play around with those equ
 
 I know that going into the event I am planning on playing with at least seventeen lands and possibly eighteen in my forty-card sealed deck. While I would almost always play sixteen and occasionally as low as fifteen lands in *Mirrodin*, I don't want to skimp on lands until I know if the set can accommodate my stinginess. In *Mirrodin* you had Talismans and mana Myr to justify the lower mana count. Obviously, if you find there are multiple mana creatures in the new set, you can adjust your mana accordingly.
 
-![Glacial Ray](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Ray)
+![Glacial Ray](https://i.ormos.uk/42/e0/42e008163446a9b3377ae8d6d30d328248f6e85f90a93ee57a9c37da6531ec21.jpg)
 
 Still, I think that you are going to want to have plenty of mana. The dragons are going to be dominating forces, and you will want to get to six mana if you are lucky enough to get one. Splice sounds like a powerful but mana-intensive mechanic, much like the buyback and kicker mechanics that inspired Mark Rosewater to father Spice for *Champions of Kamigawa*.
 

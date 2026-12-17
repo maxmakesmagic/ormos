@@ -103,7 +103,7 @@ render_recovery:
   - Tainted Wood
   occurrences: 96
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a980.jpg)
+![](https://i.ormos.uk/7c/a9/7ca9b6c87e071881418053c7f906719e7747ccec7f7db01687bfb515531c9410.jpg)
 
 The last time I saw Lucio Moratinos he was battling Nicolas Labarre for a spot in Grand Prix Biarritz' final. The Spanish put up a very good fight with his friends egging him on. Despite that, Labarre's cool prevailed over Moratinos' gutsy determination. A few months later, at another Limited Grand Prix, Lucio is ready for another run. He came into the tournament with three byes and for once he didn't need to travel to the event since he lives in Barcelona. 
 

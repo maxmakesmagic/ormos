@@ -168,7 +168,7 @@ The designers have been anxious to see the results of their efforts. No one can 
 
 ### Baron Sengir: The Evolution of a Magic Card
 
-![Baron Sengir](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Baron+Sengir)
+![Baron Sengir](https://i.ormos.uk/f3/2b/f32b852933045928145e18f4241f1b821b8626173f655b41461bb9b04d3ef99a.jpg)
 
   
 

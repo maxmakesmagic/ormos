@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a739.jpg)
+![](https://i.ormos.uk/4b/1b/4b1be37dad88c36cdc7f1b413669feff54b0b1962d6e7b8431e0f6f21bf2731d.jpg)
 
 Jesuale's opening hand spells weren't spectacular for the matchup. He had some lands, a pair of Fire/Ice, and a Flametongue Kavu. Still, he chose to keep his hand. Able to cycle Ice on his opponent's land, or take out a Nightscape Familiar, he was confident in being able to draw into better stuff by the time he needed it for this slow match. Franz opened with a usual assortment of lands, card advantage spells, bounce, and the deck's marquee creature – Psychatog.
 
@@ -86,7 +86,7 @@ Neither player made changes to their decks, though both went through the motions
 
 Jesuale kept a questionable hand of five lands, Repulse, and Urza's Rage. Franz mulliganed but got a reasonable six card hand, and took out Repulse with Duress on his first turn. Much like in game 1, no other spells were cast for several turns, until Franz resolved Fact or Fiction at the end of Jesuale's turn, picking up two lands and an Upheaval over Psychatog and Nightscape Familiar – a difficult choice.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a736.jpg)
+![](https://i.ormos.uk/85/40/8540fab645d65583cd2ca81aa148e995f6ff6be72259671dd79d1f03b3f34493.jpg)
 
 In a refreshing change from the "draw-go" tedium of the control matchup, some permanents actually entered play on both sides of the table over the next two turns. Franz summoned a Nighscape Familiar. Jesuale cast Goblin Legionnaire and tapped out for Flametongue Kavu, but it was Memory Lapsed. Probe with kicker reduced Jesuale's hand to just one card, but left Franz with only two lands untapped. Jesuale attacked for two, but did not try casting Flametongue – which definitely seems like the wrong play here. If Flametongue resolved and Franz regenerated, Jesuale could then use the Legionnaire's ability to kill the Familiar, leaving his 4/2 Flametongue free to attack. If it was countered – well, it would bait a counter out of his opponent's hand. 
 

@@ -82,7 +82,7 @@ This game was the opposite of the first as Zvi dropped a turn 2 Cabal Interrogat
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/mi04/fm2_1.jpg)
+![](https://i.ormos.uk/9f/99/9f990cf3a25f9909972d4e45c0c54efe57857586e08f4c0ae02735db05dcc02c.jpg)
 
 This was easily the best game of the set. Maher started out strong again with an early Rootwalla to put serious pressure on Zvi's starting life of 13. Amazingly enough, the MVP of this game was Aether Rift however, triggering on a Prowling Panguin, then Serpentine Kavu (which Zvi stopped by paying 5 life) when Bob didn't have the mana to cast the creatures in his hand. The Rift continued to put pressure on Zvi, dumping out a stream of fat creatures as Bob had nothing *but* creatures in his hand (and the one card the Rift whiffed on, a Bearscape he didn't have the mana to cast). Zvi struggled to stabilize the board with Spawning Pit+Gravepact, but his life was dwindling fast. Just when it looked like he'd pull it out Bob played out a Natural Emergence and Zvi needed an answer fast as he didn't have the life to survive even one swing with that card out. His deck didn't give him the extra creature he needed to block and sac for Gravepact's effect, and he went down under a storm of angry land. 
 

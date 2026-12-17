@@ -44,7 +44,7 @@ archive_source:
   sha256: 758a22d93be75904476905e454f21450015c9a0221fef0034bde7fe4515058f0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/544.jpg)*Zvi Mowshowitz*
+![](https://i.ormos.uk/8d/69/8d69b33e27d20401a7d093e4b2d3620fa806b1e122ca1908a1fb25eaa7f30edb.jpg)*Zvi Mowshowitz*
 
 This match was billed as The Duel of the Metagame Masters. Zvi Mowshowitz took Pro Tour-Tokyo with "The Solution", a deck designed to punish a field of red. Jay Elarar anticipated the environment of Pro Tour Chicago, and took his Blue Skies deck to the Top 8. For the Masters, Mowshowitz chose to play Domain, a popular choice among the competitors. Elarar decided on green-red, a color combination he shared only with Satoshi Nakamura. However, Elarar forsaw the amount of countermagic that would be played, and chose to run maindeck Kavu Chameleons.
 

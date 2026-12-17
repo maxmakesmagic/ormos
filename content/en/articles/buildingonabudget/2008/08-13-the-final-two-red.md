@@ -207,7 +207,7 @@ And end up with the following starting deck heyah!:
 
  
 
-![Mudhole](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mudhole)
+![Mudhole](https://i.ormos.uk/ae/9b/ae9b979c0140d0db1c755291a69af1db2a56a426f06f35c654bcf16eb43d4c99.jpg)
 
 Immediately I can see that there are a few dead cards here ([Wild Research](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Research) without mana to activate it? [Mudhole](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mudhole) at all?), but random is random, and what color embraces randomness more than red? Still, I'm pretty sure that there are a few candidates here that are not long for the world, so with that in mind, I shuffled up (electronically) for Game 1!
 
@@ -305,7 +305,7 @@ Record: 1-1
 
  
 
-![Shivan Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Dragon)
+![Shivan Dragon](https://i.ormos.uk/79/b4/79b4b2a0e690df9ff151d48ea8237d8c4d9b7d1b119eb4e6f8850d04165d87f6.jpg)
 
 Electricmessiah starts out with [Soul Warden](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden), and by the time I get my first play ([Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Embermage)), he's accelerated into back-to-back [Beacon of Immortality](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Immortality), courtesy of [Mind Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone) and [Orzhov Signet](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Signet). He then drops triple [Hissing Miasma](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hissing+Miasma) and double [Righteous Cause](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Righteous+Cause), and tops it off with a third [Beacon of Immortality](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Immortality) for good measure.
 
@@ -397,7 +397,7 @@ Eightc starts with [Verduran Enchantress](https://web.archive.org/web/2008081300
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Wort, the Raidmother" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wort%2C+the+Raidmother"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Jaws of Stone" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jaws+of+Stone"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Wort, the Raidmother" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wort%2C+the+Raidmother"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Jaws of Stone" src="https://i.ormos.uk/fd/7b/fd7bd718eeb60fd3a10f8986dfad67a3561720c372fc0a6e14cbd8cb22ad6950.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Eightc recovers with [Troll Ascetic](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic), [Eternal Witness](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness), and [Persuasion](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persuasion) on my Wort. I play [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ryusei%2C+the+Falling+Star), and it is put under [Faith's Fetters](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters). Eightc taps out to do this, and I [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaws+of+Stone) my own [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ryusei%252C%2Bthe%2BFalling%2BStar) to take out eightc's board. Unfortunately, the game does not have a happy ending for yours truly, and a [Centaur Glade](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Glade) the following turn pumps out more guys than I can reasonably handle.
 

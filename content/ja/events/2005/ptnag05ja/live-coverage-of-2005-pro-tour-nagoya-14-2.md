@@ -247,7 +247,7 @@ render_recovery:
 ---
 黒田の戦歴は書くと長すぎるので省略。小室は2003年のグランプリ・横浜チャンピオンだが、その後はぱっとせずに一発屋とまで言われたがこのプロツアー・名古屋でようやく遅咲きの花が咲きそうだ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm11_1.jpg">&#10;      <i>黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c8/2c/c82c963e9888e5ebe1fadaf42f9249353c655db842bc6955002b6bb569edcf98.jpg">&#10;      <i>黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 2人の相性的にはグランプリ札幌と横浜で対戦しており、小室の2勝だとか。デッキの方も全体的には黒田のデッキが強いのだが、小室のデッキに入っている《忌まわしい笑い/Hideous Laughter》が効きすぎるためにどうなるかわからない。
 
@@ -309,7 +309,7 @@ render_recovery:
 
 そこで黒田は勿論《鼠の墓荒らし/Nezumi Graverobber》を《冒涜する者、夜目/Nighteyes the Desecrator》にして、自分のターンに《呪われた浪人/Cursed Ronin》がアタック。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm11_2.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/16/b3/16b3ea5e9b4e0000aed1f1d193e0662d0e5739e34705012a1e9ca8d9f4a43e55.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 なんとかしたい小室なのだが、手札を見てみると《汚れ/Befoul》《霊魂の奪取/Rend Spirit》と殺せるのは《欠け月の神/Kami of the Waning Moon》くらいでどうしようもない。《呪われた浪人/Cursed Ronin》用のブロッカーとして《大蛇の卵張り/Orochi Eggwatcher》を出すくらいでターンエンド。
 

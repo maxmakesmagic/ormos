@@ -85,7 +85,7 @@ The lands in *Temur Cube 2.0* that appear exactly twice are fetch lands, shock l
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Vents)](https://web.archive.org/web/20210810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Island)](https://web.archive.org/web/20210810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Island)
+[![](https://i.ormos.uk/0a/a6/0aa6a253ab0b2d8ca23e75baf2809db8e72d46ec70dc665ac8b48701c17687ca.jpg)](https://web.archive.org/web/20210810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Island)
 
 # *Temur Cube* Archetypes
 

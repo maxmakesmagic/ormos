@@ -44,7 +44,7 @@ archive_source:
   sha256: 95a546516a65f724a8618b550d65e46bcab035690fa0dba1d4972a2ca96de2e4
 render_recovery: []
 ---
-![Feature Match: Harvey vs. Ste](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/901.jpg)
+![Feature Match: Harvey vs. Ste](https://i.ormos.uk/d0/7c/d07ccf60acf568dce3a587f8b61bcc9fe2a097e2777d3f309bf3ebc291ba33f8.jpg)
 
 This match featured Eugene Harvey, a previous US National Champion, squaring off against Bill Stead, another longtime pro. Both have a 6-2 record coming into this match. Eugene has brought CMU-TOGIT's version of [Tinker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) to the table, while Bill is playing Angry Hermit with Akromas and [Sliver Queen](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen)s.
 
@@ -54,7 +54,7 @@ Eugene was his usual quiet self.
 
 ### Game 1
 
-![Bill Stead, the Ladies' Choice](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/903.jpg)
+![Bill Stead, the Ladies' Choice](https://i.ormos.uk/16/4b/164b29b5e198c900fb7ac6693b04b2947a2b5a1f193419a19632d5e09cd98e0e.jpg)
 
 Bill's first hand was a nice one except that it included only one land, a [Llanowar Wastes](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Wastes). It also had two Cabal Therapies, a [Hermit Druid](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid), and other goodies, but he had to ship it back. The forbidden peek showed that he had a mana source on top of his deck. Ah well.
 
@@ -78,7 +78,7 @@ Eugene Harvey 1 - Bill Stead 0
 
 ### Game 2
 
-![Eugene Harvey, mastermind](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/902.jpg)
+![Eugene Harvey, mastermind](https://i.ormos.uk/e1/b7/e1b7e27e06dea0cfb4926c7408908f68c2abab0b75587177e77db746de7ea2f8.jpg)
 
 Both players kept their initial seven in this game. Bill led with [Vault of Whispers](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+of+Whispers), then [Vampiric Tutor](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor)ed for [Hermit Druid](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid) on Eugene's end step. [Island](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) followed by [Hermit Druid](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid) hit the play mat, but a [Chain of Vapor](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+of+Vapor) immediately sent the creature home. Eugene then played a second [Island](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and a [Grim Monolith](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith).
 

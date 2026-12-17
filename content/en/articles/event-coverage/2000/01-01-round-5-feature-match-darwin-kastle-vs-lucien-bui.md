@@ -44,7 +44,7 @@ archive_source:
   sha256: 4f53a3db3c3b33430a08f258d8a91fef8913d2889064b3a31dfa1639dab115ed
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/969.jpg)
+![](https://i.ormos.uk/a0/0d/a00d86467bfac384a5891ce9dbfa4c03ca297f752f3c5a8a118b30cc2793b154.jpg)
 
 Again, two veteran Pro Tour players with great track records (especially Darwin Kastle) met in a friendly feature match. As you shall soon see, while Bui is much smaller than Kastle his deck was much stronger. 
 
@@ -64,7 +64,7 @@ Bui 1 - 0 Kastle
 
 Kastle thought long and hard about whether to draw or play first. He finally decided to take the extra card. Bui's first creature, a Nightscape Familiar, was promptly removed by Kastle before it could create, or speed up, any further trouble. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/968.jpg)
+![](https://i.ormos.uk/ba/30/ba30d9065712f9f1cf45f0788ee10b966b0902156351c0f726f6b3b10911b49f.jpg)
 
 The second creature stuck around: a Hooded Kavu. Kastle did have all his three land types this time and he found a Slingshot Goblin to attack as well. His opponent was almost literally on fire and since the ground was semi-blocked he decided to control the air with a Volcano Imp and speed up the clock with Smoldering Tar. 
 

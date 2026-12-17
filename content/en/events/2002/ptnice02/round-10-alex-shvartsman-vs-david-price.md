@@ -142,7 +142,7 @@ render_recovery:
   - Words of Wisdom
   occurrences: 97
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a820.jpg)
+![](https://i.ormos.uk/ec/54/ec54e6dc67cba84c118ece7461c1ce45478366988db73aa217c2f23c0ae4e41c.jpg)
 
 I'm not even going to try to introduce these two. It's virtually impossible to follow the Pro Tour without knowing them. Today they both had a little side story to bring to the table. 
 
@@ -167,7 +167,7 @@ Alex: "It is a free win."
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a760.jpg) Aquamoeba showed up on Alex's second turn and this time Price had both colors. He played turn three Basking Rootwalla. Psionic Gift gave Aquamoeba the power to shoot the Rootwalla away before David could untap.
+![](https://i.ormos.uk/d6/1f/d61fa0c6cc9ae97f6ca2f6c6d3fbba104828d9d3d14d7b99df52da2261564f12.jpg) Aquamoeba showed up on Alex's second turn and this time Price had both colors. He played turn three Basking Rootwalla. Psionic Gift gave Aquamoeba the power to shoot the Rootwalla away before David could untap.
 
 David Price dropped his bomb on the turn four: Llawan. If it would resolve Alex would be unable to play blue creatures. But Shvartsman was ready: He had Circular Logic for it.
 

@@ -162,13 +162,13 @@ The answer is ten, only nine of which, by the way, are Leylines:
 
 What's the tenth card?
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemstone+Caverns)](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemstone+Caverns)
+[![](https://i.ormos.uk/00/ff/00ff878d87b5e606873ceee85821be43e7caf623c997de30c4b4e9cfe707349e.jpg)](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemstone+Caverns)
 
   
 
 But wait, isn't there another card that has an ability it can use in your opening hand? Why yes, there is—[Serum Powder](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Powder) from *Darksteel*.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Powder)](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Powder)
+[![](https://i.ormos.uk/b6/4f/b64fcd19a7d88e996bc604b0857bf7d8748004b34f9a2d083a4d0fd3c72ce196.jpg)](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Powder)
 
   
 
@@ -193,7 +193,7 @@ The idea didn't work so well on a green creature (we didn't even let the audienc
 
 Remember that at this time, my team and I (myself, Mike Elliott, Brian Tinsman and Tyler Bielman) were working on the design for *Mirrodin*. One of the things we realized when setting out to do an artifact set was that there were certain qualities about artifacts that had to get represented in the block. One key thing to me was that artifacts had this quality of doing things that have never been done before. For a while, Ramp;D used a term "marquee card" which meant it was a splashy card that drew a lot of attention to itself and did something that had never been done before. I coined the term about [Jester's Cap](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jester%27s+Cap) in *Ice Age* and convinced the rest of Ramp;D that each large **Magic** set had to have a marquee card in it.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinning+Totem)](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Totem)
+[![](https://i.ormos.uk/67/d7/67d79e7de608282194d8d493651e37ad39882164bf924c271c1a22256d51e3ea.jpg)](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Totem)
 
   
 
@@ -201,7 +201,7 @@ The marquee card in *Mirage* was [Grinning Totem](https://web.archive.org/web/20
 
 As *Mirrodin* was an artifact block, I felt like this quality just had to be higher than normal. That was, for example, one of the reasons I pulled [Mindslaver](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) out of the mothballs and tried to finally get it printed. I needed more. [Platinum Angel](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) came out of this desire, although, the card wasn't designed by me (I'd credit the designer if I knew who it was). During this same period, Gerard Pfiefer submitted this mechanic.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum_Angel"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Platinum_Angel"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mindslaver"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum_Angel"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Platinum_Angel"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver"><img alt="" src="https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg"></a></div></div></td></tr></tbody></table>
 
 We changed it from a creature to a noncreature artifact because the ability seemed like it wanted to go on a trinket—some small, magical item you'd keep in your pocket. The artifact itself had to do something simple so that any deck that wanted to throw it in for its mulligan power could make use of it if they didn't mulligan it. In the end, a mana-producer seemed the cleanest answer, so we made it tap for ![1 generic mana](/assets/mana/colorless1.svg). The original design name was Mulligan Mox even though it didn't cost ![0 generic mana](/assets/mana/colorless0.svg) (I think the design version costs ![2 generic mana](/assets/mana/colorless2.svg)). Mulligan Mox was put into *Mirrodin* but it kept losing out to other cards. The feeling was that it was an "out of the box" card and *Mirrodin* had enough.
 

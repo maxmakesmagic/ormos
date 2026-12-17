@@ -56,7 +56,7 @@ Now that was brutal.
 
 **Nakamura 0 – 1 Landoni**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gpflo10/sf1Nakamura.jpg"></div>&#10;&#10;			<div><i>Shuhei Nakamura</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/aa/4e/aa4e51eae9bf5c72c8f3f9ecddcd32cadae547bcd915eedd77c2e298211041e3.jpg"></div>&#10;&#10;			<div><i>Shuhei Nakamura</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tangle%20Angler)](https://web.archive.org/web/20101128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle%20Angler)
 
@@ -68,7 +68,7 @@ For the third time, Nakamura spent five mana on a creature, this time the 4/2 [S
 
 **Nakamura 1 – Landoni 1**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gpflo10/sf1Landoni.jpg"></div>&#10;&#10;			<div><i>Nicola Landoni</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/e0/b3/e0b340d6df3a5d0206fd3e5f9387db79b6afe63753768487ca8d05087bb6e4e2.jpg"></div>&#10;&#10;			<div><i>Nicola Landoni</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Surely Nakamura wasn't about to pull out yet another victory, against a deck that looked clearly superior?
 

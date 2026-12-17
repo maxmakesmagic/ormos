@@ -104,7 +104,7 @@ Before, when you had morph-on-morph combat, there was a constant guessing game a
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirk%20Commando)](https://web.archive.org/web/20140903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk%20Commando)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battering%20Craghorn)](https://web.archive.org/web/20140903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battering%20Craghorn)
+[![](https://i.ormos.uk/52/3c/523c2d8a98ba5675d6364a14049850e6b0d1364a17a2bbb728af494ec283f811.jpg)](https://web.archive.org/web/20140903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battering%20Craghorn)
 
 This kind of decision-making will not exist in *Khans of Tarkir*—at least not early in the game.
 

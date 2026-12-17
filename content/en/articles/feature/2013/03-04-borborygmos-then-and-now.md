@@ -73,7 +73,7 @@ And here's what he looks like in *Gatecrash* as [Borborygmos Enraged](https://we
 
 [Borborygmos Enraged](https://web.archive.org/web/20130304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borborygmos+Enraged) | Art by [Aleksi Briclot](https://web.archive.org/web/20130304000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi%20Briclot%22%5D)
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Borborygmos" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Borborygmos"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Borborygmos Enraged" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Borborygmos+Enraged"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Borborygmos" src="https://i.ormos.uk/14/b0/14b03501180e8824fbce090a266aa1b9c403bfd302d7a53bb77cc080dd0ba34e.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Borborygmos Enraged" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Borborygmos+Enraged"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 We know what you're thinking. "That's great. Borborygmos has aged pretty well. But what does he look like from the back?" That's kind of a strange thing to be thinking. But we can help you out!
 

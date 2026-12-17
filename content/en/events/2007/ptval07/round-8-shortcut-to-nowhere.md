@@ -95,7 +95,7 @@ After a quick, "What's up, kids?" from me upon arriving at the table, I get gree
 
 "All my feature matches have been pseudo-feature matches so far. It's kind of nice to have a reporter sit down," Quentin revealed.
 
-![](https://www.wizards.com/sideboard/images/ptval07/r8fm_detoramartin.jpg) 
+![](https://i.ormos.uk/eb/87/eb872e769db6946d9b48839df64d7011bfda791fe625340eda47711c78ea7183.jpg) 
 
 You guys know Quentin, also known as the incredibly descriptive yet ambiguous "Q." Q is the brain behind the most recent incarnation of **magicthegathering.com**'s column [Limited Information](https://web.archive.org/web/20130702142219/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive). Needless to say, Quentin is known more for his Limited chops than his Constructed prowess, but regardless of format, he can sling some cardboard.
 

@@ -199,7 +199,7 @@ This was expected to be a traditional black red control deck with a lot of remov
 
 [Perilous Shadow](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Shadow): A means to stay alive, then a means to win.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Lobber Crew" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lobber+Crew"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Mind Rot" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mind+Rot"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Lobber Crew" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lobber+Crew"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Mind Rot" src="https://i.ormos.uk/15/a6/15a6b6097189a8ea85a92c3b3e66333b461f64bb8b3daca0005b3a1d3b396405.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Golgari Fast
 

@@ -104,7 +104,7 @@ Aftermath comes from a storied lineage of *Magic* mechanics that, though they do
 
 Take flashback, one of the greatest *Magic* mechanics of all time. Flashback operates from your graveyard to be cast a second time. But what it really says in a lot of cases is, "The first time you cast this spell, draw another, more expensive copy of this card."
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+of+the+Herd)](https://web.archive.org/web/20170413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd)
+[![](https://i.ormos.uk/e5/7a/e57afb2e089a41e99b656eb1f17cea8ce6ad66831d626e53aea2f6fc0d42eb09.jpg)](https://web.archive.org/web/20170413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd)
 
 They are all sneakily drawing you a card. It's virtual card advantage.
 

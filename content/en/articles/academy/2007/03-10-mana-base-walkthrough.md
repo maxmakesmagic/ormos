@@ -132,7 +132,7 @@ Here's the list, as provided by TrophyHunter in the forums:
 
 >  
 > 
-> ![Sek'Kuar, Deathkeeper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sek%27Kuar%2C+Deathkeeper)
+> ![Sek'Kuar, Deathkeeper](https://i.ormos.uk/e4/de/e4dee206c15bdaff29e08aaf432ea16645aaaf0e99a69876743f02ffa11623ed.jpg)
 > 
 > *"The aim of the deck is to play some small mana-creatures in order to accelerate into a turn 3-4 [Sek'Kuar, Deathkeeper](https://web.archive.org/web/20070310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sek%27Kuar%2C+Deathkeeper). The next turn - in your beginning of combat step - you put all mana from your mana-creatures into your pool, sacrifice [Martyr of Ashes](https://web.archive.org/web/20070310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Ashes) to get some 3/1 hasty creatures, attack with them and cast Run for the win. The deck won every now and then, but lost mainly due to mana issues.*
 > 
@@ -216,7 +216,7 @@ I estimate that, despite all the acceleration, we're still going to want to play
 
 We play 8 spells that require black mana, 21 spells that require red mana, and 26 spells that require green mana.
 
-![Akroma, Angel of Wrath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Wrath)
+![Akroma, Angel of Wrath](https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg)
 
 Color requirements of note:
 
@@ -250,7 +250,7 @@ Firstly, what are our options? Because the acceleration/fixing component of our 
 
 Painlands ([Karplusan Forest](https://web.archive.org/web/20070310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Forest), etc): These are also strong cards. Since our deck only needs to play color-intensive cards once or twice, these shouldn't cause us too much harm. We'll probably use these.
 
-![Gruul Turf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gruul+Turf)
+![Gruul Turf](https://i.ormos.uk/5a/25/5a253ae8efe6cf523f3eb8baaf15a1d6e19fda537fab44255af676ec31755abc.jpg)
 
 Bouncelands ([Gruul Turf](https://web.archive.org/web/20070310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Turf), etc): While the coming into play tapped doesn't help our green requirement much (since we want to play our Elves etc. *by turn one*), we may be scrambling for additional multi-sources. The specific nature of the bouncelands (eventually they will allow you to get 3 lands worth of mana out of 2 lands) make them attractive. They might allow us to justify playing fewer land. Always something to consider.
 
@@ -367,7 +367,7 @@ For now, I just replace a [Forest](https://web.archive.org/web/20070310000000/ht
 
 This step takes time. You're now ready to do actual playtesting, during which you should be considering your mana.
 
-![Elves of Deep Shadow](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elves+of+Deep+Shadow)
+![Elves of Deep Shadow](https://i.ormos.uk/17/a6/17a60c4f8f91d8abc7363f73be1e6749588e1f02d4fb372bd10d3d68b5f7f338.jpg)
 
 With this build, here is what I would be considering specifically:
 

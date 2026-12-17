@@ -115,7 +115,7 @@ The Mirran problems:
 
 **#1 It Has to Feel Like Mirrodin**. This problem is, as they say, a curse and a blessing. *Mirrodin* is the best-selling **Magic** set of all time. The block, though, is also what Erik Lauer has called "development's biggest mistake." (I'd personally argue *Urza's Saga* block, but suffice to say things went awry.) **Magic** has had some ups and downs, but *Mirrodin* block is one of our biggest downs development-wise. The environment broke and caused some number of players to leave the game.
 
-<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Arcbound Ravager" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Arcbound+Ravager"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Disciple of the Vault" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Disciple+of+the+Vault"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
+<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Arcbound Ravager" src="https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Disciple of the Vault" src="https://i.ormos.uk/67/ab/67ab66e332d265eb9cbd11644914bae0d358752d2fafeb292e93fcd3ce9ecb7f.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 Part of the expectation of returning to a place is that it will have enough of a feel that it will seem like we're actually going back. But if it's too much of a return we risk repeating a bad thing. How do we evoke *Mirrodin* block without, you know, evoking *Mirrodin* block?
 
@@ -127,11 +127,11 @@ The Phyrexian problems:
 
 **#1 It Has to Feel Like the Phyrexians**. Often when we design something, what we are creating is unknown. That is, design has the luxury of defining the mechanics however they want because the flavor will follow suit, the Creative Team will "make it work". That system doesn't work as well when you're designing a known quantity. The Phyrexians are the "big bad" of **Magic**. They have been well spelled out over many years. Design couldn't lead, we had to follow. We had to design something that followed what had already been established. Plus, the Phyrexians are the gold standard of **Magic** villains. We didn't just have to match it, we had to nail it.
 
-<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Phyrexian Processor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Phyrexian+Processor"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Phyrexian Plaguelord" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Phyrexian+Plaguelord"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
+<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Phyrexian Processor" src="https://i.ormos.uk/5d/fa/5dfa53fde926470db26016805523d2df80df72735620dd38dd55cf83c9ef0487.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Phyrexian Plaguelord" src="https://i.ormos.uk/e9/85/e9851ff93c95fbff76aea1603a9aec868d121b17ed1b09a666f5eb56a796d8af.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 **#2 We Had To Make Poison Work**. Last week's column was about all the ways poison hasn't worked in the past. To sell poison to R&D (and please remember, even as Head Designer I don't just get things rubber-stamped—the only way to get a thumbs up is to prove that it's good) I had to solve all the problems it's had in the past. As I will spell out when I get to this section—these problems were quite a challenge.
 
-<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Swamp Mosquito" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Swamp+Mosquito"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Virulent Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Virulent+Sliver"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
+<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Swamp Mosquito" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Swamp+Mosquito"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Virulent Sliver" src="https://i.ormos.uk/90/35/9035eddc32c9ec5e1bb379c24c029f91b65668eb9bb72c1c83ae36a38dc08d23.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 **#3 There Had to Be More Than Just Poison**. I've focused a lot on how much of a perfect fit I felt poison was for the Phyrexians. Even if my team managed to get R&D buyoff on poison, there was still much design work to be done. Poison could be an element but it wasn't the be-all, end-all of making the Phyrexians work. The design team had to discover all the pieces to the Phyrexian jigsaw puzzle.
 
@@ -147,7 +147,7 @@ Some cards from this list made it into the set:
 
 While others did not:
 
-![Isochron Scepter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)
+![Isochron Scepter](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)
 
  
 
@@ -188,7 +188,7 @@ Affinity was the most iconic, most memorable mechanic of *Mirrodin* block and R&
 
 So my design team set out to rework affinity. To help even things out we explored other types of affinity, aside from affinity for artifacts, such that we could spread out our affinity. Sure, some affinity for artifacts would have to appear, but we could isolate it in a few colors and allow other colors access to a different type of affinity. (Testing showed that we didn't want too many different types.)
 
-<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Furnace Dragon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Furnace+Dragon"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Spire Golem" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Spire+Golem"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
+<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Furnace Dragon" src="https://i.ormos.uk/54/c8/54c8993e72cfac9a0815f25dbe3aa0f70eb3250433199c72e6bc881ac61b4bf2.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Spire Golem" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Spire+Golem"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 So what happened? Did it not play well? No, it actually played very well. Was development unable to balance it? We didn't get far enough to find out, but in talks with developers most everyone thought development capable of the task. What did affinity in? Let's call it risk management.
 

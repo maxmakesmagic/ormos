@@ -74,7 +74,7 @@ render_recovery:
   - Vengeance
   occurrences: 37
 ---
-![Bill Stead](http://www.wizards.com/sideboard/images/usnat04/qf3_1.jpg "Bill Stead") I am not going to even try and build up the drama of this match--it was a massacre. It was as close to decided before they even started to play as any Top 8 match in history. Mike Aitchison was playing a red-green beasts deck. His opponent was Bill Stead playing green-white control with eight main-deck Wraths.
+![Bill Stead](https://i.ormos.uk/0d/7f/0d7fa930db45c6c311efc8abba1a1edcf438060545a0af85e424895d44b87803.jpg "Bill Stead") I am not going to even try and build up the drama of this match--it was a massacre. It was as close to decided before they even started to play as any Top 8 match in history. Mike Aitchison was playing a red-green beasts deck. His opponent was Bill Stead playing green-white control with eight main-deck Wraths.
 
 Mike Aitchison seemed to know he had no chance after an evening of play testing with his glum friends who were watching from along the rail. The only person who didn't want to say the match was predetermined was his opponent Bill Stead, "Why do people keep saying that?"
 
@@ -128,7 +128,7 @@ Mike burned for one at the end of the first turn and announced, "little late," w
 
 Stead cycled Eternal Dragon and sacrificed a Windswept heath on his next turn to Wrath. Mike just put out another 3/3 token. Stead seemed to be in control and played a Solemn Simulacrum to find his fifth land. Mike used Contested Cliffs on the invitation list and they both grinned, "I saw it," declared Mike.
 
-![The fun of Mindslaver](http://www.wizards.com/sideboard/images/usnat04/qf3_2.jpg "The fun of Mindslaver")
+![The fun of Mindslaver](https://i.ormos.uk/ca/37/ca371f87dcfa87f9848ac888390c29450190ad9eeafc9347fc7bcd24aa9fb1b8.jpg "The fun of Mindslaver")
 
 He attacked on the next turn and Stead had the Wing Shards. He cycled Renewed Faith but chose not to gain any life. He returned his Eternal Dragon to hand and laid down his third Cloudpost. A hushed, "Oh man that's game," drifted over from along the rail--Mike's hand was Duplicant, Grab the Reins, and Starstorm.
 
@@ -174,7 +174,7 @@ Stead dropped a Temple and made four Angels, "You have one out."
 
 Mike drew his card slowly and the crowd cheered. Stead's eyes bugged as Mike announced, "Starstorm for four." Head Judge Mike Guptil wandered over to the rail of spectators and chided them, "Thanks for your poker faces."
 
-![Mike Atchison](http://www.wizards.com/sideboard/images/usnat04/qf3_3.jpg "Mike Atchison")
+![Mike Atchison](https://i.ormos.uk/dc/a6/dca641810b4c73f95f47e0dfb80034bc73bdec696520b59d73ff6afd4d7ccf97.jpg "Mike Atchison")
 
 Stead returned two Dragons to his hands and passed the turn to Mike who played the Slogger and a Bird but Stead had the Wrath--he poked him with the Slogger.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 586360288df3683cf8a80a2233e5d268f1231c3a4e7632bdc9f281d9823b3231
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/868.jpg)*Noah Boeken vs. Frederico Bastos*
+![](https://i.ormos.uk/02/46/0246d6d31e704fe5b72ca0e53bb27f563c0acf860df981e387abcd9b985e4c68.jpg)*Noah Boeken vs. Frederico Bastos*
 
 Noah Boeken, the reigning European Champion and member of the team that dominated the last qualifying season's Grand Prix (also Invasion Limited), squared off against Frederico Bastos, Portugal's National Champion and Top 8 finisher at Pro Tour Tokyo, in what was surely a match to watch in this third round. In the mind-boggling Feature Match pit, under the watchful eyes of a few spectators, they were both trying to bounce back from a 1-1 start on their way to a good finish in this first draft pod.
 
@@ -56,7 +56,7 @@ Keeping his promise he then took advantage of Boeken's mana screw (still limited
 
 The Dutchman took a long time to consider all his options during the next turn and was very hard-pressed to find a suitable solution. He finally decided to lose two lands to bury a Shivan Zombie and the Cinder Shade under a Magma Burst before the Portuguese could untap and protect them with his Armor. The next painful swing brought the Dutch down to three and his next draw didn't give him any miracle solution so he quietly conceded.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/866.jpg)*Noah Boeken*
+![](https://i.ormos.uk/e9/d5/e9d5bfc2337e58e23daedc7218ff053587396bfda1701e1d57f6d21950fac358.jpg)*Noah Boeken*
 
 Frederico 1-0 Noah
 
@@ -74,7 +74,7 @@ Frederico 1-1 Noah
 
 With a lot of time still on the clock, they took one minute to catch their breath and shuffled for the third game. Bastos went back to his first game speed with a second turn Shivan Zombie and Noah was right behind him with a second turn Thonscape Familiar. The Kavu nation made an appearance with a Recluse on the Portuguese side and an Ancient Kavu on Noah's side.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/867.jpg)*Frederico Bastos*
+![](https://i.ormos.uk/29/13/291344ebe1544167272501792c1ad877bfcb65f7c8b2d558845e086c6b9eee19.jpg)*Frederico Bastos*
 
 Frederico used a Magma Burst to wipe away Boeken's creatures and swing in. Noah then had to slow down a bit and could only play a Fertile Ground and a Quirion Explorer and sink into deep thought for a couple of turns. Bastos' Burst and broken his army and a Volcano Imp on his next turn certainly didn't help at all. With both players holding, and drawing, nothing but land Noah conceded in the face of Frederico's three creatures and his very low life total.
 

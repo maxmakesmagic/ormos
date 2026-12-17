@@ -159,7 +159,7 @@ Well, we'll let you make that choice right now. Below is one of the Sealed pools
 
 What would you do with these 84 cards? What's the best option? Let us know on the forums, and check back later today to see what our first unnamed pro went with!
 
-[![](https://media.magic.wizards.com/image_legacy_migration//magic/sealeddeckbuilder/assets/Frontloader-Preview.jpg)](https://web.archive.org/web/20121222000000/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpind13a)
+[![](https://i.ormos.uk/db/7b/db7b346a572f6abfc2124de8bcbe450278987ac01aa223721834f0c302fbebd3.jpg)](https://web.archive.org/web/20121222000000/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpind13a)
 
 [![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](https://web.archive.org/web/20121222000000/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpind13a)
 
@@ -328,7 +328,7 @@ This pool, unlike the previous one, does not that have one clear direction that 
 
 Then there's the three [Auger Spree](https://web.archive.org/web/20121222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auger+Spree). Perhaps an aggressively minded Rakdos deck is correct instead. You can lead the game off with an early with unleashed, destroying anything that comes down to offer resistance. What would you build out of this pool? Our unnamed pro has made the best of what that player was given, and we'll show you that player's deck later today.
 
-[![](https://media.magic.wizards.com/image_legacy_migration//magic/sealeddeckbuilder/assets/Frontloader-Preview.jpg)](https://web.archive.org/web/20121222000000/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpind13b)
+[![](https://i.ormos.uk/db/7b/db7b346a572f6abfc2124de8bcbe450278987ac01aa223721834f0c302fbebd3.jpg)](https://web.archive.org/web/20121222000000/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpind13b)
 
 [![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](https://web.archive.org/web/20121222000000/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpind13b)
 

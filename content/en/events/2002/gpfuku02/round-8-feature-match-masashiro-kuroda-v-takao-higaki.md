@@ -79,7 +79,7 @@ render_recovery:
   - Minotaur Explorer
   occurrences: 33
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpfuku02/938.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Masashiro Kuroda</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6f/18/6f186c74d486d3874a44b39d866b17436da6a8689c85ac4a2ddc1f9f4e4e8999.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Masashiro Kuroda</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Respected Japanese Sideboard reporter Masashiro Kuroda was all smiles as he sat down to the drafting table this morning. Yesterday he'd finished the day at 7-0, not even dropping a game. The draft was also kind to him, with his decision to go red-black handsomely rewarded. He boasts a strong removal line and as well as two Chainflingers and Chainer, Dementia Master. His opponent, Takao Higaki, was not as lucky. He also went red-black, but felt the squeeze. As a result, he's playing a lot of chaff.
 
@@ -87,7 +87,7 @@ The game started out inauspiciously for Kuroda, as he was forced to double-mulli
 
 Higaki's next play was Pardic Firecat, and he swung with it, planning to dispatch Kuroda before he could draw more lands. Kuroda wasn't about to roll over. He added Organ Grinder to his team. Higaki smiled as he put down Cabal Torturer. Kuroda had Chainflinger in hand, but he didn't draw the land he needed. He cast a sacrificial Dusk Imp to buy time.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpfuku02/937.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Takao Higaki</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/51/0c/510c0d7afdb400237889415a79b914ecfc974db52d867bb612c6420ee3b68e46.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Takao Higaki</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Higaki turned up the pressure, casting Reckless Charge on his Firecat and sending again. Kuroda threw his Imp in front of it. His Grinder fell to the Torturer. A swamp was waiting for him at the top of his deck. He used it to drop Gravedigger and return his Grinder, chumping Higaki's next attack.
 

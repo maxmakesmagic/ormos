@@ -151,7 +151,7 @@ Huey opened first in the second pack and had a choice whether or not he would fi
 
 Quietly Antonio De Rosa in seat 6 built himself a very fast red/black deck. While most at the table disagreed with his choice of Sparksmith over Goblin Sharpshooter, De Rosa's deck still ended up being a very fast build with lots of removal including 3 Solar Blasts!
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a896.jpg)
+![](https://i.ormos.uk/ea/45/ea45723cae8d0a33a46d02981bea1d918ff838278acfc6cb5ff4c264b9143b10.jpg)
 
 I thought Huey's deck could have ended up being faster with much more explosive potential had he taken a Wretched Anurid or two (a card for witch Jensen has a particular distaste) and wouldn't have had to pick Festering Goblin over a second Essence Fracture.
 

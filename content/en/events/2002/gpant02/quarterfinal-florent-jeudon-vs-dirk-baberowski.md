@@ -53,7 +53,7 @@ archive_source:
   sha256: 56c71232f2306cb9dcb36617bce5d04a21c30e9203a121dbc737ca01f5a004e7
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpant02/a859.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dirk Baberowski</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b8/88/b888d4d900e617446cb83daaeca39956d47d2f087afea06c9c06515ceedf3175.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dirk Baberowski</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Florent Jeudon's draft seemed to progress fairly smoothly as he had Wolfgang Eder drafting U/W/b to his left but Kai Budde was drafting G/B to his right, which inevitably weakened his picks.
 

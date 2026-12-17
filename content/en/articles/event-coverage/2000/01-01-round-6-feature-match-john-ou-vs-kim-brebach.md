@@ -44,7 +44,7 @@ archive_source:
   sha256: 6f2f7237556629452db21dad796e73db6460956357e414a065c8a6b5229fd149
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/957.jpg)
+![](https://i.ormos.uk/11/f0/11f0214acaac93fc68902a427cff70c78b2e9da42a6cc23d5cb61387e7d8b732.jpg)
 
 In the final round of the day, two well known and respected Australian players squared off to see which one of them would end up with a 5-1 record. The loser of the match would need to post at least a 4-1-1 record to make the top 8, and in the current Type 2 environment it's not a terrific position to be in. 
 
@@ -56,7 +56,7 @@ Brebach then played a Caldera Kavu and an Ancient Kavu to begin rebuilding his D
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/956.jpg)
+![](https://i.ormos.uk/a0/95/a095080fcae440cfd8b5e632f781ed5f62324fc94f064d7611ba8a682b101e9b.jpg)
 
 Brebach again chose to draw and started the game with a first turn Llanowar Elite, but Ou prevented it from attacking by dropping a Thunderscape Familiar. On his third turn Ou brought down a Volcano Imp and stabilized his mana with a 4th turn Quirion Trailblazer. Brebach summoned a Kavu Scout and when he sent it in to attack Ou double blocked it, losing his Familiar, but the real problem was the Trailblazer. It had allowed Ou to thaw out his fourth color-white, and with it he came an Armadillo Cloak on his Imp and set Brebach on a 4 turn clock to kill the Imp or die. Brebach was helpless as draw phase after draw phase yielded nothing but more land and creatures. Unable to kill the imp he conceded the turn before it would deal its fatal damage.
 

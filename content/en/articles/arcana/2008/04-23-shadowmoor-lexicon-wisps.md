@@ -96,7 +96,7 @@ Simple. "Cerulean" isn't as common a word as "Crimson", but the rule still holds
 
 This time, we couldn't find anyone claiming to have an exact color match for "viridescent". But it still means "green", and that's what [Viridescent Wisps](https://web.archive.org/web/20080423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridescent+Wisps) is. Who's up next?
 
-![Aphotic Wisps](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aphotic+Wisps)
+![Aphotic Wisps](https://i.ormos.uk/b2/b2/b2b22561d75db9e3eb79936424d66e8e2bf1b06cf72ca2dbd2a4d83c318c4f6c.jpg)
 
 **a•phot•ic**  
 *adjective*

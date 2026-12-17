@@ -123,7 +123,7 @@ render_recovery:
   - Walking Desecration
   occurrences: 97
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/a727.jpg)
+![](https://i.ormos.uk/d0/25/d025235e8b5b1ce54c313340875a595de81d40a054a88ae5df9ce707b5802327.jpg)
 
 One match for the Top 8. Five players were in and three last feature matches would decide the other three invitations to Sunday's festivities. One of those matches pitted two Germans against each other. "German Juggernaut" Kai Budde had long since clinched his own berth in the Top 8, but reigning European Champion David Brucker and up-and-coming Fabio Reinhardt were duking it out for the right to join him there. Both drafted green-black decks and both were 2-0 so far and hoping to win table #2.
 

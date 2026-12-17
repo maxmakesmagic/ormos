@@ -84,7 +84,7 @@ render_recovery:
   - Cruel Revival
   occurrences: 38
 ---
-![](http://www.wizards.com/sideboard/images/gpsin03/a985.jpg)
+![](https://i.ormos.uk/24/c5/24c5230eb7fcacb2f48ccffdd0a8d461f257549d8987d9dc45e7b3e847a54dd0.jpg)
 
 Before the feature match was set to begin Miyasaka began to busy himself playing his Game Boy Advance, however on advice from a passerby to put it away and play some Magic, he quickly put it into his pocket with a smile and began to shuffle up his deck. Miyasaka won the die roll and elected to force Hoon to play first. 
 

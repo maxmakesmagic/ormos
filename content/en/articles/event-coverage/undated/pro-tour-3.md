@@ -60,7 +60,7 @@ render_recovery: []
 
   
 
-<table><tbody><tr><td><table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/japan_team.jpg"><br><i>Team Japan, 2005 National Team Champions.</i></td></tr></tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td><table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/mori_worldchamp.jpg"><br><i>Katsuhiro Mori, 2005 World Champion.</i></td></tr></tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td><table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/kenji_poy.jpg"><br><i>Kenji Tsumura, 2005 Player of the Year.</i></td></tr></tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><table><tbody><tr><td><img src="https://i.ormos.uk/e6/10/e610b874b3bd899eddfe6d83bf850381b82181147b016182d1e6ba7f6fbe33db.jpg"><br><i>Team Japan, 2005 National Team Champions.</i></td></tr></tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td><table><tbody><tr><td><img src="https://i.ormos.uk/bf/83/bf83c73c5ce690d8acee10454d5cac47c6b75e0a483d6b77a5fd676f9aca8200.jpg"><br><i>Katsuhiro Mori, 2005 World Champion.</i></td></tr></tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td><table><tbody><tr><td><img src="https://i.ormos.uk/1f/82/1f82062e21920417d8f7df38c86177c161df1869fe03b27b62413eca5fc2e549.jpg"><br><i>Kenji Tsumura, 2005 Player of the Year.</i></td></tr></tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 ### Information
 

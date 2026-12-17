@@ -60,7 +60,7 @@ While true, it either sells Cuneo a little short or underplays Reid's knowledge 
 
 As far as different cards go, he only has a few (look for the full decklist when we post Day 1 undefeated lists later in the day). He has a main deck [Scavenging Ooze](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) that most don't play and a very spicy [Worldspine Wurm](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldspine+Wurm) in the sideboard that we'll get to in a moment.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/cuneodecktech.jpg)
+![](https://i.ormos.uk/fb/12/fb125c8b260ddfd64b72ce350f2bed65bb96fe4cf0c0ad8d682c801ce2cfacc5.jpg)
 
   
 *Yup, that's a [Worldspine Wurm](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldspine+Wurm)*

@@ -139,7 +139,7 @@ render_recovery:
   - Krosan Constrictor
   occurrences: 85
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a181fm13eiselprokop.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Adam Prokopin vs. Nick Eisel</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d7/80/d78058a454f0052e5038500e740e56c0bcf59de36c35f9e524bff07f5be7cf63.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Adam Prokopin vs. Nick Eisel</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Adam Prokopin made the trip in all the way from southern California. He's had some success on the Grand Prix circuit, including a Top 8 at Grand Prix Detroit. His opponent in the last round is a Pittsburgh player named Nick Eisel who entered a Grand Prix trial just for fun, won it, and then learned that his friends Mike Turian and Eugene Harvey were making the trip down to Tampa. He joined them and in round 13 he sat down with Top 8 on the line. The match also pitted the two most popular archetypes of the format against each other: Prokopin drafted red-green while Eisel went black-blue.
 

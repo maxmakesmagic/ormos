@@ -650,7 +650,7 @@ render_recovery:
 
 **Game 1**
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a779.jpg)
+![](https://i.ormos.uk/86/bc/86bc91efe2abfef529e016828c2fdf1f9eedef0c5d79925abfdb9627d2874263.jpg)
 
 Jakeの先攻でスタート。まず、Jensenが《ただれたゴブリン/Festering Goblin》、Jakeが《ゴブリンの裏切り者/Goblin Turncoat》をキャストし相打ったところスタート。Jakeが《死神頭のノスリ/Death's-Head Buzzard》で空から殴れば、Jensenも《切り刻まれた軍勢/Severed Legion》で殴り、お互いスペルをキャストしながら殴りあう展開。
 
@@ -670,7 +670,7 @@ Jensenはもちろん《死体の収穫者》の能力をダメージにスタ�
 
 なんとか１本取り返したいJake。１ターン目《屍肉喰らい/Carrion Feeder》と好スタート。対するJensenも２ターン目に《スカークの教練教官/Skirk Drill Sergeant》をキャストする。
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a778.jpg)
+![](https://i.ormos.uk/fe/df/fedf0b8c3c04c723c5e621365e52831fa87820e010b745802a5660c313547377.jpg)
 
 ３ターン目Jake、手札には《死神頭のノスリ/Death's-Head Buzzard》と変異クリーチャー《噛みつくスラッグ/Snapping Thragg》があるためしばし小考。
 

@@ -71,7 +71,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/MASTERSNY00/Images/999.jpg)
+![](https://i.ormos.uk/9e/4a/9e4aa0c0dbdd9fe702e0c1c4f6f1d4eb7a0e50330fdb70a21bdd28a1e268f7e4.jpg)
 
 Chris Senhouse, editor-in-chief of The Dojo, faced off in the Top 8 of the first Masters Gateway tournament against Craig Wescoe, known for building Brian Davis' runner-up deck for Pro Tour Chicago. 
 

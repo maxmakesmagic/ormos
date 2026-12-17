@@ -149,7 +149,7 @@ Commander is about the commanders you choose. Any legendary creature can be a co
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jazal%20Goldmane)](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jazal%20Goldmane)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nicol%20Bolas)](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol%20Bolas)
+[![](https://i.ormos.uk/ea/36/ea3646e9abd7a04b011f89787aecda6e8d11b619f19a490b7104f71c169a55be.jpg)](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol%20Bolas)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogis,%20God%20of%20Slaughter)](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogis,%20God%20of%20Slaughter)
 
@@ -175,7 +175,7 @@ Just like commanders, cards have color identities. As long as a card's color ide
 
 **What about Reflecting Pool and Ghostfire Blade?** [Reflecting Pool](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflecting+Pool) says it makes any color of mana, but it doesn't use any of the mana symbols on itself. That makes it colorless—without a color identity—so it's eligible for any deck. Similarly, [Ghostfire Blade](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade) only has colorless mana symbols on it and, therefore, doesn't have a color identity. Cards like [Crystal Shard](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard) *do*, since it has a colored mana symbol in one of its costs.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reflecting%20Pool)](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflecting%20Pool)
+[![](https://i.ormos.uk/a3/30/a330e279e1dbd6f93151cc3ad5d9bd7659ccba53106d458563f76df97a0c4e92.jpg)](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflecting%20Pool)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghostfire%20Blade)](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire%20Blade)
 

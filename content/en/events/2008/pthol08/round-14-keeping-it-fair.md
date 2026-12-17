@@ -396,7 +396,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r14_warmenhoven.jpg"><br><i>Ruud Warmenhoven takes it easy...</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ec/66/ec66f9a614ddaab2ef151b148d0072145e9a581a2530361a8d444b414c8b4b04.jpg"><br><i>Ruud Warmenhoven takes it easy...</i></td></tr></tbody></table>
 
 This round saw a showdown between two masters of slack: Gab Nassif, sporting a lightly unshaven look, and Ruud Warmenhoven in a hoodie decorated with a poker motif, the sort that’s so popular with the young people today. Both have spent this tournament battling with unorthodox, creature-heavy decks: Nassif with a red-black deck with zero spells and a ton of token creatures, and Warmenhoven with a mono-green Elf deck that’s quite unlike the explosive Japanese design. Both players needed to win out to have a hope at a Sunday appearance.
 
@@ -452,7 +452,7 @@ Warmenhoven played out a doomed Llanowar Elves, then replaced it with a hardier 
 
 “The nuts.”
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r14_nassif.jpg"><br><i>And Gabriel Nassif, as always, is breezy.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8b/24/8b24f2fea1cbd4d8f36ba05e02568226a4e96329561780ad9d255b64ef45cd4f.jpg"><br><i>And Gabriel Nassif, as always, is breezy.</i></td></tr></tbody></table>
 
 They traded the monsters. Warmenhoven made some Kitchen Finks. Nassif brought out Marsh Flitter, trading the tokens for the Finks’ first incarnation. All Warmenhoven could muster was a Riftsweeper. Nassif got another batch of Goblin Rogues with a second Flitter. Warmenhoven’s Jagged-Scar Archers were still decidedly wee.
 

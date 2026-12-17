@@ -51,7 +51,7 @@ En la primera partida, Copete abre con [Llanowar Elves](https://web.archive.org/
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1884.jpg"></div>&#10;&#10;			<div><i>David García Copete ya ha participado en un Campeonato del Mundo</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/90/9e/909e538d2b51d5ff9c7be0052bdc1f4ca3df0beb9018292460f2409d19c5ffdd.jpg"></div>&#10;&#10;			<div><i>David García Copete ya ha participado en un Campeonato del Mundo</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -63,7 +63,7 @@ Pero ese punto de vida importa, porque, en el siguiente turno, la única criatur
 
 Ferrero 0-1 Copete
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1883.jpg"></div>&#10;&#10;			<div><i>El enfrentamiento es UB vs RG</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/d8/41/d841446018ab90dd8b41cf5857e7f9b58f1a15a5b2db7918ee43bf35f426fedd.jpg"></div>&#10;&#10;			<div><i>El enfrentamiento es UB vs RG</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

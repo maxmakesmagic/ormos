@@ -260,7 +260,7 @@ The fact that [Griselbrand](https://web.archive.org/web/20130708000000/https://g
 
 [Ratchet Bomb](https://web.archive.org/web/20130708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb) is a redone version of a card called [Powder Keg](https://web.archive.org/web/20130708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg) from *Urza's Destiny*.
 
-![Powder Keg](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Powder+Keg)
+![Powder Keg](https://i.ormos.uk/52/78/52788e972e094734ec4fac3fd29713395106d8ddc868f559169c0779c16e78cc.jpg)
 
  
 

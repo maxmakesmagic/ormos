@@ -50,7 +50,7 @@ These well-known players were both on 3-0, but they couldn't remain unbeaten for
 
 Game One 
 
-Nicolas played first but Yan had the first creatures, with a Sunscape Apprentice and then a Quirion Explorer. His Explorer was removed by an Assault, and Olivieri summoned a Thunderscape Apprentice, then gated it with a Hooded Kavu. Hamon's Harrow gave him blue mana, allowing him to cast a Galina's Knight and hold off the Kavu.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/950.jpg)
+Nicolas played first but Yan had the first creatures, with a Sunscape Apprentice and then a Quirion Explorer. His Explorer was removed by an Assault, and Olivieri summoned a Thunderscape Apprentice, then gated it with a Hooded Kavu. Hamon's Harrow gave him blue mana, allowing him to cast a Galina's Knight and hold off the Kavu.![](https://i.ormos.uk/2c/16/2c16266d546b5325708a8913615d355da9188a764bd9e89056d24e793411b218.jpg)
 
 Still this was no reason for him to hold back, as he also held a Charging Troll, which he began to attack with. Olivieri chose not to block it with his Kavu because of the Sunscape Apprentice, but couldn't find anything to deal with it (not too surprising in a Red-Green deck). Nicolas drew a Swamp but didn't have any removal as his only Black card was Void, and the Troll continued to attack every turn. Hamon found a Crimson Acolyte to compound Nicolas's problems, as well as summoning a Thornscape Apprentice and a second Galina's Knight. 
 

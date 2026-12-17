@@ -44,7 +44,7 @@ archive_source:
   sha256: 740ecafb60dd096095149191dd2c7e21400ae14227d54174669c2bab05a19c4b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a865.jpg)*Lucio Moratinos vs. Nicolas Labarre*
+![](https://i.ormos.uk/32/13/321344ac4882f933c95aa501922cba001a679583bb9602a0c4ef8b9d5596bad3.jpg)*Lucio Moratinos vs. Nicolas Labarre*
 
 The tension was mounting and the crowd was huge. Not only were the Spanish very excited about Lucio's performance but Nicolas was the last hope for a French champion. He is used to pressure after so many years and so many important events, while the Spaniard was literally running on adrenaline, drawing each card with sheer energy and pumping out spells with heart.
 

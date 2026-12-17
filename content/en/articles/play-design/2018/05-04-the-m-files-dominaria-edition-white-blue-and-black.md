@@ -78,7 +78,7 @@ For brevity, names have been initialed. Click below to meet the commenters.
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg) **EEF** – Ethan Fleischer, lead exploratory designer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_kellydigges.jpg) **KD** – Kelly Digges, lead writer
+![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg) **KD** – Kelly Digges, lead writer
 
 ![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg) **AF** – Aaron Forsythe, senior director of R&D
 
@@ -112,7 +112,7 @@ For brevity, names have been initialed. Click below to meet the commenters.
 
 ![](http://media.wizards.com/2018/images/daily/authorpicM_Dan-Musser.jpg)**DMus** – Dan Musser, play designer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_monsjohnson.jpg)**MJJ** – Mons Johnson, *Duel Masters* lead developer
+![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ** – Mons Johnson, *Duel Masters* lead developer
 
 ![](http://media.wizards.com/2017/images/daily/authorpic_natmoes.jpg)**NKM** – Nat Moes, editor
 

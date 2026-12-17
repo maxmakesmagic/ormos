@@ -255,7 +255,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Round%207%20Amiel.jpg"><br><i>Amiel Tenenbaum</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b1/d1/b1d1ffe80dc4521c9f8d4fb52f209647a27236e6e37125b153e39de356394b6e.jpg"><br><i>Amiel Tenenbaum</i></td></tr></tbody></table>
 
 Amiel Tenenbaum（アミエル・テネンバウム）。ディープなマジックプレイヤーか、今年の各国選手権のカバレージに注目していた方なら、ご存知かもしれない。
 
@@ -338,7 +338,7 @@ Rippleは《広漠なる変幻地/Terramorphic Expanse》で圧縮してから�
 
 それを見ながら、実に悲しそうな顔でカードを片付けだしたRippleであった。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Round%207%20Ripple.jpg"><br><i>Chris Ripple</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ab/e2/abe22a8b4ad7ed36e4b7634b50ff5a31b16d76c0aa2b16470522fba0be38f05e.jpg"><br><i>Chris Ripple</i></td></tr></tbody></table>
 
 **Amiel –2 Ripple -1**
 

@@ -173,7 +173,7 @@ If you don't have the right pieces to make structural changes to your deck, you 
 
 If I can't flashback Deadly Allure under any circumstances, I'm going to be very hesitant to play it in my deck. But even a single Altar of the Lost or [Shimmering Grotto](https://web.archive.org/web/20120117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimmering+Grotto) will dramatically improve my valuation of Deadly Allure.
 
-<table><tbody><tr><td>&#10;						<img src="https://i.ormos.uk/18/e3/18e3ae3b5e8b4007658555853d556760df7b3707f9360508d881863b8c894e77.jpg"><i></i></td><td>&#10;						<div><div><img alt="Shimmering Grotto" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shimmering+Grotto"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<img src="https://i.ormos.uk/18/e3/18e3ae3b5e8b4007658555853d556760df7b3707f9360508d881863b8c894e77.jpg"><i></i></td><td>&#10;						<div><div><img alt="Shimmering Grotto" src="https://i.ormos.uk/e5/d6/e5d654e28a7e903c011ff55d83d2d4199ddb3d3eaf49a6c201c9068379940839.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
   
 

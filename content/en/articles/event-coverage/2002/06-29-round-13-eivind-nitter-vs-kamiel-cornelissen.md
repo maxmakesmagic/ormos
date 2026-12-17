@@ -44,7 +44,7 @@ archive_source:
   sha256: 4e2edd023bf7f300c00b967df52e46929063a798ec7e2e6348a2a1b4bc62b673
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a843.jpg)
+![](https://i.ormos.uk/38/1a/381a54281a256f313017054676f02ded77efb6a096ca4d0043b8f53f6f198130.jpg)
 
 After twelve rounds of play, both Eivind Nitter and Kamiel Cornelissen were out of contention from the Top 8. However, at 7-4-1, they could still get a decent finish and earn some money, so they still had something to play for.
 
@@ -90,7 +90,7 @@ Nitter 1 – 1 Cornelissen
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a846.jpg)
+![](https://i.ormos.uk/71/5e/715e644c61d28f8623bca17bf4fa762fcc181704f376824447cdbe329bf59519.jpg)
 
 Cornelissen chose to play first in the third game, and he kept his opening hand. Nitter kept as well, and he played a turn one Careful Study, discarding a Basking Rootwalla that came into play thanks to the madness, and a forest. Cornelissen played one of his Nightscape Familiars. During his following turn, he played Fact or Fiction, flipping island, island, two Ghastly Demise and an Engineered Plague. Nitter seemed to gamble on Cornelissen being short on land, and he chose to put the two lands in a separate pile. The choice could be questioned as the Dutchman had a Familiar in play, and Cornelissen chose the pile with the three spells, indicating that he had enough lands.
 

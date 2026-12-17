@@ -85,7 +85,7 @@ With three rounds of swiss left these two Pro Tour fixtures have to go 2-1 to ma
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/natfra03/a939.jpg)
+![](https://i.ormos.uk/0a/ac/0aacd48af4242be892995edcd97e111d392d0970593974e9e14a6f57e435b57d.jpg)
 
 Both players had to take a mulligan, but Farid's six card draw was rather good in any case. He summoned a first turn Bird of Paradise, then put Squirrel Nests on Forests on both turns two and three. Gabriel Smothered the Bird and played a Psychatog.
 

@@ -65,7 +65,7 @@ This plan of design's caused some problems for development. First off, the Gold 
 
 The second problem with Gold is that development was very wary about counters that made mana of any color in a wedge set. What we worried would end up happening was that we would have four three-color wedge clans and one five-color clan. Development was pretty sure that if the Sultai made tokens, those would need to make colorless mana. And all of a sudden, we have a mechanic that looks almost identical to the Spawn tokens in *Rise of the Eldrazi*. In fact, many of the designers and developers who were still around from when that set was being worked on remarked about how similar the two paths for the mechanics were.
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/421_spawn1.jpg)
+![](https://i.ormos.uk/28/e6/28e6fd3fbd826c66cbb8d6ca527d6340ec74e474cf0b99967f5e92aabd8e8450.jpg)
 
 In the end, development highly recommended to design to kill Gold, and it did. I wouldn't be surprised to see the mechanic rear its head again in the future, but it will probably not be in a gold set. Or, at the least, it will be one of the primary mechanics of the gold set, not limited to one faction. I believe that Gold generating mana of any color is correct, and would be a good use for the primary color-fixing mechanic for Limited in a set, but there has to be some color balance for the mechanic.
 
@@ -99,7 +99,7 @@ That's an easy one. Much like how [Grim Lavamancer](https://web.archive.org/web/
 
 As an aside, [Tome Scour](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tome+Scour) was originally in *Magic 2015* instead of [Mind Sculpt](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Sculpt). After playing games with Empty the Pits at a more aggressive cost, we swapped the cards to make sure it wasn't too easy to power out huge delve spells on turn three or four. We did leave one card in that we knew would help a lot, though. When it comes to actually casting Empty the Pits, there is a card in *Magic 2015* that you might want to consider playing as a one-of in your control decks.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urborg,%20Tomb%20of%20Yawgmoth)](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg,%20Tomb%20of%20Yawgmoth)
+[![](https://i.ormos.uk/e2/c8/e2c8d392c84a19cc618b13bfdbbfdfb04857c1a592da7732e22154330cedcd59.jpg)](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg,%20Tomb%20of%20Yawgmoth)
 
 While we didn't put Urborg into *Magic 2015* to interact with Empty the Pits, we found that it let us add extra colored costs to the spell without the fear of making it uncastable in Standard, for at least the first year, and let us keep the cost at simply ![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg) (yes, we did investigate ![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg)) without worrying about the card being a dominant force in Standard for its entire lifespan.
 

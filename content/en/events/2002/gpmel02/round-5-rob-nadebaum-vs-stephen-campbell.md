@@ -77,7 +77,7 @@ Nadebaum and his Card Heaven team mates are arguably the best team in Victoria, 
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a939.jpg)
+![](https://i.ormos.uk/a6/9f/a69fc2a3b76affb122ac89582c2d886ae6f124c56ea1232d71fbc41492dd9bf8.jpg)
 
 After winning the coin flip Nadebaum elects to draw and Campbell responds by taking a mulligan. His new hand of 6 cards is far superior to his old 7 card hand and he casts a third turn morph which he trades with Nadebaum's third turn Nantuko Husk. Nadebaum is relieved when he finds out the creature is a Skirk Commando however he feels a little less cheerful after he sees a Wirewood Savage join the board on Campbells side. Over his next two turns Nadebaum cycles his Barkhide Mauler and his Krosan Tusker, refusing to play them and give Campbell any possible advantage from his Savage. Campbell solidifies his mana base by cycling his own Tusker and drops a Symbiotic Elf.
 
@@ -95,7 +95,7 @@ Tied 1-1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a940.jpg)
+![](https://i.ormos.uk/7a/8f/7a8f200406c738fd45063f57466922e76a1fcfa14ced977e126242cc2cfb5f74.jpg)
 
 After two pretty poor games the players comment that the first was decided by mana Flood and the second was decided by mana screw so chances are the third game should be a nice fair contest. Nadebaum disproves this point when he takes a mulligan and Campbell does his best by drawing swamps as his first 4 lands. Despite the land Screw Campbell manages to cast a turn 3 morph, which is met by a swat, and a turn 4 morph, which takes 2 from Nadebaums life while he solidifies his mana base with Explosive Vegetation. Campbell finds the forest he so desperately needs and drops a Wirewood Savage, forcing Nadebaum to once again cycle his Krosan Tusker.
 

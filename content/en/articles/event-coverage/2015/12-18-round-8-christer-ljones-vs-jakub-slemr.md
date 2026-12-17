@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/277.JPG)
+![](https://i.ormos.uk/ec/bb/ecbb1eb2ec8eff63c35da4511ecb9c288abc8c67d453bc46e5338b4b3916778d.jpg)
 
 Both Christer Ljones and Jakub Slemr went 5-1 on Friday, but lost their first round on Saturday. Ljones is playing the control black deck that has yet to be played successfully by anyone in the world other than Jon Finkel. Slemr is one of many top players who chose to run Wildfire. Slemr is also one of three world champions still playing and still in reasonable shape to win money or possibly make the Top 8 today - Budde is obvious, but can you name the other? Alexandre Blumke.
 

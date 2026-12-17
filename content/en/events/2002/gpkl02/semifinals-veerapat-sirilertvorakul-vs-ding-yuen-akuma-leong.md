@@ -82,7 +82,7 @@ render_recovery:
   - Soul Scourge
   occurrences: 30
 ---
-![](http://www.wizards.com/sideboard/images/gpkl02/a927.jpg)
+![](https://i.ormos.uk/a8/06/a806467f3a965580755f65f785285b84f708b46db9955d7ee60de43b7b093985.jpg)
 
 Street Fighter savvy readers may wish to partake of a comparison spectators made during this match. Akuma is, of course, Akuma, but Thailand's Veerapat Sirilertvorakul was quickly christened "Sagat". Unfortunately for him, it looked like he'd earn that giant scar in his match against Leong. Leong's red-black beatdown seemed tailor-made to beat Sirilertvorakul's black-blue-white control.
 

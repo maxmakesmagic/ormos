@@ -397,7 +397,7 @@ render_recovery:
   - Sickening Dreams
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/natjp03/a987.jpg) 大阪の中学時代からの旧友対決。
+![](https://i.ormos.uk/6e/ad/6ead3eb2b29f0b2e06b3d2755efbaba9599837355d7a6d9da3752ac247c6a8c5.jpg) 大阪の中学時代からの旧友対決。
 
 まずは、先ほどに続いてのフューチャーとなる森田。先ほどの勢いのままにこの試合を押し切れるか。  
  対戦相手の鹿田はあまり目立たないが GP やファイナルでベスト 8 が 2 回、ベスト 4 が 1 回と言う結果を残している強豪プレイヤーである。

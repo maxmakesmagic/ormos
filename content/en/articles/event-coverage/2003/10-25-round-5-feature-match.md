@@ -44,7 +44,7 @@ archive_source:
   sha256: 842a8c187108c735204190f64b7aaa4a6b5069b5a6e4fbf332df4abd11779fc9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/947.jpg)
+![](https://i.ormos.uk/15/dd/15ddb7f12a401ad7d86a8e9bab1a7fb14bb38a283a3b471b5eec5d8f53b1dd64.jpg)
 
 Mario made top 8 in [GP London](https://web.archive.org/web/20031025000000/https://magic.wizards.com/en/events/coverage/live-coverage-2003-grand-prix-london) a few months back. He is trying again in Lyon. Jeroen is da Gangsta from Holland during GP Lyon and does not want to talk about early accomplishments; he is here to win Lyon and doesn't want anything else on his mind...
 
@@ -60,7 +60,7 @@ Mario rolled a lucky number 13 on his D20 and made the choice to start.
 
 Both players were good to go.
 
-![Soul Foundry](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Foundry)
+![Soul Foundry](https://i.ormos.uk/c5/04/c504814585d2456acbb37700ba2bd5fb63c7ac97d4a9dd5aa148cc05fbb1ef5b.jpg)
 
 First plays of this interesting match were [Pyrite Spellbomb](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) and [Copper Myr](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr) on Jeroen's side and [Gold Myr](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) on Mario's side. When Mario sent his Myr to get a bite of Jeroen, no blocks were announced. Jeroen took 1 and Mario added a [Cathodion](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion) to the field, that got [Deconstruct](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct)ed in Jeroens turn. Mario could not do much with the mana so had to burn for 3, but not before Jeroen made good use of his 3 mana to build a [Soul Foundry](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry). He imprinted a [Neurok Familiar](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Familiar) with the idea to build a massive amount of 1/1 fliers and net him an occasional card or 2.
 
@@ -68,7 +68,7 @@ First plays of this interesting match were [Pyrite Spellbomb](https://web.archiv
 
 Kai Budde was playing Nicolas Herzog on the other feature match table and couldn't give Jeroen more than a headshake.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/949.jpg)
+![](https://i.ormos.uk/23/47/23475992b2372fba6261b29d786b1fc2aa7a06b30f6826e89a3b539cac693003.jpg)
 
 Mario, more a silent guy, at least in this match, was now at 16 thanks to the [Cathodion](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion) burning him and tried a [Pewter Golem](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem). The Golem got burned by the [Pyrite Spellbomb](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) in Jeroen's turn and a [Neurok Spy](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy) joined the fun. Mario passed the turn playing nothing and Jeroen made a [Neurok Familiar](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Familiar) token with the [Soul Foundry](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry) at the end of Mario's turn. The top card of Jeroen's library showed him an [Aether Spellbomb](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Spellbomb) and he happily added it to his hand. Jeroen served with the Spy and made another token, just to see if he could do that trick again. It got him a [Frogmite](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) that he could play for free and Jeroen's mood got a little better again.
 
@@ -84,7 +84,7 @@ Jeroen 1 - Mario 0
 
 Mario let Jeroen start game 2; interesting...
 
-![Tel-Jilad Chosen](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tel-Jilad+Chosen)
+![Tel-Jilad Chosen](https://i.ormos.uk/a9/41/a941f112912d45bc8c5743c67df48a09603a13e6c4e0972c2fcd97d1c06a0187.jpg)
 
 Jeroen wanted to take the tablecloth of the feature match area home to make more Gangsta clothes. "Add a little fur and I'm good to go, Mario..." Mario chose to keep quiet. Both players kept their hand.
 
@@ -100,7 +100,7 @@ Mario thougt for a long time and attacked with just the [Cathodion](https://web.
 
 In Jeroen's turn, the Slith became 3/3 after attacking and did 4 together with the Chosen, which could still do evil things, because of the fact that Mario only had artifacts in play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/950.jpg)
+![](https://i.ormos.uk/67/f5/67f5d85502d689cacca0d236f31a8a48106cecf754d0419098660895961edd96.jpg)
 
 Mario only had 3 lands and that caused Jeroen to tap the mana Myr in Mario's upkeep. Mario could only make a [Viridian Longbow](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Longbow) in disgust. When the next card, a [Soldier Replica](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+Replica), was made, but got [Deconstruct](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct)ed in the first mainphase of Jeroen's turn, Mario had seen enough of Jeroen's deck and conceded.
 

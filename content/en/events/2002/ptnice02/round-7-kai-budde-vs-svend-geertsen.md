@@ -141,7 +141,7 @@ render_recovery:
   - Tremble
   occurrences: 104
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a872.jpg)
+![](https://i.ormos.uk/6e/f9/6ef96009ac8ff485dbb592dd83820ebed0cee7f95fd3e9ad69edf03510d8635e.jpg)
 
 Kai Budde claims it's a lock now. Anytime he's ended day 1 at 6-1 or better, he's won the Pro Tour. He's guaranteed 6-1 at least, considering he's 6-0 coming in to this round.
 

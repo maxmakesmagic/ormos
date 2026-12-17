@@ -135,7 +135,7 @@ Whether they answer in whispers or shouts, I get to understand a little more abo
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghave%2C+Guru+of+Spores)](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghave%2C+Guru+of+Spores)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodfall+Primus)](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodfall+Primus)
+[![](https://i.ormos.uk/b2/e7/b2e7f61c72c2e5eb67c4a53c8a20c04480568168f1e80a2ac76e88760cfe9139.jpg)](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodfall+Primus)
 
 But *asking* about Ghave and persist yielded much more information; [Cauldron of Souls](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cauldron+of+Souls) is an entertaining interaction. Use the Cauldron to save some souls, then bring Ghave out to refresh everyone so they can be saved again! Recycling [Woodfall Primus](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodfall+Primus) is powerful; recycling [Mitotic Slime](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mitotic+Slime) is clever; recycling [Deranged Hermit](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Hermit) is hilarious. There's a place for everything, but I know which way I'm leaning.
 

@@ -58,7 +58,7 @@ Chin led with an impressive turn one: two [Memnite](https://web.archive.org/web/
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/t4_chin.jpg"></div>&#10;&#10;			<div><i>Jiann Hua Chin: Steely Deck, Iron Gaze.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/12/ac/12ac46158528d62a78531820076bc104967e1592b4a0cd547172a861632e6241.jpg"></div>&#10;&#10;			<div><i>Jiann Hua Chin: Steely Deck, Iron Gaze.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -72,7 +72,7 @@ Cameron's [Day of Judgment](https://web.archive.org/web/20110723000000/https://g
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/t4_cameron.jpg"></div>&#10;&#10;			<div><i>Maitland Cameron in Complete Control.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/20/5f/205fa5f7f19b3550daaaab5186c6857aaaa99963624ea14a7c8ca839622aafbb.jpg"></div>&#10;&#10;			<div><i>Maitland Cameron in Complete Control.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

@@ -82,7 +82,7 @@ Function: transitive verb
 
 **scriv·en·er**
 
-**![Scrivener](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrivener)**
+**![Scrivener](https://i.ormos.uk/7b/a0/7ba04294b603161ddeb85d64233296ebc8f66127f42a5ef707ec92a73b376eef.jpg)**
 
   
  From Merriam-Webster Online:  

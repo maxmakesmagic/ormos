@@ -80,7 +80,7 @@ Wise Wordsは、[SBJ](/en/events/2002/jpwelcome/sideboard-online-japanese-welcom
 
 ### ■ [Wise Words ? Zvi's Gambit](/en/events/2002/ww/wise-words-zvis-gambit)
 
-![](http://www.wizards.com/sideboard/images/PTOSA02/849.jpg)
+![](https://i.ormos.uk/8c/8d/8c8d0dbc0f54391c4cbc179e7fb92e3c76e828906c6b62c703ef6ba60d85d50c.jpg)
 
 Gary第二段。しかし、Garyは精力的に記事をupしますねぇ。是非**いつか**見習いたいものです。いつかね。で、この記事はいいネタ使ってます。PT東京での優勝を始め素晴らしい戦績を残しているZvi。その彼が、開催間近な Pro Tour Nice で**興味深い試み**にチャレンジしちゃうというのです。 その試みとは、
 
@@ -103,7 +103,7 @@ DCIマネージャーである Jeff Donais による記事。**取り扱い厳�
 
 この記事のポイントはただ一つ。 
 
-![](http://www.wizards.com/sideboard/images/GPNAP02/948.jpg)
+![](https://i.ormos.uk/95/5d/955dc10dfbd41307eca0deb03673f4cff5f34ed6a40c653330af3e260f951310.jpg)
 
 皆さんも、これに負けない被写体っぷりを競って欲しいものということは特にありません。
 

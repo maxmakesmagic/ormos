@@ -103,7 +103,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/cornelissen.jpg)
+![](https://i.ormos.uk/e6/80/e680fc8caabea6838e0419926287a0593c81ca5ccbc376eb28e4a0638470c05f.jpg)
 
  
 
@@ -147,7 +147,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/black1.jpg)
+![](https://i.ormos.uk/66/86/6686328647c36b2c6c48ab319d90d457474061f31384b28b7043d326094cc9cd.jpg)
 
  
 
@@ -236,7 +236,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/degan.jpg)
+![](https://i.ormos.uk/0f/f3/0ff3febed73519fd9a8bf36416dd957189cf44f966eda25bcccd3709ea3c9dfc.jpg)
 
  
 

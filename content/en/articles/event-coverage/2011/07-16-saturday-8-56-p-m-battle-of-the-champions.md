@@ -44,7 +44,7 @@ archive_source:
   sha256: 79d700723f15cf20670bb63d65396c5f1b59b3fbd301040ce3fe90324ff72f63
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/blog%203%20champions.jpg)
+![](https://i.ormos.uk/6f/2d/6f2d55a500859a855694956afe60eb235c6544866fa761dfdc6ba6fed0cd3af8.jpg)
 
 With the main event over for the day, it's time to turn our attention to the Battle of the Champions. This has been generating a lot of interest in Japan, and it's a pretty neat idea all round, which could easily spread to other Nationals over the next few years. Here's the English version of what appeared on our sister site a few weeks ago:
 
@@ -64,7 +64,7 @@ There are going to be some fantastic matches played out over the next two evenin
 
 ### Battle of Champions Feature Match: Shuuhei Nakamura vs. Masashi Oiso
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/blog3%20battle%20of%20the%20champions.jpg)
+![](https://i.ormos.uk/19/df/19df9b10853c90488582dbf69a8ea10a061115a85ba2ba74dd3d35d2f5b0f336.jpg)
 
 An incredible start to the Battle of Champions saw these two towering titans of the Japanese *Magic* scene come face to face in the feature match area. Oiso: SIX Pro Tour top 8s. NINE Grand Prix top 8s. National Champion of 2008. Nakamura: FIVE Pro Tour Top 8s. SEVENTEEN Grand Prix top 8s, with three titles. Player of the Year 2008, and National Champion of 2009.
 
@@ -88,7 +88,7 @@ Oiso continued to threaten, dropping Nakamura to nine, before making [Blood Ogre
 
 Prepare for either an amazing comeback, or a very quick end...
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/blog%203%202011_national_d1%20253.jpg"></div>&#10;&#10;			<div><i>Masashi Oiso loving the battle</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/1c/96/1c9650d94d5a558232e50bd46ae3dda20d42fc650c23c96e597a10535eca43e7.jpg"></div>&#10;&#10;			<div><i>Masashi Oiso loving the battle</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Oiso wasn't done, firing burn spells to drop Nakamura to five, and casting [Stingerfling Spider](https://web.archive.org/web/20110716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stingerfling+Spider). [Belltower Sphinx](https://web.archive.org/web/20110716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belltower+Sphinx) arrived for Nakamura, allowing Oiso to cast [Chandra's Outrage](https://web.archive.org/web/20110716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage). It didn't kill the Sphinx, but it did put Nakamura to just three life. Surely Oiso couldn't beat the planeswalker? He cast another [Chandra's Outrage](https://web.archive.org/web/20110716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage) at Gideon, and now Nakamura was at one.
 

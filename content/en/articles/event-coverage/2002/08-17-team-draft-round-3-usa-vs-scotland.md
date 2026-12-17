@@ -44,7 +44,7 @@ archive_source:
   sha256: e5f56237f0e87934d2b89f82c20342b076d71dfa74738c87004c5b5ff1a526ba
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a636.jpg)
+![](https://i.ormos.uk/85/b6/85b6de91aab36b2a1c4c7263781050ffd43e29f57ce25d93f7f4595d241ad238.jpg)
 
 While the big guns—Germany, the Netherlands, Sweden, and Argentina—beat the daylights out of each other at the top of the standings, the all-but-forgotten USA had put together two impressive 3-0 sweeps over Norway and Ireland and was still in contention (at least mathematically) should Germany continue to win.
 
@@ -68,7 +68,7 @@ The *Odyssey* pack Franz opened contained a [Shadowmage Infiltrator](https://web
 
 Going into *Torment*, all that was evident about the Americans' decks was that Franz was red, Harvey was blue, and Ranks was black. They each had a few cards of several other colors, but they'd need to commit quickly.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a635.jpg)
+![](https://i.ormos.uk/63/59/6359d4e5844ecf7de56c1cb2d6d53dfddb4932205f72acb3dfb0b2233130ab10.jpg)
 
 Campbell abandoned green really quickly when *Torment* came around, taking three [Faceless Butcher](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faceless+Butcher)s and two [Barbarian Outcast](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Outcast)s. On the other side, Harvey committed to green with a [Possessed Centaur](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Centaur), which would be even better if he could manage a black splash. Ross picked up a [Possessed Nomad](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Nomad), giving him even more incentive to splash black.
 
@@ -80,7 +80,7 @@ Penman opened the first *Judgment* pack and selected a [Treacherous Vampire](htt
 
 Ranks grabbed two [Phantom Tiger](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Tiger)s early, plus and [Ember Shot](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Shot) as a way to kill Butchers, so it looked like his new plan was to go black/green splash red. He ended up with a [Treacherous Vampire](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treacherous+Vampire) to fill out his deck from a pack that contained a [Spelljack](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spelljack) for Harvey and a [Swelter](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swelter) for Franz.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a634.jpg)
+![](https://i.ormos.uk/de/a7/dea76cdca346274186df7945d3bad315f1bbedb868ee5a377d7ffa73e1dca7ed.jpg)
 
 Franz's deck got significantly better with [Commander Eesha](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commander+Eesha) and a [Phantom Flock](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Flock) right at the end. Harvey was now splashing white into this U/G deck, but Penman counterdrafted an [Anurid Brushhopper](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Brushhopper) from the last pack.
 

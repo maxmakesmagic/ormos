@@ -44,7 +44,7 @@ archive_source:
   sha256: 285e4c85f1eaa2ee1e55627058c3b5c39cc0322aa76f87afaed14d9186794f0a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/731.jpg)
+![](https://i.ormos.uk/58/68/5868751d7dc1ff4034caa0992dc1b71eb3d20e785cd30931c6338dc8b7941d10.jpg)
 
 What better way to learn about a draft format than watch the eight players who proved to be most successful at it duke it out for the top prize.
 
@@ -56,7 +56,7 @@ Over the next several packs, players set into the following colors:
 
 Creech: W/U  
  Gurney: B/R  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/734.jpg)Ekebom: B/U  
+![](https://i.ormos.uk/48/92/4892c79e5cdf060c4b3049861e635ebca487b78ed52b5b41af91e526053bb3b6.jpg)Ekebom: B/U  
  Cornelissen: R/G  
  Pustilnik: U/W  
  Finkel: R/B  
@@ -78,7 +78,7 @@ The players cooperated with each other most of the time. Although Gurney and Eke
 
 Creech and Rose are from the same city, and play at the same store. Creech was well aware of Rose's liking for black-red. This may well have been part of the reason for him drafting a white card first, setting himself up perfectly in between two black-red players.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/729.jpg)
+![](https://i.ormos.uk/6f/e2/6fe25f81c120359553336f14810f9a8dde98ebfe6f8f528a6002bee662fdc5f7.jpg)
 
 Cornelissen and Pustilnik cooperated fully, never taking a card away from each other throughout the draft. This well may have resulted in them having the best two decks on the table. Gurney and Finkel both drafted very solid decks that will result in their match being very, very close.
 

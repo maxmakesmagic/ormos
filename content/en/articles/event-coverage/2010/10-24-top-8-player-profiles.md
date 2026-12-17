@@ -44,7 +44,7 @@ archive_source:
   sha256: 5e9e2cc4f198037fad7f25ffa59c3ae0fcba932ef933766679f433f5a7718feb
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/gptor10/top8-pat%20cox.jpg)
+![](https://i.ormos.uk/22/a1/22a1dfe7a7203291f6086e3f00ce3ec053336c65a234d3ebff31335ab63f5ef2.jpg)
 
 *Pat Cox*
 
@@ -76,7 +76,7 @@ render_recovery: []
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gptor10/top8-stephen%20zhang.jpg)
+![](https://i.ormos.uk/7d/ae/7daebbdeb4e372ea0f5410edb225dbbd1d8897c2e2a5677330dfd998122c037b.jpg)
 
 *Stephen Zhang*
 
@@ -108,7 +108,7 @@ render_recovery: []
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gptor10/top8-ben%20stark.jpg)
+![](https://i.ormos.uk/5e/55/5e5537bbe8d9cdea048e8016f656a10e876fb877ca21b81bd33326e557c9ecd9.jpg)
 
 *Ben Stark*
 
@@ -140,7 +140,7 @@ render_recovery: []
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gptor10/top8-brad%20nelson.jpg)
+![](https://i.ormos.uk/64/49/64492b13d85f81d43a3ed9ccafcb3d4b4402b9573c78d3a982ae068b48dbbbea.jpg)
 
 *Brad Nelson*
 
@@ -172,7 +172,7 @@ render_recovery: []
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gptor10/top8-david%20howard.jpg)
+![](https://i.ormos.uk/14/4a/144a206f522c8a97a44e76a56ca9c1caed34dd9946094dd79adb2907b883d501.jpg)
 
 *David Howard*
 
@@ -204,7 +204,7 @@ render_recovery: []
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gptor10/top8-dustin%20faeder.jpg)
+![](https://i.ormos.uk/08/1f/081f884fca054612fb73da94ff8c01435dc0729a575cdae8877751cc5f8ce909.jpg)
 
 *Dustin Faeder*
 
@@ -236,7 +236,7 @@ render_recovery: []
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gptor10/top8-eric%20froehlich.jpg)
+![](https://i.ormos.uk/d9/45/d945eb2295c5b83aa5975bde72926ae5f48cd6aad86b70dc2900e059c5af3cd0.jpg)
 
 *Eric Froehlich*
 
@@ -268,7 +268,7 @@ render_recovery: []
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gptor10/top8-jon%20smithers.jpg)
+![](https://i.ormos.uk/df/92/df9285b24fc742de9f8ed638566b8058ee3e8212d096ed2143075f710028a32f.jpg)
 
 *Jon Smithers*
 

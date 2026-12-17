@@ -76,7 +76,7 @@ render_recovery:
   - Detonate
   occurrences: 67
 ---
-![](https://www.wizards.com/sideboard/images/aunat04/fm1_1.jpg) Ben Seck has come to the feature match area equipped with a nice earflap hunting hat. He says that's the key for him, keeping him on his toes and that it makes him feel like a character from Fargo. Chris Allen on the other hand says that it's no big deal as he's played Satoshi before, a player famous for his hats. Allen reflects for a moment, "Hey wait…. he beat me… maybe it was the hat".
+![](https://i.ormos.uk/66/53/6653d65ad543d93a6d3dc5ff044739c14bc551adf1dffef5e0f23c2ccc68458c.jpg) Ben Seck has come to the feature match area equipped with a nice earflap hunting hat. He says that's the key for him, keeping him on his toes and that it makes him feel like a character from Fargo. Chris Allen on the other hand says that it's no big deal as he's played Satoshi before, a player famous for his hats. Allen reflects for a moment, "Hey wait…. he beat me… maybe it was the hat".
 
 Allen lost the die roll and Seck elects to play first. Fully aware of the ramifications of being a feature match Allen chooses to flip the play mat.
 
@@ -94,7 +94,7 @@ Allen leads 1-0
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm1_2.jpg)
+![](https://i.ormos.uk/f7/ad/f7adfd6c08984d8f40de746951108b5e108bf894b86bfcd9a9f0257be838d3bf.jpg)
 
 Seck once again elects to play first but Allen decides to send his hand back. After seeing his next grip Allen comments "worst 6 ever" sending them back too. Seck starts out with a Chrome Mox, imprinting Thoughtcast, and then plays out a Dwarven Blastminer first turn, hoping to destroy Allen's mana base. Allen plays out a Welding Jar and a Nexus, using the Welding Jar to protect his Nexus from an upkeep happy Blastminer. He doesn't draw the red land to make bolting the miner possible and passes he turn after playing out his Vault of Whispers. Seck drops out two Frogmites and then once again uses the Blastminer to eat a land, this time it works destroying the Vault. Allen plays out a Seat of the Synod and then an Arcbound worker, Taking 5 as the Nexus from Seck and the two Frogmites crunch in. 
 

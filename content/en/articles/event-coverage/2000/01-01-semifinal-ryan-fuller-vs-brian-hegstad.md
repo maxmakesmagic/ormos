@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a886.jpg)*Ryan Fuller vs. Brian Hegstad*
+![](https://i.ormos.uk/62/b9/62b98d9396388ed74585898f312714c3e6d1d5f95774288a22bc16bedf4d9b26.jpg)*Ryan Fuller vs. Brian Hegstad*
 
 Canada's favorite son, Ryan "The Flash" Fuller has a virtual ten thousand dollars stuffed in his virtual pockets. Brian "Turbo" Hegstad of the US of A is in a similar position. They met on Saturday to do mortal combat. To the winner, a chance to face the winner of Humpherys/Walamies, and at least five thousand more. To the loser, the satisfaction that can only come from having sat still for over two hours.
 
@@ -87,7 +87,7 @@ Hegstad boarded in his four Meddling Mages, taking out three Wrath of God and a 
 
 It was a Peek war for Game 2. Hegstad was on the wrong end. He needed his Peeks to go through to find him land. Fuller, having seen Hegstad's lack of land with a Peek of his own, was happy to tap out for Undermine. Hegstad's untapped Brushland and Disrupt in hand mocked him.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a885.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/b5/c4/b5c4a1bfcc01876cb3e52ca5291a0c61fd28d33c7bd6bdef2daa98ae76ea82b2.jpg)*Ryan Fuller*
 
 He failed to draw land on his turn, and when he Peeked again, Fuller Lapsed it. Then he did it again. The third time, Hegstad didn't even bother Peeking, for fear of being Peek-locked. He drew another non-land.
 
@@ -109,7 +109,7 @@ He did the same the following turn. With Fuller still trying to get to a reasona
 
 Fuller drew his second Psychatog and played it. Hegstad Lapsed. Fuller tried another. It resolved, but only because Hegstad had Repulse.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a887.jpg)*Brian Hegstad*
+![](https://i.ormos.uk/82/d8/82d821f4c7b51cf8c901d98c551e2f7ea7c23b6d16625999ec57ddafd0597952.jpg)*Brian Hegstad*
 
 The game started rolling. Hegstad once again felt the novelty of the attack phase. Fuller went for his 'Tog again. It was Counterspelled. The second one was Lapsed, with Hegstad cycling a Disrupt. Predict put it in the graveyard and netted Hegstad two cards.
 

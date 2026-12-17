@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/fm19_1.jpg)
+![](https://i.ormos.uk/dd/af/ddaf729ec711505caad91854f23d5e268f07f6048f9c0dd0b699b6e19b97a839.jpg)
 
 You may not be familiar with Tomohiro Yokosuka, but he has a Pro Tour Top 8 to his name. Now, he's two rounds away from playing in tomorrow's Top 8, and adding more to his reputation. Yoshitaka Nakano is a local player from Osaka, who playtests with Tsuyoshi Fujita, Masahiko Morita and Masashiro Kuroda. With that kind of backup, success shouldn't be surprising. This is not to say that he's lacking playskill either, as he made Top 8 at Grand Prix Hiroshima.
 
@@ -63,7 +63,7 @@ Yokosuka- 0 Nakano- 1
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/fm19_2.jpg)
+![](https://i.ormos.uk/8e/6b/8e6b9370d5dcc9288612317a69de1785f1f7bf8ba9bab8477d081b0e12d35804.jpg)
 
 Once again, Yokosuka mulliganed to six. He winced at his new hand, and decided to keep it after some agony. Nakano had a first turn Prospector, and Yokosuka slid the top card off of his library. He paused, looked at it, and sighed as he realized it wasn't a land. A second land came a turn later, but even after cycling Renewed Faith, Yokosuka was stuck. Meanwhile, Nakano accelerated Clickslither out thanks to the Prospector. A second one came out on turn four, and Siege Gang Commander on turn five ended the game.
 

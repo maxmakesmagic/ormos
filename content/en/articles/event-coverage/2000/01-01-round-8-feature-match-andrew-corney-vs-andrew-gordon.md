@@ -48,7 +48,7 @@ Playing potentially one of the most lopsided games of the environment, Corney's 
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/945.jpg)
+![](https://i.ormos.uk/01/4d/014d19bd837a2f5d700c8f74be999da519b78c656d1fb71ca75278f240b07108.jpg)
 
 The game began with Corney taking a mulligan and both players laying islands for the first 4 turns of the game, with Gordon opening oh his turn with a Troublesome Spirit. Corney was unable to counter and cast a Fact of Fiction and the end step, netting himself a Swamp, an Island and an Underground River over an Accumulated Knowledge and a Counterspell. The split was obvious as Corney had no swamps in play yet; the only question was whether it was wise to include the island with the black mana.
 

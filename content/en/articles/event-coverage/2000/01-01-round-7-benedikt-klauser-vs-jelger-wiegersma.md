@@ -44,7 +44,7 @@ archive_source:
   sha256: 9cb2e6c8d6ffaead09dfa447bfec1e11919434dd33d474f0de9001b0ecbcd715
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/934.jpg)*Benedikt Klauser vs. Jelger Wiegersma*
+![](https://i.ormos.uk/99/77/997768773b7e7266a38a47f4f1f1e15c65403f4f8887ecc6647100a4da5cddd9.jpg)*Benedikt Klauser vs. Jelger Wiegersma*
 
 Both these players are quite well known Pro Players. Benedikt has two Pro Tour top eights in Worlds 2000, and Chicago 1998, where he finished fourth both times. On top of that, he is Austria's National Champion. Jelger's results are solid but not quite so impressive, as he has two Pro Tour top 16s, the most recent in Barcelona this year. This is also Klauser's home Grand Prix, as he hails from the city of Vienna.
 
@@ -58,7 +58,7 @@ Jelger played a Patriarch's Desire on the Childhood Horror, but Benedikt kept it
 
 Jelger Wiegersma 1 - Benedikt Klauser 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/936.jpg)*Benedikt Klauser*
+![](https://i.ormos.uk/1b/ef/1befefad57b56dddb0dc668246b441ac1100617d944461bf7a84cbcd2070260f.jpg)*Benedikt Klauser*
 
 ### Game 2
 
@@ -70,7 +70,7 @@ Jelger didn't have a combat trick, so the creatures merely traded. Benedikt play
 
 Jelger Wiegersma 1 - Benedikt Klauser 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/935.jpg)*Jelger Wiegersma*
+![](https://i.ormos.uk/48/e2/48e2040575b26c21ab7c7b0592b1c8db03023cb6658663089a57cfc79beb1deb.jpg)*Jelger Wiegersma*
 
 ### Game 3
 

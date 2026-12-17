@@ -311,7 +311,7 @@ render_recovery:
 ---
 先月行われたグランプリ・大阪で、12回目のグランプリベスト８とチーム戦2度目の優勝を手に入れた**森田 雅彦**。グランプリベスト８入賞の数では**石田 格**も負けてはいないのだが、優勝2回分森田が上回っているので、彼こそが日本の「キング・オヴ・グランプリ」と言えるだろう。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jd1.jpg">&#10;      <i>Magica Reina(NZL)と森田 雅彦(大阪)</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/be/61/be61b0b7d5c0bb8df039a8b8f61a21ff9f5f66274a859185361f2649aa76d937.jpg">&#10;      <i>Magica Reina(NZL)と森田 雅彦(大阪)</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 今回のロチェスターでは7人卓なのだが、同卓には**Gabriel Nassif** 、**Raphael Levy**、**射場本 正巳**と強豪が揃い、非常に濃い卓となった。
 

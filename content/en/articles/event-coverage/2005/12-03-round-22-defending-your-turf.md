@@ -46,7 +46,7 @@ render_recovery: []
 ---
 It takes a very specific set of circumstances, but the Slovak Republic is within shouting distance of the team finals. First, America has to beat Norway, because if they draw, the best Slovak Republic can get is third. So if America beats Norway, then all the Slovak Republic has to do is win its match against Japan. Sounds easy, right?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm22_slovak.jpg)*The Slovak Republic had a chance to make it to the finals.*
+![](https://i.ormos.uk/02/8c/028ce0bfed5ad226f6b4ad3076948438b463ffacd8cf6a955f233765800b93b3.jpg)*The Slovak Republic had a chance to make it to the finals.*
 
 Japan started strong with Takuma Morofuji going into Boros in the B seat, and Masashi Oiso into Dimir in seat C. The Slovak Republic also settled into their roles early, with Ivan Floch in seat A taking Boros, Robert Jurkovic in seat B picking up Golgari, and Marian Takac taking what appeared to be a match for Oiso's Dimir in seat C. This left Golgari open for Ichirou Shimura, who was more than happy to with a [Savra, Queen of the Golgari](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savra%2C+Queen+of+the+Golgari) as his center piece.
 
@@ -74,7 +74,7 @@ Robert Jurkovic seemed confident that he could take out Takuma Morofuji with his
 
 Jurkovic seemed to know what he as talking about when he quickly overran Morofuji in Game 1 of their match with a horde of tokens, imps, and wurms. All Morofuji had to put in the path was an Arced [Goblin Spelunkers](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Spelunkers). He had mustered [Ordruun Commando](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordruun+Commando) but it was taken out by a [Keening Banshee](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Banshee). In the Oiso match there was a [Vedalken Entrancer](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Entrancer) in play on Takac's side of the board, but except for that he was out of action and hoped to ride the mill plan to victory.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm22_oiso.jpg)*Oiso took care of business in his match.*
+![](https://i.ormos.uk/cb/ff/cbffe2faec5d891e843a106c07e03a231ad8a760ef9dcd398ee19ee8606c83ce.jpg)*Oiso took care of business in his match.*
 
 Oiso had killed pretty much everything else that Takac threw out there with either [Clinging Darkness](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clinging+Darkness), [Last Gasp](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp), or a pair of [Keening Banshee](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Banshee)s. He dug through his deck - ignoring the Entrancer - with [Compulsive Research](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) and [Bloodletter Quill](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodletter+Quill) until he found [Halcyon Glaze](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halcyon+Glaze) and bashed Takac to death. Ivan also got out to a quick win over Ichirou when his white red dudes showed up en masse while Ichirou's lands did the same.
 
@@ -96,7 +96,7 @@ Ichirou - 0 Ivan - 2
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm22_draw.jpg)*The match ended in a draw, which was good enough for Japan.*
+![](https://i.ormos.uk/3d/c7/3dc77d8b2c36f5975b7d9d60cd15432e35ac0919c28c60c8282ba7f60c849d3d.jpg)*The match ended in a draw, which was good enough for Japan.*
 
 Robert did not seem to understand the time constrictions he was under and took almost two minutes to sideboard and shuffle his deck. Morofuji was simply playing not to lose at that point and that is exactly how it played out with neither player able to deal 20 in five minutes plus five extra turns.
 

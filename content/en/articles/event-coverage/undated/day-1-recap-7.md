@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/967.jpg)
+![](https://i.ormos.uk/ea/3d/ea3dcae53a865f179b6b2dda543d1241d3ac58f0434d842df8b1aab633bc4099.jpg)
 
 The big story on Day 1 was Alex Shvartsman. The Grand Prix superstar who has been criticized for not having any Pro Tour Top 8's on his resume is the only 5-0 player in the field. Shvartsman is the only person running Weatherlight in BYOB and he did it for Lava Hounds (prompting many to ask 'Who let the dogs out?' in horrible rhythm). The Invitational M.V.P. so far, however, isn't even competing. Australian Ben Seck (known as TBS (for 'The Ben Seck') on IRC) has been an amazing host. He leads players to dinner, finds the cards they need for their decks, found a gym and arranged a basketball game, and has been an all around great guy. Over 100 cards from his personal collection got played in rounds 4 and 5 on Thursday. 
 

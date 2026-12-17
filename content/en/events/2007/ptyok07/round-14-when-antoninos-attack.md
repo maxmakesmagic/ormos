@@ -89,7 +89,7 @@ Masashi Oiso and his opponent each came into this round fighting for Top 8 here 
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R14_PPC.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino cracks jokes at feature matches he isn't even there for.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5a/34/5a34192d6ab2190078e5fe6ef6cb38d81d7d0f8ce8394047ae8b5a349ed87142.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino cracks jokes at feature matches he isn't even there for.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Oiso had the first plays of the match, having won the roll, in spite of a mulligan. A Wall of Roots enabled Search for Tomorrow to be suspended and then accelerated a Call of the Herd, which created a 3/3 Elephant token, represented by an Antonino De Rosa Pro Player card proudly declaring "Masashi for King." 
 
@@ -111,7 +111,7 @@ Echeverria Paredes 1, Masashi Oiso 0
 
 For Game 2, Oiso was very much in control of the tempo of things, with a turn-two Prismatic Lens accelerating a Mwonvuli Acid Moss on his opponent's Island, which in turn allowed for a Spectral Force the turn after. Damnation (accelerated by a storage land) put paid to this first threat, but Oiso was quick to reload with Harmonize, then a Wall of Roots. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R14_Oiso_Paredes.jpg">&#10;      </div>&#10;      <div>&#10;        <i>José Luis Echeverria Paredes gives Masashi Oiso the ol' Chilean Ninja Cut.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/41/50/4150b49d5d5fe57f14f46e0d13169e464409fa4f05321a7f7729b0b5587ae585.jpg">&#10;      </div>&#10;      <div>&#10;        <i>José Luis Echeverria Paredes gives Masashi Oiso the ol' Chilean Ninja Cut.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 José had a Plague Sliver, looking to take the beatdown path, but was trumped by Spectral Force. This was considerably more of a clock on the board, especially with the new Juzam's help from pain and simply being a black permanent. Serrated Arrows further complicated things for the Chilean player, who played a land and passed his turn. He took the full 8 from Spectral Force but won back 5 of it with a Tendrils of Corruption to kill Wall of Roots. 
 
@@ -125,7 +125,7 @@ Echeverria Paredes 1, Oiso 1
 
 For the final game, José wished his opponent luck and kept his opening 7. Oiso was not so fortunate, and had to mulligan once. José was on the play for the first time in the match and led with a quick Shadowmage Infiltrator, who got to beat in unimpeded. Oiso's first play was Mwonvuli Acid Moss on one of his opponent's Islands, leaving the Chilean with Island, Dreadship Reef and Terramorphic Expanse. Between the Acid-Moss and Search for Tomorrow, Oiso quickly got up to six lands in play but was well behind on cards in hand as Jonny **Magic** drew José many extra cards and Think Twice did the same. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R14_Paredes.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Echeverria Paredes is the sole Chilean present.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6b/03/6b0301794078b158fb6468ad7daaa5d73b39a18f746742882949cae00f39ea20.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Echeverria Paredes is the sole Chilean present.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The Acid-Moss plan continued. Cards in hand could be of limited use while José's mana was restricted, and this is what Oiso endeavoured to do, though he faced an uphill battle in the face of extra mana producers such as Prismatic Lens coming from the Chilean.
 

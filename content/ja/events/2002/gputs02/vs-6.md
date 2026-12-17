@@ -421,7 +421,7 @@ render_recovery:
   - Meddle
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gputs02/920.jpg) 長いプレイヤーキャリアながら、今回が初のグランプリベスト 8 となる橋本。  
+![](https://i.ormos.uk/e9/d4/e9d487ab3f1dbd1ab42c41fc07cdb66f1a8b079150b96b28a20e0ba2ba0e052b.jpg) 長いプレイヤーキャリアながら、今回が初のグランプリベスト 8 となる橋本。  
  そのチャンスを最大限に生かしきったといってもいい完璧な白赤デッキをドラフトした上で、そのポテンシャルを存分に見せつけて決勝まで勝ち上がってきた。
 
 かたや中村は神戸、名古屋、それに今回の宇都宮と 3 回目のタイトル挑戦となる。
@@ -455,7 +455,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gputs02/922.jpg) 《栄光の探求者/Glory Seeker》、 2 体の変異クリーチャーからなかなかの滑り出しを見せた橋本。
+![](https://i.ormos.uk/1b/26/1b26e8c7e9c4c9836851bb8f5ecffd5c1533d9c6ae4cd62041dbd27934716c3a.jpg) 《栄光の探求者/Glory Seeker》、 2 体の変異クリーチャーからなかなかの滑り出しを見せた橋本。
 
 だが中村は軽量クリーチャーを展開することは出来なかったものの、《霧衣の壁/Mistform Wall》に《溶岩使いの技/Lavamancer's Skill》でそれに応える。  
   
@@ -479,7 +479,7 @@ render_recovery:
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gputs02/921.jpg) 後手橋本の《戦場の衛生兵/Battlefield Medic》スタート。  
+![](https://i.ormos.uk/de/b1/deb1ccc051e9d8200b4d4992d7d95c5769b90c722717c97ceeb9d5b796f8512b.jpg) 後手橋本の《戦場の衛生兵/Battlefield Medic》スタート。  
   
  その後中村が変異クリーチャー、橋本が《疾風衣の侵略者/Gustcloak Harrier》と展開したところで中村の土地がストップ。  
  しかも青マナが出ない事故っぷりで、やむを得ず変異クリーチャーに《溶岩使いの技/Lavamancer's Skill》をエンチャントするも《ショック/Shock》で除去される。

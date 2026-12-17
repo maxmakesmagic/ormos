@@ -886,7 +886,7 @@ Whew.
 
 In the Top 8 I drafted a strong U/G Splice deck, but ultimately petered out in the quarterfinals.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat02/846.jpg"><br><i>Zev Gurwitz and “MikeyP”, US Nationals ‘02</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7c/5c/7c5c8dfaf5bf2fedd13f40b739d11327d26e9b704da5695c5c410632a3ea4d92.jpg"><br><i>Zev Gurwitz and “MikeyP”, US Nationals ‘02</i></td>&#10;</tr>&#10;</tbody></table>
 
 After smashing game 1, my opponent destroyed me with the inimitable Hanabi Blast in game two; I stalled in game three. After taking huge tempo advantage and reducing the opponent to two life with an opportune Strength of Cedars, I was never able to do the last couple of points as he clogged the board. My opponent started drawing two cards a turn with Jushi Apprentice while I drew land after land. After several turns of doing nothing, I eventually got destroyed by Kami of Fire's Roar and a flyer with double Uncontrollable Anger attached. I had several ways to immediately win in my deck, but unable to block, I died in four swings.
 

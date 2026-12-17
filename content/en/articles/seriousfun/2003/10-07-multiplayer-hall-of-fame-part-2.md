@@ -105,7 +105,7 @@ Readers who just ask "Why didn't you put \[insertcardhere\] on the list?" will g
 
 You all deserve nothing less.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_aa92_pic1_en.jpg)
+![](https://i.ormos.uk/ee/9e/ee9e73ce381fb3b295f09177a5462a74288173be259797f286340e6be60d47cc.jpg)
 
 As we opened the Hall, [Glory](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory) topped white and [Zur's Weirding](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) topped blue. This week, we'll look at black, red, and land cards.
 
@@ -199,7 +199,7 @@ Here are the top ten cards in red's Hall. They tend to be enchantments, and they
 
 And yet it's not the top of the heap, when it comes to red creatures…
 
-**6\. [Bloodfire Colossus](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Colossus)**. With an activation cost of a mere ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif), and reanimation possibilities ranging from [Dawn of the Dead](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+of+the+Dead) to [Reya Dawnbringer](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reya+Dawnbringer), the Colossus is an absolute machine. The threat of an [Inferno](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno) can very quickly turn the tide of a late game, once everyone is at or near six life. If that happens, you may want to have a bit of instant lifegain handy, because someone is going to try to force you to end the game in a draw.
+**6\. [Bloodfire Colossus](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Colossus)**. With an activation cost of a mere ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif), and reanimation possibilities ranging from [Dawn of the Dead](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+of+the+Dead) to [Reya Dawnbringer](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reya+Dawnbringer), the Colossus is an absolute machine. The threat of an [Inferno](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno) can very quickly turn the tide of a late game, once everyone is at or near six life. If that happens, you may want to have a bit of instant lifegain handy, because someone is going to try to force you to end the game in a draw.
 
 The artwork on this card is also terrific. This one just fires up all my cylinders.
 

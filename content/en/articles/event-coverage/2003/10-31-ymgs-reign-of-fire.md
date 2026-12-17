@@ -46,7 +46,7 @@ render_recovery: []
 ---
 A good number of jaws had to be picked up off the ground this morning when Jon Finkel strolled in and sat down for his first match of the day wearing a Your Move Games polo shirt. He is just the last in a long line of free agents that YMG has 'signed' over the past year. Brian Kibler, Eric Froelich, Gabe Walls and Jeff Cunningham are just a few of the other big names that are sporting the red and black.
 
-![Food Chain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Food+Chain)
+![Food Chain](https://i.ormos.uk/86/9e/869ed5a4839e79e9c08ed1e1dd8135bbe1d3670fdca5d60e39e02dd15215c921.jpg)
 
 As the team has grown to incorporate some of the best young talent in the game so have the problems associated with any large group. YMG has been plagued by tech leaks. Early on in playtesting, Tom Guevin built a tricked out version of the Gob-Vantage deck that featured [Food Chain](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain). In uncharacteristic YMG fashion the whole team got behind the deck and began the process of fine tuning and preparing a sideboard.
 
@@ -66,7 +66,7 @@ Guevin, who had designed the original [Food Chain](https://web.archive.org/web/2
 
 Rob Dougherty was asked about the leaks but he was unusually terse, "I cannot comment." He had just dropped his third match of the day in a three game set to Dave Williams. The deck that beat him? [Food Chain](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain).
 
-![Isochron Scepter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)
+![Isochron Scepter](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)
 
 In the end the squad ended up playing an array of different flavored decks. The most popular choice on the team was Scepter-Oath. It started out as a straight blue-green Oath deck with [Isochron Scepter](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) that was put forth by Zvi and Justin Gary. After the [Food Chain](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain) leak the team was in search of a deck that could beat their previous best deck and they took another look at the deck.
 

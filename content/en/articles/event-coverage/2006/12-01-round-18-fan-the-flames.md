@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Going into the final round, there is quite a tussle for the final few spots in the Top 8. While there are some players that are locks for Sunday play, the same cannot be said for Paulo Carvalho and Christian Flaaten with just one match to go. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/r18_carvalho_flaaten.jpg)*A spot in the Top 8 sat in the balance.*
+![](https://i.ormos.uk/3d/07/3d0752df4ed1a4a498dc7b5210297a1c6074b8bf01895b9b9f5e1020d77e37b9.jpg)*A spot in the Top 8 sat in the balance.*
 
 After some careful standings checking it just looked like too much of a gamble to go with an intentional draw for Christian, meaning that there would be quite a battle in the final round.
 
@@ -96,7 +96,7 @@ With the only turn-one play, in the form of [Isamaru, Hound of Konda](https://we
 
 He played a [Wild Mongrel](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), and kept on swinging. The life totals were 14 to 13 in his favour. Swings from [Watchwolf](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf) and Wild mongrel the following turn prompted a block from [Silver Knight](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Knight) on [Watchwolf](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf), and a [Lava Dart](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Dart) to finish it off with first strike. [Sudden Shock](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock) dealt with the [Mongrel](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mongrel), and suddenly Paulo was looking good.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/r18_carvalho.jpg)*The Portuguese National Team member would not be denied.*
+![](https://i.ormos.uk/ec/c2/ecc230d078e8a387ed814020a31dc0f120710ff5a97f8d836fc4f4dae9e73c62.jpg)*The Portuguese National Team member would not be denied.*
 
 "Not to worry, I have more," quipped Flaaten as he dropped another [Watchwolf](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf) onto the board.
 

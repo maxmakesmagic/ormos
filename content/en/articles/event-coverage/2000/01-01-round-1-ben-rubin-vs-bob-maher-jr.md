@@ -44,7 +44,7 @@ archive_source:
   sha256: 58fa094d88ccb6887631a4f3bb9c4f4f553c80328ed45c317376f6ea2edd73b2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/989.jpg)*Ben Rubin vs. Bob Maher, Jr.*
+![](https://i.ormos.uk/c8/b4/c8b44bb3792102f9838d33667e1ed7e5ae36ee4c8f08d764f18c249a5857e7e6.jpg)*Ben Rubin vs. Bob Maher, Jr.*
 
 The light of the early morning kept the pregame chatter to a minimum. Both players shuffled their decks and shook off the cobwebs. Rubin related a short anecdote about how he had to crack packs to find two Sleight of Hands to round out his deck. It wasn't A-list material, but considering the hour, it was fabulous.
 
@@ -78,7 +78,7 @@ Game 2 was as much of a cavalcade of fun as the first. Rubin opened with two Sle
 
 Rubin untapped and went for a Spontaneous Generation for six. It was an epic counter war. Counterspells on both sides, then Maher Gushes into Gainsay. Rubin picked up three islands for Thwart, and Maher came back with Foil, pitching Rushing River and island.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/990.jpg)*Bob Maher, Jr.*
+![](https://i.ormos.uk/c0/99/c0990733ca664066489e8cdf9a804acf63d680fa8af1e5b4dc0b0c6e829092e1.jpg)*Bob Maher, Jr.*
 
 Having just stymied Rubin's ploy, Maher made a Generation of his own, this time for four. It resolved, but Rubin came back with a two-mana Gush that gave him nine tokens from his second Generation. His newfound army marched over Maher's four men, and five still stood to attack again.
 

@@ -82,7 +82,7 @@ Osyp Lebedowicz is one of the personalities of the Pro Tour; as known for his st
 
 ### Game 1
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm4_osyp.jpg"></div><div><i>That sly look didn't help Osyp fool anyone.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/16/ca/16caba0eaccbc3f025865b5c3fc6b66f4da31d487c0db2212a00d9c4308b4954.jpg"></div><div><i>That sly look didn't help Osyp fool anyone.</i></div></td></tr></tbody></table>
 
 Osyp won the roll, and led off with a forest then a Boros Garrison, to Zidek's IslandForest. Each player had signets; Lebedowicz's Simic, and Zidek's Golgari. The first creature on the board was a Dryad Sophisticate from Osyp, but it was stymied for a turn by a Silkwing Scout. 
 
@@ -108,7 +108,7 @@ Arnost had a Wee Dragonauts to allow his Ghor-Clan Savage to fly thanks Tibor an
 
 In the second game, it was Lebedowicz who took the initiative, with a turn-two signet followed up with a transmute of Drift of Phantasms for Compulsive Research. Zidek played a Silkwing Scout before allowing Osyp to use his card-drawing sorcery. Lebedowicz had a tricky decision as to discards, being slightly low on mana in the early game, eventually choosing to ditch Golgari Signet and Silhana Ledgewalker. He then played a Gruul Turf and passed.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm4_zidek.jpg"></div><div><i>Zidek looked strong playing on his home turf.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/3c/9a/3c9ab4598f95a13bdd9b02fee342d5bbc6ee96e7a2b507d1de8242b0497f3192.jpg"></div><div><i>Zidek looked strong playing on his home turf.</i></div></td></tr></tbody></table>
 
 Arnost got his beat on, then played a Wee Dragonauts, again using the air plan. Lebedowicz didn't really have any board at this point, but that rapidly changed with a Cytoplast Root-Kin and a Mark of Eviction for the Dragonauts. The two flyers took Osyp to 15, then a bloodthirsty Ghor-Clan Savage came out to play for Zidek.
 

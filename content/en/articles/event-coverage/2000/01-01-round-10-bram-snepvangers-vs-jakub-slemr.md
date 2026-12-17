@@ -44,7 +44,7 @@ archive_source:
   sha256: 5fe1f6d86151309f192f5ee6ae59540d4af070319588ed0a5ed1d1beeefbc68e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/906.jpg)*Jakub Slemr*
+![](https://i.ormos.uk/b3/ae/b3ae3da63b5570dc6b584dec5c9491d17753f09ea0e52a451f24ca6a18ba1375.jpg)*Jakub Slemr*
 
 Both players were playing blue spells: Bram had drafted a blue/white deck - forcing blue from the outset on his table in favor of green, whilst Jakub had succumbed to drafting the black cards as there was only one other player in that color.
 
@@ -72,7 +72,7 @@ Once again Bram asked his opponent to go first.
 
 Ouch - a Sphere of Reason. Snepvangers produced a power-card in the match up, but Jakub did not seem too bothered - casting the first of his Repels.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/905.jpg)*Bram Snepvangers*
+![](https://i.ormos.uk/06/85/0685b2383ff38740e3cad03ae69c147c453a58ca407a36d5d2ff8f81006b5f1f.jpg)*Bram Snepvangers*
 
 Bram then made a potential problem for the Czech - a Pulsating Illusion which could block pretty much anything his opponent attacked with, but Slemr's deck was so full of tricks that Bram wisely held back from doing so to begin with. In fact, despite facing down a four to one creature table, he actually started attacking with the Illusion, forcing Jakub down to eight, and made an Angelic Wall, trying to cast Gallantry on it to kill the Windreader, but Jakub used his second Repel.
 

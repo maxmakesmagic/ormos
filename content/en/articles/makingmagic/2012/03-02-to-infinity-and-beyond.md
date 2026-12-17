@@ -71,7 +71,7 @@ render_recovery: []
 ---
 Welcome to Mana Engine Week! This week we’ll be exploring card combinations that allow you to create an endless amount of mana. As many of our other writers will explore this week, there’s quite a number of such combos. As for me, I thought I’d use my column to answer a number of common design questions connected to "infinite" mana engines.
 
-<table><tbody><tr><td><img alt="Power Artifact and Grim Monolith" src="http://archive.wizards.com/global/images/mtgcom_daily_mr45_pic1_en.jpg"><br><i><a>Power Artifact</a>/<a>Grim Monolith</a>: One of the easiest mana engines to play.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Power Artifact and Grim Monolith" src="https://i.ormos.uk/37/1f/371f33012f2c970c79df73120ef6d313edc4993040bb2009b381ecd65ea97828.jpg"><br><i><a>Power Artifact</a>/<a>Grim Monolith</a>: One of the easiest mana engines to play.</i></td></tr></tbody></table>
 
 ### Question #1 – Why do you create infinite combos?
 
@@ -95,7 +95,7 @@ There are two types of combo decks: what I’ll call fast combo and slow combo. 
 
 Slow combos work very much like permission decks. Players have to gain control of the game. Once they do, they use the combo to win. I think slow combos can be fun and they don’t take the interactive element away from the game. The only problem with certain slow combos is that they take too long to win. What this means is that infinite combos, with a few exceptions listed above, are generally a problem when aimed at Spike. Thus, R&D tends to focus these types of cards more at Johnny and less at Spike. Occasionally, Spike will find uses for them, but when they do, they’re costed non-aggressively enough that they become slow combos and not fast combos.
 
-<table><tbody><tr><td><img alt="Slow mana combo" src="http://archive.wizards.com/global/images/mtgcom_daily_mr45_pic2_en.jpg"><br><i>A nice slow combo: <a>Carnival of Souls</a>, <a>Contemplation</a>, <a>Tortured Existence</a>, <a>Ashnod's Altar</a>, <a>Initiates of the Ebon Hand</a>, <a>Ornithopter</a>, and <a>Basking Rootwalla</a>. Talk amongst yourselves.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Slow mana combo" src="https://i.ormos.uk/9c/b4/9cb473fa37912910b4a0402e135149df36e77c3c2e044b53513d440cd0bac692.jpg"><br><i>A nice slow combo: <a>Carnival of Souls</a>, <a>Contemplation</a>, <a>Tortured Existence</a>, <a>Ashnod's Altar</a>, <a>Initiates of the Ebon Hand</a>, <a>Ornithopter</a>, and <a>Basking Rootwalla</a>. Talk amongst yourselves.</i></td></tr></tbody></table>
 
 ### Question #3 – How do you design infinite combo cards?
 
@@ -115,7 +115,7 @@ Engine cards are cards that allow you to convert one resource into another. More
 *   Mind over Matter – trades cards for mana/utility
 *   Squandered Resources – trades long term mana for greater short term mana
 
-<table><tbody><tr><td><img alt="Cadaverous Bloom, Earthcraft, and Mind over Matter" src="http://archive.wizards.com/global/images/mtgcom_daily_mr45_pic3_en.jpg"><br><i>Three powerful &quot;engine&quot; cards: <a>Cadaverous Bloom</a>, <a>Earthcraft</a>, and <a>Mind over Matter</a>.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Cadaverous Bloom, Earthcraft, and Mind over Matter" src="https://i.ormos.uk/a0/83/a083a593ce2da8f0b81d46ea904eb7fb1d44a27652cede4656eb215a858fd66c.jpg"><br><i>Three powerful &quot;engine&quot; cards: <a>Cadaverous Bloom</a>, <a>Earthcraft</a>, and <a>Mind over Matter</a>.</i></td></tr></tbody></table>
 
 The reason engine cards are combo enablers is that they tend to feed off one another. Many infinite combos are created by exchanging the same resources back and forth netting some bonus in the exchange. As a designer, I have a particular affinity for engine cards and as thus have made more than my share.
 

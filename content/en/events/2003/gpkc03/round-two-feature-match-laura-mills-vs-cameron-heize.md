@@ -55,7 +55,7 @@ render_recovery: []
 ---
 ### Game One
 
-![](http://www.wizards.com/sideboard/images/gpkc03/a988.jpg)
+![](https://i.ormos.uk/37/9f/379f55f6dd911d367416ad1e0d2f702d09faf3fbeecddfb65d6f3ac0fd066073.jpg)
 
 Cameron first saw Mirrodin during the Trial last night. The last time Sideboard saw Laura Mills she was beating Sol Malka at the US Nationals in 2002. Since then Laura has gone from writing for Brainburst to writing for Star City Games. 
 
@@ -85,7 +85,7 @@ Cameron Heize 1 – Laura Mills 0
 
 ### Game Two
 
-![](http://www.wizards.com/sideboard/images/gpkc03/a983.jpg)
+![](https://i.ormos.uk/97/b6/97b68107edfbe6891a84930e012049980a4c1818cfeaf63534f0305f5b82ff2c.jpg)
 
 Cameron was once again unhappy with the cards he pulled off the top of his deck to start the game. His mulligan to six made him feel a little better about his chances and he kept.
 
@@ -123,7 +123,7 @@ Both players kept for the first time in the match, happy with their seven card h
 
 Turn four the beef started to hit the table, with Clockwork Condor joining the table on Cameron’s side, weighing it heavily in his direction.
 
-![](http://www.wizards.com/sideboard/images/gpkc03/a986.jpg)
+![](https://i.ormos.uk/cd/13/cd133b2b5d67f104b90f0b08c0be1ff9f3fd07c4a5db1d55282248d38339de31.jpg)
 
 Laura played a Vulshok Berserker and sent him into the red zone, maybe hoping that Cameron would block with his Condor and remove them both from the table. Instead, Cameron took the damage and then swung to do three damage of his own.
 

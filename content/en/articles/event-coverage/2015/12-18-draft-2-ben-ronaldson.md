@@ -44,7 +44,7 @@ archive_source:
   sha256: eaa395481ed8aeb064711c6d99fc053f28f0261ccfb903bd4f662150af037abc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a909.jpg)*Ben Ronaldson*
+![](https://i.ormos.uk/3b/ae/3bae50dd6799df7523aa2fb9e973186266e044569ee3d6cdcf4eea1ebd447b35.jpg)*Ben Ronaldson*
 
 Needing to go 2-1 or better to have a shot at Top 8, the second draft of Grand Prix Biarritz was a crucial one for Ben Ronaldson, member of Team Godzilla and originator of Team Hampton Court Palace. After going 7-0-1 on Day 1, Ben only managed a 1-2 result in the first draft, and was looking for a better result this time around.
 

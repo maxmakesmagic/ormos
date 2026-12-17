@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By David Price*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AMCHAMP00/Images/b11.JPG)
+![](https://i.ormos.uk/39/d5/39d5a4c52ce51d6f482147828dc1573de16f66757638c8286bede73c15a73fb1.jpg)
 
 Sideboard (S): Where are you from?
 

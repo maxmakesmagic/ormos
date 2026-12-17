@@ -96,7 +96,7 @@ render_recovery:
   - Barbed Lightning
   occurrences: 79
 ---
-![](https://www.wizards.com/sideboard/images/canat04/fm7_1.jpg) Kai was the last player with an unblemished record coming into today's action. He defeated Mike Thicke in round six yesterday to accomplish that feat. The Ottawa based player qualified for this event after he finished in second place at the Montreal Regionals. He had never participated in a tournament of this magnitude before but had acquitted himself quite nicely to this point. His deck was red-white with a smidge of blue to make his Cobalt Golems fly.
+![](https://i.ormos.uk/66/64/6664a83d068b101f3060904884c7713fade882c9f9b9c8c018ef1418061d0361.jpg) Kai was the last player with an unblemished record coming into today's action. He defeated Mike Thicke in round six yesterday to accomplish that feat. The Ottawa based player qualified for this event after he finished in second place at the Montreal Regionals. He had never participated in a tournament of this magnitude before but had acquitted himself quite nicely to this point. His deck was red-white with a smidge of blue to make his Cobalt Golems fly.
 
 Mike Thicke was hoping to avenge his loss and secure a spot in the Top 8 with a run through the first three rounds of play today. You could not ask for much better opens in three packs than what Mike snagged in the draft. *Mirrodin* gave him Looming Hoverguard which he followed with Fireball and Grafted Wargear. His deck was white-blue touching red.
 

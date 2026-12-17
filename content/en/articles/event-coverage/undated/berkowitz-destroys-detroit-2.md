@@ -236,7 +236,7 @@ Osyp smiled, "I'm not mad."
 
 "Oh…besides I didn't call you any names."
 
-![Devouring Greed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devouring+Greed)
+![Devouring Greed](https://i.ormos.uk/d7/35/d735bd05184144482e383dc011a872cbc5626a12ff939c749f981153d5d3641d.jpg)
 
 "You just called me an idiot!"
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Alex Shvartsman* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/168.jpg)
+![](https://i.ormos.uk/6c/9b/6c9bfc7ae8bb9f4a47ae8e1fa9b247a73d4647c7575397113472ae17e549dde5.jpg)
 
 Although Leander's deck seemed somewhat mediocre, it was also tailor-made to defat Ekebom's. Ekebom drafted a solid red-green base while splashing for some off-color cards thanks to a pair of Harrows and a Fertile Ground. Leander drafted a blue-white-green deck with a load of pro: red creatures capable of stopping the majority of Ekebom's own creatures and removal spells. 
 
@@ -66,7 +66,7 @@ Leander realized his mistake about ten seconds later and was clearly distressed 
 
 In the second game Leander tried the same strategy. He would play a bunch of pro: red guys and tappers, shutting down Ekebom completely. He made a few mistakes in this game as well, such as allowing Plague Spores to resolve despite having white mana untapped, but it was not enough to help Ekebom make a comeback. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/162.jpg)
+![](https://i.ormos.uk/0c/5d/0c5d4124afc978b9c2311e62f99d28f4a2ab3f3b3a898dc7a329766f39f15263.jpg)
 
 Toward the end of the game Ekebom cast his sideboard tech - Ordered Migration - summoning four flying tokens. This was ALMOST enough to stop Leander's offense - but he "broke through" these non-red creatures for the win. 
 

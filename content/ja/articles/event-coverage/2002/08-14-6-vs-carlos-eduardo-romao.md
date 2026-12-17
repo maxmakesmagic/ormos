@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a901.jpg)　ここまでの五戦を無敗で突き抜けた二つのサイカトグデッキ。  
+![](https://i.ormos.uk/0d/6e/0d6ecf74445ef24e656fbb9b1fe5548c794879be6477f95677bd000d4d819cf4.jpg)　ここまでの五戦を無敗で突き抜けた二つのサイカトグデッキ。  
  　初日不敗を誇るのは、はたしてどちらか。
 
 ### Game 1
@@ -62,7 +62,7 @@ render_recovery:
 
 　一度は、《火+氷/Fire+Ice(AP)》をアップキープに使用し、《激動/Upheaval(OD)》の使用を未然に防いだりしたものの、せっかく召喚した自身の使い魔は、サイカトグをチャンプブロックしなければならない始末。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a899.jpg)*アンラッキーマン　ジン*　その間にも相手は手札の拡充を続け、二度の《狡猾な願い/Cunning Wish(JU)》で《嘘か真か/Fact or Fiction(IN)》、《枯渇/Mana Short(7E)》と持ってこられると...。
+![](https://i.ormos.uk/4c/a5/4ca5c7fafc92291773b3f5c99cbf28560f148f572e3dc4112f93ec2f319851a4.jpg)*アンラッキーマン　ジン*　その間にも相手は手札の拡充を続け、二度の《狡猾な願い/Cunning Wish(JU)》で《嘘か真か/Fact or Fiction(IN)》、《枯渇/Mana Short(7E)》と持ってこられると...。
 
 　次いってみよう。
 
@@ -78,7 +78,7 @@ render_recovery:
  　《チェイナーの布告/Chainer's Edict(TO)》  
  　土地 3 枚。となかなかの感じがしたが、しただけで終わる。続けざまとなる《強迫/Duress(7E)》で、使い魔を出してる間に、二枚のカウンターをもぎとられる。しかもその後のドローが延々と土地土地土地土地土地土地。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a901.jpg)*ラッキーマン Calros*　で、一方の Carlos が、《嘘か真か/Fact or Fiction(IN)》を使ってみれば、ぽろりとめくれる
+![](https://i.ormos.uk/0d/6e/0d6ecf74445ef24e656fbb9b1fe5548c794879be6477f95677bd000d4d819cf4.jpg)*ラッキーマン Calros*　で、一方の Carlos が、《嘘か真か/Fact or Fiction(IN)》を使ってみれば、ぽろりとめくれる
 
 　《嘘か真か/Fact or Fiction(IN)》《嘘か真か/Fact or Fiction(IN)》《綿密な分析/Deep Analysis(TO)》と二枚の土地。
 

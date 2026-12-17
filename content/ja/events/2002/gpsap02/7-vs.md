@@ -371,7 +371,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a972.jpg">&#10;        <i>湯浅'八王子のエース'謙太郎</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/67/76/6776509efc7724d63c1ba3ccba57528dd6b2390765474fb5d2ac9b0c8d7977f5.jpg">&#10;        <i>湯浅'八王子のエース'謙太郎</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 《不屈の部族/Tireless Tribe》《拒絶魔道士の代言者/Spurnmage Advocate》
 
@@ -401,7 +401,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a971.jpg">&#10;        <i>黒田正城</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/cc/a7/cca79419413a4944b6a3a0436f982961893a1aaeb110ab1eba6bb934046ff5b8.jpg">&#10;        <i>黒田正城</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 湯浅先攻で初手に土地が 2 枚＝もちろんマリガンは無しだ。...がこれが裏目に出てしまい 3 ターン目にはランドが置けない状態に...。対して黒田側は《野生の雑種犬》 ⇒《触媒石》と非常に順調に回っており、流石に勝負有ったか...。
 

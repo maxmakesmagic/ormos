@@ -44,7 +44,7 @@ archive_source:
   sha256: e4b1ff5dc9a2d3c62061c9080961d8bb27d97a67d9822444433b0a42d000c882
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpams03/a900.jpg)
+![](https://i.ormos.uk/cb/24/cb24123323d26cf1499b524efdd9ac88d0eac682b3e623e9b3b5fb2a79c6b0e9.jpg)
 
 With only one more round to go Object of Affection (Walamies, Thoren, Jonsson) need one more win to make the semi-finals. Standing in their way is the relatively unknown Danish team of Cleeman's Fan Club (Lasse Nørgaard, Martin Dang, Jens Balsby.) A win probably wouldn't help them make top 4 but it would mean money, Pro Points and a slot in PT Boston.
 
@@ -76,7 +76,7 @@ Nørgaard 1-1 Walamies
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpams03/a901.jpg)
+![](https://i.ormos.uk/c8/e9/c8e98b68cbc36570f61268a3bb56e7553cf3b219ef710928a538fb627985a792.jpg)
 
 Nørgaard surprised in Game 3 by Plainscycling a [Noble Templar](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Templar) to get a plains from his deck. He didn't have a beast to amplify his [Canopy Crawler](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Crawler) though and just concentrated on the beats as a [Screeching Buzzard](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Buzzard) hit the table.
 

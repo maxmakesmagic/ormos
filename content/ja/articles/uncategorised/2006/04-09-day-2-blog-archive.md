@@ -90,7 +90,7 @@ render_recovery: []
 
 　初日を全勝で通過した唯一の２チーム、Limit BreakとPaper Addictionが早速二日目の初戦で激突した。さぞかし大熱戦が展開されると思いきや…
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/maki7.jpg)
+![](https://i.ormos.uk/d6/bb/d6bb234c6df3c4d09098c79dd108a6aa975278e30cb43f49e1856ffe35fa4adb.jpg)
 
 　あれ、暇そうな対戦が一組。その横にはゲームの成績を指し示す数字のプレートが置いてあるが、それも０－０のままだ。椅子の上には鞄が置いてあるので、どうやらプレイヤー自体は来ているはずだ。早速MMR担当でもある私は調査を開始した。すると幾つかの情報が耳に飛び込んできた。
 
@@ -106,7 +106,7 @@ render_recovery: []
 
 　ちなみに、この時の時間が
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/maki5.jpg)
+![](https://i.ormos.uk/13/d3/13d37bd24c6460af2e067d8b03c780aabeab236680ddcbbdeb681e4240a954e2.jpg)
 
 　ジャッジの裁定では、まず１ゲームロス。そして15分以内に戻れなければマッチロス。ちなみに、ゲームが始まったのが48分なので、33分までに戻れなければストライクバッターアウト。
 
@@ -114,11 +114,11 @@ render_recovery: []
 
 　そして、大澤は戻ってきた。見事33分の前に！　できれば後１分遅く戻ればもっとドラマチックだったのに！　空気読んで！
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/maki6.jpg)
+![](https://i.ormos.uk/67/d8/67d891289f208dfaff8c59ac803bc94dc3e3c9a922021b20671e24d6abd373a9.jpg)
 
 　まぁ、野暮だからその後の結果はあえて書かないことにしよう。次の写真からご想像下さい。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/maki8.jpg)
+![](https://i.ormos.uk/d8/1d/d81dd7936b86bcade6d45e838940e579f6c472118623282ac2d5c0b9612deebd.jpg)
 
 *ちぇっ*
 
@@ -128,7 +128,7 @@ render_recovery: []
 
 *by Keita Mori*
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/r8_paperaddiction.jpg)*もうひとつの初日全勝チーム、Paper Addiction*
+![](https://i.ormos.uk/1e/5d/1e5d46cdb569b065e4a132f00075ef3bd5c7ec4ec1698770eb38a4a221854184.jpg)*もうひとつの初日全勝チーム、Paper Addiction*
 
 グランプリ浜松二日目緒戦、第8回戦フューチャーマッチは初日全勝対決から。
 
@@ -170,7 +170,7 @@ render_recovery: []
 
 ### 小倉 2-1 谷口
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/r8_kurashima.jpg)*蔵島 一輝*
+![](https://i.ormos.uk/c3/c8/c3c8d257c8bcd6ec3b37dd198063fe50b334cd57f26b5b92b4e93211a489de4f.jpg)*蔵島 一輝*
 
 かくして、青赤対決にチームの命運がゆだねられた。
 
@@ -196,7 +196,7 @@ render_recovery: []
 
 とにかく石田はマナへのプレッシャーを継続し、蔵島がそれを必死にかわす展開。
 
-![Magnivore](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magnivore)
+![Magnivore](https://i.ormos.uk/ad/31/ad31e12fe3d5329221256a25eaad8d3eacee39e2c38fb63e61bc8cba46a5a34c.jpg)
 
 《イゼットの印鑑/[Izzet Signet](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Signet)》2枚を対象に、それぞれ2回ずつの複製を伴った《破壊放題/[Shattering Spree](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattering+Spree)》をプレイする石田。蔵島はこれらを《撤廃/[Repeal](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal)》2発で回避。《ウルザの塔/Urza's Tower》への《塩まき/[Sowing Salt](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sowing+Salt)》は《差し戻し/[Remand](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)》。続く2発目の《塩まき》もなんとか《差し戻し》。それなら、と3発目が飛んでくると《巻き直し/[Rewind](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rewind)》という展開。
 
@@ -216,7 +216,7 @@ render_recovery: []
 
 ### 石田 1-1 蔵島
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/r8_ishida.jpg)*石田 格*
+![](https://i.ormos.uk/70/82/7082bca0f4b9ed830eb8d1e2fedf8d69634a11b21caeb1f7f4527fab201b5a8f.jpg)*石田 格*
 
 あざやかな一撃を決めた石田が流れをつかみ、色マナ不足というトロン系デッキにありがちなトラブルに陥ってしまった蔵島を圧倒するという展開が演出されてしまった第3ゲーム。正直なところ、あとはもう《猛烈に食うもの/[Magnivore](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore)》が介錯するだけである。
 
@@ -296,7 +296,7 @@ render_recovery: []
 
 ## ■Seat A 高橋 優太（東京）vs中村 肇（東京）
 
-![Greater Good](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Good)
+![Greater Good](https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg)
 
 さて、そんな鬼子状態のマガシューを操る中村の対戦相手は高橋 優太。使用するデックは、チームの看板とも言える《神の怒り/[Wrath of God](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)》入りの[Greater Good](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good)。
 
@@ -394,7 +394,7 @@ Wrath of KJもう１つの注目デックであるシーストンピーを使用
 
 《差し戻し/[Remand](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)》の有無が明暗を分けたデュエルだった。
 
-![Remand](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)
+![Remand](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)
 
 ### 高橋 2-0 中村
 
@@ -427,7 +427,7 @@ Wrath of KJもう１つの注目デックであるシーストンピーを使用
 
 ――Cのゴーストダディは？
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/r9wrath.jpg)*Wrath of KJ*
+![](https://i.ormos.uk/78/a3/78a3172e62d4e5d6acdc388dfe3b86f0d5b46e7ff2a087fbc752576645ed998e.jpg)*Wrath of KJ*
 
 **栗原**　「余ったカードですね（笑）。ただ、ゴーストダディもイゼットロンに強かったりするので、馬鹿にできませんよ」
 
@@ -451,7 +451,7 @@ Wrath of KJもう１つの注目デックであるシーストンピーを使用
 
 *by Koichiro Maki*
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/dirtynurse.jpg)*Dirty Nurse*
+![](https://i.ormos.uk/3f/9e/3f9eacf8e1043ea387b295610616a554e1d7133ca8c81456af68ee5a3fc01c99.jpg)*Dirty Nurse*
 
 **Limit Break**  
  Player A : 大澤 拓也  
@@ -527,7 +527,7 @@ Wrath of KJもう１つの注目デックであるシーストンピーを使用
 
 既にゲームは佳境に突入していた。大澤の場には、《制圧の輝き/[Glare of Subdual](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual)》《ロクソドンの教主/[Loxodon Hierarch](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch)》《密林の類人猿/[Kird Ape](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape)》《番狼/[Watchwolf](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf)》で、マナゾーンには《都市の樹、ヴィトゥ＝ガジー/[Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitu-Ghazi%2C+the+City-Tree)》。一方、Oliver の場には《オルゾヴァの幽霊議員/[Ghost Council of Orzhova](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova)》《病に倒れたルサルカ/[Plagued Rusalka](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka)》《分霊の確約/[Promise of Bunrei](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Bunrei)》。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/r10limitb.jpg)*Limit Break*
+![](https://i.ormos.uk/c9/96/c9961a10bc4c95deacb45ea443531d162fc6cb36044b71f24c11e9746eaddca4.jpg)*Limit Break*
 
 ルサルカに幽霊議員といるので、Oliver はいつでも《分霊の確約/[Promise of Bunrei](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Bunrei)》を発動できる状態だ。だが、問題は《制圧の輝き/[Glare of Subdual](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual)》＋《都市の樹、ヴィトゥ＝ガジー/[Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitu-Ghazi%2C+the+City-Tree)》のセット。この状況を覆すのは容易ではない。
 
@@ -548,7 +548,7 @@ Oliver はそのままトークンの海に沈んでいった。
 
 *by Daisuke Kawasaki*
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/r11iyanaga.jpg)*彌永が帰ってきた!*
+![](https://i.ormos.uk/04/64/04642d9c54ac5fdaba8484e7595800e0cbe991f39d38314bf1f02be58bf25aae.jpg)*彌永が帰ってきた!*
 
 **Sir**  
  Player A:毛利 武将  
@@ -599,7 +599,7 @@ Oliver はそのままトークンの海に沈んでいった。
 
 ## ■Seat A
 
-![Promise of Bunrei](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Promise+of+Bunrei)
+![Promise of Bunrei](https://i.ormos.uk/bc/23/bc236b59834efae0334717094533827ef31c97c6d2fb4a5014e7c4acc67452e7.jpg)
 
 そんなわけで、勝負が決まるかもしれないSeat Aの第3ゲーム。《分霊の確約/[Promise of Bunrei](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Bunrei)》《ナントゥーコの鞘虫/[Nantuko Husk](https://web.archive.org/web/20060409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)》型のオルゾフであるOks Oliverと、イゼットロンを操る毛利の対戦。
 
@@ -654,4 +654,4 @@ Oksのキャストした《闇の腹心/[Dark Confidant](https://web.archive.org
 
 *by Koichiro Maki* 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/judge.jpg)*参加プレイヤー495人。全国各地からマジック大好きプレイヤー達が大集結したわけだが、マジックを愛しているのはプレイヤーだけじゃない。*![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/robworks.jpg)*また、会場には「あの」 Rob Alexander がイラストレーターとして来日。え、Rob を知らない？　そんなことはマジックをしている以上有り得ない。誰だって絶対にこれらのカードのお世話になっているはずだ。*![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphama06/rob.jpg)*これらはほんの一例。というわけで、イラストレーターコーナーは勿論大人気の大行列の大盛況。*
+![](https://i.ormos.uk/d0/c9/d0c9a7a2cebf28dbabeb56ac454c1d33a9bf0648c48c0bbcca78a2ca00fc7a0d.jpg)*参加プレイヤー495人。全国各地からマジック大好きプレイヤー達が大集結したわけだが、マジックを愛しているのはプレイヤーだけじゃない。*![](https://i.ormos.uk/6a/b1/6ab15588e666f38514ecadaa7c53f991c23d9a2cc8fcb76fe39412d7d6684f59.jpg)*また、会場には「あの」 Rob Alexander がイラストレーターとして来日。え、Rob を知らない？　そんなことはマジックをしている以上有り得ない。誰だって絶対にこれらのカードのお世話になっているはずだ。*![](https://i.ormos.uk/74/7b/747b031468a33b67ccbde9f6d0a86eda15e87bc514ae0e05804eb04e89714f7f.jpg)*これらはほんの一例。というわけで、イラストレーターコーナーは勿論大人気の大行列の大盛況。*

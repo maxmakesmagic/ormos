@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/closing.jpg)
+![](https://i.ormos.uk/cb/7e/cb7e7ac1bd15e6291ddebc6f0047609a0934e0a20377e03fb240b4b1e161d12f.jpg)
 
 The Community Team took an early lead, and never looked back at the 2013 **Magic Online** Community Cup – ultimately crushing the Wizards Team 233-201.
 
@@ -81,7 +81,7 @@ The 2013 Community Team did the **Magic Online** Community proud, earning not on
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><a href="http://www.twitch.tv/magic/"><img src="http://archive.wizards.com/mtg/images/daily/events/twitch_logo.png"></a></div>&#10;			</td>&#10;			<td> </td>&#10;			<td>Follow live streaming video coverage of the <b>Magic Online </b> Community Cup at <a href="http://www.twitch.tv/magic">twitch.tv/magic</a> with Brian David-Marshall, Marshall Sutcliffe, Rashad Miller, Graham Stark, and James Turner.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><a href="http://www.twitch.tv/magic/"><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></a></div>&#10;			</td>&#10;			<td> </td>&#10;			<td>Follow live streaming video coverage of the <b>Magic Online </b> Community Cup at <a href="http://www.twitch.tv/magic">twitch.tv/magic</a> with Brian David-Marshall, Marshall Sutcliffe, Rashad Miller, Graham Stark, and James Turner.</td>&#10;		</tr></tbody></table>
 
  
 
@@ -105,17 +105,17 @@ Unlike in individual events where players must keep their thoughts to themselves
 
 In order to take advantage of their freedom to advise their teammates – players here are spending as much time out of their chairs, as they are in them...
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/melissadelia.jpg)  
+![](https://i.ormos.uk/33/b1/33b1f1ec1a913bb9debad04a8e703b2bce1c4a9a78fb24a1b8bbd090f5d9d13b.jpg)  
 *Egashira giving advice to Tom Delia and Melissa DeTora.* 
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/turiangibbons.jpg)  
+![](https://i.ormos.uk/f7/0e/f70e26961ebf56ecd0dd80894fd7f22982dd0a238193ae6ff81522ab3ff70275.jpg)  
 *Mike Turian (left) and Sean Gibbons (right) combining their powers.* 
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/sharpe.jpg)  
+![](https://i.ormos.uk/fc/a6/fca6eb90dda75e067d68e51ebbf041410879b4ebd6640135a473d357fef77942.jpg)  
 *Even with the freedom to give each other advice, Fblthp and Lee Sharpe are still Totally Lost.* 
 
  
@@ -132,7 +132,7 @@ In order to take advantage of their freedom to advise their teammates – player
   
    
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/ding1.jpg)
+![](https://i.ormos.uk/c3/94/c394b8a9f0c140c970b6572bccac4b139a5dbcf53ccab98a73677f2fcfa9b8d8.jpg)
 
  
 
@@ -140,7 +140,7 @@ Jan van der Vegt streams Magic Online tournaments regularly at [http://www.twitc
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/ding2.jpg)
+![](https://i.ormos.uk/4c/c5/4cc501cdc603a107a28c605fa493500c10ac7f91e511a3960fa7e9b06b758471.jpg)
 
  
 
@@ -148,7 +148,7 @@ Whenever something exceptional happens – Jan takes action.
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/ding3.jpg)
+![](https://i.ormos.uk/10/de/10de0554e3ee20c9f38916d51aa4f566f26297996964d6795944606875cacdf2.jpg)
 
  
 
@@ -156,7 +156,7 @@ Whenever something exceptional happens – Jan takes action.
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/ding4.jpg)
+![](https://i.ormos.uk/27/96/27968f9d2eec90fa37e68f65f6ffdf13cc8904869805dade7cc4cd5ce92838e6.jpg)
 
   
   
@@ -182,7 +182,7 @@ Jan van der Vegt got randomly assigned perhaps the wackiest of the stipulations.
 
 As a result Jan was required to "Pick the card with the name that makes the best band name". In order to ensure that these picks were not made with a bias, Jan's draft was judged by Pro Tour Historian, and band name aficionado, Brian David-Marshall.
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/plat.jpg)  
+![](https://i.ormos.uk/7c/e1/7ce12867c9d29b026352636d0416cb3a3aca57d87d049a1d6b608bc4a765030c.jpg)  
 *From Left to Right Greg Collins, Nate Holt, Jan van der Vegt, Brian David-Marshall, Fblthp* 
 
  
@@ -241,7 +241,7 @@ On January 1st, 2013 Kenji Egashira committed himself to the “Livestream Chall
 
 Kenji’s well on his way to accomplishing his goal having already streamed for the first 242 days of the year.
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/kenji.jpg)  
+![](https://i.ormos.uk/2d/31/2d31d221e0a139aab81b7cfeb7cac6dd2ff01f23dc1cdb43c1bbce8385a576e2.jpg)  
 *Kenji Egashira* 
 
  
@@ -282,7 +282,7 @@ Kenji’s also well on his way to going 3-0 in the Wacky Draft with his Bear For
 
 Only one of the competitors at the 2013 **Magic Online** Community Cup chose to play more than 2 ingredients during the Ironroot Chef challenge: Tom @mtgradio Delia. Tom chose to fill his deck with 4 copies of each of the 5 ingredients: Goblin Test Pilot, Angelic Accord, Feed the Pack, Conjured Currency, and Strionic Resonator.
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/tom.jpg)  
+![](https://i.ormos.uk/7f/ae/7faeea080dd5d23285f11afd66a71a058d327366126e577759b48d745a407b17.jpg)  
 *Tom Delia* 
 
  
@@ -301,7 +301,7 @@ While they have acknowledged the fact that almost all of the pieces in the deck 
 
 "I feel like you stapled 5 ingredients onto Battle of Wits, and that Battle of Wits is the theme of the deck."– The Wizard
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/wizard.jpg)  
+![](https://i.ormos.uk/c9/03/c903833886fde632f51c5e252ce1fd191d789c63c99aef66eb16180e74a0399f.jpg)  
 *The Wizard is a harsh judge.* 
 
  
@@ -365,7 +365,7 @@ During the Ironroot Challenge, The Wizard wandered the floor and asked the compe
 
 In between the 2nd, and 3rd round – The Wizard found Sam Stoddard and asked him to explain why Lingering Souls was included in his Angelic Accord + Strionic Resonator deck.
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/interrogation.jpg)  
+![](https://i.ormos.uk/3a/38/3a388d76f937436b7051cb06977323a8059748f3c6f3d7bf7c7b399c7d54e282.jpg)  
 *The Wizard Interrogating Sam Stoddard* 
 
  
@@ -397,7 +397,7 @@ But just when things were starting to look really grim for Aaron, Community Team
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/icecream.jpg)  
+![](https://i.ormos.uk/a3/f2/a3f218041cde443e73ba0974140d09cda5d43f0fbfaf385547aa45a3f6844a44.jpg)  
 *Aaron Forsythe drowning his sorrows.*
 
   

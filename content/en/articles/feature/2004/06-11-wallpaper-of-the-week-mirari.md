@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Donato Giancola's **[Mirari](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari)** from the *Odyssey* set. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_585_pic1_en.jpg)
+![](https://i.ormos.uk/ba/b5/bab505451bfb30133d9e25bcd653a1ac78dd41e46a93a731c7558fdc11608709.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Mirari_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Mirari_1024x768.jpg)  

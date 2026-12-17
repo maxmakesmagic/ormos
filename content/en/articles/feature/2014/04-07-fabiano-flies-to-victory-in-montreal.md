@@ -52,7 +52,7 @@ archive_source:
   sha256: b1b5abf8d50ee74d189b0335fbde33b952c10ae0b8e82e7699c0f9a01f031761
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/trophy.jpg)
+![](https://i.ormos.uk/8a/a6/8aa6bda12d0ec69cd70c4b6b7609f961757b0efcfc060f655db2a7b471cf2cea.jpg)
 
  
 
@@ -72,7 +72,7 @@ Will white continue to reign as the color du jour from *Born of the Gods*? Grand
   
   
 
- [![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)  
+ [![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmon14/day1) 
 
  [![](http://archive.wizards.com/mtg/images/daily/events/arrowRR.png)  
@@ -106,7 +106,7 @@ Judah Alt wound up in the powerful Red-White combination, but his deck splits it
 
 Game one was an arduous affair. After some early trades, including a two-for-one off [Lightning Volley](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Volley), Alt was moving ahead with a [Hopeful Eidolon](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) enchanted with [Observant Alseid](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid) and [Dragon Mantle](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle). Robertson was stuck on four land with just [Forlorn Pseudamma](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forlorn+Pseudamma) and [Baleful Eidolon](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Eidolon). He took another hit from the big [Hopeful Eidolon](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon), trying to peel his fifth land. Alt summoned [Evangel of Heliod](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangel+of+Heliod) and got four tokens. Robertson missed on land and tapped out for [Pheres-Band Tromper](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/qfAlt.jpg)
+![](https://i.ormos.uk/f8/3e/f83e7857a18aba0581584f7b0bb6bd85a090a643647f9f0ab4d80da5c863977e.jpg)
 
   
 *Judah Alt* 
@@ -127,7 +127,7 @@ However, Alt had played it cagey. As soon as the board was juicy enough he turne
 
 Fans at the rail who took a break after the marathon first game (during which fully two of the other quarterfinals finished) wound up missing the second entirely. Alt wound up playing a one-land hand and didn't find a second before Robertson had out [Nyxborn Wolf](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Wolf) and [Pheres-Band Tromper](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/qfRobertson.jpg)
+![](https://i.ormos.uk/3b/75/3b75b371c33e89822ab468b084c0ecc37081d3aff29d6ed3eaeb3c99324bda07.jpg)
 
   
 *Ian Robertson* 
@@ -160,7 +160,7 @@ Alt's anticlimax continued into the decisive third game. Stuck with a clunky dra
 
 Gerard Fabiano most recently graced the Grand Prix Top 8 stage last year at Charlotte. The then-record breaking event demonstrated that skill is not something always lost to time, as Fabiano's history stretches over a decade into the past. What sets Fabiano apart from most high-caliber players is his "unorthodox" table manner. Talkative, friendly, and gregarious to the crowd and camera means you rarely forget his presence at an event.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/fabiano_quarter.jpg)
+![](https://i.ormos.uk/95/bf/95bf4fd10266e699b6d5ee2f7683c74f67e863e2fe184530a2111ba2d9eef5a6.jpg)
 
   
 *Gerard Fabiano* 
@@ -251,7 +251,7 @@ Despite the stakes, both players were relaxed and in good spirits. Fournier had 
 
 Fournier added [Omenspeaker](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker), forcing [Kiora](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora) to go on the defensive. Chang hit six land and went big with [Shipbreaker Kraken](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipbreaker+Kraken). Fournier was ready with [Hero's Downfall](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), getting a laugh from Chang.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/qfchang.jpg)
+![](https://i.ormos.uk/06/ff/06fffdb93bcce22f1ceaf4134bd8e8e3f76f44ab14b62935857a556cca95ca02.jpg)
 
   
 *Morgan Chang* 
@@ -276,7 +276,7 @@ Fournier was tenacious. He brought out [Wavecrash Triton](https://web.archive.or
 
 Chang's deck gave him [Fated Infatuation](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fated+Infatuation) off the top to make a second Tromper. Still only the Scorpion and the big Tromper could get in, and the [Insight](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insight) was letting Fournier churn through his deck and making his chump blocks less of an issue. He also had his splashed [Scholar of Athreos](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scholar+of+Athreos), meaning his excess mana could help buoy his life total. [Thassa's Bounty](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Bounty) gave Chang a burst of cards and milled Fournier's [Gild](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gild), causing him to excitedly shout "Colossus is live!"
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/qffournier.jpg)
+![](https://i.ormos.uk/56/8e/568e2258bbaa25744caa5e62a6569fc89d03212afda41602d57ba9cb7262f929.jpg)
 
   
 *Daniel Fournier* 
@@ -323,7 +323,7 @@ As in the quarterfinal games before [Arena Athlete](https://web.archive.org/web/
 
 The second game was similar to the first: Fabiano playing out his hand of creatures – [Cavalry Pegasus](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavalry+Pegasus), [Elite Skirmisher](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Skirmisher), Heliod's Emissary, and Areno Athlete – aggressively, Robertson missing crucial blockers. And again, Fabiano drove home to victory with removal when Robertson's creatures appeared too late.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/beatdown.jpg)
+![](https://i.ormos.uk/f2/c0/f2c07f4c146b633db429b0b52d3d7da6b70b7cd6e4bc69f55440218f21961394.jpg)
 
   
 **Born of the Gods* Draft is much faster than its Sealed counterpart.* 
@@ -354,7 +354,7 @@ When both decks have tricks in *Born of the Gods* Draft, who wins? It's a questi
 
 In the first game, Shiels moved to be the speedy attack deck again, but [Vortex Elemental](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vortex+Elemental) from Fournier slowed him to a halt. Two copies of [Ordeal of Heliod](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Heliod) with a [Battlewise Hoplite](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite) is challenging for all but exactly the right cards, and Fournier looked to be keeping the aggressive deck in check. Eventually, the battlefield was dominated by Shiels's oversized [Coastline Chimera](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastline+Chimera) that punched through with [Gods Willing](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/chimera.jpg)
+![](https://i.ormos.uk/51/a1/51a1d92bd9170729d5f4e92475e2582b6990fa63fc8295647c8febbf1caa1154.jpg)
 
   
 *Building the biggest creature is a way many *Born of the Gods* Limited games end.* 
@@ -373,7 +373,7 @@ With his second [Gods Willing](https://web.archive.org/web/20140407000000/https:
 
 Fournier had run out of removal for the Elder, but pulled two extra life with Pharika's Cure. [Hopeful Eidolon](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) before combat meant the lifetotals shifted to Shiels, 22, and Fournier, 1. Afterwards, Fournier's battlefield was full of blockers and attackers thanks to [Aerie Worshippers](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aerie+Worshippers) and inspired trigers.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/battlefield.jpg)
+![](https://i.ormos.uk/57/31/573157c71e09061b3762d9b489dbd66640e998e6c571e1d5e74e7e612455c93a.jpg)
 
 *Even Prognostic Sphinx and an army of fliers wasn’t enough to save Daniel Fournier.*
 
@@ -419,7 +419,7 @@ But Shiels's [Gods Willing](https://web.archive.org/web/20140407000000/https://g
 
 Bestowing [Hopeful Eidolon](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) on [Akroan Skyguard](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard) let Shiels begin his own attack rising o 18 life and putting Fabiano on the defense. [Divine Verdict](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Verdict) was Fabiano's answer. Afterwards, the battlefield continued two crowd with ever more creatures and tokens.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/crowded.jpg)
+![](https://i.ormos.uk/e5/39/e539f042ac72461e2dc93ea6c72a2e958d8da9122bdca594d4ec723bb13b32a1.jpg)
 
   
 *This was the first time in the Top 8 Fabiano's furious beat down was slowed to a crawl.* 
@@ -442,7 +442,7 @@ It took a few minutes to confirm that protection from red would do what Shiels w
 
 The third game returned to Fabiano's speedy delivery, using [Akroan Crusader](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Crusader) and [Fall of the Hammer](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Hammer) to knock Shiels's [Deepwater Hypnotist](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepwater+Hypnotist) away. Shiels fell to 15 and failed to find a third land as Fabiano played his first [Celestial Archon](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Archon). The second Archon that came down from Fabiano after attacking made Shiels's sixth turn Island for three mana seem even smaller.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/archons.jpg)
+![](https://i.ormos.uk/0c/14/0c14054bedafe0671a0f1a0a90aaa48076c8869a266a23ecce7c04e329544c31.jpg)
 
   
 *Fabiano's twin [Celestial Archon](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Archon)s were tough in most positions. Two lands left Shields with hardly any options at all.* 

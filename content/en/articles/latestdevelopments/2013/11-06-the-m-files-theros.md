@@ -75,12 +75,12 @@ It's time once again to return to the Multiverse! Frequent readers of this colum
 
 But first, the cast of characters:
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_davehumpherys.jpg)
+![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)
 
 **DH**—[Dave Humphreys](https://web.archive.org/web/20131106000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Dave%20Humphreys)  
 **Magic** development manager 
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_ethanfleischer.jpg)
+![](https://i.ormos.uk/71/7e/717ec8ea013fe26416594283aa203c8c086fe7db5bfeb02641f7c432994f20bb.jpg)
 
 **EEF**—[Ethan Fleischer](https://web.archive.org/web/20131106000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer)  
 **Magic** designer and [resident Greek-history expert](https://web.archive.org/web/20131106000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/263)
@@ -90,27 +90,27 @@ But first, the cast of characters:
 **EVL**—[Erik Lauer](https://web.archive.org/web/20131106000000/https://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Erik%20Lauer)  
 lead developer of *Theros*
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_ianduke.jpg)
+![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)
 
 **ID**—Ian Duke  
 **Magic** developer 
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_kellydigges.jpg)
+![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg)
 
 **KD**—[Kelly Digges](https://web.archive.org/web/20131106000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=kelly%20digges)  
 lead editor of *Theros*
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_kennagle.jpg)
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)
 
 **KEN**—[Ken Nagle](https://web.archive.org/web/20131106000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Ken%20Nagle)  
 **Magic** designer 
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_maxmccall.jpg)
+![](https://i.ormos.uk/36/2b/362b9b8902548d4692f09924d01f0429d5ba1494d3c33b8acce1eeff05988df7.jpg)
 
 **Max**—[Max McCall](https://web.archive.org/web/20131106000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Max%20McCall)  
 **Magic** digital developer 
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_markglobus.jpg)
+![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)
 
 **MJG**—MJG: [Mark Globus](https://web.archive.org/web/20131106000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Globus)  
 **Magic** senior producer 
@@ -125,17 +125,17 @@ lead editor of *Theros*
 **MR**—[Mark Rosewater](https://web.archive.org/web/20131106000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Rosewater)  
 lead designer of *Theros*
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_shawnmain.jpg)
+![](https://i.ormos.uk/f8/3b/f83b7c2d164a18a665378b13e7adec05a979b390fc07e360fae3fdfa6f560cab.jpg)
 
 **SM**—[Shawn Main](https://web.archive.org/web/20131106000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Shawn%20Main)  
 **Magic** designer 
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_samstoddard.jpg)
+![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)
 
 **SPS**—[Sam Stoddard](https://web.archive.org/web/20131106000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=sam%20stoddard)  
 That's a-me 
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_SteveWarner.jpg)
+![](https://i.ormos.uk/47/08/47081b2fb575627719501cd2b19c0a3c18f386ccd401dc3aa65b271d35cb6db2.jpg)
 
 **SW**—Steve Warner  
 **Duel Masters**/**Kaijudo** and **Magic** playtester 
@@ -332,7 +332,7 @@ Until next time,
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Sam Stoddard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_samstoddard.jpg)**Sam Stoddard**  
+![Sam Stoddard](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**Sam Stoddard**  
 [@SamStod](https://twitter.com/SamStod)  
 [Email Sam](https://web.archive.org/web/20131106000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Sam%20Stoddardamp;amp;headline=%5BThe%20M%20Files:%20Theros%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20131106000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Sam%20Stoddard)  

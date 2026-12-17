@@ -46,7 +46,7 @@ render_recovery: []
 ---
 　負けの許されない大磯の前に立ちはだかるのはフランスのFlorent Jeudon。Ruel兄弟と共にチームBlack Opsを組み、最初のマスターズ（Team Challenge）を優勝したメンバーの一人でもある。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a783.jpg)*Ooiso*　大磯、Florent共に色は赤緑であるが大礒のデッキは恐ろしく早いデッキであり、かなりの期待が持てるだろう。
+![](https://i.ormos.uk/99/cd/99cd9612e5d7b89056b584e82eee2f6bd20c52624b4c0280a2bcd39a02047442.jpg)*Ooiso*　大磯、Florent共に色は赤緑であるが大礒のデッキは恐ろしく早いデッキであり、かなりの期待が持てるだろう。
 
 **Game 1**
 

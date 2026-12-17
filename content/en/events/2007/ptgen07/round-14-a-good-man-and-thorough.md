@@ -86,7 +86,7 @@ render_recovery:
   - Teferi's Moat
   occurrences: 31
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/R14_Maaten.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rogier Maaten has started 2007 off right.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/58/29/58297030b003f8f518d068828a6ce45cc11718c6ad4d9f376254efc55eb0103e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rogier Maaten has started 2007 off right.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This elimination match of two of the very good men on the Pro Tour features two men looking for their first Pro Tour Top 8. Normally known for designing innovative Constructed decks for himself and Pierre Canali, Wafo-Tapa has impressed this weekend with his command of Limited. Across the table is former Dutch National Champion and secret Euro super soldier Rogier Maaten. Rogier is coming off a rather rough 2006 in which he didn't even crack the Level 3 barrier after being Level 4 a season before, but 2007 seems to be starting off right. The winner of this match will likely be able to draw in the final round and come back Sunday to draft one final time.
 
@@ -104,7 +104,7 @@ Maaten mulliganed to five, but then decided to return the favor on turn one by s
 
 Maaten 1, Wafo-Tapa 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R14_Wafo-Tapa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Guillaume Wafo-Tapa, better known for his Constructed chops, has reason to look confident.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3a/c2/3ac27d139fa14e93c4839ea6cac6ca4a87bbb3e3f1aae44d36586e8dab55e2cd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Guillaume Wafo-Tapa, better known for his Constructed chops, has reason to look confident.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 3
 

@@ -69,7 +69,7 @@ render_recovery:
 ---
 Yann Hamon, rescapé du draft après un bon 0/3 hier rencontre Stéphane Damizet, qui termine premier des rondes à 30 points.
 
-![Persecute](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Persecute)
+![Persecute](https://i.ormos.uk/f6/cc/f6cc10e9a82f8b2f3435983c817e9e13687963d9e931d19e333c41fc79903285.jpg)
 
 Yann joue Mono-Noir contrôle archi-classique. En face, Zombie (Rotlung/Shade/Smother/Withered Wretch...). Le match-up semble être à l'avantage de MBC. Le piègepont de base relayé par les deux du side et la peste artificielle semblent casser le match, même si le noir aggro peut compter sur une agression solide en début de partie pour finir au Cabal Archon ou au Shepperd of Rot.
 

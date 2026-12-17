@@ -180,7 +180,7 @@ Modern is a format where we want to be closing games as fast as possible. A deck
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Qasali+Pridemage)](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 
 [Wilt-Leaf Liege](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege)'s ability to race makes it a worthwhile draw step, even when we're not playing against the mirror. A lot of decks are packing [Liliana of the Veil](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) and we'll obviously be happy to have it there, but its general strength as a *Magic* card make it a great inclusion, especially if we're playing [Kitchen Finks](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) and [Voice of Resurgence](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) in our deck.
 

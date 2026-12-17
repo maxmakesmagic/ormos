@@ -69,7 +69,7 @@ render_recovery:
 ---
 Though these players are coming from Pod 1, it's hardly smiles all around. With both players having gone 0-2 so far this draft, it's time to see who's getting the label of biggest loser from the winner's table. Matt Abrams is a member of the Taking Back Sunday squad (see BDM's "[Continental Drift](/en/articles/theweekthatwas/2005/05-06-continental-drift)" if that name's new to you). In addition to Abrams, that group also has Tim Aten and Adam Chambers at 8-3 and still looking to make the final day. Meanwhile, Craig Edwards is wearing the venerable colors of Your Move Games and looking to score another Sunday for the boys of the black and red.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm12_edwards.jpg"></div><div><i>Craig Edwards, channeling his inner Humpherys.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/42/78/42785fa9592f7e9bb3d989a82802ee35c305b794c3b5bffa3cfa5a4777fa48de.jpg"></div><div><i>Craig Edwards, channeling his inner Humpherys.</i></div></td></tr></tbody></table>
 
 As is so often the tradition in the loser's bracket match, the shuffling period was filled with stories of how good their opponents' decks were. Both players commiserated over their various misfortunes, and then it was time to get down to business.
 
@@ -81,7 +81,7 @@ Edwards also had a reasonable start, with Shinen of Life's Roar and Orochi Susta
 
 In the meantime, Abrams somehow seemed to have an endless supply of giant monsters to flood the table. Edwards, who became visibly more upset each turn he drew without finding that critical fifth mana, was able to deal with the first couple fatties, but ran out of answers well before Abrams ran out of questions. A few turns later he fell under an avalanche of Ogre Recluse, Vine Kami, and several other beefy beaters. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm12_abrams_edwards.jpg"></div><div><i>These two relatively unknown Americans were battling near the top of the leaderboard.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/cb/27/cb279d0bb5849e4ca1df3d3693bb701694fa1afdacf3e8e0a312fe1683117acb.jpg"></div><div><i>These two relatively unknown Americans were battling near the top of the leaderboard.</i></div></td></tr></tbody></table>
 
 Abrams 1, Edwards 0
 
@@ -93,7 +93,7 @@ When Abrams claimed that his five-card hand only contained one land, Edwards was
 
 Game 2 started much better for Edwards, who was able to use an Orochi Sustainer to accelerate out the dreaded turn four Sokenzan Spellblade. Abrams did his best to keep up, putting out Order of the Sacred Bell, and then what looked like a great answer, Harbinger of Spring, but the Harbinger turned out to be just as flammable as it looked, burning quickly to the ground under a Spiraling Embers. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm12_abrams.jpg"></div><div><i>Abrams came back thanks to a Ronin Warclub.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/4c/00/4c00bbc31bd58dc38564f945793fab5c4f9ae394b7f6fa93f42399b2e4c84b78.jpg"></div><div><i>Abrams came back thanks to a Ronin Warclub.</i></div></td></tr></tbody></table>
 
 Both players continued dropping monsters on the table, but the Spellblade was threatening close to lethal damage, and a Molting Skin to back it up was trouble for Abrams as well. Abrams put up an admirable defense of fat-based offense, but his position looked nearly unwinnable when Edwards played Shinen of Life's Roar, allowing him to swing in with the team next turn, regenerate his lure guy, and also pump it with Roar of Jukai to wipe out several blockers. 
 

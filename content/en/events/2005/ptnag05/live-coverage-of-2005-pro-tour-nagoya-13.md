@@ -93,7 +93,7 @@ render_recovery:
 ---
 It's difficult to imagine two nicer guys playing for a Top 8 match. Terry Soh is the 18-year-old Malaysian sensation who followed up his Worlds Top 8 with another Top 8 appearance this weekend, giving him back-to-back Top 8s for Pro Tours he's attended. He says that he learned to play **Magic** from his younger brother, who just happens to be a former Malaysian national champion. Terry was able to draft a removal-heavy red-black deck in the final Rochester draft ever, and looks to be the beatdown in this matchup.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptnag05/qf2_1.jpg"></div><div><i>Karsten ventured into his first PT Top 8.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/cc/ae/ccae1068acb6eefd07eb15ce10a2780ea49b87da7a4786b68be92bc41bbe4667.jpg"></div><div><i>Karsten ventured into his first PT Top 8.</i></div></td></tr></tbody></table>
 
 His opponent is the baby-faced Dutchman Frank Karsten. Karsten has five Grand Prix Top 8's to his name and has been a long-time pick for many players to notch his first Pro Tour Top 8, coming brutally close to a Sunday appearance five previous times before falling out of contention. Not this weekend though, as he knocked fellow countryman Jeroen Remie out of contention in order to secure his own spot at the final draft table. Frank's deck is a solid green-white creation, not a color combination that Frank was looking to draft, but something he got pushed into when the two players in front of him started out squabbling over red, black, and blue.
 
@@ -127,7 +127,7 @@ Hanabi Blast on the Deceiver made Burr Grafter go away, but it cost Soh a Yamabu
 
 Moss Kami from Karsten furthered that impression, but Soh still had a Blast in hand and 23 life, so his clock wasn't ticking particularly fast. Cage of Hands made sure Scuttling Death wasn't going to swing any more, but Wicked Akuba and another successful Blast brought down Harsh Deceiver, leaving Karsten with a mossy fatty as his only creature. Kami of the Old Stone made his third appearance of the match for Karsten, tossing an even bigger and more troublesome blocker in the way of Soh's burn and Akuba. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptnag05/qf2_4.jpg"></div><div><i>A well-worn Hanabi Blast.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/6a/19/6a19fee05b429527e1c2b5763da45a5bbb2340373785366f51db5aa6301eb671.jpg"></div><div><i>A well-worn Hanabi Blast.</i></div></td></tr></tbody></table>
 
 The game degenerated into "draw, go" for a few turns while Karsten gorged on land and Soh looked for a way to push through the final eight points of damage. Scuttling Death brought back Kami of Fire's Roar for Soh and he now appeared ready to strike. Terry cast Cruel Deceiver making Moss Kami unable to block, activated his Brutal Deceiver, and the game was soon over.
 

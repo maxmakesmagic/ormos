@@ -148,9 +148,9 @@ You can also make it as complicated as "First I'm going to get [Swans of Bryn Ar
 
 I've played both kinds. (What gave it away?)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swans+of+Bryn+Argoll)](https://web.archive.org/web/20180209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll)
+[![](https://i.ormos.uk/3a/06/3a06f01ef8ef1c08ad617d97bf7acc5f2758a1e94004ac918dfc1898a53d4bb2.jpg)](https://web.archive.org/web/20180209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seismic+Assault)](https://web.archive.org/web/20180209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault)
+[![](https://i.ormos.uk/14/3b/143b138d84505cf123364870df9bd45abe50d4adb12a9167c0febc3c3e5a91fc.jpg)](https://web.archive.org/web/20180209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault)
 
 But you need to have *something* to latch onto. Simply "This deck wants to win the game," or "This is a red-white deck" isn't enough to help guide your decisions.
 

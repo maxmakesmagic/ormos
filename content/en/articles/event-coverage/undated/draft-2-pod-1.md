@@ -37,7 +37,7 @@ archive_source:
   sha256: 54e9c3d1eb8744817425b60889d5d29bef49f0f8fef5f6b1affc5b6d5d907152
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie01/draft2a.jpg)*The Seating for Pod 1*
+![](https://i.ormos.uk/f7/fb/f7fb4a58383140744c7a0b3cc6f017255a57f09f7957231b50ca067d8af9c7f7.jpg)*The Seating for Pod 1*
 
 ### Set 1
 
@@ -148,7 +148,7 @@ Again Jakub moved into a neighbour's colours here, but in the end he dropped the
 
 These are the colours the players ended up playing in their decks:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie01/draft2.jpg)
+![](https://i.ormos.uk/6c/45/6c45622e77dcbcfc39cd35e9f36eee53b6e494f14ab69a690e1357a69effd597.jpg)
 
 Nicolai also splashed for a Mystic Enforcer.
 

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Are you a **Magic** information junkie? Want some deck construction tips from the likes of Osyp Lebedowicz, Darwin Kastle, and Jonathan Becker? Enjoy getting that shiny, glossy, magaziney feel that you just don't get from your web browser?
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_916_pic1_en.jpg)*Beckett Magic: The Gathering  
+![](https://i.ormos.uk/93/bd/93bdc11600519db2048459e94e0522ee63e5df41508de691c87133a3c2731186.jpg)*Beckett Magic: The Gathering  
  Issue #3*
 
 Then check out *Beckett Magic: The Gathering*, the top all-**Magic** magazine in the world.

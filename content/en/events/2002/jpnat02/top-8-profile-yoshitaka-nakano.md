@@ -87,7 +87,7 @@ render_recovery:
   - Sudden Impact
   occurrences: 21
 ---
-![](http://www.wizards.com/sideboard/images/jpnat02/918.jpg)
+![](https://i.ormos.uk/da/9c/da9c18b5d2e4a68abd5c4d9a3f83ab7e82c692b26c01acb42355895239d38b5e.jpg)
 
 "I want to win—not just for me, but for Morita." Nakano's first comment in his interview shows how much he thinks of his close friend and playtest partner Masahiko Morita. Going 5-1 with his anti-blue metagamed Steroid deck, Nakano posted a 4-1-1 finish during the draft. The draw came from an ID with Morita. At the time, both thought they would meet in the playoffs, but it was not to be, as Morita went on to lose the next round.
 

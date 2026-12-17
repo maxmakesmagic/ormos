@@ -44,7 +44,7 @@ archive_source:
   sha256: 306ac95e796f51028c7e447825669f64b2e99e2d6d05b9a486625806ae68aad0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/768.jpg)
+![](https://i.ormos.uk/c0/a2/c0a26bbca550d99782b6fec4b1938f9769f93e4adfeeee020b5cbcbc52ed3716.jpg)
 
 ### Game 1
 
@@ -58,7 +58,7 @@ render_recovery: []
 
 Montreuil 1-0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/767.jpg)
+![](https://i.ormos.uk/b0/b2/b0b26c21279b9cd9632240956f2dec2e43e76d45b9cb840e65bdd29b247d9b2f.jpg)
 
 ### Game 2
 
@@ -71,7 +71,7 @@ Vodalian Zombie 、Phyrexian Rager と続けた板谷。対する Montreuil は 
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/766.jpg)
+![](https://i.ormos.uk/e5/84/e5840d433fdd2525babf8dd1398ef565cc5aa364fb80ba2790fb3a3503057898.jpg)
 
 Montreuil が Slingshot Goblin を 3 ターン目に召喚すれば、板谷が Exotic Curse で即応という立ち上がり。  
  Montreuil が 4ターン目にセットランドできなかったのに対し、板谷は Stalking Assasin 、Phyrexian Bloodstock と連打した。  

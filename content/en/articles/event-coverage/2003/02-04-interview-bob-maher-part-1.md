@@ -112,7 +112,7 @@ render_recovery:
   - Psychatog
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/878.jpg)
+![](https://i.ormos.uk/a3/05/a30582107af1e2d46d9f4c7ff3cea6258fece6e0ad6d582d0bf95b76ba550119.jpg)
 
 Bob Maher is one of the Pro Tour’s most accomplished and respected veterans. He’s won a Pro Tour, held the Player of the Year title, almost became a World Champion but lost to Jon Finkel in the finals and has plenty of Grand Prix success under his belt. Last year, Maher was handed down a six-month suspension, making him one of the most high-profile players to be benched by the DCI. The situation shocked a lot of people, since Maher has always had a reputation for being an honest player. 
 
@@ -168,7 +168,7 @@ Maher: The Pro Tour is a lot more professional now. I think the further it goes 
 
 **Sideboard: What was it like to be on the first United States team to lose at Worlds? In retrospect you see Bob Maher and Justin Gary on that team, two guys who went on to win Pro Tours and become very accomplished players.** 
 
-![](http://www.wizards.com/sideboard/images/pthou02/365.jpg)
+![](https://i.ormos.uk/19/38/1938d22c5611824cc69cac677b06d61685e38ae6caaf320a023713f2e4f29e94.jpg)
 
 Maher: One of the big things was that we were all pretty young. I was fairly quiet at that point; I wasn’t an outspoken person. There were some strong personalities on the team- Jeff Butz was also a very quiet person. We didn’t necessarily mesh in the Team Sealed event because we all had our own ideas. Justin Gary, at the time, was National Champion and he really felt that he should have been running the deckbuilding. I knew Kyle Bigos before the tournament and Jeff Butz and Kyle - even though Justin was National Champion - they were kind of looking towards me. We just didn’t work together nearly as well as we should have. It was really depressing to be on the first U.S. team that lost. I think actually when we finished the tournament we were seventh and later on it got posted that we were fifth. They kind of pushed us up to the first non-money spot. It was really strange, because when you look at the other side of the bracket that could have been the National team, it would have been Jon Finkel, Nate Clarke, Casey McCarrel and Mario Robania, which would have been unbelievable. It was a very strong Top 8 as it turned out. 
 
@@ -220,7 +220,7 @@ Maher: Well he was like fifteen at the time. It was his first Pro Tour. But he�
 
 **Sideboard: So you’re saying confidence is a big part of being successful.**
 
-![](http://www.wizards.com/sideboard/images/ptbos02/783.jpg)
+![](https://i.ormos.uk/8c/53/8c5355b0757edcf4c1032949aaf32c1d08c11538f8a7b3334f2e7dad3146ba43.jpg)
 
 Maher: Whether you admit it or not, you don’t necessarily need to have a conscious confidence. Neil Reeves is very pessimistic, but I think it helps his game. No matter what the board position is, he always feels like he’s losing and he doesn’t have room for a mistake. Whereas, you’ll see a lot of seasoned professionals when they’re playing, once they start winning, they’ll play a lot looser and they may miss a point here or there because they feel that they’re just crushing their opponent. Sometimes, it really comes back around to affect them. Everyone has to find the angle they need to play the game from. From playing in the Team Pro Tour with Gary Wise, I noticed Gary has to approach the game from a very confident standpoint. He needs to believe he’s the better player; he needs to believe he’s going to win. As long as he has that confidence and he’s not worried about losing, he plays very, very well. Neil is the exact opposite. I approach the game from a very pessimistic standpoint. Neil and I are very similar in that aspect - I always feel like I’m losing.
 

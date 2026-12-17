@@ -87,7 +87,7 @@ Shuu Komuro (Gifts Rock) and Masashiro Kuroda (Goblins) are both on the bubble, 
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/r11fm_komuro_kuroda.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Japanese powerhouse Shuu Komuro and Masashiro Kuroda both need the win here to have a chance at Top 8.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/93/4d/934d724838a8c83c4e392184049a808e6f48e41b7477845d02c0aa60e855ae6d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Japanese powerhouse Shuu Komuro and Masashiro Kuroda both need the win here to have a chance at Top 8.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Komuro won the die roll and lead off with Sakura-Tribe Elder, while Kuroda kicked off in true Kuroda fashion with two *Unglued*Mountains (beautiful lands, by the way!) and a Goblin Piledriver. Shuu Komuro used *Unhinged* basic lands, but clearly, Kuroda had the style fight in the bag, old-school.
 

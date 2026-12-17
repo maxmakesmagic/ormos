@@ -69,7 +69,7 @@ Every competitive **Magic: the Gathering®** player has their weaknesses... thei
 
 No matter what crops up as the radioactive stone that affects one player or the other, ALL competitive **Magic: the Gathering** players eventually acquire their arch-nemesis. This villain mastermind or maniac continues to reappear time and time again to stop the glory of victory after victory. Now granted, for most players, this rival will be another local player. Heck, it could even be a small group in your area, say The League of Rising Younger **Magic** Players, or something similar. Ladies and gentlemen, at long last I have found my nemesis:
 
-![Okiba-Gang Shinobi](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Okiba-Gang+Shinobi)
+![Okiba-Gang Shinobi](https://i.ormos.uk/74/4c/744ccd18dbb5e0b4f5163d456274c4fcb7dd90d19d4359d467ab3767bb71fd70.jpg)
 
 > [Okiba-Gang Shinobi](https://web.archive.org/web/20050530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi)
 

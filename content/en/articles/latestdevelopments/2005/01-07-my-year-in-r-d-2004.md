@@ -101,7 +101,7 @@ Luckily my pessimism was due mostly to my lack of exposure to what would be the 
 
 ### The Deal with Darksteel
 
-![](http://media.wizards.com/legacy/global/images/magic_expansion_darksteel_expansionlogo_en.jpg)
+![](https://i.ormos.uk/51/91/5191b642b4e48c71fa3f59eaaa3aafa02adb759c44d7b300aeda11a85fa1cbd0.jpg)
 
 The order of the day for the players early in 2004 was *Darksteel*, home of the sinister[Skullclamp](https://web.archive.org/web/20050107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) and[Arcbound Ravager](https://web.archive.org/web/20050107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). We knew going in that those two cards were going to be nasty business in constructed play; unfortunately one was a big mistake and one was, well, perhaps a lapse in judgment.
 
@@ -113,7 +113,7 @@ The good news is that the set went over well. Cards like[Darksteel Colossus](htt
 
 ### A Mighty Wind, and Starting Fires
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/106_henrystern.jpg)
+![](https://i.ormos.uk/cf/fc/cffc978c87467f2b6011c815a1631e17acfe68a38454feebc3808c035c754300.jpg)
 
 Back in-house, the development for “Wind”—the soon-to-be-released set now called *Betrayers of Kamigawa*—began, headed up by Henry Stern. The big discussions about the set revolved around how the new exciting class of creatures--ninja--would work exactly. Let me be the first to say the team did a bang-up job; be sure to check back on this site starting on Monday for card previews!
 
@@ -133,7 +133,7 @@ The other project that I was involved in that fired up in earnest early last yea
 
 ### Out with the Old, In with the New
 
-![](http://media.wizards.com/legacy/global/images/magic_expansion_5dn_expansionlogo_en.jpg)
+![](https://i.ormos.uk/9e/9f/9e9f97d017416bca2546a0dc61751ede14ddc86929bee51fc9de14b9fd85437f.jpg)
 
 As I explained in one of the articles I re-ran over break (“[Skullclamp, We Hardly Knew Ye](https://web.archive.org/web/20050107000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af47)”), the DCI had to ban a card in Standard for the first time in a long while.[Skullclamp](https://web.archive.org/web/20050107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) was yanked from Standard and Block Constructed right as the new set--*Fifth Dawn*--was entering the mix.
 
@@ -155,7 +155,7 @@ Design for the second set in the *Ravnica* block—codenamed "Alt"--began in the
 
 ### Champions Hits
 
-![](http://media.wizards.com/legacy/global/images/magic_expansion_chk_expansionlogo_en.jpg)
+![](https://i.ormos.uk/b5/f0/b5f06db6fec7fe575b77360cca8ce674c5fd602eef4051629b0fd162db126799.jpg)
 
 The world was overrun with Legends and Spirits when *Champions of Kamigawa* went on sale early last fall. The Japan theme was well-received (thanks in large part to the wonderful art and flavor text our creative team put in place)… that’ll teach me not to trust my coworkers’ intuition! Standard was given cards that, while not powerful enough to dethrone affinity, certainly could compete with it.
 
@@ -163,4 +163,4 @@ And that brings us to the present… 2005. As you can see, my R&D cohorts and I 
 
 ### Last Week’s Puzzle Answer
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af48_picmain_en.jpg)
+![](https://i.ormos.uk/11/68/1168255d7432d7ffd9d73be3efbeac482a47cfd5abbbe8fd468ff3042c03f49e.jpg)

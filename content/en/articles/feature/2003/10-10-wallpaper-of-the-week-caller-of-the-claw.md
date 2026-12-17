@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is *Legions'* instant-speed elf, **[Caller of the Claw](https://web.archive.org/web/20031010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caller+of+the+Claw)** by Matt Cavotta. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_430_pic1_en.jpg)
+![](https://i.ormos.uk/99/5a/995aad89deb7dbfaa76c902b9d5dad3378b1ea3193b7f9c222c515f17f792f64.jpg)
 
 [1024x768 pixels](https://web.archive.org/web/20031010000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_CalleroftheClaw_1024x768.jpg)  
 [800x600 pixels](https://web.archive.org/web/20031010000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_CalleroftheClaw_800x600.jpg)

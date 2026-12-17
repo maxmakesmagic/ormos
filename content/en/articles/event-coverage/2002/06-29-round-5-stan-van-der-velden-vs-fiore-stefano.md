@@ -53,7 +53,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a933.jpg)
+![](https://i.ormos.uk/5e/d9/5ed94607daa67393b081252a3bdb27358dac737ec0c9cd45f4bada8ce948994e.jpg)
 
 Stefano played an Aquamoeba on his second turn while Stan only dropped Swamps.
 
@@ -67,7 +67,7 @@ Stefano 1 – 0 van der Velden
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a934.jpg)
+![](https://i.ormos.uk/8c/0e/8c0ef1f03b8496a787076cc059f85ca250921e6062b6f30b80a1fad1d71795bf.jpg)
 
 Once again Stefano started aggressively with a turn two Phantom Nomad. That time though, Stan had a Crypt Keeper and a Cabal Torturer, which he immediately played out.
 
@@ -81,7 +81,7 @@ Stefano 1 –1 van der Velden
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a935.jpg)
+![](https://i.ormos.uk/3d/ba/3dbaf88ee230226de732c601c57ee756717a8626da373793895136392a4543ca.jpg)
 
 Stan took a mulligan and was happier about his second hand. This game though both players just dropped lands. Only till the fourth turn where Sefano played Llavan Cephalid Empress and the turn after a Mystic Familiar. 
 

@@ -413,7 +413,7 @@ render_recovery:
   - Vulshok Berserker
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptsd04/ja_fm6_1.jpg)
+![](https://i.ormos.uk/70/e9/70e968ccb0e4598147f714e7490b20ee25575402dc239d59a34f9d8ddbacd1da.jpg)
 
 ここまで7勝1敗同士という素晴らしい成績で勝ち上がっている大礒とFabiano。
 
@@ -498,7 +498,7 @@ Fabianoはこの機を逃してはならじ、と《解体/Deconstruct》で《�
 
 大礒はここで残りライフ6のFabianoへ《カエル》のみでアタック宣言。ノーブロック。残りライフが4に。
 
-![](https://www.wizards.com/sideboard/images/ptsd04/fm16_2.jpg)
+![](https://i.ormos.uk/1d/cb/1dcbbe76a7ba1100bfc3fa3ae1a4f2f9a2275d9966628fc28d0e5b19f444d57e.jpg)
 
 Fabiano、《戦槌》と《矛槍》を《テル＝ジラードの流刑者/Tel-Jilad Exile》に装着してアタック宣言。大礒はこれに《静電気の稲妻/Electrostatic Bolt》をプレイし、そこに《弓》の1点を追加。3マナしか残っていないFabianoはこれを再生できなかった。そしてFabianoは《ゴブリンの放火砲/Goblin Charbelcher》を本体へ。
 

@@ -70,7 +70,7 @@ Jaap wasn't happy with Jesper's method of shuffling, and shuffled his deck for h
 
 Jesper made a slip and showed the cards he was putting on the bottom, which Jos pointed out, saying that he didn't mind seeing them. Schreurs killed the Sawtooth Loon with a Crosis' Charm, and on his following turn played his first creature of the game - but it was only a Stormscape Familiar.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/893.jpg)*Jesper Manne Thrane*
+![](https://i.ormos.uk/b8/1b/b81b347dda1981f24961183beec3bb54f31a306c1e50afb70730327a621ede15.jpg)*Jesper Manne Thrane*
 
 Thrane's peeling skills were pretty good, though, as he drew a Glimmering Angel to go with the Armadillo Cloak that he had found with the Loon. Jos cast a Duskwalker and took a mana-burn as he had forgotten about the Stormscape Familiar's ability. Jesper wasn't particularly bothered as he put the Armadillo Cloak on his Angel. "That is officially a combo," said the Dutchman as he took four damage. 
 
@@ -98,7 +98,7 @@ Schreurs had to sacrifice his Sulfur Vent in order to get the mana to Exclude it
 
 Jesper did indeed attack with the Snidd, which was allowed through, and it was obvious that Jos must have something metaphorically up his sleeve when he cast Terminate on the Cavern Harpy.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/890.jpg)*Jos Schreurs*
+![](https://i.ormos.uk/54/17/5417e5f47eb3ecd1fcd047762a9619c67e2a3382ac437ee811d5e234487a4a54.jpg)*Jos Schreurs*
 
 He untapped, cast Breath of Darigaaz, and attacked with his four flyers for exactly enough damage, even though Jesper gave his Riptide Crab flying with the Sky Weaver before the Breath resolved.
 

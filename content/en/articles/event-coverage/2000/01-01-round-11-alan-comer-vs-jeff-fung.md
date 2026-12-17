@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a625.jpg)*Alan Comer vs. Jeff Fung*
+![](https://i.ormos.uk/a8/5e/a85e3a4c72be9dbdb3ae9b58f9edfc729e0dce7a061072793c6e8d8c30bc6399.jpg)*Alan Comer vs. Jeff Fung*
 
 These two old school players met for the last round of the first draft on the second day. Jeff sported a dashing W/G splash red deck. Alan brought a G/R deck to the match, featuring a plethora of [Ember Beast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast)s. Fung achieved a 7-3 record by this point, having gone 2-1 with this particular deck, while Comer had fallen to 6-4 with his 1-2 performance. 
 
@@ -67,7 +67,7 @@ Over the next few turns, Alan drew into multiple lands, which allowed him to dro
 
 Alan untapped and proceeded to hit the Disciple with a larger 2nd Flame Burst, sending the creature to the graveyard. He then played a [Springing Tiger](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springing+Tiger), and proceeded to give it Threshold on his next turn by killing one Cloudchaser with his [Skyshooter](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshooter), and another with a [Thermal Blast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermal+Blast). He began his comeback, by swinging with his Tiger to reduce the life totals to 14-6 in the favor of the Canadian Fung.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a624.jpg)*Alan Comer*
+![](https://i.ormos.uk/09/9f/099f80c4411aeacf092500519583a5b2e3b5a99b0653abec02b8528c3b3efa7a.jpg)*Alan Comer*
 
 The comeback was short lived; Jeff drew a [Demoralize](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demoralize), which powered off of a [Timberland Ruins](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberland+Ruins) allowed him to reach threshold and make his creatures unblockable. He then Vivified one of his remaining untapped Forests, and swung into the red zone for the win.
 
@@ -84,7 +84,7 @@ Alan: Five
 
 On Fung's turn, a [Cloudchaser Eagle](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudchaser+Eagle) 187ed the Desire, and the Hounds were unleashed upon Alan. Comer pressed back into the offense with a hasted [Dwarven Strike Force](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Strike+Force) (discarding a Forest randomly). Jeff counterattacked with his [Cloudchaser Eagle](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudchaser+Eagle) clone. Alan counter-counterattacked straight into the Healer and Hound. He assigned all the damage to the Hallowed one, hoping to kill it, but it was [Shelter](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shelter)ed. Jeff decided not to let his creature die either, and cast a [Refresh](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Refresh) from his hand to regenerate his large dwarf, which was joined by an [Ember Beast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a626.jpg)*Jeff Fung*
+![](https://i.ormos.uk/64/bb/64bb56316322cdabc15ec1cd2373ee8fbc6ca1b843f42d147667c19f842f3d0f.jpg)*Jeff Fung*
 
 The Canadian decided to go for the throat, enchanting his Aven with a [Seton's Desire](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%27s+Desire) of his own (or as he referred to it, "Can you deal with [Air Elemental](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)?"). Alan [Thermal Blast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermal+Blast)ed the Healer once he had mana available, and swung again with his Strike Force plus his beastly friend, which was blocked by a freshly summoned Chaplain. The flyer attacked to bring Comer down to 8, and Alan attacked to bring Fung down to 9 losing his DSF to a repeat [Shelter](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shelter), and then dropping a 2nd and 3rd [Ember Beast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast) to end his turn. 
 

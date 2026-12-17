@@ -60,7 +60,7 @@ archive_source:
   sha256: 7c87ccfa3d0f82a9135335534054b2c7fff758c22c066ab66ae112bbbbb8fc2b
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/top8_darosa.jpg)
+![](https://i.ormos.uk/b6/48/b648bff025d35f08f59b01197fd9cccac3efece300f7d3944c2ea0011cc81cdf.jpg)
 
 ### Paulo Vitor Damo da Rosa
 
@@ -108,7 +108,7 @@ render_recovery: []
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/top8_rachid.jpg)
+![](https://i.ormos.uk/9f/52/9f52cb15e340f9cd5a3133711d5fd6edc113c01a956fc6a2c4c07a4608d761bf.jpg)
 
 ### Denniz Rachid
 
@@ -158,7 +158,7 @@ render_recovery: []
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/top8_finkel.jpg)
+![](https://i.ormos.uk/dc/ab/dcab98be7bb09a77def4aeb7543d3ed5a77fba28ab1faed0730b7d89cad2a70f.jpg)
 
 ### Jon Finkel
 
@@ -208,7 +208,7 @@ render_recovery: []
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/top8_nagai.jpg)
+![](https://i.ormos.uk/57/3c/573c52dbb514b6e6aa9e715713a1c8625bd3eeae8f4c656cf81e1d7429f03336.jpg)
 
 ### Mamoru Nagai
 
@@ -258,7 +258,7 @@ Adjusting to jet lag.
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/top9_blohon.jpg)
+![](https://i.ormos.uk/6e/9b/6e9b4ab36e3de55a756b10e4664b60001ab74b142ecc79626cc5573428dad9ed.jpg)
 
 ### Lukas Blohon
 
@@ -307,7 +307,7 @@ Adjusting to jet lag.
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/top8_wiegersma.jpg)
+![](https://i.ormos.uk/31/b7/31b7bb9c6a502ffef079ca9f3ba34e9df1f9b5243fbb32ef0916626f939eaffb.jpg)
 
 ### Jelger Wiegersma
 
@@ -354,7 +354,7 @@ Yes, I got in to the beach house on Saturday. Also took a trip to the big island
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/top8_costa.jpg)
+![](https://i.ormos.uk/08/2e/082e6f3ec7c79b61becf3f165d6e42914ace5f3254dff8e5b03e9c9c1b7a8de8.jpg)
 
 ### Matt Costa
 
@@ -400,7 +400,7 @@ Level 4
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/top8_kibler.jpg)
+![](https://i.ormos.uk/57/66/57667218c84e8ff6961845ed7abbfd4f6cdc1360beef64ad38e6f7eb4b1244b4.jpg)
 
 ### Brian Kibler
 

@@ -100,7 +100,7 @@ Let's get back to the world of Kamigawa. In other words, let's talk legends. In 
 
  
 
-![Hokori, Dust Drinker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hokori%2C+Dust+Drinker)
+![Hokori, Dust Drinker](https://i.ormos.uk/1e/65/1e65570053ee065e814ef0d51a5f2c73c528e190de0e82c62198b9f3cbe5dbda.jpg)
 
 Ah, [Winter Orb](https://web.archive.org/web/20050422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb). What better card to discuss in light of all of Mr. Rosewater's [talk of fun](https://web.archive.org/web/20050422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr172)?
 
@@ -128,7 +128,7 @@ But Randy and those in his camp were still correct. He did allow for some intere
 
  
 
-![Kira, Great Glass-Spinner](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kira%2C+Great+Glass-Spinner)
+![Kira, Great Glass-Spinner](https://i.ormos.uk/a1/3c/a13cf4b6b246f393acc3dec8f7584c3d6bbec2e119b4de28dceeb432c03324e3.jpg)
 
 Yes, Randy Buehler, Director of **Magic** R&D, has an infant daughter named Kira that was born suspiciously within the timeframe that *Betrayers* was wrapping up in-house. I have been assured by both Randy and Brandon Bozzi, headmaster of card names for the set, that it is purely coincidence. I'd buy it if the card was any other color but blue...
 
@@ -144,7 +144,7 @@ After the change, Kira was a 2/2 flier for ![2 generic mana](/assets/mana/colorl
 
  
 
-![Shirei, Shizo's Caretaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shirei%2C+Shizo%27s+Caretaker)
+![Shirei, Shizo's Caretaker](https://i.ormos.uk/bb/e0/bbe0f5bc742040ef2f99a8628cca34a191577dd21089e52fb641e9c356655c6a.jpg)
 
 I can't dig up the original submitted text for this guy at the moment, but reading over the development comments and remembering my own experiences with it, it was something like this:
 

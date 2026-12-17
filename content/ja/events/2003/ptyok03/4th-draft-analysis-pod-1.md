@@ -407,7 +407,7 @@ render_recovery:
 ---
 　まずは、一番卓のメンバーを見て欲しい。
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a807.jpg)1 Jorstedt, Mattias \[SWE\] 30 62.02%  
+![](https://i.ormos.uk/c3/9e/c39e78748e3996a26dda8ccb488631c0e2b13143b8063036064458293cf61c80.jpg)1 Jorstedt, Mattias \[SWE\] 30 62.02%  
  2 Barbero, Jose \[FRA\] 28 57.85%  
  3 Caumes, Benjamin \[FRA\] 28 51.27%  
  4 Krempels, Craig \[USA\] 27 61.74%  

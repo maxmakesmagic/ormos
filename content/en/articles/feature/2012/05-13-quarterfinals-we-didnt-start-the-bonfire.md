@@ -61,7 +61,7 @@ archive_source:
   sha256: 709d6674669747a8dc24ea20947e36f0ca40df50d5804d7e6cd72add8c5e6089
 render_recovery: []
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm16)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm16)
 
   
 [Stanislav Cifka  
@@ -76,7 +76,7 @@ Joshua Cho
 Thomas Holzinger  
 (Wolves and Angels)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf2)
 
   
   
@@ -90,7 +90,7 @@ As Joshua Cho and Thomas Holzinger shuffled up for their quarterfinal match, the
 
 Holzinger, on the other hand, has played in eight Pro Tours, but it wasn't until his win at Austrian Nationals that he became known. His country's team finished 3rd at Worlds 2011, and his Top 8 this weekend has locked up platinum status for next season.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_cho_vs_holzinger.jpg)
+![](https://i.ormos.uk/5d/d0/5dd0a80f5c4a2612d4f3fb3703401605b67426eb42c56b6fc01fce5c9a0bddf0.jpg)
 
 *Both Joshua Cho and Thomas Holzinger achieved personal milestones with their Top 8 this weekend.*
 
@@ -106,7 +106,7 @@ Cho got started with some real action when he brought [Huntmaster of the Fells](
 
 This gave Holzinger the chance to play the powerful [Wolfir Silverheart](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart), which bonded souls with the [Moonscarred Werewolf](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonscarred+Werewolf). Cho flashed in a [Restoration Angel](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) at the end of Holzinger's turn, and then used a [Fiend Hunter](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter) to get the [Wolfir Silverheart](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart) out of the way. However, Holzinger was ready with a second copy of the brutal wolf, as the [Moonscarred Werewolf](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonscarred+Werewolf) cracked in for 6.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_holzinger.jpg)
+![](https://i.ormos.uk/b4/6e/b46e9555fc6ba7aba5575c62d810cc3d93154ed12715b0c19c0c7946bbcc039b.jpg)
 
 *Why have a heart of gold when you can have a Wolfir's heart of silver?*
 
@@ -130,7 +130,7 @@ Holzinger and Cho traded Rangers before Holzinger added a second [Avacyn's Pilgr
 
 However, a [Bonfire of the Damned](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) showed that Holzinger's decision was costly. His board went up in smoke and the two wolves crashed in for way more than lethal.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_cho.jpg)
+![](https://i.ormos.uk/00/94/00945666aebe8c101e3b1e336435e2823dd8cc03b53873fed1081185ee718877.jpg)
 
 *The Bonfire is one thing. The two 12/12 [Wolfir Silverheart](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart)s is something else.* 
 

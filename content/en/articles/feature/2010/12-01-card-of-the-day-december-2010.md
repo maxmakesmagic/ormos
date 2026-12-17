@@ -93,11 +93,11 @@ render_recovery: []
 
 **[Champion Lancer](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+Lancer)** – *Masters Edition IV* rare. [Champion Lancer](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+Lancer) originally appeared in the beginner-level set *Starter 1999*, but it's going to make a return appearance in *Masters Edition IV* on **Magic Online**. And its wording hasn't changed in all that time!
 
-![Worldgorger Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Worldgorger+Dragon)
+![Worldgorger Dragon](https://i.ormos.uk/0e/c8/0ec83415d59d10c667e064441f844d5179e605f7f3759c3cd8cadc90b6b7db38.jpg)
 
 **[Worldgorger Dragon](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldgorger+Dragon)** – *Judgment* rare. [Worldgorger Dragon](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldgorger+Dragon) is a Nightmare Dragon because, like [Faceless Butcher](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faceless+Butcher) and other Nightmares, it takes something away when it enters the battlefield and returns it when it leaves. Not because of the nightmarish combo it presents with [Animate Dead](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead).
 
-![Crucible of Worlds](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible+of+Worlds)
+![Crucible of Worlds](https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg)
 
 **[Crucible of Worlds](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)** – *Fifth Dawn* rare. [Crucible of Worlds](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) was designed by the readers of **magicthegathering.com** under the guidance of Mark Rosewater as part of the second [You Make the Card](/en/articles/youmakethecard2/2003/11-18-you-make-the-card-2-wrap-up) back in 2003.
 
@@ -105,7 +105,7 @@ render_recovery: []
 
 **[Imprison](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imprison)** – *Legends* rare. As printed, [Imprison](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imprison) has 29 words of rules text. The Oracle version (which uses modern wording and is considered the official version) has 79. Neither version explains the art.
 
-![Hoofprints of the Stag](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hoofprints+of+the+Stag)
+![Hoofprints of the Stag](https://i.ormos.uk/fc/52/fc5209860eb747b1e48590d784c165ecced828ee37c2645fc19a51efa8a676a4.jpg)
 
 **[Hoofprints of the Stag](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoofprints+of+the+Stag)** – *Lorwyn* rare. Tragically, the creature that [Hoofprints of the Stag](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoofprints+of+the+Stag) puts onto the battlefield is an Elemental, which means it's not supposed to represent [Glimmerpoint Stag](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmerpoint+Stag) or [Great Sable Stag](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Sable+Stag). Or [Stag Beetle](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stag+Beetle).
 

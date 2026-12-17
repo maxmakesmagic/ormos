@@ -44,7 +44,7 @@ archive_source:
   sha256: aa7733bc7f12a3871b582fc1d62c4814a844bf12452a35bcba064bcf6025ad58
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/t8drafta.jpg)*The Final Draft Pod*
+![](https://i.ormos.uk/00/0d/000deb975a80bf85f3b865f1b1e847b1f6efe48cebfd29383dda04a611b727e2.jpg)*The Final Draft Pod*
 
 ### Set 1 (Invasions)
 
@@ -52,7 +52,7 @@ render_recovery: []
 
 Kangee, Tower Drake, Repulse, Spite/Malice, Wash Out, Kavu Chameleon, **Scorching Lava**, Glimmering Angel. Well I think this pick simply came down to a color preference as many people I have spoken to believe that Spite/Malice might well have been the correct pick here. To his right Jos picked an Exclude.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/877.jpg)*Jimmy man*
+![](https://i.ormos.uk/0b/56/0b5697613962ee578517a416825e4bc4aecbf10ad16a0f9ef37db8e9dd6e376b.jpg)*Jimmy man*
 
 **Booster 2**
 
@@ -84,7 +84,7 @@ Maniacal Rage, **Thunderscape Battlemage**. Jos: Kangee
 
 **Other picks:** Recover and Skittish Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/t8draft.jpg)*This is how the colors panned out after the first set of boosters.*
+![](https://i.ormos.uk/3b/ec/3bec25d8fe7d8516924dff19ac662daaef77d589c5529a278943e6e34df276df.jpg)*This is how the colors panned out after the first set of boosters.*
 
 Notice that five players in a row were playing r/b cards.
 

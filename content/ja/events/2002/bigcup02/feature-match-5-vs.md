@@ -142,7 +142,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/bigcup02/975.jpg)ダイスロールにより石田の先攻。  
+![](https://i.ormos.uk/58/9e/589edf7a8e6678cab022f6b0f2b024964230a9e7382fcd5991555ba8b184873e.jpg)ダイスロールにより石田の先攻。  
  石田の《夜景学院の使い魔/Nightscape Familiar》《サイカトグ/Psychatog》での幕開けとなった。
 
 《のぞき見/Peek》で手札を整頓していく主税の 2 度目の《のぞき見》に対応して石田が《嘘か真か/Fact or Fiction》。  
@@ -157,7 +157,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/bigcup02/976.jpg)主税がマリガンスタート。  
+![](https://i.ormos.uk/79/27/7927df962b9020e8c7947f9af3ec0d2c8d1591cc8ece510bb23d4ea686dcd3c2.jpg)主税がマリガンスタート。  
  序盤は 1 本目と同じように主税が《のぞき見》、石田が《夜景学院の使い魔》と展開する滑り出し。
 
 主税は《サイカトグ》をプレイするもすぐに《排撃》でバウンスされて、マリガンしているためか思うように土地が伸びずに身動きがとれない。  

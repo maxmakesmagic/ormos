@@ -85,7 +85,7 @@ In last week's column we took a look at the 2011 season from the perspective of 
 
 The [first Pro Tour of the season](https://web.archive.org/web/20111209000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/welcome) took place in Paris and it was pure spectacle with the Pro Tour, what promised to be one of the largest Grand Prix of all time, and a Player of the Year playoff on the docket. There were a number of different storylines all jostling for the lead on the weekend and any one of them—Brad Nelson finally securing his Player of the Year trophy in an unprecedented playoff that was webcast live; Paul Rietzl making the Top 8 of the Pro Tour while still vying for a Top 8 berth in the GP (also webcast live); and Kai Budde playing in the Top 8 of the Grand Prix—could have been the headline that people took away if not for Ben Stark winning a long-deserved trophy with his win over the aforementioned Rietzl.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptpar11/final_620.jpg)  
+![](https://i.ormos.uk/e8/c9/e8c9d45fd4bd29163daeb1d99880293fc210dc2f8e98479bf7c23736953e1fcf.jpg)  
 
 Stark, who has been playing the game for almost as long as a person can without having been on the playtest team, was always drawn to the strategic elements of the game and has competed at every level of play, from local game stores to Junior Super Series to the 2004 season that saw him make two Pro Tour Top 8s before stepping away from the game to get his footing in the real world.
 
@@ -99,7 +99,7 @@ Coming into Paris, Stark had plenty of Top 8 experience at the Grand Prix and Pr
 
 In addition to winning the tournament with Caw-Blade, Stark's ChannelFireball teammates posted six players in the Top 16 with the deck and would repeat that type of domination at Worlds, where they had four members of their roster in the Top 8 with [Tempered Steel](https://web.archive.org/web/20111209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel). I asked Stark for the secret to their success.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpden11/FM7-BenStark.JPG)  
+![](https://i.ormos.uk/f2/15/f2158f993c1ebabc36e042b2aad8616d8fe4701c51c3a9d38c238148e3a0e6d6.jpg)  
 
 "I dunno if there is much of a secret," said Stark. "If you take a bunch of the best players and have them work together, it isn't really unexpected that they will produce good results. Maybe the diversity of our skill sets and thought processes... A lot of times groups have the problem of being too hive-minded. We do a really good job of challenging each others' ideas and statements, and the people in the group all think differently and like different types of strategies."
 
@@ -113,7 +113,7 @@ Stark did not make any bold predictions for the coming year. Instead, he was loo
 
 **Magic** Weekend Paris was dominated by Florida, with Ben Stark winning the Pro Tour leg and David Sharfman finally living up to the buzz about him with a win in the Limited Grand Prix. Sharfman had first popped up in coverage during Nationals when he put together a series of solid Standard performances. He turned his attention to improving his 40-card game—which got him to the Top 8 of Nationals in 2008—and he is considered more of a Limited specialist than Constructed at this point.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptnag11/welcome_banner.jpg)  
+![](https://i.ormos.uk/56/bc/56bc960ccef9a99d4c4c30e1288590610c3f42bd92ef1113e9c0332f826bd19a.jpg)  
 
 You just have to look to Sharfman's two wins this season to understand why he is associated with 40-card decks. He followed up the win in Paris with another Limited victory, hoisting the cup in [Nagoya](https://web.archive.org/web/20111209000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/welcome) with a winning Top 8 draft that saw him get past Hall of Famer Tsuyoshi Fujita in the quarterfinals. Much like those long-ago Nationals, Sharfman had to contend with two formats to reach the Top 8 and got there with strong finishes in both Limited and Constructed, going 5-1 at the draft table and 7-2-1 in Block Constructed.
 
@@ -131,7 +131,7 @@ Sharfman ended the season with 42 pro points—all but 7 of them coming from tho
 
 The last Pro Tour of the season saw something unprecedented happen. Before [Pro Tour Philadelphia](https://web.archive.org/web/20111209000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/welcome) no Italian **Magic** player had ever hoisted the cup at a Pro Tour. Dark horse Samuele Estratti took on all Modern challengers with his [Splinter Twin](https://web.archive.org/web/20111209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck and became a national hero—something he could not have imagined fifteen years ago when he first picked up **Magic** cards with his brother.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/f_celebration.jpg)  
+![](https://i.ormos.uk/33/1f/331fe3fd8f05f7c2eb44236b45d73705c60eee0d3f12db4a16d6152ef7ea4640.jpg)  
 
 Estratti recalled that they started playing "homemade **Magic**," with their own rules and ways of playing. "Then I stopped playing very often \[until in\] 2007 Alessandro Fedi, one of my **Magic** comrades, told me that a Grand Prix was taking place in Florence. I began playing again but this time knowing about a professional circuit I started to play the 'real **Magic**.'"
 
@@ -141,7 +141,7 @@ After his Grand Prix experience, Estratti dove into the competitive scene, hitti
 
 Prior to his win in Philadelphia, Estratti's two previous best finishes had been at Italy Nationals in 2008 and 2009. He had no idea what was in store for him coming into Philadelphia and did nothing out of the ordinary in terms of his individual preparation for the event, but he credited a surging Italian **Magic** scene with providing excellent playtesting and even better railbird support.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/ptphi_620.jpg)  
+![](https://i.ormos.uk/60/b3/60b367e955f07bac53f3effaf40d7a0a79a715f5eccf2dd7b8dce858dcb03957.jpg)  
 
 "The Italian expedition for that Pro Tour was amazing—the best current players in my country all \[getting\] together to share ideas was simply enlightening," said Estratti of the exuberant crew that burst onto the stage after his win.
 

@@ -133,7 +133,7 @@ render_recovery:
   - Words of Waste
   occurrences: 92
 ---
-![](http://www.wizards.com/sideboard/images/gpla02/991.jpg)
+![](https://i.ormos.uk/d4/4a/d44a3bead4b164603b486a2c4bb2ad0537f1d85872a5d0bb927cf71053171196.jpg)
 
 Bob Maher, Jr. has been tearing up *Onslaught* limited Grand Prix this season. He flew to Copenhagen and won the whole thing, then followed up with a performance at GP Philly that left him outside the Top 8 on tiebreakers. He took time out of his busy schedule to Top 8 at Pro Tour - Houston. He's in rare form that has everyone expecting big things from him.
 

@@ -67,7 +67,7 @@ render_recovery:
   - Ghostly Prison
   occurrences: 27
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/fm4_kibler.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Brian Kibler, ever the gracious player.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/22/dc/22dcec24682810ded5575295ba2fdebfa3943214501af02e6f19a13889fd6984.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Brian Kibler, ever the gracious player.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Is Kibler in the Hall of Fame?" asked Osyp Lebedowicz. "Just tell him right now -- we don't need to know about anyone else, but Brian looks nervous."
 
@@ -87,7 +87,7 @@ Lebedowicz 1, Kibler 0
 
 "You guys are rather quiet compared to your normal Feature Match behavior," I commented as they shuffled for the second game. This simply gave Osyp an excuse to launch into his shtick.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/fm4_lebedowicz.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A studious look strikes Joe Black.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/2e/80/2e80a2851517c7c5d5d95e17efeb9b5e6f1df269f5e59a5bcffd0e7fc31c8921.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A studious look strikes Joe Black.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Well there's this serious side to me that people don't understand. I'm a poet, a scholar, a philosopher, a liger..." he said, clearly trying to get a dig in at Kibler's fascination with burly felines on World of Warcraft.
 
@@ -105,7 +105,7 @@ Lebedowicz 1, Kibler 1
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/fm4_lebedowicz2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The snakes loomed everywhere around Osyp.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1e/a5/1ea5fbf7c16a5b5200488d7ac23cc934cee3be87155653551acd1acb98ac0955.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The snakes loomed everywhere around Osyp.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The third game was all about a turn-three Cranial Extraction from Kibler for Yosei, crushing two of the busty dragons out of Osyp's hand and earning a very ugly face of frustration from the New Jersey player. Ghostly Prison looked to shut down any mass attacks from Kibler, but Jitte and Meloku went to work on Osyp's life total. Gifts Ungiven made sure that even Final *Judgment* was only temporary, giving Kibler a trademark dragon (Keiga) and Time of Need for North Side. 
 

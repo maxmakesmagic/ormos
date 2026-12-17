@@ -85,13 +85,13 @@ Welcome to the first week (of two) of ***Magic** 2011* Previews. This week and n
 
 **Don't miss the end of today's column where I'll tell you about a job opportunity on the** Magic **Brand team.**
 
-![](http://wizards.com//mtg/images/daily/mm/mm97_logo.jpg)  
+![](https://i.ormos.uk/b6/ea/b6ea98500f2329930b4bada70525b9d4666fd9a68fb9f9be045b67bcf8c7cd0a.jpg)  
 
 En-Core Set
 
 As always, I want to begin by introducing you to the design team behind ***Magic** 2011*'s design:
 
-![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_aaronforsythe.jpg)
+![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)
 
 **Aaron Forsythe (Lead):** One of the problems with introducing design teams is that I talk about certain people a lot. As such, it becomes harder and harder to say something I haven't already said. Aaron is one of those people. As I did with the *Archenemy* design team introduction, I'm going to try and tell you something about each person that you might not know.
 
@@ -109,7 +109,7 @@ I'm not sure if all of you have any idea the scope of what the creative team doe
 
 One last trivia tidbit that you might not all know: Doug built the initial [Gatherer](https://web.archive.org/web/20100628000000/http://gatherer.wizards.com/Pages/Default.aspx) in his spare time because he thought it was something **magicthegathering.com** really wanted to have. Before Doug joined the creative team, he was a programmer at Wizards.
 
-![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_MarkGlobus.jpg)
+![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)
 
 **Mark Globus:** If you had told me during the [Great Designer Search](https://web.archive.org/web/20100628000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/home) that four of the fifteen finalists would be full time employees at Wizards four years later, I would have been skeptical. I've spent a great deal of time talking about Ken Nagle, but Ken is not the only one of the four to be in **Magic** Ramp;D. Mark Globus is the other. Mark was hired by our digital department but has transitioned to become **Magic**'s Producer in Ramp;D. What that means is that he is in charge of, well, a whole bunch of things. **Magic** Ramp;D has many moving parts and Mark's job is to keep all those parts in motion. It is part product management, part time management and part people management. 
 
@@ -128,7 +128,7 @@ Here's an example:
 
 Tom is probably my favorite person to play this "game" with because he'll believe about anything for thirty seconds before common sense kicks in. Every time I do it, Tom yells at himself for falling for it again. I see years of entertainment ahead.
 
-![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_GregMarques.jpg)
+![](https://i.ormos.uk/66/50/6650dff19bc9c4d27b5c92feaf3c713b43538432eca923137e9f1406a888fd82.jpg)
 
 **Gregory Marques:** Greg might be best known in **Magic** circles as the guy that I put on the *Fifth Dawn* design team from [out of nowhere](https://web.archive.org/web/20100628000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/213). The team had one other guy that had never been on a design team before—some guy named Aaron Forsythe—and he worked out okay. Greg was hired many years later to do design on new games for Wizards. As any designer in the Pit (who knows **Magic)** is fair game for a **Magic** design assignment, I put Greg on numerous design teams and he never disappointed.
 
@@ -142,7 +142,7 @@ There are a lot of challenges in design. One of them is following up a success. 
 
 The biggest reason behind ***Magic** 2010*'s success, in my opinion, was it's re-embracing of the resonance of early **Magic**. Creatures and spells represented things that the players were familiar with. Cards mechanically did what the flavor would lead you to believe that they did. In short, the cards made flavorful sense. Aaron understood this and made it clear to everyone that ***Magic** 2011* was following the same credo as ***Magic** 2010*: make spells that resonate with the players. 
 
-![](http://wizards.com//mtg/images/daily/mm/mm97_preordain.jpg)  
+![](https://i.ormos.uk/08/da/08da651a97adc3e198beb11dc71d9f0698a692f3a85cad17fc0256583fd6b5f8.jpg)  
 
 In addition, Aaron felt that ***Magic** 2010* had the right mix of elements—of new cards vs. old, of cards in the previous core set vs. cards that weren't, of cards with new art vs. cards with old art. While the numbers were tweaked slightly, the general percentages stayed similar. ***Magic** 2011* had to create its own identity but the numbers that we used to do that matched what had gone on in ***Magic** 2010*.
 
@@ -154,7 +154,7 @@ In addition, Aaron felt that ***Magic** 2010* had the right mix of elements—of
 
 Another of the reasons for ***Magic** 2010*'s success was its card selection. Yes, ***Magic** 2011* needed some new cards, but it also needed to bring back some of what made ***Magic** 2010* successful. When design began, the original plan was to bring back either [Lightning Bolt](https://web.archive.org/web/20100628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) or [Baneslayer Angel](https://web.archive.org/web/20100628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel). These two cards had been outstanding performers in ***Magic** 2010* and the thought was that we should let one sit the set out to let other cards shine. 
 
-![](http://wizards.com//mtg/images/daily/mm/mm97_bolt.jpg)  
+![](https://i.ormos.uk/a6/26/a6269636e44c1297e6ce653fee994bd6755b4e6ffbd68d0ac9a51af2a212be8a.jpg)  
 
 At first [Lightning Bolt](https://web.archive.org/web/20100628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) was removed, but there were fans in the Pit that lobbied for its return. Then [Baneslayer Angel](https://web.archive.org/web/20100628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) was removed but there were concerns that it was wrong to take a card that's valuable in so many decks and only allow it in Standard for a single year (okay, fifteen months). In the end, the development team decided that both had their reasons to return and kept them both. 
 
@@ -164,11 +164,11 @@ The design team (and the development team after that) thought long and hard abou
 
 ***Magic** 2011* wanted to capture the magic of ***Magic** 2010* but it didn't want to be ***Magic** 2010*. In order to do this, this meant that they had to introduce some new cards. If you haven't visited the [Visual Spoiler](https://web.archive.org/web/20100628000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2011/spoiler) yet, there you'll find many of the new goodies coming your way. (If you're trying to not know what's in the set before the prerelease, do *not* click the link.) The two most exciting new things are a rare and mythic rare cycle that you'll be learning about pretty soon, but the set has plenty of cool individual cards such as my preview card for today. There's not much I can say to set this card up that seeing the card won't do better, so just click here to see my preview card.
 
-![](http://wizards.com//mtg/images/daily/mm/mm97_fsignfyighuismd.jpg)  
+![](https://i.ormos.uk/cd/7a/cd7a8f3e0cc0ab7a81e9b55a552c306483de06c5abbe4f58c6a0bfb64d365025.jpg)  
 
 I chose this card for my preview for several reasons. First, it's a pretty awesome card. Second, it uses a mechanic that was one of the first things I ever designed—"can't be countered". For those that have been around awhile, you might remember this card from the first set I had the pleasure of designing:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scragnoth)](https://web.archive.org/web/20100628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scragnoth)
+[![](https://i.ormos.uk/06/db/06dbd34bfc4c43f6a23795d6d395e750d9ee740b6eda3504c2bfeb7e7468f833.jpg)](https://web.archive.org/web/20100628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scragnoth)
 
   
 
@@ -178,7 +178,7 @@ Here's a quick write-up about the card from [*Tempest* Week](https://web.archive
 
 Third, I'm a sucker for shroud and shroud-like tweaks. Just as I felt [Counterspell](https://web.archive.org/web/20100628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) should have an answer, so too should [Terror](https://web.archive.org/web/20100628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror). Gaea's Revenge's version has a lot of flavor to it while making something a little different than you've ever seen. Fourth, I wanted to talk a second about green haste.
 
-![](http://wizards.com//mtg/images/daily/mm/mm97_hgdvc54r65dfgsab.jpg)
+![](https://i.ormos.uk/67/7d/677db0a571ce9cf6fda2a024d1d0bc9f4f2d08713d7e251c6b5374ee6712d80f.jpg)
 
 Art by [Kekai Kotaki](https://web.archive.org/web/20100628000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Kekai+Kotaki%22%5D)
 
@@ -190,7 +190,7 @@ It's very easy to miss what I consider the most radical thing about ***Magic** 2
 
 I often talk about how we see mechanics as a resource. Just as the ***Magic** 2010* team questioned the idea of new cards appearing in a core set, so did the ***Magic** 2011* team question the idea of using expert set keywords. Why couldn't the core set bring back a mechanic like it did a card?
 
-![](http://wizards.com//mtg/images/daily/mm/mm97_owl.jpg)  
+![](https://i.ormos.uk/8b/95/8b9533510b7c9123e213494d1e1c242d01f444187d66fb1399deb17db1033f80.jpg)  
 
 The rules set up were straightforward. The keyword mechanic had to be simple. It had to fit on a card and be easy for the players to understand. The keyword had to lend itself to flavorful designs. The keyword had to play well, especially in Limited. The keyword had to be something we didn't have any plans for in upcoming blocks. (Remember, design now tries to bring back one old mechanic each block.) For the first time out scry was chosen. 
 
@@ -202,10 +202,10 @@ Until then, may you get a little revenge for Gaea.
 
 So You Want To Work At Wizards?
 
-![](http://wizards.com//mtg/images/daily/mm/mm97_helpWanted.jpg)  
+![](https://i.ormos.uk/fd/01/fd019ec2a4f10622f88292e67892d6726f0e0b094cdbe39e31f6055d5f04c123.jpg)  
 
 As a little extra bonus for today, I'm going to answer my most popular question: "How can I get a job at Wizards?" (Okay, the question is more often "How can I get a job in Ramp;D?"—but really, isn't being paid to work on **Magic** good enough?) The best way to get a job at Wizards is to pay attention to the [Wizards Job Postings](https://web.archive.org/web/20100628000000/http://archive.wizards.com/Company/Careers.aspx). 
 
 There, in addition to other things, you'll learn that the **Magic** Brand Team is looking for an [Associate Brand Manager](http://tbe.taleo.net/NA4/ats/careers/requisition.jsp?org=HASBROamp;cws=7amp;rid=6007), someone with a passion for both **Magic** and marketing. Mark Purvis, current **Magic** Brand Manager (who clicked a link after reading about the position in this very column) has been on both design and development teams in addition to daily deciding the fate of **Magic** (well, along with a bunch of other people). If you have training in marketing (we'll assume you know **Magic** since you're reading this column), this could be your chance. Maybe next time I write a blurb, I'll use you as an example. So, get to it!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/PrereleaseM11ArticleBanner.jpg)](https://web.archive.org/web/20100628000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)
+[![](https://i.ormos.uk/60/c8/60c852c400d9fbe775708fbd01d92e843e51c781c01d7375f2d78c82ab1446f3.jpg)](https://web.archive.org/web/20100628000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)

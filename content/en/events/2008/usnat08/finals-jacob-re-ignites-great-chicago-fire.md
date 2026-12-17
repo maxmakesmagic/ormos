@@ -97,7 +97,7 @@ render_recovery:
 
 Sam Black's star has been ascending since Worlds last season when he won the Car Tournament playing an unconventional Goblins build. He has been at the heart of the Wisconsin **Magic** community through his gaming store and brings a network of players to the table that includes the likes of Adrian Sullivan and Brian Kowal. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/f_jacob2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Michael Jacob makes the U.S. National Team for the second time in as many years.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/11/08/1108507d68c84baf7acc1c70a8b4438484e22ab4cdf7fa1394f3272459d26efb.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Michael Jacob makes the U.S. National Team for the second time in as many years.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This was Michael Jacob's second time on the National team after a Top 4 finish last season with mono-green. The Michigan-based player is a seasoned veteran of many card tournaments and had players like Patrick Chapin and Mark Herberholz in his corner. Both players seemed to agree that Jacob was the favorite in the match-up but Black was not going to roll over with the title so close at hand.
 
@@ -127,7 +127,7 @@ Jacob kept the next six, which featured a pair of snow-covered peaks. On turn tw
 
 Tarmogoyf and Ashenmoor Gouger came down on their respective sides of the red zone. Jacob's monster could only watch helplessly as Black activated Mutavault and Treetop and rumbled over for seven. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/f_aid.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Black is definitely not going to forget to pay for his pack.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d4/ca/d4ca766c73ea02ff4a397898e05c4e7ae608048a0182837d8aff7b286b4dbaa5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Black is definitely not going to forget to pay for his pack.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The Gouger did what it does best and got in for 4, while the Figure sat back with four mana open. It was the same play as last time from Black, but he had Slaughter Pact for the potential 4/4-and a whopping upkeep memory aid that even the most absent-minded **Magic** player could not possibly miss. Jacob fired a Flame Javelin at the Goyf and fell to 8 from the remaining attackers.
 
@@ -157,7 +157,7 @@ The topic switched to Jacob's deck and the 4/4 monster that had been doing the b
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/f_black.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Black made a name for himself at last year's Worlds-and this time, he'll be playing in the main event.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/42/86/428648f763fea15952a6de886aa0b42019ccbb2e03f802044ada60d975913436.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Black made a name for himself at last year's Worlds-and this time, he'll be playing in the main event.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Black came out with Llanowar Elves and Tarmogoyf. He activated Mutavault and attacked Jacob for 3, then added Treetop Village. Jacob evoked Spitebellows to kill the Tarmogoyf, but he quickly fell to 12 from the Village and the Elf.
 
@@ -177,7 +177,7 @@ Jacob 1, Black 1
 
 **Game 3** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/f_jacob.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jacob has reason to smile.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1d/29/1d29852749248cf4f95ac9d06b55c0b2c74f4c28d0b3b7613270da9e4a53a304.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jacob has reason to smile.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Jacob had to ship back a two land / three Demigod hand and looked at his top cards once again. He was happy with the decision this time when he saw a fourth Demigod on top and no lands even close. A Vanquisher became the vanquished when Jacob incinerated Black's turn two play. He had no third land.
 
@@ -205,7 +205,7 @@ It turned out that Black's timely rip in the quarterfinal match with Cheon was t
 
 **Game 4** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/f_black2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Black makes a final bid for the National Champion title.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3c/35/3c359e44ce4dfe77eec43912ae2c4ff045b2912c91beb38241da3edf74c263c1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Black makes a final bid for the National Champion title.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Figure of Destiny showed up on time for Jacob on turn one with a Tarmogoyf for Black. With no cards in the yard the Figure was able to get in for two on the second turn. Jacob dug up a Swamp with Civic Wayfinder and took two from Figure. No pumps from Jacob who used his mana instead to make a Gouger.
 
@@ -215,4 +215,4 @@ Primal Command put a land on top and got a creature. Jacob Incinerated Goyf befo
 
 Michael Jacob defeats Sam Black 3-1 to become the 2008 U.S. National Champion! Jacob will be joined on the team by Sam Black and former Champion Paul Cheon, with Marsh Usary as alternate. 
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://www.wizards.com/sideboard/images/usnat08/f_team.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Your 2008 U.S. National Team!</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/c0/cb/c0cb429e82fa1a9f1e8ca72c70c5f99cd2d616a50c149741541eef8ef2205234.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Your 2008 U.S. National Team!</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>

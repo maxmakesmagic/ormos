@@ -220,7 +220,7 @@ Now that we're in the swing of tinkering with some of the cards, let's get back 
 
 Instead of a [Blaze](https://web.archive.org/web/20061219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze) or [Invoke the Firemind](https://web.archive.org/web/20061219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invoke+the+Firemind), I'd rather see a creature with some board presence and capability to punish over and over again. I'd go with two choices: [Kumano, Master Yamabushi](https://web.archive.org/web/20061219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kumano%2C+Master+Yamabushi) and (wandering a bit outside of Standard here) [Bloodfire Colossus](https://web.archive.org/web/20061219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Colossus).
 
-![Bloodfire Colossus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodfire+Colossus)
+![Bloodfire Colossus](https://i.ormos.uk/e1/be/e1be83488d4e587b5a9bb7d4e164962f9b9c16d45a199a9cba39b6d548ae85fd.jpg)
 
 [Bloodfire Colossus](https://web.archive.org/web/20061219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Colossus) is a top-tier group card, full of "rattlesnake" and "gorilla". Now, if you're sitting there, staring at your computer screen, shaking your head, and otherwise wondering why you're wasting your time reading articles about cards as expensive as the Colossus, then all I can suggest is that you come on back once you've played a group game or two. If you can play those games with the Colossus, so much the better. Just remember: Colossus really costs nine mana, because you need that ![Red mana](/assets/mana/red.svg) ready to blow from the start.
 
@@ -291,7 +291,7 @@ The deck below is one of several different iterations you can go with. The deck 
 
 Where will this deck struggle? Perhaps most of all, it will struggle against a well-timed enchantment, like [Glare of Subdual](https://web.archive.org/web/20061219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual). It may also run across a deck with massive beef that it can't keep up with.
 
-![Memnarch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memnarch)
+![Memnarch](https://i.ormos.uk/3a/18/3a182ff85bb4ce2bce6879638dff8c982effeebc67457038b00af7fb48b075ba.jpg)
 
 For that reason, you might want to consider specialty solutions. [Memnarch](https://web.archive.org/web/20061219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch) is a nice Blue answer to permanents you wish you controlled, instead of your opponents. And if your group features lots of Green beef, you might consider the very simplest of solutions – [Mark of Eviction](https://web.archive.org/web/20061219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+Eviction), which can give opponents with creature-light draws fits.
 

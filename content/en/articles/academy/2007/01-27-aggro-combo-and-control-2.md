@@ -156,7 +156,7 @@ What are some of the things we can glean from this example and others like it?
 
 **Creatures:** Aggro decks almost always use plenty of creatures. Creature removal and anti-creature cards are strongest against aggro decks. ([Dark Banishing](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Banishing), [Wrath of God](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God))
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Dark Banishing" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dark+Banishing"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Wrath of God" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wrath+of+God"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Dark Banishing" src="https://i.ormos.uk/32/ee/32ee530ed45b33555511b2ae493fa985f96ccf6ceb944661af1241d00eb436f7.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Wrath of God" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wrath+of+God"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Damage-Based:** Aggro decks almost always win via damage (rather than, say, by decking, or by achieving a dominant board position so that victory is inevitable). This means that lifegain/damage prevention cards are at their best against aggro decks (as well as in bizarre cases when certain combo decks are only capable of dealing low amounts of total damage, eg 20-30). ([Hero's Reunion](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Reunion), [Worship](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship))
 
@@ -166,7 +166,7 @@ What are some of the things we can glean from this example and others like it?
 
  
 
-![Karplusan Forest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karplusan+Forest)
+![Karplusan Forest](https://i.ormos.uk/bd/01/bd018a8c38037379b0cbf8a5e58a3e8d12fb34cd9f7f024a77f3b99c930b9eb7.jpg)
 
 **Mild Disruption:** Though Damo da Rosa's deck doesn't illustrate this, many aggro decks employ mild forms of disruption, like land destruction, or pick-and-choose discard spells to hit problem spells, for maximum effect. ([Stone Rain](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain), [Distress](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress))
 
@@ -245,7 +245,7 @@ This is Tiago Chan's control deck from the Top 8 at this year's World Championsh
 
 **Expensive spells:** Control decks win by stalling the game and then employing powerful late-game strategies that other decks can't compete with. This usually means a higher dependency on mana than other decktypes. Denying a control deck mana, or otherwise exploiting its expensive spells, is a potent strategy. ([Stone Rain](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain), [Mana Leak](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak))
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Stone Rain" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stone+Rain"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Mana Leak" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mana+Leak"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Stone Rain" src="https://i.ormos.uk/2c/c7/2cc760f259a60b408d21b0cf9ba2ad8d65bb9b79468f0609d2222ea7cfc57d57.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Mana Leak" src="https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 While Damo da Rosa's deck only plays 21 land, Chan play 23 and 6 additional mana sources (Signets, such as [Azorius Signet](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Signet)). This is indicative of the different decktypes' mana dependencies.
 
@@ -255,7 +255,7 @@ While Damo da Rosa's deck only plays 21 land, Chan play 23 and 6 additional mana
 
  
 
-![Teferi, Mage of Zhalfir](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%2C+Mage+of+Zhalfir)
+![Teferi, Mage of Zhalfir](https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg)
 
 **Mass Removal:** Considering they play so few creatures, an easy way for control decks to both gain card advantage and defend against early creature rushes is playing mass removal spells ([Wrath of God](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) and its [Planar Chaos](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Chaos) mirror-image [Damnation](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)). For a creature deck, playing against mass removal is a huge consideration. If you do not expect mass removal, it is best to play out as many of your creatures as you can. Against it, you will often have to ration out your creatures. Good approaches against mass removal are: playing around it, playing resistant creatures ([Phyrexian Totem](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Totem)), playing creatures who have value despite potential mass removal ([Giant Solifuge](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge)), using discard or countermagic to nullify it (even though this is a one-for-one trade, control decks often rely on their mass removal to handle creature decks, and may not be able to survive without it).
 
@@ -321,13 +321,13 @@ This is Makahito Mihara's World Championship winning combo deck:
 
 This deck wins by using fast-mana spells to power out an early [Dragonstorm](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) with a high storm count, usually knocking an opponent from 20 to 0 in a single turn by fetching four [Bogardan Hellkite](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)s.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Dragonstorm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dragonstorm"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Bogardan Hellkite" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bogardan+Hellkite"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Dragonstorm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dragonstorm"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Bogardan Hellkite" src="https://i.ormos.uk/e9/ce/e9cea74bdd84f190830bb2b227d8a979ae7ce4c401bb0018540d82d96fbfb995.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Few real creatures:** Combo decks don't usually win by attacking, at least not in a traditional sense. If they use creatures, it's either to help enable the combo ([Sakura-Tribe Elder](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)) or as part of the combo itself ([Bogardan Hellkite](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)). Creature removal is usually very inefficient against combo decks, unless you have reason to know otherwise against a specific combo deck (for instance, [Wrath of God](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) might still be necessary against Mihara's [Dragonstorm](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) deck in case he just starts playing out his dragons one by one).
 
 **Few non-land permanents:** Many combo decks play few non-land permanents, or if they do, often don't play them until the turn they're ready to try for the win. A good place to attack a combo deck is the hand, with discard spells ([Distress](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress)). Sometimes, though, against certain combo decks, a timely enchantment removal spell or counterspell can be enough.
 
-![Cranial Extraction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Extraction)
+![Cranial Extraction](https://i.ormos.uk/77/b9/77b92f405184fa803f595ea1e329f9e7fa7f15e556eee2383a01543700f32775.jpg)
 
 **[Life](https://web.archive.org/web/20070127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life)-total clock:** The more cards a combo deck has access to, the more likely it is to successfully get off its combo. This means a combo deck will usually take as long as possible to win (i.e., the turn before it would otherwise die, or until it has a definite win) to get as many draw steps as possible. It's important to put pressure on combo decks, either with creatures or threatening spells, to force them to try and win prematurely.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: cbe3ecdb48fd83568425be5b02ebef2acd622348e0496ae10822706a6b4bf68e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm4_kibler.jpg)*Brian Kibler, ever the gracious player.*
+![](https://i.ormos.uk/22/dc/22dcec24682810ded5575295ba2fdebfa3943214501af02e6f19a13889fd6984.jpg)*Brian Kibler, ever the gracious player.*
 
 "Is Kibler in the Hall of Fame?" asked Osyp Lebedowicz. "Just tell him right now -- we don't need to know about anyone else, but Brian looks nervous."
 
@@ -64,7 +64,7 @@ Lebedowicz 1, Kibler 0
 
 "You guys are rather quiet compared to your normal Feature Match behavior," I commented as they shuffled for the second game. This simply gave Osyp an excuse to launch into his shtick.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm4_lebedowicz.jpg)*A studious look strikes Joe Black.*
+![](https://i.ormos.uk/2e/80/2e80a2851517c7c5d5d95e17efeb9b5e6f1df269f5e59a5bcffd0e7fc31c8921.jpg)*A studious look strikes Joe Black.*
 
 "Well there's this serious side to me that people don't understand. I'm a poet, a scholar, a philosopher, a liger..." he said, clearly trying to get a dig in at Kibler's fascination with burly felines on World of Warcraft.
 
@@ -82,7 +82,7 @@ Lebedowicz 1, Kibler 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm4_lebedowicz2.jpg)*The snakes loomed everywhere around Osyp.*
+![](https://i.ormos.uk/1e/a5/1ea5fbf7c16a5b5200488d7ac23cc934cee3be87155653551acd1acb98ac0955.jpg)*The snakes loomed everywhere around Osyp.*
 
 The third game was all about a turn-three [Cranial Extraction](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) from Kibler for Yosei, crushing two of the busty dragons out of Osyp's hand and earning a very ugly face of frustration from the New Jersey player. [Ghostly Prison](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison) looked to shut down any mass attacks from Kibler, but Jitte and Meloku went to work on Osyp's life total. [Gifts Ungiven](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) made sure that even Final *Judgment* was only temporary, giving Kibler a trademark dragon (Keiga) and [Time of Need](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) for North Side. 
 

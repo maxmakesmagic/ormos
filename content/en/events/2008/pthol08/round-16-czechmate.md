@@ -447,7 +447,7 @@ This is what the final round of the tournament should come to. Nothing is more e
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r16_bohny_wafo-tapa.jpg"><br><i>Nico Bohny and Guillaume Wafo-Tapa are both after a Top 8 slot.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1f/69/1f69a0ecd7b2145cd68ef62af0a3c73f2623c43a846c8c2c94492b11193ad2b8.jpg"><br><i>Nico Bohny and Guillaume Wafo-Tapa are both after a Top 8 slot.</i></td></tr></tbody></table>
 
 Wafo-Tapa won the die roll, and lead off with a rather colorful trio of Vivid lands. Bohny used his first-turn Treetop Village to get himself the first full-time creature. His Kitchen Finks were going to have to work overtime to keep the Frenchman from making his second consecutive Pro Tour Top 8. Wafo-Tapa used a Careful Consideration during his next main phase to dig for some business, and to help him get rid of some of the superfluous lands he’d drawn. Unfortunately, his Consideration offered him little in the way of spells, and, even after discarding two lands to the Consideration, he was still left with three in his grip. Bohny became acutely aware of this when his Thoughtseize stripped Wafo-Tapa of his Makeshift Mannequin, leaving him a Cloudthresher and a pair of Slaughter Pacts.
 
@@ -461,7 +461,7 @@ Wafo-Tapo’s deck didn’t provide him with any answers to Bohny’s early Dora
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r16_bohny.jpg"><br><i>Nico Bohny has his eyes on the prize.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/67/9d/679d8a9401659010b87def852f9b1e57993ec9c31753a677183cb315d605745d.jpg"><br><i>Nico Bohny has his eyes on the prize.</i></td></tr></tbody></table>
 
 Apparently, Wafo-Tapa’s deck was reading this as I wrote it, because it managed to provide him with a second-turn Wall of Roots. Unfortunately, it was going to be put to the test immediately. Bohny had a first-turn Birds of Paradise that made him a second-turn Doran. Turn-two 5/5. Yehokay. To complicate matters, he also had an Oblivion Ring to remove the offensive Wall of Roots. When Doran tried to run across the clear lane, Wafo-Tapa had a removal spell of his own, and used a Cryptic Command to Repel the big beater.
 

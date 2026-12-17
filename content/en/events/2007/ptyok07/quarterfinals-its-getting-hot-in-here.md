@@ -96,7 +96,7 @@ Things took a poor turn for the Frenchman when Saito found his fourth mana. Magu
 
 Saito had a better plan and absolutely zero desire to take unnecessary damage. The Magus blocked the Emissary, and Stormbind was used on the Knight. The discarded Fiery Temper was madnessed out to finish the Emissary. Just like that, all the creatures were dead. Lévy seemed annoyed to have plucked the Temper, but when another was thrown at his head for five damage, Lévy began to realize how many his opponent had drawn this game. The *third* Temper further seared the point. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/Q3_Graveyard.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Temper, Temper. Uh, Temper.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5c/75/5c7597b46381a9825b040130f91f55af9ce840c03fa0adac6c8c5fe46c017648.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Temper, Temper. Uh, Temper.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Yet Raphaël wasn't quite out of it. His early creatures had dealt some damage, and his storage lands continued to charge. Tomoharu began to realize Lévy's potential Disinitgrate was getting lethal. With an opponent at 6 life, Saito pondered what to do with his lone card and five mana at the end of Raph's turn. Doing some quick math, Tomoharu decided to pitch the card at Lévy to bring him to four. Tomoharu untapped, drew, and slammed Timbermare on the table for the final 5 damage and the win. Lévy could only shake his head and flash his X spell before picking up his cards.
 

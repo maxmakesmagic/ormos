@@ -59,13 +59,13 @@ render_recovery:
   - click here
   occurrences: 1
 ---
-![](http://wizards.com//mtg/images/daily/events/ptq_400.jpg)
+![](https://i.ormos.uk/74/7f/747f5c26a47df63e168ee241f7c449334035993c7f42c661d5f0ce9747cb84aa.jpg)
 
 ![](http://archive.wizards.com/mtg/images/widgets/storelocator/PTQ.png)
 
 Find an Qualifier Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
   
 

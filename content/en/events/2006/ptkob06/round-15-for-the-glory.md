@@ -247,7 +247,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Round15_Kenji.jpg"><br><i>Kenji Tsumura was cool and confident heading into the final round.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/82/4b/824b6d8c14198dec8f7d4df7ebad4c917c2f02fb8d2f546bc7628b91f61fefa7.jpg"><br><i>Kenji Tsumura was cool and confident heading into the final round.</i></td></tr></tbody></table>
 
 The reigning Player of the Year found himself with the wall pressed firmly against his back from his first game on Saturday morning. After narrowly making it into Day Two at the end of six rounds of play yesterday, Kenji picked up the dreaded third loss during the seventh round. Round 8 commenced on Saturday, and he had no losses to give if he wanted to reach the Top 8 for the fourth time in his young career. 
 
@@ -261,7 +261,7 @@ Thomas led off and had no plays for two turns while Kenji suspended Errant Ephem
 
 Thomas continued to nibble and played Gemhide Sliver. Kenji felt pretty comfortable hiding behind his Tolarian Sentinel and taking a paltry one from the pro-blue Ranger until Thomas added Might Sliver to the board. Kenji had one of the finest blue answers *Time Spiral* has to offer against a pro-blue flier and some busty Slivers - Ixidron.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Round15_Gunderson.jpg"><br><i>Thomas Gundersen hoped to break through to Sunday.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ff/56/ff56417f1c952baabecf6c6b8755e486d08462adc07734a8aed2aeb269e09cfc.jpg"><br><i>Thomas Gundersen hoped to break through to Sunday.</i></td></tr></tbody></table>
 
 Thomas swung with all three face-downs. Kenji blocked two with Ix and his face-down Sentinel. Thomas trampled over the face-up guy with Strength in Numbers and added Greenseeker. Kenji's Ephemeron finally arrived and was joined by a Deepwalker, but he had no attacks.
 
@@ -287,7 +287,7 @@ Kenji took a deep meditative breath before looking at his hand. He looked crisp 
 
 He led off with Looter *il*-Kor. Kenji may have looked crisp and calm at the start of the game but as he waited to see Gundersen's turn-two play he betrayed a bit of the nerves he was feeling, leaning from his seat over the table. The Looter got in and found a card - a soon-suspended Errant Ephemeron. Gundersen flashed out Scryb Ranger and untapped to play Mogg War Marshal.
 
-![](http://www.wizards.com/sideboard/images/ptkob06/Round15_Gunderson_Kenji.jpg)
+![](https://i.ormos.uk/a9/e3/a9e3beb60d348607d8d069a74ddb06b52a8fd8322a4031980723079d4128fdef.jpg)
 
 Pit Keeper was up next for Kenji with the Ephemeron looming. Kenji traded his little guy for half of the Mogg. Bonesplitter Sliver came down for Gundersen, while the Looter kept pecking away. Kenji dumped Corpulent Corpse and Eddy'd the Sliver on top of Gundersen's deck, but the Norwegian player made up for lost turns by powering out the Sliver through a sideboarded Coal Stoker. Kenji passed the turn with only a 1-point nibble from his shadow dude to show for it.
 

@@ -1213,9 +1213,9 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20120513000000/http://magic.wizards.com/en)
 
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)
+*   ![](https://i.ormos.uk/8a/6e/8a6e8b5ee28cc03c1f2fd5f64b360b2c2eba90ebc625d506ad1d76901a1ac262.jpg)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tamiyo%2C+the+Moon+Sage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissipate)
+*   ![](https://i.ormos.uk/24/19/24193a272ff6adb9dbe73a3286df65b0cf32c292aa36b261cf0e1a823b1550c0.jpg)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fettergeist)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fettergeist)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
@@ -2660,7 +2660,7 @@ Sort by:
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pillar+of+Flame)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Human+Frailty)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shimmering+Grotto)
+*   ![](https://i.ormos.uk/e5/d6/e5d654e28a7e903c011ff55d83d2d4199ddb3d3eaf49a6c201c9068379940839.jpg)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless+Looting)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pillar+of+Flame)
 
@@ -3726,7 +3726,7 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20120513000000/http://magic.wizards.com/en)
 
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissipate)
+*   ![](https://i.ormos.uk/24/19/24193a272ff6adb9dbe73a3286df65b0cf32c292aa36b261cf0e1a823b1550c0.jpg)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devastation+Tide)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)

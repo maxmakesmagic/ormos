@@ -52,7 +52,7 @@ Unfortunately for Li, he was severely land flooded and the 1/1 flier was hardly 
 
 Wang managed to draw into Batterskull and Grave Titan and it was not surprising to see Li succumb to these powerful mythics.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/chnat11/qf1WangXuanJi.jpg"></div>&#10;&#10;			<div><em>Wang Xuan Ji and his mythics take Game One.</em></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/2e/5c/2e5c6b31fbd74fd64bc5c558acda1b6fc8dfc854e1a730501b9f2546851966d2.jpg"></div>&#10;&#10;			<div><em>Wang Xuan Ji and his mythics take Game One.</em></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Wang Xuan Ji wins Game One.
 
@@ -60,7 +60,7 @@ Wang Xuan Ji wins Game One.
 
 Li started with double Inquisition of Kozilek, stripping Mana Leak and Stoic Rebuttal from Wang's hand. When Li summoned Vampire Nighthawk, Wang went for its throat then untapped to drop Jace Beleren.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/chnat11/qf1LiMeng.jpg"></div>&#10;&#10;			<div><em>Li Meng ponders how to survive the assault.</em></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/cf/ec/cfecb24535916533a2ac751e1c3e83ffb2c5c74fcddfb14ada0638e96fb83e4d.jpg"></div>&#10;&#10;			<div><em>Li Meng ponders how to survive the assault.</em></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Li made use of this opportunity to resolve Mimic Vat, hoping to combo it with Vampire Hexmage in his hand but Wang forced him to discard it with his own Inquisition of Kozilek. Wanting to reduce Li of kill conditions and blockers, he decided to use Surgical Extraction to remove Li's decks of Nighthawks then untapped to resolve Grave Titan.
 
@@ -68,6 +68,6 @@ Gatekeeper of Malakir reduced the number of zombies by one, but it didn't bothe
 
 Wang Xuan Ji wins Game Two and proceeds to the Semifinals.
 
-![](http://archive.wizards.com/mtg/images/daily/events/chnat11/qf1Karn.jpg)
+![](https://i.ormos.uk/20/fd/20fd6b767ca9cd011b8ebe9811e0ed356fb1c9b0880b34ffff9011b60f6a3c76.jpg)
 
 * * *

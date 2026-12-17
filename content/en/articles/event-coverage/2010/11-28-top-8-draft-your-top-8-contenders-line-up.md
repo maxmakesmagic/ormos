@@ -48,7 +48,7 @@ The Top 8 draft took place deep within a scrum of Italian onlookers - the home n
 
 With the Quarter Finals lining up to start let's look at how the draft went for all eight of our surviving competitors, and see how they match up.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/t8draft.jpg"></div>&#10;&#10;			<div><i>Your Top 8 Contenders Line Up!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c7/98/c7980c90e625a30d0c4d06ba406cae9e347379b029afed8e4ad95c3af257e5a2.jpg"></div>&#10;&#10;			<div><i>Your Top 8 Contenders Line Up!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
   
   

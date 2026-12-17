@@ -89,11 +89,11 @@ Oh, I know what you're going to say. *“You're a writer on **magicthegathering.
 
 Those are, er, all good points. But give me a moment here to think, and I'll come up with an excellent reason why today's article is telling you to stop playing **Magic**. Meanwhile, if our esteemed editor will play some thoughtful music…
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa130_picMain_en.jpg)
+![](https://i.ormos.uk/63/35/6335663fa1bc4aa5939738fd59c9f22e4736ad99db56102e3d90df63d9571426.jpg)
 
 …thank you, Scott. Er, nothing's coming to mind yet. Carry on…
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa130_picMain_en.jpg)
+![](https://i.ormos.uk/63/35/6335663fa1bc4aa5939738fd59c9f22e4736ad99db56102e3d90df63d9571426.jpg)
 
 Okay, got it. Here's why Wizards won't fire me. By telling you to stop playing **Magic** today, I am giving your physical, emotional, and intellectual center a rest. I am, in essence, telling you to go recharge your batteries so that you can play a *better* game of **Magic** tomorrow. Yes, that's right: a **Magic**-free today, for a better **Magic** tomorrow!
 
@@ -110,7 +110,7 @@ There, that oughta keep me under contract. Following, in ascending order of you 
 **C. Enact your favorite battle scenes from last night's Magic game, on the lawn with your friends.**  
  Call it Outdoor **Magic** Theatre, or OMT. (Not to be confused with **Magic** writer extraordinnaire Josh Bennett, also known as One Man Crowd or OMC. I expect OMC would be quite good at OMT.) An evening of OMT can be entertaining not just for the actors, but for the accidental audience as well. See them cheer as [Multani, Maro-Sorcerer](https://web.archive.org/web/20040629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Multani%2C+Maro-Sorcerer) grows to enormous size and ploughs through a pair of [Yotian Soldier](https://web.archive.org/web/20040629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier)s while [Lightning Bolt](https://web.archive.org/web/20040629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s bounce off his chest! See them gasp as [Braids, Cabal Minion](https://web.archive.org/web/20040629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids%2C+Cabal+Minion) forsakes her love for [Rofellos, Llanowar Emissary](https://web.archive.org/web/20040629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rofellos%2C+Llanowar+Emissary) and sacrifices him to the grave! See them laugh with glee as [Memnarch](https://web.archive.org/web/20040629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch) turns wave after wave of [Relentless Rats](https://web.archive.org/web/20040629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats) into robots and makes them dance the Macarena!
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa130_pic1_en.jpg)
+![](https://i.ormos.uk/7f/72/7f72e50f9c1b26a2825600ab15ad76666638f8f4056fd78bc4d2fdcd15bf337c.jpg)
 
 You may even decide to take it to Broadway. Which would get you back inside, to be sure; but for such a creative enterprise, I'm behind you all the way. And so is OMC.
 

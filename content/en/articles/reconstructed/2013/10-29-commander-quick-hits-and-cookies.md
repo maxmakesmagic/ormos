@@ -274,7 +274,7 @@ Ramping in a Damia deck is fantastic, since if you can get to Damia quickly enou
 
 And speaking of lands, [Life from the Loam](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) could work out great here. It's a great card advantage engine with [fetch lands](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;type=+%5B%22Land%22%5Damp;text=+%5Bsearch%5D+%5Byour%5D+%5Blibrary%5Damp;set=%7C%5B%22Onslaught%22%5D%7C%5B%22Mirage%22%5D%7C%5B%22Zendikar%22%5D) and [cycling lands](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;type=+%5B%22Land%22%5Damp;text=+%5Bcycling%5D). 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Life+from+the+Loam"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Explosive+Vegetation"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam"><img alt="" src="https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Explosive+Vegetation"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -413,7 +413,7 @@ Now, this deck mostly has a bunch of weak-looking Spirits. Cards like [Torii Wat
 
 You might not end up taking down every game with a deck like this, full of slightly weaker cards, but it's a kind of deck that is so unique and keeps everyone guessing that winning is almost a secondary concern a lot of the time. (I think it's safe to say this deck is very much in the *Spirit* of the format.) Plus, Commander is self-correcting: if you don't look like a big threat, people will often stay away from you. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torii+Watchward"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Torii+Watchward"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+Kami"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lantern+Kami"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torii+Watchward"><img alt="" src="https://i.ormos.uk/b6/87/b6874be453e5e67ea35345a42e7479f4f28b94ee3bfa96ef4e3a905a0b704df7.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+Kami"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lantern+Kami"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -559,7 +559,7 @@ Everyone needs to play lands in Commander—and, quite often, lots of them! Peop
 
 Now, this kind of deck isn't for everyone. In fact, a deck like this will often paint a target onto your back at the table. But, since I am featuring several decks, I want to hit several different play styles—and this is certainly one that's less-often discussed, but often still quite effective, in Commander. People often trim their removal spells back further and further the more they play... leaving a perfect opening for a deck like this.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manabarbs"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Manabarbs"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfuric+Vortex"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sulfuric+Vortex"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manabarbs"><img alt="" src="https://i.ormos.uk/0d/97/0d97c0ac62bdcdc689734df728fbcacc2629d7a41fb5c65de94f294ad41522ae.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfuric+Vortex"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sulfuric+Vortex"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -766,7 +766,7 @@ Some Commander players may just want to scroll down: this kind of deck isn't for
 
 This deck can kill everybody at the table in one turn if they aren't prepared for it. There are numerous [Aluren](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) combos crammed in here: unbounded life with [Æther Adept](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Adept) and [Soul Warden](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden), unbounded milling with [Æther Adept](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Adept) and [Sage's Row Denizen](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage%27s+Row+Denizen), several [Cavern Harpy](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Harpy) combos, and more. And with several ways to go search up [Aluren](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren), this deck can find the enchantment without too much difficulty. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Aluren"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Adept"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=%C3%86ther+Adept"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren"><img alt="" src="https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Adept"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=%C3%86ther+Adept"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -784,7 +784,7 @@ Card selection is quite important in a deck like this—and I think I might like
 
 On a final note, it's always important to not overlook the staples in Commander decks. It's easy to forget about them, but you should definitely always have room for cards like [Sol Ring](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) and [Demonic Tutor](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor) in your deck. Those should be in here for sure. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sylvan+Library"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lim-D%C3%BBl%27s+Vault"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lim-D%C3%BBl%27s+Vault"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library"><img alt="" src="https://i.ormos.uk/c5/81/c5810955ab414c83f5eee56a2c472ee06227d97e00a85119dcd24cbaa80db6f8.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lim-D%C3%BBl%27s+Vault"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lim-D%C3%BBl%27s+Vault"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -822,7 +822,7 @@ Gavin
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Gavin Verhey](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_gavinverhey.jpg)**Gavin Verhey**  
+![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  
 [Email Gavin](https://web.archive.org/web/20131029000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Gavin%20Verheyamp;amp;headline=%5BCommander%20Quick%20Hits%20%28and%20Cookies%29%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131029000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Gavin%20Verhey)  
 [ReConstructed Archive](https://web.archive.org/web/20131029000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=ReConstructedamp;description=ReConstructed)  

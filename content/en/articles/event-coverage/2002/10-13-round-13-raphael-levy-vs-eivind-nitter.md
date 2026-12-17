@@ -44,7 +44,7 @@ archive_source:
   sha256: 429f9f2255171cb98c116ad770877047d835821c39e7f594ccafda4f87809612
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a874.jpg)
+![](https://i.ormos.uk/85/0a/850a31b1d7817d8874de148c9b36a6263c918b82a8d7abeaabd13aeb7e93c648.jpg)
 
 Both players won their first round and need to win the next two as well to still have a shot at a place in the top 8. Eivind was really unlucky during the draft but still managed a solid deck while Rapahel got an average deck with 2 huge bombs: [Akroma's Vengeance](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) and [Insurrection](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insurrection). You can read about the draft [here](/en/articles/event-coverage/2002/10-13-2002-grand-prix-copenhagen-draft-2-table-4-antoine-ruel-and-eivind-nitter).
 
@@ -64,7 +64,7 @@ Raphael decided to start again and this time kept his opening 7. Raphael played 
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a875.jpg)
+![](https://i.ormos.uk/df/20/df20772e55484a1473a0e8fe7a1d6fdbddd0d2da0ad719bd9c5693aff943f241.jpg)
 
 Now it was Eivind's time to start and he gladly accepted after the beating he received last game.
 

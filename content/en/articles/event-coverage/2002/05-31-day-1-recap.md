@@ -54,7 +54,7 @@ Maybe more important than the top three names are the decks they played. While e
 
 Some of the better-known American players were struggling in the mean time. Jon Finkel and Steve OMS, both needing to make top four to qualify for World Championships, met in the fifth round at 2-1-1, with OMS winning the match quickly. Unfortunately for the long time friends, Steve OMS lost his final round while Jon was winning, leaving them to draft against (or with?) one another at their first table tomorrow. Finkel will be trying to follow the example he set two years ago, when he went 6-0 in the first tournament to use Prophecy. Tomorrow will see the first legal use of Judgment in sanctioned play. 
 
-![Obliterate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obliterate)
+![Obliterate](https://i.ormos.uk/0b/49/0b499b325dccd8df4e07a2cd16c4f2e914e02ecc6df2087f9ebd06097bbc7727.jpg)
 
 While the Standard environment looked somewhat static coming in, a number of rogue decks made appearances in unlikely hands. Nice semifinalist Brian Davis ran When Sorceries Attack!, a red-black control deck designed by Adrian Sullivan and brian Kowal featuring Recoup, but despite a first round win against Mike Pustilnik, he'd dropped out of the tournament by the end of the day . Meanwhile, Rob Dougherty and Darwin Kastle showed up with Umbrella Corp., a four-color Obliterate-based monstrosity. Kastle managed to go 4-2, but Dougherty, who has been putting up some of the best constructed results in the world of late, could only must one win and one draw in six rounds.
 

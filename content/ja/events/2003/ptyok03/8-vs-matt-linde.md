@@ -167,7 +167,7 @@ render_recovery:
 ---
 日本勢最上位で 2 日目を迎えた池田の初戦の相手は Matt Linde最近の成績はパッとしないものの世界選手権ベスト 8 などの戦績をもつれっきとした強豪プレイヤーである。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a864.jpg"><br><i>池田剛</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/45/26/4526a0286942717e5431d3bbccf097a3cb23a62b98fb452aaf83e49d9553b8fa.jpg"><br><i>池田剛</i></td></tr></tbody></table>
 
 池田のデッキは《溶岩使いの技/Lavamancer's Skill》2 枚搭載の赤青、 Matt は赤白。ベスト 8に向かって幸先良くスタートを切れるのはどちらのプレイヤーであろうか。
 
@@ -187,7 +187,7 @@ Mattは返すターンでまず《エイヴンの救い手》を場に出して�
 
 **Game 2**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a865.jpg"><br><i>Matt Linde</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/95/b2/95b283f9db06ecd4360a488dfc587026cc29f1c55a1ac4f2a18c706c54563515.jpg"><br><i>Matt Linde</i></td></tr></tbody></table>
 
 先手池田は《映像の造形者/Imagecrafter》→変異と展開。Matt は変異を《プラズマの連鎖》でしとめた後に、 3ターン目《疾風衣の侵略者/Gustcloak Harrier》召喚する。これを池田は《うつろう爆発/Erratic Explosion》でしとめ、さらに次ターンMattが召喚した《エイヴンの救い手》も《陽光の突風/Solar Blast》を使用して討ち取った。
 

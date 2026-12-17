@@ -55,7 +55,7 @@ render_recovery: []
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a588.jpg)
+![](https://i.ormos.uk/08/e1/08e17f7d2a769e4fa1874c43fe534cfffbf5c2dc6282c6accaefabe5fadc8fd0.jpg)
 
 If you're on the Internet reading about Magic, chances are you've run across the site known as "MiseTings," a satirical look at the Magic community masterminded by former PT player Mike Bregoli. And if you read that site regularly, you've seen Ken Krouner's "Good Man of the Week" column, wherein Krouner awards the nominal "Good Man" title to someone that has impressed him somehow recently, either through personal favor or in some bigger community-affecting way.
 

@@ -48,7 +48,7 @@ With both players hailing from New South Wales, De Gois from Sydney and Ward fro
 
 ### Game 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmel02/a960.jpg)
+![](https://i.ormos.uk/d6/db/d6dbb3acba13061b64878cdbc7e4c625e71e54095d43d95379b71a2157aea3af.jpg)
 
 Despite playing last it was De Gois who played the first creature on turn two with a [Wellwisher](https://web.archive.org/web/20021122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher). Ward replied by starting a [Custody Battle](https://web.archive.org/web/20021122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Custody+Battle) over the creature forcing De Gois to stack the effect, tap the Wisher and send it on its merry way to the other side of the board. This exchange took place for several turns with De Gois solidifying his board with Thought Primoc and [Sage Aven](https://web.archive.org/web/20021122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+Aven). Ward struggled to keep up with the flying *Onslaught* simply casting a morph and trading blows. De Gois seemed to have the game in hand when he played and then morphed over an [Ascending Aven](https://web.archive.org/web/20021122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascending+Aven), only to have Ward drop the first of his bombs, Sandstorm, cleaning the board. De Gois did respond with a nice play, Reading the Runes for 4 and then sacrificing all his creatures. 
 
@@ -60,7 +60,7 @@ De Gois Leads 1-0
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmel02/a961.jpg)
+![](https://i.ormos.uk/f4/d9/f4d90157a5e88de029bef7a84fc56534260f4818d4391981dd2d1c78bf934115.jpg)
 
 With his back against the wall Ward decided to play first again, hoping that his two incredible rares of [Starstorm](https://web.archive.org/web/20021122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm) and [Butcher Orgg](https://web.archive.org/web/20021122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+Orgg) could overpower his opponent. De Gois once again played the first creature, a [Taunting Elf](https://web.archive.org/web/20021122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf), to which Ward responded with a [Wirewood Elf](https://web.archive.org/web/20021122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf). Ward then played a morph creature and sent his Elf in for the first point of damage. When De Gois had no play on turn three it seemed that he would be in some real trouble, however he just cycled his [Solar Blast](https://web.archive.org/web/20021122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast), killing the freshly summoned [Nosy Goblin](https://web.archive.org/web/20021122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nosy+Goblin). It soon became apparent that the lack of creatures on De Gois side of the board was due to his inability to draw a blue mana source and Ward despite being land light was pressing home his advantage with another morphing creature. 
 

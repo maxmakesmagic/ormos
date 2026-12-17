@@ -44,7 +44,7 @@ archive_source:
   sha256: c3f111013dc5cec20916ec3d95f20fbbb777774bdd14d91ead1d8a973acff9e4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a953.jpg)
+![](https://i.ormos.uk/03/fd/03fd5d95d64a1cc71411b978d3e8532a92ffe51acfa9a8302dbcad28d267a237.jpg)
 
 These two are probably a point away from the second day. With 701 players and eight rounds, 6-1-1 should be enough, while 6-2 might not make it. Coming all the way to 6-0 and then losing the last two rounds would be terrible but it might happen.
 

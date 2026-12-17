@@ -44,7 +44,7 @@ archive_source:
   sha256: 4364ebe2547ece35d42b63013d71ea90802caa2f6ab240f2dd39a287150eefaf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a846.jpg)*The Ancient Kavus vs. AlphaBetaUnlimited.com*
+![](https://i.ormos.uk/3b/88/3b88e1d0e530a2381a4a1923ca5b7ab8747fd5dbc5a40ae775c5b13795cb85a2.jpg)*The Ancient Kavus vs. AlphaBetaUnlimited.com*
 
 As the players waited for the draft to start, there was some discussion regarding how many Grand Prix championships were represented at the table. Even though Kai Budde and his four Grand Prix wins were at the table next to theirs, Vienneau, Pustilnik, Krakower, Fuller, Benafel and Boeken definitely had more Grand Prix victories among them than any other table in the room.
 
@@ -54,7 +54,7 @@ Benafel soon picked up his third Vodalian Zombie, and Vienneau seemed concerned 
 
 Apocalypse gave Vienneau two Consume Strength, and Fuller two Coalition Honor Guard. Desolation Angel also found its way to Pustilnik, and was a perfect fit in his black/white/blue deck. Mikey P also picked up a Gerrard's Verdict to add to his discard arsenal. Boeken drafted a Fungal Shambler to give his deck two large monsters, and got a much needed Lay of the Land to help him fix his mana.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a845.jpg)*AlphaBetaUnlimited.com*
+![](https://i.ormos.uk/dc/9d/dc9d5c877b53d80a709432f0c50ec131775e77d05b018e6503c172a234ad54b4.jpg)*AlphaBetaUnlimited.com*
 
 The players built their decks and made their way to the feature match area, and Benafel asked to go to the bathroom while shuffling, and added that Boeken had to go as well. Krakower objected, and wanted to make sure both players didn't leave the table together once the round had started. Rosewater allowed Benafel to leave, and waited for him to come back before Boeken was permitted to leave the Feature Match area.
 
@@ -67,7 +67,7 @@ Vienneau's Volcanic Imp was racing against Benafel's Phyrexian Rager, and a Bog 
 
 Boeken had the second game heavily in his favor, thanks to Thornscape Apprentice and Fungal Shambler. Krakower eliminated the Apprentice and took down the Shambler, but Boeken came right back with Amphibious and Alpha Kavu. Krakower used Living Airship and Minotaur Illusionist to stabilize the board, but Armadillo Cloak was played on Amphibious Kavu to bust through the defense. On the other end of the table, Pustilnik used Dead Ringers to kill off the Pouncing Kavu and Kavu Runner, making the board much less threatening. His fliers started to get to work in the Red Zone, while his teammate Vienneau summoned Tek, and had out every basic land type except for plains. The large artifact creature died to Crosis' Charm.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a843.jpg)*The Ancient Kavus*
+![](https://i.ormos.uk/cb/79/cb79eb424a23079e020f50500752cf9b9530c3bdda75ee55d73cbb0557d53df9.jpg)*The Ancient Kavus*
 
 Krakower used Manacles of Decay to stop Boeken's Cloaked Kavu, which gave him a lot more breathing room. Pustilnik continued to be on the offensive, but found himself in a bad situation when his Living Airship was removed with Order. Pustilnik was at a fragile three life points, and Fuller brought out Waterspout Elemental. Gerrard's Verdict forced Fuller to lose Squee's Embrace and Coalition Honor Guard, and Pustilnik followed up by summoning Angel of Mercy, which brought him up to six.
 

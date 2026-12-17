@@ -44,7 +44,7 @@ archive_source:
   sha256: 7dfa57473588cb945e4787d76969194aa4e407db28035d3808d2f0a2e598a7fa
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/top8_nakamura.jpg)
+![](https://i.ormos.uk/9e/c2/9ec2d3495195077921e8841ede541add1489aabef6467379e0fb261b002a82ee.jpg)
 
 ### Shuhei Nakamura
 
@@ -126,7 +126,7 @@ It doesn’t really have good matchups, but it has a good sideboard and wins aga
 
 I wanted to play a deck that was better than 50 percent of Faeries. I played some cards (e.g. [Riftsweeper](https://web.archive.org/web/20080524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftsweeper)) which are not spectacular against other decks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/top8_lybaert.jpg)
+![](https://i.ormos.uk/47/df/47df9f3961f69874b40cf013e1859b15335c55bc010387ac433afef8ac015a03.jpg)
 
 ### Marijn Lybaert
 
@@ -170,7 +170,7 @@ Faeries, Merfolk, Black-green Elves, Monored.
 
 Too much.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/top8_ruess.jpg)
+![](https://i.ormos.uk/40/47/4047451b78de3a5bdcc5e941d46525e5cfe917066b0732507dd58efb92c86eb2.jpg)
 
 ### Jan Ruess
 
@@ -214,7 +214,7 @@ Mana Ramp without red and combo (didn’t test against combo, though)
 
 There are only two sideboard slots against Faeries, because the maindeck is in good shape for the matchup. We expected about 25 percent of the field to be playing it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/top8_mihara.jpg)
+![](https://i.ormos.uk/77/ef/77ef126032fcc7eb4f5015ee61a92cb443de3e2367fd39167059951c5a4947d1.jpg)
 
 ### Makihito Mihara
 
@@ -257,7 +257,7 @@ Everything except Faeries.
 
 Eight sideboard cards, but mostly hoping I wouldn’t face them.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/top8_han.jpg)
+![](https://i.ormos.uk/57/c1/57c1a0cda1df94cf584cdb1cb0e252ec3a30d68b53660cc1771268a3181411da.jpg)
 
 ### Choo Yong Han
 
@@ -299,7 +299,7 @@ Faeries!!!
 
 I don’t have much maindeck against Faeries, but about six cards in the sideboard.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/top8_gindy.jpg)
+![](https://i.ormos.uk/72/50/72508447e15c5cbc2b30904b2d64b6b6978972e572cb0290919b2219c50c0acd.jpg)
 
 ### Charles Gindy
 

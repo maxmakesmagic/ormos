@@ -73,13 +73,13 @@ My required link-heavy exposition out of the way, let's jump right in. Here are 
 
 Just five little questions. Let's get to it.
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/making/mr213_turf.jpg)
+![](https://i.ormos.uk/c3/d4/c3d452d5261115010eacc6bba53555ec7c80487d53cc3422a4911fe6b451fe87.jpg)
 
 ### What do the two colors have in common?
 
 As I explained when I talked about Green/White and Black/Blue, the trick for allied colors is to examine the two color's shared enemy. For Red/Green, that's Blue. What's Blue up to? Blue seeks knowledge. Blue wants to learn and understand everything because it values analysis and insight. Blue wants to take its time thinking things through.
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/making/mr213_bloodfire.jpg)
+![](https://i.ormos.uk/5a/cf/5acf6c9cbf935caccb0781cc3df52a0c26dc363d0cb28ec0cc3d9fce7ecd0399.jpg)
 
 Red/Green? Not so much. Red and Green are the two colors that least value thinking. Red follows its impulses. It lets its emotions and its guts guide it. Green is driven by its animal instincts. Green doesn't reason things out. Green just does what comes naturally. Blue is passive. Red and Green are active. Blue reacts. Red and Green just act. Blue is focused on the future. Red and Green are focused on the here and now.
 
@@ -91,7 +91,7 @@ This tendency makes Red/Green the least organized of the guilds. Most of the oth
 
 The trick with allied color pairs is to look at the conflict of the colors' other two allies. Red's other ally is Black while Green's other ally is White. The conflict between these two colors is the focus on the group versus the focus on the individual. White is motivated by what is good for the group. Black, in contrast, is motivated by what is in its own best interest. White is guided by morality. Black is amoral, not putting any value in concepts like "right" and "wrong".
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/making/mr213_scrapper.jpg)
+![](https://i.ormos.uk/18/1d/181d85bab5bb83c3d62fdf09b83029f78bbf7c25000322d656f666bc7e53917f.jpg)
 
 The way this plays out in Red/Green is that Red's impulses are driven by its own selfish needs while Green's instinct thinks of the larger community. Red is filled with individuals. Green is filled with clans and packs and herds. Emotions are very self-centered. Instincts pull towards a larger picture. What this means is that Red and Green, while "not thinking and doing," are doing so for completely different reasons.
 
@@ -139,7 +139,7 @@ What would one of these columns be without me giving pop culture examples for yo
 
 **The Hulk** – This one is obvious as I used it in my teaser for this week. The Red part should be pretty straight-forward. The Hulk is a by-product of Bruce Banner (or David Banner for those TV fans out there) letting his emotions get out of control. The Hulk then runs around smashing things. Quite Red. So where's the Green? The Green rests in the nature of the Hulk (and no, I don't mean his skin color). What does the Hulk want? To be left alone. Hulk doesn't smash things up because it's fun to do so. He does so because he's trying to make the puny soldiers go away. He just wants to be. Add in his animalistic/instinct-driven nature and I think there's more than enough green to go around.
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/making/mr213_animal.jpg)
+![](https://i.ormos.uk/d2/e4/d2e4104f45653c394eb02186194f57b07bd01053c40397a397959f1886263720.jpg)
 
 **Animal (from "The Muppets")** – Animal is a cross between an animal (hopefully the name gave this part away), a very Green thing, and a psychological id (the petulant child part of your emotions), a very Red thing. He's primal yet emotional.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 2e121cc2db4d2216fea9bbe3f7f4c4a7be8ab82ab35d01dd1b9a094254f5608f
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsev03/a984.jpg)*An All-Spanish-speaking Feature Match.*Even eithout his great results alone, Diego Ostrovich would deserve a Feature Match for his travel. Coming from Argentina to Spain for a Grand Prix shows a tremendous interest - if not love - for the game. 
+![](https://i.ormos.uk/c4/73/c47307e0a46c3d12748750b4f3d80d3a8b067ccb3a97ba76e0bf332b92edda14.jpg)*An All-Spanish-speaking Feature Match.*Even eithout his great results alone, Diego Ostrovich would deserve a Feature Match for his travel. Coming from Argentina to Spain for a Grand Prix shows a tremendous interest - if not love - for the game. 
 
 ### Game 1
 
@@ -56,7 +56,7 @@ Ostrovich played around with blocking assignments before gangblocking [Keeneye A
 
 Still he didn't let that bring him down: he dropped [Lightning Rift](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) and [Enormous Baloth](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth). But Ostrovich had seized the tempo: in two turns he had reoved the Rift and piled seven creatures. Several math equations later he fiured he could sent his Soulgazer in.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsev03/a981.jpg)*Sideboarding is an art, even in Sealed.*Fernandez sent three creatures in. The Mangler squared of against two [Goblin Turncoat](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Turncoat)s while Daru Sanctificer stepped in front of the huge Baloth. A few damage prevention steps and a [Shock](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) later Ostrovich lost his Redeemer and Fernandez lost the Mangler.
+![](https://i.ormos.uk/5b/18/5b183a17ff01f8db75ff54e17cee4e288dc220a6f8242991e5d4d45a4ffe426f.jpg)*Sideboarding is an art, even in Sealed.*Fernandez sent three creatures in. The Mangler squared of against two [Goblin Turncoat](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Turncoat)s while Daru Sanctificer stepped in front of the huge Baloth. A few damage prevention steps and a [Shock](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) later Ostrovich lost his Redeemer and Fernandez lost the Mangler.
 
 The table belonged to the South American and nothing short of a table sweeper could save Jaime Fernandez. Still he pumped his unblockable Cephalid one more time before drawing his last card, redoing the unforgiving math and conceding the first game.
 
@@ -70,7 +70,7 @@ It appeared the South American had a clear path has he played two [Vile Deacon](
 
 Fernandez played a morph, [Imagecrafter](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imagecrafter) and [Riptide Mangler](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Mangler) to settle things down but the Deacon team still got a swing in to put Jaime at twelve. With the ground locked the Spanish played an attacker: [Cephalid Pathmage](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Pathmage). This time Diego Ostrovich could only stare at it.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsev03/a980.jpg)*The Spider that stopped the Demon... until the Crown showed up.*Slowly but steadly Jaime Fernandez attacked with the Pathmage and dropped creatures. Finally Ostrovich drew his seventh land and dropped a bomb: [Havoc Demon](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Havoc+Demon). Still at seventeen despite the Cephalid insistent nibbles Diego sent the Demon in.
+![](https://i.ormos.uk/7d/fb/7dfba2df468fe7e54cd7fd72eec5a658b0f448caf60d5944dbb7a3a83bf516ca.jpg)*The Spider that stopped the Demon... until the Crown showed up.*Slowly but steadly Jaime Fernandez attacked with the Pathmage and dropped creatures. Finally Ostrovich drew his seventh land and dropped a bomb: [Havoc Demon](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Havoc+Demon). Still at seventeen despite the Cephalid insistent nibbles Diego sent the Demon in.
 
 After a few seconds of deep thought Fernandez blocked it with the Spider. Again Diego's apparent bluff had been called and again he declined to add anything to the combt damage. A [Shock](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) took out one of the Deacons and the Demon got bigger. A [Crown of Suspicion](https://web.archive.org/web/20030222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Suspicion) made it big enough to get past the Spider.
 

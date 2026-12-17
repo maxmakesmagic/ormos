@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a952.jpg)*Steve O'Mahoney-Schwartz vs. Brian Davis*
+![](https://i.ormos.uk/cd/7c/cd7c9996df50e00bb4074685b05f82284bb82dd10e22d03cf3d9ac17b6e0e712.jpg)*Steve O'Mahoney-Schwartz vs. Brian Davis*
 
 In a clash of the titans, Pro Tour L.A. 1999 Champion Steve O'Mahoney-Schwartz (OMS for short) squared off against Pro Tour Chicago 1999 Finalist Brian Davis. Both are fresh off lackluster performances at Grand Prix Houston, with Davis missing Day 2, and OMS ending up thirty-ninth. Today, OMS is running red-green beatdown, bad news for Davis's [Psychatog](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) control deck.
 
@@ -59,7 +59,7 @@ OMS's first-turn bird let him get a Call token into play before Davis had [Synco
 
 Now Davis was in trouble. He tried to stem the bleeding with [Psychatog](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog). OMS Iced. Then he tapped three more for [Raging Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Kavu), dropping Davis to three. Davis drew and shrugged his shoulders. "That's game."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a951.jpg)*Brian Davis*
+![](https://i.ormos.uk/c3/96/c396b6331477c5aff5a874dd127072e5c3d8e75ccc8a7b1767f70b633c7c3b44.jpg)*Brian Davis*
 
 Davis kicked off for Game 2, and answered OMS's [Llanowar Elf](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elf) with [Nightscape Familiar](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar). OMS came right back with [Spellbane Centaur](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellbane+Centaur), negating Davis's [Repulse](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse)s. Davis chose to pass it right back, leaving mana up to counter OMS's next play. OMS attacked, and turned it back to him, missing his third land drop.
 
@@ -67,7 +67,7 @@ That was good news for Davis, who tapped out for [Fact or Fiction](https://web.a
 
 One Finkel had to trade with the [Raging Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Kavu), and the other dropped to OMS's Flametongue. Davis was at fourteen. He Slew the troublesome Centaur. With just two mana up, he let Flametongue by, countering a subsequent Spellbane. He untapped, played a second Familiar, and gave it back to OMS, holding [Hibernation](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hibernation), [Repulse](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse) and [Recoil](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recoil).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a955.jpg)*Steve O'Mahoney-Schwartz vs. Brian Davis*
+![](https://i.ormos.uk/b8/c3/b8c369d7e4ca01a612b4ee5d5a4638e25ec9b800e661235515c9e40c2dec7d9b.jpg)*Steve O'Mahoney-Schwartz vs. Brian Davis*
 
 OMS tapped two for Fire on both Familiars. Davis regenerated one and tried to [Repulse](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse) the other. OMS Fired again in response. That was the death knell. Davis took the beats, then drew nothing. OMS played an unkicked [Skizzik](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik), and Davis had to drop his whole hand just to stay alive. He drew swamp, and wished OMS good luck in the round of four.
 

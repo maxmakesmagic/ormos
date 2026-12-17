@@ -107,7 +107,7 @@ render_recovery:
   - Nomad Mythmaker
   occurrences: 65
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a909.jpg) 
+![](https://i.ormos.uk/c6/4a/c64a1ff0545a4601a19db17c84e4673301cbe0431cc5cc3a312c17e274ca05a6.jpg) 
 
 <table>&#10;    <tbody><tr>&#10;      <td>Illuminati</td>&#10;      <td>Latins Strike Back</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Justin Gary</td>&#10;      <td>Diego Ostrovich</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Zvi Mowshowitz</td>&#10;      <td>Gabriel Caligaris</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Alex Shvartsman</td>&#10;      <td>Matias Gabrenja</td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -125,13 +125,13 @@ Shvartsman- "Kill my man! I'll get something out of it."
 
 Fiery Temper gave Gabrenja back his Fatigue, which was flashed back to kill the Fisher. Morgue Theft brought the flier back to Shvartsman's hand. It died and made yet another encore appearance when Shvartsman flashed back the Theft. This card advantage carried Shvartsman through the game.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a913.jpg)
+![](https://i.ormos.uk/fa/1c/fa1cd12a52a2497115c1ae2f41e50d0c678e079fa35805860842a33ff339d56d.jpg)
 
 Game 2 between Caligaris and Mowshowitz was a battle of first pick commons: Caligaris had Mongrel, and Mowshowitz had Looter. This was followed by Cephalid Scout, and Caligaris killed both with Lava Dart. He then played Seton's Desire on the Mongrel, which went away due to Frantic Purification. Caligaris was stuck at two land, but was doing his best to stay in the game with Werebear to provide him with a little more mana. Blessed Orator was given Ghostly Wings, and Caligaris dropped a bomb: Narcissism. Still, it wasn't horribly efficient due to a lack of creatures. This was alleviated somewhat, as Caligaris brought out Krosan Avenger. All the while, Mowshowitz's Orator was swinging through the air for two damage a turn, while the Zealot held down the fort. An attack was slowed down thanks to Prismatic Strands, but Caligaris' army was growing. Mowshowitz Peeked when his opponent had one card in hand and saw Demoralize. Obviously, this did not make him very happy. Still, the only mountain Caligaris had seen all game was sacrificed in the early game to kill Mowshowitz's Cephalids with Lava Dart. Eventually the mountain was drawn, and Caligaris took the second game.
 
 Ostrovich seemed to have Game 2 well in hand thanks to a Patrol Hound with Ghostly Wings, and Shieldmage Advocate. Gary came back with Arcane Teachings on Nullmage Advocate, and Skyshooter. Kirtar's Desire nullified Rabid Elephant, and a second stopped the huge Advocate dead in its tracks. Ostrovich had no cards in his graveyard, so the Advocate's special ability was not relevant for the time being. The Advocate shot down the Scout, and a land went into Ostrovich's graveyard. The Argentinean improved his defense with Resilient Wanderer. Gary used the Advocate to get Kirtar's Desire off the Elephant, allowing him to attack for damage. This was followed by Barbarian Outcast. Gary also had an Anurid Swarmsnapper out, assuring that Ostrovich would not be attacking anytime soon. Ostrovich was able to build his side back up to the point that Gary could not attack either, and started making birds with Spirit Cairn, while making the Wanderer pro-green and red. Gary sent two direct damage spells at Ostrovich, and used Flaring Pain in response to the Advocate to win the game and the match. 
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a912.jpg)
+![](https://i.ormos.uk/b6/57/b6579b184cd83438925f173ad45642d72deb6e2e4ebbffd0adf05af349672dc9.jpg)
 
 Shvartsman and Gabrenja started off Game 3 the same way the first two started off- with removal flying everywhere and creatures ducking for cover. Shvartsman's Mesmeric Fiend revealed Gabrenja's trump card- Laquatus' Champion. However, the hand also contained Psychotic Haze, which Shvartsman took instead. This wasn't as dangerous as it could have been, since Gabrenja was stuck at four lands. While Gabrenja waited to draw lands, Shvartsman was assaulting through the air with Aven Fisher and Balshan Collaborator. Cephalid Inkshrouder joined as well, A few turns later, Illuminati had the match and advanced to Saturday. 
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/IntJorstedt.jpg)
+![](https://i.ormos.uk/46/0e/460e2071d91d0b225b7e76495f24ad74c6469ea7a383758ab5f5ded617a4ad22.jpg)
 
 Mattias Jorstedt from Gothenburg in Sweden has a reputation for always coming in second. Maybe not exactly second, but still, he has had an awful lot of almosts for one player. Right now, he is struggling to qualify for Worlds. In the Swedish nationals, for instance, he finished seventh - close, but not quite. His ranking was good enough for him to get an invitation for Worlds, though. But a two and half month old side event went into the ratings one week before the cut was made, and Mattias barely missed his invite.
 

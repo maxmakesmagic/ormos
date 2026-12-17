@@ -135,7 +135,7 @@ render_recovery:
   - Zombie Infestation
   occurrences: 126
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a759.jpg)
+![](https://i.ormos.uk/7e/62/7e62eee1456b3f401cf7889b0490fb92ce20a0c7a580122e0cef5903955db3bf.jpg)
 
 Neither of these players has made a Pro Tour Top 8. Norway's Eivind Nitter has a more impressive resume – two Grand Prix Top 8's and a European Championship win. But Ed Fear is what we in the business call a "personality" – he talks the talk, and now he needs to walk the walk. Fear, fresh off a one-year DCI suspension for some shady goings-on at Pro Tour – Chicago, is in the spotlight once again, but this time for good reasons.
 
@@ -181,7 +181,7 @@ Fear: "I went to the Chris Benafel School of Stalling."
 
 Nitter started off very slowly – a turn three Hypochondria and a turn 4 Repel on Fear's Aven Fisher. He then Syncopated the Fisher when Fear tried to re-deploy it, and Firebolted a Cabal Torturer. On turn six, he put out everyone's favorite 3/3 flier, Aven Windreader.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a774.jpg)
+![](https://i.ormos.uk/b7/30/b7304d2dee135f62fc547ac95c4467d49599504e65a4e1443427c2eae3ae5562.jpg)
 
 On Fear's turn he tapped four mana and announced his spell: "You know what's better than Windreader? Concentrate."
 

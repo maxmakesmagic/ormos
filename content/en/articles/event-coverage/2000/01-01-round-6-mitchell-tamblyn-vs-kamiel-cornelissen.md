@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a708.jpg)*Mitchell Tamblyn vs. Kamiel Cornelissen*
+![](https://i.ormos.uk/97/fb/97fb21b93e59e929a5f47bde39b8d638b386a5b739f85c8621f877f7fca8eeb5.jpg)*Mitchell Tamblyn vs. Kamiel Cornelissen*
 
 While no-one was watching, fourteen year-old Mitchell Tamblyn managed to go 5-0 on the first day. Jokes about inexperience and knee-high competitors aside, Tamblyn has done it with a focus rare for someone his age. Attempting to put an end to his joyride is Kamiel "The Glacier" Cornelissen, master of the untimed round.
 
@@ -59,7 +59,7 @@ Tamblyn started with Filthy Cur and then Last Rites. He pitched a pair of swamps
 
 Cornelissen was at 12. Tamblyn made a Fledgling Imp and held back. Cornelissen Repelled it and hit, then again after Tamblyn replayed it. Peek showed Aether Burst, Psionic Gift and Zombie Assassin. They traded hits for four. Cornelissen bought time with Embolden. It was eight to six in Tamblyn's favor.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a707.jpg)*Kamiel Cornelissen*
+![](https://i.ormos.uk/7e/0b/7e0b5d64d6f38641fa10cbc51b4bb0af9b6bb2e97e0a5820f0dd2733b96860e2.jpg)*Kamiel Cornelissen*
 
 Treetop Sentinel from Tamblyn earned the Desire. Cornelissen hit him to four for his insolence. Pilgrim of Justice held the ground. Tamblyn attacked, dropping to three from the Cur, but finishing off the Pilgrim with Psionic Gift. Then he overtrumped with a Thought Devourer of his own. Cornelissen made an Aven Smokeweaver and cherished the Embolden in his graveyard. Tamblyn kept up the hits with Dusk Imp.
 
@@ -69,7 +69,7 @@ Tamblyn mulliganed in Game 2, and stalled on two land. He got a Filthy Cur into 
 
 Tamblyn wasn't out. He pitched to his Imp and sacrificed a land to Ghastly Demise it. His attack brought Cornelissen to ten. The Smokeweaver came back and stopped him cold. Then came Blessed Orator. Tamblyn's Sandstone Deadfall was unattractive considering his three lands.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a706.jpg)*Mitchell Tamblyn*
+![](https://i.ormos.uk/df/0d/df0d7673625098140eb2031e59d794333cbb511a184cf11955edb1768f909373.jpg)*Mitchell Tamblyn*
 
 Cornelissen hit with the Smokeweaver. Repel put Tamblyn another turn behind. Tamblyn attacked again, putting Cornelissen to eight and himself to fifteen. He added another Fledgling Imp. Cornelissen showed the power of Control Magic yet again, his Orator making the Imp a roadblock.
 

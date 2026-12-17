@@ -920,7 +920,7 @@ When Nass's draw step failed to yield him a second blue source, he was forced to
 
 Yuuya Watanabe 1 – Matt Nass 0
 
-![Grim Lavamancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Lavamancer)
+![Grim Lavamancer](https://i.ormos.uk/95/ad/95adf2b8e8ce61ec8853986b91befd0cbdeac4e363ba4ff16ac8bca3c020c4dc.jpg)
 
  
 

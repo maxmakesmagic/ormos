@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/756.jpg)
+![](https://i.ormos.uk/22/73/227375a452286e4bb775ab1e9143c1b066918db916f827e06a7b4f8ac4789d53.jpg)
 
 Car Acrobatic Team was the only 6-0 team on Friday. Aaron Forsythe and Andrew Cuneo have been fixtures in the Pittsburgh Magic scene for years. Forsythe was on the US National team that recently won the Worlds team competition. Cuneo hasn't been on Tour for a while, but that's mostly just because he doesn't travel to qualifiers very often. His mind remains as sharp as it was when he build the first Draw-Go deck. Andrew Johnson is a freshman at CMU this year so his career in Pittsburgh doesn't overlap with Team CMU regulars Erik Lauer or Randy Buehler, but there is obviously still a lot of Magic talent in the city. (Johnson shares an apartment with Mike Turian, Dan Silberman, and Nathan Heiss - all four of whom have Pro Tour experience.) 
 

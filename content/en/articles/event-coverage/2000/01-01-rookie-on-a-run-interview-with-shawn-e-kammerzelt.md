@@ -44,7 +44,7 @@ archive_source:
   sha256: 559251acdbbf6f9fce12349055649f73c6a29165e993a772ceffe1dba53c6a3e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/shawn.jpg)*Shawn E. Kammerzelt*
+![](https://i.ormos.uk/11/5b/115bbec2be7eeb4a101f8d8f6c08cf001f7462e8c85ba12b12c1c6400c41ae76.jpg)*Shawn E. Kammerzelt*
 
 **Name:** Shawn Kammerzelt
 

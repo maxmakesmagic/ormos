@@ -77,13 +77,13 @@ render_recovery:
 
 Find an FNM Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Are you looking for a way to play **Magic** while meeting new friends and winning cool foil prize cards? Then Friday Night **Magic** is exactly what you're looking for! Try it out and discover why Friday night is the best night of the week! 
 
   
 
-[![](http://wizards.com//mtg/images/daily/events/fnm/EN_FNM_D14Ad.jpg)](https://web.archive.org/web/20021003000000/https://magic.wizards.com/Magic/digital/duelsoftheplaneswalkers.aspx)  
+[![](https://i.ormos.uk/5c/11/5c1151126ec0945add0294a8fb984d840de4a73039f9a31c2d324472bdd94726.jpg)](https://web.archive.org/web/20021003000000/https://magic.wizards.com/Magic/digital/duelsoftheplaneswalkers.aspx)  
 
 **Premium Card Prizes**
 

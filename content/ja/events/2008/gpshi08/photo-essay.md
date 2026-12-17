@@ -577,7 +577,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/gpshi08/Tribal-Wars.jpg)
+![](https://i.ormos.uk/1f/cd/1fcdba23996541954237108ebbef024d4a5180bb643828c1a3de211beaabe286.jpg)
 
 日曜日のサイドイベント、部族の争い（Tribal Wars）には130名近いプレイヤーが駆けつけた。これはデッキの三分の一以上を同じ種族で統一しなくてはならないという、少しカジュアルなテイストのフォーマットだ。ここ静岡でもDCI「非認定」大会として開催された。
 
@@ -598,23 +598,23 @@ Elves／エルフ 40
 
 なお、パワーカード飛び交うヴィンテージトーナメントは別記事にてデッキリスト掲載予定。
 
-![](http://www.wizards.com/sideboard/images/gpshi08/Aleksi-Cards.jpg)
+![](https://i.ormos.uk/cc/f7/ccf793a6328a6a5fa23295fba646f49fd2d291933b9be2a13b83d2e22f638c97.jpg)
 
 今日も終日大行列だったのがアレクシー・ブリクロットのサイン会。彼はプレインズウォーカー五人衆、《思考囲い/Thoughtseize》、《墓忍び/Tombstalker》、《造物の学者、ヴェンセール/Venser, Shaper Savant》といった人気カードを多数手がけている。
 
-![](http://www.wizards.com/sideboard/images/gpshi08/Autograph.jpg)
+![](https://i.ormos.uk/5d/bf/5dbf8b810798cd8e9fa588019ec764c8866af2670940d365fc3f18c686bf9d82.jpg)
 
   
 
 ファンのカードファイルにアレクシーが描いた《チャンドラ・ナラー/Chandra Nalaar》。
 
-![](http://www.wizards.com/sideboard/images/gpshi08/Aleksi-Briclot.jpg)
+![](https://i.ormos.uk/c1/c6/c1c6fda239f1a94ac3d8f66794b07a3c4f2b6ee2707b0ab36420d7bb7e3d2b27.jpg)
 
   
 
 アレクシーと、彼がアートを手がけた《リリアナ・ヴェス/Liliana Vess》！
 
-![](http://www.wizards.com/sideboard/images/gpshi08/PTQ.jpg)
+![](https://i.ormos.uk/7d/26/7d2697a92efa8b1a1f6bf001fe2b910227812687fa900f19a7f9c1e6f8febed4.jpg)
 
   
 
@@ -685,7 +685,7 @@ Elves／エルフ 40
 </div>
 </section>
 
-![](http://www.wizards.com/sideboard/images/gpshi08/Tribal-winner.jpg)
+![](https://i.ormos.uk/57/b7/57b7308c33e8d4ef65ddf77daedb09aa2dbd2633fc64c32b19d16d8218bdda3c.jpg)
 
 AトーナメントとBトーナメントに分けて開催された「部族の争い」の優勝者にはそれぞれ「アンカットシート」でのフォイルのモーニグタイドのカードが贈られた！
 

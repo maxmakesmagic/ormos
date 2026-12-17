@@ -101,7 +101,7 @@ Aaron Forsythe announced the format that we now call Legacy in the [September 20
 
 The belief behind this is that high-quality tutors in a format that includes almost all of **Magic**'s many cards is likely to create consistent and powerful combination decks. We think that this is a reasonable thing to believe. However, the secret claim here is that [Mystical Tutor](https://web.archive.org/web/20100625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor) is a "second-tier" tutor. Let's examine that claim. 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Mystical Tutor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mystical+Tutor"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Enlightened Tutor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Enlightened+Tutor"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Mystical Tutor" src="https://i.ormos.uk/8d/74/8d7491fc2b2774b10422c0af22092f1699a00f4b32d1f33838d8ba7f266e5b3a.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Enlightened Tutor" src="https://i.ormos.uk/0a/77/0a7796bda8004b028d5a81b89994927fa784ddbed3c7e187277ce7f739821416.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 ### Shedding a Tier
 
@@ -381,7 +381,7 @@ At the same time that we banned [Mystical Tutor](https://web.archive.org/web/201
 
 [Last September](/en/articles/feature/2009/09-18-september-18-2009-dci-banned-restricted-list-announcement), we unbanned [Metalworker](https://web.archive.org/web/20100625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker) with the hope that it might enable big mana artifact decks. We unbanned only [Metalworker](https://web.archive.org/web/20100625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker) in this effort because it's hard to predict what historically powerful **Magic** cards will do to a format as big as Legacy. Now that we've seen [Metalworker](https://web.archive.org/web/20100625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker) not quite succeed in enabling artifact decks, we've gone a step further. We're excited to see what sorts of "mono-brown" decks can be built with [Grim Monolith](https://web.archive.org/web/20100625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith). 
 
-![Grim Monolith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Monolith)
+![Grim Monolith](https://i.ormos.uk/ac/24/ac24bfaa1dd8165a7917f7b12186f566c484fbad54bf1142456be3f60e728d28.jpg)
 
   
 

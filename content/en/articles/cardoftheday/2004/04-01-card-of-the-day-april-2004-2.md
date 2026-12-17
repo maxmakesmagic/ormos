@@ -210,7 +210,7 @@ The art for Unmask reveals that when Takara hid on the *Weatherlight* it was act
 #### Chimney Imp
 
 *Mirrodin* common.  
- While Chimney Imp is tied with Skirge Familiar for the title of "**Magic**'s priciest imp" at ![4 Mana](https://magic.wizards.com/images/Symbols/Symbol_4_mana.gif)![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif), it is one of only two creatures (Chittering Rats) and six cards total (Stunted Growth, Painful Memories, Agonizing Memories and Volrath's Dungeon) that produce a similar effect. 
+ While Chimney Imp is tied with Skirge Familiar for the title of "**Magic**'s priciest imp" at ![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), it is one of only two creatures (Chittering Rats) and six cards total (Stunted Growth, Painful Memories, Agonizing Memories and Volrath's Dungeon) that produce a similar effect. 
 
 **Card of the Day - mardi 6 avril 2004**
 

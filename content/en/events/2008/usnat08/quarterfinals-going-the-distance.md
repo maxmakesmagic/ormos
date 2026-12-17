@@ -87,7 +87,7 @@ This match-up is a classic that will determine which of these two players will h
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/usnat08/qf4_dillahay_usary.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Carl Dillahay and Marsh Usary are both up and coming players, but only one of them will make the U.S. National team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/40/b6/40b683f511cf6d5971d4257db91760e73d2fe570e4c59bd3bb572b6d8e57139b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Carl Dillahay and Marsh Usary are both up and coming players, but only one of them will make the U.S. National team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -131,7 +131,7 @@ Dillahay sighed deeply as he had to send two straight hands back in search of so
 
 Usary led off with Blood Knight but there was no play from Dillahay who was sitting on a Tarfire for the Knight. Usary made another and added Figure of Destiny for good measure. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/qf4_usary.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Usary’s hat says it all.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e9/85/e9859474413bae1b08641cc84dfa421ba4f1816a8c0aa126ad6be4e2093655c8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Usary’s hat says it all.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Dillahay made a 3/4 Tarmogoyf and his own Gro-a-Kithkin. Usary smoked the Goyf with Flame Javelin and got in for two with Blood Knight. Dillahay came back across with a 2/2 Figure and Mutavault.
 
@@ -179,7 +179,7 @@ Dillahay 2, Usary 2
 
 **Game 5** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/qf4_dillahay.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dillahay’s diligence pays off.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9e/f2/9ef22140bc98ca1ba0c5c20bec9c8917aa9ccb2b457614012dacbcda15b5d355.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dillahay’s diligence pays off.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Usary kept a hand with plenty of action – from Figure of Destiny to Flame Javelin – but Dillahay mulliganed a land heavy hand, "There were two Tarmogoyfs on top. I should have kept it."
 

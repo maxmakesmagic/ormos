@@ -76,7 +76,7 @@ Turian 1 - Budde 0
 
 "No, I had it forever. I could've done it when I was on nineteen, but of course I had to set you up to wreck you with [Awe Strike](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike). It's like, when you're playing on modo and the guy is 1700, you think to yourself 'He can't possibly have [Awe Strike](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike)' and he always does. It was like that. It was fun." - Mike Turian
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm29_1.jpg)
+![](https://i.ormos.uk/f7/40/f740f933ea570a2f245b12465a24b6b77caf5300d2ad90aa615f43eaa62a9d41.jpg)
 
 Budde said nothing.
 

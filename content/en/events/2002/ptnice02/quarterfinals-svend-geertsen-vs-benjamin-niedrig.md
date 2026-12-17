@@ -175,7 +175,7 @@ Svend: "I'm SO glad I didn't win this game. I've been up 2-0 in quarterfinals tw
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a709.jpg)
+![](https://i.ormos.uk/57/c6/57c619fd299726e9e40afa53af29dc46b92d020f543b377842f5cb696acd092d.jpg)
 
 Before sideboarding for the third game Geertsen consulted his copious notes hoping to compile his opponent's complete decklist or at least get a very clear picture of what to expect.
 

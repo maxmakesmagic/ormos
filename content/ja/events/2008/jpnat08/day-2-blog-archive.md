@@ -3332,7 +3332,7 @@ render_recovery:
   
  
 
- ![Wolf-skull Shaman](https://www.wizards.com/global/images/magic/general/Wolf_skull_Shaman.jpg) 
+ ![Wolf-skull Shaman](https://i.ormos.uk/29/72/2972a662c9a17c95f6876ed6036b76fcd0baceebd048402491faf2ef075acee2.jpg) 
 
 ――続いて三原さんのデッキです。これはストレートな・・・
 

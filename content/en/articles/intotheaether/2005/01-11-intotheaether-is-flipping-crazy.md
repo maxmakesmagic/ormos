@@ -300,7 +300,7 @@ My Nezumi Graverobber deck is likely the least original of my flipper decks. I'v
 
  
 
-![Possessed Portal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Possessed+Portal)
+![Possessed Portal](https://i.ormos.uk/06/9d/069d58b15f2ce2ac875e1c820527aa08192dd0e51c5489895d3ec4503bca0920.jpg)
 
 The deck I've played most often in the past week is built around [Nezumi Shortfang](https://web.archive.org/web/20050111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Shortfang). Recall that earlier I said that dedicated discard decks get a very cool reception in the Casual Decks room of ***Magic** Online*. This left me in a bit of quandry; How do I build an “acceptable” discard deck, one that an opponent enjoys playing against? After a bit of time (at one point considering a dedicated Rat deck like the one Nate discussed [last week](/en/articles/buildingonabudget/2005/01-07-rats-without-honor)), I eventually decided that no one could begrudge my discard deck if it relied on an eight-mana artifact to win, especially if that eight-mana artifact happened to be [Possessed Portal](https://web.archive.org/web/20050111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Portal).
 
@@ -364,7 +364,7 @@ Incidentally, by far the coolest opposing deck in the past week came during this
 
  
 
-![Orochi Eggwatcher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orochi+Eggwatcher)
+![Orochi Eggwatcher](https://i.ormos.uk/01/53/01539ad6ef31e2567c00df5065de78b3108794eea47789dd24d6b7ac1a226ce5.jpg)
 
 I have to admit, I wasn't terribly excited by building a deck around [Orochi Eggwatcher](https://web.archive.org/web/20050111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Eggwatcher). I had already been burned by trying to make decks around [Epic Struggle](https://web.archive.org/web/20050111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epic+Struggle), and it seemed sort of silly to make a deck that just tried to pump out token creatures as fast as possible. I mean, an Eggwatcher deck obviously needs [Honden of Life's Web](https://web.archive.org/web/20050111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Life%27s+Web) and [Orochi Hatchery](https://web.archive.org/web/20050111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Hatchery), and then... and then...
 
@@ -421,7 +421,7 @@ On the Message Boards Chalup suggested an all-*Kamigawa* interaction of [Student
 
 First I needed a deck with lots and lots of creatures. I had originally been thinking the deck would be Blue/Green along Chalup's idea, but for some reason this guy caught my eye:
 
-![Greater Harvester](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Harvester)
+![Greater Harvester](https://i.ormos.uk/70/14/7014a63213e4cfed810e361700d2892b6f50844ddcffe9ab7bfb42750471b9ce.jpg)
 
 He's a creature that needs evasion, I thought to myself, right? So I searched for quick Blue and Black creatures that would allow me to load up on permanents. I also slipped the [Trinket Mage](https://web.archive.org/web/20050111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) trick in, both for [Neurok Hoversail](https://web.archive.org/web/20050111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Hoversail) and [Aether Spellbomb](https://web.archive.org/web/20050111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Spellbomb) to remove blockers. The deck worked wonderfully, with Tobita and [Greater Harvester](https://web.archive.org/web/20050111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Harvester) wreaking havoc in tandem. The only game that gave me absolute fits was against joemercer, who came packing a Spider deck. Ouch! Anyway, here's the decklist, which is slightly silly but strangely fun...
 

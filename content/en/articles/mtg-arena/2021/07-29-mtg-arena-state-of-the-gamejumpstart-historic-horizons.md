@@ -135,7 +135,7 @@ One final change with this release is that the new build will be coming out on T
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ranger-Captain+of+Eos)](https://web.archive.org/web/20210729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger-Captain+of+Eos)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulldrifter)](https://web.archive.org/web/20210729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)
+[![](https://i.ormos.uk/dd/f8/ddf8567dd1b0ab15bc8f6d14661e007a5da32454377c4f6d3da6a22a97bc0773.jpg)](https://web.archive.org/web/20210729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon%27s+Rage+Channeler)](https://web.archive.org/web/20210729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon%27s+Rage+Channeler)
 

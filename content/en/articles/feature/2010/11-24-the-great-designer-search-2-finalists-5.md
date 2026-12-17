@@ -251,7 +251,7 @@ MR: This card played much better than I thought it would when I first read it. (
 
 KEN: Counting numbers of creature types on commons is pretty far away from anything we'd ever print. Here's a card I cast all the time:
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Llanowar Elves" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Llanowar+Elves"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Llanowar Elves" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Llanowar+Elves"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Llanowar Elves" src="https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Llanowar Elves" src="https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 I have to know the Oracle text of all creatures to know how this common works. Using number of creature types on cards to dichotomize factions will never work out when millions of games are played.
 

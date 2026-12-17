@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a913.jpg)
+![](https://i.ormos.uk/77/f0/77f0ea7873dd836804b59a398ae8e0f96534de97ecfdefcbbbb44ac42d92cf3f.jpg)
 
 Two relatively unknown players were at the top of the standings, both playing blue/green. The winner would certainly have a good chance at the Top 8 today. Adam Prosak's best tournament finish so far has been top 8 at the Ohio Regional's and 22nd at Nationals, and while Josh Shroll learned the game a while ago, he has only been playing competitively for six months. 
 
@@ -61,7 +61,7 @@ In the blue/green vs. blue/green matchup, if one player gets [Wonder](https://we
 
 Josh played his first basic land, a forest, [Aether Burst](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst) the Wurm, and attacked. 11 to 15 life points in Josh's favor. Josh also made a [Basking Rootwalla](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla). On Adam's turn was forced to hard cast [Wonder](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder), having no way to pitch it into the grave, and Josh had yet another [Aether Burst](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst). It looked like Josh would be able to win this race now. Josh attacked and on Adam's turn he hard cast [Wonder](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) yet again, and then made another Wurm token from the graveyard.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a916.jpg)
+![](https://i.ormos.uk/81/48/81483221512d3a287df5cbce737a0afaf7523174ecdb05974913f71d1c499e4a.jpg)
 
 The next turn would be the critical turn. Josh attacked with [Aquamoeba](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) and [Basking Rootwalla](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla). Adam blocked the [Basking Rootwalla](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) with [Wonder](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder). Josh flipped the power and toughness of the [Aquamoeba](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) by pitching a [Arrogant Wurm](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm) with madness. After this attack the life score would be 13-4 and the only way for Adam to possibly win would be to somehow get his [Wonder](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) to die. Josh pumped his [Basking Rootwalla](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) before damage to save it. If only he had assigned 1 damage to [Wonder](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder), then pumped the [Basking Rootwalla](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) after damage leaving [Wonder](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) alive and not in the graveyard, he could have kept nearly all of Adam's men on the ground.
 
@@ -73,7 +73,7 @@ Game 2 was brutal. Let me tell you Josh's game: Turn 2 Aquameoba. Turn 3 madness
 
 1-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a917.jpg)
+![](https://i.ormos.uk/7e/56/7e563028c96ccb62e5d2d78e4cc1c620c1cb2bcbd78e8e17c8c65736f294c78f.jpg)
 
 "I like [Cephalid Coliseum](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Coliseum), [Cephalid Coliseum](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Coliseum) better," Adam said.
 

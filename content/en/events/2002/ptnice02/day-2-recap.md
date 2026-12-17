@@ -53,7 +53,7 @@ archive_source:
   sha256: ddc1d953c0bd5489523806ac1bcd2bbae7d96bbb496f77ad4e8d7c1b90900995
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a804.jpg)
+![](https://i.ormos.uk/64/3e/643e645d4b6820610d5ab619908c2b3ea3cc95c407bf5100c59bd7dd9b544192.jpg)
 
 Where to start... How about Kai?
 

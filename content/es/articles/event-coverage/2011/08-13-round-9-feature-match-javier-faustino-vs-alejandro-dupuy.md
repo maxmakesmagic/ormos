@@ -62,7 +62,7 @@ Javi deja sin mano a su oponente por medio de [Distress](https://web.archive.org
 
 Javier 1 – Alejandro 0
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1956.jpg"></div>&#10;&#10;			<div><i>Dupuy participará en el próximo Pro Tour de Filadelfia</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/fd/25/fd251a3ec7f9a881c734ee469e2b020bde12063e9d41ce4fb9d77390b50f98aa.jpg"></div>&#10;&#10;			<div><i>Dupuy participará en el próximo Pro Tour de Filadelfia</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -74,7 +74,7 @@ Alejandro está satisfecho con su mano, lástima que no podamos decir lo mismo d
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1957.jpg"></div>&#10;&#10;			<div><i>Javier Faustino en busca de un 8-1 con el que dormir muuuuuy tranquilo</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/2a/cf/2acf1d0b6231ef0aa6529094939cad0cb11c3d19cd47809381da6c8ae926db07.jpg"></div>&#10;&#10;			<div><i>Javier Faustino en busca de un 8-1 con el que dormir muuuuuy tranquilo</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -86,7 +86,7 @@ Cada jugador tiene una porción de triunfo en el saco, pero eso no servirá de n
 
 [Reassembling Skeleton](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reassembling+Skeleton) y [Warpath Ghoul](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warpath+Ghoul) se enfrentan a [Goblin Fireslinger](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Fireslinger) y [Stormblood Berserker](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormblood+Berserker) dopado. Un turno más tarde [Chandra's Phoenix](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) se intercambia con [Devouring Swarm](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Swarm). Javier está sin llanuras, todo sea dicho.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1958.jpg"></div>&#10;&#10;			<div><i>Alejandro, muy contento con su baraja y con su resultado</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/44/6c/446c3b51030936f13fece4f01a622c8e8b14ac2d660f5b259e4493e6e26683d5.jpg"></div>&#10;&#10;			<div><i>Alejandro, muy contento con su baraja y con su resultado</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

@@ -704,7 +704,7 @@ Kevin has played in two Pro Tours so far in his career but due to school studies
 
 When asked about interesting decks from the event he singled out his deck for being 62 cards and the deck of a teammate.
 
-![Swans of Bryn Argoll](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swans+of+Bryn+Argoll)
+![Swans of Bryn Argoll](https://i.ormos.uk/3a/06/3a06f01ef8ef1c08ad617d97bf7acc5f2758a1e94004ac918dfc1898a53d4bb2.jpg)
 
 "I didn't see anything I didn't expect, except for Tom's deck," he said of non-combo Swans. "Somehow he just wins when he plays Swans ... I like his deck, since I really like a board control deck that gains some form of momentum when it untaps with a special card in play. Swans and [Baneslayer Angel](https://web.archive.org/web/20090731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) combined with what feels like infinite removal feels really strong in a format that is dominated by the combat phase!"
 

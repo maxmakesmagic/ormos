@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/sf1_szleifer.jpg)*That's a lot less hair since last we saw Gadiel in the Top 8.*
+![](https://i.ormos.uk/66/c1/66c1f719df2ec8176cd7a757522842032266dacbcbb788322b3e5c986ff01b19.jpg)*That's a lot less hair since last we saw Gadiel in the Top 8.*
 
 Before this tournament, Gadiel asked the coverage staff to make two things clear. He first explained that he's tired of not getting credit for being a "small child." He just turned 16 on April 30, received his driver's license a week later, and is now in his second Pro Tour Top 8. He also wanted to make it clear that he's *not* one of the bad boys of Magic as he has been previously portrayed. He was only 14 when he wrote a tournament report about Pro Tour-New Orleans (his first), slagging numerous opponents including Nicholas Labarre and his "giant forehead." 
 
@@ -67,7 +67,7 @@ The deck matchup here clearly favors Szleifer's [Gifts Ungiven](https://web.arch
 
 The first game started out like so many others this tournament. Early [Sensei's Divining Top](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) for both players plus [Sakura-Tribe Elder](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)s and [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach)ed. In case you missed the memo in this weekend's coverage, the format is all about mana development, and the expulsion of the only two real aggro decks on Sunday during the quarterfinals further confirms the theory that the control decks appear to have a pretty big leg up in this format.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/sf1_1.jpg)*The players were all smiles at the start.*
+![](https://i.ormos.uk/ef/d6/efd63d96aa88f725ed0cc2e649e9074fc82f0b5417c129960bc5c52cc5f5f16c.jpg)*The players were all smiles at the start.*
 
 The first real spell of the game came from Wolfman when he cast a turn-five Yosei, which Gadiel responded to with a [Gifts Ungiven](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) for [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction), [Ethereal Haze](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Haze), [Hana Kami](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) and [Soulless Revival](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival). Wolfman chose to send the Kami and the Extraction to the grumper, putting the other two cards in Gadiel's hand. [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) splicing [Soulless Revival](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival) put the [Hana Kami](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) in Gadiel's hand and gave him more mana, but he had to discard Meloku at the end of the turn, indicating to Wolfman just how loaded Gadiel's hand actually was.
 
@@ -81,7 +81,7 @@ Szleifer 1, Wolfman 0
 
 Yawn. Land, Top for both players to start Game 2 -- you've seen it all before, folks. Wolfman kicked things off with a pair of Elders, while Gadiel had just one, place him in an interesting position. His hand held two [Horobi's Whisper](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper) and a [Wear Away](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+Away), while he had one each of [Island](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), [Forest](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), and [Swamp](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) on the board -- what land do you get?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/sf1_2.jpg)*The players didn't wilt under the hot lights.*
+![](https://i.ormos.uk/fa/ee/faee818a9e0ade89e2fdb53e4ece5b05cc2e11f9b0505150537afe7316072d58.jpg)*The players didn't wilt under the hot lights.*
 
 [Time of Need](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) from Wolfman found [Yosei, the Morning Star](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yosei%2C+the+Morning+Star) and Gadiel sacrificed his snake to grab a second [Swamp](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) from his deck and then passed his turn with no action. Wolfman continued to build his land advantage with [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), always leaving up mana for [Hisoka's Defiance](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance) to prevent Szleifer from taking away his Extraction defense. 
 
@@ -93,7 +93,7 @@ Defiance countered an Extraction, but that left Wolfman open to an attack by Ink
 
 Another Yosei from Wolfman left Gadiel tapped out and unable to untap for two turns, but Wolfman was locked under a Yosei turn of his own.
 
-![Yosei, the Morning Star](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yosei%2C+the+Morning+Star)
+![Yosei, the Morning Star](https://i.ormos.uk/a5/f0/a5f0617b267ad2176883b73bc50fa43270aabffff6c5090f686c4967a84958e7.jpg)
 
 Luckily for Steve, his Top managed to find one of his remaining outs in Myojin of the Cleansing Fire, which got rid of Ink-Eyes and put him on the offensive with a 4/6 in play to Szleifer's nothing. [Stir the Grave](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stir+the+Grave) from Szleifer brought Meloku into play and once again put the Wolf under the gun with fewer and fewer options available to him. 
 
@@ -107,7 +107,7 @@ Amazingly, Wolfman's was able to keep his own hits coming, casting [Kodama of th
 
 "I'd say I'm in good shape, but I know what happened last round," quipped the Chicago teenager. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/sf1_wolfman.jpg)*Wolfman was helped by a top-decked Hisoka's Defiance.*
+![](https://i.ormos.uk/21/46/21467d4a1330de2cdc73923a47676e23c9582de5acbff48196940148d5d6b2ba.jpg)*Wolfman was helped by a top-decked Hisoka's Defiance.*
 
 "I needed that Defiance a turn earlier to have a chance, but I probably would have lost anyway -- your hand was full the whole game," Wolfman admitted.
 
@@ -127,7 +127,7 @@ With a three-counter Jitte on the board plus two men, Gadiel desperately needed 
 
 Sending his Top to the top of his deck gave him a [Horobi's Whisper](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper), and he then sprang into action. Gadiel Extracted [Hisoka's Defiance](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance) first and then simply passed the turn, content to know he would not die for at least one more turn thanks to his Whisper. Wolfman sent both of his men into the fray but chose not to use the Jitte at all, dropping Gadiel to 3 with the attack. [Gifts Ungiven](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) during Szleifer's next mainphase gave Wolfman the choice of [Ethereal Haze](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Haze), [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction), [Sickening Shoal](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sickening+Shoal), and [Horobi's Whisper](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper), basically giving him the option of death or death, should Szleifer's plan succeed.
 
-![Gifts Ungiven](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
+![Gifts Ungiven](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 
 [Hana Kami](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) marked the first play, and then Szleifer passed the turn. Wolfman activated his Genju and again pushed both of his men into the red zone. Shoal removing Whisper, splicing two Whispers dispatched the attack force, and suddenly Szleifer had the Haze lock in place if he wanted it. [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) got rid of [Yosei, the Morning Star](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yosei%2C+the+Morning+Star), [Stir the Grave](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stir+the+Grave) put [Hana Kami](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) into play and that was all she wrote. America's kinder and gentler teenager moves on to the finals.
 

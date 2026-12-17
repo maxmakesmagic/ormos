@@ -73,7 +73,7 @@ About six months ago, I wrote a column called “[R&D R&R](https://web.archive.o
 
 It’s now later in the year, so I figured it's time to pull the curtain back again to give you all some insight into what kind of shenanigans go on here at Wizards. Today’s column is just a collection of behind the scenes stories. Some of these stories are **Magic** related while others are not. But I do think it will give you all a better insight into the guys (and gals) that make your favorite game.
 
-![Powerful Visions cards](http://archive.wizards.com/global/images/mtgcom_daily_mr44_pic1_en.jpg)
+![Powerful Visions cards](https://i.ormos.uk/99/30/9930083c590469e88b51d91bfb6ef872e2777217e22f3bab2ec8ba48746937ea.jpg)
 
 ### Mission Accomplished
 
@@ -136,11 +136,11 @@ Many years ago (around the time of *Alliances*), Wizards of the Coast made a gam
 
 So when the next set rolled around (*Mirage*), Sue Ann assigned a piece of art to Craig. The piece was called Crimson Hellkite. It was one of the big Dragons in the set. And in **Magic**, Dragons are very important. They are one of the few creature types (along with Angel and, to a lesser extent, Vampire) that inflate the value of a card. When people see a Dragon, they get excited. This means that the art for our Dragons is very important. We want to see a dynamic Dragon in a cool pose looking imposing yet vicious. Craig turned the following piece of art in:
 
-![Hooper's Dragon](http://archive.wizards.com/global/images/mtgcom_daily_mr44_pic2_en.jpg)
+![Hooper's Dragon](https://i.ormos.uk/96/44/96445c3dcfebbcb2442eb6e1241744c2879ec816df7a1f2caf226e31b67501d7.jpg)
 
 It wasn’t quite what we wanted. The art was way too close up and the Dragon had sort of a goofy grin. It was a bad match for the showcase Dragon of the set. So R&D rejected it. Sue Ann defended the piece, but in the end it became clear that it just wasn’t going to work. So Sue Ann commissioned a new piece by Gerry Grace:
 
-![Grace's Dragon](http://archive.wizards.com/global/images/mtgcom_daily_mr44_pic3_en.jpg)
+![Grace's Dragon](https://i.ormos.uk/0f/5e/0f5e6356454499e61597eddc30420d77ec906875625a4d4ff15622c1dfec22a9.jpg)
 
 This one was much more what we wanted, so we used it on Crimson Hellkite. But the story doesn’t end here. The set after *Mirage* was *Visions*. Sue Ann came to R&D and said that while she understood why we had to change the Hellkite art, she insisted that we find a place for Craig’s art in *Visions*. She had promised him the chance to have a piece of **Magic** art and she wasn’t planning to back down on her promise.
 

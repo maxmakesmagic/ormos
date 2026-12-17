@@ -205,7 +205,7 @@ Without any further ado, here are 25 Random Things About **Magic**.
 
       
 
-     <table><tbody><tr><td><div><div><img alt="Ow" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ow"></div></div></td><td><div><div><img alt="The Ultimate Nightmare of Wizards of the Coast Customer Service" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=The+Ultimate+Nightmare+of+Wizards+of+the+Coast+Customer+Service"></div></div></td></tr></tbody></table>
+     <table><tbody><tr><td><div><div><img alt="Ow" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ow"></div></div></td><td><div><div><img alt="The Ultimate Nightmare of Wizards of the Coast Customer Service" src="https://i.ormos.uk/13/1e/131ef442d5cf3ddf5c23d7ddce2f6e7faa52e68b994b51957cedb7ae960c9b0d.jpg"></div></div></td></tr></tbody></table>
 
      Then in *Unhinged*, I broke both records set by *Unglued*.
 

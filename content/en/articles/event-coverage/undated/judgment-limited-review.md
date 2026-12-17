@@ -376,7 +376,7 @@ Simply, in my talks with other gamers and my own games, these are the cards that
 **Infectious Rage**  
  First I thought this card was amazing. Then I found out the creature it lands on second is random and I became completely disenchanted with the entire thing. Now I know it's neither the nine I thought it was nor the four I thought it was, but instead it falls somewhere in between. The Rage will kill the first creature you play it on more often than not and offer the potential for more kills and possible offensive bolstering. A solid card for your more aggressive decks, it's especially good if you have a bunch of two-toughness or bigger flyers.
 
-![](http://www.wizards.com/global/images/magic/general/Swirling_Sandstorm.jpg)**Swirling Sandstorm**  
+![](https://i.ormos.uk/60/82/6082b46f9670ad0f8a726f5f038e52d8d128639ac5e3fed70ec37ad6f5d0a83e.jpg)**Swirling Sandstorm**  
  I initially rated the Sandstorm very low because I was putting it into the context of red, and played with other red cards, where this thing is going to be really bad. That said, the Sandstorm can function especially well as a splash card in blue-white, with that deck often includes many flyers, damage prevention spells and ways to get to threshold. Don't pick it too high, because you'll get it low. Great with Wonder.
 
 **Phantom Centaur**  

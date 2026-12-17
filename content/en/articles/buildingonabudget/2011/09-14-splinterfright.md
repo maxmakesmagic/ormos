@@ -110,7 +110,7 @@ But what happens if we decide to build a deck around Splinterfright? Some of the
 
 [Jace's Archivist](https://web.archive.org/web/20110914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Archivist) has a very powerful ability. If we play a deck that can empty its hand quickly, we can use the Archivist to gain excellent card advantage and perhaps fuel a Splinterfright to gargantuan proportions. This effect is especially strong against control decks. You use a bunch of mana creatures to dump your hand, and you make your opponent discard a sculpted six-card hand and draw six new cards while you get to draw a fresh new grip of six from zero.
 
-![Birds of Paradise](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
+![Birds of Paradise](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)
 
   
 
@@ -134,13 +134,13 @@ Kessig Cagebreakers was recently previewed by MTGcast, and it seems like an exce
 
 [Acidic Slime](https://web.archive.org/web/20110914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) is a nice catch-all for this type of deck. [Acidic Slime](https://web.archive.org/web/20110914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) does an excellent job of dealing with [Sword of Feast and Famine](https://web.archive.org/web/20110914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) or any problem enchantments your opponent might have to throw at you. The ability to destroy one of your opponent's lands is also very strong in combination with [Jace's Archivist](https://web.archive.org/web/20110914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Archivist). You can keep an opponent stuck with expensive spells stranded in hand, then make your opponent discard powerful cards to the Archivist while you get to draw a bunch of goodies.
 
-![Llanowar Elves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
+![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)
 
   
 
 [Llanowar Elves](https://web.archive.org/web/20110914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) doesn't seem incredible here, but any creature that costs one mana and produces mana by tapping seems like it's correct in a deck that really wants to empty its hand and have a lot of creatures. A lot of players will offer trades against a [Llanowar Elves](https://web.archive.org/web/20110914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves). Most players will assume that the mana acceleration granted by the Elf is important enough to trade with whatever 1- toughness creature they might have. This is a trade that our deck will gladly make every single time. Having another creature in our graveyard and getting a one-for-one trade is definitely the type of thing you want to be doing when playing this sort of deck.
 
-![Merfolk Looter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)
+![Merfolk Looter](https://i.ormos.uk/36/c9/36c92bca6d3cb3d2a8a42540a8538ba6eebc849741f9b62fb3b3ddb73a8ff3f8.jpg)
 
   
 
@@ -152,7 +152,7 @@ Kessig Cagebreakers was recently previewed by MTGcast, and it seems like an exce
 
 [Viridian Emissary](https://web.archive.org/web/20110914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Emissary) may seem like a strange choice, but it's a great card to force some action with. Your opponent will basically never block and kill the Emissary, because it will give you some nice card advantage, accelerate you, and make cards like Splinterfright, Boneyard Wurm, and Kessig Cagebreakers all a lot more powerful. Basically, [Viridian Emissary](https://web.archive.org/web/20110914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Emissary) is always getting in for 2 points. If for some reason it does hit the bin, you only gain more of an advantage.
 
-![Ponder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
+![Ponder](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)
 
   
 

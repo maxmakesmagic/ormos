@@ -90,7 +90,7 @@ The second bit of good news comes later in my article (I am Teaser, hear me roar
 
  
 
-![Door to Nothingness](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Door+to+Nothingness)
+![Door to Nothingness](https://i.ormos.uk/8c/e4/8ce442f53ea1faebf6ff4ed9406853943aeb2c857c43180eb386b55b85862ed1.jpg)
 
 I'm assuming that when you voted for [Door to Nothingness](https://web.archive.org/web/20040921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness) you intended me to try and win with it. That is, it's not as much fun if I make a “typical” five-color deck and throw in four copies of [Door to Nothingness](https://web.archive.org/web/20040921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness) just in case my “attacking with Slivers” strategy doesn't work out. First and foremost, then, the trick of this deckbuilding exercise is to win with the Door. Prismatic isn't any different than any other Constructed format: Having a strategy on which to hang your hat is tremendously helpful when thinking about what cards to include in your deck.
 
@@ -394,7 +394,7 @@ The Scorpions weren't working out for me and I realized that the only times I us
 
  
 
-![Silent Arbiter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silent+Arbiter)
+![Silent Arbiter](https://i.ormos.uk/16/cc/16cc33df6e44445a3a6550bd77e43c969a3aa99e1732f690a24f36dd490ac24e.jpg)
 
 *OUT:* 4 [Composite Golem](https://web.archive.org/web/20040921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Composite+Golem)  
 *IN:* 4 [Silent Arbiter](https://web.archive.org/web/20040921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Arbiter)
@@ -523,7 +523,7 @@ No, what turned out to be the sticklers were the display issues on those little 
 
  
 
-![Initiate of Blood](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Initiate+of+Blood)
+![Initiate of Blood](https://i.ormos.uk/03/4c/034c369a6ab523a7018c66a1f520dd9293f9bcf18bc942c6665db921504849b5.jpg)
 
 “The first question we had was: 'If we print the text upside-down, how can anybody read it?' So, we just put the text on right-side up. I showed this to Randy to see what he thought of that, and he asked me which side was currently active, because he couldn't tell. This made it obvious that we needed to do something with the text, with the preference being upside-down, like paper **Magic**. Now, for most games these days, writing text upside-down isn't that hard. They are running with DirectX, and can easily rotate text or pictures. However, the requirements to run ***Magic** Online* are very low, and even people still running Windows 95 can run **Magic**. As such, I don't have access to rotating text or pictures. In addition, Windows itself doesn't do a lot of writing text upside-down. In order to get flip cards to display correctly, I had to write a little function to invert a picture. From here, we build the card like normal, leaving the upside-down text off. After that, we rotate the card 180 degrees. Then we write the text on the card, and if the card has not flipped yet, we rotate it 180 degrees again.
 

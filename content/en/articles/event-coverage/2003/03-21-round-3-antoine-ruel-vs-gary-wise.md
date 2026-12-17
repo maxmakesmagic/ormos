@@ -44,7 +44,7 @@ archive_source:
   sha256: 081175f9ca7fb903e4b733eba0559bf74de3751f400ebb261a87f037c4b5a87f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a949.jpg)
+![](https://i.ormos.uk/39/ec/39ec5ed4d5e397e5bbc199454ca07f1d51c9b80513ef0f556f618ea4f41c6a41.jpg)
 
 This matchup is between two innovative and colorful decks. Antoine is playing a black/white Cleric deck that splashes blue for [Read the Runes](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Runes) and features such nuttiness as [Celestial Gatekeeper](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Gatekeeper). Gary is playing a green-red-white fatty-filled [Biorhythm](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm) concoction with an [Island](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) in the sideboard to support three [Chromeshell Crab](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromeshell+Crab)s.
 
@@ -68,7 +68,7 @@ Wise 1 – Ruel 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a948.jpg)
+![](https://i.ormos.uk/ef/f5/eff5d460d6515a4073db4372e51e0ea73148f2eeb7901c65177d476afbd6b67f.jpg)
 
 Antoine got the jump in game 2 with a turn-3 [Rotlung Reanimator](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator). Wise cycled a Tusker and dropped a turn-4 Baloth, which was felled by a [Death Pulse](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Pulse). Wise continued to develop his mana with Explosive Vegetaion, and then dropped Kamahl. He used the Legend's power immediately, turning Ruel's [Grand Coliseum](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Coliseum) into a 1/1 and then [Shock](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)ing it. If Wise was holding a [Slice and Dice](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slice+and+Dice) or a [Starstorm](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm), all of Ruel's lands would be going away soon.
 
@@ -82,7 +82,7 @@ Wise 1 – Ruel 1
 
 Ruel started Game 3 under a Root Maze, playing three [Grand Coliseum](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Coliseum)s and a [Barren Moor](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Moor). Wise, on the other hand, had no such problems, using a fetchland, a Tusker, and an [Explosive Vegetation](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation) to build the perfect mana. Antoine had answers for Gary's monsters, though: Kamahl was hit with [Cruel Revival](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival), and [Silvos](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvos) was Pacified. Antoine goaded Gary to play a second one. "I promise I won't do that," said the Canadian. [Ravenous Baloth](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Baloth) was also hit with a [Pacifism](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism), and Wise was looking a little frustrated.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a950.jpg)
+![](https://i.ormos.uk/2f/0c/2f0c840dd42039c784604a3408ad51136046273803679f80c2101451317de459.jpg)
 
 Ruel put out some offense in the form of two [Rotlung Reanimator](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator)s, which made Gary's mass removal all but worthless. [Exalted Angel](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) and [Celestial Gatekeeper](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Gatekeeper) complicated things even more for Wise. Gary made what looked to be a desperation "Fog" play with a [Starstorm](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm) for two, which basically turned Antoine's Gatekeeper and two Reanimators into six tokens and... two Reanimators. But he was still alive. Ruel simply shrugged an played a face-down creature.
 

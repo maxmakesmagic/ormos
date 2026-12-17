@@ -79,7 +79,7 @@ Bernardo Cabral had the feared Oblivion Stone and the frustrating Crystal Shard,
 
 Congratulations to Kai Budde, the Grand Prix Madrid 2004 Champion! 
 
-![](http://www.wizards.com/grandprix/images/NEW_GP.jpg) 
+![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg) 
 
   
 

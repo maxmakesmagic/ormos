@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/974.jpg)  
+![](https://i.ormos.uk/48/37/48378f351242e88615621ff105f54b3ed88c936a99d8f57fccd1f43d1f07a3ee.jpg)  
 *Alex Shvartsman vs. Bill Macey*
 
 This round, it was Austin's own Bill Macey (piloting the aggro-oath deck constructed by Dan Flood and Brian Kowal) against Alex Shvartsman, world traveler and citizen of Earth. Shvartsman was playing the tournament's most popular deck, Miracle-Gro.
@@ -70,7 +70,7 @@ Macey tried for a steal with Oath of Druids. Unfortunately, Shvartsman had Force
 
 "I'm confused! I mean, I've seen all these good cards before, but in three or four different decks!" - Alex Shvartsman
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/975.jpg)  
+![](https://i.ormos.uk/98/88/9888fbdd6defec7d9d32ddc1480f198b81eccd9997296319bb41d5083b435f6e.jpg)  
 *Bill Macey*
 
 Shvartsman brought the pain quickly in Game 2. He made a Quirion Dryad, busted out Curiosity, and tied things up with Winter Orb. Things looked lost for Macey when Shvartsman Forced his Plow, but it only cleared things up for Mystic Enforcer.
@@ -81,7 +81,7 @@ Game 3 was a slapdash affair. Shvartsman again started strong, with Land Grant f
 
 Lucky for him he had the second Plow. Still, he had a 4/4 Dryad beating him down. It was joined by a Werebear. Five cards sat in Shvartsman's graveyard. Macey tried a Deed, but Shvartsman was ready with Emerald Charm. A second Curiosity hit the Dryad, and Brainstorm put him to Threshold. His attack put Macey to six.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/976.jpg)  
+![](https://i.ormos.uk/7b/2f/7b2f41012fc4e0ead7b3732d29d5ad8f525b1982f63714b16324c1071b63e0b0.jpg)  
 *Alex Shvartsman*
 
 Macey came back with Wrath of God. Shvartsman had no counter. He tried to rally with another Dryad, but Macey was ready with a second Deed. Then Macey dropped Carpet of Flowers. He made a Chimeric Idol, and swung with two Treetop Villages. Suddenly, Shvartsman was under the gun.

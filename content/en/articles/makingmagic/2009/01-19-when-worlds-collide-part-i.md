@@ -95,25 +95,25 @@ Meet the Confluxians (Or Is That Confluxites?)
 
 Let me start by introducing you to the *Conflux* design team.
 
-![Bill Rose](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_billrose.jpg)
+![Bill Rose](https://i.ormos.uk/00/f0/00f0ed808bf783593fa50dc0bb62b0a3c5205959711abf74935e2494c1da60a7.jpg)
 
 **Bill Rose (lead)**
 
 I'm running out of things to say about Bill. If you listed the top ten most influential people on **Magic** of all time, Bill easily makes the list (actually he easily makes the top five). Bill started as one of the original playtesters, meaning that Bill has been playing **Magic** longer than the game has been out. (I, for contrast, merely started with Alpha.) Bill lead his first design team, *Mirage*, before he even came to work for Wizards. Only eight people in the building have been working for Wizards longer than Bill. (I'm at the #10 slot right behind him—Bill started two weeks before I did.) Bill has lead the design for numerous sets (*Visions*, *Portal*, *Invasion*, *Torment*, *Darksteel,* and *Shards of Alara*) and spent many years as the combination Head Designer and Head Developer (it used to be one job back in the day) and then Director of **Magic** before becoming the Vice President of Ramp;D. In short, there are few people on this planet more qualified to run a design team than Bill.
 
-![Ken Nagle](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_kennagle.jpg)
+![Ken Nagle](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)
 
 **Ken Nagle**
 
 It is amazing to watch Ken thrive as a designer. Since making his way to **Magic** Ramp;D through [The Great Designer Search](https://web.archive.org/web/20090119000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/thefinishline) (GDS), Ken has been doing as much **Magic** design as we would let him (and that, by the way, is a lot). Right after completing this team, Ken was given his first design lead job. He is overseeing the design of "Long", the first small expansion to "Live" this year's large fall expansion. (Yes, "Prosper" comes next.) As far as new designers go, Ken is *the* up-and-comer.
 
-![Mark Globus](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_markglobus.jpg)
+![Mark Globus](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)
 
 **Mark Globus**
 
 It seems we can't run a design team without a GDS alum. Well, *Conflux* had two. Mark got cut in the top five (and yes, this means two years later four of the top five finishers in the GDS now have full-time jobs at Wizards of the Coast), but we liked what we saw, and he ended up being offered a job in our Digital Games department. Cut to a year and a half later, and Mark changed jobs to become the Producer on the **Magic** Ramp;D team (a new job that oversees all the many moving parts of design and development to make sure that everyone is aware of what everyone else is doing). Mark loves designing and we love having him design, so it all works out well.
 
-![Mark Gottlieb](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_markgottlieb.jpg)
+![Mark Gottlieb](https://i.ormos.uk/2c/91/2c91c356c244bac703be5454524033ba3e82399c4aa0766ca588b15370ade280.jpg)
 
 **Mark Gottlieb**
 
@@ -125,7 +125,7 @@ And there you have the *Conflux* design team.
 
 Five by Five
 
-![](http://wizards.com//mtg/images/daily/mm/mm22_shards.jpg)  
+![](https://i.ormos.uk/46/84/4684865a470a57469b7b889a7c5268d8297683cd73b5e824585a59cd3842c612.jpg)  
 
 Now we can get to the design itself. As with most small sets, the design really starts with the large one, in this case *Shards of Alara*. *Shards* started solely with the idea of a multicolor block theme that played around with spells of more colors than just two (as *Ravnica*, the last "gold" block, was all about two-color guilds). The *Shards* design team started playing around with three-color combinations, which led the creative team to come up with the idea of the plane of Alara.
 
@@ -133,13 +133,13 @@ At one point, Alara was a single world with the normal five colors of mana, but 
 
 The true thrust of the story is that the process that split the shards is reversed shortly after our story begins, forcing these five distinctively different worlds (and remember, a great amount of time has passed since Alara was whole, meaning that the inhabitants of each world don't know have any knowledge of the other four worlds) back together. To tap my inner writer: that's the conflict of the story. What happens when each world gets to meet the other four?
 
-![](http://wizards.com//mtg/images/daily/mm/mm22_meeting.jpg)  
+![](https://i.ormos.uk/3d/1f/3d1f3534b7813a9df6c102a768ec39fbf1c5b407ac8d3ba08f6c0703f81f8ab9.jpg)  
 
 In the earliest stages, the plan was to have the story open with the re-convergence of the five worlds. But a few of us, myself included, felt strongly that before we could care about the worlds coming into conflict with one another, we had to understand what each of the five worlds was about. We fought for the conflux of the worlds (dictionary.com: "conflux, *n.* a coming together of people or things") to hold off until the first expansion. Let's use the large set we said to meet the five worlds. Then we get to use the first expansion to see what happens when we bring them all in conflict.
 
 There are two reasons why we felt so strongly, so let me take a moment to explain them. The first had to do with story and the second with design.
 
-![](http://wizards.com//mtg/images/daily/mm/mm22_agonywarp.jpg)  
+![](https://i.ormos.uk/5e/c5/5ec55a83e82d71ffbc1d78558d26d50dacdef96021cdaa16a79558cc0cc3a222.jpg)  
 
 Let's begin with the story reason. When telling a conflict story, there are two basic ways to do this. One is to tell the story from one side's view and make the enemy only known as it is known through the side you are following. The second way is to have a conflict in which the story shows you both sides of the conflict. While the first way is interesting and obviously can lead to compelling stories, the constraints of a trading card game and the need of us to support the color wheel forces us to show both sides. As such, we need to tell the second type of story. Note, by the way, that in my language I'm talking about a two-sided conflict, as that is by far the most common type of conflict used in stories. Conflict stories are able, though, to have more than two sides fighting which clearly is important here as we have not two but five sides.
 
@@ -149,11 +149,11 @@ Now let's talk about the design reason. Block planning is all about designing on
 
 Pushing back the rejoining of the worlds does this. Esper, for example, couldn't have the keyword fear. It didn't make any sense. Why would a world have an evasion ability that didn't work against 100% of its inhabitants? Often in *Shards of Alara* design we would create cards that simply didn't make any sense in a particular shard. In fact, when *Conflux* started we had a bunch of cards waiting for it because we couldn't use them in *Shards*.
 
-![](http://wizards.com//mtg/images/daily/mm/mm22_meet.jpg)  
+![](https://i.ormos.uk/76/69/7669c9ebb1511e29013efca111088833ffa33b529a1aaeada7718b2cd81abbc1.jpg)  
 
 The other cool thing from a design standpoint was that in *Shards* we could focus on what each world did for itself. For *Conflux* we were able to start looking at what each world could do to hurt the other worlds. In fact, one of the fun parts about building each shard was allowing weaknesses that came from the color not knowing its enemies existed. Another example from Esper—when the people were trying to improve themselves they chose to evolve into something that to them was the most indestructible thing they could be: artifacts. In a white-blue-black world, there isn't much artifact destruction. Come *Conflux,* they get to learn about red and green. It turns out these two colors are really good at destroying artifacts. Oops.
 
-![](http://wizards.com//mtg/images/daily/mm/mm22_filigree.jpg)  
+![](https://i.ormos.uk/43/53/4353f5b83cbe54ef568e5f779dcf03ff5dd8eac9ec740834c3c07b62638cf96e.jpg)  
 
 For all these reasons, the *Conflux* design team had one big shift to play with. The worlds were coming together for the first time, and each of the worlds was meeting the other four. Go!
 
@@ -175,11 +175,11 @@ The big question though was whether to care about the allies' basic land types (
 
 Click here.
 
-![Bloodhall Ooze](http://wizards.com//mtg/images/tcg/products/conflux/x7igs8b3j_EN.jpg)  
+![Bloodhall Ooze](https://i.ormos.uk/be/08/be0824ec3b35a381fc22fcc2479a73c5166eb1eaa763d12836293b65f56c1c97.jpg)  
 
 Let me start by saying that I am a longtime fan of oozes. I think it stems from my love of *The Blob* as a kid, or maybe it was the gruesome death in my very first Damp;D game from a gelatinous cube. Whatever the cause, I've always been a fan of the creature that just keeps growing and growing. Bloodhall Ooze was one of the first cards to play around with this mechanic and I loved it the first time I saw it. (I believe it was an ooze even in playtest.) If you think Wild Nacatl can get big, you haven't seen anything yet.
 
-![](http://wizards.com//mtg/images/daily/mm/mm22_hybrid.jpg)
+![](https://i.ormos.uk/61/a9/61a9d070d25b34ce4826190f8d4128f79a5aada24853ac0bbc763942b9c116a5.jpg)
 
 As you can see, the color contingent won out. This wasn't as easy a decision as it might seem as there are other elements of the set (that I'll get to next week) that very much care about basic lands. The thing I like about the path that was chosen is that it creates a lot of very cool interactions / combos (wait, didn't *Eventide* have a one-drop black-green creature?) Also, just as hybrid plays nicely with this mechanic, so too do traditional "gold" cards, of which this block has plenty.
 

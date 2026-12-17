@@ -345,7 +345,7 @@ render_recovery:
   - Stratus Walk
   occurrences: 626
 ---
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/stern_winner.jpg) 
+![](https://i.ormos.uk/2d/e5/2de5851e2787c6d6819ac54636a68356b753a831421a72bfd96308ac7f1eb93f.jpg) 
 
   
 
@@ -379,7 +379,7 @@ The top of the standings and the Top 8 was star-studded, featuring brilliant pla
 
   
   
- [![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/twitter.png)](https://twitter.com/search?q=%23gpatlanta) 
+ [![](https://i.ormos.uk/91/8b/918bb1383bc4adda8e27cf107e37795e12a57ee03dfabf9270f9271bc30185e9.png)](https://twitter.com/search?q=%23gpatlanta) 
 
   
 
@@ -407,7 +407,7 @@ The top of the standings and the Top 8 was star-studded, featuring brilliant pla
   
 
   
- ![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_stern.jpg)
+ ![](https://i.ormos.uk/7e/d5/7ed58564e7caa71b47f2b1535cf5e4105ed75121fc9efb2378cb8450d131f9d6.jpg)
 
 ### Jon Stern
 
@@ -428,7 +428,7 @@ The top of the standings and the Top 8 was star-studded, featuring brilliant pla
   
 
   
- ![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_jensen.jpg)
+ ![](https://i.ormos.uk/cd/a5/cda554632ceee4eb85323c3a78883874359ff46b1490ee5f86c0ef9254b51db4.jpg)
 
 ### William Jensen
 
@@ -449,7 +449,7 @@ The top of the standings and the Top 8 was star-studded, featuring brilliant pla
   
 
   
- ![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_majlaton.jpg)
+ ![](https://i.ormos.uk/20/f2/20f2aec938e963d5fe51980003012ce5602768392a40b045c3071f8c7b810137.jpg)
 
 ### Alex Majlaton
 
@@ -470,7 +470,7 @@ The top of the standings and the Top 8 was star-studded, featuring brilliant pla
   
 
   
- ![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_mclaren.jpg)
+ ![](https://i.ormos.uk/0c/19/0c1935a3786657aeb40ed27b1e746411d3807f356c01a164a28f2414007c74fb.jpg)
 
 ### Shaun McLaren
 
@@ -491,7 +491,7 @@ The top of the standings and the Top 8 was star-studded, featuring brilliant pla
   
 
   
- ![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_fennell.jpg)
+ ![](https://i.ormos.uk/96/0c/960c13052ee64fbb4c61e642c5b2720efd01fc8b761971569061f30b6cf7449b.jpg)
 
 ### Chris Fennell
 
@@ -512,7 +512,7 @@ The top of the standings and the Top 8 was star-studded, featuring brilliant pla
   
 
   
- ![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_wijaya.jpg)
+ ![](https://i.ormos.uk/9c/07/9c073d11177858935cdd5e3b5fba3f7ebf5def842c96fc3117ec904bfac5a3ca.jpg)
 
 ### Vidianto Wijaya
 
@@ -533,7 +533,7 @@ The top of the standings and the Top 8 was star-studded, featuring brilliant pla
   
 
   
- ![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_saito.jpg)
+ ![](https://i.ormos.uk/2c/f2/2cf2474b5526ed01e95439dfb91093b19830b4a1cc0eeb553c6e872805af61ee.jpg)
 
 ### Tomoharu Saito
 
@@ -554,7 +554,7 @@ The top of the standings and the Top 8 was star-studded, featuring brilliant pla
   
 
   
- ![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/top8_murdock.jpg)
+ ![](https://i.ormos.uk/32/ff/32ff0987beb192d3ad23a5d2c511c99d43c38a10a634f21610d0544810d53bab.jpg)
 
 ### Charley Murdock
 
@@ -1238,7 +1238,7 @@ Retraction Helix allowed Fennell to stem the bleeding from Murdock's Deathbellow
 
 When Disciple of Deceit traded in Blood-Toll Harpy for War-Wing Siren, Fennell secured his defenses while building a sky-based offense. Cruel Feeding with strive let Murdock take out the Siren when it blocked an attacking Marauder with both his Disciple and Siren, but the card selection and two-for-ones was leaving Murdock low on action. A bestowed Nyxborn Eidolon on the next turn was all he could do for offense, which Fennell blocked with his Disciple, regenerating his creature with Necrobite. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/qf_fennell.jpg)  
+![](https://i.ormos.uk/ab/e8/abe8ba4f6ef2c6c33e81e914258277fc7d280a10ffee8e14d3dd876235307180.jpg)  
  *No. 18 Ranked Player Chris Fennell* 
 
   
@@ -1255,7 +1255,7 @@ Shipwreck Singer threatened to remove any attempt at blocking for Murdock, and w
 
 Murdock started off on the wrong foot with a mulligan to six, and his only early action was Mogis's Marauder on the third turn. Fennell's only early action however was Shipwreck Singer on the fourth turn. When Murdock went for Gray Merchant of Asphodel, Fennell used Hubris on the five mana creature with its effect on the stack. Pharika's Cure disposed of the Marauder, an attack dropped Murdock back to 20, and the Gray Merchant successfully returned to play on the next turn. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/qf_murdock.jpg)  
+![](https://i.ormos.uk/ef/5b/ef5b24d53738f6295f05309731b9fdca176d2d17377d857eb5ba7df0efe32ac5.jpg)  
  *Charley Murdock* 
 
   
@@ -1287,7 +1287,7 @@ Japanese shop owner and Pro **Magic** player Tomoharu Saito has four Grand Prix 
 
 Both players decks looked among the stronger in the top 8. Tomoharu Saito's Red/White deck being a good mix of fast aggressive creatures and removal including bombs like Spear of Heliod and Eidolon of Thousand Battles. Vidianto Wijaya was also playing Red, but with Green as a supplement. His all-stars? Hammer of Purphoros and the god himself in Purphoros, God of the Forge. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/qf_saito.jpg)  
+![](https://i.ormos.uk/23/af/23af6745cadd994b4880098bb95c9d816d88ae159f51c13919685033e4918c43.jpg)  
  *Tomoharu Saito* 
 
   
@@ -1338,7 +1338,7 @@ Saito looked out of action, and when Wijaya summoned a Fanatic of Xenagos it loo
 
 He attacked with the Fanatic, which Saito took out with Divine Verdict. And when Saito had Rise to the Challenge to let his Skullcleaver survive against the Sedge Scorpion things were again looking close. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/qf_wijaya.jpg)  
+![](https://i.ormos.uk/0a/01/0a0124c526888aad49f64158b353bf4dba3bea8e3ebf5173ab0f98c6c818f05d.jpg)  
  *Vidianto Wijaya* 
 
   
@@ -1408,7 +1408,7 @@ Murdock started off rough with two mulligans, while Saito quickly came out of th
 
 Forgeborn Oreads followed, taking out Murdock's Blood-Toll Harpy, which allowed Saito's Rider to keep attacking in. Murdock fell to 4 on an attack from the Bladetusk Boar. Feast of Dreams from Murdock disposed of the Oreads, and Cruel Feeding on his Satyr Hoplite allowed him to survive the Akroan Mastiff tapping down a new Blood-Toll Harpy, by blocking and trading with the attacking Bladetusk Boar. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/sf_saito.jpg)  
+![](https://i.ormos.uk/dd/f0/ddf0f0776aa2536d99f91756a19b31867f2a7defc0743a918b9abfa57118e214.jpg)  
  *Tomoharu Saito* 
 
   
@@ -1421,7 +1421,7 @@ Cruel Feeding with the Pharika's Chosen swung life totals back in Murdock's favo
 
 The Harpy continued its bleeding, and Hythonia the Cruel added to his lead. Saito found Dragon Mantle waiting for him, which drew him Divine Verdict and earned a deep breath, as Saito passed. Murdock went for an attack with everything, and when Saito went to block with the Skullcleaver, Murdock revealed his drawn Necrobite, clinching him the game, as Saito was out of action and time. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/sf_murdock.jpg)  
+![](https://i.ormos.uk/89/04/89043765cd42e697c1657fab5a64a5abfba3bb4d3ad18ce35099d792d9dd3133.jpg)  
  *Charley Murdock* 
 
   
@@ -1463,7 +1463,7 @@ When nothing miraculous came for Murdock on the next turn, he offered the handsh
 
 "Canada battles Japan in the finals of a Grand Prix of the USA, very funny, " he continued after Stern nodded, that he, indeed is Canadian.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/finals_saito.jpg)  
+![](https://i.ormos.uk/47/b2/47b23ae2db511af320d0530defcca7f32d00c0cdff9c0d14f4d4ef490853873a.jpg)  
  *Tomoharu Saito* 
 
   
@@ -1522,7 +1522,7 @@ Saito just laid a land and passed the turn, realizing things were looking bad as
 
 Saito summoned a Spearpoint Oread, and let out a small laughter in defeat as Stern once again cast end of turn Fleetfeather Cockatrice. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/finals_stern.jpg)  
+![](https://i.ormos.uk/7c/18/7c1818752ff7ddb2a3db58ba4bfc390630443a99157cdff4aca577c26e90c106.jpg)  
  *Jon Stern* 
 
   

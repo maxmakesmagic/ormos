@@ -415,7 +415,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a636.jpg)
+![](https://i.ormos.uk/85/b6/85b6de91aab36b2a1c4c7263781050ffd43e29f57ce25d93f7f4595d241ad238.jpg)
 
 While the big guns—Germany, the Netherlands, Sweden, and Argentina—beat the daylights out of each other at the top of the standings, the all-but-forgotten USA had put together two impressive 3-0 sweeps over Norway and Ireland and was still in contention (at least mathematically) should Germany continue to win.
 
@@ -439,7 +439,7 @@ The *Odyssey* pack Franz opened contained a Shadowmage Infiltrator and a Beast A
 
 Going into *Torment*, all that was evident about the Americans' decks was that Franz was red, Harvey was blue, and Ranks was black. They each had a few cards of several other colors, but they'd need to commit quickly.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a635.jpg)
+![](https://i.ormos.uk/63/59/6359d4e5844ecf7de56c1cb2d6d53dfddb4932205f72acb3dfb0b2233130ab10.jpg)
 
 Campbell abandoned green really quickly when *Torment* came around, taking three Faceless Butchers and two Barbarian Outcasts. On the other side, Harvey committed to green with a Possessed Centaur, which would be even better if he could manage a black splash. Ross picked up a Possessed Nomad, giving him even more incentive to splash black.
 
@@ -451,7 +451,7 @@ Penman opened the first *Judgment* pack and selected a Treacherous Vampire for h
 
 Ranks grabbed two Phantom Tigers early, plus and Ember Shot as a way to kill Butchers, so it looked like his new plan was to go black/green splash red. He ended up with a Treacherous Vampire to fill out his deck from a pack that contained a Spelljack for Harvey and a Swelter for Franz.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a634.jpg)
+![](https://i.ormos.uk/de/a7/dea76cdca346274186df7945d3bad315f1bbedb868ee5a377d7ffa73e1dca7ed.jpg)
 
 Franz's deck got significantly better with Commander Eesha and a Phantom Flock right at the end. Harvey was now splashing white into this U/G deck, but Penman counterdrafted an Anurid Brushhopper from the last pack.
 

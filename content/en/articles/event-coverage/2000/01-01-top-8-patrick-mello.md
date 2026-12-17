@@ -44,7 +44,7 @@ archive_source:
   sha256: 3f932af67de28155fb1e1cddee7940b81180a096d56b4008f1608608ca588046
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/537.jpg)*Patrick Mello*
+![](https://i.ormos.uk/fc/d5/fcd557df798fe7aff65828710239c239a478e2d358e5495057c60e731d9e8010.jpg)*Patrick Mello*
 
 Patrick stormed through the Swiss portion of Pro Tour-Barcelona. He was trailing behind his countryman Kai Budde for a while, but when he won their match in the twelfth round, he took the lead, and with 33 points already with two rounds to go he was certain to make the Top 8. After losing in the thirteenth round, he took a few minutes out to talk to The Sideboard.
 

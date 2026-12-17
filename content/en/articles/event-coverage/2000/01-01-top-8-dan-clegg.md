@@ -44,7 +44,7 @@ archive_source:
   sha256: f007c3a0ace83617dfe67413937df5a983887ba53332328cfc9e510e0c58d93c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/533.jpg)*Dan Clegg*
+![](https://i.ormos.uk/58/ac/58aca0a14229677dadac00f738d71b3ec43a275485f77cf9f18711e8793e9968.jpg)*Dan Clegg*
 
 In the middle of the sea of tables still playing the twelfth round, a twenty-one year old American stood up with a beaming smile. For the more cynical among the watching crowd, that was a rare sight: Dan Clegg ending a round in less than fifty minutes.
 

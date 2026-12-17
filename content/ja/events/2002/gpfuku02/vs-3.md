@@ -208,7 +208,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/886.jpg)
+![](https://i.ormos.uk/31/d3/31d314331bd481e82199748fbcdc1b47d74f6c58bba06c7dff6756c3875ef4c9.jpg)
 
 先手の森田は《熊人間/Werebear》から《クローサの射手／Krosan Archer》と始まり、石原も《狂犬/Mad Dog》、《陰謀団の拷問者/Cabal Torturer》と行くが、この《陰謀団の拷問者/Cabal Torturer》を《顔なしの解体者/Faceless Butcher》でキャッチし、序盤戦は森田側が圧倒。
 
@@ -224,7 +224,7 @@ render_recovery:
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/885.jpg)
+![](https://i.ormos.uk/93/10/9310031558e3ab8349990a4bf760f11e9a920b2cde436955f56cd19122b17e9d.jpg)
 
 再び先手が森田の手に移り、 3 ターン目に《はるかなる放浪/Far Wanderings》でマナを加速させ、 4 ターン目に《凶暴象/Rabid Elephant》と、一気に勝負を決しに行く。
 

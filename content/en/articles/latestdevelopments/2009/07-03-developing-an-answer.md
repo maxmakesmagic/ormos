@@ -94,19 +94,19 @@ Kelly Digges
 
 The ***Magic** 2010* design team created an excellent set that captured the feel of **Magic**'s first card set, Alpha, and enriched it with years of experience in card design. The set has many cards that each give a translation of a single piece of fantasy into a viable **Magic** card. The development team balanced these cards, and the set as a whole, for a variety of play environments from Limited and casual play up to cutthroat competitive play.
 
-![](http://wizards.com//mtg/images/daily/ld/ld45_2010.jpg)  
+![](https://i.ormos.uk/02/e9/02e98223773abd8ce1c161727b465ac0256b54dc9e4e0a366ea17611dc0bf4a9.jpg)  
 
 Sometimes the development team changed the sets in other ways. One day we were looking at reducing the wordiness of commons to make a greater contrast with some of the wordy rares. We had ten common vanilla creatures total, roughly two per color, and I asked Randy Buehler what he thought about that. Randy walked over to a framed set of the "Beta" card set we have on the wall, and we counted out: [Pearled Unicorn](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearled+Unicorn), [Merfolk of the Pearl Trident](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+of+the+Pearl+Trident), [Mons's Goblin Raiders](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mons%27s+Goblin+Raiders), [Grey Ogre](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grey+Ogre), [Hurloon Minotaur](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurloon+Minotaur), [Hill Giant](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant), [Scathe Zombies](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scathe+Zombies), [Grizzly Bears](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears), [Ironroot Treefolk](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ironroot+Treefolk), and [Craw Wurm](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm). With a chuckle, Randy approved.
 
 Today's preview card isn't one of those vanilla commons, but for a rare, it isn't very wordy either. Here it is:
 
-![Great Sable Stag](http://wizards.com//mtg/images/tcg/products/magic2010/direc18apt_EN.jpg)  
+![Great Sable Stag](https://i.ormos.uk/f7/9d/f79da811e4c701624c9e3afc2c4934f164255f4f4930249c39a97f4888c5327b.jpg)  
 
 You might wonder why we chose to print such a powerful hoser.
 
 Blue-black decks have been powerful in Standard for years. At Worlds 2006 Guillaume Wafo-Tapa played Dralnu du Louvre with great success. After [Damnation](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) was printed, lists such as this one from Frank Karsten became very popular.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)
+[![](https://i.ormos.uk/08/8d/088d5b345d9733384d8a905759a5ccb37ad5c482ac122eec38e7a1c010bac470.jpg)](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)
 
   
 
@@ -332,21 +332,21 @@ Standard currently has cards such as [Deathmark](https://web.archive.org/web/200
 
 Paladin *en*-Vec is a card that has helped white. The card doesn't completely shut down black-red decks, but it is a thorn in their side. The development team set out to make a green card that would do similar things. While many of the cards in ***Magic** 2010* are based on high fantasy, this is more of a nuts-and-bolts type card. The creative team breathed life into once we were done and created a fantasy concept based on a mythical stag, but that's not how we made the card.
 
-![](http://wizards.com//mtg/images/daily/ld/ld45_mana.jpg)  
+![](https://i.ormos.uk/16/f5/16f5e57ac6940b8e989a0fbb4457d640d90f2c2cc63f8dce9ddfb942cb594c39.jpg)  
 
 We started off with a ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) creature with protection from blue and protection from black. We soon realized that if the card could be countered, it would not be particularly hard for the blue-black deck to deal with, so the card should have "can't be countered" as its third ability.
 
-![](http://wizards.com//mtg/images/daily/ld/ld45_textBox.jpg)  
+![](https://i.ormos.uk/ed/f3/edf36b8b4c1c927f2df496f154807d13a4ec424f600976de0e0e3019e9a0653e.jpg)  
 
 The next issue was the creature's toughness. We knew Faeries would still be a strong Standard deck, and that this card would need to be useful against them. [Volcanic Fallout](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Fallout) is also useful against Faeries, so this card should work well in the same deck with Fallout. That means that the toughness must be at least 3. Since the card is supposed to have answers in other colors, we left the toughness at 3, making it vulnerable to [Lightning Bolt](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt).
 
 Finally we had to decide on the creature's power. We determined that 2 power was not enough to seriously threaten the Faerie deck, while 3 power was sufficient. The result is powerful, but fair, and as a 3/3 for three mana, it's aesthetically pleasing too.
 
-![](http://wizards.com//mtg/images/daily/ld/ld45_pt.jpg)  
+![](https://i.ormos.uk/58/1e/581eff1811cf4a27df0a62c6096d55ec4921036ffffaa922cd1b02d9150cae91.jpg)  
 
 We have Future Future League tournaments were we build decks in formats that will come out in the future. I decided to test the Stag by playing Faeries. It occurred to me that I could add another color, such as red for [Lightning Bolt](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). However I wanted to see how a blue-black deck would work. I figured [Vendilion Clique](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) would frequently come out too slowly to take Great Sable Stag from my opponent's hand, so I played [Thoughtseize](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). However, when my opponent was able to cast a Stag, I felt stepped on. I couldn't counter it, and there wasn't much I could do to it was it entered the battlefield. How unfair! Maybe I could race, possibly with a couple [Cryptic Command](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)s to tap the Stag. The real hero was [Chameleon Colossus](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus), who held the fort against the Stag while my [Sower of Temptation](https://web.archive.org/web/20090703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation) pecked away!
 
-![](http://wizards.com//mtg/images/daily/ld/ld45_stagSplash.jpg)  
+![](https://i.ormos.uk/12/d8/12d81360f8e2c0cdc55bf98af9cfb0fe24e231693d0fd7c7327ea71039bf7d79.jpg)  
 
 After playing against the Stag, I could tell it was powerful, but not too powerful. It was a bit more than a thorn in my side, but it wasn't enough to make any matchup hopeless. The Stag was filling its role, and we look forward to seeing it do the same out in the real world.
 

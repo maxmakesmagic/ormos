@@ -52,7 +52,7 @@ archive_source:
   sha256: 66c7c08b43bbabaef3a2af9eed78067f228681d7e0e5f63d104fad2757658ec8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/255.JPG)**Birthdate:** June 28, 1977  
+![](https://i.ormos.uk/b9/38/b93894ba1e9c2954cd8fc7c0d0f60a5f39d7e10e92a67a05d7a950066efdd03a.jpg)**Birthdate:** June 28, 1977  
 **Birthplace:** Prague, Czech Republic  
 **Residence:** Prague, Czech Republic  
 **Languages:** Czech (fluent), English (fluent), German (a little), Russian (a little)  

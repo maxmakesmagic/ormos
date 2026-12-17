@@ -44,7 +44,7 @@ archive_source:
   sha256: 8c688daec47466178b7c79f40077f09f632437a3b3ef19fa8b8286e1171e0b18
 render_recovery: []
 ---
-Rock Paper Scissors is a hometown squad with the man who first popularized the Rock, Sol Malka, at the helm. Malka, who as always been something of an internet darling for his musings on Constructed formats, has had his greatest success with 40-card decks when he defeated Jeff Cunningham in the finals of Grand Prix-Tampa '01. His wingmen -- presumably Paper and Scissors -- are PTQ regulars on the southern circuit. The three players have spent a lot of time playing together, and as result they qualified for this event on rating. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm1_malka.jpg)*Sol Malka led his team at Pro Tour-Atlanta.*
+Rock Paper Scissors is a hometown squad with the man who first popularized the Rock, Sol Malka, at the helm. Malka, who as always been something of an internet darling for his musings on Constructed formats, has had his greatest success with 40-card decks when he defeated Jeff Cunningham in the finals of Grand Prix-Tampa '01. His wingmen -- presumably Paper and Scissors -- are PTQ regulars on the southern circuit. The three players have spent a lot of time playing together, and as result they qualified for this event on rating. ![](https://i.ormos.uk/17/3a/173a4f0590149c1ea8f4cbaaa63fa48b2338a7b9a6c0d4e21c24ad056167b1e3.jpg)*Sol Malka led his team at Pro Tour-Atlanta.*
 
 Sol was squaring off against Josh Ravitz, who was playing with the same squad that narrowly missed the Top 4 of Pro Tour-Seattle last season. Since reaching the Top 4 of Grand Prix-Chicago this season, the team has spent little time together. That is not to say they haven't practiced. Chris Pikula and Igor Frayman honed their game by practicing Team Sealed with Chris Manning in New York while Josh focused on the strategies of draft with his Jersey cronies.
 
@@ -70,7 +70,7 @@ Pikula 1, Donohoe 0
 
 Sol drew a raised eyebrow from Ravitz as they shuffled for the second game when he announced, "You can play."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm1_ravitz.jpg)*Josh Ravitz took Game 1, but then the suffering started.*
+![](https://i.ormos.uk/c2/3f/c23f3f71c7e03c5431f49f5e3f89c666eb9851aa8f32e50c88e2f6e8d29fccef.jpg)*Josh Ravitz took Game 1, but then the suffering started.*
 
 Josh's eyebrow -- and the rest of him -- went slack as he promptly shipped back his opening seven which featured [Genju of the Spires](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Spires), [Reverse the Sands](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverse+the+Sands), and five lands. Sol also went back for a fresh set but they both settled on six.
 

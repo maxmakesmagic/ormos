@@ -137,7 +137,7 @@ All these lessons led us back to the source material. How could we make differen
 
 That led us to a mechanic called champion, something we had done in *Lorwyn*.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistbind+Clique)](https://web.archive.org/web/20200406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique)
+[![](https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg)](https://web.archive.org/web/20200406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique)
 
 Champion had been designed as a flavorful type of evolution. Card A becomes Card B, but to avoid things playing out the same every game, Card B could change from any card of a certain creature type (Faeries in the [Mistbind Clique](https://web.archive.org/web/20200406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) example above). Mechanically, this was executed by exiling a creature when the creature with champion enters the battlefield. Then, to offset the card disadvantage of the mechanic (it acted a lot like an Aura), you got the original creature back if the creature with champion left the battlefield. This was a noble attempt, but the mechanic didn't really connect with the players. The gameplay was functional but not exciting, and it lacked a flavor that made any sense. Again, could we learn from our mistake? It turns out we could, and in a pretty exciting way.
 

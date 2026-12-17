@@ -44,7 +44,7 @@ archive_source:
   sha256: 7d48118c44386a386afa1ac3c1c25853e5cc3126a73cd045331194564f623aff
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/pp_mario%20pascoli.jpg)
+![](https://i.ormos.uk/40/c9/40c9faba5a9f70aa7e7c2831618d98eb66ab2c1216cfd1328f60d3b8a2013b40.jpg)
 
 *Mario Pascoli*
 
@@ -70,7 +70,7 @@ render_recovery: []
 
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/pp_tommi%20lindgren.jpg)
+![](https://i.ormos.uk/51/6f/516fd33ed2a1742d7b7622df475c5c8a5f132717e614d44e7d8f07d573af1cd2.jpg)
 
 *Tommi Lindgren*
 
@@ -96,7 +96,7 @@ render_recovery: []
 
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/pp_pierluigi%20aceto.jpg)
+![](https://i.ormos.uk/e2/64/e264566f82fa573c0b0cc6148d2db136f99d34c784961663a95899581eb770e3.jpg)
 
 *Pierluigi Aceto*
 
@@ -125,7 +125,7 @@ render_recovery: []
 
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/pp_anders%20melin.jpg)
+![](https://i.ormos.uk/a4/42/a44228ff128864bff6a10ccc1b1abfb1d43a74ff53f5aed3fc96b5fd2b86bb28.jpg)
 
 *Anders Melin*
 
@@ -153,7 +153,7 @@ render_recovery: []
 
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/pp_nicola%20landoni.jpg)
+![](https://i.ormos.uk/4f/70/4f70a7bb8160a8581b715d55e1380c66c66549dcb97c2b859c9d40c2beffb57f.jpg)
 
 *Nicola Landoni*
 
@@ -182,7 +182,7 @@ render_recovery: []
 
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/pp_shuhei%20nakamura.jpg)
+![](https://i.ormos.uk/c5/a5/c5a57855b4a8a09db270fc7cc437aa350da8e613ef67efa15d8449731079600a.jpg)
 
 *Shuhei Nakamura*
 
@@ -211,7 +211,7 @@ render_recovery: []
 
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/pp_guido%20citino.jpg)
+![](https://i.ormos.uk/a9/7a/a97a58bd11bc79d864b1771895c14f71d925690e6a9e33c2cf1d5eb04a527cc9.jpg)
 
 *Guido Citino*
 
@@ -240,7 +240,7 @@ render_recovery: []
 
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/pp_jorg%20unfried.jpg)
+![](https://i.ormos.uk/8b/09/8b09a590c0dd9dc2a4cbd417e79a182820a6eafa0f6203e71768437537c4db1f.jpg)
 
 *Jörg Unfried*
 

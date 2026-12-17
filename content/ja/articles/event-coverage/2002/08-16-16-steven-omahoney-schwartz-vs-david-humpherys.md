@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a736.jpg)
+![](https://i.ormos.uk/6a/35/6a3567aeb82ddc0881cc0a3805274aab23678b036870fb3b7ae094c947608a7b.jpg)
 
 　マジック界最高の頭脳と名高く、その異様なまでに丁寧なプレイスタイルで知られる David。対するは、最近でこそ目立った成績を上げていないが、Pro Tour 優勝を始めリミテッドスキルに定評のある Steven。
 
@@ -90,7 +90,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a740.jpg)*David Humpherys*　後攻の Steven がマリガン。  
+![](https://i.ormos.uk/be/f2/bef2b211452c9cee9a02ebbdc3ad43a8d45acd2b36b00afe3d15b72002cbb499.jpg)*David Humpherys*　後攻の Steven がマリガン。  
  　David が犬、Steven が熊から。犬が普通に二点のダメージを与えると、更に追加で犬と《敏捷なマングース/[Nimble Mongoose](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose)(OD)》が David の場に。一方、Steven は熊から不可思議を召喚する。
 
 　犬二体の攻撃が本体に通り、Steven 14。Steven は《灰毛の定め/[Grizzly Fate](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Fate)(JU)》とブロッカーを並べる。
@@ -121,7 +121,7 @@ render_recovery:
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a738.jpg)*Steven OMS*　一度マリガンした Steven 、二度目の手札を見て、思わず顔を歪める。勿論、実は手札が抜群という演技もありえるケース。しかし、とてもそうは思えないぐらいの歪みぐあいだ。おそらく、まじ。  
+![](https://i.ormos.uk/06/36/0636401382ab3ec7d7e07aff58f691964d096942c74e6261cd39c7514635b57c.jpg)*Steven OMS*　一度マリガンした Steven 、二度目の手札を見て、思わず顔を歪める。勿論、実は手札が抜群という演技もありえるケース。しかし、とてもそうは思えないぐらいの歪みぐあいだ。おそらく、まじ。  
  　  
  　David も一度マリガン。
 

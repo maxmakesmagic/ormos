@@ -183,7 +183,7 @@ render_recovery: []
 **Q:** "Why do some cards from *Judgment* have gravestone symbols (like [Canopy Claws](https://web.archive.org/web/20050201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Claws), for example)?"  
  --Nicola
 
-![The tombstone icon on Canopy Claws](http://archive.wizards.com/global/images/mtgcom_askwizards_0205_pic1_en.jpg)
+![The tombstone icon on Canopy Claws](https://i.ormos.uk/aa/25/aa252eb0c5d1a48c23610936a7b401ca6d9e019fb214db621d042d14f9b84123.jpg)
 
 **A:** From **Devin Low**, **Magic** R&D:
 

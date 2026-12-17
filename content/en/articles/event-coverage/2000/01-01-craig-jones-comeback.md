@@ -44,7 +44,7 @@ archive_source:
   sha256: 482e2822069034594ceac2b5022e9caac5f5a3dc322f734a4fc8a7fc0c42c4cc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/834.jpg)*Craig Jones*
+![](https://i.ormos.uk/d0/2a/d02a9668d00035bed79bb7e66b9602020fa6308fe0e4bed91b4a179862fb60bb.jpg)*Craig Jones*
 
 Most people, including the main person himself, were surprised when Craig Jones from Ludlow in England won 1998 Grand Prix Birmingham. Now, two years later, Craig is finally doing well on the Pro Tour. The 26-year-old Englishman had a rock-solid 6-0 record with one round left of the first day, heading into his very first Pro Tour day two. "Birmingham was a fluke," he admits. "I was good, but not THAT good."
 

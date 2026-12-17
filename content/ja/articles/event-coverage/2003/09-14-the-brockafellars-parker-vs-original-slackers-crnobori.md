@@ -56,7 +56,7 @@ render_recovery:
 やはりここはほとんど無敗だった Phoenix Foundation を破った The Brockafellars の方に勢いがあると言うべきだろう。  
  さすがに《機知の戦い/[Battle of Wits](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits)》をプレミアイベントで使い続けるトリオだけあって、結束は確かなわけであるし。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a776.jpg) もちろん純粋に地元アメリカ勢で構成されているチームということもあって、彼らに対する応援もかなりのものである。
+![](https://i.ormos.uk/88/54/8854f08f6007318639d8a49500777a6d10c1e521eb034f919f6894ea9fa5631f.jpg) もちろん純粋に地元アメリカ勢で構成されているチームということもあって、彼らに対する応援もかなりのものである。
 
 A 席ということで定番の緑対決、 Matt Linde が自パックで《沈黙の死霊/[Silent Specter](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Specter)》を引いたことで白黒に移行したため Parker が余り色を引き取っての青緑、 Crnobori は《クローサの大牙獣/[Krosan Tusker](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker)》《黒焦げ牙のクーガー/[Chartooth Cougar](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chartooth+Cougar)》 3 枚の《海辺のレインジャー/[Shoreline Ranger](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shoreline+Ranger)》を活かしての緑タッチ青赤。
 
@@ -114,7 +114,7 @@ Crnobori も何とか 5 枚目のランドを出して《岩石樹の発動者/[
 
 明らかな異臭が漂う中、 Parker は《針撃ちゴルナ/[Needleshot Gourna](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needleshot+Gourna)》で《霧衣のウミツバメ/[Mistform Seaswift](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Seaswift)》をただブロックするのみに決断。
 
-![Decree of Savagery](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree+of+Savagery)
+![Decree of Savagery](https://i.ormos.uk/25/fc/25fc957cb70d8727c2d09588557e53a6c9a06232317f1f99b332cc2ac4c9aac3.jpg)
 
 だが Crnobori が秘めたカードは・・・・よりにもよって《凶暴の命令/[Decree of Savagery](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Savagery)》だった！
 
@@ -134,7 +134,7 @@ Crnobori も何とか 5 枚目のランドを出して《岩石樹の発動者/[
 
 さて問題の 3 ゲーム目、初手に土地が 2 枚と幾分きな臭さを感じる初手ではあるが、さすがに 2 色揃っている以上マリガンはできない。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a777.jpg) こんな手札だ-《意志を曲げる者/[Willbender](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)》《残響の追跡者/[Echo Tracer](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echo+Tracer)》《樹を跳ねるロリアン/[Treespring Lorian](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian)》《剛力のブルヴァックス/[Titanic Bulvox](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Bulvox)》《促成の突然変異/[Accelerated Mutation](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accelerated+Mutation)》《島/[Island](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)》《森/[Forest](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)》。 　
+![](https://i.ormos.uk/bf/b0/bfb0fc7a96df078ffaef97d01f38f75e93f45e635498274bdbc563ce4dab6e3a.jpg) こんな手札だ-《意志を曲げる者/[Willbender](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)》《残響の追跡者/[Echo Tracer](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echo+Tracer)》《樹を跳ねるロリアン/[Treespring Lorian](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian)》《剛力のブルヴァックス/[Titanic Bulvox](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Bulvox)》《促成の突然変異/[Accelerated Mutation](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accelerated+Mutation)》《島/[Island](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)》《森/[Forest](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)》。 　
 
 しかし Crnobori が《ワイアウッドの野人/[Wirewood Savage](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage)》スタートだったにも関わらず 4 ターン目がノーアクションだったのとは対照的に、 Parker はとにかく土地を引き続ける。
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: 2c35395b493e0f426d286d21b2912fd9d9c69656b00a5618574422f096ca889e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/878.jpg)Half of the Top 8 from Pro Tour Tokyo was represented in a single feature draft when AlphaBetaUnlimited.com faced Dekiru-Kana?, home of Tokyo Finalist Tsuyoshi Fujita, GP Kyoto Top 8er Nakamura Hirobumi, and former Japanese National Champion Masayuki Higashino
+![](https://i.ormos.uk/0d/68/0d684c18c9d10321da4ebac77dfbcd57320b650dcb4c79953585982cdecab9ef.jpg)Half of the Top 8 from Pro Tour Tokyo was represented in a single feature draft when AlphaBetaUnlimited.com faced Dekiru-Kana?, home of Tokyo Finalist Tsuyoshi Fujita, GP Kyoto Top 8er Nakamura Hirobumi, and former Japanese National Champion Masayuki Higashino
 
 2B picked a [Pyre Zombie](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyre+Zombie), giving a [Benalish Trapper](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benalish+Trapper) to 3B and a [Nomadic Elf](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomadic+Elf) to Ryan Fuller. 3B's pack gave him a [Probe](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Probe) and Fuller a [Yavimaya Barbarian](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Barbarian) as Williams and Benafel both took black cards.
 

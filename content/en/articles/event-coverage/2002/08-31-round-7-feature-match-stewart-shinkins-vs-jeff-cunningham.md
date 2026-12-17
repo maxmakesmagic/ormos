@@ -44,7 +44,7 @@ archive_source:
   sha256: b1973e3a14fa536ebf3aaac548a373ed0d72df50dd067513d1d9e753d9adf81e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon02/954.jpg)
+![](https://i.ormos.uk/70/cc/70ccde476b340f4610f669d232121eeacb72c6d6deffd90f2a79c10c9045545c.jpg)
 
 Stewart is a talented Irish Pro Tour regular who managed to stay on the Gravy Train forever despite not really putting that much time and work in preparation. Jeff is another one of the Canadian players who've made their mark recently making top 8 at PT San Diego last year. He is here on a family holiday.
 
@@ -54,7 +54,7 @@ Currently at 5-1 they need one more win to get into day 2 with their byes guaran
 
 Stewart won the die roll and played first. His first hand wasn't up to the task and he mulliganed into a one land hand which he kept. Luckily, he managed to draw his second land right away and he started churning out little white beaters including, but not limited to, [Suntail Hawk](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk) and [Soulcatcher](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulcatcher). Jeff answered with a turn 2 Shade and decided he'd want to try and race, attacking for 5 on turn 3. He then added another Shade and Edicted.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon02/955.jpg)
+![](https://i.ormos.uk/85/19/8519fc234bb07f56c778fa71f0149c8371bc920c483ffda2f88be1fa71430ae1.jpg)
 
 At this point Stewart finally drew a red source to go with his [Reckless Charge](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge) and Charged up a Chaplain before sending his team. Jeff decided to trade his Shade for a Bodyguard and held back the second Shade to block a [Spurnmage Advocate](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spurnmage+Advocate). 
 
@@ -68,7 +68,7 @@ All he could muster afterwards was a Pianna while Jeff Tutored for and played [G
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon02/956.jpg)
+![](https://i.ormos.uk/55/96/5596fd3b06d9f727cbc32331527e78e20323c6bb00b660564ffab0b1d9a05ca2.jpg)
 
 Stewart got a multiple [Reckless Charge](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge) hand promising a very explosive start and a lot of trouble for Jeff as almost all his removal is sorcery based.
 

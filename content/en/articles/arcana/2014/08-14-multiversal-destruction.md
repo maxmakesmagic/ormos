@@ -79,7 +79,7 @@ Decree of Annihilation
 
 supercycle
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree%20of%20Annihilation)
+![](https://i.ormos.uk/11/06/1106ec5c8947821503634eb666814b474f37aab3ab88790c2f8a8e7de44cdab3.jpg)
 
 Why, yes it is a super cycle.
 
@@ -113,7 +113,7 @@ AF 5/19: Was sorcery.
  AF 8/17: New data gives this card a second chance (I guess it secretly has persist \*rimshot\*). Could cost 2HHH if we want to make it more attractive in light of white choose-2, although it already has visible upside.  
  Del 10/10: 4HH -> 2HHH.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fracturing%20Gust)
+![](https://i.ormos.uk/8c/99/8c99689cc4b13936e942f088de0c589e7fa4b6369b5400786dd32e9078fb3ab8.jpg)
 
 Persist was one of the mechanics in that set. Aaron Forsythe, ladies and gentlemen! Note that the cost was changed to differentiate it from [Austere Command](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Austere+Command). As a result, [Fracturing Gust](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fracturing+Gust) has become one of the premier ways to punish artifact-based decks like Affinity.
 

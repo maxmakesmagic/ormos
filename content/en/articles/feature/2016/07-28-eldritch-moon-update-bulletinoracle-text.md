@@ -111,7 +111,7 @@ Ninjutsu {1U} *({1U}, Return an unblocked attacker you control to hand: Put this
 
 **Konda, Lord of Eiganjo**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Konda%2C+Lord+of+Eiganjo)](https://web.archive.org/web/20160728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Konda%2C+Lord+of+Eiganjo)
+[![](https://i.ormos.uk/21/88/218820e8e6f17e54f1dea14c41d3ace0f0901bcb13f1e44458f51a3da446d872.jpg)](https://web.archive.org/web/20160728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Konda%2C+Lord+of+Eiganjo)
 
 We changed the order of keywords to match the standard, and we removed the vigilance reminder text while we were at it.
 
@@ -128,7 +128,7 @@ Vigilance, indestructible
 
 **Sword of Kaldra**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sword+of+Kaldra)](https://web.archive.org/web/20160728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Kaldra)
+[![](https://i.ormos.uk/3e/4e/3e4e6aef6cf9a054795e6d5f8c97b1ba7c9b9255a705da3e878a335f105f5685.jpg)](https://web.archive.org/web/20160728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Kaldra)
 
 [Sword of Kaldra](https://web.archive.org/web/20160728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Kaldra)'s kind of a strange sword. It has this cool ability that exiles creatures dealt combat damage by the equipped creature, but it also makes the equipped creature enormous. This means the creature being dealt damage is less likely to survive combat. And if it doesn't survive combat, the triggered ability that tries to exile can't find it. This is really confusing. In fact, when *Mirrodin* block drafts returned to *Magic Online*, [Sword of Kaldra](https://web.archive.org/web/20160728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Kaldra) produced a lot of bug reports, even though it wasn't bugged at all. To help this poor card be better understood, we've added some helpful reminder text to the triggered ability.
 
@@ -160,7 +160,7 @@ This change affects [Corrupt](https://web.archive.org/web/20160728000000/https:/
 
 **Simic Guildmage**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Guildmage)](https://web.archive.org/web/20160728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Guildmage)
+[![](https://i.ormos.uk/4c/1d/4c1d4044cd047c5e5b1c009a0b4e9a4f47204950f206c1feebc4e905d4f4e8c8.jpg)](https://web.archive.org/web/20160728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Guildmage)
 
 When describing an Aura (or Equipment) that's attached to something, the standard template is—unsurprisingly—"attached."
 

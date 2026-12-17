@@ -269,7 +269,7 @@ render_recovery:
   - Upheaval
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpmil02/929.jpg)
+![](https://i.ormos.uk/25/92/2592826caf7702ebe848bc03bf91b3e49db2d248ba045e37821792e0ec1a9d05.jpg)
 
 Long time pro player from Canada Gab Tsang showed up at GP Milwaukee with an exciting new deck called Zombies Online! On the surface it appears to be a typical BUG deck, but after further inspection you notice that it doesn't run cards typical of that deck such as Pernicious Deed and Spiritmonger. Instead, Zombies Online takes massive advantage of the madness mechanic from *Torment*. I sat down to discuss his deck build with him between rounds nine and ten.
 

@@ -80,7 +80,7 @@ render_recovery:
   - Form of the Dragon
   occurrences: 34
 ---
-![](http://www.wizards.com/sideboard/images/gpams03/a900.jpg)
+![](https://i.ormos.uk/cb/24/cb24123323d26cf1499b524efdd9ac88d0eac682b3e623e9b3b5fb2a79c6b0e9.jpg)
 
 With only one more round to go Object of Affection (Walamies, Thoren, Jonsson) need one more win to make the semi-finals. Standing in their way is the relatively unknown Danish team of Cleeman's Fan Club (Lasse Nørgaard, Martin Dang, Jens Balsby.) A win probably wouldn't help them make top 4 but it would mean money, Pro Points and a slot in PT Boston.
 
@@ -112,7 +112,7 @@ Nørgaard 1-1 Walamies
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpams03/a901.jpg)
+![](https://i.ormos.uk/c8/e9/c8e98b68cbc36570f61268a3bb56e7553cf3b219ef710928a538fb627985a792.jpg)
 
 Nørgaard surprised in Game 3 by Plainscycling a Noble Templar to get a plains from his deck. He didn't have a beast to amplify his Canopy Crawler though and just concentrated on the beats as a Screeching Buzzard hit the table.
 

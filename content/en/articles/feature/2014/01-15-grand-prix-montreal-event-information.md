@@ -96,7 +96,7 @@ There will be no Saturday registration for this event.
 Many Grand Prix offer additional services to participants, such as Sleep-In Specials and VIP packages. Sleep-In Specials allow players with byes to skip the player meeting on Saturday and arrive shortly before their first round begins. VIP packages provide various perks such as complimentary bottled water, special seating, and exclusive artist signings. Details of these services vary from event to event; please check the organizer's site for specifics.
 
   
-![](http://wizards.com//mtg/images/daily/events/promo/batterskull.jpg)
+![](https://i.ormos.uk/fc/56/fc56e675557ef92063e8a461daf557e6f3a3d37fbcfde13eb0f38c6849cd8ccb.jpg)
 
 [Gamekeeperonline.com](http://www.gamekeeperonline.com/) and Spellkeeper Events are proud to present Grand Prix Montréal. 
 
@@ -106,7 +106,7 @@ Our extensive special event schedule shall fit every kind of **Magic** enthusias
 
 Grand Prix Montréal VIP players, Last Chance Grand Prix Trial players, and select Side Event winners will receive a limited-edition playmat featuring the art of Eric Deschamps, who will be on site to sign and customize your playmat! Supplies are limited, and only 150 VIP packages will be sold. Please visit [www.gamekeeper.ca/gpmontreal](http://www.gamekeeper.ca/gpmontreal) for more details. 
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/ggslive.png%20"></td><td></td><td> Follow live streaming video coverage of Grand Prix Montréal with Marshall Sutcliffe, Hall of Famer Randy Buehler, Brian David-Marshall, Rashad Miller, and Rich Castle at <a href="https://web.archive.org/web/20140115000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a>, <a href="http://www.ggslive.com/">ggslive.com</a>, and <a href="http://www.twitch.tv/magic">Twitch.tv</a>. The live video stream will start at approximately 1 p.m. local time / 6 p.m. GMT Saturday. </td><td><a href="http://www.twitch.tv/magic"><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></a></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/ggslive.png%20"></td><td></td><td> Follow live streaming video coverage of Grand Prix Montréal with Marshall Sutcliffe, Hall of Famer Randy Buehler, Brian David-Marshall, Rashad Miller, and Rich Castle at <a href="https://web.archive.org/web/20140115000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a>, <a href="http://www.ggslive.com/">ggslive.com</a>, and <a href="http://www.twitch.tv/magic">Twitch.tv</a>. The live video stream will start at approximately 1 p.m. local time / 6 p.m. GMT Saturday. </td><td><a href="http://www.twitch.tv/magic"><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></a></td></tr></tbody></table>
 
   
 
@@ -116,7 +116,7 @@ Grand Prix Montréal VIP players, Last Chance Grand Prix Trial players, and sele
 
 * * *
 
-![](http://wizards.com//mtg/images/daily/events/gpmon14/playmat_mon14.jpg)
+![](https://i.ormos.uk/f1/0c/f10cdd5c6bc66b27c0a359a317a1ae7ec5a3a1018097a9ce7bb14845365d0b4d.jpg)
 
  *Register as a VIP for Grand Prix Montréal and receive this event-exclusive playmat featuring the art from [Kiora's Follower](https://web.archive.org/web/20140115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%27s+Follower). Participants in Last-Chance Trials on site will receive playmats on a first-come, first-served bases (while supplies last). Note: Playmat art is final; design is not final.* 
 
@@ -206,7 +206,7 @@ Other Grand Prix Montréal Trials will be run at WPN locations in the weeks lead
 
 Find a Trial Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Byes earned through Planeswalker Points are calculated using the Planeswalker Point totals from all reported events as of the Wednesday immediately before the Grand Prix. (For Grand Prix Montréal, the cutoff date will be March 12th.) Points earned in tournaments held at the Grand Prix event site do not count toward earned byes at that Grand Prix. Byes will be given to players in the Grand Prix based on the following criteria: 
 

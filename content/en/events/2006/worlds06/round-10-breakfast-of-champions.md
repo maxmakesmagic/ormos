@@ -83,7 +83,7 @@ render_recovery:
 ---
 This was a potential Hall of Fame showdown. Of course, Katsuhiro Mori doesn't become Hall of Fame eligible until 2010. Mori was a teenager when he started playing and is barely a year younger than his opponent this round, Raphael Levy. Since players need to have been on the Pro Tour ten years to be Hall of Fame eligible, it should give you an idea of how young Levy was when he started his Pro Tour career a decade ago in this very city. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/R10_Levy_Mori.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Raphael Levy is a Hall of Famer as of yesterday, and Katsuhiro Mori is a contender for the class of 2010.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/18/37/1837044d300085c9ae19918e1153f73090867f9ff337cfb136bcf6edf1d77181.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Raphael Levy is a Hall of Famer as of yesterday, and Katsuhiro Mori is a contender for the class of 2010.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Levy was gunning to be the first Hall of Famer to post a Top 8 finish. You might think that he would also be looking for the first money finish by a HoF ringwearer, but Tommi Hovi got that honor in Kobe. Levy was looking over his shoulder at both Gary Wise and Olle Råde, who were sporting similar records. First he had to get through the reigning World Champion.
 
@@ -91,7 +91,7 @@ Mori had been in the midst of a fairly sedate year after winning Grand Prix Niig
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/R10_Levy.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Levy keeps smiling.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/75/d3/75d3b7518b23b3f7434fa20416906ba71781d49bb2822710a157b7e382ca47e8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Levy keeps smiling.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Mori gleefully played Lord of Atlantis to lead off the game and followed it up with Spiketail Drakeling. Levy mustered Pendelhaven Elder on the in-between turn but was not happy about it. He offered up Thallid Germinator in the hopes of getting it countered but Mori hung onto the flier and added Mana Skimmer for good measure. 
 
@@ -109,7 +109,7 @@ Raph smiled knowingly, "I know your question…that morph is blue right?"
 
 Raph attacked only with his 1/1 and then drew a card by Thinking Twice. He also ramped up his mana with Prismatic Lens. Another morph came out for Mori while Levy had a full-price Durkwood Baloth, which was promptly bounced with Snapback to clear the way for an attack for 4. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/worlds06/Banner7.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The many faces of Katsuhiro Mori.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/18/2b/182bcb313694a9297411d2e980b97fe6be4971033f1211938212dc6c4d3c346d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The many faces of Katsuhiro Mori.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Mori unmorphed Fathom Seer into Sage of Epityr and another suspended Errant Ephemeron. Levy replayed his fattie, but it could only crane its neck to watch the dogfight above. When Mori sent in his Errant Ephemeron, Levy activated his Ranger only to see Tendrils of Corruption aimed at the Faerie. It did get to attack on the following turn though.
 

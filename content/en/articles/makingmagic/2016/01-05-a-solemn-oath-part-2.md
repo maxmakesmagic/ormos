@@ -159,7 +159,7 @@ The mechanic made it to development, but it was there that it was decided the me
 
 The team came up with a number of different options, but the one the development team liked most was cohort. Cohort is an ability word on creatures that requires tapping that creature and another Ally. The mechanic was based on designs from *Onslaught* that required tapping a certain number of a particular creature type.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Catapult+Squad)](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Squad)
+[![](https://i.ormos.uk/ac/56/ac56f264a892df7f231dd1577263eb7527c48388f4a42423e2d8536e2f2c4f94.jpg)](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Squad)
 
 The idea behind the mechanic was that it represented the Allies working together, and it had a bit more of a combo feeling that encouraged building up rather than all-out aggro. Also, as each effect could be different, it allowed for the mechanic to support various strategies.
 

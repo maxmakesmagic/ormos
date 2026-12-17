@@ -44,7 +44,7 @@ archive_source:
   sha256: 063c3bc9f4933ff540a7f23265a19d7925cf91b52f97ac5a1ca7af18c512a81f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a984.jpg)*Team Butchers*Team Butcher boasts some of Singapore's best players, but the three admit that their collaboration was impromptu. Simply put, former national Champ Sam Lau, and GP Top 8 regulars Royce Chai and Yujian Zhou were the only three interested in making the trip. They had just one bye, so are crossing their fingers. They square off against Fruits (Katsutaka Sugimori, Yuuki Yamazaki, Hidetaki Miyazaki), an aspiring group of rookies who were still flush of their first-round match win.
+![](https://i.ormos.uk/04/28/04283c232c4cfaa084905f607e122af195c2e09e468e83aa1e3d5937bd33f947.jpg)*Team Butchers*Team Butcher boasts some of Singapore's best players, but the three admit that their collaboration was impromptu. Simply put, former national Champ Sam Lau, and GP Top 8 regulars Royce Chai and Yujian Zhou were the only three interested in making the trip. They had just one bye, so are crossing their fingers. They square off against Fruits (Katsutaka Sugimori, Yuuki Yamazaki, Hidetaki Miyazaki), an aspiring group of rookies who were still flush of their first-round match win.
 
 Chai started off strong against Sugimori, with a curve of bears to the fourth turn. His fun was put to an end when Sugimori dropped Resiliant Wanderer, then sat back on Second Thoughts mana. They stared at each other, neither willing to make a move.
 
@@ -60,7 +60,7 @@ The Fruits were not all so happy. Sugimori had never managed to steady his defen
 
 Lau continued to ride his momentum against Yamazaki. With Auramancer and Scrivener bringing back Stupefying Touch and Second Thoughts, he tore through his deck while tearing up Yamazaki's board. Deep Analysis helped, too. Team Butcher was ahead 2-1 in games.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a983.jpg)*Fruits*Zhou started the quick beats in his second game. Barbarian Outcast and Crypt Creeper hit while Miyazaki made twin Mesmeric Fiends to steal Butcher and Sickening Dreams. Zhou looked unstoppable. First Petravark on Miyazaki's lone island, then Soul Scourge to bring him to five. But then Miyazaki topdecked the fourth land to play Faceless Butcher, stopping both the Scourge and the rest of Zhou's dorks.
+![](https://i.ormos.uk/f0/21/f021eff33da0e64b36abb97d98debb521610cd62b2ded7f2b7f84a93559d633e.jpg)*Fruits*Zhou started the quick beats in his second game. Barbarian Outcast and Crypt Creeper hit while Miyazaki made twin Mesmeric Fiends to steal Butcher and Sickening Dreams. Zhou looked unstoppable. First Petravark on Miyazaki's lone island, then Soul Scourge to bring him to five. But then Miyazaki topdecked the fourth land to play Faceless Butcher, stopping both the Scourge and the rest of Zhou's dorks.
 
 Next door, Lau was getting beaten within an inch of his life. Wild Mongrel, Skywing Aven and Possessed Centaur played his head like the bongos, with Muscle Burst making sure nothing funny happened. Thrilled at his quick win, Yamazaki tried to stay focused for the deciding game.
 

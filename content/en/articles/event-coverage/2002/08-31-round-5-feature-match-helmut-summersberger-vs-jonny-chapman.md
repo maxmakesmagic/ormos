@@ -58,7 +58,7 @@ Helmut sided out [Catalyst Stone](https://web.archive.org/web/20020831000000/htt
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon02/967.jpg)
+![](https://i.ormos.uk/1a/c8/1ac80b35b09c6b9296f605eb0cab17f61f6a0cf9b536e69e0333fa1353fbe129.jpg)
 
 Summersberger went first and again there were no mulligans. The first plays were a [Catalyst Stone](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catalyst+Stone) from the Austrian and a [Nantuko Shade](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade) for the Englishman. Helmut cast [Quiet Speculation](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation), but he didn't have [Grizzly Fate](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Fate) instead getting two [Roar of the Wurm](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm) and a [Deep Analysis](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis). Jonny cast his [Crypt Creeper](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Creeper) again and had a [Slithery Stalker](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slithery+Stalker) for Summersberger's [Roar of the Wurm](https://web.archive.org/web/20020831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm).
 

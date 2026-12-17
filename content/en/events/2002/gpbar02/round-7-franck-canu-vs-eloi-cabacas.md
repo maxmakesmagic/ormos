@@ -110,7 +110,7 @@ Cabacas 1 – 1 Canu
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpbar02/a950.jpg)
+![](https://i.ormos.uk/34/e0/34e07dca364e2c1cd5b6cf22bc4941f4a492da88ed47c04e11cdf34aa57d146a.jpg)
 
 After some land drops Canu played his Mesmerian fiend taking once again a Faceless Butcher. He then played his Chatter of the Squirrel twice to start serving the Spanish. Cabacas played an Aven Windreader, which got three damage from Fiery Temper. With eleven minutes on the clock Canu was playing as fast as he could.
 

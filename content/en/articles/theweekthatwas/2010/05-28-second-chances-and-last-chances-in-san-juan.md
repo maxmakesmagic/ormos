@@ -92,7 +92,7 @@ render_recovery:
 ---
 By the time most of you are reading this on Friday morning, the second leg of the 2010 **Magic** Pro Tour season will be underway in San Juan, Puerto Rico. Hot on the heels of the nearly 2000 player Grand Prix–Washington DC, many players have made the short trip to the island and have been preparing for the event in between bites of mofongo—a local comfort food—and weaving in and out of the picturesque streets of Old San Juan. Following a tradition that goes back to the first Pro Tour in Hawaii, several different groups of players have been here the entire week and eschewed hotel accommodations to rent a beach house for the week. Or in the case of Patrick Chapin, Brian Kibler, Ben Rubin, Paul Rietzl, Matt Sperling, and Ben "TBS" Seck, a townhouse in Old San Juan which they converted into a **Magic** brewery in order to distill the *Zendikar* Block Constructed format down to a 75-card elixir that will possess the same lower-case-M-magical properties as Patrick's blue-white deck that has been so dominating in the wake of San Diego or—better yet—Ben Rubin's Zoo brew that earned Brian Kibler the Pro Tour Austin trophy last season. 
 
-[![](http://wizards.com//mtg/images/daily/twtw/twtw92_cta.jpg)](https://web.archive.org/web/20100528000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/sanjuan10)  
+[![](https://i.ormos.uk/b9/90/b990eecfa931e2093772c6f7d897774cd0064a30530bb74505110a5fb8eac509.jpg)](https://web.archive.org/web/20100528000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/sanjuan10)  
 
 Ben Seck—affectionately known as TBS (which stands for The Ben Seck) to most—was right in the middle of that distillation process as he prepared for his first individual Pro Tour since 2005. The Australian expatriate, who has been playing the game since 1994 when Legends was released, first qualified for the Pro Tour all the way back at the second Pro Tour in Rye, New York. 
 
@@ -100,7 +100,7 @@ Ben Seck—affectionately known as TBS (which stands for The Ben Seck) to most�
 
 "It was *Mirage* Sealed," Ben recalled of that long-ago PTQ that started his Pro career. "In the draft Top 8 I won with the black-red flanking deck with [Fallen Askari](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Askari) and [Suq'Ata Lancers](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suq%27Ata+Lancers). I actually 0-6'd my first Pro Tour. My first two rounds were against David Bachmann and Arto Hiltunen." 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw92_ben1.jpg)
+![](https://i.ormos.uk/2a/77/2a770ceef80c17113702856ff58f971e1facf3e536aa7d4f718704255f5fa9a7.jpg)
 
 By Ben's estimation he has qualified for the Pro Tour roughly two dozen times and played in about three-quarters of those events. His best finish came during the 2003 Pro Tour season when he made the Top 8 of Pro Tour Yokohama in a stacked Sunday field that included Hall of Famer Jon Finkel, the vastly underrated Mattias Jorstedt, future Hall of Famer Masashi Oiso, the recently resurgent Tsuyoshi Ikeda, Limited superstar Rich Hoaen, the always entertaining Jose Barbero, and Benjamin Caumes. (We know that Ben and Ikeda will be here this weekend but at least two other members of that Top 8 will be playing this as well and one of them will be especially exciting to those of you following along at home.) 
 
@@ -108,7 +108,7 @@ By Ben's estimation he has qualified for the Pro Tour roughly two dozen times an
 
 The cost of pursuing the Pro Tour has always come with an additional tax for Australian players in terms of travel expenses and Ben was no exception but, ironically, it was a move to the States for a job with a game company that demanded his full attention. While he kept a toe in the game—or 20 toes, since he did play in the Two-Headed Giant Pro Tour—Ben stepped away from chasing the Pro Tour in 2005. When the Pro Tour came back to San Diego earlier this season Ben decided to play in some Public Events and had his eye on the Sunday Draft Challenge or perhaps one of the **Magic Online** events but found himself playing in a 200+ person Extended PTQ with a version of Gerry Thompson's Thopter Depths deck that was so dominating throughout that qualifier season. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw92_ben2.jpg)
+![](https://i.ormos.uk/33/33/3333b937dce0189a443c15da294c25a1c31a39ab6acb0dbbd9d2b08832930eda.jpg)
 
 "When I started playing in PTQs in Australia you would get 30 or 40 people basically, and now you can easily have 200 person PTQs any Saturday in California," said Ben when asked how PTQs have changed in the 15 years since his first qualifier. "I would say that 70% or 80% of the field have good decks and people's basic knowledge today of how to play Limited is much higher. Between the size and the skill of the field you can basically afford to take one loss (in order to make Top 8). I remember playing in PTQs where X-2 would make Top 8 and that is just not the case anymore. People's knowledge of how to play the tournament has changed as well. There was a time where people may have known how to play their deck but did not know how to approach a tournament. Players today have been to the Pro Tour or a Grand Prix and know how to be in the zone." 
 
@@ -119,7 +119,7 @@ The cost of pursuing the Pro Tour has always come with an additional tax for Aus
 With almost a half a decade between this weekend and his last individual Pro Tour experience, Ben explained that he would be sitting down for Round 1 a different man than he was in 2005.  
  "The difference between me now and me a few years ago is that my temperament has improved," he said. "I am not really fazed by playing on the Pro Tour. My career is going really well so there is not as much pressure for the Pro Tour to be (a financial) cornerstone of my life, which means it is a much more relaxing experience. I can come back to the Pro Tour with a much surer head on my shoulders than I had previously. At the same time I am approaching the event a lot more methodically since time is at much more of a premium." 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw92_ben3.jpg)  
+![](https://i.ormos.uk/2d/36/2d3663003122cacac8ce3d8553e36dc4260fc8fac6ea04c79fc4d58c6689ac53.jpg)  
 
 Part of making the most of his time involves working with a group of players that have been near the top of the standings at seemingly every event they attend for the past two seasons. Brian Kibler and Paul Rietzl made the Top 8 of the last Block Constructed Pro Tour with a rogue Esper deck created by Ben Rubin. Patrick Chapin put blue-white control back on the map with his performance in San Diego. Kibler, of course won pro Tour Austin last season while Sperling posted a solid Top 64 finish at that event. 
 
@@ -129,7 +129,7 @@ Part of making the most of his time involves working with a group of players tha
 
 As of this writing, the team was still not settled on one deck with two or three different options on the table. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw92_3Cards1.jpg)  
+![](https://i.ormos.uk/20/c9/20c96bf3877da2721929003e3f6a4997b42f85dcbc11c8493c3559125a8697f5.jpg)  
 
 "The format comes down to a few power cards—[Jace, the Mind Sculptor](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) being one of them and [Gideon Jura](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) being the other—these are cards that no one is going to be surprised by their prevalence in the format," said Ben, with little fear of giving away any big secrets. "You have to be either well placed against those specific cards or ... " 
 
@@ -139,7 +139,7 @@ While there were some obvious cards that fell into the "if you can't beat them j
 
 DC to LCQ
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw92_billy1.jpg)
+![](https://i.ormos.uk/37/1b/371bdb794091adb34ad321fe653f08dab284347c19283bd25d687593ed22c131.jpg)
 
 Ben Seck qualified for this Pro Tour at the public events during PT San Diego. PTLA finalist Billy Moreno was hoping to qualify for this event at the public event that preceded the main event Thursday. I am always surprised when I meet players who do not know that you can attend a Pro Tour without being qualified for the event. There is so much stuff to do even if you don't earn a berth at the Last Chance Qualifier—I have even heard stories about players who had to make a conscious decision between winning an LCQ slot and taking full advantage of the public event schedule. Just last weekend Billy went and earned three byes for Grand Prix DC the night before that event and hopes he can replicate that success in the LCQ. 
 
@@ -229,7 +229,7 @@ Billy started out by going 8-1 in the nearly 2000 person tournament on Day One. 
 
 While Billy has to navigate Standard in order for the work to be relevant to him the compulsive deck designer has been hammering away at the Block Constructed format.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw92_billy2.jpg)
+![](https://i.ormos.uk/d3/0b/d30b4b71a28b1af94bd4d28905d5dc7682b89be0aee4a662f7f4c3742ef9cfa3.jpg)
 
 "There's not really any work to be done in Standard right now, nothing that's worth spending time on before the LCQ at least. And I can't help it; I have to be brewing and testing. Hopefully, I can help someone else out even if I don't end up qualifying (knock on wood). But even though I'll be busy playing Standard all day tomorrow, I'm pretty sure someone will help me out with a deck if I get to that point and still need one," he said. "My initial impression is that there are four main decks: White-Blue Control, Eldrazi Ramp, Red Deck Wins/Boros, and Blue-Red-Green along the lines of what Brad Nelson won the **Magic Online** Champion Series tournament with. [Valakut](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut), Vampires, Allies, and White Weenie will be minor players. Nothing got nearly as many new toys as the green big mana decks, and right now it seems like the ultra-aggressive lists are the only thing keeping them somewhat honest. My sense of how those four main decks interact is in a state of constant flux right now as I try to tweak various lists and attack the different pressure points." 
 
@@ -239,7 +239,7 @@ When he was not playing **Magic** this week, Billy has been enjoying the tropica
 
 Hall of Fame Deck Analysis
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw92_frank.jpg)
+![](https://i.ormos.uk/5e/bf/5ebff50fdc2d0eca9df98ed73242fb747aeab560f1f645bb6b6c305087fcaeb5.jpg)
 
 One player who did not need to worry about qualifying for this tournament was recently inducted Hall of Famer Frank Karsten. Frank was last seen at the World Championships celebrating the lifetime invitation that comes with the induction by playing a highlander deck in the Extended portion of Worlds. He skipped San Diego but is planning on playing this weekend. If Frank Karsten is playing, then you can count on him doing a detailed analysis of the format—just look at "The List" from Pro Tour Kobe or aggregated Faeries from Worlds two years ago. Frank has been crunching the data on Block Constructed from online events on **Magic Online** and elsewhere. Compiling that data, he has taken the following snapshot of the format:
 

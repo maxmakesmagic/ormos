@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Gary Wise*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPITT00/Images/SemiAntdrafts.jpg)
+![](https://i.ormos.uk/d1/39/d13927a2603e67e9d73abf1bc311b3a9419d56ab891693cb65bec43c852aa779.jpg)
 
 In a match pitting two of the star-studded teams at GP Pittsburgh against one another, GP St. Louis champions Antarctica (Steve O'Mahoney-Schwartz, Jon Finkel, Dan O'Mahoney-Schwartz) faces off against Huey, Ben and Casey (Billy Jensen, Ben Rubin and Casey McCarrel) in a match to decide one half of the finals
 
@@ -56,6 +56,6 @@ His recent victory at US Nats not withstanding, Finkel didn't like his chances o
 
 Almost as lopsided is the Dan OMS/Ben Rubin match, with Dan O's Red blue deck, featuring Scoria Cat, Waterfront Bouncer, Flowstone Armor and a lot of burn looking ready to take out Rubin's Rebel deck. Rubin does have a strong engine, and if he gets it going he'll be able to bring Lawbringer and Thermal Glider into play, but DanO even has an answer to the Glider, Barbed Field, that does colorless damage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPITT00/Images/SemiHBC.jpg)
+![](https://i.ormos.uk/e1/33/e1332b597e304793613ee6d255341899c839cbb19c5bb5c387148a7c9b97d1f1.jpg)
 
 What this means, of course, is that if those two matches play out as expected, the match will come down to the SteveOMS/Casey McCarrel match. SteveO's deck, while using some sub-optimal cards, also has some power, with two Troubled Healers, Stinging Barrier and what may well be the best card in Prophecy: Alexi, Zephyr Mage. Casey meanwhile, while forced to use a number of mediocre cards like Despoil and Insubordination, has a very high number of large creatures including a Bog Elemental, which should be very good in this matchup. In the end, the winner of this match should be decided by the better draws and who plays better, and should decide which team wins the match.

@@ -56,7 +56,7 @@ A couple of turns later Rigby tapped out for a [Concentrate](https://web.archive
 
 Willis 1-0 Rigby
 
-![Magma Jet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
+![Magma Jet](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)
 
 Willis had to mulligan for a second time in the match. He kept his six but didn't have much action until he found a Worker on turn two. A [Welding Jar](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) saved it from [Magma Jet](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet), but Rigby still got to dig a little through his deck. Unfortunately that digging failed to find him a fourth land. Rigby allowed a Ravager to enter play and then went off to straighten out his mana problems with a [Thirst for Knowledge](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge). That found him a fourth land and then both a fifth land and blocker in the form of [Solemn Simulacrum](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum).
 

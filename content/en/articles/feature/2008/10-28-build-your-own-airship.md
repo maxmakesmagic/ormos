@@ -63,7 +63,7 @@ render_recovery: []
 ---
 If we had to pick one question that we're asked more than any other, it would be "How can I build my own version of [Predator, Flagship](https://web.archive.org/web/20081028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%2C+Flagship) or [Skyship Weatherlight](https://web.archive.org/web/20081028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyship+Weatherlight)?"
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Predator, Flagship" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Predator%2C+Flagship"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Skyship Weatherlight" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Skyship+Weatherlight"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Predator, Flagship" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Predator%2C+Flagship"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Skyship Weatherlight" src="https://i.ormos.uk/9d/eb/9deba254980e7476380b9ff6363162828befc46eb93973b242e327ac9f459100.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Well, we have good news! For the first time (we think; please don't rummage through old copies of *Duelist* magazine to see if we're wrong), we're going to show you the Rath Cycle Style Guide's blueprints for the Predator and the Weatherlight!
 

@@ -78,7 +78,7 @@ render_recovery:
   - Myr Retriever
   occurrences: 52
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r7fm3_1.jpg) It was all evil genius action this round as the mad Frenchman Nicolas Labarre squared off against Dave Humpherys's goatee-wearing twin. It was affinity on both sides of the table, but the build specifics were different. Labarre was in high spirits, whistling a jaunty tune while he shuffled up. Humpherys remained stoic.
+![](https://i.ormos.uk/5a/4f/5a4f65e0b8a1dc38b46ada6950a669d06322f989839058abed3a0d99f578e441.jpg) It was all evil genius action this round as the mad Frenchman Nicolas Labarre squared off against Dave Humpherys's goatee-wearing twin. It was affinity on both sides of the table, but the build specifics were different. Labarre was in high spirits, whistling a jaunty tune while he shuffled up. Humpherys remained stoic.
 
 ### Game 1
 
@@ -112,7 +112,7 @@ The players had just twelve minutes for the decisive game. Humpherys opened with
 
 Labarre finally got to keep a second land on the table while Humpherys made a Skullclamp of his own. Labarre made another Disciple, and Humpherys another Clamp. Labarre finally brought the noise, summoning a Myr Enforcer. His joy was short-lived. Before he could Clamp a Blinkmoth Nexus for cards, Humpherys Shattered his Clamp, then Bolted his Enforcer.
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r7fm3_2.jpg)
+![](https://i.ormos.uk/34/fd/34fdc0e2ecb717315182211872c67a97096ad2897d37c2835a4c6204593597fb.jpg)
 
 Then Humpherys drew an Arcbound Worker and started to draw cards. The first order of business was to off the Disciple, which he did with a Pyrite Spellbomb. Then came an Arcbound Ravager. All Labarre had was a Worker and Ravager. He took three from a Clamped Ravager. Humpherys played another and then Clamped the first again to draw four. He played a Myr Retriever and passed it back. Labarre drew a spicy one: Disciple of the Vault. The last card in his hand was an artifact land. His two 1/1's charged. Humpherys could block both, but he would lose an artifact in the process. Labarre had seven in play. He was at eight. Humpherys looked at it from every angle, but the numbers didn't change.
 

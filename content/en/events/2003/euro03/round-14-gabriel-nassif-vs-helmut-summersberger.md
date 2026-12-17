@@ -89,7 +89,7 @@ render_recovery:
   - Dragon
   occurrences: 65
 ---
-![](http://www.wizards.com/sideboard/images/euro03/a876.jpg)
+![](https://i.ormos.uk/e2/b2/e2b2658709ffc55b2d44504d5ba18f584ec1130de6aaa985a81f9c99a463d477.jpg)
 
 This is the big round. Winner makes the Top 8, loser settles for the Top 16 and a bit of cash. The whole weekend boils down to the next two – or three – games for these two players.
 
@@ -121,7 +121,7 @@ Gabriel 1-0 Helmut.
 
 Helmut send his first hand back, and wasn't too happy about keeping the second one. Nassif was very tempted to keep his first hand as well. He only had one land but he had Circle of Protection: Red. He decided to mulligan and after peeking at the top of deck seemed quite pleased with his choice. His second hand wasn't bad either.
 
-![](http://www.wizards.com/sideboard/images/euro03/a878.jpg) Llanowar Elves entered the game and on the next turn gained an Elephant Guide. It attacked once alone and Summersberger played Call of the Herd to help them out. Meanwhile Nassif was playing lands, with the help of Eternal Dragon.
+![](https://i.ormos.uk/1b/24/1b24058c1212d13d999b080fe26fd64572479ae30623f6c6e789d5b8c77db3ea.jpg) Llanowar Elves entered the game and on the next turn gained an Elephant Guide. It attacked once alone and Summersberger played Call of the Herd to help them out. Meanwhile Nassif was playing lands, with the help of Eternal Dragon.
 
 He Disenchanted the Guide on the next combat phase, falling to twelve and used Chastise to send the Call token a little later. Summersberger flashbacked the Call to keep the pressure.
 
@@ -140,7 +140,7 @@ Helmut: "Perfect!"
 
 In came the turn one Elves, turn two Lavamancer. Nassif played Circle of Protection: Red after hesitating a bit. Four mana gave Helmut Phantom Centaur. Chastise took care of that on the next swing, leaving Gabriel at twenty-two.
 
-![](http://www.wizards.com/sideboard/images/euro03/a877.jpg)
+![](https://i.ormos.uk/f7/a0/f7a0fbe3956ebf7036c8d6ef786d3a571412249115e2eca672e7fb13a2221c64.jpg)
 
 Helmut played another Elves and attacked with it a couple of times. Nassif took his own sweet time and eventually fired Duress seeing only land and Violent Eruption. For once Duress was glad to meet Eruption: the COP: Red too care of it.
 

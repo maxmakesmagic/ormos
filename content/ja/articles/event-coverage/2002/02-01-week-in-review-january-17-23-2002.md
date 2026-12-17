@@ -179,7 +179,7 @@ render_recovery:
 ---
 ### グランプリ－リスボン
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/PTNOR01/662.jpg"><br><i>キミは、手札0枚までマリガンし、それでもグランプリで勝利する男をどうやって倒す？</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ef/54/ef54bf530d8da31e0d84d337391fa1379227077bfe8d608191c10a9aaca144d7.jpg"><br><i>キミは、手札0枚までマリガンし、それでもグランプリで勝利する男をどうやって倒す？</i></td></tr></tbody></table>
 
 Extended シーズン最後の、そして記念すべき 100 回目のグランプリに参加するために、670 人のプレイヤーがポルトガルのリスボンに集まった。  
  この記念すべきイベントを祝うために、初日 8 ラウンドのマッチを戦ってきた 100 テーブルを越えるすべてのプレイヤーたちにシャンパンが振舞われた。  

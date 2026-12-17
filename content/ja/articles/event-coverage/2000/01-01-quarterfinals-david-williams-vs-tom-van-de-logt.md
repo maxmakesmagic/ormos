@@ -99,7 +99,7 @@ Williams のネクストドローは Island。 Van de Logt は 1 体のトーク
 
 COAT OF ARMS!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/512.jpg)
+![](https://i.ormos.uk/60/c9/60c9482be1ac0862e66f194783df94e0be511b655522d0edceb32c86a07bbb9a.jpg)
 
 Williams は躍り上がって雄叫びをあげ、ギャラリーからも大歓声がわきおこった。  
  大逆転勝利。  

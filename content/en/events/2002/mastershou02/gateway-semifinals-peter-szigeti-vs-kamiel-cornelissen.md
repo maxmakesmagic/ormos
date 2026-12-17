@@ -86,7 +86,7 @@ render_recovery:
   - Pacifism
   occurrences: 54
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a969.jpg)
+![](https://i.ormos.uk/96/85/968506ceccba1a41c2525ad83d47672cbf2fd14535b8133a9edacc7b83f4b113.jpg)
 
 The penultimate round of the Masters Gateway tournament pit Peter Szigeti against Kamiel Cornelissen, two players notorious for their distinctive playstyles. Kamiel is quiet and reserved, and his "cautious" play style inspired the institution of time limits at this year's invitational. PTR is anything but reserved, having drawn more attention for his antics than for his tournament results. Both players are certainly drawing notice for their play today, however, as the winner of this match stands only one round away from a Masters berth. 
 

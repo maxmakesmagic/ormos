@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *Por Alejo Zagalsky*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/LAC00/images/Barboza.jpg)
+![](https://i.ormos.uk/6d/72/6d7251e97f936307265e20ed0a4bf35a9b4626c7f35d2db2ac644db054c8d9f0.jpg)
 
 Paco Barboza eligió el Draw-Go, un mazo con 15 counters que son "alimentados"por las Thieving Magpie. El mazo no tiene Stroke of Genius, pero en su lugar utiliza 4 Accumulet Knowledge.
 

@@ -70,7 +70,7 @@ A theoretical card had been tossed around several design files near *Eventide*, 
 
 During *Eventide* development, one designer noted that *Eventide*'s 2W [Recumbent Bliss](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recumbent+Bliss) basically combined [Pacifism](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) and "The Fountain" into one card. Since each of those cards cost 1W, the designer asked, and [Recumbent Bliss](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recumbent+Bliss) was essentially the sum of those two cards, shouldn't [Recumbent Bliss](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recumbent+Bliss) cost 2WW? Why was it so cheap?
 
-![Pacifism + The Fountain = Recumbent Bliss](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl50_equation1.jpg "Pacifism + The Fountain = Recumbent Bliss")
+![Pacifism + The Fountain = Recumbent Bliss](https://i.ormos.uk/29/f5/29f5c7dc7c41f65878e0015ce451e24879440a6bd77a8a5349b4c60e6a7532db.jpg "Pacifism + The Fountain = Recumbent Bliss")
 
 1W + 1W = 2W?
 
@@ -84,7 +84,7 @@ The answer is that you can't just follow a math formula. Sometimes the new card 
 
 [**Rain of Salt**](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Rain+of+Salt+) 
 
-![Stone Rain + Stone Rain = Rain of Salt](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl50_equation2.jpg "Stone Rain + Stone Rain = Rain of Salt")
+![Stone Rain + Stone Rain = Rain of Salt](https://i.ormos.uk/c0/79/c0798253037de16fa94ff6f6f7b2711eb5e410e7c6ceb621a20254f07b54c910.jpg "Stone Rain + Stone Rain = Rain of Salt")
 
 2R + 2R = 4RR
 
@@ -98,7 +98,7 @@ And in fact, the best way to use [Rain of Salt](https://web.archive.org/web/2008
 
 **[Plague Spores](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Spores)** 
 
-![Stone Rain + Dark Banishing = Plague Spores](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl50_equation3.jpg "Stone Rain + Dark Banishing = Plague Spores")
+![Stone Rain + Dark Banishing = Plague Spores](https://i.ormos.uk/3d/da/3ddab4842edb9f3d84d31d22e5a1fdd476e3fa3a4643b618ae2649e14f5a0ecc.jpg "Stone Rain + Dark Banishing = Plague Spores")
 
 2R + 2B = 4BR
 
@@ -112,7 +112,7 @@ There is a lot of latitude in such questions for the designers and developers. B
 
 **[Mystic Snake](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake)** 
 
-![Grizzly Bears + Counterspell = Mystic Snake](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl50_equation4.jpg "Grizzly Bears + Counterspell = Mystic Snake")
+![Grizzly Bears + Counterspell = Mystic Snake](https://i.ormos.uk/9e/d2/9ed2f368b2100458cfe2a10f5b6b1ce5c014dd369a180f5c5552a03c981995ab.jpg "Grizzly Bears + Counterspell = Mystic Snake")
 
 1G + UU = 1GUU
 
@@ -124,7 +124,7 @@ After all, when *Time Spiral* brought back [Mystic Snake](https://web.archive.or
 
 If the way to get an accurate cost for [Mystic Snake](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) comes from adding the mana costs of [Grizzly Bears](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) and [Counterspell](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), then the way to get an accurate cost for [Mystic Snake](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) should be to add the mana costs of [Ashcoat Bear](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcoat+Bear) and [Cancel](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) too. But [Mystic Snake](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake)'s mana cost can't equal both of those sums, because those sums are different.
 
-![Ashcoat Bear + Cancel = Mystic Snake](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl50_equation5.jpg "Ashcoat Bear + Cancel = Mystic Snake")
+![Ashcoat Bear + Cancel = Mystic Snake](https://i.ormos.uk/18/42/1842875938ec0bfd09ed230987fbe2be34aafc85670ad34668607172f53bafcb.jpg "Ashcoat Bear + Cancel = Mystic Snake")
 
 1G + 1UU = 2GUU?
 
@@ -138,7 +138,7 @@ Even though 1UU is now the fair cost for "counter target spell," not UU, [Mystic
 
 [Prophetic Bolt](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) is exactly, *exactly* the combination of [Lightning Blast](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Blast) and [Impulse](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse). Let's see how the mana cost adds up
 
-![Lightning Blast + Impulse = Prophetic Bolt](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl50_equation6.jpg "Lightning Blast + Impulse = Prophetic Bolt")
+![Lightning Blast + Impulse = Prophetic Bolt](https://i.ormos.uk/19/8c/198c0b2edd4500030cd4fb5ac2b8e3b7637e4e454fb975c247da9732c72b5f9b.jpg "Lightning Blast + Impulse = Prophetic Bolt")
 
 3R + 1U = 4UR
 
@@ -152,7 +152,7 @@ What does a vanilla green 4/4 cost? In the *Legends* expansion, [Durkwood Boars]
 
 So how does [Indrik Stomphowler](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indrik+Stomphowler)'s cost compare to the A+B costing method?
 
-![Durkwood Boars + Naturalize = Indrik Stomphowler](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl50_equation7.jpg "Durkwood Boars + Naturalize = Indrik Stomphowler")
+![Durkwood Boars + Naturalize = Indrik Stomphowler](https://i.ormos.uk/b1/ba/b1bad2797e0253068d5d3d3b1b5ef5acc4f19aa5486ab19689545d28d0ac880f.jpg "Durkwood Boars + Naturalize = Indrik Stomphowler")
 
 31/2G + 1G = 41/2GG?
 
@@ -166,7 +166,7 @@ Nicolai Herzog used this *Mirrodin* uncommon to win two Pro Tour championships i
 
 [Barter in Blood](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood) received its name because it is literally the combination of two [Innocent Blood](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood)s on one card. So let's compare it to the "Always cost the combination at A+B" method:
 
-![Innocent Blood + Innocent Blood = Barter in Blood](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl50_equation8.jpg "Innocent Blood + Innocent Blood = Barter in Blood")
+![Innocent Blood + Innocent Blood = Barter in Blood](https://i.ormos.uk/bb/3f/bb3f0c94b59f7e955b320a8672e08944c0a2aed14f5456d0d1598f0c348b749d.jpg "Innocent Blood + Innocent Blood = Barter in Blood")
 
 B+B=BB?
 
@@ -176,7 +176,7 @@ B+B=BB?
 
 [Lightning Blast](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Blast) is just two [Shock](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s tacked together. If you assume all the damage has to go to the same target, then the deal 4 is actually significantly weaker than two consecutive [Shock](https://web.archive.org/web/20080815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s. Let's try the additive costing method for combination cards:
 
-![Shock + Shock = Lightning Blast](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl50_equation9.jpg "Shock + Shock = Lightning Blast")
+![Shock + Shock = Lightning Blast](https://i.ormos.uk/f8/5a/f85a5350673f19214140f17acda739c329164bc6d846c97a4068b78faca2a607.jpg "Shock + Shock = Lightning Blast")
 
 R+R=RR?
 

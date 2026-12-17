@@ -63,7 +63,7 @@ render_recovery: []
 ---
 **Pat Chapin vs. Dirk Baberowski**
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/R2FeatureBaberowski.JPG"><br>Dirk Baberowski</td>&#10;		</tr><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/R2FeatureBaberowskiChapin.JPG"><br>Pat Chapin and Dirk Baberowski</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/24/94/2494f15d0c4a68c987f15ea0000fd573b27cbf530d8e0b6f26ad0eee0580c249.jpg"><br>Dirk Baberowski</td>&#10;		</tr><tr><td><img alt="" src="https://i.ormos.uk/f9/a9/f9a905fbde620c46cfc3446e6bcc413d79849146e9527f826b298fdd7b240a00.jpg"><br>Pat Chapin and Dirk Baberowski</td>&#10;		</tr></tbody></table>
 
 Reigning Pro Tour Chicago champion and Rookie of the year Dirk Baberowski sat down for this match with a green-blue Oath of Druids deck in his hand. The Germans decided to drop out all the white mana from the traditional Oath deck because they wanted to use Thawing Glaciers and you just can't run enough basic land in a 3-color deck to take advantage of the thaw. Pat Chapin was playing a mono-black Necro deck with 12, count them, 12 "free" spells. In order to fully take advantage of the power of the skull, you need to be able to use as many cards per turn as possible once Necropotence is in play. With this in mind, Eric Taylor (who designed the deck) chose to include four copies each of Contagion, Unmask, \*and\* Spinning Darkness.
 

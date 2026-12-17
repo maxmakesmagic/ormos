@@ -44,7 +44,7 @@ archive_source:
   sha256: 6c82692743b7a13b37f81cd8d963b64eeb826f937cd180b47f6ba21369783a93
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a991.jpg)
+![](https://i.ormos.uk/56/f7/56f77b08a18ed337b3437883a21dff5cb0bd5634b00edf606095350a561bafa0.jpg)
 
 This match was sad. The Ferrett won 2-0. The end.
 
@@ -60,7 +60,7 @@ The Ferrett is known to the internet community as the editor of starcitygames.co
 
 Brad won . . .the die roll.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a993.jpg)
+![](https://i.ormos.uk/4d/ff/4dff728e9ba27591315cfbed6fc66f556ac4d648b4452faac96715eb7ad57d27.jpg)
 
 Brad kept his hand, a solid red-green draw of Lavamancer and Wild Mongrel. The Ferrett followed up the 1 he rolled on the d20 with mulliganing a one island hand. The next hand was a keeper and he answered Brad's turn two Mongrel with his own. Brad started it up by Reckless Charging his Lavamancer and swinging with both his creatures. The Ferrett discarded a Rootwalla to his Mongrel. Then he blocked the Lavamancer with the Rootwalla and had Ferret.Mongrel stepped in front of Brad's. Brad proceeded to (after blocking) Fiery Temper the Rootwalla by discarding it to his Mongrel. Next Ferrett discarded a land. Then Brad discarded a land. Then Ferrett discarded a land. Both Mongrels died vicious deaths to each other. This left only a Charged Lavamancer who was probably pretty frustrated that he didn't get to serve for four. 
 

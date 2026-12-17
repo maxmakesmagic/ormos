@@ -97,7 +97,7 @@ The two talked about where they were from and who they play with. Marsh pointed 
 
 **Game 1** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/usnat08/3p_cheon_usary.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paul Cheon and Marsh Usary vie for the honor of representing the United States at worlds.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6e/e0/6ee0abe0b37cede4ae854ea51720b91f261ef3d41dc52138993aa16d6303dda5.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paul Cheon and Marsh Usary vie for the honor of representing the United States at worlds.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Cheon won the die roll and kicked things off with a turn-one suspended Ancestral Vision, a strong play for his Faeries deck. Marsh had a Mogg Fanatic, a reminder that Mono-Red is traditionally a bad match-up for Faeries. Paul wasn't backing down, however, running a turn-two Bitterblossom onto the table while Marsh simply played a tapped Keldon Megaliths. A third-turn Flame Javelin from Marsh put the life totals at 20-11 in his favor, the Bitterblossom making up for the fact the Virginian didn't have much in the form of attackers.
 
@@ -125,7 +125,7 @@ As they entered the sixth minute of their pre-game, a judge leaned in to warn th
 
 On the play for the second, Marsh kicked things off with a curve of Mogg Fanatic and Blood Knight. The Knight met its end from a Terror, and his attacking stopped altogether when Paul made a Bottle Gnomes. Usary missed his third, then fourth land drops.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/3p_cheon.jpg">&#10;        </div>&#10;        <div>&#10;          <i>After you.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c1/bb/c1bb961943f8e2fd05963e2d7658137c60fe26e773f3b914d75c4cda4deeb2fc.jpg">&#10;        </div>&#10;        <div>&#10;          <i>After you.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Sitting pretty, Paul followed up his Gnomes with a Bitterblossom, leaving up enough mana to play Spellstutter Sprite or Rune Snag. Usary hit his third land, but passed without playing a creature, spending Cheon's end of turn on a Sulfur Elemental. Of course, it's the Faeries deck that's better known for playing flash creatures, and Paul did exactly that on his opponent's upkeep, playing a Mistbind Clique. The 4/4 hit play championing Bitterblossom (which had cranked out a single token), and Usary floated three red mana into his draw step.
 
@@ -161,7 +161,7 @@ Cheon 2, Usary 2
 
 **Game 5** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/3p_usary.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A-OK.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2c/e8/2ce810d5f4ff858dcae2197d4bbb430ff5cae6d9cf7c53006a165cbece4e888a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A-OK.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 "Good luck, sir," said Marsh Usary to his opponent as they settled in for the final game of the match.
 

@@ -185,7 +185,7 @@ render_recovery:
 
 その彼と戦うのは Evans 。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/t4_gb.jpg">&#10;      <i> Gatos Brilhantesの一員としてグランプリ大阪でベスト4に入賞した笹川 知秀（右）</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d2/fe/d2feeaa970dd1634953748e1bc08a7c226e0c213ff60358f3d9896dbcfff223a.jpg">&#10;      <i> Gatos Brilhantesの一員としてグランプリ大阪でベスト4に入賞した笹川 知秀（右）</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 カナダ出身のほぼ無名に近かった彼だが、 2004 年世界選手権にてベスト 8 に入り、人々の目に止まる様になる。一度大きな成績を残し、そのまま消えていくプレイヤーも少なくは無いが、現在 Evans がこの席についていると言う事は、その技に磨きをかけてきたと言う事であろう。
 

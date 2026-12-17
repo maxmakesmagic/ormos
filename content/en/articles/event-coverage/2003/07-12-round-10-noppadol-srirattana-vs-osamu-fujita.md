@@ -53,7 +53,7 @@ render_recovery:
 ---
 Noppadal came out of nowhere yesterday to storm to the top of the standings with an undefeated record with his [Mirari's Wake](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) deck. The young Thai player has only played Magic for about two years but his performance here belies his inexperience. His only other premier event experience has been the last two Thailand National Championships. He finished in the Top 8 two years ago but failed to deliver this year. He is making up for it with a vengeance—or should I say a [Wrath of God](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)? He lost his first round today but rebounded last round. 
 
-![Goblin Piledriver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Piledriver)
+![Goblin Piledriver](https://i.ormos.uk/3d/d7/3dd7daa8697cceef7ad8cd53314e19817cc1c8a7c447665ab0f4d423740c45ff.jpg)
 
 Osamu Fujita is not stranger to Nationals success. He recently finished in 2nd place at Japanese Nationals and the Panzer Hunter was looking to duplicate—or better--that performance this weekend. He was undefeated going into the previous round and was hoping to rebound from a resounding loss to his deck's designer Tsuyoshi Fujita.
 
@@ -69,7 +69,7 @@ Noppadol – 0 Fujita - 1
 
 The opening play was a Verge once again from the young player. Osamu had a Sledder—innocent enough, right? Once again the second play was also a Verge. Osamu attacked for one and played a scary [Goblin Piledriver](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver). He followed with a Warchief and prompted a [Moment's Peace](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace) from the young Thai player. 
 
-![Goblin Warchief](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Warchief)
+![Goblin Warchief](https://i.ormos.uk/32/d7/32d76413ac394f369a9f3fa40e6f5b81d5d1b4eb32469b04fa435b30d31c6e52.jpg)
 
 He took one from a [Brushland](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brushland) and cleared the board with [Wrath of God](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God). Osamu started rebuilding with another Piledriver. Noppadal took a turn to cast deep Analysis and he was rewarded with an attack for one. Another [Deep Analysis](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) seemed prudent in the absence of pressure and Noppadal was sitting on six cards when he passed the turn back to the Japanese Nationals finalist.
 

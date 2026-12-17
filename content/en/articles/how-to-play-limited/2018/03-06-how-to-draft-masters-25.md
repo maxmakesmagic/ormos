@@ -85,7 +85,7 @@ Compare that to *Masters 25* and things are a bit different. Yes, of course ther
 2.  [Noble Templar](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Templar)
 3.  [Whitemane Lion](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whitemane+Lion)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)
+[![](https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Templar)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Templar)
 
@@ -115,9 +115,9 @@ Not too much to be said here for uncommons. [Swords to Plowshares](https://web.a
 2.  [Man-o'-War](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
 3.  [Horseshoe Crab](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horseshoe+Crab)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sift)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sift)
+[![](https://i.ormos.uk/2a/c8/2ac810930665cf095ca143519de5ec5f206f85753a2044701081a26e048098d7.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sift)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Man-o%27-War)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
+[![](https://i.ormos.uk/5a/d4/5ad406ffcd9553cf9ecff507ef76366375e401a59cb5e21316c51a24159da4af.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horseshoe+Crab)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horseshoe+Crab)
 
@@ -131,9 +131,9 @@ A few classic blue cards here at common. [Sift](https://web.archive.org/web/2018
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murder+of+Crows)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder+of+Crows)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter)
+[![](https://i.ormos.uk/36/c9/36c92bca6d3cb3d2a8a42540a8538ba6eebc849741f9b62fb3b3ddb73a8ff3f8.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exclude)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude)
+[![](https://i.ormos.uk/ec/ab/ecabed9670bb29e13d032247496e68c3a361e722d8b7e8fa5f37e537d692111d.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude)
 
 The blue uncommons are similar in power to the common cards. [Murder of Crows](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder+of+Crows) is purely a win condition that loots you into more action. [Merfolk Looter](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) finds the other best cards in your deck while getting rid of your worst card in hand. And [Exclude](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude) is an efficient answer to any creature that *also* draws you a card. Think of [Exclude](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude) as an easier-to-cast [Cryptic Command](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) and you'll start taking that card a little higher in your Draft order.
 
@@ -147,7 +147,7 @@ The blue uncommons are similar in power to the common cards. [Murder of Crows](h
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murder)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twisted+Abomination)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination)
+[![](https://i.ormos.uk/09/b5/09b5ea807574b0914648faa740253d77623582f42ad93927edad7016dfa40879.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodhunter+Bat)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodhunter+Bat)
 
@@ -163,7 +163,7 @@ Black has access to both some very powerful creatures and some very powerful spe
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Craving)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Craving)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fallen+Angel)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Angel)
+[![](https://i.ormos.uk/d7/a0/d7a07d7878961a845ebeabfe1d98cbd4acfa65c9fba9604d38387875468335e4.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Angel)
 
 I thought we had finally departed from the world of Ixalan, but lo and behold, [Ravenous Chupacabra](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Chupacabra) makes its appearance once again. There aren't going to be many cards you take over this solid card in a draft, though the double-black casting cost might make you pause for a second. [Ancient Craving](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Craving) is no [Sift](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sift), but it is close enough in power level, and in a color where card draw generally comes at a price anyway, this is a good rate. [Fallen Angel](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Angel) as the third best uncommon isn't entirely impressive, but the creature is good enough and plays nicely enough with graveyard recursion that I think it warrants a spot.
 
@@ -177,7 +177,7 @@ I thought we had finally departed from the world of Ixalan, but lo and behold, [
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%27s+Outrage)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kindle)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindle)
+[![](https://i.ormos.uk/4d/e9/4de94c096d028dc7e0d9cd0c21fced2f10451b1f26d666ba191e52bbe8625245.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindle)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirk+Commando)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Commando)
 
@@ -189,11 +189,11 @@ We have a frequent theme here with the red commons and uncommons: burn. The firs
 2.  [Spikeshot Goblin](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin)
 3.  [Pyroclasm](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spikeshot+Goblin)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin)
+[![](https://i.ormos.uk/d2/7d/d27dd0087d067cf12fc45f12e567cf291203da0b40e571d00261ce6eeb290d83.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroclasm)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
+[![](https://i.ormos.uk/9b/cb/9bcb04b532d753aafc1d5b00f41a573928525a1d61815b1d85944a78452ac273.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
 
 There isn't really much to say about the red uncommons; they are just good. [Lightning Bolt](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) has always been a stellar *Magic* card, and that fact doesn't change in a Draft environment. [Spikeshot Goblin](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) was basically *the* premium card to get back in *Mirrodin* Draft, where it was originally printed, and though this time there aren't as many Equipment options or sustained pump effects to make it truly shine, it still deserves a high pick in Draft. As far as [Pyroclasm](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) is concerned, it's probably better as a sideboard card, but when you want to bring it in, it will often be one of the best cards in your deck.
 
@@ -219,9 +219,9 @@ If you didn't play during *Khans of Tarkir* block, then you won't know how power
 2.  [Rancor](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)
 3.  [Krosan Tusker](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Iwamori+of+the+Open+Fist)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iwamori+of+the+Open+Fist)
+[![](https://i.ormos.uk/eb/9c/eb9cbb63c5c737059aa07da4b762d80970c5565e7afd79e47d83e25339c0bd8d.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iwamori+of+the+Open+Fist)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)
+[![](https://i.ormos.uk/27/2f/272f8d2eb526299086c65cb312c5711a87298ccf5ac3a2af92bad1e573401445.jpg)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Tusker)](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker)
 

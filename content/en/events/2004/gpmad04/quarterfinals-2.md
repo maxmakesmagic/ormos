@@ -79,7 +79,7 @@ render_recovery:
   - Leonin Scimitar
   occurrences: 30
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/qf1_1.jpg) There are only two Spanish players in the Top 8 and one of them has to face Kai Budde in the Quarterfinals. Marrero drew that dubious honor. The crowd is leaning against the barriers to catch all possible glimpses on the action on this table. If Marrero loses no one will blame him, but if he wins... it will be almost like winning the Grand Prix for the crowd, and even if he didn't press on to win he would have at least stopped the Juggernaut right here and now.
+![](https://i.ormos.uk/49/cc/49cc0c80c42f6ab33c8b3c2f63974b615b74797e42d370371d4ef49928061bdd.jpg) There are only two Spanish players in the Top 8 and one of them has to face Kai Budde in the Quarterfinals. Marrero drew that dubious honor. The crowd is leaning against the barriers to catch all possible glimpses on the action on this table. If Marrero loses no one will blame him, but if he wins... it will be almost like winning the Grand Prix for the crowd, and even if he didn't press on to win he would have at least stopped the Juggernaut right here and now.
 
 ### Game 1
 
@@ -117,7 +117,7 @@ Jaime did his math and sent his creatures. The German hardly blinked before bloc
 
 On the next turn the Patrol grabbed Fireshrieker along with the Morningstar. Marrero took eight damage down to eleven. When Kai tried to attack on the following turn Jaime used Blinding Beam. The German played Loxodon Mystic to hold the fort for a while.
 
-![](https://www.wizards.com/sideboard/images/gpmad04/qf1_2.jpg)
+![](https://i.ormos.uk/a7/7c/a77cf1cb9f62160c33f79f99534a0728405581ca58d7b3a5e54e573cebe7277b.jpg)
 
 On the next turn the Mystic grabbed all the equipment along with a Leonin Scimitar and ate up Yotian Soldier to save Jaime Marrero.
 

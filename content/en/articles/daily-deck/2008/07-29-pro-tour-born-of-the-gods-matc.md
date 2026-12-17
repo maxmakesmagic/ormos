@@ -56,16 +56,16 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-### ![](http://wizards.com/Images/heading_event_videos.gif)
+### ![](https://i.ormos.uk/e5/d9/e5d9a1d686c099b993b82696d30e9357d8a7273066ddba28a6011d89e798510c.gif)
 
 **Pro Tour *Born of the Gods*  
  Match Coverage**
 
   
 
-### ![](http://wizards.com/Images/heading_pro_tour_webcasts.gif)
+### ![](https://i.ormos.uk/e3/d8/e3d8e8f791861b40c80e710a4e5f6bd3d3155c4ea4e253b114bb0d770cb31ba9.gif)
 
-![](http://wizards.com//mtg/images/daily/events/gp_wc_100.jpg)
+![](https://i.ormos.uk/15/8a/158a0d7ee570317b7183ebb568804505b66a832682ad0bf3d2dfbb4e621d911d.jpg)
 
 #### [Live Video Coverage](https://web.archive.org/web/20080729000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/webcast/home)
 
@@ -73,9 +73,9 @@ Tune in for live video coverage at Pro Tours and Grand Prix and see top players 
 
   
 
-### ![](http://wizards.com/Images/heading_deck_lists.gif)
+### ![](https://i.ormos.uk/d5/3f/d53f86bda7b0ce570a77d941fb36ce82b94c6cb62e418fd588acde00b8a0d0e3.gif)
 
-![](http://wizards.com//mtg/images/daily/events/ptq_100.jpg)
+![](https://i.ormos.uk/7b/a6/7ba61326c7ff79fee190547cc7fc6b0e37289ab11463b9acbba2931159c034b1.jpg)
 
 #### [Pro Tour *Journey into Nyx* Qualifier Season](https://web.archive.org/web/20080729000000/https://magic.wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/journeyintonyx14ptq/welcome)
 
@@ -83,9 +83,9 @@ Break out your Standard skills for the current qualifier season and win a trip t
 
   
 
-### ![](http://wizards.com/Images/heading_hall_of_fame.gif)
+### ![](https://i.ormos.uk/ad/0f/ad0fa444f5e24ff53e5301aef601d89116c14f3b48ce9421cf36b6dd6e7aecfe.gif)
 
-![](http://wizards.com//mtg/images/magazine/events/halloffame/hof_101.jpg)
+![](https://i.ormos.uk/95/e6/95e6a282579d6858a33f8de91fb897a268d24a1f084afeb333a2bbd9ce797596.jpg)
 
 #### [The Class of 2013](https://web.archive.org/web/20080729000000/https://magic.wizards.com/en/articles/archive/daily-deck/mtgevent/hof/welcome)
 
@@ -93,9 +93,9 @@ Congratulations to Luis Scott-Vargas, William Jensen, and Ben Stark, your Pro To
 
   
 
-### ![](http://wizards.com/Images/heading_podcasts.gif)
+### ![](https://i.ormos.uk/48/05/4805cba3fb894a96d0edff47a85d0bae240b2590b138a83d5770237680a9cc56.gif)
 
-![](http://wizards.com/Images/world_championships.gif)
+![](https://i.ormos.uk/08/bb/08bbf72b75e095cea64303febb97ffe892b5fe50b3523f791d8c97bfd34b8ce0.gif)
 
 #### [Play the Game, Hear the World](https://web.archive.org/web/20080729000000/http://archive.wizards.com/magic/Magazine/Archive.aspx?tag=podcastamp;description=Podcast)
 

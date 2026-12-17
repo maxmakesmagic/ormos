@@ -93,13 +93,13 @@ This brings us, as it often does, to planeswalkers.
 
 Planeswalkers and Plot
 
-![](http://wizards.com//mtg/images/daily/stf/stf30_pwCross1.jpg)  
+![](https://i.ormos.uk/da/d9/dad9521f071d78408eebaa04e712c1da30b089c6e39bd42c71fd25c7b80e20af.jpg)  
 
 Planeswalkers present interesting challenges for a storyteller. The whole point of a planeswalker is that he or she has the power to *leave*. This means important things for conflict and the story built around it. Planeswalkers create opportunities for conflict that mundane characters don't, but also create challenges that we must deal with. 
 
 **Problem #1: They travel.**
 
-![](http://wizards.com//mtg/images/daily/stf/stf30_garruk.jpg)  
+![](https://i.ormos.uk/5e/66/5e66283e01294c0b1be541a6b946392d5a4b023ff0001c028b1ff7e99fc709ac.jpg)  
 
 The very fact that planeswalkers can walk the planes—or more accurately, the fact that non-planeswalkers can't—means that it's hard to keep a planeswalker in a situation. We on the creative team spend a lot of time building detailed settings—and yet these slippery planeswalker characters aren't actually tied to any of them. It's hard for [Garruk Wildspeaker](https://web.archive.org/web/20090318000000/https://magic.wizards.com/magic/multiverse/planeswalkers.aspx?x=mtg/multiverse/planeswalkers/garruk) to feel forced into a problem with another person, since he can just leave the plane—and those problems are hard-pressed to follow him to the next world.
 
@@ -107,13 +107,13 @@ Certainly it's possible to weave a story in which a planeswalker never goes anyw
 
 **Solution: Strong Values**
 
-![](http://wizards.com//mtg/images/daily/stf/stf30_ajani.jpg)  
+![](https://i.ormos.uk/36/6f/366f5b54d773ac704fd64f7048e9ca66f2e4e776e2424a1c7ebdf060ca500a8e.jpg)  
 
 Planeswalkers have to travel. But they don't always have to *escape*. To keep planeswalkers embroiled in the affairs of worlds, give them reasons to care about them. [Ajani](https://web.archive.org/web/20090318000000/https://magic.wizards.com/magic/multiverse/planeswalkers.aspx?x=mtg/multiverse/planeswalkers/ajani) cares about his native Naya, and the mysteries surrounding the death of his brother Jazal, and the honor of his pride. Not all these motivations and values that link a planeswalker to a world have to be positive or heroic, however—[Nicol Bolas](https://web.archive.org/web/20090318000000/https://magic.wizards.com/magic/multiverse/planeswalkers.aspx?x=mtg/multiverse/planeswalkers/nicolbolas), for example, cares about consolidating his own power, and values the shards of Alara for their potential in aiding his grand schemes. When planeswalkers have people, places, and causes that they treasure, they will go out of their way to planeswalk *toward* conflict in order to defend those things. Want to show in a realistic way that a planeswalker feels motivated to stick around on, or return to, a given world? Attack something they care about—you'll see!
 
 **Problem #2: They can be secretive loners.**
 
-![](http://wizards.com//mtg/images/daily/stf/stf30_jace.jpg)  
+![](https://i.ormos.uk/3a/f7/3af7013f9c8fe6c72a65acb3caed318e43d281fa2fc22e0f3bd38daa524f8fe9.jpg)  
 
 The ability to planeswalk means being different. A planeswalker's talents are so unique that they tend to distance him or her from others. It's lonely at the top—planeswalkers have no peers to discuss their particular challenges with, no one who knows the personal weirdness of living a life across several worlds, nobody with a wide enough perspective to appreciate the interplanar ventures they undertake—and only the lucky ones find a mentor figure who can guide them through the process of the awakening of the spark, and the bewildering experience of their first planeswalk. All of this makes relationships hard for planeswalkers—they naturally have more in common with other planeswalkers than with planebound folk. And yet they're so rare, and the multiverse so vast, that they don't bump into each other all that often.
 
@@ -121,13 +121,13 @@ Many planeswalkers even hide their true natures from others, further serving to 
 
 **Solution: Strong Relationships**
 
-![](http://wizards.com//mtg/images/daily/stf/stf30_elspeth.jpg)  
+![](https://i.ormos.uk/26/02/260293e539109ef13ed305176fd96d812fe7308014d44e724d0b7117d155c727.jpg)  
 
 Everyone has the desire to blend in, to belong, even planeswalkers—*especially* planeswalkers, who often lack a permanent home or community. Everyone wants to feel like they are part of something, that they are welcomed in a family or community. This sets planeswalkers up for excellent *internal* conflict. Their nature tears them away from fitting in anywhere, but their heart naturally pulls them toward belonging. [Elspeth Tirel](https://web.archive.org/web/20090318000000/https://magic.wizards.com/magic/multiverse/planeswalkers.aspx?x=mtg/multiverse/planeswalkers/elspeth), for example, cares deeply about her adopted home of Bant, and the bonds she's forged with her fellow knights there. All she's ever wanted is to find a place where she can hide her gifts, settle down, and feel part of the community—and Bant has been that place for her. (We'll see soon how the Conflux affects that.) Strong relationships like that—or even just the desire for strong relationships—can lead planeswalker characters directly into nice, soul-tearing conflict. Cause a planeswalker to try to reject her own differentness, and watch the dramatic fireworks that follow.
 
 **Problem #3: They can be hard to threaten.**
 
-![](http://wizards.com//mtg/images/daily/stf/stf30_lili.jpg)  
+![](https://i.ormos.uk/ab/88/ab8890edf7f1c427510699f46bcd9d16f17576c49ddefd70e80f95273853e530.jpg)  
 
 With enough time, mana, and concentration, a planeswalker can probably overcome just about any mundane problem. They can overwhelm a marauding creature with spellcraft and summoned minions. They can tear down an evil lord's castle wall or redirect a damaging river. And they can pretty easily *get out* of anywhere you put them—even some very powerful types of magical imprisonment aren't enough to root planeswalkers to a plane. Planeswalkers can even overcome most magical problems with enough study and resources.
 
@@ -135,7 +135,7 @@ Physical threats like this make for good conflict. But what if you want to put a
 
 **Solution: Obstacles that Suit Planeswalkers**
 
-![](http://wizards.com//mtg/images/daily/stf/stf30_fatPackArt.jpg)  
+![](https://i.ormos.uk/f6/dc/f6dcd1dc8d2adff658a983d4968e6b601dc2f68d7400de86b7b457ce11525b65.jpg)  
 
 There are still plenty of ways for a story to put planeswalkers in a hard spot—but the storyteller must recognize that the gifts of a planeswalker make some traditional story obstacles not that difficult to deal with. Planeswalkers are mortal, and planeswalking takes some amount of time and effort—and so any physical obstacle or threat can, under the right circumstances, get the better of them. It's true that a jail cell won't do much to keep a planeswalker down, but stab him in the chest while he's sleeping—that'll still put him in a world of hurt. Some magical threats can go at the heart of how magic works—mana denial is one of them. If a planeswalker is out of mana—whether because he is temporarily tapped out of his resources due to using them up recently, or because something has denied him access to his mana bonds somehow—then that character's magical gifts can be taken away. 
 
@@ -145,7 +145,7 @@ Furthermore, remember that sometimes the best obstacles for planeswalkers are so
 
 **Problem #4: They can have unrelatable problems.**
 
-![](http://wizards.com//mtg/images/daily/stf/stf30_pwCross2.jpg)  
+![](https://i.ormos.uk/19/01/190184b959a6a9f7778b8ab18fe2a9a57878d92a799f20ba8d47bf95fb3c4232.jpg)  
 
 The ability to planeswalk presents planeswalker characters with strange decisions, problems, and obstacles. But that can tend to distance the character from the reader—the reader wants to find similarities between himself and your protagonist, wants to identify with him and the decisions he's making, and feel triumph along with his success. This is a problem for all fantasy, science fiction, and other speculative fiction—how do you make your characters possess characteristics that the reader never could, while still making them relatable to the reader?
 
@@ -164,7 +164,7 @@ Letter of the Week
 
 Thinking about how those cards function in the game, you're right, Donn, that the result is strange. There are definitely cards that can trump planeswalkers, and while it feels right that mighty [Progenitus](https://web.archive.org/web/20090318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus) could be one of those cards, it feels strange that Chandra could meet her match in something so lowly as a [non-legendary knight](https://web.archive.org/web/20090318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=non-legendary+knight) or [simple priest](https://web.archive.org/web/20090318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=simple+priest).
 
-![](http://wizards.com//mtg/images/daily/stf/stf30_chandraForgeCross.jpg)  
+![](https://i.ormos.uk/ee/51/ee5138195464e8d85edd312a20d52756f8afe28543abc0068f5286fc6cd49a29.jpg)  
 
 Now, if you were seeing an action movie about Chandra, and she faced off against a combatant who was protected against her magic, you might see her improvise to overcome such protective magic. Maybe she couldn't bathe the paladin in flames, but she might be able to blast apart the wooden pillars holding up the ceiling above him, causing a cave-in that could pin the knight in place. Or if she weren't able to torch the skin of her Soltari captors, she might instead summon a fire elemental that could distract them long enough so that she could get away. If worse came to worst, perhaps she could find a powerful artifact and rely on it to deal with her protected foes, using its power rather than her own to get around their magical defenses.
 

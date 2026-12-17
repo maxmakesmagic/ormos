@@ -94,7 +94,7 @@ render_recovery:
   - Mountain
   occurrences: 58
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/qf2_1.jpg) The new guy versus the habitual quarterfinals loser. The mysterious, often talked-about Canada with its forestland mystique versus the beatiful Sweden. Which will prevail?
+![](https://i.ormos.uk/ab/9b/ab9be8d03374f64ffe386fd25e410bb5ae9947ff25be54605026b7fcc4a9e5fc.jpg) The new guy versus the habitual quarterfinals loser. The mysterious, often talked-about Canada with its forestland mystique versus the beatiful Sweden. Which will prevail?
 
 Aeo ended up with a Red-Black deck running a lot of good removal like Shatter, Electrostatic Bolt, and Grab the Reigns. Anton´s Blue-Red Affinity deck has plenty of removal targets in the form of Pentavus, Platinum Angel, Megatog and two Myr Enforcers. Anton drafted a Terror in order to deal with a potentially dangerous Spikeshot, but ended up not splashing it.
 
@@ -127,7 +127,7 @@ Anton: The Vulshok Berserker draw was pretty good! You weren´t exactly drawing 
 
 Aeo went first and kept while Anton mulliganed. No Myr for Aeo, and Anton had an off-color one. Still without a red mana Aeo put out Elf Replica. Anton just played Alpha Myr and passed. The two-power guys traded, and Aeo cast Serum Tank and added a counter with Great Furnace. Anton Cast Frogmite for one and chose not to attack with Myr, leaving blue and two open. That helped him to Override a Barter in Blood. The guys hit and Anton passed. Awfully slow beats versus Serum Tank. Aeo dropped Shambler leaving two open. Anton kept on hitting and played yet another off-color Myr. Paquette drew from Tank during main step and cast Hematite Golem.
 
-![](https://www.wizards.com/sideboard/images/ptams04/qf2_2.jpg)
+![](https://i.ormos.uk/9d/c2/9dc237bdfe23e8bd87e162b529f0a0cf87006fa5fcf3d4790b396019dc9dedfd.jpg)
 
 Anton drew his fifth land and played Platinum Angel. Grab the Reigns immediately dealt with that and Frogmite. Anton drew his second Mountain and dropped an immensely large Megatog having five artifacts out. At this point both players were at thirteen life. Aeo thought for a long time. Then he hit with Shambler and Hematite. Anton blocked Hematite with Megatog and Shambler with Myr. Hematite became 9/4, and the Swede sacrificed Myr and land. Topdecked Thirst of Knowledge provided the missing lethal artifact.
 

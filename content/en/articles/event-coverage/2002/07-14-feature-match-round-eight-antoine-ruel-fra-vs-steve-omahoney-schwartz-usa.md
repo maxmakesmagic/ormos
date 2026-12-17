@@ -49,7 +49,7 @@ This is where you want to be at the start of the Day two: undefeated and playing
 
 ### Game one
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsp02/959.jpg)*Everyone was eager to start the second day.*The day didn't start well for Ruel, who had to take a mulligan. The American came out with a crucial play: [Merfolk Looter](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter). Antoine had no immediate way to deal with it so he played [Nightscape Familiar](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar).
+![](https://i.ormos.uk/d8/0f/d80f8b859351271715308db37f198b2948e86694c17bc011a11253d0f8971bbe.jpg)*Everyone was eager to start the second day.*The day didn't start well for Ruel, who had to take a mulligan. The American came out with a crucial play: [Merfolk Looter](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter). Antoine had no immediate way to deal with it so he played [Nightscape Familiar](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar).
 
 The Merfolk promptly went to work, chewing away OMS's deck, before being joined by [Wild Mongrel](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). Looking for answers the French tried [Fact or Fiction](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) but Steve had [Circular Logic](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic).
 
@@ -80,7 +80,7 @@ Antoine 1-0 Steve.
 
 ### Game two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsp02/956.jpg)*Steve OMS and Antoine Ruel fighting...*Again Antoine Ruel had to take a mulligan. They both came back playing as fast as possible, trying to make sure they would have enough to play a third game if needed. OMS again played [Merfolk Looter](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) on turn two.
+![](https://i.ormos.uk/26/df/26df04bcd282bbae2bf573ef85ad2c32d610bfbf1f58524b993224ee7a077da7.jpg)*Steve OMS and Antoine Ruel fighting...*Again Antoine Ruel had to take a mulligan. They both came back playing as fast as possible, trying to make sure they would have enough to play a third game if needed. OMS again played [Merfolk Looter](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) on turn two.
 
 They played "Draw-Go" for a while until Steve tried [Squirrel Nest](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest). Antoine let it resolve but tried to bounce the Looter. The American was ready with [Circular Logic](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) tapping out.
 

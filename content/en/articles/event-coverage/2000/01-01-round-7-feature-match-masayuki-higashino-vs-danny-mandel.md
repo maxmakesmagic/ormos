@@ -44,7 +44,7 @@ archive_source:
   sha256: 5b60b29f29e4e029b73a015514380d59986fcf1199413be3e370b99496b094c6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/849.jpg)*Masayuki Higashino vs. Danny Mandel*
+![](https://i.ormos.uk/e5/86/e586949309e53a40efe276f209c29c0e4f77cad574a4cc8d537c0d3ab59c8d99.jpg)*Masayuki Higashino vs. Danny Mandel*
 
 Now that the policy for advancement to Day 2 has been changed, players who stand at 3-3 after six rounds still have something to play for. This round, Mark Rosewater chose the most exciting of these make-or-break matches to take place in the Feature Match Area. 
 
@@ -54,7 +54,7 @@ The match got underway with a vengeance and Higashino's Nightscape Familiar. Man
 
 Mandel had no play at three land. Higashino hit him for two and played a Pyre Zombie. Mandel dropped Raging Kavu at end of turn, then untapped and dropped Overabundance, his remaining land powering a Ghitu Fire on the Zombie. Higashino took three blowing up the Zombie with Urza's Rage
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/850.jpg)*Masayuki Higashino*
+![](https://i.ormos.uk/2e/e3/2ee3ec08a7cf6f407d55f823fe2b24bec21d01ed456b911f8cc6794cf87f72ed.jpg)*Masayuki Higashino*
 
 Higashino attacked for two and passed the turn. Mandel thought for awhile before taking four to Ghitu Fire Higashino for seven. Both players stood at ten life. Higashino kicked up a Skizzik and dropped Mandel to seven. Caught under his own Overabundance, he conceded.
 
@@ -68,7 +68,7 @@ Higashino made a Nightscape Familiar that could double-up with the Rats to remov
 
 Higashino played out Pyre Zombie. Mandel removed it with another Flametongue and traded his Battlemage for one of the Familiars. Higashino Voided four, destroying the Kavu. Mandel's lone card was Urza's Rage. He topdecked Overabundance.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/851.jpg)*Danny Mandel*
+![](https://i.ormos.uk/d2/a3/d2a3ebb246a75b793113b42dbbcf159336097345cbcf519ff5b24fa7dfeff8fb.jpg)*Danny Mandel*
 
 Higashino took two to Void away the Rage. Mandel drew and passed the turn. He was at sixteen life. Higashino was at ten. Mandel took another hit from the Familiar, then tapped three lands to make another Overabundance and Raging Kavu. 
 

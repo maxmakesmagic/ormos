@@ -44,7 +44,7 @@ archive_source:
   sha256: 86a620e3bde8e34792341571dfdac8c1b84e9b3c9ef9a83377d32e3e84c68dc7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/842.jpg)*Eivind Nitter*
+![](https://i.ormos.uk/f9/86/f986b56ad3d8fb8ff8ec3262d1a6f2e159a039ee90462f3481e79d948b989119.jpg)*Eivind Nitter*
 
 When you first look at Eivind Nitter you see the stereotypical twenty two year old Norwegian: tall, blond and reserved. As he waited for the Top 8 deck lists you could see a very different person with several emotions.
 

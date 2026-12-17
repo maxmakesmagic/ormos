@@ -44,7 +44,7 @@ archive_source:
   sha256: afdf5cc0920027c532ee07c768d65946a75da6ddd21577b87aae12fcd6876af9
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r7fm1_1.jpg)
+![](https://i.ormos.uk/f3/ca/f3cacf9eb0ce138c95cb43a628226abbbac0a7556c9aaeb17e18300e9063180d.jpg)
 
 This has been a very, very long day but things seem to be working out well for these two players. They have sailed through six rounds without a scratch and whoever wins this round will almost certainly be guaranteed a seat tomorrow.
 
@@ -78,7 +78,7 @@ Olivier: "I played badly but I still won."
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r7fm1_2.jpg)
+![](https://i.ormos.uk/3a/e3/3ae31da29e9771dae6019a19ebb9ce568bf4004e10dddb26b819931bcf512cf3.jpg)
 
 They came out smoking for the second game with Olivier again dropping a bunch of creatures on the first few turns. [Irradiate](https://web.archive.org/web/20040221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate) got rid of one and [Dross Golem](https://web.archive.org/web/20040221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Golem) and [Leonin Bola](https://web.archive.org/web/20040221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) looked like the answer to another. And then the French tapped five mana. And out came [Molder Slug](https://web.archive.org/web/20040221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug).
 

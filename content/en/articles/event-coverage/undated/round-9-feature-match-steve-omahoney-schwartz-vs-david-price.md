@@ -37,7 +37,7 @@ archive_source:
   sha256: 4268d7b3e32e32771db34f4a6de6d502b52a2c0ee414d5b826b19a641a21f5d4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/637.jpg)*Steve O'Mahoney Schwartz vs. David Price*
+![](https://i.ormos.uk/4e/3c/4e3c85c4395c5b7ee14716eb6fc21bf5fba5afba8dc0afdd58b67ff8369e3d6f.jpg)*Steve O'Mahoney Schwartz vs. David Price*
 
 In the previous round, two Champions of Pro Tour LA faced off - Tommi Hovi and Shawn Regnier. This round's feature match sees two champions in more recent years. David Price won the Tempest Block Constructed event back in 1998, while Steve won the "Pro Tour-Pestilence" Urza's Saga Draft event. Both of these players are New Yorkers and have worked together on many events in the past.
 
@@ -59,7 +59,7 @@ Steve O'Mahoney-Schwartz 1 - David Price 0
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/638.jpg)*David Price*
+![](https://i.ormos.uk/7f/56/7f560461becc1c989e4d432813a2e010ab1ac17f8df2f9c68da75052a70527c0.jpg)*David Price*
 
 This time it was Steve who had to mulligan. Steve had nothing for the first four turns, but he wasn't under too much pressure as David could only beat down for two with a Dream Thrush and a Samite Pilgrim. Price summoned a Faerie Squadron with Kicker on his fifth turn, and OMS could only Opt into a Stormscape Familiar. He didn't have a source of White mana at this point, and continued to take damage from the fliers.
 
@@ -71,7 +71,7 @@ Steve O'Mahoney Schwartz 1 - David Price 1
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/639.jpg)*Steve O'Mahoney Schwartz*
+![](https://i.ormos.uk/32/51/3251630d9af2b90f3d7b3cb25d2ed0172a5a56ce12c39274d297b0a7eef52e3a.jpg)*Steve O'Mahoney Schwartz*
 
 Every game this match had a mulligan. Dave had to take one in the third game, which began with only twelve minutes remaining on the clock. Steve played a second turn Ardent Soldier, and Price played a Samite Pilgrim. His mulligan hand was still heavy on land, though, and his only other spell was a Strength of Unity.
 

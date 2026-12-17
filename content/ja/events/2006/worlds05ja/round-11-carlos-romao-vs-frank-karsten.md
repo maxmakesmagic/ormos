@@ -341,7 +341,7 @@ render_recovery:
   - Terrarion
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r11_romao.jpg">&#10;      <i>シドニーで世界王者に輝いたカルロス・ロマオ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/35/40/3540262998a9b16a5dba2eaeb4e8ec15b0f3993a6fe747adc71620dfdf6edbec.jpg">&#10;      <i>シドニーで世界王者に輝いたカルロス・ロマオ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Frank Karsten**(オランダ)は神河ブロックのカードすべてを、完全な点数表にし、相性やシナジーを考慮せずにピックするThe Listというシステムを取り入れ、PT名古屋でベスト８に入賞したリミテッドプレイヤーである。対するは一昨年の世界選手権優勝者**Carlos Romao**(ブラジル)。南米のマジックプレイヤーは強くないというイメージを塗り替えたのがこのRomaoだ。
 
@@ -393,7 +393,7 @@ Karstenは更に２体目の《屋根伝いのワイト/Roofstalker Wight》を�
 
 ブロックされない《霊廟の牢番/Mausoleum Turnkey》で数回攻撃を加えた後にライフ６の苦しいRomaoが《暗黒破/Darkblast》をアップキープに打ち、発掘して２回目を打って《霊廟の牢番》を除去する。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r11_karsten.jpg">&#10;      <i>ザ・リストで名を知らしめたフランク・カーステン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/af/18/af18271e20591e44a6704ecd017c0d2e3e6c8677cd6a2326918587592a901767.jpg">&#10;      <i>ザ・リストで名を知らしめたフランク・カーステン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 しかし、ダメージを刻んでる原因なのは《天上の案内者/Ethereal Usher》なわけで、《天上の案内者》を除去できないと数ターン後には負けてしまう。
 

@@ -78,7 +78,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_7)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_7)
 
   
 [Reid Duke  
@@ -91,7 +91,7 @@ vs.
 David Gleicher  
 (Draft)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_9)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_9)
 
   
 [Martin Juza  
@@ -109,7 +109,7 @@ Battling for the honor of being undefeated at the end of the first day of Pro To
 
 After winning the coin flip Estratti opened on [Gather the Townsfolk](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+the+Townsfolk). His opponent made the exact same play, and with both on an [Island](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and a [Plains](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) for their lands, appeared to be playing the exact same deck. "Mirror match?" Estratti said with a laugh before casting a [Stormbound Geist](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbound+Geist).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r8_estratti_vs_gleicher.jpg)
+![](https://i.ormos.uk/c4/e8/c4e8c5dcb4267026fdf465274e65eeffd65f7d476a0c20425678a2b9db944838.jpg)
 
 *Both Samuele Estratti and David Gleicher are representing the same colors. But how are their decks different?* 
 
@@ -119,7 +119,7 @@ The 4/4 merited a read from the American who shuffled his hand around in an effo
 
 But Gleicher had a trick up his sleeve. Taking an all-in attack from his opponent, he fired back with an all-in of his own. With no blockers Estratti was forced to take the damage and Gleicher revealed [Rally the Peasants](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Peasants). The instant wasn't lethal on its own, but a [Clifftop Retreat](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clifftop+Retreat) gave him the red he needed to flash it back. When he did, Estratti revealed a trick of his own: [Lost in the Mist](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+the+Mist), countering the spell and bouncing one of his opponent's attackers.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r8_gleicher.jpg)
+![](https://i.ormos.uk/81/14/8114f2e8894f968292a3e0aab0bcb729686f01ce9f75237eac7b934de380e68b.jpg)
 
 *David Gleicher gets [Lost in the Mist](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+the+Mist) before he can successfully [Rally the Peasants](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Peasants).* 
 
@@ -133,7 +133,7 @@ Samuele Estratti 1, David Gleicher 0
 
 [Drogskol Captain](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Captain) from Estratti was answered by [Burden of Guilt](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burden+of+Guilt) from Gleicher, but a [Demonmail Hauberk](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonmail+Hauberk) hit for the Italian and made his [Stormbound Geist](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbound+Geist) unmanageable.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r8_estratti.jpg)
+![](https://i.ormos.uk/ec/8e/ec8ea15080b60824435fdcb7ddc3b42fd0c1b6ffbb6024b1340687ad2f3afe11.jpg)
 
 *Estratti's spirits put his opponent on the back-burner.* 
 

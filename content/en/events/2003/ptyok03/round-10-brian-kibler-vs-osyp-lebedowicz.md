@@ -85,7 +85,7 @@ render_recovery:
   - Searing Flesh
   occurrences: 43
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a834.jpg)
+![](https://i.ormos.uk/32/b9/32b99b26c469eb0598b72467c8d757b5700fd045731ecd30553873f6dbb6244f.jpg)
 
 Lebedowicz started asking Kibler to take off his headphones while shuffling, and Kibler refused, noting that he couldn't hear what Osyp was saying. Lebedowicz kept joking around, telling Darwin next to him that he beat Kibler in New Orleans even when he mulliganed to five. Even reporter Brian David-Marshall got in on the act, as everyone started telling stories about Kibler when he (apparently) couldn't hear what they were saying.
 
@@ -99,7 +99,7 @@ Kibler- "I needed you to play Tempting Wurm so I could play Acid Rain and Conver
 
 Lebedowicz- "I have no idea what you're talking about right now."
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a835.jpg)
+![](https://i.ormos.uk/c2/9c/c29cdc5febde4a5803918f1c3dbd71696359de0bc82d4efac50bf71ae109e47c.jpg)
 
 Lebedowicz- "We were at a bar in New Orleans, and a girl signaled to Kibler. He says, 'Yes I am Brian Kibler', and she just wanted to walk by."
 
@@ -117,7 +117,7 @@ The board was now just about even, but Kibler had Wingbeat Warrior attacking in 
 
 This made the game slow to a crawl, with nothing happening but Kibler's life total increasing by five a turn, and Lebedowicz's life total increasing by three a turn thanks to Wellwisher. Kibler played a Vile Deacon, and it got through as a 7/7 monster. On its next attack, it was chump blocked by Symbiotic Beast. The Deacon was chump blocked by a tiny creature every turn, as both players kept gaining more life. At this point Lebedowicz conceded, since he had less cards in his library.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a836.jpg)Kibler- 1 Lebedowicz- 1
+![](https://i.ormos.uk/4f/2f/4f2f7303a5691f0550373a222151cd4b20e6ee8c71d7fa08ac498e87941bd283.jpg)Kibler- 1 Lebedowicz- 1
 
 ### Game 3
 

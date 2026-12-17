@@ -73,7 +73,7 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_mago.jpg)**MAGO**—Mark Gottlieb, lead designer for *Aether Revolt*
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_dellaugel.jpg)**DEL**—Del Laugel, editor
+![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)**DEL**—Del Laugel, editor
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF**—Ethan Fleischer, designer
 

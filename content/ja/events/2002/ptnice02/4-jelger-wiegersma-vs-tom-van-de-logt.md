@@ -200,7 +200,7 @@ Jelger 1 - 0 Tom
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a926.jpg)　変わって、先手 1 ターン目に Tom は《日を浴びるルートワラ/Basking Rootwalla》をキャストするところからスタート。  
+![](https://i.ormos.uk/2c/f8/2cf8bf1b1ec6fdde16ea49c8a0be995e0f50147395f000f41f720d58842e43e8.jpg)　変わって、先手 1 ターン目に Tom は《日を浴びるルートワラ/Basking Rootwalla》をキャストするところからスタート。  
  　そのまま 3 点とダメージを与え、続くターンに《地図作り》、《地図作り》と重ねて展開する。
 
 　気持ち良くデッキを展開させる Tom だが、うって変わって Jelger は森しか引かず、思う様にスペルをキャストできていない。  

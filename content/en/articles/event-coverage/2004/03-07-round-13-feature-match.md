@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/r13fm1_1.jpg)
+![](https://i.ormos.uk/ec/13/ec13420ae13bec8de3d0b0f0641b55d68ec571e6b4af68175b6b56188f2f6e9d.jpg)
 
 Both players were thinking about a draw this round but just as Olivier had run through the math for the young Malaysian he stopped himself short and realized, "I am so bad at math, we have to play." In fact, Olivier needed to win out with his deck in order to make Top 8.
 
@@ -99,7 +99,7 @@ Ruel - 1 Soh - 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/r13fm1_2.jpg)
+![](https://i.ormos.uk/26/ca/26cac62a7157467efd4879986eda4d12f71800a34102fa087caf04665f68369f.jpg)
 
 After much debate, Olivier decided to play. He opened with an [Arcbound Worker](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker). Terry took a couple of points and played a Talisman. Olivier had a turn three [Dross Golem](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Golem) but he was not willing to trade it with Terry's Berserker. Olivier grinned and played [Skullclamp](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp). He drew two cards off of the Worker and attacked for four. He played [Welding Jar](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) and [Gold Myr](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) to boot.
 

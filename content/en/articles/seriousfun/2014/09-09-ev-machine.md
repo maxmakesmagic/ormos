@@ -196,7 +196,7 @@ I want all of my decks to run some kind of removal. It is just too dangerous to 
 
 [Shriekmaw](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw) was an easy addition here. It is big enough to be a threat on its own and you can evoke it if something needs to be dead right away and you just don't have the mana. [Acidic Slime](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) is an all-purpose tool, taking out all sorts of troublesome permanents when it enters the battlefield. That Kheru Lich Lord lets that happen twice with the same creature is just a wonderful thing.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shriekmaw)](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw)
+[![](https://i.ormos.uk/5f/38/5f38fa50ea4b5be0e49cb5d7de77a33887262f0e21041236ec6cb8abebc44704.jpg)](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Acidic%20Slime)](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic%20Slime)
 

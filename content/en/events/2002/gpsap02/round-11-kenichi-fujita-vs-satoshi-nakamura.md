@@ -77,7 +77,7 @@ Fujita fanned his remaining library out. It was choked with Tutors, Shades, Pact
 
 Nakamura 1 - Fujita 0
 
-![](http://www.wizards.com/sideboard/images/gpsap02/a956.jpg)
+![](https://i.ormos.uk/ab/72/ab72cb141c15f623ea8b5e66c72c2a5db657b358e9dca149d262ce21aef76d6f.jpg)
 
 Fujita's opening draw for Game 2 was an utter Gong Show: six swamp and a Diabolic Tutor. He sent it back and drew up five spells and Cabal Coffers. He went to five.
 

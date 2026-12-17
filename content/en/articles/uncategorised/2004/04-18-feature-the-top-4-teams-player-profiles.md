@@ -60,7 +60,7 @@ archive_source:
   sha256: 1e2f28c1906b9aca29d594d376e6169c0df1c2c9c507b01877f934b5db476b3a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/susps.jpg)
+![](https://i.ormos.uk/e2/db/e2db7258cae2450a7fb6490910f9508f2d0f955178df3ffb181164f4a606ec69.jpg)
 
 ### 
 
@@ -76,7 +76,7 @@ Hein likes to play White in Seat C while Brucker is now the black mage. Blech no
 
 They are going to go to PT Seattle as a team and are happy to qualify here.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/burkas.jpg)
+![](https://i.ormos.uk/18/ea/18ead7de4b003606e87c9e535e5f951c18304737bff22f74903c318e07296860.jpg)
 
 ### 
 
@@ -88,7 +88,7 @@ This Scandinavian super team certainly has the most experience in the top 4. Ant
 
 They were very happy with how the drafts went. As they hadn't practised together they were expecting miscommunications. This didn't happen and most of the time they found themselves the fortunate beneficiaries of other team's slip ups. Anton thinks a lot of this is because their opponents stuck rigidly to set plans. They treated the draft more as an ultra-friendly Rochester draft and picked the colour combinations where the good cards fell. Anton is convinced it doesn't matter as much in this format which seats the colours fall into.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/shootcow.jpg)
+![](https://i.ormos.uk/2b/76/2b76522731078efee459c45ae5febb4a352bdd740491acb794ce8d6b5e8cd855.jpg)
 
 ### 
 
@@ -106,7 +106,7 @@ Ironically the more famous brother Kamiel went looking to form a strong Pro Team
 
 They didn't really think too much about their draft strategy. They think the best plan is to play the decks they know best. As a consequence Stijn always likes to take the Green deck in seat A, Jess the Affinity deck in seat C and Tom the white-red equipment deck in the middle.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/npc.jpg)
+![](https://i.ormos.uk/a3/ee/a3eea6651ac4b7da269522b26cb768b2f4d437a4afad644fd9870b5cd3ee9603.jpg)
 
 ### 
 

@@ -124,9 +124,9 @@ Cascading into [Living End](https://web.archive.org/web/20210601000000/https://g
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stinkweed+Imp)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narcomoeba)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
+[![](https://i.ormos.uk/3a/e7/3ae7fc5fb7be1f509db982ba359694c8cd7d9a01f80a4e821f3b679927a16d56.jpg)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
+[![](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
 
 "That started me on the journey to Dredge—and once you flip over half your library into your graveyard on turn two you just can't go back to casting a [Tarmogoyf](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)."
 
@@ -145,7 +145,7 @@ What makes Modern Dredge feel so different? The cards that shine brightest in Dr
 "In Modern, [Thrilling Discovery](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrilling+Discovery) has been a great card. Thanks, Wizards!" Erin said. "The cards that Legacy wants are different from Vintage, and the Modern version is most likely to be casting things and actually playing their lands."
 
 *   [![Thrilling Discovery](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thrilling+Discovery)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrilling+Discovery)
-*   [![Life from the Loam](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
+*   [![Life from the Loam](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
 *   [![Shriekhorn](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shriekhorn)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekhorn)
 *   [![Conflagrate](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conflagrate)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate)
 *   [![Ox of Agonas](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ox+of+Agonas)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ox+of+Agonas)
@@ -170,7 +170,7 @@ And that was *after* [Bridge from Below](https://web.archive.org/web/20210601000
 
 While the ubiquity of Dredge in Modern led to homogenization for play—and Hogaak's ban—it didn't slow Erin down from enjoying Dredge for Dredge's sake. "The nice thing about Dredge is you can play it in multiple formats. When the hate is too strong, you can take your ball and go play elsewhere," she said.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leyline+of+the+Void)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void)
+[![](https://i.ormos.uk/a0/ae/a0ae2c5c21b6b20f69cec89df0308eb25105630f2a058d4b5a58a8ea1eaeb664.jpg)](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void)
 
 And even if you don't, there's power in being the number-one villain players prepare against. "When [Leyline of the Void](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) is everywhere, you know exactly what you're getting. You know what you need to bring in from your sideboard," she explained. "When you don't know what they have, you sometimes play this guessing game on what they could be bringing in." That predicability and clarity, when you see how the game shapes up, is something Erin appreciates. "There's also something freeing to know you've done everything you could have done and they just have Leyline of the Void, and [Yixlid Jailer](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yixlid+Jailer), and [Ravenous Trap](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Trap). What can you do? Sometimes they just want it more."
 

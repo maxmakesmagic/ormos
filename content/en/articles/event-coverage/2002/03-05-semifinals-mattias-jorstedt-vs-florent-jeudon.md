@@ -44,7 +44,7 @@ archive_source:
   sha256: a2790135e622dec687b95502d56914b2e3e7a7d6a76eb0ce5ebf546229762e08
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a854.jpg)*Florent Jeudon vs. Mattias Jorstedt*As the players were checking their decklists, Jorstedt noticed that Jeudon had listed Shadowblood Ridges on his decklist and not the Shadowblood Eggs he was actually playing. After a brief conference the judges issued a warning but decided that as the error had been missed for the first match and judges hadn't picked up on the problem during the decklist checking no card replacement would be carried out.
+![](https://i.ormos.uk/95/3e/953e8510e3c2093bdb5d0549292505f7d5c7dd5fa87d88e2bf59a9093ff41246.jpg)*Florent Jeudon vs. Mattias Jorstedt*As the players were checking their decklists, Jorstedt noticed that Jeudon had listed Shadowblood Ridges on his decklist and not the Shadowblood Eggs he was actually playing. After a brief conference the judges issued a warning but decided that as the error had been missed for the first match and judges hadn't picked up on the problem during the decklist checking no card replacement would be carried out.
 
 ### Game 1
 

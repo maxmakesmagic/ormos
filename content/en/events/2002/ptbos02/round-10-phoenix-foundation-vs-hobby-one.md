@@ -114,7 +114,7 @@ Kai swung into the red zone and played a Standstill. Kyle had to break it but he
 
 Kai – 1 Antoine – 0
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a937.jpg)
+![](https://i.ormos.uk/86/26/86265e4db18ec56e6b1d9516b446ea01429a5aaaa5867de8ad4e5426d3f6bcb6.jpg)
 
 I looked over to see what was happening in Marco and Olivier's match. Marco had a Savage Firecat in play with Benevolent Bodyguard for back up. If Olivier somehow managed to deal with both of those cards, Marco was holding enough burn to kill his opponent.
 

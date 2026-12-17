@@ -428,7 +428,7 @@ As we start day two here in Denmark, the tricks and combo of Reveillark seem poi
 
 *by Daniel Ullenius*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Grgur.jpg)
+![](https://i.ormos.uk/9b/3c/9b3ccabc2798f2ac26f9f18b26ea28ecf611f72b9db67caa26503a4d158f2007.jpg)
 
 The Croatian stallwart Grgur Petric Maretic and his Fairys was facing the awesome Tomoharu Saito of Japan and his winning red deck for the feature match of round 12.
 
@@ -466,7 +466,7 @@ Tomoharu Saito is now poised in a position to go entirely undefeated across the 
 
 *by Tim Willoughby*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Jim-Nelson-hard-at-work.jpg)*Jim Nelson Hard at Work.*After meeting and chatting with Magic artist Jesper Ejsing yesterday, today I caught up with Jim Nelson, who was caught under a mountain of Faerie Rogue tokens.
+![](https://i.ormos.uk/fd/99/fd99602e67b83b6085baaaa7e77e6cee11a567e168845d56880b6f89462f10be.jpg)*Jim Nelson Hard at Work.*After meeting and chatting with Magic artist Jesper Ejsing yesterday, today I caught up with Jim Nelson, who was caught under a mountain of Faerie Rogue tokens.
 
 “I have signed so many of these this weekend!” laughed Jim, who has never been approached by anyone with as many copies of a single card as he has by people this weekend, looking to make their Bitterblossom hordes all the more impressive.
 
@@ -484,13 +484,13 @@ Jim’s own favourite piece is [Griffin Guide](https://web.archive.org/web/20080
 
 Finally, a few people (including my Mum!) have been asking me what my laptop looks like now, and exactly what the term ‘pimp my laptop’ means. Well, in this case, I’m pretty sure a picture is easier for me than a thousand words. Here is my current (teeny weeny) coverage laptop, coming to a feature match area near you.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/tools-of-the-trade.jpg)*Tools of the Trade.*
+![](https://i.ormos.uk/8d/80/8d8030e69b6ac947727ff41f5643f5ce2b37f10d367548699d9a6339e9d62405.jpg)*Tools of the Trade.*
 
 ## Round 13 Feature Match: Fired – Antti Malin vs Jan Doise
 
 *by Tim Willoughby*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/antti.jpg)*Antti Malin.* Antti Malin of Finland is a regular both on the European GP circuit, and at the Pro Tour. With his Quick and Toast build he seemed comfortable and in control, making his position in round 13, battling for top 8, no great surprise. Jan Doise of Belgium had come armed with mono-red, the most popular deck of the format, and one that appeared to be living up to the hype.
+![](https://i.ormos.uk/ad/f3/adf3bfa08185d35f234fbbebc4fb4fc1ac47fb3ca29e3858439a523cb1a21703.jpg)*Antti Malin.* Antti Malin of Finland is a regular both on the European GP circuit, and at the Pro Tour. With his Quick and Toast build he seemed comfortable and in control, making his position in round 13, battling for top 8, no great surprise. Jan Doise of Belgium had come armed with mono-red, the most popular deck of the format, and one that appeared to be living up to the hype.
 
 Antti won the roll, and led with [Grove of the Burnwillows](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows). He had a turn two [Wall of Roots](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) with which he would well be able to block the turn two [Blood Knight](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Knight) that came from Doise. The wall got extra duty in by providing the mana to evoke [Mulldrifter](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) to find a third land for Antti, but soon was finished off by [Flame Javelin](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin), allowing Doise to rumble in.
 
@@ -506,7 +506,7 @@ Antti Malin 0 – 1 Jan Doise
 
 “Another Demigod”
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/jan.jpg)*Jan Doise is ready with his burn.jpg.*
+![](https://i.ormos.uk/3d/8b/3d8b36b439069a79f1cbca98d9361456dc9bf0596e0b2aab8c5e277b7670fb4a.jpg)*Jan Doise is ready with his burn.jpg.*
 
 Antti winced. Much talk has been made of the ‘double D’ draw, and how tough it can be for control decks to deal with. As it turns out, Doise hadn’t even needed to get that second 5/4 flier going.
 
@@ -739,7 +739,7 @@ Fifteen years, hundreds of Grand Prix, thousands upon thousands of matches. Nobo
 
 Both players entered the fray knowing that whoever would be the victor of the upcoming battle would prepare for top 8 magic. Nakamura relied on his Elves while Wafo-Tapa relies on his Quick 'n' toast.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Guillaume-Wafo-Tapa.jpg)
+![](https://i.ormos.uk/f5/76/f576599b6b1f626a3d17799c349c0267eb1279e1ad253ca1da5c29103994fee7.jpg)
 
 Wafo-Tapa won the roll, and both players kept their openings.
 
@@ -763,7 +763,7 @@ Nakamuras next attack of Vanquisher, Goyf and a [Treetop Village](https://web.ar
 
 Nakamura started off with a [Treetop Village](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) and a [Mutavault](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) into [Wren's Run Vanquisher](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%27s+Run+Vanquisher) while Wafo-Tapa played lands and accelerated his mana with a [Coalition Relic](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic). The Vanquisher got Condemed and Nakamura fetched a [Swamp](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) with [Civic Wayfinder](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder), while Wafo-Tapa did nothing.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Shuheu-R14.jpg)
+![](https://i.ormos.uk/6e/d8/6ed8d0f3b7e9e5111e6d78fd13ccfb90bb6cac11e9990a6f1cad1a1fda94c7e9.jpg)
 
 Nakamura tried for a 1/2 [Tarmogoyf](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) that got [Cryptic Command](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)ed, but he still got in an attack with [Civic Wayfinder](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder). A beast-making [Garruk Wildspeaker](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) on the next turn threatend to get ugly for Wafo-Tapa, who played a [Teferi, Mage of Zhalfir](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir) at the end of Nakamuras turn. On his next turn, Nakamura tapped out, untapped two lands using Garruk, and played a criminally big [Profane Command](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command) for 4, possibly returning his 4/5 [Tarmogoyf](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and killing off Wafo-Tapa's Teferi. Wafo-Tapa however responded with a [Mulldrifter](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) which unfortuneally did not give him anything. Teferi went down and Nakamura charged in for 4 with Wayfinder and a [Mutavault](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault). [Mulldrifter](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) blocked the [Mutavault](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), and Nakamura passed the turn, content with the situation.
 

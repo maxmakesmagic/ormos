@@ -194,7 +194,7 @@ Some "sideboard cards" are actually quite good even if they aren't at their best
 
 Against decks without fliers, [Aerie Ouphes](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aerie+Ouphes) is a [Gravelgill Axeshark](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravelgill+Axeshark). This is a good card, sure, but not a first-pick candidate like [Aerie Ouphes](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aerie+Ouphes) is. The thing is, if you're playing against a blue deck with a bunch of fliers, then [Aerie Ouphes](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aerie+Ouphes) might as well be [Incremental Blight](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Blight) (or "Incremental Blue(t)").
 
-![Aerie Ouphes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aerie+Ouphes)
+![Aerie Ouphes](https://i.ormos.uk/8f/0d/8f0da9b17952b0bfbfbc559c3a400a2bad74b2f6d988c626d5c382bb238b6eed.jpg)
 
 Don't be afraid to take cards that are at their best against certain opponents. If you are already putting together a good deck, then you generally want cards that are going to be great sometimes and okay the rest of the time instead of cards that are going to be good almost all of the time.
 

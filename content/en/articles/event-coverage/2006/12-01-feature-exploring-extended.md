@@ -61,7 +61,7 @@ Regarding the alleged menace Affinity, Billy Moreno had this to add: "Affinity i
 
 Gary Wise, old timer, newly inducted Hall of Fame member, and someone who knows "Boros" only as "PT Jank," probably put it best: "I have no idea what's legal, I have no idea what I'll be playing, and I hope someone gives me a deck."
 
-![Grim Lavamancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Lavamancer)
+![Grim Lavamancer](https://i.ormos.uk/95/ad/95adf2b8e8ce61ec8853986b91befd0cbdeac4e363ba4ff16ac8bca3c020c4dc.jpg)
 
 Incidentally, Quentin Martin was running around the hall at the end of Thursday with a sign that said "Will beg for [Grim Lavamancer](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer)s." So all we have is wild speculation and some surprises being held in store for us? Not quite, because there was an Extended PTQ Thursday , which ran until late in the night. Looking at that PTQ, one player who will likely be very happy with his deck choice for Friday, and that player is Chris 'StarWarsKid' McDaniel. 
 

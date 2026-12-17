@@ -84,7 +84,7 @@ render_recovery:
   - Rift Bolt
   occurrences: 40
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R15_Sweden.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Wait… what?</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d8/8f/d88ff93f0baadd729e88b5b3233fe819144b3a0b41455966490f5ea96d7554ea.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Wait… what?</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 We're reaching the endgame now. Both Chilean José and French/Swedish (Sweden has apparently annexed Raph this weekend) Lévy were within striking distance of the final eight. In José's case, a win either this round or the next would secure his berth. Raphaël was in slightly tighter straits, as he needed both a win and a draw over the next two rounds to make it in. Clearly both players wanted to win here quite badly to (practically) lock themselves in. As one might expect, the crowd for this one was quite large, both for the high stakes and the chance to see fan favorite Lévy perform.
 
@@ -94,7 +94,7 @@ Despite the pressure, both players were amiable and communicative with each othe
 
 Despite the extraordinary few turns this game lasted, Game 1 was characterized by some very subtle nuance. Lévy, playing mono-red, started extremely well with a Blood Knight on the second turn and an end of turn Sulfur Elemental on the third. José did nothing but play four lands, one of which was a key player in the matchup, Urborg, Tomb of Yawgmoth. Urborg-powered Tendrils of Corruption has been a major route to victory against the red decks all day. Raph, happy to see no Damnation, attacked with his 2/2 and 3/2. José pondered the attack step and decided to take all the damage, going down to 8. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R15_Paredes.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Win or lose, José Luis Echeverria Paredes has made an impressive run.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c3/fe/c3fe01827a60a0b3e6665eab95ea8945baa9c653bcb028c3ae0eacb41f3821a0.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Win or lose, José Luis Echeverria Paredes has made an impressive run.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Why would José have kept a hand with no Damnation or Tendrils against an aggro opponent? The answer, it turned out, was he wouldn't. José played his Tendrils of Corruption at the end of Raph's turn. Lévy pondered and played a Sudden Shock on the doomed Sulfur Elemental, foiling José's life gain attempts. José did nothing again on his next turn, and the Blood Knight brought José down to 6. In response to an end-of-turn Mystical Teachings from José, Lévy tapped all 6 and double Fiery Tempered his opponent out of the game. José gave a sigh and picked up for Game 2.
 
@@ -110,7 +110,7 @@ Yet for four cards, the hand wasn't bad at all. Mountains powered out Magus of t
 
 José wasn't completely defenseless with a bunch of Islands and a Prismatic Lens, but it looked like Lévy had the advantage, even after the Magus ran into Teferi. Unsurprisingly, Lévy's next card, a Browbeat, dealt exactly five to the bemused Chilean. The turn after, Raphaël laid a land and stared at the board with his single card. What does one do against an untapped Teferi with five mana? ERON THE RELENTLESS THAT'S WHAT! WOO HOO!
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R15_Levy.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Raphaël Lévy has followed his induction into the Hall of Fame with a hell of a season—if you'll pardon my French.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b1/c9/b1c957b65c05e05347e86c650c3817b7ded89f953d73b7548e1b2d508f563ff9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Raphaël Lévy has followed his induction into the Hall of Fame with a hell of a season—if you'll pardon my French.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The omni-cool timeshifted legend swung in, immediately receiving a Snapback. An end-of-turn morph implied an easy block the next time Eron came around. José could only look frustrated at his pair of Sudden Death, uncastable and sodden. Raph drew his fresh card, considered for a beat, and, due to the morph, attacked with just Avalanche Riders. A bold bluff? Perhaps it was, but that Teferi was extremely valuable as a suspended Gargadon stopper. José didn't want to risk his Zhalfirin, and he traded his facedown for the Darwin. Eron came down post-combat.
 

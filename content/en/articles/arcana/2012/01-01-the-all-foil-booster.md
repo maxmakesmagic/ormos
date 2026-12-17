@@ -65,7 +65,7 @@ Stories are told of boosters with all rares, or all foil premium cards. But thos
 
 Until now.
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/287_Foil_Booster_ProductShot.jpg)
+![](https://i.ormos.uk/75/5c/755c6c460a26d996e436ebcc265102039f7c207fdd522ebb219662fbcfa66cf0.jpg)
 
 Take one last trip to Alara and collect all 539 foil premium cards, in this handsome foil booster. Each of these boosters contains fifteen foil, black-bordered cards from *Shards of Alara, Conflux,* and *Alara Reborn*.
 

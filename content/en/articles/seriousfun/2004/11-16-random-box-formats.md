@@ -111,7 +111,7 @@ You get the idea.
 
 See, this is where older cards completely screw you. What the heck am I supposed to do with *this*?
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa150_picMain_en.jpg)
+![](https://i.ormos.uk/1a/21/1a2156f19253fc4cdb17562c133901890a66200b960dc07bf0d648ff50829a93.jpg)
 
 All right, I've got one. Each player's deck can only have cards with exactly one eyeball in the artwork. (Notice the jack-o-lantern and voodoo doll on the original *Legends* artwork don't really have eyeballs – and butterflies have those cluster eye thingies, so don't even try to pull one over on me there, buster.)
 

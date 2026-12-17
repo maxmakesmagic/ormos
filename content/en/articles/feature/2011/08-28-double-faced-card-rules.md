@@ -159,7 +159,7 @@ Not all double-faced cards are Werewolves, and not all double-faced cards transf
 
 Some of the most complicated interactions involving double-faced cards are with copy effects, such as [Clone](https://web.archive.org/web/20110828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) and [Mirrorweave](https://web.archive.org/web/20110828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave).
 
-<table><tbody><tr><td><div><div><img alt="Clone" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Clone"></div></div></td><td><div><div><img alt="Mirrorweave" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mirrorweave"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Clone" src="https://i.ormos.uk/4c/7b/4c7b34bb6b385824329a9eb68561c3a55be799766de1efa20d3dde2f9980ad40.jpg"></div></div></td><td><div><div><img alt="Mirrorweave" src="https://i.ormos.uk/ff/14/ff1438fb5356e7e7d3aee215144fd283515fb9d4fc5360b5eff2e617a6a2ac9a.jpg"></div></div></td></tr></tbody></table>
 
 If an effect copies a double-faced card, it copies the characteristics of whichever face is currently showing. It doesn't copy any characteristics of the other face.
 

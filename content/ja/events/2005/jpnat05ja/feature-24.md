@@ -68,7 +68,7 @@ archive_source:
   sha256: 4b24221d0c9832f64761816086feaac529f47bd884ca5d657da70626f5532a67
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jpd2_p4.jpg)*またも激戦区となった第4番卓で、津村 健志（右）に注目したい*
+![](https://i.ormos.uk/4f/2f/4f2fb0f5350d673068c6db422ef50768dbc41df64b2dea95daafb0d6d6ef66b2.jpg)*またも激戦区となった第4番卓で、津村 健志（右）に注目したい*
 
 さて、これはあくまでも筆者の個人的な感想なのだが、何故かドラフトの第4ポッドというのは不思議と強豪プレイヤーや有名プレイヤーが集まるように出来ているように思われる。その日の最強のプレイヤーが集まるのは当然全勝もしくはそれに準じる成績の集まる第1ポッドなのだが、第4ポッドには華がある。
 
@@ -213,7 +213,7 @@ render_recovery: []
  ７　廣澤　　白赤  
  ８　森　　　黒青
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jpd2_p4_2.jpg)*花形の第4番卓より*
+![](https://i.ormos.uk/a4/ba/a4ba0259e1b651a7442a9e282a54fa9a9c9c4e1a4ed6df963ddb1eb420f41fbe.jpg)*花形の第4番卓より*
 
 藤田(憲)：全然ダメだね
 

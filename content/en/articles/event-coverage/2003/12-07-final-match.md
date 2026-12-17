@@ -44,7 +44,7 @@ archive_source:
   sha256: 3f7528769e8d4a0f152bef882efdd78db806d2cbeed32a10467e6a3f80dcc8e6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fin1.jpg)
+![](https://i.ormos.uk/45/80/45803414bdaa4f495ad8d04e65241e689f7f1f1c1400d0851b79ba4efbc6e410.jpg)
 
 They were the two names you could instantly recognize from the Top 8 list. Blech won Grand Prix Genova a while ago and Hamon has been on a Kamiel-or-Kai-like rampage lately, winning a Grand Prix in this exact format and coming pretty close to taking the whole thing again in another Grand Prix and in the Top 8.
 
@@ -63,7 +63,7 @@ Blech imediatelly announced he would keep his hand, while Hamon took a full minu
 
 [Thoughtcast](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) (for three mana) gave Hamon two extra cards, including a Forest, his third different land. Reinhard played [Lodestone Myr](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr) and guessed Hamon's next play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fin2.jpg)
+![](https://i.ormos.uk/cc/18/cc1889aa0323ba726de11df2a1bb1e89fa5500938612e910fa39cef6e1822ad4.jpg)
 
 Reinhard: "Here comes the Shaman..."
 
@@ -81,7 +81,7 @@ Hamon smiled and they began discussing the game.
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fin3.jpg) Blech's fortune didn't improve with the start of the second game. he had to take a mulligan. Although he tried to keep a straight face it was obvious he wasn't happy with the second as well. He dropped on the table and announced a second mulligan.
+![](https://i.ormos.uk/3d/b1/3db1a2e0d7674e4f1471ed4d08632d0d0bda1d85d4f1a99a6c73dc4e39792ee5.jpg) Blech's fortune didn't improve with the start of the second game. he had to take a mulligan. Although he tried to keep a straight face it was obvious he wasn't happy with the second as well. He dropped on the table and announced a second mulligan.
 
 Yann: "I'm sorry."  
  Reinhard: "There is nothing you can do about it."
@@ -108,7 +108,7 @@ Reinhard: "You want to kill me with some kind of combo?"
 Reinhard: "This is just like Extended. You just sit back and watch your opponent do things."  
  Yann: "Yup."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fin4.jpg)
+![](https://i.ormos.uk/0b/51/0b51299ae7a4bcd7685872c091fc268c8ae02dc73b2ee5d78882c033d9d28968.jpg)
 
 [Domineer](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer) stole [Frogmite](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and Hamon used the Red Zone to balance the life totals. Blech sighed and played another land. He now had seven, but nothing else, apart from [Myr Retriever](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever). Hamon stopped using his Augur to draw cards and started swinging with it.
 

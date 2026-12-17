@@ -58,7 +58,7 @@ Early plays from both players, with Reyes filling his board with Ash Zealot, Bor
 
 From here, Hu went big with his threats, taking to the skies with a pair of Desecration Demons. These Demons were kept at bay initially through some timely sacrifices, but they soon broke through. A Gray Merchant of Asphodel dropped Reyes to four life, clearing the way for one attack from a lone Demon to finish things off.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpdfw13/qf_hu.jpg)
+![](https://i.ormos.uk/bf/48/bf482129b503edb5a2188a8353e431b4ae5d26562a5c0178a44ba5c3e84d3e35.jpg)
 
   
 *Haibing Hu* 
@@ -67,7 +67,7 @@ From here, Hu went big with his threats, taking to the skies with a pair of Dese
 
 Game 2 opened as a game of point-counterpoint, as Reyes played creatures only to have them destroyed by Hu. This trend ended abruptly when Reyes resolved a Xenagos, the Reveler, on his fourth turn, spewing out the first in a string of hasty Satyrs. This stream of creatures proved to be quite a problem for Hu, who was lacking a Hero's Downfall to deal with the Planeswalker. He tried to set up the beginnings of a token army of his own with a Pack Rat, but it didn't even get to activate once before Hu conceded to the hole he was in. Xenagos, three Satyrs, two Boros Reckoners, and an Ash Zealot were a significant upgrade over the lone Rat.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpdfw13/qf_reyes.jpg)
+![](https://i.ormos.uk/c1/4b/c14b7d98bdfd3afbaba4d754b03ffc8a497fcb4269de2d185d80f3d4f67dad67.jpg)
 
   
 *Carlos Becerra Reyes* 
@@ -80,7 +80,7 @@ A first-turn Thoughtseize remedied the problem of the third game, stripping a Xe
 
 Gutierrez mentioned in his player profile how good he thought his massive number of discard spells were in this event, and the first game of this match was the perfect indicator of why. A Duress and a pair of Thoughtseizes ravaged Manfield's hand, leaving him with just an Essence Scatter and two Revelations in his hand. Still, when a flurry of discard still leaves a Revelation in hand, the cards lost become moot. Manfield simply used his remaining copies of Revelation to dig through his deck. This eventually found him a Supreme Verdict to clear away the Baron, though it had dealt him quite a bit of damage, dropping him all the way to nine life. A follow-up Desecration Demon was also locked in a Detention Sphere, providing yet a bit more protection for the imperiled Manfield.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpdfw13/qf_manfield.jpg)
+![](https://i.ormos.uk/25/72/2572fbe75de3ed961c0dd33708bb5bbaad507888a8c77a9a9312741ffa48aa23.jpg)
 
   
 *Seth Manfield* 
@@ -111,7 +111,7 @@ Fortunately for him, his deck was kind, providing a Detention Sphere. Interestin
 
 That illusion of control was quickly shattered. Gutierrez put Manfield to some difficult decisions. A Pack Rat forced Manfield to eventually throw his Jace away looking for cards. Later, he was forced to make a difficult decision on Pithing Needle opting to lock out Mutavault, as opposed to the Pack Rat. When a Desecration Demon came down soon thereafter (off of the top of the deck), Manfield was bitten by his own Needle, unable to activate his own Mutavault to defend for a turn. This rapid shift in fortunes sent Manfield reaching for his sideboard for the final game.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpdfw13/qf_gutierrez.jpg)
+![](https://i.ormos.uk/84/ea/84eae3598d7c8011f179feb89a67128a4c153713a53a8bd62d9bea70f3923a4c.jpg)
 
   
 *Marlon Jacob Avila Gutierrez* 

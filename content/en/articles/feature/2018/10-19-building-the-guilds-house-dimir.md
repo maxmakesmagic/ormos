@@ -71,10 +71,10 @@ In the gallery below, you can see just a few of the pages this team created to g
 
 House Dimir is Ravnica's dark but open secret: the populace knows Dimir exists, but they pretend it doesn't. Secrecy is House Dimir's weapon and its best defense, and the guild is hidden even from itself. Dimir agents leave no trace of their covert activities, destroying the memories of witnesses to their crimes and even wiping their own memories of their completed assignments.
 
-[![](https://magic.wizards.com/sites/mtg/files/EaFC0wBQle.jpg)](https://magic.wizards.com/sites/mtg/files/EaFC0wBQle.jpg "")
+[![](https://i.ormos.uk/6f/92/6f927d640584bbf746a51c97cb72074099af700bf6286257fd00f52cfeefb0bb.jpg)](https://i.ormos.uk/6f/92/6f927d640584bbf746a51c97cb72074099af700bf6286257fd00f52cfeefb0bb.jpg "")
 
-[![](https://magic.wizards.com/sites/mtg/files/Kyif7ORyfn.jpg)](https://magic.wizards.com/sites/mtg/files/Kyif7ORyfn.jpg "")
+[![](https://i.ormos.uk/da/df/dadf4e7181b6d96ee280d9a1e9ca6f1d9d0df64af4f921720538a1a65f5974ba.jpg)](https://i.ormos.uk/da/df/dadf4e7181b6d96ee280d9a1e9ca6f1d9d0df64af4f921720538a1a65f5974ba.jpg "")
 
-[![](https://magic.wizards.com/sites/mtg/files/lUeTLl6a0F.jpg)](https://magic.wizards.com/sites/mtg/files/lUeTLl6a0F.jpg "")
+[![](https://i.ormos.uk/c2/e6/c2e6563cd0541add9fcd22966acc6105ee36a2cf15c900aaeacfcf4858fbeb5f.jpg)](https://i.ormos.uk/c2/e6/c2e6563cd0541add9fcd22966acc6105ee36a2cf15c900aaeacfcf4858fbeb5f.jpg "")
 
-[![](https://magic.wizards.com/sites/mtg/files/EaFC0wBQle.jpg)](#) [![](https://magic.wizards.com/sites/mtg/files/Kyif7ORyfn.jpg)](#) [![](https://magic.wizards.com/sites/mtg/files/lUeTLl6a0F.jpg)](#)
+[![](https://i.ormos.uk/6f/92/6f927d640584bbf746a51c97cb72074099af700bf6286257fd00f52cfeefb0bb.jpg)](#) [![](https://i.ormos.uk/da/df/dadf4e7181b6d96ee280d9a1e9ca6f1d9d0df64af4f921720538a1a65f5974ba.jpg)](#) [![](https://i.ormos.uk/c2/e6/c2e6563cd0541add9fcd22966acc6105ee36a2cf15c900aaeacfcf4858fbeb5f.jpg)](#)

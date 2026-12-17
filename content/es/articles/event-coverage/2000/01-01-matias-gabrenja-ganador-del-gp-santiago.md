@@ -44,7 +44,7 @@ archive_source:
   sha256: 20b8934d22718a42d907f0feba66b9688f91bb3c9cf919daec60c727e1e84ee4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/858a.jpg)*Matias Gabrenja*
+![](https://i.ormos.uk/ee/89/ee89fdcdda493dcc7a018e7fc404febb9e6462af7c3b9aa23bfe107c699773f7.jpg)*Matias Gabrenja*
 
 *¿Cómo se llama tu mazo, y porque elegiste jugarlo?*  
  El mazo se llama Mr. Wilson, porque pusimos el Obliterar en el Sideboar como una joda, como habían hecho algunos jugadores en Argentina jugando con una Coalition Victory también en el sideboard.  

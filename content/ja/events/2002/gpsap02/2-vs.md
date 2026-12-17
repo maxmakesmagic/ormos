@@ -333,7 +333,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a991.jpg">&#10;        <i>村瀬幸義</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/40/80/4080e6f4bf8f38d704a1b20282e682ad801295189aedbb0d21fa6e231ae65f8e.jpg">&#10;        <i>村瀬幸義</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 先攻は笹沼。だが、青緑同士の試合で非常に重要な要素である《野生の雑種犬/Wild Mongrel》を先に出せたのは村瀬であった。
 
@@ -374,7 +374,7 @@ render_recovery:
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a990.jpg">&#10;        <i>笹沼'地雷'希予志</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/c0/e6/c0e6bc43f5360e29851bb7f8ae9a502e47be651c4bcffa9ad7ae563567726288.jpg">&#10;        <i>笹沼'地雷'希予志</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 先攻村瀬は 1 ターンに《入念な研究/Careful Study》を打つとちょっと顔をしかめた（...森が無いよ...）。
 

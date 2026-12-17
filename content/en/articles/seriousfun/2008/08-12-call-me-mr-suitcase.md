@@ -122,7 +122,7 @@ Needless to say, I've been doing a lot of thinking lately about how to make this
 
 ### Opening Theme
 
-![Momir Vig, Simic Visionary](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Momir+Vig%2C+Simic+Visionary)
+![Momir Vig, Simic Visionary](https://i.ormos.uk/12/99/1299234fba08b6075a55b76c23c505087d1ecc9eed8994b80e275f2b7cb6db05.jpg)
 
 The first and most obvious way to narrow down card choices is to build decks around a particular theme. If I'm building a deck like my old who-knows-how-many-card green deck I'm looking at every green card I've got. But if I decide to build a Treefolk deck, or a [Mirrorweave](https://web.archive.org/web/20080812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave) deck, or a +1/+1 counter deck, suddenly the options get a lot narrower, and thus a lot easier to deal with.
 
@@ -140,7 +140,7 @@ Now, there's no way I'll have all the cards that come up, but Gatherer searches 
 
 ### Format Wars
 
-![Nacatl War-Pride](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nacatl+War-Pride)
+![Nacatl War-Pride](https://i.ormos.uk/83/f9/83f949d467a0194cdae92f6e3c4b2067bacb535befa74770bf4c970725f22f89.jpg)
 
 Building a deck is very different depending on what format you're building your deck for, naturally. I've sometimes built Block or Standard decks to avoid going through my entire collection, and Laura has kept most of her decks *Lorwyn* / *Shadowmoor* Block-legal just because the most recent cards are the ones she knows. That didn't stop her from putting a singleton [Nacatl War-Pride](https://web.archive.org/web/20080812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nacatl+War-Pride) in her Elf Warrior deck when she realized how awesome it would be with [Obsidian Battle-Axe](https://web.archive.org/web/20080812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obsidian+Battle-Axe) and [Bramblewood Paragon](https://web.archive.org/web/20080812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon)... and that, in turn, didn't make the deck a Standard deck, not really. It's a *Lorwyn* block deck with one *Future Sight* card in it... but it turns out that's not a tournament format.
 

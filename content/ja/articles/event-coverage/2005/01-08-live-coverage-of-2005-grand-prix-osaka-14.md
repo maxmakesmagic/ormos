@@ -46,7 +46,7 @@ render_recovery: []
 ---
 初日全勝で2日目に乗り込んだ**Triple Mulligan**と、予定通り？に初日全勝ではなく1分けで2日目へと進んだ**P.S.2.**のチームロチェスタードラフトをみてみよう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat12_1.jpg)*初日全勝からロチェスターに挑戦するTriple Mulligan*
+![](https://i.ormos.uk/7a/c4/7ac4b44f3f7b00f261c368af2db963a62ece9438010295ecf63bc5ae98dd40cb.jpg)*初日全勝からロチェスターに挑戦するTriple Mulligan*
 
 両チームのドラフト方法は**Triple Mulligan**が有田隆一をリーダーとした司令官方式。それに対して**P.S.2.**は3人ともが意見を交換しあう方式を採用している。**P.S.2.**の方式は慣れていないと3人の考えがごちゃまぜになり、チーム内で必要なカードをカットしあう、なんていう出来事も起きてしまう。だが、流石はマスターズ・ヴェニス優勝チームの3人。意思疎通もばっちりで順調にロチェスターを進めていった。
 
@@ -171,7 +171,7 @@ P.S.2.側にも《山伏の炎/[Yamabushi's Flame](https://web.archive.org/web/2
 
 **Pack 12**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat12_2.jpg)*初日を6勝1分けで勝ち上がったPS2*
+![](https://i.ormos.uk/45/e2/45e2c0a38780603002a3a5bdf4aff9eea70bd8ecec8e8960f7f92588e57946db.jpg)*初日を6勝1分けで勝ち上がったPS2*
 
 《風見の本殿/[Honden of Seeing Winds](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Seeing+Winds)》《大蛇の支援者/[Orochi Sustainer](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Sustainer)》《古の法の神/[Kami of Ancient Law](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law)》《引き込み/[Pull Under](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pull+Under)》
 

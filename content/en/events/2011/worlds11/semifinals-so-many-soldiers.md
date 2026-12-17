@@ -76,7 +76,7 @@ archive_source:
   sha256: c95dc4fccc617a1073a9f6e48a7570fcb9dd010a0722e1488d3a27378b46aa4f
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/sf1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/sf1)
 
   
 [Junya Iyanaga  
@@ -91,7 +91,7 @@ Richard Bland
 David Caplan  
 (Mono-Red) 
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/final)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/final)
 
   
 [Richard Bland  
@@ -118,7 +118,7 @@ Bland 1, Caplan 0
 
 "That was a lot of lands for a red deck," Caplan bemoaned, as he rifled through his sideboard.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/sf_caplan.jpg)
+![](https://i.ormos.uk/cf/ca/cfca8b5cd89fe475da6ee09a659a61954e410d20434c1d5b061b3f294f64f7d1.jpg)
 
 *David Caplan's post-board plan: take a lot of damage and have fewer creatures than the opponent. Wait, what?* 
 
@@ -146,7 +146,7 @@ Caplan started the second game with a [Stromkirk Noble](https://web.archive.org/
 
 Bland exiled [Koth](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth) with a [Celestial Purge](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Purge), but fell to 14 when Caplan summoned a [Chandra's Phoenix](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) and attacked with it alongside his Vandal. Bland gave his turn some thought. He had five land, one of which was a [Gavony Township](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Township), and his Pilgrim. Finally, he tried for a [Timely Reinforcements](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements).
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/sf_bland.jpg)
+![](https://i.ormos.uk/c6/a5/c6a596b7f782af8676d1ad3f39dae176572beeac7b493b22cce314283abe0a8a.jpg)
 
 *No [Koth](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth)s allowed on this table.* 
 
@@ -166,7 +166,7 @@ Caplan threw away his hand for six more, while Bland kept his seven. A [Stromkir
 
 Bland dropped a [Hero of Bladehold](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold) into play. Unable to kill the Hero, Caplan [Arc Trail](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Trail)ed the Splicer and the Pilgrim, and attacked with the Phoenix, enabling bloodthirst for a [Stormblood Berserker](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormblood+Berserker). Bland attacked with the Hero. The Noble and [Berserk](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Berserk)er teamed up to take it down, but Caplan took a fair amount of damage in the process. Bland followed combat by commissioning more Soldiers from an [Elspeth Tirel](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth+Tirel). The Phoenix knocked out Elspeth, but when Bland played a second [Hero of Bladehold](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold) on his turn, Caplan just laughed and threw out the handshake.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/sf_bland_caplan_outcome.jpg)
+![](https://i.ormos.uk/63/70/6370e1332758da457f6afb9d3282a070e5d6e8b4f46a2c9be48898363e7bd42e.jpg)
 
 *Caplan knew his chances were slim, as he congratulates Bland on his semifinal win.* 
 

@@ -48,7 +48,7 @@ render_recovery: []
 
 *   [View the Draft](https://web.archive.org/web/20000101000000/http://archive.wizards.com/eventarticle.asp?event=PTNY0001&name=922dr1a)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/754.jpg)
+![](https://i.ormos.uk/7b/66/7b6605922506f60675a015d791046f8f9b36622d83a3090596caff79369f1e24.jpg)
 
 Game one of Mike Turian against Dave Williams saw the players trading damage and life-gain. Dave has a Soul Charmer, and used a Flameshot, and a Cho-Manno's blessing to hold off Mike's dangerous looking board of Stormwatch Eagle, Rootwater Commando, and Highway Robbers. With both players reduced to only one creature in play, and a couple of cards in hand, it seemed that Dave Williams had gained the ascendancy, when he cast both a Defiant Falcon, and a Lightbringer. Mike wasn't going to roll over so easily, and he drew a Massacre before the Defiant Falcon became active. As Dave had a Plains in play, this allowed Mike to cast it for free, bouncing his Stormwatch Eagle, and using his available mana to bring out a Sailmonger. This game was real cut and thrust, however, and Dave first stabilized with a Seal of Fire and a Crossbow Infantry, and then gained the positional edge with a Ramosian Captain. Dave had quite a few rebels remaining in his deck, but not many of them fly, so Mike's Stronghold Zeppelin and Stormwatch Eagle were still a real threat. Dave found it difficult to race the flyers, as Mike played out a couple of 2/2 chump blockers, and used a Steal Strength. When Dave was down to five, Mike sealed the victory with a Jolting Merfolk, enabling him to tap both Dave's Nightwind Glider and Ramosian Captain, and attacked for the win with the Zeppelin and the Eagle. 
 
@@ -58,7 +58,7 @@ Mike Turian defeats Dave Williams 2-1
 
 It's Mike's teammate Gary Wise who got a good start in game one of his match against Bob Maher. He played out his Rathi Fiend early on, which would enable him to search out mercenaries from his deck. Bob also got out a searcher in the form of a Seahunter, but he only has four Merfolk - two Rootwater Commandos and two Darting Merfolk, which are not nearly so powerful as Gary's rebels. Despite this fact, they enabled Bob to hold to hold off Gary long enough to get out a Stronghold Zeppelin. Bob gained a large temporal advantage with a Withdraw, immediately killing a Skulking Fugitive and bouncing the Rathi Fiend. One of Bob's most powerful cards in this match is the Pit Raptor, as it's black, his spot removal has no effect, and Gary is really short on flyers, so he can't block the Raptor. When Bob drew this card it turned out to be the deciding point in the game, Gary tries to race with a Bog Smuggler, but with Bob dealing seven a turn, and Gary only two, there was only ever one winner. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/753.jpg)
+![](https://i.ormos.uk/fe/de/fedea696593ce228da7a2da56c02d2239ea8bae380ec1f84707ffc37c04224ec.jpg)
 
 Bob Maher had to mulligan twice at the start of the second game, and this turned out to be a decisive factor. Down a couple of cards, and without a single Swamp, he still managed to put up a decent resistance, until Gary drew a Defiant Falcon, allowing him to search for Rebels. Still without a Swamp and facing a growing horde of Fresh Volunteers and the like, Bob was forced to first chump block, and then concede. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 017c650cf3408398bf9054ad68bff0bc41b2eb344b461bf21e894e19b3f6960a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/404.JPG)
+![](https://i.ormos.uk/27/fa/27faa6ae6e503fb8067054ad93675f321ab60ab4f9256ae7506d8382593499c2.jpg)
 
 This matchup is favorable for the Rickard Österberg's Accelerated Blue deck. The first game should hand the advantage to Raphaël Levy's Replenish deck, but after siding the Machinists and Annuls swing the balance heavily towards the other side. However, with Daze in the sideboard Levy has a good chance of winning if he holds his serve in games 3 and 5, assuming he wins game 1.
 
@@ -58,7 +58,7 @@ Levy 1 Österberg 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/399.JPG)
+![](https://i.ormos.uk/17/fb/17fb2e2847d7e2358b93835aa267556517e15cb5415bcf653584e1da25f09bdd.jpg)
 
 Raphaël spends some time moving between siding in his Cursed Totem or keeping Seal of Removal - the problem being the machinist. I believe that the Totem is the correct choice as it allows you to fade out Morphling, stop the Machinist working and Masticore shooting your enchantments. For this game he decides on the Seal. Rickard takes out 3 Treacheries (not 4), 2 Kegs and 3 Masticores are also left in the board.
 
@@ -80,7 +80,7 @@ No sideboard changes now from either player.
 
 Rickard's opening hand is really good and by turn four he had 2 Islands and 2 Ports on the table. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/401.JPG)
+![](https://i.ormos.uk/ad/55/ad554a4a296c3784364665f9e0b8d1855b237bf19399c9c146dd551b5fcd2c2c.jpg)
 
 The first spell is cast by Levy who, having been ported once, attempted to lay an Attunement which was duly Annulled. In his nest turn a Frantic was Miscalculated and Levy missed a land drop. The turn after another Frantic is Counterspelled and Levy once again misses a land drop. Österberg then casts Opportunity in his main phase and drops a Stronghold Machinist with once blue mana spare. Levy's Parallax Wave is then Annulled, a Scrying Glass hits the table and the Machinist sets about preventing anything from getting through. Raphaël is not going to give up that easy though because Rickard might have had no actual counterspells in hand. In his next upkeep a little rules problem occurs though as Österberg makes a slip in his knowledge of the rules: Still lost in fifth edition the Swede forgot you could float mana through to the draw phase from the upkeep, so he said "So you burn then" when Levy had done so, then drawn a card. Unfortunately for him suggesting that his opponent should take mana burn implies that he has no fast effects before the main phase - so Levy could take the burn without getting ported a second time and had one more mana than usual in his main phase. Still facing down the Machinist though, Raphaël conceded when, on Casting a Lilting Refrain, Rickard tapped a Scrying Glass to view his hand - he obviously new he couldn't win and didn't want to show some of his sideboard choices.
 
@@ -90,13 +90,13 @@ Levy 2 Österberg 2
 
 Raphaël says "How many Ports do you draw each game?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/403.JPG)
+![](https://i.ormos.uk/58/44/58444465b62f9848860abed40f25a412803b7ae83b9130deaa9b9a6ddb2fe09f.jpg)
 
 They both then mulligan down to six and Raph opens up with an Adarkar Wastes. This time though it is Raphaël who gets 2 ports by turn 3! In the meantime a Scrying Glass has been Dazed. 
 
 On turn four if Raphaël had drawn an Island he could have cast Tide with Daze backup and secured the game, but he doesn't. However if he Frantic Searches he still can, but the Search is Counterspelled. From this point it looks like Rickard will win because Raphaël missed two land drops and when he did draw land it was non-blue. A Scrying Glass is no active and Rickard sees that Levy has 2 Tides, a Frantic Search and an Opalescence, but his Adarkar Wastes has been destroyed by a Dust Bowl, so he has no sources of blue at all. The Opalescence manages to find the table, then a Masticore is laid from the other side, the Swede knowing that Raphaël has no fantastic card in hand at this stage. The Frenchman draws an Island and casts Frantic Search though and if he hits a Replenish he will win, but he draws two land and discards two non blue mana sources.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/402.JPG)
+![](https://i.ormos.uk/13/18/1318f688f4ea20a972c6a3135ec2085ac1415a85831f3bbc3a71201b22283f98.jpg)
 
 Rickard forgets to pay the upkeep on his Masticore! He is then Ported twice. Levy then draws a Replenish and plays a Tide to try and flush out a Counterspell and he does, but a Daze deals with and the Tide hits. A tenth turn Replenish then strikes and Raphaël makes it through to the final.
 

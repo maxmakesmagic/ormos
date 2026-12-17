@@ -213,7 +213,7 @@ So, what goes in their place? Well Gavin, I'm glad you asked yourself!
 
 The other card I want is [Searing Blood](https://web.archive.org/web/20140311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood). Now, it's true that this card isn't great against control decks. However, it's so strong against beatdown and midrange that it's worth it. Killing a creature and sending 3 points straight at your opponent is really powerful; it both pushes your creatures through and deals damage to your opponent. And while it is bad against control, a lot of the time the control player will tap out for an Elspeth to defend against you—giving you a perfect opening to kill off your opponent's tokens for value. I'm willing to commit and play four copies.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)](https://web.archive.org/web/20140311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet)
+[![](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)](https://web.archive.org/web/20140311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet)
 
  
 

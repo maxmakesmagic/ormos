@@ -114,7 +114,7 @@ render_recovery:
   - Zombie Cannibal
   occurrences: 77
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a915.jpg)
+![](https://i.ormos.uk/91/82/91821bad77c82652b2c8a0e7833ea5617b0d11782229315e3d000c069f3a0d8a.jpg)
 
 When I found Jelger he had already made two picks: Dirty Wererat and Ember Beast. But I could follow him from the third booster on. His third pick was Aven Cloudchaser over Rabid Elephant, Sandstone Deadfall and Krosan Avenger. So he's choosing between three colors now. He then picked Crypt Creeper over Mad Dog and Halberdier over Second Thoughts or Morgue Theft. He went on to pick Bloodcurdler over Aven Archer before the picks became easier and he picked Embolden, Angelic Wall, Aven Flock and some other cards.
 

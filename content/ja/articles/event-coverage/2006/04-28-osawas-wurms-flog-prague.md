@@ -207,7 +207,7 @@ Aaron Brackmann, 3-0
 
 ……今日は本当にありがとうございました。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/qf_derosa2.jpg)*Antonino De Rosa*
+![](https://i.ormos.uk/44/38/443831f85c0c26c16c4d1157c9322437a4b437b02753ca4fbb7bb306f370374f.jpg)*Antonino De Rosa*
 
 これは、決勝ドラフトを終えた瞬間に中村 修平（大阪）が口走った言葉である。
 
@@ -230,7 +230,7 @@ Aaron Brackmann, 3-0
 
 ちなみに、決勝ラウンドに進んだもう一人の日本勢である大澤 拓也(神奈川)のビートダウンデッキは素晴らしいクオリティである。準決勝以降に彼の試合をお伝えできるだろうという期待のもと、準々決勝の4カードの中でもっとも注目を集める「テレビマッチ」の模様をお伝えしている次第である。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/qf_nakamura.jpg)*中村 修平*
+![](https://i.ormos.uk/2c/79/2c790d9280d40cb826277518fcf2bb915a6ba821bb65cf41215bf820f92dfe88.jpg)*中村 修平*
 
 さて、中村の第1ゲームだが、後手De Rosaがダブルマリガンの末にワンランドの手札をキープせざるをえない展開で、3ターン目に《ケンタウルスの護衛兵/ [Centaur Safeguard](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Safeguard) 》をディスカードという有様。他方の中村は1/1飛行の《哀悼のスラル/ [Mourning Thrull](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mourning+Thrull) 》と1/1タッパーの《妨害の公使/ [Minister of Impediments](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minister+of+Impediments) 》に続ける形で3/3飛行の《議事会の乗馬兵/ [Conclave Equenaut](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Equenaut) 》を「召集」によって5ターン目に呼び出すという好スタート。みるみるうちにDe Rosaのライフは削り落とされていった。
 
@@ -248,7 +248,7 @@ De Rosaはなんとか《スラル》を《鷹》で相討ちにとり、《乗�
 
 ### Game 2
 
-![Minister of Impediments](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Minister+of+Impediments)
+![Minister of Impediments](https://i.ormos.uk/b7/c9/b7c916e2d0074911dfe8dc7adba4ea12e8b4dd60ba4321a4ffbcb81c64a9ee2a.jpg)
 
 第1ゲームを獲得したことによって、中村のプレイはいつも以上に冴え渡った。少しマナトラブル気味の立ち上がりとなったものの、Antonino De Rosaの攻めをのらりくらりとかわし、仕掛けるタイミングをうかがう。
 
@@ -280,7 +280,7 @@ De Rosaはギルドパクトで3枚の《蒸気核の奇魔/ [Steamcore Weird](h
 
 ともあれ、爽快な「あなたに《火の玉/Fireball》！」系のフィニッシュで星を取り戻したDe Rosaは機嫌よく、
 
-![Demonfire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonfire)
+![Demonfire](https://i.ormos.uk/9c/e2/9ce2906d2a4de39a4593f155f93ee786eaffdc8c0225a96492ef8e387b4b2918.jpg)
 
 **De Rosa**　「ちょっとトイレいってきます！」
 
@@ -320,7 +320,7 @@ De Rosaが《蒸気核の奇魔》と《オーガの学者》を召喚すれば�
 
 そして、中村はとあるカードを引き当ててじっくりと考えこんだ。その1枚、《小柄な竜装者/ [Wee Dragonauts](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wee+Dragonauts) 》をプレイして墓地の《謎の幻霊/ [Enigma Eidolon](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Eidolon) 》を手札に戻し、《暴君》の能力で《一時しのぎの協定/ [Palliation Accord](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palliation+Accord) 》をバウンス。さらに《鉱岩流液獣/ [Petrahydrox](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petrahydrox) 》を召喚してDe Rosaのブロッカーをバウンスし、たったいま拾い上げたばかりの《幻霊》をここでプレイ。さらに誘発された《暴君》のバウンス能力によってもう一体のブロッカーを排除し――勝利の一撃を叩き込んだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/jqf1_1.jpg)
+![](https://i.ormos.uk/87/30/873020455c2f9dda4ab9ede3b8792c0a14e8c818acd70384387fee942a23e0fb.jpg)
 
 De Rosaは中村 修平に右手を差し伸べて勝利を祝福し、第5ゲームという肝心の試合で16枚ものランドをドローしつくしてしまったことを呪った。中村に猶予時間をあたえたのは、中盤以降のDe Rosaのドローの澱みだったのかもしれない。18枚の土地を投入するという選択が凶と出てしまったのか。
 
@@ -499,7 +499,7 @@ De Rosaは中村 修平に右手を差し伸べて勝利を祝福し、第5ゲ�
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/jf1.jpg)*大澤 拓也*
+![](https://i.ormos.uk/a0/0d/a00d0c253cb740643f956bc2569f4be6b521e21f334995ea4f2cd3134449f650.jpg)*大澤 拓也*
 
 どうして大澤 拓也というプレイヤーがここまで勝ち上がって来れたのか？　
 
@@ -536,7 +536,7 @@ De Rosaは中村 修平に右手を差し伸べて勝利を祝福し、第5ゲ�
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/jf2.jpg)*アーロン・ブラックマン（ドイツ）*
+![](https://i.ormos.uk/84/bd/84bd369b1aa3415b8c78728c1576efba41ae5f60eeb6564a1cbc672485754f00.jpg)*アーロン・ブラックマン（ドイツ）*
 
 ダイスロールで先手をとったのはAaron Brackmann（アーロン・ブラックマン/ドイツ）。彼も大澤と同い年となる21歳の大学生で、はじめてのプロツアー決勝ラウンドにしてここまでのぼりつめてきたという新鋭である。彼は青緑をベースに、3体の《シラナの星撃ち/ [Silhana Starfletcher](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhana+Starfletcher) 》や2枚のバウンスランドのサポートを得て赤や黒の優秀なカードをちりばめている。
 
@@ -585,7 +585,7 @@ Aaronが特に何もアクションを起こせずにターンを終えると、
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/jf3.jpg)*大澤を見守る仲間たち*
+![](https://i.ormos.uk/76/23/76237c37093d74259f3e5c2e5628ec05f5027baed44a28932277a605b9f2b45a.jpg)*大澤を見守る仲間たち*
 
 しかし、栄光のプロツアーチャンピオンへの道のりは生半可なものではない。ここで大澤を襲うのが試練のダブルマリガン。やはり甘くはない。
 
@@ -603,7 +603,7 @@ Aaronが特に何もアクションを起こせずにターンを終えると、
 
 2/2のうち一体は再生能力をもった《トロール》に一方的に殺されてしまうことを承知でAaronは全軍突撃を敢行し、大澤の残りライフを3点にまで削り落とした。しかしながら大澤は後続として4/4の《細胞質の根の血族/ [Cytoplast Root-Kin](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cytoplast+Root-Kin) 》をプレイし、これによって《トロール》も3/3へとサイズアップを果たした。
 
-![Streetbreaker Wurm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Streetbreaker+Wurm)
+![Streetbreaker Wurm](https://i.ormos.uk/c9/63/c963e054ef896206f088b37f17c81b08856f1a934e282f3dc961c2004252d4be.jpg)
 
 Aaronは《隠れ潜む密通者/ [Lurking Informant](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Informant) 》を呼び出してみるのだが、ここへむけて大澤は《薄暗がりへの消失/ [Douse in Gloom](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Douse+in+Gloom) 》を唱え、除去の成功とともに残りライフを5点にまで回復。こうなると、とうとう大澤の最大の長所でもあるファッティの群れが押し寄せる時間となり、4/4《血族》でアタックを通してから、「移植」して6/5《ゴルガリの腐れワーム/ [Golgari Rotwurm](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rotwurm) 》を召喚する。
 

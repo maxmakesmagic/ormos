@@ -54,7 +54,7 @@ render_recovery: []
 ---
 *Josh Bennett*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/965.jpg)
+![](https://i.ormos.uk/80/55/80558413e70e41790c89ae7d837e0221962aaf3fcdd53dda27ef61f6890db653.jpg)
 
 Everyone likes a theme battle, and this round it was Duelling Websites. One could practically hear the banjoes in the air as the auslanders, ABU, took their seats. They were well-rested after their two byes. However, they couldn't rest easy. Champion.com had won their first two rounds on skill alone.
 
@@ -62,7 +62,7 @@ Williams couldn't help but crow as he flipped up his opening hand. He had four b
 
 He used those tools to good effect, bringing out Pincer Spider, Coalition Honor Guard, and Serpentine Kavu, halting an assault of bears from Ngan Shing Hong.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/964.jpg)
+![](https://i.ormos.uk/d4/7f/d47f498c9d35bc87d56b61625a102274b2cf6b65d7fffb24ba9cee4b74f847a6.jpg)
 
 Next to him, Chris Benafel was incredulous when his first two fliers met a pair of Excludes from Au Yeung Hon Ming. Still, he had plenty of reserves, summoning Dromar and Waterspout Elemental. Au Yeung wasn't out of gas, though. He had a kicked Faerie Squadron and a Silver Drake, and bounced Dromar with Angelic Shield. Benafel joked that he must have another Exclude. Au Yeung showed him Undermine instead. Benafel practically fell out of his seat.
 
@@ -74,7 +74,7 @@ Dave Williams was mired in his game against Hong. His Cloaked Llanowar Knight di
 
 In Ho's second game against Clegg, he had the upper hand early, with a Cloaked Razorfoot Griffin causing Clegg no end of difficulties. Matters were made worse by Ho's Crimson Acolyte. He needed a banish, and in a hurry. He drew only more ground creatures, not enough to race Ho.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/963.jpg)
+![](https://i.ormos.uk/2e/76/2e7656eb01a4e7069c530247526a1d49550914e99e8647b9d4e18e2137c18b25.jpg)
 
 Hong had finally stabilised against Williams. He had to fall to one to do it, but Williams's draws were co-operating, yielding land. He only found more creatures after Hong's spot removal had decimated his team. By then, Hong's Duskwalker had put on a new pair of beat-you-up boots.
 

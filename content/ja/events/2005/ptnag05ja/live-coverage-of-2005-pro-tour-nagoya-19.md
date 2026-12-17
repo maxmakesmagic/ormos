@@ -151,7 +151,7 @@ render_recovery:
 ---
 昨日から通して 4 回目のロチェスターが終了し、ラウンド 10 を迎えるプレイヤー達。数あるプレイヤー達の中から、第 4 ドラフトで 1st Pod にいた彼ら、 Soh と小室の対決をお送りしたいと思う。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm10_2.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/97/31/9731ed324940d9232ec4ac556dd374daa271c8c3cbb773fd078f6e3afcdf97fc.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 この Sohという若者が実力のあるプレイヤーであることを、皆さんはご存知だろうか。昨年度の世界選手権でベスト 8 に入り、 MO (Magic Online)でも高レーティングを誇る彼はマレーシアの英雄であり、しかも現在高校生と言う前途有望株なのである。
 
@@ -179,7 +179,7 @@ render_recovery:
 
 ひどく慎重にゲームをプレイする小室が印象的だ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm10_1.jpg">&#10;      <i> Terry Soh </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e5/0f/e50f22d98bba2df2ff54b353139d2439cd45fcffd7d64e5d8f0013ed8beb261c.jpg">&#10;      <i> Terry Soh </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 兎に角、《飢えたるもの、卑堕硫》の能力を転生つきのスピリット・クリーチャーを交えて安全確認しつつ、 Soh の手札が 0 になった所で《忌まわしい笑い》で場を一掃。
 

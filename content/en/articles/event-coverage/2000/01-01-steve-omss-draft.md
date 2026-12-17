@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/136.jpg)
+![](https://i.ormos.uk/ce/8b/ce8ba8e9948ac75bc1e554a4260dfd374aa1b7c5a9e8cc787071982b4a08eadd.jpg)
 
 Steve O'Mahoney-Schwartz is one of the most successful Grand Prix players of all time - no one has won more and only Alex Shvartsman has more Top 8's. With just three rounds left in Grand Prix Boston, he found himself drafting at table 2 with Stephen Hope feeding him and hometown favorite Dave Humpherys on his left. 
 

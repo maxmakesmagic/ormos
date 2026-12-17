@@ -37,7 +37,7 @@ archive_source:
   sha256: f8acfff2165e150aaf4b6a9964fdb67ea230b5361209fa671d6a9a734177b582
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/899.jpg)*Nicolaï Herzog vs. Oliver Braun*
+![](https://i.ormos.uk/80/a7/80a76922aae9ca782c01bccad1b4dfe756133e983f112b5e86b8d84b4a5fed36.jpg)*Nicolaï Herzog vs. Oliver Braun*
 
 ### Game 1
 
@@ -53,7 +53,7 @@ Nicolaï Herzog 1 - Oliver Braun 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/898.jpg)*Oliver Braun*
+![](https://i.ormos.uk/33/64/33641a5a17ea991de1647e3525d2bbaf2cdf148d5aba94e2f51678658878759d.jpg)*Oliver Braun*
 
 Once again Nicolaï went first, and Braun played a Druid Lyrist on his first turn. He had sided this in to deal with Nicolaï's Kirtar's Desires: Herzog didn't cast anything for a while, and the Druid Lyrist brought him to seventeen life before he finally cast an Aven Windreader. Oliver killed the flyer with a Thermal Blast and attacked again.
 

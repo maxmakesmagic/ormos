@@ -44,7 +44,7 @@ archive_source:
   sha256: 5a989dcf244da4aebd2054ffc2eaacff9d256c246ca64f2b2f294f7252feae01
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a844.jpg)
+![](https://i.ormos.uk/ed/6b/ed6bc767372981c6dc82b9e8da67d7be712266da1765cacc79e9b451f665ec30.jpg)
 
 Gary and Dougherty are Your Move Games teammates, a group that had an incredible season on the Pro Tour this year. It will be interesting to see how this match plays out, since YMG are known as Constructed specialists, and are not particularly known for high finishes in draft tournaments. Additionally, there's a little more riding on this match, since Justin Gary is on the United States team, and every match he plays factors into the team's chances of making the finals.
 
@@ -70,7 +70,7 @@ Dougherty- "Yes, I'd like to thank the public for such a ridiculous card in Limi
 
 Gary mulliganed his opening hand. Dougherty had a second turn [Gempalm Strider](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Strider), and Gary played a morph. The Strider came through for two damage, and Dougherty played a morph of his own. Gary's morph swung back to keep pace, and he ended his turn with four mana untapped. Dougherty drew, and cycled [Wirewood Guardian](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Guardian) to get a fourth land. [Dragon Shadow](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Shadow) went on the Strider, which couldn't attack quite yet since it was tapped down by [Choking Tethers](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choking+Tethers).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a842.jpg)
+![](https://i.ormos.uk/71/88/71887b9e07d593be2b5c824d8b3785724717138ad447c706afa44782bea0d47d.jpg)
 
 Gary played [Zealous Inquisitor](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Inquisitor), which died to Dougherty's [Misery Charm](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misery+Charm). The Strider attacked for three, and Dougherty played a second morph. Gary's morph got through for another two points of damage, and he tapped out for [Grassland Crusader](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grassland+Crusader). Dougherty now attacked with his whole team, dealing seven damage total to bring Gary down to eight. [Symbiotic Elf](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Elf) came out to give Dougherty a little more pressure. Gary used [Temporal Fissure](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Fissure) to bounce the Strider, which was an effective answer to the [Dragon Shadow](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Shadow) problem. 
 

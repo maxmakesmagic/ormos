@@ -97,7 +97,7 @@ Helmut sided out Catalyst Stone and Wonder for Grizzly Fate and Bearscape, altho
 
 ### Game Two
 
-![](https://www.wizards.com/sideboard/images/gplon02/967.jpg)
+![](https://i.ormos.uk/1a/c8/1ac80b35b09c6b9296f605eb0cab17f61f6a0cf9b536e69e0333fa1353fbe129.jpg)
 
 Summersberger went first and again there were no mulligans. The first plays were a Catalyst Stone from the Austrian and a Nantuko Shade for the Englishman. Helmut cast Quiet Speculation, but he didn't have Grizzly Fate instead getting two Roar of the Wurm and a Deep Analysis. Jonny cast his Crypt Creeper again and had a Slithery Stalker for Summersberger's Roar of the Wurm.
 

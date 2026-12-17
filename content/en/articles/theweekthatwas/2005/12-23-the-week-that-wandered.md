@@ -708,7 +708,7 @@ Rome is an important event in that it was potential Hall of Famer Tommi Hovi's '
 
 Rome also marked Olle Rade's fifth trip onto the Sunday stage. He was the first player to reach that milestone – something only 13 other players have been able to accomplish since. Filling in holes like that will be a satisfying part of my Historian role. 
 
-![Force of Will](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
+![Force of Will](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)
 
 Speaking of satisfying, I had a great moment going through old video. I was looking through the footage from 1996 U.S. Nationals and was watching a match between Matt Place and eventual champion Dennis Bentley to determine who would advance to the finals. Place had been playing Turbo Stasis all weekend and the deck was the talk of the tournament because of its favorable matchups against the scourge of the tournament scene at the time – [Necropotence](https://web.archive.org/web/20051223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence), which was being played by Bentley.
 
@@ -929,7 +929,7 @@ When Pro Tour-Los Angeles rolls around ([on its new date](https://web.archive.or
 
 “I used it at the GP expecting large amounts of MBA and WW, but the MBA didn't really show up," Yurchick said. "It is very good in those matchups as it deals with all of the important equipment cards, a.k.a. Jitte. For the PTQs I would still run it maindeck, as there should be large amounts of those decks present. For something like a Grand Prix I think it can be safely moved the sideboard. Kirin trumps everything anyways, and cutting ([Manriki-Gusari](https://web.archive.org/web/20051223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manriki-Gusari)) allows for something like Hokori to be run main, which is critical against the control decks.”
 
-![Opal-Eye, Konda's Yojimbo](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opal-Eye%2C+Konda%27s+Yojimbo)
+![Opal-Eye, Konda's Yojimbo](https://i.ormos.uk/2d/e2/2de2eaff6c5d93263e9eab29d12c863498dce71c5788ff68a8fb984b08f89202.jpg)
 
 Adam was quick to point out that the equipment card wasn't entirely dead against control as it served to make a key guy live through [Hideous Laughter](https://web.archive.org/web/20051223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter) and, occasionally, [Kagemaro, First to Suffer](https://web.archive.org/web/20051223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kagemaro%2C+First+to+Suffer). [Opal-Eye, Konda's Yojimbo](https://web.archive.org/web/20051223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opal-Eye%2C+Konda%27s+Yojimbo) – another legend that did not see a lot of play early on in the format – has been an MVP out of Yurchick's sideboard, and apparently it is catching on.
 

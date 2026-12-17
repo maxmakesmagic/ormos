@@ -48,7 +48,7 @@ render_recovery: []
   
   
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf3)
 
   
 [Quarterfinal  
@@ -65,7 +65,7 @@ Puerto Rico
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/sf1)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/sf1)
 
   
 [Quarterfinal  
@@ -85,7 +85,7 @@ Spirits were high on both sides with the teams joking, posturing, and generally 
 
 English was only spoken when speaking to opponents as the lingua franca at the table. Spanish and Croatian carried between the members of their respective teams except when a comment was meant to be heard by the opponent.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/PR-Cro-Flags.jpg)  
+![](https://i.ormos.uk/fd/90/fd90da046acdaac7a5356fbc5fc70851457dca6617794218f2949ad49fc1b196.jpg)  
 *Puerto Rico and Croatia face off in the Quarterfinals of the first ever World *Magic* Cup.* 
 
 ### Game 1
@@ -106,14 +106,14 @@ Gabriel drew for the turn, and cast [Gitaxian Probe](https://web.archive.org/web
 
 Sucic 1, Nieves 0
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/PR-Cro1.jpg)  
+![](https://i.ormos.uk/41/42/41429b7ac45cfe9165836cbefbe635de86c787b324c1fe8ca8109eb49d183cb2.jpg)  
 *Puerto Rico and Croatia battle through their three matches as their fourth players watch on and offer advice.* 
 
 Meanwhile, Puerto Rico had already won the first game of Block and it looked to be on the verge of winning Modern as Croatia sat precariously at 3 life, facing down a robotic army from the Affinity deck. The Croatian team, aside from Stjepan, were focused on that match as they tried to salvage the win. Both sides become focused on the match as the Croatian player cast [Cryptic Command](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) to tap down the robot army. With life 11–1 in favor of Puerto Rico, the game was at a critical juncture, and after much consideration and careful play it was Puerto Rico who won the first game of that match.
 
 Puerto Rico went up 2–1 in games for the Quarterfinal without a match yet decided.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/QF%20PuertoRico.jpg)  
+![](https://i.ormos.uk/3a/ba/3abaaa79076203ed5db968e614cb1c01fbf59d1f4ccb70088bc6eb0597e1a2fb.jpg)  
 *Puerto Rico after the first games of their respective matches.* 
 
 ### Game 2
@@ -122,7 +122,7 @@ Gabriel chose to play for Game 2, drawing his seven and quickly mixing them back
 
 Stjepan laid the Nexus and passed back. Gabriel untapped and laid an [Island](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). Stjepan drew, then activated the Nexus and swung for 1 poison. Gabriel drew, laid another [Glacial Fortress](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Fortress), tapped his [Island](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and cast a [Delver of Secrets](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/QF%20Croatia.jpg)  
+![](https://i.ormos.uk/75/fa/75fa5c6a956a4e47b819694e6aa4fb3560a538eeea1c21d2e0af2e98d32c836f.jpg)  
 *Team Croatia discusses its options.* 
 
 On Stjepan's turn, he laid a second [Forest](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest). After some Croatian discussion, Gabriel made a hidden note, reminding himself that he suspected Stjepan to have [Mental Misstep](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep) in hand—a suspicion that proved false. Stjepan activated his Nexus again and attacked for Gabriel's second poison counter. Stjepan played [Glistener Elf](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistener+Elf), which Gabriel allowed to resolve. At end of turn Gabriel cast [Dismember](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) on the [Inkmoth Nexus](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus), taking 4 points of damage.
@@ -161,5 +161,5 @@ With that play, and a cry going up from the players, Puerto Rico's Cinderella st
 
 Puerto Rico 2, Croatia 1
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/PR-Cro-End.jpg)  
+![](https://i.ormos.uk/bf/b3/bfb3509643ee6e4fde249cdb8afd489c8acc4a605f21cbe359755922cf8d15e1.jpg)  
 *The Croatians and Puerto Ricans shake hands, with Puerto Rico advancing to the Top 4 of the World *Magic* Cup.*

@@ -53,7 +53,7 @@ archive_source:
   sha256: 82697562f07ff85944a0e590735ade4ee836e9b95a19daf1b4c8b2e40dc6b0b2
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/qthelp.jpg) To view the Pro Tour Kobe 2004 video coverage files you'll need to ensure you have the latest version of [QuickTime](http://www.quicktime.com/) installed on your computer. You can download the latest version of [QuickTime](http://www.quicktime.com/) by clicking [here](http://www.quicktime.com/).
+![](https://i.ormos.uk/1f/d8/1fd8016aee5b3fc6bc41d8b0a4c18d24cc91a2ea6559dadbffe52d45570d84ec.jpg) To view the Pro Tour Kobe 2004 video coverage files you'll need to ensure you have the latest version of [QuickTime](http://www.quicktime.com/) installed on your computer. You can download the latest version of [QuickTime](http://www.quicktime.com/) by clicking [here](http://www.quicktime.com/).
 
 Once you've installed [QuickTime](http://www.quicktime.com/), you'll want to save the .zip file to your computer instead of opening it. Select the 'Save' option instead of 'Open' when it prompts you to do so. 
 

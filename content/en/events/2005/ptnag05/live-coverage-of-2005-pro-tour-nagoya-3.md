@@ -227,7 +227,7 @@ And so it all comes down to this. After 17 rounds spread over three grueling day
 
 It's not just the tournament at this point; it's personal. You just don't make it this far against the world's best without that competitive drive that demands nothing short of domination. Is it nice to know that at this stage you've already made at least twenty thousand dollars? Sure it is. But as Anton Jonsson and Shu Komuro walk toward their chairs under the lights and cameras of the final table, they're not thinking as much about the money. For now, for the next hour or two, all they're thinking about is finding a way to win the title, take the trophy, and become Pro Tour Champion. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/fin1.jpg"><br><i>Shu Komuro was playing in his first PT Top 8.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0c/30/0c30dc63a2844d8d6ac144c75f50077275f754e1a5885e6df2ce7b23e74bb6f1.jpg"><br><i>Shu Komuro was playing in his first PT Top 8.</i></td></tr></tbody></table>
 
 It's the third time they've played each other this weekend. Each has beaten the other once, a grudge match tied with the final match to be played with staggering stakes. Becoming a Pro Tour Champion changes lives. It's changed mine, and several others I know. And when this one's over, one of these two will have it happen to them. 
 
@@ -241,7 +241,7 @@ Anton was down to three cards, but one of them turned out to be Teller of Tales,
 
 Komuro 1, Jonsson 0
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/fin2.jpg"><br><i>Anton sideboarded perfectly for Game 2.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7e/6c/7e6cdb1d00f13e9304dba431b8f9f801fa9dcbdb6d24d2488cd255009908b585.jpg"><br><i>Anton sideboarded perfectly for Game 2.</i></td></tr></tbody></table>
 
 ### Game 2
 
@@ -271,7 +271,7 @@ Komuro 2, Jonsson 1
 
 In what was easily the most gripping game of the match, both players tore out of the gates with outstanding openings. For Anton, it was this impressive series: Reach Through Mists, Soratami Cloudskater, Soratami Rainshaper, Ronin Houndmaster, and Kami of Fire's Roar. For Shu, it was **triple**Sakura-Tribe Elder followed by Order of the Sacred Bell, Consuming Vortex on the Kami of Fire's Roar, counter the Kami when it came back down, and then kill off Ronin Houndmaster with Kodama's Might. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/fin3.jpg"><br><i>Komuro kept the Pro Tour title in Japan.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/91/54/9154ac1f33fc27f651c5fcd39760112228b8ebf9bf5a5462b27fb9d5a6fc4831.jpg"><br><i>Komuro kept the Pro Tour title in Japan.</i></td></tr></tbody></table>
 
 Fighting to get back into this must-win game, Anton went for Teller of Tales, but sagged when it was hit by a second Hisoka's Defiance. But this one definitely wasn't over. Both players were trading hits in a thrilling race. Suddenly it looked like Anton was back in it when he tapped down Order of the Sacred Bell with Mystic Restraints on Shu's upkeep. 
 

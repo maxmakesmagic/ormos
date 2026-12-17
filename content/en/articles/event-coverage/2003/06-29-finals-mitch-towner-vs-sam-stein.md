@@ -67,7 +67,7 @@ Sam attacked with his [Wild Mongrel](https://web.archive.org/web/20030629000000/
 
 Mitch cycled a [Forgotten Cave](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Cave) and slid out his Faithful, gaining four life when it came back at the end of his turn. Mitch played a face-down morph creature and cycled a [Renewed Faith](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith), sliding the morph out and bringing [Exalted Angel](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) back in. Sam threw an [Elephant Guide](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elephant+Guide) on his [Wild Mongrel](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and swung, bringing Mitch to 11.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a713.jpg)
+![](https://i.ormos.uk/87/fc/87fc207d23b6f083b1ec4417afba0ef263251e9703a4813f39e13ca667b7d401.jpg)
 
 However, when Mitch swung with his [Exalted Angel](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) and cycled out another [Renewed Faith](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith), Sam realized the situation was hopeless and conceded rather than prolonging the inevitable.
 

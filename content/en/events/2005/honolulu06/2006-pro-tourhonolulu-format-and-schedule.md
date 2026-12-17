@@ -61,7 +61,7 @@ render_recovery:
   - high-level tournament rules
   occurrences: 2
 ---
-![](http://www.wizards.commagic/images/tournamentcenter/2006/pt_honolulu_wide.jpg)
+![](https://i.ormos.uk/53/5a/535a3bed3f9303e534bb00492fa757e56ca77edea25ea8a90db812405eb7149c.jpg)
 
 <table><tbody><tr><td><h3>HAWAII CONVENTION CENTER, Hall 2</h3> MARCH 3-5, 2006</td></tr></tbody></table>
 

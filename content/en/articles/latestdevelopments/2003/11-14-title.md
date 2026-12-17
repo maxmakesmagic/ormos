@@ -129,7 +129,7 @@ Now then, here's my take on how we got to the place we're currently in, year by 
 > 
 > 1998: *Urza's Saga* dominates Pro Tour–Rome. Tommi Hovi wins the Pro Tour with an artifact-heavy [Tolarian Academy](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy) combo deck. Several rounds of bannings follow.
 > 
-> ![Necropotence is banned from Extended tournaments in 2000](https://media.wizards.com/legacy/global/images/mtgcom_daily_rb97_pic1_en.jpg)
+> ![Necropotence is banned from Extended tournaments in 2000](https://i.ormos.uk/6d/e0/6de044d59b47f20dd6fdfc8c24780f2e97c1710a66ba7b9b5ebc5e9fc4eb4026.jpg)
 >
 > 1999: Bob Maher Jr. wins [Pro Tour–Chicago](https://web.archive.org/web/20031114000000/http://archive.wizards.com/sideboard/article.asp?x=PTCHICAGO9900/welcome) with a control deck based around [Oath of Druids](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids), though many people believed the English had the best deck. The English innovation is to use Necropotence to fuel a combo deck. The ensuing PTQ season sees "Trix" rise to power as the "Fruity Pebbles" combo of [Goblin Bombardment](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bombardment)/[Enduring Renewal](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Renewal)/0-mana creature is replaced by the much more efficient [Illusions of Grandeur](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur)/[Donate](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) combo.
 > 
@@ -147,7 +147,7 @@ Now then, here's my take on how we got to the place we're currently in, year by 
 
 The DCI is in a tough place because the pros have broken the format in half, but the general public hasn't really noticed yet. On paper, the format actually looks reasonable because there are quite a number of different strategies you could use to win on the third turn, but the games aren't played out on paper and in practice there is really only one strategy: Win by turn 3 or mulligan until you can.
 
-![Goblin Lackey is banned from Extended tournaments in 2003](https://media.wizards.com/legacy/global/images/mtgcom_daily_rb97_pic2_en.jpg)
+![Goblin Lackey is banned from Extended tournaments in 2003](https://i.ormos.uk/d3/53/d353ca1377d9495b602939948a7b74906aa9b4baa72aeb24d8d8e7a2a36cd3eb.jpg)
 
 September 2003: Three cards are banned from Extended: [Goblin Lackey](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey), [Entomb](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb), and [Frantic Search](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frantic+Search). The goal of these bannings is to take away some of the speed from Extended and to shake things up so Pro Tour–New Orleans will be interesting. All the Tier 1 Extended decks from Worlds used one of these three cards, and no one wants to overreact (especially since the QT-level players still seem fond of the format) so the DCI stops at three cards.
 

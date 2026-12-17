@@ -56,7 +56,7 @@ render_recovery: []
 ---
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/qu.canu.tom.gif)Van der Logt wins the dice roll and goes first. The first play was his turn 4 Phyrexian Prowler, Canu plays a turn 4 Catapillar followed by a turn 5 Scoria Cat, Van der Logt then plays a turn 6 Undertaker as his second creature, meanwhile Canu is attacking with all his monsters and Seals of Fire the Undertaker - Canu has massive momentum as he attacks with a living terrain as well, Van der Logt has no answer to the onslaught and concedes with 4 green cards in his hand and no forests!
+![](https://i.ormos.uk/6c/c2/6cc24ee1961a774158d04fdc50ef9e887979f7efceaceedf58cf1318ce47a8a5.gif)Van der Logt wins the dice roll and goes first. The first play was his turn 4 Phyrexian Prowler, Canu plays a turn 4 Catapillar followed by a turn 5 Scoria Cat, Van der Logt then plays a turn 6 Undertaker as his second creature, meanwhile Canu is attacking with all his monsters and Seals of Fire the Undertaker - Canu has massive momentum as he attacks with a living terrain as well, Van der Logt has no answer to the onslaught and concedes with 4 green cards in his hand and no forests!
 
 **Game 2**  
  Van der Logt plays first again and Canu plays a first turn Seal of Fire, Tom plays a Molting Harpeethen a Pygmy Razorback, Franck summons a Catapillar on defence, next turn the Catapillar attacks and Franck plays a thresher beast- Toms Squirrel Wrangler gets seal of fired and the beast and Catapillar served - after combat Canu plays a crusher. Tom continues attacking with the Harpee and summons a Fen Stalker. Canu alpha strikes (attacks with everything ) after Tom chumps with a Razorback he concedes.

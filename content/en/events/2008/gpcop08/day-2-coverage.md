@@ -481,7 +481,7 @@ As we start day two here in Denmark, the tricks and combo of Reveillark seem poi
 
     *by Daniel Ullenius*
 
-![](http://www.wizards.com/sideboard/images/gpcop08/Grgur.jpg)
+![](https://i.ormos.uk/9b/3c/9b3ccabc2798f2ac26f9f18b26ea28ecf611f72b9db67caa26503a4d158f2007.jpg)
 
 The Croatian stallwart Grgur Petric Maretic and his Fairys was facing the awesome Tomoharu Saito of Japan and his winning red deck for the feature match of round 12.
 
@@ -521,7 +521,7 @@ Tomoharu Saito is now poised in a position to go entirely undefeated across the 
 
     *by Tim Willoughby*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpcop08/Jim-Nelson-hard-at-work.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jim Nelson Hard at Work.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fd/99/fd99602e67b83b6085baaaa7e77e6cee11a567e168845d56880b6f89462f10be.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jim Nelson Hard at Work.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 After meeting and chatting with Magic artist Jesper Ejsing yesterday, today I caught up with Jim Nelson, who was caught under a mountain of Faerie Rogue tokens.
 
@@ -543,7 +543,7 @@ Jim’s own favourite piece is Griffin Guide, which he drew as a full length pie
 
 Finally, a few people (including my Mum!) have been asking me what my laptop looks like now, and exactly what the term ‘pimp my laptop’ means. Well, in this case, I’m pretty sure a picture is easier for me than a thousand words. Here is my current (teeny weeny) coverage laptop, coming to a feature match area near you. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpcop08/tools-of-the-trade.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tools of the Trade.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8d/80/8d8030e69b6ac947727ff41f5643f5ce2b37f10d367548699d9a6339e9d62405.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tools of the Trade.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
   
@@ -551,7 +551,7 @@ Finally, a few people (including my Mum!) have been asking me what my laptop loo
 
     *by Tim Willoughby*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpcop08/antti.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antti Malin.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ad/f3/adf3bfa08185d35f234fbbebc4fb4fc1ac47fb3ca29e3858439a523cb1a21703.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antti Malin.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Antti Malin of Finland is a regular both on the European GP circuit, and at the Pro Tour. With his Quick and Toast build he seemed comfortable and in control, making his position in round 13, battling for top 8, no great surprise. Jan Doise of Belgium had come armed with mono-red, the most popular deck of the format, and one that appeared to be living up to the hype.
 
@@ -569,7 +569,7 @@ Antti Malin 0 – 1 Jan Doise
 
 “Another Demigod”
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpcop08/jan.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jan Doise is ready with his burn.jpg.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3d/8b/3d8b36b439069a79f1cbca98d9361456dc9bf0596e0b2aab8c5e277b7670fb4a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jan Doise is ready with his burn.jpg.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Antti winced. Much talk has been made of the ‘double D’ draw, and how tough it can be for control decks to deal with. As it turns out, Doise hadn’t even needed to get that second 5/4 flier going. 
 
@@ -796,7 +796,7 @@ Fifteen years, hundreds of Grand Prix, thousands upon thousands of matches. Nobo
 
 Both players entered the fray knowing that whoever would be the victor of the upcoming battle would prepare for top 8 magic. Nakamura relied on his Elves while Wafo-Tapa relies on his Quick 'n' toast.
 
-![](http://www.wizards.com/sideboard/images/gpcop08/Guillaume-Wafo-Tapa.jpg)
+![](https://i.ormos.uk/f5/76/f576599b6b1f626a3d17799c349c0267eb1279e1ad253ca1da5c29103994fee7.jpg)
 
 Wafo-Tapa won the roll, and both players kept their openings.
 
@@ -820,7 +820,7 @@ Nakamuras next attack of Vanquisher, Goyf and a Treetop Village took Wafo-Tapa t
 
 Nakamura started off with a Treetop Village and a Mutavault into Wren's Run Vanquisher while Wafo-Tapa played lands and accelerated his mana with a Coalition Relic. The Vanquisher got Condemed and Nakamura fetched a Swamp with Civic Wayfinder, while Wafo-Tapa did nothing.
 
-![](http://www.wizards.com/sideboard/images/gpcop08/Shuheu-R14.jpg)
+![](https://i.ormos.uk/6e/d8/6ed8d0f3b7e9e5111e6d78fd13ccfb90bb6cac11e9990a6f1cad1a1fda94c7e9.jpg)
 
 Nakamura tried for a 1/2 Tarmogoyf that got Cryptic Commanded, but he still got in an attack with Civic Wayfinder. A beast-making Garruk Wildspeaker on the next turn threatend to get ugly for Wafo-Tapa, who played a Teferi, Mage of Zhalfir at the end of Nakamuras turn. On his next turn, Nakamura tapped out, untapped two lands using Garruk, and played a criminally big Profane Command for 4, possibly returning his 4/5 Tarmogoyf and killing off Wafo-Tapa's Teferi. Wafo-Tapa however responded with a Mulldrifter which unfortuneally did not give him anything. Teferi went down and Nakamura charged in for 4 with Wayfinder and a Mutavault. Mulldrifter blocked the Mutavault, and Nakamura passed the turn, content with the situation.
 

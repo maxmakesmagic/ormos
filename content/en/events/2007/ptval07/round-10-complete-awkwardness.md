@@ -102,7 +102,7 @@ Ruel 1, van Heeswijk 0
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/r10fm_ruel_vanheeswijk.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antoine Ruel and Roel van Heeswijk soldier through a difficult match.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1a/b4/1ab42f5794628b4a057b895676150ea9bfc530df1f5b428494cc585dd4a3a114.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antoine Ruel and Roel van Heeswijk soldier through a difficult match.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Roel, on the play, was content with his initial seven. Antoine, on the other hand, had nothing but contempt for his set and mulliganed. A Duress from Roel revealed that Antoine had kept a hand of Force Spike, Spell Snare, Remand, two Smother and a Forest. Erm... right. When you're one game up, and you're called Antoine Ruel, you keep those kinds of hands. Maybe. But why? His reasoning wasn't clear, and in the confusion of the rest of the match, the issue dropped to the background.
 

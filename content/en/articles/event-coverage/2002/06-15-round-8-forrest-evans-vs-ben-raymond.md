@@ -47,7 +47,7 @@ render_recovery: []
 Round 8 Feature Match: Forrest Evans vs. Ben Raymond  
  by Josh Bennett
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a936.jpg)
+![](https://i.ormos.uk/f3/06/f306f7c9cc2cc0e602c13ed7f5c4ed52f8b5ead7a8910a279382b7105ac48824.jpg)
 
 Forrest Evans is trying to escape the shadow of his more successful brother Murray "The Mauler" Evans. Certainly the lack of a delightful nickname of his own is hindering things. Today, however, he has the best currency to buy his way out: Match points. He's in a strong position to make a run at the Top 8. That's familiar territory to Ben Raymond, who wowed the competition with his "Digger" deck that took him to the quarters last year.
 
@@ -59,7 +59,7 @@ Evans flashed back the Reconnaissance, and could barely contain his delight at n
 
 Raymond 1 - Evans 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a940.jpg)
+![](https://i.ormos.uk/0a/7d/0a7d70c55b14466978bb75b74663cee50d3db24848eef8740d091126b2516467.jpg)
 
 Again, Evans got Mesmeric Fiend to steal Ghostly Wings. Raymond Peeked at two Battlefield Scroungers and a Crush of Wurms. Werebear and [Wormfang Turtle](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormfang+Turtle) got ready to bring the noise. Patriarch's Desire took down the Werebear, but the dreaded Aquamoeba made its reappearance. [Battlefield Scrounger](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Scrounger) held Evans's fort.
 
@@ -67,7 +67,7 @@ Raymond got on the offensive, swinging with both his creatures. Evans blocked th
 
 Evans seized this opportunity, attacking with his Scrounger. When Raymond blocked with his Chieftain, Evans showed him Sylvan Might. [Krosan Constrictor](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Constrictor) further solidified Evans's defenses. Seton's Scout was still a couple of cards shy of threshold. Evans hit again, and reused his Might to take down the Turtle.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a941.jpg)
+![](https://i.ormos.uk/ea/96/ea96a4f0a02ab945a8fa1f2699178a7084710dd75b3263d95eda9fec69d0c069.jpg)
 
 Raymond realized time was running out. [Aven Smokeweaver](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Smokeweaver) threatened to make it a race, but Evans went one better with Nullmage Advocate and [Squirrel Nest](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest). They traded blows and the scores were ten to nine for Evans. Raymond hit for three. The Scrounger and Tiger struck. The now-thresholded Scout ate the Scrounger. Seven to six.
 

@@ -61,7 +61,7 @@ Karsten won the die roll and elected to go first. He immediately threw the first
 
 Both players cycled a few cards as they developed their hands. Karsten made the first move by accelerating out an Exalted Angel with a Temple of the False God. Wing Shards took care of that as the Dragon recursion began on both sides. Karsten had two Dragons though and could afford to cast on while cycling the other. Malherbaud summoned his to match.
 
-![](http://www.wizards.com/sideboard/images/gplon03/a957.jpg)
+![](https://i.ormos.uk/80/66/8066903417d807f263ee0bdb28211481fc235b6aab851e05503343c648aeb08c.jpg)
 
 Dragons bounced and Karsten brought out a third. He had the clear dragon advantage for this match. He then summoned an Astral Slide. Malherbaud had the answer for it with a maindeck Wipe Clean.
 
@@ -81,7 +81,7 @@ An attack with the Knight dropped Karsten to 2 and a replacement Rift plus cycle
 
 Karsten 1-1 Malherbaud
 
-![](http://www.wizards.com/sideboard/images/gplon03/a958.jpg)
+![](https://i.ormos.uk/5d/3d/5d3d5bb15f36b3b810932178fd77be00ae3dfb0003b88eaf025008fa10c9ee9a.jpg)
 
 The decider and this time Malherbaud had to mulligan. The start of the game had a similar feel to the last one. Karsten opened with Lightning Rift, Malherbaud matched it with Silver Knight. Karsten took the upperhand with an Astral Slide and then cranked up the wrench with an Exalted Angel. Malherbaud brought out his own Slide in answer to the threat.
 

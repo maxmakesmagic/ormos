@@ -45,7 +45,7 @@ archive_source:
   sha256: f75f10825636b411a771e011adf72cca1b154648d065777c82dbfd394b89d84d
 render_recovery: []
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpant02/a891.jpg"><br><i>Christoph Lippert vs. Arjan van Leeuwen</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ff/d2/ffd26576c3c7eb562b68f63dfec23e23b3241247ab165c26eaf2b3c8e3dfc7bc.jpg"><br><i>Christoph Lippert vs. Arjan van Leeuwen</i></td></tr></tbody></table>
 
 Arjan Speelt een agressief groen/rood deck en hoopt dus op een snelle start om zijn tegenstander snel onder druk te zetten. Lippert aan de andere kant speelt een meer controle blauw/groen deck.
 
@@ -73,7 +73,7 @@ Dat doet hij echter niet, zijn deck gaf hem wederom een land maar hij probeert d
 
 ### Spel 3
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpant02/a892.jpg"><br><i>Arjan van Leeuwen</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f7/4f/f74f8b8f0541531f9de4bc8dd1bf14213600f30b7b1a38a3d2dfed9974d3a929.jpg"><br><i>Arjan van Leeuwen</i></td></tr></tbody></table>
 
 Lippert begint zoals verwacht zelf en maakt haast want hij schiet niet veel op met een draw.
 

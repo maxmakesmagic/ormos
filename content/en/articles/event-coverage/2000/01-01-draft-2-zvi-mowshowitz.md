@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a722.jpg)*Zvi Mowshowitz*
+![](https://i.ormos.uk/45/8c/458c469ceacbf0148178fea55f10a5a88df885e9b5107644c3bcf578bc86eff9.jpg)*Zvi Mowshowitz*
 
 Osyp Lebedowicz, Zvi Mowshowitz, Dirk Baberowski. Quite a mouthful.
 

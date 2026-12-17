@@ -80,7 +80,7 @@ render_recovery:
   - Skyhunter Patrol
   occurrences: 30
 ---
-![](http://www.wizards.com/sideboard/images/gplyo03/a872.jpg) Way back in GP Florence Kai Budde dumped an unhappy Stephano Fiore out of the top 8 in the last round of the swiss. A different Italian and a different Fiori but the stakes are still high. Both players need to win out and Budde's task is going to be hard as his opponent has 3 Spikeshot Goblin. 
+![](https://i.ormos.uk/93/54/9354fd2811ec340ec4a626d4faf75ef96c46087ac895dadb1b52bb1c1079ed82.jpg) Way back in GP Florence Kai Budde dumped an unhappy Stephano Fiore out of the top 8 in the last round of the swiss. A different Italian and a different Fiori but the stakes are still high. Both players need to win out and Budde's task is going to be hard as his opponent has 3 Spikeshot Goblin. 
 
 Budde won the coin flip and elected to go first. He did nothing exciting until turn 3 when he dropped a Neurok Spy. Fiori trumped that by dropping a Shrieker with two artifact lands and a Talisman in play.
 
@@ -92,7 +92,7 @@ Fiori 1-0 Budde
 
 Fiori tried to get a quick start in Game 2 but his turn two Myr was Annulled and he skipped a land drop and had to go with the slower Talisman option. Meanwhile Budde looked ominous as Loxodon Punisher picked up some Vulshok Gauntlets.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a873.jpg)
+![](https://i.ormos.uk/b7/a1/b7a12a05a5980225cdb45538328435cfb6fb07231fe1d66d2651207c9db04d34.jpg)
 
 It was a bit slow to switch the Gauntlets around though and Fiori could come back into the game with a Spikeshot Goblin and then a Pyrite Spellbomb on the Punisher in response to Budde giving them the Gauntlets. Fiori also made a Nuisance Engine and started spitting out some pests.
 
@@ -105,7 +105,7 @@ The game still looked to be returning in Budde's favour as his deck started drop
 
 Fiori 1-1 Budde
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a874.jpg)
+![](https://i.ormos.uk/b3/40/b3406047717622cc48cdae9573d7b13e76bd1b979a2291c7d13accd30dc0f959.jpg)
 
 With a sigh Budde was forced to throw back his first hand. Then there was a slight delay as Budde noticed one of his sleeves was marked and had to desleeve his deck. He drew his six cards, announced he was fine and the game could resume. As in the game before Fiori had his second turn mana acceleration Annulled. He found a third land for a Spikeshot Goblin but then his deck got a little stubborn as no more land was forthcoming.
 

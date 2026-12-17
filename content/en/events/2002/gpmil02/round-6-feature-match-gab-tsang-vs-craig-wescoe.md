@@ -99,7 +99,7 @@ render_recovery:
   - Terminate
   occurrences: 74
 ---
-![](http://www.wizards.com/sideboard/images/gpmil02/958.jpg)
+![](https://i.ormos.uk/98/bd/98bdde8d1c4c9ba67055bfc51ee878bb708396bc16431d22474b568ad67f538d.jpg)
 
 Gab Tsang was once one of the real powerhouses in **Magic**, but his career has lulled since his one-time partner Brian Hacker decided to disappear. But the addictive lure of **Magic** Online has dragged him back, and he's been honing his skills endlessly in front of the monitor and is now bringing them to the table.
 
@@ -107,7 +107,7 @@ His opponent, Craig Wescoe, has been in the Top 8 of two of the last three GP's 
 
 Tsang is running a homebrew called "Zombies Online," a blue/green madness/flashback deck splashing black for Zombie Infestation and Duress. Wescoe is playing Psychatog with little added extras like red mana for Fire/Ice and Flametongue Kavu, plus a few Probes.
 
-![](http://www.wizards.com/sideboard/images/gpmil02/959.jpg)
+![](https://i.ormos.uk/d5/99/d5996a74e6412cd8ec0dcbbb04107c0543ae87987ede57a2b22d228523d5dedd.jpg)
 
 Wescoe started with the upper hand in Game 1 with two Nightscape Familiars and a Fire on Gab's Merfolk Looter. Gab resolved a Basking Rootwalla, but couldn't get any damage through. It took a turn for the worse for the Canadian Tsang when Wescoe cast Probe and managed to Force Spike the Arrogant Wurm Gab tried to sneak out.
 
@@ -117,7 +117,7 @@ He cast all the monsters he had, and was sitting on a Repulse for the Psychatog 
 
 Tsang 1 - Wecsoe 2
 
-![](http://www.wizards.com/sideboard/images/gpmil02/960.jpg)
+![](https://i.ormos.uk/41/ea/41eaa3980d54386f929ee07ecf165c450faf23d997967755c2645eea8d751e46.jpg)
 
 Tsang sided out his Rootwallas (too mana intensive in fights with Nightscape Familiars) and his Infestations for Gainsays and Disrupts.
 

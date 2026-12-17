@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Joshua Wagener vs. Gabe Walls
 
-![Joshua Wagener](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm12_1.jpg)
+![Joshua Wagener](https://i.ormos.uk/36/41/3641423ebdd99971c591521e5c4d0838ca956f529cf47fe4b3cbe84850e025e1.jpg)
 
 There's a lot of history between these players. Walls and Wagener met in the finals at US Nationals, at this very venue last year. Wagener came out on top, and Walls joined him on the US National team, along with Justin Gary. The trio went on to victory at Worlds in Berlin, and Walls made Top 8 of the individual competition to boot. Both are 3-2 going into this round, and need a win to stay in the tournament.
 
@@ -87,7 +87,7 @@ The hand contained plenty of good cards, but only one land and a Myr.
 
 Wagener- "I just want to get really lucky."
 
-![Specter's Shroud](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Specter%27s+Shroud)
+![Specter's Shroud](https://i.ormos.uk/c4/a7/c4a70e48e13ec9895abd3cfde287870519f1fd07dfbeb468f42084c824a925db.jpg)
 
 Walls mulliganed his hand. Wagener played [Arcbound Worker](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker), and didn't draw a second land. It came on turn three and he played a Myr, but Walls had [Spikeshot Goblin](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin). Wagener handled the threat with [Psychic Overload](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Overload), and Walls summoned [Slith Ascendant](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Ascendant). [Mask of Memory](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory) came out and went on the Worker, which attacked through the Ascendant for an activation. The Slith attacked through the air and grew, and Walls played [Clockwork Condor](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Condor). [Domineer](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer) stole it, clearing the way for another attack with the Mask. Walls played [Specter's Shroud](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Specter%27s+Shroud), put it on his tapped down Spikeshot, and ended his turn with the Slith kept back. Wagener played [Talon of Pain](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talon+of+Pain), which let the Worker trade with the Slith. Walls cast [Razor Barrier](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Barrier) to get the Overload off the Spikeshot, and it shot down a Myr. [Skyhunter Cub](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) came out and took the Shroud, giving Walls a solid blocker.
 
@@ -105,7 +105,7 @@ Walls- "Sure, go ahead."
  Wagener- "We didn't actually move past the attack."  
  Walls- "I know, you're just the dumbest person alive. I was sure you were going to forget."
 
-![Gabe Walls](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm12_2.jpg)
+![Gabe Walls](https://i.ormos.uk/05/c7/05c7b86d01d8f9d02400d489fd6dc4da52ea0348d0dffe7d15f77b6f0c8ed66a.jpg)
 
 Walls played [Clockwork Condor](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Condor) and gave it the [Bonesplitter](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter). On end step, [Regress](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regress) bounced the [Razor Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem), and Wagener went back to the attack, forcing through more damage. Wagener summoned [Nim Devourer](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Devourer), and Walls replayed the [Razor Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem), along with [Spikeshot Goblin](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin). It took the [Bonesplitter](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter), but Wagener had [Psychic Overload](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Overload) to stop it before it became active.
 

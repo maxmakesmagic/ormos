@@ -549,7 +549,7 @@ render_recovery:
   - Meloku the Clouded Mirror
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/sf_asahara.jpg">&#10;      <i>準決勝を戦った浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b7/68/b768bf76351969032e5de5a25c8a766f0c4b25da1cdce1163f69195b4dabb782.jpg">&#10;      <i>準決勝を戦った浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 さて、ここ数回のプレミアイベントにおいて浅原が自分のデックに冠しているG.o.D.。もはや言うまでもないだろうがデックの神、God of the Deckの頭文字をとったダブルミーニングである。
 
@@ -615,7 +615,7 @@ render_recovery:
 
 **Karsten 1-0 浅原** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/sf_asahara2.jpg">&#10;      <i>浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b7/97/b797325c7ba43414492b710ac63aa140019a5e58a8e5a8228e80a98f52f68454.jpg">&#10;      <i>浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 
@@ -649,7 +649,7 @@ render_recovery:
 
 **Karsten 2-0 浅原** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/sf_karsten.jpg">&#10;      <i>Frank Karsten</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/8c/f8/8cf8b77cf4e118b1368a5ad3faa51444b1b1bd0a898e35e70d54ea36435ee6d4.jpg">&#10;      <i>Frank Karsten</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 3
 
@@ -711,7 +711,7 @@ Karstenは１ターン目に《師範の占い独楽/Sensei's Divining Top》、
 
 浅原は、なんども《象牙の仮面/Ivory Mask》と《ドラゴン変化/Form of the Dragon》で悩みぬいた結果、相手の手札に《明けの星、陽星/Yosei, the Morning Star》を墓地に落とす手段、具体的には《けちな贈り物/Gifts Ungiven》は無いと判断。《ドラゴン変化/Form of the Dragon》を場に出して自らの姿を龍へと変化させる。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/sf_akira.jpg">&#10;      <i>浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ee/62/ee62e1d62fe65c0ae4029708e9c4f57a962645ebceee6f862d642f5001b3a0bb.jpg">&#10;      <i>浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 そして祈るように迎えたKarstenのターン。
 

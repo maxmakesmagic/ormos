@@ -111,7 +111,7 @@ One of the guys in the Neutral Ground draft gaggle is Luis Neiman. Luis currentl
 > 
 >  
 > 
-> ![Angel of Despair](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+Despair)
+> ![Angel of Despair](https://i.ormos.uk/91/b7/91b7de13ea714b2853fb3f021b85173ee2e7f5f7564ca592e74cbd771db60457.jpg)
 > 
 > 1st - Leonardo Calcagno (Solar Flare)  
 >  2nd - Gonzalo Spampinato (Solar Flare)  

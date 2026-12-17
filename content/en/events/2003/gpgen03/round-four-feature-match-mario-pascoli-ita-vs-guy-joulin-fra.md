@@ -53,7 +53,7 @@ archive_source:
   sha256: 275f6599ad2a7c855ef6e96564b019d7fe57e89bdc99b0929f2f97bf4a62b124
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpgen03/a986.jpg)
+![](https://i.ormos.uk/87/b3/87b3fff4254e144bfefebe79b173f147a5b9f4be825f60f7286a975bda7aed83.jpg)
 
 The first three rounds have come and passed - in a flurry of Goblins, Angels and the like - and now the three-bye players finally get a chance to flex their muscles. Our first Feature Match revolves around an Italian player.
 

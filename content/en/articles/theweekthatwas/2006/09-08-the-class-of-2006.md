@@ -96,7 +96,7 @@ render_recovery:
 
 Known alternatively as TGO – The Great One – or simply Bob, Maher was one of the best players ever to play the game and it is quite apparent when you size up the trophies on his mantle. Not only did Bob win a Pro Tour in front of the hometown crowd in Chicago, he has also won multiple Grand Prix tournaments, a Masters Series, and an Invitational. Perhaps better than all the trophies was having his likeness commemorated on Dark Confidant, the prize from winning the Invitational. While Bob does not actively pursue **Magic** full-time these days, he even racked up a Top 4 finish at Grand Prix-Madison earlier in 2006. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/ptnor01/a719.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Maher's attention to detail was legendary.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fd/0d/fd0df85a839c213e98eafe3b38a4086e6e141106fc7fc8b8a1730cd02f8dc92f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Maher's attention to detail was legendary.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 I had the pleasure of informing Bob of his induction and he confirmed that he will not only be attending the World Championships in Paris this year for his induction, but that he will be playing as well. His wife Courtney, their two children, and his parents will join him in Paris. He and his wife had already begun to make plans for the trip and Bob was happy they were not in vain.
 
@@ -136,7 +136,7 @@ Bob presented a unique challenge to committee members voting for this year's cla
 
 Dave Humpherys was a machine. He excelled on the Tour from his very first tournament with finishes of 25th, 15th, 16th, and 18th over his first four Pro Tours. He posted a couple of cruel 9th-place finishes at Paris in 1997 and Rome in 1999 before he ever broke through to a Sunday showing. He finally got the tiebreakers right in New York 1999 with the first of what would be five Top 8 finishes, including a [win in Washington, D.C.](https://web.archive.org/web/20060908000000/http://www.wizards.com/sideboard/article.asp?x=PTDC9900/welcome) later that season alongside Darwin Kastle and Rob Dougherty as Team Your Move Games. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/ptchi03/a977.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Humpherys was a fearsome sight across the red zone.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4b/85/4b8554dd369465581ad69028082906ceaf13ec763b3fc2071e7df95c2816f05b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Humpherys was a fearsome sight across the red zone.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Despite his fantastic career numbers, Dave missed the Hall of Fame in Year One. Like most players in the first two years of eligibility, Dave knew a strong Year Three class led by Kai Budde meant that if he missed the Hall this year, it was not going to get any easier. He was optimistic about making it in with this year's class, but when he finally heard the news he had two simultaneous reactions.
 
@@ -148,7 +148,7 @@ Dave confirmed that he intends to make the trip to Paris for Worlds and will be 
 
 Like Bob, Dave's first Pro Tour was the very first one in New York. Unlike many of the other players, Dave did not have to 'qualify' by dialing a phone number. Wizards of the Coast called him: "I was invited because I'd won the worldwide *Ice Age* prerelease in Toronto."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/USNAT01/911.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Maher and Hump battle at U.S. Nationals, long before they became Hall of Famers.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/45/2e/452e95d98d7884745c7b572756ac206c91c4259743894258da897cf0e1f09e24.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Maher and Hump battle at U.S. Nationals, long before they became Hall of Famers.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 While Dave had been a dominant player on the East Coast tournament scene and had won the *Ice Age* event, nothing could have prepared him for the Pro Tour that would envelop his life for the next decade.
 
@@ -166,7 +166,7 @@ While he looked back at that first event very fondly, there should be little sur
 
 Raphaël Lévy's first-ballot induction into the Pro Tour Hall of Fame represents the first time a current full-time player has been so enshrined. Lévy, who began playing on the Pro Tour at the first European stop on the Tour, is currently in the thick of the Player of the Year race and had already locked up Level 3 status in the Pro Players Club for the 2007 season with two Pro Tours to go. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/worlds02/a887.jpg">&#10;        </div>&#10;        <div>&#10;          <i>If you've ever been to a Pro Tour, undoubtedly you've seen Raphaël Lévy there.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/94/4f/944ff345793143da063466b52adad8e8b93f9bc5677d676046e42a2fb976d885.jpg">&#10;        </div>&#10;        <div>&#10;          <i>If you've ever been to a Pro Tour, undoubtedly you've seen Raphaël Lévy there.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Over the course of his impressive career, the French player has attended 51 Pro Tours with a consecutive-events streak that will hit 48 when he registers for Kobe. He was second among all eligible players in lifetime Pro Points and has managed a very impressive median finish when you take into account 10 years of solid play. The only thing missing from Lévy's resume are Top 8 finishes. He is also the first player to be enshrined with fewer than four Top 8s on the Pro Tour – something that worried Lévy as he waited to see how he fared in the balloting.
 
@@ -188,7 +188,7 @@ While looking forward to continued success on the Pro Tour, Raph looked back to 
 
 "Call me old, but I can not remember my best memory," he jokingly admitted when asked to recall his favorite moment on the Tour. "There have been so many! After 51 Pro Tours, 50 Grand Prix, I have met so many people, travelled to so many countries, played so many games, went through so many experiences... I just know that my memories make me want to play the game on and on and create new ones every time."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/worlds05/b_levy.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Lévy flashes his own version of Bob, from Worlds 2005.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/80/e8/80e8b5fcf62b453bfc0d2acc9030a6c4c7715e6c2e81e8d7738522918027cf1a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Lévy flashes his own version of Bob, from Worlds 2005.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 While he does not have the basis for comparison, Raph was confident that there could not be a greater feeling than the one he has been experiencing since learning of his induction: "When I first heard of the Hall of Fame, I thought that it would be something I would love to be part of. I dedicated half of my life to that game I love so much. What if the game itself thanked me for such a dedication? I saw Olle, Darwin, Tommi, Alan and Jon last year in Yokohama and I told myself: this has to be better than winning a Pro Tour. Unfortunately, I haven't had the chance to win one (yet?), but it feels like this is the supreme recognition. I felt that way when I saw my Pro Player Card in *Ravnica* starter packs, but this is the next step, the highest step."
 
@@ -202,7 +202,7 @@ Raphaël seemed overwhelmed by the honor and wanted to make sure he expressed hi
 
 I had a chance to talk to Gary Wise during the recent Grand Prix stop in Toronto. During the lead-up to the induction of last year's Hall of Fame class, Gary was a vocal advocate for the process and took part in lively debates on the **Magic** forums. I expected that Gary was going to be even more involved in the Year Two debate considering the stake he had in it. Gary informed me that was exactly why he was going to remain silent this year.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/PTBAR01/855.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Wise's passion for the game was always visible.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f3/d3/f3d319e2793d52cc445be78f9d90892047f3b00d12a277ad235a073160be3f0d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Wise's passion for the game was always visible.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Gary has quite an impressive resume as a player; four Pro Tour Top 8 finishes including a win at Pro Tour-New York, played with three different teams in those finishes, was the third-highest money winner on the entire ballot, was one of the top Limited players in the world at one time, and has a peak median finish that was among the very best in his class. On top of all that, Gary was one of the most influential writers in the game. He was one of the first players to write about, and embrace, the Pro Tour lifestyle; was the first writer that I can recall tackling Limited on a regular basis, and was even banging the drum about up-and-coming Japanese Pros long before me, Toby Wachter, or even Josh Bennett inked their names into the collective **Magic** consciousness.
 
@@ -218,7 +218,7 @@ Even if he does not play at Worlds, Gary was sure that with a little practice we
 
 As with all the players who were inducted, I asked Gary to look back to his first Pro Tour event, which was in Dallas: "I remember the excitement. I was with a very powerful contingent of Toronto players, all of whom were already accustomed to the whole thing. It represented the accomplishment of one set of goals and the beginning of a new set, so it felt really important to me.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/ptbos02/821.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Wise, teamed here with fellow Hall of Famer Bob Maher and Neil Reeves, as Courtney's Boys at Pro Tour-Boston.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/74/ad/74addefef711dae851657309b472ae41d8fd65702513bbe4c52e6acaa2f0d703.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Wise, teamed here with fellow Hall of Famer Bob Maher and Neil Reeves, as Courtney's Boys at Pro Tour-Boston.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 "I also remember I had one of the most brutal schedules of opponents in the tournament. I played Henning Rimkus in the second round, then Mike Katz in the third. They were both solid Pros, but that barely set me up for the next four rounds, playing Hammer (the second PT Champion), Matt Wang (a strong New York pro), Mike Loconto (the first PT Champion) and Dennis Bentley (the then-reigning U.S. Champion) all in a row. I was 4-1 before losing to Loco and Bentley, with Bentley Balancing me down to no land, no cards in hand when he had Ivory Tower, Zuran Orb and Sylvan Library on turn three after I'd ritualed out a Hypnotic Specter on turn one. Brutal stuff. I finished 5-4, good for 77th, I think.
 
@@ -240,7 +240,7 @@ I asked Gary how important he felt his other contributions were in terms of maki
 
 Rob's induction covers all three players from Your Move Games, the winners of the first team Pro Tour in Washington, D.C. Rob has not only been playing the game since before the beginning of the Pro Tour, he has been nurturing and growing it as a store owner and tournament organizer. Somehow he still found the time to make five Pro Tour Top 8s, be one of the top Constructed deck designers in the game, and be part of one of the most dominating finishes in a Constructed Pro Tour ever by a single team. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/PTBAR01/627.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rob helped build the powerful New England Magic community.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/34/5f/345f6fd56ec20efedd90ad215e2b0ac8a52fe17f3a1d38890a45103eb67965a4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rob helped build the powerful New England Magic community.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Perhaps splitting votes with teammate Dave Humpherys from committee members who did not want to vote for all three YMG members on the same ballot, Rob found himself just missing the class in Year One. He was nervous but optimistic about his chances for this season, and will certainly be playing in Paris in addition to accepting his ring.
 

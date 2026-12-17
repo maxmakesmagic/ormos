@@ -115,7 +115,7 @@ render_recovery:
 
 It’s pretty hard to X-0 Day One of a Grand Prix—especially if it’s the largest one ever in North America. Both these players did, so we should be in store for some thrilling Magic.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/Eric-Franklin.jpg)*Eric Franklin*
+![](https://i.ormos.uk/55/f8/55f8c5c62bb29c68bcfc6445441fb942ab850d923bb81a7d5b33300df1649c38.jpg)*Eric Franklin*
 
 Eric Franklin, member of Team Smashface, is a native of Indianapolis. He’ll try to defend the home turf against Cody Damm of Louisville, Tennessee.
 
@@ -135,7 +135,7 @@ The next turn Eric played a [Splitting Headache](https://web.archive.org/web/200
 
 Eric Franklin 1 – 0 Cody Damm
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/Cody-Damm.jpg)*Cody Damm*
+![](https://i.ormos.uk/85/dd/85dd9bec1befe8bd5ca840e229c8221910aa48f1b615839ffb0d4f8563614822.jpg)*Cody Damm*
 
 ### Game 2
 
@@ -201,7 +201,7 @@ Unlike Game 1, Herberholz quickly found all three colors in the second, fuelling
 
  
 
-![Twilight Shepherd](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twilight+Shepherd)
+![Twilight Shepherd](https://i.ormos.uk/e8/a4/e8a41ff8dc97a701ce711f07226a302d125f73692f63a7f7e83c0da005602f15.jpg)
 
 [Gloomwidow's Feast](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gloomwidow%27s+Feast) dispensed with the Gatewarden, and Herberholz was able to go on offence, something he really needed to do with long-term threats like [Mistmeadow Witch](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistmeadow+Witch) and [Twilight Shepherd](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twilight+Shepherd) in Patnik's deck. Six mana later and the super-flyer was in play. [Hungry Spriggan](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungry+Spriggan) and [Scuttlemutt](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt) weren't going to get the job done against the dusk-loving 5/5.
 
@@ -243,7 +243,7 @@ First thing this morning, I asked Saito-san how he feels about *Shadowmoor* draf
 
 His final word at the time was that he was looking strongly at black, the consensus worst colour in the set. Much like Mike Hron in Geneva, he was hoping to run the gambit and get value on the underdrafted cards in the drafts today.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/S3701521.jpg)*Saito*
+![](https://i.ormos.uk/f9/32/f93208a0f713248849aab05a65b261847f266632e7d15eb9b6facc51ee07da50.jpg)*Saito*
 
 With this in mind, Saito seemed like a natural choice for draft coverage (as if being Player of the Year wasn’t enough!). Saito’s plan was put to the test in the very first pack, where he opened Boar-Tusk Liege, alongside a [Gloomlance](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gloomlance), one of the spot removal spells in draft that sets itself apart by being able to kill even the fattest of fatties, and get much needed card advantage a fair amount of the time too.
 
@@ -267,7 +267,7 @@ Between rounds I had a chat with Zac Hill about drafting in the darkness of *Sha
 
  
 
-![Runes of the Deus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Runes+of+the+Deus)
+![Runes of the Deus](https://i.ormos.uk/1e/32/1e32e889604245da5bfe64c46b955aeaeb26cdddb824979de83f781284087983.jpg)
 
 When it comes time to open pack one, Zac advises coming in with a clean slate. Although he has his color preferences, he’s not at all an advocate of forcing any particular archetype. Instead, he says, a player needs to take the best cards for a few picks, perhaps settling into one color but keeping an eye out for what gets passed. “If you see something come around later than it ought to be picked, take it,” Zac said. That’s your signal to start forming a plan for the rest of the draft, regardless of what you’ve taken so far.
 
@@ -420,7 +420,7 @@ Chris didn’t seem worried and added a frustrating [Kulrath Knight](https://web
 
 [Splitting Headache](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splitting+Headache) from Saito revealed [Trip Noose](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trip+Noose) , [Consign to Dream](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consign+to+Dream) , [Blowfly Infestation](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blowfly+Infestation) , and [Fate Transfer](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Transfer) . Quite a busty hand, but Saito was most worried about [Trip Noose](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trip+Noose) which would enable Chris to sneak in flying damage through Demigod, which was left back to hold the fort. 
 
-![Blowfly Infestation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blowfly+Infestation)
+![Blowfly Infestation](https://i.ormos.uk/1d/8c/1d8c65b3be9b765c91f8ba01750c049e9a9dab82e154ae0dc27784e5fdfcf1ba.jpg)
 
 [Blowfly Infestation](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blowfly+Infestation) came down before [Consign to Dream](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consign+to+Dream) was cast on Demigod. Saito read the card and placed his Demigod on top of his deck before dashing it back into play and attempting to use [Scuttlemutt](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt) to change Demigod’s colors to ensure a draw next turn.
 
@@ -548,7 +548,7 @@ Welcome to the Top 8, Ben Rasmussen!
 
 “At least this way around if you win in you’ll have really earned it.”
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/S3701526.jpg)*Tim Aten* Tim entered this round knowing that winning would give him a shot at top eight, so the pressure was on. He sat down laid back and ready to play against Mitch Cowles, who he describes as ‘the young EDT’. 
+![](https://i.ormos.uk/cd/a6/cda6983081d9e226d67bb86c9ddf7cc6c6625282c1b29edc5c3b6a289e2ab8e1.jpg)*Tim Aten* Tim entered this round knowing that winning would give him a shot at top eight, so the pressure was on. He sat down laid back and ready to play against Mitch Cowles, who he describes as ‘the young EDT’. 
 
 Tim won the roll in this decisive match, chose to play and kept his opening seven. Mitch also kept, and found himself up against a quick [Puresight Merrow](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresight+Merrow) . This would be pretty solid against his turn two [Trip Noose](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trip+Noose) . 
 
@@ -564,7 +564,7 @@ It was [Cultbrand Cinder](https://web.archive.org/web/20080624000000/https://gat
 
 Mitch Cowles 0 – 1 Tim Aten
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/S3701525.jpg)*Mitch Cowles* For game 2, Mitch had to take a mulligan, but was not facing down the same sort of quick start from Aten that had come in Game 1. Indeed, the first play of the game was not until a turn 3 [Ballynock Cohort](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ballynock+Cohort) from Aten. This was faced by [Boggart Arsonists](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Arsonists) from Mitch. 
+![](https://i.ormos.uk/e6/26/e626a93f06fdcfa590a7b8231a64ecbcfaa752abb1c033c247054fb85418ef95.jpg)*Mitch Cowles* For game 2, Mitch had to take a mulligan, but was not facing down the same sort of quick start from Aten that had come in Game 1. Indeed, the first play of the game was not until a turn 3 [Ballynock Cohort](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ballynock+Cohort) from Aten. This was faced by [Boggart Arsonists](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Arsonists) from Mitch. 
 
 The Cohort got large thanks to [Thistledown Duo](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thistledown+Duo) from Tim, and swung in, to which the Arsonists swung right back. This was a proper old fashioned footrace. Mitch had [Mudbrawler Raiders](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mudbrawler+Raiders) to add to his team following attacks, while Tim’s plan was to go to the air, using [Briarberry Cohort](https://web.archive.org/web/20080624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Briarberry+Cohort) to jump with his Duo and attack Mitch down to 12. 
 

@@ -98,4 +98,4 @@ Now let's take a look at a blown-up image of the final art in its full glory. He
 
 And here's how you'll see the card in its final state, in booster packs of *Fifth Dawn*:
 
-![Silent Arbiter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silent+Arbiter)
+![Silent Arbiter](https://i.ormos.uk/16/cc/16cc33df6e44445a3a6550bd77e43c969a3aa99e1732f690a24f36dd490ac24e.jpg)

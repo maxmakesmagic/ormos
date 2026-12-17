@@ -83,13 +83,13 @@ Because R&D loves naming things, we have given each of these three category type
 
 One last thing before I start. Very few players fall into one specific psychographic profile. Most players have elements that overlap numerous profiles. This is why, for example, some of you who took the test got a combination of profiles rather than just one. I will talk about the hybrids after I explain each profile.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr11b_pic1_en.jpg)
+![](https://i.ormos.uk/02/87/02879017b4faf7c2417144420296e60a5399d94fe60f69e10d0e815e446dc186.jpg)
 
 ### Timmy
 
 Timmy wasn't the first profile we created, but it was the first profile we named. Timmy’s naming happened by accident during *Tempest* design. We were talking about whether or not Verdant Force would be popular. I happen to have a flair for the dramatic (if you haven’t caught on yet), so I started one of my little speeches: (Incidentally, I’m not 100% sure why I chose the name "Timmy." I wanted to personify the kid so I gave him a name and Timmy had this innocent little-kid quality to it that must have struck my fancy in the heat of the moment.)
 
-“Imagine a kid goes into a game store. Let’s just call him… 'Timmy.' Now, Timmy doesn’t have a lot of money. So, he buys one pack of Bogavhati (*Tempest*’s codename). He rips it open and starts tearing through the cards to find the rare. And then he sees it. It’s a big green creature. Seven power. Seven toughness. It’s huge. Huge! He’s eyes keep moving. He glances up at the casting cost: ![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif), blah, blah, blah. Boring. Move on. Timmy looks at the rules text. There’s a bunch of words. Timmy reads. Every turn Timmy gets another creature. Another entire creature. It’s small, but in ten turns, he’ll have twenty creatures. A 7/7 creature with twenty 1/1s. How does his opponent stop that? It can’t be stopped! Timmy finally exhales. He has found the Holy Grail.”
+“Imagine a kid goes into a game store. Let’s just call him… 'Timmy.' Now, Timmy doesn’t have a lot of money. So, he buys one pack of Bogavhati (*Tempest*’s codename). He rips it open and starts tearing through the cards to find the rare. And then he sees it. It’s a big green creature. Seven power. Seven toughness. It’s huge. Huge! He’s eyes keep moving. He glances up at the casting cost: ![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif), blah, blah, blah. Boring. Move on. Timmy looks at the rules text. There’s a bunch of words. Timmy reads. Every turn Timmy gets another creature. Another entire creature. It’s small, but in ten turns, he’ll have twenty creatures. A 7/7 creature with twenty 1/1s. How does his opponent stop that? It can’t be stopped! Timmy finally exhales. He has found the Holy Grail.”
 
 For some reason, the name Timmy stuck.
 
@@ -101,7 +101,7 @@ Timmy cares more about the quality of his win than the quantity of his wins. For
 
 Each set, R&D makes sure to design a certain number of cards for Timmy. Timmy cards, as we call them, tend to be big creatures or spells with big effects. In general, Timmy cards are exciting but not too economical. The more efficiently costed ones will catch Spike’s eye. Good examples of Timmy cards are: Krosan Beast, Iridescent Angel, and just about any dragon.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr11b_pic2_en.jpg)
+![](https://i.ormos.uk/e5/a8/e5a8b789b6cfe1900f875bde1e9d3a05e15ef2785783ae7e8945ef512b553750.jpg)
 
 ### Johnny
 
@@ -115,7 +115,7 @@ Like Timmy, Johnny cares more about the quality of his wins than the quantity. F
 
 Each set, R&D designs some cards for Johnny. Johnny cards are cards that have unique effects that Johnny can build cool decks around. In general, Johnny cards are the kind of cards with real potential. (Some of them will eventually excite Spike.) Good examples of Johnny cards are Holistic Wisdom, Radiate, and Battle of Wits.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr11b_pic3_en.jpg)
+![](https://i.ormos.uk/d5/15/d51571fd6611f5692c4fbffa4442f58ae4d877bd871e9e54ca033b062749b759.jpg)
 
 ### Spike
 

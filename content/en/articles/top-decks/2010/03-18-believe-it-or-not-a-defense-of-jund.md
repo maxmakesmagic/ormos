@@ -92,7 +92,7 @@ render_recovery:
 In my opinion, Jund is the least offensive boogeyman in the history of **Magic: The Gathering**.
 
   
-![](http://wizards.com//mtg/images/daily/td/td82_thrinax.jpg)  
+![](https://i.ormos.uk/4c/2e/4c2e72a28653dafa7a27f8737cd5ec0f80a15696726344c5488f9bb737cf64bb.jpg)  
 
 Right now we hear a lot of hootin' and a hollerin' about Jund. It is played as a dramatic percentage of the metagame. The [Pro Tour](https://web.archive.org/web/20100318000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/welcome) saw Jund versus Jund violence in the Finals. The [most recent Grand Prix](https://web.archive.org/web/20100318000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkl10/welcome) was again more than half Jund. Jund Jund Jund.
 
@@ -178,7 +178,7 @@ This is a deck that Mythic designer and Hall of Famer Zvi Mowshowitz used to mak
 
 Look familiar?
 
-![](http://wizards.com//mtg/images/daily/td/td82_fire.jpg)  
+![](https://i.ormos.uk/13/7a/137a057aeaa9dd831f2f1e9b0d2932af4ba1d868fd22862a2816915a0bfd56ef.jpg)  
 
 Fires was kind of the Jund of its day. There were even (eventually) versions that splashed black, like 2001 U.S. National Champion Trevor Blackwell's deck:
 
@@ -257,17 +257,17 @@ Fires was kind of the Jund of its day. There were even (eventually) versions tha
 
 I am not 100% sure why some critics / pundits dislike Jund, but I think they have some sense of it being draw-dependent (we'll get to that a little bit later). They don't like the idea of draw dependence in a game that involves, you know, picking up seven (or fewer) cards off of a sixty- (or sometimes more) card deck, and playing with those cards as an opening base of operations.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Birds+of+Paradise"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fires+of+Yavimaya"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fires+of+Yavimaya"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise"><img alt="" src="https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fires+of+Yavimaya"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fires+of+Yavimaya"></a></div></div></td></tr></tbody></table>
 
 Fires was more draw-dependent—or perhaps more draw-exploitative—than Jund. Jund can draw two [Blightning](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning)s (or a [Blightning](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) into a [Bloodbraid Elf](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf)) and frustrate the opponent, certainly. Try comparing that to a first-turn [Birds of Paradise](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) (or [Llanowar Elves](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)) into [Fires of Yavimaya](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fires+of+Yavimaya), into [Blastoderm](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm), into [Saproling Burst](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst).
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blastoderm"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Saproling+Burst"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm"><img alt="" src="https://i.ormos.uk/0a/37/0a375641b71d42f2fb82ca97edefcaf902083f523378ce3f199dbc2921403867.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst"><img alt="" src="https://i.ormos.uk/7f/30/7f30d6107504f8542ca201f5e1915efd437af41c3e9a4e943e702c5c1300677e.jpg"></a></div></div></td></tr></tbody></table>
 
 [Blastoderm](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm) and [Saproling Burst](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst) were cards specifically designed to *not* be lethal by themselves; but by getting haste, [Blastoderm](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm) gained the ability to deal 20 and [Saproling Burst](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst) gained the ability to, you know, be the second half of Fires, also known as The Fix. Played all together, The Fix was "In."
 
 Today, Jund is considered hard to fight on a card-by-card basis. Though many players choose to run cards like [Garruk Wildspeaker](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker), and almost all Jund decks play four copies of [Sprouting Thrinax](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Thrinax), the quality of Jund cards is generally higher than the per-card quality of most other decks. [Putrid Leech](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Leech) is well above the curve at two, [Blightning](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) and [Bloodbraid Elf](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) are about as good as you can get at three and four mana in Standard, and so on. [Blightning](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning)—and the ability to chain into more [Blightning](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning)s—helps to create a veritable Gatling gun of card advantage. [Sprouting Thrinax](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Thrinax) (often the worst card in a Jund draw) can force interaction and also itself yield card advantage. [Broodmate Dragon](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon) got the nickname "Double Dragon" for a reason. More card advantage.
 
-![](http://wizards.com//mtg/images/daily/td/td82_elfIntoBloodbraid.jpg)  
+![](https://i.ormos.uk/a6/92/a692dd70194ca50a4df806c8bf1189eef2cf025c3032a89512ea47e49bda6419.jpg)  
 
 So it is very difficult to deal with Jund card-for-card for the simple reason that each of its cards is worth lots of cards.
 
@@ -281,7 +281,7 @@ Fires, by contrast, could not be so easily interacted with.
 
 At the time that [Fires of Yavimaya](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fires+of+Yavimaya) was on top, a first turn [Birds of Paradise](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) was nigh inexorable. Can you believe that? You could play [Shock](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), but the threat you really had to deal with was [Blastoderm](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm) ... [Shock](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) was not good enough. Zvi played with [Assault // Battery](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+%2F%2F+Battery)—and was ahead of the curve when *Invasion* was new—but by the time Blackwell won the US National Championship, cards like that fell out of favor relative to [Thornscape Battlemage](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Battlemage) and the great [Flametongue Kavu](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu). Many decks with Red access would choose to play Urza's Rage because it could help a deck compete with U/W Control... Urza's Rage was clearly too slow to deal with a first turn [Birds of Paradise](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise).
 
-![](http://wizards.com//mtg/images/daily/td/td82_birds.jpg)  
+![](https://i.ormos.uk/18/31/18316b9b2310c3a54a455608b782908e3c570fa1738b44e618409451b4c68975.jpg)  
 
 The problem being that if you didn't answer the [Birds of Paradise](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), the [Fires of Yavimaya](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fires+of+Yavimaya) would fall quickly after it, and at the point that that enchantment was in play, each [Blastoderm](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm) would be 20-capable, and [Saproling Burst](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst) would be an utter nightmare. U/W decks could keep pace, but most creature decks and progressive card advantage decks would fall hopelessly behind.
 
@@ -293,7 +293,7 @@ Just like there are decks that consistently perform against Jund!
 
 For example there were Rebels decks that could slow down tokens with [Parallax Wave](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallax+Wave) or absorb [Blastoderm](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm)s with [Defiant Vanguard](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defiant+Vanguard)s; the white-blue control decks were superb at taking blows to the skull but staying above water (at least until [Flametongue Kavu](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) was printed, ending the career of [Blinding Angel](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Angel)), and mirror-esque variants like Brian Kibler's The Red Zone could out-Dragon an opposing deck's puny 4/4 and 5/5 threats.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallax+Wave"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Parallax+Wave"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defiant+Vanguard"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Defiant+Vanguard"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallax+Wave"><img alt="" src="https://i.ormos.uk/bf/bd/bfbd368f6179dc56936bc7f39950af313795d9a363e13d25d2e4133aa91aaf83.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defiant+Vanguard"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Defiant+Vanguard"></a></div></div></td></tr></tbody></table>
 
 But if you stumbled against Fires, you would often be at 15 on turn three, and on your way to the graveyard yourself soon after.
 
@@ -367,7 +367,7 @@ Deadguy Red
 
 This version wasn't even "Deadguy" Red, not really. Dave Price and Jon Finkel would not be caught playing with [Mogg Flunkies](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Flunkies), nor would Chris Pikula.
 
-![](http://wizards.com//mtg/images/daily/td/td82_flunkies.jpg)  
+![](https://i.ormos.uk/5e/99/5e99e2df85e6cd6d7415529aba77c3083bc0caf1195edeebb7bf89c3117ffac8.jpg)  
 
 [Mogg Flunkies](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Flunkies) made this version of the Red Deck even more draw-dependent, and there were other versions played by people who were not Hall of Famers-to-be who played four [Mogg Flunkies](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Flunkies) and no Orcs at all! Sometimes a player could not attack at all.
 
@@ -375,7 +375,7 @@ Other times they would open on a [Jackal Pup](https://web.archive.org/web/201003
 
 You'd be on 18 at the beginning of the Red Deck's turn three, at which point it would produce a [Ball Lightning](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning) and attack you for, say, 11. Even with resistance you'd usually be dead at this point because there was this card Fireblast in the format, and the Red Deck played four copies.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jackal+Pup"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Flunkies"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mogg+Flunkies"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup"><img alt="" src="https://i.ormos.uk/9a/df/9adfe400efb8f21f5026ef0d6c2c78eb671c741c102e7099ffc848cfb688389b.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Flunkies"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mogg+Flunkies"></a></div></div></td></tr></tbody></table>
 
 A lot of players will argue that Rishadan Port (as played in the aforementioned [Fires of Yavimaya](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fires+of+Yavimaya) deck) is the most reviled single card in the history of **Magic**, but I think that the height of the Deadguy Red deck in Standard—in particular the [Mogg Flunkies](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Flunkies) decks—marked the low point of skill vs. reward in tournament **Magic**, simply because of the speed of the cards the Red Deck could play crossed with the sometimes-inconsistency of a card like [Mogg Flunkies](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Flunkies).
 
@@ -455,11 +455,11 @@ Affinity
 
 If you have been playing for a few years, you probably don't need to be sold on the boogeyman-ness of this particular boogeyman, especially full-on Affinity, featuring not only the artifact lands (all eventually banned in Standard), and [Arcbound Ravager](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) (banned in Standard), but [Disciple of the Vault](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault), [Skullclamp](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp), and [Æther Vial](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) (all three banned in Extended).
 
-![](http://wizards.com//mtg/images/daily/td/td82_ravager.jpg)  
+![](https://i.ormos.uk/ec/eb/ecebc028dcc8e94a54b4e7fd4bb2ecfb19a3fb76c75b48cf066da7ecece7282d.jpg)  
 
 If the deck weren't already the fastest, most effective, aggressive deck of all time, all of its creatures were *also* uncounterable instants that drew two cards apiece.
 
-![](http://wizards.com//mtg/images/daily/td/td82_4Cards1.jpg)  
+![](https://i.ormos.uk/a7/4a/a74a73cbb4a7b8ee80795b2b3843091312c71aa3bab66eeb84465b379843a3ee.jpg)  
 
 Still, the deck was beatable. You just had to run green-white or thereabouts, like Brian Kibler at U.S. Nationals (though apparently less so in the Top 8) or eventual Champion Julien Nuijten at Worlds; some kind of anti-Affinity full of instant-speed artifact destruction or recurring [Viridian Shaman](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman)s like Craig Krempels and the TOGIT crew.
 
@@ -540,13 +540,13 @@ Faeries
 
 Here is one that is pretty recent.
 
-![](http://wizards.com//mtg/images/daily/td/td82_bitterblossum.jpg)  
+![](https://i.ormos.uk/98/f7/98f756ae256de93cd4f94bcffc5ad6c295ec4420b78e0af8b00f53682978c8ed.jpg)  
 
 There is generally a boogeyman across the vast majority of formats that stick around for any period of time, but I think Faeries was a particularly failed one.
 
 Faeries was horrible in that none of its cards rose to being massively banned like the Affinity cards, but they were frustrating from a player perspective. I won't begrudge anyone for *playing* Faeries from a pure EV perspective—I went through a stretch after Paul Cheon made the Top 8 of U.S. Nationals with his [Shadowmage Infiltrator](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator) version where I played it myself, *shocked* at how easy it was to win games compared to anything else—but anyone who actually *enjoys* playing Faeries has got to be a bad person, as far as I can tell.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bitterblossom"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mistbind+Clique"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bitterblossom"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique"><img alt="" src="https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg"></a></div></div></td></tr></tbody></table>
 
 I think Faeries was worse than Affinity in terms of a linear strategy on too many steroids, that [Bitterblossom](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) and [Mistbind Clique](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) were more hateful than Rishadan Port, and that from a skill perspective, Faeries sets an even lower bar than [Mogg Flunkies](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Flunkies) Deadguy Red. Again, I am not saying that choosing to play Faeries in Standard in order to do well in a tournament makes you a bad person ... but 100% of everything else Faeries is morally bankrupt, empty of fun, and demanding of no particular skill. Complain all you want about Jund, but even the feeling of a pair of [Blightning](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning)s coming down on you doesn't compare with the soul-crushing pall of a [Bitterblossom](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom)-into-[Mistbind Clique](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique).
 
@@ -554,11 +554,11 @@ There was a point where Faeries players argued for the skill level required to m
 
 I wrote this article as, surprisingly, a defense of Jund. Why might it need defense? Isn't dominating every tournament enough?
 
-![](http://wizards.com//mtg/images/daily/td/td82_blightning.jpg)  
+![](https://i.ormos.uk/ce/ce/cecef020b8fb30f0fe7b5731fa6a68365a9fe1e3604cd0ea5b0c2db7c9d52e60.jpg)  
 
 The roots of this argument are actually in rebuttal. There is a sentiment propagated by some pundits that Jund is low skill level due to the presence of [Blightning](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning). I would ask if these pundits have seen—or participated in—many significant Jund games.
 
-> ![](http://wizards.com//mtg/images/daily/td/td82_football.jpg)*Aside on Professional Wrestling and the Pro Bowl:*
+> ![](https://i.ormos.uk/ed/08/ed086ee908172578ce105f48895ab96c1ee0ab5b5e77f7231d742205dcf672dc.jpg)*Aside on Professional Wrestling and the Pro Bowl:*
 > 
 > I equate a lot of poorly considered decisions to the Pro Bowl in the NFL.
 > 
@@ -666,7 +666,7 @@ Say you have some of these in front of you:
 
 Imagine that you have a [Blightning](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) in your hand, but also a [Borderland Ranger](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger). How are you gong to spend your third turn?
 
-![](http://wizards.com//mtg/images/daily/td/td82_newGameState.jpg)  
+![](https://i.ormos.uk/28/73/28736f64c16f0aabc5f41ea92aca306e6544aedefc0207fea1a76e662e1f0529.jpg)  
 
 The two cards are surprisingly similar in the abstract. Both of them are three-mana plays. They actually have similar damage potential over the course of the next couple of turns. [Blightning](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) will do 3 now, but [Borderland Ranger](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger) can do 2 next turn, and 2 each for as many turns as it doesn't get killed. Both three-drops can put you ahead by one card, but one is internal and the other external. One card is the nigh-consensus best card in Stanard, whereas most people—most Jund players—dismiss the other card entirely.
 
@@ -680,7 +680,7 @@ Can you think of a bigger disaster? *What's the worst that could happen?*
 
 Imagine your opponent casts [Jace, the Mind Sculptor](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor).
 
-![](http://wizards.com//mtg/images/daily/td/td82_jace.jpg)  
+![](https://i.ormos.uk/3a/09/3a09bbbf8e1fd86beda8d6a27b3fbea6442e79b86f53a0310a199e8f302cb57f.jpg)  
 
 You've just spent your [Blightning](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning). Jace is about to go to five loyalty. Even if you draw a second [Blightning](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning), you might be in trouble.
 
@@ -785,7 +785,7 @@ Intuition makes some beautiful music alongside some of the other elements of the
 
 You can Intuition into your one [Mindslaver](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver), [Academy Ruins](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Ruins), and [Life from the Loam](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam).
 
-![](http://wizards.com//mtg/images/daily/td/td82_4Cards2.jpg)  
+![](https://i.ormos.uk/84/31/8431b1cbf165127337ece1c330b09dc941e6b2958f34837ea02a3aa8b9815cac.jpg)  
 
 How does one spell "inevitability" again?
 
@@ -795,7 +795,7 @@ In fact, Intuition can let you search up any singleton land in your deck, alongs
 
 For example: [Glacial Chasm](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Chasm).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Chasm)](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Chasm)
+[![](https://i.ormos.uk/08/45/0845bee430a811e17c8d929b891496c7662a66d364f1eb8c1d755036abe2d2f8.jpg)](https://web.archive.org/web/20100318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Chasm)
 
   
 
@@ -809,4 +809,4 @@ Pretty cool.
 
 Now somebody please go make a better deck than Jund!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/feature82_banner.jpg%20)](https://web.archive.org/web/20100318000000/http://archive.wizards.com/Magic/TCG/productarticle.aspx?x=mtg/tcg/phyrexiavsthecoalition/decklists%20)
+[![](https://i.ormos.uk/55/85/5585e878925b80de850ad54c24d1dcf0a6aae0fa35aeda8cfe8c57b548cb7c1c.jpg)](https://web.archive.org/web/20100318000000/http://archive.wizards.com/Magic/TCG/productarticle.aspx?x=mtg/tcg/phyrexiavsthecoalition/decklists%20)

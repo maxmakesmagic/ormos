@@ -2045,7 +2045,7 @@ What Indianapolis lacks in beach (having neatly sidestepped the whole coast issu
 
 The steak dinner last night was a new pinnacle in this writer’s not insubstantial cow-eating experience. This photo was taken shortly before a veritable feeding frenzy.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/blog_beef.jpg"><br><i>It's what's for dinner.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/da/c0/dac0d4c06777f9d3aaec61ab5af0ca9807a6684eb641c687f63e5c8baf7e6498.jpg"><br><i>It's what's for dinner.</i></td></tr></tbody></table>
 
   
 
@@ -2087,7 +2087,7 @@ But I remembered, and because of that long-forgotten moment in his Magic life, M
 
     *by Tim Willoughby*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/Jelger-Wiegersma.JPG"><br><i>Jelger Wiegersma</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e3/8a/e38a651859b87c94d5aa9a060d5c850be11b95563c61eb52eab22ef0157ad755.jpg"><br><i>Jelger Wiegersma</i></td></tr></tbody></table>
 
 **Which North American wins the Grand Prix this weekend?**
 
@@ -2099,7 +2099,7 @@ But I remembered, and because of that long-forgotten moment in his Magic life, M
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/Zac-Hill.JPG"><br><i>Zac Hill</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9a/5a/9a5a7f8f0d4be63871091db9c6a299d32798765a7e0e09a99ba31bce317bef18.jpg"><br><i>Zac Hill</i></td></tr></tbody></table>
 
 **If not a North American, which foreigner wins?**
 
@@ -2111,7 +2111,7 @@ But I remembered, and because of that long-forgotten moment in his Magic life, M
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/Jacob-van-Lunen.JPG"><br><i>Jacob Van Lunen</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/88/7c/887c9eabdb61b06796236c3a13bc8f476d81e3951fd3e69c30c69c3defd4ddb8.jpg"><br><i>Jacob Van Lunen</i></td></tr></tbody></table>
 
 **What's the correct number of lands for this Sealed format?**
 
@@ -2145,7 +2145,7 @@ With the prospect of finishing their Sealed examination sometime round about mid
 
     *by Tim Willoughby*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/r4_parke.jpg"><br><i>Jamie Parke</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0c/7c/0c7ca3e6a0e9646c4d59fdb578c055ea26d636341b724f251c038e00d3cffe8a.jpg"><br><i>Jamie Parke</i></td></tr></tbody></table>
 
 Jamie Parke was pretty fortunate to make it into the colossal GP Indianapolis. Just minutes before the player list was put up, he was still in a queue, and things looked dicey as there was an upper limit on tournament packs available for the event itself. A frantic looking Adrian Sullivan was zipping around trying to score some extras to ensure his buddy's slot.
 
@@ -2175,7 +2175,7 @@ Shuuhei drew his card and surveyed the board carefully. He scooped up his cards,
 
 Jamie Parke 1 - 0 Shuuhei Nakamura
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/r4_nakamura.jpg"><br><i>Shuuhei Nakamura</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/91/12/911234d9848b9213ad9e57bf6590d4fa54062db9c595297f6e6b63df011d22f3.jpg"><br><i>Shuuhei Nakamura</i></td></tr></tbody></table>
 
 Each player carefully went through sideboarding, finding a few cards that made the cut for game 2. Given that each of these players had byes in which to look at and test their deck, there is every possibility that this sideboarding wouldn't be so much match specific as simply the product of additional experience as to the 'right build'.
 
@@ -2243,7 +2243,7 @@ Patrick Chapin 0 - 2 Mitch Tamblyn.
 
 **What common do you most want to open in multiples?**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/qq_herberholz.jpg"><br><i>Mark Herberholz</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/97/33/973301713343ab1ba6afa55765cf0d2d754c687276090d945490ee1a674ba49e.jpg"><br><i>Mark Herberholz</i></td></tr></tbody></table>
 
 *Mark Herberholz* - Burn Trail.
 
@@ -2255,7 +2255,7 @@ Patrick Chapin 0 - 2 Mitch Tamblyn.
 
 **What rare do you most want to see?**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/qq_scheel.jpg"><br><i>Brandon Scheel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/77/8c/778c9268d0ab02c76ca8538ccce64ad6285f0e994a41a607c6c741e6be6f9705.jpg"><br><i>Brandon Scheel</i></td></tr></tbody></table>
 
 *Mark Herberholz* - Twilight Shepherd.
 
@@ -2269,7 +2269,7 @@ Patrick Chapin 0 - 2 Mitch Tamblyn.
 
 **What impact will fewer Magic cards in a set (from Shards of Alara onwards) have on Draft?**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/qq_lachmann.jpg"><br><i>Chris Lachmann</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c5/70/c5707f05e94a7d163d0f6f0fcc013393ea7cd95b7b8b72a5efd5d8e8ba41df4b.jpg"><br><i>Chris Lachmann</i></td></tr></tbody></table>
 
 *Mark Herberholz* - Not much difference. There will probably be fewer unplayables. 
 
@@ -2291,7 +2291,7 @@ Zac won the die roll and elected to draw. Jelger sighed and shook his head.
 
 Now, I knew that Jelger was all about the European Football Championships, in which his team were previously riding high. Zac had to make a lucky guess when the two Europeans started talking, that we were referring to football (never soccer), rather than thinking, for example, that Wiegersma himself was in trouble. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/r6_jelger.jpg"><br><i>Would Jelger fair better than his nation's football team?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5a/be/5abec0d707646d11ea07811db07f25e8e2e98141c8a521228cb306ef0baf1e3c.jpg"><br><i>Would Jelger fair better than his nation's football team?</i></td></tr></tbody></table>
 
 With a deck chock full of removal, Jelger actually promised to be in great position for this GP. His deck is practically a Rogier Maaten special, with small amounts of creatures, but very powerful spells. Zac's is rather trying to do the same, but with a slightly less spectacular card pool.
 
@@ -2319,7 +2319,7 @@ Jelger Wiegersma 1 - 1 Zac Hill
 
 As the players shuffled up for game 3, Zac reiterated his love for Loamdragger Giant, the monster that is just too big for many sealed decks to handle. There was also a little speculation as to how many Incremental Blights there would be to come in the following rounds for winners. With 1121 players, each opening 15 uncommons, and the correlation between having Incremental Blight and winning, how many times would they be facing the powerful sorcery for on the top tables?
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/r6_zachill.jpg"><br><i>Zac Hill, going down in defeat.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d6/12/d6126f1292ac6e76058f6c606f053f274732adabe0403697f532a559e5c28883.jpg"><br><i>Zac Hill, going down in defeat.</i></td></tr></tbody></table>
 
 Hill had a mulligan on the play for Game 3, while Jelger was safe on seven. Elsewhere Flask from Zac negated his mulligan, but didn't mean that he had a third land drop, so he had to sit back and watch as Jelger built up neatly, and started beating down with a Boggart Arsonists and a Murderous Redcap who went for the dome. Puncture Bolt killed the redcap, but Zac was still at 14 before he hit his third land (a third Swamp). Power of Fire plus Scar did for Zac's first creature (a Faerie Macabre), and Zac continued to be beaten up by those Boggart Arsonists.
 
@@ -2349,7 +2349,7 @@ So there's your challenge. 75 cards to sift into the perfect mix, and if you wan
 
     *by Rich Hagon*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/gerry_thompson.jpg"><br><i>Gerry Thompson</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/57/87/57877545ad3deba39955c48535bc9e6524cad11d5b820cd2e8399b1812865b46.jpg"><br><i>Gerry Thompson</i></td></tr></tbody></table>
 
 At the time of writing, Gerry Thompson lives in Indianapolis. On Monday he's moving house. To Iowa. To live with Brandon Scheel. As they said, 'Oh, the irony.' Both players come into the round on 5-1, so although neither would be eliminated with a defeat, a win would see the victor well on the way to Day Two.
 
@@ -2359,7 +2359,7 @@ This was a game of real attrition, with a full fourteen cards occupying the grav
 
 Thompson 1 - 0 Scheel.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/brandon_scheel.jpg"><br><i>Brandon Scheel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6f/35/6f356ed74a494e42779b6971e03b47014397f552def7ec9e690946b980b3a7f2.jpg"><br><i>Brandon Scheel</i></td></tr></tbody></table>
 
 Scheel engaged in some hefty sideboarding before the must-win second duel, and Thompson helped him out pregame with a mulligan to six. Spiteflame Witch for Thompson faced Safehold Elite early, and he settled for acceleration via Scuttlemutt before casting Gnarled Effigy. Order of Nectars came for Scheel, and went just as quickly, trading with the Spiteflame Witch. Aethertow bounced Gloomwidow, but Thompson just used Manamorphose to get it off the top of his deck and back into play.
 
@@ -2382,7 +2382,7 @@ Officially: Gerry Thompson 1 - 2 Brandon Scheel.
 
 "How about we settle this with pie?"
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/r8_walls.jpg"><br><i>Gabe Walls, local hero</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/57/58/57580da959884c4344cb4b6c5eba9cdb0390f47b4411cca73d2c4cb7833de303.jpg"><br><i>Gabe Walls, local hero</i></td></tr></tbody></table>
 
 Gabe Walls, the local hero, has picked up only a single loss thus far in the tournament, and rocked up ready to play for round 8 against Sam Stoddard looking pretty pleased with himself.
 
@@ -2394,7 +2394,7 @@ Raven's Run Dragoons was the next from Sam, whose green/white creature was trump
 
 Sam was drawing pretty thin. While still on 17 to Gabe's 12, his board was just Hungry Spriggan to an impressive team from Walls. Presence of Gond plus Seedcradle Witch from Sam looked promising, but Gabe was far from out of the game, even in the face of a Hungry Spriggan who could get formidably large, while powering out tokens. Gabe attacked Sam down to 5 and passed, with plenty of mana up. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/r8_stoddard.jpg"><br><i>Sam Stoddard</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0b/4b/0b4b03d71cdbe057f165be36853171782f2a41774e402d308096ebb52901b156.jpg"><br><i>Sam Stoddard</i></td></tr></tbody></table>
 
 Sam attacked with his Spriggan, and thanks to a Barkshell Blessing looked to have just enough damage to finish Gabe off, in spite of substantial blocks on a substantial Spriggan. Gabe had one card in hand. It was a Barkshell Blessing of his own, which was enough to keep him alive and allow a lethal swingback
 
@@ -3070,7 +3070,7 @@ So, I had the option of waiting for the undefeated day 1 players, or starting a 
 
 Following his final appearance at Grand Prix: Birmingham Remi Fortier of France finds himself at seven wins and one loss facing an Australian who was making a name in Pro Magic when the young Pro Tour champ was, ooh, about 6 years old. The winner will be in a strong position going into Day Two, while the loser must look to tiebreaks to make it through.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/r9_seck.jpg"><br><i>The Ben Seck</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/35/3b/353bae298c32b544d20dce35a7622fc4540c4a43cf8910371e3e9316f4985661.jpg"><br><i>The Ben Seck</i></td></tr></tbody></table>
 
 Seck won the die roll and chose to draw. While Fortier developed early with Tattermunge Witch and a Trip Noose, Seck opened with Mistmeadow Skulk and Scuttlemutt, then the fairly tasty Spectral Procession featuring Kenji Tsumura tokens generously donated by an eager spectator.
 

@@ -56,7 +56,7 @@ Elarar tried to mount a new offense with a Skizzik and a Sinister Strength for h
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/986.jpg)*Skizzik vs. Armadillo-Cloaked Treva*
+![](https://i.ormos.uk/60/27/60270ce791039638237ef6391e6cff20a21dac0a181896300523a366d1ee7c19.jpg)*Skizzik vs. Armadillo-Cloaked Treva*
 
 Elarar took the mulligan in this game, holding a double Harrow draw, but with only a single land. Tsang's draw included a nice mix of mana, and a pair of game-defining Samite Pilgrims. In the initial turns, Tsang dropped his Pilgrims, and Elarar once again was stuck with a nearly useless Magma Burst. A quick Addle took out the offensive Treva from Tsang's hand, but Tsang pushed out a Charging Troll and Coastal Drake, while Elarar looked at a hand full of land and a single spell, the nearly useless Magma Burst.
 

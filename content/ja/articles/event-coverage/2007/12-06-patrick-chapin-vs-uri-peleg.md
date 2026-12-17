@@ -44,7 +44,7 @@ archive_source:
   sha256: ed6905046b66794e9bbccab0ec012c0d3bb040fc7716375097a9bcf1b1a9c72e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/worlds07/f_chapin_peleg.jpg)*Chapin：赤単ドラゴンストーム*  
+![](https://i.ormos.uk/58/df/58df3dc8c3eff2b88be58f49d9b4ac5e2a4121672c6fe46d3a8198f857c2a6df.jpg)*Chapin：赤単ドラゴンストーム*  
 *Peleg：白緑黒《包囲の搭、ドラン/[Doran, the Siege Tower](https://web.archive.org/web/20071206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower)》*
 
 9年ぶりのプロツアートップ8を果たし、決勝まで駒を進めたPatrick Chapin(アメリカ)。
@@ -93,7 +93,7 @@ Pelegは、《ラノワールのエルフ》が残したマナでX=5の《不敬
 
 Chapinの初手には、《十二足獣/[Dodecapod](https://web.archive.org/web/20071206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dodecapod)》。
 
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/worlds07/f_chapin1.jpg)
+![](https://i.ormos.uk/42/03/42032ceb90f4247723d0fc0c72017e5e44a756d11e4062e6c7c913fb50326ed4.jpg)
 
 だが、Pelegは手札破壊をうってこない。《極楽鳥/[Birds of Paradise](https://web.archive.org/web/20071206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)》から《包囲の搭、ドラン》をキャスト。《ロクソドンの戦槌/[Loxodon Warhammer](https://web.archive.org/web/20071206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer)》を装備させ、Chapinのライフを削りつつ、《ドラゴンの嵐》圏外へとライフを引き上げる。
 
@@ -119,7 +119,7 @@ Chapinの初手には、《十二足獣/[Dodecapod](https://web.archive.org/web/
 
 だが、Pelegは《裂け目掃き/[Riftsweeper](https://web.archive.org/web/20071206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftsweeper)》をキャスト。この《睡蓮の花》をライブラリーへと送り返す。そして、《野生語りのガラク》を追加し、忠誠カウンターを乗せて着々と勝利への準備を続ける。
 
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/worlds07/f_peleg2.jpg)
+![](https://i.ormos.uk/18/35/1835ccc4511da7dd9950b974fbfa4b384c6584bf969139a6ddedab5016fa9e92.jpg)
 
 もはや残されたターンが少ないChapin。《ぶどう弾》をドローしたことで、意を決して《裂け目の稲妻》を待機。だが、再び突き刺さる《裂け目掃き》。
 

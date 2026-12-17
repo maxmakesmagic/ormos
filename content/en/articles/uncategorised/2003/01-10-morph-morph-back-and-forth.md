@@ -81,7 +81,7 @@ After that experience the team figured we could add mana so that the card wasn't
 
 In the end, William won the argument when someone pointed out that even if we did add "other than [Weaver of Lies](https://web.archive.org/web/20030110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weaver+of+Lies)" to the card text, it was still possible to set up endlessly repeatable loops -- you just had to have two copies of the card so the one could flip the other one face down. (Whenever a card uses its own name in the rules text, it is referring just to itself -- not to other cards that happen to have the same name. When we want to refer to all cards that share a name, we say "cards named FOO.")
 
-![Weaver of Lies](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb53_pic1_en.jpg)
+![Weaver of Lies](https://i.ormos.uk/a9/23/a923bb020ed8be2c55f2e5f045389c307f417624374da7ca295a5fc9b6c8724d.jpg)
 
 Thus, we got to give Johnny all the cool looping possibilities that we think will give him something to work with, but they're hard enough to set up that we don't think they'll come up so often that they'll feel annoying or repetitive. All in all, we feel pretty good about how [Weaver of Lies](https://web.archive.org/web/20030110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weaver+of+Lies) turned out.
 

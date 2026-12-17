@@ -101,7 +101,7 @@ Check in weekly for the latest updates!
 
 Vintage Super League (VSL) is live tonight at 5 p.m. PT on [Twitch](https://www.twitch.tv/magic)! VSL is a series of competitive *Magic Online* matches between *Magic*'s most well known players.
 
-![](https://media.magic.wizards.com/images/hero/VSL%20Week%205%20Promo.png)
+![](https://i.ormos.uk/c9/f9/c9f9541e641e0eb81b017c07a68dddb6cbac2ee2d2cd999e31af8e9fb043fe1b.png)
 
 Interested in the decklists being played on VSL? Decklists are updated weekly and can be found [here](/en/articles/magiconline/2017/12-06-vintage-super-league-season-7-decklists).
 

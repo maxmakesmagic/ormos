@@ -599,7 +599,7 @@ render_recovery:
 ---
 ### Kazuya Hirabayashi vs. SangRyeol Lee
 
-![](http://www.wizards.com/sideboard/images/gpoka04/r14fm1en1.jpg)
+![](https://i.ormos.uk/42/90/42908c2112bf0380fd2101bf93e7dee71345b2077963e05cd4e48d18b2c65ed7.jpg)
 
 For most players, a successful tournament will lead to one key match towards the end. For Hirabayashi and Lee, that match is now. The winner will most likely make Top 8, and the loser will probably have to be content with a money finish. Both players shuffled up and prepared to play, but were picked for a deck check. Hirabayashi got up and walked around, while Lee sat at the feature match table, obviously a bit nervous and taking a moment to focus. When Hirabayashi and the decks came back, the tone at the table was nothing short of completely serious.
 
@@ -617,7 +617,7 @@ Hirabayashi- 1 Lee- 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpoka04/r14fm1en2.jpg)
+![](https://i.ormos.uk/e6/32/e63207e1824f04b2151099250ce8c6126f1f55156b75b9f7058d5e096a7ac35a.jpg)
 
 Once again, Hirabayashi mulliganed his opening hand. He played a second turn Burning Wish to get Buried Alive, and Lee played a Wish of his own to get Decompose. This set Hirabayashi back quite a bit, as he would need Duress or enough mana to play Buried Alive and a reanimation spell in the same turn. A few turns later, Lee cast Cabal Therapy to get Buried Alive out of Hirabayashi's hand, leaving him with Polluted Delta, Fling, Sutured Ghoul and Mystical Tutor. He attacked with his lone creature, a Goblin Piledriver, and cast a second. The Piledrivers attacked, and a Matron fetched Goblin Warchief. The Matron was now sacrificed to flash back Cabal Therapy, and Hirabayashi responded with Mystical Tutor for Burning Wish. The Therapy now resolved, getting Fling out of Hirabayashi's hand and leaving him with Sutured Ghoul and a land. He drew and played the Wish, getting Pyroclasm to kill the Piledrivers. Lee simply cast Living Death and brought everyone back, including the Matron to gain even more card advantage. This was enough for Hirabayashi to concede, sending Lee to the Top 8.
 

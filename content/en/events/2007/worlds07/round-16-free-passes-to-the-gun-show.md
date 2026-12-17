@@ -90,7 +90,7 @@ As has become a Worlds tradition for Katsuhiro Mori, when the pressure is on, hi
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r16_herold_mori.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Katsuhiro Mori and Jim Herold face off with decks as different as their tastes in fashion.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/75/7c/757c4e3e9be7fcd1ee070612f349aef50602d1b01e5d3f128e4b2d4e9ba7d3de.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Katsuhiro Mori and Jim Herold face off with decks as different as their tastes in fashion.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Herold got off to a bad start, seeing two bad hands and being forced to mulligan to five. Mori moved to further punish his handsize with Thoughtseize, but Herold had Brainstorm to hide away another Brainstorm and Tarmogoyf. Mori took Cabal Therapy and left him With Narcomoeba and lands. He untapped and played his 3/4 Tarmogoyf. Mori Brainstormed and shuffled with Polluted Delta, taking it on the chin for the time being.
 

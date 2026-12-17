@@ -61,7 +61,7 @@ render_recovery:
   - Hunting Grounds
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a880.jpg">&#10;        <i>岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/b5/aa/b5aa18f8281277fa36f21c57641e136033b152250d5fbfcd752d092a86aab152.jpg">&#10;        <i>岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　日本人の中での最高得点者二人に適当に語ってもらった内容を一部脚色有りでお送りしたいと思います。いつも通りに。
 
@@ -74,7 +74,7 @@ render_recovery:
 
 　Pro Tour New York 98 。の帰りの空港でいきなり謎の黒人さんとビリヤードしたところを見て知り合うというか覚える。本人曰く、
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a744.jpg">&#10;        <i>池田剛</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a7/0f/a70fded75f4616c882c046761cd9e529326ba98a6278afb0478f089a5816dfef.jpg">&#10;        <i>池田剛</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　「ブースタードラフトが何なのかも知らなかったんですよね」
 

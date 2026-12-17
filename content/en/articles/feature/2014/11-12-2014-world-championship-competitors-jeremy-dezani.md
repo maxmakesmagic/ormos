@@ -79,7 +79,7 @@ While France has undergone a few years of rediscovering itself on the profession
 
 That person is Jérémy Dezani, Pro Tour *Theros* champion and the 2013-2014 Player of the Year.
 
-![](http://magic.wizards.com/sites/mtg/files/2014worlds_dezani.png)
+![](https://i.ormos.uk/35/5d/355d9ddfab78b1ea8e927369b6bb55f1640076a58093e1c1e3bc1a3a9df9c1e5.png)
 
 *2014 World Championship Competitor Jérémy Dezani*
 

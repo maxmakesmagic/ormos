@@ -94,7 +94,7 @@ render_recovery:
 
 **Publisher:** Jeff Donais
 
-![](http://www.wizards.com/sideboard/images/ENregular_contributors.jpg)
+![](https://i.ormos.uk/58/e1/58e1c6894e8bbc6371f5e88ff70d75f34d510e8674d0456ae0ae07b070a7f85f.jpg)
 
 Josh Bennett
 

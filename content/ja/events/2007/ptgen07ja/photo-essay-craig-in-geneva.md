@@ -61,7 +61,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jski1.jpg) 
+![](https://i.ormos.uk/0d/b0/0db0fd0086a9fa9a4d56af5145153395a19bd64bd9b1e39c279ad28d071a8657.jpg) 
 
   
 
@@ -76,7 +76,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jski2.jpg) 
+![](https://i.ormos.uk/d3/dd/d3dd553f90b860db3e04ee54c82de473afa1a84864d68915b1a71082f3d4421f.jpg) 
 
   
 
@@ -88,7 +88,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jski3.jpg) 
+![](https://i.ormos.uk/a4/ca/a4ca8be4c86dfd737ef5ba8b6f69706f93959ada9af26d3bf4121dcbb7961bb9.jpg) 
 
   
 
@@ -100,7 +100,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jski4.jpg) 
+![](https://i.ormos.uk/41/77/4177df36a2a885e225bb9729bcf2bfe4b24397baee70d67fb576d1b3597c68e3.jpg) 
 
   
 
@@ -112,7 +112,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jcap.jpg) 
+![](https://i.ormos.uk/aa/e7/aae77287f3c8940b681dfcd132a5d0e00f332e5867009607d5de7c9b5fd4ccc6.jpg) 
 
   
 
@@ -124,7 +124,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jsnowtree.jpg) 
+![](https://i.ormos.uk/1d/d1/1dd1a68b56c9fe72b7606505a6602a138a9457f0feec31c0b1db2c1ef04d308a.jpg) 
 
   
 
@@ -138,7 +138,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jski5.jpg) 
+![](https://i.ormos.uk/20/28/2028d173cb05fd6e5ed74dcbd6e98b377fcf202ab2e05bd35bdfde1a9eec486c.jpg) 
 
   
 
@@ -150,7 +150,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jvenue.jpg) 
+![](https://i.ormos.uk/3e/9b/3e9b250c66cf646f5fa79f41e2b1e856b63c0eef1258493ab48894841fafe28c.jpg) 
 
   
 
@@ -162,7 +162,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jserra.jpg) 
+![](https://i.ormos.uk/c4/59/c4592c07c11cdcaf4940353a53942b125f96deb5f55e80060aad561e62f36f43.jpg) 
 
   
 
@@ -174,7 +174,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jmattias.jpg) 
+![](https://i.ormos.uk/28/5c/285c35fb6af4f2557e7908c073a1adefb69e46e4fd954e62113e4e3387788869.jpg) 
 
   
 
@@ -186,7 +186,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jdraft.jpg) 
+![](https://i.ormos.uk/d2/11/d211d5e3c3e2b2f686da3067c8b47d162d3e9105d9c000e36fb218c17fcc97a4.jpg) 
 
   
 
@@ -198,7 +198,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jlarabee.jpg) 
+![](https://i.ormos.uk/c3/d9/c3d9761a176f50580817c341c30f8bb1d6be1f448638b4c4ce6f0a43e99a5a8b.jpg) 
 
   
 
@@ -212,7 +212,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/jday1leaders.jpg) 
+![](https://i.ormos.uk/c2/bd/c2bdaaf7838ab5da26d433f0eb5092e224834a126005cc0e35144e07853733c8.jpg) 
 
   
 
@@ -224,7 +224,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/joli.jpg) 
+![](https://i.ormos.uk/24/e2/24e2530fca30710a879757e0c706383f918b2a0cc79e1cc56411113b7753fa70.jpg) 
 
   
 

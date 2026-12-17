@@ -161,7 +161,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/bigcup02/978.jpg)
+![](https://i.ormos.uk/0d/75/0d75a59d722a6632b6d255c3e3d2e0b6b70d69cfe46ce030377ad1b53282defc.jpg)
 
 小倉のマリガン後、日高の《野生の雑種犬/Wild Mongrel》によるスタート。
 
@@ -184,7 +184,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/bigcup02/979.jpg)
+![](https://i.ormos.uk/89/89/8989b6c823f65b0812fecb6ed053e9f164abdea7fede43338cfd984517501a70.jpg)
 
 日高 2 ターン目に何も出せずに《獣群の呼び声/Call of the Herd》でのスタートとスローな立ち上がりとなった。
 

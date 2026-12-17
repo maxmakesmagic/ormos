@@ -46,13 +46,13 @@ render_recovery: []
 ---
 *By David Bartholow* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t8vienneau.jpg)
+![](https://i.ormos.uk/33/5a/335a177241bc3a0e8d46e3eb2d60d3222885eb69116e2b484aea54e6c438bc6d.jpg)
 
 Matt Vienneau has had a great weekend thus far - winning the Swiss by a 3 full points with a 12-1 record. That gave him the right to force his first round opponent - Trevor Blackwell - to draft first during the Top 8 Rochester draft. Blackwell took Thornscape Apprentice over Tower Drake and after Dustin Stern took the Drake second there wasn't a lot left in the pack. However, that didn't prevent the players from signaling their intentions. Ben Romig, who was feeding Vienneau, took Cursed Flesh but Vienneau went ahead and took Firescreamer anyway. 
 
 Dustin Stern then opened up Phyrexian Delver and Breath of Darigaaz - two excellent cards. Since he already had a blue card (Tower Drake), he preferred to take black card - the Delver. Linde gladly took the Breath and proceeded to draft heavy red. Romig took Thornscape Apprentice third, Vienneau took Tribal Flames, and then Benafel took Tower Drake. The fighting continued in pack #3: Linde took first pick Scorching Lava leaving the black Djinn to Romig and Phyrexian Slayer to Vienneau. Benafel took Glimmering Angel. Romig opened an Annihilate for himself in pack 4 and Vienneau came right back over the top at him, drafting Phyrexian Slayer over both Tribal Flames and Benalish Trapper. Benafel cemented his hold on white with the Trapper and Leiher continued picking up the remnants by taking the Tribal Flames.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t8draft.jpg)
+![](https://i.ormos.uk/5f/4b/5f4b11610c480f6cd4c74d923254c91d761951cec64f78d79e2fbfd47fae007e.jpg)
 
 Vienneau opened and drafted a Power Armor and Benafel followed that up with a very strange pick: Llanowar Knight over Exclude. At this point Benafel had white cards plus a Tower Drake. However, he as keeping a close eye on his first round opponent (Dustin Stern) and since Stern was heavily into black, Benafel decided he wanted the pro-black Knight rather than the highly rated Exclude. Leiher gladly took the Exclude and said hello to color #4. Benafel next drafted Razorfoot Griffin over Probe and Benalish Heralds. Leiher scooped up the Probe, first picked a Duskwalker (over Tribal Flames and Glimmering Angel) out of the next pack, and settled down into a solid black/blue deck. 
 

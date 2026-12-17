@@ -45,7 +45,7 @@ archive_source:
   sha256: 9d2619fdfee2f60dbf4b8ec943e12588a97cc7bcf2be32177fec65dc677cadd4
 render_recovery: []
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpant02/a923.jpg"><br><i>Frank Karsten</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9b/9a/9b9aa0279ab73c3b6d2ae6cae3555b7b2b6eccfd12f94508de759763a0a3f5af.jpg"><br><i>Frank Karsten</i></td></tr></tbody></table>
 
 Een leuk detail voordat beide heren beginnen aan hun ronde; er was ook een partij deze ronde tussen ene Kai Budde en ene Kamiel Cornelissen, dus toen ik bij de feature match tafel aan kwam zat Kai al klaar voor de feature match maar helaas: "No feature match for you Kai, there are two very small guys who are going play here."
 

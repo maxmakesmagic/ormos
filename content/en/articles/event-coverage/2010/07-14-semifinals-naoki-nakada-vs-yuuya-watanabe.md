@@ -50,7 +50,7 @@ Another [Noble Hierarch](https://web.archive.org/web/20100714000000/https://gath
 
 Nakada made his knight of Reliquary grow bigger as he searched up lands but the Knight could do little as Watanabe animated his [Celestial Colonnade](https://web.archive.org/web/20100714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade), pumped his soldier token with his Elspeth, and then attacked with his team. All Nakada could do was to animate his own [Celestial Colonnade](https://web.archive.org/web/20100714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade) to trade Watanabe's, but he had to take another 4 from the Soldier token in the process. Nakada drew no answer as all he could do was watch as Watanabe animated his second Colonnade and pumped his Soldier token again to attack for the win.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpman10/t4_watanabe.jpg"></div>&#10;&#10;			<div><i>Watanabe takes game one.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3a/b9/3ab934044c14deada4850046dede845d6f1ceaab38246f283a1f66023a99d00f.jpg"></div>&#10;&#10;			<div><i>Watanabe takes game one.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Nakada 0 – Watanabe 1
 
@@ -60,7 +60,7 @@ A first turn [Birds of Paradise](https://web.archive.org/web/20100714000000/http
 
 Nakada's team of [Baneslayer Angel](https://web.archive.org/web/20100714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) and [Lotus Cobra](https://web.archive.org/web/20100714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) hit Watanabe for 7 but an [Elspeth, Knight-Errant](https://web.archive.org/web/20100714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant) from Nakada met Watanabe's [Negate](https://web.archive.org/web/20100714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate). Watanabe tried to stay alive with an [Oblivion Ring](https://web.archive.org/web/20100714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) to exile Nakada's Baneslayer, but with the help of [Lotus Cobra](https://web.archive.org/web/20100714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra), Nakada cast an [Eldrazi Conscription](https://web.archive.org/web/20100714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Conscription) on his [Lotus Cobra](https://web.archive.org/web/20100714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) to attack for the win.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpman10/t4_nakada.jpg"></div>&#10;&#10;			<div><i>Nakada stares down his adversary.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/df/3b/df3b2a4700c30a4f63a2c7c80b183f42a5983a627b5a8996e3c699156b76eaa4.jpg"></div>&#10;&#10;			<div><i>Nakada stares down his adversary.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Nakada 1 – Watanabe 1
 

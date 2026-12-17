@@ -423,7 +423,7 @@ render_recovery:
 ---
 * * *
 
-![Raphael Levy](http://wizards.com/sideboard/images/ptsd04/fm19_1.jpg)
+![Raphael Levy](https://i.ormos.uk/cd/29/cd2974a0e4de941c88b25926f752fea5a59517d3dda6b0f4fa2956ba8dd5e555.jpg)
 
 With the rise of Gabriel Nassif, it's easy to lose sight of the old-schoolers who paved the way to make French Magic what it is today. Levy has a pair of Pro Tour Top 8's from before the turn of the millennium. Since then he's been a Pro Tour mainstay. His opponent, Andrew Cuneo, was once the biggest up-and-comer in American Magic, after a pair of Team Pro Tour Top 4's with Andrew Johnson and Aaron Forsythe (as Car Acrobatic Team). He returned to the spotlight when he won the World Championships qualifier on Magic Online.
 
@@ -457,7 +457,7 @@ Cuneo was not hitting quite as hard, but Banshee's Blade on his Stinger was a go
 
 Again, Levy considered his options. He sent the Troll, and Cuneo accepted three damage. Then came an avalanche of Tel-Jilad Wolf and Fireshrieker. Cuneo dropped Mask on his Stinger and tapped down the Condor. Razor Golem tapped him out. Levy put the Fireshrieker on his Condor and bashed in with it and the Wolf. Cuneo accepted the beats and went to seven. Levy had no further play.
 
-![Andrew Cuneo](http://wizards.com/sideboard/images/ptsd04/fm19_2.jpg)
+![Andrew Cuneo](https://i.ormos.uk/ca/41/ca41fd29194b1202e14d6ad964f9dac3924608dc2db90a9b25739f8ee58f85b0.jpg)
 
 Cuneo hit with his Stinger again, but Shatter took care of the Mask. He played a Leonin Den Guard. Levy moved his Fireshrieker to his Ascetic and the Scimitar to his Iron Myr. The Mystic locked down the Wolf and the Condor and Ascetic charged. The token took one for the team, but the Condor got in for two, leaving him at five. Levy ended his turn. Cuneo turned over Pulse of the Fields.
 

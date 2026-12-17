@@ -85,7 +85,7 @@ render_recovery:
   - Predator's Strike
   occurrences: 50
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm1_1.jpg) Reigning World Champion Daniel Zink sat down to his first round match against dragonmaster Brian Kibler (snug in his custom Battle School hoodie) under the watchful gaze of Zink's uncannily identical brother Sebastian. Both he and Kibler had drafted white, but Kibler's deck was predominantly green, while Zink went into red.
+![](https://i.ormos.uk/b0/40/b0402df78a860d65a5200a08dcb4ec46074e15838dd3535da32eac4fe3a38d72.jpg) Reigning World Champion Daniel Zink sat down to his first round match against dragonmaster Brian Kibler (snug in his custom Battle School hoodie) under the watchful gaze of Zink's uncannily identical brother Sebastian. Both he and Kibler had drafted white, but Kibler's deck was predominantly green, while Zink went into red.
 
 Kibler kicked things off with an Auriok Transfixer that was ambushed by Zink's Raise the Alarm. Zink then Shattered Kibler's Gold Myr and swung in with a hasty Vulshok Berserker. Kibler's Viridian Joiner let him speed into a Fangren Hunter, stopping Zink's assault.
 
@@ -97,7 +97,7 @@ Kibler 1 - Zink 0
 
 Zink chose to play and led off with Viridian Longbow. Kibler made a Myr and asked if Zink had Raise the Alarm again. Zink could only chuckle. He made a Krark-Clan Grunt and gave it back. Kibler busted him with Deconstruct on the Longbow into Cathodian. Zink dropped a Grand Furnace and Hematite Golem, then swung in with his Grunt. Kibler put the Cathodion in the way, and after Zink sacrificed his Furnace, tapped the Gold Myr to put Awe Strike on the table.
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm1_2.jpg)
+![](https://i.ormos.uk/7a/ff/7affdf5494f8b93f2ec59c49b43e819b48ab6af9dfc937fb26f77c7a3d7f2025.jpg)
 
 Kibler untapped and dropped Transfixer and Chosen on the table. Soon he'd be able to get around the Golem. He only scored one hit, though, before Granite Shard showed up to off the Gold Myr, Kibler's only source of white mana. His Soldier Replica looked almost sad.
 
@@ -111,7 +111,7 @@ This time it was Kibler's turn to have the Raise the Alarm, and he got in for tw
 
 Now Zink tapped out for a Myr Enforcer, allowing Kibler's Slith to grow to a 3/3. He added a Transfixer and a Bottle Gnomes to his Squad. Zink untapped and played a Berserker, but Kibler's Blinding Beam kept him from attacking. Kibler untapped, tapped the Soldier Replica and swung in with his crew. Zink put the Bladewarden in front of one of the tokens and took the rest. Kibler stepped away from the table to confer with a judge, then returned and agreed to stack damage. Zink, as expected, threw his Soldier Replica at the Slith. Kibler showed him Awe Strike, to which a perplexed Zink asked "Targetting?"
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm1_3.jpg)
+![](https://i.ormos.uk/d5/49/d54969692a3fdde1bf0b1db6882bbf265fd8f0818baddc7f5d54086e4cf38324.jpg)
 
 Immediately, the judge informed Kibler that he'd made a mistake. Kibler had asked him about this very situation, and been assured that he could target the no-longer-in-play Replica. The Head Judge ruled that Kibler would pick up his Awe Strike and untap his mana. Fortunately for Kibler he had Predator's Strike also, and saved the Slith that way.
 

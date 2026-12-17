@@ -52,7 +52,7 @@ Navas’s deck was faster, but Soler’s deck was bigger.
 
 A large crowd had gathered around them, both players and both decks were impressive to behold. And after each large play and turn, the crowd cheered. Latin American Grand Prixes always get intense near the end, and this was no exception. It was further intensified by the stoic expression on Navas’s face. Soler kept trying to get him to crack, but Navas was in show-mode. It might have been his first time in the spotlights, but he was going to do it right.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/finals_navas.jpg)  
+![](https://i.ormos.uk/d8/b1/d8b1b77d1c7449fc3deca6acf5b7920587e7beeb6d2d8eb61db6eba3e9b2d7b4.jpg)  
 *Luis Navas*
 
 Navas’s game started with a turn-one­­­–turn-two [Rakdos Cackler](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Cackler)-[Spike Jester](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Jester) combo. This maximum overdrive aggression was compounded on the third turn with a [Madcap Skills](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Madcap+Skills) on the 2/2. At the end of the third turn, after adding a [Torment](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torment)ed Hero, Navas had Matias Soler at 7. The Chilean represented more than seven damage on the board. This deck was blazing.
@@ -61,7 +61,7 @@ Soler used the Blood side of [Flesh // Blood](https://web.archive.org/web/201311
 
 Soler added another [Witchstalker](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witchstalker), sending it in front of the [Xathrid Necromancer](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xathrid+Necromancer) next turn while sinking to three. Though the Hexproof Wolf killed the Necromancer, the black creature turned itself into a Zombie and there was still the same board imbalance when Soler got the turn back.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/finals_soler.jpg)  
+![](https://i.ormos.uk/eb/d7/ebd71a709389c4c8622d603dee4742c103b477a144cc02696ab0909f5e199445.jpg)  
 *Matias Soler*
 
 He drew his card, and saw there was nothing he could do. He smirked at Navas, now more impressed by how well his opponent’s deck worked, and scooped up his cards.

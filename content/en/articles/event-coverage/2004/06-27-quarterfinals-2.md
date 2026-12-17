@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## Frank Karsten vs. Leonard Barbou
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpzur04/qf2_1.jpg)
+![](https://i.ormos.uk/7d/62/7d623dbed9d1af2d9b672e4be0ffa06d884a6b7490b745e5b358478bbec33d7c.jpg)
 
 In what turned out to be a very surprising top 8, the one Pro Tour veteran, Frank Karsten is playing against the Swiss Leonard Barbou.
 
@@ -78,7 +78,7 @@ Frank didn't have much gas either as he passed his third turn back after [Though
 
 Another one of Leonard's turns passed without any excitement as the Rigger dealt the first damage of the game and was joined by a [Frogmite](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite). Frank finally found the right time to show what he was holding in his 6 card hand as on the next turn he dropped [Chromatic Sphere](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere), [Arcbound Worker](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker), a [Blinkmoth Nexus](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) and three Enforcers.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpzur04/qf2_2.jpg)
+![](https://i.ormos.uk/a3/be/a3be2a6e451e32b355d390a8e0b4a79d0f289979d4c903ce919dc90136586574.jpg)
 
 All Leonard could do was drop a [Somber Hoverguard](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) and when Frank attacked the next turn he let the three Enforcers through. He realised his mistake right away but couldn't find a block where he wouldn't just lose all his creatures so he just let Frank attach the Plating to one of his Enforcers and took a lot over 20.
 

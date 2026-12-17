@@ -238,7 +238,7 @@ Looking around the eight tables, there is a massive variety amongst the decks on
 
  
 
-![Recurring Nightmare](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recurring+Nightmare)
+![Recurring Nightmare](https://i.ormos.uk/c1/c1/c1c1fa2ca4896d1aa4dce8e18b6757fa701b53c4a501f0b0e031f5c3e4eb25cb.jpg)
 
 What is kind of interesting is how all the decks stack up against each other. Does one Standard have adequate answers to another? Craig Jones was, until late last night, intending on his red deck using *Ravnica* rather than *Mirage* block, simply due to the possibility of being destroyed the dredge deck that he felt certain Frank Karsten would be playing. [Leyline of the Void](https://web.archive.org/web/20071021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void+) was very nearly a fixture in his sideboard. Tiago Chan had a slightly dicey time of it against the [Ray of Revelation](https://web.archive.org/web/20071021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Revelation)s coming out of *Odyssey* block from Jelger Wiegersma's Wake deck.
 
@@ -320,7 +320,7 @@ At the end of the turn, Paulo played a [Mystical Tutor](https://web.archive.org/
 
  
 
-![Gush](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gush)
+![Gush](https://i.ormos.uk/67/36/67363fe16c04dd4f523859287404efb0ad5b980d615016666d6a0bf0423cbdee.jpg)
 
 PV played [Gush](https://web.archive.org/web/20071021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush) into [Fastbond](https://web.archive.org/web/20071021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond), but burned for two on his turn. Stephen played [Time Walk](https://web.archive.org/web/20071021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) and took two turns of his own. In spite of not a single point of attacking, Menendian was on 12 to PV's 16. He dropped to 10 by cycling [Street Wraith](https://web.archive.org/web/20071021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Street+Wraith), but upon drawing into [Demonic Tutor](https://web.archive.org/web/20071021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor), he was immediately looking at his graveyard, working out just how good the [Yawgmoth's Will](https://web.archive.org/web/20071021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Will) could be. A little short on mana to fully abuse it, Menendian started out with another cycled [Street Wraith](https://web.archive.org/web/20071021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Street+Wraith), and passed the turn, discarding a land.
 
@@ -398,7 +398,7 @@ Vintage is a pretty nutty format. While waiting for it to start, Jelger Wiegersm
 
  
 
-![Virulent Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Virulent+Sliver)
+![Virulent Sliver](https://i.ormos.uk/90/35/9035eddc32c9ec5e1bb379c24c029f91b65668eb9bb72c1c83ae36a38dc08d23.jpg)
 
 When the format is quick, it is very quick. From time to time though, there will be instances of matches that take some time. Sometimes, these will be the control mirrors. Other times though, you are simply waiting for mana-less Ichorid to finish all those mulligans. Craig Jones managed a total of eight mulligans in his first game (thanks in part to [Serum Powder](https://web.archive.org/web/20071021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Powder)). He did not win. Later he did manage a turn-two win, although he had to go down to two cards.
 

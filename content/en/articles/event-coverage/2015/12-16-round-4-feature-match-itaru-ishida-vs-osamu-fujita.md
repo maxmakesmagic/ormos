@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Jamie Lynn* 
 
-Two of Japan's finest met round four at the feature match table. From Tokyo was Itaru Ishida playing Tradewind Survival, and Kyoto's own Osamu Fujita playing Sligh. Both of them have been on the Pro Tour for years with a handful of respectable finishes each.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPkyo00/961.jpg)
+Two of Japan's finest met round four at the feature match table. From Tokyo was Itaru Ishida playing Tradewind Survival, and Kyoto's own Osamu Fujita playing Sligh. Both of them have been on the Pro Tour for years with a handful of respectable finishes each.![](https://i.ormos.uk/f2/1d/f21de8f982eb69b13f098e3ef1f3988e129be4ecde64f5ca3c829ac30b3a1068.jpg)
 
 Game 1 
 
@@ -54,7 +54,7 @@ Fujita was not able to play anything turn 1 and after mulliganing down to 6; thi
 
 Game 2 
 
-Game 2 saw Fujita starting off fast with turn 1 Jackal Pup followed by 2 Ball Lightnings. He proceeded to remove every creature Ishida was able to put into play with a combination of Fireslinger and burn spells. Ishida, relying on creatures for mana, was unable to cast the 2 Masticores and 2 Morphlings in hand. The game ended quickly thereafter.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPkyo00/962.jpg)
+Game 2 saw Fujita starting off fast with turn 1 Jackal Pup followed by 2 Ball Lightnings. He proceeded to remove every creature Ishida was able to put into play with a combination of Fireslinger and burn spells. Ishida, relying on creatures for mana, was unable to cast the 2 Masticores and 2 Morphlings in hand. The game ended quickly thereafter.![](https://i.ormos.uk/81/7e/817e8efc5af0a65107d173bfe6264885591061babf87f667f8454e4b7eceed90.jpg)
 
 Game 3 
 

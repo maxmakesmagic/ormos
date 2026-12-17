@@ -68,47 +68,47 @@ Round Five Feature Match: Marc's Brothers vs. Tongo Nation
 
 Tongo Nation is not following the standard Black, Blue-White, Red-Green breakdown followed by most of the teams.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/01SchneiderBigSpider.jpg)
+![](https://i.ormos.uk/87/5e/875e222cc1ee42bb462cc7061ac39efb75c884d88952acba4b8c5640dfff59de.jpg)
 
   
  Mike Schneider has just cast a Hunting Moa, planning on putting it's comes-into-play +1/+1 counter on itself. In response to the counter being put on the stack, Marc Hernandez destroyed the Moa with a Heat Ray. The end result was that the Moa's leaving-play +1/+1 counter ended up on Schneider's Plated Spider, now the biggest creature on the board.  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/02SochonTwoCards.jpg)
+![](https://i.ormos.uk/45/72/457214cbba9ba8a6831de91f46a861670cf63469f30c0f2ecc6b2791e1af6d2a.jpg)
 
   
  Michael Sochon's Pestilence and No Mercy provide a solid block to Mike Long's development in game one.  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/03GaryFalterSoil.jpg)
+![](https://i.ormos.uk/23/74/237480209118db6e3acd38ff733e3def9db0882382e0035ba2f83ead8b5d08ee.jpg)
 
   
  The only thing Justin Gary had going for him in game one was that he drew both of his Finishers. Unfortunately, he never got to use them and went down, 1 game to 0..  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/04BadComboSochon.jpg)
+![](https://i.ormos.uk/7d/af/7dafcefba94c7c2d242b81ff431dc0b306dbf3c14f66df2cc82626987b76774a.jpg)
 
   
  Sochon's Pestilence is not as useful as it could be, since his Flesh Reaver makes him take twice as much damage as his opponent. This slowed Sochon enough so that Long could kill him with a Corrupt. Long 1 -Sochon 0  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/05HernandezEarlyLead.jpg)
+![](https://i.ormos.uk/68/89/68897c61bbe43969a56fc84bbe6c21f2f0e8352b6bf66b0596e934ce44a74446.jpg)
 
   
  After winning game one, Hernandez took a quick lead in game two with a second-turn Albino Troll.  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/06SchneiderSuperDrake.jpg)
+![](https://i.ormos.uk/3d/e0/3de01c7be137985f3b3fbad7facd72e93c37dc25430e658ac55abaec6156f28b.jpg)
 
   
  Brian Schneider wins the game and the match with a Peregrine Drake enchanted by Gaea's Embrace and Sigil of Sleep. At this point, Tongo Nation led, 1-0  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/07GaryAttacks.jpg)
+![](https://i.ormos.uk/0a/29/0a292118999367654a4cc3d9e59b8ca2a2a9136493907a345aa0199fef01d382.jpg)
 
   
  Faced with a Raphael Levy's Horseshoe Crab/Hermetic Study, Justin Gary attacks with everything. It ended with Gary losing most of his creatures.  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/08LongCorrupts.jpg)
+![](https://i.ormos.uk/e8/9f/e89fbcac4384fdfcef4117b561b1cf6b45b2526695b8500808b0c4793c88c275.jpg)
 
   
  Mike Long has just Corrupted for ten, putting him at 21 and Sochon at 2. Long lost anyway.  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/09LevyBoardControl.jpg)
+![](https://i.ormos.uk/b7/88/b7885cc2154e6c2699c54a92bc5464cf1990849a92f68b3a2bf6a27df3fa170f.jpg)
 
   
  Raphael Levy had complete control of the board and eventually won.

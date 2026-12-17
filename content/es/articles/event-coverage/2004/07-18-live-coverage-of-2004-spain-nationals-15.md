@@ -44,7 +44,7 @@ archive_source:
   sha256: b18d4ac2f80df37e831a2603013087313b0e2c22bb9f48fd4efccf15a50952ca
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/spnat04/fm8_1.jpg)
+![](https://i.ormos.uk/18/39/1839573cc58c8d96f3d14b45132ef5dea814b1347e538cc214c66750f04a8692.jpg)
 
 Los jugadores sufren una revisión de baraja, la segunda del día para Javi, antes de empezar su partida. Mientras tanto, reina un clima de cordialidad: Omar pierde su séptima tirada de dado del día, y además hace mulligan, mientras que Javi se queda la mano bastante convencido. 
 
@@ -56,7 +56,7 @@ En la segunda partida Omar sale con siete, y empieza con un Núcleo, y Javi con 
 
 1 a 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/spnat04/fm8_2.jpg)
+![](https://i.ormos.uk/9b/4a/9b4ad254b4bc3c0dfea99284d8ac1849926342a87f821c016d55d7da4b7f914d.jpg)
 
 Ambos se quedan sus manos, no sin dudas para Omar ante 5 tierras. El temido Ferrópodo hace su aparición en el tercer turno, junto con un Unificador de Omar. Ambos atacan, Javi une a la ofensiva a un Shrieker y un Cocodrilo, y Sagol a un [Scavenging Scarab](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Scarab), y se produce un intercambio de golpes. Gracias al productor, Omar puede bajar un [Tyrranax](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tyrranax) pronto, que para al Cocodrilo. Javi comete un error increíble, jugando una Carga que no salva a su bicho, y el árbitro canario presente en la mesa no le deja rectificar. Aparece el Blindaje sobre el Ferrópodo, y Pérez de repente pega de 7, dejando a Omar a 6. Este intenta matar al MVP de la partida (el Ferro) con una traición, a la vez que pone en juego el[Tyrranax](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tyrranax), y en respuesta Javi mata al Scavenging con un [Irradiate](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate). Finalmente Javi aprovecha el Scry de su Carga para colocarse artefactos, con lo que su Shrieker con blindaje crece lo suficiente para hacer justo los 6 puntos de daño necesarios para acabar con el madrileño. 
 

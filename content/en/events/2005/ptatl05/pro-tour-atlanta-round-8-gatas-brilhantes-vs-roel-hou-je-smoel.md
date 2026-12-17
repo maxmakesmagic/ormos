@@ -183,7 +183,7 @@ render_recovery:
 ---
 ### Live Coverage of 2005 Pro Tour Atlanta!
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/fm8_komuro.jpg"><br><i>When you're a PT champion, apparently you glow.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/19/9c/199c1f91a802bb2d46ecae9d4c4a0ef1b7ada8c96b4d2d6796d5f6070d634e0a.jpg"><br><i>When you're a PT champion, apparently you glow.</i></td></tr></tbody></table>
 
 At this point, Shu Komuro needs little introduction to most players. Kai Budde was a little confused about who he was when the feature match was called, but once you win a Pro Tour, people other than Kai tend to remember your name -- at least for a little while (sorry, Michael Loconto).
 

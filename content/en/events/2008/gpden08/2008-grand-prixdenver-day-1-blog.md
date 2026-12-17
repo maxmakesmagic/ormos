@@ -1174,7 +1174,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/gpden08/top_sat.jpg)  
+![](https://i.ormos.uk/76/0b/760b67f1aba8466b7b1cf30a5a169154da4325f8b9e0048651d4295122549ca1.jpg)  
 
 Over 620 players showed up to give *Lorwyn/Shadowmoor* Block Constructed their best go here in beautiful Denver, Colorado. Only 64 of them have earned the right to play early on Sunday morning. Headed into the event the question on everyone’s mind was how big an impact Grand Prix-Kobe would have on the event, and whether or not Faeries would dominate. Heading into the final round, the answer to that question seemed to be in: no.
 
@@ -1199,7 +1199,7 @@ Of course, not far behind them are a horde of voracious pros looking to take adv
 
 A plastic bag with packs dating back to *Ice Age* sits in the center of a couple of pushed-together tables. Ten judges, writers, and Wizards administrators sit around the tables and grab a pack at random out of the bag. My first pack was *Urza's Saga*. Just so it's clear, I wasn't playing **Magic** during Saga Block, so this was the first time I'd ever opened an *Urza's* *Saga* pack with the intention of building a 40-card deck. In addition, this draft was being played as a multiplayer free-for-all. Needless to say, my card evaluation ability was pretty shot.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/chaos_1.jpg"><br><i>Let the Chaos begin.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/06/3f/063fc9f00bb11e5040456fdc4105c17dfd16c3ce0632279a0b50e67c124c85a6.jpg"><br><i>Let the Chaos begin.</i></td></tr></tbody></table>
 
 As the first pack wound down, my deck was looking. . .interesting. I started taking some red cards, like the Goblin Offensive I opened, and the Bulwark that managed to come around the table out of the same pack. I also had some powerful white effects like Mass Calcify and the political powerhouse Wall of Shards. It wasn't anything special, but I didn't really have any idea what I was doing. Obviously.
 
@@ -1213,7 +1213,7 @@ With him able to be killed at will, the table turned their attention to the next
 
 Despite my early exit from the draft, I had a great time drafting and playing with the other Wizards staff members. This format was an incredibly fun change from what I'm used to, and, seeing as how I knew I would be immersed in Block Constructed all weekend, I was grateful for the distraction. Chaos draft: where Mana Screw isn't always a bad thing. Sometimes, it's a twelfth pick.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/chaos_2.jpg"><br><i>I think this is a solid board position.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/17/14/1714555b81f2a1aed55b57c865aaa2033cb766af4979374b1d6bd19bbd64cb13.jpg"><br><i>I think this is a solid board position.</i></td></tr></tbody></table>
 
   
   
@@ -1994,7 +1994,7 @@ With a day and nightful of Grand Prix Trials in the books, thirteen players have
 
     *by Bill Stark*
 
-<table><tbody><tr><td>&#10;<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/kibler_200.jpg"><br><i>Brian Kibler: Figure of Destiny. It gives multiple aggro decks a powerful, flexible threat.</i></td></tr></tbody></table>&#10;</td>&#10;<td>&#10;<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/gindy_200.jpg"><br><i>Charlie Gindy: Figure of Destiny. It gives Mono-red a solid one-drop.</i></td></tr></tbody></table>&#10;</td>&#10;<td>&#10;<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/scheel_200.jpg"><br><i>Brandon Scheel: Flooded Grove. The mana in 5cControl is way better.</i></td></tr></tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/paulo_200.jpg"><br><i>Paulo Vitor Damo da Rosa: Figure of Destiny. It’s a huge threat, hard to deal with. It’s just a good card.</i></td></tr></tbody></table>&#10;</td>&#10;<td>&#10;<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/saito_200.jpg"><br><i>Tomoharu Saito: Figure of Destiny. It’s a good draw late game in red decks or white decks.</i></td></tr></tbody></table>&#10;</td>&#10;<td>&#10;<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/sadin_200.jpg"><br><i>Steve Sadin: Archon of Justice. It makes the 5cControl decks much better.</i></td></tr></tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<table><tbody><tr><td><img src="https://i.ormos.uk/5e/d3/5ed36f2dac733692244e2edb7dbe526a7c7b1c5769beac3e98449ea4469ed23e.jpg"><br><i>Brian Kibler: Figure of Destiny. It gives multiple aggro decks a powerful, flexible threat.</i></td></tr></tbody></table>&#10;</td>&#10;<td>&#10;<table><tbody><tr><td><img src="https://i.ormos.uk/b7/ce/b7cec6a50ac3360c7bbc418b3745ab430382e259f85eef28e8629a9996158c07.jpg"><br><i>Charlie Gindy: Figure of Destiny. It gives Mono-red a solid one-drop.</i></td></tr></tbody></table>&#10;</td>&#10;<td>&#10;<table><tbody><tr><td><img src="https://i.ormos.uk/64/1b/641b7c894165d44d49177bc2fc6db56a78b8d83c8a6fd1c1d286a29311404364.jpg"><br><i>Brandon Scheel: Flooded Grove. The mana in 5cControl is way better.</i></td></tr></tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<table><tbody><tr><td><img src="https://i.ormos.uk/78/53/7853b5b00102cab979f05e9a29c943afcf278f0c5361eb27c2e4ab81c978156c.jpg"><br><i>Paulo Vitor Damo da Rosa: Figure of Destiny. It’s a huge threat, hard to deal with. It’s just a good card.</i></td></tr></tbody></table>&#10;</td>&#10;<td>&#10;<table><tbody><tr><td><img src="https://i.ormos.uk/d5/66/d5662e902326f0f2c49fdfa106edd930f9e2e330d5bef26bb32dda28d037afea.jpg"><br><i>Tomoharu Saito: Figure of Destiny. It’s a good draw late game in red decks or white decks.</i></td></tr></tbody></table>&#10;</td>&#10;<td>&#10;<table><tbody><tr><td><img src="https://i.ormos.uk/3e/71/3e71167fd8479b1fadcb48f460fc66026d68b6421f96895818f9213e4f51656d.jpg"><br><i>Steve Sadin: Archon of Justice. It makes the 5cControl decks much better.</i></td></tr></tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Figure of Destiny" src="https://i.ormos.uk/7a/0d/7a0d7f06aa833daf183e13fda685460b7cb7beb73ee3ced5adf926270df782d5.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Flooded Grove" src="https://i.ormos.uk/92/cb/92cb23f0e0b39953d7391c4ec90f311361468be5059eac9e430812c9743b6f74.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Archon of Justice" src="https://i.ormos.uk/bc/68/bc68282fe90df50f8234291599a66d412428ef2068fc0a23c069e1b596ae1afa.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
@@ -2008,7 +2008,7 @@ The early rounds of Grand Prix are a wonderful opportunity to get to know some l
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm1_otwelltowers.jpg"><br><i>Towers (left) and Otwell have drawn a nice crowd.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/09/23/0923ad4a508cce0b3d2998eef030ff91b479f7156cf5024b8c78eff07131ed10.jpg"><br><i>Towers (left) and Otwell have drawn a nice crowd.</i></td></tr></tbody></table>
 
 His opponent this round, Zach Towers, hails originally from a small town named Diamond in southwest Missouri. He's now a psychology student at Park University in Kansas City, which was an eight hour drive for Towers and his carload of buddies. This is his first Grand Prix, and he's hoping that his b/r agro Elemental deck has the stuff to give Otwell's five-color Elemental deck his first loss of the day.  
  Towers won the die roll by a score of three to two on a 20-sided die, which prompted Otwell to observe that he "managed to hit his ten-percenter."
@@ -2017,7 +2017,7 @@ Towers started the first game off with a couple of Mountains and a Brighthearth 
 
 Otwell began to get back into the game by playing Makeshift Mannequin on his Smokebraider at the end of Towers' next turn. After untapping, he made good use of his new mana to play a Mulldrifter, getting himself a couple of cards. Towers eschewed card advantage for board advantage, using a Kulrath Knight to take to the skies, and a Puncture Bolt to clear the path even more for his team. Otwell dropped to twelve. He kept building his hand up, though, using another Mulldrifter to grab himself a couple more cards. The -1/-1 counters started flying on the following turn, when Otwell played a Soul Snuffer, strewing pennies across the board. It killed Towers' Smokebraider and shrunk his team, but left the Soul Snuffers a mere 1/1 and unable to affect the board due to the Kulrath Knight.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm1_towers.jpg"><br><i>Zach Towers presents his deck.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d9/b7/d9b749f39d39cca7846ecdf6d5fa9664a6f80faee16dda82105908995f897f70.jpg"><br><i>Zach Towers presents his deck.</i></td></tr></tbody></table>
 
 Otwell had a Fulminator Mage on his following turn, although he had a lack of targets on Towers' side on which to use it. When Towers' tried to use a Puncture Bolt to Infest Otwell's side away, Otwell chose to sacrifice his Fulminator at his own land rather than lose his board, despite the fact that the Knight was holding it at bay. He did get a reprieve on the following turn, though, when he drew a Firespout to completely clear the board. He was at a mere eight life now, but Towers had no cards in hand, and Otwell was sitting on a full grip. He evoked *another* Mulldrifter to draw yet more cards before putting a Horde of Notions into play and sending it swinging.
 
@@ -2033,7 +2033,7 @@ Not exactly the finish I was expecting.
 
 An Ashenmoor Liege from Towers made his team even more impressive, and Otwell was forced to chump block the Gouger with his Mulldrifter, dropping himself to ten. He made another Mulldrifter to replace it, but was forced to chump again when Towers attacked on the following turn, and he dropped to eight.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm1_otwell.jpg"><br><i>Chris Otwell knows the power of the Horde.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/07/78/0778ae2b4a709a3e5a1207988e3280e5b069bf0769a9b5a20ec09640e71df56b.jpg"><br><i>Chris Otwell knows the power of the Horde.</i></td></tr></tbody></table>
 
 Despite seemingly having this game in the bag, Towers was a little leery. "This is about where I got him last game before he turned around and whomped me," Towers cautiously mentioned. He was fairly vulnerable right now to a Firespout, though his Ashenmoor Gouger would live to drop Otwell to four. Otwell clearly started looking for the Spout when he evoked a third Mulldrifter in an attempt to dig. "I guess they like me today. I hope it stays like that all day."
 
@@ -2061,7 +2061,7 @@ Ryder Ward is a high school student from Los Angeles, California while his oppon
 
 "Originally," explained Kenny, "I'm from San Diego."
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm2_ward.jpg"><br><i>Ryder Ward</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/bf/0e/bf0ef0ca96e2f869fcc4646cba6cc7940a09f781053f3bb1dd6f56f265e937d4.jpg"><br><i>Ryder Ward</i></td></tr></tbody></table>
 
 The two players talked amicably about their common bonds while shuffling for the match. After winning the right to go first, Kenny had to send his opener back. His fellow Coloradans teased him from the peanut gallery as they watched their friend play in the feature match area. Content with six Kenny quickly revealed himself to be a Faeries deck. A Thoughtseize from York revealed his opponent was playing a Doran deck, though Ryder didn't yet have the eponymous 0/5 in his hand. Instead Kenny saw Chamelon Colossus, Wilt-Leaf Cavaliers, Treefolk Harbinger, Firespout, and Wren's Run Vanquisher alongside some lands. York agonized over what to take before opting to nab the Wren's Run Vanquisher. His opponent seemed unfazed.
 
@@ -2079,7 +2079,7 @@ York 1, Ward 0
 
 "Yeah. It's not quite like San Diego though. It's been hot here this week, like in the 100s." York responded. The two players discussed the first game, with Ryder confessing he wished he had had a Nameless Inversion for his opponent's Mutavault in response to the Mistbind Clique, and Kenny confessing he had been terrified of that possibility.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm2_york.jpg"><br><i>Kenny York</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ea/8c/ea8cde4800b2d6d01918e20607987eabfcede0a8e6c90bdcdeb42ff672a923ad.jpg"><br><i>Kenny York</i></td></tr></tbody></table>
 
 It was young Ryder Ward's turn to take a mulligan for the second game, but happy with his grip of six he opened on a Wooded Bastion. Kenny York was first on the board with a threat in the form of Bitterblossom, but Ryder was close behind making a third-turn Wren's Run Vanquisher. Ward tried to continue building an army with a Chameleon Colossus, but his opponent quickly dispatched it with a Consign to Dream, sending it back to his opponent's library. York then had a Nameless Inversion to deal with the Wren's Run Vanquisher, all the while accruing Faerie Rogue tokens from his Bitterblossom.
 
@@ -2105,13 +2105,13 @@ Ryder Ward defeats Kenny York 2-1.
 
     *by Nate Price*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/bye_3byecrew.jpg"><br><i>You don't want to run into these guys.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/89/01/8901eefe5bffc27a7f6c588b5f8d702a7e57e363e37d0964ec63ee7071646b4d.jpg"><br><i>You don't want to run into these guys.</i></td></tr></tbody></table>
 
 There really can't be any argument that having three byes for a Grand Prix provides a significant advantage. You get to start the tournament with nine free match points. Since your first actual opponent is undefeated, you start off with tremendous tiebreakers. You effectively get three hours to rest and test before you have to kick your brain into overdrive. The give you a head start that can mean the difference between making Day two and missing the cut, or even making Top 8 and being forced to watch from the Top 16 instead.
 
 The most accessible way to get byes for the Grand Prix is to win a Grand Prix trial. Trials are like PTQs that give out byes instead of qualifications for the Pro Tour. They tend to be a little smaller than PTQs, mostly due to the fact that the ultimate goal of most players at the PTQ level is to, well, make it to the Pro Tour, and not get Grand Prix byes. Though Grand Prix function much the same as a large PTQ, with the Top 16 players getting invites to the upcoming Pro Tour regardless of previous qualification, the field tends to be chock full of Pro players who use the Grand Prix circuit as a way to accumulate the points required for their Pro level. PTQs don't have that risk, since a player that is qualified for a Pro Tour can't play in any of that season's PTQs, effectively making the field easier.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/bye_saitokibler.jpg"><br><i>Saito and Kibler make a cute couple.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3c/ee/3cee2e009b5994740c992ec87ace09e2f154f7a4231358b1150b4a5e411ad6a5.jpg"><br><i>Saito and Kibler make a cute couple.</i></td></tr></tbody></table>
 
 Another common way to get byes at a Grand Prix, is simply to play the game and do well. Byes are awarded based on rating and Pro level, so if you play enough, and do well, you can pick up anywhere from one to three byes based on your continued success.
 
@@ -2119,7 +2119,7 @@ The first few rounds of a Grand Prix are always fun for the coverage staff, beca
 
 The back of the room here in Denver is littered with Pro players burning time before they have to sit to play a real match. Tomoharu Saito has made the long trip across the Pacific from Japan. Brian Kibler woke up out of hibernation to make an appearance in Denver. Pro Tour-Hollywood winner Charles Gindy was spotted testing a little bit during Round 2. A large contingent of players, including Luis Scott-Vargas, US National team members Sam Black and Paul Cheon, and Patrick Chapin decided to brush up on their forty-card deck prowess during their down time, while the captain of the US National team Michael Jacob looked on with amusement.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/bye_draft.jpg"><br><i>How to test Block Constructed.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b6/56/b656ec54b91b939c8a14dc0d3f83e8ef1c672959ef4b6bab3042840963d18070.jpg"><br><i>How to test Block Constructed.</i></td></tr></tbody></table>
 
 No matter what you choose to do to prepare yourself for the fourth round, or distract yourself in the meantime, there's no denying that the three byes give an opportunity to better mentally prepare a player for the grueling day of **Magic** to come. I highly encourage any players looking to make the trip to a Grand Prix, whether it's ten minutes or ten hours away from you, try to participate in a Grand Prix trial beforehand. They're offered all over the nation, and there are always a ton going on the night before the Grand Prix. If nothing else, you'll get a little more practice in before the big event, and if all goes well, you'll win yourself a little extra time to test, a chance for a meal, or maybe even just an opportunity to draft. Whatever makes you happy, the byes have it.
 
@@ -2137,7 +2137,7 @@ So. . .many. . .Alex's. I seriously considered writing this Feature Match using 
 
 "What do I write for my opponent's name," Alex West joked as he arranged his scoresheet?
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm3_west.jpg"><br><i>Alex has a little fun with, uh, Alex.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/23/26/23267d078ce5c7ea1f2069da7b67e9892d9a56e26ac1e7cc1fce8490651c85b6.jpg"><br><i>Alex has a little fun with, uh, Alex.</i></td></tr></tbody></table>
 
 I suggested the old Indiana tradition of playing for names, but I don't think they were up to the high-stakes of the name-betting game. You've gotta have balls, or at least a music career, to risk going the rest of your life by a one-word moniker.
 
@@ -2187,7 +2187,7 @@ West 1, Kim 1
 
 Despite the din of the audience around the table, the players were fairly silent while preparing themselves for the rubber game. Kim's face upon seeing his hand meant that he either had a borderline hand, or he'd eaten some bad Indian food. When he decided to keep after the theatrics, West prodded him, "was that the Alex Kim fake mulligan?" Kim laughed as he shook his head, and then laughed even harder as West threw his own hand back. "That's the real one," West sighed as he shuffled his deck. "I don't believe it," Kim chuckled, "I think you're bluffing me."
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm3_kim.jpg"><br><i>Kim refuses to be bluffed.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/29/ac/29accaf32c79e9748f26b3dd5b8e422eb50b7a3b5812bed1faae28ed7c01c7c0.jpg"><br><i>Kim refuses to be bluffed.</i></td></tr></tbody></table>
 
 West decided once again to fail to play a turn-two Bitterblossom, although not by choice. His deck seemed to not be too forthcoming with the powerful enchantment. When Kim played a Fulminator Mage on the third turn, *on the play*, things started to look bad for West. Kim sacrificed the Mage during West's upkeep to kill his only source of blue mana, a Secluded Glen. West replaced it soon thereafter, providing some company for his Mutavault.
 
@@ -2217,7 +2217,7 @@ A Broken Ambitions was how Chapin answered his opponent's Reveillark, though the
 
 Yurchick, in the meanwhile, kept building up his Elementals, using a second Flamekin Harbinger to find a Cloudthresher. Slowly plinking away at Chapin with two 1/1s had left the totals 20-13 in Yurchick's favor, threatening to become much worse the following turn thanks to the aforementioned Cloudthresher. A Shriekmaw brought back from the graveyard with Makeshift Mannequin allowed Chapin to deal with the 7/7, and a Kitchen Finks earned him some life back. With a paltry two cards in hand, it looked like Adam Yurchick's tempo train had come to a halt.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/FM3_Chapin.jpg"><br><i>Patrick Chapin struggles under the strain of his opponent's Fulminator Mage. </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e7/6c/e76ca218c153f195154bde4820e6126e004169dde8c99f0bafdb99c4d14add83.jpg"><br><i>Patrick Chapin struggles under the strain of his opponent's Fulminator Mage. </i></td></tr></tbody></table>
 
 Unfortunately for Pat Chapin, one of those cards turned out to be a Reveillark which Yurchick was all too happy to evoke, returning a Fulminator Mage and Flamekin Harbinger to play. The Harbinger searched up a third Reveillark, and the Fulminator Mage munched another one of Chapin's lands, dropping Pat to just three in play.
 
@@ -2245,7 +2245,7 @@ Yurchick 1, Chapin 1
 
 With twelve minutes on the clock the players hurriedly shuffled up for the final game of their match. Yurchick came out of the gates with a Flamekin Harbinger to find Smokebraider, then a third turn Fulminator Mage to set his opponent back to just one land in play. An evoked Mulldrifter was close behind, ensuring Adam of hitting his land drops.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/FM3_Yurchick.jpg"><br><i>Adam Yurchick tries to prevail with his Elementals.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ad/f8/adf8d08188314de679f9281e51c3a58296ff41c04e066da208f1a5ad5f0320b0.jpg"><br><i>Adam Yurchick tries to prevail with his Elementals.</i></td></tr></tbody></table>
 
 To his credit, Patrick Chapin was also hitting his land drops, despite having lost one to the Fulminator Mage. A Firespout from Pat wiped Adam's Harbinger and Smokebraider off the board, but Adam had a solid follow-up in the form of Cloudthresher. The back-and-forth of a big non-black creature meeting its end at the hands of a Shriekmaw continued as Chapin played one of the 3/2s to kill his opponent's 7/7.
 
@@ -2269,7 +2269,7 @@ Karen, a level 2 judge, explained that she had been judging for about two and a 
 
 Kevin, the odd person out in the group, explained why he has decided to play while watching his other family members spend their weekends on the judge side of the fence. "I'll judge if no one else is around," Kevin explained, adding, "we have four certified judges in the local area, so there's really no need to add a fifth to the rotation."
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_degi.jpg"><br><i>Greg, Kevin, and Karen Degi.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2d/ed/2deda694f0c2ab30b2d2cf1a3d5a764426ec1996c0db04a6480c80b7dca90ba9.jpg"><br><i>Greg, Kevin, and Karen Degi.</i></td></tr></tbody></table>
 
 Explaining why she liked judging, Karen said "I'm not that good at playing and I don't like losing. I do love the social aspect of the game, however, so judging is a good fit." But had either Karen or Greg ever had to rule against Kevin? "Not that I remember, but probably," Karen answered, smiling.
 
@@ -2287,40 +2287,40 @@ Fort Collins' own Degi family; more proof that the family that plays together, s
 
 Here are just some of the sites to be seen around the tournament hall at Grand Prix-Denver.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_draft.jpg"><br><i>What to during the bye rounds? DRAFT!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6a/a2/6aa2950efce80fa785bce2f26b2c60c4135ac9dfffdaea37b77c768934915ae6.jpg"><br><i>What to during the bye rounds? DRAFT!</i></td></tr></tbody></table>
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_denvertourney.jpg"><br><i>The players sit down for Round 1.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/11/55/1155152a2cee62d61acaea973938ba7d9473f1c08ab7673b40b3c7071503835d.jpg"><br><i>The players sit down for Round 1.</i></td></tr></tbody></table>
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_frazier.jpg"><br><i>Special guest artist Dan Frazier.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cc/23/cc23e4179348253ff37e8a9d9f586cfb15043be77bcc37246394c35421327a73.jpg"><br><i>Special guest artist Dan Frazier.</i></td></tr></tbody></table>
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_moxes.jpg"><br><i>And some of his work.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/00/f5/00f5daf3829039ba748b8395ce85e4d3d9913d8ef7cd157b916afd6d505dca87.jpg"><br><i>And some of his work.</i></td></tr></tbody></table>
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_trophy.jpg"><br><i>The big payoff.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/53/87/5387dd3413c947ebccfa602b2da7e3c50288ce553d00a0dfa3ebd71a0aef0eca.jpg"><br><i>The big payoff.</i></td></tr></tbody></table>
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_tessitori.jpg"><br><i>Head Judge Riccardo Tessitori.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8b/94/8b9458aa040edb690cb81ce45d51b21c8c95865779ae4a644e29f846385c0b3c.jpg"><br><i>Head Judge Riccardo Tessitori.</i></td></tr></tbody></table>
 
   
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_nicehat.jpg"><br><i>Sweet hat!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9d/66/9d668d06c69fa05dca92fdbed691fb71bb4f108de6ed5c7f104fd637ddc57bc1.jpg"><br><i>Sweet hat!</i></td></tr></tbody></table>
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_nicehair.jpg"><br><i>Sweet hair!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fe/72/fe7239aec835ff1d8bc327247fd6f3a73967e4e02e66fa6728a33b68b71a671a.jpg"><br><i>Sweet hair!</i></td></tr></tbody></table>
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_wii.jpg"><br><i>First place for the sealed deck side event.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d2/8c/d28c1865c5422d6327dbdfca29a6f018efb3296d4c1317d94ee317d5ad81c2f7.jpg"><br><i>First place for the sealed deck side event.</i></td></tr></tbody></table>
 
   
 
@@ -2346,7 +2346,7 @@ They even went so far as to discuss how they planned to sideboard the mirror mat
 
 Owen started the first game off with an aggressive draw, getting a Figure of Destiny, Vexing Shusher, and Boggart Ram-Gang into play in quick succession. Michael, on the draw, was forced to play a little early crowd control before he could get on the offensive. He had a Tarfire at the ready to kill the early Figure, and when the Ram-Gang tried to attack, it met a Lash Out. This left Owen with only a Vexing Shusher on his side.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm5_jacob.jpg"><br><i>It takes 'Sick Reads' to be the National Champion.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0f/3e/0f3e3bfe9feb8715ed117f1286c663e68d1603bb1dc9d00602b1f71de42db59d.jpg"><br><i>It takes 'Sick Reads' to be the National Champion.</i></td></tr></tbody></table>
 
 With Owen's early rush more or less dealt with, Michael began playing some threats of his own. His Boggart Ram-Gang met the same fate as Owen's, but not before hitting Owen once. Owen then bolstered his forces with a second try at a Figure of Destiny, this one hoping to avoid the fate of its predecessor. Michael had a Figure of Destiny of his own, as well as a Stigma Lasher to provide some defense.
 
@@ -2364,7 +2364,7 @@ Jacob 1, Turtenwald 0
 
 "Why not just complain some more, Mr. National Champion," Owen chided him before adding that he agreed that the Lasher was a "good man."
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm5_owen.jpg"><br><i>Owen Turtenwald is also a 'good man.'</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/38/43/3843b5e0f26b4064acfa4763aae11c2c6823e95afc3d38b7c150bd056fd363c7.jpg"><br><i>Owen Turtenwald is also a 'good man.'</i></td></tr></tbody></table>
 
 Owen was a little displeased with his opening seven, and was forced to drop to six on the play. His next six were a little slow, allowing him only an Ashenmoor Gouger on his third turn. Michael came out a little quicker, and his first-turn Figure of Destiny lived to become a 2/2. He followed that up with an Ashenmoor Gouger to match Owen's.
 
@@ -2385,7 +2385,7 @@ Demigod of Revenge defeats Owen Turtenwald 2-0.
 
 "Q'ed for Berlin?" Gerry chided his young opponent Brett Blackman after sitting down at the table. Meekly Brett shook his head ‘no' before turning the question back on his opponent. "Nope," Gerry nonchalantly responded.
 
-![](http://www.wizards.com/sideboard/images/gpden08/FM6_Blackman.jpg)
+![](https://i.ormos.uk/9a/28/9a28b7b8f62eff4f1ff352a631e454529b22800402a0ccda41f3369801d029b9.jpg)
 
 "Good luck," Blackman politely offered to Thompson.
 
@@ -2411,7 +2411,7 @@ Brett didn't back down, carefully peeling his first draw of the game off the top
 
 Of course, a turn-three Bitterblossom is even better, but when Brett attempted it Gerry had a Broken Ambitions to prevent the enchantment from hitting play. Blackman didn't care, following up his first two Bitterblossoms with a *third* copy of the card. Thompson could only offer up a snicker, building up his forces with a Plumeveil and Kitchen Finks while evoking a Mulldrifter. The totals stood 23-11 in Gerry's favor.
 
-![](http://www.wizards.com/sideboard/images/gpden08/FM6_Thompson.jpg)
+![](https://i.ormos.uk/5c/3d/5c3da7e40df70a4e1c808ea236a5cbfbf3c6a681003fb56be149a7c6f1617352.jpg)
 
 Blackman wanted a race, using a Scion of Oona to start getting in against his opponent. Not afraid of where his life total was at, Brett used a Thoughtseize to nab a Cryptic Command from Gerry Thompson. With only four lands in play, Gerry was a long way off from playing the Austere Command in his hand, but more Mulldrifters ensured he'd probably get there and that attacking was going to be an unprofitable position for Blackman. Still, so far behind on cards he had no choice, crashing in with his Faerie Rogues to put his opponent at 17, but losing two of the creatures in the process.
 
@@ -2455,7 +2455,7 @@ If Brian Kibler was a **Magic** card, he would officially have fading. He droppe
 
 Apparently, one of his earlier opponents had mulliganned and then peeked at his top card before shuffling his hand in. Kibler, wanting to pass on a little good advice, gave the guy the standard "you never look" speech. You know, the one that effectively says that you don’t want to ever get to a situation where you might consider keeping a bad hand because so many times, the top of your deck has been the exact perfect card or combination of cards to draw out of it. It’s bad logic and can really lead to some poor play.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_kibler.jpg"><br><i>Coming soon to a milk carton near you.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e4/ca/e4cab8a23b1bd9d346fe4cdad360f413644f57befd699a7e2edf7e69c433a741.jpg"><br><i>Coming soon to a milk carton near you.</i></td></tr></tbody></table>
 
 Well, sitting right next to Kibler was Patrick "There’s a Method to My Madness" Chapin, who starts in on a little soliloquy about how Kibler’s argument only applies if you’re thinking rationally. After a few more minutes of explaining why it isn’t always a bad idea to look, Chapin’s made his point. Kibler’s opponent, obviously impressed, turns back to him and says, "No offense, but I’m going to listen to him, because he’s a Pro."
 
@@ -2471,7 +2471,7 @@ I almost fell out of my seat laughing as he told me the story. I had him stick a
 
 I had to apologize to Wludyka before the match started for featuring his match this round against a relative unknown. Kibler, buried under a few hundred decibels of music, was oblivious to my snarky little remark, though I'm pretty sure he would have appreciated it. When he did take the headphones off to start the match, all Wludyka could do was smile.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm_kibler1.jpg"><br><i>I don't know who this is, but he sure is happy!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4d/b7/4db792cefa87a51f9d31f1d7483770387cce23d4854e757f70d6fbf18f7ca63e.jpg"><br><i>I don't know who this is, but he sure is happy!</i></td></tr></tbody></table>
 
   
  Kibler led off with a first-turn Thoughtseize revealing a Tarfire, Lash Out, Ashenmoor Gouger, Demigod of Revenge, and Thoughtseize. A saucy hand, I had to admit. Kibler stripped the Gouger, and then immediately Thoughtseized again to take the Demigod. With both four-toughness creatures in the graveyard, Kibler would presumable have an easier time keeping the game under control.
@@ -2486,7 +2486,7 @@ And then Wludyka played Demigod of Revenge. The copy Kibler had Thoughtseized on
 
 Wludyka 1, Kibler 0
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm_wludyka.jpg"><br><i>Does this man look afraid of Pat Chapin?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e9/8f/e98f7accbe3033050b8a3c9fb4ade2fb5473bcdadefffdd144be970cf0d5344d.jpg"><br><i>Does this man look afraid of Pat Chapin?</i></td></tr></tbody></table>
 
   
 Despite losing in projectile vomit-inducing fashion, Kibler remained chatty between games. "I just played against a five-color control deck. I can't stand it, all the hate," Wludyka admitted to him as he peered through his sideboard.
@@ -2512,7 +2512,7 @@ With both players' reserves of removal close to, if not entirely, depleted, Wlud
 
 Josh Wludyka defeats Brian Kibler 2-0
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm_kibler2.jpg"><br><i>Kibler's Shaman is so unreliable.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/38/e9/38e94c3860f345e2595281d956e26b830e7909404a4ed3060d802234aa3fd3c2.jpg"><br><i>Kibler's Shaman is so unreliable.</i></td></tr></tbody></table>
 
   
  After the game, Kibler injected a little levity into his own loss. "I think if you didn't have removal for my \[Wolf-Skull\] Shaman, the game might have gone a little differently. Maybe not, though. I went to the dealer table and asked if they had any tokens, and when they said 'no,' I said that it probably didn't matter since my Shaman never hits."
@@ -2525,7 +2525,7 @@ Josh Wludyka defeats Brian Kibler 2-0
 
 With 897 cards legal in the *Lorwyn* Block Constructed format, a certain number of interesting card interactions can be expected to show up. Before every tournament, the judges responsible for keeping the peace, rules, and sanity of an event gather under the watchful eye of the Head Judge for the event to go over these potential "interesting interactions." Here at Grand Prix-Denver, Head Judge Riccardo Tessitori, wanted to discuss a few interactions involving Snakeform and Mirrorweave.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_riccardo.jpg"><br><i>Riccardo Tessitori, shown here two seconds before his head exploded.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a6/a0/a6a08fd63db94de9c99234597af9f67935b64fd7208e58af3d452ac85791c376.jpg"><br><i>Riccardo Tessitori, shown here two seconds before his head exploded.</i></td></tr></tbody></table>
 
   
  For simplicity's sake, and I use that phrase lightly, I'm going to start with Mirrorweave. Mirrorweave turns every creature into a copy of another target creature. So if you decide to Mirrorweave a Grizzly Bear, every creature becomes a Grizzly Bear. Seems easy, right? Ok, now if you Mirrorweave a Lord of Atlantis, all creatures become copies of Lord of Atlantis, each of which gives each other creature +1/+1 and islandwalk. Therefore, if there are six creatures in play, they each become 7/7 islandwalkers. Ok, now let's Mirrorweave those six creatures into Thistledown Lieges. Each creature becomes an 11/13.
@@ -2536,7 +2536,7 @@ Now it's time for some real fun. Let's turn one of the creatures in play into a 
 
 This gets really interesting when you combine the three cards. If you have a fully-leveled Figure of Destiny that gets Mirrorweaved into a Mutavault, it becomes a flying, first-striking land. If you choose to activate it (it *is* a Mutavault now, after all), it becomes a 2/2 flying, first-striking Creature Land. You should note that Mirrorweaving a Mutavault when a creature printed with a keyword ability doesn't result in a land with that ability, but if you take a creature that has gained an ability or altered its power and/or toughness (such as a fully-leveled Figure of Destiny or a pumped Chameleon Colossus), and turn it into a Mutavault, the Mirrorweave doesn't get rid of it. There's a difference between printed abilities and gained abilities. The short answer to why this is the case is that Mirrorweave creates copies of a creature to which any after-market augmentations are then added. Or, as I have just relegated to saying, it works because Riccardo said so.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/nate1.jpg"><br><i>You figure it out.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6e/26/6e26bf826b6f3eb9366c4dc41a853ab8dcf3818470e33348a1d64e8af2b2576a.jpg"><br><i>You figure it out.</i></td></tr></tbody></table>
 
   
 
@@ -2550,7 +2550,7 @@ Part of what makes Snakeform work this way is how **Magic** resolves the gaining
 
 One cool outcome of this is when dealing with the hybrid enchantments from *Shadowmoor* and *Eventide*. If a Boggart Ram-Gang is enchanted with a Runes of the Deus, it is normally a 5/5 double-striking trampler. Most impressive. If it gets Snakeformed, it becomes a 2/2 with no abilities. The reason for this is that the pancake that gives it trample from the Runes of the Deus is above the pancake that takes it away via Snakeform. However, the pancake that gives the creature +1/+1 is lower than Snakeform‘s pancake that shrinks it to a 1/1.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/nate2.jpg"><br><i>Boggart Ram-Gang+ Runes of the Deus + Snakeform = Grizzly Bear.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f0/0c/f00c9a5f39d990e337e71ed90141d879b13db5df4dd7c0750c3eb7cef6bc906a.jpg"><br><i>Boggart Ram-Gang+ Runes of the Deus + Snakeform = Grizzly Bear.</i></td></tr></tbody></table>
 
   
 
@@ -2560,7 +2560,7 @@ Because so many cards have been created, on occasion, fun little interactions in
 
 Luckily for players, there are always dozens of wonderful people running around in black-and-white striped shirts who are kept up to date on all of these little issues. If anyone ever has any questions, answers are a mere judge call away. Hopefully, after seeing the complexity of some of the things they have to be able to understand and explain will give you a little empathy for them. I know that my head hurts just trying to put these examples into words. Even Riccardo's head hurt after proofreading this for me. So the next time you have a hard time understanding a judge's explanation of a rule or interaction, just imagine trying to explain how a land can have flying and first strike. Good luck with that one.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/blog_judge.jpg"><br><i>Their shirts give them +1/+1 and the ability to understand how these cards work.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1b/ea/1bea4baa9de34fb641ed1ebcce3b0256d30129bd3f90774f4a45f8140995ea74.jpg"><br><i>Their shirts give them +1/+1 and the ability to understand how these cards work.</i></td></tr></tbody></table>
 
   
 
@@ -2582,7 +2582,7 @@ Dembinski 1, Saito 0
 
 The players had finished their first game in lightning fast fashion, eating just five minutes off the clock. They shuffled in silence, in part because of a language barrier, but mostly because the two players have naturally quiet personas.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/FM8_Saito.jpg"><br><i>Superstar Tomoharu Saito brings yet another innovation to play.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f6/8a/f68a50dc801a856b5c9983ad8b755c220d5d7b63783fb13d4f6bd1f705d7ee84.jpg"><br><i>Superstar Tomoharu Saito brings yet another innovation to play.</i></td></tr></tbody></table>
 
 "I start," Tomoharu said, pointing at himself with his thumb before leading on a Vivid Marsh. A Thoughtseize from the Japanese player revealed two copies of Sower of Temptation, two copies of Broken Ambitions, Sunken Ruins, Spellstutter Sprite, and Bitterblossom, which was sent to the bin. Dembinski had only a single land to add to the Swamp he made on the first turn, risking a possible mana screw though the clash ability on his Broken Ambitions could help him get to where he needed to be. Still, he missed his third land drop.
 
@@ -2592,7 +2592,7 @@ Dembinski 1, Saito 1
 
 The judge at the table leaned in to inform the players they had 40 minutes left in the round, having used only 10 for two games. That brought a laugh from both as they assured the judge they’d manage to finish in time. At X-1, both players were solid candidates for competing on Sunday, but to maximize their shot at playing the single elimination rounds, they would definitely need a win in Round 8. In an effort to re-focus himself, Saito gave himself a patented slap to the face, forcing himself to center on the game.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/FM8_Dembinski.jpg"><br><i>Could the American Dembinski hold on?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5c/ee/5cee4af53af89aaa68bd23dec909b0f7171dda4bc1b04603f672efd37ba8b81a.jpg"><br><i>Could the American Dembinski hold on?</i></td></tr></tbody></table>
 
 Dembinski spent a long time on his opening hand, agonizing over whether to send it back. The position was a tough one to be in, risking an X-1 record and guaranteed shot at Day 2 on sending a hand back while facing the best pro in the world (at least according to the Player of the Year standings). Whether that pressure was affecting him Kyle didn’t let on, finally coming to the decision to send his seven back for six, and calmly doing just that. When his second hand wasn’t that good either, however, he started to let some frustration show through, sending his hand back for five.
 
@@ -2622,7 +2622,7 @@ I wish.
 
 "My first feature match," the beardless Cheon beamed over at me. "Maybe my last!"
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm_cheon1.jpg"><br><i>Paul Cheon, sans beard, is excited at the prospect of watching tomorrow from the sidelines.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2d/0b/2d0ba402f1b3f3ebf18f3ff2ab2a3818fc61e8b895251733ec708cfa7b9d2e5e.jpg"><br><i>Paul Cheon, sans beard, is excited at the prospect of watching tomorrow from the sidelines.</i></td></tr></tbody></table>
 
   
  The first few turns progressed with Vivid lands coming into play for both players, which normally would lead to a slow start. Barnett was playing a Merfolk deck featuring Chameleon Colossus, though, and his second through fourth turns were spent adding a couple of Silvergill Adepts and the aforementioned Colossus to his wrecking crew. So much for slow.
@@ -2637,7 +2637,7 @@ Barnett 1, Cheon 0
 
 Game 2 started with a couple of Stonybrook Bannerets that ramped into a whole lotta nothing. Cheon started this game in the same manner as the first, just evoking a Mulldrifter to dig through his deck. Despite not really having any powerful follow-ups to his Bannerets, Barnett still maintained some pressure. His two little Wizards and his Mutavault crashed into Paul turn after turn. Unfazed, Cheon just kept digging through his deck, this time using Oona’s Grace (I think I’m in love!) to toss away the extra lands in his hand.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm_barnett.jpg"><br><i>Barnett wants another draw Cheon ‘can’t beat.’</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0f/bb/0fbb8c8872011b7274fc9a002389e1d3681d6ce9fdce312ceae63d090aac379b.jpg"><br><i>Barnett wants another draw Cheon ‘can’t beat.’</i></td></tr></tbody></table>
 
   
  A Silvergill Adept was the first big addition to Barnett’s team, and Cheon wasn’t too happy. He was forced to attempt to play a Cloudthresher to block Barnett’s men, but he was ready with a Sage’s Dousing. Cheon drew his card and was forced to think for a bit. He was down to seven, and, counting the Mutavault, Barnett had six power worth of attackers. He decided to play Hallowed Burial to set Barnett back to just a Mutavault. The "little land that could" kept trucking away and dropped Cheon to five.
@@ -2650,7 +2650,7 @@ Cheon drew the elemental and evoked it to return control of his Finks. He also h
 
 "I guess I’m just cold to Merfolk," Cheon admitted after the match. "I’ve played it two rounds in a row, and lost both times."
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpden08/fm_cheon2.jpg"><br><i>Someone get Cheon a jacket.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a2/74/a2747e6c2ea41ec742f6e55a9afc1dce146ee8e9ee61f00f15e95f9972f81262.jpg"><br><i>Someone get Cheon a jacket.</i></td></tr></tbody></table>
 
   
  When the deck’s designer, Pat Chapin, stopped by to check on Cheon, Paul told him about his losses.

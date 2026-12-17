@@ -241,7 +241,7 @@ render_recovery:
 
 All the spectators hoped for a climactic struggle between Japan's sole Pro Tour winner to date, Masashiro Kuroda, and Anton Jonsson, who tore up Day 1 before struggling to advance to Sunday. Jonsson managed to draft a solid blue-red concoction. Multiple copies of Teller of Tales, Yamabushi's Flame, and a diverse mix of Soratami gave him a solid, versatile force to field. The Soratami tribe's many abilities gave Jonsson a wealth of on-board tricks to exploit.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/qf1_1.jpg"><br><i>Masashiro Kuroda entered the Top 8 as the No. 1 seed.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/60/b4/60b4d9a036dac0ef30f345f008bb0940860d5833189fd0fda396e64234e6374e.jpg"><br><i>Masashiro Kuroda entered the Top 8 as the No. 1 seed.</i></td></tr></tbody></table>
 
 Kuroda's army was slightly expensive, but had all the tools necessary to win the day. Three copies of Mothrider Samurai could trade with Jonsson's Tellers. More Kami of Ancient Law and Kitsune Riftwalkers would keep the pressure on. Given enough time and a lack of Soratami trickery, a trio of Sokenzan Bruisers would cavort through Jonsson's mountains to clean up late in the game. 
 
@@ -259,7 +259,7 @@ Kuroda 1, Jonsson 0
 
 If fellow Top 8 player Murray Evans had been watching, he would have sternly disapproved of Jonsson's sideboarding tactics. The Swede sent his Battle-Mad Ronin to the sideboard and brought in Akki Avalanchers as an early rusher that could foil the Sokenzan Bruisers.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/qf1_2.jpg"><br><i>The Magic titans were even after two games.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3f/33/3f33b857329a07416ea9b1b1f5359aca70a3bc49e1adeaf1f6fd97280483ad28.jpg"><br><i>The Magic titans were even after two games.</i></td></tr></tbody></table>
 
 Once again Jonsson chose to play first, and kept a less-than-promising hand of three Islands, two Mountains, a Soratami Cloudskater, and a Brutal Deceiver. It wasn't the opening he had hoped for.  
  Kuroda mulliganed, and churned out a solid line in the form of Kitsune Diviner, Kabuto Moth, and a Mothrider Samurai. Jonsson made a Soratami Cloudskater and Teller of Tales, but had to keep his men home. 
@@ -284,7 +284,7 @@ Jonsson 2, Kuroda 1
 
 Silently, the two players shuffled up for Game 4. Kuroda took the offensive with an early Kitsune Diviner and Riftwalker. The Riftwalker attacked into a Soratami Cloudskater and received an Indomitable Will, but Jonsson knew to nip the armored 3/3 in the bud and used a Yamabushi's Flame to neutralize the card advantage.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/qf1_3.jpg"><br><i>Jonsson took over tempo in Game 4.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/97/d0/97d02e6bd10388632c56157d4f6a64094e8ab1e858a339aec45ab36a8e43330c.jpg"><br><i>Jonsson took over tempo in Game 4.</i></td></tr></tbody></table>
 
 The action paused briefly, as both players reinforced their sides. Jonsson's Soul of Magma stood poised to scorch away Kitsune Diviner, so Kuroda dialed up the senior legend, Takeno, Samurai General. Jonsson burned away Takeno and added a Rainshaper and Brutal Deceiver to his side. The tempo loomed in favor of the Swede. 
 

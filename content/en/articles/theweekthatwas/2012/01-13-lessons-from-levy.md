@@ -131,7 +131,7 @@ Levy was undeterred, though, and simply came up with a game plan that would allo
 
 If you want to get a good look at the green-blue archetype in action, we covered a match featuring [Tom Martell](https://web.archive.org/web/20120113000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpaus12/day2#5) and another with Matt Ferrando. Both players drafted the archetype on Sunday to very good results. Martell missed sweeping his first Draft pod due to keeping a one-land hand, but his deck was superb. Ferrando went 5–0 on Day Two only to fall one match short of making the first Top 8 of his career when he lost to Eric Downing, who played a four-color deck that had everything but the kitchen sink in it—Ferrando was also playing four colors to splash [Burning Vengeance](https://web.archive.org/web/20120113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Vengeance) into the deck.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpaus12/Levy%20Trophy%20Shot.JPG)  
+![](https://i.ormos.uk/be/6e/be6e2ed3cbcbe3af760008bdbaa2962d207b51b73f06d2ce6e09ea4e01204f3e.jpg)  
 
 Firestarter: Ascending Archetypes
 

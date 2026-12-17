@@ -93,7 +93,7 @@ render_recovery:
   - Shade's Breath
   occurrences: 45
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a382.jpg)
+![](https://i.ormos.uk/4d/f0/4df0f8b0a1a56898c3a95007d926e37001ca5ce274f4b30bc0875dacfdb23e90.jpg)
 
 This is a big grudge match for Courtney's Boys. At Pro Tour – Boston the upstart Canadians were thought to be easy prey, and the Boys were ready to match wits with Phoenix Foundation with everything on the line. Things didn't turn out as planned, with 2020 opening better cards and earning the right to lose to Budde's squad. Now they've got a chance at revenge, and the cards fell their way. 2020 know that a win will go a long way to showing they're no flash in the pan.
 
@@ -120,7 +120,7 @@ He flipped over Dirge of Dread and turned all his men sideways. Wise's morphs we
 
 Courtney's Boys 1 – 2020 1
 
-![](http://www.wizards.com/sideboard/images/ptven03/a385.jpg)
+![](https://i.ormos.uk/a8/f1/a8f1bb993bc52e7e7aa2e9ca50b470d3fbed80d036a5fd80979a04855d289a27.jpg)
 
 That left everything to the struggle between Neil Reeves and Steven Wolfman. With Reeves drawing three cards a turn, Wolfman had resigned himself to the decking plan. Reeves surmised this, and was setting himself up an endgame. His library dwindled, and finally he had the tools to make his move. Graveborn Muse swung in, and Wolfman rebuffed it with Swooping Talon. Reeves showed Infest, and there was a flurry of instants. When the dust cleared, Reeves had Stonewood Invoker, Smokespew Invoker and Krosan Tusker. Wolfman had Gravel Slinger, Daru Cavalier, Daru Stinger and Stoic Champion. Reeves had about thirteen mana, and four draw steps.
 

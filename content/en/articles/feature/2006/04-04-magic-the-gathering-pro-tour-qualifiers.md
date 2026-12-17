@@ -59,7 +59,7 @@ render_recovery:
 ---
 <table><tbody><tr><td></td></tr><tr><td><b>UPCOMING SEASON</b></td></tr></tbody></table>
 
-![](http://wizards.com//mtg/images/daily/events/ptq_280.jpg)  
+![](https://i.ormos.uk/c4/b2/c4b29ab1ae756446ed887b68a93b5e8fdb34b0f70bf42aaa3e262e20c27db4df.jpg)  
 
 Pro Tour *Born of the Gods* in Valencia  
  Season runs August 17 – December 1, 2013  

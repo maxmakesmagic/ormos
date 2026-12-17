@@ -740,7 +740,7 @@ render_recovery:
 </div>
 </section>
 
-![Runed Stalactite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Runed+Stalactite)
+![Runed Stalactite](https://i.ormos.uk/cb/62/cb62c60af6944da55922a8cda56f5030f2f0b535b4c94bc756800e81bb199d5d.jpg)
 
 ――まずは仙波さんのローウィン＋モーニングタイドでの4-0デッキです。
 

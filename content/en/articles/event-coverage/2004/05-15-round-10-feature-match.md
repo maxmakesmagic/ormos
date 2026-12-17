@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Carlos Romao vs. Eric Taylor
 
-![Danger really *is* his middle name.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm20_1.jpg)
+![Danger really *is* his middle name.](https://i.ormos.uk/d6/44/d64475fe9a5211d35c9106cd84daeffc173395a891c0bffc570a2a4f8903d1a6.jpg)
 
 Eric "Danger" Taylor (EDT) has been around for what seems like forever. He's one of a rare breed of older players who hang out with a younger crowd and it absolutely seems like they belong. His opponent, Carlos Romao, won the World Championships in 2002 and has since been doing quite well for himself on the Tour.
 
@@ -104,7 +104,7 @@ Well, that was true for Romao anyway. [Chittering Rats](https://web.archive.org/
 
 What was EDT doing during all of this? Well, he played an anemic [Scale of Chiss-Goria](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scale+of+Chiss-Goria) on end step, then drew and played his first creature of the duel-[Razor Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem). Carlos showed no fear of the Scale-backed Golem and attacked with his own Golem in a possible bluff. EDT bit the bullet, closed his eyes and pushed his man in front. [Tooth of Chiss-Goria](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+of+Chiss-Goria) trumped the Scale (Tooth fans everywhere rejoiced) and EDT was even further behind than before. With a hand of two [Razor Barrier](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Barrier)s and a draw step that yielded [Scavenging Scarab](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Scarab), EDT was put of his misery quite quickly.
 
-![Carlos Romao](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm20_2.jpg)
+![Carlos Romao](https://i.ormos.uk/b1/7e/b17ed5a6ed68c2f63bb83b37cfaea4c219731ab39d4f2ac25644ec17f76255ea.jpg)
 
 As he packed up his cards he wondered if blocking was the right call. He looked up at Carlos, saying, "The thing is, the damn thing regenerates so I couldn't tell if you were sending it for the hell of it, just to see if I would take it. Maybe I shoudn't have blocked…"
 

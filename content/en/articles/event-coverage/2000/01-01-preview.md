@@ -59,7 +59,7 @@ Speaking of the strength of the Canadian players as a whole, here's a brief rund
 *   **Ryan Fuller**
 
     One of the notable stories this weekend is that last year's Canadian Champion *won't* be back to defend his title. Fuller has had a stellar showing this year, with three Grand Prix victories, two Top 4s, and placing fifth at Pro Tour Tokyo. However, Fuller moved to Amsterdam (where he placed in the Top 8 of Dutch Nationals), and therefore will not be allowed to compete this weekend.
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/997.jpg)*Gary Wise*
+![](https://i.ormos.uk/76/a6/76a69a4dc80f1a56414f4b782ab2ea851f918688a47df9b442d83b6f0ce609ce.jpg)*Gary Wise*
 *   **Gary Wise**
 
     Wise is one of the better known Canadian players, and has plenty of credentials to back up his status. A Pro Tour victory at the start of this season confirmed his reputation as one of the best Limited players in the world. The element working against Wise this weekend is that due to networking for Worlds, he is not likely to show up with his best Standard deck. Still, if past accomplishments are any indication, Wise should be able to rely on his drafting skills. Keep in mind that Wise has never represented his country at Worlds . . . could this be his year?
@@ -75,7 +75,7 @@ Speaking of the strength of the Canadian players as a whole, here's a brief rund
 *   **Gary Krakower**
 
     Krakower is a two time Canadian National Champion, and also placed in the finals of this event one year. It has often been said that US Nationals is Mike Long's tournament, and the same can be said for Krakower and Canadian Nationals. Gary may not have the recent big money showings of Elarar or Wise, but this Grand Prix champion certainly has the skills to win the title for a third time.
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/998.jpg)*Matt Vienneau*
+![](https://i.ormos.uk/7e/0f/7e0fc1acd3efe47523fb1587a8e5d7d1c436c2b317044cf576397adf3a0d9755.jpg)*Matt Vienneau*
 *   **Matt Vienneau**
 
     Speaking of Grand Prix champions, Vienneau has managed to win two this season, and place fourth in another. Both his Grand Prix titles were won at Invasion Block Limited events, which makes him a player to watch during the draft portion of this event.

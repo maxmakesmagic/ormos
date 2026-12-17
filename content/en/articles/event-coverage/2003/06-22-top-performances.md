@@ -55,7 +55,7 @@ Canadian Nationals required players to perform well in to different Magic discip
 
 We thought it would be interesting to acknowledge the players who went 5-1 or better within each format. There were more players with that record in the Rochester portion because of multiple draws by Top 8 hopefuls in the last three rounds of the tournament.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/a883.jpg)*Richard Hoaen***Rochester Draft Standings:**  
+![](https://i.ormos.uk/c5/40/c540c368167fa83eb87997d64dbc9dccc00af512f17485cb768539a5410793c6.jpg)*Richard Hoaen***Rochester Draft Standings:**  
 
 <table><tbody><tr><td><b>Rank</b></td><td><b>Name</b></td><td><b>Points</b></td></tr><tr><td>1</td><td>Hoaen, Richard</td><td>18</td></tr><tr><td>2</td><td>Wolfman, Steven</td><td>16</td></tr><tr><td>3</td><td>Stern, Jon</td><td>15</td></tr><tr><td>4</td><td>Daoust, Guillaume</td><td>15</td></tr><tr><td>5</td><td>Vienneau, Matthew</td><td>15</td></tr><tr><td>6</td><td>Cormier, Francis</td><td>15</td></tr><tr><td>7</td><td>Pollock, Elijah</td><td>15</td></tr><tr><td>8</td><td>Braymore, Nathon</td><td>15</td></tr><tr><td>9</td><td>Page, Benjamin</td><td>15</td></tr><tr><td>10</td><td>Monast, David</td><td>15</td></tr><tr><td>11</td><td>Yang, Peter</td><td>15</td></tr><tr><td>12</td><td>Paquette, Aeo</td><td>15</td></tr></tbody></table>
 
@@ -71,7 +71,7 @@ Aeo Paquette is an up and coming player from British Columbia. He recently finis
 
 Benjamin Page is another PTQ player—this time from New Brunswick—who made a spirited run at the Top 8. David Monast and Peter Yang are also relatively unknown players who came tantalizingly close to changing that this weekend. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/a884.jpg)*Josh Rider***Standard Standings:**  
+![](https://i.ormos.uk/b7/4d/b74d766a157cfe4e93c1161a7559ce5c0fd4e7d9f860464e21132cf3df3ba85f.jpg)*Josh Rider***Standard Standings:**  
 
 <table><tbody><tr><td><b>Name</b></td><td><b>Points</b></td></tr><tr><td>Cardin, Guillaume</td><td>16</td></tr><tr><td>Rider, Josh</td><td>16</td></tr><tr><td>Boulanger, Vincent</td><td>15</td></tr><tr><td>Hwang, Michael</td><td>15</td></tr><tr><td>Smith, Kyle</td><td>15</td></tr></tbody></table>
 

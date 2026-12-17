@@ -157,7 +157,7 @@ Creatures that let you cast other and better creatures is what's on the menu for
 ## Green-White Titanic Tokens
 
 *   [![Esika's Chariot](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Esika%27s+Chariot)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esika%27s+Chariot)
-*   [![Mirari's Wake](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari%27s+Wake)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake)
+*   [![Mirari's Wake](https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake)
 *   [![Trostani's Summoner](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trostani%27s+Summoner)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trostani%27s+Summoner)
 *   [![Divine Visitation](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Divine+Visitation)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Visitation)
 
@@ -166,9 +166,9 @@ While other decks are mucking around with graveyards, this archetype will have y
 ## White-Black Reanimator
 
 *   [![Unburial Rites](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unburial+Rites)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites)
-*   [![Angel of Despair](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+Despair)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair)
+*   [![Angel of Despair](https://i.ormos.uk/91/b7/91b7de13ea714b2853fb3f021b85173ee2e7f5f7564ca592e74cbd771db60457.jpg)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair)
 *   [![Marshal's Anthem](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marshal%27s+Anthem)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marshal%27s+Anthem)
-*   [![Debtors' Knell](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Debtors%27+Knell)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debtors%27+Knell)
+*   [![Debtors' Knell](https://i.ormos.uk/db/c0/dbc0d9e3768570c0f3e75e3744650386bcd3581e196682e281c0699d6ea72a57.jpg)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debtors%27+Knell)
 
 Just because a creature costs seven mana doesn't mean you have to wait until turn seven for it to hit the battlefield. While black-green wants the graveyard full of small things, white-black wants just the good stuff. Grind your opponents to dust with removal spells and the best creatures in the cube. And even if your threats are sent back from whence they came, you know the saying: you can't keep a good angel down.
 
@@ -195,7 +195,7 @@ The most unfair deck of them all is back! Most of the blue and red gold cards bo
 *   [![Boros Reckoner](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Reckoner)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner)
 *   [![Blasphemous Act](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blasphemous+Act)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act)
 *   [![Stormwild Capridor](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormwild+Capridor)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormwild+Capridor)
-*   [![Swans of Bryn Argoll](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swans+of+Bryn+Argoll)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll)
+*   [![Swans of Bryn Argoll](https://i.ormos.uk/3a/06/3a06f01ef8ef1c08ad617d97bf7acc5f2758a1e94004ac918dfc1898a53d4bb2.jpg)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll)
 
 **Step 1**: Play red and white creatures that, once damaged, can pay out large dividends.
 
@@ -207,7 +207,7 @@ The most unfair deck of them all is back! Most of the blue and red gold cards bo
 
 ## Green-Blue Lands
 
-*   [![Future Sight](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Future+Sight)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight)
+*   [![Future Sight](https://i.ormos.uk/d1/65/d1656d7bd7ccc5fdb9916a43e68fbd1571f02d05297fd948c5937f930b4b232e.jpg)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight)
 *   [![Harrow](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harrow)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow)
 *   [![Tatyova, Benthic Druid](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tatyova%2C+Benthic+Druid)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tatyova%2C+Benthic+Druid)
 *   [![Aesi, Tyrant of Gyre Strait](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aesi%2C+Tyrant+of+Gyre+Strait)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aesi%2C+Tyrant+of+Gyre+Strait)
@@ -228,7 +228,7 @@ The dreamiest archetype of them all aims to cast all the sweetest cards in the M
 And those are just the fully supported archetypes! There are plenty of other build-around cards that I'm sure will create some play patterns I never expected and hope will spark some joy!
 
 *   [![Jodah, Archmage Eternal](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jodah%2C+Archmage+Eternal)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jodah%2C+Archmage+Eternal)
-*   [![Warp World](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warp+World)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warp+World)
+*   [![Warp World](https://i.ormos.uk/cc/6d/cc6d59fc02dd6d36f24a086fc11af7be62c8713fe35a4825af6c216592c565ab.jpg)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warp+World)
 *   [![Aegar, the Freezing Flame](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aegar%2C+the+Freezing+Flame)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aegar%2C+the+Freezing+Flame)
 *   [![Selective Adaptation](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selective+Adaptation)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selective+Adaptation)
 *   [![Yawgmoth, Thran Physician](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth%2C+Thran+Physician)](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%2C+Thran+Physician)

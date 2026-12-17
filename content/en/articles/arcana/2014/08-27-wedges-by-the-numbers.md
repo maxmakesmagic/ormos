@@ -81,7 +81,7 @@ For the purposes of this trip through the Multiverse, we're only counting cards 
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=236468&type=card)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown%20Estate)](https://web.archive.org/web/20140827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown%20Estate)
+[![](https://i.ormos.uk/91/82/9182a7403444a617b0cd3e257846c39c4cefc456c421de8905947e3c591474e4.jpg)](https://web.archive.org/web/20140827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown%20Estate)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teneb,%20the%20Harvester)](https://web.archive.org/web/20140827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teneb,%20the%20Harvester)
 

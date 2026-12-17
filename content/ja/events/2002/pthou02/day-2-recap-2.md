@@ -109,7 +109,7 @@ render_recovery:
   - Draco
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a405.jpg)**■暗闇の世界**
+![](https://i.ormos.uk/27/6f/276fcdda06fe7c4040fa82c24b9476f69c4354b16cfe50fc1092e88d8983f508.jpg)**■暗闇の世界**
 
 *Onslaught*以前のExtendedを総括してしまうなら、それは真っ青な世界だった。そう、とにもかくにも《Force of Will》という悪夢のようなカードがフォーマットを蹂躙していたのだ。当時、コンボデッキやクリーチャーデッキと戦うための手段 は基本的にカウンター呪文だった。しかし、いまやそれは《強迫/Duress》や《陰謀団式療法/Cabal Therapy》のような手札破壊によってであり、対象を必要としない《悪魔の布告/Diabolic Edict》や《破滅的 な行為/Pernicious Deed》によるものとなった。そう、黒すべからく![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)マナを要求するスペ ルが活躍しているのだ。
 
@@ -117,7 +117,7 @@ render_recovery:
 
 [初日](/ja/events/2002/pthou02/the-rock-dominates-day-1)をTopで折り返したのはYMGのDarwin Kastle。そして、「The Rock」(Malka Death) をプレイした彼は見事に3位でスイスラウンドを終えている。また、「New Benzo」のRobert Doughertyが2位、Kastleが途中のラウンドでマッチ を投了してくれるというバックアップを受けたJustin Gary（「Turbo Oath」）が首位につけている。そう、スイス終了段階でのTop 3をYMGが総 なめにしているのである。
 
-![](http://www.wizards.com/sideboard/images/pthou02/a409.jpg)
+![](https://i.ormos.uk/3c/4f/3c4fd4869a0991a1635da0daec7f97b317072e25a95d6b81bbb86bb103775865.jpg)
 
 昨年のNew OrleansではKai BuddeによってDoughertyもHumpherysも踏み台とされてしまったわけだが、今回のTop 8にBuddeの名前がないことはいいニュースといえるかもし れない。･･･それに、今回のYMGは2人ではなく3人も決勝に送り込んでいるのである。
 

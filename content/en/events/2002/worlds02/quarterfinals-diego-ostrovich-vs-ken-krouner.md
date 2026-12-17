@@ -447,7 +447,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a633.jpg)
+![](https://i.ormos.uk/e0/fd/e0fdf395734635d01a9a7cf2e2ffdc9dd288182afb437a59a88326f08c32daf5.jpg)
 
 Playing in a Pro Tour Top 8 is a first for both of these players. Krouner has been playing for years and has recently put together a string of solid finishes, and represents one of only two Americans in the Top 8. Diego Ostrovich may be new to the Pro Tour Top 8 stage, but he is no stranger to high-pressure matches. He is the current Argentinean National Champion, and came in second in last year's Latin American Championships. 
 
@@ -472,7 +472,7 @@ Ostrovich- "I drew a lot of lands that game."
 
 Both players got key creatures out right from the start, with Nightscape Familiar on Ostrovich's side, and Looter on Krouner's. Mongrel followed, and Ostrovich cast a second Familiar. Krouner brought out Phantom Centaur, and Ostrovich tapped one mana on end step to play Cunning Wish, getting Hibernation. He untapped, and played a third Familiar, followed by Deep Analysis. Hibernation for one mana was cast soon after. The resulting counterwar was won by Ostrovich, but left him tapped out. One Mongrel changed color since it was pumped for Circular Logic, while the other was bounced along with Phantom Centaur. The 5/3 monster came back out, and Ostrovich played an end step Fact or Fiction for one mana.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a718.jpg)
+![](https://i.ormos.uk/11/39/11394ed494386c91c389adab0a6458e56f50f384784d84da684130c36c783eb9.jpg)
 
 Krouner- "What the? I thought Ancestral Recall was good! I guess it's not good enough in this format" 
 
@@ -488,7 +488,7 @@ Ostrovich- 2 Krouner- 1
 
 Krouner had a first turn Elves, which died to Chainer's Edict. Merfolk Looter came out a few turns later, and Ostrovich's end step Fact or Fiction was countered with Circular Logic. Another Edict killed the Looter. Opposition resolved, and Ostrovich played a main phase Fact or Fiction that revealed four lands and Deep Analysis. Krouner made the split four lands and Deep Analysis, and Ostrovich took the lands. Merfolk Looter was followed by Llanowar Elves, making Opposition a little more threatening. Cunning Wish got Psychotic Haze, which was cast right away on main phase to wipe out Krouner's creatures. This did leave Ostrovich tapped out, but Krouner only had Birds. Chainer's Edict was flashed back to kill it, and it tapped a land before dying. This left Ostrovich tapped out once again, which let Phantom Centaur hit play. Ostrovich flashed back a second Edict.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a587.jpg)
+![](https://i.ormos.uk/6b/b9/6bb9845753a3b7233fcaedd6c07eb8f11861426fa1172cff747a5fd2a1b9ae62.jpg)
 
 Krouner- "I didn't even see that."
 

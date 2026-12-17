@@ -53,7 +53,7 @@ archive_source:
   sha256: ecab6329838627758c0601d35196f8ffead916b6ffc79d49e012c07e0b6a49a5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/781.jpg)
+![](https://i.ormos.uk/93/54/93549e79b4ad12e2b843718d370b438a5adf8cd85f599af6328f202dfa50ac69.jpg)
 
 Stephan Valkyser と言えば、Euro-Alliance を代表する一人でもあったドイツの強豪で、人格者としても知られるという数少ないタイプの得難い人物である。最近では全盛期ほどの時間をマジックにかけている余裕が無いとのことだったが、彼がドラフトしてみせた Waterspout Elemental と Treva ,the Renewer 入りの青白緑デッキはかなりの出来である。  
  対する森勝洋も、2 枚ずつの Probe と Exclude にはじまる素晴らしいクローシスカラーのデッキを構築しており、戦前から好勝負が期待できるものだった。
@@ -98,7 +98,7 @@ Apperentice の能力で Bloodstock をバウンスすれば Treva は除去可�
 
 森 1-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/780.jpg)
+![](https://i.ormos.uk/a6/aa/a6aa8a9c83c8e1d500f99a51cba3da6e07c845c364bcd0290dde41dd6bf64bf1.jpg)
 
 **Game 3**
 

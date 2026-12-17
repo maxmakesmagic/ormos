@@ -58,13 +58,13 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
-![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2008/ptkl_top.jpg)
+![](https://i.ormos.uk/07/aa/07aa7c174eeecabead650a2bfa4968b191b6bee42f1ad55cbc9e1f738743475d.jpg)
 
 ### Kuala Lumpur Convention Center
 
 February 15-17, 2008
 
-<table><tbody><tr><td><img src="https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2006/worlds_gazeteer.jpg"><br>Get a full rundown of all the happenings at Pro Tour–Kuala Lumpur by downloading The Gazeteer! This full-color handout contains public event details, transportation and accomodation tips, and venue information. All files are pdf format. <li><a href="https://media.ormos.uk/c2/a6/c2a60ead5f986ecb84e83d70ee493a6eba8884e943b6ad40dfc8d23136de1958.pdf">Page 1</a> (523k) | <a href="https://media.ormos.uk/9d/1e/9d1ef3e027cdcaaf0b68e99fc042f90e1d693bfa358e7d8de1c99f6b57f9e270.pdf">Pages 2-3</a> (952k) | <a href="https://media.ormos.uk/58/a3/58a35d242a62d8c47af7b00e6398777c36f0e997544b136bb6ace6daa4c37614.pdf">Page 4</a> (478k) </li><br><br><div><b>Play the Game, See the World</b><br><br><a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP) </div></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/55/6f/556f131d976b7f6504345ebbc3cc28885d9bcd27272d755657c82dd7c790fe9d.jpg"><br>Get a full rundown of all the happenings at Pro Tour–Kuala Lumpur by downloading The Gazeteer! This full-color handout contains public event details, transportation and accomodation tips, and venue information. All files are pdf format. <li><a href="https://media.ormos.uk/c2/a6/c2a60ead5f986ecb84e83d70ee493a6eba8884e943b6ad40dfc8d23136de1958.pdf">Page 1</a> (523k) | <a href="https://media.ormos.uk/9d/1e/9d1ef3e027cdcaaf0b68e99fc042f90e1d693bfa358e7d8de1c99f6b57f9e270.pdf">Pages 2-3</a> (952k) | <a href="https://media.ormos.uk/58/a3/58a35d242a62d8c47af7b00e6398777c36f0e997544b136bb6ace6daa4c37614.pdf">Page 4</a> (478k) </li><br><br><div><b>Play the Game, See the World</b><br><br><a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP) </div></td></tr></tbody></table>
 
 Kuala Lumpur, Malaysia, is the first stop in the 2008 **Magic: The Gathering** Pro Tour season. But the pros won't be the only ones enjoying themselves: the Pro Tour is above all a great weekend of **Magic** that brings fantastic opportunities for all players, whether you're qualified for the main event, playing in public events, or just hanging around with your friends.
 
@@ -117,4 +117,4 @@ Coming soon!Invitations to future Pro Tours, iPods, Apple TVs, 30 *Revised* Dual
 **ATTENDANCE CARD**  
  Come by the DCI booth at Pro Tour-Kuala Lumpur and get your premium foil copy of Mirari's Wake.
 
-![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2008/mirariswake.jpg)
+![](https://i.ormos.uk/cc/f4/ccf479bf0e741264a4cebf046f14405f5a9c38084e6758562ba917c422dc30cc.jpg)

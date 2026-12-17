@@ -210,7 +210,7 @@ Week in Reviewへようこそ。
 
 ### イタリア選手権
 
-![](http://www.wizards.com/tournaments/images/nationals.gif)イタリアの国内選手権先々週の週末に行われた。
+![](https://i.ormos.uk/10/a3/10a369377dadb6b5e8cdecf54492c27665af18d24393f7349bb0ba9dcc47cbb4.gif)イタリアの国内選手権先々週の週末に行われた。
 
 ベスト8に入ったのは赤緑デッキが３つ、それと《霊体の地滑り/Astral Slide》デッキ、サイカトグデッキ、《ミラーリの目覚め/Mirari’s Wake》デッキ、黒単コントロール、そしてエルフデッキがそれぞれ１つだった。決勝でDaniel Canavesi（赤緑）がFabio Saviori（《霊体の地滑り/Astral Slide》デッキ）に勝ち、タイトルを手にした。
 
@@ -224,7 +224,7 @@ Week in Reviewへようこそ。
 
 ### イベント・ホライズン・インビテーショナル
 
-![](http://www.wizards.com/sideboard/images/ehi03/006.jpg)
+![](https://i.ormos.uk/20/de/20de28e0ecd612f9f43673f24681f403e8430a76f8c076b4594d7d0d9ce88b92.jpg)
 
 イベント・ホライズン・インビテーショナルは準プレミア級の招待制イベントでTexas Magicによって運営されているものなのだが、これは先々週の週末に行われた。このトーナメントは興味深いバラエティーに富んだフォーマットを用いている。それらのフォーマットはこのイベントのために作り出されたもので、「４-Wayソロモンドラフト」、「よりよい製品を作ろう」、「MQ」、「君自身のルールセットを作ろう」、「ブロックを完成させよう」といったものがある。このイベントへの参加者の中にはプロプレイヤーであるDavid WilliamsやNeil Reeves、そしてグランプリ・ニューオリンズでベスト８に入ったCarl Lobatoなどがいた。
 

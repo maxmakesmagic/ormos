@@ -72,7 +72,7 @@ Brandon Kitkouski's art for the magemarks includes the small sigils that the spe
 ![Infiltrator's Magemark](https://i.ormos.uk/e9/45/e945dcdf0f82c80869a6abbba4a88d2e5fe2de4060b6d62e5385b1963b25d854.jpg)  
 *[Infiltrator's Magemark](https://web.archive.org/web/20060207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infiltrator%27s+Magemark) art by Brandon Kitkouski*
 
-![Infiltrator's Magemark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Infiltrator%27s+Magemark)
+![Infiltrator's Magemark](https://i.ormos.uk/18/72/1872a94e8fa90070014af95e4f8fc27e97b7c4c895e9136222f6164ec1f23a7b.jpg)
 
 ![Guardian's Magemark](https://i.ormos.uk/bf/e1/bfe12bdadfb70c501a57fac4f442a4a1a81aa1823f14b0555c357a40278efa9c.jpg)  
 *[Guardian's Magemark](https://web.archive.org/web/20060207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardian%27s+Magemark) art by Brandon Kitkouski*

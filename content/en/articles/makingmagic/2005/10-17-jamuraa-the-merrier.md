@@ -117,7 +117,7 @@ As you can see, [Aleatory](https://web.archive.org/web/20051017000000/https://ga
 
 **Cadaverous Bloom**
 
-![Cadaverous Bloom](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cadaverous+Bloom)
+![Cadaverous Bloom](https://i.ormos.uk/75/4b/754b66e5dc194039b02d9416ad1004b46535a8b364f3be1fd00dcc94921644ed.jpg)
 
 – At the time of *Mirage* development, I had not yet been on a design team (My first design assignment? Leading the team for *Tempest*. Talk about being thrown into the fire!) As such, my only chance for design was to fill holes created during development. Now, I have no idea how we ended up with a multi-color black-green hole, but we did. This card came about because I was trying to come up with an area that black and green overlapped.
 
@@ -127,7 +127,7 @@ I saw the activation as sort of an odd cross between [Dark Ritual](https://web.a
 
 **Consuming Ferocity**
 
-![Consuming Ferocity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consuming+Ferocity)
+![Consuming Ferocity](https://i.ormos.uk/ca/b7/cab7896c0c97de38eab1a404cbc49d0f142afae12ef55404a544dbb1b1358ceb.jpg)
 
 – You take the good, you take the bad, you take them both and there you have... the facts of life. Yes, this is another of my creations. Not quite the winner that [Cadaverous Bloom](https://web.archive.org/web/20051017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom) was. The idea behind this card was that the creature gained energy up to the point where it exploded.
 
@@ -171,7 +171,7 @@ After [Crash of Rhinos](https://web.archive.org/web/20051017000000/https://gathe
 
 **Dissipate**
 
-![Dissipate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissipate)
+![Dissipate](https://i.ormos.uk/24/19/24193a272ff6adb9dbe73a3286df65b0cf32c292aa36b261cf0e1a823b1550c0.jpg)
 
 – This is another card I created in development. Its creation was pretty straight-forward. A slot opened up for a counterspell. [Dissipate](https://web.archive.org/web/20051017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate) was designed with one clear goal: blue needed an answer to another card in the set, [Hammer of Bogardan](https://web.archive.org/web/20051017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer+of+Bogardan). After running through the options, I liked the idea that the spell just simply didn't put the Hammer in the graveyard.
 
@@ -207,7 +207,7 @@ As you can see, they weren’t Dwarves. So, we changed the card to reflect the a
 
 **Grinning Totem**
 
-![Grinning Totem](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinning+Totem)
+![Grinning Totem](https://i.ormos.uk/67/d7/67d79e7de608282194d8d493651e37ad39882164bf924c271c1a22256d51e3ea.jpg)
 
 – During *Mirage* development I came up with a theory. I believed that every large set should have what I call a "marquee" card: a splashy rare that did something unique to make it stand out. The card had to be an artifact as I felt it needed to be playable by any player regardless of his color preference. At the time, *Mirage* did not have one, so I made [Grinning Totem](https://web.archive.org/web/20051017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Totem).
 
@@ -257,7 +257,7 @@ The card is an inside joke referring to the meerkat game.
 
 **Lion's Eye Diamond**
 
-![Lion's Eye Diamond](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lion%27s+Eye+Diamond)
+![Lion's Eye Diamond](https://i.ormos.uk/a2/aa/a2aa156a03266f35b9e9b54808404fc92bded786e1f145192154937fbaa854e1.jpg)
 
 – This card was designed by Charlie Catino in his quest to make an extra bad card. Originally it produced three colorless mana. My contribution to this card is that I convinced the development team that the card should produce colored mana as it were a take-off on [Black Lotus](https://web.archive.org/web/20051017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus). The card, I argued, would still be plenty bad. Oops.
 
@@ -283,13 +283,13 @@ You see, I thought phasing could be interesting as a defensive activated ability
 
 **Pacifism**
 
-![Pacifism](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)
+![Pacifism](https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg)
 
 – The story of this card’s flavor text is told in my column "[The Write Stuff](/en/articles/makingmagic/2002/03-18-the-write-stuff)."
 
 **Phyrexian Dreadnought**
 
-![Phyrexian Dreadnought](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Dreadnought)
+![Phyrexian Dreadnought](https://i.ormos.uk/70/9d/709ddd69808c34a9e8b7c866f9f560c1504c92505c2c9c8f0b1b17b174129533.jpg)
 
 – Alpha had an 8/8 ([Force of Nature](https://web.archive.org/web/20051017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Nature)). *Antiquities* had a 9/9 ([Colossus of Sardia](https://web.archive.org/web/20051017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossus+of+Sardia)). *The Dark* had a 10/10 ([Leviathan](https://web.archive.org/web/20051017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leviathan)). *Ice Age* had an 11/11 ([Polar Kraken](https://web.archive.org/web/20051017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polar+Kraken)). I thought this little game of one-upmanship was cool, so I really wanted to make a 12/12. Bill said he would consider it but only if I made something cool. I came back with [Phyrexian Dreadnought](https://web.archive.org/web/20051017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought). "How about a 12/12 trampling artifact creature for ![1 generic mana](/assets/mana/colorless1.svg)?"
 
@@ -311,7 +311,7 @@ Obviously is was blocking a white creature, so we changed it so it couldn’t bl
 
 **Teferi's Isle**
 
-![Teferi's Isle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%27s+Isle)
+![Teferi's Isle](https://i.ormos.uk/78/35/7835061bc19b9c3c8254369dbdbae3913e86eba1be2bc4cdc0e1ad031c13f70b.jpg)
 
 – The story of this card is explained well in a [Magic Arcana](https://web.archive.org/web/20051017000000/https://magic.wizards.com/en/articles/archive/moons-mirrodin-2003-09-11).
 

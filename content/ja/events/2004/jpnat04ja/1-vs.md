@@ -141,7 +141,7 @@ render_recovery:
   - Chromatic Sphere
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/fm2_1.jpg)
+![](https://i.ormos.uk/81/bd/81bd7cd925017e96ef8932e841dec41b79422d034ad76842b5203879cd55f882.jpg)
 
 　2004 年日本選手権。  
  　舞台は関東から関西に移り、またあの熱戦が繰り広げられようとしている。
@@ -176,7 +176,7 @@ render_recovery:
 
 　《囁きの大霊堂/Vault of Whispers》、《溶接の壺》、《彩色の宝球/Chromatic Sphere》を並べてゲーム開始。そこへ高桑は《酸化》を浅原の《囁きの大霊堂》に打ち、これをそのまま墓地へ見送る。
 
-![](https://www.wizards.com/sideboard/images/jpnat04/fm2_2.jpg)
+![](https://i.ormos.uk/a0/f2/a0f236b0e9014dbf5662ba0b314babc906f488bf847fc8c4e1e495577faf8c45.jpg)
 
 　ターンは浅原に戻り、再び《囁きの大霊堂》のセットから《彩色の宝球》を起動してドローを進めるが進展は無し。動きが少し停滞ぎみの浅原に対して高桑は、再び《酸化》を浅原の土地に叩き込む。
 

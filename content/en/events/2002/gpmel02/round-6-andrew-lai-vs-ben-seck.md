@@ -84,7 +84,7 @@ render_recovery:
   - Swat
   occurrences: 26
 ---
-![](http://www.wizards.com/sideboard/images/gpmel02/a921.jpg)
+![](https://i.ormos.uk/1e/6b/1e6b74eb9a48778b5f4a0b95b6044b5bf6ad0ccd993b0de1ac09890db645c1f8.jpg)
 
 Ben Seck, currently sitting at 5-0, hopes to emulate his performance at Grand Prix Cape Town ast year and the next obstacle in his path is Adealaide's Andrew Lai. Andrew has consistantly been one of Australia's highest ranked player in the last 18 months, but although undefeated today is not confidant in his deck.
 
@@ -106,7 +106,7 @@ Seck – Island, Mistform Wall, Lavamancer's Skill, Crown of Fury. Out, Plains, 
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a910.jpg)
+![](https://i.ormos.uk/18/9e/189ee61e32cc2e3b7c924fc6bed3fbf3b4074bae98d9cdeb6c3834f50061358a.jpg)
 
 Lai is happy to play this time, opening with a swamp, cycling Barren Moors in the next two turns – this time after 3 turns he has one land out of each of his three main colours. To ease his mana issues further he had a Wirewood Elf and a Birchlore Ranger out as well giving him a fifth turn Treefolk Lorian. On the other side of the board Seck had stabilised with a morph and a Gustcloak Sentinel – although not big enough to take the Lorian down it gave Andrew something to think upon. 
 

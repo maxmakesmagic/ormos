@@ -184,7 +184,7 @@ For those who might be unaware, [Propaganda](https://web.archive.org/web/2017021
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Propaganda)](https://web.archive.org/web/20170214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propaganda)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghostly+Prison)](https://web.archive.org/web/20170214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison)
+[![](https://i.ormos.uk/2c/30/2c303175d2802d5c1e86023244e982e3f1f877b3365db92b5a3119a6cbde7969.jpg)](https://web.archive.org/web/20170214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison)
 
 The reason we never considered it for *Aether Revolt* is because the mechanic of taxing attackers is no longer a blue thing. Many years ago, we moved most of taxing into white, including the [Propaganda](https://web.archive.org/web/20170214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propaganda) ability. [Ghostly Prison](https://web.archive.org/web/20170214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison), originally in *Champions of Kamigawa*, is the white version of [Propaganda](https://web.archive.org/web/20170214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propaganda), and the one we'd use if we wanted that effect in a new set.
 

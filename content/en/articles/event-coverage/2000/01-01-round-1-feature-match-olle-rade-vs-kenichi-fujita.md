@@ -44,7 +44,7 @@ archive_source:
   sha256: ad50e90c37d3d6066d08aed5fa54d17f1158d81cfc5159496772f15b58955ec1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/948.jpg)*Olle Råde vs. Kenichi Fujita*
+![](https://i.ormos.uk/91/90/919077ba2ad258b23d64bff474769b4927743bd94a80620363c693ada635ba8d.jpg)*Olle Råde vs. Kenichi Fujita*
 
 The first round of a Constructed Pro Tour is always an exciting time. All of a sudden, the best technology is unleashed on some unsuspecting opponent, and there's a revelation that sweeps across the room as to what the format is all about.
 
@@ -58,7 +58,7 @@ Råde Maliced the Kavu at the end of Fujita's turn. He Recoiled his opponent's F
 
 Fujita took the opportunity to Ghitu Fire both of Råde's 1/1's, but knew he had a long road ahead. Råde played the Rats out of his Graveyard and found that Fujita's last card was Pyre Zombie.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/946.jpg)*Olle Råde*
+![](https://i.ormos.uk/ea/64/ea640ff48f9e9894fc9397551cfe44c4169e887afd40524357a4e8c5f25dac5e.jpg)*Olle Råde*
 
 Fujita tried to keep his Zombie in the way of Råde's creatures. Råde was too busy demonstrating abusiveness to let that worry him. He Probed with kicker twice and then Recoiled three times, leaving Fujita at four land. He played a bunch of dudes from his graveyard and started trampling his opponent. With the match all but over, Fujita pretended that he hadn't seen the Undermine a Fact or Fiction had given Råde, and played Addle to lose the game, laughing as he cast it.
 

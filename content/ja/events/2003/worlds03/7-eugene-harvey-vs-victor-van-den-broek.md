@@ -239,7 +239,7 @@ Victorも《霧衣の夢幻/Mistform Dreamer》と裏返しでの《金属殻の
 
 **Game 2**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/a841.jpg"><br><i>Eugene Harvey</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/54/30/54303c325f04e7896ef9593c97fea7e0082fca04ce501fc543c43088d6c11fdd.jpg"><br><i>Eugene Harvey</i></td></tr></tbody></table>
 
 Eugeneのデッキの強さばかりが際立った一本目だったが、この試合でVictorはきっと溜飲を下げたに違いない。第2ターンには《詐欺の壁/Wall of Deceit》、第4ターンにも《霧衣の壁/Mistform Wall》。そして...第5ターンに《溶岩使いの技/Lavamancer's Skill》！
 

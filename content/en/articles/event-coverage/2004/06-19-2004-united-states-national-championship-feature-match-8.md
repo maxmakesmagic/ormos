@@ -44,7 +44,7 @@ archive_source:
   sha256: 89af95f02701819ae27f5577c303a0a5ecd641754a3491ef8c4132ef4f121aea
 render_recovery: []
 ---
-![Zvi Mowshowitz](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm11_1.jpg)
+![Zvi Mowshowitz](https://i.ormos.uk/48/64/486435d84cceecd7f3aec2289ca06c28dc4f9607a4d3da4dd0270e83e911917f.jpg)
 
 Goblins versus Big Red. Shvartsman versus Mowshowitz. Two old friends, Pro Tour teammates, playing two different strategies in an attempt to make the U.S. National team. Both players came into this round with two losses, so one more would put them precariously close to the edge of elimination. Shvartsman's success this weekend has surprised many observers, as he has been almost entirely focused on his business interests recently, reportedly at the expense of his play skills and deck testing.
 
@@ -84,7 +84,7 @@ Alex: "Avarax?"
  Zvi (sighing): "Yeah… Is he swinging?"  
  Alex: "He's swinging."
 
-![Alex Shvartsman](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm11_2.jpg)
+![Alex Shvartsman](https://i.ormos.uk/01/c8/01c8860bcf2daf0e83a18d374247d1e2bd7557ff7c7e4504f0a44044ec75d796.jpg)
 
 A cycled Gempalm Incinerator plus a Sparksmith zap got rid of one Avarax, but Alex had another in his hand of course that would find a friend on the next turn.
 

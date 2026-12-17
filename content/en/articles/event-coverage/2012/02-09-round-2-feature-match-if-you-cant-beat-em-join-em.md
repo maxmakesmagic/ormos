@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_1)
 
   
 [Christian Calcano  
@@ -66,7 +66,7 @@ Samuele Estratti
 Ben Stark  
 (Wolf Run Ramp)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_3)
 
   
 [Willy Edel  
@@ -81,7 +81,7 @@ Ben Stark and Samuele Estratti both won Pro Tours last season – with Stark fly
 
 There was a lot of talk this week about what new deck(s) ChannelFireball might come up with for this event, but in the end, Stark decided to pilot an update to the Red-Green Ramp deck that Jun’ya Iyanaga won Worlds with.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r2_estratti_vs_stark.jpg)
+![](https://i.ormos.uk/46/8a/468a6295ad1d6d9afa961f271982e752130392d25a367959658112d9d33b7a9a.jpg)
 
 *Two Pro Tour champions from 2011 clash in the feature match area.* 
 
@@ -95,7 +95,7 @@ Estratti was ready to punish Stark’s weak draw with a Delver of Secrets, a [Ma
 
 Another [Mana Leak](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) dealt with an [Inferno Titan](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan), and while Estratti had no counterspell for [Slagstorm](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slagstorm) the next turn, he had a [Vapor Snag](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) to reset his [Snap](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap)caster Mage, and a Geist of Saint Traft to finish off the job that his fliers had started.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r2_stark.jpg)
+![](https://i.ormos.uk/71/de/71dec51143dbcac3278b20879ac3e81c613164c0e8538dc1d2e9a24984f85fba.jpg)
 
 *Well then...next game?* 
 
@@ -113,7 +113,7 @@ But when Estratti missed his fourth land drop, that gave Stark the opening that 
 
 Another Midnight Haunting and a barrage of [Vapor Snag](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag)s and [Gut Shot](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot)s later, and Estratti had taken the match.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r2_estratti.jpg)
+![](https://i.ormos.uk/f6/2c/f62ced2b61f07da5fd590425af0443c35470af368289b2cc9bc0e4e8844dc55a.jpg)
 
 *The PT Philly champion presses on, despite stumbling on mana early.* 
 

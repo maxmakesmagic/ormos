@@ -195,7 +195,7 @@ The Bobcat is slower than the Lynx but it plays an interesting style of defense.
 
 The Pridemage brings a bonus when a single Cat attacks and is useful as a way to take out artifacts and enchantments, but that white mana cost just isn't going to work in the new deck. I'm replacing the Pridemage package with [Naturalize](https://web.archive.org/web/20140401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize). The new deck isn't looking to add a single power and toughness to one creature as a way to win, so I don't see that as a loss. While I'm disappointed to drop a Cat from the theme, [Naturalize](https://web.archive.org/web/20140401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) gets the job done, at the same two mana cost, but now at instant speed! 
 
-![Naturalize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Naturalize)
+![Naturalize](https://i.ormos.uk/75/fe/75fe769346e233b72857b52a2af805f0fbe07b38ae7c574cee107410e3a42ff0.jpg)
 
 **The Bigger Package** 
 

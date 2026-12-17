@@ -89,7 +89,7 @@ The team started immediately sorting the cards into colors, calling out key card
 
 Kibler was immediately drawn to the green cards he was sorting, especially the quad set of [Arbor Elf](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf)s and a pair of [Farseek](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) enabling a trio of [Duskdale Wurm](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskdale+Wurm)s alongside an assortment of [Elvish Visionary](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary), [Prey Upon](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon), and other large beaters. He quickly pared down the color to a core component, which conveniently stood at a bit more than twenty cards.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Kibler-Pennachio%20.jpg)
+![](https://i.ormos.uk/f6/3c/f63c6b51af649d430eaaaa085ca72193fdcc6d6d6cd6d336505505621b6d6569.jpg)
 
 *Brian Kibler and Joe Pennachio put their heads together while building team decks.* 
 
@@ -109,7 +109,7 @@ That was when the team turned to the five [Mind Sculpt](https://web.archive.org/
 
 Kibler noted that [Archaeomancer](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archaeomancer) paired well with black's removal, and that [Mutilate](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate) would help both catch up and stall long enough for [Mind Sculpt](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Sculpt) to do its work. A pair of [Divination](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination)s and a [Sign in Blood](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sign+in+Blood) provided enough cards to keep the flow going, and defensive creatures like [Giant Scorpion](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Scorpion) and a pair of [Chronomaton](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronomaton)s could buy time as well. But no one was really sold.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/mind%20sculpts.jpg)
+![](https://i.ormos.uk/cd/61/cd615209566446686489a22566734bb2a3927a1327c9e124b97f8ca471107e93.jpg)
 
 *We have a plan?* 
 
@@ -131,7 +131,7 @@ At this point, a few cards that could swap between decks were passed back and fo
 
 All the while, the table had decided [Mind Sculpt](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Sculpt) was the way to go, even convincing themselves with surrounding cards. "[Rise from the Grave](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) and [Mind Sculpt](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Sculpt). I think that's even a reasonable plan," Kibler said.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/LSV-Binek.jpg)
+![](https://i.ormos.uk/e7/c7/e7c794d96f3e6f3fff4298b7821a040f00fde61222508b12f7466dc07cf5d770.jpg)
 
 *Fourth man out and now team coach, Luis Scott-Vargas worked with Alex Binek to put together a blue-black control deck featuring a whopping five [Mind Sculpt](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Sculpt)s.* 
 

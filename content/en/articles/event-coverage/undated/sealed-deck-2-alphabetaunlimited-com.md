@@ -37,7 +37,7 @@ archive_source:
   sha256: 95dd47d43f46e5384fcf4d227691392364976b2f210848452fb545f3e34ce37c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a938.jpg)*Team AlphaBetaUnlimited.com*
+![](https://i.ormos.uk/9b/dd/9bdd37e67c66f2c755049bedf027f48f8a6e58cb88e3b13f121bf904835f4d9f.jpg)*Team AlphaBetaUnlimited.com*
 
 Pro Tour New York is the premiere team event of the year, and Alphabetaunlimited.com is definitely the top team in the world right now. Whether it's individual success on the Pro Tour, or Masters and Grand Prix wins, this team has had quite a showing in the past year and is looking to keep the momentum going with a good finish this weekend.
 

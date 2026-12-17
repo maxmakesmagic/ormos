@@ -67,7 +67,7 @@ render_recovery:
   - Gauntlet of Power
   occurrences: 22
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round13_Ibamoto_Perez.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masami Ibamoto and Bastien Perez reprise their match-up from Round 12.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/66/de/66de2785d0e44e682436553e0a31edfd2108c590134f6e0e57a77395d028b1da.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masami Ibamoto and Bastien Perez reprise their match-up from Round 12.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Coming into this round, Perez was leading the pack at 11-1, while Ibamoto was trailing by just one match at 10-2. These guys actually played each other last round for the end of the previous draft, and it was winning that match that put Perez into the lead. 
 
@@ -77,7 +77,7 @@ I didn't get to see their previous match, but this one was a barn-burner. Perez 
 
 Bastien was in danger of falling behind but used Sage of Epityr plus Empty the Warrens to flood the table with guys and set up the next four draws more favorably. This ended up mattering immensely, as Perez was able to draw his Lava Axes and land in the right order, allowing him to skip discard for the second one and set up a couple bounce spells to get his weenies in. After several bloody fights in the red zone, it was down to two Goblin tokens in play for Perez and just land on the Japanese player's side. A Mindstab killed off another Warrens Perez had been holding for another spell, but the two tokens kept strolling in, taking 2-life bites out of Ibamoto. But Perez didn't have a ton of life either, so the turns were quite tense as each player went to the top of his deck hoping for a backbreaker.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round13_Ibamoto.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ibamoto gasps at his draw…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/29/eb/29ebf3bab0a8a251a7980434cc689f2078faf85b8c5ed04d938cde81edf84e23.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ibamoto gasps at his draw…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Finally, Ibamoto's deck found a creature, dropping Thallid Germinator at 5 life, but Snapback sent it back, putting him at 3 life after the attack. The Germinator came back down, but a Greater Gargadon was hardcast! Somehow Ibamoto was still in it, using Dark Withering to take the massive monster down. Ibamoto was back in business, casting Sporesower Thallid and another beater as well, going up to a three creature advantage and swinging away trying to finish the game before Perez could find some way to get those final 3 points in.
 
@@ -87,7 +87,7 @@ Perez 1 - Ibamoto 0
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round13_Perez.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…but Perez just smiles.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/17/71/1771122c4c0f52771ec8d26c5d831c4f338f8f1c75274d440f0660199b115f12.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…but Perez just smiles.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 This one was even more exciting. Ibamoto started off with two suspended Search for Tomorrow, but Perez was able to suspend the Greater Gargadon for his own first turn. Creatures were flying in from both sides, often with flash, doing battle and perishing left and right. Perez was slowly pulling ahead thanks to a Gargoyle that kept getting in, but then Ibamoto dropped Gauntlet of Power, which drew quite a reaction from his opponent. Perez's eyes popped out in surprise, then he counted all the power of the three suddenly beefier green creatures coming across at him. He did his best, taking out a creature in the process, and then was able to keep his Gargoyle back on defense to prevent the green creatures from coming in.
 

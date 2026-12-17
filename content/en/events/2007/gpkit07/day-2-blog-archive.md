@@ -145,17 +145,17 @@ render_recovery:
 
 As is often the case at the top draft table, you’ll often find it overpopulated by names we’ve seen grace these pages in the past. In this case they were even all seated on one side of the table. From left to right, although because I’m in Japan I’m tempted to throw the photo on it’s side and go from bottom to top, Katsuhiro Mori, Kenji Tsumura, Akira Asahara and Kazuya Mitamura. Between them there are no less than 8 Pro Tour top 8’s and 28 Grand Prix top 8’s.
 
-![](http://www.wizards.com/sideboard/images/gpkit07/02_first_draft.jpg) 
+![](https://i.ormos.uk/9d/31/9d312188567f1c65fe495488d57b70f7f143766e45b35c4231475166e675cb7f.jpg) 
 
 Because I admit, I’m a bit of a Kenji fan, I decided to stand behind him during this draft. I dunno, there’s something about him. He loves the game, he plays fair and I’m pretty sure I could chuck him in my backpack and carry him around all day without breaking a sweat. Last year at Grand Prix-Kuala Lumpur, Kenji proved to the world that not only could he conquer in constructed, but he’d also become somewhat of a limited powerhouse too. Kenji’s results in the last month or two have seemed to be dropping a little, and eye-witnesses have even stated that the grueling Grand Prix schedule this year may have been too much for him. However, as he proved yesterday, a solid sealed deck pool and the home turf advantage seems to have invigorated Kenji who finished day one undefeated. 
 
-![](http://www.wizards.com/sideboard/images/gpkit07/02_kenji_draft01.jpg) 
+![](https://i.ormos.uk/16/b8/16b8497b55e897d1bac3b0e735f45dda8b23066d5ecf6ea0bde12bc730ed90a9.jpg) 
 
 First pick, first pack, most Pro players agree that they’d most like to find a Nameless Inversion waiting for them in the common slots. Thankfully for us, there wasn’t one in Kenji’s first pack so he actually had a decision to make between Warren Pilferers, Veteran of the Depths, Avian Changeling and Aethersnipe. While the common consensus is that Nameless Inversion is the best common in Lorwyn limited, it’s also agreed that Blue is the best color. Of the above cards, the Æthersnipe certainly seemed to be the most powerful, so he nabbed that and set up some white players downstream of him. The second pack gave him another Æthersnipe over another Avian Changeling, and the third pack a third Æthersnipe over another Pilferer. To Kenji’s right, Katsuhiro Mori had set himself up in Red with a first pick Sunrise Sovereign and stayed well out of Kenji’s way. The fourth pack gave Kenji his second color, moving into White for Sygg, River Guide, no doubt keenly aware that his draft was looking decidedly top-heavy right off the bat. To fill out pack one, he picked up a Kinsbaile Balloonist and a Neck Snap.
 
 The second pack gave Kenji a Purity. Ordinarily an easy decision, but his deck already had a trio of six drops, but it was basically far better than they alternative, a Judge of Currents, or branching into Red for either Tarfire or Lash Out, or Black for Final Revels. The second pack had a Changeling Hero which he wasted no time in grabbing, passing another Tarfire to Katsuhiro who was definitely reaping the rewards of his positioning and passing Kenji the Æthersnipes. From here Kenji place a priority on two- to three-drops, wanting to fill out the lower registers of his deck, picking a Kithkin Greatheart and then a Kinsbaile Skirmisher, the 2/2 over yet another Æthersnipe. By the end of the second pack, Kenji had picked up quite a few two mana men with two power, and with a couple of them being Kithkin Greathearts, would no doubt now be looking to pick up a Changeling or two. 
 
-![](http://www.wizards.com/sideboard/images/gpkit07/02_kenji_draft02.jpg) 
+![](https://i.ormos.uk/e3/df/e3dfcde28ae6561a4daa09c0c072398cb6df7568837c32471e031a692dd15c26.jpg) 
 
 The final pack had a Silvergill Douser and yes, another Æthersnipe, a Streambed Aquitects and a third Greatheart. He grabbed a Turtleshell Changeling fifth pick, to help power up the Greathearts and filled in the last few gaps in his curve with a Hillcomber Giant and an Inkfathom Divers, and a Wings of Velis Vel. Kenji seemed very pleased with his deck. He had a powerful top end, especially if he could play back-to-back Æthersnipes, and plenty of early attackers to menace someone with a slow start. Personally I would have prefered a second Wings of Velis Vel in the deck, as they would be a beating with his many Kithkin Greathearts. However, he had opted to pick up a few more two-drops over them in pack two and only ended up with the one in the third pack. 
 
@@ -167,7 +167,7 @@ Kenji Tsumura’s deck looks like a real heavy-hitter, just as long as it can hi
 
 Jun Young came out exactly as he would need to, leading with an Elvish Handservant, and doubling up immediately with a Woodland Changeling and adding a Goldmeadow Harrier to make things difficult. Kenji established a defense behind a Silvergill Douser, a Paperfin Rascal and a Hillcomber Giant, only to have his men dismembered in combat by a Fistful of Force and Briarhorn. A Kithkin Greatheart showed up and a Runed Stalactite transformed the Douser into a Giant to give Kenji a 3/2 first striker. Yet another Fistful of Force put pay to that, and Kenji was very quickly on the back foot. One of his many Æthersnipes stalled the attack briefly, but the Harrier kept the large body out of the picture and Jun Young was soon attacking for the win.
 
-![](http://www.wizards.com/sideboard/images/gpkit07/02_tsumura_park.jpg) 
+![](https://i.ormos.uk/c4/27/c42709a90dfd933fe6e24fea84946b67e1c1d7e8851f7a861f27571f9c62fc53.jpg) 
 
 Kenji had the faster start in game two, deploying a Deeptread Merrow and a Kithkin Greatheart on the attack. Jun Young finally had a play on turn four when he planted a Galepowder Mage squarely in front of Kenji’s attackers, only to lose it to a Neck Snap on the following turn. Kenji bounced a land with an Æthersnipe and sent in his two 2/1’s and the 4/4 to face a freshly played Goldmeadow Harrier. Jun Young dropped a Briarhorn into play with his remaining mana, and the pair of them took down the Greatheart and the Merrow. The next turn he won the clash on a Nath’s Elite, and Kenji replied with another Greatheart and a Streambed Aquitects. The Elite took them both down with a Fistful of Force while the Harrier again kept the Æthersnipe occupied. One devastating combat trick after another had put Kenji too far behind. The aftermath of each engagement were still coming for him, the Nath’s Elite large enough to eat most things Kenji could put in front of it and the Briarhorn shortening his life span dramatically. It wasn’t long before Kenji was checking the next card and scooping up his permanents with a smile.
 
@@ -184,7 +184,7 @@ Lunch seemed like such a good idea at the time, but it meant we came back slight
 
 Thankfully, I was able to "Ask the Pro" Raphael Levy who happened to be standing nearby just what Olivier Ruel's early picks were. The first pick offered a Sygg River Guide or a Tar Pitcher, and as Olivier had told me in Brisbane a month ago, his preference for Goblins gave him only one choice. Raphael also pointed out that Sygg slams you directly into Merfolk, and he agreed that Olivier would be unlikely to want to commit to that on his first pick. Second pick was a Dreamspoiler Witches over a Pestermite and a Fallowsage, and third a Mudbutton Torchrunner over another Pestermite. Olivier has also suggested that like many other pro players, he's quite partial to Faeries as well, but clearly the Pestermites weren't going to tempt him away from the first pick Tar Pitcher.
 
-![](http://www.wizards.com/sideboard/images/gpkit07/02_second_draft.jpg) The rest of pack one was relatively unexciting, but pack two offered up quite the conundrum. Sunrise Sovereign, Tarfire and Lash Out. Lash Out is an excellent burn spell, but once you're in Goblins Raphael explained, there's very little better than Tarfire. The Giant is definitely good if you're in that tribe, but this point Olivier was not. Raph was horrified as Oli placed the Giant on top of his pile. Second pick was a Warren Pilferers over a Weed Strangle, which I might have questioned at the Lorwyn Prerelease, but certainly wouldn't now. A third pick Blind-Spot Giant over a Boggart Birth Rite suggested Oli was interested in following his Sovereign for a while, but the fourth pick cut right to the chase; a second Sunrise Sovereign or a second Tar Pitcher? 
+![](https://i.ormos.uk/0e/e4/0ee4f749b0f016dd4947f6540db62a958e3b87b3e143dedd177183094e568958.jpg) The rest of pack one was relatively unexciting, but pack two offered up quite the conundrum. Sunrise Sovereign, Tarfire and Lash Out. Lash Out is an excellent burn spell, but once you're in Goblins Raphael explained, there's very little better than Tarfire. The Giant is definitely good if you're in that tribe, but this point Olivier was not. Raph was horrified as Oli placed the Giant on top of his pile. Second pick was a Warren Pilferers over a Weed Strangle, which I might have questioned at the Lorwyn Prerelease, but certainly wouldn't now. A third pick Blind-Spot Giant over a Boggart Birth Rite suggested Oli was interested in following his Sovereign for a while, but the fourth pick cut right to the chase; a second Sunrise Sovereign or a second Tar Pitcher? 
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpkit07/02_ruel_draft.jpg">&#10;      </div>&#10;      <div>&#10;        <i>What would Ruel do?</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -294,7 +294,7 @@ Kenji Tsumura picked up an interesting deck as well, ending up building a Treefo
   
  
 
-![](http://www.wizards.com/sideboard/images/gpkit07/tsumura_draft02.jpg) 
+![](https://i.ormos.uk/d2/c0/d2c03726bdc04a69128ccd550810d0d1f56b316ca28b2a41c5c14ca69be48ab0.jpg) 
 
   
   
@@ -308,7 +308,7 @@ Imagawa lead with a Kithkin Harbinger for a Meadowgrain Knight but spent his fou
 
 Another Plover Knights came down, but Oli just played his second Tar Pitcher and threw a pair of expendable Goblins at it. A Changeling Berserker joined Olivier's team and began making short work of Imagawa. A Moonglove Extract took out a Tar Pitcher, but when it was immediately returned by a Warren Pilferers, Imagawa decided he liked his chances better in games two and three.
 
-![](http://www.wizards.com/sideboard/images/gpkit07/02_imagawa_ruel.jpg) 
+![](https://i.ormos.uk/07/27/0727155ce58aee4f0e00c377b719eeeaf15e4ed2bbcb6dbecdeffe493098f123.jpg) 
 
 However, things look even worse for Imagawa in Game 2, who stalled on a pair of plains. Olivier again had his Berserker, but this time Imagawa held it back with a Goldmeadow Harrier. That is until a Tar Pitcher showed up and threw a cousin at it. By now Imagawa had found another Plains, but it wasn't doing him any good as Olivier flooded the table with the Boggart extended family. Oli could only shake his head and apologize as he drew and played his Warren Pilferers, knocking Imagawa out of top 8 contention.
 

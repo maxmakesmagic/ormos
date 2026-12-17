@@ -114,7 +114,7 @@ render_recovery: []
 
 **[Nath's Buffoon](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath%27s+Buffoon)** – *Lorwyn* common. The creature depicted in [Nath's Buffoon](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath%27s+Buffoon) is a boggart goblin that's been enslaved by [Nath of the Gilt-Leaf](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath+of+the+Gilt-Leaf) to be a court fool. You can see Nath's shadow in the background of the buffoon's art!
 
-![Liar's Pendulum](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liar%27s+Pendulum)
+![Liar's Pendulum](https://i.ormos.uk/2f/0a/2f0ad4d0b91f4b042816669a9b5e01b80f9e5b2b28e1091db7a8d04833ed6e57.jpg)
 
 **[Liar's Pendulum](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liar%27s+Pendulum)** – *Mirrodin* rare. [Liar's Pendulum](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liar%27s+Pendulum) started life as as a riff on [Cursed Scroll](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll), but the design team changed its effect to card-drawing for flavor reasons.
 
@@ -122,7 +122,7 @@ render_recovery: []
 
 **[Jester's Sombrero](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jester%27s+Sombrero)** – *Unglued* rare. Each card in Unglued has a bonus word on its rules text line, which can be combined to form a bonus joke. But did you know that the words sometimes tie in to the card on which they appear? Consider Jester's Sombrero, which has flavor text spoken by a small Mexican dog. And the bonus word? "Chihuahuas". Fascinating!
 
-![Trickery Charm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trickery+Charm)
+![Trickery Charm](https://i.ormos.uk/f0/2c/f02c0f790a6bc4ca54085ab3d28751d7f42e25110876750b28a8867a5a5f0fbc.jpg)
 
 **[Trickery Charm](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickery+Charm)** – *Onslaught* common. Things have changed since the days of *Onslaught*. For example, the entire direction David Martin was given for [Trickery Charm](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickery+Charm) was "Blue mist in a glass charm shaped like a shell." The original sketch was a little more clown-centric than the creative team liked. You can [see it here](https://web.archive.org/web/20120402000000/https://magic.wizards.com/en/articles/archive/sketches-trickery-charm-2003-07-24).
 

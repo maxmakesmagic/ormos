@@ -135,7 +135,7 @@ render_recovery:
   - Zombie Cannibal
   occurrences: 100
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a871.jpg)
+![](https://i.ormos.uk/a4/e3/a4e3b779ddd9d3090eb8a7423a72c31749fb5881b180d2c3f41b9bb69800e4d5.jpg)
 
 "It's do or die time," Mark Rosewater commented, walking past.
 
@@ -149,7 +149,7 @@ A Morbid Hunger took care of one of them and Malherbaud dropped a Patriarch's De
 
 This left Kibler with a 5/1 Arsonist. Reckless Charge, flashback Reckless Charge brought the game to an abrupt end in savage fashion.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a876.jpg)Kibbler 1-0 Malherbaud
+![](https://i.ormos.uk/69/b8/69b8993ae31419c6d6f5e13484e1e7655bd60b570f647354ade9013fcc72a3ca.jpg)Kibbler 1-0 Malherbaud
 
 Malherbaud had a much better start in game 2 with consecutive Mongrels on turns 2 and 3. Kibler summoned a Werebear and then thinned some of the land out of his deck with a Rites of Spring for four.
 
@@ -161,7 +161,7 @@ Kibler swung with the Werebear and Pardic Firecat.
 
 "Take 3," Malherbaud said.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a874.jpg)"No blockers?" Kibler said.
+![](https://i.ormos.uk/97/3e/973e6f7e6c13574f97922fa687da6dc055d7d81bbd53bd94ae79b0256de591c8.jpg)"No blockers?" Kibler said.
 
 He pitched his hand to Rites of Initiation, simultaneously gaining threshold for the Werebear, and putting a ridiculous amount of damage on the stack.
 

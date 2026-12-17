@@ -100,7 +100,7 @@ As she has been for his entire life, Elizabeth is there for Brandon. She doesn't
 
 And they've made plenty happen. In addition to his Worlds appearance in 2011—where he didn't place highly but did beat Jon Finkel, considered by many to be the greatest player to ever play the game—Brandon has recorded cash finishes in several premier tournaments, and came within a game of advancing to the Top 8 of Grand Prix Chicago in 2009.
 
-**![](http://archive.wizards.com/mtg/images/daily/events/gpchi09/FM14_Burton.jpg)**  
+**![](https://i.ormos.uk/4e/5d/4e5d151ef75ab43b33f1b5472d32bf2010dac307db344a7f591656add1e6f68e.jpg)**  
 *When Brandon began to play paper* Magic *in 2009, he needed someone to help him physically play the cards. Elizabeth has been there for him ever since.*
 
 Not that it's always been easy. While the Burtons glow that almost all players and judges have been extremely supportive and accommodating, challenges do arise—Brandon has received game losses in the past when Elizabeth accidentally drew an extra card—and the pair must learn how to work through them.

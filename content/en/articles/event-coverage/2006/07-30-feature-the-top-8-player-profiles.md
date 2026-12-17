@@ -44,7 +44,7 @@ archive_source:
   sha256: 4689809863be3b2b1e5adeafef247aaa0c26042fc337b034f75666dda1c4b554
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/wright.jpg)
+![](https://i.ormos.uk/ae/fc/aefc8e5c443537b3ac5a65da4f117496442d43b3317a4541eaf26b0d9f0d32a7.jpg)
 
 *Stuart Wright*
 
@@ -78,7 +78,7 @@ I'd be happy with any two of Blue, Black and Red, and ended up with a blue/black
 
 Birmingham, probably. Maybe somewhere a little further north, but somewhere fairly central.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/t8stevenson.jpg)
+![](https://i.ormos.uk/30/42/3042bee3514e1cb83318c293cdea4988a30f2486073fd5729108e9d29d5daef8.jpg)
 
 *Craig Stevenson*
 
@@ -112,7 +112,7 @@ Either the top-heavy Green deck or UB Snow. In the end I first-picked [Ronom Hul
 
 Leeds! Or else somewhere as central as possible.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/t8norris.jpg)
+![](https://i.ormos.uk/87/20/87208392b1fde9898b35a0b0a860fbf83931c929346437240c8308d2e0864c47.jpg)
 
 *Pete Norris*
 
@@ -146,7 +146,7 @@ I was open to going for a risky strategy as I thought I needed to 3-0, so I was 
 
 Birmingham. It's central, easy to get to and has an airport.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/t8yendall.jpg)
+![](https://i.ormos.uk/e2/be/e2bece5d65b83fb6bae189e2fef7a5bbde4ae4a4b50a891ee69c621f220e4bbf.jpg)
 
 *David Yendall*
 
@@ -180,7 +180,7 @@ I went for an aggressive GW plan, with a low mana curve and splashing red for bu
 
 London
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/t8riboulet.jpg)
+![](https://i.ormos.uk/c8/ff/c8ffdfa49e8de465e1ebe5c93203c042b759e612ac48ca65f6f963a924d76837.jpg)
 
 *Ian Riboulet*
 
@@ -212,7 +212,7 @@ Force the UR Snow deck, easier than it sounds as red is so deep.
 
 London or Cardiff
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/t8gower.jpg)
+![](https://i.ormos.uk/70/6f/706f36d2b98af0600837389d0defd388bfcce4007c8c96b7a46361d022aeca32.jpg)
 
 *Paul Gower*
 
@@ -244,7 +244,7 @@ I was happy to adjust to the packs, I didn't want to force any particular strate
 
 England would be nice.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/t8stephenson.jpg)
+![](https://i.ormos.uk/69/d6/69d67fb4a9acf62c4444c4dafb5b79d5840782903ac5ed62d20aa1d0f4c801d2.jpg)
 
 *Calum Stephenson*
 
@@ -278,7 +278,7 @@ Draft red/green, don't suck too much.
 
 Birmingham.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/t8clayton.jpg)
+![](https://i.ormos.uk/ca/f9/caf934b5116927962a11f7736308d58c6f5f37eaee22e5d3d1bd487498fb3b9c.jpg)
 
 *Andrew Clayton*
 

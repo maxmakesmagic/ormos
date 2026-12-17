@@ -48,7 +48,7 @@ Dos grandes jugadores españoles, disputándose una plaza para la final del camp
 
 La cosa empieza fresca, haciendo Omar un mulligan y baraja pensando en una mano golosa, que le sale al empezar de discipulo, ravager y ornitoptero, mas aun cuando Aniol al segundo turno no ha bajado mas que un discípulo .
 
-![Arcbound Ravager](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)
+![Arcbound Ravager](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)
 
 El segundo ravager que baja Sagol después de mulligan le da que pensar a Aniol en el potencial de draw de Omar, que sacrifica una tierra negra para darle un contador a uno de los ravagers, quedándose con una tierra negra y una city of brass.
 

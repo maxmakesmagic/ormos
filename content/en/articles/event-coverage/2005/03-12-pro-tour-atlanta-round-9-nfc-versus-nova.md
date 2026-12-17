@@ -46,7 +46,7 @@ render_recovery: []
 ---
 How many players can a color support? In one of the craziest turns of events, the draft between Gabriel Nassif, Gab Tsang and David Rood vs. Osyp Lebedowicz, Gerard Fabiano, and John Fiorillo, the two teams had **five** red drafters out a possible six. Only Fabiano didn't play red, instead opting for a blue-white build.
 
-![Matsu-Tribe Sniper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Matsu-Tribe+Sniper)
+![Matsu-Tribe Sniper](https://i.ormos.uk/b0/e5/b0e5f8c7a1bffef602f34345da0929b651b2a2f2c1004dd8cd8159fcb9797888.jpg)
 
 While Nassif was feeling confident with his two [Matsu-Tribe Sniper](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Sniper)s, Lebedowicz didn't like having even two red drafters on his team. He said that the draft was so unusual because of the shear quantity of red cards that it threw his team off their gameplan.
 
@@ -62,7 +62,7 @@ Fabiano finally said, "Yeah I would. Do you think we should have taken those Sni
 
 Fabiano used Eye of Nowhere to bounce the first land of Nassif's, forcing him to discard. Then he played out a [Waxmane Baku](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku). Nassif fought the land bounce with a [Sakura-Tribe Elder](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder). Fabiano attacked into the snake and played a [Split-Tail Miko](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Split-Tail+Miko).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm9_nassif_fabiano.jpg)*Who wins in this fight? Certainly not posture.*
+![](https://i.ormos.uk/7b/f6/7bf6c87098974cd9143afd666ea95094d0d0745389b8539ddebe74dd4079f56f.jpg)*Who wins in this fight? Certainly not posture.*
 
 When Fabiano's [Waxmane Baku](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku) gained a counter, Fabiano asked Nassif for one. Nassif pulled out a $50 bill and placed it on the Baku. "No counters and you get 50 bucks," joked Nassif.
 
@@ -90,7 +90,7 @@ Nassif revealed [Blind with Anger](https://web.archive.org/web/20050312000000/ht
 
 Fabiano kept himself alive with a [Shining Shoal](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shining+Shoal) for 4. The life totals were tied at four but Nassif kept the pressure up with a [Rootrunner](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootrunner).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm9_fabiano.jpg)*Fabiano could only dodge Nassif for so long.*
+![](https://i.ormos.uk/94/f0/94f00c131d79928fbd4c09a2f08a255eeefd0a77ce13c691c75a975205076c14.jpg)*Fabiano could only dodge Nassif for so long.*
 
 If Fabiano could draw a big Spirit he will have potentially stolen the game. He drew Mystic Restraint to tap down the [Rootrunner](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootrunner) but it wasn't enough.
 
@@ -110,7 +110,7 @@ When Nassif finally did get to two lands, he played out a [Matsu-Tribe Sniper](h
 
 Finally he started in with a few spells. He put the Sniper into [Mystic Restraints](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Restraints) and [Thoughtbind](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbind) on a [Burr Grafter](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burr+Grafter). Nassif was bringing out the beef with a [Scaled Hulk](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Hulk).
 
-![Waxmane Baku](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Waxmane+Baku)
+![Waxmane Baku](https://i.ormos.uk/b3/e7/b3e796ef27c838dfaa4421b9bfdef2469f92e9469037adb29f43bb16ca25248a.jpg)
 
 Fabiano answered with a [Moonlit Strider](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonlit+Strider) and a [Waxmane Baku](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku). The [Scaled Hulk](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Hulk) came across for 4. With seven mana available all Nassif could manage was an [Orochi Ranger](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Ranger).
 

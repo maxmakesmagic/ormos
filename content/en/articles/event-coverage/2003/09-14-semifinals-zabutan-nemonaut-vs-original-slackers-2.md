@@ -59,7 +59,7 @@ Osterberg's opponent this round, Eugene Harvey, is widely respected as a Limited
 
 "English only, please," Gary Wise told his Swedish-speaking opponents before the playing started. Interestingly enough, those were the exact same words spoken to Gary by the English deportation agency some months ago.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a792.jpg)
+![](https://i.ormos.uk/a8/45/a8451e3beebc9134d91edb226fa14ea28c9ad94ade25e3d35bdae69d8943ab71.jpg)
 
 Eugene played first, and Rickard took a mulligan. Eugene dropped Farseer and morph, while Rickard had a morph. Eugene played [Stoic Champion](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Champion), and Rickard followed with another morph. The next turn Eugene all-out attacked; morphs blocked the morph and Champ. After damage was on the stack, Eugene flipped the Liberator to save itself, and his opponent showed a [Zombie Cutthroat](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Cutthroat). The Swede was dangerously low on life facing a 3/3 and a 2/3 flier, but managed to dispose of the former with a [Crested Craghorn](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crested+Craghorn). Scales beefed up the Liberator and enabled it to do double-duty on offense and defense. Rickard dropped a [Dive Bomber](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber) but was still in serious trouble.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: c79bd212f4d63626bb03403f328257910472e3b84d3cd69151ecec7e8c5cf368
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/157.jpg)*Mike Pustilnik Drafts*
+![](https://i.ormos.uk/5e/9a/5e9aa083346784958a7e6ce616bbfcb6782f233251d8df255d2e4396b1efd294.jpg)*Mike Pustilnik Drafts*
 
 Thanks to his win at PT LA (the last draft Pro Tour) and his good Grand Prix season, Mike Pustilnik is currently leading the Player of the Year race. He went 8-0 on day 1 and found himself drafting at table 1 Sunday morning with Billy "Baby Huey" Jensen (two Limited Grand Prix wins and a Limited PT Top 8) feeding him and Matt Vienneau (Limited GP win, Limited PT Top 8) on his left. It's been a good year for "Doctor P" and he's hoping it's not over yet.
 
@@ -54,7 +54,7 @@ Pustilnik's fourth pack gave him one of his beloved Ravenous Rats and then in th
 
 The second Invasion pack started reasonably well. He still didn't open any bombs, but you can do a lot worse for Blue/White than Exclude, Power Armor, Faerie Squadron, and Shackles. Things dried up quickly after that though. He D-drafted an Aggressive Urge so he wouldn't have to play around it and then took Dream Thrush over Tidal Visionary. Hanna, Disrupt, Opt, and Wings of Hope were all he got from the rest of the second round of packs.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/158.jpg)*Draft 1: William Jensen, Mike Pustilnik, and Matt Vienneau*
+![](https://i.ormos.uk/8a/08/8a08904f615f8851c81043f08c6cd4e9c2d9ccbb152c5ac41ec08033b13fe635.jpg)*Draft 1: William Jensen, Mike Pustilnik, and Matt Vienneau*
 
 Pustilnik's first pick from Planeshift was Hobble (over Confound, Cavern Harpy, and Slay). His next pack also had Hobble, Confound, and Cavern Harpy. Pustilnik seemed to me to have the perfect Hobble deck - his Ardent Soldiers, Hobbles, and Shackles could stalemate the ground while fliers eventually won him the game in the air. However, Pustilnik was worried that he wasn't going to wind up with enough attackers and he still thought there was a decent chance he'd play black, so he took the Cavern Harpy. With just an Undermine and a Rat in his pile, I didn't think he was going black and in fact, the deck he finally wound up registering had no black in it. His next picks indicated that he may have panicked a bit as they gave him plenty of attackers: Sawtooth Loon (over Silver Drake), Aurora Griffin (over Confound), Silver Drake (over Hobble), Samite Pilgrim (over Aurora Griffin), and Disciple of Kangee. A late Stormscape Familiar rounded out a pretty good Planeshift pack for him.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 8d0c40368517a8ef0772936f7e3f96cdfb4a8c30d96703e3029a486dff05fed5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/983.jpg)*Brian Davis vs. William Jensen*
+![](https://i.ormos.uk/c0/43/c043a291d28e13bbd84062dc51e5eeafe5e9a4aec1712dfa599ed421cc190dd8.jpg)*Brian Davis vs. William Jensen*
 
 These two players are playing the exact same deck in the tournament: Dark Domain. Originally developed by Brian Kibler, the Dark Domain deck relies much more heavily on swamps, and brings in black powerhouses like Pernicious Deed. While the two players are both of extremely high caliber, Jensen is sporting a bit of tech in his sideboard: a pair of Benalish Emissary to tear away the precious land in this matchup.
 
@@ -56,7 +56,7 @@ Things certainly appeared difficult for Jensen, who managed to get off a Fact or
 
 Reaching the thirty-minute mark, and not yet done with the first game, things started getting more difficult for Davis. While he had drawn a significant number of cards, his lone Plains and Restock were both in the graveyard, and a number of powerful spells in his deck would be unplayable without the help of Chromatic Spheres. Wisely, Jensen began to counter them, keeping Davis off of his white mana.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/984.jpg)*Brian Davis vs. William Jensen*
+![](https://i.ormos.uk/fc/89/fc898b6670012fee71f4b46919b9a2a944fe06776b475ae13aeeac558e36aea1.jpg)*Brian Davis vs. William Jensen*
 
 With only a few spells left in his library after all of the card-drawing, Davis conceded to try to salvage game 2. Both players bring in the similar set of cards, including Lobotomy and Gainsay, but Jensen also had the Emissary to help out the matchup even more.
 

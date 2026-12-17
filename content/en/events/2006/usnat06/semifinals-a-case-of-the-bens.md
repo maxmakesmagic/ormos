@@ -77,7 +77,7 @@ Up-and-comer Ben Lundquist used his 'Tron to defeat Alex Sittner in the quarterf
 
 With 15 Pro Tour points and counting, Lundquist has staked his claim as a contender for the Rookie of the Year title. But in order to represent Team USA, he'll have to get through Ben Zoz, who's been there, done that, and would like nothing more than be there, do that once again.
 
-![](https://www.wizards.com/sideboard/images/usnat06/SF_Zoz.jpg)
+![](https://i.ormos.uk/fb/6c/fb6cd24e9fa3485cb22ec267e347bc593e1754b4bbb422329d562e9f05377407.jpg)
 
 ### Game 1
 
@@ -102,7 +102,7 @@ Research resolved for Lundquist - Demonfire and Annex hit the 'yard. The missing
 
 His turn yielded nothing new, and both players appeared wary of opposing countermagic. Zoz dropped his fourth Signet, and after a quick draw-go from Lundquist, he was again contemplating action. He took his time, did nothing, and sent it over.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/SF_FanClub.jpg"></div><div><i>The Official Ben Zoz Fan Club cheers on their - okay, his - hero.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/d9/0f/d90fe9d4836e65bde4c390fc9a6f8d304490cecd582544db55d0b3e58f297549.jpg"></div><div><i>The Official Ben Zoz Fan Club cheers on their - okay, his - hero.</i></div></td></tr></tbody></table>
 
 Lundquist's Meloku met Remand, and Zoz waited and waited and finally had to giggle when Lundquist returned it to his hand without a fight. With only five lands in play, Lundquist had to choose his battles, and the victory in this case would apparently have been textbook pyrrhic. 
 
@@ -129,7 +129,7 @@ Zoz hardcast Angel of Despair and took out its sista, but Lundquist dropped anot
 
 Lundquist passed it back, and the game slowed to a crawl, even in comparison to the pace so far. Zoz sent the angel into the Red Zone, and the last token took one for the team. Kokusho joined the fray, traded with Keiga, and gave Lundquist the Angel - but dropped him to 2 in the process.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/SF_Lundquist_Zoz.jpg"></div><div><i>Battle of the Bens</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/fa/f0/faf0059d0cb500f9673a7d0e829db18bdf73d952c4be18dd2e9d7f7890d2811e.jpg"></div><div><i>Battle of the Bens</i></div></td></tr></tbody></table>
 
 Zoz, at 9, added Court Hussar and got a comment from the judge to get a move on. An attack put Lundquist to one, and again the judge had to step in when Zoz spent a little too much time in his opponent's graveyard. 
 
@@ -149,7 +149,7 @@ Keiga, Repeal, Compulsive Research, Annex and Hinder.
 
 Now, with Lundquist empty handed, Zoz searched at will for answers with Compulsive Research and a second Hussar. Yosei was the ticket, though Lundquist had peeled the Remand. Zoz tapped out and Remanded his own Yosei to prevent Lundquist from digging deep.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/SF_Lundquist.jpg"></div><div><i>Ben Lundquist reaches for his opponent's graveyard.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/29/7e/297ecd308fa487b27a61adf57f482733c94c8c1fe6ad71902b0866ce645142d7.jpg"></div><div><i>Ben Lundquist reaches for his opponent's graveyard.</i></div></td></tr></tbody></table>
 
 Lundquist untapped, and a smile nearly crept from his stoic lips as he dropped a freshly-peeled Demonfire onto the table, proving once again that Lurking Informant is the new technology. Pretty much.
 

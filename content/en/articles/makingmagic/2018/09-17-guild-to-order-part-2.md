@@ -176,11 +176,11 @@ Guildgates were created in *Return to Ravnica* block as a means to make common d
 
 **Hybrid Mana and Split Cards**
 
-*   [![Privileged Position](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Privileged+Position)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Privileged+Position)
+*   [![Privileged Position](https://i.ormos.uk/f2/52/f252b2883f26229c92cfc79fe209fefe81595eb8ecf01c3c8e46377d8468465e.jpg)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Privileged+Position)
 *   [![97197](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=97197)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=97197)
 *   [![366385](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=366385)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366385)
 *   [![290529](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=290529)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=290529)
-*   [![[Odds] [//] [Ends]](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Odds+%2F%2F+Ends)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5BOdds%5D+%5B%2F%2F%5D+%5BEnds%5D)
+*   [![[Odds] [//] [Ends]](https://i.ormos.uk/bd/68/bd6870649010eecc00f4f15ef9cbcce6cd7dd80167619ce5e6e413795830caea.jpg)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5BOdds%5D+%5B%2F%2F%5D+%5BEnds%5D)
 *   [![[Alive] [//] [Well]](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alive+%2F%2F+Well)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5BAlive%5D+%5B%2F%2F%5D+%5BWell%5D)
 
 ![Whisper Agent](https://media.wizards.com/2018/grn/en_xNSBDqrc5Z.png)
@@ -211,7 +211,7 @@ We always knew we were going to have Guildmages. The big question was how did we
 
 *   [![89061](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=89061)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=89061)
 *   [![Savra, Queen of the Golgari](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savra%2C+Queen+of+the+Golgari)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savra%2C+Queen+of+the+Golgari)
-*   [![Tolsimir Wolfblood](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tolsimir+Wolfblood)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood)
+*   [![Tolsimir Wolfblood](https://i.ormos.uk/82/8b/828b49fc2799d45565c97dc72df63cb7a50be7fc95aeacd9eebea45a52b83a07.jpg)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood)
 *   [![96952](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=96952)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=96952)
 *   [![89092](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=89092)](https://web.archive.org/web/20180917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=89092)
 

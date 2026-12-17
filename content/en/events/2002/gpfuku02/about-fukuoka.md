@@ -53,7 +53,7 @@ archive_source:
   sha256: 64fe88232dc1e80707e63f2c3fc2ab2a1bcf73c7da42965dcdca30a6d8aa73f4
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpfuku02/400001fukuoka.jpg)
+![](https://i.ormos.uk/1d/98/1d984edc740929d1787b3d266905dd082c6e1c209e44a0d2622f507a0005952d.jpg)
 
 Fukuoka is situated in the northern extremity of Kyushu, Fukuoka facing Suho-nada (the Sea of Suho) to the northeast, Genkai-nada (the Sea of Genkai) to the northwest and Ariake-kai (the Sea of Ariake) to the Southwest. As the prefecture neighbors the Korean peninsula to the continent of China with a strait in between, it was the first place to touch the continental culture in Japan. Ever since the Government-General of Kyushu was set up in the place known as Dazaifu in the 7th century, Fukuoka has grown as the hub of the Kyushu district.
 
@@ -63,7 +63,7 @@ Fukuoka City has taken advantage of the beauty of nature and the lessons of hist
 
 As the prefecture neighbors the Korean peninsula to the continent of China with a strait in between, Fukuoka was the first place to touch the continental culture in Japan. Ever since the Government-General of Kyushu was set up in the place known as Dazaifu in the 7th century, Fukuoka has grown as the hub of the Kyushu district. 
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/400003fukuoka.jpg)
+![](https://i.ormos.uk/dd/12/dd12931bec28cdd71ab153ca982b767dd6134d1c8b41a57a73d29a27b1095f15.jpg)
 
 At Dazaifu, the ancient capital of the Kyushu district that lasted for 500 years, is the Dazaifu Tenmangu, where about 200 kinds of red and white Japanese apricot trees amounting to 6000, about 40 kinds of irides as many as 30,000 pieces in total and other flowers of each season can be enjoyed. Being a shrine sacred to the god of learning, the Tenmangu is visited by many people, students seeking luck in their entrance examinations mostly, all the year round. Also, the prefecture has the Senbutsu Shonyudo, a limestone cavern with beautiful stalagmite and stone pillars known for the discovery of fossil remains of Naumann elements, and other places of natural beauty. In addition, there are theme parks worth visiting, such as the Space World showing what is envisioned as near-futuristic cities in space and on earth.
 

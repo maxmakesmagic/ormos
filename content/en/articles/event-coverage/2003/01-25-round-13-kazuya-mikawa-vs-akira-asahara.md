@@ -77,7 +77,7 @@ Mikawa 1 – Asahara 1
 
 ### Game 3
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphir03/a941.jpg)
+![](https://i.ormos.uk/42/c7/42c726500d0160253ae4bab2e684a9d8442dc6efeaa534aa9da1a565a79a8806.jpg)
 
 Mikawa started with [Careful Study](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study), pitching [Circular Logic](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) and land, then added [Merfolk Looter](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) to the table. Asahara's line of play was a little bit better. [Island](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), [Voltaic Key](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key), then [City of Traitors](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors), [Grim Monolith](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith), [Thran Dynamo](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thran+Dynamo), setting up a third turn of [Masticore](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore) and [Tangle Wire](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire).
 

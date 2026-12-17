@@ -84,7 +84,7 @@ M***agic** 2012* has been on sale for long enough that you should be able to rec
 
 [Zombie Infestation](https://web.archive.org/web/20110802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Infestation) | Art by [Thomas M. Baxa](https://web.archive.org/web/20110802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Thomas+M.+Baxa%22%5D)
 
-![Zombie Infestation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zombie+Infestation)
+![Zombie Infestation](https://i.ormos.uk/3b/d7/3bd7604569e47eb48fb87171cfa52b8662bf2f0b3d87b63082817676c20766cd.jpg)
 
 ![Aegis Angel](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/766_aegisangel.jpg)
 

@@ -76,7 +76,7 @@ render_recovery:
   - Blinkmoth Nexus
   occurrences: 34
 ---
-![](http://www.wizards.com/sideboard/images/gpzur04/qf2_1.jpg) In what turned out to be a very surprising top 8, the one Pro Tour veteran, Frank Karsten is playing against the Swiss Leonard Barbou.
+![](https://i.ormos.uk/7d/62/7d623dbed9d1af2d9b672e4be0ffa06d884a6b7490b745e5b358478bbec33d7c.jpg) In what turned out to be a very surprising top 8, the one Pro Tour veteran, Frank Karsten is playing against the Swiss Leonard Barbou.
 
 Frank seems to have finally found the last bit of oomph he needed to put up top finishes and making a name for himself. The last couple of years he's made a couple of top 16's at Pro Tours and a Grand Prix top 8 here and there but this year he's finally been able to take his game to the next level with this being his third GP top 8 and a tenth place finish at San Diego. Leonard, on the other hand, hasn't enjoyed quite the success Frank has. This is his first opportunity to put himself on the Pro Tour map.
 
@@ -106,7 +106,7 @@ Frank didn't have much gas either as he passed his third turn back after Thought
 
 Another one of Leonard's turns passed without any excitement as the Rigger dealt the first damage of the game and was joined by a Frogmite. Frank finally found the right time to show what he was holding in his 6 card hand as on the next turn he dropped Chromatic Sphere, Arcbound Worker, a Blinkmoth Nexus and three Enforcers.
 
-![](http://www.wizards.com/sideboard/images/gpzur04/qf2_2.jpg)
+![](https://i.ormos.uk/a3/be/a3be2a6e451e32b355d390a8e0b4a79d0f289979d4c903ce919dc90136586574.jpg)
 
 All Leonard could do was drop a Somber Hoverguard and when Frank attacked the next turn he let the three Enforcers through. He realised his mistake right away but couldn't find a block where he wouldn't just lose all his creatures so he just let Frank attach the Plating to one of his Enforcers and took a lot over 20.
 

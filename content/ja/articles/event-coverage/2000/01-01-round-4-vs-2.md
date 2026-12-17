@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/965.jpg)
+![](https://i.ormos.uk/b9/30/b930018b6ed61205f88609d13844bb780406ff74d45bd3c06aeecda75dfb47e5.jpg)
 
 バイ明けの 4 回戦に対峙するのは、京都のデッキビルダーである長岡と、岐阜のトッププレイヤー、信下である。  
  信下は今回のグランプリでももちろんバイを 3 つ持っているのだが、長岡は 1 であるような話をし、信下はしかめ面である。  
@@ -60,7 +60,7 @@ render_recovery:
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/963.jpg)
+![](https://i.ormos.uk/1e/83/1e8367f7605b098b8119a40e38965715565f489cfc8966e9e95ff75667292b4c.jpg)
 
 信下の先手でゲームは始まるが、山と沼で止まったしまったのを後目に、長岡が《 Wild Mongrel 》で攻撃を開始。  
  少しすればお互い土地はそろって来るのだが、信下のがブロッカーとして用意した《 Springing Tiger 》は《 Syncopade 》されてしまい、長岡に完全にコントロールされている。  
@@ -70,7 +70,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/969.jpg)
+![](https://i.ormos.uk/f1/e9/f1e98de43a1a54c3bb1c078d27168ba5916b64a2bad9bc6ee95bb7843621ec39.jpg)
 
 2 戦目も信下の先手でゲームは始まるが、相変わらず展開が遅く、後手の長岡は《 Diligent Farmhand 》《 Cephalid Scout 》《 Nantuko Elder 》と綺麗にデッキが展開。
 

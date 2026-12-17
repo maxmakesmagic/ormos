@@ -163,7 +163,7 @@ Whether you're a seasoned veteran or just starting out, these changes are aimed 
 
 [Perilous Myr](https://web.archive.org/web/20160311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Myr) is the flag-bearer for over-efficient elimination of small creatures. *Magic* is more fun when the answer to a particular strategy isn't just more of that strategy. While clearly weaker than the Myr, [Bronze Sable](https://web.archive.org/web/20160311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable) is a capable low-cost creature that can fill out a curve without suppressing the competition.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Balloon+Brigade)](https://web.archive.org/web/20160311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Balloon+Brigade)
+[![](https://i.ormos.uk/07/40/0740f3b9d019be94aad7cdd9b43dbe681d3cb1aee40d2a1116934a5752793a90.jpg)](https://web.archive.org/web/20160311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Balloon+Brigade)
 
 **IN:** [Goblin Balloon Brigade](https://web.archive.org/web/20160311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Balloon+Brigade)
 

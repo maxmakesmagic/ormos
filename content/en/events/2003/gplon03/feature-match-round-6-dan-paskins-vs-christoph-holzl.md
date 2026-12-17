@@ -53,7 +53,7 @@ archive_source:
   sha256: 6435ace8e4f235b0f5b7aed9f08aee82e729a43c274dbd36eb7e1c06aede1016
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gplon03/a949.jpg)It’s all Dan Paskins’ fault.
+![](https://i.ormos.uk/35/88/3588dfa6ba019ae497efcf7bc03fe092faa6b7f1aa69c6a086a49b995178e7ed.jpg)It’s all Dan Paskins’ fault.
 
 For all those dark long years where mountains were forgotten and Goblins hidden in deep dark caves Paskins has been carefully and patiently subverting the WotC R & D department with cleverly trained Goblin Operatives. A carefully programmed plan of assassination has decimated the wizards of Blue and now his horrible schemes have borne fruit. Goblin War Chief and Siege Gang Commnder have escaped the net and Onslaught block is now infested with little red men. And now the Goblinmaster returns to reap the rewards of his diabolical plotting.
 
@@ -67,7 +67,7 @@ Paskins 1-0 Hölzl
 
 After boarding things get much better for the German as he is able to board out the useless Biddings and Read the Runes and try and fight on even terms.
 
-![](http://www.wizards.com/sideboard/images/gplon03/a948.jpg)
+![](https://i.ormos.uk/0d/b7/0db7661a61ba65a114481916993849d217738de1f02ca6c2d81cfdd11259fa34.jpg)
 
 Paskins replaced 3 Sledder and 4 Piledriver with 4 Shock and 3 Starstorm. Hölzl chucked out the useless Bidding and Read the Runes as well as the Prospectors to replace them with Carbonize and Goons.
 

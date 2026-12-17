@@ -44,7 +44,7 @@ archive_source:
   sha256: 05fca154438eeaf36632416606a3f8406bc2009e645e7a3971ab94bc6c5b2997
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/942.jpg)*Dave Williams vs. Dmitry Afanasenko*
+![](https://i.ormos.uk/ea/a1/eaa14f7dbb8d74136bcfc1d0b362adf69f5db4e67371338f00164708bd7c690c.jpg)*Dave Williams vs. Dmitry Afanasenko*
 
 This feature match sees the ever-popular American pro Dave Williams up against a former member of the Russian National team. Both of these players were on 7-1 going into this round, and as in the previous feature match both of them had variations on the red/black deck.
 
@@ -58,7 +58,7 @@ He managed to get rid of the Kavu, and a Skizzik Dave was holding, with a Void. 
 
 Dmitry took a couple of Rats beats before he drew Blazing Specter and attacked himself, causing Dave to discard Void. The American cast a Blazing Specter of his own and swung back with it and the two Rats. He killed Dave's Blazing Specter with an Urza's Rage - causing Dave to discard most of his hand before he finally found land number five - and cast his Crypt Angel to bring back Flametongue Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/944.jpg)*Dave Williams*
+![](https://i.ormos.uk/ec/98/ec98c3441b7093d8f0839bed91e87f1be1eddc0fa5185f72e88fe05441c50f0e.jpg)*Dave Williams*
 
 Now Dave was looking good, but Dmitry had the perfect answer, Ghitu Firing the Crypt Angel so that Blazing Specter got rid of the Kavu. Dave then drew his sixth land which meant that he could use Keldon Necropolis to kill the Blazing Specter, but by this point he was low enough on life that the Russian finished the game when he drew another Urza's Rage, his third.
 
@@ -74,7 +74,7 @@ Dave played a Specter of his own and got in another seven damage before Dmitry g
 
 Dmitry had a very land heavy hand and had to mulligan going first. His card disadvantage was further compounded when Williams played a Ravenous Rats and forced him to discard Skizzik. It appeared that the Russian was afraid of Ravenous Rats, as he felt the need to Terminate them.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/943.jpg)*Dmitry Afanasenko*
+![](https://i.ormos.uk/9d/72/9d727816f3d70df991bd450cac0c5b1bd4d00167d10153e2e8b2052099244acb.jpg)*Dmitry Afanasenko*
 
 Both players were stuck on two land for a while, although Dave recovered first. Dmitry had a Nightscape Familiar and Williams had a Shivan Zombie. Dave found a second Zombie so that he could at least start getting in some damage, but Dmitry drew his third land and attacked with a Blazing Specter. It only got in a single hit as William had a Terminate. Dave tried to get in some damage with Skizzik, which was Terminated. Now Dave was in good shape as he drew a fifth land, then a Flametongue Kavu.
 

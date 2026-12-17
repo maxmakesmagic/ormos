@@ -44,7 +44,7 @@ archive_source:
   sha256: 18d6faba9ba1ffde36b5bfb39f83ae0a197709c59abb537545f9c45e7b46ca56
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/950.JPG)
+![](https://i.ormos.uk/98/c7/98c7c8290e10aabdd6d7c9eb6039d3c48b47d46ba7d5343fcfe28e21218a584a.jpg)
 
 本日最終戦は 6 - 0 - 1 ラインで当たるこの 2 人、関西の良心、黒田正城と、本日 3 回もフィーチャリング席でデュエルしている、森勝洋との戦いだ。  
  本日はなんとか 8 回戦で終了な為、早く寝たいや、飯を食いに行きたいと楽しく会話している。  
@@ -78,7 +78,7 @@ render_recovery: []
 
 Game 3 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/951.JPG)
+![](https://i.ormos.uk/f7/2c/f72ce804ef0e107655ad0d6d4bd3517022de706ab903406285bd38a5170f383e.jpg)
 
 再び黒田の先手でゲームが始まるが、初手に 1 枚の《Forest / 森》と、《Birds of Paradice / 極楽鳥》しかマナがない。  
  だが、ジリ貧なまま引き下がる訳にもいかないので、その手札をキープして発進。

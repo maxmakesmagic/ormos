@@ -86,7 +86,7 @@ render_recovery:
   - Vulshok Gauntlets
   occurrences: 59
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/qf1.jpg) Dirk is a former German national champion, who made Top Eight of GP Vienna. His opponent is not less experienced; he finished Top 64 at PT Barcelona and Top 32 at GP Genua. And he is the first Greek ever to make a final Eight.
+![](https://i.ormos.uk/0f/b7/0fb765e9d2a5254c7b2fd7e0dba97f8c21dfc23d161033227a2ec1610a3c5286.jpg) Dirk is a former German national champion, who made Top Eight of GP Vienna. His opponent is not less experienced; he finished Top 64 at PT Barcelona and Top 32 at GP Genua. And he is the first Greek ever to make a final Eight.
 
 Georgios didn't like his draft very much. At one point he made a mistake of drafting a Scythe of the Wretched over an obviously better card for his deck, a Myr Enforcer. Dirk's Deck sports a lot of cheap Creatures, backed up by a massive 3 GG. If he cannot overwhelm his opponent right away, Georgios has some good late game cards like Tel-Jilad Archers, Mirror Golem and MegAtog.
 

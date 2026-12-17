@@ -85,7 +85,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a912.jpg)
+![](https://i.ormos.uk/ab/e7/abe7755a1676219ebe681ca6ef5976a3a52156240ca548c91eaa87bc9906f605.jpg)
 
 Mello won the die roll and, despite being the control player in this matchup, he was the first one to play a creature, summoning a Cephalid Looter on turn 3. Corbino killed it with Firebolt, which stalled him from playing a creature of his own for a turn. On the following turn the Italian player cast Leaf Dancer and attempted to make up the speed by casting Reckless Charge, but Mello was ready with Liquify. 
 

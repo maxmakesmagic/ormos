@@ -467,7 +467,7 @@ However, Rizzo said, the Buenos Aires community is thriving. There is something 
 
 In fact, while Grand Prix Philadelphia is going on, the headline on [www.mtgmulligan.net](https://web.archive.org/web/20121028000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=www.mtgmulligan.net) reads (translated) "Grand Prix LIVE Philadelphia - Jonathan Rizzo fighting to get the Top!" There's certainly no question that the community supports its own, something I figured out quickly as my Twitter feed filled with requests from Argentinians wanting any information about Rizzo they could get.
 
-![Scapeshift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)
+![Scapeshift](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)
 
 With his performance here this weekend, there's certainly enough for them to digest. He didn't do well at Pro Tour *Return to Ravnica*, due, he said to a bad read on the metagame. He played UW tempo but took out his [Dismember](https://web.archive.org/web/20121028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember)s expecting more [Scapeshift](https://web.archive.org/web/20121028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) decks. When it came time to game, he couldn't kill a [Deathrite Shaman](https://web.archive.org/web/20121028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) to save his life. And so he died repeatedly to the 1/2.
 

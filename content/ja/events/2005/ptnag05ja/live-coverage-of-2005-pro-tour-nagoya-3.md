@@ -265,7 +265,7 @@ render_recovery:
 
 ご存知**黒田 正城**は昨年のPT神戸覇者。この大会も尻上がりに調子を上げ、現在5勝1敗で上位をうかがう。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm7_2.jpg">&#10;      <i> Osyp Lebedowicz </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/66/ae/66aedf785107995bb1de242e19c7a259107188b91578c4a55378153ba4fbd9dc.jpg">&#10;      <i> Osyp Lebedowicz </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 対する**Osyp Lebedowicz**はアメリカの強豪プレイヤー。長身揃いの外国勢の中でもひときわ長身が目立つ、2002年のPTベネチア覇者である。
 
@@ -328,7 +328,7 @@ Osypは土地も十分に伸び、《亡霊の牢獄》のコストを支払っ�
 
 黒田は空の手札から、ドローしたカードに一瞥をくれる。表情にわずかの陰が差す。だがそれも束の間、黒田は勢いよく全てのクリ－チャーをレッドゾーンに送り込んでいた。これでOsypのライフは5に。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm7_3.jpg">&#10;      <i>黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d2/23/d22354188103329137965af3affbf94ddbf0104c2063110cb47e720112a373c1.jpg">&#10;      <i>黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ここで秘儀かスピリットがあれば完璧だ、と思ったが、先ほどの表情から察するとそれも難しいだろうと考えていた。しかし、そこで叩きつけたカードは筆者の予想を上回っていた。
 

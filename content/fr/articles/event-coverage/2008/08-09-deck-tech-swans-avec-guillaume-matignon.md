@@ -67,7 +67,7 @@ Ce deck ne demande selon lui pas de compétences exceptionnelles pour être bien
 
 Sa crainte ? Affronter le deck Faeries (‘bien joué’ précise-t-il), contre lequel il n’a, estime-t-il, que 30% de chances de gagner.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat08/dt_swans.jpg)
+![](https://i.ormos.uk/f9/3b/f93b6aebbb2dd2d96d1aa8b66fbe354fc55209b1007a2f968cf479ebf0de7c3e.jpg)
 
 <section class="archive-deck" data-deck id="guillaume_matignon">
 <h2>Guillaume Matignon</h2>

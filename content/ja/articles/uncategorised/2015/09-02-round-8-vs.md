@@ -60,19 +60,19 @@ archive_source:
   sha256: 89205a38ca4b329308f82af3b1272794793c7c4e04cdded4f199afdd49fac406
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/919.jpg)
+![](https://i.ormos.uk/02/ca/02ca38bfcc1e0ca506200a07f6778a751a99201ed29df595fa4f8ec8d6655b35.jpg)
 
 今年度の日本選手権で準優勝した事が記憶に新しい金。対する川崎はプロツアー東京に出場しており、この環境に対する理解度は一歩抜きん出てると言っても過言ではないだろう。
 
 ### Game 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/918.jpg)
+![](https://i.ormos.uk/e8/47/e847a8cea57af729336a1ff6a9d050365049862eb0dfc8294935712bb7714016.jpg)
 
 デアリガズカラーの金に対し川崎はタッチカラーが青に変わっているだけで、ほぼ同系対決と言えるだろう。しかし、青でドロー強化を行っている分キーカードとなる Pyre Zombie が引きやすい川崎に分があるとも言える。しかしながら御互いが Pyre Zombie を回すなんとも不毛な戦いが続く。それでも Skizzik をノンキッカーで 2 体サモンするなどして金は川崎のライフを追い詰めていく。途中、川崎は Addle で金の Ghitu Fire を抜いたのだが新たにドローしてきた Ghitu Fire で勝負は決した。
 
 金 1-0 川崎
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/917.jpg)
+![](https://i.ormos.uk/86/27/8627b62421b2cd90922a79ee6ee1c1e0432c578bc28722c777f9b47255f14e9e.jpg)
 
 ### Game 2
 

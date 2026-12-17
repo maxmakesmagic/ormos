@@ -85,9 +85,9 @@ Plan B is really about restocking your hand and catching up in the life totals c
 
 What I am really imagining here is somehow "going off" with Lifeblood Hydra, [Genesis](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis), and [Greater Good](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good). I don't know what combination of cards I am looking to find with those three cards working in concert but I am confident that I will find them.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis)](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis)
+[![](https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg)](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater%20Good)](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater%20Good)
+[![](https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg)](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater%20Good)
 
 All I know is that I will need at least three copies of [the green Commander deck](/en/articles/arcana/2014/10-31-commander-2014-edition-decklists)—and possibly a fourth just to be safe.
 

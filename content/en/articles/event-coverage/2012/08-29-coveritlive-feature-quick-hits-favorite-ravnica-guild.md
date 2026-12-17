@@ -54,82 +54,82 @@ render_recovery: []
 ---
 Taddat asks: "What's your favorite guild?"
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/pv_guild.jpg)
+![](https://i.ormos.uk/6b/bb/6bbb641fd782e9d9a2693341ac768dbfc9aa0e0714eaf41fdf19159c7dd24324.jpg)
 
   
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_izzet.jpg) Paulo Vitor: "Izzet"* 
+*![](https://i.ormos.uk/9f/dd/9fdd8d12a76f4286ad64710e03e049a839bea8e67d55baf521f0aea6dd0b86ef.jpg) Paulo Vitor: "Izzet"* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/utter-leyton_guild.jpg)
-
-  
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_izzet.jpg) Josh Utter-Leyton: "Izzet"* 
-
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/lsv_guild.jpg)
+![](https://i.ormos.uk/d0/fe/d0feb144656a5bd361cf9ea2eb8d4252def799359eb7af3c1ec03ebd82da7aef.jpg)
 
   
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_dimir.jpg) LSV: "Dimir"* 
+*![](https://i.ormos.uk/9f/dd/9fdd8d12a76f4286ad64710e03e049a839bea8e67d55baf521f0aea6dd0b86ef.jpg) Josh Utter-Leyton: "Izzet"* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/kuo_guild.jpg)
-
-  
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_azorius.jpg) Kuo: "Azorius"* 
-
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/yasooka_guild.jpg)
+![](https://i.ormos.uk/d1/85/d185f4692d229d5c76aad23570bb2cd9f1ba48473af846db59ee9c3c35df0692.jpg)
 
   
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_dimir.jpg) Shouta Yasooka: "Dimir"* 
+*![](https://i.ormos.uk/65/e5/65e5fbb7f39b312eae0754d1b2a15fea7c98fb19a9a1df85cc601cd5698e3001.jpg) LSV: "Dimir"* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/iyanaga_guild.jpg)
-
-  
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_izzet.jpg) Jun'ya Iyanaga: "Izzet"* 
-
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/hayne_guild.jpg)
+![](https://i.ormos.uk/59/dc/59dcdc7cc0451fed58dac718a312288f7ff1a82df5bffe97bfe2c9aed1433698.jpg)
 
   
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_dimir.jpg) Alexander Hayne: "Dimir"* 
+*![](https://i.ormos.uk/81/62/8162861de71dff860859dc2d36d4e2258d93962e388af22fabb1712969ead326.jpg) Kuo: "Azorius"* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/estratti_guild.jpg)
-
-  
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_izzet.jpg) Samuelle Estratti: "Izzet"* 
-
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/juza_guild.jpg)
+![](https://i.ormos.uk/b1/52/b152423e5985b61a11fc0fb8ae0edc915e78ba6311c5938d76aadc4514da719f.jpg)
 
   
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_simic.jpg) Martin Juza: "Simic"* 
+*![](https://i.ormos.uk/65/e5/65e5fbb7f39b312eae0754d1b2a15fea7c98fb19a9a1df85cc601cd5698e3001.jpg) Shouta Yasooka: "Dimir"* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/ochoa_guild.jpg)
-
-  
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_izzet.jpg) David Ochoa: "Izzet"* 
-
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/duke_guild.jpg)
+![](https://i.ormos.uk/72/ce/72ce38ee8622316558f7e44370f6e6279c44eb00d85905b1cac5fac4b5ff7a34.jpg)
 
   
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_rakdos.jpg) Reid Duke: "Rakdos"* 
+*![](https://i.ormos.uk/9f/dd/9fdd8d12a76f4286ad64710e03e049a839bea8e67d55baf521f0aea6dd0b86ef.jpg) Jun'ya Iyanaga: "Izzet"* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/nakamura_guild.jpg)
-
-  
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_orzhov.jpg) Shuuhei Nakamura: "Orzhov"* 
-
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/watanabe_guild.jpg)
+![](https://i.ormos.uk/bb/7e/bb7e3b7080f781d6c1c6524d32eee71ce0d4410af3e620f28f1e764353369d0e.jpg)
 
   
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_izzet.jpg) Yuuya Watanabe: "Izzet"* 
+*![](https://i.ormos.uk/65/e5/65e5fbb7f39b312eae0754d1b2a15fea7c98fb19a9a1df85cc601cd5698e3001.jpg) Alexander Hayne: "Dimir"* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/finkel_guild.jpg)
-
-  
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_dimir.jpg) Jon Finkel: "Dimir"* 
-
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/turtenwald_guild.jpg)
+![](https://i.ormos.uk/e1/40/e140d527908ff1adc855b40411533ce8c5d94fc87954be3040fc1f12d5d437e1.jpg)
 
   
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_gruul.jpg) Owen Turtenwald: "Gruul"* 
+*![](https://i.ormos.uk/9f/dd/9fdd8d12a76f4286ad64710e03e049a839bea8e67d55baf521f0aea6dd0b86ef.jpg) Samuelle Estratti: "Izzet"* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/kibler_guild.jpg)
+![](https://i.ormos.uk/8f/a8/8fa81bfff16cac7c8ba41c0c26dfff53e3530425708825da8b33557352cfc8e6.jpg)
 
   
-*![](http://media.wizards.com/legacy/magic/images/guildcrest_selesnya.jpg) Brian Kibler: "Selesnya"*
+*![](https://i.ormos.uk/d4/cc/d4ccbcb69307096bd6f31e6251b117e5a892fb2e76957748d522903224c486ac.jpg) Martin Juza: "Simic"* 
+
+![](https://i.ormos.uk/17/c1/17c1d8aa3b36f50abfc1650d747f7cdcfe8b7ce995b3379952bd897b3103c937.jpg)
+
+  
+*![](https://i.ormos.uk/9f/dd/9fdd8d12a76f4286ad64710e03e049a839bea8e67d55baf521f0aea6dd0b86ef.jpg) David Ochoa: "Izzet"* 
+
+![](https://i.ormos.uk/31/cd/31cde1052e6b058f281a8692f1925a31ff01ee050ce02a5e18cc3722c450d292.jpg)
+
+  
+*![](https://i.ormos.uk/b0/e0/b0e06f752c21d3873b77b71bcd420b64befbf27beeb32b2028f4bd1e8b08cbd8.jpg) Reid Duke: "Rakdos"* 
+
+![](https://i.ormos.uk/0b/cb/0bcb58f7fd6f22349d98400ff227c983d8c365ca9e2c6fd3f00ba43fa917e21a.jpg)
+
+  
+*![](https://i.ormos.uk/52/6d/526d418c57b649c68536d4fcf53d06a077a2ca6eca98c2c5e1fd703cd4080535.jpg) Shuuhei Nakamura: "Orzhov"* 
+
+![](https://i.ormos.uk/8d/7f/8d7f25d35a96fce825f12c8b3b3ec57e3eac33d51853e5f7e5361f5936fd7143.jpg)
+
+  
+*![](https://i.ormos.uk/9f/dd/9fdd8d12a76f4286ad64710e03e049a839bea8e67d55baf521f0aea6dd0b86ef.jpg) Yuuya Watanabe: "Izzet"* 
+
+![](https://i.ormos.uk/e4/88/e488a0fed16007ba41809d7aff216c282c0c54f0cb37c423eaf2cc4fe49bfd0f.jpg)
+
+  
+*![](https://i.ormos.uk/65/e5/65e5fbb7f39b312eae0754d1b2a15fea7c98fb19a9a1df85cc601cd5698e3001.jpg) Jon Finkel: "Dimir"* 
+
+![](https://i.ormos.uk/a1/70/a1706c55e5c29cddb6d1ac08004e0cc8c86a34ea7fcd466b1fba76606d1c95a8.jpg)
+
+  
+*![](https://i.ormos.uk/a6/10/a610497a99d8db4b631618f921191c2b1b9c9bea015f6005ebd7104fe97b9349.jpg) Owen Turtenwald: "Gruul"* 
+
+![](https://i.ormos.uk/30/28/3028576f397e16746b1e3c9524c08196300ff221665d05c54c6262e3209fac08.jpg)
+
+  
+*![](https://i.ormos.uk/0c/d3/0cd379a2a6af1c37f7adfab57100af2c20d8c5c385d4d61cbc87cbdda384a6c0.jpg) Brian Kibler: "Selesnya"*

@@ -188,4 +188,4 @@ Nadia smiled at the empty doorway. His praise was as uncommon as sunlight. *I'll
 
 ![](https://i.ormos.uk/8b/b1/8bb1514434d03f5c7657795e0f85266b424dfa24a81d5b70be739ff057ea3e58.png)![](https://i.ormos.uk/1c/81/1c8195ce1a8b449975fa1ac645d73f0ae8e0c2a000a3357f7170096e8a0dd9b7.png)![](https://i.ormos.uk/0f/9a/0f9a62031a3329cc4f623c962ef9df551170ecf0d634d5fa017a34f8d18d493e.png)
 
-![](http://wizards.com//mtg/images/daily/features/banners/ISD_ArticleFooterBanner_Game_Top.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/ISD_ArticleFooterBanner_Pre_Button01_Static.jpg)](https://web.archive.org/web/20111026000000/http://staging.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/innistrad)
+![](https://i.ormos.uk/c4/88/c488cb2abc0fac8575f3c9adb917ec65f909b71504a3506166c06b5198ab911b.jpg)[![](https://i.ormos.uk/58/3d/583deafdbc74e69fe24a858729aece1e9a6b026ffe3c13c1c574d2de92f2e5ea.jpg)](https://web.archive.org/web/20111026000000/http://staging.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/innistrad)

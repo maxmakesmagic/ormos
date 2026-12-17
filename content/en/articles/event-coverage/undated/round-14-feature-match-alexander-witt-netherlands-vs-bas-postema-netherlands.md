@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Craig Jones* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/915.jpg)
+![](https://i.ormos.uk/10/84/1084aa48506024efd6f4d5ca19de72becddec2778cf5e24aa0f89f61c123a14d.jpg)
 
 The last round created an all-Dutch battle for one of the remaining Top 8 places. While not exceptionally well known Alexander Witt and Bas Postema have both been on the Pro Tour. In fact they usually end up playing each other in the finals of PTQs in Holland. Witt was the Dutch Champion in 1999. 
 

@@ -69,7 +69,7 @@ Chai drew, and paused to think. His hand now held a pair of Urza's Rages. Anothe
 
 Chai 1 - Law 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/920.jpg)
+![](https://i.ormos.uk/ec/5f/ec5ff4aa0a9c62f23816e187c12f969d2088c60b4af268478bfa7684c3a0a614.jpg)
 
 Both players instintively reached for their sideboards in preparation for the second game. Law brought in four Gainsays, four Meddling Mages and one Rakavolver, replacing a Goblin Trenches, the Obliterate, a plains and three copies each of Prophetic Bolt and Evasive Action. Chai brought in his four Gainsays, two Tranquilities, and his sideboard Urza's Rage, taking out three Fact or Fiction, a Mystic Snake, a Kavu Titan, a Dodecapod and a Repulse.
 
@@ -89,7 +89,7 @@ The Goblins came out marching two-by-two, which forced Chai to play a Mystic Sna
 
 Chai 1 - Law 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/919.jpg)
+![](https://i.ormos.uk/e9/68/e968673b6c4514eb1fc86430d0a51de588fe494bbc041cece4a00c72c6db0eb6.jpg)
 
 For the final game, both players knew about the several hundred dollar ante match that they were playing, and neither wanted to be the first to mess up. This resulted in minor tweaking of their decks for the deciding game. With the knowledge of Law's Meddling Mages, Chai brought in a Flametongue Kavu from the sideboard and reclaimed his Kavu Titan, taking out his two Tranquilities which he sided in for game 2. Law brought in a single copy of Breath of Darigaaz, taking out an Urza's Rage.
 

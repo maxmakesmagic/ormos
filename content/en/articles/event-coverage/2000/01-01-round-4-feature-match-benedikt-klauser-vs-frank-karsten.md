@@ -44,7 +44,7 @@ archive_source:
   sha256: 64fe06279274946b67bf93265b3cd31a2990749b37ab1f5a1ac384e4065da11e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/942.jpg)
+![](https://i.ormos.uk/c9/f9/c9f95d566d11b8f2a9825dcd77b5faae7a363079512eecd4c353544cd47ab06d.jpg)
 
 Frank won the die roll and elected to draw first in game one. Benedikt's opening draw of five land, a Rooting Kavu, and a Death Bomb was less than satisfactory but he decided to keep it, and he played the first creature as a Thunderscape Familiar made it's appearance on turn three. Klauser didn't have a second green mana for his Rooting Kavu, but made a Caldera Kavu instead on his fourth turn.
 
@@ -70,7 +70,7 @@ The board was stalemated for a time with Frank unable to get past the Treefolk w
 
 Frank played a Thunderscape Battlemage without kicker, then a Lava Zombie, returning the Mage to be recast with kicker. This forced Benedikt to play his Agonizing Demise earlier than he had hoped, removing the Attendant.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/945.jpg)
+![](https://i.ormos.uk/8b/d5/8bd5b68c47f1d386a67798570269831d9e663def66d0bf488c9dda7b7f9aa2f3.jpg)
 
 So the position was this: Frank had a Thunderscape Battlemage, a Lava Zombie, and a Rogue Kavu, and Benedikt had a Magnigoth Treefolk, a Volcano Imp, and a Thunderscape Familiar. Once again a possible deadlock was broken immediately. This time as Frank played Plague Spores to destroy the Familiar and Benedikt's only Swamp.
 

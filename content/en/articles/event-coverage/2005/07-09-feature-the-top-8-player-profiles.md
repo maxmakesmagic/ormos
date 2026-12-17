@@ -44,7 +44,7 @@ archive_source:
   sha256: 1395c1c26174e19b2a908aa2a35056cdff532c62c2ddaa1b2fcb337e407f7e86
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptlon05/t8_oiso.jpg)*Masashi Oiso* 
+![](https://i.ormos.uk/40/04/40046f6668254b93c2e61c866c2c057a29db1c5d3e134fb91da769f80ba41d31.jpg)*Masashi Oiso* 
 
 Masashi Oiso
 
@@ -70,7 +70,7 @@ Masashi Oiso drew three times to land on top of the standings with 36 points and
 **What do you think of your chances in the Top 8?**  
  A little
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptlon05/t8_siron.jpg)*Geoffrey Siron* 
+![](https://i.ormos.uk/26/b3/26b3bed0089934472904be83ef6a0850866be19d0aecf141c86813d0c18c33df.jpg)*Geoffrey Siron* 
 
 Geoffrey Siron
 
@@ -125,7 +125,7 @@ Joining Oiso and Siron at the 36-point plateau was a familiar face returning to 
 **In light of the tragic events in London on Thursday, is there a message you'd like to share with your friends and family back home?**  
  I am fine. I will not be using public transportation.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptlon05/t8_zidek.jpg)*Arnost Zidek* 
+![](https://i.ormos.uk/b3/87/b3871501a78d323d7817700c9dbc9e1a16089af742294e97e6f5e4a008f609a7.jpg)*Arnost Zidek* 
 
 Arnost Zidek
 
@@ -156,7 +156,7 @@ Arnost Zidek was the last undefeated player standing at the end of the 10th roun
 **What do you think of your chances in the Top 8?**  
  It depends on how the draft goes.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptlon05/t8_larsson.jpg)*David Larsson* 
+![](https://i.ormos.uk/e3/2e/e32e048ea3188d612781bb7f2b16dfdc99e1c87e28fa2f2f0935ee1eeaa09903.jpg)*David Larsson* 
 
 David Larsson
 
@@ -186,7 +186,7 @@ David Larsson was playing in his first Pro Tour after earning his way here via a
 **In light of the tragic events in London on Thursday, is there a message you'd like to share with your friends and family back home?**  
  Well, I've talked with them a lot and I was asked to ditch the PT several times. When I started 0-2 I called my parents and asked for help with a plane ticket. I love you all and I'll see you on Monday.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptlon05/t8_fujita.jpg)*Tsuyoshi Fujita* 
+![](https://i.ormos.uk/88/b6/88b63045d7b8dd864b04ac155e8b3539ffea2cc4fbb9b8fdad8e98f39c64a1e2.jpg)*Tsuyoshi Fujita* 
 
 Tsuyoshi Fujita
 
@@ -215,7 +215,7 @@ Resident Genius Tsuyoshi Fujita was the first Japanese player ever to stride acr
 **What do you think of your chances in the Top 8?**  
  Nothing. Because this is my second time making Day Two of a Limited Pro Tour and first time was Mercadian Masques.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptlon05/t8_sadeghpour.jpg)*Johan Sadeghpour* 
+![](https://i.ormos.uk/15/d9/15d9de9eaeba89974b8a77b17bc276db28eebdfc847acef5cbde68b222472193.jpg)*Johan Sadeghpour* 
 
 Johan Sadeghpour
 
@@ -242,7 +242,7 @@ Anton Jonsson missed his usual Limited Pro Tour Day Three appointment this time 
 **What do you think of your chances in the Top 8?**  
  Probably winning, unless I have to play Oiso, he's too good :(
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptlon05/t8_malin.jpg)*Antti Malin* 
+![](https://i.ormos.uk/4a/5a/4a5a9f2babcf0b1e1c9239820139b6912d69e2d468e9d8ee788cdbc295456de4.jpg)*Antti Malin* 
 
 Antti Malin
 

@@ -79,7 +79,7 @@ render_recovery:
   - Wrath
   occurrences: 39
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fm12_1.jpg) Sitting down at 8-0 this morning are two players coming from Germany. Johannes lives near Achen, and Tristan near Frankfort. Johannes is running blue-white control, while Tristan is playing Tooth and Nails with Pyroclasm maindeck, not very helpful in this case. In the other 8-0 bracket, both players, one from Germany and one from Greece are playing Goblins.
+![](https://i.ormos.uk/d5/c4/d5c4fbd74cba957ccc1773876ab55836d005bfb01549d5c471eb480ca5a5031e.jpg) Sitting down at 8-0 this morning are two players coming from Germany. Johannes lives near Achen, and Tristan near Frankfort. Johannes is running blue-white control, while Tristan is playing Tooth and Nails with Pyroclasm maindeck, not very helpful in this case. In the other 8-0 bracket, both players, one from Germany and one from Greece are playing Goblins.
 
 ### Game 1
 
@@ -107,7 +107,7 @@ Johannes 1-1 Tristan
 
 Tristan has to paris a one lander then chooses to paris a 4 lands, 2 Birds hand which seems questionnable as his deck has many good and expensive spells especially after board. His five card hand consists of two lands, a Shaman, a Colossus and a Mindslaver. Johannes' hand is decent with a Pulse, a Worship, a Mox and four lands.
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fm12_2.jpg)
+![](https://i.ormos.uk/56/41/5641cb45408d44cb7a781a25187ee540b7cceaa2ed79d172282a45e4bea0b9c2.jpg)
 
 Things don't look too grim in the beginning as Tristan gets to Shaman a Mox away, but its all downhill from there as Tristan once again has no action, stuck with expensive spells in hand, and Johannes casts back to back Pristine Angels on turn five and six via another Chrome Mox, as Tristan can only shake his head and play a Mindslaver. Johannes attacks him down to seven, and chooses to discard a Mox to his Thirst for Knowledge instead of another Thirst and a Pulse, thus giving some options to Tristan, even though its probably irrelevant as he boarded out the Wraths anyway.  
  Tristan sacs his Mindslver but just scoops next turn as he can't deal with Johannes board.  

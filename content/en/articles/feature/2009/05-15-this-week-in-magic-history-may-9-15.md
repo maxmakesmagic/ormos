@@ -67,4 +67,4 @@ For the first time, a top-level **Magic** tournament was played in two different
 
 The Invitational was conducted entirely on **Magic Online**, which meant that fans could follow the action live as it unfolded through the five formats. And when the dust settled, Bob Maher, Jr. was the winner, although his original submission, a sorcery that read "Target player gets nine poison counters," had to be replaced by a later card, which became [Dark Confidant](https://web.archive.org/web/20090515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). You can see the other submissions [here](/en/articles/event-coverage/2004/05-12-invitational-grand-prize-card-submissions).
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)

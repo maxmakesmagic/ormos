@@ -44,7 +44,7 @@ archive_source:
   sha256: 4f2d431b965ec0a05e6e731d8766d1623c0e0af7835145b992b1e56e99af7525
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/992.jpg)*Gary Krakower*
+![](https://i.ormos.uk/8d/3d/8d3d3c75b5f0cfa5f7f8a225e36d3aff59a3261d2eeed17702527f8efa4a55b8.jpg)*Gary Krakower*
 
 This draft table was packed with some of Canada's best players. Jay Elarar, Michael Gurney, Gab Tsang and Gary Krakower were all present, which probably made it the most difficult pod in the room. Tsang and Krakower were seated next to each other, and were probably looking to work together. The mark of a good Rochester drafter is usually to work well with neighbors, but the element of the color switch in Apocalypse might cause even these two experienced players to go into each other's colors.
 

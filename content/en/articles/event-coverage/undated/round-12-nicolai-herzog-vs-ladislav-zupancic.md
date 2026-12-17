@@ -37,7 +37,7 @@ archive_source:
   sha256: b4a5d36530eb88f6e56f5352e28ace82f94df08ae8b7e3949158b522ac10d07d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/892.jpg)*Nicolai Herzog*
+![](https://i.ormos.uk/8a/b5/8ab540419684f676e0455e233ead9356c9050053876e86faac23f39e46208afc.jpg)*Nicolai Herzog*
 
 Both players had performed very well during the first draft. With a victory here they should be guarantied a top 8 spot. The loser could still make it while playing good during the two coming rounds.  
  Zupanic played an aggressive RU deck featuring a healthy dose of burn, and blue quality fliers. Nicolai plays a WUr deck built around the threshold concept, with three Mystic Zealots, and many quality red burns.
@@ -62,7 +62,7 @@ Nicolai then managed to find take over the game by playing many of his impressiv
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/893.jpg)*Ladislav Zupancic*
+![](https://i.ormos.uk/9e/5c/9e5c24820fc57e4c04dcb9cd57f73dab30c71782f96617535575d6e71bf9603d.jpg)*Ladislav Zupancic*
 
 Twenty-seven minutes left on the clock for the last game, which seemed to be more than enough as both players could play very aggressively. While talking between round, Nicolai demonstrated his dextrous pile-shuffling technique. The players then discussed a bit about the mistake that Nicolai made in the first game.
 

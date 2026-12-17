@@ -54,7 +54,7 @@ His opponent, Greg Ogreenc, had a different kind of second-time experience. This
 
 The first play of the game for Kraupa was [Erebos's Emissary](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary) on the fourth turn. Ogreenc had [Opaline Unicorn](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Unicorn), which fueled Kerametra's Acolyte a turn later, which then in turn let Ogreenc cast [Centaur Battlemaster](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Battlemaster) despite missing a land drop. Kraupa had [Triton Fortune Hunter](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Fortune+Hunter) on the next turn, but the Battlemaster received [Feral Invocation](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation), allowing Ogreenc to attack in for 8.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/sf_ogreenc.jpg)
+![](https://i.ormos.uk/7c/eb/7cebc063c1d9c4ce32687f42c12af80101c224be23a8e31f7f80bb9f64406b94.jpg)
 
 *Greg Ogreenc*
 
@@ -66,7 +66,7 @@ With his board scaled back tremendously, Ogreenc was back pedaling. [Shipwreck S
 
 A few turns later, and Ogreenc was behind on the board, behind on cards, and behind on life. With Kraupa's [Shipwreck Singer](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer) forcing Ogreenc's few remaining defenses to attack into a losing race, it was not long before Ogreenc found himself shuffling up for the second game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/sf_kraupa.jpg)
+![](https://i.ormos.uk/2d/e1/2de1d0645a5d033dc802789e7239c509cbb4d96abf25ce7742a3caec610f02c2.jpg)
 
 *Richard Kraupa*
 

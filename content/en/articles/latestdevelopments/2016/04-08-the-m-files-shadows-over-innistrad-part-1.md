@@ -85,7 +85,7 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_eriklauer.jpg)**EVL**—Erik Lauer, head developer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg)**AP**—Adam Prosak, developer
+![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP**—Adam Prosak, developer
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS**—Yoni Skolnik, developer
 
@@ -93,11 +93,11 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_dougbeyer.jpg)**DB**—Doug Beyer, story
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_markglobus.jpg)**MJG**—Mark Globus, Product Architect
+![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)**MJG**—Mark Globus, Product Architect
 
 ![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)**ID**—Ian Duke, developer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_dellaugel.jpg)**DEL**—Del Laugel, editor
+![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)**DEL**—Del Laugel, editor
 
 ![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)**KEN**—Ken Nagle, designer
 

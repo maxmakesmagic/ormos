@@ -221,7 +221,7 @@ render_recovery:
   - Thunderblust
   occurrences: 3
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/T8Tanahashi.jpg">&#10;        <i>■棚橋 雅康／Tanahashi Masayasu</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/40/96/409676a6213268475ae6e7cf748bd66b4b2d2c578c727b22f022c19cf23f03fb.jpg">&#10;        <i>■棚橋 雅康／Tanahashi Masayasu</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **ホームタウン**：新潟  
 **年齢**：24  
@@ -249,7 +249,7 @@ render_recovery:
 
 * * *
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/T8Yoshimori.jpg">&#10;        <i>■吉森 奨／Yoshimori Sho</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/f8/cf/f8cfad6fabb34a074cc8e6a396c470993822f70e3c7ea7ad919304cff81c82cf.jpg">&#10;        <i>■吉森 奨／Yoshimori Sho</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **ホームタウン**：千葉LMC　ホビーステーション川崎店　CC  
 **年齢**：24  
@@ -278,7 +278,7 @@ render_recovery:
 
 * * *
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/T8Yoshida.jpg">&#10;        <i>■吉田 宏史／Yoshida Hiroshi</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/c8/c7/c8c758d6e1a88bd34f928af0ec30fe04457321337046dd039547161b11fdb848.jpg">&#10;        <i>■吉田 宏史／Yoshida Hiroshi</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **ホームタウン**：水島  
 **年齢**：20  
@@ -307,7 +307,7 @@ render_recovery:
 
 * * *
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/T8Ueda.jpg">&#10;        <i>■植田 勝也／Ueda Katsuya</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/fd/4b/fd4b7506aa189ee382e6ce89daa45844e7f13f04e1d4b73e0483b9f3cb4812d2.jpg">&#10;        <i>■植田 勝也／Ueda Katsuya</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **ホームタウン**：名古屋らへん  
 **年齢**：29  
@@ -337,7 +337,7 @@ render_recovery:
 
 * * *
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/T8Takahashi.jpg">&#10;        <i>Takahashi Yuuta</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/0e/7a/0e7adaee6711a47870387fae57dcc737d0209aaa862021e23971a79be4fbe6d4.jpg">&#10;        <i>Takahashi Yuuta</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **ホームタウン**：東京  
 **年齢**：22  
@@ -397,7 +397,7 @@ render_recovery:
 
 * * *
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/T8Otsuka.jpg">&#10;        <i>■大塚 高太郎／Otsuka Koutaro</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/c5/d0/c5d02abd6c174584aae8fb59a8a4795ac2315d2bd0d52b6dc8bf1dcfb40759d3.jpg">&#10;        <i>■大塚 高太郎／Otsuka Koutaro</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **ホームタウン**：神奈川県相模原市  
 **年齢**：25  
@@ -426,7 +426,7 @@ render_recovery:
 
 * * *
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/T8Ikeda.jpg">&#10;        <i>■池田 剛／Ikeda Tsuyoshi</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/35/0c/350ce96abe31e17929ed5592fb03a128ed7967b9705508e8ca17efe79752e3b2.jpg">&#10;        <i>■池田 剛／Ikeda Tsuyoshi</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **ホームタウン**：福岡市  
 **年齢**：35  

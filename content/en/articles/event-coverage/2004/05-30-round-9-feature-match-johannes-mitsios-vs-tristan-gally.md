@@ -44,7 +44,7 @@ archive_source:
   sha256: be59f70ce201f9c5f12bc03d14fb0dc4a580c49654b36c75d630f684bdd1004a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm12_1.jpg)
+![](https://i.ormos.uk/d5/c4/d5c4fbd74cba957ccc1773876ab55836d005bfb01549d5c471eb480ca5a5031e.jpg)
 
 Sitting down at 8-0 this morning are two players coming from Germany. Johannes lives near Achen, and Tristan near Frankfort. Johannes is running blue-white control, while Tristan is playing [Tooth and Nail](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail)s with [Pyroclasm](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) maindeck, not very helpful in this case. In the other 8-0 bracket, both players, one from Germany and one from Greece are playing Goblins.
 
@@ -74,7 +74,7 @@ Johannes 1-1 Tristan
 
 Tristan has to paris a one lander then chooses to paris a 4 lands, 2 [Birds](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds) hand which seems questionnable as his deck has many good and expensive spells especially after board. His five card hand consists of two lands, a Shaman, a Colossus and a [Mindslaver](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver). Johannes' hand is decent with a Pulse, a [Worship](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship), a Mox and four lands.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm12_2.jpg)
+![](https://i.ormos.uk/56/41/5641cb45408d44cb7a781a25187ee540b7cceaa2ed79d172282a45e4bea0b9c2.jpg)
 
 Things don't look too grim in the beginning as Tristan gets to Shaman a Mox away, but its all downhill from there as Tristan once again has no action, stuck with expensive spells in hand, and Johannes casts back to back Pristine Angels on turn five and six via another [Chrome Mox](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), as Tristan can only shake his head and play a [Mindslaver](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver). Johannes attacks him down to seven, and chooses to discard a Mox to his [Thirst for Knowledge](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) instead of another Thirst and a Pulse, thus giving some options to Tristan, even though its probably irrelevant as he boarded out the [Wrath](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath)s anyway.  
  Tristan sacs his Mindslver but just scoops next turn as he can't deal with Johannes board.  

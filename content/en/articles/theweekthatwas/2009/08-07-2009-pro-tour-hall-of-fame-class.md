@@ -83,13 +83,13 @@ render_recovery:
 ---
 Once ten years have gone by since a player first played in a Pro Tour, *and* assuming they can amass 100 career pro points during that span of time, they become eligible for the Pro Tour Hall of Fame. The list of players who can count themselves as Hall of Fame eligible is a small group who should be proud of their accomplishments. Smaller still is the list of elite players from that group who have been enshrined in that Hall. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw50_hofHeader.jpg)  
+![](https://i.ormos.uk/98/1f/981f3c60a2589ed1b4b18357893ab0336a1263e54d3fc175fbf5a08ee5def8ce.jpg)  
 
 Over the first four years, since the inception of the Pro Tour Hall of Fame, 20 players have been inducted—five each year. For the first three ballots it was mandated that five players would get in during each of those years. Starting last year the balloting was changed so that only players who appeared on 40% of the ballots would be inducted—or failing any hitting that total, the top vote getter. This could mean as few as one player could get inducted but it could also be a number in excess of five. In the end, just as in previous years, five players were inducted last year. 
 
 The 2009 class will mark the first time that the number of inductees will be smaller than previous classes. Pundits predicted that this could be a "make-up" season for players from previous ballots who had not gotten in as there was not a glut of clear-cut first ballot Hall of Famers, as there was in 2007 when the there were at least seven candidates who nearly everyone considered Hall-worthy. As it turned out, only three players will step up onto that stage in Rome and accept Hall of Fame rings, and all were new to the ballot in 2009. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw50_proCross.jpg)  
+![](https://i.ormos.uk/b1/3e/b13e5cf8cea992af265b8d552d31639897b768f62c5f483e39c3788898ca185a.jpg)  
 
 There were apparently too many candidates deserving of a chance to "catch up" for voters to reach the consensus needed to propel two of them over the 40% mark. With one exception, a very long stretch of the next finishers after the top three were all players from previous classes. Finishing fourth place on this year's ballot but missing by slightly more than six percentage points was Steve O'Mahoney-Schwartz. Behind him was the only new player to the ballot for the next twenty spots or so, Antonino De Rosa, who missed by just under nine percentage points.
 
@@ -97,19 +97,19 @@ So who did get in this year you may be wondering? Let's tackle them in reverse o
 
 Frank Karsten
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw50_frank1.jpg)
+![](https://i.ormos.uk/fa/df/fadfdee63c0d8f197a61d264714989937cf2f178691e81cb200836aeb4490d4c.jpg)
 
 Frank Karsten came onto the Pro **Magic** stage doing what he has done consistently throughout his career: posting impressive finishes and heralding in a new era of dominance for the Dutch **Magic** scene. After a 9th-place finish at the European Championships in 1999 and a 5th-place finish at Dutch Nationals, Frank found himself playing in [Brussels](https://web.archive.org/web/20090807000000/http://archive.wizards.com/sideboard/worlds2000/) on the Dutch national team alongside Jeroen Remie and Roel Dols when Kamiel Cornelissen and his brother could not attend Worlds. Propelled largely by Frank's individual 17th place finish in the main event the Dutch team would finish fourth at that event and Frank was well on his way to becoming one of the most respected competitors on the Pro Tour. 
 
 He posted respectable finishes over the next few seasons but did not improve on his first individual PT finish until 2003 in [Venice](https://web.archive.org/web/20090807000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptven03) when he quietly placed 16 in that event. His finishes steadily improved; 10th place in [San Diego](https://web.archive.org/web/20090807000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptsd04/welcome), 5th place at a team Pro Tour in [Boston](https://web.archive.org/web/20090807000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptbos03), and then finally his breakthrough Top 8 in [Nagoya](https://web.archive.org/web/20090807000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptnag05/welcome), Japan. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw50_frank2.jpg)  
+![](https://i.ormos.uk/48/e8/48e83c61ac0439f5af9d132762207a6b9c8adc90a5b5e4a96c0d659180b4c1c0.jpg)  
 
 Frank lived up to his reputation as **Magic**'s mad scientist when he came to the Rochester Drafts at PT–Nagoya with a detailed list of every card in each set ranked in order—what was dubbed "The List." Karsten had started to earn that reputation when he made the Top 8 of [Grand Prix–Zurich](https://web.archive.org/web/20090807000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpzur04/welcome)—one of six GP Top 8s in his career—with Æther [Vial](https://web.archive.org/web/20090807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vial) in his Affinity deck and changed the way people looked at the unassuming one-drop artifact forever. 
 
 Stories about Karsten have the tenor of tall tales. There is the time at [Pro Tour–Yokohama](https://web.archive.org/web/20090807000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/welcome) when he [played with a tableside bucket](https://web.archive.org/web/20090807000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/blog#6) throughout the tournament as he was stricken with a stomach ailment that made it impossible for him to very far from a receptacle at all times. He still managed to finish 10th at that event. There is little that sums up Frank Karsten better than his Top 8 Standard deck list for last year's [World Championships](https://web.archive.org/web/20090807000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds08/welcome). 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw50_frank3.jpg)
+![](https://i.ormos.uk/a8/36/a83619a287006b14f59339221e066fe1b4b5802d7e94af809794fcd95a1dcc25.jpg)
 
 Coming into the event, Frank knew he wanted to play Faeries but did not know what build he wanted to be playing. Ever the analyst, Frank took as many winning versions of the deck that he could find and statistically distilled them down to a deck dubbed [Aggregate Faeries](https://web.archive.org/web/20090807000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds08/blog2#3), which featured one [Ponder](https://web.archive.org/web/20090807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) and one [Loxodon Warhammer](https://web.archive.org/web/20090807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) in the main deck. 
 
@@ -121,7 +121,7 @@ His detailed analysis, clear and direct style of writing, and unerring attention
 
 Kamiel Cornelissen
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw50_kamiel1.jpg)
+![](https://i.ormos.uk/9b/83/9b83a327a5032f8869377f74a2cd24bf6492526ad3f36dba79e958c3cc993f55.jpg)
 
 Kamiel's first Pro Tour experience nearly resulted in a Top 8 finish but needing just one win in his last two matches at [Pro Tour–New York 2000](https://web.archive.org/web/20090807000000/http://archive.wizards.com/sideboard/article.asp?x=PTNY9900/welcome) he drew twice. The Sunday stage was just beyond his reach and he finished in 11th place. He returned to New York the following PT season for the [team Pro Tour](https://web.archive.org/web/20090807000000/http://archive.wizards.com/sideboard/event.asp?event=PTNY01) with his brothers Jesse and Stijn. The trio placed 23rd overall, and while neither of Kamiel's brothers would go on to post notable finishes on the Pro Tour, it was not long thereafter that the Cornelissen name—after remaining in relative anonymity almost since the game was released—was on the minds of **Magic** players everywhere. 
 
@@ -129,11 +129,11 @@ At [Pro Tour–Chicago 2000](https://web.archive.org/web/20090807000000/http://a
 
 Just one Pro Tour later, Kamiel and Finkel tangled again in a Top 8—this time in the semifinals of [Pro Tour–Los Angeles](https://web.archive.org/web/20090807000000/http://archive.wizards.com/sideboard/event.asp?event=PTLA01). Just 20 years old at the time, Kamiel was already being called the next Jon Finkel after he dispatched Jonny Magic but fell to Mike Pustilnik's "best rats ever" in the finals. In an interview after the event Kamiel chalked up his success to playing in qualifiers for a long time, constantly practicing and learning to eliminate mistakes from his game.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw50_kamiel2.jpg)  
+![](https://i.ormos.uk/c9/43/c943fab26e31f7a6231a0367e12d040be01f7446dd7e97a06d64e8302633556f.jpg)  
 
 While not the flashiest player on the Pro Tour, Kamiel would become one of the most consistent and methodical, posting a string of Top 16 and Top 32 finishes en route to over 300 lifetime pro points, putting him in 10th place all-time for that category. Despite his consistency, he did not post another Pro Tour Top 8 until [a team event in Seattle](https://web.archive.org/web/20090807000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptsea04/welcome) alongside fellow Dutchmen Jelger Wiegersma and Jeroen Remie as Von Dutch.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw50_kamiel3.jpg)
+![](https://i.ormos.uk/d0/46/d0462603565b4c4b641b3146c89793a20dc33dbee9da09234c434fedfe685167.jpg)
 
 Paired up against fellow **Magic** silver medalist Jin Okamoto, Kamiel finally got to hoist a trophy and cash a giant check as his team took the title. Kamiel would make two more Pro Tour Top 8s down the stretch of his career—giving him a total of five in his career—finishing in 5th place at [Pro Tour–Amsterdam](https://web.archive.org/web/20090807000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptams04) and [Worlds](https://web.archive.org/web/20090807000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds04/welcome) that year. 
 
@@ -143,7 +143,7 @@ Kamiel has always been a quiet, methodical player who has let his actions speak 
 
 Antoine Ruel
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw50_ruel1.jpg)
+![](https://i.ormos.uk/3f/86/3f866351aaf882762f19eeac0dd2c63a67d035e8c2e0b62242db19c2b032bfac.jpg)
 
 Team competition has always seemed to play a large role in the career of Hall of Fame players, and Antoine Ruel is no exception. Antoine made a name for himself on the Pro Tour scene with his Hall of Famer brother Olivier and Florent Jeudon, winning Grand Prix–Cannes as team Black Ops. That finish, combined with an 11th-place finish at [the first team Pro Tour](https://web.archive.org/web/20090807000000/http://archive.wizards.com/sideboard/article.asp?x=PTDC9900/welcome)—Antoine's PT debut—earned that team an invitation to play in the **Magic: The Gathering** Team Challenge. 
 
@@ -158,7 +158,7 @@ Antoine took down a 2nd-place finish at [Pro Tour–San Diego](https://web.archi
 In Game 2 of that match, Antoine had the mana and the opportunity to [Force Spike](https://web.archive.org/web/20090807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) a [Mana Leak](https://web.archive.org/web/20090807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) that would counter his [Duress](https://web.archive.org/web/20090807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), but declined. Kenji, thinking the coast was clear, trotted his turn-three [Psychatog](https://web.archive.org/web/20090807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) out only to have it [Force Spike](https://web.archive.org/web/20090807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike)d. There were many levels to the play as Antoine made it seem like he was considering the [Force Spike](https://web.archive.org/web/20090807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) which Kenji read as an obvious bluff. 
 
   
-![](http://wizards.com//mtg/images/daily/twtw/twtw50_ruel2.jpg)  
+![](https://i.ormos.uk/56/e0/56e00fc6cfce8e3a54db1df1fddc3a6d0370fb4b05db819bf14405ff17d942b2.jpg)  
 
 With 18 career Top 8s to his resume and a pair of wins among them, only Alex Shvartsman and Antoine's brother Olivier have reached the elimination bracket of a Grand Prix more often than Antoine. While he does not travel to as many events as his brother—and let's face it, who does?—Antoine is every bit the worldwide ambassador for the game that his brother has been. 
 
@@ -174,7 +174,7 @@ Friday Night Magic Foil Spotlight
 
 Head down to your local FNM location for a shot at August's Friday Night Magic foil: [Lightning Greaves](https://web.archive.org/web/20090807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves). 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw50_greaves.jpg)  
+![](https://i.ormos.uk/79/1f/791f8da9c0bd777fe75ed4eac2187b5edeb4f0975d80cff9d3f9203c49b0f586.jpg)  
 
 Firestarter: Hall of Fame Memories
 

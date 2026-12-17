@@ -197,7 +197,7 @@ To the untrained eye, decks that share so many cards seem like they should be ve
 
 On to the decks!
 
-![Mana Drain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Drain)
+![Mana Drain](https://i.ormos.uk/7c/1f/7c1f2ee3b55541af5716e42e23fbc41210127e7ecacf43b03a6da8423a86da08.jpg)
 
   
 
@@ -313,7 +313,7 @@ Drain decks are a good place to start if you like control decks. You will need t
 
 The sideboard of this deck is pretty sweet, and leads us into the next deck I want to talk about: [Oath of Druids](https://web.archive.org/web/20140613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids). 
 
-![Oath of Druids](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oath+of+Druids)
+![Oath of Druids](https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg)
 
   
 
@@ -534,7 +534,7 @@ If you have experience playing [Delver of Secrets](https://web.archive.org/web/2
 
 And now for something completely different:
 
-![Mishra's Workshop](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s+Workshop)
+![Mishra's Workshop](https://i.ormos.uk/e4/6b/e46bccbb2f30b3ecedfec08d491c4e3d398da04d0f7a7f761eb8b508f99c0bc2.jpg)
 
   
 

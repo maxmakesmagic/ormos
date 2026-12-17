@@ -66,7 +66,7 @@ The Lone Star State exerted its dominance on the first day. One apartment's wort
 
 Los Angeles was the first Pro Tour to implement the DCI's new "Everyone Tied for 96th Gets to Play More" Policy. Though 4-2-1 was the standard for Tours past, the new system encouraged players to play out their last round. There were many success stories about those who would have been eliminated but finished in the money, but none as amazing as Your Move Games' Junior Varsity Member Danny Mandel. 127th after seven rounds, he ended the tournament in twelfth place, pocketing $4,400.
 
-### ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/660.jpg)Great Across Formats
+### ![](https://i.ormos.uk/cf/3e/cf3eca11f1315050db5b5b8ae7ac015b2f202bc094c8867528c0b77868fbdec7.jpg)Great Across Formats
 
 Many players profess to be Limited Specialists. Some are known to be masters of constructed, but couldn't draft their way out of a wet paper sack. Three players dispelled the idea that Magic is a game composed of two camps by reaching Top 8 in back-to-back Pro Tours: Mike Pustilnik, Jon Finkel and Kamiel Cornelissen. Finkel's consistency is well-known. Mike and Kamiel make worthy rivals for him.
 
@@ -80,7 +80,7 @@ Rith may have ruled Chicago, but he met an ignoble end in the knock-down drag-ou
 
 ### To the Manor Born
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/987.jpg)
+![](https://i.ormos.uk/73/73/73739bfa0fa391414389fd2aa12162cf19a01d1d60c1a849b15f65248bbc6102.jpg)
 
 Kamiel Cornelissen isn't well known on the Tour, but he will be soon. A professional player for only a year and a half, the Dutchman has competed in only three singles Pro Tours, and his finishes go: Eleventh, Second, Second. Soft-spoken and unassuming, he is easy to pass over in favor of some of the game's more flamboyant players. However, two finals in four months have a way of putting one on the map.
 
@@ -90,7 +90,7 @@ It's hard to imagine a better end for the last Pro Tour to be held aboard the Bo
 
 ### "Many people want \[Kenichi\] to win. A lot of Japanese players can't afford to come here, so they like us to do well." - Satoshi Nakamura
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/653.jpg)
+![](https://i.ormos.uk/2d/9e/2d9e1603edb6f2a9bd3cf13781c58f158445e53740a11a7e0b67982afa797e27.jpg)
 
 Japan was well represented on Day Two. Kenichi Fujita was one match win away from a Top Eight berth, against Pro Tour perennial Satoshi Nakamura. The two are longtime friends and it was unfortunate that they had to square off. Satoshi won, and his eleventh place finish is the highest posted by any player from Asia. If not for a rules oversight in his Round 4 match against Scott Johns, the Top Eight would have been his.
 

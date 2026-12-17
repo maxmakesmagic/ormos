@@ -53,7 +53,7 @@ archive_source:
   sha256: aa7243996731b78a6d3f52130b8bd9105a1b11cf7563398048df8e184dc77b30
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a692.jpg)
+![](https://i.ormos.uk/72/1b/721b736d00300c9720f4fb6f1590b1a251fb9945367416d6b89742332d1c184d.jpg)
 
 For Borteh, this is a chance for redemption. He made Top 8 at Nationals last year, but came short of earning a spot on the team. Regardless, he showed up to Worlds anyway, and lost an unwinnable Merfolk vs. Machinehead matchup to Tom van de Logt in the finals. This is his second chance to make the National team, and many are speculating that Borteh would give the United States team the talent and experience needed to take on the likes of the Dutch or the Germans. On the other hand, Andrew Ranks should not be written off so quickly. 
 
@@ -79,7 +79,7 @@ Borteh- 0 Ranks- 2
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/usnat02/a695.jpg)
+![](https://i.ormos.uk/61/19/61193df24768a1aa209da72e17bbd6f4eeac1dff5b7551d563fae806f805e2b5.jpg)
 
 No spells were cast until Ranks had eight lands out, and played Duress. This resulted in a counter war that Ranks won. Borteh had Repulse, Circular Logic, Disrupt and a land left in his hand, and lost the Logic. With the coast clear with the exception of the card Borteh just drew, Ranks cast Probe with kicker. Borteh added Disrupt to the stack, which was paid for. Probe then resolved, and Ranks discarded swamp and Upheaval, while Borteh discarded two lands. Borteh was now up against the ropes, and Ranks got further ahead by winning a counter war over Fact or Fiction. Borteh split Counterspell/Familiar and Psychatog with two lands, and Ranks took the two-card pile. 
 

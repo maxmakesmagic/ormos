@@ -112,7 +112,7 @@ Simple. Common. Without a hint of flair. It's exactly the straightforward way wh
 
 **Grand Prix Las Vegas – Event 2 – Cranial Plating**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
+[![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 
 Scott Markeson's deck didn't stand out, exactly, when the Top 8 started. He was, after all, one of three Blue-White Affinity decks, all of which looked pretty similar. They all had [Glint Hawk](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk) Idols—one of the archetypes most important cards—they all had small artifact creatures and a few rare bombs that fit the theme.
 

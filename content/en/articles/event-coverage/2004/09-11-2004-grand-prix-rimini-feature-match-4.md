@@ -44,7 +44,7 @@ archive_source:
   sha256: e7a08a920aa676593ed92815076fe682330d057abb086879e0224cc4aeedefa9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fm9_1.jpg)
+![](https://i.ormos.uk/ab/64/ab64a918913c5a8d2132bf941cbd79541d6418cdb5fbad53b99f0eca70228f8f.jpg)
 
 Both players have one loss and Blech tried to talk Ruel into a draw but the Frenchman declined as he would still make day two if he lost which doesn't seem to be the case of the German. Ruel is running mono green [Tooth and Nail](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) and Blech is with Affinity.
 
@@ -73,7 +73,7 @@ Antoine Ruel 1 - 1 Reinhard Blech
 Blech: "Draw?"  
  Ruel: "No."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fm9_2.jpg)
+![](https://i.ormos.uk/24/a3/24a39d89fc727728e21cbf67793a6879af7d73a49f11dfb24da6c6ea440e7a6f.jpg)
 
 Both player kept their opening seven for the deciding game, and Antoine opened with [Forest](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Blinkmoth Nexus](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) and Scrying for [Cloudpost](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost), while Blech had a Nexus and a Vial followed by a turn two [Frogmite](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) along with another Vial but Ruel was able to slow him down as he had a Shaman for Blech's [Great Furnace](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace) on his third turn. The German had no third land and flashed to me his double [Thoughtcast](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast), double Plating, Hoverguard hand in disgust. Ruel had a turn four [Oblivion Stone](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Stone) and got rid of the German's board (two Vials and an [Atog](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog)) on turn five. He followed up with two Witness on the following turn, and had double Shaman when Blech finally drew a third land to cast his Ravager.
 

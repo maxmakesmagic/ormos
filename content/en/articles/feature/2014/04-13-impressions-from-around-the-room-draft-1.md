@@ -171,7 +171,7 @@ His deck from Pod 1 was a good, but not amazing deck, until he hit the third pac
 
 **7-2**
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/lee.jpg)
+![](https://i.ormos.uk/a5/c8/a5c832f32db9f08df377fdf1aceabf3d09578fd5b8733fa8907b2a1396c7bdb3.jpg)
 
 **(15) Shi Tian Lee**
 

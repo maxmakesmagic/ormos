@@ -78,27 +78,27 @@ Note that many of the planes in *Planechase* depict snapshots in time—glimpses
 
 The plane cards that come with [the four *Planechase* decks](https://web.archive.org/web/20091214000000/http://magic.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/planechase/productinfo) describe forty hot spots of the Multiverse on over twenty-five planes of existence. Some of these will be familiar to you—locations on Alara, Lorwyn, Dominaria, and others. Some of them depict obscure planes from **Magic**'s past that you may not have heard of. And other worlds you're seeing for the first time as of *Planechase*. Today we take a tour of all forty *Planechase* cards and the worlds and locations they epitomize. Traveling alphabetically by plane will take us from some familiar shards of Alara all the way to the exotic Zendikar, but *your* planar trek (at this weekend's [Release Events](https://web.archive.org/web/20091214000000/http://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/planechase-facts)) may vary.
 
-*   [Bant](http://magic.wizards.com/mtg/images/daily/arcana/259_bant_qgo5wjv80q.jpg), Alara
+*   [Bant](https://i.ormos.uk/36/22/3622209cffd1744612db5b21679369fb669cd545857b8e78d5c0a75e15302b89.jpg), Alara
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_bant.jpg)*Art by Michael Komarck*  
+![](https://i.ormos.uk/90/7b/907b34648a287adcc4b35f7f85d1baa551d35fd5bd259125d3bed328f9df03ca.jpg)*Art by Michael Komarck*  
   
 
 We kick things off here in the angel-watched fields of Bant, familiar territory with its towering castles and leotau-riding knights. Your armies will come to know the power of exalted here, a kind of instantaneous membership in the sigiled caste—and Bant-friendly creatures might even get the benefit of [Elspeth](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth)-style protection (or [myojin](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[myojin])-style, if you think back to the last time you saw divinity counters) with the chaos ability.
 
 Art director Jeremy Jarvis selected many of *Planechase's* artists for their experience illustrating those same worlds in card sets. Michael Komarck was an easy choice for illustrating this beautiful Bant scene, as he was one of the primary Bant illustrators in *Shards of Alara* block. You can see [his work](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Michael+Komarck%22]) on cards like [Finest Hour](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Finest+Hour), [Clarion Ultimatum](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clarion+Ultimatum), and [Knight of the Reliquary](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary).
 
-*   [Grixis](http://magic.wizards.com/mtg/images/daily/arcana/264_grixis_086z4dobfy.jpg), Alara
+*   [Grixis](https://i.ormos.uk/db/2a/db2a50de76ee04ecca9a7483724063b632e01c14c6ae587f44569b06a9b9f53c.jpg), Alara
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_grixis.jpg)*Art by Nils Hamm*  
+![](https://i.ormos.uk/63/7f/637fc51197e27fcb254ec1e51fc6aa8cd8791a685e0a633273980aca56ece6ff.jpg)*Art by Nils Hamm*  
   
 
 A landscape founded on the oozing strata of bygone corpses? This must be Grixis. Grixis is a prime world to try your hand at some necromancy—your appropriately colored dead creatures all gain the unearth ability as soon as you arrive here. If you roll the chaos symbol, even mighty green, white, or colorless monsters can join the zombie party.
 
 Again, Nils Hamm was one of the artists who became an expert on the grim world of Grixis—his palette and style fit with Grixis's creepy atmosphere. Just look at the titles of [some of the cards he's illustrated](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Nils+Hamm%22]): [Grixis Battlemage](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grixis+Battlemage), [Grixis Panorama](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grixis+Panorama), and [Obelisk of Grixis](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk+of+Grixis)!
 
-*   [Naya](http://magic.wizards.com/mtg/images/daily/arcana/257_naya_mtflfoggc8.jpg), Alara
+*   [Naya](https://i.ormos.uk/1c/87/1c87c1c85661fa2d295c6eed0c2ff8bc557bf12266d631b053dea304e09b0a3f.jpg), Alara
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_naya.jpg)*Art by Zoltan Boros amp; Gabor Szikszai*  
+![](https://i.ormos.uk/88/c8/88c80ef2522c427f6e94e44a8c7243124b71c85cadf0e101aa3a1b6875435745.jpg)*Art by Zoltan Boros amp; Gabor Szikszai*  
   
 
 Naya is a world of gargantuans, and planeswalking here helps you out with that hefty summoning task by letting you dump lands onto the table with reckless abandon. Then the chaos ability kicks in, letting you make a behemoth out of a [Bear Cub](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bear+Cub). (Yes, I'll draw a card from [Drumhunter](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drumhunter), thanks.)
@@ -107,18 +107,18 @@ You can see the light-filtered jungle scene illustrated by the artist team of Zo
 
 Note that plane cards for Esper and Jund are missing from *Planechase*. A travesty! But it means that there's room to grow, and it means that Alara doesn't dominate the planes available. One hopes that we'll be able to revisit plane cards sometime down the line and fill in some of those gaps!
 
-*   [The Maelstrom](http://magic.wizards.com/mtg/images/daily/arcana/259_themaelstrom_qgo5wjv80q.jpg), Alara
+*   [The Maelstrom](https://i.ormos.uk/68/2c/682cab373e981efcfab00d4a9451a50d48f54e5b22ccaa539d253052bf4a4f9b.jpg), Alara
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_The_Maelstrom.jpg)*Art by James Paick*  
+![](https://i.ormos.uk/ab/6f/ab6fdcfb8d2a3476d0c3d1a4403f71b5b8f74a3d444359453d647dfbba65e955.jpg)*Art by James Paick*  
   
 
 The Maelstrom was never a plane—it's the storm of mana that developed at the chaotic center point where all five shards of Alara overlapped. There are many more plane cards than there were [known planes of the Multiverse](https://web.archive.org/web/20091214000000/http://magic.wizards.com/magic/Magazine/Article.aspx?x=mtgcom/daily/db28), and many planes have several famous locations within them (Alara included, now that it's one plane in the aftermath of the Conflux), which is part of why *Planechase* plane cards represent regions or sites within planes rather than planes as a whole. Most planes are just too huge and diverse to be captured in the mechanics of a single card—imagine trying to confine Dominaria or Ravnica to a couple lines of rules text.
 
 So now you can planeswalk right into the middle of the Maelstrom. Just as creatures like [Fusion Elemental](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fusion+Elemental) or magics like cascade spawn off from its fierce generative energies, just arriving at the Maelstrom gives you a chance to plop down a [Darksteel Colossus](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) or [Progenitus](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus) off the top of your library.
 
-*   [Lethe Lake](http://magic.wizards.com/mtg/images/daily/arcana/264_lethelake_086z4dobfy.jpg), Arkhos
+*   [Lethe Lake](https://i.ormos.uk/94/b9/94b9ab0ed6aa118f41455c63407659855603183980c7e978686c4fb60e955611.jpg), Arkhos
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_lethe_lake.jpg)*Art by Chris J. Anderson*  
+![](https://i.ormos.uk/b3/80/b380d740d274c31fa14f6393df15986e2543edb53f24f2260aa85e253fbab24b.jpg)*Art by Chris J. Anderson*  
   
 
 Arkhos is the plane represented by the *Future Sight* card [River of Tears](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+of+Tears) (also illustrated by Chris J. Anderson). It's a dreamlike world where night and day intermingle according to its own strange internal logic—check out the delicate quality of the light in the art. Near Lethe Lake on Arkhos, memories ebb away like the current of an old stone watercourse. Most mages tend to steer clear of the psychic ravages of the Lake, but surprisingly, some seek it out, believing they need to be cleansed of all remnants of the past in order to make their minds free for new magical creations.
@@ -126,62 +126,62 @@ Arkhos is the plane represented by the *Future Sight* card [River of Tears](http
 > *"The prerequisite of originality is the art of forgetting, at the proper moment, what we know."*  
 > *—Arthur Koestler*
 
-*   [Pools of Becoming](http://magic.wizards.com/mtg/images/daily/arcana/264_poolsofbecoming_086z4dobfy.jpg), Bolas's Meditation Realm
+*   [Pools of Becoming](https://i.ormos.uk/43/9a/439a60764dad6e6f4541f9afd462197306556ce78ba96dfa7362f7603749ce89.jpg), Bolas's Meditation Realm
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_pools_of_becoming.jpg)*Art by Jason Chan*  
+![](https://i.ormos.uk/7c/e3/7ce32ce7ceeefb2b51d143e164c47bbd62753f74693f0a80a9df890e331e8541.jpg)*Art by Jason Chan*  
   
 
 Scott McGough's novels *Assassin's Blade*, *Emperor's Fist*, and *Champion's Trial* feature an enigmatic plane known only as the "meditation plane." It is a surreal, always-changing plane whose geography can mirror the thoughts and potential futures of its inhabitants. A certain fearsome, almost godlike dragon, then known by his title Emperor of Madara, used the pocket plane as a venue for meetings with his advisers. It's been a long, long time since Nicol Bolas battled Tetsuo Umezawa and lost his seat as emperor of Madara, but the ancient dragon may still travel to this plane to this day.
 
 The Pools of Becoming are brimming with magical potential, although it takes a master to control their power and put it to beneficial use. Planeswalkers may even be able to manipulate the plane's fluid potential to shape effects that are normally only available on other planes.
 
-*   [Academy at Tolaria West](http://magic.wizards.com/mtg/images/daily/arcana/262_academyattolariawest_s9a5bviq9w.jpg), Dominaria
+*   [Academy at Tolaria West](https://i.ormos.uk/fa/2f/fa2f5b5727abe3faf9c1fcace25c6c28afa15112c52f8e643edf8a79184735a1.jpg), Dominaria
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_academy_At_Tolaria_West.jpg)*Art by James Paick*  
+![](https://i.ormos.uk/f0/21/f021b78ebc76e9b74b66b0e67c076cb28581172a8697949af2ebf9328dc68041.jpg)*Art by James Paick*  
   
 
 The mist-shrouded isle of Tolaria was home to the mages' school, the renowned [Tolarian Academy](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy)—but it was [destroyed](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=destroyed) in the wake of the [massive, final spell](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=massive%2C+final+spell) of [Barrin, Master Wizard](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrin%2C+Master+Wizard). To begin to heal the wounds of Dominaria's apocalyptic past, scholars have built a new mage school, surrounding it with an artificial body of water to create a small island, and dubbing it the Academy at Tolaria West. [The new Academy](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+new+Academy) represents a renaissance of advanced learning on Dominaria, and strict rules are in place to prevent researching dangerous time magic. Here planeswalkers can immerse themselves in deep study of arcane mysteries, but not without a price. Scholars say that the moat around the Academy is there not to protect the campus, but to symbolize the [hollow vessel](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=hollow+vessel) the mind must become before the torrent of knowledge may fill it.
 
-*   [Isle of Vesuva](http://magic.wizards.com/mtg/images/daily/arcana/257_isleofvesuva_mtflfoggc8.jpg), Dominaria
+*   [Isle of Vesuva](https://i.ormos.uk/98/08/9808fd6ca2eaea2bdd2d6231a3b1c48d1f18175b6173c91a7b889ef65e5cdba3.jpg), Dominaria
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_isle_of_vesuva.jpg)*Art by Zoltan Boros amp; Gabor Szikszai*  
+![](https://i.ormos.uk/d1/2e/d12e84fb3814cc21b958c3f8753fde8fe2c3ed1fdb32a47f37d1272c19b2d392.jpg)*Art by Zoltan Boros amp; Gabor Szikszai*  
   
 
 Vesuva, a Dominarian island famous for its [doppelgangers](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=doppelgangers) and other [shapeshifters](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=shapeshifters), is a region where nothing is as it seems. The shifting illusions can produce magical doubles of visitors there, and such doppelgangers are notoriously, murderously envious of the "originals." You can see post-apocalyptic Vesuva in Boros and Szikszai's *Time Spiral* art for [Vesuva](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuva); here in *Planechase* the island is shown in a more pristine state. Note how the reflections in the water create a mirrored double of the towers and buildings of the town there.
 
-*   [Krosa](http://magic.wizards.com/mtg/images/daily/arcana/259_krosa_qgo5wjv80q.jpg), Dominaria
+*   [Krosa](https://i.ormos.uk/48/f1/48f1928c8ae6a6b7f8b7d13f7ffac14c38fdfd28039a7152c96b3c29ff6c3ae0.jpg), Dominaria
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_krosa.jpg)*Art by Steven Belledin*  
+![](https://i.ormos.uk/09/b7/09b73933f0c27e046adbfd71b78e3845fb18abea35d6cab0a5aadd0067cc006f.jpg)*Art by Steven Belledin*  
   
 
 Krosa, a forested region on the Dominarian continent of Otaria, is home to ferocious beasts and races such as the Nantuko and the centaurs. The [wake of power](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=wake+of+power) radiating outward from the [Mirari](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) artifact, planted there by the [barbarian](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=barbarian)-turned-[druid](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=druid) Kamahl, caused creatures to grow even more huge and violent. To this day the forest is a site of powerful creature-magic and amplified mana, recovering its vigor and magical potential as [greenseekers](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=greenseekers) and other druids restore it to its former glory.
 
-*   [Llanowar](http://magic.wizards.com/mtg/images/daily/arcana/257_llanowar_mtflfoggc8.jpg), Dominaria
+*   [Llanowar](https://i.ormos.uk/95/7e/957e920a441ea9c4ffbdf3ea8d98ce70ff591a82c32f2d96951917eb3ef52112.jpg), Dominaria
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_llanowar.jpg)*Art by Kev Walker*  
+![](https://i.ormos.uk/49/d2/49d2ee554daa443c440e43e51391527b0033f81bea2e210188bcbb926078cf52.jpg)*Art by Kev Walker*  
   
 
 The famous Llanowar Forest towers skyward, its broad canopies spreading in an exultant celebration of life, its vast redwood foliage almost blotting out the sun. The atmosphere of Llanowar is soaked with life energy, infusing its inhabitants with inherent powers of green magic. One of the first regions [rejuvenated](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=rejuvenated) since the impacts of Phyrexia and Karona, Llanowar remains one of the best sites for druidic training in advance of major magical undertakings—if you can convince the [elves](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=elves) not to break your bones just for treading there.
 
 Artist Kev Walker is no stranger to Llanowar, having illustrated the most recent versions of both [Llanowar Elves](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and [Llanowar Behemoth](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Behemoth). I just love the quality of light in this art—it's a sphere where neither night nor day matters as much as the dominance of *green*.
 
-*   [Otaria](http://magic.wizards.com/mtg/images/daily/arcana/262_otaria_s9a5bviq9w.jpg), Dominaria
+*   [Otaria](https://i.ormos.uk/77/27/77271f5c815dc61d21fe9db32798c991b1fbcd6a7977d4229c2cd97b2ee2ba8f.jpg), Dominaria
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_otaria.jpg)*Art by Charles Urbach*  
+![](https://i.ormos.uk/10/c9/10c99db61702e1af0b540510534a3f362fceb7970885f2ca6784c120467b5ee5.jpg)*Art by Charles Urbach*  
   
 
 This card represents a "wide shot" of the entire continent of Otaria, the setting of the *Odyssey* and *Onslaught* blocks and of the storyline of Kamahl and the [Mirari](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari). In the art you can see Cabal City, home of the famous [pit fights](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=pit+fights), and some of the area around Balshan Bay. This continent's memories of magic and power are soaked into the very land; many areas of Otaria support magic that can be cast from those memories. Some planeswalkers report that it feels as if Otaria itself yearns for its own past, aching to revisit times gone by.
 
-*   [Shiv](http://magic.wizards.com/mtg/images/daily/arcana/262_shiv_s9a5bviq9w.jpg), Dominaria
+*   [Shiv](https://i.ormos.uk/4d/e8/4de88b57a9c245ef2c28572bea69b335c6b903752e4c88ea6571ce328a57c5b2.jpg), Dominaria
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_shiv.jpg)*Art by rk post*  
+![](https://i.ormos.uk/14/9c/149c682a34fdcabce5f051ad52b9607216c5a2bddaf41fc8b085d9ce3c16bd61.jpg)*Art by rk post*  
   
 
 A region shaken by volcanoes, permeated with ash-riddled gases, and lorded over by dragons, Shiv is one of Dominaria's most red-mana-centric regions. Recently phased fully back into Dominaria by Teferi at the cost of his planeswalker spark, Shiv has a deep history that dates back to the time of the Thran, who used it as a site of the immense Mana Rig, source of the powerstones that powered their civilization. These days you'll find more [fire-throated dragons](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=fire-throated+dragons) than Thran machinery, but it can still play a key role in powering a red-mana assault.
 
-*   [The Eon Fog](http://magic.wizards.com/mtg/images/daily/arcana/259_theeonfog_qgo5wjv80q.jpg), Equilor
+*   [The Eon Fog](https://i.ormos.uk/bc/11/bc1164bd5e6875bd87450c8757b062dc2f75996e0dca335dc0ccaf58a2df2969.jpg), Equilor
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_the_eon_fog.jpg)*Art by Jaime Jones*  
+![](https://i.ormos.uk/90/cf/90cf9c4bf5c53e3b5447a271c7096b053ea56f2237f5256739b71c1bf37ae0f7.jpg)*Art by Jaime Jones*  
   
 
 Urza once said of Equilor:
@@ -191,99 +191,99 @@ Urza once said of Equilor:
 
 The plane of Equilor is unthinkably ancient, making even Urza look like a young pup when he discovered it in his fourth millennium of life. Its very geography appears worn down by time, a final, unstirring gray fog clinging to eroded rocks, all the plane's processes having completed their cycles of change long before recorded memory. Equilor is not frozen or dead; it's just *done*, a world whose journey through time appears to be complete. The subtle mysteries of this plane intrigue those planeswalkers who manage to encounter it in the remote reaches of the Blind Eternities.
 
-*   [The Æther Flues](http://magic.wizards.com/mtg/images/daily/arcana/264_theaetherflues_086z4dobfy.jpg), Iquatana
+*   [The Æther Flues](https://i.ormos.uk/65/6b/656b642aa9557eb6a6f8e16ad957a316859778be79c5b2f50878d7446563bf1a.jpg), Iquatana
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_the_aether_flues.jpg)*Art by Jason A. Engle*  
+![](https://i.ormos.uk/96/5f/965fc3bf6ce10b58876ff4d662baa86c0337d11d86a0dc51332c948b2f5ac746.jpg)*Art by Jason A. Engle*  
   
 
 Iquatana is a world whose atmosphere is almost pure æther. The æther has a strange effect on the ecosystem here; creatures tend to warp and vacillate, turning into other organisms. The world's land is an expanse of chimneys and sinkholes that vent the plasma-like æther, supporting vapor currents ridden by the dreamlike, fickle-formed creatures.
 
 Some planeswalkers visit here to attempt massive summonings, or to study the intelligent Iquati, who created the many [narcomoebae](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=narcomoebae) that float above the flues. The narcomoebae were created as living recollections, as the genealogical memory stores of the Iquati were sundered in some unknown past event.
 
-*   [Turri Island](http://magic.wizards.com/mtg/images/daily/arcana/257_turriisle_mtflfoggc8.jpg), Ir
+*   [Turri Island](https://i.ormos.uk/8b/b7/8bb778e132d3a96526cba10a669f97cdb5851355f3e92fab0fea42bbe400e2b0.jpg), Ir
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_turri_island.jpg)*Art by Raymond Swanland*  
+![](https://i.ormos.uk/ef/b7/efb7ad3e49bf8c44d6d2370474ba6b4facea5ac2c37e7dc4b352a3e164bae085.jpg)*Art by Raymond Swanland*  
   
 
 On the obscure plane of Ir is the mysterious Turri Island, a rocky isle beaten by choppy ocean waves, topped by a mountainous, rough-hewn stone fortress. This is the home of the Fomori, barbaric giants like the one seen on the *Future Sight* card [Fomori Nomad](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fomori+Nomad) (also illustrated by artist Raymond Swanland). The hulking Fomori leer over their battlements, threatening a boulder barrage toward anyone who should attempt entry—but many planeswalkers try, as the island is said to be a mana haven for summoning not only giants, but other cloudscraping creatures as well.
 
-*   [Skybreen](http://magic.wizards.com/mtg/images/daily/arcana/262_skybreen_s9a5bviq9w.jpg), Kaldheim
+*   [Skybreen](https://i.ormos.uk/2a/b9/2ab9f734c69ec301c5512e973ad32b9ff347d8cea009c3fc06de42de6cb6953b.jpg), Kaldheim
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_skybreen.jpg)*Art by Wayne England*  
+![](https://i.ormos.uk/74/f3/74f3cba6591c87512d08a871c631eeee5176c5d52038321d28bea66747eba51c.jpg)*Art by Wayne England*  
   
 
 Skybreen, a blizzard-wracked mountain range on the plane of Kaldheim, is no place for the meek to visit. The scouring winds tear at gear and skin alike; the frigid temperatures congeal the blood and generate a frosty deterrent to magic; ice sheets, as sharp as straight razors, slice up travelers and form blind cliffs in the constant blizzards. The primitive barbarian race that survives here is not known for its hospitality or reasoned discourse; they practice both surgery and diplomacy with axes.
 
-*   [Minamo](http://magic.wizards.com/mtg/images/daily/arcana/259_minamo_qgo5wjv80q.jpg), Kamigawa
+*   [Minamo](https://i.ormos.uk/05/28/0528df71e32b1c536027b6efc85c51971277436b06fb912c7bcef8e80fbba13d.jpg), Kamigawa
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_minamo.jpg)*Art by Charles Urbach*  
+![](https://i.ormos.uk/81/78/8178843437a9f85f2f771c760757d82a5840e1d3eed46978c14b5580810e3852.jpg)*Art by Charles Urbach*  
   
 
 The Minamo "campus" in Kamigawa floats in the misty air over a waterfall, supported by columns of water and sturdy magic. Arcane magic flows as steadily at this [School at Water's Edge](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=School+at+Water%27s+Edge) as the great river pouring over the falls, producing chains of spellcraft that decorate the floating islands. The location is a favorite of blue mages, although any planeswalker looking to choreograph a dance of swift magical steps is sure to enjoy his or her stay here.
 
-*   [Sokenzan](http://magic.wizards.com/mtg/images/daily/arcana/262_sokenzan_s9a5bviq9w.jpg), Kamigawa
+*   [Sokenzan](https://i.ormos.uk/89/ef/89ef584c117465678319074c588965823b9e8613249e44eef53b2f41a00dbb46.jpg), Kamigawa
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_sokenzan.jpg)*Art by Brian Snoddy*  
+![](https://i.ormos.uk/04/39/043994e379571e7e5bde42b97b73c17afff314d94a7b60565ebf86d0b98e8159.jpg)*Art by Brian Snoddy*  
   
 
 In contrast to the serene halls of [Minamo](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo) are the daggerlike peaks of the Sokenzan mountain range. The impossibly steep crags and treacherous snowfields of the Sokenzan Mountains have hosted countless battles among the akki, barbarian warlords, and fierce frost ogres who lurk there. If you travel there, be prepared for either avalanche or ambush; it's said that although many trails lead into Sokenzan, none lead out.
 
-*   [Goldmeadow](http://magic.wizards.com/mtg/images/daily/arcana/259_goldmeadow_qgo5wjv80q.jpg), Lorwyn
+*   [Goldmeadow](https://i.ormos.uk/de/21/de21f7be1f1be93c5f15b704d47a0ccb74a706640313157cdd1fdd14b9daaad4.jpg), Lorwyn
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_goldmeadow.jpg)*Art by Warren Mahy*  
+![](https://i.ormos.uk/47/cb/47cb82265ec5a3013f0e86510530dfd473a28a05ea5cc0e19c17e1ab5289da56.jpg)*Art by Warren Mahy*  
   
 
 Goldmeadow and the fields around the clachan are such a perfect union of golden sun and green grass that they've been a sanctuary for springjacks for as long as anybody can remember. Kithkin jackherds admit that the beautiful, rolling pastures do tempt packs of boggarts to happen by and steal a springjack now and again, but the knights of Kinsbaile and Cloverdell appreciate the loyal, strong Goldmeadow stock.
 
 Artist Warren Mahy worked as a designer and sculptor for Weta on the *Lord of the Rings* movies, and provided much of the storybook look for cards throughout the *Lorwyn* and *Shadowmoor* blocks.
 
-*   [The Great Forest](http://magic.wizards.com/mtg/images/daily/arcana/257_thegreatforest_mtflfoggc8.jpg), Lorwyn
+*   [The Great Forest](https://i.ormos.uk/42/61/42610af33d49f65922e4644fb7e4ce0308b21f25cf72797ce031ecd28afb978b.jpg), Lorwyn
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_the_great_forest.jpg)*Art by Howard Lyon*  
+![](https://i.ormos.uk/54/9e/549e9ae8ad9247623b1e527996799be70251a285a6c31e25baa8cffca6789520.jpg)*Art by Howard Lyon*  
   
 
 The Great Forest of Lorwyn, a seemingly endless expanse of stout-trunked oaks and other mighty trees, is also a grove of the Rising, a protected birthplace of treefolk. Some of Lorwyn's most famous treefolk warriors and shamans, such as [Doran, the Siege Tower](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower), originated here, and some of that sturdy oak and rowan attitude graces any who travel here. If you remain perfectly still, you may be able to hear the trees gossiping among one another; then again, by remaining perfectly still in the Great Forest, you might be asking to be taken for a sapling, and have your roots fertilized by the seedguides. Take that as you will.
 
-*   [Velis Vel](http://magic.wizards.com/mtg/images/daily/arcana/257_velisvel_mtflfoggc8.jpg), Lorwyn
+*   [Velis Vel](https://i.ormos.uk/c0/c2/c0c2f4058c2b819720066340de0e628fa1b0227ea78cc6a2faa274d18ecb19df.jpg), Lorwyn
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_velis_vel.jpg)*Art by Terese Nielsen*  
+![](https://i.ormos.uk/e4/fb/e4fb483c19c95f0a834dc36d7e7694438b54cce657fcfb7eafc0db4df91c388b.jpg)*Art by Terese Nielsen*  
   
 
 Velis Vel is the legendary cavern of the changelings, the place to which many of that reflexively chameleonic race return once per year. On that day, as rays of sunlight penetrate the chamber through cracks in the ceiling, its walls glint and glimmer with the same quality as changeling's mutable skin. The crystalline halls of Velis Vel can have strange effects on other creatures, especially those with racial kinship, giving entire races newfound powers—but only while inside the cavern. There's an unwritten understanding among planeswalkers that no Slivers should be summoned within Velis Vel, for fear of causing an ecological catastrophe within Lorwyn's underground.
 
-*   [Cliffside Market](http://magic.wizards.com/mtg/images/daily/arcana/264_cliffsidemarket_086z4dobfy.jpg), Mercadia
+*   [Cliffside Market](https://i.ormos.uk/3b/6e/3b6ecd25205b05314d0be71135d65fd76552317a8378427f255791ccd30fe504.jpg), Mercadia
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_cliffside_market.jpg)*Art by Matt Stewart*  
+![](https://i.ormos.uk/41/90/4190fd7b5b16e8f80dc0ceea24fb891636bed86a59d0aa3b2bb70df8a5a10d5d.jpg)*Art by Matt Stewart*  
   
 
 When you come to Mercadia, get ready to do some trading. The [High Market](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Market) is open all day and night, year-round, and it's easy to drive a hard bargain. Then again, it's also easy to get stiffed by a fellow planeswalker in a deal gone very, very wrong. If I were you, before I headed to Mercadia, I'd cast [Invulnerability](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invulnerability) on my coin purse. And my back.
 
 Mercadia City resides on a huge, inverted mountain that balances on its peak, and this is where the Market resides. As you can see in Matt Stewart's art, the architecture and dress of the region takes artistic influence from a mixture of Persian and Elizabethan sources.
 
-*   [Glimmervoid Basin](http://magic.wizards.com/mtg/images/daily/arcana/262_glimmervoidbasin_s9a5bviq9w.jpg), Mirrodin
+*   [Glimmervoid Basin](https://i.ormos.uk/7d/79/7d79dfaf4cfd9d6d3d3879f394ade3e760c76244e6a7391accccaf5b639f910f.jpg), Mirrodin
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_glimmervoid_basin.jpg)*Art by Lars Grant-West*  
+![](https://i.ormos.uk/ff/9a/ff9af084fffed54f6bc7a204341238fb559a9d90f38f11d8e33a38df8d51f238.jpg)*Art by Lars Grant-West*  
   
 
 On the metal world of Mirrodin, the closest thing to a desert is the Glimmervoid, an expanse of mirror-like metal hexagons. Thanks to the reflective qualities of the landscape, a spell can double, triple, or even [radiate](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=radiate) in dozens of directions as its targets demand. In some cases, even creatures can find themselves magically reflected in the glassy hexes—which can be handy for planeswalkers looking to build up an army in a hurry.
 
-*   [Panopticon](http://magic.wizards.com/mtg/images/daily/arcana/259_panopticon_qgo5wjv80q.jpg), Mirrodin
+*   [Panopticon](https://i.ormos.uk/ca/f0/caf0e1444d832f5886b85321351090d66596427cf52074edbc3caa255a18708c.jpg), Mirrodin
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_panopticon.jpg)*Art by John Avon*  
+![](https://i.ormos.uk/14/53/1453cb42a662c983ba94bbdf38b4c6093e5f9e3ee33ef40fc53c28cf2f5edc89.jpg)*Art by John Avon*  
   
 
 Deep in Mirrodin's hollow center stands a strange "mage's tower" called Panopticon. Panopticon is surrounded by huge pillars of mycosynth, a fungus-like metal that grows from Mirrodin's interior surface toward the plane's mana core. [Memnarch](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch) spent centuries magically monitoring the ecosystem of the plane from this hidden surveillance tower, and planeswalkers who travel here can take advantage of its powers of near-universal perception.
 
-*   [Fields of Summer](http://magic.wizards.com/mtg/images/daily/arcana/264_fieldsofsummer_086z4dobfy.jpg), Moag
+*   [Fields of Summer](https://i.ormos.uk/25/b3/25b390a9a33f39c6d55e024d59c6af7be12ca69c6342f707e647916fda41352e.jpg), Moag
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_fields_of_summer.jpg)*Art by Daniel Ljunggren*  
+![](https://i.ormos.uk/84/2f/842fc3a3e0c68b44b67986dc60f258a48c4cf09d4e1beec3adbad990520896a9.jpg)*Art by Daniel Ljunggren*  
   
 
 According to Lynn Abbey's novel *Planeswalker*, Moag is "a truly hospitable world with abundant, rich soil, a broad swath of temperate climates and a wealth of vigorous cultures." Urza and his traveling companion Xantcha spent a few peaceful decades there, and indeed the natural recuperative properties of the plane may be unmatched.
 
-*   [Feeding Grounds](http://magic.wizards.com/mtg/images/daily/arcana/257_feedinggrounds_mtflfoggc8.jpg), Muraganda
+*   [Feeding Grounds](https://i.ormos.uk/4e/19/4e19d307f36097cc166085af4d33b1df4156037b3657883d85cb2a0cdaa068d0.jpg), Muraganda
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_feeding_grounds.jpg)*Art by Matt Stewart*  
+![](https://i.ormos.uk/e0/75/e0752a623576c1f9e483947b2dac3ea99ac769d8b5604e5ab7056c86652502a4.jpg)*Art by Matt Stewart*  
   
 
 The only things we know about the plane of Muraganda come from two *Future Sight* cards: [Muraganda Petroglyphs](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda+Petroglyphs), which depicts primitive cave etchings, and the flavor text of [Imperiosaur](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperiosaur):
@@ -292,121 +292,121 @@ The only things we know about the plane of Muraganda come from two *Future Sight
 
 Muraganda's steaming, primordial jungle seems naturally suited to enormous reptilian beasts. You probably won't be surprised to find not only that your instinct-driven, from-the-gut red and green magic is easier to cast, but also that the plane exerts natural selective pressure on its inhabitants to grow momentous in size and strength.
 
-*   [The Fourth Sphere](http://magic.wizards.com/mtg/images/daily/arcana/264_thefourthsphere_086z4dobfy.jpg), Phyrexia
+*   [The Fourth Sphere](https://i.ormos.uk/e5/15/e5154535b2a5b4c073b9c2ec0034d4274290e1aa4d194e157fd9f67c9ea5d801.jpg), Phyrexia
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_the_fourth_sphere.jpg)*Art by Dave Kendall*  
+![](https://i.ormos.uk/2b/de/2bde74d305ccc70dc68ee44a846b6542043e1a2dbcaa59f5c0203012e0dab1a7.jpg)*Art by Dave Kendall*  
   
 
 The dreaded Phyrexia, a plane overrun with creatures of foul artifice fused with twisted flesh, is at once one of the Multiverse's most unstoppable forces and one of its most horrifying places. Phyrexia is divided into nine nested spheres, each with a different grisly role. The fourth sphere of Phyrexia was both killing field and testing ground, where unnatural creations were set loose into a hellish artificial ecosystem to see which of them survived. If your circuitous route takes you here, prepare your minions for a hellish fight, and prepare yourself for casualties. Most planeswalkers will want to prepare to planeswalk *away*, as drawing the attention of Phyrexia can bring only doom. Check out the art by Dave Kendall, one of the most delightfully twisted minds illustrating for **Magic** today—you can see [other pieces](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Dave+Kendall%22]) of Dave's set in places like Grixis, Shadowmoor, and the fouler parts of Terisiare.
 
-*   [Sea of Sand](http://magic.wizards.com/mtg/images/daily/arcana/264_seaofsand_086z4dobfy.jpg), Rabiah
+*   [Sea of Sand](https://i.ormos.uk/84/2a/842a077ba4d806a99424074f445e543921f5418237a200e29ac1bb67618e167b.jpg), Rabiah
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_sea_of_sand.jpg)*Art by Jim Nelson*  
+![](https://i.ormos.uk/09/23/0923dc7eaed99fb7a195acc7eb9eeaeea83bbbd713c76fc7ade3b7f78c4835ba.jpg)*Art by Jim Nelson*  
   
 
 The Sea of Sand is a sun-blasted, interminable desert residing somewhere in Rabiah. Whether you come upon a lush oasis or merely trudge all day toward the shimmering *mirage* of one (which, of course, will turn out simply to be yet more parching sand) is largely up to the whims of fate. Rabiah the Infinite was the setting of the *Arabian Nights* expansion, a mass of planes each of which is a story in itself. Bring a reliable compass, or else you're likely to become a bleached skeleton, and then just a sand dune among infinite others.
 
 *   [Stronghold Furnace](http://magic.wizards.com/mtg/images/daily/arcana/262_strongholdfurnace_s9a5bviq9w%20.jpg), Rath
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_stronghold_furnace.jpg)*Art by Jim Pavelec*  
+![](https://i.ormos.uk/0a/97/0a97407f208c8c136dda140a55bd4331ade38fb32a9197792820a098dea4963b.jpg)*Art by Jim Pavelec*  
   
 
 This is the magma-powered furnace that fuels [Volrath's Stronghold](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volrath%27s+Stronghold) on the plane of Rath. The heat here is blistering; woe to any planeswalkers who attempt to battle here, for they'll find their injuries magnified by the skin-melting heat of the very air, not to mention the touch of the lava itself. The magma channels that wind through the furnace spit geysers of molten stone at random; take care that you don't find yourself in their trajectory. However, if one could somehow harness the overwhelming heat and pressure of these caverns, as Volrath himself once did, the power would be great indeed.
 
-*   [Agyrem](http://magic.wizards.com/mtg/images/daily/arcana/262_agyrem_s9a5bviq9w.jpg), Ravnica
+*   [Agyrem](https://i.ormos.uk/df/b7/dfb7c4cbd1987f4670c11cb537d05e85050f1f774290b4e7a6d445c152ad2f2d.jpg), Ravnica
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_agyrem.jpg)*Art by Todd Lockwood*  
+![](https://i.ormos.uk/31/0e/310eeedb0911faea3abb60192b6ed882f81fada6b67fb5065d62ee60133fc8c0.jpg)*Art by Todd Lockwood*  
   
 
 The ghosts of Ravnica's dead linger. Agyrem, commonly known as the [Ghost Quarter](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter), is an area of that city-plane where many spirits have collected, going about their business like nothing was amiss—except that they're dead. Planeswalkers who travel here may notice the spectral phenomena in the area; you may find that your creatures return to you instead of rotting in the dirt. You may even notice that the strictures and laws surrounding the tattered Guildpact still have power to prevent conflict in that district.
 
-*   [Izzet Steam Maze](http://magic.wizards.com/mtg/images/daily/arcana/262_izzetsteammaze_s9a5bviq9w.jpg), Ravnica
+*   [Izzet Steam Maze](https://i.ormos.uk/d7/46/d74685723860d7e916d5a433d95c027da65f2c80d17723e267025de1041ea1c1.jpg), Ravnica
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_izzet_steam_maze.jpg)*Art by Franz Vohwinkel*  
+![](https://i.ormos.uk/26/fd/26fd6969d9cbcf2e36bb7a1d75ef8ff3d8ef6e1a71d0f06cb1cff21057878500.jpg)*Art by Franz Vohwinkel*  
   
 
 The Izzet guild wears many hats—esoteric experimenters, reckless magewright-engineers, elementalist puzzle-solvers—but one of their chief roles is the responsibility of keeping Ravnica's infrastructure functioning. The Izzet have networks of steam tunnels below the city, laden with pipeworks designed to conduct crucial materials and crackling energies where they're needed. To be sure, wild Izzet magic powers much of the machinery, and the rules are simply *different* down here than they are up on street level. You may find your spellcraft more efficient, more energetic, more *cranked up*, to a degree you've never evoked before. But be careful: other planeswalkers may experience similar gains in thaumaturgical performance; and will surely use it against you.
 
-*   [Undercity Reaches](http://magic.wizards.com/mtg/images/daily/arcana/259_undercityreaches_qgo5wjv80q.jpg), Ravnica
+*   [Undercity Reaches](https://i.ormos.uk/4e/43/4e4305bd7c4ddffcb84ca6f6e2b374de51805d4561acf3a9950c8865080fdb92.jpg), Ravnica
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_undercity_reaches.jpg)*Art by Stephan Martiniere*  
+![](https://i.ormos.uk/e4/7a/e47a6f8a4b2b1cb423b53ad263e98166a34f407a0aabfd43c945421a785f3341.jpg)*Art by Stephan Martiniere*  
   
 
 Not all of Ravnica's subterranean levels belong to the Izzet, however. The sun-eschewing tunnels, forgotten catwalks, strangely well-maintained sewer lines, and shadow-belurked (yeah, *belurked*) passageways hold secrets that only a certain other guild can fathom, secrets that the minds of the common streetfolk will never absorb. If secrets had a natural habitat, this would be *it*—and so that is exactly where you go to prey upon those lore-engorged (yeah, *engorged*) whispers. Secrets are the very foundations of Ravnica; slink among them and enjoy the new edifices raised in your own mind.
 
 Plus, this plane card represents something more. It's new Ravnica art by Stephan Martiniere. Just *look*, man. LOOKY.
 
-*   [The Hippodrome](http://magic.wizards.com/mtg/images/daily/arcana/259_thehippodrome_qgo5wjv80q.jpg), Segovia
+*   [The Hippodrome](https://i.ormos.uk/d5/ba/d5bac86cbbba10a1759deab61ce45821475a7b72cbe2e2f4f507b2ae95331ae0.jpg), Segovia
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_the_hippodrome.jpg)*Art by Steve Argyle*  
+![](https://i.ormos.uk/ca/32/ca32612d25f8f4fc83d8649ed7bccba037f5ce07b09ec1add447b24d2c020071.jpg)*Art by Steve Argyle*  
   
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_segovian.jpg)
+![](https://i.ormos.uk/c3/9d/c39d795c98aa9eea41db244f1066c6c64265fc4d74ddd86c7dd8b6bf878999d9.jpg)
 
 The riddle of the [Segovian Leviathan](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Segovian+Leviathan), a massive sea creature that overshadows Segovian whales yet that somehow only weighs in at a meager 3/3, has been conclusively solved. The answer is that Segovia is a miniature plane, about a hundredth the scale of a regular plane of the Multiverse, and so its immense Leviathan is merely the size of a Dominarian elephant. Here we have the Hippodrome, an arena for chariot races, where the tiny Segovians zoom around its tiny oval, occasionally losing their tiny lives in the surprisingly brutal spectator sport. Travel here, and expect to get [shrunk](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=shrunk) down to size, just like the locals.
 
 It's hard to show "tiny" without showing something for scale, and everything in Segovia is tiny—nothing huge to compare its little inhabitants to. So artist Steve Argyle used a simulated tilt-shift technique in the art, narrowing the focus to a tight, sharply-detailed region in the center and blurring rapidly toward the edges, creating an effect that makes its subject look [strangely miniature](http://en.wikipedia.org/wiki/Tilt-shift_miniature_faking). It's a striking effect, quite well executed—nice job, Steve!
 
-*   [Sanctum of Serra](http://magic.wizards.com/mtg/images/daily/arcana/259_sanctumofserra_qgo5wjv80q.jpg), Serra's Realm
+*   [Sanctum of Serra](https://i.ormos.uk/12/ca/12ca734436b171ee15e94f16f0af7d42e82570cfaad815701c0b8e0f47e5ecb2.jpg), Serra's Realm
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_sanctum_of_serra.jpg)*Art by Rob Alexander*  
+![](https://i.ormos.uk/a9/33/a9330648a318731bb041094d4ff3e4fb3cab06e3202b470f1ce44ae4187a48c9.jpg)*Art by Rob Alexander*  
   
 
 Created on the foundations and principles of white mana by the planeswalker Serra, this world is an ultimate refuge from pain and misery. Urza fled here to escape the marauding Phyrexians, but in their pursuit they caused Serra's Realm to become tainted with black mana. Serra herself was forced to flee her Realm as it began to [collapse](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=collapse) under the corruption. If you visit this world in a game of *Planechase*, intending to recuperate among its heavenly [drifting meadows](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=drifting+meadows) and unending sunrise, do make sure to keep track of your belongings as you exit.
 
-*   [Raven's Run](http://magic.wizards.com/mtg/images/daily/arcana/264_ravensrun_086z4dobfy.jpg), Shadowmoor
+*   [Raven's Run](https://i.ormos.uk/64/44/6444fc955e8c7966bcfa1d1d6753c68c4db2142a76dd448f85dfbade189ca9ce.jpg), Shadowmoor
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_ravens_run.jpg)*Art by Omar Rayyan*  
+![](https://i.ormos.uk/43/52/4352bcadeac292bc2940b5ad54ba2aec41d3a1fd92d10b0b6e57f6e8e4b8b9c8.jpg)*Art by Omar Rayyan*  
   
 
 If you visit Shadowmoor, the creepily charming night-cycle of the plane of Lorwyn, you should of course expect mischief—but it's not the mischief of a mislaid springjack-saddle or a stolen rambleberry pie. Shadowmoor's mischief is malicious—prepare yourself for a mislaid finger or a stolen *daytime*. Here in the lurid moonlight of Raven's Run, the gloomy forest once known as Wren's Run, your creatures will take on a malevolent cast, and you'll occasionally be able to commit dire trickery upon the forces of your foes. Take the art of Omar Rayyan, also the artist of such Shadowmoor ghoulies as [Cemetery Puca](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cemetery+Puca) and [Mistmeadow Skulk](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistmeadow+Skulk), as inspiration as you travel through the storybook night.
 
-*   [Eloren Wilds](http://magic.wizards.com/mtg/images/daily/arcana/257_elorenwilds_mtflfoggc8.jpg), Shandalar
+*   [Eloren Wilds](https://i.ormos.uk/da/75/da751d022b5e0d8c7f19445e94f024f176df5558bafb9049e1fcb42fd26b847f.jpg), Shandalar
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_eloren_wilds.jpg)*Art by Darrell Riche*  
+![](https://i.ormos.uk/d6/dd/d6dd563bd6c1827b6d50c9d160027241112570c70ae939192246bbea7da98c3a.jpg)*Art by Darrell Riche*  
   
 
 The plane of Shandalar has no fixed location in the Multiverse, instead wandering an irregular course through the Blind Eternities. Shandalar is rich in mana, so planeswalkers covet control over locations such as the Eloren Wilds, a land of riotously overgrown fields of wildflowers and other flora. Innocuous though they may seem, the Eloren Wilds harbor dangers to spellcasters: magical barbed vines that can quickly tighten around a roughly-humanoid-sized object and "lose" it forever.
 
-*   [The Dark Barony](http://magic.wizards.com/mtg/images/daily/arcana/264_thedarkbarony_086z4dobfy.jpg), Ulgrotha
+*   [The Dark Barony](https://i.ormos.uk/39/fb/39fb88f226b3ee13889a851d688fb8947e7bfafb96c4cbd284889be0ec4dd6d5.jpg), Ulgrotha
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_the_dark_barony.jpg)*Art by Pete Venters*  
+![](https://i.ormos.uk/40/5d/405d1f6e78fc798bedb53b7bec22fd6e632e33daf4b9431ac3c1a776492331a1.jpg)*Art by Pete Venters*  
   
 
 On the plane of Ulgrotha, the vampire known as [Baron Sengir](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baron+Sengir) controls a whole region of tightly clustered small villages, cast in perpetual night: The Dark Barony. [Castle Sengir](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Sengir) looms over this region, symbolic of the Baron's rule. The art, fittingly by the artist of most of the Sengir family's cards in *Homelands,* Pete Venters, shows the Barony from the point of view of one of the castle's balconies. Travel to this world only if you're prepared to take the reins of the Barony for yourself, dispensing edicts and mind-destruction effects with power-mad abandon.
 
-*   [Immersturm](http://magic.wizards.com/mtg/images/daily/arcana/257_immersturm_mtflfoggc8.jpg), Valla
+*   [Immersturm](https://i.ormos.uk/9b/dc/9bdc0c0e8c8f35c74cd9ffea3b81ae39a0ad4cf45f8d79eed795ad2e069938fb.jpg), Valla
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_immersturm.jpg)*Art by Raymond Swanland*  
+![](https://i.ormos.uk/e6/37/e637e48d2bf887b8e06a0935b62412a330b1cf7c43c46ad022b020ece2c20ec5.jpg)*Art by Raymond Swanland*  
   
 
 The Immersturm is the continual storm of war, chaos, and lightning that rages across a plane called Valla. The combatants strike back and forth with lightning's fury, forever falling and returning for another assault, the clang of sword-clashes and the death-screams of the vanquished rolling incessantly along the bellies of thunderstruck clouds. You'll be amazed at the change in your own creatures here; bloodthirsty shouts will coincide with the buzzing æther of your summonings as your trusty forces inherit Valla's inbuilt warrior spirit.
 
 I think artist Raymond Swanland earns the *Planechase* "worked hard for the money" award here—check out the incredible detail in that mass battle scene. (Anyone care to count warriors? Ever since [Xantid Swarm](https://web.archive.org/web/20091214000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/askwizards/0507), I'm out of that gig.)
 
-*   [Naar Isle](http://magic.wizards.com/mtg/images/daily/arcana/262_naarisle_s9a5bviq9w.jpg), Wildfire
+*   [Naar Isle](https://i.ormos.uk/26/1a/261af04570f12bbe197a810a652fe5be03fe8e146e11ebea45ea1af2f96dd374.jpg), Wildfire
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_naar_isle.jpg)*Art by Mark Zug*  
+![](https://i.ormos.uk/82/21/822149acaad7472f2fbfc3887c252d7706921bcff4a257e367213ce500accc4c.jpg)*Art by Mark Zug*  
   
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_cross.jpg)
+![](https://i.ormos.uk/dd/a7/dda73120a248b6bd1a2a3e22d22a09f02de84bd29bc2e42d8a28c33b442b77ef.jpg)
 
 You've already met the [Shah of Naar Isle](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shah+of+Naar+Isle) in *Future Sight*, the efreet-lord who rules this brass-towered city-state afloat on a sea of lava. Now you can visit the flame-drowned plane of Wildfire itself—oh goody!—and meet its Emberwilde order of djinns and efreet, and beg their leave to protect you from the plane's periodic tides of raw fire. Seriously, this is not a world to visit for a relaxing vacation; there isn't even all that much interesting planar study to do. The only fun thing to do on Wildfire is to pad your life total and then chase your planeswalker enemies here, and watch them suffer under the Shah's fiery whims.
 
-*   [Murasa](http://magic.wizards.com/mtg/images/daily/arcana/257_murasa_mtflfoggc8.jpg), Zendikar
+*   [Murasa](https://i.ormos.uk/e4/17/e4170968d960a3b7c59f407f70990763501fa2e87b328e7d2f91833654121666.jpg), Zendikar
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_murasa.jpg)*Art by Jung Park*  
+![](https://i.ormos.uk/5b/42/5b424b69d8613d552a5d296d1fb363afd49afbc6e5633750788a1e76903f076b.jpg)*Art by Jung Park*  
   
 
 At last we come to Zendikar, a vibrant new world to explore. As *Zendikar* previews begin next week, I don't want to say too much about this world yet, but rest assured that there's *plenty* to dig into—there's over thirty thousand words in the *Zendikar* style guide alone, not even counting the art. For now, suffice it to say that Murasa is a continent on the plane of Zendikar, and it looks like the art above, and you'll learn more—much more—very soon.
 
-*   [Tazeem](http://magic.wizards.com/mtg/images/daily/arcana/267_tazeem_s217szm4o1.jpg), Zendikar
+*   [Tazeem](https://i.ormos.uk/a7/ff/a7ff6170db3165d1e5775466c6dfa5cb870f04a970b7b54b3055bbfd28ea555b.jpg), Zendikar
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_tazeem.jpg)*Art by Vincent Proce*  
+![](https://i.ormos.uk/fb/eb/fbeb72c92ff6387ba894cd3f0baf8b1350f4841ce71ba073fa1acedc6fee9e1f.jpg)*Art by Vincent Proce*  
   
 
 What's this? A forty-first plane card, representing another glimpse of Zendikar, with art by one of *Zendikar's* concept artists? It's true—but Tazeem is not available in any of the *Planechase* decks themselves. It's a [promo card](https://web.archive.org/web/20091214000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/267) available at the *Planechase* release events this weekend, September 4-6, 2009.
 
-![](http://wizards.com//mtg/images/daily/stf/stf54_product.jpg)
+![](https://i.ormos.uk/dc/56/dc56962d4731e2292749012b85dc04fd8353abe34ce12bef13deaf3da6db645a.jpg)
 
 No Letter of the Week today, as I'm way over my word-count and a game of *Planechase* is firing up with some of my buddies here in the office. But tune in to next Wednesday's Savor the Flavor article, as an important Zendikar-related question that many of you have been asking will be answered.

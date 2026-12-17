@@ -1291,7 +1291,7 @@ Shouta had a clear plan for his draft – flying, flying, and more flying. The o
 
 If you happen to be attending Grand Prix-Phoenix this weekend you might be able to tempt some of the same players to another round of Two-Headed Giant Booster Draft. As many as 10 players from Japan will be in attendance this weekend, including most of the players from my draft. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptams04/fm16_1.jpg"><br><i>Ken-ichi Fujita, a veteran of Japanese Nationals.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a7/00/a7003ef78377db6fb8f966a5fc4482dfa5bb8bb7f8e626f164bf958b545edd33.jpg"><br><i>Ken-ichi Fujita, a veteran of Japanese Nationals.</i></td></tr></tbody></table>
 
 One player who will not be attending is Ken-ichi Fujita. Fujita, who won Grand Prix-Tokyo way back in 1997, played in his 11th straight Japanese Nationals this past weekend – pretty much the only tournament he still plays in, although he does still play **Magic** for fun with his friends. In fact, he was urging Akira Asahara to concede in the final round of the Swiss so they could go play some fun games with Masashiro Kuroda. I had been hoping to do a feature with Fujita about all the Standard decks he had played over the course of the 11 years, but Fujita laughed at the prospect of remembering all the decks he had played.
 
@@ -1376,7 +1376,7 @@ This was really hard for me to figure out … sort of. I know that there has bee
 
 The first three votes I would cast were never in doubt for me, with two of them repeat votes from last year. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnor01/a732.jpg"><br><i>Rob and Dave could be joining fellow YMGer Darwin Kastle in the Hall of Fame.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6d/81/6d8160ce62cc57d985d10ce15e2597e92f21d20a62aa4f109df01f0a30842831.jpg"><br><i>Rob and Dave could be joining fellow YMGer Darwin Kastle in the Hall of Fame.</i></td></tr></tbody></table>
 
 **Dave Humpherys  
  Scott Johns  
@@ -1394,7 +1394,7 @@ I remember playing one game against Bob at Grand Prix-Philadelphia and I was con
 
 My first four votes were easy but the last one that stymied me. There were so many players who I could not only justify voting for but that I wanted to see standing on the dais in Paris sporting some shiny new hardware. In the end there was no one I wanted to see up there more than Steve O.
 
-<table><tbody><tr><td><img src="https://www.wizards.com/sideboard/images/ptsd02/a893.jpg"><br><i>Steve OMS was integral in shaping the New York Magic scene.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4d/b9/4db97c99bf1fe7a78b88e80da4997fd74cb6c704e508b37d67d9df2774c741f7.jpg"><br><i>Steve OMS was integral in shaping the New York Magic scene.</i></td></tr></tbody></table>
 
 **Steve O'Mahoney-Schwartz**
 

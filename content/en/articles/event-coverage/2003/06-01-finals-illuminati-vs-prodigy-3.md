@@ -46,7 +46,7 @@ render_recovery: []
 ---
 As the competitors were warming up for this final match our illustrious Head Judge, Nat Fairbanks, comes by the table to quickly cover the rules. He reminded the players that this is the final match, best two out of three, untimed.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gppit03/a934.jpg)
+![](https://i.ormos.uk/7f/25/7f25166ae3acac68f91b6db662d8bc4ebcfe7c6cb06e7c794520096c20229b3a.jpg)
 
 "We'll have a nice four course meal, then come back and start this," Alex commented before the match started.
 
@@ -66,7 +66,7 @@ The pace of the match slows considerably here, as Alex plays a morph and swings 
 
 "End of your turn I'll cycle [Gempalm Polluter](https://web.archive.org/web/20030601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Polluter)," Alex says as Manny passes the turn back. He draws for the cycle and then for his turn. "Oo, drawing cards is so good," he finishes.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gppit03/a932.jpg)
+![](https://i.ormos.uk/79/38/7938e724a5bad4aafa9041066fa4258d88e73c196e5d17efc2596eff372ed83d.jpg)
 
 After Alex swings with his creatures a debate takes place. "Maybe I'm wrong," Manny finally concedes when the judge sides with Alex. A minor debate over life totals ends up in Alex's favor. Manny's life total is down to six.
 

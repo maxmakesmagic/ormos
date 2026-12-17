@@ -56,7 +56,7 @@ render_recovery:
   - Bogardan Rager
   occurrences: 7
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R2_Martin_Siron.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Geoffrey Siron endures the match while Quentin Martin grins impishly.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/0a/a2/0aa2ffa91a27f2a555054b739e9c4ea5a8cc45abdd3344dd00c9a8b67061ff49.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Geoffrey Siron endures the match while Quentin Martin grins impishly.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 These two players have been drafting against each other for the last two weeks at a pair of apartments in the Alps, splitting time between skiing and learning the twists and turns of this new, Chaotic format. Siron admitted that Quentin was clearly the better skier of the pair, but Martin was the house loser in drafting. While Siron himself had been doing reasonably well in testing, Florent Jeudon was apparently unbeatable, and may end up as a name to keep an eye on this weekend.
 

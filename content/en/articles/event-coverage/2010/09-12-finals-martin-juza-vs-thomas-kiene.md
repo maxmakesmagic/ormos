@@ -44,7 +44,7 @@ archive_source:
   sha256: 2a3c1b3ac9478f71d1cb100fef52dc30a6866f43ccc9d4628f4323d44da55115
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/f-juzakienetable.jpg)
+![](https://i.ormos.uk/0e/5f/0e5fd59c5ee1a523018d31d44d44e43f639c9d48d08eaae60412e6845b7cf0a4.jpg)
 
 **Game 1**
 
@@ -54,7 +54,7 @@ Kiene started his offense with [Silvercoat Lion](https://web.archive.org/web/201
 
 Martin dropped a [Rotting Legion](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotting+Legion) and the players tried racing, but Thomas's Lone Missionaries put him slightly ahead. When the American's [Silvercoat Lion](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvercoat+Lion) met its end via [Deathmark](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark) and the Missionaries was [Diminish](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diminish)ed in combat, Martin pulled even leaving Kiene with just a [Gargoyle Sentinel](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gargoyle+Sentinel).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/f-martinjuza.jpg)
+![](https://i.ormos.uk/31/40/3140ba13d1daf15a8d29ae0b2e388e787b125a2be7c536abdcd255f390fe1ad2.jpg)
 
 With both players at 3 life, Martin chose not to risk dying to Kiene topdecking one of two [Lightning Bolt](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s, and opted to draw the game by playing [Howling Banshee](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Banshee).
 
@@ -70,7 +70,7 @@ Thomas's hand was light on early action as he cast an [Honor of the Pure](https:
 
 Juza cast a [Diabolic Tutor](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor) to fetch [Call to Mind](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+Mind), which he used the next turn to re-buy the [Doom Blade](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) that killed Kiene's [Azure Drake](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake), leaving his opponent with only a Lone Missionaries and [Phantom Beast](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Beast) to mount an offense. The Lone Missionaries became an immediate threat when it was enchanted with an [Armored Ascension](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armored+Ascension).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/f-thomaskiene.jpg)
+![](https://i.ormos.uk/fc/d9/fcd99155810ad1af3c80abdc08cea327564ea925c668dbc25b020d812970f5b1.jpg)
 
 Juza had the answer for the Ascension in Æther Adept, bouncing the Missionaries.
 

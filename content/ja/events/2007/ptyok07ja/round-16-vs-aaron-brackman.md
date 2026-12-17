@@ -165,7 +165,7 @@ render_recovery:
   - Mwonvuli Acid-Moss
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R16_Oiso.jpg">&#10;      <i>大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/72/ae/72ae8303129ffc2c11599f9e5d5032f9b5785c2561b97a5f915e4adef982cb60.jpg">&#10;      <i>大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 この二日間で幾度と無く書いてきたことだが、この「パシフィコ横浜」という会場は、多くのプレミアイベントで使用されてきた。
 
@@ -191,7 +191,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R16_Oiso2.jpg">&#10;      <i>大礒 vs. ブラックマン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/5d/85/5d854e92cd68f6656f1c0d70f5fa39fab89dc0dc77457b973814e76435493e72.jpg">&#10;      <i>大礒 vs. ブラックマン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Game 1とうってかわって、マナに恵まれた手札をキープする大礒。1ターン目に《大いなるガルガドン/Greater Gargadon》待機から、2ターン目に《根の壁》、3ターン目に《調和/Harmonize》という理想的な展開。
 
@@ -215,7 +215,7 @@ Aaronは《嵐の束縛/Stormbind》をキャスト。続いて《裂け目の�
 
 一瞬、デジャブではないかと思った。だが、それは紛れも無い現実だった。大礒の手札には、2枚の《分解》。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R16_Aaron.jpg">&#10;      <i>アーロン・ブラックマン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c3/b9/c3b995b8ffaf82864aa283ac80f0b9588ca427977f26748a85ec84a75d5c37ee.jpg">&#10;      <i>アーロン・ブラックマン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Aaron -1　大礒 -2** 
 

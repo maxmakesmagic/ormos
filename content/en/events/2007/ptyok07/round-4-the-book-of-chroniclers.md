@@ -82,7 +82,7 @@ This round saw a battle of the 3-0s, blue-based control both. U.S. National team
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R4_Vargas.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas: You wouldn't like him when he's angry.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e9/f7/e9f7e74000fb4b0909f41b29555f7f20cc5a95eb66d277b12c51c2178835100c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas: You wouldn't like him when he's angry.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Masahiko, with a deck choice showing utter contempt for the *Legions* of Teferis being summoned this weekend, began with a suspended Ancestral Vision and aligned it with a suspended Riftwing Cloudskate. Luis began with a Sulfur Elemental, which traded with a Morita morph, and resolved Cancel against another of Morita's facedowns. Both the Ancestral and the Riftwing Cloudskate resolved, although Scott-Vargas attempted to recoup a little advantage with his suspended Aeon Chronicler. The Chronicler did provide a card at the next upkeep, but Morita's Dismal Failure snatched it right back. Luis attempted to resolve a second suspended Chronicler on the next turn, but Masahiko's Teferi kept it AWOL. Luis, un-tired of suspending Aeon Chroniclers, suspended his third and fourth, all the while looking for ways to kill the Legendary Human Wizard. Luis's Lightning Axe was an attempt, but Masahiko quickly retorted with a Cancel. Morita made the fun play of suspending his own Chronicler at the end of Luis's turn (thanks to Teferi), prompting the American to pack it in.
 
@@ -98,7 +98,7 @@ Morita 1, Scott-Vargas 1
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R4_Morita.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masahiko Morita goes to town.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ba/6b/ba6b42c0f2a68e3c36be0574aad20a315e569d8b55803c3eba9bbf85ab9965fe.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masahiko Morita goes to town.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Unfortunately for the Japanese player, this game was far less interactive. Scott-Vargas immediately began to pull ahead in the critical mana race via Prismatic Lens, a charging Reef, and an opponent who missed his fifth land drop (twice). Masahiko did eventually find the land, but an attempted Teferi, Mage of Zhalfir merely gave Scott-Vargas's Draining Whelk a very good meal. Morita tried to get back in it with a suspended Aeon Chronicler, but Luis tapped everything for a main phase Mystical Teachings to find and play Teferi. With Aeon Chronicler locked out, Morita quickly drew his card and extended his hand in congratulations. Luis shook the hand, wished his opponent luck, and walked away a remaining member of the dwindling undefeateds. 
 

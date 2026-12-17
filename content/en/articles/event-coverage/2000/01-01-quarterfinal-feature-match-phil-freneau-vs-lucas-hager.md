@@ -44,7 +44,7 @@ archive_source:
   sha256: 8fc4ee9ef3d8b735c07bd57678a20dbf5a0220bed4c2fc3099d0f7d3d7d77fbc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/702.jpg)*Phil Freneau vs. Lucas Hager*
+![](https://i.ormos.uk/c1/9a/c19a52483a5d4a2cd01995099212fa0a34483ff527dc4cfd82d096697e5b7566.jpg)*Phil Freneau vs. Lucas Hager*
 
 Phil and Lucas are friends from the US, and worked on their deck together. Phil's deck is very similar to Lucas's, with the greatest difference being that Phil has 2 Keldon Necropolis and only 24 total land, while Lucas has only one Keldon Necropolis and 25 total land. "If I get Necropolis lock on him he has only 22 land, whereas if he gets Necropolis lock on me, I have 24 land," commented Lucas after the match. The newest rules question popped up again, which way the mat will face, because each players deck must be on the same side of the mat. Lucas won the flip and chose to play, while Phil chose his deck to be on his right. They each had their sleeves checked and talked.
 
@@ -65,7 +65,7 @@ Both players sideboard out just about the same cards, Kavu Runner and Raging Kav
 
 "Let's have a real game," commented Lucas.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/708.jpg)*Phil Freneau*
+![](https://i.ormos.uk/17/89/178938fd6b32f4becc6075365be8a001c4f50d02d16c8410cbb6216e3e6d2469.jpg)*Phil Freneau*
 
 Phil played first and got his own turn two Blurred Mongoose. Lucas cast a Thornscape Familiar on his turn. Phil untapped, played a Mountain, and said go.
 
@@ -83,7 +83,7 @@ Neither player sideboarded, both content after this much play that they had done
 
 Phil attacked and was not blocked, putting Lucas to 16 life, and cast a Jade Leech. At this point Phil had missed playing his fifth land for two turns and it looked like unless he drew another soon, he would be locked out of playing Kavu Titans and Skizziks. Lucas took his turn and cast Flametongue Kavu killing Phil's Flametongue Kavu. Phil attacked unblocked, putting Lucas to 11 life, and cast his own Flametongue Kavu killing Phil's Kavu. Lucas untapped his land and thought. He had a Ghitu Fire and an Urza's Rage in his hand, and was staring down the barrel of a gun loaded with Jade Leech and Flametongue Kavu. He attacked with his Kavu Titan putting Phil to 10 life, and cast a Blurred Mongoose. Phil drew his card, a Shivan Oasis, and thought.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/710.jpg)*Lucas Hager*
+![](https://i.ormos.uk/e0/d9/e0d954159105dfbb7806efde5e5d2ede86cfef307160d4285828e31da4bd2ef9.jpg)*Lucas Hager*
 
 He had Skizzik, Urza's Rage, Kavu Titan and Thornscape Familiar in hand as well as the Shivan Oasis, and four open lands on the board, two Forests, a Mountain, and a Keldon Necropolis. Lucas was at 11 life. "Land or no?" questioned Lucas. Phil attacked with both of his creatures. Lucas blocked the Flametongue Kavu with his Blurred Mongoose and went to 6 life. Phil played the Shivan Oasis and passed the turn. Lucas cast Urza's Rage at the end of Phil's turn putting him to 7, then untapped and showed Phil his Ghitu Fire. 
 

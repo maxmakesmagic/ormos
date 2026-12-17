@@ -60,7 +60,7 @@ archive_source:
   sha256: 49952360fe8cd03575b6b21dce930df70ba22351f8c8bdedf9c7f3cfd8c49565
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/908.jpg)
+![](https://i.ormos.uk/7c/50/7c5051ec9c243dcdd695a00224fea7e19b2863c0d1ea1ce56c5144ba5d8cd7a9.jpg)
 
 本日最終戦。  
  7 勝 1 負ライン迎えた「坊主」こと、深田崇聖と京都の八朔人平のフィーチャリングマッチを本日最後の私の記事としてお送りする。  
@@ -68,7 +68,7 @@ render_recovery: []
  そういった意味では八朔も最近頭角を表してきたプレイヤーであろうか、プロツアーにも 2 度参加し、プレイヤーとしての質を高めている。  
  この時点での 7 - 1 ラインの試合であるので、負けても 2 日目は約束されているようなものではあるのだが、ここで勝ち、 8 - 1 で 2 日目を迎えたほうが、勿論トップ 8 を目指しやすいと言うものだろう。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/909.jpg)
+![](https://i.ormos.uk/06/80/06807c654e275d70ed06ad287d18bd0dec038610513807986c40b2043359ab47.jpg)
 
 ### Game 1
 
@@ -80,7 +80,7 @@ render_recovery: []
 
 八朔 1 - 0 深田（坊主）
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/910.jpg)
+![](https://i.ormos.uk/37/c1/37c1b503dccf9a324f92b0579b7e5d89e9f3a26b78e1bce7092e57bc6d5ef34d.jpg)
 
 ### Game 2
 

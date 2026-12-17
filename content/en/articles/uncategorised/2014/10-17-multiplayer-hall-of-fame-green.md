@@ -104,7 +104,7 @@ The only real drawback in playing [Sylvan Primordial](https://web.archive.org/we
 
 # Runner-Up: Seedborn Muse
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seedborn%20Muse)](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn%20Muse)
+[![](https://i.ormos.uk/82/35/823505da37f8655a345389a3f9608fb226df48d4cf54c7eb610538e6223d13d3.jpg)](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn%20Muse)
 
 A close second is the relatively harmless-looking [Seedborn Muse](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse). I've debated other multiplayer enthusiasts on just how overpowered this card is in multiplayer formats. They always seem to get fooled by being a relatively fragile creature for five mana, but that's just effective camouflage. When people are looking at the battlefield and evaluating threats, their eyes often roll right past this little 2/4 Spirit and settle on a creature that's larger or more directly threatening; that's a huge mistake. [Seedborn Muse](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse) is a resource multiplier unparalleled to any other card in multiplayer games, getting exponentially better the more players there are.
 
@@ -116,7 +116,7 @@ Harmless? Hardly! This is one of the best multiplayer cards ever printed, period
 
 # Most Likely to Win Friends: Rites of Flourishing
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rites%20of%20Flourishing)](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites%20of%20Flourishing)
+[![](https://i.ormos.uk/55/98/5598ec6a8dbd42f742b4dd5d9f5eadffb8af8d935b1177b27a61be2c390aa808.jpg)](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites%20of%20Flourishing)
 
 The hallmark of a fun multiplayer card will often be when it has an effect that benefits everyone; the Top 50 list has more than a few. These are the sort of "how to win friends and influence people" cards that can sway choices in your favor when opponents are figuring out threat assessments; if each turn they're getting a benefit from having you around, maybe they'll keep you around a little longer.
 
@@ -124,7 +124,7 @@ At a small mana cost, [Rites of Flourishing](https://web.archive.org/web/2014101
 
 # Shock and Awe: Biorhythm
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Biorhythm)](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm)
+[![](https://i.ormos.uk/ef/69/ef69a02a941aa686fba74c0a80f5576180eeaf821a579f2bdf1b3ff3924f9df4.jpg)](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm)
 
 In multiplayer *Magic*, green players often find themselves at a disadvantage. So much of green's power is tied up in creatures, but in multiplayer games it is often very wise for players to stuff their decks full of mass removal—cards like [Wrath of God](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), [Damnation](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation), [Blasphemous Act](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act), and [Evacuation](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evacuation) all take the steam out of plans that lean heavily on creatures. It's very rare that you can punish players for utilizing that strategy but [Biorhythm](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm) is a card that will do just that in spectacular fashion.
 

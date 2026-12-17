@@ -48,7 +48,7 @@ Two members of Patty's Boys have been to the Pro Tour before, with Bradley Sherm
 
 ### Game 1
 
-![Wirewood Savage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Savage)
+![Wirewood Savage](https://i.ormos.uk/a4/2f/a42ff83ab0f954fb3b76a9c194793a98ee2afe072ce585b5bed91075e5d05be7.jpg)
 
 Adam Prosak takes some early board control with a [Glory Seeker](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker) and an [Astral Slide](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide). Jamie answers with [Wirewood Savage](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage), and [Berserk Murlodont](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Berserk+Murlodont) joins him shortly after. Adam [Shock](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s Jamie's [Krosan Vorine](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Vorine) and Pacifies the Murlodont, shutting him down almost entirely. Jamie keeps things going with more and more Beasts, as Adam scoops his cards up and says, "That wasn't very fun."
 
@@ -84,7 +84,7 @@ Karl plays [Symbiotic Wurm](https://web.archive.org/web/20030531000000/https://g
 
 Karl attacks with the Wurm and the Invoker, and Eric blocks said Invoker with the morph creature. Flipping it over, Eric reveals it as [Ironfist Crusher](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ironfist+Crusher). He takes out the Invoker with the [Siege-Gang Commander](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander), and Karl says, "There goes my team!"
 
-![Form of the Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Form+of+the+Dragon)
+![Form of the Dragon](https://i.ormos.uk/b2/c7/b2c7d784761a15ee9d2cc3ff15a84744dcbeff47c975500ef0b9070ab61a7c3b.jpg)
 
 Karl follows up with [Berserk Murlodont](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Berserk+Murlodont), trying to get some offense back after Eric killed all his small elves. He attacks, and Eric is forced to make some horrible blocking decisions. He's at 9 and has no room to wiggle. Eric, making a smart executive decision, plays [Form of the Dragon](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon). I didn't know they let [Dragon](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon)s play in Grand Prix tournaments! He follows it up with a [Lightning Rift](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift), and must feel much more confident about winning this game now. Karl plays a [Wellwisher](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher) he's been hanging on to, but Eric kills it with the [Siege-Gang Commander](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander).
 

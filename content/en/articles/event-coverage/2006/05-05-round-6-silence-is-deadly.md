@@ -48,7 +48,7 @@ Round 6 was do or die for these two competitors. While we were waiting for Guill
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/fm6_cunningham.jpg)*Transfixed by the game? Or just jet-lagged?*
+![](https://i.ormos.uk/20/51/2051aa865dd4e0041487c4e91a6146edc147a6afc6048368a9dced3113a4bc34.jpg)*Transfixed by the game? Or just jet-lagged?*
 
 The game began and the first few turns were uneventful until a turn-four [Streetbreaker Wurm](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Streetbreaker+Wurm) brought a very large monster to Guillaume's side of the board. Jeff felt he didn't need to cast big monsters as he can just build them instead. [Moldervine Cloak](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak), meet [Beacon Hawk](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+Hawk), [Beacon Hawk](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+Hawk) meet [Moldervine Cloak](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak), [Beacon Hawk](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+Hawk) attack for four. Hey it's like it has vigilance!
 
@@ -68,7 +68,7 @@ With as many creatures as Wafo-Tapa had on the board, Jeff realized that attacki
 
 Guillaume decided that his tokens were not big enough in the their current state so he [Thrive](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrive)d his team and committed everything to the red zone. Ffej scooped.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/fm6_wafotapa.jpg)*Wafo-Tapa put the pressure on from the start of Game 2.*
+![](https://i.ormos.uk/b0/c5/b0c5251add3a7aa4017773f9690f72a2d201528736f71195154af9b6bb012bf7.jpg)*Wafo-Tapa put the pressure on from the start of Game 2.*
 
 ### Game 2
 

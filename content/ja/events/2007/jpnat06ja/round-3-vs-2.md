@@ -245,7 +245,7 @@ render_recovery:
   - Pithing Needle
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R3_Mihara.jpg">&#10;      <i>三原 槙仁</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/99/a6/99a6b2dd7d0f94e98dda0c533b93a2b8158ad32f5a50a4c06b8c8a158d0e4215.jpg">&#10;      <i>三原 槙仁</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 1勝1敗ながら、構築戦の雄同士のマッチアップが実現したのでお届けしよう。
 
@@ -283,7 +283,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R3_Suzuki.jpg">&#10;      <i>鈴木 貴大</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/8b/89/8b8931b10d9e63353bba1cdbe97409d18a23d54d8aa1ee69aaf6c39dfaa499b7.jpg">&#10;      <i>鈴木 貴大</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 三原のマナベース構築からの《悪夢の虚空/Nightmare Void》を《邪魔/Hinder》する鈴木。三原がビッグスペルを通せるかどうかが肝要になるマッチだが、2枚の《邪魔》を使い切った後の鈴木のアクションは、俗に言う「キレメロク」。フルタップでの《曇り鏡のメロク》召喚だ。
 

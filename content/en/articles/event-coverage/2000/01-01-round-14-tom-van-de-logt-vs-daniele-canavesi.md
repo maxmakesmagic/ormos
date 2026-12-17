@@ -44,7 +44,7 @@ archive_source:
   sha256: fc4b34e6305592e5b5fd96faef1ea4c832ad3ec4fe2b0d93f89802082724bf1a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a912.jpg)*Tom van de Logt*In the last round of Grand Prix Lisbon, the esteemed World Champion faced off against Pro Tour regular Daniele Canavesi, in the battle for Top 8.
+![](https://i.ormos.uk/14/93/1493386c9f3be34886fba3b65cfea67392dd502db8d920f41fdedd9681f2b9d6.jpg)*Tom van de Logt*In the last round of Grand Prix Lisbon, the esteemed World Champion faced off against Pro Tour regular Daniele Canavesi, in the battle for Top 8.
 
 In this match-up, Tom's viciously metagamed Red Deck faced off against Canavesi's three Deuce deck, that he has piloted for two seasons straight, with only minor modifications.
 
@@ -66,7 +66,7 @@ Tom van de Logt 1 - 0 Daniele Canavesi
 
 Daniele chose to go first, and opened with a Treetop Village. Tom opened with a Barbarian Ring and made a Jackal Pup. Canavesi then unleashed his sideboard technology, a second turn Sanctimony. Tom attacked Daniele down to eighteen, before making a second Pup. Daniele answered with a River boa which Tom Incinerated before attacking Daniele down to fifteen, almost in Price range.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a913.jpg)*Daniele Canavesi* Daniele then made a Call of the Herd token, and passed the turn. Tom then cast Volcanic Hammer on the Elephant before attacking Daniele down to twelve. Daniele cast a Land Grant on his turn, looking for a Taiga to help him kill one of those Pesky Pups, which he looked to achieve with a Mogg Fanatic and a Cursed Scroll. Tom Seal of Fired the Fanatic, then attacked for two with his remaining Pup. Tom then played a Wasteland and made a Chimeric Idol, giving Daniele two life, back up to twelve.
+![](https://i.ormos.uk/91/b7/91b7fbaf76e86f7d77f643b84a246c9a57acb2752ad65bc17036b0b40454d81f.jpg)*Daniele Canavesi* Daniele then made a Call of the Herd token, and passed the turn. Tom then cast Volcanic Hammer on the Elephant before attacking Daniele down to twelve. Daniele cast a Land Grant on his turn, looking for a Taiga to help him kill one of those Pesky Pups, which he looked to achieve with a Mogg Fanatic and a Cursed Scroll. Tom Seal of Fired the Fanatic, then attacked for two with his remaining Pup. Tom then played a Wasteland and made a Chimeric Idol, giving Daniele two life, back up to twelve.
 
 When Tom next attacked with his Pup, Daniele had an Incinerate ready, and dealt with the Pup. At this point Daniele was at twelve, and Tom is at eleven. Tom used the Wasteland on Danielle's Treetop Village, and both players did nothing for a turn.
 

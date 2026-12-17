@@ -111,7 +111,7 @@ Ruel 1 – Tamura 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpkyo03/a957.jpg)
+![](https://i.ormos.uk/6a/11/6a111d9d0ea2662a9043770038dec1b608c22a580f4ad0e4f54de2b5b1ab745b.jpg)
 
 Tamura led with Deftblade Elite, stopped in its tracks by Wirewood Herald. He took to the air with Gustcloak Harrier, and Ruel had no play but Wellwisher. It was a trade Tamura was happy to make. He added a morph to the table. Ruel dropped Aven Redeemer. Tamura swung in, and the Herald spared Ruel two damage, fetching Symbiotic Elf. Tamura played another morph. Ruel untapped and played the Vegetation.
 

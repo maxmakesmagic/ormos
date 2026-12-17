@@ -178,9 +178,9 @@ In the case of *Return to Ravnica*, I found it particularly revealing that [Ken 
 
 In the end, we find that players like mechanics like flashback and scavenge enough to keep doing them. If your first instinct upon seeing the suite of scavenge cards was that all the costs were too expensive, you might be wearing a pair of rose-colored glasses. Just try to keep in mind all the games you've played that have gone wrong, and know that any scavenge cards you play will be there for you when you've drawn four too many lands.
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg)
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: a97a1da02d0078c259a1ea5f7542433f22eacc906a35a2cc8b12c2a8df23f4b1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/929.jpg)
+![](https://i.ormos.uk/b7/4a/b74ad083b06e6f130b6ad9e94d10528e0ca26e6977d3b758f9bd9cc130436d9c.jpg)
 
 Konstantin is the sole Russian in the event, and he is doing rather well. Despite having only one bye, he managed to go 6 - 1 on Day One, and so far today has defeated Mike Pustilnik, the winner of the most recent PT LA. 
 

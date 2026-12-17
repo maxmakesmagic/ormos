@@ -112,13 +112,13 @@ A unique graphical treatment on the cards shows the starry sky of Nyx—home of 
 Let's look at three representative cards before we dive into the details in subsequent sections of this document.
 
 ![](https://i.ormos.uk/52/17/5217e058dd3a0f631a489178ff082b85a19cd2895fc473aeee1d63c847798cbf.jpg)Heliod, God of the Sun  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Legendary Enchantment Creature — God  
  5/6  
  Indestructible  
- As long as your devotion to white is less than five, Heliod isn't a creature. *(Each ![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif) in the mana costs of permanents you control counts toward your devotion to white.)*  
+ As long as your devotion to white is less than five, Heliod isn't a creature. *(Each ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) in the mana costs of permanents you control counts toward your devotion to white.)*  
  Other creatures you control have vigilance.  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif): Put a 2/1 white Cleric enchantment creature token onto the battlefield.
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif): Put a 2/1 white Cleric enchantment creature token onto the battlefield.
 
 Heliod, God of the Sun is part of a cycle of five legendary enchantment creature cards, one in each color. See ["New Term: Devotion"](https://web.archive.org/web/20130916000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/faq/ths#1) and ["Cycle: Gods"](https://web.archive.org/web/20130916000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/faq/ths#2) for more information.
 
@@ -126,10 +126,10 @@ Heliod, God of the Sun is part of a cycle of five legendary enchantment creature
   
 
 ![](https://i.ormos.uk/54/d5/54d54c1b446c1ae225dee13d5a2a626c5305d89e1a17377b91f02ae17bc9a4f5.jpg)Heliod's Emissary  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment Creature — Elk  
  3/3  
- Bestow ![6 Mana](http://archive.wizards.com/images/Symbols/Symbol_6_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)*(If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached to a creature.)*  
+ Bestow ![6 Mana](https://i.ormos.uk/2d/12/2d12c8318f11a9188ce9fdd831b87ed97536df32e65841004ce583d399c4b454.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)*(If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached to a creature.)*  
  Whenever Heliod's Emissary or enchanted creature attacks, tap target creature an opponent controls.  
  Enchanted creature gets +3/+3.
 
@@ -139,10 +139,10 @@ Heliod's Emissary is one of the fifteen other enchantment creatures in the set. 
   
 
 ![](https://i.ormos.uk/69/72/697291291a76cd8db0306d3261a4cfec271f3983a1869ddbceec2d0035a35038.jpg)Spear of Heliod  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Legendary Enchantment Artifact  
  Creatures you control get +1/+1.  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Destroy target creature that dealt damage to you this turn.
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Destroy target creature that dealt damage to you this turn.
 
 Spear of Heliod is part of a cycle of five legendary enchantment artifact cards, one in each color, that have a flavorful connection to the five Gods.
 
@@ -165,10 +165,10 @@ Spear of Heliod is part of a cycle of five legendary enchantment artifact cards,
 Bestow is a new keyword that represents the ability of some enchantment creatures, denizens of the gods' realm of Nyx, to infuse their essences into others. Creatures with bestow can be cast either as creatures or as Auras targeting a creature.
 
 ![](https://i.ormos.uk/73/2a/732a6666f90f2b6611549e82e3e8b91948a19a39cfe0e32351ce2d6d48d971c0.jpg)Nimbus Naiad  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Enchantment Creature — Nymph  
  2/2  
- Bestow ![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)*(If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached to a creature.)*  
+ Bestow ![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)*(If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached to a creature.)*  
  Flying  
  Enchanted creature gets +2/+2 and has flying.
 
@@ -190,7 +190,7 @@ The official rules for bestow are as follows:
 
 *   Unlike other Aura spells, an Aura spell with bestow isn't countered if its target is illegal as it begins to resolve. Rather, the effect making it an Aura spell ends, it loses enchant creature, it returns to being an enchantment creature spell, and it resolves and enters the battlefield as an enchantment creature.  
 
-*   Unlike other Auras, an Aura with bestow isn't put into its owner's graveyard if it becomes unattached. Rather, the effect making it an Aura ends, it loses enchant creature, and it remains on the battlefield as an enchantment creature. It can attack (and its ![Tap](http://archive.wizards.com/images/Symbols/tap.gif) abilities can be activated, if it has any) on the turn it becomes unattached if it's been under your control continuously, even as an Aura, since your most recent turn began.  
+*   Unlike other Auras, an Aura with bestow isn't put into its owner's graveyard if it becomes unattached. Rather, the effect making it an Aura ends, it loses enchant creature, and it remains on the battlefield as an enchantment creature. It can attack (and its ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif) abilities can be activated, if it has any) on the turn it becomes unattached if it's been under your control continuously, even as an Aura, since your most recent turn began.  
 
 *   If a permanent with bestow enters the battlefield by any method other than being cast, it will be an enchantment creature. You can't choose to pay the bestow cost and have it become an Aura.  
 
@@ -211,7 +211,7 @@ The official rules for bestow are as follows:
 On the epic world of *Theros*, exceptional acts of heroism are sometimes required to survive. Heroic is an ability word that appears in italics at the beginning of abilities that trigger whenever you cast a spell that targets the creature with the heroic ability. (An ability word has no rules meaning.)
 
 ![](https://i.ormos.uk/d8/28/d8282d20aed47ecdcad80672b219a6a6079cd8b8d6a25e88eaedcec00091aee2.jpg)Setessan Battle Priest  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Creature — Human Cleric  
  1/3  
 *Heroic* — Whenever you cast a spell that targets Setessan Battle Priest, you gain 2 life.
@@ -237,11 +237,11 @@ On the epic world of *Theros*, exceptional acts of heroism are sometimes require
 Monsters of myth prowl the landscape of Theros, striking fear into the stoutest of hearts. Monstrosity is a new keyword action that puts +1/+1 counters on a creature and may cause other abilities to trigger for further bonuses.
 
 ![](https://i.ormos.uk/f2/6a/f26aedb4085ad74716c38f904c4fccaa5f49a2875d87be8848f931a1cb22c52d.jpg)Keepsake Gorgon  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature — Gorgon  
  2/5  
  Deathtouch  
-![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif): Monstrosity 1. *(If this creature isn't monstrous, put a +1/+1 counter on it and it becomes monstrous.)*  
+![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif): Monstrosity 1. *(If this creature isn't monstrous, put a +1/+1 counter on it and it becomes monstrous.)*  
  When Keepsake Gorgon becomes monstrous, destroy target non-Gorgon creature an opponent controls.
 
 The official rules for monstrosity are as follows:
@@ -276,16 +276,16 @@ The official rules for monstrosity are as follows:
 The pantheon of gods rewards the allegiance of mortals with magnificent wonders. Devotion is a new rules term that counts colored mana symbols to determine the magnitude of effects.
 
 ![](https://i.ormos.uk/05/75/0575c30d8ff84a9a12c98c19c9d5ff4cd001cb91ca5f4e86a188907ceaba0c35.jpg)Nylea's Disciple  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature — Centaur Archer  
  3/3  
- When Nylea's Disciple enters the battlefield, you gain life equal to your devotion to green. *(Each ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif) in the mana costs of permanents you control counts toward your devotion to green.)* 
+ When Nylea's Disciple enters the battlefield, you gain life equal to your devotion to green. *(Each ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) in the mana costs of permanents you control counts toward your devotion to green.)* 
 
 The official rule for devotion is as follows:
 
 700.5. A player's devotion to \[color\] is equal to the number of mana symbols of that color among the mana costs of permanents that player controls.
 
-*   Numeric mana symbols (![0 Mana](http://archive.wizards.com/images/Symbols/Symbol_0_mana.gif), ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif), and so on) in mana costs of permanents you control don't count toward your devotion to any color.  
+*   Numeric mana symbols (![0 Mana](http://archive.wizards.com/images/Symbols/Symbol_0_mana.gif), ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif), and so on) in mana costs of permanents you control don't count toward your devotion to any color.  
 
 *   Mana symbols in the text boxes of permanents you control don't count toward your devotion to any color.  
 
@@ -301,7 +301,7 @@ The official rule for devotion is as follows:
 Scry is a returning keyword action that lets you get a glimpse of your future and possibly change it. It most recently appeared in the ***Magic** 2011* Core set.
 
 ![](https://i.ormos.uk/9b/ce/9bce97498e8f19f9e50c3c648b78c7e16d46a49b7dde5ffaf29eac2f3dc001c9.jpg)Spark Jolt  
-![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Instant  
  Spark Jolt deals 1 damage to target creature or player. Scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
 
@@ -330,13 +330,13 @@ The official rules for scry are as follows:
 The gods of Theros are ethereal beings who live among the stars. If mortals' belief in them is strong enough, they can manifest themselves and wage war beside them.
 
 ![](https://i.ormos.uk/af/d5/afd5096eabc0a5b73554d0642cb8609e1b5777ddd5df3f0a4861cfa4a1467ac0.jpg)Nylea, God of the Hunt  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Legendary Enchantment Creature — God  
  6/6  
  Indestructible  
- As long as your devotion to green is less than five, Nylea isn't a creature. *(Each ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif) in the mana costs of permanents you control counts toward your devotion to green.)*  
+ As long as your devotion to green is less than five, Nylea isn't a creature. *(Each ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) in the mana costs of permanents you control counts toward your devotion to green.)*  
  Other creatures you control have trample.  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif): Target creature gets +2/+2 until end of turn.
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif): Target creature gets +2/+2 until end of turn.
 
 *   The type-changing ability that can make the God not be a creature functions only on the battlefield. It's always a creature card in other zones, regardless of your devotion to its color.  
 
@@ -361,7 +361,7 @@ The gods of Theros are ethereal beings who live among the stars. If mortals' bel
 The *Theros* set includes an Aura of each color that represents a challenge from one of the gods.
 
 ![](https://i.ormos.uk/5f/b8/5fb894d08c50549be58e21d4564629db45eb1662d0b039374daae50cb61135a9.jpg)Ordeal of Erebos  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment — Aura  
  Enchant creature  
  Whenever enchanted creature attacks, put a +1/+1 counter on it. Then if it has three or more +1/+1 counters on it, sacrifice Ordeal of Erebos.  
@@ -378,7 +378,7 @@ The *Theros* set includes an Aura of each color that represents a challenge from
 **Cycle: Auras with Enters-the-Battlefield Abilities**
 
 ![](https://i.ormos.uk/1a/cb/1acbe6404f71150f2e2caf1c36fb167d3bd0c8d6c474191f74e7e4f8a7a426cd.jpg)Scourgemark  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment — Aura  
  Enchant creature  
  When Scourgemark enters the battlefield, draw a card.  
@@ -411,11 +411,11 @@ Under the previous rules, if there were two or more legendary permanents with th
 ### CARD-SPECIFIC NOTES
 
 ![](https://i.ormos.uk/86/20/862085ee97ae24b5d53d7ce289c373da81f32675c0e703753b2d3926bd54592a.jpg)Abhorrent Overlord  
-![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature — Demon  
  6/6  
  Flying  
- When Abhorrent Overlord enters the battlefield, put a number of 1/1 black Harpy creature tokens with flying onto the battlefield equal to your devotion to black. *(Each ![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif) in the mana costs of permanents you control counts toward your devotion to black.)*  
+ When Abhorrent Overlord enters the battlefield, put a number of 1/1 black Harpy creature tokens with flying onto the battlefield equal to your devotion to black. *(Each ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) in the mana costs of permanents you control counts toward your devotion to black.)*  
  At the beginning of your upkeep, sacrifice a creature.
 
 *   Use your devotion to black as the first triggered ability resolves to determine how many Harpy tokens to put onto the battlefield. If Abhorrent Overlord is still on the battlefield at that time, its mana cost will count toward your devotion to black.  
@@ -433,10 +433,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/05/b6/05b61a21c10b4dfab4ec4ead4f3cce760992f12e9fe17963b8bfe43f2d396c9e.jpg)Agent of Horizons  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature — Human Rogue  
  3/2  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif): Agent of Horizons can't be blocked this turn.
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif): Agent of Horizons can't be blocked this turn.
 
 *   Activating the ability of Agent of Horizons after it's been blocked won't change or undo the block.
 
@@ -447,7 +447,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/ad/bb/adbbed0d6e9f38a88d33e53959a9602151a50f52d3021eafcbd97907b83fab12.jpg)Akroan Hoplite  
-![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Creature — Human Soldier  
  1/2  
  Whenever Akroan Hoplite attacks, it gets +X/+0 until end of turn, where X is the number of attacking creatures you control.
@@ -467,7 +467,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/58/fa/58fa2fdc95eb56c511becdf10a0f48459cfe8667f468e3041a60b89b439033da.jpg)Akroan Horse  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)  
  Artifact Creature — Horse  
  0/4  
  Defender  
@@ -489,7 +489,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/de/7e/de7e2f9f490fae76626dddbd3e325e690d50f11d65cfe5b1854ab60b560583d8.jpg)Anax and Cymede  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Legendary Creature — Human Soldier  
  3/2  
  First strike, vigilance  
@@ -506,7 +506,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/bd/ce/bdce622aa32a29455ea12ffcbe2c0125340655da220758c94b7a5a58d1ed19c7.jpg)Anger of the Gods  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  Anger of the Gods deals 3 damage to each creature. If a creature dealt damage this way would die this turn, exile it instead.
 
@@ -521,12 +521,12 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/86/73/86730c1b1e8c0594fb2b0d717550c12b28d7c46b3e2c98d65f7e2688947dd001.jpg)Anthousa, Setessan Hero  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Legendary Creature — Human Warrior  
  4/5  
 *Heroic* — Whenever you cast a spell that targets Anthousa, Setessan Hero, up to three target lands you control each become 2/2 Warrior creatures until end of turn. They're still lands.
 
-*   If a land that hasn't been under your control continuously since your last turn began becomes a creature, it can't attack and its activated abilities that include ![Tap](http://archive.wizards.com/images/Symbols/tap.gif) can't be activated. Notably, it can't be tapped for mana that turn.
+*   If a land that hasn't been under your control continuously since your last turn began becomes a creature, it can't attack and its activated abilities that include ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif) can't be activated. Notably, it can't be tapped for mana that turn.
 
   
   
@@ -535,7 +535,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/0b/32/0b32389f7e132f1dd1603accd33feac6ae2d46644f235ee5016fd4ac3fd86ee9.jpg)Arena Athlete  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature — Human  
  2/1  
 *Heroic* — Whenever you cast a spell that targets Arena Athlete, target creature an opponent controls can't block this turn.
@@ -549,7 +549,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/bd/0c/bd0c62c0aa913694e04d3b19b1d8546080252e063fc7c171862bc6c7cf90a8cb.jpg)Artisan of Forms  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature — Human Wizard  
  1/1  
 *Heroic* — Whenever you cast a spell that targets Artisan of Forms, you may have Artisan of Forms become a copy of target creature and gain this ability.
@@ -577,7 +577,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/a0/e8/a0e8c93fc14bb6ce5a7da17fde93eb0a2ad2baeca79d7e98ac4f72a01d169ff5.jpg)Artisan's Sorrow  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Instant  
  Destroy target artifact or enchantment. Scry 2. *(Look at the top two cards of your library, then put any number of them on the bottom of your library and the rest on top in any order.)*
 
@@ -590,7 +590,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/ed/a4/eda4b87bc38e9cbf12ae6e436dbbf068fd8579a040b99a87f5e7f96fe9a3ffb5.jpg)Ashiok, Nightmare Weaver  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Planeswalker — Ashiok  
  3  
  +2: Exile the top three cards of target opponent's library.  
@@ -605,7 +605,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 
 *   If you put a creature card with bestow onto the battlefield, it will be a creature on the battlefield, not an Aura.  
 
-*   If you put a creature card with ![X Mana](http://archive.wizards.com/images/Symbols/X_mana.gif) in its mana cost onto the battlefield, the value of that X is 0.
+*   If you put a creature card with ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif) in its mana cost onto the battlefield, the value of that X is 0.
 
   
   
@@ -614,10 +614,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/1b/44/1b44435b457f78186d9eb6dad78927139ed944c72d586c4a9701b016159f74bb.jpg)Bident of Thassa  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Legendary Enchantment Artifact  
  Whenever a creature you control deals combat damage to a player, you may draw a card.  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Creatures your opponents control attack this turn if able.
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Creatures your opponents control attack this turn if able.
 
 *   The controller of each attacking creature still chooses which player or planeswalker that creature attacks.  
 
@@ -630,7 +630,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/d6/dd/d6dd37fb0785e62fe7fd45eb322fb45a3b6bf6cc212aaa1f0317f10a796f4687.jpg)Boon of Erebos  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Instant  
  Target creature gets +2/+0 until end of turn. Regenerate it. You lose 2 life.
 
@@ -643,7 +643,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/e1/20/e12028e40fae4b9d3efc1aa21de4f0299a9fae503b4a92725332dc315cde3315.jpg)Boulderfall  
-![6 Mana](http://archive.wizards.com/images/Symbols/Symbol_6_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![6 Mana](https://i.ormos.uk/2d/12/2d12c8318f11a9188ce9fdd831b87ed97536df32e65841004ce583d399c4b454.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Instant  
  Boulderfall deals 5 damage divided as you choose among any number of target creatures and/or players.
 
@@ -664,10 +664,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/f7/59/f75911a0a9c11277f218b16ea819442d3b34a948688b691fa03b8a3eae92f6f1.jpg)Bow of Nylea  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Legendary Enchantment Artifact  
  Attacking creatures you control have deathtouch.  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Choose one — Put a +1/+1 counter on target creature; or Bow of Nylea deals 2 damage to target creature with flying; or you gain 3 life; or put up to four target cards from your graveyard on the bottom of your library in any order.
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Choose one — Put a +1/+1 counter on target creature; or Bow of Nylea deals 2 damage to target creature with flying; or you gain 3 life; or put up to four target cards from your graveyard on the bottom of your library in any order.
 
 *   You choose which mode you're using as you activate the ability.
 
@@ -678,7 +678,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/ca/e2/cae2aeec2c347986a56db7dc1f7ff734e3a038e3c24694e64bf493f6d3826ec2.jpg)Cavalry Pegasus  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Creature — Pegasus  
  1/1  
  Flying  
@@ -697,7 +697,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/e1/a3/e1a33995f11342e130c7b1f6f48d3b706c7859615882445cc468948122f4fc84.jpg)Chained to the Rocks  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment — Aura  
  Enchant Mountain you control  
  Flying  
@@ -724,7 +724,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/eb/ae/ebae958078fde05ab694bfe81aeb5f60957f24f5beaaa1a4ce08edddc6996383.jpg)Chronicler of Heroes  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Creature — Centaur Wizard  
  3/3  
  When Chronicler of Heroes enters the battlefield, draw a card if you control a creature with a +1/+1 counter on it.
@@ -738,11 +738,11 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/95/f3/95f338d2c433fb71d34df0ce031c669b42b31e9a14d98877160137530c82dba0.jpg)Coastline Chimera  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature — Chimera  
  1/5  
  Flying  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif): Coastline Chimera can block an additional creature this turn.
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif): Coastline Chimera can block an additional creature this turn.
 
 *   Coastline Chimera's activated ability is cumulative. Activating it a second time will allow it to block three creatures, and so on.
 
@@ -771,7 +771,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/47/c2/47c2968b13f578fa0a92b3d24ca2253b1655f79320c5772f541efc5aa90cbe6e.jpg)Curse of the Swine  
-![X Mana](http://archive.wizards.com/images/Symbols/X_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Exile X target creatures. For each creature exiled this way, its controller puts a 2/2 green Boar creature token onto the battlefield.
 
@@ -786,7 +786,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/16/f0/16f0466500985c36770ca5172221128bbe9c39b15b25809b866c800ff61c30c7.jpg)Daxos of Meletis  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Legendary Creature — Human Soldier  
  2/2  
  Daxos of Meletis can't be blocked by creatures with power 3 or greater.  
@@ -807,11 +807,11 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/a7/0d/a70df285bad82d1bafe06bade478cd3806d6c8468982a56f1316675a849aa52b.jpg)Deathbellow Raider  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature — Minotaur Berserker  
  2/3  
  Deathbellow Raider attacks each turn if able.  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif): Regenerate Deathbellow Raider.
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif): Regenerate Deathbellow Raider.
 
 *   You still choose which player or planeswalker Deathbellow Raider attacks.  
 
@@ -824,7 +824,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/2c/3d/2c3de3d4d0941f00e9803f93e3a420bdd56e99181b825d5484591f19c62531b2.jpg)Destructive Revelry  
-![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Instant  
  Destroy target artifact or enchantment. Destructive Revelry deals 2 damage to that permanent's controller.
 
@@ -837,10 +837,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/c4/af/c4afd70ac4391f50e5f0d9231db98bc551c167f282cdb6e618d230743e78efc9.jpg)Disciple of Phenax  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature — Human Cleric  
  1/3  
- When Disciple of Phenax enters the battlefield, target player reveals a number of cards from his or her hand equal to your devotion to black. You choose one of them. That player discards that card. *(Each ![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif) in the mana costs of permanents you control counts toward your devotion to black.)* 
+ When Disciple of Phenax enters the battlefield, target player reveals a number of cards from his or her hand equal to your devotion to black. You choose one of them. That player discards that card. *(Each ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) in the mana costs of permanents you control counts toward your devotion to black.)* 
 
 *   Use your devotion to black as the triggered ability resolves to determine how many cards will be revealed. If Disciple of Phenax is still on the battlefield at that time, its mana cost will count toward your devotion to black.
 
@@ -851,10 +851,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/65/7c/657c320661554d9d9d0cb8ef1848d63cfdeb3eb420977ffe2585e7a9addb519e.jpg)Ember Swallower  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature — Elemental  
  4/5  
-![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif): Monstrosity 3. *(If this creature isn't monstrous, put three +1/+1 counters on it and it becomes monstrous.)*  
+![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif): Monstrosity 3. *(If this creature isn't monstrous, put three +1/+1 counters on it and it becomes monstrous.)*  
  When Ember Swallower becomes monstrous, each player sacrifices three lands.
 
 *   When the last ability resolves, the active player will choose three lands he or she controls, then each other player in turn order will do the same. Then all of those lands are sacrificed at the same time.
@@ -866,11 +866,11 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/71/83/718327f3e84d7cd4b2c1be468a7e4b1fa336a51d807581f6a570d7881bc9e98f.jpg)Firedrinker Satyr  
-![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature — Satyr Shaman  
  2/1  
  Whenever Firedrinker Satyr is dealt damage, it deals that much damage to you.  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif): Firedrinker Satyr gets +1/+0 until end of turn and deals 1 damage to you.
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif): Firedrinker Satyr gets +1/+0 until end of turn and deals 1 damage to you.
 
 *   Firedrinker Satyr's first ability will trigger even if it's dealt lethal damage. For example, if it blocks a 7/7 creature, its ability will trigger and Firedrinker Satyr will deal 7 damage to you.  
 
@@ -887,7 +887,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/9a/ec/9aecdb9692dea0dae7664e9fd418f3d67633bcb7115f761ac8d1432041b01a96.jpg)Flamespeaker Adept  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature — Human Shaman  
  2/3  
  Whenever you scry, Flamespeaker Adept gets +2/+0 and gains first strike until end of turn.
@@ -901,7 +901,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/47/96/4796ece977fc905acd97322ff7076a96530b6bfebe7430d5f81b34d0b322ec68.jpg)Gift of Immortality  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment — Aura  
  Enchant creature  
  When enchanted creature dies, return that card to the battlefield under its owner's control. Return Gift of Immortality to the battlefield attached to that creature at the beginning of the next end step.
@@ -917,7 +917,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/89/83/89833331c45485b774383c4240fcf587ec5ba191e678e6d9598f77deef7fe566.jpg)Gods Willing  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Target creature you control gains protection from the color of your choice until end of turn. Scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
 
 *   You choose the color as Gods Willing resolves. Once the color is chosen, it's too late for players to respond.
@@ -929,7 +929,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/6a/d3/6ad36e1c0f5761e3c15b0f82af1098870a938b8ac91863a52b17f3b6f67a6fbc.jpg)Horizon Chimera  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature — Chimera  
  3/2  
  Flash *(You may cast this spell any time you could cast an instant.)*  
@@ -945,7 +945,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/2f/db/2fdb92f4e7129433e56c3d52690e0e8bc8a1309d9db5b314824dba0bd52dba95.jpg)Hunt the Hunter  
-![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Sorcery  
  Target green creature you control gets +2/+2 until end of turn. It fights target green creature an opponent controls.
 
@@ -960,10 +960,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/72/75/727500a3bab6a8a29d7fbc7d98bb84c22663a0e7abb1861e5f0990622cd0b0ed.jpg)Karametra's Acolyte  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature — Human Druid  
  1/4  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Add an amount of ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif) to your mana pool equal to your devotion to green. *(Each ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif) in the mana costs of permanents you control counts toward your devotion to green.)* 
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Add an amount of ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) to your mana pool equal to your devotion to green. *(Each ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) in the mana costs of permanents you control counts toward your devotion to green.)* 
 
 *   The activated ability is a mana ability. It doesn't use the stack and can't be responded to.
 
@@ -974,7 +974,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/06/4e/064e742f48753ca08d087defa4fab46d4063905ee15d015776e13172c1e1df4c.jpg)Lagonna-Band Elder  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Creature — Centaur Advisor  
  3/2  
  When Lagonna-Band Elder enters the battlefield, if you control an enchantment, you gain 3 life.
@@ -990,7 +990,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/33/92/3392c1a45e0d489cd9ea2c0b2ad857b2bf6b41e76b8c3d02d33e0def6f38b779.jpg)Last Breath  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Instant  
  Exile target creature with power 2 or less. Its controller gains 4 life.
 
@@ -1005,10 +1005,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/10/c3/10c39788939aa175587c2d0cb75bb29cffa962b67c3c1ee773d9dad388b9f403.jpg)Loathsome Catoblepas  
-![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature — Beast  
  3/3  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif): Loathsome Catoblepas must be blocked this turn if able.  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif): Loathsome Catoblepas must be blocked this turn if able.  
  When Loathsome Catoblepas dies, target creature an opponent controls gets -3/-3 until end of turn.
 
 *   If Loathsome Catoblepas is attacking and its activated ability has resolved, the defending player must assign at least one blocker to it during the declare blockers step if that player controls any creatures that could block it.  
@@ -1024,12 +1024,12 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/e6/8c/e68c133d84c5ffbac98daee76e28d10ae28b4e6a0236a0baf92024d454478d9e.jpg)Master of Waves  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature — Merfolk Wizard  
  2/1  
  Protection from red  
  Elemental creatures you control get +1/+1.  
- When Master of Waves enters the battlefield, put a number of 1/0 blue Elemental creature tokens onto the battlefield equal to your devotion to blue. *(Each ![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif) in the mana costs of permanents you control counts toward your devotion to blue.)* 
+ When Master of Waves enters the battlefield, put a number of 1/0 blue Elemental creature tokens onto the battlefield equal to your devotion to blue. *(Each ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) in the mana costs of permanents you control counts toward your devotion to blue.)* 
 
 *   Use your devotion to blue as the triggered ability resolves to determine how many tokens are put onto the battlefield. If Master of Waves is still on the battlefield at that time, its mana cost will count toward your devotion to blue.  
 
@@ -1046,7 +1046,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/c2/13/c213e45d07c25aa9ca3ee24ef2af480ec1c4636e0e56d5eac855fb70723b7eb7.jpg)Medomai the Ageless  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Legendary Creature — Sphinx  
  4/4  
  Flying  
@@ -1064,10 +1064,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/e3/a0/e3a0d129b1ca3eaada8d32a39e5537b0dad6f210f2b1ceb8d119249874a39eda.jpg)Meletis Charlatan  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature — Human Wizard  
  2/3  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): The controller of target instant or sorcery spell copies it. That player may choose new targets for the copy.
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): The controller of target instant or sorcery spell copies it. That player may choose new targets for the copy.
 
 *   Meletis Charlatan's ability can target any instant or sorcery spell, not just one with targets and not just one that you control.  
 
@@ -1090,7 +1090,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/61/7f/617f47c100853204a7ef83272097a3fbdf312478b58e9e813e88a5064f57a19c.jpg)Mistcutter Hydra  
-![X Mana](http://archive.wizards.com/images/Symbols/X_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature — Hydra  
  0/0  
  Mistcutter Hydra can't be countered.  
@@ -1108,10 +1108,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/15/fd/15fd5945b304496b85e73d2f44a4ec5d0aa98598911bc160e17dfc1eb4962759.jpg)Mogis's Marauder  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature — Human Berserker  
  2/2  
- When Mogis's Marauder enters the battlefield, up to X target creatures each gain intimidate and haste until end of turn, where X is your devotion to black. *(Each ![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif) in the mana costs of permanents you control counts toward your devotion to black.)* 
+ When Mogis's Marauder enters the battlefield, up to X target creatures each gain intimidate and haste until end of turn, where X is your devotion to black. *(Each ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) in the mana costs of permanents you control counts toward your devotion to black.)* 
 
 *   Unlike most abilities that use devotion to determine the magnitude of an effect, Mogis's Marauder uses devotion to determine the number of targets its ability has. Use your devotion to black as you put the ability on the stack. Mogis's Marauder's mana cost will always count toward your devotion to black. Once targets are chosen, it doesn't matter if your devotion to black changes while the ability is on the stack. The number of targets is locked in.  
   
@@ -1126,11 +1126,11 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/ef/c7/efc75f663e782f9be21bdade9927dfca78fef5e82c539a998cf36c85f7a8cdca.jpg)Nemesis of Mortals  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature — Snake  
  5/5  
- Nemesis of Mortals costs ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif) less to cast for each creature card in your graveyard.  
-![7 Mana](http://archive.wizards.com/images/Symbols/Symbol_7_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif): Monstrosity 5. This ability costs ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif) less to activate for each creature card in your graveyard. *(If this creature isn't monstrous, put five +1/+1 counters on it and it becomes monstrous.)*
+ Nemesis of Mortals costs ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif) less to cast for each creature card in your graveyard.  
+![7 Mana](https://i.ormos.uk/59/66/5966f494b39aae798102b737bdee28ed44a3bdfdaa8deb0f44fa798d7bf12603.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif): Monstrosity 5. This ability costs ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif) less to activate for each creature card in your graveyard. *(If this creature isn't monstrous, put five +1/+1 counters on it and it becomes monstrous.)*
 
 *   Neither the cost-reducing ability of Nemesis of Mortals nor the condition of its monstrosity ability can reduce the colored mana requirement of those costs.  
 
@@ -1147,10 +1147,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/99/2d/992d7195c595a7572b44c59f0ceafc36fc276d19adcb9b0e2f4f58ea1bdbf1b9.jpg)Nighthowler  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment Creature — Horror  
  0/0  
- Bestow ![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)*(If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached to a creature.)*  
+ Bestow ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)*(If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached to a creature.)*  
  Nighthowler and enchanted creature each get +X/+X, where X is the number of creature cards in all graveyards.
 
 *   Nighthowler's last ability functions only from the battlefield. In other zones, Nighthowler is a 0/0 enchantment creature.  
@@ -1167,8 +1167,8 @@ Under the previous rules, if there were two or more legendary permanents with th
 
 ![](https://i.ormos.uk/0b/07/0b078b9f6344ec12876455cd03d9d23eca2351a54973ccead8874bd58682336e.jpg)Nykthos, Shrine to Nyx  
  Legendary Land  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Add ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif) to your mana pool.  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Choose a color. Add to your mana pool an amount of mana of that color equal to your devotion to that color. *(Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you control.)*
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Add ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif) to your mana pool.  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Choose a color. Add to your mana pool an amount of mana of that color equal to your devotion to that color. *(Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you control.)*
 
 *   The second ability is a mana ability. It doesn't use the stack and can't be responded to.
 
@@ -1179,13 +1179,13 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/19/89/1989eb78de15f4c980ec7ebee57e6f6363a76016f7065ed7b27c436127bdf09d.jpg)Nylea's Presence  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Enchantment — Aura  
  Enchant land  
  When Nylea's Presence enters the battlefield, draw a card.  
  Enchanted land is every basic land type in addition to its other types.
 
-*   The enchanted land will have the land types Plains, Island, Swamp, Mountain, and Forest. It will also have the mana ability of each basic land type (for example, Forests can tap to produce ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)). It still has its other subtypes and abilities.  
+*   The enchanted land will have the land types Plains, Island, Swamp, Mountain, and Forest. It will also have the mana ability of each basic land type (for example, Forests can tap to produce ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)). It still has its other subtypes and abilities.  
 
 *   Giving a land extra basic land types doesn't change its name or whether it's legendary or basic.  
   
@@ -1200,11 +1200,11 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/01/08/01087a096eef5e8b2d8bdab821d9a6587b2a527595b08001a6ee627889ab350a.jpg)Peak Eruption  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  Destroy target Mountain. Peak Eruption deals 3 damage to that land's controller.
 
-*   Peak Eruption can target any land with the subtype Mountain, not just those named Mountain. It can't target a land that doesn't have that subtype, even if the land can tap for ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif).  
+*   Peak Eruption can target any land with the subtype Mountain, not just those named Mountain. It can't target a land that doesn't have that subtype, even if the land can tap for ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif).  
 
 *   If the target Mountain is an illegal target when Peak Eruption tries to resolve, it will be countered and none of its effects will happen. No damage will be dealt. However, if Peak Eruption resolves and the Mountain isn't destroyed (perhaps because it has indestructible), damage will be dealt.  
 
@@ -1217,7 +1217,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/b7/20/b720a47913280aaf91322551406853148e17c7fac75f241d51053da94ca871e2.jpg)Pharika's Cure  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Instant  
  Pharika's Cure deals 2 damage to target creature and you gain 2 life.
 
@@ -1234,11 +1234,11 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/12/43/1243268b162774ef05a63cb1daee7c9e79fdc3301cddd5a78a47dc0363847b8a.jpg)Polis Crusher  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature — Cyclops  
  4/4  
  Trample, protection from enchantments  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif): Monstrosity 3. *(If this creature isn't monstrous, put three +1/+1 counters on it and it becomes monstrous.)*  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif): Monstrosity 3. *(If this creature isn't monstrous, put three +1/+1 counters on it and it becomes monstrous.)*  
  Whenever Polis Crusher deals combat damage to a player, if Polis Crusher is monstrous, destroy target enchantment that player controls.
 
 *   "Protection from enchantments" means that Polis Crusher can't be enchanted, it can't be targeted by Aura spells or by abilities of enchantments, all damage that would be dealt to it by enchantments is prevented, and it can't be blocked by enchantment creatures. Notably, it doesn't have protection from enchanted creatures (unless those creatures are also enchantments).  
@@ -1256,10 +1256,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/8c/8a/8c8a6cfc7627ee231722be79ab19936c292e9346f07a69c0b9dc7b01bb659646.jpg)Polukranos, World Eater  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Legendary Creature — Hydra  
  5/5  
-![X Mana](http://archive.wizards.com/images/Symbols/X_mana.gif)![X Mana](http://archive.wizards.com/images/Symbols/X_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif): Monstrosity X. *(If this creature isn't monstrous, put X +1/+1 counters on it and it becomes monstrous.)*  
+![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif): Monstrosity X. *(If this creature isn't monstrous, put X +1/+1 counters on it and it becomes monstrous.)*  
  When Polukranos, World Eater becomes monstrous, it deals X damage divided as you choose among any number of target creatures your opponents control. Each of those creatures deals damage equal to its power to Polukranos.
 
 *   The value of X in Polukranos's last ability is equal to the value chosen for X when its activated ability was activated.  
@@ -1281,7 +1281,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/d9/3b/d93b689c877959af25e2269a01087327e6580ddfdbef7dcbac3aa1a5fead6829.jpg)Portent of Betrayal  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn. Scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
 
@@ -1300,7 +1300,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/4b/f7/4bf785c50d6d9c89609a084e0919392c70ffcbaadc5076d833c9c9b17389ec3e.jpg)Prescient Chimera  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature — Chimera  
  3/4  
  Flying  
@@ -1319,7 +1319,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/ea/73/ea73fa5c1023ace1e32d8068581b1270da41275b792f4073f8298df0a48c49d6.jpg)Prognostic Sphinx  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature — Sphinx  
  3/5  
  Flying  
@@ -1337,7 +1337,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/14/78/1478f223b842a551e37a46b39b858a525c418432458784e9e47d21a891d94c58.jpg)Prophet of Kruphix  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature — Human Wizard  
  2/3  
  Untap all creatures and lands you control during each other player's untap step.  
@@ -1362,10 +1362,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/60/b9/60b908dfcb7a96015d2661321dfd0b4dd638069013dca78f3d17470ad0247f60.jpg)Pyxis of Pandemonium  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)  
  Artifact  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Each player exiles the top card of his or her library face down.  
-![7 Mana](http://archive.wizards.com/images/Symbols/Symbol_7_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif), Sacrifice Pyxis of Pandemonium: Each player turns face up all cards he or she owns exiled with Pyxis of Pandemonium, then puts all permanent cards among them onto the battlefield.
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Each player exiles the top card of his or her library face down.  
+![7 Mana](https://i.ormos.uk/59/66/5966f494b39aae798102b737bdee28ed44a3bdfdaa8deb0f44fa798d7bf12603.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif), Sacrifice Pyxis of Pandemonium: Each player turns face up all cards he or she owns exiled with Pyxis of Pandemonium, then puts all permanent cards among them onto the battlefield.
 
 *   Neither player can look at cards exiled with Pyxis of Pandemonium until those cards are turned face up.  
 
@@ -1380,7 +1380,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/af/59/af59d4701c532d9ba197711b5baa25ed65f0cc1a8d00bf13cf298ca0ee82c33c.jpg)Rage of Purphoros  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  Rage of Purphoros deals 4 damage to target creature. It can't be regenerated this turn. Scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
 
@@ -1395,7 +1395,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/56/db/56dbe68cf2d01162051b8e7a0bc72bc7969de8a9d726122c49866642bf92e2ce.jpg)Read the Bones  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Sorcery  
  Scry 2, then draw two cards. You lose 2 life. *(To scry 2, look at the top two cards of your library, then put any number of them on the bottom of your library and the rest on top in any order.)*
 
@@ -1412,12 +1412,12 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/3f/c2/3fc2b014e0e110fbbac9228ee8bc8fbc2169e79181eaa28fe6d178dc5f4db2b8.jpg)Reaper of the Wilds  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature — Gorgon  
  4/5  
  Whenever another creature dies, scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif): Reaper of the Wilds gains deathtouch until end of turn.  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif): Reaper of the Wilds gains hexproof until end of turn.
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif): Reaper of the Wilds gains deathtouch until end of turn.  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif): Reaper of the Wilds gains hexproof until end of turn.
 
 *   Reaper of the Wilds's first ability triggers separately for each creature. For example, if five creatures die at the same time, you'll scry 1 five times. You won't scry 5.  
 
@@ -1434,7 +1434,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/b0/94/b094373d00f539cea0d8c4064564224487ab2f2d34e03aaf42e38935e06ca0ee.jpg)Rescue from the Underworld  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Instant  
  As an additional cost to cast Rescue from the Underworld, sacrifice a creature.  
  Choose target creature card in your graveyard. Return that card and the sacrificed card to the battlefield under your control at the beginning of your next upkeep. Exile Rescue from the Underworld.
@@ -1460,10 +1460,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/09/7f/097fb7d49bd63e8d0052c77754b866d63a78c7db7c4c5a2408951e2e07813e54.jpg)Satyr Hedonist  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature — Satyr  
  2/1  
-![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif), Sacrifice Satyr Hedonist: Add ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif) to your mana pool.
+![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif), Sacrifice Satyr Hedonist: Add ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) to your mana pool.
 
 *   Satyr Hedonist's ability is a mana ability. It doesn't use the stack and can't be responded to.  
 
@@ -1476,10 +1476,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/87/0e/870e0178b849e868b853bbd9c6586b9c8284e6b183fe1193eb488b7c088a889a.jpg)Satyr Piper  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature — Satyr Rogue  
  2/1  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif): Target creature must be blocked this turn if able.
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif): Target creature must be blocked this turn if able.
 
 *   During the declare blockers step, the defending player must assign at least one blocker to each creature that must be blocked if that player controls any creatures that could block it.  
 
@@ -1496,7 +1496,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/bb/3d/bb3d55b3f7b56753479bef5c9ec2737f1e1d4dd5c06b18cf0dc0548897b6615b.jpg)Savage Surge  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Instant  
  Target creature gets +2/+2 until end of turn. Untap that creature.
 
@@ -1513,7 +1513,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/f5/4e/f54ed14b676c4cc1fc95c15f8576e282fb95a3f579e3db9ff2a4091cc73eb349.jpg)Sea God's Revenge  
-![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Return up to three target creatures your opponents control to their owners' hands. Scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
 
@@ -1530,14 +1530,14 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/bc/d9/bcd9c2b8d390fba2d4229193800e24826a082d88c4252bd1ca7b571d2533357f.jpg)Sealock Monster  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature — Octopus  
  5/5  
  Sealock Monster can't attack unless defending player controls an Island.  
-![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif): Monstrosity 3. *(If this creature isn't monstrous, put three +1/+1 counters on it and it becomes monstrous.)*  
+![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif): Monstrosity 3. *(If this creature isn't monstrous, put three +1/+1 counters on it and it becomes monstrous.)*  
  When Sealock Monster becomes monstrous, target land becomes an Island in addition to its other types.
 
-*   The effect making the land an Island doesn't have a duration and will last indefinitely. The land retains any land types and abilities it already had. An Island has the ability "![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Add ![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif) to your mana pool."  
+*   The effect making the land an Island doesn't have a duration and will last indefinitely. The land retains any land types and abilities it already had. An Island has the ability "![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Add ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) to your mana pool."  
 
 *   
 
@@ -1548,11 +1548,11 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/c8/44/c8447c55750fc0ea745f6fb123bc9aa58636d55f909d1ddba80c60d2d9dde740.jpg)Setessan Griffin  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Creature — Griffin  
  3/2  
  Flying  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif): Setessan Griffin gets +2/+2 until end of turn. Activate this ability only once each turn.
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif): Setessan Griffin gets +2/+2 until end of turn. Activate this ability only once each turn.
 
 *   If Setessan Griffin's ability is activated by one player, then another player gains control of it during the same turn, the second player can't activate its ability that turn.
 
@@ -1563,10 +1563,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/f2/8b/f28ba50e2ae18ff8497f96c1e67cc8648528c82ea5f79c540d9bb558207c1799.jpg)Shipbreaker Kraken  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature — Kraken  
  6/6  
-![6 Mana](http://archive.wizards.com/images/Symbols/Symbol_6_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif): Monstrosity 4. *(If this creature isn't monstrous, put four +1/+1 counters on it and it becomes monstrous.)*  
+![6 Mana](https://i.ormos.uk/2d/12/2d12c8318f11a9188ce9fdd831b87ed97536df32e65841004ce583d399c4b454.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif): Monstrosity 4. *(If this creature isn't monstrous, put four +1/+1 counters on it and it becomes monstrous.)*  
  When Shipbreaker Kraken becomes monstrous, tap up to four target creatures. Those creatures don't untap during their controllers' untap steps for as long as you control Shipbreaker Kraken.
 
 *   If you lose control of Shipbreaker Kraken between when its last ability triggers and when that ability resolves, the target creatures will become tapped. However, they won't be affected by the other effect and will untap as normal during their controllers' untap steps.  
@@ -1586,12 +1586,12 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/e4/29/e429e150912269c9f206acddea8ea47d267502dbef1e76e4223ae43948808d01.jpg)Shipwreck Singer  
-![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature — Siren  
  1/2  
  Flying  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif): Target creature an opponent controls attacks this turn if able.  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Attacking creatures get -1/-1 until end of turn.
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif): Target creature an opponent controls attacks this turn if able.  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Attacking creatures get -1/-1 until end of turn.
 
 *   The controller of each attacking creature still chooses which player or planeswalker that creature attacks.  
 
@@ -1606,7 +1606,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/1c/01/1c01f26b5cb9b39395c96b2fc36fcf56874946496d22da49f70b0d52cc714eee.jpg)Sip of Hemlock  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Sorcery  
  Destroy target creature. Its controller loses 2 life.
 
@@ -1619,7 +1619,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/59/42/5942347508478f9c1e50c1964dbc8547a6c7645f86216845b9828a8b5b499ab7.jpg)Soldier of the Pantheon  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Creature — Human Soldier  
  2/1  
  Protection from multicolored  
@@ -1636,7 +1636,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/d0/15/d01582da5cb0db9dfe53b04b5e8a7e9470baf3e6674a0cbf3eb03aa7fcc60195.jpg)Spellheart Chimera  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature — Chimera  
  \*/3  
  Flying, trample  
@@ -1651,7 +1651,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/5d/76/5d7683da4976369dc1e5b0ce51ec640010a433b0b78db5980b643c8e3a2cae1f.jpg)Steam Augury  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Instant  
  Reveal the top five cards of your library and separate them into two piles. An opponent chooses one of those piles. Put that pile into your hand and the other into your graveyard.
 
@@ -1668,10 +1668,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/f3/ad/f3adb37b474ac4305bf925d7500ca1aececd6d03f88b060aa8e858684900d83b.jpg)Stoneshock Giant  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature — Giant  
  5/4  
-![6 Mana](http://archive.wizards.com/images/Symbols/Symbol_6_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif): Monstrosity 3. *(If this creature isn't monstrous, put three +1/+1 counters on it and it becomes monstrous.)*  
+![6 Mana](https://i.ormos.uk/2d/12/2d12c8318f11a9188ce9fdd831b87ed97536df32e65841004ce583d399c4b454.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif): Monstrosity 3. *(If this creature isn't monstrous, put three +1/+1 counters on it and it becomes monstrous.)*  
  When Stoneshock Giant becomes monstrous, creatures without flying your opponents control can't block this turn.
 
 *   If blockers have already been declared when Stoneshock Giant's last ability resolves, those blocks won't change or become undone.  
@@ -1687,11 +1687,11 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/8c/8f/8c8f9cb0ee6e035174090625d9bff37a3b0e91205c5a3ec7fe0194f45bec15ea.jpg)Stormbreath Dragon  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature — Dragon  
  4/4  
  Flying, haste, protection from white  
-![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif): Monstrosity 3. *(If this creature isn't monstrous, put three +1/+1 counters on it and it becomes monstrous.)*  
+![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif): Monstrosity 3. *(If this creature isn't monstrous, put three +1/+1 counters on it and it becomes monstrous.)*  
  When Stormbreath Dragon becomes monstrous, it deals damage to each opponent equal to the number of cards in that player's hand.
 
 *   For each opponent, count the number of cards in that player's hand when the last ability resolves to determine how much damage Stormbreath Dragon does to him or her.
@@ -1703,11 +1703,11 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/2f/78/2f7862499f629f39d3bcabdcbbf2482077a4fe199df698006b8ebc8d85b26ab1.jpg)Stymied Hopes  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Instant  
- Counter target spell unless its controller pays ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif). Scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
+ Counter target spell unless its controller pays ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif). Scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
 
-*   If Stymied Hopes resolves, you'll scry whether the controller of the target spell pays ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif) or not.
+*   If Stymied Hopes resolves, you'll scry whether the controller of the target spell pays ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif) or not.
 
   
   
@@ -1716,7 +1716,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/56/bd/56bd7e804bb5a033fb8c246fc6b3e7bc284419a2e90245ead790528c697efe7b.jpg)Swan Song  
-![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Instant  
  Counter target enchantment, instant, or sorcery spell. Its controller puts a 2/2 blue Bird creature token with flying onto the battlefield.
 
@@ -1731,13 +1731,13 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/2c/25/2c258319edcadc06b07cb6a58a06e7029456a5b679d51d3be8c559c36ca6d891.jpg)Thassa, God of the Sea  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Legendary Enchantment Creature — God  
  5/5  
  Indestructible  
- As long as your devotion to blue is less than five, Thassa isn't a creature. *(Each ![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif) in the mana costs of permanents you control counts toward your devotion to blue.)*  
+ As long as your devotion to blue is less than five, Thassa isn't a creature. *(Each ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) in the mana costs of permanents you control counts toward your devotion to blue.)*  
  At the beginning of your upkeep, scry 1.  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif): Target creature you control can't be blocked this turn.
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif): Target creature you control can't be blocked this turn.
 
 *   Activating Thassa's last ability after the target creature has been blocked won't change or undo the block.
 
@@ -1748,7 +1748,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/24/31/24314a00225f8b6725df35bb99e444c7ffe82e2211e13cf1cbcbcc6b5361c1af.jpg)Thassa's Bounty  
-![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Draw three cards. Target player puts the top three cards of his or her library into his or her graveyard.
 
@@ -1765,7 +1765,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/2f/4b/2f4b0553ad65ea4ce70710ef8e1756c2ed922dc5af2466f0bb4e5a0050b2d728.jpg)Thoughtseize  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Sorcery  
  Target player reveals his or her hand. You choose a nonland card from it. That player discards that card. You lose 2 life.
 
@@ -1780,7 +1780,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/8a/f3/8af3a73d51693781fd70846ebe9225199183bf9f79e36594ca830a9a9a26282c.jpg)Time to Feed  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Sorcery  
  Choose target creature an opponent controls. When that creature dies this turn, you gain 3 life. Target creature you control fights that creature. *(Each deals damage equal to its power to the other.)*
 
@@ -1799,12 +1799,12 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/88/2a/882a5281c8a47afb2c06b0684e85fff0646a892a382854862adc0ab2cf8c75bd.jpg)Triad of Fates  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Legendary Creature — Human Wizard  
  3/3  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Put a fate counter on another target creature.  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Exile target creature that has a fate counter on it, then return it to the battlefield under its owner's control.  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Exile target creature that has a fate counter on it. Its controller draws two cards.
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Put a fate counter on another target creature.  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Exile target creature that has a fate counter on it, then return it to the battlefield under its owner's control.  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Exile target creature that has a fate counter on it. Its controller draws two cards.
 
 *   The creature that returns to the battlefield during the resolution of Triad of Fate's middle ability does so as a new object, with no memory of its previous existence. It won't have a fate counter on it.
 
@@ -1815,11 +1815,11 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/c3/a2/c3a2a084bc26835c4875e793ff142254c58c0ae8b6538dd56ddbc0d660a12e34.jpg)Tymaret, the Murder King  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Legendary Creature — Zombie Warrior  
  2/2  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif), Sacrifice another creature: Tymaret, the Murder King deals 2 damage to target player.  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif), Sacrifice a creature: Return Tymaret from your graveyard to your hand.
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif), Sacrifice another creature: Tymaret, the Murder King deals 2 damage to target player.  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), Sacrifice a creature: Return Tymaret from your graveyard to your hand.
 
 *   Tymaret's last ability can be activated only if Tymaret is in your graveyard. Notably, Tymaret can't be sacrificed to return itself.  
 
@@ -1832,7 +1832,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/68/0f/680f4e5d18262b17f5f248b67aa4f796acaf970bf334256eb1ab9e5058c944bb.jpg)Underworld Cerberus  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature — Hound  
  6/6  
  Underworld Cerberus can't be blocked except by three or more creatures.  
@@ -1850,7 +1850,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/fd/1f/fd1fd81b24fda405c695be550c54b6b439aaf3c84e5a988efbb4b91770a6191f.jpg)Wavecrash Triton  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature — Merfolk Wizard  
  1/4  
 *Heroic* — Whenever you cast a spell that targets Wavecrash Triton, tap target creature an opponent controls. That creature doesn't untap during its controller's next untap step.
@@ -1868,10 +1868,10 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/5d/63/5d63067129f305360ff66eb4a29771f5c0dda14d0b2081ed36ae4c92cf08e9e0.jpg)Whip of Erebos  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Legendary Enchantment Artifact  
  Creatures you control have lifelink.  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Return target creature card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step. If it would leave the battlefield, exile it instead of putting it anywhere else. Activate this ability only any time you could cast a sorcery.
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Return target creature card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step. If it would leave the battlefield, exile it instead of putting it anywhere else. Activate this ability only any time you could cast a sorcery.
 
 *   At the beginning of the next end step, the creature returned to the battlefield with Whip of Erebos is exiled. This is a delayed triggered ability. If the ability is countered, the creature will stay on the battlefield and the delayed trigger won't trigger again. However, the replacement effect will still exile the creature when it eventually leaves the battlefield.  
 
@@ -1890,9 +1890,9 @@ Under the previous rules, if there were two or more legendary permanents with th
 * * *
 
 ![](https://i.ormos.uk/74/d3/74d31cf78212f0f002464aba5f143f151072ad133c9a3d72987ab87674bfbb7c.jpg)Xenagos, the Reveler  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Planeswalker — Xenagos  
- +1: Add X mana in any combination of ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif) and/or ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif) to your mana pool, where X is the number of creatures you control.  
+ +1: Add X mana in any combination of ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) and/or ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) to your mana pool, where X is the number of creatures you control.  
  0: Put a 2/2 red and green Satyr creature token with haste onto the battlefield.  
  -6: Exile the top seven cards of your library. You may put any number of creature and/or land cards from among them onto the battlefield.
 

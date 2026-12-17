@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/sf2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/sf2)
 
   
 [Semifinal  
@@ -79,7 +79,7 @@ Gabriel Nieves
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals2)
 
   
 [Finals  
@@ -101,7 +101,7 @@ Their opponents in the Finals, Chinese Taipei, understand what it's like to be u
 
 Based on the higher seed, Yang was on the play, but Nieves made the first move, using [Gitaxian Probe](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) to get a peek at Yang's hand. Both players scribbled down the cards revealed: two [Falkenrath Aristocrat](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat)s, [Go for the Throat](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Go+for+the+Throat), [Geralf's Messenger](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Messenger), and a pair of lands. When Yang played a [Fume Spitter](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fume+Spitter) on the following turn, it was apparent what he had drawn. It would never have a chance to attack, though, as Nieves dropped an [Augur of Bolas](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas) into play, making a nice wall. The Augur netted him a [Ponder](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), which he cast on the next turn. Yang, meanwhile, dropped his [Cavern of Souls](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls) into play and made the [Geralf's Messenger](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Messenger) he had in his hand, dropping Nieves to 18.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Nieves.jpg)  
+![](https://i.ormos.uk/4a/5a/4a5ae8cf2c191c20f5cc8057df9f08167eefd79a13a2b083e8cdc11e0040ba7c.jpg)  
 *Gabriel Nieves of Puerto Rico started off the match with plenty of information about his opponent's options.* 
 
  
@@ -126,7 +126,7 @@ Nieves would have loved to press this advantage with a flying attacker, but his 
 
 Nieves had a stroke of luck, finally flipping his [Delver of Secrets](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) into an [Insectile Aberration](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insectile+Aberration). This let him attack over for 4, dropping Yang to 13. Unfortunately for him, Yang had a [Brimstone Volley](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimstone+Volley) to kill the Aberration after only one attack. Nieves just used his [Moorland Haunt](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moorland+Haunt) to make another Spirit token, but things were going to turn south soon if he didn't get something bigger going. Yang had a [Mortarpod](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod) and a [Gravecrawler](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravecrawler), effectively letting him machine gun off the Spirits over a couple of turns if he so chose. When he added a [Blood Artist](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) and a second [Gravecrawler](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravecrawler) on his turn, the machine was finally assembled.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion%20Ring)](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion%20Ring)
+[![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion%20Ring)
 
 Nieves had some fight in him still, sending an air force of three Spirits to drop Yang to 8. After combat, Nieves played an [Oblivion Ring](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring), trapping the [Mortarpod](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod) underneath. Yang fought back, attacking Nieves with his [Gravecrawler](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravecrawler)s and knocking him to 8. A [Geralf's Messenger](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Messenger) dropped him to 6, but a [Celestial Purge](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Purge) prevented it from doing any further damage. With no cards left in hand, Nieves had to leave it all up to fate.
 
@@ -136,7 +136,7 @@ As Ulysses Everett McGill would say, Nieves was in a tight spot. The Block Const
 
 Right then, Nieves had to win the game or it was all over for Puerto Rico's miracle run. He sent only a single Spirit to attack, needing to save the rest for blockers. Yang dropped to 4. Nieves passed the turn, virtually daring Yang to do his worst. Yang slowly peeled his top card, looking for something to end the game on the spot, but the [Diregraf Ghoul](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diregraf+Ghoul) he drew wasn't that. He sent his team, killing all of Nieves's creatures in the ensuing combat, giving him one more body to turn into a Spirit. As filling the board with more creatures, Yang passed the game back to Nieves. On 2 life, Nieves peeked at his top card... and aimed a [Gut Shot](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) at Yang, taking his own life and delivering the first World *Magic* Cup title to Chinese Taipei!
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Yang.jpg)  
+![](https://i.ormos.uk/4a/5f/4a5f8665c064d9d37c18b0cd39cb4ef0856057658f440d2ae9a1f249dbb9cadc.jpg)  
 *Yu Min Yang pilots his Zombies to a tense victory in Game 2 to clinch the Chinese Taipei victory in the World *Magic* Cup.* 
 
  

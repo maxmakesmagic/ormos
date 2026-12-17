@@ -54,15 +54,15 @@ Alps ski areas had been notably short on snow lately, but this fresh storm deliv
 
 Ace photographer Craig Gibson, an accomplished skier himself, snapped these shots of the outing.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/1360.jpg)*This is Tim Willoughby's reminder to himself that skiing can be dangerous.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/1370.jpg)*This Raging Kavu snowboard was actually for sale in one of the local stores.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/1389.jpg)*Welcome to ski school.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/1378.jpg)*Skiing skilled and ever-stylish Shuhei Nakamura*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/1388.jpg)*Tobias Henke looks comfortable on the slopes or singing reggae.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/1436.jpg)*The snow storm turned the trees into works of art.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/1440.jpg)*La Clusaz from above.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/1457.jpg)*This has to be low-fat, right?*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/1474.jpg)*Matt Place puts some hair on his chest with Yeti beer.*
+![](https://i.ormos.uk/95/c7/95c743eb648bbb49f8eecbcbee41c93cd0bfdaa58920a0584ea54dbc24259345.jpg)*This is Tim Willoughby's reminder to himself that skiing can be dangerous.*  
+![](https://i.ormos.uk/62/34/623483b9795334ea5d4d481a07ee48ddec40f51e00a8cf5b6e1593872c9cbbfe.jpg)*This Raging Kavu snowboard was actually for sale in one of the local stores.*  
+![](https://i.ormos.uk/5e/b1/5eb14ebe2557a6bea1751049d48cdff49b0e59f2665411044ee0cba89450a746.jpg)*Welcome to ski school.*  
+![](https://i.ormos.uk/aa/90/aa905ce3af37027481a3cb0eaf3e929719f602c59c3f72e79895c8f646991816.jpg)*Skiing skilled and ever-stylish Shuhei Nakamura*  
+![](https://i.ormos.uk/79/00/790083b48c33158a39d5245d1ae38b3debb8984e41db042db1a9daad58e2aa70.jpg)*Tobias Henke looks comfortable on the slopes or singing reggae.*  
+![](https://i.ormos.uk/b2/4e/b24e40ebb62a6714d352bfd477df53fa06a19fb90902d232f6e2eda5f48f8f84.jpg)*The snow storm turned the trees into works of art.*  
+![](https://i.ormos.uk/59/bc/59bc8dc4a1d26d6810734281e727218e42fa632a493066576256a453b3cecbd4.jpg)*La Clusaz from above.*  
+![](https://i.ormos.uk/7e/f2/7ef24821613a0368e044637ee50ea42fdbfc8ac50ca97b43fbb1e331043116cf.jpg)*This has to be low-fat, right?*  
+![](https://i.ormos.uk/2d/0a/2d0a805310524662e4de107bf257bd87c43cdac4df92e244c2bf1f7de1550a5f.jpg)*Matt Place puts some hair on his chest with Yeti beer.*
 
 **Random Facts:**
 

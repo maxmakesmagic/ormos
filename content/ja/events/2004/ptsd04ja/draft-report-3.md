@@ -692,7 +692,7 @@ render_recovery:
 
 **Mirrodin -2nd Pack** 
 
-![](https://www.wizards.com/sideboard/images/ptsd04/ja_dr1_1.jpg)
+![](https://i.ormos.uk/52/6d/526d003b5e4ef5dcafa2194c2e61477af4990bdbe08a38046b5b6e46f51e6978.jpg)
 
 **1:《ヴィリジアンのシャーマン/Viridian Shaman》**  
  **他の主なカード:**《映し身人形/Duplicant》、《氷の干渉器/Icy Manipulator》、《解体/Deconstruct》

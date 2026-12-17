@@ -61,7 +61,7 @@ archive_source:
   sha256: df9c80aca4191b5375489c32e6930dcbbb276890ebdf72f206d592851db03c28
 render_recovery: []
 ---
-![The Cheese Stands Alone](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Cheese+Stands+Alone)
+![The Cheese Stands Alone](https://i.ormos.uk/e2/25/e225ca5a6efa1e39bb3ba22b61b4f977fd32931e9e8532c1b2cdfac8151d746e.jpg)
 
 **[The Cheese Stands Alone](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Cheese+Stands+Alone)** – *Unglued* rare. *Eighth Edition* contained a never-before-reprinted card from every set in **Magic**. The plan at one point was to bring [The Cheese Stands Alone](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Cheese+Stands+Alone) into "real" **Magic**, but the rules regarding silver-bordered cards made it impractical. The mechanic finally made it into *Future Sight*, though, in the form of [Barren Glory](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Glory).
 
@@ -81,7 +81,7 @@ render_recovery: []
 
 **[Scryb Sprites](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Sprites)** – *Limited Edition Alpha* common. For something clearly out of the color pie (a common flier for green? For one mana?), [Scryb Sprites](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Sprites) stuck around for a surprisingly long time, appearing in every core set through *Fifth Edition*.
 
-![Cheatyface](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cheatyface)
+![Cheatyface](https://i.ormos.uk/52/83/5283beee0e1b3c9f11cf2da6ee8000372d639299fa082e45973d5c46d4eb4fe2.jpg)
 
 **[Cheatyface](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cheatyface)** – *Unhinged* uncommon. [Cheatyface](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cheatyface) essentially introduced a new minigame into silver-bordered **Magic**, in which players of a certain mindset strove to come up with new and more devious ways of getting it into play. Randy Buehler, for example, once used his baby as a shield while getting it into play. That's a lot of work for a 2/2 flier!
 
@@ -89,11 +89,11 @@ render_recovery: []
 
 **[Tahngarth, Talruum Hero](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tahngarth%2C+Talruum+Hero)** – *Planeshift* alternate-art rare. *Planeshift* had secret alternate-art foil versions for three of its legends. They were [Tahngarth, Talruum Hero](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tahngarth%2C+Talruum+Hero), [Skyship Weatherlight](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyship+Weatherlight), and [Ertai, the Corrupted](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ertai%2C+the+Corrupted). The fourth legend in the set was [Nemata, Grove Guardian](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nemata%2C+Grove+Guardian), which did not receive the alternate-art treatment.
 
-![Soraya the Falconer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soraya+the+Falconer)
+![Soraya the Falconer](https://i.ormos.uk/3c/b4/3cb424265a325cfceb68bb0336ed5cb702cbdc30aef3ea16bff20d7213934083.jpg)
 
 **[Soraya the Falconer](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soraya+the+Falconer)** – *Homelands* rare. [Soraya the Falconer](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soraya+the+Falconer) got better with the Grand Creature Type Update; now, even owls, albatrosses, and rukhs can get benefit from Soraya. This suggests that Soraya is an excellent falconer, as opposed to that [Sunastian Falconer](https://web.archive.org/web/20100301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunastian%2BFalconer), who doesn't actually interact with the beasts of the air at all.
 
-![Belfry Spirit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Belfry+Spirit)
+![Belfry Spirit](https://i.ormos.uk/dd/71/dd714c59930488625e16f6c5a413e6f7f6d2179c72559bbeeaa50452d6be7737.jpg)
 
 **[Belfry Spirit](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belfry+Spirit)** – *Guildpact* uncommon. [Belfry Spirit](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belfry+Spirit) implies one of two things. Either bats naturally hang out with ghosts (which sounds logical) or there are, in fact, bats in almost every belfry.
 
@@ -113,7 +113,7 @@ render_recovery: []
 
 **[Giant Octopus](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Octopus)** – *Ninth Edition* common. Thanks to the printing of [Lorthos the Tidemaker](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorthos+the+Tidemaker), [Giant Octopus](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Octopus) is actually the smallest octopus available for summoning (non-Changeling division).
 
-![Form of the Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Form+of+the+Dragon)
+![Form of the Dragon](https://i.ormos.uk/b2/c7/b2c7d784761a15ee9d2cc3ff15a84744dcbeff47c975500ef0b9070ab61a7c3b.jpg)
 
 **[Form of the Dragon](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon)** – *From the Vault: Dragons* rare. On the *From the Vault: Dragons* printing of [Form of the Dragon](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon), [Sarkhan Vol](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+Vol) can be seen turning into a dragon. If you want to see this presented as a piece of sequential art, stay tuned for part two of [Awakenings](https://web.archive.org/web/20100301000000/https://magic.wizards.com/en/node/629371), which will arrive on Thursday.
 

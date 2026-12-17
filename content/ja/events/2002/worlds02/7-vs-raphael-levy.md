@@ -373,7 +373,7 @@ render_recovery:
   - Toxic Stench
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a878.jpg)　昨年の世界選手権第九位、最後のアジア選手権覇者と海外でその持ち味を発揮する岡本。昨日も最終ラウンドこそ運の無さに泣かされまくったが、他を全勝の 5-1 と昨年同様に抜群の滑り出し。  
+![](https://i.ormos.uk/4f/e9/4fe9809279d225e170ea72c2a5877b73dc2e3b3e32e2610eb8a3dd3561600fee.jpg)　昨年の世界選手権第九位、最後のアジア選手権覇者と海外でその持ち味を発揮する岡本。昨日も最終ラウンドこそ運の無さに泣かされまくったが、他を全勝の 5-1 と昨年同様に抜群の滑り出し。  
  　同じく初日 5-1 と好調なのが Raphael Levy、
 
 ### Game 1
@@ -398,7 +398,7 @@ render_recovery:
 　Raphael がこれをピピンと除去するものの、マナを使いきる間に幻影がこつん。  
  　Raphael 16。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a880.jpg">&#10;        <i>岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/b5/aa/b5aa18f8281277fa36f21c57641e136033b152250d5fbfcd752d092a86aab152.jpg">&#10;        <i>岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　二体目の幻影を召喚した返し、Raphael が動く。《最後の儀式/Last Rites(OD)》！
 
@@ -429,7 +429,7 @@ render_recovery:
 
 　勿論返しで引くのは《尊い癒し手/Hallowed Healer(OD)》。昨日食った中華に何かが仕込まれていたのだろうか。最後のスペアリブとかが怪しいぞ。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a878.jpg">&#10;        <i>Raphael Levy</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/4f/e9/4fe9809279d225e170ea72c2a5877b73dc2e3b3e32e2610eb8a3dd3561600fee.jpg">&#10;        <i>Raphael Levy</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　だが、まだまだ。相手の投鎖獣はまだ一体。そして手札で出番を待つのは《亡者の悲鳴/Screams of the Damned(OD)》。これを起動し、二体を除去し懲罰を回収しさえすれば。どうにか。
 

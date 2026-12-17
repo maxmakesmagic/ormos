@@ -557,7 +557,7 @@ The [Strength of Cedars](https://web.archive.org/web/20061218000000/http://gathe
 
 [Mark Rosewater](/en/articles/makingmagic/2002/04-15-some-enchanted-card-type) [and I](/en/articles/uncommonknowledge/2002/04-17-the-standout-enchantments) have both written about some of the inherent disadvantages to playing with Aura – Enchant Creatures – or specifically, those that are beneficial to your own creatures. I highly suggest you check out those two articles.
 
-![Rancor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
+![Rancor](https://i.ormos.uk/27/2f/272f8d2eb526299086c65cb312c5711a87298ccf5ac3a2af92bad1e573401445.jpg)
 
 Long story short, Auras – Enchant Creature set you up for massive card disadvantage. If you have a creature that has [Fencer's Magemark](https://web.archive.org/web/20061218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fencer%27s+Magemark), [Infiltrator's Magemark](https://web.archive.org/web/20061218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infiltrator%27s+Magemark) and [Moldervine Cloak](https://web.archive.org/web/20061218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak) on it, and your opponent casts [Terror](https://web.archive.org/web/20061218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) on that creature, they've killed four of your cards in exchange for one of theirs. Self-beneficial enchant creature cards are not generally useful without a creature in play, leaving them dead in your hand if you are sans creature.
 

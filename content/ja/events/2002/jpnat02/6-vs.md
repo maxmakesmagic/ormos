@@ -308,7 +308,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpnat02/962.jpg)
+![](https://i.ormos.uk/1e/5e/1e5e1fc9e4956e0f7abaa29a7650802cd3048c88038320dfcaeb8bd1399dd82b.jpg)
 
 　先手の塚本は、《リスの巣/Squirrel Nest》から《対立/Opposition》と、一気にコンボを決め、勝ちへの道を確実に築きつつある。
 
@@ -320,7 +320,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/jpnat02/959.jpg)
+![](https://i.ormos.uk/03/b5/03b58e551b6f46735ca390b50de3913503e989d9faf3ad49625101abb066b696.jpg)
 
 　変わって、先手を取った森は 1 ターン目の《極楽鳥》から、《マーフォークの物あさり/Merfolk Looter》、《対立》と一気に展開し、先程の塚本の勢いを奪うかのような動きを見せる。
 
@@ -334,7 +334,7 @@ render_recovery:
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/jpnat02/963.jpg)
+![](https://i.ormos.uk/bb/9c/bb9c1942e7d5276fa3cbd9e88ad3fc1ef63085c4e153e241147de098caf40633.jpg)
 
 　再び先手は塚本の手に移り、 3 ターン目に早速《リスの巣》を通す。　対する森は島を 3 枚並べた所で土地がストップ。
 

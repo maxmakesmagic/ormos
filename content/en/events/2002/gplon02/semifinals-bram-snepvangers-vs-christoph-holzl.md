@@ -91,7 +91,7 @@ Bram is playing a WU weenie deck played at Worlds by team Punisher. Christoph is
 
 ### Game One
 
-![](https://www.wizards.com/sideboard/images/gplon02/880.jpg)
+![](https://i.ormos.uk/7e/48/7e48cc248bc55564cef2144db24881a9c448e90631d3cf5ecd0cb1576c385717.jpg)
 
 Bram went first, and kept his starting hand, as did Christoph. The first play was a Patrol Hound that survived Christoph’s turn to attack for two. Christoph Tainted Pacted through a Swamp, a sure symbol that he had enough mana, and took an Innocent Blood. Bram cast a Deep Analysis and ended his turn; Christoph cast Innocent Blood and the board was again free of creatures.
 
@@ -112,7 +112,7 @@ Christoph: -1 Braids, Cabal Minion, -1 Mirari, +1 Faceless Butcher, +1 Slithery 
 
 ### Game Two
 
-![](https://www.wizards.com/sideboard/images/gplon02/879.jpg)
+![](https://i.ormos.uk/d1/37/d137bfeb4d4424507380a772a30183666d170578a6aff0493eaf2dce1c6da238.jpg)
 
 Bram kept his opening hand, which was very good (Island, Plains, Tireless Tribe, Patrol Hound, Beloved Chaplain, Deep Analysis, Envelop), Christoph also kept his. The Tribe is joined by a Hound and Chrstophe could only muster a Shade in defense. Bram attacked and made a Beloved Chaplain. Christoph could do nothing but Bram halted his attack as the Shade held all but the Chaplain at bay. A discarded then cast Deep Analysis gave Bram the land he needed to make a second Chaplain. This game looks under Bram’s control as he hand contained an Envelop, a Battle Screech and a Glory. Christoph cast a Tutor and was done.
 
@@ -127,7 +127,7 @@ Christoph took out a Haunting Echoes and replaced the Mirari main deck; Bram mad
 
 ### Game Three
 
-![](https://www.wizards.com/sideboard/images/gplon02/878.jpg)
+![](https://i.ormos.uk/c3/ee/c3ee5236e0542bfe847e7f5a29a92ebb1c9ff322ceb3cd3549474a4f874221fe.jpg)
 
 Christoph elected to play and has a very strong hand that included two Mutilates, his best card in this matchup. Bram mulliganed. 
 

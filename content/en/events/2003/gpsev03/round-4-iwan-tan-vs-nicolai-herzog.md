@@ -76,7 +76,7 @@ render_recovery:
   - Slate of Ancestry
   occurrences: 25
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsev03/a978.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nicolai Herzog is always a happy camper!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/39/20/392054cc23dc522f29240acb4d178b19d235835739d9f6b9563c8f23ae94224e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nicolai Herzog is always a happy camper!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 1
 
@@ -86,7 +86,7 @@ Nicolai: "You never know if you should block in these situations."
 
 Airdrop Condor joined the German side and the Herald jumped in front of the morph, fetching Wirewood Savage. That elf entered play as well, followed by Needleshot Gourma and Barkhide Mauler. Herzog, was not about to be outdone. He flipped his morph revealing a Skirk Marauder to kill the Savage in response to the first Beast and played his own huge beast: an apptly named Enormous Baloth.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a977.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Iwan Tan is all business.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/8d/3e8d1aae1b654cbea58ca525b3328a84b5c5c95c07bddf73dc9be170cc51316f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Iwan Tan is all business.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 That he sent into the Red Zone along with a Skirk Outrider. The Outrider traded with the Mauler but Nicolai Herzog was far from being out of steam: in came a Krosan Tusker. Falling behind in the damage race, Iwan Tan sent in his flyer and played Taunting Elf, not for his usual use but for the far uglier purpose of chumping.
 
@@ -102,7 +102,7 @@ They started Game 2 on a much smaller creature race: Goblins. A Sledder and a Ta
 
 Nicolai: "That's pretty dangerous!"
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a976.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Are you looking at me?!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/73/49/73493ca5fb3120d7047f4b68dae1867fb6fc67e0bfeb9eb650b2c0f38e9313e0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Are you looking at me?!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Despite the comment the German refused to block either of the morphs. The German sent his two creatures in and provoked the first morph. The elf tapped to protect the Vorine and the Norwegian revealed a Marauder, targeting the Elf. But Tan had a backup plan and revealed his own morph as a Patron to save the Elf.
 
@@ -117,7 +117,7 @@ The German found a curious source of damage in the Herald the Norwegian refused 
 
 Nicolai: "It seems our decks are quite similar."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a979.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Yes, the game is about to end.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/81/31/8131e6c0a2704c0f8f72799225b1cb36299945ced23bdbfa6f3c69dde1cbac54.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Yes, the game is about to end.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Each turn was now considerably more complicated with a large amount of math to work out. Iwan played his Wirewood Savage, hoping for more Beasts and Herzog took to the skies with Airdrop Condor. Herzog groaned when he saw the next creature. It was quite small yet bot defied his Invoker plan and promised to drag the game: Wellwisher. Herzog killed it in a split second.
 

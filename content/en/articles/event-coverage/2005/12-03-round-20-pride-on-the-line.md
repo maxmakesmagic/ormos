@@ -48,7 +48,7 @@ The English and Scottish national teams have a natural rivalry that would be put
 
 The draft seemed to go reasonably well for both sides, although after the decks were built the English were convinced of a loss. In particular, Sam Gomersall's Dimir deck only had seven creatures and was forced to play four [Stasis Cell](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Cell)s as well as some other questionable cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm20_gomersall.jpg)*Sam Gomersall, with pride on the line.*
+![](https://i.ormos.uk/29/25/2925b768d9b0fdeee26408f3bf034bf1886806456a20e4ab3db395d8305508d8.jpg)*Sam Gomersall, with pride on the line.*
 
 Before the match, Gomersall noticed Randy Buehler (he who decides the feature matches) wandering around nearby.
 
@@ -72,7 +72,7 @@ Gomersall chose to play and led with turn-two [Lurking Informant](https://web.ar
 
 Taylor then knocked out his opponent's hand with [Consult the Necrosages](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consult+the+Necrosages) and copied [Lurking Informant](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Informant) with [Dimir Doppelganger](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Doppelganger). When his next two plays were [Duskmantle, House of Shadow](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskmantle%2C+House+of+Shadow) and [Vedalken Entrancer](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Entrancer), Gomersall's chances of winning this game dropped to near zero. It didn't help that Taylor kept milling spells with his Informant and then Gomersall would draw a land.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm20_taylor.jpg)*Taylor had the keen ability of not drawing just land.*
+![](https://i.ormos.uk/48/c5/48c598768e99ab93b7abc29ce6dbb173bf09d476460335e311419f8da6e82cc5.jpg)*Taylor had the keen ability of not drawing just land.*
 
 Finally, Gomersall drew into the perfect card: [Compulsive Research](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research). When he cast it, what did he peel off the top of his deck? Three more lands. Nice.
 
@@ -112,7 +112,7 @@ Taylor untapped and lapsed into thought with six [Swamp](https://web.archive.org
 
 Sam dredged [Darkblast](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) and [Clinging Darkness](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clinging+Darkness), [Last Gasp](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp), and Consult hit the bin.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm20_taylorgomersall.jpg)*And a mighty blow was struck for Scotland!*
+![](https://i.ormos.uk/10/ba/10ba6198aabc8ca1d2696e80907767f7a7cfca18c1cee8874419f0f3569df6e1.jpg)*And a mighty blow was struck for Scotland!*
 
 "Man! Everything," he sighed.
 

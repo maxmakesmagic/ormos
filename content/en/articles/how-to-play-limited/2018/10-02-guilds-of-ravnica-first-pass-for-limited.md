@@ -88,7 +88,7 @@ I mentioned the gold cards being a big incentive for staying on guild, and I'll 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legion+Guildmage)](https://web.archive.org/web/20181002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legion+Guildmage)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyknight+Legionnaire)](https://web.archive.org/web/20181002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire)
+[![](https://i.ormos.uk/17/c6/17c6546e93123d9bdd712b34e98bae97173394bcb24a3ea335d97dc5f2b7234a.jpg)](https://web.archive.org/web/20181002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire)
 
 [Truefire Captain](https://web.archive.org/web/20181002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Truefire+Captain) encapsulates the Boros mentality.
 

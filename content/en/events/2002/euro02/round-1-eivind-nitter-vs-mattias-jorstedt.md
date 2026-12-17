@@ -102,7 +102,7 @@ render_recovery:
   - Sudden Strength
   occurrences: 45
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a976.jpg)
+![](https://i.ormos.uk/0d/ff/0dff417ecfd5284a57d7739f120427e94d3e7e644909e238a9d52a3074539f8f.jpg)
 
 The 2001 European Champion sat across from Swedish Mattias Jorstedt, who finished fifth in the 1999 European Championship. Both players seemed rather relaxed as they started their first match on Day 1.
 
@@ -128,7 +128,7 @@ Next two turns Mattias built out a flying armada which could cause even more tro
 
 Eivind fearlessly sent in his Nantuko Disciple and it found no resistance as Mattias was aware of possible danger from Sudden Strength. Eivind cast Chainer's Edict and the Hapless Researcher on Mattias' side found a new purpose. As Mattias 'requested permisson' to play Stupifying Touch on Seton's Scout he attacked with his three flyers. Battlewise Aven found only five cards in the graveyard so it wasn't big enough yet. 
 
-![](http://www.wizards.com/sideboard/images/euro02/a977.jpg)
+![](https://i.ormos.uk/72/58/7258647ac0c9f880df15fd00348889f2399ec5078364b9f724b20220388c3af0.jpg)
 
 Decisive blocking on Eivind's part wasn't enough and Mattias lost no creatures as the Scout died. Eivind found himself on a downside and Deep Analysed for answers. Which he found in the shape of Sickening Dreams for three, causing all of Mattias' creatures to die, leaving Eivind with a self-saving Nantuko Disciple. Mattias cast a Hallowed Healer trying to buy him some time but the Healer found itself outnumbered as Eivind played Scrivener and Harvester Druid. He then cast Mental Note and the next turn killed the Healer with a flashbacked Chainer's Edict. 
 

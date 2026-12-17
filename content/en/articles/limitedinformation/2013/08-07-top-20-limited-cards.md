@@ -281,7 +281,7 @@ The fact that *Ravnica* block was a multicolored block meant that the combinatio
 
 ### #16. Kamigawa Block
 
-![Umezawa's Jitte](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+![Umezawa's Jitte](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 
 Few cards are uttered with such respect and fear as [Umezawa's Jitte](https://web.archive.org/web/20130807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). I've never had the occasion to face down a Jitte in *Kamigawa* Block Limited, only in Cube. And in Cube, it's often a first-picked powerhouse. In Cube... where the most powerful cards from all of **Magic**'s long history are shuffled together and drafted. 
 

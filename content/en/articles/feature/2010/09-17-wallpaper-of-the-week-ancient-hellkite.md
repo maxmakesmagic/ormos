@@ -66,10 +66,10 @@ This week's wallpaper features Jason Chan's [Ancient Hellkite](https://web.archi
 ![Ancient Hellkite](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/540_thumb.jpg)
 
 [1024x768 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_ancienthellkite_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_ancienthellkite_1280x960.jpg)  
+[1280x960 pixels](https://i.ormos.uk/b3/7c/b37c1d4ba8af5055271a5ce096b97f17d17772bf9d0e2244cffae37cd3da0b73.jpg)  
 [1280x1024 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_ancienthellkite_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_ancienthellkite_2560x1600.jpg)  
-[320x480 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_ancienthellkite_320x480.jpg)
+[2560x1600 pixels](https://i.ormos.uk/91/1f/911f0f848d21e8edd4f887570c76c5b98b522330312bfcb4c799eb0026ae2c4f.jpg)  
+[320x480 pixels (iPhone)](https://i.ormos.uk/54/3c/543c95f70bbd7ebe0402418678d464b44da1f70c4bd06cbadf641c594b2b300e.jpg)
 
 ![Ancient Hellkite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Hellkite)
 

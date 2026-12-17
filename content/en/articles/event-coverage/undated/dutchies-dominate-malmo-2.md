@@ -255,7 +255,7 @@ Wilco finally hit his first mountains, to kill the Taskmage and therefore, unbal
 
 On his turn, Jelger killed the Yeti thanks to a [Mouth of Ronom](https://web.archive.org/web/20220808201812/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mouth+of+Ronom), as that would become too big of a threat on the long run, and decided to not pay for the Survivor.
 
-![Magmatic Core](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magmatic+Core)
+![Magmatic Core](https://i.ormos.uk/b3/69/b3696877618a3b7eb44dba54e2b8ef3446f7156c36d2ffefa2c04173843c9bfd.jpg)
 
 Wilco kept on playing threats. No cards in hand, but a board filled with good stuff: [Karplusan Strider](https://web.archive.org/web/20220808201812/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Strider), [Ohran Yeti](https://web.archive.org/web/20220808201812/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ohran+Yeti), [Thermopod](https://web.archive.org/web/20220808201812/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermopod) and [Magmatic Core](https://web.archive.org/web/20220808201812/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magmatic+Core) against Jelger's second Taskmage, [Rimebound Dead](https://web.archive.org/web/20220808201812/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimebound+Dead), and newly played [Chilling Shade](https://web.archive.org/web/20220808201812/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chilling+Shade).
 

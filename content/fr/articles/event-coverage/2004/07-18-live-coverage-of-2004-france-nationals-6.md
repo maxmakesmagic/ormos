@@ -44,7 +44,7 @@ archive_source:
   sha256: 96f16e878e0566a8c792a2e9460d8408c269604a33c167eb6f88b02a4eb7d01f
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/frnat04/qf2_1.jpg)
+![](https://i.ormos.uk/00/ab/00abfd23c70bd6e561e0854e43b8cd0994e3c9187d3587411eb6a84c6d1c1d10.jpg)
 
 ### Première partie
 

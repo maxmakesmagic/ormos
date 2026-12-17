@@ -92,11 +92,11 @@ If you'd like to put a face with each name, click below to meet our commentators
 
 ![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg)**GSV** – Gavin Verhey, product architect
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_monsjohnson.jpg)**MJJ** – Mons Johnson, *Duel Masters* lead developer
+![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ** – Mons Johnson, *Duel Masters* lead developer
 
 ![](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT** – Melissa DeTora, set designer
 
-![](https://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg)**AP** – Adam Prosak, play designer
+![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP** – Adam Prosak, play designer
 
 ![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_dellaugel.jpg)**DEL** – Del Laugel, principal editor
 

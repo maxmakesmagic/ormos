@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a727.jpg)
+![](https://i.ormos.uk/7d/60/7d60bdfaacfaf7d5eae34e57be97dfef1c69c1907667f21102ddf1d022d80b33.jpg)
 
 A thirteen year-old at Worlds is a novelty. A thirteen year-old who 5-1's Day 1 can be dismissed as lucky. A thirteen year-old who needs a win and a draw to make Top 8 is the real thing. Cole Swannack has taken everyone's expectations and turned them on their heads. The tiny New Zealand National Champ has fast become the most exciting part of the tournament. It seems like every pro rushes from their table at the end of a match to find out how he's doing. He's rebounded from an unspectacular 3-3 on the draft day to post 3-1 here in OBC. Now he just needs to beat Raphael Levy, and defeat his next oppontent.
 
@@ -75,7 +75,7 @@ Shuffling up for Game 2, Swannack uttered the fateful word:
 
 He had no play on turn two, while Levy busted out [Wild Mongrel](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). Nothing again on turn three, and you could hear the disappointement in his voice. Levy brought out [Werebear](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a728.jpg)
+![](https://i.ormos.uk/43/02/4302dd79f6911d58a838829c7e8a89f26b5c86875a815e6d7227b9f5e0bcbb4f.jpg)
 
 Things turned around in a hurry when [Phantom Centaur](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur) hit the board for the New Zealander. Levy had no fourth land, and no island at all. He just shook his head and passed it back.
 
@@ -93,7 +93,7 @@ Levy 1 - Swannack 1
 
 Swannack pulled up his first seven, and they were abysmal. He sent them back, and the relief Levy felt was apparent. His hand was great, and his opponent had just mulliganed. With so much on the line, he had to take a second and put his head in his hands.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a729.jpg)
+![](https://i.ormos.uk/36/99/36995a81aa138fb2a60772327e84c836b7c9e56579e7fef3f66b6395e7179020.jpg)
 
 He opened with [Nimble Mongoose](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose) and [Wild Mongrel](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). Swannack answered with [Aquamoeba](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba). Levy pitched [Wonder](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) and attacked. Swannack pitched one of his own and then an island, killing the incoming Mongoose. It was replaced with a [Werebear](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear).
 

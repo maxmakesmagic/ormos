@@ -44,7 +44,7 @@ archive_source:
   sha256: 15ee67477a9e216487a9926113d706012ae16eacc38f26978c566ad6a5c3997f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/qf1_1.jpg)
+![](https://i.ormos.uk/49/cc/49cc0c80c42f6ab33c8b3c2f63974b615b74797e42d370371d4ef49928061bdd.jpg)
 
 There are only two Spanish players in the Top 8 and one of them has to face Kai Budde in the Quarterfinals. Marrero drew that dubious honor. The crowd is leaning against the barriers to catch all possible glimpses on the action on this table. If Marrero loses no one will blame him, but if he wins... it will be almost like winning the Grand Prix for the crowd, and even if he didn't press on to win he would have at least stopped the [Juggernaut](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) right here and now.
 
@@ -84,7 +84,7 @@ Jaime did his math and sent his creatures. The German hardly blinked before bloc
 
 On the next turn the Patrol grabbed [Fireshrieker](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireshrieker) along with the Morningstar. Marrero took eight damage down to eleven. When Kai tried to attack on the following turn Jaime used [Blinding Beam](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam). The German played [Loxodon Mystic](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Mystic) to hold the fort for a while.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/qf1_2.jpg)
+![](https://i.ormos.uk/a7/7c/a77cf1cb9f62160c33f79f99534a0728405581ca58d7b3a5e54e573cebe7277b.jpg)
 
 On the next turn the Mystic grabbed all the equipment along with a [Leonin Scimitar](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Scimitar) and ate up [Yotian Soldier](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) to save Jaime Marrero.
 

@@ -68,7 +68,7 @@ On top of that, No. 6-ranked Reid Duke and No. 18-ranked Brad Nelson took their 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inquisition+of+Kozilek)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 I have heard one World Championship competitor describe these [Inquisition of Kozilek](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek)/[Tarmogoyf](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) decks as "comfort food." They are fair, interactive, decision-heavy, and have game against everything—exactly the style of deck that the best players in the world are comfortable with.
 
@@ -124,7 +124,7 @@ Braun-Duin also had some spicy inclusions in his list. He started testing with 1
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Primeval+Titan)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
+[![](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
 
 No. 18-ranked Oliver Tiu and No. 12-ranked Ondřej Stráský prepared together and found TitanShift to be the best deck. With a combined 7-1 record, their deck choice worked out very well.
 
@@ -160,7 +160,7 @@ No. 8-ranked Shota Yasooka chose Abzan Company, aiming to piece together [Viscer
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Melira%2C+Sylvok+Outcast)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 
 His sideboard featured a new addition in 2 [Distended Mindbender](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distended+Mindbender)s, which could lead to a devastating sequence of turn-one [Birds of Paradise](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), turn-two [Kitchen Finks](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks), turn-three Mindbender that would cripple any opposing combo deck. His main deck also had a peculiar inclusion: 2 [Anafenza, the Foremost](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost)s, which would work well as graveyard hate against two of his compatriots.
 
@@ -170,7 +170,7 @@ One player was brave enough to select [Dredge](https://web.archive.org/web/20160
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prized+Amalgam)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narcomoeba)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
+[![](https://i.ormos.uk/3a/e7/3ae7fc5fb7be1f509db982ba359694c8cd7d9a01f80a4e821f3b679927a16d56.jpg)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodghast)](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast)
 

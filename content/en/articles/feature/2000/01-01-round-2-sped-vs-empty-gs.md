@@ -61,7 +61,7 @@ archive_source:
   sha256: 2600376fb2c2600088650202c91b6af4a5a1cbdf731020d2508e3808b90324fa
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/970.jpg)*Sped vs. Empty G's*
+![](https://i.ormos.uk/0b/d2/0bd2e781300cc1da329104a0f29d7da8cfbf1b9d1a770779a679f08b22122137.jpg)*Sped vs. Empty G's*
 
 Team Sped has grown up on the Pro Tour and they've never stopped having fun. For GP Columbus, the Sped reunion tour lineup is Jaime Parke, Joe Weber, and Bryan Manolakos. Their second round opponents - Empty G's - were Alex Lieberman, Ben Stark, and Antonio de Rosa.
 
@@ -69,7 +69,7 @@ The G's lined their colors up as black/red, blue/white/black, and green/red/whit
 
 Lieberman did get his Fires on turn 3, but he didn't have enough creature to keep up the pressure and Manolakos was able to stabilize. Once they got into he mid-game, Manolakos's card quality combined with Lieberman's remarkable ability to draw land off the top of his deck resulted in a 1-0 lead for team Sped.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/969.jpg)*Team Sped*
+![](https://i.ormos.uk/f4/b0/f4b0f6b2b9dc0a56218aeebb1b52e22ac14ecf451401d72f1fa0b219fc5f5fed.jpg)*Team Sped*
 
 Parke was doing his best to chump block on the ground and fly over for damage versus de Rosa, but that's awfully hard to do when your opponent has Tsabo Tavoc and Keldon Necropolis in play. Parke top-decked Obsidian Acolyte on the crucial turn and pulled off his miracle. Things weren't all good for Sped though, as Stark's control deck also took game 1 from his black/red opponent (Weber).
 

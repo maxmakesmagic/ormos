@@ -86,7 +86,7 @@ render_recovery:
   - Mad Dog
   occurrences: 44
 ---
-![](http://www.wizards.com/sideboard/images/gpkl02/a963.jpg)
+![](https://i.ormos.uk/b8/16/b816d0951b524780ead3f5ce5b7dee7a9c5e3f1b18d35bbbf89abccf3294b677.jpg)
 
 Chang Chua is on-pace for a second Grand Prix Top 8. In his way is Ben Seck, Australian and rakish gadabout. Chua is running a straightforward blue-white deck. Seck's deck runs a ridiculous assortment of little beaters backed by enhancers and the Rites of Initiation - Demoralize kill. 
 
@@ -102,7 +102,7 @@ Chua 1 - Seck 0
 
 Both sideboarded in four cards. Seck brought in Crackling Clubs to take out Chua's one-toughness dudes as well as Pardic Lancers for some extra fat. Chua traded in some of his more expensive spells for early blockers like more Stern Judges.
 
-![](http://www.wizards.com/sideboard/images/gpkl02/a964.jpg)
+![](https://i.ormos.uk/c7/b0/c7b0df9a48ffe5e8706007090503677bb4947133feeaee73e297e974ee6b2f0b.jpg)
 
 Seck answered an early Cephalid Scout with Blazing Salvo. Chua didn't want to risk eating five from a Salvo so early, so he let his Scout die. His Stern Judge shut Woodland Druid down completely. Seck tried Posessed Barbarian, but Chua was ready with Rites of Refusal, discarding Gallantry. Seck, in turn, stopped Aven Flock with Fiery Temper.
 
@@ -112,7 +112,7 @@ His next draw was high octane, however. Balthor the Stout made his Hell-Bent Rai
 
 Seck decided it was time to ruin his day. He cast Demoralize, pitching to make his Raider pro-white and achieving threshold. He swung with all his guys. Chua tried Spirit Flare on the Judge to shoot Balthor, but Seck just used his Barbarian Ring in response. Chua fell to three.
 
-![](http://www.wizards.com/sideboard/images/gpkl02/a965.jpg)
+![](https://i.ormos.uk/24/3f/243fd935de41380df1d44d7c740a016ab59a9dfee88689dfccd5f5757a2fd33c.jpg)
 
 He fought gamely, chump blocking turn after turn with Escape Artist. However, since he was locked at one card, it was only a matter of time. Eventually Seck attacked with more men than Chua had blockers, and Muscle Burst sealed the deal.
 

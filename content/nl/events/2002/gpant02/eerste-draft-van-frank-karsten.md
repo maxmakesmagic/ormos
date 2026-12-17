@@ -583,7 +583,7 @@ render_recovery:
 ---
 ### (en zijn buur Daniel Zink)
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpant02/a923.jpg"><br><i>Frank Karsten</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9b/9a/9b9aa0279ab73c3b6d2ae6cae3555b7b2b6eccfd12f94508de759763a0a3f5af.jpg"><br><i>Frank Karsten</i></td></tr></tbody></table>
 
 Beide spelers beginnen de tweede dag met 24 punten. Frank heeft vandaag waarschijnlijk genoeg aan drie wins en een draw; iets dat haalbaar moet zijn. Franks drafttafel zit echter vol met Pro-Tour spelers. Aan zijn rechterhand zit Daniel Zink, huidig Duits Kampioen en derde op het laatste Europees Kampioenschap, en links Franck Canu, een zeer goede speler uit Frankrijk.
 

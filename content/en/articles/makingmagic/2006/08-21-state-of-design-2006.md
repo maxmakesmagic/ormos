@@ -127,7 +127,7 @@ Just because we had success with *Ravnica* block doesn't mean that the goals are
 
 **Institute Block Design** – We proved that the idea of block design was worthy, but all we've done so far is succeed in one incarnation of it. **Magic** is an ever-changing game. It requires that its design continually reinvent itself and innovate. This means that in order for block design to flourish, we have to prove that there are multiple different types of block designs that work. *Time Spiral* Block will be block design model #2. Peanut will be block design model #3. And so on, and so on. (Which isn't to imply that we won't revisit block models.) I have great faith in the design space of block design. The next step is proving that the diversity exists.
 
-![Sacred_Foundry](http://www.wizards.com/magic/images/cardart/RAV/Sacred_Foundry.jpg%0A%09%09%09)
+![Sacred_Foundry](https://i.ormos.uk/d2/65/d265b6af1ab04458f01781f0348f02bace70cee99b43e555990bfe697e382eb7.jpg)
 
 ![Sacred_Foundry](https://i.ormos.uk/d2/65/d265b6af1ab04458f01781f0348f02bace70cee99b43e555990bfe697e382eb7.jpg)
 

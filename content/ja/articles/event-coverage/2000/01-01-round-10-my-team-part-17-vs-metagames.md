@@ -44,7 +44,7 @@ archive_source:
   sha256: a8c7c7da4c3c109ccf320ed3f2d0a859c114ac4bc96f6ffccfa7fefd7851443a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a849.jpg)
+![](https://i.ormos.uk/25/d8/25d8381dbfaf0f075c3ca6561e96dca64881812a34319c5d5d69e04b18ff7689.jpg)
 
 Alex Shvartsman vs. Franck Canu
 
@@ -57,7 +57,7 @@ Franck の陣営が Disciple of Kangee 、Glimmering Angel、Sea Snidd 、Penumb
 
 Franck は Lay of the Land でライブラリーを圧縮してからのドローで Temporal Spring を引き当て、これをノータイムで Alex の Living Airship に打ち込んで一時的にでもガードをこじ開けつつ Alex に対してタイムアドバンテージで差をつけようとした。赤マナのドローを待ち続けている状況の Alex はこの Temporal Spring に対するレスポンスを長考しつつ、結局これを Prohibit で退けた。 . . . そう、この「時間稼ぎ」が Alex にとっては致命傷となるかもしれないのだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a847.jpg)
+![](https://i.ormos.uk/a6/4c/a64c006fa8c1c01845cb4395ad579288762c9e77c536846fa583bb4060b32bf9.jpg)
 
 そして、Alex の「とにかく早く赤マナを引きたい」 . . . という願いは成就する。  
  Frank が Quirion Explorer と Urborg Elf というマナソースを展開した直後、Alex は待望の山をトップデッキして Raka Sanctuary をキャストできたのだ !
@@ -78,7 +78,7 @@ Franck Kanu もこの 2 戦目での失地挽回を期すべく入念なシャ�
 
 Lay of the Land によって序盤の土地を確保しつつ、Alex の Kavu Glider を Evasive Action によってカウンター。Alex がマナソースしか展開できていない間に Stratadon と Rooting Kavu 、Coalition Honor Guard といった軍勢を一気に召還し、Alex の打開策であった Jilt Kicker を Confound で封じる . . . という思うがままのマッチ運びを成し遂げたのだった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a864.jpg)
+![](https://i.ormos.uk/eb/25/eb2544f10e6a8c71aa7a417aa184fbc6836d35d6bc57820b548cdc15a409052d.jpg)
 
 Franck Kanu 1-1
 
@@ -89,7 +89,7 @@ Alex Shvartsman の隣の席では Zvi Mowshowitz が「クシシシシ . . . �
 
 そして、Alex Shvartsman は満面の笑みでもってこの Franck Kanu との 3 本目を終えることとなった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a862.jpg)
+![](https://i.ormos.uk/00/a3/00a37b4925268bfe396624e9e310c844d4325724bccd14ed8fcb1720a7589091.jpg)
 
 Ceta Disciple によって 4/2 へとパンプアップし続けた Slingshot Goblin がビートダウンを繰り返す間、Franck の土地が 3 枚でピタリと止まってしまったまま。Alex は Harrow を 2 枚 Franck がドラフトしていたことを記憶していたために、手札の Prohibit を有効活用すべく後続を展開することなくマナをオープンにした状態をキープ。Franck はただでさえ事故ってしまっている土地のうちの 1 枚を生贄にささげて Harrow をキャストし、Alex の待ち構えていた罠にまんまとはまってしまったのだった . . .
 

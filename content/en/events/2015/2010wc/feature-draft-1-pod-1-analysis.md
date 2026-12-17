@@ -61,7 +61,7 @@ render_recovery:
 ---
 Complementing the [Draft Viewer](https://web.archive.org/web/20101210000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=12_10_2010_1) from the first Scars of MIrrodin Booster Draft here at Worlds, we checked in with each player before and after their three rounds of play to see what they thought of their decks.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/draft1_620.jpg)
+![](https://i.ormos.uk/46/34/4634c0730762ce66a325a7323e967421c44338e25adcc1ec848930dd2d7f6a15.jpg)
 
 **Seat 1: Ivan Floch**
 

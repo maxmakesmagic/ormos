@@ -62,7 +62,7 @@ Maverick, a traditionally base Green/White creature deck with a lot of interacti
 
 Miracles has been widely considered one of the most powerful strategies in Legacy for the better part of the last year. [Counterbalance](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) and Sensei's Divining Top combine to severely limit the range of spells most opponent's can resolve in a format where the majority of cards cost one or two mana. One of the biggest innovations we've seen in the Miracles deck is the inclusion of the [Helm of Obedience](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Obedience)/[Rest in Peace](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace) combo. With many of the tempo strategies playing less countermagic than normal, including a powerful combo in the deck gives it a way to ensure victory before the longevity of the decks with a lot of burn and [Treasure Cruise](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) close the game through attrition. 
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helm%20of%20Obedience)
+![](https://i.ormos.uk/f1/82/f182c41dd07c1015ab965e4196a8699199d1e2e276d147cb445a0ce85c110dda.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rest%20in%20Peace)
 
@@ -74,7 +74,7 @@ With so much Blue/Red Delver, many of the decks have begun cutting countermagic 
 
 Sneak and Show variants of [Show and Tell](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) are adopting [Overmaster](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overmaster) as a powerful new tool to force through their combo. [Overmaster](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overmaster) is very strong for a number of reasons in the current Legacy format. There's a lot less discard in the new Legacy metagame because of how poorly those types of cards matchup against [Treasure Cruise](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise). [Overmaster](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overmaster) fights countermagic better than any other card, and, with no discard in the format, that's of extremely high priority for a pure combo deck. Additionally, [Overmaster](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overmaster) cannot be countered by [Pyroblast](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroblast), which has become a maindeck inclusion for many of the Blue/Red and Jeskai colored strategies. 
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overmaster)
+![](https://i.ormos.uk/9c/49/9c4961c9ae709a1db5f51951d0093b04454313f7a074ce111a593cc2b0a72c22.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Show%20and%20Tell)
 

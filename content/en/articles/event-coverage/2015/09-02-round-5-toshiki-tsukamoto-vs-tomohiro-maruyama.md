@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/947.jpg)*Toshiki Tsukamoto vs. Tomohiro Maruyama*
+![](https://i.ormos.uk/a9/2e/a92e8127242b133a7d0f424aa1ddd1aec859146a6775b8f87d7371ceed21e16c.jpg)*Toshiki Tsukamoto vs. Tomohiro Maruyama*
 
 Tomohiro Maruyama was playing one of the more popular IBC decks, GoMar. However, the deck itself was actually 100 percent Dromar, the Banisher free. Meddling Mage, Spectral Lynx, and Desolation Angel provided the path to victory while using Rout, Absorb, Dromar's Charm, and Gerrard's Verdict to maintain board advantage.
 
@@ -59,7 +59,7 @@ Toshiki Tsukamoto is one of the Pro Tour's longest Japanese fixtures. Today, he 
 
 Before the game, Tsukamoto and Maruyama chatted relaxedly. Tsukamoto was smiling and carefree, but while Maruyama's game face was tight, his mind was distracted by the task at hand. The crowd was getting very thick. Tsukamoto won the die roll and elected to go first.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/945.jpg)*Tomohiro Maruyama*
+![](https://i.ormos.uk/47/ac/47ac7d9a461b9c4fc61b9c03a2f2e70e1c0af8487f3ddad43798027d312539ad.jpg)*Tomohiro Maruyama*
 
 Tsukamoto started off with a Forest and got a plains with Lay of the Land. Maruyama played a Meddling Mage naming Harrow. It was a good call, for Tsukamoto did indeed happen to have a Harrow in hand. A second Mage blocking Global Ruin joined the first. The pair of Mages swung for the fences again, and it seemed as if Maruyama had the tempo advantage.
 
@@ -69,7 +69,7 @@ Two of the little blue fliers stayed on defense while the other two scratched at
 
 Tsukamoto carefully considered his options, eventually deciding to play a Global Ruin. Maruyama tried to Absorb, but Tsukamoto used an Evasive Action. Then, after taking another two from the Meddling Mage he used Lay of the Land to complete the domain set. Tsukamoto was sitting on two counters, a near-unbeatable position. The slow pace of the game was evident as the game ended with 20 minutes on the clock remaining.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/946.jpg)*Toshiki Tsukamoto*
+![](https://i.ormos.uk/26/36/263604faf4221bd0d790fce7a2cb3362896c8bf941fae111e2bfd1af1f16b64a.jpg)*Toshiki Tsukamoto*
 
 Maruyama had drawn far too many lands in game one, missing proper counter support. He added Routs and Gainsays to help fend off the anticipated waves of birds. Tsukamoto also sided in Gainsay, along with Destructive Flow and Goblin Trenches. Almost all GoMar decks run 12 non-basic lands, so Tsukamoto knew he would hopefully hit GoMar where it hurt the most.
 

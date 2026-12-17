@@ -44,7 +44,7 @@ archive_source:
   sha256: 2d3a951a8601df6e5f1969d55244f8c922950e027877ceb739d44fd1c38c54eb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/864.jpg)*Lawrence Creech vs. Jon Finkel*
+![](https://i.ormos.uk/97/04/970425b6dd88d0c3255d171740a8f350c2696b8b8b9443b85c1bc0f9066de8c4.jpg)*Lawrence Creech vs. Jon Finkel*
 
 It was the matchup foretold in science fiction movies since still pictures were strung together to imitate motion: The Machine versus The Creature. Lawrence "The Creecher" Creech had somehow stumbled into a disaster of a draft deck, yet still managed to eke out a match win. His opponent, Finkel himself, had a pure five color special that was all gas. The Machine was cold as ice in his pre-game converstaion.
 
@@ -61,7 +61,7 @@ Suddenly, he rallied. His Hunting Drake dealt with the problem of the Cloak quit
 
 Finkel tried to put a stop to that nonsense with a kicked Hypnotic Cloud. Creech laughed it off with Prohibit. Now The Creecher had the upper hand, sending in the air with his Silver Drake. Finkel refilled his hand with an Allied Strategies for the full five. Creech filled out his defenses with a kicked Prison Barricade.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/867.jpg)*Jon Finkel*
+![](https://i.ormos.uk/d2/f3/d2f32788d54e5673d8d03f63aa7c291b4a5d640dbba8c3462b8905584e4004d4.jpg)*Jon Finkel*
 
 Finally Finkel got proactive. He summoned a Kavu Monarch and attacked with his Flametongue Kavu, now a trampler. Creech took a chance and blocked only with his Voice of All. Finkel played a second Gaea's Might, this time for the game.
 
@@ -73,7 +73,7 @@ Finkel hit for five and passed the turn, again missing his land drop. Creech too
 
 He tried to stymie Finkel further with a pro-red Voice of All, but Finkel's toolbox was wide open, and he fished out a Thornscape Battlemage. He swarmed Creech's front lines, and lost the Kavu Aggressor. Its death was avenged by Scorching Lava that took down the Barricade responsible.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/866.jpg)*Lawrence Creech*
+![](https://i.ormos.uk/a0/be/a0bee0c4250b1da49bdcbec6c095a0d6d1263f4c9bdb6228b4a0ba4bd6c320c7.jpg)*Lawrence Creech*
 
 Creech tried to dig for answers with Sunscape Battlemage, but had to accept Finkel's assault. Finkel meanwhile Trailblazed for a plains and played Allied Strategies for four. Finally, he decided to put Creech out of his misery. He Cloaked up the Barbarian and went wacky on the Red Zone. 
 

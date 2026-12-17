@@ -44,7 +44,7 @@ archive_source:
   sha256: 88b0ce5b994f7a734873bc5a823251a89794c59f45b16377e385d74772c78890
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a800.jpg)
+![](https://i.ormos.uk/2f/96/2f96816327b6ad8e4732839df3b1e323fc69f3c263f372f030b9525a64c923d7.jpg)
 
 すでに本日2敗目を喫してしまっている石田とMarcoだが、Phoenix Foundation　vs. Panzer Hunterのおいしい組み合わせというだけでフューチャリングされてしまった。二人ともただのさらし者扱いに苦笑い。お互い本日初勝利に向けて和やかながら試合は始まった。
 
@@ -60,7 +60,7 @@ render_recovery: []
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a801.jpg)
+![](https://i.ormos.uk/13/cd/13cd6e298847bf23e219b934739d31b7441cbf59b600e10667b3146d67a90b63.jpg)
 
 今度は石田の先行でスタートするが、Game1と同じくMarcoがビートダウンを開始する。《ただれたゴブリン》と《ナントゥーコの鞘虫》の攻撃に対して石田は変異でブロック。ダメージをスタックに乗せたところでフェイスアップ《ダールの癒し手/[Daru Healer](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Healer)》で自身を軽減《ただれたゴブリン》を除去する。
 
@@ -72,7 +72,7 @@ Marcoはこれを《死の脈動》のサイクリングで除去するが、返
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a802.jpg)
+![](https://i.ormos.uk/1d/35/1d354e0f02b9c40791802cd2a192f3f3dc7e65e0eea0ba49e3edf98b6a7ee19c.jpg)
 
 再度Marcoの先行でゲームがスタート。またもや1ターン目に《ただれたゴブリン》が召還される。ところが今度は《ナントゥーコの鞘虫》が出てこない。対する石田は3枚目のサイクリングランドをセットするという悠長な立ち上がり。
 

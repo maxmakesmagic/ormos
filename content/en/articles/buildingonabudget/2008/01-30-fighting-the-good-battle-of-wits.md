@@ -2092,7 +2092,7 @@ He gets a second-turn suspended Wheel of Fate, and hits me with a turn-four Barb
 
 **Record: 2-0**
 
-<figure class="card-frame"><a><img alt="Pull from Eternity" src="http://www.wizards.com/global/images/magic/general/Pull_from_Eternity.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Pull from Eternity" src="https://i.ormos.uk/80/2a/802a46847bf97d1b6d6b3d87af4912edc279a7a5a171d3f17b5845a8111584b5.jpg"></a></figure>
 
 Notes: The deck doesn't have a way to deal with suspended cards. Riftsweeper and Pull from Eternity (off-color) would be ways to work around this. Also, I could add in a single Clockspinning.
 

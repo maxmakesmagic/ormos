@@ -73,7 +73,7 @@ So let's break down the card choices made by the blue-white master.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Vision)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
+[![](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Supreme+Verdict)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)
 
@@ -95,7 +95,7 @@ Cooper's deck has plenty of cards that he can return from the graveyard, such as
 
 "One of my favorite things to do is [Ghost Quarter](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) recursion. Eventually, they have no basics left, and I just run them out of mana."
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace+Beleren)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren)
+[![](https://i.ormos.uk/b4/d7/b4d7e866d452c99a769faf1688cdb4865f5c0764fb1e6c54b2f9452ddeee658d.jpg)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gideon%2C+Ally+of+Zendikar)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar)
 

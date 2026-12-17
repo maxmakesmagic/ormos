@@ -49,6 +49,6 @@ Today's [Uncharted Realms by Adam Lee](https://web.archive.org/web/2014062500000
 Enjoy!
 
   
-[![](http://magiclive.wizards.com/sites/mtg/files/images/wallpaper/ksnahyegpc_wa_20140625_1280x960.jpg)](https://web.archive.org/web/20140625000000/http://magic.wizards.com/node/46395)
+[![](https://i.ormos.uk/41/fa/41faca9446eb17edb27c16ea49dc3b4aa1509bfb7dd72446e3e61ff9524593a9.jpg)](https://web.archive.org/web/20140625000000/http://magic.wizards.com/node/46395)
 
 [See Wallpaper of the Week archive](https://web.archive.org/web/20140625000000/http://magic.wizards.com/node/46395)

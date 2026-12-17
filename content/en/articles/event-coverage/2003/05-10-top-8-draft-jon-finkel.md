@@ -44,7 +44,7 @@ archive_source:
   sha256: b14a3865cb64fb77c17268546526a8456de1b8c2b04241a19a23c0281baf8208
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a743.jpg)
+![](https://i.ormos.uk/9f/25/9f25da93c11dc778750e9161d9cd7f5aa2fb34ac9efb200ae55dd60429fc40de.jpg)
 
 Eric Froehlich has to be nervous. He is currently teaming with Jon Finkel for the Team Pro Tour that kicks off the impending season. If manages to win his third Pro Tour this afternoon he will have enough pro points to get the band back together. With 50 points could potentially drag the OMS brothers out of retirement and reform Team Antarctica.
 
@@ -58,7 +58,7 @@ John let out an audible sigh as his next pack had only an [Aggravated Assault](h
 
 The tide of the second pack rolled in with some sweet waves for Jon. He opened his second goblin—a second [Sparksmith](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)—and was passed a second pick solar Blast. His third pack offered him another [Elvish Warrior](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior), a [Primal Boost](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Boost), [Whipcorder](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipcorder), and [Gustcloak Harrier](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Harrier). Jon seemed to resolve himself to G/R and took the Boost. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a741.jpg)
+![](https://i.ormos.uk/85/b2/85b2e8cf2370a1940b2d745f0fa93716a67d2b4e7d0251594db0185f1a9b79ee.jpg)
 
 The waves kept on rolling in. Fourth pick [Thoughtbound Primoc](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbound+Primoc) was followed by a surprising [Stag Beetle](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stag+Beetle)—the pack also offered [Erratic Explosion](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion)—and a [Skirk Commando](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Commando) and [Elvish Warrior](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior) broke onto Jon's beach as well. Jon was hard pressed to take the Warrior as he wanted a [Goblin Sledder](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder). His eighth pick was a [Wirewood Elf](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf) and that was about it with only a few off-color morphs and some late counter drafts on the back seven.
 
@@ -68,7 +68,7 @@ I might be wrong but I could have sworn I saw a certain German mopping his brow 
 
 Jon had to choose between a [Krosan Vorine](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Vorine) and a [Brontotherium](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brontotherium)—and he had just passed a Vorine to take the elemental—and he chose the fattie after much debate. After getting a [Stonewood Invoker](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewood+Invoker) in the next pack Jon was passed another [Brontotherium](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brontotherium) and Jon seemed to be kicking himself over passing on the Vorine. The rest of *Legions* was a stampede of green fatties with Jon seeming to have his choice of Rogons, Needleshots and Branchsnaps every pick. Somewhere in the middle of his green picks he picked up a [Goblin Clearcutter](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Clearcutter)—only his fourth goblin that would likely make the deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a735.jpg)
+![](https://i.ormos.uk/f0/c6/f0c663dbfed58537147fe4a05ecc0ab40c11b300a2dd39171498ec8842850859.jpg)
 
 When the last [Dripping Dead](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dripping+Dead) was passed to each player Jon turned around with a big grin and made an elaborate pantomime of wiping the sweat from his forehead, "Pheeeew!"
 

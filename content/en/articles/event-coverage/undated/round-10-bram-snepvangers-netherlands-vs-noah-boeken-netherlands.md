@@ -37,7 +37,7 @@ archive_source:
   sha256: 597c3e9b099f5280def098a2a69f627e59e5e0ea3b8a167d8418b4b2f95ef90a
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/EURO01/878.jpg)*Bram Snepvangers vs. Noah Boeken*
+![](https://i.ormos.uk/16/4e/164ef260c19cc9881abda03e844e4f769199a3ea6c606dec6396aa619f8ddcd0.jpg)*Bram Snepvangers vs. Noah Boeken*
 
 ### Pre-Game
 

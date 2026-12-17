@@ -44,7 +44,7 @@ archive_source:
   sha256: d4b25db82a44f797527240f446a6396ca59636eeac6ee4f35c8185f0be4154d7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/659.jpg)*Itaru Ishida*
+![](https://i.ormos.uk/9d/cc/9dcc76230422dbd59309b1e3bbcdcae60da1e8fc9fdb1a727e863bcc68667378.jpg)*Itaru Ishida*
 
 Noah Boeken, from the Netherlands, was matched up against Itaru Ishida, one of the most accomplished Japanese Magic players. While newer fans might remember Noah Boeken's recent string of Top 8 finishes in European Grand Prix, Itaru Ishida has had a much longer career and also boasts some impressive finishes. In Pro Tour - Los Angeles 1998, Itaru Ishida came in 13th place, which was the best Japanese finish in a Pro Tour until Satoshi Nakamura bested it in Pro Tour - Los Angeles 2001. In addition to that, Itaru placed Top 32 in Pro Tour - New York 1998, as well as Top 8 in three Grand Prix. Would this seasoned Pro Tour veteran be able to fend off one of Europe's rising stars?
 
@@ -56,7 +56,7 @@ Noah Boeken won the die roll and chose to play first. He had a good assortment o
 
 Unfortunately for Itaru, Noah quickly found an Aura Blast with which to destroy the Cloak and shortly thereafter but the brakes on the Angel of Mercy with an Agonizing Demise. While this left Itaru Ishida with only one threat, a Tolarian Emissary, Itaru was had a significant life advantage over Noah, with 18 life to Boeken's 7. Would Itaru be able to race Noah's Slinking Serpent? For a moment, it seemed that a Zanan Djinn would decide the game for Itaru, but it was quickly killed with Noah's Agonizing Demise. In the end, the Tolarian Emissary failed to keep up with Noah's ragtag collection of attackers like Phyrexian Reaper, Metathran Zombie, and Slinking Serpent.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/656.jpg)*Noah Boeken vs. Itaru Ishida*
+![](https://i.ormos.uk/6c/e3/6ce3d2f9539e9dcef70b97c655ad46355443ae72f06527c5bac2eb3815e5439b.jpg)*Noah Boeken vs. Itaru Ishida*
 
 **Game 2**
 
@@ -68,7 +68,7 @@ Itaru Ishida had a Samite Elder that was active and he had the option of giving 
 
 Before the game began, Noah was very eager to see how his teammates were doing. Chris Benafel had just won his match and Ryan Fuller was on game two of his, having won the first. Noah clearly didn't want to let down his team and he became a bit nervous after he was forced to mulligan down to six cards. He kept his next hand however and cast a Bog Down on the third turn, knocking an Island and a Rampant Elephant out of Itaru Ishida's hand. Itaru had nothing to play until the fourth turn, when he attempted to cast a Razorfoot Griffin, which was countered by Noah Boeken's Exclude. Noah then came back with an Aura Griffin. Unfortunately for him, Itaru had even bigger monsters to cast and an Angel of Mercy was soon flying across at Noah.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/662.jpg)*Noah Boeken*
+![](https://i.ormos.uk/e1/fe/e1fe32a27c517055b8bee6c179788ffa8a522a5fa306741aee00e02a763494ef.jpg)*Noah Boeken*
 
 Noah had an answer for the Angel of Mercy, a Shackles, but it was stopped by a Repulse from Itaru Ishida. Pretty soon the Angel was back in play on Itaru's side, providing him with even more life gain. Noah Boeken was able to mount some defense with a Stormscape Apprentice and an Agonizing Demise for the Angel of Mercy and a Razorfoot Griffin which Ishida followed that up with. The Stormscape Apprentice was eventually bounced and countered and Itaru Ishida simply had too many threats, with a Charging Troll and a Zanam Djinn that Noah had run out of answers for. Itaru Ishida won with a final attack from the Zanam Djinn.
 

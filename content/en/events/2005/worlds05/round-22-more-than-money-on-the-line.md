@@ -82,7 +82,7 @@ This is possibly the most pressure-filled match of Antonino De Rosa's **Magic** 
 
 A win here would vault him up to Level 5 status, giving him $500 more money per Pro Tour appearance plus paid travel to sites like Honolulu, Prague, Kobe and Paris next year. It would also mean that he'd earn $250 per Grand Prix appearance, a not inconsiderable sum for an individual who tends to really enjoy Grand Prix travel. And this is all above and beyond the extra prize money he would earn simply from finishing first or second in the Team competition.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm22_antnygaard.jpg"></div><div><i>De Rosa and Nygaard knew a Sunday spot was on the line.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/54/ea/54eaa2e7fec8cff7b63ee4dca1a28f47ff9b296d7c3701c053655d8494d868b4.jpg"></div><div><i>De Rosa and Nygaard knew a Sunday spot was on the line.</i></div></td></tr></tbody></table>
 
 The pressure on teammates Jon Sonne and Neil Reeves is nearly as intense. Reeves and Sonne are both aware of how much this means to De Rosa and want to come through for their friend. Additionally, this particular version of Team U.S.A. has been called one of the strongest in years and anything less than a finals appearance would be disappointing to all of them.
 
@@ -98,7 +98,7 @@ De Rosa kept an opening hand with five lands and two early drops, though one of 
 
 Nygaard began the aerial beatdown with the Drake, but then curiously only sent in his Terraformer a turn later, leaving the Drake on D. He also Consulted with some Necrosages, but those stingy bastards still wouldn't cough up a fourth land for him. The Giant entered play for Ant and got rowdy a turn later with Viashino Slasher accompanying him, making the life totals 14 to 12 in favor of Nygaard, but De Rosa had a growing army, summoning Greater Forgeling and Boros Recruit for his army, set to engage Nygaard's fresh Dimir House Guard.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm22_sonne.jpg"></div><div><i>Sonne helped the U.S. cause by winning his match.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/8a/6a/8a6a4e32ce089cbfe752e4dfb7c170d55fb211a3c4b81ef6e75c55dc8f1aec1e.jpg"></div><div><i>Sonne helped the U.S. cause by winning his match.</i></div></td></tr></tbody></table>
 
 An attack from the House and Drake dropped De Rosa to seven and then Peel from Reality blunted De Rosa's next attack, sending the Giant and Nygaard's Terraformer back to their owner's hands and basically guaranteeing Nygaard would win the race. One more attack from Nygaard and yet another land drawn by De Rosa put the U.S. champ in a 1-0 hole. It wasn't all bad news for him though, since both Sonne and Reeves reported in that they had already won their first games.
 
@@ -114,7 +114,7 @@ At about this point Sonne won his match and a member of the crowd quietly report
 
 Peel from Reality countered a Faith's Fetters and Nygaard pounded Cerulean Sphinx onto the table on his turn, tapping out to try and finish De Rosa off.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm22_rail.jpg"></div><div><i>The crowd gathered as De Rosa's teammates put away the match.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/70/f6/70f6df5fd6214a3cb6d935456c7ddf70dc8f0effaa936df06b1fe78b17cddc38.jpg"></div><div><i>The crowd gathered as De Rosa's teammates put away the match.</i></div></td></tr></tbody></table>
 
 "Antonio, Neil won," was the report from Josh Ravitz. "Neil won? Man!" Antonino cackled gleefully. "Now I can concentrate."
 

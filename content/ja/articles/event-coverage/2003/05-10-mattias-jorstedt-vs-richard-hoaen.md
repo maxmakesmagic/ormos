@@ -44,7 +44,7 @@ archive_source:
   sha256: 5b192a2683c3406b8ca05e9d3d745604a929ccd7faad56c5bcbe640157e1af63
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a717.jpg)*Mattias Jorstedt*　今シーズン3回目のベスト8と圧倒的な実力を見せ付けている Jorstedt Mattias。対する Richard Hoaen はプロチームTOGITに所属するプレイヤーである。ちなみにTOGITはベニスで優勝した Lebedowicz Osypやルーキー暫定二位のCraig Krempelsなどがいるチームである。
+![](https://i.ormos.uk/e4/d0/e4d043f72886fffa2824e294f72cdcb73368bb3985c7c1c68c6708d09eb8da99.jpg)*Mattias Jorstedt*　今シーズン3回目のベスト8と圧倒的な実力を見せ付けている Jorstedt Mattias。対する Richard Hoaen はプロチームTOGITに所属するプレイヤーである。ちなみにTOGITはベニスで優勝した Lebedowicz Osypやルーキー暫定二位のCraig Krempelsなどがいるチームである。
 
 　3度目の正直を目指す Jorstedt Mattias か、それとも Lebedowicz Osyp に続いてチームTOGITでプロツアー連続制覇を狙う Richard Hoaenか？
 
@@ -71,7 +71,7 @@ Mattias はサイドボードから《ゴブリンの闘士/[Goblin Grappler](ht
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a720.jpg)*Richard Hoaen*　2本目の Mattias は黒赤らしく序盤からテンポよく動き出す。《卑劣なアヌーリッド/[Wretched Anurid](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid)》《刀刃スリヴァー/[Blade Sliver](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Sliver)》《不快な助祭》と展開していく。 Hoaen のほうは《刀刃スリヴァー》を変異で、《不快な助祭》は《死の脈動》で除去する。
+![](https://i.ormos.uk/f4/7d/f47d8e39a444ed1acebdebe223b46e9c65ba3646dec56c402f07b78b129f2030.jpg)*Richard Hoaen*　2本目の Mattias は黒赤らしく序盤からテンポよく動き出す。《卑劣なアヌーリッド/[Wretched Anurid](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid)》《刀刃スリヴァー/[Blade Sliver](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Sliver)》《不快な助祭》と展開していく。 Hoaen のほうは《刀刃スリヴァー》を変異で、《不快な助祭》は《死の脈動》で除去する。
 
 　しかし Mattias は《火花鍛冶/[Sparksmith](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)》《ゴブリンの闘士》と追加し、 Hoaen の《圧倒する防衛者》をこちらも持っている《死の脈動》で除去。Hoean は《疾風衣の侵略者/[Gustcloak Harrier](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Harrier)》、変異と出すが...《火花鍛冶》1枚で完封。 Mattias は2本目を取り返す。　
 
@@ -89,7 +89,7 @@ Mattias はサイドボードから《ゴブリンの闘士/[Goblin Grappler](ht
 
 **Game 4**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a716.jpg)*Pro Tour Quarterfinals* Hoean は《ただれたゴブリン》、《新たな信仰》を2枚サイクリングして《鞭草の絡め手/[Whipgrass Entangler](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipgrass+Entangler)》《臓物にかぶりつく者》と展開する。
+![](https://i.ormos.uk/d2/6a/d26acb080448724ed5eec98c97c30c37744886d1ffad3da17b8176dfb809de33.jpg)*Pro Tour Quarterfinals* Hoean は《ただれたゴブリン》、《新たな信仰》を2枚サイクリングして《鞭草の絡め手/[Whipgrass Entangler](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipgrass+Entangler)》《臓物にかぶりつく者》と展開する。
 
 Mattias はクリーチャーをわざと出さずに《鞭草の絡め手》を《プラズマの連鎖/[Chain of Plasma](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+of+Plasma)》して《死の脈動》のサイクリングで《ただれたゴブリン》を除去する。《ただれたゴブリン》の対象は1/1の《臓物にかぶりつく者》しかなく Mattias は2対0と大きなカードアドバンデージを得る。このあたりはさすがのプレイスキルであり横で見ていても感嘆することしきりである。
 

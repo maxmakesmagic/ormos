@@ -107,7 +107,7 @@ render_recovery:
   - Crippling Fatigue
   occurrences: 56
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a964.jpg)
+![](https://i.ormos.uk/e6/16/e6164aa8db6e693b110b49710ce4d77a2118e2975d08399dcab1a12f0a48c01c.jpg)
 
 <table>&#10;  <tbody><tr>&#10;    <td>Hobby One</td>&#10;    <td>Latins Strike Back</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Florent Jeudon</td>&#10;    <td>Victor Galimbertti</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Antoine Ruel</td>&#10;    <td>Jose Barbero</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Olivier Ruel</td>&#10;    <td>Carlos Romão</td>&#10;  </tr>&#10;</tbody></table>
 
@@ -121,13 +121,13 @@ Antoine's board was very impressive, with Basking Rootwalla, Sylvan Safekeeper, 
 
 Once again, Olivier mulliganed down to five, but it was a bit better since Romao mulliganed to six playing first. Olivier put Arcane Teachings on Auramancer while Nomad Decoy kept the world champion in check. Still, Mystic Zealot and Compulsion kept Romao in the game. Just as things seemed to be headed in Romao's favor, Olivier tapped six mana and summoned Kamahl, Pit Fighter\- a nightmare for a white/blue deck. The rest was practically academic, and Olivier and Romao were off to Game 3.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a966.jpg)
+![](https://i.ormos.uk/35/c3/35c35b7cafc54177dd18941caf04253f198036455b82639cba92e45e99b18848.jpg)
 
 Once again, Antoine opened strong with Safekeeper, Werebear and Aquamoeba all out by turn three. Barbaro's draw was less than stellar, starting of with a fourth turn Cabal Torturer. Churning Eddy bounced it back to save Antoine some time, and Lost in Thought nullified what would have been a devastating Torturer. Barbaro's draw was poor and he was easily overwhelmed, giving Antoine the game win and Hobby One their first match.
 
 Olivier came out strong in Game 3 with Hallowed Healer, Ember Beast, Militant Monk and Trained Proghorn. Romao only had Llanwan, Cephalid Empress, but made it into a significant monster with the help of Ghostly Wings. Olivier tried to respond with Violent Eruption, but Romao had Pay No Heed. He then put Cagemail on the Beast, and suddenly things seemed to be in the Brazilian's favor. The game advantage swung right back around, as Tattoo Ward took off the Cagemail and then destroyed Ghostly Wings, but Romao was doing everything in his power to stay in the game. He enchanted the Ember Beast with Kirtar's Desire, and put Floating Shield on Llanwan. Romao followed that with Psionic Gift, and he now had significant pressure on Olivier's one toughness creatures. Wormfang Behemoth just made the situation even better. Just when all hope seemed lost, Olivier drew Shower of Coals, pitched his hand, and devastated Romao's board to take the match for his team.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a965.jpg)
+![](https://i.ormos.uk/fa/8f/fa8fee02c61f6a508ba24c2a76ec1ab67d371dbf2eb6a60ff9d94e39b5cb0eb8.jpg)
 
 Galimbertti had a second turn Werebear in his second game, while Jeudon's Mesmeric Fiend took Chainflinger. The Fiend traded straight up with a Barbarian Lunatic, and the board developed into a standoff, with Galimbertti's Seton's Desired Blightcutter holding back Jeudon's team. However, Shadowmage Infiltrator and Frightcrawler gave him the evasion he needed, while Squirrel Nest provided yet another threat. Thermal Blast burned away Finkel, and Galimbertti's Rabid Elephant kept the squirrels at a minimum. Crippling Fatigue was flashed back to kill Werebear while Galimbertti had six cards in his graveyard. Eventually Jeudon's board proved to be too much, and he took the win to give Hobby One a sweep.
 

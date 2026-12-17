@@ -138,7 +138,7 @@ Recent events, such as becoming a target for insults from some players, and comi
 
 **Wachter:** At what point did you decide to "go pro"?
 
-![](http://www.wizards.com/sideboard/images/MI00/869.jpg)
+![](https://i.ormos.uk/be/1a/be1ac9dffb3d04e012a1ddd6f99dbb06a108dc05a8faee462d9da73a870ed98d.jpg)
 
 **Wise:** Going pro was a very natural metamorphosis. I was at University, and I was writing part time for Sideboard, and when I graduated I just kept on writing for a while. I was lazy about looking for a job and so on, and I wanted to see where **Magic** would go. I was in the first Masters, so I wanted to see how I would do there. That was at Pro Tour-New York, which Potato Nation won. At that Pro Tour, I went to Skaff Ellias and said "I'm at the point now where I'm not doing quite as well as I'd like to if I wanted to be a professional player. Maybe it's time for me to become a writer who plays instead of a player who writes, or for me to find another job." Then, Potato Nation won the Pro Tour (laughs). All of a sudden I had $20,000 in my pocket, and a year's worth of Masters qualification, so the decision to go pro at least for that next year was very easy. Now I'm off the Masters and I'm doing a little more writing. I announced in Wise Words last week that one of my New Year's resolutions was to write a book. So, I guess I'll stay put for a while, but really I'd consider myself more of a **Magic** writer than anything else.
 
@@ -148,7 +148,7 @@ Recent events, such as becoming a target for insults from some players, and comi
 
 **Wachter:** Was it scary to make the decision to turn pro? It's one thing to be a Budde or a Finkel and know you're going to have consistent money finishes, but when you're not like that and you're not so sure the next check is going to come in, it's more of a risk.
 
-![](http://www.wizards.com/sideboard/images/MI00/941.jpg)
+![](https://i.ormos.uk/12/91/12919ce60e2a4f2d74061c6556a8c6ff991c948ed7aa9dcffba9101f9e27f930.jpg)
 
 **Wise:** I think that it comes down to the kind of person you are. I don't have a lot of responsibilities with regards to family and so on. I'm not married and I don't have any kids, and I'm not worried about getting rich. So, that allows me to be a little bit freer with how I spend my life. If you're the kind of person who wants to be making $50,000 a year, getting dental and medical (coverage) and so on, and just making sure you're set up for when you're 40, then **Magic** right now is not what you want to be doing. If you're the kind of person who is willing to live life one day at a time and just have a little fun, and for whom money isn't that important as long as you survive, then it's a great way to make a living. In the calendar year from December 2000 to December 2001, I went to six continents. I played games, and I made a good living. I can't ask for much more than that. It was a good year for me, and if it was a bad year, it obviously wouldn't have been quite as much fun because I wouldn't have been winning as much. But still I have a lot of friends I get to see because of these tournaments, and I get to see a lot of the world. I think I've traveled more than 99.9% of the world's population and I'm only 28, so fear really wasn't a factor. I just do what makes me feel good, and playing **Magic** professionally does that.
 
@@ -184,7 +184,7 @@ Recent events, such as becoming a target for insults from some players, and comi
 
 **Wachter:** Some people criticize your writing. I've heard people say, "Gary Wise is arrogant, and he's obnoxious." Do you feel this is justified in any way, and would you consider changing to make these people happy?
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/PTTOK01/833.jpg"><br><i>Wise rubs Tommi Hovi's head, presumably for luck.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ef/3c/ef3c63e633dde2e031ae6543ac9c46851c4abef1a6d14ae81d954de30136b4de.jpg"><br><i>Wise rubs Tommi Hovi's head, presumably for luck.</i></td></tr></tbody></table>
 
 **Wise:** They're absolutely correct, and there's no way I would ever change. I think one thing that makes me a good writer is the fact that I'm very willing to express my opinions. My opinions. They're not the opinions of *Sideboard*, or anyone else. They are mine. That's one of the reasons *Sideboard* likes me, because of the fact that I'm outspoken, and I'm very willing to get my point across. For those people who want nice, generic articles, I don't see the point of having a human being write those articles. I think it's the writer that gives the article flavor, and it's my personality coming through. Am I obnoxious? Absolutely. I've made some people mad. I have a very strong personality, and I understand that I inspire some people to love me, and some to hate me, and that's never going to change. I think that the fact that the people who hate me still read the column is what really says a lot about what I'm doing.
 

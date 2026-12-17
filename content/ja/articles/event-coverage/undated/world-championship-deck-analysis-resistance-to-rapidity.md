@@ -1486,7 +1486,7 @@ render_recovery:
 
 **（ 3 日目 5-1 ）**
 
-![](http://www.wizards.com/sideboard/images/worlds03/886.jpg) リアニメイトに対しては《波止場の用心棒/Waterfront Bouncer》と《金粉のドレイク/Gilded Drake》、マルカデスには《破滅的な行為》されづらい《尊大なワーム/Arrogant Wurm》。
+![](https://i.ormos.uk/b5/96/b596c26fb40e409ef2f65d1401af8e3857a0b59ad853ac6dc0f670d82438a35a.jpg) リアニメイトに対しては《波止場の用心棒/Waterfront Bouncer》と《金粉のドレイク/Gilded Drake》、マルカデスには《破滅的な行為》されづらい《尊大なワーム/Arrogant Wurm》。
 
 ある程度のデッキに対抗する手段は持ち合わせているものの、コンボデッキに対抗するにはやや力不足ですし、ゴブリンの速度にもなかなか追いつけません。
 

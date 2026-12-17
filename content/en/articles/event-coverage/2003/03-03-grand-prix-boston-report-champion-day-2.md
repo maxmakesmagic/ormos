@@ -487,7 +487,7 @@ Clash of the titans, take one. I’d never played Ben in a sanctioned event prio
 
 Matches 10-2, Games 15-6
 
-![](http://www.wizards.com/sideboard/images/gpbos03/925.jpg)
+![](https://i.ormos.uk/b3/96/b396032bc170b3d3278585c7bd39fb9a8d60f0d425ecc940bb911dfb9a3cc57f.jpg)
 
 It was between the end of draft one and the beginning of draft two that my mother arrived at the site. I always find it amusing when people ask me what my parents think about me playing Magic for a living – I quite frankly can’t imagine anyone more supportive of my Pro Tour career than my mom. She watches the coverage of every event online and even knows what sort of finish I need to make Masters for most of them – definitely my #1 fan. She was supposed to come down to the Pro Tour in Boston, but wasn’t able to make it due to health problems. Apparently, she chose a better event to come watch this time anyway. In any case, hovering mother or no, it was time to buckle down and draft. 
 
@@ -537,7 +537,7 @@ I was quite frustrated going into the final round, as I felt I should’ve beate
 
 Matches 13-3, Games 20-9
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbos03/872.jpg"><br><i>It’s all about the trophy!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/33/5e/335e756a39457911747566653f1f7d164b86ad440eb6ea732c6b1287d7eb852a.jpg"><br><i>It’s all about the trophy!</i></td></tr></tbody></table>
 
 Ben, it turned out, gave Zvi the draw in the last round to allow him into the Top 8 and, frustratingly enough, the way the brackets worked out meant that Ben and I would meet once again in the Semis. We joked that one of us should just hate draft the rest of the table and let the other one win, but neither of us was willing to go quietly. It’s about the glory, not the money and I wasn’t willing to leave another Grand Prix Top 8 without finally getting my hands on a trophy.
 
@@ -669,7 +669,7 @@ After the nail-biter of my last match, the final was almost relaxing. At no poin
 
 Matches 16-3, Games 26-11
 
-![](http://www.wizards.com/sideboard/images/gpbos03/871.jpg)
+![](https://i.ormos.uk/af/24/af24e6f252082e03a6d45035f2ec813b2fbd581ccd96cace80b39deffed5685a.jpg)
 
 After the tournament finished, I went to a victory dinner with my mother and the big trophy I was carrying around was the subject of more than a few questions. People even honked at me as they were driving by in their cars and gave me the thumbs up. It was a really good feeling. It’s been almost six years since my last big tournament win, back at the third Grand Prix ever in Toronto in 1997 – so I’m now the answer to the trivia question “who has the longest stretch between Grand Prix wins?” I’m sure that little tidbit will make Mark Rosewater happy. I know winning makes me happy. I like it. I think I’ll do it more often.
 

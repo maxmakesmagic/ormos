@@ -104,7 +104,7 @@ Many Grand Prix offer additional services to participants, such as Sleep-In Spec
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/events/promo/batterskull.jpg)
+![](https://i.ormos.uk/fc/56/fc56e675557ef92063e8a461daf557e6f3a3d37fbcfde13eb0f38c6849cd8ccb.jpg)
 
 Make your way to Barcelona with your friends to one of the most anticipated events of the year! The team Grand Prix experience is unlike any other—so start planning your three-person team now and make your way to one of Spain's greatest cities for an unforgettable **Magic** tournament. 
 
@@ -114,7 +114,7 @@ As one of the major touristic hotspots in the Mediterranean, Barcelona is famous
 
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/gp_logo.jpg"></td><td></td><td> Follow live streaming video coverage of Grand Prix Barcelona at <a href="https://web.archive.org/web/20131204000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a> and <a href="http://www.twitch.tv/magic">Twitch.tv</a> with Matej Zatlkaj, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming. The live video stream will start at approximately 11 a.m. local time / 10 a.m. GMT / 5 a.m. ET. </td><td><a href="http://www.twitch.tv/magic"><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></a></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/01/39/01390cbc0a895cb35d74157deadb47fc6a020897ee828ddf9466c1b146c90722.jpg"></td><td></td><td> Follow live streaming video coverage of Grand Prix Barcelona at <a href="https://web.archive.org/web/20131204000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a> and <a href="http://www.twitch.tv/magic">Twitch.tv</a> with Matej Zatlkaj, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming. The live video stream will start at approximately 11 a.m. local time / 10 a.m. GMT / 5 a.m. ET. </td><td><a href="http://www.twitch.tv/magic"><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></a></td></tr></tbody></table>
 
   
 
@@ -200,7 +200,7 @@ amp;et=' + eventString + ',amp;pm=' + promoString + ',amp;a=searchamp;brand=magi
 
 Find a Trial Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Byes earned through Planeswalker Points are calculated using the Planeswalker Point totals from all reported events as of the Wednesday immediately before the Grand Prix. (For Grand Prix Barcelona, the cutoff date will be February 26th.) Points earned in tournaments held at the Grand Prix event site do not count toward earned byes at that Grand Prix. Byes will be given to players in the Grand Prix based on the following criteria: 
 

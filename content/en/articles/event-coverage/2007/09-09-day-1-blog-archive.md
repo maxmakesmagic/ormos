@@ -80,7 +80,7 @@ render_recovery: []
 
 *by Josh Bennett* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r1Vasovski.jpg)*Mike Vasovski*
+![](https://i.ormos.uk/c0/8a/c08a904b375f21b719a73fbab20f57872c1014d83d160b1f4f42b54406df65c8.jpg)*Mike Vasovski*
 
 Last year's National Runner-Up, Mike Vasovski, was not the picture of determination as he sat down to his first round.
 
@@ -102,7 +102,7 @@ Weiss shook his head and gestured to the fourth Martyr already in the bin. Vasov
 
 Then a minute later, "No, wait. I lied."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r1weissvasovski.jpg)
+![](https://i.ormos.uk/f9/16/f916432590b64b62704a9617b5c6a3225741c95f251d9c1f344d29ec4fc614bc.jpg)
 
 Weiss dropped the Nodes and another Martyr. This time it was Venser who sent the enchantment back home. Vasovski sent two of his four ogres. Weiss again laid down his hand for twenty-one life. He had drawn Wrath. On his turn he replayed the Nodes again and Martyr Number Three. An end-of-turn Chord of Calling for six fetched [Brine Elemental](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental) for Vasovski.
 
@@ -118,7 +118,7 @@ After matching a pair of Coldsteel Hearts with Walls of Roots, Vasovski tried to
 
 It was his second warning of the match. Lands kept coming for Vasovski, but Weiss again had the Sheets filling his hand. After both players had seven lands on the table, Weiss drew out the Snake with Adarkar Valkyrie. Vasovski untapped and played a morph.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r1Weiss.jpg)*Ray Weiss*
+![](https://i.ormos.uk/fd/f4/fdf4ec1675d91d2f0e38c2b4bcff13db6e1f5dbf547f02f6b7ce69cb7b2e3e41.jpg)*Ray Weiss*
 
 Weiss tried Nodes, forcing out a [Momentary Blink](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink). He immediately followed up with Wrath, but Vasovski flicked out the second Blink to go with his two lands.
 
@@ -139,7 +139,7 @@ Mike Vasovski defeats Ray Weiss 2-0
 *by Josh Bennett*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r2Thicke.jpg)*Michael Thicke*
+![](https://i.ormos.uk/39/24/3924f774fbb9631327c4a13299558277d04473a8cf78df76129a80c36052e8d2.jpg)*Michael Thicke*
 
 Two-time National Champion Gary Krakower has been a fixture of Canadian Pro **Magic** since the game's inception. After a first-round loss he faced off against west coast sometimes-writer, sometimes-player Michael Thicke.
 
@@ -155,7 +155,7 @@ Thicke went down to six cards and opened with a suspended Gargadon and a [Mogg W
 
 "Well, let's see what he is," said Thicke, unleashing the [Rift Bolt](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) on it. Krakower tapped two and flipped up Shapeshifter, turning into a wall. Thicke Charred it away and suspended another Bolt. Krakower made no play on his turn, and when Thicke replayed his [Tarmogoyf](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) he threw a Mouth of Ronom at it. Unfortunately, land was the fifth card type in a graveyard. Thicke didn't even have to sacrifice a land to his Gargadon to make the save.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r2Board-%20A%20Beating.jpg)
+![](https://i.ormos.uk/ea/40/ea40ea2245e8ed32e7ea0d1ed5f10efaedca9d518b65e0c2790600d444e51a3f.jpg)
 
 Krakower passed again, then summoned Teferi during combat. He let the 'Goyf through, falling to ten. He hit back for three and played a morph. Thicke sacrificed some lands to remove counters from his Gargadon, leaving it with one, and went forward to his upkeep. When he went to move it into play, Krakower reminded him of Teferi.
 
@@ -173,7 +173,7 @@ This last with Krakower's trademark wry smile.
 
 Krakower 1 - Thicke 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r2Krakower.jpg)*Gary Krakower*
+![](https://i.ormos.uk/12/4e/124e225fb1843994bd06ec67114d26ee404199022fb2a348ec3331a62221ae9b.jpg)*Gary Krakower*
 
 Thicke's start in Game 2 was less explosive. A Seal of Fire, a suspended [Rift Bolt](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt), and then an Incinerate on endstep, which was Remanded. That allowed him to make [Keldon Marauders](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keldon+Marauders). Krakower threw out a morph and used it as a speedbump. With damage on the stack he aimed [Pongify](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pongify) at his morph, forcing the Seal off the table. Thicke still hadn't found a third land.
 
@@ -190,7 +190,7 @@ Krakower 2 - 0
 *by Josh Bennett*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r3Dean.jpg)*Evan Dean*
+![](https://i.ormos.uk/d4/47/d447e64db64f8afa47b62f19165cee4589dba3b6e9cf33ea2bc37362bff58a71.jpg)*Evan Dean*
 
 Former National Team Member and internet scribe J. Evan Dean is probably best known for his works over at Starcitygames.com. Today he's chosen green-white aggro as his weapon in Standard. Across from him sat **Magic** *Online* maven and one of Quebec's best, Francis Cormier, who was with Blue-Black Control.
 
@@ -212,7 +212,7 @@ For the first few turns, Cormier had ready answers. [Remove Soul](https://web.ar
 
 Still, Dean had an active threat, and one that he could Cloak up. He beat in for six. [Damnation](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) put that nonsense on hold. Dean rebuilt with a second Paladin and dredged up the Cloak after Cormier played out a morph. He hit for five more and played out a [Soltari Priest](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Priest).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r3Cormier.jpg)*Francis Cormier*
+![](https://i.ormos.uk/f3/b0/f3b003049914a63c2f9e7f168f4cce4588deeb2537e184243a524ad151098a2f.jpg)*Francis Cormier*
 
 The morph (a Shapeshifter, naturally) traded with the Priest, and Dean's Heirarch fell to [Cancel](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel). Grim Harvest (remember that card?) recurred the Shapeshifter to chump the mighty Paladin. Cormier cycled a Remand on a Ledgewalker and found himself a [Damnation](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation), clearing the board.
 
@@ -233,7 +233,7 @@ J. Evan Dean defeats Francis Cormier 2-0
 *by Josh Bennett*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r4Vienneau.jpg)*Matt Vienneau*
+![](https://i.ormos.uk/e9/d3/e9d38d6eb5c0be101d7d25bdd0f20e4f4f18a9bc3f4b0597c37b907d0fab92bb.jpg)*Matt Vienneau*
 
 From a strong pod at the top of the standings come two sides of Canadian **Magic** history. One one hand, you have Matt Vienneau, writer, pro, and bon vivant. On the other, you have the Bad News Bears story of 2005 National Champion Jason Olynyk.
 
@@ -273,7 +273,7 @@ Vienneau tapped his deck. "Anything but a land." But land it was.
 
 An end of turn saproling doubled Olynyk's offensive potential. Vienneau showed disgust at having to squander a [Flowstone Embrace](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Embrace) on the [Vitaspore Thallid](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitaspore+Thallid), but Olynyk wasn't out tricks. [Pongify](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pongify) ugraded it to a 3/3. And though that would be enough, given Vienneau's draw, he put it directly to bed with a bought-back Srpout Swarm.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r4BigTokens.jpg)
+![](https://i.ormos.uk/f1/99/f199d5f32bb5d27a9160fe1899715e8bce42cca82b61a02203a9974328737187.jpg)
 
 Vienneau 1 - Olynyk 1
 
@@ -294,7 +294,7 @@ Matt Vienneau defeats Jason Olynyk 2-1
 *by Josh Bennett*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r5Noworaj.jpg)*Andrew Noworaj*
+![](https://i.ormos.uk/e3/b9/e3b979d9232ff64b51f41eb65cd14699fd2a4d0c6dbfacc23ae1c4db09f8a0b4.jpg)*Andrew Noworaj*
 
 The story of this battle of the Andrews is that both players are facing a downturn in their time to devote to **Magic** as their real-world responsibilities take over. Andrew Noworaj, a former National Top 8'er, is entering the final stages of his accounting degree, while Ting-A-Kee is pursuing extended education in pharmacology. Neither of these are subjects you can afford to snooze through.
 
@@ -332,7 +332,7 @@ Hopes of stabilization soon went out the window. Before he could attack, [Big Ga
 
 Ting-A-Kee made it quick, with Marshalling Cry and [Temporal Isolation](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Isolation).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r5TingAKee.jpg)*Andrew Ting-A-Kee*
+![](https://i.ormos.uk/7f/38/7f38ba3d18a76bb7fb3640e9c228282c23aa1efbf77c012d1645f1dfd00be027.jpg)*Andrew Ting-A-Kee*
 
 Noworaj 1 - Ting-A-Kee 1
 
@@ -353,7 +353,7 @@ Andrew Ting-A-Kee defeats Andrew Noworaj 2-1
 *by Josh Bennett*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r6Wise.jpg)*Gary Wise*
+![](https://i.ormos.uk/05/bb/05bb05bf4011e3860ebe9a0b92a8e902a48253b24b3914db10450bfeefdc8876.jpg)*Gary Wise*
 
 The Big Ring tells you that Gary Wise is a Pro Tour Hall of Famer. He's the first to admit, though, that his attitude to the game has changed significantly. He no longer keeps the killer instinct that made him one of the game's best. These days, **Magic** for Wise is about fun. That's why when "Big Shirtless" Boyd Hardie called him up and reminded him that Nationals was taking place in his home town, he decided to come down and enjoy a day of gaming. His busy schedule as a poker reporter keeps him from most events. You'll find his smiling face looking back at you from ESPN.com, Bluff Magazine, and his own site, WiseHandPoker.net.
 
@@ -395,7 +395,7 @@ He swept the board on his upkeep and got in for an extra two. Wise had nothing m
 
 "Drakey Drakey." - Phil Samms
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r6psamms.jpg)*Phil Samms*
+![](https://i.ormos.uk/13/5e/135e155c4d0b38c827a66f415c63e10e111edd33676d335c34d517755f378e6b.jpg)*Phil Samms*
 
 "Eggs and Bakey." - Gary Wise
 
@@ -416,7 +416,7 @@ Phil Samms defeats Gary Wise 2-1
 *by Josh Bennett*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r7TingAKee.jpg)*Andrew Ting-A-Kee*
+![](https://i.ormos.uk/78/c4/78c45bbcec75a4e23c704cf51127cdad5150ea5b148b75ae3d241c2df0af733c.jpg)*Andrew Ting-A-Kee*
 
 Edmonton's Shaun Mclaren has quietly worked his way a six-round undefeated record. Joining him there is Toronto's Andrew Ting-A-Kee, and now they will see who will emerge as Day 1's sole undefeated.
 
@@ -432,7 +432,7 @@ He fought back valiantly, unmorphing a 5/1 [Aquamorph Entity](https://web.archiv
 
 Mclaren 1 - Ting-A-Kee 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat07/D1r7Mclaren.jpg)*Shaun Mclaren*
+![](https://i.ormos.uk/de/7d/de7d1b7740ad82951a5324882857a6430103b31ceae0fc92237bd8a19bdfacf4.jpg)*Shaun Mclaren*
 
 Again, Ting-A-Kee started with a suspended Infiltrator, and then a morph. Mclaren got [Nessian Courser](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser) in the way, and forced Ting-A-Kee to spend his fourth turn making [Aquamorph Entity](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamorph+Entity) big enough to trade. [Utopia Vow](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utopia+Vow) shut down his Infiltrator.
 

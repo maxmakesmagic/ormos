@@ -451,7 +451,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/r3_komuro.jpg"><br><i>プロツアー名古屋チャンピオン小室</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/43/bd/43bda336306b54af0c738e3eddb7f236b53fdc4b7768902c52d46d5a288e3470.jpg"><br><i>プロツアー名古屋チャンピオン小室</i></td></tr></tbody></table>
 
 さて、今年の世界選手権は、日本のプレミアイベント会場としてはもはやおなじみとなったパシフィコ横浜で行なわれているのだが、過去にこの会場で「一発屋」という不名誉な通り名を得ることになってしまった男がいる。
 
@@ -516,7 +516,7 @@ GP横浜で華々しくトーナメントシーンにデビューした小室だ
 
 《ロクソドンの教主/Loxodon Hierarch》によって《燎原の火/Wildfire》の被害を最小限に食い止めた小室はトークンによるビートダウンを開始し、《梅澤の十手/Umezawa's Jitte》の上のカウンターが自分の致死量になったことに気がついたAtenは、手札に対抗策がないのを確認すると投了を宣言した。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/r3_aten.jpg"><br><i>Timothy Aten</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a4/d5/a4d560cbe8aeb9e00456b6c2a626e18b35ff37d2ec6f203849c6c9ca7c63c196.jpg"><br><i>Timothy Aten</i></td></tr></tbody></table>
 
 **Aten 1-1 小室**
 

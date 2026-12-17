@@ -419,7 +419,7 @@ render_recovery:
 
 そのせいか赤マナが止まってしまい手札 5 枚が真っ赤と言う最悪の状態になってしまう。対して康は《渦巻く知識/Brainstorm》からのフェッチランド起動を 2 回繰り返し手札を整えて行く。
 
-![](http://www.wizards.com/sideboard/images/gphir03/a922.jpg)
+![](https://i.ormos.uk/8b/f3/8bf38011fe4855c3605c403e4547a2fabb79c2a1586df0dfd6593de388b983bd.jpg)
 
 一応《呪われた巻物/Cursed Scroll》はあるが...手札は 3 枚で、このターンに赤マナを引かないと《魔の魅惑/Aluren》が決まってしまう状態まで行くと、ようやく《山》を引いて《炎の印章/Seal of Fire》を置くことによってコンボの成立をぎりぎりで防いだ。
 
@@ -463,7 +463,7 @@ render_recovery:
 
 《ジャッカルの仔》と《渋面の溶岩使い/Grim Lavamancer》が並ぶ《ジャッカルの仔》がアタックした後に《破滅的な行為》起動から《吸血の教示者/Vampiric Tutor》と良い感じにデッキが回ってきた。
 
-![](http://www.wizards.com/sideboard/images/gphir03/a923.jpg)
+![](https://i.ormos.uk/c1/ac/c1ac117b17261ecf404e2e4f91eee57f316bf92143e7e4f457285b3e23c16f09.jpg)
 
 だが藤田も負けていない《魔の魅惑》が出ると即座に《帰化/Naturalize》でたたき壊した後に《モグの狂信者》を展開して、場には《樹上の村》が 2 枚ともう少しで康に止めを刺す体勢となる。 ( 康のライフ残り 12 )
 

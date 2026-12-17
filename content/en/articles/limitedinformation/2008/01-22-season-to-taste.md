@@ -544,7 +544,7 @@ The deck wants creatures, and it wants them trading with other creatures. Ideall
 
 ![Shriekmaw, Changeling Hero, Changeling Hero, Warren Pilferers](https://i.ormos.uk/1d/5e/1d5efb8edf1dd761b0ece1b9e0e5777efffbf5fc78cc484b5f08aca56db0be98.jpg)
 
-![3 x Woodland Guidance Footbottom Feast, Avian Changeling, Makeshift Mannequin, Changeling Hero, Boggart Harbinger, Kinsbaile Balloonist, 2 x Zephyr Net]](http://www.wizards.com/magic/images/mtgcom/fcpics/limited/nw47_Pack3.jpg)
+![3 x Woodland Guidance Footbottom Feast, Avian Changeling, Makeshift Mannequin, Changeling Hero, Boggart Harbinger, Kinsbaile Balloonist, 2 x Zephyr Net\]](https://i.ormos.uk/74/18/7418e2eefb7a662a49b17ebad4a809f4b440594dc9982d8c6f2e77bff61ac52f.jpg)
 
 A little more complex. While this scenario looks similar to the previous one, there are some key differences. Note the anti-synergy between Changeling Hero and Warren Pilferers. One wants as many creatures in play as possible, the other wants them super dead. Of course Shriekmaw is in the middle; Shrieky loves to be championed about as much as it loves to be returned from the grave.
 

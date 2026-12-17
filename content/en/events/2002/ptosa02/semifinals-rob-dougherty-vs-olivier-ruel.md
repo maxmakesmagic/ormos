@@ -151,7 +151,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a678.jpg)
+![](https://i.ormos.uk/dc/11/dc11696576d2cc62fb631f6524a209be7dda28633480ed14ddf4d7e4186e35e9.jpg)
 
 Ostensibly, this is Olivier Ruel's Pro Tour. The "curse" that comes with finishing last at the Magic Invitational ensures that that player will win a Pro Tour in the coming year. Ruel welcomed that ignominy, and now it seems to be paying dividends.
 
@@ -161,7 +161,7 @@ Both are running mono-black control decks, but have slightly different maindecks
 
 Ruel won the coveted right to play first. His opening hand featured Mind Sludge and most of the mana to cast it, so he was all smiles. However, Dougherty put a stop to that with a turn-three Rancid Earth, setting Ruel's clock back.
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a679.jpg)
+![](https://i.ormos.uk/d8/f3/d8f3f2057e702591e6296d9a3f3f76a0ebb521003b43c06700d1a9a392f60fe4.jpg)
 
 Ruel spent his fifth turn playing Diabolic Tutor. He chose to fetch Morbid Hunger. Dougherty struck with Rancid Earth again, putting Ruel to just two swamps. Ruel pulled a third like the pro he is. He chose to wait on his Sludge, though, as it would only catch three of Dougherty's six cards.
 
@@ -175,7 +175,7 @@ The Sludge cleaned Dougherty out, though he did put on a sly smile, trying to tr
 
 Ruel 1 - Dougherty 0
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a680.jpg)
+![](https://i.ormos.uk/9c/cc/9ccc0fae1bf613284a1ee023ecb4b31e30dea8f8386fe3e587f0c686a0858e83.jpg)
 
 Ruel's opening hand for Game 2 was reasonable, holding Mind Sludge and Mesmeric Fiend. The fiend stole Dougherty's Rancid Earth, and saw that he held only a third land to go with his double-Sludge, Braids and Haunting Echoes.
 

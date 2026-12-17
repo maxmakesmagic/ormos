@@ -89,19 +89,19 @@ One of the ways to evaluate the setting of a *Magic* set is to determine just ho
 
 When I bust out the Weirdometer, and wave it over the 10th edition cardset, it registers a mere 2.0 out of 10. There are a few oddities lurking in there, but nothing that's particularly jarring. If you're a passingly well-versed fantasy fan, you're almost certainly feeling at home among the creatures and concepts that flesh out 10th edition. You speak the language pretty fluently.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/weirdometer_ballista_squad.jpg)
+![](https://i.ormos.uk/cc/01/cc0140d11d8f95eeda33095345beaa1e3eae8595aca97b9d0b959bbd352343c0.jpg)
 
 Let's move on to *Lorwyn* and *Morningtide*. Here, the Weirdometer picks up a bit—looks like a 4.3. We've shifted our mythos; the plane of *Lorwyn* draws heavily from concepts of Celtic myth, which on average, you're a little less likely to be fluent in. Faeries and boggarts, wild elementals, and borderline-telepathic kithkin, not to mention [Amoeboid Changeling](https://web.archive.org/web/20080728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling). Still, you've got elves, giants, and treefolk to provide the foundation of a myth that you're familiar with. With these classic elements to work from, and maybe a high-school production of *A Midsummer Night's Dream* (even if you don't admit it to your current crop of friends), you may not be fluent in the language of *Lorwyn* right off the bat, but with a phrasebook and some practice, you'll get through just fine.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/weirdometer_amoeboid_changeling.jpg)
+![](https://i.ormos.uk/6c/14/6c14d8320cd2f2b38c27ed86e1a137c3c4b33540aec392b78db48e9fb984ff26.jpg)
 
 With me so far? Then let's hop through the Aurora and take a gander at the world of Shadowmoor. Weirdometer reads a steady 6.5 as an already eclectic place just went Tim Burton on us. Now, if you've been with us from the start of *Lorwyn*, this is sort of like going from Spain to Italy in terms of myth. If you spoke passable Spanish to begin with, you'll be able to muddle through enough Italian to get by. The clear themes of reversal and change make the transition between [Fallowsage](https://web.archive.org/web/20080728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallowsage) and [Hollowsage](https://web.archive.org/web/20080728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollowsage) pretty accessible, but that assumes you've been on the ride from the beginning, or at least since October of last year.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/weirdometer_reaper_king.jpg)
+![](https://i.ormos.uk/7e/fc/7efc674cf577c6dcc43ae3171a1a4a2db0b1ece01d3e77ae22300e668a2a9bf5.jpg)
 
 Enough preamble, we've got some *Eventide* to explore! Let's start like we did with *Tenth*, and scan the cards for things we recognize from our own mundane little blue planet. Let's see... [Lingering Tormentor](https://web.archive.org/web/20080728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Tormentor). [Nucklavee](https://web.archive.org/web/20080728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nucklavee). [Sturdy Hatchling](https://web.archive.org/web/20080728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sturdy+Hatchling). Aha! [Loyal Gyrfalcon](https://web.archive.org/web/20080728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Gyrfalcon)! Yes, it appears that in all of the creatures of *Eventide*, the only one we have direct reference for on this little blue rock is this lonely white bird. (We'll forgive it for being giant and carnivorous—we're just glad it looks like a bird!) Weirdometer? Pegged.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/weirdometer_sturdy_hatchling.jpg)
+![](https://i.ormos.uk/6e/d8/6ed8f0c2ef4f3e25a3e8a59a408abc1f5a221f6616da109ff36d30a079916f48.jpg)
 
 So let's get out there and poke around the best source we've got for more information: the flavor text! I'll attempt to put together a rough phrasebook of mythology for those of you new to the wilds of *Eventide* by looking at ten of my favorite flavor pieces in the set. (Pay special attention to the bits about bogs. Seriously.) Much of this new world will be described in quiet ways, in enigmatic ways that you'll need to ponder and tease out. And then there's [Shorecrasher Mimic](https://web.archive.org/web/20080728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shorecrasher+Mimic):
 

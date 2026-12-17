@@ -50,7 +50,7 @@ Rob brought Angry Hermit to the table, a deck that was weakened by the loss of [
 
 ### Game 1
 
-![Jin Okamoto vs Rob Dougherty](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/979.jpg)
+![Jin Okamoto vs Rob Dougherty](https://i.ormos.uk/54/2a/542a6a5c4ae8166ee0f10722069843f51ce051472ff6b946a3f26d4c422b9dc0.jpg)
 
 The players shuffled up in silence. In between them, flanking the red zone, sit two small pumpkins in honor of Halloween. They rolled for first, with Jin taking it with a 17 and duly choosing to play. Good lucks were exchanged, and the players dealt out their hands.
 
@@ -70,7 +70,7 @@ While sideboarding, Jin pulled out an assortment of Goblins ([Gempalm Incinerato
 
 ### Game 2
 
-![Rob Dougherty ships it back](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/980.jpg)
+![Rob Dougherty ships it back](https://i.ormos.uk/9a/88/9a88d549c55318e95ffe927caa848e5d373cf274ec46d9366bedb7a05d54d50f.jpg)
 
 Rob checked out his hand, sighed, and then announced that he'd keep it. Jin, staring at a hand of lands, [Chrome Mox](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), [Oblivion Stone](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Stone) and [Goblin Piledriver](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver), opted to ship his hand back for a new six.
 
@@ -92,7 +92,7 @@ Dougherty 1 - Okamoto 1
 
 ### Game 3
 
-![The indomitable Jin Okamoto](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/981.jpg)
+![The indomitable Jin Okamoto](https://i.ormos.uk/af/e6/afe6e29b8b9411b2602c1d922e582e5011359066d92c820b09c9abe73c754808.jpg)
 
 Again the players shuffled their decks in silence. Jin drew up and kept a hand of two [Goblin Matron](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Matron)s, [Chrome Mox](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), [Goblin Charbelcher](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher), and land. Rob was forced to mulligan but kept his next hand of [Vampiric Tutor](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor), [Reanimate](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate), [Chrome Mox](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), [Exhume](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume), and two lands.
 

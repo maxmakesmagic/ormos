@@ -174,7 +174,7 @@ render_recovery:
   - Wirewood Herald
   occurrences: 193
 ---
-![](http://www.wizards.com/sideboard/images/gpphi02/a954.jpg)
+![](https://i.ormos.uk/87/cf/87cf27b6fa112a4413fb3e54186e9caa69f7b1a754b74169b9f1b7b2abb094d8.jpg)
 
 Both players are 4-0 at this point, looking for the win that will put them in great position to make day 2. Bob Maher has been playing seemingly since the dawn of time and has an impressive list of accomplishments. In addition to recently wining Grand Prix Copenhagen in this format, he has also won PT Chicago 99, placed 2nd in Worlds 2000, and was player of the year in the 1999-2000 season. He also has several other PT day 3s and GP Top 8s and wins. Andrew Cuneo has been playing for just as long. Famous for his inclusion in Car Acrobatic Team and their 2 day 3 appearances, Andrew has also had great success constructing decks, including the archetypical mono-blue deck Cuneo Blue. 
 
@@ -200,7 +200,7 @@ Maher - 1, Andrew - 1
 
 With 17 minutes left in the round, both players are looking to play quickly to get the win. A draw is worth pretty much the same this as a loss as far as making day 2 is concerned, so both are playing quickly. Bob chose to draw this game, hoping to make Andrew's 3 color deck pay. Neither player mulliganed, though, and Andrew led with a turn 3 Morphed creature. This was promptly smoked by a Chain of Plasma, which Andrew sent back to Bob's head.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a955.jpg)
+![](https://i.ormos.uk/11/2b/112ba092fc19ca2881ec0b7943c22677173161b94fa7bbe1b248cdb8636bbad2.jpg)
 
 Bob untapped and cast a turn 3 Skirk Commando, which Andrew countered with a Mistform Dreamer. Bob had Choking Tethers, though, and cycled it to tap the flier and kill it by attacking with Skirk Commander. The Skirk eventually trades with a Morphed creature and Bob follows with Charging Slateback. The 4/3 creature comes through once and Andrew summons his Callous Oppressor. Bob, for some reason, names Cephalid.
 

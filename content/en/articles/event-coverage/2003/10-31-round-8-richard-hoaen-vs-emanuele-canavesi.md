@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Richard Hoaen was complaining before this round that despite his perfect record he had yet to receive a feature match. He inquired as to the reason suggesting that it had something to do with his personal appearance, "It's because I'm ugly isn't it?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/a922.jpg)
+![](https://i.ormos.uk/2a/5f/2a5f3f224b97393da007648168579d3e4b38cf42d8a8bd714815e71a12167654.jpg)
 
 As the only remaining undefeated players in the tournament Richard would need to frighten small children to not get a feature this round against relatively unknown Emanuele Canavesi from Italy.
 
@@ -66,7 +66,7 @@ Rich led off the action with a turn two [Goblin Piledriver](https://web.archive.
 
 Rich played a Prospector on the next turn and when that resolved he tried a [Goblin Recruiter](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Recruiter). [Brainstorm](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) yielded a [Mana Leak](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) but Hoean was able to pay for it by sacrificing a pair of Goblins. When the Recruiter resolved, Rich took about thirty cards and showed them to his opponent.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/a920.jpg)
+![](https://i.ormos.uk/21/be/21bee0bf61554d3b81065dbe3e64a75059b40643a43d649a7960b82817cde756.jpg)
 
 Rich went for another Ringleader on the next turn and the Italian had to [Intuition](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition) for [Force Spike](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) to counter it. The next Ringleader—certain death for the Italian if it resolved—prompted a [Fact or Fiction](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction). Emanuele took the pile with [Counter](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counter), AK and FoF over a Tog and an [Island](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). One sacrificed Delta later and the Ringleader was countered.
 
@@ -82,7 +82,7 @@ Richard sided in two [Damping Matrix](https://web.archive.org/web/20031031000000
 
 Rich played a [Defense Grid](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+Grid) but it was countered as well. He played a Piledriver and Emanuele let it resolve so he could [Intuition](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition) for three [Accumulated Knowledge](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge) and draw three cards. When Rich attempted another [Defense Grid](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+Grid) on the next turn it resolved but not before the Piledriver was [Smother](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)ed. Emanuele fell to nine on his opponent's attack.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/a921.jpg)
+![](https://i.ormos.uk/0c/bf/0cbf0213717f3725a2b3f9bd358adb928db7efa6592648d711503bbee3012b27.jpg)
 
 Emanuele was able to keep the goblin hordes at bay with a [Psychatog](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) and Rich built up for an alpha strike with [Skirk Prospector](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Prospector)s. Emanuele had other plans and [Intuition](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)ed for three [Engineered Plague](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Plague)s and cast it naming goblins. The [Mogg Fanatic](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) took a last shot on the way out and the Italian dropped to eight.
 

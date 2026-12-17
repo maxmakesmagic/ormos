@@ -401,7 +401,7 @@ Encore une fois, les lecteurs ont eu l’opportunité de choisir les croquis qu�
 
 Et grâce au vote de la semaine dernière pour Incinerate (Incinération), c’est le croquis A de Zoltan et Gabor qui a gagné avec une marge confortable.
 
-<table><tbody><tr><td><a href="http://www.wizards.com/magic/images/mtgcom/fcpics/features/10e_week10_incinerate_A.jpg"><img src="https://i.ormos.uk/44/33/4433f1c3752d496d77950fa1fa07678182ec1deac4b74088d4b1a5c5917cc35b.jpg"></a><br><b>IN</b>: Croquis A (Zoltan Boros &amp; Gabor Szikszai)</td>&#10;<td><a href="http://www.wizards.com/magic/images/mtgcom/fcpics/features/10e_week10_incinerate_B.jpg"><img src="https://i.ormos.uk/cb/fe/cbfeb01a1709555e339156b9add3aed2e418517f3711064eb3dacf703345efe6.jpg"></a><br><b>OUT</b>: Croquis B (Dave Dorman)</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="https://i.ormos.uk/86/2a/862ab5901c4fdecbe892ec4f9aa285fb01f54cf3f33f4e8ad313dfe1023198c0.jpg"><img src="https://i.ormos.uk/44/33/4433f1c3752d496d77950fa1fa07678182ec1deac4b74088d4b1a5c5917cc35b.jpg"></a><br><b>IN</b>: Croquis A (Zoltan Boros &amp; Gabor Szikszai)</td>&#10;<td><a href="https://i.ormos.uk/98/d5/98d52b4f5e8961540c477d542759ee563592d9145dd9b1f717f1871c9986196c.jpg"><img src="https://i.ormos.uk/cb/fe/cbfeb01a1709555e339156b9add3aed2e418517f3711064eb3dacf703345efe6.jpg"></a><br><b>OUT</b>: Croquis B (Dave Dorman)</td>&#10;</tr>&#10;</tbody></table>
 
 <table><tbody><tr><td>Sketch A (Zoltan Boros &amp; Gabor Szikszai)</td>&#10;<td>9868</td>&#10;<td>80.3%</td>&#10;</tr>&#10;<tr><td>Sketch B (Dave Dorman)</td>&#10;<td>2417</td>&#10;<td>19.7%</td>&#10;</tr>&#10;<tr><td><b>Totals</b></td>&#10;<td><b>12285</b></td>&#10;<td><b>100%</b></td>&#10;</tr>&#10;</tbody></table>
 

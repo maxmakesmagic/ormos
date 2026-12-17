@@ -222,7 +222,7 @@ As a bonus, Goblins is the best home for a few Rares and Mythics, as it makes ex
 
 And, of course, you'll take all of the [Murderous Redcap](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) s you can get. But, then again, so will most people.
 
-![Spellstutter Sprite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellstutter+Sprite)
+![Spellstutter Sprite](https://i.ormos.uk/a9/b5/a9b5b4a4d0fe3c629c3b044cb8278bf487a1301f86b9813b4f439b6a2a7cd079.jpg)
 
 ### Faeries
 
@@ -268,7 +268,7 @@ That said, Trapper, Seekers, [Blightspeaker](https://web.archive.org/web/2013062
 
 [Blinding Beam](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam) , while excellent in any White deck (seriously, have you read this card? And it's common?!), is at its best here, where your plink-plink-plink can finally turn the tables quickly and turn your opponent quite dead.
 
-![Kodama's Reach](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
+![Kodama's Reach](https://i.ormos.uk/ab/b8/abb81cd9cde15d28ba6359e85a971d68e1c805193fc0e435ed81ac7b795e50ae.jpg)
 
 ### Five Color
 
@@ -331,7 +331,7 @@ Thallids is probably the most underrated archetype in the format, but also the m
 
 The deck isn't terribly tricky, though [Pallid Mycoderm](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pallid+Mycoderm) does a very good Maw of Obzedat impression, making it one of your most important pickups. You play creatures, make Thallids, and bash.
 
-![Glacial Ray](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Ray)
+![Glacial Ray](https://i.ormos.uk/42/e0/42e008163446a9b3377ae8d6d30d328248f6e85f90a93ee57a9c37da6531ec21.jpg)
 
 ### Splice/Dampen Thought
 
@@ -406,7 +406,7 @@ Given that, given our close relationship with Mr. Hagon, and given the fact that
 
 (We'll also [visit with Sam Black](#3), who is the opposite side of that coin... he has drafted the format, but not played in sealed.)
 
-![Meloku the Clouded Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
+![Meloku the Clouded Mirror](https://i.ormos.uk/54/ee/54ee744c22e724fe42bf275099eb6ec62f2cc4259a4ae0c8e6205f31b81f4bbf.jpg)
 
 ### "Fair decks don't win."
 
@@ -444,7 +444,7 @@ Hagon also said that their testing revealed Black Blue decks to be a bit of a tr
 
 It was a problem, he said, that made Blue as a whole a bit weaker. The card draw — [Mulldrifter](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) , [Careful Consideration](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration) , and the like — was all very good, as were the bombs like [Meloku the Clouded Mirror](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror) . But, after that, the cards relied too much on synergy to be effective, synergy that was hard to come by in their test sealed pools.
 
-![Runed Stalactite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Runed+Stalactite)
+![Runed Stalactite](https://i.ormos.uk/cb/62/cb62c60af6944da55922a8cda56f5030f2f0b535b4c94bc756800e81bb199d5d.jpg)
 
 ### What to play
 
@@ -468,7 +468,7 @@ However, when combined with [Grapeshot](https://web.archive.org/web/201306220000
 
 The key "slow" deck of the format is going to be "Five" Color Green, though Hagon said testing revealed that it should likely more properly be four color. Splashing the fifth usually messes up the mana too much.
 
-![Terramorphic Expanse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
+![Terramorphic Expanse](https://i.ormos.uk/0b/57/0b57301b6f917ace9b39c054a7e00b182e1157ae93b3130281f0e3e5d15c6b53.jpg)
 
 ### How to build
 

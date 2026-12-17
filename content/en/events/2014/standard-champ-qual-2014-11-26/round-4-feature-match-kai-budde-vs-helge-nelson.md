@@ -80,7 +80,7 @@ Nelson, still with no third land, cast [Shrine of Burning Rage](https://web.arch
 
 Kai Budde 1 – 0 Helge Nelson
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/fm4_budde.jpg"></div>&#10;&#10;			<div><i>Kai Budde</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/97/17/9717abc552949e0ae2a56e5b5f08a20c1bb3be756196e30d1f116b882baeb700.jpg"></div>&#10;&#10;			<div><i>Kai Budde</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Two
 
@@ -96,7 +96,7 @@ But [Shrine of Burning Rage](https://web.archive.org/web/20110812000000/https://
 
 Kai Budde 1 – 1 Helge Nelson
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/fm4_nelson.jpg"></div>&#10;&#10;			<div><i>Helge Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/0e/86/0e86a42146b16c99e79cd159e27d9dbc814248383171985056097fec17f9871f.jpg"></div>&#10;&#10;			<div><i>Helge Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Three
 

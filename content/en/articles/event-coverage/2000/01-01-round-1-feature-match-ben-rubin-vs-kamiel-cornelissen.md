@@ -44,7 +44,7 @@ archive_source:
   sha256: 3fb0719fabaf39f2b605029779df98bf90c45735a860d09baff28458b15adf07
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/961.jpg)*Kamiel Cornelissen*
+![](https://i.ormos.uk/9f/46/9f46f436da1dc8f054f71d7e9dbd2565e515244583aa8178f33ea68a60182524.jpg)*Kamiel Cornelissen*
 
 Ben Rubin and William 'Baby Huey' Jensen make a good team. They have won one Masters Series each so far, and no-one else has yet won one. Once again they were working together building decks for this one, and it was William who deferred this time, playing the deck "because Ben told me to." Ben claims that their deck, a Domain deck similar to the one they played in Tokyo, but with the important addition of Obliterate.
 
@@ -84,7 +84,7 @@ Both players were being cagey, Kamiel didn't want to tap out in fear of potentia
 
 This showed that Ben was holding both Global Ruin and Questing Phelddagrif, along with Kavu Chameleon and a pair of Spite/Malice. Kamiel thought for a while but it appeared that he had to take Phelddagrif since the Ruin would literally ruin him - he had three Salt Marshes and two Swamps in play. Alternatively, he could take the Phelddagrif and pray that Ben didn't draw a land - this was only possible if Kamiel held a Disrupt in his hand to counter the Global Ruin.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/962.jpg)*Ben Rubin*
+![](https://i.ormos.uk/57/8b/578b1d0c2b3ca8b1097c4023de44dd6f817e74be65160c2d8b3fafa5ed7b3752.jpg)*Ben Rubin*
 
 Global Ruin would reduce Ben to Island, Forest, Plains and he didn't have any land in hand, so perhaps this explained why Kamiel took the Phelddagrif. Cornelissen wisely didn't play the Salt Marsh in his hand, and Ben did not draw a land. He was faced with a dilemma - why would Kamiel have left him with Global Ruin in his hand if he did not have the Disrupt?
 

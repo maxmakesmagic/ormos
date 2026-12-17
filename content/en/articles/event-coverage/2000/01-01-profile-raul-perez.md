@@ -44,7 +44,7 @@ archive_source:
   sha256: 7300f8a4d002dbf4057637d27fa8e5a2596b3889abe91ff1dd4760ffc9ccff38
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/882.jpg)**Name:** Raul Pérez Velazquez  
+![](https://i.ormos.uk/87/15/871575508eac8ed53b5c84e867e67ea4989d179044f6fb7551d781ceb06e0c6d.jpg)**Name:** Raul Pérez Velazquez  
 **Age:** 18  
 **Location:** Spain  
 **Occupation:** Student  

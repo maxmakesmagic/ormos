@@ -903,7 +903,7 @@ render_recovery:
 ---
 　開始前から優勝候補と名高かったこの 2 チームが本当に決勝戦で戦う事になった。**P.S.2** 対 **www.fireballpros.com** だ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/fin5.jpg">&#10;      <i> PS2の森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b4/c6/b4c674ad58cc45ddc0a861f46948b52b823b73fe9a49da9abfe3b96eeaf893c2.jpg">&#10;      <i> PS2の森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　現時点で予選ラウンドを含めて、森と石田は予選ラウンドを全勝で通すと言う勝負強さを見せ付けている。
 
@@ -972,7 +972,7 @@ Game 1
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/fin6.jpg">&#10;      <i> Shop-fireballpros.comの岡本 尋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/f4/e6/f4e6436f62d148260ad793eeae0db69e0442fb5ed500a84598e5695bdd7e7eb1.jpg">&#10;      <i> Shop-fireballpros.comの岡本 尋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　先手は森田に戻り、初動は《野太刀/No-Dachi》設置。そのまま 3 ターン目に《罰する者、ゾーズー》をキャストした。
 

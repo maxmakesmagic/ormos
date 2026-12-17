@@ -84,7 +84,7 @@ render_recovery:
 ---
 When Zvi’s draft concluded, Seth Burn and I were left shaking our heads, thinking that the draft went horribly awry for the Pro Tour Champion. Zvi—as he usually does—had another opinion. “I got what I came for!”
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a902.jpg)
+![](https://i.ormos.uk/91/c3/91c39851d0cc5efd79f0c112ae6d6d6d22c0d3218e6c15165ed601ce408e8eef.jpg)
 
 Zvi’s first pick of the draft came down to a decision between two cards; Blistering Firecat or Infest. After making sure there were no other reasonable considerations, Zvi took the Firecat. Unfortunately for Zvi, Matthew Cory had just taken Shock and passed Zvi a Lavamancer's Skills. I say unfortunate because Zvi took this a signal that Matthew would not go U/R after passing the staple card of that archetype. 
 

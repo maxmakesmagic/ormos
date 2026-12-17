@@ -44,7 +44,7 @@ archive_source:
   sha256: 2d460563cce3220064137c01028a981729a141f907ce1a6f2504bc7304285b02
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/996.jpg)*Greg Romans*
+![](https://i.ormos.uk/db/dc/dbdc7d269bf87d682ed4b4b1fe150091813c2e24e50bb97177f6c17259c9302b.jpg)*Greg Romans*
 
 Greg Romans, a 27 year old Trainee Solicitor (or more professional title, Articled Clerk), hailing from Queensland (Australia's north-eastern state) was invited to this year's Australian Nationals based on his ranking. Greg comes from the city of Brisbane and has been playing Magic since January 1995, being initiated when Fallen Empires was the most recent set. His career achievements include a top 8 at the 1997 Australian nationals, a recent PTQ Barcelona win and also the very special title of "Player of the Con" from the Cancon convention held this year, which earned him a Playstation 2.
 

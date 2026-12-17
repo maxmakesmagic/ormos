@@ -149,7 +149,7 @@ render_recovery:
   - Ignite Memories
   occurrences: 2
 ---
-![](http://www.wizards.com/sideboard/images/worlds07/071209_3023.jpg) 
+![](https://i.ormos.uk/8c/54/8c5442533c7cb0867474b371d638c7dacf8014b6d91f6a6306129f9c8b63a388.jpg) 
 
 *Chapin：赤単ドラゴンストーム*  
  *Nassif：赤単ドラゴンストーム* 
@@ -236,7 +236,7 @@ Chapinは2枚の《背骨岩の小山》を連続して手に入れ、セット�
 
 《裂け目の稲妻》で本体にダメージを与えた後に、《炎の儀式》でマナを加速しつつストームを稼いで《紅蓮術士の刈り痕》をキャスト。そして、《ショック》《ぶどう弾》と続けると、Nassifのライフはゼロを下回った。
 
-![](http://www.wizards.com/sideboard/images/worlds07/071209_3267.jpg) 
+![](https://i.ormos.uk/3e/ca/3eca15e3ad8e5f79ac24d3ba4757789d1a390a8430c8656d5d9e36d9396ac892.jpg) 
 
 *Chapin 2-1 Nassif* 
 

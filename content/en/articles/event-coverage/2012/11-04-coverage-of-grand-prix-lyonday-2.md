@@ -151,7 +151,7 @@ Second Breakfast was responsible for a lot of overtime yesterday. In tournaments
 
 "A large part of the delays have been caused by Eggs," Head Judge Gijsbert Hoogendijk mentioned. "And some of the worst delays were caused by Eggs mirror matches, with one player trying to go off in response to the other."
 
-![Second Sunrise](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Second+Sunrise)
+![Second Sunrise](https://i.ormos.uk/b5/bf/b5bfb1ea3a3e8fa5fb9a069bce4cee2912f92720590e382784a45bc8af39bd13.jpg)
 
 Gijsbert was referring to how an Egg player could piggyback off the [Second Sunrise](https://web.archive.org/web/20121104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) of his opponent. While [Faith's Reward](https://web.archive.org/web/20121104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Reward) only refers to "your graveyard", [Second Sunrise](https://web.archive.org/web/20121104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) affects both players equally. So if you have a bunch of Eggs in play and your opponent recklessly casts [Second Sunrise](https://web.archive.org/web/20121104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) , you can sacrifice all of your artifacts and hope to draw more [Faith's Reward](https://web.archive.org/web/20121104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Reward) than your opponent.
 

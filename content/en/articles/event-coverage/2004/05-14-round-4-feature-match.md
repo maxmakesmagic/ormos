@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## William Jensen vs. Eugene Harvey
 
-![William Jensen](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm7_1.jpg)
+![William Jensen](https://i.ormos.uk/18/ae/18ae2096ff095e479b856335784c8f2a82fb290eb3594f339caf43818890bf9d.jpg)
 
 These two were quick with the banter, starting their match-up with smiles and conversation.
 
@@ -99,7 +99,7 @@ Jensen 1 - Harvey 1
 
 ### Game 3
 
-![Eugene Harvey](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm7_2.jpg)
+![Eugene Harvey](https://i.ormos.uk/1c/60/1c60a6ec29b8bde8d2e4542d86d87c9831a3360ee10facf6373e83f59400b42e.jpg)
 
 Jensen's start in the third game was lightning-fast. Harvey had a Bola but no men to go with it for his first three turns. Jensen dropped [Arcbound Slith](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Slith), then [Oxidda Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Golem). [Creeping Mold](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Mold) took out the Golem, but Jensen had [Fireshrieker](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireshrieker) to leave Harvey at four before he could blink.
 

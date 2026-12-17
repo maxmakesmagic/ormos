@@ -276,7 +276,7 @@ There are nearly 1500 locations in North America that are part of the Wizards Pl
 
 **Amanda:** We ran two and they were really good. Everyone was really enthusiastic about the new set. We were able to have two really good flights of Sealed Deck and, I think, five or six booster drafts. People would have given their left arm for a [Meddling Mage](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage).
 
-![Meddling Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
+![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)
 
   
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 2793ae270802d717a51ea5ceff3823cc635261455599bd9baa579e6ed2079d76
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a902.jpg)
+![](https://i.ormos.uk/ca/47/ca476af6c4dca05e576f635c524cf95c1ccb0a8d4583b2e885fdf2160671c476.jpg)
 
 This match saw former National Team Member "Superman" Sam Lau square off against young up-and-comer Ray Weiss from Manitoba. Lau's experience was evident. His face was pure serenity. Weiss, on the other hand, was jittery and boasted a huge grin. He was enjoying his success almost as much as the matchup. The Squirrel-[Opposition](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) deck in his hands was the same design as Eugene Harvey's deck that taught [Psychatog](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) so much respect at US Nationals. 
 
@@ -58,7 +58,7 @@ Weiss locked up two islands and a [Salt Marsh](https://web.archive.org/web/20020
 
 "Here, let me help you out here. Since you are so sporting, I'll group my lands together, effectively helping you beat me." - Sam Lau
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a888.jpg)
+![](https://i.ormos.uk/c2/80/c2806ef6b1f1f35ebc90df5773563d68b203d713eaaba13f277ea9a5b74ee19e.jpg)
 
 Weiss untapped, tapped Lau's remaining black mana, then destroyed all three Familiars with [Fire/Ice](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire%2FIce) and [Flametongue Kavu](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu). He tied Lau's mana up as best he could, but Lau was able to afford the [Fact or Fiction](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction). The cards were two Circular Logics, Salt Marsh, Psychatog and [Counterspell](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). Lau got Counterspell, Psychatog and Salt Marsh. He had three mana open at end of turn. Weiss untapped, locked him up, and swung for the win.
 
@@ -105,7 +105,7 @@ Lau really needed a Recoil. Flametongue Kavu removed one of the Familiars. The n
 
 Weiss 2 - Lau 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a889.jpg)
+![](https://i.ormos.uk/e7/30/e730a975bca71935ff80e7fbfe1376da787407da1c567188e30c55e768f936ed.jpg)
 
 Lau kept a gassy two-lander for Game 3, featuring twin Counterspells. He drew successive land and was in business. Weiss had meanwhile brought a pair of Birds of Paradies into play. That let him force through Squirrel Nest with Gainsay. Lau untapped and ripped [Engineered Plague](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Plague). He wasted no time putting it into play.
 

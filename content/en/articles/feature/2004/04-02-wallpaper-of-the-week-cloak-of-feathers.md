@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Rebecca Guay's **[Cloak of Feathers](https://web.archive.org/web/20040402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloak+of+Feathers)** from *Portal*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_537_pic1_en.jpg)
+![](https://i.ormos.uk/07/c6/07c6efa98af89523178d49fe3976bc7be7439603010eb547a1e097015d590d92.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CloakOfFeathers_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CloakOfFeathers_1024x768.jpg)  

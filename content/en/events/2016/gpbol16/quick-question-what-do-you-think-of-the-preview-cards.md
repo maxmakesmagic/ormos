@@ -58,11 +58,11 @@ This weekend's Grand Prix events, besides Modern, featured exclusive Shadows ove
 
 Or a transforming Vampire:
 
-![](https://i.ormos.uk/aa/c6/aac6e57755e3ebd3f3ae353eb3699f900142543b5bc0277da2a681bbb17a8c7d.png)![](http://magic.wizards.com/sites/mtg/files/EN_SOI_InteriorPage_zE6svbFB5c_B.png)
+![](https://i.ormos.uk/aa/c6/aac6e57755e3ebd3f3ae353eb3699f900142543b5bc0277da2a681bbb17a8c7d.png)![](https://i.ormos.uk/f7/82/f782b5878112ec9a9f838a8cf279b34cb1e3062e255d6d9e088a3774de092d5d.png)
 
 Or a furious Archangel:
 
-![](https://i.ormos.uk/14/aa/14aa8f6188b3539513c09120648c911b58c0e6b03a55a27fb13396bdb438e973.png)![](http://magic.wizards.com/sites/mtg/files/EN_SOI_InteriorPage_I60uUNkoLo_B_0.png)
+![](https://i.ormos.uk/14/aa/14aa8f6188b3539513c09120648c911b58c0e6b03a55a27fb13396bdb438e973.png)![](https://i.ormos.uk/6b/a2/6ba279c8dfaab43b1de299801f37111c9d3c15642e28a552eef7488d1ff5c847.png)
 
 We asked some of the game's best and brightest for their thoughts on these cards. Here is what they had to say...
 

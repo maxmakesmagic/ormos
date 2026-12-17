@@ -73,9 +73,9 @@ The recent addition of Modern Leagues to *Magic Online* has given me the perfect
 
 # Mono-Blue Tron
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+[![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Repeal)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal)
+[![](https://i.ormos.uk/4a/10/4a10baffe31e5313a6549c3dbdd89765947bb6f01362e0722fa7dc452c391e65.jpg)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treasure+Mage)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Mage)
 
@@ -154,9 +154,9 @@ I'd like the rebut the notion that Red-Green Tron is the only way to play [Urza'
 
 Despite the four copies of [Expedition Map](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Map), the goal of this deck isn't necessarily to just play all three Urza lands (Tron) on turn three. You often want to play an Island on turn two, even if you have all three, as keeping up [Condescend](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend) and [Remand](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) is very important. That speaks to this deck's role as a control deck that can have explosive turns, rather than the pure combo feel of Red-Green Tron.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
+[![](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Condescend)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend)
+[![](https://i.ormos.uk/14/a5/14a5bef58b1b5b22575997175e6b3486e72a040e3376b4cc2b0010692c1c6bb7.jpg)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thirst+for+Knowledge)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge)
 
@@ -176,7 +176,7 @@ I played this deck to a 5-0 in a League on [a recent stream](http://www.twitch.t
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bring+to+Light)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+to+Light)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)
+[![](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)
 
 My fascination with [Bring to Light](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+to+Light) is well-documented, and I wrote [the first article](/en/articles/top-decks/2015/09-25-bringing-modern-to-light) on the subject right after *Battle for Zendikar* came out. I've [played a lot](http://www.channelfireball.com/videos/channel-lsv-modern-bringing-gifts-2/) since then and the list has evolved, so I wanted to give an update.
 
@@ -279,7 +279,7 @@ Here's where the list is currently at:
 
 The relevant changes:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)
+[![](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)
 
 I added [Birds of Paradise](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) to make the deck faster, and am pleased with the results. I dislike that Birds die to [Lightning Bolt](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), but in non–Lightning Bolt matchups they make the deck much more explosive. I still have some [Sylvan Caryatid](https://web.archive.org/web/20151211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)s, but starting to accelerate on turn two instead of turn one was not really doing it for me.
 

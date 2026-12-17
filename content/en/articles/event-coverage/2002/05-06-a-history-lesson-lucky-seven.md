@@ -450,7 +450,7 @@ This document, much less famous than "Schools of **Magic**", was a rallying cry 
 
 ### Frank Kusumoto "The Sensei"
 
-![](http://www.wizards.com/sideboard/images/dojo.gif)If all I could do for you was re-hash things you already know, for example to say that Frank founded The Dojo (in his days, The Magic Dojo), then you probably wouldn't be reading me. And while you could make the argument that building an information organizational structure that was invented for, and implemented by, U.S. Military Intelligence - but was simultaneously applied to a man's hobby through strenuous hours spent on HTML code - can be called "influential writing", I will not make that argument here.
+![](https://i.ormos.uk/6d/65/6d65960102a174fce2c6fda30b3b4f313203925df73933457c421da9b6e1d9fe.gif)If all I could do for you was re-hash things you already know, for example to say that Frank founded The Dojo (in his days, The Magic Dojo), then you probably wouldn't be reading me. And while you could make the argument that building an information organizational structure that was invented for, and implemented by, U.S. Military Intelligence - but was simultaneously applied to a man's hobby through strenuous hours spent on HTML code - can be called "influential writing", I will not make that argument here.
 
 Frank Kusumoto's place in **Magic** history, certainly internet **Magic** history, is well known. At one time, he reached more people interested in **Magic** than any other single source, was more powerful at influencing how people played than the DCI. He made players like edt, Zvi Mowshowitz, and Jamie Wakefield famous, gave them credibility in the mainstream, long before any one of them (and I do mean "one"), had any real Magic success on the competitive level.
 
@@ -489,7 +489,7 @@ The essential Kusumoto article:
 
 He invented the tournament report.
 
-![](http://www.wizards.com/sideboard/images/PTNOR01/994.jpg)
+![](https://i.ormos.uk/14/83/148312d67763ad6f82928cf8e4e16f198982bbf0bce380820f2bff6a53475bf5.jpg)
 
 While one could argue (wrongly, if one's criteria involves either "entertainment value" or "writing skill") that others subsequently did it better, you really cannot get around the fact that Shuler did it first. 
 

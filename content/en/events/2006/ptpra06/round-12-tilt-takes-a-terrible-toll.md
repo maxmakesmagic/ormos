@@ -66,7 +66,7 @@ render_recovery:
   - Drooling Groodion
   occurrences: 23
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptpra06/crosby.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Joseph Crosby was still shaking off a mistake from Round 12</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/fd/10/fd102233d53e6bbb499c5e63426dd60f19b525129aaafba84e5a5e5ebcefbe07.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Joseph Crosby was still shaking off a mistake from Round 12</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 As we finish up the last round of this second-to-last draft, Rasmus Sibast is back on top at 11-1. Joseph Crosby, at 10-1-1, is coming off a disappointing draw with Olivier Ruel where he feels he simply through the win away on a blunder. Had he played it right, he felt he would have won the match rather than drawing, something that's clearly still bothering him as he comes into the round. Sibast, on the other hand, just put another win away after registering his first loss in Round 10. With just three more rounds after this one, a win here would put him in a dominating position for Top 8.
 
@@ -85,7 +85,7 @@ Sibrast untapped, looking a bit surprised. "You're at 8 right?" Crosby saw his m
 
 ### Game 2
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/sibast.jpg"></div><div><i>Nothing wrong with free wins!</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/c4/20/c420db5fe2f5c8efcdf8888ea6a9ed324b36899d3b8bdb081bc3ab20dcfebd9f.jpg"></div><div><i>Nothing wrong with free wins!</i></div></td></tr></tbody></table>
 
 This one went much like the first, with both players throwing out creatures, taking turns exchanging blows as life totals dropped rapidly. Here's how the first five turns went, just focusing on the creatures summoned, since attacking should be obvious for this one. 
 

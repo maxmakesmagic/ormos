@@ -44,7 +44,7 @@ archive_source:
   sha256: b4703b6208859748dd2d42aa28023d0cf7a93f500a86bdaf9b9a6d65d56a8692
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/831.jpg)
+![](https://i.ormos.uk/df/63/df63b2f50fef438d0240543ae2f4f2f04e2ebbfc6344293377c33e05afb1c410.jpg)
 
 森雅也がいわゆるトリコロール、Mike Turian が リースカラーでのマッチアップ。  
  Turian といえば PTNY を Gary Wise 、Scott Johns とで結成したチーム Potato Nation で制したことが最近では記憶に新しいところだろう。
@@ -73,7 +73,7 @@ Mike Turian 1-0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/830.jpg)
+![](https://i.ormos.uk/0d/2d/0d2dbfe04bb2b691694e2086f6de16a4c12097c7b1a1b378d5aa467209650a73.jpg)
 
 先手をとって巻き返しをはかる森雅也が Sunscape Familiar 、Prison Barricade Kicker、Gerrard Capashen と一気呵成に展開するも、Turian も Mirrorwood Treefolk 、Stone Kavu と応戦したため、またしても場は膠着。
 

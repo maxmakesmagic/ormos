@@ -100,7 +100,7 @@ The second Take Inventory is starting to approach interesting. You draw two card
 
 The third Take Inventory that you cast is where things get awesome. You draw three cards for just two mana! Another way to look at this sequence is that you've effectively built one of these:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opportunity)](https://web.archive.org/web/20160628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunity)
+[![](https://i.ormos.uk/bd/b2/bdb280250ca034cd7745e98e51370b47ba0472dd310d0fca107791e8a031f7d6.jpg)](https://web.archive.org/web/20160628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunity)
 
 I know it seems like a weird comparison, but with [Opportunity](https://web.archive.org/web/20160628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunity) you pay six mana to net three cards in hand (four cards drawn, minus one for the [Opportunity](https://web.archive.org/web/20160628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunity) itself). With the third Take Inventory, you have spent a total of six mana to net three cards (six cards drawn, minus three Take Inventory).
 

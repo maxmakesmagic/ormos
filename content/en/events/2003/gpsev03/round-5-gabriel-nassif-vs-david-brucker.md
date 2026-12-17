@@ -83,7 +83,7 @@ render_recovery:
   - Silent Specter
   occurrences: 33
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a970.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Listening to Kai's rampage story.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/46/bb/46bb5ce1ad5710684da9a7a9e4df01aaa59e2dc1c01d4632cfb049c7d47ef778.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Listening to Kai's rampage story.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The theme for this round is Germany vs. French. On this table Nassif-Brucker and on the next Budde-Ruel (Olivier). David Brucker is the current European champion, storming out of nowhere in Amsterdam last year to take the continental crown. Nassif burst into the scene during the Year of the French reaching the finals at Team Pro Tour New York and Grand Prix London.
 
@@ -101,7 +101,7 @@ If on the first game Nassif was mana-flooded this time he was shaking his head b
 
 They both smiled as Nassif answered Timberwatch Elf with Timberwatch Elf. But Brucker had more than a simple to play: he had Anurid Murkdiver. The morph came in, the Murkdiver blocked and Gabriel Nassif used the stack to his advantage. He pumped his creature and in response to David pumping his he played a Caller of the Claw to make his pump effect bigger. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a968.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nassif's game is not going according to plan.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ac/5b/ac5bcd21f20825b5541f42b79b50e9e8a340e3d63fd2cd6ddf97959ec56c73e6.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nassif's game is not going according to plan.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Tricks might be holding the table for the French but he cursed when Brucker played Enormous Baloth. The Caller took one for the team as David Brucker poured yet another creature on the table.
 
@@ -117,7 +117,7 @@ Kai: "You are lucky he didn't search up Rorix!"
 
 Fortunely for Nassif he hd Deathmark Prelate in the table and found Festering Goblin. The little Goblin brought down the Helkite and all was stable in the table once again.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a967.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Brucker is not a forgiving man.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/95/84/958453de7b6acb39c01ac4d996a8c498e8bb33ebbac5bbdefe0e81fec76a2b50.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Brucker is not a forgiving man.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 But the German was tired of all this trickery. Over the next two turns he played three extra creatures while Gabriel redid his math over, and over, and over again. He found another Zombie and took out Goblin Machinist with it.
 

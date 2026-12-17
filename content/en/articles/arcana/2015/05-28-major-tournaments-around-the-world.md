@@ -86,7 +86,7 @@ Fujita Kenichi took home the top prize in [Asia's first Grand Prix](https://web.
 
 **NORTH AMERICA:** Grand Prix Toronto, Canada—Aug 30–31, 1997
 
-![](http://archive.wizards.com/mtg/images/magazine/events/halloffame/2010/kibler_profile.jpg)
+![](https://i.ormos.uk/b5/1d/b51d201b6dccdf6edf02b675bc8ff25f246199758c5a7c07511eadbfacc9e630.jpg)
 
 *Brian Kibler*
 
@@ -110,6 +110,6 @@ Philip Davey took the top prize in Australia's first large tournament, besting M
 
 *Magic*'s first, and still only, trip to Africa happened in October of 2001, when both the [*Magic* Invitational](https://web.archive.org/web/20150528000000/http://archive.wizards.com/sideboard/event.asp?event=MI01) and a [Grand Prix](https://web.archive.org/web/20150528000000/http://archive.wizards.com/sideboard/event.asp?event=GPCT01) were held at the same time. Kai Budde won the invitational while the Grand Prix was won by none other than Ben Seck out of Australia.
 
-![](http://archive.wizards.com/sideboard/images/GPCT01/987.jpg)
+![](https://i.ormos.uk/ea/63/ea6340bd3b6e9a4390862d25599c4b943425e2f5c93813123c90c51affc95116.jpg)
 
 *Peter Klein (left) vs. Ben Seck (right) in the quarterfinals.*

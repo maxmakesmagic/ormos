@@ -44,7 +44,7 @@ archive_source:
   sha256: 1a90ae59896ad4f1a75b5bba7a78176e2ad48663ebf934785cac7aee471bb192
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm8_komuro.jpg)*When you're a PT champion, apparently you glow.*
+![](https://i.ormos.uk/19/9c/199c1f91a802bb2d46ecae9d4c4a0ef1b7ada8c96b4d2d6796d5f6070d634e0a.jpg)*When you're a PT champion, apparently you glow.*
 
 At this point, Shu Komuro needs little introduction to most players. Kai Budde was a little confused about who he was when the feature match was called, but once you win a Pro Tour, people other than Kai tend to remember your name -- at least for a little while (sorry, Michael Loconto).
 
@@ -70,7 +70,7 @@ Komuro kept a three-[Mountain](https://web.archive.org/web/20050312000000/https:
 
 Komuro attacked with his Cloudskater, using it to throw down [Ninja of the Deep Hours](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours) when the moonfolk went unblocked. Kodama's Reach let Roel put three additional lands into play that turn, giving him a 7-4 advantage over Komuro. Roel cast [Neko-Te](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neko-Te), looking to push some damage through and stymie some Komuro attackers, but [Consuming Vortex](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Vortex) plus a ninjutsu'd [Mistblade Shinobi](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistblade+Shinobi) left his side of the board creatureless, and gave Komuro a stacked hand. About this time, Sasagawa evened his match at one game apiece.
 
-![Heartless Hidetsugu](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartless+Hidetsugu)
+![Heartless Hidetsugu](https://i.ormos.uk/f1/e8/f1e8f832f26fc01315073e70950b54d284526fd28723892427557e80c0d338d2.jpg)
 
 Returning to the match at hand, Komuro played Honden of the Seeing Winds, meaning Roel would need some serious help if he was going to pull this one out. [Scaled Hulk](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Hulk) showed up right on time, bashing for six plus one when [Wicked Akuba](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicked+Akuba) joined Roel's squad on the next turn.
 

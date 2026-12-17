@@ -44,7 +44,7 @@ archive_source:
   sha256: 121f9bf0989069aa0470d498f8c3b16adf1a2ca64f7c65e3ad8eeea04addaa2e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/891.jpg)*Benny Wong*
+![](https://i.ormos.uk/5d/af/5daf0ec198e0b5c0af6df54e3b2ac3fc2ddac4081f1e4ee256147a5c2a5484ee.jpg)*Benny Wong*
 
 "If there was a random scrub who made Top 8, I guess that would be me." This is how Benny Wong described his performance this weekend. Wong is 24 years old and lives in Burnaby, B.C., where he works as a Chipper Man in a Lumber Mill. He had a great showing in the draft portion of the event, going 5-1. He attributed this to drafting the colors that people to his right weren't drafting. This "good neighbor" strategy is especially beneficial in Rochester Draft, where the cards drafted are out in the open. A player who helps out the drafter next to him is likely to be helped out in return when packs come around the other way.
 

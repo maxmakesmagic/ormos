@@ -112,7 +112,7 @@ Tim sideboarded in a Wail of the Nim to deal with Andrew's numerous one toughnes
 
 Tim started off game 2 with another mulligan and drew yet another one land hand. Tim was able to draw a land on his 3rd turn and play out his Leonin Skyhunter. Andrew could only respond with a 3rd turn Silver Myr, to power out his next turn Wanderguard Sentry. Tim revealed an Irradiate, Flayed Nim, Leonin Abunas and a Raise the Alarm, which got played at the end of the turn.
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/917.jpg)
+![](https://i.ormos.uk/1c/da/1cda83482af96241dc5a1e44c7cfe00e1f170d47209c6f26f0c19a7d3c487d3d.jpg)
 
 Tim peeled a land off the top and played out his Abunas. Andrew played out a three casting cost Thoughtcast on his turn, drawing a Welding Jar and a Somber Hoverguard, which he then played.
 

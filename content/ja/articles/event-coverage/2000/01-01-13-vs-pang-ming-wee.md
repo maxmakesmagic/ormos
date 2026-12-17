@@ -44,7 +44,7 @@ archive_source:
   sha256: 5233cfa14c8bf37e587d5672b93f162085527c5fe5a41c8b65b75339c7a14248
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a575.jpg)
+![](https://i.ormos.uk/75/6a/756a358fdc7f70be286c4fd67d3c43d59d19744d4722fb7be42989e36fc0474c.jpg)
 
 全勝縛り、勝った上でタイブレイカー勝負という希望を捨てずに勝ち上がった岡本。もう、泣けど笑えどあと二つ。
 
@@ -75,7 +75,7 @@ Pang パニック状態のまま投了
  《敏捷なマングース/Nimble Mongoose》  
  《Halberdier/矛槍兵》
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a574.jpg)
+![](https://i.ormos.uk/41/b0/41b09ef7682cffd1dc5520dca66d10f9c50aa7b6a2016df728969dd369b806d9.jpg)
 
 この《森/Forest》1 枚さえくれば完璧な、しかしながら事故の匂いも払拭しきれないハンドを迷わず Keep した。今の岡本は「自分がここで《森/Forest》を引いてこれないようではとてもその先を見据えている余裕はない」のだと覚悟を決めたのだ。
 
@@ -85,7 +85,7 @@ Pang パニック状態のまま投了
 
 岡本は対戦相手の都合よい（岡本にとって）プレイに首をかしげつつも、澱むことなく 6 ターン目にキャストできた《ワームの咆哮/Roar of the Wurm》を頼もしげに見つめるのだった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a573.jpg)
+![](https://i.ormos.uk/13/b1/13b156a12f5b9ee96ad04adb900eeccdbdcee3ccf8700c3e29507812ac147cc7.jpg)
 
 この怪物の登場に驚いた Pang は手札から《アムガバ/Amugaba》を召喚するが、結局これはで相打ちをとったところでフラッシュバックの 6/6 トークンがすぐさま次の頭痛の種となるわけだ。
 

@@ -297,7 +297,7 @@ Osyp Lebedowicz Mindslavered Matt Rubin, who had Food Chain in play and was set 
 
 **Time To Give Up**
 
-![](http://www.wizards.com/sideboard/images/ptno03/989.jpg)
+![](https://i.ormos.uk/70/21/702176763f1efbf8b6d6dc94d6f2d472fb7bab628218c36c70cc1357dedbeeed.jpg)
 
 Adam Horvath used Mindslaver on an opponent who was playing White/Blue control. His opponent then pitched a Plains to Abolish his own Chrome Mox, cast Opt, chose not to take Cunning Wish, got Brainstorm instead, and cast it. The good cards left in the hand were put on top of the library, then a Flooded Strand was played and sacrificed, shuffling them away. Adam failed to find a land, and when he used the last mana available to cast Enlightened Tutor intending to put a useless Chrome Mox or the like on top, his opponent gave up and scooped.
 

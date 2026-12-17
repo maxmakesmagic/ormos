@@ -56,11 +56,11 @@ render_recovery:
 
 SBJ に載った時には面子が変更されてました
 
-![](http://wizards.com/sideboard/images/PTNOR01/712.jpg)
+![](https://i.ormos.uk/c9/6c/c96c35a54d4e72bdf97fd08c4ecb0580ed7856857f6c4b6ececefc198b5d4ca1.jpg)
 
 慣れないことをするもんじゃありませんねぇ。この記事が載る時にはまた更なる変更が入っているんじゃないかとドキドキもんです。参加を辞退したのは、Kai Budde と Zvi Mowshowitz の二人。Kai は学業のため、Zvi は仕事のためって書いてありますが、Zvi 先生だったんですねぇ。**マナカーブとか教えているんでしょうか**。
 
-![](http://wizards.com/sideboard/images/usnat02/852.jpg)
+![](https://i.ormos.uk/39/50/39502b8a0fc8f84e9e450f138e0284504645473e03177496ed5d76e3d9d23d5a.jpg)
 
 この二人の代わりに参加権利を得たのが、Tomi Walamies と Chris Pikula 。Walamies は最近だと先日終了した PTQ Houston で有力デッキの一角を占めた白青デッキの布教者ってのが解りやすいでしょうか。写真でも被っている帽子がトレードマークで、筆者もこの**帽子だけを**覚えていたのですが、世界選手権では帽子を被っていないあげくに、髪も黒く染めちゃってたりして、三日目まで居たのに気付きませんでした。
 

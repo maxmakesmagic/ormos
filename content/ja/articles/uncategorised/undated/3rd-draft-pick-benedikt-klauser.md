@@ -66,7 +66,7 @@ render_recovery:
 
 ### 1st Pack:Invasion
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/652.jpg)
+![](https://i.ormos.uk/8d/bc/8dbc2c46f9420731323f85266cffeec33d751841e0f804eded6dc8d892fc572a.jpg)
 
 **1st**:Probe 
 
@@ -117,7 +117,7 @@ Klauser は小さく"damn"と呟き、何ともいえない表情を作ったも
 
 ### 2nd Pack:Invasion
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/674.jpg)
+![](https://i.ormos.uk/2e/77/2e77e4198e13589d2fcf72788b1697d781dd98251e0491b9b5dd5ba4f80e06e4.jpg)
 
 **1st**:Charging Troll
 
@@ -167,7 +167,7 @@ Serpentine Kavu との 2 択でかなり悩んでいたようだったが、Elf 
 
 ### 3rd Pack:Planeshift
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/657.jpg)
+![](https://i.ormos.uk/e3/29/e3294d68a7527e537cb8d6998dfaadaab5d01398596b3a7f5c8ae6720db43ea6.jpg)
 
 **1st**:Fleetfoot Panther
 

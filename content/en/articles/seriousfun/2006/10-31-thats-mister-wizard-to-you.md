@@ -121,7 +121,7 @@ Thus, you'll have to find some other use for your Wizards. I myself do not have 
 
  
 
-![Urza's Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)
+![Urza's Tower](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)
 
 The first member of my playgroup to provide is Ian. And here is what Ian should be saying as he stands before you, hat in hand:
 

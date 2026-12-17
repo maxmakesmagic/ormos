@@ -205,7 +205,7 @@ render_recovery:
   - Engineered Plague
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a526.jpg)　ちょっと考えてみていただきたいことが。
+![](https://i.ormos.uk/91/25/9125121fd0416a712005241019a33b299b88f5a6710d368cba1d6fda584d13e9.jpg)　ちょっと考えてみていただきたいことが。
 
 　プロツアーの初日最終戦、貴方のここまでの成績は4勝2敗。ちなみに、13 point が二日目進出のラインだ。そして、貴方の対戦相手はKai Buddeで、そのBuddeが貴方に*「IDしとくかい？」*と持ちかけてきた。
 
@@ -257,7 +257,7 @@ Reanimater 対《サイカトグ/Psychatog》というマッチアップ的な�
 
 **Game 2** 
 
-![](http://www.wizards.com/sideboard/images/pthou02/a525.jpg)　こうなると、Buddeも崖っぷち。目の色が変わった。  
+![](https://i.ormos.uk/a8/59/a85912b49d9b3a3bc458d928c000fd9c9deffd5809601546b477a40b1c94f309.jpg)　こうなると、Buddeも崖っぷち。目の色が変わった。  
  　  
  　開幕ターンに《強迫/Duress》。
 
@@ -280,7 +280,7 @@ Reanimater 対《サイカトグ/Psychatog》というマッチアップ的な�
 
 　しかし、くどいようだが彼はKai Buddeなのある。
 
-![](http://www.wizards.com/sideboard/images/pthou02/a527.jpg)
+![](https://i.ormos.uk/3d/33/3d33b2cefba3530b7e1be1aaa46ed71f97bb713157533ca0cffd9dbf5025983d.jpg)
 
 彼はここで2枚目の《催眠の悪鬼/Mesmeric Fiend》を引き当て、Ben Rubinを完全に丸裸にした。そして、数ターン後には《影魔道士の浸透者/Shadowmage Infiltrator》を展開することとなったのだった。
 

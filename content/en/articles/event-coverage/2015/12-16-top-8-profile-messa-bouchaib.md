@@ -44,7 +44,7 @@ archive_source:
   sha256: a0885f607b5d635b70f8db6e1c20e80ba0076c4218273499a3764907083cf70f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/164.jpg)**Name:** Messa Bouchaib  
+![](https://i.ormos.uk/9f/00/9f00dc3f9dcd3807790956745e6ef14be65fcd5f02e0673ba34543854b3adcb6.jpg)**Name:** Messa Bouchaib  
 **Age:** 20  
 **Location:** Mariestad, Sweden  
 **Occupation:** Driving a Magic store and studying  

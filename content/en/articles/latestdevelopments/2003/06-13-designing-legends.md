@@ -89,7 +89,7 @@ archive_source:
   sha256: 979a7aab1e2150e96f70e7d40ffbf0e73e6311eb7702fe1f393ba4b0e83df885
 render_recovery: []
 ---
-![Designing Legends](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb75_pic1_en.jpg)
+![Designing Legends](https://i.ormos.uk/8e/73/8e73fdd3665c6d2e7619ea80d6c612c7731103459cf9fd15e4101018400e735b.jpg)
 
 The most obvious and important category of top-down design is when you start from some flavorful concept and then try to design a mechanic that gives life to this concept. [Extra Arms](https://web.archive.org/web/20030613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extra+Arms) does this quite well, as do [Form of the Dragon](https://web.archive.org/web/20030613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon) and [Frozen Solid](https://web.archive.org/web/20030613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frozen+Solid). However, there’s a whole additional category of top-down design work that gets done for **Magic** cards: Designing Legends. Development teams often find themselves doing this design work themselves so I know a bit about it and in this week’s article I’ll look at the way we designed a few of the Legends in *Scourge*.
 
@@ -110,7 +110,7 @@ That the Sliver King could sacrifice himself to give target Sliver Legend +13/+1
 
 The next step for the development team was figuring out precisely what the flavor was that we should be attempting to give life to. Since the slivers got into Otaria through the Riptide Project, that’s really where our big splashy WUBRG sliver should come from too. By the time of Scourge, our creative team figured the wizards would be desperately trying to control the sliver infestation they had unleashed on their world so that was the flavor we decided to go for. One designer suggested a [Survival of the Fittest](https://web.archive.org/web/20030613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest) variant, which the team thought might play well, but then we decided that for WUBRG we didn’t actually need to force players to discard a sliver and so we went with the more powerful version that you see in *Scourge*. And then the Sliver stealing ability seemed like the perfect way to round out the card.
 
-![Sliver Overlord by Tony Szczudlo](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb75_pic3_en.jpg)
+![Sliver Overlord by Tony Szczudlo](https://i.ormos.uk/17/bb/17bb1c25b21871860277c3302238cdc41e912159a7be89dc5a991400158ab9e8.jpg)
 
 ### All Things to All Tribes
 
@@ -130,7 +130,7 @@ More importantly, the more the creative team filled us in on her story, the wors
 
 Meanwhile, we knew she had started out as [Akroma](https://web.archive.org/web/20030613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma) plus [Phage](https://web.archive.org/web/20030613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage), but a black-white mana cost no longer seemed to do her justice; she had evolved into so much more. It’s not like she was only a false god to the black and white tribes, so we changed her mana cost to have all five colors of **Magic** represented.
 
-![Karona, False God by Matthew D. Wilson](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb75_pic2_en.jpg)
+![Karona, False God by Matthew D. Wilson](https://i.ormos.uk/3e/f7/3ef784fffa35a3e3ee0cb71d4ba626e4f0a6c80d9f2f0addd575a6c9ed0b326b.jpg)
 
 I covered the third *Scourge* Legend, [Bladewing the Risen](https://web.archive.org/web/20030613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladewing+the+Risen), in a [previous article](https://web.archive.org/web/20030613000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb69). It is interesting to note that Bladewing was not really a top-down card; its Legendary status wasn't added until the card was in development.
 

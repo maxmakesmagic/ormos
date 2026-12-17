@@ -83,7 +83,7 @@ Even though the card functions perfectly well within the game rules, Teferi's un
 
 ## Circu, Who Stopped Being Weird (Functional)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Circu%2C+Dimir+Lobotomist)](https://web.archive.org/web/20180928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circu%2C+Dimir+Lobotomist)
+[![](https://i.ormos.uk/b7/99/b7998d2e16f2fd6f4bc40d954f598047075ac461625bd9a27dd0b5b2c9bc72cd.jpg)](https://web.archive.org/web/20180928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circu%2C+Dimir+Lobotomist)
 
 When Circu was first printed with "remove the top card of . . ." in two of its abilities, it just wouldn't fit if we had to say "target player's library." The solution was to target the library. That was an ingenious fix for a card text fit problem, but we quickly agreed not to target zones again—"target library" versus "target player's library" was subtle enough that not everyone believed there was actually a difference. When exiling became a thing in *Magic 2010*, Circu's text would fit if it were targeting the player, but there just wasn't any pressing reason to change the card; it wasn't seeing play competitively, and while we still saw the occasional rules question come up about it from casual players, it wasn't a big deal.
 

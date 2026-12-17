@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## Olivier Ruel vs Guillaume Wafo-Tapa
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkra07/wafo-tapa_ruel.jpg) *Pro points as a gift between friends: Guillaume Wafo-Tapa and Olivier Ruel.*
+![](https://i.ormos.uk/67/74/67747dc20ee33edc74cd70a1eaa5ba7059fed608ade436636456171321cb0e65.jpg) *Pro points as a gift between friends: Guillaume Wafo-Tapa and Olivier Ruel.*
 
 The story of this match is extremely short: Olivier wants to pick up as many pro points as possible to maybe make level 5, and Guillaume Wafo-Tapa just wants to be a level 6 pro and doesn't care about the Player of the Year race. So Guillaume concedes, easy as pie.
 

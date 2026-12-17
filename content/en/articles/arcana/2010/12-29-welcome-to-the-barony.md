@@ -80,7 +80,7 @@ Well, if you played *Planechase*, you're probably way ahead of us. But don't tel
 
 Of course, the story doesn't start with *Planechase*, because the barony in question is under the thrall of none other than [Baron Sengir](https://web.archive.org/web/20101229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baron+Sengir)!
 
-![Baron Sengir](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Baron+Sengir)
+![Baron Sengir](https://i.ormos.uk/f3/2b/f32b852933045928145e18f4241f1b821b8626173f655b41461bb9b04d3ef99a.jpg)
 
 ![](https://i.ormos.uk/d9/67/d96771d48dacc89118b9d5fa2b858d9e61aae37b50beb2cfdbe443f57632df6b.jpg)
 

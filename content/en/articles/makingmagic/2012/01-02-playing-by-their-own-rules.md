@@ -87,7 +87,7 @@ Before I wrap up I'll finish by giving some pop culture examples of White/Black 
 
  
 
-![Orzhov Guildmage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Guildmage)
+![Orzhov Guildmage](https://i.ormos.uk/a5/48/a548fd31da09479807d5f5f06388bd2955aed731b3495e1a5c84370cfebe34d0.jpg)
 
 The key to understanding two enemy colors is understanding the conflict between them. Ironically, the conflict between Black and White is the most iconic yet the most complex. White vs. Black represents so many different things: Morality vs. Amorality, The Value of the Group vs. the Value of the Individual; Light vs. Dark; Focusing Outward vs. Focusing Inward. (This is the point where a number of you are shouting at your computer screen “Good vs. Evil! It's Good vs. Evil, for the love of all that matters!” I'll get to this issue before the column is out. For now just pretend that Morality vs. Amorality is Good vs. Evil. I know it's not. That's why I said “pretend”. It's in the ballpark.)
 
@@ -119,7 +119,7 @@ White/Black has one last trick up its sleeve. While it uses its structure as a m
 
  
 
-![Borborygmos](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Borborygmos)
+![Borborygmos](https://i.ormos.uk/14/b0/14b03501180e8824fbce090a266aa1b9c403bfd302d7a53bb77cc080dd0ba34e.jpg)
 
 The best way to examine what an enemy color pair despises is to look at the similarity of the colors' two other enemies. For White that would be Red. For Black it is Green. What do Red and Green have in common? A desire to function off impulse or instinct. Red and Green act with the gut rather than the head. They are the two colors that least like thinking. They prefer acting. White/Black doesn't like that way of thinking (or is that not thinking) at all.
 

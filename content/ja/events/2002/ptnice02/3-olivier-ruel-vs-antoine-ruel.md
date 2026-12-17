@@ -109,7 +109,7 @@ render_recovery:
   - Childhood Horror
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a932.jpg)　場内大歓声。  
+![](https://i.ormos.uk/ad/6b/ad6bbba743fc0f7104bc51adc946f1c582ad2aad483b88f627e0a88a1d5dddc3.jpg)　場内大歓声。  
  　昨日の Masters 本戦に続いて Ruel 兄弟の直接対決が Featuring Match としてアナウンスされたからだ。
 
 　兄貴の Olivier が青赤白、弟の Antoine が緑黒である。 
@@ -123,7 +123,7 @@ render_recovery:
 
 　ともあれ、緊張感のかけらも感じられない中で、それもお互いノーハンドからの Game 1 となった。　
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a933.jpg)　そして、この「めくりあい」は実に呆気ない幕切れを迎える。  
+![](https://i.ormos.uk/ea/74/ea74b54faa87cddeed391e2946d0f550c930158717f09390730bfaca2784d535.jpg)　そして、この「めくりあい」は実に呆気ない幕切れを迎える。  
  　Olivier が 3 ターン連続してランドをトップデッキし、さらに《セファリッドの物あさり/Cephalid Looter》を引当てたことで状況は決定的だった。
 
 　それでも、Olivier が明らかに「お遊び」プレイを連発したことで事態は長引いたのだが、結局はこの《ものあさり》が最後まで生き延びたことでゲームは決定付けられた。Antoine も 2 体の《薄汚いネズミ人間/Dirty Wererat》を展開した上で《ナルシシズム/Narcissism》を引き当てて善戦することになったが、いかんせん《ものあさり》がどうにもならなかった。結局、《ボールシャンのグリフィン/Balshan Griffin》、《投鎖獣/Chainflinger》といったカードが Antoine にトドメをさした。
@@ -134,7 +134,7 @@ Olivier 1-0
 
 　Antoine の《薄暗がりを漂うもの/Gloomdrifter》がすべてだった。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a934.jpg)
+![](https://i.ormos.uk/70/97/7097b3869b1009a584f251c0df8345e6d873898d155f2fe5a32e72635b6c038f.jpg)
 
 　お互い 1:1 での除去合戦が繰り返される中で、Olivier の 2 体の《尊い癒し手/Hallowed Healer》、《セファリッドの物あさり/Cephalid Looter》といったカードだけが場に生き残ったわけなのだが、狙い済ました《薄暗がりを漂うもの/Gloomdrifter》から Antoine がそれらすべてを葬り去ったのだ。そして、《幼年期の怪物/Childhood Horror》を戦線に加えた Antoine があっさりとこの試合を獲得する。
 

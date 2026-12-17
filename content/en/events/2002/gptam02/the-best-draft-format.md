@@ -53,7 +53,7 @@ archive_source:
   sha256: 66b83cf18b01628faefc228e730e7bcf9d29c728596c09f5fe3caa0527bf2aaa
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a159fm10derosa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antonino De Rosa</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/0f/3d/0f3d16ec9f98a35f697d134e66b6db2d0346da4933b43a8cfe89bbb6918cf80b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antonino De Rosa</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 I polled quite a number of Magic players about their favorite draft format in Magic history. Here's what they had to say.
 
@@ -71,7 +71,7 @@ I polled quite a number of Magic players about their favorite draft format in Ma
 
 **Eric Kesselman:** Invasion, because you could draft literally any color combination, and they were all viable. There was just so much versatility and so much power.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a147d1kibler.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Kibler</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e8/a2/e8a2c9e628a7ca0bf9b9a406fbdddc9a83bac2df3d2601312dd756a9e8f7d1b4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Kibler</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Brian Kibler:** Invasion only. I loved attacking with Nomadic Elf, and Yavimaya Barbarian, and Llanowar Knight, and every other green 2/2 creature I could draft.
 
@@ -85,7 +85,7 @@ I polled quite a number of Magic players about their favorite draft format in Ma
 
 **Alex Shvartsman:** Saga block, for sure. It was fun, balanced, and fairly powerful. I absolutely hated Tempest block.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a132fm6turian.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Turian</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ff/8a/ff8ad2c24ddd2cd1caab9590a694e6521257bdfe5096a9d88a97c305fc49e047.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Turian</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Tony Tsai:** Invasion block, and I always drafted 6-color decks.
 

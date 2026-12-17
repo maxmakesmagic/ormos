@@ -179,7 +179,7 @@ This is never a default. They happen from time to time, but we never purposely s
 
 ### Mana-Producing Creatures
 
-<table><tbody><tr><td><div><div><img alt="Birds of Paradise" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Birds+of+Paradise"></div></div></td><td><div><div><img alt="Leaden Myr" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Leaden+Myr"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Birds of Paradise" src="https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg"></div></div></td><td><div><div><img alt="Leaden Myr" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Leaden+Myr"></div></div></td></tr></tbody></table>
 
 But wait, there's one more permanent that also likes adding mana to the old mana pool: creatures. This ability skews greatly toward green in the color pie. Most often these creatures are small and inexpensive, allowing players to quickly ramp up to get out their larger creatures. While this subset is more about mana boosting than color fixing, there is the occasional card like [Birds of Paradise](https://web.archive.org/web/20090323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) that helps players splash into other colors.
 
@@ -199,7 +199,7 @@ These cards are never a default.
 
 ### Mana-Avoiding Permanents
 
-<table><tbody><tr><td><div><div><img alt="Aether Vial" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Aether+Vial"></div></div></td><td><div><div><img alt="Beacon of Unrest" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Beacon+of+Unrest"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Aether Vial" src="https://i.ormos.uk/3d/17/3d170e9dbfc09d2f74c3120cb1126b125657ca320c0526b0cb7a2f0c116f0a87.jpg"></div></div></td><td><div><div><img alt="Beacon of Unrest" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Beacon+of+Unrest"></div></div></td></tr></tbody></table>
 
 I'm not sure whether this belongs here but it is an extension of the previous category. What's better than making a spell cost less? How about making it cost nothing? This subset allows you to play cards (or more often get them into play) without paying their mana costs. As with the last section, these cards have fallen all over the map as far as color is concerned. These cards are definitely splashy but are dangerous to design, as avoiding mana cost has been one of the things that has burned us the most in the past. (We haven't done too well with "draw seven cards" either.)
 

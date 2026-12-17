@@ -243,7 +243,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a709.jpg)
+![](https://i.ormos.uk/57/c6/57c619fd299726e9e40afa53af29dc46b92d020f543b377842f5cb696acd092d.jpg)
 
 　先手、 Geertsen は初手からこのデッキ入っている 2 強レアである《ラクァタスのチャンピオン》と、《よろめく大群》を携えてゲームを開始する。
 

@@ -110,11 +110,11 @@ It strikes me that [Necrogenesis](https://web.archive.org/web/20081203000000/htt
 
 There were two reasons to include a set of [Woodlurker Mimic](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodlurker+Mimic)s. One was that [Necrogenesis](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogenesis) was a cheap activation of the Mimic's 4/5 withering inner self (which boundlessly either slaughters or maims opposing creatures.) The other was that I knew [Shambling Shell](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell) was a decent dredger, and that I had wanted to pair the Shell and the Mimic together since Chris Millar [married them off](https://web.archive.org/web/20081203000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm136) a couple of months ago. 
 
-![The happy couple](http://wizards.com//mtg/images/daily/ftl/ftl15_marriage.jpg)  
+![The happy couple](https://i.ormos.uk/0a/ee/0aee9995f8ee0821677ac8936fc24fd683abdd15dfd556773afd5009823884f0.jpg)  
 
 An irking issue with winning via 1/1 tokens is that they can be quickly outmatched. I used [Creakwood Liege](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creakwood+Liege) to buff my once-lowly Saprolings, and I went with [Centaur Chieftain](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Chieftain) for trample goodness. The Centaur is sure to be at threshold, and it turns a Beta Strike of Sappys into an Alpha Strike of them. Another crude dude here is [Nantuko Husk](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk). With tons of Saprolings, the Husk could ... go ... all ... the ... way! (Hey, it's Thanksgiving time. Football is the current custom.)
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creakwood+Liege"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Creakwood+Liege"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nantuko+Husk"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creakwood+Liege"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Creakwood+Liege"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk"><img alt="" src="https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg"></a></div></div></td></tr></tbody></table>
 
 The previously mentioned [Saproling Cluster](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Cluster) seems to be the yin to [Necrogenesis](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogenesis)'s yang. Use it to discard your dredgers and make tokens early. If your opponent uses it, hopefully he or she will be discarding creatures for [Necrogenesis](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogenesis) to eat later, but even if not, your Saprolings will be bigger. 
 
@@ -173,7 +173,7 @@ To start off with, we need some guys that like hitting the black nets. [Mogg War
 
 Next, the wacky. [Shah of Naar Isle](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shah+of+Naar+Isle) is a fine specimen for this deck. Where otherwise you'd really have to think about letting your opponent play [Ancestral Recall](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall) for free, in this deck you wouldn't think twice. Go ahead and draw! By the time the Shah has reached the end of its amazing fatty beat-stick life, [Vicious Shadows](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vicious+Shadows) will punish your opponent. If you already have the Shadows in play, your opponent may actually choose not to draw three, at which point you just played a 6/6 trampler for four without a drawback. 
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl15_shah.jpg)  
+![](https://i.ormos.uk/bc/7e/bc7e0463a476661c9507aafcac044beb3b3f80c24b37a0cbf81d70a4b981ca3e.jpg)  
 
 Now you could add [Seething Song](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song)s and eight burn spells, and season to taste. Or I could get wackier. Yeah, that's a no-brainer. 
 
@@ -183,7 +183,7 @@ What I'm ultimately trying to say is, an [Upheaval](https://web.archive.org/web/
 
 Enter [Jhoira of the Ghitu](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jhoira+of+the+Ghitu).
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Upheaval"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jhoira+of+the+Ghitu"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jhoira+of+the+Ghitu"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval"><img alt="" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jhoira+of+the+Ghitu"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jhoira+of+the+Ghitu"></a></div></div></td></tr></tbody></table>
 
 The dream is to stick Jhoira on turn three, and then suspend both [Upheaval](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) and [Vicious Shadows](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vicious+Shadows) on turn four. By the time both cards tick down to zero, you can choose the way they resolve. Have [Upheaval](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) resolve first. All permanents get bounced. Then [Vicious Shadows](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vicious+Shadows) comes into play. You'll have just enough resources to cause the oncoming explosion. Simply play a [Mountain](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) you just bounced and summon a [Mogg Fanatic](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) you just bounced. If that doesn't kill them, the second one for 7 or 8 should. 
 
@@ -252,7 +252,7 @@ The numerous three-ofs are due to the stuff I wanted to fit in and believe me, t
 
 Earmarked Sherbert Sender
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Endrek+Sahr%2C+Master+Breeder)](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder)
+[![](https://i.ormos.uk/36/db/36dba194ccd6f2bf1baab8bb25957cfde7c7c736c78f2bb66e83fa7fac0307cf.jpg)](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder)
 
 OK, so I haven't even talked about Jund yet. Wasn't I supposed to be in love with the shard, and couldn't wait to talk about it? Why haven't I talked about devour, that Johnnyriffic ability from *Shards of Alara*, yet? Well, I guess that makes it devour time.
 
@@ -324,4 +324,4 @@ Wondering why [Mycoloth](https://web.archive.org/web/20081203000000/https://gath
 
 > *"Keep your pace steady through the haze, lest you step on the heels of your future self or trip the self a moment behind you." –Teferi*
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl15_haze.jpg)
+![](https://i.ormos.uk/a5/9d/a59d203296316a59c602c35279062c969904be7be54c057c70ff78bb6475a0a4.jpg)

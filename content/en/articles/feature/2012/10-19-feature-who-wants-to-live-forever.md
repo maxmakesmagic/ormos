@@ -72,7 +72,7 @@ From the dawn of time we came; moving silently down through the centuries, livin
 
 There can be only one Frank Karsten. The Hall of Fame member has a mischievous streak, and a wicked skill when it comes to deck-building. In the past, he's built the best versions of decks through a complicated aggregation of the different well performing versions, and number crunched his way to the 'best deck'. This time, there was a different method to Karsten's madness. Frank has set himself a new goal, one that was tipped off by a late night tweet as follows:
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/karstan_tweet.jpg)
+![](https://i.ormos.uk/81/cc/81ccb16ef76c1e9666a00dbb5b9b8629a6e78576dc129b5f25ea02f21e1803b1.jpg)
 
 It turns out that there was a very simple explanation: Frank wanted to play the most diverse 75 he could, and be the first player to make Top 8 at a Pro Tour with a "Highlander" deck (a deck using the rule that there can be only one of any card that isn't a basic land). Initially Frank was inclined to try to build something with [Mystical Teachings](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) and [Gifts Ungiven](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven), but soon he discovered that playing a deck such as this left his opponents with too much time, in which the overall quality divide between his deck and those of opponents would become too apparent. Frank had decided that he needed to do something a little faster, and this was his answer.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: e182cce28df357ef0555df8f0208423447683997241a55e5916a3e4ccedee0f5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/993a.jpg)*Laurie Dunning*
+![](https://i.ormos.uk/3c/70/3c7048a728ab00749778235ff2da49f15d921702180d7c01f7cd4ff1c5c24391.jpg)*Laurie Dunning*
 
 **First Grinder**
 

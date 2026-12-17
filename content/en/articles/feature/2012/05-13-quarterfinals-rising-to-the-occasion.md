@@ -61,7 +61,7 @@ archive_source:
   sha256: 36f11e32a7a0389c6897eb260833a005f817388d93a847b18844a5dad916658c
 render_recovery: []
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf3)
 
   
 [Naoki Shimizu  
@@ -76,7 +76,7 @@ Denniz Rachid
 Ken Yukuhiro  
 (Reanimator)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/sf1)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/sf1)
 
   
 [Gaudenis Vidugiris  
@@ -91,7 +91,7 @@ But Rachid has a tough road ahead of him, beginning with Grand Prix Kobe finalis
 
 Now Yukuhiro might not be a household name outside of Japan yet, but it's only a matter of time before that changes. Both Shuuhei Nakamura and Yuuya Watanabe have confidently stated that Ken Yukuhiro is Japan's "Next Big Thing", and a Top 8 here certainly seems to vindicate that assertion.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_rachid_vs_yukuhiro.jpg)
+![](https://i.ormos.uk/d8/6e/d86ed04b200ddd9d122a881edb4af976cc1c52426eded3ffd2c28c334c30c027.jpg)
 
 *While Denniz Rachid has locked up Platinum in the Pro Player's Club, his opponent Ken Yukuhiro is making a name for himself outside of Japan.*
 
@@ -111,7 +111,7 @@ When a second [Unburial Rites](https://web.archive.org/web/20120513000000/https:
 
 On his next turn, Yukuhiro cast another [Fiend Hunter](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter), exiling his own [Angel of Glory’s Rise](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+239993). Once [Fiend Hunter](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter)'s enter the battlefield ability resolved, he then sacrificed the [Fiend Hunter](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter) to his [Falkenrath Aristocrat](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat), giving the vampire +1/+1 and returning his [Angel of Glory’s Rise](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+239993) into play. Once the [Angel of Glory’s Rise](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+239993) came back, its enter the battlefield ability returned [Fiend Hunter](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter) to play, which in turn removed the [Angel of Glory’s Rise](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+239993)...
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_yukuhiro2.jpg)
+![](https://i.ormos.uk/bd/83/bd83ef6d4b1cb9a6faa617ca92b79834691c2d9245c96ed21dfb06b7b0131906.jpg)
 
 *Oh? Is this a loop that I have going here?*
 
@@ -137,7 +137,7 @@ A [Mayor of Avabruck](https://web.archive.org/web/20120513000000/https://gathere
 
 After a couple of big attacks left him at 6 life, Yukuhiro cast a [Blasphemous Act](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act), and while it was still on the stack he sacrificed his [Borderland Ranger](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger) to make [Falkenrath Aristocrat](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat) indestructible.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_rachid.jpg)
+![](https://i.ormos.uk/f1/ce/f1ceeac51e7899f9b2204c24343d1e845c898e2be5642c5fe3e80940f4301751.jpg)
 
 *Rachid forces Yukuhiro to pull the trigger on his sweeper spell.*
 
@@ -165,7 +165,7 @@ At this point, Rachid desperately hoped to draw something relevant so he could p
 
 After the two players passed their turns back and forth for a while, Rachid drew a [Druid's Familiar](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid%27s+Familiar) and a [Gavony Township](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Township) that allowed him to kick his offense into high gear, and he threatened to end the match in a hurry...
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_yukuhiro1.jpg)
+![](https://i.ormos.uk/f6/33/f633d12879bbe397651aae736156b0ab93c18881dcb80c4b12dec3874cd57561.jpg)
 
 *Yukuhiro contemplates how to counter Rachid's aggressive Humans deck.*
 

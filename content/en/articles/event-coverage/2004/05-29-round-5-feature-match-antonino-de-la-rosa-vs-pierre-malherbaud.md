@@ -44,7 +44,7 @@ archive_source:
   sha256: 21254e8bec7612c7e5a666ac7a6f3e2a7108f03546bacb0b3e895aec02defd2d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm4_1.jpg)
+![](https://i.ormos.uk/0e/a4/0ea4e6344ef64234afa965aa13994398d0fc9027921b251b8023203df833c5b5.jpg)
 
 During shuffling Antonino asked Pierre what he thinks of the format to which Pierre just shrugged and replies:" I quit playing magic a couple of months ago so I have no clue. I didn't even playtest."
 
@@ -65,7 +65,7 @@ In between games Antonino askes if Pierre likes his matcup to which Pierre start
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm4_2.jpg)
+![](https://i.ormos.uk/b8/84/b88488b4d202e5f499086603b0997b69632bb2aa29804eedcc610f97ab3fd3ab.jpg)
 
 Unlike game 1, things started off a bit slower this game with no turn 1 plays by either player. Again [Vernal Bloom](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vernal+Bloom) comes down turn 3 for Antonino with the help of a [Rampant Growth](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) this time. Pierre has a sweet Goblin opener with a Piledriver and a Warchief. Again Antonino did have an answer though in [Pyroclasm](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm).  
  Antonino gets a little aggravated when Pierre is able to rebuild his forces after the clasm and once more the American from Italy fails to draw any business, either [Triskelion](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) or [Tooth and Nail](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail). A couple of turns later, and some little Elves, the Goblins have taken the match for Pierre Malherbaud.

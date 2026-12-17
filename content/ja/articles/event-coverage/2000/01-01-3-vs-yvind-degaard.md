@@ -44,7 +44,7 @@ archive_source:
   sha256: c8b2940eb318dbb871cd673ec88c7fef89a6df9220e416543f32ff801198e732
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/926.jpg)*Øyvind Ødegaard vs. Masaya Mori*
+![](https://i.ormos.uk/70/4b/704b796f1857bc8d595d8e7f27f8dfa94f79301d5100f2dafe86ee1755fa6cd1.jpg)*Øyvind Ødegaard vs. Masaya Mori*
 
 森は今回の日本勢の多くが選択している Turbo-Taxi。  
  対するノルウェー王者の Ødegaard は典型的な Fires だ。  
@@ -54,7 +54,7 @@ Gary Wise 曰くでは「 APAC Championship でのガンスリング用に森雅
 
 ### Game 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/925.jpg)*Øyvind Ødegaard*
+![](https://i.ormos.uk/7d/3c/7d3c9caa76144624eee2806cd52acbff9dc73ea00c3fb8c1ba2dad3449c7195a.jpg)*Øyvind Ødegaard*
 
 Rishadan Port が森の青マナを拘束しつつ、お互いが黙々とマナを展開することに終始した最序盤。Ødegaard は 2 体の Llanowar Elves を展開して森にプレッシャーをかけつつ、手札のさらなる脅威をいかに通すかを模索すべくやや長考気味。
 
@@ -72,7 +72,7 @@ Spontaneous Generation を引き当てた森はこれでビートダウンを開
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/924.jpg)*Masaya Mori*
+![](https://i.ormos.uk/1c/ae/1caedc7446fa52be74d20f8cc6c0596ef209077ac1adc368c73de661479e83d2.jpg)*Masaya Mori*
 
 Øyvind が Karplusan Forest から Llanowar Elves という素晴らしい立ち上がり。さらに 2 ターン目に Yavimaya Barbarian と Birds of Paradise を召喚と続け、3 ターン目にも Blastoderm をサモン･･･というお約束の鬼回りモードを見せつけた。森はなんとか 3 ターン目の Blastoderm だけは Accumulated Knowledge からの Foil（ピッチ）で対処したのだが、4 ターンに Ødegaard がトップデッキした「二号機」は通さざるを得ない。  
  いかにも森雅也には辛そうな立ち上がりとなってしまったものだが、そこからの森のドローは完璧だった。  

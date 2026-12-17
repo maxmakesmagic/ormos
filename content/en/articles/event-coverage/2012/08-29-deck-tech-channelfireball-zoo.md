@@ -138,7 +138,7 @@ The team came to the conclusion at some point that there would be a number of [L
 
 That led them fairly early on to realize that the [Delver of Secrets](https://web.archive.org/web/20120829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delver%2Bof%2BSecrets) decks, especially the ones packing [Geist of Saint Traft](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), would be vulnerable to the two-damage sweeper as well as to [Liliana of the Veil](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil). That particular pair gave those decks a catch-22: either play around [Pyroclasm](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) and play into Liliana's black-mana infused hands, or play around Liliana and get decimated by [Pyroclasm](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm). 
 
-![Liliana of the Veil](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana+of+the+Veil)![Pyroclasm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroclasm)
+![Liliana of the Veil](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana+of+the+Veil)![Pyroclasm](https://i.ormos.uk/9b/cb/9bcb04b532d753aafc1d5b00f41a573928525a1d61815b1d85944a78452ac273.jpg)
 
  *Door No. 1 or door No. 2?* 
 

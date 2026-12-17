@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Both of these teams have female players and they're paired against each other on Table 5 on the next-to-last round of the tournament.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/887.jpg)
+![](https://i.ormos.uk/75/67/7567c65112f369abb27e859c886c246a50ea67c283007be74e741bd52d9a73a6.jpg)
 
 Apprentice's Nobutoshi Yamazaki opened the first pack, taking an [Urborg Emissary](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg+Emissary), giving a [Shivan Emissary](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Emissary) to teammate Takahisa Yamaguchi. Poor Shark's Masahiro Kuroda got a [Benalish Heralds](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benalish+Heralds) as the third card, suggesting a white control deck.
 

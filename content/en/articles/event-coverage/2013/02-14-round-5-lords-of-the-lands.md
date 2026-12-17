@@ -57,7 +57,7 @@ Gleicher was on the [Bant](https://web.archive.org/web/20130214000000/http://gat
 
 On, and both were sitting on comfortable 3-1 records coming into Round 5.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r5_gleicher_v_levy.jpg)  
+![](https://i.ormos.uk/b9/bc/b9bc0db4025abf413070b773f150b9fd5a02e8b448fa9ba4023e6dc35f923afd.jpg)  
 *David Gleicher and Raphael Levy put their [Bant](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant) decks to the test. Would Gleicher's [Nephalia Drownyard](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nephalia+Drownyard) leave Levy in a drought of cards, or would Levy's [Kessig Wolf Run](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run) lead the charge?* 
 
 It appeared as if we were in for a bit of a marathon in this matchup. Both players had plenty of ways to gain life and plenty of control elements. Gleicher even had access to [Prime Speaker Zegana](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prime+Speaker+Zegana), which I was, admittedly, a bit excited to see in action.
@@ -98,7 +98,7 @@ Levy attacked in with his two [Beast](https://web.archive.org/web/20130214000000
 
 With Gleicher still on two cards, Levy had to do some math. He wanted to [Sphinx's Revelation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), but with only 16 cards left in his deck, he couldn't necessarily do it for the maximum amount. Attempting to sequence his turns, Levy chose to draw a modest four cards.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r5_gleicher.jpg)  
+![](https://i.ormos.uk/fe/6b/fe6bc66373a30846983c9b929f7fe91c8b31a7f0b5187b847c552e77188c2649.jpg)  
 *Gleicher's lands begin to do their work, leaving Levy without his much needed [Kessig Wolf Run](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run)s.* 
 
 Another attack brought about another [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel), snagging the [Beast](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast) token, but leaving the Thragusk to break through. [Detention Sphere](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) then moved the Angel out of the way, leaving Levy free to attack.
@@ -145,7 +145,7 @@ So, basically, everyone had mana.
 
 Levy used his mana to cast a [Thragtusk](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) while Gleicher took to the air with [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) and the long-promised [Prime Speaker Zegana](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prime+Speaker+Zegana). Drawing four cards, Gleicher suddenly found himself in very good position, as another [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) in hand could easily serve as an [Opportunity](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunity) at a moment's notice.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r5_levy.jpg)  
+![](https://i.ormos.uk/12/8d/128d187ea5faced7a773aaf0f591ae4d3d7211a29c1fc2ef6499b15afec1c461.jpg)  
 *Levy's [Kessig Wolf Run](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run)s let him get aggressive when he needs to be.* 
 
 Seeing his long game slipping away, Levy got aggressive. He attacked his [Thragtusk](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) into Gleicher's board with [Kessig Wolf Run](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run) available, trading it with Gleicher's [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) and passing the turn after casting [Centaur Healer](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Healer). He even followed up with [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) on Gleicher's next end step.

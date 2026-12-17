@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a726.jpg)「いやあ、この人スゴイんですよね、確か？」 …とボケを忘れない安藤。強豪揃いの卓の中でクラッシャーを演じただけあってデッキはそれなりに強そうだ。
+![](https://i.ormos.uk/68/f9/68f9d06872023c8dc59e70ec65e1b34f51855d811dc4ff194f97aa2f30882ff2.jpg)「いやあ、この人スゴイんですよね、確か？」 …とボケを忘れない安藤。強豪揃いの卓の中でクラッシャーを演じただけあってデッキはそれなりに強そうだ。
 
 Zvi Mowshowits 、Scott Johns、Steve OMS 、そして Alex Borteh とまさしく軍人縛りの試練のファーストドラフトとなったわけだが、ここまでその苦難の道を 2-1 としているわけで、期待したい。
 
@@ -76,7 +76,7 @@ Borteh は《セファリッドの家来/Cephalid Retainer》に《霊力/Psioni
 
 トップデッキとは露知らず、ともかく打開策を模索しようと《集中/Concentrate》する Boteh。そこから《異形の這うもの/Frightcrawler》を召喚した。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a727.jpg)勢いづいた安藤はここから押せ押せモード。  
+![](https://i.ormos.uk/16/fd/16fd054419a6251d8d7a2c9496017313e6eed1d2ea63af3ef3582352f823db43.jpg)勢いづいた安藤はここから押せ押せモード。  
  起動した 1 体の《セファリッドの物あさり/Cephalid Looter》以外で安藤フルアタック。  
  そう決断させるだけのハンドが 2 体の Looter によって安藤にもたらされていたのだ。
 
@@ -98,7 +98,7 @@ Borteh の《苦悩/Afflict》も《避難/Shelter》し、《非物質化/Demat
 
 Borteh が《夢繰り/Dreamwinder》を展開した返しにも《聖餐式/Divine Sacrament》をエンチャントし、ビートダウン路線に鞍替えした Borteh が《樹上の歩哨/Treetop Sentinel》を召喚するも、《天使の壁/Angelic Wall》を出してガッチリ対応。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a728.jpg)
+![](https://i.ormos.uk/c2/2c/c22cd41f7b4d6db9d0a5a397cb9924f57cce9f2789eda3787bd1f6dd98570b21.jpg)
 
 Borteh は《セファリッドの家来/Cephalid Retainer》を召喚しつつこの《壁》を《霊気の噴出/AEther Burst》でバウンスし、アタック。安藤はそれを見届けた上でハンドから《霊気の噴出/AEther Burst》。言うまでも無いことだが、ジャンケンと同じで《焚きつけ/Kindle》系スペルは後だしが圧倒的に優位なのだ。ともあれ、安藤は《夢繰り/Dreamwinder》と《セファリッドの家来/Cephalid Retainer》をバウンス。その上で《くぐつ師/Puppeteer》を戦線に加えたのだった。安藤はさらに 2 体目の《尊い癒し手/Hallowed Healer》までを召喚し、防御基盤を安定させたのだった。
 

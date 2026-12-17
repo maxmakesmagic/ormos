@@ -86,7 +86,7 @@ render_recovery:
 ---
 Masahiko Morita really wants this win. He came close in Shizuoka, but couldn't convert. Nevertheless, his presence at the final table in two limited Grand Prix speaks volumes about his skills. And speaking of volumes, you'd need them to catalogue the accomplishments of Alex Shvartsman, who has more Top 8's than fingers. Shvartsman's deck is powerful, but he believes the matchup to be close.
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/881.jpg)
+![](https://i.ormos.uk/2b/a5/2ba5e3ac7277e32a2d644fa8c686aab15f8eae2b45c05736e68a85949dbdca9a.jpg)
 
 Shvartsman won the die roll and chose to play. His opening hand wasn't great, but it got a lot better when Morita mulliganed. He found a swamp on the third turn to go with his Mesmeric Fiend. He saw that Morita had Morbid Hunger, Last Rites, Fledgling Imp and Gravegouger. He robbed him of the Rites.
 
@@ -100,7 +100,7 @@ Morita realized that waiting was no longer an option. He attacked all out. Shvar
 
 But Morita wasn't done! He played Nostalgic Dreams for three, getting back the Burst, Rabid Elephant and Werebear. Shvartsman's Gravegouger showed up a turn too late. This time the Muscle Burst cost Shvartsman his Narcissism. Then he drew two successive lands, and the Rabid Elephant did him in.
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/880.jpg)
+![](https://i.ormos.uk/54/45/544596d3a7ba7e5024f9afd3b664ba62fbcb3c30e4861744a35a28524b14f82a.jpg)
 
 Shvartsman's green splash was unkind to him again in game two, giving him both of his forests and no islands. However, he had an Egg to enable a Balshan Collaborator, and it coincidentally got him a Tainted Isle. His Gravegouger never got to hit, because Morita had made a Springing Tiger.
 

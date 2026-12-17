@@ -74,7 +74,7 @@ As the rifts of *Planar Chaos* splinter the timeline into countless alternate re
   
   
 
-![Body Double](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Body+Double)
+![Body Double](https://i.ormos.uk/93/4b/934b113a4181a4a72e6ef356da1bacf91e5b0bce772a42bde634c675fea48b00.jpg)
 
 ![Enslave_640](https://i.ormos.uk/9f/a2/9fa2b30662fb8999917357f396c28969140fddb7bfd5901b5e54ccb71a54a802.jpg)  
 *Enslave art by Zoltan Boros & Gabor Szikszai*  

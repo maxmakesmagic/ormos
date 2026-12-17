@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Gary Wise* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBA00/994.jpg)
+![](https://i.ormos.uk/78/db/78db7a6c4479704ad59d9548f09e32b0c495d71313144cf68d2571f3acd915a3.jpg)
 
 Games transcend language. That's the lesson this weekend's Grand Prix Buenos Aires teaches us. Being held in the majestic *Centro Cultural Borges* in downtown Buenos Aires; speakers of Spanish, Portuguese and English have gathered to compete for the title of Grand Prix Champion, 8 qualifying spots for PT Tokyo and a cash prize of US$25,000. 
 

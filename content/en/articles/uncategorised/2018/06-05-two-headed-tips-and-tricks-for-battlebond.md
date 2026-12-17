@@ -106,7 +106,7 @@ Similarly, some cards shine brighter when there are more opponents than usual. O
 
 *   [![Zndrsplt's Judgment](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zndrsplt%27s+Judgment)](https://web.archive.org/web/20180605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zndrsplt%27s+Judgment)
 *   [![Virtus's Maneuver](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Virtus%27s+Maneuver)](https://web.archive.org/web/20180605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Virtus%27s+Maneuver)
-*   [![Seedborn Muse](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seedborn+Muse)](https://web.archive.org/web/20180605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse)
+*   [![Seedborn Muse](https://i.ormos.uk/82/35/823505da37f8655a345389a3f9608fb226df48d4cf54c7eb610538e6223d13d3.jpg)](https://web.archive.org/web/20180605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse)
 *   [![Azra Bladeseeker](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azra+Bladeseeker)](https://web.archive.org/web/20180605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azra+Bladeseeker)
 *   [![Regna's Sanction](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Regna%27s+Sanction)](https://web.archive.org/web/20180605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regna%27s+Sanction)
 

@@ -278,7 +278,7 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20090204000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akrasan+Squire)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sigiled+Paladin)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
@@ -401,7 +401,7 @@ Sort by:
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steward+of+Valeron)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul%27s+Fire)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caldera+Hellion)
 
@@ -523,7 +523,7 @@ Sort by:
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Esper+Panorama)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Esper+Charm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Punish+Ignorance)
@@ -751,7 +751,7 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20090204000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jungle+Shrine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Covenant+of+Minds)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
@@ -989,10 +989,10 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20090204000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sigiled+Paladin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elspeth%2C+Knight-Errant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlegrace+Angel)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jungle+Shrine)
 

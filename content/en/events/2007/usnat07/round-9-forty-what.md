@@ -124,7 +124,7 @@ After shuffling Thomas' deck, Craig remarked, "Alright, this time you actually d
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R9_Krempels.jpg">&#10;      </div>&#10;      <div>&#10;        <i>That's our Krempels!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e6/d9/e6d9f9ca1ce25283ba52c3b9ade802562d18ad411ec55f6299fe4015f1f61f6d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>That's our Krempels!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Craig began the second game with a turn-two Blightspeaker, which Thomas matched with a Dunerider Outlaw. Mindstab got suspended on the Doctor's side a couple of turns after he would have liked it, but what can you do? When Thomas used Erratic Mutation to clear the way for his Outlaw, Craig con only take solace in the fact that it sent a Grave Scrabbler to the bottom of Thomas' deck.
 
@@ -147,7 +147,7 @@ For the final game, Craig started out with a nice curve featuring Essence Warden
 
 Craig's little army went into the red zone, and Thomas stuck his Artist in the path of Craig's Essence Warden before activating it. He chose to diversify his mana and lost an Island to gain another Swamp and a Mountain. Craig finished his turn with a suspended Corpulent Corpse and a suspended Giant Dustwasp. Thomas's many lands allowed him to drop a Sol'kanar the Swamp King on turn four, which was sure to give Krempels some trouble. All Craig could do was give it a case of Feebleness and pass the turn. Thomas showed why he wasn't afraid of the Mire Boa by playing Nightshade Assassin to kill it. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R9_Drake.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Drake keeps his head despite the added pressure of the Feature Match area.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/59/99/5999c828ff8436bb770375e99eb777d17eba53d699a5a5d3ac293d5f1f7065ba.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Drake keeps his head despite the added pressure of the Feature Match area.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Craig was unable to play a fifth land and was forced to just drop a Citanul Woodreaders without the kicker to hold off Thomas' army. When Thomas played a Brain Gorgers, though, he gained a guy that the Woodreaders couldn't really stop. Craig played a Mana Skimmer to jump in the way, but Thomas wasn't having any of that. He immediately Death Rattled the Skimmer and sent his swampwalking King and the Gorgers in to knock Craig to 10. Craig did get to have the pro-black Dustwasp come onto his side to help with the Gorgers, but that still left Thomas with a three-powered swampwalker.
 

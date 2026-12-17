@@ -58,7 +58,7 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/spnat04/fm9_1.jpg)
+![](https://i.ormos.uk/73/2c/732c1b351d0026f29cac184b137feb881cd44968c9b29619759828b1f2c44372.jpg)
 
 La novena ronda comienza bien entrada la noche, son las 21:53, y continua el incesante calor que ha afectado a todos los jugadores y jueces durante todo el día. Tanto Josep como Raúl llevan un draft en el que cuentan partidas por victorias. Sin duda vamos a asistir a un match espectacular. Que se retrasará unos minutos porque hay revisión de mazos a cargo de los jueces.
 

@@ -287,7 +287,7 @@ render_recovery:
 ---
 ### Round 12: Steven Gouin vs. Mathias Veron
 
-![](http://www.wizards.com/sideboard/images/frnat04/fm12_1.jpg)
+![](https://i.ormos.uk/6f/d1/6fd19ec1425561428f32450483f2b5a083b6b53f27d9439804e657e4333b239b.jpg)
 
 Both of these players were on 25 points facing the simple math that if they won they were in, but anything less would certainly knock them out. With everyone above them on 27 or more points intentionally drawing, this was the only match playing where both people could make it in. They were both playing affinity.
 
@@ -303,7 +303,7 @@ Mathias Veron 1 - Steven Gouin 0
 
 For the fourth game in succession Steven had to mulligan a totally unplayable opener. He had another fantastically bad six card hand, with two Furnace Dragons and no red mana. He started with a turn 2 Worker and Frogmite - the Worker having been drawn that turn, Veron had a Ravager and Ornithopter on his second turn, and another Ravager and a Frogmite on his third.
 
-![](http://www.wizards.com/sideboard/images/frnat04/fm12_2.jpg)
+![](https://i.ormos.uk/ed/1f/ed1f0b0966adcda60ad90d01313aaa0b6b527c4df2512d713f9994fc70d5a070.jpg)
 
 Gouin played an Ornithopter and said go. Veron dropped a Cranial Plating, two Myr Enforcers and attacked. He forgot to activate his Blinkmoth Nexus before declaring his attack, but it wasn't overly relevant. Gouin chumped one of the Ravagers to stay alive for a turn, but couldn't do anything useful since he was a long way short of casting a Furnace Dragon. Mathias attacked with everything and Steven chumped with all of his remaining creatures, untapped and conceded.
 

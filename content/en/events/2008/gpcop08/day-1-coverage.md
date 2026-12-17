@@ -118,7 +118,7 @@ render_recovery:
   - Swamp
   occurrences: 253
 ---
-![](https://www.wizards.com/sideboard/images/gpcop08/venue-shot.jpg)
+![](https://i.ormos.uk/bf/f6/bff65da2f327557c845db9d74d2c3a1c2142429dddd466fa9ad2ff126837dbf0.jpg)
 
 Day one of Grand Prix Copenhagen is at an end!
 
@@ -144,7 +144,7 @@ If you want to be a spectator for the final day of Grand Prix Copenhagen, you ha
 
     *by Tim Willoughby*
 
-![](https://www.wizards.com/sideboard/images/gpcop08/gether.jpg) Some formats are faster than others. Tempest block, between shadow and a variety of aggressive threats, was very quick. With Saga in the mix, games got down to a very few turns, but potentially longer games as people took time to go off in any manner of obnoxious ways.
+![](https://i.ormos.uk/1b/82/1b8295d093d5a792ae477f9047116d2b70d4d6aca580a7a6099cfde4c9435055.jpg) Some formats are faster than others. Tempest block, between shadow and a variety of aggressive threats, was very quick. With Saga in the mix, games got down to a very few turns, but potentially longer games as people took time to go off in any manner of obnoxious ways.
 
 Talking about the format with our head judge Adam Cetnerowski, he was enthusiastic about the format from a timekeeping perspective. With the red deck in the format stopping people from being too ponderous in their control options, we had results running in within 10 minutes of kickoff, and coming in swiftly all round.
 
@@ -177,7 +177,7 @@ Finding the royalty to rise above the common herd is going to be tough here at t
 
 "Both... better safe than sorry!"
 
-![](https://www.wizards.com/sideboard/images/gpcop08/Kenny-Oberg.jpg)
+![](https://i.ormos.uk/8c/e2/8ce235302cfa7d762ab71f16580898e33886b6d2b5ff921b5c97998837deca7f.jpg)
 
 Kenny Oberg was pretty happy about his position. While the Swede has not yet achieved a GP top 8 (he missed out on tie-breaks in Stuttgart), he sat down to the feature match area confident in himself and his deck.
 
@@ -203,7 +203,7 @@ Rasmus flashed a Cryptic Command to bounce a land. This would leave Kenny unable
 
 Rasmus Sibast 1 – 1 Kenny Oberg
 
-![](https://www.wizards.com/sideboard/images/gpcop08/Big-Oots-gets-ready-to-play.jpg)
+![](https://i.ormos.uk/f7/b1/f7b14bc3ac0b129e8f2986d281f0f1c28b0b2a588505ac00d5c0065c57aadcfb.jpg)
 
 For the third game, each player had a suspended Ancestral Visions. The difference though, was that Rasmus had a second, while Kenny was busy putting counters on a Dreadship Reef. Sibast tried to evoke a Mulldrifter, only to see Rune Snag from his opponent. 
 
@@ -243,7 +243,7 @@ Having seen the final results like Ballynock Cohort and Glamer Spinners, it is c
 
 The latest thing that I will be bringing out at future events is my newly done up laptop, with a Jesper Ejsing original on it. Stage one got done today, and stage two will likely be finished tomorrow. Tune in then to see the finished work, along with some words from the other artist here this weekend, Jim Nelson.
 
-![](https://www.wizards.com/sideboard/images/gpcop08/Glamer-Spinners.jpg) 
+![](https://i.ormos.uk/be/fb/befb7a58b13d9301b99d4b21e537e6e061dff5826fa86d8a48b05a6a0e274c1f.jpg) 
 
   
   
@@ -275,7 +275,7 @@ Saito-san dropped Magus of the Moon, which was left un-countered by Ruel, who in
 
 Olivier Ruel 0 - 1 Tomoharu Saito
 
-![](https://www.wizards.com/sideboard/images/gpcop08/three-beats-two.jpg)
+![](https://i.ormos.uk/da/7c/da7cea94e579a817a2ab36c76d374f4ab4198ceb6fc4162a8520c8a844f6473e.jpg)
 
 Both players appearently had a sideboard plan for this particular matchup as they sideboarded quite a bit, briskly preparing for game 2.
 
@@ -376,7 +376,7 @@ Red Deck Wins 120
 
 Round 7 saw two of the 3 Japanese players in the tournament playing each other on the top table. Neither requires much introduction, save to say that each is playing a deck that has served them well in recent events. Shuhei is very much the Elf Master, while Saito is quickly making a name for himself as the latest in a long string of great Red Deck Wins players. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpcop08/Nakamura-master-of-elves.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nakamura - Master of Elves</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/56/ff/56ffa0b41502abced46329320275842208cbf9ff090cd59860a04f5fa19b726b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nakamura - Master of Elves</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Shuhei had a mulligan but led off with a Llanowar Elves off Pendelhaven regardless. Saito killed off the mana elf with a Skred, and had a Magus of the Scroll to follow up with. While Shuhei played out Wren's Run Vanquisher, it was out-sized by Ashenmoor Gouger from Saito.
 
@@ -394,7 +394,7 @@ Just as suddenly though, Game 1 was all over. A Demigod of Revenge off the top t
 
 Tomoharu Saito 1 - 0 Shuhei Nakamura
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpcop08/Saito-the-burninator.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Saito - The Burninator</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ef/8f/ef8fe9f7da119804ab409a02eadf67802c2509cf7ebccf18488e2a6a89c899db.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Saito - The Burninator</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Nakamura had his Llanowar Elves start, but again couldn't capitalise on it as much as might have been his want, with a quick Skred coming from Saito. A pair of Magus of the Scroll came from the Player of the Year, while the current leader in the race for this year (Nakamura) had a Tarmogoyf as a 2/3 to fight back with. It was killed by Flame Javelin, but soon replaced with a second.
 
@@ -415,7 +415,7 @@ Tomoharu Saito wins 2 - 0!
 
 **How do you feel about the new Pro Tour announcements?** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/bf/b2/bfb224000b1886815bfdf008ae59080599275294d705298c5e69773d6330f3fe.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpcop08/Saito-plays-it-cool.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpcop08/Frank-is-level-hunting.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <p>&#10;        <b>Shuhei Nakamura</b>&#10;        <br> Kyoto!!! Just 30 minutes from my house! Now you get to see what I'm like when I have slept!</p>&#10;    </td>&#10;    <td>&#10;      <p>&#10;        <b>Tomoharu Saito</b>&#10;        <br> Honolulu again! Segoy! I hope no storms though this time. Maldives next?</p>&#10;    </td>&#10;    <td>&#10;      <p>&#10;        <b>Frank Karsten</b>&#10;        <br> Honolulu?!? I need to make sure I lock up level 5!</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/bf/b2/bfb224000b1886815bfdf008ae59080599275294d705298c5e69773d6330f3fe.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/fd/a9/fda915e5c4f848352f1c356eb1ad9e764fbd7c20d55bddd63f69b3cf059fcbdf.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3d/72/3d7232ada5df88a8c4425ee39644538ca0c0d417c614aa3496ce43b2faf39930.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <p>&#10;        <b>Shuhei Nakamura</b>&#10;        <br> Kyoto!!! Just 30 minutes from my house! Now you get to see what I'm like when I have slept!</p>&#10;    </td>&#10;    <td>&#10;      <p>&#10;        <b>Tomoharu Saito</b>&#10;        <br> Honolulu again! Segoy! I hope no storms though this time. Maldives next?</p>&#10;    </td>&#10;    <td>&#10;      <p>&#10;        <b>Frank Karsten</b>&#10;        <br> Honolulu?!? I need to make sure I lock up level 5!</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
   
@@ -440,7 +440,7 @@ When I'm 65? Well, no, we won't, because for Sunday play only the Top 64 will be
 
 Raphael Levy and his Red Deck Wins was facing off against Gabriel Nassif, who sported a white/blue Reveillark deck, tweaked to become something of a Nassif special, including such elements as Archon of Justice in the sideboard, and a great deal more than the typical amount of counterspells and bounce. Nassif is rather pleased with this deck for the format. When Nassif is happy with his deck, everyone has to worry.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpcop08/Raph-is-ready.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Raph is ready</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2a/1a/2a1a807a79ce25d7365c182f258519b4d15b13fdc2ff0440d8210de76c4710e4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Raph is ready</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The first game started off with pure action, as Levy tried Ashenmoor Gouger twice with both being hit by Rune Snag. Nassif spent his first couple of turns suspending Ancestal Vision and playing Prismatic Lens together with a Mulldrifter, who stood aginst Levy's 1/1 Figure of Destiny.
 
@@ -452,7 +452,7 @@ Raph deeply pondered his next move and replayed the Figure of Destiny. He charge
 
 Levy decided to try to match Nassif's high broken flying creature-count with a second Demigod of Revenge, who got accepted by Nassif. At first, Levy hesitated to attack, but after a while in the think tank he decieded to do so, and he barged into the red zone with two Demigod of Revenge and a 1/1 Figure of Destiny. Nassif played Boomerang on one of the enormous fliers and blocked the Kithkin with his Reveillark. When the dust had cleared, Nassif was down on 10 life.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpcop08/Nassif-is-steady.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nassif is steady</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/09/29/09299900b5bdc84d56992d2b7a6748f9b5bc66c6f3e1741220dbd81782c53adb.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nassif is steady</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Nassif attacked Levy down to 8 and gained two life for himself with a Aven Riftwatcher. Levy tried a Demigod of Revenge again, but when Nassif Cryptic Commanded it, Levy scooped up the cards.
 
@@ -485,7 +485,7 @@ Attacks from Stan's Mutavault took Saito to 18, and rather flummoxed the Japanes
 
 Stan van der Velden 0 - 1 Tomoharu Saito
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpcop08/Stan-V-can-he-win-it-all.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Stan V - Can he win it all?</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9e/6f/9e6f89589e7b113c8b7e6caccb005a37515dc6483587679054e67894442c0060.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Stan V - Can he win it all?</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 On the play in game 2, Stan had a little smirk as he surveyed his opener. He kept it, and after a little thought led with a Thoughtseize. Skred, Magus of the Scroll and Figure of Destiny were his options, and Stan seemed happy to take the Kithkin that had done him wrong in Game 1.
 
@@ -505,7 +505,7 @@ Attacks from Stan took Saito to 8, while he himself was on 13. 8 soon became 4, 
 
 Stan van der Velden 1 - 1 Tomoharu Saito
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpcop08/Saito-can-read-your-mind.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Saito can read your mind</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9b/13/9b130caf736738e4ae3ecdf3ad4a799df99a8805cf94f6be5a83dbe16789b6c1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Saito can read your mind</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 On the play, Saito was a quick keeper, and played Figure of Destiny with a small smile. The battle was on. He made it a 2/2 on turn two, and attacked, playing a Magus of the Scroll, who if nothing else would prove insurance against Smallpox for his other beater. Stan's first play of the game was Augur of Skulls, which declined to block Figure of Destiny given the opportunity.
 

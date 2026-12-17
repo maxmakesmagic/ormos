@@ -175,7 +175,7 @@ render_recovery:
   - Wirewood Lodge
   occurrences: 161
 ---
-![](http://www.wizards.com/sideboard/images/gpphi02/a986.jpg)
+![](https://i.ormos.uk/36/21/36210f83c69960b71391975ed0985fef94a0b608c9e9d7cea3d6d6415e72d0b8.jpg)
 
 A few years ago, when word got out that then-editor of the Sideboard Omeed Dariani was going to recruit some of his writer buddies from Star City Games to come and cover pro-level events, most people agreed it made sense. After all, folks like Anthony Alongi can (a) understand the game and (b) write well, so the policy seemed like a perfect fit.
 
@@ -199,7 +199,7 @@ As they shuffled, Horowitz asked, "Didn't you used to write? Isn't this like you
 
 A moment later, Paul Jordan, playing at the next seat down, looked at Josh and asked, "Is this a real tournament match? Shouldn't you have a computer?" Oh, to be so unfairly typecast.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a988.jpg)
+![](https://i.ormos.uk/fd/a9/fda92bae14c781646641250a5bf676578e9adec36db6fae2a0503ef52e2c900d.jpg)
 
 Josh came out strong in Game 1 with Goblin Sledder and Sparksmith. Horowitz made the dangerous Wretched Anurid (Is the card good or no? The jury is still out...). Josh played a face-down Spined Basher and passed.
 
@@ -217,7 +217,7 @@ Josh played his first creature on turn five, the saucy Tephraderm.
 
 "Shock, Tephraderm. Quite the curve," commented spectator Kurt Hahn.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a987.jpg)
+![](https://i.ormos.uk/34/67/3467fba7a9c315b7d1a8de9014a5dcd8a535effa254f2641e61157ffe2e793b8.jpg)
 
 Horowitz had a Pacify for the red Beast, and Bennett was all fr0wnz. Bennett summoned and served with an Aravax, hoping to come out ahead in a theoretical damage race.
 

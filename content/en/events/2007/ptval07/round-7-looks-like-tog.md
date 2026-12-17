@@ -87,7 +87,7 @@ Both players came into this round at 16 points, and needed at least a win and tw
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/r7fm_Herberholz_Lybaert.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mark Herberholz and Marijn Lybaert could hardly be more different, but they share a drive to succeed in Magic.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/26/d4/26d43351de870783d1bfcb40105a2eded9db3764925027b86fc69f5e697c936c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mark Herberholz and Marijn Lybaert could hardly be more different, but they share a drive to succeed in Magic.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Heezy won the die roll and kicked of with Swamp into Duress on turn one and again on turn two. He saw Sensei's Divining Top, Living Wish, Collective Restraint, and Duress. "Looks like Tog," quoted Heezy as he noted down the contents of Marijn's hand and stripped the Belgian of Sensei's Divining Top and Living Wish. A third Duress revealed that Marijn had drawn only land and was now left with a single Duress as his available spell. That Duress revealed Molten Rain and Seal of Fire in Heezy's hand, and the way was clear for Marijn's freshly drawn Living Wish.
 

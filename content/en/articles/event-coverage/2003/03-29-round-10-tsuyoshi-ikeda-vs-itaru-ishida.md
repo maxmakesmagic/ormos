@@ -44,7 +44,7 @@ archive_source:
   sha256: 517d0054580d156e1b23db9c9058df85546dc2d463f555e18187cf3637fc5c57
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkyo03/a939.jpg)
+![](https://i.ormos.uk/df/47/df474560c706340f3ccd71a220882212d71aedb4492d2d0ff75fc206e750edbb.jpg)
 
 Tsuyoshi Ikeda is a pro from way back, often seen in the company of his boys from shop-fireball. At the Venice Masters Gateway they came within one match of adding another Japanese team to the action. Opposite him is another Team Masters mainstay, Itaru Ishida, the quiet mastermind behind Panzer Hunters. Ikeda is with red-green, and Ishida is running a black-green build with two [Death Match](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Match)es but no Symbiotes to take advantage. 
 
@@ -60,7 +60,7 @@ Ishida 1 – Ikeda 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkyo03/a940.jpg)
+![](https://i.ormos.uk/1a/16/1a16f0a5084fb6c92a2500914e71a033b937b68ea0e6e7d92c253e5d752b5577.jpg)
 
 Ikeda led Game 2 with [Stonewood Invoker](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewood+Invoker). Ishida matched with [Withered Wretch](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withered+Wretch). They traded, and Ikeda made a morph. Ishida's only play was [Wirewood Elf](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf). Sure enough, Ikeda had [Skirk Commando](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Commando) to get rid of it. Ishida cycled [Death Pulse](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Pulse), but still found no fourth land.
 

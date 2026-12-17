@@ -1016,7 +1016,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Draft%203%20Mori%20Tsumura.jpg"><br><i>森 勝洋（左）と津村 健志</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/37/6c/376ce6d0ccfcffb9ec21be420af1078cd85277377e51cefc975fdc1681e0437e.jpg"><br><i>森 勝洋（左）と津村 健志</i></td></tr></tbody></table>
 
 多くのプレイヤーがふるいにかけられ、涙を呑んだ少し後。生き残りに成功したプレイヤーたちが、新たな戦いに挑む第3ドラフトから、注目のドラフトの模様をお送りしよう。
 
@@ -1260,7 +1260,7 @@ render_recovery:
 Katsuhiro Mori  
  3rd Draft
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Draft%203%20Tsumura.jpg"><br><i>津村 健志</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/64/e8/64e854b5dfede8a3d9ee91ce11310ccecae2f245630c8e0bd82b4cafc077f579.jpg"><br><i>津村 健志</i></td></tr></tbody></table>
 
 「かっちん(＝森)の協調に、ホント助けられましたね」
 
@@ -1280,7 +1280,7 @@ Katsuhiro Mori
 
 それでは、実際の対戦の中から、第9回戦の津村vs.石田戦の模様をお送りしよう。この時点で、津村は残念ながら第7回戦で敗北を喫し、3敗と苦しい立場に立たされている。互いにもう負けられない勝負だ。石田は白青のデッキを用いており、同系統デッキの対戦でもある。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Draft%203%20Tsumura%20Ishida.jpg"><br><i>名手二人が対決</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/30/30/3030661ccb92aa96b62b23c276822541437d1cd78de7fa7a81a2335de575cc3c.jpg"><br><i>名手二人が対決</i></td></tr></tbody></table>
 
 ### Game 1
 
@@ -1295,7 +1295,7 @@ Katsuhiro Mori
 
 **津村 -1 石田 -0**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Draft%203%20Ishida.jpg"><br><i>石田 格</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/45/1a/451aaea5c7f3c6ef2421e7e2a7b38f10b7d1760803fdbeca2b35cc82fac14e22.jpg"><br><i>石田 格</i></td></tr></tbody></table>
 
 ### Game 2
 
@@ -1313,7 +1313,7 @@ Katsuhiro Mori
 
 **津村 -1 石田 -1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Draft%203%20Tsumura%202.jpg"><br><i>津村 健志</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/74/8b/748b31fb06aaff39c3d754ba2b947e4f9bd0f67ea3349412cf93ae2c5fba1500.jpg"><br><i>津村 健志</i></td></tr></tbody></table>
 
 ### Game 3
 

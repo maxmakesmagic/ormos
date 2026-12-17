@@ -44,7 +44,7 @@ archive_source:
   sha256: 692ddcb0b691661755f223c81ee4951c0d26b502ee1531decb13604f2a84c32d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/926.jpg)*Sigurd Eskeland vs. Mattias Jorstedt*
+![](https://i.ormos.uk/62/3a/623a2c6a2b274911f422ab33c5a4a3d6dcefa2f709e1c746279470368adeff3d.jpg)*Sigurd Eskeland vs. Mattias Jorstedt*
 
 This feature match had some of Scandinavia's finest players playing against each other. These players have known each other for a long time and during the match the players were constantly talking and joking with each other.
 
@@ -58,7 +58,7 @@ Mattias played a second turn Ravenous Rats to which Sigurd discarded a Swamp. Si
 
 Besides playing the Mourning on his turn 5, Sigurd also played a Cavern Harpy, returning his Zombie to his hand. The next turn both players played a 3/3 black guy, Phyrexian Bloodstock for Mattias and a Trench Wurm for Sigurd, which traded on Mattias' next turn. A Caldera Kavu then joined his growing army and things were looking good for the Swede. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/925.jpg)*Sigurd Eskeland*
+![](https://i.ormos.uk/e0/fa/e0fa6340369f639f41fdaf62346142d894da73c8cefe9718594686abe30dc973.jpg)*Sigurd Eskeland*
 
 This changed though when Eskeland enchanted his Harpy with a Sinister Strength, suddenly putting Mattias on a 3 turn clock. He also replayed the Zombie. Mattias tried to race the Harpy by attacking with his Rats, Familiar and Caldera Kavu. The Rats were killed by the Zombie and the Kavu was pumped three times to put the life totals at 9-10 in Eskeland's favor. He then emptied his hand by playing a mountain and a Rogue Kavu. 
 
@@ -72,7 +72,7 @@ Mattias chose to play first again and played a first turn Sulfur Vent. Sigurd an
 
 Mattias then showed some sideboard tech by playing the Battleflies. On Eskeland's turn 2 the Cavern Harpy that killed Jorstedt in the previous game made a return. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/921.jpg)*Mattias Jorstedt*
+![](https://i.ormos.uk/ad/11/ad11eb0a661ed241b1e6ba1ec8753645a73e350b1bd1b55a9fc378b528d55a71.jpg)*Mattias Jorstedt*
 
 On his third turn Mattias could only play a Swamp and say go. Sigurd replayed his Visionary and attacked with the Harpy. Mattias then played a Mire Kavu and Sigurd answered with a Trench Wurm. Mattias attacked with his Mire Kavu and Battleflies. Sigurd chose not to trade the Kavu for his Wurm. Instead he attacked back, played nothing and on his sixth turn, Mattias Plague Spored the Visionary and an Island while his Mire Kavu was Recoiled at end of turn. 
 

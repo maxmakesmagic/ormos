@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/977.jpg)*Tsuyoshi Douyama vs. Hakaru Nagao*
+![](https://i.ormos.uk/33/cf/33cfe2577e10b1dbc6c59313c730f189e5ce29d2002136e794ba11d98f6c2c6c.jpg)*Tsuyoshi Douyama vs. Hakaru Nagao*
 
 Tsuyoshi Douyama, Osaka native and veteran of 8 pro tours, is no stranger to the feature match tables. However, this is the first feature match for his playtesting friend and fellow Osakan, Hakaru Nagao. Both of them are using the same counter/burn deck with Shivan Zombies and Nightscape Familiars. Nagao is also sporting Vodalian Zombies, while Douyama instead includes Pyre Zombie. Both men also bring Undermines, Terminates, Urza's Rage, Fire/Ice, and Rushing River to provide permanent control. The packed audience was impressed with the blinding shimmer of Douyama's thick, double-sleeved all-foil deck.
 
@@ -61,7 +61,7 @@ Douyama led with a Nightscape Familiar, and the game ground down to a land playi
 
 Nagao then decided to start sending the red Zombie towards his opponent, hoping to cut Douyama's mana supply by 2 per turn. Douyama brought out a second Nightscape Familiar. Deciding to take a risk, Nagao attempted to use Fire to destroy both Familiars and clear the way for his Shivan Zombie. Douyama could choose to save the Zombies or tap out. The veteran chose to it safe and escorted the Familiars to their final rest. However, with only a single Urza's Rage and 3 lands in hand, Nagao lacked any way to capitalize on the opportunity.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/976.jpg)*Tsuyoshi Douyama*
+![](https://i.ormos.uk/18/fc/18fc95a55ccf379a740bc9130b990740b75bba597c41c8e63fadd604af9b753e.jpg)*Tsuyoshi Douyama*
 
 A following Lobotomy prompted Nagao to preserve his deck's Urza's rage by punishing Douyama down to a lowly 15. Douyama continued to cultivate a full hand and Void away Nagao's Shivan. Nagao's desperation Fact or Fiction met an Undermine, and Douyama's Rage and Prophetic Bolt finished the counter-burn war in an atypical 10 minutes.
 
@@ -73,7 +73,7 @@ Kicking off in Game 2, Nagao avoided the dreaded mulligan and started to bring t
 
 Nagao was offered yet another Fact Or Fiction coupled with an Undermine or a Fire/Ice, bundled with a pair of Shivan Reefs. Following the conventional wisdom in control versus control matchups, where one always wants to have a greater amount of mana, Nagao took the Fire/Ice and land pile. Douyama's Fact or Fiction gave him a Swamp, Undermine and Lobotomy, discarding a second Fact or Fiction and Salt Marsh.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/975.jpg)*Hakaru Nagao*
+![](https://i.ormos.uk/c6/96/c69688c278e322567fc9231f3b9a1ce78d4929f897a65d347a89f957f92611ae.jpg)*Hakaru Nagao*
 
 The next turn, Nagao winced as Douyama plucked Undermine from his hand with Lobotomy, adding injury to insult by removing 3 precious counters from the deck. Nagao's situation looked grim. However, he finally drew into his threats and got a Shivan Zombie to go with his Vodalian. With 11 land on the table, Nagao could still pull out a win if he topdecked Rage. However, the Rage never materialized as Douyama revealed a backbreaking five cards with Fact or Fiction. Any which way Nagao tried to slice Lobotomy, Urza's Rage, Void, Gainsay, and Shivan Reef, he would be left with a bitter sandwich.
 

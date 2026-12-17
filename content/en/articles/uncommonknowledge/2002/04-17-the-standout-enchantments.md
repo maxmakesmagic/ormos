@@ -197,7 +197,7 @@ The Red Zone (Standard)
 
 ### #3: Empyrial Armor (Beatdown)
 
-![Empyrial Armor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Empyrial+Armor)
+![Empyrial Armor](https://i.ormos.uk/1d/ad/1dadb5647da82ebdb01181ec7231f4023151e7e3403f260b4a81759bebc52568.jpg)
 
 In draft, the common [Empyrial Armor](https://web.archive.org/web/20020417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empyrial+Armor) ruined entire balance of a block. In constructed, [Empyrial Armor](https://web.archive.org/web/20020417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empyrial+Armor) exemplifies the most powerful “I win” creature enchantment ever printed. Unless there’s a readily accessible answer in an immediate time frame, the game simply is over in three swings of a creature. Turn one [Plains](https://web.archive.org/web/20020417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains). Turn two [Plains](https://web.archive.org/web/20020417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Soltari Priest](https://web.archive.org/web/20020417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Priest). Turn three [Plains](https://web.archive.org/web/20020417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Empyrial Armor](https://web.archive.org/web/20020417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empyrial+Armor), swing for 6. Next turn crush for 7. Next turn smash for 8. Good game. Any warm body you can throw out there on turn one or two transforms into a minimum +4/+4 monstrosity on the third turn, with potential room for further growth. Although the Armor has the weakness of being tied to your current hand size, anyone who has ever played it (or faced it) will tell you that the ability to outright end a game before it’s started far outweighs any potential powerlessness of this creature enchantment.
 
@@ -227,7 +227,7 @@ Blue/White Control (Standard + "5-of Rule")
 
 ### #1: Rancor (Beatdown)
 
-![Rancor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
+![Rancor](https://i.ormos.uk/27/2f/272f8d2eb526299086c65cb312c5711a87298ccf5ac3a2af92bad1e573401445.jpg)
 
 If you didn’t know this recurring Enchant Creature was going to top the list of the most powerful creature enchantments ever printed, then you’ve just started playing the game last month. [Rancor](https://web.archive.org/web/20020417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) takes the best elements of the cards explored in #7, and improves on their design. Not only do you get a 2-power boost for a single green mana, but trample gets added in for free. That alone would warrant this card a place in most green beatdown decks. The repeated recouping of Rancor relegates this enchantment to the realm of the truly broken. The greatest weakness of Enchant Creatures, as I’ve stated time and time again, comes on the premise that you’re losing two cards once your enchanted creature leaves play. As long as you can get it to resolve, [Rancor](https://web.archive.org/web/20020417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) avoids this pitfall entirely due to its recursive nature. Tie the three elements of trample, a large offensive boost, and incessant returning, and put a price tag of ![Green mana](/assets/mana/green.svg) on it, and you’ve got an absolute winner which defines an entire archetype.
 

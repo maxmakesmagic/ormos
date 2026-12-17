@@ -292,7 +292,7 @@ render_recovery:
   - Kitsune Loreweaver
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat05/jfm6_mitsuya.jpg">&#10;      <i>三津家 和彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/af/ee/afee3ac9557e8c1fe78ee144786e3e3ad93ba2bfdcc3cb647a1e201b8d5f1dbf.jpg">&#10;      <i>三津家 和彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 2002年日本王者である三津家と、グランプリ新潟優勝の記憶も新しい森 勝洋（東京）の対戦。ここまで両者4勝1敗と、まずまずの滑り出しを見せている。
 
@@ -358,7 +358,7 @@ render_recovery:
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat05/jfm6_mori.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/cf/59/cf591786001a8d4e8687bab1df3de087d2fd3c16ada0f7c472c4927eb86781d8.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ファーストアクションは森の《精霊の学び手/Student of Elements》から。三津家は早い動きこそないが、手札がどんどん充実していくのが見て取れる。
 

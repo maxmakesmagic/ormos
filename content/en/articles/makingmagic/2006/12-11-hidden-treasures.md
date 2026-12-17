@@ -79,7 +79,7 @@ render_recovery: []
 ---
 Welcome to Easter Egg Week! I guess I should begin by explaining what we mean by the term “Easter egg.” The term started as a definition of the colored and decorated eggs that are used to celebrate the Christian holiday of Easter. Why an egg? Because the egg has long been a symbol of birth and rebirth (long before the start of Christian religion, by the way). It was incorporated into Easter as it symbolically matched the holiday’s recognition of the resurrection of Jesus Christ.
 
-![Triassic_Egg](http://www.wizards.com/magic/images/cardart/LE/Triassic_Egg.jpg%0A%09%09%09)
+![Triassic_Egg](https://i.ormos.uk/70/fb/70fb072bcabf8c107646747f1f67e77c52269d33109e93abb801e197d7f0ae0b.jpg)
 
 ![Triassic_Egg](https://i.ormos.uk/70/fb/70fb072bcabf8c107646747f1f67e77c52269d33109e93abb801e197d7f0ae0b.jpg)
 
@@ -93,7 +93,7 @@ Here are the reasons I feel **Magic** is benefited by Easter eggs:
 
 First comes the time before the set is released. At this point, the players know next to nothing about the set. They are trying to learn big picture things. What is the set’s theme? What is the set’s mechanics? How will this set be different than other sets? This desire to learn what is coming drives bulletin board threads and rumor mills. It gets the players talking about what might be. This desire is why **magicthegathering.com’s** biggest audience happen during preview weeks. This stage is marked by the players learning of the possibilities of the set.
 
-![Far_Wanderings](http://www.wizards.com/magic/images/cardart/TOR/Far_Wanderings.jpg%0A%09%09%09)
+![Far_Wanderings](https://i.ormos.uk/8f/be/8fbec01a46e67e14883c16871e12ac80f68da8b0bca0fe51c8d4eb44c15acec5.jpg)
 
 ![Far_Wanderings](https://i.ormos.uk/8f/be/8fbec01a46e67e14883c16871e12ac80f68da8b0bca0fe51c8d4eb44c15acec5.jpg)
 
@@ -113,7 +113,7 @@ What does this have to do with games? Quite a bit. You see, **Magic** isn’t re
 
 One of the ways to reward this behavior is with Easter eggs. Why? Because only this subgroup will get the Easter egg. And they know this fact. Thus, finding something that many others will not makes players feel part of an “in” group, that of the dedicated **Magic** player. They also get the double bonus of not only finding the Easter egg but of understanding it. How does the rest of the player base feel? Fine; you see, if they don’t find it, they don’t even know it exists. Easter eggs are only visible to those who understand them.
 
-![Emmessi_Tome](http://www.wizards.com/magic/images/cardart/TE/Emmessi_Tome.jpg%0A%09%09%09)
+![Emmessi_Tome](https://i.ormos.uk/10/50/1050ef1cd192cfe96fd38faee985af06bb7b1248a538aed95caf1e621dd2c26c.jpg)
 
 ![Emmessi_Tome](https://i.ormos.uk/10/50/1050ef1cd192cfe96fd38faee985af06bb7b1248a538aed95caf1e621dd2c26c.jpg)
 
@@ -133,7 +133,7 @@ I keep talking about how **Magic** is a lifestyle. For this to be true, it has t
 
 How do we help this along? By giving this community lots of opportunity to bond over issues. True Easter eggs are just one small piece in a large puzzle, but every little bit helps. When you find a cool Easter egg hidden in a piece of flavor text or in the art, you are compelled to share this discovery with your **Magic** friends because you know that they will appreciate your discovery.
 
-![Whispers_of_the_Muse](http://www.wizards.com/magic/images/cardart/TE/Whispers_of_the_Muse.jpg%0A%09%09%09)
+![Whispers_of_the_Muse](https://i.ormos.uk/cb/bf/cbbf186376ce59c25bd6dc97c6e436d71ad00250f29f42a7849416ef8662dc55.jpg)
 
 ![Whispers_of_the_Muse](https://i.ormos.uk/cb/bf/cbbf186376ce59c25bd6dc97c6e436d71ad00250f29f42a7849416ef8662dc55.jpg)
 

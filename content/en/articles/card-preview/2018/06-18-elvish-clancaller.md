@@ -78,11 +78,11 @@ Clancallers are Elf "[lords](/en/articles/makingmagic/2017/08-07-cats#lord)," bo
 
 # With a Rebel . . . Elf
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ramosian+Sergeant)](https://web.archive.org/web/20180618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramosian+Sergeant)
+[![](https://i.ormos.uk/b4/6b/b46bb14699e51aa9d14c83a73ddc048b7f077fc33f94af47aaf675e80d373609.jpg)](https://web.archive.org/web/20180618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramosian+Sergeant)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Defiant+Vanguard)](https://web.archive.org/web/20180618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defiant+Vanguard)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lin+Sivvi%2C+Defiant+Hero)](https://web.archive.org/web/20180618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lin+Sivvi%2C+Defiant+Hero)
+[![](https://i.ormos.uk/ab/57/ab571146b8f3921aaf6a84ffe48e29b9c4bc863d1f528db109550b34ac756f4c.jpg)](https://web.archive.org/web/20180618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lin+Sivvi%2C+Defiant+Hero)
 
 Introduced in *Mercadian Masques* block, Rebels were given a mechanic that allowed you to search your library and pay for another Rebel "up the chain," bringing the new creature unto the battlefield at instant speed.
 
@@ -108,7 +108,7 @@ At first glance, the Clancaller's ability looks a bit expensive. 4GG? to summon 
 
 It's an Elf; mana is not in short supply. At the time of this preview there are four mana-producing Elves in Standard with converted mana costs 2 and below:
 
-*   [![Llanowar Elves](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)](https://web.archive.org/web/20180618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
+*   [![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)](https://web.archive.org/web/20180618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
 *   [![Druid of the Cowl](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Druid+of+the+Cowl)](https://web.archive.org/web/20180618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid+of+the+Cowl)
 *   [![Elfhame Druid](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elfhame+Druid)](https://web.archive.org/web/20180618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elfhame+Druid)
 *   [![Servant of the Conduit](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Servant+of+the+Conduit)](https://web.archive.org/web/20180618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit)

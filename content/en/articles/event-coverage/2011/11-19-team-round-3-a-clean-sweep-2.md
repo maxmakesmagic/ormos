@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm2)
 
   
 [Japan  
@@ -69,7 +69,7 @@ Hong Kong
 vs.  
 USA
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm4)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm4)
 
   
 [Denmark  
@@ -77,7 +77,7 @@ USA
 
 Hong Kong (77) and the United States (76) came into round three of the team competition nipping at the heels of leaders Netherlands and Denmark, who each had 78 points. Whoever won this match would certainly slide into second.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/teams_r3_flags.jpg)
+![](https://i.ormos.uk/59/3e/593e01d2750c7f5c1f798b2bf860cc64d04463f9d3ad48f6ef153aa1330fe087.jpg)
 
 *Both Hong Kong and the United States were chomping on the heels of Netherlands and Denmark in points. Who would push themselves closer to Sunday competition with a win in this round?*
 
@@ -93,7 +93,7 @@ And like that, the United States found itself down 1-0 in both Standard and Mode
 
 In the middle, Ochoa wasn't faring much better. Dredge typically has a strong game one as few maindeckable cards deal with the graveyard menace, and Ochoa's Blue-White list wasn't set up well against Dredge pre-board. It took Lam several Careful Studies and multiple Dredges to get going, but two [Ichorid](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid)s and three [Bridge from Below](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bridge+from+Below)s paired with some Cabal Therapies to make six tokens and clear out Ochoa's hand of any action. A few Dredges later and Ochoa joined his teammates down a game to a powerful Hong Kong team.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/teams_r3_hongkong.jpg)
+![](https://i.ormos.uk/cd/70/cd701d5751bfb0341be1a710cd3b0b34836b801dbd11dac1a401602676800a75.jpg)
 
 *Hong Kong took command early. Can the USA Team battle its way back?*
 
@@ -105,7 +105,7 @@ A few turns later a [Mindslaver](https://web.archive.org/web/20111119000000/http
 
 It seemed like the Americans might turn it around at that point. Ochoa used a [Swords to Plowshares](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) on a [Putrid Imp](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Imp) and a [Purify the Grave](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purify+the+Grave) to remove Lam's only Dredger. That bought him enough time to land a [Jace, the Mind Sculptor](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) as Ochoa begin Fatesealing his way to victory. At one point, the Dredge player had four lands in play, a rare sight for the deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/teams_r3_ochoa.jpg)
+![](https://i.ormos.uk/69/47/6947d0c6619dd123bebd18c6cdc453c938bd3ca522aaf8ac3fe69183c7c5e011.jpg)
 
 *David Ochoa: [Swords to Plowshares](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) this, [Path to Exile](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) that, Snapcaster and do it again.*
 
@@ -115,7 +115,7 @@ Back in the center table, Lam resolved a [Careful Study](https://web.archive.org
 
 Meanwhile, Hu had been forced to clear the table with [Day of Judgment](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) and was able to counter a [Geist-Honored Monk](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist-Honored+Monk), but two [Avacyn's Pilgrim](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim)s and a [Mirran Crusader](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader) backed by two [Gavony Township](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Township) put Hong Kong up one match over the Americans.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/teams_r3_tokensplayer.jpg)
+![](https://i.ormos.uk/1a/a1/1aa1443c3259a4ab62606b2937d43649b224038258ee5f723ca064ae3aa486a8.jpg)
 
 *Yu Yeung Lee probably has somewhere between 87 and 159 creatures in play right now.  
  Give or take.*

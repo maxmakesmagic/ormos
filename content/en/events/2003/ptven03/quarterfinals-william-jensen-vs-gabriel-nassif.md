@@ -97,7 +97,7 @@ render_recovery:
   - Shock
   occurrences: 105
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a788.jpg)
+![](https://i.ormos.uk/99/dd/99dd963c92022c8edd4eecb776104936daf519d7519ede75c94aedc7ff58e9e1.jpg)
 
 William Jensen, or "Baby Huey" like most people know him, was running a Kibler creation. Gigantic fliers that cost a bajillion to cast and in general just fat creatures. He had to face Gabriel Nassif's goblins in the quarterfinals, and it would prove to be an interesting match. Gabriel won the flip and chose to start.
 
@@ -115,7 +115,7 @@ Sideboarding William: -3 Silvos, Rogue Elemental, -1 Explosive Vegetation, -1 Wi
 
 As William got to play first this game, the threat of being overrun by the little red men was quite a bit lower. Still Gabriel came out with two Goblin Grapplers on his first two turns but William had a morph on his second turn. Gabriel had no way to kill it so he just had to pass his third turn doing nothing. The morph turned out to be a Daru Sanctifier as William played Explosive Vegetation rather than unmorphing his guy. Gabriel attempted to increase pressure with a Clickslither but it only brought William down to 16.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a789.jpg)
+![](https://i.ormos.uk/00/37/00374eb0a387eec2e8fdb30af272d5c0177b09a04f74596847fcb0f88793ca6a.jpg)
 
 An Exalted Angel came down next for William. At a healthy life total this must have been a good feeling. Gabriel cycled a Gempalm Incinerator on the morph, which indeed was the Sanctifier and brought William down to 13 with his Clickslither. The Exalted Angel hit the Red Zone and a Windborn Muse joined its ranks. Gabriel played out a gigantic flier of his own in Rorix Bladewing but it was pacified on William's next turn. The subsequent attack brought Gabriel down to 7 life. Akroma, Angel of Wrath finished it off on William's next turn.
 
@@ -132,7 +132,7 @@ William: "Oh you're not winning the Ogre battle; I play poker!"
 
 Gabriel: "Well if you write down your number face up like some other players I might."
 
-![](http://www.wizards.com/sideboard/images/ptven03/a791.jpg)
+![](https://i.ormos.uk/09/a3/09a31034ab2c7e99595cad921ad7bda2cc7252b989a50cfd6c7687411f5286de.jpg)
 
 Gabriel won the bid two to one and the Ogre took down William to 8. It was pacified next turn and cast a Ravenous Baloth. Another Ogre came down and once again Gabriel won the bid, this time three to one. William's Akroma, Angel of Wrath was once again there to finish the Frenchman off, who went down to 8 from the bid.
 

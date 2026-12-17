@@ -44,7 +44,7 @@ archive_source:
   sha256: ff29ca44ff57b1bd9e8265cfbd15a59135c34e52ef29265b6574275adf79b2da
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm12_1.jpg)
+![](https://i.ormos.uk/43/a1/43a13d479e84d73a31288cc982965971af9b2ce90633a64360747cdde2b4cbfb.jpg)
 
 The players got to the feature match area nice and early and exchanged some friendly banter. Herzog was expecting to get slaughtered at the hands of Olivier. "If I do anything before turn six it's a miracle!" declared the Norwegian.
 
@@ -82,7 +82,7 @@ Olivier made a turn one Transfixer, then both players just laid lands for a coup
 
 The next then Nicolai Bladetrapped the incoming Transfixer, but Olivier has [Razor Barrier](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Barrier), de-equipping his [Bonesplitter](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm12_2.jpg)
+![](https://i.ormos.uk/fd/72/fd729ddf19d56ec503dccaf917ea30b5a4755dd3e16df7dd01a62533f3f3be2d.jpg)
 
 Olivier was still stuck on three land but had an [Iron Myr](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr). Nicolai made an [Auriok Siege Sled](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Siege+Sled), and killed Olivier's [Iron Myr](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr) with a [Wail of the Nim](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wail+of+the+Nim)! Nicolai made an [Auriok Scavanger](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Scavanger), and swung in.
 

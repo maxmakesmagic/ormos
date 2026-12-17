@@ -37,7 +37,7 @@ archive_source:
   sha256: b3c911b9f2f846ac13a942e70444e2528a2273b53423824df25d10c655e4ca6d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a711.jpg)*Kai Budde*
+![](https://i.ormos.uk/ea/b2/eab22be17bf0e5e4fa61a9043ab60c1bd14aa6c75fa4c69966c75f2c40bba8c0.jpg)*Kai Budde*
 
 The best players find a way to win, and several of them needed to do just that at the end of Day 1 at Pro Tour - San Diego. With the 4-2-1 cutoff looming, many of the big names had to pull out wins in the last round in order to play on. A glance at the bottom of those advancing reveals:
 

@@ -70,7 +70,7 @@ Osyp ran with a green-white beat machine, while Sol brought an aggressive black-
 
 Sol dropped a turn-one Castle and Isamaru, while Osyp went into accel mode with Llanowar Elves. They traded beats for a turn and Osyp dropped Watchwolf and put the brakes on the suddenly smallish hound. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/fm3_malka.jpg"></div><div><i>Sol's life total began to feel Bob's wrath.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/1d/da/1dda1341eba7452ac652abae84fc52043180ed5477a877849d50630a082db98c.jpg"></div><div><i>Sol's life total began to feel Bob's wrath.</i></div></td></tr></tbody></table>
 
 Sol made Dark Confidant and passed it over with a nearly audible sigh. After Osyp sent and Sol declined to offer a speed bump, Osyp played Maslow and dropped Hierarch, further placing the burden of "get a move on" onto Sol's shoulder. 
 
@@ -114,7 +114,7 @@ Sol sent in the Kami, and then, since he sided out a Kami, plays another and a b
 
 A Jitte sneaked onto the board from nowhere, finding its way onto a Kami. Osyp declined to block and took four to the face, going to 16. More importantly for Sol, the Jitte got two counters, one of which he used immediately to kill the Elves. Bob joins the crowded house on Sol's side. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/fm3_osyp.jpg"></div><div><i>Ray Charles impression or contemplative Magic player…you decide.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/f6/1f/f61fe930e3a41edc0470545ec63c1a20f17141e2dd0e620b7df022656229336f.jpg"></div><div><i>Ray Charles impression or contemplative Magic player…you decide.</i></div></td></tr></tbody></table>
 
 Osyp, yawn, just plays, er, Yosei, go ahead. 
 

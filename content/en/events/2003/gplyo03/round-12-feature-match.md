@@ -76,13 +76,13 @@ render_recovery:
   - Soul Nova
   occurrences: 34
 ---
-![](http://www.wizards.com/sideboard/images/gplyo03/a885.jpg) This all-french match is between two of France finest: Pierre Malherbuad and Frederic Courtois. Both of them are at a 8-3 record, and their decks are 1-1 in this draft.
+![](https://i.ormos.uk/58/2b/582bc4182b4a9aa235b33127dcce20ec16d3f9d14454739cc95819f1fec87af6.jpg) This all-french match is between two of France finest: Pierre Malherbuad and Frederic Courtois. Both of them are at a 8-3 record, and their decks are 1-1 in this draft.
 
 Pierre won the die roll, and kicked off with a mana Myr and Krark-Clan Grunt. Frederic started this game with an Aether Spellbomb and Lighting Greaves. He decided to make it an interesting game by playing a potentially suicidal Dross Harvester. Lighting Greaves made it possible to attack for 4 right away. Pierre attacked with his Grunt, and played Shatter on the Lighting Greaves. He then mumbled something in French, tapped three mana, and played Arrest on the Dross Harvester. But Frederic reminded him that it had protection from white, so the Arrest was an illegal play. Frederic asked if Pierre could do anything else with his three mana, but Pierre argued that the mana shouldn't be in his pool since his Arrest was an illegal play. They called over a judge, who called over his team leader, who called over the head judge. He ruled (in French, so I didn't understand most of it) that Pierre didn't have to take mana burn.
 
 After this whole situation was resolved, it was time for Frederic to take his turn. He played a mana Myr, Frogmite, and attacked with Dross Prowler. Pierre now had a legal target for his Arrest: the Frogmite. His Krark-Clan Grunt was chumpblocked by the Myr, providing 2 life for Frederic. Frederic's attack made the life totals 11-8 in his favor, and he played a Clockwork " Lava Axe" Condor. Pierre had another Arrest for that creature, and attacked with his Myr and the Grunt. That attack would take Frederic down to 4. He didn't like that idea with a Dross in play, so he bounced the Grunt with his Aether Spellbomb. But Frederic had nothing left to do the last damage, and died two turns later to his Dross.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a886.jpg)Pierre 1 – Frederic 0
+![](https://i.ormos.uk/5c/20/5c20dcf27a37bd65c2069affbb71ebe2e37b33848d753195ff2d02158fcfdfcf.jpg)Pierre 1 – Frederic 0
 
 ### Game 2
 

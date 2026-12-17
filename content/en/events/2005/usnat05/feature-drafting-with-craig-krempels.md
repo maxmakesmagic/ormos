@@ -100,7 +100,7 @@ render_recovery:
 ---
 Saturday could be the last time Craig Krempels is referred to as "the champ," or he could retain the title for at least one more day if he's able to survive the day and once again make the Top 8 here at U.S. Nationals. In order to do that, though, he'll need a solid performance in a very strong draft pod that set up like this:
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/f6_table.jpg"></div><div><i>Krempels had a tough table at which to draft.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/6f/59/6f598d1dcded413607d00436c6edbd8351cf76c785cad271f9ffa511b432716c.jpg"></div><div><i>Krempels had a tough table at which to draft.</i></div></td></tr></tbody></table>
 
 Fabiano, Gerard  
  Patnik, Michael  

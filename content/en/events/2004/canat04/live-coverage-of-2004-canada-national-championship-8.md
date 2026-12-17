@@ -88,7 +88,7 @@ render_recovery:
   - Thirst for Knowledge
   occurrences: 91
 ---
-![](https://www.wizards.com/sideboard/images/canat04/qf1_1.jpg) Jason Howden came within a match of Top 8 in this building two years ago, but Boyd Hardie crushed his dreams. This time he had his berth secured before the final round. He's playing a very interesting blue-white control deck that sports the combo of Raise the Alarm and Proteus Staff to power out a surprise Darksteel Colossus. It's also got a strong suite of tools against Affinity, too bad for his opponent, Murray Evans. Evans was once called The Mauler, a JSS dynamo that could tangle with the big name pros. He's no kid anymore, and has become a Pro Tour Regular.
+![](https://i.ormos.uk/1e/85/1e85058b926757727821002806b1f11b7a6e8a272df199cdca1322d563452656.jpg) Jason Howden came within a match of Top 8 in this building two years ago, but Boyd Hardie crushed his dreams. This time he had his berth secured before the final round. He's playing a very interesting blue-white control deck that sports the combo of Raise the Alarm and Proteus Staff to power out a surprise Darksteel Colossus. It's also got a strong suite of tools against Affinity, too bad for his opponent, Murray Evans. Evans was once called The Mauler, a JSS dynamo that could tangle with the big name pros. He's no kid anymore, and has become a Pro Tour Regular.
 
 "I don't know if I'd call Alberta the Prairies. I figure it's just Saskatchewan and Manitoba." - Jason Howden
 

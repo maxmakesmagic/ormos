@@ -44,7 +44,7 @@ archive_source:
   sha256: ae026741ab67aa5369f9f312c9f14c1bc989c01b870f78cb118d60061fa41331
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/spnat04/fm10_1.jpg)
+![](https://i.ormos.uk/20/20/20204c926b5831450892077a06f5546b802ff09758a8a6c1e0f16f867f937270.jpg)
 
 Dos conocidos jugadores de Barcelona y Valencia se enfrentan en la primera ronda tras el segundo draft. Ambos tienen pocas posibilidades de clasificarse para el TOP8 pero intentarán lograr la mejor clasificación posible en este nacional.
 
@@ -62,7 +62,7 @@ David ataca con cinco de sus criaturas en lo que parece un ataque final en toda 
 
 ### Partida 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/spnat04/fm10_2.jpg)
+![](https://i.ormos.uk/c0/89/c089bfdbaf421d74ec4bf60293216aef10b6d97ddb71972fca4e3671b811bfc1.jpg)
 
 Oscar empieza con un rondador cazacielos, volador, y un catodion, mientras que David empieza con cuatro tierras, diferentes, y un jabali de guerra que consigue bajar gracias a un myr. O tiene mucha suerte o, más probablemente, tiene estudiadisima la cantidad de tierras que necesita este tipo de baraja. Un golem de hematite de David es destrozado por una ruina reflejada, pero da lo mismo porque el jabali de guerra se las compone por si solo para ir arrasando a través de las defensas de Oscar o enviándole criaturas al cementerio. David sigue con sus criaturas, de un cierto coste, pero decisivas en un formato como booster draft. Y si a criaturas como cazador fangren y el jabali de guerra le añades una carga brutal, consigues derrotar a quien sea antes de que la partida haya de hecho empezado.
 

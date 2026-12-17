@@ -44,7 +44,7 @@ archive_source:
   sha256: 10d777e3f0f36e595ca43de00ac61d64c6f163bb67efdc0d9d1345f02b45b3bd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm10_1.jpg)
+![](https://i.ormos.uk/05/40/0540971f69c2c7c9b87f765c0a3ae7e0e4ae92bde85fe40ec1851bf4edfd1a6b.jpg)
 
 Rene Kraft from Germany has a couple of Grand Prix top 8's to his credit and is currently the only player left in the tournament with a perfect record. His opponent is Jose Barbero, formally from Argentina, but a resident of Paris and frequent GP visitor for the past year or so. Barbero's credits include winning GP Amsterdam with team Rankko-Bongo-unpronounceable-something-or-other and a quarter-final appearance at Pro Tour Yokohama.
 
@@ -92,7 +92,7 @@ Kraft took a long time to think before attacking with the Ghost and [Skyhunter P
 
 After another long though Barbero gave the Firewalker the Morningstar and smashed in with that and the Elemental. Kraft took the damage. Barbero brought out a [Vedalken Engineer](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Engineer) and gave that the Morningstar.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm10_2.jpg)
+![](https://i.ormos.uk/47/28/4728f29112bbe2504914829707c29bed4bd44d5abd1581b68a7da874f03a9332.jpg)
 
 He needed fliers though. Kraft attacked with the Patrol and took Barbero down to two. Time was called just after the German passed the turn. The extra turns weren't needed as Barbero drew no answer to the 4/3 first-striking flier.
 

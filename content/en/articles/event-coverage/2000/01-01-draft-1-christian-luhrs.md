@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/846.jpg)
+![](https://i.ormos.uk/c7/fd/c7fd2dd8333edd8af9f4969f23ac17e78a0e938b8131c1076cd01d1c1047433f.jpg)
 
 Christian Lührs was 4-2 going into Day Two, having come off of a moderately successful Standard portion to put himself at a decent Draft table... he shares his table with Darwin Kastle, David Bachmann, Gabriel Tsang, Dave Montreuil, Bjørn Jocumsen, Yujian Zhou, and Ming Huang Royce Chai, a fairly impressive talent as far as recognized talent goes. Lührs is in the dreaded eighth seat for this Rochester draft, which is considered by many to be the worst seat at the table, and he is sitting between Yujian Zhou and Ming Huang Royce Chai, with Darwin Kastle before him in the sixth seat. However, things did not look so bad for the "worst seats" after the first pack; which went like this:
 

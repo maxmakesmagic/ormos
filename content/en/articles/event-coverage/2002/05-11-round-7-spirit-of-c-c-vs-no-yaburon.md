@@ -44,7 +44,7 @@ archive_source:
   sha256: a620fbcc7f2a308ad68d507395d4c58e5a830b83c1bab4860fb4fcb29c1007c0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a967.jpg)*No Yaburon*Once the public face of Japanese Pro Magic, Satoshi Nakamura has been on an extended hiatus from the game. His work for Wizards and commitment to his own business enterprises has kept him from competing at the highest level. Well, he's back, with a vengeance. He and his team, No Yaburon, are one win away from reaching the bubble where tiebreakers will determine who makes the coveted Day 2. Also vying are relative unknowns Spirit of C.C., composed of Kosuke Goto, Ichiro Shimura and Katsunori Nakamura.
+![](https://i.ormos.uk/ab/a4/aba4974d9abcaea984dd71fa936f7ecfc0ea38b638bc2c1efa609ed783191fae.jpg)*No Yaburon*Once the public face of Japanese Pro Magic, Satoshi Nakamura has been on an extended hiatus from the game. His work for Wizards and commitment to his own business enterprises has kept him from competing at the highest level. Well, he's back, with a vengeance. He and his team, No Yaburon, are one win away from reaching the bubble where tiebreakers will determine who makes the coveted Day 2. Also vying are relative unknowns Spirit of C.C., composed of Kosuke Goto, Ichiro Shimura and Katsunori Nakamura.
 
 At the far end of the table, Katsunori Nakamura was taking care of Suzuki nicely. Mesmeric Fiend kept him off Crackling Club while Cabal Torturer and Painbringer made his life miserable. Carrion Wurm, however, went unchecked, and when Waste Away brought back the Club to bust up the Painbringer, things were looking better.
 
@@ -52,7 +52,7 @@ Niwa managed to stop Shimura's inoffensive beatdown with Second Thoughts for a L
 
 Satoshi Nakamura's beatdown, on the other hand, was downright ugly. Two Cephalid Aristocrats and a Nantuko Calmer was all he could muster for quite some time. These were easily blunted by the likes of Militant Monk, Aven Flock, Pilgrim of Virtue and Psychatog from Goto. Nantuko Disciple helped make it a little more interesting.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a968.jpg)*Spirit of C.C.*If there's one thing that can take the edge off a land glut, it's Savage Firecat. Suzuki was swinging for seven and holding nothing of interest, while his Carrion Wurm looked on. Katsunori Nakamura spent his whole hand in a gang-block to take it down, but found himself unable to stop Carrion Wurm. Faceless Butcher provided an unneeded assist.
+![](https://i.ormos.uk/95/69/95690008b927292a3e0a732813531cccb4f908fc0513930fd24c5fc93910ad89.jpg)*Spirit of C.C.*If there's one thing that can take the edge off a land glut, it's Savage Firecat. Suzuki was swinging for seven and holding nothing of interest, while his Carrion Wurm looked on. Katsunori Nakamura spent his whole hand in a gang-block to take it down, but found himself unable to stop Carrion Wurm. Faceless Butcher provided an unneeded assist.
 
 Shimura meanwhile still couldn't find enough creatures to press past Luminous Guardian, and Niwa had by this time acquired an Aven Windreader to speed up the beats. Shimura played coy, but had nothing to stop the air troops.
 

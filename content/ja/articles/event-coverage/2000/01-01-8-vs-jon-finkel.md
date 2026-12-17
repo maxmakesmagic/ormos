@@ -44,7 +44,7 @@ archive_source:
   sha256: 0b8b3b5bf1de6b07e8c8268f5e8474802d5c1dc0746b0486b8281be22d98c57a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a677.jpg)
+![](https://i.ormos.uk/2e/34/2e344e731c28cc270e46f8883eef2a84cfabe2d82d5a7428efbfea26e0be3bb4.jpg)
 
 檜垣、試練の 4 番勝負。  
  詳細は別記事"3rd Rochester：檜垣貴生"を参照されたし。
@@ -65,7 +65,7 @@ Finkel の赤緑速攻デッキに対して檜垣は青白コントロール。
 
 それでもなんとか攻撃を通したい Finkel は《パーディック山の火猫/Pardic Firecat》に《シートンの願望/Seton's Desire》をつけ攻撃、ここまで檜垣の《セファリッドの斥候/Cephalid Scout》に削られていたライフ差をなくし、１４対１４のタイにまで引き戻す。さらに新たな攻撃要員として《狂犬/Mad Dog》を送り出した。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a676.jpg)
+![](https://i.ormos.uk/f9/5d/f95d2b6e3655a13c8f770d50a08706fae12a78ef71ec2c6450f6ff5cd00ce9fc.jpg)
 
 しかし、ここで檜垣はまたも平地をトップデッキ、手札の《気力あふれる放浪者/Resilient Wanderer》を召喚し、あわれ Finkel の《 Mad Dog / 狂犬 》は紙くずに変わり果てた。さらに檜垣は次ターン《霊気の噴出/AEther Burst》をトップデッキ、 Finkel 唯一のダメージ元である《シートンの願望/Seton's Desire》つき《パーディック山の火猫/Pardic Firecat》をバウンスし、Finkel　のダメージは全く通らなくなった。
 
@@ -77,7 +77,7 @@ Finkel の赤緑速攻デッキに対して檜垣は青白コントロール。
 
 もちろん先攻の Finkel 、一方の檜垣はマリガンスタートで檜垣にとっては苦しい立ち上がりになった。 先攻のFinkel はまず《ドルイドの抒情詩人/Druid Lyrist》を召喚、 3 パック目の初手！で取ったこのビートダウンクリーチャーが攻撃を開始する。哀れ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a675.jpg)
+![](https://i.ormos.uk/65/1b/651bf18adabae421b6478dee5fb628aa4c0192aaddb400a16937c2ea567a8113.jpg)
 
 一方の檜垣も、またもや《セファリッドの斥候/Cephalid Scout》を 2ターン目に召喚。しかし、今度はあっさり《炎の稲妻/Firebolt》で焼かれる。しかも Finkel は 4 ターン目に《象の待ち伏せ/Elephant Ambush》、5ターン目には《 Pardic Firecat / パーディック山の火猫 》と鬼回り、一方の檜垣の手札というと、あわれ（何を拾うねん）《公証人/Scrivener》と（何がしたいねん）《オーラ術師/Auramancer》のそろい踏み。あっさり 8 ターンキルで Finkel が二本目を取り返した。
 

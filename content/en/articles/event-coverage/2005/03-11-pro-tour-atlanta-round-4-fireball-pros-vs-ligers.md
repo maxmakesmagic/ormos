@@ -44,7 +44,7 @@ archive_source:
   sha256: db9e46ebc0e129cb95e37b4c11d9e8a79fd464a2fc8651728117a59e5e71b6ab
 render_recovery: []
 ---
-The various iterations of Shop Fireball have probably achieved the most fame and prestige of any Japanese team. Their only competition for the "Greatest Team" moniker comes from P.S. 2, but Fireball's leader Itaru Ishida is the undisputed Japanese master of Team Limited, and is considered by many to be one of the top Team Rochester players ever. Their opponents for this round are Ligers, otherwise known as Brian Kibler, Eric Froehlich, and Ben Stark. Contrary to popular belief, Dragons remain Brian Kibler's favorite animal, but Ligers are a close second. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm4_kibler.jpg)*Brian Kibler played Dragon Master vs. Okamoto's Last Emperor.*
+The various iterations of Shop Fireball have probably achieved the most fame and prestige of any Japanese team. Their only competition for the "Greatest Team" moniker comes from P.S. 2, but Fireball's leader Itaru Ishida is the undisputed Japanese master of Team Limited, and is considered by many to be one of the top Team Rochester players ever. Their opponents for this round are Ligers, otherwise known as Brian Kibler, Eric Froehlich, and Ben Stark. Contrary to popular belief, Dragons remain Brian Kibler's favorite animal, but Ligers are a close second. ![](https://i.ormos.uk/40/ab/40ab39351342bf1ffd0ef6ee7de82a609e1ebe819b68ae88ee4fdbac64cd1ea6.jpg)*Brian Kibler played Dragon Master vs. Okamoto's Last Emperor.*
 
 ### Game 1
 
@@ -56,7 +56,7 @@ Kibler fought back, replaying the Deceiver and a [Ronin Houndmaster](https://web
 
 [Ogre Recluse](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Recluse) made quick work of the Ninja and [Teardrop Kami](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teardrop+Kami) before going to the grumper as part of a triple block with the Strider, but Kibler cast [*Scourge* of Numai](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Numai) to keep the pressure on. [Teller of Tales](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales) for Okamoto evened the board again, in a game that had a lot of action, but almost no changes in life totals thus far. Kibler attacked with his squad, trading the *Scourge* for the Strider (combined with [Teller of Tales](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales)) and dropping Jin to fourteen.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm4_okamoto.jpg)*Okamoto's crazy deck made short work of Kibler.*
+![](https://i.ormos.uk/da/01/da0183a13792d7bdb66b7e88d285b1420350683c8687fac99281f18c89d91bd2.jpg)*Okamoto's crazy deck made short work of Kibler.*
 
 Froehlich and Stark had already finished their matches at this point in the game giving the Ligers the match, as spells and attacks had again cleared the board in this game. Okamoto's hits kept coming and Kibler simply scooped that game, lacking any real gas to combat Jin's fresh ninja, Moth, and [Soratami Cloudskater](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Cloudskater).
 

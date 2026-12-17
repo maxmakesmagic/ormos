@@ -44,7 +44,7 @@ archive_source:
   sha256: 9091219011cfe0e8df6b33d9f140440b91e568ac816e65a3ecd1661c251b0cf6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/qf_manningpatnik2.jpg)*Patnik, left, from CMU faced off against YMG's Chris Manning.*
+![](https://i.ormos.uk/92/75/92758c3bb53a101b03969c74564598aa5c5b4f3bdc0fa25f31b6a9db5071abe2.jpg)*Patnik, left, from CMU faced off against YMG's Chris Manning.*
 
 In the past couple of years, Chris Manning has re-invented himself as a New Yorker. The one-time Harvard student is now a floor trader at the same New York firm as Magic standouts Chris "Deadguy" Pikula, Igor "DKLA" Frayman, and Jamie "Sped" Parke. In fact, since moving to the Big Apple, Chris has taken an apartment spitting distance from Neutral Ground, long a Mecca of American **Magic**.
 
@@ -74,7 +74,7 @@ Manning 0, Patnik 1
 
 Both players declared mulligans, but Manning's six-card hand was explosive. Turn-one [Sakura-Tribe Elder](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) (off a [Chrome Mox](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)) set up a turn-two [Kodama's Reach](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/qf_patnik.jpg)*Patnik kept swarming with creatures but Chris had the answers.*
+![](https://i.ormos.uk/c6/ac/c6ac7ff3f5216dd0e8dc055fc418e72b5c5af42752d50b74723d571d83614e3c.jpg)*Patnik kept swarming with creatures but Chris had the answers.*
 
 Michael created a small army of creatures, but Chris answered with [Solemn Simulacrum](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), digging up more lands to set up a sick [Death Cloud](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud). When the dust cleared, Manning had two lands, a Mox, and a card from his Solemn sacrifice, while Michael had an irrelevant [Damping Matrix](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix) and an irrelevant [Glorious Anthem](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem).
 
@@ -102,7 +102,7 @@ The [Persecute](https://web.archive.org/web/20050814000000/https://gatherer.wiza
 
 Manning 1, Patnik 2
 
-![Hideous Laughter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hideous+Laughter)
+![Hideous Laughter](https://i.ormos.uk/e2/2f/e22f53914ed2cb97075620671392632949a9782b98eaefd5ade881c145f3f2ec.jpg)
 
 ### Game 4
 
@@ -114,7 +114,7 @@ Manning 2, Patnik 2
 
 ### Game 5
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/qf_manning3.jpg)*Looking for divine intervention, Mr. Manning?*
+![](https://i.ormos.uk/a6/73/a6732b6a5d9b90e13d5f95bf574c66376d613ed0c0ecb60957afa5cdbecea3f9.jpg)*Looking for divine intervention, Mr. Manning?*
 
 In four of these five games, at least one of the players declared a mulligan, with five total mulligans over the course of the match. Once again it was Manning's turn.
 

@@ -97,7 +97,7 @@ Black/green's conflict is that it wants two different things. It fights to try t
 
 ### What does the guild care about? What is its end goal? What means does the guild use to achieve these ends?
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr199_picMain_en.jpg)
+![](https://i.ormos.uk/8a/44/8a44743d14e833f7397543b2ceb559afe89670a767e48c5df17dde90632cd937.jpg)
 
 So what exactly is this goal? To understand it, let's take a look at the two goals of each color. Black seeks power. Black wants the world to conform to its own selfish needs. Green seeks growth. It wants to allow nature to evolve unhindered. How do these two goals merge? Simple, by taking a black outlook of the forces of green. Black understands that there are many aspects of nature. If you want nature to succeed in its growth, you have to be selective in the parts of it you nurture.
 
@@ -115,7 +115,7 @@ Black/green hates any desire to confine or restrain nature. As such, it uses its
 
 ### What is the color's greatest strength and biggest weakness?
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr199_pic1_en.jpg)
+![](https://i.ormos.uk/87/76/87761081ad4671ba90498d4f12186804bbdd02afcf4ef0e0a5bb8c1cdc752127.jpg)
 
 Black/green's greatest strength is that it's virtually unstoppable. Its threats cannot be vanquished. Sure, you can destroy pieces of it, but others will always return to take its place. Like a weed or a virus, black/green constantly searches for new ways to continue spreading, adapting whenever necessary.
 
@@ -133,7 +133,7 @@ And now comes the fun (and controversial) part where I give examples from pop cu
 
 **Poison Ivy** – This is one of Batman's villains. She is an eco-terrorist that believes that mankind is detrimental to nature. As such, she uses nature to strike back at mankind. Her favorite weapon is poison (she's immune to poison for those that care). Her motives are a little less greedy than the average villain yet still follow a very selfish desire on her part. Mess with nature and she'll see to it that nature messes with you, most often killing you if she has her way.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr199_pic2_en.jpg)
+![](https://i.ormos.uk/d3/d3/d3d32c564e731c3afb3ba22e53d477885d71b14d74671544df1e94a6e8ea2f09.jpg)
 
 **Venom** – This is one of Spider-man's main villains. He is an alien symbiote that attached itself to a human host. Both the alien symbiote and the human host hate Spider-man. Venom is very feral in nature, taking on many animalistic properties. At the same time, he is very self-centered, particularly in his hatred of Spider-man. Venom is vicious yet flexible. He is ruthless while also being tenacious. No matter what Spider-man throws at him, Venom keeps on with his almost mindless quest to destroy Spider-man. Venom is a force of nature bent on destruction.
 

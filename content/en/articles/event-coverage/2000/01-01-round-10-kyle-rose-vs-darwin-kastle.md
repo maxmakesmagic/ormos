@@ -48,7 +48,7 @@ render_recovery: []
 
 Round 10 feature match between Darwin Kastle and Kyle Rose. This is the 3rd time they had met and before this the score was one victory to each. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/129.jpg)
+![](https://i.ormos.uk/fd/46/fd46af0871e124ffd2937bf52b74a1b9d52a67060079d56423341860e5389603.jpg)
 
 Darwin won the die roll and opted to play. His deck was red/black, splashing for 3 blue cards while Kyle was playing blue, white sporting a better mana curve than Darwin's deck which had a lot of three drops typical of his color combination. 
 
@@ -60,7 +60,7 @@ Eventually a Samite Archer resolved to turn off some of Darwin's heat. Then Kyle
 
 Dual 2 (Darwin 0 Kyle 1) 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/130.jpg)
+![](https://i.ormos.uk/23/1e/231e5148d562e1fd33ce9224d8c589299a9d15ea043fe8f0833e4c4f6a5417c0.jpg)
 
 Kyle told me that he "hates to mulligan." I guess he had a lot of faith in the top of his library (and his scouting). This time, Darwin was determined not to be defeated by the Crimson Acolyte and so he boarded in his Shifting Sky, which he drew in the next game to nullify Kyle's Acolytes and negating the gating effect of his own creatures, by making all nonland permanents in play white. So this reduced the game to a straight race between an Angel of Mercy on Kyle's side and a Lava Zombie on Darwin's. A late Traveller's Cloak broke the Zombie through for the win. 
 

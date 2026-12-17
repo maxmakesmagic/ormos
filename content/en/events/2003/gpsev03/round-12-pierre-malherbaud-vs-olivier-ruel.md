@@ -83,7 +83,7 @@ render_recovery:
   - Echo Tracer
   occurrences: 40
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a926.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pierre Malherbaud is trying to make up for the lost draft.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/0a/f0/0af0068725fa507a9c744ee6024526ac47cb81f1b58993d44cd684943554c0ae.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pierre Malherbaud is trying to make up for the lost draft.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Pierre's weekend was going quite well (he breezed through the first day and was in the top pod) but came to an almost crashing halt this morning. Following instructions from the fact sheet Pierre arrived at the site a bit before nine, ready to draft.
 
@@ -99,7 +99,7 @@ To return the favour Olivier killed a newly-arrived Wirewood Channeler with Shoc
 
 But Pierre wasn't out of monsters yet. Next came Kilnmouth Dragon, which Olivier Ruel dispatched with an attacker and Solar Blast. His constant badgering was forcing Pierre to risk tricky blocks since he was at a mere seven life. Still he poured monsters: Glowering Rogon and Krosan Tusker.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a927.jpg">&#10;        </div>&#10;        <div>&#10;          <i>An All-French match.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/43/35/43350946662b3e60d0d488ed73d1a1ed21353ad98d25061f4a96f962e471c142.jpg">&#10;        </div>&#10;        <div>&#10;          <i>An All-French match.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Ruel dispatched the Rogon but Macetail Hystrodon quickly replaced it. Pinpoint Avalanche killed the Hystrodon has Olivier Ruel begged his deck for a way to deal the final seven points of damage. He played chump blocker after chump blocker, cycled cards, slowly losing life points. Until with his back firmly against the wall... he played a massive Starstorm.
 
@@ -118,7 +118,7 @@ Pierre: "That was a little two fast for me."
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a928.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A strangely calm Olivier Ruel.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bf/6c/bf6c8eeb2b5b48a759ead31b93518644c065b738ee4004da2779339260974f37.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A strangely calm Olivier Ruel.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This time no one blinked until the third turn were Pierre played the costumary morph (Shaleskin Plower). Olivier's first play was Blade Sliver. They traded and Ruel played Skirk Outrider while Malherbaud cycled Krosan Tusker. That extra land powered out Elven Riders and Pierre even had Solar Blast for Ruel's Mistform Dreamer.
 

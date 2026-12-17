@@ -62,7 +62,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/Top%208%20Tramper.JPG)
+![](https://i.ormos.uk/9f/84/9f840b65ea2008fb7e19b1aaa7d7d9342c4f14c05310b76774e2dc793dc00678.jpg)
 
 **Auston Tramper** **Hometown:** Cherokee, NC  
 **Occupation:** Entertainer at Deer Clan productions
@@ -93,7 +93,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/Top%208%20Grant.JPG)
+![](https://i.ormos.uk/6e/02/6e0249803d610183834ab3182d0acae69f7bec743165534c6f5524fd32875094.jpg)
 
 **Bradford Grant** **Hometown:** Cincinnati, Ohio  
 **Occupation:** Grad student at Ohio University in Athens
@@ -124,7 +124,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/Top%208%20Maynard.JPG)
+![](https://i.ormos.uk/d9/31/d931ebd6388cc7ed964d030c74db510f87c06ccddbb2adb4d8dfce9d5a40349a.jpg)
 
 **Jacob Maynard** **Hometown:** Independence, Kentucky  
 **Occupation:** Student
@@ -155,7 +155,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/top%208%20PYka.JPG)
+![](https://i.ormos.uk/67/8c/678cc3eb8a0ffea2517a235fd7c8c7b8616f09c4c580c25b58d5785fd432a889.jpg)
 
 **Jeffrey Pyka** **Hometown:** Rochester, NY  
 **Occupation:** Student
@@ -186,7 +186,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/Top%208%20Nelson.JPG)
+![](https://i.ormos.uk/20/0e/200e145f428dfd7da79fb90503fe02a05229380bfad3a1cb38df183d9269e7f7.jpg)
 
 **Brad Nelson** **Hometown:** Mandan, North Dakota  
 **Occupation:** StarCityGames.com premium content provider
@@ -217,7 +217,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/Top%208%20Martin.JPG)
+![](https://i.ormos.uk/3f/55/3f55910c4bb2e909c6cab54cd3fa0637ffecb6ad377abaccb32ad8fe53566608.jpg)
 
 **Clyde Martin** **Hometown:** North Vernon, Indiana  
 **Occupation:** Training department at Cummins
@@ -248,7 +248,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/Top%208%20Boettcher.JPG)
+![](https://i.ormos.uk/07/d7/07d754d43b05e3ae043a1a86f0bdbe67d7de6fd4a9adf6f47f76ed1fabf9d50e.jpg)
 
 **Jared Boettcher** **Hometown:** Rensselaer, New York  
 **Occupation:** **Magic**
@@ -279,7 +279,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/Top%208%20Boggemes.JPG)
+![](https://i.ormos.uk/d0/b0/d0b0b9f4f671da04ceb6a96896ecd7f0072e8156fd829dadcd007153bc24a221.jpg)
 
 **Kyle Boggemes** **Hometown:** Ann Arbor, Michigan  
 **Occupation:** Student

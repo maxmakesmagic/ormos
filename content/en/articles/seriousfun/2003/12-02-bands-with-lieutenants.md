@@ -91,7 +91,7 @@ Just in case you're not swinging with this beatstick (and what 2/2 for four colo
 **[Nature's Blessing](https://web.archive.org/web/20031202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Blessing)**  
  Here's an engine that lets you ignore banding altogether, which really is the best sort of banding card. It enables madness cards from *Torment*, and it also has the nice side effect of being permanent. It's really not such a bad card, come to think of it. Hey, banding is good!
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa100_pic1_en.jpg)
+![](https://i.ormos.uk/0a/94/0a941d5b013c6237d2a8eb4c5baad04efa00be6a691130f285bd15a7f2acb21b.jpg)
 
 **[Camel](https://web.archive.org/web/20031202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Camel)**  
  Whoops, spoke too soon. I listed this card not because [Desert](https://web.archive.org/web/20031202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert) is any sort of powerhouse, but because I think camels are pretty cool. Someday, if you work really really hard and write every week for three of the best hobby internet sites in creation, you too will be able to drag readers along on a paragraph about a mammal that spits, smells bad, and snorts pessimistically at every opportunity. (Come to think of it, this could be a paragraph on many guys I went to college with.)
@@ -124,7 +124,7 @@ As with emperors, it all starts with the deck you build. You have at least four 
 
 **1\. The Devoted Footsoldier.** This is the deck that sacrifices all in the name of taking out one flank as quickly as possible, so that your emperor can enjoy a 3-on-2 game. Even if you exhaust all resources to get there, it's worth the few turns you'll survive to pound away at the weakened team. Having a flank go down is extremely uncomfortable, and the opposing emperor will have to divert resources to stop you – resources that could have been spent on the *other* flank.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa100_pic2_en.jpg)
+![](https://i.ormos.uk/1d/1c/1d1ca0f7d78f0de08b9289a1e61c842340daaf23d0d24ff897c1caaaa9c39977.jpg)
 
 That diversion is the reason for your existence. When you are this lieutenant, every [Counterspell](https://web.archive.org/web/20031202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) that thwarts a spell is a blessing, every [Terror](https://web.archive.org/web/20031202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) that waxes a creature a compliment. All you want for Christmas is a dead opposing lieutenant and an enemy emperor who's running out of cards. Whether you deal the killing blow or not is immaterial – though on a good day, you'll get that chance.
 
@@ -159,7 +159,7 @@ A green-black mixture usually works best here. Take a look at the following exam
 
 **3\. The Catapult.** This deck does its best to ignore the opposing lieutenant altogether, and concentrates on dealing 20 damage to the enemy's head. It's quite a gamble, but also a fun one. (This model alone is a reason for supporting a two-player range in emperor.)
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa100_pic3_en.jpg)
+![](https://i.ormos.uk/7f/a7/7fa777f2c8c0ab87ae1ed19c4c9f1af347320440314900be85644e5eaa29af37.jpg)
 
 Bear in mind this isn't all about direct damage (though that certainly helps). The Catapult model tries much harder than the first two models to interfere with the direct workings of the enemy emperor deck. You want to be able to counter their spells, disrupt their hand, and/or blow away their permanents. Anything that looks like it might work in a duel is worth trying here – if you are shooting right for the enemy's head, a good emperor will support you by handling whatever your opposite lieutenant throws at you.
 

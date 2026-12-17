@@ -181,7 +181,7 @@ render_recovery:
   - Chain of Plasma
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a687.jpg)合計17ラウンドの長丁場も、いよいよ最終決戦。
+![](https://i.ormos.uk/3d/1c/3d1ca804a873b2038bd8d06b837b277bc3dab2087a3cfc828a26e596c6f0ab78.jpg)合計17ラウンドの長丁場も、いよいよ最終決戦。
 
 日本人初優勝、そして、ルーキーオブザイヤーどころかプロプレイヤーオブザイヤーまでも視野に入ってきた大礒。  
  今シーズン、Best 8に2回進出しながらも敗れ、三度目の正直に臨むJorstedet。
@@ -216,7 +216,7 @@ Jorstedet（手札3枚）
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a682.jpg)
+![](https://i.ormos.uk/37/c1/37c1ff028f40009355a0d1cd8921d0d716e3b47df65923177a17b4df6ad82379.jpg)
 
 2本入っている《溶岩使いの技/Lavamancer's Skill》を引けなかった大礒、ここは気を取り直して行きたいところだが、あいかわらずパンチ力に欠ける初手。しかも、2ターン目に《ゴブリンのそり乗り/Goblin Sledder》を引いてくるというチグハグさ。準決勝まではうまく噛み合っていた歯車が、微妙に狂いだしたかのようだ。
 

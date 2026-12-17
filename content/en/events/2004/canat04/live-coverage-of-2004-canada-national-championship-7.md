@@ -84,7 +84,7 @@ render_recovery:
   - Paradise Mantle
   occurrences: 29
 ---
-![](https://www.wizards.com/sideboard/images/canat04/dr1_1.jpg) Mark Zajdner is probably best known for his lack of an Inside Voice.
+![](https://i.ormos.uk/54/1a/541aaf79a838c14297c6905bb4c1f413ab14607ac0c216831167d2df0b2c9b4b.jpg) Mark Zajdner is probably best known for his lack of an Inside Voice.
 
 After doing no testing, Zajdner and visiting ex-American Champ Josh Wagener decided that he should play mono-black in anticipation of a huge blue-white presence this weekend. That intuition paid off big time, handing him a 3-0 performance in the first half of Day 1. Now he just needs to draft a spicy deck and he'll be well on his way to making Top 8 this weekend. Zajdner is confident of his chances. He's constantly drafting on Magic Online, and has played with *Fifth Dawn* a fair amount.
 

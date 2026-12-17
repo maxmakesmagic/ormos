@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm11)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm11)
 
   
 [Michael Hetrick  
@@ -65,7 +65,7 @@ Shahar Shenhar
 Yuuya Watanabe  
 (White-Blue-Red Geists)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm13)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm13)
 
   
 [Jon Finkel  
@@ -78,7 +78,7 @@ Shahar Shenhar and Yuuya Watanabe have something very distinct in common with on
 
 Watanabe took the title at Grand Prix Kuala Lumpur (giving himself a healthy lead in the race to become the captain of the Japanese World *Magic* Cup team in the process), while Shahar Shenhar vaulted his way to the top at Grand Prix Salt Lake City a few weeks later.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r12_shenhar.jpg)
+![](https://i.ormos.uk/1a/6e/1a6e0065d11871eb237000f9c625b37f16d2a731f78bf0f99d5428be735907cf.jpg)
 
 *Shahar Shenhar needs to fight through Japanese pro Yuuya Watanabe if he wants to keep his chances of a Top 8 alive.* 
 
@@ -90,7 +90,7 @@ Shenhar came out of the gates with an [Avacyn's Pilgrim](https://web.archive.org
 
 Shenhar built up his board a bit with [Wolfir Avenger](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Avenger), but a second [Restoration Angel](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) kept Watanabe's [Geist of Saint Traft](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) alive through yet another combat phase.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r12_watanabe.jpg)
+![](https://i.ormos.uk/da/8a/da8ac846d85951f4780a10e0c0511fe1f81db3b6c39d32a69c040d6c65805ae7.jpg)
 
 *Watanabe's [Geist of Saint Traft](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) does some serious work when flicker effects can save it from a suicidal combat phase.* 
 

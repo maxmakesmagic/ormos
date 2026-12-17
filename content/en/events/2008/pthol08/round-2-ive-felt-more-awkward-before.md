@@ -365,7 +365,7 @@ render_recovery:
 
 Osyp Lebedowicz and Ruud Warmenhoven are familiar with each other. So familiar, in fact, that Osyp wasted no time in regaling the audience with a classic tale.
 
-<table><tbody><tr><td><img alt="Ruud Warmenhoven and Osyp Lebedowicz go way back." src="http://www.wizards.com/sideboard/images/pthol08/R1_Lebedowicz_Warmenhoven.jpg" title="Ruud Warmenhoven and Osyp Lebedowicz go way back."><br><i>Ruud Warmenhoven and Osyp Lebedowicz go way back.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Ruud Warmenhoven and Osyp Lebedowicz go way back." src="https://i.ormos.uk/70/89/70899c8ffc1f205ab64011e0b82c778a24dc038be1c8030c91da824f9a48ebc8.jpg" title="Ruud Warmenhoven and Osyp Lebedowicz go way back."><br><i>Ruud Warmenhoven and Osyp Lebedowicz go way back.</i></td></tr></tbody></table>
 
 "One time I went out to a nightclub with Ruud. He says, 'American girls are so easy to pick up compared to Dutch girls.' So I'm like, 'Oh really?' And he says, 'Yeah, I have the perfect line. Wait for it.'"
 
@@ -409,7 +409,7 @@ Lebedowicz goes to 3 for Thoughtseize, and Warmenhoven answered back with a leth
 
 **Warmenhoven 1, Lebedowicz 0**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/R1_Warmenhoven.jpg"><br><i>Ruud gets by in a pinch.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3d/a5/3da538294d9bc03a1c90cac57f52174d962a187dee06c082de12d4a0158d491f.jpg"><br><i>Ruud gets by in a pinch.</i></td></tr></tbody></table>
 
 Lebedowicz led off the second game the same way he did the first: Forest and Llanowar Elves. Warmenhoven's Treetop Village allowed the Elf to sneak a point in, followed by a Forest and a pair of Boreal Druids.
 
@@ -425,7 +425,7 @@ The Shriekmaw hit play for full price, killing the first Imperious Perfect, whic
 
 A third Perfect from Warmenhoven enabled both 4/4 tokens to crash in, taking Lebedowicz to 19. Lebedowicz flashed Profane Command at the end of Warmenhoven's turn, threatening lethal with fear and damage. Warmenhoven just shrugged.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/R1_Lebedowicz.jpg"><br><i>Osyp gets a Ruud awakening.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/88/5f/885fb31f6083bccf85a6a27ad96e9f125180b328bdb72cb6705cf0b793219056.jpg"><br><i>Osyp gets a Ruud awakening.</i></td></tr></tbody></table>
 
 "I'm confused. I wonder what you have. I thought that was game..." Osyp said with a bewildered look. "MAN! I wish I knew my guys had pro black! Why couldn't you just scoop like a normal person?"
 

@@ -112,7 +112,7 @@ This is a variation of the last category for white to deal with pesky attackers 
 
 One of white's philosophies is what R&D calls the "don't mess with me and my people" rule. This is very similar to what you will see with white knights or the Federation on Star Trek. White sees itself as the good guy, so it doesn't like "shooting first," but as soon as the opponent's creature takes a swipe at either the white mage or his or her creatures, white is in the clear to destroy it.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intrepid%20Hero)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intrepid%20Hero)
+[![](https://i.ormos.uk/d9/79/d979893e201483552002ddb900df7f9336cbd9e68a11c4da6d2c034e6c5e3a90.jpg)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intrepid%20Hero)
 
 **Destroy a creature with power 4 or greater**
 
@@ -334,7 +334,7 @@ Deathtouch is one of the tools in black's arsenal. Little creatures can be prett
 
 While white has the more iconic mass-creature-kill spells, black, as the color of creature kill, has no problem killing all (or all but a subset) of the creatures. Black can use any of the various kill methods listed above to do it.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The%20Abyss)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The%20Abyss)
+[![](https://i.ormos.uk/49/d2/49d2a8f130e3ab00991a1f8da6fa31a936ee986ec8de8fc06827062d739277e6.jpg)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The%20Abyss)
 
 **Destroy a creature every turn**
 
@@ -486,7 +486,7 @@ Like black, green has access to the deathtouch keyword. Unlike black, green is m
 
 Green might be limited to having to answer the opponent's creatures with its own creatures, but that doesn't mean green doesn't have a few ways to do it. Another way to make creatures fight is to force it to happen in combat. Green has a bunch of different types of effects in this category. It can force a target creature to block, it can force a creature of the opponent's choice to block, or it can force all creatures to block.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Naturalize)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)
+[![](https://i.ormos.uk/75/fe/75fe769346e233b72857b52a2af805f0fbe07b38ae7c574cee107410e3a42ff0.jpg)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)
 
 **Destroy an artifact and/or enchantment**
 

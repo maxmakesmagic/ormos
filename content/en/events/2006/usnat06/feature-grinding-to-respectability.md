@@ -113,7 +113,7 @@ Aten + Eisel = some names
 
 He drafted a tight little control package, with four - count 'em, four - Rimewind Taskmages, 10 flyers and a pair of Frozen Solid for good measure. While he had confidence in his deck and stated that he liked it a lot, when Day Two and Round 8 rolls around and a nearly mono-white Wall of Stall is up in your grill, sometimes the bad guys win. Sometimes they even win two rounds in a row, and dash your hopes of grinding it all the way to the Louvre. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat06/Draft1Wide.jpg"><br><i>The tough job of grinding in is following by an even tougher reward: the right to run with the big dogs.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f0/c1/f0c1b7ec9db2c2a86f82d6378c3dbd4aa62c56beeb65d79d31ceb6985b4eb3fa.jpg"><br><i>The tough job of grinding in is following by an even tougher reward: the right to run with the big dogs.</i></td></tr></tbody></table>
 
 Nevertheless, Sharfman the upstart is here for the duration, or at least a few more rounds, and when you win your way in, they say that everything else is gravy. David might agree, but sure won't complain if he got a nice, big plate of mashed potatoes. Oh, and a succulent turkey. Stuffing too, pls/thx. 
 

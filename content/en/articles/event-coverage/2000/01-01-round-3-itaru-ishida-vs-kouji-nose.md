@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/973.jpg)*Itaru Ishida vs. Kouji Nose*
+![](https://i.ormos.uk/5e/44/5e4449802c5c88f4b78ff1caabb73434eb24a4e56c185c54ede786a8573f7ef1.jpg)*Itaru Ishida vs. Kouji Nose*
 
 Everyone knows Itaru Ishida, the humble bespectacled winner of the largest sanctioned event ever, Grand Prix - Kobe. Today he's only got two byes to work with, and so has concocted a blue-black-green build in hopes of maneuvering past six hundred other competitors. Meeting him after a two-round rest is Kouji Nose, a strong player from Nagoya, best known for his Top 8 finish in the 2000 Japanese Nationals. Nose is running a very strong blue-black-red deck.
 

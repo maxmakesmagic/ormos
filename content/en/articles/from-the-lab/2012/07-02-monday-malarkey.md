@@ -310,7 +310,7 @@ The other way, though, involves a pet card of mine: [Spellweaver Helix](https://
 
 ![](https://i.ormos.uk/3b/99/3b99c16d03b2158e760c00d4ac1fb9034ac4afe77c1ce7c98d3845e2442ed350.jpg)
 
-![Spellweaver Helix](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellweaver+Helix)
+![Spellweaver Helix](https://i.ormos.uk/01/e1/01e123b8901613f2e459db2b9ce915d7c876c2b7920e57c3bd0ca2b79709cf60.jpg)
 
 I loaded the deck with one-drops, which flourish in a post-Worldfire existence. [Faithless Looting](https://web.archive.org/web/20120702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) can get Worldfire into your graveyard for a future Helix. [Flame Jab](https://web.archive.org/web/20120702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Jab), [Forked Bolt](https://web.archive.org/web/20120702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forked+Bolt), and [Pillar of Flame](https://web.archive.org/web/20120702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+Flame) do their job as removal spells, and later they can help trigger the Helix plan. [Incendiary Command](https://web.archive.org/web/20120702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incendiary+Command) offers a bunch of helpful tools as well.
 

@@ -104,7 +104,7 @@ Entering the last draft round, only Pat Sullivan, Mike Hall and Peter Swarowski 
 
 **TW:** Is there a specific reason?
 
-![Rain of Rust](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rain+of+Rust)
+![Rain of Rust](https://i.ormos.uk/31/47/3147169be7d4d22a07d4c83ae987e507bc2d3f3e3cf948946c8ee06e3134d492.jpg)
 
 **Sullivan:** I just think you can't go wrong having good creatures and good removal. I think that drafting a red-black deck of card quality "X" will always beat a different color combination with the same card quality. It just seems to be the most powerful strategy.
 
@@ -142,7 +142,7 @@ Red-black's hardest matchups are green decks. Either you draft the creature remo
 
 **TW:** Well, this is *Darksteel*.
 
-![Domineer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Domineer)
+![Domineer](https://i.ormos.uk/0f/29/0f294d0a0f15720e9f7dbc8201999ebe3bdafc88643c9222313bc1b7f26119a4.jpg)
 
 **Swarowski:** Right. I was expecting to maybe get a [Razor Golem](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem), or anything. I first picked a Morningstar, then Bola, then picks three through eight I got nothing. Somehow I wheeled a (Pteron) Ghost and got a tenth pick (Neurok) Prodigy. The last pack was pretty good for me too. In my second draft I opened [Domineer](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer), and it looked like a pretty tough draft table. I figured that Gerard Fabiano would go Sunburst like a lot of the other pros, and [Domineer](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer) just wrecks them when you steal their 6/6 guy. It's a huge tempo swing. So I opened [Domineer](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer), then I got a third pick [Terror](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror), and a fifth pick [Somber Hoverguard](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) or something. I second picked a Spikeshot and I was thinking about going either blue-red or blue-black. In the second pack I picked up [Psychic Overload](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Overload), and some fairly late black removal- [Essence Drain](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain) and [Echoing Decay](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Decay). In the third pack I opened [Vedalken Shackles](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles), which is extremely broken. I've won a few games strictly off that. I took [Cranial Plating](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating), and splashed red for two [Suntouched Myr](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntouched+Myr)s and [Infused Arrows](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infused+Arrows).
 

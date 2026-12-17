@@ -77,13 +77,13 @@ So I had this crazy idea of doing a column with director's commentary of a previ
 
 When last we left our tour, I was just about to take you all to the best floor in the building, floor 3. Why is floor 3 the best floor? If you don't know the answer to that you just haven't been reading long enough to figure out how large my ego actually is. Yes, floor 3 is the home of Ramp;D. What floor could be more compelling than that? If nothing else, I have a lot more to say about floor 3 than any of the other three floors. But enough of my chatting without pictures. Onward! 
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_39.jpg)
+![](https://i.ormos.uk/65/31/653104e5adcc17eb8e975f5e0ff0fa0f12b18e5a3711a6a264740a2f2162f631.jpg)
 
 As I said during Part I, I didn't plan out what I was going to say. This panel does include a joke I've been making every since we moved into the new building. I believe the picture is from some **Dungeons amp; Dragons** product but every time we pass it, I make a rum joke.
 
 You'll notice that there is a whole lot of art based on our games hanging on the walls in the building. Basically, we like our art and have made the conscious decision to put it all over the walls. The interesting thing is that the people who select the art aren't necessary the people who play the particular games. This means we have quite a bit of cool art on stuff people don't use much scattered around the building. Nonetheless, I think it's great we use our own stuff to be our art.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_40.jpg)
+![](https://i.ormos.uk/d9/fb/d9fb6c354eed704063acf669312343e996035a11b8bcd9c3b5adf042bbd6b4d8.jpg)
 
 Here's how meeting rooms got named. When we moved into the new building each section got to name the rooms in its area of the floor. Thus (as we'll see in a moment), all the Ramp;D meeting rooms (bar one) got named after **Magic** cards.
 
@@ -118,11 +118,11 @@ I tried to convince another section to name one of their rooms Carnegie Hall as 
 
 [Next](https://web.archive.org/web/20081204000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16%1Aamp;page=2)
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_41.jpg)
+![](https://i.ormos.uk/fd/4c/fd4cf108223c704f2aa37b9deb2b62ba71321fcff4ed11e1555ac4765babc52c.jpg)
 
 So The Bat Cave is right next a meeting room named Wayne Manor. I'm sad to say these are two of only three superhero referencing rooms in the building. I'll be getting to the third.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_42.jpg)
+![](https://i.ormos.uk/bc/16/bc16fb6c4f1efcbe560f641b0e0411e15e435b24ba8bcf48f149740d1ef0e6ed.jpg)
 
 I included this picture for two reasons. First, I liked the weird running joke of all the goblin-themed **Magic** statues. Second, this thing has an awesome story behind it and I love filling you all in on some of the quirkier aspects of Wizards of the Coast.
 
@@ -132,19 +132,19 @@ Anyway, for some reason, one day someone left something on the [Goblin King](htt
 
 One of the fun things about working at Wizards is that there is a much more playful atmosphere than you would find in a traditional corporate environment. The [Goblin King](https://web.archive.org/web/20081204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King) is but one such example.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_43.jpg)
+![](https://i.ormos.uk/7a/f2/7af2d26355eba0c4d4aa1a4d7952fa99f86821b75b81a2cdffb9b3438018e3cd.jpg)
 
 I guess I should take a moment to explain what exactly the murals are. To decorate the major hallways, it was decided that the art department would create murals combining art from all the different games Wizards currently and formerly has made. These murals are changed from time to time (the original plan was every six months but in reality it's working out closer to eighteen). 
 
 One of my favorite things about the murals (besides that they look cool) is that there are all sorts of things hidden in them. I've walked by the same mural for months only one day to suddenly realize that there was a piece of art I hadn't noticed. It's also a lot of fun figuring out where you've seen a certain art from.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_44.jpg)
+![](https://i.ormos.uk/ff/de/ffde6ba936ab13fc9a18500a283311f4eef435a623435ebc5029ddc407ce42da.jpg)
 
 If I told you one picture had more trouble than any other, would you have guessed this one? Well, rather than tell you why don't I start by showing you. Here's the original photo, we took during the initial walk through. 
 
 Click here.
 
-![](http://wizards.com//mtg/images/daily/mm/mm16_1.jpg)
+![](https://i.ormos.uk/5d/0b/5d0ba686e19dddab2db7e87dbca30d2e84713e7d7f545da9db8b972412f324d8.jpg)
 
 Can you spot the difference? Yes, I incorrectly identified the statue as [Goblin Bomb](https://web.archive.org/web/20081204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bomb) rather than [Goblin Grenade](https://web.archive.org/web/20081204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade).
 
@@ -154,13 +154,13 @@ I knew that the card was the red card from *Fallen Empires* but when I plucked t
 
 Click here.
 
-![](http://wizards.com//mtg/images/daily/mm/mm16_12.jpg)
+![](https://i.ormos.uk/25/4d/254d80d96a7bd9c9aad020e6ead8082084d1c4194ea0178166d59a622eb5925b.jpg)
 
 But this isn't the photo that ended up in the final article. Can you spot the difference?
 
 Yes, I accidentally wrote "Fourth Floor Kitchen," but we're on the third floor (and yes, I did it wrong in both versions of the photo). I offered to redo the photo, but Monty felt he could fix it in Photoshop. For the Making Magic trivia buffs, this photo is the only one that needed to be altered. 
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_45.jpg)
+![](https://i.ormos.uk/0a/af/0aaf10830235728685a15dd8fb2a4751ca69604ad3b5ba51e81c487be79c725c.jpg)
 
 This picture was taken the day of the initial tour, but the previous photo was taken the next day. Normally things like this don't matter, but the items on the free table were gone by the time I came back. That is why the previous photo has me standing so close to the Goblin Grenade statue.
 
@@ -174,13 +174,13 @@ The downside to the Free Table is that some people forget the whole "anything pu
 
 Anyway, the Free Table is but yet another quirky perk of Wizards life.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_46.jpg)
+![](https://i.ormos.uk/ea/cf/eacfd303ad22aa8c789d5f85a72d6f46fd5956f0a0bbde7643a5c61c63a18c77.jpg)
 
 This is a picture that I got on pick-up day. When I was looking through my pictures trying to piece the article together I realized I had forgotten the pop machine (yes I say "pop"; I'm from the Midwest). I really wanted to show off a lot of the perks and the soda machine is a nice one.
 
 Here's the quick story behind it. Once upon a time, back in the old, old building, Wizards had free soft drinks on tap, including Thomas Kemper Root Beer (which I think is regional, but good stuff for those that like root beer). While that sounds great, here's the problem. A restaurant (at least a good one) takes great care to keep their soda gun clean. At Wizards, there was no one assigned to such duty. Thus, although we had free soft drinks, not a lot of people wanted to use it. Then one day, as a cost cutting measure, management changed from the free soda gun to 25¢ cans. The employees were pretty happy because cheap clean soft drinks were a step up from dirty free ones. 
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_47.jpg)
+![](https://i.ormos.uk/de/f6/def6473d83c1588d69e2d7716464a69c5518572e0c3cb0d2aad59f2e0c7f7726.jpg)
 
 For each picture I would stop and think what I wanted to say. Then I would write it on the white board and pose for the picture. The joke behind this picture was that I had no mail. And really with the advent of email, I'm not sure why I should even expect to get much snail mail. Anyway, that was the joke. All I had to do was look sad. If we had filmed this tour on video, this would be the blooper clip where I couldn't stop laughing. 
 
@@ -188,7 +188,7 @@ Somehow the idea of trying to look sad made me laugh uncontrollably. In the pict
 
 By the way, four people took me up on my offer and wrote me a letter. Thank you to those four individuals. You know who you are.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_48.jpg)
+![](https://i.ormos.uk/cd/28/cd288b3ac1ecd76fdee40ca89d87f34c612dbdf4bec01f24e988db3b95173cea.jpg)
 
 Right next to Ramp;D is a big conference room called Lost Temple (a *Starcraft* reference I believe). When we first moved into the building and when I did the tour, this was where the Computer Lab was, a literal stone's throw away. When we built up our Digital Games department, it got moved downstairs to be near them (on floor 2). The Lost Temple is now just a big meeting room. I use it, by the way, to run my [biweekly design seminars](https://web.archive.org/web/20081204000000/http://magic.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/12).
 
@@ -198,7 +198,7 @@ Finally, yes, that is a Watto statue hanging from the ceiling in the background.
 
 [Previous](https://web.archive.org/web/20081204000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16%1Aamp;page=1) | [Next](https://web.archive.org/web/20081204000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16%1Aamp;page=3)
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_49.jpg)
+![](https://i.ormos.uk/54/6d/546d1488ab9a97b300f3fb87dd61507fb907d000fa5c3c422c7fae8d8866576e.jpg)
 
 On the wall next to the Pit hang three uncut **Magic** sheets: a Beta common sheet, a Beta uncommon sheet and a Beta rare sheet. I think we got them originally because we felt it was something cool to hang in Ramp;D. Now that we've had them for three years, it turns out it's something we look at all the time for inspiration. Whenever we have an issue, we'll always look to see "what Richard did."
 
@@ -206,7 +206,7 @@ For those who like outtakes, here's the first photo Lora took.
 
 Click here.
 
-![](http://wizards.com//mtg/images/daily/mm/mm16_2.jpg)
+![](https://i.ormos.uk/a4/c9/a4c9413079404e74e6fde7d7d7f90dd81c2f3f8c533e2bc56a300641344ad993.jpg)
 
 That's why the shot we used has the camera slightly angled, to avoid the glare.
 
@@ -214,17 +214,17 @@ I took one other picture because I wanted to explain that we had a sheet of each
 
 Click here to see it.
 
-![](http://wizards.com//mtg/images/daily/mm/mm16_9.jpg)
+![](https://i.ormos.uk/11/a1/11a12fc0fb6c2a7005bcc6d49617246d7992f2ab55e6a926292c858f9cade5eb.jpg)
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_50.jpg)
+![](https://i.ormos.uk/c7/52/c75292fef86a515d750620a7f7865ba7bb25fbdd0866773ccfd9fd9134652161.jpg)
 
 One day many years ago this sign showed up. It sounds very ominous and it scares the bajeebees out of any DCI members that get brought to the Pit on a tour. To the best of my knowledge no one yet has lost their eligibility to compete in Marquee events. 
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_51.jpg)
+![](https://i.ormos.uk/56/b7/56b718d9d370f8b7580e8614ffafae478cfb7ea99ab34f5477625595a899d2f1.jpg)
 
 I have no idea why I felt a need to waste a second picture on this sign. Ideally what I needed was a closer picture of it with my sign from above, but we never shot it and it never occurred to me to reshoot it.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_52.jpg)
+![](https://i.ormos.uk/0a/e6/0ae6ba3003583d16d19ed7afdbc3478d260ad766e25f3a4c191d0cefa457b9db.jpg)
 
 My "take photos over lunch" plan worked great with one or two small hiccups. This photo was one such problem. Normally the Pit is full of hustle and bustle, but at lunch it's like a ghost town. It was so underwhelming that I felt obligated to explain why there were so few people there.
 
@@ -232,9 +232,9 @@ Another thing I dislike about this shot is that it doesn't do a good job of show
 
 Click here to see the even worse photo of the Pit.
 
-![](http://wizards.com//mtg/images/daily/mm/mm16_3.jpg)
+![](https://i.ormos.uk/3f/b4/3fb4d883a8ee59bd31dcb8ca833bb007a9d6a335008e502522700e09cba94be1.jpg)
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_53.jpg)
+![](https://i.ormos.uk/c9/85/c985e232f26a8f86859fabaca9f2d2f90f9b00bb53613cd098b2fc6654635e9b.jpg)
 
 Not everyone leaves the Pit during lunch. Matt was here so I decided to make fun of him. There have been a series of running jokes that we abuse Matt in Ramp;D. Luckily, we have hired Ken Nagle, so now we get to make the jokes about him.
 
@@ -248,7 +248,7 @@ Let me point out a few things you might not have noticed.
 
 One night I took them out to dinner (and by me, I mean me with Wizards picking up the check) and we got to talking about *Exodus*. The only card that the group thought was good was [Carnophage](https://web.archive.org/web/20081204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage). Matt, though, had his eye on one other card, [Oath of Druids](https://web.archive.org/web/20081204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids). He said "it looked good to him." At that same dinner, I had a fight with Finkel over whether or not the card [Forbid](https://web.archive.org/web/20081204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbid) was any good (I was saying yes). I told him that he'd be playing it within a month. At U.S. Nationals that year (about a month later), Finkel walked up to me and said I was right. The deck he played was known as Forbidian ([Forbid](https://web.archive.org/web/20081204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbid) + [Ophidian](https://web.archive.org/web/20081204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ophidian)).
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_54.jpg)
+![](https://i.ormos.uk/4b/fc/4bfc79d5d4e1307ac755ebc43ac007ca0d4cc1b0712a5809b9d0c94867e4c2fd.jpg)
 
 Yes, this photo of Mike was the one sitting on Matt's desk. Two quick observations.
 
@@ -256,7 +256,7 @@ Yes, this photo of Mike was the one sitting on Matt's desk. Two quick observatio
 
 #2) Yes, that is a picture of my family hanging on Mike's wall to the right of his computer. For some reason, Mike always keeps the latest version of my family's holiday card on his desk. (Click [here](https://web.archive.org/web/20081204000000/http://magic.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mr310) and scroll to the bottom to see my family's card from last year.)
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_55.jpg)
+![](https://i.ormos.uk/66/90/6690bcad210c353de938b45bd5e7adce3c7255097b9b32b6f94a2ecca36cd4ab.jpg)
 
 Here's where Aaron sat two years ago. Since this time he was promoted to Director of **Magic** (I believe Aaron was the Head Developer when this was taken). He now has an office (which we'll actually see later in the tour). In fact, everyone in the Pit has moved since this tour, so no one sits exactly where you see them here.
 
@@ -270,7 +270,7 @@ A few observations:
 
 #4) My desk was directly across from Aaron's. This was because at the time I was Aaron's boss. (Oh, the times how they've changed.)
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_56.jpg)
+![](https://i.ormos.uk/54/6b/546b55e05377157a2ed6530b9afd500bd3deb1a908e316bf3d60efadcdb2f0cf.jpg)
 
 Speaking of my desk, here we are. While my desk ebb and flows, it really does get this messy. About once a year, Bill Rose (the VP of Ramp;D) threatens to move me unless I clean it. (Moving me is the only way Bill knows to force me to clean my desk.) You can see Aaron right behind me, showing the relationship between our desks. You can also see where Matt and Mike's desks are in conjunction to mine.
 
@@ -290,7 +290,7 @@ Other observations:
 
 Click here to see the version I didn't end up using.
 
-![](http://wizards.com//mtg/images/daily/mm/mm16_4.jpg)
+![](https://i.ormos.uk/fd/31/fd314179252831ca112ba178b339e65f025c1c1e3298bf99ecaaca69144efc3d.jpg)
 
 I felt the other picture did a better job of giving you the essence of my desk. There are a few things to see here though:
 
@@ -302,17 +302,17 @@ I felt the other picture did a better job of giving you the essence of my desk. 
 
 [Previous](https://web.archive.org/web/20081204000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16%1Aamp;page=2) | [Next](https://web.archive.org/web/20081204000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16%1Aamp;page=4)
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_57.jpg)
+![](https://i.ormos.uk/f3/d7/f3d7bc108c3f78ff7d8eebd12baed6801c86257f1420c97ac9f04ca7c8ab06a8.jpg)
 
 One of the most common questions I get is "was that really top secret stuff"? The answer is yes. The card file and playtest cards were actually from a then-unpublished set. Monty did spend a bit of time with various photo enhancing programs to see if he could find anything. Ultimately he became convinced that the picture had too low a resolution to actually blow up any text and have it be anywhere close to legible. 
 
 The real lesson is that if you somehow manage to break into Wizards of the Coast's offices and make your way to the Pit, valuable future information can be harvested from my desktop. Hmm, maybe that's why I keep my desk so messy—to decrease the chance of an intruder finding anything useful.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_58.jpg)
+![](https://i.ormos.uk/e0/70/e07025054a992e335b8572c6807fd8901b6bf79b93bb1257ccad2e542cf9b307.jpg)
 
 Devin's desk was just next to mine (I know someone somewhere made a little Pit cubicle chart—that's why we had to move to mess that guy up) and in general he kept it pretty spotless. What you see here is actually Devin's desk on the dirty side. Anyway, my desk looks bad enough, but in contrast to Devin's desk it looked even worse. 
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_59.jpg)
+![](https://i.ormos.uk/38/08/3808d9540614c6b345287edf4e8f52d8045aee3f6ec235f164e233f40b201ec3.jpg)
 
 People always seem surprised that I don't have an office. For the record, I neither need nor want an office. I have been offered a manager's-size cubicle outside the Pit on numerous occasions and have always turned it down. I like being where the action is.
 
@@ -320,7 +320,7 @@ Anyway, my boss—the Director of **Magic** Ramp;D—gets an office. At the time
 
 This is another picture that looking back seems a bit of a waste. I took up two valuable photos to show you Randy's office. I should have done it in one (or possibly none).
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_60.jpg)
+![](https://i.ormos.uk/c1/5d/c15d7acf6322bcdb32ebb3a76a361912eaee56a2587813200c725eeb46ecd25f.jpg)
 
 This photo was left lacking for several reasons. One, it was hard to get the shot we needed to really show you Randy's office. Two, there was nothing remotely about **Magic** in it. I covered the white board with my mini white board to tease that I was hiding information, but the truth is that nothing on the big white board has anything to do with **Magic**. 
 
@@ -328,13 +328,13 @@ Before I move on to the next picture, there's a photo that was taken that got cu
 
 Click here.
 
-![](http://wizards.com//mtg/images/daily/mm/mm16_5.jpg)
+![](https://i.ormos.uk/01/13/01135067e0643b408893e37906aae36de178c3179250a52bd661fcfa3ab37524.jpg)
 
-Ah, the infamous White Board of Wisdom made famous by the "[Is Gum Food?](http://magic.wizards.com/magic/images/mtgcom/fcpics/features/mr147_gum.jpg)" argument. So why did I cut this picture? Because the board was empty. I wrote the question on it right before the photo was taken. When I was cutting photos I realized that the White Board of Wisdom needed lots of comments on it to recapture what you all had seen when last we showed it to you. Thus, I cut the photo.
+Ah, the infamous White Board of Wisdom made famous by the "[Is Gum Food?](https://i.ormos.uk/22/f8/22f8c4b43fa59e2c93b88938d16baad94e206a70fa38ea4b7a12756c93ecbb1b.jpg)" argument. So why did I cut this picture? Because the board was empty. I wrote the question on it right before the photo was taken. When I was cutting photos I realized that the White Board of Wisdom needed lots of comments on it to recapture what you all had seen when last we showed it to you. Thus, I cut the photo.
 
 I'm sad to say that the White Board of Wisdom got used for some actual business purpose and has not served its Wisdom function in over a year. Maybe I should do something to fix that.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_61.jpg)
+![](https://i.ormos.uk/82/55/8255f35ce549772a4d98fee40c28dae7bf3f09cc7a2cf6302744aee576697539.jpg)
 
 For those who have trouble reading the white board, it says:
 
@@ -359,112 +359,112 @@ I will also point out that this is the only photo that allows you to see what th
 
 Next is another picture I cut. Click here.
 
-![](http://wizards.com//mtg/images/daily/mm/mm16_6.jpg)
+![](https://i.ormos.uk/a0/24/a0240dade2c1fd2460f1148e322ff0b85870927ac347fc26e3f92e4db9dba49d.jpg)
 
 I cut this picture because it had little value other than letting that guy making the seating chart understand the location of Bill's office and the Danger Room.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_62.jpg)
+![](https://i.ormos.uk/72/c4/72c438b2b6f32d21f3e503a3236cda1fb3bc146be521cac8675f4ffc12973f4f.jpg)
 
 Before the tour, I had not realized how many of the **Magic** statues were goblins. For those who can't place it, this card is from the art of [Goblin War Drums](https://web.archive.org/web/20081204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+War+Drums). Yeah, I don't know who made the call what cards got turned into a statue.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_63.jpg)
+![](https://i.ormos.uk/c2/0a/c20a44367c9776b2c56611cd5e3672986f296bed225604f87efffa23eb8c652f.jpg)
 
 I believe if Del had mental powers capable of making my camera explode, you might never have seen "80,000 Words." You for sure would never have seen this photo.
 
 The reason I felt so strongly that I needed to include Del is that she is an integral part of the process, and I wanted to use the tour to show up some of the lesser known aspects of **Magic** and Wizards.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_64.jpg)
+![](https://i.ormos.uk/5a/cc/5acc1b6a2e5b1812ccf4f7396b88ebabf85a2268029ffda028e56bf2fd395808.jpg)
 
 To give you a little vantage point, see the walls on the right side of the screen. That's the edge of the current Pit. Since this tour, we increased the size of the Pit and lowered the outside walls to desk level. There are three meeting rooms along this wall and two as you wrap around to the other side. I show you the meeting rooms in the order you come to them. 
 
 [Previous](https://web.archive.org/web/20081204000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16%1Aamp;page=3) | [Next](https://web.archive.org/web/20081204000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16%1Aamp;page=5)
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_65.jpg)
+![](https://i.ormos.uk/70/32/7032589ecc930d9395bfb4f7a3313720e951e897eff8c7c07b35a9cbfa985c0a.jpg)
 
 All of the meeting rooms have some art on the wall that is supposedly connected to the name of the room. While the Ramp;D rooms are grokkable, there is some art that three years later I still haven't figured out what the connection is.
 
 Why do all the cards have a strip taken out of them and have some weird treatment to them? I'm told it was to be artistic.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_66.jpg)
+![](https://i.ormos.uk/e2/03/e203ebfc677693e91a9451c47b72303923f561ed6bd5098206044663107cc379.jpg)
 
 This wall art wins my vote for the ugliest in an Ramp;D meeting room. They couldn't even have the whole card have a single treatment.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_67.jpg)
+![](https://i.ormos.uk/16/9f/169f9d89ae0398b7c2262b78133905f954b26e04c032d9607ba4abafe8bf4c60.jpg)
 
 This meeting room is the one that Aaron turned into his office. He kept the giant [Castle Sengir](https://web.archive.org/web/20081204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Sengir) art on the wall. Also, Aaron's office is still in our system to reserve. One day, I'm going to reserve it and kick Aaron out for an hour.
 
 Why didn't I want to name the room [Castle Sengir](https://web.archive.org/web/20081204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Sengir)? Because I didn't think the card was good enough to warrant a room name.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_68.jpg)
+![](https://i.ormos.uk/f3/c9/f3c91a74fecd3108fc3cd48db57d2f23ac9ebad42839d740563b2cc07e89d0df.jpg)
 
 Since this picture was taken, the couch has been stolen. Yes, Wizards of the Coast has office furniture poachers. 
 
 Here, by the way, is a second shot we tried with me in the shot on the couch.
 
-![](http://wizards.com//mtg/images/daily/mm/mm16_7.jpg)
+![](https://i.ormos.uk/d0/23/d023c26d20e03c89174303c493461120c45c39954c28c6ccdb04a157ad9f477d.jpg)
 
 I decided later that you didn't need to actually see the couch to get that the room had a couch. 
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_69.jpg)
+![](https://i.ormos.uk/ce/8a/ce8a609058fe85834822efb407815f1cc024414fbc7f94078e4b0f3b7f0fb6f7.jpg)
 
 Man, I loved the "posing in front of a room's name" shot. I don't know why though. Boring! I do think this is the cleverest of the **Magic** card room names though.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_70.jpg)
+![](https://i.ormos.uk/88/ce/88ceecae51f54e969f6d6379ce2d5127044548c97193acdb47859a986d308d1d.jpg)
 
 Here's an obscure joke. The item behind me was the portal that appeared on the product *Portal*, one of our attempts to make a simpler version of **Magic** to ease beginners in with. The portal was mocked up as a promotional piece to use when we were pushing *Portal*. It now hangs by the area where the creative team sits.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_71.jpg)
+![](https://i.ormos.uk/65/03/650329d0e0359203459c5eb8495ad583eab11778e244e865bacd6a526133299e.jpg)
 
 This photo is in the running for the lamest one in the tour. When the shelves are full of brand new **Magic** art, it's awesome. When the shelves are empty, not so much. "Now let's go look at blank walls at the museum."
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_72.jpg)
+![](https://i.ormos.uk/6d/54/6d54dbbcabb5b0b6aa3366e1b4d50166047eab13b7f8355bad42479c98b04bad.jpg)
 
 This was another pick-up shot. I felt we needed something that conveyed how hard the creative team worked. Blank shelves really didn't do the job. This shot was one of the ones that we had to go over with a fine tooth comb to make sure we weren't making something public that wasn't supposed to be.
 
 Now here's a photo of the creative team that I had to cut. Click here.
 
-![](http://wizards.com//mtg/images/daily/mm/mm16_8.jpg)
+![](https://i.ormos.uk/cc/b7/ccb7bade1c56085e70fdf5495c307acb8e88d5ccfa225056e45d13c7626b29c8.jpg)
 
 Why was this cut? Because I forgot that we hadn't yet made it public knowledge that Doug had replaced Matt Cavotta.
 
 [Previous](https://web.archive.org/web/20081204000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16%1Aamp;page=4) | [Next](https://web.archive.org/web/20081204000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16%1Aamp;page=6)
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_73.jpg)
+![](https://i.ormos.uk/7c/86/7c86e57ad9f26af9f18715ddc83acfe5beaa9f3bde9b6f827bf250b9c945c9dd.jpg)
 
 You might think the "Research" line is a joke, but it's not. The Creative Team has to double check what some novel said a lot more than you would think.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_74.jpg)
+![](https://i.ormos.uk/72/0a/720a874a03b1afee2cfc9dc0eca936b9b3378de9ae779b2ff27abfda1f45cf82.jpg)
 
 This proved to be one of the most popular photos on the tour. While Jeremy did pose for this shot, I feel he was only trying to recreate how he looks when he's had four or more Red Bulls.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_75.jpg)
+![](https://i.ormos.uk/d0/09/d00965256dab0f0327235f69620828bcd48624ba15288fce125976c4e97f0a23.jpg)
 
 This was another pick-up photo. CAPS (which stands for Creative And Production Services) is a huge and important part of the **Magic**-making process. They take up half of the third floor so once I realized I had forgotten them I went back to get this photo. The room has a lot of technical equipment that the photo did a poor job of capturing. 
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_76.jpg)
+![](https://i.ormos.uk/7e/dc/7edc8e470bd7b53ded3bf63a5d13f5a006a890ea0af69d7bbc01b55147092843.jpg)
 
 I do so love referencing old columns. If I could have figured out how to put a link to [Elegance](https://web.archive.org/web/20081204000000/http://magic.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mr146) in the photo I would. The reason I link old columns so much, by the way, is that the majority of readers have not read all 350+ of my columns, and this is a way to expose readers to columns they might have missed. (Warning: Elegance is a love it or hate it type of column.)
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_77.jpg)
+![](https://i.ormos.uk/e0/ae/e0aedf09ff4e456e9741edbf75e81dd6b493e03ebf62eafaf20fe2f0530547db.jpg)
 
 To try and create closure for the tour, you'll notice that I'm moving back out through the lobby to exit the way I came in.
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_78.jpg)
+![](https://i.ormos.uk/54/16/5416d89dc3ba3d7447cffe867c68a0e8f3b7342651d2c1b1352be40872c2b54d.jpg)
 
 I spent some time trying to figure out how to end the column and I decided that I liked using my normal article structure. So you get "Join me next week ..."
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_79.jpg)
+![](https://i.ormos.uk/7e/ea/7eea3f17291b58297696cf2548f1a2e068926802fb3c642602ce65f3fe1a0791.jpg)
 
 And "until then..." What, by the way, is going on with my face in this shot?
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/making/mr240_80.jpg)
+![](https://i.ormos.uk/d2/75/d275a9c12ef0b73835ee434b0b01e2275280bf210ad3225e41855f5972e6ca68.jpg)
 
 For most of the pictures I just had Lora take one shot but since we knew we were at the end, she took several pictures for the last one. Yes, this was the best one. 
 
 Here's the other two. Click here.
 
-![](http://wizards.com//mtg/images/daily/mm/mm16_11.jpg)  
-![](http://wizards.com//mtg/images/daily/mm/mm16_10.jpg)
+![](https://i.ormos.uk/22/9f/229f801fe91cb5b8b65692ad97e77cc184022e80d4e6fa12cec1c1fd55be89c1.jpg)  
+![](https://i.ormos.uk/c7/2f/c72fa57302260b66389dc536ba46e05b99df1d54a29dbf9de79646079c608070.jpg)
 
 See, I said it was the best of the three. In the last picture I look constipated.
 

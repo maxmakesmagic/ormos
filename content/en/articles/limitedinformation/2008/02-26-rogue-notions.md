@@ -172,7 +172,7 @@ Speaking of [Stinkdrinker Bandit](https://web.archive.org/web/20080226000000/htt
 
 The first reason is simple, if a bit dry. What card would care about toughness at that point? The popular "timeshifted" land [Desert](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert) of course! At the time, [Desert](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert) was a highly played card in FFL, the internal Wizards testing league, especially with Faeries and Rogues getting major boosts in power. Stinkdrinker was given the toughness enhancement as a kind of trace buster buster to push these themes along. But there's another reason as well:
 
-![Frenzy Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenzy+Sliver)
+![Frenzy Sliver](https://i.ormos.uk/e5/72/e572171943e7b90e482798465bcb283ea0b0536c8304bf66579d80f2b273d369.jpg)
 
 Remember this little gem from *Future Sight*? Stinkdrinker giving +2/+0 would effectively be granting rogues frenzy 2. It would be strange to introduce the frenzy keyword on a single card in the block. But it's also strange to spell out the ability and not use the keyword so recently introduced. We decided to approach the issue laterally and change the effect slightly to the printed version. In this way the card was materially unaffected, while frenzy was conserved for its proper introduction.
 

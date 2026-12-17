@@ -81,7 +81,7 @@ render_recovery:
   - Counterspell
   occurrences: 61
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/f_fortier_muller.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Andre Müller and Remi Fortier battle for the top slot in Valencia.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/98/d0/98d0256a8bc7d12260c806dc27bd7e388ff8b946cb9575aad9a5756533b02fae.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Andre Müller and Remi Fortier battle for the top slot in Valencia.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 I've been tossing the word epic around a great deal this weekend. It's a great word. Only four letters long, it manages to somehow sound like a word much larger than it actually is. With all of the precedents set this weekend, it just always seemed like an appropriate description. Sure, Enduring Ideal may have had a little to do with it, but that just makes it that much better. Seriously, think about all of the things that happened this weekend.
 
@@ -105,7 +105,7 @@ Müller 1, Fortier 0
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/f_muller2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Andre Müller focuses on the win.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/22/7e/227e16b23a71be231443161e1442225dc5e138608017c09d449c1e7b110604e0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Andre Müller focuses on the win.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Andre's initial seven wasn't anywhere near what he was fortunate enough to draw in the first game. In fact, it was bad enough that keeping was totally out of the question. His second six were just fine, containing a couple *Invasion* sac lands, a Seething Song, and his deck's namesake, Enduring Ideal.
 
@@ -133,7 +133,7 @@ I know what you were really thinking, Andre, and there will be plenty of time fo
 
 ### Game 4
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/f_fortier2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Remi Fortier keeps his cool.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/40/1a/401a05edcced5f159b634879925cec16f006880ec23a65bc1ea2f5847e982555.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Remi Fortier keeps his cool.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Remi got on the board first with a second-turn Tarmogoyf. He was a just a little guy for now, but puberty was on the horizon. A Counterbalance on the third turn was a pretty nice addition to his side, provided he could either get lucky or find a Top (which would be lucky indeed). When Andre played Burning Wish the following turn, the Counterbalance flipped up a Venser, which could be really good later, but wasn't what he needed right then. Andre's Burning Wish got Cranial Extraction, which he had wished for in an earlier game but never played. Maybe he'll dignify us by actually playing it this game.
 
@@ -151,6 +151,6 @@ Despite the ramifications of this game, it was unbelievably fast. Remi used a Ch
 
 A few turns later, all either player had done was draw, play lands, and attack. Soon, Andre found himself in danger of being killed. Faced with no choice, Andre had to move in and go for it. He sacrificed two lands and dropped an Enduring Ideal onto the red area of the playmat. Remi calmly tapped four of his lands and slid his Venser, Shaper Savant (MVP!) right next to the Ideal. Andre just smiled and extended his hand.
 
-![](https://www.wizards.com/sideboard/images/ptval07/f_check.jpg) 
+![](https://i.ormos.uk/c9/5e/c95e85e2914d1b1cfdd1e6e30ebe3bd31d62bd37809850089935055c4d5f3d43.jpg) 
 
 Remi Fortier defeats Andre Müller 3-2 to become your 2007 Pro Tour–Valencia Champion!

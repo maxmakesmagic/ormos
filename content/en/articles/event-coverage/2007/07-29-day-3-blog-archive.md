@@ -109,7 +109,7 @@ render_recovery:
 
 "I don't want to be known as Dave Grant… I'm The Great White Hope, or GWH" remarked GWH as he shuffled up for round 8.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/great_white_hype.jpg)*Dave Grant*
+![](https://i.ormos.uk/85/b6/85b63e4edd2cee170baabece386cdee18a892bec8ff02675c246218cdafb21fe.jpg)*Dave Grant*
 
 When 'The Hope' was last in the coverage, he had just drafted a red green deck which he deemed a little bit ropey, in spite of a pair of [Sprout Swarm](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm)s. Four rounds later, he was 4-0 in the draft and sat at a very exciting 6-1. His opponent Brad Barkley is one of the best players in Scotland right now stood right near the top of the standings also, and with a pretty hot Red/White/Black deck to match The Great White Hope's Red Black monster.
 
@@ -129,7 +129,7 @@ Even after a mulligan to a one land hand, the Great White Hope was ready to show
 
 "She's quite hot isn't she?" suggested GWH as he discarded a [Swamp](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) to use as an [Incinerate](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) on the Elemental at the first opportunity. He followed up with [Midnight Charm](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Charm), to kill the 5/4. Jaya soon died to a [Ghostfire](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire), but she'd done her job, and Dave was still in the race, though when his [Basal Sliver](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basal+Sliver) found itself facing down [Shivan Sand-Mage](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Sand-Mage) and [Emberwilde Augur](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emberwilde+Augur), things started to look a little dicey.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/dave_grant_v_bradley_barclay.jpg)
+![](https://i.ormos.uk/4e/3a/4e3a1dc09dbcb8139fed4b115c5204afff077f55faeb5ca0f44ed20c211d071a.jpg)
 
 [Basal Sliver](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basal+Sliver) blocked the Augur, and a [Brute Force](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brute+Force) kept the Great White dream alive. A [Ghostfire](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire) meant that briefly [Basal Sliver](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basal+Sliver) was the only creature in play. [Corpulent Corpse](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpulent+Corpse) soon came in for Barclay, and got to smash in unimpeded. The Hope crashed back with his sliver and a [Henchfiend of Ukor](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Henchfiend+of+Ukor), taking the life totals to 11-10 in Barclay's favour.
 
@@ -198,7 +198,7 @@ Craig swung in, and it was all over.
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/craig_drafting.jpg)*Craig Stevenson*
+![](https://i.ormos.uk/d9/4a/d94a1778d14b621daa064e4786c3efcdae6d77f53221cf0f391cd9edcef3da99.jpg)*Craig Stevenson*
 
 Going into round 10, we have what is a match that could eliminate either player from contention for top eight. Both Stuart Wright and Craig Stevenson, editor of Starcitygames.com, made top eight of English Nationals last year, with Craig walking away with the title of English National Champion a year ago.
 
@@ -236,7 +236,7 @@ Fatal Attraction meant that Craig's Nessian Courser wasn't going to last too lon
 
 Orcish Librarian ensured that Stuart continued to know exactly what he would draw each turn, and he played a Castle Raptors. Craig's Veiling Oddity proved a little impotent, thanks to Saltfield Recluse, but Craig did manage to deal with the troublesome rebel, with a Shaper Parasite.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/craigs_note.jpg)
+![](https://i.ormos.uk/45/d2/45d238808aa6d047ac07f65de4dcdb4e5702b686e864146d01ea652a0ae4147f.jpg)
 
 Stuart played a Sunlance on Veiling Oddity on his turn, then used Grinning Ignus to fuel a huge Empty the Warrens for 8 goblins. Craig simply played a Havenwood Wurm at the end of Stuart's turn. The life totals were 13-16 in Stuart's favour, and suddenly things looked grim for the National Champ. Craig played a morph, and immediately revealed it to be a Fathom Seer, to draw some extra cards. Stormcloud Djinn then joined the party for a pretty clogged up board.
 
@@ -304,7 +304,7 @@ Now that we are back into the final rounds of Standard, there we have a full bre
 
 In the big fight for top eight, there are a couple of dredge decks in the running. Dredge is one of those decks that appears high risk high reward, that is potentially not quite as high risk as you might think. If you have enough practice it can be very powerful, and both Tom Harle and Stuart Wright made it to the feature match area with their powerful dredge decks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/bas_v_stuart.jpg)
+![](https://i.ormos.uk/66/73/667380333f7757ef923f3894898bb52b4564f803df5fb80558b960eb72a97c09.jpg)
 
 When asked why he was playing the deck, Stuart pointed out that he has such incredibly positive matchups against various decks in the field, that he was willing to try and play around the bad ones.
 

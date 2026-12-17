@@ -95,7 +95,7 @@ This installment covers some nifty tricks involving *Onslaught* cards that I, an
 
 ### Buried Alive + Patriarch's Bidding
 
-![Buried Alive + Patriarch](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/99_combo1.jpg)
+![Buried Alive + Patriarch](https://i.ormos.uk/be/bc/bebcd89dba9ddcb232503209253bc31e2eaf76810e08b7221e38342d1a7b6730.jpg)
 
 There was a deck in Standard during the *Mirage* and *Tempest* blocks that would use Buried Alive to put huge creatures with haste into the graveyard (such as Spirit of the Night and Volcanic Dragon), and then exhume them all at once with Living Death. You can relive those days with the "new" Living Death, Patriarch's Bidding.
 
@@ -103,7 +103,7 @@ Want a quick and dirty kill? Bury three Blistering Firecats, and then bid them b
 
 ### Enchantress's Presence + Words of Wind
 
-![Enchantress](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/99_combo2.jpg)
+![Enchantress](https://i.ormos.uk/2d/d5/2dd5712cd82c5a4420910321c2d4da89edcbeec262c3f2b67ea4181339e0d150.jpg)
 
 Words of Wind seems like the worst of the five Words because it is symmetrical; both you and your opponent must return a permanent to your hands when its replacement effect happens. The trick to making it work for you is to return a permanent that you want to recast… preferably something that will let you draw a card so that you can repeat the process *ad nauseum.*
 
@@ -111,7 +111,7 @@ That's where Enchantress's Presence comes in. With both cards in play, you can p
 
 ### Gustcloak creatures + Overwhelming Instinct
 
-![Gustcloak creatures + Overwhelming Instinct](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/99_combo3.jpg)
+![Gustcloak creatures + Overwhelming Instinct](https://i.ormos.uk/da/d6/dad6667d9c79d53aa50d58b3ba2144eefe52989e783803c0a31d779d21b19245.jpg)
 
 Overwhelming Instinct requires you to attack with three creatures in order to net a card, but it's hard to keep three attackers on the board when the little ones keep dying in combat. That's why the Gustcloak creatures are so important -- they know when to run away from a fight. You can send a team of Gustcloak Runner, Gustcloak Harrier, and Gustcloak Sentinel into battle without a care in the world… Draw a card, and then pull back the potential casualties. Eventually you'll be able to build up a massive force.
 
@@ -119,7 +119,7 @@ Don't forget to attack with your Birds of Paradise once in a while as well; Over
 
 ### Nantuko Husk + Faceless Butcher
 
-![Nantuko Husk + Faceless Butcher](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/99_combo4.jpg)
+![Nantuko Husk + Faceless Butcher](https://i.ormos.uk/d5/78/d5785244fb45bf5561d1959e053b5dede5b74a7f63a8288e4c3a17eaff099e68.jpg)
 
 This combo involves a complicated "stack trick" and a good understanding of the rules (Rune will be going over it in his column, I'm sure.).
 
@@ -129,7 +129,7 @@ Before the Husk came out, you could simulate this combo in Standard using Facele
 
 ### Astral Slide + Cartographer
 
-![Astral Slide + Cartographer](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/99_combo5.jpg)
+![Astral Slide + Cartographer](https://i.ormos.uk/36/f2/36f257b6ec92734dc5800e4475ae4499d6c5f56ceabe4995c85c2c88a06d1a5f.jpg)
 
 Astral Slide, an enchantment that lets you temporarily remove a creature from the game when a card is cycled, is a great combo piece because it doesn't cost any mana to use.
 
@@ -139,7 +139,7 @@ But my favorite use is with creatures that have reusable comes-into-play effects
 
 ### Wirewood Savage + Beast Attack
 
-![Wirewood Savage + Beast Attack](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/99_combo6.jpg)
+![Wirewood Savage + Beast Attack](https://i.ormos.uk/5f/c1/5fc1444b2644591c46c063160e41fb105cae7ec96830156fda54731cdd5e344e.jpg)
 
 Wirewood Savage is but one of several *Onslaught* cards that lend themselves to a "Beast Deck." But when most players search for cards of the type "Creature - Beast," they inevitably miss Beast Attack, the powerhouse green instant from *Odyssey*.
 
@@ -147,7 +147,7 @@ The Savage lets you draw a card whenever any Beast comes into play, even token B
 
 ### Weathered Wayfarer + fetch lands
 
-![Weathered Wayfarer + fetch lands](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/99_combo7.jpg)
+![Weathered Wayfarer + fetch lands](https://i.ormos.uk/ad/e4/ade4b9d9f0e5b1e837406cffecc828ca529065e4156d991ad2b21be79258e5e4.jpg)
 
 Back before the timing rules were ironed out, the powerful *Legends* card Land Tax had an activated ability instead of a triggered one. If you and your opponent each had four lands, you could use a Strip Mine on one of his, and then respond to your own effect by activating Land Tax.
 
@@ -159,7 +159,7 @@ And the best part? You can get *another* fetch land with the Wayfarer, and repea
 
 ### Chain of Plasma + Fiery Temper
 
-![Chain of Plasma + Fiery Temper](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/99_combo8.jpg)
+![Chain of Plasma + Fiery Temper](https://i.ormos.uk/43/0b/430b6c7bed9e93c0a02aa98391c7a93d4c0c63433b87a215a3dd6fbacb4b9cf2.jpg)
 
 The new *Onslaught* Chain spells are sort of a risky proposition because your opponent has the option of copying them back in your direction. Well, you can tilt the odds in your favor and dare him to continue the chain by playing with cards you want to discard!
 
@@ -169,7 +169,7 @@ Needless to say, your opponents probably won't elect to continue the chains very
 
 ### Biorhythm + Evacuation
 
-![Biorhythm + Evacuation](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/99_combo9.jpg)
+![Biorhythm + Evacuation](https://i.ormos.uk/35/74/3574bdf093e1c2fbce5e02fbf13dcc782daff13b3c1b85d43dcb51c33d26dc83.jpg)
 
 Biorhythm essentially reads "Kill all players that have no creatures in play." The goal with the card, then, would be to remove all of your opponent's creatures but not your own, and then cast Biorhythm to end the game. But a Wrath of God, a new creature, and Biorhythm all on the same turn will run you upwards of thirteen mana, which is a bit out of hand. And if you try casting them on different turns, your opponent may sneak some creatures out and ruin your plans.
 
@@ -177,7 +177,7 @@ The answer is a little-used instant from *Seventh Edition*, Evacuation. For five
 
 ### Life/Death + Aggravated Assault
 
-![Life/Death + Aggravated Assault](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/99_combo10.jpg)
+![Life/Death + Aggravated Assault](https://i.ormos.uk/80/55/8055c7bd4d3ab998481815ff0c51f481ee3ad15da6d14465c9df16818066b611.jpg)
 
 Life/Death, a split card from *Apocalypse*, is no longer legal in Standard, and that's probably a good thing. With six mana sources and an Aggravated Assault in play, casting Life gives you access to infinite mana and infinite attack phases.
 

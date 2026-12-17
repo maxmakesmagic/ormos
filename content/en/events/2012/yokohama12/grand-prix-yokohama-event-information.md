@@ -258,7 +258,7 @@ During the day Peter works for Kabam as the senior artist on Dragons of Atlantis
 
 Yokohama is located approximately 30 minutes south of Tokyo, and is connected by direct express train to Narita Airport. The city itself has a highly developed public transportation network, making it easy to get around. The tournament venue is near the Minato Mirai 21 business district, reachable on foot from either Sakuragi-cho Station on JR East or the Minato Mirai station on the Toyoko Express. There are numerous hotels located in and around Minato Mirai.
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://staging.wizards.com/mtg/images/daily/events/gpyok10/map_eng.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Map courtesy of Pacifico Yokohama.</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/25/37/2537824463086dc4c8511d1a3c18cd42b3449dbdf44a042793edcfd85339945f.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Map courtesy of Pacifico Yokohama.</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
 

@@ -370,7 +370,7 @@ And then there's going for broke.
 
 There are [a handful of commanders that use all five colors](https://web.archive.org/web/20130822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;type=+%5B%22Legendary%22%5Damp;color=+%5BW%5D+%5BU%5D+%5BB%5D+%5BR%5D+%5BG%5D), but they're a surprisingly common choice for the format. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cromat"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cromat"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Reaper+King"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cromat"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cromat"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King"><img alt="" src="https://i.ormos.uk/44/c0/44c027632c4cc1ef9981a79a17a3e027070f2d44f6e96f681522453ffc0e7801.jpg"></a></div></div></td></tr></tbody></table>
 
   
 

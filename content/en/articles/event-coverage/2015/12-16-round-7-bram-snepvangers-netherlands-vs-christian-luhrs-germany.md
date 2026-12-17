@@ -44,7 +44,7 @@ archive_source:
   sha256: d22c8d707c183e6966b84ad01331d5da7b76ad566f830e0161b5df66e844b2e2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/265.JPG)
+![](https://i.ormos.uk/32/58/3258a14db4c227a9dbede6436bc321179c3f0838246769f39548f244ca0d7148.jpg)
 
 Having predicted a field-full of green decks (Angry Hermit, Stompy, etc.) many of the top players chose artifact-based strategies to combat these strategies. There are a lot of Wildfires out there, with an occasional Tinker deck as well.
 

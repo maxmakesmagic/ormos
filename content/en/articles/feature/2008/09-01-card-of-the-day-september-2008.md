@@ -61,15 +61,15 @@ archive_source:
   sha256: ceee32fed522d89b7cfdcdf9cff1e9563d7ab59a89e2713d103d22200023c177
 render_recovery: []
 ---
-![Balthor the Defiled](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balthor+the+Defiled)
+![Balthor the Defiled](https://i.ormos.uk/d5/69/d5699b874ace21289f8baf486fb024d68aa5bca00cc24e2f02ec986740a0e4a2.jpg)
 
 **[Balthor the Defiled](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balthor+the+Defiled)** – *Judgment* rare. Originally, [Balthor the Stout](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balthor+the+Stout) was [Kamahl, Pit Fighter](https://web.archive.org/web/20080901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kamahl%252C%2BPit%2BFighter)'s mentor, a leader of men (and dwarves) in the Pardic Mountains. But Balthor was killed while battling [Ambassador Laquatus](https://web.archive.org/web/20080901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ambassador%2BLaquatus) and was reanimated as [Balthor the Defiled](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balthor+the+Defiled). Balthor's second death comes at Kamahl's hands, who goes on to slay Laquatus himself.
 
-![Mirri the Cursed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirri+the+Cursed)
+![Mirri the Cursed](https://i.ormos.uk/5a/a0/5aa06c1fcecd59ff728bd73114d2ef82082240411dd96f74a8656a688e36b327.jpg)
 
 **[Mirri the Cursed](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirri+the+Cursed)** – *Planar Chaos* rare. In one of the alternate-reality storylines hinted at on *Planar Chaos* cards, [Mirri, Cat Warrior](https://web.archive.org/web/20080901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mirri%252C%2BCat%2BWarrior) succumbed to the vampiric curse that afflicted [Crovax the Cursed](https://web.archive.org/web/20080901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crovax%2Bthe%2BCursed) in the original *Weatherlight* saga. The original outcome is depicted on [Curiosity](https://web.archive.org/web/20080901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Curiosity), and the twisted, alternate outcome is shown on [Keen Sense](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keen+Sense).
 
-![Pentavus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pentavus)
+![Pentavus](https://i.ormos.uk/31/04/310478549e80a53abd33757febbb78ad31f7f4c60f3cef09a3da34b522ef4128.jpg)
 
 **[Pentavus](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus)**—*Mirrodin* rare. The [Pentavus](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus) is a larger version of [Tetravus](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tetravus) (from *Antiquities*). It was originally a Hexavus, but it had to be shrunk in development.
 
@@ -105,7 +105,7 @@ render_recovery: []
 
 **[Grand Melee](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Melee)**—*Onslaught* rare. In the art for [Grand Melee](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Melee), Kamahl goes up against a cleric in the pits. Thanks to the effects of the spell, the cleric shares the barbarian's rage.
 
-![Flash](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flash)
+![Flash](https://i.ormos.uk/68/c9/68c9b6cece0766d4758858883b46de41380754254ecef18b48a3c8bfc492e665.jpg)
 
 **[Flash](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash)**—*Mirage* rare. Originally, [Flash](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) was kept in check by the clause that buried the creature if the player couldn't pay for it. Later cards with benefits based on *leaving* play as well as coming into play turned that into an advantage!
 
@@ -134,7 +134,7 @@ render_recovery: []
 *Masters Edition 2* rare. After being reprinted in *Portal* and *Portal Second Age*, [Armageddon](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) was given a Historical Chinese twist to appear in *Portal Three Kingdoms*.  
 [*Masters Edition 2* is coming to **Magic Online**!](https://web.archive.org/web/20121023082657/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg_tcg_mastersed2_productinfo)
 
-![Night Soil](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night+Soil)
+![Night Soil](https://i.ormos.uk/5e/aa/5eaa7e8e7f21f1946428dc6736990a0dd3a541c2d6ef418957023b57125b637f.jpg)
 
 *Masters Edition 2* uncommon. At 1999 Pro Tour–Rome, while everyone else was playing powerful combos based on [Tolarian Academy](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy), [Fluctuator](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fluctuator), [High Tide](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide), and [Lion's Eye Diamond](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond), Alan Comer brought a deck that ran four [Enlightened Tutor](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor)s and a large stack of powerful-but-specific enchantments like [Night Soil](https://web.archive.org/web/20080901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+Soil).  
 [*Masters Edition 2* is coming to **Magic Online**!](https://web.archive.org/web/20121023082657/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg_tcg_mastersed2_productinfo)

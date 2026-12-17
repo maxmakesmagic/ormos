@@ -89,7 +89,7 @@ render_recovery:
 ---
 Wow, what a match! The two most recent World Champions have just sat down opposite each other: 2004 winner Julien Nuijten from the **Magic** powerhouse country of the Netherlands, and the trophy holder of 2005, Katsuhiro Mori from Japan. Both players were tied for fourth place in the current standings at 27 points and had contributed to the position of their respective National teams: Japan held a highly contested first place while the Netherlands nipped closely on their heels, tied with three other teams.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/r12_nuijten_mori.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The champs settled it with a little brawn.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a6/24/a62414ea0626b60a2b0cdb167cf629d86be4dec3c120842603c638ff0fced9bd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The champs settled it with a little brawn.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The spectators were plentiful, and the players busted out their Pro Player cards. Both had many of their own ones, and Julien offered the trade: "Two for mine for three of yours?" Katsuhiro accepted. The pre-game banter was largely played out wordlessly: the American handshake game and a short arm-wrestling match - Julien won the handshakes, but Katsuhiro crushed the former Dutch World champ.
 
@@ -97,7 +97,7 @@ The match began with a deck check and a caution for each of the players for mark
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/r12_nuijten.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nuijten needed some help after a mulligan.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/40/46/404662bbf5c8e077c3dedd2abe5db492774538d9bab50e135a62fb453b08a175.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nuijten needed some help after a mulligan.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ...with a mulligan for Julien, on the play. The match set off at a fast pace, and when Temporal Isolation from Julien immobilized Katsuhiro's Looter il-Kor, the players had rarely blinked. Mana Skimmer from Katsuhiro turned one of Julien's two Plains into a Swamp. The Dutchie had Chromatic Star and Careful Consideration discarding Island and Cloudchaser Kestrel, going down to 14 from Mana Skimmer and Gorgon Recluse. Katsuhiro added another Mana Skimmer to the board, threatening to shut Julien off almost all his colored mana except for one Mountain.
 
@@ -113,7 +113,7 @@ The first match had proceeded in almost absolute silence save the occasional ann
 
 Katsuhiro on the draw kicked off with a first-turn Sage of Epityr, Julien had just a Chromatic Star. When Katsuhiro suspended Errant Ephemeron on turn two, he gained the initiative and Julien cracked his Star for white mana and a card. He made a mystery morph that he had to look at again while deciding if he should block the attacking Sage of Epityr. He was obviously nervous, shaking slightly, but that may just have been the cold wind blowing through the feature match area. The Sage came through, no surprise from Katsuhiro, and the Japanese made Jhoira's Timebug - a rather interesting card that hasn't got much love from the Pros so far.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/r12_mori.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The scarf says it all.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c4/b3/c4b3a2bedb2a59565fb1a0e1a62df8254894e48e7ecddc278ac59de260dd10d6.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The scarf says it all.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Two counters left on the Ephemeron and again the Sage went to do his dirty beatdown work. Again, Julien pondered and declared no blocks. Mana Skimmer from Katsuhiro made things worse for Julien, who was equipped with just one Plains, one Mountain and two Islands. The Skimmer could do some serious damage to the Dutchie's mana base, so Julien unmorphed Weathered Bodyguards before he'd lose the ability to do so, played a morph and took Katsuhiro to 16 with the Bodyguards.
 

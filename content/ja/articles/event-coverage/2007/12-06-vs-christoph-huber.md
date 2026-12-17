@@ -44,7 +44,7 @@ archive_source:
   sha256: 83d98371495f1a367081311442af584d97d60ea8474572076c68cebc8a36059a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/worlds07/qfHuber.jpg)*クリストフ・フーバー*
+![](https://i.ormos.uk/f2/4a/f24a03003e10f9d92839528ff8717109d4686bcda11937268a5f48e547151027.jpg)*クリストフ・フーバー*
 
 *フーバー(Huber) : BGw “The Rock”*  
 *大塚: UB Mannequin*

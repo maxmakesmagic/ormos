@@ -96,7 +96,7 @@ render_recovery:
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a769.jpg)
+![](https://i.ormos.uk/33/cb/33cb56f16225af18bfe86853453cf2df376ca3797047277d6d11f8afe27fae82.jpg)
 
 同一シーズンでの GP & PT & Masters 優勝と有る意味でグランドスラムとも言える偉業を達成した Michael Pusilnik と、現在のプロプレイヤーレースをダントツ 1 位で突っ走る " German Juggernaut " Kai Budde 。
 
@@ -114,7 +114,7 @@ Pustilnik 1 - 0 Budde
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a767.jpg)Budde トリプルマリガンで土地がないところからスタートし殴り殺されました、と。  
+![](https://i.ormos.uk/40/6e/406e3161d78cb175aeaea4108cc895b2ca77938c8669eadb3f61698fe26ac8a4.jpg)Budde トリプルマリガンで土地がないところからスタートし殴り殺されました、と。  
  手抜きですんません...。
 
 （トリプルマリガン・ノーランドは死因説明として不十分でしょうか？）

@@ -52,7 +52,7 @@ The finals of Grand Prix Kuala Lumpur pits Ryan Young of Taiwan against Fabien L
 
 Fabien was content to initially race with [Wingsteed Rider](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) and [Leonin Snarecaster](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Snarecaster) and slowed Ryan down with a combination of [Voyage's End](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyage%27s+End) and [Wavecrash Triton](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/f_young.jpg)
+![](https://i.ormos.uk/8a/fd/8afd0dd51eebe841f4e72e20ed07a1417c4544a8bfabec899075fa5413f381e3.jpg)
 
 On the crucial turn and down to just 5 life, Fabien cash [Dauntless Onslaught](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauntless+Onslaught) targeting his Rider and Triton, tapping the now Emissary bestowed Dryad and taking Fabien down to just 3 life. Fabien did not draw an answer and that was game.
 
@@ -62,7 +62,7 @@ Fabien mulliganed twice but still managed to lead with [Leonin Snarecaster](http
 
 [Griptide](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) and [Voyage's End](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyage%27s+End) brought Ryan down to just 4 life before he was able to stick [Erebos's Emissary](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary). That was, however, enough to stabilise the board for [Nessian Asp](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp) and [Hythonia the Cruel](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hythonia+the+Cruel) to hit play (with seven lands).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/f_li.jpg)
+![](https://i.ormos.uk/cf/9e/cf9e32771fd313caac4bec3209946a324660e676b896667d535a481adf448512.jpg)
 
 With just two cards in hand, Fabien had little to lose and went all in with [Heliod's Emissary](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Emissary) betting that Ryan would not find his eighth mana.
 
@@ -84,7 +84,7 @@ Does he have an out? [Hero's Downfall](https://web.archive.org/web/2014012500000
 
 And Fabien attacks.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/f_handshake.jpg)
+![](https://i.ormos.uk/40/4c/404cab5d485fc6dc0a66640e148b607469593bb0883ae780845a0f42dcf5dfcb.jpg)
 
 And Ryan extends his hand. \*\*The crowd goes wild\*\*
 

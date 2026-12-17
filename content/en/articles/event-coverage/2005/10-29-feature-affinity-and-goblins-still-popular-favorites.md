@@ -44,7 +44,7 @@ archive_source:
   sha256: 4dd49b41c24d8048fff96f74903d993eb4f0950833b287f0d520cad78a6438b1
 render_recovery: []
 ---
-![Arcbound Ravager](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)
+![Arcbound Ravager](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)
 
 It is a sentiment I've heard from a number of players: Affinity is the best deck in Game 1, but sideboarding is scary as hell. Last year the big enemy was [Energy Flux](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Energy+Flux), but this year it has been upgraded into [Kataki, War's Wage](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kataki%2C+War%27s+Wage). Even decks that would not naturally have white in them are finding room for this card, forcing Affinity players to often face a two-drop capable of taking them right out of the game. Particularly hateful players can even play it in the maindeck, and some Japanese players are doing exactly that.
 
@@ -70,7 +70,7 @@ The old Affinity was one of the most swingy decks in **Magic**, with huge amount
 
 Then there's the extreme build, called Erayo Bobfinity. Thanks to so many cheap spells, especially [Chrome Mox](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) and [Cabal Therapy](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy), this deck aims to flip over [Erayo, Soratami Ascendant](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erayo%2C+Soratami+Ascendant) on the second or third turn. When it does not draw Erayo, it plans to operate as a normal Affinity deck.
 
-![Erayo, Soratami Ascendant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Erayo%2C+Soratami+Ascendant)
+![Erayo, Soratami Ascendant](https://i.ormos.uk/6a/b7/6ab7de9d0cd0015705fee5c77b4ae62f8746ad5e16703212b643dbfedb407f29.jpg)
 
 This once again gives it the ability to get The Draw and lock an opponent out before he knows what hit him, potentially even on the first turn with the perfect hand, but it has even less available for a fight if that plan does not succeed. There were some impressive names piloting these five decks, including Jeff Cunningham and Jose Barbero, but I expect the consensus choice to be either the [Dark Confidant](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) build or perhaps the old-school build.
 

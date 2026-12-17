@@ -266,7 +266,7 @@ On Kai's left was Rogier Maaten who took all the nice black cards Kai passed and
 
 Kai Budde and Rogier Maaten found themselves sitting together during the first draft. They managed to cooperate reasonably well as Budde finds himself with a solid red-green deck with both Kumano and Seshiro, while Maaten has a nice black-white deck with Eight-and-a-half-tails. Both players finished 3rd in their respective rooms and are in strong positions with their 8-1 records.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/fm10_1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kai Budde.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/be/0f/be0f26d698853a3fb10a506dc322e43577d90dc9d847d9597d42c60484f91786.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kai Budde.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Maaten went first but managed to pick up a very slow draw as he passed turn four still with no play. In the meantime Budde had opened with Commune with Nature and then followed with Orochi Ranger, Kodama's Reach and then Forked-Branch Garami.
 
@@ -292,7 +292,7 @@ Budde 1-1 Maaten
 
 In the deciding game it was Maaten's turn to mulligan. Budde got another quick start as Orochi Sustainer entered play and was followed by a Houndmaster. Maaten's second turn play was also really good as Eight-and-a-Half Tails entered play. The Dutch player considered his options on turn three before stripping a Frost Ogre and Otherworldly Journey from Budde's hand with Waking Nightmare.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/fm10_2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rogier Maaten.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ae/2e/ae2e1132c41a6ca1bdae27f59ff880c566c1167696bc0435929e49fcb3566454.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rogier Maaten.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Budde dropped an Orochi Sustainer on turn four and asked if Maaten was about to drop Hokori. Thankfully the Dutch player had transferred it to his sideboard for this game. He was firmly on the defensive but not in any danger as Eight-and-a-Half-Tails and Kitsune Diviner held off a Forked-Branch Garami and Houndmaster.
 
@@ -315,7 +315,7 @@ Two players with a still unbeaten record paired up against each other. Both star
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/fm11.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Philip Fetzer vs. Anze Avsec.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e6/bf/e6bf46f9368b2621f1cb4a04065f432791f168a1de92023d03d9e37e453e1e3f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Philip Fetzer vs. Anze Avsec.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Philip started the match with a laugh. He kept his hand, but was not that happy with it. Only playing lands up till turn 4 is not a great start, while Anze had a turn 3 Order of the Sacred Bell and turn 4 Frost Ogre with the help of a Orochi Sustainer. Turn 5 brought no more than a Hideous Laughter to prevent Philip from dying, but was not enough to last next turn. He had Kumano, Master Yamabushi and Patron of the Akki in his hand but was missing a second mountain.
 
@@ -340,7 +340,7 @@ Philip 2 Anze 1
 
 After the end of round 11 Roustam Bakirov came up to me and asked if he could be featured. This is unusual as I'm usually asked by players (mainly British for some reason) not to feature them. Well he asked nicely so here we go.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/fm12_1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Roustam Bakirov.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/08/e4/08e490ef798ce6fa76cfc25d1c5e36632f15c035bc2c15125c430786f01908d7.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Roustam Bakirov.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The common perception is that most judges don't play, or at least not very well. Bakirov is a level two judge who also has a top 8 credit from back at Grand Prix Moscow. That alone should be grounds for being barred from the judge's guild, but it doesn't seem like Bakirov is satisfied with that. He's 10-1 and looking for another top 8 finish. Gert Coeckelbergh is one of the top Belgian players and also has a 10-1 record. Bakirov has a red-white deck while Coeckelbergh has a blue-black deck with a lot of evasion. 
 
@@ -364,7 +364,7 @@ The Belgian built up his army with Kami of Twisted Reflection, Ninja of the Deep
 
 Bakirov dropped Cage of Hands on the untapped Ninja, chucked a Frostling at the Kami of Twisted Reflection and sent his Cliffrider in with a Brutal Deceiver and Hearth Kami in support.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/fm12_2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Gert Coeckelbergh.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f1/fb/f1fbeab331d5a2864cc0cb7e357a7db8b88db615679a670b06b486e1b11d08e1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Gert Coeckelbergh.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The game was going badly for Coeckelbergh. He was gaining cards from the Sire but was severely behind on tempo. He was at five life and facing off against five monsters with only the Sire. The next turn was better as he dropped three monsters into play.
 
@@ -377,7 +377,7 @@ Roustam Bakirov beats Gert Coeckelbergh 2-0.
 *   **Sunday, March 27: 2:16 pm - Feature Match Round 12 : Kai Budde vs. Wilco Pinkster**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/fm12_3.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Wilco Pinkster.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/0a/fb/0afb531a1e9acd2e63dc0211accb829a06680856761a2ebf5ecfaab3bdaad609.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Wilco Pinkster.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Kai started of with a Genju of the Cedars on one, Orochi Ranger on two and fetching lands with a Kodama's Reach on three. Wilco easily matched this with a Humble Budoka and a Takenuma Bleeder. On turn five Kai made a Seshiro the Anointed with one snake in play. Wilko has the Bleeder attacking and turning into a Okiba-Gang Shinobi to get a Reach and a land out Kai's hand. While Wilco was running a bit low on lands with 4 in play, Kai had drawn plenty, using the Genju to get the advantage getting Wilco down to 4. With only the possibility of chumping the Genju of the Cedars, Wilco sees it is best to go to Game 2.
 
@@ -387,7 +387,7 @@ Second game started with Kai. He had not found any lands in his opening hand and
 
 Kai 1 Wilco 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/fm12_4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kai Budde.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/37/32/3732a061f31cc990ef5916c5ca9bc496d767df7c4ff097fc9dcce6a38d2d711d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kai Budde.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The third game started off quickly, while Kai was complaining his Kumano has not showed up in any game. A Commune with Nature could not find it yet. The game goes on quickly and on turn four it stalls out with Wilco's Kashi-Tribe Reaver keeping Kai's team at home. A Sokenzan Bruiser next turn deals with Kai's life total with the Reaver still defensive. When Wilco finally found his swamp, he made his Takenuma Bleeder and a Nezumi Graverobber, while Kai was only able to get more lands out. The mountainwalker was slowly eating Kai´s life, putting him on 2. Finally the Legend decided to show up to take care of the last game. Kumano, Master Yamabushi took care of the mountainwalker immediately with Kai having all these lands available. Untapping next turn proved lethal as the Kumano gunned down Wilco's team. Only way out for Wilco was the second Glacial Ray, which did not show up in two draws. Kai got the last guys down and attacked for the match.
 
@@ -400,7 +400,7 @@ Kai 2 Wilco 1
 
 One more draft to go to filter the field to a top 8. While Rogier Maaten seems alone amongst a table of relative unknowns on the top table the second table is straight up insane as it features Kai Budde, Julien Nuijten and Bernardo Da Costa Cabral.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/dr2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Julien Nuijten, far right.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/06/60/06602babc2cb1f633aa4982f5c42d281b3600a3396d0be8a3d86528b1fcb98eb.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Julien Nuijten, far right.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 I took up position behind the current World Champion to see how he drafts this format. The first booster gave Nuijten a couple of standout blue spirits. He took a Teller of Tales over Sire of the Storm and was then passed a Mirror-Guard. No decent blue cards arrived in the third pick and so Nuijten looked to make black his second colour with Rend Flash. The fourth pick was also slim pickings as he had to make do with an Eye of Nowehere over Kami of the Waning Moon. Things improved with a second Mirror-Guard and Pull Under. A Waking Nightmare and a couple of counterspells rounded out an okay first booster.
 
@@ -483,7 +483,7 @@ Lasse Nørgard of Denmark didn't realize he'd made day two and so didn't show up
 *   **Sunday, March 27: 3:50 pm - What's that card?**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/b3.jpg">&#10;      </div>&#10;      <div>&#10;        <i>One of the new warriors in Saviors of Kamigawa.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e9/07/e90729b61aa90f328f4aa9a8265ecdd91530db15e74be4754fa02d7138cd193c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>One of the new warriors in Saviors of Kamigawa.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Hanging around the venue are a large selection of banners featuring artwork from the Kamigawa sets. While the artwork for Shisato, Oyobi and Final *Judgment* might be familiar to most players there was also some that was new. So just who's this guy then? We'll just have to wait until Saviors arrives to find out.
 
@@ -496,7 +496,7 @@ Gert started and played a Blademane Baku. Julien's defense was a Floating-Dream 
 
 Julien 1 Gert 0
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/fm13.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Julien Nuijten, left, vs. Gert Coeckelbergh.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5e/e0/5ee079219277b8b6d65faddd0b4f902c7a83945c2fa029d495c795bde5e5b946.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Julien Nuijten, left, vs. Gert Coeckelbergh.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Gert decided that Julien starts and he did with a mulligan. Without lands his deck would not perform well so going to five was also necessary. Topdecking a land and a Floodbringer kept him in the game however, but things were not improving. Gert opened slowly with a River Kajin, only on turn five a Teller of Tales and six a Patron of the Akki. Meanwhile Julien was still struggling with his deck to get a third land out. He finally found it and used Horobi's Whisper on the Patron, staying on 13 life. Ninja of the Deep Hours got Gert some extra cards, while Julien was still stuck at 3 land and missing a second island. Nothing more came so Julien scooped.
 
@@ -513,7 +513,7 @@ Julien 1 Gert 2
 
 It's getting to crunch time with only two rounds remaining. The winner of this clash should be able to draw in, given good pairings. Both players are running red/green although Da Costa Cabral has a very strong snake theme to his deck with three of the legends including Seshiro.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/fm14_2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bernardo Da Costa Cabral.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/bd/e0/bde01a8a56ef1e0d0b9586752054b22a79dff537d0e25abfc1e2a00cc2e28a5f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bernardo Da Costa Cabral.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Althues won the die roll and made his opponent go first. A Commune with Nature netted nothing more exciting than a Sustainer. A Kodama's Mighted Child of Thorns took down the first snake only for another to rear up in its place.
 
@@ -541,7 +541,7 @@ While the snake spawning factory got working Althues dropped Budoka Pupil, Bruta
 
 Althues was running out of time as Seshiro showed up. It looked hard to see how he could punch through enough damage before Da Costa Cabral overwhelmed him with a horde of snakes. He summoned a Gnarled Mass and crashed in with the Deceiver, Ichigo and a Kami of the Hunt.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/fm14_1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Holger Althues</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d5/3c/d53c7293e8080a92c86166d40d554a5a8b48c82e85239b42e510d34b99b0e1bf.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Holger Althues</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Althues lost his Roar of Jukai and a counter from Ichigo to take down a snake and Traproot Kami. Plenty more where they came from though as Da Costa Cabral cast Summons again and fetched it back with Matsu-Tribe Decoy.
 
@@ -573,7 +573,7 @@ It's the last round and three matches are left to decide who drafts at the final
 
 I arrived at table 5 to see David Reitbauer on the losing end of race with a Kami of the Fields. A few hits from the flier and the game was Lubos Platzer's. this was the result Dabkowski needed to go his way and will give him a top 8 berth provided something drastic doesn't happen to the tiebreakers.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpleip05/b4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Anze Avsec vs. Rosario Maij.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/28/40/2840f90d9170d97e46c6c44a161b9291206933a33967dbe20e118dc3d647c3c2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Anze Avsec vs. Rosario Maij.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 This left two of the players with perfect records from day one battling it out for the last place. In the deciding game Avsec looked to have the advantage as he quickly whittled away Maij's life total with a Blademane Baku and Akki Avalanchers. A Serpent Skin kept the Avalanchers alive and with a red Honden in hand Avsec was sacrificing land to get as much damage through before finishing his opponent off with the Shrine. Maij had only a Gibering Kami. He added a Rootrunner with two green open to send a land on top of Avsec's library when it traded in combat. Avsec rushed in with the Baku and Avalanchers. A Kodama's Might pumped the Avalanchers for extra damage and the Baku used the counter to make itself bigger. Damage went on, but rather than sac the Rootrunner Maij saved it instead with his own Kodama's Might. The Honden of Infinite Rage entered play and time was running out for Maij. He had just 7 life.
 

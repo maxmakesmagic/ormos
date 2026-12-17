@@ -44,7 +44,7 @@ archive_source:
   sha256: 0465b0d0cfa770701737da0d4d9380dcd4ba9a5db7ef48cf1f113ebf0c058ff3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm16_sonneravitz.jpg)*U.S. loyalties were torn in Round 16.*
+![](https://i.ormos.uk/a7/35/a735ea11685aa2ab515239e6762c8b682fe7c123969f882885d4dae76cdd409e.jpg)*U.S. loyalties were torn in Round 16.*
 
 These two players get to battle consistently in playtesting back in the New York area, but it's rare that they would face each other with so much on the line. If I read the standings correctly, both of these men have to win out in order to have a shot at the Top 8, and Jon Sonne needs to keep racking up wins to help keep the U.S. at the top of the leaderboard for Saturday's Team Rochester action.
 
@@ -56,7 +56,7 @@ Ravitz won the die roll and kicked off the spell slinging with a turn-two [Farse
 
 Sonne literally took 10 minutes for his next series of plays, finally attacking for 11 to drop Ravitz to 9, but leaving himself tapped out. Ravitz then resolved [Astral Slide](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) and then cycled at the end of his turn, keeping the Tog out of play through Sonne's turn while Rifting him in the process.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm16_sonne.jpg)*Sonne didn't go catatonic during the match, it just seemed that way once or twice.*
+![](https://i.ormos.uk/d5/34/d534ad9becc173f2fbb3fe54d204d0e6c6c8c812d2b8cae94e938aad58cafeb5.jpg)*Sonne didn't go catatonic during the match, it just seemed that way once or twice.*
 
 Sonne cast [Life from the Loam](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) on his turn, grabbing some lands and then passing the turn back. Ravitz threw a second [Lightning Rift](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) onto the board, daring Sonne to counter it with his two open lands, but tapping him out of red mana for the only cycling card in his hand, a [Forgotten Cave](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Cave). This was clearly a dangerous gambit, should Sonne choose to push the issue and attack next turn for the full boat, even though Ravitz had four open mana available.
 
@@ -74,7 +74,7 @@ The second game started with a cordial warning from Ravitz about the pace of the
 
 "Jon, I understand you are tired but you just have to play faster," Ravitz said. "I'll get the judge if I have to."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm16_ravitz.jpg)*Ravitz turned up the heat with Lighting Rift.*
+![](https://i.ormos.uk/83/80/838042ef2d3391530b53e0d2ef5e4003dd3239de066aea042536cf3a5f5e727b.jpg)*Ravitz turned up the heat with Lighting Rift.*
 
 Ravitz resolved a turn-three Rift to kick off Game 2. Sonne once again responded with Dr. Teeth, and Ravitz [Boil](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boil)ed away his only [Island](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) to keep Jon off blue mana, though Sonne had another [Polluted Delta](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta) on the next turn. A [Krosan Tusker](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker) cycle made Sonne discard [Genesis](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) to make sure his Tog lived.
 

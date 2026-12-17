@@ -560,25 +560,25 @@ For the skeptics among you who want to play Goblins but are afraid of running ou
 
 The following are suggestions for combinations capable of sustaining you through a group game -- or at least long enough to see more of your opponents out of the game. (Mono-red has other natural disadvantages that will work against you, so splash another color for greater success!) Each combination blends an *Onslaught* card with an old favorite. (So, yes, Kyren Negotiations and Goblin Offensive are good *together;* but that's not exactly fresh information.) 
 
-**Goblin Bombardment/Goblin Pyromancer**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Goblin Bombardment/Goblin Pyromancer**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
 
 A +3/+0 boost to a large enough army of Goblins is enough to take out one opponent, maybe two. Goblin Bombardment (or similar damage for sacrifice, such as Last-Ditch Effort) gives you just enough gas to finish off the last fellow. Not exactly nine-opponent material, but it makes your Goblin deck group-ready on a very basic level.
 
-**Goblin Offensive/Risky Move**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Goblin Offensive/Risky Move**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
 
 Not so risky after all. After all, who'll be playing with creatures that are worse than Goblins? The sheer number of cheap permanents you can create with the Offensive, and the chance to get a terrific creature with the Move, offsets some of the card disadvantage Goblin decks traditionally suffer.
 
-**Brawl/Gratuitous Violence**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Brawl/Gratuitous Violence**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
 
 This combination technically doesn't use Goblins per se, but who are we kidding -- Goblins will be easiest to play in a mono-red deck. Like the Goblin Pyromancer combination above, this is about getting more punch for your swing. This will make for some crazy fights, but your team hits harder.
 
 <table><tbody><tr><td><img alt="Skirk Fire Marshal" src="https://i.ormos.uk/60/85/6085027c51e56f699eacb52c7ee3dde674e1ee8aa4af74ac75ff5ea638f99987.jpg"><br>Onslaught<i>'s <a>Skirk Fire Marshal</a> is one Goblin that can bring the house down on the whole table.</i></td>&#10;</tr>&#10;</tbody></table>
 
-**Goblin Marshal/Skirk Fire Marshal**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Goblin Marshal/Skirk Fire Marshal**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
 
 Yes, you will lose four of your Goblins (that's why the Goblin Marshal is kinda neat). And you'll deal damage to yourself, too. But it's a great way to threaten an eight-way tie, and with a Bottle Gnomes or two, you might even come out ahead of the game. Goblin Medics also goes in this deck.
 
-**Mogg Infestation/Mana Echoes**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Mogg Infestation/Mana Echoes**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
 
 For my last suggestion, I wanted to hark back to a mass-removal card that actually helps Goblin decks in multiplayer -- Mogg Infestation. Whether you use it on yourself or another player's army (preferably one with large, flying, pro-red, untargetable creatures), you are giving yourself fuel for your next trick with Mana Echoes or Brightstone Ritual.
 

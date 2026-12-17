@@ -269,7 +269,7 @@ render_recovery:
   - Kitsune Blademaster
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpyoko04/jfm7_3.jpg)
+![](https://i.ormos.uk/d6/49/d6490d5308acd832e4f7ad3d1b17a9a5ac040bf60fa7ed62ab2c5b9a507b84f9.jpg)
 
 5勝1敗ラインでのベテランとニューカマーの対決をお届けしよう。
 
@@ -327,7 +327,7 @@ render_recovery:
 
 ドロー、《沼/Swamp》
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/jfm7_4.jpg)
+![](https://i.ormos.uk/d8/3a/d83a25333544740df563b9e6d8ac82b57ceda5eaf2567498006ab1f5e78c923b.jpg)
 
 しかし、《血の儀式/Blood Rites》が平林の「あと1ターン」を奪い取っていたのだった。
 

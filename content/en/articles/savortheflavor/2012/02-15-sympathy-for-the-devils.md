@@ -84,7 +84,7 @@ render_recovery:
 Things are not going well for our heroes, the humans of Innistrad, because—I mean, it's the second set of the block. Things *never* seem to be going well for the heroes around this time of year.
 
   
-![](http://archive.wizards.com/mtg/images/daily/stf/stf182_door.jpg)
+![](https://i.ormos.uk/20/96/2096fc675da46d38dfe3145fd86467a5b111418b2f5a309571dc1a481d7d74d3.jpg)
 
 [Bar the Door](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bar+the+Door) | Art by [Ryan Pancoast](https://web.archive.org/web/20120215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Ryan+Pancoast%22%5D)
 
@@ -108,13 +108,13 @@ So, yes! Devils!
 
 The Nature and Role of Devils
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf182_riot.jpg)
+![](https://i.ormos.uk/98/cd/98cd5fd3ce617b86152789f9352ed63e0156d3ac36d5956e70dad7f74787bf07.jpg)
 
 [Riot Devils](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riot+Devils) | Art by [Svetlin Velinov](https://web.archive.org/web/20120215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Svetlin+Velinov%22%5D)
 
 Devils are infernal perpetrators of malicious mischief. They stand about three or four feet tall, have a face full of needlelike teeth, and often have ruddy or deep red skin. They usually have one or two back-sweeping horns and most of them have long, whiplike tails, but their morphology can vary from individual to individual. They are agile and can be passable fighters, but they do their best destructive work by sabotaging things of value and by inciting violence in others.
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf182_devil1.jpg)
+![](https://i.ormos.uk/8c/a1/8ca1df61474cd27d28f9f704d05495112fc144bb63ce8e1536fb74440a0a19b3.jpg)
 
 Concept art by [Richard Whitters](https://web.archive.org/web/20120215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Richard+Whitters%22%5D)
 
@@ -124,13 +124,13 @@ Devilish Humor
 
 A devil's laugh is a brain-needle forged from pure spite. You might laugh when someone trips and falls—whatever. It's okay. It's kind of a human reflex. But a devil's sense of humor isn't satisfied until someone trips, falls, breaks an ankle, loses the ability to work, loses the farm, dies penniless, and dooms his or her starving heirs. *Hilarious*.
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf182_heck.jpg)
+![](https://i.ormos.uk/6e/9e/6e9ed1768cb63785f36f233c8b1951e5e98edbea535d271455a402431976cb6f.jpg)
 
 [Heckling Fiends](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heckling+Fiends) | Art by [Clint Cearley](https://web.archive.org/web/20120215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Clint+Cearley%22%5D)
 
 Devils don't have that little boundary of decorum that divides the harmless, schadenfreude-induced chuckle into your hand from the full-blown sadistic cackle at the dispensation of harm. The farther a prank goes, the more wrong it gets, and the more pain it causes, the harder a devil laughs. They will insult the memory of your dear, departed aunt—while waving at you with *her own severed hands*—just to bray at the look of anguish on your face. They have an uncanny knack for sniffing out exactly what you care for most just so they can break that thing and watch you cry. They can't be reasoned with; they are not creatures of reason. They can't be bargained with; they want nothing but your admission of defeat.
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf182_charm.jpg)
+![](https://i.ormos.uk/8a/30/8a307bf8685dac2708acca733358ae65f208e6d2e10850b4c5a97eb98f190961.jpg)
 
 [Charmbreaker Devils](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charmbreaker+Devils) | Art by [Dan Scott](https://web.archive.org/web/20120215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Dan+Scott%22%5D)
 
@@ -140,23 +140,23 @@ Devils' Creative Role and Practical Purpose
 
 Although the Devil creature type has been in **Magic** for a while, the modern visual design of these sadistic little buggers originated relatively recently, with Matt Cavotta's art of [Squealing Devil](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squealing+Devil) from the *Dissension* set. [Squealing Devil](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squealing+Devil) was just a one-off devil in the *Ravnica* block, but Matt captured its nasty grin and exaggerated malice so well that we've used it as our starting place for the Devil type ever since*. Shards of Alara*'s [Scourge Devil](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+Devil) and its team of skeletal Grixis-hounds takes its inspiration from that visual design. Art director Jeremy Jarvis, concept illustrator Richard Whitters, and our team of *Innistrad* concept artists eventually went a different way in defining the look of Innistrad devils, but that [Squealing Devil](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squealing+Devil) still served as the launching-off point.
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf182_squeal.jpg)
+![](https://i.ormos.uk/1e/bc/1ebc87029d0bbc8999a73069a7b0a2763111ff893e6d855068e1b42118973f56.jpg)
 
 [Squealing Devil](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squealing+Devil) | Art by [Matt Cavotta](https://web.archive.org/web/20120215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Matt+Cavotta%22%5D)
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf182_devil2.jpg)
+![](https://i.ormos.uk/be/4e/be4e16d4b39e178e6724700dca785e6f65f85bb78855542cac8c54fbc7cbcca0.jpg)
 
 Concept art by [Steven Belledin](https://web.archive.org/web/20120215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Steven+Belledin%22%5D)
 
 When we were deciding what races would populate the world of Innistrad, the question of Goblins arose. Goblins are a mainstay of the game, and we constantly reinterpret them in every setting where they appear, but we decided the Goblin type should take a rest for this Gothic horror setting. We still had the issue of needing to supply an answer for what small red creatures could be, though. Although we knew there would be some red-aligned Humans, a few red Wolves and Werewolves, some red Vampires, and a few one-off beasties in red, we knew from experience that we would still need *more* answers for red creatures. A full block of cards has a *lot* of creatures in it, and while it's easy enough for the creative team to say, "There are no goblins on this plane," it's quite another for us to stamp our feet and assert, "There shall be no small, red, humanoid-sized creatures on this plane." Mechanically, there are *going* to be small red creatures in the set, no matter what the world is. And the creative team has to be prepared to instruct artists how to draw them, whatever we decide they *are* in flavor terms.
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf182_hell.jpg)
+![](https://i.ormos.uk/8b/6c/8b6ce7715a4c64f2f23dbf5b06269efffbb94aa1601af1f3319c4e9c22c745ef.jpg)
 
 [Hellrider](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider) | Art by [Svetlin Velinov](https://web.archive.org/web/20120215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Svetlin+Velinov%22%5D)
 
 We also came at it from another direction. What would be a type that could set this world apart from other planes? What would be a good monster race that would strike fear and anguish in the hearts of this world's humans? What creatures had the right kind of feel, to make them feel at home among other classic tropes of Gothic horror stories?
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf182_forge.jpg)
+![](https://i.ormos.uk/ce/b0/ceb02349772001ec70e84545a3a73f3e763ec025454afea5f0a9f2fe7b5100fb.jpg)
 
 [Forge Devil](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forge+Devil) | Art by [Austin Hsu](https://web.archive.org/web/20120215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Austin+Hsu%22%5D)
 
@@ -199,11 +199,11 @@ To cap us off today, Vince has a great question about planeswalkers and scrappin
 > 
 > —Vince
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf182_grave.jpg)
+![](https://i.ormos.uk/a8/4d/a84db9cf928800de2544274236c040c41164f47c81017e9887880b0b7417e3a3.jpg)
 
 [Gravecrawler](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravecrawler) | Art by [Steven Belledin](https://web.archive.org/web/20120215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Steven+Belledin%22%5D)
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf182_battle.jpg)
+![](https://i.ormos.uk/af/04/af0407e5b9bd6adf8eea911813fc449cc1fef66df00a761d62c8b664abd59f2f.jpg)
 
 Did any of you guys play [**Magic Battlegrounds** for Xbox](https://web.archive.org/web/20120215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/440)? It definitely comes to mind for this question—in that game, two planeswalkers face off, summoning creatures and hurling spells at each other as you might expect. But you also had the option of having your planeswalker character just walk up to that attacking [Suntail Hawk](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk) or whatever and whack it with your staff. Kasploink—dead birdie (unless it was [Giant Growth](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth)ed—ow). In most cases, your own creatures would tangle with theirs and take most of the brunt, but if your opponent's got through and you were busy gathering mana or casting a spell, you might mistime your opportunity for whackage and take the combat damage on your face. But at least you had the option—as you say, Vince—to get in a little spite-damage yourself.
 
@@ -211,7 +211,7 @@ Did any of you guys play [**Magic Battlegrounds** for Xbox](https://web.archive.
 
 In flavor and story situations, this kind of thing probably happens much more than it does in the card game. Garruk's greataxe and claw gauntlet aren't just there for decoration, after all. Neither is his, like, forehead, probably. Nrrngg—k'*bash!* In most contexts, though, we like to play up that it's a game that's fundamentally about magic. The game is already set up for you to use your spells and creatures as your weaponry. But even outside the card game, we want to keep planeswalkers using their magical arsenal. Jace and Chandra could meet and just start wrestling each other—or even physically elbowing each other's creatures in the nose—but it wouldn't take too much of that before it would stop feeling like a **Magic** story.
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf182_comic.jpg)
+![](https://i.ormos.uk/ca/9a/ca9afc9b91721f9e84f3bbd75e87724b429e0b8cc3bb64650d50e7457e350315.jpg)
 
 [Fuel for the Fire Part 2](https://web.archive.org/web/20120215000000/http://archive.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/12c) | Art by [Andrew Robinson](https://web.archive.org/web/20120215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Andrew+Robinson%22%5D)
 
@@ -224,4 +224,4 @@ See you next week, when we throw around matters of life and death.
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/features/banners/DKA_ArticleFooterBanner_MTGO_Top.jpg)![](http://wizards.com//mtg/images/daily/features/banners/DKA_ArticleFooterBanner_MTGO_LeftOfButton.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/DKA_ArticleFooterBanner_MTGO_Button_Static.jpg)](https://web.archive.org/web/20120215000000/http://archive.wizards.com/Magic/Digital/MagicOnline.aspx)
+![](https://i.ormos.uk/d8/1c/d81c48481e515c7ce119fee8f279ae7fa2666ab279553ff279674d6e91b5ff2b.jpg)![](https://i.ormos.uk/a1/74/a174426791676c8b123fe9d0d242a9c8083b01cb6f2f5fd2672a9a0ed7dab19a.jpg)[![](https://i.ormos.uk/3d/29/3d29b56dba5426e34b48f19d22d02338f1472d4dbeda1bf96426e3614ad43bff.jpg)](https://web.archive.org/web/20120215000000/http://archive.wizards.com/Magic/Digital/MagicOnline.aspx)

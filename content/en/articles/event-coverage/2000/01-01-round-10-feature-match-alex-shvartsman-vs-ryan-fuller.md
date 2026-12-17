@@ -44,7 +44,7 @@ archive_source:
   sha256: b5ad3745c373b106021e19f5f49001d6d4d6369e2313f6150ce95033f6d0692d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/938.jpg)*Alex Shvartsman vs. Ryan Fuller*
+![](https://i.ormos.uk/17/7e/177e5a4d6235e51e81c7c92403f427f38f0890267f3678dd755dcef52e09ebf3.jpg)*Alex Shvartsman vs. Ryan Fuller*
 
 **Game 1**
 
@@ -60,7 +60,7 @@ Ryan had no cards in hand, and drew a land. The American's next play was to drop
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/939.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/f0/a9/f0a99812c369e2c62bd550e0ffebdfa96db36f899a3721af71b9fe4a43186657.jpg)*Ryan Fuller*
 
 Ryan was much happier with his opening draw in the second game as he had four land this time, along with Crusading Knight. Nobody had played anything in any of the first three turns, and Ryan played a 4/4 Crusading Knight, as Alex had two Swamps in play.
 
@@ -78,7 +78,7 @@ Alex had no ways left to hold off the Knight, and had to scoop two turns later.
 
 Before starting the third game, Alex went to his sideboard again, and took out the Planeswalker's Scorns that he had drawn but had been completely useless. He chose to play first but had a pretty slow draw, also without a Swamp.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/940.jpg)*Alex Shvartsman*
+![](https://i.ormos.uk/87/87/878720a5ebc06b14a8fb6ee0fdd79e2e54b54a118690e17ab612cc21fa594c8b.jpg)*Alex Shvartsman*
 
 He hadn't drawn one by his fifth turn, so he had to cast a Thunderscape Battlemage without kicker and look on as Ryan improved his hand with an Opt, then a Fact or Fiction.
 

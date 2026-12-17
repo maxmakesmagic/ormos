@@ -55,7 +55,7 @@ render_recovery: []
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpant02/a907.jpg"><br><i>Rune Horvik</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fb/84/fb844031d1f01d4b727962d7722c6fd404ed8c50117e4e4c87f59be707bd52d8.jpg"><br><i>Rune Horvik</i></td></tr></tbody></table>
 
 Pro-Tour, Grand-Prix, IRC... When it's about Magic, Rune is there. For the first time in a long while a judge, a European judge, Rune Horvik from Norway has passed the level 4 test.
 

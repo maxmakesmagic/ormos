@@ -118,7 +118,7 @@ One of the most interesting things when looking at these lists are the most rece
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver+of+Secrets)](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Insectile+Aberration)](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insectile+Aberration)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
+[![](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gitaxian+Probe)](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe)
 

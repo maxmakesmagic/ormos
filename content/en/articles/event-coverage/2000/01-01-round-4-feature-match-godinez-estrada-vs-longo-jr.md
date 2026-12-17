@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Collin Jackson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/LAC00/images/fri61.jpg)
+![](https://i.ormos.uk/4d/4e/4d4e17f323678490fefecf11a42cfd05fa442b05b3bafa3e89ec304d9f29a6d3.jpg)
 
 The feature match for Round 4 pitted Sergio Longo Jr., from Sao Paulo, Brazil, versus the well-known Gerardo "Chiclick" Godinez-Estrada of Mexico City. Both players had dominated their first draft tables, and were proud to be undefeated so far. After this match, however, only one would still have that distinction.
 

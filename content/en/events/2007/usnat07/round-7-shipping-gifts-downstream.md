@@ -80,7 +80,7 @@ This round featured two players who were doing very well so far at this year's N
 
 "Yeah, the guy to my left in the draft apparently hadn't drafted the format before. I just kept shipping him all the black goods and they somehow ended up in your deck," Osyp sighed.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/fm7_osyp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>You can't always believe Osyp's eyes</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/4d/ab/4dabf27710fe991700163eaeff05cd1f475fbd7da0783f11fa0ce5d449240aee.jpg">&#10;      </div>&#10;      <div>&#10;        <i>You can't always believe Osyp's eyes</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 1
 
@@ -96,7 +96,7 @@ After Osyp Careful Consideration-ed and added a Malach of the Dawn to his side, 
 
 During Osyp's next attack, though, Jacob was able to swing things in his favor. A Death Rattle killed Osyp's Malach, and that left Osyp with a board that was at parity to Jacob. Factor in the fact that Jacob actually had a hand, and things were starting to look up. Both players played matching Lucent Liminids, but Jacob, with his higher card count, was able to continue adding threats to the board in the form of a Spitting Sliver and a Sinew Sliver. Osyp found another random dork in Spiketail Drakeling, but he was still just working with the top of his deck.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/fm7_jacob.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A smiling Michael Jacob, probably caused by some Death Rattling goodness.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1a/c0/1ac0ae201680aaaeb3fbcb38681dfa56e1e7f9c7088db3cd4a02ef2dee364da7.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A smiling Michael Jacob, probably caused by some Death Rattling goodness.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 With the board now in his favor, Jacob began the arduous task of taking Osyp down by sending his Stonecloaker into enemy territory. A turn later and the Liminids met mutual demise. The following turn, Jacob took the board completely over by sending his team into the red zone. Osyp blocked the Stonecloaker with his flier and the Sinew Sliver with his en-Kor. When Osyp went to redirect the first strike damage, Jacob had another Death Rattle to effectively kill Osyp's whole team. When Jacob dropped his Sacred Mesa on the table, Osyp packed it in.
 

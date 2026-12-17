@@ -285,7 +285,7 @@ render_recovery:
   - Spellbane Centaur
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a940.jpg">&#10;        <i>鹿田暢亮</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/00/8a/008a79bf867cd47c4b6517d5f5485170ae4039f4d548a2e16443bc86014a620b.jpg">&#10;        <i>鹿田暢亮</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 昨年の GP 札幌チャンピオンがここに。そう、NAC や Hatman の愛称で知られる中村聡だ。対するは大阪の鹿田暢亮。
 
@@ -313,7 +313,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a941.jpg">&#10;        <i>中村'Hatman'聡</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/59/27/59274bec95542def19fa8e7740e2e1af17a57ab8e0237f9c7415d11eec850800.jpg">&#10;        <i>中村'Hatman'聡</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 もう後のない中村だったがドローカードもクリーチャーも居ない手札では流石にマリガンを宣言、対して鹿田は軽いクリーチャーこそ居ないが《入念な研究》とフラッシュバックカードばかりのハンドでかなり良い感じだ。
 

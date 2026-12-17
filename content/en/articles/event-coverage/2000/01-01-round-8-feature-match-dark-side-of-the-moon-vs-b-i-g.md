@@ -48,7 +48,7 @@ render_recovery: []
 
 *   [View the Draft](https://web.archive.org/web/20000101000000/http://archive.wizards.com/eventarticle.asp?event=PTNY0001&name=920dr2)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/727.jpg)**Ray Tautic vs. Brian Hacker** 
+![](https://i.ormos.uk/14/45/14459e8d46a5c11959fe0ec0d86ff51b9571858f09679b9a703723abf8d6067d.jpg)**Ray Tautic vs. Brian Hacker** 
 
 This black-red mirror match was all about tempo advantage. The games should have been lightning fast, and they were. 
 
@@ -66,7 +66,7 @@ Tsang made a quick comeback when he Toppled the Woodworm and played out a bunch 
 
 Second game did not go any better for the Boston player as Tsang summoned up such bombs as Blastoderm and Troubled Healer, among other things. Unable to stop Tsang's creatures because of the Healer, nor to remove it, Lynch soon conceded. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/728.jpg)**Ben Halpren vs. Igor Frayman** 
+![](https://i.ormos.uk/22/42/2242e113a55bd5263664b13fa8ab4d3d1f7ac22236eece3b7b9009cf180e584e.jpg)**Ben Halpren vs. Igor Frayman** 
 
 Frayman started off with a pair of Islandwalkers, which would normally pose a serious threat to Frayman. However, Halpren was able to sacrifice all his islands to a Trenching Steed and slowly establish control of the game. Frayman kept posing threats but Halpren would always find answers to them. Eventually though Frayman managed to remove Troubled Healer and outlast a Parallax Wave to take the game. 
 

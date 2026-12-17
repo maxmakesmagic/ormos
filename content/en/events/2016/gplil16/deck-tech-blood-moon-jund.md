@@ -61,7 +61,7 @@ render_recovery:
 ---
 While I was looking at the 3-Bye decklists yesterday one particular version of Jund stood out to me. When we write up interesting decks we don't normally post the full list until after the final round. We don't want to disadvantage the players we cover by giving away all their secrets. For this version of Jund it's impossible to talk about it without giving away its surprise value. That's because of this card:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
 [Blood Moon](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) turns all non-basic lands into basic mountains, only able to tap for red mana, and can completely shut out some strategies and prevent them casting any spells for the rest of the (likely short) game. It's especially brutal out of the main deck of an archetype not normally known for running it.
 

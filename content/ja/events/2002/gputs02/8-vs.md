@@ -101,7 +101,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/%20/sideboard/images/gputs02/973.jpg">&#10;        <i>岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/ae/34/ae34d7fa3665119f8da3661e32e40d6b68e51e6caf81598f8ddffe6ae843b2e9.jpg">&#10;        <i>岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 大坪の先手でゲームが始まるが、どうやら平地しか引いていない様で、その間に岡本は《憑依された死者/Haunted Cadaver》を通して、大坪の手札を攻撃。
 
@@ -115,7 +115,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/%20/sideboard/images/gputs02/972.jpg">&#10;        <i>大坪裕二</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a5/1e/a51e9efd09eb596094d6bc98dcc9d7499693b8ce1cb76dd4d1c8ddef1233f5a5.jpg">&#10;        <i>大坪裕二</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 再び先手を取った大坪だが、3 、 4 ターン目にクリーチャーを展開したまま、次の行動を起こせないでいると、それらを除去し、岡本は再び《憑依された死者/Haunted Cadaver》を通すが、大坪の捨てる 3 枚はすべて土地。
 

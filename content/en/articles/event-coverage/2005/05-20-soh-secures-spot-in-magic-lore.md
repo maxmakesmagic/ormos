@@ -88,7 +88,7 @@ If you blinked, you missed this game. Tsuyoshi had two Vials in play on turn two
 
  
 
-![Fledgling Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fledgling+Dragon)
+![Fledgling Dragon](https://i.ormos.uk/b5/fb/b5fbc82a6545309a1cd70dab6e2953899d9e5acae09618af228c249eb097c9d0.jpg)
 
 **Game 3**
 

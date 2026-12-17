@@ -82,7 +82,7 @@ render_recovery:
 ---
 The Ruel brothers are approaching legendary status with the impressive results they put up tournament after tournament. In fact, it almost seems like they take turns slicing through fields with careful precision. On Wednesday, Antoine managed to win all six matches, and he's looking to continue that streak here.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm7_cloete.jpg"></div><div><i>Werner Cloete was one of four undefeateds on Day One.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/9d/c5/9dc58393f5752e9bee1b99076e33783b3bc6de87fc6463089f393c4bbf0cdc52.jpg"></div><div><i>Werner Cloete was one of four undefeateds on Day One.</i></div></td></tr></tbody></table>
 
 His opponent, Werner Cloete, is a member of the South African team found itself sitting in third place in the teams competition after Day One.
 
@@ -119,7 +119,7 @@ Antoine Ruel 1, Werner Cloete 0
 
 "Splash! Splash! You can do it!" chanted Cloete, hoping against hope that Ruel would morph his deck into something less consistent. Antoine smiled but wasn't falling for it.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm7_aruel.jpg"></div><div><i>Antoine is undefeated in his last 14 rounds on the Pro Tour.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/33/ae/33ae7ab209d3037d557f183fa62f19e439d9693de5c5ce3c8bb4f26002d9f8b7.jpg"></div><div><i>Antoine is undefeated in his last 14 rounds on the Pro Tour.</i></div></td></tr></tbody></table>
 
 Antoine was content to sit back, build up a ground force, and peck away with a Skyknight Legionnaire for the first few turns of the game. Cloete, on the other hand, stumbled on lands for a turn but had an early Fists of Ironwood (on Ruel's Viashino Slasher) and then a Nightguard Patrol that was able to hold down the fort. However, on turn seven, he tapped out to convoke out a Guardian of Vitu-Ghazi, and Ruel then attacked with everything. He nudged the Guardian in front of Boros Swiftblade, but Antoine targeted it with Rally the Righteous.
 

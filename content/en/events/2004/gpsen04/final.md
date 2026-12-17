@@ -80,7 +80,7 @@ render_recovery:
   - Echoing Truth
   occurrences: 32
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/fin_1.jpg) Masahiko Morita was one third of PS2, a team that was Japan's most successful export in international Magic competition. They brought Japan its first major title with a Team Masters Championship, and won a Team Grand Prix too. His PS2 teammates, Katsuhiro Mori and Masashiro Kuroda, have achieved individual success- now it's time for Morita to be noticed on his own. Three times before he's made the finals of an individual Grand Prix only to come up short, and this time he's looking to break the habit. Across the table from him is Ichiro Shimura, a player who has been to a handful of Pro Tours but never made much of an impact. This weekend, he's made people take notice, and with one more win he'll walk away a Grand Prix Champion.
+![](https://i.ormos.uk/92/06/9206e157a5a5053e32ae31c8166428b6d9a760e23f19d12d33df4a9b8742d815.jpg) Masahiko Morita was one third of PS2, a team that was Japan's most successful export in international Magic competition. They brought Japan its first major title with a Team Masters Championship, and won a Team Grand Prix too. His PS2 teammates, Katsuhiro Mori and Masashiro Kuroda, have achieved individual success- now it's time for Morita to be noticed on his own. Three times before he's made the finals of an individual Grand Prix only to come up short, and this time he's looking to break the habit. Across the table from him is Ichiro Shimura, a player who has been to a handful of Pro Tours but never made much of an impact. This weekend, he's made people take notice, and with one more win he'll walk away a Grand Prix Champion.
 
 ### Game 1
 
@@ -94,7 +94,7 @@ Morita- 0 Shimura- 1
 
 Shimura cast Raise the Alarm on turn two, and summoned Emissary of Hope on turn three. When he attacked on the following turn, Morita tried Needlebug as a combat trick, but Shimura was waiting with Electrostatic Bolt. Morita played Spire Golem, Welding Jar and Pyrite Spellbomb, but with five lands out was lacking a red mana source. Still, his 2/4 flier was enough to keep Shimura back for a while, as he just played an Arcbound Bruiser. Morita finally found a red source, and played Krark-Clan Grunt. Pyrite Spellbomb killed the Emissary, clearing the way for a Spire Golem attack. Shimura played a Scimitar and put it on the soldier, uneager to send the Bruiser into combat without another artifact creature in play. Plus, Morita had the Grunt out and ready to block with two artifact lands and a Welding Jar to eat. It blocked the soldier, and ate an artifact land to kill it. 
 
-![](https://www.wizards.com/sideboard/images/gpsen04/fin_2.jpg)
+![](https://i.ormos.uk/69/40/694079613809ff7b18a6a5bc8c14f4b11629884df8a3f62f24c721666dde92b6.jpg)
 
 Morita drew and said go, keeping the Spire Golem back. Shimura cast Grab the Reigns with entwine, looking to kill both of Morita's creatures. In response, Echoing Truth bounced the Grunt, but Shimura still grabbed the Golem and was able to throw it to the dome. With Morita reeling, Shimura played Loxodon Warhammer, and rode it to victory.
 

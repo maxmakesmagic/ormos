@@ -44,7 +44,7 @@ archive_source:
   sha256: 59beb09666d8d612f8d1eb6ebe45aea6ffe6984cca77617e8038139783873ce0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a734.jpg)
+![](https://i.ormos.uk/fe/e2/fee2686d30433bcb4dfaecfe2229c5f5efdf988e6fc16286ddf1d556f76b0870.jpg)
 
 Quelle stood resplendent in his borrowed finery, Peter Szigeti's ludicrous fur coat over his narrow shoulders. Around him, shedded strands clung to the table, and in between his sleeves. Andrew Ranks wore the reserved look, but truth be told, this coat could make even them most unkempt of hobos seem dapper.
 
@@ -76,7 +76,7 @@ Ranks 1 - Quelle 1
 
 It's always a bad thing when Merfolk Looter goes uncontested. Ranks had Nightscape Familiar, but no follow up. His Duress saw Gainsay, Cicular Logic, Repulse, another Looter, and a Rootwalla. Grim. He took Gainsay. The Looter started working. Rootwalla was countered, but Wild Mongrel came down just fine.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a735.jpg)
+![](https://i.ormos.uk/cd/c9/cdc90dce5748eedb19db62ef3862986d48200e9d34659b94cd31f1504ab8334c.jpg)
 
 Ranks's three Underground Rivers were making things tough on him. A kicked Probe drew out the Circular Logic, but Quelle dispatched the Familiar with Fire. He swung, and Ranks was at thirteen. He tried to step in the way of Quelle's card advantage by Repulsing the Looter. Quelle decided to up the beats instead with Rootwalla.
 
@@ -106,7 +106,7 @@ Quelle 2 - Ranks 2
 
 The nerves of going into the last game with so much on the line was mollified, thanks to the healing power of Peter Szigeti's coat. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a737.jpg)
+![](https://i.ormos.uk/1e/f9/1ef912f962e1a8f4708abd51a9b3039d92f5a7485360c597b50b9b7932b23179.jpg)
 
 Ranks was relieved to be back in it, but going second was not confident. Quelle opened with Mongrel. His next play of Aquamoeba was countered. Duress took care of Circular Logic before it could be a problem, and another Aquamoeba was countered. Still, Quelle's Mongrel was swinging the whole time and he had pulled a lot of action from Ranks's hand. Ranks's Repulse on a fresh Rootwalla met Memory Lapse.
 

@@ -97,7 +97,7 @@ Of course, by the time [Feral Throwback](https://web.archive.org/web/20041130000
   
  The lesson every new **Magic** player needs to learn is that some cards are skill-testers. [Feral Throwback](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Throwback), while a limited bomb and potentially interesting in a casual beast-driven deck, never got as much play as I would have liked because it cost ![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) instead of ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg).
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa152_pic1_en.jpg)*Other "throwbacks" you can get for 4CC*
+![](https://i.ormos.uk/43/67/4367fbeb11fc85b215ee2a436f1b651d0bca1079c3b807a7bbc1c5fd84951517.jpg)*Other "throwbacks" you can get for 4CC*
 
 Consider what other colors have gotten for 4CC in the past. Red turns to the original firebreather, [Shivan Dragon](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon). Blue gets [Mahamoti Djinn](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn).
 

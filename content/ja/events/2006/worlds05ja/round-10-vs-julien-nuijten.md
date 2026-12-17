@@ -381,7 +381,7 @@ render_recovery:
   - Vigor Mortis
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r10_fujita.jpg">&#10;      <i>日本マジック史における最重要人物の一人、藤田 剛史</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/20/df/20df892a3a4e2aa299bc9c622fc5bd12310553f77998135a4a8b13ea9e84f3a8.jpg">&#10;      <i>日本マジック史における最重要人物の一人、藤田 剛史</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 年々歳々花相似たり、年々歳々人同じからず。
 
@@ -435,7 +435,7 @@ render_recovery:
 
 **Julien Nuijten 1-0 藤田 剛史** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r10_nuijten.jpg">&#10;      <i>ジュリエン・ナウテンは素晴らしい勝負強さを見せた。</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/56/a8/56a862ad316888fa3e39c8a42dc45da8f1ca4c634247c7e6f516e07661e831a2.jpg">&#10;      <i>ジュリエン・ナウテンは素晴らしい勝負強さを見せた。</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 

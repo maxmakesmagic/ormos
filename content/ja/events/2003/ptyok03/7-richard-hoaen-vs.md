@@ -85,7 +85,7 @@ render_recovery:
   - Whipgrass Entangler
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a890.jpg)　本日最後のフィーチャーマッチは、 6 - 0 でこのラウンドを迎えることとなった 2 人を紹介しよう
+![](https://i.ormos.uk/48/13/481394c6f6ac6907c6b93671d55effba168cde69bab4dd98ee8f5430e7b304da.jpg)　本日最後のフィーチャーマッチは、 6 - 0 でこのラウンドを迎えることとなった 2 人を紹介しよう
 
 　Fireball Pro 総帥である池田と、Hoaen 。
 
@@ -109,7 +109,7 @@ render_recovery:
 
 　先手が Hoaen に移り、《ただれたゴブリン/Festering Goblin》、《卑劣なアヌーリッド/Wretched Anurid》、《戦場の衛生兵/Battlefield Medic》と先程とはうって変わっての展開。
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a879.jpg)　後手に回った池田はとりあえず変異を置くが、この状況でブロックできるのは《ただれたゴブリン》だけと、仕方なく相打ちを取っていったりする。
+![](https://i.ormos.uk/e7/6d/e76d8aa1373fb08e33fc7c1b33b700691af9baf2b03cecbac99ef90c0a777de7.jpg)　後手に回った池田はとりあえず変異を置くが、この状況でブロックできるのは《ただれたゴブリン》だけと、仕方なく相打ちを取っていったりする。
 
 　赤青の池田のデッキでこの状況を打開する術は非常に限られており、そのゾーンを引き当てるまでサイクリングを必死に繰り返す池田。
 

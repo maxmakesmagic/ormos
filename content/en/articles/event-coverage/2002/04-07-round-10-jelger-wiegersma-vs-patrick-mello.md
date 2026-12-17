@@ -44,7 +44,7 @@ archive_source:
   sha256: 44a45e4a9dbb5a055dfbda66b6618edf5e86bbcf51fdb1f0de0dcc35bbc4219e
 render_recovery: []
 ---
-### ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a920.jpg)Game 1
+### ![](https://i.ormos.uk/f7/f1/f7f169e22a11cbe4cefc93aa8d5bf57c6ec4b755b6bcf8df4a6416fd05b4136c.jpg)Game 1
 
 Mello played first and had a much faster draw to boot. He summoned a second turn [Crypt Creeper](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Creeper) and a third turn Torturer, but failed to lay a fourth land. Wiegersma did not cast a spell till his fourth turn at which point he was able to use [Innocent Blood](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood) to get rid of the Creeper. 
 
@@ -62,7 +62,7 @@ Mello chump-blocked with [Gravedigger](https://web.archive.org/web/2002040700000
 
 Wiegersma chose to play second, but his draw was not nearly as slow this time. Although Mello was the one to play the first spell, summoning a Dilligent Farmhand, Wiegersma matched with [Werebear](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear). Mello [Afflict](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Afflict)ed, and Wiegersma summoned a [Krosan Avenger](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Avenger). Mello's draw seemed tailor-made for this as he cast [Cabal Torturer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Torturer). Wiegermsa failed to play the fourth land in order to cast the [Patriarch's Desire](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Desire) he was holding, and that was the end of [Krosan Avenger](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Avenger). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a919.jpg)
+![](https://i.ormos.uk/7d/0c/7d0c199ab624804512b8de71f9d458807171d84a8cd5e3485b490d6662478e9a.jpg)
 
 On the following turn, Mello summoned [Centaur Chieftain](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Chieftain), increasing the pressure against the Dutch player. Having finally drawn his fourth land, Wiegersma cast a [Dirty Wererat](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirty+Wererat), but he was still lacking a way to stop his opponent's threats. When the Rat blocked a Dilligent Farmhand, Mello used his second [Afflict](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Afflict) and the Torturer to finish it off. Wiegersma used [Patriarch's Desire](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Desire) to kill the Torturer and went down to seven life points.
 

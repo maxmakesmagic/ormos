@@ -118,7 +118,7 @@ render_recovery:
 
 "This image shows the differences really clearly."
 
-![Basilisks](http://archive.wizards.com/global/images/mtgcom_askwizards_1103_pic1_en.jpg)
+![Basilisks](https://i.ormos.uk/59/1d/591dd0c6d0a6b94f19b61556ddac6e9064fcc87f0ed6480ec9ef4bebc392f70b.jpg)
 
   
 **November 24, 2003**

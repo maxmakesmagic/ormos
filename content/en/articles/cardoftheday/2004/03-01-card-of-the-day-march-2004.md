@@ -96,7 +96,7 @@ render_recovery: []
 #### Wild Dogs
 
 *Urza's Saga* common.  
- As designed, Wild Dogs was a 2/1 for ![Green Mana](https://magic.wizards.com/images/Symbols/green_mana.gif) with the life-total drawback. Cycling was added to it later, during development. 
+ As designed, Wild Dogs was a 2/1 for ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) with the life-total drawback. Cycling was added to it later, during development. 
 
 **Card of the Day - mercredi 24 mars 2004**
 
@@ -105,7 +105,7 @@ render_recovery: []
 #### Decree of Pain
 
 *Scourge* rare.  
- Part of the cycle of "supercyclers" (the Decrees that generate a huge effect when either cast or cycled), Decree of Pain had its cycling cost reduced from ![5 Mana](https://magic.wizards.com/images/Symbols/Symbol_5_mana.gif)![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif)![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif) to ![3 Mana](https://magic.wizards.com/images/Symbols/Symbol_3_mana.gif)![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif)![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif) to make it competitive in constructed play. 
+ Part of the cycle of "supercyclers" (the Decrees that generate a huge effect when either cast or cycled), Decree of Pain had its cycling cost reduced from ![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) to ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) to make it competitive in constructed play. 
 
 **Card of the Day - mardi 23 mars 2004**
 
@@ -132,7 +132,7 @@ render_recovery: []
 #### Fangren Firstborn
 
 *Darksteel* rare.  
- This aggressive green attacker is the only card in **Magic** with a mana cost of ![1 Mana](https://magic.wizards.com/images/Symbols/Symbol_1_mana.gif)![Green Mana](https://magic.wizards.com/images/Symbols/green_mana.gif)![Green Mana](https://magic.wizards.com/images/Symbols/green_mana.gif)![Green Mana](https://magic.wizards.com/images/Symbols/green_mana.gif). 
+ This aggressive green attacker is the only card in **Magic** with a mana cost of ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif). 
 
 **Card of the Day - jeudi 18 mars 2004**
 
@@ -150,7 +150,7 @@ render_recovery: []
 #### Bonesplitter
 
 *Mirrodin* common.  
- For a while in development, this *Mirrodin* block staple granted first strike as well as +2/+0... but it cost ![3 Mana](https://magic.wizards.com/images/Symbols/Symbol_3_mana.gif) mana to play and ![2 Mana](https://magic.wizards.com/images/Symbols/Symbol_2_mana.gif) to equip. After the first strike was dropped it was changed to its current form. 
+ For a while in development, this *Mirrodin* block staple granted first strike as well as +2/+0... but it cost ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif) mana to play and ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif) to equip. After the first strike was dropped it was changed to its current form. 
 
 **Card of the Day - mardi 16 mars 2004**
 
@@ -159,7 +159,7 @@ render_recovery: []
 #### Dwell on the Past
 
 *Torment* uncommon.  
- This card was going to cost ![2 Mana](https://magic.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](https://magic.wizards.com/images/Symbols/green_mana.gif) and be a cantrip, but it was changed to its current form to distance it from Gaea's Blessing. 
+ This card was going to cost ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) and be a cantrip, but it was changed to its current form to distance it from Gaea's Blessing. 
 
 **Card of the Day - lundi 15 mars 2004**
 

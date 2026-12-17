@@ -126,7 +126,7 @@ render_recovery:
   - Words of Wind
   occurrences: 101
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/a797.jpg)
+![](https://i.ormos.uk/f3/f5/f3f5ad6207ba326dcf7add525cbda9a78bd35aee42410c4c97e1fec38adc5772.jpg)
 
 Gab Tsang is a dying breed within Magic. He made his first Top 8 in 1997, and is still going strong. Neil Reeves is one of the new young players on the scene, and is still looking for his first Top 8. It's going to be a hard accomplishment for either player at this point, as Reeves came to the table with a 5-3-1 record, and Tsang was 6-3. 
 
@@ -138,7 +138,7 @@ Reeves- "You never put me in Feature Matches!"
 
 Tsang used Wirewood Elf to accelerate into a third turn Snarling Undorak, and Reeves brought out Battlefield Medic followed by Gustcloak Harrier. Tsang missed a land drop, but played another Undorak. Reeves attacked for two with a Harrier, and summoned another. "My guys are good, your guys are better." Indeed, the Undoraks were swinging for six a turn while Reeves' Harriers were dealing four.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a798.jpg)
+![](https://i.ormos.uk/c2/80/c28045de0e05f3b67e15c8bac4ee96a1ad572db5f896855bc8cd360d1836b481.jpg)
 
 Tsang played another land, and brought out a morph creature. Reeves played an Ironfist Crusader, and was one mana short of knocking it down due to the Medic. However, a pump and a Vitality Charm got the job done. Sandskin slowed down one of the Undoraks, and Tsang's morph flipped to reveal Charging Slateback, putting more pressure on the ground. Reeves attacked with just one Harrier, and brought out Dive Bomber. Reeves chump blocked to stay alive for a turn, and conceded, noting that he drew too many lands.
 
@@ -148,7 +148,7 @@ Reeves- 0 Tsang- 1
 
 Reeves had a second turn Medic, and Tsang brought out Sparksmith. A Harrier joined Reeves' side, as he joked "This might be quick." Tsang played a morph, and used Sparksmith on end step and then main phase to kill the Medic. The morph traded with Reeves' Dive Bomber, while Tsang accelerated into Treespring Lorian with Wirewood Elf. Reeves played Tribal Golem, which was 4/4 first strike thanks to the Harrier. Tsang sent the Lorian right in, and Reeves took five, not willing to take the risk.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a799.jpg)
+![](https://i.ormos.uk/ed/58/ed58a78e73abfcb6b50c57b8c63e5ff1cb9cc5a2dd8371c34990a1341cc0c6a2.jpg)
 
 This let him attack back with his whole team, but Tsang used Pinpoint Avalanche to take out the Golem. The Elf blocked Reeves' morph and Sparksmith tried to finish the job, but it flipped over as Ironfist Crusader. The 5/4 and Sparksmith attacked for six, and Tsang played a morph creature.
 

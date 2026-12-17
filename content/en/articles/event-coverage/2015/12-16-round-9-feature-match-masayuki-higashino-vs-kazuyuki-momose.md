@@ -48,7 +48,7 @@ render_recovery: []
 
 Masayuki Higashino, 1999 Japanese National Champion and winner of Grand Prix Sendai, faced off against Kazuyuki Momose, who came in top 8 at the 1999 APEC Championships, in a rematch of the finals of that very same Grand Prix. Will this match give Momose the chance for revenge? 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPkyo00/950.jpg)
+![](https://i.ormos.uk/24/20/24203fa1451895ebf0723aa3ae630d646dc3be77417dcdb9b60258dda1aa3340.jpg)
 
 Game 1 
 
@@ -60,7 +60,7 @@ Game 2
 
 Higashino took his time sideboarding but neither his opponent nor the judge seemed to mind. A spectator happened to notice a Black Knight on the floor at Higashino's feet that Higashino is very relieved to put back into his deck before he gets a game loss. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPkyo00/938.jpg)
+![](https://i.ormos.uk/41/8d/418d94a925590d7641fc9fe5a278859d0cdaf891801aad93e4421588a5f3a3a1.jpg)
 
 After game one, it looked like Momose was in trouble this match, but his opening of a Mother of Runes followed by a Soltari Monk gave him some early pressure. A Cursed Scroll off the top after being Duressed gave him board dominance, as Higashino was unable to get any significant threats on to the board. Cursed Scroll is \*the\* card in weenie vs. weenie matchups we've seen before in the feature matches. Higashino eventually drew an Engineered Plague that could clear the board but he is at too low a life to survive many turns of the Scroll so he conceded. 
 
@@ -70,7 +70,7 @@ More time was spent sideboarding as Higashino tried to work out the best way to 
 
 Higashino's opening hand contained only one land - a Badland, but it also had two Demonic Consultations so he kept it. His opening turn he Consulted for a Swamp but ended up going much deeper into his deck than he expected. Momose Wastelanded the Badland forcing Higashino to Consult a second time for Swamp. Again he went much deeper than expected and Higashino ended his third turn with only 17 cards left in his deck, and he knew most of them were Swamps. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPkyo00/911.jpg)
+![](https://i.ormos.uk/4b/cf/4bcfc58565f0f19e1867b057db260e1d841245db53cf7c438b29c9460e996761.jpg)
 
 Momose, on the other hand, was busy developing his game as he dropped a first turn Cursed Scroll followed by a Soul Warden and then a Soltari Priest. Higashino used an Engineered Plague to keep the board clear of white creatures, but was stuck at three land including a Wasteland so he couldn't cast his Necropotence or Unmasks. Momose's Scroll was keeping the board clear of black creatures leading to many turns of no spells being played. Higashino's hand continued to fill with black spells that he couldn't cast and he got increasingly frustrated (though always with a rueful smile) that he couldn't draw another source of black mana with so few cards in his deck. Meanwhile Momose was dropping Clerics who died instantly to the Plague just to keep his hand low in cards so the Cursed Scroll would stay effective. 
 

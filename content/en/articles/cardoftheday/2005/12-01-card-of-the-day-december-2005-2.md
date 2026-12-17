@@ -105,7 +105,7 @@ render_recovery:
 
 #### Mistform Ultimus
 
-*Legions* rare. During the design of *Legions* there was one mistform creature that became all creature types for ![1 Mana](https://magic.wizards.com/images/Symbols/Symbol_1_mana.gif). The result turned out to be so interesting that the ability was instead set to be always active, with no cost. 
+*Legions* rare. During the design of *Legions* there was one mistform creature that became all creature types for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif). The result turned out to be so interesting that the ability was instead set to be always active, with no cost. 
 
 **Card of the Day - mardi 27 décembre 2005**
 

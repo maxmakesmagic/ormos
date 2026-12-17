@@ -129,7 +129,7 @@ Cormier's Blind Creeper did not block and Mike was off to an early damage advant
 
 Thicke sent in the troops and Francis Terrored the flier. He Baubled his Terror under his deck and chose not to block the weenies. Mike was stalled on four and played a Soldier Replica but could not activate it. Francis' Whispersilk Cloak made that a moot point and he put Mike on a three turn clock.
 
-![](https://www.wizards.com/sideboard/images/canat04/fm4_2.jpg)
+![](https://i.ormos.uk/08/ba/08baebcf42c6a83e3905dc3e0ca4efe0844c718c36956483d9ce5cc20198c708.jpg)
 
 Mike had his own clock and struck back with Grafted Wargear on his Soldier Replica sending in the team. Francis blocked the Alpha Myr with Creeper. They traded and he took six. Francis could not crack back and had to leave the Crocodile to trade with the Replica. Thicke had the Barbed lightning to finish him off and Francis peeked at his next two cards and showed off his Serum Tank and Ion Storm as his next two draws.
 

@@ -357,7 +357,7 @@ render_recovery:
   - Spellbane Centaur
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a745.jpg">&#10;        <i>スロバキア王者 Tomecek を迎え撃つ池田剛</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/ae/16/ae1641b2294c04826c8e26719762108f3a0277e0d510c76d469faa82090b0897.jpg">&#10;        <i>スロバキア王者 Tomecek を迎え撃つ池田剛</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　ここしばらく、フューチャーマッチエリアで日本人プレイヤーをみかけることがなくなっていた。そう、全体的に日本勢は低迷していたわけなのだ。しかし、Top 8 を見据えた星勘定がはじまろうかというこの 15 回戦に、とうとう池田剛がフューチャーマッチへと招待されることとなった。そう、絶壁を這い上がってきたのだ。
 
@@ -367,7 +367,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a744.jpg">&#10;        <i>PT大阪日本勢最高位、池田剛</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a7/0f/a70fded75f4616c882c046761cd9e529326ba98a6278afb0478f089a5816dfef.jpg">&#10;        <i>PT大阪日本勢最高位、池田剛</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Tomecek が青緑のお手本のようなまわりを見せる。まず、開幕ターンに《入念な研究/Careful Study》。ここで要求される 2 枚のディスカードからマッドネスでの《日を浴びるルートワラ/Basking Rootwalla》をプレイし、さらに《不可思議/Wonder》をディスカードと...完璧なスタート。続くターンにも《物静かな思索/Quiet Speculation》から《ワームの咆哮/Roar of the Wurm》2 枚と《綿密な分析/Deep Analysis》を墓地に仕込んだのだった。
 
@@ -379,7 +379,7 @@ Tomecek が青緑のお手本のようなまわりを見せる。まず、開幕
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a746.jpg">&#10;        <i>2002 年度スロバキア王者、Tomas Tomecek</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/86/9a/869af22ef79d021e0b4ef4a403075d3db9b7f5c9183ec7b8922c9449d2455d0c.jpg">&#10;        <i>2002 年度スロバキア王者、Tomas Tomecek</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　なんとかここで巻き返したい池田だったのだが...結論から言ってしまえば、またしても《もぎとり/Mutilate》を引けずじまい。2 枚の《催眠の悪鬼/Mesmeric Fiend》などでなんとか時間稼ぎをしようと試みたのだが、Tomecek の有効牌はひたすらライブラリートップから。
 

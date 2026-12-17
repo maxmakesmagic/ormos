@@ -73,7 +73,7 @@ render_recovery:
   - Tree of Tales
   occurrences: 25
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r6fm4_1.jpg) Even though there has been much speculation about who will be the first Japanese Pro Tour Champion, many forget that there are Japanese Masters Champions. Back in Venice, Katsuhiro Mori, Masahiko Morita and Masashiro Kuroda won the Team Masters event. As a result, Kuroda is a respected player in Japan, and with a 5-0 record thus far he's on his way to another major finish on his career resume.
+![](https://i.ormos.uk/58/9a/589ae4073015d4ba70ce365aff68dd1e1af9359da0f09091886d812ad0a81980.jpg) Even though there has been much speculation about who will be the first Japanese Pro Tour Champion, many forget that there are Japanese Masters Champions. Back in Venice, Katsuhiro Mori, Masahiko Morita and Masashiro Kuroda won the Team Masters event. As a result, Kuroda is a respected player in Japan, and with a 5-0 record thus far he's on his way to another major finish on his career resume.
 
 ### Game 1
 
@@ -93,7 +93,7 @@ Kuroda- 1 Reeves- 1
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r6fm4_2.jpg)
+![](https://i.ormos.uk/95/92/9592512b2fab2ea88471660a8c2485d081a4a60c2a9316d8a8c24c8f56f2c31c.jpg)
 
 Once again, Kuroda and Reeves both had second turn Talismans. Viridian Shaman destroyed Kuroda's, and Molten Rain took out one of Reeves' mountains. The mana destruction war continued, as Echoing Ruin destroyed Reeves' Great Furnace, and he answered back with Oxidize and Detonate to take care of Kuroda's Talismans. Another Echoing Ruin destroyed Reeves' Tree of Tales, and Kuroda played Solemn Simulacrum to provide an answer to the Shaman that had been attacking. Reeves had the right solution in Arc-Slogger, but Kuroda used Fireball to kill it before Reeves could untap and use its special ability. He untapped and played another Slogger, this time with one mana free to kill the Simulacrum. There was a bit of an argument over whether or not Kuroda had forgotten to declare his intent to draw a card off the Simulacrum after it died since Reeves moved into his attack step, and the judge's ruling was that he was allowed to do so. Kuroda played his own Arc-Slogger, which Reeves' Slogger shot down. Kuroda shot the Shaman in response, and Reeves attacked with his Slogger to bring Kuroda down to six. Blinkmouth Nexus was able to block and kill it on the following turn with the help of Barbed Lightning, to Reeves' dismay. He summoned a Simulacrum, and didn't search up a land as he only had two cards left in his library. Shrapnel Blast dealt with that threat, and Reeves played Vulshok War Boar. Kuroda drew the Nexus he needed to chump block it and live for a turn, and with no cards left in his library Reeves conceded.
 

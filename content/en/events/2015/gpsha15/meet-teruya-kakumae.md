@@ -72,7 +72,7 @@ It is often said that the toughest tournament in the world was the Japan Nationa
 
 At the tender age of 17, he played against and was defeated by many great players. That included Fujita Ken'ichi (winner of the first ever Grand Prix in Japan, Grand Prix Tokyo 1997) and legends such as Hall of Famers Shuhei Nakamura and Kenji Tsumura in the Swiss rounds.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Furnace+Dragon)](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon)
+[![](https://i.ormos.uk/54/c8/54c8993e72cfac9a0815f25dbe3aa0f70eb3250433199c72e6bc881ac61b4bf2.jpg)](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arc-Slogger)](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger)
 

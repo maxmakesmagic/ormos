@@ -63,7 +63,7 @@ The question:
 
 *What are your thoughts with regards to kicking vs. receiving in Rochester Draft?* 
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a852.jpg) **Phoenix Foundation** (Kai Budde, Marco Blume, Dirk Baberowski)
+![](https://i.ormos.uk/97/5b/975bd7a91c79dc54d178c9c860d710f278a8227093ac58b9388fb6478e05ee1c.jpg) **Phoenix Foundation** (Kai Budde, Marco Blume, Dirk Baberowski)
 
 Kai Budde: Right now we feel that kicking is better. The reason is that if you kick and open Pit Fighters, your colors are still flexible. If *they* kick and you open Pit Fighters, you probably have too many cards to make a switch--you've already taken six or seven. Also, because you sacrifice fewer picks when switching colors, it is easier to avoid things like double Murkdiver against your black deck.
 

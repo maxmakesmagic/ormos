@@ -52,7 +52,7 @@ Kate asked Photographer Brian David Marshall, "Can you get a photo of me throttl
 
 ### Game 1
 
-![Thunderstaff](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thunderstaff)
+![Thunderstaff](https://i.ormos.uk/d1/0f/d10f4a6d7d90a6de08eaaeb28112b417030370896b38b2456658f9de9190cbce.jpg)
 
 Both players kept their hands to kick off this quarterfinal, with Turian choosing to play. A turn 3 [Slith Ascendant](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Ascendant) hit the board on Turian's side and started wracking up counters, as Mike followed up the flier with a [Skyhunter Cub](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) and an [Arcbound Worker](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker). Kate just sat there looking at her hand, and shaking her head ruefully. She [Deconstruct](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct)ed Mike's Vulshok Morningstar, and cast [Viridian Acolyte](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Acolyte) plus [Battlegrowth](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlegrowth), but then simply conceded after Mike played a [Sword of Kaldra](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Kaldra).
 

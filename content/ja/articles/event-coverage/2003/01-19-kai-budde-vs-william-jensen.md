@@ -50,7 +50,7 @@ render_recovery: []
 
 　しかし、Snap が選択したのは、緑だった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a674.jpg)*Baby Huey*　《クローサの大牙獣/Krosan Tusker》から突然と緑に参入を始め、Snap は白緑という特殊なデッキにひた走る。それを受けた Kai はこれ幸いとばかりに黒赤への道を。
+![](https://i.ormos.uk/49/bb/49bb3fb580650ae70ed103a20e4a78e6368d8b16d6ca4f99a563bf88b6247ef8.jpg)*Baby Huey*　《クローサの大牙獣/Krosan Tusker》から突然と緑に参入を始め、Snap は白緑という特殊なデッキにひた走る。それを受けた Kai はこれ幸いとばかりに黒赤への道を。
 
 　幾つかの展開のアヤを経て、完成したのは《腐れ肺の再生術師/Rotlung Reanimator》《ナントゥーコの鞘虫/Nantuko Husk》x 2、《陰謀団の執政官/Cabal Archon》x 2 を軸に数々のゾンビクレリックを搭載した半構築デッキだ。
 
@@ -94,7 +94,7 @@ render_recovery: []
 
 　Kai も変異を一体召還するが、これにはすぐに《ショック/Shock》が。Kai は一瞬表情を歪めて、これを表に、《堕ちたる僧侶/Fallen Cleric》だ。生存出来るわけでは無いが、なにしろクレリックだ。《陰謀団の執政官/Cabal Archon》の力を借り、生命を奪う弾と化す。Jensen 10、Kai 14。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a675.jpg)*「皇帝」Kai Budde*　Jensen は《優雅の信奉者/Disciple of Grace》を防御に残し、変異二体で攻撃する。《突進する石背獣/Charging Slateback》が表に返り一気に六点のダメージを与える。Kai に残されたライフは僅かに 8。
+![](https://i.ormos.uk/73/45/7345449890db29f43fc1dea3120ed092c3a674726f70da705721dd99731dfdcd.jpg)*「皇帝」Kai Budde*　Jensen は《優雅の信奉者/Disciple of Grace》を防御に残し、変異二体で攻撃する。《突進する石背獣/Charging Slateback》が表に返り一気に六点のダメージを与える。Kai に残されたライフは僅かに 8。
 
 　しかもここで Kai の引きが止まる。もはや防御の必要無し、Jensen は三体での攻撃を。虎の子の《陰謀団の執政官/Cabal Archon》が《突進する石背獣/Charging Slateback》をブロックすると、今度はもう一体が表へ。そしてそれがなんと、5/5 の《物怖じするヴァレスク/Skittish Valesk》だ。《陰謀団の執政官/Cabal Archon》が己を最後の弾とし、二点のライフを吸収するも、Kai のライフは残り僅か 4。しかも場には生物無し。目の前にはプロテクション黒に護られた 1/2、4/3、5/5。
 
@@ -129,7 +129,7 @@ Kai 1 - Jensen 1
 
 　Kai の場には三体のクレリック。そして《腐敗を導く者/Shepherd of Rot》。整理すると、
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a677.jpg)　《切り刻まれた軍勢/Severed Legion》の攻撃　→　二点。  
+![](https://i.ormos.uk/fa/39/fa395980a745d3f971f201e1e0ef5be604ed89880c6ed93c06bfe34b48a4297e.jpg)　《切り刻まれた軍勢/Severed Legion》の攻撃　→　二点。  
  　《腐敗を導く者/Shepherd of Rot》の起動　→　三点。  
  　《陰謀団の執政官/Cabal Archon》＋クレリック二体　→　六点。
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 9dff23d17a5eb285b988f4bebac23028da74f6550dfde6210d7b78e4c1b965eb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a912.jpg)
+![](https://i.ormos.uk/a9/c8/a9c88ff86f3dfa22a796d8d6bbd349b05f05642922daea32c43c238f01f6a632.jpg)
 
 Mike Gilmore is a Boston local player who came to the event unqualified for Pro Tour Yokohama. He has two previous top 32 grand prix finishes, but he is looking for a top eight here.
 
@@ -58,7 +58,7 @@ While both players are normally very chatty and relaxed, they were completely si
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a908.jpg)
+![](https://i.ormos.uk/a2/f1/a2f1724d923fcfecb02484c76adba4bf73b374352439fc0d93eac841a8d3aab7.jpg)
 
 Gilmore won the die roll and chose to play. He led with a turn three morph, which was met by Becker’s [Nantuko Husk](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk). The morph came through for two damage and was joined by [Symbiotic Elf](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Elf). 
 
@@ -72,7 +72,7 @@ Becker – 0, Gilmore – 1
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a909.jpg)
+![](https://i.ormos.uk/92/1f/921f3186e7b29883779775e62f574d4b9c315c03642fecdd62cc5a341f9c8540.jpg)
 
 Jon chose to play first, but was beaten out of the gate by Gilmore’s turn two [Shepherd of Rot](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot). Both players played turn three morphs. Gilmore decided to try to end the game quicker by activating his Shepherd at Jon’s end of turn, continuing to do so throughout the entire game. 
 

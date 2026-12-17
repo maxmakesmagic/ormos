@@ -53,7 +53,7 @@ archive_source:
   sha256: ccac5396c0aabbb0cc622fecf15032e427aa80ccb74d4f3c438b6fc30392c260
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/frnat04/dr2_1.jpg)
+![](https://i.ormos.uk/0f/b7/0fb74fcbfd6f743e9c0407db7ecc0ca1657c2f8d9725dc902187647abc69dcf9.jpg)
 
 Je décide de suivre Gabriel Nassif, ça me paraît être une valeur sûre. 
 

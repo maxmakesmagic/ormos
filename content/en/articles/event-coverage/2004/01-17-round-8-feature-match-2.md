@@ -44,7 +44,7 @@ archive_source:
   sha256: b59b66e6738a387f74d953939fa393102f7d4b4a70c369665618325eefd697ec
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm15_1.jpg)
+![](https://i.ormos.uk/92/89/92897034d288fe648992026c5989b959fe4e119b485abc38019a7111439327b9.jpg)
 
 It was a classic matchup. One half of the Fabulous Ruel Brothers, versus gangster extraordinaire Tomi Walamies. Or at least, it would have been, with maximum witty banter, were it not for the early hour. When asked for their record, they had the following to say.
 
@@ -74,7 +74,7 @@ Walamies 1 - Ruel 0
 
 "I think we're supposed to shuffle each other's decks." - Tomi Walamies
 
-![Troll Ascetic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Troll+Ascetic)
+![Troll Ascetic](https://i.ormos.uk/13/dd/13dd451afa5921347af2d3461a243b5c6ab3287bf7335db36348b7b0155eda58.jpg)
 
 "That's the problem", said Ruel, pointing at his nameplate, "Nobody trusts the French, I don't know why."
 
@@ -98,7 +98,7 @@ Walamies 1 - Ruel 1
 
 Walamies mulliganed a hand he called "a really tough decision". Though he managed a turn-three [Krark-Clan Grunt](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Grunt), Ruel had already busted out with [Steel Wall](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall), [Silver Myr](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr) and then [Troll Ascetic](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic). Walamies put down the big hammer and passed it back. Ruel's [Thirst for Knowledge](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) ditched a [Clockwork Condor](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Condor) and got him the lands he needed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm15_2.jpg)
+![](https://i.ormos.uk/68/89/688994efd0fe8cf6c1d5c2ac3d8fc52ed090f4ef995aa754c3846b65652e53a5.jpg)
 
 Walamies made an [Iron Myr](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr) and passed it back. Ruel settled in for the long game with [Serum Tank](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Tank). Walamies decided to press, equipping his Grunt and making a sacrificial Myr. He swung in. As expected, Ruel blocked with his Ascetic. However, when Walamies sacrificed his Myr, Ruel gave him a lesson in tempo with [Regress](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regress) on the Grunt.
 

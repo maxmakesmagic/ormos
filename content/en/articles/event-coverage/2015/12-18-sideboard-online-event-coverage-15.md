@@ -52,7 +52,7 @@ render_recovery: []
 
 **Brian Hacker vs John Yoo** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/USNAT99/images/R10Hacker.JPG)
+![](https://i.ormos.uk/ac/7c/ac7c8f17330541ffddee0436bc5146f593a6b024710c064b04b58dc191d98924.jpg)
 
 Now here's a feature match worth watching. Long time members of DKLA/Hitmen Yoo and Hacker go back a long ways, but this is only the second time they've played one another in a major event, and the first time they've played in constructed. As the two friends sat down for their match, it was apparent that this wouldn't be your usual set of duels, as trash talk and laughter came in abundance. 
 

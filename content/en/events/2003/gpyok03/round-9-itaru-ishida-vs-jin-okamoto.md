@@ -81,7 +81,7 @@ For examples of Magic greatness in Japan, look no further than these two competi
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a953.jpg)
+![](https://i.ormos.uk/4d/53/4d534199d6917854a1e91c77291bd09a1f23df4055465ba2f81e6ec45031f73b.jpg)
 
 Ishida was first on the board with a Silver Knight, and then added a Lightning Rift. Okamoto swampcycled a Twisted Abomination in response. Ishida spent his third turn cycling an Eternal Dragon and shooting Okamoto with the Rift, prompting him to spend another Abomination while he was tapped out. He passed his fourth turn without committing anything to the table. Ishida hit him to eleven, played a Temple of the False God, and gave it back to him.
 
@@ -91,7 +91,7 @@ Ishida 1 – Okamoto 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a952.jpg)
+![](https://i.ormos.uk/aa/a9/aaa94f3d6a4c6a6e42a4ced9faefee58f5a51590d74da55865a1488f7c9b5b5c.jpg)
 
 For the second game, Ishida pulled some Rifts, Decrees and Wing Shards to make room for Shocks, Kilnmouth Dragons, and multiple copies of Rorix Bladewing. He thought better of it after shuffling, and swapped Silver Knights for Rifts, and put back some Decrees for a couple Vengeances. Finally, he was ready to play. His first hand was three white lands and expensive spells, so he sent it back. He stayed on six.
 

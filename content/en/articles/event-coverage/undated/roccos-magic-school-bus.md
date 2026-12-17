@@ -37,7 +37,7 @@ archive_source:
   sha256: 215660d28eb3e98f549b03d6c675880df4112330833a02689649cd63cd307287
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpmil02/890.jpg)
+![](https://i.ormos.uk/90/49/904955ee6d4867c981fdca685dff179eb540c1348f33501822d2cc193a0b8afd.jpg)
 
 When the players at Dreamers card shop in Minneapolis all decided they wanted to attend Grand Prix - Milwaukee, they just needed to decide the best way to get there. One of them suggested a charter coach bus, but that looked to be too expensive. Eventually, Christopher Rocco, one of the store's regulars, came to the rescue.
 

@@ -71,7 +71,7 @@ Bram's first four picks of the Planeshift booster where terribly consistent: Hoo
 
 This table was a lot more flexible than the table one of the first draft. Apart from a few shared colors by adjacent players the whole draft went smoothly and no one was forced to fight any fierce battle with his neighbor for a specific color.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/draft2.jpg)
+![](https://i.ormos.uk/96/da/96dadfe217a21994ac0527d4f5afd84c1fcf63aac4110e68f2fe2a261e1af00b.jpg)
 
 <section class="archive-deck" data-deck id="olivier_ruel__second_draft__grand_prix_valencia">
 <h2>Olivier Ruel — Second Draft, 2001 Grand Prix Valencia</h2>

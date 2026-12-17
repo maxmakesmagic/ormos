@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/913.jpg)
+![](https://i.ormos.uk/44/77/447733043b5863c3ebcb5f468d0c03ebd58262c890f43f93a6869c437dd310e2.jpg)
 
 The round actually started with Tom Guevin playing Sigurd Eskeland. However, after a mix-up with the pairings, Frayman subbed in for a very frustrated Eskeland. Frayman brought along his Green/White deck with Blastoderm, Armageddon and Parallax Wave. Frayman is a Pro Tour regular and has a number of Top 16s under his belt. He wasn't too happy with his deck to start with and Guevin didn't help his confidence when he said, "I hope you're playing green because I eat Forests for lunch." 
 
@@ -62,7 +62,7 @@ The next play found all creatures, including the newly cast Jade Leech, faded ou
 
 The last attempt to stay in the game was made when Frayman Wax/Waned his Birds of Paradise and blocked one of the Angels, he then attempted to Wax/Waned it a second time. The second Wax/Wane was Absorbed by Guevin and that was game. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/916.jpg)**Game 2** 
+![](https://i.ormos.uk/78/c2/78c2224f9c6e7151a745e888421ecc567de4a365597081730ab988b9df5de255.jpg)**Game 2** 
 
 Birds of Paradise, Blastoderm, Llanowar Elves, and Sterling Grove were all in play when Guevin was knocked down to 14. The next turn Guevin Counterspelled Frayman's attempt to cast a Noble Panther. Frayman then attacked and Guevin let him know, "a touch down and a two pointer and you got this one." 
 

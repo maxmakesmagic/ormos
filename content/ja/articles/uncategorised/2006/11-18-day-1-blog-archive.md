@@ -115,7 +115,7 @@ render_recovery:
 
 ### 時のらせんのシールドデッキを組むとき、あなたがもっとも嫌いな色は？
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Hoaen.jpg) *Richard Hoaen: もちろん緑。* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Levy.jpg) *Raphael Levy: 赤。せっかく2枚《硫黄破/[Sulfurous Blast](https://web.archive.org/web/20061118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfurous+Blast)》でたけど、これってタッチできないじゃん！* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Maki.jpg) *真木 孝一郎: 緑。（理由を聞いてみたところ、筆者を無言で睨みつける真木）* ![](https://i.ormos.uk/1d/e4/1de4ae57c2f97e4150ee14796944ad9a71636545ffb899a5e3b214a65634fc3b.jpg) *Antoine Ruel: （即答で）白。* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Kenji.jpg) *津村 健志: 白。<* ![](https://i.ormos.uk/7c/c0/7cc0b303e4dfdcf44de4cc2e8ae45e4d9fe82fbaee9570a398b37a2aeacae2c1.jpg) 中村 修平:（しばらく考え込んでから）色に関してはないですね。ただ、スリヴァーはやりたくないです。
+![](https://i.ormos.uk/7d/c1/7dc1468e8a0bb61fdedbd0b1e2c6648272ce8397f0f9730d9197874df12c01fa.jpg) *Richard Hoaen: もちろん緑。* ![](https://i.ormos.uk/3d/87/3d8767e0b0a389eabed77ea9e719af6b696d2d9a1663df0f3d2ab1ca88d15366.jpg) *Raphael Levy: 赤。せっかく2枚《硫黄破/[Sulfurous Blast](https://web.archive.org/web/20061118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfurous+Blast)》でたけど、これってタッチできないじゃん！* ![](https://i.ormos.uk/d4/ec/d4ec00aad9ab47f6e3aa92c8d8065e082c50a87937b0d7425e457ca4c8a9ec9e.jpg) *真木 孝一郎: 緑。（理由を聞いてみたところ、筆者を無言で睨みつける真木）* ![](https://i.ormos.uk/1d/e4/1de4ae57c2f97e4150ee14796944ad9a71636545ffb899a5e3b214a65634fc3b.jpg) *Antoine Ruel: （即答で）白。* ![](https://i.ormos.uk/e7/da/e7daa61ae7da766b4b92a1d43be15a960db198b4e37fc2801b4b108db25ad966.jpg) *津村 健志: 白。<* ![](https://i.ormos.uk/7c/c0/7cc0b303e4dfdcf44de4cc2e8ae45e4d9fe82fbaee9570a398b37a2aeacae2c1.jpg) 中村 修平:（しばらく考え込んでから）色に関してはないですね。ただ、スリヴァーはやりたくないです。
 
 ## Saturday, Nov 18: 1:00 p.m. - シールドデッキ構築――八十岡 翔太
 
@@ -183,7 +183,7 @@ render_recovery:
 
 2マナのスロットに並べられたのは《モグの戦争司令官／[Mogg War Marshal](https://web.archive.org/web/20061118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal)》と《遍歴のカゲロウ獣》の2枚のみ。「この環境は2マナ域が重要ですから」と語る八十岡にとってこれは重要な問題らしい。重要な問題らしいがとりあえずは「《虹色のレンズ／[Prismatic Lens](https://web.archive.org/web/20061118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Lens)》が2枚あるからいいか」と自己暗示で解決する。
 
-![Prismatic Lens](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prismatic+Lens)
+![Prismatic Lens](https://i.ormos.uk/55/83/55835698d9bb54989cc05bffde3d288fbc258f0a7f969ee604d166b9dc56ff06.jpg)
 
 ちなみに、この《虹色のレンズ》。特に色をタッチするのに重要と、最近シールドでの評価が急上昇中だが、例に漏れず八十岡も高い評価を与えているとのこと。
 
@@ -239,7 +239,7 @@ render_recovery:
 
 *by Daisuke Kawasak*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R3%20Maki.jpg)*真木 孝一郎*
+![](https://i.ormos.uk/21/9b/219bc6d560e558985cb5aad521b48fabbba1a376cce466a96d389baae30accad.jpg)*真木 孝一郎*
 
 最近のプレミアイベントで、「時のらせん」の魅力に引き寄せられて久々に復帰したプレイヤーたちを「タイムシフト」と称して紹介するのも、もう定番になってきた感もある。
 
@@ -275,13 +275,13 @@ Game 1を、対戦相手が3体しか引かなかったクリーチャーを2枚
 
 ### 今年のPlayer of the Year Raceを制するのは誰でしょう？
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Hoaen.jpg) *Richard Hoaen: ケンジ。つまり、ケンジ・ツムラ。* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Levy.jpg) *Raphael Levy: "Quentin Martin !"　と言いたいけれど、Jelger Wiegersmaってことで。* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Maki.jpg) *真木 孝一郎: 金をかけるならヤソ（八十岡 翔太）。…かけないなら？　誰でも良いです（笑）* ![](https://i.ormos.uk/1d/e4/1de4ae57c2f97e4150ee14796944ad9a71636545ffb899a5e3b214a65634fc3b.jpg) *Antoine Ruel: "Quentin Martin !"* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Kenji.jpg) *津村 健志: …オリ（Olivier Ruel）のためにも自分が勝ちたいところですが、現実的には14点差はなぁ。* ![](https://i.ormos.uk/7c/c0/7cc0b303e4dfdcf44de4cc2e8ae45e4d9fe82fbaee9570a398b37a2aeacae2c1.jpg) *中村 修平: 自分も狙いたいところですが、八十岡さんがこのグランプリで初日を突破してるようだとキツイでしょうね。*
+![](https://i.ormos.uk/7d/c1/7dc1468e8a0bb61fdedbd0b1e2c6648272ce8397f0f9730d9197874df12c01fa.jpg) *Richard Hoaen: ケンジ。つまり、ケンジ・ツムラ。* ![](https://i.ormos.uk/3d/87/3d8767e0b0a389eabed77ea9e719af6b696d2d9a1663df0f3d2ab1ca88d15366.jpg) *Raphael Levy: "Quentin Martin !"　と言いたいけれど、Jelger Wiegersmaってことで。* ![](https://i.ormos.uk/d4/ec/d4ec00aad9ab47f6e3aa92c8d8065e082c50a87937b0d7425e457ca4c8a9ec9e.jpg) *真木 孝一郎: 金をかけるならヤソ（八十岡 翔太）。…かけないなら？　誰でも良いです（笑）* ![](https://i.ormos.uk/1d/e4/1de4ae57c2f97e4150ee14796944ad9a71636545ffb899a5e3b214a65634fc3b.jpg) *Antoine Ruel: "Quentin Martin !"* ![](https://i.ormos.uk/e7/da/e7daa61ae7da766b4b92a1d43be15a960db198b4e37fc2801b4b108db25ad966.jpg) *津村 健志: …オリ（Olivier Ruel）のためにも自分が勝ちたいところですが、現実的には14点差はなぁ。* ![](https://i.ormos.uk/7c/c0/7cc0b303e4dfdcf44de4cc2e8ae45e4d9fe82fbaee9570a398b37a2aeacae2c1.jpg) *中村 修平: 自分も狙いたいところですが、八十岡さんがこのグランプリで初日を突破してるようだとキツイでしょうね。*
 
 ## Saturday, Nov 18: 3:07 p.m. - Round 4 : オランダ vs. 広島
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Round%204%20Oiso.jpg)*大礒 正嗣 vs. イエルガー・ウィーガーズマ*
+![](https://i.ormos.uk/95/1e/951e490dc81de95d84610cdd64aa773552fc5f9b8010be490bee9d5c9bfaaa45.jpg)*大礒 正嗣 vs. イエルガー・ウィーガーズマ*
 
 不戦勝（Awarded Bye）の恩恵に浴していたプレイヤーたちも戦線にたつことになる第四回戦。すべての競技者たちが出揃い、いよいよ本格的にグランプリ山形の幕が切って落とされることになる。
 
@@ -323,7 +323,7 @@ Game 1を、対戦相手が3体しか引かなかったクリーチャーを2枚
 
 **津村 健志 1-0 Bram Snepvangers**
 
-![Call of the Herd](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+of+the+Herd)
+![Call of the Herd](https://i.ormos.uk/e5/7a/e57afb2e089a41e99b656eb1f17cea8ce6ad66831d626e53aea2f6fc0d42eb09.jpg)
 
 オランダが誇る古豪、「ブッディ・スレイヤー」は気を取り直して2/2《紡績スリヴァー/[Spinneret Sliver](https://web.archive.org/web/20061118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spinneret+Sliver)》と3/1《ワームウッドのドライアド/[Wormwood Dryad](https://web.archive.org/web/20061118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormwood+Dryad)》をテンポよく召喚。今度は悪くない展開でゲームをスタートしたBram Snepvangersだったが、すぐさま津村 健志が《獣群の呼び声/[Call of the Herd](https://web.archive.org/web/20061118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd)》で応じてきたため、渋い表情を作った。なんせ、ビートダウンとカードアドバンテージを両立してしまうという脅威のタイムシフトカードなのである。
 
@@ -343,7 +343,7 @@ Game 1を、対戦相手が3体しか引かなかったクリーチャーを2枚
 
 *by Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R5%20Kitayama.jpg)*北山 雅也*
+![](https://i.ormos.uk/ae/57/ae575d54bd002ee9afce11705ebe3704a7882a9cdc3cb0379bba2c6eff86bc13.jpg)*北山 雅也*
 
 昨年12月に横浜で行われた世界選手権のオープニングセレモニーを覚えているだろうか。
 
@@ -370,7 +370,7 @@ Raphael Levyはフランスの伝説的なプレイヤーであり、「プロ�
 
 あらたな歴史への第一歩を踏み出し始めた北山の前に「歴史と伝統」の厚い壁が立ちはだかる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R5%20Levy.jpg)*Raphael Levy*
+![](https://i.ormos.uk/ba/b2/bab236c9fedd7dfddd1f051bc8f0a93d85d6d667ca331d6c0d9ea3f49eae5334.jpg)*Raphael Levy*
 
 ### **Game 1**
 
@@ -406,7 +406,7 @@ Raphael Levyはフランスの伝説的なプレイヤーであり、「プロ�
 
 *by Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Round%206%20Ruel.jpg)*クエンティン・マーティン(左) vs. アントワン・ルーエル*
+![](https://i.ormos.uk/d5/a3/d5a3a101e62e906a53e19a22d09609ff69af169022e6ed638653fa2c96ac7a65.jpg)*クエンティン・マーティン(左) vs. アントワン・ルーエル*
 
 さて、この山形の地に多くの海外の強豪が遠征してきているというのは、すでにお伝えしたトピックではあるが、やはりというかなんというか彼らの多くがこのRound 5終了後に好位置につけている。
 
@@ -447,7 +447,7 @@ Antoineの鮮やかな逆転劇。
 
 Pierre Canali(フランス) vs 鈴木 貴大(東京)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Round%206%20Suzuki.jpg)*鈴木 貴大(左) vs. ピエール・カナリ*
+![](https://i.ormos.uk/fe/7a/fe7a69835ed9ba2e3467abf3eed75ae8fd43681e0313d4298c688aed42f5205a.jpg)*鈴木 貴大(左) vs. ピエール・カナリ*
 
 一方のテーブルで対戦するのは、PTコロンバスで優勝し、そのままの勢いで昨年度のRookie of the Yearを獲得した**Pierre Canali**（フランス）。
 
@@ -526,7 +526,7 @@ Game 1
 
 *by Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R8%20Ogura.jpg)*小倉 陵*
+![](https://i.ormos.uk/b8/b9/b8b9dac4fa71d46dd6bd61f79d953a95a0ae3b783fe03dcff10bc8e3dabf8a96.jpg)*小倉 陵*
 
 激戦繰り広げられたGP山形もこれが最終戦。最終戦では、3卓ある全勝対決の中から2卓をダイジェストでお送りしよう。
 
@@ -563,7 +563,7 @@ Game 1
 
 **高橋　1-1　小倉**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R8%20takahashi.jpg)*高橋 純也*
+![](https://i.ormos.uk/19/9a/199af93103c6da172f50f7cb1fbadf27d9f3f82c19d564b4d3aeb69b5d4081df.jpg)*高橋 純也*
 
 ### Game 3
 
@@ -587,7 +587,7 @@ Game 1
 
 **高橋　1-2　小倉**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R8%20Aoki.jpg)*青木 良輔*
+![](https://i.ormos.uk/cd/7e/cd7e511f0ea2ed6304eb766855ddb53a1511a46199c160213e87dba1a3f80e43.jpg)*青木 良輔*
 
 青木 良輔(東京) vs. 齋藤 友晴(東京) 
 
@@ -637,7 +637,7 @@ Game 1
 
 **齋藤　2-0　青木**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/R8%20Saito.jpg)*齋藤 友晴*  
+![](https://i.ormos.uk/8b/05/8b057ea60754e33fad4e104eb0286c45454be92178fb7099099c1cadacbd9093.jpg)*齋藤 友晴*  
 
 ## Saturday, Nov 18: 9:31 p.m. - Day 1 Undefeated Decklists
 

@@ -63,12 +63,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Dan Scott's **[Nova Chaser](https://web.archive.org/web/20071214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nova+Chaser)** from the *Lorwyn* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1482_pic1_en.jpg)
+![](https://i.ormos.uk/b2/eb/b2ebaa5a0528a6c91b6f26991f383130a23c511fc7fcc83b4fa43eb716ea7ddb.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_NovaChaser_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_NovaChaser_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_NovaChaser_800x600.jpg)
 
-![Nova Chaser](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nova+Chaser)
+![Nova Chaser](https://i.ormos.uk/31/8d/318d3d0f75dd207e4ca153cb039e4f07d9e215dc9f27eab9f9d9f3b9440fe4cc.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20071214000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

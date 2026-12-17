@@ -60,12 +60,12 @@ archive_source:
   sha256: 2f32b828a6e299fa825dc150b77cafadd7e6490255beebc229836e8449886155
 render_recovery: []
 ---
-![](http://wizards.com//mtg/images/daily/stf/stf137_NPHpwGuideHeaderNEW.jpg)
+![](https://i.ormos.uk/6e/66/6e66210675e72bf8544625072b7104378a5952bba63ddcf826b4e22a0013de44.jpg)
 
   
   
 
-![](http://wizards.com//mtg/images/daily/stf/stf137_A.jpg)
+![](https://i.ormos.uk/80/4a/804ad2f46f5ab0742fbb6628c660f1376310fcb297b0f3ad8e088391c4fe9620.jpg)
 
 ll worlds change; this is a truism for those of us who travel. No plane has been found frozen in a single state, immune to time. But rare is the world that undergoes such a transformation that its very name falls away. Rare is the world that enters an era of strife and emerges unrecognizable even to those born within its bounds.
 
@@ -87,7 +87,7 @@ The remainder of this guide describes the five Phyrexian factions and the Mirran
 
 ![](https://i.ormos.uk/d5/b7/d5b76db093900245a3ce33c5eb03de314c9690067b795438c762471d608e6525.jpg)[![](https://i.ormos.uk/29/1b/291be8ca125d2b41a56ff4191019d00cb621f4f1e730df674be2fbf910b8bbb6.jpg)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/137a)[![](https://i.ormos.uk/d0/63/d0633b18ea4382c7479ffc9cacefec84e6917ddb3c57f853bcc696975e2ca6de.jpg)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/137)[![](https://i.ormos.uk/26/94/26942a03c51895b12a53b0d401d334e8b4eb9c2cd7e3aae92ff0102b6a0a40aa.jpg)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/139)[![](https://i.ormos.uk/73/4e/734eb6e01357ddbd6851235612db17c3e93275b944c1bde6bb62ddeeb079ba92.jpg)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/138)[![](https://i.ormos.uk/b0/4c/b04c63cb9578843785eb9c06bea1812e394525276915bdbea5d805e838ad091f.jpg)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/141)[![](https://i.ormos.uk/44/58/445811fb42a94576c913ffbba7e471650a83a29a873f88523dbf6efb932c3635.jpg)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/140)![](https://i.ormos.uk/68/8c/688c9f7cd04775319ef9f378af1406daa0ec35a8a2c4f3141a5f7ce356fe1844.jpg)
 
-![](http://wizards.com//mtg/images/daily/stf/NPH_PWGuide_Nav_Mirran_LeftofButton.png)[![](https://i.ormos.uk/62/22/6222c81407742890798bb7214a5803ef53dcd2659fbb8bdf77749dc8a6cbc779.png)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/137#white)[![](https://i.ormos.uk/15/0d/150d14c5ae98220ad4464569fd6412d19d75a5081f5a0d75bd5faba1b6b1c41e.png)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/139#blue)[![](https://i.ormos.uk/55/85/5585f48289e394d00e4f026333984c02d41b00adf09b37925d88950885efb738.png)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/141#red)[![](https://i.ormos.uk/2d/35/2d356c924b3ac4acb79aa57dcc1a74558580f771ab47ca1fc7630c438db5f7ce.png)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/140#green)![](https://i.ormos.uk/ce/11/ce11595349189af8099f72a144b1d5df3e78af1ede7b39e010fdec78b93d6e98.png)  
+![](https://i.ormos.uk/39/5b/395b7e0a25ea7de5acf0b0240a9992dd6948f3af2b0db947977e1fad48247191.png)[![](https://i.ormos.uk/62/22/6222c81407742890798bb7214a5803ef53dcd2659fbb8bdf77749dc8a6cbc779.png)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/137#white)[![](https://i.ormos.uk/15/0d/150d14c5ae98220ad4464569fd6412d19d75a5081f5a0d75bd5faba1b6b1c41e.png)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/139#blue)[![](https://i.ormos.uk/55/85/5585f48289e394d00e4f026333984c02d41b00adf09b37925d88950885efb738.png)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/141#red)[![](https://i.ormos.uk/2d/35/2d356c924b3ac4acb79aa57dcc1a74558580f771ab47ca1fc7630c438db5f7ce.png)](https://web.archive.org/web/20110504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/140#green)![](https://i.ormos.uk/ce/11/ce11595349189af8099f72a144b1d5df3e78af1ede7b39e010fdec78b93d6e98.png)  
 
 ![](https://i.ormos.uk/9c/0a/9c0a1562689ed70c1103eca500b694ddc487fdcee90b6ab94924be2d363dd7a1.jpg)
 

@@ -181,7 +181,7 @@ The answer is a little more obvious if we adapt the Horde to make it work! If we
 
 And if you're able to reload the Horde *and* have it cast multiple spells, something like [Graveborn Muse](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse) can become a very devious and powerful addition. After all, the Horde doesn't lose if it can't draw a card!
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graveborn+Muse)](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse)
+[![](https://i.ormos.uk/95/9a/959aa4c574f9d1a08cfc06e029e2c68a2243744986e74d625972803faba0f9fe.jpg)](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse)
 
   
 
@@ -189,7 +189,7 @@ Josh W. emailed to note that [Archdemon of Unx](https://web.archive.org/web/2012
 
 > A good replacement for the Archdemon is [Vulturous Zombie](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie). It might not have the initial sting that the Archdemon has, but it can get big over time (and it flies).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vulturous+Zombie)](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie)
+[![](https://i.ormos.uk/a0/f2/a0f2de8f1fe9eddcfd124a5d532f48eb0249fafe1f6a130bdc1e97f9110b6ad2.jpg)](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie)
 
   
 
@@ -229,7 +229,7 @@ If you're a fan of the [Footbottom Feast](https://web.archive.org/web/2012022800
 
 In a similar vein, John S. emailed an idea for helping the Horde break through entrenchment without necessarily clearing the battlefield every turn.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Footbottom+Feast)](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Footbottom+Feast)
+[![](https://i.ormos.uk/5c/be/5cbeb56b311010244962fabf83e247ee3e28106714daa2f7b0148b2abbec615f.jpg)](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Footbottom+Feast)
 
 > The problem I had come to identify with Horde decks was that it was unable to make a "comeback" once you stabilized the board. So I devised something I call "waves."
 > 

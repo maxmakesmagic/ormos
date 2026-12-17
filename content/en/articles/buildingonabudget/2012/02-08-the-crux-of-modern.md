@@ -103,7 +103,7 @@ Sometimes we're not going to draw [Primalcrux](https://web.archive.org/web/20120
 
 [Cloudthresher](https://web.archive.org/web/20120208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher) is a super-powerful creature from *Lorwyn*. It's a 7/7 for six mana with flash, and its come-into-play trigger is probably the best thing you could ask for in the current Modern format. [Primalcrux](https://web.archive.org/web/20120208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primalcrux) might be the most exciting card in the deck, but [Cloudthresher](https://web.archive.org/web/20120208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher) is what made me want to build a green ramp deck in the first place. Cawblade and Faeries are the two most popular decks in Modern right now, and [Cloudthresher](https://web.archive.org/web/20120208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher) is a nightmare for both of them.
 
-![Cloudthresher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudthresher)
+![Cloudthresher](https://i.ormos.uk/2b/49/2b49144edd973c72d83c1e6376a730d24f7638802b11fb4a45e625fef709817b.jpg)
 
  
 
@@ -133,7 +133,7 @@ The deck also needs mana accelerators. Cards like [Primalcrux](https://web.archi
 
 [Llanowar Elves](https://web.archive.org/web/20120208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and [Arbor Elf](https://web.archive.org/web/20120208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf) are the obvious mana accelerators. [Noble Hierarch](https://web.archive.org/web/20120208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) is better than [Arbor Elf](https://web.archive.org/web/20120208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf), but the card is difficult to acquire. If you're lucky enough to own a few, don't be afraid to make the swap.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Llanowar Elves" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Llanowar+Elves"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Noble Hierarch" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Noble+Hierarch"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Llanowar Elves" src="https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Noble Hierarch" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Noble+Hierarch"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 [Joraga Treespeaker](https://web.archive.org/web/20120208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Treespeaker) lets this deck have some really degenerate draws. Think about it: turn one Treespeaker; turn two level-up Treespeaker and tap it to cast [Strangleroot Geist](https://web.archive.org/web/20120208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist), turn three [Deus of Calamity](https://web.archive.org/web/20120208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deus+of+Calamity). It's going to be difficult for any deck to keep up with that kind of power.
 

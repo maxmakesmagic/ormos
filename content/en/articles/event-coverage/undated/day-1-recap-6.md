@@ -37,7 +37,7 @@ archive_source:
   sha256: c9ee3a8760461479f5d01d2393dc2f2dfd000575868d032b82d7d33c44eab344
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a974.jpg)
+![](https://i.ormos.uk/23/c4/23c41d850290ae12dc176e9cb6829c01773ff476765fd23f06e274c3335ad795.jpg)
 
 With 195 players it was never going to be too difficult for the players with 3 byes to make into day two. However, as Odyssey sealed deck does have a significant luck factor involved, many with the luxury of being able to sleep in on day one because of byes, won't be coming back for day two (except for great side events of course!). As Beau Weyers, a local Brisbane Magic player of more then 5 years commented - "I thought I had a great deck, lots of solid creatures. But then I come across these guys with my deck plus some fat rare creatures". The winners will be those blessed with a little luck, both in the draw and in the opening of packs.
 

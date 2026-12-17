@@ -65,7 +65,7 @@ I suppose it's only fitting that the most prestigious tournament of the year kic
 
 Here's how the pod shook out.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/draft_1_colors.jpg)
+![](https://i.ormos.uk/8d/2f/8d2f3ede2787155de507ad79fc2e1ec86d31605e3d5ce19815dc18e7b470eef6.jpg)
 
 Starting with our winner, Reid Duke, he wound up in Black-White Rebels (considered by most to be one of the format's most powerful decks) after a brief flirtation with green. He simply couldn't ignore the flow of white cards headed his way. He described his preference as being for decks centered around card advantage and removal, and boy, did he get what he wanted.
 

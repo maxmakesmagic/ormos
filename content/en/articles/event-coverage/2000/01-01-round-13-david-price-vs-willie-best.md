@@ -44,7 +44,7 @@ archive_source:
   sha256: 77f1cdf67c5444121ef241241f3f900c356984af6082701852e1f56005bcbef8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/161fm13pricebest.jpg)
+![](https://i.ormos.uk/e4/95/e495f9e6a9954dedcfc7dccfc6f70c788ead99d2639f17affa8121b2cf1010ec.jpg)
 
 This is it, the final round to determine who will move on to the top 8. After an amazingly strong start on Day One, Price has faltered a bit, but is still in contention for the top 8. Best is fighting his way up, but has had a terrific day two and is in shooting distance of his first top 8 as well. 
 
@@ -58,7 +58,7 @@ Dave Price 1-0 Willie Best
 
 As Dave prepared for the second game he showed me his sideboarding, taking out 4x [Gaea's Skyfolk](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Skyfolk), 2x [Prophetic Bolts](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolts), and an [Exclude](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude) and [Repulse](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse), bringing in "the package" of 4x [Flametongue Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) and 4x [Jungle Barrier](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Barrier)s. Both players shuffle each other up and it's time for the second game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/164fm13best.jpg)
+![](https://i.ormos.uk/f9/78/f978da32c97adc77bc2f8aec7949af56d4a12de3432f8479790c5e946a6bb85d.jpg)
 
 Best kicks off quickly again, this time with a [Blurred Mongoose](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blurred+Mongoose). Price is content to simply take a couple of hits from it and drops the bomb of [Jungle Barrier](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Barrier) on turn 4. Best does not look happy at this, and is even less so at the second that hits the table on the next turn. Best tries to muster some offense, throwing a [Ghitu Fire](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Fire) at Price's dome, but [Mystic Snake](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) even turns THAT into card advantage for him. A kicked up Titan from Best meets the same fate on the next turn and Best is clearly frustrated. Price is still sitting on 7 card, has played a land every turn, and is just smashing everything Best tries to do. Price follows this up with an end step [Prophetic Bolt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) (turning up a third jungle barrier that he passes over, choosing a [Blurred Mongoose](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blurred+Mongoose) instead) a Kicked up Titan and Goose hit the board for Price, and on the next turn Price puts the final nail in the coffin of Best. 
 

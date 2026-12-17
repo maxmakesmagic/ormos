@@ -81,7 +81,7 @@ Shvartsman's start of Rootwalla, Wild Mongrel was stunted by Smother, delaying h
 
 Shvartsman 1 - Walamies 0
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/943.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/a943.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/943.jpg">&#10;            <img src="https://i.ormos.uk/67/6b/676b556d63f1fda5e2ace6c936953e44e4edf310b11c8a8d47f500eca28c56e8.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Walamies was all over Shvarstman in the second game. Mesmeric Fiend stole Counterspell while Phantom Centaur made with the clubbing. Shvartsman had a pair of Wild Mongrels, but Naturalize and a hand of land was not much good against another Fiend and a Butcher.
 
@@ -91,7 +91,7 @@ Shvartsman 1 - Walamies 1
 
 Despite a Walmies mulligan in the deciding game, he was soon in the driver's seat. Shvartsman had Careful Studied a Wonder into his yard and a Logic into his hand, but the rest of it was all land. Walamies had Mesmeric Fiend to make it downright embarassing.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/942.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/a942.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/942.jpg">&#10;            <img src="https://i.ormos.uk/7f/9e/7f9e8921b27a5e40b20e821aee53e76f3ad4ad2d456ccc46589cd84d631e7706.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 When he did draw a Basking Rootwalla to beat down, Walamies was already working his Phyrexian Arena. He made a Phantom Centaur, ready to race. Shvartsman truped with Wild Mongrel and a counter for the second Centaur. Walamies set him back with Pernicious Deed.
 

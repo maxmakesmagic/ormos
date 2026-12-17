@@ -204,7 +204,7 @@ All this mana disruption has got me thinking about [Spreading Seas](https://web.
 
 [Deprive](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deprive) is exactly what you want to be doing here. We'll obviously play four copies of [Mana Leak](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), but I also like the idea of having a few hard counters to help against Titans.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Deprive" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Deprive"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Mana Leak" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mana+Leak"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Deprive" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Deprive"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Mana Leak" src="https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 [Gitaxian Probe](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) is better here than in any other deck. The knowledge we gain combined with the ability to put counters on an Ascension with little to no work make this one of the best cards we've ever seen for the [Pyromancer Ascension](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) deck.
 

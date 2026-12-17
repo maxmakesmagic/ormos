@@ -48,7 +48,7 @@ Raphael Levy and Chih-Hsang Chang were in the same situation, the phrase "Win an
 
 Had the match been determined solely on paper, Levy would win hands down. The Frenchman has 238 lifetime Pro Points. A Top 8 here would put him tied with Bob Maher, Jr. at sixth on that list. Already this weekend he had passed Kamiel Cornelissen, Ben Rubin, Justin Gary and Gary Wise … not a list to scoff at for sure.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm16_levy.jpg)*A crowd gathered around Levy for this make-or-break match.*
+![](https://i.ormos.uk/cd/ee/cdee708f6392c8a4a48459465cd57db105f34a1259dfa06d6faed9c351eb5b48.jpg)*A crowd gathered around Levy for this make-or-break match.*
 
 Levy has nearly ten times the lifetime points of Chang, who had a mere 24. Chang had built his Red Deck Wins deck days before the tournament. If he won, he would be the first player from Taiwan to ever make a Pro Tour Top 8.
 
@@ -72,7 +72,7 @@ Levy began Game 2 with [Birds of Paradise](https://web.archive.org/web/200510290
 
 No, as Chang hit them with a [Firebolt](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt). Levy tried again on the second turn with a Llanowar Elf. The Elf got hit on the head by a [Frostling](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling). Turn three saw Levy without a land but he decided to place out a newly drawn [Chrome Mox](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), removing [Call of the Herd](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) from the game. Then he placed out a [Hypnotic Specter](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm16_chang.jpg)*Chang aimed to be the first player from Taiwan to make Top 8.*
+![](https://i.ormos.uk/c4/f4/c4f4a451aae742799321075f6075650ebba71819745166da691c216b7bee8bd0.jpg)*Chang aimed to be the first player from Taiwan to make Top 8.*
 
 Chang killed the Specter with a [Magma Jet](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) and placed one card on the bottom and the other on top. Levy played a [Call of the Herd](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd). Chang [Pillage](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillage)d Levy's Mox to keep him off flashback mana for the [Call](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call).
 

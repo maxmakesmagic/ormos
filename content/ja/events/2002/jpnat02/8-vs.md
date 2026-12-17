@@ -424,7 +424,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpnat02/948.jpg)
+![](https://i.ormos.uk/e8/0e/e80e384b582a6828f5f6bb7b91ae27bbce767f6a7a733c27f30f99e419c99669.jpg)
 
 八朔先手でゲームスタート。
 
@@ -442,7 +442,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/jpnat02/947.jpg)
+![](https://i.ormos.uk/25/e4/25e43b2d0b5f9a8520cfc98fc2f12f8b472106c9933349cbe108003d13de23f1.jpg)
 
 先手藤田マリガン。 
 

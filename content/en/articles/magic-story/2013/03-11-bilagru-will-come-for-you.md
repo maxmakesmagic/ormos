@@ -177,7 +177,7 @@ He raised his axe. "Debts must be paid."
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
 
-![Ari Levitch](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_arilevitch.jpg)**Ari Levitch**  
+![Ari Levitch](https://i.ormos.uk/b7/9f/b79fff56ad08c81d1a6692d45e69a116ea6d66bfecaf0bb407344fb88610d294.jpg)**Ari Levitch**  
   
 [Email Ari](https://web.archive.org/web/20130311000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Ari%20Levitchamp;amp;headline=%5BBilagru%20Will%20Come%20for%20You%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20130311000000/http://staging.wizards.com/Magic/Magazine/Archive.aspx?author=Ari%20Levitch)  
   

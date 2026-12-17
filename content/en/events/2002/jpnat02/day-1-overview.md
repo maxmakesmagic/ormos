@@ -86,7 +86,7 @@ In the end, it was all about one card: Psychatog. Given the strength of blue in 
 
 ### A Legend Reborn?
 
-![](http://www.wizards.com/sideboard/images/jpnat02/959.jpg)
+![](https://i.ormos.uk/03/b5/03b58e551b6f46735ca390b50de3913503e989d9faf3ad49625101abb066b696.jpg)
 
 While Psychatog was tearing up the field, most eyes were turned to the feature match table, where two legends of the Japanese Magic world were facing off in an Opposition mirror match.
 

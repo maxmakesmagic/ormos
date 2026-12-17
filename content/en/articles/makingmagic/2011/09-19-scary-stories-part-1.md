@@ -203,7 +203,7 @@ This curse was originally in green and was called Tastiness Curse. When developm
 
 This card started out with us trying to make ghost tropes. I liked the idea of an ancestor (remember, white has the nice ghosts) that inspires those it left behind. Also, I wanted to have a few cards that had an effect while in the graveyard.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm161_card10.jpg)  
+![](https://i.ormos.uk/cb/f0/cbf0950620e62abc85750f3c8ae57949ecdb4209b0ce9c90dd5c2e0dee22bdc1.jpg)  
 
 We knew we were going to have monsters in the set so we felt it was important to have monster hunters. To do this though we needed a way to reference the monsters. We toyed with the idea of a monster subtype but we felt it would be weird that vampires and zombies from this set were monsters but not from any previous set. In the end, we decided to just name the monsters. As I [explained two weeks ago](https://web.archive.org/web/20110919000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/159), ghosts (or Spirits) were added in as a tribe later so when we first made these cards, monsters were "Vampires, Werewolves, and Zombies." When ghosts were upgraded to a fourth tribe we decided to leave them out, partly because three felt like the right number and partially because half of the ghosts, the white half, were benign.
 
@@ -351,7 +351,7 @@ Another question I've gotten numerous times is why we didn't include [Headless H
 
 This card actually caused quite a bit of discussion for Ramp;D, as we've never done a black "[Grizzly Bears](https://web.archive.org/web/20110919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears)" before. After much talking, it was decided that black should be able, some of the time, to get a two-drop vanilla 2/2.
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf151_break.jpg)  
+![](https://i.ormos.uk/3a/b3/3ab33048328e87b5802160c4b1083775ec5b1c5467db45a1a1fb2cf91f9b3538.jpg)  
 
 And Scene...
 
@@ -365,4 +365,4 @@ Until then, may your job create as many interesting stories.
 
 ![](https://i.ormos.uk/8b/b1/8bb1514434d03f5c7657795e0f85266b424dfa24a81d5b70be739ff057ea3e58.png)![](https://i.ormos.uk/1c/81/1c8195ce1a8b449975fa1ac645d73f0ae8e0c2a000a3357f7170096e8a0dd9b7.png)![](https://i.ormos.uk/0f/9a/0f9a62031a3329cc4f623c962ef9df551170ecf0d634d5fa017a34f8d18d493e.png)
 
-![](http://wizards.com//mtg/images/daily/features/banners/ISD_ArticleFooterBanner_Pre_Top.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/ISD_ArticleFooterBanner_Pre_Button01_Static.jpg)](https://web.archive.org/web/20110919000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad)
+![](https://i.ormos.uk/fb/c4/fbc4ec842d117bc0e1d2beb771c8d285b99ef14fe2e300114efc6489dc3981e4.jpg)[![](https://i.ormos.uk/58/3d/583deafdbc74e69fe24a858729aece1e9a6b026ffe3c13c1c574d2de92f2e5ea.jpg)](https://web.archive.org/web/20110919000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad)

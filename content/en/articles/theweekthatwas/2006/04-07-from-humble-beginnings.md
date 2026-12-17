@@ -325,7 +325,7 @@ What do the following players have in common?
 
   
 
-*   [![](http://www.wizards.com/jss/images/JSS_logo_2001.jpg)](https://web.archive.org/web/20070104135720/http://www.wizards.com/default.asp?x=events/magic/jss)David Bachmann
+*   [![](https://i.ormos.uk/a6/ae/a6ae524a0000ba867b2e750898458bd69d5580f5a0714d2a2e1b357d78814288.jpg)](https://web.archive.org/web/20070104135720/http://www.wizards.com/default.asp?x=events/magic/jss)David Bachmann
 *   Jon Finkel
 *   Jason Gordon
 *   Brian Kibler

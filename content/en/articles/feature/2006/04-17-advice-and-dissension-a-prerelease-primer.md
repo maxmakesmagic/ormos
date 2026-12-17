@@ -85,7 +85,7 @@ archive_source:
   sha256: 9279014e64e72bcc014e29184bea7b1e79aee4942d697e3977e6d2845a38c5d2
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/327_prereproduct.jpg)
+![](https://i.ormos.uk/f9/69/f9696bc73411126ee97b5742b3ffa49b548b7cbfbec3e7154d7442877d9a45eb.jpg)
 
 It has been over twelve years since I was shaken by a frustrated and desperate man in search of *Magic* packs. That event led me down the path that eventually deposited me at your virtual doorstep selling this weekend’s Prerelease tournament. Do you know what the secret to being a successful salesperson is? You have to believe in your product.
 
@@ -103,7 +103,7 @@ That’s what you get if you don’t win a single match, which is pretty good. I
 
 If you have never signed up for a tournament before, it can be a little intimidating if you don’t know what to expect, but there is really nothing to it besides a tiny bit of paperwork. You will probably need to fill out a form for the Tournament Organizer so they can enter your name and DCI number into the computer. If you do not have a DCI number, then you are facing a little more paperwork, but the whole process should take no more than a couple of minutes. A DCI number is a PIN – or personal identification number – that is assigned to any player who wants to play in a sanctioned *Magic* tournament by the DCI, which is the governing body for organized play for Wizards of the Coast games.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/327_textlessgg.jpg)
+![](https://i.ormos.uk/62/33/6233a2c44910bce66743873bc57807b41776ddf69091aaf8cbfb48c718c51dda.jpg)
 
 I addition to letting you play in sanctioned tournaments, a DCI number will allow you to track your progress as a player and see your worldwide rating. It also makes you eligible for DCI Rewards. Players with a DCI number get online newsletters with info about upcoming tournaments, insights into new formats, and a general heads up to the goings ons in *Magic*. If you play in a certain amount of events each month, you also get cool free stuff in the mail. In the last month, I have been mailed a much of tokens, a foil Hypnotic Specter, two textless Giant Growths, and a textless Putrefy – and I have not played in that many sanctioned events. They definitely make having the DCI number and playing in sanctioned tournaments worthwhile.
 
@@ -111,7 +111,7 @@ Once you have your paperwork filled out, you might find yourself faced with the 
 
 Based on past emails, there are plenty of you out there who have only played *Magic* in the digital form but may choose to venture into the sunlight for a crack at the new product months before it hits the virtual shelves. You may be looking for a shot at greater glory and bigger payouts from your tournament. Check with your local organizer, because many of them offer a big tournament at the start of each day. These tournaments will not have a fixed attendance and will offer greater prizes to the top finishers after enough rounds to grind the field down to a clear winner – a winner who will walk away with a full box of *Dissension* and some pretty nice bragging rights.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/327_rakdosland.jpg)
+![](https://i.ormos.uk/41/d1/41d14a4ca3c0a2f85681c34a2d4b1653449e0e3632a2f2e33fd45255b4c2d3fa.jpg)
 
 One of the dynamics I have seen at many Prerelease tournaments is the experienced friend dragging the reluctant protégé into the fray. Might I recommend Two-Headed Giant for this sub-section? Two-Headed Giant is actually the perfect event for the new player with an experienced friend because of the way the format is set up. At the beginning of the tournament, each two-player team elects a dominant head who has the final say-so on every play. It is a great learning experience where you get to discuss *Magic* strategy as it is happening. In my opinion, there is not actually a better way to learn about how to play the game.
 
@@ -123,7 +123,7 @@ Keep an eye on your Selesnya cards out of the *Ravnica* portion as that will giv
 
 Here is an example of one Rakdos removal card you may see a lot this weekend. This is for those of you have stuck all the way through and you nosy parkers who could not slog through the thousand or so words to get here in due course. Now if want to be surprised, you could always not click here:
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/327_wb_3199211.jpg)
+![](https://i.ormos.uk/57/62/5762da2a73d249bdb78d3516418dfe9fca4fe2702490a26ced20cde8bb8d6e71.jpg)
 
 This is a pretty exciting card. While I don’t get too excited about land destruction in general, I do stand up and take notice when it can happen at instant speed – and has an even better primary function. Imagine coming out of the gates fast with some janky Red guys like Sell-Sword Brute and a random three-drop and having this ready on turn 4. If your opponent plays a creature – any creature... none of the normal Black removal restrictions apply here – you can kill it. If they miss a creature drop or – even better – a land drop, you can send ‘em back to the stone-age with your new-fangled Stone Rain. I don’t even want to discuss what happens if you hit a freshly played karoo there.
 

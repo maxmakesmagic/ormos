@@ -54,7 +54,7 @@ Steven OMS vs. Jeff Rabovsky
 
 Both players mulliganed, and Jeff then went down to five. He took two to play a second-turn [Selesnya Guildmage](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage) only to have it breathe its [Last Gasp](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp). Steve had no other action until a [Blind Hunter](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Hunter) and Ghost Council arrived on their appropriate turns (if you think that Ghost Council only costs four mana to play, you may also be wondering why your Ghost Council dies so often!)
 
-![Ghost Council of Orzhova](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghost+Council+of+Orzhova)
+![Ghost Council of Orzhova](https://i.ormos.uk/36/f0/36f05680c46723095e5d18038e1dcdecd730723164bbabf534d408e403745b19.jpg)
 
 Rabovsky's first play to stick around was [Patagia Viper](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patagia+Viper). Steve played Teysa before attacking. Rabovsky blocked the [Blind Hunter](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Hunter) with the Viper and chumped the Ghost Council with a token. Steve put damage on the stack and sacrificed his [Blind Hunter](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Hunter) to 'untap' his Ghost Council. He also haunted the token that was due to die. Rabovsky fell to four.
 

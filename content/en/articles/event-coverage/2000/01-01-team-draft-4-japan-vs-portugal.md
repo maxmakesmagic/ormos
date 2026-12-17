@@ -44,7 +44,7 @@ archive_source:
   sha256: 21edc281e656cb194ee0ac2d62590626d977b611dbbe1d2c6a77009c4790937d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/566.jpg)*Japan vs. Portugal*
+![](https://i.ormos.uk/c8/36/c83649416460a7adcc44898a08c804ff0b03da2f99d285200ab7a09534e59ea1.jpg)*Japan vs. Portugal*
 
 Going into the last round, both of these teams are within range to strike their way into the finals, if either of them are able to muster a 3-0 win for their team. Japan is up on points, and so it is far more likely that they would achieve the final playoffs if they pulled off the perfect match, but so far to this point not a single match had been decided 3-0, and it would take nothing less than the maximum points to keep these teams in the race. Japan won the roll and chose to draft first, and when they opened a Crypt Angel and Faerie Squadron as the first two cards drafted for their team, they appeared to be off to a good start, if not exactly the one that is being touted as the most powerful draft strategy as far as forcing colors goes. Portugal likewise did not seem in following the herd of players following the 'pro' draft strategy, as they put green-white in the A seat with the first card for their team, Thornscape Apprentice, with the 'accepted' blue-white pick, Tower Drake, but put the Smoldering Tar in the C-seat, which is a bit of a reversal of what everyone else thinks should be forced from the start.
 

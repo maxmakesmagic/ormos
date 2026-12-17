@@ -53,7 +53,7 @@ archive_source:
   sha256: e264fbe9c11a68ca6d6ef5dbf6585f82a2f867dadfb65195cbee9684d8fa1483
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a923.jpg)
+![](https://i.ormos.uk/c3/d2/c3d25e324c47450cc8a81e3eecff196932d2ecfc3f7dbbf3f2ece93eb3bfe705.jpg)
 
 In the sixth round of the 2002 European Championship, Jeroen Remie from the Netherlands faced Ben Ronaldson from England. Both players had 4-1 records, looking for yet another victory to get an even better position before the second day of play.
 
@@ -79,7 +79,7 @@ Remie 1 – 0 Ronaldson
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/euro02/a924.jpg)
+![](https://i.ormos.uk/1b/85/1b8566141c8025c9d8397ddf59d482af7a8f77d73c73f6fec940c77480cc60b7.jpg)
 
 Ronaldson chose to play first in the second game as well. He kept his hand, and started out freshly by playing a turn one Obsessive Search and then a turn three Hydromorph Giant. Remie, on the other hand, played a turn two Rotting Giant. While the Giant couldn't stop Ronaldson's first attack, Remie then Syncopated a Phantom Tiger, and from then on, the Giant just stood there, effectively preventing Ronaldson from attacking.
 

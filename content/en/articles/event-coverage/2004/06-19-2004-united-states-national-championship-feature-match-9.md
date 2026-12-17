@@ -44,7 +44,7 @@ archive_source:
   sha256: 7b4d8b6ed79d1ba2dbc1146be799b497fb6db87e3107d604b71847b04e3e3f4c
 render_recovery: []
 ---
-![Phimus Pan](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm14b_1.jpg)
+![Phimus Pan](https://i.ormos.uk/54/15/5415c0106d531907a7c8f54ab0922b1bdf827f53e47b74f7e32e5e249fa1a8ef.jpg)
 
 Phimus qualified for Nationals from the Southwest Regionals in New Mexico. He came into the match with four losses, and would need some crazy things to happen in order to actually make the top 8. Tony Goodson was only planning being in a single grinder on Thursday and then going home to St. Louis, since he was scheduled to work Friday, Saturday, and Sunday. However, since he currently had two losses and two draws in the main event, he was guaranteed to make the top 8 with a win.
 
@@ -65,7 +65,7 @@ Phimus: "So (Adam) Prosak told me to put Sulfuric Vortex in my Affinity sideboar
 Tony: In - 3 [Naturalize](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize), 2 [Viridian Shaman](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman), 4 [Detonate](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detonate) Out: Weenies  
  Phimus: In - 4 [Pyroclasm](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), [Glimmervoid](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmervoid). Out - 4 [Disciple of the Vault](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault), 1 [Vault of Whispers](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+of+Whispers)
 
-![Tony Goodson](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm14b_2.jpg)
+![Tony Goodson](https://i.ormos.uk/90/e2/90e2ea8ee9e0240e8948b8eb205f91e5af2e6183c17399d847ca6fc84980ebc0.jpg)
 
 Phimus started by tossing back his seven cards for a better six, and then casting an [Arcbound Worker](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker). Goodson [Detonate](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detonate)d a [Great Furnace](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace), and then cast Goblin Warchief, but it didn't stop Phimus from playing two more Seats of the Synod, [Frogmite](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite), and [Skullclamp](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) on subsequent turns. [Arcbound Ravager](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) entered the game, along with another Clamp and another [Frogmite](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite), and the subsequent attack dropped Tony to eight. "I'm sure I'm perfectly safe," quipped Tony.
 

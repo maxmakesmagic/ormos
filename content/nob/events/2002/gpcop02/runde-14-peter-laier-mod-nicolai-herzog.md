@@ -80,7 +80,7 @@ render_recovery:
   - Swat
   occurrences: 28
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a867.jpg)
+![](https://i.ormos.uk/a2/f4/a2f464ee235dc4da82bfe55ebf9ab2738e229608bd5102d3f25d936e10f7a66b.jpg)
 
 Nicolai havde brug for mindst eet point for at komme i top 8. Peter kunne nok ikke nå det, men sejr ville sandsynligvis kvalificere ham til Pro Tour Chicago. 
 
@@ -92,7 +92,7 @@ Peter startede igen. Han så ud som om han havde en dårlig hånd, men han havde
 
 1-1
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a868.jpg)
+![](https://i.ormos.uk/5d/62/5d625a9c5b7687561c2546c9ef99d20498fdd4f232988e652a4e5eda94af90db.jpg)
 
 Der var kun 9 minutter tilbage da de to gik igang med sidste spil, og Peter prøvede at motivere Nicolai til at spille hurtigt. Det gjorde Nicolai så. I tur to lagde han Shepherd of Rot og i tur tre Rotlung Reanimator, mens Peter lagde Goblin Sledder og et morphdyr. Reanimatoren byttede med goblinen, og Nicolai lagde en Spined Basher, da han ikke havde fået et land. Nicolai pressede Peter hårdt ved hele tiden at bruge sin Shepherd for tre samt ved at angribe med sin Basher, der havde fået en krone på. Den blev godtnok slået ihjel i et stort angreb, men den kom tilbage med en Aphetto Dredging. Nicolai fortsatte med at bruge Shepherd selv efter Peter lagde sin Wellwisher, og kunne vinde kampen på 1 liv efter han lagde Lightning Rift og cyklede Swat. 
 

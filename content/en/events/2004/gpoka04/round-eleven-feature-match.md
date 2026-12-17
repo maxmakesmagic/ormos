@@ -126,7 +126,7 @@ render_recovery:
   - Seedtime
   occurrences: 125
 ---
-![](http://www.wizards.com/sideboard/images/gpoka04/r11fm2ja1.jpg)
+![](https://i.ormos.uk/8e/aa/8eaa28ed34dba5c30501751f77bf8aa8d923dd361cc12fc6949a11f7c29ca584.jpg)
 
 Masami Ibamoto had some experience on the Pro Tour, but left competitive Magic to work for Hobby Japan. He quit, and waited out the six months before he could play in sanctioned events again. He's back, and in a big way, making waves in this Grand Prix with his Loop Junktion infinite life combo deck. 
 
@@ -148,7 +148,7 @@ Mihara- 1 Ibamoto- 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpoka04/r11fm2ja2.jpg)
+![](https://i.ormos.uk/57/65/57652edce9ca8b129d3628464306cd39b3b5fdbd0ecfd5e7afceed1186748ef4.jpg)
 
 Mihara played a first turn Powder Keg with the help of Chrome Mox, and Ibamoto absolutely annihilated the early board with Serenity. It destroyed the Keg and Mox on the following upkeep, and Task Force was Counterspelled. Living Wish searched up a Sanctum, and Ibamoto summoned Shaman en-Kor. Mihara dug into his library for cards with a pair of Accumulated Knowledge, and Ibamoto cast Living Wish, getting a Daru Spiritualist that was Mana Leaked. Mihara now played Dust Bowl, which could take care of the Sanctum combo piece. The en-Kor attacked, and Ibamoto played Academy Rector. Mihara cast Fact or Fiction on end step, and Ibamoto made the piles Bloodstained Mire, Brainstorm, Psychatog and Accumulated Knowledge, Fire/Ice\- Mihara took the two card pile. He then untapped, and used Dust Bowl to destroy the Sanctum. Living Wish searched up Wasteland, which destroyed the Dust Bowl that would have eventually destroyed all of Ibamoto's land. The Rector and Shaman continued to attack, and Ibamoto played a second Rector followed by a Sanctum. Accumulated Knowledge put Mihara ahead on cards, as did another Fact or Fiction. The piles were Fact or Fiction, two land and Psychatog, Fire/Ice\- Mihara took the Psychatog pile. He played a Powder Keg to eventually kill the Shaman, and brought out the 'Tog. Ibamoto attacked with his 1/2 team, bringing Mihara down to four. Interestingly, he played a second Shaman en-Kor with the Powder Keg out, and when it got a second counter on Mihara's upkeep, both died. Ice tapped down Kor Haven, and the Psychatog came through for lethal damage. 
 

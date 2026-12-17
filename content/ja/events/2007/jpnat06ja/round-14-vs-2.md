@@ -105,7 +105,7 @@ render_recovery:
   - Distress
   occurrences: 81
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/jpnat06/R14_Hirayama.jpg">&#10;      </div>&#10;      <div>&#10;        <i>平山 大輔</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/96/9d/969dfe77ba7254b4c63c8879f49ec75a7f6ac55941bb1149810c1ff0403dd668.jpg">&#10;      </div>&#10;      <div>&#10;        <i>平山 大輔</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 初日全勝を飾り、2日目は3勝3敗1分けでほぼ日曜日が約束されていた平山 大輔だったが、Round11が終わった時点で今日1勝3敗。何と、この2ラウンドは「絶対に負けられない戦い」という、どこかで聞いたことのあるフレーズを背中で感じながら綱渡りを続けていたのだ。
 
@@ -145,7 +145,7 @@ The Finalsベスト8など、主に構築戦で結果を残してきた平山に
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/jpnat06/R14_Ishimaru.jpg">&#10;      </div>&#10;      <div>&#10;        <i>石丸 健</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/bb/b7/bbb773241f41c36de6be1ffaf969c1dad4b6d7c49e7cd68954dece54b97cb83d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>石丸 健</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 今度も《ラノワールのエルフ》からの《オーランのバイパー》で立ち上がり、《桜族の長老》で守る平山に《梅澤の十手》《闇の腹心》と、第1ゲームに続いて完璧な回りを見せる石丸。
 

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 The leader of the Rakdos Cult is a demon named Rakdos, which is easy to remember. When Rakdos first appeared in the *Dissension* set, it was as [Rakdos the Defiler](https://web.archive.org/web/20121212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+the+Defiler):
 
-![Rakdos the Defiler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+the+Defiler)
+![Rakdos the Defiler](https://i.ormos.uk/b1/2b/b12b32bc5a2e79bc44c0c2613bac57dedf4b3b671ddad513534674c956447612.jpg)
 
   
 

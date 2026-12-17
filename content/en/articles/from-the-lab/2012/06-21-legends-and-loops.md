@@ -110,7 +110,7 @@ I also wanted Odric to set up certain blocking situations, in which I could swoo
 
 ![Skirsdag High Priest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirsdag+High+Priest)
 
-![Jangling Automaton](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jangling+Automaton)
+![Jangling Automaton](https://i.ormos.uk/5f/1b/5f1b94af5d268b5e30f9cbc0667d987b211c8b7f15526f32b9e69fe12d318122.jpg)
 
 <section class="archive-deck" data-deck id="odrics_porridge">
 <h2>Odric's Porridge</h2>
@@ -252,7 +252,7 @@ Besides Nefarox, the other creatures function well on their own. [Demonic Taskma
 
 The rest of the deck is control. [Doom Blade](https://web.archive.org/web/20120621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) kills stuff and, if outnumbered, [Mutilate](https://web.archive.org/web/20120621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate) can wipe the board. (Although I'm playing four Cathedral of War as an extra buffer, [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20120621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth) can [Swamp](https://web.archive.org/web/20120621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)-ify them. While I'm at it, two copies of [Spawning Pool](https://web.archive.org/web/20120621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawning+Pool) can't hurt.) [Brainspoil](https://web.archive.org/web/20120621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainspoil) is further removal and when transmuted it becomes either of the five-drop enchantments (or [Beacon of Unrest](https://web.archive.org/web/20120621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Unrest), a nice recurring weapon). Finally, [Lightning Greaves](https://web.archive.org/web/20120621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves) and [Phyrexian Arena](https://web.archive.org/web/20120621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena) speed up different aspects of my game plan (finding my big vigilantes and beating down with them.)
 
-![Urborg, Tomb of Yawgmoth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urborg%2C+Tomb+of+Yawgmoth)
+![Urborg, Tomb of Yawgmoth](https://i.ormos.uk/e2/c8/e2c8d392c84a19cc618b13bfdbbfdfb04857c1a592da7732e22154330cedcd59.jpg)
 
 ![Brainspoil](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainspoil)
 

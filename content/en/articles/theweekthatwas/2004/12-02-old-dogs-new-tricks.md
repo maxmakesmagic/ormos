@@ -183,7 +183,7 @@ Also emerging from that tournament was an awareness of a hot new archetype for t
 </div>
 </section>
 
-![Dampen Thought](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dampen+Thought)
+![Dampen Thought](https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg)
 
 The deck relies on splicing [Dampen Thought](https://web.archive.org/web/20041202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought)s onto the various and sundry arcane spells to deplete the opponent's deck. Cards such as [Peer Through Depths](https://web.archive.org/web/20041202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peer+Through+Depths) and [Reach through Mists](https://web.archive.org/web/20041202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+through+Mists) not only provide splice vehicles but help the deck find the next splice device as well. [Ethereal Haze](https://web.archive.org/web/20041202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Haze), [Psychic Puppetry](https://web.archive.org/web/20041202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Puppetry), and [Candles' Glow](https://web.archive.org/web/20041202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Candles%27+Glow) keep you alive long enough to win. 
 

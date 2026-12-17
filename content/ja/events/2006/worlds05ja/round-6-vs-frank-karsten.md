@@ -514,7 +514,7 @@ render_recovery:
 
 すなわち、《御霊の復讐/Goryo's Vengeance》、《喚起/Recollect》、もう1枚の《御霊の復讐/Goryo's Vengeance》。
 
- ![Goryo's Vengeance](http://www.wizards.com/global/images/magic/general/Goryos_Vengeance.jpg) 
+ ![Goryo's Vengeance](https://i.ormos.uk/62/e7/62e74bec1e6c53e9635510f8ce6a55af7694a8d2f3a8b820cbc941445e4e44cc.jpg) 
 
 **志村 –0 Karsten –1** 
 

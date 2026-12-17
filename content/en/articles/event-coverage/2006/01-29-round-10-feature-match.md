@@ -46,7 +46,7 @@ render_recovery: []
 ---
 As is customary for the first round of day two I feature the battle between the players with perfect records at the top of the rankings. Today it is Thomas Preyer and Tiago Chan. Thomas Preyer's glory days were back around 2000-2002 when the Austrian player managed three Grand Prix top 8's and finished runner-up at Pro Tour London. Tiago Chan is from Portugal and is a regular fixture on the Grand Prix circuit although as of yet he is still to make a big splash.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm10_1.jpg)*Tiago Chan's hands are TOO FAST for the camera*
+![](https://i.ormos.uk/0f/c9/0fc9947c29ad8ae3f474dca7c0245fd2c424aef25add6f46f70185cb7aec906a.jpg)*Tiago Chan's hands are TOO FAST for the camera*
 
 Chan drafted a Golgari deck with lots of nice stuff like multiple [Shambling Shell](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell)s, but also a bit of stinky filler. Unfortunately for him the dredge on his Shells is a fairly big disadvantage in this matchup as Preyer has a milling Dimir deck.
 
@@ -72,7 +72,7 @@ It seemed like the Portuguese player had found the rubbish part of his deck. [Sh
 
 A second threat, Root-kin Ally finally showed up for Chan just as his Howler was leaving courtesy of a transmuted for [Last Gasp](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp). Both players traded discard as a [Strands of Undeath](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strands+of+Undeath) from Chan was followed by a [Consult the Necrosages](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consult+the+Necrosages) from Preyer. Unfortunately for Chan, Preyer responded with [Peel from Reality](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality) and the [Root-Kin Ally](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Root-Kin+Ally) went to the graveyard via a brief stint return to Chan's hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm10_2.jpg)*Thomas Preyer has an undefeated poker face*
+![](https://i.ormos.uk/dd/6d/dd6defe3af63482dab1b9fa62dc9a5f5367fb51577c14dc4739da99f6ae93596.jpg)*Thomas Preyer has an undefeated poker face*
 
 Chan had nothing in hand and nothing in play other than lands, while Preyer had an Entrancer. Chan topped a Strands and dropped in on Preyer's Entrancer just to keep the Austrian's hand down.
 

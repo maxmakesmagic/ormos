@@ -44,7 +44,7 @@ archive_source:
   sha256: 25dbf55d8fa2cf89e0fc3e566e0971591f81e79952627e0e938296ea71a56ebf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a999.jpg)
+![](https://i.ormos.uk/76/8c/768c731887838c29a6c9f3f557d79bdf1de2e5e3d15cf282f7eba40dcab6fc16.jpg)
 
 C'était à prévoir. Reims a toujours été une ville centrale au cours de l'histoire et sa position permet à un grand nombre de joueurs de venir jouer. Le format également. L'Etendu a fait revenir de nombreux joueurs dans le circuit, tout simplement parce qu'ils ont les cartes et n'ont pas forcement besoin d'investir enormément pour se remettre à niveau. Résultat des scores : 840 joueurs (peut être encore un peu plus). 
 

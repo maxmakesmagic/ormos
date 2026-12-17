@@ -261,7 +261,7 @@ So I was playtesting…" said Olivier Ruel as he arrived at the table for his se
 
 It was Jones who won the die roll, giving him a leg up before a single card had been played. The Englishman kept his hand, as did Ruel, and they were off. Jones cast a "real man's Kird Ape," via Stomping Ground, flashing Arabian Nights style and following that with a Savannah Lions. Ruel also had early action, casting Plagued Rusalka on the first turn and Dark Confidant on turn two. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/sf_oruel.jpg"><br><i>Ruel sought vengeance against Jones for defeating his brother Antoine in the quarterfinals</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/59/53/59537675df8b8f9c69a1316022b46163cb020c305a5bdd30a71340445a883be0.jpg"><br><i>Ruel sought vengeance against Jones for defeating his brother Antoine in the quarterfinals</i></td></tr></tbody></table>
 
 Jones shipped his animals into the red zone and attacked, doing four to Ruel before casting Burning-Tree Shaman. Ruel triggered his Dark Confidant on upkeep and was nugged for another four, as Bob the fickle master of card advantage flipped over a Ghost Council of the Orzhova. Ruel cast casting Teysa, Orzhov Scion and passed the turn. 
 
@@ -297,7 +297,7 @@ Ruel was playing very carefully, managing his life total and drawing out Jones's
 
 Ruel dropped to 5 after another attack (this time with Savannah Lion on board), and Jones played another Lion, his deck finally delivering some threats. Meanwhile Ruel's hand was filled with spells that didn't matter and a redundant Council. Faced with few options, Ruel attacked with his Council, sacrificed it, then cast a second one behind it. Jones drew a Jitte off the top, equipped, and swung with the team, taking care of the replacement Council while Ruel kept counters off the Jitte by sacrificing the Orzhov masters with damage on the stack.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/sf_rueljones.jpg"><br><i>Jones had the lead, but for how long?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/94/db/94db1f77331fdae49038c72e71a5110363e75d56c8625c4feeff2f37c319550e.jpg"><br><i>Jones had the lead, but for how long?</i></td></tr></tbody></table>
 
 "Come on deck, I am not asking for so much," Oli lamented. He drew a blank and said, "That's crazy - how can I lose this game even now?" By not drawing any creatures, of course, and lady luck forced Ruel to capitulate, the victim of some extremely bad draws at the end of the game.
 
@@ -337,7 +337,7 @@ Ruel stood up from the table and began pacing nervously, waiting for the final c
 
 Jones did just that, and this was the result:
 
-![](http://www.wizards.com/sideboard/images/pthon06/sf_helix.jpg)
+![](https://i.ormos.uk/04/c6/04c6e981cc5a3f737cc038434e6eb0b21fd193ff213c9c1253ef8317659f3334.jpg)
 
 The rest, as they say, is history. Craig Jones was on to his first Pro Tour final.
 

@@ -230,7 +230,7 @@ Congratulations to Ryo Nakada, Grand Prix Shizuoka Champion!
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpshizuoka">Tweets about #gpshizuoka</a></div><div><a href="http://twitter.com/#search?q=%23gpshizuoka"><img alt="Join the Conversation" src="http://luna/mtg/images/widgets/twitter/footer.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpshizuoka">Tweets about #gpshizuoka</a></div><div><a href="http://twitter.com/#search?q=%23gpshizuoka"><img alt="Join the Conversation" src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
   
   

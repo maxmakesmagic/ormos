@@ -53,7 +53,7 @@ With no way through the growing wall of men Bruce played a Twigwalker and passed
 
 Starting first Hodge was on the ball as he used a Volcanic Spray to remove Bruce's first turn Diligent Farmhand. Bruce however had a great draw dropping a Cephalid Scout on turn 2, a Twigwalker on turn 3 and even a Patchwork Gnome when she stalled for mana on turn 4. Hodges again only had the Centaur Garden as his green source and was forced to take a damage as he solidified his mana base with a Werebear on turn 4. After drawing her fourth mana Bruce cast Otarian Juggernaught, forcing Hodges to cast Shower of Coals during his turn targeting the scout, the gnomes and the Juggernaught.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a989.jpg)
+![](https://i.ormos.uk/6a/ec/6aecc780a5aa03453adbc3ba45d6c95e34f4261c24860c02dfc40fbd30aad483.jpg)
 
 The reason to not regenerate the Gnomes became clear when Bruce drew another land and dropped Rabid Elephant, while still crushing Hodges life total with the Twigwalker and Juggernaught. Things were really starting to look grim for Hodges but he battled on, summoning an Anarchist to get his Shower of Coals back from his graveyard. Bruce's assault was relentless as she summoned an Aven Fisher and sent the team in again, forcing Hodges to chump block the Elephant with his Anarchist. Even with the Anarchist assisted Shower of Coals killing the Twigwalker, Aven Fisher and dealing 2 damage to Bruce, Hodges was unable to find an answer for the Rabid Elephant, and when his last blocker was Aether Bursted to give Bruce threshold she simply attacked unopposed for the win.
 

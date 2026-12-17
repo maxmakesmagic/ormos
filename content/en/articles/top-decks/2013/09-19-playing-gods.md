@@ -139,7 +139,7 @@ If you ignore devotion, choosing a God for your commander is all about choosing 
 > 
 > —Justin
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Extraplanar Lens" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Extraplanar+Lens"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Killing Wave" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Killing+Wave"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Extraplanar Lens" src="https://i.ormos.uk/75/de/75de9b732ad406b28f92707e5ec42567170cc6c2b554cc3bed3f96adc8332a23.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Killing Wave" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Killing+Wave"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 There's a real danger in cool things like this: alienating your fellow Commander friends. A deck that focuses on this angle makes a great "one-trick pony" to show off the "Aha!" moment before stripping it apart for some other nefarious combination of cards. Keeping your shenanigans fresh and different can avoid a lot of heartache and conflict that comes with repeatedly smashing opponents the same way over and over again.
 
@@ -179,7 +179,7 @@ Devotion does offer other opportunities.
 > 
 > —Andrew
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Seizan, Perverter of Truth" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seizan%2C+Perverter+of+Truth"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Gray merchant of Asphodel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gray+merchant+of+Asphodel"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Seizan, Perverter of Truth" src="https://i.ormos.uk/66/d6/66d6d729aff269e08c3066359cf43ac1b5b857fe92a3dc37b60f7d5d9f92a3a4.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Gray merchant of Asphodel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gray+merchant+of+Asphodel"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 As you can imagine from a [Greed](https://web.archive.org/web/20130919000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greed) fan, I've toyed with [Seizan, Perverter of Truth](https://web.archive.org/web/20130919000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seizan%2C+Perverter+of+Truth) as a twisted version of [Howling Mine](https://web.archive.org/web/20130919000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine). With its painful ability enhanced by [Erebos, God of the Dead](https://web.archive.org/web/20130919000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%2C+God+of+the+Dead) it might be Seizan's turn to really shine. 
 

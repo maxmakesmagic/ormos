@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a980.jpg)
+![](https://i.ormos.uk/67/be/67be019686c150ce0b67004ced858e02e56ea7e5e82f465de0d0446dae132afb.jpg)
 
 Two men who need no introduction are going to get one anyway. Dave Price, fan favorite and perennial Invitationalist, squared off against good ol' fossilized Eric "Danger" Taylor, winner of GP Milwaukee. 
 
@@ -71,7 +71,7 @@ EDT got frisky with a [Daru Cavalier](https://web.archive.org/web/20021026000000
 
 Taylor continued to bring the beats, starting an air force and air defense with [Spitting Gourna](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Gourna) and [Dive Bomber](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber). The Bomber ended up dying to the Slateback during combat, and Dave sought to hold off the attack with a [Wellwisher](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher) and Gustcloak harrier.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a982.jpg)
+![](https://i.ormos.uk/ca/a1/caa16c764f260f226a50d450633dbea46ac4ba096433ba4a6beb04a2d8541af9.jpg)
 
 Dave sensed danger as Danger went large and in charge with a [Symbiotic Beast](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Beast) and [Daru Lancer](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Lancer). He Gaseous Formed the first striker, and cast his sole [Embermage Goblin](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embermage+Goblin). Eric was ready with a [Lavamancer's Skill](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill) on his [Sandskin](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandskin)ned creature, making the soldier quite adept at being the head Tim.
 
@@ -89,7 +89,7 @@ Dave Price 1 – Eric Taylor 0.
 
 Just about then, Magic R&D guru Worth Wollpert showed up at the Grand Prix! He immediately flocked to former Deadguy teammate Price, and they engaged in a lively conversation about red. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a981.jpg)**Worth:** "Did you know that [Lightning Rift](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) originally was free? You could just cycle red cards, and have it do damage. Is that broken or what? It might still be too good."  
+![](https://i.ormos.uk/f1/b6/f1b69c9b290e428bcd2cb2a77e5c64480ce6d5b06242034b3449529da1cdc037.jpg)**Worth:** "Did you know that [Lightning Rift](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) originally was free? You could just cycle red cards, and have it do damage. Is that broken or what? It might still be too good."  
 **Ben:** "I guess we'll find out in two weeks"  
 **Worth:** "Randy says it's as good as the white one"  
 **Tony "The Shark" Tsai:** "[Astral Slide](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide)?"  

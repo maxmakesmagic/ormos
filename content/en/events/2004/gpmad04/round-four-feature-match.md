@@ -82,7 +82,7 @@ render_recovery:
   - Leonin Scimitar
   occurrences: 31
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/r4fm2_1.jpg) The long wait is finally over for the three-bye players. They've enjoyed their rest and now they have to shuffle up their decks. Rosa earned his spot by ranking or Pro Tour points while Horno earned his by trial.
+![](https://i.ormos.uk/3e/56/3e56d8f86ebf1fa927beba4c64c65f02029dbf9e0b15372ab4e2622cd4b2091a.jpg) The long wait is finally over for the three-bye players. They've enjoyed their rest and now they have to shuffle up their decks. Rosa earned his spot by ranking or Pro Tour points while Horno earned his by trial.
 
 ### Game 1
 
@@ -114,7 +114,7 @@ The American had to send his first hand back but seemed happy with his second on
 
 Antonino: "Gutsy."
 
-![](https://www.wizards.com/sideboard/images/gpmad04/r4fm2_2.jpg)
+![](https://i.ormos.uk/a7/c1/a7c1aca3cc8b4778d06d70ab16e1a90578ec7c3c103872bce6d60e1b368b9a3a.jpg)
 
 He played a second Scarab saying he was trying to fish out the Wrath (Solar Tide) He thought Horno had in his hand. On and on the equipped Myr attacked, while Arrest shut down one of the Scarabs. Finally Antonino found another Plains and played Taj-Nar Swordsmith fetching Leonin Scimitar.
 

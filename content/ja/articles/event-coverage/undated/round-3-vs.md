@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/972.jpg)
+![](https://i.ormos.uk/ac/4a/ac4a9936bd99c4c4d25ff964c6d42f110d26a17b6420d5e6735f23a322c197ff.jpg)
 
 バイを 3 つを持つ人は確かに最近は沢山いるが、もちろん最近の成績が悪くてバイが少なくなっているプレイヤーももちろんいるわけで。
 
@@ -67,7 +67,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/974.jpg)
+![](https://i.ormos.uk/53/fb/53fbc55b8342460aaf75f549829dbb7299c158ee047903648977888b3365dea3.jpg)
 
 再び先手の堂山は 2 ターン目に《 Angelic Wall 》を出し、《 Elefant Ambush 》と構えての素晴らしい展開。  
  対する能西は《 Cartographer 》、《 Chainflinger 》と出してみるが、堂山の鉄壁を乗り越えることは到底不可能。  
@@ -100,7 +100,7 @@ render_recovery:
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/976.jpg)
+![](https://i.ormos.uk/de/61/de61ffdc1b2529a87ca139cdab966c2dd9d2f538ff39362cf3c5d4df8bee3444.jpg)
 
 3 戦目、能西が攻めあぐねているところに堂山は《 Angelic Wall 》、《 Krosan Archer 》と並べ、《 Aven fisher 》でこつこつ攻撃をはじめ、《 Concentrate 》で場も手札もばっちりと来ている。  
  《 Krosan Avenger 》を除去し、《 Zombie Assasin 》を出すところまではよかったが、堂山の場に新たなアタッカー、《 Thought Devourer 》と《 Leaf Dancer 》をプレイ。  

@@ -99,7 +99,7 @@ In a different format, filled with different tricks, my play would have been 100
 
 If I were playing a different format, though, there would be a good chance that my opponent had a [Giant Growth](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) or a Brute force in his or her hand, then I might have been able to destroy him or her with my [Untamed Might](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Untamed+Might).
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade-Tribe+Berserkers"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blade-Tribe+Berserkers"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gold+Myr"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade-Tribe+Berserkers"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blade-Tribe+Berserkers"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr"><img alt="" src="https://i.ormos.uk/4b/1e/4b1e468ad4bf874426ef1c47e5b4159419b26275b24eb7e662e552bdab78684c.jpg"></a></div></div></td></tr></tbody></table>
 
 But I wasn't playing some other format, I was playing *Scars of Mirrodin* Limited.
 
@@ -159,7 +159,7 @@ In that case, you will need to decide if you would rather bait the countermagic 
 
 If you care more about the card that you are about to cast than the creature you are going to attack with, then you should attack first. But if you care more about the creature, then you should cast your spell pre-combat and if your opponent does not tap low to counter it, pass the turn without attacks.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
+[![](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
 
   
 
@@ -187,7 +187,7 @@ I know to be afraid of cards like [Day of Judgment](https://web.archive.org/web/
 
 I know how to play around [Giant Growth](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth)s and [Lightning Bolt](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s because of the frequency with which they are cast.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Giant+Growth"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Bolt"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Giant+Growth"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt"><img alt="" src="https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg"></a></div></div></td></tr></tbody></table>
 
 I know how to play around [Dispense Justice](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispense+Justice) because of years of experience, the fact that it's easily telegraphed and because it's the kind of play that makes me feel really smart.
 

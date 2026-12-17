@@ -397,7 +397,7 @@ render_recovery:
   - Chant of Vitu-Ghazi
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/dr5_1.jpg">&#10;      <i>第二ドラフトを栄光の一番卓で迎えた浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c8/fc/c8fc1ef6ebc1a906d6cd41faa20fd9ed59f754318f34e2a487980cfee2ca5797.jpg">&#10;      <i>第二ドラフトを栄光の一番卓で迎えた浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **浅原 晃**（神奈川）は構築王者決定戦のFinalsで２年連続優勝し、デッキビルダーとして世に数々のデッキを送り出した天才デッキビルダーとして知られているが、今年開催されたGP松山、2003年GP京都というリミテッドGPを２回優勝したリミテッド強者でもある。
 

@@ -71,4 +71,4 @@ Players can also put their spell-slinging skills to the test to defeat the new s
 
 The Duels of the Planeswalkers second expansion is priced at 400 Microsoft Points.
 
-![](http://archive.wizards.com/mtg/images/digital/dotp/EN/DotP_Expansion2_Attire.jpg)
+![](https://i.ormos.uk/d3/89/d3894a75f2d7b7419c34d4c75ed060095572d4d0dfeb24da6d7c13874ae214fe.jpg)

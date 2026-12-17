@@ -304,7 +304,7 @@ Nick A. has a neat Garruk deck:
 > 
 >  
 > 
-> ![Garruk Wildspeaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Wildspeaker)
+> ![Garruk Wildspeaker](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)
 > 
 > And really, conserving your resources is the key to winning multiplayer... if one of your cards can deal with a whole bunch of your opponent's stuff, you're all of a sudden a long way towards winning the game. Garruk is one of the best cards for doing so that I've seen in a long time... his constant stream of Beasts makes people scramble for removal, and the threat of a game-ending [Overrun](https://web.archive.org/web/20071127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) puts them on a short clock to do so.
 > 
@@ -666,7 +666,7 @@ That said, [Hostility](https://web.archive.org/web/20071127000000/https://gather
 > 
 >  
 > 
-> ![Grinning Ignus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinning+Ignus)
+> ![Grinning Ignus](https://i.ormos.uk/f3/6a/f36ab737a1f7559a86c7cd4dfd79e5514b1056ab29e20cd25a494265c9201eb5.jpg)
 > 
 > Cards that didn't quite make the cut were [Acidic Soil](https://web.archive.org/web/20071127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Soil) (it's too liable to kill you, so I swapped it for [Sizzle](https://web.archive.org/web/20071127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sizzle)), [Earthquake](https://web.archive.org/web/20071127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthquake) (too mana intensive—swapped for [Breath of Darigaaz](https://web.archive.org/web/20071127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breath+of+Darigaaz)), [Seething Song](https://web.archive.org/web/20071127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song) ([Grinning Ignus](https://web.archive.org/web/20071127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Ignus) chumps and pitches to [Cave-In](https://web.archive.org/web/20071127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cave-In) when needed) and [Fury of the Horde](https://web.archive.org/web/20071127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fury+of+the+Horde) (too narrow, not a source of burn).
 > 
@@ -954,7 +954,7 @@ I think Gene G. put it very well here, arguing for [Austere Command](https://web
 > 
 >  
 > 
-> ![Soul Sculptor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Sculptor)
+> ![Soul Sculptor](https://i.ormos.uk/56/1d/561d5f639e9a1b393809908c638886929eb1bb959a802a833822e4c7c920fa30.jpg)
 > 
 > **Destroy all enchantments and all creatures with CMC 3 or less:**  
 >  The token army is killing you. So is the [Sliver Queen](https://web.archive.org/web/20071127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen). Use a [Soul Sculptor](https://web.archive.org/web/20071127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Sculptor) and turn that queen into an enchantment in response! The sculptor will also die, but what artist won't sacrifice for her art? Also use [Karn, Silver Golem](https://web.archive.org/web/20071127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem) to destroy CMC 3 or less artifacts after you animate them at a cost of one colorless mana per artifact. Karn will live!

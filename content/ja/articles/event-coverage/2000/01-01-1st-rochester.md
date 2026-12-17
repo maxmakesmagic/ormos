@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a787.jpg)*Brian Hacker waits for Peter Szigeti to draft*
+![](https://i.ormos.uk/92/d1/92d16d95afa635b0b955ee0c201b00122f2ed738416fb61ce50884ca774e1dfa.jpg)*Brian Hacker waits for Peter Szigeti to draft*
 
 御大Gary Wise 御墨付きの「日本の切り込み隊長」森勝洋。  
  彼の隣の席にはその Gary Wise 本人、東野将幸、ラテンアメリカ王者の Scott Richards といった面々が居並んでいた。正直なところ、面子的にはPro Tour では標準的な「濃度」といったところであろう。安藤玲二など Zvi Mowshowits、Steve OMS、Scott Jhons、Alex Borteh といった歴々に取り囲まれていたし、過去にさかのぼれば Budde、Finkelが隣同士に着席していたことだってあるのだから。

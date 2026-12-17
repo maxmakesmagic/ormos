@@ -58,30 +58,30 @@ One of the fun things that is a fixture at the World Championships is Massive *M
 
 The decks, designed by Zac Hill, were all set to show off plenty of action from the front line of the battle, and did not disappoint.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/team%20mirran.jpg)  
+![](https://i.ormos.uk/eb/fc/ebfc01547df571cab8cd933884e922ab6a6c676c1791773cd1abee7119bffcdd.jpg)  
  Early on, it looked like the Mirrans might be in trouble. A [Plague Stinger](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger) brought first blood in the game, trading with a [Myrsmith](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myrsmith) before coming back via [Corpse Cur](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur) to attack.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/poison%20incoming.jpg)  
+![](https://i.ormos.uk/3c/b3/3cb3f309be14f8bc364d6e3acb956d30e40e9f3da698860b61f69500a61199a9.jpg)  
  Never before has one poison counter been quite so devastating.
 
 The fight was far from one-sided, though. While the Phyrexians did have a good line going with a [Trigon of Corruption](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trigon+of+Corruption) to stave off some early advances, they did little against the might of Schuyler Garfield, and his heavily armed [Rusted Relic](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rusted+Relic).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/it%20might%20be%20rusty%20but%20it%20works.jpg)  
+![](https://i.ormos.uk/6a/86/6a8670def362465b8a5419a96945930afa48ecae02d3241805b79d54f3515ac5.jpg)  
  Jabs were traded, and as each team unleashed their respective threats the cheering only increased.
 
 Phyrexia caught a couple of [Chrome Steed](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Steed)s in a sneaky bit of [Carrion Call](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Call) action, securing some Insect tokens to block just fine.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/its%20a%20trap.jpg)  
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/insect%20token.jpg)  
+![](https://i.ormos.uk/10/77/1077db26bf872d7c61233cd77da727f0877e6d388cac1052867084113167bff1.jpg)  
+![](https://i.ormos.uk/d4/84/d484a48e587b8d2510e7467036422362e82eaa1b86b169ee9ceb08bbd3ad5e8b.jpg)  
  There was a big cheer from the Mirrans when [Sword of Body and Mind](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Body+and+Mind) showed up, when Phyrexia was down to just 15 or so cards left in its deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/cheers%20for%20the%20mirrans.jpg)  
+![](https://i.ormos.uk/a4/7b/a47b498fd9afc0f1e265b59d9998d9251239b88f3be2b43200b656592aab24aa.jpg)  
  There were even bigger cheers all around, though, when some entirely new threats showed up.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/cheers%20for%20the%20phyrexians.jpg)  
+![](https://i.ormos.uk/ed/62/ed62256fd17c88308c0121fb9ab3a4191da0853fd82ca7c54b8bf3fe1d33744b.jpg)  
  See if you can work out what the following cards do!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/new%20cards.jpg)  
+![](https://i.ormos.uk/49/84/4984c0f3767d34dbecfee217b33fc13ea6f9dc50ba5b5b3384bf375328451754.jpg)  
  That's right, they are rare black and white Knights. Like the [Black Knight](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) and [White Knight](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) of old, they each deal first-strike damage and have protection from white and black respectively. These are a little more exciting though!
 
 **[Mirran Crusader](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader)**  
@@ -103,22 +103,22 @@ Both will kill in five turns given a chance, and neither can block the other. In
 
 With every new card drawn by each side, everyone wanted to get involved and be chosen to play, even Mr Okubo, the well-known 3-D card artist.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/pick%20me%20pick%20me.jpg)  
+![](https://i.ormos.uk/2c/6f/2c6f2b014ffa3736be8f80ebf89c4c0a43127fc688dec95bddfe915bfd15e3ca.jpg)  
  Just look at which card he ended up being.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/here%20comes%20skithiryx.jpg)
+![](https://i.ormos.uk/50/61/506106fff05bb2b627d6fdfbd532c742de64032d42fe608f43f7dfce27eab3a5.jpg)
 
 When Skithiryx comes out to play, games tend to end fairly fast, as Richard soon found out.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/so%20much%20poison.jpg)  
+![](https://i.ormos.uk/26/f1/26f1f8724cdc6e4907aa92d88a16652dd34cee63d9109e797a2658bd125e0d90.jpg)  
  Phyrexia triumphs!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/victory.jpg)  
+![](https://i.ormos.uk/83/08/8308ec974065ab40e2488aaaf6dde16c2672dfda6301915425ebee9cf1a76d34.jpg)  
  At the end of the big game, given that we'd had some big fun with big mythic rares, it made sense to get some big artist signatures. Luckily for us, Chris Rahn and Chippy were both on hand and happy to oblige.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/big%20sig%201.jpg)
+![](https://i.ormos.uk/32/aa/32aaa9c2fa899fc3d91f59d549da2453899b45e52f895b23ed2b77534683baf4.jpg)
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/big%20sig%202.jpg)
+![](https://i.ormos.uk/66/6d/666d3b9cc08b8373b6ed6d9d7570b7d713d7c149b246c4d5c14d6dd6bd6dbab0.jpg)
 
 The final word on the tournament came from Mark Rosewater himself:
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: e7e7ab09c1c4a1160b9893b57d51ddd69b3ad27322efb48b396f16a8a47449ba
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a385.jpg)
+![](https://i.ormos.uk/a8/f1/a8f1bb993bc52e7e7aa2e9ca50b470d3fbed80d036a5fd80979a04855d289a27.jpg)
 
 It's time for Courtney's Boys to put their money where their mouths are. During Illuminati's last draft Bob Maher and Neil Reeves were loudly critical of Illuminati's card valuation and hoped to find themselves in the same bracket as Zvi and company. Of course, with Justin Gary (Seat A), Zvi Mowshowitz (Seat B), and Alex Shvarstman (Seat C) there is no shortage of confidence on Illuminati's side of the table.
 
@@ -70,7 +70,7 @@ Neil was also pessimistic about his team's chances. "It's not good. I mean it's 
 
 Bob completed the trifecta of pessimism. "Beyond the [Silvos](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvos)...it's still not good. He has fliers I can't deal with...I don't have enough soldiers...its not good."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a384.jpg)
+![](https://i.ormos.uk/5b/ee/5bee084a1a36dc7da31bffb51fc7eecbb7b5152b0e3f417afad0a01deb133e95.jpg)
 
 Illuminati was—as is to be expected—much more confident with the match-ups. Justin was very confident about his deck, "I think it's very good—almost entirely because of the rares. He has no removal that I can recall—aside from the [Festering Goblin](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin)s. I think he can clog up the ground but [Starstorm](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm) and [Insurrection](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insurrection) should have a thing or two to say about that. I definitely would like to win one game where he casts Phage with an [Insurrection](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insurrection)!"
 

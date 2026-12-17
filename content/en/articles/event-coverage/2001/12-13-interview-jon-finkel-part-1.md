@@ -70,7 +70,7 @@ render_recovery:
 ---
 The birth of competitive **Magic** was marked by name players such as Mark Justice and Olle Rade, who first defined what it meant to be a "**Magic** celebrity". Later, Jon Finkel took that role, and defined it further as he established himself as the best **Magic** player on the planet, winning a Pro Tour, Nationals, Worlds, the Invitational, and finishing in contention many, many times. Recent years have seen **Magic** become less of a priority to Jon, and Kai Budde has seemingly emerged as the next major superstar.
 
-![](http://www.wizards.com/sideboard/images/MI00/838.jpg)
+![](https://i.ormos.uk/22/b4/22b48d50d155a3fb2cbf4d08fdcb8cd32baf5e5bf7ae0a2b6152b69267ea7df6.jpg)
 
 So how does Finkel feel about his title as "Best **Magic** Player in the World" becoming tarnished? Does he even care? Professional **Magic** sees more players "turn pro" and dedicate their lives to the game every year, yet Jon has decided to stay in school. Why did he make this decision when so many other talented players have? I recently met up with Jon at Neutral Ground in New York City to discuss these topics, along with others such as how much he playtests for tournaments, why he doesn't usually play the Grand Prix circuit, why the money is more important than the glory, and the making of Shadowmage Infiltrator. 
 
@@ -83,7 +83,7 @@ So how does Finkel feel about his title as "Best **Magic** Player in the World" 
 **Sideboard:** What do you think about **Magic** players that don't have a job or don't go to school because they dropped out to dedicate their lives to the game?  
 **Jon:** I think it's anyone's decision to figure out what they want to do, but I think some of them might be making poor decisions. That might not necessarily be for me to say. **Magic** probably isn't something you're going to do for your entire life, and a lot of these people now are making a lot of money playing it for someone their age. Still, it's something that will come back to haunt them if they don't go to school, and aren't psychologically able to work for money since they're used to getting money relatively easily for free.
 
-![](http://www.wizards.com/sideboard/worlds2000/images/478.jpg)**Sideboard:** Do you think it proves something that you're going to school, and still doing well at **Magic**?  
+![](https://i.ormos.uk/0a/26/0a26ce25c6c10a5f3db3eb56c5bec1f10cb83bfeb0fa45ca93514180e3594262.jpg)**Sideboard:** Do you think it proves something that you're going to school, and still doing well at **Magic**?  
 **Jon:** I don't know if it really proves anything. My strength in **Magic** has never been in my preparation. It's more because I have good friends and I'm good at drafting and have decent play skill... not necessarily good playtesting and preparation skill. So I don't know how much not going to school would help my **Magic** game.
 
 **Sideboard:** I'm not sure if you want to get into this, but you actually flunked out of college the first time you went, right? Did **Magic** have anything to do with that?  
@@ -101,7 +101,7 @@ So how does Finkel feel about his title as "Best **Magic** Player in the World" 
 **Sideboard:** Is that because you were off from school and putting more time into **Magic**?  
 **Jon:** Yes and no. Yeah, I put a lot more time into **Magic** then, but I don't think it had as much to do with not going to school. I was playing a fair amount of **Magic** the year before that as well when I was in school... it was pretty much the same amount. So I don't think it's that cut and dry. Obviously it helps when you have more free time.
 
-![](http://www.wizards.com/sideboard/images/MASTERSBAR01/695.jpg)**Sideboard:** After you had that big year where you won a Pro Tour and came third at Worlds, why did you decide to go back to school?  
+![](https://i.ormos.uk/54/51/5451165539e887e4834db5399eeed532d73b26c9a033d8cb55dfcaa5afbc020b.jpg)**Sideboard:** After you had that big year where you won a Pro Tour and came third at Worlds, why did you decide to go back to school?  
 **Jon:** Basically, if I didn't go back to school then, I didn't know when I was going to go back. Also, my days were kind of boring, you know? There was no structure to my life, and I'm not a huge structure person, but it's nice to have something you have to do. It keeps your life in focus.
 
 **Sideboard:** What are you majoring in?  
@@ -155,7 +155,7 @@ So how does Finkel feel about his title as "Best **Magic** Player in the World" 
 **Sideboard:** Do you think there's something you know that other players don't that gives you an advantage?  
 **Jon:** I have a unique perspective. Basically, I think there's no such thing as a bad play, a good play, and a better play. There's the right play, and then there's the mistake. Like people say "Well, I did this, it was a good play", but it really wasn't. It wasn't the most correct play. So therefore, it was a mistake even if it looks good or ends up winning the game.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/PTLA99/images/Finkel.JPG"><br><i>1999 Pro Tour-Los Angeles</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8a/25/8a25125f31033a33ed49e41d7d72233b40a08ff5124e73f537862f3f6829fa38.jpg"><br><i>1999 Pro Tour-Los Angeles</i></td></tr></tbody></table>
 
 **Sideboard:** Something that's interesting is that being in the **Magic** community now for five or six years, in the public eye so to speak, we've seen some image changes with you. You went from having the thick glasses to having dyed hair to where you are now. Do you think **Magic** had any effect on your image or personality over the years?  
 **Jon:** A question like that is kind of hard to answer because anything like that is a combination of a lot of factors that I couldn't even pinpoint. I would say that of the influences on my life, **Magic** was relatively small. Part of it probably had to do with me naturally and genetically, and it had to do with me going back to school and the people I hung out with there. **Magic** obviously had to have something to do with it, but I wouldn't say it was one of the largest parts.
@@ -172,7 +172,7 @@ So how does Finkel feel about his title as "Best **Magic** Player in the World" 
 **Sideboard:** So you basically only play in Pro Tours then, right?  
 **Jon:** Pretty much.
 
-![](http://www.wizards.com/sideboard/images/MI00/762.jpg)**Sideboard:** So is **Magic** more of a job than a hobby at this point?  
+![](https://i.ormos.uk/68/40/6840b8322ef5ccbb44afb9fb6b8c7f8ef75c01eaf70ec2c5aad945a5c0ae5562.jpg)**Sideboard:** So is **Magic** more of a job than a hobby at this point?  
 **Jon:** It's an important part of my life. So many of my friends play **Magic**, and it's changed the way I perceive so many things. Is it more of a job? Yes, but maybe to the extent that basketball is a job to Allen Iverson. It's still something I enjoy doing, but it's definitely a job as well.
 
 **Sideboard:** Some people seem to think that you only do well at a tournament if you're motivated. Is that true?  

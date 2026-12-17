@@ -246,7 +246,7 @@ render_recovery:
 ---
 Les baltringues de Ludipia sat down across from We Add bright and early Sunday morning. Atlanta has been good to these two teams. Les baltringues de Ludipia (Benjamin Caumes, Nicolas Bornarel, and Camille Fenet), recorded an amazing 9-0-2 record on the weekend, while We Add's record in the Pro Tour was 9-1-1. We Add went 5-1 in the Last Chance Qualifier to even make it to Friday, meaning their record for the weekend is an astounding 14-2-1. These two teams drew in the last round of the Swiss but now they must face off to see which will continue onto the finals and a chance at Pro Tour stardom.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/sfdraft_add.jpg"></div><div><i>We Add (Smith, Pacifico, Chambers) had their pick of bombs.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/d0/33/d033ad89fb817c4787713a4085cec227f503aa3e98034344cc2e4dff80969908.jpg"></div><div><i>We Add (Smith, Pacifico, Chambers) had their pick of bombs.</i></div></td></tr></tbody></table>
 
 We have listed all of the contents of the packs [here for you](/en/events/2005/ptatl05/pro-tour-atlanta-semifinal-draft-a-pack-list). Looking over the packs before the draft saw what would be a favorable draft for the Americans. Adam Chambers, Andrew Pacifico and Don Smith were happy to see their opening pack contain both a Nagao, Bound by Honor and a Thief of Hope. The decided to have Pacifico go into white with Nagao while Chambers had to decide between the Thief of Hope and Rend Spirit. Not wanting to commit to creature-specific removal so early in the draft, he took the Thief of Hope. The Kodama's Reach got all the way around to Smith as he wheeled two green cards.
 
@@ -254,7 +254,7 @@ The second pack saw Fenet choosing his colors. It looked like he was going to go
 
 After this pack, the French team started to signal on the back of their cards. While standing behind them I could see their plans to send Caumes into green-white. He had already picked up a Mothrider Samurai and an Isamaru, Hound of Konda but was searching for a second color. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/sfdraft_ludipia.jpg"></div><div><i>Ludipia (Caumes, Bornarel, Fenet) faced difficult matchups.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/a1/04/a104e58851dd047bcf763e07c0140fe337f025d0b2b6bf78936d7fc8dd1fc121.jpg"></div><div><i>Ludipia (Caumes, Bornarel, Fenet) faced difficult matchups.</i></div></td></tr></tbody></table>
 
 When his teammates suggested going green-white, Caumes seemed receptive to the suggestion. Nothing in the packs was really forcing him to go any other color so he slowly started picking up green cards. The French were hoping to take advantage of We Add having Smith add red or black into Smith's green deck. Instead We Add decided to have Smith be their green-blue mage. He grabbed Soratami and both teams could tell that the A seat match would be slow and grueling determined by cards like the slow but powerful Tatsumasa, the Dragon's Fang.
 

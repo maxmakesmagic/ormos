@@ -117,7 +117,7 @@ However, there's another element of Team Sealed that *doesn*'t really share a wh
 
 I tend to like [Negate](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) in Core Set Sealed generally-speaking, just because there are always powerful noncreature cards you want to have answers for. That said, it's even better here. [Rewind](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rewind), though, gets the biggest boost. Ordinarily, this is not a card you want to slam into your deck. Four mana is a *ton* for a reactive spell, and this isn't Constructed—you don't always have things to do after you untap. The thing is, though, you know some bad stuff is coming. If your opponents really didn't open up any bombs after twelve packs—well, you're probably doing okay for yourself. If they did, though, sometimes it's worth paying a little bit too much on the front end for some insurance that, when it comes down to it, you've got an answer that works.
 
-<table><tbody><tr><td><div><div><img alt="Negate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Negate"></div></div></td><td><div><div><img alt="Rewind" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rewind"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Negate" src="https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg"></div></div></td><td><div><div><img alt="Rewind" src="https://i.ormos.uk/be/77/be777270b287bd4b044fbfa6f5800040f5f242449fb7fb85cf6c2aa5e711bb16.jpg"></div></div></td></tr></tbody></table>
 
 ### Primal Huntbeast
 

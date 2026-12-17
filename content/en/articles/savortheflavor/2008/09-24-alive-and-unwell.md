@@ -158,7 +158,7 @@ You can find much more about Grixis in [*A Planeswalker's Guide to Alara*](https
 > Was this talked about by the staff before printing? Why was it not done?  
 >  --Bob
 
-![Watchwolf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watchwolf)
+![Watchwolf](https://i.ormos.uk/57/f8/57f8846de5cf104d146eb0ce84b61c611401c93a9bae60ec03003e1d39633d67.jpg)
 
 We did talk about it. We like players to be able to easily identify the different factions of a setting—it helps players get into the flavor of the world(s) and collect and build decks around their favorite factions. And *Ravnica*'s watermarks were a great success in that regard.
 

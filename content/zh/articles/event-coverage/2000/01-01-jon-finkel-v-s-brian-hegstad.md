@@ -50,13 +50,13 @@ archive_source:
   sha256: 4675d200091815661ecd3317443c5363da1e729e997f6c9ac899467b710a1e1e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/965.jpg)*Jon Finkel*
+![](https://i.ormos.uk/bd/45/bd450305454c54307d214285d3edb8dcb511a14b237f172307a49f95655367c9.jpg)*Jon Finkel*
 
 去年，由Jon Finkel领军的美国代表队在世界大赛中获得了团队赛的胜利，同时他也在个人赛中获得了世界冠军的头衔。今年试图卫冕的美国代表队，则是由Trevor Blackwell，Brian Hegstad及Eugene Harvey组成。在第二局中，Finkel似乎决定将个人的名誉置于国家荣耀之上。他将背向后一靠，对焦点对战另一头的Dave Williams（其对手为Trevor Blackwell）大叫道：「把美国队给干掉！」
 
 Hegstad与Finkel都使用蓝绿的自然肇生／静态球套牌。双方的起手都很像：第一回合《变戏法》，第二回合《变戏法》，第四回合回地《宣泄》，之后《自然肇生》。Finkel试图反击Hegstad的8人份肇生，但被《阻遏》而告失败。之后Finkel也使用肇生，Hegstad再度《阻遏》，Finkel也《阻遏》回去。在尘埃落定后，双方都有了五个腐生物，而它们随即在交战中一起消失。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/964.jpg)*Brian Hegstad*
+![](https://i.ormos.uk/8e/db/8edb07db580a8c4feb0ed362528d7ff68ceddf89b15ad73acd77d86be194548d.jpg)*Brian Hegstad*
 
 由于Hegstad已经用掉两张《阻遏》，一连弃掉了四张牌，Finkel自信满满地打出了《腐生群落》；之后的《真伪莫辨》更增加了他的优势。在Hegstad用尽魔法力，使用《累积的知识》与《变戏法》后，Finkel以8人份的肇生继续他的优势地位。Hegstad迅速以《静态球》作出反击，而Finkel决定不发动攻击，以确保自己在有了四张地来使用肇生后，可以立刻以《横阻》保护之。其后Finkel的腐生物们不但完全将Hegstad的地牌压制住，横置Hegstad的《静态球》，还能不断发动攻击。虽然Hegstad能藉由Finkel的《腐生群落》以制造援军，但已是远水救不了近火。
 

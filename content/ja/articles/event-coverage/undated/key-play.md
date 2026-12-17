@@ -137,7 +137,7 @@ render_recovery:
 ---
 **"『騙す奴ほど騙される』"**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPSHI01/989.jpg"><br><i>藤田憲一</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c8/1e/c81e02d2b7f642134a0dd6acc341ebf13c45e62882615718ff48d2ea05a175c1.jpg"><br><i>藤田憲一</i></td></tr></tbody></table>
 
 　昔、俺が麻雀の師匠に言われた言葉だ。  
  　麻雀におけるこの言葉の意味はともかく、マジックにおいても相手を「騙す」というファクターは非常に重要だ。  
@@ -312,7 +312,7 @@ render_recovery:
 
 **”状況開始！”**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPSHI01/920.jpg"><br><i>'Japanese Legend' 塚本俊樹　</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cc/de/ccdeec9b701ac303eb7d61eda0ca927debf49d8504a45dd97337c243bf819729.jpg"><br><i>'Japanese Legend' 塚本俊樹　</i></td></tr></tbody></table>
 
 　次ターン、俺はドローしたカードを見て一瞬動きを止めた。塚本が意識をしてこちらを見ているかどうかまでは判らないが、視界には入っているだろう。最後の瞬間への伏線は、今この時に張られ始めたのだ。実際に引いたカードはもう忘れてしまったが、少なくとも状況を打開する物ではなかったはずだ。 　俺は、これから先そのカードを Warrior's Honor として扱わねばならないのだ。
 

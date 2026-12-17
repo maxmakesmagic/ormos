@@ -237,7 +237,7 @@ I kill his first two [Daru Spiritualist](https://web.archive.org/web/20080402000
 
 Record: 6-1
 
-![Descendant of Kiyomaro](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Descendant+of+Kiyomaro)
+![Descendant of Kiyomaro](https://i.ormos.uk/72/49/7249c2c4db1a78c4d67c02221f0e1e34b29e3e5f462b2389c8fa65445253f86c.jpg)
 
 **Game 8: beanie414 (Green-Red Slivers)**
 

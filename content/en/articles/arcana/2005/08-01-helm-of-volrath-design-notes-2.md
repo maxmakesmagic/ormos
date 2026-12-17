@@ -72,4 +72,4 @@ In this scan you can see that he titled the card "Helm of Possession" in his not
 
 The basic turn-stealing mechanic eventually wound up on [Mindslaver](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver). Interestingly, as you can see from its art, [Mindslaver](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) was still concepted as a mind-control helmet.
 
-![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
+![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)

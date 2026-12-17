@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a961.jpg)*Round 2 Feature Match*　Les Plus Club で昨年の Pro Tour New York 準優勝という成績を残したフランスの若手 Gabriel Nassif。一方の藤田、通称ローリーは Pro Tour 東京 で日本勢初の Pro Tour Best 8 入りを果たした日本の代表格。  
+![](https://i.ormos.uk/72/45/7245840e6588abe1b631469d3e2d347c6e83bf7905e6d7e22266c07403a29c63.jpg)*Round 2 Feature Match*　Les Plus Club で昨年の Pro Tour New York 準優勝という成績を残したフランスの若手 Gabriel Nassif。一方の藤田、通称ローリーは Pro Tour 東京 で日本勢初の Pro Tour Best 8 入りを果たした日本の代表格。  
  　Gabriel が基本形である青黒二色の純血型サイカトグを使用すれば、藤田は先日のグランプリ台北優勝デッキとなった《狩猟場/[Hunting Grounds](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Grounds)(JU)》を独自に改良したものを用いている。
 
 ### Game 1
@@ -71,7 +71,7 @@ render_recovery:
 
 　青マナを二つだけ残す藤田を見ながら、Gabriel が必殺の計画を練る。というか何かを為さねば。場にある土地は八枚。逆襲となる《嘘か真か/[Fact or Fiction](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)(IN)》、藤田が残りの土地全てを使用し《記憶の欠落/[Memory Lapse](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse)(MI)》を唱えると、《魔力の乱れ/[Force Spike](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike)(7E)》。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a965.jpg)*ローリー)*　満を持して現れる《サイカトグ/[Psychatog](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)(OD)》。これまで使い道の無かった《排撃/Repulse(IN)》を藤田が使うと、同じく使い道の無い《霊気の噴出/[AEther Burst](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=AEther+Burst)(OD)》で先に手札へ戻す Gabriel。何しろ、今後出てくるかもしれない《神秘の蛇/Mystic Snake(AP)》を戻しても全く旨味が無いし。
+![](https://i.ormos.uk/aa/59/aa59283ddafc57f73119b180b995d7196c39c08cb0f9c3b51e2cbe1e0b7d5202.jpg)*ローリー)*　満を持して現れる《サイカトグ/[Psychatog](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)(OD)》。これまで使い道の無かった《排撃/Repulse(IN)》を藤田が使うと、同じく使い道の無い《霊気の噴出/[AEther Burst](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=AEther+Burst)(OD)》で先に手札へ戻す Gabriel。何しろ、今後出てくるかもしれない《神秘の蛇/Mystic Snake(AP)》を戻しても全く旨味が無いし。
 
 　この間にも藤田はフラッシュバックで《洞察のひらめき/[Flash of Insight](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash+of+Insight)(JU)》を使用し手札を増やしていく。片道切符との差がじわじわと。  
  　  
@@ -121,7 +121,7 @@ render_recovery:
 　藤田はその返しで《綿密な分析/[Deep Analysis](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis)(TO)》を使用し手札を拡充。  
  　Gabriel も同じく分析から、続けてフラッシュバックにチャレンジすると、これには藤田の欠落が。しかも、藤田のそれは成功。手札の量と質に差が出始める。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a963.jpg)*Gabriel Nassif*最早、お前を使うことはないな。そう考えたのか、藤田は蛇を普通に召喚。せっかく築き上げたアドバンテージを利用しライフを攻めにかかり、そしてこれが通る。
+![](https://i.ormos.uk/93/df/93df4f53d4a4cbe7d6b38b22bc87fa12cd6dbe9ae9c09ef6e303f730df99caef.jpg)*Gabriel Nassif*最早、お前を使うことはないな。そう考えたのか、藤田は蛇を普通に召喚。せっかく築き上げたアドバンテージを利用しライフを攻めにかかり、そしてこれが通る。
 
 　この一体の蛇が面白いように Gabriel のライフを削る。気付けば残りは僅か 8。  
  　何か、何かを。逆転の一打を求めた Gabriel は必死に《嘘か真か/[Fact or Fiction](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)(IN)》を。

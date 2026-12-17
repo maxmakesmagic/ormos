@@ -56,7 +56,7 @@ You might think that Tooth is at the top due simply to the sheer volume of [Toot
 
 "I picked [Tooth and Nail](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) because it won like every tournament," explained rising star Adam Chambers. "The only unusual switch I made was to cut [Eternal Witness](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) and add a fourth [Plow Under](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Under). At first it seemed weird to have only three - then *two -* Witnesses… I mean come on! It's *[Eternal Witness](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness)…*But it turned out to be right. A lot of the time I don't have *one* green mana let alone two. It doesn't matter how good a card is if you can't cast it."
 
-![Tooth and Nail](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tooth+and+Nail)
+![Tooth and Nail](https://i.ormos.uk/35/00/3500d372a667565b86d9cca1215bf0493eb404a7334f7a21a97f2e78c97890ea.jpg)
 
 Adam's strategy is conservative and subtle. What many even successful [Tooth and Nail](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) players don't take into account is the razor-thin number of [Forest](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s in their decks. Few have been the successful monochromatic archetypes running as finite as *seven* basics in their primary colors. Adam's choice to de-emphasize the "automatic four-of" [Eternal Witness](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) might strike some readers as crazy, but a player at his skill level has to be more interested in consistently being able to play his basic game than to "win more" in the late game.
 
@@ -110,7 +110,7 @@ Antonino's draw kept him from a perfect day, but he still finished in first plac
 
 "Adding Black makes our sideboard better," De Rosa continued. "We bring in 10 cards in every matchup."
 
-![Cranial Extraction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Extraction)
+![Cranial Extraction](https://i.ormos.uk/77/b9/77b92f405184fa803f595ea1e329f9e7fa7f15e556eee2383a01543700f32775.jpg)
 
 The Black touch UrzaTron Blue has a lone [Swamp](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), but four Talismans of Dominance and three [Solemn Simulacrum](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)s to set up its black mana.
 

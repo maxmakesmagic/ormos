@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mason Peatross* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/874.jpg)
+![](https://i.ormos.uk/ee/cd/eecdbf294bf032c460ec87a21f0b9d0f4fc774aa3aaae9f45ce65ddc390fb423.jpg)
 
 ## The Matchup
 
@@ -58,7 +58,7 @@ Don Gallitz drafted a blue-white-green pacing and protection deck; Brian Selden 
 
 **Game 1** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/875.jpg)
+![](https://i.ormos.uk/c1/e5/c1e5f1391aa03ae3dead8cb41d1e91258c21a2de1f436eb9747cb194a00c0b6c.jpg)
 
 Going first, Don kept a one-Island hand with some good cards in it. Unfortunately for him, the wrong end of the risk calculation came up to bite him, and he went six turns before finding the plains he needed to cast a Galina's Knight with 11 life left. In the face of a Phyrexian Battleflies, Shivan Zombie, Sparring Golem, and Kavu Aggressor, he conceded the following turn, showing three more Galina's Knights in hand. 
 
@@ -68,7 +68,7 @@ Again going first, this time Don had a nice distribution of land early, which he
 
 Brian had good early creatures but had to Recover the Zombie from an early combat trick (Stand/Deliver). Phyrexian Battleflies and Hooded Kavu completed his early forces. Mana short until the seventh turn, Brian finally drew his second Swamp and Annihilated the Soldier. From there, a Ravenous Rats (to get a Forest), a Scorching Lava on the Crow, and an Ancient Kavu to give additional heft to his assault put Don back on the defensive. Answers such as Samite Archer, Angelic Shield, and Shackles came in a trickle, easy prey for Zap and overwhelming forces. By turn eleven, it was over. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/876.jpg)
+![](https://i.ormos.uk/7c/30/7c30a27f6fddc1538fdd367ef77d610cc832170e2f87c925288accbd8cf606e8.jpg)
 
 Mr. Gallitz gave a very thoughtful (and completely unnecessary) apology to the author regarding the lack of real contest during the match. The author was, of course, simply grateful to get out of the bowels of the boat before 1 a.m. 
 

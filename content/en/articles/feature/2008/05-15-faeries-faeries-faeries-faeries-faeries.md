@@ -365,7 +365,7 @@ In our exuberance in exulting the exciting Faeries deck, perhaps we started off 
 
 ### So How Does Faeries Work?
 
-![Mistbind Clique](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistbind+Clique)
+![Mistbind Clique](https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg)
 
 At this stage, Faeries has slid into the more controlling half of the aggro-control style of deck. Where some previous versions of the deck played as many as eight 1/1 flyers for one mana, the current crop of decks run [Ancestral Vision](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) as their only "one-drop" and follow up with [Bitterblossom](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) (possibly the best card in Standard)... or, card advantage followed by card advantage. [Bitterblossom](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) allows the Faeries deck to produce threats without tapping mana on its own turn; should Faeries want to tap mana for creatures, essentially the entire army air force has flash, so [Mistbind Clique](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique), [Scion of Oona](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona), and [Spellstutter Sprite](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) can all come down during the opponent's turn. Of course there will be strategically and tactically devastating opportunities to play each of these... [Mistbind Clique](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) can be a [Time Walk](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) (or can remove the tribally stamped [Bitterblossom](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) from play when Faeries is low on life); [Scion of Oona](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona) can shorten a race *or* stymie a removal spell; and [Spellstutter Sprite](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) joins [Cryptic Command](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) and [Rune Snag](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag) as a set of effective permission spells, all helping to preserve the tempo of the game as Faeries chugs out threats and holds its position.
 
@@ -517,7 +517,7 @@ Faeries is the consensus deck to beat in the current Standard... If Alex Bertonc
 </div>
 </section>
 
-![Chameleon Colossus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chameleon+Colossus)
+![Chameleon Colossus](https://i.ormos.uk/bf/16/bf1637adaf7db7923936c4a498364d744df3021d518f2187283c3409de43ba6a.jpg)
 
 The next most decorated deck on the weekend was Green-Black Elves. A popular deck since the release of *Lorwyn* (thanks to archetype-making cards like [Imperious Perfect](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect)), Elves continues to combine the light disruption of a [Thoughtseize](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) with a powerful linear threat base. Two things to remember:
 
@@ -594,9 +594,9 @@ Daniel Samson nearly won the $5,000 day, coming in third behind the pair of Blue
 
 The most obvious card in the deck is [Wilt-Leaf Liege](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege). In case people didn't realize they should play with this guy, he hands +2/+2 to more creatures in this deck than I can easily count (and +1/+1 to the rest).
 
-![Wilt-Leaf Liege](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wilt-Leaf+Liege)![Heartmender](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartmender)
+![Wilt-Leaf Liege](https://i.ormos.uk/71/86/718634ab8f7f56d125876fba01366e09787e1c0187c19534b143633042120768.jpg)![Heartmender](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartmender)
 
-![Shield of the Oversoul](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+of+the+Oversoul)
+![Shield of the Oversoul](https://i.ormos.uk/34/09/3409ba6607915b6f5e2226e0306a7b011190362eba5be55f02b41a6451b17d2c.jpg)
 
 The less obvious one is [Heartmender](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartmender). Why is [Heartmender](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartmender) any good? With the numerous -1/-1 counters in this deck thanks to persist, [Heartmender](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartmender) (besides being a conditional 4/4 creature) can keep [Kitchen Finks](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) and [Safehold Elite](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safehold+Elite) going and going forever.
 
@@ -887,6 +887,6 @@ So there you have it. The entire gamut of possible Standard metagame choices? Pr
 
 ![Bitterblossom](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bitterblossom)
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
 Who'd a thunk?

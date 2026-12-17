@@ -45,26 +45,26 @@ archive_source:
   sha256: bb8a2eae5c2a65aec426ba5a7197eb360599529701d9bb59422d5634103fc324
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/QQ_Ochoa.jpg)
+![](https://i.ormos.uk/bc/00/bc00f503c2d5e8d5f09c86d9f95c9d386450af9b9c8a6b1c628c9bbd7d35b3ec.jpg)
 
 ***David Ochoa (17)**: Matej "Big Z" Zatlkaj* 
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/QQ_Rietzl.jpg)
+![](https://i.ormos.uk/ff/af/ffaf4ccc58a077c1444a6c3a97acebbb736fce023991e84995a4f36f975155ab.jpg)
 
 ***Paul Rietzl (16)**: Is Huey in the Top 25? ("He is not.") Well then Huey, obviously. That was easy.* 
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/QQ_Turtenwald.jpg)
+![](https://i.ormos.uk/d0/e2/d0e2e4f8bc2164ecdff325dcffba85713e0561805a89baf743da848e1fc03673.jpg)
 
 ***Owen Turtenwald (12)**: William "Huey" Jensen. But he'll have to wait six months for the points to balance out.* 
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/QQ_Stern.jpg)
+![](https://i.ormos.uk/ad/33/ad3354644d7aac8dda43beeebf65d87f3229c9522b364f5edaed65b9b0aa36fb.jpg)
 
 ***Jon Stern (25)** : Well the question SHOULD be "Who besides Huey..." so probably Sam Pardee.* 
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/QQ_Leyton.jpg)
+![](https://i.ormos.uk/e4/bb/e4bb52960243ff6ec072ec7d01d34b0095c48507081ea5093a68a1e7f4354dcf.jpg)
 
 ***Josh Utter-Leyton (2)**: Kenji Tsumura* 
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/QQ_Calcano.jpg)
+![](https://i.ormos.uk/75/9f/759fb22fb614da498137070e3769bad36e6705da7baf7a1be3eb07c171995619.jpg)
 
 ***Christian Calcano**: Valentin Mackl. He's gas. He just Top 16's every tournament.*

@@ -70,7 +70,7 @@ His brother, Joe Soh (a two-time National Champion himself), had made plans to a
 
 "I'm playing Mono-Black Devotion, the deck that I'm the most familiar and have most experience with," explaining his weapon of choice this weekend. Clearly still very much connected to the game despite a short hiatus, he earnestly shared with me that the mirror match is still a toss-up and has elected to play the full set of [Bile Blight](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) in the maindeck just in case the [Pack Rat](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s run wild on the opposing side. "[Bile Blight](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) is bad against larger creatures but since I have a good sideboard for the other matchups, I figured I should focus more on beating the mirror."
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Augermage)](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Augermage)
+[![](https://i.ormos.uk/3d/7a/3d7a8b773558c89d9553fb63b4e23f13c059669b287f313f8c26bc1be8a90bf2.jpg)](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Augermage)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bile+Blight)](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight)
 

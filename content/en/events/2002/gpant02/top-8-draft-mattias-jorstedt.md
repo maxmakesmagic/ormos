@@ -102,7 +102,7 @@ render_recovery:
   - Flash of Defiance
   occurrences: 43
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpant02/a868.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mattias Jorstedt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/96/90/9690a6e95a0989fd29d8c6220754295e3ec33c737244659239ccb696794c2a2a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mattias Jorstedt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 When opening up the first booster, Mattias was facing a real challenge, with quality cards Mindslicer, Wild Mogrel, Springing Tiger, Healer, and Aven Windreader. He decided for the Windreader, as it was the only blue card in the pack, believing as well that Kai on his left would take the Mongrel. Kai took the Painbringer as his first pick and was happy to recieve the Wild Mongrel as second pick. It showed later that both drafters on his left side (Kai Budde and Florent Jeudon, the top two of this tournament) went into green/black.
 

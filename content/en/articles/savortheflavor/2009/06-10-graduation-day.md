@@ -83,7 +83,7 @@ render_recovery:
 ---
 Listen up, troops. You are **Magic**'s elite force of fighting Vorthoses. You've survived **Magic**'s not-quite-one-year intensive training course, the Alara Elite Flavor Officer Trials—or "Shard Camp" as some of you planestompers call it—and you've become the world's experts on the flora, fauna, and folklore of those five collided dirt-sacks we call the plane of Alara. Through careful study of the cards of the *Shards of Alara* block, *A Planeswalker's Guide to Alara*, [Savor the Flavor](https://web.archive.org/web/20090610000000/https://magic.wizards.com/magic/magazine/Archive.aspx?tag=SavortheFlavoramp;description=Taste%20the%20Magic), [Magic Arcana](https://web.archive.org/web/20090610000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=arcanaamp;description=Arcana), and other voluminous venues of Vorthosian verse, *and* through your own plane-traipsing journeys and imaginations, you have attained an unsurpassed level of excellence in flavor knowledge and planeswalking preparedness.
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_shardCross.jpg)  
+![](https://i.ormos.uk/31/b1/31b1cb96cc03efb0f342b4f41f464ce89809f1ed285abcd5859494f3bf4b975e.jpg)  
 
 Today I will bestow on you the rank of Vorthos General, First Class. But before I do, you must take this graduation day exam, a final test of your Vorthosian expertise. Should you prove your merit, you will go down in history as one of the multiverse's most knowledgeable planeswalkers. Should you miss, say, three or more of these, you get to scrub all the gargoyles on the Shard Camp officer's tower. The *high* ones.
 
@@ -91,7 +91,7 @@ Ready, troops? Let's get started!
 
 Coatls
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_coatlCross.jpg)  
+![](https://i.ormos.uk/6b/23/6b23e9f86a05567d144cd158768f6a7da8ddf1bf09e1d78c12e1c54579ae48b6.jpg)  
 
 The word "coatl" is from the real-world language Nahuatl, language of the Aztecs, still spoken today in Central America. What does coatl mean in English?
 
@@ -103,7 +103,7 @@ The word "coatl" is from the real-world language Nahuatl, language of the Aztecs
 
 Reveal answer
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/stf/stf42_q.jpg"></td></tr><tr><td>Quetzalcoatl, the Mayan &quot;lord of life&quot; and King of Tula being &quot;consumed&quot; by a &quot;serpent&quot;.</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f9/42/f942752be9cb9b213034ac2c797b9dccfc95b77e36f54bbc09e075f0580a0f92.jpg"></td></tr><tr><td>Quetzalcoatl, the Mayan &quot;lord of life&quot; and King of Tula being &quot;consumed&quot; by a &quot;serpent&quot;.</td></tr></tbody></table>
 
 The correct answer is **A**. Although many people have associations of coatls as flying snakes ([as they are in **Damp;D**](https://web.archive.org/web/20090610000000/https://magic.wizards.com/default.asp?x=dnd/mi/20041209b)), "coatl" simply means **serpent** (or snake). The association with flying snake likely comes from the Mesoamerican deity Quetzalcoatl, symbolized as a feathered serpent. Coatls in Alara are Nayan snakes associated with the colors blue and green.
 
@@ -111,7 +111,7 @@ The correct answer is **A**. Although many people have associations of coatls as
 
 Kathari
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_screecher.jpg)  
+![](https://i.ormos.uk/dd/2a/dd2a337730a84b53b6a5238fb9e1dc7050e88848e199c1cb65b19e23873b8004.jpg)  
 
 The kathari are a race of buzzard-like bird humanoids that scavenge the death-choked realms of Grixis. The kathari's name was inspired by the Greek word *katharos*—meaning what?
 
@@ -125,19 +125,19 @@ Reveal answer
 
 The correct answer is **D**. *Katharos* means "**pure**" or "clean," and is related to the verb *kathairein*, meaning "to purify" or "to purge," and gave rise to our word "catharsis." That might seem like a strange association for a race of vulture-like aven, but their role on Grixis is actually often one of cleansing or purification, as you can see from this excerpt from *A Planeswalker's Guide to Alara*:
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_book.jpg)
+![](https://i.ormos.uk/e3/6c/e36c74c22f7bfaa9380164baee50ae01c45c7f2e24ac08ef1886453816ccb97c.jpg)
 
 > *This race of scavenger aven resembles a humanoid vulture: a black-winged creature with a bald vulture's head, but humanoid arms and legs. They circle the skies of Grixis, searching for sites of mass death in order to feed on the gristly remains before necromancers get their hands on them. Most kathari are greedy, screeching cowards, but are tolerated among necromancers and lich lords because of the belief that they purge bad luck from the dead.*
 > 
 > *Kathari practice a religion called Skive, founded on a fervent belief in a higher afterlife. Their scavenging habits go hand-in-hand with their religion, as they believe that cleansing the flesh from the bones of the dead is the only proper form of respect for the deceased, and the only way a soul will be free to enter the afterlife.*
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_kathariCross.jpg)  
+![](https://i.ormos.uk/7b/9b/7b9b93e622578fd88c68a054d9fe5cb8adfa2094a945fbd63e33ad03aaeb701b.jpg)  
 
 The punch line about the kathari name is that *Cathartes* is also a genus of vulture found in North and South America. Although that is what got us on the track originally, the *katharos* meaning gave rise to the world-building about their culture and beliefs. Handy!
 
 Alaran Creatures
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_valleyRannet.jpg)  
+![](https://i.ormos.uk/dc/30/dc301c83342548a3345135fef9f90be633c9c6fb64fc3ca9a760ce292496c503.jpg)  
 
 Every shard of Alara is a haven for many types of strange and exotic creatures. Which of these lists correctly matches five Alaran creatures to their native shards?
 
@@ -147,7 +147,7 @@ Every shard of Alara is a haven for many types of strange and exotic creatures. 
 
 Reveal answer
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_creatureCross.jpg)  
+![](https://i.ormos.uk/45/d4/45d4ad50086ace52ab9b99ff48b0b812cfd6b9e3f3e02673b0e52b681cc1a5d4.jpg)  
 
 The correct answer is **D**. [Incurables](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incurables) are Grixis ogres afflicted with a mutating disease. [Leotau](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leotau) are the hooved lion mounts of Bant. [Rannets](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rannets) are a type of gargantuan beast of Naya. [Thrinaxes](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrinaxes) are vicious reptilian predators of Jund. And [strixes](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=strixes) are owl-like aerial predators of Esper.
 
@@ -163,13 +163,13 @@ Which of these is *not* a social caste on the shard of Bant?
 
 Reveal answer
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_casteCross.jpg)  
+![](https://i.ormos.uk/15/ab/15ab94bdeac27196c3f3cbe243f430feb74fe32a4846ddcf83a1026f4ae6d29d.jpg)  
 
 The correct answer is **B**. **Sacred** is not a Bant caste, but the rest are. The Sigiled are those knights and heroes who have earned a sigil of patronage. The Blessed are the noble and ruling caste. The Sighted are the caste of highly ranked clerics, spiritualist mages, and seers. And Mortar caste are the majority of Bant citizens, of lower rank but still honored by all castes. "Unbeholden" is the term for Bant's rare law-breakers, or for those who would reject the caste system into which they were born.
 
 Etherium
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_esperCross.jpg)  
+![](https://i.ormos.uk/e5/be/e5beb00c38ec09fb5ab24f8b5e97410b7b085eb7b4688d637cab49502966979e.jpg)  
 
 Etherium is the æther-infused metal used on Esper to perfect the inherent flaws of organic life. Who invented etherium?
 
@@ -183,7 +183,7 @@ Reveal answer
 
 The correct answer is **E**.The inventor of etherium was the brilliant sphinx **Crucius**, now scorned as "Crucius the Mad." Again from *A Planeswalker's Guide to Alara*: 
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_book.jpg)
+![](https://i.ormos.uk/e3/6c/e36c74c22f7bfaa9380164baee50ae01c45c7f2e24ac08ef1886453816ccb97c.jpg)
 
 > *The sphinx Crucius was a seminal but controversial figure in Esper history. Esperites now revile the genius who brought etherium to the plane, thinking him to have disappeared or died years ago. But our researchers' evidence suggests that he may have been a planeswalker, and furthermore may have understood—and attempted to correct—Esper's plight.*
 > 
@@ -193,7 +193,7 @@ Etherium was invented long before Tezzeret became a planeswalker. [Sharuum the H
 
 Obelisks
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_obeliskCross.jpg)  
+![](https://i.ormos.uk/ed/4f/ed4fa8ad1932ca910622a4e04883d017e3aeb11338cd429ad192156f49c419c6.jpg)  
 
 Obelisks are tall, narrow, stone monoliths, prominent in ancient Egyptian architecture. In *Alara Unbroken*, to what purpose does Nicol Bolas put Alaran obelisks?
 
@@ -205,7 +205,7 @@ Obelisks are tall, narrow, stone monoliths, prominent in ancient Egyptian archit
 
 Reveal answer
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_maelstromNexus.jpg)  
+![](https://i.ormos.uk/0a/54/0a542314ad60847e9ac58bf32a4e31ffc5614d624df878f436c2879b06c96313.jpg)  
 
 The correct answer is **B**. Nicol Bolas's plan on Alara involves draining the mana of the shards into a massive mana storm, and he uses some of Alara's native obelisks to help him **channel mana into the Maelstrom**. Many of the obelisks of Alara have stood since before the Sundering centuries ago, perhaps used by ancient Alarans to focus and guide the plane's extant mana. The monuments may originally have focused mana of all five colors, but after the shards broke apart, they only channeled mana of three colors each. Many of the oldest and most powerful obelisks are hidden and forgotten to time, built over by modern architecture or buried under layers of accumulated sediment.
 
@@ -215,7 +215,7 @@ The flavor text of [Volcanic Submersion](https://web.archive.org/web/20090610000
 
 > *A dragon's death is almost as feared as its life. Old, dying dragons throw themselves into volcanoes, causing massive upheaval and widespread disaster.*
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_quote.jpg)  
+![](https://i.ormos.uk/75/b2/75b2e54e9788a422c51cd387afb8334a806f654761c757eb092ac31738844be0.jpg)  
 
 What is the name of this drastic, draconic phenomenon?
 
@@ -229,7 +229,7 @@ Reveal answer
 
 The correct answer is **C**. This desperate, violent act at the end of dragons' lives is called the **Shriek of Flame**. This passage from *A Planeswalker's Guide to Alara* was also referred to in [this Rei Nakazawa article](https://web.archive.org/web/20090610000000/https://magic.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/feature/19).
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_book.jpg)
+![](https://i.ormos.uk/e3/6c/e36c74c22f7bfaa9380164baee50ae01c45c7f2e24ac08ef1886453816ccb97c.jpg)
 
 > *Dragons don't go peacefully into death. When an ancient has become too feeble to defend its territory, it goes out with a bang. It finds an unstable volcano, flies high above the crater, then plunges directly downward in a shrieking death-dive, into the magma. This suicidal ritual is called the Shriek of Flame. The resulting pyroclasm is seen for miles around, and often, the volcano erupts as a result. Some lowland groups believe all volcanic eruptions are caused by the death of a dragon.*
 
@@ -241,7 +241,7 @@ Villages, cities, countries, and landmarks dot the shard-realms. Which of these 
 
 Reveal answer
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_bloodhallOoze.jpg)  
+![](https://i.ormos.uk/14/9a/149a69ffbad3376b7096f359a5e16927c4d11095664180a70f151bb2d58142d5.jpg)  
 
 The correct answer is **B**. The Bloodhall is a huge, sangrite-rich cavern sacred to Jund's human warrior-clans (and frequented by hungry slimes and oozes). Jhess is a free-wheeling, seafaring island nation off the coast of Bant. Kederekt is a necropolis of undead-afflicted, half-sunken manor houses near a greasy sea of Grixis. Vectis is a fortified human city on Esper built around central, soaring spires of etherium. The Sacellum (from the Latin, meaning "an unroofed space consecrated to a deity") is a kind of living cathedral in the jungle, the spiritual center of Naya's elf culture and home of Mayael, the Anima.
 
@@ -261,7 +261,7 @@ The original card [Rhox](https://web.archive.org/web/20090610000000/https://gath
 
 While the art of the original [Rhox](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox) depicted a quadrupedal beast covered in plates and horny growths, *its Tenth Edition* art showed it as a fully armored humanoid. [Rhox](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox) became a Rhino Beast during the Grand Creature Type Update, opening up the rhoxes as a sentient race in Alara.
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_rhoxCross.jpg)  
+![](https://i.ormos.uk/39/d2/39d2422b443e357df3b8abadc5dd1b83df95f8cd020d3f190cb02168c52ff52b.jpg)  
 
 Agents of Bolas
 
@@ -275,7 +275,7 @@ Beings throughout Alara have served as the eyes and ears of Nicol Bolas on the f
 
 Reveal answer
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_rakka.jpg)  
+![](https://i.ormos.uk/d0/9e/d09e2d429ee8006474e1923f617ff8c56770368044d627f477f5f0a2fbd57817.jpg)  
 
 The correct answer is **A**. The **Knights of the Reliquary**, an order of itinerant knights dedicated to studying ancient relics across the world of Bant (whose most famous member was the many-sigiled [Rafiq of the Many](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rafiq+of+the+Many)), were not an order that was infiltrated by Bolas—Bolas's main agents on Bant were the members of another knightly order, the Order of the Skyward Eye. He also operates through the ambitious Bant merchant Gwafa Hazid and the Jund elementalist, [Rakka Mar](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakka+Mar). And of course the demon-dragon [Malfegor](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malfegor) is Bolas's right-hand general on the shard of Grixis. Big points if you knew it wasn't the Split-Eye Coven, who are a group of Grixis witch-prophets quoted in the flavor text of [Bone Splinters](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters) (the Split-Eye witches were described in the Alara style guide, but trimmed out of the *Planeswalker's Guide*). They serve Bolas by spreading rumors of Grixis's future overflowing with delicious life energy, so as to motivate necromancers and lich lords to march on the other shards after the Conflux. 
 
@@ -299,6 +299,6 @@ I want to return to an earlier topic discussed in [this Savor the Flavor](https:
 > So, know I'm pretty late on the uptake here, but wanted to share my thoughts anywho.  
 >  --Alexander
 
-![](http://wizards.com//mtg/images/daily/stf/stf42_greenVsBlackCross.jpg)  
+![](https://i.ormos.uk/19/68/196846e080a6135bf9554a6d550b0c777187f01b2c9d30fcf8fa74266a5dfbbe.jpg)  
 
 Alexander's letter is a great and well-stated angle for green's variety of villainy. Although malicious, premeditated evil is generally out of flavor for green, green is home to some of the most large-scale and petrifying antagonists possible, which could certainly serve as the adversary in **Magic** stories. In a way, a mass of thallids or a rampant [Mycoloth](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycoloth) is a *scarier* antagonist than a sentient villain, like a scheming vampire lord, say. A vampire you could theoretically bargain with—you could appeal to his power-lust to buy him off in some way, do favors for him to get your loved ones safely out of his sights, or appeal to his vanity to trick him somehow. But none of those things work on a classic green monster, any more than they could work on a virus or a tornado. ("Hey, Mr. [Tornado](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tornado)—lookin' good today. I mean it, man—you're crushing it today. Hey, ah, speaking of crushing things—mind doing me a favor?") I'm still on the hunt for how green can be a true villain, but Alexander's got a good grasp on green's potential for agenda-free terrorization.

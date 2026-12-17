@@ -192,7 +192,7 @@ render_recovery:
 「いつでも貧乏、お金を貸してくれる人募集中」森田　雅彦です。  
 全6回、よろしくお付き合いください。
 
-![](http://www.wizards.com/sideboard/images/gpsap02/q967.jpg)![](http://www.wizards.com/sideboard/images/gpsap02/a928.jpg)  
+![](https://i.ormos.uk/40/94/4094c0d44d6ef664f792984260c489f5b46f8886df3e09e12dc7f2adfd7841ab.jpg)![](https://i.ormos.uk/40/52/4052241bb8707bf4ae238f7453747953a8ac4ecaae9bf8f05240708e87fefdd7.jpg)  
 
 ### ―――――　白　―――――
 

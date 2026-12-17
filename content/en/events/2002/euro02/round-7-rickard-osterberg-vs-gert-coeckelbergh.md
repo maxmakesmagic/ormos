@@ -55,7 +55,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/euro02/a910.jpg)
+![](https://i.ormos.uk/c0/b6/c0b69fc0678707c91979287d48f59e52a31ba960db789a05251bfc4212f58631.jpg)
 
 Both players drop lands early on until Rickard cast Words of Wisdom with an Island and a Tainted Wood he then cast Treacherous Wolf and ends his turn. 
 
@@ -73,7 +73,7 @@ After drawing, Coeckelbergh scooped.
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/euro02/a909.jpg)Rickard cast a Psychatog on his third turn, which was met by a more threatening Whispering Shade. Later on a Pardic Firecat joined the Shade as it served for one.  
+![](https://i.ormos.uk/66/f7/66f7b196b9516b4288960135e725cd95c873c7ab4984261397447c0a0030377a.jpg)Rickard cast a Psychatog on his third turn, which was met by a more threatening Whispering Shade. Later on a Pardic Firecat joined the Shade as it served for one.  
  He attacked with his Psychatog, which was blocked by the Firecat. 
 
 In response, Gert cast words of Wisdom discarded an Island for the tog and removed them from the game to kill the cat. Afterwards he cast Crippling Fatigue on the Shade. His next turn he cast Earsplitting Rats and discarded yet another Island. Gert attacked with his freshly cast Mad Dog which got blocked by the Dreamwinder. 

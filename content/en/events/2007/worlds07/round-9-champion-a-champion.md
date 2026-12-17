@@ -88,7 +88,7 @@ While the two players who sat down for the Round 9 feature match were not at the
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/R9Mihara.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Makihito Mihara concentrates intensely—but then, we've never seen him *not* concentrating intensely.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/cb/c6/cbc66a0750a39a92f8c2106dc4758c6547428f43bd210670a07183dfff4925b2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Makihito Mihara concentrates intensely—but then, we've never seen him *not* concentrating intensely.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Hron was on the play for the match, opening on turn-two Smokebraider. Not to be outdone, Mihara ran out a Squeaking Pie Sneak revealing Spiderwig Boggart. On his third turn Makihito attacked with the fear creature before playing a Ghostly Changeling. Hron, who had used his third turn to play a Ceaseless Searblades thanks to his Smokebraider, surveyed the board before opting to attack with the Searblades and play a Marsh Flitter. The life totals were 18-all when he passed the turn.
 

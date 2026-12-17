@@ -66,7 +66,7 @@ Remember this gem?
 
 If you haven't been playing since the dawn of forever, you might not have ever encountered it, but its lineage lives on in some more contemporary examples.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grand+Arbiter+Augustin+IV)](https://web.archive.org/web/20140517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Arbiter+Augustin+IV)
+[![](https://i.ormos.uk/a5/7a/a57ac30c3d52b6602772e3bc3bc9d6f8c0a76ea25f552247d18a79b6ef29cc33.jpg)](https://web.archive.org/web/20140517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Arbiter+Augustin+IV)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thalia%2C+Guardian+of+Thraben)](https://web.archive.org/web/20140517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben)
 

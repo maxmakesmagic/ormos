@@ -53,7 +53,7 @@ archive_source:
   sha256: 18e3bf8fc1e1fb2998186a7443bc37dfd3d5ab7fd3431651faceb39bf69e748d
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gplon03/a859.jpg)
+![](https://i.ormos.uk/78/78/787849336ac153a1e562e9a7e78bc74d5ab642c4e0a290586423946dd8bc9d71.jpg)
 
 Top 8, this is what the weekend has been all about. The field has been cut down from 525 players to just eight. These two are part of that privileged few and they know it. There’s a very relaxed atmosphere, a lot of early joking and jovialities. Josh Rider and Eivind Nitter have torn their way through the tournament playing almost exactly the same deck, WR Control. Their versions differ little, Eivind has the slight advantage main, having a fourth Astral Slide and two Wing Shards instead of Rider’s three Gempalm Incinerators, but after sideboarding the decks are identical.
 

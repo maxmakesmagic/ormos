@@ -77,7 +77,7 @@ render_recovery: []
 
 **[Crooked Scales](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crooked+Scales)** – *Mercadian Masques* rare. The obvious way that [Crooked Scales](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crooked+Scales) is rigged is that the controller can flip coins more than once, which made it pretty good in a Limited environment where a player could reliably scare up ten mana. However, it also takes advantage of timing rules; since the coin-flipping is part of the effect (instead of the cost), any regeneration or other responses must be decided on before anyone knows what the results of the coin-flipping will be. And because it has two targets, it's legitimate to activate the Scales and respond by bouncing your own creature, thus removing all of the downside from a bad coinflip.
 
-![Phage the Untouchable](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phage+the+Untouchable)
+![Phage the Untouchable](https://i.ormos.uk/b3/cf/b3cfc1d79c6ebd9a0d68138969948c75be534810d7341cf9fe1a4f792d4ab05f.jpg)
 
 **[Phage the Untouchable](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable)** – *Legions* rare. Before she became Untouchable, Phage was [Kamahl, Pit Fighter](https://web.archive.org/web/20081201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kamahl%252C%2BPit%2BFighter) sister [Jeska, Warrior Adept](https://web.archive.org/web/20081201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jeska%252C%2BWarrior%2BAdept). But after a series of events involving her death, the [Mirari](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari), [Braids, Cabal Minion](https://web.archive.org/web/20081201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Braids%252C%2BCabal%2BMinion), and the Cabal god Kuberr, Jeska was reborn as Phage and eventually battled [Akroma, Angel of Wrath](https://web.archive.org/web/20081201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroma%252C%2BAngel%2Bof%2BWrath) in the pits. You can see part of the battle if you put Phage and Akroma's cards side-by-side.
 
@@ -89,7 +89,7 @@ render_recovery: []
 
 **[Wormfang Crab](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormfang+Crab)** – *Judgment* uncommon. *Torment*'s Nightmare creatures took some resource from your opponent as long as they were in play. *Judgment* reversed the formula: instead of taking from your opponent, the Nightmares—both the blue Wormfang creatures and the red "Gorgers"—took some resource of your own as long as they were in play. [Wormfang Crab](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormfang+Crab) neglected an important clause that was quickly added with errata: *other than Wormfang Crab*.
 
-![Twincast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twincast)
+![Twincast](https://i.ormos.uk/ad/b5/adb58395ba01cb0c08b4c88e5d988e7129d2899b2f847aba505454dc0d704539.jpg)
 
 **[Twincast](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twincast)** – *Tenth Edition* rare. The distinct but related mechanics of copying spells and changing their targets have engaged in a sort of exchange program between red and blue over the years. Cards such as [Goblin Flectomancer](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Flectomancer) and [Wild Ricochet](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Ricochet) show that both colors continue to have a claim on both abilities under the right circumstances.
 
@@ -101,19 +101,19 @@ render_recovery: []
 
 **[Rustspore Ram](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rustspore+Ram)** – *Mirrodin* uncommon. [Rustspore Ram](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rustspore+Ram) represents a mechanical life form native to Mirrodin, and an angry one at that. Unlike many creatures depicted in their art as charging, it doesn't have trample or an especially high power. Instead, it takes out its anger on whatever Equipment gets in its way. The stacks on its shoulders spew rust-inducing spores, and the art clearly shows the swath of oxidation this beast—oh, excuse us, Sheep—has already carved.
 
-![Reborn Hero](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reborn+Hero)
+![Reborn Hero](https://i.ormos.uk/e9/ed/e9ed5b5be37a9e345744bdabdbbbdf81eed2f8e391a623287dc28d307b112987.jpg)
 
 **[Reborn Hero](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reborn+Hero)** – *Torment* rare. Here's some "rerun" trivia for you: did you know that "This was almost the first card to have "creatures blocked by ~this~ lose trample until end of turn," but simplicity ruled the day and it was replaced with "doesn't tap to attack," leaving enough room for its threshold ability in the text box." was the very first Card of the Day blurb?
 
-![Enduring Renewal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring+Renewal)
+![Enduring Renewal](https://i.ormos.uk/87/45/8745dd626769ccd3e98d64bdeace43d0a1d0930622a0273df088df0ec3888fda.jpg)
 
 **[Enduring Renewal](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Renewal)** – *Ice Age* rare. When [Enduring Renewal](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Renewal) was printed as a Timeshifted card in *Time Spiral*, R&D playtested it with [Soul Warden](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden) and [Wild Cantor](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Cantor) to see if it was too risky. Players did them one better, replacing Wild Cantor with [Saffi Eriksdotter](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter) and [Crypt Champion](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Champion) to generate infinite life.
 
-![Eternal Dominion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Dominion)
+![Eternal Dominion](https://i.ormos.uk/9d/55/9d55f94b9a92574675013b314a1594304b79f621b9786e7eafefa1f7a510b796.jpg)
 
 **[Eternal Dominion](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dominion)** – *Saviors of Kamigawa* rare. Two quick facts about Epic: 1) The playtest name for "Epic" was "All-In." 2) The teaser advertising campaign for *Saviors of Kamigawa* showed the art for Epic spells along with the question, "If you could only cast one spell for the rest of your life, what would it be?"
 
-![Rewind](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rewind)
+![Rewind](https://i.ormos.uk/be/77/be777270b287bd4b044fbfa6f5800040f5f242449fb7fb85cf6c2aa5e711bb16.jpg)
 
 **[Rewind](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rewind)** – *Urza's Saga* common. The "untap up to X lands" mechanic proved to be more powerful than R&D had anticipated. Once players combined it with lands that could generate more than one mana (like [Tolarian Academy](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy)), there were cases of people playing [Frantic Search](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frantic+Search) and not even bothering to draw and discard, just so they could untap lands.
 
@@ -137,7 +137,7 @@ render_recovery: []
 
 **[Mind Maggots](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Maggots)** – *Exodus* uncommon. [Mind Maggots](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Maggots) works very similarly to *Shards of Alara's* Devour mechanic. The only difference is that the maggots are devouring cards *before they're even played.* They must be hungry!
 
-![Genesis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis)
+![Genesis](https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg)
 
 **[Genesis](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis)** – *Judgment* rare. [Genesis](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) works wonders in a reanimation deck for two reasons. First, it works from the graveyard instead of being in play or in a player's hand where it's more vulnerable to attack. Second, if it runs out of targets, it can always return *itself* to be played again.
 

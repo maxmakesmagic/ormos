@@ -48,7 +48,7 @@ The longer I play **Magic** and the more I begin to understand the various eleme
 
 I’m always on the lookout for new views and directions in which we can stretch our coverage to entertain more people. We focus so much effort on the main event because that’s where the big boys and big money are, but with literally hundreds of games of **Magic** happening simultaneously in the building at any given time, that challenge is daunting.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/PublicEvents1.jpg)*A look inside the other half of the Hollywood scene -- the Public Events hall.*
+![](https://i.ormos.uk/bd/0b/bd0b2bce709d0246770f31082d29a23486c122822b38a13c4e40939db4177ae2.jpg)*A look inside the other half of the Hollywood scene -- the Public Events hall.*
 
 However, Ken brought up a point I’ve been thinking about a bunch recently: “There isn’t enough coverage on the *other* things going on at the Pro Tours.”
 
@@ -66,7 +66,7 @@ The simple answer is that Wizards has gone to great lengths to make sure that th
 
 I guess the real point I’ve been trying to make here is that the Pro Tour shouldn’t be regarded as a tournament—it’s an event. It’s more than just an opportunity for professional players to come vie for a prize. It’s an opportunity for players of all makes, desires, and skill levels to converge for four days of perpetual gaming bliss. The events always take place in areas that make for great getaways, too. We’re in Hollywood! I’m spending at least one day out on Ventura Beach, and am definitely heading down for an evening stroll on the 3rd St. promenade. Pro Tour–Berlin takes place during Oktoberfest. Valencia is effectively the San Diego of Spain. These are locations that everyone can enjoy even if **Magic** isn’t involved. But it is. Chocolate-coated chocolate.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/PublicEvents3.jpg)*Pick an event type, and it’s likely you’ll be able to play it in a Pro Tour’s Public Events space.*
+![](https://i.ormos.uk/6d/2e/6d2e5ca611c2928fd3830cf6e8fc75a50b8bef975769a20736a33a7ce4cf75c0.jpg)*Pick an event type, and it’s likely you’ll be able to play it in a Pro Tour’s Public Events space.*
 
 A **Magic** designer’s goal is to find new and exciting things to do, while still preserving the integrity of the game. They toil hard to come up with inventive ways to keep players interested in the game. The biggest tool they have available to them is all of you: the players. You are the target audience. Without players to use the cards, there’s no reason to make them. Your feedback helps shape mechanics, set themes, and even individual card design. You are the design team’s muse. Speaking with designers and reading about design has gotten me to start thinking about coverage in much the same manner. We don’t write for ourselves—we write for you. Without readers, these words are just symbols on a page. 
 

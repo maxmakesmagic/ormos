@@ -82,7 +82,7 @@ In order to learn more about *Dark Ascension* Limited, I took a minute to talk t
 
 ### David Ochoa
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/limited1.jpg)
+![](https://i.ormos.uk/05/e6/05e6b5df9cd774d084308a5929b20aedd9590b287ed88508df3f6a3afac3b4f9.jpg)
 
 *David Ochoa feels that white is the color to draft with *Dark Ascension* in the mix.* 
 
@@ -92,7 +92,7 @@ In order to learn more about *Dark Ascension* Limited, I took a minute to talk t
 
 ### Ben Stark
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/limited2.jpg)
+![](https://i.ormos.uk/b7/6f/b76f5a74e6165644febb34f55a1db4e9a0c27388f4c366ef3cca0f8b4ff59744.jpg)
 
 *Ben Stark's opinion on the modified Limited format is that, while aggressive decks are stronger, the unique archetypes are still there for players who find them.* 
 

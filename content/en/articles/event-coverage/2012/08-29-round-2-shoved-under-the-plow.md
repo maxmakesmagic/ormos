@@ -113,7 +113,7 @@ Juza 0, Kibler 1
 
 Here, the issue was that literally every hand he saw had a [Lake of the Dead](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lake+of+the+Dead) and no [Swamp](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s. Three straight times. He kept on the third hand and managed to draw the [Swamp](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) off the top.
 
-![Lake of the Dead](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lake+of+the+Dead)![Island](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+![Lake of the Dead](https://i.ormos.uk/91/b7/91b7b1f7137e592824ddc39f70c297b1d5f9677a165fb29cb194f7764753e70d.jpg)![Island](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
 
 *Not a combo.*
 

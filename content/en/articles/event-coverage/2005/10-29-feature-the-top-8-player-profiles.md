@@ -44,7 +44,7 @@ archive_source:
   sha256: 997df622c67ddb48cc37e3ae65a357eeba7a46b96a791cb26e8f18a151762133
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/top8_tsumura.jpg)*Kenji Tsumura* 
+![](https://i.ormos.uk/5b/fe/5bfee3ba1cc5fccffc936f243f31f6c91efb10d5fd8be36ca67b5d466a6b4f0f.jpg)*Kenji Tsumura* 
 
 **Kenji Tsumura**
 
@@ -71,7 +71,7 @@ Japan's Kenji Tsumura continued to live up to the Olivier Ruel-fueled hype from 
 
 **How did you prepare for the event? Who did you prepare with?** Went to Tokyo for three weeks and practiced with Itaru Ishida
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/top8_moreno.jpg)*Billy Moreno* 
+![](https://i.ormos.uk/aa/48/aa48179c21c908094cd7bfd21b7a69534c66258ed27dd7bcf2354c887657d5b7.jpg)*Billy Moreno* 
 
 **Billy Moreno**
 
@@ -98,7 +98,7 @@ Billy Moreno led a contingent of rising stars on their first trip to the Sunday 
 
 **How did you prepare for the event? Who did you prepare with?** Mostly testing on Apprentice and with friends in Austin. Former Austin Knight Burt Jones, Jeremy Jackson and Mason Peatross, Jason Krysak, and Nick West.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/top8_mcdaniel.jpg)*Chris McDaniel* 
+![](https://i.ormos.uk/f4/6c/f46c4d87a668ddbcc69a10d5d24850468b47204423e6e7a5b005aef6e1af4340.jpg)*Chris McDaniel* 
 
 **Chris McDaniel**
 
@@ -127,7 +127,7 @@ Chris McDaniel (a.k.a. Star Wars Kid) made the Top 8 of Champs one week earlier 
 
 **Did you make any side trips or visit any tourist spots while in LA?** No, I didn't even have a plane ticket until Thursday night.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/top8_ruel.jpg)*Antoine Ruel* 
+![](https://i.ormos.uk/d4/aa/d4aa24f47d686417e78cd880c4608deba9cf6a87b385222b6c9cee74238b6ad9.jpg)*Antoine Ruel* 
 
 **Antoine Ruel**
 
@@ -154,7 +154,7 @@ Antoine and Olivier Ruel made a deal to meet in the Top 8. The potential for the
 
 **How did you prepare for the event? Who did you prepare with?** Peset, my brother, the Dutchies
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/top8_fujita.jpg)*Tsuyoshi Fujita* 
+![](https://i.ormos.uk/b0/12/b012a7c6be11fc649b5a8a1c5520855858f9e580da2f8a99f40e99d4520e6b48.jpg)*Tsuyoshi Fujita* 
 
 **Tsuyoshi Fujita**
 
@@ -183,7 +183,7 @@ Tsuyoshi Fujita reached the Top 8 this weekend for the second straight event, an
 
 **Did you make any side trips or visit any tourist spots while in LA?** No. Between Japan and America is so far and \[I was\] very tired.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/top8_chang.jpg)*Chih-Hsiang Chang* 
+![](https://i.ormos.uk/2b/11/2b118e590a2758cbe14f912c8e8755f63c7b32b212a4fa2a64dd337eb1593106.jpg)*Chih-Hsiang Chang* 
 
 **Chih-Hsiang Chang**
 
@@ -212,7 +212,7 @@ Former Taiwanese National Champion Chih-Hsiang Chang stuck closer to the origina
 
 **Did you make any side trips or visit any tourist spots while in LA?** Prepared to go to Universal Studios.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/top8_tormos.jpg)*Ervin Tormos* 
+![](https://i.ormos.uk/44/7e/447e83dcbbcced9367f11761b8625512cefe0f16ca09e01c98bf29371ec7b1af.jpg)*Ervin Tormos* 
 
 **Ervin Tormos**
 
@@ -239,7 +239,7 @@ Not only was Ervin Tormos the third American player to make the Top 8 in L.A., h
 
 **How did you prepare for the event? Who did you prepare with?** CMU people who were qualified (Aaron Vanderbeek and Ben Peebles-Mundy) played some games and I watched. Ben told me about same deck on the plane so that was most of it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/top8_arita.jpg)*Ryuichi Arita* 
+![](https://i.ormos.uk/4e/ed/4eed810f81a3270327cade1472999d107341d304d00a0046681f86a07b77ccbb.jpg)*Ryuichi Arita* 
 
 **Ryuichi Arita**
 

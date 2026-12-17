@@ -85,7 +85,7 @@ There will be no decks served up quite as obviously in the new set. Will players
 
 That is the question Aeo Paquette is asking himself about Pro Tour–Columbus. The 19-year-old Canadian has made the Top 8 in both Pro Tours he has ever played, but he is unsure about which event he will be attending next. After making the Top 8 of Pro Tour–Amsterdam, Aeo -- a self-proclaimed "Professional Slacker" -- did not attend the next few events that he found himself qualified to play in. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/aeo_wtw.jpg)
+![](https://i.ormos.uk/f7/90/f790bd12e85fbd5a610c1b0c930cbd31585914d1f9e47ff554d8a5bba2c04f8f.jpg)
 
 “I didn't want to go to Kobe because it was far/expensive and I didn't test very much…I was starting to play less at the time," he explained. “After that I quit for several months. So I didn't go to the next limited PT that Herzog won 'cause I wasn't playing at the time.”
 

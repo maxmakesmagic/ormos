@@ -73,7 +73,7 @@ Answer:
 
 *[Battering Sliver](https://web.archive.org/web/20070129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battering+Sliver) art by Greg Staples*
 
-![Battering Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battering+Sliver)
+![Battering Sliver](https://i.ormos.uk/f3/c7/f3c75ec31cf3eb813c0ec090b31abff7790a83245c0894a9bec3a6773acc5750.jpg)
 
   
   

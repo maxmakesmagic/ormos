@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a476.jpg)*David Humpherys vs. Ryan Fuller*YMG （Your Move Game）の David Humpherys と ABU （AlphaBetaUnlimited.com）の Ryan Fuller 。昨シーズンのプロイベントでは ABU の躍進が目立っていたが、今シーズンに入ってからの YMG、特に Robert Dougherty と Humpherys の活躍は目覚しいものがある。 とはいえ YMG も ABU も Darwin Kastle 以外は、チーム戦以外でのプロツアーやマスターズでのタイトルを手にしてはいない。前回は Michael Pustilnik に Chris Benafel が惜敗したが、今回のサンディエゴマスターズでは互いに初タイトルのチャンスとなるわけだ。 Upheaval の Humpherys と No-Upheaval の Fuller 。まさに青黒コントロールだらけになったマスターズにおいて、結局アンチ Upheaval たるステロイドたちは勝ち残れずに本命デッキ同士の対決となった決勝戦。
+![](https://i.ormos.uk/33/0e/330e6fd80bdd48f154c0bb3b8ef45b0b1f5aaa8e41c98a4c09f47530e0e49a52.jpg)*David Humpherys vs. Ryan Fuller*YMG （Your Move Game）の David Humpherys と ABU （AlphaBetaUnlimited.com）の Ryan Fuller 。昨シーズンのプロイベントでは ABU の躍進が目立っていたが、今シーズンに入ってからの YMG、特に Robert Dougherty と Humpherys の活躍は目覚しいものがある。 とはいえ YMG も ABU も Darwin Kastle 以外は、チーム戦以外でのプロツアーやマスターズでのタイトルを手にしてはいない。前回は Michael Pustilnik に Chris Benafel が惜敗したが、今回のサンディエゴマスターズでは互いに初タイトルのチャンスとなるわけだ。 Upheaval の Humpherys と No-Upheaval の Fuller 。まさに青黒コントロールだらけになったマスターズにおいて、結局アンチ Upheaval たるステロイドたちは勝ち残れずに本命デッキ同士の対決となった決勝戦。
 
 どちらが栄冠を手にすることになるのか？
 
@@ -77,7 +77,7 @@ render_recovery:
 
 Fuller の手札が充実していき《サイカトグ/Psychatog》まで姿を現すに至って、Humpherys は決断を迫られる。すなわちただ待っているか、《激動/Upheaval》によるアクションをおこしていくかの 2 択。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a475.jpg)*Ryan Fuller*Humpherys が選択したのは後者だった。Fuller のデッキは性質上、タップアウトしようが《サイカトグ/Psychatog》を出すくらいのことが出来ない。それならばカウンターとの 1 ： 1 交換でいいだろうというつもりで 1 枚目の《激動/Upheaval》をカウンターさせた次ターン、特に出来ることのない Humpherys が思い切った動きを見せる。
+![](https://i.ormos.uk/9c/36/9c363ee5736af4e24af37a50668c53556d91562dbfe15b6c9c5f62c1493e53ce.jpg)*Ryan Fuller*Humpherys が選択したのは後者だった。Fuller のデッキは性質上、タップアウトしようが《サイカトグ/Psychatog》を出すくらいのことが出来ない。それならばカウンターとの 1 ： 1 交換でいいだろうというつもりで 1 枚目の《激動/Upheaval》をカウンターさせた次ターン、特に出来ることのない Humpherys が思い切った動きを見せる。
 
 場に展開した 3 枚の《硫黄孔/Sulfur Vent》をフルに使用して（《夜景学院の使い魔/Nightscape Familiar》によるコスト軽減も含めた上での）再び《激動/Upheaval》で仕掛けていく。ところが最初の《激動/Upheaval》は《対抗呪文/Counterspell》、 2 枚目は《記憶の欠落/Memory Lapse》でかわされてしまい無害な羊状態となってしまった Humpherys 。
 
@@ -130,7 +130,7 @@ Fuller の《嘘か真か/Fact or Fiction》をカウンターしたついでに
 
 Humpherys の読みどおり返しのターンで何もプレイしてこなかった Fuller だが、次なる《嘘か真か/Fact or Fiction》に対しての Humpherys の《嘘か真か/Fact or Fiction》は《記憶の欠落/Memory Lapse》されてしまい通ってしまうことに。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a474.jpg)*David Humpherys*これまた大したスペルは無かったのだが、ここで脅威になっているのが《セファリッドの円形競技場/Cephalid Coliseum》。これのおかげで Fuller は例え土地だらけであってもアドバンテージを積み重ねればいい事になっており、《排撃/Repulse》ばかりの手札の Humpherys は一気につらい状況になる。
+![](https://i.ormos.uk/31/a1/31a10a6c2b4dd5399764397f8d338389b01b51ca7dd9b9a6002dca35cec07ce3.jpg)*David Humpherys*これまた大したスペルは無かったのだが、ここで脅威になっているのが《セファリッドの円形競技場/Cephalid Coliseum》。これのおかげで Fuller は例え土地だらけであってもアドバンテージを積み重ねればいい事になっており、《排撃/Repulse》ばかりの手札の Humpherys は一気につらい状況になる。
 
 《嘘か真か/Fact or Fiction》が容易に通ってしまったことによって手札の弱さを露呈してしまった Humpherys 。土地、《ロボトミー/Lobotomy》－土地、《排撃/Repulse》、《対抗呪文/Counterspell》と分けるが、ここが攻め時と気づいた Fuller は遠慮なく《ロボトミー/Lobotomy》を手にしてそのままプレイ。自らの《夜景学院の使い魔/Nightscape Familiar》を《排撃/Repulse》してまで抵抗するも回避できず、残り手札が《激動/Upheaval》と《夜景学院の使い魔/Nightscape Familiar》だけになってしまった Humpherys は風前の灯に。
 

@@ -99,7 +99,7 @@ As the players sat down to draft at table one half of them were cringing from th
 
 Elijah Pollack and Mike Handfield could only shake their heads and laugh. "We have at least two players at the table last night who are extremely hungover," groaned Pollack. He looked around at the table and noticed the two small children - Tyler Blum and Derek Denholm. "And at least two players who can't drink for five more years."
 
-![Glacial Ray](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Ray)
+![Glacial Ray](https://i.ormos.uk/42/e0/42e008163446a9b3377ae8d6d30d328248f6e85f90a93ee57a9c37da6531ec21.jpg)
 
 Elijah Pollack had explained to me Friday that despite not having much Kamigawa draft experience he felt relatively confident since there were not any mechanics like Threshold or Affinity that dramatically changed the value of otherwise marginally playable cards. With Kamigawa Block, according to Elijah, you could take the cards at face value.
 
@@ -143,7 +143,7 @@ As they sat down, Jeff shook his head slowly as Mark tried to figure out the ext
 
 "I am trying to explain that I had no choice," pleaded Mark. "Are we still friends?"
 
-![Twincast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twincast)
+![Twincast](https://i.ormos.uk/ad/b5/adb58395ba01cb0c08b4c88e5d988e7129d2899b2f847aba505454dc0d704539.jpg)
 
 "I'm not even sure."
 
@@ -210,7 +210,7 @@ Mike had the first play of the game with [Kentaro, the Smiling Cat](https://web.
 
 [Kitsune Dawnblade](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Dawnblade) narrowly beat Mike's third land into play, which allowed Mike to play [Moonwing Moth](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonwing+Moth).
 
-![Charge Across the Araba](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Charge+Across+the+Araba)
+![Charge Across the Araba](https://i.ormos.uk/2c/b9/2cb9997164e324db29d32c6d80674be1334f1c433ab000afbc2a305102b83b1c.jpg)
 
 Elijah took Mike down to 17 and played out [Kami of Ancient Law](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) while Mike stayed stuck on three lands. "Come on deck," he muttered, understandably a little frustrated, and said he was reconsidering the wisdom of his mulligan.
 
@@ -476,7 +476,7 @@ Murray is playing mono-blue control and Mike has the deck that has been swarming
 
 Murray got off to a good start, with Condescend on Ravenous Rats and a [Jushi Apprentice](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice) with Annul for [Pithing Needle](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle).
 
-![Pithing Needle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pithing+Needle)
+![Pithing Needle](https://i.ormos.uk/5e/35/5e35e36db40339976ef591f4974e031ea6f803133ac88888d3fcf0428ec546cb.jpg)
 
 Rather that keep mana up on turn four, Murray played out Vedalken Shackles, missing his fourth land drop, and attacked Mike down to 19. Mike took the opportunity to Nekrataal the Jushi.
 

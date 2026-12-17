@@ -46,7 +46,7 @@ render_recovery: []
 ---
 A table full of Magic's stars sat down late Friday night—after many of them had played seven rounds of Extended in the Pro Tour—to booster draft *Onslaught*. Whichever of them manages to go 3-0 will walk away with $25,000.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a936.jpg)The table:  
+![](https://i.ormos.uk/71/d9/71d9951ee45a902e05e83b324dd0d5eb813ed967894fb100be4081a8a1655386.jpg)The table:  
  Eric Froehlich (USA)  
  Anton Jonsson (Sweden)  
  Jens Thoren (Sweden)  
@@ -74,7 +74,7 @@ Jonsson also took a [Barren Moor](https://web.archive.org/web/20021109000000/htt
 
 After the draft, the clear winners looked to be Thoren, Wise, and Shvartsman. Thoren had the amazing luck of having all the rares in his packs be both red and amazing; he first-picked [Starstorm](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm), [Menacing Ogre](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Menacing+Ogre), and [Butcher Orgg](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+Orgg). He was also passed a [Tephraderm](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tephraderm) that Froehlich took [Slice and Dice](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slice+and+Dice) over.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a933.jpg)
+![](https://i.ormos.uk/22/4a/224a58c40dae30240306ddb64cb92b4477a448eebc156587dbcefb0b152c2c9f.jpg)
 
 Wise was the only blue drafted at the table, which is much easier to accomplish in booster draft than in Rochester. There was just the right amount of blue cards in the card pool—enough to make his deck great, but not so many that someone got suspicious that it was underdrafted and switched into it. Wise ended up with two [Mistform Shrieker](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Shrieker)s, [Blatant Thievery](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blatant+Thievery), two [Meddle](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddle)s, and a [Clone](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone), among other goodies.
 

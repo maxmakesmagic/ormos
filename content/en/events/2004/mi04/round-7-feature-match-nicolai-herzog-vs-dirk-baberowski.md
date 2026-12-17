@@ -84,7 +84,7 @@ render_recovery:
   - Mind Sludge
   occurrences: 42
 ---
-![Nicolai Herzog](https://www.wizards.com/sideboard/images/mi04/fm5_1.jpg "Nicolai Herzog") It's Round 7, the first match of the day and the first match of this format (8th Edition Rochester Draft). Both players are in the 2 win/4 loss column so it's a battle to see who can start clawing their way back into positive territory.
+![Nicolai Herzog](https://i.ormos.uk/9a/d5/9ad519b9809abece6e2cd5b77a28567bacb69869f926ae90da0959d3099b85df.jpg "Nicolai Herzog") It's Round 7, the first match of the day and the first match of this format (8th Edition Rochester Draft). Both players are in the 2 win/4 loss column so it's a battle to see who can start clawing their way back into positive territory.
 
 ### Game 1
 
@@ -98,7 +98,7 @@ Nicolai got right into defense mode from the start for this one, playing out tur
 
 Dirk somehow again managed to claw his way back into the game, this time Naturalizing the Arena and playing out a Call of the Wild that hit a staggering number of creatures, many of them Craw Wurm-sized. But just as things were getting beyond Herzog's grasp a timely Eastern Paladin meant he had his own card advantage engine. It was down to racing and it wasn't entirely clear who held the advantage. Then disaster struck for Dirk; after reaping so much bounty from Call of the Wild he flipped over a Serpent Warrior that he definitely didn't want on his team at that point in the race. The resulting loss of 3 life didn't kill him outright, but he knew he was done for next turn and conceded the game with a chuckle at this turn of luck. 
 
-![Game 2](https://www.wizards.com/sideboard/images/mi04/fm5_2.jpg "Game 2")
+![Game 2](https://i.ormos.uk/3f/8a/3f8a1b33e9b5e048c0cbf2c296b3ffd328561a092713cfadf46b7db7a51a04bf.jpg "Game 2")
 
 ### Game 3
 

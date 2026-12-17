@@ -41,7 +41,7 @@ Before the players could start their game, a judge asked them for their decks, s
 
 The judges came back, and asked Raphael Levy for a statement regarding what had happened. After hearing his arguments, the judges came to the conclusion that the correct penalty for the offense was disqualification without prize for cheating and misrepresenting information to tournament officials.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/977.jpg)*Raphael Levy talks to Head Judge Mike Donais*
+![](https://i.ormos.uk/41/65/4165087db0ffec6f3a454d3c5f5d5a36d31eee76292d6c9d389b92fc86971cdb.jpg)*Raphael Levy talks to Head Judge Mike Donais*
 
 Head Judge, Mike Donais said of the disqualification, "Levy presented a deck to his opponent that did not reflect his decklist accurately. Levy had the 3 Urza's Rage in his main deck instead of his sideboard, as recorded on his deck list. When the judge took Levy's deck for a deck check at the start of the round, Levy picked up his sideboard and stated that there was an error. Levy stated that the 3 Urza's Rage reflected the same decklist that Levy used in Tokyo and were only three of the seven cards that Levy sideboarded in against his previous opponent. Because this would have given him an advantage against his opponent, who was also playing a Go-Mar deck, he was disqualified. Other facts, such as the changing of his story, affected my decision and led to the penalty that I gave him." An official DCI investigation is pending.
 

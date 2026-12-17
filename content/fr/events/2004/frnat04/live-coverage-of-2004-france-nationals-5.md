@@ -61,7 +61,7 @@ render_recovery:
   - Shrapnel Blast
   occurrences: 2
 ---
-![](https://www.wizards.com/sideboard/images/frnat04/qf1_1.jpg) Ce quart de finale n'inclut comme land basique que des montagnes : Damien Réaubourg joue en effet Mono Rouge Land Destruction alors que Pierre joue un deck gobelin dans une version un petit peu plus lourde que la version " classique ". Les deux joueurs jouent la carte " star " de ce top 8 : Arc Slogger.
+![](https://i.ormos.uk/5e/7a/5e7a46594f28dc13a0a4c10f6cc6575b034bbd6381e4ae469b5383dc062e106f.jpg) Ce quart de finale n'inclut comme land basique que des montagnes : Damien Réaubourg joue en effet Mono Rouge Land Destruction alors que Pierre joue un deck gobelin dans une version un petit peu plus lourde que la version " classique ". Les deux joueurs jouent la carte " star " de ce top 8 : Arc Slogger.
 
 Partie 1
 

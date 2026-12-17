@@ -175,7 +175,7 @@ render_recovery:
 ---
 今シーズンの開幕戦に彗星のごとくあらわれた熊谷弘一。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gputs02/992.jpg">&#10;        <i>グランプリ札幌王者の熊谷真一</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/83/c2/83c255e224934eb56370eef3a5a86ae725feacad12fedd0fa1e5cfe52a60cd5b.jpg">&#10;        <i>グランプリ札幌王者の熊谷真一</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 これこそ新星の新星たる所以なのかもしれないが、彼は DCI レーティングによる不戦勝、いわゆる Awarded Bye が無い状態でこの宇都宮の地へとやってきた。彼はいっさい Bye の無い状態からグランプリ札幌を優勝したことでその名を知らしめたわけだから、今回は前人未到の「No Bye からの GP 連覇」という大記録に挑戦してやろうというわけである。
 
@@ -230,7 +230,7 @@ render_recovery:
 
 もしも深井が《ファイレクシアの食屍鬼/Phyrexian Ghoul》あらため《鞘虫》を引きあて、そしてそれを何気無く展開してしまったのなら…そこには熊谷の《暴動/Insurrection》が待ち構えていたわけなのだが、幸運にも両陣営の《鞘虫》はライブラリーの底の方に眠っていたようである。もちろん、《暴動/Insurrection》一発で深井の致死量を満たすだけのクリーチャーが場に並んでいる状況は存在しなかったことも付け加えておこう。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gputs02/993.jpg">&#10;        <i>深井弘一</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/fe/25/fe253720a2931dc3c772a69eefe31ee4c9a2721c87502ca4a61260210d16eba9.jpg">&#10;        <i>深井弘一</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 とにかく、《暴動》には出番がまわってこなかったのだ。
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 The only two Americans in the tournament, and they find themselves paired against one another. Fortunately, it has less to do with conspiracy and more with their respective strong performances. Both need at least a win and two draws, so the loser will need to win out to make Top 8. It's looking good for Shvartsman, since Long was complaining that his draft was a disaster, and that he would need a lot of manascrews in order to win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfuku02/917.jpg)
+![](https://i.ormos.uk/0e/91/0e91c9b7d094d48370e3f2fe57b411560df587181fcd40486e97ea2eb2aa1cac.jpg)
 
 Shvartsman won the die roll and chose to kick off, seeing a hand of five lands, an Egg, and [Repel](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repel). He kept. Long started the beats with [Barbarian Outcast](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Outcast) and [Cabal Torturer](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Torturer). Shvartsman hid behind a [Mystic Zealot](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Zealot). [Reckless Charge](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge) let the Outcast come through for five, and then five more on the following turn. Shvartsman had made a [Soul Scourge](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Scourge) in the meantime.
 
@@ -61,7 +61,7 @@ Long did find a [Dirty Wererat](https://web.archive.org/web/20020218000000/https
 
 That was when Shvartsman topdecked [Whispering Shade](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispering+Shade). For a moment it looked like the end, but Long was ready with [Patriarch's Desire](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Desire). He also dropped Braids. Shvartsman had no play. He was at six. Long thought about going for an all-out attack, but held back. That let Shvartsman draw into his [Deep Analysis](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), which served up a very timely [Embolden](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embolden).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfuku02/918.jpg)
+![](https://i.ormos.uk/0a/2e/0a2e3a13fd1d1e8c8e8acf79119926beaf9aaf04df4126ccf830daa474caef21.jpg)
 
 Long decided it was time. He sacrificed Braids (needing all of his mana for his plan) and attacked all out. The Wererat got through, and Long hit threshold. Shvartsman showed him [Embolden](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embolden). Long frowned. His [Scorching Missile](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorching+Missile) only reduced him to one.
 

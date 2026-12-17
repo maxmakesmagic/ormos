@@ -81,11 +81,11 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-![](http://wizards.com//mtg/images/daily/sf/sf51_youTalkinToMe.jpg)  
+![](https://i.ormos.uk/64/8b/648b0a24b67bce8cf073990af4751c94d28674450357d003af0bfa8235078088.jpg)  
 
 During my recent visit to [U.S. Nationals](https://web.archive.org/web/20090811000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat09/welcome) in Kansas City, I had a particularly brutal turn with my [Uril, the Miststalker](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uril%2C+the+Miststalker) Elder Dragon Highlander deck. With a 7/7 Uril in play, a [Runes of the Deus](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runes+of+the+Deus) in my hand, and two defenseless opponents—plus the "21 general damage is lethal" rule in EDH—I had a choice: Who was I going to kill?
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uril%2C+the+Miststalker"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Uril%2C+the+Miststalker"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runes+of+the+Deus"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Runes+of+the+Deus"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uril%2C+the+Miststalker"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Uril%2C+the+Miststalker"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runes+of+the+Deus"><img alt="" src="https://i.ormos.uk/1e/32/1e32e889604245da5bfe64c46b955aeaeb26cdddb824979de83f781284087983.jpg"></a></div></div></td></tr></tbody></table>
 
 This happens a lot in multiplayer formats. At some point, the life totals get low enough and the armies big enough that you hold the fates of multiple players in your hands. Some decks include what I call "cannon combos"—instant-kill combinations that can only be aimed at one player at a time. [Uril, the Miststalker](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uril%2C+the+Miststalker) + [Runes of the Deus](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runes+of+the+Deus) and one other Aura is a sort of conditional cannon combo (in EDH as elsewhere), and I also saw [Grindstone](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grindstone) + [Painter's Servant](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painter%27s+Servant) running around out of [Arcum Dagsson](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcum+Dagsson) decks until [Grindstone](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grindstone) was banned from the format. When you have a button you can press to take any player out of the game, there's some pressure to consider carefully before you press it.
 
@@ -97,7 +97,7 @@ As I said during [Timmy Week](https://web.archive.org/web/20090811000000/https:/
 
 Yeah, I understand that knocking people out of the game is kind of the point. And I love attacking. But when I actually face the prospect of consigning someone else to sitting around for the next half hour? As a dedicated social gamer Timmy, I balk. It reminds me of the time my family dog growing up finally cornered one of the back-yard squirrels he'd been chasing after for years and had no idea what was supposed to happen next. I attack gleefully, but, like him, when I actually stand on the brink of victory, I tend to freeze. Except in my case, all too frequently, the squirrel comes back with a bazooka.
 
-![](http://wizards.com//mtg/images/daily/sf/sf51_bazooka.jpg)  
+![](https://i.ormos.uk/36/54/365497b0869b89cdbe6b4bb0c527dbf3099ee8c2c8bac32906901b26e5e255c0.jpg)  
 
 At the same time, I acknowledge that it's a good thing not everyone has this compunction. If nobody ever killed anybody, it would be like a game of **Monopoly** I played once with my little sister in which we floated each other loans when one of us ran out of money: *it would never end*. And that doesn't sound like much fun either. (It wasn't.)
 
@@ -115,7 +115,7 @@ The other format that dodges the dilemma in a different way is [Respawn **Magic*
 
 Who to Beatdown?
 
-![](http://wizards.com//mtg/images/daily/sf/sf51_entangler.jpg)  
+![](https://i.ormos.uk/df/9d/df9d5b170165bd2c2440cf6e41892c6244194665bf1df599fc6e482fb160592f.jpg)  
 
 OK, so let's say you're playing ordinary Free-for-All. There are still some methods I've seen people employ to help navigate the difficult choice of who to attack.
 
@@ -123,7 +123,7 @@ Perhaps the most common I've seen is the "fair share" method. "Yes, this turn I'
 
 Another way to "keep it fair" that I've seen more than once is just rolling a die. "Yes, I'm attacking you this turn. But it's not my fault—it was random!" This method takes the pressure of the decision off and eliminates any lingering feelings of doubt, but it slows things down just that little bit, and it probably won't actually assuage anybody's unhappiness that you attacked them. This could actually backfire in that regard; if you're choosing your victims randomly, you can't be predicted or bargained with, and that makes you more dangerous in the eyes of long-term planners. Unlike the "fair share" method, this is a fine way to decide who to kill as well as who to attack.
 
-![](http://wizards.com//mtg/images/daily/sf/sf51_standoff.jpg)
+![](https://i.ormos.uk/f1/dd/f1ddf71d0b6c8af6153a110993edb9b6389e2deacd0420188296f84c2fac5a00.jpg)
 
 It's also possible to take a more reactive tack. I've played with people whose entire multiplayer strategy is based on revenge. Some go all-out for even the slightest slight. Others keep it strictly proportional; eye for eye, point for point. Cannon combos that work at instant speed (like [Grindstone](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grindstone) + [Painter's Servant](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painter%27s+Servant)) are a great deterrent; the first one to attack you dies. There is, however, a limit to how long you can keep an entire table off your back that way, and eventually either you or they will probably break the standoff.
 
@@ -131,13 +131,13 @@ I've seen any number of other systems—more specific than "good politics" or "g
 
 The Only Way to Win Is Not to Play
 
-![](http://wizards.com//mtg/images/daily/sf/sf51_sleepingPotion.jpg)  
+![](https://i.ormos.uk/56/bb/56bb92d952c98faab9190bd6e12b4b808dd7fedda287a7763b655bf70a9e2338.jpg)  
 
 Confronted with the rich variety of options as to who to attack in a multiplayer game, some players inevitably conclude that the right answer is "no one." Whether it's an unwillingness to knock anyone out of the game, a fear of retaliation, or the need to keep your creatures back to deter possible attacks, sometimes you look around the board and decide that your dragon is just going to sit this round out.
 
 (Incidentally, I theorize that this is one of the reasons for newer players' frequent habit—infuriating to helpful Spikes—of declining to attack in duels. For many of these players, their first experience playing may well have been in multiplayer; even if it wasn't, that anxiety that something bad will happen to you or your creatures if you attack is pretty powerful. The funny part in my mind is that some classic friendly Spike tips to new or casual players—like "always attack" and "life gain is bad"—aren't universally good advice where multiplayer is concerned.)
 
-![](http://wizards.com//mtg/images/daily/sf/sf51_drinkUp.jpg)
+![](https://i.ormos.uk/22/8f/228f2bb3452f47f64ad77e0ec031e35c549991a5a62589e7731725958e19f9ef.jpg)
 
 There's a lot to be said for just not attacking, making no threatening moves. You don't make anybody angry or send them to sit on the sidelines, and you don't leave yourself open to a swing back. Whether it's through indecision, consideration, or cold calculation, you may find that sitting back and waiting looks like your best possible play. You may even find yourself, as I did [two weeks ago](https://web.archive.org/web/20090811000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/49), unwilling to deliver the coup de grace—and in my case, nearly swallowing a [Phage the Untouchable](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable) for my trouble.
 

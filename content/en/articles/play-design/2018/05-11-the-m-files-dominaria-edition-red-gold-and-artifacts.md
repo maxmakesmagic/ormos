@@ -84,8 +84,8 @@ Making *Magic: The Gathering* cards is an extraordinarily collaborative process.
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markglobus.jpg) MJG** – Mark Globus, product architect  
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_dougbeyer.jpg) DOUGB** – Doug Beyer, creative lead  
 **![](http://media.wizards.com/2016/images/daily/mfiles_alli_medwin.jpg) ALLI** – Alli Medwin, *Magic Online* editor  
-**![](https://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg) AP** – Adam Prosak, play designer  
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_kellydigges.jpg) KD** – Kelly Digges, lead writer  
+**![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) AP** – Adam Prosak, play designer  
+**![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg) KD** – Kelly Digges, lead writer  
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg) KEN** – Ken Nagle, set designer  
 **![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg) ABRO** – Andrew Brown, play designer  
 **![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_eriklauer.jpg) EVL** – Erik Lauer, co-lead set designer  
@@ -96,7 +96,7 @@ Making *Magic: The Gathering* cards is an extraordinarily collaborative process.
 **![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg) EEF** – Ethan Fleischer, lead exploratory designer  
 **![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_dellaugel.jpg) DEL** – Del Laugel, editor  
 **![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg) GSV** – Gavin Verhey, designer  
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_monsjohnson.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer
+**![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer
 
 * * *
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is a combination of Zoltan Boros & Gabor Szikszai's **[Kinsbaile Balloonist](https://web.archive.org/web/20080530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Balloonist)** from the *Lorwyn* set and **[Kinscaer Harpoonist](https://web.archive.org/web/20080530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinscaer+Harpoonist)** from the *Shadowmoor* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1601_pic1_en.jpg)
+![](https://i.ormos.uk/8c/ae/8cae9d1a7d26b8ae70ecf10a810c5f35a5244bb52111e7c144db1132f147621c.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BalloonHarpoon_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BalloonHarpoon_1024x768.jpg)  

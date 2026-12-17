@@ -154,7 +154,7 @@ This meant that he earned an invitation to all Pro Tours in the current season a
 </div>
 </section>
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki%2C+Mirror+Breaker)](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker)
+[![](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restoration+Angel)](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel)
 
@@ -186,7 +186,7 @@ Whereas [Archangel of Tithes](https://web.archive.org/web/20160827000000/http://
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murmuring+Bosk)](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murmuring+Bosk)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vulshok+Sorcerer)](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Sorcerer)
+[![](https://i.ormos.uk/1f/6c/1f6c68eeaaa12261205ac468ed96e6f4d328f695d0f76da5982087758e9ac911.jpg)](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Sorcerer)
 
 [Murmuring Bosk](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murmuring+Bosk) is in the mana base as a land that helps cast [Orzhov Pontiff](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Pontiff) and [Sin Collector](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector) while also tapping for green and white. There may not be any Treefolks in the deck, but four-color decks need all the fixing they can get.
 

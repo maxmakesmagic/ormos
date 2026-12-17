@@ -512,7 +512,7 @@ I was able to use the Clutch to take out a [Soratami Mirror-Guard](https://web.a
 
 ### Round Two
 
-![Sakura-Tribe Springcaller](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Springcaller)
+![Sakura-Tribe Springcaller](https://i.ormos.uk/d3/c0/d3c056c4d767e1bc823db0d8b23116d18db281b93be9d867699b7519a19b798f.jpg)
 
 My opening hand in game one was about as pretty as it gets:
 
@@ -578,7 +578,7 @@ I tried to stay in the game for a while and I had four or five turns to draw eit
 
 ### Summing Up
 
-![Shinen of Life's Roar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shinen+of+Life%27s+Roar)
+![Shinen of Life's Roar](https://i.ormos.uk/1d/3a/1d3a7aa3bf48976067ef742fb22f1662b095c2ed6529984688bdd7189d09c8f3.jpg)
 
 I do feel that without the [Cunning Bandit](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Bandit) in this game I would've easily won. With the Kannushi returning the [Nightsoil Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightsoil+Kami), the [Nightsoil Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightsoil+Kami) returning the Kumo, the Kumo returning the [Gibbering Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Kami), the [Gibbering Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Kami) returning the [Shinen of Life's Roar](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Life%27s+Roar)… the list is almost endless and there's no way any black-red deck can kill that many creatures and still stay in the game.
 

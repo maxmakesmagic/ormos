@@ -97,25 +97,25 @@ As always, I like to start my preview weeks by introducing the design team.
 
 **Ken Nagle (Lead)**
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_KenNagle.jpg)
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)
 
 There is no designer in the Pit more passionate about multiplayer formats than Ken, so the choice of who to lead this team was a pretty easy one. I'm pretty sure Ken would have designed cards for this product whether or not he was on the team, so we decided to make Ken's life easier and just put him in charge of the design. I think it's important to have your designers work on things that require different design requirements than normal to let them stretch their design muscles. I believe this product's design was good both for Ken as a designer and for all of you who are interested in purchasing this product.
 
 **Mark Gottlieb**
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_MarkGottlieb.jpg)
+![](https://i.ormos.uk/2c/91/2c91c356c244bac703be5454524033ba3e82399c4aa0766ca588b15370ade280.jpg)
 
 One of the things you'll learn, if you didn't already know it, is that the Commander format is very popular within Ramp;D. Mark was another Pit member whose Venn diagram of designer and Commander player overlapped, so he was a great choice for the team. I've talked about this before, but I'll repeat it as his work on this set plays up this odd attribute. Mark is a pretty wacky designer for a guy who spent years making sure everything worked within the rules. Now that he has handed off the Rules Manager baton to Matt Tabak, Mark can get down to the business of making cards that make the Rules Manager cringe.
 
 **Scott Larabee**
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_ScottLarabee.jpg)
+![](https://i.ormos.uk/ce/2c/ce2c01f6b41d58dd99064dcf0866c5ffb9b2a4af28307f6c38e3584127b77248.jpg)
 
 Scott has been at Wizards for a pretty long time. Why haven't you seen his name pop up more often? Because he doesn't work in Ramp;D. Scott is the program manager in Organized Play. He's the guy who makes sure all the Pro Tours run smoothly (the tournament itself, as opposed to the larger event). Why is a guy who runs tournaments on the design team? Think Venn diagram. Yes, Scott is a Commander player, and not in a little way. Besides playing Commander for years, Scott is also part of the rules team that makes decisions about the Commander format. For those unaware, Wizards neither started nor oversees the Commander format. We don't make the rules. We don't ban cards. We help enable players to play it, but the overseeing of the format is done by an independent group. Scott is the only Wizards employee in that group, so he seemed like a good choice to include on the design team.
 
 **Ryan Miller**
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_RyanMiller.jpg)
+![](https://i.ormos.uk/1b/e6/1be6726c717240b1a5368e24c38654f8b62141c4eb54a6d557ef3610cd66b2aa.jpg)
 
 Ryan, like me, is a Head Designer. The game he oversees is not **Magic**, but a game called **Duel Masters**. Now many of you probably are unfamiliar with this game. The reason for that is that it's only printed in one language and that language isn't English. **Duel Masters** is currently made exclusively in Japanese. While the game is made for the Japanese market, the vast majority of the design work is done in our offices. **Duel Masters** owes its origins to **Magic** but we'll save that story for another column. Anyway, Ryan is a very talented designer and **Magic** likes having good designs so making putting Ryan on a design team was a pretty obvious choice.
 
@@ -133,13 +133,13 @@ Commander is a popular multiplayer format, and Wizards wanted to create a produc
 
 To explain, let's start by going back to the last time we did this. The very first **Magic** novel ever published, back in 1994, was called *Arena*. In the book was a page you could tear out and mail in to receive two unique cards available only through this offer.
 
-![](http://wizards.com//mtg/images/daily/mm/mm146_bookCard1.jpg)  
+![](https://i.ormos.uk/e1/e5/e1e519ad3b27c4f52e6ae0cb0efb889cbeb3c528dc9c1a3a50c51db7259706f2.jpg)  
 
 Next came three books known the *Whispering Woods* trilogy (*Whispering Woods*, *Shattered Chains*, and *Final Sacrifice*), each with its own unique card:
 
-![](http://wizards.com//mtg/images/daily/mm/mm146_bookCard2.jpg)  
-![](http://wizards.com//mtg/images/daily/mm/mm146_bookCard3.jpg)  
-![](http://wizards.com//mtg/images/daily/mm/mm146_bookCard4.jpg)  
+![](https://i.ormos.uk/4f/6b/4f6be4592d7b870132896af59596d1c584b34e3880ba46c6095cd828e4ad1601.jpg)  
+![](https://i.ormos.uk/e5/81/e581e84f6ef7b24a407ec2e7ec11016e78716758d517ed392da0a75f4ce28813.jpg)  
+![](https://i.ormos.uk/e5/c9/e5c98671e64d890f8a9b4f1fe701ee9ad05366015a1e3349f154859581518e8f.jpg)  
 
 While most of the cards were on the weaker side, one, [Mana Crypt](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Crypt), proved to be a tournament-worthy card. Still, the book was sold through most book stores (in the United States, at least), so it was reasonably available to whomever wanted it—that is, if they were aware enough to know about the card and how to get it.
 
@@ -153,7 +153,7 @@ The card that actually caused all the problems wasn't one of the book promo card
 
 As you can see, [Nalathni Dragon](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nalathni+Dragon) was nothing special power-wise. The only really quirky thing about it was that it was the first, and last, red creature with banding. So why did it cause a fuss? Because if you wanted to get your hands on one, you had to fly to an event held in Atlanta, Georgia. (Remember that this predates eBay and other online sales sites; if you weren't there, it was almost impossible to get.) Finding a copy of a **Magic** book sold in your town might have been difficult, but it was doable. For most people, going to Dragon Con wasn't.
 
-[![](http://wizards.com//mtg/images/daily/mm/mm146_dragonCon.jpg)](http://www.dragoncon.org/)
+[![](https://i.ormos.uk/ef/1f/ef1f72fdce7e11244a72e65d0d2bb10581c520524462256185ef0885a8b768e2.jpg)](http://www.dragoncon.org/)
 
 The players were up in arms. Not so much because of [Nalathni Dragon](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nalathni+Dragon), but because of what it represented. What happens when the next one-of-a-kind, have-to-be-there-to-get-it card was on the power level of [Mana Crypt](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Crypt)? Clearly, being a promo card didn't mean you had to suck. One day the powerful promo and the impossible-to-get condition were going to overlap.
 
@@ -163,7 +163,7 @@ Note that the limiting of mechanically new **Magic** cards to products with boos
 
 It's interesting to note that a fixed product is a very different animal than a Dragon Con promo. Anyone who sells **Magic** has access to fixed products (with the caveat that not all product is translated into all languages for logistical reasons). Players who want to get their hands on a fixed product need not fly to Atlanta; they merely need to travel to their local store.
 
-![](http://wizards.com//mtg/images/daily/mm/mm146_nalathniArt.jpg)  
+![](https://i.ormos.uk/12/a0/12a057af99edcdb9f813b2fe1dce4a181dd6a7a9ff7cbd474792cec0a0d5a809.jpg)  
 
 Still, there was this divide between products that got mechanically new cards and those that didn't. The first product to cross the line was not ***Magic: The Gathering** Commander*, though. No, that honor belongs to ***Magic** 2010*. While the core set is sold in booster packs, before ***Magic** 2010*, no core set had mechanically unique cards. But Aaron Forsythe (the Director of **Magic** Ramp;D, for those who are new to this column) realized that new content is an important tool in design and made the decision to pull the core set across the line.
 
@@ -183,23 +183,23 @@ You would think that once I know what you want it's easy to provide it. That's n
 
 Let me start by defining my terms. In **Magic**, there are five colors.
 
-![](http://wizards.com//mtg/images/daily/mm/mm146_manaCircle1.gif)  
+![](https://i.ormos.uk/eb/c4/ebc40ac4bfbfb7c99ac50cd2962ad64c0272221e97b680e39f557b96a0d485a7.gif)  
 
 You can combine those five colors into ten different color pairs: five allied color pairs (meaning two colors that are allies with one another)...
 
-![](http://wizards.com//mtg/images/daily/mm/mm146_manaCircle2.gif)  
+![](https://i.ormos.uk/ed/13/ed13365b19889cd17490cc761910c332de1465fe5461f438417dadc8dde12881.gif)  
 
 ...and five enemy color pairs (meaning two colors that are enemies with one another).
 
-![](http://wizards.com//mtg/images/daily/mm/mm146_manaCircle3.gif)  
+![](https://i.ormos.uk/7c/77/7c7709baead0476f22734b65e0d5347bace8bc07b4066505f06b1db43eca2a37.gif)  
 
 You can also combine those five colors into ten different color trios. Five of those we refer to as arcs, in that they are three colors that are all next to each other on the color circle. Another way to think of an arc is a color and both of its allies. In *Shards of Alara*, the five arc trios were known as shards.
 
-![](http://wizards.com//mtg/images/daily/mm/mm146_manaCircle4.gif)  
+![](https://i.ormos.uk/21/80/2180a56359d5c28c6fb3cd6ef03c41fe6536fe6ea9bb457e2bdad3307e6ed481.gif)  
 
 The second five trios we refer to as wedges. These trios link a color with its two enemies.
 
-![](http://wizards.com//mtg/images/daily/mm/mm146_manaCircle5.gif)  
+![](https://i.ormos.uk/60/18/6018aa670ed35054773c4634cd1bc2198d7790d5895b6c168419f670301ca59c.gif)  
 
 Ever since the *Legends* expansion, multicolor cards have been part of the game. They've even been a major focus of three different blocks: *Invasion* block, *Ravnica* block, and *Shards of Alara* block. During that time, we've managed to make a lot of cards with color pairs. We've made some trios, but far fewer than the pairs. And when we do trios we tend to push more towards the arcs, because we tend to weigh allied colors stronger, in number, than enemy colors.
 
@@ -209,7 +209,7 @@ What all this means is that we've just done a lot less wedge cards than we've do
 
 **Magic** currently has eleven five-color legendary creatures ([Atogatog](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atogatog), [Child of Alara](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Alara), [Cromat](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cromat), [Horde of Notions](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horde+of+Notions), [Progenitus](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus), [Reaper King](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King), [Scion of the Ur-Dragon](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+the+Ur-Dragon), [Sliver Legion](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Legion), [Sliver Overlord](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Overlord), [Sliver Queen](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen), and [Karona, False God](https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karona%2C+False+God)). It has zero four-color legendary creatures. (I'd errata the [Nephilim](https://web.archive.org/web/20110606000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?type=+%5Bnephilim%5D%7C%7Csubtype=+%5Bnephilim) to be legendary in a heartbeat if I was allowed to do such a thing.) In three-color, it's doing pretty well with the arcs, but the wedges are woefully small in number.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sen+Triplets"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sen+Triplets"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Doran%2C+the+Siege+Tower"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sen+Triplets"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sen+Triplets"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower"><img alt="" src="https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg"></a></div></div></td></tr></tbody></table>
 
 What this means is that we're always hearing a desire for more wedge legends (and to a lesser extent wedge cards in general). Here's the problem. While I can throw one or two legendary multicolor creature in any random set, I can't do anything en masse unless the set has a strong multicolor theme. *Invasion* predates Commander. *Ravnica* block was focused on the ten color pairs. *Alara* block focused on the arcs. We just haven't had the multicolor set that could focus on wedge legendary creatures yet.
 
@@ -231,8 +231,8 @@ My preview card for today is Ken Nagle's take in trying to create a very similar
 
 Click here.
 
-![](http://wizards.com//mtg/images/daily/mm/gcxretrdfghniksfhjgsfg.jpg)  
-![](http://wizards.com//mtg/images/daily/mm/bvcrerdfghuoisldfdsfds.jpg)  
+![](https://i.ormos.uk/8a/e6/8ae61d122256be86508633fd1792abde9480bc441cf7532b37d81b5c81469c4f.jpg)  
+![](https://i.ormos.uk/4b/d2/4bd2b9fcddbdcd2541cb1d0acb0b0cc1cb3e54f9401f9a1914fb0dbdcee94598.jpg)  
 
 Ken made a few improvements. First he got the creatures from the graveyard, helping remove the card disadvantage. Second, he used cloning technology to at least copy one of the creature's abilities, allowing the second creature to mostly buff up the power and toughness. And, as I promised above, it's a wedge legendary creature. I hope all the Johnnies (and some of the Timmies) have fun with this card. When I finally get around to building a Commander deck, this is one of the cards I'm eyeing for my general.
 
@@ -241,4 +241,4 @@ That's all I got for today, but join me next week when I finally talk about colo
 Until then, may you dream of awesome wedge legendary creatures.
 
   
-[![](http://wizards.com//mtg/images/daily/features/Banner_NPHArticleFooter_GameGeneric.jpg)](https://web.archive.org/web/20110606000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)
+[![](https://i.ormos.uk/ec/eb/eceb257f1070ba6e35c980e983966e5de8cbbe188fc3bdce076cadbd4b7cabd7.jpg)](https://web.archive.org/web/20110606000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)

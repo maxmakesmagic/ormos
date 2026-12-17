@@ -54,13 +54,13 @@ Across the table talk, Donnie cast Hypnotic Cloud, forcing Kyle to discard a Rad
 
 Kyle Rose 1 - Donnie Gallitz 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/750.jpg)*Donnie Gallitz*
+![](https://i.ormos.uk/a3/d5/a3d5a9e5dc7b77d4d8fd1427634690984d288be01651d0ebbcb29c7ba6caf012.jpg)*Donnie Gallitz*
 
 Donnie played a swamp and two mountains, and Kyle a forest, mountain, and island before the first spell was cast, Kyle's Pincer Spider. Donnie has a Trench Wurm on his fourth turn, and Kyle played a swamp and passed the turn. Donnie attacked with the Wurm and played Kavu Scout, while Kyle merely played another forest and passed the turn again. Again Trench Wurm hits him, and then Donnie played his Zombie Boa. Kyle played a second mountain and kicked an Illuminate at the Zombie Boa, only to find out the kicker is much more expensive than he remembered. Donnie attacked with his 3/3 black creatures, and Donnie played another 3/3 Black creature, and Kyle conceded a game that was lost a while before, with a hand filled with cards that apparently "do nothing."
 
 Kyle Rose 1 - Donnie Gallitz 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/751.jpg)*Kyle Rose*
+![](https://i.ormos.uk/0e/49/0e49c18f0f3deedfd093e81adfd342456c0064ff3cd126695f9a7b91580ee882.jpg)*Kyle Rose*
 
 "I don't understand how this deck can ever do nothing," Kyle remarked while sideboarding for game three. Donnie is just happy that he got a game in there, at the worst he won't feel embarrassed when the score goes in. Table talk continues as to what either of them ought to play in the Extended portion the next day, but then the shuffling is done and the fight goes on. Kyle has decided to play first, and he starts with a forest again. Donnie plays swamp and has nothing, while Kyle diversified his mana with Shivan Reef and a Fertile Ground on his forest.
 

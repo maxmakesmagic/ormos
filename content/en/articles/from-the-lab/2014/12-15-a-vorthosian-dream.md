@@ -252,7 +252,7 @@ Some readers decided to go back in time a bit further. Raymond Hickey III chose 
 
 "A story from *Magic*'s past—there are so many, and some much larger than others," he wrote. "My ultimate choice was a section of a much larger story. I've chosen the ascension of Crovax from tormented noble to Evincar of Rath."
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crovax+the+Cursed)](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crovax+the+Cursed)
+[![](https://i.ormos.uk/bd/21/bd21d9dae05ce0e1586917d70255f9c604f8845b6462d40d142545d29113a3e9.jpg)](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crovax+the+Cursed)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ascendant+Evincar)](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascendant+Evincar)
 

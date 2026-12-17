@@ -74,7 +74,7 @@ The goal of [The Lexicon](https://web.archive.org/web/20040329000000/http://arch
 
 Over time, in **Magic**, "chimeric" has come to mean "an artifact that can become a creature"; compare to [Chimeric Idol](https://web.archive.org/web/20040329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimeric+Idol), [Chimeric Sphere](https://web.archive.org/web/20040329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimeric+Sphere), [Chimeric Staff](https://web.archive.org/web/20040329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimeric+Staff).
 
-![Auriok Glaivemaster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auriok+Glaivemaster)
+![Auriok Glaivemaster](https://i.ormos.uk/9a/b9/9ab99da09f4eb87f985af6e51169ba6471f2d2afec503936a4ee24d8615b2976.jpg)
 
 **glaive**  
 *noun, archaic* 
@@ -105,7 +105,7 @@ Over time, in **Magic**, "chimeric" has come to mean "an artifact that can becom
 1.  A big-game hunter.
 2.  A guide for big-game hunting.
 
-![Shunt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shunt)
+![Shunt](https://i.ormos.uk/ea/11/ea113d9de9ea913523fea6d4f42fb80d515d1806fc98f4e2f377f037dc7a3618.jpg)
 
 **shunt**  
 *transitive verb* 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 6446b4032b10d0ac147d80337d3bae3358546b9c0c14fe9212af8d0a2c427ff2
 render_recovery: []
 ---
-![Sparksmith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparksmith)
+![Sparksmith](https://i.ormos.uk/b7/14/b71403b9d189ab647e55dafdb8a9b0e601375cda3ca8b0376be4effaa78135a1.jpg)
 
 Most of the North American players coming to European GPs are playing or intending to play in the Master Series. Here we have a different case. In spite of the fact that he was a double GP winner in the 70's, no one expected Vienneau to make the trip to Copenhagen. But as he was on holiday in Europe he decided to make a stop to Denmark before he flies back home. His opponent is Tiago Chan, an experienced GP player who finished several times in money and is a PT player too.
 

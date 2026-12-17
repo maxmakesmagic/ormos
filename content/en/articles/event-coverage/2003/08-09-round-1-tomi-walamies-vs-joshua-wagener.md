@@ -44,7 +44,7 @@ archive_source:
   sha256: 9579f465380418257e1556fffa66634b29a20fc936111b060d2bff6b693ddc04
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a584.jpg)
+![](https://i.ormos.uk/18/db/18dbcb586f5f98f227367e2ee0b35201bfa191cd96c6e897fc3960d14f16b52d.jpg)
 
 Tomi Walamies and Josh Wagener are the captains of their respective countries squads this weekend. They are the National Champions. Tomi Walamies has the Pro Tour pedigree that you look for in these situations and directed his team through the draft with only a few minor stumbles.
 
@@ -89,7 +89,7 @@ Tomi – 1 Josh – 1
 
 *Meanwhile...*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a585.jpg)*Gabe fell to Tuomo in two straight but the American promised to even the series tomorrow.* 
+![](https://i.ormos.uk/20/27/2027aefc884aedf9fe8e25c969791b1825bae1873d092089cd724fd4cd9a145e.jpg)*Gabe fell to Tuomo in two straight but the American promised to even the series tomorrow.* 
 
 *Game 3 was looking like a waste of time for the champs as Justin was under the gun in his second game. He had a mediocre looking board while Arho had monsters—including [Kilnmouth Dragon](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kilnmouth+Dragon). Arho cast [Rush of Knowledge](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Knowledge) and the Americans groaned. Rather then let him draw seven, Justin used [Skirk Alarmist](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Alarmist) to flip up [Skinthinner](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinthinner) and kill the dragon. Arho still drew six cards but his dragon was dead.*
 
@@ -118,7 +118,7 @@ Tomi played an [Unspeakable Symbol](https://web.archive.org/web/20030809000000/h
 
 *Meanwhile...*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a586.jpg)*Justin announced that he was somehow victorious and the burden of the USA team went squarely on Josh's shoulders.*  
+![](https://i.ormos.uk/d7/e1/d7e1dfd17751b53dbb818785416088471dd9f3794f2b47382eb77f9d5da6cb90.jpg)*Justin announced that he was somehow victorious and the burden of the USA team went squarely on Josh's shoulders.*  
  Tuomo – 2 Gabe – 0  
  Arho – 1 Justin – 2
 

@@ -62,7 +62,7 @@ Law – 1, Lagges – 1.
 
 ### Game 3
 
-![Nantuko Husk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)
+![Nantuko Husk](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)
 
 With so much on the line neither player wanted to lose due to a lack of land and both players mulliganed to 6 cards. John began with a [Festering Goblin](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin), a morph and a 5th turn [Prowling Pangolin](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prowling+Pangolin). Law was ready with the super blocker – [Crypt Sliver](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Sliver), a [Nantuko Husk](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) and a morph of his own. Lagges tested the waters as he could not justify attacking into a husk and a regenerator so all he could do was send the [Festering Goblin](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin) which went unblocked in the first few turns, so as not to lose the sliver.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: e150f1ad2c841c7de4f2c2dfd37e97a3af11e2d949a4633700f5f39a1e4cc48a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/dr1_1.jpg)
+![](https://i.ormos.uk/9e/31/9e31a64b5582eb8d485f7962b265c0fef24adb691243448f33ab6c09bea2cd3f.jpg)
 
 Both of these teams were undefeated going into the round, the dutch team being 8-0, and the germans having only a draw to detract from their record. The german team consists of Dirk Hein, fresh off a GP Madrid Top 4, GP Genova winner Reinhard Blech and former European champion David Brucker. On the Dutch team are the two lesser-known Cornelissen brothers Stijn and Jesse, and former World champion Tom van de Logt.
 
@@ -86,7 +86,7 @@ Tom's Darksteel booster had [Leonin Battlemage](https://web.archive.org/web/2004
 
 The fifth Darksteel booster had a Vulshok Morningstar for Jesse, who was deliberating taking Screams From Within instead. This left [Barbed Lightning](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbed+Lightning) for Brucker, [Leonin Bola](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) for Blech and [Arcbound Slith](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Slith) for Hein. A [Tangle Spider](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Spider) and Screams From Within went into Stijn's deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/dr1_2.jpg)
+![](https://i.ormos.uk/f9/34/f93446f6f8c74e50952d8001f64065449ec3c063d81de0eddb3ed6d4ef018b6b.jpg)
 
 The final booster had a very interesting pick for Hein as [Razor Golem](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem), [Tangle Golem](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem) and Test Of Faith were all opened by Brucker. Brucker took a [Quicksilver Behemoth](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Behemoth), Reinhard a [Leonin Bola](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola). Hein was adamant about taking [Razor Golem](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem) over the powerful instant, and the others agreed. This left [Tangle Golem](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem) for Stijn, and [Chittering Rats](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) for Jesse. Van de Logt was happy to get the Test Of Faith.
 

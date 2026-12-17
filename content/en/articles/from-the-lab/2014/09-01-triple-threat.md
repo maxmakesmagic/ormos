@@ -103,7 +103,7 @@ As I thought about which creatures to include in the deck, my mind drifted back 
 
 First in line is [Soltari Champion](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Champion). Every time it attacks, it gives all your other creatures +1/+1. That means that when you attack for the fourth time all your other threats will be receiving an extra +4/+4 thanks to the repeated triggers. It's also sure to survive combat thanks to shadow making it effectively unblockable.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fury%20of%20the%20Horde)](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fury%20of%20the%20Horde)
+[![](https://i.ormos.uk/2d/4c/2d4c76a0e07a8fbd947e6787557386f8ac2a6198cb4c2bb09934b3aae2aa5b20.jpg)](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fury%20of%20the%20Horde)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soltari%20Champion)](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari%20Champion)
 
@@ -183,7 +183,7 @@ The reason I bring this up is that the experience ingrained into my brain the fa
 
 Unfortunately, the only options there are the unreliable [Stomping Slabs](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Slabs) and the expensive [Cinder Storm](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinder+Storm). That won't do at all. While looking at larger and smaller amounts of damage, I stumbled upon the perfect card: [Goblin Grenade](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade). It deals a massive amount of damage for just one mana, and like Howl of the Horde it requires you to have creatures in the deck.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin%20Grenade)](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin%20Grenade)
+[![](https://i.ormos.uk/c4/8e/c48eddb797c5cfa699025ffd978eeb060fa5de0ec19a3f08c29910a429215c8b.jpg)](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin%20Grenade)
 
 Unfortunately a tripled [Goblin Grenade](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade) is only 15 damage. A second Grenade could finish the job, but drawing two out of four copies isn't something you can rely on. There are two ways to get around this. You can skirt the "drawing" part by using cards to search your library, or you can get rid of the "four copies" bit by finding similar cards that will work. In this case, the second option is pretty easy.
 

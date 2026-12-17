@@ -44,7 +44,7 @@ archive_source:
   sha256: 25bfa0ee84ad59edb6f29b18ae9287ebf86a4af9831a144d70ad66f0446f2921
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/599.jpg)*Thomas Bisballe*
+![](https://i.ormos.uk/e7/19/e719d55cde66abb7abf57fc335189d2b692bc273bb1b341cf734e481891c40ea.jpg)*Thomas Bisballe*
 
 With the tenth round well underway, we managed to drag Thomas Bisballe away from the trenches for a few moments to ask him some questions about his first Pro Tour head judging experience. The Danish Level 4 judge found out eight months ago that he would be Barcelona's head judge and has since then been preparing himself for the three day extravaganza.
 

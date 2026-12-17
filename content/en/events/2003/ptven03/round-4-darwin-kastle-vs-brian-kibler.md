@@ -74,7 +74,7 @@ render_recovery:
   - Silklash Spider
   occurrences: 25
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a944.jpg)
+![](https://i.ormos.uk/b5/a1/b5a17737e67fa938257fca71a9307ce36b4b5906c8c01534b71f199a5d8ddac6.jpg)
 
 Before his round 4 feature match began, Darwin Kastle explained to me that during playtesting Rob Dougherty had nicknamed the deck Kastle was running "Spawn of Kibler," which was particularly ironic since Brian Kibler was Kastle's opponent this round. Kastle wouldn't tell me exactly what was in the deck, or what his name for it was, because he wasn't sure if Kibler knew what exactly he was playing. That meant I got to guess along with Kibler as the match developed.
 
@@ -90,7 +90,7 @@ However, that's when Kastle showed me just how appropriate his deck's name reall
 
 Between games Kastle explained that his name for the deck was "The Claw." Not surprisingly, Kibler preferred "Spawn of Kibler."
 
-![](http://www.wizards.com/sideboard/images/ptven03/a946.jpg)
+![](https://i.ormos.uk/8d/2f/8d2f10eab0de3bd459cd041536d2d97a6f9b86b4f6f398cc885026e0656bfda4.jpg)
 
 In Game 2 it was Kastle's turn to burst of the gates with Wirewood Elf and "veggies," but unlike Kibler in game 1, Kastle actually had some gas to follow up with: turn 4 Rorix. Kibler did have a Pacifism for Rorix, but Kastle had a Naturalize for the Pacifism*and* he had another 14/14 Kilnmouth Dragon. Meanwhile Kibler couldn't find the fourth land he needed for Explosive Vegetation ... with 20-power worth of dragons versus a mana-screwed opponent, Kastle was somehow able to pull it out.
 

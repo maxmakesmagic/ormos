@@ -95,7 +95,7 @@ Others are complicated implementations of ideas that could be made into cards mo
 
 **Concept:** A wizard summons a bolt of lightning.
 
-![Lightning Bolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
 The lightning bolt spell is one of the most classic expressions of wizardly power in fantasy. The idea of calling lightning down from the sky with one's own personal power to cause destruction is intoxicating. Of course, **Magic**'s [Lightning Bolt](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) is famous not only because it is a simple and resonant expression of a fantasy concept. It also happens to be very powerful. When I started playing **Magic** in 1997, starting the game off with a [Lightning Bolt](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) to my opponent's face just felt awesome. Later, I learned that I could save it to kill my opponent's creatures. [Lightning Bolt](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) was a strong constraint on early tournament **Magic**; creatures needed to be extremely efficient or have 4 toughness to be widely adopted.
 
@@ -105,7 +105,7 @@ We've tried to capture the magic of [Lightning Bolt](https://web.archive.org/web
 
 **Concept:** An army goes on a righteous crusade.
 
-![Crusade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crusade)
+![Crusade](https://i.ormos.uk/51/d9/51d9f235139f6b01d6cddb8f824b566ec6bd25b7fccfc85ae07be373095cf93e.jpg)
 
 The top-down concept here is spot on. When someone calls a crusade, every righteous warrior gets a little more excited. Only white creatures get to go on crusades, so the card invites players to build a deck just for it and include only white creatures. The unfortunate thing is that if your opponent has some white creatures around, they get just as excited by the [Crusade](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade) as your own creatures do. Making your own creatures bigger is fun; making your opponent's creatures bigger is a downer.
 
@@ -117,7 +117,7 @@ However, *Urza's Saga*'s [Glorious Anthem](https://web.archive.org/web/200906190
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Glorious Anthem" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Glorious+Anthem"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Glorious Anthem" src="https://i.ormos.uk/fb/39/fb394def9800f8b3ae93c19dfec95fe39b2d259024743f865ea852ae9b5af78e.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Personally, I feel like the transition to Glorious Anthem from [Crusade](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade) was not without cost. As a player who grew up with [Crusade](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade), I find it a little jarring every time Glorious Anthem buffs an army of nonwhite creatures. As a developer, I enjoy the deck-building direction provided by [Crusade](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade)'s requirement that the creatures be white. If history is any indication, we won't stop making new implementations of this concept. Perhaps one of them will address this issue.
 
@@ -125,7 +125,7 @@ Personally, I feel like the transition to Glorious Anthem from [Crusade](https:/
 
 **Concept:** A spell that destroys another wizard's mind.
 
-![Mind Twist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Twist)
+![Mind Twist](https://i.ormos.uk/9e/a4/9ea4a4c9abf62539ca12bfdf2d82e14101b682e5157b046ee8e8fb2e6b80b039.jpg)
 
 Human beings value their intelligence. The idea of magical effects that alter or destroy someone's mind is classic because of how frightening it is to think of one's ability to think taken away. [Mind Twist](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist) expresses this idea across by forcing a player to discard their cards. A card that causes you to merely choose and discard cards might feel like it was forcing you to forget something, but [Mind Twist](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist) precludes that by making the discards random, as though the caster of the [Mind Twist](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist) is haphazardly tearing bits out of your memory.
 
@@ -137,7 +137,7 @@ I had not yet joined Wizards of the Coast when *Morningtide* was released, and a
 
 **Concept:** A baby dragon.
 
-![Dragon Whelp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Whelp)
+![Dragon Whelp](https://i.ormos.uk/03/03/03033782cc1659c0c8753b4e9708607081620332ddf53137d4ea4fbc8f7b8018.jpg)
 
 [Dragon Whelp](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp) is an adorable **Magic** card, and one of my favorites. When I told **Magic** creative manager Brady Dommermuth this, he accused me of falling victim to nostalgia. However, he was wrong. The first time I ever cast a Dragon Whelp was in *Time Spiral* Block Draft. I found it completely adorable that this little baby dragon couldn't quite control its own fire. It didn't hurt that Dragon Whelp is a very powerful card in Limited, but I still fell in love with its quirky death trigger while I beat people with it.
 
@@ -145,7 +145,7 @@ We've done a few other baby dragons before. The first riff on Dragon Whelp was *
 
 Every baby dragon we've made has been a reasonably powerful Limited card, but my favorite of them is still Dragon Whelp. I have an irrational love for the way it sometimes explodes. In fact, its [new cute-but-deadly art](https://web.archive.org/web/20090619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=178019) in *From The Vault: Dragons* made it the card in that set that I was the most excited to acquire.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Fledgling Dragon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fledgling+Dragon"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Hellkite Hatchling" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hellkite+Hatchling"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Fledgling Dragon" src="https://i.ormos.uk/b5/fb/b5fbc82a6545309a1cd70dab6e2953899d9e5acae09618af228c249eb097c9d0.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Hellkite Hatchling" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hellkite+Hatchling"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 
 Dragons are both classic fantasy tropes and classic **Magic** cards, so it's only natural that we'll keep printing them.
 
@@ -153,7 +153,7 @@ Dragons are both classic fantasy tropes and classic **Magic** cards, so it's onl
 
 **Concept:** A swarm of rats that gets more dangerous as it grows.
 
-![Plague Rats](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plague+Rats)
+![Plague Rats](https://i.ormos.uk/50/5f/505fdd6f88d8f0e91ad867b199479c9cf01b9d1fd263abb2e364d761d7354cab.jpg)
 
 At the very beginning of **Magic**'s life, there were no deck construction rules that governed the number of copies of the same card that could be played in one deck. A player could put whatever cards he owned in his deck, and that was that. Accordingly, Alpha contains [Plague Rats](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Rats), a card that rewards a player for collecting tons and tons of copies. The idea of a growing swarm of rats is reasonably resonant, but collecting is something that human beings love to do. [Plague Rats](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Rats) explicitly encourages this behavior, and had very fun results in play when tons of them appeared in the same deck.
 
@@ -167,7 +167,7 @@ Many **Magic** cards have used this idea. Cards like [Kindle](https://web.archiv
 
 **Concept:** An uncrossable river divides the battlefield.
 
-![Raging River](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raging+River)
+![Raging River](https://i.ormos.uk/a8/87/a8870dc8dfa6196d33a0652c633118df02b04272844f7200815be805e5a820b7.jpg)
 
 [Raging River](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+River) does a great job of showing us what a big river cutting across the battlefield would do. Unfortunately, not all top-down concepts are great for **Magic**. Some are very good top-line ideas, but have very messy implementations when reproduced faithfully on a **Magic** card. Other concepts simply aren't resonant. In my mind, [Raging River](https://web.archive.org/web/20090619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+River) falls into both of these categories. Creating a river in the middle of the battlefield isn't the kind of thing I imagine myself doing as a powerful wizard, and the card itself is a pile of words. **Magic** developers have chosen not to take another shot at this concept.
 

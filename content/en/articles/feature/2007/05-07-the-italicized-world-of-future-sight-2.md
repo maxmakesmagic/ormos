@@ -83,7 +83,7 @@ Nobun stared ahead, cold black eyes fixed upon the glowing seal on the opposite 
 
 The hellkite laughed, her voice rasping in pain. "This place is not for you. How can you dare to think that it is yours to claim? No. Go back unto your shadows. They wait for you. Even if you could proceed, you would only be destroyed by your own hubris."
 
-![Lumithread_Field](http://www.wizards.com/magic/images/cardart/FUT/Lumithread_Field.jpg)
+![Lumithread_Field](https://i.ormos.uk/f9/fd/f9fd10ba888d5de2903c247a6ecc1ab941c6b290648ba44050d810b7319160ef.jpg)
 
 Nobun shook his head, and the ota quietly positioned themselves around the wounded dragon. "It is our test, the proof of our divine heritage. No more will we grope blindly in the endless darkness. These lamps you keep hidden, these *suns*, they were put here for us to find when we had learned the Word. They were put here for us to finally see the faces of our makers, once we learned to stop killing each other, once we had learned to join our strength and act as one. That we have even made it here is proof of our worth."
 

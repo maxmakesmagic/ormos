@@ -103,7 +103,7 @@ What follows is a look at the members of the mailing list, their relationships t
 
 **Joe Crosby** – Regardless of Ken Krouner’s penchant for hyperbole, Crosby does have a strong enough grasp on the theoretical aspects of the game to translate into some of the finer Limited theory works this website has seen in recent years. Crosby’s only recently started taking the game seriously, and it’s started showing in his results, which include a 10th place finish this year in Chicago. In part, it was his connection with Krouner that led to his original teaming with CMU. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/PTNY0001/images/509.jpg"><br><i>Cuneo, with Forsythe and Johnson</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/35/54/35542dcb74f93cfdea8201458ffcdf76b382f67df8eaddae7a7850571dac607c.jpg"><br><i>Cuneo, with Forsythe and Johnson</i></td></tr></tbody></table>
 
 **Andrew Cuneo** – Mostly retired, Cuneo still contemplates the game, just electing to forgo traveling for it. A member of Car Acrobatic Team, the only two-time day 3 finisher without a German on it, Cuneo’s true forte is deck building, which he apparently does in his sleep.
 
@@ -111,7 +111,7 @@ What follows is a look at the members of the mailing list, their relationships t
 
 **Morgan Douglass** – Owner of American GP Top 8 finishes in both Constructed and Limited this year, Douglass is still looking for that breakout performance on the Tour. A constant presence online, one would think the opportunity to be on a PT team for the first time can only help.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/774.jpg)
+![](https://i.ormos.uk/9a/9d/9a9dd44789e3cd363cc035e955b5bd1d2d166ffc627394218747ffcb2c81d95a.jpg)
 
 **Gerard Fabiano** – Emotional, expressive, unusual, uncanny. That doesn’t even begin to describe this guy. A member of *Slay, Pillage, Gerard*, the team that finished fourth in Boston this year, GFabs practices far from conventional methods to his madness, but he makes them work. One of the central members of TOGIT.
 
@@ -121,7 +121,7 @@ What follows is a look at the members of the mailing list, their relationships t
 
 **Adam Horvath** – Just a rookie, Horvath teamed with Pat Sullivan and Craig Krempals to finish 9th at Boston this year. He’s part of the TOGIT core.
 
-![](http://www.wizards.com/sideboard/images/usnat02/827.jpg)
+![](https://i.ormos.uk/7d/52/7d52e493a027dc9b1b1dd2a2552146e26d4f9fe52e22fac25bba0ef6e2e4821d.jpg)
 
 **Bill Jensen** – Definitely viable to argue he’s the best player on this list. Jensen’s long friendship with Krouner and his new one with Berkowitz (his frequent draft partner provided the political clout here while his play skill did the rest of the talking. Jensen has Top 8’s in each of the last two PTs, and is playing far more regularly now than he has since his first Sunday finish at 1999 PT-London.
 
@@ -131,7 +131,7 @@ What follows is a look at the members of the mailing list, their relationships t
 
 **Ken Krouner** – Writer-, gamer- and gossiper-extraordinaire, KK has been one of the more influential forces in this team’s forming. Working with CMU for the better part of a year, Krouner brought in the Crosby/Ranks team and played a large part in Huey’s membership. With a Top 8 at Worlds and strong GP finishes this year, he’s not a bad spellslinger either…
 
-![](http://www.wizards.com/sideboard/images/gpcle02/920.jpg)
+![](https://i.ormos.uk/36/cb/36cbe79b03ffe42fa971942bc863f65dfa1a677cf5edf4e15ea209bc141230c0.jpg)
 
 **Osyp Lebedowicz** – If you didn’t know him a month ago, you know him now. Osyp burst on the scene last season with three strong finishes to start his career including a Top 8 finish at Osaka, but it was only when he started to consider leaving the game behind that he managed to win himself a Pro Tour. Likely the most influential member of TOGIT, he may also have been the team’s biggest advocate for unification. 
 
@@ -145,7 +145,7 @@ What follows is a look at the members of the mailing list, their relationships t
 
 **Pat Sullivan** – Half a year ago, I was Shocking his creature while he sat at two life, now we’re team mates. Who’d have thought? Sullivan, as mentioned, has long been teaming with Craig Krempals and Adam Horvath, the strength of their bond proving evident in their 5th place finish at GP-New Jersey last year. He also happens to be part-owner of TOGIT. His membership on the team was not debated.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a895.jpg)
+![](https://i.ormos.uk/6c/43/6c43253c6b6a07c1377eb8042215bd5ee3b0265d4fba1ff8764fd50e50c197b2.jpg)
 
 **Mike Turian** – The mighty CMU Potato, Mike is the last original member. Owner of a Team PT win in 2000 and a Worlds Top 8 later that season, Mike’s gravy train membership has been a foregone conclusion for a long time. Considered by many the finest Team Rochester drafter in the world, Turian’s pretty good on his own too.
 

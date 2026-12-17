@@ -77,7 +77,7 @@ render_recovery: []
 
 **[Harrow](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow)** – *Zendikar* common. When [Harrow](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow) was first created back in the days of *Tempest*, its playtest name was "Crop Rotation". That name was removed, but it came back as [Crop Rotation](https://web.archive.org/web/20090901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crop%2BRotation) in *Urza's Legacy*.
 
-![Brooding Saurian](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brooding+Saurian)
+![Brooding Saurian](https://i.ormos.uk/f5/87/f587af66358854c8bae2ee5fb39ab9f904e22639ca873463b403b6b586a828ee.jpg)
 
 **[Brooding Saurian](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brooding+Saurian)** – *Coldsnap* rare. The "brooding" in the name of [Brooding Saurian](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brooding+Saurian) does not mean that it's thinking anxiously or moodily about something, but that it's taking care of its offspring, or "brood".
 
@@ -101,7 +101,7 @@ render_recovery: []
 
 **[High Tide](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide)** – *Fallen Empires* common. When *Fallen Empires* first came out in 1994, [High Tide](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide) was widely considered a useless common. It took four years (and *Urza's Saga*) to bring out [High Tide](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide)'s power, and it went directly from "chaff" to "completely broken".
 
-![Horned Turtle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horned+Turtle)
+![Horned Turtle](https://i.ormos.uk/17/b6/17b687e0f34ccb2c852e6da7ae7811b61ba844826e7cfb2a785aff9fc2a524e8.jpg)
 
 **[Horned Turtle](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horned+Turtle)** – ***Magic** 2010* common. There are [five non-changeling turtles](https://web.archive.org/web/20090901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&subtype=+%5Bturtle%5D) in **Magic**. Does it seem strange to you that the one that's been reprinted the most is the only vanilla one?
 
@@ -125,7 +125,7 @@ render_recovery: []
 
 **[Famine](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Famine)** – *Portal Three Kingdoms* uncommon. The flavor text for [Famine](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Famine) refers to "people reduced to eating leaves of jujube trees". The jujube in question is a date tree native to China and should not be confused with the gummy candy popular in movie theaters.
 
-![Pestilence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pestilence)
+![Pestilence](https://i.ormos.uk/a6/7d/a67d79bfcbf5377eb5cd3877dfdfc65ca78640cab8859ac2c6ae7491484b4aad.jpg)
 
 **[Pestilence](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence)** – *Limited Edition Alpha* common. Back in the Scary Old Days of **Magic** rules, there was a time when [Pestilence](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence) could be activated in batches instead of only one activation at a time. This meant that someone with a [Circle of Protection: Black](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Black) could activate [Pestilence](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence) with six mana and prevent the damage with one mana on the [Circle of Protection: Black](https://web.archive.org/web/20090901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Circle%2Bof%2BProtection%253A%2BBlack)!
 
@@ -133,7 +133,7 @@ render_recovery: []
 
 **[Whiplash Trap](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whiplash+Trap)** – *Zendikar* common. [Whiplash Trap](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whiplash+Trap) is one of the four *Zendikar* preview cards included in *Planechase* decks (it's in Metallic Dreams, if you're curious). We bring this up because it provides the perfect transition from *Planechase* week to the *Zendikar* previews, which will start on Monday, September 7. Can't wait!
 
-![Nefashu](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nefashu)
+![Nefashu](https://i.ormos.uk/49/e0/49e0818b0bec65dc055e29de9c07d2463a0663fd69adae93f7ffc33701c14c17.jpg)
 
 **[Nefashu](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nefashu)** – *Scourge* rare. We haven't talked much about the **Magic** cards included with the *Planechase* decks, but they're frequently interesting. And each one has *eight* rares! More relevantly to today's card of the day, this Zombie Mutant from *Scourge* is in the Zombie Empire deck.
 
@@ -141,6 +141,6 @@ render_recovery: []
 
 **[Castle Sengir](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Sengir)** – *Homelands* uncommon. The *Planechase* plane card [The Dark Barony](https://web.archive.org/web/20090901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/images/daily/arcana/264_thedarkbarony_086z4dobfy.jpg) is set in the demesne of [Baron Sengir](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baron+Sengir) and a careful examination of the architecture reveals that it's drawn from the point of view of someone standing on [Castle Sengir](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Sengir) itself. It helped that the Barony was illustrated by Pete Venters, who did the Baron, the Castle, and even [Grandmother Sengir](https://web.archive.org/web/20090901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grandmother%2BSengir)!
 
-![Narcomoeba](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narcomoeba)
+![Narcomoeba](https://i.ormos.uk/3a/e7/3ae7fc5fb7be1f509db982ba359694c8cd7d9a01f80a4e821f3b679927a16d56.jpg)
 
 **[Narcomoeba](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)** – *Future Sight* uncommon. Ever wonder where the creepy jellyfish-like [Narcomoeba](https://web.archive.org/web/20090901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba) comes from? The *Planechase* plane card [The Aether Flues](https://web.archive.org/web/20090901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/images/daily/arcana/264_theaetherflues_086z4dobfy.jpg) suggests that the answer is "Iquatana"!

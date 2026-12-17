@@ -99,7 +99,7 @@ Itaru Ishida is one of Japan's most respected and venerable pros. The Tokyo resi
 
 Itaru's opening pack had a number of choices. [Magmatic Core](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magmatic+Core) and [Gelid Shackles](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelid+Shackles) looked decent, but the real decision to Itaru was between [Garza's Assassin](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garza%27s+Assassin) and [Ronom Hulk](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronom+Hulk). Itaru spend all of his allotted time going back and forth between the two cards, finally deciding on the 5/6 beast. His next pack rewarded that Green decision with an [Ohran Viper](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ohran+Viper) over [Chill to the Bone](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chill+to+the+Bone), and then *another* [Ohran Viper](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ohran+Viper) over a [Lightning Storm](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Storm).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/ishida.jpg)*Itaru Ishida*
+![](https://i.ormos.uk/13/93/13930d9661eeb8bf2174821bb09ba90a220f403aeaa6007343db161fabeb4196.jpg)*Itaru Ishida*
 
 His fourth pack put Itaru at a quandary. Was Itaru Ishida ready to pick a second color? Non-Green options included [Greater Stone Spirit](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Stone+Spirit), [Boreal Griffin](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Griffin), [Chilling Shade](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chilling+Shade), and [Ronom Serpent](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronom+Serpent). The only relevant on-color card in the pack was [Into the North](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+North). Itaru decided to play it safe at this point and took the snow-land fetching sorcery.
 
@@ -296,7 +296,7 @@ Nuijten graciously shook Yasooka's hand. "It wasn't really much of a fair match,
 
 ## Sunday, Aug. 20: 1:36 p.m. - Artist Profile Brian Snoddy
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/snoddy1.jpg)*Artist Brian Snoddy*
+![](https://i.ormos.uk/69/4e/694ee28e5a91f8522bb29ce974d8febbc019578a5f37b7649fac7898b8675ed5.jpg)*Artist Brian Snoddy*
 
 One of the cool things Wizards of the Coast does is fly a guest artist out to foreign Grand Prix. This lets the locals meet someone famous they wouldn't otherwise meet, while also giving an artist a chance to see a cool new locale. I caught up with Brian in between some card signings.
 
@@ -314,7 +314,7 @@ I can't do anything except sweep floors. I'm probably the world's best floor swe
 
 **What Magic card illustration are you most proud of and why?**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/snoddy2.jpg)*Brian and wife Makiko*
+![](https://i.ormos.uk/ac/08/ac081219d0f2137e40c488cf7d4c0c60ce20ba009744957546c2eb1493010477.jpg)*Brian and wife Makiko*
 
 [Zombie Trailblazer](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Trailblazer). It was one of the rare cards that turned out just as I envisioned it. A few years ago I sold the original art to a restaurant owner in Tokyo who put it over his mantle.
 
@@ -332,13 +332,13 @@ I've seen Hiroshima Peace Museum, Hiroshima Castle, a sword expo, Mikajima [Isla
 
 ## Sunday, Aug. 20: 2:50 p.m. - Round 11: Ichirou Shimura vs. Tsuyoshi Fujita
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/shimura.jpg)*Ichirou Shimura*
+![](https://i.ormos.uk/16/a8/16a87e9b58f748bd37003508024d4689f9a28ac2d3a14a12262133fcea52fef5.jpg)*Ichirou Shimura*
 
 A Magic player would be hard pressed to find a better resume than Tsuyoshi Fujita. The man's done almost everything but win a Pro Tour. When Mike Flores surged ahead in front of him in the Resident Genius voting this year, a small part of my soul died. From a spectator's point, Fujita's quite possibly the most enjoyable Magic player in Japan to watch. (Flores is no snooze, however.) The 2004 Japanese National Champion faced off against Ichirou Shimura. Many credit the more famous Masashi Oiso as the best player of Japan's winning 2005 Worlds team, but in reality it was Shimura that called the team's shots. Shimura has numerous Grand Prix Top 8s to his name.
 
 The match promised to be a furious facedown. Tsuyoshi Fujita's White/Green deck featured mana acceleration, Aurochs, and enough White trickery to make sure he'd dictate the flow of combat. In the long run, his massive creatures would simply overwhelm any opposition. But he had to entrench himself before Shimura could bring his Red/Green troupe of Yetis, [Simian Brawler](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Brawler)s, and [Boreal Centaur](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Centaur)s. Shimura's circuits would fire one or two turns before Fujita's.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/fujita.jpg)*Tsuyoshi couldn't overcome his mana problems*
+![](https://i.ormos.uk/b3/c9/b3c976763c82f96457de66fe0b8a3ad5bdde291fc04b180662753d79b4652ad3.jpg)*Tsuyoshi couldn't overcome his mana problems*
 
 Unfortunately, Magic games aren't won or lost solely on statistics. After cashing in a one land hand on the play, Shimura kept a hand with [Boreal Centaur](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Centaur), [Goblin Rimerunner](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rimerunner), [Simian Brawler](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Brawler), and [Lovisa Coldeyes](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lovisa+Coldeyes). He ripped a forest off the top. Then a mountain. Then another mountain. In the meantime, Tsuyoshi had a hand of [Boreal Druid](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Druid), [Simian Brawler](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Brawler) and an [Aurochs Herd](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aurochs+Herd), but was stuck on two measly [Plains](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Squall Drifter](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Drifter), and a [Kjeldoran Outrider](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Outrider). He desperately stalled for time, using [Swift Maneuver](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Maneuver). But he couldn't find a [Forest](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) to save his life. Shimura's army marched over him in no time at all.
 
@@ -352,7 +352,7 @@ Ichirou Shimura defeats Tsuyoshi Fujita 2-0.
 
 Japan, if it hasn't been made clear yet, is an incredible place. Through great fortune, I was able to fly to Japan a few days before the Grand Prix began, to visit some of the sites this historic and beautiful country had to offer. Brian Snoddy and his wife Makiko also arrived in Japan a few days early, so we got the chance to do some sightseeing together. Our guide for the excursion was Wizards' Japan representative Ron Foster, who's been told more than once by the locals that he knew more about Japan than the Japanese. A good guide to have around for some wandering *gaijin*. One of the stops on our tour was Mikajima [Island](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), well known for its huge *Torii* gate and Itsukushimashrine. The gate in particular is famous for actually being constructed on the water. It was built in such a way as to allow visitors the opportunity to walk to the gate during low tide. Brian was so taken with this ancient structure that he immediate began to draw it, to the delight of families passing by.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/gate.jpg)*Torii Gate at Itsukushima Shrine*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/sketch.jpg)*Brian Snoddy begins his work*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/watching.jpg)*Locals watching a master at work*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/finishedgate.jpg)*The finished drawing*  
+![](https://i.ormos.uk/bb/e5/bbe5922208cca8f778d0b9d54bac255c0e700a4092cf5a6ae7e47ba9587d9bf3.jpg)*Torii Gate at Itsukushima Shrine*![](https://i.ormos.uk/f5/e3/f5e396fe5d9fa2bf25d5b28e2241fa9f4f4760edc7c1da97bf8fbc6c8d0f224e.jpg)*Brian Snoddy begins his work*![](https://i.ormos.uk/83/42/8342a65b7532d014ec7ff6f0bfaf89e56ecc496ec83c8a9075eb2a1b98a86bfd.jpg)*Locals watching a master at work*![](https://i.ormos.uk/e7/4f/e74f8006824fcfaf4a06ed3c06c41ac71ef6781aa0a9527c2b181aaddfb4817e.jpg)*The finished drawing*  
 
 ## Sunday, Aug. 20: 4:32 p.m. - Draft 2: Katsuhiro Mori
 
@@ -385,7 +385,7 @@ At table one, Julien Nuitjen is in a virtual lock for Top Eight contention. How 
 
 ## Sunday, Aug. 20: 5:24 p.m. - Round 12: Masashiro Kuroda vs. Ichirou Shimura
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/kuroda2.jpg)*Masashiro Kuroda*
+![](https://i.ormos.uk/0f/c3/0fc348f5dc1b71588a4c3d8593a16824aabac0d26e7da948f7b548bf864893e1.jpg)*Masashiro Kuroda*
 
 Fresh off the final draft of the swiss, these two competitors were primed and ready for action. Coming into this round at 3rd and 4th place in the standings, a win here would all but lock up a top 8 berth. The loser of this round would be forced to scramble mightily to earn a coveted slot in the top 8. Far better to win this round and relax for the next couple of hours, these two would agree. Ichirou came packing a highly aggressive Blue/Black deck, sporting triple [Rimewind Taskmage](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimewind+Taskmage), Heidar, [Void Maw](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void+Maw) and an astonishing *six* Zombies Musher. Masashiro's deck was less defined than Shimura's, but still quite powerful. Four [Rimewind Taskmage](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimewind+Taskmage) and three [Squall Drifter](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Drifter)s were there to keep a lid on the action until a [Herald of Leshrac](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Leshrac) or [Rimefeather Owl](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimefeather+Owl) played the role of the finisher.
 
@@ -396,7 +396,7 @@ Masashiro, by contrast, took big hits every time he cast a creature that cost mo
 Shimura-1  
  Kuroda-0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/triple.jpg)*These get better in multiples*
+![](https://i.ormos.uk/a7/a4/a7a4dd8ea9c1e3b51a52087b0d52717a68ec9d0f1468bf648a654172d2a6ad2e.jpg)*These get better in multiples*
 
 Kuroda decided the [Ronom Serpent](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronom+Serpent)s were far too slow against a deck that consisted mostly of tappers and regenerators. Out went the two Serpents and in went two [Disciple of Tevesh Szat](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Tevesh+Szat). Ichirou reflected on switching in a pair of [Krovikan Mist](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krovikan+Mist), but decided to keep together the deck that worked so well for him in game 1.
 
@@ -546,7 +546,7 @@ Shimura-2
 
 ## Sunday, Aug. 20: 6:06 p.m. - Round 13: Masashi Oiso vs. Shuuhei Nakamura
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/oiso.jpg)*Masashi Oiso*
+![](https://i.ormos.uk/10/f2/10f28db6f6549ad477053af37ce8af418f7866831faed242aadba7452054c7fe.jpg)*Masashi Oiso*
 
 Friends and well-wishers looked on as two of the world's finest faced off. The two swapped war stories from the day after sitting down. If you weren't aware of the circumstances, the match would seem like any casual throwdown at Friday Night Magic. But at stake was a Grand Prix Top Eight berth, provided a draw in the final round. At Pro Tour Charleston, Oiso finished in 18th place, Nakamura 20th. A win today would catapult either player into a strong showing in the Player of the Year race.
 
@@ -556,7 +556,7 @@ The tension spiked as Oiso played the first of his many [Surging Sentinels](http
 
 Oiso 1-0 Nakamura
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphiro06/nakamura.jpg)*Shuuhei Nakamura*
+![](https://i.ormos.uk/be/8a/be8a8b9d9d168feaaeff5dc78c4b258a0a0f0256e47cc3b940c0ac7c985cc4fc.jpg)*Shuuhei Nakamura*
 
 Nakamura went first and took a mulligan. He made a [Boreal Centaur](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Centaur) on turn two, but lacked the snow mana to enhance it. Oiso's third turn [Surging Sentinels](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Sentinels) found three convivial spirits. Oiso sent the four braves towards Nakamura, and the Centaur took down a soldier thanks to a [Swift Maneuver](https://web.archive.org/web/20060820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Maneuver).
 

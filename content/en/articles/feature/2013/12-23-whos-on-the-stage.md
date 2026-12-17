@@ -94,7 +94,7 @@ Now, because this is Arcana, you may have already guessed that the actors are si
 
 Do you recognize them?
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="89092" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;multiverseid=89092"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Agrus Kos, Wojek Veteran" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Agrus+Kos%2C+Wojek+Veteran"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="89092" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;multiverseid=89092"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Agrus Kos, Wojek Veteran" src="https://i.ormos.uk/4b/4e/4b4ed4dd7563be8fcb2f981764ef4aeb49671da6648a0ee2f2cde95c3ff654db.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 It's [Szadek, Lord of Secrets](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=89092) and [Agrus Kos, Wojek Veteran](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agrus+Kos%2C+Wojek+Veteran), from the original *Ravnica* block! And they're fighting, which means this is probably the moment when Agrus Kos arrests Szadek, breaking the Guildpact!
 

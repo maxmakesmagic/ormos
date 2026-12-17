@@ -177,7 +177,7 @@ render_recovery:
   - Withering Hex
   occurrences: 183
 ---
-![](https://www.wizards.com/sideboard/images/gpla02/992.jpg)
+![](https://i.ormos.uk/8a/75/8a75ee20b096caf4e6a1c2e88ec91ca36ab467ddab44d418f77bd22df6b5ba9a.jpg)
 
 John “Daddy” Yoo, perennial competitor for California team DKLA, fell out of the Magic scene for quite a while. Considered the best west coast drafter for many a year, he disappeared from the game for a number of years, but not before making his mark by finishing in the Top 4 of Pro Tour - Atlanta and the second Pro Tour Los Angeles. Mauro Bongiovanni recently won the last chance qualifier for Pro Tour Houston, and runs many events as a tournament organizer in the Montreal area.
 
@@ -199,7 +199,7 @@ Mauro: (reading the enchantment) When Cover of Darkness comes into play, name a 
 
 This allowed John to swing with his Haunted Cadaver to knock the remaining three cards out of Mauro’s hand-land, Disciple of Grace and Pacifism as it turns out. Mauro counterattacked with his Machinist and Courier, activating the Machinist twice after no blocks. This turned up seven mana cost worth of cards, doing a total of nine damage to Yoo for the turn. Yoo counterattacked with his two creatures, bringing the life totals to 10-9 in Mauro’s favor. He played his third morph of the game, but faced the Machinist, the Courier, and the 2/2 flying soldier which had yet to be pumped. 
 
-![](https://www.wizards.com/sideboard/images/gpla02/993.jpg)
+![](https://i.ormos.uk/71/93/719387fbe2e13cb5993d056b6bd6d11feb4a2a1b5ceebfa5245b00bbce9507c4.jpg)
 
 Mauro activated the Machinist, revealing a Daru Cavalier to make the big goblin a 4/5. He decided that was enough pumpage to warrant using his second Pacifism of the game to neutralize the untapped blocker, knocking Yoo down two one. 
 
@@ -215,7 +215,7 @@ Between games, I confirmed with Mauro that he was indeed Canadian. He agreed. I 
 
 Mauro elected to play first, and both players again decided to keep their initial seven cards. This game, John led with a turn two Wirewood Elf, which served for a single point of damage on turn three as he summoned morphBB face down. Mauro gingerly played a fourth turn Cavalier, fuelled by a Daru Encampment. 
 
-![](https://www.wizards.com/sideboard/images/gpla02/994.jpg)
+![](https://i.ormos.uk/c1/d5/c1d556ae54cc4a187d3b6e8faf30c084663972c38527cc873c1224aaa007f4dc.jpg)
 
 The game went into overdrive stall mode, as John, adorned in the native clothes of his parent company Blizzard Software, summoned a second morph creature and a Wall of Morph. Mauro could only answer with his second Cavalier, as he cycled away Secluded Steppe against John morphing his Ascending Aven to beat for three. Mauro cast Gustcloak Skirmisher to block with John responding by morphing his Haunted Cadaver. He promptly untapped and murdered the white flyer with a Cruel Revival, allowing his aven to come in for another three. Mauro decided he’d taken enough damage from the blue creature and Pacified it, freeing John to cast a 3/3 unblockable Gluttonous Zombie against his white/red opponent. 
 

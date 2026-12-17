@@ -44,7 +44,7 @@ archive_source:
   sha256: 25449dccf880638279e1bbeac6b83a4d4f71c58c711654600c4b813c5483b50e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a935.jpg)*Phoenix Foundation*
+![](https://i.ormos.uk/bc/b4/bcb4f3fbbc7df4e0435b0cfac036a1b48867b9cdaa55beede9897e8cefd8345b.jpg)*Phoenix Foundation*
 
 The debate as to whether or not Kai Budde is the best player in the world took another turn today as the German Juggernaut, who last year won an unprecedented two Pro Tours in one season, advanced with his team, Phoenix Foundation, to his first Team PT Day 3. Budde, who just won his fourth single Grand Prix in London, came to New York with two old friends, Dirk Baberowski and Marco Blume in the hopes of taking home a title in the only format still to evade him. Tomorrow will tell if Budde can catch his personal Questing Beast.
 

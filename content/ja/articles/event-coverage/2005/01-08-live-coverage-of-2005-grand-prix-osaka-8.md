@@ -46,7 +46,7 @@ render_recovery: []
 ---
 またしても身内同士とくくれそうな対戦。かなり組み合わせが適当な感じのする両チームは、**ASAYAN** がBlog といわれるネット上での日記システムのつながりといえそうな面々。対する**Aiko.com**の方は一体なぜこんな組み合わせになったのだろう……という感じの3人で、理由は恐らく「余っていたから」とか「なんとなく」だろう。だが、その実力は既に証明済み。**Aiko.com**は名古屋においてPTQを通過、今回も**中村 修平**のプロポイントで1Byeとなっている。**ASAYANの**方は世界3位の**小倉 陵**を擁し他の2人も実力はかなりのもの。チームの組み合わせこそなんで？という感じの両チームだが、実力はまさに日本トップレベル。白熱した戦いを期待したい。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat4_1.jpg) *Aiko.com、左から真木 孝一郎、中村 修平、熱田 直央*
+![](https://i.ormos.uk/20/6c/206c1830bca01d768d053939167805f4cd624d7a4f2cf9d015aef4042c448b60.jpg) *Aiko.com、左から真木 孝一郎、中村 修平、熱田 直央*
 
 **ASAYAN**  
  Player A ：大澤 拓也（黒白）：2004年グランプリ・香港ベスト8。埼玉県選手権優勝。  
@@ -102,7 +102,7 @@ B卓では小倉の《伝承の語り部/[Teller of Tales](https://web.archive.o
 
 B卓も佳境。勝てばチーム勝利となる小倉は中村の転生スピリット＋《花の神/[Hana Kami](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami)》という凄まじい回転デッキに対して《翡翠の彫像/[Jade Idol](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Idol)》や《伝承の語り部/[Teller of Tales](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales)》で対抗。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat4_2.jpg) *ASAYAN、左から大澤 拓也、小倉 陵、高桑 祥広*
+![](https://i.ormos.uk/cb/61/cb6184206471faf62c201205b4860da7c04c399a447f293e8e9d6c6581a2104d.jpg) *ASAYAN、左から大澤 拓也、小倉 陵、高桑 祥広*
 
 途中からみていると中村の《北の樹の木霊/[Kodama of the North Tree](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree)》を《密の反抗/[Hisoka's Defiance](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance)》でカウンターからはじまり、その次のターンにはトップデッキした《降る星、流星/[Ryusei, the Falling Star](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ryusei%2C+the+Falling+Star)》を召喚。
 

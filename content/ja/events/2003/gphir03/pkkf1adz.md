@@ -53,7 +53,7 @@ archive_source:
   sha256: f2ac75b49de9b4846a8cbc745eee3969bb6367ea1bac9815a690e0eec96b8f55
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gphir03/a999.jpg)
+![](https://i.ormos.uk/aa/39/aa3990c88f2b424fc0f624db398c3ebe61579aa2d1006dd6dcafb229aa9621c2.jpg)
 
 8ラウンドに渡る土曜日の死闘を制したのは2つの赤単色デッキと、「マルカデス」こと「The Rock」だった。昨年後半より絶好調の木下淳一、一昨年のグランプリ京都を髣髴とさせる勢いの藤田剛史（3Byeから10連勝）、そして*「荒堀に続け！」*とばかりに奮闘したアマチュア資格保持者の梅野義博という三名である。はたして、彼らは順当に決勝ラウンドまで駒を進めることができるのだろうか？
 

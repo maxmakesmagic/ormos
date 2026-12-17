@@ -134,7 +134,7 @@ render_recovery:
   - Chittering Rats
   occurrences: 116
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/dr1_1.jpg) Both of these teams were undefeated going into the round, the dutch team being 8-0, and the germans having only a draw to detract from their record. The german team consists of Dirk Hein, fresh off a GP Madrid Top 4, GP Genova winner Reinhard Blech and former European champion David Brucker. On the Dutch team are the two lesser-known Cornelissen brothers Stijn and Jesse, and former World champion Tom van de Logt.
+![](https://i.ormos.uk/9e/31/9e31a64b5582eb8d485f7962b265c0fef24adb691243448f33ab6c09bea2cd3f.jpg) Both of these teams were undefeated going into the round, the dutch team being 8-0, and the germans having only a draw to detract from their record. The german team consists of Dirk Hein, fresh off a GP Madrid Top 4, GP Genova winner Reinhard Blech and former European champion David Brucker. On the Dutch team are the two lesser-known Cornelissen brothers Stijn and Jesse, and former World champion Tom van de Logt.
 
 The germans won the die roll and chose to kick off. Blech, the B player, opened a pretty poor booster with the best cards being Pyrite Spellbomb, Slith Firewalker, and Leaden Myr. After some discussion, he took the spellbomb, leaving the myr for Hein. Stijn, the A player on the Dutch team, took Stalking Stones, van de Logt Goblin Dirigible, leaving Nim Shrieker for Jesse. The dutch seemed to be employing the intuitive strategy of putting black in C, since the black cards are so strong in Darksteel.
 
@@ -174,7 +174,7 @@ Tom's Darksteel booster had Leonin Battlemage, with Jesse taking a much-needed a
 
 The fifth Darksteel booster had a Vulshok Morningstar for Jesse, who was deliberating taking Screams From Within instead. This left Barbed Lightning for Brucker, Leonin Bola for Blech and Arcbound Slith for Hein. A Tangle Spider and Screams From Within went into Stijn's deck.
 
-![](https://www.wizards.com/sideboard/images/gpboc04/dr1_2.jpg)
+![](https://i.ormos.uk/f9/34/f93446f6f8c74e50952d8001f64065449ec3c063d81de0eddb3ed6d4ef018b6b.jpg)
 
 The final booster had a very interesting pick for Hein as Razor Golem, Tangle Golem and Test Of Faith were all opened by Brucker. Brucker took a Quicksilver Behemoth, Reinhard a Leonin Bola. Hein was adamant about taking Razor Golem over the powerful instant, and the others agreed. This left Tangle Golem for Stijn, and Chittering Rats for Jesse. Van de Logt was happy to get the Test Of Faith.
 

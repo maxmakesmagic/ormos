@@ -44,7 +44,7 @@ archive_source:
   sha256: 73b8e5081465f80818be336d946fd1f9a2bc783c8d240666ca504dbefad270a4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a921.jpg)*Eugeny Okin*
+![](https://i.ormos.uk/d7/74/d77405a1b880deff56282f69a0f06f5026b5ef203f93abd8d801841004b6970c.jpg)*Eugeny Okin*
 
 ### Game 1
 
@@ -88,7 +88,7 @@ Still an Oath came into play. Eugeny hesitated about which permanent to blow wit
 
 The Seal blew the Oath and a River Boa came into play. As Summersberger continued to miss land drops it looked like the Boa might go all the way. Okin added a Call token to his army while a flurry of card drawing spells finally gave his opponent some extra lands.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a922.jpg)*Helmut Summersberger*
+![](https://i.ormos.uk/5e/06/5e06ff8e45e35416174df47734254278c91219caad694b6eda7602bdd165f23e.jpg)*Helmut Summersberger*
 
 A Swords sent the Boa away but the elephant kept ticking away, along with his flashbacked brother. Summersberger used an Intuition for Powder Keg on his upkeep. That not only improve his chances of drawing land, which he didn't, but it also gave him a future answer to the token duo.
 

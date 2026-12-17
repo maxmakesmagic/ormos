@@ -577,7 +577,7 @@ A heavier blue commitment requires a bit more in the blue lands department; Shie
 
 > *   [Mana Leak](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) – Dave's take on the [Tempered Steel](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) archetype adds an additional wrinkle out of the sideboard, especially useful against control deck with cards like [Day of Judgment](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) that could sweep up "just" a bunch of little white creatures. [Mana Leak](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) gives [Tempered Steel](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) a repositioning opportunity (from beatdown to aggro-control, in the vein of CounterSliver decks of yore), and can of course also be used to surgically stop any number of slower, but very powerful, cards that a hyper-aggressive deck might see as a midgame stop sign or tempo robber.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
+[![](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
 
   
 
@@ -798,4 +798,4 @@ From straight beatdown like [Tempered Steel](https://web.archive.org/web/2011072
 
 * * *
 
-![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_MTGO_top_ver1.jpg)[![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_MTGO_button_Static.jpg)](https://web.archive.org/web/20110728000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_MTGO_BottomRight_ver1.jpg)
+![](https://i.ormos.uk/c6/17/c617e5598e47128480771c97136f8761ad6b126cdefb862c25340baf8c4de470.jpg)[![](https://i.ormos.uk/b3/cd/b3cdcfe51cee2ee7bfe9cf66f0d9db4d2dc779ceb7f9a5579e3d9285b8412185.jpg)](https://web.archive.org/web/20110728000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)![](https://i.ormos.uk/e8/2f/e82f4a9d74b7161dee79b5d9e81ed2ee7dc7376b8bc1b871be37586dac6b7fe7.jpg)

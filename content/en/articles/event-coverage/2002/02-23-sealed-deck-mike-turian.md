@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a103turian.jpg)*Mike Turian* At the beginning of the deck construction period at Grand Prix Tampa, I sat down with limited god Mike Turian to discuss his method of building his deck. We moved to the side of the play area to converse about his card pool on the day.
+![](https://i.ormos.uk/7d/0f/7d0fb5baf4341e997d1826282d50bf8701410cd0ad1982d227c255cb18208908.jpg)*Mike Turian* At the beginning of the deck construction period at Grand Prix Tampa, I sat down with limited god Mike Turian to discuss his method of building his deck. We moved to the side of the play area to converse about his card pool on the day.
 
 **Ben:** Well Mike, before you open your deck, what colors do you want to get today?  
 **Mike:** I'm hoping for a Black/Blue deck. Those are the best two colors in sealed deck right now.

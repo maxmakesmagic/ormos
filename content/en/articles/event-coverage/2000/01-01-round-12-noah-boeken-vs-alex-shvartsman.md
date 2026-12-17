@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a907.jpg)*Noah Boeken vs. Alex Shvartsman*
+![](https://i.ormos.uk/56/5f/565f3e2da7ff7fe541246f7e708b24b7f7bfaff38da5079f33f6e61c14b8bd08.jpg)*Noah Boeken vs. Alex Shvartsman*
 
 This was a blue-black-red control mirror match, but the two players had quite a few different cards between main and sideboards. Of note Noah has an Obliterate in his sideboard, which could be interesting, but Alex has Blazing Specter. In the main it was felt that Noah had the advantage due to the Lobotomies.
 
@@ -61,7 +61,7 @@ Noah won the toss and elected to play first, with both players laying an Urborg 
 
 Noah then passed the turn and chose to 'Fire' the Pyre Zombie in Alex's next attack phase, which Alex then Undermined, but Noah chose not to Gainsay the Undermine. Managing to then draw his own Pyre Zombie Noah immediately laid it to block his opponent's, and the two creatures traded off and started recursing back into play - Alex braving the Lobotomy for one turn. Meanwhile one of Alex's Fact or Fictions was 'Gainsaid' (2 main deck for Noah) and he continued to struggle for mana, with only 4 lands in play - one of which was dealing him a fair amount of damage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a909.jpg)*Alex Shvartsman*
+![](https://i.ormos.uk/99/31/99312194a31046742eb849809cbdda0d459ae6737188df783c4761d350279c21.jpg)*Alex Shvartsman*
 
 With Alex tapped out to lay his Pyre Zombie and a Nightscape Familiar, Noah drew and played a Lobotomy and looked at the choice of Exclude, Gainsay, Prophetic Bolt and 2 Voids - he took the Voids. After a few exchanges of Fact or Fictions (Alex's second resolving and Noah's getting Gainsaid in his opponent's turn), Noah then resolved a Yawgmoth's Agenda, but was vexed when Alex managed to play his third 'FOF' into his own Agenda (the cards being split Agenda or the rest). However, Alex did not manage to cast it as Noah cast Fire on Alex's Familiar. With only five land on the table this was a crippling blow for the American as he knew that Noah had enough burn to finish him off if he did not have the mana to cast his own spells - the familiar effectively creating much more mana than any land could.
 
@@ -89,7 +89,7 @@ One of Alex's Fact or Fictions revealed the sideboarded Blazing Specter, which w
 
 For the next few turns both players searched for mana until finally Alex played a Dodecapod from the hand, which was Excluded. Then Noah cast a Lobotomy - taking Undermines, seeing Emblazoned Golem and a Couple of Gainsays.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a906.jpg)*Noah Boeken*
+![](https://i.ormos.uk/fe/fc/fefcf4d2a747eae0c39489bd33c1359615bb74db834a2318da86003e47941a1a.jpg)*Noah Boeken*
 
 Having taken the Undermine Noah said "Ah damn I should have taken the Golems!", but it was just a bluff: In his next turn the Dutchman cast Void for two taking out both of the Gainsays and the Golem, but Shvartsman then drew another Golem and played it immediately.
 

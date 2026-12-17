@@ -96,7 +96,7 @@ Patrick Chapin was stunned that Uri Peleg of Israel would consider taking a brea
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/f_chapin_peleg.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Israel’s Uri Peleg and the USA’s Patrick Chapin play for all the marbles.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/58/df/58df3dc8c3eff2b88be58f49d9b4ac5e2a4121672c6fe46d3a8198f857c2a6df.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Israel’s Uri Peleg and the USA’s Patrick Chapin play for all the marbles.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Chapin applied the stare to Peleg as he considered mulligans, declaring that he’d been told to do so by Dave Price, a familiar face who showed up this weekend. There were no mulligans, and on the play, Patrick had Spinerock Knoll, which he followed up with a Fungal Reaches and Lotus Bloom the following turn—pretty much the perfect start.
 
@@ -116,7 +116,7 @@ Uri unsurprisingly elected to play first for Game 2. Each deck is fast, and havi
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/f_chapin1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>This is a head-scratcher.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/42/03/42032ceb90f4247723d0fc0c72017e5e44a756d11e4062e6c7c913fb50326ed4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>This is a head-scratcher.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Peleg led out with a turn-one Birds of Paradise off a Gemstone Mine. This is the sort of play that had been allowing him turn-two copies of Doran, the Siege Tower, and Patrick was quick to put a halt to any of that nonsense with a Shock on the Birds. He couldn’t stop Doran on turn three, but had bought himself an extra turn in which to charge up a charge land, and play a Spinerock Knoll. Without a Lotus Bloom in play, Chapin would need some acceleration to fight in this one. When Loxodon Warhammer and Llanowar Elves followed from Uri, Chapin looked to be in deep trouble. While the Warhammer wouldn’t equate to more damage with Doran on the board, it would mean that Peleg was gaining life—making it tougher for Chapin to race. The trample could also prove relevant should Chapin have sided in his Empty the Warrens.
 
@@ -136,7 +136,7 @@ On the play, Patrick had an impressive start, with Spinerock Knoll, and a Lotus 
 
 The Dragonstorm deck only really has two speeds: park and street racer. Chapin was happy to sit back in park, simply saying “go” for his fourth turn. Peleg attacked in, and played out Garruk Wildspeaker, who in turn untapped two of Uri’s lands, to allow for an Overrun the following turn if necessary. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/f_peleg1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Peleg maintains hair advantage over Chapin.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/0b/21/0b21a37cfa15cdedf3262e114f36a7621f73e331714532211ed161401fd4b7a8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Peleg maintains hair advantage over Chapin.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 All that Patrick had for his turn was a Rift Bolt to suspend, seeming unperturbed by missing another land drop. In spite of the beatings he’d taken the game before, Patrick’s expression had a glassy sheen of unreadability.
 
@@ -162,7 +162,7 @@ A Caves of Koilos enabled a Doran, the Siege Tower from Peleg, while Chapin cont
 
 For yet another turn, Chapin drew and passed. On 11 life, he was precariously close to losing the game and the match, with 9 toughness of attackers (thanks Doran!) on the board ready to hit him.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/f_peleg2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The tone stays surprisingly light.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/18/35/1835ccc4511da7dd9950b974fbfa4b384c6584bf969139a6ddedab5016fa9e92.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The tone stays surprisingly light.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Patrick had a Bogardan Hellkite to mess with this plan a little. The Hellkite killed off Doran, and blocked Riftsweeper, meaning that he took no damage whatsoever. Two Birds of Paradise had their little dream of attacking for one shattered.
 
@@ -179,7 +179,7 @@ Peleg couldn’t attack, but he could set up some blocks, and the attack the fol
 It was a Mountain.
 
   
- ![](https://www.wizards.com/sideboard/images/worlds07/f_shake.jpg) As Patrick Chapin of the USA extended his hand, Uri Peleg of Israel became the 2007 World Champion!
+ ![](https://i.ormos.uk/42/b9/42b9e4176c1869186661fdc47fcc2f1938ac02588a6fd654b5d5d484a2cff421.jpg) As Patrick Chapin of the USA extended his hand, Uri Peleg of Israel became the 2007 World Champion!
 
   
   

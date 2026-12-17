@@ -91,7 +91,7 @@ Without further ado, here are 2005 Hall of Fame candidates Alan Comer, David Bac
 
 ***BDM**: What was your reaction when you saw the first ballot for the Pro Tour Hall of Fame?*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/530.jpg)*Alan Comer***Comer**: I first got to see it from the inside, so it was really cool watching it develop.
+![](https://i.ormos.uk/f3/23/f323ae0eeeb21721b626c2041c7b0ea4cb76771cad7a44f335f496f78224c913.jpg)*Alan Comer***Comer**: I first got to see it from the inside, so it was really cool watching it develop.
 
 **Bachmann**: I was actually hoping something like this would happen. I never thought I'd be eligible for it though.
 
@@ -162,7 +162,7 @@ It's almost beyond description how excited I would be. I doubt I could remove th
 
 ***BDM**: How did you start playing **Magic**?*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/362.jpg)*Rob Dougherty***Dougherty**: I saw the game at Gen Con when it came out and thought "The more you buy the better your deck? What a scam! I'll never play *that* game." A couple weeks later a friend said the game was actually great and convinced me to try it. There was no turning back.
+![](https://i.ormos.uk/e1/67/e1677ccd14a65013369b3ffc0cdabad67702075397667afe46392248f9c295f4.jpg)*Rob Dougherty***Dougherty**: I saw the game at Gen Con when it came out and thought "The more you buy the better your deck? What a scam! I'll never play *that* game." A couple weeks later a friend said the game was actually great and convinced me to try it. There was no turning back.
 
 **Bachmann**: One of my friends went to New Mexico in like 1995 or so to visit family. When he came back he had these cards that I checked out. Eventually we found a place in our town where people played called the Outer Realms. Then pretty much I just got addicted.
 
@@ -183,7 +183,7 @@ It's almost beyond description how excited I would be. I doubt I could remove th
 
 **O'Mahoney-Schwartz**: Almost right away I was playing magic competitively in the early NY **Magic** scene of Grey Matter and Neutral Ground tournaments. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a536.jpg)*Dave Humphreys***Dougherty**: I was trying to break the game right away. My friends and I had two kinds of decks, fun decks and competitive decks, and the competitive decks got pretty sick. This was before card limits, and after about a month my best deck had evolved into 20 [Black Lotus](https://web.archive.org/web/20050610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), 20 [Ancestral Recall](https://web.archive.org/web/20050610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall)s and two [Fireball](https://web.archive.org/web/20050610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s. It killed turn one every single time. I was happy to see the four-card limit. 
+![](https://i.ormos.uk/76/b3/76b3f1ef48dcc5b546b27234630e17b1054dac52249ab5c30bfd99add4fd9515.jpg)*Dave Humphreys***Dougherty**: I was trying to break the game right away. My friends and I had two kinds of decks, fun decks and competitive decks, and the competitive decks got pretty sick. This was before card limits, and after about a month my best deck had evolved into 20 [Black Lotus](https://web.archive.org/web/20050610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), 20 [Ancestral Recall](https://web.archive.org/web/20050610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall)s and two [Fireball](https://web.archive.org/web/20050610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s. It killed turn one every single time. I was happy to see the four-card limit. 
 
 **Geertsen**: I played my first local tournament only a few months after I cast my first [Craw Wurm](https://web.archive.org/web/20050610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm). In March 1995, I qualified for the first Danish Nationals by beating my mentor in the final. I then finished top 4 in Nationals earning an invite to 1995 Worlds in Seattle and since then I've played the game very competitively.
 
@@ -281,7 +281,7 @@ I have no idea what it will look like – but I'm looking forward to finding out
 
 **Comer**: I still love playing, and if it weren't for my working at Wizards of the Coast, I would go back to playing on the PT.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi02/880.jpg)*Chris Pikula*
+![](https://i.ormos.uk/ef/1b/ef1b320d081a30c5dc57b7624a5ff664d63be2bd1eb679d343fee7bb36f38d36.jpg)*Chris Pikula*
 
 **Pikula**: Certainly. I won't attend all of them, that is impossible with a full-time job and wife. My focus would likely be on Limited events rather than Constructed.
 

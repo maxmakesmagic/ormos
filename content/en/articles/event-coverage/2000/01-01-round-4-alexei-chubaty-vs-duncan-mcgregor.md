@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/950.jpg)*Alexei Chubaty vs. Duncan McGregor*
+![](https://i.ormos.uk/fa/44/fa44859e384320ff8b08cfb059f98734df70165e107506f16281a410b7d1eac8.jpg)*Alexei Chubaty vs. Duncan McGregor*
 
 Neither player has made the Pro Tour, and shooting for their last chance at Worlds via the Canadian National team. They were off to a good start, both sitting undefeated after the first draft. If either can repeat that performance in this draft, a Top 8 is virtually assured. McGregor had planned to judge at Canadian Nationals, but instead received the very last invitation slot to pass down from DCI Rating, while Chubaty qualified in British Columbian Regionals with Fires of Yavimaya.
 

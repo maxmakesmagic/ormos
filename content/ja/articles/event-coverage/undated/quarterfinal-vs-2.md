@@ -37,7 +37,7 @@ archive_source:
   sha256: e609215eb5c17e55bf625490a70afc0b981ba26807c9570c9b2b033c9a096a4a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/877.jpg)
+![](https://i.ormos.uk/87/28/8728c6172752be255fff202fb3ab1bdaf733f9b46098f1722b9c74dba4d715f3.jpg)
 
 　GP ベスト 8 の常連であり Rookie of the Year でもある森勝洋に対するは自称「運ゲースキー」である山田屋。黒緑タッチ青でまとめた森に対し、山田屋のそれには《 Iridescent Angel / 玉虫色の天使 》、《 Stone-Tongue Basilisk / 石舌のバジリスク 》、《 Aboshan， Cephalid Emperor / セファリッドの皇帝アボシャン 》と三体の爆弾が。というかマナバランスは大丈夫なのかと思わず心配してしまうほどのゴージャスぶりだ。さてはて、どういったゲームになるやら。期待して見てみよう。
 
@@ -83,7 +83,7 @@ render_recovery: []
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/879.jpg)
+![](https://i.ormos.uk/d1/aa/d1aad1c19e64bd184d75433d4f35ade53349be4544bde6f5bcc04435bb3c3589.jpg)
 
 　先手の森が満足いく手札にうなずくと、山田屋はそのゴージャスすぎる手札に悩む。なにしろ初手に《 Iridescent Angel / 玉虫色の天使 》。いや、初手にいなくても。しかも土地は二枚しかない。だが、山田屋は決心し、その初手をキープする。
 
@@ -105,7 +105,7 @@ render_recovery: []
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/878.jpg)
+![](https://i.ormos.uk/76/43/76437e324ade536956b9c1f1feac6581e527d1e5421e9a769de67af4b799a931.jpg)
 
 　今一つながら手札をキープした勝洋。対して、山田屋も今一マナとカードが合ってないが、初手をキープ。
 

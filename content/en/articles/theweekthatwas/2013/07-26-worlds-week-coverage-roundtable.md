@@ -319,7 +319,7 @@ I gathered together just some of the people who will be breaking down all the fo
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox%20Opal)](https://web.archive.org/web/20130726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox%20Opal)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus%20Petal)](https://web.archive.org/web/20130726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus%20Petal)
+[![](https://i.ormos.uk/c0/8b/c08ba8b77e572a4de0608de4aab191f44694ecb855ab2ed2e9cac07c95941129.jpg)](https://web.archive.org/web/20130726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus%20Petal)
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw246_hagon.jpg)**Hagon:** I'm not at all sure that it will make the Constructed grade, but at the 2HG Prerelease I had the misfortune to play against a board with [Scavenging Ooze](https://web.archive.org/web/20130726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) and [Archangel of Thune](https://web.archive.org/web/20130726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+of+Thune)...
 

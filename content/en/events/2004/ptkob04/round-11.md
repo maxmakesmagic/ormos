@@ -223,7 +223,7 @@ render_recovery:
 ---
 ### Gabriel Nassif vs. Bernardo de Costa Cabral
 
-![](http://www.wizards.com/sideboard/images/ptkob04/r11fm3_1.jpg)
+![](https://i.ormos.uk/49/a3/49a39f2b01c5d07901cf0491167ad897cdd80de9e95fc8e96c64eb6aca6d5225.jpg)
 
 Both competitors have respectable records, sitting at 7-3, and both are playing a respectable deck, TwelvePost. I haven't yet seen how the mirror match plays out, but I imagine it revolves around Duplicants imprinting indestructible monsters, Oblivion Stones blowing up the world, and Mindslavers making players throw the game away against their will.
 
@@ -279,7 +279,7 @@ On his turn, Cabral summoned Platinum Angel. Nassif smiled and knocked on the to
 
 Cabral then untapped and entwined a Tooth and Nail, placing Darksteel Colossus and a second Platinum Angel into play. The first one attacked for four and the game looked to be in the bag.
 
-![](http://www.wizards.com/sideboard/images/ptkob04/r11fm3_2.jpg)
+![](https://i.ormos.uk/57/1c/571ca90649bc722336fafb70060ee422bbf647a69edd16d03c0a3d347d67d7d0.jpg)
 
 Nassif slid a card from the top of his deck on top of the card in his hand and picked them up slowly, hiding the new one. As he slid the old card downward, he perked up as he saw a Mindslaver staring back at him. If nothing else, it would buy him some time. He played it and immediately placed it in the graveyard.  
  Cabral couldn't believe it.

@@ -201,7 +201,7 @@ As I said earlier, this is just a sampling of the sort of snippets that Scott an
 
  
 
-![Nezumi Graverobber](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
+![Nezumi Graverobber](https://i.ormos.uk/5c/cf/5ccfee0b1a2b70b8b013de8f0cb3172559a23be00364299a629d3e3b523e0e79.jpg)
 
 Also as I said earlier, I played a *lot* of ***Magic** Online* over the past few weeks. Initially I continued to play Samurai Fish, deciding if there were any additional changes I wanted to make. I resolved to put the [Thoughtbind](https://web.archive.org/web/20050104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbind)s in the sideboard and to add four [Hisoka's Defiance](https://web.archive.org/web/20050104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance) to the maindeck. [Hisoka's Defiance](https://web.archive.org/web/20050104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance) is not only cheaper but can stop legendary Dragon Spirits and big [Swallowing Plague](https://web.archive.org/web/20050104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swallowing+Plague)s. Ironically, I've found the only time where [Thoughtbind](https://web.archive.org/web/20050104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbind) is superior to [Hisoka's Defiance](https://web.archive.org/web/20050104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance) in *Kamigawa* Block is versus other Samurai decks.
 

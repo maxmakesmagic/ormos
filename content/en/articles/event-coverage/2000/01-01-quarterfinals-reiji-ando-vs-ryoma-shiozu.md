@@ -44,7 +44,7 @@ archive_source:
   sha256: 22ea9542ca74b22670266a8095d2e2f513b2db70c6f8b78118bbcb88569d2b66
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/874.jpg)*Ryoma Shiozu*
+![](https://i.ormos.uk/dc/42/dc42a361f27acd3bb21412f1accadfa47f787b1b3641926ce3e00e8db6e0a60a.jpg)*Ryoma Shiozu*
 
 Ando played a first-turn Diligent Farmhand followed by Wild Mongrel. A Peek from Shiozu let him know that Centaur Archer and Demoralize were waiting in the wings. Shiozu made a Fledgling Imp for defence and passed the turn back. Ando sent both his creatures, and pumped up his Farmhand with Muscle Burst.
 
@@ -54,7 +54,7 @@ Finally, at eleven life, Shiozu found a blocker in Stalking Bloodsucker. Demoral
 
 Ando kept a two-land hand going second. He played Wild Mongrel, but Shiozu had the answer with Innocent Blood. He further turned the tables with Filthy Cur, eager to redeem itself. Ando missed his third drop.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/875.jpg)*Reiji Ando*
+![](https://i.ormos.uk/6d/1e/6d1ea062597c68f67a61bebbbb0109f6d8aa7d1b5818ed8daa3f032d91521f7c.jpg)*Reiji Ando*
 
 Shiozu, however, wasn't missing a beat. He played Dreamwinder, then Aven Windreader, then Zombie Assassin. Ando couldn't keep up with the beats and packed it in. The game took less time than the competitors did shuffling.
 

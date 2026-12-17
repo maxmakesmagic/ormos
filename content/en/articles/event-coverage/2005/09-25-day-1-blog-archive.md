@@ -134,7 +134,7 @@ render_recovery: []
 
 My Moscow adventure began at just past nine on Wednesday evening (unless you count a frantic dash to London last week to sort my visa out). My flight was scheduled at the horrifically early time of 6:25am and as I don't drive and the rail service in England is notoriously bad there was no other option but to spend a night at Birmingham airport. Thankfully a combination of books, PSP and laptop meant I got through the night without feeling the need to rampage through the airport on a boredom fuelled killing spree.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_levy.jpg)*Raphael Levy and Osyp Lebedowicz*
+![](https://i.ormos.uk/c0/ec/c0ec4acb75d8b0a52083f4971cde08f8463e8bd507e8540b0c4fd39a50672ca8.jpg)*Raphael Levy and Osyp Lebedowicz*
 
 I linked up with Raphael Levy, Mattias Jorstedt, Bernardo Da Costa Cabral, Geoffrey Siron and what seemed like a large portion of the WotC Belgian office at Brussels airport and a few hours later was touching down on Russian soil. One of the great things about Magic is the opportunity it has given me to travel as both a player and reporter. I missed Moscow when the GP was last here in 2001 and was keen to add another country to the list.
 
@@ -142,14 +142,14 @@ A few days before the event I'd been mailed a meticulously planned table detaili
 
 ### Fighting Talk
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/oruel_card.jpg)
+![](https://i.ormos.uk/5f/4f/5f4f8be93856f25e475f5a5947da7e564fbb892ba2e31ad5f0306b204cd3f9a8.jpg)
 
 During the hour long minibus ride from the airport to the center of Moscow the Best of the Rest took the opportunity to study the form guide on the Local Heroes. With Olivier Ruel reading out the names you can imagine this was not exactly serious. Some of the profiles were less than impressive. Denis Tagunov was singled out for much of the mirth with a profile that only highlighted a 24 hour playing spree back in 1998.
 
 On paper it might seem like a total mismatch but I think expectations of a massacre might be a little premature. Players from the former Soviet states might not have the PT finishes but this is partly because they don't get the opportunity to go to these events. There are also a number of factors in their favor: It's on their turf, it's in their language and they're going to be hungry. 9th Edition sealed is not exactly a format the Pro's will have practiced much either.
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_arena.jpg)*The arena!*
+![](https://i.ormos.uk/82/40/8240e798ebf81927e2e5ac81293752c234cfe8caaaf91e4b27add5e023c82144.jpg)*The arena!*
 
 ### You are now Entering the Borg Collective … or Maybe Not
 
@@ -165,7 +165,7 @@ Oh well. I got to stand at reception while they tried to sort it out. Head judge
 
 As this is a special tournament to commemorate the release of 9th Edition cards in Cyrillic the players were taken to fancy Chinese restaurant for a meal. The meal was courtesy of WotC but the players were asked not to go too mad, especially with the drinks. Next I looked up Viking boats full of salmon slices were going by. Oops.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_feast.jpg)*The feast!*
+![](https://i.ormos.uk/47/77/47777729c401855aef450e3d654f0a5ac07f452ef0670cb9e55e05d7bf8e2088.jpg)*The feast!*
 
 Originally the room was segregated into three tables: one for the Best of the Rest, one for the Local Heroes and one for the staff. After a few vodkas Olivier Ruel and Geoffrey Siron decided to mount an incursion into Local Heroes territory to get to know the enemy with Masashi Oiso in tow. I dropped in on the table mainly to steal Russian Vodka.
 
@@ -183,7 +183,7 @@ Bakirov outlined the typical process to me. Firstly it was expensive. A Russian 
 
 ### Vodka, Beer, Babes and Excessive Cruelty to an Ashtray…
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_nuijten.jpg)*The champ!*
+![](https://i.ormos.uk/2f/9b/2f9bd79cfd69e3a7cafec4eaba5db69b7da166436b0badc98f50ce4ac618e18b.jpg)*The champ!*
 
 After the meal it was back to the hotel for another couple of beers and a chance to meet up with the recently arrived Dutch contingent: Jeroen Remie, Kamiel Cornelissen and current World Champion Julien Nuijten. Also fresh from the airport was another former World Champion in Carlos Romao and the only American at the event Oysp Lebedowicz.
 
@@ -193,7 +193,7 @@ Then it was off to… \[censored\] … bed for an early night in preparation for
 
 ### Have You Seen Kai?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/kbudde_card.jpg)
+![](https://i.ormos.uk/c7/ab/c7ab118da1358034afc7e46c38d0b289e8d02d7c27b6c81c7bb5d87dd906ef35.jpg)
 
 There was some confusion as to whether Kai had arrived. During the meal Gis Hoogendijk was ringing around trying to make sure a taxi was available to pick up any delayed players from the airport.
 
@@ -208,7 +208,7 @@ The morning came and still no Kai. Rather prosaically it turned out that he had 
 
 The release of 9th Edition in Russia is a big event and to celebrate it WotC have brought over 16 of the World's best players to play against local talent in an invitational tournament. As an incentive each player is getting $1000 for their troubles. There are also a number of extras to make the event seem more like a holiday. One of the extras was a tour of the Kremlin on the Friday before the tournament.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_church.jpg)*The cathedral!*
+![](https://i.ormos.uk/6b/b6/6bb6a8549eb9b74935f8de4f6c7d4e9dd685f171b738f78747522e3ff0c738f3.jpg)*The cathedral!*
 
 The hotel is conveniently located adjacent to Red Square allowing easy access to such sights as St. Basil's Cathedral, Lenin's Tomb and the Kremlin. The Kremlin itself is a large collection of buildings contained within a triangle and is the current seat of the Russian government. Highlights included the highly decorated interiors of cathedrals inside the Kremlin and a tour of the Armory. The Armory itself contains enough treasure to keep a flotilla of pirates satisfied for the rest of their lives.
 
@@ -220,7 +220,7 @@ At home you might be thinking that all this background is pretty but not exactly
 
 ## Saturday, September 24: 11:09 am - The Release Begins!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_line.jpg)*Good morning from Moscow!*
+![](https://i.ormos.uk/0f/69/0f693372dd57db918e9352a79d48fa8eb555f79f9558180abc4bfe108e5eb0ef.jpg)*Good morning from Moscow!*
 
 Well it's bright and early on a fresh (translation: chilly) Moscow morning. The venue is split into two rooms. The Best of the Rest get to face off against the Local Heroes in an exhibition tournament while players queue to enter the release tournaments held in the other room.
 
@@ -230,7 +230,7 @@ Before the tournament in the main room we had a speech from Vice President of Wi
 
 ## Saturday, September 24: 11:37 am - A Fair Handicap?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_trophy.jpg)*The trophies*
+![](https://i.ormos.uk/61/1f/611fe8c73beb5f80ba68bae352b8fab72cbdaf39ea0b03ecc1ded8418f9b2b52.jpg)*The trophies*
 
 Well it was meant to be 16 of the World's best, but that hasn't quite happened. Joining Kai Budde on the absent list is Englishman Sam Gomersall. Unfortunately Sam is based in the States at the moment and found it too difficult to get a visa organized in time. There was some talk of letting me replace him as the token Englishman (1 GP title, 1 PT top 16, 1 PT top 32) but then the Best of the Rest decided they were better off with BYE.
 
@@ -240,7 +240,7 @@ I suppose it makes for a fair handicap as it means the Best of the Rest will sta
 
 ## Saturday, September 24: 11:51 am - Trophy Update
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_names.jpg)*The nameplates*
+![](https://i.ormos.uk/6f/44/6f44660c34c3a2bc1f085be8db37c2e55d7c8e090ea934a2141a405823a84d5e.jpg)*The nameplates*
 
 There isn't much money at stake in this exhibition tournament, but there are a couple of nice trophies. Both the winner and runner-up (effectively the best placed finisher in each team) will receive one of these trophies.
 
@@ -250,7 +250,7 @@ All players also get to keep the nameplates created specially for this tournamen
 
 ## Saturday, September 24: 1:22 pm - Round 1: Julien Nuijten vs. Karyagin Svyatoslav
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/r1_nuijten.jpg)*Julien Nuijten*
+![](https://i.ormos.uk/84/7a/847aa45831068a8ce86746701fef58252176eb099d72c1bb422f00dd070c3f02.jpg)*Julien Nuijten*
 
 And the action kicks off as I follow current World Champion Julien Nuijten against Karyagin Svyatoslav from the Ukraine. Svyatoslav broke the ranks and sat at the Best of the Rest table at the Chinese Feast on Thursday night.
 
@@ -262,7 +262,7 @@ Svyatoslav started by skipping land drops, never a good idea when the round is d
 
 Both players were running green-white-red and both had [Blessed Orator](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Orator)s and [Master Decoy](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Decoy)'s out. Despite Svyatoslav having the largest monster in [Emperor Crocodile](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emperor+Crocodile) it was Nuijten who held the advantage with a couple of fliers.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/r1_svyatoslav.jpg)*Karyagin Svyatoslav*
+![](https://i.ormos.uk/e2/02/e2026ce5f2042896a88f1c657f5b7ccbfdbcccfe3ee00507b52e8647b83f08c4.jpg)*Karyagin Svyatoslav*
 
 Svyatoslav was able to stay in the game though discarding excess land to a [Peace of Mind](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peace+of+Mind), but his board position was much weaker. His Decoy was locked down by Nuijten's, he had no fliers to oppose Nuijten's [Aven Flock](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Flock) and [Pegasus Charger](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pegasus+Charger), and the double [Crossbow Infantry](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crossbow+Infantry) meant he couldn't even mount a counter attack on the ground.
 
@@ -276,7 +276,7 @@ Honours were equally shared from the first round as the Best of the Rest offset 
 
 ## Saturday, September 24: 1:40 pm - Sealed Deck One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/sd1.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/29/80/2980cfe771a657fc649c6502a9182e53d4772328e4704c3f1f435d9aa0ca556b.jpg)*Olivier Ruel*
 
 Sealed Deck with 9th Edition is a little different as there are no tournament packs. Instead a player has five boosters with which to construct his deck. During deck construction I wandered around to see who'd picked up the goodies.
 
@@ -294,7 +294,7 @@ Amongst this Olivier Ruel gets to fight with his … erm [Righteousness](https:/
 
 ## Saturday, September 24: 2:13 pm - Round 3: Anton Jonsson vs. Artem Dushkevitch
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/fm3.jpg)
+![](https://i.ormos.uk/4e/30/4e30bac42a2e0d276230ead46bdb81f16129463127c6809a8cf5e3df3dcbacd1.jpg)
 
 Well the tournament is rattling along at a fair old pace. Not that making excuses for running behind or anything. The Best are currently leading 15-13 or losing 17-15 depending on how harsh you want to be on taking absences into account.
 
@@ -302,7 +302,7 @@ Jonsson and Dushkevitch have both fallen foul of the single game format with Jon
 
 This looked like it might be a decent game though. Jonsson likes blue in 9th because of the large amounts of card drawing and he started off with [Counsel of the Soratami](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counsel+of+the+Soratami). Duskevitch had his own forms of card advantage as a [Nekrataal](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal) dealt with the Swede's first monster. Jonsson fought back as Dushkevitch's [Serpent Warrior](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpent+Warrior) and [Nekrataal](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal) went down to a [Shock](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and [Volcanic Hammer](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/ajonsson_card.jpg)
+![](https://i.ormos.uk/ee/b2/eeb2c1267add3c1c92698c849e9d8da33f52491879b1028600bc9827ae5bae7b.jpg)
 
 The problem with playing against black in 9th edition as there's always a pesky [Gravedigger](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) around to reuse [Nekrataal](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal). Jonsson had his own form of graveyard recursion as an [Anarchist](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchist) enabled him to reuse a [Volcanic Hammer](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer).
 
@@ -316,7 +316,7 @@ A 10-4 round for the Best opens up a 25-17 lead after three rounds.
 
 ## Saturday, September 24: 2:39 pm - Sealed Deck One Breakdown
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/sd2.jpg)
+![](https://i.ormos.uk/02/0d/020d706ba79c945f69a16be709c179ee63f9dbe8ef27c1dc77fdab0cee4cad30.jpg)
 
 A longish round 4 allowed one of my clones to have a flick through the decklists in search of patterns for those of you (myself included) who like to draft 9th on Magic Online.
 
@@ -372,7 +372,7 @@ Round 5 saw honors evenly taken with a 7-7 tally. That still leaves the Best of 
 
 ## Saturday, September 24: 3:51 pm - Round 8: Oysp Lebedowicz vs. Sergey Markov
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/osyp_card.jpg)
+![](https://i.ormos.uk/a8/98/a89856e7e0834b06ccc3b49f88ecedd086e5257bd9f5a399dfb1fc4acb7d796f.jpg)
 
 It's round 8 and the sky isn't quite falling in on the coverage but it's close. 16 rounds in one day. The fools! The fools!
 
@@ -390,7 +390,7 @@ Overall round 8 was much better for the Best. A 9-5 tally allowed them to go int
 
 ## Saturday, September 24: 4:36 pm - Release Action
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_artist.jpg)*The unholy triumverate: Tedin, Giancolo and Avon*
+![](https://i.ormos.uk/15/3e/153e78994b0dd2c52098f71304412c4b281c19cdfaff9d23f41dfb3319b17b49.jpg)*The unholy triumverate: Tedin, Giancolo and Avon*
 
 To commemorate the release of 9th Edition over in Moscow this weekend there's not one, not two but three artists in attendance this weekend. John Avon, Mark Tedin and Donato Giancolo form the unholy triumvirate. It looked like the local players would be keeping them busy as the queues were stretching back to the other side of the room. Pinned to John Avon's wall were some prints of the new Ravnica land and it does look absolutely gorgeous.
 
@@ -400,7 +400,7 @@ The master genius himself, Richard Garfield, is also present and was giving an i
 
 ## Saturday, September 24: 4:50 pm - Rogues Gallery
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_events.jpg)*Russians get their first opportunity to bust open 9th*
+![](https://i.ormos.uk/e3/14/e314ac5929e4985d1edc628a2f5cbef9bfeab9e09c57198c36919271766c87c6.jpg)*Russians get their first opportunity to bust open 9th*
 
 Alongside the exhibition tournament there is also the official release tournament of 9th Edition taking place and it's proving very popular with the locals. On one of my regular sorties into the next room to get the results from scorekeeper Jason Howlett I quizzed Henk Classen and Adam Cetnerowski on how the release tournaments were going. First they shouted and threw blunt objects at me so I guessed they were pretty busy. After whipping out a shield I stole from the armory yesterday I jumped through and ran off with their laptop.
 
@@ -410,7 +410,7 @@ So I can now tell you that so far (as of around 2pm local time) there have been 
 
 ## Saturday, September 24: 4:51 pm - At the Halfway Point
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_levy2.jpg)
+![](https://i.ormos.uk/ff/c8/ffc89cabbca72e1b1efe54a91cefe8aa90765a6154a2ecffa237b9eeb281c732.jpg)
 
 Well we're at the halfway stage and Goliath is not exactly stomping on David, but he isn't flat on his ass either. The Best of the Rest are holding a slender 6 game advantage over the Local Heroes held up mainly due to a 8-0 performance from Antoine Ruel. Second place in the Best is held by current World Champion Julien Nuijten. His fellow countrymen Kamiel Cornelissen holds third place. Then you have to go down all the way down to 11th position to find the 4th place member, another former World Champion Carlos Romão.
 
@@ -424,7 +424,7 @@ The players are cracking open the second round of booster packs right now. Julie
 
 ## Saturday, September 24: 5:22 pm - Round 10: Efimov Kirill vs. Masashi Oiso
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/moiso_card.jpg)
+![](https://i.ormos.uk/41/97/4197085f30cf9a8f191c0fc6246a09582de684d0bdddedbe96e7bb16a74fae7f.jpg)
 
 Going into the tenth round the Best have lengthened their lead to eight games. Efimov Kirill is one of the Local Heroes with a good chance of making the cut to the Rotisserie draft tomorrow. He thinks this is unlikely though as his second sealed deck is not the best. Masashi Oiso is currently rated as one of the best players in the world. I don't get the opportunity to cover the Japanese events (hint, hint) and so this is the first opportunity I've had to see him play.
 
@@ -436,7 +436,7 @@ Oiso had a contingency plan as he summoned a [Master Decoy](https://web.archive.
 
 Kirill had a contingency for the contingency plan and [Shock](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)ed the Decoy out of existence.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/r10_kirill.jpg)*Efimov Kirill aiming to maintain his position near the top*
+![](https://i.ormos.uk/99/17/9917569a372443dffb34a3504434482a480bc9afcf37967e6648c3f17e569161.jpg)*Efimov Kirill aiming to maintain his position near the top*
 
 He didn't have an answer for the [Needle Storm](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needle+Storm) that emptied his side of the board and the game started to swing in favor of the Japanese player. It swung even further when he summoned first a [Rootbreaker Wurm](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootbreaker+Wurm) and then a Scaled Wyrm. Kirill took a whack from the first Wurm before taking it out of the game with [Dehydration](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dehydration). A [Tidal Kraken](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidal+Kraken) gave Kirill hopes of blocking only for Oiso to seal the game with an [Inspirit](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspirit) on his Wyrm.
 
@@ -446,7 +446,7 @@ Masashi Oiso beat Efimov Kirill.
 
 ## Saturday, September 24: 5:58 pm - Sealed Deck 2 Breakdown
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_markov.jpg)*Sergey Markov armed to the teeth*
+![](https://i.ormos.uk/e9/ad/e9ad030857c890d2a968d8901e1724e1f6b1bc29bc3be64afc86db0cab0fe2a1.jpg)*Sergey Markov armed to the teeth*
 
 The second round of sealed decks and again it seems pretty even.
 
@@ -469,7 +469,7 @@ If you happen to draft with me on Modo then you should completely disregard ever
 
 ## Saturday, September 24: 6:26 pm - **Round 12: Denis Tagunov vs. Antoine Ruel**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/aruel_card.jpg)
+![](https://i.ormos.uk/a3/4b/a34be7b159564a1f38a2196836be0f4d8fe7d8773a28201ac0bb724878bdd879.jpg)
 
 Ruel was the early leader but now finds Nuijten and Cornelissen hot on his tail. Denis Tagunov is also still in with a shout of being one of the four Local Heroes to enter the draft tomorrow.
 
@@ -481,7 +481,7 @@ Ruel got very aggressive, swinging with all his men bar the Healer. Tagunov smel
 
 A [Diabolic Tutor](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor) fetched a card of Tagunov's choice from his deck. His deck didn't seem to have many options. At this point the best he could go for was a plains.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/r10_tagunov.jpg)*Gunning for a place on the draft - Denis Tagunov*
+![](https://i.ormos.uk/e3/0c/e30cd174135e11446886549513a46331f4b6f2a77db8df12f4d125fd00e50bf2.jpg)*Gunning for a place on the draft - Denis Tagunov*
 
 A [Hell's Caretaker](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker) appeared, but no [Nekrataal](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal) to really abuse it. He was forced to replace other creatures with a chumping [Bog Imp](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Imp) just to stay alive.
 
@@ -496,7 +496,7 @@ Round 12 was also really good for the Best as a 10-4 performance lengthened thei
 
 ## Saturday, September 24: 7:01 pm - **Round 14: Gabriel Nassif vs. Matvey Linov**
 
-## ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_linov.jpg)*Matvey Linov scrapping for a place on the draft*
+## ![](https://i.ormos.uk/d0/a3/d0a3813e7cdbfa0a849bd99f08f4c8d5ed5c1be6ee28203859bd6097b3ff5015.jpg)*Matvey Linov scrapping for a place on the draft*
 
 We're into round 14. While it looked like the Best were pulling away, the Local Heroes managed to peg them back with a 10-4 record last round. It will still take a Herculean effort to overcome the 20 game hole they're in.
 
@@ -506,7 +506,7 @@ Sadly there wasn't much to report here. Nassif summoned a Grizzly Bear, a [Train
 
 Matvey Linov beats Gabriel Nassif.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_nassif.jpg)*Nassif listens to guidance from himself*
+![](https://i.ormos.uk/5f/bf/5fbf51c8b00dcfcc423599e369b25c421543a351515f44b3f56180a8f3b91df9.jpg)*Nassif listens to guidance from himself*
 
 Overall it's starting to look quite exciting as to who makes the draft tomorrow. Antoine Ruel and Julien Nuijten are a long way ahead of the field and pretty much guaranteed at this point. After that it's very open. Kamiel Cornelissen's early charge has been blunted and he now finds himself trailing Olivier Ruel and Geoffrey Siron.
 
@@ -517,7 +517,7 @@ As for the Local Heroes it's anyone's guess. Five players are at the top all wit
 
 ## Saturday, September 24: 7:19 pm - **First pick from the Rotisserie Draft**
 
-![Loxodon Warhammer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Warhammer)
+![Loxodon Warhammer](https://i.ormos.uk/04/d4/04d4d316ef40c33bb78d68fcee4ed503fb6425282b3e13ea242cf58cd868c9af.jpg)
 
 I'd been meaning to do this after BDM posed the question in last Friday's article. Given the choice of every Ninth edition card, which one do you take as first pick? This is of course assuming no grubby rare grabbing. One of the tourist places on Red Square does a nice line in some fairly nice looking axes. I'll be sure to use one if I see a single [Llanowar Wastes](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Wastes) go before its appointed time.
 
@@ -537,7 +537,7 @@ Mattias Jorstedt - "[Wrath of God](https://web.archive.org/web/20050925000000/ht
 
 ## Saturday, September 24: 7:42 pm - **Round 15: Sergey Kuznetsov vs. Kamiel Cornelissen**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/kcornelissen_card.jpg)
+![](https://i.ormos.uk/4a/0d/4a0de75c77c7f489cece8c7eb9108d44fab528f7a6defed96064e45188e3cac0.jpg)
 
 It's getting tight near the top with only two rounds left. Sergey Kuznetsov is one of ten of the Local Heroes all within a win of each other. Cornelissen was looking steady in third place but now has to fight off a strong challenge from Siron and Olivier Ruel.
 
@@ -547,7 +547,7 @@ The game saw a patient build up from both players. Kuznetsov's [Crossbow Infantr
 
 Cornelissen pulled back with an [Air Elemental](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental) only for Kuznetsov to trump with [Aladdin's Ring](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aladdin%27s+Ring). Cornelissen took advantage of a very narrow window of opportunity to send through an [Air Elemental](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental) turbo-charged by a [Seething Song](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song) fueled [Enrage](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enrage). The 13 point hit took Kuznetsov to 1 life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/b_kuznetsov.jpg)*Sergey Kuznetsov*
+![](https://i.ormos.uk/50/5b/505bf1b3cf53340d1c6e1662898804bf5622f99b13c39445eda01c865c13621d.jpg)*Sergey Kuznetsov*
 
 Kuznetsov scooped a little prematurely in the face of Cornelissen's returning [Shard Phoenix](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shard+Phoenix). I don't remember it damaging players directly but then I am old and the mind starts to go.
 
@@ -561,7 +561,7 @@ Kamiel Cornelissen beats Sergey Kuznetsov.
 
 There is only one round remaining. The team challenge is over. With the deficit at 32 games there is no way for the Local Heroes to come back. Now it's all about grabbing the top 4 spots to draft tomorrow and boy is it a tight race.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/r16_2.jpg)*The last round*
+![](https://i.ormos.uk/30/06/3006e7948c6b1fda6afbc40fd78a4c23d110e88cde76d7b81bcd1e73b335dfdb.jpg)*The last round*
 
 Julien Nuijten and Antoine Ruel locked up their slots hours ago. Olivier Ruel and Kamiel Cornelissen had the remaining two slots provided they didn't stumble. They didn't, so it was all fairly straight-forward for the Best of the Rest.
 
@@ -577,7 +577,7 @@ In the other games Sergey Paigusov overcame Rustam Bakirov and Andrii Alieksieie
 
 In the round robin Alieksieiev virtually guarateed a place as he beat Gerasimenko with 19 life points left.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/r16_1.jpg)*Not quite the last round ... now the playoffs.*
+![](https://i.ormos.uk/7b/16/7b16c494243b01cc39a73811d0a2ca40578e424caed75ebc9efe09767d7efe44.jpg)*Not quite the last round ... now the playoffs.*
 
 In the second round robin game Gerasimenko got off to a lighting fast start, curving out [Norwood Ranger](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norwood+Ranger), [Glory Seeker](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker), [Trained Armodon](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trained+Armodon) and then [Order of the Sacred Bell](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+the+Sacred+Bell). Paigusov put out a speed bump in the form of [Whip Sergeant](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+Sergeant) and then a bigger bump when [Giant Growth](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) made [Goblin Chariot](https://web.archive.org/web/20050925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chariot) stick around.
 

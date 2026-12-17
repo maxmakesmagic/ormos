@@ -136,7 +136,7 @@ render_recovery:
 
 ### ～Finals～
 
-![](http://www.wizards.com/sideboard/images/jpfin01/971.jpg)
+![](https://i.ormos.uk/2c/76/2c76ebfa80041fad56f8086e5a4b36f439e8d1893f820e953222fbef31c2a006.jpg)
 
 直前に行われた GP 仙台ではメイン《変異種/Morphling》のイリュージョンドネイトがベスト 8 を席巻したのが記憶に新しいところですが、Finals においてもその勢力図に大きな変化は見られませんでした。
 

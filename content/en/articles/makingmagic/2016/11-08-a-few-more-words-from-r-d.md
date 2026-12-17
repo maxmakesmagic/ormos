@@ -154,7 +154,7 @@ Characteristic creatures are not found in every block but are meant to exist mor
 
 **Curiosity**—This is the nickname for the creature ability where the controller gets to draw a card if that creature deals combat damage. A famous example of a creature with curiosity would be [Thieving Magpie](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie). The term comes from the card [Curiosity](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curiosity), an Aura that grants this ability. Formerly (and in the first slang article), this ability was called the "[Ophidian](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ophidian) ability." The slang changed because [Ophidian](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ophidian) (where the first slang came from) from *Weatherlight* is technically different in that you have to forego the damage of the creature to draw the card.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thieving+Magpie)](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie)
+[![](https://i.ormos.uk/0d/b3/0db319309d088f3a3e1507cf8ad1608d37be51e6a87b34e39722f47cdd71f15d.jpg)](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=4491)](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=4491)
 
@@ -280,15 +280,15 @@ Characteristic creatures are not found in every block but are meant to exist mor
 
 **Skulking**—Not to be confused with "skulk," this is slang for the creature ability where creatures are sacrificed if targeted. It is named after the first creature to have the ability, [Skulking Ghost](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulking+Ghost) in *Mirage*. The ability has shifted from black to blue and is now associated with Illusions, so some in R&D have started calling it the "Illusion ability."
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skulking+Ghost)](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulking+Ghost)
+[![](https://i.ormos.uk/4e/d4/4ed41e498d94fb859b57ecaa3d916b76cfda8763616381a60476355d39523243.jpg)](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulking+Ghost)
 
 **Soft Counter**—This is a term for a counterspell that can only counter a subset of cards or only counters a spell conditionally. [Negate](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) and [Mana Leak](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) are examples of soft counters. See above for "hard counter."
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
  
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
+[![](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
 
 **Stalking**—This is a term for the creature ability "Can't be blocked by more than one creature." It's named after the card [Stalking Tiger](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Tiger) from *Mirage*.
 

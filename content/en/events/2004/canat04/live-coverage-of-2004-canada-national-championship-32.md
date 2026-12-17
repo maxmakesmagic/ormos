@@ -73,7 +73,7 @@ render_recovery:
   - Temple of the False God
   occurrences: 25
 ---
-![](https://www.wizards.com/sideboard/images/canat04/3po_1.jpg) This match would determine the player who would join Jingpeng Zhang and Murray Evans to represent Canada at Worlds this year. Before Rood finished his semifinal against Zhang, Thicke acknowledged that his matchup against Rood was better, but that he still hoped for Rood to win, since Rood deserves a spot on the National Team. That goes a long way to showing the kind of man that Thicke is.
+![](https://i.ormos.uk/49/7f/497fa85bb674acad4ef9b76b0cb1c6fba94a7054e6e6971c407c24907eaff7ff.jpg) This match would determine the player who would join Jingpeng Zhang and Murray Evans to represent Canada at Worlds this year. Before Rood finished his semifinal against Zhang, Thicke acknowledged that his matchup against Rood was better, but that he still hoped for Rood to win, since Rood deserves a spot on the National Team. That goes a long way to showing the kind of man that Thicke is.
 
 ### Game 1
 
@@ -99,7 +99,7 @@ Rood 1 - Thicke 2
 
 Rood started with Vault and Disciple, then had his Ravager Annulled. Thicke played his second land and waited on Mana Leak. Rood gave him a target in Disciple number two, but Thicke didn't bite. A Serum Visions on his turn revealed a Pyroclasm, just the thing for clearing up Rood's board. Rood hit for two and gave it back.
 
-![](https://www.wizards.com/sideboard/images/canat04/3po_2.jpg)
+![](https://i.ormos.uk/18/c9/18c97ec410862b89eb3833fe7c49f5a87ba3a1f42fae684d359ae2489b057297.jpg)
 
 Thicke held back on his spells. Rood tried a Cranial Plating, and that merited the Leak. Rood didn't argue. Down came a Temple of the False God and Thicke Pyroclasmed with insurance against Mana Leak. Rood Shrapnel Blasted him while he could still get points out of his Disciples.
 

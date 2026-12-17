@@ -76,7 +76,7 @@ render_recovery:
   - Sire of the Storm
   occurrences: 25
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptnag05/t8kuroda.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masashiro Kuroda</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/84/9a/849a138ae51124b6939733bb854f28c4d5c5ada8186156ed0c6cc9901a9f952d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masashiro Kuroda</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Masashiro Kuroda
 
@@ -113,7 +113,7 @@ render_recovery:
 **What do you think of your chances in the Top 8?**  
  I will win again in Japan.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptnag05/t8soh.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Terry Soh</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ac/e5/ace5b1a0a3dc2aa124af636e28dd0c72f40b034a3d9c5b5e81c395c603e5c1e5.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Terry Soh</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Terry Soh
 
@@ -145,7 +145,7 @@ render_recovery:
 **What do you think of your chances in the Top 8?**  
  If I can draft R/B or W/B, that's really cool and I will be confident.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptnag05/t8komuro.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shu Komuro</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e5/34/e534bbd2585b465cc29ac23968f5f537a0d027d6ae4fb953f07fde163688d759.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shu Komuro</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Shu Komuro
 
@@ -184,7 +184,7 @@ render_recovery:
 **What do you think of your chances in the Top 8?**  
  If I can make a good deck, I might win.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptnag05/t8karsten.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Frank Karsten</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/cc/f9/ccf9e173ce6d363ce6abadd5146747e7276c4b657ceda901addac17e89f3feb1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Frank Karsten</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Frank Karsten
 
@@ -226,7 +226,7 @@ render_recovery:
 **What do you think of your chances in the Top 8?**  
  I like my chances. I feel I have a decent understanding of this draft format.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptnag05/t8harkonen.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jarno Harkonen</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/70/0c/700c62767eb07f6882a150183735935a21e07986b84d4127a40bbb3770f88fba.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jarno Harkonen</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Jarno Harkonen
 
@@ -266,7 +266,7 @@ render_recovery:
 **What do you think of your chances in the Top 8?**  
  I'm going to play badly and win ... because I'm a pig :)
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptnag05/t8evans.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Murray Evans</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1b/0e/1b0eb6dc1ea88cb98bf43353d9096dcebd921cb4e67b1a98bbb215d13ab71d7d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Murray Evans</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Murray Evans
 
@@ -302,7 +302,7 @@ What was the funniest thing you heard or saw in the Players Lounge?
 **What do you think of your chances in the Top 8?**  
  If I draft R/U with at least one Battle-Mad Ronin and one Psychic Puppetry, I will win.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptnag05/t8fatouros.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Vasilis Fatouros</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d5/67/d56798da8ea34457b3c46ab30e5210da16c58b753194297ed95b8a412d9bef6d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Vasilis Fatouros</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Vasilis Fatouros
 
@@ -344,7 +344,7 @@ What was the funniest thing you heard or saw in the Players Lounge?
 **What do you think of your chances in the Top 8?**  
  12.5%
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptnag05/t8jonsson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Anton Jonsson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/98/92/98926c67bda0845aa51790521a54048bedce30b55a5987712062bf903a439d24.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Anton Jonsson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Anton Jonsson
 

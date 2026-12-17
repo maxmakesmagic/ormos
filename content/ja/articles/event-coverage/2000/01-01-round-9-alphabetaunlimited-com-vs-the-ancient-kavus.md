@@ -44,7 +44,7 @@ archive_source:
   sha256: 132f7ce0986f95da1843ffb8492c4470772f75d9cf06987aa0da001b64409b04
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a846.jpg)
+![](https://i.ormos.uk/3b/88/3b88e1d0e530a2381a4a1923ca5b7ab8747fd5dbc5a40ae775c5b13795cb85a2.jpg)
 
 **AlphaBetaUnlimited.com**  
  Player A:Noah Boeken  
@@ -73,7 +73,7 @@ Pustilnik 先攻。
  Fuller も相手の手札が読めたのか、 Coalition Honor Guard をキャストすると、Elemental と Dwarven Patrol の攻撃が完全に何ともならないと悟り、 Pustilnik は投了した。  
  Fuller 1 - 0 Pustilnik
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a845.jpg)
+![](https://i.ormos.uk/dc/9d/dc9d5c877b53d80a709432f0c50ec131775e77d05b018e6503c172a234ad54b4.jpg)
 
 ### Game 2
 
@@ -94,7 +94,7 @@ Pustilnik は舌打ちしながらも、初手をキープ。
 
 Pustilnik 1 - 1 Fuller
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a843.jpg)
+![](https://i.ormos.uk/cb/79/cb79eb424a23079e020f50500752cf9b9530c3bdda75ee55d73cbb0557d53df9.jpg)
 
 ### Game 3
 

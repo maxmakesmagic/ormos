@@ -90,7 +90,7 @@ Going into this final round of the day, Olivier Ruel is playing for Top 8 … ye
 
 Ruel kept his opening seven while Nakamura had to mulligan. The first play of the game was an Orzhov Signet from Nakamura, which got hit by a Repeal from Olivier. The Frenchman then followed up with a Master of Impediments and passed. 
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm15_oruel.jpg"></div><div><i>Olivier had a spot in the Top 8 on the line in Round 15.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/d4/fa/d4fa60f43af3e0ff73a26a05a5a205bddc7f4c7201e3308eb2507f594ec90318.jpg"></div><div><i>Olivier had a spot in the Top 8 on the line in Round 15.</i></div></td></tr></tbody></table>
 
 Shuhei ramped up to a Helium Squirter, but with just the one monster on the board, he was on the back foot against the Master of Impediments and the Cytoplast Root-Kin that joined it. 
 
@@ -123,7 +123,7 @@ Shuhei pulled one back, and it would be the final game for all the marbles.
 
 Olivier had what appeared to be a slightly tricky hand for the third game, as after playing two lands he simply windmill slammed the top card of his deck into play, and luckily for him, it was an Izzet Signet. 
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm15_nakamura.jpg"></div><div><i>Nakamura struck back to win Game 2.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/df/bf/dfbf0087980cafb17670e6454de0d922e5e9a933e05b46f6f19f5382a7d8cb07.jpg"></div><div><i>Nakamura struck back to win Game 2.</i></div></td></tr></tbody></table>
 
 Nakamura struck back to win Game 2.
 

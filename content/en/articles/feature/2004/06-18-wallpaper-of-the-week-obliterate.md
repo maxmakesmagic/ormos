@@ -63,12 +63,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Kev Walker's **[Obliterate](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate)** from the *Invasion* set. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_589_pic1_en.jpg)
+![](https://i.ormos.uk/60/a8/60a886be165a5f6c9ead71ed467527075c5428d9211896535ca2645eab7034e3.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Obliterate_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Obliterate_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Obliterate_800x600.jpg)
 
-![Obliterate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obliterate)
+![Obliterate](https://i.ormos.uk/0b/49/0b499b325dccd8df4e07a2cd16c4f2e914e02ecc6df2087f9ebd06097bbc7727.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20040618000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

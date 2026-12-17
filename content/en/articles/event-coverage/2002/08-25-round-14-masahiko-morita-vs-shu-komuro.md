@@ -44,7 +44,7 @@ archive_source:
   sha256: fdfe866af80bde054e1c07926d68716e12d93c26d372edf8dc5993146a06328a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a946.jpg)
+![](https://i.ormos.uk/c6/19/c61999331281340c220c6be6534dce1b3cf1ff52a18c3009d3928f9c0aebe5a7.jpg)
 
 It's make-or-break time for these two competitors. Masahiko Morita, shining star of the Japanese GP circuit, began the day with just one loss. Since then he's gone 3-2 and now needs to win his final match to have a shot at the Top 8. Shu Komuro faced a harder road at 6-2, but rose to the occasion and now shares Morita's station.
 
@@ -56,7 +56,7 @@ Komuro couldn't press. He held back. Morita pulled up [Mental Note](https://web.
 
 Morita 1 - Komuro 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a945.jpg)
+![](https://i.ormos.uk/88/3a/883ac57e0531a5729d5bcdb08eb00db11aac8fd1e44f759e4ac787addb2c9a84.jpg)
 
 Komuro was forced to mulligan his first hand in Game 2, and then again down to five. They were as good as one could hope for, though. [Mental Note](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note), [Wild Mongrel](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and three lands. Morita again sped out with [Werebear](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear) and then another and a [Wild Mongrel](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). Komuro's pitched [Wonder](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) was letting him soar overhead. [Mental Note](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note) served up [Nimble Mongoose](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose), and now Komuro's mulligan was looking spectacular.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 971c717027cb53c8e453be452087cae41b2c24ee5955c9774536e93073b18070
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl01/863.jpg)*Eugene Harvey vs. Brad Swan*In case you haven't heard by now, Eugene Harvey drafted six [Mystic Zealot](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Zealot)s. He's only starting five, but the sixth one gets sided in in every match. The rest of his deck is good, too.
+![](https://i.ormos.uk/13/34/13349841e4db907f6a9111a65331b1920935923063b2e69e2ed20fada108957b.jpg)*Eugene Harvey vs. Brad Swan*In case you haven't heard by now, Eugene Harvey drafted six [Mystic Zealot](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Zealot)s. He's only starting five, but the sixth one gets sided in in every match. The rest of his deck is good, too.
 
 Brad Swan has a black/blue deck that is not as good as the black/blue deck that he beat in the quarterfinals, but that's mana screw for you.
 
@@ -81,7 +81,7 @@ Eugene, unfazed, played a Zealot.
 
 Swan's [Cephalid Looter](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter) was trumped by Harvey's [Psionic Gift](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psionic+Gift), and both players were drawing extra cards from the Theory all the way.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl01/864.jpg)*Brad Swan*Eugene played a Zealot. Did I mention that? He was up to three and taking nice-sized chunks from Brad's hide with them.
+![](https://i.ormos.uk/3d/20/3d2087289581efbdf4ade817f211409bd3b03af1512d0fbe49b5709719cce294.jpg)*Brad Swan*Eugene played a Zealot. Did I mention that? He was up to three and taking nice-sized chunks from Brad's hide with them.
 
 At this point the game became a blur of sideways Zealots and chump-blocking. It got interesting at one point when Swan cast [Tainted Pact](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Pact) (his deck was full of surprises). Brad flipped up an Egg, a sac-land, an island, and then a [Dreamwinder](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamwinder). Long pause. Nah, flip, Ghastly Demise. Long pause again. Brad takes the Demise and kills a Zealot.
 

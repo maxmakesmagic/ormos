@@ -69,7 +69,7 @@ We got to the baggage claim upon arriving in Valencia, and I quickly collected m
 
 Being the good friend I am and knowing how funny it would be, I offered to lend Gerry some of my clothes, since I would be wearing mostly my Pro Tour coverage team shirts for the weekend. Mine and Gerry's tastes in clothing are about as different as Elton John and the Pope. Gerry is the kind of guy you would expect to meet at a Slipknot concert, while I'm more of the Bloc Party kind of guy. It's the typical indie meets hardcore scene, and guaranteed to be funny to see the end product. Sadly, Gerry looks almost better than I do in my clothes, so it didn't end up being as funny as I was hoping. Oh well, I'll just have to plan better for the next foreign PT. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/flood_9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>This is the real Holy Grail … or at least that's what the folks at the Cathedral of Valencia say.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bb/21/bb21ba0afc1b53f135b3ac8d6f943bb09de4db1079fd66200b696e7c03ea4cd4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>This is the real Holy Grail … or at least that's what the folks at the Cathedral of Valencia say.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 After arriving in Valencia, it became apparent that we had missed the sunny part of Valencia and had arrived just in time for the overcast, rainy part. Lucky us. We made our way to the metro and grabbed a seat. I was pretty sure that I knew the stop we needed on the train, but the stop we were at wasn't on any of my maps. Luckily for us, Jon Sonne and Eugene Harvey were on the same train, and we figured that we'd know we were in the right stop if we saw them get off.
 
@@ -81,7 +81,7 @@ Upon reaching the exit doors, I noticed one of our previous train companions, Eu
 
 Did I mention how much I hate Spanish doors? Don't hold it against me, they started it.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/flood_10.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Getting caught in the doors kinda felt like this.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b3/36/b336d1acbb863c8b8bdbe5557ec975886b24b72b4474b9b8a1457590aaba5cfa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Getting caught in the doors kinda felt like this.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 After a few seconds of stewing in frustration, Eugene managed to summon all the strength he could muster and taught the insolent doors a lesson. Arm and luggage now firmly on the Valencia side of the demon doors, Eugene was now free to continue the long walk from the metro stop to the event site. First off, let me say that the map I was given said it was about a 15-minute walk from the Alameda metro stop to the event site. I, for God knows what reason, am always in disbelief of times quoted to me in directions. Surely it couldn't be a 15-minute walk to the event site. As the four of us left the metro station, the rapidly escalating rain made us realize what we were in for. It had better not be a 15-minute walk to the event site. After about five minutes of walking, Sonne uttered the thought that had to be going through all our minds at the same time—so why didn't we take a cab again?
 
@@ -109,7 +109,7 @@ I woke up next morning and introduced myself to Hanno Terbuyken, who was sharing
 
 I filled my plate to the brim with food and sat to eat. As Hanno and I began to eat our food, Craig dropped by and asked if we were planning on drafting later. I said I'd be down for it after we finished up for the day, but I didn't really want to think about it until we got closer to done. "Oh, you mean you haven't heard? They cancelled Day One of the PT."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/flood_11.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Flooding waters jeopardized the Pro Tour late Thursday night.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c2/40/c240f77882b03e1f20949d2cbbfc245731eb8b9fa3a69518f6ae3344070c6029.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Flooding waters jeopardized the Pro Tour late Thursday night.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 .
 

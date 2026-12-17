@@ -44,7 +44,7 @@ archive_source:
   sha256: 7f78d94c0da7f9f7ec657376b8515f3254a3d87288435c6c9cf41897439e4979
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/811.jpg)*Chris Benafel*
+![](https://i.ormos.uk/1c/8d/1c8d67dd439cceda85477befc05e7557e684a70487520c5dcead805eccb9da32.jpg)*Chris Benafel*
 
 The match started with a big discussion over the die roll. Chris Benafel had beaten Rob to the Feature Match area, and seated himself with the advantage of being able to see the clock, so Rob wanted to use the standard die roll to determine who would decide on the seating arrangements.
 
@@ -58,7 +58,7 @@ This match started pretty friendly but got heated rather fast. Chris was the fir
 
 During Chris's fourth turn, Rob said, "Try and play just a little bit faster." Chris took about four minutes to decide to play Mirrorwood Treefolk (with only plains and forests in play, no mountains to use the damage re-directing ability on the Treefolk). This methodical nature was exactly why Chris had four draws in his record, and Rob didn't want to be the fifth.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/823.jpg)*Chris Benafel vs. Rob Dougherty*
+![](https://i.ormos.uk/16/60/166023488c92b5f0cd6d42d3460f6479ff1a800f2354011efa00f40266cd7434.jpg)*Chris Benafel vs. Rob Dougherty*
 
 Rob drafted a nice red-green-black deck with tons of removal, and Chris drafted green-white-red, but none of his mountains wanted to surface. At a later moment in this game, Rob had out the Thornscape Apprentice, Horned Kavu, and a three-counter-kicked Emblazoned Golem, while Benafel was still stuck with four land (no mountains), an Amphibious Kavu, Mirrorwood Treefolk, and his Penumbra Bobcats.
 
@@ -72,7 +72,7 @@ Chris finally drew a mountain a little too late to cast Benalish Emissary with k
 
 Judge Sheldon Menery gave both players three minutes to sideboard and shuffle, letting them know that they were being timed. At each one minute interval, he mentioned the time, and when the time came to approximately three minutes and twenty seconds, he notified both players that they received warnings for slow shuffling. He then asked if either player had received previous warnings for this same offense.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/814.jpg)*Rob Dougherty*
+![](https://i.ormos.uk/94/8f/948f30a9b6cf85e449f21e22ee40a66ab3f0ef88d543632b0edace8c0baefb53.jpg)*Rob Dougherty*
 
 Chris said "Yes, I got one yesterday." Sheldon then wandered off to get some consultation on what the penalty would be.
 

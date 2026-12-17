@@ -50,7 +50,7 @@ Lybaert won the die-roll but had to take a mulligan before he started off with [
 
 "Nice card," Lybaert commented.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/qf3lybaert.jpg"></div>&#10;&#10;			<div><i>Marijn Lybaert</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/6b/64/6b64e8677375b94b0d2f19c202e4b5c09d71543600ef4a6f95a4dcb57e2af900.jpg"></div>&#10;&#10;			<div><i>Marijn Lybaert</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Lybaert's [Barony Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barony+Vampire) traded with the [Runeclaw Bear](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) and was replaced by [Phantom Beast](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Beast). Black made two small critters in [Sylvan Ranger](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Ranger) and [Stormfront Pegasus](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormfront+Pegasus). Lybaert cast [Sign in Blood](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sign+in+Blood), attacked with the Beast and passed the turn with three [Island](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s up. Nevertheless he didn't interfere when Black summoned a second [Sylvan Ranger](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Ranger) and equipped that – with a vengeance.
 
@@ -60,7 +60,7 @@ Black summoned and equipped a second [Runeclaw Bear](https://web.archive.org/web
 
 **Sam Black 0 – 1 Marijn Lybaert**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/qf3black.jpg"></div>&#10;&#10;			<div><i>Sam Black</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/82/00/82003900deb9b0d00118f3d365cfb6f1baeb3e2e4686dbf8f6dfe498e683ab4c.jpg"></div>&#10;&#10;			<div><i>Sam Black</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Black started with a pair of [Runeclaw Bear](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear)s. One was returned to his hand by [Æther Adept](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Adept), the other traded with it. Lybaert once again had [Phantom Beast](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Beast) followed by [Air Servant](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Servant), Black had [Elvish Archdruid](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Archdruid) followed by [Duskdale Wurm](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskdale+Wurm). The stakes were quickly raised to astronomical height in this game.
 

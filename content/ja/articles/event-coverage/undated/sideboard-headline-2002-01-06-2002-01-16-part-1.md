@@ -61,7 +61,7 @@ render_recovery:
 
 勿論、最初はこれから。昨年のイベントラッシュがようやく終わったかと思ったら、早くも Pro Tour が始まってしまいました。おかげで、ほとんど誰もろくに練習できぬまま**去年の残り火を頼りに**参戦しちまったわけですが、その結果やいかに。
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/PTSD02/a789.jpg">&#10;　いきなり1st Draftで<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/700dr1">Brian Hackerが飛ばしてます</a>。あえてどの部分とは<b>怖くて書けません</b>が、その結果は 2－2 とまずまずだったようです。一方、日本勢でも<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/jparticle.asp?x=ptsd02/700jpdr1">モリカツがいつも通り</a>の感じでこちらも 2-2。<br>&#10;細かいところに注目すると、Noah Boekenが<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/680fm4">Aboshanよこせやゴラァァ</a>と中々愉快なイチャモンをつけてたり、言われたGab Tsangの写真が妙に困り顔でお勧めです。&#10;<img src="http://wizards.com/sideboard/images/PTSD02/a733.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9d/69/9d69020790124f6368780e60167fdb4129e128dcee0ea3c9414fde64e6516e3a.jpg">&#10;　いきなり1st Draftで<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/700dr1">Brian Hackerが飛ばしてます</a>。あえてどの部分とは<b>怖くて書けません</b>が、その結果は 2－2 とまずまずだったようです。一方、日本勢でも<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/jparticle.asp?x=ptsd02/700jpdr1">モリカツがいつも通り</a>の感じでこちらも 2-2。<br>&#10;細かいところに注目すると、Noah Boekenが<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/680fm4">Aboshanよこせやゴラァァ</a>と中々愉快なイチャモンをつけてたり、言われたGab Tsangの写真が妙に困り顔でお勧めです。&#10;<img src="https://i.ormos.uk/6e/8f/6e8f6c6de44d67f820b97505f1640ad45b80da44446f70147ce4d7a16caf4055.jpg"></td>&#10;</tr>&#10;</tbody></table>
 
 日本人の初日成績をまとめてみましょう。  
  最初のドラフトデッキの成績。
@@ -76,7 +76,7 @@ render_recovery:
 
 日本人トップは二回のドラフトを共に 3-1 、2-1 と中々の好成績で折り返した**デュエル中ほっぺた叩かしたら日本一**の安藤。確か日本語版でもネタになってましたね。
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/PTSD02/a681.jpg"></td>&#10;<td><p>しかし、この日一番のネタは奇妙な位置の<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/600d1recap">強烈な濃さ</a>。おかげで、翌日の1st Draft、桧垣・上田の両名は<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/595dr3">大変な事</a>になってました。そりゃ、一番下の卓でもFeatureするよねぇ。なにしろ</p>&#10;<p><b>ワールドチャンプ大集合</b></p>&#10;<p>1. Reinhard Blech<br>&#10;2. Ueda Sunao<br>&#10;3. Kai Budde <br>&#10;4. Svend Geertsen <br>&#10;5. Higaki Takao <br>&#10;6. Jon Finkel <br>&#10;7. Tom Van de Logt <br>&#10;8. Ryan Fuller </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/10/94/109402f3f91bbd1fd8beed3c8d5021c5631931c8a1dd8e0c9b3bb42e5583b805.jpg"></td>&#10;<td><p>しかし、この日一番のネタは奇妙な位置の<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/600d1recap">強烈な濃さ</a>。おかげで、翌日の1st Draft、桧垣・上田の両名は<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/595dr3">大変な事</a>になってました。そりゃ、一番下の卓でもFeatureするよねぇ。なにしろ</p>&#10;<p><b>ワールドチャンプ大集合</b></p>&#10;<p>1. Reinhard Blech<br>&#10;2. Ueda Sunao<br>&#10;3. Kai Budde <br>&#10;4. Svend Geertsen <br>&#10;5. Higaki Takao <br>&#10;6. Jon Finkel <br>&#10;7. Tom Van de Logt <br>&#10;8. Ryan Fuller </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 さて、[3rd Draft終了時](https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/934r11stand)まで時を進めてみましょう。
 
@@ -104,10 +104,10 @@ QuarterFinal、今回で引退を表明しているDonnie Gallitzがなんとか
 
 に仕上がっています。ほんの触りだけ紹介すると
 
-![](http://wizards.com/sideboard/images/PTSD02/a484.jpg)
+![](https://i.ormos.uk/ab/c8/abc8e8eec19dcd58583d9e7f1b301b484b378b0b4782aa4e273696e829cc3aa6.jpg)
 
 **色んな意味で**引退が惜しい人材です。 
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/PTSD02/a551.jpg"></td>&#10;<td><p>さぁ決勝です。一方が <a>Beast Atack</a>と<a>Overrun</a>なら、もう片方にはカマールと火猫。見方を考えると緑のアンコモン vs 赤のレア。この<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/380finals">ゴージャスな対決</a>を見事制したのは…</p>&#10;<p>なんと、<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/422meraghni">マジックを始めてからほぼ１年</a>というフランスの新鋭、<b>Farid Meraghni</b>。Grats!</p>&#10;</td>&#10;<td><img src="http://wizards.com/sideboard/images/PTSD02/a461.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fd/68/fd6895d7d9e38f7fa4f2b65477d1aaf5b7714e9be24dd3d78e8aaa0fb33aec25.jpg"></td>&#10;<td><p>さぁ決勝です。一方が <a>Beast Atack</a>と<a>Overrun</a>なら、もう片方にはカマールと火猫。見方を考えると緑のアンコモン vs 赤のレア。この<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/380finals">ゴージャスな対決</a>を見事制したのは…</p>&#10;<p>なんと、<a href="https://web.archive.org/web/20050124072114/http://wizards.com/sideboard/article.asp?x=PTSD02/422meraghni">マジックを始めてからほぼ１年</a>というフランスの新鋭、<b>Farid Meraghni</b>。Grats!</p>&#10;</td>&#10;<td><img src="https://i.ormos.uk/6f/d9/6fd9b36e71e7e28bd9966ea48e374eacf547841896b597a355bd0d941544ce17.jpg"></td>&#10;</tr>&#10;</tbody></table>
 
 長くなったので今週は分割。

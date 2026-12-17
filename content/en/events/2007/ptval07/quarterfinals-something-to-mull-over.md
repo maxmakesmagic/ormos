@@ -91,7 +91,7 @@ Three Japanese players made the Top 8 here at PT–Valencia, and Shuhei Nakamura
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/qf_koike_nakamura.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shuhei Nakamura and Takayuki Koike vie for the chance to represent Japan in the Semifinals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/0b/08/0b087a79b2093d47c409519755d2d67845bd776012ea189ec455970330b2f628.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shuhei Nakamura and Takayuki Koike vie for the chance to represent Japan in the Semifinals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Shuhei won the roll and decided to play first in this untimed best of five match. His opponent, Takayuki Koike, started things out with a Grim Lavamancer and a Dark Confidant, about as good a start as his deck could hope to get. Shuhei was ready, though, and had an Azorius Signet to power out a third-turn Wrath of God. Koike began committing his resources to denying Shuhei his. On two consecutive turns, Shuhei had an Urza's Power Plant reduced to rubble via a Vindicate. A Fact or Fiction got Shuhei an Urza's Tower and Skycloud Expanse at the expense of a Meddling Mage, Sundering Titan, and Thirst for Knowledge to replace the lands Koike had just destroyed.
 
@@ -105,7 +105,7 @@ This is the second time I've had the pleasure of watching Shuhei, and it's seeme
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/qf_koike.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Win or lose, Koike has made his mark.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/23/2a/232a3fcdcac80a0574e113a87c6d481cdbc3ee0b1a0c080d4b8c5a74c5af9e8e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Win or lose, Koike has made his mark.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Koike began the second game with a mulligan on the play, which is never good. Any mulligan is bad, but on the play you're effectively putting yourself down two cards. His second hand had only one land and a variety of difficult-to-play spells. To five he went.
 
@@ -123,7 +123,7 @@ Koike's first card drawn from a Confidant this match was a doozy. Duress only co
 
 Koike decided to put the pedal to the metal. The fewer turns he gave Shuhei to find lands the better. Isamaru, Hound of Konda and a grande-sized Kird Ape built the army to a fair size. As predicted, Shuhei took the Dark Confidant with a Threads, but Koike soon burnt that bridge with a Firebolt. Shuhei's Meddling Mage took an Isamaru with it on Koike's attack, and Koike was out of gas. When Shuhei took one of Koike's Kird Apes with his other Threads, and it put the board at a sort of parity. Each player had a Kird Apes, but Shuhei was, ironically, ahead on life 12-9.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/qf_nakamura.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shuhei makes his move.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/59/fa/59fa2ed095fdfcef555ecd9cdff200d546e597723610d319b596232dae8d89a2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shuhei makes his move.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Koike was down to one card in his hand by this point, and his deck continued to cough up fetch lands. Shuhei wasn't ready to run out of lands either, but his transmuted-for Academy Ruins was a bit better than a fetch land, especially with an Explosives in the bin. Koike did manage to clear the disloyal Apes away with a Lightning Helix, which put him back up to a comfortable 12, but he still had to do 8 more damage to Shuhei with only a Kird Ape and one card in hand. Thanks to a flashed back Firebolt and another attack from a Kird Ape, Shuhei was down to a very precarious four.
 

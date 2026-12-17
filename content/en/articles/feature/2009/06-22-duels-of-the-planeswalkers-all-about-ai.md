@@ -195,7 +195,7 @@ Interestingly, as an experienced—but decidedly amateur—**Magic** player myse
 
 Then there's the time it attacked with a bunch of green creatures, let me block, and only *then* used [Elvish Piper](https://web.archive.org/web/20090622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper) to drop a [Roughshod Mentor](https://web.archive.org/web/20090622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roughshod+Mentor) into play and give everything trample. Aaaah, how I laughed ....
 
-<table><tbody><tr><td><div><div><img alt="Elvish Piper" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Elvish+Piper"></div></div></td><td><div><div><img alt="Roughshod Mentor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Roughshod+Mentor"></div></div></td><td></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Elvish Piper" src="https://i.ormos.uk/b1/a5/b1a5fe1f624c5794b649e2404ee4134f688d75180c5658f192bd753f6067bf8b.jpg"></div></div></td><td><div><div><img alt="Roughshod Mentor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Roughshod+Mentor"></div></div></td><td></td></tr></tbody></table>
 
 Anyway, that's a brief look into the **Duels of the Planeswalkers** AI. It might sound complicated, but actually? It's *much* more complicated that the above makes it sound! I've simplified a lot of things for this article. Hopefully you can get a feel for how it thinks and breathes.
 

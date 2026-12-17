@@ -54,7 +54,7 @@ After working his way into the playoff, which included not getting to draw in fr
 
 Before going onstage to play against Cornelissen, he playtested the matchup for about ten minutes. "It was about even, but Mattias Jorstedt told me to go for the Geddons after sideboarding," Kai reveals. That strategy turned out to work perfectly. Budde won the first game after he managed to draw more lands than the Dutchman, and in the other games, he went for some early beatdown with Steadfast Guards. The German even sideboarded out his own Rebel Informer, a choice that was questioned by the two commentators Randy Buehler and Chris Pikula. "I don't like Informer against him as he has five Wraths. I just played a couple of 2/2s, beat him, and then Geddoned. He had virtually no blockers," Kai explains. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/653.jpg)
+![](https://i.ormos.uk/c4/cf/c4cf790f4f652d33fdb8e684b8cb7a568a1d7d2043a534f8001dba3823eda203.jpg)
 
 Kai's Rishadan Ports were also crucial. He drew six Ports over the course of two games, and so he was able to shut down Cornelissen's white mana sources so that he couldn't cast Wrath of God or blue mana sources so that he couldn't cast Counterspells. 
 
@@ -62,7 +62,7 @@ In the finals, Kai was really calm and focused, and he seemed to be in perfect c
 
 Kamiel Cornelissen doesn't feel like changing anything either. "I think I'll attend each Pro Tour from now on, but I won't start playing professionally. I'll just test a little before each Pro Tour," he says. The 19-year old math student was very happy with finishing second though. "When I made Top 8, I didn't think I had really good chances against Finkel, but then I beat him and I even won the round after that," Kamiel smiles. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/656.jpg)
+![](https://i.ormos.uk/5e/49/5e49cb159e00bd3ff30b047919f4d46630388de3d6a7dcf0ddedc34a6a9aa294.jpg)
 
 After his victory, Budde walked away with $30,000 and enough Pro Tour points to get back on the Masters Series. Cornelissen won $20,000 and he also qualified for the Masters Series. "My goal is to try and stay q'd for Masters. Then I'll just try to keep playing in each Pro Tour, and I'll see how well I do," Kamiel says. The modest Dutchman doesn't even want to be famous, he just wants to finish his studies and do some other things than Magic. 
 

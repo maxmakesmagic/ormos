@@ -60,7 +60,7 @@ Perhaps the most successful archetype at Regionals - red-green beatdown - was an
 
 ### Team Grand Prix-Nagoya
 
-![](http://www.wizards.com/sideboard/images/gpnagoya02/981.jpg)
+![](https://i.ormos.uk/9a/8f/9a8f5fc4ad7ca06e1e007dfe4b48ee8e4d8acc4425c810677c6ef8e56245a979.jpg)
 
 While Americans played Standard and Germans competed for the National Championship title, the one-slot qualifier for the next year's Team Masters was being held in Japan. An average size event for Japan, GP-Nagoya gathered about 200 teams. 
 

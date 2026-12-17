@@ -562,7 +562,7 @@ There are five decks that are running roughshod over the field here at Grand Pri
 
 This round, we were able to find excellent matchups between these marquee decks in order to give a fairly good view of what has been happening around the upper half of the tournament all weekend long. Under the cameras, Brad Nelson's Monoblack Devotion deck fought desperately against Brandon Burks's Esper Control deck to determine who would remain undefeated in the tournament, while Andrew Cuneo's Orzhov Midrange deck fought against Jon Bolding's Colossal Gruul. Behind them, Gaudenis Vidugiris brought Monoblue Devotion to bear against Brian Braun-Duin's Monoblack Devotion deck, in a fight to see which God reigns supreme this week. The final match pitted Todd Anderson's Monoblack Devotion against Jon Stern's Gruul Beats.
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/SternAndersonVidugirisBraunduin10%20%28640x462%29.jpg) 
+![](https://i.ormos.uk/ff/1c/ff1cc0d5f5e1fa1f65c318ef13df6a946fa31e09c69f1ca650d669d0317fb856.jpg) 
 
   
 
@@ -582,7 +582,7 @@ The first game of this match went undeniably in Bolding's favor.
 
 "Basically, he just killed me with Polukranos," Cuneo said after the match.
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/NelsonBurksBoldingCuneo10%20%28640x386%29.jpg) 
+![](https://i.ormos.uk/7b/80/7b8067f8434e7953880ff53063a590555803c17b1acb970317d3b18047a830ec.jpg) 
 
   
 
@@ -666,7 +666,7 @@ The final match in the Feature Match area is about as true a mirror match as we 
 
 Starting with the true mirror, things began with a boom. Nelson had spoken earlier about how difficult the Monoblack Devotion deck can be to play, and how many players tend to overlook the offensive capabilities of the deck. In his match against Anderson, he demonstrated exactly what he meant by that. Both games were over in a flash, both with nearly identical draws. Nelson opened with a Thoughtseize and followed that up with a Pack Rat, immediately building his army. Anderson didn't have a way to remove the Rats before they multiplied, and the *Return to Ravnica* bomb carried Nelson one step closer to Top 8. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/NelsonAndersonRochaEckert12%20%28640x337%29.jpg) 
+![](https://i.ormos.uk/26/63/2663d489f405c8537bda81def42d98c947e7b4600b5b87751f60b31b2b1c2457.jpg) 
 
   
 
@@ -676,7 +676,7 @@ The next game was a perfect illustration of the first big difference between the
 
 The final game was all about Rakdos's Return, as a pair of Returns again devastated Rocha's hand. Drawing off the top, Rocha was able to find a Blood Baron of Vizkopa, but Eckert peeled back himself, using Chandra, Pyromaster, to draw into an Elspeth, Sun's Champion, immediately destroying the large threat. From there, Eckert found his own Blood Baron and ended the match. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/FogleJensenObryantBlack12%20%28640x404%29.jpg) 
+![](https://i.ormos.uk/2a/8b/2a8b89630682d0906d301ebc7d6199593c6989754de06429d4a201e07c79affa.jpg) 
 
   
 
@@ -684,7 +684,7 @@ In Sam Black's Monoblue Devotion "mirror," he took Game 1 from Christopher O'Bry
 
 The final match was an Esper Control mirror match between Hall of Famer William Jensen and Jack Fogle. In true Esper mirror fashion, the first game of the match went *long*. Roughly forty minutes of the match were spent jockeying for position as libraries melted away. Jensen had managed to lock up Fogle's Planeswalkers in Detention Spheres, keeping him from being able to get too far ahead. Both players cast and resolved large Sphinx's Revelations over the course of the game, putting them both in reasonable danger of decking themselves. Fogle ultimately managed to cast a Planar Cleansing, freeing his Planeswalkers, but it wasn't until Jensen had already managed to land an Ætherling. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/JensenTinyLibraries12%20%28640x467%29.jpg) 
+![](https://i.ormos.uk/94/0e/940ed9465eca8529fd06e0f92de140e1cdf505d10b2b5024858722a62794c58a.jpg) 
 
   
 

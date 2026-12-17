@@ -828,7 +828,7 @@ Since all of the important pieces are Common or Uncommon, I decided to avoid add
 
 ### Assasssan ... assisss... *killers*.
 
-![kiku_nights_flower](http://www.wizards.com/magic/images/cardart/CHK/kiku_nights_flower.jpg)
+![kiku_nights_flower](https://i.ormos.uk/42/fa/42fabfd6d1c2bdec5ba426196af1ea873f1ec0bdcaa70ae2b0df35ba32ba4ec6.jpg)
 
 In part two of my 102 part series, Better Know Standard Tribal Wars, I'm going to take a look at Assassins. The fightin' Assassins! There are only five of them in Standard, four Humans (Kiku, Night's Flower, Royal Assassin, Orzhov Euthanist, and Nekrataal) and one Zombie (Unliving Psychopath). I'm not sure how the Psychopath became a Zombie, but according to the rumours, he accidentally assassinated himself during an Assassin's Guild hazing ritual gone awry. I'll have to check the latest Darwin Awards to be sure, though. 
 

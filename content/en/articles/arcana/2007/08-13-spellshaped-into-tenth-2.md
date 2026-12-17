@@ -77,4 +77,4 @@ They are all creatures "shaped" by spellshapers in *Future Sight*: [Cloudseeder]
 
 But the biggest mystery is [Goldmeadow Lookout](https://web.archive.org/web/20070813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldmeadow+Lookout). It creates a token with the name of no existing **Magic** card. *Future Sight* indeed?
 
-<table><tbody><tr><td><div><div><img alt="Goldmeadow Lookout" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goldmeadow+Lookout"></div></div></td><td><img alt="" src="https://i.ormos.uk/51/db/51dba31372e3a7706106253ea570c7014da2fbee9d41853c9461d86acb54d935.jpg"></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Goldmeadow Lookout" src="https://i.ormos.uk/6b/8a/6b8affc94de1c63b673e8b2d1a7feafde00964e4c05d6bb1174b5e5aba1bf12e.jpg"></div></div></td><td><img alt="" src="https://i.ormos.uk/51/db/51dba31372e3a7706106253ea570c7014da2fbee9d41853c9461d86acb54d935.jpg"></td></tr></tbody></table>

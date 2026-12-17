@@ -2335,7 +2335,7 @@ Angry Ghoul や Aluren にしても、多色でオプションを増やした場
 
 用意されているクリーチャーも、前述の《冥界のスピリット》に《悪魔の布告》をものともしない《共生のワーム/Symbiotic Wurm》（《新緑の魔力》は耐性があるとはいえ最初のトークン生成にスタックされれば意外にあっけない）、メインからの《要塞の監督官》（サイドには《アーボーグのシャンブラー/Urborg Shambler》まで用意されている）、万能除去の《顔なしの解体者》・・・・と死角無しです。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthou02/a379.jpg"><br><i>構築の帝王</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fe/a5/fea534f86eabaef4e05d2cb961208dae3565fc1e8ca698f57b57a011f047ac73.jpg"><br><i>構築の帝王</i></td>&#10;</tr>&#10;</tbody></table>
 
 ですが何といってもこのデッキで最も特筆すべき点は《裏切り者の都》でしょう。  
  この土地が入っているということだけで、メインでの《最後の儀式》、サイドボードの《ファイレクシアの抹殺者/Phyrexian Negator》の持つ意味は全く違ってくるのです。

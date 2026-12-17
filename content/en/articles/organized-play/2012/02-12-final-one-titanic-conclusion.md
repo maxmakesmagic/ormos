@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/sf_2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/sf_2)
 
   
 [Semifinal  
@@ -84,7 +84,7 @@ Paulo Vitor Damo da Rosa
 
 The Pro Tour has been defined over the past few years by two words: Channel, Fireball. Not the combo, of course, but the super team from California. It looked as though 2012 would be no different as we sat down for the finals of Pro Tour *Dark Ascension*. The finalists? ChannelFireball teammates Paulo Vitor Damo da Rosa and Brian Kibler, playing 74/75 card copies of the deck many of their team brought to the event.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/final_kibler_vs_pv.jpg)
+![](https://i.ormos.uk/74/57/74572a1b9754410cddb3c57beec49f908eddace6ad8624192e28442e3644282e.jpg)
 
 *Brian Kibler and Paulo Vitor Damo da Rosa: two teammates playing for their second Pro Tour victory.* 
 
@@ -98,7 +98,7 @@ The first game started off much as you would expect from a Wolf Run mirror match
 
 [Primeval Titan](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) came crashing to the battlefield ahead of schedule for PV and called forth an [Inkmoth Nexus](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) and [Kessig Wolf Run](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run). His opponent followed suit with a copy of his own and also fetched up [Inkmoth Nexus](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) and the namesake Wolf Run. The two titans traded in combat, but a post-combat [Green Sun's Zenith](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) gave PV a second copy and having won the die roll and starting on the play seemed like it was going to be too much an advantage for Kibler to overcome.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/finals_pv1.jpg)
+![](https://i.ormos.uk/99/71/997173a19b932ab5496bf5d8af11b2310c5240cce40260f160065e67bec095b1.jpg)
 
 *PV goes on the offensive in the first game, pressing his advantage of going first.* 
 
@@ -110,7 +110,7 @@ Brian Kibler 0, Paulo Vitor Damo da Rosa 1
 
 "I used up all my [Galvanic Blast](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast)s against Jon!" Kibler laughed as he prepared for Game 2, slyly referencing his improbable win against the great with three [Galvanic Blast](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast)s in the fifth game for exactly lethal through [Negate](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) and the help of metalcraft.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/finals_pv2.jpg)
+![](https://i.ormos.uk/81/3c/813c60c16d58e23768130fefeb47c627ceee84d3010e5026972db8a4b970c28e.jpg)
 
 *PV's happy Kibler used up all of his [Galvanic Blast](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast)s in the previous match.* 
 
@@ -122,7 +122,7 @@ As they had in the first, both games played mana acceleration in the second with
 
 Both players cast and traded copies of [Huntmaster of the Fells](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) and the first [Primeval Titan](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) of the game entered the battlefield for Kibler. The 6/6 tutored up [Kessig Wolf Run](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run) and [Inkmoth Nexus](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus), no doubt as it had done many times throughout the course of the weekend, but it died a turn later to [Karn Liberated](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) out of PV. The Planeswalker hit the battlefield and exiled the massive threat forcing Kibler to reload with an [Inferno Titan](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan). Did his opponent have an answer to that?
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/final_kibler1.jpg)
+![](https://i.ormos.uk/73/3e/733e5c1e1f94ac097b79af4e106fbaba04cbbdf667d1ff00f2002d2f6a461a60.jpg)
 
 *Kibler drops titan after titan, not even slowing down in the face of the mighty [Karn Liberated](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated).* 
 
@@ -144,7 +144,7 @@ PV activated three [Inkmoth Nexus](https://web.archive.org/web/20120212000000/ht
 
 [Green Sun's Zenith](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) from Kibler gave him [Primeval Titan](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), which gave him two [Inkmoth Nexus](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) and threatened to give him the win in short order. PV had no choice but to continue pressing with his Nexus lands, but lost one to a [Naturalize](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) and had the other chump-blocked. Did he have any solutions left to his opponent's plays?
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/finals_kibler2.jpg)
+![](https://i.ormos.uk/6b/9c/6b9c7ba3b13e0c85eb0cdd0ff8fa78a7cbb081cae967a82b5a8ed2897f3c0917.jpg)
 
 *Kibler pushes for a win in order to break serve of players winning while going first. Can PV stop him?* 
 
@@ -176,6 +176,6 @@ His opponent finally found some help from a [Solemn Simulacrum](https://web.arch
 
 Brian Kibler 3, Paulo Vitor Damo da Rosa 2
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/finals_victory.jpg)
+![](https://i.ormos.uk/3d/97/3d97332ea6629f7aabb1a28344c7b7b8505696e06c0b3fe728202078b8419bff.jpg)
 
 *Congratulations to Brian Kibler, winner of Pro Tour *Dark Ascension*!*

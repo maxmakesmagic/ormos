@@ -429,7 +429,7 @@ I asked these questions of nearly 200 ***Magic*** players, and the results prove
 
 Before the evening of course there is still an absurd amount of events on. As I type this there is Ravnica sealed deck going on in front of me. Beyond that, players are battling in the Vintage event. To my left, Quentin Martin is scribbling down decklist ideas for 15 card Highlander that takes place tomorrow, and over the tannoy, calls are going out for Standard Pauper ***Magic*** round 2, and M11 rotisserie draft – a format that has captured the imagination here in London, that Rich will be covering in more detail. I honestly cannot think of an event I've been at before with quite the strength and depth of games for players not qualified for Nationals. Even if you never play in any of the four PTQs this weekend, there is plenty to do.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gbnat10/I%27m%20told%20this%20is%20a%20real%20man%27s%20format.jpg)*I'm told this is a real man's format.*  
+![](https://i.ormos.uk/27/ea/27ea56b26e6336811d509560ebac8a2bfe0e0ed978b0f5fe269eb7e8c59ec5aa.jpg)*I'm told this is a real man's format.*  
 
 ## Feature Match Round 10 Tom Reeve vs Craig Stevenson
 
@@ -559,7 +559,7 @@ With M11 now firmly established, it's inevitable that demand for the original Pl
 
 Extended – The format for Pro Tour Amsterdam, Extended has undergone a seismic shift, meaning that new deck tech is hard to find ahead of the big event in the Netherlands next month. Even the traders, who can look at raw numbers of 'ins and outs' to detect trends are having a hard time getting a handle on the format. Until new archetypes come to public attention, many players are holding on to their recent Standard decks and adding a few cards here and there, rather than actively exploring the deckbuilding space afforded by the new format. [Bitterblossom](https://web.archive.org/web/20100821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom)? Not yet a massively sought-after card. After Amsterdam? Who knows...
 
-![Grim Monolith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Monolith)
+![Grim Monolith](https://i.ormos.uk/ac/24/ac24bfaa1dd8165a7917f7b12186f566c484fbad54bf1142456be3f60e728d28.jpg)
 
 Legacy – There's no doubt that the hottest properties in **Magic** right now are the original dual lands. It's becoming increasingly difficult to find them, as the popularity of Legacy has just exploded in the last year or so. Of the duals, [Underground Sea](https://web.archive.org/web/20100821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+Sea) and [Tundra](https://web.archive.org/web/20100821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tundra) seem to be the most popular. Intriguingly, each new iteration of the banned and restricted lists can radically shake up the trading environment. When [Grim Monolith](https://web.archive.org/web/20100821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith) recently became unbanned, it's desirability changed massively, and the volatility of Legacy is part of the appeal.
 

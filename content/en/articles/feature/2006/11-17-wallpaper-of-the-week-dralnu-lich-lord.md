@@ -69,6 +69,6 @@ This week's desktop wallpaper is Greg Staples' **[Dralnu, Lich Lord](https://web
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/dralnu_1024.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/dralnu_800.jpg)
 
-![Dralnu, Lich Lord](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dralnu%2C+Lich+Lord)
+![Dralnu, Lich Lord](https://i.ormos.uk/9f/d2/9fd246b23fdd89710b999ba3f84344a0c879ba79a205f14477feb04727d76282.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20061117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

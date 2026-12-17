@@ -159,7 +159,7 @@ Jan started 8–0 and eventually finished in 44th place. That's not too shabby c
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Gerry Thompson](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_gerrythompson.jpg)**Gerry Thompson**  
+![Gerry Thompson](https://i.ormos.uk/b5/7b/b57bc202377f84fcb56567cf3cc4eb7c8f4cddfe6d4d3de31dce33141db02148.jpg)**Gerry Thompson**  
 [@G3RRYT](https://twitter.com/@G3RRYT)  
 [Email Gerry](https://web.archive.org/web/20140121000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Gerry%20Thompsonamp;amp;headline=%5BEmrakul%27s%20Vengeance%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20140121000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Gerry%20Thompson)  

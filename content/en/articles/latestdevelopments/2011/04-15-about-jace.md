@@ -95,7 +95,7 @@ Emergency bannings, or bannings announced on days other than our regularly sched
 
 Standard is not currently in anywhere near as dire straits as this. Compared to then, it seems quite healthy to me. Although one card is obviously stronger than the others, that card costs four mana, is cast for four mana, and does not win the game on the spot. Standard is nowhere near being dominated by combination decks with turn-three kills, so an emergency ban is not warranted.
 
-![Memory Jar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memory+Jar)
+![Memory Jar](https://i.ormos.uk/37/4c/374ca96e0fa01f2fd11b74c502a81cae97d5a660bb4584b46d71f7c73f740e07.jpg)
 
   
 

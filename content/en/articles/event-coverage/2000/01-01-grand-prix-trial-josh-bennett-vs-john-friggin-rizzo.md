@@ -44,7 +44,7 @@ archive_source:
   sha256: b7b42469764fb221e9a0dc92bb75ed54286911c63061a909ecd6fa489ade61f4
 render_recovery: []
 ---
-![Josh Bennett and John \"Friggin\" Rizzo](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/11a.jpg)*Josh Bennett and John "Friggin" Rizzo*
+![Josh Bennett and John \"Friggin\" Rizzo](https://i.ormos.uk/65/d6/65d6345190576d8261bcab5daca975901c896cfbfc3d2e5f17e594b17c0a814e.jpg)*Josh Bennett and John "Friggin" Rizzo*
 
 Just two days before Wrestlemania X-7, Josh Bennett gave us a preview in his 2-0 defeat of John Rizzo in a brutal hardcore match. Bennett's victory featured multiple piledrivers with a Phyrexian Scuta and a bone-crunching DDT using the appropriately named Death Bomb.
 
@@ -64,7 +64,7 @@ Rizzo offered everyone a Cinnamon Altoid. Altoids and Penguin mints are the ulti
 
 Both players were using the custom PES Grand Prix Detroit scorepads. Rizzo was going sleeveless while Bennett protected his deck with the pearl-colored Ultra Pro sleeves. From my experience, these are the best sleeves that Ultra Pro has to offer. It's much better to use white sleeves than black sleeves because thumbnail marks and small bends don't show up as easy, which translates to less warnings for marked cards.
 
-![Josh Bennett](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/8a.jpg)*Josh Bennett*
+![Josh Bennett](https://i.ormos.uk/20/06/2006cd6a9eb27093f24efc44370b4b32d3b02581ea37192065a9d6902360788c.jpg)*Josh Bennett*
 
 The players dramatically rolled a black 20-sided die to see who would choose the play order. Rizzo started by rolling an impressive 17. Bennett clearly felt inadequate when all he could muster up was a 10. Both players drew their opening hands and neither decided to mulligan. The game was on!
 
@@ -98,7 +98,7 @@ Both players went about looking through their sideboards for something that woul
 
 Bennett responded with, "That's why they call it sealed deck."
 
-![John \"Friggin\" Rizzo](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/9a.jpg)*John "Friggin" Rizzo*
+![John \"Friggin\" Rizzo](https://i.ormos.uk/bb/73/bb730fa8205399cc8ecb65d0957205fc540cb6be03b83a73bfb3bc2e32ff135f.jpg)*John "Friggin" Rizzo*
 
 After several long minutes of silence, Rizzo decided to add some commentary, "There was very little banter in between the games."
 
@@ -124,7 +124,7 @@ On Rizzo's next turn he used Breath of Darigaaz to remove the Lava Zombie and pl
 
 The next turn was complicated. Bennett used Reckless Spite, targeting Rizzo's Apprentice and Attendant. Rizzo responded by sacrificing the Attendant for mana and using Death Bomb, sacrificing his Apprentice and destroying Bennett's Kavu Scout. Bennett removed the five life from his total until, like a Florida recount, judge Duncan McGregor reminded the players that Bennett didn't actually lose five life because the Reckless Spite was countered since neither one of it's targets were still in play when the spell tried to resolve.
 
-![Josh Bennett vs. John \"Friggin\" Rizzo](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/4a.jpg)*Josh Bennett vs. John "Friggin" Rizzo*
+![Josh Bennett vs. John \"Friggin\" Rizzo](https://i.ormos.uk/3f/e6/3fe6058f732a46bdc6b6bc425de9fc43c532e96b5162cab966b0861b1d2545a3.jpg)*Josh Bennett vs. John "Friggin" Rizzo*
 
 Bennett played a Viashino Grappler, only to have Rizzo Soul Burn it for one. Rizzo then used Terminate on the Shivan Zombie, against clearing the board. Rizzo played an Urborg Emissary, which was quickly destroyed by a Zap from Bennett. 
 

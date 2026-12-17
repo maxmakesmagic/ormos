@@ -64,7 +64,7 @@ render_recovery: []
 
 T this week's desktop wallpaper is Kev Walker's **Damnation** from the *Planar Chaos* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1492_pic1_en.jpg)
+![](https://i.ormos.uk/8b/3f/8b3f867e8855adea0275c536259529a2289f4546543d573d4cf0a62d6ba67d28.jpg)
 
 [1280x1024 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Damnation_1280x1024.jpg)  
 [1024x768 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Damnation_1024x768.jpg)  

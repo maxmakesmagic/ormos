@@ -100,7 +100,7 @@ In his article yesterday, [Mark Rosewater](https://web.archive.org/web/201406300
 
 Let's walk through the past ones real fast. First up is this classic card from *Stronghold*:
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver%20Queen)
+![](https://i.ormos.uk/c5/0d/c50db4d7c1f0cd72e398c475663f04fd241f25017a64738c7cc10e69208ba756.jpg)
 
 The first. The original. The queen of the brood. This card was highly sought after when Slivers first appeared, and remains extremely popular to this day. The pure enormity and scope of how it impacts a Sliver deck was completely breathtaking at the time.
 
@@ -110,7 +110,7 @@ Does my Sliver today surpass [Sliver Queen](https://web.archive.org/web/20140630
 
 Let's take a look at the next attempt:
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver%20Overlord)
+![](https://i.ormos.uk/2b/b4/2bb4cf0286fcfc3b6e9726707a3dd7c7c277e81cd37e008f76cf127412dcde60.jpg)
 
 This version attempts to do something similar, yet a little different than what the Queen was going for. Instead of making tokens, it lets you search for all of your juicy Slivers and put them into your hand. And given infinite time, that's pretty good.
 

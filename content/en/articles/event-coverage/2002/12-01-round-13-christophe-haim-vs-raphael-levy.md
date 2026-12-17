@@ -44,7 +44,7 @@ archive_source:
   sha256: 7a5a932a15ab09f1cd410aa94ee515032b54cdf46bdb807f5469f3978c9321b1
 render_recovery: []
 ---
-![Aluren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aluren)
+![Aluren](https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg)
 
 So, the [Aluren](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) mirror.. An interesting matchup, if you like solving math puzzles in your free time. The two decks in this match are carbon copies so it's really going to come down to which player draws the most beatdown creatures as actually casting [Aluren](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) can lead to a lot of very confusing situations, players comboing each other in response to losing the game and exploding brains.
 
@@ -54,7 +54,7 @@ Raphael lead with 2 [Forest](https://web.archive.org/web/20021201000000/https://
 
 A Therapy took out Raph's hand the next turn and Christophe [Intuition](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)ed for [Aluren](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)s. Despite the threat of Raphael's Savage Christophe decided to give his combo a try. He kicked off with 3 [Raven Familiar](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven+Familiar)s before finally playing a Harpy, bouncing it a couple of times to try and find an answer to Raph's Savage. He found one in [Cloud of Faeries](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+of+Faeries) to untap his land and [Living Wish](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish)ing for [Gilded Drake](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Drake). After that, it's purely academic and Christophe takes game 1.
 
-### ![Wirewood Savage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Savage)
+### ![Wirewood Savage](https://i.ormos.uk/a4/2f/a42ff83ab0f954fb3b76a9c194793a98ee2afe072ce585b5bed91075e5d05be7.jpg)
 
 Game 2
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 2df14a9ea69944f4c994bf26bfe139d9f8db54892c92b343aa3b015831bc851a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/534.jpg)*Brad Swan*
+![](https://i.ormos.uk/98/d1/98d1a6fc471a97ce9146574383033f37d4dbe017d5ec81675018bc2bd1fc60d5.jpg)*Brad Swan*
 
 The twenty-one year old Philadelphia resident is better known as the younger half of the Tour's best father-son duo. He is currently taking an Accounting major at the University of Delaware. Coming into this Pro Tour, his best finishes were a couple of Top 64s, an eleventh spot at a Junior Pro Tour and Top 8 at his hometown Grand Prix.
 

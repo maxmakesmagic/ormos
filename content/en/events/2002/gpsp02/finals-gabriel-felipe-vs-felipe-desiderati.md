@@ -53,7 +53,7 @@ archive_source:
   sha256: f1c396422681d9351988043a942ede20c75253ffe0ecac90c9bdfb7857528562
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/926.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Olivier Ruel covering the finals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e3/42/e342e0331541162b267dc52695914730de6354f12000e64e34a19cd959be4fab.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Olivier Ruel covering the finals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The final of GP Sao Paulo is a Brazil-Argentina face to face. Gabriel Caligaris, from Argentina will be playing in Worlds this year thanks to his 3rd place finish in his National.
 
@@ -65,7 +65,7 @@ Playing first, the Brazilian choose to keep an opening hand with two Careful Stu
 
 While the Argentinean played Psychatog and tapped out, Felipe decided not to play one of his two Roars but instead search for three analysis with Quiet Speculation. Neither of the two Careful Study that he played on turn three or his first analysis gave him another creature. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/936.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Desiderati and Caligaris playing in the finals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bf/32/bf32d4fe91b22486d675e22cbb8fee3378e397030a1376d79b8659fccd9e3b00.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Desiderati and Caligaris playing in the finals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 He managed to Memory Lapse a Fact or Fiction, on the same turn that he played his first Roar. Again Chainer's Edict took it away. This game would look really good for Gabriel, if only he managed to draw a fifth land.
 
@@ -77,7 +77,7 @@ A Temporal Spring offered him one more turn to live, but the Psychatog didn't re
 
 Caligaris 1-0 Desiderati
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/932.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The Brazilian crowd giving Desiderati a pat in the back.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7c/88/7c881a2532c4588ffb701f668e693a8a786e48b2e49aad5e244f3d29213d845a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The Brazilian crowd giving Desiderati a pat in the back.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The two players suddenly seemed more nervous as the second game started. This could be the end of the Grand Prix and the numerous and silent spectators added to the tension of this important game.
 
@@ -87,7 +87,7 @@ Despite Gabriel played a turn three Psychatog, the Werebear attacked for four, a
 
 A Careful Study eventually gave Felipe a Wonder, which allow him to attack for one. But once more, painlands (which never deserved their name better) and analysis dealt him two many damage and Gabriel is leading the race.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/925.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The creature that rules the tournament.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ca/62/ca6213384f62da19f1e6ccbe72368a2e7958d609bfc5c4ba098349bb91df210c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The creature that rules the tournament.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Felipe tried to throw some blockers to Psychatog's jaws, but counters and Edict get them out of the Atog's way. Gabriel checked one last time to make sure everything was perfect. No blockers on the way, opponent tapped out, and enough cards with this Fact or Fiction to pump the Atog.
 

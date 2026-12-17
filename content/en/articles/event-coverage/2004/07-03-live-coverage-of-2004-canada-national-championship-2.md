@@ -44,7 +44,7 @@ archive_source:
   sha256: eb2ff7d842976dcfcbe01997804d609587b6375e23a55154c4f1a8508ef17426
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/fm8_1.jpg)
+![](https://i.ormos.uk/bb/26/bb26acfe59c386d30276c93c48c9a7400b869c47c1f204e358d5ccbedd66b6b5.jpg)
 
 This round saw Newfoundland's Rahul Chandra square off against Ontario PTQ regular Jingpeng Zhang. Chandra's weekend has been exceeding expectations: He ground in on Thursday and then managed a 5-1 Day 1. Zhang was no slouch either, with 4-1-1. Both won their first round today.
 
@@ -76,7 +76,7 @@ The show shortened considerably as Chandra went down first to six, then to five 
 
 "I'm not proud." - Ramul Chandra
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/fm8_2.jpg)
+![](https://i.ormos.uk/7c/27/7c27297fb6c9e7f524bbab606c68e372b1c7f662dff02222007d7fcede13ef3a.jpg)
 
 He did have a [Lose Hope](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lose+Hope) to stop Zhang from getting busy with [Auriok Glaivemaster](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Glaivemaster) and [Horned Helm](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horned+Helm), then busted out the Stoker that had served him so well in Game 2. Zhang showed him what a real creature looks like when he played a 3/3 [Suntouched Myr](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntouched+Myr) and put the [Horned Helm](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horned+Helm) on it. Chandra played [Darksteel Pendant](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Pendant) and accepted the beats. Zhang put out Talisman and [Thermal Navigator](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermal+Navigator). Chandra went looking with his Pendant but didn't find what he was looking for. He had no play on his turn.
 

@@ -224,7 +224,7 @@ In this case, I feel slowing down and leaning into constant incremental value is
 *   [![Dismantling Blow](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dismantling+Blow)](https://web.archive.org/web/20180807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismantling+Blow)
 *   [![Bruna, Light of Alabaster](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bruna%2C+Light+of+Alabaster)](https://web.archive.org/web/20180807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bruna%2C+Light+of+Alabaster)
 *   [![Loyal Unicorn](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loyal+Unicorn)](https://web.archive.org/web/20180807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Unicorn)
-*   [![Dawn's Reflection](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawn%27s+Reflection)](https://web.archive.org/web/20180807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn%27s+Reflection)
+*   [![Dawn's Reflection](https://i.ormos.uk/94/07/9407edc869151b0fdd0c8099ddd923665ce175d862bb038a6a96c37f5c3b1f84.jpg)](https://web.archive.org/web/20180807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn%27s+Reflection)
 
 **Low-Synergy Cards**:
 

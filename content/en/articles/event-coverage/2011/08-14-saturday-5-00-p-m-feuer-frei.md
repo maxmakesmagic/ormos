@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Burn, good ol' burn. And old is exactly correct. [Lightning Bolt](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) has been around since the very beginning of *Magic*, and even [Goblin Grenade](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade) is 17 years old. Michael Diezel has finished at least one of his matches telling his opponent: "See, this card is actually older than you are." Of course, he's using the **Fallen Empires** version.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=1953&amp;type=card"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/blog_feuer_frei.jpg"></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=1953&amp;type=card"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="https://i.ormos.uk/6a/ae/6aae5a8dfc197e07335af075f005edc4a769c0230bbaae221f862db0cb96be1e.jpg"></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 His deck is a little different than most Goblin lists. "I don't have [Goblin Chieftain](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chieftain) and [Goblin Wardriver](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Wardriver). Those are only good if you're attacking with lots of creatures and especially after sideboarding that doesn't happen very often."
 

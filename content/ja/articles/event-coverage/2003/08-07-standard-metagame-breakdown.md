@@ -53,7 +53,7 @@ render_recovery: []
 
 **Wake – 79**
 
-![Mirari's Wake](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari%27s+Wake)
+![Mirari's Wake](https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg)
 
 なんと、あの青緑を抜いて最大勢力の座を奪い去ったのは...もっとも胡散臭いデッキと知られる《ミラーリの目覚め/[Mirari's Wake](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake)》でした。「このデッキをプレイしているとき、それはまるで自分だけが対戦相手とは異なるフォーマットをプレイしているようだ」なんてのはよく言われていることです。これはオランダとドイツという二つの選手権大会を優勝したデッキタイプであり、昔にように秘密のデッキというわけではなくなってしまったということでしょう。そんなわけで、第1ラウンドがはじまってから辺りを見渡すと...対戦相手も、一緒に世界選手権にやってきた兄弟も、ともかく貴方自身を含めたそこら中のプレイヤーが《クローサの境界/[Krosan Verge](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Verge)》をサクリファイスしていたわけです。最近のバージョンでは《賛美されし天使/[Exalted Angel](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel)》はサイドボードにしまわれていることが多く、かわりに《正義の命令/[Decree of Justice](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice)》がフューチャーされているようですね。また、マナ拘束という意味で《対抗呪文/[Counterspell](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)》よりも《マナ漏出/[Mana Leak](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)》の方が実際問題このデッキには噛み合っていたのかもしれません。ともあれ、決勝ラウンドでもこのデッキタイプのミラーマッチは少なくないでしょう。（訳注：初日全勝3名のうち2名がこのWakeだった）
 
@@ -95,7 +95,7 @@ render_recovery: []
 
 **White-Black Control – 5**
 
-![Nantuko Monastery](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Monastery)
+![Nantuko Monastery](https://i.ormos.uk/f7/a6/f7a678f90720380fdf4b839f40cfb823ac68f4a4a540ead3a7098c30b94f4778.jpg)
 
 Brian Kiblerも絶賛するNassifチューンのhyper-Decreeデッキ。多くのWrath(大量除去)、単体除去、そして手札破壊とによって構成されています。たしかに、《正義の命令/[Decree of Justice](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice)》と《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》のシナジーは素晴らしい。
 

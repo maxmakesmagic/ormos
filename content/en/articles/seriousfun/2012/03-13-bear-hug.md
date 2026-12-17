@@ -299,7 +299,7 @@ These are examples of the strong overlap between Group Hug and Bear Hug: all fou
 
 While you do see [Mana Flare](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare)—and it's Modern cousin [Heartbeat of Spring](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring)—in Group Hug, it's really [Spectral Searchlight](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Searchlight) that defines a [Phelddagrif](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phelddagrif) for Commander. [Mana Flare](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare) just turns on the faucets, making everyone tap for additional mana. Before ***Magic** 2010*, if you couldn't use all the mana you tapped for you felt "mana burn" and suffered damage equal to the leftover mana. While you can't get burned anymore, you can still give everyone too much mana (if there is such a thing).
 
-![Spectral Searchlight](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spectral+Searchlight)
+![Spectral Searchlight](https://i.ormos.uk/23/23/23232970ee6265d11cef208607d93f5245cec7eddfa1b73f49ae27294f8200d0.jpg)
 
  
 

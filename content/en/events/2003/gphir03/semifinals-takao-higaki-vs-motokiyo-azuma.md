@@ -127,7 +127,7 @@ Higaki drew Upheaval. He Tinkered out a Mishra's Helix to lock up Azuma's land. 
 
 Higaki continued the lock. Azuma dropped island and Seal of Removal. Higaki finally drew a Grim Monolith, and so busted it out with a pair of keys. He tapped Azuma's lands and watched as Azuma put down Serra's Sanctum and Seal of Cleansing.
 
-![](http://www.wizards.com/sideboard/images/gphir03/a925.jpg)
+![](https://i.ormos.uk/6c/3f/6c3fe67bfa97bcfeb15b4591613f0fbeb2775952f5e1cf23e20ac24b6fcef85e.jpg)
 
 That was when the big turns started happening. Higaki Upheavaled and dropped Dynamo, Key, Monolith, Metalworker and Rishadan Port. Azuma played forest, Exploration, Island, Seal of Removal, able to drop his Seal of Cleansing no matter what on his next turn. 
 

@@ -387,7 +387,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a982.jpg">&#10;        <i>藤田修</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/06/8a/068a1f31bb03ba976b5668d09ecb87bdd98b33448d41a4d185df16c0eb11dce0.jpg">&#10;        <i>藤田修</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 藤田のランドが 4 枚並ぶまでにライフ 10 まで削っていないときついだろう、と語った森。だが初手は《森/Forest》 1 枚だけ。
 
@@ -406,7 +406,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a983.jpg">&#10;        <i>森'クレイジールーキー'勝洋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/3f/ad/3faddce40f172efa49040c493216390b53bc14b2a4bee0bdfa1971f4326ffd1f.jpg">&#10;        <i>森'クレイジールーキー'勝洋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 初手は 2 回連続の 1 ランド。  
  で、今度は即座にマリガンを選択した森。マリガンした手札には 3 枚のランドが有りホッと一息。

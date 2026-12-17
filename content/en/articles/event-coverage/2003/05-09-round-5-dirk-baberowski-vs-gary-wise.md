@@ -44,7 +44,7 @@ archive_source:
   sha256: e075a987d91f694adee5257d054fb80e09c17b4038eb212739ad012a92efb2dd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a908.jpg)
+![](https://i.ormos.uk/e2/99/e299dfba96917ebcfbc3bf4a78b29e52dba1b1c5339aa3e9fdcdd8b4bea8b8fc.jpg)
 
 Dirk Baberowski barely escaped his draft with twenty-three playable cards. Unsurprisingly, the topic of discussion as he and Gary Wise sat down to their Feature Match was the draft itself. He and Wise had sat next to one another, and they shared vague stories about the difficulties they encountered. Through some shrewd deductions Wise got a sense of how bad things were for Baberowski
 
@@ -56,7 +56,7 @@ Baberowski just smiled.
 
 They shuffled up and got down to business. Baberowski's cautious decision to keep his hand seemed unjustified when he came down with [Deftblade Elite](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deftblade+Elite) on the first turn. Wise answered with [Withered Wretch](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withered+Wretch). Baberowski looked like he almost felt bad about slapping down mountain and [Crown of Fury](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Fury). Next door, Kai Budde couldn't help but voice his appreciation in the form of a spit take.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a909.jpg)
+![](https://i.ormos.uk/60/78/6078e3cc67d1cac0adf7f28e386f04f687c6472e5879130530ee3e80b0fd8ce3.jpg)
 
 "I swear, the plains was off the top!" – Dirk Baberowski
 
@@ -70,7 +70,7 @@ Wise grimaced.
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a910.jpg)
+![](https://i.ormos.uk/fb/5a/fb5a11762083c9f542ae4e5c4530652a494c22f367d5af2a1e16e4efe2e5303f.jpg)
 
 Wise got on the board early with [Shepherd of Rot](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot) and a once-amplified [Embalmed Brawler](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embalmed+Brawler). Baberowski answered with a morph and then a [Daru Stinger](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Stinger) showing three soldiers. Wise got in the beats while he could, adding a [Smokespew Invoker](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokespew+Invoker) to the table, but his frustration was evident. Having only one swamp was not helping matters.
 

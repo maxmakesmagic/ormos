@@ -85,7 +85,7 @@ render_recovery:
   - Elvish Warrior
   occurrences: 43
 ---
-![](http://www.wizards.com/sideboard/images/gpkyo03/a947.jpg)
+![](https://i.ormos.uk/d2/05/d2057a54dd73effd7f000279d39cede5f31d45cb6d7b1cb593114d8f922dc19c.jpg)
 
 Both of these two attribute their success on Day 1 to the toothpicks they've kept tight between their teeth. Stolen from Neil Reeves via Jordan Berkowitz, it seems to convey ability as well as audacity. Not that they were in short supply in the talent department. Masashiro Kuroda is one facet of the recent Masters Champions PS2. Asahara is one of Japans top deckbuilders. They face each other now at 8-0, poised to get a lock on Top 8. Despite beautiful positioning, Kuroda's black-green deck failed to get beyond average, whereas Asahara spent his draft doubling up on Glarecaster and Skinthinner. 
 
@@ -95,7 +95,7 @@ Asahara kicked off, but was soon under fire from Kuroda's Festering Goblin and S
 
 Kuroda thought hard before sending his Invoker again. Asahara stared at the cards in his hand. He blocked with the Champion. Neither player had a trick. Kuroda showed him a Krosan Vorine. Now it was Asahara's turn to think. He had Cruel Revival in hand. He eventually chose to use it, catching the Wirewood Elf and hoping to slow Kuroda's mana. He untapped, Pacified the Vorine, and hit for two. Kuroda shot back for one and dropped Severed Legion.
 
-![](http://www.wizards.com/sideboard/images/gpkyo03/a948.jpg)
+![](https://i.ormos.uk/9f/c4/9fc424b780d18aa27a47338f18ffa4a1a6e3132c918487b0c50c4a3e829ba282.jpg)
 
 Asahara was heavy with hits. He swung for two, added Glory Seeker, and Pacified Kuroda's Legion. Kuroda found land number four and brought out Symbiotic Elf. Then Asahara found his sixth land, enabling Glarecaster. Kuroda was ready. Down came Infest, clearing the board with the help of the Goblin. Kuroda was left with a pair of insects. Asahara's last card was a winner: Crowd Favorites.
 
@@ -107,7 +107,7 @@ Asahara 1 – Kuroda 0
 
 Kuroda had to mulligan in Game 2, and his Stonewood Invoker showed up a turn too late. Asahara got on the board with Glory Seeker and a morph. Kuroda answered with Symbiotic Elf, forcing Asahara's men to stay home. Asahara added Aven Redeemer to the mix.
 
-![](http://www.wizards.com/sideboard/images/gpkyo03/a949.jpg)
+![](https://i.ormos.uk/99/d1/99d1901ecdc7899ead1c48f27cfbd1e1f112dcc7870b97a5ada6df688ad1949a.jpg)
 
 Now Kuroda was in a bit of a bind. He swung with his dudes, trading Invoker for Glory Seeker, then added Severed Legion. Asahara trumped that with Whipgrass Entangler, threatening to rob Kuroda of any tempo he could muster. They traded hits, Asahara holding back on the Entangler to unmorph his Gravel Slinger. Starlight Invoker made the Entangler all the more powerful.
 

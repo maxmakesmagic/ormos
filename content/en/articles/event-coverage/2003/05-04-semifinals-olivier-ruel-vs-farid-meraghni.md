@@ -55,7 +55,7 @@ Both of these players were already qualified for the World Championship before t
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natfra03/a920.jpg)
+![](https://i.ormos.uk/f0/c5/f0c56d9dbba7f7a72c264c595bcbc6c44ee0d92239ddbc38461992aa6d46bc58.jpg)
 
 Olivier played a second turn [Compulsion](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion), and Farid had yet another good draw with the [Opposition](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) deck, Speculating for [Cabal Therapy](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy), [Deep Analysis](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), and [Roar of the Wurm](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm) with a Bird of Paradise and a Llanowar Elf in play. The [Cabal Therapy](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) hit two [Counterspell](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)s and left Olivier with just two [Mirari](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari)s in hand. Both players were in high spirits despite Ruel being in a horrible position in a horrible matchup already.
 

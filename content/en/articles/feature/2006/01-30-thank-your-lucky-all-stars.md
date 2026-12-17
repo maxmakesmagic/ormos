@@ -120,7 +120,7 @@ The *Magic* Invitational is a sixteen-person round robin tournament, which means
 
 This, of course, leads us right back to the question above, what are the other slots? Without anymore ado, here are the remaining thirteen slots:
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_249_pic2_en.jpg)
+![](https://i.ormos.uk/e9/a9/e9a930daf5d43a78d2474e83845f2ec84abee96310b57e2ec891c69d006d7652.jpg)
 
 *   **Slot #4) Road Warrior** – This slot is dedicated to the professional *Magic* player who travels the globe in his quest to become the best there is. **This ballot goes live today and runs through February 1.** (See the end of this article for the link to today's voting.)
 *   **Slot #5) Resident Genius** – This slot is dedicated to the *Magic* player who excels by his intellect. Who builds the most intriguing decks? Who redefines environments? Who outthinks the thinkers? **This ballot goes live Friday, February 3** (a.k.a. this Friday).
@@ -138,7 +138,7 @@ This, of course, leads us right back to the question above, what are the other s
 
 All of balloting will be finished by March 24, setting the field of 16. If you'd like to see how last year's voting went down, feel free to check it out [here](https://web.archive.org/web/20060130000000/http://archive.wizards.com/Default.asp?x=mtgevent/mi05/voting).
 
-![](http://media.wizards.com/legacy/magic/images/tournamentcenter/2006/invitational/banner2.jpg)
+![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)
 
 ### What Are The Formats?
 
@@ -146,7 +146,7 @@ As is tradition, we do not announce the formats until closer to the event. So, I
 
 ### When and Where Is The Invitational Being Held?
 
-![](http://media.wizards.com/legacy/sideboard/images/mi04/day3.jpg)
+![](https://i.ormos.uk/1f/88/1f8881423653e1811fbd6f91e37a8772dec2b8b41de46113df6a85c434ec8718.jpg)
 
 For the fourth year in a row, the Invitational will be held on *Magic* Online, and for the third year in a row, the players will be playing at the Electronic Entertainment Expo (a.k.a. E3). The tournament will take place on Wednesday, May 10, Thursday, May 11, and Friday, May 12.
 
@@ -160,7 +160,7 @@ To try and keep some sense of organization, I've chosen one of my favorite stori
 
 ### Hong Kong (February, 1997) – Shh, Don't Tell Him
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/310_hongkong.jpg)
+![](https://i.ormos.uk/d6/94/d69499a95b6dbd4af8c8ee050fa6c07bf47572b6bb2d7416dacbbc8183d6ca53.jpg)
 
 While we have a very organized system of selecting invitees nowadays, the process was a little fuzzier in the beginning. I had all the pro players vote and from the top thirty-two vote getters, a panel I put together (now jokingly referred to as the Secret Cabal) selected the sixteen invitees. The first year was very hard because we had so little data to base our selections on, but Bertrand Lestree seemed like a no-brainer. He had come in second at Worlds '95 and the first Pro Tour. The only problem was that Bertrand was taking a breather from the game.
 
@@ -202,7 +202,7 @@ I would later recommend Randy for a job in R&D, so as you can see, it's all wate
 
 ### Kuala Lumpur (March 2000) – The Deal
 
-![](http://media.wizards.com/legacy/sideboard/mtg00/images/frontpagegroup.jpg)
+![](https://i.ormos.uk/a2/ec/a2ec599e8337cab466f6dc9f198a3bb7032745a8cb1fcdceffd582b5c85af41e.jpg)
 
 Chris Pikula, who would go on to win the event, almost didn't attend. Chris had been to several other Invitationals and wasn't sure he wanted to go to another one. But when his close friends Dave Price and Jon Finkel both got invited, Chris decided that it would fun. The problem though was that Chris took so long to decide that he hadn't prepared for the event. But Chris believed the Invitational was his tournament to win. His line at the time was, “I'm really good against good players.”
 
@@ -222,13 +222,13 @@ The best part of this story is that we had the best time. We quickly gave up any
 
 ### Cape Town (October 2001) – If Looks Could Kill
 
-![](http://media.wizards.com/legacy/sideboard/images/mi01/982.jpg)
+![](https://i.ormos.uk/61/ae/61aed1108e7c110c7d24de47a9457a1996aeedcfa07b3c8198b78cab5cec07dd.jpg)
 
 My Cape Town story also involves the tour day. The Cape Town tour was one of the best tours ever. We got to pet a cheetah. We went to numerous wine tastings (where reporter Matt Vienneau got, shall we say, “slightly inebriated”). And we ended it all off by going on a boat ride for some shark viewing. The important part of this story is that the boat ride was the last part of the day, and the tour lasted all day.
 
 What's so important about the boat ride, you ask? Well, somehow (and I need to stress that this factoid was completely false) a rumor started that there existed an option for the waitress on the boat to be topless and that Wizards had chosen not to choose that option. As the most obvious representative of Wizards, I was the target of the players all day long who tried to convince me that I needed to step up on Wizards' behalf and “upgrade” the waitress.
 
-![](http://media.wizards.com/legacy/sideboard/images/mi01/979.jpg)
+![](https://i.ormos.uk/bc/d6/bcd6048f1df434c13aa1b40f864c1c1f75e08726bd149062e57afcc3f36d51fc.jpg)
 
 I kept explaining that there was no such option and that the rumor was, in fact, just a rumor. The players didn't believe me. So they kept at it, hounding me all day long. Eventually, they pooled together money claiming they they'd pay for it. At which point I stated yet again that they can't pay for it as there isn't an “it” to pay for. There existed no such option. But, of course, they say, I'm just spouting the “company line”.
 
@@ -240,7 +240,7 @@ My response to her, “I think it's just best you don't know.”
 
 This Invitational was the first year that we held the event online. To make sure that everything ran smoothly, we decided to run the event at the Wizards corporate offices. Since this was a little less exotic than the previous years, I went out of my way to try and provide as many amenities as possible to make the event as nice as possible.
 
-![](http://media.wizards.com/legacy/sideboard/images/mi02/859.jpg)
+![](https://i.ormos.uk/96/f7/96f79ce2a5b5d388a4425f011ea4db144a2eab6f7e2d382f8f50ec71390d749d.jpg)
 
 One of the things I did was supply the tournament with every possible food I could think of for the players to snack on. Randy came with me for our trip to the grocery store. I'm walking down each aisle dumping junk food after junk food in the cart. At some point, Randy says, we should get something healthy. After all, some of the players might want something a little healthier. At which point I laughed, but I agreed that we should definitely encourage that kind of behavior and so we got a veggie tray.
 
@@ -254,7 +254,7 @@ As I'm noticing this, Randy walks in. I point to all the missing food. And then 
 
 The first Invitational at E3 was unique, as it bumped up against a Pro Tour (in San Diego). To solve this problem, we held the fifteen preliminary rounds at E3 and then held the finals on Sunday at the Pro Tour. This meant that we were responsible for getting the sixteen players and any staff members from Los Angeles to San Diego. How did we accomplish this? We rented a bus.
 
-![](http://media.wizards.com/legacy/sideboard/images/mi04/feat3_9.jpg)  
+![](https://i.ormos.uk/97/6c/976ce72cda9e00dc48887caafab61661105d41f5b479f4c74b8dfd161f0c6625.jpg)  
 *Do NOT mess with 20Q.*
 
 The interesting part about the story though is not how we got there but what we did while getting there. You see, E3 has all sorts of different giveaways. One of them was for a new handheld device known as 20Q (as in Twenty Questions). By answering twenty questions (and five back-up questions), the device could tell you what the object you were thinking was. Justin Gary had picked one up and we were playing with it.
@@ -265,7 +265,7 @@ This led to players betting whether or not certain items could be properly guess
 
 ### Los Angeles (May 2005) – The Force Was With Us
 
-![](http://media.wizards.com/legacy/sideboard/images/mi05/starwars.jpg)
+![](https://i.ormos.uk/03/f9/03f9cf50a7e30e6ccbd0370ac44524a247457fd41983981ed1e6e8bea3ef56c9.jpg)
 
 As luck would have it, *Star Wars, Episode III: Revenge of the Sith* opened during last year's Invitational. Realizing that there might be some overlap between *Star Wars* fans and *Magic* players, we planned an excursion to see the movie on opening night. With the exception of the two players who weren't fluent in English, all the invitees (as well as many of the staff) came to the movie.
 

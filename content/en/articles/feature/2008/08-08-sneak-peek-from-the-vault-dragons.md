@@ -85,7 +85,7 @@ archive_source:
   sha256: c66d21f8bae47b06dc40061afd70858b37419de290cfc842246130f297757479
 render_recovery: []
 ---
-[![Fromthe Vault: Dragons](http://media.wizards.com/legacy/global/images/magic_expansion_dragons_productshot_en.jpg "Fromthe Vault: Dragons")](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/expansion/dragons)
+[![Fromthe Vault: Dragons](https://i.ormos.uk/80/ae/80aea5de01516c6c3e510ee728b3401ca9e1ff00c47fdfaf95410ca5c6ed0328.jpg "Fromthe Vault: Dragons")](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/expansion/dragons)
 
 Hello! My name is Mark Purvis, and I'm an associate brand manager for *Magic*. But I'm also a crazy completist collector of *Magic* cards, and I've been that way for over a decade. I'm that guy who collects simplified Chinese cards for the modified art. I'm the nut who appreciates old black-bordered French cards because they have unique flavor text. Yeah, I'm that guy.
 
@@ -111,19 +111,19 @@ There were a few cards that were on everyone's list—"no-brainers" if you're go
 
 Donato Giancola's version of Shivan in *Tenth Edition* is pretty sweet, but we had to do something special for the Shivan you'll encounter in this box. The art is a new take on an old classic, from Justin Sweet:
 
-![Shivan Dragon](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/469b_a326mdcw.jpg "Shivan Dragon")
+![Shivan Dragon](https://i.ormos.uk/01/75/01754a93e750b4d56a87c54ec5d0330b97a5e2dd1053897f7a0c58369ef24221.jpg "Shivan Dragon")
 
 [Two-Headed Dragon](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Two-Headed+Dragon) was another fairly easy choice. He is consistently voted a fan favorite in polls. In "Selecting *Eighth Edition*," it beat [Crimson Hellkite](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Hellkite) 83% to 17%. In "Selecting *Tenth Edition*," it came in a close third out of 11 dragon candidates.
 
 One little known fact about [Two-Headed Dragon](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Two-Headed+Dragon) is that Sam Wood actually painted the same Dragon twice—once for the *Mercadian Masques* version, and once for a Junior Super Series tournament prize card that was released in 2003. The version in this box features the JSS art.
 
-![Two-Headed Dragon](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/469b_z4spql46.jpg "Two-Headed Dragon")
+![Two-Headed Dragon](https://i.ormos.uk/dd/bf/ddbfe9da80aca2d7dff36b6a5b0200853b366fc87f2ba6072dd241717e264300.jpg "Two-Headed Dragon")
 
 The #2 vote-getter in the "Selecting *Tenth Edition*" poll was my personal favorite for this box: [Thunder Dragon](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunder+Dragon). A lot of players aren't familiar with this guy, but at the time of the poll, writer Ben Bleiweiss said "This is the card that *should* win the vote, as it is A) the rarest to find and most in need of reprinting, and B) is as playable as [Shivan Hellkite](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Hellkite)." It lost out to [Shivan Hellkite](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Hellkite) by 1.1% of the vote.
 
 [Thunder Dragon](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunder+Dragon) was first printed in 1999 in a small, English-only white-bordered beginner set called Starter. He's pricey, but when he comes down, he hits the table pretty hard, blasting the landscape of any weenies that might have been harassing you in the early and mid game. This version has been given life by new *Magic* artist Chris Rahn. You'll be seeing more from Chris in upcoming sets.
 
-![Thunder Dragon](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/469b_7oz17ov6.jpg "Thunder Dragon")
+![Thunder Dragon](https://i.ormos.uk/67/44/6744c274945a06bd0434b334ed29f63496fc7a836ed8fe84f111423d9d97caae.jpg "Thunder Dragon")
 
 ### Cycling 5
 
@@ -131,7 +131,7 @@ Cycles of Dragon rares have popped up periodically in *Magic* sets since *Legend
 
 The first set to feature a dragon cycle, *Legends*, featured the biggest, baddest-est dragons of all-time: the Elder Dragon Legends.
 
-![Nicol Bolas](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/469b_7krlhhz8.jpg "Nicol Bolas")
+![Nicol Bolas](https://i.ormos.uk/4e/46/4e46716aa9a92dd77e39a820fa68a573a452356631c3a06347ec88b218282e6d.jpg "Nicol Bolas")
 
 I know, I know. He just showed up in *Time Spiral*. But he's got the most interesting ability of any of the Elder Dragon Legends, and in the mythos of the game he's a planeswalker tyrant who has done battle with heroes from Teferi to [Tetsuo Umezawa](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tetsuo+Umezawa). This project gave us the opportunity to give the old coot a face-lift, and D. Alexander Gregory's version gives us a glimpse at a younger, svelter, pre-planeswalker-spark [Nicol Bolas](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas), one who looks like he works out at the gym after a hard day of charring souls and crushing cities.
 
@@ -143,11 +143,11 @@ Most of the *Mirage* Dragons are on the reserved list, so that cycle is not repr
 
 This set's version has a new tailor too: Todd Lockwood has created a new look at this clawed monstrosity:
 
-![Rith, the Awakener](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/469b_o6beco1z.jpg "Rith, the Awakener")
+![Rith, the Awakener](https://i.ormos.uk/aa/b6/aab689e30138bb5b77bf0830a89ec0f24732a5f90a1ddde10aad886ec984f695.jpg "Rith, the Awakener")
 
 Kamigawa led us again to conflict. [Keiga](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga), the Tide star saw a fair amount of Standard play in the 2005 season, as did [Yosei](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yosei), the Falling Star. But no other Dragon in this cycle sees as much play (still) as [Kokusho, the Evening Star](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho%2C+the+Evening+Star). Plopping two of these babies on the table at the same time creates a back-breaking life swing thanks to the "legend rule."
 
-![Kokusho, the Evening Star](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/469b_33utvwqq.jpg "Kokusho, the Evening Star")
+![Kokusho, the Evening Star](https://i.ormos.uk/e0/45/e045a9a5e4c4d76c5bd2355037baf334a1cd33a037c816de89200f1c1e63c1e4.jpg "Kokusho, the Evening Star")
 
 ### Thinking Outside the Box
 
@@ -155,7 +155,7 @@ Outside of cycles and favorites, we had to make a decision about whether or not 
 
 One of them got a face lift with what turned out to be my favorite piece of artwork generated for the set. It's a piece by Daarken, depicting a planeswalker that is casting a spell to transform himself into hell on wings:
 
-![Form of the Dragon](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/469b_mxp8dvec.jpg "Form of the Dragon")
+![Form of the Dragon](https://i.ormos.uk/1e/c5/1ec5ffb54184542c0aec8ccf37992e8586b55f191010fcc484cb89fd50e2a8dd.jpg "Form of the Dragon")
 
 ### The New Hotness
 
@@ -169,7 +169,7 @@ This is meant to be a collector's item, so we're printing a limited number of th
 
 Along with all the other cool stuff in *From the Vault: Dragons*, you'll also get an early sneak peak—an *extremely* early sneak peek, if you're one of the few to get your hands on the set at GenCon—at a card from *Shards of Alara*. Hellkite Overlord is a big, bad, fire-breathing monstrosity from the future. I'm not going to spoil the surprise of seeing what it does, but I will give you a peak at the Justin Sweet art that depicts it swooping down for a kill:
 
-![Hellkite Overlord](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/469b_cnqvsrb7.jpg "Hellkite Overlord")
+![Hellkite Overlord](https://i.ormos.uk/44/25/4425dc50d7034619c23c6204b109df627822bad591de83ba11d30922bf3d237c.jpg "Hellkite Overlord")
 
 All of the cards in *From the Vault: Dragons* are tournament-legal for formats that card is already legal in ([Shivan Dragon](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) for Standard tournaments, [Kokusho, the Evening Star](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho%2C+the+Evening+Star) for Extended tournaments, etc.). You might wonder where that leaves Hellkite Overlord, which isn't even released yet.
 

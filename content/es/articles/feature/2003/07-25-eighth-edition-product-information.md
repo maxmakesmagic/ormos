@@ -69,11 +69,11 @@ render_recovery: []
   
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/global/images/magic_products_8eSKU_pic1_en.jpg"></td>&#10;<td><b>Sobres de ampliación</b><br>Cada sobre de ampliación contiene 15 cartas de la <i>Octava Edición</i>, con cartas de borde negro especiales insertadas aleatoriamente.<br></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e5/c1/e5c1312640b97f7d866d64eb1546e37de0277f2a757856d630e0d19f4c38e396.jpg"></td>&#10;<td><b>Sobres de ampliación</b><br>Cada sobre de ampliación contiene 15 cartas de la <i>Octava Edición</i>, con cartas de borde negro especiales insertadas aleatoriamente.<br></td>&#10;</tr>&#10;</tbody></table>
 
   
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/global/images/magic_products_8eSKU_pic3_en.jpg"></td>&#10;<td><b>Mazos temáticos</b><br>Cada mazo temático contiene una mezcla preconstruida de 40 cartas extraídas de la <i>Octava Edición</i>, así como un guía con la estrategia sobre como jugar con el mazo y como añadirle cartas para volverlo más poderoso.<br></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/88/32/88320a8ef5340132f2d949fa7a3df040401cd7c211f7ed323f3d4a72349ce08f.jpg"></td>&#10;<td><b>Mazos temáticos</b><br>Cada mazo temático contiene una mezcla preconstruida de 40 cartas extraídas de la <i>Octava Edición</i>, así como un guía con la estrategia sobre como jugar con el mazo y como añadirle cartas para volverlo más poderoso.<br></td>&#10;</tr>&#10;</tbody></table>
 
 [Volver a *Octava edición* Home Page](https://web.archive.org/web/20050207120125/http://www.wizards.com/default.asp?x=magic/expansion/8e)

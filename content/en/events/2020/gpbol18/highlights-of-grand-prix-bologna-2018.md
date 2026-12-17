@@ -427,7 +427,7 @@ If there's anyone who has an eye for nifty combos or unexpected card interaction
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Haphazard+Bombardment)](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haphazard+Bombardment)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armageddon)](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)
+[![](https://i.ormos.uk/99/48/9948575d3a03b391e675bc1395aec70777e19c5d00f4bcbaf09ef69959901db8.jpg)](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)
 
 *The red [Armageddon](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)?*
 

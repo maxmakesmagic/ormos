@@ -98,7 +98,7 @@ There will be no Saturday registration for this event.
 Many Grand Prix offer additional services to participants, such as Sleep-In Specials and VIP packages. Sleep-In Specials allow players with byes to skip the player meeting on Saturday and arrive shortly before their first round begins. VIP packages provide various perks such as complimentary bottled water, special seating, and exclusive artist signings. Details of these services vary from event to event; please check the organizer's site for specifics.
 
   
-![](http://wizards.com//mtg/images/daily/events/promo/batterskull.jpg)
+![](https://i.ormos.uk/fc/56/fc56e675557ef92063e8a461daf557e6f3a3d37fbcfde13eb0f38c6849cd8ccb.jpg)
 
 On March 7-9, StarCityGames.com proudly presents Grand Prix Richmond! Located at the intersections of I-95 and I-64, the city of Richmond is easily accessible from the entire East Coast. In addition, the Greater Richmond Convention Center is perfectly suited to accommodate the thousands of **Magic: The Gathering** fans predicted to descend upon Richmond for what is sure to be one of the biggest events of the year! 
 
@@ -106,7 +106,7 @@ Everyone who preregisters for Grand Prix Richmond will be eligible to participat
 
 If that's not enough, Sunday will feature two supersized Sunday Super Series events with incredible prizes! In order to celebrate StarCityGames.com's first Modern Grand Prix, *Modern Masters* booster packs will be awarded as bonus prizes in all side events all weekend long. Several top **Magic** card artists will be at the event to sign your cards, and more than a dozen of the world's premier vendors will be at the Grand Prix to fill your every **Magic: The Gathering** need. 
 
-<table><tbody><tr><td><a href="http://www.twitch.tv/scglive/"><img src="http://wizards.com//mtg/images/daily/events/scglive_logo.png"></a></td><td></td><td> Follow live streaming video coverage of Grand Prix Richmond at <a href="https://web.archive.org/web/20140115000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a> and <a href="http://www.twitch.tv/scglive">SCGLive's Twitch.tv channel</a>. The live video stream will start at approximately 1 p.m. ET Saturday. </td><td><a href="http://www.twitch.tv/scglive/"><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="http://www.twitch.tv/scglive/"><img src="https://i.ormos.uk/e5/63/e563bd55ef43d9153e9e31bd59bbda25d16604ac1ea492cdefcc4ebfae1dbd0a.png"></a></td><td></td><td> Follow live streaming video coverage of Grand Prix Richmond at <a href="https://web.archive.org/web/20140115000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a> and <a href="http://www.twitch.tv/scglive">SCGLive's Twitch.tv channel</a>. The live video stream will start at approximately 1 p.m. ET Saturday. </td><td><a href="http://www.twitch.tv/scglive/"><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></a></td></tr></tbody></table>
 
   
 
@@ -116,7 +116,7 @@ If that's not enough, Sunday will feature two supersized Sunday Super Series eve
 
 * * *
 
-![](http://wizards.com//mtg/images/daily/events/gprich14/playmat_ric14.jpg)  
+![](https://i.ormos.uk/41/c4/41c485a32f2d467ad6b4d85724b3267647f8cfd8f5ff09e4c5bceb988aef50a0.jpg)  
 
 * * *
 
@@ -198,7 +198,7 @@ Other Grand Prix Richmond Trials will be run at WPN locations in the weeks leadi
 
 Find a Trial Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Byes earned through Planeswalker Points are calculated using the Planeswalker Point totals from all reported events as of the Wednesday immediately before the Grand Prix. (For Grand Prix Richmond, the cutoff date will be March 5th.) Points earned in tournaments held at the Grand Prix event site do not count toward earned byes at that Grand Prix. Byes will be given to players in the Grand Prix based on the following criteria: 
 

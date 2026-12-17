@@ -83,7 +83,7 @@ Most of this game was spent in the end-of-turn step, with players casting [Think
 
 As the game moved into the mid-game, no one really got anywhere: the players were just jockeying for position, burning each others creatures, and draining each others resources. To exemplify the pace of the game, Watanabe at some point resolved an [Augur of Bolas](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas), but Shenhar immediately flung two [Pillar of Flame](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+Flame) at it. It got a chuckle out of the players, laughing at how no one was progressing their board.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r6_shenhar.jpg)  
+![](https://i.ormos.uk/4d/8e/4d8eaffe5268a59cb6868b5876ee27bfb7a446d44b17ea85d8a8fca2d1a26eb8.jpg)  
 *Shenhar looks for an opportunity to sneak through a [Sphinx's Revelation](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation).* 
 
  
@@ -94,7 +94,7 @@ A while later, Shenhar resolved a [Revelation](https://web.archive.org/web/20130
 
 After a lengthy, close, and hard-fought Game 1, the second game was a little anticlimactic. One of the most important elements of a control mirror match is lands, but Watanabe missed his fifth land drop for several turns in a row. Shenhar, in the meantime, was casting and flashing back [Think Twice](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), which ensured that he was not missing any land drops. This meant that Shenhar was able to cast multiple spells per turn and win any counterwar that might ensue.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r6_watanabe.jpg)  
+![](https://i.ormos.uk/59/a4/59a401d6a089822485c0a250f691e889ee8929dc3775bb46f4e1512c47d04128.jpg)  
 *Watanabe feels the sting of missing land drops in the brutal control mirrors.* 
 
  

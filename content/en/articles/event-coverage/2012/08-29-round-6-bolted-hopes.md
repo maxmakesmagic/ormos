@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm5)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm5)
 
   
 [Jon Finkel  
@@ -68,7 +68,7 @@ Martin Juza
 
  
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm7)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm7)
 
   
 [Paulo Vitor Damo da Rosa  
@@ -83,7 +83,7 @@ Martin Juza
 
 Juza sat up straight with a grin, emphatically announcing, "Good, good!"
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r6_hayne.jpg)
+![](https://i.ormos.uk/11/bd/11bd10e3dcab2136a2d8ab6d4f12f538d2550b1b92d26c89a3648e8b48ffd4b5.jpg)
 
 *Despite how he felt about his odds in the matchup, Alexander Hayne still looked at the bright side of things.* 
 
@@ -101,7 +101,7 @@ Juza was down to 12 from his own sources. When he cracked a fetch land to snag a
 
 Instead, when Juza played his [Bloodbraid Elf](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf), it flipped over a [Thoughtseize](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), which would drop him to a dangerous 9 against the [Delver](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver) deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r6_juza.jpg)
+![](https://i.ormos.uk/65/1e/651ea7bd7adbe95c45cad70c61314c101284319f45468343aaacb1fed6953d27.jpg)
 
 *Martin Juza tackles some difficult decisions thanks to a risky [Bloodbraid Elf](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf).* 
 

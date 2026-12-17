@@ -50,7 +50,7 @@ Thomas, de Brasil, juega con la última versión del Pandeburst, también conoci
 
 Petruza, con su sólido Thawing Oath, se sienta muy confiado a la mesa principal. 
 
-En el primer partido, Thomas intetna hacer el combo rápido, jugando una Intuition al final de su tercer turno, en respuesta al Impulso de Damián. 2 Pandemonuim al cementerio, un Saproling a la mano.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBA00/895.jpg)
+En el primer partido, Thomas intetna hacer el combo rápido, jugando una Intuition al final de su tercer turno, en respuesta al Impulso de Damián. 2 Pandemonuim al cementerio, un Saproling a la mano.![](https://i.ormos.uk/7f/c9/7fc93e16b4a5f52cb9c321d34070554f7eae9ae4fa392d2db3c7f0293f9fe8a4.jpg)
 
 EN su siguiente turno, Juega 2 Frantics Searchs, y a continuación el Replenish. Forbid con Buyback de Petruza, responde con FoW, pero Damian se queda con la última palara, jugando su propia FoW. 
 

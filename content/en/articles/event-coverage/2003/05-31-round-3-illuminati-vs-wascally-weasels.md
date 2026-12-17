@@ -44,7 +44,7 @@ archive_source:
   sha256: fb0dbdd3633d77e4c6bafd638a42bc0a9309ef057f3666fc6f30dbccf7180ab2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a993.jpg)
+![](https://i.ormos.uk/27/02/27027cc5eb521669cd6b1d19f7152041a5ee7ad3fb5b0912f4d63fe508d557ff.jpg)
 
 Round 3 is when all the big-name pro teams enter the event. At the Feature Match area, Justin Gary, Zvi Mowshowitz, and Alex Shvartsman sat down against Eric Taylor, Aaron Breider, and Mark Zadjner. It was Illuminati vs. Wascally Weasels—one of the hottest teams in the world vs. the hottest team of last night. Illuminati, part of the wildly successful Your Move Games empire, have put up back-to-back great finishes at team PT's, whereas the Weasels—from the Michigan-Ontario area—were up until 4:30 last night winning their second bye at the Grand Prix Trial.
 
@@ -64,7 +64,7 @@ Shvartsman made a huge error when he thought his [Aven Liberator](https://web.ar
 
 Zvi was up a game against Breider and looking good in game 2. Gary, meanwhile, was facing a very angry [Forgotten Ancient](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient) and its counter-spreading love.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a992.jpg)
+![](https://i.ormos.uk/7a/a7/7aa7c9312a8dbc9d25f59105013aeaf48a0d57fcca7791ed1aa1f2d5f7d8d320.jpg)
 
 Taylor dropped an [Elvish Warrior](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior) and attacked with a 4/7 Ancient and a 7/7 [Berserk Murlodont](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Berserk+Murlodont). Gary tried hanging on by playing a bunch of little creatures, but he was only fueling the fire of [Forgotten Ancient](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient). Taylor dropped a [Crested Craghorn](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crested+Craghorn) on his next turn, and that was that. Two matches were now 1-1; only Zvi held any advantage on the scoreboard.
 

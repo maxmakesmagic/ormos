@@ -52,7 +52,7 @@ archive_source:
   sha256: 9583ae14ee1ae0293b8fb38ed4cc0cceef3f54cb4cb9efeadd12acb7f5b07f35
 render_recovery: []
 ---
-### ![](http://media.wizards.com/legacy/sideboard/images/ptgen07/top8_osawa.jpg)Takuya Osawa
+### ![](https://i.ormos.uk/f3/4a/f34a8dd80e104ce73e9b796449b738160b7a28422c9985d69c314beb14f2e49a.jpg)Takuya Osawa
 
 **Age:** 22  
 **Hometown:** Japan
@@ -94,7 +94,7 @@ render_recovery: []
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptgen07/top8_herold.jpg)Jim Herold
+### ![](https://i.ormos.uk/7f/57/7f5758647d6ac828e35296cc39d7223b451d5e28fb272b4cf0dfa5477d297a62.jpg)Jim Herold
 
 **Age:** 30  
 **Hometown:** Hamburg, Germany
@@ -144,7 +144,7 @@ render_recovery: []
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptgen07/top8_lybaert.jpg)Marijn Lybaert
+### ![](https://i.ormos.uk/d8/6c/d86cf2ab7aab8b4ac86b6ebc041b59aeb10939c446a1a3a53e8ad5c3ebdd9454.jpg)Marijn Lybaert
 
 **Hometown:** Oilsjt, Belgium
 
@@ -196,7 +196,7 @@ render_recovery: []
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptgen07/top8_tormos.jpg)Ervin Tormos
+### ![](https://i.ormos.uk/2d/46/2d46b03888ed3f6a8526ba2fe693a78b1b601e4cd8e84c7ed3fd793d5c346f6c.jpg)Ervin Tormos
 
 **Age:** 19  
 **Hometown:** Cincinnati, OH
@@ -249,7 +249,7 @@ render_recovery: []
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptgen07/top8_kurihara.jpg)Shingo Kurihara
+### ![](https://i.ormos.uk/12/35/1235d37dcc1566eda99fdf120e80d09d1a5075a452669513dc934610f95090bd.jpg)Shingo Kurihara
 
 **Age:** 23  
 **Hometown:** Kame House
@@ -298,7 +298,7 @@ render_recovery: []
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptgen07/top8_hron.jpg)Michael Hron
+### ![](https://i.ormos.uk/e4/bb/e4bb7732580298d5598713bfced1217c1260923da72e0d26384612d1e1e31fee.jpg)Michael Hron
 
 **Age:** 27  
 **Hometown:** Madison Wisconsin
@@ -347,7 +347,7 @@ render_recovery: []
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptgen07/top8_edel.jpg)Willy Edel
+### ![](https://i.ormos.uk/1a/e3/1ae3ad2d08412f13e78531757229cebba5af2fd4659c9f1ebb1ac2f5f391f331.jpg)Willy Edel
 
 **Age:** 27  
 **Hometown:** Rio de Janeiro
@@ -397,7 +397,7 @@ render_recovery: []
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptgen07/top8_tsumura.jpg)Kenji Tsumura
+### ![](https://i.ormos.uk/c8/bd/c8bd5751975587c6bdc423f8ffadbcd9ab14a9094d8027d12584346ebb633a19.jpg)Kenji Tsumura
 
 **Age:** 20  
 **Hometown:** Hiroshima Japan

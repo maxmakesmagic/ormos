@@ -63,7 +63,7 @@ render_recovery:
 ---
 One of the more highly anticipated Public Events this weekend was the **Magic Online** Laptop Tournament held on (wait for it) Magic Online. Sixty-four players vied for the chance to win an impressive Alienware laptop prize package, and 8-person drafts were held throughout the weekend in a special computer kiosk set up specifically for the event.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/Laptop.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Players duke it out on Magic Online for the chance at an Alienware laptop.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8e/08/8e08448b6c164868a80ebbdb34dac32bab3338a435c1201d1cfc8588ec1c9df2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Players duke it out on Magic Online for the chance at an Alienware laptop.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Only two of those players could meet in the finals, however and they were AJ Sacher (aka "Phish4") and Kyle Dembinski (aka "kdem2357"). It was Dembinski’s aggressive red-green deck that managed to win the day, defeating Sacher’s blue-white concoction despite the fact that Sacher had some bomby enchantments in the form of Armored Ascension and Puca’s Mischief. Before collecting his prize, Dembinski sat down to talk about his experience.
 
@@ -73,7 +73,7 @@ Being qualified for the upcoming Pro Tour and winning a laptop package with an e
 
 Was he excited he had won?
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/usnat08/laptop_dembinski.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kyle Dembinski showing off his first-place prize.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ea/9b/ea9b92840b67a428ff80350cc9df04435384f990113f28302d86d7e9a5c53ac5.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kyle Dembinski showing off his first-place prize.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Yeah. This made it \[**Magic** Weekend\] a lot better. My friend \[Michael Jacob\] just won Nationals too, so these last few hours have been the best."
 

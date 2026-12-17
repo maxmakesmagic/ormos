@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/dr2_hoaen.jpg)*Rich looked to continue his winning ways after starting 3-0.*
+![](https://i.ormos.uk/71/88/7188e1a7d8beaa1c2614c2a472624a6e0e8f87860e7de3776379772fbc892b05.jpg)*Rich looked to continue his winning ways after starting 3-0.*
 
 For Friday's second draft, Richard Hoaen found himself at table number two, having won his previous table. His competition to do the same included a few names that might make that task a little trickier.
 
@@ -67,7 +67,7 @@ Given that he was pretty effectively cutting off black, there was a good chance 
 
 In *Champions-Betrayers-Saviors* draft, cutting off colours can be a powerful tactic, particularly in black, whose cards in *Betrayers of Kamigawa* tend to be colour-intensive enough to keep people from having second thoughts about switching into if they had a hard time in the first pack. In white by comparison, all it takes is a [Waxmane Baku](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku) or two to turn a scuffle over colours into an all-out war, which won't help either player.
 
-![Okiba-Gang Shinobi](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Okiba-Gang+Shinobi)
+![Okiba-Gang Shinobi](https://i.ormos.uk/74/4c/744ccd18dbb5e0b4f5163d456274c4fcb7dd90d19d4359d467ab3767bb71fd70.jpg)
 
 [Okiba-Gang Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi) was the first pick for Richard in pack two. The black ninja has gone up in value significantly since the introduction of *Champions of Kamigawa*, keeping hand sizes -- and the scary effects that come with them -- to a minimum. A second-pick [Horobi's Whisper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper) (with the option of a second [Okiba-Gang Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi)) suggested that the player to the left of Richard was definitely feeling the signals from pack one strongly, effectively doubling the number of first picks that Hoaen got in his second pack.
 
@@ -75,7 +75,7 @@ A [Hired Muscle](https://web.archive.org/web/20050708000000/https://gatherer.wiz
 
 Whatever pretence there was of Hoaen ever playing a deck that wasn't monoblack at the end of the draft was quickly nipped in the bud by the end of the third pick of *Champions of Kamigawa*. [Akuta, Born of Ash](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akuta%2C+Born+of+Ash) was the pick to begin with, who would certainly be happy to maximise the number of swamps he had to gobble. [Kuro's Taken](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuro%27s+Taken) followed and was swiftly outshone by [Exile into Darkness](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exile+into+Darkness).
 
-![Kagemaro's Clutch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kagemaro%27s+Clutch)
+![Kagemaro's Clutch](https://i.ormos.uk/bf/e0/bfe0923f6a6d929a87c9c3f81450d86473721640073a37a797d9f508343b6254.jpg)
 
 When a [Kagemaro's Clutch](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kagemaro%27s+Clutch) came fourth it started to look like Hoaen might end up in a position where he could just kill everything all the time. A [Skull Collector](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skull+Collector) and a second [Kuro's Taken](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuro%27s+Taken) gave him some more solid beaters, before a sixth-pick Clutch came his way. At this point Hoaen's deck was basically built, but the people around him seemed to think he deserved something more. A [Raving Oni-Slave](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raving+Oni-Slave) made its way into the pile already pretty much full of black playables.
 

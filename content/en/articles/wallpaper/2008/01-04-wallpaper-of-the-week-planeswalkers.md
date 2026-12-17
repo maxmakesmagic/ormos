@@ -64,7 +64,7 @@ render_recovery: []
 
 This week's desktop wallpaper features the five *Lorwyn* Planeswalkers, by Aleksi Briclot. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1497_pic1_en.jpg)
+![](https://i.ormos.uk/cd/91/cd91ece7f0c99a3ffe75c93bcb2a6844b2ce58907f4d5c511fa8dbb017184849.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Planeswalkers_1280x1024.jpg)  
 [1024x768 pixels](https://i.ormos.uk/41/7f/417fa093bbf050f1bf64d54252f5379bdc47ca148b7e4f9456ceec0b2032303c.jpg)  

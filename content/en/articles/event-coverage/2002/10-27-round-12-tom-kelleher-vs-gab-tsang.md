@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a887.jpg)
+![](https://i.ormos.uk/6c/6b/6c6bdf783a2565da94f5617458a7a05fa60ab6ff2fa7bde4fca6cbb17ea58330.jpg)
 
 The crowd around Kelleher was hooting and hollering. "Go, Kelleher! *Go Kelleher!*" 
 
@@ -81,7 +81,7 @@ Gab gritted his teeth.
 
 He swung the Buzzard and the Soulless one in, and the [Soulless One](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+One) bit deep... But the Buzzard ran into the Specter and was gobbled up, forcing Tom to discard his only card and putting him into topdeck mode. Admittedly, this was topdeck mode with a [Mobilization](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mobilization), so it wasn't entirely unpainful. Gab created another blocker in the form of a [Glory Seeker](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a888.jpg)
+![](https://i.ormos.uk/c0/21/c0215d347ff57857b8a16dcdd8fb1fb4ed9d355c718b5be9e5dc0fd21769cb44.jpg)
 
 Gab counted the zombies; "Yeah, he's pretty big," Tom said, acknowledging that the [Soulless One](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+One) was now an 8/8. Gab sent in the Soulless and morph, while Tom made two soldier tokens... And blocked the morph with the Specter in a move that made the crowd gasp. The morph turned out to be a [Daru Lancer](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Lancer), one of white's famed big morph creatures, which snuffed the Specter and Tom's immediate offense. Undaunted, a [Frightshroud Courier](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightshroud+Courier) and a [Shepherd of Rot](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot) leapt to Tom's defense. Gab tried to swing in, but a lowly soldier token stopped the Cavalier's *Onslaught* the next turn... And the Cavalier met a [Cruel Revival](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival), dispatching it handily while retrieving the long-lost [Anurid Murkdiver](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Murkdiver).
 
@@ -111,7 +111,7 @@ Tsang kept his second hand, and both of them had a slow opening, with Kelleher f
 
 So early, so ugly.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a889.jpg)
+![](https://i.ormos.uk/dc/dc/dcdcfdb555b612fc309f3c91d36692ba2aac13abdb766ecb55b3793005fdd33a.jpg)
 
 Gab made a morph while Kelleher sent in the Basher, summoning a goblin and a morph of his own. Gab decided whether it was worth it to attack in, but ultimately decided he should cast his own [Cruel Revival](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival)... Sending the [Fallen Cleric](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Cleric) tumbling back to the grave. Clerics were falling like flies....
 

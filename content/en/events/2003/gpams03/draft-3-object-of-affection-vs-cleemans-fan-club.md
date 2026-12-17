@@ -92,7 +92,7 @@ render_recovery:
 ---
 The Punisher players in Object of Affection would definitely be in if they won the round, whereas Cleeman's fan club, named after Denmark's Jonas Cleeman also needed results to go their way. Object of Affection are Tomi Walamies, Jens Thoren and Anton Jonsson, the Fan Club are Lasse Nørgaard, Martin Dang, and Jens Balsby. They were the ones to pick first.
 
-![](http://www.wizards.com/sideboard/images/gpams03/a901.jpg)
+![](https://i.ormos.uk/c8/e9/c8e98b68cbc36570f61268a3bb56e7553cf3b219ef710928a538fb627985a792.jpg)
 
 The first pack had two stand out cards, Pacifism and Solar Blast. The Danes defied what had seemed to be the usual convention and gave the Blast to the middle and the Pacifism to the left. Most teams had been giving White to their middle seat since it's one of the colors that's strong in each of the three sets.
 
@@ -102,7 +102,7 @@ As *Onslaught* continued the teams color-choices became clearer. Lasse Nørgaard
 
 In *Legions*, both the Green-black decks got good cards against each other. Tomi Walamies got a pair of Skinthinners, a Noxious Ghoul and a Caller of the Claw as his highlights. Regardless of this it seems like Lasse has a reasonably large advantage. He picked up two Canopy Crawlers and a Hollow Specter. Since Tomi doesn't have a Gourna, the Hollow Specter is going to cause him problems. At least he has removal to deal with the Canopy Crawler. In addition Lasse has an Anurid Murkdiver, Dirge of Dread, Wirewood Savage, and Venomspout Brackus, each of which is going to cause Tomi problems.
 
-![](http://www.wizards.com/sideboard/images/gpams03/a900.jpg)
+![](https://i.ormos.uk/cb/24/cb24123323d26cf1499b524efdd9ac88d0eac682b3e623e9b3b5fb2a79c6b0e9.jpg)
 
 On the other hand, the match-up between Anton Jonsson and Jens Balsby seems to be in the Swede's favor. Jonsson has a fair amount of removal including Slice and Dice, Chain of Plasma, Infest and Skirk Marauder. Jens has a reasonable amount of Soldiers but only a Gempalm Avenger to take advantage of the tribal side. Since they put white on the left hand side the Danes can't be too unhappy not to get Daru Stingers and such as they only had one shot at them. Jonsson has an absolute bomb as well with Form of the Dragon. Jens can't get rid of it and he only has three or four flyers. Jonsson's red-black deck is splashing blue for Rush of Knowledge.
 

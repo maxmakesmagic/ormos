@@ -61,7 +61,7 @@ render_recovery:
 ---
 *Josh Bennett*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/912.jpg)  
+![](https://i.ormos.uk/d5/18/d518396ebf8c24952b65bb569e85dd00b27934e9961ae6ca3122f375503aaf3f.jpg)  
 *Brian Kibler vs. Josh Smith*
 
 Vowing to avenge his fallen brother, Ben Rubin, Brian Kibler stood as the last, best hope of the Super-Gro players. Kibler's love affair with 6/6 flyers has continued into this tournament. Only this time, his beasts only cost four and have protection from black. Playing the stylish and powerful Super-Gro deck, Kibler cruised to the Top 8, where he got revenge on Bob Maher, Jr. and William Jensen, his only losses in the swiss. Now he sits across from Josh Smith, an amateur (though he earned two byes on rating) from Boston, playing a rogue blue-black-green control deck that's been savaging Gro variants all weekend.
@@ -70,7 +70,7 @@ The tone for the first game was set early when Kibler uttered the unfortunate wo
 
 Smith tried a Deed, which Kibler Forced. He Wasted Kibler's Tropical to slow the flow of Bears. Kibler chose not to overcommit, swinging with his Bear. Deed number two resolved, and cleared the board. Brainstorm turned up nothing for Kibler, and another Wasteland kept his mana pinned. Then he did it again. Said Kibler, "That's a lot of Wastelands."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/913.jpg)  
+![](https://i.ormos.uk/dc/2b/dc2b6748ef48e7160896ef165ac5e02c29bb20f1f21961aaf129f36b9b1183ac.jpg)  
 *Josh Smith*
 
 Fact or Fiction gave Smith two land and an Edict. He signed up superstar Jon Finkel, and protected him from Plow with Counterspell. Duress stripped Kibler of his second Plow. When Deed resolved, it looked like it was over. But then, Gush, Werebear and Plow all resolved. Another Duress took a second Gush and saw only lands and a Werebear. Wasteland and Edict left Kibler permanentless. "I like my side of the board." said Kibler.
@@ -94,7 +94,7 @@ Kibler's rejoinder? Merfolk Looter.
 
 Smith timewalked with Submerge and got Keg into play. The Looter couldn't get Kibler's draw going. Smith played Fact or Fiction, and the cards came down Force of Will, Annul, Annul, Keg, Submerge. Kibler was taken aback. "You're joking, right?" Smith responded with an easy "I do what I can."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/909.jpg)  
+![](https://i.ormos.uk/b9/28/b928daefbff0622fcb32e554928c19c331a974b7afc17ec8511adea5aaefd11b.jpg)  
 *Brian Kibler and Josh Smith*
 
 He got another Keg and Submerge. He put the Looter back immediately and Wasted Kibler's third land. After Kibler replayed his Looter, Smith Kegged it. The second Keg hit play. Meddling Mage naming Counterspell found an Edict. The same went for Werebear. Said Kibler "This is one rocky boat we've got."

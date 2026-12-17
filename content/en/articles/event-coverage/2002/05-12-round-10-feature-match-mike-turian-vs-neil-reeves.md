@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/919.jpg)
+![](https://i.ormos.uk/3f/45/3f45271fd75592ddc0533041f94dc5ce407a14474541d105a90ae72da9d01e03.jpg)
 
 The centerpieces of two respective **Magic** Online teams squared off this round (Mike from Team CMU and Neil from the board-leading Southeast Locals), each having fought to a 7-2-1 record. Both players were in joking moods, as evidenced by the first exchange after they sat down:
 
@@ -68,7 +68,7 @@ Matt: Your crowd is just me and Bleiweiss.
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/920.jpg)
+![](https://i.ormos.uk/4a/2b/4a2bd91f7351123b067f55094de781ae1198fb78eac84f0d926091ad26087866.jpg)
 
 Mike won the die roll, and chose to play first. Mike also chose to mulligan first, keeping a slow hand with lands and high casting cost spells. Neil stayed with a risky hand, playing two pain lands and a [Crosis's Catacombs](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crosis%27s+Catacombs) by turn three. "This is going to be really embarrassing", Neil proclaimed, returning a land to his hand to play the dragon's lair. The Potato threw some steam in the pressure cooker with a [Call of the Herd](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) and [Squirrel Nest](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest).
 
@@ -95,7 +95,7 @@ Neil Reeves 1-Mike Turian 0.
 
 Mike Turian again took a mulligan. Neil pumped his fist, and exclaimed:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/921.jpg)Neil: You're lucky I'm not a judge, you'd get a warning for being so ugly.  
+![](https://i.ormos.uk/68/d7/68d7d631c15fa81454070c898c1b9ec0c2d0f4ab5df635644618d1f3a38d153b.jpg)Neil: You're lucky I'm not a judge, you'd get a warning for being so ugly.  
  Mike: You mean sexy.  
  Neil: That was the next thing I was going to say.
 

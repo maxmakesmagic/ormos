@@ -138,7 +138,7 @@ render_recovery:
 
 黒田は2体の飛行トークンのブロックによって1/2《鷹》を破壊することに成功し、3/1《インプ》と5/6《野人》で強烈に張り返す。
 
-![Vulturous Zombie](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vulturous+Zombie)
+![Vulturous Zombie](https://i.ormos.uk/a0/f2/a0f2de8f1fe9eddcfd124a5d532f48eb0249fafe1f6a130bdc1e97f9110b6ad2.jpg)
 
 大礒は2/2《自由風の乗馬兵》と2/2《哀悼のスラル》によってアタックを継続し、地上に2/3《赦免のスラル/[Absolver Thrull](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absolver+Thrull)》を配備。さらに2/4《鋭射手》に《平和の羽毛》をエンチャントした。もはやアンタップせず。
 
@@ -842,7 +842,7 @@ Olivierは4マナの「移植」クリーチャー《細胞質の根の血族/[C
 
 先行を掴み取った中村が、3ターン目に3/1《ケンタウルスの護衛兵/[Centaur Safeguard](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Safeguard)》、4ターン目に0/4《尊い祖霊/[Benevolent Ancestor](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benevolent+Ancestor)》、5ターン目に《ヘリウム噴射獣/[Helium Squirter](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helium+Squirter)》召喚と快調にスタートをきる。中村劇場開演。
 
-![Hour of Reckoning](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hour+of+Reckoning)
+![Hour of Reckoning](https://i.ormos.uk/0b/4d/0b4d9ffae955c250d6bd33d5110832a01c7797056efa56e4c95d5c98eeccb289.jpg)
 
 中村のテンポ良いスタートに応じるべく、Olivierも《シラナの星撃ち/[Silhana Starfletcher](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhana+Starfletcher)》、《シミックのぼろ布蟲/[Simic Ragworm](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Ragworm)》、《土を形作る者/[Terraformer](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terraformer)》、《よろめく殻/[Shambling Shell](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell)》、《虚無魔道士の番人/[Nullmage Shepherd](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Shepherd)》といったクリーチャーたちを全力で戦場へ送り込む。ありていにいうなら、手札から脅威を惜しみなく展開していったというわけだ。
 
@@ -1029,7 +1029,7 @@ Olivierは4マナの「移植」クリーチャー《細胞質の根の血族/[C
 
 バウンスランドや印鑑といったマナ補正装置がコモンスロットから頻出するがゆえに、ともすると現在のRGD環境は混迷しがちである。さきほどの八十岡のデッキにしても、彼ほどの名手だからこそ強力なビックリ箱デッキへと仕上げているわけだが、ちょっとさじ加減を間違えると「紙の束」間違いなしという危うい内容である。また、どんなに上出来だったとしても色マナ事故のリスクは否定しがたく、初手のマリガンについても判断が難しい環境となっている。
 
-![Scab-Clan Mauler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scab-Clan+Mauler)
+![Scab-Clan Mauler](https://i.ormos.uk/d8/75/d875106485838cfcc9b3a7d8e582da91c437548722a0f70118cdf8b4000f7eb7.jpg)
 
 森がプラハで実行した「赤緑純正2色作戦」に関していえば、実際にギルドパクトで「狂喜」というシステムを活かすためには第１パックの頃から仕込み――たとえば、![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)3/3として《瘡蓋族のやっかい者/[Scab-Clan Mauler](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler)》を機能させるために1マナの優良アタッカーをしっかり確保するとか――をしておく必要があり、自分自身が赤緑のカードをしっかりとおさえておけば、逆サイドから十分なカードが流れてくるという計算が見込める。
 

@@ -438,7 +438,7 @@ render_recovery:
  比較的ゆっくりとした展開から、東のデッキが動きそうな雰囲気を見計らって、《からみつく鉄線/Tangle　Wire》と《金属細工師/Metalworker》をキャスト。  
  それも《大あわての捜索》の前には通じず、結果として東の場には大した影響を及ぼすことが出来ない。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a925.jpg">&#10;        <i>東</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/6c/3f/6c3fe67bfa97bcfeb15b4591613f0fbeb2775952f5e1cf23e20ac24b6fcef85e.jpg">&#10;        <i>東</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 だがこのターンにコンボを完成させれ事が出来なかった東は、桧垣に更なる反撃を許すこととなる。
 

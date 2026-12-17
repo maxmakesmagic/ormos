@@ -49,7 +49,7 @@ Kai built his ground-based army over the next two turns while Jay Brainstormed, 
 
 Budde 1 - Elarar 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/713.jpg)**Game 2**
+![](https://i.ormos.uk/d4/4c/d44c2e53c581d34fccf836e908430b28017b4c271e0c8a3fca4d1661923773ad.jpg)**Game 2**
 
 Elarar chose to play and kept a good looking hand of Island, Rishadan Port, 2 Troublesome Spirit, Brainstorm, and Withdraw. Both players played only land their first two turns, and Jay's Rishadan Airship was the first creature on the board. Kai had to use a Brushland to play a Longbow Archer. Jay responded on his turn with a Troublesome Spirit. Kai's only play was a Chimeric Idol, leaving a Brushland open. Elarar attacked with the Spirit, but Kai wanted to see if his Wax would work on his Archer before deciding whether or not to block. Elarar Dazed it and the Spirit hit Budde, dropping him to 16 life. Elarar played another Spirit. Kai tried to Wrath of God on his turn, but Elarar Thwarted it, picking up three Islands. Elarar attacked for the next three turns and Kai has to chump block with a Defiant Falcon to stay alive, but at 4 life. Facing two Troublesome Spirits and a Rishadan Airship, and only able to block one with his Archer, Budde conceded this very fast game.
 
@@ -59,7 +59,7 @@ Budde 1 - Elarar 1
 
 Kai got the usual fast start his deck is known for, playing a Ramosian Sergeant and a Steadfast Guard on his first two turns, as Jay played land and Brainstormed. Kai's attacks brought Elarar to 11 life quickly, but when he tried to play a Chimeric Idol, Jay Foiled it. Kai attacks again and plays another Idol, which makes it into play. On his turn, Jay played a Troublesome Spirit, which stopped Kai's attack the next turn. When it came back to his turn, Jay said "Withdraw," and Kai's Sergeant searched for a Defiant Falcon in response. Elarar's didn't attack with the Spirit because of Kai's Idol.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/688.jpg)
+![](https://i.ormos.uk/c9/65/c9652529488535c3797326269ad99955a03ee36a404329b47c67324de393a25f.jpg)
 
 Kai took this time to recover by playing a Steadfast Guard and a Falcon. Elarar responded in kind with an Air Elemental, and flew the Spirit in for 3 damage. The next turn, Budde's Parallax Wave was Thwart'ed, but Kai went through with the attack with the Guard and the Idol. Jay blocked the Idol, but couldn't answer the Wax that Kai played on the it. Jay was at 4 life when he played a Rishadan Airship on his turn. Budde played Lin Sivvi, and then attacked again knowing that the Airship couldn't block either non-flyer. He had another Wax for the unblocked Steadfast Guard.
 
@@ -77,7 +77,7 @@ Budde 2 - Elarar 2
 
 Both players started the game by shaking hands and wishing each other luck. They both commented about the fact that winner of each game was the one that played first, and it's Kai's turn now. Kai had to think long about keeping his initial hand, which didn't have any searchers, but had three lands. Both players play second-turn Rishadan Ports, but the advantage is Kai's. On Kai's fourth turn, he plays and uses a Dust Bowl on Jay's Port. Elarar isn't happy when he doesn't draw another land and has to discard an Air Elemental. Kai played a Lin Sivvi, and kept Elarar Port-locked during his upkeep, forcing another discard, this time a Drake Hatchling.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/697.jpg)
+![](https://i.ormos.uk/60/f7/60f7a5f62790217531082e5c216a46c396a760db4e0cee334c74c67916b2880d.jpg)
 
 Kai played a Steadfast Guard, and then ported Jay again his next turn. Jay drew and played an Island, while Kai searched for another Guard during Jay's end-of-turn. Jay let it happen, and then played Withdraw, on the Sivvi and one Guard. Kai attacked and played a Guard from his hand. Elarar still found one Island Port-lock during upkeep, but drew a fourth land and was now able to play a Drake Hatchling. Kai took his turn to play a Parallax Wave, which Jay had to Thwart, returning three Islands to his hand and setting him far back in the game.
 

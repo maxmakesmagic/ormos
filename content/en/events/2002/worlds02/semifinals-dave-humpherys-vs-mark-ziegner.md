@@ -407,7 +407,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a547.jpg)
+![](https://i.ormos.uk/90/e0/90e0620e34e435be5d7c2d3957ddc8956356ae544c215365d657ff8da2c77182.jpg)
 
 If Mark Ziegner really enjoys playing Magic, today should be perfect. Not only has he made his way to the Top 4 in the individual competition, but as a member of Team Germany he just drafted against the Americans and will play in that final as well. Theoretically, he could become World Champion and be a member of the World Championship Team- a feat that has only been accomplished once by Jon Finkel in 2000. This would be somewhat appropriate, as Ziegner is sometimes called "The German Finkel". This is not so much in reference to his playskill as much as the striking similarity between the two. Apparently when Ziegner had shorter hair he looked almost exactly like Jon Finkel.
 
@@ -419,7 +419,7 @@ Humpherys- 0 Ziegner- 1
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/worlds02/a553.jpg)
+![](https://i.ormos.uk/09/26/0926446b8403e25001c420f5319d2f6a44dd243dc5f05274f445e2fb27d5b26c.jpg)
 
 This game went much like the first, with both players fighting for card advantage; exchanging Deep Analysis, Fact or Fiction and countermagic. Ziegner managed to force through Lobotomy, and took Psychatog with a tone of victorious aggression. He realized he had more cards in his library than Humpherys, so he changed his plan to decking the American. As a result, he allowed two Engineered Plagues on Atogs to resolve, which effectively nullified Ziegner's Psychatogs as well, except for the one tutorable Upheaval in his sideboard. 
 

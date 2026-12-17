@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a542.jpg)
+![](https://i.ormos.uk/30/0c/300cac909d18b9a891d0d4231e7e4bd7073b7c07a1d08a9638a0031eb8f8be79.jpg)
 
 GP静岡の山田屋のデッキのように、何かとパワーカードが目立つオデッセイドラフト。やはり開始前に《[Iridescent Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iridescent+Angel) / 玉虫色の天使 》や《セファリッドの皇帝アボシャン/[Aboshan, Cephalid Emperor](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aboshan%2C+Cephalid+Emperor)》が出るだろうと囁かれたものだ。
 
@@ -142,7 +142,7 @@ GP静岡の山田屋のデッキのように、何かとパワーカードが目
 
 **Player 7 Pack**：《空に射るもの/[Skyshooter](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshooter)》、《地図作り/[Cartographer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartographer)》
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a535.jpg)
+![](https://i.ormos.uk/5f/71/5f718b3f8cd520c3506983e056284eeba42d3061a5a973e27c20e3dd14386767.jpg)
 
 また《踏み荒らし/[Overrun](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun)》！  
  これで 3 枚目となり、《ピット・ファイター、カマール/[Kamahl, Pit Fighter](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl%2C+Pit+Fighter)》、《凶暴な火猫/[Savage Firecat](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Firecat)》と持っている赤緑以外の 3 人が 1 枚ずつ持つことになった。

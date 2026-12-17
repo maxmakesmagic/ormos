@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a977.jpg)
+![](https://i.ormos.uk/44/19/441957a0320462571929e7a4a3f75b1111e506f67ecaffdd5da5046be98fad80.jpg)
 
 　《 Aboshan, Cephalid Emperor / セファリッドの皇帝アボシャン 》など  
  出てきて当たり前、というゴッドデッキだらけのシールド戦シングルエリミネーション 4 回戦を見事に腕一本で勝ち上がって見せた石田格。中堅クラスのスペルとクリーチャーがそれなりに存在したとはいえ、やはりその確固たるプレイスキルが冴え渡っていたものだ。  

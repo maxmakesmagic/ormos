@@ -262,7 +262,7 @@ render_recovery:
   - Sarcatog
   occurrences: 353
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a639.jpg)
+![](https://i.ormos.uk/e2/c6/e2c617119ef88fdec6f2bccdd94c486dd3def4b53e2b586e7a892f22b732801a.jpg)
 
 Without a doubt, this is the most important match of the day. The Dutch and German teams were the favorites coming into Worlds, and so far that prediction has come true. After the first round today, Germany is in first and the Dutch are in second. This match will not only put one team further ahead, but will put the other favored team further behind, so it's twice as important. Regardless of the outcome, at least one of these teams is likely to play Sunday, and if that is the case, the Team World Championship may leave North America for the first time and come to Europe.
 
@@ -272,7 +272,7 @@ Schneiders' Phantom Nomad matched Cornelissen's Krosan Avenger, which soon becam
 
 Van de Logt's Treacherous Werewolf and Gravegouger seemed threatening until Ziegner brought out Ember Beast and Barbarian Bully. The race was on, and Van de Logt got ahead thanks to Vivify making a land attack along with two 2/2s. Crippling Fatigue then killed Ziegner's Barbarian Bully, leaving his Ember Beast useless. Unfortunately for the World Champion, Ziegner had Violent Eruption, and wiped out both of Van de Logt's creatures. The champ came back with Centaur Veteran, but Ziegner had Dirty Wererat and a graveyard full of options such as Morgue Theft, Crippling Fatigue and Lava Dart. A few turns later, and it was off to Game 2. 
 
-![](http://www.wizards.com/sideboard/images/worlds02/a638.jpg)
+![](https://i.ormos.uk/54/24/5424752710005fd697297dc54e6ce39a907bb4b02d4ba191fbbbf2a23595f75f.jpg)
 
 So far, the Germans were up 3-0 in games.
 
@@ -282,7 +282,7 @@ Ziegner had a strong start Game 2 with second turn Boneyard Slasher, third turn 
 
 Budde's opening draw for Game 2 had all four colors of mana he needed, thanks in part to Mossfire Valley. Boeken wasn't looking back either, thanks to a pair of Skywing Avens. Rites of Spring and Breakthrough got Budde to threshold very easily, which made his Anurid Barkripper and Krosan Restorer much better. Adding to Budde's offense was a Wormfang Turtle with Ghostly Wings. Bomb Squad made things even better, but Boeken had Churning Eddy to bounce back the Turtle that had been holding back his flying army. This allowed him to come through the air, and head to a third game that would count for tiebreakers.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a637.jpg)
+![](https://i.ormos.uk/a1/27/a127286ebb127e7b0bdfdb4c615e8b61fae498acd82a0038b8c39369b0411252.jpg)
 
 Budde's Aquamoeba traded with Boeken's Mystic Familiar when Kai discarded two cards, which puzzled Boeken until Budde played Standstill. Boeken was forced to break it with Cephalid Looter, and Budde played Rites of Spring for three, followed by Ghostly Wings on Aquamoeba. Boeken came back with Resilient Wanderer, and Budde dropped Bomb Squad. Skywing Aven made Boeken's side impressive, but if he didn't find a way to deal with Bomb Squad soon he was going to lose. Mirror Wall was countered with Rites of Refusal, giving Budde threshold and making his Barkripper 4/4. The resulting attack saw Budde discard a card to Aquamoeba to deal eight damage total, and Bomb Squad finished off the Looter to deal another four. From there it was just a matter of time, and it was a 3-0 sweep for Germany.
 

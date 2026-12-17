@@ -73,7 +73,7 @@ Sergio Longo is one the top players, and certainly one of the most entertaining,
 
 ### Game one
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/944.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sergio Longo is a true Brazilian!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b3/83/b383011b8d6095d87370af92b767115e2faa32da50e4343321e3cb6fa68faade.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sergio Longo is a true Brazilian!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Svaldi had to take a mulligan but still played a second turn Merfolk Looter. Meanwhile Longo dropped three Birds and Sylvan Safekeeper. When Guillerme tapped out to play Squirrel Nest Sergio took the chance to play Beast Attack.
 
@@ -91,7 +91,7 @@ Guillerme 1-0 Sergio.
 
 ### Game two
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/945.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Svaldi is looking for his second Grand Prix win.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/0d/53/0d53ad566d60c95fe4b0feeee933d8d4754b7f4c5f6a67d64ceddbab0072bd52.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Svaldi is looking for his second Grand Prix win.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 With twenty minutes in the clock they kicked off the second game. On turn three Svaldi brought about the first hint of trouble: Opposition. Things got worse when Longo's next draw fail to give him his third mana source or a playable spell.
 

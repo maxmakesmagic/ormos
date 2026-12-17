@@ -262,7 +262,7 @@ render_recovery:
   - Aven Flock
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/mastersosa02/a495.jpg)予選第 3 ラウンドにして、はやくも残るチーム数はたったの 4 チーム。よく言えば厳選された、正直なところやや閑散とした Gateway になってしまったものである。  
+![](https://i.ormos.uk/c9/5a/c95ae3c1140a649465ff8f42df62c9e2d340cafcd27ab54cc2a7e4f830f6edea.jpg)予選第 3 ラウンドにして、はやくも残るチーム数はたったの 4 チーム。よく言えば厳選された、正直なところやや閑散とした Gateway になってしまったものである。  
  　日本勢最後の星となった Unlucky's がマッチアップされたのは ABU のセカンドチームともいうべき CCGHouse.com だった。ちなみに、彼らのことは何となくご存知の方も多いだろう。Hegstad 、Szigeti は日本国内のグランプリにも遠征してきているし、Freneau は昨年のプロツアー東京で決勝ラウンドに進出しているからだ。
 
 **長岡崇之 vs. Philip Freneau**
@@ -282,7 +282,7 @@ The Undertaker よろしく、ご自慢のロングヘアーをクルーカッ�
 
 そう、Freneau が握り締めていたのは《シートンの願望/Seton's Desire》であった。
 
-![](http://www.wizards.com/sideboard/images/mastersosa02/a496.jpg)
+![](https://i.ormos.uk/4c/c3/4cc367f16713bd0ed17e921ec2fb15dfbc5755a870c1d2ec2b316ec74a6438b2.jpg)
 
 長岡は《祝福された語り部/Blessed Orator》、《オーラ術師/Auramancer》と展開して防御陣を再構築し、にわかに状況は膠着したかのように見えた。しかし、Freneau は満を持して《野生の雑種犬/Wild Mongrel》に《シートンの願望/Seton's Desire》をエンチャントし、この 4/4 のアタックを通してライフを8 対 18 とした。
 
@@ -304,7 +304,7 @@ The Undertaker よろしく、ご自慢のロングヘアーをクルーカッ�
 
 先手長岡第 5 ターン。ここで長岡はあえて 5 枚目の土地をセットしないで《巡視犬/Patrol Hound》を展開し、《エイヴン》でアタック。これによってライフレースを18-17とした。たしかに先制攻撃という能力は盤面において大きな威力を発揮しそうだった。しかし、Freneau は《棍棒》つき《報復者》でかまわずアタック。Freneau のハンドが《筋力急伸/Muscle Burst》2枚と《激発/Violent Eruption》というまさしく完璧なハンドだったからだ。ミスプレイで Freneau は手札の《激発/Violent Eruption》を晒してしまったものだったが、結局は《筋力急伸/Muscle Burst》で《巡視犬/Patrol Hound》が順当に殺される。
 
-![](http://www.wizards.com/sideboard/images/mastersosa02/a494.jpg)6 ターン目に長岡は 5 枚目のランドをセットしてから長考。  
+![](https://i.ormos.uk/70/05/70051d666920ab60313f06aeae049de06f1e55735938950cdca7bc70dcd6a0b2.jpg)6 ターン目に長岡は 5 枚目のランドをセットしてから長考。  
  《孤立の力/Strength of Isolation》をエンチャントすべきか、《エイヴンの群れ/Aven Flock》を召喚すべきかという 2 択だ。しかも Freneau の《激発/Violent Eruption》が見えている状況下である。  
  結局長岡は《巡礼者》を 2/5 の壁とすることを選択し、そして《エイヴン》でアタックを繰り出したのだった。
 

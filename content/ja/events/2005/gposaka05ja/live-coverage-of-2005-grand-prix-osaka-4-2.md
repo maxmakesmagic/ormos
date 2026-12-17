@@ -305,7 +305,7 @@ render_recovery:
 
 それに対するは、関東ローカルとも言える2人に世界3位の小倉を加えた**ASAYAN**。個人的には高桑、大澤両者ともに実力はよく知っているため、今大会の台風の目となるチームだと思っている。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/feat6_1.jpg">&#10;      <i> Miso Soup、左からBernaldo Cabral、Olivier Ruel、加藤 一貴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/41/21/41214a2b4a84feff0017e568bd546dabb568dd9576748cef317b2bcc83a2907b.jpg">&#10;      <i> Miso Soup、左からBernaldo Cabral、Olivier Ruel、加藤 一貴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 両チームともここまで全勝。2日目のロチェスターが3回しかないことを考えると全勝しておきたいところだろう。だが**ASAYAN**のデッキ構築をみていたらちょっとカードプールが弱い……。不利を覆して**ASAYAN**全勝となるだろうか？注目したい。
 
@@ -342,7 +342,7 @@ B卓では後の無いRuelが果敢に攻めてお互いノーガードの殴り
 
 案の定、殴っては《百爪の神/Hundred-Talon Kami》や《燃えさし拳のずべら/Ember-Fist Zubera》でアンタップしてくる《黄昏の守護者、秘加理/Hikari, Twilight Guardian》でCabralが1本取り返す展開になるかと思われた。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/feat6_2.jpg">&#10;      <i> ASAYAN、左から大澤 拓也、小倉 陵、高桑 祥広</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/70/9f/709f58ab0d8753ead61ca7d14f3d8ab1ffb86934777befea435a82eeec03d562.jpg">&#10;      <i> ASAYAN、左から大澤 拓也、小倉 陵、高桑 祥広</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 《百爪の神/Hundred-Talon Kami》には《秘教の抑制/Mystic Restraints》をつけてなんとかダメージを抑える高桑。だが《黄昏の守護者、秘加理/Hikari, Twilight Guardian》はどうしようもなく、アタッカーである《義理に縛られし者、長雄/Nagao, Bound by Honor》はどんな地上クリーチャーにも止められてしまう。
 

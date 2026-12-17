@@ -54,7 +54,7 @@ With a day to acclimatize on Friday before the event began in earnest, what did 
 
 "There's something extremely peaceful about seeing the animals, and whether I'm in the strangest city, or the furthest place from home, that gives me that sense of peace. Also, it's quite interesting because zoos are all that little bit different around the world."
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/blog4%20nils%20hamm.jpg"></div>&#10;&#10;			<div><i>Artist Nils Hamm</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/5c/2b/5c2b886ad769e55ceacee13f1728e58fce7a78bd1c4236f7b4ae5c16d7b29ceb.jpg"></div>&#10;&#10;			<div><i>Artist Nils Hamm</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 It isn't just the confined wildlife that's different.
 
@@ -64,7 +64,7 @@ If you look at Nils' Magic art via Gatherer, you'll find plenty of creatures wit
 
 "It's not something I'm conscious of," he says. "I certainly don't look at a bug and think 'that could be the start of a Magic piece somewhere down the line'. It's more a case of, if I have a commission for a piece, and then I suddenly see something and it might trigger a thought for an element of the final picture."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/blog4%20nils2.jpg)
+![](https://i.ormos.uk/77/9c/779cd713d8e4490c9bedc0d6ee0a58d0e5a57af85e3f3306614054a6d0f3b154.jpg)
 
 Nils has been working on Magic since Future Sight, and now has more than fifty cards to his name. How did he start?
 

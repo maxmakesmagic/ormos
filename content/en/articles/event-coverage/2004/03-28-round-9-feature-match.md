@@ -44,7 +44,7 @@ archive_source:
   sha256: 376b77721240b002e053efd68e3b514b28d06e860a7d4aa4812b910b09141f85
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm9_1.jpg)
+![](https://i.ormos.uk/93/5f/935fa8ebf488e280c81fdab2839e9b1a514b2cf641e29078712984b59d4931fc.jpg)
 
 Both Mattias Jorstedt and Richard Moore ended yesterday with perfect records. Jorstedt is the winner of PT Yokohama while Moore is an amateur. To his credit Moore has put in some steady performances on the PTQ circuit in England but this will be a tough test for him as Jorstedt has a fairly strong black-red deck while Moore is stuck with an ungainly lumbering green-white deck.
 
@@ -74,7 +74,7 @@ Moore reached 6 mana and passed his turn without playing anything.
 
 "Hmm, I wonder what," Jorstedt said, expecting the obvious [Tangle Spider](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Spider).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm9_2.jpg)
+![](https://i.ormos.uk/30/8e/308ee494cffac235a9452f741213ca41882cb757a21a56bbfc3ab6367177dcfb.jpg)
 
 Sure enough it jumped into play and Moore zipped in with the Spider and Golem on the following turn. He added a [Pearl Shard](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearl+Shard) to reduce the damage from the now 5/3 [Pewter Golem](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem).
 

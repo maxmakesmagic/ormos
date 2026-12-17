@@ -77,7 +77,7 @@ render_recovery:
 ---
 With each core set, exciting reprints are unleashed onto the Standard environment. *Magic 2015* continues this tradition, with many cards that have tournament pedigree. This week, Daily Decks will look at these cards, and the successful tournament decks that allowed these cards to shine in the spotlight.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall%20of%20Mulch)
+![](https://i.ormos.uk/c6/85/c685c6d0c8b62a3e2d75ce17df6d8c801dee08ae80787c61ab963b0767b4a6f5.jpg)
 
 Today's deck is from more than a decade ago, because the card involved has not been printed in over ten years! [Wall of Mulch](https://web.archive.org/web/20140710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Mulch), welcome to Modern! Back at Pro Tour Venice in 2003, Hall of Famer [William Jensen](https://web.archive.org/web/20140710000000/https://magic.wizards.com/node/153086) made the semifinals with a very unexpected deck. Jensen's deck was built on the back of green ramp spells in [Wirewood Elf](https://web.archive.org/web/20140710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf) and [Explosive Vegetation](https://web.archive.org/web/20140710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation) paired with expensive and powerful white spells such as [Akroma's Vengeance](https://web.archive.org/web/20140710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) and [Akroma, Angel of Wrath](https://web.archive.org/web/20140710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath), herself.
 

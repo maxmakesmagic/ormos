@@ -52,7 +52,7 @@ archive_source:
   sha256: 72aeed66605242b0eedcb16249c490cbf1d268da5fa951698e192a1a1c43b1c0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnice02/a291.jpg)
+![](https://i.ormos.uk/0e/a0/0ea06629ec8aafa8881a58637eb5159d3d2036b346101ed53443e99974bfd8a1.jpg)
 
 Justin Gary, and the Your Move Games team, have been working on this match-up the whole day. I tried to watch a couple of the games, with a few other big American names chipping in some ideas, but got a very cold stare that seemed to indicate the presence of near strangers, with Sideboard badges, was not welcomed.
 
@@ -113,7 +113,7 @@ The American Impulsed for extra fuel and had to decide between Spike Weaver and 
 
 In came the Weaver and Ruel drew Call of the Herd. Still he played out the Flashback on the one in his graveyard keeping the card an extra card in his hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnice02/a294.jpg)
+![](https://i.ormos.uk/7b/de/7bde3fb25c4db017afd58c3cc8a70d27d4d449fe400ebfe820d8d6a85190aec8.jpg)
 
 Since Gary was down to the one card he had in hand during all the key turns Antoine was happy to play Gaea's Blessing with no protection. He got Impulse out of that one.
 
@@ -159,7 +159,7 @@ Antoine: "I need Call now."
 
 The problem was Justin Gray had two Villages. The Wasteland could only hande one. He drew and played Impulse getting Diabolic Edict and Fact or Fiction. Despite being at four he chose the Fact or Fiction and almost tapped out to play it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnice02/a293.jpg)Pile one: Pernicious Deed and Savannah.  
+![](https://i.ormos.uk/df/18/df18e41ec823009f9e4b391985e3d019396d42acb483c39bff472d6952b38677.jpg)Pile one: Pernicious Deed and Savannah.  
  Pile two: Two Duress and Tundra.
 
 Obviously he took the second pile. Justin Gary played his own Fact or Fiction as well.

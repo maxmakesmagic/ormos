@@ -188,7 +188,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a291.jpg)
+![](https://i.ormos.uk/0e/a0/0ea06629ec8aafa8881a58637eb5159d3d2036b346101ed53443e99974bfd8a1.jpg)
 
 　パーミッション同士の対決らしく、淡々とデュアルランドを並べ、時には《不毛の大地/Wasteland》で土地を破壊と、静かな戦いが始まる。
 
@@ -217,7 +217,7 @@ render_recovery:
  　ここから反撃を狙う Ruel だが、　この後に Gary は《スパイクの織り手/Spike Weaver》をキャスト。  
  　既にライフが 2 まで落ち込んでしまっている Ruel はこれもどうにかしなくてはいけなくなってしまった。
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a294.jpg)
+![](https://i.ormos.uk/7b/de/7bde3fb25c4db017afd58c3cc8a70d27d4d449fe400ebfe820d8d6a85190aec8.jpg)
 
 　とりあえずは、先程の《獣群の呼び声》をフラッシュバックでキャストし、これで耐えたと思ったのだが、そうは問屋が卸さない。
 
@@ -238,7 +238,7 @@ Ruel 0 - 1 Gary
 
 　これ以上のダメージは我慢できない Ruel は《森の知恵》もろとも《破滅的な行為》で流すが、今だに《樹上の村》に対する策を敷く事が出来ずに殴られ続ける事となるのだが、ここで運命を決める《嘘か真か》をキャスト。
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a293.jpg)
+![](https://i.ormos.uk/df/18/df18e41ec823009f9e4b391985e3d019396d42acb483c39bff472d6952b38677.jpg)
 
 　その中には再び《破滅的な行為》を発見でき、喜びいさんでそちらを取ったのだが、なんと Gary もここで《嘘か真か》をキャストし、めくれた 5 枚は《Force of Will》、《紅蓮波/Pyroblast》、《獣群の呼び声》、と、土地が 2 枚と、これで完全に詰んでしまう Ruel。
 

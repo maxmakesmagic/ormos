@@ -727,7 +727,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a787.jpg)Levy: "We're one-and-one, you and me."  
+![](https://i.ormos.uk/91/1c/911cf2b94805ae62ba3a5a2b246c3cb0401ec6ec0053a60f98bfd399bcb96925.jpg)Levy: "We're one-and-one, you and me."  
  Huey: "When did you beat me?"  
  Levy: "Teams."  
  Huey: "Whatever, that doesn't count."  
@@ -742,7 +742,7 @@ Eventually Levy put out a Pardic Lancer, and between that and the Mongrel, Jense
 
 Levy 1 – Jensen 0
 
-![](http://www.wizards.com/sideboard/images/worlds02/a788.jpg)
+![](https://i.ormos.uk/45/b4/45b4e43810dd905372ab58d80cbc599385a85ecda79e5fbc21747433f15203f7.jpg)
 
 Levy had Jensen on the defensive again on Game 2, with the same mix of quick creatures and combat tricks that worked so well in the first game, plus an Anger in the graveyard. Eventually Huey stabilized at five life behind his Luminous Guardian and was ready to start trying to win with flyers when Levy dropped a Browbeat on him. Huey had no choice but to let Levy draw three, and then down came Dwarven Driller to start in on Huey's lands.
 

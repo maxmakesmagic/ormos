@@ -44,7 +44,7 @@ archive_source:
   sha256: 9449b32968d78996fd4c337209959e09cf0c1422917aba4cf4e969398cba93ee
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/661.jpg)*Jin Okamoto vs. Bob Maher, Jr.*
+![](https://i.ormos.uk/6b/85/6b85772df9f27efbd0b41664544a6bf94c511a50f29de0b96e0017db5e0a2465.jpg)*Jin Okamoto vs. Bob Maher, Jr.*
 
 トロントで行われている世界選手権最終戦、Extended のマッチアップは今年度 APAC 王者たる岡本尋と、 "Mr. Extended" たる Bob Maher, Jr. によって飾られることになった。Bob にとって世界選手権はゲンの良いイベントであり、昨年は決勝戦で Jon Finkel にこそ敗れてしまったが、準優勝の栄誉とともに Player of the Year のタイトルの獲得に成功しているのである。そして、Bob は自身の代名詞とも言えるMaher Oath を選択しており、尋もまたメタゲームの結果として Oath デッキに辿り着いたのだった。ミラーマッチであると同時に、両者とも決勝ラウンド進出の僅かな可能性をかけた血戦という場面であり、まさに目の離せない好勝負となったものである。  
  余談だが、"Djinn" Okamoto という受けのいい表記はすっかり定着してしまったようである。
@@ -55,7 +55,7 @@ render_recovery: []
 
 両者ともここでしばらくドローゴーのような淡々としたターンを繰り返すことになるが Sylvan Library とフェッチランドというコンボで着々と Bob がアドヴァンテージを広げていったものだった。 Wasteland、Enlightened Tutor、Tundra という 3 択の際に Bob は再びペイ 4 ライフして Wasteland と Tutor をドロー。Wasteland をそのままプレイしたのだった。尋はReflecting Pool をセットしてエンドを宣言。 Bob は Sylvan Library を起動しつつ Tundra をセットして終了。Sylvan Library の提供してくれるドローが気に食わなければ Gaea's Blessing でシャッフルし･･･といった具合で、明らかに Bob の側にアドバンテージが積み上げられていった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/662.jpg)*Jin Okamoto*
+![](https://i.ormos.uk/1c/e2/1ce2c6474c8f4e488ebf6ca6a59f5f831174f0948e9cb3d2dd62ab0e369c39c9.jpg)*Jin Okamoto*
 
 Bob は Brainstorm を尋のターン終了時に使用してハンドの内容を一新。いわゆる「エセ Ancestral Recall モード」である。Brainstorm で不必要なカードをライブラリーの上に戻してから、さらに Impulse でこれをライブラリーの奥底に送り込んだ Bob。これによってとうとう Treetop Village と巡り合えたのであった。尋は Wasteland をプレイし、Bob は Brainstorm からの Enlightened Tutor で Overgrown Estate を調達した. Bob は新鮮な Sylvan Library のドローをまたしても取り戻し、Tutor してきた Estate をキャストしたのだった。尋もこのキャストにレスポンスして Brainstorm と Impulse をキャストし、引っ張り出してきた Annul で Estate をカウンター。 Bob はこの Annul に Counterspell を キャストし、尋も苦しい台所事情ながらも Force of Will.。 Bob は 2 枚目の Counterspell をキャストし、 Overgrown Estate のキャストは成功したのだった。 Bob は Tundra をセットしてターンエンド。 Overgrown Estate と Sylvan Library という素晴らしいコンボを完成させたのである。尋が何も出来ないままにターンを終了すれば Bob は 2 枚の Tundra を生贄に捧げてライフを 11 にまで回復し、Sylvan Library に 4 点のライフを支払った。尋は Powder Keg をキャストするも、これは絶対的な優位を築き上げた Bob にはたいした問題でもなかったようだった。
 
@@ -75,7 +75,7 @@ Sylvan Library と Abundance という 2 枚のカードがハーモニーを奏
  そして、この Sylvan Library を巡っては、当然、死力を尽くしてのカウンター合戦が展開されるであろうはずだ。  
  しかし、様子がどうにもおかしい。Bob がマナを支払って Force of Will 。尋はこれに Pyroblast。そして、Bob は Brainstorm をプレイするも、カウンターを引けなかったのである・・・
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/663.jpg)*Bob Maher, Jr.*
+![](https://i.ormos.uk/98/94/9894c33c64575cca13d47fa6f494a7a8e3533d77dbc957d5aaceb50c4e697916.jpg)*Bob Maher, Jr.*
 
 Syvan-Abundance コンボを決めた尋とは対照的に、この時点でカウンター呪文を切らしてしまっていることが明らかな Bob。  
  取り返しのつかないアドバンテージの格差。

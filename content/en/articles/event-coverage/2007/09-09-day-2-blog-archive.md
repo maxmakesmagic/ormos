@@ -92,7 +92,7 @@ Getting to bed at midnight after 9 rounds of high-level Magic is one thing. Know
 
 Antonino De Rosa isn't seen at European GP's so often anymore, as his job doesn't permit him that much time off. But he has some family here in Italy, so he used some vacation time to visit them, and combined that with the trip to Florence. He brought the [Haze of Rage](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haze+of+Rage) deck that has enjoyed a little popularity lately.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfir07/DeRosa.jpg)*Good things are happening to Antonino*
+![](https://i.ormos.uk/e1/e9/e1e9160eb4752e99ef796b72b01259d90baf0fb9f6b59780493ec4808f77d739.jpg)*Good things are happening to Antonino*
 
 He is up against former World Champion Julien Nuijten, who opted to play the classic blue-black Teachings deck.
 
@@ -111,7 +111,7 @@ Antonino De Rosa defeats Julien Nuijten, 2-0
 *by Jörn Martin Hajek*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfir07/TeamLeonelli-Mrankov.jpg)*One-And-A-Half-Headed Giant*
+![](https://i.ormos.uk/06/08/0608cdda7d130753e13445b6ca3b376316f77caa840f4a99b040f103c7b6e6ec.jpg)*One-And-A-Half-Headed Giant*
 
 One of the side-events today is the Two-Headed Giant tournament for mixed teams. Traditionally, the participants are guys who drag along their girlfriends and tell them what to do. Today, it seems to be quite different, as a lot of the girls actually enjoy playing, and the discussions about what decks to play and who gets to play what are just like at the other 2hg-events. On top of the standings before the last round, we see Team Leonelli-Mrankov - and little Ada Leonelli had actually made top 8 at a nationals qualifier this year, so she is quite serious about the game...
 
@@ -125,7 +125,7 @@ One of the side-events today is the Two-Headed Giant tournament for mixed teams.
 
 The current leader of the Player of the Year Race, Tomoharu Saitou, came all the way from Japan to pick up a few more points. He is playing the white-green [Tarmogoyf](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) aggro deck. Marijn Lybaert from Belgium is also quite highly ranked in the race, but his travel was a lot shorter. He brought the most popular deck of the tournament, blue-black Teachings.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfir07/FM13Saitou.jpg)*Life is good on top of the Player of the Year standings*
+![](https://i.ormos.uk/ec/26/ec268596be7eb744b919cbe23455491381f1f2710d028bb2a596a7eabfadb986.jpg)*Life is good on top of the Player of the Year standings*
 
 Saitou opened with [Flagstones of Trokair](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flagstones+of+Trokair) and [Edge of Autumn](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edge+of+Autumn). He then played [Saffi Eriksdotter](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter) and the decks signature card, [Tarmogoyf](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). Marijn attempted to play [Bogardan Hellkite](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite), but he had miscalculated his storage land, so he actually only had seven mana. So he took another round of beatings. When he finally was in a position to fight back, he was forced to make some bad blocks due to his low life total, so Saitou could always keep the pressure up. In the end, a [Mystic Enforcer](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Enforcer) finished him off.
 
@@ -142,13 +142,13 @@ Tomoharu Saitou defeats Marijn Lybaert, 2-0
 *by Jörn Martin Hajek*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfir07/MagiCardReader.jpg)
+![](https://i.ormos.uk/66/00/6600c671d2534d7567dd9e361bbe9028e39825c6194cd9acb658cef2f61c7a75.jpg)
 
 My fellow reporter Rich Hagon is a very lucky man. He has a 5-year-old daughter, Elizabeth. And on Friday he proudly told me what her favorite thing in the whole world is: It is sorting **Magic** cards! This is extremely useful when new sets come out, when there is a rotation in standard or when loads of forgotten cards are rediscovered in a box in the basement.
 
 Not everyone can be as lucky as Rich. But for everyone who isn't, there may be hope: Italian engineer Marco Orlandi is developing a card reading machine that is quite marvellous. He uses a standard scanner combined with some software he developed. The scanner will automatically scan the cards one by one, and the software will them compare them to a database. The end result is a list of the cards that were entered. He got the idea when he saw how long deck registration takes at tournaments, but the people most interested in the machine may be the dealers with the millions of cards in their inventories.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfir07/Screen.jpg)
+![](https://i.ormos.uk/7f/8e/7f8e485fd54cbbe37310461dd8aa21bd59ac00ccae9ef443f277cc3d5c368b4a.jpg)
 
 Right now, he is working on combining the software and the scanner in one application. Once that is done, little Elizabeth may have to settle for playing Monopoly with her dad...
 

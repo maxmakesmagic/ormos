@@ -202,7 +202,7 @@ render_recovery:
   - Touch of Invisibility
   occurrences: 164
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a956.jpg)
+![](https://i.ormos.uk/02/5f/025f201393a99e2bdbf2ca5b0b6f31f490106979b52898a1a607995f4980c32b.jpg)
 
 The Rock and his Dragon Con is a team of Scandinavian superstars Tomi Walamies, Johan Sadeghpour, and Jens Thoren. Thoren and Walamies are both coming off monster years that landed them both seats in the upcoming Magic Invitational. But for all their prowess, they only managed a 1-1 in the first two rounds.
 

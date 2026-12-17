@@ -67,7 +67,7 @@ render_recovery: []
 
 It would be easy to overlook this four-mana green Sorcery. It gets lost in the shuffle of the Pods, the Twins, and all those robots. But this little guy refuses to quit. If you look at the archetypes of the undefeated decks from Day 1, [Scapeshift](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) put 2 players (out of 12) in the X-0 bracket, but represented significantly smaller portion of the Day 2 metagame. To compare, the other deck that put up two undefeated players was Merfolk, and it had 21 pilots; [Scapeshift](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) had 7. One of the two pilots, Andrew Calderon, was the last undefeated player at 13-0 in a 4,300-person tournament. The Tempo-Combo deck that could (no, not Tempo-Twin) might be a little better positioned in Modern than people expect—especially because all the heat is on those three decks above.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
+[![](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
 
  
 
@@ -101,7 +101,7 @@ Additionally, [Arcbound Ravager](https://web.archive.org/web/20140309000000/http
 
 The game may have changed, but Ravager still knows all the rules.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
  
 

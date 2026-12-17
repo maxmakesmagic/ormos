@@ -44,7 +44,7 @@ archive_source:
   sha256: 4a94bcb423cf80522b47b6fe79337c743a9f37ae6613d9fa533a7946c7d9051e
 render_recovery: []
 ---
-![Feature Match: Reeves vs. Lebedowicz](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/910.jpg)
+![Feature Match: Reeves vs. Lebedowicz](https://i.ormos.uk/e5/52/e552ecb9687409cd6148b4f7d04340a459ebc797acceb93b413ab74e1cf1ed37.jpg)
 
 Neil Reeves was at the center of controversy this weekend, playing a Your Move Games decklist that was leaked-a leak they were unaware of until they saw Neil and Bob Maher playing their Scepter-Oath deck during round one yesterday. If it was all the same to Neil he would prefer to be playing another deck-any deck really. He was moaning all weekend about playing an Oath deck in a field without creatures. 
 
@@ -62,7 +62,7 @@ Neil rolled his eyes, "They don't actually do that anymore-". When a judge cut h
 
 ### Game 1
 
-![JT Money holds a clinic](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/911.jpg)
+![JT Money holds a clinic](https://i.ormos.uk/45/f6/45f6e744550c34e83dddd06bba97b0a2659d9565bdc6636f8e69cf73994ce943.jpg)
 
 While Neil seemed content with his opening hand, Osyp shipped his back for a new set of six that he kept. Neil was still griping about his deck. He was relaying the story of a match against a Goblin deck where he got his "nut-high" draw-a few lands, [Chrome Mox](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), two [Fire](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)/[Ice](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice), Scepter and an Oath. On turn two his opponent played [Seething Song](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song) and cast [Goblin Recruiter](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Recruiter) to stack his deck, [Skirk Prospector](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Prospector) and then sacrificed both Goblins to cast [Goblin Charbelcher](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher).
 
@@ -84,7 +84,7 @@ One of the techiest cards in the sideboard of the Scepter-Oath deck is [Illusion
 
 Neil took one form his [Shivan Reef](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef) on the first turn to [Brainstorm](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm). Osyp played an [Ancient Tomb](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb) but had no play. Neil imprinted his [Oath of Druids](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) on a Mox and played [Treetop Village](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) and [Ice](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice)d Osyp's land during his upkeep. Osyp played a Port and passed the turn. 
 
-![Osyp flies into a berserker rage!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/909.jpg)
+![Osyp flies into a berserker rage!](https://i.ormos.uk/29/a3/29a31244c442b3f3b8d7388e7f01549263f6a12352ef11cc884b48df1d293dab.jpg)
 
 At the end of Osyp's next turn Neil had the [Fact or Fiction](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction). The buffet he gave Osyp to choose from was two [Counterspell](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), [Cunning Wish](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish), [Fire](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)/[Ice](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice), and [Mana Leak](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). Neil was impressed with his pull, "That is above average. Don't get me wrong…it is not the stone-you-know-whats but definitely above average." Osyp eventually split the cards [Cunning Wish](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) or everything else and Neil took the latter.
 

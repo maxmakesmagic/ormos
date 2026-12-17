@@ -68,7 +68,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oath%20of%20Druids)](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath%20of%20Druids)
+[![](https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg)](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath%20of%20Druids)
 
 *Khans of Tarkir* is coming! Three-color wedges are about to make their way into Standard and every other Constructed format, but by no means will they be new to tournament *Magic*. This week, we will look at Pro Tour–winning decks that have been based in one of the wedge clans from *Khans of Tarkir*.
 

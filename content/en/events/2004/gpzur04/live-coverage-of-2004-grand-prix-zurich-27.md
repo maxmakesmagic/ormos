@@ -75,7 +75,7 @@ render_recovery:
   - Eternal Witness
   occurrences: 25
 ---
-![](https://www.wizards.com/sideboard/images/gpzur04/fm12_1.jpg) It happens so often in European Grand Prixs. The home players walk in full of hope of keeping the title home and at the end of the weekend they are all out of contention. Christian is the last Swiss hope.
+![](https://i.ormos.uk/57/98/579844d0ed01fb61a997254ef30f020de5113e20ea6cb78662815ddd7512a753.jpg) It happens so often in European Grand Prixs. The home players walk in full of hope of keeping the title home and at the end of the weekend they are all out of contention. Christian is the last Swiss hope.
 
 He reached the last round of the tournament with a shot at the top 8. He just needs to win this last round.
 
@@ -106,7 +106,7 @@ Bertrand 1-0 Christian.
 
 Again they started slowly and Kreher missed his third land drop for one turn. Fagnoni was on a rampage. He played turn four Arc-Slogger while his opponent could only play an Oblivion Stone, stuck at three lands.
 
-![](https://www.wizards.com/sideboard/images/gpzur04/fm12_2.jpg)
+![](https://i.ormos.uk/c2/55/c255760904d09b117f440d0b6233cba19f9432c8e0851fabb67e41225171de25.jpg)
 
 The Slogger started doing its thing while Kreher cursed his luck. He played an Eternal Witness to slow the Slogger down but Bertrand had the Electrostatic Bolt He then played a second Arc-Slogger.
 

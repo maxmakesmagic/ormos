@@ -44,7 +44,7 @@ archive_source:
   sha256: 3360bcd8c57f7c40c020841cfa5bc354d9679a4d27b6dfce210e4279f9daa6b2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/969.jpg)
+![](https://i.ormos.uk/0e/9d/0e9dd71123f9bc5255a4ea285f3483e8c80eb73c566b70f2d8f936d9ac2305df.jpg)
 
 (A Dr. Seuss style poem)
 

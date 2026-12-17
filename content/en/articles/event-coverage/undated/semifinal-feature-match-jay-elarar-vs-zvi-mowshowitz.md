@@ -53,7 +53,7 @@ During his fourth turn Jay was able to play probably the best possible creature 
 
 This loss in the first game, which only lasted about four minutes, didn't make Zvi smile any less and he kept his good spirits even after mulliganing twice in this game. Zvi missed his third land drop and had to play Worldly Council during his next turn in order to find and play a third land. Jay dropped a second turn Familiar again and the next turn a Blurred Mongoose. Zvi got down to 14 and was finally able to Harrow so now he had four basic lands and a Fertile Ground in play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/544.jpg)*Zvi Mowshowitz*
+![](https://i.ormos.uk/8d/69/8d69b33e27d20401a7d093e4b2d3620fa806b1e122ca1908a1fb25eaa7f30edb.jpg)*Zvi Mowshowitz*
 
 The two creatures Jay summoned continued to beat down and Zvi quickly found himself in the direct damage spell range again, which were what exactly Jay was holding: a Scorching Lava, a Ghitu Fire for 3 and an Urza's Rage brought his opponent to exactly zero life.
 

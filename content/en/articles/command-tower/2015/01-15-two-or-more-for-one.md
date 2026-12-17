@@ -230,7 +230,7 @@ Variety is, as always, the name of the game in Commander. Fortunately, I wasn't 
 
 My favorite deck that I have ever made that has had multiple commanders available would have to be my Simic counters deck. The deck revolves around placing counters on cards through any means necessary, all the while heavily ramping so I can play increasingly large Hydras, take extra turns, gain control of creatures, get massive creatures, and eventually draw my entire deck with cards like [Prime Speaker Zegana](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prime+Speaker+Zegana), [Zameck Guildmage](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zameck+Guildmage), [Fathom Mage](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Mage), [Novijen Sages](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Novijen+Sages), and [Sage of Fables](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+Fables) so that I can finish the game with [Overwhelming Stampede](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Stampede), [Crowned Ceratok](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crowned+Ceratok), or [Tuskguard Captain](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tuskguard+Captain).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Experiment+Kraj)](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+Kraj)
+[![](https://i.ormos.uk/fc/dd/fcddbbe266e2d266cace6859a5be3103b57148041b0e74b04309f632f00f3f77.jpg)](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+Kraj)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prime+Speaker+Zegana)](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prime+Speaker+Zegana)
 
@@ -386,7 +386,7 @@ But not all decks are about puzzle pieces and variety. Chris shared a deck that 
 
 Of all of the many commander decks I've built and dismantled, my green deck is one of my all-time favorites.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kamahl%2C+Fist+of+Krosa)](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl%2C+Fist+of+Krosa)
+[![](https://i.ormos.uk/60/93/60934170c6b82d27d05772c7a5c19ee12648d70d6a50f5e1c3013f521128e987.jpg)](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl%2C+Fist+of+Krosa)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Freyalise%2C+Llanowar%27s+Fury)](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freyalise%2C+Llanowar%27s+Fury)
 
@@ -535,7 +535,7 @@ My name is Rio, and my favorite deck that has multiple commanders (almost all do
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ob+Nixilis+of+the+Black+Oath)](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+of+the+Black+Oath)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirri+the+Cursed)](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirri+the+Cursed)
+[![](https://i.ormos.uk/5a/a0/5aa06c1fcecd59ff728bd73114d2ef82082240411dd96f74a8656a688e36b327.jpg)](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirri+the+Cursed)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geth%2C+Lord+of+the+Vault)](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geth%2C+Lord+of+the+Vault)
 

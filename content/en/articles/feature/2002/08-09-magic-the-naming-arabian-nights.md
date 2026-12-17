@@ -105,7 +105,7 @@ If you don't know where any other name comes from, you ought to know this one. A
 
 ### Aladdin's Lamp
 
-![Aladdin's Lamp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aladdin%27s+Lamp)
+![Aladdin's Lamp](https://i.ormos.uk/79/ae/79aed2ef100df424385d4849be6db9fac43f87a088830f28767e02a621a3c54a.jpg)
 
 If you're interested, Aladdin's mom (who's alive in the tale--see why you shouldn't trust Disney's version?) rubs the lamp first, but Aladdin knows about the powers of jinn and takes it away from her. The first thing he demands of the jinn who emerges? Food.
 
@@ -153,7 +153,7 @@ Richard Garfield said, "King Solomon caught djinns in a bottle--that's how I rem
 
 ### Brass Man
 
-![Brass Man](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brass+Man)
+![Brass Man](https://i.ormos.uk/4a/65/4a6551a3f7a4fd90fa5ec9b0442cf89c9b5c7163879b203ce5b040d631a4cbe1.jpg)
 
 In "The Third Kalandar's Tale," the narrator, Ajib, briefly encounters a boatman made "of brass with a tablet of lead on his breast inscribed with talismans and characts." Before the boat ride finishes, the skiff tips over, and the brass man sinks into the depths.
 
@@ -211,13 +211,13 @@ Given how much of *The Arabian Nights* takes place in the desert, it's amazing t
 
 ### Diamond Valley
 
-![Diamond Valley](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diamond+Valley)
+![Diamond Valley](https://i.ormos.uk/c4/e7/c4e7322011d542b3bfab43dbdd033c57d42795ceb349964686abc8fbe8064d28.jpg)
 
 In "The Second Voyage of Sindbad," the sailor comes upon a valley in the mountains where merchants who "traffic in diamonds" kill sheep, skin them, and cast pieces of the corpses down into the valley so the gems will stick to them and they can draw the wealth out from amidst the "perils and terrors" below.
 
 ### Drop of Honey
 
-![Drop of Honey](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drop+of+Honey)
+![Drop of Honey](https://i.ormos.uk/01/e8/01e830e38aaf75f526bff2b1a77ce4b428f63f31f304507f01a878c1bf56279a.jpg)
 
 This reference comes from one of the more obscure stories in *The Arabian Nights.* Garfield describes it as "a short tale whose flavor is 'for want of a nail, the kingdom fell.' Someone bringing back some honey spills a drop . . . a fly lands on it . . . a rat jumps on the fly . . . a cat on the rat . . . and so on until the kingdom is at war."
 
@@ -235,7 +235,7 @@ Alternatively spelled Al-Hajjâj, El-Hajjâj was a tyrannical governor of numero
 
 ### Elephant Graveyard
 
-![Elephant Graveyard](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elephant+Graveyard)
+![Elephant Graveyard](https://i.ormos.uk/89/b5/89b5edbe1f7062f7a0de0d9778a32b05e988435d1b71bb00ae169676e3b18284.jpg)
 
 More an African myth than a Middle Eastern/Indian one, geologists say that such a place has never existed. Another Disney cross-reference--*The Lion King,* this time--bites the dust.
 
@@ -247,7 +247,7 @@ More an African myth than a Middle Eastern/Indian one, geologists say that such 
 
 ### Erhnam Djinn
 
-![erhnam djinn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=erhnam+djinn)
+![erhnam djinn](https://i.ormos.uk/99/11/99110cda362fe6dd29fa03516df3aae0b5d7ecd860308e4d3762e9d914e41070.jpg)
 
 A few cards in the *Arabian Nights* set bear names that are personally significant to Richard Garfield. In this case, "Erhnam" is an anagram of "Herman," Garfield's brother-in-law.
 
@@ -277,7 +277,7 @@ A flavorful name, evocative of the setting.
 
 ### Ghazbán Ogre
 
-![Ghazban Ogre](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghazban+Ogre)
+![Ghazban Ogre](https://i.ormos.uk/9f/d4/9fd49dff4290b88e96da5ed61af24ec9d9c8723d21a1e4b3d16c65a8ae71bca4.jpg)
 
 "Ghazbán" is an adaptation of an Arabic term meaning "treacherous."
 
@@ -295,7 +295,7 @@ A flavorful name, evocative of the setting.
 
 ### Hasran Ogress
 
-![Hasran Ogress](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hasran+Ogress)
+![Hasran Ogress](https://i.ormos.uk/5b/f2/5bf2632c6a2b91b4d49f04276fae2c5a73af7cce1946b0f198b05aeac3b6d1dc.jpg)
 
 "Hasran" is an adaptation of an Arabic term meaning "hideous."
 
@@ -307,7 +307,7 @@ A flavorful name, evocative of the setting.
 
 ### Ifh-Bíff Efreet
 
-![Ifh-Biff Efreet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ifh-Biff+Efreet)
+![Ifh-Biff Efreet](https://i.ormos.uk/54/2a/542a2e19353dd0639076c0f4a9cadf2673649bd852f3cd68252779f347952dc1.jpg)
 
 Another of designer Richard Garfield's inside references, and the only one that editor Beverly Marshall Saling recalls actually questioning as to its "Arabian" feel. "Ifh-Bíff" was a childhood nickname for Garfield's sister, Elizabeth.
 
@@ -349,13 +349,13 @@ According to the *Encyclopedia of Politics and Religion* (ed. Robert Wuthnow), "
 
 ### Junún Efreet
 
-![Junun Efreet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Junun+Efreet)
+![Junun Efreet](https://i.ormos.uk/e1/5e/e15e832109bcd2266e6102bd025817bbb03c851a0d28398768ddd3b45d7d2d17.jpg)
 
 "Junún" is an adaptation of an Arabic term meaning "nasty."
 
 ### Juzám Djinn
 
-![Juzam Djinn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Juzam+Djinn)
+![Juzam Djinn](https://i.ormos.uk/82/24/8224b00bac6033ce32d54391ee46aed3e28b27fcb700316c5253d3346034449b.jpg)
 
 "Juzám" is an adaptation of an Arabic term meaning "evil."
 
@@ -373,13 +373,13 @@ According to the *Encyclopedia of Politics and Religion* (ed. Robert Wuthnow), "
 
 ### Kird Ape
 
-![Kird Ape](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kird+Ape)
+![Kird Ape](https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg)
 
 "Kird" is an adaptation of an Arabic term meaning "jungle."
 
 ### Library of Alexandria
 
-![Library of Alexandria](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Library+of+Alexandria)
+![Library of Alexandria](https://i.ormos.uk/01/62/0162de25f51aa433d48779350b6a58f6c2c4863d34e442cd4608d6659966e2a1.jpg)
 
 Alexandria, Egypt, was one of the many fabled cities mentioned in *The Arabian Nights,* and the library there was famed to be the center of all learning and knowledge.
 
@@ -427,13 +427,13 @@ Turns out this is, in fact, named for a small body of water in the desert and *n
 
 ### Old Man of the Sea
 
-![Old Man of the Sea](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Old+Man+of+the+Sea)
+![Old Man of the Sea](https://i.ormos.uk/04/91/04913a7bac23841d8306af3f428eecf2b8c3ad4be1204686ea45cefd1a02fff8.jpg)
 
 In "The Fifth Voyage of Sindbad," Sindbad encounters an old man who begs Sindbad to carry him on his shoulders and carry him across a channel. Sindbad obliges, thinking the old man must be lame in some way, but when he does, the old man locks his legs around Sindbad's neck (he has legs like "a buffalo's hide for blackness and roughness") and won't get off. He forces Sindbad to carry him all over the place for days. Eventually, Sindbad tricks the old man into drinking an excessive amount of wine, and when the old man gets drunk and falls off Sindbad's shoulders, Sindbad bashes him in the head with a rock and kills him. No moral to this story, unless it's "Friends don't let friends ride drunk." Garfield notes that some sources had the old man as an orangutan.
 
 ### Oubliette
 
-![Oubliette](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oubliette)
+![Oubliette](https://i.ormos.uk/f0/be/f0be362d5a614fe76a84084a04d01fd5ea5b8ebb1524511fbb2db7af7a8563c3.jpg)
 
 This is a dungeon with an entrance only from above. Garfield said, "I first heard the word in the movie *Labyrinth,* I think, when David Bowie as the Goblin King said, 'It is French for forget--because you put people there and forget about them.' When I ran across an oubliette in one of the *Arabian Nights* tales, I couldn't resist putting it in."
 
@@ -463,7 +463,7 @@ Ma'rûf, or Ma'arûf, as he crops up in some translations, was a cobbler who fou
 
 ### Rukh Egg
 
-![Rukh Egg](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rukh+Egg)
+![Rukh Egg](https://i.ormos.uk/a2/3a/a23a3a6488a31c3e4ecee9eb3522003e73c1c19eb1120201219095ccb30b68d3.jpg)
 
 **D&D** players know this giant terror better by the name "roc," but it's a bird of the same feather--an eagle-like bird big enough to carry an elephant. Sindbad escapes the nest of a rukh by riding the mother bird out. "The Fifth Voyage of Sindbad" actually begins with the discovery of a rukh egg on the beach, and though Sindbad advises his men not to break it, they do anyway. Then come the "he-rukh" and the "she-rukh," who bomb Sindbad's ship with giant boulders. The ship sinks, Sindbad washes up on shore, and promptly encounters the Old Man of the Sea. Small world, huh?
 
@@ -481,15 +481,15 @@ Interestingly, most of the storms in *The Arabian Nights* take place over water.
 
 ### Serendib Djinn, Serendib Efreet
 
-![Serendib Djinn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serendib+Djinn)
+![Serendib Djinn](https://i.ormos.uk/67/59/67594c2478ac58856960dbc8d4f644e4be50f05f5f4599f04655f416c407a48f.jpg)
 
-![Serendib Efreet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serendib+Efreet)
+![Serendib Efreet](https://i.ormos.uk/6a/ef/6aef1d56f874acc5cab5642c46c0c017c61c1c98d88a1d2be90df622440f842f.jpg)
 
 Serendib was the old-world name for Ceylon. The story goes that when Adam and Eve were cast down from paradise, Adam fell on the isle of Serendib and Eve near Joddah, in Arabia. After 200 years, Eve joins Adam, and they live in Ceylon. In "The Sixth Voyage of Sindbad," Sindbad said, "we passed several islands, amongst others the island of Bells, distant about ten days' sail from that of Serendib."
 
 ### Shahrazad
 
-![Shahrazad](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shahrazad)
+![Shahrazad](https://i.ormos.uk/fc/c5/fcc53b2a7ea693875de1d3f3329d034e4c3dc205011d70df43ef39896fac59b4.jpg)
 
 Alternatively spelled "Scherezade," Shahrazad is the young woman who tells tales-within-tales (within tales!) in order to keep her husband the king from killing her. Night after night, for a 1001 nights, she leaves the king wanting to hear the rest of the story (which Shahrazad knows better than to end), and thus does she ultimately convince him that she merits sparing. "I honored her with a game-within-a-game card," Garfield said.
 

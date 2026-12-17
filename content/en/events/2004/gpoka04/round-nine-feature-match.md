@@ -159,7 +159,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/gpoka04/r9fm1en1.jpg)
+![](https://i.ormos.uk/33/5b/335b6f99789481ee095250bb88a20eac3af7aa8418afe15167804f1e7e21c799.jpg)
 
 When I asked the top Japanese players who was most likely to be the first Japanese Pro Tour Champion, Itaru Ishida's name seemed to come up more than anyone else. He's been involved in competitive Magic since the beginning of the Pro Tour, and has made a career out of consistent finishes. The respect from his peers, suggesting that he will be the man to finally bring a Pro Tour title home to Japan, speaks volumes about his talent. His opponent, Osamu Fujita, is of course the "Silver Collector". Fujita just added $20,000 worth of silver to his mantle with a second place finish at Pro Tour Amsterdam last week. He's carried that momentum back to Japan, as he started off day one of this event at 8-0. Ishida is the only other undefeated player in the tournament, so the winner here will be the lone competitor without a loss.
 
@@ -171,7 +171,7 @@ Ishida- 1 Fujita- 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpoka04/r9fm1en2.jpg)
+![](https://i.ormos.uk/e6/da/e6da8e7a1054c205abc890b5bc54bb6240cbd4269139f99ec37a4dbda97ae79f.jpg)
 
 This game was more bad news for Fujita, as Ishida cast Careful Study, discarded a Nishoba, and brought it back with Exhume. Fujita had out two Prospectors and a Sparksmith at this point, and played Goblin Sledder. When the Nishoba attacked and damage was on the stack, Blood Frenzy killed it off. Ishida seemed to be in a little trouble, but played Powder Keg to fend off the Goblin attack. Fujita attacked with his team to deal four damage, and played Goblin Matron to search up Siege-Gang Commander. Ishida cast Vampiric Tutor followed by Careful Study, discarding Akroma. The Keg burst for one, leaving Fujita with Sparksmith and a Matron, with the Commander coming out right away. Ishida played another Tutor, untapped, and Reanimated Akroma right into play. It seemed Ishida was in danger from a counterattack, but he had been planning things out. Now that he had his indestructible creature out and swinging, he played Energy Field to ensure he'd be safe while she did the rest.
 

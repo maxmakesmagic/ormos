@@ -73,18 +73,18 @@ render_recovery: []
 
 Planeswalkers, those precious few who can traverse the planes of the Multiverse, have seen the potential of Alara. Four reside there now, including two who were born right there among the shards of Alara, and whose planeswalker spark has only recently ignited.
 
-![](http://media.wizards.com/legacy/mtg/images/tcg/products/shardsofalara/flavor4_yxf2eksn.jpg)
+![](https://i.ormos.uk/01/14/0114787f80d60edd214130900a49760d38beb46971b1eaf46481cca1c5f45786.jpg)
 
 **Ajani.** The Nacatl leonin called Ajani is a native of the Naya shard. He was always something of an outsider due to his albino coloration, but he was accepted into his pride because his own brother, Jazal, was its *kha* leader. Ajani's planeswalker spark laid dormant until he discovered the corpse of Jazal, killed for reasons unknown. The worlds of Alara are new to him, but somehow he must find among them a target for the vengeance in his heart.
 
-![](http://media.wizards.com/legacy/mtg/images/tcg/products/shardsofalara/flavor4_d3sithgt.jpg)
+![](https://i.ormos.uk/48/6b/486bb76323321eb21f390dd2c07f4fe59856172f7d77858a91ba1adc861b156d.jpg)
 
 **Tezzeret.** Before he became a planeswalker, Tezzeret was a promising artificer and mage of Esper. A native of the city of Vectis, Tezzeret learned of the sect called the Seekers of Carmot, an insular group that claimed to possess the secret to forging etherium. Tezzeret joined the Seekers to get a glimpse of the mysterious Codex Etherium for himself, but this trespass nearly cost him his life. He barely escaped Esper alive.
 
-![](http://media.wizards.com/legacy/mtg/images/tcg/products/shardsofalara/flavor4_ohma3sx6.jpg)
+![](https://i.ormos.uk/f2/d1/f2d1b9b63e36d19c19aaf81155d470e37fc6b9da69ec325054f2b2844e8a643f.jpg)
 
 **Sarkhan Vol.** Impulse, fury, dominance... these qualities drive all life – at least according to the planeswalker Sarkhan Vol. Revering the dragon as the ultimate expression of the ferocity of life, Sarkhan uses his planeswalker gifts to seek out dragons throughout the Multiverse. He has recently discovered Jund, a world ruled by dragons, and believes that there he will be able to find the mightiest of its predators.
 
-![](http://media.wizards.com/legacy/mtg/images/tcg/products/shardsofalara/flavor4_80rckenl.jpg)
+![](https://i.ormos.uk/73/93/73934b1972ebe5dbbd57ea3e635a53a260d7de56d7c2aef0e02127f3cdc472a9.jpg)
 
 **Elspeth Tirel.** Although her peers don't know it, the knight called Elspeth is not a native of Bant. In reality she is a planeswalker who has chosen Bant as her adoptive home. Elspeth's native plane was a dark and oppressive place. When she became a planeswalker as a young teenager, she left her home to search the Multiverse for a better world. Now she wants only to protect her adopted home from the evil that she knows lurks beyond the bounds of Bant.

@@ -68,7 +68,7 @@ Cannily, Ryan brought with just the Leafcaller.
 
 "I'll take the bait," said Bill, who put his [Floodbringer](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floodbringer) in harm's way. The young rookie shrugged his shoulders and summoned [Frostling](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling). [Frostling](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling)'s being a Spirit triggered [Elder Pine of Jukai](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Pine+of+Jukai) before the sacrificial one-drop pointed itself at the wounded Moonfolk Wizard.
 
-![Otherworldly Journey](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Otherworldly+Journey)
+![Otherworldly Journey](https://i.ormos.uk/0c/4b/0c4b53bfe4a3da3e9e217b29b03b919738c8d7564cb72382e846a80872f5ab62.jpg)
 
 "This time I *did* get ya," commented the veteran. [Floodbringer](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floodbringer) took an [Otherworldly Journey](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Otherworldly+Journey) and came back a 2/3.
 
@@ -88,7 +88,7 @@ Ryan chose to draw this game, and Bill opened with just a [Plains](https://web.a
 
 Ryan had a [Frostling](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling) to begin with, stealing the initiative for a point. On his second turn, Cimera put [Dripping-Tongue Zubera](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dripping-Tongue+Zubera) on the stack and asked coyly "[Hisoka's Defiance](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance)?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm9_cimera2.jpg)*The youngster Cimera couldn't outwit the wily veteran.*
+![](https://i.ormos.uk/ac/bc/acbc81ac8693c10c611f94eba7a296d5c48b97baf3ebb900c8c279a7c4ae3314.jpg)*The youngster Cimera couldn't outwit the wily veteran.*
 
 "Thumbs up," said his opponent, and surprisingly countered the Zubera of ill repute.
 
@@ -132,7 +132,7 @@ Ryan opened with yet another one-drop, but Bill held off [Orochi Leafcaller](htt
 
 Ryan played his famous [Kashi-Tribe Warriors](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kashi-Tribe+Warriors), but Bill had him one better: *another* 0/2 [Inner-Chamber Guard](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inner-Chamber+Guard).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm9_cimerastead.jpg)*Stead, left, and Cimera went to Game 3.*
+![](https://i.ormos.uk/b8/bf/b8bf5555e29fa51988064879ddf7f2af1d8a3da0ae461186d65e2d8d86acb89b.jpg)*Stead, left, and Cimera went to Game 3.*
 
 The Guards did their work guarding quite well. None of Cimera's creatures wanted to tangle. Finally, Ryan played [Ronin Cavekeeper](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Cavekeeper). *I've got a way to bust through, finally,* he thought.
 

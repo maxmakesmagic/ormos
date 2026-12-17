@@ -44,7 +44,7 @@ archive_source:
   sha256: fc6127ce71471f3546548a75bd74a55bb8d7317fe3f2a22f73653b45e4f8afa9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a925.jpg)(Read about Vienneau's draft [here](/en/articles/event-coverage/2002/06-15-draft-2-matt-vienneau).)
+![](https://i.ormos.uk/ba/d7/bad75c8eec486d7ce4934f96c85db3383e8a68620efcb429e5b1e07b9b715784.jpg)(Read about Vienneau's draft [here](/en/articles/event-coverage/2002/06-15-draft-2-matt-vienneau).)
 
 Gab Tsang has been playing on borrowed time ever since Terry Tsang conceded to him two rounds ago. He cannot afford a loss or a draw is he has any hope of making the top 8.
 
@@ -56,7 +56,7 @@ Gab flashed back the Harvest and put out a [Twigwalker](https://web.archive.org/
 
 Gab continued summoning creatures, putting out a [Mystic Familiar](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Familiar) and then an unusable [Chainflinger](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger) via an [Abandoned Outpost](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abandoned+Outpost). Vienneau had a few more men of his own, including a [Pilgrim of Justice](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim+of+Justice) and a [Millikin](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millikin) with [Floating Shield](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floating+Shield) - green on it. Matt's blocking could only deal with some of the tokens, and the Familiar was whittling away at his life total.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a924.jpg)
+![](https://i.ormos.uk/69/41/694108783726d07310f1d3c3d9945883766d613560e10727d7e872897ace0348.jpg)
 
 The big turn came when Gab attacked with everything. His plan was to get lethal damage (3) through via the Twigwalker and the Familiar, as Matt had no flying blockers. Matt cast [Keep Watch](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keep+Watch) before blockers, and drew four cards. He had two [Chastise](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chastise)s in his deck, and had he drawn one, he could have pulled out of it. But as it was, he couldn't stop three damage from coming through - two of Gab's creatures were unblocked, and the Twigwalker enhanced them. Matt's Floating Shield was not enough defense.
 
@@ -82,7 +82,7 @@ The sigh was supposed to mask the fact that he had drawn [Chastise](https://web.
 
 Vienneau: "Good card to have there."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a923.jpg)
+![](https://i.ormos.uk/8e/0b/8e0bb8f49d0e53d6aae0758f10d2ce48fc95dfe108186a5fc119a0609fff9acd.jpg)
 
 Gab put the Teachings on the Auramancer (as Churning Eddy protection), but Matt had a Sphere of Truth to slow the bleeding. The Auramancer could now no longer ping him to death, and had to attack.
 

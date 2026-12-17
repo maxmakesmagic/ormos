@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/896.jpg)*Gary Wise vs. Gab Tsang*
+![](https://i.ormos.uk/6e/e1/6ee1bf2e61fbe2789115e2b232d62be874ac2f6480e4be7dfd4bb813d2f88d22.jpg)*Gary Wise vs. Gab Tsang*
 
 When you think Canadian Magic, the names Gary Wise and Gab Tsang probably come to mind. Combined, they have multiple Pro Tour Top 8s, Worlds Top 8s, and a Pro Tour Championship. Their draft records yesterday were excellent, and they faced off in the first round of the Standard portion of this weekend's event. Both players are running versions of Counter Rebel, with some notable differences. Tsang is using Parallax Wave to clear the way for his attackers, while Wise has Reverent Mantra.
 
@@ -61,7 +61,7 @@ The difference maker in this match may turn out to be Wise's sideboard tech: Unn
 
 Gab won the roll, and chose to go first. Both players opened with Coastal Towers, and Defiant Falcon showed up on Gab's side. Gary answered back with Meddling Mage, naming Wrath of God. The Falcon attacked through the air, and Gab played his own Meddling Mage, naming Lin Sivvi. This was incredibly beneficial, since Gab was set to search out the Rebel Legend on his next turn. Playing the Mage on Sivvi ensured that Gary could not hardcast her and get ahead in the Rebel race. Wise did play a Lieutenant, but would have some catching up to do.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/898.jpg)*Gary Wise*
+![](https://i.ormos.uk/0e/e9/0ee995fc6113c56ce614762c4cccd7ddc8de7db1272cefce3e1c74a1310508dd.jpg)*Gary Wise*
 
 Sure enough, the Falcon searched out Sivvi on Gab's fourth turn. Wise searched out Rebel Informer on Gab's end step, and now had the opportunity to get ahead in the creature race. The fact that Wise had out Meddling Mage on Wrath of God was another issue, as it made escaping the situation more difficult. Tsang searched out his own Informer on end step, but Wise used his Informer to return it to the library before Gab had a chance to untap and use it. Still, Gab took his turn, and searched out the Informer in main phase. He had six mana available, so he was able to return Wise's Informer back into the library right away.
 
@@ -79,7 +79,7 @@ Wise now untapped, and played his first searcher of the game- Ramosian Sergeant.
 
 Unnatural Selection was then used to make Wise's Sergeant a Legend. Tsang's active Sergeant also became a Legend, and headed to the graveyard. His Informer continued to go to work, and Tsang was soon left with no creatures on the board. However, he was able to use Wrath of God to reset the board. Gary came right back with a Falcon, which resulted in a counterwar. Wise used Memory Lapse to nullify Gab's Counterspell, which allowed the Falcon to resolve.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/897.jpg)*Gab Tsang*
+![](https://i.ormos.uk/68/c8/68c8bbddd2ccf743ab11cb65b8670037f8b4b9f77951b511d57682593368e554.jpg)*Gab Tsang*
 
 However, Gab answered right back with Mageta, the Lion. The Falcon and Mageta stared across the board at each other for a few turns, until Tsang discarded two plains, and activated the Wrath ability. Mageta then went into the Red Zone, and the clock was on. Wise summoned Ramosian Sergeant, which resolved. Mageta attacked once again for three, and Tsang ended his turn. The Sergeant became active on Wise's turn, and Gad decided not to attack. Wise searched out a Falcon on end step, and took his turn. On end step, Mageta was activated to wipe out Gary's creatures, and Gab discarded two lands.
 

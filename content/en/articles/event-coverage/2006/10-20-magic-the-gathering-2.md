@@ -44,7 +44,7 @@ archive_source:
   sha256: 8073a62404422aa77f819696a650c419cdaabc9a4469f2f23239ef9554fc3893
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/blog1.jpg)
+![](https://i.ormos.uk/85/58/8558e6ce728a7bc5a2fa3d142f6b5925e8b78eefe3460467feb356d84e8d2c0f.jpg)
 
 Not in Kobe playing **Magic** with the rest of the Pros?
 
@@ -72,7 +72,7 @@ I am not going to lie to you… Game Seven of the National League Championship s
 
 I know that you, a dedicated Magic fan, don't care to hear about this, but I am going to plead the same grounds that allowed Hank Greenberg to sit out key games when with the Detroit Tigers because the date conflicted with his religious faith. I had limited capacity for the suspension of disbelief as a child, and I had to choose between organized religion and National League baseball - specifically New York Mets baseball.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Blog1_LuckyHoodie.jpg)
+![](https://i.ormos.uk/cf/dc/cfdc104de1e2a59ec6bc2cf5a9e4208a02d96d5924870f6560b4f70ef1feafcc.jpg)
 
 I am informed by people watching at home that I am missing the best baseball game of the year - apparently Endy Chavez made the defensive play of the year to save the Mets' season for at least one more inning. While I am not there, I have done my part by going back to the room in order to get my lucky Mets hoodie. Of course, my roommate Jon Becker had left his key in the room (mine was in the little contraption that keeps the AC running while we were out) and we had to go through a Family Circus-like series of double-backs to finally get a cleaning person to come up and let us in. It is a credit to Jon that he did not question my insane superstitions and aided admirably in Operation Hoodie. Of course, he realized that I would blame him until the end of time if the Mets lost.
 
@@ -86,34 +86,34 @@ Last night's player registration party was the latest in a series of amazing eve
 
 Wizards rented out the entire building and provided food and beverages in each room.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/CGibson_101906_0569.jpg)  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/CGibson_101906_0570.jpg)
+![](https://i.ormos.uk/33/51/3351f84ea7b897949450409b90981c324d5bf48f36ba016e3c3e82f6070fa3ac.jpg)  
+![](https://i.ormos.uk/1f/da/1fdad9c7219017bb2973d95f10bf68dc1f3d3fbbb058adcd72b91b04aa5abb1d.jpg)
 
 Players were then free to wander about the multi-floor complex and choose a room.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/CGibson_101906_0579.jpg)
+![](https://i.ormos.uk/b1/19/b119b026135426a1f59053d7c4dd9033165959770ba0d9652fd63360c27a361c.jpg)
 
 As is the standard at Player Registration parties, players were given draft sets and land. Geoffrey Siron was one of many players who chose to take advantage of some last-minute practice.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/CGibson_101906_0580.jpg)
+![](https://i.ormos.uk/73/06/7306bf052df3b67a11780ab39cbf6da15391bcd9d2469b388a0787940c10e904.jpg)
 
 With all the food and drink, coupled with the small tables, deck construction was precarious at best.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/CGibson_101906_0584.jpg)
+![](https://i.ormos.uk/09/81/098142de8049250421d7420425308f407d8a1b0b57eb6d0d521b0634446e213c.jpg)
 
 Other players chose the "when in Rome" route.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/CGibson_101906_0586.jpg)
+![](https://i.ormos.uk/c5/78/c5780c3452a31f0b9f50b9438362d581048cc2ffdc871df3a2bf186040285944.jpg)
 
 After the event there was still plenty of food left over. Simon Wechsler grabbed as much as he could, hoping to defray some of the weekend's expenses. "I know how to win at *this* game," he grinned, with a fistful of fried things.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/CGibson_101906_0588.jpg)  
+![](https://i.ormos.uk/82/47/82471a47d47a6b1edc06238dc977baf640be32016e6576b64b13df24c5ea2833.jpg)  
 
 ## Friday, Oct 20: 2:02 pm - This Just In…
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Blog1_Defeat.jpg)
+![](https://i.ormos.uk/b7/4a/b74ab228b6e8ec58df518ae1f3edcaf6b63fc44877552d358eb09201276e18f4.jpg)
 
 … and I can't even blame Jon Becker.
 
@@ -123,7 +123,7 @@ After the event there was still plenty of food left over. Simon Wechsler grabbed
 
 *by Brian David-Marshall*
 
-![Momentary Blink](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Momentary+Blink)
+![Momentary Blink](https://i.ormos.uk/6f/1f/6f1f2a530ebf5e8d0c97702d4471d34f50eed93abfdea58720bceef521745e75.jpg)
 
 The European Magic community has been preparing for this event for the past few weeks. Grand Prix-Athens was a trial by fire for many of them. Among the group preparing were the likes of Anton Jonsson, Johan Sadeghpour, Jelger Wiergesma, Julien Nuijten, Gabriel Nassif, Frank Karsten, Nicolai Herzog (in a brief cameo), and Rogier Maaten.
 
@@ -135,7 +135,7 @@ The Europeans have been rather surprised by how little value other parts of the 
 
 Julien Nuijten exploited the tricksy instant in the first draft with [Mangara of Corondor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara+of+Corondor). You can activate the Mangara and Blink it away so that only your opponent loses a permanent. If you are playing blue - which you should be to be playing the card - you can do it again for four more mana.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Blog_Maaten.jpg)
+![](https://i.ormos.uk/6c/ca/6ccaf0410423ce66451e7bcb1ede407f49aa2c1330e42d6874f0efe2a825b31f.jpg)
 
 There are also all sorts of crazy interactions with the card. Since it removes the target from play and returns it to play upon resolution of the spell, there is never an opportunity to check for state based effects. This means that token creatures return to play if they are Blinked. It also means that you can Blink out a [Watcher Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watcher+Sliver) without the rest of your team ever losing the Castle-like bonus.
 
@@ -155,7 +155,7 @@ As I walked over to the Feature Match area to check in on the Frank Karsten/Anto
 
 "Winning this Pro Tour is something of a weird proposition at this point," remarked a bemused Frank Karsten. "You need to go runner, runner, runner, runner…"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Blog3_Karsten_Ruel.jpg)*Pro Tour giants teetering on the edge of elimination.*
+![](https://i.ormos.uk/f3/65/f36545ff41403bb0c9cc27d79880af718bd790ee6fe190ec8c001dacb18cc421.jpg)*Pro Tour giants teetering on the edge of elimination.*
 
 Both players were sitting on 2-2 records coming into round five, and the next loss today would be that player's last; X-3s are consigned to the rails. Things were not looking good for the Magic Online columnist, who was already down a game. He mulliganed his first hand and kept the second one - but was clearly not happy with it.
 
@@ -171,7 +171,7 @@ It was a [Coral Trickster](https://web.archive.org/web/20061020000000/https://ga
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Blog3_Jin.jpg)
+![](https://i.ormos.uk/76/48/7648ab110b3e24d24777a370842ab89894132e5caa38acfba16557643e410c9d.jpg)
 
 Referencing older players who return to play with Time Spiral as "timeshifted" pros is quickly becoming tiresome. Still, it is hard to avoid the connection between the return of old mechanics, storyline characters, and reprinted cards and the return of any number of older players picking up the cards to play again.
 
@@ -180,7 +180,7 @@ I have been referring to them as "purples" instead. Among the Purple People Eate
 "It won't last," laughed Hegstead. "I only played at the Prerelease before playing this weekend. I have just been relying on the old instincts."
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Blog3_Hovi.jpg)
+![](https://i.ormos.uk/58/62/5862e35f7b3be0f66cb5b7b48dcac0f033dd223d8f59d1ff8e038ba088b034a9.jpg)
 
 Jin was also 4-1 after beating Malaysia's Vincent Gan in the fifth round. Tommi Hovi was not as fortunate when he found his green white deck powerless to stop Chandler's ex-girlfriend Janice, aka [Jaya Ballard, Task Mage](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaya+Ballard%2C+Task+Mage). "He has two of them," shrugged Tommi. It was the second loss for the Hall of Famer. If he could get through the remaining round without a loss or draw he would become the first Hall of Fame member to advance to Day Two at a Pro Tour after induction.
 
@@ -192,7 +192,7 @@ Stay tuned for more purple updates throughout the weekend.
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Blog4_Osyp.jpg)
+![](https://i.ormos.uk/3f/7a/3f7a984002f7a6995bc58686d78fc6cb6b41edca4aed16c1d8314a1b36f4b7cb.jpg)
 
 Osyp Lebedowicz has always been known as a Constructed deck specialist. He has fostered that image with self-deprecating humor about his lack of Limited skills. This actually holds true over his past few Limited Pro Tours. He has finished 109th in Prague and 267th in London. There must be something in the water here in Japan that agrees with him. He finished 10th in Nagoya during the 2005 season and just wrapped up "Day One" this weekend with a 5-1 record after defeating Tsuyoshi Ikeda.
 
@@ -210,7 +210,7 @@ With six rounds in the books, 'Day One' was officially over. Everyone with three
 
 Slivers got no respect coming into this tournament. To many players' way of thinking, Slivers were the sign of a draft gone awry, a draft where you tried to get cards but ended up with Slivers - almost a sub-card, if you will. Worse yet, Slivers generally meant you were green, which, as every pro knows, is the worst possible color to be in… right?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Blog5_Tannenbaum_Higdon.jpg)
+![](https://i.ormos.uk/08/bc/08bc5ec177d9ec540ace17a5133ef66e82d8d9098eedf99ce9e373da1dbaafee.jpg)
 
 Not so for Amiel Tannenbaum and Nigel Higdon, who were seated side by side at table 1 for the opening draft of "day two." Amiel's highest finish on the Pro Tour came in 2001, when he was a member of the second-place Les Plus Class that featured then-rookie Gabriel Nassif. Nigel Higdon of Detroit is not quite a rookie, although he is only playing in his first individual Pro Tour after playing teams in Seattle a couple of seasons back. Both players drafted decks that heavily featured Slivers and managed to run roughshod over their tables.
 
@@ -232,7 +232,7 @@ As he walked toward the tables to register his deck, he cast a rueful look back 
 
 I may need some recommendations for tasty ways to prepare a dish of crow. I'm not quite ready to cook it up yet, but I wouldn't mind having a tasty one at the ready just in case. In my Time Spiral prerelease primer I urged players not to play with one-drops unless they had exceptional abilities. I singled out [Sage of Epityr](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+Epityr) as being an example of a card just not being good enough to be worth the slot in a deck. To make matters worse, I lost a one-on-one draft to Jon Becker, involving his turn-one Sage, on the plane ride over.
 
-![Sage of Epityr](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sage+of+Epityr)
+![Sage of Epityr](https://i.ormos.uk/8d/0f/8d0ff96063089e57bbeab8b78d5b6e1751a3ac80de31044533b55f9418c2bc8f.jpg)
 
 As Round 7 wound down, I was faced with the daunting prospect of reporting that two players - Pro Tour winners, no less - were each playing [Sage of Epityr](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+Epityr) in their UNDEFEATED decks. Mark Herberholz and Tomoharu Saito were both spotted casting the one drop in the Feature Match area in games that propelled them to the lofty record of 7-0.
 

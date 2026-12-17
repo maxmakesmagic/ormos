@@ -44,13 +44,13 @@ archive_source:
   sha256: 7b99f3f2a7895cc9675a7bacb7a920cc326709f8a5273cf03d976a0c253d20c7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/134.jpg)*Dave Williams*
+![](https://i.ormos.uk/35/b4/35b4c3ea12d498b1a04a18f99cca1a7ca0879d36939b771e149069e55ce44402.jpg)*Dave Williams*
 
 Dave Williams earned his reputation as a top player by traveling around to every Grand Prix he could possibly get to. Two weeks ago at Pro Tour Tokyo, he finally shook off the label "best player without a Top 8" and now the Masters competitor seems to be on top of his game. He's had some bad luck at Invasion block Limited Grand Prixs, finishing between 65th and 70th (and thus failing to advance to day 2 because of his tiebreakers) five times including last weekend in Gotenburg. His opponent in round 5 was Dan Clegg - another PT regular who seems to have kicked his game up a notch this season.
 
 Neither player did anything until Williams played a turn 4 Trench Wurm. Clegg answered back with Quirion Trailblazer, getting a fourth basic land type into play (he had everything except a Swamp). Williams whistled in mock admiration as Clegg returned the Trailblazer with his Horned Kavu so he could go get land type number 5. The 3/4 Kavu was what really mattered, though, because it did a nice job of holding off Williams' Trench Wurm and Phyrexian Bloodstock. Williams just looked morose while he waited for a mountain so he could start playing the five red creatures that had accumulated in his hand. Williams soon got his mountain, but by then Clegg had Armadillo Cloak on Aurora Griffin.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/135.jpg)*Dan Clegg*
+![](https://i.ormos.uk/5e/b2/5eb2a7b26da14874b83be92126c780efc6f1a33beb684022b813704a391155ff.jpg)*Dan Clegg*
 
 Thunderscape Battlemage with both kickers looked really good - it destroyed the Cloak and knocked both Gerrard's Command and Benalish Lancer out of Clegg's hand. However, the one card Clegg kept was Allied Strategies! When Phyrexian Scuta came off the top of Clegg's deck, he no longer even needed to play the Strategies. Going the five-color green route when he built his sealed deck allowed Clegg to play with outstanding cards. When Williams had a hiccup in his mana development (no mountain), he was unable to pounce on Clegg early before he set up his domain and it's really hard to beat a domain deck in the late game.
 

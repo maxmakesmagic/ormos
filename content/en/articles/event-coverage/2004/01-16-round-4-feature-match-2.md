@@ -44,7 +44,7 @@ archive_source:
   sha256: 1b387bab884975eedaf722053210a36a3cc4705b6bfdddce0625f9159bd2c131
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm5_1.jpg)
+![](https://i.ormos.uk/79/cd/79cd50db841d70e17a5ca67e7766c0356d7b49b3755d87a68a76af9e72b1a820.jpg)
 
 Former World Champion Carlos Romao has one of the Pro Tour's biggest smiles. Despite his usually jolly appearance, he plays the game with a quiet intensity. That's just fine with Jin Okamoto, one of Japan's most lettered players. He plays a very careful game. These two clashed at 2-1, and Romao was not optimistic about the matchup.
 
@@ -56,7 +56,7 @@ It was a silent slaughter.
 
 Okamoto 1 - Romao 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm5_2.jpg)
+![](https://i.ormos.uk/92/49/9249f9cbccd7ccd098b0ac5ecf7f2bef029b696d51d01ace01cb1be331d377cb.jpg)
 
 This time around, Romao had a second-turn Myr while Okamoto had nothing to do. However, all Romao could accelerate into was [Thoughtcast](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast). Okamoto's third turn came and went with three untapped mana. Romao played a [Soldier Replica](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+Replica) and held back for fear of [Raise the Alarm](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) sabotaging his Myr.
 
@@ -68,7 +68,7 @@ Okamoto 1 - Romao 1
 
 Okamoto used a [Talisman of Unity](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Unity) to fire out an early [Skyhunter Patrol](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Patrol), making Romao's turn-three [Thoughtcast](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) off [Leaden Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr) somewhat underwhelming. Okamoto hit, then dropped Den Guard and fetched blue mana with [Journey of Discovery](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+of+Discovery). Romao bought a [Frogmite](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) for three and passed it back.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm5_3.jpg)
+![](https://i.ormos.uk/45/f6/45f6abaaa92fae14c086049c56507cf2f6501cafb4342edfd01c077b448c2fff.jpg)
 
 Okamoto was short on action. He popped a [Chromatic Sphere](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) but drew nothing, and burned for one before swinging for two in the air. Romao started with his heavy hitters. [Malachite Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malachite+Golem) fell to [Creeping Mold](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Mold), but [Pewter Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) got to stay. Okamoto cycled a Spellbomb, but just turned up more land. [Irradiate](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate) cleared away the Patrol and let [Pewter Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) start bashing.
 

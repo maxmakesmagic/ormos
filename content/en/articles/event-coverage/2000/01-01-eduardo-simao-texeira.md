@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Luis Neiman*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/LAC00/images/sat115.jpg)
+![](https://i.ormos.uk/d2/2e/d22ed9229ad1d575cc0b8f7d3016e215cebecb70119f7be685bce67d67108621.jpg)
 
 Eduardo Simao Texeira is one of the four Brazilians who made the Top 8 at this year's Magic: the Gathering Latin America Championship, clearly showing their dominance in the tournament, as well the Mexicans (who put three players in the Top 8).
 

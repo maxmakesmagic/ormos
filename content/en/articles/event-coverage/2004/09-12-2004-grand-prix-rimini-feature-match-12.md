@@ -44,7 +44,7 @@ archive_source:
   sha256: 9dee897ab611b478c82b617a1a63b18c3c710342e6890f8ff08a0d64e8565855
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fin1_1.jpg)
+![](https://i.ormos.uk/c2/42/c242beb363c9d6005ec6cfc6e6dbea6236cb85b04f7ca089e119797d799e0511.jpg)
 
 The tournament has been all Domingo Ottati's so far. The young Italian player finished day one at the top of the standings. The first points he dropped was a draw in round 13 that guaranteed to put him into the top 8. Now one match is all that's stands between him taking the whole title. Florian Pils of Germany might have something to say about that though. Despite the dominance of Affinity, once again - as in Zurich - it is blue-green control versus [Tooth and Nail](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail).
 
@@ -80,7 +80,7 @@ Two turns for Ottati to find an answer. He went searching with a Spellbomb and t
 
 [Viridian Shaman](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) was however, and that looked to change the games' complexion. Pils tried to seize control again with a *Darksteel* Colosuss. Ottati met it with an [Annul](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul) and took a point from the Nexus to drop to four life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fin1_2.jpg)
+![](https://i.ormos.uk/5e/23/5e23c173c45c93adb74cadc835e711a9ea55dcfd2deb08a09a6f1d1abdc33c9c.jpg)
 
 The next turn Ottati tapped nine land for [Rude Awakening](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening) with Entwine.
 

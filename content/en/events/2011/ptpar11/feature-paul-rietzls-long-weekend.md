@@ -82,7 +82,7 @@ This led to what might be the most ridiculous Sunday of play that has ever occur
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/rietzlwk.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl had a truly Magic weekend.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/50/2c/502cbcf6e071aff41be23b87195d19b463fb44172b1f383c6663bfe931341d2d.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl had a truly Magic weekend.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

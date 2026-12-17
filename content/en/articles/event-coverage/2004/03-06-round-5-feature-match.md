@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/r5fm1_1.jpg)
+![](https://i.ormos.uk/42/49/4249b2ff6208f9d85d4f2cc65c382d9ec7ffb9ec4c3a1429041632ca5ef179a8.jpg)
 
 Grand Prix Juggernaut Ben Stark was fresh off of his first Pro Tour Top 8 in Kobe where he lost to Ruel's countryman Gabriel Nassif. Antoine Ruel also has a Top 8 to his credit, although it was his brother Olivier who accomplished the feat most recently. They may be the only brother combination with individual Top 8s to each of their names.
 
@@ -85,7 +85,7 @@ Ben went back for six cards again. He kept the next six but only had one land. H
 
 Ruel put out an [Arcbound Slith](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Slith) and Ben blocked it the following turn. When Ruel tried to finish it off with his Goblin, Ben made it a 3/3 with his [Test of Faith](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Faith). Ben was still stuck on two lands and played a Morningstar. Ruel had a [Vulshok Gauntlets](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Gauntlets) and [Goblin Replica](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica) on the bracketing turns.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/r5fm1_2.jpg)
+![](https://i.ormos.uk/0f/ed/0fed9a23196daebfccdfe618fd60cefac59906d91a681704b1fa85b88d98521d.jpg)
 
 Ben tried to buy a turn with [Copper Myr](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr) and it was shot down on the next turn. Ruel kept up the pressure with a pair of Tel-Jilad Wolves. Ben scuffled to stay alive with [Awe Strike](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike) but the mounting pressure was too much and he finally conceded.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 242d856cef37674899ebbf3eec605dfc1713609dfdbbdced21df3110958afa6d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a706.jpg)
+![](https://i.ormos.uk/36/75/3675585a0f9c0a67d85d13fe9113ba1da002245670f10b6b9127e8a2ffa6a995.jpg)
 
 As Jon Finkel and Benjamin Caumes waited for their match to begin, neither player said anything as the shuffled each other's cards. Jon cocked his head when the rest of the feature match area went equally quiet. "You okay, Ben?" he shouted across to Ben Seck—the reason for the sudden drop in chatter. 
 
@@ -79,7 +79,7 @@ Caumes kept his opener, which consisted of five lands, a [Wirewood Herald](https
 
 Caumes cast [Explosive Vegetation](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation) and ramped up to six mana. At the end of the turn Finkel shot the Herald and Caumes searched out a [Timberwatch Elf](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf). Finkel untapped shot the [Taunting Elf](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf), swung for two and made a [Thoughtbound Primoc](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbound+Primoc). Caumes made use of all of his mana and played a [Spitting Gourna](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Gourna) face-up and an [Elvish Warrior](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior)—Caumes was still holding back the Timberwatch he had fetched earlier. The Gourna elected not to block the Primoc and Finkel—who was stalled on four lands—played a [Wirewood Elf](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a707.jpg)
+![](https://i.ormos.uk/8e/0a/8e0a3db00260088463fd4294524e34bad8da1a6a0b01511024e5ce3fcc0559d9.jpg)
 
 Caumes played a snarling Undorak and swung in with his beastly Gourna and an [Elvish Warrior](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior). Finkel threw two of his elves in the way of the Warrior and lost an Invoker. The Primoc kept chipping away and Jon played a morph. 
 
@@ -115,7 +115,7 @@ Finkel- 2 Caumes – 1
 
 ### Game 4
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a704.jpg)
+![](https://i.ormos.uk/f2/aa/f2aab69e5afcfc56fcfc8e6619be5dcdc10f178f3753a64162a4f704670dc391.jpg)
 
 Still ticked from the last game Jon mimicked the Frenchman's deck knock and kept his opening hand. Caumes mulliganed.
 

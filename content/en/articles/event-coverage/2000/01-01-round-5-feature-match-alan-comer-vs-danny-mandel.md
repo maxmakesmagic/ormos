@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Jon Becker* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FM5ComerMandel.jpg)
+![](https://i.ormos.uk/24/4c/244c6e0074eea952a21e7e2a80f48adebae09a483021b01a9b41abed858c2d23.jpg)
 
 Alan Comer is a long time pro player, being on tour fairly consistently since the Carter administration, and is playing a RBU powerhouse deck featuring a Pyre Zombie. Danny Mandel is a member of Your Move Games, on a bit of a hot streak, finishing 9th in GP Dallas and qualifying for Tokyo in the last week of the season by winning the Boston PTQ, and is (predictably) playing RBU. Both players are very laid back and friendly, and there was a lot of friendly banter during the match. 
 
@@ -58,7 +58,7 @@ Mandel 1 - Comer 0
 
 **Game 2** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FM5Comer.jpg)
+![](https://i.ormos.uk/2d/5c/2d5cef38a718299b257b0586946b1dfd4184c7c47597556094b64edeb77ee5b2.jpg)
 
 Comer opted to play first, and played a Sulfur Vent (producing black). Danny play a swamp. Alan and Danny both laid mountains, and Alan followed with an island and a 2/2 Kavu Scout. Danny was short on islands, and played a second mountain and passed the turn. Alan attacked for 2 with the Scout (Mandel: 18) and played a second island. Danny dropped a fourth land and cast Ancient Kavu, which Alan Excluded. Alan kept up the pressure, swinging for 2 with the Scout (Mandel: 16) and playing a Tower Drake. Danny still could not find an island, but found the next best thing - a Chromatic Sphere. Danny played the Sphere, broke it for blue mana, drawing an island. Danny played the island and Repulsed the Drake, buying himself development time and drawing another card off the cantrip effect. Alan drew, attacked with the Scout (Mandel: 14) and cast a Phyrexian Slayer, showing off his array of flyers. Danny drew and played a 6th land. Relying on his recently acquired "trademark card" Danny Recoils both the Slayer and the Scout, with Comer discarding a mountain and the Scout. Comer replayed the Slayer and Mandel went on the offensive with a kicked Pouncing Kavu (Comer: 17). 
 
@@ -70,7 +70,7 @@ Mandel 1 - Comer 1
 
 In the rubber match, Danny took a risk, keeping a 2 swamp draw with 5 blue and red spells, including a Worldly Counsel and a Kavu Scout, but caught a bit of a break when Alan mulliganed for the second time in three games. Danny played out his two swamps, and Alan a mountain and an island, without Danny drawing the critical non-swamp land. However, on his third turn, Danny worked his YMG magic and peeled an island, allowing his to set up a Worldly Counsel at the end of Alan's uneventful turn., which yielded a Repulse. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FM5Mandel.jpg)
+![](https://i.ormos.uk/43/01/4301795bad5e3f9bd1c48dde5734aa307c34750b461dfaa343a642890a5fe739.jpg)
 
 Danny played a mountain on his turn and cast a Kavu Scout. Alan, having a shortage of action cards, Repulsed the Scout to buy some time and dig further into his deck. On his turn, Alan dropped a swamp and, for the first time this match, the Pyre Zombie. Danny drew into a Cursed Flesh and, hoping to slow Alan down by making him recurse the Zombie, used the Cursed Flesh on the Zombie and re-cast the Scout. Alan dropped a Ravenous Rats, and knocked a mountain out of Danny's hand, and followed with a Tower Drake. Danny played a mountain and, despite having the mana to cast a kicked Pouncing Kavu, instead Repulsed the Tower Drake and attacked with the Scout (Comer: 17). Alan drew, and played Dromar's Attendant, expressing frustration that his single swamp left the powerful Zombie stranded in the graveyard. Danny's turn was uneventful, with him holding the Pouncing Kavu back as a surprise guest. Alan attacked with Dromar's Attendant (Mandel: 17) and recast the Tower Drake. Mandel decided it was time to turn up the heat and cast the kicked Pouncing Kavu, attacking unblocked for 6 (Comer: 11), and dropped the underrated Rogue Kavu. Alan again attacked with the Attendant, who went unblocked (Mandel: 14). On his next turn, Mandel alpha struck, and Comer made a play that can only be described as Savage. Alan blocked the Rogue Kavu with the Tower Drake and , before damage was on the stack, sacrificed the Attendant to add a black, white and blue mana to his pool. He pumped the toughness of the Tower Drake to 2, allowing it to survive the Rogue Kavu, and used his single swamp and the remaining 2 mana to cast Reckless Spite on the Pouncing Kavu and the Kavu Scout (Comer: 6), leaving Mandel's board empty, and leaving Comer with a Rat and a Drake. Before the end of his turn, however, Danny summoned a Trench Wurm to keep some degree of pressure on Alan, whose life was rapidly dwindling. 
 

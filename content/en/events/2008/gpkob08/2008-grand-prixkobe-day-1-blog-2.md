@@ -1330,7 +1330,7 @@ There are those that suggest that Ron isn’t the greatest carnie, as he’s giv
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkob08/Roll%20up%20roll%20up.jpg"><br><i>Roll up!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/02/3b/023be43a95f5d1756d8e5e8da770f49939c86e708a5189fa966fd6bc63e163d6.jpg"><br><i>Roll up!</i></td></tr></tbody></table>
 
   
   
@@ -2362,13 +2362,13 @@ So there we have seven decks that are neither Faeries nor Kithkin, so that’s g
 
 With the last of the byes out of the way this round, the rest of the name players entered the fray. Both Akira Asahara and Osamu Fujita are names you should recognize by now, for their frequent appearances in Grand Prix and Pro Tour top 8’s over the years. Fujita showed his colors immediately with a Plains on turn one, while Asahara’s Vivid Creek didn’t give much more than a hint. A few turns later, and Fujita’s Wizened Cenn and Spectral Procession had been swept aside by a Firespout, and his Knight of Meadowgrain and Cloudgoat Ranger stolen by back to back Sower of Temptations. While Unmake allowed Fujita to retrieve his Ranger and rally somewhat, Asahara continued to pull ahead with a Mulldrifter that not only drew him some cards, but then crushed the Cloudgoat Ranger with a timely Snakeform. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkob08/R4_Fujita.jpg"><br><i>Fujita trying to figure out a way through.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/56/72/56728336b16a9bb4ec52a6a3850101ac5d8c6bb4c51f2c3fe3b46fa571704022.jpg"><br><i>Fujita trying to figure out a way through.</i></td></tr></tbody></table>
 
 When Asahara attacked in return with his Sower and the stolen Knight of Meadowgrain, Fujita moved his Mutavault to block the Knight, his new Wizened Cenn letting it survive the First Strike damage and take it down. However, a Shriekmaw post-combat knocked out the Cenn, and Fujita was forced to throw away a Rustic Clachan to Reinforce his land. Fujita swung back, and Asahara pushed his team in to block. Fujita could only chuckle as he picked up his cards, having been thwarted at every turn by Asahara’s Elementals deck.
 
 Both players lead Game 2 with a mulligan, but Asahara’s turn three Mulldrifter on the back of a Smokebraider looked a great deal more threatening than Fujita’s Burrenton Forge-Tender and a Mutavault. Another Mulldrifter and a Sower of Temptation that forced the Forge-Tender to sacrifice itself, and both players could only laugh at the apparent hopelessness of Fujita’s situation. Fujita played another Mutavault and a couple of 2/2’s of his own, although admittedly Goldmeadow Stalwarts neither fly nor draw their controllers additional cards. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkob08/R4_Asahara.jpg"><br><i>Asahara in complete control.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9a/6a/9a6ad9de9c9155bcaf61729fffeac222a6c405bc8e2732089203f880d9d4bf38.jpg"><br><i>Asahara in complete control.</i></td></tr></tbody></table>
 
 A Reveillark joined the Mulldrifters attacking in the Air, putting Asahara squarely in the driver’s seat for this game. Once Fujita had played out enough men to look like he could potentially attack back, Asahara demonstrated his complete control over the game and cleared the board with a Firespout, killing his Reveillark and both Mulldrifters. Of course, the Reveillark simply returned them to play and Asahara drew even more cards. Fujita could only chuckle at his opponent having drawn eight additional cards this game, and packed up his cards.
 
@@ -2399,7 +2399,7 @@ Fujita had an Intimidator Initiate on turn one, followed by an Elemental Harbing
 
 Ryuuchi Arita defeats Tsuyoshi Fujita 2-0!
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkob08/R5%20Kurihara.jpg"><br><i>Shingo Kurihara</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2d/8d/2d8db8a1463847b1aba2e1b022297f5b326b1b7c4fd3ffd3d0769733517c432a.jpg"><br><i>Shingo Kurihara</i></td></tr></tbody></table>
 
 We now bring you the rest of that other Elemental / Red feature match from just one over. Kurihara had won the first, and While Nakano started out strong with an Elemental Harbinger and Smokebraider, he was put a little on the back foot by an evoked Shriekmaw on the Smokebraider, which would mean his Ashling the Pilgrim would take some time to get active.
 
@@ -2442,7 +2442,7 @@ Players are still lining up to take on Foster’s Carnival of Fun. Apparently th
 
 Some people are trying their luck with the cans. Hurling a plastic ball seems easy enough, but knocking over all six cans isn’t as simple as it sounds. The trick we’ve found is to go Australian style, and underhand the ball gently towards your target. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkob08/R5_carnival01.jpg"><br><i>Fire!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/de/46/de46420d2afe9c72443087c6dc2e3b168c1f468e1d79ac3e8591c819181a9652.jpg"><br><i>Fire!</i></td></tr></tbody></table>
 
 Then there’s the Nerf Gun, where contestants are aiming to knock down oversized Magic cards. This is my pick as your best bet to score free foils, but again there’s a trick to it. For some reason, you need to aim low. Our extensive testing yesterday while the trials were playing out (all work and no play, and so on...) revealed that aiming as much as 12 inches lower than the target yielded the best results.
 
@@ -2463,7 +2463,7 @@ Shiozu had the Tarfire to neutralize Taru’s turn one Figure of Destiny, before
 
 Suddenly Taru wasn’t playing a aggressive White Kithkin deck we had all assumed, as Hallowed Burial wiped the board clean, and Ajani started to claw back the life Taru had lost from the Gougers. Shiozu began rebuilding with a Figure of Destiny, but Taru now had a Cloudgoat Ranger. With Ajani making the team bigger and bigger, there was little Shiozu could do to stop them. He revealed a hand full of land with a grin and scooped up his cards for Game 2. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkob08/R6_Taru.jpg"><br><i>Taru takes ten!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/49/03/490325f22986afee5f2721768cf629530c8e2fec12300c01fe68c2210391f5b0.jpg"><br><i>Taru takes ten!</i></td></tr></tbody></table>
 
 Game 2 started a whole lot better for Taru, who deployed a pair of Burrenton Forge-Tenders to each hold off a Figure of Destiny. Shiozu pushed one of them through by flattening a Forge-Tender with a Moonglove Extract, but was stuck on three land so unable to level up his Figures effectively. An Unmake dispatched one of them, and it became apparent that Taru was also stuck on three land. Last Breath removed the remaining figure while Shiozu’s mana was otherwise occupied, and a Spectral Procession took to the skies. Shiozu found a fourth land, and burnt two of the fliers with a Puncture Blast and a Lash Out. Shiozu revealed a Chaotic Blast, and Taru was relieved to see a fourth land, which he used to finally make the Ajani that he’d been holding. A Boggart Ram-Gang took Ajani down to two loyalty counters, and a Flame Javelin finished it off before it could cause too much trouble. Meanwhile, Taru drew and played a fifth land, allowing him to fill out his board with a Cloudgoat Ranger.
 
@@ -2478,7 +2478,7 @@ Genki Taru defeats Ryouma Shiozu 2-0
 
     *By Tim Willoughby*
 
-![](http://www.wizards.com/sideboard/images/gpkob08/R7.jpg)
+![](https://i.ormos.uk/0e/e5/0ee5678475a8d3e9792a92e21d89c8442e79b736a0deae90965273adb0efe674.jpg)
 
 I remember when there were just the basics. Fire Elemental, Earth Elemental, Air Elemental and Water Elemental. Somewhere along the line, things got a little more complicated. For round 7 we saw two different flavours of Elemental deck face off in a fight to be undefeated after 7 rounds. 
 
@@ -2490,7 +2490,7 @@ As it turns out though, Mitamura was less lucky when it came to his opening hand
 
 This mana producer was soon replaced with another, in the form of Bloom Tender. After a little thought, Mitamura played a Fulminator Mage, and used it to destroy a Vivid land on Kurihara’s side of the board. Kurihara evoked a Mulldrifter and attacked for one. 
 
-![](http://www.wizards.com/sideboard/images/gpkob08/R7Kurihara.jpg)
+![](https://i.ormos.uk/f4/fe/f4fec9d1102e3479e692d4794ccb0e979fd59e61eb8adbbfd6ed96317ace0d58.jpg)
 
 Mitamura struck back with Makeshift Mannequin on Fulminator Mage, using it to take out another Vivid land, leaving a Primal Beyond, Fetid Heath and Fire-Lit Thicket for Shingo. Kurihara’s mana was abundant, but a little awkward, and he played another Primal Beyond, before playing Chameleon Colossus. 
 
@@ -2537,7 +2537,7 @@ Anyway, Genki Taru got the ball rolling in this match by making a small army wit
 
 Taru again began the game with a Spectral Procession, and followed it up by stripping 15 Plains out of his deck with Endless Horizons. In a control on control matchup, I can see drawing an additional land a turn is probably even better than an extra random card a turn. Clearly, Arita agreed, as he promptly played a fourth land and Cryptic Commanded the enchantment back to Taru’s hand. Taru shrugged and pressed on, dropping a pair of Kitchen Finks and getting in for some damage. He seemed able to continue playing land up to his seventh, so it’s possible he either left some in his deck, or had been holding a bunch when he had culled those 15. Arita assaulted Taru’s attack force with an Evoked Shriekmaw and a Makeshift Mannequin, taking out two of the flying Spirit Tokens and trading with the front half of one of the Finks. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkob08/R8_Taru.jpg"><br><i>Taru perhaps wondering if Endless Horizons was the right call after all</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4a/66/4a66f26a231aaaa712b5922ebd6d7f38b04a40fe37452544634141d82a62b14e.jpg"><br><i>Taru perhaps wondering if Endless Horizons was the right call after all</i></td></tr></tbody></table>
 
 Arita tried to get a board position of his own in place with a Mulldrifter, but Taru had an Unmake for that, and an Ajani to bolster his army as well. An interesting note, the +1/+1 counter from Ajani rejuvenated the Kitchen Finks that had persisted earlier after it’s run-in with the Shriekmaw. Arita recovered some life with a Primal Command and fetched forth and Evoked another Shriekmaw to kill the final Spirit Token. The Kitchen Finks just kept coming however, so Taru pressed the point with a Rise of the Hobgoblins for five before again giving everyone a dose of Ajani-loving. Arita drew two cards with a Mind Spring and sent the turn back with four mana open.
 
@@ -2552,7 +2552,7 @@ Ryuuichi Arita defeats Genki Taru
 
     *By Tim Willoughby*
 
-![](http://www.wizards.com/sideboard/images/gpkob08/GP%20KOBE%202008%20015.jpg)
+![](https://i.ormos.uk/84/23/842342ca7b01604416a090ddf66ddf6f30860c699cd4bb9bd113f634be77d166.jpg)
 
 So far in the tournament, we have, on the coverage team, perhaps been a little hard on Faeries. The dominant deck from Standard, and a powerful choice for block, we have rather shied away from covering a lot of Faeries decks, when there are a variety of Japanese innovations being played at the top tables. Make no mistake, of the undefeated decks on day 1, you will see *at least* one Faeries deck. 
 
@@ -2568,7 +2568,7 @@ The third Scion of Oona came from Hirabayashi, and enabled him to draw a card wh
 
 Yuuta Takahashi 1 – 0 Kazuya Hirabayashi
 
-![](http://www.wizards.com/sideboard/images/gpkob08/GP%20KOBE%202008%20020.jpg)Takahashi led with a turn one Thoughtseize seeing
+![](https://i.ormos.uk/8e/18/8e180d90bd30ebee58adbf3d32050260ba40b17989b437922c8e1b57645a1e09.jpg)Takahashi led with a turn one Thoughtseize seeing
 
 Cryptic Command, Bitterblossom, Spellstutter Sprite, Stillmoon Cavalier, Sunken Ruins, Mutavault.
 

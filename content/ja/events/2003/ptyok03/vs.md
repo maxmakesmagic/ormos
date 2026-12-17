@@ -223,7 +223,7 @@ render_recovery:
 ---
 **Game 1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a694.jpg"><br><i>Tsuyoshi Ikeda</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2b/64/2b64275ef501594ea77c74312d3ace5a27c89b15c2be4ecf6a0a9cbecf779b9b.jpg"><br><i>Tsuyoshi Ikeda</i></td></tr></tbody></table>
 
 先攻大礒
 

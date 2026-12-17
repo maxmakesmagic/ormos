@@ -48,7 +48,7 @@ In a tournament as big as this one, the best barometer you can manage is to look
 
 **Mono-Black Control - 20**
 
-![Haunting Echoes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Haunting+Echoes)
+![Haunting Echoes](https://i.ormos.uk/44/15/4415850aee19fb9ec1315a9084e469dfd5343789ef7cad83eb3e2c19f3f87bf1.jpg)
 
 Of the fifty-five players catching a few extra hours' sleep, nearly half are running this powerhouse. It's been tweaked here and there, but the principle remains the same. Early game untargetted removal keeps the pressure off while you build your mana base. After a bunch of swamps hit the table, your overpowered spells take over. [Mind Sludge](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Sludge) does its impression of Mind Twist, [Mirari](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) takes card advantage to the next level, and [Haunting Echoes](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes) is usually game over. [Nantuko Shade](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade) shows up just to get rid of the body. These designs seem to be taking greater use of [Grotesque Hybrid](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grotesque+Hybrid) and [Faceless Butcher](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faceless+Butcher), no doubt a nod to an expected field of blue-green.
 
@@ -62,7 +62,7 @@ After Kai Budde's [Upheaval](https://web.archive.org/web/20020907000000/https://
 
 **[Mirari's Wake](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) - 4**
 
-![Time Stretch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Stretch)
+![Time Stretch](https://i.ormos.uk/45/cb/45cbbc9020a11e9cddb21dc1b384229b35c867ef6e23ac8cb830c7469cfd1f5f.jpg)
 
 As shocking as it is to see a new deck, it's even more outrageous to find it in the hands of accomplished pros. A pair of English players piloted a this deck into Day 2 at London, but a mediocre performance from there left it under the radar. Victory is achieved by surviving until a Wake can be resolved. From there, [Time Stretch](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stretch) and [Crush of Wurms](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush+of+Wurms) reduce the opponnent to tears.
 

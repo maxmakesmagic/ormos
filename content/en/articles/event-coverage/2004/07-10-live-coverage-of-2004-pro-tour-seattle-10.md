@@ -44,7 +44,7 @@ archive_source:
   sha256: 60890d6062b6765e03393cea87cdd004c89f7cd5762caa0bb9451b382ca59434
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/feat3_1.jpg)
+![](https://i.ormos.uk/8d/71/8d71f7429fc8c2f4719021550c1a9c1b658d41e080184ef319bbda832eb7379c.jpg)
 
 Protecting a draft strategy going into Day 2 can give a team enough of an advantage to put it over the top. With five rounds of drafting, the strategies that might seem best at the beginning of the day evolve as teams discover what the opposition is doing. Other teams don't wait around for evolution, and instead attempt to copy what the more successful teams have done
 
@@ -56,7 +56,7 @@ Ignoring a color totally can be a very risky strategy in a team draft format. If
 
 Since only two players need to win to take the match, five-color strategies have become popular. In combination with the loads of mana fixing available in the format, having a player able to take away powerful bombs from the other team makes a five-color strategy even more useful.
 
-![Myr Enforcer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Enforcer)
+![Myr Enforcer](https://i.ormos.uk/c4/c5/c4c58b328465826a40a5d9664ce8642332788a1b4da57758a6cf3df8a2215759.jpg)
 
 *Mirrodin* block has many more artifacts than the average Magic format. With so many artifacts, teams are forced into making many more decisions than usual during the draft. Normally teams will just have to identify the best card in each color for each deck. With so many artifacts, however, teams are forced to decide which artifact belongs in each deck. Powerful equipment can be used in almost any archetype so properly dividing up each pack will be a challenge for today's competitors.
 

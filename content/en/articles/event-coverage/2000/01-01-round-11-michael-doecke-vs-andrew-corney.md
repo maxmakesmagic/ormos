@@ -48,7 +48,7 @@ With the exception of a draw, Andrew Corney had won every match he had played th
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a919.jpg)
+![](https://i.ormos.uk/b9/8e/b98ec30edbea2f3fe9f93ae412974bf814727b553ed059ba634c51e6f797b9a1.jpg)
 
 Andrew played first, and summoned a Fledgling Imp - a black creature, in anticipation for the 3rd turn Finkel. But it didn't happen, instead a Last Rites for 2 pulled a shelter and a Dreamwinder out of his hand. Michael had his own flier in the form of a Dusk Imp and they traded an early blow each. A Patriach's Desire dispatched Andrew's Imp and the another of Michaels 11 removal spells, a Morbid Hunger killed a Zombie Assassin. The skies were Andrews for a moment when an Aven Windreader made a brief appearance, before it too fall to a Morbid Hunger. Andrews next plan of attack was an Aven Fisher, which Michael was more than happy to trade with the Dusk Imp, as he brought the imp back with a Gravedigger.
 
@@ -58,7 +58,7 @@ Michael 1-0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a918.jpg)
+![](https://i.ormos.uk/3e/55/3e55d2e1b8cf64ba4100262b019f474d6d39d5f0a699b1c648364795e1391cea.jpg)
 
 The second game again saw the Finkel/Hunger.deck last rites for 2 on the 3rd turn pulling threats out of his opponents hand (Auramancer & Shelter), but this time Andrew had more of an offensive with A Dusk Imp and a Fledgling Imp out early. A 4th turn Painbringer from Michael was always going to give problems to these small fliers. Even a second Shelter couldn't stop the Painbringer as Michael found innovative ways to get cards from his hand to his Graveyard, including sacrificing Islands to his Dreamwinder. With 2 cards ripped out of his hand early, and his Imps dropping like flies, he managed to reach threshold rather quickly, and this enabled him to tap Michael's creatures out with a Nomad Decoy.
 

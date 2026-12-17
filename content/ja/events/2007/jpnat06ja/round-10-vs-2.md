@@ -197,7 +197,7 @@ render_recovery:
   - Lightning Storm
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R10_Kurihara.jpg">&#10;      <i>栗原 伸豪</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/93/6e/936e7a34638f1417886eb05556f8dd679adbc1666699fc454018885c557fbda5.jpg">&#10;      <i>栗原 伸豪</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 「十年選手」中島 主税のD25がトップ４に入り、Kajiharu80が優勝と、日本人チームの活躍が華々しく報じられたPTチャールストン。そんな2つのチームの活躍の陰に隠れて、トップ8入賞という着実な成績を残したチームがあった。
 
@@ -271,7 +271,7 @@ GP松山トップ8の経験をもち、最近でもGP広島トップ8に、鈴�
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R10_Komuro.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/8c/05/8c056ee923cfd0efeb6634c801d5020ff32773868debd1a89dc28f4b7e236279.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 当然栗原としてはドラフト7連勝をしたいのだが、できれば、ここで華麗に3勝してスタンダードラウンドを楽にしたいのは小室も同じ。
 

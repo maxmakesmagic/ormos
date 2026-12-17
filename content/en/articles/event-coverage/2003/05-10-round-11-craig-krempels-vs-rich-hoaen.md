@@ -44,7 +44,7 @@ archive_source:
   sha256: fa19f402a404e7c5fefeb28e68fec51cebf21f8d3f70b0ba98167c240175f517
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a812.jpg)
+![](https://i.ormos.uk/a9/91/a991ff6ac04a80f5d08a7c42142a0feab2afc241d628c584bf3377eb3a3062e7.jpg)
 
 Craig Krempels is a late bloomer among the TOGIT gang. When Gerard Fabiano, Osyp Lebedowicz, Eugene Harvey, and company all started winning Craig was still the last kid left standing against the gate when sides were chosen for drafts. Over the last year all of that has changed; not only is Craig in an excellent spot to make the first PT Top 8 of his career but he is pulling out into the lead in the Rookie of the Year race with his strong performance this weekend—he sat at 9-2 coming into this round. His deck is a U/W powerhouse with two Cloudreach Calvary and countless [Gustcloak Harrier](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Harrier)s and [Ascending Aven](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascending+Aven)s. He also has a [Mobilization](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mobilization) that he is not sure he should have taken over what would have been his fourth Harrier.
 
@@ -62,7 +62,7 @@ Craig – 1 Rich - 0
 
 Craig—always one to keep his opponents guessing—sided in three cards. He took out a [Plains](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and an [Island](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) for a [Plains](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and an [Island](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) in his board. The real card he boarded was a backslide that he took a [Daru Sanctifier](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Sanctifier) out for. Rich looked sheepish as he sided in a [Biorhythm](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm) and a [Spitfire Handler](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitfire+Handler).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a815.jpg)
+![](https://i.ormos.uk/08/92/0892cfab3e4346af1bc74b0bbe68481435d521e5b72dc4ee719bb41127c109a4.jpg)
 
 Rich mulliganed his opening hand while Craig flashed me a grip of Cloudreach, two Harriers, AND the mana to cast them. Hoaen needed to mulligan to six good cards.
 

@@ -181,7 +181,7 @@ render_recovery:
   - Reckless Charge
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a975.jpg)　プロツアーニース第 1 回戦。  
+![](https://i.ormos.uk/91/8d/918d68aa3b0bddc6ddf0d3ec552691443c3f0e318e463c5970be797b5b18a56a.jpg)　プロツアーニース第 1 回戦。  
  　早速、強豪日本人対決が行われる。
 
 　中村聡と石田格。  
@@ -191,7 +191,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a977.jpg)　先手中村。  
+![](https://i.ormos.uk/df/88/df8883dbb6f9c8a5d2bcc33003bf7a5b279275e4a23f58ecbbdce013ecdd9c70.jpg)　先手中村。  
  　タップインランドを 2 枚重ねて、 3 ターン目に《サイカトグ/Psychatog》をキャスト。  
  　対する石田は 2 ターン目に出した《狂犬/Mad Dog》を特攻させ、中村は《サイカトグ》でブロック。  
  　そこへ石田は更に《癇しゃく/Fiery Temper》を《サイカトグ》に撃ち、中村は大量のディスカードを迫られる。
@@ -214,7 +214,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a976.jpg)　再び先手の中村だが、後手 1 ターン目に石田は《日を浴びるルートワラ》を呼び、中村にプレッシャーをかけて行く。  
+![](https://i.ormos.uk/7f/92/7f925921a9b498551eacd5ba8b2360273db3376f7f2368b149b23e92ae9cd2b7.jpg)　再び先手の中村だが、後手 1 ターン目に石田は《日を浴びるルートワラ》を呼び、中村にプレッシャーをかけて行く。  
  　引きは決して悪くない中村なのだが、常に守りに回らないと押しきられてしまう。
 
 　石田の《日を浴びるルートワラ》を《セファリッドの斥候/Cephalid Scout》と、《ハイドロモルフの守護者/Hydromorph Guardian》でブロックし、相打ちにしようとしたら《筋力急伸/Muscle Burst》でそのまま踏み潰され、石田が更に《くすぶり獣》を出せば、これを《ボールシャンの協力者》で相打ちを取らなければいけない状況と、事態は悲惨な方向へ。  

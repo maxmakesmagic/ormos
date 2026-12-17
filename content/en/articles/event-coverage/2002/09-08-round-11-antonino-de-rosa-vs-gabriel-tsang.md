@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a919.jpg)
+![](https://i.ormos.uk/bb/0f/bb0fc7df4e6d282326e82a097aea943823c38b37f02178ee0824e7070f045537.jpg)
 
 Antonino De Rosa is one of the rising stars on the Pro Tour circuit, continually doing better and better over the course of the last year, ever since he moved from his native Italy to Florida. Gab "The Juggernaut" Tsang is a Pro Tour veteran with a number of excellent tournament finishes. Both players are well liked on the Tour and known for an easy-going manner and friendliness, so this match promises to be extremely amicable. Both players brought Blue-Green [Quiet Speculation](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation) decks to the table.
 
@@ -59,7 +59,7 @@ De Rosa was forced to take a mulligan in the first game. Although they were play
 
 In the meantime, De Rosa had that rare draw where no cards ended up in his graveyard at all over the first few turns. Instead, he summoned [Wild Mongrel](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and [Aquamoeba](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba), hoping to beat Tsang down quickly. His plan appeared to be working as he used [Aether Burst](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst) to take out the first Roar token Tsang got into play and attack his opponent down to ten life points, discarding some excess cards to [Aquamoeba](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a922.jpg)
+![](https://i.ormos.uk/5e/95/5e955a7d427c35d16ebef8356a76c9746f863b2cfa86681d9d35ea01a6d3617d.jpg)
 
 Tsang was forced to keep mana open on his next turn and use it to cast [Moment's Peace](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace) from his hand, rather than trying to cast another Wurm token. Secure behind a [Circular Logic](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) he was holding, De Rosa cast a second [Aquamoeba](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba). Tsang used [Envelop](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop) to counter his opponents [Quiet Speculation](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation) and used a [Basking Rootwalla](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) he summoned to block [Wild Mongrel](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). The two creatures traded after De Rosa discarded a land to it, keeping only a single card in hand.
 
@@ -69,7 +69,7 @@ Tsang 1 - De Rosa 0
 
 It was Tsang's turn to mulligan. However, De Rosa could not take advantage of that. Despite a turn 1 [Careful Study](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) he had no plays to make on turns 2 and 3. Mana-flooded De Rosa could only watch as Tsang summoned [Wild Mongrel](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and [Sylvan Safekeeper](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Safekeeper), and then cast a [Catalyst Stone](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catalyst+Stone). De Rosa managed a turn 4 Qiuet Speculation, made far worse by Tsang's artifact. De Rosa would clearly have enough mana to flashback Roar on turn 6 - but Tsang would have none of that, casting a second Stone. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a923.jpg)
+![](https://i.ormos.uk/9f/88/9f8887b6fbd9a946ba2c9ddd3368ba85b0c36da2b44856ec2607948578f8d2c3.jpg)
 
 De Rosa cast a turn five [Arrogant Wurm](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm), paying MSRP for it. His six lands weren't very useful and Tsang slammed a third [Catalyst Stone](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catalyst+Stone) onto the table. "So how much do my Roars cost - ten mana? Where is the fourth one, so I can hard-cast it!" complained De Rosa. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 65f60bbb4bf6424c75f9c425cf5b13f8fc8d56728b6dcf925cc04190300a9d86
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/dr6_1.jpg)
+![](https://i.ormos.uk/eb/5d/eb5d1437d854c710cc40cbf31f9dcac0a8fd296d3c52480a4696e9ce37cf3a60.jpg)
 
 As I sat down to cover this draft, I asked Gary Wise to verify his team name for me. He concentrated for a moment, then listed off the entire team name. After a pause he got a big smile and threw his hands into the air in triumph. "I got it! That's the first time I got it!" His teammates smiled proudly at the accomplishment.
 
@@ -56,7 +56,7 @@ For this draft, the Japanese won the flip and ended up on the kick. When I asked
 
 For the first pack, the Japanese got a [Pyrite Spellbomb](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) and [Electrostatic Bolt](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt). Harvey got a Wail of the Nym, Cuneo got [Fireshrieker](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireshrieker), and Wise ended up with a [Silver Myr](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr). As the draft evolved, the early packs were respectable but not amazing. Eugene's deck settled pretty quickly into blue/black while Cuneo just as quickly ended up in green/white, all according to plan.
 
-![Duplicant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duplicant)
+![Duplicant](https://i.ormos.uk/a2/2b/a22b8dc55662f72fcb93f8e8a67392cb42485f19dec660f3f9d84b9750ccbbdc.jpg)
 
 Gary's deck, on the other hand, was all over the place. Given his teammates' color combinations, it was clear he'd need to go into red, but it was slow happening. When a shot at [Oxidda Golem](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Golem) came up early in *Darksteel*, Harvey motioned for Wise to take it but Gary grabbed a different card instead. They talked about this moment after the draft and Gary defended the pick, pointing out that he only had a couple red cards at that point. Eugene and Andrew pointed out that he was the only red player on their team, so clearly he was going to have to go that way. As Eugene pointed out "The draft doesn't end at *Darksteel*…"
 
@@ -70,7 +70,7 @@ Asked how they thought the overall match would turn out, nobody had a prediction
 
 I asked Cuneo what he thought, to which he responded, "Why are you asking me? I don't even know what colors my opponent is playing."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/dr6_2.jpg)
+![](https://i.ormos.uk/51/2f/512fe6c79f2f33b2127dc77c3a4bdc573297656e4411fc57058c01a4951704c1.jpg)
 
 Moving over to the Japanese players during their deck building, it was clear all three were happy. Ikeda's blue/black did indeed have a number of nasty tricks, but also looked like it might have the needed muscle to convert all that card advantage into game advantage, including a [Blasting Station](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station) that he was able to scoop up surprisingly late. Jin, who was paired up against Wise, had a great red/white deck featuring an outstanding aggressive curve as well as the dreaded Summoner's Bauble/[Leonin Squire](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Squire) combo.
 

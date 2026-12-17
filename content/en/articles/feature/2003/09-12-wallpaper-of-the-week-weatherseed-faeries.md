@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is the *Urza's Legacy* flyer [Weatherseed Faeries](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weatherseed+Faeries) by Don Hazeltine. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_414_pic1_en.jpg)
+![](https://i.ormos.uk/c4/c6/c4c619e9462b537302b4f315b63afdb1ccd5acaa4d33ae158422d0d685611082.jpg)
 
 [1024x768](https://web.archive.org/web/20030912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_WeatherseedFaeries_1024x768.jpg)  
 [800x600](https://web.archive.org/web/20030912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_WeatherseedFaeries_800x600.jpg)

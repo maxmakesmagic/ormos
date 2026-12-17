@@ -147,7 +147,7 @@ One of my favorite experiences of drafting Autumn's cube was losing to Thoralf S
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brain+Freeze)](https://web.archive.org/web/20210111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Empty+the+Warrens)](https://web.archive.org/web/20210111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens)
+[![](https://i.ormos.uk/16/f0/16f0d30152bc25e3d589fe4b2598b757b0a1057a57a0f04f59ca2cae234315b2.jpg)](https://web.archive.org/web/20210111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens)
 
 ## Blue-Red Spells
 

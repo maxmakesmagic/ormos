@@ -44,7 +44,7 @@ archive_source:
   sha256: 2e2c5b32bb1bfa4714f2242f422980b2a87084c1e7e917cfc9e5ecd3476d79eb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a917.jpg)**Name:** Noah Boeken
+![](https://i.ormos.uk/0a/81/0a81c8a8c3c1cb2d0ab7400eda6610e0f3fb61e569787441f03b1a7863f12464.jpg)**Name:** Noah Boeken
 
 **Age:** 21
 

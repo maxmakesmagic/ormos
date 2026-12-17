@@ -879,7 +879,7 @@ Bernardoはやはり《幻の漂い/[Drift of Phantasms](https://web.archive.org
 
 後手となったCrosbyが第2ターンに1/3の《ディミーアの浸透者/[Dimir Infiltrator](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Infiltrator)》を召喚するという立ち上がりを見せ、対して中村は3ターン目に《標の鷹/[Beacon Hawk](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+Hawk)》を展開。Crosbyは《ラクドスの印鑑/[Rakdos Signet](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Signet)》を置いてから《アゾリウスの大法官庁/[Azorius Chancery](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Chancery)》をセットという具合にマナ域の拡大につとめた。
 
-![Sunforger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunforger)
+![Sunforger](https://i.ormos.uk/c6/f2/c6f2c3732ccd813f88fa3f08a68d01cf952eb844ccf8f42268f96341b2d9f4d8.jpg)
 
 ここで先手中村は第4ターン目に《太陽打ちの槌/[Sunforger](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger)》をプレイして大きなインパクトを盤面にあたえる。が、対するCrosbyも地道にライフアドバンテージを稼ぎ出す《仮面の工作員/[Agent of Masks](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Masks)》で応じた。ゲームの最終局面にいたるまで、4ターン目に登場した双方のパーマネントが大きな役割を果たすことになる。
 
@@ -905,7 +905,7 @@ Crosbyは続く中村の「太陽打ち」アタックを《哀悼のスラル�
 
 **Crosby 1-0 中村**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/jb4_crossby.jpg)*アメリカのJoseph Crosby*
+![](https://i.ormos.uk/cc/5f/cc5f98d91cc1dc0d1f9889874dad013ab642741123014fe3c05f6c9e70bf518f.jpg)*アメリカのJoseph Crosby*
 
 ### Game 2
 

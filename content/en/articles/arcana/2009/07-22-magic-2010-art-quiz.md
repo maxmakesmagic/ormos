@@ -83,12 +83,12 @@ Some of the art in ***Magic** 2010* is new, and some is classic art from the pre
 ![Lightning Bolt](https://i.ormos.uk/1c/7a/1c7a990a3ed8235c1b7357598a608be125001ba2842f45095a7482e9a09be7b4.jpg)*[Lightning Bolt](https://web.archive.org/web/20090722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) art by Christopher Moeller*  
   
 
-![Lightning Bolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
 ![Underworld Dreams](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/238_underworlddreams.jpg)*[Underworld Dreams](https://web.archive.org/web/20090722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Dreams) art by Carl Critchlow*  
   
 
-![Underworld Dreams](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underworld+Dreams)
+![Underworld Dreams](https://i.ormos.uk/17/e0/17e044abfe126eaeb822fe05267cc561836c8ee19d627a3f012fe0190c9979b8.jpg)
 
 ![Runeclaw Bear](https://i.ormos.uk/dd/28/dd286de67d0ea8b17fe1397c7af3f02b2d3424831aee524062d535c102f18a90.jpg)*[Runeclaw Bear](https://web.archive.org/web/20090722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) art by Jesper Ejsing*  
   

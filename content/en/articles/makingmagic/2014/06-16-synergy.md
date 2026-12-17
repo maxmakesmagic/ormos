@@ -100,7 +100,7 @@ render_recovery:
 
 Back in 1994, in the first summer I played **Magic**, I became convinced I had the secret pass codes to the universe about a month into playing. The card that gave me my first inkling at superior understanding to this game was [Kird Ape](https://web.archive.org/web/20140616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape).
 
-![Kird Ape](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kird+Ape)
+![Kird Ape](https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg)
 
  
 
@@ -189,7 +189,7 @@ You'll note that even though his deck was only red and white, Tsapko was willing
 
 All of these cards are arguably fine, but they become increasingly compelling in a deck with [Grim Lavamancer](https://web.archive.org/web/20140616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer).
 
-![Grim Lavamancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Lavamancer)
+![Grim Lavamancer](https://i.ormos.uk/95/ad/95adf2b8e8ce61ec8853986b91befd0cbdeac4e363ba4ff16ac8bca3c020c4dc.jpg)
 
  
 
@@ -274,9 +274,9 @@ Do you see it yet?
 
 ![Stomping Ground](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
 
-![Temple Garden](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
+![Temple Garden](https://i.ormos.uk/b7/3e/b73e172e4466b28bfba6617d5c277a3e7e445395090016e1c411e417395492b1.jpg)
 
-![Kird Ape](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kird+Ape)
+![Kird Ape](https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg)
 
 Remie added [Kird Ape](https://web.archive.org/web/20140616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) to the RW creature count!
 
@@ -464,7 +464,7 @@ It is important to differentiate synergy—essentially "playable" cards and tool
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Deceiver Exarch" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Deceiver+Exarch"></div>&#10;			</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/8f/c8/8fc8c91c41879b792e409fd727428a80bb0cf6f3171704ed592c9b4d741bb16f.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Splinter Twin" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Splinter+Twin"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Illusions of Grandeur" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Illusions+of+Grandeur"></div>&#10;			</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/8f/c8/8fc8c91c41879b792e409fd727428a80bb0cf6f3171704ed592c9b4d741bb16f.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Donate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Donate"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Illusions of Grandeur" src="https://i.ormos.uk/a2/12/a212585827a4d56da26fdff17e803728625cb2d468dd2a842a52e6d2c68f94ff.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/8f/c8/8fc8c91c41879b792e409fd727428a80bb0cf6f3171704ed592c9b4d741bb16f.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Donate" src="https://i.ormos.uk/12/64/12646ac80c4d0b102703a1287247c6abbf3e5cf15512759d8cad05f9f767aa2f.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Vampire Hexmage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vampire+Hexmage"></div>&#10;			</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/8f/c8/8fc8c91c41879b792e409fd727428a80bb0cf6f3171704ed592c9b4d741bb16f.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Dark Depths" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dark+Depths"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 

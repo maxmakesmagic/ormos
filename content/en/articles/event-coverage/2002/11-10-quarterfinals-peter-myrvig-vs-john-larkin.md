@@ -44,7 +44,7 @@ archive_source:
   sha256: 895383daf9e8e639041f283dbaf8e60d6a0286453ab536767c312562a4cea495
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a383.jpg)
+![](https://i.ormos.uk/a0/0a/a00a2e16ee958c573319215d4cbbad944417398328124e6dd66eb5ad3c4aea99.jpg)
 
 It's the vet versus the newcomer in this battle between two Europeans. Ireland's John Larkin is making his third Top 8 appearance, whereas Denmark's Peter Myrvig is having his best Pro tournament ever.
 
@@ -80,7 +80,7 @@ The only land Larkin's four card hand had was [Volrath's Stronghold](https://web
 
 Larkin 1 – Myrvig 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a381.jpg)Further sideboarding ensued.  
+![](https://i.ormos.uk/98/9d/989deeb3a37052d0793940d04b999e627894aaa6a27ec96997799fd195f0df5f.jpg)Further sideboarding ensued.  
  Larkin in: [Careful Study](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study). Out: [Volrath's Stronghold](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volrath%27s+Stronghold).  
  Myrvig in: 4 [Memory Lapse](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse). Out: 2 [Gainsay](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay), 2 [Engineered Plague](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Plague).
 

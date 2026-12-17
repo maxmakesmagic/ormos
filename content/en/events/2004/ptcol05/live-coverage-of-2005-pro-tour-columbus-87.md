@@ -112,7 +112,7 @@ The Disciples reduced Olivier to 10, and he finally cast the Cave-In, taking him
 
 **Ruel 1, Canali 1**
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptcol05/sf1_2.jpg"></div><div><i>Pierre Canali</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/cc/0f/cc0ff1f3cef1c7d6e34f0a61916a8b7dc1bc51ea3a148de7e5d55c1137b2f4e4.jpg"></div><div><i>Pierre Canali</i></div></td></tr></tbody></table>
 
 ### Game 3
 

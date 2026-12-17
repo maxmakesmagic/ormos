@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnice02/a785.jpg)
+![](https://i.ormos.uk/bd/c0/bdc03f4bcd87fc20e44e5b662af8341705bc85c1b44813a4c63d52c93eab13d6.jpg)
 
 Christian Luhrs is another good German player who has played in the Pro Tour for long enough to be a recognizable name. Just like the Netherlands, Germany seems to spawn new Magic playing machines every week.
 
@@ -72,7 +72,7 @@ Matt 1-0 Christian.
 
 Again the American came out fast with Devoted Caretaker and Phantatog while Luhrs played Basking Rootwalla. The green creature locked the table up so they settle into "draw go" for a few turns.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnice02/a784.jpg)
+![](https://i.ormos.uk/43/91/43912985ccb580e0cb0a31554c84107398f8977cf53bb683bd17da3612ba0ddd.jpg)
 
 At five mana Linde used Scrivener to get his Search back. Luhrs played Nantuko Disciple and the Rootwalla traded swings with Phantatog and Scrivener. 
 
@@ -94,7 +94,7 @@ Matt 1-1 Christian.
 
 A Peek on the first turn showed Matt he had little to fear from Lurhs early on. The German returned the favour and saw that Linde had a very good hand including Hallowed Healer and Second Thoughts.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnice02/a786.jpg)
+![](https://i.ormos.uk/8c/a3/8ca3af43c7af070167b72a9dcdc7edb0953583303ad829719d646962d74364e8.jpg)
 
 Christian: "You had a good draw."
 

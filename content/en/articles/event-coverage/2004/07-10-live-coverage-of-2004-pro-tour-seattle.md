@@ -76,7 +76,7 @@ Seat A: Goldman 1 - Remie 1
 
 ### Game 2 (Seat C)
 
-![Sylvok Explorer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvok+Explorer)
+![Sylvok Explorer](https://i.ormos.uk/7e/5b/7e5b5ad6602254f0424a94c59635489de03e596ce9c43285accfdc95a19c1ad0.jpg)
 
 An early duet of Arcbound creatures for Pettinger put Kamiel on a slow clock, while Kamiel literally ramped from nothing up to Tyrannax, only to see it get Devoured without living a full turn. That was fine though, since Kamiel just cast a [Panoptic Mirror](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror) and imprinted it with [One Dozen Eyes](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+Dozen+Eyes) the next turn, creating a 5/5.
 

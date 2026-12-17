@@ -44,7 +44,7 @@ archive_source:
   sha256: 7f899fdf80e96990892661b0734bcf3576e310626d2ce7a2305ac790fec5ce30
 render_recovery: []
 ---
-![Craig Kempels](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fin_1.jpg)
+![Craig Kempels](https://i.ormos.uk/58/83/5883dda5a9d640f130d38c2f4377dbe241c0808bd0786d6cb10a86a90382e855.jpg)
 
 This was it, the finals of US Nationals, 2004. Bragging rights, a big trophy, and an even bigger check were all waiting for whichever player pulled out of this one victorious.
 
@@ -75,7 +75,7 @@ Stead: "Gah, I didn't even know what [Vernal Bloom](https://web.archive.org/web/
 
 Craig kept a hand of Birds, Clamp, Tooth, Shaman, [Wood Elves](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) and [Vine Trellis](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Trellis), plus a [Forest](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) to open Game 2. Stead also kept his hand and cycled a Dragon on turn 2, while Craig played out a Birds and a Trellis, and used a Wood Elf to find his second land. A fourth turn [Wrath of God](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) would be brutal for Craig, as it would leave him with two lands and a Clamp, but it was not to be as Craig was able to begin the sick "Clamp, draw two cards" cycle that makes Elf and Nail such a fantastic deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fin_2.jpg)
+![](https://i.ormos.uk/6c/b3/6cb39ea4e0679dd1cf4b5949bde3583559b3e4018fe8ac851e639b56f293367b.jpg)
 
 Turn 5 again brought no action from Stead. An unentwined [Tooth and Nail](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) put [Sundering Titan](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan) and [Darksteel Colossus](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) into play for Krempels, eliciting a scoff of disbelief from Stead. What a blood bath.
 
@@ -108,7 +108,7 @@ Craig actually went so far as to discard a card on turn 3, even though he had an
 
 Stead doubled his beatdown with another Weathered Wayfarer while staying at one land, playing out one of the stranger finals matches in history. Krempels finally broke the stalemate at this point, sacrificing his Wooded Foothills, and casting [Vine Trellis](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Trellis). Stead used one of his Wayfarers to search out a land, and ended up discarding a [Wrath of God](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) before ending his turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fin_4.jpg)
+![](https://i.ormos.uk/be/8e/be8ead21d613b631258c1fd66c0752e5623d29d6632b7b5d51bed508c2dfad93.jpg)
 
 Some Symbiote/[Wood Elves](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) shenanigans allowed Craig to go from two lands to five in the blink of an eye, as he tried to outrace Stead's [Cloudpost](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost) searches. Stead merely played another [Cloudpost](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost) (his second) and passed the turn back to Craig, who searched out two more [Forest](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s with stupid Elf tricks, giving him seven [Forest](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s, and netting him an eighth after he played his land for the turn. Clamping a [Wood Elves](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) also let him draw a [Tooth and Nail](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail), and setting up a devastating turn on his next untap.
 

@@ -129,7 +129,7 @@ render_recovery:
   - Thunder of Hooves
   occurrences: 125
 ---
-![](http://www.wizards.com/sideboard/images/gpphi02/a854.jpg)
+![](https://i.ormos.uk/58/32/583271005d3ad668d0b12f14b1ebc606dc8693ddaedf332ae0e2167fff70ff18.jpg)
 
 The Top 8 match between Jeff Cunningham and Jacob Rabinowitz didn't exactly contain the closest of games. DCI Judge John Carter commented on the games after Game 2 as "excellent games of solitaire."
 
@@ -158,7 +158,7 @@ Jeff played the Vulture again, and said go. On Jacob's turn, he attacked again w
 
 Game 3 was the closest of them all. Jeff opted to play first, and came out with turn 2 Elvish Warrior. Jacob played his Wirewood Herald on his turn 2. Jeff attacked with his Warrior and Jacob went down to 18. Jeff then played a creature face-down and passed the turn. Jacob also played a creature face-down, and then passed his turn. Jeff attacked with his morph creature and Jacob blocked with his Herald. Damage resolved, and Jacob searched his deck for his Elvish Riders, the same creature that won him Game 2. Jeff played his Screeching Buzzard and passed the turn. Jacob's turn saw another morphed creature, and then Jacob said go. Jeff swung in with the Buzzard and his morph creature, and Jacob blocked the morph guy with his own.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a853.jpg)
+![](https://i.ormos.uk/dc/cf/dccf699a472e83a9db45f643164048c20077ada037ed662cc3047dce0ae89b05.jpg)
 
 Jacob thought for a second, most likely pondering what Jeff's morph creature could be, and then before damage was on the stack, Jacob pumped his morph guy to 3/3 by casting Wirewood Pride. Jeff then flipped over his morph creature, revealing his Broodhatch Nantuko, to Jacob's dismay. That was most likely the creature that Jacob didn't want the morph guy to be. The Nantuko died, 3 tokens were made, and Jacob was reduced to 16. At this point, Jacob put his morph creature in the graveyard, showing it to be Skirk Commando. For some reason, he thought it died. Immediately, a nearby spectator of Team Academy fame pointed out that it wasn't supposed to be dead, and Judge John Carter agreed. 
 

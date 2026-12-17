@@ -91,7 +91,7 @@ Those of you unwilling to meet the not-so-humble requirements for membership wil
 
 The site will be bringing in a number of the game’s experts to provide their unique insight and favorite recipes into very specific aspects of the game for the edification of premium members looking to improve very specific parts of their game and open their wallets. I am excited to provide you portions of upcoming "How To" articles that Premium readers -- let’s call ‘em preemies from here on, OK? -- can look forward to.
 
-*   ![Capsize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Capsize)
+*   ![Capsize](https://i.ormos.uk/8d/a5/8da51858c5bc0f29fd479eb07d078226aa07b28940f5af9357f3b922a3bb9466.jpg)
 
     **How to win a Ratings Invite, by Billy Gilmore**
      Billy is a teenage **Magic** player from the New York suburbs. His parents own a **Magic** store and he is coming off a staggering 83-match win streak in Standard. His streak would actually have run well over 100 games except for a couple of losses at area PTQs in the opening rounds. Despite a rather small player base at his parent’s shop, Billy managed to string together his impressive win total beating the same four players over and over again in the store’s twice-daily sanctioned tournaments. Billy will share his secrets so you too can win an invite to an upcoming PTQ!

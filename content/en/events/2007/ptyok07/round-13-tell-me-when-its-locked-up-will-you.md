@@ -77,7 +77,7 @@ render_recovery:
 ---
 Gabriel Nassif and Antonino De Rosa were teammates for this Pro Tour, contributing to the same mailing list as current first-place competitor Mark Herberholz. Nassif is actually playing the same deck as Heezy, while Antonino and Ben Rubin split off and went with the mono-red deck the list had worked on. With both players sitting at three losses and four rounds left to go, a loss here would likely knock one of the competitors out of Top 8 contention.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R13_DeRosa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino De Rosa doesn't clown around… </i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/49/81/498109ee6784905dda8d64ef7a527efcaae7324994c91df142de8528458e2e4e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino De Rosa doesn't clown around… </i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Switch decks for this round?" asked Nassif. "No way!" De Rosa popped back. "Not because I think my deck is that much better, but because I have no idea what to do with that deck. All those choices with Mystical Teachings—it would hurt my head." This was amusing at least partly because De Rosa has played control decks to great success in the recent past, and partly because he had obviously tested the deck extensively somewhere along the way.
 
@@ -89,7 +89,7 @@ Nassif 1, De Rosa 0
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R13_Nassif.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…and Gabriel Nassif certainly doesn't crack right back.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d6/76/d67658f60cc400ec829597796ca000830e101f98960c096c8be1665f91216e6e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…and Gabriel Nassif certainly doesn't crack right back.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 De Rosa led off in Game 2, playing Blood Knight on turn two and flashing in Sulfur Elemental at the end of turn three. Nassif went filthy on his fourth turn, playing Teferi's Moat on red and then doubling down with a second a turn later. Ewwww. Now De Rosa would have to burn Nassif out from 13 if he wanted to win. Or, he could fly on the back of Dragon Whelp, assuming it lived long enough to attack. Sudden Death made sure it did not.
 

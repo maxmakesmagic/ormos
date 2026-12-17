@@ -37,7 +37,7 @@ archive_source:
   sha256: de33a693a42df7478d0a0afef6d57203801b015db416c91905beae5d9065fdbb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/678.jpg)*The final draft before the cameras*
+![](https://i.ormos.uk/3a/fd/3afd01c5ca1ee35ac89933efe85bc88912c398428c3e239f54e538428a02e872.jpg)*The final draft before the cameras*
 
 As so often happens in Invasion Block Rochester Draft the decks simply formed themselves around the first few picks with every player on each team playing their first card from each booster for the entire first set of boosters. Unlike any other Team format before the commonality of three or more color decks is overwhelming and as you will see not a single one of the six players in this Masters Final will be playing a mono or bi-color deck.
 

@@ -69,7 +69,7 @@ If you have won a scholarship through the Wizards of the Coast **Magic** Scholar
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/usnat07/mss_winner.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2007 MSS champion Greg Poverelli.</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/57/67/576737fd1e1632bad35c5c8c635859b988ad8a27caeb9c0e7b8dd68e6090830d.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2007 MSS champion Greg Poverelli.</td>&#10;  </tr>&#10;</tbody></table>
 
 ### 2007 Magic Scholarship Series
 

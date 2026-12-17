@@ -70,7 +70,7 @@ render_recovery:
   - Choking Tethers
   occurrences: 13
 ---
-![](http://www.wizards.com/sideboard/images/gpkyo03/a914.jpg)
+![](https://i.ormos.uk/8b/da/8bdaed9e8ba56a7e8c79a5b5bae8c66ec27c215b0e2e2e3a644ccce5a9b4c5c6.jpg)
 
 There's a lot of talent in this Top 8. The obvious standouts are Itaru Ishida and Satoshi Nakamura, two pros who have been around the block and then some, but there's much more. Hisaya Tanaka is one of Japan's top-ranked Limited players. Akira Asahara is one of its best deckbuilders. Masashio Ooiso currently leads the Rookie of the Year race. Ryouma Shiozu had a pair of Grand Prix Top 8's to his name. Akihiro Takakuwa is a frequent money-draft partner to none other than Katsuhiro "Faster" Mori. Rounding things out is newcomer Yoshiaki Tashiro, who proved his skill at the drafting posting a 5-0-1 record.
 
@@ -89,7 +89,7 @@ The big push in this draft was players trying to get to blue-red. Asahara starte
 
 Nakamura moved out as quickly as he'd moved in. His only red card was a Skill, so he shifted effortlessly to blue-black. Asahara barely even saw a red card, what with four players in front of him taking them. He did notice a wealth of white, and so he went for it. The only other white drafter at the table was Ooiso, and they were far enough apart to share the bounty. Tanaka waffled into black, but couldn't resist the green that was coming his way. He couldn't bear to part with Menacing Ogre, either.
 
-![](http://www.wizards.com/sideboard/images/gpkyo03/a918.jpg)
+![](https://i.ormos.uk/dd/01/dd01bf8f688ef97a50f19d08c81a46ebadd33113aff7feb64b5e550feebe915c.jpg)
 
 Ishida stuck to his green-red guns, with Tashiro's black-green acting as a pseudo-buffer. Shiozu did the same, wedged between Nakamura's blue-black and Ooiso's white. At the close of the first pack, things looked like this:
 
@@ -104,7 +104,7 @@ Tanaka – Red-Green-Black
 
 The big payoff in pack two was for Takakuwa. Now the only blue-red player at the table, he not only picked up his third Lavamancer's Skill, but also some choice wizards to go with them. Tanaka abandoned black in favor of red-green, and that meant that his share went all the way around the table to Nakamura. In fact, Nakamura and Tashiro were the only players actively taking black cards! Ooiso's draft suffered from the relative nearness of Asahara, but he couldn't abandon an early Sparksmith, ignoring the good black and taking what scraps he could. Other than that, the players were satisfied with their chosen roles.
 
-![](http://www.wizards.com/sideboard/images/gpkyo03/a911.jpg)Tanaka – Red-Green  
+![](https://i.ormos.uk/8b/69/8b694c6009e7a1a8dea0f2ffc0b65c1a0f72f841d1360806d6617cdc726c9c8f.jpg)Tanaka – Red-Green  
  Asahara – Blue-White  
  Tashiro – Black-Green  
  Ishida – Red-Green  

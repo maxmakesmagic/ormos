@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a930.jpg)
+![](https://i.ormos.uk/7d/c2/7dc2423cf6bece42672d05df652f4f738c3b461c7b032ba0ee5f93e62cb01155.jpg)
 
 Edsel brought the beatdown when he cast [Devoted Caretaker](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Caretaker) and [Escape Artist](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Escape+Artist). Zhou played [Mystic Visionary](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Visionary) on his turn. Alvarez experimented trading blows by attacking with Artist and not blocking the Visionary. After some complex mathematics (2&rt;1) he came to the conclusion that it was not going to favor him and he held the Artist back. 
 
@@ -56,7 +56,7 @@ Meanwhile, the crafty Edsel Alvarez played land turn after turn, biding his time
 
 The obsession the Vampire had with Kirtar (or is it the other way around?) did not prevent Edsel from running his [Aven Smokeweaver](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Smokeweaver) straight into it. The birdman got eaten and the Vampire gained some weight. Scrubby you say? Of course not! This is a GP quarterfinals for crying out loud! The dead Smokeweaver provided a seventh card to get Edsel to threshold, so when he played ANGEL OF RETRIBUTION he was out for some serious avenging! Now, the Vampire could not block and life started to suck for Zhou Yujian.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a931.jpg)
+![](https://i.ormos.uk/e9/d3/e9d3b1a2a4353ccedad849a7c772bc314a16af8853d8033caf29307d28e2f951.jpg)
 
 Looking for an answer, he wasted no time in Deeply Analysing the contents of his library. He gathered enough resources to bring [Aven Fisher](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fisher) to distract the [Angel of Retribution](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Retribution) from completing its quest of justice for its fallen comrades. Getting more and more desperate, Yujian had to cast [Churning Eddy](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Churning+Eddy) on his own Vampire to get it to throw itself in front of the Angel. Or would it? The Angel's attacks had taken fifteen life points from Yujian's life total. The Devotion of the Caretaker Alvarez possessed kept Yujian from effectively dealing with any of Ed's creatures. When Yujian drew his second [Morbid Hunger](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morbid+Hunger), he checked the life totals. Edsel stood at 10, having been beaten about by various dorks throughout the game. 
 
@@ -69,7 +69,7 @@ Zhou 1 Alvarez 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a932.jpg)
+![](https://i.ormos.uk/8a/4e/8a4e15fcedbc2954e4e382c9bc3e1e2f632024900a15aab89212d8ca002c9cf3.jpg)
 
 Again Alvarez had plays for the first two turns, making [Mystic Penitent](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Penitent) and the Artist that is good at Escaping. A sense of deja vu was brought about when Yujian made Mytic Visionary. This writer sincerely did hope it would not end in [Morbid Hunger](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morbid+Hunger)s. Actually I just hoped the darn thing ended quickly. Slow U/W decks! The next eight turns saw the [Escape Artist](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Escape+Artist) making rude drawings on Yujian's person. Who needs Lava Axe when you can do eight damage with a 1/1. The [Escape Artist](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Escape+Artist)'s career was accompanied by a flurry of spells - An Alvarez Cloudchaser got [Crippling Fatigue](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Fatigue)d, and a Zhou [Aven Fisher](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fisher) was countered by [Circular Logic](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic). Somewhere along the line [Devoted Caretaker](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Caretaker) was cast but it immediately Wasted Away. A Zhou [Patrol Hound](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patrol+Hound) managed to enter play unmolested and started making inroads into Ed's life total. 
 

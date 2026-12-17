@@ -61,7 +61,7 @@ archive_source:
   sha256: b38f54e0a0e03df05f603878339ad9c78aca6056966613cd41746fa2a1b2307f
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptphi05/fin2.jpg)
+![](https://i.ormos.uk/8c/1b/8c1ba00118771b9ca0b2f0402c542eeb71ed3b5e0ba1911da29854b9c1dcc59c.jpg)
 
 After a season and a half without an American winner on the Pro Tour, Gadiel Szleifer has etched his name into **Magic** history by winning [Pro Tour-Philadelphia](/en/articles/event-coverage/undated/szleifer-seizes-sunday-2). 
 

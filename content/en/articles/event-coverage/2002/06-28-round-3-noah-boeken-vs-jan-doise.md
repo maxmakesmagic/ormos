@@ -44,7 +44,7 @@ archive_source:
   sha256: 0fb61c78bbd83a4ee72aa6aa6d9f7f9746434b48e25d1535369896df5f9da53e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a949.jpg)
+![](https://i.ormos.uk/68/f7/68f77228252a411175f571a7f37835fa80d5c16a43c5513e94adc56fca35bf24.jpg)
 
 Noah is not just a well known pro-player, he is the only non-Norwegian guy who won the European Championship, back in 2000. Jan Doise is Belgium's current National Champion and has been doing well in several Grand Prix on the continent.
 
@@ -85,7 +85,7 @@ Noah again made an all out attack casting Keep Watch in the process. In response
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a948.jpg)
+![](https://i.ormos.uk/4b/04/4b049a1966833d745df004a42a51cb0cd4a7f06dfae498b9e95013cb2a3acc9c.jpg)
 
 Noah still shook his head in disbelieve seeing how close the second game got him to winning the game and taking the match. Jan put up a smile realising how lucky he was. This time Noah let Jan start the game. He could read on Jan's face he wanted to keep his hand.
 

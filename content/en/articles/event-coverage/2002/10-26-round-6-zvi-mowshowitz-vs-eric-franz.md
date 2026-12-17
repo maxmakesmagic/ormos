@@ -58,7 +58,7 @@ Our apologies,
 
  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a951.jpg)
+![](https://i.ormos.uk/aa/70/aa70655c392241ad257796d93776d670ab9a3cab7c66175bed6fb16f5a5e79eb.jpg)
 
 Actually, the truth is that three out of three feature matches I've covered today involved savagely one-sided facesmashery. Which of the two competitors emerged victorious from this battle royale?
 

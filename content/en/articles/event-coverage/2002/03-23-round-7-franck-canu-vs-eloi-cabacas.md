@@ -72,7 +72,7 @@ Cabacas 1 – 1 Canu
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a950.jpg)
+![](https://i.ormos.uk/34/e0/34e07dca364e2c1cd5b6cf22bc4941f4a492da88ed47c04e11cdf34aa57d146a.jpg)
 
 After some land drops Canu played his Mesmerian fiend taking once again a [Faceless Butcher](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faceless+Butcher). He then played his [Chatter of the Squirrel](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chatter+of+the+Squirrel) twice to start serving the Spanish. Cabacas played an [Aven Windreader](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Windreader), which got three damage from [Fiery Temper](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper). With eleven minutes on the clock Canu was playing as fast as he could.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 8e6ad24abec52d12dd31f190bf1663c65ce521f2da8da82c3117eb0f83c8d568
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm11_1.jpg)
+![](https://i.ormos.uk/f8/f4/f8f4f0f506d9f58d64ffa2879dfc2663290cd5deaf9133ac9fd5669faad24df0.jpg)
 
 Remember Tuomo? He was undefeated when we featured him yesterday. Well, he still is. In fact he is the only undefeated player at this point with an impressive standing of 10-0. Thirty points. His opponent is also undefeated but he already picked up a draw along the way. No big problem. They're both on the fast track to the Top 8. The winner here is almost certainly in.
 
@@ -60,7 +60,7 @@ Daniel 1-0 Tuomo.
 
 ### Game 2
 
-![Tel-Jilad Chosen](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tel-Jilad+Chosen)
+![Tel-Jilad Chosen](https://i.ormos.uk/a9/41/a941f112912d45bc8c5743c67df48a09603a13e6c4e0972c2fcd97d1c06a0187.jpg)
 
 Rottger had to send his hand back but seemed happy his second hand. It yielded a second turn [Leonin Skyhunter](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter) and [Skyhunter Cub](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) while Tuomo played [Tel-Jilad Chosen](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen) and a Myr. Worried, the Finnish players cycled Aether Spellbomb for some help and played [Wizard Replica](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica) after missing his fourth land drop.
 
@@ -72,7 +72,7 @@ That gave him some protection in case Daniel tried to equip his Cub. The German 
 
 Naturally the Finnish player stopped to rethink his plan. One game behind and in serious trouble he knew he had to be careful. Keeping only his Archers back he sent four creatures in. Rottger decided not to block. Tuomo thought about it for a while and used [Battlegrowth](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlegrowth) on one of his Myrs. Rottger fell down to eight.
 
-![Spikeshot Goblin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spikeshot+Goblin)
+![Spikeshot Goblin](https://i.ormos.uk/d2/7d/d27dd0087d067cf12fc45f12e567cf291203da0b40e571d00261ce6eeb290d83.jpg)
 
 That meant the German couldn't send an all-out strike twice for the win, because Tuomo would kill him on the next swing. Rottger agonized for a while, played a land and stared at the last card in his hand - a [Mountain](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) - hoping to trick Tuomo. Then he passed his turn.
 
@@ -86,7 +86,7 @@ One the next turn he sent both creatures in. Rottger lost both creatures and dro
 
 The game ended with one minute on the clock.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm11_2.jpg)
+![](https://i.ormos.uk/11/db/11db30dd1da0d12a5676415783704092a42cb3f34f20d2670f48c17e91189e60.jpg)
 
 Daniel: "I guess we draw."  
  Tuomo: "Yup, I suppose so."

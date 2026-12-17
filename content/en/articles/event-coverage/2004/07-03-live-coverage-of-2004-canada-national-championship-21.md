@@ -96,7 +96,7 @@ Samms had no play and equipped the Myr. He taped the Centurion and Rood has a nu
 
 Samms looked at his life tally and tried to figure out his blocks. He put the Replica in front of the Mage and [Thought Courier](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Courier) in front of Grunt. He looted away [Sword of Fire and Ice](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Fire+and+Ice) and added two mana to mana pool. There was a life discrepancy and Rood turned out to be at fourteen not twelve. That changed things for Samms who floated two more mana and killed the Centurion.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/fm9_2.jpg)
+![](https://i.ormos.uk/77/2d/772d88e9c6266c2e2767d3545aac81aa100a612881a8b6ef83bb195e2af9321d.jpg)
 
 He was holding [Pulse of the Forge](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Forge). If Rood had actually been at twelve he could have burned for two, Pulsed once and then burned for two more during his upkeep to Pulse twice for the win. He needed one more land off the top for that to be possible. Rood was at fourteen though and he could only get him to two with the Pulse.
 

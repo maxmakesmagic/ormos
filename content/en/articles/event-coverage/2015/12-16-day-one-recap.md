@@ -56,5 +56,5 @@ Mike Pustilnik was very happy about his sealed deck. The Grand Prix Memphis Cham
   
 In addition to Mike Pustilnik, three other competitors had perfect 7-0 records going into day two. 2000 European Champion Noah Boeken ended up on top of the standings on tiebreakers; Antoine Ruel (of team Black Ops fame) from France came in third and Edward Fear from the United States came in fourth.  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/109.jpg)  
+![](https://i.ormos.uk/f8/b0/f8b0f1b02e027fe9029f3fa95197de53b68e7a8a1b219035ebbb26123d331705.jpg)  
 Some of the stronger players didn't make the cut though. Mattias Kettil and Kai Budde came in at 74th and 75th, Dominik Hothow came in at 128th, and apart from two English players new to the international tournament scene, none of the well-known British players made the cut. The British didn't do particularly well at Worlds either, and they seem to be in a slump. "We suck," Tony Dobson says. "We just don't," Ben Ronaldson argues. "Speak for yourself. This was just a tournament where I lost two matches."

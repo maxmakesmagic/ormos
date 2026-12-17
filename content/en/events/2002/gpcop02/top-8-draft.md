@@ -69,7 +69,7 @@ render_recovery:
   - Butcher Orgg
   occurrences: 11
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a848.jpg)
+![](https://i.ormos.uk/43/9c/439cdeffc3a44609e70b7cf858810edfcf14fdf2d2d1b4739e46261f10feb423.jpg)
 
 After 2 days of play we're down to only 8 players. With the likes of Kai Budde (seat 7), Dirk Baberowski (seat 8), Jens Thoren (seat 3), Bob Maher (seat 2) and Florent Jeudon (seat 1) this should be considered being a strong draft. The top 8 is completed with David Linder (seat 6) and Frederik Boberg (seat 4) from Sweden and Jens Krause (first seeded after the swiss) from Germany. Because Krause was seeded first after the swiss he had the choise of which position to be in during the draft. He choose to be in seat 5 which meant that his quarter-final opponent Florent Jeudon would be in first seat. This is considered to be one of the worst positions to be in a rochester draft.
 
@@ -89,7 +89,7 @@ After the first 8 packs the colors were divided like this:
 **Kai:** w/r  
 **Dirk:** u/b
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a847.jpg)
+![](https://i.ormos.uk/4a/8e/4a8eea5925f81d34b54b4cf8fc7946b4d9c164c4536e3642fec979f4a3e95ec9.jpg)
 
 This meant that only Bob and Jens Krause were drafting green, which is arguably the best color in the set, so they're looking good. On the other hand, the worst color of the format, blue, was being drafted by 3 players, so they'd better have some good cards in their other color. It was remarkable that the players cooperated really well, almost never hate-drafting a card from the other.
 

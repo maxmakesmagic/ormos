@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Yaro Starak* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSYD00/858.jpg)**Game 1** 
+![](https://i.ormos.uk/35/58/3558c154448e11c882d92529cda4ce15566b7e242e717bab8ac2456cbcd2d284.jpg)**Game 1** 
 
 This round 10 feature match placed 2000 Australian National team member Kim Brebach and his countersliver deck against Chris Allen with Trix. They had previously played each other during day 1, with Allen's sideboarded Negators proving the key to victory. 
 

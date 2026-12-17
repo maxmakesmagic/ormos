@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptven03/a798.jpg)
+![](https://i.ormos.uk/d3/78/d378d87c3f49f295c808798cba94b4b46bdbc3522ea400907f88c562e7918c18.jpg)
 
 The last time I wrote about Tomi Walamies for the Sideboard he had just posted a dismal 2-3 record in the Sunday PTQ at Pro Tour Houston. After finishing in second place at Pro Tour New Orleans he failed to post any strong follow-up finishes. Following his mediocre Day One at Pro Tour Houston he found himself unqualified to attend Chicago. He promised to attend Venice to play in the Team Masters Gateway with Jens Thoren and Johan Sadeghpour. Despite his poor finishes he still found himself qualified to compete this weekend on the strength of his Constructed rating. 
 
@@ -85,7 +85,7 @@ Mattias – 0 Tomi – 1
 
 As they made their sideboard decisions—Mattias brought in 12 cards—Tomi kidded around, "What do you think about this match-up. Do you think you have the advantage?"
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptven03/a796.jpg)
+![](https://i.ormos.uk/3f/e8/3fe87769a3e9dcc5e30097aa431c32558fed11f7e73b0904a9efe658d6cf48db.jpg)
 
 Mattias, still upset with himself about his misplay, felt he had just lost a golden opportunity, "I thought I had the advantage when I won the coin flip." He was even more upset when he looked at his hand with three [Skirk Fire Marshal](https://web.archive.org/web/20030323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Fire+Marshal)ls and was forced to mulligan. To show his sympathy, Tomi arranged his seven cards on the table to form a frown.
 

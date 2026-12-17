@@ -44,7 +44,7 @@ archive_source:
   sha256: 1a05554e5135afe518ae563fe53cd15f90ac611c34815119c35c62722b36b39b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/535.jpg)*The Top 8 of Pro Tour Barcelona*
+![](https://i.ormos.uk/3e/fa/3efae2db56909d677b88194d272878b85132947bde68f8f37c4d9313e75013b5.jpg)*The Top 8 of Pro Tour Barcelona*
 
 It's easy to underestimate the pressure on player in Top 8 contention. If you need to win your next three rounds to make it, then victory ratchets up stress instead of easing it. The final round is an absolute backbreaker. The ability to endure it is one of the most amazing abilities of the professional player.
 

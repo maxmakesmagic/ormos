@@ -75,7 +75,7 @@ Well, let's take a look at some cards from [Phyrexia vs. the Coalition](https://
 
 [Geth, Lord of the Vault](https://web.archive.org/web/20100929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geth%2C+Lord+of+the+Vault) | Art by [Whit Brachna](https://web.archive.org/web/20100929000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Whit+Brachna%22%5D)
 
-<table><tbody><tr><td><div><div><img alt="Phyrexian Plaguelord" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Phyrexian+Plaguelord"></div></div></td><td><div><div><img alt="Hand of the Praetors" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hand+of+the+Praetors"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Phyrexian Plaguelord" src="https://i.ormos.uk/e9/85/e9851ff93c95fbff76aea1603a9aec868d121b17ed1b09a666f5eb56a796d8af.jpg"></div></div></td><td><div><div><img alt="Hand of the Praetors" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hand+of+the+Praetors"></div></div></td></tr></tbody></table>
 
 ![](https://i.ormos.uk/15/66/1566956b97f8d60a2ee7cd21c3baba8cb0c8e27f41551536a791e3d597adad6b.jpg)
 

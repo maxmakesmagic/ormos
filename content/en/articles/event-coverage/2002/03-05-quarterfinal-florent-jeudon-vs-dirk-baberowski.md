@@ -44,7 +44,7 @@ archive_source:
   sha256: 80fe4fb965246d136ba495704a9304a9122d080c412e445a4d2679b506503fc5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a859.jpg)*Dirk Baberowski*Florent Jeudon's draft seemed to progress fairly smoothly as he had Wolfgang Eder drafting U/W/b to his left but Kai Budde was drafting G/B to his right, which inevitably weakened his picks.
+![](https://i.ormos.uk/b8/88/b888d4d900e617446cb83daaeca39956d47d2f087afea06c9c06515ceedf3175.jpg)*Dirk Baberowski*Florent Jeudon's draft seemed to progress fairly smoothly as he had Wolfgang Eder drafting U/W/b to his left but Kai Budde was drafting G/B to his right, which inevitably weakened his picks.
 
 Dirk Baberowski, the winner of Pro Tour Chicaco 1998, drafted B/U/w but wasn't at all happy with his deck.
 

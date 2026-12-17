@@ -87,7 +87,7 @@ render_recovery:
 ---
 Many of you probably know about this card [Flash](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash). Or at least you have heard about the card [Flash](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) in the context of what can only be considered the finest, most powerful, and most perfectly tuned (main) deck in the history of competitive **Magic** ... Hulk Flash, as envisioned by Billy Moreno and executed by [Limited Information](https://web.archive.org/web/20090924000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=Limited%20Information&description=Limited%20Information) columnist Steve Sadin (making his brief but brilliant foray into the shoes of a Constructed Grand Prix champion).
 
-<table><tbody><tr><td><div><div><img alt="Flash" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Flash"></div></div></td><td><div><div><img alt="Protean Hulk" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Protean+Hulk"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Flash" src="https://i.ormos.uk/68/c9/68c9b6cece0766d4758858883b46de41380754254ecef18b48a3c8bfc492e665.jpg"></div></div></td><td><div><div><img alt="Protean Hulk" src="https://i.ormos.uk/71/de/71de820d3a8dc28aac4b05e72ac4421c317473ed2883e81f8c46ef17b0ccea12.jpg"></div></div></td></tr></tbody></table>
 
 <section class="archive-deck" data-deck id="steven_sadins_hulk_flash">
 <h2>Steven Sadin's Hulk Flash</h2>
@@ -185,7 +185,7 @@ So you might have heard of this card [Flash](https://web.archive.org/web/2009092
 
 Before Hulk Flash, the controversial card was used during a narrow window to put [Academy Rector](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector)s into play, which would have much the same effect as [Protean Hulk](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk)s, but searching for [Yawgmoth's Bargain](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain)s rather than Mirror-Breakers and [Karmic Guide](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karmic+Guide)s. 
 
-<table><tbody><tr><td><div><div><img alt="Academy Rector" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Academy+Rector"></div></div></td><td><div><div><img alt="Yawgmoth's Bargain" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Yawgmoth%27s+Bargain"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Academy Rector" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Academy+Rector"></div></div></td><td><div><div><img alt="Yawgmoth's Bargain" src="https://i.ormos.uk/7d/ca/7dcacb41e44fb16d3e704fc811f4c6c791f4a47bab3b433ee4d84de5c6bd76ee.jpg"></div></div></td></tr></tbody></table>
 
 Yes, [Flash](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) was a slippery-quick combo deck enabler.
 
@@ -262,7 +262,7 @@ And the thing is, it was great in that context too ... just not as famous (for o
 
   
 
-![Morphling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morphling)
+![Morphling](https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg)
 
 [Flash](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) was a deadly instant, typically played out of Accelerated Blue sideboards for the ferocious attrition wars of the blue-on-blue matchup. That mirror was often about getting into a position to resolve [Morphling](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling); you could play [Flash](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) during the opponent's end step with three or four mana open and rub your hands together like a greedy fly. Would it be a bluff? If the opponent didn't [Counterspell](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) your [Flash](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash), you could (potentially) run [Morphling](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) onto the battlefield ... and in a blue-on-blue battle in those days (about ten years ago), a resolved [Morphling](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) in that spot was ultimately as "game over" as Sadin's first-turn [Protean Hulk](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk) or the mythical [Yawgmoth's Bargain](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain) shenanigans, even if it took five turns.
 

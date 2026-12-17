@@ -241,7 +241,7 @@ The [Faceless Butcher](https://web.archive.org/web/20030716000000/https://gather
 
 Not bad and with an [Oversold Cemetery](https://web.archive.org/web/20030716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversold+Cemetery) in play you can do that every turn provided you have four creatures in your yard-something that should not be a problem with the Plaguelord working for your team. The Rock also works quite nicely with the [Mesmeric Fiend](https://web.archive.org/web/20030716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend). If you stack the come into play ability as with the Butcher you can give a creature -1/-1 and remove a card from your opponent's hand form the game-permanently.
 
-![Caller of the Claw](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caller+of+the+Claw)
+![Caller of the Claw](https://i.ormos.uk/1c/ef/1cef1b763406d614c36620e6e2598dfee80a9b969cc280adb652abf12a4269ff.jpg)
 
 Speaking of stupid stack tricks… With [Caller of the Claw](https://web.archive.org/web/20030716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caller+of+the+Claw) you can always take down a 2/2 with only the Plaguelord and the Caller. Simply play the caller and put its come into play ability on the stack and respond by sacrificing it to your Plaguelord. When its come into play ability resolves it will count itself and you will get a token, which you can then use to finish off the 2/2. Again you can do this over and over again with a Cemetery.
 

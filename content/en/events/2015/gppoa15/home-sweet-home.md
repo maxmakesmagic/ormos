@@ -160,7 +160,7 @@ I also quickly noticed that his sideboard was lacking in trumps and Damo Da Rosa
 
  
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
 *Very powerful, but very narrow, sideboard cards are not what PV wants today.*
 

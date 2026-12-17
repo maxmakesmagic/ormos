@@ -44,7 +44,7 @@ archive_source:
   sha256: 0324c2d9eb1693e27263aa3eb824d3ba70e93d591c1f9a7542b6b21a5bd90574
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/206.jpg)**Name:** Antoine Ruel  
+![](https://i.ormos.uk/23/54/2354b0c186ef20ec1328bf4aee8b6015be1c2dc1ffe969600e86612fdbdb962c.jpg)**Name:** Antoine Ruel  
 **Age:** 20  
 **Location:** Aubervilliers, France  
 **Occupation:** Student at Nanterre University, third year of sports  

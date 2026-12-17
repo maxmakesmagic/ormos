@@ -204,7 +204,7 @@ There are good strategies for playing against aggro, and good strategies for bui
 
 *Example*: Akroma's not great in the first several turns in the game, but if you can survive for a little while, and play it off Signets, or discard it to [Compulsive Research](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) and then [Zombify](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify) it, it will quickly end the game.
 
-<table><tbody><tr><td><div><div><img alt="Akroma, Angel of Wrath" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Akroma%2C+Angel+of+Wrath"></div></div></td><td><div><div><img alt="Compulsive Research" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Compulsive+Research"></div></div></td><td><div><div><img alt="Zombify" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Zombify"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg"></div></div></td><td><div><div><img alt="Compulsive Research" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Compulsive+Research"></div></div></td><td><div><div><img alt="Zombify" src="https://i.ormos.uk/af/1a/af1adc02c8c7eda49680caac7da762d894bec95dc8492ad98302daf242f7b33e.jpg"></div></div></td></tr></tbody></table>
 
 **Include Life-Gain and Recurring Creature Removal:** Because the aggro strategy is often somewhat one-dimensional (attack with creatures, finish with burn), and doesn't plan for many contingencies, there are some straightforward ways to throw a wrench in their gears. A well-timed life gain spell (i.e., after you've stabilized the board), or recurring life gain, can put you well out of range of any of their late game offenses. Recurring creature removal ([Cursed Scroll](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)) can also close the door on late-game creature offenses.
 
@@ -214,7 +214,7 @@ There are good strategies for playing against aggro, and good strategies for bui
 
 Other cards or combinations make aggro's narrow attack outright useless. [Worship](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship) and an untargetable creature, for example, often end the game immediately.
 
-![Form of the Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Form+of+the+Dragon)
+![Form of the Dragon](https://i.ormos.uk/b2/c7/b2c7d784761a15ee9d2cc3ff15a84744dcbeff47c975500ef0b9070ab61a7c3b.jpg)
 
 *Example*: Against a non-red aggro deck, [Form of the Dragon](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon) makes a just-attack strategy seem pretty silly!
 
@@ -235,7 +235,7 @@ Many control decks include some way to gain life in the mid and late game to mov
 
 Many combo decks include either [Fog](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) effects ([Moment's Peace](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace)) or tap effects ([Gigadrowse](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse)) that can be used to buy extra turns against attackers.
 
-<table><tbody><tr><td><div><div><img alt="Moment's Peace" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Moment%27s+Peace"></div></div></td><td><div><div><img alt="Gigadrowse" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gigadrowse"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Moment's Peace" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Moment%27s+Peace"></div></div></td><td><div><div><img alt="Gigadrowse" src="https://i.ormos.uk/7f/6f/7f6f77a36502f1c7d09c59d58a13d736085ab15214ff4caaca2d469f164bd43d.jpg"></div></div></td></tr></tbody></table>
 
 After sideboard, combo can bring in some nasty surprises for the aggro deck—sometimes creatures of their own, sometimes unexpected mass removal.
 
@@ -245,13 +245,13 @@ Avoid cards which deal damage to you ([Jackal Pup](https://web.archive.org/web/2
 
 A few cards that provide inevitability if the game breaks down evenly might be worthwhile. ([Stormbind](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbind), [Cursed Scroll](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll))
 
-<table><tbody><tr><td><div><div><img alt="Stormbind" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stormbind"></div></div></td><td><div><div><img alt="Cursed Scroll" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cursed+Scroll"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Stormbind" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stormbind"></div></div></td><td><div><div><img alt="Cursed Scroll" src="https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg"></div></div></td></tr></tbody></table>
 
 In general, powerful cards in the mirror are ones that are good in both aggressive and defensive positions. [Bottle Gnomes](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) is a profitable card in general in the aggro mirror, but won't help when you're on the offense. [Rathi Dragon](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rathi+Dragon) is good in either case.
 
 Aggro decks aren't above shutting out the mirror with anti-attacker tricks. Are you playing White Weenie? Your mono-red opponent might have trouble against a [Worship](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship) combined with a [Soltari Priest](https://web.archive.org/web/20070609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Priest)!
 
-<table><tbody><tr><td><div><div><img alt="Worship" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Worship"></div></div></td><td><div><div><img alt="Soltari Priest" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Soltari+Priest"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Worship" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Worship"></div></div></td><td><div><div><img alt="Soltari Priest" src="https://i.ormos.uk/18/69/1869a6c023ab4be889f81fdd034aeb3be0c3c219201736093cb7ba9e6074fe45.jpg"></div></div></td></tr></tbody></table>
 
 That's it for this week. Next time we'll look at how to dismantle combo!
 

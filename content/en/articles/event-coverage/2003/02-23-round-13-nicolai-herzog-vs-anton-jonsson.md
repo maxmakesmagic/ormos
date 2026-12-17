@@ -48,7 +48,7 @@ This match has a special twist. Although we're two rounds away from the end of t
 
 ### Game 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsev03/a919.jpg)*Double Wellwisher can slow any game down.*Both: "It's a keeper!"
+![](https://i.ormos.uk/73/4c/734c81f41acb2e39b6ce63bfedb2d93754e30d4dbabad4e7ab7a2748d5309654.jpg)*Double Wellwisher can slow any game down.*Both: "It's a keeper!"
 
 Nicolai started with [Wirewood Herald](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Herald) and a morph. Anton played his own morph and tried to trade and they got very tricky. First Herzog revealead his morph: [Snarling Undorak](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snarling+Undorak). Then Jonsson revealed his: Gravel Slingler. He shot the Undorak but the Norwegian had [Wirewood Pride](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Pride).
 
@@ -63,7 +63,7 @@ Nicolai: "Very agressive?"
 
 The Norwegian unmorphed a [Hystrodon](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hystrodon) and started drawing extra cards. Again Anton Jonsson pushed everyone. Five creatures totalling eighteen points of damage. A huge token (with the help of [Wirewood Pride](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Pride)) took out [Krosan Tusker](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker) and Herzog set himself up for the alpha strike.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsev03/a921.jpg)*Anton Jonsson gets ready to send the troops in.*After a few minutes of deep thought Herzog sent four creatures in. A Soulgazer jumped in the way of [Hystrodon](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hystrodon) and Jonsson went down to three. A draw phase later Jonsson shook his head and scooped.
+![](https://i.ormos.uk/47/ec/47ec4cdc38110dbfafc31ea470d9cd8e36fa44f3d6aabd8b3e39b20b4e162fc9.jpg)*Anton Jonsson gets ready to send the troops in.*After a few minutes of deep thought Herzog sent four creatures in. A Soulgazer jumped in the way of [Hystrodon](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hystrodon) and Jonsson went down to three. A draw phase later Jonsson shook his head and scooped.
 
 ### Game 2
 
@@ -79,7 +79,7 @@ Anton: "Yes! Come on deck, just one more time!"
 
 The decisive game didn't start well for Herzog. He had to take a mulligan. Still his six-card hand provided [Taunting Elf](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf) and [Wirewood Herald](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Herald). Anton couldn't capitalize on the mulligan because his draw wasn't fast either. They both sat back and played creatures for a while.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsev03/a922.jpg)
+![](https://i.ormos.uk/76/62/7662bc7d79ab3b47d54965a315231fc5388b974be2de9ed4e557ffcce79eff15.jpg)
 
 Herzog dropped [Wellwisher](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher), lapsing Jonsson into deep thought. The Swede finally shook his head and played another creature. On the following turn - and after smiling at the play he was about to do - he dropped [Pacifism](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)on the Herald and sent two creatures in. As if the [Wellwisher](https://web.archive.org/web/20030223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher) wasn't enough the Norwegian found his Glade.
 

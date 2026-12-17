@@ -113,7 +113,7 @@ Wonderful! Now, we'll start off the scenarios with Ash, which means Morty, you'r
 
 All right, now Morty, Ash and two [Archon of Justice](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archon+of+Justice)s end up [Buried Alive](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive), when an [Apprentice Necromancer](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apprentice+Necromancer) brings him back from the grave. After a turn, is he dead or alive? 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Buried Alive" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Buried+Alive"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Apprentice Necromancer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Apprentice+Necromancer"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Buried Alive" src="https://i.ormos.uk/a3/0e/a30e872f7c6522e339f35b2b73986b01f9bd65e81fa72ba68b99266572f1dcbb.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Apprentice Necromancer" src="https://i.ormos.uk/58/73/58734459cb1cbdc854385ee36484149779230779acabfdbf53c03e5dc0cf2457.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 **Morty:** Well, the necromancer reanimated him, so I'm going to say alive.
 
@@ -127,7 +127,7 @@ Now, you've used up your extra life, so one more wrong answer and your round is 
 
 Yes, I see the family resemblance. Okay, now Ash 'n Rider are chilling in the graveyard when a [Tireless Tribe](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tribe) dies because of a [Recurring Nightmare](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare). Don't ask me how, but this makes Ash suddenly come back to life. Then Ash has the same nightmare, bringing back his brother. So, Morty? Dead or alive? 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Tireless Tribe" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tireless+Tribe"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Recurring Nightmare" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Recurring+Nightmare"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Tireless Tribe" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tireless+Tribe"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Recurring Nightmare" src="https://i.ormos.uk/c1/c1/c1c1fa2ca4896d1aa4dce8e18b6757fa701b53c4a501f0b0e031f5c3e4eb25cb.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 **Morty:** Ash is dead. It's Rider who's alive.
 
@@ -137,7 +137,7 @@ Correct! That's one point to Morty, and you are still hanging on. All right, tim
 
 Excellent! In this scenario, Rider is in the graveyard, while Ash is on the battlefield. [Hell's Caretaker](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=1444) is a bit of a fickle guy, and decides he wants the other brother instead, so he forces them to switch places. Certainly not a bad thing for the Planeswalker in charge, who gets to exile two permanents. Soon, the Caretaker changes his mind again, and switches the two brothers a second time. Morty, is Ash dead or alive? 
 
-![Hell's Caretaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hell%27s+Caretaker)
+![Hell's Caretaker](https://i.ormos.uk/ac/7a/ac7a803196939f7a5b8afcd1aca10bdb69e335c06877d2956ff97584ab9b3869.jpg)
 
 **Morty:** Let's see... Ash started out on the battlefield, then switched with Rider, putting him in the graveyard. He then switched again, putting him back on the battlefield. Ash is alive.
 
@@ -147,7 +147,7 @@ That's right! Chalk up one more point for Morty! You certainly seem to be gettin
 
 Let's see if you can raise that bar to three points! Here comes number four. Ash has been [Entomb](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb)ed by his Planeswalker, then a few turns later, he's forced to follow in the [Footsteps of the Goryo](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Footsteps+of+the+Goryo). Then the Soldier on the opposite side of the battlefield attacks. Morty, dead or alive? 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Entomb" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Entomb"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Footsteps of the Goryo" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Footsteps+of+the+Goryo"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Entomb" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Entomb"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Footsteps of the Goryo" src="https://i.ormos.uk/64/12/6412f0b19709cbe2cd82aa6b14e7f859e377aae2bfcc803ce9f0bb7435cae66b.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Morty: Hmm.... I know that [Footsteps of the Goryo](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Footsteps+of+the+Goryo) only lasts for a short time, but this time you didn't say the turn had ended, so I'm going to go with alive. 
 
@@ -231,7 +231,7 @@ Sorry, that's incorrect! Remember that although [Morty](https://web.archive.org/
 
 On to the next question. [Morty](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Immortality) once again is hanging with [Wormfang Manta](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormfang+Manta), when an [Enlightened Tutor](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=3489) finds a [Conjurer's Closet](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Closet), which soon enters the battlefield. Morty's Planeswalker uses the [Closet](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Closet) on the [Manta](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormfang+Manta), flickering it out of play briefly. Is [Morty](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Immortality) dead or alive? 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Enlightened Tutor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Enlightened+Tutor"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Conjurer's Closet" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Conjurer%27s+Closet"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Enlightened Tutor" src="https://i.ormos.uk/0a/77/0a7796bda8004b028d5a81b89994927fa784ddbed3c7e187277ce7f739821416.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Conjurer's Closet" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Conjurer%27s+Closet"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 **Ash:** Dead.
 
@@ -241,7 +241,7 @@ That's right! Unfortunately for [Morty](https://web.archive.org/web/201309230000
 
 Okay! Here we go. Morty's Planeswalker [Ponder](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)s for a moment before casting [Nevermaker](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevermaker), a strange Elemental from the plane of *Lorwyn*. [Morty](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Immortality) comes along to ensure the creature's protection. The next turn, the opposing Planeswalker casts [Doom Blade](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) on the [Nevermaker](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevermaker). A [Counterspell](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) stops it, but a second [Doom Blade](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) kills the Elemental. Now, is Morty dead or alive? 
 
-![Nevermaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nevermaker)
+![Nevermaker](https://i.ormos.uk/6f/95/6f95646af54ee65ae0b8693742a7da76ac515915216e9f5b67f50e5fecf4842a.jpg)
 
 **Ash:** Morty comes back to protect the creature, so he's alive.
 
@@ -338,7 +338,7 @@ On his turn, Morty paid 2 life to put [Hallowed Fountain](https://web.archive.or
 
 During his upkeep, Ash sacrificed one [Hell's Caretaker](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker) to the other to bring back [Ashen Rider](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen+Rider). He then cast [Buried Alive](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive) to put two more [Ashen Rider](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen+Rider)s and an [Archon of Justice](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archon+of+Justice) in the graveyard before ending the turn. Morty cast [Spawning Pit](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawning+Pit) and enchanted [Nevermaker](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevermaker) with [Gift of Immortality](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Immortality). He sacrificed [Nevermaker](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevermaker) to put [Ashen Rider](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen+Rider) on top of Ash's library before ending the turn, with both [Nevermaker](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevermaker) and its Aura back on the battlefield. Faced with Morty's ability to put any permanent Ash tried to cast back on top of his library, Ash conceded. 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Nevermaker" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nevermaker"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Gift of Immortality" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gift+of+Immortality"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Nevermaker" src="https://i.ormos.uk/6f/95/6f95646af54ee65ae0b8693742a7da76ac515915216e9f5b67f50e5fecf4842a.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Gift of Immortality" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gift+of+Immortality"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Well folks, it looks like tonight's winner is Morty! Come on down here, Morty, and let's see what you've won. Voice-Over Guy, take it away.
 

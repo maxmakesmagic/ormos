@@ -519,7 +519,7 @@ render_recovery:
 ---
 * * *
 
-![Eric Froehlich](http://www.wizards.com/sideboard/images/ptsd04/fm6_1.jpg)
+![Eric Froehlich](https://i.ormos.uk/21/da/21da7c52c21adbf530e1a75711a0541c1c56242e58b2aed9bb444a933848c0d5.jpg)
 
 Eric Froehlich, or EFro as he's often called, at one point seemed to be making a run at being one of the top American players. He was playing all the time and was well on his way to becoming a consistent player on the Tour. At some point though he stopped taking the game as seriously, and his results began to reflect that. Recently he made top 4 at Grand Prix: DC as part of Re-Elect Gore, which seems to have rekindled his desire to do well.
 

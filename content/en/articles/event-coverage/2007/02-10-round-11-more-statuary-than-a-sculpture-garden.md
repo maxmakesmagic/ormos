@@ -44,7 +44,7 @@ archive_source:
   sha256: 5b701877b4c28fedfbf48947e6ba1a8a12652a67d880dcd8592896f664936360
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/R11_Osawa.jpg)*Takuya Osawa is undefeated heading into this round.*Are you still undefeated?" asked the 30-year-old German. "Oh, we have to end that."
+![](https://i.ormos.uk/94/0e/940e48220cd127d23590aba20b64096a9ec20c62f4700f73c1e585fd76dbfbeb.jpg)*Takuya Osawa is undefeated heading into this round.*Are you still undefeated?" asked the 30-year-old German. "Oh, we have to end that."
 
 Osawa has run roughshod over a Limited Pro Tour before, most notably when he burst on the scene to win last year's Pro Tour - Prague, and his undefeated run thus far shows that he's more than capable of doing it again. Sitting across from him is Jim Herold, a three-time Grand Prix winner who has almost never been heard of outside of Europe. The name itself rung a bell with me, but the coverage room had to look him up to figure out exactly why. His GP achievements clearly show he has game, as does his 8-1 record here in Geneva thus far. He'd need every bit of it to overcome Osawa and hand the Pro Tour winner his first loss of the tournament.
 
@@ -62,7 +62,7 @@ Osawa 1, Herold 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/R11_Herold.jpg)*Stealth GP powerhouse Jim Herold was looking to take Osawa down a peg.*
+![](https://i.ormos.uk/5d/45/5d4580bc8d7f4263ea728cd350669625ca11ec4af5627890b650aeea6b091c31.jpg)*Stealth GP powerhouse Jim Herold was looking to take Osawa down a peg.*
 
 This game started with an face-up [Coral Trickster](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Trickster) for Osawa vs. Herold's suspended [Errant Ephemeron](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron). Osawa tossed down an [Urborg Syphon-Mage](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg+Syphon-Mage) for turn three and then used [Erratic Mutation](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Mutation) to smash Herold's morph, but not before Herold unmorphed it, returning two [Island](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s to his hand and drawing two cards at the cost of all his tempo. Osawa pressed his advantage, bringing the beats with two-power weenies. [Gossamer Phantasm](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gossamer+Phantasm) gave Herold a blocker, but [Melancholy](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melancholy) made the German infinitely sad by blowing the Gossamer to the graveyard, while the resulting attack dropped Herold to 10.
 

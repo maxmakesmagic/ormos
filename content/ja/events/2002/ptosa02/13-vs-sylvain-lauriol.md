@@ -145,7 +145,7 @@ render_recovery:
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a800.jpg)Swiss Round 13 回戦。
+![](https://i.ormos.uk/84/22/8422045ec494172131b8e4dd445512c93c0d0760f51f06b2ff2fdab05de14acf.jpg)Swiss Round 13 回戦。
 
 Best 8 まで後 2 回勝てば抜けられる藤田は、ここが正念場と言えるだろう。それは Sylvain Lauriol も同じ事であり、お互いがどうしても勝ちたい 1 戦になった。  
  石田、岡本が Best 8 の芽を絶たれ、チャンスは池田と藤田の両名のみに絞られた。

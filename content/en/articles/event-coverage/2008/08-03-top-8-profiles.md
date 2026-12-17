@@ -44,7 +44,7 @@ archive_source:
   sha256: 063bb5555cf7da8f3f6e76401107ebd3ee1f9de585cee3a10ac59068a84f2a80
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Tanahashi.jpg)*Masayasu Tanahashi* 
+![](https://i.ormos.uk/40/96/409676a6213268475ae6e7cf748bd66b4b2d2c578c727b22f022c19cf23f03fb.jpg)*Masayasu Tanahashi* 
 
 **Masayasu Tanahashi** 
 
@@ -73,7 +73,7 @@ render_recovery: []
 **What are your other major non-*Magic* achievements?**  
  None.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Yoshimori.jpg)*Shou Yoshimori* 
+![](https://i.ormos.uk/f8/cf/f8cfad6fabb34a074cc8e6a396c470993822f70e3c7ea7ad919304cff81c82cf.jpg)*Shou Yoshimori* 
 
 **Shou Yoshimori**
 
@@ -102,7 +102,7 @@ render_recovery: []
 **What are your other major non-*Magic* achievements?**  
  Performing acapella throughout university.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Yoshida.jpg)*Hiroshi Yoshida* 
+![](https://i.ormos.uk/c8/c7/c8c758d6e1a88bd34f928af0ec30fe04457321337046dd039547161b11fdb848.jpg)*Hiroshi Yoshida* 
 
 **Hiroshi Yoshida**
 
@@ -131,7 +131,7 @@ render_recovery: []
 **What are your other major non-*Magic* achievements?**  
  (no answer)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Ueda.jpg)*Katsuya Ueda* 
+![](https://i.ormos.uk/fd/4b/fd4b7506aa189ee382e6ce89daa45844e7f13f04e1d4b73e0483b9f3cb4812d2.jpg)*Katsuya Ueda* 
 
 **Katsuya Ueda**
 
@@ -160,7 +160,7 @@ render_recovery: []
 **What are your other major non-*Magic* achievements?**  
  None.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Takahashi.jpg)*Yuuta Takahashi* 
+![](https://i.ormos.uk/0e/7a/0e7adaee6711a47870387fae57dcc737d0209aaa862021e23971a79be4fbe6d4.jpg)*Yuuta Takahashi* 
 
 **Yuuta Takahashi**
 
@@ -219,7 +219,7 @@ render_recovery: []
 **What are your other major non-*Magic* achievements?**  
  None.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Otsuka.jpg)*Koutarou Ootsuka* 
+![](https://i.ormos.uk/c5/d0/c5d02abd6c174584aae8fb59a8a4795ac2315d2bd0d52b6dc8bf1dcfb40759d3.jpg)*Koutarou Ootsuka* 
 
 **Koutarou Ootsuka**
 
@@ -248,7 +248,7 @@ render_recovery: []
 **What are your other major non-*Magic* achievements?**  
  (no answer)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Ikeda.jpg)*Tsuyoshi Ikeda* 
+![](https://i.ormos.uk/35/0c/350ce96abe31e17929ed5592fb03a128ed7967b9705508e8ca17efe79752e3b2.jpg)*Tsuyoshi Ikeda* 
 
 **Tsuyoshi Ikeda**
 

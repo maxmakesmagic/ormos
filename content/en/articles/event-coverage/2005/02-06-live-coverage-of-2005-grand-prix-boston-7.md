@@ -61,7 +61,7 @@ Morita busted out a turn one [Aether Vial](https://web.archive.org/web/200502060
 
 In no time Masahiko Morita started pouring out his combo, piece by piece. A second [Meddling Mage](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) (naming [Aluren](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)) came in to further mess up Oiso's battle plan, in response to [Cabal Therapy](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy). Masashi was now in big trouble. His Therapy whiffed on the first try but got Morita's last card on the second try: [Living Wish](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish).
 
-![Aluren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aluren)
+![Aluren](https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg)
 
 To climb back into the game, Oiso used [Bone Shredder](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Shredder) to blow up the Pikula locking out Deed, played [Pernicious Deed](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) and blew up the world. Suddenly the table was his. They both started rebuilding their game plans, Oiso with a pair of [Raven Familiar](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven+Familiar)s, Morita with the usual of White creatures.
 

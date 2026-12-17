@@ -65,7 +65,7 @@ render_recovery: []
 
 Welcome to another edition of [Sketches](https://web.archive.org/web/20051221000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! This time we take a behind the scenes look at the illustration of *Betrayers of Kamigawa's* insane blue reset button, **[Sway of the Stars](https://web.archive.org/web/20051221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars)**. But first, some background on the artist, Randy Gallegos.
 
-[![Struggle for Sanity](http://archive.wizards.com/global/images/mtgcom_arcana_975_pic1_en.jpg)](https://web.archive.org/web/20051221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Struggle%2Bfor%2BSanity)
+[![Struggle for Sanity](https://i.ormos.uk/aa/03/aa031ceae1d3f2f4995b0a3f9689d910ae463eb29933cb7e57ccf98e46d3c466.jpg)](https://web.archive.org/web/20051221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Struggle%2Bfor%2BSanity)
 
 ### Artist Portfolio
 
@@ -87,7 +87,7 @@ The next step is to submit sketches of his vision of the art description.
 
 Here's Randy's initial sketch submitted for [Sway of the Stars](https://web.archive.org/web/20051221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars):
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_975_pic2_en.jpg)*[Sway of the Stars](https://web.archive.org/web/20051221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars) sketch by Randy Gallegos*
+![](https://i.ormos.uk/b6/db/b6db85d388504c8034ddcd4de54b7d4a131762e327e77adf9228aa41cef01444.jpg)*[Sway of the Stars](https://web.archive.org/web/20051221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars) sketch by Randy Gallegos*
 
 Randy's an old hand at this -- he nailed the art description right off the bat. Note how there are seven stars floating around the wizard. That corresponds to the seven cards and seven life each player gets when you cast [Sway of the Stars](https://web.archive.org/web/20051221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars).
 
@@ -103,4 +103,4 @@ Nice, huh? In the final art you can see that the wizard has new runic detail in 
 
 And here's how you can see the card in its final state, in booster packs of *Betrayers of Kamigawa*. Get ready to reset the game-state (with a little help from Randy Gallegos) with [Sway of the Stars](https://web.archive.org/web/20051221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars)!
 
-![Sway of the Stars](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sway+of+the+Stars)
+![Sway of the Stars](https://i.ormos.uk/83/38/8338adc92317811aa23b3ce1a895361c82991f036e79af29b5588efc1c670ea2.jpg)

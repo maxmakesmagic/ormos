@@ -96,7 +96,7 @@ This is Skeletons in R&D's Closet, Part 3.
  D1 5/11: no longer seems completely useless power-wise. still looks useless, just not completely. I want to put this on Godo just 'cause. adding bb still seems strange...  
  D7 6/30: changed the middle mode from a mana ability to -1/-1 as per HS's request. Also, no room for equip reminder text.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s%20Jitte)](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s%20Jitte)
+[![](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s%20Jitte)
 
 By June 30, the card was mostly out of development's hands and in templating. Turns out that giving -1/-1 and keeping people from ever being able to beat the card was a slight problem. And this is why we don't make huge changes in templating anymore.
 
@@ -124,7 +124,7 @@ Nope. Couldn't imagine it changing anything. In fairness, the power in the card 
  D3 7/9: Can someone try this?  
  D4 7/12: Doesn't seem worth jumping through any hoops for a random [Sea Eagle](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Eagle).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narcomoeba)](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
+[![](https://i.ormos.uk/3a/e7/3ae7fc5fb7be1f509db982ba359694c8cd7d9a01f80a4e821f3b679927a16d56.jpg)](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
 
 D1 had it right, even if that didn't change anything. Time has told us that some people were willing to jump through a few hoops for this random [Sea Eagle](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Eagle). When discussing the Top 10 creatures of all time in the Pit, opinions on split on if [Narcomoeba](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba) is in that list, or whether it should be counted at all.
 
@@ -165,7 +165,7 @@ D2 1/27: It's never had flash in the file, but D5 adds it now.
  D4 8/15: Now 1G.  
  D1 8/28: Added Tribal to reminder text.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 Ah, "Now 1G." Add this to the long list of brief comments that changed the *Magic* world.
 
@@ -237,7 +237,7 @@ If only Tendrils and [Loxodon Warhammer](https://web.archive.org/web/20140822000
  D1 10/26: Team loves. Both a part of PEA (b/c Clash) and doing something that will be appealing way outside of PEA.  
  D1 11/30: Now targets only yourself, not any player. Was too good compared to [Portent](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Portent), [Serum Visions](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions), [Sleight of Hand](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand). People were also concerned it was too good at mana-screwing opponents on turn 1. Team chose this fix over the alternative fix of "Target any player, look at top 2."
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
+[![](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
 
 While reordering your opponent's top three would be cute with [clash](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+%5B%22Lorwyn-Shadowmoor+Block%22%5D&text=+%5Bclash%5D), I couldn't imagine the number of tables what would've been flipped after a [Ponder](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) following someone missing a land drop. It surely would've been the darkest timeline.
 

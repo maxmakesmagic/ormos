@@ -93,7 +93,7 @@ There are tons of examples of losing value throughout *Magic*. Casting [Ishkanah
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ishkanah%2C+Grafwidow)](https://web.archive.org/web/20170120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barter+in+Blood)](https://web.archive.org/web/20170120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood)
+[![](https://i.ormos.uk/85/d8/85d8aae9eb4ae5d68b1b667efd6868ab5a3dd5e171aa52fcc833153240edaa54.jpg)](https://web.archive.org/web/20170120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood)
 
 And yet, sometimes this is correct! As much as it might break Marshall Sutcliffe's heart (and mine too, really), waiting for the maximum value is not always the right play.
 

@@ -91,7 +91,7 @@ As you might expect at the largest individual Pro Tour in the game's history, a 
 
 Two of the 58 such players were Nathan Zamora and Chris Wolterek - two veterans of the Pro Tour Qualifier grind. Both players have has scant Pro Tour experience but were doing their best to avoid hitting the beach for one more day with 9-2 records after 11 rounds. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/f_zamora_moreno.jpg"><br><i>Moreno's performance in L.A. convinced Zamora (left) to take up Magic again</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7d/82/7d82a8f86c1b3eebf6292ff8110ebd055bf50bb1a144d0d932d929dcece9320e.jpg"><br><i>Moreno's performance in L.A. convinced Zamora (left) to take up Magic again</i></td></tr></tbody></table>
 
 Zamora was playing a Magnivore deck featuring with all the usual suspects along with a smattering of instants. We checked in on Zamora on Friday and learned that he qualified for this tournament when his planned trip to Grand Prix-Philadelphia got derailed. Instead he and his friends opted for a Texas PTQ - something Zamora claims he would not have done if not for the change in policy regarding the travel award. 
 
@@ -119,7 +119,7 @@ Chris Woltereck was similarly inspired to qualify for this event based on the ch
 
 He was playing a black-white control deck that was designed by himself and his good friend Adam Bowles. Adam was not qualified for the event. Like Chris, Adam only started playing with an eye toward qualifying in the last few months when they began to offer the airfare as a prize. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/f_woltereck.jpg"><br><i>Woltereck came armed with the good wishes of friends and family on his cards</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/02/d7/02d7e44c0ecfb0f93852f1293c76c719c747e14a6cf7342267ff96e40e64c882.jpg"><br><i>Woltereck came armed with the good wishes of friends and family on his cards</i></td></tr></tbody></table>
 
 "When I was younger I used to have to sell the slots in the finals because I needed the money," Woltereck explained. "There have been a couple that I have qualified for and not gone to but now with the airfare it makes it much easier. If they did not have that I would have been playing for the money unless it was in the continental United States. I have like 30-plus Top 8s in PTQs."
 

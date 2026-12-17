@@ -53,7 +53,7 @@ Picture if you will, 127 players from around the country and even across "the po
 
  
 
-![Force of Will](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
+![Force of Will](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)
 
 Now many of you who are not familiar with the current state of Vintage may think that the format is completely broken, consists entirely of decks that are shooting for turn-one and turn-two kills, and that luck rules the day. I am here to quash that notion under the heel of my steel-toed flip-flop. The current Vintage environment is about as balanced as the format has seen in some time, and the Top 8 at Gen Con showed there are a wide variety of archetypes that have the ability to win. Granted, individual games in Vintage are about as swingy as you can get in **Magic**. This is bound to happen when half of your deck is so broken that you only get to play with one copy of each spell. However, if you use "ability of good players to consistently Top 8" as a metric for whether or not a particular format involves a lot of skill, then Vintage is clearly quite skill-intensive.
 

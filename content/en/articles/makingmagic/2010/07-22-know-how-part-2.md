@@ -119,7 +119,7 @@ How bad was the idea the first time? And was the idea what turned off players? I
 
 The vast majority of cards that see play in Eternal formats are made like any other card. Every once in a while when designing a card we become aware of its potential use in a Vintage format and push it in a certain direction. (Examples are [Mindbreak Trap](https://web.archive.org/web/20100722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindbreak+Trap) and [Chalice of the Void](https://web.archive.org/web/20100722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void).)
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindbreak+Trap"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mindbreak+Trap"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chalice+of+the+Void"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindbreak+Trap"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mindbreak+Trap"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void"><img alt="" src="https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg"></a></div></div></td></tr></tbody></table>
 
 > ![](https://i.ormos.uk/e4/ad/e4ad28959aa69cecb7c160bcf9c8b6094b582fadf2c0f1c516195df8cfd05d85.jpg)
 >
@@ -226,4 +226,4 @@ Join me next week, when I explain how to find your voice.
 
 Until then, may you be able to answer many "how" questions.
 
-[![](http://archive.wizards.com/mtg/images/daily/features/MTGOReleaseM11ArticleBanner.jpg)](https://web.archive.org/web/20100722000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)
+[![](https://i.ormos.uk/16/db/16dbe0ac881e02a455caf551c7488edc692e5d8c3ea4a7254bdaa6679a535bd9.jpg)](https://web.archive.org/web/20100722000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)

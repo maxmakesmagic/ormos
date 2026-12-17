@@ -75,7 +75,7 @@ render_recovery:
   - Greater Harvester
   occurrences: 27
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/sf2_1.jpg) Frankie K, the man from the Netherlands. Praised and respected by his peers, amongst whom none other then Kai Budde himself, has mostly gone unnoticed by the fans. Renee has made two GP top 8's, one team, on individual, but is otherwise mostly unknown to this reporter.
+![](https://i.ormos.uk/fd/23/fd23f3764d948b424593cfc293a5a0bd2b34bb605c0bce1e841f1bdd520a7e8e.jpg) Frankie K, the man from the Netherlands. Praised and respected by his peers, amongst whom none other then Kai Budde himself, has mostly gone unnoticed by the fans. Renee has made two GP top 8's, one team, on individual, but is otherwise mostly unknown to this reporter.
 
 ### Game 1
 
@@ -98,7 +98,7 @@ Feeling that his luck couldn't last, and the fact that Renee was playing first t
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/gpbir04/sf2_2.jpg)
+![](https://i.ormos.uk/58/77/5877f526d3f89915b717be116da37c1b5e8acdc31e78d1e1cd0d3a17da21a298.jpg)
 
 Renee decided to go first, and kept his hand, while Frankie took another trip to Paris. The action was on immediately because Renee Shattered Franks turn one Pyrite Spellbomb, clearly not wanting his turn three Lasher to get killed. Frank was stuck on two mana after that though, being able to muster nothing more than a Morningstar and a Shatter on Renee's Goblin Replica. The Vulshok Gauntlets that followed for Frank looked terrible though, but Renee had no more gas either. Just his 1/1 Lasher, beating down. Frank finally found his third land and played his most drafted *Mirrodin* card on Magic Online, Elf Replica. Renee then found a third Swamp and played his bomb, Greater Harvester. Sure, he would have to sac some stuff too, but he had nothing but land and a useless Lasher. Frank still only had three land and the best he could do was equip his Elf Replica with Vulshok Gauntlets, hoping that Rene wouldn't have any removal in his hand. Rene had a Shatter though and Frank sacked his two equipments to the Harvester. That left him with just three lands in play; not a good board against the Harvester. After chump-blocking a couple times, Frank simply scooped up his cards and that was it.
 

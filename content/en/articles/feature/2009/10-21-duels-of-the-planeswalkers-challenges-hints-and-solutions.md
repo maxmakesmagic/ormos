@@ -381,7 +381,7 @@ Sometimes creatures are better dead than alive.
 
 **Hint #1:**
 
-![Purity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Purity)
+![Purity](https://i.ormos.uk/1e/f3/1ef35d0332ff97004350a01c423200e84d01dbe10d8708f74f743f9897f8f54a.jpg)
 
 **Hint #2:**
 

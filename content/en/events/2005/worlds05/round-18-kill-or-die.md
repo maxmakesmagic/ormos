@@ -85,7 +85,7 @@ render_recovery:
 ---
 After three grueling days, it's the final round of individual competition before the cut to the Top 8. Katsuhiro Mori of Japan comes into this round living a nightmare and a dream all at once. After winning his first round this morning he had a lead over the field, likely needing just four points in five rounds to lock in a Top 8 spot. Since then he's lost four times and drawn once in a collapse that, should he miss Top 8 here, would be one of the worst Day Three disasters from any leader in the history of **Magic**'s World Championships.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm18_postemamori.jpg"></div><div><i>Mori and Postema enter. Only one leaves.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/53/85/538565d74051ffb635531148ff41a7735a7d15d2bcf332fa253c2edc83583fcf.jpg"></div><div><i>Mori and Postema enter. Only one leaves.</i></div></td></tr></tbody></table>
 
 Facing him is a player from the Dutch national team, Bas Postema. Bas also needs a win here to make Top 8, but he has already lost to Mori once this week (in the draft event). But, Bas has a much better 3-1-1 record with his Extended deck Friday. 
 
@@ -104,7 +104,7 @@ Isamaru, Hound of Konda (Mori casts Wrath of God, dropping to 9)
 
 At this point Mori cast an end-of-turn Fact or Fiction, getting a choice between triple Fire/Ice or Island+Isochron Scepter. The Japanese player jumped at the big stack, then cast a main-phase Cunning Wish for Pulse of the Fields (Mori: 8), using his last mana to cast Orim's Chant on his opponent's upkeep, which drew an exasperated look from Postema. Postema thought hard, then decided to just play a land and burn for 6. (Bas 9, Mori 8)
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm18_postema.jpg"></div><div><i>Postema needed to race with his Boros buddies.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b8/d3/b8d394eef852a99a61ad40a8edc5d5bb145f3a7d2773845724fde59ccea0893d.jpg"></div><div><i>Postema needed to race with his Boros buddies.</i></div></td></tr></tbody></table>
 
 On Postema's next turn it was flashback Firebolt, but Mori cast Pulse, then Iced his opponent's last land twice to cycle into a hand that allowed a protected Fact or Fiction next turn. 
 
@@ -132,7 +132,7 @@ Goblin Legionnaires (Cycle Decree for 0)
 
 The Fact or Fiction revealed five spells and ended up being a choice between Thirst for Knowledge and Pulse of the Fields or Wrath+Fire/Ice+Counterspell. Mori thought forever on this one, clearly agonizing over the choice. In the end he took the big pile and cleared the board, dropping to a vulnerable 4 life with no mana to protect himself. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm18_mori.jpg"></div><div><i>Mori deliberated through many late-game turns.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/8e/90/8e90a0e093a1b111ed4159c3a500c73e23750ad7a659594a54f7a366c2959f9e.jpg"></div><div><i>Mori deliberated through many late-game turns.</i></div></td></tr></tbody></table>
 
 He passed the turn. 
 

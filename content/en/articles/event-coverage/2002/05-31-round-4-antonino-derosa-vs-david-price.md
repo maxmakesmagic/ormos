@@ -44,7 +44,7 @@ archive_source:
   sha256: aa578a577a95c843bf6d1ca2a32b45694ad446b8c19a5a52bd3c7b8e28bf0163
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a944.jpg)
+![](https://i.ormos.uk/c3/a8/c3a8f24ac07aa5b43ff79c0ca93b5bba3ad3e106e4f79ec92b4c8fafe14d0b3d.jpg)
 
 Antonino DeRosa is looking for a breakout finish. He's had top 32s at Pro Tours and at least one Top 8 in a Grand Prix, but he wants the finish that will put his name in everyone's heads – and making the US Team would do just that.
 
@@ -77,7 +77,7 @@ Price kept a Forest/Bird/Rootwalla opening hand. He played the Birds on turn one
 
 DeRosa played a Mongrel and blocked the Basking Rootwalla on turn 3, pitching two cards. He then spent the next two turns Repulsing Dave's Bird. Dave couldn't draw a second land to save his life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a943.jpg)DeRosa: "I'm really sorry, man."  
+![](https://i.ormos.uk/bf/f7/bff7e08efce5d2b52470bd7b074948f326132aeea9208e7dfbad79a9b7ba65ad.jpg)DeRosa: "I'm really sorry, man."  
  Price: "I wouldn't be sorry if I was in your position, and you shouldn't be either. You shouldn't be sorry about smashing someone's face. Believe me, if could smash your face right now, I would. But I can't, because I have ONE FOREST!"
 
 Price eventually added a Mongrel to his side of the board, and discarded two Rootwalla's to it to get some guys on the table. DeRosa played a Werebear and a Nimble Mongoose and things were looking bad for Price.

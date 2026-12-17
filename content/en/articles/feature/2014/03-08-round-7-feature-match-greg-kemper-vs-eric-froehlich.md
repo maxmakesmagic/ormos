@@ -67,7 +67,7 @@ He's up against Westchester, Pennsylvania's Greg Kemper. Though Kemper has a com
 
 But Eric Froehlich's Pod deck is a bit of a challenge for Kemper. The deck's namesake, [Birthing Pod](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod), allows Froehlich to play straight from his library, assuming he has a creature on the field. If Froehlich lands a [Birthing Pod](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) and can keep a creature or two on the board, he would eventually be able to grind out a win, but it would have to be faster than the one-drop kill spells of Kemper's. Kemper said the match-up is highly draw and board dependent. "For example, [Smallpox](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox) against \[the Pod deck\], is great on the play, but it's terrible on the draw."
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/fm7_froehlich.jpg)  
+![](https://i.ormos.uk/bd/dd/bddddeb62ebbe2890945bbe23c751972a1e4a40ca178a913b2a617d0752ff164.jpg)  
 *Eric Froehlich* 
 
 **Game One**
@@ -101,7 +101,7 @@ And he did. Kemper simply made a [Liliana of the Veil](https://web.archive.org/w
 
 It was 15-12 when Kemper got the turn back. His Liliana was down to one counter thanks to a [Voice of Resurgence](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) (which is a real jerk to kill with Liliana), but Froehlich sunk to 9, and was on a quick clock. [The Rack](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Rack) came down the next turn and Froehlich took five more to go down to 4 life.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/fm7_kemper.jpg)  
+![](https://i.ormos.uk/90/51/90512acd48a908c6b06d4d5ec470dc35b543d3513cdea7f286002cfe249bcb60.jpg)  
 *Greg Kemper* 
 
 But Froehlich still had a chance, oddly enough because he was drawing land. Kemper had two [Inquisition of Kozilek](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) in a row, but they couldn't make Froehlich discard anything, because he just flashed Forests. [Voice of Resurgence](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) kept attacking for two each turn, and it was 6-2 and Froehlich had two cards in his hand. Kemper would need to draw a card to make Froehlich discard his lands, or a [Ensnaring Bridge](https://web.archive.org/web/20140308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) in three turns.

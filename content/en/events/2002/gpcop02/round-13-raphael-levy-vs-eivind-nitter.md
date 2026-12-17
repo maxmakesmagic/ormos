@@ -75,7 +75,7 @@ render_recovery:
   - Smother
   occurrences: 23
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a874.jpg)
+![](https://i.ormos.uk/85/0a/850a31b1d7817d8874de148c9b36a6263c918b82a8d7abeaabd13aeb7e93c648.jpg)
 
 Both players won their first round and need to win the next two as well to still have a shot at a place in the top 8. Eivind was really unlucky during the draft but still managed a solid deck while Rapahel got an average deck with 2 huge bombs: Akroma's Vengeance and Insurrection. You can read about the draft [here](/en/events/2002/gpcop02/2002-grand-prix-copenhagen-draft-2-table-4-antoine-ruel-and-eivind-nitter).
 
@@ -95,7 +95,7 @@ Raphael decided to start again and this time kept his opening 7. Raphael played 
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a875.jpg)
+![](https://i.ormos.uk/df/20/df20772e55484a1473a0e8fe7a1d6fdbddd0d2da0ad719bd9c5693aff943f241.jpg)
 
 Now it was Eivind's time to start and he gladly accepted after the beating he received last game.
 

@@ -295,7 +295,7 @@ render_recovery:
 ---
 [Deck Construction: Bergerons](/en/events/2002/gpnj02/deck-construction-bergerons) 
 
-![](http://www.wizards.com/sideboard/images/gpnj02/918.jpg)
+![](https://i.ormos.uk/bd/91/bd911278e0d115878d6434f31175711765435eefd642d2d06f98ad327a713b1f.jpg)
 
 These two teams could hardly be more distinguished. The six men sitting at this table have won well over $300,000 playing this game, and they'll win a lot more before they're done. Bergerons is Ken Ho with black/white, Brian Kibler with red/green, and Ben Rubin with blue/green, playing Darwin Kastle with red/green, Dave Humpherys with black/blue, and Rob Dougherty with white/blue, respectively.
 
@@ -303,7 +303,7 @@ Brian Kibler and Dave Humpherys played the first match of the three to begin and
 
 The second game, Kibler started with Farmhand again and played not one but two Acorn Harvests. You'd think that would be good, but Humpherys had his "Finkel" Infiltrator going for the whole game, and a key sideboard card, Infected Vermin. Kibler made a valiant effort, but once the squirrels were eaten by rats, the Shadowmage's card advantage was just too much.
 
-![](http://www.wizards.com/sideboard/images/gpnj02/919.jpg)
+![](https://i.ormos.uk/36/e9/36e9c07ef9e6b0da295643d85a3df595232f8fb5ecc51fff63199493f62bf0e2.jpg)
 
 In the third game, Kibler didn't play anything for the first three turns, which is always a bad sign for red/green. Dave already had Treacherous Werewolf and Childhood Horror in play when Brian played Acorn Harvest. Forced to be on the defensive for the whole game, Kibler could never really get anything going as Dave played a variety of 2/1 and 2/2 creatures. Beast Attack might have turned the tide if it weren't for Crypt Creeper, and a Morbid Hunger from Dave sealed the deal.
 
@@ -313,7 +313,7 @@ For the second game in this match, Darwin again started well, with Sylvan Safeke
 
 In the third game, Ho played more enchantments than creatures. After a couple of creatures got killed in the beginning, with Darwin beating for a little bit, Ken Cagemailed Kastle's Barbarian Lunatic. This is generally not an optimal play, since the Barbarian can still be sacrificed to deal two damage to a creature, but if you never need to play another creature... Ken followed that up with Caustic Tar, and then another Cagemail on one of Darwin's squirrels. Darwin tried to get a real offense going with Wild Mongrel, but Ho had yet another annoying enchantment: Kirtar's Desire. Darwin didn't get another creature to live through Ken's other removal, and the Caustic Tar quickly finished him off.
 
-![](http://www.wizards.com/sideboard/images/gpnj02/920.jpg)
+![](https://i.ormos.uk/6c/bd/6cbd26c907ef99357faff7e73661080d7af465cc1b1b031884b4c5e3cb115f12.jpg)
 
 So it all came down to the third match, an epic battle of control. Ben Rubin played his blue/green deck against Rob Dougherty's blue/white deck. The first game was misleading; it actually looked like this match would involve such basic concepts as attacking and blocking. Rob played Angelic Wall, but Ben's first two creatures were not much troubled by the wall: Wormfang Crab and Dreamwinder. Rob played a Mystic Zealot and then Cephalid Looter, but he couldn't get to threshold early enough to stop the Dreamwinder, and never drew anything at all that could stop the unblockable Crab.
 

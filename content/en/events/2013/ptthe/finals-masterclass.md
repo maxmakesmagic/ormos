@@ -65,7 +65,7 @@ render_recovery: []
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20131013000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/sf2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20131013000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/sf2)
 
   
 [(25) Sam Black  
@@ -133,7 +133,7 @@ Game 3 looked like it might turn out to be as anticlimactic as the previous one,
 
 After taking a 2-1 lead over Dagen, Dezani looked to bring the match home. [Cloudfin Raptor](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor) preceded [Frostburn Weird](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird) and [Nightveil Specter](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter), eventually being capped off with a [Master of Waves](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) for seven. Dagen had a trio of Specters in his opening hand, usually incredibly powerful in this matchup, but he found himself in a deep hole after one of the best starts Dezani's deck can offer. One massive swing dropped Dagen all the way down to 8. The last, lethal attack never even happened. Reading the writing on the wall, Dagen flopped his hand on the table, stood up, and reached over to give Dezani a big hug, congratulating him on winning the title of Pro Tour **Theros** Champion.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/winner_dezani.jpg)
+![](https://i.ormos.uk/23/28/2328f6b8ec0ab345ccc3d7d264ec57c3d20ebe60ebd85ed8eb14c30b9da3cb56.jpg)
 
   
 *Congratulations to Jeremy Dezani, Pro Tour *Theros* Champion!*

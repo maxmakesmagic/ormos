@@ -72,7 +72,7 @@ render_recovery:
   - custserv@wizards.be
   occurrences: 1
 ---
-![Grand Prix](https://media.magic.wizards.com/image_legacy_migration/mpr/images/gp.gif)
+![Grand Prix](https://i.ormos.uk/fa/c5/fac5df1002e7a3436400d30e7f0c6285cf38df85a32025b62a58a2d94bc84a79.gif)
 
 ### Grand Prix Manchester  
  Pro Tour Los Angeles Qualifier  

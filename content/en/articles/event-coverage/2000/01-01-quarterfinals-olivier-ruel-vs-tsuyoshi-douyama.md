@@ -44,7 +44,7 @@ archive_source:
   sha256: 18368cd7704e394295d417f737adda009b1fcfbf90093eb8e01ede82ceef139a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/885.jpg)*Olivier Ruel vs. Tsuyoshi Douyama*
+![](https://i.ormos.uk/cb/ae/cbaea12f05107e4165fddb5c2fb0795e8da2f0b42d0a56e9f13d5ce24d4909f8.jpg)*Olivier Ruel vs. Tsuyoshi Douyama*
 
 In one of the better Top Eight matches to be played in Japan, France's Olivier Ruel brought his knowledge and expertise halfway around the world to face former Japanese National Champion Tsuyoshi Douyama. If track record alone were to be used in deciding the match, Ruel would appear to have a major advantage. A member of the French team Black Ops, he became a Masters champion when his team won the first Masters Team Event. Add to it, a Team Grand Prix win at Cannes, as well as a 6th place finish at Pro Tour New York 2000 and the French Team Championship, things would appear great on paper for the Frenchman except for one minor detail, his challenger has a record of his own. The 2000 Japanese National Champion, Tsuyoshi Douyama is no newcomer to high-level tournament Magic. A regular on the Pro Tour, he is looking to better his highest Grand Prix finish ever. And that would be a second place finish at Grand Prix Kyoto.
 
@@ -54,7 +54,7 @@ Before the first game, Olivier Ruel pointed out that Douyama had one of the thre
 
 Upon walking up to the table for the start of the match, Douyama wanted the side that Olivier had already sat down at. After failing to resolve what constituted the 'heads' portion of a Japanese Yen, Ruel put his stuffed cow in one hand and his lion in the other. Putting them under the table, he asked Tsuyoshi which hand held the cow. After Tsuyoshi selected, Olivier checked his hands and quickly switched the cow to the other hand, showing it to the beaming Tsuyoshi. Tsuyoshi elected to play first.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/884.jpg)*Tsuyoshi Douyama*
+![](https://i.ormos.uk/1a/e3/1ae3de22439c7d84681ba2663ff02ba52a7e6630d8b460d2e3caaae5d67085b3.jpg)*Tsuyoshi Douyama*
 
 Waiting for the start of the matches, Tsuyoshi kept his eye on the official clock, prompting Olivier to look over his shoulder and proclaim, "You'll destroy me in ten minutes so we won't need all that time." It was apparent Ruel wasn't confident in his chances.
 
@@ -68,7 +68,7 @@ Tsuyoshi knew his chances were fading fast and attempted on the following turn t
 
 With a lull in the action, Olivier brought forth a Scrivner, electing to bring his Shelter back to hand while Tsuyoshi was able to summon up a Patrol Hounds and Blessed Orator. These two creatures appeared to shore up his defenses and give him a small chance at a major comeback, despite his being at 9 life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/883.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/99/e8/99e80d251ceb8958c697e4c295afcdb99e5f06da42501d3acd6b47b1e7446bb7.jpg)*Olivier Ruel*
 
 It didn't appear to be enough because on the following turn, Olivier cast his Shelter for the second time in the game, giving his Elephant protection from white, freeing the pachyderm of Tsuyoshi's Kitar's Desire and allowing it to attack against Tsuyoshi's all-white army, taking Douyama to a precarious 6 points of life. To add insult to injury, Ruel then summoned Beloved Chaplain.
 

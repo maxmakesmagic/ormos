@@ -73,7 +73,7 @@ Rogier 1-0 Kai.
 
 ### Game 2
 
-![Rorix Bladewing](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rorix+Bladewing)
+![Rorix Bladewing](https://i.ormos.uk/fa/18/fa1842eadc0e7733bd4d5837834532b4fdbba28cb95687479ee7e29fe3e25b4d.jpg)
 
 Kai opened with [Death's-Head Buzzard](https://web.archive.org/web/20030704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s-Head+Buzzard) and a morph while Rogier played a morph and [Keeneye Aven](https://web.archive.org/web/20030704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keeneye+Aven). Clutch of the Undead took out the Aven and Kai's team brought Maaten to fourteen.
 

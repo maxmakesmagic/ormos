@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Daren Bader's **Eight-and-a-Half Tails** from the [*Champions of Kamigawa*](https://web.archive.org/web/20040910000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_647_pic1_en.jpg)
+![](https://i.ormos.uk/97/e0/97e066c27e9e394cf5d669ef92bab6eaf5ea06e093641e5415ddbcf85c644b19.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_EightAndAHalfTails_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_EightAndAHalfTails_1024x768.jpg)  

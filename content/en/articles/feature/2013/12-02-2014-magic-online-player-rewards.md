@@ -61,7 +61,7 @@ archive_source:
   sha256: cf9afbfe8256af3e375e3ae9f95919075940e6663d0111cb63bf325ae00016ed
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/digital/magiconline/logo-mtgo-trim.jpg)  
+![](https://i.ormos.uk/e7/ab/e7abba6e207784fb4a145bfc9eaa955869d723c8431d125b91866c6fe23286f1.jpg)  
 
 [Download **Magic Online**](https://web.archive.org/web/20131202000000/https://accounts.onlinegaming.wizards.com/)
 
@@ -95,11 +95,11 @@ March's MOPR promo cards:
 
 Event Participation
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/card_promo_bidentofthassa.png)
+![](https://i.ormos.uk/fa/bb/fabb237c2bbe8425cde89e205772a499a3ab70b36e1c682af79dde85c8056bb5.png)
 
 Store Activity
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/card_promo_banisherpriest.png)
+![](https://i.ormos.uk/b4/82/b4826bb84bd8f633db72b299407b9cdfd8dbc4a5fd4ed5331189e070fcf521e2.png)
 
 [Looking for a previous month's promo cards? See the **Promo Card Calendar** below.](#promos)
 
@@ -135,13 +135,13 @@ FAQ
 
 [Top](#top)
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/questionmark.png)
+![](https://i.ormos.uk/57/6f/576fdec0ef2a84fcbbcbe6e800364557eff15c2a1a8d446fe41a70c1af8be6e4.png)
 
 **When does the updated program period start?**
 
 The Rewards Program begins on January 3, 2014, following the downtime. It ends when the downtime begins on December 31, 2014. ("Rewards Program Period"). 
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/questionmark.png)
+![](https://i.ormos.uk/57/6f/576fdec0ef2a84fcbbcbe6e800364557eff15c2a1a8d446fe41a70c1af8be6e4.png)
 
 **Who can join it? How much does it cost?**
 
@@ -149,7 +149,7 @@ This program is open to anyone who has created a **Magic Online** account that i
 
 [Sign up for and download **Magic Online**](https://web.archive.org/web/20131202000000/https://accounts.onlinegaming.wizards.com/).
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/questionmark.png)
+![](https://i.ormos.uk/57/6f/576fdec0ef2a84fcbbcbe6e800364557eff15c2a1a8d446fe41a70c1af8be6e4.png)
 
 **How do I sign up for the program?**
 
@@ -159,7 +159,7 @@ Once you are signed up, or if you already have an account, please read through t
 
 <table><tbody><tr><th><div>Client Version</div></th><th>Instructions</th></tr><tr><td>Wide Beta Client</td><td>Go to Account amp;gt; Policy Agreements. Select &quot;Yes, I'm eligible to receive rewards&quot; under the Player Rewards section.</td></tr><tr><td>Current Client</td><td>Go to Menu amp;gt; Settings amp;gt; Personal Settings. Select “YES, I have read the eligibility requirements and am eligible to participate in the Rewards Program” in the Player Rewards Eligibility section.</td></tr></tbody></table>
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/questionmark.png)
+![](https://i.ormos.uk/57/6f/576fdec0ef2a84fcbbcbe6e800364557eff15c2a1a8d446fe41a70c1af8be6e4.png)
 
 **Why is an email address required?**
 
@@ -169,7 +169,7 @@ Second, by having your correct email address (and if you have opted in to receiv
 
 If an email is returned due to an invalid email address, we may withhold or cancel membership benefits. Please update any change in your personal information in the **Magic Online** game client or by contacting **Wizards of the Coast** Game Support.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/questionmark.png)
+![](https://i.ormos.uk/57/6f/576fdec0ef2a84fcbbcbe6e800364557eff15c2a1a8d446fe41a70c1af8be6e4.png)
 
 **When does a month end or the next one begin?**
 
@@ -177,13 +177,13 @@ If an email is returned due to an invalid email address, we may withhold or canc
 
 **Please note:** All monthly periods begin after the scheduled downtime on the Start Date and end at the beginning of the scheduled downtime on the End Date. If there is no scheduled downtime when a monthly period would end, then that period ends at 8:00 AM Pacific Time (PT).
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/questionmark.png)
+![](https://i.ormos.uk/57/6f/576fdec0ef2a84fcbbcbe6e800364557eff15c2a1a8d446fe41a70c1af8be6e4.png)
 
 **What types of promo cards will be given out in this program?**
 
 A wide variety of promotional cards will be available. These include, but are not limited to, well known promo cards previously released in paper **Magic**, premium versions of cards, alternate art cards, and textless spells.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/questionmark.png)
+![](https://i.ormos.uk/57/6f/576fdec0ef2a84fcbbcbe6e800364557eff15c2a1a8d446fe41a70c1af8be6e4.png)
 
 **How do I get the promo cards?**
 
@@ -199,7 +199,7 @@ MOPR 2014 Promo Card Calendar
 
 [Top](#top)
 
-<table><tbody><tr><th>Month</th><th>Period</th><th>Event Participation<br>Promo</th><th>Store Activity<br>Promo</th></tr><tr><td><a href="https://web.archive.org/web/20131202000000/http://community.wizards.com/content/blog/3956236#mopr">December<br>2013</a></td><td>Nov 27 - Jan 3</td><td><img alt="Greater Good" src="http://archive.wizards.com/mtg/images/digital/magiconline/card-promo-greatergood.png"><br>Greater Good</td><td><img alt="Karador, Ghost Chieftain" src="http://archive.wizards.com/mtg/images/digital/magiconline/card-promo-karador.png"><br>Karador, Ghost Chieftain<a id="january" name="january"></a></td></tr><tr><td><a href="https://web.archive.org/web/20131202000000/http://community.wizards.com/content/blog/4015526#mopr">January</a></td><td>Jan 3 - Jan 29</td><td><img alt="Riku of Two Reflections" src="http://archive.wizards.com/mtg/images/digital/magiconline/card-promo-riku.png"><br>Riku of the Two Reflections </td><td><img alt="Sin Collector" src="http://archive.wizards.com/mtg/images/digital/magiconline/card-promo-sincollector.png"><br>Sin Collector <a id="February" name="February"></a></td></tr><tr><td><a href="https://web.archive.org/web/20131202000000/http://community.wizards.com/content/blog/4023421#mopr">February</a></td><td>Jan 29 - Feb 26</td><td><img alt="Warleader's Helix" src="http://archive.wizards.com/mtg/images/digital/magiconline/card_promo_warleadershelix.png"><br>Warleader's Helix</td><td><img alt="Elvish Mystic" src="http://archive.wizards.com/mtg/images/digital/magiconline/card_promo_elvishmystic.png"><br>Elvish Mystic</td></tr><tr><td><a href="https://web.archive.org/web/20131202000000/http://community.wizards.com/content/blog/4059186#mopr">March</a></td><td>Feb 26 - Mar 26</td><td><img alt="Warleader's Helix" src="http://archive.wizards.com/mtg/images/digital/magiconline/card_promo_bidentofthassa.png"><br>Bident of Thassa</td><td><img alt="Elvish Mystic" src="http://archive.wizards.com/mtg/images/digital/magiconline/card_promo_banisherpriest.png"><br>Banisher Priest</td></tr></tbody></table>
+<table><tbody><tr><th>Month</th><th>Period</th><th>Event Participation<br>Promo</th><th>Store Activity<br>Promo</th></tr><tr><td><a href="https://web.archive.org/web/20131202000000/http://community.wizards.com/content/blog/3956236#mopr">December<br>2013</a></td><td>Nov 27 - Jan 3</td><td><img alt="Greater Good" src="https://i.ormos.uk/68/c5/68c5f23334769627e89ae4a6f544eca2d31800fc7048d286af96cc960778937f.png"><br>Greater Good</td><td><img alt="Karador, Ghost Chieftain" src="https://i.ormos.uk/1b/f8/1bf8c945c7e660e73ee5f0d02b58a464ec974492b43528a96a9cd7a459c9fb37.png"><br>Karador, Ghost Chieftain<a id="january" name="january"></a></td></tr><tr><td><a href="https://web.archive.org/web/20131202000000/http://community.wizards.com/content/blog/4015526#mopr">January</a></td><td>Jan 3 - Jan 29</td><td><img alt="Riku of Two Reflections" src="https://i.ormos.uk/9c/3a/9c3a0ed8a74a43dcc036cfaeffbd71e462166540933a212bdecde83ea3068857.png"><br>Riku of the Two Reflections </td><td><img alt="Sin Collector" src="https://i.ormos.uk/ff/13/ff1326be40566a5538b10e42c00c9c77bd0c0904e084ce3b6a75fea27a39502c.png"><br>Sin Collector <a id="February" name="February"></a></td></tr><tr><td><a href="https://web.archive.org/web/20131202000000/http://community.wizards.com/content/blog/4023421#mopr">February</a></td><td>Jan 29 - Feb 26</td><td><img alt="Warleader's Helix" src="https://i.ormos.uk/c3/c6/c3c674bb77b2f604db2ab87183e91271afd6410e2299d6bbacc40ff658370e2e.png"><br>Warleader's Helix</td><td><img alt="Elvish Mystic" src="https://i.ormos.uk/9e/a3/9ea38546074549cfce7aade6a8eb4be5f5b95dd46ac7b144d3a03524cd6307ad.png"><br>Elvish Mystic</td></tr><tr><td><a href="https://web.archive.org/web/20131202000000/http://community.wizards.com/content/blog/4059186#mopr">March</a></td><td>Feb 26 - Mar 26</td><td><img alt="Warleader's Helix" src="https://i.ormos.uk/fa/bb/fabb237c2bbe8425cde89e205772a499a3ab70b36e1c682af79dde85c8056bb5.png"><br>Bident of Thassa</td><td><img alt="Elvish Mystic" src="https://i.ormos.uk/b4/82/b4826bb84bd8f633db72b299407b9cdfd8dbc4a5fd4ed5331189e070fcf521e2.png"><br>Banisher Priest</td></tr></tbody></table>
 
 Official Terms
 

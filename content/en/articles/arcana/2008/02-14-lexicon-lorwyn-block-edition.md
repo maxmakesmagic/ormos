@@ -220,7 +220,7 @@ Welcome to the *Lorwyn* Block edition of the [Lexicon](https://web.archive.org/w
 
 * * *
 
- ![Plover Knights](http://www.wizards.com/global/images/magic/general/Plover_Knights.jpg) 
+ ![Plover Knights](https://i.ormos.uk/96/44/96443c4dde89b9e3f7a3dd77cf52984f0ac4cbd3a473d7d3958b5960d15b70b0.jpg) 
 
 **plov•er**  
  *noun* 

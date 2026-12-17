@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/799.jpg)
+![](https://i.ormos.uk/66/35/66350e3f9ad425ab46b78c03251c19216cf392fd29f8d0438401fb3e11dc31df.jpg)
 
 In the last Team Pro Tour in Washington DC, Team Game Empire lost in the finals against Your Move Games. Now, Kurt Burgner (30), Alan Comer (31) and Brian Selden (19) are back together, but their situation has slightly changed as Brian has moved to Berkeley to study. "Back then we could play together. Now we don't play at all," Comer explains. 
 

@@ -93,7 +93,7 @@ render_recovery: []
 
 **Q:** "On May 22 while answering a question about **Magic** card backs Worth Wollpert hinted that the card backs were almost changed in *Arabian Nights*. Is that true, and are there any examples of what it would have looked like?"
 
-![The proposed Arabian Nights card backs](http://archive.wizards.com/global/images/mtgcom_askwizards_0604_pic1_en.jpg)
+![The proposed Arabian Nights card backs](https://i.ormos.uk/30/86/30868c0fb4d0b3af26edf73bad64c9d06cc859a5366daf28fdea3605b18f76a1.jpg)
 
 **A:** From **Devin Low**, **Magic** R&D:
 

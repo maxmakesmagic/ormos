@@ -57,7 +57,7 @@ render_recovery: []
 
 In addition to crowning the World Champion and the World Team Champions, World Championships closes out the Pro Tour season. That means that the races for Player of the Year and Rookie of the Year are finally decided, and the winners can look forward to a year of recognition and travel awards.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/a832.jpg"><br><i>Kai Budde, 2003 Player of the Year</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f1/b3/f1b3f7f38178d468ee7ca4038157637e4d096832d3bf47a6ea7cc231c16f8f64.jpg"><br><i>Kai Budde, 2003 Player of the Year</i></td></tr></tbody></table>
 
 Before we get to the actual unveiling, let's take a look back at how the season has shaped up.
 
@@ -67,7 +67,7 @@ That meant the Germans were setting the pace for the coming events. Then came Ho
 
 At Venice, Osyp Lebedowicz threw his hat in the ring, adding a Pro Tour victory to his already-solid season to join Maher, Gary and Baberowski in the hunt for Kai. Nicolai Herzog and William Jensen were moving up in the world, too. Still, they couldn't put up another mammoth performance, and at Yokohama Champion Mattias Jorstedt leapt into second place, twelve points behind Budde. That brought us to this weekend.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/a815.jpg"><br><i>Masashi Ooiso, 2003 Rookie of the Year</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/63/b2/63b229928e246d37661ee051f9df1c3e013ab94ed56e3284621bf195599580c1.jpg"><br><i>Masashi Ooiso, 2003 Rookie of the Year</i></td></tr></tbody></table>
 
 Well, it was all settled during the swiss rounds. Budde, making a run at Top 8, saw his nearest competitors for Player of the Year fall by the wayside, ensuring that he would three-peat the coveted title. Yes, another year of free flights and hotels at Pro Tours for everyone's favorite unstoppable German. Granted, this year's race was a lot closer than previous years. Perhaps Budde's getting complacent in his success.
 

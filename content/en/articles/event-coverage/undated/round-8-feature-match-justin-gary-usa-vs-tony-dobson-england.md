@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/880.jpg)
+![](https://i.ormos.uk/67/d3/67d3467eb222d9f9a8798ce4dbc56b447a7af7673adc5ec577b9f338c1a82dfd.jpg)
 
 After the players, the staff, and the judges had at least attempted to get a good night's sleep, everybody arrived at the Pro Tour site in the inner regions of the Hyatt Regency Chicago to see the top 96 players fight for a slot in the playoff. During the first round of the second day, seven Europeans and one lone American entered the feature match area to battle it out in front of eager spectators. The American was Justin Gary, and he was facing England's Tony Dobson. 
 
@@ -53,7 +53,7 @@ Justin played lands only during his first two turns, while Tony dropped a turn o
 
 Dobson used his Lieutenant to get a Lin Sivvi, Defiant Hero into play, and his following attack took Justin down to 17 life. So Justin decided it was time to cast a Wrath of God to get rid of the annoying rebels on the table. Dobson needed to get out more threats to keep up the pressure. First, he attempted to cast the Lin Sivvi he had been holding in his hand since the start of the game, but it was Counterspelled. But then he dropped a Chimeric Idol. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/879.jpg)
+![](https://i.ormos.uk/9b/da/9bdac18564e322ef15d0a5b46de9632de194518c17b8fbcb180150239708a3b9.jpg)
 
 Gary didn't have any answers to the Idol. He cast Accumulated Knowledge for two this time, but took three from the Idol. He cast another Accumulated Knowledge for three, but the Idol kept attacking him, knocking him lower and lower on life. Dobson attempted to play a Parallax Wave, but it was Counterspelled, but that didn't stop the Idol onslaught. Justin was down to one life only when he finally topdecked a Dismantling Blow. So when Dobson tried to attack for the kill, Justin cast his Dismantling Blow, and Dobson Sealed it in response to prevent Justin from drawing cards. 
 

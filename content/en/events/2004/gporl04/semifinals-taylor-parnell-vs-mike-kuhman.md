@@ -70,7 +70,7 @@ render_recovery:
   - Death Cloud
   occurrences: 15
 ---
-![](https://www.wizards.com/sideboard/images/gporl04/sf1_1.jpg)
+![](https://i.ormos.uk/b9/0f/b90f9ca55f20dd09777d412831bfbf41176757e94d46a004f2a72f676a4bc8dc.jpg)
 
 Taylor Parnell is a twenty-three year old student at the University of Cincinnati who's on vacation in Florida, and figured he'd swing by the GP to use his byes. He's attended two Pro Tours previously (both Extended formats), and has done surprisingly well this weekend with the only real rogue deck (D.C. Green) in the top 8. His opponent, Michael Kuhman, is a local Florida amateur who is pretty sure his rating was locked in the basement before this tournament, but no longer, as he was the last undefeated player in the tournament during the Swiss, and steamrolled his way through the quarterfinals and into the top 4.
 
@@ -78,7 +78,7 @@ The matchup was an interesting one, and one that hadn't been seen at all during 
 
 Turn 3 Arc-Slogger from Kuhman was the first play of the match, one Parnell countered with Troll Ascetic. A Furnace Whelp on turn 4 from Kuhman brought a new aerial threat, while Parnell played one of his *maindeck*Karstoderms on his own turn. Unfortunately for Parnell, he couldn't draw a source of black mana to cast the Echoing Decay in his hand, and a few Arc-Slogger activations plus a Seething Song-juiced Furnace Whelp ended the game.
 
-![](https://www.wizards.com/sideboard/images/gporl04/sf1_2.jpg)
+![](https://i.ormos.uk/57/8c/578c0e8340bce5e4f5fb47ac779a8060867d8ae320e41aeec46107ad7037b819.jpg)
 
 Parnell started off game 2 with a Tel-Jilad Chosen and Joiner Adept, cards that few would expect to see in the semifinals of any major tournament prior to this weekend.. Kuhman began game 2 with back-to-back Molten Rains plus a Flamebreak that killed a horde of elves, and finally a Seething Song into an Arc-Slogger. Parnell's deck delivered exactly zero answers, as with his Adepts destroyed, he never found a third black mana to Death Cloud and clear the board of threats, and consequently died without putting up too much of a fight. 
 

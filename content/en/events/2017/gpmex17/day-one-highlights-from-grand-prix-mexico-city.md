@@ -193,7 +193,7 @@ According to Grand Prix New Jersey 2017 Champion Corey Baumeister, "finding a go
 
 Owing to the presence of cards like [Aether Hub](https://web.archive.org/web/20170408000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Hub), [Attune with Aether](https://web.archive.org/web/20170408000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether), [Servant of the Conduit](https://web.archive.org/web/20170408000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit), [Prophetic Prism](https://web.archive.org/web/20170408000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Prism), [Renegade Map](https://web.archive.org/web/20170408000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renegade+Map), and various mana fixing options, splashing a third color is not difficult. In order to extract all the power from any given card pool, you'll likely want to play as many bombs as you can. In addition, some decks are in removal-light colors and may appreciate a touch of removal from a third color.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20170408000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20170408000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%27s+Pyrohelix)](https://web.archive.org/web/20170408000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Pyrohelix)
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: f37349506999915007aa9c29cc9b9d4926ad288d90a0a5a500a4ceb8b243f783
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a950.jpg)
+![](https://i.ormos.uk/08/27/08277effb98cc6c92f1abd1a4dc957f10ba8f3374f5628dbde5b88dcda676e5a.jpg)
 
 CMU/TOGIT member Craig Krempels has an outside shot of winning this year's Rookie of the Year race. It would involve a 1st or 2nd place finish this weekend and for Rookie race frontrunner Masashi Oiso to be abducted by aliens. Craig was playing a [Mirari's Wake](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) deck with [Exalted Angel](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel)s and [Decree of Justice](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice). 
 
@@ -90,7 +90,7 @@ Craig: "I'm pretty sure I would have won...awful Goblins."
 
 Matt opened with Piledrivers on turns two and three. When Craig tried [Moment's Peace](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace), Matt had the [Flaring Pain](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaring+Pain) at the ready. A post-attack Volcanic hammer was sent domeward and the New Jersey native fell to ten. He hopped back up to 12 on the basis of [Renewed Faith](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith) and killed the Piledriver with a [Wrath of God](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a952.jpg)
+![](https://i.ormos.uk/a3/e6/a3e67aff5e54e689842e0866fedf9f50f89198f1bb71d040e4c93606e7916c1a.jpg)
 
 Matt played deliberately and did some mental math. When it summed in his favor he acted quickly and played out a [Barbarian Ring](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Ring), [Sulfuric Vortex](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfuric+Vortex) and a [Goblin Sledder](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder). Craig slipped back to ten and faced-up an [Exalted Angel](https://web.archive.org/web/20030806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel). 
 

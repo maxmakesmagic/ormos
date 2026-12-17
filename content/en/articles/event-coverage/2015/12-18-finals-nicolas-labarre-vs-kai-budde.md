@@ -44,7 +44,7 @@ archive_source:
   sha256: e92b564e6ab2b4a85df8760ce25043e17a36340be8b99f4558a795848269848c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a857.jpg)*Nicolas Labarre and Kai Budde*
+![](https://i.ormos.uk/df/f9/dff9470d6221cbfb472c31ae852e6ee54546f4b7e91ebcbd5b979c413e9f44d3.jpg)*Nicolas Labarre and Kai Budde*
 
 ### Game 1
 

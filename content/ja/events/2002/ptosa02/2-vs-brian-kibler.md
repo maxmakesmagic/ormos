@@ -145,7 +145,7 @@ render_recovery:
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a930.jpg) 日本人注目の二回戦。
+![](https://i.ormos.uk/62/a0/62a05972ebde5c11c427a975823fc17a1a69a7a16ddc3d284e44684714f06831.jpg) 日本人注目の二回戦。
 
 絶好調、日本のエース石田 格に対するは、一回戦のフィーチャーマッチで Jon Finkelを下した Brian Kibler。
 
@@ -154,7 +154,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a928.jpg) お互いノーアクションの 5 ターン目、石田が放った《精神ヘドロ/Mind Sludge》がなんと通ってしまい、キブラーのハンドがゼロになってしまう。なんとか《激動/Upheaval》でリセットして建て直しを図るが、今度はリセット後に《ナントゥーコの影/Nantuko Shade》が火を吹く。なんとか除去に成功したものの、そｋに待っていたのは･･･そう、《ラクァタスのチャンピオン/Laquatus's Champion》だった。
+![](https://i.ormos.uk/3b/ff/3bffe5183fdb0c1e4a47a0778863aedc5f9fa1d3327dac976141a2933286ee23.jpg) お互いノーアクションの 5 ターン目、石田が放った《精神ヘドロ/Mind Sludge》がなんと通ってしまい、キブラーのハンドがゼロになってしまう。なんとか《激動/Upheaval》でリセットして建て直しを図るが、今度はリセット後に《ナントゥーコの影/Nantuko Shade》が火を吹く。なんとか除去に成功したものの、そｋに待っていたのは･･･そう、《ラクァタスのチャンピオン/Laquatus's Champion》だった。
 
 石田 wins
 
@@ -177,7 +177,7 @@ Kibler wins
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a929.jpg) 2 ターン目、石田が《汚れた契約/Tainted Pact》で《沼》を引き、さらに《陰謀団の貴重品室》とつないで、《魔性の教示者/Diabolic Tutor》から《催眠の悪鬼/Mesmeric Fiend》と手堅く進行。ここでカウンターが無いことを確認した石田、《精神ヘドロ》をキャストして一気に勝負に出る。  
+![](https://i.ormos.uk/64/72/6472ef88a703f7ef3b788ead2364ed57b3bef240042eb066bed302b92c43e71b.jpg) 2 ターン目、石田が《汚れた契約/Tainted Pact》で《沼》を引き、さらに《陰謀団の貴重品室》とつないで、《魔性の教示者/Diabolic Tutor》から《催眠の悪鬼/Mesmeric Fiend》と手堅く進行。ここでカウンターが無いことを確認した石田、《精神ヘドロ》をキャストして一気に勝負に出る。  
  《強制》を 3 回回すキブラー･･･しかし結局カウンターを引けず、すべてのハンドが墓地に落ちる。だが、《強制》さえあれば《激動》からまたひっくりかえせる･･･そんなキブラーの願いも、次ターンの《消えないこだま》でなんと 20 枚以上のライブラリーがリムーブされ勝負あり。
 
 最後は 2 体の《ラクァタスのチャンピオン》の登場により、一瞬にしてキブラーのライフは奪い去られた。

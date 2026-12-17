@@ -73,7 +73,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm11)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm11)
 
   
 [John Cuvelier  
@@ -89,7 +89,7 @@ Christian Calcano
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm13)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm13)
 
   
 [Paulo Vitor Damo da Rosa  
@@ -104,7 +104,7 @@ As Orrin Beasley and Christian Calcano sat down in the feature match area, they 
 
 "This is my first PT feature match!" Beasley confessed demurely, his voice slightly muffled by a splendid moustache that is so popular, it actually has its own Twitter account.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r12_beasley_calcano.jpg)
+![](https://i.ormos.uk/df/2e/df2e202220ec4e117621ecae5fcbff6e9c5c3b634a1de3f235da86e66b4c567b.jpg)
 
 *Orrin Beasley was hoping to sculpt a [Scapeshift](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) victory. His opponent, Christian Calcano, had other ideas with his Doran deck.* 
 
@@ -118,7 +118,7 @@ Beasley's [Peer Through Depths](https://web.archive.org/web/20121020000000/http:
 
 Calcano attacked, played a [Stirring Wildwood](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stirring+Wildwood), and summoned a second Confidant, while Beasley Peered through the Depths, finding a solitary [Remand](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), and sending two Sakura Tribe-Elders and a [Wood Elves](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) to the bottom of his deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r12_beasley.jpg)
+![](https://i.ormos.uk/4d/61/4d6196f41871afb8ad7133fd50c8bc63b43029b7967eb9a7bff261f0cb6aff82.jpg)
 
 *Beasley begins the land battle.* 
 
@@ -156,7 +156,7 @@ Beasley led game 3 with a [Breeding Pool](https://web.archive.org/web/2012102000
 
 "I know! It's exciting," he smiled.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r12_calcano.jpg)
+![](https://i.ormos.uk/15/7b/157be2e10f78d7a4be07cbd20e462f7c76c39103bc58c56566f8c31533a40028.jpg)
 
 *Calcano's deck does what its name implies: beats down with [Doran, the Siege Tower](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower).* 
 

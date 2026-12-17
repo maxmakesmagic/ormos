@@ -157,7 +157,7 @@ render_recovery:
   - Smokespew Invoker
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a946.jpg"><br><i>Hatman in his Round 9</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2c/d6/2cd6849938d47673a5001c999bec15f4735f587331b48ae9dac5f48472c02d11.jpg"><br><i>Hatman in his Round 9</i></td></tr></tbody></table>
 
 2 日目はブースタードラフトとなり、第 1 回戦目のフィーチャーマッチでは中村と信下がぶつかる。
 
@@ -192,7 +192,7 @@ render_recovery:
 
 《ワイアウッドの野人/Wirewood Savage》や変異クリーチャーでなんとかお茶を濁してみるが、圧倒的なマナ差で信下は展開し、《系図の石版/Slate of Ancestry》までキャスト。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a945.jpg"><br><i>Jun Nobushita in his Round 9</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/25/bf/25bf71f3a62cf5d589deee457933d1745d3493dbe7a6961f4130644ada9db42a.jpg"><br><i>Jun Nobushita in his Round 9</i></td></tr></tbody></table>
 
 その頃になってやっと中村が土地ゾーンに突入するのだが、信下の序盤に並べたクリーチャーの中に《幸運を祈る者/Wellwisher》がおり、既に信下のライフは 50 を超えていた。
 

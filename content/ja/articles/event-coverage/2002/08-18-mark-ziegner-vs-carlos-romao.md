@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a573.jpg)**Game 1**
+![](https://i.ormos.uk/66/ba/66ba62c0906d80c85b094ad26b9438c6a507096d74d4e49e80f1ccc59f61d5ff.jpg)**Game 1**
 
 　Romao 事故。
 
@@ -75,7 +75,7 @@ render_recovery:
 
 　ここから堂々を抜きさる。ならばと、Mark が使い魔・サイカトグと連続召喚するも手札に大量に抱えていた《チェイナーの布告/Chainer's Edict(TO)》で除去を試みる。だが、Mark もさすが。いつのまにか堂々を引き当てており、サイカを場に留まらせる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a578.jpg)　このまま殴られては死ぬと、Romao も願いながらサイカトグを場に。これが無事通り、なんとかにらみ合いの格好。
+![](https://i.ormos.uk/98/3b/983b177f0be333133a369b8718efb86911af1662dab71fc1d9f3fa131874097c.jpg)　このまま殴られては死ぬと、Romao も願いながらサイカトグを場に。これが無事通り、なんとかにらみ合いの格好。
 
 　ここまで耐えてきた頑張りに神が報いたのか趣旨変えをしたのか。Romao の引きが素晴らしい。強迫でただ一枚 Mark の手札に残されていた堂々を引きずりだすと、《狡猾な願い/Cunning Wish(JU)》からサイカトグで貪り喰った嘘か真かを強引に手札に。
 

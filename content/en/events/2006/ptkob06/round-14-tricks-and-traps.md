@@ -68,7 +68,7 @@ We're nearing the end of the road now. Both of these players are in spitting dis
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round14_Kitamaya.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kitamaya Maseya has a rough start.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/86/0e/860ee94c3304be653f9eab226bbb12197011070649bb2f580acdf6a70eb46d42.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kitamaya Maseya has a rough start.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Things started about as badly as they could for Kitamaya, as he mulliganed to a back-breaking four cards on the play. Despite the turn-zero Fugue, Kitamaya actually put up a fight with sequential morphs (Soul Collector and Fortune Thief). Unfortunately for Kitamaya, Kenji's draw was excellent. Looter *il*-Kor, Crookclaw Transmuter, and Stromcloud Djinn put Kenji squarely in the driver's seat. Too soon, Kitamaya was forced to rely on his Ali From Cairo clone, praying his opponent's black-blue deck couldn't find an answer to a 0/1 red creature. After Kitamaya tapped out to play Pardic Dragon, Kenji killed Kitamaya in style, with Ixidron giving him a morph-swarm kill. Whatever does the job!
 

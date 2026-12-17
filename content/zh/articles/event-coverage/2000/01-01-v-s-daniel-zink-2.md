@@ -44,7 +44,7 @@ archive_source:
   sha256: 5a250d357458fd9256ebce371df4fa8358b928713f041ce3bd755e6b968267a1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/687.jpg)
+![](https://i.ormos.uk/cd/40/cd4086e00ffa9f890095dded28543e33965357f7dacd190afda12faaca8ee88b.jpg)
 
 去年世界大賽時，陳望治由於簽證來不及辦理而錯失了參與盛會的良機；而今年他終於再度拿到世界大賽的席位，並參與了吉隆坡的亞洲大賽與本屆世界大賽。他希望自己的綠快套牌能夠高速將對手擊倒；而他相當年輕的對手，德國冠軍Daniel Zink則使用所有快攻牌的夢魘：純藍捐贈。到底是綠色的驚人爆發力能夠勝出，或者是藍色的戲法能夠迅速揭幕？
 

@@ -69,7 +69,7 @@ Farid Meraghni 1 – Antoine Menard 0
 
 **Sideboarding**
 
-![Call of the Herd](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+of+the+Herd)
+![Call of the Herd](https://i.ormos.uk/e5/7a/e57afb2e089a41e99b656eb1f17cea8ce6ad66831d626e53aea2f6fc0d42eb09.jpg)
 
 Farid took out all of his [Opposition](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition)s and [Squirrel Nest](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest)s for a fairly random collection of cards – 1 [Duress](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), 1 Centaur, 2 [Envelop](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop), 2 [Roar of the Wurm](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm) and [Quiet Speculation](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation), which was a very good plan as Antoine had brought in [Spellbane Centaur](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellbane+Centaur) and [Naturalize](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize).
 

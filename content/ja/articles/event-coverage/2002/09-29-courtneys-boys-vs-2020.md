@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a777.jpg)*Courtney's Boys***\[Courtney's Boys\]**  
+![](https://i.ormos.uk/e5/96/e5969371b7ebe89c36e91af5cff9143c6c67402cc23b2975a73723c627d5a0c1.jpg)*Courtney's Boys***\[Courtney's Boys\]**  
  A:Gary Wise  
  B:Neil Reeves  
  C:Robert Maher
@@ -101,7 +101,7 @@ render_recovery:
 **■Table:B**  
 **Neil Reeves vs. David Rood**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a778.jpg)*ダークホース、2020*　はっきり言って、2020 というチームはダークホースそのものだ。そんな中にあって、カナダ選手権 Top 8 入賞という戦歴を誇っている David Rood はエース格と考えてさしつかえないだろう。《栄光/[Glory](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory)》が印象的な素晴らしい青白デッキをドラフトした Rood にとって、このマッチアップは必勝を課されたものだった。しかしながら、テクニカルな青黒を縦横無尽にあやつる Reeves を前に苦戦を強いられ、スコアカウントは 1-1 となっていた。
+![](https://i.ormos.uk/ca/71/ca710fdfccef0187f2c42c777b29cb9bdc6aae5c0737799042a61cb0b887a0d4.jpg)*ダークホース、2020*　はっきり言って、2020 というチームはダークホースそのものだ。そんな中にあって、カナダ選手権 Top 8 入賞という戦歴を誇っている David Rood はエース格と考えてさしつかえないだろう。《栄光/[Glory](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory)》が印象的な素晴らしい青白デッキをドラフトした Rood にとって、このマッチアップは必勝を課されたものだった。しかしながら、テクニカルな青黒を縦横無尽にあやつる Reeves を前に苦戦を強いられ、スコアカウントは 1-1 となっていた。
 
 **Game 3**
 
@@ -113,7 +113,7 @@ render_recovery:
 
 　《エイヴンの魚捕り/[Aven Fisher](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fisher)》までが航空戦力に加わってしまうにおよんで、Reeves は手札に温存していた...というか《避難/[Shelter](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shelter)》のにおいを感じてなかなか打てずじまいという状態だった《病的な飢え/[Morbid Hunger](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morbid+Hunger)》をプレイせざるを得なくなった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a784.jpg)*準決勝 Courtney's Boys vs. 2020*　...そして、これはやはり《避難/[Shelter](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shelter)》されてしまう。  
+![](https://i.ormos.uk/c5/5d/c55d574576e285fd63c1f05f0b61ba5e7052966f007ed456d426748271fadb2f.jpg)*準決勝 Courtney's Boys vs. 2020*　...そして、これはやはり《避難/[Shelter](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shelter)》されてしまう。  
  　さらに、ここでキャントリップの1 ドローをめくった David Rood はここで「YES!!!」と雄叫びをあげた。そう、とどめとなる一枚へとアクセスするキーがライブラリーのトップに眠っていたのだ。
 
 　David Rood はプレイグラウンドにたたきつけるかのようにして《狡猾な願い/[Cunning Wish](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish)》をキャストし、ここで彼はサイドボードから《踏み外し/[Lead Astray](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lead+Astray)》を調達した。

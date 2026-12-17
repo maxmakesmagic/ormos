@@ -172,7 +172,7 @@ This card has been “given away” to the artifact world in the form of [Rackli
 
 **8\. IN THE EYE OF CHAOS** 
 
-![In the Eye of Chaos](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=In+the+Eye+of+Chaos)
+![In the Eye of Chaos](https://i.ormos.uk/e8/a8/e8a8baa2b2e6260235f9d25289f12f8088500e0064ffdd468073e9fde814d97a.jpg)
 
 While limited in scope (instants only), this may be an excellent card to have a few of as players start going [Radiate](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiate)-crazy for the next couple of months. This can be a powerful card; but any deck is going to have a “reactive” flavor that may not suit a larger multiplayer environment. My take here will be downplaying blue’s instant [Counterspell](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)s (which would cost more) and focusing on the permanents that provide counter protection.
 
@@ -200,7 +200,7 @@ The primary benefit to the sort of knowledge granted by [Revelation](https://web
 
 **6\. ARBORIA** 
 
-![Arboria](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arboria)
+![Arboria](https://i.ormos.uk/54/49/544927b45e8f682be0e11e3f8bbb2f2b8b70ee1905c94a57d65facc96d05f74c.jpg)
 
 This is where the real power cards start. [Arboria](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arboria) rewards those players who already have board position by making them impervious to attack. The fact that there are often other paths to victory present at any given group’s table (milling, burn, etc.) means that an [Arboria](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arboria) deck will have to pay careful attention to shutting and locking those doors. One single white card will suffice. (You could also use blue and [Deflection](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deflection)-style cards; but I’m trying to spread across multiple colors, here… and I just realized for the first time as I wrote this article that *none* of these enchant worlds is white.)
 
@@ -250,7 +250,7 @@ The Void is one of the ultimate slowdown cards, especially when played on turn t
 
 **3\. CONCORDANT CROSSROADS** 
 
-![Concordant Crossroads](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Concordant+Crossroads)
+![Concordant Crossroads](https://i.ormos.uk/6f/e5/6fe526b110957819440b7a751843c7246a7528a179fc7b46153cabef60770fbd.jpg)
 
 Who can pass up the chance to play four successive [Birds of Paradise](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) on turn two? (Or turn one, if you have a [Mox Diamond](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Diamond) or some such.) Okay, that may not sound impressive; but the [Thorn Elemental](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thorn+Elemental), [Pit Spawn](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pit+Spawn), [Shivan Hellkite](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Hellkite), [Serra Avatar](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avatar), or [Palinchron](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron) you hard-cast on turn three will get sufficient attention. Let’s set aside the practical considerations of how you’ll protect that early creature, and just dream for a while:
 
@@ -286,7 +286,7 @@ The original “[Wrath of God](https://web.archive.org/web/20020305000000/https:
 
 **1\. THE ABYSS** 
 
-![The Abyss](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Abyss)
+![The Abyss](https://i.ormos.uk/49/d2/49d2a8f130e3ab00991a1f8da6fa31a936ee986ec8de8fc06827062d739277e6.jpg)
 
 The classic control card. [The Abyss](https://web.archive.org/web/20020305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Abyss) is a natural fit with artifact creature decks, or creatureless decks…or three-color decks? Sure, why not? In fact, why not all three? Here’s a variant of a three-color, creatureless deck that my brother-in-law and I designed not long ago with, yes, artifact creatures:
 

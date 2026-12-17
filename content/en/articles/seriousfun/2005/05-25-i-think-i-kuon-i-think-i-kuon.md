@@ -98,7 +98,7 @@ When Rules Guru John Carter [went over](https://web.archive.org/web/200505250000
 
 ### Welcome Back To The Abyss
 
-![The Abyss](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Abyss)
+![The Abyss](https://i.ormos.uk/49/d2/49d2a8f130e3ab00991a1f8da6fa31a936ee986ec8de8fc06827062d739277e6.jpg)
 
 [Call to the Grave](https://web.archive.org/web/20050525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+the+Grave) was the last time a card came this close to reprinting the *Legends* classic, [The Abyss](https://web.archive.org/web/20050525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Abyss). [Call to the Grave](https://web.archive.org/web/20050525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+the+Grave) cost five. This costs three – and some way of killing three creatures.
 

@@ -164,7 +164,7 @@ Zoo is the one deck I would say is the most overrated right now. Almost every de
 
 **Gabe:** I like the blue decks. I haven't tested a whole lot, but that much I know. I'm with Gavin that Zoo doesn't impress me, and the mono-red decks are dangerous. It looks like Affinity is going to make a resurgence, too, so I'll have to get a good list together of that.
 
-![Blood Moon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)
+![Blood Moon](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)
 
 **Nathan:** Honolulu season? I really have no idea. I think Faeries and Elves are probably the strongest, and you have to watch out for Zoo, because it's going to be there. I personally really like the [Death Cloud](https://web.archive.org/web/20090109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) deck. And I think [Blood Moon](https://web.archive.org/web/20090109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) is a really good card in this format. Other than that, I have done little testing. I'll let you know when I invent that new combo deck that no one will be prepared for and everyone will be talking about. ;)
 

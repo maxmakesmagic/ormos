@@ -49,6 +49,6 @@ Your challenge this weekend is to make sense of a card pool that pulls you in a 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/activity/sbd_logo.jpg)
+![](https://i.ormos.uk/8f/57/8f57e4b08c8c1b3906874db03a9ee7479293d6a0548f61bfaa596063c7707abe.jpg)
 
-[![](http://media.wizards.com/legacy/magic/sealeddeckbuilder/assets/frontloader-previewths.jpg)](https://web.archive.org/web/20131201000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gptor13/day1)
+[![](https://i.ormos.uk/95/77/957759261be5ab7b031c7d13f1c8d8a1f25e195fe3fe1df87b66ffcfba7131b2.jpg)](https://web.archive.org/web/20131201000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gptor13/day1)

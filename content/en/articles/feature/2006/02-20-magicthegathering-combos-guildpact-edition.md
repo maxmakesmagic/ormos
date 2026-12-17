@@ -181,7 +181,7 @@ What? That's a *Ravnica* combo, not a *Guildpact* combo? I DON'T CARE!!!! If you
 
 And then there's the heartwarming story of Successful COMBO SECRETS Graduate Bran Dawri, who rose from being an illegal monkey egg smuggler all the way to a respectable comboteur, despite the nearly unbearable hardship of having to resort to illegally smuggling monkey eggs to pay the course tuition. He has found the COMBO SECRET of:
 
-![Sky Swallower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sky+Swallower)
+![Sky Swallower](https://i.ormos.uk/03/46/034618fdb84e4445b79a7509eb97aca99729ab4ca23d0904198eae65ca146bae.jpg)
 
 ## [Sky Swallower](https://web.archive.org/web/20060220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower) & [Balance](https://web.archive.org/web/20060220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance)
 

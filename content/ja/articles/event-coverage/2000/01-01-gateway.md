@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpfin01/930.jpg)
+![](https://i.ormos.uk/c0/15/c015db3f5c5ef9b9d07d14420ca4e5aefd97a30b38b3155d3d8b2db21c74916b.jpg)
 
 ### After Finals
 
@@ -135,7 +135,7 @@ render_recovery:
 
 ### 世界にも「機知外」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a997.jpg)
+![](https://i.ormos.uk/dd/ac/ddaca65d59878da87f2eef95b24daf7ef775b2066804b30ba1ecb99df722ae73.jpg)
 
 　蛇足になるが、日本では笹沼デッキと言ったほうがわかりやすいかもしれない《機知の戦い/Battle of Wits》デッキを真剣に選択していたプロプレイヤーも存在したことも記しておきたい。Matt Linde といえばコテコテのビートダウン系プレイヤーとして知られているものなのだが...果たしてどんな心境の変化があったのだろうか？
 

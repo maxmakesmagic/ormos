@@ -48,7 +48,7 @@ Once again, the tireless Scienticians here at Sideboard Online have tabulated an
 
 **Red-Green Beats – 36**
 
-![Grim Lavamancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Lavamancer)
+![Grim Lavamancer](https://i.ormos.uk/95/ad/95adf2b8e8ce61ec8853986b91befd0cbdeac4e363ba4ff16ac8bca3c020c4dc.jpg)
 
 The boogieman from three months ago is still going strong. Back then, Kai Budde lauded Red-Green Beats as Standard's Best Deck, and players were powerless before his word. Since that time the metagame may have become less single-minded in their sideboard hatred for the big beater, but everyone gives it respect. Still, players can't resist the combination of efficient threats and burn to clear a path. With [Flaring Pain](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaring+Pain) to catch Wake with its pants down, and [Phantom Centaur](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur)s that make [Psychatog](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) cry, it's no wonder that it's out in force. Add to that the "some games you just win" factor, and you have your most-represented deck.
 
@@ -94,7 +94,7 @@ Also known as "Dark Slide", this deck sports some control elements, as well as [
 
 **Blue-Green Threshold – 3**
 
-![Nimble Mongoose](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nimble+Mongoose)
+![Nimble Mongoose](https://i.ormos.uk/54/5b/545b79c5638c4fde768793acc0457332584b2a318764fff1dde1857d51050d8e.jpg)
 
 Madness's unsung cousin, this deck takes full advantage of [Nimble Mongoose](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose).
 

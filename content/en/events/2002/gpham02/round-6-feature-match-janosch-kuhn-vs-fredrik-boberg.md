@@ -78,7 +78,7 @@ render_recovery:
   - Gravedigger
   occurrences: 37
 ---
-![](http://www.wizards.com/%20/sideboard/images/gpham02/950.jpg)
+![](https://i.ormos.uk/0f/a6/0fa6fa9ce55c14e48ddb534ac3d98f991e2444e2c2446afeb3e6e5c2cbda745d.jpg)
 
 Janosch Kühn is one of many solid German players. He has two World Championship top 8’s to his credit, one in 1997 the other in 2000. His opponent Fredrick Boberg has travelled down from Sweden and is already qualified for PT Houston. Both are on four wins and a draw.
 
@@ -92,7 +92,7 @@ A Rancid Earth provided the nail in the coffin.
 
 Kühn 1-0 Boberg
 
-![](http://www.wizards.com/sideboard/images/gpham02/951.jpg)
+![](https://i.ormos.uk/7c/7d/7c7dcea9b47399660016abf5b9a9ecccb919f31cc0d45f51331aad15e338feb9.jpg)
 
 Boberg started game two with two Krosan Verge while Kühn came roaring out of the gates with a Nantuko Shade and Rancid Earth, although a Verge soon wiped out that deficit. The next turn Kühn attacked for three with the Shade and then sat on his remaining land to Syncopate any possible Wake.
 
@@ -104,7 +104,7 @@ Aether Burst on the Shade bought a turn. It wasn’t getting any better though a
 
 Crush of Wurms looked really fancy but didn’t really achieve much. All three together took down the Shade at the cost of one Wurm and an Edict reduced their number again while Kühn simply replaced the Shade with another from his hand.
 
-![](http://www.wizards.com/sideboard/images/gpham02/952.jpg) Quiet Speculation for Moment's Peace and then Bearscape looked like they might possibly provide an out for the Swede. Kühn was holding another Syncopate but Boberg managed to avoid losing to that as he used Bearscape to make two bears instead. One kept the Shade busy while the other mauled a Fiend to get his Aether Burst back. Only temporarily as Kühn fetched it straight back with a Gravedigger.
+![](https://i.ormos.uk/1e/70/1e700252ce69c0d2e1765587494272134733e65fa987559c1118a8a58dc4a461.jpg) Quiet Speculation for Moment's Peace and then Bearscape looked like they might possibly provide an out for the Swede. Kühn was holding another Syncopate but Boberg managed to avoid losing to that as he used Bearscape to make two bears instead. One kept the Shade busy while the other mauled a Fiend to get his Aether Burst back. Only temporarily as Kühn fetched it straight back with a Gravedigger.
 
 The Digger heroically dived in front of the one remaining wurm while Boberg was forced to flash back Peace to buy another turn. Kühn just kept turning up the heat. Another Infiltrator, Braids. All too much for the hapless Swede.
 

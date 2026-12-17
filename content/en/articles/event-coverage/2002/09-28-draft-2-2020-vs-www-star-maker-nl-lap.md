@@ -46,7 +46,7 @@ render_recovery: []
 ---
 <table><tbody><tr><td>2020</td><td><a href="http://www.star-maker.nl/lap">www.star-maker.nl/lap</a></td></tr><tr><td>Steven Wolfman</td><td>Frank Karsten</td></tr><tr><td>David Rood</td><td>Victor van den Broek</td></tr><tr><td>Elijah Pollock</td><td>Jelger Wiegersma</td></tr></tbody></table>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a868.jpg)
+![](https://i.ormos.uk/e2/d1/e2d1f8812901bee24c8b360b9c06ea14c6422d6dda71f4c682e314f264117a12.jpg)
 
 Both of these teams, from Canada and The Netherlands respectively, came into this draft at a strong 6-1.
 
@@ -69,7 +69,7 @@ Pollock's pack provided a second [Overrun](https://web.archive.org/web/200209280
 **Rood:** Also, their first picks were blue, and if they took the [Psychatog](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) there's no way for all of them to play blue without splashing. So we figured if they have to splash that's fine, and we'd rather have the [Whispering Shade](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispering+Shade).  
 **Pollock:** He took black to go into his normal seat. I took [Werebear](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear). Basically, we have a set plan and since the first two guys took blue cards there's no way that we can know what they're going to be playing at that point.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a870.jpg)**Sideboard:** So you'd rather stay with the plan as far as the seating goes instead of just taking the better card.  
+![](https://i.ormos.uk/7b/47/7b47df60083d652929eec0952df362a7d51d607eff0814f8e7fa3363a3038203.jpg)**Sideboard:** So you'd rather stay with the plan as far as the seating goes instead of just taking the better card.  
 **Pollock:** The majority of the time. If they're in something that will give us a big advantage to switch around, then we'll try to change our plan. 
 
 **Sideboard:**[Psychatog](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) is a card that I don't see passed too often.  

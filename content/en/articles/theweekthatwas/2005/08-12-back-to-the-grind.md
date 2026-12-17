@@ -98,7 +98,7 @@ Historically if there is a big name and "some guy" in the Top 8 of U.S. National
 
 That is not entirely true… by the time Jon was part of the winning U.S. National team at Worlds 1998, he had already accomplished quite a bit. It was during the previous year's Nationals that Jon first drew attention as a serious future star, even though he fell one match shy of making the Top 8 that year. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/708.jpg)*Eugene Harvey was once a 'some guy' at U.S. Nationals.*Jon got into Nationals that year via the “meatgrinders” – the unpleasant name for the single-elimination tournaments that take place on-site the day before each National Championship. After grinding in with his blue-white deck Jon went on to sweep the draft portion of the competition.
+![](https://i.ormos.uk/85/76/857667f328f9f3b015e638208ae31fa40f4dd3a27651ee48c7e46acbedfa7834.jpg)*Eugene Harvey was once a 'some guy' at U.S. Nationals.*Jon got into Nationals that year via the “meatgrinders” – the unpleasant name for the single-elimination tournaments that take place on-site the day before each National Championship. After grinding in with his blue-white deck Jon went on to sweep the draft portion of the competition.
 
 I think that might have been the first year that Grinders were incorporated into the Nationals schedule, which makes Jon one of the first players to ever accomplish that feat. One of the most recent players to accomplish that is Mike McGee, who was one of four players to earn a berth at this year's event via the midnight meat grinder Wednesday night. 
 

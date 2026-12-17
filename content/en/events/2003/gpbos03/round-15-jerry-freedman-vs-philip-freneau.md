@@ -88,7 +88,7 @@ render_recovery:
 ---
 This is it. Fourteen rounds, two days and countless stories later, these two players meet in the final round of Swiss with Top 8 on the line. Freedman is using black-green-red, while Freneau is with blue-red. Despite the fact that mistakes here would be the most costly, both players kept a brisk pace of play.
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a907.jpg) Mistform Dreamer followed by Mistform Wall by Freneau set the pace of the match. With the Dreamer racing through the air, Freedman played a Noxious Ghoul to clip its wings. Glintwing Invoker came to replace the Dreamer, although it would be quite some time before the Invoker would reach its full power. The Ghoul attacked, coaxing the Wall to block, but Freneau wouldn’t bite. That left Freedman’s mana open to play a Symbiotic Beast, which was enough to take down the Wall. Things were starting to go downhill for Freneau. Lapsing into thought, he considered his options, eventually settling keeping Freedman in the dark, with a morph creature, although one could smell an Echo Tracer lying beneath. Not to be outdone, Freedman made a morph of his own, and sent the crew in. The Invoker and Mistform Wall double-blocked the Noxious Ghoul in case of tricks like Primal Boost. Freedman flipped his morph to show Patron of the Wild, and Freneau flipped over Echo Tracer.
+![](https://i.ormos.uk/04/c3/04c36bea8b09ecb4f79361b0bffd117e87082b49ccdcd5ae7d22dff520a91d53.jpg) Mistform Dreamer followed by Mistform Wall by Freneau set the pace of the match. With the Dreamer racing through the air, Freedman played a Noxious Ghoul to clip its wings. Glintwing Invoker came to replace the Dreamer, although it would be quite some time before the Invoker would reach its full power. The Ghoul attacked, coaxing the Wall to block, but Freneau wouldn’t bite. That left Freedman’s mana open to play a Symbiotic Beast, which was enough to take down the Wall. Things were starting to go downhill for Freneau. Lapsing into thought, he considered his options, eventually settling keeping Freedman in the dark, with a morph creature, although one could smell an Echo Tracer lying beneath. Not to be outdone, Freedman made a morph of his own, and sent the crew in. The Invoker and Mistform Wall double-blocked the Noxious Ghoul in case of tricks like Primal Boost. Freedman flipped his morph to show Patron of the Wild, and Freneau flipped over Echo Tracer.
 
 Maybe things were more predictable than people thought they were.
 
@@ -104,7 +104,7 @@ The Husk swung yet again. This time, a newly summoned morph took one for the tea
 
 Freneau 1 – Freedman 0
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a910.jpg)
+![](https://i.ormos.uk/a5/c0/a5c0b32d0e8194386e2080663e6999c52ed2dae2aaf86225f5d1525c9777a679.jpg)
 
 With the Top 8 seat slipping away from Freedman’s grasp, this was no time to joke around. An uneasy silence settled over the table. Neither player spoke a word in between games, and even the spectators followed suit in this silence. Choosing to play first, Freedman’s hand was not what he wanted- three Swamps and a fist of non-black spells (with the exception of a lone Thrashing Mudspawn). He sent it back to get a fresh new hand that was only slightly better. Peeling the third land that he needed for a Nantuko Husk, things started to look up. Then Freedman’s face fell when Freneau opened with a Sparksmith, but luckily did not have the second goblin to kill Freedman’s morph. Freneau cycled a Choking Tethers in an attempt to bring his Sparksmith online, while Freedman opted to race, playing out a second secret agent.
 
@@ -116,7 +116,7 @@ Things weren’t so clear and cut however. In response to the Nantuko Husk’s a
 
 Freedman played out a Wirewood Herald, Threatening to fetch a Symbiotic Elf to make things a little bit more interesting with the Husk. Freneau’s only response to that was to play out a second Macetail Hystrodon, Threatening the Husk with eight, full points of first-striking damage. That was obviously enough to deter an attack from Freedman, who then opted to sacrifice his Herald first, which fetched a Tribal Forcemage instead of the Symbiotic Elf. The situation still was not fantastic for Freneau, although the scales were slowly tipping.
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a911.jpg)
+![](https://i.ormos.uk/17/a0/17a02fac31a0f341225563554a8590dbf22fbbf8b76ab8903880453861afaffa.jpg)
 
 Freedman made a morph (Guess what), and sent everything in. The Hystrodons blocked an Insect and a Husk, to which the Forcemage was flipped over, giving all Insects +2/+2 and trample. I personally wonder why Freedman did not then sacrifice the Forcemage to the Nantuko Husk to put lethal damage on the stack, but I guess he felt that reducing Freneau down to one life was enough. Freneau sent in his Seaswift, knocking Freedman down to seven. The third Choking Tethers of the match bought Freneau an extra turn, but nothing came up. Choosing to save time, Freneau conceded the game, saying “Neither one of us wants a draw out of this.”
 

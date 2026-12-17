@@ -66,7 +66,7 @@ Remie 1-0 Baberowski
 
 ### Game 2
 
-![Battering Craghorn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battering+Craghorn)
+![Battering Craghorn](https://i.ormos.uk/52/3c/523c2d8a98ba5675d6364a14049850e6b0d1364a17a2bbb728af494ec283f811.jpg)
 
 This time the German player found two plains, only for his [White Knight](https://web.archive.org/web/20030412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) to be shocked into the graveyard. A surprise [Battering Craghorn](https://web.archive.org/web/20030412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battering+Craghorn) took down Baberowski's next creature – a [Starlight Invoker](https://web.archive.org/web/20030412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starlight+Invoker). [Erratic Explosion](https://web.archive.org/web/20030412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion) took care of a [Dive Bomber](https://web.archive.org/web/20030412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber).
 

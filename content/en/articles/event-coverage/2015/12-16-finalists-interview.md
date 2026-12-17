@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/175.jpg)
+![](https://i.ormos.uk/ad/d3/add37e6c29e3fb841c69026fcbd37a6f3733c438c4f093cd5aa2ad8b17d1d276.jpg)
 
 Noah Boeken got his international breakthrough when he became the 2000 European Champion. But since then he has had a lot of strong results, including a top 8 performance in Grand Prix Manchester. And when he got a second chance at the Invasion limited format in the capital of Finland, 'Broken Boeken' went all the way to become the Grand Prix Helsinki Champion. "It felt good and it was fun," Noah smiles after taking home 2400 dollars and six Pro Tour points. 
 

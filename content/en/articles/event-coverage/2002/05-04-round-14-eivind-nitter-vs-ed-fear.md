@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a759.jpg)
+![](https://i.ormos.uk/7e/62/7e62eee1456b3f401cf7889b0490fb92ce20a0c7a580122e0cef5903955db3bf.jpg)
 
 Neither of these players has made a Pro Tour Top 8. Norway's Eivind Nitter has a more impressive resume – two Grand Prix Top 8's and a European Championship win. But Ed Fear is what we in the business call a "personality" – he talks the talk, and now he needs to walk the walk. Fear, fresh off a one-year DCI suspension for some shady goings-on at Pro Tour – Chicago, is in the spotlight once again, but this time for good reasons.
 
@@ -97,7 +97,7 @@ Fear: "I went to the Chris Benafel School of Stalling."
 
 Nitter started off very slowly – a turn three [Hypochondria](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypochondria) and a turn 4 [Repel](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repel) on Fear's [Aven Fisher](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fisher). He then [Syncopate](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate)d the Fisher when Fear tried to re-deploy it, and [Firebolt](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt)ed a [Cabal Torturer](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Torturer). On turn six, he put out everyone's favorite 3/3 flier, [Aven Windreader](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Windreader).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a774.jpg)
+![](https://i.ormos.uk/b7/30/b7304d2dee135f62fc547ac95c4467d49599504e65a4e1443427c2eae3ae5562.jpg)
 
 On Fear's turn he tapped four mana and announced his spell: "You know what's better than Windreader? [Concentrate](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concentrate)."
 

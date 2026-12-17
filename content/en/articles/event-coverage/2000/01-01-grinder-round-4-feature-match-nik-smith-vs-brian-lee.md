@@ -44,7 +44,7 @@ archive_source:
   sha256: daa49ab160ba6e51ab421c2cc9e3850e3f898e04c6017f399406061c68a1229e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/993.jpg)
+![](https://i.ormos.uk/41/92/4192a73a905dbd4d23854b2f64ea076bf707e963b5611c929cb926b4aedeb42a.jpg)
 
 Having fought through the first 3 rounds, these two faced off with the winner finishing in the top 4 and gaining a birth into Nationals tomorrow. With both players playing Nether-Haups, 2 of the 3 in the top 8. The match up was fast and furious, as the two fought for control of the others Nether Spirit.
 

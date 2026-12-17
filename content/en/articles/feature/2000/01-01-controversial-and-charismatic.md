@@ -61,7 +61,7 @@ archive_source:
   sha256: 672a0b271cba6ba8bddf83a9a486c3496fb21348b170c464b2e8f4fcb690b133
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/USNAT00/images/LongInterview.jpg)
+![](https://i.ormos.uk/8a/6a/8a6a9f175a96be436fe225cc959659e381be0c6b0b82a74693e02837c8349004.jpg)
 
 Michael Long is a controversial player. Over the course of the years, he has gained a reputation that few players can match. Stories are told about him and for example the infamous Cadaverous Bloom on his chair, and he was recently disqualified from the US Draft Challenge at the U.S. Nationals. Still, most of what you hear about him are rumours or fractions told by someone else. What is Michael's own side of the story?
 

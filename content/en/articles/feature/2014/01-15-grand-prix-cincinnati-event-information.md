@@ -104,7 +104,7 @@ There will be no Saturday registration for this event.
 Many Grand Prix offer additional services to participants, such as Sleep-In Specials and VIP packages. Sleep-In Specials allow players with byes to skip the player meeting on Saturday and arrive shortly before their first round begins. VIP packages provide various perks such as complimentary bottled water, special seating, and exclusive artist signings. Details of these services vary from event to event; please check the organizer's site for specifics.
 
   
-![](http://wizards.com//mtg/images/daily/events/promo/batterskull.jpg)
+![](https://i.ormos.uk/fc/56/fc56e675557ef92063e8a461daf557e6f3a3d37fbcfde13eb0f38c6849cd8ccb.jpg)
 
 [Professional Event Services](http://www.professional-events.com/) is proud to present Grand Prix Cincinnati 2014! 
 
@@ -120,7 +120,7 @@ Prominent **Magic** artists Steve Prescott and Christopher Moeller will both be 
 
 *The first 600 players to register on Friday, along with all VIP registrants, will each receive an event-exclusive playmat with art by Steve Prescott.*
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/ggslive.png"></td><td></td><td> Follow live streaming video coverage of Grand Prix Cincinnati at <a href="https://web.archive.org/web/20140115000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a>, <a href="http://www.ggslive.com/">ggslive.com</a>, and <a href="http://www.twitch.tv/magic">Twitch.tv</a> with Marshall Sutcliffe, Pro Tour Hall of Famer Randy Buehler, Jacob van Lunen, Rashad Miller, and Rusty Kubis. The live video stream will start at approximately 12:30 p.m. local time / 5:30 p.m. GMT. </td><td><a href="http://www.twitch.tv/magic"><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></a></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/ggslive.png"></td><td></td><td> Follow live streaming video coverage of Grand Prix Cincinnati at <a href="https://web.archive.org/web/20140115000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a>, <a href="http://www.ggslive.com/">ggslive.com</a>, and <a href="http://www.twitch.tv/magic">Twitch.tv</a> with Marshall Sutcliffe, Pro Tour Hall of Famer Randy Buehler, Jacob van Lunen, Rashad Miller, and Rusty Kubis. The live video stream will start at approximately 12:30 p.m. local time / 5:30 p.m. GMT. </td><td><a href="http://www.twitch.tv/magic"><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></a></td></tr></tbody></table>
 
   
 
@@ -209,7 +209,7 @@ Other Grand Prix Cincinnati Trials will be run at WPN locations in the weeks lea
 
 Find a Trial Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Byes earned through Planeswalker Points are calculated using the Planeswalker Point totals from all reported events as of the Wednesday immediately before the Grand Prix. (For Grand Prix Cincinnati, the cutoff date will be March 19th.) Points earned in tournaments held at the Grand Prix event site do not count toward earned byes at that Grand Prix. Byes will be given to players in the Grand Prix based on the following criteria: 
 

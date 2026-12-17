@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Alex Shvartsman* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/118.jpg)
+![](https://i.ormos.uk/22/9e/229e2dcff960d8c37698ac56a9ff0763ff731aea4a999a2258165fce1dc94c2d.jpg)
 
 In the final round of day 1 American Zvi Mowshowitz met Norwegian Nicolai Herzog. Both are very well known on the Pro Tour. Herzog is a one time European Champion who also has a Worlds top 8 finish. Zvi Mowshowitz's top tournament finish was top 4 at Pro Tour: New York and he is also well known as a top deck designer and a Magic columnist. 
 
@@ -66,7 +66,7 @@ At this point Herzog top-decked Harrow. It was an excellent draw at the moment. 
 
 Second game did not go well for the American. He kept a two-land hand and did not draw the third land for six turns. Herzog mulliganed but came out of that nicely, developing quick offense and taking Zvi down before he could recover from his poor draw. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/125.jpg)
+![](https://i.ormos.uk/c1/d2/c1d267b3ed6735ce5a6235153ed961ff52b017bfc58f5bd40f1618aa30538a45.jpg)
 
 Final game saw Herzog take another mulligan and keep a hand of six lands and a Prohibit. Mowshowitz opened with a Kavu Scout, which was 3/2 as he drew all of his colors early this time. 
 

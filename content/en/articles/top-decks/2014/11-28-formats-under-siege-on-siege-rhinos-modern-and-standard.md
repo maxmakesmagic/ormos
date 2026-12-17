@@ -415,7 +415,7 @@ This is the most traditional Pod list in the Top 8, which goes to show that the 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana%20of%20the%20Veil)](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%20of%20the%20Veil)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege%20Rhino)](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege%20Rhino)
 

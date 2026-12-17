@@ -72,12 +72,12 @@ As a bonus, download this screen saver that compiles the other five [Adult Swim 
 
 ### Wallpaper
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_922_pic1_en.jpg)
+![](https://i.ormos.uk/4f/20/4f20049feae7a0cd83f35e98c99fa341d0248afbdaead47c97c61d21d29cf0d9.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AutochthonWurm_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AutochthonWurm_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AutochthonWurm_800x600.jpg)
 
-![Autochthon Wurm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Autochthon+Wurm)
+![Autochthon Wurm](https://i.ormos.uk/88/dc/88dc8a1c3ced4f6c995da35305b2335a7841c9b99781946205989e57436d0402.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20051007000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

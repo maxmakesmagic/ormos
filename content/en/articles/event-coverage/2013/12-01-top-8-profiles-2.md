@@ -45,7 +45,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/manfield_top8.jpg)
+![](https://i.ormos.uk/c1/2d/c12d4effaa326b310430e8842ce2eb9fa77b14bc30ddfc594bea46fab2c36978.jpg)
 
 ### Seth Manfield
 
@@ -71,7 +71,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/jensen_top8.jpg)
+![](https://i.ormos.uk/ea/78/ea78552e7c10e79777421920ee96be0383a904e8a2f06a7f902fb24228cbecb4.jpg)
 
 ### William Jensen
 
@@ -97,7 +97,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/ogreenc_top8.jpg)
+![](https://i.ormos.uk/d9/8b/d98b66d788ce6d2b6e98245059eb9243310766f7efa7228c1e30feba81b0f3c3.jpg)
 
 ### Greg Ogreenc
 
@@ -123,7 +123,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/kraupa_top8.jpg)
+![](https://i.ormos.uk/1b/d3/1bd3ea3fb553f48e8a1a8a0a6f32d2e928f959aa4e2e7aa579789732a6634674.jpg)
 
 ### Richard Kraupa
 
@@ -149,7 +149,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/moir_top8.jpg)
+![](https://i.ormos.uk/19/0d/190d64f4c739c11d988fb700242f9e63703496a76451de7dd782bf6b3a582679.jpg)
 
 ### Ben Moir
 
@@ -175,7 +175,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/lax_top8.jpg)
+![](https://i.ormos.uk/59/ed/59ed6eb591e6b7d85691d746f5b8c58dc964b257a71630a1133ab0b6a821ec4c.jpg)
 
 ### Ari Lax
 
@@ -201,7 +201,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/smith_top8.jpg)
+![](https://i.ormos.uk/cd/ef/cdefa34a0ad799ed2c06542b72e325c2445e3e9758b1f16d554e2ebcab815d06.jpg)
 
 ### Robert Smith
 
@@ -227,7 +227,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/magalhaes_top8.jpg)
+![](https://i.ormos.uk/4d/7e/4d7e441dfecd3b113408ab382b9b8009bcddee5f0a6c50fdeaf09b703c386108.jpg)
 
 ### Edgar Magalhaes
 

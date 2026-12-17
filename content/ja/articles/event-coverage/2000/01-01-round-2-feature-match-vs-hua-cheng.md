@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/990.jpg)
+![](https://i.ormos.uk/90/79/9079bc26242e1b5642115160c86d9c9701231651ba4fb4d242c2f5f2f99d58b4.jpg)
 
 Team John の、いや Panzer Hunters の安藤玲二が当然のごとく Featuring された。 彼が今回選択したのは今やオーソドックスと言ってしまえそうな Steroid タッチ Blue。Fire/Ice や [Prophetic Bolt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) といった強力なスペルのサポートを受けたビートダウンデッキである。
 
@@ -61,7 +61,7 @@ Hua, Chang はいわゆるドロマーカラーの Neo Solution を選択して�
 
 [Spectral Lynx](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Lynx) 2 体を前に、[Blurred Mongoose](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blurred+Mongoose) 1体で足踏み状態の安藤玲二。マナの絶対数が思わしくないのだ。しかし Hua も青マナに恵まれない展開であり、[Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) やら [Absorb](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb) やらがハンドで悶々と燻っているのだった。[Kavu Titan](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan) をノンキッカーで戦線に加え、総攻撃の為の陣容を整えた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/989.jpg)
+![](https://i.ormos.uk/da/da/dada356b6ae09d8e0d5fb050f0936a71c489426ea16b90548da181f9a34ad9d0.jpg)
 
 安藤玲二は [Skizzik](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik) を Kicker で召喚して一気に大攻勢。 [Flametongue Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) によって Lynx のうちの片方を戦線から一時的に退かせつつ（再生したのだが、それにもペインランドからの黒マナを注がねばならなかった・・・）の強引な全員突撃。
 
@@ -73,7 +73,7 @@ Hua, Chang はいわゆるドロマーカラーの Neo Solution を選択して�
 
 気合を入れなおして初手をめくった Hua。 2 ターン目に [Gerrard's Verdict](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Verdict) を打つことが出来ると言う何とも魅力的なハンド。・・・ただ、青マナ最序盤を耐えうるサイズのクリーチャーがいなかったのである。Hua をこれをノータイムでキープし、嬉々として開幕 2 ターン目に安藤に [hymn to tourach](https://web.archive.org/web/20000101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=hymn%2Bto%2Btourach) よろしく [Gerrard's Verdict](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Verdict)。Hymn よろしくここで安藤にとってのキーカードを叩き落せたなら話は違っていたかもしれないが、安藤は苦笑しつつ 2 枚の [Meteor Storm](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meteor+Storm) を Discard。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/988.jpg)
+![](https://i.ormos.uk/cd/a8/cda8ff7ccb2c7b6503b7f6772bd58b7c54b9467be4e15507904b91c612148c7b.jpg)
 
 安藤は [Thornscape Familiar](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Familiar) からの [Raging Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Kavu) という王道ビートダウンパターンを披露しつつ、さらなる Familiar と [Kavu Titan](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan) を戦列に加え、ギャラリーの桧垣などは 「公開処刑だよね」とこぼしていたものだ。
 

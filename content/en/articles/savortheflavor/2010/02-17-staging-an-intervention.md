@@ -89,13 +89,13 @@ But first I want to introduce you to two artists you'll meet at [Pro Tour–San 
 
 **Jason, what inspired you to become an artist, and why specifically a fantasy artist?**
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_jason.jpg)
+![](https://i.ormos.uk/b8/15/b815e4febf479a6b30eb701b2630cf91c1a688e6d369ffb6e64474c6d3efc13c.jpg)
 
 > As far as I can remember, I was always drawing and had an imaginative brain. My parents use to come back home each day from work with a small stack of papers for me to draw on, which was equal to the value of a pint of chocolate ice cream as a kid. I would run back to my room, grab whatever pencils I could find, and scribble away. 
 > 
 > My biggest influence and introduction to fantasy art was playing [**Damp;D**](https://web.archive.org/web/20100217000000/http://archive.wizards.com/dnd) at the age of 12. My older brother was responsible for opening such doors ... I'll never forget that. I was surrounded by a good group of people that played religiously every weekend and were avid junkies like myself about the game, the art within the modules, and the books. On a given day, my bedroom floor was usually scattered with papers, pencils, some stale Doritos, cans of [Mountain](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) Dew, and my favorite book, the *Monster Manual*. Cannot count how many times I drew every creature in that book and often tried to imagine my own beasts. It's been a lasting effect that has never left me and still till this day, I fill every sketchbook that I have with my own monster designs and daydream about how they maul their helpless feeble prey.
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_crypt.jpg)
+![](https://i.ormos.uk/23/ce/23ce1b4ad756ea0685b517b52a5d3339836839c6855c3b80d0d9e9279f04636c.jpg)
 
 [Crypt of Agadeem](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+of+Agadeem) | Art by [Jason Felix](https://web.archive.org/web/20100217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5B%22Jason%20Felix%22%5D)
 
@@ -107,7 +107,7 @@ But first I want to introduce you to two artists you'll meet at [Pro Tour–San 
 
 > Seems that my style of artwork and subject matter lends itself well to the darker side of things for **Magic**. Black always has a spot in my heart because it's a comfortable area to explore where the subject matter can be a bit more edgy.
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_ob.jpg)
+![](https://i.ormos.uk/43/fe/43fe786d378d2ac2523dbe60f15db0a3e46ea61698e41c67814e9ab38ae62960.jpg)
 
 [Ob Nixilis, the Fallen](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis%2C+the+Fallen) | Art by [Jason Felix](https://web.archive.org/web/20100217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5B%22Jason%20Felix%22%5D)
 
@@ -115,13 +115,13 @@ But first I want to introduce you to two artists you'll meet at [Pro Tour–San 
 
 > I have a website ([www.jasonfelix.com](https://web.archive.org/web/20100217000000/https://magic.wizards.com/en/articles/archive/savor-flavor/www.jasonfelix.com)) that hosts a variety of artwork that I have done over the years for **Magic**, video games, movies, book covers, animations, and personal projects such as my first art book, titled [*Salvaged: The Art of Jason Felix*](http://www.jasonfelix.com/shop.htm). Yeah! I always try to learn and try new things .... It's kinda crazy and cool at the same time. Hope you like what you see and thanks for playing and supporting **Magic**!
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_quag.jpg)
+![](https://i.ormos.uk/7b/2b/7b2bb421d30773940c174663bde989156c858f2e21dd675a99d3dcce367e7d25.jpg)
 
 [Quag Vampires](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag+Vampires) | Art by [Jason Felix](https://web.archive.org/web/20100217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5B%22Jason%20Felix%22%5D)
 
 **Thanks, Jason!**
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_rk.jpg)
+![](https://i.ormos.uk/f8/db/f8db546d53b668a4d0e348829cdb4ffa4a6ecf7312e30100d3f80b41b956a9fe.jpg)
 
 The other artist celeb you can meet at PT San Diego is a true master of the **Magic** art world, the inimitable [**rk post**](https://web.archive.org/web/20100217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5b%22rk+post%22%5d). I asked him the same questions.
 
@@ -131,7 +131,7 @@ The other artist celeb you can meet at PT San Diego is a true master of the **Ma
 > 
 > It wasn't until I was almost out of college that I had a professor that was doing this kind of work on a freelance basis. That gave me the focus I needed, and here I am!
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_elf.jpg)
+![](https://i.ormos.uk/7e/b2/7eb255b6b2698e8e62e74f20137c6398bfff18d647dab27ec52206a5ac3d7a63.jpg)
 
 [Arbor Elf](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf) | Art by [rk post](https://web.archive.org/web/20100217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5B%22rk%20post%22%5D)
 
@@ -141,17 +141,17 @@ The other artist celeb you can meet at PT San Diego is a true master of the **Ma
 
 **I'm not so sure about that. Maybe horrid in the good, [Ichorid](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid) way. What kinds of cards do you like to do?**
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_ichord.jpg)
+![](https://i.ormos.uk/7f/10/7f1064563750947c4a7ee408d40b5526dd6df911eb1fa56864ed0b85e0b6c43b.jpg)
 
 [Ichorid](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid) | Art by [rk post](https://web.archive.org/web/20100217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5B%22rk%20post%22%5D)
 
 > I like painting women, what can I say? I also have fun with dark icky things, but really enjoy the variety that I have gotten over the years. Oh! And it was fun redoing [Avatar of Woe](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+Woe) for the promo .... Not often you get to retouch one of your premium cards (ahem ... [Morphling](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) ... ahem...).
 
-![Promo foil Avatar of Woe by rk post](http://archive.wizards.com/mtg/images/daily/events/promo/pt_2010.jpg)
+![Promo foil Avatar of Woe by rk post](https://i.ormos.uk/a3/82/a3826f1b97913a1ca6b52c9f5148004566e7989ac55354a893cbc72befc941f2.jpg)
 
 *Come by the Wizards Information Booth at [Pro Tour–San Diego](https://web.archive.org/web/20100217000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtgcom/protour/sandiego10) and get your premium foil copy of [Avatar of Woe](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+Woe) (while supplies last).*
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_vulshok.jpg)
+![](https://i.ormos.uk/d6/71/d671383a6862f02ec755fa2e4e89c740ebe889a4e7fabf37d2bc01afa0f72902.jpg)
 
 [Vulshok Sorcerer](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Sorcerer) | Art by [rk post](https://web.archive.org/web/20100217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5B%22rk%20post%22%5D)
 
@@ -161,7 +161,7 @@ The other artist celeb you can meet at PT San Diego is a true master of the **Ma
 > 
 > It is pretty much the only online presence that gets update on a regular basis. And I love to post random silly things.
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_cullblade.jpg)
+![](https://i.ormos.uk/e9/f8/e9f84a655e31a748ec4777d61236f23dd67f4f276979311c5f7251bd901ae7b0.jpg)
 
 [Ruthless Cullblade](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Cullblade) | Art by [rk post](https://web.archive.org/web/20100217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5B%22rk%20post%22%5D)
 
@@ -181,7 +181,7 @@ Flavor text, here are some things we think you need to work on before you get pr
 
 Many pieces of humorous flavor text rely on a build-up to a funny gotcha, but in a way, the term "punch line" is actually misleading here. Due to the constraints of appearing below the rules text on the card, most flavor text *is* only one line, just one sentence total, so there's no space to set up a whole punch *line* of funny. But we definitely still look for *punch*.
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_foolsTome.jpg)  
+![](https://i.ormos.uk/e1/1e/e11ea4543255855bd9ced7aac57f77cbec21209d324e3a4af465d5c4711338cc.jpg)  
 
 Humor generally arises from a combination of familiarity, cleverness, and surprise. The familiarity sets up an expectation, the cleverness twists it, and the surprise seals the deal. In flavor text, the funny usually hits the reader in the space of just a few words, sometimes exactly one word—it's the part of the joke that dodges those built-up expectations, hits the topic in a new light, and delivers the funny. Here's the key: once you hit that word or words, *stop*. Any rambling you do after that point, flavor text, just blunts the effect and kills the joke. For example, I've modified this flavor text from [Fool's Tome](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fool%27s+Tome).
 
@@ -205,7 +205,7 @@ The joke is much stronger when the comedic twist happens in the reader's mind. T
 
 You're flavor text. You appear right below the rules text. So don't go out of your way to repeat exactly what the mechanic says. Respect its personal space. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_blindingMage.jpg)  
+![](https://i.ormos.uk/30/75/3075af3d2703360c56a8fe26050770f17bbf710f046a7c39f9188de7fd8b9264.jpg)  
 
 Sometimes, flavor text, you can work yourself into a Single White Female sort of situation. You fawn all over the card mechanic, dressing up to match it exactly, and expressing no identity of your own. You've got to have some of your own interests. Just because some people are friends with the rules text doesn't mean that you should get your hair cut exactly like it. It's tacky, and frankly, it just creeps everybody out. Here's some made-up flavor text for [Blinding Mage](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage).
 
@@ -229,7 +229,7 @@ But the ring of cleverness fades after a while. Once you start to detect the pat
 
 Attribute quotes to planeswalkers, legendary characters, novel or comic characters, or people made up just for the purpose of saying something cool. Construct dialogues between multiple perspectives. Compose sonnets, arcane prophecies, song lyrics, or necromantic recipes. Go for the goblin joke. Go for the “insult to injury” variant. Go for the single-word flavor text. Create an epic poem, whole or in part, and quote from it. Create a clever comparison between the drake getting nuked in the art and the drake getting nuked on some other card. Conjure up an encyclopedia entry about the hunting habits of the local wildlife. Describe a cultural holiday or mystical tradition. Tell a fragment of a story about a mage who managed to learn this spell.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant_Spider"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Giant_Spider"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wind+Drake"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant_Spider"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Giant_Spider"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake"><img alt="" src="https://i.ormos.uk/9c/97/9c979765e19c3fdd753b672435a63e90609b24efc78b7840070dfc20a635b84c.jpg"></a></div></div></td></tr></tbody></table>
 
 No matter what your favorite form is, flavor text, someone else has some other favorite. Go for something new.
 
@@ -254,7 +254,7 @@ Note that you can still be a little subtle or artful in the way you express your
 
 That's not Shakespeare, but at least it says something of substance (that the rage triggers when the berserker or his allies are wounded, and finally subsides when he cuts somebody open) with a little craft. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_kindledFury.jpg)  
+![](https://i.ormos.uk/3c/23/3c23877628b94e7569afc7071f8d31dbddc4865af92b3aad4b38e63abf50db87.jpg)  
 
 State what you mean simply and accurately, flavor text. The good stuff is the idea you're expressing, not the roundabout way you express it.
 
@@ -272,7 +272,7 @@ Today's letter comes from Reece, who asks about naming.
 
 Power level affects card naming—*kinda*. Certainly some cards are known to be hot even during the early stages of design, and we make sure that those cards have strong, easily pronounceable names. But that's not all that different from any other card; I always want **Magic** cards to have strong, easily pronounceable names. Most of the time, what the card *is*, flavorwise, gets much more precedence than how powerful it might end up being. But if we know a card is going to be in every other paragraph of tournament coverage, for example, then sure, we try to make sure its name won't be a stumbling block.
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_phthisis.jpg)  
+![](https://i.ormos.uk/f7/4c/f74ce27c1cf4ca29bb58413a2326e83318f65009624efc2094db926db1e62b84.jpg)  
 
 Interestingly, there's a power-level effect on people's perception of names. A name is often regarded highly if it's on a card that's known to be powerful. A little of that is selection bias, because splashy cards get splashy names, but sometimes two very similar names can be seen radically differently because they're on cards of very different power level. (What's really interesting is when people dig the names of stinker cards.)
 
@@ -284,6 +284,6 @@ Reece continues:
 > 
 > -Reece
 
-![](http://wizards.com//mtg/images/daily/stf/stf78_pathed.jpg)  
+![](https://i.ormos.uk/34/2d/342dd364d7e842f9b242a1a1e25c18ede1d0e77e5be63cd1b01e1d2ad5565224.jpg)  
 
 Game play needs its shortcuts. It's natural for players to abbreviate longish names or abuse parts of speech; I was "[Terror](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror)ing" and "[Swords](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords)ing" dudes long before I worked at Wizards. We don't worry about it too much. It's nice when targeted instants get verb names that work well grammatically, especially for cards that are likely to become staples of the game (e.g. [Negate](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), [Naturalize](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)). But the fact that players find a way to "verbify" just about any spell means that we're actually free to give it the coolest name we can think up, regardless of part of speech.

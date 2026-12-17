@@ -44,7 +44,7 @@ archive_source:
   sha256: 95c90c52fd0b88d5023aa7907cf93b64de650d5f88c2b698ddbe38c4feb2cddc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a968.jpg)
+![](https://i.ormos.uk/2d/e3/2de34be51218b62bb269497fde58e983d0a33f97d673a4adb39295eddff53355.jpg)
 
 [Fireball](http://www.shop-fireball.com/)  
  A:岡本尋(RG)  
@@ -84,7 +84,7 @@ render_recovery: []
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a975.jpg)*[www.shop-fireball.com](http://www.shop-fireball.com/)*　Gary Wise や Scott Johns が Mike Turian とともにトロフィーを掲げたのが一昨年のニューヨーク大会だったわけだが、そのチームは間違いなく Turian を中心としたものだった。そもそも、"Potato Nation"を強引に和訳すると「Mike Turian 王国」というわけなのであって、それくらい Turian は強い。
+![](https://i.ormos.uk/d0/5d/d05dc3d1be73ef41c469c94690538eff69627c3a23dd4200c7e8ca4e9485f07e.jpg)*[www.shop-fireball.com](http://www.shop-fireball.com/)*　Gary Wise や Scott Johns が Mike Turian とともにトロフィーを掲げたのが一昨年のニューヨーク大会だったわけだが、そのチームは間違いなく Turian を中心としたものだった。そもそも、"Potato Nation"を強引に和訳すると「Mike Turian 王国」というわけなのであって、それくらい Turian は強い。
 
 　黒白のなかなかに手堅いデッキを構築していた信下であったのだが、リミテッド巧者として名高い Turian の赤白ビートダウンを前にどうしても圧倒されがちとなってしまう。
 
@@ -111,7 +111,7 @@ render_recovery: []
 
 **Game 1 and 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a969.jpg)*左から Osyp Lebedowizc , Eugene Harvey , Michael 'Potato' Turian*　今年度のアメリカ王者という強敵を前に必勝を義務付けられた池田剛。そして、彼はここ一番での勝負強さをわれわれに見せ付けてくれる。
+![](https://i.ormos.uk/93/f2/93f2aa86444b9d940e99e39d72cf3960b2065bddab1ec74fa6d5dc4f20f6695c.jpg)*左から Osyp Lebedowizc , Eugene Harvey , Michael 'Potato' Turian*　今年度のアメリカ王者という強敵を前に必勝を義務付けられた池田剛。そして、彼はここ一番での勝負強さをわれわれに見せ付けてくれる。
 
 　長い我慢比べのすえ、手札に 2 枚の《霊気の噴出/[AEther Burst](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=AEther+Burst)》をためこんで、それを要所で一気に連発して勝負をもぎ取ったのが Game 1。刹那的にバウンスを打ちたくなってしまう局面は何度もあったわけなのだが、池田は勝利に繋がる一手を模索して、惑わされなかった。
 

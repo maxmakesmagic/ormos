@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/899.jpg)*Katsuhiro Mori vs. Reiji Ando*
+![](https://i.ormos.uk/1b/70/1b70a921a776c664b3b32ed05d9c04a37b1ab06ccb8eb3ccfde9cecb64c50b11.jpg)*Katsuhiro Mori vs. Reiji Ando*
 
 Round 13 was the Battle of the Blondes, as Reiji Ando squared off against Katsuhiro Mori. Mori is the newly-crowned Rookie of the Year whose play is so fast it happens in the gaps between moments. Ando Reiji is a workhorse looking for a title. Both are sporting shocking dye jobs.
 
@@ -61,7 +61,7 @@ Ando then dropped Sadistic Hypnotist, sacrificing it immediately to leave Mori e
 
 Ando had no play, holding Moment's Peace and Seton's Desire. Mori knocked him to ten. He finally found a Springing Tiger, stopping Mori's beatdown. Next turn he suited it up with the Desire and swung. Mori returned the favor. Ando found Beast Attack waiting for him, and his spirits rose, but Mori had Syncopate to eliminate the threat. Aether Burst stopped the Tiger cold.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/900.jpg)*Katsuhiro Mori*
+![](https://i.ormos.uk/61/bd/61bd473d57a374c78d6505f51ce9a574d513fccd5e8369d4a1ce0b9c38035fdd.jpg)*Katsuhiro Mori*
 
 Ando's back was against the wall. Moment's Peace twice bought him time, and he tried to hide behind his Tiger, but Mori had Dirty Wererat and threshold. Aether burst made sure that it was over.
 
@@ -71,7 +71,7 @@ With that, he fortune seemed to change. Ando had no threats in hand, just Hallow
 
 A flurry of instants broke out over Mori's Execute on the Healer. Ando tried Shelter, Mori responded with Ghastly Demise, Ando made the save with Refresh. Lucky for Mori he had Aether Burst back, or he would have been buried under that card advantage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/901.jpg)*Reiji Ando*
+![](https://i.ormos.uk/b8/1a/b81ab731027e274b8fb63a76ed7cd29991dc8fd61064e0e89b67c0edac7de388.jpg)*Reiji Ando*
 
 Mori brought out Scrivner to try another Execute. Again Ando had Shelter, and this time Mori couldn't foil him. Still Ando had no threats. He played Morbid Hunger on the Scout, worried about losing in the long run. Face of Fear finally showed up for Ando, and he started the beatdown.
 

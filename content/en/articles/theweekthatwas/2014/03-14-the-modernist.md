@@ -104,7 +104,7 @@ It was not long before McClain was a fixture on the PTQ circuit, with plenty of 
 
 McClain began attending more and more Grand Prix—he has played in close to two dozen as of this writing—and had a couple of near misses before finally breaking through at [Grand Prix Miami](https://web.archive.org/web/20140314000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmia13/welcome) and coming tantalizingly close to winning his finals match against Reid Duke.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmia13/McClain-Finals.jpg)
+![](https://i.ormos.uk/31/bb/31bbda25cb293dc67d2125852e6e3cf78957a34bc62fd936d4ebaed99270d8c0.jpg)
 
 *Josh McClain at GP Miami 2013*
 

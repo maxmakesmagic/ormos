@@ -103,7 +103,7 @@ render_recovery:
 
 Table one for Day Two of Japanese Nationals was a spiffy little assortment of **Magic** players that included an up and coming star in Yuuta Takahashi, a true Grand Prix master in Masahiko Morita, and a Pro Tour Champion in Shu Komuro. Shu became the second Japanese player to win a Pro Tour - and the first Japanese Limited Champion - when he beat Anton Jonson in the finals of PT Nagoya.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/Draft2_Komuro_BDM.jpg)
+![](https://i.ormos.uk/2d/0a/2d0abe4d1b48f507e602cb1c61d28909c63fccc87da203ca4c5bb7d38e357f93.jpg)
 
 I asked Japanese reporter Keitia Mori why he thought that Shu has not followed up on his success from Nagoya and Mori pointed out that Shu was not as skinny as he once was, as if to say he is no longer hungry for it. Shu mostly plays the game for the camaraderie he shares and what excited him most about coming to Nats was the chance to see friends from around the country all in one place. Despite his full belly Shu had gotten off to a lean 7-0 start on Day One and was in an excellent position to lock up a berth in the Top 8 if he could sweep this draft table.
 
@@ -119,7 +119,7 @@ Takahashi was taking black cards at this point and Shu secured a pair of [Mire B
 
 Shu closed his eyes and tried to visualize a [Sprout Swarm](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm) in his Future Sight pack but was handed only [Thornweald Archer](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornweald+Archer), [Llanowar Empath](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Empath), and [Riftsweeper](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftsweeper) to work with. He slumped a little and took the Empath. He sat up straight in his chair when he was passed a [Sprout Swarm](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm) and didn't even give Korlash or [Death Rattle](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Rattle) as second glance. He was passed another in the following pack with another grandeur guy - this time Baru - and Shu happily took the green common. His notable picks in the remainder of the packs were a pair of [Festering March](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+March) and a rare drafted [Graven Cairns](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graven+Cairns).
 
-![Sprout Swarm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprout+Swarm)
+![Sprout Swarm](https://i.ormos.uk/63/f2/63f2ebd1e8a8f0b908c9d0edaa32581ec82add4decaa53fcd74a243446477e4c.jpg)
 
 I asked Shu to grade his draft on a scale of 1 - 10 as he began sorting it out for deck registration: "I got [Sprout Swarm](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm) out of Future Sight so maybe it is a 6. It is probably safe to call it a 5 but two [Sprout Swarm](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm)s means I can say, 'This is finally a deck.'"
 
@@ -192,7 +192,7 @@ If Shu was going to be green-black thallids he would have liked to have had at l
 *by Eli Kaplan*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R8Takahashi.jpg)*Takahashi*
+![](https://i.ormos.uk/fd/4a/fd4a401bbc3d642cee7669555a9afe0dc7825abdb1b24c700b40e108f1ecc172.jpg)*Takahashi*
 
 Two undefeated players faced off on a humid Tokyo morning. PT Nagoya winner Shu Komuro sat to the left of PT San Diego finalist Yuuta Takahashi in the draft, passing an early [Penumbra Spider](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Penumbra+Spider) for a [Sporesower Thallid](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sporesower+Thallid). Takahashi took that for a signal indicating that green was open. Unfortunately for him, it wasn't. Takahashi also thought black was open but Shu switched into that color with a sixth pick [Assassinate](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate). It all worked out in the end though as Komuro passed [Korlash, Heir to Blackblade](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade) and [Baru, Fist of Krosa](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baru%2C+Fist+of+Krosa) to Takahashi, taking two [Sprout Swarm](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm)s and other goodies. Takahashi did not pass much to Shu the one pack he had chance to control the flow between them but the key cards he did pass were a pair of [Mire Boa](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mire+Boa)s - which could prove to be the key to a green-black mirror.
 
@@ -204,7 +204,7 @@ Shu found the perfect gardening tool with [Sporesower Thallid](https://web.archi
 
 Shu got rid of the shadowy [Slay](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slay)er by synching up two copies of [Festering March](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+March) and suddenly his life total seemed a little more secure. The Primarch wandered over towards Komuro's side and the Pro Tour winner decided to see if he could take it down. He released four tokens and they alongside the Sporesower. Komuro used the Germinator's ability to keep the swarm-happy Sporesower alive.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/KomurosBoard.jpg)
+![](https://i.ormos.uk/80/7b/807b243026b6eeda55a901e9c7e4b54ac8757b3ae27639301bdff4ec9b1f7917.jpg)
 
 Takahashi was running out of options with a [Mire Boa](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mire+Boa) pecking away at his life. He sent the [Clockwork Hydra](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Hydra) into the Red Zone, which prompted more token generation. When Komuro sacrificed the chumping Saproling to pump his Germinator, Takahashi had a brief window to use [Strangling Soot](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot) to terminate the Germinator. With a [Bogardan Rager](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Rager) in hand, he needed red mana to stay in the game. Before the mountain ever came Shu used [Haunting Hymn](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Hymn) to strip away the Rager. When Komuro played [Dread Return](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return) to bring the Germinator back online, Takahashi yielded the game, which could easily have gone the other way had he drawn a forest in the two turns his fatty army was still in one piece.
 
@@ -214,7 +214,7 @@ Shu Komuro 1-0 Yuuta Takahashi
 
 Takahashi opted to play and kept a hand with five lands, [Thornweald Archer](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornweald+Archer)s, and [Kavu Primarch](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Primarch). Komuro sent a one-lander back and drew not one, but two [Mire Boa](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mire+Boa)s with the replacement hand. Takahashi suspended Giant Duskwasp on his second turn, but he knew it wouldn't be easy to race two [Mire Boa](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mire+Boa)s. He kept the pressure on with a [Mass of Ghouls](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mass+of+Ghouls).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R8Komuro.jpg)*Komuro*
+![](https://i.ormos.uk/ae/9f/ae9fcd73428822fcb1fb23dfb95e042c34c6f56a260290ab0f2ceb04738aa299.jpg)*Komuro*
 
 Komuro took a chance by tapping out for a [Llanowar Empath](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Empath), leaving no mana available to regenerate his [Mire Boa](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mire+Boa)s. The Boas came in, knocking Takahashi down to 14. But Takahashi didn't have the removal to capitalize on the window. Instead he kept the fat coming, adding a 7/7 [Kavu Primarch](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Primarch) to the mix. When Shu drew a [Sprout Swarm](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm), he thought he was in the driver's seat. But Takahashi forced his hand with [Mindstab](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindstab), prompting two tokens before putting the crazy token generator in the bin.
 
@@ -292,7 +292,7 @@ Shu Komuro defeats Yuuta Takahashi 2-0 and maintained his perfect record - narro
 
 I pinned my fortunes on four players yesterday. One man is down; Shingo Kurihara left Standard at 2-1 and couldn't buy a win at the draft table with an ignominious 0-4. Yuuya Watanabe was in the middle of the crowded 4-3 herd aka the walking wounded. He picked up three [Saltfield Recluse](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saltfield+Recluse)s and a few black removal spells to shore up his defenses, but had only a [Castle Raptors](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Raptors) and [Angel of Salvation](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Salvation) to put the opponent away. He and Kenji Tsumura wore the polo shirt stylings with custom modifications from judge and amateur clothing designer Tomoya Nakajima who never leaves home without his reflective tape.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/PWCShirts.jpg)
+![](https://i.ormos.uk/84/8f/848feff97e4db041472400238222461748fe6dba38dd7a9c9ac9de893b706fcd.jpg)
 
 Naoki Shimizu was commiserating with Watanabe as they registered their decks. Shimizu's draft handed him less than stellar green and blue monsters. Mass removal like Rough/Tumble and [Squall Line](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Line) gave him a few shots to break games in half, but he wasn't able to piece together a solid army. Battering, Gemhide, Psionic, and [Synchronous Sliver](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Synchronous+Sliver)s gave him some onboard trickery, but he didn't think it would get him the record he wanted.
 
@@ -312,7 +312,7 @@ On Friday September 7th I will be announcing the results from the balloting for 
 
 With so many young Japanese players bursting onto the scene and having tremendous success since the year 2000, when Tsuyoshi achieved that feat, it is easy to forget that there is a generation of players upon whose shoulders those players stand. Satoshi Nakamura has been eligible for the Hall of Fame since the very first ballot and Itaru Ishida became eligible last season. No surprise since both players started playing the game before it was even available in their native language.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/HoF2007-1.jpg)
+![](https://i.ormos.uk/d3/30/d330dbd8321df65e75d0782e7bb5bebbbdb1f2fb5d838f40373f193db2e7bc11.jpg)
 
 To give you an idea of how long Japanese players have been participating on the Pro Tour, and playing the game at the highest levels, there were actually five players present this weekend who are Hall of Fame eligible out of a potential seven. There will be plenty of additional Japanese Pros joining these guys on future ballots but they may never have gotten there without the trailblazing efforts of Satoshi Nakamura (not pictured), Itaru Ishida (middle top row), Masami Ibamoto (continuing clockwise), Tsuyoshi Fujita, Osamu Fujita, Tsuyoshi Ikeda, and Jin Okomoto (not pictured).
 
@@ -323,7 +323,7 @@ To give you an idea of how long Japanese players have been participating on the 
 *by Eli Kaplan*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R10Nose.jpg)*Nose*
+![](https://i.ormos.uk/d7/aa/d7aabb5c90569a3ad963560da5a694f947988f9c86fa0d37fb5aada91c1fb68a.jpg)*Nose*
 
 Hometown talent Takashi Akiyama's been racking up wins in the weekly Tokyo cardfights, with a Top 8 performance in last December's Finals. He was facing off in the last round of Limited against grizzled veteran Kouji Nose, a Team specialist who's never quite made it on the Pro Tour gravy train despite coming close on a few occasions. The match would pit Akiyama's pricy but potent removal and hard-hitting Red and Black men against Nose's White/Blue army filled with evasive three and four drops backed by blue removal. Nose had the edge, but had to put together enough creatures on the board to exploit his three Marshaling Cries to the fullest.
 
@@ -347,7 +347,7 @@ Kouji Nose 1-1 Takashi Akiyama
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R10Akiyama.jpg)*Akiyama*
+![](https://i.ormos.uk/2f/f5/2ff5b6cdaf1997b78370f9ee437ec51d6adc0acd260daeffe4e14ab040aeace7.jpg)*Akiyama*
 
 The first two turns saw no play. Akiyama failed to find a third land, but made the best of the situation by using Madness to play [Grave Scrabbler](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Scrabbler) on the second turn. Nose played a morphed [Whip-Spine Drake](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip-Spine+Drake) and turned it over next turn after assigning damage to the [Grave Scrabbler](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Scrabbler). Akiyama could have used [Brute Force](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brute+Force) to save the blocker, but preferred to reserve it for a rainy day. A [Fledgling Mawcor](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Mawcor) prompted Akiyama's [Premature Burial](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Premature+Burial). Akiyama found a [Needlepeak Spider](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needlepeak+Spider) and sent it at Nose repeatedly. Akiyama kept playing mountain after mountain, biding his time with [Pyrohemia](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrohemia) and [Grave Peril](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Peril) in hand.
 
@@ -478,7 +478,7 @@ Takashi Akiyama defeats Kouji Nose 2-1.
 *by Brian David-Marshall*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R11Ando.jpg)*Ando*
+![](https://i.ormos.uk/28/14/2814f8706a86b046ed9408f827d71594787be75935ad4ad3067780decc1d3462.jpg)*Ando*
 
 Reiji Ando was a member of one of the classic Japanese teams from back in the long ago of Team Rochester Draft (somewhere Ken Krouner is sighing fondly) when he played alongside Itaru Ishida and Kazuyuki Momose. That team reached the quarterfinals of the Venice Masters Series before running afoul of another Japanese team, the eventual winners PS2. His specific opponent from that team? Masahiko Morita…the same player he had to face in the first round of Standard on Day Two. Happily, Itaru Ishida was in the back room doing an interview with the Japanese coverage team and could confirm this little tidbit.
 
@@ -494,7 +494,7 @@ Ando tried a [Bad Moon](https://web.archive.org/web/20070902000000/https://gathe
 
 **Game 2**
 
-![Pithing Needle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pithing+Needle)
+![Pithing Needle](https://i.ormos.uk/5e/35/5e35e36db40339976ef591f4974e031ea6f803133ac88888d3fcf0428ec546cb.jpg)
 
 I will definitely need to look up Ando's specific card list. As he made room for an [Extirpate](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate) and a handful of [Pithing Needle](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)s by taking out [Garza's Assassin](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garza%27s+Assassin) and [Graveborn Muse](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse)s, I could have sworn I caught a glimpse of [Thoughtpicker Witch](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtpicker+Witch).
 
@@ -508,7 +508,7 @@ Ando drew [Extirpate](https://web.archive.org/web/20070902000000/https://gathere
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R11Morita.jpg)*Morita*
+![](https://i.ormos.uk/c9/98/c998f23952b03860ab62a11a7f8a7963070820459d920c205c163f000a15ad71.jpg)*Morita*
 
 [Plagued Rusalka](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka) led the game off for Ando - he was actually playing [Thoughtpicker Witch](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtpicker+Witch) but opted to lead with the spirit. Morita suspended a Lotus - a ticking time bomb for Ando who added [Dark Confidant](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). Morita played [Hatching Plans](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hatching+Plans) and waited for everything to come together.
 
@@ -527,13 +527,13 @@ Final result: Reiji Ando avenged himself against Masahiko Morita 2 - 1
 *by Brian David-Marshall*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R11Saito.jpg)*Saito*
+![](https://i.ormos.uk/cd/ad/cdad888b5713655a47a597970f169b0255c622bf8033d4c38fa982634be05de6.jpg)*Saito*
 
 This battle of teammates could only propel one of these two players into the Top 8 as they each needed to run the table in the remaining four Standard rounds of the tournament. Despite their long odds - or perhaps because of them - the reigning PoY and the player who would be PoY this year drew a huge crowd to the Feature Match area.
 
 Shouta's deck seemed like it should be advantaged against Saito's Gruul build with all sorts of life gain in his green/black/whi - ahhh… the heck with it…let's just call it Not Red Control. The deck featured both [Loxodon Hierarch](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) and [Mystical Teachings](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) for [Beacon of Immortality](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Immortality) but Shouta never got a chance to show off what the deck was capable of with multiple mulligans in Game 1.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R11Yaso.jpg)
+![](https://i.ormos.uk/f3/47/f3478d7c264e0701726289d51ade2bf5df5e3a8c654cbbe8376ae5585e598ba4.jpg)
 
 If you were playing Shouta and he mulliganed repeatedly and you never saw any lands from him would you still side in [Cryoclasm](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryoclasm) against the notorious control player? Probably but Saito had more than enough info about his teammate to know it would be good despite seeing no blue in Game 1 and he made short work of the Player of the Year with one hit from a Gargadon, one [Cryoclasm](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryoclasm), a pair of [Incinerate](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate)s, and a mop-up team of little red men.
 
@@ -551,23 +551,23 @@ One of the things I have most been looking forward to about this trip for some t
 
 I had a chance to enjoy a pretty solid thin crust pizza there on Thursday evening along with a couple of icy cold Coronas. I had long ago vowed never to eat pizza again in Japan as I was subjected to that as a meal for my first trip here while my body was screaming out for tuna. This was a pretty strange place though and all bets were off.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/cafe1.jpg)
+![](https://i.ormos.uk/f9/3c/f93c54c4b515b8a752943d791e9fbb73b0d631fc95e19e42cd91885c3e31259c.jpg)
 
 The bar was lit rather dimly making it somewhat hard to see the pictures on the wall - much less capture them with a camera phone but we did the best we could. Bear with us the lighting - and the subject matter - was much better on the other side of the bar.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/cafe2.jpg)
+![](https://i.ormos.uk/01/92/01920a43126ea0d97bd75ca121c21980ab42b76b857cd4d75c3606b90190fdc8.jpg)
 
 The original artwork from Uyo, Silent Prophet was one of the pieces hanging on the wall.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/cafe3.jpg)
+![](https://i.ormos.uk/0b/2d/0b2db3f4eea830c4145fd491556259efce2dd4f1fcf3afeebc77200a24930c0d.jpg)
 
 The bar attracted a great deal of media attention when it first morphed into the **Magic** Café. Much of that attention came from an appearance by Yukie Kawamura - an extremely popular Japanese actress/model - dressed as [Reya Dawnbringer](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reya+Dawnbringer). Her appearance is commemorated with a desert named for the popular Xth Edition reprint and with this signed card and photograph.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/cafe5.jpg)
+![](https://i.ormos.uk/16/ce/16ce5ec8398daae64b0caf4ad2662a4a59b2283f785f526fd9f3b1cc2ea94fa7.jpg)
 
 A pool table in the bar had been converted, with a plexiglass shield, to a display surface to show off some art prints from the upcoming realease of Lorwyn including these pieces by Zoltan & Gabor and Wayne Reynolds.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/cafe6.jpg)![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/cafe7.jpg)
+![](https://i.ormos.uk/6b/82/6b823fb39acf22d15b871da3a906088922749df3e2077e43c9c2b94361a44886.jpg)![](https://i.ormos.uk/0d/06/0d06ae74d7d3f1d10f5416c4337273a8c081be034f2142c739703afe2c0d04d8.jpg)
 
 Of special interest to the locals were two large versions of actual Lorwyn cards. I know they are not Planeswalkers or anything but I figured you might be interested in a little sneak in advance of actual previews. This spicy little red number is as follows:
 
@@ -577,7 +577,7 @@ Lash Out - 1R
 
 Deal three damage to target creature. Clash with an opponent. If you win it deals three damage to that creature's controller. (Each clashing player reveals the top card of his or her library then puts that card on the top or bottom. A player wins if his or her card had a higher converted mana cost)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/cafe8.jpg)
+![](https://i.ormos.uk/27/f0/27f06044705a5c9816cf05052940c2eb999621c493304a4c26a28754c3c110ac.jpg)
 
 And the gold card…
 
@@ -589,14 +589,14 @@ Wydwen, the Biting Gale - 2UB
  UB, Pay 1 Life: Return (this) to its owner's hand.  
  3/3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/cafe9.jpg)  
+![](https://i.ormos.uk/f3/13/f313aa104233cdaaf2b76c16bcbfd30f3cfcc816c14007681019b0e2e256d2ba.jpg)  
 
 ## Saturday, Sept 1: 3:52 p.m. - Round 13: Tomoharu Saito vs. Yuuya Watanabe
 
 *by Brian David-Marshall*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R13Saito.jpg)*Saito*
+![](https://i.ormos.uk/5c/e3/5ce3c7f675cbea5ce80e6e2fc698d82d9bd7577ffc9b35425175d1eea513711e.jpg)*Saito*
 
 The sound echoed through the hall…Slap, slap, slap…It could only mean one thing; Tomoharu Saito was in need of a win. The Player of the Year hopeful was looking to improve on his Top 8 finish from last year's National Championships which meant that he needed to win each of his last two matches in order to put himself in that position.
 
@@ -628,7 +628,7 @@ Through all of this there was still no fourth land for Saito whose face slaps ra
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R13Watanabe.jpg)*Watanabe*
+![](https://i.ormos.uk/a7/8f/a78fbe6783506f070758dc467cb8d225018fdf3a7564c4f7ad7affddaf195756.jpg)*Watanabe*
 
 Saito had no respect for Watanabe's [Sacred Foundry](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) and took it out with a turn three [Cryoclasm](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryoclasm). With Watanabe's mana set back a turn Saito unleashed the [Giant Solifuge](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge) and set it back further with [Ancient Grudge](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) on a Signet. Watanabe had played a Warhammer which was not a concern for Saito at the time especially with Grudge waiting in the bin for later on.
 
@@ -643,7 +643,7 @@ One [Call of the Herd](https://web.archive.org/web/20070902000000/https://gather
 *by Brian David-Marshall*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R14Saito.jpg)*Saito*
+![](https://i.ormos.uk/56/67/5667f90284929fc120b2c12b832db26468e29a56510cc9910473355e24c90f83.jpg)*Saito*
 
 Tomoharu Saito was crushed last year when he fell short of making the National team in the Top 8 of the tournament. This year, he declared he before the tournament, he would do better. He has not made things easy for himself though as he picked up three losses and a draw before heading into the four round final Standard stretch. He had no losses to give.
 
@@ -663,7 +663,7 @@ Nakano played a third [Narcomoeba](https://web.archive.org/web/20070902000000/ht
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R14Nakano.jpg)*Nakano*
+![](https://i.ormos.uk/4b/4f/4b4fedb57289935e91240087b8e5285322fc4c6211143307371816abaab117c0.jpg)*Nakano*
 
 [Mogg Fanatic](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) came down early for Saito and Nakano offered up [Merfolk Looter](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) for goblin sacrifice. Saito was not prepared to give up on the Bridge-buster just yet and opted to [Incinerate](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) the Looter and swing for one. Takano gummed things up with [Stinkweed Imp](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp) and two [Wall of Roots](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) while Saito was playing [Call of the Herd](https://web.archive.org/web/20070902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) and flashing it back.
 

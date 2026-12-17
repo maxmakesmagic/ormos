@@ -154,7 +154,7 @@ A big part of the core set design and development these days is making sure that
 > 
 > [gray\_embrace](http://www.twitter.com/gray_embrace) @maro254 What's the reasoning behind reprinting many of these "casual rares" like Door to Nowhere and [Battle of Wits](https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) in M13?
 > 
-> <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Door+to+Nothingness"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Battle+of+Wits"></a></div></div></td></tr></tbody></table>
+> <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness"><img alt="" src="https://i.ormos.uk/8c/e4/8ce442f53ea1faebf6ff4ed9406853943aeb2c857c43180eb386b55b85862ed1.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Battle+of+Wits"></a></div></div></td></tr></tbody></table>
 
 The existence of a lot of casual players who we believe will enjoy them.
 
@@ -176,7 +176,7 @@ The biggest issue with reprints in a core set is making sure they are okay in th
 
 Design will put the reprints it wants into the design file it hands off. Development will make changes, like every **Magic** file, and some of those changes will be swapping what reprints are in the set. Reprints are a combination of both design and development.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Clone"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jayemdae+Tome"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jayemdae+Tome"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone"><img alt="" src="https://i.ormos.uk/4c/7b/4c7b34bb6b385824329a9eb68561c3a55be799766de1efa20d3dde2f9980ad40.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jayemdae+Tome"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jayemdae+Tome"></a></div></div></td></tr></tbody></table>
 
 > ![](https://i.ormos.uk/d9/20/d92007445fd79a50d2133d7115648512dd31354f91460f41b8a6208fe9850a5c.jpg)
 > 
@@ -326,7 +326,7 @@ For a long time, we used to add the "target creature cannot regenerate" text on 
 
 We decided in a meeting one day: "Let's make regeneration not suck. Let's stop hosing it." So we stopped adding the anti-regeneration text. [Searing Spear](https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear) was created so we didn't have to reprint [Incinerate](https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) and hose regeneration.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rancor"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Searing+Spear"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor"><img alt="" src="https://i.ormos.uk/27/2f/272f8d2eb526299086c65cb312c5711a87298ccf5ac3a2af92bad1e573401445.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Searing+Spear"></a></div></div></td></tr></tbody></table>
 
 > ![](https://i.ormos.uk/d1/3e/d13e3eb4b154211d463f27762b0ecaac8c120cf9c1613785d5e7ea1313aab713.jpg)
 > 

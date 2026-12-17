@@ -148,7 +148,7 @@ Walamies 先手。《ゴブリンの群衆追い/Goblin Piledriver》からの�
 
 1 ターン目に出た《ゴブリンのそり乗り/Goblin Sledder》がお互いにぶつかって相打ちとなるスタート。続いて森田が出した《火花鍛冶》が生き残る。
 
-![](http://www.wizards.com/sideboard/images/ptven03/a927.jpg)
+![](https://i.ormos.uk/66/47/66476b18ce8f8c1d8df8b6f7ad5471981e16c5d039d862540401c9730dc4c677.jpg)
 
 Walamies は《つつき這い虫》で森田のライフを削りに行き、森田の出した《うすのろ》は《スカークの炎の司令官/Skirk Fire Marshal》でガッチリキャッチ。そして空から《刃の翼ロリックス/Rorix Bladewing》急襲！
 

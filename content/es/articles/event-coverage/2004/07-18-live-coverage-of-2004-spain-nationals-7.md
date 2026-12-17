@@ -44,7 +44,7 @@ archive_source:
   sha256: 06b31ffddf1274eb4f4af54c4203cd078e71109f4b9a4b9bcf6a37b85fb0d626
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/spnat04/dr1_1.jpg)
+![](https://i.ormos.uk/81/11/811100acddc3d3fe34f5f8da44552ee4d055f7776bf4625a6354fb5825f7c0b1.jpg)
 
 Adriano Rohner, el pequeño de los hermanos suizos afincados en España, que ya el año pasado despunto haciendo top 8 como amateur en el Gp de sevilla, nos vuelve a sorprender con un 6-0 en el construido del Nacional, a los mandos de una afinidad de viales y atog. Analicemos el draft con el que intentara llegar a lo mas alto, en San Francisco.
 

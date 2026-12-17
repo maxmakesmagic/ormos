@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Henry Stern*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/QFPLNakamura.jpg)
+![](https://i.ormos.uk/8f/13/8f1378ddf1c9652acb0853782063c8e0a7fa615d769979112a1d4be726b9dcfb.jpg)
 
 Satoshi would have to be considered the favorite in this matchup. Playing out of Tokyo Japan, he is one of that countries top players and was trying to become the first player to ever repeat as Continental Champion (He won the '98 APAC). Nakamura was playing a Blue/White Squirrel Prison deck.
 
@@ -62,7 +62,7 @@ The Magic Gods must have been upset with Nakamura as he is forced to double mull
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/QFPLTanaka.jpg)
+![](https://i.ormos.uk/5b/bb/5bbbb681a32ed6c08eb982816901d05ee9e02a7abc8736b279ee36531682a145.jpg)
 
 Finally, Nakamura has a strong opening hand that he doesn't need to Mulligan, playing a 1st turn elf. However, Tanaka also opens strong with a turn 1 Duress (grabbing a miscalculate), followed by a turn 2 Flesh Reaver. The Flesh Reaver beats both players down a bit, until Nakamura plays a Blastoderm. However, Tanaka is prepared and plays the ultimate hoser card, Perish, followed by a couple more mercenaries. Nakamura uses Treachery to grab a Merc but fails to draw any more creatures for the rest of the game as Tanaka rolls to the win.
 

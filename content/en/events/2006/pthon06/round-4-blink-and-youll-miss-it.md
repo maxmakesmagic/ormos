@@ -153,7 +153,7 @@ So I actually had something to write about, I tried to figure out what each play
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm4_nassifruel.jpg"><br><i>Nassif steamrolled Ruel in two quick games</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/71/61/716160111768b40dc5cd6d5899e0cdd561849edc6434d956d10a1fbe1c5ec92e.jpg"><br><i>Nassif steamrolled Ruel in two quick games</i></td></tr></tbody></table>
 
 After shuffling up for Game 2, Olivier pondered his hand for a while before his eyes suddenly tried to leap forward out of his head. He flopped his hand out at Nassif to show that he came *this close* to keeping a one-lander, where that solitary land was an Orzhov Basilica. I'm sure there will be someone out there this weekend a little less observant that Ruel who will undoubtedly shoot themselves squarely in the foot thanks to some frighteningly similar artwork.
 

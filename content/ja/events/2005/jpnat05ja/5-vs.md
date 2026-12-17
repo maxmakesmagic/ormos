@@ -244,7 +244,7 @@ render_recovery:
   - Moonlit Strider
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat05/jfm5_ando.jpg">&#10;      <i>本日二度目の登場となる安藤 玲二</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/cf/90/cf908392a54f87f30d41c12cf276d91d3aae77e8903e569a939c5bd9cf5fef90.jpg">&#10;      <i>本日二度目の登場となる安藤 玲二</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 以前のラウンドでもフィーチャーテーブルについていた**安藤 玲二**（東京）。
 
@@ -282,7 +282,7 @@ Game2
 
 だが、安藤は《浪人の洞守り/Ronin Cavekeeper》で殴り続け、ゲームの合間に「これ強くない？　強くない？　……やっぱないかぁ」と談笑していた《悪忌の隠者、ベンベン/Ben-Ben, Akki Hermit》が、6枚の山のバックアップで森田の《狐の守護神/Patron of the Kitsune》までも許容範囲に巻き込んでみせる。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat05/jfm5_morita.jpg">&#10;      <i>森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b6/a9/b6a942970c23889f22091910dda422d81cbc76e8928497a5ab29da63e8d1828c.jpg">&#10;      <i>森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 一方で、2枚目の《思考縛り/Thoughtbind》と《繕いの手/Mending Hands》で安藤の猛攻撃を逃れた森田。何とか膠着状態に持ち込むが、安藤の《悪忌の隠者、ベンベン/Ben-Ben, Akki Hermit》が邪魔でなかなかライフが削れない。そう思っていた矢先に引き込んできたのが《寄せる潮のずべら/Rushing-Tide Zubera》。
 

@@ -125,22 +125,22 @@ render_recovery:
 
  **Question:ジャッジメントでファーストピックしたい一枚（コモン）は？**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpnat02/940.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/jpnat02/938.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/jpnat02/939.jpg"></td>&#10;</tr>&#10;<tr><td>《秘儀の教示/<a>Arcane Teachings </a>》<br> -百瀬和之</td>&#10;<td>《秘儀の教示/<a>Arcane Teachings</a>》<br> -東野将幸</td>&#10;<td>《幻影の虎/<a>Phantom Tiger</a>》<br> -浅原晃</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ac/51/ac512cf3286dec660e25e501d1ab9e36ffead8283fcbdfe6369b992cc10ffe33.jpg"></td>&#10;<td><img src="https://i.ormos.uk/0f/ca/0fca4491087345daf09aa62246560bb68753052eba3a14e1cc9363568f0b2b95.jpg"></td>&#10;<td><img src="https://i.ormos.uk/b5/f5/b5f593929afe9012b4da7e727e16fbe93ecbee3e01102c568909b1b9fc92cce4.jpg"></td>&#10;</tr>&#10;<tr><td>《秘儀の教示/<a>Arcane Teachings </a>》<br> -百瀬和之</td>&#10;<td>《秘儀の教示/<a>Arcane Teachings</a>》<br> -東野将幸</td>&#10;<td>《幻影の虎/<a>Phantom Tiger</a>》<br> -浅原晃</td>&#10;</tr>&#10;</tbody></table>
 
  **Question:初日全勝の原動力となったカードは?**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpnat02/957.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/jpnat02/956.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/jpnat02/958.jpg"></td>&#10;</tr>&#10;<tr><td>「《激動/<a>Upheaval</a>》」<br> -木元健児</td>&#10;<td>「《調査/<a>Probe</a>》のノンキッカー最強やった」<br> -森田雅彦</td>&#10;<td>「《取り憑かれたエイヴン/<a>Possessed Aven</a>》」<br> -村上裕樹</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e9/cd/e9cda2691fbdcb962cfe8ea005bc80227859766f786023ba62dbffc2c50a306f.jpg"></td>&#10;<td><img src="https://i.ormos.uk/73/70/7370cbbfefb6fafc9d075f0ac4961f43923fa81276bbcf6352fcf5edde3fa3bb.jpg"></td>&#10;<td><img src="https://i.ormos.uk/58/c9/58c9e2d16c709ef3c89f09c8c01b4751484c240bcab50c1e4136aed2b84909e0.jpg"></td>&#10;</tr>&#10;<tr><td>「《激動/<a>Upheaval</a>》」<br> -木元健児</td>&#10;<td>「《調査/<a>Probe</a>》のノンキッカー最強やった」<br> -森田雅彦</td>&#10;<td>「《取り憑かれたエイヴン/<a>Possessed Aven</a>》」<br> -村上裕樹</td>&#10;</tr>&#10;</tbody></table>
 
  **Question:ジャッジメントで、スタンダードに一番影響を与えるカードは？**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpnat02/984.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/jpnat02/989.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/jpnat02/983.jpg"></td>&#10;</tr>&#10;<tr><td>「《セファリッドの警官/<a>Cephalid Constable</a>》」 <br> -荒堀和明</td>&#10;<td>「《藪跳ねアヌーリッド/<a>Anurid Brushhopper</a>》」 <br> -石田格</td>&#10;<td>「《幻影のニショーバ/<a>Phantom Nishoba</a>》」 <br> -森雅也</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f3/11/f3114c5357cc878f9d08bf43dbe90ac090d95c95c5ae662de89099ff330b2f28.jpg"></td>&#10;<td><img src="https://i.ormos.uk/ea/23/ea23afd862cc13ff0662cfb3210c1607f377b7bffe3dfd00621636a1e707ecef.jpg"></td>&#10;<td><img src="https://i.ormos.uk/e6/d1/e6d16d7214c145d61025523d70ad459518f5913db353c8c461d8bea5339acac3.jpg"></td>&#10;</tr>&#10;<tr><td>「《セファリッドの警官/<a>Cephalid Constable</a>》」 <br> -荒堀和明</td>&#10;<td>「《藪跳ねアヌーリッド/<a>Anurid Brushhopper</a>》」 <br> -石田格</td>&#10;<td>「《幻影のニショーバ/<a>Phantom Nishoba</a>》」 <br> -森雅也</td>&#10;</tr>&#10;</tbody></table>
 
   
  **Question:今のスタンダードでの最強デッキは？**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpnat02/985.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/jpnat02/986.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/jpnat02/988.jpg"></td>&#10;</tr>&#10;<tr><td>「サイカトグ」 <br>-中村聡</td>&#10;<td>「サイカトグ」 <br> -黒田正城</td>&#10;<td>「サイカトグ」 <br> -森勝洋</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/be/24/be24ccec76dc9bfa7486e8677b8d63613edf9836082a0b49b0ab128885a2403b.jpg"></td>&#10;<td><img src="https://i.ormos.uk/f5/d1/f5d1694e59e81bb1280e610d316b897005f37a9c35a0f03de401834043b09aa4.jpg"></td>&#10;<td><img src="https://i.ormos.uk/1c/c4/1cc4e08296b194f7eb4331fd36d704173ffd4eb7df4c8bbb2c2b736aab92d90d.jpg"></td>&#10;</tr>&#10;<tr><td>「サイカトグ」 <br>-中村聡</td>&#10;<td>「サイカトグ」 <br> -黒田正城</td>&#10;<td>「サイカトグ」 <br> -森勝洋</td>&#10;</tr>&#10;</tbody></table>
 
   
  **Question:自分を別にして、優勝してほしいのは？**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpnat02/982.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/jpnat02/980.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/jpnat02/987.jpg"></td>&#10;</tr>&#10;<tr><td>「石田格」<br> -岡本尋</td>&#10;<td>「ナカシュー以外かな（笑）。東野君とか雅也君みたいにワールドの権利持ってない人には頑張ってほしい」<br> -藤田剛史</td>&#10;<td>「まあ、誰でもいいや。真木とかどう？」 <br> -藤田憲一</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/70/6b/706b6f0fa10aaf1c0855551572255c9df512381011fa901cf55664d27e78c234.jpg"></td>&#10;<td><img src="https://i.ormos.uk/bc/12/bc120d18683962313e570e0a7a3eae98bafa4418dc8d35ec51eef1f99a1989da.jpg"></td>&#10;<td><img src="https://i.ormos.uk/4c/74/4c741837e1a89564f606d5dfad5fde7ce20e1c49e4fd8766493f1d0873929f9c.jpg"></td>&#10;</tr>&#10;<tr><td>「石田格」<br> -岡本尋</td>&#10;<td>「ナカシュー以外かな（笑）。東野君とか雅也君みたいにワールドの権利持ってない人には頑張ってほしい」<br> -藤田剛史</td>&#10;<td>「まあ、誰でもいいや。真木とかどう？」 <br> -藤田憲一</td>&#10;</tr>&#10;</tbody></table>

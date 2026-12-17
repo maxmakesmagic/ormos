@@ -840,14 +840,14 @@ Remember, these are my favorites. If you disagree with me, then by definition, y
 
 ### BEST IN CATEGORY
 
-**Alongi's Newbie Card Award: Sliver Queen.**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Alongi's Newbie Card Award: Sliver Queen.**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  Since I stepped through the *Portal* just in time for *Stronghold*, this was the first gold card I saw. I actually bought a box of *Stronghold* at retail – something ridiculous like $112, or nearly twice what I could have paid on the Internet – and pulled two Queens from it. 
 
 They were beautiful! Shiny gold background, extraordinary mana cost, beautiful artwork, and it even counted as a Sliver! (I had no idea what that last meant, but I was pretty sure it was cool.) And it was a 7/7! And I only had to pay 5 mana! And I could make more Slivers – again, whatever the hell those were…
 
 I am proud that my first newbie card turned out, in fact, to *be* a good card. Tournament players still use it! This is a way less embarrassing story to tell than if I called up, for example, Flowstone Mauler. (I really liked that one, too; but fortunately I opened the pack with Sliver Queen first.)
 
-**Alongi's First MVC Award: Grave Pact.**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Alongi's First MVC Award: Grave Pact.**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  Indirectly, this is the card that started my **Magic** writing career. I built a mono-black deck around it, and I also put Contamination in it. To counter that, some of my friends started playing mono-black, too – except they went a life-drain route. After a while, virtually every one of us had a mono-black deck.
 
 So I had to put that Grave Pact deck away! At least for a while. But it inspired the first Casual Fridays on the Dojo, and got me thinking more strategically about the game in multiplayer – is there a metagame? Should I take Contamination out of the deck? How do I deal with pesky enchantments like Subversion, and direct damage like Drain Life?
@@ -860,7 +860,7 @@ Those interested in copying the deck should know that the only absolutely necess
 
 Whatever you play with Grave Pact, expect attention. That deck above draws furious fire from our group whenever anyone recognizes it…and still sneaks out a win, perhaps once every three or four tries. That's good enough for me. This deck will stay together, and continue to evolve. I just can't imagine breaking the Pact! Most Valuable Card, indeed.
 
-**Alongi's Fast-Game Favorite Award: Furnace of Rath.  ![](http://www.wizards.com/sideboard/images/cardback.jpg)**  
+**Alongi's Fast-Game Favorite Award: Furnace of Rath.  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)**  
  It's appropriate, just a couple of weeks before *The Two Towers* comes out, to remind readers of one of Gollum's favorite riddles:
 
 > *This thing all things devours  
@@ -872,7 +872,7 @@ Whatever you play with Grave Pact, expect attention. That deck above draws furio
 
 The answer is "time." Once the Furnace hits the board, everybody in the game now has half as much. A great option for those times when you're approaching the end of the night, and you just want to force in "one more quick game"! The point of **Magic** is to play, and this card lets you play more games, more quickly, than just about any other single card. That's good for something.
 
-**Alongi's First Golden Oldie Award: Spirit of the Night.**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Alongi's First Golden Oldie Award: Spirit of the Night.**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  No, it's not a real golden oldie. (I also bought a Nicol Bolas that day, but this story's better.) You have to realize that for a player who came in during *Stronghold*, *Mirage* was pretty darn old – plus, I didn't know what all those expansion symbols meant, anyway. A palm tree? Looks old. Heck, it could have come out of Alpha, for all I knew. There it was, hanging in a sleeve pinned to the shop's cork board. Under *glass*. I mean, it's *already* good, right? Then I took a look at it.
 
 Three black symbols… and another 6! Why, that's…(counts on fingers)…*nine mana!* This sucker's going to be *good*.
@@ -883,10 +883,10 @@ Flying! Trample! No summoning sickness! Get the net!
 
 It cost me fifteen dollars. (Do you all get by now that I used to spend way too much money on this game, and that I understood nothing about card value or bargains? In any case, let's hear it for websites that compensate their writers, or my kids wouldn't be eating today.)
 
-**Okay, Alongi's First *Real* Golden Oldie Award: Maze of Ith.**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Okay, Alongi's First *Real* Golden Oldie Award: Maze of Ith.**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  In my first [returning veterans article](/en/articles/seriousfun/2002/10-15-welcome-back), I hinted at what this did to a fellow newbie and I upon our first meeting. The next day, I was at the local card shop buying two of them (one for each of my favorite decks, since they used to be Type 1 restricted). I've backfilled a good deal of my collection with the most useful rares from the older sets, but to me, old-school will always mean Maze of Ith.
 
-**Alongi's Favorite Collectible Award: L'Abisso (The Abyss, Italian).**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Alongi's Favorite Collectible Award: L'Abisso (The Abyss, Italian).**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
 ![L'Abisso](https://i.ormos.uk/3a/66/3a66af68c61d04f4a5c25646d9c6df495e512d4152caffc0c906689926cebb20.jpg) As far as collectibles go, there are certainly better cards, even in my own collection. Something like this goes for a fair chunk, but it's not anywhere near three figures, and a I have a couple of cards in that higher range.
 
 The reason I like it is because of how I won it. It was during *Invasion* block, in my limited heyday (which to many established pros would be a dry spell!), where I seemed to always choose the right card in draft, make the right sealed deck, and play the right card at the right time. For a while, my rating hung above 1800, which is average for a player who practices. (None of your business what it is now! Let's just say I didn't practice as well with *Odyssey* limited.)
@@ -897,10 +897,10 @@ At the end of the winning game of the final match, I didn't go nuts and wave my 
 
 I don't play with it. It looks just fine where it is, in the hard plastic case it wore in the store where I probably played the best **Magic** of my life to date. If I ever do better, I might break it out and find a deck for it.
 
-**Alongi's Most Worn Edges Award: Wall of Blossoms.**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Alongi's Most Worn Edges Award: Wall of Blossoms.**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  It's simply the card (beyond basic lands) that's in more of my decks than any other, and has been for some time. Mystic Snake is a close second, and Wild Mongrel ain't that far behind either. I am playing an awful lot of green nowadays! It must be getting good. With luck, Naturalize will let me phase out my white decks altogether…(no, I don't mean it. All you white mages can calm yourselves. Just Pay No Heed, or whatever you do when the going gets rough.)
 
-**Alongi's Multiplayer Card Hall of Fame Champion: Pernicious Deed.**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Alongi's Multiplayer Card Hall of Fame Champion: Pernicious Deed.**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  There is no card in multiplayer that saves your butt with the alarming frequency, thoroughness, efficiency, and even politeness (it keeps lands, and you can set it to save a few choice creatures) that this board-clearer does.
 
 I have two different decks that run Pernicious Deed. Here is my current favorite, and a deck that has the most successful record of any I've played. Yes, it has plenty of rares. This is what happens when you slowly build up a deck over a year and a half – it gets pretty good, and pretty expensive:
@@ -915,14 +915,14 @@ Can anyone predict the end of this story? If your friends are dorks like mine ar
 
 Anyway, Bind and Interdict are getting pretty good in our group, and any card that inspires that sort of nonsense has to be in an article like this.
 
-**Alongi's Most Flexible Format Award: Misdirection.**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Alongi's Most Flexible Format Award: Misdirection.**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  In chaos, it comes out as a nasty surprise to the mortal foolish enough to go after you or your stuff – and as a warning to everyone else.
 
 In team, it protects your friends from horrible things and inflicts them on the shadowy figures sitting on the wrong side of the table.
 
 It's a nice, warm comfy feeling in your hand. (As long as you have another blue card handy!)
 
-**Alongi's Most Humorous Card Award: Psychic Battle.**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Alongi's Most Humorous Card Award: Psychic Battle.**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  I do not have a Psychic Battle deck. I have never played with the card. But my friends and I crack up whenever we see it, since it just seems so ridiculous a concept. I mean, you can have the most well-designed deck in the world, and it can run off track simply because (da-da-DUM)…"It's time for a *psychic (echo echo) battle (echo echo)!"*
 
 It turns entire games on their head, and it's a ton of fun – here's the deck that my friend Todd Petit uses when he wants to raise spirits:
@@ -935,12 +935,12 @@ Rhox and Penumbra Wurm are metagame calls against global clearers (which, after 
 
 Runner-up card in this humorous category: Lexivore, by simple virtue of its flavor text.
 
-**Alongi's Most Successful Contest Award: Graceful Antelope.**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Alongi's Most Successful Contest Award: Graceful Antelope.**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  I didn't think a plainswaker could get so many [nifty ideas!](https://web.archive.org/web/20021203000000/http://www.wizards.com/leaving.asp?url=http://www.starcitygames.com/php/news/expandnews.php?Article=2163&origin=mtgcom_daily_aa49) From Stench of Evil to Dwarven Thaumaturgist to Caribou Range to Dual Nature, Graceful Antelope got a great variety of companions. At the time I was beginning to think Break this Card was a bit played out; but my readers proved me wrong. I had some terrific conversations with readers as a result of this card, so who cares if it's not that good?
 
 And it's white. I needed to get a white card in here, somewhere. Speaking of which…
 
-**Alongi's Readers' Choice Award: Swords to Plowshares.**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Alongi's Readers' Choice Award: Swords to Plowshares.**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  Even when I'm not getting passionate but misguided emails from readers who think I have anything to do with the Extended format or reprints, I hear quite a bit about Swords from my friends out there. It seems consistently to appear in any deck that will support it, and it holds a special place in the heart of veteran players who (correctly) see it as the best spot removal spell ever printed. What that tells me (and there's other anecdotal data, on other cards, to support this) is that casual/group players don't necessarily always want goofy cards. We more often want cards that can bend in strange ways, but are also capable of worthwhile effects, like Astral Slide or Genesis. (And yes, Graceful Antelope was stretching it, but in a good way!)
 
 By the way, I'm looking into a way where I can set up a poll to let you guys have a *true* Readers' Choice Award. But bear in mind, even choosing nominees would likely get everyone fired up. Let me think about it, and I'll try to find a reasonable way to organize this…

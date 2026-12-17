@@ -166,7 +166,7 @@ Flavor text, too, has been carefully developed to enhance the environment. "I ho
 
 The designers agree that even when preparing a standalone for the public, they are focused on the big picture and not on the intricacies of specific card combos—although Elias said with a straight face that [Cadaverous Bloom](https://web.archive.org/web/20111205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom) was deliberately designed for its multiple-card deck idea.
 
-![Cadaverous Bloom](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cadaverous+Bloom)
+![Cadaverous Bloom](https://i.ormos.uk/75/4b/754b66e5dc194039b02d9416ad1004b46535a8b364f3be1fd00dcc94921644ed.jpg)
 
   
 

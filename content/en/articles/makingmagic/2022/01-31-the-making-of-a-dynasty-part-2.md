@@ -150,13 +150,13 @@ If we wanted this to be a return to Kamigawa, we needed to explore what mechanic
 
 **Bushido *(When this creature blocks or becomes blocked, it gets +1/+1 until end of turn.)***
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brothers+Yamazaki)](https://web.archive.org/web/20220131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki)
+[![](https://i.ormos.uk/d5/bb/d5bbc1fabbc1690ae9b4ee70ccb5372de864531796efc428014558b71d64d905.jpg)](https://web.archive.org/web/20220131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki)
 
 As mechanics from the block go, bushido is one of the better ones in that it's simple and plays well. Its biggest problem is that it just isn't something we wanted to put on a lot of creatures. Also, its thematic tie to Samurai added some complications. In the end, we decided we could write it out on a card or two, but we didn't want to bring back the whole keyword.
 
 **Flip cards (Cards with two states that can flip from one state to the other.)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Erayo%2C+Soratami+Ascendant)](https://web.archive.org/web/20220131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erayo%2C+Soratami+Ascendant)
+[![](https://i.ormos.uk/6a/b7/6ab7de9d0cd0015705fee5c77b4ae62f8746ad5e16703212b643dbfedb407f29.jpg)](https://web.archive.org/web/20220131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erayo%2C+Soratami+Ascendant)
 
 The biggest strike against flip cards is that we've figured out how to do them better with transforming double-faced cards (TDFCs). Flip cards were both considered aesthetically unpleasing and caused confusion about which version they were, especially when tapped, both problems solved by TDFCs. As you will see below, we did find a way to bring transformation to Kamigawa.
 
@@ -180,7 +180,7 @@ I've talked in articles about how I wish this had been splice on instant or sorc
 
 **Arcane (An instant and sorcery subtype)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evermind)](https://web.archive.org/web/20220131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evermind)
+[![](https://i.ormos.uk/19/6b/196b82168d3e40b2cec8fe487461e787940bf976aa589c98ed50fb35f97c9750.jpg)](https://web.archive.org/web/20220131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evermind)
 
 One of the rules in design is that we don't use subtypes on anything other than creatures if it's not mechanically relevant in the set. That meant we wouldn't use Arcane unless there was a mechanical reason for it. Obviously, we didn't use splice, but we did talk about finding a different reason to use it, but nothing ended up in the file that made sense being Arcane.
 
@@ -204,7 +204,7 @@ I feel the same way about channel that I do about kicker. The mechanic is a litt
 
 **Epic *(For the rest of the game, you can't cast spells. At the beginning of each of your upkeeps, copy this spell except for its epic ability.)***
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring+Ideal)](https://web.archive.org/web/20220131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal)
+[![](https://i.ormos.uk/c9/43/c943eaab66c88be220436aff3ecab87e7b4bde97ec806e163dea1f7a5077351d.jpg)](https://web.archive.org/web/20220131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal)
 
 Brian Tinsman designed epic in his quest to make something that felt like a legendary spell. It was a rare cycle in *Saviors of Kamigawa*, and it wasn't received well. "For the rest of the game, you can't play spells" proved to be a bit too much of a downside for most players.
 
@@ -214,7 +214,7 @@ This was a weird ability word linking together four cards that all bounced numer
 
 **Wisdom (Hand size matters)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meishin%2C+the+Mind+Cage)](https://web.archive.org/web/20220131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meishin%2C+the+Mind+Cage)
+[![](https://i.ormos.uk/4e/0f/4e0f4a9a78b7a2dab1a26f8f5bb2b30bd970e0a2250df9dd520f0987559e5272.jpg)](https://web.archive.org/web/20220131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meishin%2C+the+Mind+Cage)
 
 The main mechanic theme to *Saviors of Kamigawa* was "hand size matters." Wisdom was the informal nickname given to it. It didn't really tie into the Japanese flavor and wasn't all that synergistic with the other mechanics in the block. I do think it's a theme we might be able to use in the right set (although it has a lot of challenges), but it's not a great fit in Kamigawa.
 

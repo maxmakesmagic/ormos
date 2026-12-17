@@ -99,7 +99,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a895.jpg)
+![](https://i.ormos.uk/21/d9/21d9fd15520ca3354ebb4f35f717727d17b48c45a738036255607aea5987cdfa.jpg)
 
 Valentin started off killing Adam's creatures as they were played one by one.
 
@@ -115,7 +115,7 @@ Valentin tutored. Adam said, "So you don't have the Echoes in hand?"
 
 After Haunting echos resolved removing just about Adam's entire deck from his library, Adam said, "I bet I got a lot of lands in there," looking at the deck. "I love this game," Adam said as he cast Quiet Spelcuation for Krosan Reclamation, the only card with flashback left in his entire deck. Adam removed it from the game and said, "It can join its friends." Adam had nearly his entire deck removed from game. "Stop tapping mana," Adam said as Valentin cast a spell on his turn. Valentin began waiting for the shade to finish off Adam. He then top decked a Diabolic Tutor for Nantuko Shade and Adam scooped up the cards.
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a884.jpg)1-0 advantage Valentin.
+![](https://i.ormos.uk/34/08/3408c03081044f79dabe8d7c8b71a95c91f80a50881d09ffe66296fa52e2367e.jpg)1-0 advantage Valentin.
 
 ### Game 2
 
@@ -129,7 +129,7 @@ Valentin made a Nantuko Shade. "Lucky," said Adam. The next turn, Adam cast Quie
 
 The next turn after the shade attacked life totals stood at 4 to 20.
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a885.jpg)
+![](https://i.ormos.uk/06/77/06778e43ff80c18a8dde7990b5de4caf2a4c1d834aa3372effaa477d1ca4de81.jpg)
 
 Adam made four bears, and when Valentin untapped he had a long think to decide what to do about them. He decided to start taking them out one by one with edict and butcher and an attack by the shade. Despite being able to make four bears a turn for quite a while, Adam was falling behind, as Valentin used up his elim spells on Adam's tokens. Adam cast yet another four bears when it was his turn.
 

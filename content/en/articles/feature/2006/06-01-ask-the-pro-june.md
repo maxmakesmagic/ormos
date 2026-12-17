@@ -173,7 +173,7 @@ Other predictions: First PT Top 8s in 2006 for David Brucker, the best German pl
 2006 World Champion: Akira Asahara  
  2006 World Finalist: Rogier Maaten
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/poy_kenji.jpg)*Olivier predicts back-to-back Player of the Year titles for Kenji.*
+![](https://i.ormos.uk/3f/a7/3fa776b8b1b0a1fe2fc945a07f979f1eaaa1ae67ecb12f5e5c3a410683121814.jpg)*Olivier predicts back-to-back Player of the Year titles for Kenji.*
 
 2006 Player of the Year: Kenji Tsumura  
  2006 Rookie of the Year: Wesimo Al-Bacha  

@@ -77,13 +77,13 @@ render_recovery:
   - Annul
   occurrences: 61
 ---
-![Ostrovich vs Budde](http://www.wizards.com/sideboard/images/ptno03/934.jpg "Ostrovich vs Budde")
+![Ostrovich vs Budde](https://i.ormos.uk/c2/3e/c23e8101930b56cd9a3cf873587954635b4d0a51c4a1f1862c9f180d0a94918c.jpg "Ostrovich vs Budde")
 
 Diego Ostrovich had a solid season last year, especially on the Grand Prix circuit. Just as he and Carlos Romao made Latin American Magic a force on the Pro Tour at Worlds last year, they followed up with strong showings, proving that their success was not a fluke. Kai Budde, on the other hand, hasn't even won a Pro Tour this season! Granted, there's only been one so far, but after Phoenix Foundation steamrolled the competition on the way to Sunday, many assumed it was a foregone conclusion that they would three-peat. But, it was not to be, as they lost to eventual champions The Brockafellas- the result of which was so stunning that the crowd was silent in disbelief. Needless to say, it wouldn't quite be a Pro Tour season without Kai winning at least one of the events, and he's looking to do it here. With a record of 4-1, he's well on his way.
 
 ### Game 1
 
-![Ostrovich! Zoom!](http://www.wizards.com/sideboard/images/ptno03/935.jpg "Ostrovich! Zoom!")
+![Ostrovich! Zoom!](https://i.ormos.uk/0c/fb/0cfbf1b8014fd15202c2158779015ccbea47ac6a77739593e9baa8c025eefa62.jpg "Ostrovich! Zoom!")
 
 Both players mulliganed down to six. Ostrovich opened with Ancient Tomb and Grim Monolith, and Budde had a first turn Monolith as well off City of Traitors. Voltaic Key and Thran Dynamo gave Ostrovich more to work with, while Budde played Gilded Lotus and a Dynamo. Ostrovich was the first to use all that mana to play a big spell, casting Stroke of Genius to draw eight cards. He then played Chalice of the Void for one, and ended his turn. Budde Tinkered for Mindslaver and activated it, looking at Ostrovich's hand of island, two Chalices, two Dynamos, Masticore, Tinker and City of Traitors. The Dynamo was Tinkered into Grim Monolith, as Budde lamented, "There's nothing in there that kills you." A Chalice came out on four, nullifying most of Ostrovich's hand. Budde followed up on his turn with Mishra's Helix, which wasn't terribly threatening since Ostrovich had a Key and two Monoliths. He played his third Chalice of the game, setting it to three. 
 
@@ -99,7 +99,7 @@ Ostrovich 1 - Budde 1
 
 ### Game 3
 
-![This Mindslaver leaves something to be desired](http://www.wizards.com/sideboard/images/ptno03/933.jpg "This Mindslaver leaves something to be desired")
+![This Mindslaver leaves something to be desired](https://i.ormos.uk/1e/0c/1e0c92d2d9d6e28261311f5c9cbaa22cd7708780c3bb6ab890c484d32a0d9f71.jpg "This Mindslaver leaves something to be desired")
 
 Ostrovich played Kill Switch, and Budde accelerated quickly with Grim Monolith and two Dynamos. Damping Matrix came out a few turns later, making Ostrovich's Mindslaver less than impressive. However, thanks to Stroke of Genius and Metalworker, he was able to produce lots of mana and cast Upheaval, playing two Metalworkers after it resolved along with two Thran Dynamos, Voltaic Key and Kill Switch. When Budde replayed all his mana producing artifacts capped off by Damping Matrix, Ostrovich had Annul waiting. He then untapped and drew nineteen cards off Stroke of Genius, leaving Voltaic Key free to untap a Metalworker. The activation produced 28 mana, and Ostrovich played Mindslaver and activated it, followed by another Key to untap the Metalworker and produce even more mana. Clockwork Dragon, and another Mindslaver followed. The mana left floating pumped up the Dragon enough to convince Budde to concede.
 

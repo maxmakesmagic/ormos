@@ -85,7 +85,7 @@ The first class of cards that we make at uncommon are our [Serra Angel](https://
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serra%20Angel)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra%20Angel)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Air%20Elemental)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air%20Elemental)
+[![](https://i.ormos.uk/cd/04/cd0449c6a7e81ed0b2e783bc9bbe8b80a180564fef88880d4e9d97fe4d02ef49.jpg)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air%20Elemental)
 
 The important part about these cards is they help provide a ticking clock to Limited games. Perhaps unsurprisingly, several of the categories of cards I'll list here are there to make sure that the game has good ways to come to a natural conclusion. With the way we make commons, it is very easy for games to get locked up. Due to that, we need some number of cards that each person can have in his or her deck that will bring a game to its conclusion.
 
@@ -117,11 +117,11 @@ The difference between the removal at common and uncommon usually comes down to 
 
 The next kind of card you will often see at uncommon is the stall breaker. The most classic version of this card is [Overrun](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun), but we have pretty much decided that while that effect can be uncommon, it should probably be a little weaker than [Overrun](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) itself. Another version of this type of card that has been printed a few times before is [Sleep](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep), or even just [Blaze](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze). The goal here is to provide a huge game-winning spell that is somewhat situational in the early game, but when the game actually does come down to a stall, there is a way for it to end.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overrun)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun)
+[![](https://i.ormos.uk/8e/c8/8ec83d49de1aafb982ae43db9a5046c13881f7405abc65ee9cc85727965c7f11.jpg)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sleep)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blaze)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze)
+[![](https://i.ormos.uk/c5/3d/c53d8cea587a60ab87f1aa959aa35c24d5bdc769a2c06dc2540f3fc07414fa54.jpg)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze)
 
 These cards exist because, like the [Air Elemental](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)s above, we need a way for Limited games to end. When playing games with just commons, a large number of games will either come down to who drew more land or to one small evasion creature winning over a large number of turns against a board stall. The power level of commons is relatively flat compared to that of our other rarities, and when you have a lot of cards of around the same power level, and since we print fewer two-for-ones at common, often the order they are played in is less important than their sheer number drawn vs. the number of lands. By putting in cards that are situationally very strong, but not good when you are behind, we create some amount of interplay between decks, and allow for both exciting draws and disappointment when a player draws a situational card when it is not good. It also lets a player who has already drawn a stall-breaker to attempt to force the game into a stall, so that player can get the most use out of the card.
 
@@ -131,9 +131,9 @@ Perhaps the most iconic kind of uncommon in Limited is the build-around-me uncom
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spider%20Spawning)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider%20Spawning)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning%20Rift)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Rift)
+[![](https://i.ormos.uk/d9/8d/d98d84ff7379799ae65ef49f8bbad3bfcd5993146dff4c0b3c69f535d9014add.jpg)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Rift)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dampen%20Thought)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen%20Thought)
+[![](https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg)](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen%20Thought)
 
 Build-arounds provide a lot of texture to the Limited environment, giving experienced players something new to do, but they also clearly spell out things that should matter for new players. [Burning Vengeance](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Vengeance), for instance, is the typical "do the set's theme, get a free [Shock](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)" enchantment. The awesome thing about a new player opening a card like this, is that the player quickly understands now that casting spells from your graveyard is a thing that you should worry about in *Innistrad*. It gives those players a reason to try a new thing out with their deck building in either Limited or Constructed.
 

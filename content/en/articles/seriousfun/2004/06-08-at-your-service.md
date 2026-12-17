@@ -119,7 +119,7 @@ A couple of months ago, I wrote a column ("[Chronic Sliverocity](https://web.arc
 
 Beyond the creatures, you'll likely want a "sacrifice vehicle" – perhaps [Blasting Station](https://web.archive.org/web/20040608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station) or [Spawning Pit](https://web.archive.org/web/20040608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawning+Pit) or [Attrition](https://web.archive.org/web/20040608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attrition) or some such. Just keep in mind that any surviving creatures are bringing back all creatures with the same name during their controllers' upkeeps.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa127_picMain_en.jpg)
+![](https://i.ormos.uk/78/9f/789f4fb034c09fbcd2e1b573d68be1b76d4aae8b0617feb968a261bc180648d6.jpg)
 
 Legends are naturally a poor choice. So are incarnations – though if you have the means of sacrificing them at instant speed, you might be on to something interesting…
 
@@ -139,7 +139,7 @@ This is also a good way to learn a bit about metagaming, if you haven't done it 
 
 **Basic premise**: Borrowing a page from a "big deck" format, all players share library and graveyard. Each player must contribute a deck with four Myr Servitors to the common library
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa127_pic1_en.jpg)
+![](https://i.ormos.uk/4e/bf/4ebf570c1aca047252bdf635982af0d87663036194dc1a5ab1710f7b75708f9f.jpg)
 
 **The ideal outcome**: "Big deck" formats are by their very nature unpredictable events – some cards will cause some rules questions – but our hope is that a massive army of servitors will continually sway allegiance. Your group will have to decide what to do when more than one player controls a surviving Myr Servitor, and there are (for example) seven Myr Servitors in the common graveyard. Who gets them?
 
@@ -174,7 +174,7 @@ There. Now the Servitors are slugging it out on the battlefield, occasionally sa
 
 **Basic premise**: *Players* are [Myr Servitor](https://web.archive.org/web/20040608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Servitor)s. That is, during each player's upkeep, if there is another player alive, all "dead" players come back into the game.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa127_pic2_en.jpg)
+![](https://i.ormos.uk/bb/49/bb49fac2157b3e476926118eecc52c70a5daee25ce142e845e81a9053aff5a9f.jpg)
 
 Each returning player should "come into play" controlling four basic lands of their choice, one creature of their choice, and four cards in hand. Each time they come back, a player should lose two cumulative life – so the first return is at 18 life, the second return at 16, and so on. (Adjust these parameters as necessary.)
 

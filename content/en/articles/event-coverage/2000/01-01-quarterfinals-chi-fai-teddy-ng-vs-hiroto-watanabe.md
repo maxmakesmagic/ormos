@@ -46,13 +46,13 @@ render_recovery: []
 ---
 *By Collin Jackson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/QFPLNg.jpg)
+![](https://i.ormos.uk/b5/d4/b5d4f2298a5ceb9f83d854f5af896dc4d20897f3682cc3ef60787680560c5e80.jpg)
 
 Ng got off to a slow start in the first game, casting no spells on the first or second turns. He played a third-turn Fresh Volunteers, but by then Watanabe had complete control. Using Llanowar Elf and Birds of Paradise, Watanabe played Plow Under on his third, fourth, and seventh turns. Without mana, Ng was helpless.
 
 What happened on turns five and six? Watanabe played Deranged Hermit and paid echo on it. Ng's Volunteers were no match for four 2/2 squirrel tokens, and he soon succumbed to combat damage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/QF1.jpg)
+![](https://i.ormos.uk/9d/4b/9d4b12ed96af12801d464f94f673890a484ee1675ecc7f58eab02a80d90303aa.jpg)
 
 Watanabe's hand in the second game contained Gaea's Cradle and Rishadan Port but no actual green mana. He had three Birds of Paradise, but no way to cast them. After failing to draw a forest over the next four turns, he was quickly overwhelmed by Ng's weenie creatures.
 
@@ -60,6 +60,6 @@ Watanabe used mana acceleration and Rishadan Port in the next game to quickly ta
 
 The next game began with an embarrassing mistake on Ng's part. On the second turn he tapped a plains and a Rishadan Port, thinking that he had a Fresh Volunteers in hand. It turned out that he actually had a Steadfast Guard, so he was forced to take mana burn. It didn't matter much, however, because he had no chance against Watanabe's great draw.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/QFPLWatanabe.jpg)
+![](https://i.ormos.uk/ba/5b/ba5bf8e3af99c6110542d911f459ff70af375e530cd16f6aa00f71773ce43f71.jpg)
 
 Watanabe played Plow Under, then brought three Deranged Hermits into play with the help of Skyshroud Poacher. Topdecking a Gaea's Cradle, he tapped it for 15 mana to cast Masticore and blow away all of Ng's creatures. Watanabe dramatically sent in his squirrels to win the match 3-1.

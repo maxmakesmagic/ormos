@@ -51,7 +51,7 @@ render_recovery: []
 
 Neeman won the die roll and elected to play first, but it was West who started off casting with a first turn Duress taking Burning Wish (Burning Wish, Starstorm, Exalted Angel, Lay Waste, Secluded Steppe and Forgotten Cave). A Duress on the next turn nets him the freshly drawn Lightning Rift. West casts Pillage on the Secluded Steppe and Neeman cycles away Akroma’s Blessing in response.
 
-![](http://www.wizards.com/sideboard/images/ausnat03/a961.jpg)
+![](https://i.ormos.uk/ac/7f/ac7f4a06948d8528ffd38a01d109b50380ccb41e691df337734c2b8813f9564e.jpg)
 
 The Pillage does the damage though and despite another draw phase and a main phase cycle Neeman cannot find another land. West burns off an Overmaster and ends the turn, with Neeman finding a Forgotten Cave and casting a Lightning Rift. West casts a Befoul on Neeman’s last source of white mana and passes the turn across.
 
@@ -61,7 +61,7 @@ West leads 1-0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ausnat03/a960.jpg)
+![](https://i.ormos.uk/8e/78/8e78b3896b4507c709075203500119f07ba38f6de9de43c8fc37a88d1630c5c0.jpg)
 
 West burns off an Overmaster on turn one and passes the turn back to Neeman who plays out a second turn Lightning Rift. West burns out another Overmaster and passes again, with Neeman cycling Blessing in his main phase hoping to find a third land. When he doesn’t find one the turn passes back across to West, with a Pillage bringing a world of hurt to Neeman who sees his other land Lay Wasted in the next turn.
 

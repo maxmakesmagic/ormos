@@ -44,11 +44,11 @@ archive_source:
   sha256: d7226bc155236e9456c119132a4fd7944c13eb4cb2f99bfad1063084ca6f646f
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/top8.jpg)
+![](https://i.ormos.uk/6b/1f/6b1fc59a59ce252c298ff7d2c35229ce580815e15849d6c122db7caa936a576f.jpg)
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/top8_lax.jpg)
+![](https://i.ormos.uk/d2/85/d285e2da4203b8e96320e77d17cd13c0f74a34b477a7eebd34d5978f21b0d0f0.jpg)
 
 *Ari Lax*
 
@@ -77,7 +77,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/top8_woods.jpg)
+![](https://i.ormos.uk/07/dd/07dd7acb638a0072df5cea2a9403130e768e79bc2f218c1ca11f676acd75c247.jpg)
 
 *Conley Woods*
 
@@ -109,7 +109,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/top8_stoll.jpg)
+![](https://i.ormos.uk/44/41/444133874a2666af12a25bd7d00f5182415f910ff0fe3837c782eea1cbd8df63.jpg)
 
 *Kyle Stoll*
 
@@ -140,7 +140,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/top8_kolos.jpg)
+![](https://i.ormos.uk/6d/42/6d42f37fc5c4259284e2a0c06ae11603157ba37389a9908c6343751fd577b0ff.jpg)
 
 *Conrad Kolos*
 
@@ -171,7 +171,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/top8_juza.jpg)
+![](https://i.ormos.uk/33/cc/33ccfb151bcb65cb38ae161bed331ddca061206fc258b211ff5a7f1bf129d593.jpg)
 
 *Martin Juza*
 
@@ -200,7 +200,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/top8_thompson.jpg)
+![](https://i.ormos.uk/ac/c7/acc761eaf669ca6fa7bce16e9e12e0711083da789ea030cf744adc26940717ad.jpg)
 
 *Gerry Thompson*
 
@@ -229,7 +229,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/top8_utterleyton.jpg)
+![](https://i.ormos.uk/52/3a/523a5e577938bd4c9f8a3b4ee2dcb6dfec64d9f58007afae776b947881418f11.jpg)
 
 Josh Utter-Leyton
 
@@ -258,7 +258,7 @@ Josh Utter-Leyton
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/top8_fabiano.jpg)
+![](https://i.ormos.uk/e1/df/e1dfb1d9ab762dee22aba13b2457a379fb7a7c40b9e6262c4cf21e2f1a57d9d8.jpg)
 
 *Gerard Capashen*
 

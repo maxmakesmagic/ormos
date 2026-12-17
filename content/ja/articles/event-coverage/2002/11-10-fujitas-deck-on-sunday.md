@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTTOK01/714.jpg)*Everyone said, 'I miss you.'*今週末、私は様々なプレイヤーやスタッフからこんな言葉を投げかけられたものだった。
+![](https://i.ormos.uk/76/b3/76b30121e85659793ab993113a042de4e53e62987b4741960ddcbc6462e3c1f6.jpg)*Everyone said, 'I miss you.'*今週末、私は様々なプレイヤーやスタッフからこんな言葉を投げかけられたものだった。
 
 *「藤田剛史はなんで来てないの？」*
 

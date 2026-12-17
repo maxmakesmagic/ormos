@@ -343,7 +343,7 @@ render_recovery:
 
 Akira Asahara is still looking flash, now complete with a suit jacket to compliment his Jon Finkel-style shirt and tie - plus the added local flavor of a small, bright green juice box featuring a yellow bird and a red sun.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/sf_asahara.jpg"><br><i> Asahara's fashion sense and playing ability was on display.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b7/68/b768bf76351969032e5de5a25c8a766f0c4b25da1cdce1163f69195b4dabb782.jpg"><br><i> Asahara's fashion sense and playing ability was on display.</i></td></tr></tbody></table>
 
 "Japanese drink of champions?" asked Asahara's opponent, one Frank Karsten, who is dressed somewhat casually in comparison. 
 
@@ -363,7 +363,7 @@ He then cast the Goryo's Vengeance on the Yosei that had been there from turn on
 
 Karsten 1, Asahara 0
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/sf_karstenasahara.jpg"><br><i>Karsten and Ashara, with a seat in the Finals on the line.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e9/ef/e9ef93400a8518df7077b7b49e545fdd3c39f044bfcfa2fd40248435b0f71d26.jpg"><br><i>Karsten and Ashara, with a seat in the Finals on the line.</i></td></tr></tbody></table>
 
 Sideboarding:  
  Karsten:  
@@ -393,7 +393,7 @@ In what could be considered a mild declaration of war, Asahara's suit jacket cam
 
 Despite Karsten letting Asahara have the play in Game 1, he elected to play first again for Game 2. The first non-mana spell of the game came in the form of Asahara's Ivory Mask. Karsten responded with a Gifts Ungiven that put Cranial Extraction and Kodama's Reach in his hand, and Rending Vines and Hana Kami in the grave. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/sf_asahara2.jpg"><br><i>The jacket's off, and Asahara's getting serious.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b7/97/b797325c7ba43414492b710ac63aa140019a5e58a8e5a8228e80a98f52f68454.jpg"><br><i>The jacket's off, and Asahara's getting serious.</i></td></tr></tbody></table>
 
 A few turns later, Karsten spliced Soulless Revival on to his Kodama's Reach, starting the Hana Kami-Soulless Revival splice cycle of abuse with his Rending Vines targeting Asahara's freshly played Genju of the Realm. The scoop from Asahara came not long after.
 
@@ -425,7 +425,7 @@ After receiving such a swift and merciless beating in Game 4, Karsten made a sho
 
 As before, both players built up their mana bases with Fellwar Stones and Sakura-Tribe Elders, looking for that big turn to crush the other before they in turn were crushed themselves. Karsten led with a Gifts Ungiven, again for the Hana Kami engine, only to have Asahara throw down a big Enduring Ideal. With Karsten having only six land in play and a Sakura-Tribe Elder, there was some speculation amongst us reporter-types as to whether or not Asahara should have started Confiscating Karsten's green mana sources instead of slapping out the big crowd pleaser, Form of the Dragon. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/sf_karsten.jpg"><br><i>Karsten didn't want to see a 2-0 advantage go down the drain.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8c/f8/8cf8b77cf4e118b1368a5ad3faa51444b1b1bd0a898e35e70d54ea36435ee6d4.jpg"><br><i>Karsten didn't want to see a 2-0 advantage go down the drain.</i></td></tr></tbody></table>
 
 But Form of the Dragon it was, which left Karsten able to play the Greater Good languishing on top of his library (courtesy of his Sensei's Divining Top), sacrifice the Elder to draw one and discard his Yosei and two other cards while still having the Goryo's Vengeance in hand for the win. 
 

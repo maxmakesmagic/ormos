@@ -147,7 +147,7 @@ render_recovery:
 ---
 For Gary Wise, the Sunday of a Team Pro Tour is familiar territory. This is his third appearance in a team Top 4 in the last four years, so to say he's good at this format would be an understatement. He won the whole thing in 2000, but lost in the first round last year to an undermatched 2020 team in an upset.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a806.jpg)
+![](https://i.ormos.uk/cb/3f/cb3f6db6b559d018b971afabad6de84f76f35f215820390a28d50cb93df97893.jpg)
 
 This has been somewhat of a theme on the Team Pro Tour, as there is always one "relatively unknown" squad that beats a veteran team to advance to the finals. In 2001, it was Les Plus Class beating Illuminati, and last year 2020 defeated Wise, Maher and Reeves. With three intimidating veteran teams in the Top 4 it would be easy to dismiss Original Slackers, but history has shown they can pull it off. After all, they did beat Maher, Reeves and Williams to get here, so they can certainly be competitive against the best. 
 
@@ -163,7 +163,7 @@ Smith- 1 Wise- 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a805.jpg)
+![](https://i.ormos.uk/b7/ce/b7cedf44e33dc7ceb856253d73f0fd24eda96dd4fb2d382c7d83f4812949941d.jpg)
 
 This time, it was Smith who mulliganed to six. Wise played Elvish Warrior, and Smith made a Riptide Mauler. A third turn Timberwatch Elf gave Wise a great position to work from, and Wirewood Elf put another Elf on the table on the following turn. Elvish Warrior attacked and was pumped to deal five damage, which let Smith set his Mauler to have a power of five. Wise summoned Sparksmith, but his Timberwatch got locked down with Frozen Solid. Play slowed down as Wise didn't produce any new threats, which gave Smith time to swing the game in his favor. Twisted Abomination hit the table, and got through for five damage a turn later. Wise played Skirk Commando face-up to power his Sparksmith, taking down Smith's morph (Ascending Aven).
 

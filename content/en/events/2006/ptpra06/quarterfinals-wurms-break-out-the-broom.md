@@ -85,7 +85,7 @@ render_recovery:
 ---
 For two first-time Top 8ers, this would be a classic East meets West, aggro meets control matchup. Takuya Osawa's base Gruul deck squared off against Joe Crosby's base Azorius blue/black/white build with a spot in the semifinals on the line.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/qf_crosby.jpg"></div><div><i>Longtime player Joe Crosby was in his first Pro Tour Top 8.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b5/4f/b54fb9f4691e66515344756a22d47f6ba8c8714d20a401343fbad8a122ed0a10.jpg"></div><div><i>Longtime player Joe Crosby was in his first Pro Tour Top 8.</i></div></td></tr></tbody></table>
 
 ### Game 1
 
@@ -113,7 +113,7 @@ He attacked with everyone but his Simic Initiate, and moved a counter from his S
 
 For the return swing Crosby had a Surveilling Sprite to activate his Glaze, then attacks from it and the Herald. The Simic Initiate got some help from his buddies, jumping to block the Glaze thanks to the spider, and regenerating thanks to the troll. 
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/qf_osawa.jpg"></div><div><i>Takuya's graft engine proved hard to stop.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/53/d8/53d89176574e989a144293ea9239e14bb3161a66e8667b654c88c5db0849375d.jpg"></div><div><i>Takuya's graft engine proved hard to stop.</i></div></td></tr></tbody></table>
 
 Osawa then rushed in dealing two between blocks from the Entrancer and Sprite.
 
@@ -147,7 +147,7 @@ Osawa had no turn-three play beyond a Swamp, while Crosby just swung and passed 
 
 Joseph brought a Surveilling Sprite to join the fun, and after a little thought Osawa tapped out for a Streetbreaker Wurm, who resolved without issue. 
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/qf_wurms.jpg"></div><div><i>That's a lot of wurms turned straight in Crosby's direction.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/4f/fe/4ffeba1614c2b3f346837253e26b16d8065fdafad1ea8c847a6827a761de7c34.jpg"></div><div><i>That's a lot of wurms turned straight in Crosby's direction.</i></div></td></tr></tbody></table>
 
 A Compulsive Research discarding a Plains kept Crosby stocked up, and the air beats continued quite effectively, while Osawa's best attempts at attacking were hit with impediments. 
 

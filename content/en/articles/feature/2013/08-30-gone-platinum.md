@@ -69,7 +69,7 @@ Jan van der Vegt got randomly assigned perhaps the wackiest of the stipulations.
 
 As a result Jan was required to "Pick the card with the name that makes the best band name". In order to ensure that these picks were not made with a bias, Jan's draft was judged by Pro Tour Historian, and band name aficionado, Brian David-Marshall.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup13/plat.jpg)  
+![](https://i.ormos.uk/7c/e1/7ce12867c9d29b026352636d0416cb3a3aca57d87d049a1d6b608bc4a765030c.jpg)  
 *From Left to Right Greg Collins, Nate Holt, Jan van der Vegt, Brian David-Marshall, Fblthp* 
 
 Below are some of the highlights of his draft:

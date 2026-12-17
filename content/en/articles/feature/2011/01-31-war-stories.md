@@ -176,7 +176,7 @@ All designers have certain pet mechanics that they like which tend to creep into
 
 While I didn't know what exactly a poison focused environment was going to consist of all these years, I did know one thing. There was going to be an Aura that granted the poison giving ability to a creature. You know this to be true because in *Future Sight* when I glimpsed ahead at the poison block, I made that card. True, poisonous didn't end up working out but [Phyresis](https://web.archive.org/web/20110131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyresis) (pronounced as "FI-rees-is" for those of you that are interested) is the spiritual brother of [Snake Cult Initiation](https://web.archive.org/web/20110131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+Cult+Initiation).
 
-![Snake Cult Initiation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snake+Cult+Initiation)
+![Snake Cult Initiation](https://i.ormos.uk/41/b5/41b5c4d9c66b5500ffd1d39142d678c4136c24272b76f310cbbaade1a845e63a.jpg)
 
   
 ![](https://i.ormos.uk/af/af/afaf911c108fe65d4887b86c0c2bb60766ed8c47be03b42bf3b091a88010973d.jpg)

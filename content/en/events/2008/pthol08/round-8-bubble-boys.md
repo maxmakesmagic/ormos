@@ -393,7 +393,7 @@ It was sudden death for Italian Mario Pascoli and German Sebastian Thaler as the
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r8_thaler.jpg"><br><i>Sebastian Thaler faces a tough matchup in the final round of the day.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f0/71/f071d7620b726f3c107208eafec2f88c4582d92a67da80646daf2be9be43f1bb.jpg"><br><i>Sebastian Thaler faces a tough matchup in the final round of the day.</i></td></tr></tbody></table>
 
 Mario opened on Mountain and Magus of the Scroll, revealing a Red Deck Wins strategy. When his opponent laughed, Pascoli teasingly asked “Good matchup?” After Thaler simply made a Faerie Conclave for his first turn, it became apparent that it was indeed a good matchup... for Mario. With Thaler’s Faeries deck playing into his opponent’s strategy by damaging itself via Bitterblossom and playing paltry creatures that couldn’t survive the plethora of burn spells in Pascoli’s deck, it wasn’t looking good for Thaler, and he hadn’t even played a second land yet!
 
@@ -411,7 +411,7 @@ Pascoli 1, Thaler 0
 
 Sebastian proceeded to open up the game with a Secluded Glen, revealing Mistbind Clique, and suspended Ancestral Vision. That did not please Pascoli, who rolled his eyes towards the heavens, presumably questioning why he had to face the good matchup that happened to have the strongest start against his deck. Thaler made things worse with a second-turn Bitterblossom, promising to trade some early life points in order to gum up the ground.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r8_pascoli.jpg"><br><i>PT–KL finalist Mario Pascoli closes in.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fa/21/fa218198052bc9f31e3a108354521b72bd34b25f9da4c3193075cf25cb55c5b0.jpg"><br><i>PT–KL finalist Mario Pascoli closes in.</i></td></tr></tbody></table>
 
 Still, Pascoli didn’t back down with an aggressive start of first-turn Tattermunge Maniac, second-turn Keldon Marauders. When Thaler tapped out to attempt a Scion of Oona, Pascoli had to consider his options. At 13 life, his opponent was entering the kill zone, particularly with Bitterblossom on the board. The Italian knew from the Secluded Glen, however, that his opponent was holding Mistbind Clique and simply needed to hit a fourth land to end the slow bleed of life. With an Ancestral Vision set to resolve, that scenario seemed highly probable, so the question was whether or not the Scion merited a burn spell moreso than his opponent’s head.
 

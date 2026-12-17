@@ -148,7 +148,7 @@ render_recovery:
 **ラウンド 1: 浅利 浩三 vs. 笹沼 希予志**  
 **by Ken'ichi Fujita**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a994.jpg"><br><i>浅利浩三</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/96/89/9689ffacb7a9c7a2f9b98afd8744764e043ef631283ac6c6ac9910556b1160c4.jpg"><br><i>浅利浩三</i></td></tr></tbody></table>
 
 グランプリ京都の栄えある1回戦目のフィーチャーマッチは、東京のチームメイトである浅利 浩三と笹沼 希予志。
 
@@ -159,7 +159,7 @@ render_recovery:
 
 さて、ちょっと悩みつつも開始した浅利、そこから《腐敗を導く者/Shepherd of Rot》、《堕ちたる僧侶/Fallen Cleric》と連続で引き、初手からは考えられないビートダウンを展開。3ターン目に出てきた笹沼の変異も、即座に《陽光の突風/Solar Blast》で吹き飛ばし、テンポを維持。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a995.jpg"><br><i>笹沼希予志</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/89/a3/89a3496888e6489d11c156ec697a4c1adce92bcf01772f993d54aa465f2757e6.jpg"><br><i>笹沼希予志</i></td></tr></tbody></table>
 
 対する笹沼、《慧眼のエイヴン/Keeneye Aven》でガッチリ守る体制に入ったかと思えたが、2/3のエイヴンに対して、浅利の変異がアタック。さすがに5マナ立っている状態の変異はブロックしづらく、笹沼はこれをスルー。
 

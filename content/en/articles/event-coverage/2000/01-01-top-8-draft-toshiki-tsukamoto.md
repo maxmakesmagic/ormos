@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270173.jpg)
+![](https://i.ormos.uk/d5/89/d58943bb5aec8fd985514035145280b2a6aa1ea9156edffa1977549466d5d10b.jpg)
 
 The finals of Grand Prix Hiroshima were Invasion booster draft and it was time to sort out the business end of the tournament. With over $9,000 up for grabs this would be the most important and toughest draft of the day.
 

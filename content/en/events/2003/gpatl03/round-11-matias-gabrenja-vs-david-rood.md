@@ -84,7 +84,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpatl03/a916.jpg)
+![](https://i.ormos.uk/77/e2/77e27a6835ddaa349cb1b0ac2233e80afb0c51ada4a03acb498a8daa19096809.jpg)
 
 Both players decided to keep their hands. "You can tell me all the mistakes I make after the match," Rood quipped, as he played a Cabal Therapy and named Rotlung Reanimator. He missed completely, as Gabrenja revealed a Plaguelord and a Graveborn Muse, with a full complement of swamps. Rood's next play was a Rotlung Reanimator of his own, which Gabrenja allowed.
 
@@ -118,7 +118,7 @@ Yes, folks, it's been positively a-Muse-ing here in Atlanta today.
 
 Gabrenja next played a Rotlung Reanimator, which Rood promptly Smothered. Unfazed, Gabrenja played a Nantuko Shade. Rood shuffled his cards back and forth on his turn, then attacked with the Muse, which Gabrenja chose not to block. 
 
-![](http://www.wizards.com/sideboard/images/gpatl03/a917.jpg)
+![](https://i.ormos.uk/4f/e4/4fe4ff6aa8c96701b30fc625897e54010e7e9f6297763724d2fc110963198635.jpg)
 
 Rood was left with two cards in his hand, which Gabrenja Blackmailed away. Rood Smothered the Shade, but Gabrenja had another one right away. Rood flashed back Chainer's Edict to kill Gabrenja's Zombie token (an unfortunate card from the Ophidian card game), and passed the turn unhappily. 
 

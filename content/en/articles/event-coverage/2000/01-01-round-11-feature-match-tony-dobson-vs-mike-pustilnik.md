@@ -44,7 +44,7 @@ archive_source:
   sha256: 06d48738dde307247f6a88015e228eba5c9965c986b62b597bdbdc6658928eeb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/905.jpg)**Game One** 
+![](https://i.ormos.uk/d2/d9/d2d9dcbadc462626d5412045e11b52d6c9847bec7f8e97333b381eba005c1e2e.jpg)**Game One** 
 
 Mike won the die roll and elected to take the first turn. Both players played the same cards on their first two turns - a Swamp, a Mountain, and a Ravenous Rats. Tony discarded Nightscape Familiar, and Mike chose to throw away Vodalian Zombie. Mike then forced Tony to lose even more cards with a Bog Down, which took out an Island and a Duskwalker. 
 
@@ -80,7 +80,7 @@ However, it appeared that Mike got the better of this deal, as he had a Nightsca
 
 He then followed this up with the Battlemage, and destroyed Tony's Sulfur Vent, reducing Dobson to only one Swamp in play for black mana. The Volcanic Imp attacked, and Tony attacked back with the familiar. Finally the Lava Zombie came into play. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/919.jpg)
+![](https://i.ormos.uk/f9/07/f907f0661026b957f9d5695966b1e1b2a83467746eb3cc692d064cc34e91975a.jpg)
 
 Tony tried to attack with a Rogue Kavu, but as this would have killed the Lava Zombie, Mike cast Magma Burst with kicker, forcing Tony to regenerate the Familiar as well. Now an attack from Mike would reduce Tony to only two life, so he used the Malicious Advice which he had hoped to use as an Aggressive card to stay alive. He drew and played an Ancient Kavu, which would trade with the Lava Zombie. This potential blocker was easily removed by the Battlemage's blue ability. 
 

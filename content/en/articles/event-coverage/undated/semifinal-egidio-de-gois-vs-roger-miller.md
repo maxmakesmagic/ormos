@@ -37,7 +37,7 @@ archive_source:
   sha256: 5db2a04044fcd0627bcedfdb4e0a570d4572fd6bbb32083b5db4153a6790e5ee
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a902.jpg)
+![](https://i.ormos.uk/f3/9a/f39aaebab0cb8e07005dff3f835c36da3fe364f945c3b2d9564c172a00bfa85e.jpg)
 
 Egidio De Gois hails from Sydney, and though he hasn't made his mark internationally, he definitely has the respect of his local peers. He drafted an unorthodox three-color (Green, Blue and Red) weenie deck, that intended to come out of the gates flying and finish off the opponent with one of three Aven Windreaders. Roger Miller is from across the Tasman Ocean and is the New Zealand National Champion, and had drafted a Black/Blue control deck, with notable cards being two Psychatogs, Braids, Cabal Minion and Mortivore.
 
@@ -51,7 +51,7 @@ Unfortunately for Egidio, the Kiwi was able to suck the life from the Windreader
 
 Egidio chose to play first this game, but didn't really have any real beatdown, with his 3rd turn Cartographer being horribly outmatched by a Psychotog on Miller's side. But Egidio continued to attack unfettered by the possibility of losing his beloved townsfolk and scared Roger into not blocking for the first two attacks. On the Kiwi's side of the board, it started to develop slowly, with him having a few mana problems. Egidio attempted to bolster his attack with an Ember Beast, which was Syncopated.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a905.jpg)
+![](https://i.ormos.uk/04/5b/045bd1b5604709705ff91ace403c59a5b4522a6af18dec1719263e045190572e.jpg)
 
 But once again Egidio was able to sneak through a Rabid Elephant and Desire it, again causing problems with Miller's defenses. He was able to stabilize with a 3/3 Mortivore, but was unable to find any decent regeneration mana as his two black sources were a Darkwater Catacombs and a Cabal Pit. A regenerator was not going to deny Egidio this game, and he was successfully able to burn out Miller with a Howling Gale and two Volcanic Sprays.
 

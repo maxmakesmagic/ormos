@@ -63,7 +63,7 @@ render_recovery: []
 ---
 **What Common is the Lynchpin of your Deck?** 
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/Duke.jpg)
+![](https://i.ormos.uk/ae/d6/aed66b9485224043b24113583ff685a47000c8eb3d47a3b16446140e70f0e4dd.jpg)
 
 ***(2) Reid Duke** : [Wingsteed Rider](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider). It's one of the fastest ways to win a game in this format.* 
 

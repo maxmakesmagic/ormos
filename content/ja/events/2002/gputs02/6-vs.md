@@ -158,7 +158,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gputs02/978.jpg">&#10;        <i>東野将幸</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/8f/e9/8fe99dea28e81a175c36cedae2e4300ada66f88cd7f5ed242111265f92fb534c.jpg">&#10;        <i>東野将幸</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 先手 2 ターン目に《ワイアウッドのエルフ/Wirewood Elf》から、順にクリーチャーを並べていく安藤。
 
@@ -183,7 +183,7 @@ render_recovery:
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gputs02/979.jpg">&#10;        <i>安藤孝太郎</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a2/75/a275ce39c7314869ebb64072e30f051a1ed661d73d5cbf12c914f8a5ccec527e.jpg">&#10;        <i>安藤孝太郎</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 先行は東野に移り、《戦場の衛生兵/Battlefield Medic》 2 枚に、《卑劣なアヌーリッド/Wretched Anurid》、《ナントゥーコの鞘虫/Nantuko Husk》と損をしないビートダウン体制を整え、強烈に攻撃を始める。　安藤も負けてはおらず、 2 ターン目の《ワイアウッドのエルフ/Wirewood Elf》から《うなるアンドラック/Snarling Undorak》と出し、場を作っていくのだが、 2 枚の《戦場の衛生兵/Battlefield Medic》が東野のクリーチャーを完璧に守り、少しずつ損になる選択を選ぶことしか出来ないでいる。
 

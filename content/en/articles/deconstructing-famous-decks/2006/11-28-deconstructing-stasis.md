@@ -838,7 +838,7 @@ Choose your poison. All three cards were restricted at the time (yes, there were
 
 The prospect of going through that process and hoping that somehow the deck would fizzle – and knowing that it would not – was often enough to drive many a player to merely concede once the lock had been established. Knowing this, Hovi would often side out all his kill cards in sideboarded games for additional control elements, counting on his opponent to concede if he demonstrated the lock. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/PTBAR01/623.jpg"><br><i>From there Matt Place would go on to win a Pro Tour and later become a developer with Wizards of the Coast R&amp;D</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/27/40/2740afded3bd31f4de36f90c5d8e9609a8985ea4b1b8e698584f29bed5f73217.jpg"><br><i>From there Matt Place would go on to win a Pro Tour and later become a developer with Wizards of the Coast R&amp;D</i></td></tr></tbody></table>
 
 After Tommi's turn at Finish Nationals the deck became a worldwide phenomenon. Matt Place pops up in those early usenet posts, and ended up posting a Top 8 finish at U.S. Nats that year with the deck as did Mike Long. Necro decks adapted – as they always did – to become less reliant on mana intensive cards like the pump knights and Drain Life. Savvy Necro players added red to their decks for efficient burn spells and the Stasis-hating Red Elemental Blasts from their sideboards.
 

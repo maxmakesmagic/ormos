@@ -270,7 +270,7 @@ render_recovery:
 
 **Game 1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a811.jpg"><br><i>Tomi Walamies</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/66/75/6675f4002e2b513fa030db128c0c1393153dcc8f7483c9bd1a4e47e540f9b309.jpg"><br><i>Tomi Walamies</i></td></tr></tbody></table>
 
 お互いにこやかに握手しながらJorstedtの先行でゲームスタート。なのだがWalamiesは早速マリガンを宣言。引いてきた6枚のカードはまあまあの好配牌。
 
@@ -294,7 +294,7 @@ render_recovery:
 
 Walamiesが召還した《思考繋ぎのプライモック/Thoughtbound Primoc》が除去できずに空から攻め立てられる。赤単に対しては最強のブロッカーである《スカークの炎の司令官/Skirk Fire Marshal》も残念ながら止めることができない。むしろこれを狙っての採用だろう。そしてこのまま勝負が付くかと思われたが、今度はWalamiesのランドが４枚でとまってしまった。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a807.jpg"><br><i>Mattias Jorstedt</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1e/ae/1eae8602e3584033df59fbe106038e977e38887d0643de8a696b4779e0494cf7.jpg"><br><i>Mattias Jorstedt</i></td></tr></tbody></table>
 
 お互いにお互いをなんとかする呪文を引けずに殴り合いが続いたが、勝負は思わぬ方向で決着した。そうそれは《ゴブリンの穴ぐら/Goblin Burrows》。お互いに対処することができないだけに、ゴブリンである《スカークの炎の司令官》をコントロールしていたJorstedtがなんとか１本を取り戻すことに成功した。
 

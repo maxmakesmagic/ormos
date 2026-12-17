@@ -37,7 +37,7 @@ archive_source:
   sha256: 97daecf320b617167cfc39dec2570d5756f798ba7287b6b8b6736c34d12e29a2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/867.jpg)*Kohei Yamadaya vs. Masahiko Morita*
+![](https://i.ormos.uk/f7/d7/f7d7fb52bf16db73c80a82cbbe8450c35cc2aa15249fab18e3129a15e5abe92a.jpg)*Kohei Yamadaya vs. Masahiko Morita*
 
 These two players make an interesting pair. Masahiko Morita is a player who's paid his dues. With numerous Top 8s on his resume, he's just looking for that one breakout performance to make a name for himself. Kohei Yamadaya, on the other hand, is a player more interested in the social aspect of the game, making his mark as a player of consummate sportsmanship. No-one expected him to make Top 8, but he drafted a bomb-heavy special and now finds himself one win away from a title.
 
@@ -51,7 +51,7 @@ Morita made his move. He swung with Lithatog, Tiger and Archer, seven mana at hi
 
 However, Morita missed an opportunity. He could have tapped his remaining two mana to search out a land with his Farmhand, making eight in play, then sacrificed five of them to his Lithatog. Along with the Thermal Blast, that would put him at threshold. That way he would dispatch both creatures, do five more damage, keep his Tiger, and have enough mana for the Demoralize in his hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/866.jpg)*Masahiko Morita*
+![](https://i.ormos.uk/71/14/711479d2ad8a1b62c4d072b3bc50565d944fcc6e344b0b2a4f1503b90610843d.jpg)*Masahiko Morita*
 
 As it was, Morita would have to wait. The time he took let Yamadaya find his fifth and sixth mana, leading directly to Aboshan, Cephalid Emporer. The Squid King locked the Lithatog, and Morita had no response. Yamadaya continued playing platinum hits with Iridescent Angel. Now it was Morita who had little time.
 
@@ -69,7 +69,7 @@ Morita untapped and took out the Looter. Yamadaya's face betrayed nothing as he 
 
 Yamaday made no play, and Morita was happy to wait, play out his creatures, and Demoralize for the win, all the while sneaking damage with Chainflinger. That was the plan, at least. Next turn, Yamadaya found a second blue, and played Aboshan, Cephalid Emporer.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/864.jpg)*Kohei Yamadaya*
+![](https://i.ormos.uk/2a/25/2a253817ab77b59a1c4ce870a02057fbbcb9bad6795470bbc4610e5681596614.jpg)*Kohei Yamadaya*
 
 He followed that up with Diligent Farmhand as an encore. Soon he would have three blue at his disposal, and be able to shut down Morita's attack phase. Morita Demoralized and attacked with Springing Tiger, Centaur Archer and his token. Yamadaya played Second Thoughts. He took the rest and fell to ten.
 

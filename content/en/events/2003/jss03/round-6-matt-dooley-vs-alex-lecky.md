@@ -96,7 +96,7 @@ Both players began with non-basic lands – Matt with a City of Brass, Alex with
 
 Matt missed his third land drop, and instead played an Aquamoeba. Alex, taking advantage of this perceived weakness, played a Call of the Herd. Matt missed yet another land drop on his fourth turn, and Alex capitalized on it when he played his own Wild Mongrel.
 
-![](http://www.wizards.com/sideboard/images/natus03/a787.jpg)
+![](https://i.ormos.uk/71/a5/71a5129c4e7c439ae9e4f463dd01228ccc9df9c2d0551b4eb8c8f3a2a3d7ad6e.jpg)
 
 Alex added a Grim Lavamancer to his army, and on his next turn, attempted to put an Elephant Guide on his Wild Mongrel. After a brief rules exchange, the Elephant Guide resolved and the Mongrel swung for five. Alex then played another Call of the Herd to hammer the final nail in the coffin. Matt wasn't able to draw another land and fell shortly after.
 
@@ -108,7 +108,7 @@ Matt's first play in this game was a Careful Study, and he put Deep Analysis and
 
 Matt could not keep from smiling when he played a Stupefying Touch on Alex's Rootwalla. He then threw down his own Wild Mongrel a few turns later. Alex attacked with his Rootwalla and his face-down morph creature, which was revealed to be a Nantuko Vigilante. Matt Unsummoned the Vigilante, but the Stupefying Touch still fell off the Rootwalla due to the Vigilante's morph effect. 
 
-![](http://www.wizards.com/sideboard/images/natus03/a786.jpg)
+![](https://i.ormos.uk/b1/a1/b1a1d429443f40a90ed3a36aded7eecfb53dc44fc0c471d15a5bc13efa9594ad.jpg)
 
 Matt looked dismayed as he played a Wild Mongrel and passed the turn. When Alex attacked again, Matt thought about blocking, but instead opted to let the Rootwalla through. Alex played a Grim Lavamancer, and Matt countered with his own Phantom Centaur.
 

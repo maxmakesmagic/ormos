@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/qf_kaji.jpg)*準々決勝を戦う鍛冶 友浩*
+![](https://i.ormos.uk/64/e3/64e3a3f4a9b0905b48906e53bc28964f519ce589f0fc0c65565a5f6e391812ec.jpg)*準々決勝を戦う鍛冶 友浩*
 
 **鍛冶 友浩**：使用デッキ・白緑　スタンダード成績・6-0  
 **Andre Coimbra**：使用デッキ・緑黒青8 Specter　スタンダード成績・3-3
@@ -84,7 +84,7 @@ Coimbraは《梅澤の十手》装備もせずマナを残すと、鍛冶の出�
 
 Coimbraはこれを壊すこともできず、鍛冶は続いて《ラノワールのエルフ/[Llanowar Elves](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)》《北の樹の木霊/[Kodama of the North Tree](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree)》《セレズニアのギルド魔道士/[Selesnya Guildmage](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage)》と出して反撃を完封。大事な緒戦を圧勝で飾った。
 
-![Glare of Subdual](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glare+of+Subdual)
+![Glare of Subdual](https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg)
 
 **鍛冶 –1 Coimbra –0**
 
@@ -142,7 +142,7 @@ Coimbraは2枚の手札を見やり、そして…静かにうなずいてこれ
 
 **鍛冶 –2 Coimbra -1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/qf_andre.jpg)*アンドレ・コインブラ*
+![](https://i.ormos.uk/41/c4/41c4927227457f94b051f6b7c35eeb10724437936562a2e4338129aaec4fa9a2.jpg)*アンドレ・コインブラ*
 
 ### Game 4
 

@@ -1485,7 +1485,7 @@ Heralded as the most insane split card of the set, it is not hard to understand 
 
  
 
-![Putrefy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Putrefy)
+![Putrefy](https://i.ormos.uk/5a/03/5a030475ee3ce8e64a4ca9d68a2cbc0fc068c743fa729f29cafd3c9eec1e8826.jpg)
 
  
 

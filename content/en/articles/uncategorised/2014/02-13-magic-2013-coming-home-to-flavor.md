@@ -62,7 +62,7 @@ It's Mark Rosewater's tradition [to introduce you to every design team](https://
 
 Aaron Forsythe
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_aaronforsythe.jpg)
+![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)
 
 As director of Magic R&D, Aaron has put himself on every core set design team since *Magic 2010*. It was Aaron's vision that laid out the model that *Magic 2013* continues to follow, and he's a guiding light for simple, clean, top-down designs that resonate with fantasy flavor. As this was my first design lead, I was thrilled to be able to have Aaron's experience and oversight on the team. Aaron has a soft spot for core set design, as I do, and the set owes much to his insight.
 
@@ -74,7 +74,7 @@ I worked with Great Designer Graeme Hopkins before on the *Zendikar* design team
 
 Ryan Miller
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_ryanmiller.jpg)
+![](https://i.ormos.uk/1b/e6/1be6726c717240b1a5368e24c38654f8b62141c4eb54a6d557ef3610cd66b2aa.jpg)
 
 Ryan Miller has been busy lately as lead designer of the new [Kaijudo](http://www.kaijudo.com/) TCG, but he also contributes to making awesome Magic sets. Ryan's superpower is the ability to distinguish cards and mechanics that generate fun games from cards and mechanics that "read interestingly" (but play miserably). Ryan's instincts helped steer us away from dead ends of design that would have taken weeks of playtesting to sniff out, as well as contributing many cool cards to the set.
 

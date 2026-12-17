@@ -89,4 +89,4 @@ Here is a large version of the final piece. Note how, as Braids clutches the hea
 
 Finally, here is the card as you'll see it in booster packs, completed with a bit of [Braids](https://web.archive.org/web/20030603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids)-attributed flavor text.
 
-![Skulltap](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skulltap)
+![Skulltap](https://i.ormos.uk/86/85/8685b44c5fbefa2159f0b6be4b11703e0ab283fd8f713e0f0e07716b3cd4a45c.jpg)

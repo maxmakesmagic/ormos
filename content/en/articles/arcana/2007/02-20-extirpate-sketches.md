@@ -61,7 +61,7 @@ archive_source:
   sha256: 39f3781d00db80479e0e95dba6e7e04481a1fb3d3cdff14ce0b0b34b6ac30d84
 render_recovery: []
 ---
-![Extirpate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Extirpate)
+![Extirpate](https://i.ormos.uk/e0/13/e0133b55a5d3d2db46c123cafaea3713fbf70707ee0bd8a28bcc465d02a7d946.jpg)
 
 Extirpate is one of only two split second cards in *Planar Chaos* (the other being [Sulfur Elemental](https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Elemental)). Early on in the set's creation, the card was a "mind-control" spell inspired by [Word of Command](https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Word+of+Command). But as more and more rules problems developed with the card, it became clear that a new direction was needed, and [Extirpate](https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate) was born.
 

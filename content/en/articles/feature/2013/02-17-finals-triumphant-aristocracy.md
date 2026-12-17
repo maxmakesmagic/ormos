@@ -76,7 +76,7 @@ Before you read this recap, if you haven't already devoured the tales of both pl
 
 But the real history will be the winner of this match. Each vying for their first Pro Tour win and a hefty chunk of pro points, only one would be remembered as the Champion of Pro Tour *Gatecrash*.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/f_larsson_martell.jpg)  
+![](https://i.ormos.uk/46/1a/461a659133992ccf846b452d3729cd82f9a265958abb9c0614739b8b5b122e68.jpg)  
 *Joel Larsson of Sweden and Tom Martell of the United States are each just three game wins away from $40,000 and the title of Pro Tour *Gatecrash* Champion. Who will come out on top?* 
 
 ### Game 1
@@ -91,7 +91,7 @@ This whole time, both players had taken a ton of damage from playing untapped sh
 
 But the danger for Larsson passed quickly, as [Blasphemous Act](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act) cleared off the board, forcing Martel to try and rebuild with a pair of [Champion of the Parish](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish) that weren't long for this world. [Falkenrath Aristocrat](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat) soon met a similar fate to Larsson's cornucopia of removal spells.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/f_larsson2.jpg)  
+![](https://i.ormos.uk/f4/c8/f4c819f7ced0329b2e0807f4864b5dd2e2b0f78df13d89b4b32232dc8ecb9676.jpg)  
 *Larsson carefully fights through Martell's [Lingering Souls](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls).* 
 
 Larsson finally looked to go on the offensive when he found a [Boros Reckoner](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) waiting on the top of his library. With [Boros Charm](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm) and [Snapcaster Mage](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) already in hand, and Martell at just 10 life, the Reckoner's attack was effectively lethal when Martell declined to block.
@@ -110,7 +110,7 @@ That was when Larsson's deck did indeed start supplying the goods, as he drew [R
 
 But that only opened the door for Martell to play something pretty good as well: [Obzedat, Ghost Council](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/f_martell2.jpg)  
+![](https://i.ormos.uk/99/60/9960f75e977342ff1a51dc1788038cb945668843b14e14891a368d3bf4a6b184.jpg)  
 *Martell seeks guidance from the council.* 
 
 The Council immediately started draining Larsson, putting him on a quick clock and forcing him to react when Martell tried to clear out the [Snap](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap)caster blocker with a [Tragic Slip](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Slip). [Restoration Angel](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) attempted to save it, but a second [Tragic Slip](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Slip) finished the job and let Martell attack freely with the 5/5. When even [Moment of Heroism](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment+of+Heroism) couldn't put Larsson out of range, Obzedat put the game away.
@@ -127,7 +127,7 @@ Larsson kept another odd-looking hand, with only a plains and [Cavern of Souls](
 
 Martell once again had a one drop in [Champion of the Parish](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish), but it was immediately outclassed by [Boros Reckoner](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner). Martell then re-trumped him back with a [Knight of Infamy](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Infamy), a card that could effectively play around [Boros Reckoner](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/f_larsson1.jpg)  
+![](https://i.ormos.uk/13/e7/13e70c09396c21ae3775c26d66e9c8f756667aa99e676df68b1c2d2ad90ebf46.jpg)  
 *Larsson looks on, fighting off multiple small creatures with his burn spells.* 
 
 Well, if it didn't die to [Pillar of Flame](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+Flame)s, that is. From the red mana Larsson had drawn in successive turns, Larsson's removal had quietly become quite live. He clearly knew his deck and trusted it to deliver, even when it had just failed to do so in the previous game.
@@ -138,7 +138,7 @@ The board stayed relatively even as [Boros Reckoner](https://web.archive.org/web
 
 But Martell wasn't done. A [Champion of the Parish](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish) and [Boros Reckoner](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) gave him a board presence that finally trumped the 1/3 across the board.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/f_martell1.jpg)  
+![](https://i.ormos.uk/64/78/6478e4d587af64f71cf799a3c30bfec8527efeb4c059f2cef97d6955d11b1919.jpg)  
 *Martell works to survive until the more powerful members of his aristocracy make their appearance.* 
 
 What it didn't trump was [Thundermaw Hellkite](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite) of the top of Larsson's deck. The hasty dragon immediately flew at Martell, sending him to just three life while Larsson still stood at a healthy 17.
@@ -159,7 +159,7 @@ On his way to that particular ending, Martell got exactly the start he wanted, p
 
 Or, at least it would have were it not for [Searing Spear](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear) killing the largest Champion. As a consolation, Martell removed the offending Merfolk Wizard with a [Tragic Slip](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Slip).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/f_larsson3.jpg)  
+![](https://i.ormos.uk/8b/d0/8bd04a640e6525f7eb282632acfe5e4bca2abe64ec1ae8d73c9fdd28e4abd996.jpg)  
 *Larsson fights through a trio of Champions of the Parish, as he seeks to keep his Pro Tour *Gatecrash* Champion dreams alive in the Finals.* 
 
 Undaunted, Martell charged with his two remaining Champions on his next turn, only to watch as the largest one died to [Snapcaster Mage](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) flashing back [Searing Spear](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear). As a consolation, [Tragic Slip](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Slip) once again took out the potential blocker.
@@ -174,7 +174,7 @@ His draw step yielded a land. If only he got one more turn, maybe he could...
 
 ...die to a second, hasty, and very, very lethal [Falkenrath Aristocrat](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat). With no moves left to make and facing the unrelenting hunger of Tom Martell's vampire squad, Larsson was left with nothing more than to congratulate his opponent on the win.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/martellwins.jpg)
+![](https://i.ormos.uk/2e/85/2e8518c3690418c1d01fc027392783b5ff238e91e258119477c5ea754d7b1a35.jpg)
 
 ### Tom Martell is the Pro Tour *Gatecrash* Champion!
 

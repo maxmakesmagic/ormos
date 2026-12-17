@@ -101,7 +101,7 @@ After we returned everyone settled into the beautiful lounge in the hotel and di
 
 While there were plenty of Pros already on site, most were hidden away in their rooms keeping their tech under lock and key. This left plenty of prime gaming space for judges to engage in a little Elder Dragon Highlander. For all you EDH aficionados in the LA area, rumor has it that there will be abundant EDH action every evening this weekend. 
 
-![](https://www.wizards.com/Magic/Magazine/sideboard/images/pthol08/3.jpg) 
+![](https://i.ormos.uk/0d/16/0d169accb7d91953351cd71556633fa100ebfdb212d803c2ecfe842c7d38ddc6.jpg) 
 
 In the morning it was time for everyone to get to work and get the tournament site set up. I have to say that in all my years of event coverage this hotel is second only to the staff hotel we stayed at for Pro Tour–Nagoya 2005. Once you factor in that this hotel is doubling as the venue—in Nagoya we were a half-hour away by train—this has to be the best overall tournament set-up I have been to. 
 
@@ -134,7 +134,7 @@ These tables were similarly empty but that would soon change as players were que
  ![](https://www.wizards.com/Magic/Magazine/sideboard/images/pthol08/11.jpg)  
   
   
- ![](https://www.wizards.com/Magic/Magazine/sideboard/images/pthol08/12.jpg) 
+ ![](https://i.ormos.uk/f6/03/f603072bf1b4f987fd0163a1bf6acdd6c395676ce126287b5ac453cfa4cbc4b9.jpg) 
 
 When the doors finally opened and the crowds settled in after registering for the LCQ, the hall looked much different.
 
@@ -177,7 +177,7 @@ Players starting arriving throughout the day, including Kyle Sanchez who hoped h
 
 This was the last calm moment that Serra Angel would watch over. By this time on Friday, the Feature Match area would be packed with the game's biggest stars while the game's biggest fans watch on from the sidelines. Don't forget to tune in all weekend long as we determine the winner of the Pro Tour–Hollywood on the second stop of the 2008 Pro Tour season. 
 
-![](https://www.wizards.com/Magic/Magazine/sideboard/images/pthol08/22.jpg) 
+![](https://i.ormos.uk/e1/89/e189b97d3a7efb2376c5d030f99e1194d0f4bd1f2a20c29d37a066a85b500b5e.jpg) 
 
 ### Firestarter: Who Will Win?
 

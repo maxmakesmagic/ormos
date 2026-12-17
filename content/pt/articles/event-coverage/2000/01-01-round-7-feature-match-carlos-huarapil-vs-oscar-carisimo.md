@@ -44,7 +44,7 @@ archive_source:
   sha256: 8cea7cbc43e8f7ebe57c179fc4b3aefd332f031807ab9162301842e0239e127c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/961.jpg)*Carlos Huarapil vs. Oscar Carisimo*
+![](https://i.ormos.uk/69/65/6965aa6f883a010cfb4b4afaa4fb215356864c9c52195e40f951191c94a39944.jpg)*Carlos Huarapil vs. Oscar Carisimo*
 
 Nesta ultima ronda do primeiro dia temos dois jogadores da América Latina nas primeiras mesas. Só com vitorias e passagem ja assegurada ao segundo dia a única coisa que esta em jogo e saber quem vai draftar amanha na primeira mesa, e ter assim o caminho mais adiantado para um possível Top 8.
 
@@ -60,7 +60,7 @@ Carisimo faz um mulligan e mais uma vez Carlos baralha longamente. Oscar começa
 
 O Imp é imediatamente parado por um Hobble dando assim tempo ao argentino para equilibrar a mesa. Pelo menos era esse o objectivo mas um Poucing Kavu, com kicker, muda a situação. Carisimo encontra um bloqueador num Urborg Shambler, que entra em jogo após alguma confusão com as fontes de mana.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/963.jpg)*Oscar Carisimo*
+![](https://i.ormos.uk/07/11/07112b6e995c315a030eb489d7c7f392e06df9303460e363a0a8dabd8906d2cb.jpg)*Oscar Carisimo*
 
 Os bichos trocam ataques e Oscar arranja outro neutralizador num Benalish Trapper. Isto força Ruarapil a pensar bastante tentando procurar um solução. O exército do argentino alcança os céus com um Phyrexian Slayer e parece que ele recuperou o controlo do jogo.
 
@@ -84,7 +84,7 @@ Já que o Trapper é inútil por enquanto, por falta de mana branca, o argentino
 
 Com a carta extra Carlos pode lançar o seu Phyrexian Scuta, com kicker obviamente. Ainda sem mana branca para o Trapper Oscar tem que encontrar outra solução. Ataca com o Trapper e o chileno decide não arriscar deixando o bicho pequeno passar pelo gigante Scuta.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/964.jpg)*Carlos Huarapil*
+![](https://i.ormos.uk/f1/5f/f15fa312d5a7f3f1d4fc12004f593b78aaa05158305ee4b552fbd06c8dc4c874.jpg)*Carlos Huarapil*
 
 Oscar lança então um Smoldering Tar e o chileno decide mudar as coisas um pouco com um Probe, com kicker. A mão de Carlos mete agora literalmente medo com dois Terminates, Scorching Lava e um Soul Burn. Descarta um Lair e um Hypnotic Cloud. Oscar perde um Morgue Toad e um terreno e relança o Trench Wurm.
 

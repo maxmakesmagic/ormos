@@ -97,7 +97,7 @@ Top-Down Design – [Quenchable Fire](https://web.archive.org/web/20090225000000
 <table><tbody><tr><td colspan="3"><b>Vote for the Best Top-Down design in <i>Conflux</i>.</b></td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quenchable+Fire">Quenchable Fire</a></td><td>2690</td><td>37.3%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Tyrant">Blood Tyrant</a></td><td>1898</td><td>26.3%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voracious+Dragon">Voracious Dragon</a></td><td>1231</td><td>17.1%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shard+Convergence">Shard Convergence</a></td><td>939</td><td>13.0%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotting+Rats">Rotting Rats</a></td><td>453</td><td>6.3%</td></tr><tr><td><b>Total</b></td><td><b>7211</b></td><td><b>100.0%</b></td></tr></tbody></table>
 
   
-![](http://wizards.com//mtg/images/daily/stf/stf27_topDownSplash.jpg)  
+![](https://i.ormos.uk/c4/07/c4070fdd4b7f07d062295ad1006d2dccac13b940be64ad5e5fc3cb9f50f86455.jpg)  
 
 Nice! Congratulations, [Quenchable Fire](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quenchable+Fire), on your Vorthos Award. It's not a flashy card, and it had a hard time fighting for its inclusion in the set just to tell a little flavor story about a nasty fire and a drop of blue mana—I'm happy that many of you enjoyed it.
 
@@ -106,7 +106,7 @@ Most Flavorful Legend – [Progenitus](https://web.archive.org/web/2009022500000
 <table><tbody><tr><td colspan="3"><b> Vote for the Most Flavorful Legend in <i>Conflux</i>.</b></td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus">Progenitus</a></td><td>3786</td><td>50.4%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gwafa+Hazid%2C+Profiteer">Gwafa Hazid, Profiteer</a></td><td>1909</td><td>25.4%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malfegor">Malfegor</a></td><td>866</td><td>11.5%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakka+Mar">Rakka Mar</a></td><td>508</td><td>6.8%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Alara">Child of Alara</a></td><td>448</td><td>6.0%</td></tr><tr><td><b>Total</b></td><td><b>7517</b></td><td><b>100.0%</b></td></tr></tbody></table>
 
   
-![](http://wizards.com//mtg/images/daily/stf/stf27_mostFlavorSplash.jpg)  
+![](https://i.ormos.uk/fc/e6/fce6dbaf9c2e8bdffaa0876f6c2305359f9f2252e7f0aa81991495592ce07126.jpg)  
 
 A landslide for the Hydra Avatar. He's got [a great backstory](https://web.archive.org/web/20090225000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/22), amazing art, a hilarious mana cost, and of course he has protection from everything (which includes all the other cards in the category!). As a bonus, now [Progenitus](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus) knows which half of you *not* to eat.
 
@@ -115,7 +115,7 @@ Best Conveyance of Set Themes – [Conflux](https://web.archive.org/web/20090225
 <table><tbody><tr><td colspan="3"><b>Vote for the Best Conveyance of Set Themes in <i>Conflux</i>.</b></td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflux">Conflux</a></td><td>2379</td><td>33.4%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Archangel">Maelstrom Archangel</a></td><td>1513</td><td>21.3%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rupture+Spire">Rupture Spire</a></td><td>1380</td><td>19.4%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shard+Convergence">Shard Convergence</a></td><td>1305</td><td>18.3%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyward+Eye+Prophets">Skyward Eye Prophets</a></td><td>541</td><td>7.6%</td></tr><tr><td><b>Total</b></td><td><b>7118</b></td><td><b>100.0%</b></td></tr></tbody></table>
 
   
-![](http://wizards.com//mtg/images/daily/stf/stf27_bestConSplash.jpg)  
+![](https://i.ormos.uk/1e/7a/1e7a0d62f1d3e04b505d90355d8e5ada6333f1a9ed7d6f955d2e1f811953be2b.jpg)  
 
 The card [Conflux](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflux) was kind of a shoo-in due to the name, but I actually think it's well-deserved. The card's art shows Nicol Bolas's claw closing in on the five-color power of a reunited Alara, and the mechanic lets you bring together the mightiest magics from all five shards—not too shabby for one sorcery.
 
@@ -124,7 +124,7 @@ Best Obscure Vorthosian Reference – [Sigil of the Empty Throne](https://web.ar
 <table><tbody><tr><td colspan="3"><b>Vote for the Best Obscure Vorthosian Reference in <i>Conflux</i>.</b></td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+the+Empty+Throne">Sigil of the Empty Throne</a></td><td>2665</td><td>39.6%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary">Knight of the Reliquary</a></td><td>1513</td><td>22.5%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scornful+%C3%86ther-Lich">Scornful Æther-Lich</a></td><td>955</td><td>14.2%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telemin+Performance">Telemin Performance</a></td><td>927</td><td>13.8%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matca+Rioters">Matca Rioters</a></td><td>663</td><td>9.9%</td></tr><tr><td><b>Total</b></td><td><b>6723</b></td><td><b>100.0%</b></td></tr></tbody></table>
 
   
-![](http://wizards.com//mtg/images/daily/stf/stf27_bestObSplash.jpg)  
+![](https://i.ormos.uk/71/e9/71e9a669a39be335fc06f67c934dd902a2e552ac8fe89f6193ad103736d6a2bb.jpg)  
 
 Congrats, [Sigil of the Empty Throne](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+the+Empty+Throne)! I love this card (and this category), so maybe someday I'll have time to elaborate on the story of Asha and the lonely, floating throne that marks the archangel's absence.
 
@@ -133,7 +133,7 @@ Best Flavor Text – [Goblin Razerunners](https://web.archive.org/web/2009022500
 <table><tbody><tr><td colspan="3"><b>Vote for the Best Flavor Text in <i>Conflux</i>.</b></td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Razerunners">Goblin Razerunners</a></td><td>3193</td><td>43.9%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malfegor">Malfegor</a></td><td>1212</td><td>16.7%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Banquet">Wretched Banquet</a></td><td>1016</td><td>14.0%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethersworn+Adjudicator">Ethersworn Adjudicator</a></td><td>834</td><td>11.5%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror-Sigil+Sergeant">Mirror-Sigil Sergeant</a></td><td>666</td><td>9.2%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Weaver">Ember Weaver</a></td><td>202</td><td>2.8%</td></tr><tr><td><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paleoloth">Paleoloth</a></td><td>151</td><td>2.1%</td></tr><tr><td><b>Total</b></td><td><b>7274</b></td><td><b>100.0%</b></td></tr></tbody></table>
 
   
-![](http://wizards.com//mtg/images/daily/stf/stf27_mostFlavorSplash.jpg)  
+![](https://i.ormos.uk/fc/e6/fce6dbaf9c2e8bdffaa0876f6c2305359f9f2252e7f0aa81991495592ce07126.jpg)  
 
 It's hard to beat a funny piece about destructive goblins—congrats on your Vorthos Award, [Goblin Razerunners](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Razerunners) (and congrats to our very own Kelly Digges, who penned that piece)! Many of you sent in other flavor text favorites from *Conflux*, which I'll share in another column.
 
@@ -145,13 +145,13 @@ Now, it's time to go through the keywords (and ability words) looking for delici
 
 Highly Flavorful
 
-![](http://wizards.com//mtg/images/daily/stf/stf27_highFlavorCross.jpg)  
+![](https://i.ormos.uk/13/05/13052511691f6e54ef631d6f88b5326f49043cd049a0981c20775bad18b491c4.jpg)  
 
 Many keywords nail the flavor just right. They usually have a specific flavor, a resonant fantasy idea behind them, and a good name. Some of them are tied to specific factions within the setting, such as guilds or creature types, which helps create a particular mental image around their mechanics.
 
 **Banding** – It's incredibly complicated in the rules, but once you get the hang of it, it does capture the flavor of your creatures ganging up and attacking as a group.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitsune+Blademaster)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Blademaster)
+[![](https://i.ormos.uk/fd/16/fd1611fdada7de8ad832199e17232b63005f1e6bc07c81ac09168bd6780526e3.jpg)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Blademaster)
 
 **Bushido** – Bushido comes up a lot in discussions in Ramp;D. The word is very flavorful, but it's also so tied to the flavor of Kamigawa that it's sort of stuck. If we use it again on a creature that isn't a Samurai, it feels weird. Yet it's attached to a very simple ability that we'd like to reuse. Do we rename it to bring the ability back in settings not inspired by Japanese myths and history?
 
@@ -165,7 +165,7 @@ Many keywords nail the flavor just right. They usually have a specific flavor, a
 
 **Epic** – This ability is awesome. For me, this one cycle of cards almost defined the flavor of an entire set all by itself. If you could cast only one spell for the rest of your life, what would it be?
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)
+[![](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)
 
 **Equip** – Equipment is one of the most flavorful card subtypes in the game. Point to your [Craw Wurm](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm) wearing [Lightning Greaves](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves) all you want—I don't care. Equipment is flavorful!
 
@@ -205,7 +205,7 @@ Many keywords nail the flavor just right. They usually have a specific flavor, a
 
 **Poisonous** – Poison drips with flavor. Poison has had a little bit of flavor interference from the much more commonly printed deathtouch, as many "I use venom" cards like [poison-tipped arrow hunters](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=poison-tipped+arrow+hunters) have been concepted as deathtouch guys. But poison is still a cool way to die.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Feral+Throwback)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Throwback)
+[![](https://i.ormos.uk/ea/01/ea01a00c825b39b70577e38ecc6a37847b19cce0af5c9d943cef986ce5f447c9.jpg)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Throwback)
 
 **Provoke** – For being a somewhat mechanical ability, this word does a good job of naming the flavor of a creature who enjoys picking fights. A lot of the power here rests on the keyword itself.
 
@@ -221,7 +221,7 @@ Many keywords nail the flavor just right. They usually have a specific flavor, a
 
 Somewhat Flavorful
 
-![](http://wizards.com//mtg/images/daily/stf/stf27_somewhatCross.jpg)  
+![](https://i.ormos.uk/7d/49/7d49c953790b83f8e328ad1b48ccd5ce0ddc95cdd58e1707fc021a6f3bddb85c.jpg)  
 
 These keywords have some significant flavor, but in my opinion, don't hit it out of the park for one reason or another. Some of them have an iffy name or too generic a flavor application. Others have so much mechanical baggage behind them that the flavor suffers to some degree, but there's still good Vorthosian enjoyment to be had.
 
@@ -259,7 +259,7 @@ These keywords have some significant flavor, but in my opinion, don't hit it out
 
 **Flanking** – It's a flavorful concept and it's on Knights a lot of the time, which resonates with flavor—but why does it eat away at the blocker so much? Flanking a [Drudge Skeletons](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drudge+Skeletons) seems like it would give you a slight tactical advantage over it, not obliterate it.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Korlash%2C+Heir+to+Blackblade)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade)
+[![](https://i.ormos.uk/16/e0/16e02013f021ac79bed292f387d301a46dc5b67ad4bff707c7bade03b7f7ffea.jpg)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade)
 
 **Grandeur** – Multiple copies of legend cards generates lots of flavor headaches, frankly. But the idea that legendary creatures can create powerful abilities that nonlegendary creatures can't is really cool. And I'm very happy with the name.
 
@@ -295,7 +295,7 @@ These keywords have some significant flavor, but in my opinion, don't hit it out
 
 **Soulshift** – I'm not sure why kami can "die into" one another like this, but it does give Spirit decks a particular undying feel.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Extirpate)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate)
+[![](https://i.ormos.uk/e0/13/e0133b55a5d3d2db46c123cafaea3713fbf70707ee0bd8a28bcc465d02a7d946.jpg)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate)
 
 **Split Second** – These spells are so fast that they happen in an instant before anyone can react. For being a mechanic about dull timing rules, it's pretty good at feeling like the skill of an expert gunfighter who's incredibly fast on the draw. Before you move to pull your own revolver, the bullet is already in you.
 
@@ -313,7 +313,7 @@ These keywords have some significant flavor, but in my opinion, don't hit it out
 
 Highly Mechanical
 
-![](http://wizards.com//mtg/images/daily/stf/stf27_highlyMechSplash.jpg)  
+![](https://i.ormos.uk/51/a2/51a28293b1c175a5243384fb4402154e63f50fe703f731c2462ef7381b3d99c9.jpg)  
 
 Now we get down to the mechanics that—although they're powerful, useful, and fun—doesn't have a lot of impact on the world of Vorthos. They do a lot within the bounds of the card game, but they don't mean much to the guy who's imagining mages throwing spells at one another. This is not a bad property of keywords—it's just another way that a mechanic can function within **Magic: The Gathering**. The freedom to do strictly mechanical keyword mechanics frees us up to explore design space much further than if we stuck only to those mechanics that felt like a classic fantasy trope (although, see [Aaron Forsythe's article](https://web.archive.org/web/20090225000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/27a) from Monday!).
 
@@ -321,7 +321,7 @@ Now we get down to the mechanics that—although they're powerful, useful, and f
 
 **Amplify** – Amplify is redeemable, in that "creatures that get huge" is not that hard a concept to understand, and tribal mechanics are typically flavor wins. But I have a hard time seeing what exactly is going on here.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Walk+the+Aeons)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Aeons)
+[![](https://i.ormos.uk/99/3e/993eb2845a42f3115dd7570c64ef47f7c578373f56bae6658b9ac08701250f5c.jpg)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Aeons)
 
 **Buyback** – Strictly a resource-preserving card advantage mechanic, with no bearing on the art, and a flavorless name. We could think up a flavor excuse for how buyback spells work, but it'd definitely be an uphill climb.
 
@@ -343,7 +343,7 @@ Now we get down to the mechanics that—although they're powerful, useful, and f
 
 **Gravestorm** – It's a cool idea as a one-off card, but I'd be nervous if we ever tried to do a zillion cards with it. Feels like a stunt mechanic, not really worth the keyword we created for it, but I've been wrong before.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)
+[![](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)
 
 **Imprint** – Imprint is an interesting case—it's almost completely flavorless on its own, but it can actually lead to very flavorful cards. [Isochron Scepter](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) and [Panoptic Mirror](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror) are artifacts that you can "load" with a particular spell, and then cast it multiple times. Imprint lets you choose what creature is inside [Summoner's Egg](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Egg). I have imprint down here because the keyword doesn't create flavor all on its own, but interestingly I do enjoy the flavor of most imprint cards.
 
@@ -363,7 +363,7 @@ Now we get down to the mechanics that—although they're powerful, useful, and f
 
 **Sweep** – The names of this cycle of sweep cards tries valiantly to make sense of the flavor of picking up a pile of [Plains](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) or [Mountain](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s, but ultimately it doesn't carry a lot of flavor.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Werebear)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear)
+[![](https://i.ormos.uk/b1/dc/b1dc36b7cf63d98fe8217b38c232f30256529f9acb92bdff2ef36e7510a4a7b3.jpg)](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear)
 
 **Threshold** – Don't get me wrong—the flavor of "now my magic is more powerful once a certain condition holds" is great stuff. But I wish there was a stronger flavor component to the particular condition of "seven cards in the graveyard." I don't know the story here, but it's possible that it was harder to develop a unified flavor message for what was going on behind threshold because the mechanic was variable at first—i.e. some cards were "threshold 3" while others were "threshold 7." I think with some flavor work, threshold could actually be a neat Vorthosian concept.
 
@@ -381,7 +381,7 @@ Letter of the Week
 
 Good eye, Andrew. Yes, we like to keep our ordinary humanoids, including Humans, somewhere under the 2/3 or 3/2 range. You mentioned the exception of legendary status, which exempts legends from the humanoid power/toughness range. [Rafiq of the Many](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rafiq+of+the+Many) isn't as large as a [Hill Giant](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant)—he's a legend, and that much of a badass. Knights (that is, cards concepted as riding mounts like horses or leotau, which we often give the Knight class type) get a bit of a pass as well, within reason. The elf on [Wilt-Leaf Liege](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege) isn't as large as a [Ravenous Baloth](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Baloth)—but when she's riding her trusty cervin, she fights as big as one.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtweft+Trio"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thoughtweft+Trio"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath%27s+Elite"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nath%27s+Elite"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtweft+Trio"><img alt="" src="https://i.ormos.uk/7c/37/7c37a4f420a51c88ed50a9ac24d4e238514f2903e165e1e10daa75a4624126f6.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath%27s+Elite"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nath%27s+Elite"></a></div></div></td></tr></tbody></table>
 
 The other main way that humanoids get to be big is when they're in groups. [Thoughtweft Trio](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtweft+Trio) can be a 5/5 Kithkin because it's three of the feisty little buggers. [Nath's Elite](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath%27s+Elite) is a 4/2 Elf because they're two of them shown in the art. Same deal, as you guessed, for [Vectis Agents](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vectis+Agents). Here's the art description for that card.
 
@@ -393,8 +393,8 @@ The other main way that humanoids get to be big is when they're in groups. [Thou
 
 And let's see that art by the amazing Chippy. In this high-res art, you can see that crucial second rogue in the background, providing the necessary boost to P/T:
 
-![](http://wizards.com//mtg/images/daily/stf/stf27_vectisAgents.jpg)  
+![](https://i.ormos.uk/4a/8e/4a8e51dbcd1054b94294fea1647a56e85ee9ba5c982d841a3bb0131c7ae32172.jpg)  
 
 There are other exceptions, many of which are exactly that—exceptions. A few creatures in *Lorwyn* block slid slightly over the 2/3 line to give the tribes enough creature size variety. And sometimes cycles create uncomfortable decisions for Creative—break the cycle or break the humanoid power/toughness rules? I'm thinking of the triple cycle of the "Magus of the Whatever" creatures in *Time Spiral* block here. There's [Magus of the Candelabra](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Candelabra), quite a reasonable Human Wizard at 1/2, but then there's the hulking [Magus of the Arena](https://web.archive.org/web/20090225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Arena) topping out at 5/5—he's nonlegendary, nonplural, non-Giant, and non-Knight—he's just a huge dude so that the Magi could all line up. Judgment calls—they're never easy! For more on the flavor of power and toughness, check out [this article I wrote](https://web.archive.org/web/20090225000000/https://magic.wizards.com/magic/Magazine/Article.aspx?x=mtgcom/daily/db23) on the flavor of power and toughness. Thanks for your question, Andrew!
 
-[![](http://wizards.com//mtg/images/daily/ads/GS620.jpg)](http://wizards.custhelp.com/cgi-bin/wizards.cfg/php/enduser/std_adp.php?p_faqid=489)
+[![](https://i.ormos.uk/08/5f/085f13a342718803094586d270be82b692f2d9f3836706fec56fbd5884f70018.jpg)](http://wizards.custhelp.com/cgi-bin/wizards.cfg/php/enduser/std_adp.php?p_faqid=489)

@@ -103,7 +103,7 @@ So join me for a stroll down Abstract Lane, and hopefully you'll see some new wa
 
 ### Questions in Deck Building
 
-![Naturalize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Naturalize)
+![Naturalize](https://i.ormos.uk/75/fe/75fe769346e233b72857b52a2af805f0fbe07b38ae7c574cee107410e3a42ff0.jpg)
 
 You're playing in the Booster Draft Top 8 of a [Grand Prix–Boston](https://web.archive.org/web/20090630000000/https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93boston-event-information-2009-06-23) Trial. The pack prizes don't really matter for you; ultimately you are just concerned with winning the event and getting those three coveted byes.
 
@@ -175,7 +175,7 @@ Interestingly enough, this question is a lot harder to address in the abstract t
 
 If you have a strong preference for drafting either white or black, and the pack isn't particularly heavy in the color that you prefer, then you should just follow your preference.
 
-<table><tbody><tr><td><div><div><img alt="Terror" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Terror"></div></div></td><td><div><div><img alt="Pacifism" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pacifism"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Terror" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Terror"></div></div></td><td><div><div><img alt="Pacifism" src="https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg"></div></div></td></tr></tbody></table>
 
 Let's say you don't really have any preference between the two (your preferred decks to draft might be blue-white and blue-black) then you should look at the pack to know which way you should go with your pick. Pay particular attention to what the third best card in the pack is. If the third best card in the pack is white, then you should almost certainly take the [Terror](https://web.archive.org/web/20090630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) as it's likely that the person two to your left will take the other white card.
 

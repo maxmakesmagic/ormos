@@ -72,7 +72,7 @@ render_recovery:
   - Pewter Golem
   occurrences: 18
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/r14fm2_1.jpg) This is the big one. After thirteen rounds only a handful of the 1353 initial players can still make the Top 8. Here two Germans battle for a single slot. It's no surprise to find German players at the top of the standings and absolutely no surprise to find Kai Budde playing for the Top 8.
+![](https://i.ormos.uk/21/f3/21f39b453da8883d0ac9f9ee3bacf8769b68736c43795d1653d1b2966723a922.jpg) This is the big one. After thirteen rounds only a handful of the 1353 initial players can still make the Top 8. Here two Germans battle for a single slot. It's no surprise to find German players at the top of the standings and absolutely no surprise to find Kai Budde playing for the Top 8.
 
 ### Game 1
 
@@ -88,7 +88,7 @@ Again Kai had Leonin Den-Guard on turn two and some equipment on turn three (Spe
 
 Markus played Skyhunter Cub, Pearl Shard and equipped the cat with Fireshrieker. Still the Den-Guard went unblocked. Spire Golem and Pewter Golem joined Budde's side of the table. All Kolb could do was laugh.
 
-![](https://www.wizards.com/sideboard/images/gpmad04/r14fm2_2.jpg)
+![](https://i.ormos.uk/59/3d/593d87fbd1cfc33d436459aa3e2d4749325182849c53e829e7944586144df6a1.jpg)
 
 The greedy Den-Guard took Vuslhok Gauntlets as well and took a large chunk of Kolb's life on its next trip to the Red Zone. Kolb played Mask of Memory but Kai was enjoying the game way too much to slow down. He used Echo in BLUE to bounce the Cub and sent his crew in. Kolb drew one more card and conceded.
 

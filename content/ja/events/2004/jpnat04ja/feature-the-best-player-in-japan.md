@@ -60,7 +60,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/jpnat04/feat1_1.jpg) 
+![](https://i.ormos.uk/d0/72/d072497552eee98d24408c45530c2128ef10d16657a80d938f776193758b9843.jpg) 
 
   
   
@@ -133,7 +133,7 @@ render_recovery: []
 
   
 
-![](https://www.wizards.com/sideboard/images/jpnat04/feat1_2.jpg) 
+![](https://i.ormos.uk/52/bc/52bc14b8473d18acf61430d2634794ff7c9013f9cc672cb0c70835ac8195cbec.jpg) 
 
   
   

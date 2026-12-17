@@ -114,7 +114,7 @@ Readers who just ask "Why didn't you put \[X\] on the list?" will get back a gen
 *   [Furnace of Rath](https://web.archive.org/web/20031015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+of+Rath) - for red
 *   [Shivan Gorge](https://web.archive.org/web/20031015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Gorge) - for lands.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_aa93_pic1_en.jpg)
+![](https://i.ormos.uk/ee/9e/ee9e73ce381fb3b295f09177a5462a74288173be259797f286340e6be60d47cc.jpg)
 
 This week, we'll close with green, gold, and artifact cards. Then, for the sake of satisfying readers' natural curiosity, I'll select an overall champion. (Though I'd like to point out the list really selects it on its own, based on ratings and weights. It's just happy chance that I agree with my own list!)
 

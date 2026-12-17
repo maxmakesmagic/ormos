@@ -451,7 +451,7 @@ While monored has been all the rage this weekend, Paul has been a big advocate f
 
 Every time I have watched either Paul or Luis Scott-Vargas draft this weekend one of them has seemed to have Resplendent Mentor in play. Like many of the cards in the mono-red deck – Mudbrawler Cohort, Giantbaiting, and Intimidator Initiate – the white Mentor rarely saw play in the early days of *Shadowmoor* draft but its stock has been shooting through the roof with the recent Kithkin recruitment drive of *Eventide.* Paul took a speculative Mentor with his fourth pick, no doubt thinking about the synergy between it and Cenn's Enlistment – and making an endless supply of tokens is also pretty good with Furystoke Giant. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/usnat08/cheondraft1.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Paul Cheon takes a hard look at pack 1.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/aa/f0/aaf0f827670b3cfb45ea42fb6a678583e87437433206a6c9119b22e38959d898.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Paul Cheon takes a hard look at pack 1.</td>&#10;    </tr>&#10;  </tbody></table>
 
 The rest of the pack seemed very promising as a pair of Mudbrawler Cohorts came sixth and eighth sandwiched around Sootwalkers and Manamorphose. Sure enough his ninth pick was the prophesied Slinking Giant. Red was clearly wide open from his right and with nary a red card shipped downstream Paul could expect abundant goodies in the last pack of Shadowmoor. 
 
@@ -469,7 +469,7 @@ He opened the third pack with a choice between Flame Jab and Crag Puca, choosing
 
 Although the Thunderblust did not come back almost everything else did. Because of the triple red in the casting cost – and Paul's notion that there was not another red drafter; just a bad run of cards in pack two – he did not think anyone but a dedicated red drafter would take it. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/usnat08/cheondraft2.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>BDM teaches Paul Cheon how to play Magic.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e5/8a/e58a5b9f55291a258e0b7585e69242d799d37d35a75cc7c318fa94bab45ba212.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>BDM teaches Paul Cheon how to play Magic.</td>&#10;    </tr>&#10;  </tbody></table>
 
 "I thought the Thunderblust was going to table but I guess someone else is either mono-red or has a really crappy deck," said Paul as he tried to assemble enough cards for a deck. He shook his head as he thought about the white deck he could have had passing multiple Cavaliers and Cenn's Enlistment to his left. "Someone has an insane green-white deck."
 

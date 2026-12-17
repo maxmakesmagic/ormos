@@ -90,7 +90,7 @@ render_recovery:
   - Electrostatic Bolt
   occurrences: 69
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm6_1.jpg) Think fast, what was the last Limited Pro Tour to feature an American player in the finals?
+![](https://i.ormos.uk/04/8c/048c4af4c51034789e6b13d9d5a687a28d4041b024624131da46da3e89f0a03d.jpg) Think fast, what was the last Limited Pro Tour to feature an American player in the finals?
 
 You have to go back to Alan Comer's performance at PT Barcleona and before that Mike Pustilnik in Los Angeles. The performance of players outside of the United States has seen a steady increase over the intervening years with a steady stream of European, Japanese, and Latin American players elbowing their way into the narrow beam of the Sunday spotlight.
 
@@ -159,7 +159,7 @@ Levy untapped and plopped freshly drawn Bopnesplitter into play, "How lucky!" He
 
 Jelger assured him, "You are."
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm6_2.jpg)
+![](https://i.ormos.uk/87/b9/87b948510b4af0758436e09f81e4ba0f6c9aefddb97aed9154134e21449f71f3.jpg)
 
 "Sure I am. If I am lucky this will be a good card."
 

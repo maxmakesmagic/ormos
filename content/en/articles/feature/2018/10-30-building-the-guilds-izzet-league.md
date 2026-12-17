@@ -71,10 +71,10 @@ In the gallery below, you can see just a few of the pages this team created to g
 
 The Izzet are obsessive experimenters, the epitome of a keen creative intellect combined with an unfortunately short attention span. Their increasingly wild experiments answer only to their insatiable curiosity, which often yields mana geysers, spatial rifts, arcane portals, or other such powerful but unintended results.
 
-[![](https://magic.wizards.com/sites/mtg/files/PtpoWyR0gB.jpg)](https://magic.wizards.com/sites/mtg/files/PtpoWyR0gB.jpg "")
+[![](https://i.ormos.uk/0b/a2/0ba23232e5b2507dc8d55c8ceb54ec9653fc406ebcfaa7afa817327f8f92c84d.jpg)](https://i.ormos.uk/0b/a2/0ba23232e5b2507dc8d55c8ceb54ec9653fc406ebcfaa7afa817327f8f92c84d.jpg "")
 
-[![](https://magic.wizards.com/sites/mtg/files/XeL5GRbDPE.jpg)](https://magic.wizards.com/sites/mtg/files/XeL5GRbDPE.jpg "")
+[![](https://i.ormos.uk/d2/02/d202be1e870ca656a58dd48369e0ce3768f6c3617d16136437839853bbd7945f.jpg)](https://i.ormos.uk/d2/02/d202be1e870ca656a58dd48369e0ce3768f6c3617d16136437839853bbd7945f.jpg "")
 
-[![](https://magic.wizards.com/sites/mtg/files/UJK4RkpKsv.jpg)](https://magic.wizards.com/sites/mtg/files/UJK4RkpKsv.jpg "")
+[![](https://i.ormos.uk/67/56/675612fee4849fb5812624d02830cf7f06b7567909dac2ece133145596f119df.jpg)](https://i.ormos.uk/67/56/675612fee4849fb5812624d02830cf7f06b7567909dac2ece133145596f119df.jpg "")
 
-[![](https://magic.wizards.com/sites/mtg/files/PtpoWyR0gB.jpg)](#) [![](https://magic.wizards.com/sites/mtg/files/XeL5GRbDPE.jpg)](#) [![](https://magic.wizards.com/sites/mtg/files/UJK4RkpKsv.jpg)](#)
+[![](https://i.ormos.uk/0b/a2/0ba23232e5b2507dc8d55c8ceb54ec9653fc406ebcfaa7afa817327f8f92c84d.jpg)](#) [![](https://i.ormos.uk/d2/02/d202be1e870ca656a58dd48369e0ce3768f6c3617d16136437839853bbd7945f.jpg)](#) [![](https://i.ormos.uk/67/56/675612fee4849fb5812624d02830cf7f06b7567909dac2ece133145596f119df.jpg)](#)

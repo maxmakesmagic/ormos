@@ -64,7 +64,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm15)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm15)
 
   
 [Matthew Costa  
@@ -81,7 +81,7 @@ David Shakarisaz
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf1)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf1)
 
   
 [Willy Edel  
@@ -96,7 +96,7 @@ With just one round left to go, different players in the room are chasing differ
 
 This story is the one we find in the feature match area. Pedro Carvalho from Brazil won a *Magic Online* qualifier, and his performance over the weekend has been sufficient to get him under the lights in round 16. He is a *Magic Online* gamer who goes by the name of \_megafone\_ online, where he is a force to be reckoned with. Just one table over, his countryman Willy Edel was in a similar position, playing for his tournament life. Carvalho's opponent, David Shakarisaz was just as anxious to lock up his final win too, for what would be his first Pro Tour top 8.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r16_carvalho_shakarisaz.jpg)
+![](https://i.ormos.uk/5c/f2/5cf2180dbf0779a9637c53cdf26319b8f76072876e10f996da219e954a813ebd.jpg)
 
 *Pedro Carvalho and David Shakarisaz are both playing for the chance to battle for the title on Sunday. Who will make it to the Sunday stage?* 
 
@@ -106,7 +106,7 @@ Inmoth Nexus, [Memnite](https://web.archive.org/web/20121020000000/https://gathe
 
 Another [Signal Pest](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) came down, followed by [Arcbound Ravager](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). Carvalho was playing fast, and soon had his opponent to just 10 life. Shakarisaz had to do what he could to stem the unbridled aggression from his opponent.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r16_carvalho.jpg)
+![](https://i.ormos.uk/36/58/36581ea809ddcb63cdc003643a4b22f8b54192317eca8371e5a608498c6963a6.jpg)
 
 *Carvalho's robots are going on a rampage.* 
 
@@ -128,7 +128,7 @@ Two points of infect damage came through from Carvalho on his second turn, as al
 
 [Springleaf Drum](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) came from Carvalho. He then attacked for one poison, and passed. At the end of turn Shakarisaz tried for a [Deceiver Exarch](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), but was stopped by [Unified Will](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unified+Will) from the Affinity deck. Another [Exarch](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exarch) came the following turn, while Carvalho had a [Thoughtcast](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) to draw two. He cast [Mox Opal](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), and went for it with a [Cranial Plating](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating). From here, Shakarisaz responded with [Ancient Grudge](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) to take out both the equipment and [Signal Pest](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r16_shakarisaz.jpg)
+![](https://i.ormos.uk/d3/10/d3107a520eb08cb0ef84f5fa0986644079799159d4824677c599b47a3cf40222.jpg)
 
 *S**hakarisaz fires away with some powerful artifact destruction, buying time to set up a lethal [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) and [Pestermite](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite)/[Deceiver Exarch](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch).* 
 

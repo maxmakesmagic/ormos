@@ -70,7 +70,7 @@ Harald continued with [Utopia Sprawl](https://web.archive.org/web/20060617000000
 
 Stein 0, Yasooka 1
 
-![Demonfire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonfire)
+![Demonfire](https://i.ormos.uk/9c/e2/9ce2906d2a4de39a4593f155f93ee786eaffdc8c0225a96492ef8e387b4b2918.jpg)
 
 Seat C had Simon Hockwin's midrange green-black-white Roxodon Hierarchy against Tomoharu Saito's extremely aggressive red-black-white deck. Tomoharu started off with a [Dark Confidant](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), which soon revealed a [Demonfire](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire). Tomoharu missed a land drop but played his second Bob to find it.
 

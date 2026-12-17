@@ -44,7 +44,7 @@ archive_source:
   sha256: 07746511f0a31f5711217da5e6abd1c0559559baaf69bb09b6db8f273aeabb57
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a862.jpg)*Illuminati*
+![](https://i.ormos.uk/00/a3/00a37b4925268bfe396624e9e310c844d4325724bccd14ed8fcb1720a7589091.jpg)*Illuminati*
 
 A United States National Champion. A player with more Grand Prix Top 8 finishes than anyone else in the world. A Pro Tour Champion. Is this the resume of a team to fear? Absolutely. Justin Gary, Alex Shvartsman and Zvi Mowshowitz went on a tear this weekend, and now find themselves ready for the Top 4. With their past individual success and an obvious ability to work well together, this team has shown that they have what it takes to win it all on Sunday.
 

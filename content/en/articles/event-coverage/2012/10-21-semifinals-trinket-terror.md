@@ -99,7 +99,7 @@ Stanislav Cifka 2, Shi Tian Lee 0
 
 ### Game 3
 
-![Hallowed Fountain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
+![Hallowed Fountain](https://i.ormos.uk/7a/ee/7aeedb5cd24f40beae9a36a07a006f9bbb907b0b342d123bc48c6378ba69821b.jpg)
 
 Lee kept his hand this time, while Cifka sent his first hand back for six new cards. Lee played a [Breeding Pool](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool) untapped, while Cifka played a [Misty Rainforest](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest), fetching an untapped [Hallowed Fountain](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain), and playing a [Serum Visions](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions).
 

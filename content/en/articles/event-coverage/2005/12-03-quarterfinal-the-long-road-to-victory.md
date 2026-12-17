@@ -48,7 +48,7 @@ Frank Karsten is in his second Top 8 this season and he has never looked more co
 
 Karsten is playing Greater Gifts, a combo-control deck that is almost as fun to play as it is devastatingly good. He even wrote about his Standard deck ahead of time, but was one of only a handful of players to run his version of a Gifts deck in the field.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/qf_leongkarsten.jpg)*Leong and Karsten settled in for a long quarterfinal.*
+![](https://i.ormos.uk/4a/c9/4ac9495f1e6a9f8ecfac9b4741b33be38c04345dd95ef7ee6623f71cb94a9de7.jpg)*Leong and Karsten settled in for a long quarterfinal.*
 
 Ding Leong is a 22-year-old Singaporean who came in fourth in his Nationals and is playing under the bright lights of a Pro Tour Top 8 for the very first time. He'll be playing Critical Mass Update, similar to the deck that Antoine Ruel used to go 6-0 on Day One of Worlds. If what Karsten has said is true, Leong will need a bit of luck and a lot of skill to come out of this match with a win.
 
@@ -78,7 +78,7 @@ However, at this point Leong actually got an untap step, earning a cringe from K
 
 [Keiga, the Tide Star](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga%2C+the+Tide+Star) arrived on Leong's turn and all Karsten's hard work seemed to be crumbling to dust. [Umezawa's Jitte](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) two turns later further complicated the situation. Attacks from Leong built up counters on the Jitte and dropped the Dutchman to 16 when he finally found [Greater Good](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) from his deck and it surprisingly resolved.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/qf_karsten.jpg)*And merely 90 minutes later, Karsten had a Game 1 win.*
+![](https://i.ormos.uk/8e/02/8e026da8224df08e23a5ccfcec79cc030cde12a1c0b8b470b66c0bc2eb9e66cf.jpg)*And merely 90 minutes later, Karsten had a Game 1 win.*
 
 "Now I need to win somehow," observed Karsten, "and that's a whole different story."
 
@@ -116,7 +116,7 @@ Karsten 2, Leong 1
 
 Karsten had to mulligan to start Game 4, perhaps something he should have done in Game 3 as well, though I'm sure he didn't want to see the five spells and one land that greeted him with hand No. 2 either. Hand No. 3 held three lands, a [Wrath](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath) and [Gifts Ungiven](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) and was deemed acceptable. Karsten then breathed a sigh of relief when Leong also had to mulligan, though only to six.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/qf_leong.jpg)*Leong fought back in Games 3 and 4.*
+![](https://i.ormos.uk/43/34/4334c40579ef9e8c19f81ee400167c45e28c3575e682874c6b03c114529bbfab.jpg)*Leong fought back in Games 3 and 4.*
 
 Leong cast the first beater of the game with a turn-four [Kodama of the North Tree](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree), but he just died to [Wrath](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath) before getting to rumble. [Jushi Apprentice](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice) from Leong made its first appearance of the match and Karsten chose to snatch more lands from his deck, casting [Kodama's Reach](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) and a [Farseek](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek).
 

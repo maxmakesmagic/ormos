@@ -74,7 +74,7 @@ render_recovery:
   - Duplicant
   occurrences: 29
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r14fm2_2.jpg) Nassif has quietly become one of the most consistent players on the Pro Tour, with top finishes in Pro Tours, Grand Prix, and even a finals appearance in the last Masters. He had a Top 8 this season at New Orleans, and is looking to get another today. His opponent this round is Masashiro Kuroda, a top Japanese player who went undefeated yesterday. Unfortunately, Kuroda has had a trend in his career where he will go undefeated on day one of a major tournament, and then not do very well on the following today. Today, that trend has continued, as he is 2-3 on the day heading into this round. Unless he can return to yesterday's form, he'll have to deal with another event where he started off with a spectacular record but couldn't keep the momentum going.
+![](https://i.ormos.uk/e4/37/e437deadd4dc665a55e6e6943a9bbd4d221b19cbdbb28fa642b3abc39592d33c.jpg) Nassif has quietly become one of the most consistent players on the Pro Tour, with top finishes in Pro Tours, Grand Prix, and even a finals appearance in the last Masters. He had a Top 8 this season at New Orleans, and is looking to get another today. His opponent this round is Masashiro Kuroda, a top Japanese player who went undefeated yesterday. Unfortunately, Kuroda has had a trend in his career where he will go undefeated on day one of a major tournament, and then not do very well on the following today. Today, that trend has continued, as he is 2-3 on the day heading into this round. Unless he can return to yesterday's form, he'll have to deal with another event where he started off with a spectacular record but couldn't keep the momentum going.
 
 ### Game 1
 
@@ -90,7 +90,7 @@ Nassif found a second Cloudpost with Scrying, and Molten Rain destroyed the one 
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r14fm2_1.jpg)
+![](https://i.ormos.uk/69/54/6954217ccea4724dde0d90f33129141f75e39bac4dab6ba8554403fb029b4b69.jpg)
 
 Nassif mulliganed for the second time in the match, and after a great deal of thought, Kuroda mulliganed as well. Nassif played a Cloudpost and searched up another, leading to Oblivion Stone. Molten Rain destroyed a Cloudpost as Nassif shook his head, once again stuck at two lands as he laughed. Kuroda had no problems, playing a Talisman and destroying the Stone with Echoing Ruin. Nassif eventually drew another Cloudpost and played another Stone, while Kuroda had six lands and nothing else. Reap and Sow was cast to bring the Cloudpost count up to three, bringing Nassif back into the game after it seemed he was convinced that he had lost. Once again, an Echoing Ruin destroyed Oblivion Stone, and Nassif cast Reap and Sow to get a forest. With a shrug, he tapped all his lands and played Platinum Angel. It survived and attacked on the following turn, and Nassif added to his side with Tooth and Nail to get a Colossus and a Duplicant for insurance, playing the Colossus and Shaman from his hand. This was a position Kuroda couldn't get out of, and he conceded.
 

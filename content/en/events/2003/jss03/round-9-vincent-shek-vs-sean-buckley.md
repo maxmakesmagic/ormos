@@ -93,7 +93,7 @@ render_recovery:
   - Compulsion
   occurrences: 82
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a747.jpg)
+![](https://i.ormos.uk/a0/b9/a0b9f15891f8b4daf8d27e1b26cbdc5f50d6fc1a4eebea042f34afdc2dbe03af.jpg)
 
 This match is pivotal. If Vincent wins, he has a chance at Top 8 tomorrow. If Sean wins, he may or may not make it in. 
 
@@ -117,7 +117,7 @@ Vincent played and sacrificed a Wooded Foothills, getting a Mountain this time. 
 
 Sean played a Plains – his fifth land of the game! He attacked with the Angel, bringing Vincent to 21. Sean played another Wrath of God, commenting, "I can't draw more than four lands this game!" Vincent, completely calm and cool, played a Glory on his next turn.
 
-![](http://www.wizards.com/sideboard/images/natus03/a748.jpg)
+![](https://i.ormos.uk/8f/43/8f431568ef8177c726f8a19be7a136c16f472243a82924f740f30809b6348636.jpg)
 
 Sean played a face-down morph on his turn and passed to Vincent. Vincent played another Living Wish and hunted out an Anger, then played it. Sean unmorphed an Exalted Angel, then slammed down his first Island of the game. But he had no other plays this turn, and just passed to Vincent.
 
@@ -138,7 +138,7 @@ Sean played a Mirari on his turn. On the next turn, Vincent attacked with the Mo
 
 "Memory Lapse," Sean said, "and I'll cycle Renewed Faith."
 
-![](http://www.wizards.com/sideboard/images/natus03/a749.jpg)
+![](https://i.ormos.uk/03/aa/03aa8dd9b7b96f3434ef0e79c5a2d474032dad12488008c34b9a6de8ec064eb5.jpg)
 
 Sean then played an Exalted Angel and a Compulsion, with two mana floating. He cycled away an Island and passed the turn. 
 

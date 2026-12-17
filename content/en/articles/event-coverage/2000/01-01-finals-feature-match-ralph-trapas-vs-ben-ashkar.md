@@ -44,7 +44,7 @@ archive_source:
   sha256: 1edc2b1c8fa3e871937b9b320d50126a4260621bdd0875be9996b05dedd9f2ee
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JSS01/195.jpg)*Ralph Trapas*
+![](https://i.ormos.uk/8c/f7/8cf76f423fa50d15e85fada770090bbb7aa33375deaca135e5dbffa4dc9f1512.jpg)*Ralph Trapas*
 
 This match would decide the 2001 Junior World Champion. Ralph played a Merfolk Opposition deck, and Ben played Fires. The potential difference maker in this deck would be the Urza's Rages in Ben's deck, which have not been used in most Fires decks lately. In this case, they give him an uncounterable creature kill card. More importantly, Ben had Artifact Mutation in his sideboard, which gave him a way to destroy Static Orb; a key part of Ralph's deck.
 
@@ -62,7 +62,7 @@ Trapas- 0 Ashkar- 1
 
 Ralph went first this game, and played a second turn Rootwater Thief. It attacked on the following turn, and simply dealt one point of damage. It was now Ben's third turn, and he still had nothing to play. An Opt was played on end step, and Ralph then untapped, attacked, and played a second Rootwater Thief. Ben played his first non-land card of the game in Flametongue Kavu, which was countered with an alternate casting cost Daze. Ben attempted a Blastoderm on the following turn, which was Counterspelled. Static Orb then hit the table, which was devastating for Ben, as he had tapped out on his last turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JSS01/197.jpg)*Ben Ashkar*
+![](https://i.ormos.uk/a5/5b/a55b33c1fb8c4feaeae9eae8bb108dd066d1af73eeefb571562a1d70b54b8159.jpg)*Ben Ashkar*
 
 Thunderscape Battlemage was played without kicker, which stopped both Thieves from attacking. Ralph finished up the combo by playing Opposition on the following turn, and Ben responded by playing Urza's Rage on one of Ralph's Thieves. Ben then untapped and played Artifact Mutation on Static Orb. Ralph played a Lord of Atlantis and ended his turn. Flametongue Kavu was summoned next by Ben, and it shot down the Lord, which tapped a Battlemage before it died.
 

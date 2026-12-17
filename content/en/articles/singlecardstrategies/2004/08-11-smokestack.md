@@ -735,7 +735,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat02/912.jpg"><br><i>Andrew Wolf, US Nationals ‘02</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/58/97/5897a4df84ac8d37011dacb5ef9d91516be351a1bd46cb32d0a506d0ce44e878.jpg"><br><i>Andrew Wolf, US Nationals ‘02</i></td>&#10;</tr>&#10;</tbody></table>
 
 One of my favorite things about writing the [Single Card Strategies](https://web.archive.org/web/20040811000000/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=Single-CardStrategie) column is to revisit some of my very favorite moments in deckbuilding. [Last week](/en/articles/singlecardstrategies/2004/08-04-pox), when I talked about Pox, it was a special treat just to be able to mention Andrew Wolf's Pox deck. His deck is easily one of my favorite decks ever, even with all of its rough edges. (He and I talked on the phone about it and laughed at ourselves for all of the terrible choices we made as deckbuilders back then.)
 

@@ -41,7 +41,7 @@ render_recovery: []
 
 *   [The Card Pool](https://web.archive.org/web/20211201225038/http://archive.wizards.com/eventarticle.asp?event=PTNY0001&name=943sd1decks#ymg)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/947.jpg)
+![](https://i.ormos.uk/db/94/db94a7a90bec59a61fcddce0288cc95de5b81464aac56165d7050cfa68b4f9af.jpg)
 
 Team Your Move Games is comprised of Darwin Kastle, Dave Humpherys, and Rob Dougherty. They are the defending Team PT champions, from Washington DC last year. They have also placed third in GP St. Louis and GP Pittsburgh. They are old friends, and have been playing together for years. 
 

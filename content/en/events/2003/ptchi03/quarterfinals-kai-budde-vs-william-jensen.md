@@ -168,7 +168,7 @@ Jensen 1 – Budde 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a697.jpg)
+![](https://i.ormos.uk/28/92/2892032430c846dc87e5dc57e39d71e106e537500f84a40e6b42628cba6e6997.jpg)
 
 Jensen had his typical start of Sledder, morph, morph in the third game, but Budde had the ultimate Zombie draw, with Severed Legion, Festering Goblin, Boneknitter, and Shepherd of Rot in play by turn four.
 

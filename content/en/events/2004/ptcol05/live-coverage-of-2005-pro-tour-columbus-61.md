@@ -63,7 +63,7 @@ render_recovery:
 ---
 These players have two things in common: They are both writers for Star City (though they have vastly different styles when they write), and they are both outstanding Constructed Magicians. Aside from that, these two players are almost as different as night and day
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptcol05/fm3_1.jpg"></div><div><i> Osyp Lebedowicz</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/51/33/51336fcd796ed825c6c84177ee0c83f3032d45f941ea48e3dc9a036f6a7ec0d5.jpg"></div><div><i> Osyp Lebedowicz</i></div></td></tr></tbody></table>
 
 Yann Hamon, a French schoolteacher and long-time pro player, finally pulled it all together last year, finishing in the top 4 of Pro-Tour New Orleans (along with winning two Grand Prix). His hot streak petered out a bit at the end of last season, but was still enough to place him in the top 20 for Pro Tour points at the end of the year. In person, Yann is a quiet player, whose outward appearance matches his shy personality.
 
@@ -79,7 +79,7 @@ After the game, Hamon was visibly upset at his mistake, since it cost him what l
 
 **Osyp 1, Hamon 0**
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptcol05/fm3_2.jpg"></div><div><i>Yann Hamon</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/65/f3/65f35e5d9b43b4df5884ba60ce154729792d751b59864e5bf6619cef6a577bd2.jpg"></div><div><i>Yann Hamon</i></div></td></tr></tbody></table>
 
 ### Game 2
 

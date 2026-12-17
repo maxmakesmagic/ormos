@@ -112,7 +112,7 @@ Joining me at the table were Pro Tour Statistician Richard Hagon; [Limited Infor
 
  ![Hubris](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Hubris&options=)
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw267_hagon.jpg)**Hagon:** How many players will have submitted their Block decklists, won't have the right number of Temples with them, and have to take one that they open on Friday morning?!? More seriously, in a Block that artifacts are not center stage, I really hope to see someone sweep opponents aside with [Chariot of Victory](https://web.archive.org/web/20140509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chariot+of+Victory). First Strike, trample, and haste, for an equip cost of ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)? That thing can do a lot of damage.
+![](http://media.wizards.com/images/magic/daily/twtw/twtw267_hagon.jpg)**Hagon:** How many players will have submitted their Block decklists, won't have the right number of Temples with them, and have to take one that they open on Friday morning?!? More seriously, in a Block that artifacts are not center stage, I really hope to see someone sweep opponents aside with [Chariot of Victory](https://web.archive.org/web/20140509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chariot+of+Victory). First Strike, trample, and haste, for an equip cost of ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)? That thing can do a lot of damage.
 
  ![Chariot of Victory](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Chariot%20of%20Victory&options=)
 
@@ -189,7 +189,7 @@ Joining me at the table were Pro Tour Statistician Richard Hagon; [Limited Infor
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw267_tim.jpg)**Willoughby:** An Esper shell is probably the correct place for Elspeth to live, and as the flavor of the block would suggest, she remains a big player in the format. With the addition of [Silence the Believers](https://web.archive.org/web/20140509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence+the+Believers), it sees a bit of a boost from *Journey into Nyx*. However, the aggro decks appear to have gotten more of a boost, and I'm hoping to see mono-black aggro, as well as a few other heroic variations getting in there quick. Something black-green reanimator-ish also seems likely to be a presence in Atlanta.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptths13/winner_dezani.jpg)
+![](https://i.ormos.uk/23/28/2328f6b8ec0ab345ccc3d7d264ec57c3d20ebe60ebd85ed8eb14c30b9da3cb56.jpg)
 
 *Jérémy Dezani, Pro Tour *Theros*, with team MTG Madness* 
 
@@ -230,7 +230,7 @@ Joining me at the table were Pro Tour Statistician Richard Hagon; [Limited Infor
 
 **BDM: Adam Mancuso is someone who has quietly qualified for this and the next Pro Tour with GP Top 8 finishes. I am excited to see how he builds on those finishes at the Pro Tour this weekend. As you have had the chance to watch players coming up onto the Pro Tour via the GP circuit, is there anyone you have your eye on for this event who viewers at home may not be familiar with?**
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpphi14/t403.jpg)
+![](https://i.ormos.uk/cf/8a/cf8a1697ff44534d3545f9013801396777d3383dd56f38540064a287474b165a.jpg)
 
 *Adam Mancuso at Grand Prix Philadelphia*
 

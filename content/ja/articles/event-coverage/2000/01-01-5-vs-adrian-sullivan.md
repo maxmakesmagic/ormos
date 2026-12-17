@@ -44,7 +44,7 @@ archive_source:
   sha256: 8b15b3530cb2d42be1a560982121f1a9d568e5ae959e20adc3cd71422c40a6c8
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/879.jpg)
+![](https://i.ormos.uk/b1/4e/b14eb2f929f129757f44ab04ec615594e9b5899a420d423f05d1ee2eef00759a.jpg)
 
 デッキビルダーならぬデッキチョイサーとして大ブレイク中の信下淳。  
  Finals の塚本俊樹を Blue Sky で優勝せしめ、日本選手権では松尾悟郎を Long Fires でもって第一線復帰に導き、そして岡本尋と自身とのマッチアップで決勝戦を飾ってみせた APAC では Blue White Mill-Story ･･･と、その時々に応じたベストのデッキを選び出してきている。  
@@ -54,7 +54,7 @@ render_recovery: []
 
 果たして名勝負となるであろうか。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/878.jpg)
+![](https://i.ormos.uk/26/af/26af9ea63ad8b1c48898016a647c622365629ff465a9ac55c061461ba0970a30.jpg)
 
 Game 1
 
@@ -98,7 +98,7 @@ Adrian Sullivan 1-0
 
 Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/877.jpg)
+![](https://i.ormos.uk/e6/ec/e6ec8d653d8e05b519206dc8a8b13abc7adc139395b4cd15b66f08030e99b8da.jpg)
 
 またしても Sullivan が Nether ディスカードというスタート。  
  信下は Compost を 2 ターン目にキャストし、4 ターン目早々に Oppostion を仕掛けた。当然のごとく、これは Side in した Gainsay であっさりカウンターされてしまった。  

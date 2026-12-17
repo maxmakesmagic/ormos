@@ -85,7 +85,7 @@ After I explain the intersection of White and Blue, I'll hit upon a misunderstan
 
 ### What do the two colors have in common?
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr226_picMain_en.jpg)
+![](https://i.ormos.uk/3c/d1/3cd10fa274fb2e2890a04ce54d6be31d947f961a0ffabb1916be43b8a22bde99.jpg)
 
 The trick to understanding an ally color pair requires taking a look at the two colors' shared enemy. In the case of White and Blue, that color is Red. So what does Red represent? Red is about personal freedom. Red wants to do whatever it wants to do. If something strikes its fancy, Red wants to act here and now. This makes Red very impulsive, very emotional, and very shortsighted.
 
@@ -129,7 +129,7 @@ White/Blue's greatest weakness is its inability to respond quickly. White/Blue s
 
 ### Reacting Out
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/global/images/mtgcom_daily_mr226_pic1_en.jpg"><br><i>This isn't your daddy's White/Blue.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6f/6c/6f6c0e0bea22b0867c5f4da4ab567b17c7b01e43a3977304fffa602557d5bd75.jpg"><br><i>This isn't your daddy's White/Blue.</i></td></tr></tbody></table>
 
 In each column I like to hit upon some aspect of the guild that I feel is a bit misunderstood. For White/Blue, I want to talk about White/Blue's ability to be active. Everyone understands White/Blue's defensive nature. The Azorius are the thinking guild that sits back and analyzes everything. But this desire to be passive does not preclude White/Blue from having the ability to be active. Yes, White/Blue is not going to spontaneously attack or take the offensive, but it might do so with planning.
 
@@ -147,7 +147,7 @@ Finally, it's time to see what White/Blue provides as far as pop culture referen
 
 **Rupert Giles (from Buffy the Vampire Slayer)** – Giles is driven by two things – knowledge and his desire to live up to his responsibilities of being Buffy's Watcher. (For the *Buffy* purists out there, I'm talking mostly about “high school era” Giles – and yes I said in “[True Blue](https://web.archive.org/web/20120102000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr84)” that Giles was mono-blue, but I believe now that I was incorrect. A quick aside – when I was picking characters for mono-color slots, I had no idea I would be doing these multi-color columns. Now that I'm looking at characters with this in mind, I am finding that some characters that I fit in mono-color boxes really belong in multi-color ones.) This balance between fulfilling his purpose and his passion for learning are a wonderful blend of white and blue. Whenever a crisis occurs (you know... every week), he always turns to his books as a way to keep the balance. Knowledge is his greatest weapon in his fight for good. By understanding his enemy, Giles is best equipped to fight it.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr226_pic2_en.jpg)
+![](https://i.ormos.uk/41/03/4103ac193ccf99c356b732df00b7efb0144c35f31abc752224e3e5e62a590127.jpg)
 
 **Cliff Clavin (from *Cheers*)** – The core of Cliff's character is that he just wants to fit in. He wants to have a purpose and fill it. That is why, for example, that Cliff loves his job as a mailman. He sees the role as important and vital and he is good at it. That's the white half. The blue half is the part that sees knowledge as an important commodity in his quest to fit in. Cliff believes that by knowing things that others do not, he is contributing to his social circle. Knowledge, he believes, is the ticket that allows him to fit in.
 

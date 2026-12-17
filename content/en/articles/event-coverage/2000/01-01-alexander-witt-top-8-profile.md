@@ -46,7 +46,7 @@ render_recovery: []
 ---
 **by Sideboard Staff** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/869.jpg)**Name:** Alexander Witt  
+![](https://i.ormos.uk/fc/b7/fcb7579a0a6e81f75ed679d029944a5c4b55d6437eefecc82cf37af0bc397fc5.jpg)**Name:** Alexander Witt  
 **Age:** 20  
 **Location:** Amsterdam  
 **Occupation:** Student  

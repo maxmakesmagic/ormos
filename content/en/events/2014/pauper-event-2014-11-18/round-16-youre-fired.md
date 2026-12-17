@@ -75,7 +75,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm15)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm15)
 
   
 [Louis Scott-Vargas  
@@ -90,7 +90,7 @@ Richard Bland
 Ian Wood  
 (Zoo)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm17)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm17)
 
   
 [David Caplan  
@@ -103,7 +103,7 @@ Richard Bland has had quite the trip to the USA. The Englishman finished second 
 
 His opponent Ian Wood of Australia is in similar position for the tournament. While each has room for a loss, neither would be keen to have to win out in the dying stages in the tournament.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r16_bland_vs_wood.jpg)
+![](https://i.ormos.uk/26/7b/267b775e24ae6b645273b538b40964b42628fd91394c7cd5e66a87e42722a48a.jpg)
 
 *Both decks are Zoo, but one of them has a surprise for the mirror match!*
 
@@ -120,7 +120,7 @@ When Bland tried to off [Qasali Pridemage](https://web.archive.org/web/201111180
 
 Bland's plan for [Tarmogoyf](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) was simple. He cast his own, along with a [Wild Nacatl](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl). This simple plan was met with a simple [Path to Exile](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile). Bland would probably have preferred to have a monster on the board, but he didn't have that option. Wood cleared a path for [Tarmogoyf](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) using a [Lightning Helix](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) on [Wild Nacatl](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl), before playing one of his own. When Bland returned [Punishing Fire](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire), it put the life totals to 22-11 in the Australian's favor.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r16_bland.jpg)
+![](https://i.ormos.uk/a2/e6/a2e654f114210233e318a6c694cec49a407b69e03adbd6cd60b88861bd4641bd.jpg)
 
 *Richard Bland's [Punishing Fire](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire)s have been putting in work against his Zoo opponents coming in to this round. Would Wood be able to combat the fiery synergy with the Zendikar red spell and [Grove of the Burnwillows](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows)?* 
 
@@ -147,7 +147,7 @@ A 4/4 [Knight of the Reliquary](https://web.archive.org/web/20111118000000/http:
 
 With each passing play it looked less likely that there would be a Wood and a Woods in the Worlds Top 8. A [Grove of the Burnwillows](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows) let Bland start getting back his [Punishing Fire](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire), right on time to fight off an Elspeth, [Knight Errant](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+Errant). Wood had a [Wild Nacatl](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl), but Bland had a second [Knight of the Reliquary](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary). Rich's knights got to work on filtering through the lands in his deck, making them each into 7/7 monsters.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r16_wood.jpg)
+![](https://i.ormos.uk/de/af/deaf76e31a60dd1ad4c8c78b8b22cb7d7bc65cb23d0e8d4ee65e8d1cb8cb0688.jpg)
 
 *The dream of a Woods versus Wood match-up in the Top 8 is slowly disappearing.*
 

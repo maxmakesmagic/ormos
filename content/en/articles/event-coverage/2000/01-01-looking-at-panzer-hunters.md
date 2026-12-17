@@ -44,7 +44,7 @@ archive_source:
   sha256: 4e0cb5f46b4bd274532c1f9c3c14a57aafdc524772329c61181005f7880f0f1b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/679.jpg)*Panzer Hunter*
+![](https://i.ormos.uk/d3/2d/d32d7312cea5c14354499014744576951a4f00416e9496f814d5beb5874e9f3b.jpg)*Panzer Hunter*
 
 If you didn't know much about Panzer Hunters, you probably wouldn't realize that this Japanese Magic team would ever be in the position to be playing for $60,000 against Pro Tour luminaries like Chris Benafel, Noah Boeken, and Ryan Fuller. Momose Kazayuki, Itaru Ishida, and Reiji Ando have only been playing together for a short time, with four tournaments under their belts, and with only one of their players having been on the Pro Tour before. 
 

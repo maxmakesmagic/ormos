@@ -53,7 +53,7 @@ archive_source:
   sha256: b4360150fa38ac38c5972125ec6d4528716e456f1f70bfa20ed033f06d6671ba
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a986.jpg)
+![](https://i.ormos.uk/08/7d/087d613c728d598f711fd1280a371baf13e1435ec3abe5718481a0c886cbffd5.jpg)
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>First</b>&#10;    </td>&#10;    <td>&#10;      <b>Last</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Bruno</td>&#10;    <td>Barracosa</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Dennis </td>&#10;    <td>Battiscombe</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Francesc</td>&#10;    <td>Bellido</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Sergio</td>&#10;    <td>Benet</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Fasciolo</td>&#10;    <td>Diego</td>&#10;  </tr>&#10;  <tr>&#10;    <td>David</td>&#10;    <td>Gallien</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Tobias </td>&#10;    <td>Gonzalez</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Francisco</td>&#10;    <td>Herrera</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Sergi Blanch</td>&#10;    <td>Lopez</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Jesper</td>&#10;    <td>Nielsen</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Raul</td>&#10;    <td>Puchades</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Alfredo</td>&#10;    <td>Saez</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Jose Carlos</td>&#10;    <td>Sanchez</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Saul Rodriguez</td>&#10;    <td>Santos</td>&#10;  </tr>&#10;  <tr>&#10;    <td>David</td>&#10;    <td>Sevilla</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Lee</td>&#10;    <td>Singleton</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Toni </td>&#10;    <td>Vives</td>&#10;  </tr>&#10;  <tr>&#10;    <td>David</td>&#10;    <td>Vogin</td>&#10;  </tr>&#10;</tbody></table>
 

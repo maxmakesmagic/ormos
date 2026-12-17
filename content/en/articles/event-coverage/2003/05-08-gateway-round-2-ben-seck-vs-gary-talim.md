@@ -48,7 +48,7 @@ Armed with his perpetual smile and wackier-than-usual deck, "The" Ben Seck is re
 
 ### Game 1
 
-![Lightning Rift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Rift)
+![Lightning Rift](https://i.ormos.uk/d9/8d/d98d84ff7379799ae65ef49f8bbad3bfcd5993146dff4c0b3c69f535d9014add.jpg)
 
 Talim won the die roll and kicked off with a [Goblin Cadets](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Cadets). Seck went one better with [Mox Diamond](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Diamond) and [Lightning Rift](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift). Talim's draw was substandard, and he had to send a [Volcanic Hammer](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) to the dome. Seck trumped him with [Fluctuator](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fluctuator). Suddenly he had lots of cantrip [Shock](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s at his disposal.
 

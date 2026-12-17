@@ -44,7 +44,7 @@ archive_source:
   sha256: 5f12e73981614b71e29c8bfdeb88753a70a6df72da8d9d2210e51e825e4d0120
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a681.jpg)
+![](https://i.ormos.uk/10/94/109402f3f91bbd1fd8beed3c8d5021c5631931c8a1dd8e0c9b3bb42e5583b805.jpg)
 
 The hangers-on who barely squeezed into day two sat at the last table of the Pro Tour. Ordinarily this table would be reserved for competitors attending their first Pro Tour, or unfortunates who were on their way out of the game. Neither of those descriptions would fit the star-studded circle that made up Draft Pod 14! They sat in this order:
 

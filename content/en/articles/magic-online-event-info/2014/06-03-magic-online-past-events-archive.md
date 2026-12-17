@@ -72,7 +72,7 @@ render_recovery: []
 
 # Magic Online Championships
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/logo_magiconlinechampionship.png)
+![](https://i.ormos.uk/f7/aa/f7aa74ec8a3d8f31a5185b081f3d890fbe480484dadfa63fc649edc622836d2f.png)
 
 ### 2014
 
@@ -186,7 +186,7 @@ render_recovery: []
 
 # *Magic Online* Community Cup
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/MTGO-Community-Cup-Logo-Black-200.png)
+![](https://i.ormos.uk/59/92/5992b33db01836aa9af64f8f90657d3569e49d4499521f3ad63ee1f925bca748.png)
 
 ### 2015
 

@@ -171,7 +171,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a960.jpg)川嶋先手でゲームが開始。お互い少々のサイクリングをしながら牽制しつつターンが進む。
+![](https://i.ormos.uk/ea/23/ea23fd1a9fce350461eb45e9088719ed361a7cf5c65fdc0a4b80140ddb5df255.jpg)川嶋先手でゲームが開始。お互い少々のサイクリングをしながら牽制しつつターンが進む。
 
 ファーストアクションは4ターン目の川嶋は《不毛化/Lay Waste》で藤田の平地を破壊、次ターンで藤田が《霊体の地滑り/Astral Slide》をキャスト。
 

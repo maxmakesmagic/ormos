@@ -213,7 +213,7 @@ Record: 1-0
 
  
 
-![One with Nothing](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=One+with+Nothing)
+![One with Nothing](https://i.ormos.uk/c2/9f/c29f50bbdea92556ebd5aee5b2e2cb9a6258400d2fa1e94447a3a424c9c26098.jpg)
 
 He wins because I get stuck with three [One with Nothing](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing) in my hand. I have him locked down with double [Æther Flash](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Flash), and [Damnation](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation), but I get burned to death over [One with Nothing](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing). [One with Nothing](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing)! What kind of no-name jerk plays with that card? Not me, anymore! I had enough lands, spells and everything to survive four land destruction spells.
 
@@ -290,7 +290,7 @@ These are, in my estimation, both Plants. Plants matter, right? [Vulturous Zombi
 
  
 
-![Bitter Ordeal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bitter+Ordeal)
+![Bitter Ordeal](https://i.ormos.uk/c5/f1/c5f1cbfa470766bc2180bfbfb98f9081e1c09642b074eaa69bd7bd0dd74bd762.jpg)
 
 With [Cloudpost](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost) and [Vesuva](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuva), he gets blazing speed in playing large, huge Dragons: [Crimson Hellkite](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Hellkite), [Bladewing the Risen](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladewing+the+Risen), [Nicol Bolas](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas), [Dragonstorm](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm)—the works. I draw all four [Damnation](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)s in this game, and he STILL keeps bringing back Dragons, eventually killing me. I had the [Sprouting Phytohydra](https://web.archive.org/web/20080528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sprouting%2BPhytohydra)s and the [Æther Flash](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Flash) going, but nary a [Fecundity](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity) in sight.
 
@@ -377,7 +377,7 @@ Record: 4-0
 
  
 
-![Goblin Sharpshooter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
+![Goblin Sharpshooter](https://i.ormos.uk/b2/6a/b26af3ba349483528fc8c3a3bd96adae62a00ee9100441d03eb0dd40c6c6d7b5.jpg)
 
 He makes stuff like [Essence Warden](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Warden) and [Verdant Embrace](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Embrace), and I send it to the cold dark with [Damnation](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) and [Æther Flash](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Flash). I can't handle [Verdant Force](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force) and double [Icy Manipulator](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator), and I die at 1 life, with [Æther Flash](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Flash) on the board, having just tutored for both [Sprouting Phytohydra](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Phytohydra) and [Fecundity](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity)... but I only have one source of green mana on board (my [Forest](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)) and no way to use my [Wooded Foothills](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills) to grab a second... and no way to play my [Overgrown Tomb](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb) in hand, untapped. Oh laborious fancy-lands, the hellish turnabout you have wrought!
 
@@ -473,7 +473,7 @@ Record: 7-0
 
  
 
-![Seeker of Skybreak](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seeker+of+Skybreak)
+![Seeker of Skybreak](https://i.ormos.uk/a1/f3/a1f331369c2918b780565284b3a207c9fe0559b20eef19bcc8deaf61da6ab56d.jpg)
 
 Yes, foul Elves! Elves of all shapes and sizes! Elves that grow with [Door of Destinies](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies), Elves that grow too large for my mere [Goblin Sharpshooter](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter) to handle! Elves! Elves that, when I play a pair of [Fecundity](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity), draw half a dozen cards when those Elves become Damned. Elves! Elves in my kitchen, Elves in my bathroom, Elves crawling across my keyboards like slithering beasts of the woods. Elves! I shall stand thee no more, Elves! Though even [Seeker of Skybreak](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+Skybreak) will be 9/8 and [Fyndhorn Elder](https://web.archive.org/web/20080528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fyndhorn+Elder) 8/8, I shall have a moral victory, even as my life total reaches the deep negatives. Curse you, Elves!
 

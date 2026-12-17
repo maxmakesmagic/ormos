@@ -144,7 +144,7 @@ render_recovery:
 
 Just over six hundred players attended the third Grand Prix to be held in Boston. With so many of them sporting two or more byes, the organizers chose to run Day 1 with – count them – NINE rounds of Swiss. Up until now, the only Grand Prix I can remember that kicked off Day 1 with nine rounds took place in Japan. It was not much of a problem as the event was run very smoothly. The last round finished before 11 PM, which is definitely a feat considering all the extra time needed in the morning to build and register sealed decks.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbos03/957.jpg"><br><i>Hammer led a barrage of comeback kids. It was like 1996 all over again.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8b/04/8b04a1f945ceb717c19daeb33ee535ff6fa1c19fe7c5a0b2e4195ae48084fce9.jpg"><br><i>Hammer led a barrage of comeback kids. It was like 1996 all over again.</i></td></tr></tbody></table>
 
 This tournament was notable for the return (and in some cases success) of some very old names. The Top 16 featured such veterans as Jon Becker, Shawn “Hammer” Regnier and Seth Burn. Unfortunately, of the three, only Becker won a Pro Tour invitation, as it only passed down to twelfth place this time. Other old-school players found at this event included Mark Le Pine, Dave Bachmann and Mike Bregoli. It was also Ryan Fuller’s first major tournament since the end of his DCI suspension. Fuller managed a Day 2 finish, but had a poor draft day.
 
@@ -154,7 +154,7 @@ After six rounds of drafting, a strong Top 8 emerged, featuring such names as Mo
 
 ### Grand Prix-Sevilla
 
-![](http://www.wizards.com/sideboard/images/gpsev03/880.jpg)
+![](https://i.ormos.uk/dd/2f/dd2f484b46193195c0f6a906e7a5ed87ccf60f5e6094a6e9fb6de88372616a44.jpg)
 
 European players had their own GP on the same weekend as GP-Boston. It was held in the Spanish city of Seville. At least I think Seville is the correct English name for it, as Sideboard coverage lists the name as Sevilla – which it is, in Spanish. As previous GP events in Spain, the turnout did not disappoint, with over 800 people playing. 
 

@@ -80,7 +80,7 @@ render_recovery:
 ならばと、鍛冶は地上を捨てた。アップキープに《よろめく殻》で《臭い草のインプ/[Stinkweed Imp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp)》に+1/+1カウンターを載せる。そしてドロー時にこれを発掘、プレイ、再度能力を使用、という過程を経て、《臭い草のインプ/[Stinkweed Imp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp)》を3/4飛行とした。  
  この攻撃によりKarstenのライフは9。つまり、この過程を2度繰り返せば、きっちりライフを削りきれる、という寸法になる。守りに《ごみ引きずり/[Junktroller](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Junktroller)》をプレイして、ターンを返す。
 
-![Tolsimir Wolfblood](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tolsimir+Wolfblood)
+![Tolsimir Wolfblood](https://i.ormos.uk/82/8b/828b49fc2799d45565c97dc72df63cb7a50be7fc95aeacd9eebea45a52b83a07.jpg)
 
 Karstenもそれは承知で、生み出したVojaトークンとともに全軍突撃していく。鍛冶のライフが一気に10点削れていく。
 

@@ -82,7 +82,7 @@ As I noted earlier, since most of the early Magic artists were recruited locally
 
 ### Rob Alexander
 
-![](http://www.wizards.com/sideboard/images/ptsea04/feat5_2.jpg)
+![](https://i.ormos.uk/92/f8/92f851cf120f973fddcbae6dce2fb1fa30e4b97768359360fc5a998b753c2ad0.jpg)
 
 Rob has been involved (as he put it) "since the beginning. I actually did some artwork for Wizards of the Coast before Magic, back when they were working on roleplaying books." He used to live in Seattle in Magic's early days, but has since relocated south to Eugene, Ore. Many of you know Rob for his brilliant work on the lands of Magic, but more recently he's been branching out into some character art (or as we would call them, spells and creatures). 
 
@@ -100,6 +100,6 @@ He said he finds it a little strange that people bring him large stacks of Alpha
 
 ### rk post
 
-![](http://www.wizards.com/sideboard/images/ptsea04/feat5_1.jpg)
+![](https://i.ormos.uk/55/b0/55b00f272540bb4d8fc6f8dfa1590cabed05f2a9e1db90307edb03b710f7b842.jpg)
 
 rk post is actually a personal favorite of mine, and it was a pleasure to meet him. He currently resides in Tacoma, Wash., so it was a short trip for him to come up and attend the show. He's been working on Magic art since Exodus and is most famous for his artwork on cards like Morphling, and the awesome Avatar series from Prophecy. When asked what he particularly liked about working on Magic art, he stated that the immense fan base was a nice bonus for artists to have, since it gives their art widespread publicity. rk works on a variety of other gaming and movie projects outside of Magic the Gathering, but he confirmed that he too will have some new pieces on display in the upcoming Champions of Kamigawa block.

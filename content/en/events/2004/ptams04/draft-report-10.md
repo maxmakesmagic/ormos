@@ -951,7 +951,7 @@ render_recovery:
 ---
 ### Matt Linde, Jelger Wiegersma, and Rafael Levy
 
-![](http://www.wizards.com/sideboard/images/ptams04/dr2_1.jpg)
+![](https://i.ormos.uk/bc/fa/bcfab73208636ce03aafa935b9827db2ab515f726ce456dfcffa7b96e194d52f.jpg)
 
 As the first draft of the weekend got underway table one table one featured an impressive array of name players from all over the globe. The most well-known players were a pair of Americans. Dave Williams and Matt Linde were separqted by two seats and both drafted green-white decks; Dave's sporting Molder Slug and Matt's featuring Glissa. Stefano Gattolin from England also had a green white deck with Glissa-it came to him as a fourth pick in the last set of packs-and the still potent Warhammer.
 
@@ -961,7 +961,7 @@ The last team Pro Tour is the only Pro Tour in recent memory that did not featur
 
 France's Raphael Levy has Top 8 finishes in both a Pro Tour and a Grand Prix but has been lying low of late. He was hoping to reverse that trend with a nearly mono-black deck that was touching blue for a pair of Domineers. He was not terribly happy with the finished product though, "There were only two players in black, which should have been good but there wasn't enough removal. No Irradiates were opened and I don't remember a Terror." With a Molder Slug and two Glissas runnign around there was reason to be scared although he did have a Betrayal of the Flesh and Barter in Blood. Raphael thought he could muster a 2-1 finish, "Maybe I'm 1-2, I don't know..."
 
-![](http://www.wizards.com/sideboard/images/ptams04/dr2_2.jpg)
+![](https://i.ormos.uk/84/68/8468496049880027c8601ca9571e62d85242674b84cd6cf122f8936484176205.jpg)
 
 The other black drafter was a relative unknown from Romania, Radu Viseroiu. He had the Terror that Levy could not recall as well as a pair of Consume Spirits and a Solar Tide.
 

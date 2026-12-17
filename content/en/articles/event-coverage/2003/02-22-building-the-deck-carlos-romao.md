@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsev03/a992.jpg)*Sorting out the bombs from the cheerleaders.*We all know the guy won Worlds playing Psychatog. He played in both Constructed formats and in the Top 8. He breezed through those parts of the tournament. But... he compiled a somewhat very less impressive 3-3 in the Limited portion. That would seem to label him as a Constructed specialist.
+![](https://i.ormos.uk/68/be/68be334de376501c207c0f44ba62ea325da2c7892af348812596d1d5bae69fad.jpg)*Sorting out the bombs from the cheerleaders.*We all know the guy won Worlds playing Psychatog. He played in both Constructed formats and in the Top 8. He breezed through those parts of the tournament. But... he compiled a somewhat very less impressive 3-3 in the Limited portion. That would seem to label him as a Constructed specialist.
 
 On the other hand he took Grand Prix Rio (a Limited tournament) a couple of years ago. No matter what people say about the level of Magic outside the US-Europe circuit you don't just "luck" your way to a Grand Prix win.
 

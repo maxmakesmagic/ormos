@@ -61,7 +61,7 @@ archive_source:
   sha256: d1038e05d793dc3e1cdeac8a94c1c3300504a0009bd9f7b3d01953bd171b523b
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/ptavr12/top8_finkel.jpg)
+![](https://i.ormos.uk/02/d4/02d4dab6a1eccce6471c980c46b5c6197cf99dd7779c6c8b604d596b931820b3.jpg)
 
 ### Jon Finkel
 
@@ -107,7 +107,7 @@ Spirits/we hated all our other decks. Sam hasn't steered me wrong yet.
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/ptavr12/top8_holzinger.jpg)
+![](https://i.ormos.uk/da/7f/da7fd90e7808d5f352684893a329c3df108913b63a0ec8056ca0ca89d119cf28.jpg)
 
 ### Thomas Holzinger
 
@@ -154,7 +154,7 @@ Spirits/we hated all our other decks. Sam hasn't steered me wrong yet.
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/ptavr12/top8_cho.jpg)
+![](https://i.ormos.uk/78/9b/789bdeee98a852bc98ca538fcba12cb588a42c362258098f3a71d7475999feb4.jpg)
 
 ### Josh Cho
 
@@ -200,7 +200,7 @@ Spirits/we hated all our other decks. Sam hasn't steered me wrong yet.
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/ptavr12/top8_vidugiris.jpg)
+![](https://i.ormos.uk/70/71/7071b77cd4c995ecc6a009031397202de76c02c6404cb213733c52cb03290fc7.jpg)
 
 ### Gaudenis Vidugiris
 
@@ -246,7 +246,7 @@ Spirits, Sam Black said so.
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/ptavr12/top8_hayne.jpg)
+![](https://i.ormos.uk/82/83/8283872117ff2575307ee1e239c2ee468d24fc78abc3ea70e7d43e43cd7dea37.jpg)
 
 ### Alexander Hayne
 
@@ -293,7 +293,7 @@ Face to Face Games in Montreal.
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/ptavr12/top8_shimizu.jpg)
+![](https://i.ormos.uk/8f/87/8f87bbea4838ebb85a89e35e2aefc2e3fc1ad4a138f168af5cfe84743102ad92.jpg)
 
 ### Naoki Shimizu
 
@@ -340,7 +340,7 @@ Face to Face Games in Montreal.
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/ptavr12/top8_rachid.jpg)
+![](https://i.ormos.uk/28/90/2890d8d79d516edac58fd53fc1237d301d72d58ff040499efafb8204aa23faf0.jpg)
 
 ### Denniz Rachid
 
@@ -387,7 +387,7 @@ Face to Face Games in Montreal.
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/ptavr12/top8_yukuhiro.jpg)
+![](https://i.ormos.uk/e9/27/e92749f60a7460b8ecf2a221f0c5a33ec7b77b65e188913248b7d95f6806e713.jpg)
 
 ### Ken Yukuhiro
 

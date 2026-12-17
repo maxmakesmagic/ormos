@@ -158,7 +158,7 @@ Knowing your deck is extremely important for knowing whether you want to make tr
 
 There are also some specific cards that often factor into this. For example, let's say your deck has [Overrun](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) in it.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overrun)](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun)
+[![](https://i.ormos.uk/8e/c8/8ec83d49de1aafb982ae43db9a5046c13881f7405abc65ee9cc85727965c7f11.jpg)](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun)
 
 If you have [Overrun](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) in your deck, you generally want to avoid making trades where you can. Every extra creature you have becomes a big deal when you cast [Overrun](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun). Now that doesn't mean never trade—but in close, early calls like this, you can usually err on the side of not trading.
 

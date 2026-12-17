@@ -104,7 +104,7 @@ For Prerelease, players will receive a tradeable avatar that corresponds to thei
 
 Hero's Path Choices
 
-<table><tbody><tr><td colspan="2">Hero's Path</td>&#10;			<td>Avatar</td>&#10;			<td>Promo Card</td>&#10;		</tr><tr><td>Honor</td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/heros_path_honor.png"></td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/herospath_white_theprotector.jpg"><div>The Protector</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/d0/ca/d0ca7c9968e574ec19b72191471cf26a440432895a552ca5f99cac9f02f548d5.jpg"><div>Celestial Archon</div>&#10;			</td>&#10;		</tr><tr><td>Wisdom</td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/heros_path_wisdom.png"></td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/herospath_blue_thephilosopher.jpg"><div>The Philosopher</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/e9/34/e934a7c0705cfae954caf042980df54caf0ff921240e4b85de2abd56f39d224e.jpg"><div>Shipbreaker Kraken</div>&#10;			</td>&#10;		</tr><tr><td>Ambition</td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/heros_path_ambition.png"></td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/herospath_black_theavenger.jpg"><div>The Avenger</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/0a/24/0a24b0398d995137b806faeb5a8851dab0f211d0becb834f3378fae176b9e695.jpg"><div>Abhorrent Overlord</div>&#10;			</td>&#10;		</tr><tr><td>Battle</td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/heros_path_battle.png"></td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/herospath_red_thewarrior.jpg"><div>The Warrior</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/4a/17/4a17f4442fec166ef4ccd252a986eeb5092ecc12941d99d350d86923157bed3b.jpg"><div>Ember Swallower</div>&#10;			</td>&#10;		</tr><tr><td>Might</td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/heros_path_might.png"></td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/herospath_green_thehunter.jpg"><div>The Hunter</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/cc/7f/cc7f3f94a3e5fd7656a90ce6015bb3375a4540b7b8bc0da293b954ba5893a720.jpg"><div>Anthousa, Setessan Hero</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td colspan="2">Hero's Path</td>&#10;			<td>Avatar</td>&#10;			<td>Promo Card</td>&#10;		</tr><tr><td>Honor</td>&#10;			<td><img src="https://i.ormos.uk/fa/1f/fa1f2e6a61ef2d1d55c9a8d9814af9e3eaecd0cfef02320efe5f84c421e6bb49.png"></td>&#10;			<td><img src="https://i.ormos.uk/6c/80/6c80cd9887bca11565292bcd193b9637db56901eeec92f498d46b5ef032ced43.jpg"><div>The Protector</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/d0/ca/d0ca7c9968e574ec19b72191471cf26a440432895a552ca5f99cac9f02f548d5.jpg"><div>Celestial Archon</div>&#10;			</td>&#10;		</tr><tr><td>Wisdom</td>&#10;			<td><img src="https://i.ormos.uk/af/90/af90cdbb31a53bf81360f5486f4394961999487eee542e7d0f1d170d4f7c187e.png"></td>&#10;			<td><img src="https://i.ormos.uk/94/b9/94b97d825b182b8a8c7bf9cd7d68f00cc28b2072ba56c42551e7e37329489af9.jpg"><div>The Philosopher</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/e9/34/e934a7c0705cfae954caf042980df54caf0ff921240e4b85de2abd56f39d224e.jpg"><div>Shipbreaker Kraken</div>&#10;			</td>&#10;		</tr><tr><td>Ambition</td>&#10;			<td><img src="https://i.ormos.uk/b1/77/b177dbe3c667ab338933baeb1f98813d223cdca03739cee08d2a8c0cd2c9a610.png"></td>&#10;			<td><img src="https://i.ormos.uk/3e/bf/3ebf3299882f66f5d1d4a68a3ecf33fe6226e2af28852a8a89ad95b4859984ce.jpg"><div>The Avenger</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/0a/24/0a24b0398d995137b806faeb5a8851dab0f211d0becb834f3378fae176b9e695.jpg"><div>Abhorrent Overlord</div>&#10;			</td>&#10;		</tr><tr><td>Battle</td>&#10;			<td><img src="https://i.ormos.uk/fd/e8/fde8da8592a0bc16c251dbcdbcd2067c940716d680fbe68717091da03631091a.png"></td>&#10;			<td><img src="https://i.ormos.uk/15/49/15493e006386f08c8fcaab2f7d95605371c70ed6c9fcb42a33a375438cf2b7c7.jpg"><div>The Warrior</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/4a/17/4a17f4442fec166ef4ccd252a986eeb5092ecc12941d99d350d86923157bed3b.jpg"><div>Ember Swallower</div>&#10;			</td>&#10;		</tr><tr><td>Might</td>&#10;			<td><img src="https://i.ormos.uk/93/3c/933ccb9b36f3bdb86adabb26f92fb44a1e00a3427a1c757d31c673ac5b827567.png"></td>&#10;			<td><img src="https://i.ormos.uk/d2/82/d2823e2689107e0dd38713538aa4d2948e16dd9ed10f1803d75ce6ec276fcca6.jpg"><div>The Hunter</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/cc/7f/cc7f3f94a3e5fd7656a90ce6015bb3375a4540b7b8bc0da293b954ba5893a720.jpg"><div>Anthousa, Setessan Hero</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Once a player has chosen and purchased a Hero's Path, that player can use it and 20 Event Tickets to enter the *Theros* Prerelease Sealed Deck Queues. Players will receive five Theros booster packs and one seeded booster pack that match their chosen Hero's Path.
 
@@ -143,7 +143,7 @@ Release Events begin October 7 and continue through October 23. Participating in
 **The Harvester**  
  Release Avatar
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/avatars_THS_theharvester.jpg)
+![](https://i.ormos.uk/0b/4a/0b4a826346a36798720e589dd0cd4f9b1dae91eb6c3d31f4a13a0bece40000de.jpg)
 
 We have made a few changes to *Theros* Release Events that we think improve the play experience.
 
@@ -176,7 +176,7 @@ ADDITIONAL PRIZES: Each player who participates in a *Theros* Release Draft Queu
 **Hythonia the Cruel**  
  Participation Avatar
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/avatars_THS_Hythonia.jpg)
+![](https://i.ormos.uk/58/1e/581eb12042b74a061609fdccd1ee6f140f983f6355bf0649c32cf66b19c16a2a.jpg)
 
 **Magic Online *Theros* Release 16-Player Sealed Deck Queues**
 
@@ -199,7 +199,7 @@ Note: If any event fails to fill the minimum number of seats, refunds will be fu
 **Tymaret, the Murder King**  
  Prize Avatar
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/avatars_THS_Tymaret.jpg)
+![](https://i.ormos.uk/57/74/57741659f78f180362aff66895422d8d84fc0a03ae1e4709d82b7b88e718b483.jpg)
 
 **Magic Online *Theros* Premier Release Top 8 Sealed Deck Events**
 

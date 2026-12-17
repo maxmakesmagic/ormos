@@ -91,7 +91,7 @@ Seated around the conference room table were thousands upon thousands of Pro Poi
 
 Jon Finkel and Team [StarCityGames.com](http://www.starcitygames.com/) have more Hall of Famers than most teams have Pro Tour Top 8s, combined. Kai Budde, leading an as-of-yet unnamed European team has more Pro Tour victories than any other two people in the game, combined. Combined with Team ChannelFireball, they are the most prominent three teams in an ever-increasingly organized pro community. I had a chance to sit down with ChannelFireball founder Luis Scott-Vargas about how the template he created leading up to [Pro Tour Kyoto](/en/events/2009/ptkyo09/nassif-the-greater-power) has changed the face of competitive play and what his last couple of weeks have been like as he prepared for the final event of the Pro Tour season. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img alt="Jon Finkel" src="http://www.wizards.com/mtg/images/daily/twtw/twtw247_jonfinkel.jpg" title="Jon Finkel">&#10;    </td>&#10;    <td>&#10;      <img alt="Kai Budde" src="http://www.wizards.com/mtg/images/daily/twtw/twtw247_kaibudde.jpg" title="Kai Budde">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img alt="Jon Finkel" src="https://i.ormos.uk/9a/1c/9a1c5f1dfd21439bea1f9142d9d730829943f8ef0dbb6d640775265001477af1.jpg" title="Jon Finkel">&#10;    </td>&#10;    <td>&#10;      <img alt="Kai Budde" src="https://i.ormos.uk/d5/4c/d54c07cc672633f5e001867cb9dbec857209fb3fed8702b7a941a93486405a41.jpg" title="Kai Budde">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "When we started our team—three years ago, actually—there weren't many people making a concerted effort to meet before the Pro Tour in the same city," said Scott-Vargas, who added with a laugh: "That was pretty nice."
 
@@ -101,13 +101,13 @@ The idea of a superteam is far from new. There was Deadguy, Team CMU, Your Move 
 
 Sitting at a conference table with highly corporate jugs of ice water and glassware dotting the edges of the rooms, I asked the [Pro Tour Berlin Champion](/en/events/2008/ptber08/lsv-elves-equals-champion) about how intensely the team works at an event and what kind of work environment he creates for the team. 
 
-![Luis-Scott Vargas](http://www.wizards.com/mtg/images/daily/twtw/twtw247_lsv.jpg "Luis-Scott Vargas")
+![Luis-Scott Vargas](https://i.ormos.uk/a2/41/a241e0177f9c22a0b04996b56736e3ba8210f55d77d580ec3ff16ba22eac263e.jpg "Luis-Scott Vargas")
 
 "We have a great time," he said. "If we didn't enjoy it we wouldn't do it. I know I wouldn't do it—I can't speak for everyone." But he did stress that they were very serious-minded at the same time. "It is pretty work-centric. I remember when Carlos Romao tested with us for Paris. Midway through, he turned to Paulo and said 'Man, all you guys do is play **Magic**. Even when you aren't playing **Magic** you are talking about it.' Yeah... that's kind of what we are here to do. We all enjoy doing it and are all taking time away from our normal lives to be here. Even though we do have fun, the bulk of our time is focused on **Magic** preparation." 
 
 Managing a team of players with different personalities—and different sleep schedules—can be challenging, and different players will inevitably put in different levels of work.
 
-![Ben Stark](http://www.wizards.com/mtg/images/daily/twtw/twtw247_benstark.jpg "Ben Stark")
+![Ben Stark](https://i.ormos.uk/0b/0d/0b0dbbd478a886537b92d003d0cc6b60a6cb3a3f0b5cf59d869be285e01b8120.jpg "Ben Stark")
 
 "I don't think anyone on the team would be surprised if I mentioned Ben Stark. His schedule is what his schedule is. He doesn't like getting up too early. He has trouble sleeping when he is on a weird schedule. He always stays on the 'stay up really late, get up really late' schedule—and he likes watching basketball games. He puts in less face time than everyone else, but at the same time, when he is not with us he is drafting on **Magic Online** and telling us what he learned from that." 
 
@@ -119,7 +119,7 @@ One of the downside of being either a Limited or Constructed specialist is that 
 
 While you might think that the work for a Pro Tour begins a few days on either side of a Prerelease for the newest set, it actually starts much earlier than that for the team captain, who has to work out the logistics of playtesting for the team, including travel and accommodations for the weeks before the event. That planning is what ultimately led to the team having a conference room for their work this week.
 
-![Eric Froehlich](http://www.wizards.com/mtg/images/daily/twtw/twtw247_ericfroehlich.jpg "Eric Froehlich")
+![Eric Froehlich](https://i.ormos.uk/b0/4c/b04c3c0162980a874494877f2de940b14f2ef299251f047107aaefdd2f575b88.jpg "Eric Froehlich")
 
 When Scott-Vargas initially booked the rooms for the hotel, he made arrangements to have draft tables and chairs in a suite of rooms the players were staying in. When they got to the hotel, the staff decided that it was easier to provide the conference room than actually bring the tables and chairs up to the rooms. Without the advance planning, it likely would have cost the team hundreds of additional dollars and possibly resulted in playing, drafting, and sleeping on the same surface all week.
 
@@ -127,7 +127,7 @@ When Scott-Vargas initially booked the rooms for the hotel, he made arrangements
 
 The first step in the actual playtesting process happens once the [Card Image Gallery](https://web.archive.org/web/20130605232039/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) is posted with all the cards in the new set. 
 
-![Brian Kibler](http://www.wizards.com/mtg/images/daily/twtw/twtw247_briankibler.jpg "Brian Kibler")
+![Brian Kibler](https://i.ormos.uk/25/b7/25b7f4bb9c676ff4ebb1709987ef394372a26285e01f3a090afcb034418cf5ee.jpg "Brian Kibler")
 
 "People aren't playing too many games at that point. We just talk about stuff and throw things around," Scott-Vargas said, explaining that their geographic disparity means that everyone thinks about the format on their own until they get to Vegas. "By the time we meet, we try to have a bunch of decks built. Josh (Utter-Leyton) always has a ton of decks built. Kibler almost always has the deck he wants to play built. And the rest of us throw decks together on the first or second day."
 
@@ -137,13 +137,13 @@ Those first drafts are valuable to the team because they can all talk intelligen
 
 "Today, as we are talking—the day before the Pro Tour—we are split into two different decks," shrugged LSV. "A couple of days before the Pro Tour we have a few different decks to the point where we could play them but we don't have a deck locked down until the day before.
 
-![Gerry Thompson](http://www.wizards.com/mtg/images/daily/twtw/twtw247_thompson.jpg "Gerry Thompson")
+![Gerry Thompson](https://i.ormos.uk/3b/2d/3b2d4e0c7a5b12f831d442d01e5ac4bff79913b030586b5ddcd627c1c0103668.jpg "Gerry Thompson")
 
 They try not to play much on the day before the event because, "You don't want to put too much stock in the last five games you play. Three days ago we knew we were going to play hundreds of more games so that was fine. At this point, it is too late to pick up a new deck. As we are looking at results from **Magic Online** we might see something that is a new deck and we can use that information, but it is too late to play that deck. It is just not a wise idea." 
 
 While many players working on their own will lock into a deck before they get to an event, that is not how things work on CFB, since they are constantly getting information. There is some information exchanged between teams and they constantly tweak and adjust based on that intel.
 
-![Matt Nass](http://www.wizards.com/mtg/images/daily/twtw/twtw247_nass.jpg "Matt Nass")
+![Matt Nass](https://i.ormos.uk/16/4b/164bfb5ea454e390bfd0e0e65da6d930c78492636290eaf6be2bd7a0bcf8a266.jpg "Matt Nass")
 
 ChannelFireball successfully added Gerry Thompson to its ranks at [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) and has added another two players for *Dragon's Maze*. 
 

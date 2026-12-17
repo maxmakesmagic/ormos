@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat02/916.jpg)
+![](https://i.ormos.uk/5f/44/5f4433fd8f8da9c1b75aa2f12a99c74e37ae7e2907dca14ff26f3f4d62ccc235.jpg)
 
 You may think you know Yuuki Murakami, but are you sure?
 

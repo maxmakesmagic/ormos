@@ -77,7 +77,7 @@ archive_source:
   sha256: 70ca2f5ecd0e3b98466dd436fc78a8cd185bfda436c72299349db3dc22047f5b
 render_recovery: []
 ---
-![](http://wizards.com//mtg/images/daily/stf/stf24_header1.jpg)  
+![](https://i.ormos.uk/84/5c/845c0ddd4f7dd0a5f23c7db6d579a51a4fd4d5d86762cd1b18145988b32eb406.jpg)  
 
 Five worlds have merged into one. But the Conflux is no gentle reunion. There's no delicate re-weaving of planar boundaries. No amicable fusing of cultures. No teary-eyed reconciliation of old friends, no back slapping or "you haven't aged a day." These are worlds that have been invaded by alien lands, by cultures and creatures they've never dreamed of before. The lands of the shards overlap, mixing the physical aspects of the worlds in a confused tangle of terrain types—and also flooding strange colors of mana throughout every world. Behind the mana flows the urge for war, a product of both natural fears and the paranoiac murmurs of Bolas's minions.
 
@@ -87,61 +87,61 @@ Today we take a look at the five-way conflict from each shard's point of view. W
 
 Naya vs. Jund and Bant
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_header2.jpg)  
+![](https://i.ormos.uk/94/eb/94eb3f13f76d717b8ce5989dd63d5c5a5ac5d38c0117d50fab8a6771c2a6329c.jpg)  
 
 Naya faces an end to its celebrated tranquility. Knights and aven from Bant scout through Naya's forests, trampling the woodland paths and upsetting the migrations of the gargantuans. Dragons from Jund circle overhead, following the rivers of lava that burn new, blackened trails, and the footfalls of raiding goblins.
 
 Guided by the visions of the elvish prophet Mayael, the elves, the Nacatl, and the earthshaking behemoths of Naya march to war with its new neighbors. In Bant they see a stifling imperialism, threatening to rein their jungle utopia under the yoke of a caste system. In Jund they see a cauldron of primordial savagery, a world not unlike their own but *devolved* such that life proceeds without respect, honor, or grace. The murmurings of the legendary [Progenitus](https://web.archive.org/web/20090204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus), deep under the Valley of the Ancients, whisper strange, dire truths into Mayael's visions, convincing her that war is a necessary evil to defend her paradise.
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_naya.jpg)  
+![](https://i.ormos.uk/24/37/2437a3295f3f9dbeaed65bd0bde35ba5b0b34b709efb2ee03fd2c593970c5668.jpg)  
 
 Invasion is a foreign concept for Naya's noble warriors and jungle celebrants. They've always revered the natural splendor of their lands, and yet now they must march out of them into strange terrain filled with frightening magics. For the first time they face spellcraft that can alter the mind or kill a living being outright. They only hope that their own nature-based magics, and their reverence for the gargantuans, can preserve them in the strife to come.
 
 Bant vs. Naya and Esper
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_header3.jpg)  
+![](https://i.ormos.uk/dc/77/dc771f43497455e904073957ed37bb5b0d609f046790093f149b24a261283d67.jpg)  
 
 Bant's ruling Blessed caste face terrifying reports from their farthest frontiers. Esper's seas and etherium towers crash through rifts in Bant's shores, dredging in legions of metallic horrors. Naya's wild jungle encroaches, strangling well-tended orchards and engulfing border strongholds, bringing with it immense, untamed predators.
 
 Bant's cultures take solace in a story-prayer about the legend of Asha, an archangel who gave her life to destroy the demonic menace [Malfegor](https://web.archive.org/web/20090204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malfegor). Some believe Asha may even return one day—and now that the world seems made of enemies, the faithful hope that day is near.
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_bant.jpg)  
+![](https://i.ormos.uk/5d/ff/5dff42032f37a23c531be6ce8eea754b5e75d58a157a534f14dbc5fe3e8d4a43.jpg)  
 
 The knight-captains of Bant soon realize that their time-honored forms of ceremonial combat have proven naïve. Instead of sending their champions out to meet their own exalted knights in single combat, the warriors and mages of the two fronts fight in massed armies led by titanic monsters, throwing chaotic and deadly spells with abandon. The angels seem powerless to enforce Bant's cherished law, and soldiers fall by the hundreds.
 
 Esper vs. Bant and Grixis
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_header4.jpg)  
+![](https://i.ormos.uk/be/5f/be5fe0330785703404c7001892bd902531d29339723c395106bcf47c8b381f9f.jpg)  
 
 Esper's etherium supplies are running low. But as the shards merge together, the agents and mages of Esper see an opportunity to venture forth on a hunt for carmot, the red stone said to be crucial to the manufacture of new etherium. 
 
 But the Conflux brings Esper in contact with the boundless gardens and unenlightened flesh of Bant on the one side, and the horrid dregscapes and undead armies of Grixis on the other. Green and red mana encroach on the precision of the Esper landscape and foul the mages' efforts to perfect their world. The analytical vedalken see no way to interact with the brutish, flesh-loving beings of their neighbor-shards, and their gifts of precious etherium are spurned without a thought. The sphinxes decide that war is the only recourse, and legions of mages and their etherium-enhanced retinues press into the fray.
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_esper.jpg)  
+![](https://i.ormos.uk/a7/b8/a7b8690c5de7b7a34470c44aa100225b20593f2d69c9a4401794b37caf861ddd.jpg)  
 
 It's not long, however, before mages of the other shards discover that Esper's reliance on etherium is a point of weakness as well as strength. Esper armies are met with spells that target their filigree enhancements directly, crippling their power.
 
 Grixis vs. Esper and Jund
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_header5.jpg)  
+![](https://i.ormos.uk/78/92/7892648bb1393f916c0bffa8f013506979c64364694e4a45b70efb68c78ee2b0.jpg)  
 
 Grixis was a dying plane, a world feeding on its own meager living essence with diminishing returns, a world where humanity was going extinct. As the Conflux causes it to collide with Esper and Jund, the tantalizing energies of life—white and green mana—flood across the boundaries into Grixis for the first time in centuries. Long starved for living victims, the demons and undead horrors swarm into the adjacent borderlands like a plague, gorging on all the life essence they encounter. 
 
 For now, the "war" is nothing but a feeding frenzy for Grixis. Fleshcrafters slake their thirst for power by invading the sanctums of clueless Esperite mages, ghastly parasite-pets in tow. Vampires and zombie slave-drivers lurch into Jund, finding its reptilian predators unprepared for the vicious relentlessness of the undead.
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_grixis.jpg)  
+![](https://i.ormos.uk/97/b0/97b04fb931e5018dd2cfb895e4f8ce4f41e5de2794be1b6774af907979731c40.jpg)  
 
 Meanwhile, biding his time in a secret necropolis lair, the dragon planeswalker Nicol Bolas confers with his general, the abomination known as [Malfegor](https://web.archive.org/web/20090204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malfegor). He bids [Malfegor](https://web.archive.org/web/20090204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malfegor) assemble an army of the most powerful necromancers and the most horrifying undead, and to demolish any remaining human holdouts he can find on Grixis. [Malfegor](https://web.archive.org/web/20090204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malfegor) knows that Bolas has deeper plans for this vast army of death, but for now, the elder dragon's true purpose remains unrevealed.
 
 Jund vs. Grixis and Naya
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_header6.jpg)  
+![](https://i.ormos.uk/68/20/6820cce4555f1c9fe84015949770f25eef4adf8847ddc600481b5e47b6176e64.jpg)  
 
 Jund was an ashen hell lit by dragonfire. Trapped in a cycle of predation, its warrior-clans, viashino thrashes, and goblin warrens all hunted one another, competing endlessly—only to have the winners die to carnivorous plants, reptilian monsters, or the whims of a ravenous hellkite. It was a plane in need of an exit—or at least in need of expanded hunting grounds.
 
 When the shards merged, the rotten-flesh lands of Grixis overlapped Jund's primordial cauldron on one side, and the vine-infested jungles of Naya surged forward on the other. The goblin tribes of Jund began to explore the new lands, wondering whether they could find a place where they weren't the bottom of the food chain—but failing completely. Jund's scaly landwurms crashed into the adjacent shards, adopting both the lands of the living and lands of the dead as their new lairs. The warrior-clans found new frontiers of prey for their world-spanning Life Hunts, and the tyrannical hellkites found new threats to their dominion. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_jund.jpg)  
+![](https://i.ormos.uk/3c/d6/3cd69558fbdeda0249d4b0a577c757bfb2dce481ecd7027f60bbf25ecc6c8215.jpg)  
 
 Jund's new enemies bear magics that its warriors scarcely understand. Grixis's black and red spells, and Naya's red and green, make sense in their destructive rage. But the transformation and perception magics of blue and the unity-encouraging and rule-imposing magics of white befuddle the predatory mind. In order to prevail in this new war, Jund will have to learn to think past its surges of instinctive hunger.
 
@@ -173,7 +173,7 @@ I think the blue parts of Gwafa Hazid's personality are pretty clear. I mean, bl
 
 The tougher part, to my mind, is why is Gwafa Hazid *white*? Nonconformism, law-breaking, and personal ambition at the cost of others are attributes of white's *enemies*. To my mind, that leads into a more general question—how does anyone ever break the law at all on Bant, a world centered in white mana?
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_valiant.jpg)  
+![](https://i.ormos.uk/22/54/2254de9ecf47e5bfa29858e429bcb4871bb8f5df3f61600ed5be4b93f9ad27ac.jpg)  
 
 To answer this question, I want to paste you guys an (almost exactly one-year-old) email that I sent to the *Shards of Alara* flavor text writers. That team had asked very similar questions about Bant and the Unbeholden, that caste of bandits and undisciplined ne'er-do-wells. Remember that this is from the time of *Shards of Alara*, before *Conflux* had caused them all to merge and overlap. ("Rei" is longtime flavor writer Rei Nakazawa, who was on the team.)
 
@@ -200,9 +200,9 @@ You're right that Gwafa Hazid isn't the white-blue of the Azorius, who combined 
 
 Okay! So your *other* question, Ty, was: Will Nicol Bolas take over Alara, despite the presence of lots of goody-goody planeswalkers? Good question. In fact, great question, and I have rather a lot to say about it. In fact, I *wrote a bookabout it*, which will release soon. More on that later.
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_agents.jpg)  
+![](https://i.ormos.uk/14/e8/14e87b3ef30ae62d21f35a50024c6c4ccf3151bb92a8fb496fe26a08de976083.jpg)  
 
 For now, go buy [*Agents of Artifice*](https://web.archive.org/web/20090204000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/96)! (Ari Marmell gives me a dollar every time I plug his book.) (Not really. Only a quarter.)
 
-![](http://wizards.com//mtg/images/daily/stf/stf24_nb.jpg)  
-[![](http://wizards.com//mtg/images/daily/ads/Conflux-Release-Day-1.jpg)](https://web.archive.org/web/20090204000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/conflux)
+![](https://i.ormos.uk/26/68/266846787bef02890ef17f465983335084b7d142e59ff9b89d9c4769513a9b00.jpg)  
+[![](https://i.ormos.uk/8a/b6/8ab63bcbc1c767109db1a42fa72c9af1b281d333efe160cbfb2dc06891a824fd.jpg)](https://web.archive.org/web/20090204000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/conflux)

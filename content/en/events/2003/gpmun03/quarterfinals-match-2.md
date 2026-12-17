@@ -82,7 +82,7 @@ render_recovery:
   - Mask of Memory
   occurrences: 52
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/qf4.jpg) In a top 8 dominated by Germans, fate decided that the only two Frenchmen would face each other in the quarterfinals.Yann Hamon is far from a surprise, after all he won an European Grand Prix using this very same format. Steven Gouin is a name that most of the non French readers are aware off, but he proved his valor on the draft tables to reach here.
+![](https://i.ormos.uk/5f/e3/5fe3032578ddfbdc57677b6fecc39f3cfd4d65e3b8f0fb19de8d287ef15faceb.jpg) In a top 8 dominated by Germans, fate decided that the only two Frenchmen would face each other in the quarterfinals.Yann Hamon is far from a surprise, after all he won an European Grand Prix using this very same format. Steven Gouin is a name that most of the non French readers are aware off, but he proved his valor on the draft tables to reach here.
 
 After the draft, the general opinion is that Yann Hamon has an advantage, since the draft went well for him. He has a good Blue Green tempo deck, with two Goblin Replicas and a Mountain plus a Journey of Discovery. Steven struggled a little more during deck construction due to his low count of creatures. He had to play with some average creatures, but on the other hand has two Irradiate and three Terror, which should be quite good in this matchup. Only five of Yann's creature are Artifact, and pay 2 mana to destroy a big green guy is always welcomed I suppose.
 

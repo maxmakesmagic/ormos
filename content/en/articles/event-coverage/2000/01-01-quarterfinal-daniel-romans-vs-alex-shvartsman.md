@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a908.jpg)
+![](https://i.ormos.uk/06/60/0660b6c06a913bf29e3734f59f04149a53c600b9ad1631d695926e4abee7cbaf.jpg)
 
 This interesting quarterfinal included the well-travelled Alex Shvartsman and local hero Dan Romans. Dan Romans was undefeated on the first day of the Grand Prix and was able to make the top 8 by posting a 3-2-1 record in the draft portion. Both drafted very good control based decks, Dan with Blue/Black, and Alex with a White/Black. The draft panned out interesting for both players, as Alex began the draft trying to force Blue and White, but the lack of blue in any shape or form on his side of the table.
 
@@ -61,7 +61,7 @@ Dan received the lion's share of the Blue cards, with double Cephalid Broker, Ce
 
 Roman won the toss and decided to play, keeping a marginal hand of many black cards, Psionic gift and two islands. Shvartsman had a quite good hand that included two Aven Flocks and a Patrol Hound. Dan a didn't draw a black source until his fourth turn, by then Shvartsman had a Hound and a freshly drawn Hallowed Healer in play. With his black land on fourth turn, he was finally able to cast a Frightcrawler, unfortunately it was Afflicted. He was able to finally keep down a creature in the form of a Cephalid Looter. Alex maintained the pressure by attacking with his Healer and Patrol Hound, hoping that Roman's would block and get caught by the Shelter than was sitting in his hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a909.jpg)
+![](https://i.ormos.uk/ec/62/ec621bc3d6f748f8880301b8b277a5354c7c683d854054bce52c1cf6b74b2618.jpg)
 
 But the local boy didn't fall for the bait, and so Shvartsman passed the turn after he cast an Aven Flock. Romans then cast a Psionic Gift on his Looter during his turn, and killed the Healer before it had a chance to become active. But the Patrol kept up the beats now with a second freshly cast Aven Flock allowing Alex to have air superiority. Dan tried to stop the flying beats by making a Cephalid Retainer, hoping to block the Flocks. Unfortunately for Dan, he didn't see that it didn't have the flying ability, allowing Alex to win the next turn, now having a Shelter to protect his Bird Soldiers when Dan attempted a last ditch Execute.
 

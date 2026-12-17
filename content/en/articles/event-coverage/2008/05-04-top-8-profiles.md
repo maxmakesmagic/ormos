@@ -44,7 +44,7 @@ archive_source:
   sha256: 7a1a6ee059a6e4f9e2a01ef174a94fbd298e6f89c021bf78d82923c549908c79
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru08/pic_cornelissen_top8.jpg)
+![](https://i.ormos.uk/a5/96/a596f74cc1d4fa7e8d0bf9d8ce65bd01cfbeeb7233eaa7f754bdfc52936b5c49.jpg)
 
 **Name:** Kamiel Cornelissen  
 **Age:** 27  
@@ -59,7 +59,7 @@ render_recovery: []
 
 **What do you think about your chances for the top 8?** I’m confident, but there are a lot of good players in the top8, so we will have to see.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru08/pic_levy2_top8.jpg)
+![](https://i.ormos.uk/38/49/38490a3524d8070d0b9fc05624d3a455384e440e06a62747bc91c0a21eac23a5.jpg)
 
 **Name:** Raphael Levy  
 **Age:** 26  
@@ -73,7 +73,7 @@ render_recovery: []
 
 **What do you think about your chances for the top 8?** I’ve never won a limited GP top8... Hopefully now is the time!!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru08/pic_nassif_top8.jpg)
+![](https://i.ormos.uk/34/33/3433b201fd0a3afe39f62aa1ecf9649b4b5d9c87f02779cf20ff3e3b6dec37da.jpg)
 
 **Name:** Gabriel Nassif  
 **Age:** 24  
@@ -88,7 +88,7 @@ render_recovery: []
 
 **What do you think about your chances for the top 8?** Must be 80:1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru08/pic_ruel_top8.jpg)
+![](https://i.ormos.uk/41/95/419577f7b909c4b7bd74cc17d8897536f8088c4b7dc0d0ceee37c11386676c94.jpg)
 
 **Name:** Antoine Ruel (Go Peset Go!)  
 **Age:** 28  
@@ -102,7 +102,7 @@ render_recovery: []
 **What are you going to draft? Any preferences?** It’s all about the first picks and signals, if I had to choose I’d go on white weenie.  
 **What do you think about your chances for the top 8?** Good
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru08/pic_peset_top8.jpg)
+![](https://i.ormos.uk/80/22/80225e920d3aa71971ebdda4f723cbfb52e275bb6a32c7b2a25ac8a47e2ebf90.jpg)
 
 **Name:** Alexandre Peset “COBRA”  
 **Age:** 31  
@@ -117,7 +117,7 @@ render_recovery: []
 
 **What do you think about your chances for the top 8?** So many good players... I don’t know... I want to send a kiss to Maja =)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru08/pic_lefebvre_top8.jpg)
+![](https://i.ormos.uk/e3/a1/e3a1abbe4c2a49bf2b24f659fda7dcdc7d3b51ddfe86dfc57dd8cd4e1a0588c9.jpg)
 
 **Name:** Gaetan Lefebvre  
 **Age:** 26  
@@ -131,7 +131,7 @@ render_recovery: []
 
 **What do you think about your chances for the top 8?** Many pros to beat, but with a 5-0 today everything is possible.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru08/pic_kleij_top8.jpg)
+![](https://i.ormos.uk/16/2f/162fb72e5590ccf533ef35aa67e8aa1f779f1e46a7565f57ec6b5b1975e9ac1d.jpg)
 
 **Name:** Rogier Kleij  
 **Age:** 33  
@@ -146,7 +146,7 @@ render_recovery: []
 
 **What do you think about your chances for the top 8?** It’s Magic... there is always a chance!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru08/pic_lange_top8.jpg)
+![](https://i.ormos.uk/7b/2b/7b2b3309d613baaae5cef561977bf2fe8ea4ac51d32e2fdf3439b15db00aadc9.jpg)
 
 **Name:** Holger Lange  
 **Age:** 36  

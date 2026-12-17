@@ -41,7 +41,7 @@ render_recovery: []
 
 ### Grand Prix-New Jersey
 
-![](http://www.wizards.com/grandprix/images/NEW_GP.jpg)
+![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
 The last North American Grand Prix this season, and the only one to feature team format drew just over 200 teams. That was more than the organizers expected, though admittedly less than I predicted in the previous issue of this column. Even so, all the usual suspects were in attendance, though some of the team rosters were quite unexpected. 
 
@@ -55,7 +55,7 @@ Let's take a look at some of the more interesting teams from Jersey, and how the
 
 **Exhisposition Center** – Neutral Ground founder Brian David-Marshall teamed up with two long-time friends and common draft partners Paul Jordan and Tim McKenna. Near the top of the standings after Day 1, the team suffered a major blow when a cab driver got McKenna lost on Sunday morning, prompting him to be several minutes late for the first round, and earning the team a match loss. Despite this setback they rallied and won their second round. In the final round of Swiss they played for the Top 4, falling to Illuminati to finish in 8th place overall.
 
-![](http://www.wizards.com/sideboard/images/GPBOS01/136.jpg)
+![](https://i.ormos.uk/ce/8b/ce8ba8e9948ac75bc1e554a4260dfd374aa1b7c5a9e8cc787071982b4a08eadd.jpg)
 
 **Barnacle Brothers** – The long-standing Team Antarctica has fallen, because its members do not have the Pro points to earn three byes anymore. Finkel and the OMS brothers had to look for solid free agents with lots of points. For the OMS brothers solution presented itself in Brian Davis – who was happy to trade off his large cache of Pro points for a spot on an experienced team. Barnacle Brothers placed 26th, missing Day 2 by a single win.
 
@@ -73,7 +73,7 @@ Let's take a look at some of the more interesting teams from Jersey, and how the
 
 **2nd – Illuminati** – Zvi Mowshowitz, Justin Gary and yours truly played together for the first time in Pro Tour-New York, to place 3rd. We missed being invited to the Osaka Masters on a technicality and were really itching to prove that our finish at Madison Square Garden was no fluke. Although we once again missed out on the coveted Masters invite, a second-place result is nothing to sneer at. 
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/751.jpg)
+![](https://i.ormos.uk/0e/49/0e49c18f0f3deedfd093e81adfd342456c0064ff3cd126695f9a7b91580ee882.jpg)
 
 **1st – The Jokas** – Kyle Rose is one of the game's best players. He has a Pro Tour and an U.S. Nationals win under his belt, backed up by a string of other money finishes. Rose teamed up with Eric James and Norman Woods – Magic players who share Rose's passion for poker. Unfortunately, I know little about Rose's teammates beyond the fact that they've played in a few Pro Tours. However, the few players I spoke to who know them respect their playing ability. Could these guys become the next "name" players? It's quite likely. They proved they are able to play by winning the tournaments they had no byes in (neither Jokas nor Cardshark had any byes in NJ, for those of you who still complain about the bye system being unfair). 
 

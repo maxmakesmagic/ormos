@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/766.jpg)
+![](https://i.ormos.uk/d3/13/d3133822a100ca62f7745cba8361fc473e19a61d1bf4eef949ac6041ad756c4e.jpg)
 
 Alex Shvartsman faced a real test in round 8 when he ran into Noah Boeken. Boeken has been on quite a roll lately, posting high finishes at Worlds and Grand Prix Manchester along with winning both the European Championship and Grand Prix Helsinki. Boeken is currently tied for third with a 5-2 record while Shvartsman is alone in first at 7-0. 
 
@@ -56,7 +56,7 @@ Boeken won the coin flip and forced Shvartsman to split first. Shvartsman picked
 
 Over the course of the first half dozen packs, the Legend theme became more and more apparent. In pack 6, Boeken - who had basically all the blue cards so far - put Empress Galina on the 5 side of a 5-3 split. Shvartsman read it, giggled, shook his head and drafted that pile. The Empress, which can take permanent control of any Legend, made Shvartsman want to play blue despite her double-blue mana cost. Shvartsman, who had been b/r/g up to that point, could have "played nice" and taken Latulla plus Soul Burn, but he didn't want to. Alex really seemed to enjoy the legend theme and announced "this is great!" when he saw Sword of the Chosen and realized it was actually a decent card in this environment. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/767.jpg)
+![](https://i.ormos.uk/41/b8/41b84ab215311bb8487a928f784b191007a0d57f66c252d3c73a66fec0c189f0.jpg)
 
 Boeken separated Tsabo Tavoc and Captain Sisay when they both came up in pack #8, effectively asked Shvartsman whether he wanted to kill legends or search for them. Shvartsman chose to try to kill them with Tavoc, probably because he wasn't planning to play white. However, in pack #10 when Boeken lined up a bunch of good white cards on one side (Orim, Reprisal, and Dismantling Blow), Shvartsman took them saying later that he thought "Noah got a little greedy there." After getting Radiant, Archangel in the final pack, Shvartsman's white was almost deep enough to play, but he knew he needed to trim down to 3-colors if he wanted to avoid mana screw. 
 

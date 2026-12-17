@@ -199,7 +199,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a602.jpg)
+![](https://i.ormos.uk/73/3c/733cf7802d853cb7638f8379594fa7fd50cc4152ef399134a027574b1aea1654.jpg)
 
 Germany already took down the so-called "best national team ever assembled" when they beat the Dutch squad in round 2. They also took out one of the other leading teams when they beat Sweden in round 3. A third win – over upstart Argentina – added up to Germany already having clinched a spot in Sunday's finals when they sat down for the final round. However, there was still some unfinished business to take care of: Team USA.
 
@@ -221,7 +221,7 @@ Eric Franz got some early beatdown going, but Felix Schneiders looted his way in
 
 A pair of Earsplitting Rats from Zeigner forced Ranks to discard his Vampiric Dragon and slump empty-handed. A couple turns later the rats dealt lethal damage and the match was even at one game apiece. Eugene Harvey did everything he could to hold off Budde's beastly beats in game 2, but one 4/4 beast token kept busting through for damage and that match also went to game 3.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a603.jpg)
+![](https://i.ormos.uk/e0/de/e0de2ffec7aa43079855c32179c8fa60e30139d1fd6831ae51af9809ba7ab2e9.jpg)
 
 Ranks drew a bunch of land in game 3, and was simply helpless at the hands of Zeigner's good draw. Germany thus claimed first blood, putting a match up in the W column.
 
@@ -233,7 +233,7 @@ It was about then that news came that Denmark had defeated Argentina. That was e
 
 Schneiders stabilized at 5 life and started attacking Franz. Franz drew into a Chainflinger and pinged Schneiders down to 1. Franz made another mistake at this point – not realizing that he could have simply attacked for the win with his 3 fliers. It looked like Schneiders couldhave sent Mystic Zealot crashing down to the ground by returning a card to Franz's hand with Shieldmage Advocate, but Franz could simply have responded ith Chainflinger and won the game. Schneiders then killed the Chainflinger with Swelter and used Teroh's Faithful to limb back up to a slightly less scary 5 life.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a604.jpg)
+![](https://i.ormos.uk/69/3f/693f49af9c9cac977e5951d0582c371a8503fba51e6f66516ce1890ac763b1d1.jpg)
 
 The game totally bogged down at that point and Franz settled in to go for the deck. Schneiders had been looting like a madman so he was in grave danger of running out of cards. Any bad memories that Franz might have walked away with disappeared in one moment as he found the winning play: Book Burning. Schneiders shrugged and said sure. "No, no – Book Burning*you*." That was enough – Schneiders extended his hand and the Americans started to celebrate.
 

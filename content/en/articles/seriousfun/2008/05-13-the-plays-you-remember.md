@@ -202,7 +202,7 @@ Later on, Jack started laying lands, getting to three mana. We groaned. "You rui
 
 "Really?" he asked. "[Seething Song](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song), [Seething Song](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song), [Seething Song](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song), [Seething Song](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song), [Earthquake](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthquake) for ten, you all die. I was at twenty, and I hadn't cast a spell before that. How's *that* for flawless?"
 
-![Earthquake](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Earthquake)
+![Earthquake](https://i.ormos.uk/36/c8/36c88c47a49e83c53d1edde681509c9e3a14e341706506c8b5cfe3442371a0b0.jpg)
 
 We had to admit, it was pretty pure. And we were pretty silly for letting it happen. 
 
@@ -218,7 +218,7 @@ This one took place at our first (and last) five-team game. Ten players, arrange
 
 In other words, I said, "You can work with me or be out of the game," and Ian—being no fool—took my offer. Unfortunately, this rapidly wound up becoming a bad deal for me because Ian was playing Slivers, as was his teammate. And while I had 11 points of burn on the table, Ian not only had [Victual Sliver](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Victual+Sliver) to sacrifice Slivers to gain him life, but he also had [Muscle Sliver](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Sliver), [Psionic Sliver](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psionic+Sliver), and [Fungus Sliver](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungus+Sliver) for an endless machine gun.
 
-<table><tbody><tr><td><div><div><img alt="Psionic Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Psionic+Sliver"></div></div></td><td><div><div><img alt="Muscle Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Muscle+Sliver"></div></div></td><td><div><div><img alt="Fungus Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fungus+Sliver"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Psionic Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Psionic+Sliver"></div></div></td><td><div><div><img alt="Muscle Sliver" src="https://i.ormos.uk/7a/f1/7af1347da6301a78cb2def58a5c5c133cc1e243ae43f3993477fd39589efb9d1.jpg"></div></div></td><td><div><div><img alt="Fungus Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fungus+Sliver"></div></div></td></tr></tbody></table>
 
 (In case you don't see it, tap the [Psionic Sliver](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psionic+Sliver) to do 2 damage to any target. The [Muscle Sliver](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Sliver) makes it big enough to take the 3-damage hit and survive, and then the [Fungus Sliver](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungus+Sliver) allows you to put +1/+1 counters on it.) 
 
@@ -236,7 +236,7 @@ I pumped the fist. He *had* gotten cocky.
 
 "Good. [Sudden Shock](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock). I win." 
 
-![Sudden Shock](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sudden+Shock)
+![Sudden Shock](https://i.ormos.uk/8b/73/8b73c45d32dfc7e425dc5e5746a080d18aab8fb879d55eed903bdf1eed94e5e2.jpg)
 
 My teammate, who'd just met me for the first time that night, was flabbergasted. The thing is, writing columns for Wizards and Star City Games, I find that people tend to overestimate my talents; I'm good at multiplayer, but no means am I the best. I'm not mandated to win every game.
 
@@ -248,7 +248,7 @@ But there's another type of play you remember! How about...
 
 This is one of my all-time favorite stories, and I've related it a couple of times before, but not to you folks at **magicthegathering.com**. So let me share. 
 
-<table><tbody><tr><td><div><div><img alt="Phyrexian Processor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Phyrexian+Processor"></div></div></td><td><div><div><img alt="Angelic Chorus" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Angelic+Chorus"></div></div></td><td><div><div><img alt="Dual Nature" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dual+Nature"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Phyrexian Processor" src="https://i.ormos.uk/5d/fa/5dfa53fde926470db26016805523d2df80df72735620dd38dd55cf83c9ef0487.jpg"></div></div></td><td><div><div><img alt="Angelic Chorus" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Angelic+Chorus"></div></div></td><td><div><div><img alt="Dual Nature" src="https://i.ormos.uk/5e/69/5e69d0630be5bc74ae7d65f7a36d136b1ed299506477d091d1ed6e033539ea3b.jpg"></div></div></td></tr></tbody></table>
 
 It was a huge, ten-man group game, and I was playing my [Angelic Chorus](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Chorus) / [Phyrexian Processor](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Processor) deck (you pay gigantic amounts of life to get a big Processor, then get it all back courtesy of [Angelic Chorus](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Chorus) when the first token comes into play). David was playing [Dual Nature](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dual+Nature) just for fun, which puts copies of everyone's creatures into play.
 
@@ -272,7 +272,7 @@ I knocked him down to 1 life. Thanks to [Necropotence](https://web.archive.org/w
 
 Unfortunately, he'd just destroyed my last creature, and I had only one card left in my library... But fortunately, I had seven cards in hand. And one of those cards?
 
-![Serra Avatar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serra+Avatar)
+![Serra Avatar](https://i.ormos.uk/3a/bb/3abbd5ea3a7e9e26c4b3e15fcd82aa7dc4d9ad22c21a0070fb94ed3af95e2878.jpg)
 
 [Serra Avatar](https://web.archive.org/web/20080513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avatar). 
 

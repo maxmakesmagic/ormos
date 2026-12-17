@@ -54,7 +54,7 @@ render_recovery: []
 ---
 I love Boston. I’m not sure if it’s the old world architecture, the town’s rich history, the bridesmaid proximity to New York or the fact that my last time there, I came home with a fairly sizable check, but I’ve always liked the town. I love the accent, the Cheers mentality, the Red Sox ability to take the role of also-ran to uncharted heights… it’s just a great town and this weekend didn’t disappoint.
 
-![](http://www.wizards.com/grandprix/images/NEW_GP.jpg)
+![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
 Usually, the goings on at the lesser-light environment of the Grand Prix aren’t enough to give me a rush. The simple fact is that even when Brian Kibler and Anton Jonsson won their respective GPs this weekend (good job boys. Kibler’s been drafting black-white for three months; it’s about time it paid off), the cash payout and pro point gains they made were barely more than the equivalent of a 32nd place finish on Tour and that means that even the big things that happen in those environments generally aren’t big things at all.
 
@@ -64,7 +64,7 @@ Boston came through for me again. Nick Eisel, the Pro Tour’s newest star, was 
 
 ### That’s Game Boys
 
-![](http://www.wizards.com/sideboard/images/gpphi02/911.jpg)
+![](https://i.ormos.uk/5d/42/5d42ac8d3a86930c4afb9bc07654d2064ef8489fcfd3a0c413327c71250b7425.jpg)
 
 Nick Eisel has been playing **Magic** for a long time. For eight years, he’s known the Randy Buehlers, Mike Turians and Eugene Harveys of the Pittsburgh **Magic** community. He rose through the ranks there over time, playing his first PT in London without much commotion and enjoyed a quiet existence within the international **Magic** community, up until the release of ***Magic** Online*. That’s when we all took notice.
 
@@ -84,7 +84,7 @@ Forums on numerous websites have exploded to an extent, with hearsay and rampant
 
 On a lighter note, amateur photographer Josh Bennett, who often moonlights as Sideboard reporter, took what may be one of the nicest pictures in recent memory on the weekend:
 
-![](http://www.wizards.com/sideboard/images/gpbos03/947.jpg)
+![](https://i.ormos.uk/67/00/670013a1e01e6fbe78ec56e1e9faba42029b8513498601e26f32d03700948703.jpg)
 
 While Josh captioned the photo “Van Cleave covets Zvi's YMG shirt”, I think, in actuality, the recently returned-from-suspension Van Cleve is either coveting Zvi’s glasses or worrying about his welfare in general. It’s nice to see Pro Tour players looking out for one another in the competitive arena.
 
@@ -96,25 +96,25 @@ It’s been a while since I’ve taken a look at the up and comers of the Pro To
 
 Louis Boileau – Might as well start with a countryman. Louis has been around for a couple of years now and while his PT credentials haven’t exploded yet, his finishes in other tournaments suggest a bright future. Making a final at GP-Montreal and Top 8 at GP-Detroit amid tough North American fields, Boileau has also managed high finish in consecutive National Championships. A longtime friend of GP-Boston finalist David Rood, Boileau is a part of the up and coming core of eastern Canadians that has started to flourish this year, including Rood, Elijah Pollock, Jurgen Hahn, Richard Hoean, Steve Wolfman, Steve Cassels and Mark Zaijdner. 
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a947.jpg)
+![](https://i.ormos.uk/6f/74/6f74510159d06c28773188ddc96d22f7099e18be327c71cc1ca6b12c02e205ab.jpg)
 
 David Brucker – Something of a standout on this list, Brucker is the reigning European Champion and a former member of the German National Team, but he frighteningly has only recently started taking **Magic** seriously, with Houston was his first event outside European soil. Working consistently with longtime teammate Christoff Lippert, David has had the benefit of working with some of Germany’s better known stars as he’s started tasting success. Kai Budde himself insists his Euros success was no fluke, so expect more of the same.
 
 Joe Crosby – If you’ve read Joe’s articles on *Sideboard* of late, you can understand why Ken Krouner has so much respect for his understanding of some of the game’s more advanced theoretical areas. Crosby’s been around for a long time, getting his education in Georgia with such professors as Rudy Edwards, Aziz Al-Doory and Andy Wolf. Crosby’s life has undergone noticeable changes of late that include a more serious approach towards the game, which proved itself important with a strong finish in Chicago. Despite the narrow miss on Top 8, Crosby’s performance there bodes well for things to come.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/860.jpg)
+![](https://i.ormos.uk/6f/c9/6fc96feaf43550c69e530d7387580722e8d1ba1ef84d5e5589fb5a851cf500cd.jpg)
 
 Morgan Douglass – I played Douglass at GP-DC years ago when he was a freckle-faced kid and he was bad. I remember the frustration I felt as my completely awful deck was only barely able to manage a draw on the match, but when I found out it was him recently, I felt a little better. Douglass, a peer of the Huey, Brock and Linde group, has finally started reaping the rewards of his hard work of late, appearing in the same two GP Top 8’s as Eisel, amidst far less fanfare. Not too surprisingly, Douglass is more a Limited player than Constructed, but his recent successes with forty-card decks suggest the potential for a lot more exposure in the near future. 
 
 Sam Gomersall – I played a lot with Sam during my year in England and the leaps he made in that time were astounding. Gomersall, the creator of the original Wake deck seen at GP-London is in a fairly unique situation, living in a house with three other gamers while independently wealthy enough to dedicate himself to the craft full time. Sam’s had the benefit of working with Constructed masterminds John Ormerod and Ben Ronaldson from time to time and it’s started paying off with a remarkable streak of second day appearances at Grand Prix in both North America and Europe. Look for a Constructed breakthrough, perhaps in Venice, where aside from Ronaldson, England will be sending a full contingent in what has historically been their strongest format. 
 
-![](http://www.wizards.com/sideboard/images/gplon02/898.jpg)
+![](https://i.ormos.uk/4b/1e/4b1e6dac48d9d3ac935b8fca1c40d134788d40430777c431e3b0e2f59b386e17.jpg)
 
 Dario Minieri – When I finished 9th at GP-London, one great disappointment was that it meant I’d never get to play Dario in OBC. The reason I wanted to play him so specifically is because there was not a player in the world who posted better results with blue-green than the youthful looking Italian, who finished in the Top 8 there to cap off a season in which he went 6-0 at Worlds. Minieri’s education has come at the hands of Pro Tour regulars Antonino De Rosa, Andrea Santin and Raffaele Lo Moro among others, but he surpassed them all at PT-Houston where a final round loss to Darwin Kastle deprived him of his first Top 8 finish. 
 
 Ben Stark – The inspiration for this list, most every player this side of the Atlantic is waiting for Ben’s day in the sun. A veteran of the drafting circuit, Stark fears no opponent and can hold his own against all comers in the Limited arena. So why, do you ask, hasn’t he proven his mettle in the Pro Tour ring? Simply put, it’s a case of nerves, which he’s slowly but surely overcoming as evidenced by his recent successes, with the Floridian receiving checks for both his Houston and Chicago finishes, not to mention qualifying for the Masters by way of the Gateway. Ben is working with CMU for Venice and has ties to Bob Maher and Neil Reeves also, associations that bode well.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a914.jpg)
+![](https://i.ormos.uk/03/b1/03b12d80755c4fd46f8aedd81b2c3aa38609af39d5fbd476262b826421b30357.jpg)
 
 Cole Swannack – Like his American counterpart, The Baby Faced Assassin, Zach Parker, I’m not predicting Top 8 glory for Cole in the coming months, but instead, the coming years. These kids, at the tender age of fourteen, have proven with multiple qualifications and limited success that they can stand with the big boys. Both have positioned themselves well among their peers, with advice from more experienced players laying the groundwork for their respective futures. Cole’s 17th place finish at World Championships made headlines, but more impressive than the placing is the long list of seasoned pros he beat. His detractors suggest he made the simplest deck choices, but if that’s true, it shows a maturity inherent in the ability to not try to outdo one’s self.
 

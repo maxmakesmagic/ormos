@@ -73,7 +73,7 @@ Martin's Mono-Black Aggro deck has been the biggest surprise of the weekend, uti
 
 Boggemes hasn't played **Magic** competitively recently, but he picked up the popular Esper Control deck because he was drawn to Sphinx's Revelation. After defeating another aggressive deck (Mono-Blue Devotion) in the quarterfinals, he faced the same conundrum against Martin, except Martin also had the ability to attack Boggemes' hand thanks to [Thoughtseize](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), [Lifebane Zombie](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) and [Duress](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) after sideboarding.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/IMG_0969.jpg)  
+![](https://i.ormos.uk/c6/9d/c69d8f14ced1caee56eae3af4d0b57cd50a88275e7bfe76aeb4501f9a4c30dbd.jpg)  
 *Clyde Martin recently returned to **Magic** for the first time since *Ice Age*. Yes, that's nearly 20 years ago.* 
 
  
@@ -94,7 +94,7 @@ Hero's Downfall traded for [Jace, Architect of Thought](https://web.archive.org/
 
 Maximizing his mana for the turn, Martin chose the former, a plan that quickly backfired when Boggemes untapped and slammed Elspeth, Sun's Champion. Several turns and tokens and an ultimate later, her soldiers were flying through the air to send the pair off to Game 2.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/IMG_0968.jpg)  
+![](https://i.ormos.uk/08/64/0864be1b42b53bf78c77287ae8525541f03cefaa4d4580f1713c036c4d6ea4df.jpg)  
 *Kyle Boggemes, playing in his first Grand Prix Top 8 in four years, consults his sideboard against Clyde Martin.* 
 
  

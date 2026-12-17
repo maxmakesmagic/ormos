@@ -75,7 +75,7 @@ It is also pertinent to note that $17,500 of the prize payout is awarded to the 
 
 It is interesting to note that the amateur prize is awarded regardless of any other money that player might win over the weekend. It is conceivable for the same person to win the $2,400 first prize and $1,500 amateur prize. There have been tournaments where a high finishing amateur has walked away with a bigger check that the person who actually won the tournament!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/gpmad04_day1.jpg)
+![](https://i.ormos.uk/ed/88/ed887f8dc76a3080916ee98c7e85e7064a2bd16f2fd18028a874d277b78380d9.jpg)
 
 With so much money on the line these tournaments attract pretty large crowds. It is rare for a Grand Prix to draw less than 250 players and a recent event in Madrid set a new attendance record with over 1,350 players! The attendance in both Birmingham and Columbus is likely to lie somewhere in between those two figures. Whittling down that field into a single winner requires two days of Swiss style play. (This means that players get to play for some predetermined number of rounds regardless of their record.)
 

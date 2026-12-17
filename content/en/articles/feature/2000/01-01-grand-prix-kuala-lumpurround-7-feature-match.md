@@ -63,7 +63,7 @@ render_recovery: []
 ---
 **Jun-Wei Hew vs. Jim Len**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPKL00/images/R7FeatureMatch.JPG)
+![](https://i.ormos.uk/68/5a/685a0fe871a7bd6fae8ece4536746c18185c13237d57144d796a8d8eb88a43b3.jpg)
 
 Dark Ritual and Mana Vault were just banned by the DCI to break up the best deck in the format: Necro-Donate. When Necro-Donate gets a good draw, it is almost impossible to beat. Jun-Wei Hew was playing Necro-Donate, and his opponent Jim Len was playing two-color Oath of Druids, similar to the deck played in Chicago by Dirk Baberowski. The match should depend on whether Necropotence hits the table or not, with Duress and Force of Will to protect it against counterspells.
 

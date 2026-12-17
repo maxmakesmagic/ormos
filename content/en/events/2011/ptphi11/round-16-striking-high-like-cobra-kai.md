@@ -74,7 +74,7 @@ render_recovery: []
 
 The big Belgian had been unluckily paired down against the American Sam Black, who was on 34 points and couldn't afford to draw. On the line in this win-and-in shootout was a place in Sunday's Top 8, but for Vincent Lemoine a win would also be the difference in locking in his status as a Level 7 Pro for 2012, open up the possibility of making Level 8, and take him another huge step towards being a real challenger in the Player of the Year race.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r16_crowd.jpg)
+![](https://i.ormos.uk/06/bd/06bd032b40c884493e4837f8c02242d0e1b4f44d5f7ede1794adce24ebb2d0c5.jpg)
 
 *With a Top 8 berth on the line, a crowd quickly gathers.*
 
@@ -92,7 +92,7 @@ Black 1, Lemoine 0
 
 "I don't think our decks are very interactive," Black told his opponent as the two players sideboarded, with no small amount of understatement. The only interaction in the first game had been between Black's [Blighted Agent](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) and Lemoine's face!
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r16_lemoine.jpg)
+![](https://i.ormos.uk/6a/1f/6a1f83b68dbeec765d76eb2fde652a610a8d39b8358bca43a1cfe355857f76c1.jpg)
 
 *Vincent Lemoine is achingly close...*
 
@@ -104,7 +104,7 @@ Things went from bad to worse for Lemoine in his must-win comeback game, as he w
 
 Lemoine continued his steady mana ramping with an [Overgrown Battlement](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement), while Black played an [Inkmoth Nexus](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) and [Blighted Agent](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent), preparing to strike with rattlesnake speed and venom. Lemoine passed the next turn without a play, leaving all his mana open.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r16_black.jpg)
+![](https://i.ormos.uk/f4/39/f439c0a306cc676f2072f7d5f2ba9fb49c9c02d8d447e75e1a849f7b28a21056.jpg)
 
 *...but Sam Black stands in his way.*
 

@@ -191,7 +191,7 @@ Endre picked up his second Skirk Marauder and Oyvind picked up Emperial Hellkite
 
 Needleshot Gourna for Oyvind left a Mistform Ultimus for Justin, another Stinger for Zvi and a Hundroog for Alex. Vile Deacon and Flamwave Invoker rounded out Outlands's first set of picks in the next to last pack.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a384.jpg)
+![](https://i.ormos.uk/5b/ee/5bee084a1a36dc7da31bffb51fc7eecbb7b5152b0e3f417afad0a01deb133e95.jpg)
 
 Justin finished very strong with an Echo Tracer and Zvi grabbed to Aven Redeemer. Alex sighed audibly as he picked a Timberwatch Elf with his last chance for this round. Hollow Specter made it all the way to Oyvind with a Whipgrass Entangler and Willbender going in the preceding picks to his mates.
 

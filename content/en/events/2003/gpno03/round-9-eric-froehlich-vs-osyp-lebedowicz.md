@@ -108,7 +108,7 @@ render_recovery:
   - Ray of Revelation
   occurrences: 85
 ---
-![](http://www.wizards.com/sideboard/images/gpno03/a956.jpg)
+![](https://i.ormos.uk/ae/51/ae51349f586d63e55db725767c13d71b2bd0ee50791abbdc7da64a911d2327f4.jpg)
 
 Osyp "Joe Black" Lebedowicz, frontman of the audacious Team TOGIT, is a man on the move. He concedes a small portion of his busy schedule to pursue his first love: Magic. The CMU-TOGIT connection is still going strong, and as a result, Lebedowicz is with Psychatog, also sported by Eugene Harvey. This round he squares off against Limited dynamo Eric Froehlich. Froehlich is with blue-green madness, probably because he's been putting the final polish on his draft game for Chicago.
 
@@ -130,7 +130,7 @@ Lebedowicz 1 - Froehlich 0
 
 Froehlich's opener of turn one Rootwalla, turn two Rootwalla was trumped by Lebedowicz's Powder Keg on turn two. Froehlich had Ice to push through six more damage, but Lebedowicz was still at nine. He Kegged away Froehlich's team, but did not have a fourth land. He Mana Leaked Froehlich's Intuition, and when he still failed to draw a fourth land, he played a mainphase Accumulated Knowledge for two. It served up a swamp.
 
-![](http://www.wizards.com/sideboard/images/gpno03/a955.jpg)
+![](https://i.ormos.uk/3b/f6/3bf604acda13821a2077490d965d16977d0f761c3622de08bdb52bff2f6d5fbe.jpg)
 
 Froehlich had another Intuition. This one resolved. It got three Deep Analyses, for some serious long-term card advantage. He flashed one back, and in response Lebedowicz played the third Knowledge. That was the death knell. Froehlich played on, but Lebedowicz resolved a Psychatog, and after Froehlich tapped out Lebedowicz was free to Intuition up Wonder for the kill.
 

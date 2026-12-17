@@ -316,7 +316,7 @@ You should also look for a video feature on a group of gamers that decided to ma
 
 They have been living with a video camera provided by Wizards to capture the experience. Assuming there is any usable footage, you can expect to see their experiments with *Guildpact* Standard – experiments which have apparently been quite fruitful.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm9_2.jpg)*Walls says his group has Standard all figured out.*“We broke it, BDM,” declared Gabe Walls. “Let the world know we broke Standard.”
+![](https://i.ormos.uk/39/85/39859593e5b413b0d4b01500728e84cdfaf286b434bab7f89a7a72db8af5f48f.jpg)*Walls says his group has Standard all figured out.*“We broke it, BDM,” declared Gabe Walls. “Let the world know we broke Standard.”
 
 Obviously the details of the deck are under maximum security but you can certainly expect to see at least one of these housemates under the feature match spotlight in the early rounds on Friday. Remie informed me that he had tested for this event more than any other in recent memory.
 

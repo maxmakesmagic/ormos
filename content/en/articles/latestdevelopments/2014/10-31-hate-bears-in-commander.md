@@ -105,7 +105,7 @@ Part of the fun designing new hate bears is finding a space that hasn't been eff
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spectral%20Procession)](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral%20Procession)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani%20Goldmane)](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%20Goldmane)
+[![](https://i.ormos.uk/ef/b1/efb1d86d3740ca9fde052540a8ba027bc37c44c3061cee80209af882ff3203ac.jpg)](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%20Goldmane)
 
 # What Containment Priest Does for Commander
 

@@ -295,7 +295,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a700.jpg)
+![](https://i.ormos.uk/a2/c6/a2c69e84d108a4d79abc6b246603f3984e6d3bf54f67077c97dfb2b3bf73b9ce.jpg)
 
 This quarterfinals match pits Rob Dougherty, seasoned Pro Tour veteran with his 3rd individual top 8 and 4th Pro Tour top 8 including the team competition, against rookie Christophe Haim from France, in his first Pro Tournament ever. Rob Dougherty is playing a control black deck with Nantuko Shade, Shambling Swarm, and Stalking Bloodsucker for the kill, filled with standard black creature control like Innocent Blood, Chainer's Edict, and Mutilate, as well as Diabolic Tutor, Mind Sludge, and Haunting Echoes. Rob's deck is very similar to many mono-black control decks that filled the PT-Osaka, with the exception of the Stalking Bloodsucker, used to fly over worrisome token generating cards like Squirrel Nest and Bearscape. Christophe Haim, on the other hand, is using an aggressive Blue/Green deck with Nimble Mongoose, Basking Rootwalla, Wild Mongrel, Aquamoeba, Werebear, and Arrogant Wurm for beatdown, as well as Circular Logic, Standstill, Careful Study, and Breakthrough. These two deck archetypes were the most popular and successful decks during the swiss rounds of PT-Osaka and it is unclear which deck type has the advantage. That largely depends on the individual sideboard strategies that each deck employs.
 
@@ -319,7 +319,7 @@ Dougherty 1, Haim 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a701.jpg)
+![](https://i.ormos.uk/d6/ef/d6ef329025851b5b8f2c48b6ddb3e1b04e6ba0c85d2dacf679a350d183fbc8c7.jpg)
 
 Christophe Haim tried to get in some early beats in Game 3 with a second turn Werebear and a third turn Anurid Scavenger, but both died quickly to Rob's Chainer's Edicts, leaving both players at 20 life. Christophe, who was having no success at keeping a creature on the board, was soon being stared down by a Stalking Bloodsucker. First blood was drawn by Rob, with four points from the Bloodsucker before it was Aether Bursted back to his hand. Christophe responded with a Nimble Mongoose and an Anurid Scavenger and managed to knock Dougherty down to 14 before his board was killed by Mutilate. Dougherty replayed the Stalking Bloodsucker and attempted to go on offensive, racing an Arrogant Wurm on Haim's side of the table. After knocking Haim down to 10, Rob attempted to Chainer's Edict the Arrogant Wurm, resulting in both the Wurm and the Bloodsucker getting bounced with Aether Burst. Luckily, Rob had drawn a Nantuko Shade that turn and still had the mana to cast it, putting Christophe on the defensive once again. Christophe replayed the Arrogant Wurm, cast Circular Logic to stop a Ghastly Demise, but died on the next turn as Rob Dougherty cast a Faceless Butcher to clear the way for an enormous Nantuko Shade.
 
@@ -329,7 +329,7 @@ Dougherty 2, Haim 1
 
 Christophe got off to a quick start with two Basking Rootwallas and an Aquamoeba in the first few turns. On the fourth turn, he had mana up in order to counter Rob Dougherty's Faceless Butcher with Circular Logic, and on the next turn Christophe knocked Rob down to 6 life. Things were looking bad for Rob Dougherty, but he was determined not to give up. On the next turn, Rob cast another Faceless Butcher, which resolved and took out a Basking Rootwalla. Christophe attacked with his other Basking Rootwalla on the next turn, Rob blocked with Faceless Butcher, and Christophe attempted to pump up the Rootwalla only to find that Rob had a Ghastly Demise waiting for just such an occasion.
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a702.jpg)
+![](https://i.ormos.uk/99/f8/99f820a488bdf5b762eff3b04099f09bfcd378e0448c258659e29fbce9ecb7fb.jpg)
 
 Things are looking worse for Christophe Haim, but he still had a few tricks left up his sleeve. Rob Dougherty cast a Mesmeric Fiend on his turn and Christophe responded by discarding Arrogant Wurm to his Aquamoeba and paying the madness cost to get a 4/4 trampler into play. Rob followed up his Mesmeric Fiend with a Nantuko Shade, which is forced to block and trade with the Arrogant Wurm on the following turn. With the death of his first Nantuko Shade, Rob decided to cast Diabolic Tutor to get another one and play it in the same turn. Despite having a potentially huge Nantuko Shade on his side of the board, Rob Dougherty had to be wary because he was still low on life. Christophe then cast a Werebear, which he can make 4/4 on the following turn by discarding cards to Aquamoeba, and waited to see what Rob's next move would be. On his next turn, Rob attacked with the Nantuko Shade and dealt 12 to Haim, leaving two mana up in case of an Aether Burst so he could replay the shade. No Aether Burst comes and Rob is forced to throw his Mesmeric Fiend in front of a 4/4 Werebear on the following turn. Rob untapped, drew, and discovered a welcome Faceless Butcher in his hand which he could use to remove Haim's last blocker, an Aquamoeba, and come across with the Nantuko Shade for the kill.
 

@@ -48,7 +48,7 @@ With three rounds of swiss left these two Pro Tour fixtures have to go 2-1 to ma
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natfra03/a939.jpg)
+![](https://i.ormos.uk/0a/ac/0aacd48af4242be892995edcd97e111d392d0970593974e9e14a6f57e435b57d.jpg)
 
 Both players had to take a mulligan, but Farid's six card draw was rather good in any case. He summoned a first turn Bird of Paradise, then put [Squirrel Nest](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest)s on [Forest](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s on both turns two and three. Gabriel [Smother](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)ed the Bird and played a [Psychatog](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog).
 
@@ -64,7 +64,7 @@ Once again Farid sideboarded oddly. He again took out one of his Cabal Therapies
 
 Gabriel played [Compulsion](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion) on turn 2 and [Duress](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)ed Farid's [Squirrel Nest](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest) on his third turn. He tapped out for [Concentrate](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concentrate) which gave Farid chance to drop [Phantom Centaur](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur). Meraghni also Cabal Therapied Gabriel for [Innocent Blood](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood), but this missed as Nassif only had more card drawing.
 
-![Zombie Infestation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zombie+Infestation)
+![Zombie Infestation](https://i.ormos.uk/3b/d7/3bd7604569e47eb48fb87171cfa52b8662bf2f0b3d87b63082817676c20766cd.jpg)
 
 Nassif played a second [Concentrate](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concentrate) and [Zombie Infestation](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Infestation), which wasn't the most useful card in the situation. His next draw step was much more helpful – [Hibernation](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hibernation). This gave him enough time to build up to seven lands, at which point he cast [Upheaval](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) and [Zombie Infestation](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Infestation), then discarded six cards to make three 2/2 Zombies. Farid asked if he had any [Counterspell](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)s and conceded when he was shown two [Circular Logic](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic)s.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a808.jpg)Read about their draft [here](/en/articles/event-coverage/2002/08-15-draft-2-anton-jonsson-and-john-larkin).
+![](https://i.ormos.uk/ec/77/ec77961d7c4edae4b5f3c3a0a857025fd35e1d39e57bf67201fdda9b6cf3dc13.jpg)Read about their draft [here](/en/articles/event-coverage/2002/08-15-draft-2-anton-jonsson-and-john-larkin).
 
 These two players sat down with the Team competition weighing heavily on their minds. Ireland has a slim one-point lead over Sweden, and this face-off between their national champions—John "Pub Brawler" Larkin and Anton Jonsson—is important to more than just them individually.
 
@@ -65,7 +65,7 @@ Larkin deployed a swampwalking [Whispering Shade](https://web.archive.org/web/20
 
 Larkin 1 – Jonsson 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a807.jpg)
+![](https://i.ormos.uk/ef/d2/efd2a59eab892b0cab103bc53023ac6905e9155b4aed0f02f348ad5af9a3c912.jpg)
 
 Jonsson had to mulligan to start game 2.
 
@@ -80,7 +80,7 @@ Larkin put out his Torturer and then an [Organ Grinder](https://web.archive.org/
 
 Larkin 1 – Jonsson 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a811.jpg)
+![](https://i.ormos.uk/d8/c7/d8c72d1fbfc86883ac272694905ddf27ff1bc210e2220c45035a07f8ab1e7fc2.jpg)
 
 The third game started off much differently, with Larkin playing out [Barbarian Outcast](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Outcast) and [Organ Grinder](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Organ+Grinder). Jonsson played his own Grinder, the used a [Churning Eddy](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Churning+Eddy) to steal tempo from Larkin. Larkin stole it right back on his turn with a [Flame Burst](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Burst) and then played out another Barbarian. Jonsson's [Mesmeric Fiend](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend) stole Larkin's [Soul Scourge](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Scourge), but an [Arcane Teachings](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Teachings) on the [Organ Grinder](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Organ+Grinder) stole it right back.
 

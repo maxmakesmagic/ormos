@@ -144,7 +144,7 @@ If you're playing a red control deck, then chances are your deck has some burn. 
 
 If you want to fight off planeswalkers, one thing to consider is how much damage your burn spells are doing. Take [Shock](https://web.archive.org/web/20170629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), for example.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20170629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20170629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 [Shock](https://web.archive.org/web/20170629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) is a very solid card—but it's not the best at dealing with planeswalkers. You can sometimes double up on [Shock](https://web.archive.org/web/20170629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) to do the trick if you draw two, but even then you're two-for-one-ing yourself, and many times your opponent will have more than 4 loyalty on their planeswalker.
 

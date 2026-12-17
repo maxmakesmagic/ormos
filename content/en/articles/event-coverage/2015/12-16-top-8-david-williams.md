@@ -44,7 +44,7 @@ archive_source:
   sha256: 4b7fe29c54cefdaf1e48b1bda14be5c7b939bc69569e02ecffd14be6906987f2
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/GPPORTO00/Images/202.jpg)Name: David Williams  
+![](https://i.ormos.uk/39/df/39df5f25f61e1582ee931654c7ee334cb36a0b671fca1575d171a6a5cc350f52.jpg)Name: David Williams  
 **Age:** 20  
 **Location:** Dallas, TX, USA  
 **Occupation:** Medical Doctor  

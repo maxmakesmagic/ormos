@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Rui Oliveira*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/169.jpg)
+![](https://i.ormos.uk/a4/3a/a43ac6a84aca6e254b2af644061374dd44489f848ff7fce02bb10cbbfb885824.jpg)
 
 As the first round got on the way two of Portugal's up and coming players faced each other on table six. On what I would like to dub the "Battle of the Long Hair" Luis Sousa faced Bruno Ferreira. Luis Sousa had three byes coming into the Grand Prix from winning a recent Grand Prix Trial. Bruno on the other hand had to go through the long seven rounds of Sealed Deck playing a grand total of twenty games. 
 

@@ -78,7 +78,7 @@ render_recovery:
   - Ravenous Baloth
   occurrences: 24
 ---
-![](https://www.wizards.com/sideboard/images/natjp03/a951.jpg)
+![](https://i.ormos.uk/e9/f2/e9f2ee0890196efa375b18421b5f77c4facdccdb0c77115484373dff365d7879.jpg)
 
 This is Shiki's third Nationals, and hopefully the third time's the charm for this 19-year old player from Nagasaki. 
 

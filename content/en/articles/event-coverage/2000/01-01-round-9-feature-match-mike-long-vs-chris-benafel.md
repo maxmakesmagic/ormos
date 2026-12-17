@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Alex Shvartsman* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FM9benafel.jpg)
+![](https://i.ormos.uk/6d/c8/6dc8191a1d826b1d91dca757a2712f3dbf13a4b06cba242216ca302015bb61f2.jpg)
 
 Pro Tour: Paris winner Mike Long faces off against Pro Tour: LA '99 finalist Chris Benafel in this round. The two played each other in the quarterfinals of PTLA, where Benafel ended up winning the close match. They have become good friends since, so their match was an interesting mixture of their extremely competitive natures balanced by the fact that the two were friends. 
 
@@ -60,7 +60,7 @@ A turn or two later Benafel cast Fact or Fiction, which yielded his MVP - a Rout
 
 At that point both players become extremely conservative. Long traded a Glimmering Angel for a Benalish Lancer in combat - normally a terrible trade, but neither player wanted to have many more creatures than the other in order to avoid Rout advantage. Benafel already had an advantage in that he could return Shackles to his hand before casting Rout, and Long wanted to be very careful to make sure Benafel's advantage did not become devastating. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FM9long.jpg)
+![](https://i.ormos.uk/6c/e7/6ce7d3d408cf654c379ad4b821083da3258ec580b32ab45321a9bc2af3785b47.jpg)
 
 Long did a great job pretending to play around Rout. In fact, he was simply mana-flooded. By the time the game ended, Long had drawn a total of twelve lands and ten spells! Benafel was actually holding back some creatures in his hand, but he never had to cast his Rout. Keeping just one creature ahead of Long, he won eventually by attacking for two points a turn. 
 
@@ -82,7 +82,7 @@ Long was still in fairly good shape. He had enough life points left to stabilize
 
 Benafel declared his attack step and Long used his tapper to tap Benafel's tapper. In response, Benafel used his own tapper's ability to remove one of the potential blockers. This allowed him to sneak an extra two points of damage, leaving Long at 4 life. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FM9morebenafel.jpg)
+![](https://i.ormos.uk/bc/e7/bce762a9c56f0531efc04d4a4020346ae5cc858bb47f4141b7515d781ffbb80e.jpg)
 
 Time was called during that turn. Long could no longer win the game, but he could play to a draw by surviving two more attacks. 
 

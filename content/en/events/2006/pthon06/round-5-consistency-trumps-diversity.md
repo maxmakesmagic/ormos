@@ -84,7 +84,7 @@ render_recovery:
 ---
 The eccentric Canadian deckbuilder Jim Roy has garnered a bit of a following online. Rather than follow traditional "four-of" consistency, Jim opts instead for what he calls "threat diversity," which is a fancy way of saying he has tons of different cards in his decks. Friday's concoction is a black-blue midrange deck that appears to be built around Dark Confidant. Among its 23 unique nonland cards are Azami, Lady of Scrolls; Sensei's Divining Top; Repeal; Izzet Guildmage; Muddle the Mixture; Threads of Disloyalty; and multiple Dragons.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm5_roy.jpg"></div><div><i>Jim Roy's deck features 23 unique non-land cards</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/ae/73/ae73e5309f3ea0887b3ca050710ae312741b8d2ef719ebbd3df929fddf90f6ea.jpg"></div><div><i>Jim Roy's deck features 23 unique non-land cards</i></div></td></tr></tbody></table>
 
 His opponent is Arnost Zidek, currently the Czech Republic's best player. Zidek is running a relatively straightforward Gruul deck with plenty of burn. Zidek arrived at his list playtesting with his countrymen and France's Ruel brothers.
 
@@ -104,7 +104,7 @@ Zidek 1 - Roy 0
 
 If there's one thing that Jim Roy decks do well, it is confuse opponents who are trying to sideboard. After much head-scratching, Zidek opted to side in Genju of the Spires and Naturalize, and then slipped in two Giant Solifuges at the last second, later noting that, "You \[Roy\] have to tap out so much that I can get these \[Solifuges\] to resolve."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm5_zidek.jpg"></div><div><i>A consistent Gruul attack powered Zidek to the win</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/56/25/5625bb8d4d80ea373ce810c50377f1423da09b1ac42676788100c5a40e2f0531.jpg"></div><div><i>A consistent Gruul attack powered Zidek to the win</i></div></td></tr></tbody></table>
 
 Among Roy's sideboarded cards was Seize the Soul, a little-played silver bullet that absolutely annihilates green, blue, and/or red creature decks.
 

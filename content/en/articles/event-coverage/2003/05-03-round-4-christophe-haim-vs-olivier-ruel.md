@@ -48,7 +48,7 @@ Judging by the way the draft went, this should be a mismatch. "I have one of way
 
 ### Game 1
 
-![Akroma's Vengeance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%27s+Vengeance)
+![Akroma's Vengeance](https://i.ormos.uk/f8/d4/f8d4fa6c45455c9cd497152c1efd22b8f14e509f58bceb07e64ebeef410cae27.jpg)
 
 Christophe went first but Olivier had all the early plays, busting out a turn one [Wall of Hope](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Hope), and second turn [True Believer](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True+Believer). Christophe then played [Timberwatch Elf](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf), presumably another card that Olivier needs [Akroma's Vengeance](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) to deal with, although at least he could race it in he air.
 

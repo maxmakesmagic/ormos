@@ -251,7 +251,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthou02/a558.jpg"><br><i>Christoph Haim</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2c/fb/2cfb2ffc4992fe81fc2dd878c8b4177ef6a2e10d637cda8e4235fa5194bff614.jpg"><br><i>Christoph Haim</i></td></tr></tbody></table>
 
 　《魔の魅惑/Aluren》コンボデッキのミラーマッチを戦うこととなったHaimと岡本。ちなみに、
 
@@ -278,7 +278,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthou02/a556.jpg"><br><i>岡本尋</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5b/b1/5bb11aec979f4a485405af433dcb347b1e4f5b6bc3e0dd576bacd9d132fa48aa.jpg"><br><i>岡本尋</i></td></tr></tbody></table>
 
 ･･･そうなると、最終的には3枚ならんでしまった《エラダムリーのぶどう園/Eladamri's Vineyard》のマナバーンをいかにおさえるかという勝負となった。
 

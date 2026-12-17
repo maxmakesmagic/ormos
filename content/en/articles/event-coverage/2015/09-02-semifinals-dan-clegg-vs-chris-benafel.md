@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Gary Wise* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t4benafel.jpg)
+![](https://i.ormos.uk/56/54/5654ac2202d09d7f0744ce49df4be6729ad8eb8393a940d5b03ac9fb01f1e879.jpg)
 
 With Chris Benafel on an impressive streak as of late, you'd think that he'd be the hotter of the two players in this match. However, with a 14th place finish at World Championships and a semi-final appearance at PTNY, it's Dan Clegg who seems to be hitting his stride at the right time. 
 
@@ -54,7 +54,7 @@ Game 1 started fast, with Clegg playing a first turn Stormscape Apprentice, whic
 
 Benefel seemed to be gaining control of the situation by casting a Voracious Cobra, while joking about the uselessness of his Apprentice, a direct result of his continually tapping out. Clegg played a Phyrexian Reaper, but this didn't stop the Cobra from attacking, and when Chris played Plains after casting Razorfoot Griffin, the Apprentice started realizing its full potential. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t4clegg.jpg)
+![](https://i.ormos.uk/ab/33/ab33488ac61e18a0943dc51f822ca94c8dc58362521a941c38910d67fe8f2766.jpg)
 
 Not one to back down, Dan continued playing the fat creatures, with his next turn producing Dromar's Attendant. Benafel continued to attack with his two first strikers and cast another, a second Griffin, but started looking a little worried when, upon Clegg's draw, Dan uttered 'God damn, how did I get so tight', suggesting he'd just drawn a key card at a key moment in the game. 
 
@@ -68,7 +68,7 @@ Benafel 2-0
 
 Between games, Chris continued celebrating his top decking skills, obviously trying to keep Clegg's hurt on the surface. Dan avoided Benafel's attempts at conversation, but was obviously not pleased at the turn of events. Eventually, Chris' attempts wore Dan down and the two started exchanging banter. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t4benafelbored.jpg)
+![](https://i.ormos.uk/df/32/df324439448c20366d3c4249077f03ef4ecf8a407285be914730b0c9b95d9829.jpg)
 
 Game two started the same as game one, with the two combatants playing their respective Apprentices. With Dan casting a second turn Dream Thrush, he attacked, offering an exchange, but Chris declined, taking the point of damage. Chris was able to accelerate his mana by casting a second turn Quirion Elf, but Dan did the opposite, stalling at just two Islands and being forced to tap both of his creatures in order to tap the Elf in an attempt to slow Chris down. 
 
@@ -80,7 +80,7 @@ Finally having mana to use, Dan unleashed one of his deck's many bombs: Nightsca
 
 Clegg's turn once again saw him take an extraordinary amount of time to make his decision, but this time he got results. While he only used it to cast a Hate Weaver, Benafel was obviously a little irritated with how long things were taking, and said 'sure, no counter' in response to the Weaver. When Benefel attacked with the Griffin and the Cobra, Clegg activated the Master, returning the Griffin to Chris' hand while activating the Dream Thrush and turning Benefel's lone Plains to a Mountain, meaning Chris wouldn't be able to recast. Unfortunately for Dan, the plan didn't work, with Chris laying a Plains before casting both the Griffin and a Sparring Golem. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t4morebenafel.jpg)
+![](https://i.ormos.uk/87/e0/87e09f75d63858bf32a5800bf2abc8d43b6b6ebb0307541d946fe2d577b8c83c.jpg)
 
 With Chris now tapped out, Dan now saw what may have been his opportunity. With two each of Plains, Islands and Swamps in play, Dan activated the Dream Thrush, turning a Plains into an Island and casting Distorting Wake, returning the Master (Thus destroying the Shackles), Cobra and Griffin to their respective owner's hands. This gave Dan the opportunity to get some non-land permanents into play, but after a prolonged exchange that saw the Master buy Clegg a half dozen turns, Benefel was able to get a Rampant Elephant into play, which, combined with Clegg finally drawing into a mana clump, allowed Chris to attack with everything for the win, sending him to the finals against Canadian Matt Vienneau. 
 

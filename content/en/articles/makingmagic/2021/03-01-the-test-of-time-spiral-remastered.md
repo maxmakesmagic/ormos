@@ -128,7 +128,7 @@ The next big thing to tackle was Slivers. There were 43 new Slivers introduced i
 
 The next issue was to see which cards caused problems for Limited in original *Time Spiral* block. The general philosophy was not to sand off the rough edges too much. Part of the fun of *Time Spiral* block included some of the crazy cards you could get in Limited. One card in particular needed some attention. If you ever drafted full set *Time Spiral* block, you know which card I'm talking about.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprout+Swarm)](https://web.archive.org/web/20210301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm)
+[![](https://i.ormos.uk/63/f2/63f2ebd1e8a8f0b908c9d0edaa32581ec82add4decaa53fcd74a243446477e4c.jpg)](https://web.archive.org/web/20210301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm)
 
 [Sprout Swarm](https://web.archive.org/web/20210301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm) was a common creature from *Future Sight*. It was one of our mix-and-match cards that took nonevergreen named keywords that hadn't appeared in the same block and put them together. Convoke and buyback seemed like they would work well together (because buyback is an additional cost you can pay for with convoke), so I put them together on a card. It seemed cute and innocent when I designed it. The card would later go on to be a major problem in Draft, as it was near impossible to beat once it got going. (Once you created enough Saproling creature tokens, they started generating new creatures without any need for mana.)
 

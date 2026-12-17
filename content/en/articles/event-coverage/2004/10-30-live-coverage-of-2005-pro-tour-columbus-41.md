@@ -129,7 +129,7 @@ Nakamura's deck has a little bit of everything, quick beats, flexible removal, a
 
 But Randy pointed out something pretty poignant: Red Deck Wins is *not* the good guys. In 1998 we mostly hated Deadguy Sligh… besides [Fire](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)blast, modern Red Deck Wins plays many of the same cards that gave us fits! It is full of mistakes. [Jackal Pup](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup) and [Mogg Fanatic](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) are vastly overpowered red one-drops, and [Cursed Scroll](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) was once banned for being too good.
 
-![Pernicious Deed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pernicious+Deed)
+![Pernicious Deed](https://i.ormos.uk/49/96/4996b657b30ecacff0c75dce95da832a1220d13fdd57272918be747c553f7fdd.jpg)
 
 Randy offered up a different candidate for most noble deck: The Rock.
 
@@ -137,7 +137,7 @@ The Rock is in much the same situation as Red Deck Wins. It is a creature deck i
 
 Yet The Rock is the most represented deck in this year's Extended Pro Tour. The Rock is the kind of deck that puts its destiny in its controller's hands. It has the disruption to break up a combination deck, and the flexibility to work through many different situations. Unlike, say, a Reanimator deck, The Rock can dance around its opponent's most dedicated defensive cards, as well as remove almost any kind of permanent. 
 
-![Kokusho, the Evening Star](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kokusho%2C+the+Evening+Star)
+![Kokusho, the Evening Star](https://i.ormos.uk/70/d3/70d3428dd332ce2ac26fdc265d25ce43a074f70c021c9da1ca454e824a7c20b7.jpg)
 
 Perhaps the best thing about The Rock is that while it allows a careful master to play into difficult wins, it also punishes the careless. While a Red Deck can top that last burn spell after a catastrophic string of mistakes, and many other decks can luck into a win on the sheer strength of their combination pieces, The Rock has no such luxury.
 

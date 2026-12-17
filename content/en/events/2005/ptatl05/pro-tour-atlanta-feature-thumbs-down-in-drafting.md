@@ -139,7 +139,7 @@ Conventional draft wisdom states to never counter-draft. It just doesn't make se
 
 Thumbs down means one thing: take one for the team. Look, it is Yosei, the Morning Star and your teammate who is about to draft isn't playing white -- give Yosei the thumbs down and you won't have to worry about playing against Yosei, either. Shermans March did just that as Jon Sonne proudly showed off the white dragon in his sideboard.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/f_thumb.jpg"><br><i>Get to know this sign.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1d/5d/1d5dbf2a826ae204c6b583541f5f26a10c42f3ee6dcf074b3a9bf93826fde5a8.jpg"><br><i>Get to know this sign.</i></td></tr></tbody></table>
 
 In regular Booster Draft, you have a potential of seven different opponents while in Team Rochester Draft you know exactly who you will be playing. This fundamental difference is why so many players hate-draft in Team Rochester.
 

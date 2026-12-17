@@ -70,7 +70,7 @@ Take a walk down memory lane by downloading one of these classic matches from Pr
 *   [Pro Tour-Los Angeles](http://webcast.wizards.com/06charleston/sunday/lunch/wollpert_finkel4.zip): Jon Finkel vs. Worth Wollpert, Game 4 (36 MB zip)
 *   [Pro Tour-Houston 2002](http://webcast.wizards.com/06kobe/sunday/pthouston02_sf.wmv.zip): Rob Dougherty vs. Darwin Kastle (133 MB zip)
 
-![](http://www.wizards.com/sideboard/images/EN2006season.jpg)
+![](https://i.ormos.uk/6a/6a/6a6a7cf434f86f88556bfb2696c39779f4274994beed3b12bf9368f10ffe87e4.jpg)
 
 [**World Championships**](/en/events/2006/worlds06/mihara-dutch-crowned-world-champions) (Paris, France, Nov. 29-Dec. 3, 2006)
 
@@ -156,7 +156,7 @@ Daily Wrap-ups: [Day One](http://webcast.wizards.com/06honolulu/friday/honolulu_
 
   
   
-![](http://www.wizards.com/sideboard/images/EN2005season.jpg)
+![](https://i.ormos.uk/55/e2/55e2bf89e790ada82c42520fb762d3e6b92850aec5b77c646a03e63e49f47ef1.jpg)
 
 [**World Championships**](/en/events/2005/worlds05/worlds-2005-japans-crowning-achievement) (Yokohama, Japan, Nov. 30-Dec. 4, 2005)
 
@@ -298,7 +298,7 @@ Daily Wrap-ups (WMP): [Day Three](http://webcast.wizards.com/05nagoya/day_3/day_
 
 Daily Wrap-ups (WMP): [Day One](https://media.ormos.uk/32/52/32525575132a1ca19fa65796097892677ebe69718bc4549cc10b44b423a11ab1.mp4) (5.5 MB) | [Day Two](https://media.ormos.uk/b8/25/b825e3319c936c8b32885eb5e6456dd1f96221b2ceee2d442e6c0f85c823fcb0.mp4) (4.1 MB) | [Day Three](http://webcast.wizards.com/04columbus/day3/finals_wrap.zip) (5.3 MB)
 
-![](http://www.wizards.com/sideboard/images/EN2003_2004season.jpg)
+![](https://i.ormos.uk/74/76/7476590616d0384dd9ebac0e7bc921eab66e5e540f50367e9d3dd60a0c0dacca.jpg)
 
 [**World Championships**](/en/events/2004/worlds04/nuijten-nassif-dominate-worlds) (San Francisco, Sept. 1-5, 2004)
 

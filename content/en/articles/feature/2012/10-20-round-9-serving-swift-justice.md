@@ -65,7 +65,7 @@ render_recovery: []
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm8)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm8)
 
   
 [Denniz Rachid  
@@ -80,7 +80,7 @@ Gaudenis Vidugiris
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm10)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm10)
 
   
 [Frank Karsten  
@@ -98,7 +98,7 @@ Mihara was not overly confident of his draft deck. "No bombs," he lamented. His 
 
 Damo da Rosa's deck did have bombs, but might be a little less consistent, as he was splashing for two [Explosive Impact](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Impact)s and an [Annihilating Fire](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annihilating+Fire). Between those and his [Supreme Verdict](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), Damo da Rosa would be looking to dominate the long game, but would have to do so with much fewer creatures than Mihara. Mihara would most likely have to hope for Damo da Rosa to stumble if he wished to come out on top, this time.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r9_pv_mihara.jpg)
+![](https://i.ormos.uk/2d/4a/2d4a8d570add59c0dcc7cdb38f3a5efc2cc0357fafb9b8881610f0c7580fd19e.jpg)
 
 *Makihito Mihara's Selesnya army was consistent, but would it be enough to break through Paulo Vitor Damo da Rosa's Azorius deck, backed up with some explosive tricks?* 
 
@@ -112,7 +112,7 @@ Damo da Rosa considered Mihara's five untapped lands, but went for it anyway, su
 
 Mihara attacked back for 2 and dropped a [Seller of Songbirds](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seller+of+Songbirds). Damo da Rosa attacked Mihara to 12, his Knight Token trading with Mihara's Bird Token.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r9_pv.jpg)
+![](https://i.ormos.uk/b9/1e/b91ea5193406dc609635eb26055ba0249157576e8c7be4b4d7e7333faea77609.jpg)
 
 *Hall of Fame member Damo da Rosa is on guard and also ready to brawl.* 
 
@@ -130,7 +130,7 @@ While Damo da Rosa was unable to get any value out of his Drake, Mihara sent in 
 
 Damo da Rosa bounced the Longlegs with a [Voidwielder](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidwielder), but Mihara just recast it. Damo da Rosa had no play on turn seven, taking 5 from the Longlegs to fall to just 5 life. Mihara laid his cards on the table, literally, playing out the last two cards in hand, a pair of [Sunspire Griffin](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunspire+Griffin)s. Damo da Rosa just nodded, and overloaded a [Cyclonic Rift](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift) at the end of Mihara's turn, eliciting a chuckle from the Japanese player.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r9_mihara.jpg)
+![](https://i.ormos.uk/9f/33/9f331b3fb08eb1b95092f1ba62ef992fec2d005a606c24ca0a401bd659db3af6.jpg)
 
 *Mihara battles his way through some powerful Izzet effects.* 
 

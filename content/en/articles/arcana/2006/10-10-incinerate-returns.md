@@ -109,6 +109,6 @@ Incinerate has been getting a lot of attention thanks to [Selecting Tenth Editio
   
  
 
-The artists even included an animated file to tie the whole thing together. [Click here](https://www.wizards.com/magic/images/mtgcom/arcana1000/1181_incinerateanim.gif) to start it.
+The artists even included an animated file to tie the whole thing together. [Click here](https://i.ormos.uk/06/f6/06f6b61a034457a899e07824c23e0eca267fae7d90041eb253638c99d6e0ab5a.gif) to start it.
 
 Special thanks to Zoltan and Gabor for sharing their process with us. You'll get to see how it looks on actual *Tenth Edition* cards starting Summer '07. In the meantime, keep watching **magicthegathering.com** as more Selecting *Tenth Edition* final pieces arrive here at Wizards of the Coast.

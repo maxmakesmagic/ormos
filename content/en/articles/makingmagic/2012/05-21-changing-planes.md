@@ -183,7 +183,7 @@ The challenge of *Planechase 2012* was following up on the success of *Planechas
 
 **Kelly Digges**
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_KellyDigges.jpg)
+![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg)
 
 For a long time, [Kelly](https://web.archive.org/web/20120521000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=kelly%20digges) was the editor-in-chief on **DailyMTG.com**. I interacted with him frequently, but it was always about my column or strategies about what to preview or which theme week to run next. In Hollywood, there's a running joke that what every person in the town really wants to do is direct. Well, what Kelly really wanted to do was make **Magic** cards.
 
@@ -249,4 +249,4 @@ Until then, may you get some traveling in.
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/features/banners/PlanechaseArticleFooter_Top_01.jpg)![](http://wizards.com//mtg/images/daily/features/banners/PlanechaseArticleFooter_leftOfButtons.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/PlanechaseArticleFooter_Button01_Static.jpg)](https://web.archive.org/web/20120521000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/planechase2012edition/productinfo)[![](http://wizards.com//mtg/images/daily/features/banners/PlanechaseArticleFooter_Button02_Static.jpg)](https://web.archive.org/web/20120521000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/planechase2012edition/cig)![](http://wizards.com//mtg/images/daily/features/banners/PlanechaseArticleFooter_RightOfButtons.jpg)
+![](https://i.ormos.uk/4f/ab/4fab76de4926ce7ea39854e2d240f89421f9d7a65367509935f2713a713b0a92.jpg)![](https://i.ormos.uk/de/92/de92865fc4a543a8456f67b69b29124341f489f6eb81a0dc1756aa2d66e6941e.jpg)[![](https://i.ormos.uk/a4/1a/a41aefdd33f8961c1f881fbec8d2ce23cc06bbc17cf47a99be69bc91cac82e60.jpg)](https://web.archive.org/web/20120521000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/planechase2012edition/productinfo)[![](https://i.ormos.uk/f0/4c/f04cb0e57c70003ff892d693d34f44c41bba6a0aacc6fd61bc983651906aed17.jpg)](https://web.archive.org/web/20120521000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/planechase2012edition/cig)![](https://i.ormos.uk/40/6e/406e0a1c2e5155df8d7bdc6c363c5a5e8a1d2b3fceda499aba59cd5bd33a5972.jpg)

@@ -37,7 +37,7 @@ archive_source:
   sha256: e7d595dfde01a775ee12cdb434b4f62bb35edb5ec6d5c1adb85098c5ddd733a3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/699.jpg)*Zvi Mowshowitz vs. Frederico Bastos*
+![](https://i.ormos.uk/61/c8/61c8ab10a9819e18f23059aa212f36e3ee8dab81f6057f773cd2e859c593d02e.jpg)*Zvi Mowshowitz vs. Frederico Bastos*
 
 Going into this match, Frederico was probably feeling relatively confident, having a 2-0 record against the deck so far against Zvi and this writer in the Swiss. His u/b/r deck had done superbly to get to the Top 8, despite many top Pro Tour Players' opinions of Terminal Moraine in the deck, which can cause serious problems in the early game against a beatdown draw.
 
@@ -66,7 +66,7 @@ Despite loosing his only counterspells, the American then tore a Galina's Knight
  Sides in: 1 Tsabo's Decree, 3 Gainsay  
  The Decree, despite being a 6 mana spell, is reasonably good in this match up as the u/w deck has 7 Knights after boarding.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/705.jpg)*Frederico Bastos*
+![](https://i.ormos.uk/9d/9c/9d9c56a714e7079b427abba640e018db84cbc19ad639ab7f9b7c474c08d5f33a.jpg)*Frederico Bastos*
 
 **Game 2**
 
@@ -92,7 +92,7 @@ This time no one mulliganed, but Zvi managed to make a turn 1 Stormscape Apprent
 
 He chose to take the land and the Voice and played an island. The only creatures he had been attacking with up to this stage were his Apprentice and Acolyte, but they had already dealt 8 damage between them.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/706.jpg)*Zvi Mowshowitz*
+![](https://i.ormos.uk/92/c8/92c8a8d751ee5d0ee441c41fe70743f01848050386792ee08292703401873df6.jpg)*Zvi Mowshowitz*
 
 Frederico followed suit and cast his own main-phase Fact or Fiction which was Disrupted twice - but not countered - as he had 2 mana open - Zvi was just trying to cycle through his cards.
 

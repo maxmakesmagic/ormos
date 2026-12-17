@@ -171,7 +171,7 @@ Last week's question
 
 *Who are the only players to have defeated Kai Budde in Grand Prix top 8's?*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/MI00/756.jpg"><br><i>Kai almost always wins in the Top 8</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a2/fd/a2fdac3e9d7e6cb8994de5b4cc6178a429862d753b7c46924de73799239ed772.jpg"><br><i>Kai almost always wins in the Top 8</i></td></tr></tbody></table>
 
 In addition to a very impressive Pro Tour record, Budde has an equally impressive GP record. He has made Top 8 at GPs 8 times and won 5 of them. The only three players to ever take him down, were Craig Jones, Bram Snepvangers, and Nicolas Labarre. Budde's worst Top 8 finish was 3rd place in Grand Prix-Florence, where he lost to Snepvangers in the quarterfinals. His only two other losses were in the finals.
 

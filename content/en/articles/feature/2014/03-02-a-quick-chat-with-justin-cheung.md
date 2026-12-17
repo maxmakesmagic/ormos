@@ -69,7 +69,7 @@ So why did he choose to run Esper today? "I didn't really have a lot of time pre
 
 As we speak, Cheung laments that was not doing as well as he hoped and will keep his fingers crossed for a Top 32 finish today. Standing at 18 Pro Points, two more will propel him into Silver, granting him an invite for upcoming Pro Tour Journey to Nyx.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/justincheung.jpg)  
+![](https://i.ormos.uk/b4/d9/b4d92ee38919e948eaedac3df0992d36b6ddab50dfb0912bcd55bd84869d3020.jpg)  
 *Justin Cheung* 
 
 "I don't think I will be able to make it for Grand Prix Beijing, but I'm considering to go to Grand Prix Taipei if I can't win a PTQ here." I cheered him up a little by bringing up Pro Tour *Born of the Gods* and his face beamed with a radiant smile. "During the last round in Valencia, I drew the last match to lock in a Top 75 finish. It was a nice surprise to finish in exactly at 50th place!"

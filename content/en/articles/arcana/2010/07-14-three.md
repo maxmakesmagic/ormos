@@ -87,13 +87,13 @@ Okay, the question it actually raises is "What are each of those cards?" Because
 
 Well, that makes sense to abbreviate as "3". Sure.
 
-![Lightning Bolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
   
 
 Also logical. What *else* would a 3 that cost ![Red mana](/assets/mana/red.svg) mean?
 
-![Mana Leak](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
+![Mana Leak](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)
 
   
 

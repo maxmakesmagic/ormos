@@ -88,7 +88,7 @@ render_recovery:
   - Barbed Lightning
   occurrences: 45
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/r12fm2_1.jpg) Thomas Gundersen is the only undefeated player in the tournament and they're playing to decide who wins the table.
+![](https://i.ormos.uk/31/87/31878e6b81708e72832e80e66a5fc6d6dcdbda16af89c8e7b86b102f46eef143.jpg) Thomas Gundersen is the only undefeated player in the tournament and they're playing to decide who wins the table.
 
 ### Game 1
 

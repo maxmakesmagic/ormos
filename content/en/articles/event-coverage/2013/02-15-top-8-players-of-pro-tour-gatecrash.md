@@ -44,7 +44,7 @@ archive_source:
   sha256: 7f9f9ea8109208ef2b9d6805f8389c2ab2a8faec1173d7625e2b84f412ceaffd
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptgtc13/ben_stark.jpg)
+![](https://i.ormos.uk/a6/9c/a69c98b594ba8c68ae0c12df3c4c108c2e055350b0cb9c3697b481cc687ba0a2.jpg)
 
 ### Ben Stark
 
@@ -100,7 +100,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptgtc13/owen_turtenwald.jpg)
+![](https://i.ormos.uk/4b/33/4b3399d84624753c1add696f58b0f99345f96b985373fe7be9cefbc54e239cac.jpg)
 
 ### Owen Turtenwald
 
@@ -154,7 +154,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptgtc13/melissa_detora.jpg)
+![](https://i.ormos.uk/c7/a6/c7a658b55355563274ef95d8a4bea530ebce9afcfa6a5c522ccf0773b823a079.jpg)
 
 ### Melissa DeTora
 
@@ -209,7 +209,7 @@ render_recovery: []
 * * *
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptgtc13/joel_larsson.jpg)
+![](https://i.ormos.uk/0c/17/0c17588d6cab5ae2bbb554930eccbc2b997255bc1bd5c6e5c6066d1630b54e5d.jpg)
 
 ### Joel Larsson
 
@@ -264,7 +264,7 @@ render_recovery: []
 * * *
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptgtc13/gerry_thompson.jpg)
+![](https://i.ormos.uk/7c/c4/7cc4e204fbee6c5e3dbaf351d8f4d4be71639b6f46159511a3252e71bd865257.jpg)
 
 ### Gerry Thompson
 
@@ -320,7 +320,7 @@ render_recovery: []
 * * *
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptgtc13/tom_martell.jpg)
+![](https://i.ormos.uk/49/3a/493a83f38af04408c6527cefb2f4045907b8c6c102955816dcadfada8627291c.jpg)
 
 ### Tom Martell
 
@@ -375,7 +375,7 @@ render_recovery: []
 * * *
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptgtc13/eric_froehlich.jpg)
+![](https://i.ormos.uk/94/27/94279bae3bb17bcb3a37e0c7416e728811d3c9810cf67ee71a51e67a8e5c605d.jpg)
 
 ### Eric Froehlich
 
@@ -430,7 +430,7 @@ render_recovery: []
 * * *
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptgtc13/stephan_mann.jpg)
+![](https://i.ormos.uk/6e/a5/6ea57cc9afab778a4802b112161e8af16fb52f3d50b7ddb7b78240c9137bad2f.jpg)
 
 ### Stephen Mann
 

@@ -393,7 +393,7 @@ render_recovery:
 
 Featuring two colorful personalities, this match promised to be entertaining. The festivities started right off the bat with a friendly argument over which table to sit at in the feature match area, with both players just sitting down at their preferred tables and staring across the area at each other. A coin flip later and we were ready for action.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptlon05/fm4_gadiel_rietzl.jpg"><br><i>After arguing about seats, Gadiel and Paul got down to business.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ec/a2/eca250cd214f0f5264a03288c6ae36aea0da4bac5a3755267742d55f130a863a.jpg"><br><i>After arguing about seats, Gadiel and Paul got down to business.</i></td></tr></tbody></table>
 
 For this draft, Paul Rietzl ended up with a 19-land special that sports a lot of power but is all over the map in terms of focus. As I walked by him in the deckbuilding area, he gestured me over, saying, "Look at this deck I drafted. It's all over the place! Those spells are my whole deck; it's got no idea what it wants to be. Beatdown, control, who knows what's coming out of this each game." Staring a bit at his deck's super-sized helping of mana, he could only smile. "Humphreys would be proud."
 
@@ -503,7 +503,7 @@ Here's how the decks shaped up:
 
 Rietzl started off quick with Sakura-Tribe Scout followed by Kitsune Loreweaver, but his draw went from aggressive to anemic when he missed his land drop on turn three, having to settle for a Child of Thorns. Turn four he played out Orochi Leafcaller and still had no land. Gadiel smirked at Paul's army of dorks and let out a less-than-genuine "wow" at the creature assortment he faced. Paul grimaced, pleading, "tell me you're missing this land drop. I'm playing 19 land, and I'm not kidding." 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptlon05/fm4_rietzl.jpg"><br><i>Rietzl struggled to find land.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/83/62/836260417205a37ffe13a62c6296ab2c0662a9d721872668fd32955b00fcc5cd.jpg"><br><i>Rietzl struggled to find land.</i></td></tr></tbody></table>
 
 A couple turns later Paul finally managed to find land No. 3 and push Budoka Pupil into play, but his swarm of tiny beaters was seriously overmatched by Gadiel's team of double-white Shinen and Kami of Tattered Shoji, which kept swinging in backed up by Moonlit Strider. At one point it looked like Paul might stabilize when Honden of Seeing Winds came into play. Gadiel's team came in again, wiping out several of Paul's creatures, but Paul had one out left: if he could pull lands on both his draws that turn he could use the Scout to get both in play, use the Leafcaller for extra white, and smash out a phenomenal Myojin of Cleansing Fire. 
 
@@ -517,7 +517,7 @@ This one started with a mulligan for Gadiel on the draw, but it was Paul making 
 
 The best Gadiel could do was swing for one a turn with Kami of the Waning Moon. Paul continued ripping land, going straight to eight mana with just one more miss, at which point he dropped out the mighty Myojin of Cleansing Fire. Myojin blew up the rest of the world and was joined by two new friends, but Gadiel had Death Denied to return his entire team to hand and start getting it back into play. However, Paul swung in and absolutely devastated his opponent's board with Charge Across the Araba for four, wiping out most of Gadiel's team (again) and dealing 8 damage to his life total as well. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptlon05/fm4_gadiel.jpg"><br><i>The Pro Tour-Philadelphia champ had reason to smile again.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6c/0b/6c0b19f12404b23b83225442ffc4dcd41e33ca94bb4816cc9445e38c60d1599b.jpg"><br><i>The Pro Tour-Philadelphia champ had reason to smile again.</i></td></tr></tbody></table>
 
 Incredibly, Gadiel wasn't out, despite basically having all but one of his team wrathed away twice. He stabilized at a perilous 1 life with the help of Kabuto Moth and Split-Tail Miko, and began pumping out solid creatures while Paul's deck stalled completely. 
 

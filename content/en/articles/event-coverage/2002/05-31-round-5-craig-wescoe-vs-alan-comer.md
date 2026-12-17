@@ -44,7 +44,7 @@ archive_source:
   sha256: 72217f715c18a5e526d4a149ba26320bb9772985ab57c8bdaf7a89cc40a4ce92
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a917.jpg)
+![](https://i.ormos.uk/48/1c/481c11b8a2fc2f67c9d4b242df45ec41e080fc16535ffe0bc42a836fe8c4d827.jpg)
 
 Tennessee's Craig Wescoe qualified for Nationals the day before – during the "US Open" or "meatgrinders." He took his "Psychatog + Red" deck to a 6-0 record yesterday, but is only 2-2 with it so far in the main event.
 
@@ -56,7 +56,7 @@ Wescoe Fact or Fictioned in his main phase for some land and a second FoF, calli
 
 Comer took advantage of Wescoe tapping out to Edict away the Familiar. Comer then Fact or Fictioned himself, netting Dromar's Charm and a backup FoF of his own. Both players FoF'ed again, setting up for some long fights later on.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a919.jpg)
+![](https://i.ormos.uk/1a/28/1a285ad5056c995a3a2fa85de644f58bbb3280d3baf28b1ccdbdea01d861c9ff.jpg)
 
 One such fight was picked when Wescoe played a Psychatog. Comer wanted to off it with Chainer's Edict, but Wescoe had a Repulse waiting. Comer said, "Um, no," and Counterspelled it, Wescoe cast Circular Logic, but Comer had the trump – Dromar's Charm.
 
@@ -70,7 +70,7 @@ With only three cards in hand, Wescoe looked to be vulnerable to a Comer Gerrard
 
 Comer 1 – Wescoe 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a918.jpg)
+![](https://i.ormos.uk/f8/b8/f8b85d234340dd96f4a6171603f324b13adee928699f50857c7ba7e7349f7e55.jpg)
 
 Game 2 was not exactly one for the ages. Comer was stuck on two Coastal Towers and had to discard a few times while Wescoe was developing nicely with two Nightscape Familiars and some very cheap Fact or Fictions. Comer eventually drew two more land, but Wescoe was so ridiculously ahead. A third Familiar and a Psychatog joined the party, and Wescoe's seven-card hand scared Comer into scooping.
 

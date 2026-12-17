@@ -117,7 +117,7 @@ Life
 
 Cards in Hand
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misdirection)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misdirection)
+[![](https://i.ormos.uk/72/54/72547e52dbb0bc7b69593b3515abfd11e9a1f25937ec650365973b02ef359ff1.jpg)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misdirection)
 
 **What's in This Category:** These are cards where you can reduce the cost of your spell by discarding one or more cards from your hand. The *Alliances* "[pitch spells](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=+%5Bexile%5D+%5Bhand%5D+%5Brather%5D&set=+%5B%22Alliances%22%5D)" were the first to play around in this space. These spells allowed you to exile a card in your hand as an alternative cost to playing the card. *Mercadian Masques* and *Coldsnap* would go on to explore other effects with pitch cards, with [the *Coldsnap* cycle](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=+%5Bexile%5D+%5Btwo%5D&set=+%5B%22Coldsnap%22%5D) requiring the exiling of two cards on spells with bigger effects.
 
@@ -133,7 +133,7 @@ Revealing Cards in Hand
 
 Sacrifice Permanents on the Battlefield
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireblast)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast)
+[![](https://i.ormos.uk/26/f5/26f5d045ae87182a1c16b69a80422abb33e07938f430804657dd2f78260aaba0.jpg)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast)
 
 **What's in This Category:** This subset requires the sacrifice of one or more permanents to lower the mana cost. That could be land—like *Vision*'s [Fireblast](https://web.archive.org/web/20140721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast), creatures—like *Mercadian Masques*'s [Delraich](https://web.archive.org/web/20140721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delraich), or artifacts—like *Shards of Alara*'s [Salvage Titan](https://web.archive.org/web/20140721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salvage+Titan). Sacrificing Mountains was the alternative cost for red in *Mercadian Masques*.
 
@@ -141,7 +141,7 @@ Sacrifice Permanents on the Battlefield
 
 Return a Permanent to Owner's Hand
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gush)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush)
+[![](https://i.ormos.uk/67/36/67363fe16c04dd4f523859287404efb0ad5b980d615016666d6a0bf0423cbdee.jpg)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush)
 
 **What's in This Category:** This category is a lighter version of the last category. Instead of sacrificing your permanents, you instead return them to your hand to lower the cost. This was blue's alternative cost in *Mercadian Masques* and led to famous cards like [Gush](https://web.archive.org/web/20140721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush) and [Daze](https://web.archive.org/web/20140721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze).
 
@@ -157,7 +157,7 @@ Tap Permanents on the Battlefield
 
 Possession of Permanents on the Battlefield
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frogmite)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)
+[![](https://i.ormos.uk/a7/49/a749b9902b6f1d0b48c62a03799c10075791a78ee8052e2d86220b7f3910b639.jpg)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)
 
 **What's in This Category:** This category has its mana cost lowered by things of a chosen type being on the battlefield (or in other zones). Players probably best know this subset from the mechanic [affinity](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=+%5Baffinity%5D). In *Mirrodin* block, there was affinity for artifacts and affinity for basic land types, but the mechanic can work with any permanent subset.
 
@@ -205,7 +205,7 @@ Future Draws
 
 Future Steps/Phases/Turns
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time%20Vault)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time%20Vault)
+[![](https://i.ormos.uk/f3/54/f354f4d5df286d9ca8ac47772ba870c971f89bcf318daefe54443c830a50fb51.jpg)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time%20Vault)
 
 **What's in This Category:** As long as we're playing around with giving up things you don't have yet, why not steps, phases, and turns? [Time Vault](https://web.archive.org/web/20140721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Vault) from Alpha demonstrated that future turns was a commodity to be spent.
 
@@ -245,7 +245,7 @@ Miscellaneous
 
 Combinations
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force%20of%20Will)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force%20of%20Will)
+[![](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force%20of%20Will)
 
 **What's in This Category:** This final category really isn't its own category but rather the joining together of two or more of the above categories. For instance, *Alliances*'s [Force of Will](https://web.archive.org/web/20140721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) requires both a life payment and a card payment. *Magic 2011*'s [Demon of Death's Gate](https://web.archive.org/web/20140721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demon+of+Death%27s+Gate) requires paying life and sacrificing creatures. Any category that we can do can be combined with another category to make even more cards.
 

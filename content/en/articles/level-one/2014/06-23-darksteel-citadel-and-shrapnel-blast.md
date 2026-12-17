@@ -248,9 +248,9 @@ There were lots of cool and fun tricks that Josh could accomplish with his deck.
 
 Both [Solemn Simulacrum](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) and [Sensei's Divining Top](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) boasted interactions that, if not [card advantage](https://web.archive.org/web/20140623000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/lo/286), would help curb the extra cost on [Shrapnel Blast](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast). When you sacrificed [Solemn Simulacrum](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), you would of course draw a card. But [Sensei's Divining Top](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) took a little more intent.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn%20Simulacrum)
+![](https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s%20Divining%20Top)
+![](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)
 
 You could tap [Sensei's Divining Top](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) to draw a card, and then in response sacrifice it to [Shrapnel Blast](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast). Your [Sensei's Divining Top](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) would go to the graveyard instead of the top of your library…but you would still get to draw a card!
 

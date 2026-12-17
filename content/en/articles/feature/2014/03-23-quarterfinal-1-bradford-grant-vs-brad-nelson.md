@@ -91,7 +91,7 @@ The move backfired slightly as Nelson was able to make use of the otherwise dead
 
 Now with plenty of mana and plenty of cards, both players settled in to the patient game of back and forth and hitting land drops that control mirrors usually became. Both had plenty of dead cards, but they each could throw some haymakers—or counter them—as well.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/qf_grant.jpg)  
+![](https://i.ormos.uk/0b/a0/0ba0d4fc54eb5d56890a87a60a82949c940fb646dabbf88652f6c7d8650c2f43.jpg)  
 *This picture of Bradford Grant was taken approximately 14 years ago, during the middle of game one. All times approximate.* 
 
  
@@ -136,7 +136,7 @@ This time it was Nelson's turn to start disrupting Grant's plans, stripping a [T
 
 On four mana, both players resolved a Jace, and with lands plentiful again it looked like we were settling in for another back and forth match much like the first game. Jaces resolved, [Sin Collector](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector) felt a [Dark Betrayal](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal), and long pauses interspersed brief flurries of action.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/qf_nelson.jpg)  
+![](https://i.ormos.uk/f0/d8/f0d8807e82ad59c7879168506b80a7d5377b994f3d70fee5948c87987b7b9361.jpg)  
 *Nelson might have been bruised and bullied out of game two, but his parade of [Jace, Architect of Thought](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought)s put him in the driver's seat midway through the crucial third game.* 
 
  

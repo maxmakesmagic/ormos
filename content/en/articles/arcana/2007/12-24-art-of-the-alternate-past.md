@@ -75,7 +75,7 @@ Similarly, these two durable rare flyers share an intentionally similar composit
 
 It’s not just the art of *Planar Chaos*’s timeshifted cards that look back in time for inspiration. Note how Jim Nelson’s [Ana Battlemage](https://web.archive.org/web/20071224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ana+Battlemage) has the same kind of barklike skin covering as Matt Cavotta’s [Anavolver](https://web.archive.org/web/20071224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anavolver).
 
-![Ana Battlemage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ana+Battlemage)
+![Ana Battlemage](https://i.ormos.uk/a4/e5/a4e5e0e2a3db24506e906e610caba54b0ec716adc9c2d130dd9f17ea49ffa65d.jpg)
 
 ![Anavolver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anavolver)
 

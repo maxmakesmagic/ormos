@@ -44,7 +44,7 @@ archive_source:
   sha256: 34faafd6a5843d0a77427638e517913058cd3d4e71cfa32c920022e898a21353
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/T8OrmerodPose.jpg)**Name:** John Ormerod  
+![](https://i.ormos.uk/c8/04/c804828fe80a62ba672e202364f8641e1a6ed563db9bdb779d4f740d1058c48d.jpg)**Name:** John Ormerod  
 **Age:** 30  
 **Location:** London, UK  
 **Occupation:** Computer programmer  

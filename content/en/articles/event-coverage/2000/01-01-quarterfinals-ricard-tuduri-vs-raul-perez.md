@@ -51,7 +51,7 @@ render_recovery:
   - jftavira@yahoo.es
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/862.jpg) So here we are, 9:40 in the evening and beginning the quarterfinals of GP Valencia. Ricard Tuduri, who qualified first after the Swiss portion of the tournament, faced Raul Perez. They are both Spanish players and they know each other, so the feeling was like a party, a kind of game between friends that are not playing in a professional tournament. 
+![](https://i.ormos.uk/f0/00/f000fef44d0a314f720cceeb0c271b5c6ed9e3e53a19b01ab18dbc5c5ee799ca.jpg) So here we are, 9:40 in the evening and beginning the quarterfinals of GP Valencia. Ricard Tuduri, who qualified first after the Swiss portion of the tournament, faced Raul Perez. They are both Spanish players and they know each other, so the feeling was like a party, a kind of game between friends that are not playing in a professional tournament. 
 
 Ricard Tuduri was using his lucky charms (a wooden frog and a foil Blinking Angel) while Raul Perez used no charms but the force! Soon they would continue the never-ending fight between mages. 
 

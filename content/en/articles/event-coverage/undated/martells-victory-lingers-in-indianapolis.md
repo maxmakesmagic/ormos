@@ -1313,7 +1313,7 @@ Kenny drew and passed, then Tom untapped. Jace went to 11, and it was almost tim
 
 Kenny drew a [Brainstorm](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), which flipped his Delver, and was then able to cast a [Tarmogoyf](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). Tom attempted to activate Jace's ultimate, but Kenny had the [Stifle](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle)! A [Stifle](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) for Jace's ultimate!
 
-![Stifle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stifle)
+![Stifle](https://i.ormos.uk/4c/15/4c15f78b29b0c861e46d4aa270e6ad48d699bd5b649b6d98cfc4dcb4e784b2ea.jpg)
 
 Tom had to simply cast a [Swords to Plowshares](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) on Kenny's [Tarmogoyf](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), putting Kenny up to 27 life. Tom then cast another Jace, then Fatesealed Kenny again. The cycle began anew!
 
@@ -1345,7 +1345,7 @@ The namesake card from the most consistent combo deck in Legacy, [High Tide](htt
 
 ### 4.) Brainstorm
 
-![Brainstorm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
+![Brainstorm](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)
 
 Speaking of library manipulation, it is hard to talk about Legacy without mentioning this card. Something like 75% of the decks in the field run the maximum number of [Brainstorm](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)s. Luis Scott-Vargas said that playing four foil [Brainstorm](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)s was the main reason he wanted to come play Legacy this weekend.
 
@@ -1361,7 +1361,7 @@ In any case, whether you are for or against Mystic's inclusion in decks in Legac
 
 ### 2.) Tarmogoyf
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
 Sure, Threshold has new toys. [Delver of Secrets](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) is a pretty cool card when you can manipulate your deck with [Sensei's Divining Top](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), [Brainstorm](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), and [Ponder](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder). [Snapcaster Mage](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) does some fun things when your goal is to put a bunch of cards into your graveyard. [Thought Scour](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour) is a [Mental Note](https://web.archive.org/web/20220702091230/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note) that can ruin things for opponents!
 

@@ -111,7 +111,7 @@ render_recovery:
 ---
 So I look up and down the first few tables after the Constructed portion of U.S. Nationals, looking for someone who's drafting skills should be well honed so as I might get to learn something as well as the rest of you guys.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/d_chambers.jpg"></div><div><i>Adam Chambers went into the draft 3-0.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/61/ac/61ace4e9dce5cbdfb066bfe1b0f0e6f7695ea5d728e513909027522b1aa91800.jpg"></div><div><i>Adam Chambers went into the draft 3-0.</i></div></td></tr></tbody></table>
 
 The person amongst the 3-0 pods whom I most respected was Adam Chambers, who appeared in the finals of Pro Tour-Atlanta (Team Limited) - which was the last time any Americans made the finals of a Limited event so it seemed like a good choice. He had come off of a nice 3-0 with Tooth and Nail, which he claimed never to have played a game with, but apparently the deck is just retarded and can't be beat.
 
@@ -219,7 +219,7 @@ This is the main deck that he decided to play in the end after about 30 seconds 
 
 So his deck isn't too hot but it doesn't seem like there is much more he could have done. Black was obviously the best colour for him to be in, as the fourth-pick Kiku shows, and also the fifth-pick Clutch in pack 3, he was just very unlucky that there were no powerful black cards opened in pack 3 by the guys seated in all four spaces to his right. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/d_chambers2.jpg"></div><div><i>Chambers opted for the Teller over the Moth.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/07/25/072565de53d4f68ca87f58afed12713eec274e089d80658ee15796b11ae298e2.jpg"></div><div><i>Chambers opted for the Teller over the Moth.</i></div></td></tr></tbody></table>
 
 When I asked him about his first pick of Teller over Moth, he said that he only ever likes to draft white when he is white-red, and he genuinely thinks that Teller is the better card. I have seen many pros do that this weekend and in fact the guy on his right made the exact same pick in this draft, which kind of screwed him a bit, as is evident in the draft analysis. 
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r11_fujitaderosa.jpg)*藤田とDe Rosaが対決*
+![](https://i.ormos.uk/95/08/9508c0ff6990b83f98e64987844e44b646574d63cd45c770734bb492ad424f4c.jpg)*藤田とDe Rosaが対決*
 
 このラウンドでは躍進著しい日本勢の中にあって、今やベテランとなった感のある**藤田 修(京都)**の戦いに注目しよう。
 
@@ -76,7 +76,7 @@ render_recovery:
 
 やっとこさ、これでトークンには苦しめられずに済む、と思った矢先にDe Rosaが見せたのは。
 
-![Overwhelm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overwhelm)
+![Overwhelm](https://i.ormos.uk/b0/bc/b0bce51dfb0e1462d40969c025fa89576879d98d8f193bcc16f9caad73e0cc42.jpg)
 
 《圧倒/[Overwhelm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelm)》
 

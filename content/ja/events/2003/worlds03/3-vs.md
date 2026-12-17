@@ -261,7 +261,7 @@ render_recovery:
   - Flamewave Invoker
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a557.jpg)
+![](https://i.ormos.uk/82/10/821017c5394a95903f54950717d6613b6383429182462dd89c668671a8c9ab31.jpg)
 
 決勝ラウンドに勝ち進むためには、上位2チームに食い込まなければならない。そうなると、日本代表はここから先を2勝した上で...フィンランド、アメリカ、フランスの勝敗の行方を見守るしかないのだ。
 
@@ -292,7 +292,7 @@ render_recovery:
 
 なぜなら、《クローサの拳カマール/Kamahl, Fist of Krosa》と《貪欲なるベイロス/Ravenous Baloth》を大塚の開封したパックと藤田自身のパックから連続して入手しており、最後の最後のスカージでも《包囲攻撃の司令官/Siege-Gang Commander》をピック。かなりゴージャスな赤緑デッキを仕上げたのだ。
 
-![](http://www.wizards.com/sideboard/images/worlds03/a559.jpg)
+![](https://i.ormos.uk/c4/c6/c4c614d12e1242e42a16b3935afcb9bc1c13910a8c75c73ef4d64bd6b2837b13.jpg)
 
 また、3体の《スカークの匪賊/Skirk Marauder》にはじまってクリーチャー基盤も除去も優秀なラインナップが揃っており、対するWallsのデッキは普通のクオリティだった。
 

@@ -168,9 +168,9 @@ Vorel of the Hull Clade is a casual powerhouse. My group should expect to see me
 
 1: [Seedborn Muse](https://web.archive.org/web/20130409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse) should also be included among the creatures that are better with Vorel of the Hull Clade. The reason I didn't mention it is because [Seedborn Muse](https://web.archive.org/web/20130409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse) makes anything that taps better. This group of permanents is almost limitless. If I were to mention it every time I'm talking about a card that taps for an activated ability, then we could safely change the name "Serious Fun" to "The [Seedborn Muse](https://web.archive.org/web/20130409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse) Connection." From now on, if a card taps to do something more than just attacking, assume that I mentioned [Seedborn Muse](https://web.archive.org/web/20130409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse). [(return)](#1b)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Top.jpg)
 
@@ -184,7 +184,7 @@ Vorel of the Hull Clade is a casual powerhouse. My group should expect to see me
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/orzhov_02.jpg)
 
-![Bruce Richard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_brucerichard.jpg)**Bruce Richard**  
+![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  
 [Email Bruce](https://web.archive.org/web/20130409000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Bruce%20Richardamp;amp;headline=%5BDouble%20Your%20Pleasure;%20or,%20Alex,%20I%27d%20like%20to%20buy%20a%20Vorel.%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20130409000000/http://staging.wizards.com/Magic/Magazine/Archive.aspx?author=Bruce%20Richard)  
   

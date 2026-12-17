@@ -44,7 +44,7 @@ archive_source:
   sha256: 4b030c6b43e7480bece57f0feb6781539d958ab66258c646b4443f62a0f8f427
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/964.jpg)*Zvi Mowshowitz*
+![](https://i.ormos.uk/70/bc/70bca89afa4726ecd410cccde757e41610f3870a2fc4c70baf5aee6859d7965c.jpg)*Zvi Mowshowitz*
 
 The quarterfinals of the Masters Series started during a torrential downpour. The sound of rain drumming on the roof was almost enough to drown out the noise of the crowd, but the rain relented while the players were shuffling, and only the odd peel of thunder disturbed the players' concentration.
 
@@ -66,7 +66,7 @@ Two turns away from death, on six life, the American finally drew a Fact or Fict
 
 Markus had another Void however, which removed the Hippo and put Zvi back in deep trouble. His next draw was Worldly Counsel. This netted him a five-card Allied Strategies. The Strategies were very kind to Zvi, and gave him two Dromar's Charms, as well as a Restock.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/696.jpg)*Zvi Mowshowitz vs. Markus Bell*
+![](https://i.ormos.uk/e9/5f/e95f9d8082064c3a23c9a189cd34c4237a8878355b5bc52e77fc15bee2ca2459.jpg)*Zvi Mowshowitz vs. Markus Bell*
 
 When Bell attacked Mowshowitz used one of the Charms to gain five life and tie the life totals at seven life each. Zvi was in firm control though, with seven good spells in his hand after a Restock. Markus played a Crypt Angel but he only had enough mana to attack with one creature anyway. He then attempted a second Plague Spitter, which he needed as it appeared he would otherwise die to his own Spitter, but it made his play of Crypt Angel look rather silly since it would immediately die.
 

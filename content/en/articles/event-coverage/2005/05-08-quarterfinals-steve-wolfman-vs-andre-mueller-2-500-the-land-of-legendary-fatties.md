@@ -54,7 +54,7 @@ render_recovery:
 ---
 "My opponent is trying to make it easier on all of you -- he's only running two [Sensei's Divining Top](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)s," said Steve Wolfman, commenting about how long each of the untimed quarterfinals might take and the toll it would wreak on the writing and judging staff. This happened while we were still waiting for Mueller to show up in the Feature Match area, since Andre needed to track down a couple of cards to make sure his sleeveless deck was unmarked.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/qf4_1.jpg)*The affable Mueller entertained the table.*
+![](https://i.ormos.uk/4f/eb/4feb7451bfd026ab95b720b565ba0b964f9ad85d140947f13d4f16802fd1a729.jpg)*The affable Mueller entertained the table.*
 
 Wolfman told Mueller that because he was a little late getting to the table he had received a game loss. Mueller's eyebrows shot up briefly before he just laughed it off. 
 
@@ -80,7 +80,7 @@ Both players kept their hands, Mueller starting the action with a turn-two [Umez
 
 He put the Hokori back on top, cast [Kitsune Blademaster](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Blademaster) and passed the turn. On Wolfman's turn he played [Time of Need](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) for Yosei and then cast a Jitte of his own, clearing the board of Toshiro's Pointy Sticks. With Wolfman tapped out, Mueller took the opportunity to cast Hokori, giving him four power of beats on the board and a one land advantage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/qf4_wolfman.jpg)*Wolfman fell in a deep hole early in the match.*
+![](https://i.ormos.uk/ac/44/ac4431d1cec3863443346a74cfc558a3e4e2063968639002182a10c122717977.jpg)*Wolfman fell in a deep hole early in the match.*
 
 Two untap steps later, a previously cast [Genju of the Cedars](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Cedars) came online for the Wolf, effectively shutting down Mueller's attack steps until the German decided Hokori was expendable. [Kitsune Blademaster](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Blademaster) got in there for two in the meantime, as Wolfman decided not tapping out under the legged Winter Orb was worth taking the two damage. 
 
@@ -98,7 +98,7 @@ Between games, Mueller entertained us with his ability to recite some flavor tex
 
 "You know what's more fun and more profitable than winning Prereleases?" interjected as Mueller segued this way and that. "Playing in Type One tournaments. I look forward to at least bettering wherever I end up here when I play in Rochester in June.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/qf4_mueller.jpg)*Mueller was up a quick two games.*
+![](https://i.ormos.uk/f7/2a/f72adb4581bf5b692cee976388ab6dd2c91ad2bad2475bd2fe79b7d692a6f190.jpg)*Mueller was up a quick two games.*
 
 "Type One is crazy in Europe as well. Have you seen that Paris tournament that Wizards is giving next weekend? The prizes are ridiculous!"
 
@@ -120,7 +120,7 @@ Mueller 2, Wolfman 0
 
 Wolfman's only response was a brief roll of the eyes, as Andre was clearly enjoying himself. Mueller's start may have been a bit slow, but his hand was filled with gas, and a third land combined with [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) set him up to play out any of the white legends in his hand or [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction). 
 
-![Genju of the Cedars](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genju+of+the+Cedars)
+![Genju of the Cedars](https://i.ormos.uk/ec/6f/ec6f68a0461b3a2891278b188fbb04981d4f108c22c70854e681f78cc8f11550.jpg)
 
 Wolfman's [Sakura-Tribe Elder](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) picked up a Jitte and bashed for one, but the far more important thing was that the pointy stick gained some counters. [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) from Mueller named [Final *Judgment*](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment), finding two of them to the removed from game pile as Andre picked apart Steve's deck looking for the third while checking Wolfman's sideboarding tactics. [Genju of the Cedars](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Cedars) and the Elder brought the beats on the next turn, doing nine to the German and dropping him to 10. 
 
@@ -136,7 +136,7 @@ This game threw a curveball into the normal proceedings of this match, as Muelle
 
 Turn three brought no extra land for either player, and now the race was on to see who could pull out of their mana screw first. [Time of Need](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) for his own North Side plus a [Forest](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) was the play for Wolfman, while Mueller finally found his third land and cast [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach). Oddly enough, at this point in the match Wolfman had still not cast a [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), providing at least a partial explanation for why he was down in the match. 
 
-![Hokori, Dust Drinker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hokori%2C+Dust+Drinker)
+![Hokori, Dust Drinker](https://i.ormos.uk/1e/65/1e65570053ee065e814ef0d51a5f2c73c528e190de0e82c62198b9f3cbe5dbda.jpg)
 
 [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) from Mueller landed a huge blow to Wolfman's chances, stealing two North Sides from his hand while revealing Hokori and Yosei. Hokori came into play for Wolfman and grabbed a Jitte, but [Wear Away](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+Away) made that sort of nonsense disappear. Mueller was forced to discard a [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) while waiting for enough lands to untap to cast the fat in his hand, but a two-point clock was nothing to worry about. Yet.
 

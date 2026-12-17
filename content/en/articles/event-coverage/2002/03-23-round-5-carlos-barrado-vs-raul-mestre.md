@@ -44,7 +44,7 @@ archive_source:
   sha256: 59a9c1dbed533c16d2e0b472012a8a5bf7b70f708ecd197129ab084cd451d8a3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a963.jpg)Both players seemed to know each other as they spoke as old friends.  
+![](https://i.ormos.uk/ef/1d/ef1d58235696f8a0e91f1873464a2e9cdb3678e316c4e01b66576997d687673b.jpg)Both players seemed to know each other as they spoke as old friends.  
  Carlos Barrado won Grand Prix Madrid some time ago with a Necro-Donate deck, while Raul Mestre made Top 8 at Grand Prix Valencia. Both are Spanish top players meeting at the feature match table.
 
 ### Game 1
@@ -68,7 +68,7 @@ This time Mestre opted for the mulligan going down to six cards.
 
 He started by dropping a [Forest](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and a [Diligent Farmhand](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diligent+Farmhand), that stroke next turn. Carlos on the other hand played an [Aquamoeba](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) to stop the little farmer only to see Raul sacrificing it to get the swamp he needed. After a Chainer's edict Raul played an [Aven Windreader](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Windreader) to start the hostilities. Without any better answer Carlos replayed his [Aquamoeba](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) after having played [Morgue Theft](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morgue+Theft). A [Nantuko Disciple](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Disciple) joined Mestre's forces but left not much later with a [Crippling Fatigue](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Fatigue).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a964.jpg)When Mestre used his creature's ability his opponent wasted it away. In retaliation Mestre flashbacked a [Chainer's Edict](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict) to clean up the board.  
+![](https://i.ormos.uk/26/28/2628262d887171432a1364b763fd30afcf66331f3451246d12d1de345a78883e.jpg)When Mestre used his creature's ability his opponent wasted it away. In retaliation Mestre flashbacked a [Chainer's Edict](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict) to clean up the board.  
  An [Anarchist](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchist) on Carlos's side seemed to be unanswered since Raul kept drawing land.
 
 A freshly cast Lavamancer got hit by [Patriarch's Desire](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Desire) leaving the [Anarchist](https://web.archive.org/web/20020323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchist) to continue beating Mestre. 

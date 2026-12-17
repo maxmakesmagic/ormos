@@ -230,7 +230,7 @@ However, Yukuhiro makes up for said shortcoming with the full set of [Ultimate P
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonlord+Silumgar)](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 ![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_Yasooka.jpg)  
 *Shota Yasooka*

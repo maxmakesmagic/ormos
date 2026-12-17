@@ -58,7 +58,7 @@ From then on, Gerry Stahl did not get any more damage in. [Tezzeret](https://web
 
 Gerry Stahl 0 – 1 Florian Pils
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/fm11_gerry_stahl.jpg"></div>&#10;&#10;			<div><i>Gerry Stahl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/49/29/492988a234bcb080e8f8c1a6bcd30a02786750c96722dc15b9593c48ad89fec1.jpg"></div>&#10;&#10;			<div><i>Gerry Stahl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Two
 
@@ -74,7 +74,7 @@ Then Stahl tapped three mana and went to play a spell, but he caught himself at 
 
 Gerry Stahl 1 – 1 Florian Pils
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/fm11_florian_pils.jpg"></div>&#10;&#10;			<div><i>Florian Pils</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/97/d5/97d54604ac58390017c2c0cd9a8372a5a6c23489886411a54b247eaa49e2f564.jpg"></div>&#10;&#10;			<div><i>Florian Pils</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Three
 

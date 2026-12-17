@@ -143,7 +143,7 @@ The cards that are left now are the cards that I think would actually be playabl
 
 The correct pick definitely comes from that selection in my opinion. Before I tell you which I'd go for let's get a couple of other opinions:
 
-> ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptsd04/fin1_3.jpg)
+> ![](https://i.ormos.uk/57/22/5722a4dfcaaef5986b142ed7ab8f40e33d8aba8fd4ed6d682a073b1fd32a2f28.jpg)
 >
 > **Nicolai Herzog**: I'd take [Iron Myr](https://web.archive.org/web/20040524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr). Without thinking. When you're green you REALLY need Myrs and Talismans. And you're not sure about your second color yet. [Somber Hoverguard](https://web.archive.org/web/20040524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard), arguably the strongest card in the pack, does not fit in with the cards you've already taken, and the rest are just not worth taking over a Myr that will definitely shine in your deck.
 > 

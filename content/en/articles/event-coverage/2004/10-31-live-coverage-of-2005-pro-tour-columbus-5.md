@@ -72,7 +72,7 @@ Ruel brought in three [Duress](https://web.archive.org/web/20041031000000/https:
 
 "I'm lucky, otherwise I wouldn't be here," said Ruel, as he chose to keep a one-land hand with a [Bloodstained Mire](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstained+Mire), [Duress](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), Prospector, [Cranial Extraction](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction), [Goblin Ringleader](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ringleader), and [Goblin Piledriver](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver). The hand was obviously gassy, but Olivier would need to draw at least one, and probably two or three more land in order to have a chance to impede Oiso's combo.
 
-![Goblin Piledriver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Piledriver)
+![Goblin Piledriver](https://i.ormos.uk/3d/d7/3dd7daa8697cceef7ad8cd53314e19817cc1c8a7c447665ab0f4d423740c45ff.jpg)
 
 Of course, Ruel turned out to be right, as he topdecked a [Sulfurous Springs](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfurous+Springs) exactly when he needed it, and cast the Piledriver, which Oiso [Condescend](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend)ed for one.
 

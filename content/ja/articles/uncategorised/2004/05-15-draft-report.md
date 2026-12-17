@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/ja_fm8_1.jpg)
+![](https://i.ormos.uk/c7/a9/c7a93dd6c130cbc8694d8068711e26af3cf91fd35ee0e5be41fc7b9648f0d20d.jpg)
 
 「孤高のデッキビルダー」平林和哉。
 
@@ -149,7 +149,7 @@ Nicolai Herzog (NOR)
 **4:《ウィザードの模造品/[Wizard Replica](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica)》**  
 **ほかの主なカード**:《金属ガエル/[Frogmite](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)》、《秘宝の破滅/[Relic Bane](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+Bane)》、《テル＝ジラードの流刑者/[Tel-Jilad Exile](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Exile)》
 
-![Shrapnel Blast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shrapnel+Blast)
+![Shrapnel Blast](https://i.ormos.uk/32/05/32051022516968eadc2003c68c8e62788cd2ed8db32eede980ce3e814d39c4fc.jpg)
 
 **5:《ニューロックのスパイ/[Neurok Spy](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy)》**  
 **ほかの主なカード**:《権威の確立/[Assert Authority](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assert+Authority)》、《大霊堂の信奉者/[Disciple of the Vault](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault)》、《機械仕掛けのコンドル/[Clockwork Condor](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Condor)》

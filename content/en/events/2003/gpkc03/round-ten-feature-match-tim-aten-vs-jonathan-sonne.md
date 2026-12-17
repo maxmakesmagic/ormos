@@ -57,7 +57,7 @@ Before the match, both Jon and Tim discuss the other matches in their draft. The
 
 ### Game One
 
-![](http://www.wizards.com/sideboard/images/gpkc03/a877.jpg)
+![](https://i.ormos.uk/9d/1f/9d1f3a23cd4f6a5327909d25cc746766f3aaf9e3874369e1b92ea75ed242a501.jpg)
 
 Jon decided to play first. He led with a Mountain and a Leonin Scimitar. Tim, unfazed, played a Mountain and a Viridian Longbow. Jon's first creature of the game was a Copper Myr, and Tim countered with a Silver Myr of his own. Jon played another forest and pondered his options, and finally played a Viridian Shaman to kill Tim's Myr creature. Jon attacked with his Myr to bring Tim to 19, and passed the turn. Tim's next play was a Neurok Spy, looking lonesome out there by itself. Jon equipped the Myr with the Scimitar and attacked, and Tim declined to block, going to 15. Jon playe an Elf Replica and passed the turn.
 

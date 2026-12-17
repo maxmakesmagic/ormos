@@ -44,7 +44,7 @@ archive_source:
   sha256: b3a740754b9f401c78e28e01611f9521c9512506c11df72b0f7d6717d033226b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/dr22_1.jpg)*日本対スロバキア*
+![](https://i.ormos.uk/f0/25/f025538212d1f22628540ee7f4829962d958fdc739b76e790fabd84576835512.jpg)*日本対スロバキア*
 
 日本チーム  
  Ａ：志村 一郎  
@@ -108,7 +108,7 @@ render_recovery: []
 
 ぜひともこのクリーチャーを取りたいと主張する諸藤だったが、大礒・志村ともに《感電の弧炎/[Galvanic Arc](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Arc)》を主張。なかなか折れない諸藤に志村が両手を縦に横にと何度も広げ、やっとこさ「重たいデックが重たくなるから、やめた方がいい」という主張が通り、諸藤は３枚目の《感電の弧炎/[Galvanic Arc](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Arc)》ゲット。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/dr22_2.jpg)*日本対スロバキア*
+![](https://i.ormos.uk/e6/df/e6df88ac90a26c476a1d2dc53e050c8db9c70a0952310fc0ffdc36a274833ce2.jpg)*日本対スロバキア*
 
 続いて１４パック目。基本的に選択肢が１つでもお互いの意思確認をする志村と大礒なので、大礒のパックからでた《叫び回るバンシー/[Keening Banshee](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Banshee)》を一応ピック候補として確認する志村。それに対して「当然さ」とばかりにゆっくりと親指をあげ、Goodのサインを指し示す大礒。そこで、レアの《エンチャント複製/[Copy Enchantment](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copy+Enchantment)》に興味を示した諸藤が指を差した瞬間、２人同時に両手を交差させてＮＧのサイン。君たちはチャンバラトリオか。
 

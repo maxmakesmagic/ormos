@@ -76,7 +76,7 @@ In addition to teaching you about how rares interact with one another, Rotisseri
 
 ### Five Color
 
-![](http://www.wizards.com/sideboard/images/MI01/947.jpg)
+![](https://i.ormos.uk/49/9f/499f6b354a9a800d795852cfbadf5bb9dd52281659846b6df789a9c53b3a146f.jpg)
 
 How many unsanctioned formats have their own web pages? [www.5-color.com](https://web.archive.org/web/20011017000000/http://www.wizards.com/leaving.asp?url=http://www.5-color.com&origin=sideboard_ww_20011017), run by the format's creator Kurtis Hahn goes in depth when looking at deck lists and strategies for the format, but basically, this is a Constructed format where you must use at least 18 cards from each of the five colors, in a deck numbering at least 250 cards in all. 
 
@@ -124,7 +124,7 @@ A very difficult format to be very good at, Mental **Magic** will force you to r
 
 ### Mini Master
 
-![](http://www.wizards.com/sideboard/images/odyssey_booster.jpg)
+![](https://i.ormos.uk/17/a3/17a34aad83503ef2453e958a11f705ec7f4190abbdfa00981d2c10e8a360c563.jpg)
 
 Just an afterthought here, this is an easy format to play: take a fifteen-card pack, shuffle in two of each basic land type and play without looking at the cards. Mini Master will force you to utilize even the worst cards in trying to find a way to win, as well as teach you the importance of deck counts as decking becomes a very important factor. This is a great way to open a pack, actually learning a little something while allowing the tension of not knowing what rare you've opened mounts.
 

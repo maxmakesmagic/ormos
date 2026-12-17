@@ -59,14 +59,14 @@ Who was in attendance? Matt Johnson, a tournament organizer and player connected
 
   
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://www.wizards.com/sideboard/images/usnat08/participants1.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Organizers, Judges, and Wizards staff enjoy themselves.</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/f6/b3/f6b3331132531bad28003517ca4f161dc0978af357b7004333e383788f0be3fb.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Organizers, Judges, and Wizards staff enjoy themselves.</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
  There were other local luminaries from the Chicago **Magic** world as well. Ron Reiman is attached to Pastimes, a large gaming store in Chicago that can be seen running PTQs, Grand Prix, and even some of the side events at U.S. Nationals this weekend. Like Matt Johnson, he also had positive things to say about the Wizards Play Network. "I think anything that expands **Magic: The Gathering** or builds it is a good thing. There are endless possibilities with **Magic**." He went on to explain that he was looking forward to being able to receive support for his local players for offering formats outside the realm of the normal tournament experience. "We run a lot of formats that aren't officially sanctioned," he clarified, indicating he was looking forward to having more prizes to offer his players for enjoying games of Elder Dragon Highlander, Free-for-All, and other formats.
 
   
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://www.wizards.com/sideboard/images/usnat08/participants2.jpg">&#10;          </div>&#10;          <div>&#10;            <i>More cocktail party attendees.</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/60/c3/60c320cf5123575044a72a98a6912c1d5b19efd9108180773f733be5d6835636.jpg">&#10;          </div>&#10;          <div>&#10;            <i>More cocktail party attendees.</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
 
@@ -74,7 +74,7 @@ The Wizards Play Network will not only expand the types of events Wizards of the
 
   
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://www.wizards.com/sideboard/images/usnat08/garfield_galvin.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Magic creator Richard Garfield and Vice President of Organized Play Chris Galvin</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/68/c8/68c8029fffe4dee23e28c3136e7d604fff7334943586ee4f0c34285a6a6087fb.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Magic creator Richard Garfield and Vice President of Organized Play Chris Galvin</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
 

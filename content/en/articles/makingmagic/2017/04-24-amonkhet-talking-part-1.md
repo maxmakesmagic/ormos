@@ -133,7 +133,7 @@ Initially, the trigger just said, "when you discard a card" because both cycling
 
 **Aven Mindcensor**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Mindcensor)](https://web.archive.org/web/20170424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor)
+[![](https://i.ormos.uk/a7/f5/a7f5530b533afb367ef8eacaec39c7c6b794a0dc7c5c6fd97e216c83545430f2.jpg)](https://web.archive.org/web/20170424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor)
 
 Back in May of 2007, we released the set *Future Sight*. The gimmick of the set was it had a bonus sheet of "futureshifted" cards, cards that came from a potential future of *Magic*. The real purpose of the futureshifted cards was to point at potential mechanical and creative places we might go one day. In that regard, the futureshifted cards were very successful. A lot of future *Magic*, both mechanically and creatively, was hinted at in those cards.
 

@@ -84,7 +84,7 @@ render_recovery:
   - Volcanic Hammer
   occurrences: 49
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a823.jpg)
+![](https://i.ormos.uk/67/b1/67b1346a43d848151f1ebaee603d141f9d50e9b5a73cf1de1994ce3cff59ca6b.jpg)
 
 Melyssa is one of the few girls in this tournament – her sister Danielle, who's only nine played in the grinders yesterday. When asked for a quote, she said, "I'm a girl!" Melyssa's whole family is here to cheer her on. She was in JSS last year as well.
 
@@ -110,7 +110,7 @@ Melyssa Mansur 0 – Robert Looby 1
 
 Melyssa opted to play first, quite an advantage in this aggressive matchup. She led with a Grim Lavamancer, and when Robert had no first-turn play, she added a Wild Mongrel to her side of the table.
 
-![](http://www.wizards.com/sideboard/images/natus03/a824.jpg)
+![](https://i.ormos.uk/14/62/1462b4f5f1649c8fb1f31bc8ba5b6bef29b7441f4a637ba351bc1d931e043e92.jpg)
 
 Robert's first creature was a Wirewood Hivemaster. He looked dismayed as Melissa discarded Violent Eruption and paid the madness cost, killing his Hivemaster and dealing three damage to him. Melyssa swung with both the Mongrel and the Lavamancer and smiled at Craig, the photographer. "You did that to me last year!" she joked as he took pictures of the match.
 
@@ -130,7 +130,7 @@ Melyssa tossed down a Goblin Sharpshooter and went to 19 from her Barbarian Ring
 
 Melyssa swung back with Wild Mongrel, and discarded a Violent Eruption to pump the Mongrel. She divided the damage skillfully – one damage to the Wellwisher, one to the Centaur, and two to Robert's head. She then used the Sharpshooter to finish the Centaur off, and the game's momentum swung dramatically back in her favor. 
 
-![](http://www.wizards.com/sideboard/images/natus03/a825.jpg)
+![](https://i.ormos.uk/ed/c7/edc7f19cce2d7b106399c883eca55954e8c1935e738420c7e9e3594bcb1e8e7b.jpg)
 
 Robert played a Wirewood Herald, which Melyssa quickly killed, and went to find a Caller of the Claw. With one Bear in play, things looked much less grim for Robert. But Melyssa just kept finding burn spells, as the Bear died to a Firebolt and the Caller met the business end of a Volcanic Hammer.
 

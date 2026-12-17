@@ -77,23 +77,23 @@ render_recovery: []
 
 **[Two-Headed Giant of Foriys](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Two-Headed+Giant+of+Foriys)** – *Unlimited Edition* rare. Early **Magic** card names had the occasional hidden pun. This is one that you might not notice unless you know that "Foriys" is supposed to be pronounced "Four-Eyes."
 
-![One With Nature](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=One+With+Nature)
+![One With Nature](https://i.ormos.uk/29/b0/29b0a06eab928889a2df54c308d2744e3e0e501fd97121412d293397a3d5542d.jpg)
 
 **[One With Nature](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+With+Nature)** – *Scourge* uncommon. [One With Nature](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+With+Nature) is one of those cards that encourages people to combine it with other cards and abilities. Double Strike! Landfall! And so on!
 
-![Platinum Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Angel)
+![Platinum Angel](https://i.ormos.uk/4a/1e/4a1efd6f21907eadf3489f18f913d178589f1a7107f8b5f0676546f36c546405.jpg)
 
 **[Platinum Angel](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel)** – *Tenth Edition* rare. [Platinum Angel](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) nearly missed its chance to be in the core set. For *Tenth Edition*, there was a [public vote](/en/articles/selecting10e/2006/08-16-selecting-tenth-edition-week-10) on whether [Worship](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship) or [Platinum Angel](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) would get to be in. The angel won and it's been in every core set since. [Worship](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship)? It hasn't been seen since *Ninth Edition*.
 
-![Blacker Lotus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blacker+Lotus)
+![Blacker Lotus](https://i.ormos.uk/b6/b0/b6b0c87be7e3ef9a9841ab8efcb328890d684bdf76bd048c38b3778b0c3438dd.jpg)
 
 **[Blacker Lotus](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blacker+Lotus)** – *Unglued* rare. [Blacker Lotus](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blacker+Lotus) and [Chaos Confetti](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Confetti) are the only cards that require their own destruction. This means that [Blacker Lotus](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blacker+Lotus) is presumably the rarest *Unglued* card! [Chaos Confetti](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Confetti) just gets to be "the rarest common," which isn't nearly as interesting.
 
-![Yawgmoth Demon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth+Demon)
+![Yawgmoth Demon](https://i.ormos.uk/73/01/73018e6b4b1b6f0e805d42314744e05ac99702f21173373626842ba4c861e63b.jpg)
 
 **[Yawgmoth Demon](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth+Demon)** – *Ninth Edition* rare. The symbol of Phyrexia is not new to **Magic**. It can even be seen in [Yawgmoth Demon](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth+Demon)'s staff!
 
-![Time Vault](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Vault)
+![Time Vault](https://i.ormos.uk/f3/54/f354f4d5df286d9ca8ac47772ba870c971f89bcf318daefe54443c830a50fb51.jpg)
 
 **[Time Vault](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Vault)** – *Unlimited Edition* rare. [Time Vault](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Vault) is one of those cards that has gone through a lot of different Oracle wordings. The current version goes back to the original wording, which allows for [Twiddle](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twiddle) shenanigans.
 

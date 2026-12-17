@@ -111,7 +111,7 @@ From what I hear, a lot has changed since I left the Pro Tour to peek behind the
 
 As such, a lot of the tendency in new environments is just to stick with what's already working. Some of this is practical: you only have so much time to playtest, after all, and any time you devote to a flawed idea is time that goes to waste. But some of this is an overemphasis on inertia, or an under-appreciation of how innovative your opponents are likely to be. My first Pro Tour—[Pro Tour New Orleans 2001](https://web.archive.org/web/20120511000000/http://www.wizards.com/sideboard/event.asp?event=ptnor01)—came right after the release of *Odyssey*, which most players at the tournament (including myself) denounced as incredibly weak—that is, until Tomi Walamies and his [Call of the Herd](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) made a good show of proving us wrong. Similarly, when it comes to Limited, it's easy to miss how much of a difference one set can make. I remember [Pro Tour Prague](/en/articles/event-coverage/undated/osawas-wurms-flog-prague-2), when *Dissension* came out, and a lot of us were left dumbfounded by why our strategies weren't working. [Selesnya Evangel](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Evangel) and its ilk were some of the most powerful cards in *Ravnica*\- *Ravnica*-*Guildpact*, but wound up largely being traps one set later in *Ravnica*-*Guildpact*-*Dissension*.
 
-![Call of the Herd](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+of+the+Herd)
+![Call of the Herd](https://i.ormos.uk/e5/7a/e57afb2e089a41e99b656eb1f17cea8ce6ad66831d626e53aea2f6fc0d42eb09.jpg)
 
  
 

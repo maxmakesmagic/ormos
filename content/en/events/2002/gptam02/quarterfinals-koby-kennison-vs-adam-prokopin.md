@@ -143,7 +143,7 @@ render_recovery:
   - Gravegouger
   occurrences: 89
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a198qfkenprok.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Adam Prokopin vs. Koby Kennison</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/53/33/533370f42f3c3cc1790ad75ab8525fe2f0010595df859475806b4cb371c89854.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Adam Prokopin vs. Koby Kennison</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Welcome to the Top 8! We have an interesting match-up between 2 players who have similar magical backgrounds. Both have done well at a previous GP, Adam making top 8 at Detroit while Koby finished second at Indianapolis, the only other good finish belongs to Adam who made a Top 8 at a JSS world championships but Koby counters with the fact that he is the local favorite because well... he lives in Tampa. As far as how the draft went for these players Adam sported a U/W deck that contained Possessed Aven, Cephalid Looter, Compulsion and Hallowed Healer, while Koby stepped up to the plate with a G/B/U deck that had Cephalid Broker, Puppeteer and assorted green fat and black removal. With both players seated and ready to brawl, we move on to the action.
 
@@ -157,7 +157,7 @@ Adam 1 - Koby 0
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a199qfkenn.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Koby Kennison</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1f/2e/1f2ea6f05966af25f01ceea92e71ca0f59a5823d81fd37c4b7ef0115f75412b3.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Koby Kennison</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Sideboarding was taken advantage by both players, with Koby taking out the subpar Whispering Shade and putting in a Screams of the Damned. Adam took out a Pilgrim of Virtue and put in a Cephalid Aristocrat. He made that change presumably to block Koby's fat creatures. This game started with Koby taking a mulligan. Adam's first play was Patchwork Gnomes on turn three. Koby Crippling Fatigued the Gnomes on his turn. Adam was then unable to draw a 4th land, but made a Hydromorph Guardian. Koby broke the game open next turn by playing a Cephalid Broker. Due to Adam's mana screw, Koby was able to take full advantage of the game with his Broker by digging for a Grotesque Hybrid, which he promptly played. Adam couldn't find a land to save his life, and even the Compulsion he played on his next turn was brought into play with disgust.
 
@@ -167,7 +167,7 @@ Adam 1 - Koby 1
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a200qfprok.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Adam Prokopin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/97/07/9707d1a20f11454c0c895e6fb4b4f38098bab41ca604ae3bc5026fc45493e06d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Adam Prokopin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Adam chose to play first, seeking revenge for his mana screw. He came out pretty decently with a second turn Compulsion and a third turn Reborn Hero. But Koby did him better by playing a second turn Werebear, third turn Crippling Fatigue (killing the Hero) and fourth turn Soul Scourge (powered by the Bear). Adam, who was not pleased with Koby's fast start, tried to stabilize the board with Treetop Sentinel and Mystic Zealot on turns 4 and 5 respectively. He made a decision to try and regain momentum by swinging with the Sentinel, thinking the Zealot would lock the ground. Koby savaged Adam by swinging with the Scourge, and then dropping Puppeteer and Organ Grinder on his 5th turn, both of which a Blue/White player don't like to see on the opponent's side.
 

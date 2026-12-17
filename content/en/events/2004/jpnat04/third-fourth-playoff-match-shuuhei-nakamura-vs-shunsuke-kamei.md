@@ -413,7 +413,7 @@ render_recovery:
   - Pyroclasm
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/jpnat04/3po_1.jpg)
+![](https://i.ormos.uk/20/e7/20e7c680fd80c16f84764429943118d8020af2e7547198a679c175d1fadb3dcb.jpg)
 
 Even though on the surface this is just a match for third place, it means a lot more than that. The winner will be a member of the Japanese National team at Worlds in San Francisco, while the fourth place finisher will be an alternate. Additionally, members of National teams are guaranteed at least $1,000, so there's a little extra financial incentive to win this match. Shuuhei Nakamura went on a tear during the swiss rounds of this event, and ended up as the first seed going into the Top 8. Unfortunately, there's a chance that his great run may end here, one match short of the National team. His opponent, Shunsuke Kamei, is playing a Blue-White control deck that can give Affinity fits. Between Damping Matrix, Akroma's Vengeance, March of the Machines and the usual control elements, no board will be a sure thing for Nakamura. In order to win, he'll need to get quick draws, and beat Kamei before he can stabilize. On Nakamura's side is the fact that his threats are all cheap and efficient, while Kamei will need time to get his strategy going.
 
@@ -443,7 +443,7 @@ Nakamura- 2 Kamei- 2
 
 ### Game 5
 
-![](http://www.wizards.com/sideboard/images/jpnat04/3po_2.jpg)
+![](https://i.ormos.uk/20/c7/20c7e307b39094be341831e3ced6f8e0f4db0c8044018922678cc52c97a26b94.jpg)
 
 Nakamura curved out with a Worker and a Ravager. He then played Thoughtcast on turn three, and Skullclamp was Mana Leaked. Nakamura played a second Worker, and sacrificed both to make the Ravager 6/6. After some thought, Kamei played a Damping Matrix. Nakamura took some time to contemplate responses (sacrificing lands to the Ravager), and went for broke by sacrificing two, leaving him with just a Glimmervoid and an 8/8 Ravager. It attacked for eight, and Nakamura played a Nexus. Wrath of God killed the Ravager, and Nakamura untapped, playing another. Kamei cast Pulse of the Forge to Nakamura's dismay, as the lifegain spell went back to Kamei's hand. Nakamura's Nexus and Ravager attacked for three, and on the following turn just the Ravager attacked. Kamei went down to six, then back to ten thanks to the Pulse on end step. With three mana remaining, Kamei cast Thirst for Knowledge. Nakamura started to mana burn in order to nullify the Pulse as best he could, and attacked again with the Nexus and Ravager. Not much progress was being made, and March of the Machines put Nakamura into an even worse situation. He was left with only Glimmervoid, the Nexus and the Ravager, and Kamei even started attacking with his Matrix. Nakamura played a Disciple, and attacked for one with the Ravager. Kamei cast the Pulse and didn't mind having a life total above Nakamura's, since he was in firm control of the game. At this point, Decree of Justice did the rest.
 

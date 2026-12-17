@@ -44,7 +44,7 @@ archive_source:
   sha256: 4f33cca087b1e4c598871bed191a18ae27233a70c680120c9c064894e34a60f8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/966.jpg)*Mattias Jorstedt*
+![](https://i.ormos.uk/12/3d/123dd44b88a7869a751affe86500a6b142e9004c8d8b4f97b5c012883e063f83.jpg)*Mattias Jorstedt*
 
 Mattias had just won a tough match against Trey van Cleave and was confident going into this match. They had tested the match-up the previous night and found it to be in the Swede's favor. Mattias was running a red/black deck, whereas Mike had an unusual red/black/green deck, with tons of creatures and Ghitu Fires as it's only non-creature spell.
 
@@ -62,7 +62,7 @@ Indeed, Jorstedt cast a Nightscape Familiar, and a Zombie. When Mike attacked th
 
 Mike drew a third Spitter, and once again Mattias used Void to get rid of it. Now Mattias began to gain the upper hand, emptying Mike's hand with Thunderscape Battlemage, and recursing his Pyre Zombie. The American had only Thornscape Battlemage in play, which Jorstedt quickly killed with his Pyre Zombie.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/965.jpg)*Mikey P and Matti J*
+![](https://i.ormos.uk/67/a7/67a759fff6217d8a9953c8c4be834cb657620fa9e5d9d33493910021300fd95f.jpg)*Mikey P and Matti J*
 
 Mike didn't draw anything which could withstand the Zombie and despite only being on six life, Mattias was able to attack repeatedly, while removing Pustilnik's potential blockers, for the win.
 
@@ -76,7 +76,7 @@ Both players kept their opening draws - Mike was probably a little unhappy with 
 
 The Swede removed Pustilnik's Pyre Zombie from the game with a Scorching Lava, and started to gain card advantage. He summoned and attacked with Blazing Specter, which was killed by Flametongue Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/967.jpg)*Mike Pustilnik*
+![](https://i.ormos.uk/86/0d/860d4487276ab639d890ce57b73f64c3ea563ad6d6ebd68614bb59ecc0ebbf7a.jpg)*Mike Pustilnik*
 
 Then Mattias played a Thunderscape Battlemage to strip Mike's hand, and also hold off the Kavu. Pustilnik had kept a Ghitu Fire as his only card in hand, and used it to get an extra hit in with the Flametongue Kavu.
 

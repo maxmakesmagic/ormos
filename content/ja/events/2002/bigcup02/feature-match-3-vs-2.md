@@ -101,7 +101,7 @@ render_recovery:
   - Deep Analysis
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/bigcup02/986.jpg)試合前の幕間劇。
+![](https://i.ormos.uk/e1/a9/e1a97d8c047d037f5fa34ebc1ff46232ec8528a51088752c2fded43b26af1c58.jpg)試合前の幕間劇。
 
 森　　「俺に勝てるとでも思ってんの！？」  
  森田　「お前こそ俺に勝てると思ってんの！！！」  
@@ -132,7 +132,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/bigcup02/985.jpg)再び先手を取った森田だが、先に動いたのは森。
+![](https://i.ormos.uk/39/bd/39bd963331ed9b65915d1698350cc936f10c4677254c29c5fa791960be3a3360.jpg)再び先手を取った森田だが、先に動いたのは森。
 
 2 ターン目に《夜景学院の使い魔/Nightscape Familiar》を通し、攻撃を開始。  
  そのまま森は《嘘か真か》を通し、《サイカトグ/Psychatog》をカウンターさせ、《激動/Upheaval》から《夜景学院の使い魔》を再キャストし、超先手を取った森は土地を 3 枚並べた所で《ロボトミー/Lobotomy》をキャストし、見事森田の《サイカトグ/Psychatog》をキャッチ。

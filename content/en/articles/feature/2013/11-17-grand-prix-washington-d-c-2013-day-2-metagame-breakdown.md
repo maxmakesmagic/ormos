@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Round after round two facts about Grand Prix Washington D.C. have become clear: High finishing decks from recent events are out in force, and Legacy is *still* the most diverse Constructed format in **Magic**. Coming into Day 2, this is what the metagame looked like:
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/day2meta.jpg)
+![](https://i.ormos.uk/bf/a4/bfa406eb7fe1d7e9e6d2a990af1d174c5f72f7fe8b6622dca61459fa2c52c40a.jpg)
 
 *Day 2 Metagame*
 
@@ -72,7 +72,7 @@ Of course, even these grouped numbers can be nudged in different ways. Splicing 
 
 Does this line up with what you would have expected for the weekend? I asked Pro Tour Hall of Fame member and current Legacy standout William "Huey" Jensen what he expected to find this weekend.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/jensen.jpg)
+![](https://i.ormos.uk/2f/67/2f67c51547ac33e00102b8341734cbefa2173608b66309e65ae8ab77083baf47.jpg)
 
 *This Pro Tour Hall of Fame player has been winning well in recent Legacy tournaments.*
 

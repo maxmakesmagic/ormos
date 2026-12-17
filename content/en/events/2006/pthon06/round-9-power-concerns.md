@@ -243,7 +243,7 @@ I instantly regretted not bringing out the power cable for my laptop when a judg
 
 The deck check came back, and Krempels got minor warning for worn sleeves but other than that, all was good in the world and we were ready to start.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm9_krempelssaitou.jpg"><br><i>Krempels and Saitou made it to Day Two with 15 points apiece</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/68/f4/68f45e7113d4e054c6deec13ec336e7f2c1b04d58137d03c2e2b39cc5306ba7b.jpg"><br><i>Krempels and Saitou made it to Day Two with 15 points apiece</i></td></tr></tbody></table>
 
 Laptop power: 94%
 
@@ -271,7 +271,7 @@ When the aggressor in a match gets to play first, they really get to show their 
 
 "Slow down!" Krempels pleaded as he made the 'Signet, go' play on his second turn. Saitou again attacked with one of his Birds, flipped out the Ninja of the Deep Hours and followed it up with a Naturalize on Krempels' Signet. He managed to Faith's Fetters the Deep Hours, but the Ape duo continued to come in and come in hard.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm9_saitou.jpg"><br><i>Saitou's aviary Ninjas were too much for Krempels</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c8/44/c8440d1ec4b0d9fcb2b5857c1feec9634accda7a616b84e8bab56254ab5d7b7b.jpg"><br><i>Saitou's aviary Ninjas were too much for Krempels</i></td></tr></tbody></table>
 
 "It's a blowout," Krempels directed at Randy Buehler, who had wandered over for nosey. 
 

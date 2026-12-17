@@ -97,7 +97,7 @@ Another feature of madness is that it lets you play the card whenever you discar
 
 # Basking in Former Glory
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basking+Rootwalla)](https://web.archive.org/web/20160311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla)
+[![](https://i.ormos.uk/c9/07/c907675a7eb027009b9b82c14778b1313f325e25d765cb479da1b293b37c2e79.jpg)](https://web.archive.org/web/20160311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla)
 
 ***There's no better cost than "free."*** 
 

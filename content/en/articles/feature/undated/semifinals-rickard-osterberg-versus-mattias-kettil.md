@@ -57,7 +57,7 @@ Rickard Österberg 1 - Mattias Kettil 0
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/870.jpg)
+![](https://i.ormos.uk/a3/3a/a33a59cdb03891b0cffd58685fffe06d0110563faa316c22ffa987edf9e913c6.jpg)
 
 This time the players got going quicker, with Mattias playing a second turn Spectral Lynx, and Rickard Vindicating one of his land. Österberg also attempted a Lobotomy, but it was Dromar's Charmed. A second Lobotomy was Gainsayed a turn later, and the Spectral Lynx brought Rickard to twelve.
 

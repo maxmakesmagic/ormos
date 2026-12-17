@@ -44,7 +44,7 @@ archive_source:
   sha256: 4add2b2adcb6c703bd38ca2416c3335b55643625953c4fdebabea79cc1496a17
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a907.jpg)*Rune Horvik*Pro-Tour, Grand-Prix, IRC... When it's about Magic, Rune is there. For the first time in a long while a judge, a European judge, Rune Horvik from Norway has passed the level 4 test. 
+![](https://i.ormos.uk/fb/84/fb844031d1f01d4b727962d7722c6fd404ed8c50117e4e4c87f59be707bd52d8.jpg)*Rune Horvik*Pro-Tour, Grand-Prix, IRC... When it's about Magic, Rune is there. For the first time in a long while a judge, a European judge, Rune Horvik from Norway has passed the level 4 test. 
 
 **Let's discover who this guy is and start with the usual questions. When and where did it all start for you?**  
  I started playing Magic in the summer of '94, with Revised. I passed the level 1 test in September '97 and started judging for real in March '98. Since nobody in Norway was seriously organizing the Magic scene, I took care of it."

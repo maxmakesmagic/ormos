@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/900.JPG)
+![](https://i.ormos.uk/80/db/80db4514bf2cb8d493ed45216093544dfe28c5c7b61b9d01ac3437440e734f1d.jpg)
 
 グランプリ決勝は新タイプのデッキである青黒 Zombie と、やはりあがってきた Donate ｡  
  勝負のキーとなるのはおそらく荒堀の《 Winter Orb / 冬の宝珠 》。  
@@ -66,7 +66,7 @@ render_recovery:
 
 荒堀 0 - 1 平林
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/899.JPG)
+![](https://i.ormos.uk/d9/6c/d96c3171431e338414ea8618f74e54d91948a5da2b8b5348b84dca80b7662a3f.jpg)
 
 ### Game 2
 
@@ -87,7 +87,7 @@ render_recovery:
 平林がサイドボードを完全に変更。コンボ要素をすべて切り、《 Morphling / 変異種 》での勝ちを目指すことに。初手はカウンターとドロー強化が豊富なもので、序盤を乗り切ることができそうだ。対する荒堀はまたしても土地が足らずダブルマリガン。ここまできて 21 枚という土地の少なさが裏目に出た。  
  気になる 5 枚のカードには...島 1 枚。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/896.JPG)
+![](https://i.ormos.uk/6e/e5/6ee56594aac763196376d88377123a8a9cd5a8cf71590dbf5fa308baae0a2b56.jpg)
 
 しかし、荒堀に付き合って平林も事故る。 3 ターン目に《 Brainstorm / 渦まく知識 》で 3 枚見ても土地が無く、両者ディスカードをしだす始末。期待の 3 マナ目を先に引いたのは平林だったが、荒堀も 2 マナ目を引き当てて《 Duress / 強迫 》。平林、これは次の土地につながるドロー操作カードをを守るためカウンター。ところが、なんと 2 枚目の《 Brainstorm / 渦まく知識 》でも土地無し！難なくカウンターできるはずだった《 Phyrexian Negator / ファイレクシアの抹殺者 》に《 Force of Will 》を 2 枚も使わされる羽目になり、次の《 Zombie Infestation / ゾンビの横行 》が通ってしまう。 1 本目とは異なり、今回は《 Krovikan Horror 》と《 Squee, Goblin Nabob / ゴブリンの太守スクイー 》を抱えていた荒堀が、快調にゾンビを生産し始める。
 

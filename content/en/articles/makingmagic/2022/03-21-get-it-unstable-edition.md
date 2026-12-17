@@ -312,7 +312,7 @@ The card does pi damage, so the art shows pie damage. Early in design, the black
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%2C+Academy+Headmaster)](https://web.archive.org/web/20220321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%2C+Academy+Headmaster)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Hot+Tub)](https://web.archive.org/web/20220321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Hot+Tub)
+[![](https://i.ormos.uk/7d/ea/7dea3b7069ed2829c54f15bef220b53d4942b5d4afb0418b1c7e747518ee8f14.jpg)](https://web.archive.org/web/20220321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Hot+Tub)
 
 [Urza, Academy Headmaster](https://web.archive.org/web/20220321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%2C+Academy+Headmaster) is continuing a joke started in *Unhinged* that itself is making a joke about an event in the *Weatherlight* Saga. In the story, Urza has his head cut off, but continues living. While he later dies in the story, *Unhinged* explored a different outcome where Urza just continued to live on as a disembodied head. He shows up in the art for [Urza's Hot Tub](https://web.archive.org/web/20220321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Hot+Tub). We wanted *Unstable* to have a planeswalker, and the audience had been asking for an Urza planeswalker and a five-color planeswalker forever, so we saw the chance to deliver on all those things and continue the bodiless Urza joke.
 
@@ -347,7 +347,7 @@ This card represents a physical place where the silver-border world of the *Un-*
 
 **29\. There Had to Be Two**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark%27s+Thumb)](https://web.archive.org/web/20220321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Thumb)
+[![](https://i.ormos.uk/f0/c3/f0c3c6aa3d410cf4b6b81e3c644745e5142ad0712860cc72b485ac79070b5fec.jpg)](https://web.archive.org/web/20220321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Thumb)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=439540)](https://web.archive.org/web/20220321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439540)
 

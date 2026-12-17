@@ -88,7 +88,7 @@ render_recovery:
   - Wonder
   occurrences: 58
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a962.jpg)
+![](https://i.ormos.uk/b6/73/b673f6db4394bd4aea6dd52fedc1e3b6eee2ef28c8d7a022f14e75c61382d4f7.jpg)
 
 Thursday night at the Pro Tour tourney site is always an interesting time. The Masters Series is going on, and the last-chance qualifier, but the real action is often at the dealer tables. You can learn a lot about the field for a constructed Pro Tour by finding out what cards the dealers are running out of. Last night it was Polluted Delta. The blue-black sac land from *Onslaught* was going for twenty-five bucks and everyone was still running out.
 
@@ -100,7 +100,7 @@ Mello had access to his full combo in game 1 thanks to a pair of Vampiric Tutors
 
 That's the problem with Reanimator – it may be blisteringly fast against an unsuspecting opponent, but if your opponent is prepared, then it's not that hard to deal with. Last year in New Orleans team Your Move Games ran their "Benzo" deck, but then they abandoned it for the Grand Prix season that followed because they said it was a "one-trick pony." This weekend in Houston there is a sea of Reanimator despite the fact that everyone else knew the deck was popular. The average sideboard seems to have 6 to 10 cards specifically against Reanimator and even many main decks have cards that were chosen because of their ability to deal with a single huge monster. Coffin Purge, Diabolic Edict, Chainer's Edict, Reprisal, Gilded Drake, Parallax Wave, Rushing River ... there's a lot you can run if you want to beat Reanimator. 
 
-![](http://www.wizards.com/sideboard/images/pthou02/a970.jpg)
+![](https://i.ormos.uk/10/72/1072c66a5cedf2cc6789298b49d5af8d1d5ca43f903bd65d47471fcac1fea446.jpg)
 
 Kibler played a Psychatog after dealing with Verdant Force for the second time. He returned two Islands to his hand for Gush, effectively giving the 'Tog +6.5/+6.5. Engineered Plague set to "Saprolings" cleared a path and then Mello was dead.
 

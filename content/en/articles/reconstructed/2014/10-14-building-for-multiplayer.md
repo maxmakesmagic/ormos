@@ -259,7 +259,7 @@ I'm willing to wager that, if you were a political mastermind, you could guarant
 
 Being a Pro Tour champion and knowing how to navigate your way around the effect a single [Avarice Totem](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice+Totem) has on multiplayer are two very different things.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avarice%20Totem)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice%20Totem)
+[![](https://i.ormos.uk/c9/fa/c9fab171be1c9326e5dcc7e8c98ef7897e1771068adb5c8c56e5b2fa6e77fe39.jpg)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice%20Totem)
 
 Psieye, our psychic superhero from a parallel universe New York where everything is the same except for that people wear more bowler hats and cell phones randomly drop their connections to 911 (or at least that's the universe I'm imagining in my head right now—nobody break my dreams over here), has taken a number of politically charged cards and stuck them into a single deck.
 
@@ -283,7 +283,7 @@ Now, I can totally get why our resident superhero Psieye would need to live in a
 
 [Meloku the Clouded Mirror](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror) is a completely reasonable start here, and really you could pick any win condition that you like and it would be fine.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku%20the%20Clouded%20Mirror)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku%20the%20Clouded%20Mirror)
+[![](https://i.ormos.uk/54/ee/54ee744c22e724fe42bf275099eb6ec62f2cc4259a4ae0c8e6205f31b81f4bbf.jpg)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku%20the%20Clouded%20Mirror)
 
 I just want to make sure you have enough of them. You don't need to run them out early—you can hold them in your hand—but just making sure you can close the game once it's time to duke it out with anybody you may have allied with is very important. [Avarice Totem](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice+Totem) and things like [Liquimetal Coating](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liquimetal+Coating) plus [Master Thief](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Thief) are great, but you can't always count on that working, whereas having a few more bomb creatures in your deck will go a long way.
 
@@ -457,7 +457,7 @@ However, if you're going to do a flavor-based deck, I personally have one major 
 
 In this case, that means I'd like to see more cards with [Rakdos in the name](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+%5BRakdos%5D) or that are Rakdos themed and [have the watermark](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&mark=+%5BRakdos%5D). I feel this deck is actually a little light on things that are directly from the guild, which is the number one thing I'd expect from a deck about a guild. (And Rakdos isn't exactly known for its subtlety.) After that, I'd love to see more wacky chaotic effects like [Grip of Chaos](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Chaos) to really push the chaos of it all. And then, finally, don't forget some party cards! The [Satyrs of Theros](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+%5B%22Theros+Block%22%5D&subtype=+%5B%22Satyr%22%5D&color=+%40%28%7C%5BB%5D%7C%5BR%5D%29) know how to party well, and perhaps some lessons could be picked up from there.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grip%20of%20Chaos)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip%20of%20Chaos)
+[![](https://i.ormos.uk/68/e0/68e0cf5a96af74c5895fbba7d378887e71a3e141c87ad626cda4aa57eeaaed8f.jpg)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip%20of%20Chaos)
 
 Another great way to support your theme is to have a cool, alternative-play format to play with it. Here was a cool example of a very death-themed Archenemy deck:
 

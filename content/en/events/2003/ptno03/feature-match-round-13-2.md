@@ -98,11 +98,11 @@ render_recovery:
   - Bosh, Iron Golem
   occurrences: 84
 ---
-![Feature Match: Thoren vs. Cunningham](http://www.wizards.com/sideboard/images/ptno03/874.jpg "Feature Match: Thoren vs. Cunningham") The mood was rather subdued as the players sat down to shuffle up for this match. Jens Thoren, otherwise known as the Silent Assassin, was quiet as usual, in addition to looking a little peaked. He claimed it wasn't from a night out on the town, but given that last night was Halloween and we're in New Orleans, who really knows. He brought Team Punisher's build of Blue/Red Tinker Stax to the table. Jeff Cunningham, on the other hand, was playing Psychatog with a splash of Red.
+![Feature Match: Thoren vs. Cunningham](https://i.ormos.uk/b3/43/b343dee901d19737a26b96d035ba39ef28718d1b25312380fb280f92d00801e1.jpg "Feature Match: Thoren vs. Cunningham") The mood was rather subdued as the players sat down to shuffle up for this match. Jens Thoren, otherwise known as the Silent Assassin, was quiet as usual, in addition to looking a little peaked. He claimed it wasn't from a night out on the town, but given that last night was Halloween and we're in New Orleans, who really knows. He brought Team Punisher's build of Blue/Red Tinker Stax to the table. Jeff Cunningham, on the other hand, was playing Psychatog with a splash of Red.
 
 ### Game 1
 
-![JC is 40% style, 60% substance](http://www.wizards.com/sideboard/images/ptno03/871.jpg "JC is 40% style, 60% substance")
+![JC is 40% style, 60% substance](https://i.ormos.uk/d6/1a/d61a3c7ed9df7468e013ec6d713c40e4c9f9b6d8d5889efaed2fd1df356cbbdd.jpg "JC is 40% style, 60% substance")
 
 Jeff won the right to go first when Jens selected the hand that wasn't holding the glass bead. He led off with Island and passed the turn. Jens had City of Brass and a Goblin Welder, which was fine with Jeff as he played Engineered Plague on turn two off of a Psychatog-imprinted Chrome Mox. Jens came back with Ancient Tomb into Monolith, which fueled his Thirst for Knowledge plus Voltaic Key.
 
@@ -120,7 +120,7 @@ Jens Thoren 1 - Jeff Cunningham 0
 
 ### Game 2
 
-![Jens Thoren, immobile.](http://www.wizards.com/sideboard/images/ptno03/872.jpg "Jens Thoren, immobile.")
+![Jens Thoren, immobile.](https://i.ormos.uk/50/04/5004bbeaaf3b98b0d39eb0ef094fe4d5d28fcde1cb57231d6d5722bfcb2ee2f6.jpg "Jens Thoren, immobile.")
 
 The next game began with a "Good luck" from Jens and a "Thanks" from Jeff, who then led with an Island. Thoren had Ancient Tomb followed by Greaves on his first turn, and Cunningham Brainstormed on end step. This was followed by Bloodstained Mire, which fetched a mountain that was used to pay for an Ice on Thoren's land during upkeep. Another uneventful turn passed for Jeff, though on Thoren's turn he killed a Metalworker, this time with the red half of Fire/Ice. He then played his fourth land and cast Fact or Fiction in response to Jens's turn four Metalworker.
 

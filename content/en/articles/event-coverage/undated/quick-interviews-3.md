@@ -47,4 +47,4 @@ render_recovery: []
 
 **貴方のデッキの中で今回「最も期待している」一枚はなんですか？** 
 
-<table><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/q979.jpg"></td>&#10;  <td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/q978.jpg"></td>&#10;  <td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/q977.jpg"></td>&#10;</tr><tr><td><b>林智加良:</b> 《獣群の呼び声/Call of the Herd》</td>&#10;  <td><b>黒田正城:</b> 《怨恨/Rancor》</td>&#10;  <td><b>石田格:</b> 《炎の嵐/Firestorm》</td>&#10;</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/de/1d/de1dc17762d32f6aa8361749bf1fa94966a020b7fbc9e44604a103dc8a00acd4.jpg"></td>&#10;  <td><img src="https://i.ormos.uk/81/cf/81cf0c3b4363e0bc80137f93b389943cf3ce520df8ced218ebaf8b394ef663d7.jpg"></td>&#10;  <td><img src="https://i.ormos.uk/6b/ea/6bea47c0b771b7de9745f72a98aacb534704df141507e3d668bc7fee5bc0f488.jpg"></td>&#10;</tr><tr><td><b>林智加良:</b> 《獣群の呼び声/Call of the Herd》</td>&#10;  <td><b>黒田正城:</b> 《怨恨/Rancor》</td>&#10;  <td><b>石田格:</b> 《炎の嵐/Firestorm》</td>&#10;</tr></tbody></table>

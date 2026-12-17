@@ -170,7 +170,7 @@ Since then, I've played every Pro Tour, and I hope to continue that streak. *Mag
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Channel)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)
+[![](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)
 
 In 2009, I was lucky enough to be one of the founders of [ChannelFireball.com](http://www.channelfireball.com/), and I'm very proud of how that's grown. Being able say I'm a part of creating something that's provided countless hours of entertainment and even taught a few people about how to play *Magic* (my draft videos at the very least offer some good lessons on what *not* to do) is incredible.
 

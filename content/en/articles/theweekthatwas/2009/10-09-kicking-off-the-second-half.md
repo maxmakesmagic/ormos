@@ -166,12 +166,12 @@ I ended up opening four Sealed Decks throughout the weekend and found them all t
 
 I have had fun getting a chance to talk about Limited these past two weeks, but if you want to see how the pros approach the *Zendikar* Sealed deck format—and, more crucially, the draft format—then you should make a point of aiming your browser down under, where Ray Walkinshaw is looking over the collective shoulder of the pros. [Grand Prix–Melbourne](https://web.archive.org/web/20091009000000/https://magic.wizards.com/magic/TCG/Events.aspx?x=mtgcom/grandprix/melbourne09) is the first high-level event to incorporate the new set, and you can expect to see what cards make up an undefeated Sealed Deck, the opinions of the pros on what cards are first-pick-worthy in draft, and the impact the new set will have on the heated Player of the Year race.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw59_playerCross.jpg)  
+![](https://i.ormos.uk/18/71/18718693e50258fcaff484cdb8201f2c7f391c291dafb79df9380f23cebe5288.jpg)  
 
 In addition to the usual Japanese suspects who will attend any Grand Prix anywhere in the world, it seems like some American and European players—who rarely show up for the semiannual Australian Grand Prix events—are going to make an appearance in Melbourne to fight for the available Pro Points. Judging by Luis Scott-Vargas' status updates, he is drafting his way toward the tournament site at local shops down under. Martin Juza, someone I think can make a real surge in the PoY standings in the last half of the season, is also in Australia, although it sounds like his luggage failed to make the journey with him. In a race that will likely come down to the very last rounds of Worlds in Rome, every point will matter. And with what is likely to be among the smaller Grand Prix fields of the year, I am expecting a star-studded Top 8 for this weekend as the players gear up for [Pro Tour–Austin](https://web.archive.org/web/20091009000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/austin09) next weekend.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw59_austin.jpg)  
-![Scott Barrentine](http://wizards.com//mtg/images/daily/twtw/twtw59_scott.jpg)
+![](https://i.ormos.uk/72/95/729541477c2a2ec40a0cf3a994335880cc12bae9a1fbf367f910e1e5a7abff35.jpg)  
+![Scott Barrentine](https://i.ormos.uk/58/0c/580c3fc81191c64ca09ac70f1c6c689994f157804a7a0af3ce622f5056a54788.jpg)
 
 Most players qualify for a Pro Tour at a PTQ, but when the Pro Tour rolls into Austin, Scott Barrentine's PTQ experience will be a little different than most. After winning the StarCityGames Dallas 5K a few weeks back, the 21-year-old Texas Aamp;M student went 8-0 in the Sunday PTQ—only to drop before the Top 8 in the hopes that he was qualified on rating. After a brief scare, Scott got the email equivalent of the blue envelope and will be playing on the Pro Tour in his home state. Scott was mum on whether he would be playing [Cosi's Trickster](https://web.archive.org/web/20091009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cosi%27s+Trickster) during the Constructed portion of the event, but I would bet on Merfolk based on Scott's success with the archetype in the two events during the Dallas 5K weekend, a Top 16 at [Grand Prix–Denver](https://web.archive.org/web/20091009000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpden08/welcome), and a Top 32 in the Legacy-format [Grand Prix–Chicago](https://web.archive.org/web/20091009000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpchi09/welcome).
 
@@ -250,6 +250,6 @@ If you want to brush up on the Invitation policy for the 2010 season—which wil
 
 Firestarter: Top 8 Candidates
 
-[![](http://wizards.com//mtg/images/daily/twtw/twtw59_cta.jpg)](http://forums.starcitygames.com/viewtopic.php?t=315516)
+[![](https://i.ormos.uk/2a/51/2a51e4fa8753b9ece034f6907f45c215e9a3beb26df2d36363f1e73da3fdda1d.jpg)](http://forums.starcitygames.com/viewtopic.php?t=315516)
 
 While Grand Prix–Melbourne will give us our first high-level look at the new Limited format, the 10K weekend in Philadelphia hosted by StarCityGames will provide that same window for the *Zendikar*-fueled Standard and Legacy formats. Saturday will be a $5,000 Standard tournament and Sunday will be Legacy. What cards from *Zendikar*—aside from the new enemy-aligned fetch lands, which seem like a given—do you expect to see in the winning deck list on Saturday? What about *Zendikar*'s impact on Legacy? Head to the forums and make your predictions.

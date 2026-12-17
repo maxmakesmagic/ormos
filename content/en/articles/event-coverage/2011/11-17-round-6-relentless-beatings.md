@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm5a)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm5a)
 
   
 [Raphael Levy  
@@ -66,7 +66,7 @@ Shahar Shenhar
 Josh Utter-Leyton  
 (Tempered Steel)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm7)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm7)
 
   
 [Andrew Cuneo  
@@ -78,7 +78,7 @@ This may have been the World Championships, but the final round of Standard was 
 
 Across the table from him, and from 90 miles northeast of San Fran, Shahar Shenhar is coming off a fantastic week. After starting the year strong with a 38th place finish at Pro Tour Paris, he slipped dramatically in Nagoya, and then failed to make Pro Tour Philadelphia. Then, out of the blue, he stormed back, drafting incredibly well to take home the title at Grand Prix San Diego just a week ago. Now, he finds himself performing admirably yet again, setting the stage for what I'm sure will be a great day for him tomorrow.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r6_shenhar_vs_utter-leyton.jpg)
+![](https://i.ormos.uk/30/29/3029d2434e6a8e1a994c3282c18da2f4d814ecb6ac81390e822dfb21e5297cf7.jpg)
 
 *Two opponents: one North, one South, both a little East of San Francisco.*
 
@@ -96,7 +96,7 @@ Surely there were answers to the metallic minions of the [Tempered Steel](https:
 
 Utter-Leyton began the second game with a mulligan. More than content with his opening draw, Shenhar once again started off with the all-important first-turn mana critter, this time a [Birds of Paradise](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise). Just as in the first game, Utter-Leyton fired out with a [Glint Hawk](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk) and a [Memnite](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) on the first turn, immediately putting the screws to Shenhar. Shenhar clogged up the ground, ramping into a [Blade Splicer](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Splicer) and a [Garruk Relentless](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Relentless). Shenhar attacked with his team on the following turn before using his Garruk to eat Utter-Leyton's [Glint Hawk](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk). Unfortunately, this decision left him with no blockers to protect the planeswalker, causing Garruk to drop to a [Memnite](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite)'s attack immediately thereafter.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r6_shenhar.jpg)
+![](https://i.ormos.uk/3a/81/3a817e80a807dadf292889db2d25162d5c58189bae1af83aff6618a0116bd898.jpg)
 
 *Despite a brief stumble, Shahar Shenhar manages to bring the match to a third game.*
 
@@ -118,7 +118,7 @@ For the final game of the Standard rounds, Shenhar once again had the ideal star
 
 This time around, when [Memnite](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) tried to finish Garruk off, Shenhar protected him with the [Mortarpod](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod), eating the little metal snack. Utter-Leyton filled the void with a [Glint Hawk](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk) and an [Etched Champion](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion), still out of metalcraft. Shenhar began his turn by making a deadly Wolf token before using a [Fiend Hunter](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter) to remove the Champion while he still could. Utter-Leyton was down to a lone [Glint Hawk](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk), two [Plains](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), and two copies of [Inkmoth Nexus](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus). With three cards in hand, he sat and contemplated. Shenhar had the same number of cards in hand, and a much better board. Eventually, Utter-Leyton activated his [Inkmoth Nexus](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus)es and sent them at the two-loyalty [Garruk, the Veil-Cursed](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+the+Veil-Cursed) while the [Glint Hawk](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk) hit Shenhar himself. The [Birds of Paradise](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) took one for the team, jumping in front of a Nexus and keeping Garruk alive. After combat, a [Mox Opal](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal) allowed Utter-Leyton to play a second [Glint Hawk](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk) for free.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r6_utter-leyton.jpg)
+![](https://i.ormos.uk/20/57/2057ec1cadfb564a0ff0ed36347f6cb3c015003832a79bc62a684972b90240b3.jpg)
 
 *Josh Utter-Leyton's [Tempered Steel](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) deck gets a little poisonous to claim the win over Shahar Shenhar.* 
 

@@ -50,7 +50,7 @@ Wow! What a table. With three rounds to go, the 8 players at table #1 were (in d
 
 Mark Le Pine took first pick, first pack Tribal Flames, announcing his intention to play red rather loudly by passing up Goham Djinn, Duskwalker, and Utopia Tree among others. The Tree fell all the way to Linde, 7th, while Vienneau send some clear signals of his own by drafting Metathran Zombie and Phyrexian Battleflies. When Vienneau followed up with 7th pick Opt in the next pack, everyone at the table assumed he was black/blue. Linde did take a Phyrexian Reaper, but then settled into green/white, especially since Blackwell (on his right) was also black. By pack 3 all three seemed to have settled into their colors. Linde took Llanowar Knight, Vienneau took Ravenous Rats, and Le Pine took the red guildmage. In pack 4 Linde took an Explosive Growth, passing Urborg Emissary to Vienneau.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/Fdvienneau.jpg)
+![](https://i.ormos.uk/87/af/87af4eeff2be39e54963e9b250119874e82b62887281b7c14229b68a18b11e5b.jpg)
 
 Then all hell broke loose. 
 
@@ -60,7 +60,7 @@ Vienneau must be living right because he then opened a Shivan Emissary. Vienneau
 
 Halfway through the draft all Vienneau had was amazing removal, but as the draft progressed he put together quite a fine creature base as well. He was even helped out by Mark Le Pine. Le Pine's reaction to the savage beating that was delivered by Vienneau was to start drafting Maniacal Rage dot deck. Le Pine second picked a Maniacal Rage over Halam Djinn, handing the Djinn straight to Vienneau. Le Pine then took Kavu Aggressor over Agonizing Demise! Le Pine decided that his draft was going so badly that he had to try drafting a mono-red weenie beatdown deck. Yes, mono-red. In his next pack he took Firebrand Ranger over Shivan Emissary. So while he could have had two Demises and an Emissary in his red-touch-black deck, instead he has mono-red. Le Pine spent most of the end of the drafted counter-drafting the creatures that could destroy him: Crimson Acolyte and Galina's Knight.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/Fdlepine.jpg)
+![](https://i.ormos.uk/19/02/1902be9cea998c62c81d44db445d65667304793a9ca7c68bd7899ec92aa2384a.jpg)
 
 When Le Pine sat down to build his deck he counted up 25 red cards. So he just added 15 Mountains and shuffled it up! On the one hand I have to tip my cap to Le Pine for coming up with an innovative strategy and then sticking to it. His deck is certainly original - including 3 Maniacal Rages and 2 Stuns - and I watched Trevor Blackwell 3-0 the last draft with red/green 2-mana 2-power beats. However, Le Pine had to play Searing Rays and his Tribal Flames and Apprentice aren't exactly good in a 1-color deck. And he's playing 4 copies of Turf Wound! 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 6a53d809adf07d41fd9ff8a309b7b267f4d9d6ea34b892f74285c0e11ba4b8d0
 render_recovery: []
 ---
-### ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a887.jpg)*Frank Karsten vs. Christoph Lippert*Game 1
+### ![](https://i.ormos.uk/d1/8f/d18fea8eb874525c6f4d59e707842ff35e446ac8bd7a2c922514ede2ad4ebb9f.jpg)*Frank Karsten vs. Christoph Lippert*Game 1
 
 Karsten wins the dice roll and decides to play first. An early Cephalid Scout is Afflicted after an end of turn Words of Wisdom but Lippert replaces it with a Diligent Farmhand which is soon gets sacced for another forest. Karsten produces a Skywing Aven and Lippert decides to summon an Aven Smokeweaver. A Soul Scourge for Karsten changes the life totals for the first time, reducing Lippert to seventeen but he answers with another Skywing Aven. 
 

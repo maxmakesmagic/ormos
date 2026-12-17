@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a895.jpg)
+![](https://i.ormos.uk/54/87/5487f1f388620e4aadfa25e2dfdbf61ee79912b847b947c6cf8cfeccdca96c4d.jpg)
 
 Yet again in this Pro Tour there was another rematch from yesterday, as these two had been paired up in the third round of the masters. (Kai had won). These two Godzilla teammates had also met in the Grand Prix Lisbon final where once again Budde had been victorious.
 
@@ -85,7 +85,7 @@ At this stage Kai revealed to his teammate that he had kept a one land hand.
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a894.jpg)
+![](https://i.ormos.uk/0c/a3/0ca3ee0a32430feea48643e5f3c0617e2145a093a2fbe8410fc61414e0bd7e22.jpg)
 
 Patrick sideboarded in an extra [Angelic Wall](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Wall) and a [Spirit Flare](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Flare). Kai sideboarded in a bunch of Coral nets.
 
@@ -95,7 +95,7 @@ A [Master Apothecary](https://web.archive.org/web/20020503000000/https://gathere
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a896.jpg)Kai asked Patrick to play first this time, and once again Patrick had to mulligan.  
+![](https://i.ormos.uk/fa/aa/faaafe1a8817e3596df9ca1abbcbca7e5db237d74ce51a0ffb69c011f1b1ae26.jpg)Kai asked Patrick to play first this time, and once again Patrick had to mulligan.  
  Kai: "Whoever mulliganed has won so far, but that was playing second."
 
 The first creature this game was a second turn [Beloved Chaplain](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beloved+Chaplain) from Budde, who was elated to see his opponent miss his third land drop on both turns three and four. With an empty table on his opponent's side Kai then continued to lay creatures – [Hallowed Healer](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Healer) then [Aven Fisher](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fisher). Finally Patrick managed a third land and made a [Skywing Aven](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven), but Kai's reply was even stronger – an [Aven Windreader](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Windreader). The Juggernaut's board position then went from sublime to ridiculous as he cast [Deep Analysis](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), flashed it back, then made an [Angel of Retribution](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Retribution). All Patrick could do was make a [Teroh's Faithful](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teroh%27s+Faithful) and a [Dreamwinder](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamwinder) and try a couple of tricks with discarding Arogant Wurms and [Spirit Flare](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Flare)s, but the amount of beats on the table was just insane.

@@ -83,7 +83,7 @@ Andrew Brown will appear in highlighted text.
 
 From the very beginning, spells that kill creatures have been more efficient than the creatures they're killing. They must be, otherwise it's too hard to play catch-up and the deck that's ahead will tend to stay ahead. But making the removal more efficient runs the risk of a deck full of creatures never being able to establish a board in the first place. The cleanest solution is to make sure there are some creatures the removal can't answer efficiently.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quagnoth)](https://web.archive.org/web/20210325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quagnoth)
+[![](https://i.ormos.uk/b9/1a/b91ae4a8cad123f4f2a6d3579b8e6647f38ffeb82d255c7c33e3c4633f337f90.jpg)](https://web.archive.org/web/20210325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quagnoth)
 
 Protection is a bit heavy-handed for this purpose, though. It also hampers blocking and racing as ways to combat the cards with the mechanic. So, it wasn't long until designers started looking for more targeted (pun intended) approaches to the challenge. Eventually, they settled on the simplest implementation, and in *Future Sight*, shroud became a keyword.
 
@@ -103,7 +103,7 @@ A hexproof card that has caused a large range of emotions is [Gladecover Scout](
 
 The biggest issue with the deck is that the general lack of counterplay available can be frustrating to play against. However, given sideboard options, I would say that the Bogles archetype has a positive impact on Modern. But as more players play Best-of-One on *MTG Arena*, we are likely to avoid supporting Bogle-style decks for Standard since sideboarding is the main point of counterplay.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghostly+Prison)](https://web.archive.org/web/20210325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison)
+[![](https://i.ormos.uk/2c/30/2c303175d2802d5c1e86023244e982e3f1f877b3365db92b5a3119a6cbde7969.jpg)](https://web.archive.org/web/20210325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison)
 
 In short, it's not much fun to feel powerless—a lesson that recalls some previous *Magic* design solutions to problems. We don't actually need to turn off removal against so many creatures, we just need to make it less effective.
 

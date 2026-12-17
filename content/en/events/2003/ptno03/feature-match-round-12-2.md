@@ -351,7 +351,7 @@ render_recovery:
 ---
 * * *
 
-![Feature Match: Berkowitz vs. Humpherys](http://www.wizards.com/sideboard/images/ptno03/884.jpg "Feature Match: Berkowitz vs. Humpherys")
+![Feature Match: Berkowitz vs. Humpherys](https://i.ormos.uk/fb/19/fb19c19d3cb5d1a7446a2d722a39ae29b4f04c0f363917179e0471a51056b7d6.jpg "Feature Match: Berkowitz vs. Humpherys")
 
 After his parting of the ways with CMU-TOGIT earlier this year, there were some rumors that put Jordan Berkowitz on wearing the red and black dragon for YMG. Love him or hate him, there is no denying that Jordan is one of the hottest young players on the tour. After his Top 8 performance at Pro Tour Venice he made the Top 8 a US Nationals and just missed the final cut at this past World Championships with a heartbreaking 10th place finish.
 
@@ -361,7 +361,7 @@ Only half of the team was playing the deck and the other player-Mark Zajdner-fai
 
 ### Game 1
 
-![Da Hump, now with 15% more beard](http://www.wizards.com/sideboard/images/ptno03/885.jpg "Da Hump, now with 15% more beard")
+![Da Hump, now with 15% more beard](https://i.ormos.uk/21/c7/21c7d0d24cd2dffc7d7757dbdcb72704fddba42070670723b6c331bced976782.jpg "Da Hump, now with 15% more beard")
 
 Theoretically, both players are aware of the others decklists but Jordan has not paid enough attention to the YMG list and when Dave played a Chrome Mox and imprinted a Moment's Peace he had to laugh, "This deck is crazy. You YMG guys have the craziest stuff!"
 
@@ -383,7 +383,7 @@ Dave 0 - Raw Talent 1
 
 ### Game 2
 
-![Somebody call the Toon Town Police!](http://www.wizards.com/sideboard/images/ptno03/883.jpg "Somebody call the Toon Town Police!")
+![Somebody call the Toon Town Police!](https://i.ormos.uk/f7/81/f7816ff1c5b07d8fb034f0e283e5d047cfdc60853fd7492d59eecae2f25fa4ea.jpg "Somebody call the Toon Town Police!")
 
 Dave sided outmost of his creature control for Dust Bowls and Naturalizes. He left in some Oaths and all but one of his Moment's Peace. Meanwhile, Jordan brought in four Smokestacks and Mindslavers.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 693d130d04ed60b511cd5e5347326d38bb2c58026d1b357a7540c5870f2cbb68
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/157fm11blackwell.jpg)
+![](https://i.ormos.uk/b3/59/b35995b6125063e5abdce14e5eee228adbb5e6300ad1cb4f2d3586036169c58f.jpg)
 
 Trevor Blackwell got paired down against David Williams in round 11 of GP Denver. Blackwell was 7-2-1 and Williams was 7-3.
 
@@ -54,7 +54,7 @@ David Williams is coming off a disappointing DQ in the top 8 of World Championsh
 
 Game one went well for Blackwell at first. He beat down Williams with a Mongoose at first while he Repulsed his William's [Galina's Knight](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galina%27s+Knight) two turns in a row. Williams played a [Lightning Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) that got two Fires played on it. Williams played a [Galina's Knight](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galina%27s+Knight) and a [Goblin Legionnaire](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire) to stop the beats. Blackwell returned with a 4/5 [Emblazoned Golem](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emblazoned+Golem). Williams got back in the life race by playing Ice on Blackwell's Golem two turns in a row. Williams then drew a [Lightning Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel), which sealed up the match for him.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/156fm11williams.jpg)
+![](https://i.ormos.uk/03/d8/03d8d92874bfc215f2ddf583e6426d652a40b4ffa95ff86e60d7ba3c0ca328f4.jpg)
 
 Game two, Williams played a [Galina's Knight](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galina%27s+Knight) and a [Goblin Legionnaire](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire) early. Blackwell Flametongued the Goblin, which made the world safe for the [Lightning Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) that Williams played the next turn. Blackwell won a counter war to [Repulse](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse) the Angel, but Williams just played it again and continued the beats. A pair of Rages finished off Blackwell.
 

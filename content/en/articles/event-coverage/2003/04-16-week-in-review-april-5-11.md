@@ -83,7 +83,7 @@ It was Sweden’s Mikael Polgary who claimed the title in the end, propelled to 
 
 ### Player of the Year Race Update
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/935.jpg"><br><i>The Germans and Americans dominate the Race.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/04/c7/04c76f4da2a5f94b447c43dd58997a250def442f419b626fe136235f6e18ca47.jpg"><br><i>The Germans and Americans dominate the Race.</i></td></tr></tbody></table>
 
 Surprising no one, Kai Budde is once again in significant lead in the race. He is currently at sixty nine points, while second place is held by teammate Dirk Baberwoski at only forty eight points – a Pro Tour second place finish behind Kai. Both Baberowski and Budde jump-started their season with a team Pro Tour win and have continued to earn steady points since. Their third teammate Marco Blume is currently in ninth place with thirty three points.
 

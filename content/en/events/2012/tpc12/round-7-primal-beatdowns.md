@@ -68,7 +68,7 @@ archive_source:
   sha256: 38be64692fb5fffee38a718ce932919922f0965fe07d604f76720965e57330f9
 render_recovery: []
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/fm6)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/fm6)
 
   
 [Alexander Hayne  
@@ -83,7 +83,7 @@ Brian Kibler
 
  
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120830000000/http://media.wizards.com/legacy/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/featurematch)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120830000000/http://media.wizards.com/legacy/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/featurematch)
 
   
 [Shuhei Nakamura  
@@ -94,7 +94,7 @@ Earlier this year, ChannelFireball teammates Paulo Vitor Damo da Rosa and Brian 
 
 This time around, the two players are 3-3 at the *Magic* Players Championship and in need of a very strong run in order to advance to Friday's final matches.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r7_pv_v_kibler.jpg)  
+![](https://i.ormos.uk/08/bf/08bfea1bd30dafbdf41c9f65de06f0f5059896b5c98bc1247f855c16ef3b19d2.jpg)  
 *Pro Tour *Dark Ascension* finalists clash under the spotlight once again!*
 
 Will Damo da Rosa be able to even the score against Kibler? Or will Kibler once again emerge victorious?
@@ -103,7 +103,7 @@ Will Damo da Rosa be able to even the score against Kibler? Or will Kibler once 
 
 Damo da Rosa began the first game with a [Krenko's Command](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%27s+Command) and a [Liliana's Shade](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Shade), but these creatures were no match against Kibler's start of [Farseek](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), [Elvish Visionary](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary), [Deadly Recluse](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadly+Recluse), and turn four [Garruk, Primal Hunter](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Primal+Hunter) (which he got fifth pick in the third pack of the draft).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r7_pv.jpg)  
+![](https://i.ormos.uk/60/64/6064b85dfeb8ff039ec790150faf633f525daed7f518d56e907399c02b600d16.jpg)  
 *Damo da Rosa attempts to stay afloat in a rocky first game.*
 
 Without any way to break through and kill the [Garruk, Primal Hunter](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Primal+Hunter), Damo da Rosa could only watch as Kibler made beasts and ticked up his planeswalker's loyalty counters. When Kibler finally used the ultimate ability on his [Garruk, Primal Hunter](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Primal+Hunter) to make eight 6/6 tokens, Damo da Rosa promptly conceded.
@@ -116,7 +116,7 @@ The second game went even worse than the first for Damo da Rosa as he had to mul
 
 Damo da Rosa did have a [Knight of Infamy](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Infamy) to put some early pressure on Kibler, but that was it. Before Damo da Rosa even drew his third land, Kibler had cast a [Sentinel Spider](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel+Spider), a [Vastwood Gorger](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Gorger), and [Garruk, Primal Hunter](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Primal+Hunter).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r7_kibler.jpg)  
+![](https://i.ormos.uk/a9/b3/a9b33838d3f933424369d83641f0646af5d01055a7a210e38bce05aed5e42628.jpg)  
 *That is not a board that you want to be staring down.*
 
 His green creatures and the planeswalker made short work of the Brazilian pro.

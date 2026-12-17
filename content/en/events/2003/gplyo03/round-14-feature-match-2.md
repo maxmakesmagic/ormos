@@ -97,7 +97,7 @@ A Steel wall was made by Wolfgang, followed by Leaden Myr.
 
 When the fun continued, Wolfgang made a Nim Replica, while Jelger built a Fangren Hunter that got to attack Wolfgang to 16 on his next turn. Yothian Soldier and Auriok Transfixer joined the Hunter, but a Bolt made the Transfixer a dead one and Wolfgang made a Nim Shrieker in his own turn.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a866.jpg)
+![](https://i.ormos.uk/d1/24/d124058ee8c807b010b7e1ea8f5a8376799f967123d948b76ac14e2f6105bdbf.jpg)
 
 Skyhunter patrol was made by Jelger and it got to attack along with the Hunter to bring Wolfgang to 7. The Hunter was saved with a Predator's Strike when blocked by the Replica and the Replica was sacked for nothing.
 
@@ -116,7 +116,7 @@ War Wagon served for three, and a Clockwork Condor on Wolfgang's side of the tab
 
 War Wagon and Malachite Golem entered the redzone and the Condor chose to block the Golem that got pumped with Predator's Strike. Wolfgang took 6 in total and the Scythe was the lonely artifact on Wolfgang's side of the board.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a867.jpg) Nim Replica was next played and Jelger decided it was time to alpha strike, with only the Auriok Bladewarden on hold for the time being. Nim Replica traded with the War Wagon and Wolfgang went to 4 life.
+![](https://i.ormos.uk/68/7a/687ad6f4535e9f83eaae1bfd38dc0cc4598e0a9e800573d9161e5a1ef1842f75.jpg) Nim Replica was next played and Jelger decided it was time to alpha strike, with only the Auriok Bladewarden on hold for the time being. Nim Replica traded with the War Wagon and Wolfgang went to 4 life.
 
 Moriok Scavenger (targeting the Replica) was brought to the stage and Jelger thought attacking with just the Golem would be enough. Shatter killed the 5/3 before damage could be assigned.
 
@@ -148,7 +148,7 @@ Jelger did not think he deserved to win that last game.
 Wolfgang would play first. Both players kept their hands.  
  A Silver Myr was played and got to serve for 1. Jelger made Cathodian after a Leaden Myr saw play on Wolfgangs side. Cathodian made Wolfgangs total 17 and a Yothian Soldier saw play. Nim Shrieker and Soldier Replica were made by Wolfgang and Jelger. Wolfgang Consumed the Spirit of the Cathodian and gained three while Jelger lost 3. Minds Eye got Deconstructed in mid air and with the available mana Fangren Hunter was made. 
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a868.jpg)Jelger's team served for a lot of damage and put Wolfgang to12, while Soldier Replica killed some Myrs and Shriekers as a bonus on Wolfgang's side. Transfixer was built on Jelger's side along with a Bladewarden, but the latter got Bolted.  
+![](https://i.ormos.uk/dd/1a/dd1af9da719c5e308a2b8bba28893010fb3c1588b85874541fd524be2ed39afb.jpg)Jelger's team served for a lot of damage and put Wolfgang to12, while Soldier Replica killed some Myrs and Shriekers as a bonus on Wolfgang's side. Transfixer was built on Jelger's side along with a Bladewarden, but the latter got Bolted.  
 Barter in Blood killed not much on Wolfgang's side while Jelger had to say goodbye to Transfixer and Yotian Soldier. Moriok Scavenger returned nothing more than a Leaden Myr and was joined by a Shrieker to make the most of Wolfgang's team, but Wolfgang had to go to single digits from the Hunter.
 
 Yotian soldier was made by Jelger and Wolfgang made nothing more than a change of lifetotals. During Jelgers next attack, all Wolfgang could show Jelger was a lot of land in hand and Jelger thought that would not be enough to secure a win.

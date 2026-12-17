@@ -48,7 +48,7 @@ render_recovery: []
 
 ## The Pod
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/198.jpg)
+![](https://i.ormos.uk/83/be/83be0f1779c5d2b3487baab4c6f5da1b42dc0df5d7cfd30f825a9ba8625192d4.jpg)
 
 1.  Helio Felix (Portugal)
 2.  Gus Villena (Spain)

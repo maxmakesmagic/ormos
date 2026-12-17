@@ -102,7 +102,7 @@ render_recovery:
   - Scion of Darkness
   occurrences: 63
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a916.jpg)
+![](https://i.ormos.uk/35/d4/35d4fa4d32d6ce9beb3112aaf480f95bfbce15b961425d4890b8c774280df6fc.jpg)
 
 You know you're at a tough draft table when Dave Humpherys has only the 5th highest Pro Tour point total and half the guys who are drafting have "Pro Tour winner" on their resume. Each of the drafters at table 7 sat down with a 3-1 record, knowing that the next three rounds were crucial. Whoever posted a 3-0 mark would probably get to sit down at draft table #1 on Saturday morning, but anyone who picked up 2 losses would only get to sit down in the side events area. Here's how they lined up:
 
@@ -119,7 +119,7 @@ I watched Wise and Baberowski draft their decks and by the end of the draft Babe
 
 It all started in pack #1 when Baberowski was faced with a classic dilemma: Sparksmith or Slice and Dice. One the one hand it's great to get such a high-quality first pick, but on the other hand you have to pass your neighbor a great red card and then hope he doesn't completely screw you in the second set of packs. Well, Baberowski took the Slice and wound up sharing not just red but also white with his left-hand neighbor (Tessitori). Baberowski debated long and hard about his second pick: Pacifism or Riptide Entrancer. He wound up settling on the Entrancer, probably because blue-red is such a powerful archetype, but that Pacifism went straight into Tessitori's pile so when Baberowski later switched into white, he could have anticipated problems.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a913.jpg)
+![](https://i.ormos.uk/3b/81/3b8155b429acf8fc9bc23cf9ce1ab1e13e6d17aa82d687f03a3b64fc238b5473.jpg)
 
 Wise had made the very obvious first pick of Infest. He then took Shock second, from a pack that didn't have much else in it other than a Threaten (which Baberowski took). When Wise then took a third pick Choking Tethers it looked like both he and Baberowski wanted blue-red and it was like watching a slow motion automobile accident.
 
@@ -131,7 +131,7 @@ When Baberowski's sixth pack had no playable red or white cards he was forced to
 
 Dirk thought long and hard about whether to first pick Deftblade Elite or Defender of the Order. He eventually decided on the Elite. He then took Swooping Talon over Wingbeat Warrior second and made quite an interesting third pick: faced with a choice between Deftblade Elite and Wingbeat Warrior, he decided instead for Keeneye Aven, reading it (correctly) as a sign that there would be more blue cards to come. Way back in the first set of *Onslaught* packs when Baberowski was first thinking about blue, he didn't get anything good passed to him after about pack 3. But if Gary Wise really was drafting blue, there's very little chance Baberowski would have gotten a shot at this third pick Keeneye Aven. So Baberowski took it. The very next pack confirmed his theory: he got to choose Wall of Deceit over a second Keeneye Aven. Echo Tracer fifth (over White Knight) was followed by Daru Stinger sixth (over Keeneye Aven and Primoc Escapee). The hits just kept coming with Deftblade Elite seventh and Mistform Seaswift*eighth*. It was indeed a great escape for Baberowski.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a912.jpg)
+![](https://i.ormos.uk/80/ca/80ca6b9b3f711734fa8c8df0e2e152accde22e3a798ea0953ae4efa415b3deb3.jpg)
 
 When last we talked about Gary Wise's draft he had an Infest, a Shock, a Choking Tethers, and was thinking about dipping into green. By the time the first set of *Onslaught* packs ended he was clearly black (with Shepherd of Rot, Severed Legion, Thrashing Mudspawn, and Feeding Frenzy), but it wasn't at all clear what his other color (or colors) would be. His first pick from the second set of *Onslaught* packs put him to a decision: it was yet another Sparksmith/Slice and Dice pack, but this one had Kamahl thrown in for extra flavor. Wise knew that his deck wasn't set up well to live through a Slice and Dice so he took the Sparksmith. He laughed when his next pack gave him the option of Mythic Proportions, but Smother was a plenty good card for his black-red deck. Third pick Death Pulse was nice too. For the rest of the draft Wise drafted the best red or black card available to him and passed along all those blue and white *Legions* goodies to his buddy. For his trouble he was rewarded with a Graveborn Muse and the opportunity to draft two different copies of Scion of Darkness (he only took one of them).
 

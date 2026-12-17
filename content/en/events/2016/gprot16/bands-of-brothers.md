@@ -94,7 +94,7 @@ I asked myself if I had said something silly, as looks of puzzlement filled my v
 
 With my doubts dispelled, Lukas and Markus quickly gave me the run down on the family's *Magic* “heritage”. They started playing together around Champions of Kamigawa, which was released in 2004. In particular, they were drawn to the great artwork and the presence of cool Samurai.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brothers+Yamazaki)](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki)
+[![](https://i.ormos.uk/d5/bb/d5bbc1fabbc1690ae9b4ee70ccb5372de864531796efc428014558b71d64d905.jpg)](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki)
 
 Well, the brothers are not wrong. Samurais are pretty cool and they quickly fell in love with the flavor and lore of the Japanese-styled plane. However, they didn't “go competitive” until two years ago, when Khans of Tarkir was added to the mix. As they grew older and “wieser”, their thirst for competition increased gradually. Lukas assumed the role of the eldest and pitched the idea of attending Grand Prix Trials, Preliminary Pro Tour Qualifiers and Grand Prix together. The idea was well-received and they would find themselves at local stores on a weekly basis.
 

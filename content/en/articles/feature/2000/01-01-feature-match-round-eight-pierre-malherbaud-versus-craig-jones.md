@@ -63,7 +63,7 @@ These players were both on 5-2 going into the final round of day one, which mean
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/942.jpg)
+![](https://i.ormos.uk/59/1b/591b12693d40ced2a6ac1d22140511336ae254fe5e97b23e2556345ded929bdb.jpg)
 
 Craig got stuck on only three lands while Pierre had the chance to develop his mana-base with [Fertile Ground](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Ground). The Englishman had to counter [Destructive Flow](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructive+Flow), and he found his fourth land on the next turn, allowing him to play a [Lightning Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) and start the offence, but Pierre reduced him to one land with [Global Ruin](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Global+Ruin). Still, as Craig pointed out, "the [Lightning Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) might go all the way."
 

@@ -61,11 +61,11 @@ archive_source:
   sha256: d49d734c763fd189d8c416a036de9be3930b25520e15be51917e89e32faee845
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/top8.jpg)  
+![](https://i.ormos.uk/02/45/0245c8484c8e6f08a9a9a438d01eb8dc146943cf828ea60d0ca444d9baf68916.jpg)  
 *Grand Prix Richmond Top 8* 
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/lsv.jpg)
+![](https://i.ormos.uk/23/b9/23b9e5218c0943376aa9b5559740ce7e1f59bd8da165ab807d83bb60c554f066.jpg)
 
 **Luis Scott-Vargas** **Age:** 31 **Hometown:** Oakland, CA **Occupation:** Vice President, ChannelFireball.com 
 
@@ -86,7 +86,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/sigrist.jpg)
+![](https://i.ormos.uk/c4/e9/c4e9ae64c4de59e6b30888c4c0698c375d3aacc6279e3ca2e505225ac25ff1de.jpg)
 
 **Mike Sigrist** **Age:** 31 **Hometown:** Mansfield, MA **Occupation:** Student 
 
@@ -108,7 +108,7 @@ render_recovery: []
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/liu.jpg)
+![](https://i.ormos.uk/7c/57/7c57faebc5b45088a32ec63e13fdd02f05755e5d6bc9f2822cabb867c90aa497.jpg)
 
 **Brian Liu** **Age:** 22 **Hometown:** Toronto, Canada **Occupation:** Student 
 
@@ -128,7 +128,7 @@ render_recovery: []
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/friedman.jpg)
+![](https://i.ormos.uk/d7/9b/d79b497dff142ad6a61429246410a85f70e1930126e2d21638ead2f145fe25fc.jpg)
 
 **Ben Friedman** **Age:** 20 **Hometown:** Baltimore, MD **Occupation:** Co-Owern with Joe Dimestria, Day1MTG 
 
@@ -148,7 +148,7 @@ render_recovery: []
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/t8mcclain.jpg)
+![](https://i.ormos.uk/36/f5/36f54bbc9c686a7707edaf6b428d9dbefbc7d3ae12d9126b8e4bc64702c2e2cc.jpg)
 
 **Josh McClain** **Age:** 24 **Hometown:** Iowa City, Iowa **Occupation:** Student 
 
@@ -168,7 +168,7 @@ render_recovery: []
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/jones.jpg)
+![](https://i.ormos.uk/d0/55/d05505a58fcc0b8b5fafa57a4dd55a84973932cbb9d80b8d3fe4c8bf32b283cd.jpg)
 
 **Oscar Jones** **Age:** 16 **Hometown:** Salt Lake City, UT **Occupation:** Student 
 
@@ -188,7 +188,7 @@ render_recovery: []
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/Chackonal.jpg)
+![](https://i.ormos.uk/dd/22/dd22295f940b8d2e0c53c55a595c9728e1e1f16b246f04e402ac0bb012209690.jpg)
 
 **Vipin Chackoral** **Age:** 25 (It's my birthday today!) **Hometown:** Freehold, New Jersey **Occupation:** Accountant 
 
@@ -208,7 +208,7 @@ render_recovery: []
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/parke.jpg)
+![](https://i.ormos.uk/1a/d8/1ad8740bb8bb22a0be56c11a495d536388cea705d24a8978b1a7cfdd64aec7a0.jpg)
 
 **Jamie Parke** **Age:** 32 **Hometown:** NYC, New York **Occupation:** Miser 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: f6aef9b1a9d2ab3d9c0898200364dc117c53128b1f15a3261faf1f42ab03e1cb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a862.jpg)
+![](https://i.ormos.uk/eb/7b/eb7b8a11bbdad8ca8a1cbb8b5ea16b915145d0e407340a6a267fcacc27fb2c27.jpg)
 
 Junior Super Series Player Josh Tabak came from Madison, WI to be one of the 329 competitors of the $100,000 prize purse in the JSS Championships. First prize in this event is $20,000 in college scholarships to the college of the player's choice. 
 

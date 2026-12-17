@@ -73,7 +73,7 @@ render_recovery:
 ---
 Greetings, fellow Johnnies, and welcome to a results column that hopefully has been anticipated by many! I'll spare you all the folksy introductions today, and instead cut right to the juicy parts, since this article will be long enough as it is.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl78_pwCross.jpg)  
+![](https://i.ormos.uk/25/cf/25cf786be26ab169b11e20523324b96fafe9d6771bcdc00c008be712c30b2d9b.jpg)  
 
 This is the first of two results columns for the almighty Planeswalker Contest, which I kicked off at the end of last December. I've been plugging it as much as possible since, hoping to keep you all interested while I filtered out the results, and today is finally the day we see them! (If you are new to this Contest, go ahead and click [this link](https://web.archive.org/web/20100218000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ftl/68) to read the original challenge.)
 
@@ -81,7 +81,7 @@ Unlike the Birthday Contest (my first contest, which was held last summer), in w
 
 If you recall, this Contest began with a super-flavorful email about [Chandra Ablaze](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Ablaze), and if you all don't mind me starting the results, I'd like to begin with another!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl78_chandraAblaze.jpg)  
+![](https://i.ormos.uk/ef/fa/effa3a909034cf5c8651c53430cae01590f29a76669448c25a5dc8b59c59cecc.jpg)  
 
 Josh Jelin writes, "Have you seen Chandra's hair? What is that? Is she in a band? I think this deck conclusively answers the question: yes." Here's his rocking deck list.
 
@@ -147,11 +147,11 @@ Josh Jelin writes, "Have you seen Chandra's hair? What is that? Is she in a band
 
 Josh gushes, "Chandra plays at the [Krark-Clan Ironworks](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks). She ends all of her concerts by either smashing all of her instruments ([Shrapnel Blast](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)) and combining it with a three-part flaming guitar solo ([Lava Axe](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe)) or turning it up to 11 for some heavy metal ([Darksteel Colossus](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus)). [Song of Blood](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Song+of+Blood) helps fill the graveyard for Chandra's encore performance. And of course, what hair metal concert would be complete without the final countdown ([Final Fortune](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Fortune))?"
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Ablaze"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chandra+Ablaze"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Fortune"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Final+Fortune"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Ablaze"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chandra+Ablaze"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Fortune"><img alt="" src="https://i.ormos.uk/29/44/2944f8707639a8ee8849db3c5ff920ee60f4d4d7a5013b3ca2b70b304b37817a.jpg"></a></div></div></td></tr></tbody></table>
 
 Obviously, the deck riffs on artifact and red instants and sorceries to create a killer set list. Use your early Myr as fodder for the [Ironworks](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ironworks) or [Shrapnel Blast](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast), or just play defense with them and [Angelsong](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelsong). Either ramp into an "Iron Man" (the [Colossus](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossus)) or unleash [Chandra](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra)'s Ultimate, letting loose some [Lava Axe](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe)s along the way.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl78_sorin.jpg)  
+![](https://i.ormos.uk/79/14/7914d2c6aa151306c4f1139baeb7aa86f44c209f9023eb6d1fa32b5dff1f3d78.jpg)  
 
 Not all the entries were humorous in nature, though. QuickRime put a lot of time and effort into his red and black, super-flavorful [Sorin Markov](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin+Markov) deck, which really hit all my criteria for a Vorthos-happy planeswalker deck. In parts of an email that is, sadly, a bit too long to quote in its entirety, QuickRime analyzed the flavor texts of [Day of Judgment](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) and [Feast of Blood](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feast+of+Blood) to debate Sorin's exact personality. Take it away, QuickRime:
 
@@ -239,14 +239,14 @@ QuickRime also explained his all-spell deck list flavorfully:
 *   [Consume Spirit](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit), [Vicious Hunger](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vicious+Hunger), [Wretched Banquet](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Banquet): These cards all fit in with the hunger theme introduced on [Feast of Blood](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feast+of+Blood). [Vicious Hunger](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vicious+Hunger) mirrors [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin)'s First beautifully, while [Consume Spirit](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) for 10 works as a fine finisher with Sorin's Second. [Wretched Banquet](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Banquet) is a great [Innocent Blood](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood)-like kill spell.
 *   [Damnation](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation): Obviously a very powerful spell, this card is right down the more epic side of [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin)'s character street.
 *   [Dark Ritual](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual): A staple for black decks, this gets [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin) out early. I'm sure [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin) has no moral qualms about this kind of dark magic.
-![](http://wizards.com//mtg/images/daily/ftl/ftl78_tutor.jpg)  
+![](https://i.ormos.uk/06/78/0678557e2591311dc8bb0e26cb8cd439f62c82d9510a058eacd6597ab9b7693b.jpg)  
 
 *   [Demonic Tutor](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor), [Diabolic Tutor](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor): It seems likely to me that [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin) had some kind of instruction from powerful dark entities. These cards find the necessary pieces in this pseudo-singleton deck.
 *   [Hidetsugu's Second Rite](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidetsugu%27s+Second+Rite): Yes, it is red and references a setting-specific individual. However, this card combos extremely well with [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin)'s Second and is cruel enough to fit in such a dark deck. It is also a rather intriguing coincidence that the [Second Rite](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Rite) works so well with the planeswalker's second ability. Its not too farfetched to suggest that [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin) learned this sadistic ritual during his planar travels.
 *   [Infernal Contract](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Contract), [Sign in Blood](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sign+in+Blood): Dark mages like [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin) are always looking for more power. These cards give us just that, fueling both the control and combo aspects of this deck. The price is immaterial.
 *   [Lethal Vapors](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lethal+Vapors): Another way to keep down the creatures, this is a suitably devious way to win with [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin)'s Third. It's simple to use; just compel your opponent to trigger the self-destruct ability a few dozen times. They pay the price for each, and the sacrificing sits on the stack. Then, take lots of turns and win through another of the combinations.
 *   [Null Profusion](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Null+Profusion): This is a ridiculously powerful card engine in a mostly low-mana deck that also fits [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin)'s character well. It's all about cheating life, the universe, and everything.
-![](http://wizards.com//mtg/images/daily/ftl/ftl78_painsReward.jpg)  
+![](https://i.ormos.uk/90/18/9018995a4ec0a9029f3a05424319547e3bf4c08fb6cecd555905139fce8cc6ad.jpg)  
 
 *   [Pain's Reward](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pain%27s+Reward): On its own, this is a flavor fitting card draw spell like [Sign in Blood](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sign+in+Blood). With [Quicken](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken) and [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin)'s Third, it becomes the most ridiculous yet clever and sadistically beautiful way of winning in the deck.
 *   [Planeswalker's Scorn](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planeswalker%27s+Scorn): The name of this card alone assures its inclusion. This also offers reusable creature removal.
@@ -256,7 +256,7 @@ QuickRime also explained his all-spell deck list flavorfully:
 
 Nice! There were a lot of attempted [Hidetsugu's Second Rite](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidetsugu%27s+Second+Rite)s in [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin) decks (which were easily the most popular), but I felt QuickRime did the least stretching to include it in this contest. Great work!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl78_elspeth.jpg)  
+![](https://i.ormos.uk/02/ad/02ad0d66dcf7b7fb974a28dff746a7153c6522a03c3cf69d00a55b7a8d6d050e.jpg)  
 
 While [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin) generated the most decklists, Elspeth generated the least. Of these happy few, Gabriel Gutierrez's creation was easily the best.
 
@@ -343,7 +343,7 @@ While [Sorin](https://web.archive.org/web/20100218000000/https://gatherer.wizard
 
 **Flavorful Poetry:**
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl78_poetryAjani.jpg)  
+![](https://i.ormos.uk/bc/ae/bcaeae4c3fa301cb945e90329a526f91fa342548a01c9b796522032c41631930.jpg)  
 
 Two clever readers wrote some Vorthos-tinged poems to add to their decklist, and both were so exemplary amongst the rest of my emails that I had to include them. Here's Kelvin's poem about [Ajani Vengeant](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant):
 
@@ -449,7 +449,7 @@ Sounds fun and flavorful to me!
 
 **Flavorful Poetry:**
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl78_poetryBolas.jpg)  
+![](https://i.ormos.uk/69/9d/699d85c8adc076e0b3acccffbfed16d6810e8708cbb1d96dd5d00c08347c1a82.jpg)  
 
 Michael Lenahen dared to write a flavorful poem about the Big Bad himself: [Nicol Bolas, Planeswalker](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker).
 
@@ -554,13 +554,13 @@ Michael Lenahen dared to write a flavorful poem about the Big Bad himself: [Nico
 
 Michael also mentioned that the deck's goal is to put forth an early game of recurring creatures, while eventually wreaking havoc with Nicol Bolas himself. Deliciously evil!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl78_ajani.jpg)  
+![](https://i.ormos.uk/8a/fc/8afc370ed732c2790dbb174055108f10c34a6780706f26b81c0dc24d7c9ac503.jpg)  
 
 Two more decks and we're finished for this week. The following email was probably the best one I received for the whole contest. Mark Wischkaemper wrote me with the best father-son bonding story this side of *The Road* (er ... take that as you will). Mark and his father, both avid **Magic** players, discovered my contest and decided to challenge each other, with a unique twist: each picked the 'walker for the other. In a supreme example of family ties, they both picked [Ajani Goldmane](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane)!
 
 Here's Mark's resulting life-gaining deck, Ajani's Pride.
 
-> [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Goldmane)](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane)
+> [![](https://i.ormos.uk/ef/b1/efb1d86d3740ca9fde052540a8ba027bc37c44c3061cee80209af882ff3203ac.jpg)](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane)
 > 
 > [Ajani Goldmane](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane) has experienced a [Blessed Reversal](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Reversal). As he's aged, he has created his own [Intervention Pact](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intervention+Pact) to calm the fires in his heart. He prefers, now, the [Order of the Stars](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+the+Stars); the [Blessed Wind](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Wind) ruffling his mane or a few tender moments of [Silence](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence). He has built around himself walls — [Essence](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence) and [Reverence](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverence) together. He travels lonely areas such as the [Kabira Crossroads](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Crossroads). He might enjoy a few moments with some cubs, even of races other than the Nacatl, such as the [Children of Korlis](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Children+of+Korlis).
 > 

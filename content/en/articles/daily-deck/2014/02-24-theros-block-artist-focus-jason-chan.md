@@ -72,7 +72,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-To date, [Jason Chan](http://www.jasonchanart.com/) has created [sixty-eight fantastic pieces of art](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+Chan%22%5D) used on **Magic** cards, and one [token](https://web.archive.org/web/20140224000000/http://media.wizards.com/images/magic/daily/arcana/1147_9x5gdjtqoh_4.jpg%20). 
+To date, [Jason Chan](http://www.jasonchanart.com/) has created [sixty-eight fantastic pieces of art](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+Chan%22%5D) used on **Magic** cards, and one [token](https://i.ormos.uk/6f/5d/6f5d6afebb1eeb21f96a35fac871b92c8d82cda215c6976cbf4045020b3c0ed3.jpg). 
 
 In *Theros* block, thus far, he has given us both Xenagoses... Xenagi... (This is why I'm a designer and not a grammarian!) These are even more spectacular when you get to see the level of detail involved. His use of light is masterful and his compositions are always very well balanced. 
 
@@ -163,7 +163,7 @@ Spirit of the Labyrinth
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Bonnie Bruenderman](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_bonniebruenderman.jpg)**Bonnie Bruenderman**[@ViankiStudios](https://twitter.com/ViankiStudios)  
+![Bonnie Bruenderman](https://i.ormos.uk/1e/76/1e763527909cd16afd03411230cb466687a48a1d2d2971526cb75772682fbb86.jpg)**Bonnie Bruenderman**[@ViankiStudios](https://twitter.com/ViankiStudios)  
 [Email Bonnie](https://web.archive.org/web/20140224000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Bonnie%20Bruendermanamp;amp;headline=%5BTheros%20Block%20Artist%20Focus:%20Jason%20Chan%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20140224000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Bonnie%20Bruenderman)  
   
 

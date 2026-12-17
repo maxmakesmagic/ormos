@@ -46,7 +46,7 @@ render_recovery: []
 ---
 After facing off in Round 21 of the Team Rochester on Saturday, the United States and Japan had a little knowledge about how the other team might go in the Final Draft. However, since Japan won their previous encounter, the U.S. was left with something to prove.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/draft_japanus.jpg)*The opening of the packs seemed to favor the Japanese.*
+![](https://i.ormos.uk/8e/7b/8e7b8f75afd132c5463beb61f6d3835ae9f25758b10961f747d5eafccd70dcaa.jpg)*The opening of the packs seemed to favor the Japanese.*
 
 The draft quality seemed to skew a bit in favor of the Japanese players, with Ichiro Shimura (Seat A) ending up with the strongest deck at the table. His green-black monstrosity included a ton of token generators, and pump spells, and is topped off with [Vulturous Zombie](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie), one of the best cards in the set. Jon Sonne, Ichiro's opponent, has a decent deck, but probably needs to draw spells in the right combination to have a shot in that matchup.
 

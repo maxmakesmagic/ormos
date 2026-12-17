@@ -125,7 +125,7 @@ render_recovery:
   - Loxodon Warhammer
   occurrences: 2
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fujita.jpg)
+![](https://i.ormos.uk/cd/64/cd6469a10d0a1dc90fd088a05f96a2fc8b8d00f8012a745b55a644b94f538971.jpg)
 
 日本選手権準優勝、アジア選手権準優勝、グランプリ広島準優勝、グランプリ台北でも準優勝。数多くの銀メダルを勝ち取ってきたことで知られる「シルバー・コレクター」藤田修がここアムステルダムの地でとうとう念願のプロツアーでの成功を果たすこととなった。ちなみに、藤田が今大会の日曜日に勝ち残ったことで、日本勢としては個人戦プロツアーでは5大会連続での決勝ラウンド進出という快挙を果たしたことにもなる。
 
@@ -157,7 +157,7 @@ render_recovery:
 
 **Sideboard**:今回のアムステルダムでの（予選ラウンドの）戦いで印象的だったことってありますでしょうか？　
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm10ja_1.jpg)
+![](https://i.ormos.uk/2a/19/2a19853a8b62a434b8c4702636527e16f523c78363a1da50154c9c40b03e4b75.jpg)
 
 **藤田**:反省すべき点なら第3ロチェスターかな。中野と一緒だった（ほかには大澤、Tomi Walamies、Gabe Walls、Richard Hoaenなどが同席だった）卓なんだけど、《鉄のゴーレム、ボッシュ/Bosh, Iron Golem》とかに目がいってついつい色主張が遅れたのはあかんかったね。
 
@@ -193,7 +193,7 @@ render_recovery:
 
 **藤田**:いやあ、ブードラでもなあ。いい勝負やね。
 
-![](https://www.wizards.com/sideboard/images/ptams04/fujita2.jpg)
+![](https://i.ormos.uk/bb/ff/bbffa8ea3d220626d6ea76051e6c608a42353ac02baed8bf21a7d8a08424f13d.jpg)
 
 **Sideboard**:では、藤田さんが1番席のプレイヤーとしてこれから決勝ドラフトに参加するとします。そして《ロクソドンの戦槌/Loxodon Warhammer》と《水晶の破片/Crystal Shard》が出た場合は《水晶の破片/Crystal Shard》ですね？
 

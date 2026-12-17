@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a932.jpg)
+![](https://i.ormos.uk/cb/5c/cb5c6918e8cf8cb5048c34ea263cc83f7f2f4da3b13f9f5454be0f1dcd24fb03.jpg)
 
 "I like your deck," said Brian Hegstad appreciatively. "We tried a couple of versions of that deck, but none of them worked."
 
@@ -71,7 +71,7 @@ Harvey used the Verge at the end of his fourth turn to get three colors; he had 
 
 Brian, seeing his opportunity, spent several minutes debating what to do. It was now turn 5, and fifteen minutes had passed. Finally, he decided to take advantage of the unexpected opportunity by Mind Sludging Eugene for five. Unfortunately, Eugene had wisely kept a full hand for just such an opportunity, and dropped all but the critical Wake and [Holistic Wisdom](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holistic+Wisdom) after several long moments of consideration, casting the Wake the next turn. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a934.jpg)
+![](https://i.ormos.uk/70/e8/70e8af329696fe4fc5768e917ea0e023d14ece79028c169b5f5b46cadc41ea80.jpg)
 
 Hegstad wished for a [Mutilate](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate) that could hit enchantments.
 
@@ -109,7 +109,7 @@ Hegstad mulliganed in silence, then mulliganed down to five; not a good start fo
 
 Hegstad summoned Braids - his main hope of defeating the Wake deck. Unfortunately, Harvey sacked a plains the next turn, then dropped a Wake, thereby defeating Hegstad's strategy of attacking Harvey's mana base; when every land produces two mana, it's not nearly as painful to sacrifice one.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a936.jpg)
+![](https://i.ormos.uk/b1/65/b165ee597937a589f16d694b700d4003a0d34a48a65bcfded64dc9da4a814fbe.jpg)
 
 Braids attacked; Eugene [Living Wish](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish)ed for, of all things, [Major Teroh](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Major+Teroh), who seemed relieved to show up in a deck that might actually get to use him before he gets sacrificed. He Burst Braids back to Hegstad's hand during the attack phase, right after Hegstad had fed yet another a swamp to our favorite psycho; rather than recast her and sacrifice another much-needed swamp during his upkeep, Hegstad instead Scryed again at the end of Harvey's turn, this time for three, searching for anything that could stop this slow juggernaut of a deck. 
 

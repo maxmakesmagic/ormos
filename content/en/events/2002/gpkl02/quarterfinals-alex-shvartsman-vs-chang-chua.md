@@ -86,7 +86,7 @@ render_recovery:
   - Ghostly Wings
   occurrences: 37
 ---
-![](http://www.wizards.com/sideboard/images/gpkl02/a935.jpg)
+![](https://i.ormos.uk/09/17/0917c76dfddc6a1d237cc01b2e4de90e085e336a0377678c5e51015120f53c00.jpg)
 
 Everyone knows smilin' Alex Shvartsman, Grand Prix party-crasher. It's no surprise to find he managed to run his final table to get a seat in the Top 8. His deck is particularly nasty, a black-green bit of brutality headed by none other than Laquatus's Champion. Shvartsman's used to having that bad boy win Grand Prix for him.
 

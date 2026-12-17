@@ -44,7 +44,7 @@ archive_source:
   sha256: 4422ea8425291be175e241558bea64a506f961710e19f7b570df380a1870817f
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpnagoya02/a977.jpg)*[www.shop-fireball.com](http://www.shop-fireball.com/)*The Megapowers exploded in this round nine Feature Match. One one side was [www.shop-fireball.com](http://www.shop-fireball.com/), the trio of Jun Nobushita, Tsuyoshi Ikeda, and Jin Okamoto. They tried their best not to be smug. They were facing underdog fan-favorite P.S.2, supercharged by the presence of Katsuhiro Mori alongside Masashiro Kuroda and Masahiko Morita.
+![](https://i.ormos.uk/73/74/7374a7c686a34876da1ba23a33ae00851fe8ff5b8ab8e90e98f3b006772008ab.jpg)*[www.shop-fireball.com](http://www.shop-fireball.com/)*The Megapowers exploded in this round nine Feature Match. One one side was [www.shop-fireball.com](http://www.shop-fireball.com/), the trio of Jun Nobushita, Tsuyoshi Ikeda, and Jin Okamoto. They tried their best not to be smug. They were facing underdog fan-favorite P.S.2, supercharged by the presence of Katsuhiro Mori alongside Masashiro Kuroda and Masahiko Morita.
 
 The way of the packs seemed to favor Fireball. Though Kuroda got a Laquatus's Champion and Mori an Upheaval, Nobushita had an Upheaval of his own, and an Aboshan to go with it. Okamoto had a Champ, too, but he also had Shower of Coals. Fireball couldn't help but laugh at their good fortune.
 
@@ -60,7 +60,7 @@ Morita thought it was over when Okamoto dropped Laquatus's Champion to stop his 
 
 Nobushita and Kuroda were in a terrible situation. Both were manascrewed, Kuroda with two swamps, Nobushita with one. They drew and discarded for six straight turns. Kuroda found a third swamp and dropped Fledgling Imp, but it was stopped by Innocent Blood. Kuroda drew another swamp, and Nobushita's second swamp was right on time, stripping Dreamwinder and Mind Sludge before they could wreck him.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpnagoya02/a998.jpg)*PS2*Meanwhile Ikeda and Mori were completely bogged down. Mori's defences were as spectacular as Ikeda's creatures weren't. Still, Ikeda continued to add to the board in hopes of breaking through.
+![](https://i.ormos.uk/c2/d2/c2d23508e64c72037aa1870958d881b34b5ba81d5e8e7f16c0f65c1cc04b979f.jpg)*PS2*Meanwhile Ikeda and Mori were completely bogged down. Mori's defences were as spectacular as Ikeda's creatures weren't. Still, Ikeda continued to add to the board in hopes of breaking through.
 
 Okamoto was sick of being smacked around, and decided it was time to smash. For his third game against Morita he opened with Frightcrawler, Ember Beast, Ember Beast and didn't look back. Morita struggled to put enough defenders in the way, but was always a step behind.
 

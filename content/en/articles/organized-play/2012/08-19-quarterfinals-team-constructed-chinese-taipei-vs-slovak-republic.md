@@ -64,7 +64,7 @@ render_recovery: []
   
   
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm3)
 
   
 [Phillipines  
@@ -79,7 +79,7 @@ Slovak Republic
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf2)
 
   
 [Quarterfinal  
@@ -93,7 +93,7 @@ Poland
 
 Chinese Taipei has not had an easy path to get them through to the Top 8. Thanks to a virtuoso performance by Tzu-Ching Kuo, who went 7–0 on Day One, he and his team of Tung-Yi Cheng, Yu Min Yang, and Paul Renie were well poised for the second day of play, ending the first in 4th place. Their first pool was filled with danger, however, as they were grouped with three strong teams from Portugal, Austria, and Sweden. Despite the adversity, they seemingly breezed through the Team Sealed stage, not dropping a match. This put them all the way into 2nd place. Then, after defeating the Uruguayan and American teams, their spot in the Top 8 was secured; a difficult road, but one they proved more than capable of traveling.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Slo-Cht1.jpg)  
+![](https://i.ormos.uk/bd/cb/bdcbc5bde2230f396838b5129d432be0f9941b7af23963291d7518022755c79e.jpg)  
 *Chinese Taipei, the Slovak Republic, and the trophies they are playing toward.* 
 
 Their opponents in the Quarterfinals of the Top 8 were the Slovak Republic, who had a similarly impressive Day One performance to set up their road to victory. Rather than riding on the backs of one person, the entire Slovakian team put up a solid performance on Day One, with captain Robert Jurkovic putting up the best record with a 6–1 finish. Together with Ivan Floch, Filip Valis, and Patrik Surab, the Slovakians were heavily favored as one of the more experienced teams in the field. As they plowed through the first day of play, finishing 2nd only to the Croatian team, it really looked like their spot in Top 8 was guaranteed. After a loss to Ukraine in Round 1 of Stage 2, however, their backs were against the wall. Fortunately, after a win in the next round and a dream-crushing French win over Ukraine, they avoided the upset elimination.
@@ -112,7 +112,7 @@ Robert Jurkovic ([Sun Titan](https://web.archive.org/web/20120819000000/https://
 
 Ivan Floch (R/U/G [Delver](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver)) vs Tzu-Ching Kuo (U/W Tempo)
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Slo-ChT-Flags.jpg)  
+![](https://i.ormos.uk/a3/9d/a39d8904c2b03d497c8b280d3694c13718e4720c76bcce898dfe03b5dbe173ae.jpg)  
 *The flags of the Slovak Republic and Chinese Taipei.* 
 
 Having already spent a good deal of time covering Standard in this tournament, the focus on this match was placed on the Modern match, with an eye kept toward the other two.
@@ -129,7 +129,7 @@ While this slowdown was occurring, Chinese Taipei went up a game, taking down th
 
 Kuo tried to hasten the pace of his game, attempting to play a [Restoration Angel](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) during Floch's end step, but it was met by a [Mana Leak](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) that Floch had been holding for most of the game. With Floch down to only two lands untapped, Kuo decided to attack with his [Geist of Saint Traft](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) into the [Vendilion Clique](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique). Before blockers, Floch added a wrinkle with a [Snapcaster Mage](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), which Kuo allowed to hit play. It quickly jumped in front of the Geist, and Floch let the Angel through. Kuo thought for a minute while Floch deftly tried to entice him to hurry through his decision. Kuo decided that things were fine as they were, and Floch dropped to 4. After combat, Kuo replaced the Geist and passed the turn with two mana available.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Slo-ChT2.jpg)  
+![](https://i.ormos.uk/9e/a4/9ea40456d8ede92d825b70dc8100e90768fc038b1f3622c7cd5e0f79d714f1cc.jpg)  
 *Teams Slovak Republic and Chinese Taipei face off in the Quarterfinals of the inaugural World *Magic* Cup.* 
 
 Floch dug some more with a [Serum Visions](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions), choosing to put both cards on the bottom. He passed the turn with four mana up, looking at a very bad attack for him on the following turn. Kuo thumbed through Floch's graveyard before deciding on his attacks. He had a [Mutavault](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and a [Geist of Saint Traft](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) that could potentially be lethal, but Floch did have four mana available and a few cards in hand. Kuo played a [Celestial Colonnade](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade), which likely influenced his thinking, since he had exactly enough lands in play to activate it on the following turn. If he lost his [Mutavault](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), his next attack would be less than ideal. Despite this, he chose to activate the Vault and send his team.
@@ -148,7 +148,7 @@ Despite stepping back to the Modern match for coverage, it appeared that I could
 
 With Kuo's board locked down, and him floundering to catch up, Floch resolved a pair of [Tarmogoyf](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s and a [Delver of Secrets](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets). It took almost no time for Floch to take the second game and end what was surely a miserable experience for Kuo. The match was now evened at one game apiece.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/ChT1.jpg)  
+![](https://i.ormos.uk/d0/4d/d04dea7b6403ba4fa00df199025bf08d26f919407d83fb4efd94cad0e4a7c724.jpg)  
 *Team Chinese Taipei won the first game in each of their matches.* 
 
 Despite starting down three games, the Slovakian team had battled back admirably, evening up two matches and looking very strong in Game 2 of the third. The Block game was winding down, which would give one team the first win of the match, so I rotated over to check it out.
@@ -159,7 +159,7 @@ During the course of this final game, Jurkovic managed to complete the game agai
 
 The game was temporarily paused as the Standard match next door drew to completion. Yang employed a pair of [Blood Artist](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist)s to quickly whittle away at Jurkovic's life, eventually getting him to 1 life with [Geralf's Messenger](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Messenger). Jurkovic cleared the board with a [Day of Judgment](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) and managed to stay at 1 life as opposed to die due to a [Nihil Spellbomb](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nihil+Spellbomb) that removed the Messenger before it could return. Being at only 1 life is not a particularly stable position against a Zombies player, however, and Yang finished Jurkovic off with a [Mortarpod](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod) on the following turn, evening the match up at one apiece.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Slo1.jpg)  
+![](https://i.ormos.uk/75/7d/757def0e8cf4cd71e5163c8b22640e24c3035e42311bbb80abef43eeb1ce00bd.jpg)  
 *Team Slovak Republic battles back to even up two of their matches and take the third.* 
 
 Now, everything rested on the outcome of this game. Kuo resumed where the pause had happened, drawing his card and proceeding with his turn. He tried to play a [Geist of Saint Traft](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), which drew a [Mana Leak](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) from Floch. Kuo smiled and looked at his list of cards in Floch's hand, confirming that he had drawn it from the Clique. "Lucky," Floch said with a smile. Kuo just smiled and stopped the Leak with a [Spell Snare](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare). Floch stemmed the bleeding some with a [Vendilion Clique](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) of his own to kill Kuo's, replacing a card in his own hand. Still, he was tapped out and Kuo got to swing with his Geist, knocking Floch down to 9.
@@ -168,5 +168,5 @@ Floch had a handful of cards, but he was stuck on three lands. He made a [Tarmog
 
 Chinese Taipei 2, Slovak Republic 1
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Slo-ChT-End.jpg)  
+![](https://i.ormos.uk/0c/8e/0c8ef9a95b915e76ddaba72ba7d782dd282ca51cd2a75e6ce75b832c74f34fd9.jpg)  
 *The Slovak Republic and Chinese Taipei shake hands at the end.*

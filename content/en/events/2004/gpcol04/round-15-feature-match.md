@@ -77,7 +77,7 @@ render_recovery:
   - Broodstar
   occurrences: 25
 ---
-![](http://www.wizards.com/sideboard/images/gpcol04/fm15_1.jpg) Matt Linde is a former U.S National Champion from Maryland. Along with Brock Parker and William Jensen, he is also the current holder of the Team Pro Tour title. Brian Gates is a resident of Las Vegas, and a relatively new Pro who attended the latest Pro Tour Boston, and the Rochester Pro Tour in Amsterdam. He had three byes coming into the event as a result of his rating. His play this weekend has probably cemented that rating, as he came into the match looking for his first Top 8 fiish. If Gates wins the match, it is probable that he will make the Top 8. If Linde wins, a lot of things have to go right for him in order to make it to the final draft, but he still had an outside shot at the Top 8.
+![](https://i.ormos.uk/5b/e9/5be9bb855ff815a9d9138f9e212caad072c4a806847c9e927fa3b6d638ee4dfa.jpg) Matt Linde is a former U.S National Champion from Maryland. Along with Brock Parker and William Jensen, he is also the current holder of the Team Pro Tour title. Brian Gates is a resident of Las Vegas, and a relatively new Pro who attended the latest Pro Tour Boston, and the Rochester Pro Tour in Amsterdam. He had three byes coming into the event as a result of his rating. His play this weekend has probably cemented that rating, as he came into the match looking for his first Top 8 fiish. If Gates wins the match, it is probable that he will make the Top 8. If Linde wins, a lot of things have to go right for him in order to make it to the final draft, but he still had an outside shot at the Top 8.
 
 "Have I ever lost when you've covered me?" Linde asked.
 
@@ -97,7 +97,7 @@ Gates's life dropped to seven on the subsequent attack, since he simply couldn't
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpcol04/fm15_2.jpg)
+![](https://i.ormos.uk/09/b4/09b46c7ef74ed3cb01910163e2756fc261fab1a0efa0b817d5e54441f55dc6ef.jpg)
 
 Gates had to Paris before finding an acceptable hand, while Linde drew three lands, Pyrite and Aether Spellbombs, Golem Skin Gauntlets, and an Arcbound Worker. Echoing Ruin made sure Gates had no acceleration before Linde dropped his entire hand on turn 3, and followed it up with a Cathodion. "Nice Constructed deck, Matt!" came from the crowd, as Linde moved forward with his ridiculous draw. Brian's deck clearly let him down, as he could find no removal to help him stabilize the board, and Matt's series of three-power creatures plus the spellbombs succeeded in rapidly ending Brian's chance to sit at the final table. Linde flipped over the top card in his deck after Brian extended the hand, revealing Broodstar, and proving that the best Affinity decks in Limited can look an awful lot like their Type Two counterparts.
 

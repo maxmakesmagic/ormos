@@ -44,7 +44,7 @@ archive_source:
   sha256: f96f86e73caba043d966ff4dbe8accbfbf0e13680f1bbb8914e3c7bc9ce4901f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/qf1_1.jpg)
+![](https://i.ormos.uk/61/b6/61b67c9337df9bbc2e8c06e5d29a88c6a18229d15ee532fccf23a5cd532ffa12.jpg)
 
 Both players are running Affinity so expect a few quick brutal games.
 
@@ -72,7 +72,7 @@ A [Frogmite](https://web.archive.org/web/20040912000000/https://gatherer.wizards
 
 The turbo-charged Froggy charged in again and this time the Worker took it for the team. A second Disciple from Gesiot suddenly made it interesting. Eight artifacts hitting the graveyard would be enough to kill Paselli. He needed to find a way through.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/qf1_2.jpg)
+![](https://i.ormos.uk/e8/5e/e85e86c4ca019e6c681aafc1aec516bad68d8247de3e77e89d4bc1966002d15b.jpg)
 
 Paselli took to the skies and gave a Nexus the Plating. Gesiot blocked with his own Nexus and attempted to switch the counters from a Ravager to keep his Nexus alive. Unfortunately for him Paselli sac'ed his [Chromatic Sphere](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) and nailed the Nexus with another [Electrostatic Bolt](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt). The end result was both Nexi and a Ravager in the bin, Paselli down to 7 life and staring down a lethal [Moriok Rigger](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Rigger).
 

@@ -69,7 +69,7 @@ The **Magic** game has five colors of spells and five types of basic lands. For 
 
 ### Card Types
 
-![lava axe](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=lava+axe)
+![lava axe](https://i.ormos.uk/09/a8/09a88ca5e620be3e4e770a0f3c707abce4e39c385f8df5ff4ab095b17282810d.jpg)
 
 **Sorcery**  
  A sorcery represents a magical incantation. You can cast a sorcery only during a main phase of one of your own turns. You can’t cast it when another spell is on the stack. (You’ll learn about phases and the stack in a bit.) A sorcery has its effect—in other words, you follow the instructions on the card—then you put it into your graveyard, which is the game term for your discard pile.
@@ -79,21 +79,21 @@ The **Magic** game has five colors of spells and five types of basic lands. For 
 **Instant**  
  An instant is just like a sorcery, except you can cast it just about any time you want, even during your opponent’s turn or in response to another spell. Like a sorcery, an instant has its effect, then you put it into your graveyard. 
 
-![Holy Strength](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Holy+Strength)
+![Holy Strength](https://i.ormos.uk/81/43/81433e09f8f0acef35e21455935317d2f1bce09bd412865caff5f0af60968155.jpg)
 
 **Enchantment**  
  An enchantment represents a stable magical manifestation. An enchantment is a permanent. This means two things: You can cast one only at the time you could cast a sorcery, and after you cast one, you’ll put it on the table in front of you, near your lands. (Most players keep their lands closer to them, then put their other cards closer to the middle of the table.) The card is now on the battlefield. Any of your cards on the battlefield is called a permanent because it sticks around permanently (well, unless something destroys it).
 
 Some enchantments are Auras. An Aura enters the battlefield attached to a permanent and affects that permanent while it’s on the battlefield. If the enchanted permanent leaves the battlefield, the Aura is put into its owner’s graveyard. 
 
-![Whispersilk Cloak](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whispersilk+Cloak)
+![Whispersilk Cloak](https://i.ormos.uk/29/f0/29f020717d27cb5100feee9c2576da66f4218efd3b200b6846adf869eaebd887.jpg)
 
 **Artifact**  
  An artifact represents a magical relic. Like an enchantment, an artifact is a permanent, so it’ll stay on the battlefield affecting the game. Most artifacts are colorless, so you can cast one no matter what kinds of lands you have.
 
 Some artifacts are Equipment. You can pay to attach an Equipment to a creature you control to make that creature more powerful. If an equipped creature leaves the battlefield, the Equipment doesn’t—the creature drops it and it remains on the battlefield. 
 
-![Craw Wurm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Craw+Wurm)
+![Craw Wurm](https://i.ormos.uk/e7/cf/e7cf849cf7ecf9dc6db11be0d6a5bba2aeb66bc3aedea1036e072020c7f9cb35.jpg)
 
 **Creature**  
  Creatures fight for you. They’re permanents, but unlike any other kind of permanent, creatures can attack and block. Each creature has power and toughness. Its power (the first number) is how much damage it deals in combat. Its toughness (the second number) is how much damage must be dealt to it in a single turn to destroy it. Creatures attack and block during the combat phase.

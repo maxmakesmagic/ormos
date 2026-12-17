@@ -123,7 +123,7 @@ render_recovery: []
 **Playtest Partner(s) for Nationals:** I hooked up with the Fukuoka players like Hayashi, Shigehara, and Morofuji.  
 **This is the 10th National Championship. Any Stories From the Past You'd Like to Share?** This is my third Top 8. This year, I hope to make it past the Quarters.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/t8_morofuji.jpg)*Takuma Morfuji* 
+![](https://i.ormos.uk/44/5d/445d5f72e0b1975219d663afbf0d3195d578e6ba429e0c854def90586a5c13ac.jpg)*Takuma Morfuji* 
 
 ### Takuma Morofuji
 
@@ -138,7 +138,7 @@ render_recovery: []
 **Playtest Partner(s) for Nationals:** I didn't do any playtesting.  
 **This is the 10th National Championship. Any Stories From the Past You'd Like to Share?** I remember thinking the first time I played in Nationals in Tokyo after winning a Regionals that **Magic** was something big.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/t8_nobushita.jpg)*Jun Nobushita* 
+![](https://i.ormos.uk/34/e3/34e3ce5564605fcd677e166f0d22cbf568cfe4eedc8b91cebf2c456d2929e728.jpg)*Jun Nobushita* 
 
 ### Jun Nobushita
 
@@ -155,7 +155,7 @@ render_recovery: []
 **Playtest Partner(s) for Nationals:** Katsuhiro Mori and the rest of the FireBall team.  
 **This is the 10th National Championship. Any Stories From the Past You'd Like to Share?** It's interesting that old-timers like me still have what it takes to win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/t8_shimura.jpg)*Ichiro Shimura* 
+![](https://i.ormos.uk/a0/68/a068fcd2e7e66a7eb696f70854a10a7cbdb249ecbf1a4bc2252620c2df931763.jpg)*Ichiro Shimura* 
 
 ### Ichiro Shimura
 
@@ -172,7 +172,7 @@ render_recovery: []
 **Playtest Partner(s) for Nationals:** Tomoharu Saitou and Tomohiro Kaji  
 **This is the 10th National Championship. Any Stories From the Past You'd Like to Share?** This is the first year I've actually been able to win in the Standard rounds.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/t8_iyanaga.jpg)*Jun'ya Iyanaga* 
+![](https://i.ormos.uk/16/b5/16b5972522c7d86c65e1938b56794f89ab577562912eaf9e4698f8d5f29fa2b1.jpg)*Jun'ya Iyanaga* 
 
 ### Jun'ya Iyanaga
 

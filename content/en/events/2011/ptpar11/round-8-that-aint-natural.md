@@ -100,7 +100,7 @@ Both players kept, and Stark led with a [Signal Pest](https://web.archive.org/we
 
 Ben played a [Tumble Magnet](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet) and passed, now unwilling to attack. The [Tumble Magnet](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet) held off [Scrap](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrap)melter, leading Chapin to get stuck in for just 2 points, before playing [Ferrovore](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ferrovore) and [Oculus](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oculus). Having taken four poison early, Chapin appeared to be right back in the game.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r8_stark.jpg"></div>&#10;&#10;			<div><i>Ben Stark squeaks out a win with double pump spells.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/25/0f/250f2c091f4f3a91d5f07cce24f39bc068e6b0b70886c86a3d2f2cd33ec4d395.jpg"></div>&#10;&#10;			<div><i>Ben Stark squeaks out a win with double pump spells.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Appearances can be deceiving, though. Stark swung in with [Vector Asp](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vector+Asp) and [Signal Pest](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest), and when [Oculus](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oculus) stood in the way, he unleashed first [Unnatural Predation](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unnatural+Predation) and then [Mirran Mettle](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Mettle), to get in for exactly the 6 points of infect damage he needed.
 
@@ -150,7 +150,7 @@ A [Halt Order](https://web.archive.org/web/20110210000000/https://gatherer.wizar
 
 Stark went deep into thought, then proclaimed that in point of fact, he really didn't need to be thinking so hard. He attacked, and [Unnatural Predation](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unnatural+Predation) followed by [Untamed Might](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Untamed+Might) sealed things in decisive fashion.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r8_chapin.jpg"></div>&#10;&#10;			<div><i>Patrick Chapin reacts as Ben squeaks out another win ... with double pump spells.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3b/af/3baf8b3daad57cb16894aa4d89ce670539e1dfb93ff4a391dc320e652c3cf82e.jpg"></div>&#10;&#10;			<div><i>Patrick Chapin reacts as Ben squeaks out another win ... with double pump spells.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Chapin extended his hand. He would have to settle for 7-1.
 

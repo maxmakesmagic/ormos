@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r18_mori.jpg)*勝負はすべてこのマッチに集約される！*
+![](https://i.ormos.uk/16/95/169565aa9a197cfe91afd98b88d6d21aaa019fb8f0b900c2142acd4da1acd7b0.jpg)*勝負はすべてこのマッチに集約される！*
 
 **森 勝洋**は１３ラウンド終了時に、１２勝１敗という成績で断トツの１位で５ラウンドのうちどこかで一勝すれば良い状態だったわけだが、そこから不調が続き、３敗１分けしてしまい、１２－４－１という崖っぷちまで追い詰められてしまった。しかし、この試合に勝てば、森が夢にまで見たという、世界選手権のベスト８に入ることができる。
 
@@ -97,7 +97,7 @@ Basサイドボード：
 
 「大好きなら試合に負けて森をトップ８に送り込んでくれ」と心の中で言ってみた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r18_mori2.jpg)*森 勝洋*
+![](https://i.ormos.uk/d4/a3/d4a3591096924a64ff822baa7c7ff1c422865fac387fb52e6f4252b9e0c6bfca.jpg)*森 勝洋*
 
 ### Game 2
 
@@ -115,7 +115,7 @@ Bas先攻でマリガン。
 
 《銀騎士》の先制攻撃をスタックに乗せた後に《アダーカー荒原》からダメージを喰らい《原野の脈動/[Pulse of the Fields](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Fields)》をキャストした森だが、《アダーカー荒原/[Adarkar Wastes](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adarkar+Wastes)》から![White mana](/assets/mana/white.svg)を出したためにライフが６になり、《原野の脈動/[Pulse of the Fields](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Fields)》スタックで《稲妻のらせん/[Lightning Helix](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)》を２発打ち込み、カウンター呪文を打てなかった森は投了。
 
-![Lightning Helix](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)
+![Lightning Helix](https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg)
 
 **Bas 1-1 森**
 
@@ -147,7 +147,7 @@ Bas先攻でマリガン。
 
 返すBosの２体アタックを受け、森のライフは再び２という危険水域まで落ちた。やはりBosは動けずに、ターンを終了すると、森は素早く土地と《賛美されし天使》をアンタップし、即座にアタック。Basのライフは５になり森は６。Basはエンドステップに《樹木茂る山麓/[Wooded Foothills](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills)》を起動した上で、森本体に《稲妻のらせん/[Lightning Helix](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)》を打ち込む。これは通され、森のライフは３に。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/t8_katsu.jpg)*森が念願のベスト8進出！*
+![](https://i.ormos.uk/e5/bf/e5bf23ea10f03538623bfd92e1a1a17ba2f927f579af1d6a6648b2f945787591.jpg)*森が念願のベスト8進出！*
 
 Basはカードを引いた直後に２体で攻撃を宣言。森は決意を固めた後にフルタップで《正義の命令/[Decree of Justice](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice)》をサイクリングで２体のトークンを出した。《サバンナ・ライオン/[Savannah Lions](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions)》と《銀騎士/[Silver Knight](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Knight)》をブロックし、第二メインに戻ってから深く考え込むBas。Basは《炎の稲妻/[Firebolt](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt)》を森の本体に打ち込み、森のライフを１にし、なんと、エンド宣言をした。
 

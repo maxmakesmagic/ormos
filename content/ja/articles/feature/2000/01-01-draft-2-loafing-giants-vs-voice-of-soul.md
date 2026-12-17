@@ -63,7 +63,7 @@ render_recovery: []
 ---
 **Voice of Soul:小宮忠義**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/882.jpg)
+![](https://i.ormos.uk/bc/b9/bcb9d2618879d5177de8b333e9b42ebb7643671c464b53b81b2be2000f07139f.jpg)
 
 名うての「青使い」として知られる小宮忠義が対戦する事になったのは、対面の Robert Dougherty 。奇しくも、結果としては似通ったデッキ同士での対決となったものである。一番最初のパックを開封した小宮にとって、選択肢といえたカードは以下の 6 枚。
 

@@ -1638,7 +1638,7 @@ Coverage: [Kobe 2001](https://web.archive.org/web/20090604085447/http://www.wiza
 
 マジックのトーナメント史における神戸というのは、様々な記憶と記録とが刻み込まれている由緒ある土地だ。
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <img src="https://www.wizards.com/sideboard/images/gpkob08/820.jpg">&#10;          <i>石田 格は《ゴブリンの塹壕/Goblin Trenches》コントロールで初タイトルを手にした</i>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <img src="https://i.ormos.uk/1c/48/1c483ceb7682160fedfffa04af236b607d8bb50db84a8fe76eab985c8e641af1.jpg">&#10;          <i>石田 格は《ゴブリンの塹壕/Goblin Trenches》コントロールで初タイトルを手にした</i>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
 神戸伝説の序章、それは日本のマジックがもっとも熱をもっていた時代へと遡ることになる。
 
@@ -1791,7 +1791,7 @@ Coverage: [Kobe 2004](/ja/events/2004/ptkob04ja/live-coverage-of-2004-pro-tour-k
 
 Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/PTKobe2006.jpg">&#10;        <i>齋藤 友晴、鈴木 貴大、津村 健志と日本勢からは3名がプロツアー神戸2006の決勝プレイオフに勝ち進んだ</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/42/d1/42d1d70f8a6f6fe499d876a2975faeaff168679ed66910dd4b8248c721ce0c55.jpg">&#10;        <i>齋藤 友晴、鈴木 貴大、津村 健志と日本勢からは3名がプロツアー神戸2006の決勝プレイオフに勝ち進んだ</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 神戸で二度目のプロツアーが開催されたのは2006年10月のこと。もはや日本が世界を代表するマジック大国のひとつとしての地位を確立し、言うなれば安定期に突入した時期のことだった。過去のカードが大量に「タイムシフト」して復活したことで話題をあつめた時のらせん（Time Spiral）によるブースタードラフトがフォーマットだ。
 
@@ -2889,7 +2889,7 @@ Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <h3>Q1.　神戸にまつわる思い出を教えてください。</h3>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gpkob08/QQ_Nac.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gpkob08/QQ_Kuroda.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gpkob08/QQ_Saitou.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>中村 修平 (GP神戸01準優勝)</b>&#10;    </td>&#10;    <td>&#10;      <b>黒田 正城 (PT神戸04優勝)</b>&#10;    </td>&#10;    <td>&#10;      <b>斎藤 友晴 (PT神戸06トップ8)</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> やっぱ、たった1枚の《ラッカボルバー/<a>Rakavolver</a>》に負けたのはよく覚えてますね。若かったですね...今のナベ(渡辺 雄也)と同じ歳ですからね。でも、あのとき負けたのは実はよかったんだと思ってます。あれで、モチベーションがあがって今でもマジック続けているわけですから。 </td>&#10;    <td> 手札に《溶鉱炉の脈動/<a>Pulse of the Forge</a>》が2枚、土地が5枚で相手のライフが8点、次のアタックでこっちが死ぬって時にたたきつけたライブラリートップが《山/<a>Mountain</a>》だった瞬間のことをよーく覚えてるわ。なんせ、今まで果たせなかったトップ8入りを決めた瞬間やったからね。 </td>&#10;    <td> すごいシンプルな環境だったのをよく覚えています。1マナ待機が強いって他よりも早く気がつけていたから、おかげで、人生ではじめてひとつの大会で10連勝できた、っていうのをすごく印象的に覚えていますね</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/02/43/02438004b45c13718b4c9704c06e24a9f539c99bd143f8fd35e7b0ce46be31ee.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/40/e2/40e220bc462a8343fbf7ceeb68b248f31e01fa73bb52ea8efd275f37a4518b6b.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/fb/b3/fbb394fd414d7023f8a04d96ebe403602d4b4a8e62d41eec757350381cf28be5.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>中村 修平 (GP神戸01準優勝)</b>&#10;    </td>&#10;    <td>&#10;      <b>黒田 正城 (PT神戸04優勝)</b>&#10;    </td>&#10;    <td>&#10;      <b>斎藤 友晴 (PT神戸06トップ8)</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> やっぱ、たった1枚の《ラッカボルバー/<a>Rakavolver</a>》に負けたのはよく覚えてますね。若かったですね...今のナベ(渡辺 雄也)と同じ歳ですからね。でも、あのとき負けたのは実はよかったんだと思ってます。あれで、モチベーションがあがって今でもマジック続けているわけですから。 </td>&#10;    <td> 手札に《溶鉱炉の脈動/<a>Pulse of the Forge</a>》が2枚、土地が5枚で相手のライフが8点、次のアタックでこっちが死ぬって時にたたきつけたライブラリートップが《山/<a>Mountain</a>》だった瞬間のことをよーく覚えてるわ。なんせ、今まで果たせなかったトップ8入りを決めた瞬間やったからね。 </td>&#10;    <td> すごいシンプルな環境だったのをよく覚えています。1マナ待機が強いって他よりも早く気がつけていたから、おかげで、人生ではじめてひとつの大会で10連勝できた、っていうのをすごく印象的に覚えていますね</td>&#10;  </tr>&#10;</tbody></table>
 
   
   
@@ -3148,7 +3148,7 @@ Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
     *By Daisuke Kawasaki*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/R4_Rolly.jpg">&#10;        <i>「ローリー」藤田 剛史</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a1/12/a11223dca9a6c80949b81b51e6c06b1582bba783da0ee04be89838c4c7b4200f.jpg">&#10;        <i>「ローリー」藤田 剛史</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 グランプリ神戸も、ついに第4ラウンド。
 
@@ -3232,7 +3232,7 @@ Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
 *小室　1－0　藤田* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/R4_Komuro.jpg">&#10;        <i>小室 修</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a2/ac/a2ac39fecefba31699eee1918b20ea9435db357c3e3a66f044421a3660270b32.jpg">&#10;        <i>小室 修</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Game 2**
 
@@ -3313,7 +3313,7 @@ Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <h3>Q2.　《タルモゴイフ/<a>Tarmogoyf</a>》のように、発売直後の段階では価値が理解されていなかったカードというのは、イーブンタイドではどのカードでしょう？</h3>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gpkob08/QQ_Ikeda.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gpkob08/QQ_Fujita.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gpkob08/QQ_Tiago.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>池田 剛 (Shop-<a>Fireball</a>オーナー)</b>&#10;    </td>&#10;    <td>&#10;      <b>藤田 剛史</b>&#10;    </td>&#10;    <td>&#10;      <b>Tiago Chan (ポルトガル)</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>うーん、イーブンタイドのカードってどんなのあったっけ...。（だいぶ悩んでから）まあ、今安いカードから選ぶなら《迎え火のしもべ/<a>Balefire Liege</a>》かな。</td>&#10;    <td> どっちもブロック構築目線になっちゃうけど、《航跡の打破者/<a>Wake Thrasher</a>》と《迎え火のしもべ/<a>Balefire Liege</a>》かな。ああ、《航跡の打破者》はスタンダードでも可能性あるかもしれない。</td>&#10;    <td>《迎え火のしもべ/<a>Balefire Liege</a>》ですね。たとえば僕がこの大会に赤単で出ると仮定して、《復讐の亜神/<a>Demigod of Revenge</a>》でなくこっちのほうをデッキに入れたいと真剣に思うくらいには強いです。</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/cc/ad/ccad94110f09afe4790556d61398c80de9f35ce3bf8064bac36006f2821ebf47.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/3e/f1/3ef143abd316420daeb147837ac6bec04b2e231abb1767985f3717edf11b2f3b.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/15/6c/156c0dd8fa30424151ce09fad2a714af5075301f54bdc86df5aff5cb6f716051.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>池田 剛 (Shop-<a>Fireball</a>オーナー)</b>&#10;    </td>&#10;    <td>&#10;      <b>藤田 剛史</b>&#10;    </td>&#10;    <td>&#10;      <b>Tiago Chan (ポルトガル)</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>うーん、イーブンタイドのカードってどんなのあったっけ...。（だいぶ悩んでから）まあ、今安いカードから選ぶなら《迎え火のしもべ/<a>Balefire Liege</a>》かな。</td>&#10;    <td> どっちもブロック構築目線になっちゃうけど、《航跡の打破者/<a>Wake Thrasher</a>》と《迎え火のしもべ/<a>Balefire Liege</a>》かな。ああ、《航跡の打破者》はスタンダードでも可能性あるかもしれない。</td>&#10;    <td>《迎え火のしもべ/<a>Balefire Liege</a>》ですね。たとえば僕がこの大会に赤単で出ると仮定して、《復讐の亜神/<a>Demigod of Revenge</a>》でなくこっちのほうをデッキに入れたいと真剣に思うくらいには強いです。</td>&#10;  </tr>&#10;</tbody></table>
 
   
   
@@ -3322,7 +3322,7 @@ Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
     *By Daisuke Kawasaki*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/R5%20Kanekoj.jpg">&#10;        <i>埼玉が誇る強豪、金子 真実</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/c7/0f/c70fced5493052b3c19be1be004be3b16420dff26f1350323c3a87f7ecba99ec.jpg">&#10;        <i>埼玉が誇る強豪、金子 真実</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 日本のトーナメントマジックの歴史をふりかえったときに、この神戸という土地がひとつのターニングポイントであるということは何度も語られたが、しかし、何度も語るべき事実である。
 
@@ -3380,7 +3380,7 @@ Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/R5%20takahashi.jpg">&#10;        <i>双頭巨人PT準優勝、スタンダードGP優勝といった戦歴で知られる高橋 優太</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/6c/0b/6c0b748c8e0fddd6f8eb076809a411f692ea67535cd64474bdeb3f1662e1a971.jpg">&#10;        <i>双頭巨人PT準優勝、スタンダードGP優勝といった戦歴で知られる高橋 優太</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 1ターン目に《運命の大立者/Figure of Destiny》をキャストする金子に対して、《思考囲い》をキャストする高橋。
 
@@ -3521,7 +3521,7 @@ Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/R5%20Kurihara.jpg">&#10;        <i>社会人一年生の栗原 伸豪</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/2d/8d/2d8db8a1463847b1aba2e1b022297f5b326b1b7c4fd3ffd3d0769733517c432a.jpg">&#10;        <i>社会人一年生の栗原 伸豪</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 今度は、三田村が、2ターン目に《煙束ね》をキャストし、それを栗原が《名も無き転置》で除去するという流れ。
 
@@ -3577,7 +3577,7 @@ Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
     *By Keita Mori*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/R8%20Taru.jpg">&#10;        <i>白単色コントロールで活躍する樽 元気</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/dc/7a/dc7a8213d4e5b71eb99b9d5bc71542115519d1189b2f6e2ee2db3336a4324201.jpg">&#10;        <i>白単色コントロールで活躍する樽 元気</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 ともにプロツアーのプレイオフ（決勝ラウンド）を経験している二人の名手が、それぞれ異なったコンセプトのコントロールデッキを手にむかいあう。極上のシチュエーションで展開されるフィーチャーマッチをお送りしよう。
 
@@ -3593,7 +3593,7 @@ Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
 ここで樽はイーブンタイドの最新カードである《終わり無き地平線/Endless Horizons》で15枚の《平地/Plains》をゲーム外に取り除いた。これによってライブラリーを強烈に圧縮してみせたわけだが、有田はここに《謎めいた命令/Cryptic Command》を叩き込んでバウンス＆ドロー！　15枚の平地は次元のかなたへと葬りさられた。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/R8%20Arita.jpg">&#10;        <i>極彩色のコントロールをプレイする有田 隆一。</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a6/64/a664fda2efb856bfa1f94e66947f521bfa7d86a0611403dbf75cb49bc17f4b0b.jpg">&#10;        <i>極彩色のコントロールをプレイする有田 隆一。</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 気を取り直して樽は《台所の嫌がらせ屋/Kitchen Finks》を追加するが、有田は《その場しのぎの人形/Makeshift Mannequin》で《叫び大口/Shriekmaw》を吊り上げて上空のトークンを除去し、《台所の嫌がらせ屋》をブロック。頑強で《嫌がらせ屋》が戻り、その後、樽は二人目の《台所の嫌がらせ屋》を追加した。
 
@@ -3630,7 +3630,7 @@ Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
     *By Daisuke Kawasaki*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/R9_Ikeda.jpg">&#10;        <i>藤田 剛史に託されたデッキを手に、池田 剛は初日全勝をかけた戦いに臨む</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/f0/24/f024fb9ef924792ef24627f1d858962f9ff395711c8e0906e85a3cb7a3caeff5.jpg">&#10;        <i>藤田 剛史に託されたデッキを手に、池田 剛は初日全勝をかけた戦いに臨む</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 長かったグランプリ神戸初日も最終戦...と、これまた使い古された言い回しだが、しかし、今日ほど「長かった」という言葉を実感こめて打ち込んだグランプリも筆者の経験ではそうそう無い。
 
@@ -3690,7 +3690,7 @@ Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
 *池田　1－0　栗原* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/R9_Kurihara.jpg">&#10;        <i>栗原 伸豪はビートダウンテイストのエレメンタルで初日最終戦に臨む</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/1a/05/1a0565814264403acaf9932bc3900b0a7b256adbcf940d4eeb20c71711fef3bb.jpg">&#10;        <i>栗原 伸豪はビートダウンテイストのエレメンタルで初日最終戦に臨む</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Game 2**
 
@@ -3726,4 +3726,4 @@ Coverage:[Kobe 2006](/ja/events/2006/ptkob06ja/merkels-time-is-now)
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <h3>Q3.　初日全勝おめでとうございます。勝因はなんですか？</h3>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gpkob08/QQ_Ikeda2.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gpkob08/QQ_Ueda.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gpkob08/QQ_Tanahashi.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>池田 剛(福岡)</b>&#10;    </td>&#10;    <td>&#10;      <b>植田 勝也(愛知)</b>&#10;    </td>&#10;    <td>&#10;      <b>棚橋 雅康(新潟)</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> ダイスロールで先攻を多く取れたのが勝因ですね。</td>&#10;    <td> デッキが強かったです。<br> (なお、植田は前日直前トライアルからの連勝)</td>&#10;    <td>マリガン判断がうまく働くタイミングが多くて助かりました。</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/4d/69/4d69c5a2e9d39b8b9525031e549059d651308fbc8dd974a105cf82631aea2832.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d4/79/d4797568bf2cde5887cd18ca56ed85786a21bad6fa0b446a1679fa9e476c349d.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/de/05/de0550e44d8605224ce62dc6acdb760ace797392129c2a4218b1af9cedb07611.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>池田 剛(福岡)</b>&#10;    </td>&#10;    <td>&#10;      <b>植田 勝也(愛知)</b>&#10;    </td>&#10;    <td>&#10;      <b>棚橋 雅康(新潟)</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> ダイスロールで先攻を多く取れたのが勝因ですね。</td>&#10;    <td> デッキが強かったです。<br> (なお、植田は前日直前トライアルからの連勝)</td>&#10;    <td>マリガン判断がうまく働くタイミングが多くて助かりました。</td>&#10;  </tr>&#10;</tbody></table>

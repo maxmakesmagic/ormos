@@ -141,7 +141,7 @@ render_recovery:
   - Words of Wisdom
   occurrences: 113
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a934.jpg)
+![](https://i.ormos.uk/70/97/7097b3869b1009a584f251c0df8345e6d873898d155f2fe5a32e72635b6c038f.jpg)
 
 Having not met for a year in tournament play these two brothers played yesterday in the first round of the masters and were now meeting a second day in a row. In addition to this Olivier had been feeding Antoine during the draft.
 
@@ -153,7 +153,7 @@ The Healer managed to single handedly hold off two Dirty Wererats as a Balshan G
 
 Olivier won game 1.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a932.jpg)
+![](https://i.ormos.uk/ad/6b/ad6bbba743fc0f7104bc51adc946f1c582ad2aad483b88f627e0a88a1d5dddc3.jpg)
 
 All the way through this match the brothers bantered in French jokingly – both not really minding who won.
 
@@ -166,7 +166,7 @@ So after some very quick play from both sides the board looked as follows:
 Antoine: Childhood Horror (threshold), Rotting Giant.  
  Olivier: 2 Hallowed Healers, Dreamwinder, Looter.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a933.jpg)
+![](https://i.ormos.uk/ea/74/ea74b54faa87cddeed391e2946d0f550c930158717f09390730bfaca2784d535.jpg)
 
 Wham! Gloomdrifter came into play from Antoine's side destroying all but his opponents Dreamwinder and suddenly Olivier was in a dire position. Two turns later the fliers managed to swing over to bring the match level.
 

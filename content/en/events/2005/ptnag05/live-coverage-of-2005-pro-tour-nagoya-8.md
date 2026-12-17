@@ -193,7 +193,7 @@ render_recovery:
 
 The storyline for this match pits the reigning Player of the Year against the Japanese Grand Prix master. The exploits of Gabriel Nassif, sporting his festive yellow hat, are well-known in the **Magic** world. He's considered perhaps the best Constructed deckbuilder in the world, but he also takes a lot of pride in his Limited game and feels that perhaps he doesn't get enough respect for that area of his game.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/fm3.jpg"><br><i>Masahiko Morita has 13 GP Top 8s to his name.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/27/55/2755ea5b6f7f365de778693a44dcf073cdfca698e54ba3a841dc0003c8218741.jpg"><br><i>Masahiko Morita has 13 GP Top 8s to his name.</i></td></tr></tbody></table>
 
 Masahiko Morita has an incredible 13 Grand Prix Top 8 appearances, but he rarely makes it out of Japan, so the rest of the **Magic** world probably isn't as aware of his achievements and the quality of his play as they should be.
 

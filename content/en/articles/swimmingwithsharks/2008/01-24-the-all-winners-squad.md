@@ -186,7 +186,7 @@ Matt Marr's qualifying deck from Worlds is a little crude compared to some of th
 
  
 
-![Doran, the Siege Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran%2C+the+Siege+Tower)
+![Doran, the Siege Tower](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)
 
 Doran is the present inheritor of The Rock's popular mantle in Extended. With the printing of [Doran, the Siege Tower](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower) in *Lorwyn*, this deck (speaking broadly) is essentially a faster implementation of Barra's white-splashing deck from the Top 8 of Pro Tour–Valencia. While the deck retains the light one-mana disruption suite we have come to expect from Extended versions of The Rock, the main incentive for playing Doran is its increased speed.
 
@@ -446,7 +446,7 @@ You've probably seen this deck if you've been paying attention since *Future Sig
 
  
 
-![Akroma, Angel of Wrath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Wrath)
+![Akroma, Angel of Wrath](https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg)
 
 Plan B would be an old school [Ichorid](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid) attack, and Plan C is to go [Akroma, Angel of Wrath](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) in place of [Flame-Kin Zealot](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame-Kin+Zealot) as a nice clock, albeit not one that usually kills in a single turn; Akroma or even a large [Golgari Grave-Troll](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Grave-Troll) will typically end up the target when the opponent thinks he has been clever and has nuked all the Bridges with [Mogg Fanatic](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) or [Sakura-Tribe Elder](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder). This deck not only has a Plan B but a Plan C *and* probably wins Game 1 80% of the time!
 

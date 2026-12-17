@@ -63,12 +63,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is *Mirrodin's* **[Gate to the Aether](https://web.archive.org/web/20040312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+the+Aether)** by Pete Venters. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_522_pic1_en.jpg)
+![](https://i.ormos.uk/0e/cf/0ecf0b2c398f43b33f7a099d075abd3fd363e951b09ade0f0b127cc71bacdf06.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GateToTheAether_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GateToTheAether_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GateToTheAether_800x600.jpg)
 
-![Gate to the Aether](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gate+to+the+Aether)
+![Gate to the Aether](https://i.ormos.uk/3b/8e/3b8ee685d8b02ca73615260c6ba83410d00f13239a8a0cf5615b67a9d6f91e00.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20040312000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

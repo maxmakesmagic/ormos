@@ -37,7 +37,7 @@ archive_source:
   sha256: e8fe7903e3af47200f1f147810923f9c080e9dc8e0a19b2634b2edfa90021180
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/937.jpg)*Dave Williams*
+![](https://i.ormos.uk/50/ae/50ae213cc98e2b92a3603f8a544c25d579896fbbe213968c15bb774e04489e70.jpg)*Dave Williams*
 
 Carlos Huarapil is one of the many ratings-flagged players to make day two, but you wouldn't guess it from his performance this weekend. Going into Round 10, he is the only undefeated player. He squares off against American David Williams, hot off his 20th-place finish in Los Angeles.
 
@@ -51,7 +51,7 @@ Huarapil Clouded away Williams hand. It caught a Rout, but that hardly seemed to
 
 Huarapil seemed disheartened at his loss, saying "Ah, I'm a scrub.", to which Williams replied "You're no scrub! You're 9-0!"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/946.jpg)*Carlos Huarapil*
+![](https://i.ormos.uk/fb/a1/fba11236c0ee5617171600e7976e866f1bb9df8ceac7418a9843151b69e1a785.jpg)*Carlos Huarapil*
 
 Game two was more Huarapil's style. A turn-two Star Compass sped him into turn-three Mire Kavu, turn-four Trench Wurm. Williams initially tried to race, with Sparring Golem and Razorfoot Griffin, hoping to stop the Wurm with a kicked Barricade.
 

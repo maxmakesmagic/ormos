@@ -44,7 +44,7 @@ archive_source:
   sha256: c871a483cb1f91aa797036cd5e718e952792b52f0b314ce3ee2041a62032bfa3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/t8kuroda.jpg)*Masashiro Kuroda*
+![](https://i.ormos.uk/84/9a/849a138ae51124b6939733bb854f28c4d5c5ada8186156ed0c6cc9901a9f952d.jpg)*Masashiro Kuroda*
 
 ### Masashiro Kuroda
 
@@ -81,7 +81,7 @@ render_recovery: []
 **What do you think of your chances in the Top 8?**  
  I will win again in Japan.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/t8soh.jpg)*Terry Soh*
+![](https://i.ormos.uk/ac/e5/ace5b1a0a3dc2aa124af636e28dd0c72f40b034a3d9c5b5e81c395c603e5c1e5.jpg)*Terry Soh*
 
 ### Terry Soh
 
@@ -113,7 +113,7 @@ render_recovery: []
 **What do you think of your chances in the Top 8?**  
  If I can draft R/B or W/B, that's really cool and I will be confident.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/t8komuro.jpg)*Shu Komuro*
+![](https://i.ormos.uk/e5/34/e534bbd2585b465cc29ac23968f5f537a0d027d6ae4fb953f07fde163688d759.jpg)*Shu Komuro*
 
 ### Shu Komuro
 
@@ -152,7 +152,7 @@ render_recovery: []
 **What do you think of your chances in the Top 8?**  
  If I can make a good deck, I might win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/t8karsten.jpg)*Frank Karsten*
+![](https://i.ormos.uk/cc/f9/ccf9e173ce6d363ce6abadd5146747e7276c4b657ceda901addac17e89f3feb1.jpg)*Frank Karsten*
 
 ### Frank Karsten
 
@@ -194,7 +194,7 @@ render_recovery: []
 **What do you think of your chances in the Top 8?**  
  I like my chances. I feel I have a decent understanding of this draft format.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/t8harkonen.jpg)*Jarno Harkonen*
+![](https://i.ormos.uk/70/0c/700c62767eb07f6882a150183735935a21e07986b84d4127a40bbb3770f88fba.jpg)*Jarno Harkonen*
 
 ### Jarno Harkonen
 
@@ -234,7 +234,7 @@ render_recovery: []
 **What do you think of your chances in the Top 8?**  
  I'm going to play badly and win ... because I'm a pig :)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/t8evans.jpg)*Murray Evans*
+![](https://i.ormos.uk/1b/0e/1b0eb6dc1ea88cb98bf43353d9096dcebd921cb4e67b1a98bbb215d13ab71d7d.jpg)*Murray Evans*
 
 ### Murray Evans
 
@@ -270,7 +270,7 @@ What was the funniest thing you heard or saw in the Players Lounge?
 **What do you think of your chances in the Top 8?**  
  If I draft R/U with at least one [Battle-Mad Ronin](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle-Mad+Ronin) and one [Psychic Puppetry](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Puppetry), I will win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/t8fatouros.jpg)*Vasilis Fatouros*
+![](https://i.ormos.uk/d5/67/d56798da8ea34457b3c46ab30e5210da16c58b753194297ed95b8a412d9bef6d.jpg)*Vasilis Fatouros*
 
 ### Vasilis Fatouros
 
@@ -312,7 +312,7 @@ What was the funniest thing you heard or saw in the Players Lounge?
 **What do you think of your chances in the Top 8?**  
  12.5%
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/t8jonsson.jpg)*Anton Jonsson*
+![](https://i.ormos.uk/98/92/98926c67bda0845aa51790521a54048bedce30b55a5987712062bf903a439d24.jpg)*Anton Jonsson*
 
 ### Anton Jonsson
 

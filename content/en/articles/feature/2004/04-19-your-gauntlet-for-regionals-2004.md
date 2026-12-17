@@ -90,7 +90,7 @@ First of all, your big three appear to be Affinity (specifically Ravager Affinit
 
  
 
-![Skullclamp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullclamp)
+![Skullclamp](https://i.ormos.uk/27/4b/274b1cfd715d39ffe4a8ed729300a76848c1737ceaf494a24ebea6bb59dfed7b.jpg)
 
 The defining card of Regionals 2004 is clearly [Skullclamp](https://web.archive.org/web/20040419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp). As players showed up to Pro Tour Kobe many fully expected the event to lead to the card's banning. Why wasn't it? Prior to the actual event, almost anyone you asked would have said that Ravager Affinity with [Skullclamp](https://web.archive.org/web/20040419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) would totally dominate the tournament. Certainly, as a group, Ravager Affinity was the most represented deck. Yet it was a Big Red deck facing off against the surprising French TwelvePost [Tooth and Nail](https://web.archive.org/web/20040419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) deck in the finals. Neither build had even one copy of [Skullclamp](https://web.archive.org/web/20040419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp).
 
@@ -963,7 +963,7 @@ The one card I really don't get is [Thirst for Knowledge](https://web.archive.or
 
  
 
-![Furnace Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Furnace+Dragon)
+![Furnace Dragon](https://i.ormos.uk/54/c8/54c8993e72cfac9a0815f25dbe3aa0f70eb3250433199c72e6bc881ac61b4bf2.jpg)
 
 The last deck that you might have to worry about is Big Red. It was the deck that won the Block Pro Tour and, historically, we have seen decks like [Tinker](https://web.archive.org/web/20040419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker), Rebels, and [Astral Slide](https://web.archive.org/web/20040419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) graduate from Block to Standard for Regionals. I'm not actually sure what a Big Red deck for Standard will look like... You will see decks that play multiple [Furnace Dragon](https://web.archive.org/web/20040419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon)s against a projected Affinity metagame all the way to decks that look like mirror sideboarded *Onslaught* Block Goblin decks, trading in their little beaters for [Rorix Bladewing](https://web.archive.org/web/20040419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing) and [Starstorm](https://web.archive.org/web/20040419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm). The main disincentive to this type of deck for Regionals, despite its pedigree as a PT winner, is the fact that the Goblin decks do much the same thing with their rush and burn, and do so on a lower curve, using [Skullclamp](https://web.archive.org/web/20040419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) along the way.
 

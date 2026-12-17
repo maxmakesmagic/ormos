@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Collin Jackson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/LAC00/images/sat113.jpg)
+![](https://i.ormos.uk/bc/40/bc409b83a51a244adf09fdc132dc75773f03e370626ae2182676d42bad9f7087.jpg)
 
 Round 11 featured Rafaël Le Saux (7-2-1) of Chile versus Eduardo Simao (8-2) of Brazil. Rafaël was playing the standard Accelerated Blue, but Eduardo had brought a surprise to the tournament: a German Covetous Dragon deck, undefeated so far through four matches of play.
 

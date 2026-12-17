@@ -37,7 +37,7 @@ archive_source:
   sha256: 17ff7ab7c04c879aee5cd962c4f0b6ff6ef392d56afdb0576cf7ba012a256049
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/802.jpg)*Tuomo Nieminen vs. Frank Karsten*
+![](https://i.ormos.uk/28/7c/287cc2b71057d3bbcfd910f91d01d2efa8322f9ca14b436178416d893df8b427.jpg)*Tuomo Nieminen vs. Frank Karsten*
 
 You can imagine how hard it is to play thirteen rounds of solid Magic only to find everything resting in your final match. Frank walked up to the table still with a mathematical chance of making the magic Top 8. He knows that feeling very well: he finished in the worst possible spot last year, the cursed ninth.
 
@@ -72,7 +72,7 @@ As they shuffled up for game two they explained the situation at stake in this m
 
 They finished sideboarding and the maddening shuffling and Frank kicked things of with his trademark line "Have fun". Tuomo opened with a third turn Tundra Kavu as an introduction for a Lava Zombie. Well, at least that was the plan but Frank had a stack trick using Consume Strength to get rid of the Kavu and bounced the Zombie back.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/803.jpg)*Tuomo Nieminen*
+![](https://i.ormos.uk/c9/26/c9267a0a98e72344973c9296e40c5198fb22cfd89d815bbed8adb231315ce547.jpg)*Tuomo Nieminen*
 
 He then dropped a Mirrorwood Treefolk and watched an Urborg Skeleton allow the pump Zombie to stay in play. The Treefolk was unimpressed by that and sauntered into the Red Zone.
 
@@ -104,7 +104,7 @@ Tuomo played two Mountains and Karsten matched him with two Plains before they l
 
 That spelled trouble for the Dutch. He dropped a Manacles of Decay in the Kavu trying to slow the Finnish down but the next creature was even bigger: a 4/3 Mire Kavu. Frank finally drew a Forest and played out a Mirrorwood Treefolk.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/804.jpg)*Frank Karsten*
+![](https://i.ormos.uk/0c/a7/0ca767afbe0966ad4ec5e08fb959246717f73468a689bf62ab188ea19d66d4f1.jpg)*Frank Karsten*
 
 As usual the silent Tuomo was ready for it, this time with an Annihilate. It seems Karsten is really in to Mirrorwood Treefolk because he immediately dropped another one.
 

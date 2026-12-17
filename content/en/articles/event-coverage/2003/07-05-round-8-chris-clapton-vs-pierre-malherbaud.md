@@ -44,7 +44,7 @@ archive_source:
   sha256: 58e278b2fce286a1f3d882c2243428ec6c8fd5e15b24adab6fec08af1ba0cec9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a920.jpg)
+![](https://i.ormos.uk/21/6d/216dc51a5b996ff07917f3fe2d05862e2a16ea505a0d9ac2ed5d72efe96eaa8f.jpg)
 
 After a short discussion on the draft Malherbaud won the roll and decided to play.
 
@@ -54,7 +54,7 @@ Both players decided to keep their hands and Clapton started the arms race with 
 
 Clapton's Invoker was joined by two [Daunting Defender](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daunting+Defender)s before Malherbaud was finally able to find a forest and played his [Fierce Empath](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fierce+Empath) fetching a [Titanic Bulvox](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Bulvox). The fact he played a morph creature came as no surprise to anyone. The morph didn't block Clapton's all-out attack but on his next turn Malherbaud used a Deaths Head Buzzard and an [Infest](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest) to clear the board both of which he topdecked as the only possible way he could survive. Clapton immediately played a [Shepherd of Rot](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot) which would have made short work of the Frenchman's four point life total but Malherbaud built up a quick army with [Stonewood Invoker](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewood+Invoker), [Krosan Vorine](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Vorine) and a morph, using [Chill Haunting](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chill+Haunting) to kill the Shepherd before it could do too much damage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a921.jpg)
+![](https://i.ormos.uk/28/4e/284efc04fb6ab78d9ea0295284d2e5b974fcee1df83d3e1c1cde23bd34102d69.jpg)
 
 Clapton used [Misery Charm](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misery+Charm) to get back a [Daunting Defender](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daunting+Defender), Malherbaud added [Everglove Courier](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everglove+Courier) finally feeling he was in a position to start attacking. Clapton added a morph before attacking with his Defender and Malherbaud was obviously waiting for a combat trick as he gang blocked. However his caution was to no avail as Clapton unmorphed a [Wingbeat Warrior](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingbeat+Warrior) and killed the Vorine with the first strike damage.
 

@@ -42,7 +42,7 @@ render_recovery: []
 
 Though these two might not be the most well-known players on the circuit, their presence at the top tables speaks of their abilities. Fumio Hoshino from Japan has drafted a four-color special with plenty of removal. His opponent, King Yim Kingston Tong has a more consistent G/W/u deck, featuring plenty of mana fixers. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPKAO01/a935.jpg)
+![](https://i.ormos.uk/6c/8b/6c8bfcfb8ddceb95b71a836397d90dbfe8179a353c5c187bdace8dfa24349e42.jpg)
 
 Tong mulliganed into a perfect mana draw. Hoshino matched him. Tong was able to hold off Hoshino's attackers with the "combo" of Amphibious Kavu and Tidal Visionary. A turn later, Hoshino used the damage mode of Darigaaz' Charm to break through. 
 

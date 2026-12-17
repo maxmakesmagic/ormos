@@ -53,7 +53,7 @@ archive_source:
   sha256: 33d52dd2f73a169afa3dcc58131c37a9e40c2c781f33c78a5f1da72c85730168
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpant02/a853.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai Budde vs. Wolfgang Eder</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ae/fc/aefc9b1dcd166449c913d296471b1ff0b9887c6634b94d3777af12d36ed72e13.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai Budde vs. Wolfgang Eder</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Kai Budde has a very strong green-black deck with multiple Wild Mongrels and Nantuko Disciples. His opponent, fellow German Wolfgang Eder, has a blue-white-black deck with a risky looking mana base but a huge bomb in the form of Stalking Bloodsucker.
 

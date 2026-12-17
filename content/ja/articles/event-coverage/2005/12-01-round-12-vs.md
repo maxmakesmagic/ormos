@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r12_aakj.jpg)*浅原と鍛冶による注目の一戦*
+![](https://i.ormos.uk/33/3f/333f8e76d7dfdcad72aa00051973a54baffc9631b42c5a3e78d201ead4ad3cee.jpg)*浅原と鍛冶による注目の一戦*
 
 浅原　「今大会初のフィーチャリングですよ」
 
@@ -126,7 +126,7 @@ render_recovery:
 
 だが、無常に５ターン目には浅原の前に《ウルサパイン/[Ursapine](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ursapine)》が巨大な壁として降臨する。そして《よだれ垂らしのグルーディオン/[Drooling Groodion](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drooling+Groodion)》まで登場。またも３枚の《護民官の道探し/[Civic Wayfinder](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder)》によってもたらされた分厚い緑マナの壁の前に、浅原は手の中の秘密兵器こと《光り輝く炎/[Brightflame](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brightflame)》を撃つ有効なタイミングを作り出せない。
 
-![Brightflame](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brightflame)
+![Brightflame](https://i.ormos.uk/f2/41/f24181b554725842b5290d56f3d9228a5a1dc565afe49fb0c919ba0cfd21eb7c.jpg)
 
 作り出せないままに浅原は致死圏に達したライフを守る為だけに《光り輝く炎/[Brightflame](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brightflame)》を撃つ、いや、撃たされる。一方的な大量除去として活躍するはずのカードがトークンとの１：１交換しかできないのだ。
 

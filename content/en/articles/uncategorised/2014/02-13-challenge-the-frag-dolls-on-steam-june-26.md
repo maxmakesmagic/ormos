@@ -63,14 +63,14 @@ On June 26th between 6pm - 8pm PDT members of the Frag Dolls and the Frag Doll C
 
 ### Frag Doll History
 
-[![](http://archive.wizards.com/mtg/images/daily/arcana/448_FragDolls.jpg)](http://www.fragdolls.com/)
+[![](https://i.ormos.uk/5b/93/5b934837ca43ea91723e6bcaf43420fbaa145741f53acc3841eb040c78238795.jpg)](http://www.fragdolls.com/)
 
 The Frag Dolls are a team of gamers recruited by Ubisoft to represent their video games and promote the presence of women in the gaming industry. Started in 2004 by an open call for female gamers, the Frag Dolls immediately rocketed to the spotlight after winning the *Rainbow Six 3: Black Arrow* tournament in a shut-out at their debut appearance.
 
 Soon after, the team began appearing in major gaming publications like *Electronic Gaming Monthly*, and filmed episodes for three different G4 television shows. They followed their early success by taking open challenges in *Splinter Cell: Chaos Theory* for 32 undefeated hours during the four-week Electronic Gaming Championship.
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/fdf_1.jpg)
+![](https://i.ormos.uk/8e/0e/8e0e062c9e3be9c3ad192981850c6a92c5e2a9aa1b5741e38472060c34197ab2.jpg)
 
 **Valkyrie FD** *(Steam: Valkyrie\_FD)*
 
@@ -78,14 +78,14 @@ Amy Brady is known to many gamers as original Frag Doll, Valkyrie FD, and as Ath
 
 Amy spent many weekends camping with her buddies and playing Magic the Gathering in college,, although it has been years since she has been near enough to any of her buddies to play the card game actively. Lucky for her Magic has gone online and she has gotten a chance to become reacquainted with the game! If you were a fly on the wall in Amy's house you might find her cuddled up to one of her favorite supernatural romance novels or competing online in her many current games that include: World of Warcraft, Call of Duty: Modern Warfare 2, and of course Magic the Gathering: Duel of the Planeswalkers!
 
-![](http://archive.wizards.com/mtg/images/daily/events/fdf_2.jpg)
+![](https://i.ormos.uk/e1/08/e1084189895e79697f02615fc3111ae6e89c4d2115f8dd34c9d089cf59b30a56.jpg)
 
 **PMS Sunie** *(Steam: Sunie\_FDC )*
 
 Michelle Roberson, also known as PMS Sunie, has been a competitive gamer for the last 6 years, concentrating mostly on Warcraft 3: Defense of the Ancients (DotA), Heroes of Newerth (HoN), and Halo 3. She has played for numerous competitive organizations including PMS Clan and Team EG. She was also lucky enough to be chosen as a Frag Doll Cadette! Sunie is a fan of D&D (3.5 please!), Sci Fi and Romance novels, and used to play a ton of Magic: The Gathering at her local Friday Night Magic. She currently resides in northeast Florida and is going to school to study Marketing and English. You can usually find her at different gaming events demoing various games or products
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/fdf_3.jpg)
+![](https://i.ormos.uk/38/d5/38d5a8411b00c2c32ab8c3242971aeb536e9eecff9d8e1993d2f6a50fc1471f6.jpg)
 
 **XBLirael** *(Steam:XBLirael)*
 
@@ -94,7 +94,7 @@ Kaitlyn Chantry, also known as Lirael, is an avid fan of all things gaming, from
 Kaitlyn has competed in tournaments for Splinter Cell, Halo, Rock Band, and Team Fortress. If you were a videogame with awesome co-op, clever design, and great storytelling, Kaitlyn would probably marry you. She pays the bills as a journalist and professional theater director. She likes swing dancing, Shakespeare, and puzzles.
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/fdf_4.jpg)
+![](https://i.ormos.uk/49/c2/49c2943db0bb7881a90e4194cb5c0d5ed9a8b51f527a57e024bb9b8f5631130f.jpg)
 
 **GypsyFly PMS (** *Steam: gypsyfly)*
 
@@ -102,7 +102,7 @@ When Daniela Lao, also known as GypsyFly PMS, is not playing games or Magic: The
 
 For the rest of the time, when she is not sitting down at a computer, console, or table, she is at the beach, camping, in the park, or traveling the country to industry events for work. Gypsy is currently about to take her SCUBA test as well as her first skydive this year. She'll try to convince someone to let her do both of those at the same time so it can technically be "skydiving".
 
-![](http://archive.wizards.com/mtg/images/daily/events/fdf_5.jpg)
+![](https://i.ormos.uk/5e/05/5e05d221479de2d7fbaf4307e653a3f7ba7cddc54643db605207ff6c43b6c3d4.jpg)
 
 **PMS Euphie** *(Steam: PMS\_Euphie)*
 
@@ -111,7 +111,7 @@ Karen Rindone, a.k.a PMS Euphie hails from New Jersey. She knows that a lot of p
 Most of her time is spent working with her fellow clan members and gaming. When she is not managing practice sessions she likes to spend time with her friends and family. Lately you can find Euphie playing games such as: Call of Duty: Modern Warfare 2, Splinter Cell: Conviction, Magic: The Gathering Online and Just Dance!
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/fdf_6.jpg)
+![](https://i.ormos.uk/de/ec/deec146ef9bdfbcbc363d0610aa0052deff3d7ca70faaf942b341105da1be415.jpg)
 
 **PMS Whisper** *(Steam: Melonie86)*
 

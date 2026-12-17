@@ -44,7 +44,7 @@ archive_source:
   sha256: f78f75d63b0790049de022606596c41c48a99f60296acd4a2d6fb051527c58e6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/660.jpg)*Chris Benafel*
+![](https://i.ormos.uk/ee/7c/ee7cb1943e05a9b2bdceb8af46ae701f9127932844fbb034aab422a425f76d20.jpg)*Chris Benafel*
 
 Benafel came into this match straight from playing in the Pro Tour: Tokyo Top 8, and so desperately wanted that this final would be different from his match versus Zvi Mowshowitz. Reiji Ando, a relative Pro Tour rookie with only a single Pro Tour appearance under his belt seemed a little edgy under the harsh lights of the finals stage. 
 
@@ -56,7 +56,7 @@ Reiji won the toss and chose to play. Both players just dropped land of their fi
 
 This play seemed to stop the Rage Weaver beatdown, but Chris responded with a hasted Kavu Runner which traded with the Trench Wurm. In his next turn, Reiji replaced his Wurm with a Volcanic Imp, which threatened to attack from the air. But any hopes of this happening were dashed by Benafel's Flametongue Kavu, which allowed Benafel to attack Ando to 16 life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/664.jpg)*Reiji Ando*
+![](https://i.ormos.uk/ae/27/ae276a9eef0e738ecc797747423d5062cfa69778c683040c50327a201b10755e.jpg)*Reiji Ando*
 
 Ando looked frustrated at his continued attempts to stabilize his board position, and summoned a Slingshot Goblin to aid his defense. It traded with the Flametongue Kavu, but any hopes of recovering his board position were dashed when Chris played a Hypnotic Cloud with kicker, causing Ando to discard a Lava Zombie, Faerie Squadron and Vodalian Zombie, which were sitting in his hand due to his lack of Islands.
 
@@ -72,7 +72,7 @@ Benafel was again first to act with a second turn Nightscape Familiar, but Ando 
 
 But like the first game, Benafel cast a devastating sixth turn Hypnotic Cloud. This cloud was nowhere near as good as the first one, netting only 3 lands. It finally seemed that Ando had stopped the bleeding, casting a Slimy Kavu, and having his creatures being a little larger than Chris' remaining ones. That's why it cam as a surprise the next turn when Benafel sent in his whole team, seemingly on a suicide mission. Ando made the obvious block, blocking the Shivan Zombie with Trench Wurm and the Familiar with his Slimy Kavu. Benafel let both creatures die, choosing not to regenerate the Familiar. The reason for this became obvious, as Benafel cast an Urborg Shambler the next turn, reducing the toughness of the Trench Wurm to two and causing it to die due to lethal damage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/665.jpg)*Chris Benafel vs. Reiji Ando*
+![](https://i.ormos.uk/29/d6/29d69eabc902408554bc2d29804010e042fd547aff1cf1a7524259c89bd6d45e.jpg)*Chris Benafel vs. Reiji Ando*
 
 The Urborg Shambler was promptly removed by a Smoldering Tar, but he was replaced a less impressive Rage Weaver. Reiji decided that the best form of defense was attack, and attacked with Slimy Kavu. He then summoned a Duskwalker with kicker, which seemed it would dominate the board. But again it traded with a Rage Weaver and a Zap, and Benafel reinforced his team with a Sparring Golem. Reiji had no fear of the Golem and kept sending in with the Slimy Kavu, summoning a Rainbow Crow to aid in his attempt to reduce Benafel's life total. 
 

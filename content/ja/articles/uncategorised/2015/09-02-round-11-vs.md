@@ -60,7 +60,7 @@ archive_source:
   sha256: 6cfd98c807bbb85a884a8c95f86702ed236465fcd60b20984e0de1781a65c8bb
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/892.jpg)
+![](https://i.ormos.uk/3e/bb/3ebb56dca6afe9422f0f36622a9394147b4ed2c35567e222746d27a5c0fb9f08.jpg)
 
 このマッチの勝者が唯一の全勝者となる。  
  京都の強豪長岡は青白緑の中速デッキを用いているのに対して、  

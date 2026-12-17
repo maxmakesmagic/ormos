@@ -48,7 +48,7 @@ Phoenix Foundation came into today's Draft portion of the event with a 6-0 recor
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a847.jpg)
+![](https://i.ormos.uk/d9/dd/d9dd2bb3d4d6801cf628d60809f00eb64330135184c94d9e9c67b8a869ff7a93.jpg)
 
 Blume played a third turn [Timberwatch Elf](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf); Schneider had a morph creature and [Lavaborn Muse](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavaborn+Muse). [Wirewood Channeler](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Channeler) gave Blume another good Elf to work with, and Schneider got through for some more damage as Blume was unwilling to put either of his utility creatures into combat. [Glowering Rogon](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glowering+Rogon) provided Blume with the fatty he needed, although he tapped one too many mana and took a point of burn. Schneider attacked with his team--the Rogon blocked the Muse, and [Timberwatch Elf](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf) blocked a morph. [Accelerated Mutation](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accelerated+Mutation) allowed Schneider to deal lethal damage to the Rogon, although he lost a morph in combat ([Bloodstoke Howler](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstoke+Howler)).
 
@@ -60,7 +60,7 @@ Budde and Krzywicki's first game was odd, as both players were black-white, but 
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a848.jpg)
+![](https://i.ormos.uk/33/a6/33a658dcffc0a3dd2d5b1fcbf3736fc64a66ab2a0e5752badca02f18c15b118d.jpg)
 
 Baberowski got a great tempo draw, playing a turn 2 [Aven Farseer](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Farseer) and a turn 3 [Zombie Cutthroat](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Cutthroat), which unmorphed and pumped the flier. Long played a Cutthroat of his own to block Baberowski's, which made the Farseer 3/3. Baberowski added [Zealous Inquisitor](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Inquisitor) to his side, and Long gained back some tempo by bouncing the Farseer with [Echo Tracer](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echo+Tracer). [Siege-Gang Commander](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) emerged soon after, causing Long to have very favorable attacks and control of the board. [Shoreline Ranger](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shoreline+Ranger) and [Mistform Skyreaver](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Skyreaver) gave Long some great evasion, which allowed him to fly over and take the match.
 

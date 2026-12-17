@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/721.jpg)*Chris Benafel*
+![](https://i.ormos.uk/d6/75/d6755ac28b818f0d5fa932d57e23c8289e75b30fc6bfd5d96140f58b326a5a91.jpg)*Chris Benafel*
 
 "First, second, seventh, eighth, 15th, 17th!" Chris Benafel says, satisfied after his playtest group, AlphaBetaUnlimited.com, rocked 2001 Pro Tour Tokyo. "I think it's very cool. We had a good deck, played well, and it shined through in our consistency," he smiles. The red and green beatdown deck sent four players into the Top 8, including Chris, who got his second Pro Tour Top 8 performance in Tokyo.
 

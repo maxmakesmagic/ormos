@@ -56,7 +56,7 @@ Andy Voellmer's deck is a little slower, but it can pack a punch. His green-blac
 
 Lewis wasted no time in getting an early lead with [Spearpoint Oread](https://web.archive.org/web/20140120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spearpoint+Oread) into [Bident of Thassa](https://web.archive.org/web/20140120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa) getting no major resistence from Voellmer, whose first play of the game was an [Insatiable Harpy](https://web.archive.org/web/20140120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insatiable+Harpy). Lewis dwarfed the play even further when he dumped more creatures onto the table with Wavecrash Titan and [Akroan Crusader](https://web.archive.org/web/20140120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Crusader).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/qf_lewis.jpg)
+![](https://i.ormos.uk/8e/ad/8eadba58e29c867a95b8e1719ce65a67af1c5248de19d4f4d932de61760779da.jpg)
 
 *Aaron Lewis*
 
@@ -66,7 +66,7 @@ Voellmer turned the life tides a bit with [Gray Merchant of Asphodel](https://we
 
 Voellmer led with [Flamecast Wheel](https://web.archive.org/web/20140120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamecast+Wheel) into [Nessian Courser](https://web.archive.org/web/20140120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser) in the second game, while Lewis's first play was [Wavecrash Triton](https://web.archive.org/web/20140120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton). [Flamespeaker Adept](https://web.archive.org/web/20140120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamespeaker+Adept) and [Aqueous Form](https://web.archive.org/web/20140120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) on the Triton followed, locking down a freshly played [Voyaging Satyr](https://web.archive.org/web/20140120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr). The enchanted Triton and Adept made quite a combo, with the scry from [Aqueous Form](https://web.archive.org/web/20140120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) triggering the Adept on each attack. [Minotaur Skullcleaver](https://web.archive.org/web/20140120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minotaur+Skullcleaver) came down with those creatures on the next turn, crashing Voellmer to 11.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/qf_voellmer.jpg)
+![](https://i.ormos.uk/74/a6/74a6c17295cbabcb9b5393a0186719c50a044c29527f22d83dea40aae81aec17.jpg)
 
 *Andy Voellmer*
 

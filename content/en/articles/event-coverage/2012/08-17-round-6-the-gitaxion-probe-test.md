@@ -47,7 +47,7 @@ render_recovery: []
   
   
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm5)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm5)
 
   
 [Fondas Papadatos  
@@ -64,7 +64,7 @@ Martin Juza
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm7)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm7)
 
   
 [Paulo Vitor Damo da Rosa  
@@ -87,7 +87,7 @@ Hi Mrs. Juza!
 
 Back to the action...
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM6%20MartinJuza.jpg)
+![](https://i.ormos.uk/33/92/3392d8fa225017063ecf2681166f0377f71bbbe306cb229ac7ee3c8f3ca003a4.jpg)
 
 *Hi Mrs. Juza! Your son is doing very well this weekend.* 
 
@@ -111,7 +111,7 @@ Cheung let a [Solemn Simulacrum](https://web.archive.org/web/20120817000000/http
 
 Yet another [Probe](https://web.archive.org/web/20120817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Probe) revealed a saucy hand for Juza, now with two more lands, including a [Cavern of Souls](https://web.archive.org/web/20120817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls), and the two Titans. One of them would be resolving the next turn.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM6%20JustinCheung.jpg)
+![](https://i.ormos.uk/04/39/0439e1156a63869a1dc40aae8c380aeaca736a466b72ea9fd1ac01cc5b932a06.jpg)
 
 *Justin Cheung's Australian squad badly needed him to win against Martin Juza in Round 6.* 
 
@@ -163,7 +163,7 @@ Instead, Juza double-blocked the [Geist of Saint Traft](https://web.archive.org/
 
 Then came a big turn for Cheung that turned the course of the game. Just not as he intended.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM6%20Juza-Cheung.jpg)
+![](https://i.ormos.uk/2d/f8/2df84ab1242ff2310519df649881c574828c1c65e6ad9e7ab76c7ae9ed0a3e9e.jpg)
 
 *The outcome of this match turned about as many times as [Ravager of the Fells](https://web.archive.org/web/20120817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravager+of+the+Fells) did.* 
 

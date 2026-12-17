@@ -189,7 +189,7 @@ Never before have we layered an activity on top of a core set Prerelease, but th
 
 Check out more about the Prerelease activity in [today's Arcana](/en/articles/arcana/2014/06-23-win-the-ultimate-trophy).
 
-![](http://media.wizards.com/images/magic/daily/features/2014/feat_wk24_08a.jpg%20)
+![](https://i.ormos.uk/04/8b/048b03b553f27259d6e25d21cd3fbfd15c473fa9fb49211d2c83d54d3133ace1.jpg)
 
 Art by [Brad Rigney](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Brad%20Rigney%22%5D)
 

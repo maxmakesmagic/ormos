@@ -98,7 +98,7 @@ Levitating around as a powerful ally is easy when you're trained in the arcane. 
 
 Alternate casting costs are almost always a powerful way to break the rules of *Magic*. Fortunately, while we're not immortal, we have been around long enough to see this ability before.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fist+of+Suns)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fist+of+Suns)
+[![](https://i.ormos.uk/ea/e2/eae275dfa32f0691d8450d63f2aabad1e9da245031d9919e1d330a931852c99a.jpg)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fist+of+Suns)
 
 So what can Jodah do for us?
 
@@ -119,7 +119,7 @@ All of these cards are powerful in a game of *Magic*. Getting to big mana is a f
 *   [![Emrakul, the Promised End](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emrakul%2C+the+Promised+End)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End)
 *   [![Blazing Archon](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blazing+Archon)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Archon)
 *   [![Expropriate](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Expropriate)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expropriate)
-*   [![Myojin of Life's Web](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myojin+of+Life%27s+Web)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Life%27s+Web)
+*   [![Myojin of Life's Web](https://i.ormos.uk/ac/e6/ace652fd8e552f5f3c72fed924e78b783acf754a30ddc5c49ef87eaaea9ad265.jpg)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Life%27s+Web)
 *   [![Plague Wind](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plague+Wind)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Wind)
 *   [![Blightsteel Colossus](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blightsteel+Colossus)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus)
 
@@ -129,11 +129,11 @@ Going all-in on setting up every color of mana not only gives us Step 1 of a Jod
 
 **Paying all five colors of mana means we can use cards few others can.** While it's tempting to focus on the most expensive spells we might want to cast, there are more options available if we can generate five colors of mana.
 
-*   [![Bringer of the Black Dawn](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bringer+of+the+Black+Dawn)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bringer+of+the+Black+Dawn)
+*   [![Bringer of the Black Dawn](https://i.ormos.uk/72/29/72296ef99e7570d6cece0c7ae2eeaca2574a0949b0e284fa1ac0820f0bfe1f60.jpg)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bringer+of+the+Black+Dawn)
 *   [![Maelstrom Nexus](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maelstrom+Nexus)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Nexus)
 *   [![Engineered Explosives](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Engineered+Explosives)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives)
 *   [![Etched Oracle](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Etched+Oracle)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle)
-*   [![Lunar Avenger](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lunar+Avenger)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lunar+Avenger)
+*   [![Lunar Avenger](https://i.ormos.uk/b1/7f/b17fd579690e298bee32bd2a19cb22cd693632c65074d574675ab010902cf7e0.jpg)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lunar+Avenger)
 *   [![Solarion](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solarion)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solarion)
 *   [![Bring to Light](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bring+to+Light)](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+to+Light)
 

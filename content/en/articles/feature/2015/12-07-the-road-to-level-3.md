@@ -72,7 +72,7 @@ render_recovery:
 
 My history as a judge may be pretty similar to yours. By writing my first article, my aim is to make you understand the many mistakes of all kinds I've made in my evolution and to help prevent you from making the same.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a352.jpg)  
+![](https://i.ormos.uk/b8/75/b8752759ca9df8537abacaf7e34af79217d53eabc81d47810bed29706e8968e3.jpg)  
 *David Vogin at the Venice Masters' finals*
 
 My early history briefly was that I became Level 1 in early 1998 because of the lack of judges in my area. My enthusiasm grew and I became a Level 2 at GP Tours in November 99.
@@ -141,7 +141,7 @@ This time, I couldn't fail, for three reasons:
 *   I then had solid experience and had improved a lot towards rules.
 *   However, I thought I was \*still\* the best judge in the world.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a737.jpg)  
+![](https://i.ormos.uk/1c/6c/1c6c3ceb995145e284eb5a1dd0419a149f84c185b4dc28be134a7bd76c6028a4.jpg)  
 *David in Chicago, with Akio Sugaya from Japan*
 
 I had a strange weekend there: I was team leader on day 1, but I had to leave after three rounds to take the rules test. Nobody had told me that I would take it on the first day, and I hoped to have some time to re-read the rules. This time, I scored around 84%. I was a bit upset and I still think that I could have done much better. On the other hand I was really happy because I thought that I had done the hardest part.

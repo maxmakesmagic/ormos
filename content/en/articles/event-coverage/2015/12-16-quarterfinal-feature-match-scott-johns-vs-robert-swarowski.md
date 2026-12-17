@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Lauren Passmore* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/johnsswarowski.jpg)
+![](https://i.ormos.uk/81/af/81afdacffab26c06f12693128a814fbb3b09082d0ec3f42fb2296ef1cc827e9f.jpg)
 
 Scott Johns, playing Tradewind Survival, entered the top 8 as the final seed. Robert Swarowski, playing Sligh, entered as the top seed. 
 

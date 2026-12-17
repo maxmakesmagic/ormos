@@ -44,7 +44,7 @@ archive_source:
   sha256: 628e5e31b663028e2a714574885a9cf16678af6236e2229db188ff2b906703da
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat04/qf4_1.jpg)
+![](https://i.ormos.uk/5b/32/5b323a4753f7b4891f26de0f726e77f76d55fbdec9d388a21a41fe639516390d.jpg)
 
 Ce match oppose la « star montante » Alexandre Peset qui joue Gobelin bidding avec des Read the runes (donc une version rouge / noire / bleue) au bruyant parisien Farid Meraghni qui joue le deck vainqueur du championnat du Canada : une version de Bleu Blanc contrôle splashant rouge pour Obliterate.
 

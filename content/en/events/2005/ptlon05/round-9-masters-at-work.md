@@ -91,7 +91,7 @@ At 7-1 he is now facing Japanese superstar Masashi Oiso, who has a Top 8 in Colu
 
 They presented their decks and the judges swooped in for a deck check. During the wait, photographer Craig Gibson attempted to entice Eugene into posing for some photos, but he would have none of it. "Give me like two hours, I need to wake up."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm9_harvey.jpg"></div><div><i>Eugene is not ready for his close-up.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/ff/24/ff247f8c042958ac766c170ffecd2183c0e886ae1aa1318434b8e49bfb63c718.jpg"></div><div><i>Eugene is not ready for his close-up.</i></div></td></tr></tbody></table>
 
 Fourteen minutes later, the game was under way. Well, was until Eugene needed to mulligan. A couple more minutes of shuffling later, I blinked, and Oiso already had a tapped Ninja of the Deep Hours that had hit off of an Akki Avalanchers. Eugene just had turn-three Kodama's Reach, not the best play when facing down Ophidian Ninja. Oiso just hit, drew a card, and added Soratami Rainshaper.
 
@@ -105,7 +105,7 @@ Masashi Oiso 1, Eugene Harvey 0
 
 Between games, Eugene took out Roar of Jukai and Stampeding Serow, and brought in Mending Hands and Rending Vines. Oiso made no changes, confident in his maindeck.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm9_oiso_harvey.jpg"></div><div><i>Masashi's Onslaught could not be stopped.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/03/50/0350a5cdb9ede0f7a6052623b245ea73fc7d53e65d9d8456d7f3bd5256e964d1.jpg"></div><div><i>Masashi's Onslaught could not be stopped.</i></div></td></tr></tbody></table>
 
 ### Game 2
 

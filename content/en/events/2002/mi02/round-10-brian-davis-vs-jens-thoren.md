@@ -85,7 +85,7 @@ And that's when things went really badly. Thoren swung in and Davis let it in. T
 
 "Yep, that's game." - Brian Davis
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/DavisThoren1.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/aDavisThoren1.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/c2/cb/c2cb6d16f82fd9e61644b009c51d3c37e2d510d7f1094e4226b25564102eca38.jpg">&#10;            <img src="https://i.ormos.uk/b3/35/b33529ba6c7f9db2f9e40b9565c9be90646bc70443fad431a3d015b4e512d602.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 He kept his game face on, but had no play on his four lands. Thoren brought the beats and played Elven Riders. Davis thought hard before throwing down Snarling Undorak. Thoren had no Pinpoint Avalanche like he feared, but still traded his Commando for it with the help of the Sparksmith.
 
@@ -97,7 +97,7 @@ It was quashed almost immediately as Thoren won the flip to keep his Valesk unmo
 
 Thoren 1 - Davis 0
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/DavisThoren1.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/aDavisThoren2.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/c2/cb/c2cb6d16f82fd9e61644b009c51d3c37e2d510d7f1094e4226b25564102eca38.jpg">&#10;            <img src="https://i.ormos.uk/50/8b/508bdf83b46ed003e197e4b0b2d2bc8b8f2c9a19f717ef8b952fe8909e621169.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Thoren led with Sparksmith again in the second game, earning a disgusted shout from Davis. He cycled Solar Blast to take down Davis's morphed Cabal Exectutioner, then dropped Skirk Commando to take out Cabal Archon.
 

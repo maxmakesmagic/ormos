@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm23_1.jpg)
+![](https://i.ormos.uk/62/e8/62e8470a2e1399c2fd87048c5d69abd80143025826ceaeb0cae68ecb3d1c70fa.jpg)
 
 Antonino De Rosa and Gary Wise are both part of the gigantic team that is CMU-TOGIT. Antonino recently won Grand Prix Kansas City, while Gary most recently Top 4'd Pro Tour Boston as part of Zabuton Nemonaut.
 
@@ -81,7 +81,7 @@ The rest of the game was fairly academic. With [Crystal Shard](https://web.archi
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm23_2.jpg)
+![](https://i.ormos.uk/46/c6/46c665392dcbde703c1d2236ec2c0523ba1615ebdc807cf1d45b8743b8a96b09.jpg)
 
 When asked why he allowed Gary to untap with his [Spikeshot Goblin](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin), Antonino said that, with [Crystal Shard](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard) in hand, he felt it was worthwhile to lure Gary into wasting a turn on killing his Archmage.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: f6861c3d166c2e4a4f4b6399361b7a69040fa4dd51a816833bb0105b4d1a077e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/aunat04/3po1.jpg)
+![](https://i.ormos.uk/11/70/1170f7df3a95c1c9d7b2d1b53ac827e5e2ef58de855963f82912ffeb125a709a.jpg)
 
 Greg Romans and Chris Nadebaum are both regulars to the Nationals scene, as both have previous Top 8s finishes. Greg's was way back in 1997 while Chris recorded his in 2003, so it's literally the old man against the young man.
 
@@ -76,7 +76,7 @@ Another [Chittering Rats](https://web.archive.org/web/20040718000000/https://gat
 
 Finally Greg's lands appeared and he was able to bust out a [Somber Hoverguard](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) and a [Disciple of the Vault](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault) -- but [Dark Banishing](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Banishing) and Smother ended those hopes and Chris activated Nexus to swing for seven damage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/aunat04/3po2.jpg)
+![](https://i.ormos.uk/d5/4e/d54e34ed17d1b0bb0f17833530012978100f19e8a8129e1b372fd596062a06e4.jpg)
 
 Two freshly cast [Arcbound Ravager](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)s from Greg stood in front of the still-swinging [Chittering Rats](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats), with Jens coming through unblocked with the Nexus. Chris lamented that he wanted to draw a card to gas up again, but Greg didn't have any sympathy for him, as he was at five life with three damage from unblocked creatures.
 

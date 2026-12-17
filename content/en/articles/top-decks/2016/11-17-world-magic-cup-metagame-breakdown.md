@@ -287,7 +287,7 @@ This deck just won [Grand Prix Dallas/Fort Worth](/en/articles/event-coverage/un
 
 In addition to these decks, I'd also expect to see an uptick in Merfolk, Eldrazi, and Hatebears, as they can easily take up a slot on the team without compromising any other choices.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
+[![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eldrazi+Temple)](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple)
 

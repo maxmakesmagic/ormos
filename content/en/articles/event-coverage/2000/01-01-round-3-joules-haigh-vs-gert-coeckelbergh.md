@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a975.jpg)*Gert Coeckelbergh*
+![](https://i.ormos.uk/e5/44/e5442903fd7bdab071211c3138debf8f52ab89e0cbe580cbdabaefafc2379438.jpg)*Gert Coeckelbergh*
 
 Joules was one of Scottish Magic's best known players and has two Pro Tour appearances to his name along with one European Championship. Gert was a more established player with five Pro Tour appearances, his best finish being 71st at Pro Tour LA 2000. Gert was playing Domain with the new additions from Apocalypse of Legacy Weapon and Evasive Action. Joules was playing a straightforward red green deck that seems to be having a revival in the face of a control oriented field.
 
@@ -63,13 +63,13 @@ A Global Ruin from Gert dropped Joules down to two mana and when Gert played a C
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a973.jpg)*In the background, Joules Haigh vs. Gert Coeckelbergh*
+![](https://i.ormos.uk/36/31/36315db5468242ab482a5822ddd8b665eb9d60636475d5f7f40f67cc1c5d6f81.jpg)*In the background, Joules Haigh vs. Gert Coeckelbergh*
 
 Joules was quite jovial at the start of game two and chose to play first. Gert played a Blurred Mongoose, an interesting sideboard choice that serves a variety of roles, in this case trading with a Raging Kavu that Joules played turn three. A second Mongoose was, however, not the best blocker for the Shivan Wurm that hit the table on Joules's next turn and now Gert was definitely on the back foot and needed to find an answer for the big trampler. Gert played a Sterling Grove on his turn that should have let him find a potential answer to the Wurm. After attacking, Joules added a Kavu Titan to his side of the board. Gert sacrificed the Grove to fetch a Restraint, which he played during his next turn. With only three different basic land types in play, Joules would still be able to attack with one of his creatures. This all proved irrelevant as a Thunderscape Battlemage killed the Restraint, at which point Gert scooped and they moved on to the decider.
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a974.jpg)*Joules Haigh*
+![](https://i.ormos.uk/9f/0e/9f0e5ce85e40887cbef2273d5d71ba7337f60ce8b3cf1e73413b608bb8c357c4.jpg)*Joules Haigh*
 
 Gert chose to play first and mulliganed his first hand, deciding to keep the hand of six. Joules played an kicked Kavu Titan on his turn and attempted to follow with a Raging Kavu on his next turn but it was met with a Evasive Action from Gert. A Sterling Grove was again sacrificed to get a Restraint which was then played. Joules again had the answer with the Thunderscape Battlemage, allowing him to again attack with the Kavu Titan. Joules maintained the pressure on his turn when he cast a Skizzik with no kicker and attacked Gert down to five.
 

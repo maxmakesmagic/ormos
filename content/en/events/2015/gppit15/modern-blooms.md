@@ -77,7 +77,7 @@ From that spotlight moment followed a cascade of top players picking it up for a
 
 "I've kept playing it because it's really fun to play. I have like an 80% win rate with it across three Grand Prix and I'm still undefeated here." Hayne said. "I think it's the best deck on Modern."
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gruul+Turf)](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Turf)
+[![](https://i.ormos.uk/5a/25/5a253ae8efe6cf523f3eb8baaf15a1d6e19fda537fab44255af676ec31755abc.jpg)](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Turf)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Growth+Chamber)](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Growth+Chamber)
 

@@ -66,7 +66,7 @@ render_recovery:
   - Detonate
   occurrences: 11
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r2fm1_1.jpg)
+![](https://i.ormos.uk/65/04/65048845d293d4003b25af438304b6fb0e9b9fdec178b34de1b1e6fb56101fb0.jpg)
 
 Osamu Fujita has become one of Japan's best known Magic players, for both his talent and his second place curse. Nicknamed "The Silver Collector", Fujita has a massive collection of finalist appearances, but has never been able to take home the gold. At January's Pro Tour Amsterdam, he added the biggest achievement to his competitive Magic career, with an appropriate second place finish. This weekend he's hoping for a change of fortunes, and he's certainly a prime candidate to become the first Japanese Pro Tour Champion. His opponent, Dirk Baberowski, hasn't had many problems winning Pro Tours, with three championship trophies on his mantle.
 
@@ -78,7 +78,7 @@ Baberowski 0 - Fujita 1
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r2fm1_2.jpg)
+![](https://i.ormos.uk/c1/05/c10586f5725fd633b725ce59b02cc61fc32be647e6e63e35748cf64ea198add6.jpg)
 
 Fujita used Molten Rain to take out one of Baberowski's lands, and cast Detonate to destroy another. He played Soldevi Simulacrum, and the land destruction was taking its toll, as Baberowski was stuck at three mana sources. He found a fourth and brought out a Simulacrum of his own, which quickly died to Fujita's Arc-Slogger. Pulse of the Forge brought Baberowski down to six, where Arc-Slogger was able to do the rest. 
 

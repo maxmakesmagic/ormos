@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Adam Rex's amazing **[Mind Stone](https://web.archive.org/web/20031107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone)** from *Weatherlight*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_447_pic1_en.jpg)
+![](https://i.ormos.uk/d3/86/d386a3a579c1a2355d35f3772d359f447d7026fcc732b3cf92f435296e3f4173.jpg)
 
 [1024x768 pixels](https://web.archive.org/web/20031107000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_MindStone_1024x768.jpg)  
 [800x600 pixels](https://web.archive.org/web/20031107000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_MindStone_800x600.jpg)

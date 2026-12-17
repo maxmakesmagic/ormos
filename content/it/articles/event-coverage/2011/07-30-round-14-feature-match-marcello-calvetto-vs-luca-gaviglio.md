@@ -56,7 +56,7 @@ Un altro falco e un'altra [Goblin Guide](https://web.archive.org/web/20110730000
 
 **Marcello Calvetto 0 – Luca Gaviglio 1**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/fm14-calvetto.jpg"></div>&#10;&#10;			<div><i>Marcello Calvetto</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/34/46/344650e4865c3aa2ce2322ac9291682333782c8b73108b73fe7196bebfd75468.jpg"></div>&#10;&#10;			<div><i>Marcello Calvetto</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 2
 
@@ -64,7 +64,7 @@ Gaviglio mulliga a 5 e quando gioca il suo primo drop, un [Ember Hauler](https:/
 
 **Marcello Calvetto 1 – Luca Gaviglio 1**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/fm14-gaviglio.jpg"></div>&#10;&#10;			<div><i>Luca Gaviglio</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a1/46/a146c314b336dc7df48c435c3bade4c7b117b9edbcdb8aaf387c91b0dd37c863.jpg"></div>&#10;&#10;			<div><i>Luca Gaviglio</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 3
 

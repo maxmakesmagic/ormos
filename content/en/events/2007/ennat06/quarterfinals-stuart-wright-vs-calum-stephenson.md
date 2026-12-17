@@ -67,7 +67,7 @@ render_recovery:
 ---
 Siiiiiiiiiiiiiighs… I really wish I'd had to play literally anyone else'
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ennat06/calum.jpg"></div><div><i>Calum Stephenson</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b7/86/b786501a9d543f87772015d60f324f95e52b1b60b57701e4234d1001dbda5027.jpg"></div><div><i>Calum Stephenson</i></div></td></tr></tbody></table>
 
 Stuart Wright, so recently doing his 'happy dance' upon having made his first Nationals top eight was not best pleased about having to play Calum Stephenson's very aggressive Zoo build in the quarter-finals of nationals. While his matchup against the deck with his Magnivore build isn't quite as bad as many might suggest, he had much more favourable matchups in the top eight.
 

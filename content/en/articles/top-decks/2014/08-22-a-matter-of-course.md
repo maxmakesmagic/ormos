@@ -153,7 +153,7 @@ This was one of the standout decks at [Pro Tour *Magic 2015*](/en/articles/event
 
 As for right now, I think the deck is still a great choice. You have your pick of the following cards to end the game with, although I do think it is insane to play fewer than four Xenagos:
 
-![](http://magic.wizards.com/sites/mtg/files/cards01_td20140822.jpg)
+![](https://i.ormos.uk/90/e6/90e67a698ca22267e5831418a4d0ade4414b924e45a8c62e4b9462ab8de012ee.jpg)
 
 Accelerating into any of these 'walkers and playing a bunch of removal spells is a simple but awesome plan, and I don't expect it to go anywhere even after rotation, although the base colors might be totally different.
 
@@ -539,7 +539,7 @@ The last Courser deck I wanted to look at is the more aggressive kind, or at lea
 
 I've thus far avoided playing with RG Monsters in a tournament, but I've sure lost to it over and over. It really preys on the WU control decks, which will no longer exist once the Azorius guild rotates out, so if you like this deck, now is the time to play it. I like the addition of Nissa, which makes the deck much less vulnerable to black's one-for-one removal spells, making this deck solid against all the big decks except Mono-Blue.
 
-![](http://magic.wizards.com/sites/mtg/files/cards02_td20140822.jpg)
+![](https://i.ormos.uk/e1/ce/e1ce94b1cf8c4f054c2a40c4450631502ccd2f41ec474a9316c02f1e75cf0ad5.jpg)
 
 Speaking of Mono-Blue, it's another deck that looks like it's taking a pretty huge hit come rotation. Losing [Cloudfin Raptor](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor), [Frostburn Weird](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird), [Tidebinder Mage](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage), and [Nightveil Specter](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) really hurts those devoted to the cause of Thassa (poor [Judge's Familiar](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge%27s+Familiar) is much more replaceable). I think [Thassa, God of the Sea](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea) and [Master of Waves](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) are powerful enough to incentivize a new blue deck of some kind, but the green-slaying blue deck of current Standard is about to hit a drought of early drops. That's great news for Forests, as the watery menace dampened the enthusiasm of green mages everywhere, and all signs point to green improving drastically. It is possible that we are going to see a whole slew of great cheap blue cards, in which case the rotation will be a wash, but I somehow doubt that (and [Mutavault](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) leaving is a huge deal, and that one is unlikely to be back anytime soon).
 

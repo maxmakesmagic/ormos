@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Mark Wraith*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/248.JPG)[Manuel Bevand's Deck](https://web.archive.org/web/20151218000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#bevand) 
+![](https://i.ormos.uk/46/0f/460f6efd9a4b2d36854bdd0c3ba7c8d72f245bd752f00b8b600c7f5877ee36ac.jpg)[Manuel Bevand's Deck](https://web.archive.org/web/20151218000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#bevand) 
 
 [Jakub Slemr's Deck](https://web.archive.org/web/20151218000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#slemr) 
 

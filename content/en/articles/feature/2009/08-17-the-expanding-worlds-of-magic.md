@@ -126,7 +126,7 @@ That is how I see things in the *Magic* world, past and future. It is pretty com
 
 * * *
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/youdecide/youdecided.jpg)](https://web.archive.org/web/20090817000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/youdecide/08142009)
+[![](https://i.ormos.uk/fe/b0/feb09a0a14760d90c18bc869b7546c684d30313cd6b09859733c455ae8547c5b.jpg)](https://web.archive.org/web/20090817000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/youdecide/08142009)
 
   
 [(Click here for today's results!)](https://web.archive.org/web/20090817000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/youdecide/08142009)

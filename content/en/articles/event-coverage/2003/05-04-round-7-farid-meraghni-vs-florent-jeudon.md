@@ -48,7 +48,7 @@ Welcome to the standard portion of this years competition. This round sees Farid
 
 ### Game 1
 
-![Opposition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
 
 Farid got a strong start with his [Opposition](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) deck busting out a first turn [Llanowar Elves](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and a second turn [Squirrel Nest](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest). As Jeudon laid a [Forgotten Cave](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Cave) and a [Plains](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), Farid chose [Astral Slide](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) with [Cabal Therapy](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy). This missed and a [Squirrel](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel) allowed him to flash it back on the two [Wrath of God](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)s in Florent's hand.
 
@@ -62,7 +62,7 @@ Farid Meraghni 1 – Florent Jeudon 0
 
 Sideboarding was fairly easy for both players – Florent's Slide deck can take out superfluous creatures such as [Teroh's Faithful](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teroh%27s+Faithful) and one [Exalted Angel](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) for [Ray of Revelation](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Revelation), and Farid took out his [Smother](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)s for Rays, since they can only target face-down Angels. He also took out all of his Cabal Therapies for [Envelop](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop), which is probably not correct – you want to leave one in against everyone and probably more versus Slide.
 
-![Lightning Rift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Rift)
+![Lightning Rift](https://i.ormos.uk/d9/8d/d98d84ff7379799ae65ef49f8bbad3bfcd5993146dff4c0b3c69f535d9014add.jpg)
 
 Florent played a turn two [Lightning Rift](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) and Farid had a [Ray of Revelation](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Revelation) ready for it with some help from a fortunate [City of Brass](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass). Jeudon played a morph on turn three, but didn't have the white mana to unmorph.
 

@@ -69,6 +69,6 @@ Now that he has locked up Platinum, Hayne plans to take advantage of it to do a 
 
 On the back of his team's White-Blue Miracle control deck nicknamed "Hallelujah", Hayne struggled a bit through the first day of play, needing a big effort in the draft rounds to keep his hopes alive. With a shot at Top 8 on the line, he pulled it together and ran his way through Day 2, even amassing a 4-0-1 record in the second Block Constructed portion of the tournament, all on the backs of his miracles. One of the most captivating things about his deck is the suspense that the threat of miracles brings to each draw step, leaving spectators and players alike wondering what the draw will bring. Just like all of the great topdecks from *Magic* past, miracles create memorable moments. And, just like the miracles he used to win his titles, Hayne has created a memory he's not sure to forget anytime soon.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/hayneroty.jpg)
+![](https://i.ormos.uk/2a/06/2a06ace9ac40c72f1d73c076fa264c4b0d3cce50b408c972cf10cd25099c2cff.jpg)
 
 *Congratulations to Alexander Hayne, the 2012 Rookie of the Year (and Pro Tour *Avacyn Restored* winner)!*

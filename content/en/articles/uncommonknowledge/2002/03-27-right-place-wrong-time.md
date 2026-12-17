@@ -91,7 +91,7 @@ Type 2 using *Mercadian Masques* through *Apocalypse* -- One deck that this crea
 
 ### Zur's Weirding
 
-![Zur's Weirding](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zur%27s+Weirding)
+![Zur's Weirding](https://i.ormos.uk/f4/a6/f4a6a73a86fb6a53bea14e65d098ff826d58deb736590817ed33c26305ccce8f.jpg)
 
 **Who submitted it?:** Anthony Sculimbrene had the following to say about the Weirding. “While it did get used once, [quite famously](https://web.archive.org/web/20020327000000/http://archive.wizards.com/sideboard/article.asp?x=sb20010416a), last year around Regionals, [Zur's Weirding](https://web.archive.org/web/20020327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) has got to be one of the most powerful cards never used (extensively). The ability to edit an opponent's draw was really quite powerful when used the right way.”
 

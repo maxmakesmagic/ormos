@@ -492,7 +492,7 @@ Traditionally Constructed GPs are less taxing on the judge staff than Limited ev
 
  
 
-![Mirrorweave](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrorweave)
+![Mirrorweave](https://i.ormos.uk/ff/14/ff1438fb5356e7e7d3aee215144fd283515fb9d4fc5360b5eff2e617a6a2ac9a.jpg)
 
 That surely is the case with the rules surrounding layers and copy effects. Quick question: [Mirrorweave](https://web.archive.org/web/20220808192203/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave) is played targeting [Cloudthresher](https://web.archive.org/web/20220808192203/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher), while there is an activated [Mutavault](https://web.archive.org/web/20220808192203/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) in play. What happens to the poor 'Vault?
 

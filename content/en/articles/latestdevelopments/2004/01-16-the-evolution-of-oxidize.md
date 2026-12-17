@@ -91,7 +91,7 @@ render_recovery: []
 ---
 For your previewing pleasure this week, I offer you the artifact removal spell that you've all been waiting for:
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/106_oxidizecard.jpg)
+![](https://i.ormos.uk/cc/e7/cce7c4d48bb4f6795f36524fcf2b92a45e346de8f0d03aaa843f30a63a148fb2.jpg)
 
 Let's begin with a couple of follow-ups to last week's article …
 
@@ -105,23 +105,23 @@ Meanwhile, even given the weird approach I took last week, I still thought the a
 
 I liked the way Mark introduced you to the design team for *Darksteel* so I think I'll steal that shtick too and introduce you to the development team. (For those who may be somewhat new to the site: Design teams think up the coolest cards and mechanics they can without worrying about much else and then they hand the set off to a development team that tests the cards, figures out how much everything should cost, finds ways to make them more fun to play with, etc.)
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/106_henrystern.jpg)
+![](https://i.ormos.uk/cf/fc/cffc978c87467f2b6011c815a1631e17acfe68a38454feebc3808c035c754300.jpg)
 
 **Henry Stern (lead)** - After putting up back to back Top 4 finishes at **Magic's** World Championships in 1995 and 1996, Henry was the first player to make the leap from the Pro Tour to R&D. Since then he has been on the development team for 18 different **Magic** sets and *Darksteel* was the 7th time that he was the lead developer. His resume as a lead is quite strong and includes *Torment*, *Invasion*, and *Tempest*.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/making/105_tyler.jpg)
+![](https://i.ormos.uk/d2/b5/d2b5b0a5208ddab41666e81eff8dc13c2765b40a586c961d0001ef23c185931a.jpg)
 
 **Tyler Bielman** - We're always interested in getting fresh perspectives on **Magic** and making sure none of us “regular” **Magic** developers fall into a rut. For that reason we like to include one person on each development team who doesn't have a lot of experience with **Magic** development and Tyler was a great fit for *Darksteel*. His real job is as Director of New Business, so he brought a lot of knowledge to the table about what makes games good in general, and one of his earlier jobs with the company was as a **Magic** Brand Manager, so he brought a lot of knowledge and enthusiasm about **Magic** to the team too.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_brandonbozzi.jpg)
+![](https://i.ormos.uk/aa/f2/aaf221eec0dc304275a990510b5850b2ac4e6d69b2bb4d3a4675509ef15f7dc9.jpg)
 
 **Brandon Bozzi** - Brandon is rapidly becoming a fixture on **Magic** development teams (*Darksteel* was his third dev. team in a row). As **Magic** Creative Coordinator he is the guy responsible for names and flavor text, so it's nice to have him on the team to make sure both the naming team and the dev team understand the implications of what the other one is doing. He's also a casual player from “back in the day” which makes him a useful barometer who can speak up in defense of cards that are just plain fun.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/106_charliecatino.jpg)
+![](https://i.ormos.uk/66/ab/66ab2db4ac0f0a07091b36363422464982498bc08cf7fe73b17bcef9775130f3.jpg)
 
 **Charlie Catino** – As one of the original Alpha playtesters who knew Richard Garfield back when he was at Penn, Charlie was the “old school” voice on this team. He's been doing **Magic** development since *Homelands*, with *Alliances* as his first lead developer credit. Charlie is also famous for having his name misspelled in a different way every time he appears in **Magic** credits. For *Darksteel* he went with Charlie “Catmandu.”
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_brianschneider.jpg)
+![](https://i.ormos.uk/48/ac/48ac800712c71f7b79008df15c95c3c7f96dd347371d8981786cd6cb5b95e103.jpg)
 
 **Brian Schneider** - After leaving the Pro Tour for **Magic** R&D, Brian has been on 6 of the last 8 development teams and has taken over from me the task of running all of our **Magic** playtesting activities, including the “FFL”. As Mark pointed out, Brian also dipped his toe in the design waters for *Darksteel* so he (along with Tyler) was able to make sure the development team knew what the design team had been thinking and why they did the things with the set that they did.
 
@@ -147,7 +147,7 @@ Eventually what the debate came down to was whether or not we were planning to p
 
 Meanwhile, I think Kev Walker did a great job with the art for this card. Take a look at it again and see if you can tell what's actually going on:
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/106_oxidizeart.jpg)
+![](https://i.ormos.uk/78/a2/78a2d7e6233facbf88915078f71d753bf9d5ca49ee2ac4ceda67fbd9560c7147.jpg)
 
 Here's the art description that we sent off to Kev:
 
@@ -157,6 +157,6 @@ Pretty cool, huh?
 
 ### Upcoming Events
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_arcana_477ptamst_pic1_en.gif)Time for the shameless plug section of this week's article. I am currently in Amsterdam at the Pro Tour. This weekend the pros will be drafting *Mirrodin* and trying to win their share of $200,000. On Sunday, you can watch the Top 8 battle it out *live* over the Internet. Some of you may remember the streaming coverage that we did for Worlds last summer. Well, we're doing the same thing again this weekend. It starts at 9am local time (local to the Netherlands, of course) and runs until probably 5pm or so. I'll be doing the play-by-play commentary and the color commentary will probably be Brian Kibler (though we'll obviously have to change things up if he's competing in the Top 8). Even if you can't watch live (or don't want to), you can still watch the archives at your leisure. Meanwhile, the [old *Sideboard* page](https://web.archive.org/web/20040116000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/sideboard) will also have its usual collection of match coverage and other event-related feature articles going up all weekend long.
+![](https://i.ormos.uk/d1/0f/d10f1e223824e4e2f369ccf11f451338c3d45fd757f9e4a88762751b42ecc074.gif)Time for the shameless plug section of this week's article. I am currently in Amsterdam at the Pro Tour. This weekend the pros will be drafting *Mirrodin* and trying to win their share of $200,000. On Sunday, you can watch the Top 8 battle it out *live* over the Internet. Some of you may remember the streaming coverage that we did for Worlds last summer. Well, we're doing the same thing again this weekend. It starts at 9am local time (local to the Netherlands, of course) and runs until probably 5pm or so. I'll be doing the play-by-play commentary and the color commentary will probably be Brian Kibler (though we'll obviously have to change things up if he's competing in the Top 8). Even if you can't watch live (or don't want to), you can still watch the archives at your leisure. Meanwhile, the [old *Sideboard* page](https://web.archive.org/web/20040116000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/sideboard) will also have its usual collection of match coverage and other event-related feature articles going up all weekend long.
 
 Also, while you're planning out your next couple of weekends, don't forget about next weekend's [*Darksteel* Prerelease](https://web.archive.org/web/20040116000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/prereleases). Prerelease tournaments have evolved into some of the biggest and most fun **Magic** tournaments of the year. It's the best way to dip your toe into the tournament water for the first time, even if you never want to play anything that's actually competitive.

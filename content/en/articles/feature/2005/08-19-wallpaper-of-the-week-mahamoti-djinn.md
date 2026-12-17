@@ -63,12 +63,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Greg Staples's **[Mahamoti Djinn](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn)** from the *Ninth Edition* of the Core Set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_888_pic1_en.jpg)
+![](https://i.ormos.uk/4e/ce/4ece730f6fc6408e6bcf67edbcaf81d5e0d0685026642432b9da472b791c050d.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MahamotiDjinn_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MahamotiDjinn_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MahamotiDjinn_800x600.jpg)
 
-![Mahamoti Djinn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mahamoti+Djinn)
+![Mahamoti Djinn](https://i.ormos.uk/4b/24/4b24b8253b45cd7075dd0241c1a66b0378e6c212bc070861ee0637a31aceddb7.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20050819000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

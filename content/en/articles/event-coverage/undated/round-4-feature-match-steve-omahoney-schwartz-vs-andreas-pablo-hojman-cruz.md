@@ -38,7 +38,7 @@ archive_source:
   sha256: 75b24bedd9e26b42cac5b1b8a5dcf49232ef83fa05ffc7c78c2182a2ef550ab0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/974.jpg)*Andreas Pablo Hojman Cruz*
+![](https://i.ormos.uk/d2/18/d218713a08a059d9557e87193b1466373d4d4052020f7ea0f6eeedd5663a056a.jpg)*Andreas Pablo Hojman Cruz*
 
 Steve O'Mahoney-Schwartz is one of the few Pro Tour regulars to come to Grand Prix Rio. He spent the first three rounds safe behind his byes, testing his deck in the front hall. Andreas Pablo Hojman Cruz wasn't nearly as lucky. He is undefeated going into this fourth round with only one bye. Both players have strong, controlling decks with many fliers.
 
@@ -68,7 +68,7 @@ Cruz was desperate for a way out. He played Sinister Strength on his Angel and a
 
 Cruz secured his game position by casting Stormscape Battlemage with both kickers and holding back. OMS topdecked Bog Down and cast it. Cruz's only card was Cavern Harpy, which would have let him abuse the Battlemage. OMS' Urborg Drake ran into the Angel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/975.jpg)*Steve O'Mahoney-Schwartz*
+![](https://i.ormos.uk/06/1b/061ba6503001e81df513ec973e562b64b11f6bb5e69941b16550943288d66679.jpg)*Steve O'Mahoney-Schwartz*
 
 With five minutes remaining, both players quickened their pace. Cruz cast Galina's Knight. OMS had no answer. Cruz swung with everyone. OMS blocked the Battlemage with the Elemental and the Angel with the Harpy, bouncing it. He had just two life left. Cruz kicked up an Ardent Soldier.
 

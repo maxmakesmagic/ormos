@@ -68,7 +68,7 @@ render_recovery:
   - Shrapnel Blast
   occurrences: 18
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r10fm1_1.jpg) Mr. Katsuhiro Mori declared that he was retiring after Japanese Nationals, but like most Magic retirements it didn't last long. The former Rookie of the Year is back, playing in a Pro Tour in his home country. His return should make things interesting, as Mori already had a tremendous amount of success, and seemed destined to accomplish even more before abruptly leaving the game. Things won't be easy this round, however, as he's up against Yann Hamon, who has had a great run over the past few months including a Grand Prix win and a Pro Tour Top 8.
+![](https://i.ormos.uk/50/2e/502e5970c44b8d436b69dd532d492d006f13d82ac7ecfedfd4feef156d4ed912.jpg) Mr. Katsuhiro Mori declared that he was retiring after Japanese Nationals, but like most Magic retirements it didn't last long. The former Rookie of the Year is back, playing in a Pro Tour in his home country. His return should make things interesting, as Mori already had a tremendous amount of success, and seemed destined to accomplish even more before abruptly leaving the game. Things won't be easy this round, however, as he's up against Yann Hamon, who has had a great run over the past few months including a Grand Prix win and a Pro Tour Top 8.
 
 ### Game 1
 

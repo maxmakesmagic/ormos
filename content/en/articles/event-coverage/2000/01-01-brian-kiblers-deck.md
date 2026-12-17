@@ -44,7 +44,7 @@ archive_source:
   sha256: b72e39ee960bef9d8080d361f268c4057462d3a24b725fbc799780c9ce0b16a9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/Kiblerdeckback.jpg)
+![](https://i.ormos.uk/f5/60/f56099e4d9a7426fb73c6217ab9f8a97639271a06f2d8c7967a4f9cb30640165.jpg)
 
 When registering his deck, Brian Kibler wasn't sure he would want it back. He saw a few really powerful white cards (Samite Archer and Armored Guardian), but the deck did not appear to have enough depth in white to support those bombs. Kibler did in fact get his deck back and upon further review there really weren't enough good white cards to play white. However, the deck was quite easy to build. 
 

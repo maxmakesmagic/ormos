@@ -37,7 +37,7 @@ archive_source:
   sha256: 75fbcbf1bd35cf50b87344c619d33dd57fa3140a6982e894f87f740ee15759eb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/AMCHAMP01/921.jpg)*Tim Bonneville, 2001 Amateur Champion*
+![](https://i.ormos.uk/d7/5a/d75a33a3d24d9b8dd952938c9da1b628c6015da891667f717d9656ac3206082c.jpg)*Tim Bonneville, 2001 Amateur Champion*
 
 This was it. Months of anticipation and Internet buzz was all leading up to the first major tournament to use the groundbreaking post-Apocalypse format. However, this event was unlike most major tournament. The Amateur Championships is only open to players who have never earned a Pro Tour point. In a nutshell, the Magic community would be watching intently as Joe Average looked to break this new and exciting metagame.
 

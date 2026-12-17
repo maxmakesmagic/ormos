@@ -73,7 +73,7 @@ render_recovery:
   - Visara
   occurrences: 39
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a744.jpg)
+![](https://i.ormos.uk/0a/a1/0aa1624644207e74b151e67c4ce4f978143b34a65eb8479d0909b99c2be96e44.jpg)
 
 This is it. One of these two players has a shot at the Top 8 after this round, the other one will not be playing tomorrow. Russell we met earlier in the day. He's here from Colorado and is playing the Zombies deck that many of the Colorado players used in the big event next door, US Nationals. Thomas flew down here with his dad for this event. He started playing about six years ago, more then a third of his life. 
 
@@ -85,7 +85,7 @@ Thomas and Russell both are interested in starting this round by looking at the 
 
 The two players spent some more time talking about tiebreakers. Thomas remarked that he can't possibly concede, even though depending on the results in table six he can't make Top 8. A turn one Duress from Thomas ripped Smother out of Russell's hand. It also revealed Nantuko Shade, Mutilate, Chainer's Edict and some land. When Russell dropped the Shade a turn later it met its death, at the hands of Chainer's Edict. 
 
-![](http://www.wizards.com/sideboard/images/natus03/a745.jpg)
+![](https://i.ormos.uk/0f/75/0f75ea334e7f7d4d9b10abd004ec99e3b74991fd017d2e5466bcee6b5cd67945.jpg)
 
 In the meantime Russell used a Cabal Therapy to rip Graveborn Muse from Thomas' hand. Thomas just used his Unholy Grotto to put it back on top of his library and then played it. The Muse is now working with the Unholy Grotto to give him Zombies to play. Rotlung Reanimator moved from his graveyard onto the top of his library. Russell found some answers finally. He played a Graveborn Muse of his own, and added a Withered Wretch to the table. The Wretch jumped in front of the Rotlung when it swung again, and the trade didn't look good for Russell. The Wretch and the Rotlung both went into the yard, leaving two Zombies on the table with the Graveborn Muse for Thomas.
 
@@ -95,7 +95,7 @@ A Mutilate from Russell removed all the creatures from the table, but to little 
 
 Russell had his sideboarding done first, the Colorado contingent had tested the mirror quite a bit. He brought into his deck three copies of Shambling Swarm and two copies of Visara the Dreadful. Three Duress and two Chainer's Edict were removed to make room for them.
 
-![](http://www.wizards.com/sideboard/images/natus03/a746.jpg)
+![](https://i.ormos.uk/7b/45/7b456cecdd100fff1d0f5b10ec7fa43dc3dce41095179931c8c51e8f5a86551b.jpg)
 
 Thomas removed two copies of Duress and a single Corrupt to bring in two copies of Shambling Swarm and one copy of Visara. It appeared after the sideboarding that Russell was better prepared for the mirror match. A Cabal Therapy on turn one from Thomas missed, but it revealed a handful of goodness that Russell had to open the game. The two players stared at the table for a few turns before Thomas added a Rotlung Reanimator and a Graveborn Muse to it. Russell responded with a Graveborn Muse of his own, then a second one.
 

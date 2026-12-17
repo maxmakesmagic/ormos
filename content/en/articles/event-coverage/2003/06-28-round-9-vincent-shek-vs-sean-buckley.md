@@ -44,7 +44,7 @@ archive_source:
   sha256: 1d4745d2dc2c5d3d6048701679484ff0efe8ddd641c40465a09491b17b3d349e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a747.jpg)
+![](https://i.ormos.uk/a0/b9/a0b9f15891f8b4daf8d27e1b26cbdc5f50d6fc1a4eebea042f34afdc2dbe03af.jpg)
 
 This match is pivotal. If Vincent wins, he has a chance at Top 8 tomorrow. If Sean wins, he may or may not make it in. 
 
@@ -68,7 +68,7 @@ Vincent played and sacrificed a [Wooded Foothills](https://web.archive.org/web/2
 
 Sean played a [Plains](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) – his fifth land of the game! He attacked with the Angel, bringing Vincent to 21. Sean played another [Wrath of God](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), commenting, "I can't draw more than four lands this game!" Vincent, completely calm and cool, played a [Glory](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory) on his next turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a748.jpg)
+![](https://i.ormos.uk/8f/43/8f431568ef8177c726f8a19be7a136c16f472243a82924f740f30809b6348636.jpg)
 
 Sean played a face-down morph on his turn and passed to Vincent. Vincent played another [Living Wish](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish) and hunted out an [Anger](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger), then played it. Sean unmorphed an [Exalted Angel](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel), then slammed down his first [Island](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) of the game. But he had no other plays this turn, and just passed to Vincent.
 
@@ -89,7 +89,7 @@ Sean played a [Mirari](https://web.archive.org/web/20030628000000/https://gather
 
 "[Memory Lapse](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse)," Sean said, "and I'll cycle [Renewed Faith](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith)."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a749.jpg)
+![](https://i.ormos.uk/03/aa/03aa8dd9b7b96f3434ef0e79c5a2d474032dad12488008c34b9a6de8ec064eb5.jpg)
 
 Sean then played an [Exalted Angel](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) and a [Compulsion](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion), with two mana floating. He cycled away an [Island](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and passed the turn. 
 

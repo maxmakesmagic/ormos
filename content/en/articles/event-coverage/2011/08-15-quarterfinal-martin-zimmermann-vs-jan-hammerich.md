@@ -78,7 +78,7 @@ Jan Hammerich didn't have a lot in his sideboard. He just switched two [Searing 
  -1 [Consecrated Sphinx](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx)  
  -4 [Jace Beleren](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren)
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/qf_zimmermann.jpg"></div>&#10;&#10;			<div><i>Martin Zimmermann</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ae/85/ae85941647da0f013092fe4611fb65be207bf0f2b0efb5c0d5060828e3fdb513.jpg"></div>&#10;&#10;			<div><i>Martin Zimmermann</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Two
 
@@ -104,7 +104,7 @@ Zimmermann made a [Grave Titan](https://web.archive.org/web/20110815000000/https
 
 Martin Zimmermann 1 – 2 Jan Hammerich
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/qf_hammerich.jpg"></div>&#10;&#10;			<div><i>Jan Hammerich</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/34/3b/343becfd8828ebb4dc0a6a555b4266c2038945c42c78c83666e1bf87101a6b1d.jpg"></div>&#10;&#10;			<div><i>Jan Hammerich</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Four
 

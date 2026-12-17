@@ -53,7 +53,7 @@ archive_source:
   sha256: 9f6bdadeaf1ac18df3c42363b63c7f49c599c533c295ef2b11b10b9532746d15
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpant02/a941.jpg)
+![](https://i.ormos.uk/cd/11/cd11bb8aed7412760c1543808ac5f784c34710b0a08d5c6f681f4a68da100a87.jpg)
 
 Quand les adversaires sont jeunes et ne payent pas de mine, la dernière chose à laquelle on s'attend est d'assister à une scéance de trash-talking. Et pourtant...
 

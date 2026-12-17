@@ -87,7 +87,7 @@ render_recovery: []
 ## Sunday, May 20: 10:15 a.m. - Round 10: Christoph Huber vs. William Cavaglieri
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/william_cavaglieri.jpg)*French player William Cavaglieri is a playtester for Nintendo in real life.*
+![](https://i.ormos.uk/bf/8b/bf8b24fb90b49cb007ef5eb201ce2b0837b612045c8d15d6bc3ca76536f39af4.jpg)*French player William Cavaglieri is a playtester for Nintendo in real life.*
 
 Christoph is the 9-0 leader of the green bracket, William came as the second place with 8-0-1 out of the blue bracket. Only one of them would keep his undefeated record.
 
@@ -105,7 +105,7 @@ While sideboarding, the players agreed that the match played out just like their
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/christoph_huber.jpg)*The Swiss felt this matchup was good for him, but reality proved him wrong.*
+![](https://i.ormos.uk/8a/95/8a95c153e32de5eb71ab55c7bfc934487a2b06f32c410904f399ca7a9d693e55.jpg)*The Swiss felt this matchup was good for him, but reality proved him wrong.*
 
 Christoph was on the play and off they went without mulligans. Again, both players had [Terramorphic Expanse](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse). William motioned to play a land before drawing his card, checking himself before he did: "That's **Magic** *Online*'s fault, I don't have to draw there." Christoph had the first Action of the match, laying down [Stormbind](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbind) off a [Prismatic Lens](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Lens) and apparently catching William off-guard, as the Frenchman had no counter and no [Disenchant](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) in his decklist, either. Two [Snapback](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapback)s were the only outs his deck could give.
 
@@ -121,7 +121,7 @@ William chose to play first, as most players do in this format. Christoph had a 
 
 Christoph had to catch up somehow, and decided to suspend [Aeon Chronicler](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler) for two turns. That left him tapped out, open for anything the Frenchman might have in store. It was a suspended Chronicler, suspended for just a single turn. William: "I probably should have played it face-up."
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/token_army.jpg)*Improvised Saproling tokens for the win!*
+![](https://i.ormos.uk/f8/00/f8000be0bc490edd7e9eb9441ba7fc5b06428f42d2d52429326eea77d76bc6a9.jpg)*Improvised Saproling tokens for the win!*
 
 Christoph decided on [Riftwing Cloudskate](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate), bouncing one Finkel. "I've been greedy, I guess," lamented William as he felt his advantage slipping. But he at least had a [Cancel](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) for the Chronicler that wanted to come into play for Christoph. It didn't help, as [Mystic Snake](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) flashed to the scene, and Christoph's 7/7 Chronicler took William to 11, the Frenchman declining to block. He cracked back with his own morph (a Shapeshifter, as the attack revealed) and Chronicler, taking Christoph to 9.
 
@@ -136,7 +136,7 @@ Christoph Huber 1 - 2 William Cavaglieri
 *by Hanno Terbuyken*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/laptop.jpg)*The heat-stricken laptop, balanced on a cookie box for better air circulation.*
+![](https://i.ormos.uk/83/12/831215fe06eacc840a21a468557e5fbc0ded3dc9a59c5d7bf2375b2f61017bf0.jpg)*The heat-stricken laptop, balanced on a cookie box for better air circulation.*
 
 Apart from the **Magic**thegathering.com reporters, GP Strasbourg is also covered by a crew of German reporters for their website PlanetMTG. And just like us, they were subject to the heat in the hall that made everybody break into sweat. One of them, Tobias Henke, had even worse trouble: His laptop started melting, actually melting. The plastic cover over the speakers got so hot that it deformed itself into a wavy line. Every so often, Tobi had to switch the computer off and place it on the cold, concrete floor to prevent a complete meltdown of his laptop.
 
@@ -161,14 +161,14 @@ Sometimes, just sometimes, a draw can be as good as a win. When you convert a ne
 *by Hanno Terbuyken*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/01_tram.jpg)*In Strasbourg, home to the parliament of the European Union, old and new merge seamlessly. The city attracts visitors from all around, leading to a truly babelian mish-mash of language in the streets.*![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/02_market.jpg)*Fresh vegetables and seafood, affordable shirts and shorts and even WWII memorabilia can be had in this market in front of the the opera house.*![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/03_cafe.jpg)*Little cafés are everywhere in the inner city, offering tasty Tarté Flambe and a brew or two. Of course, all priced according to the tourists' purse…*![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/04_cathedral1.jpg)*…then you turn a corner and forget about the prices as the famous Strasbourg Cathedral looms up in front of you.*![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/05_cathedral2.jpg)*It's too big for one picture. Waves of tourists wash around and through it, but the Cathedral has weathered every storm since.*![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/06_postcards.jpg)*If you do not send a postcard home from Strasbourg, it's not for want of motivs.*![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/07_oldtown.jpg)*Like most old European cities, Strasbourg has a plethora of churches to offer. The one at the end of the street is standing in the old town, where Strasbourg once began.*![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/08_rohan.jpg)*After you thread your way through the gap, you are surrounded by tourists. Watch their horses thunder past!*![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/09_people.jpg)*The aforementioned visitors. In the heart of the city, it is almost inevitable that you become one yourself. Resistance is futile.*![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/10_dragon.jpg)*If you are in the city to play Magic, you might as well find appropriate accomodation.*![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/11_river.jpg)*Strasbourg can be stunningly beautiful. The players who do not make it into the sunday rounds would do well to go and see the city while they can - it's worth it.*  
+![](https://i.ormos.uk/51/2e/512ea6a8fc0a9fe323e145a41b6a13c46c911d669f3269abf0c3cb50cd3f0fd5.jpg)*In Strasbourg, home to the parliament of the European Union, old and new merge seamlessly. The city attracts visitors from all around, leading to a truly babelian mish-mash of language in the streets.*![](https://i.ormos.uk/57/44/57446793efbe1aa6ca572070a1caf57aadaaaf9f3daff57653aefe5676e01340.jpg)*Fresh vegetables and seafood, affordable shirts and shorts and even WWII memorabilia can be had in this market in front of the the opera house.*![](https://i.ormos.uk/2a/a4/2aa439f71a961631ba9cd8b48f6e808a62337dbd52bc294458555d4fc200f7ac.jpg)*Little cafés are everywhere in the inner city, offering tasty Tarté Flambe and a brew or two. Of course, all priced according to the tourists' purse…*![](https://i.ormos.uk/2e/24/2e247077bd34850d37dab8a5bdedfc58e3dc78b49da76b06e3d42370f68843f9.jpg)*…then you turn a corner and forget about the prices as the famous Strasbourg Cathedral looms up in front of you.*![](https://i.ormos.uk/89/9b/899b9a29e00bd70be2da3acc9bd4eafd525286a3922d2e897ba042e216c6bdbd.jpg)*It's too big for one picture. Waves of tourists wash around and through it, but the Cathedral has weathered every storm since.*![](https://i.ormos.uk/b6/7d/b67d54a2b2b5eb4c71ea9ad4a1a630082a48f48ce90c0255ddadd86ee2071040.jpg)*If you do not send a postcard home from Strasbourg, it's not for want of motivs.*![](https://i.ormos.uk/86/e7/86e76828a7de1579877946d5eeb4d16bbd7a39806ab3fe6a1cd7555b75a53be2.jpg)*Like most old European cities, Strasbourg has a plethora of churches to offer. The one at the end of the street is standing in the old town, where Strasbourg once began.*![](https://i.ormos.uk/32/2d/322d6ea04ad2c251eb96e8edc3cb2d1a2bcdc01cfb71acbc0328bd35a33ae0f5.jpg)*After you thread your way through the gap, you are surrounded by tourists. Watch their horses thunder past!*![](https://i.ormos.uk/b6/52/b652adcaaa1f1ae0fe19eed7af3ce44757629bdde888cdca1b5d06019310a9bf.jpg)*The aforementioned visitors. In the heart of the city, it is almost inevitable that you become one yourself. Resistance is futile.*![](https://i.ormos.uk/5a/b8/5ab8a82dcb6e0c971272cce741ccf5dfdc09ffa0ac2d09548e245e56abebebd1.jpg)*If you are in the city to play Magic, you might as well find appropriate accomodation.*![](https://i.ormos.uk/4d/42/4d429f27b85956e4abe7e7176acbb4f4456edb772cc288585217f3f2edc08dd1.jpg)*Strasbourg can be stunningly beautiful. The players who do not make it into the sunday rounds would do well to go and see the city while they can - it's worth it.*  
 
 ## Sunday, May 20: 1:36 p.m. - Round 12: Tiago Chan vs. Tomoharu Saito
 
 *by Hanno Terbuyken*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/Tiago.jpg)*Tiago Chan was out of options, out of luck and out of smiles in round 12.*
+![](https://i.ormos.uk/54/6b/546b7e17eb68228596cad46bd45d48a2cc0f470a806dc9ee6cd9a3e76fc6d062.jpg)*Tiago Chan was out of options, out of luck and out of smiles in round 12.*
 
 The match between the two level 6 mages drew a crowd of spectators from the very start. Both players were well aware of being in the spotlight of the feature match area - although for both of them it was nothing new.
 
@@ -178,7 +178,7 @@ Saito won the die roll, slapped his face in his trademark way, and chose to play
 
 Saito kicked off with Mogg War-Marshal, accompanied by a little plastic pig to mark the goblin token. [Pendelhaven](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendelhaven) joined his side, and he smashed in for three. Tiago was more deliberate than the fast Japanese player, and Saito had all the action for himself: Suspending [Greater Gargadon](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon), attacking for two, the [Browbeat](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Browbeat)ing himself, while all Tiago could do was to sacrifice his [Terramorphic Expanse](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse) and charging his [Dreadship Reef](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadship+Reef).
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/Saito.jpg)*If you slap your face often enough, you might just end up just where he is: on top.*
+![](https://i.ormos.uk/26/2f/262f2d8bb729fe127baea3dc41971e8b984609d76b3e9b324be2dd14ca94e298.jpg)*If you slap your face often enough, you might just end up just where he is: on top.*
 
 That small charge enabled [Aeon Chronicler](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler), hard-cast, to provide a 6/6 speedbump against Saito's attacks. At least that was the plan, but Saito had the red bounce and swung for another two points, adding a [Blood Knight](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Knight) to his team afterwards. Tiago, now on 13, replayed his Chronicler. The Gargadon on Saito's side was ticking down nicely, but the Japanese wasn't ready yet to commit his entire board to bring in the beast while Tiago was tapped out. Instead, he attacked with his team. Tiago's Chronicler blocked [Blood Knight](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Knight), which died taking a counter off Gargadon, and Tiago went to 10. A [Disintegrate](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate) for 4 finished off the Chronicler, and Tiago was hard pressed to find an answer, any answer, to Saito's *Onslaught*.[Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth), provided him with the black mana he needed to activate his removal, but so far, none was forthcoming.
 
@@ -188,7 +188,7 @@ Tiago Chan 0 - 1 Tomoharu Saito
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/piggy.jpg)*Saito used little plastic pigs to pose as goblins. This little piggy did certainly not stay home: It went to Tiago and took his life.*
+![](https://i.ormos.uk/01/0b/010b7fdfa7f128024c6fe90d53f9aa36bbe9747ed4f0f04bc6236fe5ff064c47.jpg)*Saito used little plastic pigs to pose as goblins. This little piggy did certainly not stay home: It went to Tiago and took his life.*
 
 Saito, on the draw, opened with turn two [Blood Knight](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Knight) and no turn three play, giving Tiago time to reach [Cancel](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) mana. Tiago was thinking long and hard about what color of land to get with Terramorphic expanse, but as he had picked up a slow play warning yesterday, the Portugese needed to be mindful of not getting another one. Two warnings of the same kind would upgrade to a game loss, under the new Penalty Guidelines, and that was clearly not what Tiago would want for his tournament. The Expanse went for a [Plains](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains). Saito flashed in a [Sulfur Elemental](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Elemental) at the end of Tiago's turn, beat him down to 13 and suspended [Rift Bolt](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt).
 
@@ -206,21 +206,21 @@ Tiago Chan 0 - 2 Tomoharu Saito
 
 When only 128 players come back to play in the main tournament, everybody else is turning his attention to different matters. These are **Magic** players, and they do not just disappear to enjoy the sights of beautiful Strasbourg. No, they come back to the greenhouse-style hall that the GP is set up in to play some more **Magic**, or to get their cards signed, or to spectate at and speculate about the ongoing GP tournament.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/juniors.jpg)*Even the youngest dig the game.*
+![](https://i.ormos.uk/35/95/359529e586b6a2187dd8f8ef819569748cc22844f2711cc928d952fa07429df9.jpg)*Even the youngest dig the game.*
 
 Roughly 20 of the youngest **Magic** players have gathered to play in the Junior tournament for players under 16 years of age. Of course, most of them have seen GP action the day before, like young Morgane Kelterbaum who we featured yesterday. Their format is Standard, and - time permitting, because this is a busy day - we'll see if we can scrounge up some young and fresh ideas.
 
 Legacy has not only lured players to Columbus, where more than 800 competitors are wading through the Flash flood, but also back into the hall here. Scheduled to start very soon, about 50 players have registered for the Legacy side event that has become a good tradition on the European GP circuit by now.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/2HG.jpg)*Jan Ruess and Jim Herold enjoying a casual Two-Headed Giant draft.*
+![](https://i.ormos.uk/80/fe/80fea551b41ef4daac7bd6fe8690744665257ced05a1c85f45650ec084bba092.jpg)*Jan Ruess and Jim Herold enjoying a casual Two-Headed Giant draft.*
 
 Rather more players decided to play Sealed deck. 200 players registered for the GP Firenze Trial, with 3 byes as the prize but more importantly, a chance to play even more tournament **Magic**. n addition to all that, more than 20 real-life eight-man queues have fired up across the various formats, mostly Booster draft.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/anthony_waters.jpg)*Artist Anthony Waters, of Wild Mongrel fame.*
+![](https://i.ormos.uk/86/01/8601d72f4e308b6c8cadd58663e7ac9cd622c8ca878fd28938f6743c285a396a.jpg)*Artist Anthony Waters, of Wild Mongrel fame.*
 
 As for the artists, John Avon and Anthony Waters are on site to sign their cards, sell art prints and talk to their fans. Both have an extensive portfolio, being part of **Magic**'s past and present, and plenty of signing to do. But they do it willingly and with a smile all day long, and, as John Avon has written on his booth sign, "then I die."
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/john_avon.jpg)*Artist John Avon, most famous for his land art.*  
+![](https://i.ormos.uk/b5/f6/b5f6c7d285d0114a10797608fe5d9540e66f135adb32caf0ba63a2f8b1fd3f2c.jpg)*Artist John Avon, most famous for his land art.*  
 
 ## Sunday, May 20: 3:18 p.m. - The Day 2 Metagame
 
@@ -251,7 +251,7 @@ The R/G Big Mana decks, either with a blue or black splash, were a sign of the h
 *by Hanno Terbuyken*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/olivier%20ruel.jpg)*A joyful Olivier Ruel is happy to play Magic at the highest level.*
+![](https://i.ormos.uk/de/a5/dea5ef463f44191227472e4fef73e81bb2e97340aad65c4fc2bf6dba4aecb0e9.jpg)*A joyful Olivier Ruel is happy to play Magic at the highest level.*
 
 The two Frenchmen were on 33 points each, at 12-2 records. A loss would put either player out of the running for Top 8.
 
@@ -285,7 +285,7 @@ With one game apiece, Olivier could continue to use the 2-0 sign to record his l
 
 Muligan from Olivier on the play, but suspending [Ancestral Vision](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)s on turn one promised to mend matters. Again, Nicolas had turn two [Riptide Pilferer](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Pilferer), prompting a half-joking outburst from Olivier against the Pilferer. He just doesn't like the card on the draw, seeing no sense in playing it. Nicolas played [Serrated Arrows](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serrated+Arrows), a card Olivier would now have dearly liked to draw. Nicolas attempted a morph, but Olivier had [Spell Burst](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Burst), dispatching the would-be [Thelonite Hermit](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelonite+Hermit) with one mana, and another one next turn with another [Spell Burst](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Burst). Pilferer drew a [Vesuvan Shapeshifter](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter) out of Olivier's hand and even though he had another Visions suspended, he needed to kill the hand ripper.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/nicolas%20bertos.jpg)*Nicolas Bertos quietly enjoys how much fun winning can be.*
+![](https://i.ormos.uk/3a/2f/3a2f8288c689b0b85b765ab23bb9995bd7211d3ff33f012c2b11cf19e75e50a4.jpg)*Nicolas Bertos quietly enjoys how much fun winning can be.*
 
 Olivier went for a morph, and Nicolas attacked into it, hoping to take it down with Serrated Arows after blocking. The effect got [Willbender](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)ed back to his own Pilferer, and Olivier suspended another [Ancestral Vision](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)s. Suspend was a common strategy, as Nicolas suspended [Detritivore](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detritivore) which came in and took Olivier's [Urza's Factory](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Factory) to become a grand 2/2.
 

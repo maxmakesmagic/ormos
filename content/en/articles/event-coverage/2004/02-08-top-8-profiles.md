@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Michael Turian
 
-![Michael Turian](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/turian.jpg)
+![Michael Turian](https://i.ormos.uk/53/85/538519e9a01f503a4826f12cddca64c21f8fc18a491b17f43ec555f5bbe92ca1.jpg)
 
 Mr. Potato rocked the tournament this weekend, entering the top 8 as the first seed. While Mike had very little formal drafting plans (he went black in the first draft on his fiancé's recommendation), he seemed to understand the format admirably. 
 
@@ -56,13 +56,13 @@ Mike is certainly not going out with a whimper. This top 8 directly follows his 
 
 ### Mitchell Tamblyn
 
-![Mitchell Tamblyn](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/tamblyn.jpg)
+![Mitchell Tamblyn](https://i.ormos.uk/b4/36/b436f25729b177317cbdf7708b5bd4da41dd1edc0794091f347fc558a5886cb8.jpg)
 
 Second seed going into the top 8, Mitchell "Tambourine Man" Tamblyn has had an impressive and impressively short career. He impressed quite a number of people by starting his PT San Diego experience on a 5-0 tear…while *14* years old! A little wiser, and still excellent at his limited game, Mitchell Tamblyn is name you'll probably be seeing for some time to come.
 
 ### Ian Spaulding
 
-![Ian Spaulding](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/spaulding.jpg)
+![Ian Spaulding](https://i.ormos.uk/95/28/9528670fdc8750da0ca66656b457312a4d7136d9289f276f9a2a438076915139.jpg)
 
 Ian's actually been playing for quite some time, but like so many others, has quit and come back, quit and come back. Ian dedicated quite a bit of practice time to this event and it certainly paid off. Spaulding said his main goal was to draft Affinity, but would take anything if the packs favored a style.
 
@@ -70,7 +70,7 @@ This is Ian's first top 8, and wants to give a shout out and much love to his ho
 
 ### Ben Rubin
 
-![Ben Rubin](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/rubin.jpg)
+![Ben Rubin](https://i.ormos.uk/f9/22/f9225c501a23de6f28044e75f7cfb8a14ddc05d08b392dd03779ae03bed2132d.jpg)
 
 4 Pro Tour top 8s. 5 Grand Prix top 8s. Over $140,000 in lifetime earnings. Ben Rubin has been a force at the Pro Tour for years, and sees no signs of stopping any time soon. 
 
@@ -78,7 +78,7 @@ Coming into this event, Rubin wanted to force Affinity and [Loxodon Warhammer](h
 
 ### David Humphreys
 
-![David Humphreys](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/humphreys.jpg)
+![David Humphreys](https://i.ormos.uk/51/4f/514ff9c0d6e7601eb278bb1a4ca08721a21c887a6e31aa1aad425beccb773ac2.jpg)
 
 "The Hump", long associated with Your Move Games, recently moved out to San Diego for a position with Upper Deck. Moving three thousand miles away from his comrades hasn't seemed to stop his competitive urge or skill. With five Pro Tour top-eights and nearly as many in Grand Prix, Dave is no stranger to the elimination rounds. He has been posting solid, if not spectacular, results this season, finishing 28th in Amsterdam and 52nd in New Orleans. 
 
@@ -92,7 +92,7 @@ Rietzl is a talented member of team Your Move Games, but has never had much succ
 
 ### Ken Ho
 
-![Ken Ho](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/ho.jpg)
+![Ken Ho](https://i.ormos.uk/07/40/07402c72affdabfa9bb45a13679e822f8e30acc139f922071c6ba78c60e67d4d.jpg)
 
 Ken Ho had fallen off the train in the last year, due to a lack of high finishes after his breakout PT-winning performance at Osaka 2002. Rather than face the ignominy of returning to the qualifier circuit, Ho dropped out of sight. Ken has been named amongst the top limited players in the game, and in his first premier finish, he took his "Ken Ho All-Stars" teammates, long time pros Dan Clegg and Lan Ho to a second place finish at GP Columbus 2001.
 

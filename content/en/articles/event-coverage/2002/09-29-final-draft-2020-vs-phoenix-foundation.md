@@ -77,7 +77,7 @@ Wolfman was in fact planning to draft green, and did so in *Judgment*, taking ma
 
 At one point Pollock had to D-draft a black card, and his teammates opted for him to take [Masked Gorgon](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masked+Gorgon) instead of [Filth](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filth), handing Dirk a [Filth](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filth) for the second draft in a row.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a755.jpg)
+![](https://i.ormos.uk/3a/24/3a2417124c0b2a5436ea7aecd1d5c4dc1111eff41d6909d39a88eed0037c8275.jpg)
 
 As the dust settled, Marco didn't get any decent damage removal from *Judgment*, making his deck very vulnerable to the one [Flash of Defiance](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash+of+Defiance) in Pollock's deck. Pollock also got a seventh-pick [Worldgorger Dragon](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldgorger+Dragon) that could be trouble for Blume.
 

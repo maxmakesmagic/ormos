@@ -48,7 +48,7 @@ Craig Jones sat down speaking of the English curse. That is, how the English hav
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm8_levyjones.jpg)*An undefeated Day One was on the line.*
+![](https://i.ormos.uk/15/96/159680d912753d43e0ce563fabb97d89877be7abcbfc8bc13266c8af01012020.jpg)*An undefeated Day One was on the line.*
 
 Levy began with a [Swamp](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and [Duress](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress). Jones revealed [Life](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) from the Loam, [Deep Analysis](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), [Darkblast](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast), [Chrome Mox](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), [Golgari Grave-Troll](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Grave-Troll), [Wild Mongrel](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and [Polluted Delta](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta). The Delta was Jones' only land, so Levy predictably took the Mox.
 
@@ -82,7 +82,7 @@ Jones 1, Levy 0
 
 Levy played a turn-one [Overgrown Tomb](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb) and a [Birds of Paradise](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and followed it with a turn-two [Hypnotic Specter](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter). Jones wasn't off to nearly as speedy of a start and only played a turn-two [Wild Mongrel](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm8_levy.jpg)*Levy went on the offensive with Hypnotic Specters*
+![](https://i.ormos.uk/10/15/1015b6edac1cb05d23c7921e0a337027d503691bee0965237457c2e4c77258a7.jpg)*Levy went on the offensive with Hypnotic Specters*
 
 Levy swung in with the Specter and plucked a Tog from Jones' hand. Levy brought out a second Specter to punish Jones. Jones hit back with a [Wild Mongrel](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and played a [Pernicious Deed](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed).
 
@@ -96,7 +96,7 @@ Jones 1, Levy 1
 
 Jones began with a dual and a [Darkblast](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) for Levy's first-turn [Birds of Paradise](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise). Jones went on the early offensive with a second-turn [Wild Mongrel](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). I could see Levy's hand and it would have been much better on the play. Levy needed to make up his mind.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm8_jones.jpg)*Why is this man smiling? He might just be undefeated.*
+![](https://i.ormos.uk/58/2a/582a6609e3c472caf4925cba737f66d7c46f7585f5a087654378a610b915ed31.jpg)*Why is this man smiling? He might just be undefeated.*
 
 His hand was [Hypnotic Specter](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter), [Chrome Mox](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), [Withered Wretch](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withered+Wretch), [Smother](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother), [Duress](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), [Swamp](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and [Windswept Heath](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath) and his board a [Forest](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest).
 

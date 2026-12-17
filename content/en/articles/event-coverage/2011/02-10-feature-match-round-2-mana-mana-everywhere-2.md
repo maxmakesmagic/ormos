@@ -61,7 +61,7 @@ Mihara’s [Valakut](https://web.archive.org/web/20110210000000/https://gatherer
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r2_nelson.jpg"></div>&#10;&#10;			<div><i>Brad Nelson, never more literally wearing his heart on his sleeve, clearly has his mind on the impending Player of the Year playoff match on Saturday.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/61/a9/61a92c9ec6640112b467dc98330fca93590a21a9c480e94b34dff0afa8c92e52.jpg"></div>&#10;&#10;			<div><i>Brad Nelson, never more literally wearing his heart on his sleeve, clearly has his mind on the impending Player of the Year playoff match on Saturday.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -81,7 +81,7 @@ Nelson continued his encore, bringing the Sword into play. Mihara waited on his 
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r2_mihara.jpg"></div>&#10;&#10;			<div><i>Makihito Mihara, crowned World Champion in Paris in 2006, returns to the scene of the crime.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/88/55/88551d6beed1b5d3cb460e700af80c09c156f70861da2beff2faeb1a5310a3c8.jpg"></div>&#10;&#10;			<div><i>Makihito Mihara, crowned World Champion in Paris in 2006, returns to the scene of the crime.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

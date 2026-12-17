@@ -65,7 +65,7 @@ render_recovery: []
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/929.jpg)
+![](https://i.ormos.uk/70/f3/70f3c3f484118f6bce389d517a3708eb89a3d54183291ca00deabda22def7731.jpg)
 
 Satoshi started things off with a [Pincer Spider](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pincer+Spider), which was matched by Tomoyuki's [Mire Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mire+Kavu). A Satoshi [Slingshot Goblin](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slingshot+Goblin) that tried to join the party fell victim to an [Exotic Curse](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exotic+Curse), but a [Kavu Aggressor](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Aggressor) and a [Horned Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horned+Kavu) showed up to mourn his passing and hopefully avenge his death.
 

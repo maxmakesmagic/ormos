@@ -88,7 +88,7 @@ render_recovery:
   - Hill Giant
   occurrences: 33
 ---
-![](https://www.wizards.com/sideboard/images/frnat04/dr1_1.jpg) Of all the pods containing 3-0 players, Olivier's was by far the hardest. It contained, Yann Hamon, Pierre Baussaron, Olivier Ruel, and Benjamin Caumes as players with significant Pro Tour experience, and two of the other players had been to at least one Pro Tour. Olivier was being passed to by one of the amateurs, and passing to Ben Caumes. Before the draft Olivier was fairly scathing of the standard of Limited Magic in France.
+![](https://i.ormos.uk/97/cf/97cfd96e7c531ef8f517c6be4fa49dcf7be99ddfbe3213ece8769396273dc812.jpg) Of all the pods containing 3-0 players, Olivier's was by far the hardest. It contained, Yann Hamon, Pierre Baussaron, Olivier Ruel, and Benjamin Caumes as players with significant Pro Tour experience, and two of the other players had been to at least one Pro Tour. Olivier was being passed to by one of the amateurs, and passing to Ben Caumes. Before the draft Olivier was fairly scathing of the standard of Limited Magic in France.
 
 " The first draft pod is usually easier than a 4-3-2-2 " he said, referring to a notoriously easy tournament on Magic Online. " Outside of Paris most of the players don't get to draft at all "
 

@@ -64,7 +64,7 @@ render_recovery:
   - Cloudpost
   occurrences: 7
 ---
-![](https://www.wizards.com/sideboard/images/gporl04/qf1_1.jpg)
+![](https://i.ormos.uk/46/21/46216cf95be21e69a3ac30255925e7fa0b8a16bc1e14c346e05749df61bfb5b4.jpg)
 
 Harry Durnan is a pure amateur who decided to fly Orlando from Boston on a lark. Back in Boston he apparently works in a warehouse, which is a little unusual for a gamer, but a respectable occupation. He says he was going to go to Disney World today if he lost on Day 1, but now he finds himself sitting across from a Pro Tour champion in the single elimination rounds. Osyp is a bum. Okay, he's not really a bum, but he did just quit his job and will start attending graduate school this fall.
 
@@ -80,7 +80,7 @@ Despite the game 1 win, Osyp sighed when he saw Durnan siding in twelve cards. "
 
 Durnan again had to mulligan, this time shipping a one-land hand for a hand containing four lands and two Crystal Shards. "I need a good finish, man. PLease, please lose this game for me. I'm so close to like ten thousand dollars from the end of year payout." Osyp then pumped the fist when Durnan's turn 3 play was Crystal Shard and a tapped Cloudpost. Osyp drew his card, thought for a second, and then swung for a third turn win to accompany his turn 4 win from last game.
 
-![](https://www.wizards.com/sideboard/images/gporl04/qf1_2.jpg)
+![](https://i.ormos.uk/f7/fa/f7fa31fc3303275dd82a2006a38cc3b8c2c8471bcccb987979059c12ddebb2be.jpg)
 
 Durnan: "Well, at least I paid for this trip and qualified for my first Pro Tour. All in all, it was a good weekend, even if I expected that no one would really be playing Affinity."
 

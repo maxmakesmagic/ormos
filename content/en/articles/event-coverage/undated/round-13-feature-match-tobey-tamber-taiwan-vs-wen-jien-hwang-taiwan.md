@@ -41,7 +41,7 @@ render_recovery: []
 
 Tobey Tamber is a familiar face in Asian Grand Prix. He has made Top Eight at both Taiwanese Grand Prix, and Kyoto as well. His opponent is less well known, but stood at fourth place at the end of round 12. A loss for either means elimination. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPKAO01/a941.jpg)
+![](https://i.ormos.uk/62/66/6266de5390f0c22a72139d9fbd91bb7378dfac2f3ada9cded686b772a0b94882.jpg)
 
 Hwang was forced to mulligan twice in game one. Tamber continued the assault on his hand with a pair of Ravenous Rats. He then turned his attention to his opponent proper, casting Vicious Kavu. He enchanted one of the Rats with Sinister Strength and began the beatdown in earnest. 
 

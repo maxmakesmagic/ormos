@@ -48,7 +48,7 @@ After losing their first match of the pod the two players were fighting to see w
 
 ### Game 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmel02/a914.jpg)
+![](https://i.ormos.uk/fd/ec/fdec5c8db4431886a32a8f8014af1c00af2dc8714c1047de631f77ff3a9ab074.jpg)
 
 Leung decided to let Russell play first in Game 1, and he began by cycling a [Barren Moor](https://web.archive.org/web/20021123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Moor) on turn 1. From there he continued his cruve with a turn 2 [Shepherd of Rot](https://web.archive.org/web/20021123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot) and a turn 3 morph creature. Leung had nothing to play till turn 3 when he elected to play a [Words of War](https://web.archive.org/web/20021123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Words+of+War). Russell kept the explosive start coming on turn 4 with another morph creature and a [Festering Goblin](https://web.archive.org/web/20021123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin). Leung chose to shoot down one of the creatures, hitting a [Treespring Lorian](https://web.archive.org/web/20021123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian) and played a [Catapult Squad](https://web.archive.org/web/20021123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Squad). Russell just kept dropping more creatures tho playing a BarkHide Mauler, and once again Leung elected to skip his draw phase and shock the morph creature. 
 
@@ -72,7 +72,7 @@ Tied 1-1
 
 ### Game 3
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmel02/a912.jpg)
+![](https://i.ormos.uk/07/aa/07aa924f304c6abae43beb382dcc45db38c8e7628d1a0f8488cb2e6ed4d4fd9d.jpg)
 
 Playing first in the deciding game Russell got off to a terrible start, mulliganing down to 6 cards but still had a turn 2 play of [Disciple of Malice](https://web.archive.org/web/20021123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Malice) and a turn 3 play of [Shepherd of Rot](https://web.archive.org/web/20021123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot). Leung played a morph and then played out a [Wirewood Savage](https://web.archive.org/web/20021123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage). Russell slammed down a [Crown of Vigor](https://web.archive.org/web/20021123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Vigor) on his little cleric and sent it back into the red zone. 
 

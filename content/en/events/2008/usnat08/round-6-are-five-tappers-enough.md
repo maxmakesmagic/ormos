@@ -92,7 +92,7 @@ As they sat down for the penultimate match of Day 1 both Gerry Thompson and Matt
 
 Matt did not seem to have the same level of confidence in his own set of 40 cards despite being able to get the red deck at a table with four teammates who were all looking for what has quickly become recognized as one of the best decks in the SSE draft format.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r6_thompson.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The 'T' in Gerry T stands for 'tappers.'</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/0f/9f/0f9f7531cbceb71df06e226a34d201d83686019e8d524831a5b15f5c388b761e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The 'T' in Gerry T stands for 'tappers.'</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
  Gerry mulliganed and then led off with Kithkin Shielddare followed by Silkbind Faerie. Matt had Boggart Arsonists while another Silkbind from Gerry allowed Hansen to plainswalk for a turn before playing Mudbrawler Raiders. Gerry continued to tap all his mana and developed his air force with a pair of Briarberry Cohorts.
@@ -111,7 +111,7 @@ Matt got in for 2 on turn two with Heartlash Cinder but had no follow-up on the 
 
 "I need to think here for a second," said Gerry, looking for a time out. He finally decided to play Harvest Gwyllion and just attack for 1 in the air. It was then Matt's turn to contemplate. Both players sat passively for a minute, their faces revealing nothing of the inner workings of their game plan. Finally Matt added Noggle Bridgebreaker and passed the turn back to Gerry. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r6_hansen.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Matt 'Cheeks' Hansen battles with a fellow Iowan.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/35/47/354772f0a52161d9ad3e4e0c21b26f24ba41b9c74f4ac362a90abcb4a2a520ee.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Matt 'Cheeks' Hansen battles with a fellow Iowan.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
  There was no question in Gerry's mind as to the correct play on his turn and he made up for lost time with Ballynock Trapper - the second of five tappers in his deck. Tattermunge Duo and Riverfall Mimic were the product of the man they call Cheeks' five mana but he was unwilling to attack into the wither creature.

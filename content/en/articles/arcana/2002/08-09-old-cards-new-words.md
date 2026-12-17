@@ -63,7 +63,7 @@ render_recovery: []
 ---
 With the advent of the [Oracle card reference](https://web.archive.org/web/20020809000000/http://archive.wizards.com/dci/main.asp?x=oracle), the wording of many old cards has been updated to reflect more "modern" terms and mechanics. Here are three such cards from *Arabian Nights*.
 
-### ![Rukh Egg](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rukh+Egg)
+### ![Rukh Egg](https://i.ormos.uk/a2/3a/a23a3a6488a31c3e4ecee9eb3522003e73c1c19eb1120201219095ccb30b68d3.jpg)
 
 Rukh Egg
 
@@ -84,7 +84,7 @@ Cyclone
 
 Cumulative upkeep proper did not debut until *Ice Age*, six set after the release of *Arabian Nights*. But because the sets were designed at the same time, it's not surprising to see this borrowed mechanic show up in a rougher form. Cyclone has cumulative upkeep exactly, except without the benefit of a keyword. The Oracle puts that keyword in, and the card becomes easier to understand.
 
-### ![Oubliette](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oubliette)
+### ![Oubliette](https://i.ormos.uk/f0/be/f0be362d5a614fe76a84084a04d01fd5ea5b8ebb1524511fbb2db7af7a8563c3.jpg)
 
 Oubliette
 

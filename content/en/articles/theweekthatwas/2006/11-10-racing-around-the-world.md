@@ -102,7 +102,7 @@ It is almost a dead certainty that all five of the frontrunners will show up in 
 
 What is less certain than the Japanese appearances will be who will show up from the rest of the world. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/ptkob06/Finals_Edel.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Willy Edel is part of a surging Brazilian Magic scene.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/ac/24/ac247dbcfc76a47672b126aa1b6d2ac6ca4921d837abbbe0c088112beb3f59ca.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Willy Edel is part of a surging Brazilian Magic scene.</td>&#10;    </tr>&#10;  </tbody></table>
 
 The recently resurgent Brazilian **Magic** scene could certainly use an additional boost from having either Willy Edel or Paulo Vitor da Rosa hit Level 5 or 6. Carlos Romão has made a North American Grand Prix appearance this season and maybe he can convince his countrymen of the value of a trip north. Brazilian National Champion Paulo has a little extra edge in the Player of the Year race this season with the extra points available in the Worlds Team Competition, and he should certainly chase down any points that are available to him.
 
@@ -124,7 +124,7 @@ One of the players who will undoubtedly get extra attention from the Top8Magic t
 
 *1\. What is your Players Club status for this year and what do you hope to finish with?* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/Magic/Magazine/sideboard/images/ptpra06/hoaen.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hoaen has moneyed in the last eight individual Limited Pro Tours, with an average finish of 20th.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/78/b5/78b5c9f8d36fa8a47599cb7b26eb846e3a8cb6512e38fd5cbca4497b7ad7025b.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hoaen has moneyed in the last eight individual Limited Pro Tours, with an average finish of 20th.</td>&#10;    </tr>&#10;  </tbody></table>
 
 **Rich**: I'm currently Level 4, and guaranteed Level 4 again for next year, but I am going to Japan for a Grand Prix in attempt to get to Level 5.
 

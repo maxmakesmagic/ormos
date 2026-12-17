@@ -73,7 +73,7 @@ render_recovery:
   - Pacifism
   occurrences: 17
 ---
-![](https://www.wizards.com/sideboard/images/gputs02/982.jpg)
+![](https://i.ormos.uk/43/d9/43d9ee81e6a8fc73d9c73f8720271df4f2b4a5ae8152d259ac7a61d03fb73446.jpg)
 
 The mastermind of Japan's Team Masters regulars Panzer Hunters, Itaru Ishida, is also a dab hand at singles competition. He's certainly put fear in the heart of Chikara Nakajima, whose play was a little more erratic than usual. Whatever advantage those nerves can give Ishida, he'll need them. He doesn't think much of his deck, and assumes the ride will be over for him soon.
 

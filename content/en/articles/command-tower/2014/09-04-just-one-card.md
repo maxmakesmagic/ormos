@@ -97,11 +97,11 @@ Compare it to [Sol Ring](https://web.archive.org/web/20140904000000/http://gathe
 
 [Fecundity](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity) is perhaps the best example of a scaling card in this list. While it's a global effect benefitting every player, it's also one that can be baked well into a deck's theme. When you see it alongside [Prossh, Skyraider of Kher](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prossh%2C+Skyraider+of+Kher) in last year's preconstructed decks, you can see how casting Prossh to just immediately refill your hand is pretty powerful. But without creatures, or an easy way to sacrifice them, [Fecundity](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity) doesn't really *do* anything. Its value scales from marginal to backbreaking in any given game.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sneak%20Attack)](http://http//gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak%20Attack)
+[![](https://i.ormos.uk/6e/eb/6eeb503d3a34b4947174e9b93c0c01df5d95222dd5963295a098edbf172d0770.jpg)](http://http//gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak%20Attack)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol%20Ring)](http://http//gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol%20Ring)
+[![](https://i.ormos.uk/2c/a3/2ca3c596f792ffce9f75e8a7093aee227ca2370f7fb942bb42320427541a4439.jpg)](http://http//gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol%20Ring)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fecundity)](http://http//gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity)
+[![](https://i.ormos.uk/d4/8c/d48c10c79a99cbd4e4dcc095baa22bb58e690ee4cb9494e6ae36e60230f5f37c.jpg)](http://http//gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity)
 
 Scaling is important because of the issue I hit face-first at PAX: skill and power differentials of players and decks.
 
@@ -413,7 +413,7 @@ Jackson
 
 [Ætherspouts](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therspouts) is probably better called "situational" than "scaling," but it feels similar enough that it's worth calling out. Fighting aggressive decks is usually done by cards like [Supreme Verdict](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) and [Damnation](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation), but [Ætherspouts](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therspouts) works in ways those cards don't. At PAX last weekend, DailyMTG.com editor Blake Rasmussen went off with [Doubling Season](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) into [Elspeth, Knight-Errant](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant) for an immediate emblem, ensuring his army wasn't going anywhere. [Ætherspouts](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therspouts), conveniently, dodges any destruction by bouncing everything back to the library.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubling%20Season)](http://http//gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling%20Season)
+[![](https://i.ormos.uk/39/cc/39cca2638332fd2a719fb948c9ac8a42f0266046eeebb822628a6057f6cf736e.jpg)](http://http//gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling%20Season)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elspeth,%20Knight-Errant)](http://http//gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth,%20Knight-Errant)
 

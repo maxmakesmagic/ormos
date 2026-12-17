@@ -44,7 +44,7 @@ archive_source:
   sha256: 490aaebb85d5d9a68491bb3e090909a9bd616614abbe5b2470c172b42a4f69ae
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/595.jpg)*Justin Gary and Tuomo Nieminen draft*
+![](https://i.ormos.uk/6a/51/6a51cd763b80d59e00408c4f89440245601038c558ce4dcd4f0de69e31064779.jpg)*Justin Gary and Tuomo Nieminen draft*
 
 These players were seated next to each other in pod three in this final draft in the Swiss portion of PT Barcelona. With 24 points, they both had to go 3-0 to stand a chance of making the Top 8, and their tiebreakers were probably enough to guarantee them a spot if they did.
 

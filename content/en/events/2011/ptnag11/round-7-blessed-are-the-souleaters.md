@@ -90,7 +90,7 @@ David Sharfman is fresh off of a win at Grand Prix Paris, which, amongst many th
 
 Nakamura won the die roll and decided to play first. He kept his opening seven cards while Sharfman took a mulligan to six cards he liked.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/r7_nakamura_sharfman.jpg"></div>&#10;&#10;			<div><i>Last Chancer Jun'Ya Nakamura squares off against GP Paris Champ David Sharfman.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/84/fc/84fc51e106355bb90f910f72448f463471ec7fc5fdd540075bfc8bdd145c66be.jpg"></div>&#10;&#10;			<div><i>Last Chancer Jun'Ya Nakamura squares off against GP Paris Champ David Sharfman.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -104,7 +104,7 @@ Sharfman 1, Nakamura 0
 
 Both players shuffled for the second game with only a quick glance at their sideboards beforehand. Nakamura chose to play first and took a mulligan to six. Sharfman elected to play with his starting seven cards in hand.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/r7_nakamura.jpg"></div>&#10;&#10;			<div><i>Just a little bit...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/89/0a/890aadedf75740b9834de5688ca3352c54e59363c2dc2b777da7f1602abf8486.jpg"></div>&#10;&#10;			<div><i>Just a little bit...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -112,7 +112,7 @@ Nakamura opened with a second-turn [Perilous Myr](https://web.archive.org/web/20
 
 No longer content with waiting, Nakamura equipped his [Pestilent Souleater](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilent+Souleater) with [Flayer Husk](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Husk) and mounted his offense. Sharfman blocked with his Trespasser Souleater which was promptly returned to his hand on the following turn by [Razor Hippogriff](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Hippogriff). Nakamura kept up his unrelenting attacks with [Pestilent Souleater](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilent+Souleater). Sharfman was content on the race and did not block. Life totals stood 4 to 9 in Nakamura's favor.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/r7_sharfman.jpg"></div>&#10;&#10;			<div><i>Sharfman makes it rain.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/60/11/6011fc9d463d1a54bc2367ceb4f2aa18cf7bb87a2038dd1cc7837fb63f970d2c.jpg"></div>&#10;&#10;			<div><i>Sharfman makes it rain.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

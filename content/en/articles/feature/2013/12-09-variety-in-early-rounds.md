@@ -68,7 +68,7 @@ Maybe.
 
 Truthfully, Maze’s End’s spot in the metagame is pretty well occupied by Esper Control, a deck which has been putting up solid results almost since the start of the format. However, it has a pretty rough matchup versus Mono Red, a deck that has become increasingly rare in recent weeks…
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/Mono%20Blue%20v%20Mono%20Red.jpg)
+![](https://i.ormos.uk/b0/d6/b0d62f2dd9110e11dab98296637e6acbc40dff692b9dad091da7f6d7e6648664.jpg)
 
 …because of a certain Master of Waves. Mono Red has very few ways to match or overpower the Mythic Merfolk, and Mono Blue’s rise has been one of the reasons Mono Red has taken a back seat recently.
 

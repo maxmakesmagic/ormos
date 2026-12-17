@@ -61,7 +61,7 @@ archive_source:
   sha256: 4d2fb8143d21a7a31293b2ed4c925ed627f09bad83403b427aba1fcf8ea97184
 render_recovery: []
 ---
-![All Hallow's Eve](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=All+Hallow%27s+Eve)
+![All Hallow's Eve](https://i.ormos.uk/ce/88/ce88dfd99bc7285d19a9700dac477f51e1750705ca8b336213c73e91098b8f0a.jpg)
 
 **[All Hallow's Eve](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Hallow%27s+Eve)** – *Legends* rare. [All Hallow's Eve](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Hallow%27s+Eve) was originally printed as a sorcery, errata-ed to an enchantment, and then turned back into a sorcery that used the technology from the suspend mechanic. However, instead of suspend's time counters, [All Hallow's Eve](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Hallow%27s+Eve) goes for flavor with scream counters.
 
@@ -69,11 +69,11 @@ render_recovery: []
 
 **[Incremental Growth](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth)** – *Lorwyn* uncommon. [Incremental Growth](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth) is part of a loose ongoing series of "cone" cards, which includes [Incremental Blight](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Blight) and, of course, [Cone of Flame](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cone+of+Flame).
 
-![Dragon Mask](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Mask)
+![Dragon Mask](https://i.ormos.uk/76/42/7642a9480383c321d9b4e72d9a5c5e02ebc12f98ce91c674f8de29475094b458.jpg)
 
 **[Dragon Mask](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mask)** – *Visions* uncommon. The art for [Dragon Mask](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mask) was originally intended for [Crimson Hellkite](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Hellkite), but it just wasn't dynamic enough. So the *Mirage* team created the idea of a mask that *looks* like a dragon so the art would have a home.
 
-![Haunting Echoes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Haunting+Echoes)
+![Haunting Echoes](https://i.ormos.uk/44/15/4415850aee19fb9ec1315a9084e469dfd5343789ef7cad83eb3e2c19f3f87bf1.jpg)
 
 **[Haunting Echoes](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes)** – *Odyssey* rare. In *Odyssey* playtesting, there was a time when [haunting Echoes](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=haunting+Echoes) didn't contain the words "other than basic lands". Playtesting with the same set's [Traumatize](https://web.archive.org/web/20091001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Traumatize) soon fixed that.
 

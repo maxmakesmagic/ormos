@@ -245,7 +245,7 @@ render_recovery:
   - Cephalid Coliseum
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/mastersosa02/a446.jpg) 準決勝、パンツァーハンターズに対するは、オランダの新星 Jelger Wiegersma 率いるwww.star-makers.nl/lap。･･･長いな。
+![](https://i.ormos.uk/2b/d2/2bd2f3d79d50a0bece947baae8f9f0a7a233e8b59f639697848bdd22bd5adff8.jpg) 準決勝、パンツァーハンターズに対するは、オランダの新星 Jelger Wiegersma 率いるwww.star-makers.nl/lap。･･･長いな。
 
 石田のデッキは準々決勝に続き白青。そしてこんどのタッチカラーは赤。長引きがちな白青にフィニッシュブローをこっそり混ぜておくのは、この環境の定石の一つ。今度の隠し味は《意気沮喪/Demoralize》《震央/Epicenter》。はたしてこれがどのような影響を及ぼすのだろうか。
 
@@ -282,7 +282,7 @@ Win 石田
 さて、先攻の Broek、今度の初手は 1 ランド。今一流れがきていない。長考の末、マリガンを選択したが、これは正解だった。土地 3 枚と《強制/Compulsion》と生物 2 体と十分。  
  そして 2 ターン目に《アクアミーバ//Aquamoeba》、次ターン《強制/Compulsion/》とガッチリなスタート。石田も《セファリッドの物あさり/Cephalid Looter》《気力あふれる放浪者/Resilient Wanderer》と展開。
 
-![](http://www.wizards.com/sideboard/images/mastersosa02/a454.jpg) ここからは、ドローとキャストの連続。お互いがドローエンジンを利用して、毎ターン必ず何かをキャストしていく。列挙してみると、
+![](https://i.ormos.uk/d0/a4/d0a429663d67eaf81deecfb3713f008eef8ba3e22749cd89ad578fa8fcbedb75.jpg) ここからは、ドローとキャストの連続。お互いがドローエンジンを利用して、毎ターン必ず何かをキャストしていく。列挙してみると、
 
 ●ハンフリー  
  ･《飛びかかるジャガー/Pouncing Jaguar》  

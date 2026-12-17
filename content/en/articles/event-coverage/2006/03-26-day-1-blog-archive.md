@@ -104,7 +104,7 @@ render_recovery:
 ## BLOG
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b1.jpg)*Now this is what I'm talking about*
+![](https://i.ormos.uk/c0/bd/c0bdebf6f57299bbadd86eece8ef4872575b97fa3c7bc6413491df0329e0ed2f.jpg)*Now this is what I'm talking about*
 
 Hello, it's intrepid Sideboard Reporter and occasional player Craig Jones here. My nefarious plan to kidnap all the other reporters so they send me off to exotic climes like Manila has backfired. As there's no one else available I also have to cover slightly less exotic locations like … urm Cardiff. Oh well maybe I should have left some food for Hanno and Jörn before I flew off to the Philippines last week.
 
@@ -118,7 +118,7 @@ The British are legendarily known for not traveling to Magic tournaments. Hold a
 
 370 is actually very low by European standards. Does this mark a malaise in British magic? I went rooting through the past country breakdowns to check the numbers.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b2.jpg)*This is what it looked like at deck registration*
+![](https://i.ormos.uk/69/f6/69f6f9ab62e88d259429f84a8a662b894affcfe8a2c9d49e901875ffcc8eb2b2.jpg)*This is what it looked like at deck registration*
 
 GP Cardiff 2006  
  ENG 208  
@@ -165,14 +165,14 @@ Could it be that the French have been driven off by the English limited prowess 
 
 ## Saturday, March 25: 2:09 pm - Hard to Get Byes
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b3.jpg)*Ben Ronaldson*
+![](https://i.ormos.uk/1c/1c/1c1c088bbf3c3ab414bcd13c248f9934c0a3d31add58780e7376412283411240.jpg)*Ben Ronaldson*
 
 Grand Prix Byes aren't as easy to get as they used to be. A quick scan of the round one pairings saw a few names I wouldn't have expected to see in action this early. Richard Edbury is still probably the most famous Welsh player, despite making London his home now. Back in the day Edbury was part of the Palace crew that caused such a stir in constructed a few years back. Also in action from the Palace (and the guy who gave it the name as he lives in one) is Ben Ronaldson. Ronaldson was once named the best player never to make a PT top 8 by Scott Johns. But the Palace guys have been out of circulation for a while now and will find themselves scrapping it out right from the start off. Ben told me that they tend not to play much constructed nowadays, but he has drafted a lot recently. Maybe this weekend we'll see them make a comeback.
 
   
   
 
-## Saturday, March 25: 2:47 pm - Local players to watch ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b4.jpg)*Welsh National Team Captain - Madog Wiliams*
+## Saturday, March 25: 2:47 pm - Local players to watch ![](https://i.ormos.uk/e7/eb/e7ebe7ea02f83f60934a8c946025e3bf5d25dd1a28fd899771066befb2dbbad2.jpg)*Welsh National Team Captain - Madog Wiliams*
 
 Welcome, welcome. It's that time of the day when I turn the spotlight on the local names to watch. As it's a British Grand Prix I would be talking about the usual names such as David Grant, Stuart Wright, Quentin Martin and fellows (But not Sam Gomersall - I'm guessing he's off to the team GP in Madison).
 
@@ -200,7 +200,7 @@ Actually, if you're unsure, personally I'd probably recommend Pierre Canali, Shu
 
 ## Saturday, March 25: 5:47 pm - Sealed Deck Construction with Frank Karsten
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b5.jpg)*Frank Karsten builds his deck*
+![](https://i.ormos.uk/ce/21/ce21584696907052da4d0f5e325c8cca42595b571cee560e30cba1b02cb12112.jpg)*Frank Karsten builds his deck*
 
 Okay so technically Frank built this about four hours ago. That's one of the problems with local Grand Prix, so many people to chat to, so many [Lightning Helix](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) to sign (actually I'm lying about the latter part, but I can dream okay. \*sob\*).
 
@@ -210,7 +210,7 @@ I walked over and as you can see from the photo Frank had already arranged his c
 
 I've remarked before that Ravnica-Guildpact sealed deck is fantastically difficult to build. On this occasion Karsten's deck looked remarkably straightforward. Red (with a [Flame Fusillade](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Fusillade)), green and blue looked the strongest colors. Black had a couple of nice removal in [Last Gasp](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp) and [Douse in Gloom](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Douse+in+Gloom) and in the end Karsten splashed for it. White was easy to discard as the only good mono-white card was [Oathsworn Giant](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oathsworn+Giant) and the other good white cards were in white-black, a color that wasn't much stronger than a splash.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b6.jpg)*The Grid!*
+![](https://i.ormos.uk/d8/1e/d81e9884d6391c2ce173bf4beed7e174abda88c2ab99d45aa9adec8560e28319.jpg)*The Grid!*
 
 The only card that raised an eyebrow for me was the [Barbarian Riftcutter](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Riftcutter). Karsten explained that it could have been [Transluminant](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transluminant) or [Flash Conscription](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash+Conscription), but neither are that exciting without white. As the Karoo lands have risen in importance in the eyes of most players nowadays maybe this also raises the value of land destruction.
 
@@ -347,7 +347,7 @@ Karsten again had his calculator on hand to work out the optimal mana base. He e
 
 Both players are from the United Kingdom, Richard is said to be the best Welsh player, Jonny is definitely one of the best players in England.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b7.jpg)
+![](https://i.ormos.uk/2e/de/2ede70d14a3963deb64920a33213c9c9d91db7f90f2f87608864319bedc9944f.jpg)
 
 Jonny is playing WGR today with [Brightflame](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brightflame), [Sunforger](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger), Faiths Fetters, Argus Kos and some fliers. Richard Edburry is playing RGUB with [Living Inferno](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Inferno), [Ursapine](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ursapine) and decent removal (but he switches to RGBW after sideboarding). Jonny had to mulligan to 6 and first thing he put into play is [Sunforger](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger). Richard had to discard on turn three, but then managed to draw the third land and put Wayfinder into play, that brought him 4th land. Jonny was stuck on three mana, nothing more except the [Sunforger](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger).
 
@@ -361,7 +361,7 @@ As a side note, both players did not have any byes, since both players have not 
 
 Jonny wants to play first in the second game. Both players kept their hands and both started with the karoo lands, though Richard has to discard since he went second. Jonny started with [Gristleback](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gristleback) and Richard answered by [Golgari Brownscale](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Brownscale). Next two turns, Jonny only played [Izzet Signet](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Signet), whereas Richard played Fangtail and next turn [Scatter the Seeds](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds).
 
-![Sunforger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunforger)
+![Sunforger](https://i.ormos.uk/c6/f2/c6f2c3732ccd813f88fa3f08a68d01cf952eb844ccf8f42268f96341b2d9f4d8.jpg)
 
 Jonny stabilized the situation with his own Scatter and a [Screeching Griffin](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Griffin). Not for long, because Richard send his [Gruul Nodorog](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Nodorog) to the "battlefield". Additonally, Fangtail started to "work on" Jonny's tokens, or we should say Jonny's Pros.
 
@@ -377,7 +377,7 @@ Jonny played Belfry spirit and [Silhana Ledgewalker](https://web.archive.org/web
 
 ## Saturday, March 25: 6:58 pm - Round 4: Raphael Levy vs. Maximilian Bracht
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b8.jpg)*Raphael Levy*
+![](https://i.ormos.uk/e5/13/e51356c4bc644947aea6471b1c11f7527b9f87c18d97d9c95d2fc65ad02a8073.jpg)*Raphael Levy*
 
 Into round 4 and I have around 10 good matches to pick from the first fifteen. A lot of this comes from being able to recognize so many names amongst the local player base. In the end I picked a truly international match between experienced French Pro Raphael Levy and rising German star Maximilian Bracht.
 
@@ -423,7 +423,7 @@ Raphael Levy 2-1 Maximilian Bracht.
 
 ## Saturday, March 25: 7:17 pm - Round 6: Stuart Wright vs. Geoffrey Siron
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b10.jpg)*Stuart Wright*
+![](https://i.ormos.uk/5e/02/5e02ce665d37ae503f2511b44b6e01b193dbdff69f1965c071eaeee2b8233726.jpg)*Stuart Wright*
 
 Geoffrey Siron won a Pro Tour last year, so it was rather amusing for the judge to ask which player was which when putting up the name labels in the feature match area. Buy better press rep Geoffrey.
 
@@ -441,7 +441,7 @@ It was getting fairly ugly as Wright cast a [Civic Wayfinder](https://web.archiv
 
 A [Flight of Fancy](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flight+of+Fancy) took the House Guard to the skies and netted Siron more cards. The Belgian was drawing plenty of cards, but they didn't seem to be as good as Wright's. A [Last Gasp](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp) on the House Guard only reinforced that.
 
-![Flight of Fancy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flight+of+Fancy)
+![Flight of Fancy](https://i.ormos.uk/b2/7b/b27b7b0b9182136177804f7fdbaadb80d54663862c07bd5debb08e3f9027ffc6.jpg)
 
 Wright - "My deck is pretty ridiculous".
 
@@ -463,7 +463,7 @@ Wright 1-1 Siron.
 
 Again Wright chose to draw, although this was almost immediately cancelled out with a mulligan. Siron opened again with Infiltrator and [Drift of Phantasms](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drift+of+Phantasms). Wright also had a nice start as a Skysweeper was followed by [Transluminant](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transluminant) and then [Ostiary Thrull](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ostiary+Thrull).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b11.jpg)*Geoffrey Siron*
+![](https://i.ormos.uk/cc/6e/cc6ef3bae124d2a74fba23e1dccddf049962721f21a0b6dc56553472f3504f71.jpg)*Geoffrey Siron*
 
 Wright laid a second swamp to give him that critical 6 mana. Siron sighed with relief when the Vampire didn't put in an appearance. His [Tidewater Minion](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidewater+Minion) was now active to negate the [Ostiary Thrull](https://web.archive.org/web/20060326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ostiary+Thrull).
 
@@ -477,7 +477,7 @@ Geoffrey Siron beats Stuart Wright 2-1
 
 ## Saturday, March 25: 8:55 pm - Round 8: Ben Ronaldson vs. Bernardo da Costa Cabral
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b12.jpg)
+![](https://i.ormos.uk/b0/6b/b06b6520ed7c87211f593120509ffd14da7841a4f0d1bb84bddc92a9f6530a79.jpg)
 
 Here's on interesting match between old and new. Ben used to be called the best player without a Pro Tour top 8. Right now Bernardo might be entitled to be called as such now.Both players have a 5-1-1 record which most probably makes this an elimination match.
 
@@ -499,7 +499,7 @@ Old beats new 2-0 and Ben Ronaldson advances to day 2. Bernardo has to hope for 
 
 Well we're going into the last round and this is where I sum up the state of play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcard06/b13.jpg)*Last round action!*
+![](https://i.ormos.uk/8a/e1/8ae1533f92367acaa22113b0e1378bc965135a08016ed1124258dc00348ee96b.jpg)*Last round action!*
 
 After a shaky start (he picked up a match loss for two deck registration errors and then an early draw) Olivier Ruel was facing elimination matches all the way. So of course he'll be returning to draft tomorrow.
 

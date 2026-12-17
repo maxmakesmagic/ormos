@@ -63,7 +63,7 @@ render_recovery: []
 ---
 *Time Spiral* features a 6-card cycle of suspend cards that mimic the functions of powerful spells from times past. [Lotus Bloom](https://web.archive.org/web/20061211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) and [Ancestral Vision](https://web.archive.org/web/20061211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) saw a lot of play at [Worlds](https://web.archive.org/web/20061211000000/https://magic.wizards.com/en/events/coverage/mihara-dutch-crowned-world-champions). One that was encountered less often was [Living End](https://web.archive.org/web/20061211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End), a suspend throwback to the *Tempest* wrecking-ball, [Living Death](https://web.archive.org/web/20061211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death).
 
-![Living Death](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living+Death)
+![Living Death](https://i.ormos.uk/6f/20/6f20b606d92fc6d1d5dd72ec33c6f9e65f142407de9a170eb1bacd8369379591.jpg)
 
 The art of [Living Death](https://web.archive.org/web/20061211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death) depicts a host of zombies rising from their resting places and shoving a living man down into an open grave. The dead burying the living—disturbing!
 

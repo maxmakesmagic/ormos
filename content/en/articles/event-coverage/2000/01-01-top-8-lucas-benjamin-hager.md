@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/719.jpg)*Lucas Hager*
+![](https://i.ormos.uk/5b/de/5bde26f81a221424ee1f5263bd2bb1a70f42d818008e72254659c8a99dccc1b3.jpg)*Lucas Hager*
 
 Lucas Hager is not only a Magic player who has just made his first Top 8 performance. He is also a successful violin player. "I think I'm the only violin-playing Magic player. I'm certainly the best," he laughs. And the experience from playing the violin at a high level has helped him excel at Magic. "Playing at a high level of Magic is kind of similar. There are skills that are applied to Magic as well, for instance nerve control."
 

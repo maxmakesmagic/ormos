@@ -72,7 +72,7 @@ Julien had no other plays save developing his mana base and passed the turn brac
 
 Oli did not have any additional pressure to exert. Julien looked at his hand - keep in mind here that he has no red mana - and did some math. "You're at 20?" asked Julien. "Yup, you are dead."
 
-![Loxodon Hierarch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Hierarch)
+![Loxodon Hierarch](https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg)
 
 Shockingly enough he was right. [Loxodon Hierarch](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) brought Julien up to 20 and he played [Simic Sky Swallower](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower).
 

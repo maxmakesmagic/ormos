@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/172.jpg)
+![](https://i.ormos.uk/e9/10/e910c68f8d47b0586ce5b405b57eeb8b4d909cbb2d4ee32c3789b4bebe05da2c.jpg)
 
 In the first round of the second day, Pro Tour Player of the Year faced off against the Spanish Pro Tour Veteran Carlos Barrado. Bob had a red and black deck with quite a few Mercenaries, an Avatar of Fury, and some removal, while Carlos had gone Rebels with red for removal and some creatures, for instance a Rock Badger and an Ancient Hydra. 
 

@@ -260,7 +260,7 @@ render_recovery:
 
 **Game 1**
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a793.jpg) 初手は森 2 枚というやや不安な手札。  
+![](https://i.ormos.uk/41/b6/41b65ab29c81a022ce344c030151a6858640ddc2b9ff2e7517d57b7a4942c650.jpg) 初手は森 2 枚というやや不安な手札。  
  そして危惧していた通りにそのまま土地が止まってしまう。  
  なんとか続けて土地を引いて事故負けは回避するが、続いてくるのも森が 2 枚。
 
@@ -285,7 +285,7 @@ Adam の場には《薄汚いネズミ人間/Dirty Wererat》、《聖餐式/Div
 
 今度は 1 戦目とうって変わって黒マナも緑マナにも事欠かず、《催眠の悪鬼/Mesmeric Fiend》《巣立つインプ/Fledgling Imp》《凶暴象》とスムーズな展開が期待できそうな手札で一安心。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a794.jpg) 《催眠の悪鬼》で・・・白いクリーチャーがいっぱいなので《聖餐式》をキャッチするスタート。
+![](https://i.ormos.uk/91/53/9153041cdf2a481ac72c8656de4ebb76caf92a30834cf27d70efb34c598f059c.jpg) 《催眠の悪鬼》で・・・白いクリーチャーがいっぱいなので《聖餐式》をキャッチするスタート。
 
 そのまま《巣立つインプ》、ドローしてきた《ワームの咆哮》を捨ててフラッシュバックと展開するが、 Adam も《美徳の巡礼者/Pilgrim of Virtue》《尊い癒し手/Hallowed Healer》《薄汚いネズミ人間》となかなかがっちりな展開をみせる。
 
@@ -301,7 +301,7 @@ Adam の場には《薄汚いネズミ人間/Dirty Wererat》、《聖餐式/Div
 
 後手、土地 5 枚に《象の待ち伏せ/Elephant Ambush》《森の力》という初手をマリガン。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a795.jpg) マリガン後の手札は森が 1 枚から覚悟を決めてスタートして、幸いにも立て続けに土地を引いてくる。  
+![](https://i.ormos.uk/4c/e4/4ce482a14ca59154b6b39c9751c6ec51795f29c5edcfdf71ed9c686f6d4ba81a.jpg) マリガン後の手札は森が 1 枚から覚悟を決めてスタートして、幸いにも立て続けに土地を引いてくる。  
  一方の Adam も沼が 3 枚だったりして事故気味なところから土地を引き続けて何とかデュエルの格好はついた。
 
 まず金子が《催眠の悪鬼》で《顔なしの解体者/Faceless Butcher》をキャッチ。  

@@ -63,7 +63,7 @@ render_recovery:
 
 While Gerry Thompson has certainly made a name for himself as one of the better (if not best) deck designers out there these days, his personal results have usually come in somewhere between respectable and consistent. But not so of late. Hot off of a win in Grand Prix–Nashville a few weeks ago, Gerry then stormed the StarCityGames.com Invitational just this past weekend, again the one left holding the trophy.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r3_olivier_thompson.jpg)  
+![](https://i.ormos.uk/43/03/43034b88178bb07bd62aa9f80cb250d51b5f916b98415da9363bf3a6468ac8a7.jpg)  
 *Olivier Ruel and Gerry Thompson*
 
 Olivier Ruel has had a quiet year, but not a quiet *Magic* career. As a Hall of Famer and renowned road warrior, he has been racking up the wins for so long, it predates the internet (warning: exaggeration).
@@ -72,7 +72,7 @@ Olivier Ruel has had a quiet year, but not a quiet *Magic* career. As a Hall of 
 
 Both players had already lost a round coming into the third. Olivier won the die roll and led with a collection of various white-blue dual lands, while Gerry slowly developed the mana of his Valakut deck. Olivier’s fifth turn saw him discard a [Condemn](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn), having stalled on three land. An end-of-turn [Into the Roil](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) bounced an [Overgrown Battlement](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement) and a [Spreading Seas](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) locked out Gerry’s only remaining green source, the Aura thankfully finding Olivier his fourth land. Gerry simply played another Forest, and cast [Cultivate](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivate) for enough Forests that green mana would no longer be a problem.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r3_thompson.jpg)  
+![](https://i.ormos.uk/d9/c0/d9c0914b5b8742021a4d72bb33dba99c81464d35a46a1e1a05fe24fc875e1996.jpg)  
 *Gerry T is going for speed.*
 
 [Jace Beleren](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) was summoned to Olivier’s side, finding him a fifth land. Thompson used his abundance of mana to summon a [Primeval Titan](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), finding a second [Valakut, the Molten Pinnacle](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) and switching on his [Khalni Heart Expedition](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Heart+Expedition). The Expedition was cracked, and damage flew every which way, killing Jace and dropping Olivier to 11. A [Journey to Nowhere](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+to+Nowhere) took out the Titan, but Gerry just replaced it with an [Avenger of Zendikar](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) and attendant Plants.
@@ -99,7 +99,7 @@ Gerry summoned an [Inferno Titan](https://web.archive.org/web/20101209000000/htt
 
 “Is [Condemn](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn) power or toughness?” Gerry asked. “Not that it matters—I don’t think you have it in your deck,” he added as he pushed his Titan forward.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r3_olivier.jpg)  
+![](https://i.ormos.uk/3c/43/3c43e0fac9ec27d9f475625ae1d659567f8bef851e87f40a21fcd8f62226a920.jpg)  
 *Olivier Displays an Emotion: ‘Quizzical’*
 
 “It’s power, and you’re right, I don’t have it,” Olivier sighed as he dropped to 5 life. (Note: It’s actually toughness, we had this same discussion in the coverage team yesterday.) Olivier then cast [Journey to Nowhere](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+to+Nowhere) on the Titan, but a Gaea’s Revenge screamed into the Red Zone, and Olivier was down for the count.

@@ -285,7 +285,7 @@ render_recovery:
   - Ray of Revalation
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a736.jpg)
+![](https://i.ormos.uk/6a/35/6a3567aeb82ddc0881cc0a3805274aab23678b036870fb3b7ae094c947608a7b.jpg)
 
 　マジック界最高の頭脳と名高く、その異様なまでに丁寧なプレイスタイルで知られる David。対するは、最近でこそ目立った成績を上げていないが、Pro Tour 優勝を始めリミテッドスキルに定評のある Steven。
 
@@ -324,7 +324,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a740.jpg">&#10;        <i>David Humpherys</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/be/f2/bef2b211452c9cee9a02ebbdc3ad43a8d45acd2b36b00afe3d15b72002cbb499.jpg">&#10;        <i>David Humpherys</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　後攻の Steven がマリガン。  
  　David が犬、Steven が熊から。犬が普通に二点のダメージを与えると、更に追加で犬と《敏捷なマングース/Nimble Mongoose(OD)》が David の場に。一方、Steven は熊から不可思議を召喚する。
@@ -357,7 +357,7 @@ render_recovery:
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a738.jpg">&#10;        <i>Steven OMS</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/06/36/0636401382ab3ec7d7e07aff58f691964d096942c74e6261cd39c7514635b57c.jpg">&#10;        <i>Steven OMS</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　一度マリガンした Steven 、二度目の手札を見て、思わず顔を歪める。勿論、実は手札が抜群という演技もありえるケース。しかし、とてもそうは思えないぐらいの歪みぐあいだ。おそらく、まじ。  
  　  

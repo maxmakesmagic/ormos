@@ -67,7 +67,7 @@ Got a story suggestion? [Discuss 2005 Pro Tour Columbus](https://web.archive.org
 
 *   When asked how many Japanese players I thought would be in the Top 8 this weekend, I said three -- a number practically unthinkable two years ago when Japan was a nation of a couple stars, but little depth. This has officially changed, as the Japanese are dominating the standings coming into Day 2. Aside from their two players sitting in the feature match area, they also have participants at tables 2, 4, 5, 6, and 8. We'll see where they all stand after another eight rounds of Swiss on Saturday, but these days there's little doubt as to the quality of Japanese Magic.
 
-![Energy Flux](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Energy+Flux)
+![Energy Flux](https://i.ormos.uk/c6/59/c6596954af08077227f14bab84d34b8d304ad778450e7d462ce830b4e27eac8b.jpg)
 
  
 

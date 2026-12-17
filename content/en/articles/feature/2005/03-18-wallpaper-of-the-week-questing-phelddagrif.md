@@ -63,7 +63,7 @@ render_recovery: []
 ---
 As a follow-up to last month's [Phelddagrif](https://web.archive.org/web/20050318000000/https://magic.wizards.com/en/node/608306) wallpaper, this week's desktop wallpaper is Matt Cavotta's **[Questing Phelddagrif](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Questing+Phelddagrif)** from *Planeshift*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_780_pic1_en.jpg)
+![](https://i.ormos.uk/ad/1c/ad1cb9387c93320f2b09f9ac1887ad132b9838b78ddaa018646d30a8e6e63e9a.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_QuestingPhelddagrif_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_QuestingPhelddagrif_1024x768.jpg)  

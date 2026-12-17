@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/PriestDraft1.jpg)
+![](https://i.ormos.uk/6a/e6/6ae6ab43a9ce8aff5e18f34b9e199378072b30bdc169e2f3b874793d7443807b.jpg)
 
 Takamasa placed 7th at the end of the two days of limited play. He was seeded for the finals draft in 8th place, and lost to Satoshi Nakamura in the finals. 
 
@@ -113,7 +113,7 @@ Takamasa placed 7th at the end of the two days of limited play. He was seeded fo
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/PriestDraft2.jpg)
+![](https://i.ormos.uk/8a/4b/8a4b29d2446e2cda9af9e5f387332843d9a20646e64638f7c87a3f1022ac841d.jpg)
 
 Takamasa was in eighth place for the finals draft and didn't really get a chance to decide colors for a few packs. At about the fourth to fifth pack some targeted black takedown showed up, so he settled on Black. He then fought with the player to his right for green, and ended up the victor, managing to draft plenty of nice, albeit costly creatures. Takamasa had this to say about choosing colors: "I ended up having to force green, which turned out ok. I picked up some Thresher Beasts and a Snorting Gahr, but unfortunately a lot of my creatures are costly to play" 
 

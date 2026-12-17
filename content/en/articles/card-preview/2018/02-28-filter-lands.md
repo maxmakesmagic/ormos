@@ -79,8 +79,8 @@ This is big game, especially considering these lands don't come into play tapped
 
 Back in the *Shadowmoor*/*Eventide* days, the filter lands let you go low on your number of colored sources to cast some real nice cards:
 
-*   [![Oona, Queen of the Fae](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oona%2C+Queen+of+the+Fae)](https://web.archive.org/web/20180228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae)
-*   [![Reaper King](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reaper+King)](https://web.archive.org/web/20180228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King)
+*   [![Oona, Queen of the Fae](https://i.ormos.uk/db/be/dbbe8adb967f439377ac8d4abb8850ae1ad9299c6345c14f2ef2b1cba5143a36.jpg)](https://web.archive.org/web/20180228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae)
+*   [![Reaper King](https://i.ormos.uk/44/c0/44c027632c4cc1ef9981a79a17a3e027070f2d44f6e96f681522453ffc0e7801.jpg)](https://web.archive.org/web/20180228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King)
 *   [![Deity of Scars](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deity+of+Scars)](https://web.archive.org/web/20180228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deity+of+Scars)
 *   [![Divinity of Pride](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Divinity+of+Pride)](https://web.archive.org/web/20180228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divinity+of+Pride)
 *   [![Dominus of Fealty](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dominus+of+Fealty)](https://web.archive.org/web/20180228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dominus+of+Fealty)

@@ -82,7 +82,7 @@ Fear not! Our illustrious team of snoops, sleuths, peepers and finks are on hand
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/blog_shuhei.jpg)*Nakamura almost joined a pretty exclusive club this year.*
+![](https://i.ormos.uk/e8/40/e84083d529e5e3a1950fb97a6ee28539d97e669a851d5f0e6327764ec059ab1b.jpg)*Nakamura almost joined a pretty exclusive club this year.*
 
 With the results in, we know that this year's Worlds Top 8 has three different players making a second Sunday appearance in one season. Frank Karsten took sixth in Nagoya, Shuhei Nakamura placed second at Pro Tour Columbus, and Tomohiro Kaji played on Sunday at Pro Tour Atlanta as a member of One Spin. Nakamura's performance this season is particularly remarkable, as he just barely missed out on Top 8 at Pro Tour Philly as well, coming in a close ninth on tiebreakers.
 
@@ -110,7 +110,7 @@ And man, what was going on with '04? Clearly a season of chumps!
 
 Day 4 at Worlds means National Team competition. In early Worlds events this day pitted 4-person national teams against each other in a series of team sealed deck matches. Later the format was switched to 3-person teams, allowing 3 on 3 team Rochester drafts, considered by many to be the most skill-testing format on the Tour. (If you're new to the format, there's a quick explanation in Scott Wills' article ["Teaming Up"](https://web.archive.org/web/20051129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/sw44).) Each round has 9 points at stake, winning team takes all.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/blog_us.jpg)*The U.S. took down Portugal in the first round of team play.*
+![](https://i.ormos.uk/64/07/6407637501969435b09aef3359acb899f2ce933eac0e683873465667a4cff489.jpg)*The U.S. took down Portugal in the first round of team play.*
 
 Coming into this event, the U.S. team has not been shy with the trash-talk, going so far as *guaranteeing* first place. With three days of individual competition and one round of team draft behind them, so far they've walked the walk too. The first round Saturday went as well as they could have asked. Not only did they sweep No. 2 Portugal, but the third- and fourth-place teams drew on time, allowing the U.S. to stretch its lead even further.
 
@@ -134,7 +134,7 @@ There were four different 6-0 decks to emerge from Wednesday's Standard scrum. T
 
 The deck was listed in the metagame breakdown as Blue-Red Tron but its given name is Hattori Hanzo Tron. I caught up with Werner to ask him about the deck and his mirror image record from Day One to Day Two. It turns out the South Africans also played a similar Hattori Hanzo creation in the Extended portion as well.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/blog_cloete.jpg)*Cloete and the South Africans love their Tron.*
+![](https://i.ormos.uk/ca/56/ca56ca75864dd47ef952f2ebee5457ef8d9b717e845c95504d01dc159b0601fc.jpg)*Cloete and the South Africans love their Tron.*
 
 "We only had like 12 lands so we had to use them in both formats," laughed Werner regarding his decision to play Tron decks in both Constructed legs. "The Standard Urzatron deck is just broken. We stumbled across it and did some testing. If you have [Pyroclasm](https://web.archive.org/web/20051129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)s you beat Boros and control is always about who has the most land and you can't have more lands than Urzatron.
 
@@ -309,7 +309,7 @@ Here is a little something for you 40-card aficionados. Raphael Levy decided to 
 *by Scott Johns*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_lightbox.jpg)*It's like the outdoors, but not quite…*
+![](https://i.ormos.uk/53/b7/53b7033e6abb75277ab11bab065fd027b94389fde26eff5c0ebda9dd7faf1936.jpg)*It's like the outdoors, but not quite…*
 
 Orchestrating a Pro Tour goes way beyond just keeping the rounds running. Enormous thought and effort (and money) is put into the design and logistics of every venue, as members of Organized Play seek to outdo themselves with each new event to provide the players with the best gaming experience possible. While I was working on a [photo piece](https://web.archive.org/web/20051129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds05/pe1) earlier this morning I ran into event manager Renee Roub, who had some cool trivia about putting together this year's set.
 
@@ -331,7 +331,7 @@ And look at me, no jokes about thinking inside the box.
 
 In 2001 at the final APAC Championships, Jin Okamoto earned his nickname "The Last Emperor" when he won $15,000 and the trophy (this weekend's Top 8 competitor Katsuhiro Mori also finished third at that same tournament). Jin has been a fixture on the Pro Tour scene since then and went on to reach the finals of two Pro Tours. He squared off with Daniel Zink at the World Championships in Berlin two years ago and was part of the team that faced Von Dutch in the finals of Seattle during 2004 campaign.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_okamoto2.jpg)*A young Jin Okamoto from the 2001 APAC Championships.*
+![](https://i.ormos.uk/e2/e2/e2e2769593d2af8692cf3d93d896b10b0e0f0fec4efbc6a41394675edeafcc4b.jpg)*A young Jin Okamoto from the 2001 APAC Championships.*
 
 Over the course of his career he has become an elder statesman for the game in Japan. He is the second-winningest Japanese player and 27th overall with $111,000 in lifetime winnings - only Tsuyoshi Fujita is higher on the leaderboard among Japanese players. Jin has done well enough this year to lock up Level 3 Players Club status for all of next season - automatic qualification and $500 appearance fees - but it looks like the emperor is hanging up his kabuto.
 
@@ -344,7 +344,7 @@ That is not to say that Jin won't show up at any more Pro Tours; instead his pri
 
 "If I get to one Pro Tour next season I would like to get to Honolulu but if my job does not allow me to take the time off. I will certainly still be playing Magic for the fun of it - just not professionally. Right now **Magic** is my job but after this tournament I will go back to being a player just for the fun of **Magic**."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_okamoto3.jpg)*Okamoto at 2005 Worlds.*
+![](https://i.ormos.uk/bf/29/bf298f540b9fa3ebd2df84635b8344c2ea663d7237b57789b1b988361c459766.jpg)*Okamoto at 2005 Worlds.*
 
 Jin has pretty much known all-year long that this tournament would be his last one as a dedicated Pro. After Worlds in San Francisco he knew that there was little left for him to accomplish. He may not have been sitting on the stage come Sunday but his legacy was very much on display.
 
@@ -361,7 +361,7 @@ With four players from Japan representing the home country during the single eli
 *by Ted Knutson*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_karaoke1.jpg)*Rich Hoaen and Magic R&D member Paul Sottosanti watch supergroup Jonsson, Warmenhoven, and Levy rock out.*
+![](https://i.ormos.uk/6f/58/6f58982edcc6b6b046e559b205b75d5484e3f8f316db851588d8add68f4ac913.jpg)*Rich Hoaen and Magic R&D member Paul Sottosanti watch supergroup Jonsson, Warmenhoven, and Levy rock out.*
 
 I can't remember exactly when I came up with the idea, but sometime in the last couple of months I decided I wanted to hold a karaoke night here at Worlds, I just wasn't sure how to rope in enough players to make sure it was fun.
 
@@ -369,7 +369,7 @@ As many of you know, my day job is editing StarCityGames.com and it's been a gre
 
 The real cap to the preparation was when Kenji Tsumura and Japanese National Team Member Masashi Oiso agreed to come, generating a ton of excitement among everyone involved. Katsu Mori was also invited, but turned down the invitation due to exhaustion.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_karaoke2.jpg)*The honored guests of the evening performed a couple of raucous duets.*
+![](https://i.ormos.uk/79/b8/79b8ec57aa21a6a68fc11b39db1c784d92dee617afe2826a4da4587cfdd42336.jpg)*The honored guests of the evening performed a couple of raucous duets.*
 
 The roster of singers set, I managed to find a karaoke place within 10 minutes of the venue and once we got there we even snagged a room big enough to hold 30 people. I'm just going to tease you about the rest of the evening (you can expect a more complete report on Monday or Tuesday at StarCityGames.com), but let's just say that Kenji celebrated his Player of the Year title in style and I was more than a little concerned this morning that the festivities might sink Japan's team title hopes.
 
@@ -476,7 +476,7 @@ Adam Horvath could not be reached for comment. Has anyone seen him? Seriously, I
 *by Scott Johns*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/blog_curtain.jpg)*Boros Guild would love this place.*
+![](https://i.ormos.uk/92/c3/92c3aa558495c7895da1f9efe15b5e7d71df85ac060e19622e40d6b55e1aa1b1.jpg)*Boros Guild would love this place.*
 
 Earlier in this blog, I relayed the story from Renee Roub about how the towering light towers came to be, but that was just one of the cool things Renee had this morning. Another thing she pointed out was the curtains surrounding the Main Event side of the hall. These curtains alternate between red and white. For Japanese, this has cultural significance, indicting a celebration festival. (And you thought we were just pushing Boros more!)
 
@@ -484,14 +484,14 @@ Renee also had a funny story about getting all those flags to this event. Becaus
 
 Earlier I called Renee an event manager, but that's just a description of one part of her job. I checked back to get her full title and she gave a big smile and laughed. "I'm a DOPE! Director of Organized Play Events."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/blog_renee.jpg)*Why is this woman smiling? Because Worlds is almost over!*  
+![](https://i.ormos.uk/03/fb/03fb1996f895c7c4904a720360d401db5a4d6b0b1ef2460e41d098433e4b606b.jpg)*Why is this woman smiling? Because Worlds is almost over!*  
 
 ## Saturday, December 3: 7:02 pm - Current Currency
 
 *by Scott Johns*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/blog_currency.jpg)*This could mean good news for a Japanese player.*
+![](https://i.ormos.uk/89/50/89507f7205315d83b9e3bac429e490283fe1c0e93171165ce41442a28cb1aa9a.jpg)*This could mean good news for a Japanese player.*
 
 So, I'm on the way to breakfast this morning, and as I close the door to my room I grab the newspaper hanging there.
 
@@ -510,7 +510,7 @@ Time to check in on the fans and see what's in my email tonight.
 <table><tbody><tr><td>&#10;			<p>Dear Scott Johns,</p>&#10;&#10;			<p>You're so funny today! What's up with that? Usually on magithegathering.com you seem a little, um, &quot;academic.&quot;</p>&#10;&#10;			<p>P.S. You're the best.</p>&#10;&#10;			<p>Your fan,<br>&#10;			- Scott J, Tokyo Japan</p>&#10;			</td>&#10;		</tr></tbody></table>
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/blog_greg.jpg)*Scott, we'll talk after the show.*
+![](https://i.ormos.uk/1a/c5/1ac538ffde2e069dc082cbecf711a8ae41722c475ab367e8c236c3074b8e8b86.jpg)*Scott, we'll talk after the show.*
 
 Wow, what a nice letter. And that's a pretty smart guy too, because we don't publish my email address on the site!
 

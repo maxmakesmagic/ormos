@@ -37,7 +37,7 @@ archive_source:
   sha256: ea9c7b4a5f77fc2b78c34469109636d054f9aa973fed9864426fdfecfa950470
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/719.jpg)*Antoine Ruel goes into Sunday's Top 8 as the first seed*
+![](https://i.ormos.uk/c1/ad/c1adab35e34d8b2db8c0e203440d6ee684c5ddfb87258aa9007e4249182a7143.jpg)*Antoine Ruel goes into Sunday's Top 8 as the first seed*
 
 After 18 rounds of Magic, these 8 players earned the right to play on Sunday:
 

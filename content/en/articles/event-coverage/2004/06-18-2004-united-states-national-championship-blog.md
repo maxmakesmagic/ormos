@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![Magic Weekend Coverage Blog](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/blogheader3.jpg)
+![Magic Weekend Coverage Blog](https://i.ormos.uk/70/6a/706a9d28810222295940a58e471c543c5850e2834e1f5f1bd3d76981c265153c.jpg)
 
 At each event there are tons of little tidbits and great stories that don't warrant a full separate feature. They usually dominate the back room conversation but end up on the metaphoric cutting room floor. This time, **magicthegathering.com** columnist Brian David-Marshall is roaming the event snapping pictures, keeping his eyes and ears peeled, and sharing it all in our first ever Magic Weekend Coverage Blog.
 
@@ -204,13 +204,13 @@ The next two decks were both Ravager Affinity played by Doug Prosak and Dylan Cl
 
 ## Sunday, June 20: 2:34 pm
 
-![It really does coat!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/pepto.jpg)
+![It really does coat!](https://i.ormos.uk/d4/2b/d42b51b0a96b016646e8390a5a2cf4487fe2e855da96f7d3228689a3d4029549.jpg)
 
 They are still playing the final round of the JSS Championships. In fact a little more than 1/3 of the field is still playing after two days of action. With a prize payout that goes to the Top 64 players, many of them are holding out hopes of finishing in that portion of the field. Do you think that might be a little nerve-wracking after putting in so much time? Get a load of what this kid needed to get through the final round.
 
 ## Sunday, June 20: 5:00 pm
 
-![1994 World Champ Zak Dolan](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/zaktrophy.jpg)
+![1994 World Champ Zak Dolan](https://i.ormos.uk/5c/3b/5c3bdbf061f9a1efc85218a7afc8b4cbfbb9ec6f0a56d5e8a69ee29e7435268b.jpg)
 
 Was that who I thought that was?
 
@@ -222,7 +222,7 @@ While looking at the trophy and all the names on it Magic's first World Champion
 
 ## Sunday, June 20: 4:40 pm
 
-![What a cute couple!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/zakwife.jpg)![Left: Mitch Towner, Right: Jeff Garza](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/jsspp.jpg)
+![What a cute couple!](https://i.ormos.uk/8a/85/8a854933d59b0805b82190130a32a04e8e655c006bf8e26d6510c044de2be030.jpg)![Left: Mitch Towner, Right: Jeff Garza](https://i.ormos.uk/aa/db/aadbebaee1f0259e0f83b252f78c992786710f0370747589163c9e371629be03.jpg)
 
 The JSS has their new champion! We'll have to wait until the end of the round to make it official but Jeff Garza--a former TOGIT kid who recently moved to the TJ's Collectibles part of the world--drew in his final round to all but ensure his ascendancy to 2004 JSS Champion.
 
@@ -330,7 +330,7 @@ Affinity: 9
 
 ## Sunday, June 20: 2:34 pm
 
-![Following in the footsteps of such greats as Terry Bradshaw, Harry Caray, and Charles Barkley](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/commentators.jpg)
+![Following in the footsteps of such greats as Terry Bradshaw, Harry Caray, and Charles Barkley](https://i.ormos.uk/6c/c1/6cc18dd6cf1859fd7165dcf82826db538ae04736c3d0e4a91d5a91e0cf412e78.jpg)
 
 Some choice commentary from Osyp Lebedowicz during the playoff match…
 
@@ -348,7 +348,7 @@ They are coming down to the last three rounds of an exhausting sixteen round sch
 
 Here's the shot from the top table:
 
-![The future of Magic.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/jsstop.jpg)
+![The future of Magic.](https://i.ormos.uk/9c/bd/9cbd438e1494bfa8cfffa699d753af9860d8d8f20ec6fd72cb30fde96b2fcd88.jpg)
 
 ## Sunday, June 20: 1:52 pm
 
@@ -366,7 +366,7 @@ So we know that Bill Stead and Craig Krempels are going to be representing the U
 Only Mike Turian and Osyp have the chance to be right with all four of the players they named still having one more match to go. Krempels and Stead will fight it out for the title while Zoz and Postlethwait fight for the third slot in the playoff. Stay tuned.
 
   
-![Stead was representing red for all his homies in lockdown.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/redshoes.jpg)
+![Stead was representing red for all his homies in lockdown.](https://i.ormos.uk/c4/d2/c4d263f95e4f2c276a489e4a49533496168e3cd861c58d77b8baa291e874c843.jpg)
 
 ## Sunday, June 20: 1:44 pm
 
@@ -386,7 +386,7 @@ Brian - "So, Alex…do you write?"
 
 ## Sunday, June 20: 12:27 pm
 
-![Possibly the most rare and feared monster ever!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/livegame.jpg)
+![Possibly the most rare and feared monster ever!](https://i.ormos.uk/93/a3/93a3fe04736d687ec88e978c0ea876ad877b429b1d2309aa38860842162a03af.jpg)
 
 Last night the feature match area was transformed from a gladiatorial pit to a theatrical stage as the almost everyone on the Wizards staff chipped in to produce the Live Action Game of the Year. It is a Magic duel between some lucky spectators and a Wizards representative with real people representing the cards in play with the aid of some props and costumes.
 
@@ -396,7 +396,7 @@ It is a great show and a beloved event by everyone who attends US Nationals each
 
 For one, I loved the giant red twenty-sided die that they use in the event. If there is a suspicious bulge in my luggage when I leave this weekend you will know what it is. The die is made of foam and the crowd roared when Skaff rolled for choice by bouncing the die off of a wall of spectators.
 
-![They say it's not the size that matters...](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/bigdie.jpg)
+![They say it's not the size that matters...](https://i.ormos.uk/27/18/271881e2e96110d9ac918c7162a721a4a7c618d413a7e32c8a7c271cb8aef791.jpg)
 
 The decks were *Mirrodin* block vs. *Onslaught* block with the crowd playing the *Onslaught* deck. Whenever they needed someone to represent a morph creature they would select a young JSS player in the blue competitor T-shirt.
 
@@ -408,7 +408,7 @@ Skaff also took a game loss in the match. He explained with a grin, "I was mana-
 
 ## Sunday, June 20: 12:20 pm
 
-![The sun will come out tomorrow, tomorrow, you can bet your bottom dollar...](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/kiblerkid.jpg)
+![The sun will come out tomorrow, tomorrow, you can bet your bottom dollar...](https://i.ormos.uk/2b/10/2b10f5e9868fd5279739304f89f6eaa4be3c1fa86d3a187cce350dab55cc609c.jpg)
 
 I was wandering through the site talking to Kibler about his loss to Postlethwait in the quarters. As we wandered over to take a peek at the Grand Prix Trial a tiny voice asked, "Kibler, what happened? How did you lose?"
 
@@ -418,7 +418,7 @@ Kibler looked down and saw a young JSS competitor in his blue shirt. He grinned 
 
 ## Sunday, June 20: 11:55 am
 
-![The ring of power! Frodo!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/ironworks.jpg)
+![The ring of power! Frodo!](https://i.ormos.uk/9d/3c/9d3c99470ecdd75c30628ae01047de39770ad5db4765df1ea42b8f9076ca8542.jpg)
 
 The Grand Prix Trial for New Jersey is getting ready to kick off. The format is block constructed. Remember, today is the first day that *Fifth Dawn* is legal and the banning of Skullclamp goes into effect. I watched a few people building their decks and I was surprised that almost nobody was playing Ironworks decks…
 
@@ -432,7 +432,7 @@ A quick peek at the top of the JSS standings after eleven rounds…
 
 <table><tbody><tr><td><b>Rank</b></td>&#10;				<td><b>Name (age bracket)</b></td>&#10;				<td><b>Points</b></td>&#10;				<td><b>Tiebreakers</b></td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td> </td>&#10;			</tr><tr><td>1</td>&#10;				<td>Barnett, Noah [15+]</td>&#10;				<td>30</td>&#10;				<td>66.8044</td>&#10;				<td>71.4286</td>&#10;				<td>60.7268</td>&#10;				<td>11/10/0/0</td>&#10;			</tr><tr><td>2</td>&#10;				<td>Browne, Kristian P [15+]</td>&#10;				<td>30</td>&#10;				<td>66.6667</td>&#10;				<td>74.0741</td>&#10;				<td>57.371</td>&#10;				<td>11/10/0/0</td>&#10;			</tr><tr><td>3</td>&#10;				<td>Ross, Andrew [14=]</td>&#10;				<td>27</td>&#10;				<td>65.0138</td>&#10;				<td>69.2308</td>&#10;				<td>59.7108</td>&#10;				<td>11/9/0/0</td>&#10;			</tr><tr><td>4</td>&#10;				<td>Coggan, Brett [15+]</td>&#10;				<td>27</td>&#10;				<td>65.0069</td>&#10;				<td>62.069</td>&#10;				<td>59.9175</td>&#10;				<td>11/9/0/0</td>&#10;			</tr><tr><td>5</td>&#10;				<td>Garza, Jeff [15+]</td>&#10;				<td>27</td>&#10;				<td>63.6364</td>&#10;				<td>73.0769</td>&#10;				<td>57.3359</td>&#10;				<td>11/9/0/0</td>&#10;			</tr><tr><td>6</td>&#10;				<td>Smith, Jesse [15+]</td>&#10;				<td>27</td>&#10;				<td>61.4325</td>&#10;				<td>70.3704</td>&#10;				<td>58.0308</td>&#10;				<td>11/9/0/0</td>&#10;			</tr><tr><td>7</td>&#10;				<td>Beeton, James [15+]</td>&#10;				<td>27</td>&#10;				<td>60.6612</td>&#10;				<td>76</td>&#10;				<td>55.6772</td>&#10;				<td>11/9/0/0</td>&#10;			</tr><tr><td>8</td>&#10;				<td>Goodman, Kyle S [15+]</td>&#10;				<td>27</td>&#10;				<td>58.4416</td>&#10;				<td>70.3704</td>&#10;				<td>55.3001</td>&#10;				<td>11/9/0/0</td>&#10;			</tr><tr><td>9</td>&#10;				<td>Hague, Matt [15+]</td>&#10;				<td>27</td>&#10;				<td>58.4022</td>&#10;				<td>69.2308</td>&#10;				<td>54.0802</td>&#10;				<td>11/9/0/0</td>&#10;			</tr><tr><td>10</td>&#10;				<td>Huang, Don [15+]</td>&#10;				<td>25</td>&#10;				<td>59.9174</td>&#10;				<td>68</td>&#10;				<td>57.1645</td>&#10;				<td>11/8/1/0</td>&#10;			</tr><tr><td>11</td>&#10;				<td>Meyerson, Jeffrey [15+]</td>&#10;				<td>24</td>&#10;				<td>67.2176</td>&#10;				<td>63.3333</td>&#10;				<td>60.4864</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>12</td>&#10;				<td>Kimbrell, Matthew [13=]</td>&#10;				<td>24</td>&#10;				<td>64.1873</td>&#10;				<td>62.963</td>&#10;				<td>57.1586</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>13</td>&#10;				<td>McMath, Tim [15+]</td>&#10;				<td>24</td>&#10;				<td>64.1873</td>&#10;				<td>62.069</td>&#10;				<td>57.5965</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>14</td>&#10;				<td>Leichtling, Daniel [15+]</td>&#10;				<td>24</td>&#10;				<td>63.9118</td>&#10;				<td>62.069</td>&#10;				<td>57.8647</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>15</td>&#10;				<td>Putnam, Marshall [15+]</td>&#10;				<td>24</td>&#10;				<td>62.562</td>&#10;				<td>62.069</td>&#10;				<td>57.7013</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>16</td>&#10;				<td>Heine, James [15+]</td>&#10;				<td>24</td>&#10;				<td>62.1671</td>&#10;				<td>62.069</td>&#10;				<td>56.3927</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>17</td>&#10;				<td>Lecky, Alex [15+]</td>&#10;				<td>24</td>&#10;				<td>61.4325</td>&#10;				<td>66.6667</td>&#10;				<td>55.083</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>18</td>&#10;				<td>Sharfman, David [14=]</td>&#10;				<td>24</td>&#10;				<td>61.4325</td>&#10;				<td>62.069</td>&#10;				<td>58.8552</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>19</td>&#10;				<td>Arnold, Tommy [14=]</td>&#10;				<td>24</td>&#10;				<td>61.4325</td>&#10;				<td>62.069</td>&#10;				<td>55.9085</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>20</td>&#10;				<td>Goolsby, Curtis [15+]</td>&#10;				<td>24</td>&#10;				<td>60.0551</td>&#10;				<td>62.963</td>&#10;				<td>56.073</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>21</td>&#10;				<td>Watson, Jonathan [15+]</td>&#10;				<td>24</td>&#10;				<td>59.7796</td>&#10;				<td>69.2308</td>&#10;				<td>56.63</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>22</td>&#10;				<td>Ling, Justin [14=]</td>&#10;				<td>24</td>&#10;				<td>58.6777</td>&#10;				<td>66.6667</td>&#10;				<td>54.9134</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>23</td>&#10;				<td>Landale, Tim [14=]</td>&#10;				<td>24</td>&#10;				<td>57.7686</td>&#10;				<td>58.6207</td>&#10;				<td>54.4811</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>24</td>&#10;				<td>Mijanovich, Burns [14=]</td>&#10;				<td>24</td>&#10;				<td>57.6364</td>&#10;				<td>66.6667</td>&#10;				<td>55.9701</td>&#10;				<td>10/7/0/1</td>&#10;			</tr><tr><td>25</td>&#10;				<td>Izzo, Anthony [13=]</td>&#10;				<td>24</td>&#10;				<td>57.0799</td>&#10;				<td>67.8571</td>&#10;				<td>53.5231</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>26</td>&#10;				<td>Johnston, Ryan [15+]</td>&#10;				<td>24</td>&#10;				<td>56.2534</td>&#10;				<td>66.6667</td>&#10;				<td>53.5878</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>27</td>&#10;				<td>Stuart, Jim [15+]</td>&#10;				<td>24</td>&#10;				<td>55.6749</td>&#10;				<td>65.3846</td>&#10;				<td>51.9984</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>28</td>&#10;				<td>Cantrell, Nick [15+]</td>&#10;				<td>24</td>&#10;				<td>55.6474</td>&#10;				<td>69.2308</td>&#10;				<td>53.1272</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>29</td>&#10;				<td>Tietze, Max B [15+]</td>&#10;				<td>24</td>&#10;				<td>54.1322</td>&#10;				<td>60.7143</td>&#10;				<td>51.9476</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>30</td>&#10;				<td>Cordell, Kona [15+]</td>&#10;				<td>24</td>&#10;				<td>53.4435</td>&#10;				<td>69.2308</td>&#10;				<td>51.6601</td>&#10;				<td>11/8/0/0</td>&#10;			</tr><tr><td>31</td>&#10;				<td>Blackman, Brett [14=]</td>&#10;				<td>24</td>&#10;				<td>49.5868</td>&#10;				<td>62.963</td>&#10;				<td>50.0394</td>&#10;				<td>11/8/0/0</td>&#10;			</tr></tbody></table>
 
-![Noah Barnett is blazin' up the JSS!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/barnett.jpg)
+![Noah Barnett is blazin' up the JSS!](https://i.ormos.uk/c9/1b/c91b58511a9f8b3618ea4c8fbb02c0746a0a0fe27bdf3260f0d2a97349f40a2e.jpg)
 
 The pack is lead by Noah Barnett and Kristian Browne who both have ten wins and only one loss. There are no undefeated players remaining in the event. This is Noah Barnett's second appearance in the blog. He showed up on Friday around the third round. He took a loss and announced that he would not be staying in Nationals for Saturday. Seems like it was the right decision for him.
 

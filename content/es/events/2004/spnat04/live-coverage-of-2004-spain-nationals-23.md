@@ -53,7 +53,7 @@ archive_source:
   sha256: 52b1d2c7452f9e5cf5a313570026f4cc80d028899c2327ca6148ab1e33db7556
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/spnat04/fm5_1.jpg)
+![](https://i.ormos.uk/23/cb/23cbff19960cc876380e66137fbc2b496eaa7b0c631e1104ca466c38da60bb85.jpg)
 
 Un barcelonés contra un albaceteño que son dos de los tres imbatidos de las cuatro rondas que se han disputado hasta ahora. Ambos se desean suerte y que gane el mejor. Hay buen ambiente en la mesa...
 

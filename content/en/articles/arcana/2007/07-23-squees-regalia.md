@@ -57,13 +57,13 @@ As a [Fool's Tome](https://web.archive.org/web/20070723000000/http://gatherer.wi
 
 As [Squee, Goblin Nabob](https://web.archive.org/web/20070723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+Goblin+Nabob) is reprinted in *Tenth Edition*, he's getting back in the limelight for his "immortality" mechanic. But he had quite a history in the storyline before becoming so famously hard to kill.
 
-![Squee, Goblin Nabob](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squee%2C+Goblin+Nabob)
+![Squee, Goblin Nabob](https://i.ormos.uk/bc/de/bcdea8213de7ad2e94585aa03a02cfc122b892f1213f09da8a1c5fe74da2733f.jpg)
 
 Squee's political career was launched when he encountered the Kyren, a species of intelligent and unusually politically-minded goblins in Mercadia. They made Squee a general, and outfitted him with [General's Regalia](https://web.archive.org/web/20070723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=General%27s+Regalia).
 
 ![General's Regalia](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=General%27s+Regalia)
 
-![Squee Goblin Nabob](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squee+Goblin+Nabob)
+![Squee Goblin Nabob](https://i.ormos.uk/d8/d7/d8d7b02a74165a9dc4bdf0723a0c2c91d982cded07df5d2ec2e86d10a1e7deff.jpg)
 
 [Snuff Out](https://web.archive.org/web/20070723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snuff+Out) depicts Squee in the very same regalia. This shows him after he has exposed the Kyren's plans to aid the Phyrexians. Note the Phyrexian skyships exploding in the background.
 
@@ -79,6 +79,6 @@ Squee's political career was launched when he encountered the Kyren, a species o
 
 Squee is also depicted on these cards, mostly sans regalia:
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Fact or Fiction" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fact+or+Fiction"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Sisay's Ingenuity" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sisay%27s+Ingenuity"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Hidden Retreat" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hidden+Retreat"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Fact or Fiction" src="https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Sisay's Ingenuity" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sisay%27s+Ingenuity"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Hidden Retreat" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hidden+Retreat"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Tahngarth's Glare" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tahngarth%27s+Glare"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Goblin Game" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Game"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Squee's Revenge" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Squee%27s+Revenge"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>

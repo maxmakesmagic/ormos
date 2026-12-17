@@ -44,7 +44,7 @@ archive_source:
   sha256: 639a43990ab6a6988e6246dda0f199f401cba164fb5db465be41cc909a5dcd0b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/968a.jpg)
+![](https://i.ormos.uk/49/f7/49f7f3d2fc0b8a615f41b76b3281db6e71818775dd3705d57b60c71055ccaa3a.jpg)
 
 En la octava ronda, la primera del día 2, se enfrentan el americano William Jensen, con Dark Domain, contra el mejicano Hugo Araiza, con Crosis-Go.  
  Comenzó Araiza, con su mazo foil (si, todas las cartas del mazo son foils), jugando un Familiar negro en su segundo turno, pero tuvo que esperar hata el cuarto para jugar una Lobotomía. Jensen había jugado una Chromatic Sphere en su primer turno, y la contrarrestó con Evasive Action.

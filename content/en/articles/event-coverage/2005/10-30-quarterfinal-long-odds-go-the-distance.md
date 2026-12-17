@@ -120,7 +120,7 @@ Moreno also kept his hand and once again they were off. Tormos played a turn-two
 
 Moreno 2, Tormos 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/q_moreno.jpg)*Moreno was blistered in Game 4, but came back strong in Game 5.*
+![](https://i.ormos.uk/e3/3a/e33aafc4ae7505c84a44f34b59c6b89f8eecf667cb658a4800703f1cea050537.jpg)*Moreno was blistered in Game 4, but came back strong in Game 5.*
 
 ### Game 5
 
@@ -140,7 +140,7 @@ Tormos chose to go large instead, throwing his dragon on the board, to which Mor
 
 [Shock](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)ingly, Moreno simply passed on the next turn as well, leaving him with six lands and nothing else facing a dragon. This is where it gets good though, as during Tormos's attack, Moreno used [Cephalid Coliseum](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Coliseum) to madness out [Basking Rootwalla](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) and [Arrogant Wurm](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm) while pitching [Wonder](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) to his graveyard.
 
-![Fledgling Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fledgling+Dragon)
+![Fledgling Dragon](https://i.ormos.uk/b5/fb/b5fbc82a6545309a1cd70dab6e2953899d9e5acae09618af228c249eb097c9d0.jpg)
 
 Tormos was ready for this though and had played everyone's favorite Goblin [Soldier](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier) prior to combat, allowing him to prevent two damage from the Wurm to his Dragon and keeping it out of [Darkblast](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) range. The next turn once again left Moreno with nothing on the board and Fledgling smashed for 9, stealing a yak from a farm and burning a few homes on the way out.
 

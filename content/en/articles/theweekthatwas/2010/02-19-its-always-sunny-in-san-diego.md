@@ -92,7 +92,7 @@ render_recovery:
 ---
 The up-and-coming player from our store to keep a look out for is Matt Nass. He just recently qualified for the Pro Tour on **Magic Online** and he won our last $5K," said Jon Saso of Superstars in [last week](https://web.archive.org/web/20100219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/77)'s WPN Spotlight. Just a few short days later and Nass finds himself alone atop the standings in both the Player of the Year and Rookie of the Year races with his 10points from winning [Grand Prix–Oakland](https://web.archive.org/web/20100219000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpoak10/welcome). In addition to the Pro Points and money for winning, it also locked in an invite to Pro Tour–San Juan for the 18 year old tennis coach from Stanford, California. Nass earned an invite to San Diego via an online qualifier and will be playing this weekend. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw78_pic1.jpg)  
+![](https://i.ormos.uk/13/50/135044ceee7c45eba44093e537d79e922e739516113db93cdf03ed32df0fc09d.jpg)  
 
 I had the opportunity to chat with Matt Nass and find out a little more about his rise from local Friday Night **Magic** player to Player of the Year front runner. As in so many **Magic** origin stories he was introduced to the game by a friend and found that his level of interest in the game exceeded that of his mentors. 
 
@@ -203,7 +203,7 @@ If that was not a harrowing enough adventure for Nass, he found himself pressed 
 
 "He never played a third land the whole game and I won," laughed Nass, who explained that he was not laughing at the time. "At that point I was down a game, on the mull to four on the play, my opponent was on seven cards, with a terrible deck, and at that point I thought my PTQ was over. I thought I had lost the opportunity to play on the Pro Tour due to a computer glitch." 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw78_pic2.jpg)  
+![](https://i.ormos.uk/2d/10/2d1094b30d3171a065ef6d5242a65acabcacf9cb366ee9d80ab5676e46c4c46f.jpg)  
 
 He won that second game and managed to make a run from there that ended with him finally qualifying for the Pro Tour. He has been hard at work with the local Pro community to get a handle on this new *Worldwake*-fueled Standard environment. He was so focused on Standard, in fact, that it may have inadvertently led to his win in Oakland. It certainly impacted his deck choice.
 
@@ -281,7 +281,7 @@ He won that second game and managed to make a run from there that ended with him
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/twtw/twtw78_pic3.jpg)  
+![](https://i.ormos.uk/2c/d7/2cd7f4c391fd277caeb2d228cc2c323d4b662551c1f3fdc7ea2eba0c65c68b05.jpg)  
 
 With the Grand Prix in his rear view mirror, what was he expecting from his first Pro Tour results? 
 
@@ -289,7 +289,7 @@ With the Grand Prix in his rear view mirror, what was he expecting from his firs
 
 If the testing that Matt's group has done is any measure then Standard players everywhere should rejoice at the impact of *Worldwake* on the most played Constructed format. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw78_knightSplash.jpg)  
+![](https://i.ormos.uk/57/8b/578b5cc95d03afaaff7758e0096d19e86bff9268cd8aa289f00ad313ace71277.jpg)  
 
 "I think it makes Jund worse," said Matt of the addition of the second set in the *Zendikar* block. "I don't think anyone in our test group likes Jund. \[*Worldwake*\] balances the power. Jace certainly is one card and I think [Sejiri Steppe](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sejiri+Steppe) makes [Knight of the Reliquary](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) one of the three best cards in the format. I am almost positive I am going to play a [Knight of the Reliquary](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) deck just because of [Sejiri Steppe](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sejiri+Steppe). Man-lands and [Tectonic Edge](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) also make [Knight of the Reliquary](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) better. In our testing games there were very few games that were lost when someone untapped with a [Knight of the Reliquary](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary); plus it's a three-drop in a color with lots of one-mana Elves so it is easy to untap with it."
 
@@ -297,7 +297,7 @@ If the testing that Matt's group has done is any measure then Standard players e
 
 Don't forget to check out the live coverage all weekend long, as there will certainly be plenty of new decks to tech, players to interview, and drafts to view.
 
-[![](http://wizards.com//mtg/images/daily/twtw/twtw78_wpnHeader.jpg)](http://www.hiveworld.com/)![](http://wizards.com//mtg/images/daily/twtw/twtw78_kai.jpg)  
+[![](https://i.ormos.uk/79/57/79572d08e01fcbc42e2694716f877dfa8780a91dc817eb42ced95f3d4c9c7907.jpg)](http://www.hiveworld.com/)![](https://i.ormos.uk/31/9c/319c0fc3d16a281b63ce354a323275abdcd21b6eba58f0a04bbedf8421bdc453.jpg)  
 
 The Wizards Play Network Spotlight is turned to Germany this week and the city of Cologne—a city with a rich history of **Magic** and Pro Tour dominance. Pro Tour Hall of Famer Kai Budde was living in Cologne when he first started playing on the Pro Tour. You may remember his early Dojo articles proudly declaring his membership in the CCC—short for the Cologne Conjurers Circle. He has since moved to Hamburg and to other preoccupations, but the city of Cologne is still sending promising young players to compete on the Pro Tour. Hiveworld is a gaming store in Cologne that opened in 2005 and has been a WPN location since 2007. The store sells role playing games, board games, comics, fantasy novels, and—of course—trading card games. The store had been running unsanctioned Vintage events for sometime and sought out the WPN program so that Vintage players could play in official DCI events with a tournament organizer and judge. 
 
@@ -305,7 +305,7 @@ Since entering the program, the store his widened its net and finds itself runni
 
 "We have a strong Limited community so we usually run FNM drafts and a free Standard tournament at the end of each month to support younger and new **Magic** players," said Hiveworld tournament organizer Christopher Ruddat. "At our other tournaments we give out booster prizes to the top \[players\] and homemade uncommon and common packs to every other participant of the event so that everyone takes home a prize. This way we encourage the youngsters and new players to get involved in official **Magic** tournaments." 
 
-[![](http://wizards.com//mtg/images/daily/twtw/twtw78_logo.jpg)](http://www.hiveworld.com/)
+[![](https://i.ormos.uk/d0/4f/d04f5974ef99b5710953dd83b7d56c773dedbdffc6bc08cb2d9911154639eaac.jpg)](http://www.hiveworld.com/)
 
 Fostering those up and coming players is something very important to Ruddat and he is extraordinarily proud of the achievements of his regulars. Reinhold Kohl finished in the Top 8 of two different Grand Prix events last year and Andre Luff made the Top 8 of German Nationals but the pride of Hiveworld is clearly a recent PTQ winner who we will be sure to check in with during the video coverage of the Pro Tour. 
 
@@ -313,8 +313,8 @@ Fostering those up and coming players is something very important to Ruddat and 
 
 While Pros will often help to increase the level of play of the other players in their area, sometimes it works the other way around. Ruddat presented an example of this, as he had affected his store's Standard metagame. Many of the younger players in the store take part in the Standard FNM tournaments and often find themselves playing alongside or even against players with Pro Tour experience. One such Pro was playing a [Time Sieve](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Sieve) deck and was matched up with the proverbial small child. The more experienced player assumed that he knew exactly how this match would play out but was in for quite a surprise. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw78_manabarbs.jpg)  
+![](https://i.ormos.uk/e1/85/e1858e1e902f3dfba14d565c31dcbb926b2cf28179ee966d269267f84f7cd93e.jpg)  
 
 "Suddenly the kid played his fourth land and put a card on the table which he had thrown into his deck," recounted the tournament organizer. "Obviously the Pro wasn't used to the looks of this card and couldn't believe his eyes. The kid played [Manabarbs](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manabarbs) in his main deck! The Pro player scooped up his cards and conceded. Since then that card has found its way into some mono-red decks at our store."
 
-[![](http://wizards.com//mtg/images/daily/twtw/twtw78_ptCta.jpg)](https://web.archive.org/web/20100219000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgevent/webcast/home)
+[![](https://i.ormos.uk/8c/45/8c451486f9b9137556f95c580270c7ccb1c66b5455aa7884171697bae039fdfc.jpg)](https://web.archive.org/web/20100219000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgevent/webcast/home)

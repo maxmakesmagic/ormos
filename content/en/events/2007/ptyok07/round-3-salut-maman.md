@@ -94,7 +94,7 @@ The brothers Ruel sat down and began with some frantic dice rolling, said hello 
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R3_Antoine_Olivier.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel searches in his pockets while his brother Antoine waits.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/75/53/755303b21ff478c4c8b8e2a7a88b42d158ac3e1460402ebbe7cc71930fbf8f7d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel searches in his pockets while his brother Antoine waits.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Olivier explained which deck each of them was playing (Antoine was running a red deck splashing blue for Psionic Blast and Vesuvan Shapeshifter, while Olivier had four-colour control-largely black-blue, but with a little of everything but green).
 
@@ -112,7 +112,7 @@ Olivier named one, and missed getting Fiery Temper-no great loss considering the
 
 The first Greater Gargadon came down but was hit by Snapback, only to be re-suspended. Meanwhile, Mr. Hellkite came in with a roar to take Antoine to 12. Word of Seizing allowed Antoine to crack back with the dragon and then sacrifice it to take his brother to 5 and put each of his Greater Gargadons on eight time counters. Maybe he was planning for a big Dragonstorm turn?
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R3_Antoine.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antoine may be older, and he might even be wiser…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a5/fa/a5fa5b740d3e9048c5e8d7b5229f522ed45e33a4b52c69a50dcb396886c49c85.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antoine may be older, and he might even be wiser…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 At the end of turn, Olivier flashed back Mystical Teachings, and after a concerned glance at his hand, he picked out another Teachings as his instant of choice. This soon got played, finding another Careful Consideration. Antoine threw Fiery Temper at his brother, but it hit a Cancel. Antoine wouldn't be able to slowroll a Sudden Shock just yet. Olivier played a main phase Careful Consideration, discarding Void and Mystical Teachings and passed.
 
@@ -146,7 +146,7 @@ Irked at his empty board, Antoine played a couple of Sulfur Elementals with whic
 
 In virtually no time, Olivier was on 8, but now he had land and enough time to cast Careful Consideration. This brought him a Disintegrate to kill the lone Blood Knight on Olivier's side of the board, and indeed to start flashing back Think Twice. It seemed that now that Antoine was having trouble finishing things off, though he was stockpiling three cards in hand. Oli wasn't too worried, though, flashing back Mystical Teachings to find another Mystical Teachings and making a similar play the following turn. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R3_Olivier.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…but the younger Ruel takes the day.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ab/ff/abfff1cbae8518044c0616c0c84ff8cff448b2cf724c00f7e1ac83e575270f6d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…but the younger Ruel takes the day.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Finally, a Teachings found a Dismal Failure. Olivier had all the cards, if not all the life. Of life, he appeared to have enough, in the short term at least, as all Antoine did was suspend a Greater Gargadon. More Teachings came, this time for Think Twice, followed by a Terramorphic Expanse finding a Plains. All Antoine could do was suspend Greater Gargadon. 
 

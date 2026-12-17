@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Basking Rootwalla](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basking+Rootwalla)
+![Basking Rootwalla](https://i.ormos.uk/c9/07/c907675a7eb027009b9b82c14778b1313f325e25d765cb479da1b293b37c2e79.jpg)
 
 Believe it or not, this is Geertsen's eighth World Championships. The young veteran has had his share of Top 8 performances, but they have been spaced out over his long career. Just recently, Geertsen put himself back on the map with a Top 8 finish at Pro Tour Nice. Herzog is another European Magic veteran, who ha had his share of Worlds experience, coming in Top 8 at Tokyo a few years back. Speaking of Tokyo, both players faced each other three times in that tournament, with an even record of 1-1-1.
 
@@ -65,7 +65,7 @@ While shuffling, Herzog mentioned that they both lost to the same green/red play
 
 ### Game 2
 
-![Cabal Therapy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
+![Cabal Therapy](https://i.ormos.uk/87/f0/87f067a89986c9431f4634e95cf1ce3154eade117ae2ebec0b63730c53fd7066.jpg)
 
 Geertsen drew his hand and revealed a hand with [Careful Study](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) and two Rootwallas, but no lands. He had no choice but to mulligan, but was obviously not very happy about it. The second hand contained only one land, so Svend went down to five. Herzog started off with [Birds of Paradise](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), and Geertsen brought out [Merfolk Looter](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter).
 

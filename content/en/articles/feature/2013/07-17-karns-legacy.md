@@ -70,7 +70,7 @@ render_recovery:
 ---
 I've always liked the idea of colorless Commander decks, and while browsing Commander lists on TCGplayer, I found a [Karn, Silver Golem](https://web.archive.org/web/20130717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem)[list made by a user named terry\_suave](http://magic.tcgplayer.com/db/deck.asp?deck_id=1139269). In order to harness the power of [Karn, Silver Golem](https://web.archive.org/web/20130717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karn%252C%2BSilver%2BGolem) as your Commander, you do have to give up colored spells of any kind, which is a big cost. Luckily, that cost is more than made up for by sweetness, as [Karn, Silver Golem](https://web.archive.org/web/20130717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karn%252C%2BSilver%2BGolem) opens the door for all sorts of cool interactions. 
 
-![Karn, Silver Golem](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karn%2C+Silver+Golem)
+![Karn, Silver Golem](https://i.ormos.uk/1f/36/1f3665e8f66e5a230b9105b0d253d9f8e6180a43dafbf74115646693274bcb32.jpg)
 
 There are clearly too many combinations to list, but here are a few of my favorite ones:
 

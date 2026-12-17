@@ -44,7 +44,7 @@ archive_source:
   sha256: c43023be9e3187ad1f98dc773d17a01062324652a5a23c24a24df65b699f7c0e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a852.jpg)*Kai Budde vs. Florent Jeudon*Florent Jeudon is the lesser-known member of the French Black Ops team behind the Ruel brothers. This is his chance to follow in their footsteps and claim an individual title for himself. What else can be said about multiple Pro Tour and Grand Prix champion Kai Budde as he guns for his sixth Grand Prix title.
+![](https://i.ormos.uk/32/a8/32a80bc5885703053c909915dd4bdc8a839c0777db56594c9b40e6eb089a55e5.jpg)*Kai Budde vs. Florent Jeudon*Florent Jeudon is the lesser-known member of the French Black Ops team behind the Ruel brothers. This is his chance to follow in their footsteps and claim an individual title for himself. What else can be said about multiple Pro Tour and Grand Prix champion Kai Budde as he guns for his sixth Grand Prix title.
 
 Both had drafted strong black-green decks and the final promised to be brutal.
 

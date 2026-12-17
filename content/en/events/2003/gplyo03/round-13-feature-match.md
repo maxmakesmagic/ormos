@@ -84,7 +84,7 @@ render_recovery:
   - Somber Hoverguard
   occurrences: 47
 ---
-![](http://www.wizards.com/sideboard/images/gplyo03/a869.jpg)
+![](https://i.ormos.uk/ed/59/ed5988c43d3a55389bbd03850aca7a20d4df0ea08b79dcaa241c3b3597b2f949.jpg)
 
 The talk before the match was all about Clockwork Beetle. Olivier showed the card from his deck to Farid, who bursts out in near maniacal laughter. The crowd was also very enthusiastic about this great one drop.
 
@@ -94,7 +94,7 @@ Farid won the toss and chose to play first, dropping a Pyrite spellbomb on his f
 
 Farid's Alpha Myr hit the red zone, bringing Olivier down to 18 life. Farid played his third land and Deconstructed Olivier's Bonesplitter, and used the mana to sacrifice his Leonin Scimitar and drop Olivier to 13 life. Domineer was Olivier's answer to the Alpha Myr, saving him about 7 more damage probably. An Atog joined the Alpha Myr and Olivier definitely had the creature advantage. Farid played a Copper Myr and passed the turn. Olivier continued his beatings and played out a Vermiculos and Wizard Replica. Goblin War Wagon made an appearance on Farid's side but it wasn't enough to stop the beatings.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a870.jpg)Olivier 1 – Farid 0
+![](https://i.ormos.uk/3f/5a/3f5a291f63984cab71fce75d16271de0f274f4000ee0c0faa16ebec71da50f4b.jpg)Olivier 1 – Farid 0
 
 ### Game 2
 
@@ -102,7 +102,7 @@ Farid came out of the gates quickly with an Alpha Myr and Goblin War Wagon on hi
 
 Olivier played and sacrificed a Chromatic Sphere, hoping out loud he would draw is Atog, but he wasn't quite that lucky. He did end up playing a Vermiculos though. Farid's Haematite Golem came in again, this time stopped by the Wizard Replica. Farid kept the pressure on by casting a Fangren Hunter. Olivier pumped his Vermiculos by playing a Skeleton Shard, activating it in order to bring back, and play his Wizard Replica. The 9/9 monster hit and was chump-blocked by Farid's Alpha Myr. Farid sent his guys charging again, and one Shrapnel Blast later and they were shuffling up for game 2.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a871.jpg)Olivier 1 – Farid 1
+![](https://i.ormos.uk/d8/a6/d8a60ab0e3ec2912bc0c95e89c3051a5a28917d58e031d2394c44f198fa7c32a.jpg)Olivier 1 – Farid 1
 
 ### Game 3
 

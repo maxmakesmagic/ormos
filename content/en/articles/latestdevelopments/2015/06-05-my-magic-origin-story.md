@@ -89,9 +89,9 @@ What was great about *Magic* was that, unlike my video games, there were a seemi
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Channel)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)
+[![](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)
+[![](https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Juggernaut)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut)
 
@@ -113,7 +113,7 @@ Looking back on it, the tools we have to teach *Magic* today—such as *Duels of
 
 [Frozen Shade](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frozen+Shade), for example, didn't mention the whole 'until end of turn thing' in *Revised*, unlike [Giant Growth](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth). So we assumed that it was permanent. At the same time, it seemed strange that you could play it and the next turn have a giant creature, so we decided that you could only do it once per turn. It made for a card that is very different from the one that actually existed. In a similar vein, [Instill Energy](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instill+Energy) didn't make a ton of sense, so we decided the untapping was so that the creature with it on it could attack twice in the same turn. It was very powerful with [Force of Nature](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Nature). But, for some reason, never took that logic to the next step and kill our opponent with a [Serra Angel](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) and five attacks in one turn. When, eventually, we did learn exactly how the rules worked, it was a huge revelation. And one that ultimately changed a lot of how we view the game.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frozen+Shade)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frozen+Shade)
+[![](https://i.ormos.uk/9b/74/9b74f4f5a5e58b4f780df70c8f2aeaed4b2448512dd266ab9615f7f33e168600.jpg)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frozen+Shade)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Growth)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth)
 

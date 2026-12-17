@@ -141,7 +141,7 @@ render_recovery:
 先攻真木　白青緑  
  後攻藤田　赤緑
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/933.jpg"><br><i>Koichiro Maki</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c1/4d/c14db3ca3202f84bd9b05d938c5564fe71a0f96ef52cf11b48400a0e9c696678.jpg"><br><i>Koichiro Maki</i></td></tr></tbody></table>
 
 序盤は藤田の《投鎖獣/Chainflinger》が事故気味の真木のクリーチャーを制圧し《クローサの射手/Krosan Archer》を出して盤石の体制に入る。  
  4 枚目のランドを引いて動き始める真木だが 2 体のクリーチャーが邪魔で上手く動けず四苦八苦してる感じだ。
@@ -156,7 +156,7 @@ render_recovery:
 
 先攻真木は土地に恵まれずマリガンを選択、いきなり苦しい展開となってしまい逆に藤田はかなりの好手が手に入っておりこの時点で勝負は見えてしまったか？
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/932.jpg"><br><i>Osamu Fujita</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/69/d6/69d648871132ce74c7a0ae1b359c41efcf548709718f09859ba02343e0cd802f.jpg"><br><i>Osamu Fujita</i></td></tr></tbody></table>
 
 序盤は《熊人間/Werebear》《クローサの修復者/Krosan Restorer》とマナブーストしその後《クローサの射手/Krosan Archer》等のクリーチャーと流れるように展開していく藤田はいい感じでデッキが回っている。
 

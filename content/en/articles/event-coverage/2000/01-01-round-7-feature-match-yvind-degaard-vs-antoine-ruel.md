@@ -44,7 +44,7 @@ archive_source:
   sha256: fef74ec34a861ee741cf03105fdf6e056a0547c644665417b8c3a566339ca624
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/773.jpg)*Øyvind Ødegaard vs. Antoine Ruel*
+![](https://i.ormos.uk/dd/a0/dda0a9273b7a9e9f46c537eaf85f3e7d6a3563aa952d7304c611ee487436d514.jpg)*Øyvind Ødegaard vs. Antoine Ruel*
 
 Ødegaard made to the seven round cliffhanger with three round wins: a bye, a match win because of ejection and an actual normal round win. Antoine, on the other hand, had to face Jon Finkel, Kai Budde and Gary Wise! After such a different Day 1 they crossed paths in the Feature Match area for what Mark Rosewater deemed the Battle for Day 2.
 
@@ -62,7 +62,7 @@ Ruel used an Aggressive Urge on the Sentinel to dig deeper into his deck looking
 
 Despite the loss in such important match, Antoine still made a few jokes before sinking into silence for the always-important period of sideboarding. After a few more jokes and complains about the spotlights they started the second game with Antoine playing a second turn Firebrand Ranger.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/770.jpg)*Øyvind Ødegaard*
+![](https://i.ormos.uk/30/5e/305e4e60dc879849e860144d406038063e09b6b88dead5e328818e6eaa977a9d.jpg)*Øyvind Ødegaard*
 
 Øyvind's first creature was a Thornscape Familiar quickly followed by a Quirion Sentinel and a Fires of Yavimaya. The Familiar walked into the Ranger on the next turn. Antoine seemed unable to draw any playable spells and the Fires gave Øyvind some extra speed. 
 
@@ -74,7 +74,7 @@ Then the fabled Plains showed up and Antoine finally got the chance to play his 
 
 > Antoine: "*C'est un massacre* (it's a massacre)."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/769.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/ab/be/abbe5415ae9cebcda99e48bd3c0a86062ca15c86b6a6c43ec6aa70520ac5f1f4.jpg)*Antoine Ruel*
 
 The attack, now powered by the Master, forced the Djinn to chump block the Bloodstock. Despite his highly problematic situation, Antoine against found a blocker in Verdeloth, the Ancient with two tokens but to no avail. He was now in Master drain-Tribal Flames range. That was his destiny in the next turn thus ending an extremely fast and bloody round.
 

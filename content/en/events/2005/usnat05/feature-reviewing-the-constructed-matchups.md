@@ -521,7 +521,7 @@ Gerard Fabiano and Mark Herberholz are two members of the sprawling TOGIT uberte
 
 "Those are my two favorite decks in the format," commented Sam about Gerard's Blue UrzaTron and Mark's White Weenie (Sam made his Nationals team with Blue UrzaTron… and lost to White Weenie).
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat05/fm2_herberholz.jpg"><br><i>Mark Herberholz's White Weenie ran into trouble.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a1/8c/a18c0411547fa2e797224e016d618a99c8be19aa740946cda0d984667d7ae173.jpg"><br><i>Mark Herberholz's White Weenie ran into trouble.</i></td></tr></tbody></table>
 
 This matchup favors White Weenie, though Gerard is quick to point out that it's about even in Game 1, especially if he is on the play. Mark's potential advantage comes from his four main-deck Damping Matrixes. These cards shut down a lot of the artifact-driven power of Blue UrzaTron, giving him exactly the openings he needs to get in there with Isamaru, Hound of Konda and the rest of his aggressive squad while the control deck scrambles to answer.
 
@@ -533,7 +533,7 @@ Game 3, though, ended anti-climactically. Gerard had a fast defense and ready Ur
 
 Neil Reeves against Joe Crosby showed us one of the most exciting see-saw duels of the day. Neil brought a Blue Control with main-deck Jushi Apprentice and Joe was the Feature Match area's lone Tooth and Nail. Game 1 was a battle of attrition where neither player had a distinct advantage. Joe connected with Plow Under… but lost Sundering Titan. Neil had the cards… but Joe had the resources in play.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat05/fm2_reevescrosby.jpg"><br><i>Joe Crosby, left, battled Neil Reeves in a tough Game 1.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/67/36/67366cbeb274ec20d134e69c2129a9970505f3d3c01d9514f80c4da454302854.jpg"><br><i>Joe Crosby, left, battled Neil Reeves in a tough Game 1.</i></td></tr></tbody></table>
 
 On one of the key turns, Crosby sent two Triskelion counters into a Jushi Apprentice and passed. Neil had a rough turn. Though he had several cards and eight mana, Reeves didn't have a counterspell. Neil tapped six of his mana to play two more Jushi Apprentices and Boomerang Joe's Vine Trellis, passing with two cards in hand and ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) open. This pretty much signaled that he didn't have a relevant counter, but Randy Buehler pointed out that had Neil tried to bluff with four or more mana in play, he would have just forced Crosby's hand.
 

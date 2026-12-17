@@ -46,7 +46,7 @@ render_recovery: []
 ---
 This is it. Everything rests on this. On the one hand you have the ultra-snazzy title of "Grand Prix-Boston Champion", a cool cheque for $2,400 in your name and a brand new paperweight, er, I mean *trophy* for the desk. On the other, you have the not-as-snazzy-but-still-cool title of "Grand Prix-Boston Finalist", a cheque for a little bit less, $1,700 and a smaller paperweight. Hey, at least it's easier to lug back home, although you *do* lose some of the "Oooooh! Aaaahhh!" factor in there.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a875.jpg)
+![](https://i.ormos.uk/a7/35/a73566eb16fbccd3cb58dc2b8244f34196d343c3db3de03bc333d5854e70a5c1.jpg)
 
 Matthew Cory is the sole survivor from the massacre of amateurs that entered the tournament for search of the promised land yesterday. Right now, he is already taking the amateur prize of $1,500 back home for winning that portion of the cash purse, but a few extra thousand or so bucks here couldn't hurt. It was an ante match for $700, which is probably the highest amount of money Cory's ever played **Magic** for. In fact, for those who *still* do not know, Cory has never played a sanctioned match of Limited before this event, meaning that he entered this tournament *with a 1600 Limited rating*. (One can only imagine how much that has ballooned over the course of this weekend.)
 
@@ -66,7 +66,7 @@ Kibler 1 - Cory 0
 *Kibler:* "Er, I played Rubin in the quarterfinals."  
 *Cory:* "Right."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a876.jpg)
+![](https://i.ormos.uk/5f/f0/5ff0ba52a2657914180494a7f067a0f40bd66a83979dd75a9f2611b4021ccd1c.jpg)
 
 Kai came down on turn two, as a solution to potential problems. He was matched with a [Glory Seeker](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker) from Kibler, and then the morphs started to roll in. [Keeneye Aven](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keeneye+Aven) from Cory provided a stop to Kibler's assault, and the game slowed down to a crawl, much to the chagrin of my laptop's dwindling battery lifespan.
 
@@ -76,7 +76,7 @@ The [Glory Seeker](https://web.archive.org/web/20030223000000/https://gatherer.w
 
 *"Somehow, I feel like it's a good trade for me."* - Brian Kibler
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a877.jpg)
+![](https://i.ormos.uk/ee/4d/ee4db2354a4b2732b9308c0df4043a145fd7dd5cd982462e26741c871b273c73.jpg)
 
 [Sage Aven](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+Aven) hit the table, stacking the next four draws for Cory. Things seemed bleak enough that he felt obliged to lapse into thought over whether the sacrifice something just to counter Kibler's lowly [Glory Seeker](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker), which lay on the stack for a good, long while before Cory finally decided to sacrifice the [Voidmage Prodigy](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidmage+Prodigy) to counter it. Of course, such an action would *not* go without *some* form of comment from Kibler.
 

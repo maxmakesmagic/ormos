@@ -61,7 +61,7 @@ archive_source:
   sha256: 871cc27ba5e60ebf4eff50f01240a92f2c05630127219cd2df87bac14e77f195
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFCzechNewZealand)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFCzechNewZealand)
 
   
 [Team Czech Republic  
@@ -74,7 +74,7 @@ vs.
 Team France  
 (Unified Standard)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/SFCzechHungary)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/SFCzechHungary)
 
   
 [Team Czech Republic  
@@ -86,7 +86,7 @@ Fourteen rounds, three formats, two days, eight teams left. So much has happened
 
 From there, however, the tone changed. France lost its first match against Greece, while Belgium drew with eventual Top 8 competitors Austria. Both teams bounced back with wins in the second round, but it was the final round that held the real fireworks. France escaped with a victory over Israel, with Raphaël Lévy defeating World Championship Top 4 competitor Shahar Shenhar to secure his team's berth in the Top 8. Belgium's match against Willy Edel and Brazil came down to the last turn, literally. With time expiring, Belgium's second and third matches went to time, meaning that the one match win they picked up was good enough to give them the victory and their own spot in the Top 8.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_belgium_france.jpg)  
+![](https://i.ormos.uk/37/41/3741d88ca09b7f3350b34d495a600e63a15fbe5c3aeb3d76080aecfbf7da8a57.jpg)  
 *While Belgium is looking to make up for last year's performance, France has its eyes on the only title the country has not claimed in *Magic* history.* 
 
 ### Raphaël Lévy (Mono-Green) vs. Marijn Lybaert (Gruul Aggro)
@@ -97,7 +97,7 @@ Lévy jumped out into an incredibly fast lead in the match by virtue of a fast m
 
 The second game went fairly similarly, though Lévy used slightly different tools to accomplish his goal. The first major change was his reliance on an early [Druid's Familiar](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid%27s+Familiar), [Wolfir Silverheart](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart) light, which Luis Scott-Vargas referred to as "digging deep."
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_belgium.jpg)  
+![](https://i.ormos.uk/a6/6f/a66f7878d414847a89840df3079af5ca75a337ff6a1af26a346f46cb9377ca6d.jpg)  
 *Belgium's Marijn Lybaert attempts to navigate a difficult matchup.* 
 
 Lybaert began with a much better start than the previous game, using an early mana elf to [Bonfire of the Damned](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) away Lévy's first mana critter, an essential start in this matchup. It also allowed him to follow that with a third-turn [Hellrider](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider), fighting in for a quick burst of damage. He even had a [Mizzium Mortars](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars) for the [Druid's Familiar](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid%27s+Familiar), giving him yet one more free attack. Yet with all of this early damage and control, Lybaert still found himself on the losing end of a [Wolfir Silverheart](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart), a card that is incredibly difficult for this Gruul Aggro deck to deal with.
@@ -112,7 +112,7 @@ It began with a peek into Emmanuel Delvigne's opening hand. Against Lévy's deck
 
 "Le quatrième," Simonot laughed as the final one hit the table. Even he recognized the incredulity of the situation. While three would likely have been enough to run away with it, the fourth iced the game, sending it into a tight second affair.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_france.jpg)  
+![](https://i.ormos.uk/b2/09/b2091646a7a486c2bb5f38ff49b7cdc8942f7150ed27dc282c2bdeb8bacfb07b.jpg)  
 *Team France looks to maintain momentum from Lévy's win.* 
 
 In this second game, Delvigne gave a sign of how the game would go fairly early into it. On the first turn, Simonot aimed a [Duress](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) at Delvigne's hand, knocking the incredibly potent [Primeval Bounty](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Bounty) from it. Later in the game, after a string of [Lifebane Zombie](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie)s from Delvigne, the powerful enchantment finally hit the table. From this point out, every single turn brought more advantage to Delvigne, incredibly important against the attrition game plan that Jund tends to utilize to win. Beasts hit play, grew, and life was gained, turn after turn. Just before the curtain fell to even the match at one apiece...

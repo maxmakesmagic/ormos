@@ -103,7 +103,7 @@ Hello and welcome back to the Lab. During these waning weeks of the year, I've t
 
 Inspired by the ridiculous amount of awesome content added to **Magic** this year, I offer the equivalent of the lavish awards show I'll never host. Through a giant top-ten list of things (five of which are top-ten lists), I'll recap the releases of the year and the cards that hit my sweet spot. Oh, and I'll build decks too (of course.)
 
-![](http://archive.wizards.com/mtg/images/daily/ftl/ftl172_10.jpg)  
+![](https://i.ormos.uk/04/29/0429a65aa95f455245de00ea2c92e0ea4a5ea1273be772f7248a322b6c51f9d4.jpg)  
 
 For any long-time Johnny, the year began on the highest of possible notes. The lead designer of *Mirrodin Besieged* was a man named Mark Gottlieb. Years ago, Mark anchored the Lab, back when it was called [House of Cards](https://web.archive.org/web/20111208000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=houseofcardsamp;description=House%20of%20Cards), and basically did nothing less than inspire a legion of frenetic Johnnies with his dazzling writing and wit. Any fan of combination decks should spend a string of days burrowed in [his archive](https://web.archive.org/web/20111208000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Gottlieb). I was a rabid fan during his reign, and can stoutly declare I wouldn't be here without his encouragement to create and explore. I can only hope that I've provided a similar wellspring of Johnny activity throughout my years here.
 
@@ -178,7 +178,7 @@ My favs of *Mirrodin Besieged*:
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knowledge+Pool)](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knowledge+Pool)
 
   
-![](http://archive.wizards.com/mtg/images/daily/ftl/ftl172_09.jpg)  
+![](https://i.ormos.uk/03/f3/03f3a021efe24e04ecb17f772fb74125323fcc52239b9f7fa8a27d5abd0c74b7.jpg)  
 
 *New Phyrexia* is personally my favorite traditional set in a long while. Let's see: a direct griefing vision, Phyrexian mana, the perfect return of colored artifacts, and the reestablishment of **Magic**'s most famous baddies are only some of my reasons why. For me, this set harkens back to the old days of **Magic** while still feeling fresh and new.
 
@@ -551,7 +551,7 @@ Here's Darth Parallax's explanation:
 > 
 > But really, I think you'll have more fun if you see how many things you can break.
 
-![](http://archive.wizards.com/mtg/images/daily/ftl/ftl172_05.jpg)  
+![](https://i.ormos.uk/3e/45/3e45b9d3673d45a28e03817d5f38c4174825acdda07c4e167c759c724434d984.jpg)  
 
 ***Magic** 2012* was a solid addition to the year, and brought back many fun oldies. My favorite brand-new cards to appear in the set were...
 
@@ -624,7 +624,7 @@ Here's Darth Parallax's explanation:
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sundial+of+the+Infinite)](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundial+of+the+Infinite)
 
   
-![](http://archive.wizards.com/mtg/images/daily/ftl/ftl172_04.jpg)  
+![](https://i.ormos.uk/ee/02/ee02abbc94ffd15815988ee5363ad4d27213de53da6b4519473c2d5c7773582b.jpg)  
 
 The trumpeted recent shift in design ideology led directly to *Innistrad*, the scariest plane ever. It's a fun set to explore and think about, and I know it's only the first act of a grand tale.
 

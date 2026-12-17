@@ -1386,7 +1386,7 @@ Juza, meanwhile, didn't have a specific point total in mind, but wanted to make 
 
 Juza said he'll spend three weeks in Hawaii before going to Lincoln (seriously, how do you pack for Hawaii and Lincoln, Neb., in February in the same suitcase?). From there, he'll play it by ear depending on how he and other players do.
 
-![Volcanic Island](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Island)![Hail Storm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hail+Storm)
+![Volcanic Island](https://i.ormos.uk/0a/a6/0aa6a253ab0b2d8ca23e75baf2809db8e72d46ec70dc665ac8b48701c17687ca.jpg)![Hail Storm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hail+Storm)
 
 "I need to make sure I keep the other European players in check," he said. "Get it? Czech?"
 

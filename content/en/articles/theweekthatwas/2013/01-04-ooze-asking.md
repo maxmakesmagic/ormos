@@ -100,7 +100,7 @@ Plenty of the people I play Commander with have a box full of Commanders at thei
 
 One of the complicated things about being Simic is my relationship to counterspells—especially in Commander. I have gone through a lot of the available countermagic over the course of this deck—what blue mage doesn't start out with a [Remand](https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) and a [Force of Will](https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) in his or her blue deck?—but for various reasons ranging from the flavorful to the practical I have whittled the countermagic in my deck down to a handful of spells. Due to the creature-fetching nature of my Commander I have ended up with [Draining Whelk](https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk) and [Mystic Snake](https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) as permanent fixtures in the deck. There is nothing quite like [Soothsaying](https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soothsaying) a [Draining Whelk](https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk) to the top of your deck with your [Lurking Predators](https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Predators) trigger on the stack. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Draining+Whelk"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mystic+Snake"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk"><img alt="" src="https://i.ormos.uk/47/e0/47e0a76857a3588590bfc438c2d963e555296c679172095e3d739a5dbf71377f.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mystic+Snake"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -254,9 +254,9 @@ I am going to close with my [Momir Vig, Simic Visionary](https://web.archive.org
 </div>
 </section>
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg)
 

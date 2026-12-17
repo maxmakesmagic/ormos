@@ -141,7 +141,7 @@ render_recovery:
 ---
 It's been said by many players that in the OLS limited format, the color matchups are secondary, and it's the individual cards that matter. Nowhere is this more true than in the black on black matchup, where traditional card valuations can be thrown out the window. Gluttonous Zombie? A mere 3/3 for 4B. Severed Legion? A Grey Ogre. Skinthinner? The chances of it killing something crucial are much lower, ditto for Cruel Revival. Dragon Shadow is junk, Infernal Caretaker could backfire.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a778.jpg)
+![](https://i.ormos.uk/fe/df/fedf0b8c3c04c723c5e621365e52831fa87820e010b745802a5660c313547377.jpg)
 
 Other cards go the other direction and get better- Anurid Murkdiver is an all-star, Shepherd of Rot can end games in an instant, Gempalm Polluter can cycle for surprisingly high amounts of damage, and Soulless One is totally insane. It's like a bizarro-world of Magic, where you wear a hats on your feet, and hamburgers eat people. 
 
@@ -159,7 +159,7 @@ Smith blocked Legion with Polluter and the Corpse Harvester went to work as soon
 
 Suddenly, Smith's board looked awful- a lonely morph against Corpse Harvester, Nantuko Husk, and an enemy morph. The Original Slacker patched things up with Chartooth Cougar and passed the turn. Still, he was in big trouble without an answer to Jensen's Corpse Harvester, which would eventually win Huey the game given enough time. In fact, it was possible that the damage had already been done- the one activation so far had had devastating results.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a779.jpg)
+![](https://i.ormos.uk/86/bc/86bc91efe2abfef529e016828c2fdf1f9eedef0c5d79925abfdb9627d2874263.jpg)
 
 Smith's woes were amplified tenfold when Jensen played Soulless One, a card so ridiculous in the black on black matchup that it nearly defies description. For only four mana, it dropped onto the board at a lithe 7/7, leaving Jensen with deadly attackers, solid defenders, and the mana to use his Corpse Harvester. He passed the turn, and Smith tapped out for Macetail Hystrodon on his own turn in an attempt to stem the tide.
 

@@ -252,7 +252,7 @@ render_recovery:
 
 **三津家 1 - 0 村上**
 
-![](http://www.wizards.com/sideboard/images/jpnat02/900.jpg)
+![](https://i.ormos.uk/9d/a6/9da6a19f7ed925d9e15d49b2022594990187d4aaf6a4d569a6ba7337b7368bb7.jpg)
 
 ### Game 2
 
@@ -304,7 +304,7 @@ Out
 
 **三津家 2- 0 村上**
 
-![](http://www.wizards.com/sideboard/images/jpnat02/906.jpg)
+![](https://i.ormos.uk/53/80/538021291e70562fb311cf0209bd7bc154e45387a6d9bbb3fd48cfd26c388128.jpg)
 
 ### Game 3
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/887.jpg)*Champion Carlos Romas*
+![](https://i.ormos.uk/d7/68/d768546943dac5bd003cbf209b680cc64ce76dcf81953aa08873bfee5baac8ec.jpg)*Champion Carlos Romas*
 
 Throughout the Grand Prix, Carlos Romao of Brazil had kept his expression neutral. He was focused on the business of winning. He wore the same look as he crossed the stage to collect his victor's trophy. As he raised it above his head, the grim visage became one of the biggest smiles in the game. The assembled spectators set the sight to music with their cheering.
 

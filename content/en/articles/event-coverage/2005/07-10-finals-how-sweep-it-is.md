@@ -44,7 +44,7 @@ archive_source:
   sha256: df467705a301962c231e36f8dd6e1bbbff21e9cd9c98764d3252411008c439e3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fin_siron.jpg)*Siron railroaded his first two opponents to make Sunday's final.*
+![](https://i.ormos.uk/e7/5f/e75f25264ae85505cdc9cbc1f0188d80c4d5ee709dbade66501eff62679c8f4c.jpg)*Siron railroaded his first two opponents to make Sunday's final.*
 
 And we're down to one final match. Both players have played on Sunday before, but neither has taken home the trophy and big check yet. For Fujita in particular there's a chance to rewrite history, as he makes his second attempt to become Pro Tour Champion. His first time out he was smoked by Zvi Mowshowitz and "The Solution," a deck that became legendary, and partly at his expense.
 
@@ -68,7 +68,7 @@ Siron thought about this one a *long* time, and who could blame him. The card is
 
 Over the next couple turns, Underling kept coming in for 2 and Fujita kept saying go. Once he hit nine mana an Elder Pine came to play, *again* leaving up six mana. But, now Siron had seven cards in hand for his turns, which meant his [Akki Underling](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Underling) was a far more serious clock.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fin_fujita.jpg)*'Does he think this is a counterspell? Let's hope so.'*
+![](https://i.ormos.uk/c3/fd/c3fd6dd8812c5e24cad12798560863c57ab68e2045a12dd4193c17b12a2cc22c.jpg)*'Does he think this is a counterspell? Let's hope so.'*
 
 Siron brawled in with [Akki Underling](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Underling) and [Kami of Fire's Roar](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Fire%27s+Roar). Fujita gang-blocked the Kami with Elder-Pine and the Kannushi while [Child of Thorns](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Thorns) stepped in front of the Underling. First strike damage was assigned and the Child was sacrificed to pump the Elder-Pine, but Siron cast Barrel Down on it in response, sending it off to the graveyard, which left just the Kannushi in front of the Kami, causing the Kannushi to die as well. Fujita was able to soulshift his [Child of Thorns](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Thorns) back, but now he was *way* behind in position and would have to make a move.
 
@@ -84,7 +84,7 @@ Fujita chose to play for this one, starting with [River Kaijin](https://web.arch
 
 At this point Fujita was in real trouble, because the Underling meant he couldn't just play the waiting game while setting up his best monsters. One weakness of playing this kind of control deck is that it can be very difficult to deal with early beaters if something slips through your defenses. Tap out to stabilize and suddenly you could face something unbeatable. Most draft decks can't punish you for this in just one card, but Siron's deck isn't most draft decks by any stretch of the imagination, something that was surely on Fujita's mind as he tried to figure out how to get out from under the situation.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fin_siron_fujita.jpg)*The stage was looking lonely for Fujita.*
+![](https://i.ormos.uk/fe/1d/fe1dad05a46bb7923ba3a1d6fa04c22fc532584d8512489a114d0e2d375c52f5.jpg)*The stage was looking lonely for Fujita.*
 
 On the next turn, rather than play a creature and potentially walk into Intellect, Siron went with the great plan of instead playing [Captive Flame](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captive+Flame), making any of his creatures threaten massive damage, and again forcing Fujita into a position of having to respond with an answer. This time, however, Fujita had it, in the form of [Pithing Needle](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle). The problem was that while [Captive Flame](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captive+Flame) was now in check, the Underling definitely wasn't. Worse, it was joined next turn by [Ronin Houndmaster](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Houndmaster), dropping Fujita to just 8.
 
@@ -112,7 +112,7 @@ Fortunately for Fujita he had [Pithing Needle](https://web.archive.org/web/20050
 
 At this point the situation was slipping away for Fujita and only going downhill from there. Siron pinged the Hulk with his Honden, which Fujita acknowledged with another knowing smile. Spellblade got pumped up, [Yamabushi's Flame](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yamabushi%27s+Flame) finished off the [Scaled Hulk](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Hulk), and Siron's creatures came over to make it 14-9 Siron.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fin_hands.jpg)*The inevitable became clear and Fujita extended the hand.*
+![](https://i.ormos.uk/b5/0b/b50bd2936b9a2b9e0f2c1872496b7b5eb15875d062e40f9a3516380caf931057.jpg)*The inevitable became clear and Fujita extended the hand.*
 
 Fujita summoned a Springcaller and [Promised Kannushi](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promised+Kannushi), but at this point there was no coming back, and his amused expression communicated volumes. Harbinger fell to Honden, Spellblade double pumped, [Frostling](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling) came out to keep the Kannushi from blocking thanks to the [Kami of Fire's Roar](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Fire%27s+Roar), Springcaller took one for the team by stepping in front of the Spellblade, and the Kami took Fujita to 7.
 

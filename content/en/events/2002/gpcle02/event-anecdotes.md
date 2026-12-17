@@ -117,7 +117,7 @@ What's worse, come Day 2 things didn't improve. Forgetting to sacrifice a perman
 
 ### Hardly a Warm Welcome
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a887.jpg)
+![](https://i.ormos.uk/fe/c8/fec8e79a888b3482226794e3ebba4ace584f5f64b226aeaa3df397f46d563d2a.jpg)
 
 It was a big day for Dave Williams. Coming off a year-long suspension, he was eager to get back in the game and show that he still has what it takes. Of course, he had only one bye to his name, so it would be an uphill battle.
 
@@ -133,7 +133,7 @@ Williams went on make Top 8, showing he's still got it.
 
 ### To the Victor Go the Spoils?
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a897.jpg)
+![](https://i.ormos.uk/18/13/1813f7b4eae1baa11a29edfc835c07988d6866c0498f5f7f5c6e27a01663f1ab.jpg)
 
 The artists at the event this weekend, Arnie Swekel, Glen Angus and Matt Cavotta, each donated an original piece of Magic art to be handed out as prizes this weekend. One piece would go to the winner, Swekel's Hydromorph Gull, but what to do with the other two?
 
@@ -141,6 +141,6 @@ Matt Cavotta got the ball rolling. His piece, the original to Volcanic Spray, wo
 
 The other prize was The Perseverance Award. It was the original to Glen Angus's Wormfang Crab, and would go to the player who stayed in the longest with the worst record. It went to Jeffery Kreutz, who stayed in the full eight rounds of Day 1 despite earning only a single match win. It was Kreutz's first major event and he had a great time working his game against tougher competition. Receiving the art was a golden end to an already great weekend.
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a939.jpg)
+![](https://i.ormos.uk/fb/8c/fb8c949931893fc6235b653033f7ab35c7fd44b715019a886e85e8e6973574ec.jpg)
 
 However, Kreutz's intial reaction, as it was explained what he was winning and why, was one of relief more than anything else. Hearing his name called out over the loudspeaker, he showed up at the scorekeeping station worried that they had found an error in his match report slips and that his one win would be taken away from him!

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Neither of these two teammates wanted to be sitting across from each other right now. Both are 3-3 and need to win to still have a chance to play tomorrow. Gary even went so far as to state, "I hope I lose." Not a bad sentiment considering that Mike recently announced his engagement to Rachel Reynolds after proposing just last week. Congratulations Mike and Rachel!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/924.jpg)
+![](https://i.ormos.uk/92/55/9255716045de020a813e66f51769d9bb67645a71056e58c4dd3dce7b0f027232.jpg)
 
 Gary tapped Mike's deck in lieu of shuffling it, while stating, "Probably the only player on the Pro Tour I'd do that with." When asked if they had played before, Mike recalled one time in Japan where Gary had beaten him, adding with a grin, "he topdecked very well."
 
@@ -66,7 +66,7 @@ Gary pitched [Seat of the Synod](https://web.archive.org/web/20031031000000/http
 
 The atmosphere was friendly but focused. Talking was at a minimum, which seemed unusual for these two. On Gary's end step, Mike tapped [Llanowar Wastes](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Wastes) and [Vampiric Tutor](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor)ed, falling to four. The Colossus then attacked to take Gary to a scant six life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/925.jpg)
+![](https://i.ormos.uk/08/9d/089d3c0b7bff78fe851fe53d45bfa51110d24bf272cc5da60caf148fe11ab011.jpg)
 
 [Cabal Therapy](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) missed, but was flashed back to hit [Masticore](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore). Both players were out of gas for the moment except for a [Krosan Cloudscraper](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Cloudscraper) in Turian's hand. But with Gary at six, it was certainly possible that it could go the distance.
 
@@ -88,7 +88,7 @@ Gary led with [Seat of the Synod](https://web.archive.org/web/20031031000000/htt
 
 Gary played [Voltaic Key](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key) off the top, while Kai leaned over from the other table and made a comment about Mike's land base (which currently consisted of two [Brushland](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brushland), two [City of Brass](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass), and a [Llanowar Wastes](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Wastes)). Mike responded with, "I'm very afraid of, what's that Red card? [Ruination](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruination)."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/926.jpg)
+![](https://i.ormos.uk/bf/e8/bfe8cbe60b90e80583cd9c7de47f16414366d7b5a0148b12d266591cec2d4f62.jpg)
 
 Gary then [Tinker](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)ed away his Key and debated between [Triskelion](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion), [Mindslaver](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver), and [Gilded Lotus](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus), eventually settling on the former.
 

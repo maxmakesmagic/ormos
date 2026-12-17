@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/868.jpg)*Takayuki Nagaoka vs. Ryo Ogura*
+![](https://i.ormos.uk/e3/82/e382e1f0fc4648977a08bb6f3b6f10555957c374142ad647ec99c1393ffd13b6.jpg)*Takayuki Nagaoka vs. Ryo Ogura*
 
 Ogura got off to a bad start, double-mulliganing past two hands with only one land between them. He bounced back as best he could, matching Nagaoka's Stormscape Apprentice with Meddling Mage (blocking other Mages), and a Goblin Legionnaire. Nagaoka held off tapping to Exclude Ogura's Galina's Knight.
 
@@ -65,7 +65,7 @@ Nagaoka played Fact or Fiction at end of turn, showing Absorb, Stormscape Appren
 
 Ogura untapped and played Angelic Shield. He bounced the hippo and swung for two. Nagaoka played Fact or Fiction and the only card he wanted was Mystic Snake. He was the recipient of a Prophetic Bolt from Ogura, falling to eight.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/869.jpg)*Ryo Ogura*
+![](https://i.ormos.uk/3e/04/3e04208e5a91c9484b905ba45266ea5678acd983c56ffebeb747dbed89e2e06a.jpg)*Ryo Ogura*
 
 Nagaoka dropped Questing Phelddagrif. Ogura bided his time. He stopped the hippo with his Legionnaire and shot Nagaoka in the neck. He played Fact or Fiction at end of turn, but Nagaoka had drawn an Absorb. This meant that the second Urza's Rage Ogura drew would not be enough to take the game. The hippo took him down next turn.
 
@@ -75,7 +75,7 @@ Nagaoka tried a second Fact or Fiction, and this one resolved into Fact or Ficti
 
 Nagaoka led game three with a Meddling Mage stopping Flametongue Kavu. Ogura's deck was uncharacteristically slow, having played only an Angelic Shield by turn three. Nagaoka, meanwhile, was in high gear, playing out five lands and sitting on a powerhouse hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/870.jpg)*Takayuki Nagaoka*
+![](https://i.ormos.uk/fe/7f/fe7f94e4a11a0b4d36f6a0e022c7f7b109b9c7825e0c7da8dfb0d0444299e457.jpg)*Takayuki Nagaoka*
 
 Ogura Raged the Mage. He untapped and sighed at his predicament. Nagaoka had a full hand, forcing him to play carefully. Goblin Legionnaires were blocked by Absorb, but Ogura overtrumped with Gainsay. Nagaoka thought hard before letting it go.
 

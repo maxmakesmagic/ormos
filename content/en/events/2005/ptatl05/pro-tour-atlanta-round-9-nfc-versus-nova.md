@@ -281,7 +281,7 @@ Fabiano finally said, "Yeah I would. Do you think we should have taken those Sni
 
 Fabiano used Eye of Nowhere to bounce the first land of Nassif's, forcing him to discard. Then he played out a Waxmane Baku. Nassif fought the land bounce with a Sakura-Tribe Elder. Fabiano attacked into the snake and played a Split-Tail Miko.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/fm9_nassif_fabiano.jpg"><br><i>Who wins in this fight? Certainly not posture.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7b/f6/7bf6c87098974cd9143afd666ea95094d0d0745389b8539ddebe74dd4079f56f.jpg"><br><i>Who wins in this fight? Certainly not posture.</i></td></tr></tbody></table>
 
 When Fabiano's Waxmane Baku gained a counter, Fabiano asked Nassif for one. Nassif pulled out a $50 bill and placed it on the Baku. "No counters and you get 50 bucks," joked Nassif.
 
@@ -309,7 +309,7 @@ Nassif revealed Blind with Anger, targeting the Waxmane Baku. The Sniper and Bak
 
 Fabiano kept himself alive with a Shining Shoal for 4. The life totals were tied at four but Nassif kept the pressure up with a Rootrunner.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/fm9_fabiano.jpg"><br><i>Fabiano could only dodge Nassif for so long.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/94/f0/94f00c131d79928fbd4c09a2f08a255eeefd0a77ce13c691c75a975205076c14.jpg"><br><i>Fabiano could only dodge Nassif for so long.</i></td></tr></tbody></table>
 
 If Fabiano could draw a big Spirit he will have potentially stolen the game. He drew Mystic Restraint to tap down the Rootrunner but it wasn't enough. 
 

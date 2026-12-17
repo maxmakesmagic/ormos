@@ -56,4 +56,4 @@ render_recovery: []
 
 The Grand Prix is located on the old site of 1958 World Expo, the famous landmark of which is the Atomium:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru08/picture_expo_atomium.jpg)*The amazing structure gleaming in the bright sunlight was a much better fit four years ago, when GP Brussels was dominated by Darksteel's artifact power.*
+![](https://i.ormos.uk/ac/63/ac635c7057fa1dd2e140b52652c4035aa0829c457b3a6655a4eaa76e43cfff5f.jpg)*The amazing structure gleaming in the bright sunlight was a much better fit four years ago, when GP Brussels was dominated by Darksteel's artifact power.*

@@ -117,7 +117,7 @@ Besides the connection to the subtype, Legend had another problem. When Legend w
 
 This issue came to great prominence during the *Mercadian Masques* block because the dominant deck was a deck known as the Rebel deck (making use of the Rebel mechanic—the mechanic itself wasn't named, but all the cards with the ability worked the same). The key card of the Rebel deck was a Legend named [Lin Sivvi, Defiant Hero](https://web.archive.org/web/20110509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lin+Sivvi%2C+Defiant+Hero).
 
-![Lin Sivvi, Defiant Hero](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lin+Sivvi%2C+Defiant+Hero)
+![Lin Sivvi, Defiant Hero](https://i.ormos.uk/ab/57/ab571146b8f3921aaf6a84ffe48e29b9c4bc863d1f528db109550b34ac756f4c.jpg)
 
   
 
@@ -149,7 +149,7 @@ Each year we do market research to see what players thought of the previous year
 
 The following five mechanics did not fare all that well in surveys: Echo, fading, phasing, suspend, and vanishing.
 
-<table><tbody><tr><td><div><div><img alt="Stingscourger" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stingscourger"></div></div></td><td><div><div><img alt="Blastoderm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blastoderm"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Stingscourger" src="https://i.ormos.uk/fc/12/fc123a895b53d80b9ccccb9f073fa6395f62af6f40c0e2fc56a531964ae37564.jpg"></div></div></td><td><div><div><img alt="Blastoderm" src="https://i.ormos.uk/0a/37/0a375641b71d42f2fb82ca97edefcaf902083f523378ce3f199dbc2921403867.jpg"></div></div></td></tr></tbody></table>
 
 What do these mechanics all have in common? They are what we refer to in R&D as "downside mechanics." That is, they allow a player to get a more powerful spell at a cheaper cost but at the price of something else. Maybe the creature disappears every other turn or just goes away altogether after a few turns or possibly takes multiple turns to even get to the battlefield.
 

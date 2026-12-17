@@ -85,7 +85,7 @@ render_recovery:
 ---
 B:B and Shonichide Pon were undefeated after two rounds but the teams expected nothing less than perfection. Who can blame them? Shonichide Pon features Mashashi Oiso, Katsuhiro Mori and Masahiko Morita. A few of the best Japanese players at this event. Oiso has placed in two Top 8s in the past year and just recently won Grand Prix-Boston. They didn't know it yet but they would be facing off for the first time against :B. The team of Tim Aten, Gadiel Szliefer and John Pelcak won the Team Grand Prix in Chicago and finished in 7th at Pro Tour Seattle.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/fm3_b.jpg"></div><div><i>:B grabbed for colors during their deckbuild.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/2b/78/2b78e8b924e9f5845d6faca02b2931d0a30e07213c231ff42415fb18f9a9a803.jpg"></div><div><i>:B grabbed for colors during their deckbuild.</i></div></td></tr></tbody></table>
 
 During deckbuilding, the Americans started off by each grabbing a color. Aten took the blue cards, Szliefer the white cards, and Pelcak the black cards. Pelcak was none too happy when his teammates started talking about Dampen Thought making a threat into the air.
 
@@ -107,7 +107,7 @@ In the other matchups Gadiel Szleifer black-green deck played versus Katsuhiro M
 
 Aten played a second-turn Samurai of the Pale Curtain to shut down the Goblin Cohort that Oiso had played on turn 1. Bushido is a very strong combat ability, and Oiso would need to clear Aten's creatures out of the way in order for his beaters to get through.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/fm3_oiso.jpg"></div><div><i>Masashi Oiso got mileage from his Honden-Frostwielder combo.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b5/56/b55677453433a155e4217c03584926f98dbd3e354b81300eeb9d79223f1c8b99.jpg"></div><div><i>Masashi Oiso got mileage from his Honden-Frostwielder combo.</i></div></td></tr></tbody></table>
 
 Oiso thought for a minute on the second turn but didn't end up playing anything. Aten attacked for 2 and played a River Kaijin. Honden of Infinite Rage came down for Oiso but his lone Goblin Cohort had yet to find a buddy.
 
@@ -126,7 +126,7 @@ In the other matches, Morita had out two Waxmane Baku to tap down Pelcak's entir
 
 Aten led with a Kitsune Diviner followed by a Soratami Cloudskater. Oiso played a Kami of Hunt and a Gnarled Mass while Aten played a Moonlit Strider. The Kitsune Diviner was doing good work for Aten as he kept the green force of Oiso's at bay. A Kitsune Blademaster on Aten's side helped big time versus red-green. Oiso didn't play anything on his fifth turn. Did the Japanese champion have a trick up his sleeve?
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/fm3_aten.jpg"></div><div><i>Aten fought back in Game 2 to even the match.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b1/53/b153423869ec0fd91c61ffa2747614abb846551f9ce0429e27b906fa21b6ac74.jpg"></div><div><i>Aten fought back in Game 2 to even the match.</i></div></td></tr></tbody></table>
 
 After Aten attacked for three and played a Samurai of the Pale Curtain, Oiso revealed a First Volley he had been holding, but Aten used his Moonlit Strider to protect the little Diviner that was under assault.
 

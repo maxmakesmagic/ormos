@@ -44,7 +44,7 @@ archive_source:
   sha256: 21ae24b174d7c6b23253a1d8d315b721fd3345dfd09b135314f2a91f01e2bb0e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a911.jpg)
+![](https://i.ormos.uk/0d/45/0d453d85387a3b48abf8f2cd028c62ccf84d8cb9db6e9a504d8f97594e45ccd0.jpg)
 
 Both Pierre Malherbaud and Mattias Jorstedt are experienced Pro Tour players but day two hasn't been too kind to both of them as both started with a loss, putting them both on 7-2.
 
@@ -62,7 +62,7 @@ Malherbaud 1-0 Jorstedt
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a912.jpg)
+![](https://i.ormos.uk/38/25/382567c4c184d89f1728aaf4ff0170fefc102eff14821eda109e9e6e854d2655.jpg)
 
 Mattias started off with his own [Taunting Elf](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf), and a turn three Morph. Pierre answered with a [Severed Legion](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion) and decided not to block. Mattias increased his ground force with a [Barkhide Mauler](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barkhide+Mauler) and a [Snarling Undorak](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snarling+Undorak), whereas Malherbaud could only add a [Screeching Buzzard](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Buzzard).
 
@@ -72,7 +72,7 @@ Malherbaud 1 – Jorstedt 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a913.jpg)
+![](https://i.ormos.uk/6c/dd/6cdd83ffe239a0cd2d9956a470fba0a3c4e60ae122d8c3476ba481e83b2f31cc.jpg)
 
 Jorstedt had to start the third game off with a mulligan. He started off reasonably quickly regardless, with a [Birchlore Rangers](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers) enchanted by [Crown of Vigor](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Vigor) swinging in on the second turn.
 

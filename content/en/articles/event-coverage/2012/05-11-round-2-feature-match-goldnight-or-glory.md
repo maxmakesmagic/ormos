@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm1)
 
   
 [Antonino De Rosa  
@@ -64,7 +64,7 @@ Gabriel Nassif
 Elie Pichon  
 (Reanimator)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/ptphi11/arrowr.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm3)
 
   
 [Sam Black  
@@ -75,7 +75,7 @@ It was a showdown between two faces of French *Magic* in the second round of Pro
 
 For this event, Nassif's longtime super-team (what else would you call a group that features Nassif, Finkel and Kai?) are flying under the banner of Star City Games as team SCG Black. They've put together a White-Blue-Red control deck that draws on the power of [Desperate Ravings](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ravings) and boasts a comprehensive removal suite. Pichon is playing a strange concoction that aims to exploit a number of utility humans, fill the graveyard, and then get them all back with [Angel of Glory's Rise](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Glory%27s+Rise).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r2_nassif_vs_pichon.jpg)
+![](https://i.ormos.uk/a5/3b/a53bed42008b2c490a744434494913cc0e9bb56cf0facffd52f9e48c486a0b9d.jpg)
 
 *[Blade of Goldnight](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+240034), or [Glory's Rise](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory%27s+Rise)? Both Gabriel Nassif and Elie Pichon are packing game-altering Angels in their respective decks.*
 
@@ -91,7 +91,7 @@ Pichon tried to build a presence on the board, but it just wasn't happening. Whe
 
 With a [Cavern of Souls](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls) on Angels, Pichon flipped the script by casting [Angel of Glory's Rise](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Glory%27s+Rise). Suddenly his board was jammed with an 8/8 [Champion of the Parish](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish), an even bigger [Geist-Honored Monk](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist-Honored+Monk), and two [Fiend Hunter](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter)s for Nassif's creatures.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r2_pichon.jpg)
+![](https://i.ormos.uk/7e/26/7e26a399634c8e5b2a55209090e220f993e61826c22f572ac6e4b881fc5b3c1d.jpg)
 
 *[Angel of Glory's Rise](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Glory%27s+Rise) reversed the roles in Pichon's favor.*
 
@@ -99,7 +99,7 @@ Nassif drew, looted, then drew two off Tamiyo in desperation. Still, he could no
 
 He untapped, froze the [Geist-Honored Monk](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist-Honored+Monk), and got back his [Fettergeist](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fettergeist) with Pillar of Fire on the other [Fiend Hunter](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter). He was once again safe, albeit uneasily. For a few turns they played draw-go. Of course, that was tilted horribly in Nassif's favor thanks to a pair of [Desolate Lighthouse](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolate+Lighthouse)s. An [Unburial Rites](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites) from Pichon met a [Dissipate](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate) off [Desperate Ravings](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ravings). A [Huntmaster of the Fells](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) brought out another [Terminus](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r2_nassif.jpg)
+![](https://i.ormos.uk/08/66/08660fa34d8b8431d926697ed34dd12a1c45f2eab75cb741f8b4bc7b6a086c27.jpg)
 
 *[Terminus](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus): a solid answer to a deck looking to resurrect all of its Humans.*
 

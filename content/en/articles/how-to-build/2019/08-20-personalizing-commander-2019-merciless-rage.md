@@ -232,7 +232,7 @@ And you don't have to focus solely on making Anje the best commander possible. [
 
 Chainer, Nightmare Adept is a fun throwback to the original [Chainer, Dementia Master](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%2C+Dementia+Master) from *Torment.* [I had the opportunity to say a lot more about the new Chainer previewing it](/en/articles/card-preview/2019/08-08-the-stuff-of-nightmares), but the main thrust of what you can do is playing creatures from your graveyard for fun and profit. Even better, if you discard a creature card to Chainer, you can use that ability to cast it from the graveyard instead and add haste to almost anything in your arsenal.
 
-*   [![Buried Alive](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Buried+Alive)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive)
+*   [![Buried Alive](https://i.ormos.uk/a3/0e/a30e872f7c6522e339f35b2b73986b01f9bd65e81fa72ba68b99266572f1dcbb.jpg)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive)
 *   [![Animate Dead](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Animate+Dead)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead)
 *   [![Archfiend of Ifnir](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archfiend+of+Ifnir)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archfiend+of+Ifnir)
 *   [![Last One Standing](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+One+Standing)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+One+Standing)
@@ -251,8 +251,8 @@ Chainer plays well with setting up your graveyard, like with [Buried Alive](http
 Greven, Predator Captain is a divergent commander from the other two in the deck. Instead of bringing creatures back or enabling madness, Greven wants to cash in a creature for cards and pumping itself up. While he can certain become an impressive attacker, it's the ability to draw a pile of cards that makes him appealing to play with.
 
 *   [![Lightning Skelemental](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Skelemental)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Skelemental)
-*   [![Ball Lightning](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ball+Lightning)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning)
-*   [![Ichorid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ichorid)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid)
+*   [![Ball Lightning](https://i.ormos.uk/6f/36/6f368c542dab242a49ebb6f6cd35ab0a911284a9a51f901662c4eb82793038e8.jpg)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning)
+*   [![Ichorid](https://i.ormos.uk/34/b9/34b9418b597e384cab8371b8c23a24971ed9e0d88876027f964426ba89775834.jpg)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid)
 *   [![Combat Celebrant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Combat+Celebrant)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Combat+Celebrant)
 *   [![Act of Treason](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Act+of+Treason)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason)
 *   [![Filth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Filth)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filth)
@@ -270,10 +270,10 @@ Choosing the final commander for your deck is just the first step to identifying
 
 *   [![Talisman of Indulgence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Indulgence)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Indulgence)
 *   [![Rakdos Signet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Signet)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Signet)
-*   [![Wayfarer's Bauble](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble)
-*   [![Lightning Greaves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Greaves)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves)
+*   [![Wayfarer's Bauble](https://i.ormos.uk/9a/f5/9af57b15d91aa9927ffc562ca984a5c39f2c13794349163616c8d34bcf7af4bf.jpg)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble)
+*   [![Lightning Greaves](https://i.ormos.uk/70/92/7092c5139b3afa706298d11f37203dbf350cd97926b60965d39ef7bab4f7f234.jpg)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves)
 *   [![Swiftfoot Boots](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swiftfoot+Boots)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swiftfoot+Boots)
-*   [![Vedalken Orrery](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Orrery)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Orrery)
+*   [![Vedalken Orrery](https://i.ormos.uk/e6/91/e6914d9fc0a6bf4cc4fa8a6bb91432f0bc49eb91039683d4be703c0e0b3f31ef.jpg)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Orrery)
 *   [![Bolas's Citadel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bolas%27s+Citadel)](https://web.archive.org/web/20190820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bolas%27s+Citadel)
 
 Popular artifacts for mana, Equipment, and value are an easy way to smooth out playing the deck:

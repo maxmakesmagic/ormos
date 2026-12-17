@@ -86,7 +86,7 @@ render_recovery:
 ---
 * * *
 
-<figure class="card-frame"><a><img alt="Genju of the Realm" src="http://www.wizards.com/global/images/magic/general/Genju_of_the_Realm.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Genju of the Realm" src="https://i.ormos.uk/74/5c/745c7e8eddee5eba16d2fb83043e9b8512e051613026b374c8654c73473c4ae4.jpg"></a></figure>
 
 The *Betrayers* [Genju](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/default.asp?term=genju&fields=%7Cname&format=BetrayersofKamigawa&color=All&output=summary&sort=name&first=1) are a cycle-plus-one of Enchant Lands that represent the spirits of the lands. You can read Paul Sottosanti's history of their development [here](/en/articles/latestdevelopments/2005/01-14-when-trees-attack). 
 

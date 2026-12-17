@@ -63,7 +63,7 @@ render_recovery: []
 ---
 The *Saviors of Kamigawa* sorcery **[Rally the Horde](https://web.archive.org/web/20050621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Horde)** adds a potentially enormous horde of angry Warrior tokens to your team. 
 
-![Rally the Horde](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rally+the+Horde)
+![Rally the Horde](https://i.ormos.uk/9b/1c/9b1c2419d65344b899058dbf13b30830c9b37bd3a1096536ef3d60a9aa96b8c5.jpg)
 
 Notice who's doing the rallying in that art -- it's [Godo, Bandit Warlord](https://web.archive.org/web/20050621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godo%252C%2BBandit%2BWarlord) (also illustrated by Paolo Parente), riding his water-buffalo-like beast and brandishing [Tenza, Godo's Maul](https://web.archive.org/web/20050621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tenza%252C%2BGodo%2527s%2BMaul) (*also* illustrated by Parente):
 

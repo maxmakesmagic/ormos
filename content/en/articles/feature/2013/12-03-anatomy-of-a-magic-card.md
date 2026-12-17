@@ -70,7 +70,7 @@ At the right of the top line is what we call the mana cost. This is a set of num
 
 In order to cast this beastie, you need to generate two red mana plus six generic mana. When it comes to "generic mana" that means you can use mana of any color for that part.
 
-![](http://archive.wizards.com/magic/images/academy/2_cost.jpg)
+![](https://i.ormos.uk/38/b3/38b3360d09039a07d443df60dbc6a1217b63b727709b2eaf31660adc82a20839.jpg)
 
 With that in mind, this is a good place to introduce the idea of converted mana cost or CMC. Converted mana cost is simply the sum total of all the mana a card costs, regardless of what *kind* of mana we're talking about. In order to figure out the CMC of the Colossus, you would take 2 red and add it to the 6 generic for a total of 8. Just add all the mana needed and get a total. Simple, no?
 
@@ -88,7 +88,7 @@ Lastly, note that "mana cost" was originally called "casting cost" up until the 
 
 ### Type Line
 
-![](http://archive.wizards.com/magic/images/academy/2_type.jpg)
+![](https://i.ormos.uk/60/cb/60cbcf47072ddffd9ab3f3b168fa1394a2cce9e28af774b7cbb44f2e5079df8c.jpg)
 
 This area shows you what kind of card you're dealing with. There are six basic types of cards: lands, creatures, enchantments, artifacts, instants, and sorceries. This line can also contain more specific information. If we're talking about a creature card, this is where you'll find out what kind of creature you're dealing with (Goblin, Dragon, etc), for example.
 
@@ -96,7 +96,7 @@ This line gets more advanced than we're going to deal with for now, but the good
 
 ### Expansion Symbol
 
-![](http://archive.wizards.com/magic/images/academy/2_expansion.jpg) On the right of the type line is the expansion symbol, which is a piece of information that tells you what set this particular card was printed in. It also tells you the rarity of the card. Gold stands for rare, silver for uncommon, and a black expansion symbol means it's a common card.
+![](https://i.ormos.uk/ad/fb/adfba72c7a35f30a997052f1ff0dd125eed5b8b0feb7ae60e365ba2a6c0fa42e.jpg) On the right of the type line is the expansion symbol, which is a piece of information that tells you what set this particular card was printed in. It also tells you the rarity of the card. Gold stands for rare, silver for uncommon, and a black expansion symbol means it's a common card.
 
 So, based on that you know our Colossus friend here comes from the *Ninth Edition* core set (the symbol), and that he's a rare card (the gold color).More information about cards can be found in our [giant-yet-easily-searchable card database Gatherer](https://web.archive.org/web/20131203000000/http://gatherer.wizards.com/). To learn more about **Magic's** various sets, try clicking on the word "[Products](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Default.asp?x=magic/products/cardsets)" from the navigation bar on the right of the page. That takes you to the **Magic** Products page, which lists all the sets ever printed, in order, including their name and expansion symbol. Click on any of the sets from there and you'll get all kinds of detailed information about that specific set. This is actually one of the highest trafficked areas on the site after the articles, so it's a great section to know about as you learn more about the game.
 
@@ -118,23 +118,23 @@ Finally, some bonus info if you're feeling like picking up some extra credit on 
 *   **Flavor Text**
      On most cards, you will see a section of italicized text below the ability text that tells a small story or gives you a quote that might reference the card. This is what we call flavor text. Flavor text is a chance to fill you in on the back-story of the game by telling you a little snippet or story about the card and how it fits into the world of **Magic**.
 
-    ![](http://archive.wizards.com/magic/images/academy/2_scimitarflavor.jpg)
+    ![](https://i.ormos.uk/ef/f0/eff04c8262087049283fe08822ab7f9210244506dde5f09eef89fe167ba9d372.jpg)
 
     Or, maybe it's a chance to slip in some humor.
 
-    ![](http://archive.wizards.com/magic/images/academy/2_werebearflavor.jpg)
+    ![](https://i.ormos.uk/a7/ca/a7ca8545feb4e69292621f9eef0380ff72e40a99b835819fcd7fca4d55e96742.jpg)
 
     Flavor text doesn't have an in-game impact and is occasionally left off entirely when ability text takes up too much space, but it's another element that adds depth to the game of **Magic**. The Creative Team in R&D works hard to create a meaningful world that goes beyond just how the cards play, and there's even [a category of player that loves **Magic** cards more for their art and flavor](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Default.asp?x=mtgcom/daily/mc18) than what they actually do in the game. To learn more about the flavor side of **Magic**, try Matt Cavotta's column [Taste the Magic](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Default.asp?x=mtgcom/columnarchive&column=TastetheMagic), where you'll get an exclusive weekly look into the fruits of **Magic's** Creative Team and the worlds they build for these cards to live in.
 
 ### Artist Info
 
-![](http://archive.wizards.com/magic/images/academy/2_artist.jpg)
+![](https://i.ormos.uk/fa/af/faafcb10ded01badd0afe741005e5807c4e1ebe952733ed5b3fb2c9ce9c13c68.jpg)
 
 Just below the text box on the left hand side is the name of the artist who did the art on the card. **Magic**'s art has always been one of its most striking features and has only gotten better since the game started back in 1993. Given the incredible level it's at now, Magic sports some of the coolest fantasy images available anywhere.
 
 ### Collector's Number
 
-![](http://archive.wizards.com/magic/images/academy/2_number.jpg)
+![](https://i.ormos.uk/f6/2d/f62d872b2e4a6a01244a78e8b9c4c3493126ed3b853fc0035b54ed1b3c072b2f.jpg)
 
 In very tiny text just above the bottom border of the card, you will typically see a trademark symbol plus some dates, the words Wizards of the Coast, and then some more numbers and or letters. Most of that stuff is just copyright info, but the information to the right of that line is what is known as the collector number, and it tells you where the card falls in the set, should you wish to organize your collection in that fashion. Much to my wife's chagrin, I tend to organize my collection via the "tossing the cards in whatever box happens to be nearby" method, which is not recommended.
 
@@ -146,7 +146,7 @@ The number on the right is the toughness of the creature. Toughness is how much 
 
 As I write this, the cards of *Coldsnap* have recently been revealed, which includes a card that can create a token that weighs in at an astounding 20/20, making it bigger than George Foreman and all of his kids combined. Wizards actually printed a special card that could be used for the token, which is being given away for free [this weekend at the *Coldsnap* release events](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Default.asp?x=mtgcom/release/Coldsnap).
 
-![](http://archive.wizards.com/magic/images/tournamentcenter/2006/maritlagetoken.jpg)
+![](https://i.ormos.uk/31/57/3157ab844749166b6cf4ca06a088095a0563ded6b007d020a744b18b24c62be8.jpg)
 
 ### Card Border
 

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 The goal of the Lexicon is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "[Drooling Groodion](https://web.archive.org/web/20051005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drooling%2BGroodion)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Ravnica: City of Guilds* cards.
 
-![Cloudstone Curio](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudstone+Curio)
+![Cloudstone Curio](https://i.ormos.uk/f8/69/f869a8798bbec894e20c357dff89fca4e6fae2122d2cb6d0608df428b0bb1519.jpg)
 
 **cu·ri·o**  
 *noun* 
@@ -79,7 +79,7 @@ The goal of the Lexicon is to teach players the meanings of some of the more obs
 2.  Very big; huge: *has a cyclopean ego.*
 3.  Of or constituting a primitive style of masonry characterized by the use of massive stones of irregular shape and size.
 
-![Selesnya Evangel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Evangel)
+![Selesnya Evangel](https://i.ormos.uk/60/04/600489b798c27ddd9bb706525e55d52ed208c4eccda84e7f29c51b78e3592571.jpg)
 
 **e·van·gel**  
 *noun* 

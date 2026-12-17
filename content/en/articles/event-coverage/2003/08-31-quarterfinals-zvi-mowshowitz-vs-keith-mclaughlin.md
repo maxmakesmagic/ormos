@@ -57,7 +57,7 @@ Keith, we can't tell you anything about, because we don't know anything about hi
 
 The goblins hit the table fast and furious. Sledder from Zvi, Prospector from Keith. [Sparksmith](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) from Zvi. Keith killed the [Sparksmith](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) with a [Volcanic Hammer](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) and the action continued at a furious pace.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl03/a894.jpg)
+![](https://i.ormos.uk/06/d5/06d5f378582a69125221d612b7b20876179a60afd666085ab5b23e0041aa57a5.jpg)
 
 The players were down to fourteen life each when Keith dropped a land and used it to cast [Blistering Firecat](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Firecat), sending the Firecat into the Red Zone and cutting Zvi's life total in half.
 

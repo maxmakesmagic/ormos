@@ -120,7 +120,7 @@ One card that is definitely noteworthy (especially for [Exploration](https://web
 
  
 
-![Firestorm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firestorm)
+![Firestorm](https://i.ormos.uk/ba/97/ba975cffdc24ed6537e727e969ef2ad559c540874c01588d8cac80a0d2428e03.jpg)
 
 Every turn, you get all kinds of cards… and then lose them.
 

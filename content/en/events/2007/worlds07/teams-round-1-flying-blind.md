@@ -79,7 +79,7 @@ render_recovery:
 ---
 The first half of this Austria-Israel match was full of familiar faces: Helmut Summersberger and Thomas Preyer, Pro Tour regulars, and Top 8er Uri Peleg, who was joined by teammate Eviatar Olpiner. They were joined at the top table by teams from Japan and the Netherlands.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r17_Austria_Israel.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Austria's Helmut Summersberger and Thomas Preyer confront Israel's Uri Peleg and Eviatar Olpiner.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f8/9b/f89bcbea7382a99840beb7b773e01450be687919e77e4c1c89ea0dd580c5dc8c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Austria's Helmut Summersberger and Thomas Preyer confront Israel's Uri Peleg and Eviatar Olpiner.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The draft seemed to go smoothly for both teams. Midway through pack 2, Preyer pointed out a wealth of Kithkin cards coming their way and moved to a white-based aggro deck to complement their blue control. Black was the natural pair there, giving the control deck some removal, and Preyer advocated Quill-Slinger Boggarts to turn late-game Kithkin into more damage even on a snarled board.
 

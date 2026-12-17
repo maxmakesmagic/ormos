@@ -90,7 +90,7 @@ Following the World Championship, Jensen reminded the world why the likes of Jon
 
 "William Jensen deserves to be in the Hall of Fame, there's no way around that statement," said Turtenwald of his teammate's record-breaking season that would see Jensen make the Top 8 of a GP eight times and culminated in his fifth PT Top 8. "The best players to ever play the game have been saying it for ages and now Huey has silenced all the critics. He is one of the current best in the world and undeniably one of the best in history."
 
-![](http://archive.wizards.com/mtg/images/daily/events/gptor13/jensen_top8.jpg)
+![](https://i.ormos.uk/ea/78/ea78552e7c10e79777421920ee96be0383a904e8a2f06a7f902fb24228cbecb4.jpg)
 
 *William Jensen*
 

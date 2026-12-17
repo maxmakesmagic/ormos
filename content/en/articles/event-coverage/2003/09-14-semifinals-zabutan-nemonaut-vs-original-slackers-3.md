@@ -59,7 +59,7 @@ The game continued to unfold with Turian on the back foot. His turn 4 play of [N
 
 "I'll just hope you miss," said the Potato. Unfortunately for Mike, Lovre's deck served up a [Branchsnap Lorian](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Branchsnap+Lorian) to fuel the Explosion, and the Husk hit the bin just before the Goon crashed into the Red Zone, sending Turian to 14. Crnobori continued to pour on the pressure after combat, playing out a land and a [Gempalm Strider](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Strider). He had a morph, the mighty 6/6 Goon, and [Gempalm Strider](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Strider) against Mike's board of one lonely facedown man.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a794.jpg)
+![](https://i.ormos.uk/cf/ce/cfce9ec69634f16f3cfe085b4e3d724fef8fec075ef0b4cef92c82e12e972c10.jpg)
 
 Turian's play was to put down a [Smokespew Invoker](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokespew+Invoker) and suit it up with [Dragon Shadow](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Shadow) before passing the turn to Crnobori, who immediately attacked with everything. Mike, knowing that he had to be rid of the Goon sooner rather than later, ran the double block, letting [Gempalm Strider](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Strider) and morph through and trading Invoker and morph for the 6/6 monster.
 
@@ -76,7 +76,7 @@ Both players kept their opening seven, and Mike opened with a turn 2 [Wretched A
 Turian in for 3 with the Anurid, morph. Go.  
  Crnobori in for 2 with his Strider, morph. Go. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a814.jpg)
+![](https://i.ormos.uk/45/12/4512160a286b6828e1a0c7314501828065d8771ce6f46d39a62183dd2e755914.jpg)
 
 Back and forth they went. Turian added a second morph to his side (with a blue mana available) and when the Swede played a pre-combat Sledder and attacked with the team, he was quick to block the Strider, revealing his morph to be [Wall of Deceit](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Deceit) after damage was on the stack. As quickly as it had arrived, the Sledder hit the bin to facilitate the survival of the 2/2 Elf. Still pouring on the pressure, Crnobori added a second morph to his side after combat and passed the turn.
 
@@ -102,7 +102,7 @@ With more mana sure to be available on the following turn, Crnobori felt more co
 
 Hoping to put some pressure on before the big monsters could get out of control, Mike cycled [Backslide](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Backslide) at end of turn and cast a [Mistform Shrieker](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Shrieker) to take the battle to the skies. He passed it back and braced himself for the Rogon assault, which was almost immediate. Turian to 14. Crnobori compounded his opponent's problems by playing a [Krosan Vorine](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Vorine) with regeneration mana up after combat.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a812.jpg)
+![](https://i.ormos.uk/bf/c2/bfc2ed68226ef5db5c4cabea4bc152455668f02f1722d26417103d901ca44777.jpg)
 
 Turian bashed for 3 in the air and played out a potentially dangerous [Tribal Golem](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Golem) (tapping all his mana), but when the Swede made the correct provoke play with his Vorine to kill off the Shrieker, denying the Golem access to the Zombie creature type (and thus, regeneration against the Rogon), things were looking dire for the former Team Pro Tour Champion. Turian went to 8, and Crnobori continued to be relentless, tapping out to play a morph after combat.
 

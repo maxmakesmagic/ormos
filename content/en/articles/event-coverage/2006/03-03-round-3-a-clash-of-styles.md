@@ -44,7 +44,7 @@ archive_source:
   sha256: 5e7da5626492a9c28f1a77d48bfedc756000dac4b532346442c56b203d134ec9
 render_recovery: []
 ---
-Sam Gomersall is fresh off of a Grand Prix victory in *Ravnica* Limited, but will freely admit to you that Constructed is not where his strengths lie. He's hoping that the last three weeks spent having fun (and testing) in the sun here in Hawaii will change his luck and result in a stellar finish. He's looking to his Zoo deck sporting maindeck [Flames of the Blood Hand](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Blood+Hand) to do it for him. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm3_goodmangomersall.jpg)*Gomersall's Zoo faced off against Goodman's black-white Attrition*
+Sam Gomersall is fresh off of a Grand Prix victory in *Ravnica* Limited, but will freely admit to you that Constructed is not where his strengths lie. He's hoping that the last three weeks spent having fun (and testing) in the sun here in Hawaii will change his luck and result in a stellar finish. He's looking to his Zoo deck sporting maindeck [Flames of the Blood Hand](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Blood+Hand) to do it for him. ![](https://i.ormos.uk/ad/a0/ada00f4144e5f931e52ad29991935b18a14bc8031da9f9fe20102953ba81218d.jpg)*Gomersall's Zoo faced off against Goodman's black-white Attrition*
 
 Sitting across from Sam is youthful Kyle Goodman, a player who has the exact opposite strengths of Mr. Gomersall. Kyle has never done particularly well in Limited, but can consistently be found lurking at the top of the standings at practically every event he attends.
 
@@ -60,7 +60,7 @@ Goodman 1 - Gomersall 0
 
 ### Game 2
 
-![Ghost Council of Orzhova](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghost+Council+of+Orzhova)
+![Ghost Council of Orzhova](https://i.ormos.uk/36/f0/36f05680c46723095e5d18038e1dcdecd730723164bbabf534d408e403745b19.jpg)
 
 Gomersall had a much better start in Game 2, casting a pair of [Kird Ape](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape)s on the first two turns of the game, then [Burning-Tree Shaman](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Shaman) on turn three. For his part, Goodman cast [Dark Confidant](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), [Shrieking Grotesque](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Grotesque), and then [Ghost Council of Orzhova](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova), giving his deck enough early action to match Zoo - an impressive feat.
 

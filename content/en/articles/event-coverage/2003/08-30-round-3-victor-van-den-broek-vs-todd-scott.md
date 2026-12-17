@@ -76,7 +76,7 @@ A [Gempalm Incinerator](https://web.archive.org/web/20030830000000/https://gathe
 
 The turn came back to Victor and he played the [Patriarch's Bidding](https://web.archive.org/web/20030830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Bidding). No [Mana Leak](https://web.archive.org/web/20030830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) from Todd, and the army of goblins returned from the graveyard. Todd looked at the table seemingly without worry. A [Moment's Peace](https://web.archive.org/web/20030830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace) prevented all the damage the goblins might have done, then during the end step Todd cast [Renewed Faith](https://web.archive.org/web/20030830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith), getting himself back six life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl03/a965.jpg)
+![](https://i.ormos.uk/af/1b/af1bd40f1835707bae1ed4610674265e4d548d341b443579994bca4e762d3129.jpg)
 
 "Wake," he announced on his turn, setting the enchantment on the table. The Wake was followed up with [Wrath of God](https://web.archive.org/web/20030830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), his second, and Victor had a table devoid of his goblin army. 
 

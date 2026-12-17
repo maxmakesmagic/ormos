@@ -44,7 +44,7 @@ archive_source:
   sha256: 8f0989484e783bef054485bf687dcf3d6d996814c8849c0d855fe9b9cc940f51
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/911.jpg)*Ryoma Shiozu vs. Masaya Mori*
+![](https://i.ormos.uk/cb/98/cb98488e841044da2d2bba92bbce8434ae6624c1daa31508ba1486e85fd0c0ac.jpg)*Ryoma Shiozu vs. Masaya Mori*
 
 Masaya Mori's name has always been mentioned on the short list of Japan's elite players. While his name is often confused with Katsuhiro "Rookie of the Year" Mori, Masaya is the only person to have won back-to-back Continental Championships. His rapid deliberation and blinding play speed add to his vaunted reputation. Today Mori is running the popular Domain deck, running 3 Hippos and Mystic Snakes in addition to the standard countermagic.
 
@@ -56,7 +56,7 @@ Unlike most control versus control matchups, the action continued to flare up. W
 
 Just as misery begets misery, Shiozu blasted Mori for 4 and acquired another Bolt. Mori blew up the world with a Global Ruin and brought out the Purple Hippo of Certain Doom (Questing Phelddagrif) and dropped a Sunscape Familiar to keep Shiozu honest. However, Shiozu's little Shivan Zombie that could ghosted its way through the defense and an Undermine was just enough to save the Zombie's boss.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/912.jpg)*Masaya Mori*
+![](https://i.ormos.uk/3f/43/3f43c09a11b06dd992e60ec76adaf132c79cf53e49def466f4ffc57ff5cd2ab0.jpg)*Masaya Mori*
 
 Mori started Game 2 in a bombastic fashion by playing land after land after land to intimidate the opponent. He stalled on turn 4, and Shiozu capitalized on Mori's dry spell by throwing out an Addle. Shiozu named Green and chose a Harrow over Mystic Snake. The two then resumed their pulse-pounding land dropping. 
 
@@ -66,7 +66,7 @@ At the end of the next turn, Mori played a Reviving Vapors, only to turn over th
 
 And then Shiozu found himself up the creek without a paddle. Mori played Overgrown Estate, much to the befuddlement of Shiozu. Shiozu Voided for 3 and failed to find anything. A Questing Phelddagrif was drafted into Mori's slowly building army, and when it was given pro-black and red to slip past the Nightscape Familiar, Shiozu had the temerity to Ice the purple adversary.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/913.jpg)*Ryoma Shiozu*
+![](https://i.ormos.uk/5b/d7/5bd77f3968e177a81af24c4227a5d48ec33c5491926181dc33b312f841771295.jpg)*Ryoma Shiozu*
 
 Mori could handle anything that Shiozu could dish out, however, and the game seemed to have slipped entirely out of Shiozu's grasp. A Void for 4 killed the green Hippo and Mystic Snake, but a Thornscape Battlemage remained to crash into Shiozu's Familiar. A Shiozu Fact Or Fiction then turned over an Obliterate which he took along with an island and Gainsay. Shiozu blew the world up, and started to return the land situation to normal. An Addle for Green took out Mori's Harrow, so Mori decided to settle for a Fertile Ground.
 

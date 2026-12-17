@@ -44,7 +44,7 @@ archive_source:
   sha256: 1d6f5f1804056dd6139e6c92dac06032fbca148a781887b031bf06fff53e21a9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/912.jpg)*Nicolaï Herzog*
+![](https://i.ormos.uk/cc/e8/cce8edd88f59a902da3c38abebcc905b5784c26e886124f42e03ebd88cbb2eaa.jpg)*Nicolaï Herzog*
 
 ### Game 1
 
@@ -76,7 +76,7 @@ Nicolaï Herzog 1 - Gabor Papp 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/915.jpg)*Gabor Papp*
+![](https://i.ormos.uk/8b/93/8b9388c678789f08804f3532defe919f708aac34c93e70f9009020fce30771e6.jpg)*Gabor Papp*
 
 Unlike the first game, Nicolaï let Gabor go first here. This seemed like a sensible thing to do since Gabor's deck was not particularly fast and Herzog had a lot of reactive cards in any case.
 

@@ -261,7 +261,7 @@ Devil's Knowledge
 Sorcery  
 Until end of turn, set your hand aside. You may play any card in your graveyard as if it were in your hand. Any card put in your graveyard is removed from the game instead.
 
-![Yawgmoth's Will](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth%27s+Will)
+![Yawgmoth's Will](https://i.ormos.uk/96/cd/96cd3b02dc70b36df37841b6bffec0ae3c7ba134fee7f35b9b74dc91265ef0e0.jpg)
 
  
 

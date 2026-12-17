@@ -44,7 +44,7 @@ archive_source:
   sha256: 43f1d91edbef1a7e527313859175ca7083650694d2215143d1573f53ef37f38b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a910.jpg)
+![](https://i.ormos.uk/6f/2d/6f2dde936c6786db80fe3a4ee9c2fec2808a9d0915f4f5269ece99302d659e82.jpg)
 
 At 6-2 at this point these two can't real afford extra slip-ups. Although this is not a do-or-die round the loser will almost certainly need to ace the remaining rounds.
 
@@ -60,7 +60,7 @@ Tomcani knew he had to move before Anton's creatures started pouring in. He play
 
 [Carbonize](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carbonize) took the Squad totally out of the picture and [Extra Arms](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extra+Arms) gave the Brawler some extra skills. The Elite-Stinger team went to work as Anton Jonsson worked to control of the Red Zone.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a912.jpg)
+![](https://i.ormos.uk/c6/b8/c6b8ff2d7bc8239f422091e501b4ec6d995b6f3b30cc82523cc6bf9fa40891ea.jpg)
 
 It seemed Tomcani was out of it. His opponent had just laid out Crowd's Favorite and the Elite-Stinger combo was killing a creature per turn. Noticed how I wrote "It seemed"?
 
@@ -78,7 +78,7 @@ Tomcani unmorphed [Sootfeather Flock](https://web.archive.org/web/20030705000000
 
 The Slovakian had six creatures, Jonsson had four blockers and eight mana (six untapped when the fourth blocker came into play). Tomcani seemed a bit surprised when Jonsson decided not to tap anyone on the following attack.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a911.jpg)
+![](https://i.ormos.uk/06/81/068192fc213be2ddae25f6d40eb0c8b65d5add35916adeeeb86aaf5199a7db18.jpg)
 
 He redid the math a couple of times, stared at the two cards in Jonsson's hand and attacked with only two creatures. [Cloudreach Cavalry](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudreach+Cavalry) took out the flock and Jonsson fell to seven (from [Gluttonous Zombie](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gluttonous+Zombie)).
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 197418737bca09da451b3245651e2ce0a4b29ddfede714e62345cd72d110cf1d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm16_1.jpg)
+![](https://i.ormos.uk/8f/84/8f849ac1583e087683b9d730f745007f874ef8fea3be040b6d7bf163f8ce3e0b.jpg)
 
 Janpiam was born Dutch but grew up in Germany, and now lives in England. Adam is an Australian who's also moved to England - he's been here for a year now. Kamman needs one win in the next two rounds to make top-eight, while Adam must win this round
 
@@ -86,7 +86,7 @@ Kamman dropped Adam to 13 with the Spy and the Stinger, and made a [Pyrite Spell
 
 Kamman dropped Adam to ten, and made a [Quicksilver Behemoth](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Behemoth). Adam laughed - he was in trouble. Adam's made another [Viridian Joiner](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Joiner), and an [Arcbound Stinger](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Stinger) of his own.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm16_2.jpg)
+![](https://i.ormos.uk/dc/f2/dcf20d217c866cffcdd7d6f0e562c1c549625c10056de8e3aeb4b69ce95a18ff.jpg)
 
 Kamman played a two-mana [Thoughtcast](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast), and elected to save the [Pyrite Spellbomb](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb), just sending in the Spy, which took Adam to eight. Adam played a [Tangle Golem](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem) on his turn, but Kamman had an [Annul](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul) ready. Kamman attacked again, the Stinger too this time. Adam engaged in the skies, but Kamman played Scale of Chiss-Gloria to save his Stinger. Adam was at six, as Kamman played a [Myr Enforcer](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) and passed the turn.
 

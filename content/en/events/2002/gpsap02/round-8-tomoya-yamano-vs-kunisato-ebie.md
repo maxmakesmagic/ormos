@@ -74,7 +74,7 @@ render_recovery:
   - Grizzly Fate
   occurrences: 28
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsap02/a966.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kunisato Ebie</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c9/4f/c94f922c31e968d01e91fd452d94b5ac4965796d0083efc79cf52ceb12013140.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kunisato Ebie</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Grand Prix are usually the undercard player's first brush with greatness. Today, both Tomoya Yamano and Kunisato Ebie are in search of that glory, and are doing a fine job of it. Both stand at 7-0, looking to complete the perfect day. Ebie is with mono-black control. Yamano is running blue-green madness.
 

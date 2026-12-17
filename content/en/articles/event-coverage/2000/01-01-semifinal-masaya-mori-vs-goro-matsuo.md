@@ -46,11 +46,11 @@ render_recovery: []
 ---
 Two years ago, Goro Matsuo was a well-known player who would have been recognized by any player, a position now occupied by Masaya Mori. Many people had their eyes on this matchup, not only because it would determine who advanced to the Finals, but because it represented a battle between two generations of players respected for their play skill. Although any other player would have been apprehensive about taking on a two-time Continental Champion, when asked about his feelings before the match, displaying his characteristic nonchalance, all Matsuo had to say is "I haven't been keeping up on what's happening lately...Who exactly is Masaya Mori again, anyway?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JPNAT01/314F.jpg)
+![](https://i.ormos.uk/4d/91/4d919818e5d6e29faa744325aaf9ff355d782f63b301538c3f728ef459493883.jpg)
 
 Having played Fires decks throughout the Standard portion of the tournament, Mori know the routine: kill the mana creatures, and make sure a Fires doesn't hit the table. He followed this rule, eliminating Matsuo's first turn Llanowar Elf with an Assault and Duressing away a Fires. However, the Duress revealed a Rith waiting in Matsuo's hand, forcing Mori to hold onto a Terminate. Seeing Mori's reaction to the Rith and betting that he would hold onto any removal he had waiting for the dragon, Matsuo played a Yavimaya Barbarian and began swinging. Mori tried to stabilize by playing a Plague Spitter, only to have it taken out by a Flametongue Kavu. Unable to draw anything but land, Mori soon dropped under repeated hits from the Barbarian and Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JPNAT01/317F.jpg)
+![](https://i.ormos.uk/12/a5/12a5e892fc756012be517c42704ffaba387b59ca673447ad5f62975fb52c731d.jpg)
 
 Matsuo was forced to mulligan at the start of the second game, only to pull a land-only hand. Deciding to keep his hand, he drew and played two Elves on successive turns only to have one Terminated by Mori, who followed with a Pyre Zombie. When Matsuo played Flametongue Kavu, killing the Zombie, Mori was faced with a choice on his next turn: use Assault to kill the Kavu, or the remaining Elf. After thinking for a while, Mori chose to remove the Elf, presumably in the hopes of preventing Matsuo from getting enough mana to play a Burst or a Dragon. 
 

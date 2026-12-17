@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a946.jpg)*David Jafari vs. Oyvind Odegaard*
+![](https://i.ormos.uk/ba/43/ba436b793cc5bc3b609313cacab8e98fdb5988f9cce79a40f4702b404164f012.jpg)*David Jafari vs. Oyvind Odegaard*
 
 The winner of this match would walk away with a guaranteed $2000 payout, and the chance to play for even more. Jafari is running black/blue [Psychatog](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog), while Odegaard has green/blue/red with maindeck [Blurred Mongoose](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blurred+Mongoose). Jafari will need to contain this untargetable, uncounterable creature, and force through his [Shadowmage Infiltrators](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrators).
 
@@ -59,7 +59,7 @@ The winner of this match would walk away with a guaranteed $2000 payout, and the
 
 Odegaard started off strong with two [Blurred Mongooses](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blurred+Mongooses), but Jafari played [Shadowmage Infiltrator](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator), which stayed back on defense to hold off Odegaard's army. To make matters worse, Odegaard was stuck at three lands. Jafari played a second Finkel, but it was [Counterspell](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)ed. [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) was sent towards the Infiltrator, but Jafari saved it with [Repulse](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse). This cleared the way for the Mongooses to attack for four points of damage, and Finkel came back down on Jafari's next turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a945.jpg)*Oyvind Odegaard*
+![](https://i.ormos.uk/7d/3b/7d3b5084b89ddb5291f0f319961c0db9269ecbe8aaa27f09683e441a5c41d256.jpg)*Oyvind Odegaard*
 
 A total of three [Memory Lapses](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapses) were played by Jafari in the next few turns, setting Odegaard back even further from getting out of his mana stall. A [Nightscape Familiar](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar) showed up to hold off the Mongooses, allowing Finkel to get to work. [Thieving Magpie](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie) soon joined the team, giving Jafari a significant amount of card advantage. Jafari played [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) on end step, and a counter war resulted. A second [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) was added to the stack by Jafari, and Odegaard conceded.
 

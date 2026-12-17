@@ -65,7 +65,7 @@ Each week, we'll be offering a free desktop wallpaper using some cool Magic card
 
 This week's offering is the *Odyssey* Vampire [Stalking Bloodsucker](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Bloodsucker) by Greg Staples.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_402_pic1_en.jpg)
+![](https://i.ormos.uk/2a/e4/2ae4399fe244b20964c8fd8e3d27116267a35e77a9533e233f924f67172f052c.jpg)
 
 [1024x768](https://web.archive.org/web/20030822000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/StalkingBlood_1024x768.jpg)  
 [800x600](https://web.archive.org/web/20030822000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/StalkingBlood_800x600.jpg)

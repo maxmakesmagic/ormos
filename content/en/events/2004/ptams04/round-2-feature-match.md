@@ -85,7 +85,7 @@ render_recovery:
   - Electrostatic Bolt
   occurrences: 48
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm3_1.jpg) Mike Turian is a Pro Tour veteran with plenty of high finishes on his resume. He's done well in both Limited and Constructed, but he's especially not someone you want to play against when the format asks for forty card decks. This round he's against CMU/TOGIT teammate Antonio De Rosa, who has solid Pro Tour finishes in the past and has done extremely well on the Grand Prix circuit, but is still looking for his first Pro Tour Top 8.
+![](https://i.ormos.uk/4c/80/4c80b646ccb9e0a89f3f357851aa1d5e1105d4e550717a0c6e6acb681c40d267.jpg) Mike Turian is a Pro Tour veteran with plenty of high finishes on his resume. He's done well in both Limited and Constructed, but he's especially not someone you want to play against when the format asks for forty card decks. This round he's against CMU/TOGIT teammate Antonio De Rosa, who has solid Pro Tour finishes in the past and has done extremely well on the Grand Prix circuit, but is still looking for his first Pro Tour Top 8.
 
 Turian- "We have the best two decks at the table, and we're the two best-looking guys."  
  De Rosa- "That's true, we are the sexiest"
@@ -98,7 +98,7 @@ Just the Wagon attacked, and was handled with Altar's Light. Augur dug into Wiza
 
 "Mike Turian is thinking, that's never a good sign. Mike, just follow my theory- when you don't know what to do, just attack with everybody."
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm3_2.jpg)
+![](https://i.ormos.uk/99/65/9965fef0fed0e2a59f6c4529c6a1c20672befd6a3866e4cfd6f54814d8c89f07.jpg)
 
 Turian attacked with his fliers, not tapping the Wizard and letting it block one. This telegraphed that Mike wanted all five mana open on De Rosa's turn, showing that he probably had a trick up his sleeve. Indeed, he played another Blinding Beam, and used the Transfixer to tap the Replica. This cleared the way for another four damage, and Turian summoned Skyhunter Cub. This would prove to be too little too late, as De Rosa finally had access to all his creatures. He put them in the Red Zone, which pushed through plenty of damage to take the first game.
 
@@ -112,7 +112,7 @@ De Rosa- 1 Turian- 1
 
 Game 3-
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm3_3.jpg)
+![](https://i.ormos.uk/05/f0/05f0b0f798bd6b3e543f9bcd6fef939ba02ff162127aad35d2c8e544b3dd7152.jpg)
 
 De Rosa opened with Chromatic Sphere, and Turian with a Transfixer. Raise the Alarm and Vulshok Battlegear provided a considerable amount of threats by turn three, while De Rosa had a Grunt and a Frogmite. The Battlegear made a Soldier token 4/4, and it got through for damage while the Transfixer kept Frogmite back. Hematite Golem gave De Rosa a little more to work with, but things became far worse as Turian Arrested the Golem to clear the way for an attack, and played a Den-Guard. De Rosa was trying to keep up by attacking with the Grunt and playing Somber Hoverguard, but it seemed to be an exercise in futility- this was before Blinding Beam, which changed things from unlikely to hopeless. Electrostatic Bolt ensured the win.
 

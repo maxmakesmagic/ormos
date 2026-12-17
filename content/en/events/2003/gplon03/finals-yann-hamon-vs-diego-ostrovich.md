@@ -67,7 +67,7 @@ Diego Ostrovich 1 – Yann Hamon 0
 
 ### Game Two
 
-![](https://www.wizards.com/sideboard/images/gplon03/a840.jpg)
+![](https://i.ormos.uk/b4/74/b474b249e09e67525a63f6d031ab67939dad6010059cc0474b6459ee620fe034.jpg)
 
 Diego had to take a mulligan on the draw in game two, and things were made a lot worse as Yann had Lightning Rift on his second turn again. He cycled Slice and Dice on turn 3 to kill a Skirk Prospector, and Krosan Tusker dealt with Goblin Warchief on turn 4. Diego made Goblin Sledder and Sulfuric Vortex.
 
@@ -79,7 +79,7 @@ Diego Ostrovich 1 – Yann Hamon 1
 
 Diego burst out of the gates in the deciding game with a first turn Skirk Prospector and second turn Goblin Piledriver. Yann had a Wall of Mulch again, and without a third land Diego decided to sacrifice the Prospector to bust out a Goblin Warchief. Yann blocked the Warchief and made another Wall.
 
-![](https://www.wizards.com/sideboard/images/gplon03/a841.jpg)
+![](https://i.ormos.uk/56/e4/56e4089e70a0925c550f692d624f588e62a9c4f89ba965abf8237f06593281c4.jpg)
 
 Diego dropped a Goon and swung in with the team, Hamon opted to block just the 2/2 falling to six, and played a Ravenous Baloth. Diego wasn’t slowing down for anyone though, he had a second Goblin Goon, forcing the chump-block from Yann. He drew his card, found no answer to two Goblin Goons forthcoming, and extended his hand in congratulations
 

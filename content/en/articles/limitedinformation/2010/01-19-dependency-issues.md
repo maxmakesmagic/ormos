@@ -83,7 +83,7 @@ render_recovery:
 ---
 When you make a pick, you are (usually) taking a card that you believe will make your deck better in some way. It is important to distinguish if that card is going to make the other cards in your deck better, if it is made better because of the other cards in your deck, if it is simply a good card that helps ensure that you will be able to put together a competitive deck (such as a cheap piece of on color removal), or if it is some combination of the three.
 
-![](http://wizards.com//mtg/images/daily/li/li74_allyCross.jpg)  
+![](https://i.ormos.uk/e6/31/e631ac46fb8a9b00ae907356bb5a0c16b543ff22bf7a8acd745ada35f836f813.jpg)  
 
 On its lonesome, a [Stonework Puma](https://web.archive.org/web/20100119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonework+Puma) really won't do much for you. Sure, it can block creatures with intimidate, like [Bladetusk Boar](https://web.archive.org/web/20100119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladetusk+Boar) (which might actually turn out to be quite relevant for you), but in general it won't be very useful unless you have a number of other Allies with relevant abilities. If you do have a bunch of other Allies, then [Stonework Puma](https://web.archive.org/web/20100119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonework+Puma) will be a very valuable card for you, as it will make many of your other cards significantly better.
 
@@ -99,7 +99,7 @@ Taking an Ally in the first pack and taking an Ally in the third pack will invar
 
 You might want to note that Allies function similarly to powerful color intensive cards in this way. If you take a [Gatekeeper of Malakir](https://web.archive.org/web/20100119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gatekeeper+of+Malakir) early, you are doing so with the intention of drafting a heavy black deck, one where getting to ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) won't be much of an issue. But if you don't pick up many other black cards, then your [Gatekeeper of Malakir](https://web.archive.org/web/20100119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gatekeeper+of+Malakir) might end up in your sideboard even if you're playing black! Or, worse yet, that [Gatekeeper of Malakir](https://web.archive.org/web/20100119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gatekeeper+of+Malakir) might end up in your light black deck as a very marginal card because of your inability to cast it in a timely manner. 
 
-![](http://wizards.com//mtg/images/daily/li/li74_2Cards1.jpg)  
+![](https://i.ormos.uk/36/17/361708c49ecf37a04f1e6919b2fb03d2105763023cc045b1e0b33fa26335ca06.jpg)  
 
 However, one edge that a lot of Allies have over color intensive cards early in the draft is that even if they don't become great, they will still often be quite decent for you.
 
@@ -111,7 +111,7 @@ Milling them Softly
 
 I know that [last week](https://web.archive.org/web/20100119000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/73) was Milling Week, but if you'll bear with me, Halimar Excavator from the [Visual Spoiler](https://web.archive.org/web/20100119000000/https://magic.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/worldwake) deserves a bit of discussion.
 
-![Halimar Excavator](http://wizards.com//mtg/images/tcg/products/worldwake/6x0u2yd2p4_EN.jpg)  
+![Halimar Excavator](https://i.ormos.uk/76/e2/76e2493da558c96bb5065710d316cd8dd0e35b05f75b027310b4635cdbafe583.jpg)  
 
 Unlike [Hedron Crab](https://web.archive.org/web/20100119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab), which acts almost exclusively as a victory condition for decks that have been crafted perfectly for its inclusion, Halimar Excavator acts both as a potential victory condition on its own and as a way to enable the rest of your Allies.
 
@@ -125,7 +125,7 @@ While your Allies will typically work together throughout the game, growing toge
 
 While most Allies become quite good if you have about six or seven Allies in your deck, Halimar Excavator needs to have a lot of friends running around for its ability to become relevant.
 
-![](http://wizards.com//mtg/images/daily/li/li74_halimarExSplash.jpg)  
+![](https://i.ormos.uk/c2/28/c228adde6c8fcc06deaa90c14adbdd30f1c17442d372599d08037743fc37c7e1.jpg)  
 
 Unless you have ten or more Allies, or eight or nine including multiple Halimar Excavators, it is unlikely that you will be winning many games by decking your opponents. If you don't have a ton of other Allies, Halimar Excavators will still function as a [Stonework Puma](https://web.archive.org/web/20100119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonework+Puma) to trigger the rest of your Allies.
 
@@ -139,7 +139,7 @@ Preview!
 
 It's preview time! Click here.
 
-![Hada Freeblade](http://wizards.com//mtg/images/tcg/products/worldwake/45qsg3yr9m_EN.jpg)  
+![Hada Freeblade](https://i.ormos.uk/be/f0/bef0b8c62e96c437134cdb3777ff92ed0fe1d012477071c4b50945957491ef39.jpg)  
 
 Because you won't see any copies of Hada Freeblade until the third pack of a *Zendikar* / *Zendikar* / *Worldwake* draft you will already have a pretty good sense of how good it will be for you. If you already have five or six Allies, you can almost certainly first-pick a Hada Freeblade, as it can both create some extremely explosive starts and remain a very relevant draw later in the game. When it's working, Hada Freeblade will be a very exciting card, allowing for your Limited deck to get some Constructed-quality starts. 
 
@@ -151,7 +151,7 @@ It's definitely good if you have at least five other Allies, but it's fine if yo
 
 If your deck only has two other Allies, or three Allies with negligible abilities, Hada Freeblade probably won't have enough upside to justify including in your deck. This might change if you have a number of [Kor Skyfisher](https://web.archive.org/web/20100119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Skyfisher)s or pieces of Equipment that really want you to have one drops, but other than that you are going to want to leave your one-mana [Squire](https://web.archive.org/web/20100119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squire) in the sideboard.
 
-![](http://wizards.com//mtg/images/daily/li/li74_7vse95bieujt5.jpg)  
+![](https://i.ormos.uk/c6/4d/c64d1e32c71037f86fee24f7429c4529199b635cd62ca34cdf82f9ff9e1476ee.jpg)  
 
 Unlike Halimar Excavator, the situations where Hada Freeblade would be a speculative pick are not going to be very exciting. If you have two or three other Allies in your deck and you're presented with a Hada Freeblade early in pack 3, you probably aren't going to take it unless the rest of the pack is pretty much empty. Barring some sort of unlikely Ally avalanche, that Hada Freeblade is probably going to end up being just another marginal or even borderline unplayable card.
 
@@ -163,7 +163,7 @@ Allies during Deck Construction
 
 When you are building your Sealed Deck, you have all of your options laid out for you. At this stage of the process, you will generally have much more control over how you will build your final deck than you do during deck building in Draft (where the majority of your deck-building decisions are made while you are picking your cards). 
 
-![](http://wizards.com//mtg/images/daily/li/li74_allyCardTops.jpg)  
+![](https://i.ormos.uk/50/c1/50c16237cd3f6c36de632313f8803e616f3e0ecf31a6c668acc7ef6b222346ef.jpg)  
 
 During deck building, you have the luxury of knowing how many Allies you have, and you will be able to make decisions accordingly.
 
@@ -181,10 +181,10 @@ In [last week's article](https://web.archive.org/web/20100119000000/https://magi
 
 In Limited, unlike in Constructed, there is no limit to the number of copies of a unique card that you are allowed to play in your deck. You are allowed to play any number of the cards that you have drafted or opened in your Sealed pool, as well as any number of basic lands, so long as your deck contains a total of at least 40 cards.
 
-![](http://wizards.com//mtg/images/daily/li/li74_iofhsv5yhiihg.jpg)  
+![](https://i.ormos.uk/69/3a/693aec174e98076129b90fbf1ef04793c38922eef1e5233ca673384aa47cbf6e.jpg)  
 
 If you draft nine Hada Freeblades, then you can play nine Hada Freeblades, and you'll probably run a lot of your opponents over with them. If your Sealed pool somehow has six Halimar Excavators, then your opponents had better watch out, because some people are about to get decked.
 
 In between games, you are allowed to exchange any number of cards from your sideboard and your main deck, so long as you again end up with at least 40 cards. This does not need to be an equal exchange; all that matters is that you have a minimum of 40 cards when you present your deck. If you started with 41 cards, you are allowed to sideboard down to 40. If you started with 40 cards and your opponent's only way to win is by decking you with his or her three [Archive Trap](https://web.archive.org/web/20100119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archive+Trap)s, then you are welcome to sideboard so that your deck has fifty-two cards or even a hundred cards if you want to (note, though, that even if your opponent is playing a dedicated mill deck, you will probably want to keep your deck under 60 cards).
 
-[![](http://wizards.com//mtg/images/daily/ads/WWK_ArticleBanner_Pre.jpg)](https://web.archive.org/web/20100119000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/worldwake)
+[![](https://i.ormos.uk/a9/4d/a94d970addf8a06940d62e6102b659280c5c0d1f6887810c418e59702b7861c0.jpg)](https://web.archive.org/web/20100119000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/worldwake)

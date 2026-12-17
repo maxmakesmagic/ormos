@@ -122,7 +122,7 @@ Paying nine mana to untap [Colossus of Sardia](https://web.archive.org/web/20160
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bringer+of+the+Green+Dawn)](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bringer+of+the+Green+Dawn)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bringer+of+the+Blue+Dawn)](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bringer+of+the+Blue+Dawn)
+[![](https://i.ormos.uk/7d/f5/7df5ff99f9a64c2bc2112d7550591c8d907c7fad727521eddb726750a19d5114.jpg)](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bringer+of+the+Blue+Dawn)
 
 The Bringer of Dawn cycle also sits at nine. These creatures can be cast for relatively cheap if you pay one mana of every color. They also have a relevant ability of the color they represent. If you're unable to cast them for WUBRG, you can always take the hard route and cast them for nine.
 
@@ -150,7 +150,7 @@ Card text can't be more elegant than "Protection from everything." If at any poi
 
 Jin-Gitaxias is one of the five Phyrexian Praetors. Casting him for ten mana is ambitious, but reanimating him from the graveyard is easy enough. He lets you draw seven cards on your end step! How could you turn down so much value?
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Gargadon)](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon)
+[![](https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg)](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon)
 
 [Greater Gargadon](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) takes a long time to come off suspension, but this drawback is often used as a resource. [Greater Gargadon](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) provides a sacrifice outlet that cannot be disturbed while it's suspended. When the time counters run out, you end up with a beefy 9/7 for your troubles.
 
@@ -168,7 +168,7 @@ Ulamog has always enjoyed wrecking your board.
 
 The death ability on [Worldspine Wurm](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldspine+Wurm) turned it into a popular creature in Eternal formats. Getting this Wurm into play with [Sneak Attack](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) or [Through the Breach](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) means you attack for 15 trample *and* you get to keep three baby Wurms.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Colossus)](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus)
+[![](https://i.ormos.uk/cc/35/cc3585d34d350e81ddd6aa0827080bc872927beb9b1e4fb7d7ffbde16ca34b1a.jpg)](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus)
 
 Some people might call [Darksteel Colossus](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) the original Eldrazi. It's an iconic *Magic* card that was eventually replaced with the printing of [Blightsteel Colossus](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus). For just one more mana, [Blightsteel Colossus](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus) has the same stats but also gets the keyword infect.
 
@@ -190,7 +190,7 @@ You saw this, right?
 
 # Creatures that cost fifteen mana:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Autochthon+Wurm)](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autochthon+Wurm)
+[![](https://i.ormos.uk/88/dc/88dc8a1c3ced4f6c995da35305b2335a7841c9b99781946205989e57436d0402.jpg)](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autochthon+Wurm)
 
 Oh snap. You saw "fifteen mana" and immediately thought the card would be Emrakul. [Autochthon Wurm](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autochthon+Wurm) is the underappreciated fifteen-drop in *Magic*, and it deserves some love too. The fact that it has convoke means that most people have not actually paid fifteen for it, but it still shares the fifteen-drop slot with only one other creature.
 
@@ -202,7 +202,7 @@ It's exciting to see new Emrakul joining the ranks of the biggest creatures to e
 
 # PSA: There is a creature that costs sixteen mana in *Magic*
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draco)](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco)
+[![](https://i.ormos.uk/73/61/7361173fb2e8a6dad9468e3e5650d5021e3deb8221f6e112d7d6b351cb965ad7.jpg)](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco)
 
 When people think of the biggest creature in *Magic*, they always think of Emrakul. Sitting at a converted mana cost of 16, however, [Draco](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco) is technically the most expensive card in *Magic*. Once you put him in a rainbow-color deck, [Draco](https://web.archive.org/web/20160622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco) becomes much easier to cast, but to this day, he still one-ups all other creatures when it comes to highest converted mana cost.
 

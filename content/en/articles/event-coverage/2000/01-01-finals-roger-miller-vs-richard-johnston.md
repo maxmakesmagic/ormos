@@ -44,7 +44,7 @@ archive_source:
   sha256: c650e6c53a67066b16002a103e2f11ac0afe84939461aef097005669a888f356
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/893.jpg)
+![](https://i.ormos.uk/c9/e1/c9e159437817a702725aa9c38c05cfeef10e9553263de48c4bf0464d317d80f9.jpg)
 
 After a long hard slog the GP was finally drawing to a close, with Miller running his U/B Atog deck vs. Johnston and his U/W/b control deck. Both players looked tired but were still playing excellent magic, despite the late time.
 

@@ -111,7 +111,7 @@ I have always been a fan of the “cloaks” as we call them in R&D. I liked the
 
 **Arboria**
 
-![Arboria](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arboria)
+![Arboria](https://i.ormos.uk/54/49/544927b45e8f682be0e11e3f8bbb2f2b8b70ee1905c94a57d65facc96d05f74c.jpg)
 
 I always found this card to be very annoying as it promotes players sitting around doing nothing. During the design of *Urza’s Destiny*, I thought it would be cool to make an enchantment that was the opposite of [Arboria](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arboria), it punishes players for not doing anything. The card ended up being [Impatience](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impatience).
 
@@ -129,7 +129,7 @@ During the fall that followed *Legends*, **Magic** constructed was all about cre
 
 **Concordant Crossroads**
 
-![Concordant Crossroads](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Concordant+Crossroads)
+![Concordant Crossroads](https://i.ormos.uk/6f/e5/6fe526b110957819440b7a751843c7246a7528a179fc7b46153cabef60770fbd.jpg)
 
 Unlike [Cocoon](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cocoon), [Concordant Crossroads](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concordant+Crossroads) worked perfectly in my blue/green weenie deck ([Llanowar Elves](https://web.archive.org/web/20020304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BElves) and [Birds of Paradise](https://web.archive.org/web/20020304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) were essentially free). It even had the nice side effect of being an Enchant World that could destroy [The Abyss](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Abyss). I'm such a fan of the card that I continually try to get global haste effects into the game. Both [Fervor](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fervor) and [Fires of Yavimaya](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fires+of+Yavimaya) owe their existences directly to [Concordant Crossroads](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concordant+Crossroads).
 
@@ -137,7 +137,7 @@ Unlike [Cocoon](https://web.archive.org/web/20020304000000/https://gatherer.wiza
 
 ![Dakkon Blackblade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dakkon+Blackblade)
 
-![Hazezon Tamar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hazezon+Tamar)
+![Hazezon Tamar](https://i.ormos.uk/d4/a7/d4a7d8e1a4dcb5d2cbd353211c3fbbadd734ade87ea4f033e13e6b7f7c855414.jpg)
 
 I was known as a wacky deck builder. I loved creating decks that defeated my opponents in ways they had never been defeated before. As such, I went through a phase where I played around with decks that interacted with land. One deck involved both [Dakkon Blackblade](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dakkon+Blackblade) and [Hazezon Tamar](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazezon+Tamar). *Invasion*’s [Molimo, Maro-Sorcerer](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molimo%2C+Maro-Sorcerer) is an homage to these cards.
 
@@ -175,7 +175,7 @@ While trying to come up for an ability for Squee (*Mercadian Masques*) I thought
 
 ![Gauntlets of Chaos](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gauntlets+of+Chaos)
 
-![Juxtapose](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Juxtapose)
+![Juxtapose](https://i.ormos.uk/70/dd/70dd2cdd33dd73de169f25b71f5db073258f8c5f95e3813872459fd6689336c5.jpg)
 
 As I mentioned in the introduction article to MagicTheGathering.com, these two cards were directly responsible for me creating [Donate](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) (*Urza’s Destiny*).
 
@@ -197,7 +197,7 @@ Another wacky deck-building phase I went through was decks that revolved around 
 
 **Hell’s Caretaker**
 
-![Hell's Caretaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hell%27s+Caretaker)
+![Hell's Caretaker](https://i.ormos.uk/ac/7a/ac7a803196939f7a5b8afcd1aca10bdb69e335c06877d2956ff97584ab9b3869.jpg)
 
 This card was central to a deck I played in numerous Melee games (this is a multi-player variant where you sit in a circle and can only attack left.) in my pre-Wizards days. My love of this card led me to create a number of cards that swapped a creature in play for one in the graveyard: [Recurring Nightmare](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare) (*Exodus*), [Victimize](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Victimize) (*Urza’s Saga*), [Apprentice Necromancer](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apprentice+Necromancer) (*Urza’s Destiny*), and [Body Snatcher](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Body+Snatcher) (*Urza’s Destiny*). It also pushed me to create cards that used other means to return creatures from the graveyard to play: [Shallow Grave](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shallow+Grave) (*Mirage*), [Corpse Dance](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Dance) (*Tempest*), and [Zombify](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify) (*Odyssey*).
 
@@ -211,7 +211,7 @@ Another of my concoctions was an artifact deck that I constantly evolved as new 
 
 **In the Eyes of Chaos**
 
-![In the Eye of Chaos](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=In+the+Eye+of+Chaos)
+![In the Eye of Chaos](https://i.ormos.uk/e8/a8/e8a8baa2b2e6260235f9d25289f12f8088500e0064ffdd468073e9fde814d97a.jpg)
 
 This card was my inspiration for the card [Ice Cave](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice+Cave) from *Apocalypse*. I figured if an enchantment could counter a spell unless the opponent paid mana, why not let it counter a spell if the *enchantment’s* controller paid mana? Making the mana amount perfectly match the mana cost just seemed elegant.
 
@@ -241,7 +241,7 @@ Sometimes designers just take a cool card from the past and update it. [Seismic 
 
 **Moat**
 
-![Moat](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moat)
+![Moat](https://i.ormos.uk/d1/8b/d18bd298c94b1ccb85a5abe97a563e259e127a5a43392fc29dad29d3228dc71a.jpg)
 
 [Teferi's Moat](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Moat) (*Invasion*) is yet another update. Not that we bothered to hide this fact.
 
@@ -253,7 +253,7 @@ When I first saw *Legends*, my eye was drawn to this creature. He had a novel, c
 
 **Nicol Bolas**
 
-![Nicol Bolas](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nicol+Bolas)
+![Nicol Bolas](https://i.ormos.uk/ea/36/ea3646e9abd7a04b011f89787aecda6e8d11b619f19a490b7104f71c169a55be.jpg)
 
 Originally, the dragon legends in *Invasion* (designed by Mike Elliott) had activated tap abilities. The development team played with them for a while and felt that they were missing something. During one meeting, I suggested we look to the elder dragon legends for inspiration. [Nicol Bolas](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas), I argued, was the coolest elder dragon legend. Why? Because he rewarded you for doing something you wanted to do anyway: attacking. What fun are dragons if they don’t encourage you to attack? The team agreed and we put attacking activated abilities on [Rith, the Awakener](https://web.archive.org/web/20020304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rith%252C%2Bthe%2BAwakener) and friends.
 
@@ -277,7 +277,7 @@ This card has led to numerous variants. I’m personally responsible for [Rollin
 
 **Rabid Wombat**
 
-![Rabid Wombat](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rabid+Wombat)
+![Rabid Wombat](https://i.ormos.uk/6e/a1/6ea145a9b6c95ea75c06df406612f1ba76218b735dbec7c5e0eea13d78967f92.jpg)
 
 This card inspired a series of cards in *Urza’s Destiny*. I always thought the Wombat was a fun card, so during *Destiny* design I made a number of creatures that got different effects when enchanted ([Fledgling Osprey](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Osprey); [Metathran Elite](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metathran+Elite); [Rayne, Academy Chancellor](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rayne%2C+Academy+Chancellor); and[Thran Golem](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Thran+Golem)).
 
@@ -295,7 +295,7 @@ This card was the direct inspiration for [Interdict](https://web.archive.org/web
 
 **Storm Seeker**
 
-![Storm Seeker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Storm+Seeker)
+![Storm Seeker](https://i.ormos.uk/3a/c9/3ac9f0ca8e161ca5e2f6283cd1cd43c993a1818ad2274b4c9738015af3e29723.jpg)
 
 Often times in **Magic**’s past, there was a cool card that was created in the wrong color. These cards provide a perfect ability for designers to reintroduce the card in the proper color. This card was redone in the proper color, red, in *Tempest* as the card [Sudden Impact](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact).
 
@@ -307,7 +307,7 @@ I enjoyed the endgame flavor of this card. Many a game with my artifact deck end
 
 **Sylvan Library**
 
-![Sylvan Library](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Library)
+![Sylvan Library](https://i.ormos.uk/c5/81/c5810955ab414c83f5eee56a2c472ee06227d97e00a85119dcd24cbaa80db6f8.jpg)
 
 This card had such a profound effect that it led R&D, for a while at least, to make draw utility (cards that improved your draw) a green ability: [Rowen](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rowen) (*Visions*), [Mirri's Guile](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirri%27s+Guile) (*Tempest*), and [Abundance](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abundance) (*Urza’s Saga*).
 
@@ -325,7 +325,7 @@ When mining past sets for ideas, designers love to find weak cards that had a co
 
 **Underworld Dreams**
 
-![Underworld Dreams](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underworld+Dreams)
+![Underworld Dreams](https://i.ormos.uk/17/e0/17e044abfe126eaeb822fe05267cc561836c8ee19d627a3f012fe0190c9979b8.jpg)
 
 In *Mirage* development we were looking to fill a hole for a blue/green multi-colored card. We had talked about wanting to find a way to create a more balanced [Underworld Dreams](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Dreams). The team hit upon the idea of an enchantment that allowed a player to keep drawing more cards but at the cost of taking damage for each card drawn. This card ended up being [Malignant Growth](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malignant+Growth).
 
@@ -337,7 +337,7 @@ I used this card in the sideboard of my blue/green weenie deck as a way to remov
 
 **Wood Elemental**
 
-![Wood Elemental](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wood+Elemental)
+![Wood Elemental](https://i.ormos.uk/d5/df/d5df67dd1015eb08267e5b9539473ca6e97fad762f187df3a6bbbdff4731528b.jpg)
 
 R&D has joked for years about how bad a card this is. During *Weatherlight* development, we thought it might be cool to make a good [Wood Elemental](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elemental). The card, [Fungus Elemental](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungus+Elemental), while obviously better than its *Legends* cousin saw just about as much constructed play.
 

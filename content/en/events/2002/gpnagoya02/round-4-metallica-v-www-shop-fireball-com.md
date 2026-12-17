@@ -53,7 +53,7 @@ archive_source:
   sha256: 0d66ecc7ecbd2e1b3ab4d327c476e71641a7d9accfa0a1952e44c05b7bba0165
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnagoya02/a977.jpg">&#10;        </div>&#10;        <div>&#10;          <i>www.shop-fireball.com</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/73/74/7374a7c686a34876da1ba23a33ae00851fe8ff5b8ab8e90e98f3b006772008ab.jpg">&#10;        </div>&#10;        <div>&#10;          <i>www.shop-fireball.com</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Behind Jun Nobushita's confused expression lies a cunning that few expect. Together with partner in crime and business Tsuyoshi Ikeda and perennial ninth-placer Jin Okamoto he is hoping to crash the Grand Prix in the name of his store, Fireball. They have run up against METALLICA, not the band, but a collection of players shrouded in mystery. They are Yuta Ushie, Kyosuke Matsutsuki and Tetsuya Hatta.
 
@@ -63,7 +63,7 @@ Ikeda was busy taking such savagery to new heights. While Matsutsuki tried to aw
 
 Ushie was having better luck against Nobushita. A Seton's Desired Elephant Ambush token knocked him to eight before he stabilized behind Cabal Patriarch. His draw was not creature-rich, so Ushie had time. He added more and more creatures to the table. Patchwork Gnomes. Another Elephant Ambush. Then Beast Attack. Nobushita held Sickening Dreams and a bunch of other cards, but chose to wait it one more turn to catch the other beast token. That gave Ushie the chance to draw Overrun, which he did. Nobushita blinked, then started shuffling for Game 2.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnagoya02/a978.jpg">&#10;        </div>&#10;        <div>&#10;          <i>METALLICA</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/df/22/df22d5407d3bc9af80cad6c42e751f3535610daf3eaa8b9b796f61aada6da1e5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>METALLICA</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Meanwhile Okamoto had finished brutalizing Hatta. Though Hatta managed to hit six mana, he was facing three 3/3's and was without his Puppeteer thanks to Sonic Seizure. He considered his options, and chose to scoop.
 

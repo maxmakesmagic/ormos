@@ -87,7 +87,7 @@ I picked up a player and the three instructors at the railway station at 9.30 am
 
 The first draft was an open draft with comments of the instructors why a card pick and why not and other instructions/signals etc. It was obvious that the new teams were learning a lot and the instructors were having fun. Team Ryan played FidoMagic.nl and Team Noah played Team Alexander. Results 3-0 and 2-1. The most amazing thing was that Wieneke played blue-black-red beating Raymond 2-0. Noah was also surprised and was glad she was in his team. Team FidoMagic.nl was really beaten up but Jochem made it a hard game for Ryan, which was also 2-0 for Ryan.
 
-![](http://archive.wizards.com/sideboard/images/PTNY01/a798.jpg)  
+![](https://i.ormos.uk/4c/32/4c326036dce2458ec5688b156712f463602676849a39ed8d2de26fa9e606ba5e.jpg)  
 *A lot of preparation and practice was required to qualify for the New York Pro Tour team competition.*
 
 After we had lunch, with a lot of fun and talking, we went for draft two. Team Ryan against Team Alexander and Team FidoMagic.nl was paired with Team Noah. Results were 2-1 for Ryan and Noah. Wieneke played Blue-black-red again and went 2-0 again. Wilco went 0-2 against Alexander, but had seriously mana-problems. Ryan played afterwards the same deck and beat Alexander, for fun, to confirm that the deck was really good.

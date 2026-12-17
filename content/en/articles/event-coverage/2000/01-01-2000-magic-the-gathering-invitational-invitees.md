@@ -456,7 +456,7 @@ For those interested here is all the data from which the different players were 
 
     ### 1998 - Rio de Janeiro, Brazil
 
-    1.   ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/cards/UL/avalanche_riders.jpg)Darwin Kastle \[United States\] - (11-3-1) \[prize: Avalanche Riders, *Urza's Legacy*\]
+    1.   ![](https://i.ormos.uk/e0/69/e069657962b79b8fec4aa2e4392cfb4d861551d1bc0a7564598aa0aee13300b1.jpg)Darwin Kastle \[United States\] - (11-3-1) \[prize: Avalanche Riders, *Urza's Legacy*\]
     2.   Jakub Slemr \[Czech Republic\] - (10-5)
     3.   Svend Geertsen \[Denmark\] - (9-5-1)
     4.   Brian Hacker \[United States\] - (9-5-1)
@@ -475,7 +475,7 @@ For those interested here is all the data from which the different players were 
 
     ### 1999 - Barcelona
 
-    1.   ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/cards/nemesis/rootwater_thief.jpg)Mike Long \[United States\] - (10-4-1) \[prize: Roowtarer Thief, *Nemesis*\]
+    1.   ![](https://i.ormos.uk/42/c6/42c64189c46d06e65b5fa7c0b1777e63bf226b9179453239a00573ee006d4e2b.jpg)Mike Long \[United States\] - (10-4-1) \[prize: Roowtarer Thief, *Nemesis*\]
     2.   Sturla Bingen \[Norway\] - (12-2-1)
     3.   Chris Pikula \[United States\] - (10-4-1)
     4.   Jon Finkel \[United States\] - (9-5-1)

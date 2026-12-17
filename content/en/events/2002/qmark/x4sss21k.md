@@ -40,6 +40,6 @@ render_recovery: []
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/ENquestionmark2.jpg)
+![](https://i.ormos.uk/a7/b1/a7b16f75355da785993b2243ac048ef3a0c02680bdd99e4a360fe70b3e754367.jpg)
 
 Question Mark is closed for re-tooling.

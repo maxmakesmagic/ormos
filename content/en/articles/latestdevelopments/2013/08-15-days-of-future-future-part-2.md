@@ -203,7 +203,7 @@ While [Ranger of Eos](https://web.archive.org/web/20130815000000/http://gatherer
 
 Oh, [Telling Time](https://web.archive.org/web/20130815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling+Time). You always seemed kind of mediocre in Champions-era Standard, and seemed so safe, especially when compared to [Ponder](https://web.archive.org/web/20130815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) (which was in the real-world Standard at the time we were developing M14). As it turns out, we were wrong. [Telling Time](https://web.archive.org/web/20130815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling+Time) was pretty crazy with the miracle mechanic. Between it and [Think Twice](https://web.archive.org/web/20130815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), we found that casting a miracle of some sort every other turn was pretty common, leading to incredibly frustrating games. 
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20130815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling+Time"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Telling+Time"></a></td><td><a href="https://web.archive.org/web/20130815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Think+Twice"></a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="https://web.archive.org/web/20130815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling+Time"><img alt="" src="https://i.ormos.uk/f8/97/f897e48a0b4257409e1999d969ae8613acbc2011ff8a58923454f88fc05f2d82.jpg"></a></td><td><a href="https://web.archive.org/web/20130815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice"><img alt="" src="https://i.ormos.uk/8a/6e/8a6e8b5ee28cc03c1f2fd5f64b360b2c2eba90ebc625d506ad1d76901a1ac262.jpg"></a></td></tr></tbody></table>
 
   
 
@@ -384,9 +384,9 @@ Until next time,
 
 Sam
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Top.jpg)
 
@@ -398,7 +398,7 @@ Sam
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Sam Stoddard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_samstoddard.jpg)**Sam Stoddard**  
+![Sam Stoddard](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**Sam Stoddard**  
 [@SamStod](https://twitter.com/SamStod)  
 [Email Sam](https://web.archive.org/web/20130815000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Sam%20Stoddard%1Aamp;amp;headline=[Days%20of%20Future%20Future,%20Part%202] "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20130815000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Sam%20Stoddard)  

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Brian Hacker*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/319.JPG)
+![](https://i.ormos.uk/0f/05/0f05327431325e59ed2e21369270b276e3edb3a0884187d546b365a421d70e78.jpg)
 
 Boeken had been the talk of the tournament. His perfect 9-0 record after nine rounds had everyone reeling. It seemed more a matter of how far in the top eight he would go then would he make the Top 8. Now, he's got to feel nervous. After a close loss in the tenth round, Boeken lost handily in the eleventh.
 

@@ -60,7 +60,7 @@ Before this tournament I probably wouldn't have even glanced twice at [Virulent 
 
 Lachman and van Lunen had a fairly uneventful third turn, although van Lunen was able to slivercycle for a more dangerous [Reflex Sliver](https://web.archive.org/web/20070701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflex+Sliver). On the fourth turn he added haste to the shared abilities and crashed in for an additional 3. Lachmann showed that they do also play other creature types as a [Calciderm](https://web.archive.org/web/20070701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm) entered play.
 
-![Virulent Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Virulent+Sliver)
+![Virulent Sliver](https://i.ormos.uk/90/35/9035eddc32c9ec5e1bb379c24c029f91b65668eb9bb72c1c83ae36a38dc08d23.jpg)
 
 This was looking real ugly for the Japanese team. After losing the dice roll and being forced to go second they'd been battered back on the ropes right from the start and were scrambling for any way to try and relieve the pressure.
 

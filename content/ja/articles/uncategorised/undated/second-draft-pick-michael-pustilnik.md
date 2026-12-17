@@ -64,7 +64,7 @@ Invasion ブロックのロチェスタードラフトで争われた PTLA を�
 
 ### 1st Pack:Invasion
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/838.jpg)
+![](https://i.ormos.uk/00/30/00307ceeaee7313795203d571f699eb7e0d9678d8a293a881088ec914e735e16.jpg)
 
 **1st**:Plague Spitter
 
@@ -112,7 +112,7 @@ Invasion ブロックのロチェスタードラフトで争われた PTLA を�
 
 ### 2nd Pack:Invasion
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/832.jpg)
+![](https://i.ormos.uk/ec/e3/ece360311f93bfecced7199d4fb7f2fa772f3d49171669495b3bc38aea8981d5.jpg)
 
 **1st**:Vicious Kavu
 

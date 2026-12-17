@@ -684,7 +684,7 @@ render_recovery:
 ---
 ### 
 
-![](http://www.wizards.com/tournaments/images/W_SM_1.jpg)いきなりですが、世界選手権いってきました。
+![](https://i.ormos.uk/1d/ce/1dce2f0f325e04fc0ce2aa54d4f1907ba1055dbb61e998d4ffdf3504f04efe5c.jpg)いきなりですが、世界選手権いってきました。
 
 イベントとしてはすごく面白かったのですが、結果の方はやや不満でした。  
  「欲張りなヤツ」と思われる方もいるかもしれませんが、上を目指してる以上やっぱり勝ちたかったってのが本音です。  

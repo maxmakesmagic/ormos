@@ -63,7 +63,7 @@ render_recovery:
 ---
 It's a strange tournament when Gerry Thompson and John Pelcak are sitting in the 3-0 pod after the *Constructed* portion of the event, but that's U.S. Nationals for you. These two former Minnesotans are considered Limited specialists, but they started the Standard portion of the tournament well and are looking to continue that trend in *Ravnica* Block Draft.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/fm4_pelcak.jpg"></div><div><i>Land makes John Pelcak smile.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/de/07/de0707f4314e7663af776a49c995447622b9b828040fdae43c192f0a23b438e8.jpg"></div><div><i>Land makes John Pelcak smile.</i></div></td></tr></tbody></table>
 
 Thompson has been relatively quiet lately, but Pelcak is having an excellent season, posting a Top 4 at Grand Prix-Madison earlier in the year along with a Top 4 finish at Pro Tour-Charleston in June. Pelcak's decklist is clearly the better of the two, featuring an extremely deep, almost two-color Simic deck. Thompson was a bit hard done by the packs on his side of the table, and is running the classic four-color-no-green special.
 

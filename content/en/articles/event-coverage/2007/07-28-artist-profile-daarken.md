@@ -46,7 +46,7 @@ render_recovery: []
 ---
 This weekend, many decks are loaded with a seemingly prerequisite four copies of [Korlash, Heir to Blackblade](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade). While staring across the table at the wielder of the Blackblade, masses of players have had the opportunity to notice a name new to **Magic**-Daarken. It seems strangely appropriate that a man named Daarken would unleash art as daark as Korlash unto the world. It also seems appropriate that Daarken would be at **Magic** Weekend. Daarken has been signing, you guessed it, Korlashs all weekend, but found the time to rest his tiring hand to answer a few of our questions.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Daarken.jpg)*Daarken has made a big splash on Magic cards in a very short amount of time.*
+![](https://i.ormos.uk/26/f6/26f6f70c169635d417c334db8aaf740628f3b50fe89aa127818d9b24a8feea93.jpg)*Daarken has made a big splash on Magic cards in a very short amount of time.*
 
 **What's your name and where do you live?**  
  The name I use for art is Daarken, and I'm from Temple, Texas. I now reside and work in Fairfax, Virginia, though.

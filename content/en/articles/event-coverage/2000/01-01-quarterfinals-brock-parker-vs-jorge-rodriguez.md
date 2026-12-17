@@ -44,7 +44,7 @@ archive_source:
   sha256: 85badfd962a841ed2b463aa729c70e12500506097aa78106bb67db3a183e1f27
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/900a.jpg)*Jorge Rodriguez defends against Brock Parker's Knights*
+![](https://i.ormos.uk/ca/1a/ca1a933d4e7d63ff70b4674210790670ec7fd21f58c556f6b1c4ed3db1d481ab.jpg)*Jorge Rodriguez defends against Brock Parker's Knights*
 
 ### Game 1
 
@@ -67,7 +67,7 @@ Rodriguez: -2 Galina's Knight -1 Vindicate -1 Fact or Fiction -1 Dromars Charm -
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/901a.jpg)*Mexican Lobotomy*
+![](https://i.ormos.uk/d9/74/d974f51d321ef57a4b6e5798157c9ef2d4fb54244f1293a7cd0803009aa9ac4d.jpg)*Mexican Lobotomy*
 
 Parker's opening hand in game two consisted of six spells and a single land, so he had no qualms about throwing it away. His six-card hand also contained only a single land, so the decision was a lot more difficult. Parker opted to draw five cards. Three lands, Exclude, and Voice of All was perfect for a five-card hand, so Parker kept it. Rodriguez kept his one land hand on the strength of going second and the two Opts he was holding.
 
@@ -77,7 +77,7 @@ Despite being four cards down, Parker kept the pressure on with his creatures, u
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/918a.jpg)*Jorge Rodriguez*
+![](https://i.ormos.uk/0d/42/0d42fd16d0a8fe8736728bad454c91e3bff4cde8a0c06960a27e73fd30554033.jpg)*Jorge Rodriguez*
 
 Once again, Parker missed his third land drop. He was able to summon a Stormscape Apprentice, but his opponent matched with Meddling Mage (naming Meddling Mage). He then summoned Spectral Lynx, which was Vindicated. Finally, he played a second Apprentice and was out of cards he could cast for two mana. In the meantime, Rodriguez was attacking with his Meddling Mage and cast a Fact or Fiction, obtaining another Vindicate and Gerrard's Verdict. He used the Vindicate to bring Parker down to one land - only a turn before Parker finally drew another Island.
 

@@ -397,7 +397,7 @@ render_recovery:
   - Naturalize
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpno03/a963.jpg)
+![](https://i.ormos.uk/c1/8e/c18e52fb86e217c2e725ad3a18b22a727ebb570731975c50a53c440d91ef04e6.jpg)
 
 Antonio DeRosa has been doing great things with Wild Mongrel lately. No shock that he should be playing Blue-Green madness today. Pro Tour regular James Stroud downplays his own accomplishments, but his double-digit appearances at the big dance say otherwise. He is with the blue-green Tradewind deck that's been tearing up the PTQ circuit.
 
@@ -411,7 +411,7 @@ DeRosa won the die roll, but his start was short of explosive. He led with Loote
 
 "Gotta put my hat on, for the picture, for the ladies." - Antonio DeRosa
 
-![](http://www.wizards.com/sideboard/images/gpno03/a962.jpg)
+![](https://i.ormos.uk/87/53/87538c40d2f817d6499f678b2ee7a259254c648ac8eac299bbb9aafb51acfc0e.jpg)
 
 He decided to power out Birds of Paradise and Wild Mongrel. DeRosa simply waited, then when Stroud sent his Waterfront Bouncer back to his hand, responded by Bouncing the Tradewind with a madnessed Arrogant Wurm. Stroud frowned. He untapped and Living Wished for Llawan, Cephalid Empress, putting her into play. DeRosa Looted twice but found nothing of value.
 
@@ -421,7 +421,7 @@ DeRosa 1 - Stroud 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpno03/a961.jpg)
+![](https://i.ormos.uk/ee/36/ee3636beb45cf445125e9c6f2ccdcf37e9145b1167a515cb467730cda63751fa.jpg)
 
 "I can't wait until I get home to Florida. It's so cold here. You know, you figure a fat guy like me would have enough layers to warm up." - Antonio DeRosa
 

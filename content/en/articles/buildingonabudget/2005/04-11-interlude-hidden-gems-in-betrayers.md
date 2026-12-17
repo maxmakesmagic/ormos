@@ -89,7 +89,7 @@ They go by many names. Bad rares. Junk rares. Jank rares. Cheap rares. Dollar ra
 
 Budget players, on the other hand, often see these cards in a different light. These folks see a “bad rare” sitting in the back of trade binders or in the Dollar Bin at their local store and use the word “challenge.” Or “underappreciated.” Or “potential.” They scoop up these cards with the gold logos and can't believe they got them at such a steal. They see possibilities, a chance at creativity and glory. In this way, budget players explore their [inner Johnnies](https://web.archive.org/web/20050411000000/https://magic.wizards.com/en/node/614566), experimenting with hard-to-use cards in hopes of finding new, undiscovered value.
 
-![Necropotence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
+![Necropotence](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)
 
 *Were you one of thousands who thought this card was worthless?*
 
@@ -308,7 +308,7 @@ Alas, poor [Patron of the Moon](https://web.archive.org/web/20050411000000/https
 
  
 
-![Riptide Shapeshifter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Riptide+Shapeshifter)
+![Riptide Shapeshifter](https://i.ormos.uk/7e/fe/7efe54c1d8736edc3963f8acb0df6997f603f6eeddf9b2ef9cbe5d64e9e2ae21.jpg)
 
 Then I thought about making an Online Extended Illusions deck, using things like [Mistform Dreamer](https://web.archive.org/web/20050411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Dreamer), [Mistform Wall](https://web.archive.org/web/20050411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Wall), and [Mistform Warchief](https://web.archive.org/web/20050411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Warchief) to power out a mid-game Patron. Then I happened upon [Riptide Shapeshifter](https://web.archive.org/web/20050411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Shapeshifter), which was another easy way to put a Patron on the board. Then...then...well, then I started hallucinating. In a good way.
 

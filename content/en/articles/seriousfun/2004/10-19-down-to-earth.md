@@ -97,7 +97,7 @@ Our group had about ten guys in it at the time. None of these guys are exactly y
 
 No, no, and hell no.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa146_picMain_en.jpg)
+![](https://i.ormos.uk/ec/61/ec61198f01404f448f4a23c0fffa36ae3fb461af2e0808aeb1de84630bfbc316.jpg)
 
 I get back a litany of questions – how often will we have to test? Do we have to show up every week? What happens if a new player shows up mid-testing? And hey, by the way, when will you pay me back that $40, *Alongi-tog*?
 

@@ -148,7 +148,7 @@ Game１に続き、浅原の初手には《すべてを護るもの、母聖樹/
 
 こうしてカウンターに対する備えを用意した浅原は駄目押しに《すべてを護るもの、母聖樹/[Boseiju, Who Shelters All](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boseiju%2C+Who+Shelters+All)》をセット。あとはマナをそろえて《不朽の理想/[Enduring Ideal](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal)》をひくだけである。
 
-![Boseiju, Who Shelters All](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boseiju%2C+Who+Shelters+All)
+![Boseiju, Who Shelters All](https://i.ormos.uk/24/6c/246c43b90086a933cd88dbcc9bae7c54b7f1f50118fd4fa31f5433ee15fa8664.jpg)
 
 一方のCarvalhoは土地を引き続けることができず、セットランドができない。仕方なく《呪師の弟子/[Jushi Apprentice](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice)》をキャスト。
 

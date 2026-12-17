@@ -90,7 +90,7 @@ Premier events are significantly larger, and are often run directly by or under 
 
 Professional events are National Championships, Pro Tours, the Masters series, Invitationals, and other events of a similar level. Competition at these events is fierce, and players are expected to not only know the rules inside out, but to take advantage of them. Rules Enforcement Level 4 or 5 is usually in effect, which means that almost all offences warrant a warning and maybe a game loss as well. When judging these events, keep in mind that players are competing for prizes often in the thousands of dollars, and it's not unusual to get called over for small offences that would usually be glossed over by players at casual events.
 
-![](http://archive.wizards.com/sideboard/images/APAC01/837.jpg)
+![](https://i.ormos.uk/a0/71/a071dbffd9d5d517708dbcb09a53a810efad48a1460b2f3f3875f93a1bd0967a.jpg)
 
 *Judges explain a ruling at the 2001 Asia Pacific Championship*
 
@@ -125,7 +125,7 @@ Note that technically, the senior judge is just another floor judge. However, se
 Often at large events, the play area is divided into sections, with one senior judge in charge of all the judges in that section. Wizards refers to this as the "team" system. The judging staff is divided into teams, each of which is in charge of monitoring one section of the play area. The senior judges are normally called team leaders in this format.  
  In this case, if a player appeals a ruling or if you have questions, you contact your team leader. If the player again appeals the ruling, the team leader will then contact the head judge. This reduces the workload on the head judge to a manageable level.
 
-![](http://archive.wizards.com/sideboard/images/Worlds2001/894.jpg)
+![](https://i.ormos.uk/54/c2/54c2cb25f58ec11cb8b6eb06ad6c4973a7dc0de45b26f184dc4825d490d4d1bd.jpg)
 
 *All the floor judges at Worlds wear the traditional black and white judge shirt*
 

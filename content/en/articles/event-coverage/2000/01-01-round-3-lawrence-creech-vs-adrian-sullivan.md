@@ -44,7 +44,7 @@ archive_source:
   sha256: 650bebb2cfb66d1ba77a0d090a005881be3eae4a0b4cd0bf8d81df57f6985434
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/930.jpg)*Adrian Sullivan*
+![](https://i.ormos.uk/66/31/66315fd764712fefa0fd7bbcd0e370c59b0dfd3a80c1ca5bae0ef9d3fe254074.jpg)*Adrian Sullivan*
 
 ### The Matchup
 
@@ -70,7 +70,7 @@ With a furious battle to gain tempo and land advantage, it wasn't until a Nether
 
 Around that time, Lawrence found his own Nether Spirit, and soon the card drawing war became a counter war, as a turn nine Accumulated Knowledge (now at three) by Creech got targeted by Memory Lapse, which in turn got Lapsed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/932.jpg)*Lawrence Creech vs. Adrian Sullivan*
+![](https://i.ormos.uk/f9/47/f9472b937ac2ae07e78dac8222b9a12dd95d0b28dab497dbcd4be83013045e23.jpg)*Lawrence Creech vs. Adrian Sullivan*
 
 On turn twelve, at 14 life facing Adrian's 20, Creech played out the surprise of the deck: Avatar of Fury, which is meant to take advantage of players' tendency to play out at least seven lands.
 
@@ -93,7 +93,7 @@ AS: Fact or Fiction
 
 At this point, your friendly reporter was ready to scream; but Adrian took pity on him, and his opponent, and suggested a game three.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/931.jpg)*Lawrence Creech*
+![](https://i.ormos.uk/f1/6d/f16d8bcd1a41caa185f2acc13d22801a1f6eeb2559d4abe23958e9b2a6beea22.jpg)*Lawrence Creech*
 
 As the deck's co-designer, Adrian confirmed Lawrence's "draw first" strategy by choosing to let his opponent go first. Establishing a lucky "bonsai" pattern with his seven cards on the table, Adrian soon learned the value of superstition: he had to mulligan.
 

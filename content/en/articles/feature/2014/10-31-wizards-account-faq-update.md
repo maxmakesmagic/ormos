@@ -69,7 +69,7 @@ A: No. If you have several DCI accounts, you want to combine them into one prima
 
 1.  First, choose the most important DCI number you want to keep. We call this your “Primary DCI number”.
 2.  Log in using this DCI number and password. This will kick off the migration process.
-3.  After you finished migrating this account, go to your Account Details page by going to accounts.wizards.com, log in, and then use the Combine Accounts button.![Account Details Combine Screen](http://magic.wizards.com/sites/mtg/files/Account%20Details%20Combine%20Screen.PNG)
+3.  After you finished migrating this account, go to your Account Details page by going to accounts.wizards.com, log in, and then use the Combine Accounts button.![Account Details Combine Screen](https://i.ormos.uk/8e/d3/8ed3b2f14b889a0297fed448de94b7c37c8df684e41312c0390bbffa1b3fe7bd.png)
 4.  After clicking on the Combine Accounts button, you will see this dialog box:
     ![Combine Choose DCI Primary DCI Number](https://i.ormos.uk/56/fc/56fcd251209b4693fff57a6abe55f574e5ae83f1c33521a7d2749785e5138160.png)
      The most important thing is to choose your Primary DCI number carefully. Once you click submit, the other DCI number’s play history will be merged with the primary one and then the secondary number will be retired out of service permanently.

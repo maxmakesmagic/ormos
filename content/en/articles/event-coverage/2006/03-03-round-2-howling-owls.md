@@ -44,7 +44,7 @@ archive_source:
   sha256: 3387f8b2a41e986021cce7966eaab39b223c6d665df7544d4983ed7dd216e14d
 render_recovery: []
 ---
-As Anton Jonsson and Antoine Ruel were walking over to the feature match table, they chatted about their matchup. Anton was smiling grimly, knowing he was about to face an anti-control deck metagamed to the teeth against the black-white-green control deck he and his beach house cohorts were sporting. Anton sat down and immediately extended his hand to offer an intentional draw. The smile on Anton's face clearly conveyed how well he knew his opponent would be declining. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm2_rueljonsson.jpg)*Two of Europe's finest met in Round 2*
+As Anton Jonsson and Antoine Ruel were walking over to the feature match table, they chatted about their matchup. Anton was smiling grimly, knowing he was about to face an anti-control deck metagamed to the teeth against the black-white-green control deck he and his beach house cohorts were sporting. Anton sat down and immediately extended his hand to offer an intentional draw. The smile on Anton's face clearly conveyed how well he knew his opponent would be declining. ![](https://i.ormos.uk/8b/7d/8b7d42a7ad2eabc6783c5705776fc88cf4eaf2c1421af3737590d72fdf48d339.jpg)*Two of Europe's finest met in Round 2*
 
 Anton ruminated a bit. "Well, since I will clearly lose Game 1, that means at least I'll have a small chance Game 2, since going first is probably my only chance. But even if I win that, then there's Game 3, and I don't think I can win that."
 
@@ -52,7 +52,7 @@ As far as they know, these two grizzled veterans have played each other just one
 
 Unfortunately for Anton, the match-up he faced here was much worse than San Diego. Ruel is playing a deck similar to one that's gotten some attention on Magic Online recently, a concoction that features eight [Howling Mine](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine)s (thanks to [Kami of the Crescent Moon](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Crescent+Moon)), [Ebony Owl Netsuke](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebony+Owl+Netsuke), [Sudden Impact](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact), and lots of [Boomerang](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) effects. It's an anti-control approach designed to punish the ponderous reactive decks expected to be popular at this event.
 
-![Ebony Owl Netsuke](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ebony+Owl+Netsuke)
+![Ebony Owl Netsuke](https://i.ormos.uk/8d/a5/8da5c1386228dcbaffa70ecde0cfbde5fd29b0e1e231bf6393b898e7a1202e83.jpg)
 
 Anton asked if Ruel had ever tested against beatdown, and Ruel could only laugh. Randy Buehler spoke with the Ruels before the round, and found out that the French brothers had decided that, though they could theoretically use all 15 sideboard slots to give the design at least some game against aggro, they decided to just go all out and aim for control with everything they had. It worked in Round 1, and there's no question Antoine Ruel is happy to see this matchup for Round 2.
 
@@ -70,7 +70,7 @@ Anton summoned a couple [Loxodon Hierarch](https://web.archive.org/web/200603030
 
 Ruel passed the turn, and on Anton's upkeep Ruel sent the deathblow: Gigadrowse everything the Swede had in play, plus boomerang a land, and that was that for Game 1 as the [Ebony Owl Netsuke](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebony+Owl+Netsuke) team overwhelmed Anton's meager life total. .
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm2_ruel.jpg)*Antoine's Howling Mines provided plenty of gas*
+![](https://i.ormos.uk/99/de/99debbb238463c244ffe5135d70702955107cbf97df67a69e31d718bd94f6799.jpg)*Antoine's Howling Mines provided plenty of gas*
 
 ### Game 2
 

@@ -231,7 +231,7 @@ render_recovery:
 ---
 毎度の事ながら、バイ明けの 4 回戦はフィーチャーマッチ決める側としても楽々。運営側としても強豪の群れからオイシイ組み合わせをピックアップすれば良い訳である。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/jfm4_1.jpg)
+![](https://i.ormos.uk/89/f0/89f0996763e66944200e6fe27260dcf31d6dea85549fdaa6b5a53761fa3525f2.jpg)
 
 そこへ引っかかったのがこの 2 人、黒田と浅原である。2 人とも現在マジック雑誌「マナバーン」のライターであるとともに、肩書きをいちいち説明しなくても済んでしまうようなビッグネーム。一流のマジックプレイヤーでもある。
 
@@ -290,7 +290,7 @@ render_recovery:
 
 ガンガン攻める黒田の猛攻を必死に押さえつける浅原だが、この耐える日々も黒田の息切れによって、浅原優性の場へと。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/jfm4_2.jpg)
+![](https://i.ormos.uk/23/1e/231e1e0bd8672a1570147075e1d455a621206a697d9f5c5917ef36fddeb907b8.jpg)
 
 黒田の手には《山伏の炎/Yamabushi's Flame》があり、浅原のライフは 5 。  
  　  

@@ -44,7 +44,7 @@ archive_source:
   sha256: df52b8102e5b4341568102ca09d7bfa66090f2bc09f8ec8be396dc7557739b7b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm3_karsten.jpg)*Could Frank Karsten summon up another killer Block Constructed build?*
+![](https://i.ormos.uk/49/74/4974757b1756fd4f9fa041f768b147526b0c52783ecb0d510024341fbfd56c62.jpg)*Could Frank Karsten summon up another killer Block Constructed build?*
 
 Frank Karsten and Tsuyoshi Fujita have been central figures on the Magic Constructed scene for the past year and were both candidates for the Invitational on the Resident Genius ballot. Frank Karsten is the man most associated with Aether Vial in Affinity decks after his Top 8 appearance at Grand Prix-Zurich. 
 

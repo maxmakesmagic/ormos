@@ -86,7 +86,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Dampen Thought](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dampen+Thought)
+![Dampen Thought](https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg)
 
 This week I'm going to re-visit an old archetype many players now consider dead. When the draft format of choice was triple *Champions* the blue-white Splice archetype that won via [Dampen Thought](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) decking was one of the most powerful archetypes around. It took many players a while to wake up to this fact but once they had [Dampen Thought](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) became one of the most powerful first picks you could get. The deck was typically very heavy on the spells to allow it to Splice [Dampen Thought](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) enough times to deck an opponent. It only really featured a few defensive creatures that could help stall the opponent while the [Dampen Thought](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) was found and then did its stuff. 
 
@@ -120,7 +120,7 @@ The other colour I want to go with the blue is white. It's the only colour that 
 
  **My Pick** : 
 
-![Nagao, Bound by Honor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nagao%2C+Bound+by+Honor)
+![Nagao, Bound by Honor](https://i.ormos.uk/01/25/0125ae007ce703458c281b163a88ebafbfe7e40939d303a503bb6bb230558b5b.jpg)
 
 [Nagao, Bound by Honor](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nagao%2C+Bound+by+Honor)
 
@@ -496,7 +496,7 @@ Looking good so far.
 
 ### Round Three
 
-![Oboro Envoy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oboro+Envoy)
+![Oboro Envoy](https://i.ormos.uk/46/01/4601c91ff1f853147e0528bd25e7714c1bf2ab97d9c3717a0f856831d5c41acf.jpg)
 
 This round I was up against an opposing black-red deck. My Nagao on turn four was met with a [Yamabushi's Flame](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yamabushi%27s+Flame) but the [Inner-Chamber Guard](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inner-Chamber+Guard) I drew the turn after managed to hold off a [Villainous Ogre](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Villainous+Ogre) and [Ronin Houndmaster](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Houndmaster). A [Gibbering Kami](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Kami) from my opponent started dealing some more damage while I drew some cards and made a few Visit tokens. The card drawing paid off as I drew into a Mindsweeper to once again stabilise things. [Journeyer's Kite](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journeyer%27s+Kite) also started thinning my deck of lands while my opponent made a few more assorted ground-based men. My opponent then drew into a [Rend Flesh](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Flesh) to take out the Mindsweeper but my [Oboro Envoy](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oboro+Envoy) finally made an appearance at last to once again stabilise things. I had no route to victory at this point but held a Breath and Visit in my hand and was content to sit back on the Envoy while thinning my deck and playing out lands. The board developed a little further with a [Kami of the Waning Moon](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Waning+Moon) and [Brutal Deceiver](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brutal+Deceiver) from my opponent and a [Waxmane Baku](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku) for myself but the Envoy prevented any attacking. After a couple more turns the second Mindsweeper showed up and by then I think I had twelve lands in play so it was a very simple process to remove the remainder of my opponent's library.
 

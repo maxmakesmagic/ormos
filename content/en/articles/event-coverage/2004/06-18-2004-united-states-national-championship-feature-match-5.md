@@ -44,7 +44,7 @@ archive_source:
   sha256: a55e3476b72e305143043443785f93536e9db5c5d2c6775143e4a7f544dc66ba
 render_recovery: []
 ---
-![Osyp Lebedowicz](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm2_1.jpg)
+![Osyp Lebedowicz](https://i.ormos.uk/7d/0f/7d0f8791b63aed68c04764895db1ab4019fb2bdaf8f4ac818c2c52b40e77376e.jpg)
 
 There were some rumblings that Seth was particularly scared of the CMU Elf and Nail deck, and he expressed this as soon as he got to the feature match table.
 
@@ -77,7 +77,7 @@ Osyp- 1 Seth- 1
 
 Once again, Osyp mulliganed.
 
-![Seth Burn](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm2_2.jpg)
+![Seth Burn](https://i.ormos.uk/5a/e6/5ae664f8d1ec437684fc370e97021856852732d160256ffa7b72baad4fbaac59.jpg)
 
 Seth (looking at his first seven)- "If you can win despite this hand, your deck is phenomenal."  
  Osyp- "I hate it when people say that."  

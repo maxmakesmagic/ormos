@@ -61,7 +61,7 @@ archive_source:
   sha256: b2a6b77b0fb0d70ef434c7e381ae2268f5e639dc5d6c6ef91308408b69cdc6f7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/R1FeatureMatch.jpg)
+![](https://i.ormos.uk/85/82/858217efb2abac24f792ea4779f600eb14335daae1508bad082810b53a7874ca.jpg)
 
 The first feature match held at a team-format Pro Tour matched the two teams with the longest names: Pat Chapin and the Dinosaurs (featuring Pat Chapin, Aaron Forsythe, and Eric Taylor) and Frayman 2; Electric Boogaloo (featuring Igor Frayman, Chris Pikula, and Adam Katz).
 

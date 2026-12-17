@@ -67,7 +67,7 @@ When you line up the art from [Nim Lasher](https://web.archive.org/web/200403230
 
 Here are the four individual cards in their proper placement:
 
-<table><tbody><tr><td><div><div><img alt="Nim Lasher" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nim+Lasher"></div></div></td>&#10;					<td><div><div><img alt="Nim Shrieker" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nim+Shrieker"></div></div></td>&#10;				</tr><tr><td><div><div><img alt="Nim Devourer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nim+Devourer"></div></div></td>&#10;					<td><div><div><img alt="Nim Shambler" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nim+Shambler"></div></div></td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Nim Lasher" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nim+Lasher"></div></div></td>&#10;					<td><div><div><img alt="Nim Shrieker" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nim+Shrieker"></div></div></td>&#10;				</tr><tr><td><div><div><img alt="Nim Devourer" src="https://i.ormos.uk/46/d0/46d0c30ad78a0225ba76d39caf9b895d2b777ca774f17155220c8553548b635c.jpg"></div></div></td>&#10;					<td><div><div><img alt="Nim Shambler" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nim+Shambler"></div></div></td>&#10;				</tr></tbody></table>
 
 And here is the full mural, when lined up:
 

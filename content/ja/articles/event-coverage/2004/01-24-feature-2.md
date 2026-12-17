@@ -44,7 +44,7 @@ archive_source:
   sha256: bba91687ccfe3e5e98d7e83401633538765ac9e71532f603e20f4e311d817a75
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoka04/featintja1.jpg) 現在の構築フォーマットを考える上でもっとも重要なファクターといえるのがプレイテストチームの陣容であり、そしてデザインされたデッキである。ときとして呉越同舟ということもあるようだが、はたしてこのグランプリ岡山にむけてプレイヤーたちはどのようにして徒党を組んだのだろうか？　そして、どのようなグループでデッキを選択してきたのだろうか。
+![](https://i.ormos.uk/b4/de/b4deb1eadf2fd8e4a27ca02d7818b972bbea16e4ceb25111a5fdba796301e6b1.jpg) 現在の構築フォーマットを考える上でもっとも重要なファクターといえるのがプレイテストチームの陣容であり、そしてデザインされたデッキである。ときとして呉越同舟ということもあるようだが、はたしてこのグランプリ岡山にむけてプレイヤーたちはどのようにして徒党を組んだのだろうか？　そして、どのようなグループでデッキを選択してきたのだろうか。
 
 （編註：各カテゴリーのデッキリストの詳細は日曜の朝に掲載させていただきます）
 
@@ -64,7 +64,7 @@ render_recovery: []
 
 **Sideboard**: 今回のリアニメイトデッキにたどりついた経緯を教えてください。
 
-![Fling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fling)
+![Fling](https://i.ormos.uk/2f/83/2f8384260d530733aa5c72e07720bbcaeb05822505fdcb38074004428962d490.jpg)
 
 **平林**:禁止カードの制定によって忘れられていたエンジンが《燃え立つ願い/[Burning Wish](https://web.archive.org/web/20040124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish)》というカードによって再び安定した強さを見せるようになったということです。あと、メインボードの《投げ飛ばし/[Fling](https://web.archive.org/web/20040124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling)》によって《退去の印章/[Seal of Removal](https://web.archive.org/web/20040124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Removal)》なんかに耐性がついたことも重要かもしれない。《隠遁ドルイド/[Hermit Druid](https://web.archive.org/web/20040124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid)》がいなくなったから文字通りのアングリー・ハーミットはもう組めない、ということであまりサイドからも対策をされないだろうし、大いに奇襲効果もあるんじゃないかと。
 
@@ -106,7 +106,7 @@ render_recovery: []
 
 先週末に執り行われたPTQ東京3次予選で注目を集めた「おもしろいデッキ」があった。それこそが射場本正巳による無限ライフデッキであり、射場本はベスト4というところまで勝ち上がったのだが、そこで《破滅的な行為/[Pernicious Deed](https://web.archive.org/web/20040124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed)》いり《サイカトグ/[Psychatog](https://web.archive.org/web/20040124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》にやられてしまった。
 
-![Test of Endurance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Test+of+Endurance)
+![Test of Endurance](https://i.ormos.uk/e5/ce/e5ce0ed8c7eb87fd88fd3461e489e1d03162ba44640015fb63f3124398d6b221.jpg)
 
 射場本といえば日本マジック界としてはまだまだ黎明期ともいうべき時期から活躍していたプレイヤーで、はじめてロチェスターというフォーマットが採用されることになったプロツアー・マインツで18位入賞という（当時では考えられない）快挙を成し遂げていたりする人物だ。マインツの活躍があまりにも鮮烈だったために彼はリミテッダーとして印象付けられているかもしれないが、射場本は構築という面でもその独創性で知られた人物で･･･かつては日本三大地雷などとよばれたほどだった。
 

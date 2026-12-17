@@ -71,7 +71,7 @@ render_recovery: []
 ---
 Let's take a look at one of the promos revealed yesterday, Pain Seer. Here's a look at the normal version you can get out of a booster pack and the Game Day promo you can earn at the event.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/wXHJZFYuK6_EN.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/03/24/03249ed34739e4e754eb9111a2b3c2573333eb3cdea32b86bd4ab5d72426b209.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/53/ad/53ad43d1ec797c353e34d198f7ed2cfd6b46892d03fe127404e76e96a3a8d839.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/03/24/03249ed34739e4e754eb9111a2b3c2573333eb3cdea32b86bd4ab5d72426b209.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

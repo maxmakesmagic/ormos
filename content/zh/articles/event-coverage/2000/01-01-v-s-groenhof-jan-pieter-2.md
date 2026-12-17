@@ -44,7 +44,7 @@ archive_source:
   sha256: 159bea2ffd0e20430206c98454e5d7942ddc3967d7b6bd1d9d2ffdc8f4be1e90
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/740.jpg)
+![](https://i.ormos.uk/0a/3f/0a3f4976b9133146196d4c02b14713e742affba34756e6797c30a134f1266bf6.jpg)
 
 笔者才刚坐定，今年度高雄GP的亚军-郭子敬，便笑笑地对我说：「不用写啦，一定马上就输掉了！」原来他在轮抽中想打的是绿黑红三色，但是眼看着今年挪威国家赛季军-Jan拿到了总数七张的杀牌，心都凉了半截；只好多拿生物，往绿黑蓝发展。但在双方于本次轮抽各拿到2-0的战绩后，还是得和最不想遇上的对手较量。
 

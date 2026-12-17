@@ -139,7 +139,7 @@ render_recovery:
   - Wirewood Lodge
   occurrences: 172
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/a977.jpg)
+![](https://i.ormos.uk/4b/85/4b8554dd369465581ad69028082906ceaf13ec763b3fc2071e7df95c2816f05b.jpg)
 
 Your Move Games mainstay Dave Humpherys has found a new life on the golden shores of California. Would his physical distance from his teammates affect his practice time, or will the seemingly twenty-four hours a day he spends on Magic Online keep him at his "A" game? Meanwhile, Pro Tour mainstay and facially pierced Matt Linde seeks to improve on his top sixteen booster draft finish at PT Nice with a win here in freezing Chicago.
 
@@ -199,7 +199,7 @@ While the 1/3 flyer didn't give Linde great top-of-deck options, it did give him
 
 Linde pondered for a while, and then decided to shoot Wirewood Elf on his own turn, plus send Elvish Warrior and Krosan Tusker back to Humpherys hand with his Undo. Bostonian turned Californian Humperys didn't miss a beat, plunking down a 5/4 Treespring Lorian with aplomb. Matt gave Dave another morph to think about, and Dave decided not to trade Treespring Lorian for a bad face down guy. Symbiotic Elf died to the Skill, and Linde played Goblin Machinist to the board against Krosan Tusker.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a976.jpg)
+![](https://i.ormos.uk/62/dc/62dc5069cea7ab91e2561223d8c1f653bae17524aa5cc6d031d8f376ae76d978.jpg)
 
 Dave attempted to cast Mythic Proportions to turn his 6/5 beast into a 14/13 trampler, but Matt was ready with Mage's Guile to act as a poor man's Intervene. Although the Tusker came through unblocked, Linde finally had the opportunity to cast the second Sage Aven, and combined it with Goblin Machinist to mill two lands and a Mistform Mask to the bottom of his deck.
 

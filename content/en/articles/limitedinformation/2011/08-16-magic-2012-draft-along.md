@@ -98,7 +98,7 @@ If you're following along with someone else's prerecorded **Magic Online** draft
 
 If you would have taken a [Doom Blade](https://web.archive.org/web/20110816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) where the person drafting the deck took [Incinerate](https://web.archive.org/web/20110816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate), you'll be able to see exactly what would have happened in the alternate reality that you created by making a different choice for the next seven picks... but then you are back to the [Doom Blade](https://web.archive.org/web/20110816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) world where the person to your left got passed a juicy [Incinerate](https://web.archive.org/web/20110816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) plus all the other dominoes that consequently fell into place. There's just no way to figure out what would have happened after that.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Doom Blade" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Doom+Blade"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Incinerate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Incinerate"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Doom Blade" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Doom+Blade"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Incinerate" src="https://i.ormos.uk/3e/6e/3e6e2f9ddaaa67aaff0a734bd9deb5af426c3a1502268ae32d6d68dcd4991c88.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 By using the Booster Draft Simulator, you can see exactly what would have happened if you made a series of different picks than the person drafting the deck.
 
@@ -198,7 +198,7 @@ If things don't go according to plan and I have to abandon blue or white (which 
 
 **My Pick**
 
-![Mana Leak](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
+![Mana Leak](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)
 
   
 
@@ -210,7 +210,7 @@ This is a pretty late [Stormblood Berserker](https://web.archive.org/web/2011081
 
 **My Pick**
 
-![Ponder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
+![Ponder](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)
 
   
 
@@ -254,7 +254,7 @@ However, I might board in a [Plummet](https://web.archive.org/web/20110816000000
 
 **My Pick**
 
-![Negate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)
+![Negate](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)
 
   
 
@@ -278,7 +278,7 @@ I don't love playing [Amphin Cutthroat](https://web.archive.org/web/201108160000
 
 **My Pick**
 
-![Goblin Grenade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Grenade)
+![Goblin Grenade](https://i.ormos.uk/c4/8e/c48eddb797c5cfa699025ffd978eeb060fa5de0ec19a3f08c29910a429215c8b.jpg)
 
   
 
@@ -636,7 +636,7 @@ At this point the deck actually has the chance to get some very strong aggressiv
 
 **My Pick**
 
-![Llanowar Elves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
+![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)
 
   
 

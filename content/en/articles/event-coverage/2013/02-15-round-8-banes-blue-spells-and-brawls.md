@@ -63,7 +63,7 @@ This final round of Standard play featured Raphael Levy and Ben Stark, two stalw
 
 "Yeah, sounds like you've got a pretty good squad," Stark said with an acknowledging nod.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r8_levy.jpg)  
+![](https://i.ormos.uk/94/ff/94ff775e5a6cbfc32f539e8a438fada695b23c013ee5effddcfe9361d8857462.jpg)  
 *Hall of Famer Raphael Levy, ready to take on Ben Stark in a [Sphinx's Revelation](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) showdown.* 
 
 As the players finished their shuffling, all the while discussing the history of Europe's *Magic* powerhouses, Stark was asked to clip on his microphone, lest the world need to hear his dulcet voice. As he fumbled with the mic, he laughed.
@@ -102,7 +102,7 @@ Once again, Levy led with a [Temple Garden](https://web.archive.org/web/20130215
 
 On his next turn, Levy fired a [Centaur Healer](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Healer) and a [Rest in Peace](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace) into Stark's three untapped lands. Both spells hit play, and Stark use his mana to [Think Twice](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice). On his turn, Stark revealed that he was running into the same issues Levy had last game. He cycled an [Azorius Charm](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm) looking for a land, but instead found himself discarding a [Jace, Memory Adept](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept). He did find a land on the following turn, but his [Isolated Chapel](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isolated+Chapel) came into play tapped, leaving him just enough mana to [Dissipate](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate) Levy's [Thragtusk](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r8_stark.jpg)  
+![](https://i.ormos.uk/1d/9f/1d9f2eb6d03df517133eb1c3a17734c23e1bad961d3b4f5eb4f6d078882efc3c.jpg)  
 *Ben Stark works to find his land drops, all while trying to fight back Levy's army of creatures.* 
 
 Stark began to claw his way back into the game, using [Augur of Bolas](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas) to dig into his deck and an [Azorius Charm](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm) to return Levy's attacking [Heal](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heal)er to his deck. Unfortunately for him, that gave Levy the window he needed to resolve a [Sphinx's Revelation](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for five, refilling his hand. Levy simply untapped on his turn and replayed his [Heal](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heal)er, with a boatload of cards in tow.
@@ -157,7 +157,7 @@ On his turn, Stark milled the top ten cards of Levy's deck. In order to make sur
 
 "I...actually...don't have a counter," Stark said rummaging through his grip. The Orb looked like it would stave things off. In response, all Stark could do was use his [Nephalia Drownyard](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nephalia+Drownyard) to mill Levy for three. Stark kept adding big beaters to his side, including another [Angel of Serenity](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Serenity), while Levy refused to draw threats. Stark continued by padding his life total with [Sphinx's Revelation](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), going up to 14. Stark swung with his mighty fliers, and Levy dropped to 7. One final attack, and Stark had clawed back from 2 life to take the final game of the match.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r8_levy_stark.jpg)  
+![](https://i.ormos.uk/59/16/591662a65dba56828159f8a36263eac3ecd3543b7674c54f5ba90830b15f03b3.jpg)  
 *After a hard fought match, the two players shake hands, wishing each other the best of luck in Day Two.* 
 
 Both players exhaled the tension after the match had closed.

@@ -53,7 +53,7 @@ archive_source:
   sha256: c874f999cae822b99015667be3431fea4ccc6660ee6cf670d3b522c39087f4d8
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpmel02/a951.jpg)
+![](https://i.ormos.uk/19/08/1908849081a00409c97e2c1dec8d4d3173662d5eaf9e36a0f40fed15ee09cc23.jpg)
 
 After a long absence from Magic John Ou decided that the perfect time to make his return would be his hometown GP. Ou has always been a consistent performer in Australian Magic with his one major victory being the Adelaide invitational a few years ago. Merlyn Evans is also another of Australia's most consistent magic players always appearing at the top of the standings and venturing to many of the overseas Pro Tours.
 
@@ -71,7 +71,7 @@ Ou Leads 1-0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a950.jpg)
+![](https://i.ormos.uk/38/89/388955fe35736107305b2ed9aad4760b82678e1e111cb7775f39a328f58142de.jpg)
 
 With only 20 minutes left on the clock Evans knew that he would have to get his deck into top gear as fast as he could or he risked being timed out. Just like the first game the two dropped third turn morphs however Evans refused to trade and took four damage as Ou morphed up a Thrashing Mudspawn. The reason behind the move was clear on turn 4 when he attacked and morphed up an Exalted Angel. 
 
@@ -83,7 +83,7 @@ Tied 1-1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a952.jpg)
+![](https://i.ormos.uk/8c/28/8c284abc6c19bb4a61242c1b706d60dddac44f0843fc6733b24ee3600fd4b751.jpg)
 
 The clock ticked over to 5:30 as the two players presented their decks and prepared for the third and final game. After seeing the speed of Ous deck in the first two games it appeared that he would have a severe disadvantage in this game as the flyers of Evans could easily and quickly tick away at the life of Ou. 
 

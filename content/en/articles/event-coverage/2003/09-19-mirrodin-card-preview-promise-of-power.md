@@ -146,7 +146,7 @@ The most basic application that we might make is between Promise of Power and th
 
 To draw five cards, Skeletal Scrying will cost you six mana, whereas Promise of Power requires only five. Promise of Power is a better deal from the converted mana standpoint (holding their dual payments of five life as equal), but much of the incentive to playing Skeletal Scrying came from its being an instant. A monoblack control player could play a reasonably large Skeletal Scrying at the end of a control player's turn, forcing him to use a Counterspell. Forcing the tap of a couple of mana as well as pulling a Counterspell out of the opponent's hand would allow the black mage to force through hand destruction and a game-winning bomb on his own turn; if the control player let the Skeletal Scrying resolve, he might be in even worse shape. Promise of Power doesn't give players this kind of versatility, but on the other hand, these days, permission is a less relevant concern in Standard, and unlike a Skeletal Scrying for five, Promise of Power doesn't require a black mage to have several cards set up in his graveyard.
 
-![](http://www.wizards.com/sideboard/images/Mir_Promise.jpg)
+![](https://i.ormos.uk/53/9e/539e8515f9b6f135370094f1abe3bea15314d0f2ed3366c8a85aa42fffc0d95f.jpg)
 
 All of that being said, as a pure card drawer, Promise of Power is probably weaker overall than Skeletal Scrying. If all it did was draw cards, though, I don't know that this spell would be played in Constructed deck... but this card can do a lot more.
 

@@ -422,7 +422,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a993.jpg">&#10;        <i>市川洋平</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/43/c5/43c57e468a483453d0fda4021c5b4475aaf63a8803aa3faacf815f57a865967f.jpg">&#10;        <i>市川洋平</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　先手山田は《沼/Swamp》、《汚れた島/Tainted Isle》、《ゾンビの横行/Zombie Infestation》と並べ、Zonbie-Heaval （《ゾンビの横行》と《激動/Upheaval》のコンボデッキ）の匂いをさせる。
 
@@ -440,7 +440,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a994.jpg">&#10;        <i>山田努</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/b8/f5/b8f56908eedde2a9fcf4b527d251fe8d7cf390f036b5f9b19d8bd812e115d5a1.jpg">&#10;        <i>山田努</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　再び先手を取った山田は 3 ターン目に《サイカトグ/Psychatog》をキャスト。  
  　  

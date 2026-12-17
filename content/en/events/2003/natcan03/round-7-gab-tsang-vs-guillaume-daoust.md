@@ -77,7 +77,7 @@ render_recovery:
   - Dragon Scales
   occurrences: 23
 ---
-![](http://www.wizards.com/sideboard/images/natcan03/a946.jpg)
+![](https://i.ormos.uk/e8/9a/e89a53301c992863bbca21b11bb8d7a7917276d6191a7bcb94cb4b0267995bb5.jpg)
 
 After six rounds yesterday only two players emerged with perfect records. They sat next to one another in the draft—with Gab taking late cards away from Guillaume whenever he could—and were now facing off to see which one of them would carry the perfect record forward.
 
@@ -97,7 +97,7 @@ When Gab played his Noble Templar it and the Stinger put and end to the attackin
 
 Gab was attacking with only his Keeneye Aven and leaving the Dive Bomber back in the two-for-one defensive position. Guillaume killed it with a Pinpoint Avalanche and swung in with everything on his next turn. Gab mounted his blocks as best he could and tried to Stinger the Raptor before damage went on the stack but one of Guillaume's morphs was a Patron of the Wild—with double strike the 5/4 Raptor did 10 damage, which was enough for the win with another unblocked morph.
 
-![](http://www.wizards.com/sideboard/images/natcan03/a950.jpg)Gab – 0 Guillaume – 1
+![](https://i.ormos.uk/da/8e/da8e84283463a6aedd57cf3f23e75415967f921771d87c985e817cc869cde2da.jpg)Gab – 0 Guillaume – 1
 
 Guillaume: "You weren't nice to me. You took my green/red cards on the wheel that I needed!"
 

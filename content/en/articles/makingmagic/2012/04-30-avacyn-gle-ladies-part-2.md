@@ -248,4 +248,4 @@ Until then, may you have too many stories to tell in one sitting.
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_LeagueCOMING_Top.jpg)![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_LeagueCOMING_LeftOfButton.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_LeagueCOMING_Button_Static.jpg)](https://web.archive.org/web/20120430000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)
+![](https://i.ormos.uk/f5/6f/f56f088096a0eacb72b3cb08c55505c390ad4269754d803c1bf34c59e27359da.jpg)![](https://i.ormos.uk/8c/07/8c071717cc42b6789bc091444ba564239afbe1af9a9d1c132e77c8fe35988646.jpg)[![](https://i.ormos.uk/6d/c5/6dc55509f6682dcb059306ec6b057da238af54abdbe40803e92ee5c661795558.jpg)](https://web.archive.org/web/20120430000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)

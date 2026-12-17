@@ -73,7 +73,7 @@ render_recovery:
   - Mutilate
   occurrences: 29
 ---
-![](https://www.wizards.com/sideboard/images/gplon02/936.jpg)
+![](https://i.ormos.uk/66/df/66df13c206adf74165b1311a180cd009835ea9b300536d18d8cf99b1a23406e0.jpg)
 
 After the dust from Day 1 had settled four players remained unbeaten at the top of the rankings. Gérard Garcia of France and Pedro Velhinho of Portugal. Garcia has a previous Pro Tour appearance at New Orleans. The Frenchman is running a black-blue Braids beatdown deck and his disruption should give him an advantage against Velhinho's slower black control deck.
 
@@ -83,7 +83,7 @@ Velhinho tried to race with two Nantuko Shades but one died to Edict and he was 
 
 Garcia 1-0 Velhinho
 
-![](https://www.wizards.com/sideboard/images/gplon02/935.jpg)
+![](https://i.ormos.uk/c6/e2/c6e29146ca8d8283179fbdfe283f6d3c54b2c5b315747e9f51e35f2e2a1b932a.jpg)
 
 Velhinho started with a turn 1 Cabal Therapy and hit, taking Chainer's Edict. He followed it up with a Mesmeric Fiend, taking Garcia's fiend and leaving him with Infiltrator, Braids and Aether Burst.
 

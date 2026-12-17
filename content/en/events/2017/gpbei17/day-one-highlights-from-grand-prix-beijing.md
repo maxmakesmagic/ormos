@@ -140,7 +140,7 @@ However, the luckiest of the quad had to be Chen Baiyang, the first player in th
 
 Chen ended up with a solid Red-Green deck, featuring [Sandwurm Convergence](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandwurm+Convergence), [Heart-Piercer Manticore](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart-Piercer+Manticore) and double [Trial of Zeal](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+of+Zeal)! Maybe next time, [Force of Will](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)!
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
+[![](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
 
 **Multi-Color Lovers**
 

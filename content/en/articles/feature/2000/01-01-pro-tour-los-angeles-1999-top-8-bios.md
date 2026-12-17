@@ -78,7 +78,7 @@ After the second draft, he was paired against Top Eight finisher, Patrick Chapin
 
 **Patrick Chapin**
 
-![](https://media.magic.wizards.com/image_legacy_migration/PTLA99/images/Chapin.JPG)
+![](https://i.ormos.uk/f8/10/f810b7883eac87bf566462a4e096145c20a5e7a229b568e7bfab956ace4f7692.jpg)
 
 According to the eighteen year-old Patrick Chapin, preparation was the key to his Top Eight finish here at Pro Tour Los Angeles. "I prepared quite a bit, netdrafting regularly on #MTGPRO. I have to thank them for their high level of competitive drafting, especially Gary Wise and Nate Clarke." In what has become a tradition among the top players in the game, a destination is set the week previous to a Pro Tour and players are invited to come and practice. This time, the site was in Pittsburgh and the team doing the invitations was Team CMU. "CMU's weekend was amazing," said Chapin. "All the players (professionals) from New Jersey, New York, Ohio, Michigan, and Pittsburgh were there. Overall as a group, we did better than any other group in the world." Other than the invitation weekend, Chapin and friend Eric Taylor drove down from Eastern Michigan University (5 hours) to test with the CMU guys over the course of several weekends, as well as drafting at local stores Neutral Ground Detroit and Campus Collectibles (Ann Arbor, Michigan).
 

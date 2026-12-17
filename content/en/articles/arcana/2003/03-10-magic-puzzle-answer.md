@@ -61,7 +61,7 @@ archive_source:
   sha256: 6d8d7751292566247ccd56ec40cb25f519907b9c6145b6d32ae2221d6bc8b5bc
 render_recovery: []
 ---
-![Nantuko Husk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)
+![Nantuko Husk](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)
 
 Here is our answer to Friday's [**Magic** puzzle](/en/articles/arcana/2003/03-07-magic-puzzle-2):
 

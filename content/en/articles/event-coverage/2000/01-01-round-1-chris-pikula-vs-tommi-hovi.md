@@ -44,7 +44,7 @@ archive_source:
   sha256: 97e0f6906e05dc186840f8d739a57caab90daab28ec4c7dc485669e21e5c8811
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a780.jpg)*Chris Pikula vs. Tommi Hovi*
+![](https://i.ormos.uk/cd/3b/cd3b8f0b7535c8f2878d6c847d27340cdafe9787e8dc6202a1341234ec77adb8.jpg)*Chris Pikula vs. Tommi Hovi*
 
 Two old-school superstars met in this first-round Feature Match. Two-time Pro Tour Champion Tommi Hovi had to test his might against perennial Invitationalist and Meddling Mage Chris Pikula. 
 
@@ -58,7 +58,7 @@ Hovi dropped Seton's Desire on his Titan, crushing Pikula's hopes. Pikula shrugg
 
 "That's a pretty fast clock. You killed me turn six. Brutal. I might have been able to win that game just by Predicting you."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a775.jpg)*Tommi Hovi*
+![](https://i.ormos.uk/59/79/59797a743f53fa3e657ea9208779237ee90ee47c3afb0c32d9c775f5d1754844.jpg)*Tommi Hovi*
 
 In Game 2, Peek showed Hovi had two mountains, Deep Reconnaissance, Acceptable Losses, Chainflinger, Metamorphic Wurm and Vampiric Dragon to go with his forest on board.
 
@@ -68,7 +68,7 @@ Hovi continued to play excellent creatures, this time a Springing Tiger. Woe to 
 
 So now Pikula was in the driver's seat, his Puppeteer keeping Chainflinger to one damage a turn, and his Horror sending in the air. Squirrel's Nest turned the race around. Pikula Diabolic Tutored for Dematerialize to shut that down, but in the meantime Hovi added Halberdier. The life totals were twelve to nine in Pikula's favor.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a774.jpg)*Chris Pikula*
+![](https://i.ormos.uk/75/54/7554ae19eece829fee0e1b46979e24139fcddace026a47bc745c1930827cc085.jpg)*Chris Pikula*
 
 And then, it all fell apart. Hovi's Acceptable Losses dispatched Childhood Horror, while the extra cards in the graveyard powered up his Chainflinger to take down Puppeteer. Pikula tried to avoid disaster with Persuasion on the Chainflinger, but Hovi just made a 5/5 Tiger. Zombie Assassin showed up to ease the pain. Hovi calmly laid his eighth land and summoned Vampiric Dragon. Pikula scooped.
 

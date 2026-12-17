@@ -103,7 +103,7 @@ render_recovery:
 ---
 　810人ものプレイヤーを集めたGP 横浜の第 1 回戦。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpyok03/a992.jpg"><br><i>射場本vs.野口</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c2/0e/c20ebd05899c6c39f2cb7bdecd54d8637f4032f32e62b1ab58a36a6197019dc5.jpg"><br><i>射場本vs.野口</i></td></tr></tbody></table>
 
 　射場本はかつての日本マジック界の第一線で戦い、プロツアーマインツではベスト16に輝いたほどの実力者である。しかし、マジックの日本代理店であるホビージャパンへと就職し、その内規でトーナメントプレイヤーとしてのキャリアを中断せざるをえなかったのだった。
 

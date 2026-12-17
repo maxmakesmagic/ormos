@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Firebolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firebolt)
+![Firebolt](https://i.ormos.uk/77/67/7767d544abaf71ee5807fb15adfddd92d442ba9c5770d8dc21afbb64abccb165.jpg)
 
 Matt Vienneau's Pro Tour points have recently run out, but not before he snuck into Canadian Nationals by the skin of his teeth. He calls himself the "Jon Finkel of Canada," needing a miracle finish in order to qualify for Worlds.
 

@@ -87,7 +87,7 @@ render_recovery:
   - Keeneye Aven
   occurrences: 59
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a772.jpg)
+![](https://i.ormos.uk/2d/ce/2dcefe8fc75da461f17b4917ca54d2251fb51415437dbd37b747bcc1a7e80ecb.jpg)
 
 These two players are facing off for the second time this weekend. It seems that Jon has been up at the Feature Match area more often than a normal seat this weekend. There is an electric buzz in the air as the crowd—French spectators aside—want to see the return of Jon Finkel. Back-to-back Top 8 limited finishes should silence his detractors—not that you could find any in the room today!
 
@@ -97,7 +97,7 @@ Both players kept their opening hands and Franck made the first play—he was go
 
 Jon made a morph on the fourth turn and Franck made an Aven Redeemer. You could hear the lock's tumblers falling into place. Jon did not have a fifth land but he did have a Lavamancer's Skills for the morph. Franck sent his Invoker into the breach and Jon blocked with his morph. When Franck attempted to Erratic Explosion it after combat the stack started piling up. Jon unmorphed a Willbender and aimed it at the Battlefield Medic instead. Franck then used a Shock on the annoying wizard who shot the Aven Redeemer, which used its ability to save itself. Willbender went to the yard and Franck used the Battlefield Medic to put a 3-point shield around itself. Finally...the explosion resolved and flipped over land, land...Pinpoint Avalanche and the Medic died as well. Jon arched his eyebrows at the amount of burn in Franck's deck and made some notations on his scorepad.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a784.jpg)
+![](https://i.ormos.uk/fd/44/fd446d39957e14067b215dd04145ba93554f3ca7129f992f35167b9bacda75f2.jpg)
 
 Jon made a morph and Franck made another Starlight Invoker. Ascending Aven from Jon could not get through the Aven Redeemer but it did manage to keep the healer at bay. Franck proceeded to play out a Lowland Tracker, Gustcloak Savior and another Lowland Tracker. It was looking increasingly like Franck was going to win and he urged Jon to play faster, "Can you play with more speed" Jon snorted derisively, "You have been playing much slower than I have." As if to prove his point, when Franck played his third provoker, Jon conceded.
 

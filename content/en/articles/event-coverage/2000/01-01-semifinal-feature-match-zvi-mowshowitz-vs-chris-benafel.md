@@ -44,7 +44,7 @@ archive_source:
   sha256: aceb2d9a2c576bf08f5f7d7f25515228d5c864d74d297aef67b7ba45a1ef2ade
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/694.jpg)*Chris Benafel vs. Zvi Mowshowitz*
+![](https://i.ormos.uk/b5/7e/b57eb60697080c308a228d60aebc358fa6e9ecc7c5a0553972574b2b9c86ed65.jpg)*Chris Benafel vs. Zvi Mowshowitz*
 
 The semifinal match between Zvi Mowshowitz and Chris Benafel is only the second time this pair has been matched up. The last time they played was at the 2000 U.S. Nationals, where Benafel tore up Zvi's Replenish deck with his Ponza deck. "It's my turn to win," said Zvi to Benafel as they entered the match. "You've had your turn."
 
@@ -56,7 +56,7 @@ Zvi starts to take control on the next two turns, laying a pair of Voice of All,
 
 Benafel's next few attempt to get through with anything was met by more countermagic. Zvi allowed several spells, but dropped a few small creatures to hold back on defense against Benafel's small creatures. Zvi ended the first game with one decisive all-out attack, and they moved on to the next game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/690.jpg)*Zvi Mowshowitz*
+![](https://i.ormos.uk/f2/be/f2bee6e658412eb14f07aa1596af8ed572a11470f8f3509a3acb8ca7d2afb843.jpg)*Zvi Mowshowitz*
 
 Benafel came out strong in the second game. Raging Kavu and Kavu Titan came out right away, and Zvi's Crimson Acolyte was blown away by a Thornscape Battlemage. Zvi dropped a Meddling Mage, naming Ghitu Fire, but he threw it in the way of the onslaught. Benafel dropped a Jade Leech, and though Zvi had a Repulse, he was too far behind, and they moved on to Game 3.
 
@@ -70,7 +70,7 @@ Benafel tried to recapture the advantage with Flametongue Kavu and Thornscape Ba
 
 For the fourth game, Benafel started strong with a Kavu Titan and a Raging Kavu. Zvi threw an Apprentice in front of the Raging Kavu, and Benafel waited a turn to drop two creatures past Zvi's countermagic. Zvi Excluded one, but the second hit the table. On the next turn, Benafel considered casting a Skizzik with his attackers, but decided to wait again, and at the end of the turn, Zvi once again cast Fact or Fiction, picking up a Meddling Mage and Voice of All.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/691.jpg)*Chris Benafel*
+![](https://i.ormos.uk/f4/cb/f4cbad4fbb5932a1cb7fc27fb5d68c08f03784e1b1e351f46818a3dd45ec9f9f.jpg)*Chris Benafel*
 
 The tide started turning here. Zvi traded his Mage for Benafel's Battlemage, and then dropped a Voice of All. Benafel tried to push past the Voice with Skizziks and Flametongue Kavu, but couldn't quite make it happen. Another Fact or Fiction gave Zvi a handful of small creatures that quickly hit the table.
 

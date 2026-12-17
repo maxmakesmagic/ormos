@@ -101,7 +101,7 @@ Still, I concede that watching an entire set of precons evolve in succession can
 
 What sort of different approaches? I'm glad you asked.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Blood Clock" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blood+Clock"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Followed Footsteps" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Followed+Footsteps"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Blood Clock" src="https://i.ormos.uk/df/b0/dfb04d6cd505496fe38fe8ccdd007bc44a9532cfa6188a28afddf05b44990026.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Followed Footsteps" src="https://i.ormos.uk/6d/66/6d66fb5911eceefeef2002ec256409426f36a28e945446ffd7ff253a87fb4bd1.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 I've already used the “cheap rare base,” [first with Blood Clock](/en/articles/buildingonabudget/2005/08-22-blood-clock-tool-time), and most recently with [Followed Footsteps](/en/articles/buildingonabudget/2005/12-05-followed-footsteps-gasps-guards-and-gods). I'll come back to this approach repeatedly, but there are certainly other ways that budget deckbuilders can begin to build their decks.
 
@@ -133,7 +133,7 @@ Whew.
 
  
 
-![Helldozer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helldozer)
+![Helldozer](https://i.ormos.uk/3b/96/3b96a658eb82841417a532e40debba812479746b9e189c1fb87a8b4a1b98909c.jpg)
 
 I'll cut to the chase and say that this was my first-ever Ravnica draft and, well, I won. My first pick was [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor+Mortis), second pick [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp), and things fell nicely into place after that. For example, my second pack gave me [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helldozer) and [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rotwurm) in succession. I won the first match 2-0 against a Blue/Black deck splashing Red for [Galvanic Arc](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Arc)s, I won the second match 2-0 against an 1800+ player sporting a White/Green/Black deck with lots of good stuff, and I finished the draft winning my final match 2-1 against, fittingly enough, a White/Red Boros deck.
 
@@ -367,7 +367,7 @@ I've talked about making this a [Mortipede](https://web.archive.org/web/20060123
 
  
 
-![Sakura-Tribe Elder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
+![Sakura-Tribe Elder](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)
 
 Some people will roll their eyes and mutter something along the lines of “How boring. STE... again.” These people don't understand what a superb tool [Sakura-Tribe Elder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) is for the budget deckbuilder. I've already discussed its generic awesomeness in my [*Kamigawa* Commons Review](https://web.archive.org/web/20060123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm99), but think specifically about how it helps me accomplish what I want to in this deck. As I've said, all of my key cards are four mana. The [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede)-Gaze trick costs a whopping seven mana to pull off. My deck uses Gaze and Strands, which presupposes that my deck is full of creatures. [Sakura-Tribe Elder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) helps me ramp up to four mana and beyond, it provides early defense, it thins lands from my deck, and it's a Strands or Gaze target in a pinch. The Elder is even a better when I have [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Germination) on the board. As [Mike Flores recently pointed out](https://web.archive.org/web/20060123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf76), [Sakura-Tribe Elder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) is the best Green card in Standard these days at any rarity, so I'm not sure why I would be eschewing it in my own Black/Green deck.
 

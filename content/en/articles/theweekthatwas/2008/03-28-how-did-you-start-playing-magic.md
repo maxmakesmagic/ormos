@@ -99,7 +99,7 @@ Last year I had the opportunity to travel to Amsterdam to report on the 10th ann
 
 Wessel Oomens, who was also in that long-ago Top 8, explained that regular draft night was a proving ground for players like himself, Noah Boeken, and Alexander Witt.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplill05/r14_oomens.jpg)*Oomens has deep roots in the Dutch Magic scene.*"Years later with Julien Nuijten at the Monday draft, I said, 'Julien, come play with the good players,' " Oomens continued. "A half a year later he was the World Champion. Rogier Maaten and I immediately took him into our team because we recognized his skill. It really helped him a lot ... of course it helped us as well."
+![](https://i.ormos.uk/91/9b/919b976880685f0cde89c9d79127bc3a354063bc53dd2bf27d183f361dbd6588.jpg)*Oomens has deep roots in the Dutch Magic scene.*"Years later with Julien Nuijten at the Monday draft, I said, 'Julien, come play with the good players,' " Oomens continued. "A half a year later he was the World Champion. Rogier Maaten and I immediately took him into our team because we recognized his skill. It really helped him a lot ... of course it helped us as well."
 
 This story is repeated all over the world, on every continent that **Magic** is played. I recently caught up with Brazilian superstar Paulo Vitor Damo da Rosa to see how his **Magic** experience started, and sure enough it began many years ago in a card shop called Jambô.
 

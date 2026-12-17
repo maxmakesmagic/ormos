@@ -377,7 +377,7 @@ The English and Scottish national teams have a natural rivalry that would be put
 
 The draft seemed to go reasonably well for both sides, although after the decks were built the English were convinced of a loss. In particular, Sam Gomersall's Dimir deck only had seven creatures and was forced to play four Stasis Cells as well as some other questionable cards.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm20_gomersall.jpg"><br><i>Sam Gomersall, with pride on the line.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/29/25/2925b768d9b0fdeee26408f3bf034bf1886806456a20e4ab3db395d8305508d8.jpg"><br><i>Sam Gomersall, with pride on the line.</i></td></tr></tbody></table>
 
 Before the match, Gomersall noticed Randy Buehler (he who decides the feature matches) wandering around nearby. 
 
@@ -401,7 +401,7 @@ Gomersall chose to play and led with turn-two Lurking Informant. Taylor had Roof
 
 Taylor then knocked out his opponent's hand with Consult the Necrosages and copied Lurking Informant with Dimir Doppelganger. When his next two plays were Duskmantle, House of Shadow and Vedalken Entrancer, Gomersall's chances of winning this game dropped to near zero. It didn't help that Taylor kept milling spells with his Informant and then Gomersall would draw a land.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm20_taylor.jpg"><br><i>Taylor had the keen ability of not drawing just land.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/48/c5/48c598768e99ab93b7abc29ce6dbb173bf09d476460335e311419f8da6e82cc5.jpg"><br><i>Taylor had the keen ability of not drawing just land.</i></td></tr></tbody></table>
 
 Finally, Gomersall drew into the perfect card: Compulsive Research. When he cast it, what did he peel off the top of his deck? Three more lands. Nice.
 
@@ -441,7 +441,7 @@ Taylor untapped and lapsed into thought with six Swamps and an Island in play. H
 
 Sam dredged Darkblast and Clinging Darkness, Last Gasp, and Consult hit the bin. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm20_taylorgomersall.jpg"><br><i>And a mighty blow was struck for Scotland!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/10/ba/10ba6198aabc8ca1d2696e80907767f7a7cfca18c1cee8874419f0f3569df6e1.jpg"><br><i>And a mighty blow was struck for Scotland!</i></td></tr></tbody></table>
 
 "Man! Everything," he sighed. 
 

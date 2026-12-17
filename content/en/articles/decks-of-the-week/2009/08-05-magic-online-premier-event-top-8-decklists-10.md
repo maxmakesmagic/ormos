@@ -172,8 +172,8 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20090805000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barren+Moor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)
+*   ![](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)
+*   ![](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barren+Moor)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tranquil+Thicket)
@@ -286,7 +286,7 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20090805000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+*   ![](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Qasali+Pridemage)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
@@ -409,15 +409,15 @@ Sort by:
 
 75 Cards 
 
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
+![](https://i.ormos.uk/e0/41/e04145395d14e40886b4ac807644daddad25a8f2fdf3ca4aa389c87b4f5ed5a3.jpg)
 
 [Deal Another Hand](https://web.archive.org/web/20090805000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ardent+Plea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Powder)
+*   ![](https://i.ormos.uk/b6/4f/b64fcd19a7d88e996bc604b0857bf7d8748004b34f9a2d083a4d0fd3c72ce196.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hellkite+Overlord)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forbidden+Orchard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rorix+Bladewing)
+*   ![](https://i.ormos.uk/fa/18/fa1842eadc0e7733bd4d5837834532b4fdbba28cb95687479ee7e29fe3e25b4d.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Violent+Outburst)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karrthus%2C+Tyrant+of+Jund)
 
@@ -521,8 +521,8 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20090805000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Fanatic)
+*   ![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
+*   ![](https://i.ormos.uk/9d/b7/9db77fe89f00b9dc6c57401ee9f5968665cad7e9442ff63a42f32e3a8028e163.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
@@ -627,7 +627,7 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20090805000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+*   ![](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Vision)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)

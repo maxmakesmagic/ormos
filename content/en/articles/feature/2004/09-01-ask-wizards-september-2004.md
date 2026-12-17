@@ -76,7 +76,7 @@ render_recovery: []
 **Q:** "Our online chat channel is trying to identify all the cards used in the banner at the top of [http://gatherer.wizards.com](https://web.archive.org/web/20040901000000/http://gatherer.wizards.com/), and they can't figure out what the green-furred doglike card is (above the word 'database') - can you help? And who makes all those banners? They're really cool!"  
  - Rune, Norway
 
-![Penguin Wizard by Jen Page](http://archive.wizards.com/global/images/mtgcom_askwizards_0904_pic2_en.jpg)
+![Penguin Wizard by Jen Page](https://i.ormos.uk/72/37/72374fc455587dd3a7aca8123c4e260a4c3d2250321af60536a51a30963d8f8d.jpg)
 
 **A:** From **Scott Johns**, **magicthegathering.com** Content Manager:
 
@@ -357,7 +357,7 @@ Have more rules questions about the *Champions of Kamigawa* cards and mechanics?
 
 "To answer your second question, 'Abunas' is plural. If you look closely at the art on [Leonin Abunas](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Abunas), you will see multiple abunas in the background."
 
-![Leonin Abunas art](http://archive.wizards.com/global/images/mtgcom_askwizards_0904_pic1_en.jpg)
+![Leonin Abunas art](https://i.ormos.uk/67/a4/67a4ec06bca4586a6b37e11fe60015855e2060fb40d6faaa944a65bea4df4be8.jpg)
 
   
 

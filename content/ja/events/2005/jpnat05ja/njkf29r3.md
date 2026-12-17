@@ -64,7 +64,7 @@ render_recovery: []
 
 このことはプレイヤーたちも重々承知で、カードのピック優先順位や目指すべきデッキタイプのかたちはほぼ網羅され、それを見越した上での奇襲戦略も考えられるだろう。
 
-![Plow Through Reito](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plow+Through+Reito)
+![Plow Through Reito](https://i.ormos.uk/f1/04/f104e34ffc6278cfb8a39cc1678be5afb726b99a96c1e9b784ab529f2a17645e.jpg)
 
 そこで、今回はおさらいの意味もこめて、この環境で活躍してきた猛者たちに「好きなデッキタイプとキーカード、あるいはドラフトのイメージ」という形でこの環境を紹介してもらうことにしよう。
 
@@ -99,7 +99,7 @@ render_recovery: []
 
 キーカード：「これも特にというわけではないのですが、《閃き牙/[Glitterfang](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glitterfang)》とスピリットクラフト（秘儀・スピリットで誘発する能力群）の組み合わせは好きですね。」
 
-![Kami of Empty Graves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kami+of+Empty+Graves)
+![Kami of Empty Graves](https://i.ormos.uk/38/90/3890e14bc3ab8d94592d62ca125a1c6dbdbc992bfd284d0f4aa9d60dad7e9f8f.jpg)
 
 ### ■志村 一郎（茨城）
 

@@ -98,7 +98,7 @@ Also among the missing are some pretty high-profile, hardcore gamers. Joining Ol
 
 So why am I so sure that Osyp and company won't be in attendance? In addition to worldwide prerelease tournaments for *Ravnica: City of Guilds*, there is also a special [exhibition tournament](https://web.archive.org/web/20130522001657/http://wizards.com/Magic/Magazine/Article.aspx?x=events/release/russia) taking place this weekend in Moscow, Russia to celebrate the release of *Ninth Edition* in its ninth language – Cyrillic. 
 
-![](http://www.wizards.comhttp//www.wizards.com/magic/images/mtgcom/arcana300/811_9eR2.jpg)
+![](https://i.ormos.uk/d5/58/d558959fd55d7a6b96da9ceba73f62fd094a083ca50ad415ebf4b87a41639cd0.jpg)
 
 The format for the weekend is Local Heroes vs. The Best of the Rest. Sixteen of the top players from Russia, Ukraine, and Belarus will be pitted against a murderer's row of the game's top talent. Players on each side will play against every other player from the opposing side once in single-game matches. At the end of 16 rounds of Sealed Deck play (something of a misnomer here, since there are no *Ninth Edition* Tournament packs – players will build their sealed deck out of five booster packs of *Ninth*), the tournament will cut to a Top 8 with the top 4 players from each side advancing.
 
@@ -108,7 +108,7 @@ To make things a little more interesting, the players will be segregated for the
 
 Osyp Lebedowicz, who despite his Ukrainian heritage will be playing for the Best of the Rest, was looking forward to the event even though it meant missing the prerelease of *Ravnica*. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptams04/fm26_3.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Osyp's hopping the pond to celebrate the introduction of Russian cards.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/d5/9f/d59fa52780c437a31f30ea525973a9fb36621ef296c9be51afa101ba1ac55742.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Osyp's hopping the pond to celebrate the introduction of Russian cards.</td>&#10;    </tr>&#10;  </tbody></table>
 
 “It should be fun," Osyp said, downplaying the possibility of the draft turning cutthroat. “I'm not sure how competitive it will be. I think it will be pretty good spirited, like a prerelease."
 
@@ -126,7 +126,7 @@ As for playing with *Ninth Edition* in Limited, Remie explained that he really l
 
 One of the players that will be trying to get through Remie's Giant Spiders will be Rustam Bakirov. Rustam is best known for winning [Grand Prix-Leipzig](/en/events/2005/gpleip05/rustam-leaves-leipzig-in-ruins) and has made the Top 4 of Russian Nationals twice. He also made the Top 4 in the last big event in his country three years ago. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/gpleip05/win.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Bakirov triumphed over an 898-player field at GP-Leipzig.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/9f/27/9f276a08c5cf358e3504cb0c38706df6c14616a99cadaba32f1e617b61f12eb5.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Bakirov triumphed over an 898-player field at GP-Leipzig.</td>&#10;    </tr>&#10;  </tbody></table>
 
 “It is a long-overdue move on Wizards' part," answered Rustam when asked about how he felt to have a set released in Cyrillic – and about the Invitational. “I certainly think that **Magic** will grow. I think that such an event is really great. Russia hadn't any sort of 'major' event since GP Moscow in 2001. And the fact I'm invited makes me proud."
 

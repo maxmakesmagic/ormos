@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270028.jpg)
+![](https://i.ormos.uk/7c/82/7c8209a407f93448f2bdefcc5a36c7c0c10c8693d1e3cbe04a919cf06aab1eb3.jpg)
 
 With the deck construction time over it was time to find out what some of the big names thought about their sealed deck. I decided to talk with Ken'ichi Fujita, winner of Grand Prix Tokyo and Grand Prix Taipei 1999, who is regarded by his countrymen as one of Japan's best Limited players. I looked through the pile of cards that had not made the cut for Ken'ichi's deck and was startled when I found a Treva, Sunscape Master, Armadillo Cloak, two Thornscape Apprentice and a Benalish Trapper as well as plenty of other strong cards to choose from these colors. So you are probably thinking you would been very happy to have those cards in your deck but remember this was Ken'ichi's side board.
 

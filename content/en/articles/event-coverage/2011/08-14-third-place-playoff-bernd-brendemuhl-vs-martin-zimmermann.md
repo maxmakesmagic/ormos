@@ -56,7 +56,7 @@ Next answer: [Grave Titan](https://web.archive.org/web/20110814000000/http://gat
 
 Bernd Brendemühl 0 – 1 Martin Zimmermann
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/playoff_bernd_brendemuehl.jpg"></div>&#10;&#10;			<div><i>Bernd Brendemühl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/fc/0e/fc0e8cb5e0dcaed9d50d19610995d03f09490d4830ae9dd800728273dbde7f68.jpg"></div>&#10;&#10;			<div><i>Bernd Brendemühl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 "Tell me, are you leaving the [Kargan Dragonlord](https://web.archive.org/web/20110814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kargan+Dragonlord)s in?" Zimmmermann asked jokingly. Brendemühl politely declined to reveal his sideboard plan to his opponent. He did reveal it to the coverage reporter, though. Brendemühl brought in 1 [Koth of the Hammer](https://web.archive.org/web/20110814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer) and his 3 [Shrine of Burning Rage](https://web.archive.org/web/20110814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Burning+Rage), taking out 3 [Searing Blaze](https://web.archive.org/web/20110814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze) and 1 [Burst Lightning](https://web.archive.org/web/20110814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning)
 
@@ -96,7 +96,7 @@ Again, Brendemühl was scarce on lands, not drawing a fourth for three turns. [K
 
 Bernd Brendemühl 1 – 2 Martin Zimmermann
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/playoff_martin_zimmermann.JPG"></div>&#10;&#10;			<div><i>Martin Zimmermann and his Playoff winning neckline.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/0d/e2/0de2471d17a2fca4c64af11d64aa9b85febaf7d542ce0a6036fef0e320e3d12c.jpg"></div>&#10;&#10;			<div><i>Martin Zimmermann and his Playoff winning neckline.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### **Game Four**
 

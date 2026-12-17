@@ -136,7 +136,7 @@ render_recovery:
   - Thought Nibbler
   occurrences: 90
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a741.jpg)
+![](https://i.ormos.uk/dc/14/dc1464ba14e65bc6cea33374789fac2ca70bf68a58619358e1886d85c1a10fa5.jpg)
 
 Last round of the Swiss portion of the Pro Tour. On one side Zev Gurwitz, the New Yorker who fine-tuned the Psychatog deck into perfection creating a monster that refuses to step down from the top of the Standard hill. On the other side Jeroen Remie, another great player from the Netherlands.
 
@@ -159,7 +159,7 @@ Jeroen 1-0 Zev.
 
 Again Remie came out smoking with a second turn Mongrel and again Gurwitz answered with a turn three Looter. The Hound took a bite and Cartographer showed up.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a742.jpg)
+![](https://i.ormos.uk/37/26/3726e9088606684bad165c79f95eff48bea7dc4a01c04a060471c822700b9a45.jpg)
 
 The American threw a Scorching Missile at Remie who attacked him down to twelve on the next turn. In the process he discarded Roar to the Mongrel and brought a huge token into play.
 

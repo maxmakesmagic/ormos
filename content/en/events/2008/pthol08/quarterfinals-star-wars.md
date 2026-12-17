@@ -387,7 +387,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/qf2_damo%20da%20rosa.jpg"><br><i>Paulo Vitor Damo da Rosa's name takes up nearly half of this caption.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c3/06/c306845c56f11c248afbfb5aa9261cf6970f9b3c0c2a4a097a8238972072e51a.jpg"><br><i>Paulo Vitor Damo da Rosa's name takes up nearly half of this caption.</i></td></tr></tbody></table>
 
 Welcome to the star power match of this Top 8. With eight Pro Tour Top 8s between them, Shuhei Nakamura and Paulo Vitor Damo da Rosa are both intimidating opponents to sit across from. Shuhei went through the tournament with only a single blemish on his record, while Damo da Rosa was the last player to squeak into the Top 8. They sat down across from each other as equals, both searching for their first Pro Tour win to add to their already impressive resumes.
 
@@ -403,7 +403,7 @@ Paulo spent a number of minutes thinking about what to sideboard, though he had 
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/qf2_crowd_nakamura.jpg"><br><i>An eager crowd gathers to watch Nakamura and Damo da Rosa fight it out on the webcast.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/81/64/8164c4add6933399396733134ae80c33c2a082f46f54422ffa4b6dbcf6a76a66.jpg"><br><i>An eager crowd gathers to watch Nakamura and Damo da Rosa fight it out on the webcast.</i></td></tr></tbody></table>
 
 Paulo's opener for Game 2 seemed miserable, with 2 Cryptic Command and Razormane Masticore plus four lands, but he must have figured that he'd have enough time to keep ahead of Nakamura's beats on the play, and then use the Masticore to drop the hammer on whatever got past his counters. Things rapidly improved for Paulo with a pair of Ancestral Visions off the top, though Nakamura did manage to resolve two Bitterblossoms while Paulo dealt with Tarmogoyf and Imperious Perfect. By the time Razormane Masticore resolved, Paulo was facing four Faerie Rogues already and an extra two a turn, meaning his life total was certainly in danger. Damnation cleared the board, but the Blossoms rapidly recruited two more weenies a turn for Shuhei's air force. Thoughtseize stole Mistbind Clique from Paulo, revealing Rune Snag, Cryptic Command, and another Masticore while Paulo looked for better answers to the problems in front of him by drawing four cards on consecutive turns.
 
@@ -423,7 +423,7 @@ Paulo led off Game 4 with a Faerie Conclave and Mutavault, while Nakamura had a 
 
 Paulo Vitor Damo da Rosa 2, Shuhei Nakamura 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/qf2_nakamura.jpg"><br><i>Shuhei Nakamura adds to his army.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8b/08/8b0871853a1ca5d599ea6bc2205073de8bd8e0f54e22d8a30f5043b24b364839.jpg"><br><i>Shuhei Nakamura adds to his army.</i></td></tr></tbody></table>
 
 The pace of play was almost like playtesting, taking only 35 minutes to complete four games in this seesaw battle.
 

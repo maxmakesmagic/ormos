@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *por Sideboard Staff* 
 
-El primer juego fué bastante rápido comenzó con Daniel bajando una tierra, James a su vez también bajó una tierra y cedió turno, Daniel baja tierra y juega Dauthy Slayer. James baja una tierra y juega Oath of Druids. Daniel al final del turno de su oponente juega Demonic Consultation en busca de Lake of the Dead misma que baja en su turno; ataca con el shadow y juega Hatred de 18 sobre el mismo, marcando así el final del primer juego.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBA00/914.jpg)
+El primer juego fué bastante rápido comenzó con Daniel bajando una tierra, James a su vez también bajó una tierra y cedió turno, Daniel baja tierra y juega Dauthy Slayer. James baja una tierra y juega Oath of Druids. Daniel al final del turno de su oponente juega Demonic Consultation en busca de Lake of the Dead misma que baja en su turno; ataca con el shadow y juega Hatred de 18 sobre el mismo, marcando así el final del primer juego.![](https://i.ormos.uk/b3/fb/b3fb8efe5217085d41e96d8d745472cf94baded9960734832d3e389891ce23b0.jpg)
 
 0-1 
 

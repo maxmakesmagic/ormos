@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/929.jpg)
+![](https://i.ormos.uk/55/7f/557f8c34cea106699240ce50a76fddb110a3dcc1dfee2face61737d60f486310.jpg)
 
 Could Jon Finkel break the $200,000 career winnings mark? That was the question when he sat down for a second round match against Joe Weber. The winner would be guaranteed at least $6,500 (while the loser had to settle for $4,000) and that $6,500 would be enough to put Finkel over the 200K-mark before anyone else had moved to 6 digits at all. 
 

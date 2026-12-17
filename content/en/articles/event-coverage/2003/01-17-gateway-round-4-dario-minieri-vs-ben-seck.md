@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Visara the Dreadful](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Visara+the+Dreadful)
+![Visara the Dreadful](https://i.ormos.uk/42/31/423182919565f099682aa8f6adbd3e5aff6a3044930937283770f819cf604e67.jpg)
 
 Ben Seck's reanimator deck has been the buzz of the gateway. Not only is it effective, but also it has that "cool" factor that causes crowds to gather and watch it. Let's face it, who doesn't like bringing back big, fat monsters? It was done effectively at Pro Tour Houston, and apparently the strategy lends itself well to the current Standard environment. Granted, the speed and build are a bit slower, but the end result is the same: staring down a hard to kill, board dominating creature.
 

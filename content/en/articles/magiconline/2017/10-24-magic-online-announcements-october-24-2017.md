@@ -92,7 +92,7 @@ Check in weekly for the latest updates!
 
 Vintage Super League (VSL) is live tonight at 5 p.m. PT on [Twitch](https://www.twitch.tv/magic)! There will be no VSL next week on October 31, but the stream will resume the week after on November 7.
 
-![](https://media.magic.wizards.com/images/hero/VSL%20W7%20Promo.png)
+![](https://i.ormos.uk/7c/0c/7c0c2ad84337c2e93f9d46c3859dd4400e5876492abd6273f58fc8cd6616f751.png)
 
 Interested in the decklists being played on VSL? Decklists are updated weekly and can be found [here](/en/articles/magiconline/2017/12-06-vintage-super-league-season-7-decklists).
 

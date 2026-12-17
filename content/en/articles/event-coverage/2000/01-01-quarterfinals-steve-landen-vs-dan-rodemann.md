@@ -44,7 +44,7 @@ archive_source:
   sha256: c7a5cd19297455e1efcf1c89651c52c8e7c08e0df1fa57f0e6a1380272bc649f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/AMCHAMP01/941.jpg)*Steve Landen vs. Dan Rodemann*
+![](https://i.ormos.uk/f5/89/f589133f094f326351c0ef470d840f3a01523995f3d268f635933519ce25641c.jpg)*Steve Landen vs. Dan Rodemann*
 
 Quasi-friendly banter abounded as these players sized each other up. Landen bolstered his opponent's confindence claiming that his match was unwinnable. He went on to demonstrate his incompetence by forgetting his home address.
 

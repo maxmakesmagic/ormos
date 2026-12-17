@@ -93,7 +93,7 @@ Ruel 13 VS Van de Logt 6 という状態での殴り合い。何せ Van de Logt 
 
 Ruel 1-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/499.jpg)
+![](https://i.ormos.uk/dd/f0/ddf0c8e9f41f0827d56973476121395b2d91049c8a0c9d783081dc58c9c9680a.jpg)
 
 ### Game 3
 
@@ -147,7 +147,7 @@ Van de Logt もツモぎった Plague Spitter こそ通ったものの、ハン�
 
 Ruel 2-2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/493.jpg)
+![](https://i.ormos.uk/f4/64/f464fe03fde9c948d15fc3c041f2eabb5b16932336cb895ca46a3580a94f1332.jpg)
 
 ### Game 5
 

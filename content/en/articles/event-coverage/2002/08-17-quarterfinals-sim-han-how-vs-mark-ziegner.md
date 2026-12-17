@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a572.jpg)
+![](https://i.ormos.uk/2e/01/2e012afcf92cddfc0a96d3a9de9fd84a309c6665cc45ba668e5f8ff58c0ff8f0.jpg)
 
 Everyone expected Mark Ziegner to be playing on Sunday, although not in this format, and not in this capacity. As a member of the German National Team, Ziegner—with Kai Budde and Felix Schneiders—will be playing in the team draft finals as expected. But he's filled up his plate by making the individual Top 8 as well, and will now attempt to join Jon Finkel as the only player to win the individual and team events at the same Worlds.
 
@@ -93,7 +93,7 @@ Han How drew a third land and a [Squirrel Nest](https://web.archive.org/web/2002
 
 Ziegner played a [Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog), then killed the Looter and shrunk the Centaur with a [Fire](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire). On his next turn he shrunk the Phantom again with a Flametongue, but he wasn't out of the woods yet. A [Burning Wish](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish) got a [Deep Analysis](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) from Ziegner's sideboard , and he also played a second 'Tog.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a574.jpg)
+![](https://i.ormos.uk/85/dd/85ddeb9e8a659c66294954d463ba3695a0d27e5e284d93312160a4b1005bb5c5.jpg)
 
 After a few mana draws, Han How eventually drew and played a second Looter. Ziegner let it resolve, the [Repulse](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse)d his own [Flametongue Kavu](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) then recast is to kill the blue 1/1. Ziegner then played his own Looter, quite an eccentric card for a 'Tog deck.
 
@@ -115,7 +115,7 @@ Han How laid his third land and cast a [Wild Mongrel](https://web.archive.org/we
 
 Ziegner made another Familiar and finally put out a blue mana source. Han How didn't find the land he needed, so he just attacked with the team and pitched a [Deep Analysis](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) to his Mongrel. When he went to flash it back in his second main phase, Ziegner [Memory Lapse](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse)d it out of the game. On his next turn, Han How made the same attack and again discarded an Analysis to his Mongrel, but this time Ziegner [Repulse](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse)d the Hound, giving Han How the option of drawing cards or putting his creature back out. The Malaysian opted to flash back the Analysis, but still found no fourth land.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a573.jpg)
+![](https://i.ormos.uk/66/ba/66ba62c0906d80c85b094ad26b9438c6a507096d74d4e49e80f1ccc59f61d5ff.jpg)
 
 Ziegner cast [Deep Analysis](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) and passed. Han How attacked with four Squirrels; one was blocked, two were [Fire](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)d, and one got through, bringing Ziegner to six. Ziegner untapped, flashed back his Analysis going to three, and attacked with his Familiar. A [Flametongue Kavu](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) killed Han How's last Squirrel, and Ziegner also added a [Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) to the table.
 

@@ -37,7 +37,7 @@ archive_source:
   sha256: fada70134f50483af86876bf2e2fb1a9e38136ce91521db5483f5b4f4aa7517c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/895.jpg)*David Price vs. Doctor Wong*
+![](https://i.ormos.uk/94/bb/94bb5f09b8ad052f7dedd907b9e35fb137d786a17200a81589782cbc47ea4b0e.jpg)*David Price vs. Doctor Wong*
 
 In the fourth round of 2001 Pro Tour Tokyo, David Price from the United States faced Chen Yu Wong from Taiwan. While most players know Price's accomplishments, which include one Pro Tour victory, Wong is more unknown. However, he is one of the best Taiwanese players. The nickname "Doctor" was given to him because he likes making decks, and the good Doctor's decks must be pretty good too as he managed to become the Taiwanese National Champion last year. He has also made the Top 8 in the APACs.
 
@@ -47,7 +47,7 @@ For this tournament, Wong had chosen to play a black, red and blue controllish d
 
 Wong won the die roll and chose to play. He drew an opening hand that consisted of three lands, two Fact or Fictions, a Recoil and a Nightscape Familiar. Obviously he kept it, and he dropped a second turn Nightscape Familiar. Price mulliganed once. He then kept a hand with two lands, two Ghitu Fires, a Void and an Urza's Rage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/896.jpg)*Chen Yu Wong*
+![](https://i.ormos.uk/84/0f/840fe019a42320c9233e4ac1f780f96ef5655d0984a45f740332da03187af001.jpg)*Chen Yu Wong*
 
 Price used one of the Ghitu Fires to kill the Nightscape Familiar, which seemed to be a wise choice. Wong didn't play anything but land for the following two turns. Meanwhile, Price got out a Nightscape Familiar of his own. Then, during Price's fourth end of turn step, Wong cast Fact or Fiction, flipping over a Terminate, a Urborg Volcano, a Flametongue Kavu, an Opt and a Salt Marsh. After a bit of thinking, Price split up the cards, and Wong picked the pile with the Terminate, Urborg Volcano and Opt.
 
@@ -75,7 +75,7 @@ The second game was way faster than the first one. Price sideboarded in creature
 
 Meanwhile, Price's opening hand held four lands, a Nightscape Familiar, a Void and a Skizzik. He dropped a turn two Nightscape Familiar, and then he summoned a turn three Blazing Specter that immediately started attacking both Wong and Wong's hand. Price then tried to cast Skizzik with kicker, but Wong was able to keep it away by Excluding it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/897.jpg)*David Price*
+![](https://i.ormos.uk/1a/9b/1a9b9350dcb0306cf71d4ffbee6d9a14f1610a7bc4ee49be4a503f5fe52f48e7.jpg)*David Price*
 
 Finally, Wong drew a Salt Marsh, which he played. Still, the Specter and the Familiar kept whittling down Wong's life total, and the Doctor cast Fact or Fiction looking for answers in response to Price attacking. He flipped over a Fact or Fiction, a Lobotomy, two lands and a Nightscape Familiar. Price took a good while thinking about how to divide the cards. He looked at the board situation, then at his hand and then at the board situation again. Finally he chose to put the Lobotomy and the Fact or Fiction in one pile, the pile Wong ended up taking. Then he went down to eleven life.
 

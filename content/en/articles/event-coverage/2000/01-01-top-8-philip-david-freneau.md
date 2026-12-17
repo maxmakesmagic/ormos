@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/720.jpg)*Philip Freneau*
+![](https://i.ormos.uk/e3/12/e312f2a081d68df5400e52f71fa3b4bb9abfe67802e7804a8bdc5037c09ff770.jpg)*Philip Freneau*
 
 "This tournament has been really good. Just pretty much everything has been working out, like, I've been getting good draws and my opponents haven't," Phil Freneau says. In his fifth Pro Tour, the 17-year-old broke into the top, entering the playoff as the second seed.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: b3030f13084d398a3ad8160d41a0cd21cdb8293ba985c3f6dddd151fbe91a2d9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/891.jpg)*Adrian Sullivan vs. Casey McCarrel*
+![](https://i.ormos.uk/16/5e/165ee8abbab2da565fe64dc92adac26ab37bb9526c55d1bc5ca57df049692969.jpg)*Adrian Sullivan vs. Casey McCarrel*
 
 ### Game 1
 
@@ -58,7 +58,7 @@ Sullivan 0 - McCarrel 1
 
 Adrian chose to go first this game. Casey started off quickly with a Thunderscape Apprentice, and followed up with a second turn Rogue Kavu. Adrian answered by playing a Shoreline Raider. Casey played a Mountain, and obviously had not drawn any Forests. Still, it was hard for Adrian to capitalize on this, as he missed his fourth land drop. He played a Sunscape Familiar, while Casey used the Apprentice's Black ability to make Adrian lose a life. Adrian then attacked with the Raider and dealt two damage, and played Collective Restraint. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/894.jpg)*Adrian Sullivan*
+![](https://i.ormos.uk/97/d1/97d1627a50209e4d1e8e7c8bdb3ede1667e5a65be7082f632f2455a0e622841e.jpg)*Adrian Sullivan*
 
 Casey paid two mana, and attacked with Rogue Kavu, dealing three damage. Adrian swung back with Shoreline Raider and played a Stormscape Battlemage with white kicker, gaining three life. He still had not draw a fourth land. Likewise, Casey was stuck at four lands and no forests. He attacked with the Rogue Kavu, and it came through again for three damage. On the following turn, Adrian answered back by attacking with the Raider and Battlemage, and then played Hobble on Rogue Kavu, which finally drew him into a fourth land.
 
@@ -75,7 +75,7 @@ Casey decided to play first this game, and Adrian mulliganed his opening hand fo
 
 Casey then attacked with Serpentine Kavu, which got through for four damage. This was followed up with Casey playing a second Rogue Kavu. Even though he only had three lands, Adrian was in a comfortable position thanks to his Acolyte and Visionary. Things got even better when he played a Stormscape Apprentice on the next turn, and commented "I've got The Solution over here!" Still, Casey attacked with the Serpentine Kavu, and as expected, Adrian made it Red and blocked with Crimson Acolyte.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/895.jpg)*Casey McCarrel*
+![](https://i.ormos.uk/65/3f/653f60f33eafc975455581e948f8117c730642fab16822365e47222dc4df77f3.jpg)*Casey McCarrel*
 
 Adrian drew and was still stuck at three land, so he played conservatively and sent the turn over, which left mana open to handle all of Casey's threats. Once again, Casey ran the Serpentine Kavu into the Red Zone, and Adrian used the same Acolyte/Visionary trick to keep it contained. However, Casey played a key card afterwards when he used Thornscape Battlemage to shoot down Crimson Acolyte. This wasn't the best thing in the world for Adrian, but he did play a Shoreline Raider, which could block most of Casey's team. Once again, Casey had the answer, as he used Darigaaz's Charm to kill off the Shoreline Raider. With the path cleared, he attacked with all of his creatures, which were unblocked and dealt eight damage. To make the board position even more hopeless for Adrian, Casey played a Thornscape Master. 
 

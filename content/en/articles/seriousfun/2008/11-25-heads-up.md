@@ -122,7 +122,7 @@ Laura decided she didn't "really care about winning," so she volunteered to be o
 
 Sure enough, on Laura and Matt's second turn, down came the [Nightsky Mimic](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightsky+Mimic). I don't know how she does it—turn two, every single game with that deck, there's the Mimic, and you just know it's going to hit you for 4 every single turn until you kill it or it kills you, usually the latter. Nice trick if you can pull it off!
 
-![](http://wizards.com//mtg/images/daily/sf/sf14_mimic.jpg)  
+![](https://i.ormos.uk/bf/f3/bff379c4783c76152af2e09d99ddbe2f81dfab86fc720af42c846f7e3dcb568c.jpg)  
 
 Andrea used our third turn to put [Shield of the Oversoul](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+the+Oversoul) on her turn-two [Safehold Elite](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safehold+Elite) (whoo!). My half of our turn was, shall we say, less productive. All I could do was play back down the (tapped) [Crumbling Necropolis](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Necropolis) that I'd played (tapped) on turn one and returned for a (tapped) [Rakdos Carnarium](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Carnarium) on turn two. The high price of fixed mana! Oh well, basically nothing in my deck costs one or two anyway.
 
@@ -142,7 +142,7 @@ See, I had four mana up and a [Wrecking Ball](https://web.archive.org/web/200811
 
 "That's terrible," I said. "You are the enemy of fun."
 
-![](http://wizards.com//mtg/images/daily/sf/sf14_shock.jpg)  
+![](https://i.ormos.uk/c1/ef/c1efa03852f68f3da83fd118f4c0be6d178f939003eed0f60459979188f925d5.jpg)  
 
 It's true that I hate mana-screwing people, with exceptions for special occasions (like locking Dave out of a Cube Draft game with [Strip Mine](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strip+Mine) and [Crucible of Worlds](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds), which somehow he didn't seem to get much enjoyment out of). I was also legitimately worried about that Hatchling ... and on top of that, I *really* wanted to know what Matt's deck did, and I wasn't going to find out if I trashed his obviously fanciful mana base.
 
@@ -154,9 +154,9 @@ Meanwhile, Matt was doing very little. His [Wall of Shards](https://web.archive.
 
 Through all of this, of course, there was my favorite thing about Two-Headed Giant: the *conspiring*. No, not the [Æthertow](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86thertow) kind of conspiring; the heads-together, hushed-whisper, what-happens-next kind of conspiring.
 
-![](http://wizards.com//mtg/images/daily/sf/sf14_conspire1.jpg)  
+![](https://i.ormos.uk/ca/f7/caf772bf34f4f2a51ad32a298cfc7c4b466cc4b541311453bb01f53c63dda085.jpg)  
   
-![](http://wizards.com//mtg/images/daily/sf/sf14_conspire2.jpg)  
+![](https://i.ormos.uk/3b/09/3b09156ee9a39feeccfcd94ad58c21a765e6050d1ffcab7770bbd1a72edc3b2b.jpg)  
 
 Laura lost her [Nightsky Mimic](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightsky+Mimic) to Andrea's [Oblivion Ring](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) when it had "only" dealt us 12 damage—I kept a tally—but she was far from helpless. [Agent of Masks](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Masks) drew applause from Andrea as a sterling choice for multiplayer. The next turn, Laura plunked down [Divinity of Pride](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divinity+of+Pride), immediately boosting it up with a greedy (and thematically appropriate) [Edge of the Divinity](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edge+of+the+Divinity).
 
@@ -168,7 +168,7 @@ I was quick on the draw with another [Wrecking Ball](https://web.archive.org/web
 
 ... [Odds](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odds)?! As in, [Odds // Ends](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odds+%2F%2F+Ends). Flip a coin, all that. Wow! Either way, it didn't look good for us. Either Matt could copy [Wrecking Ball](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrecking+Ball) to nuke one of Andrea's creatures—or my [Rakdos Carnarium](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Carnarium), say—or, worse for us, that [Divinity of Pride](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divinity+of+Pride) was sticking around. The coin flip came up ...
 
-![](http://wizards.com//mtg/images/daily/sf/sf14_heads.jpg)  
+![](https://i.ormos.uk/2a/b4/2ab46ba7a1ab395dc8f05a9a59409d8b3dc173925bc82a89f0888402bdde5089.jpg)  
 
 ... heads! [Divinity of Pride](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divinity+of+Pride) was safe. (And man, with our repeated, predictable double-[Vanquish](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vanquish)er attacks, [Ends](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ends) would have been a beating too!)
 
@@ -176,7 +176,7 @@ The very next turn, the Divinity was joined by a [Deathbringer Liege](https://we
 
 Ah, but Andrea and I weren't out of tricks yet, and Laura and Matt were still dangerously low on life. I had drawn [Torrent of Souls](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Souls) a few turns earlier and was just waiting on my fourth land, which generously showed up this turn. Andrea slammed down [Wilt-Leaf Liege](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege), pumping up all her creatures, and I pulled [Prince of Thralls](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prince+of+Thralls) out of my graveyard with [Torrent of Souls](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Souls). My only other creature was a [Villainous Ogre](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Villainous+Ogre) that I didn't have enough mana to regenerate, but still, that meant we were attacking with two 4/4s with deathtouch, a 4/3 that could regenerate, a 5/2, and a 9/7—and, oh yeah, that whole [Prince of Thralls](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prince+of+Thralls) thing.
 
-![](http://wizards.com//mtg/images/daily/sf/sf14_unmake.jpg)  
+![](https://i.ormos.uk/5f/2e/5f2ee787f3e1781e57a5641cc7729d5d96bded25c3596b551709787496db5ddf.jpg)  
 
 Naturally, Matt had [Unmake](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unmake) for [Prince of Thralls](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prince+of+Thralls), which was removed from the game without once asking its wonderfully lopsided question of our opponents. Oh well. It was still a huge attack, and Laura ended up losing both her [Deathbringer Liege](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathbringer+Liege) and her [Agent of Masks](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Masks) in blocks to keep them alive at 8 life.
 
@@ -184,7 +184,7 @@ Laura rebuilt quickly, however. After she'd swung in and gained her 7, she playe
 
 Matt played [Gemhide Sliver](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemhide+Sliver) and ... [Transguild Courier](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transguild+Courier).
 
-![](http://wizards.com//mtg/images/daily/sf/sf14_courier.jpg)  
+![](https://i.ormos.uk/77/9e/779ef608fcbbabc44a06806d0b979f420abaffe841cfa9063dd5ed17e7341291.jpg)  
 
 "Oh!" I said. "That's a real clue."
 
@@ -194,13 +194,13 @@ Me: "... [Bloom Tender](https://web.archive.org/web/20081125000000/https://gathe
  Matt: "Oh, that's a good idea! ... But no. Not [Bloom Tender](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloom+Tender)."  
  Me: " ... "
 
-![](http://wizards.com//mtg/images/daily/sf/sf14_confused.jpg)  
+![](https://i.ormos.uk/ac/60/ac6098bf4d1e02f38c8add75dac3ba2bb5acc38bb50c965448ffe71cbb412520.jpg)  
 
 On our turn, I sent [Voracious Hatchling](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voracious+Hatchling) back to Laura's hand with [Ogre Savant](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Savant), and Andrea made one last big attack, sending in [Troll Ascetic](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic), both [Wren's Run Vanquisher](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%27s+Run+Vanquisher)s, and [Wilt-Leaf Liege](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege). [Mourning Thrull](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mourning+Thrull) made a block to keep them alive, and we had to pass the turn back.
 
 Laura made one more attack to see if we were sandbagging anything (or, you know, just for the heck of it), and then Matt finally revealed his master plan:
 
-![](http://wizards.com//mtg/images/daily/sf/sf14_victory.jpg)  
+![](https://i.ormos.uk/c0/14/c014408615135e8bde93fb8da3dd078ee6c0fda8ab77c67c3c85acb91d1d4371.jpg)  
 
 [Coalition Victory](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Victory). I just lost a game of **Magic** to *[Coalition Victory](https://web.archive.org/web/20081125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Victory)*. That is terrible. It is also awesome. But also terrible.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsin03/a946.jpg)
+![](https://i.ormos.uk/7f/07/7f077f5f6e9501a18382be1797e09356d3c6b70040036f9ccd483f2525cde026.jpg)
 
 After a disappointing showing at GP Venice, Nadebaum has pulled into Singapore to try and get a little bit of money to take home with him. He's not too concerned with it though, stating that the whole time was basically meant to be a holiday anyways, hanging out with his buddies from Team Punisher and that he'd had a hell of a time touring Italy, especially Rome.
 

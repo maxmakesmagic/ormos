@@ -313,7 +313,7 @@ render_recovery:
 
 With the quarterfinals behind us, it was now time to choose some national representatives for the finals. On one side of the bracket, it was two German players battling it out for the right to play in the finals, and on this side it was two competitors from Japan, Shuhei Nakamura and Takuya Osawa. At one point it looked like Japan was having a terrible event here in the Czech Republic, but in the end both of these players managed to make the final cut. They have played each other only once before, at Japanese nationals, where Osawa was able to take down the win.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/sf1_nakamura.jpg"><br><i>Nakamura looks for an answer.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f1/e7/f1e772bbf415fe69cd45c362eb6798841f7481789a783fb99a78842a1656ad8e.jpg"><br><i>Nakamura looks for an answer.</i></td></tr></tbody></table>
 
 ### Game 1
 
@@ -329,7 +329,7 @@ In came the Commando and Petrahydrox. Osawa thought quite a while on this one, t
 
 For this one Nakamura appeared to debate removing the black to swap in the blue, something that had worked out quite nicely for him late in his quarterfinal match against Antonino De Rosa. In the end, the blue won out, perhaps signaling that Nakamura may even now think the black version of the deck was simply not the right call. Either way, it was with Islands, not Swamps, that he'd be entering battle this game. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/sf1_osawa.jpg"><br><i>Osawa's Limited experience had netted him four GP Top 8s.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/04/51/0451b16dff280d85df5f8a8e815c3e58a5cb24cdde07691ef992a528fb8e4c48.jpg"><br><i>Osawa's Limited experience had netted him four GP Top 8s.</i></td></tr></tbody></table>
 
 Osawa again chose to go first, but this time got to keep his opening seven. Nakamura fanned out his own starting hand, which immediately elicited a sharp intake of breath, and shortly after he was shuffling up for a better shot with six cards instead. Looking at the first four and clearly unhappy, he slowrolled the last two on himself, *very* quickly sending this one back too once he'd seen it. Down to just five, he was probably glad to be going second now. At last finding a workable hand of land and spells, he kept. 
 
@@ -371,7 +371,7 @@ For turn four it was Petrahydrox vs. Mortipede, which went down to Darkblast. Na
 
 Trying to get back into the game, Osawa went for Sporeback Troll, making it a 3/3 with some graft help. Darkblast came back on the other side of the table, which finished off the Troll when it was forced to block the Freewind Equenaut to slow the bleeding, making it just the 1/1 spider left on Osawa's side. That last little beater swung bravely in, yielding a 5/6 Ghor-Clan Savage for its master! 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/sf1_osawanakamura.jpg"><br><i>Shuhei congratulates his countryman on making the finals of Pro Tour-Prague.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fb/f5/fbf54f8355686f9246aafaeceed8521f98e99487fadef0d525d1062d591ea5f3.jpg"><br><i>Shuhei congratulates his countryman on making the finals of Pro Tour-Prague.</i></td></tr></tbody></table>
 
 Nakamura got back Darkblast yet again, sent in with his unblockable cat, and said go. After taking the walloping from the Ghor-Clan Savage, the game stood at Nakamura 12, Osawa 4. Osawa wasn't done though, laying out a Seal of Doom and passing the turn. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 82875c402d2b6fd4ff50d9ab0ab54bdd2233168df07e29e0bdcb0ad5e256cd94
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/688.jpg)*Jan Tomcani vs. Wessel Oomens*
+![](https://i.ormos.uk/c1/39/c139e93f7063eec1bdf15374ab35613288a61ebab0b4197882498d28ea580a88.jpg)*Jan Tomcani vs. Wessel Oomens*
 
 Today's portion of Worlds is interesting, because Extended hasn't been a relevant format for quite some time. Over the years, certain innovations have been introduced, and the Magic community as a whole has yet to see what these changes mean for the Extended metagame. Wessel Oomens's deck is a perfect example. It uses the old reliable strategy of white weenie, using Shadow creatures and Cursed Scroll. Plus, it has some modern cards, such as Ramosian Sergeant, Steadfast Guard and Meddling Mage. Shadow and Rebels may be two different white weenie mechanics from two different eras, but there's no reason why they can't be used together.
 
@@ -60,7 +60,7 @@ Tomcani- 0 Oomens- 1
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/690.jpg)*Jan Tomcani*
+![](https://i.ormos.uk/12/4b/124bb75d24d12f45bda0c471947b1253f7285c31e3496351ecc585d32e6aad68.jpg)*Jan Tomcani*
 
 Tomcani went first yet again, and played Ghitu Encampment. Oomens summoned a first turn Ramosian Sergeant. Tomcani played Cursed Scroll and Mogg Fanatic on the next turn and said go, unthreatened by the Sergeant that could not be activated for another turn. Oomens knew his Sergeant wasn't going to survive, and attacked. Mogg Fanatic blocked, and shot Oomens for one after damage went on the stack. Meddling Mage was then played, naming Incinerate. Tomcani drew and ended his turn, missing his third land drop.
 
@@ -76,7 +76,7 @@ Tomcani seemed relieved to win a game that was so close, and commented, "That's 
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/689.jpg)*Wessel Oomens*
+![](https://i.ormos.uk/80/5d/805de97c3a41c11784ac4188c7f1915c652e17cdc9a7272ece7bc67e40ce9513.jpg)*Wessel Oomens*
 
 Oomens mulliganed his opening hand, and Tomcani did the same. Tomcani mulliganed the following hand, going down to five cards. Oomens opened with Ramosian Sergeant, while Tomcani played Mogg Fanatic. The Fanatic attacked, and was sacrificed to kill off the Sergeant before Oomens could get to three lands. Tomcani then played two Cursed Scrolls, while Oomens cast two Tithes on end step. Steadfast Guard came out, and a Mogg Fanatic was summoned, and eliminated with Swords to Plowshares. The Guard died to Shock, and Tomcani played Bottle Gnomes, while Oomens played his own Gnomes.
 

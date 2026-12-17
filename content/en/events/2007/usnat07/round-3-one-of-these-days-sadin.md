@@ -73,7 +73,7 @@ render_recovery:
   - Tarmogoyf
   occurrences: 53
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R3FM_Rubin_Sadin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ben Rubin and Steve Sadin in the heat of battle.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/11/5b/115b8fbe47da137ab40610e1cb83a2451f280f909194a4b054994b5b038e2016.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ben Rubin and Steve Sadin in the heat of battle.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Before the match had started, Steve revealed that he and his opponent Ben Rubin had been sitting next to each other during the first round and each knew which deck the other was playing. Steve was running his second choice deck for the weekend after a freak accident kept him from playing the red-green list he had planned on. After lending it to a friend for the Grinders, they had miscommunicated about its return. Each had gotten into their car to leave for the night content the other was in possession of the deck. What neither realized was that one of them had set the deck on the roof of the car prior to leaving, assuming the other would retrieve it. Instead, both left it there, and it is now on the highway somewhere, blowing in the wind.
 
@@ -93,7 +93,7 @@ Dark Confidant revealed a Threaten for Rubin, and he went in the tank for a mome
 
 The turns progressed until the life totals stood 16-10 in favor of Sadin. Rubin attempted a Threaten on Sadin's previously suspended Riftwing Cloudskate, which had bounced Rubin's Dark Confidant upon entering play, but Sadin had Momentary Blink to counter. Upon coming back into play, the Riftwing targeted a Goblin token and it looked like Rubin was slowrolling his Gargadon, opting not to sac the 1/1. After a few moments of thinking, however, he realized his error and attempted to indicate his intent to remove a counter from Gargadon. Sadin pointed out the token had already been long removed, and Rubin was forced to shrug and pass the turn, quickly feeling the game slip away.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R3FM_Rubin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ben Rubin: coverage photographer's dream.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/79/43/7943a8654e554dec35e408030f22e8ef83921797f94918724c6eee7cb43ed5fd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ben Rubin: coverage photographer's dream.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Sadin's position, in contrast, was becoming overwhelming. He attacked with two Treetop Villages and the Riftwing Cloudskate, leaving a third Village behind, and dropped Ben to 5, though he did have to lose one of his Villages to blockers. Ben drew his card for the turn and began considering his options before trying a second Threaten on the Cloudskate. It was Steve's turn to shrug, and he passed the 2/2 over to his opponent. Ben's attack left Steve at 14 and the Cloudskate was sacrificed to Greater Gargadon leaving the 9/7 with just two counters. That was low enough for Ben, who sacrificed two lands to bring his fattie onto the actual board, but Sadin had Remand. Ben re-played his Dark Confidant, re-suspended his Gargadon, then shipped the turn.
 
@@ -115,7 +115,7 @@ A second attack from the Epochrasite was again stymied by the Wall, but Rubin ad
 
 By the beginning of Steve's next turn, the life totals stood 19-11 in favor of Sadin, who had a Wall of Roots with two counters, Riftwing Cloudskate, and an Aven Riftwatcher with two time counters. His seven lands included only a single Plains, meaning, thanks to the Magus which had re-entered play, he couldn't play most of the cards in his hand. Rubin, meanwhile, had only four lands, though his Magus of the Moon, Epochrasite, Mogg War Marshal, Goblin token, and Bob looked to make things rough on Steve.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R3FM_Sadin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sadin looks nonplussed, but doesn't he always?</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f8/a2/f8a2983f028f615887701544d369c1ad88a2772ae15434ecf663b75b19f770c2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sadin looks nonplussed, but doesn't he always?</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 A Momentary Blink on Cloudskate sent the Magus back to Ben's hand, and Steve went deep into thought after combat, considering which spells he needed to play before the Magus came back down. He settled on cycling Edge of Autumn, sacrificing a second Flagstones of Trokair which also allowed him to search out an additional basic land. He then flashed back his Blink on Aven Riftwatcher, re-setting its counters and gaining 4 life on the way before playing Tarmogoyf.
 

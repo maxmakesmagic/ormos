@@ -72,7 +72,7 @@ render_recovery:
 ---
 In what Randy Buehler billed as potentially the world's loudest feature match, this round pitted jokester Antonino De Rosa against similarly jab-slinging Gabe Walls. De Rosa's antics were in effect early. "How much you think the combined weight of this feature match is?" he asked an audience member.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round12_DeRosa.jpg"></div><div><i>Antonino De Rosa attempts to pout his opponent into submission.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/28/59/28598d3be923a5caec120cd445607df03b9f3763d3aee52826621c9832fdccf2.jpg"></div><div><i>Antonino De Rosa attempts to pout his opponent into submission.</i></div></td></tr></tbody></table>
 
 That question would be more relevant than De Rosa realized. A virtual mirror of green-white Ghazi-Glare decks, the match would come down to individual card choices, a certain legendary pointy stick, and eventually, body sizes.
 
@@ -129,7 +129,7 @@ De Rosa gave the go-ahead, and Walls, straddling his reversed chair, stood to ri
 
 Guildmage got through, its Jitte bearing 3 crucial counters. It got through and shot the dragon dead.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round12_DeRosa_Walls.jpg"></div><div><i>Walls and De Rosa battle it out.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/01/57/0157fe938c403e5b38887caaaf4c633829db95fd72017775bc00302b0663984d.jpg"></div><div><i>Walls and De Rosa battle it out.</i></div></td></tr></tbody></table>
 
 Walls drew and played a Selesnya Guildmage of his own, now able to fight a fairer fight against the Jitte thanks to Miren, the Moaning Well. Walls spent a turn on the make-a-token, sac-a-token plan, actually gaining life as De Rosa attacked with Jitte wielders.
 
@@ -161,7 +161,7 @@ De Rosa of course had the Jitte-equip turn, and swung in to kill Walls's Guildma
 
 De Rosa deployed Hierarch while Walls trumped it with Yosei. Walls tried to race through the air, but De Rosa's forces crashed through on the ground and killed off potential chump-blockers with Jitte counters. Walls stopped that noise with a Wrath, but De Rosa followed up by dropping Arashi, the Sky Asunder into play. That brought a "what the…" look from Walls.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round12_Walls.jpg"></div><div><i>Gabe Walls can't believe what he's seeing.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/00/de/00de6ca96e0c5f2ce0f7add7d6d166efbb096d3c2fcb0f4d3a15591f7cd45f54.jpg"></div><div><i>Gabe Walls can't believe what he's seeing.</i></div></td></tr></tbody></table>
 
 Walls: "He is terrible!"
 

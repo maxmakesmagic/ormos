@@ -307,7 +307,7 @@ Both of these teams are on 5-1. Phoenix Foundation are perhaps the best known te
 
 ### Kai Budde versus Olle Rade
 
-![](http://www.wizards.com/sideboard/images/gpams03/a948.jpg)
+![](https://i.ormos.uk/7f/7b/7f7b8c0111368fb1d85da0f3e4aa50b9577e36f1b727f0b0b54071055bf5eb19.jpg)
 
 This was a green mirror, Olle splashing black, and Kai splashing red. Both players made a bunch of early green guys, but Kai seemed to have the edge as he had a Wellwisher as one of three elves. He also had a Wirewood Savage which threatened to give him large card advantage. Both players continued to pour large beasts onto the table, but with Kai drawing extra cards his were much more impressive, including a 9/9 Feral Throwback.
 
@@ -323,7 +323,7 @@ A few turns in the third game was rendered irrelevant since both of Kai's teamma
 
 ### Rickard Osterberg versus Dirk Baberowski
 
-![](http://www.wizards.com/sideboard/images/gpams03/a950.jpg)
+![](https://i.ormos.uk/9f/95/9f95782302bac34cee646666fbe26fb0f0542b8be7e7e35b03a2812fcf05b02a.jpg)
 
 Rickard got a great start, with a Lightning Rift and then a Lavamancer's skill on a wizard gunning down Dirk's whole team. Dirk got back into the game in a big way with a Cruel Revival, killing the skilled Wizard, bringing back Rotlung Reanimator. He then Cloned the Reanimator and started to swing in, posing some stiff questions for Rickard. Not only did he have two Rotlungs to contend with, but Dirk turned up the heat with an Aven Fateshaper. Rickard had a couple of turns to find a solution, but didn't have enough land to put up a fight, despite having cycled a number of cards to find it.
 
@@ -337,7 +337,7 @@ Dirk Baberowski 2 – Rickard Osterberg 0
 
 ### Morgan Karlson versus Marco Blume
 
-![](http://www.wizards.com/sideboard/images/gpams03/a951.jpg)
+![](https://i.ormos.uk/fc/a4/fca40a3c2aeb716392af0cc1fd052e2d00271a444c2265c7ef9bffc4893bb2cf.jpg)
 
 This was a white mirror match up which unfortunately I was rather too far away to see – the feature match table was fairly long and I was stuck at one end of it. "If Rob Dougherty was here you could borrow his binoculars," joked John Larkin, referring to the YMG players interesting scouting technique at PT Venice. From what I could make out, Marco had the advantage of having Catapult Squad in play, which made his Aven Redeemer pretty much unblockable.
 

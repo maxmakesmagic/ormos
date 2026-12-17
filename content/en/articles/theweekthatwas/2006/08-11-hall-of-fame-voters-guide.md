@@ -103,7 +103,7 @@ Rob is one of three people on this year's ballot with at least five Pro Tour Top
 
 ### Svend Geertsen
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTNice02/729.jpg)*Svend Geertsen from his Top 8 in Nice.***Lifetime Winnings**: $63,955 **Lifetime Points**: 163 **Pro Tour Top 8**: 4 **GP Top 8**: 1
+![](https://i.ormos.uk/cb/d5/cbd51318bc825fe3a5918764d9942f4ab68728a6fc2493aee7714436d906c6a5.jpg)*Svend Geertsen from his Top 8 in Nice.***Lifetime Winnings**: $63,955 **Lifetime Points**: 163 **Pro Tour Top 8**: 4 **GP Top 8**: 1
 
 Denmark's Svend Geersten was all of 21 years old when he made his last Top 8 finish at Pro Tour-Nice. When you think of Svend you think of Rogue Elephant, the card he used to stampede into the Top 8 of Worlds 1997 with Stompy when he was just 17. He continued to display a predilection for small, efficient creatures when he made the Top 8 of Pro Tour-Los Angeles with [Jackal Pup](https://web.archive.org/web/20060811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)s. He also posted two Limited Top 8s (including his third-place finish in Nice).
 
@@ -199,7 +199,7 @@ Lovingly known as Mikey P, Pustilnik has won everything there is to win in the g
 
 **Lifetime Winnings**: $22,160 **Lifetime Points**: 101 **Pro Tour Top 8**: 2 **GP Top 8**: 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/667.jpg)*An intimidating sight for anyone across the table from Hammer.*Better known as Hammer, this former professional arm wrestler imbued the early Pro Tour with his colorful personality. His most important contribution to early Pro Tour history was in making the Top 8 of the first two events and winning the second one. At the time it was unclear to many early observers if **Magic** was about skill or luck. Hammer provided a compelling case for the former.
+![](https://i.ormos.uk/ed/02/ed0216288071163e632432299347d5111e19199e4afc04e5d557a8aabf9bf539.jpg)*An intimidating sight for anyone across the table from Hammer.*Better known as Hammer, this former professional arm wrestler imbued the early Pro Tour with his colorful personality. His most important contribution to early Pro Tour history was in making the Top 8 of the first two events and winning the second one. At the time it was unclear to many early observers if **Magic** was about skill or luck. Hammer provided a compelling case for the former.
 
 ### Jakub Slemr
 

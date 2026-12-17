@@ -89,7 +89,7 @@ An example.
 
 There is usually a "[Grizzly Bears](https://web.archive.org/web/20131016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears)" variant for creature-based mechanics in a new set. It's true: if you look for creatures that cost ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg), there will often be an example of a 2/2 that has the new ability on it. Usually they are common, but sometimes uncommon.
 
-![Grizzly Bears](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grizzly+Bears)
+![Grizzly Bears](https://i.ormos.uk/41/c0/41c056cd9e3ef1f9f3f865e73520468c9546df0e1eab5fe8aae65a856a7b4d1b.jpg)
 
  
 

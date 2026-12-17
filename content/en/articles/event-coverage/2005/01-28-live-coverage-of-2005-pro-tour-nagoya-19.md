@@ -48,7 +48,7 @@ Sweden's hottest player, Anton Jonsson, has been tearing up the tables, preservi
 
 Jonsson boasted a wall of blue spirit defenders, Soratami flyers, and red removal highlighted by a pair of [Earthshaker](https://web.archive.org/web/20050128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker)s. In order to win the match, he would have to fend off Kuroda's savage beats. Kuroda boasted a tight curve of cheap, efficient black and green beaters backed by [Kodama of the South Tree](https://web.archive.org/web/20050128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+South+Tree) and prime removal.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/fm10.jpg)*Jonsson, left, and Kuroda are titans of Magic.*
+![](https://i.ormos.uk/83/00/8300ea54180ac38336921c4ac5b0020f76e49c05088d0f31c3f341d159e405eb.jpg)*Jonsson, left, and Kuroda are titans of Magic.*
 
 This match could easily be a preview of the Pro Tour Final, as no one would be surprised to see these two face off Sunday afternoon. All the top table's players and spectators agreed that Kuroda had the strongest deck of the table. More spectators crowded around the match than any feature match to date, making it prime time **Magic** at its finest.
 

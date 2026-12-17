@@ -605,7 +605,7 @@ Knowledge is Power!
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
 
-![Jacob Van Lunen](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_jacobvanlunen.jpg)**Jacob Van Lunen**  
+![Jacob Van Lunen](https://i.ormos.uk/54/9e/549e26b03375f4b842a8bf732cc31692913f4823ba7e6cc3a920b94771479532.jpg)**Jacob Van Lunen**  
 [@JVLTMS](https://twitter.com/JVLTMS)  
 [Email Jacob](https://web.archive.org/web/20130529000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Jacob%20Van%20Lunenamp;amp;headline=%5BThe%20Dust%20Settles%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20130529000000/http://staging.wizards.com/Magic/Magazine/Archive.aspx?author=Jacob%20Van%20Lunen)  

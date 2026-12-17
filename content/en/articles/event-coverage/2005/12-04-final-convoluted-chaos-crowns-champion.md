@@ -44,7 +44,7 @@ archive_source:
   sha256: eddbb84090f6b32df6cbe66ef4f09f3893df4d718b46bffbd8fa416af9ce33f8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/f_mori.jpg)*Katsuhiro Mori wanted to complete the Japanese sweep.*
+![](https://i.ormos.uk/4b/48/4b48cdc1cb7afa684a816b698dffeb2bdd38eb12145a4833c519421fac498865.jpg)*Katsuhiro Mori wanted to complete the Japanese sweep.*
 
 After five days and 26 rounds of competition, we're left with two men standing. Frank Karsten of the Netherlands continues his swath of destruction through opponents that face his Gifts/Dragons/[Greater Good](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) combo-control deck. One of four undefeated players on Day One, Karsten has now pushed that streak to 8-0, leaving two defeated Top 8 competitors in his path.
 
@@ -65,7 +65,7 @@ Karsten then cast [Kodama's Reach](https://web.archive.org/web/20051204000000/ht
 
 Mori opened this one with [Pithing Needle](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) on [Sakura-Tribe Elder](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), then got a [Selesnya Sanctuary](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sanctuary) into play followed by a [Wood Elves](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves). Karsten, not on much of a clock yet, cast [Kodama's Reach](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), setting up step one of his combo ("get mana").
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/f_karsten.jpg)*Karsten had a plan.*
+![](https://i.ormos.uk/dd/7e/dd7e2b49d4eb0730bb9d68b48ebcad98ab52e3892c8940476a95809bdac92f39.jpg)*Karsten had a plan.*
 
 But now the pressure started. Mori summoned up a [Kodama of the North Tree](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree), and next turn followed it up with Yosei as North Tree dropped the Dutch player to 12. Karsten raised his eyebrows at that one, casting Gifts on the end of Mori's turn and, he hoped, kicking off step two of his combo ("do sick things").
 
@@ -95,7 +95,7 @@ A visibly excited Mori joked and told the truth all at once. "One more win, and 
 
 Mori 2, Karsten 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/f_judge.jpg)*Menery discusses his ruling with the players.*
+![](https://i.ormos.uk/57/23/57239c1b9f507d9d33143dc09a0cd63ae8eb77a4577378c7518527d20846e9c1.jpg)*Menery discusses his ruling with the players.*
 
 And then things got strange. As the players were shuffling up for Game 4, Head Judge Sheldon Menery informed the players that it been realized that a mistake may have occurred in Game 2. During that game, Mori had used his [Seedborn Muse](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse)'s ability on a turn when Frank Karsten had to skip his untap step due to a Yosei effect.
 
@@ -107,7 +107,7 @@ On the video, it was clear this had occurred. The ruling was that, because every
 
 Despite everything else that had already happened, somehow this one was the craziest game of all. Mori took a mulligan and came out of the gates very slowly, while Frank had an excellent start of [Farseek](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) into the following [Gifts Ungiven](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven):
 
-![Seedborn Muse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seedborn+Muse)
+![Seedborn Muse](https://i.ormos.uk/82/35/823505da37f8655a345389a3f9608fb226df48d4cf54c7eb610538e6223d13d3.jpg)
 
 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni), Yosei, Kagemaro, [Meloku the Clouded Mirror](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror)
 
@@ -119,7 +119,7 @@ But, thanks to [Seedborn Muse](https://web.archive.org/web/20051204000000/https:
 
 Powered by the brute force of [Greater Good](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good), he found a Yosei of his own, untapped on Karsten's turn with his Muse, then at the end of that turn cast [Congregation at Dawn](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregation+at+Dawn) for *triple* Yosei. Mori began locking down his opponent's turns one by one, drawing five cards each time and swinging with the team until it was all over.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/mori_trophy.jpg)*Katsuhiro Mori, you're the 2005 World Champion.*
+![](https://i.ormos.uk/07/99/0799c9648db4f0859b17ff26d280b823eb68a39afb7d57a898337dd59b6f336d.jpg)*Katsuhiro Mori, you're the 2005 World Champion.*
 
 As it became clear Karsten was done, he grimaced. "When I cast the [Death Denied](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Denied) after the third Gifts, I miscounted. I thought I had 8 \[mana\], but I only had 7."
 

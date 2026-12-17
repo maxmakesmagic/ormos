@@ -49,7 +49,7 @@ archive_source:
   sha256: 8aef6d28a310ecba216503675a220c0a0dcd9b7488b74f9860bbffc828eca3d8
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/882.jpg)*Eivind Nitter*
+![](https://i.ormos.uk/85/24/8524208f0a1b94747303d82d30a48236ec044c866fb09b89975763e19d1d2242.jpg)*Eivind Nitter*
 
 Kai Budde在今年的赛季中已赢得了两次PT冠军，并且极被看好会赢得今年的「年度玩家」头衔。这也是Budde自己希望达成的目标：「只要能拿到年度玩家头衔，就算比赛掉到两百名以外我也要打下去。」对于专业赛积分紧追在后的Kamiel Cornelissen与Mike Pustilnik之战绩，自然也是令他非常关注的焦点。目前战绩2-2的Pustilnik已经暂时可以先放点心，但战绩3-1的Kamiel则令他不得掉以轻心。而Budde第五局的对手是今年的欧洲冠军-Eivind Nitter。
 
@@ -57,7 +57,7 @@ Kai Budde在今年的赛季中已赢得了两次PT冠军，并且极被看好会
 
 Budde在第二回合便打出《海滨保镳》，并且于下回合定下《静态球》。这个要命的组合把Nitter困住了几回合，而Budde在第五回合使用的《宣泄》及《唱反调》使得局势更加一面倒。Nitter终于抓到《消除魔障》，在以《静态球》为目标之后，Budde将手上压着的另两张《静态球》现出来；而Nitter只能无助地惨叫。打出第二张球之后，Budde以8人份的《自然肇生》完成了死锁。虽然Nitter能以前一回合使用的《违天择》除掉几个腐生物，但是由于每回合仅能重置两张地，杀敌的效率变得非常低落。Budde以《真伪莫辨》现出一张《自然肇生》之后，Nitter于众多腐生物环伺之下认输了。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/881.jpg)*Kai Budde*
+![](https://i.ormos.uk/dd/a8/dda8833aeb346adf298e8221e15a5a4f4b22f670717ba3e5babeb642c26a4ddf.jpg)*Kai Budde*
 
 第二盘中，Nitter在第二回合打出《扰咒法师》，选择《静态球》；第四回合时则在反击咒语的保护下打出了法师二号，本次则选择《自然肇生》。Budde打出的《刺针屏障》击落了Nitter的反抗军，但此时法师之攻击也使得Budde总生命只剩下4。此时Budde抓到他放入的备牌：《西风法师阿蕾克丝》。Nitter的反击咒语已然耗尽，而这位3/3的传奇塑法师不但能够挡下《扰咒法师》的攻击，其异能也绝不容忽视。Budde在下回合则以《飞喉怪》展开空中攻势。
 

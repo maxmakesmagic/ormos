@@ -87,7 +87,7 @@ This one's for all the marbles-272 players turned out for a chance at $100,000 w
 
 This is the classic archetypical matchup. Aggro vs. control. Mountains vs. Islands. You know the story. At the end of this best-of-three series, the MSS champion will be named and the scholarship money will be given out.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/mssf_montalbano.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Montalbano jukes for the camera, to no avail.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/96/b3/96b3e5fd32455522c94da2cb36bb1a2b52c0b74c6fd10caf63879a36b89dde43.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Montalbano jukes for the camera, to no avail.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 1
 
@@ -107,7 +107,7 @@ Peter just drew and passed his turn. Greg drew his card, played his Seal of Fire
 
 Poverelli 1, Montalbano 0
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/mssf_poverelli.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Poverelli makes Montalbano feel the burn.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/81/20/8120f1314532b67e3182897fd78c98328f22df3d8d30a573610914ed46e06247.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Poverelli makes Montalbano feel the burn.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 
@@ -121,4 +121,4 @@ Greg was going to try, though, and he resolved a Martyr of Ashes activated for f
 
 Greg Poverelli defeats Peter Montalbano 2-0 to become the 2007 MSS Champion!
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/usnat07/mss_winner.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Greg Poverelli, your 2007 Magic Scholarship Champion!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/57/67/576737fd1e1632bad35c5c8c635859b988ad8a27caeb9c0e7b8dd68e6090830d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Greg Poverelli, your 2007 Magic Scholarship Champion!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>

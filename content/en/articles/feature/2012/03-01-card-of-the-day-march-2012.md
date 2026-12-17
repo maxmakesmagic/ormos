@@ -105,7 +105,7 @@ render_recovery: []
 
 **[Last Kiss](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Kiss)** – *Rise of the Eldrazi* common. [Last Kiss](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Kiss) is functionally identical to [Douse in Gloom](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Douse+in+Gloom) (from *Guildpact*, which is also very similar to [Vicious Hunger](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=21317) (first seen in *Nemesis*). Since *Rise of the Eldrazi*, this effect has shown up again as [Sorin's Thirst](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%27s+Thirst), this time as an Instant costing only ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg).
 
-![Crabapple Cohort](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crabapple+Cohort)
+![Crabapple Cohort](https://i.ormos.uk/1b/f2/1bf2b3b7df04a51bbab063a61eca29175c051bb4c614214ae8c49c8c7caa0d40.jpg)
 
 **[Crabapple Cohort](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crabapple+Cohort)** – *Shadowmoor* common. According to the flavor text, [Crabapple Cohort](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crabapple+Cohort) is trying to get revenge on the women who plucked its apples for pies. At seven apples per pie and seven pies per woman, that's 343 apples! You can also read it as being one apple per pie, but that's not much of a pie.
 
@@ -141,7 +141,7 @@ render_recovery: []
 
 **[Black Cat](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Cat)** – *Dark Ascension* common. [Black Cat](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Cat) is both a Cat and a Zombie. The marble table it's sitting on is actually the corner of a coffin! Or possibly a sarcophagus!
 
-![Decree of Justice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree+of+Justice)
+![Decree of Justice](https://i.ormos.uk/52/83/528363df7d44b7ea747de28f0d381fa5afbfa41d26c014c38358595bfe440d96.jpg)
 
 **[Decree of Justice](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice)** – *Scourge* rare. One of the few cards that can produce Angel tokens (like [Angelic Favor](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Favor)), [Decree of Justice](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice) is also remarkable for its ability to produce two different types of creature tokens.
 

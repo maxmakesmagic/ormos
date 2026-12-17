@@ -76,7 +76,7 @@ In a sea of Big Red and the occasional Affinity deck, Herzog's mono-green beatdo
 
 Herzog started out doing exactly what his deck expects to do, making Forests and using them to make guys. His Viridian Zealot led the charge, but right into the graveyard at the hands of a Gary Wise Spellbomb of the Pyrite variety. Turn 3 went better though in the form of a Tanglewalker that was looking very sexy thanks to the Darksteel Citadel on the other side of the table (or maybe it's the art). Turn 4 got even better when Fangren Firstborn joined in the festivities. Mr. Wise tapped out to make a Simulacrum that had to be feeling even more solemn than usual, and then things got even more funny on Herzog's side of the board as Sword of Fire and Ice came into being and was promptly scooped up in the hammy fist of the Firstborn. Swing for 10, kill your guy, my guys get bigger. Not bad. Gary tapped out next turn for Arc-Slogger but this one was already over. The clocks at this point had each elapsed maybe two minutes. 
 
-![Game 1](https://www.wizards.com/sideboard/images/mi04/fm8_1.jpg "Game 1")  
+![Game 1](https://i.ormos.uk/9c/4c/9c4c4b27701f66cf011a22a95e3dbec77f31be06a5ababf3389fdee9cf08ca3b.jpg "Game 1")  
   
 
 ### Game 2

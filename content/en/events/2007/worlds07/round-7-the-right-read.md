@@ -84,7 +84,7 @@ After sweeping up Pro Tour–San Diego with teammate Jacob Van Lunen, Chris Lach
 
 Lachmann mulliganed into a strong start of Nightshade Stinger with Spellstutter Sprite and Peppersmoke at the ready, but Mori refused to bite, holding back his Stonybrook Angler. Lachmann missed his third land drop and swung again.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r7_lachmann_mori.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Lachmann squares off against Katsuhiro Mori. Not pictured: Garruk Wildspeaker</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/76/66/766627ad2713d9732cdca3318df583e92996930948fe696f412d3b2223524241.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Lachmann squares off against Katsuhiro Mori. Not pictured: Garruk Wildspeaker</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Mori had no such difficulty, powering out Steambed Aquitects then passing with four mana open. Lachmann naturally held back his Stinger, having found a third for Paperfin Rascal, and won the clash. Mori showed the expected Sentinels of Glen Elendra. He put the boots in with a Merrow Reejerey, swinging for 5 and playing out Stonybrook Angler.
 

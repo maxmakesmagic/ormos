@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a576.jpg)
+![](https://i.ormos.uk/4e/4a/4e4a0aa24baaa19e8d920d6f1d2d664865953c568048eb5d6b7ee9f23740020a.jpg)
 
 Before you consider the individual decklists, you've got to figure that David Humpherys, in untimed rounds, in a [Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) mirror-match, is at a distinct advantage. The icon of Team Your Move Games's succes, Humpherys has many Pro Tour Top 8's to his name, and is considered one of the best minds in the game. 
 
@@ -79,7 +79,7 @@ Larkin had a tough decision. He finally chose to pitch all his Familiars, the [S
 
 Humpherys played an island and passed it back. Larkin did the same. And then again. On the fourth exchange Larkin showed an [Underground River](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+River). Humpherys's fifth land was [Sulfur Vent](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Vent). Soon they were at six land apiece, neither able to make a move. At seven mana Humpherys struck, playing another [Deep Analysis](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) from hand. Larkin let it ride. Humpherys discarded [Chainer's Edict](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a566.jpg)
+![](https://i.ormos.uk/a1/c4/a1c42f5bbb464e7c90eea6d88e1900d0cdff36888a6cfa2c35101ed03206a627.jpg)
 
 Larkin resolved a [Nightscape Familiar](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar). Humpherys went one better and tried [Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog).
 
@@ -155,7 +155,7 @@ At five mana, Humpherys went for [Chainer's Edict](https://web.archive.org/web/2
 
 Larkin was close. He had six cards in hand and four in the graveyard. Humpherys was at seventeen. Larkin cast [Fact or Fiction](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction). A 3-2 split would put him at eight cards in hand and seven in the graveyard, one point shy of killing his opponent. Four land on board meant he couldn't squeeze the extra point out of [Deep Analysis](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis). The cards came down two islands, [Memory Lapse](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse), [Fact or Fiction](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) and [Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog). Larkin scored [Fact or Fiction](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) and [Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog). He played a land, swung in and pitched [Deep Analysis](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) for damage, leaving himself with seven cards in hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a567.jpg)
+![](https://i.ormos.uk/98/be/98be4026bdb61194ebb9113e3317a428739994d023188ced3c7f2750e685a69a.jpg)
 
 Humpherys played his seventh land and an Edict from the gravyeard. Larkin untapped and played [Fact or Fiction](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction). This time it was [Repulse](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse), Familiar, 'Tog, Catacombs and island. Humpherys split them lands and spells. Larkin took the lands. Humpherys Analyzed. Larkin flashed his back. Humpherys Lapsed. Larkin let it resolve. He tried his 'Tog. Humpherys [Counterspell](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)ed.
 

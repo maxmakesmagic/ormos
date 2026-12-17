@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm11_1.jpg)*Ruud Warmenhoven doesn't let lack of sleep stop him from having a great time!*
+![](https://i.ormos.uk/1a/23/1a2320564e20c5c2aaf81deebd9f1c6e9dff011f4eeefe76cef1b431879d80cf.jpg)*Ruud Warmenhoven doesn't let lack of sleep stop him from having a great time!*
 
 Both players probably needed to win the rest of their matches to have a shot at the top 8.
 
@@ -61,7 +61,7 @@ Julien drew both Cloaks, but no creatures in his opening hand. He decided to kee
 
 1-0, Ruud
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm11_2.jpg)*Julien Nuijten reflects on his World Championship win*
+![](https://i.ormos.uk/5b/1d/5b1db2f2fc65b35e2d609623e1400e6967e714c871258561a520a9ed5f2ec5c0.jpg)*Julien Nuijten reflects on his World Championship win*
 
 In Game 2, Julien revealed his secret weapon: [Three Dreams](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Three+Dreams). He found a Cloak, [Faith's Fetters](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) and [Flickerform](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flickerform). A judge was called to clear up the interaction between [Flickerform](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flickerform) and [Bramble Elemental](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramble+Elemental). After checking the oracle, it was ruled that more tokens will be generated when the Elemental and the aura return to play. [Flickerform](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flickerform) on the [Bramble Elemental](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramble+Elemental) gave the opportunity to make quite a lot of tokens, but it didn't even matter, as a 7/7 that could be phased out was more than enough.
 

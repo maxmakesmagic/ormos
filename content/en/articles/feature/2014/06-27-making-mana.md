@@ -80,7 +80,7 @@ Early on in development, we decided to put a cycle of enemy-colored lands in *Ma
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfur%20Falls)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless%20Shrine)
+![](https://i.ormos.uk/86/6c/866c76ce5e6da4044ee0a49d385a3c2163d5bdcdeba414cff7d40b769258706e.jpg)
 
 This may come as a surprise to you, but *Khans of Tarkir* won't have shock lands. I know, shocking, right? Between the [scry lands](https://web.archive.org/web/20140627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=+%5Bscry%5D&type=+%5B%22Land%22%5D&format=+%5B%22Theros+Block%22%5D) and the *Innistrad* lands, we found that when we rotated *Return to Ravnica*, too many lands were entering the battlefield tapped, and it was again having a negative impact on the aggressive decks. Making sure that allied and enemy decks both work in Standard doesn't always mean that the lands have to be the same, just that they are about comparable for decks. So with one cycle of lands that could be guaranteed to produce colored mana on turn one leaving (the shock lands), we needed to replace them with another cycle that could produce that mana on turn one. The *Innistrad* check lands just didn't do that, even if the mana worked perfectly with the Ravnica duals. The pain lands, however, did.
 

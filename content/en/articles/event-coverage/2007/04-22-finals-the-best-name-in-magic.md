@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Wilco Pinkster be damned, Guillaume Wafo-Tapa is the best name in **Magic**. He's also proven to be one of the best deck designers in the game over the last two years, developing spicy concoctions for himself and Pierre Canali and becoming a household name in the process. That's in spite of the fact that his performance here in Yokohama was his first Pro Tour Top 8. Wins over tough competition in both the Quarterfinals and the semis mean he is just one win away from **Magic** immortality, but there's still a lot of work to be done.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/F_Mitamura.jpg)*Japan's Kazuya Mitamura took out up-and-comer Sebastian Thaler and PT-Charleston winner Tomoharu Saito to get here.*
+![](https://i.ormos.uk/7d/5c/7d5c1b8e48ef2b0eec423d8479fde88a1b99ae7b3b0f9d763c932f3802175d57.jpg)*Japan's Kazuya Mitamura took out up-and-comer Sebastian Thaler and PT-Charleston winner Tomoharu Saito to get here.*
 
 Sitting across from the Frenchman is Kazuya Mitamura, an unexpected finalist when compared to the rest of the stars in the field, but that's why they play the games, eh? The 26-year-old student from Chiba, Japan already has a Block Constructed Top 8 under his belt (Pro Tour-Charleston), and has once again dominated in the smallest Constructed format here this weekend. When it comes to exceptional **Magic** players, the country of Japan never seems to stop churning them out, and while many people felt it might be his more recognized countrymen Oiso or Saito sitting in the spot, it is Mitamura who has a chance to take home the big check and trophy.
 
@@ -80,7 +80,7 @@ Wafo-Tapa 2, Mitamura 0
 
 ## Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/F_Wafo-Tapa.jpg)*Guillaume Wafo-Tapa defeated Portugal's Paulo Carvalho and PT-Honolulu champ Mark Herberholz of the U.S. to make the Finals.*
+![](https://i.ormos.uk/83/94/8394db53f5676b1942f5586b116dbf81d8ee2fae89f4fc7e17c5e32ea196bebf.jpg)*Guillaume Wafo-Tapa defeated Portugal's Paulo Carvalho and PT-Honolulu champ Mark Herberholz of the U.S. to make the Finals.*
 
 Game 3 had a decidedly different tone than the earlier two. Instead of putting a series of creatures in harm's way and hoping that Wafo-Tapa would run out of removal, Mitamura played it safer, using [Dismal Failure](https://web.archive.org/web/20070422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismal+Failure) on a [Careful Consideration](https://web.archive.org/web/20070422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration) to earn some card advantage and then bleeding Guillaume's removal a bit more slowly. It's uncertain if this strategy would have been successful on equal footing, but Wafo-Tapa was also mana-screwed for multiple turns, allowing Mitamura to pile on the pressure. Teferi gave Guillaume a stout blocker, but this time Mitamura switched roles and cleared the board with [Damnation](https://web.archive.org/web/20070422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) then smashed with an active Negator, searching for his first game win of the Finals.
 
@@ -99,13 +99,13 @@ Wafo-Tapa 2, Mitamura 1
 Both players kept their seven cards for game 4, with [Cancel](https://web.archive.org/web/20070422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)… erm, cancelling [Shadowmage Infiltrator](https://web.archive.org/web/20070422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator) the first play of note in this game. A second Infiltrator on turn 4 gave Wafo pause, but just like all the other times, it died to [Damnation](https://web.archive.org/web/20070422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) before getting to attack. Wafo-Tapa's hand was sick again this game, and this time around he had mana and card drawing to go along with it. Suspended [Aeon Chronicler](https://web.archive.org/web/20070422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler) gave him three turns of private [Howling Mine](https://web.archive.org/web/20070422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) action, and a bevy of removal kept the morph brigade off his back.  
  In fact, this time it was Mitamura's turn to get stuck on land for a few turns, allowing Wafo-Tapa to take complete control while under very little pressure. [Draining Whelk](https://web.archive.org/web/20070422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk) on Teferi basically ended the game, though Mitamura obviously did not know he'd have to fight through [Cancel](https://web.archive.org/web/20070422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) and a pair of [Mystical Teachings](https://web.archive.org/web/20070422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) to even have a chance. Three swings from the burly Chronicler + Whelk duo plus a victorious counter war against a Whelk from Mitamura meant the best name in **Magic** could place "Pro Tour Champion" next to "Brilliant Deck Designer" on his **Magic** resume.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/F_Handshake.jpg)
+![](https://i.ormos.uk/10/08/10082706c6c3ecd75e616d0765cdf042f9d6db27329e8ffdd028ca5ddffb5aa3.jpg)
 
 Wafo-Tapa 3, Mitamura 1
 
 Guillaume Wafo-Tapa is the Pro Tour-Yokohama champion!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/F_Trophy_Wafo-Tapa.jpg)
+![](https://i.ormos.uk/96/d0/96d04d96da5ce7649279d4d3865d7d30bd07941e9eda6b7515ea66dd872a26c0.jpg)
 
 ### Game 4 Highlights
 

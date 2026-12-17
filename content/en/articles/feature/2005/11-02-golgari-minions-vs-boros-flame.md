@@ -63,17 +63,17 @@ render_recovery: []
 ---
 We've already seen the key to Guild Golgari's strategy in Ravnica: [plant zombies](https://web.archive.org/web/20051102000000/https://magic.wizards.com/en/articles/archive/ravnica-style-guide-golgari-2005-10-27) that never seem to die, [Grave-Shell Scarab](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grave-Shell%2BScarab) that do periodic [Golgari Brownscale](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BBrownscale) for recycling, elementals that [Woodwraith Corrupter](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Woodwraith%2BCorrupter) what little [Dark Heart of the Wood](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BHeart%2Bof%2Bthe%2BWood) Ravnica has left.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_940_pic1_en.jpg)
+![](https://i.ormos.uk/73/68/73682e7b833283d37d09afb2985278b3bda243c52b11d8e8314691ac20a3f968.jpg)
 
 But what's the Boros gameplan to deal with such corrupt strategies? What do those justice-minded warriors, led by the fiery angel [Razia, Boros Archangel](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razia%252C%2BBoros%2BArchangel), do when up against these face-painted bug-riders and rotting tree-freaks?
 
 They burn. Burnnnnnnnn.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_940_pic2_en.jpg)
+![](https://i.ormos.uk/23/44/2344b0f9481b0db51ea070fcfeda9d32e723b8354d82d16b4c03be88447e1569.jpg)
 
 Does it work? Well, see for yourself. Here's the enlarged art of **[Brightflame](https://web.archive.org/web/20051102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brightflame)**:
 
-[![Brightflame](http://archive.wizards.com/global/images/mtgcom_arcana_940_pic3_en.jpg)](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brightflame)
+[![Brightflame](https://i.ormos.uk/48/34/4834706f3c1c8ac7c03786943e25c50c28430298e4ba9c158aec653591e084b6.jpg)](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brightflame)
 
 ### "Let the pyres of the unbelievers light our way." - Razia
 

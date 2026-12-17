@@ -94,7 +94,7 @@ Owen Turtenwald is an up-and-coming 18-year old Wisconsin player having the best
 
 The game got off to fast start with [Aether Vial](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Vial) and Piledriver from Turtenwald. Looking over Gadiel's shoulder it looked like he had all the ingredients for a turn two kill but could not pull up a land with a [Brainstorm](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) at the end of Owen's second turn. He [Mystical Tutor](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor)ed for [Brainstorm](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and despite a pretty scary start by Owen he was able to combo out on turn three.
 
-![Gempalm Incinerator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gempalm+Incinerator)
+![Gempalm Incinerator](https://i.ormos.uk/d0/2d/d02d7b94cf5be40345691282cd2be27039e122cb9c9869f1a5c376b5c40bc001.jpg)
 
 On Owen's final turn of the game he played out [Gempalm Incinerator](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Incinerator) on the board with two other goblins in play which could have potentially disrupted Gadiel from going off. Owen explained that, "I didn't think he had the combo I hand and felt like I had to go for it - he was dead next turn."
 

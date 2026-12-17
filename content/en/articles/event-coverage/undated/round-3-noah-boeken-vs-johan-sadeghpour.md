@@ -37,7 +37,7 @@ archive_source:
   sha256: 24c46adb38c5b1e2befba9d3c9952c4eaae65d8ed81ffcf2f578904c49d31db6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a846.jpg)*Noah Boeken vs. Johan Sadeghpour*
+![](https://i.ormos.uk/9e/a0/9ea0615930bb35cdb2651e3e323089f8f85ea20810d299fc7cd77bdf6aeb5892.jpg)*Noah Boeken vs. Johan Sadeghpour*
 
 ### Game 1
 
@@ -59,7 +59,7 @@ Johan Sadeghpour 1 - Noah Boeken 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a838.jpg)*Noah Boeken*
+![](https://i.ormos.uk/0f/40/0f407039dc4b82fd51051068fa8acc0747ab154ebfaee4ca42d8b2f9e4dca052.jpg)*Noah Boeken*
 
 This time it was the Dutchman who chose to go second, and he summoned a second turn Werebear. Johan cast a Cephalid Looter, electing not to block the Werebear. Noah cast Shadowmage Infiltrator, but unfortunately for him Johan had a black creature to block. Even worse his Gravedigger fetched back the creature that he had discarded to Cephalid Looter.
 
@@ -75,7 +75,7 @@ Johan forced Noah to go first, it seemed neither player wanted to go first. Joha
 
 The Swede played a Gravedigger - fetching back the Gravedigger that had been discarded to Last Rites, and Noah kept drawing lands. A board situation developed where Johan had Gravedigger, Crypt Creeper, and Mystic Zealot in play compared with Noah's Fisher, Krosan Archer, and Werebear. Despite the fact that Noah had only lands in hand he was still hitting with the Fisher every turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a839.jpg)*Johan Sadeghpour*
+![](https://i.ormos.uk/96/ed/96ed5b77cf9a3e02eac08b546a350bf6ac9052a38faff6472dfb7223983e98b5.jpg)*Johan Sadeghpour*
 
 Finally Johan drew a Fledgling Imp although it wasn't exactly the ideal thing to block an Aven Fisher with. Noah would gain two cards advantage by attacking with the Fisher if it was blocked, but he elected to hold back.
 

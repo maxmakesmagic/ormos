@@ -88,7 +88,7 @@ They weren't kidding.
 
 *Time Spiral* is set to shake tournament **Magic** up in ways none of us laymen could possibly have predicted.
 
-![Gaea's Blessing](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Blessing)
+![Gaea's Blessing](https://i.ormos.uk/4d/0c/4d0c5adbe143460a65f0994682b4bc1376305832b547b1a8988949c5520c6ad4.jpg)
 
 Over the past couple of years, specific definition of the color pie and paring down of utility cards in favor of mechanical synergy has forced us to play **Magic** in particular ways, letting go of our reliance on cards like [Gaea's Blessing](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Blessing). A younger Brian Schneider, before he was the (now former) Lead Developer and merely the second most impressive deck designer on the planet, said that only wimps and weaklings needed more than their two copies of [Gaea's Blessing](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Blessing) to win - such that we buckled down and learned to win with different, ostensibly weaker, descendents like [Krosan Reclamation](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Reclamation)... and still managed to build and play winning decks. Limitations on the utility side both forced us to widen the vistas of our perceived possibilities and bolstered the effectiveness and popularity of mechanics-driven decks based on Madness, cycling, or Affinity for Artifacts.
 
@@ -294,7 +294,7 @@ In porting PatrickJ.dec to Standard, Zvi streamlined Blue again. Even given the 
 </div>
 </section>
 
-![Palinchron](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Palinchron)
+![Palinchron](https://i.ormos.uk/f9/28/f928996e7ed6cdb2cf1db49fa8ce591397e4a98065076b08e14d366df950b783.jpg)
 
 Notice how Zvi upped the land count from Patrick's Block version from twenty-five to twenty-freaking-*eight* lands. Literally all Zvi wanted to do was hit his mana so that he could hit his big, better-than-Green, endgame creatures. He reinforced the Urza's Block creature suite with [Masticore](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore) (the dirty dog of **Magic**) and [Palinchron](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron) (overpaid free agent). Interestingly -- and this became a point of some contention between Columbia alumni and then-Neutral Ground regulars Johnson and Mowshowitz -- Zvi elected to switch out of Patrick's [Opportunity](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunity) for [Stroke of Genius](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stroke+of+Genius). The cards both have their strong points, but in 1999-2000 each player found the other's card choice sub-optimal.
 
@@ -425,7 +425,7 @@ The Blue decks that have been successful in Kamigawa-tinged Standard have in fac
 </div>
 </section>
 
-![Jushi Apprentice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jushi+Apprentice)
+![Jushi Apprentice](https://i.ormos.uk/34/79/347993f36e3eeb033430920c17718a08faf9039cd3b4d25c3141b09be659b67b.jpg)
 
 Consider Julian Levin's deck, which won the 2005 New York State Championship for Constructed. While this deck plays a lot of permission - competing with Randy at seventeen permission spells - the baseline game plan is very different. Rather than try to gain complete control by leaving open mana and countering *everything* like a Draw-Go deck (which is actually impossible given that the [Mana Leak](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)s are useless long game, the [Remand](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)s are soft-to-useless long game, and the [Hinder](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hinder)s do not actually stop anything forever), the deck was about tapping out and dominating the board. While [Jushi Apprentice](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice) is no [Grim Monolith](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith), it asked Levin to tap out on turn 2 in order to create a potential long term advantage. The deck, which leaned on permission heavily, had rather a ponderous and in fact *fragile* card drawing mechanism... Like Zvi's Accelerated Blue, the Jushi deck's incentives came from the giant threats long game.
 
@@ -523,7 +523,7 @@ This is probably the weakest overall contributor to Blue Control of the selectio
 
 Given sufficient mana, this card is awesome even without the Flashback. It curves wonderfully on turn 4 to set up Teferi, but will probably deal the most damage on six mana, when it can nab a two-mana permission spell at instant speed. Generally a one-for-one "tutor" rather than bulk card advantage card (which this *also* can be, given the Flashback), [Mystical Teachings](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) will see a ton of adoption in combo decks... I actually think that the cost is a bit prohibitive for combo, and think [Mystical Teachings](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) will be used more often in Blue Control with access to Black mana. Particularly cute is the sort of snowball effect that can be begun on six by, say, nabbing [Think Twice](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice).
 
-### ![Careful Consideration](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Careful+Consideration)
+### ![Careful Consideration](https://i.ormos.uk/61/db/61dbacf17896d08de423f3dfcd9eec632eda25af311a78de125d4bc0e3f57660.jpg)
 
 [Careful Consideration](https://web.archive.org/web/20060928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration):
 

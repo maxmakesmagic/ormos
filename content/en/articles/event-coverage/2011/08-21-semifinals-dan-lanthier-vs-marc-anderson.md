@@ -54,7 +54,7 @@ Terrible or not, Marc Anderson is having a great weekend. His Twin-Pod deck ran 
 
 Anderson led out with [Raging Ravine](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine) after an island from Lanthier. Lanthier paid two life for [Gitaxian \[autocard\]Probe](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+%5Bautocard%5DProbe)\[/autocard\], seeing two [Birthing Pod](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod), three land, [Dismember](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) and [Deceiver Exarch](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch). He played a mountain and [Spellskite](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/sflanthier.jpg)
+![](https://i.ormos.uk/d3/f8/d3f86848cc993baeee7365a98e07e356d3bfede129a3948105f8528ca2c6172f.jpg)
 
 *Dan Lanthier*
 
@@ -74,7 +74,7 @@ Lanthier, shockingly, had neither [Ponder](https://web.archive.org/web/201108210
 
 Lanthier finally [Preordain](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain)ed, keeping both. Anderson passed on three mana. Lanthier tried a [Spellskite](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite). Anderson responded with [Deceiver Exarch](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), tapping Anderson's island. He drew mana, and [Ponder](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)ed, keeping the cards. He played an island and passed.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/sfanderson.jpg)
+![](https://i.ormos.uk/3f/7e/3f7e0358b3640d8217d43a8350d40c4b2db821df5dff29b3d7c9fa2ebb3a0551.jpg)
 
 *Marc Anderson*
 

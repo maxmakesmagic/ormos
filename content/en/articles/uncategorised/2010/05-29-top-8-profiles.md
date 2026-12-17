@@ -72,7 +72,7 @@ render_recovery: []
 
 ### Guillaume Matignon
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptsj10/top%208_matignon.jpg)
+![](https://i.ormos.uk/a4/f8/a4f83c18668a6e2ce4d74803f2ba9bd2afa89f64df5e44913629163f729112ce.jpg)
 
 **Age:** 29  
 **Hometown:** Bordeaux, France  
@@ -105,7 +105,7 @@ render_recovery: []
 
 ### Brad Nelson
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptsj10/top%208_nelson.jpg)
+![](https://i.ormos.uk/96/32/96329167e5928f6bf0db122e9a0c62efb307b80780e999f9163ea2b2b04f85ac.jpg)
 
 **Age:** 24  
 **Hometown:** Fargo, ND  
@@ -138,7 +138,7 @@ render_recovery: []
 
 ### Jeremy Neeman
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptsj10/top%208_neeman.jpg)
+![](https://i.ormos.uk/a8/a5/a8a563d1fcf74a2d5de6260ec8f3baa6be78d4bfdeb5045e14d41e288b1ded16.jpg)
 
 **Age:** 20  
 **Hometown:** Canberra, Australia  
@@ -171,7 +171,7 @@ render_recovery: []
 
 ### Josh Utter-Leyton
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptsj10/top%208_utterleyton.jpg)
+![](https://i.ormos.uk/fd/69/fd6956b3f167c4142af5d939d33aabe98f3164764fce8fddf689652a097d0877.jpg)
 
 **Age:** 24  
 **Hometown:** Rohnert Park, CA  
@@ -204,7 +204,7 @@ render_recovery: []
 
 ### Koutarou Ootsuka
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptsj10/top%208_ootsuka.jpg)
+![](https://i.ormos.uk/4d/1b/4d1bd92d2e85df43328384f8a84c8f3884c08b44e1eb99b7b00f642ae668b384.jpg)
 
 **Age:** 27  
 **Hometown:** Kobuchi  
@@ -237,7 +237,7 @@ render_recovery: []
 
 ### Noah Swartz
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptsj10/top%208_swartz.jpg)
+![](https://i.ormos.uk/52/27/52277620f2930b57612b521e87686f17d4e4b9c76ed276f0ad1ef9a6e7ebc888.jpg)
 
 **Age:** 21  
 **Hometown:** Highland Park, IL  
@@ -270,7 +270,7 @@ render_recovery: []
 
 ### Paulo Vitor Damo da Rosa
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptsj10/top%208_damodarosa.jpg)
+![](https://i.ormos.uk/d0/be/d0be0ec3601190c734a4ae2fbb24a1ea91265fecf46b447cfa7b80d6185108d3.jpg)
 
 **Age:** 22   
 **Hometown:** Porto Alegre, Brazil   
@@ -303,7 +303,7 @@ render_recovery: []
 
 ### Andrea Giarola
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptsj10/top%208_giarola.jpg)
+![](https://i.ormos.uk/e3/02/e30269ab6c90af649ee5590faf15598957e68e7b9af6bd51a29b7bab52c6d00b.jpg)
 
 **Age:** 18   
 **Hometown:** Milan, Italy   

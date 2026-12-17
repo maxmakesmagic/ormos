@@ -93,9 +93,9 @@ For most decks, games become harder to win the more players you have against you
 
 Speaking of stopping attackers, it doesn't get much better than [Wall of Souls](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Souls). This card is incredibly effective in this deck. With multiple opponents, each will want to wait for one of the others to bite the bullet and attack, making the Wall able to hold off creatures for far longer. With the deck constantly chipping away at everyone's life total, attacking into [Wall of Souls](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Souls) with anything big enough to kill it is often a death sentence, and no one wants to make that sacrifice.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seizan,%20Perverter%20of%20Truth)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seizan,%20Perverter%20of%20Truth)
+[![](https://i.ormos.uk/66/d6/66d6d729aff269e08c3066359cf43ac1b5b857fe92a3dc37b60f7d5d9f92a3a4.jpg)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seizan,%20Perverter%20of%20Truth)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall%20of%20Souls)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall%20of%20Souls)
+[![](https://i.ormos.uk/a3/85/a385ab54404c03bbb3e2352ceff4ed3b81ff82d077861017789bf3c9834ef039.jpg)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall%20of%20Souls)
 
 To supplement [Wall of Souls](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Souls) and give you protection against larger armies of creatures, I also included [Batwing Brume](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batwing+Brume). If someone attacks with a horde of tokens to kill you despite your Wall, [Batwing Brume](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batwing+Brume) will often kill that player instead. You often won't even need the white half of the card, since your opponent will be dead before damage goes through.
 
@@ -103,7 +103,7 @@ If things get too hairy, [Damnation](https://web.archive.org/web/20141013000000/
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Batwing%20Brume)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batwing%20Brume)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)
+[![](https://i.ormos.uk/08/8d/088d5b345d9733384d8a905759a5ccb37ad5c482ac122eec38e7a1c010bac470.jpg)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)
 
 [Deathrite Shaman](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) is a pretty solid way to get some extra mana early in the game if you have [fetch lands](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&type=+%5B%22Land%22%5D&text=+%5Bsearch%5D+%5Byour%5D+%5Blibrary%5D&set=%7C%5B%22Khans%20of%20Tarkir%22%5D%7C%5B%22Zendikar%22%5D) to support it, and the black activated ability is perfect for this deck. As long as there's an instant or sorcery in the graveyard, the Shaman can take 2 life from each of your opponents for just one mana.
 
@@ -304,7 +304,7 @@ These X spells also benefit from [Ashnod's Altar](https://web.archive.org/web/20
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tempt%20with%20Vengeance)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempt%20with%20Vengeance)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian%20Altar)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian%20Altar)
+[![](https://i.ormos.uk/38/b1/38b16cb15d4636a8f7258301a82877ae49c3da9b5c6d941f9375385f1439d736.jpg)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian%20Altar)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recoup)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recoup)
 
@@ -316,7 +316,7 @@ While these creatures are fine on their own, many of them get much better when y
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emrakul%27s%20Hatcher)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%27s%20Hatcher)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudstone%20Curio)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone%20Curio)
+[![](https://i.ormos.uk/f8/69/f869a8798bbec894e20c357dff89fca4e6fae2122d2cb6d0608df428b0bb1519.jpg)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone%20Curio)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spawnsire%20of%20Ulamog)](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnsire%20of%20Ulamog)
 

@@ -81,7 +81,7 @@ This is the round the big names come out and play. Antoine Ruel you all know by 
 
 ### Game one
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/974.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The first Feature Match of the day.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3a/63/3a6330efc83b012d558f0ec02dce2c3438edeb01fe18bdf50d3bbe3991287ef0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The first Feature Match of the day.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Barros started trouble with a first turn Sylvan Safekeeper followed by Patrol Hound. The French finally reacted playing Nightscape Familiar but this gave the Brazilian an opening to play Anurid Brushhopper.
 
@@ -104,7 +104,7 @@ Ricardo 1-0 Antoine.
 
 ### Game two
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/976.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ruel's face after the first game tells the whole story.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/0a/59/0a5977abb8885fca2882ee446eea11e3513269d610916dc1a88222cf763bbeed.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ruel's face after the first game tells the whole story.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Again the Brazilian came out smoking with Basking Rootwalla followed by Wild Mongrel before Antine could even blink. Still the French answered strongly with Psychatog.
 
@@ -120,7 +120,7 @@ Ricardo 1-1 Antoine.
 
 ### Game three
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/977.jpg">&#10;        </div>&#10;        <div>&#10;          <i>And Ricardo's face tells his side of the story as well.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/11/13/1113f7976efcbb81f2b00b62273f9ff32191474c25fd1b59d8cff597963611a5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>And Ricardo's face tells his side of the story as well.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This time the French was ready for Barros' fast start: Force Spike for the second turn Mongrel. On the next turn a second Mongrel resolved and Antoine thought long and hard before tapping out to stop it with Psychatog.
 

@@ -89,7 +89,7 @@ P.S.2 1 - S.S.D. 1
 
 All eyes were on Kuroda and Kabouchi. Kuroda turned up a great seven for the deciding game. Kabouchi winced, but kept his seven. Mesmeric Fiend revealed his uncertainty. He had four land, Cephalid Broker, Treetop Sentinel and Rites of Spring. Kuroda, holding Flame Burst, didn't hesitate to take the Rites, preventing Kabouchi from thinning his deck and finding his second island.
 
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a936.jpg)
+![](https://i.ormos.uk/fa/73/fa731537fa0a6f31b92224dff65c0151bde6e41de5c751b298b4e779f848b75a.jpg)
 
 Reckless Charge let the Fiend to extra damage, and a newly-drawn Flame Burst stopped Puppeteer, saving the original for the Broker in the wings. Kabouchi got a Halberdier to stop the Fiend. Kuroda missed his fifth land drop, stopping Soul Scourge from taking to the air. He passed it back.
 

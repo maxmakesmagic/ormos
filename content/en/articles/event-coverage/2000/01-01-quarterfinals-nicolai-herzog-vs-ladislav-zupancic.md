@@ -44,7 +44,7 @@ archive_source:
   sha256: 76af46944863fdcb83426dd6d9afd19dd1cc0b5fc02761bc83cbbaf65bb55ef4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/857.jpg)*Ladislav Zupancic*
+![](https://i.ormos.uk/a4/12/a4123379f6b7859610f053f3e8bfeb475ded7e64365ae2d39772103f155685f0.jpg)*Ladislav Zupancic*
 
 Nicolai Herzog is a former European Champion and the current Norwegian Champion. His opponent, Ladislav Zupancic, is the current Croatian Champion. Before the match, Nicolai felt he would struggle as the draft hadn't gone to plan. He asked Ladislav whether he felt confidant. "Always," the Croatian replied.
 
@@ -58,7 +58,7 @@ The game started slowly with both players not making any plays until Herzog cast
 
 Then Herzog summoned a Chainflinger. This beast is a nightmare for blue/white to deal with especially as Herzog had already knocked the Croat down to just nine life. Zupancic made a Think Tank to try and improve his card quality but was held further on the back foot as Herzog added a Cephalid Retainer to the assault. Zupancic was forced to use a Syncopate to prevent Herzog from flashing back the Reckless Charge and storming in immediately with the Retainer. A Scrivener on Zupancic's side brought back the Syncopate but he didn't have enough mana to prevent a second Chainflinger entering the fray. Herzog only had one mountain in play and so couldn't take full advantage. With his defences looking fragile, Zupancic Concentrated for an answer and found a Chamber of Manipulation to hold Herzog at bay. Again this left him tapped out and again Herzog was able to take full advantage by finally drawing his second mountain and summoning an absolute monster, Ashen Firebeast!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/860.jpg)*Nicolai Herzog*
+![](https://i.ormos.uk/e4/b1/e4b12b354586f96513000c1fc4f134be0abf8a6e5b85c933c429b25f91be51f4.jpg)*Nicolai Herzog*
 
 When Herzog removed the Chamber by Dematerializing the Island it enchanted Zupancic was left in deep trouble. He was facing down a 6/6 earthquake generating monster and to make matters worse Herzog was about to hit Threshold with two Chainflingers in play. Sure enough Herzog summoned a Frenetic Ogre and the next turn was able to discard an Ember Beast in order to hit Threshold. The Chainflingers soon smashed the Croat to a bloody pulp.
 

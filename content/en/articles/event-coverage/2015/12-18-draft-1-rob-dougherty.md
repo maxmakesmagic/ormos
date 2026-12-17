@@ -53,7 +53,7 @@ render_recovery:
 ---
 Your Move Games' Rob Dougherty sat down to draft this morning with a 5-1-1 record; he was seated in the 8th chair of Pod 4, between Brock Parker in seat 7, and Brock's girlfriend Tammy Ehrhart in chair 1. The squeeze was on.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl01/936.jpg)
+![](https://i.ormos.uk/7b/42/7b42f7e2ce4cb36990396453019ada93ea2ba173f0e964286518fbee1c74c6fc.jpg)
 
 The draft started out well enough, as Tammy set her sights on white/black, and Brock was content taking all white cards, with two [Auramancer](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer)s, a [Beloved Chaplain](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beloved+Chaplain), and an [Angelic Wall](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Wall) early. That left the door open for Rob to be solidly red/green, which he did, picking up a pair of [Blazing Salvo](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Salvo)s, [Cartographer](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartographer), [Barbarian Lunatic](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Lunatic), and a [Moment's Peace](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace).
 

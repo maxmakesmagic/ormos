@@ -273,7 +273,7 @@ Ranks and Christensen started off quick, with Treacherous Werewolf trading with 
 
 Harvey came right out the gate with two Basking Rootwallas and Druid Lyrist, and put the Lyrist under Wormfang Drake. Lost in Thought slowed down the 3/4 flier, and both Rootwallas died in combat thanks to Benevolent Bodyguard and Guided Strike. Phantom Nomad and Chainflinger made Cleeman's board better. Phantom Tiger and Dreamwinder evened it up for Harvey, but Cleeman's Shieldmage Advocate meant more bad news for Harvey's blue/green deck. Despite Harvey's best efforts, it was only a matter of time before he lost the first game.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a595.jpg)
+![](https://i.ormos.uk/be/d3/bed3f43a24f74f9896f6b0f5bb26221f3c456f3bdf6215a62f2cab1f3357cd38.jpg)
 
 Franz had a very aggressive opening draw, and had out Suntail Hawk, Benevolent Bodyguard and Pilgrim of Virtue by turn three. Teroh's Faithful and Angelic Wall followed, and Laier had Krosan Beast and Aquamoeba. Arcane Teachings on Suntail Hawk gave Franz a great clock to work with, Coral Net enchanted it when Franz only had one card in hand, and was followed by Thriss, Nantuko Primus. Franz let the Hawk die off rather than become locked under the Coral Net. Besides, Laier had an active Skyshooter in play. Ember Shot brought Laier to two life points, but Primus got to work while Laier's forces grew. Franz' only hope was to stall the game out as long as possible in hopes of drawing a burn spell, but it didn't happen.
 
@@ -283,7 +283,7 @@ Ranks had a solid start Game 3, bringing out Dusk and Fledgling Imps. Unfortunat
 
 Game 2 started off much better for Harvey, as he played Nantuko Tracer and followed by Ghostly Wings to make it a quick 3/2 flying threat. Unfortunately, Cleeman nullified it right away with Lost in Thought. To make matters worse, Harvey couldn't find a third land, and Cleeman was building his forces every turn. Harvey finally drew a third land and summoned Wormfang Drake, but Ghostly Wings and Churning Eddy kept the tempo advantage on Cleeman's side. Things slowed down a bit, and Harvey may have been able to get far ahead with Beast Attack if not for Cleeman's Syncopate. The board was just about even, but once again Shieldmage Advocate was a huge nuisance for Harvey's blue/green deck. Spurmage Advocate added to Cleeman's defense, and he attacked through the air with Hydromorph Gull and Aven Fisher thanks to Aether Burst clearing the way for a turn. This brought Harvey to two life points, and Chainflinger finished the job to give Cleeman the match.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a596.jpg)
+![](https://i.ormos.uk/96/3d/963d57d367b734deac82fa83c00a567aa050b63c7ddc27b617c8a22649d49d4d.jpg)
 
 In Game 2 between Franz and Laier, the American had Suntail Hawk and Chainflinger, while the Dane had Wormfang Drake and Krosan Restorer. The Drake died to Chainflinger and Fiery Temper, but Laier simply played another. Just then, Glory improved Franz's board drastically (as it has a tendency to do), and Laier played Rabid Elephant, and gave it Ghostly Wings. Franz halted that plan with Ray of Revelation. Unquestioned Authority made Glory unblockable, and it was off to a final and deciding game between Franz and Laier to see which team would play Germany in the finals.
 

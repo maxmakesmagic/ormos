@@ -46,13 +46,13 @@ render_recovery: []
 ---
 *By Collin Jackson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/FM5away.JPG)
+![](https://i.ormos.uk/41/b4/41b4cd5ad7aaf9217cc00feeba941cb7bd5620b476e91d1e7cdcf0d594fe6f3a.jpg)
 
 The feature match for round 5 pitted Australian Michael Doecke versus Satoshi Nakamura of Japan. Both players sat down sporting perfect 4-0 records. As usual, Satoshi also sat down sporting an amazing hat.
 
 Game one started out with a quick beatdown by Nakamura, who began attacking with Spineless Thug and Deepwood Ghoul. Doecke, who had mulliganed and was playing three colors, was having trouble getting permanents into play. He had three mountains and a plains, but his hand consisted of Mageta's Boon, Flowstone Crusher, Flameshot, and three blue cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/FM5doecke.JPG)
+![](https://i.ormos.uk/20/d2/20d21dc376bbdd5a654d49bf99d19f05ba79a6f03b5d6171c078eff2cde926e3.jpg)
 
 Doecke played the Flameshot to kill the Thug and regenerate the Ghoul, but he still needed a land to play the Crusher. Meanwhile, Nakamura played Enslaved Horror and continued to attack. Doecke finally drew the land he needed, but by then it was too late. He played the Crusher and used it to block the Ghoul, and Nakamura used Steal Strength to even the two creatures out. Nakamura then regenerated the Ghoul and played another Thug. Doecke, at four life, conceded.
 
@@ -60,7 +60,7 @@ Nakamura had mana problems in the second game; he had numerous black cards in hi
 
 Doecke mulliganed in the third game, and was disappointed to see a hand of Veteran Brawlers, Rhystic Scrying, two mountains, and two plains. He decided not to risk another mulligan, however. He played the Veteran Brawlers as a blocker, and also got Seal of Removal into play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/Satoshi.JPG)
+![](https://i.ormos.uk/5d/29/5d295f27e83eabcd3cfe613ccf0641cdbd278b0bc54f98e874b4c5a8645f0a64.jpg)
 
 Nakamura, on the other hand, played Spineless Thug and Cateran Brute. He attacked with the Thug and used Steal Strength to trade with the Veteran Brawlers. Doecke, after some thought, used the Seal of Removal to put the Brawlers back into his hand after damage was assigned. Nakamura then used the Brute to get another Thug, then played Seal of Strength and Death Charmer.
 

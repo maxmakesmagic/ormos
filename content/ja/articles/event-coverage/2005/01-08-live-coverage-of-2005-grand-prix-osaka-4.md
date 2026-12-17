@@ -51,7 +51,7 @@ render_recovery: []
  　**P.S.2** 対 **Triple Mulligan** 。
 
 　 6 勝 1 分けと、全勝の成績で席に着く彼らの勝敗の行方は。  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat12_1.jpg)  
+![](https://i.ormos.uk/7a/c4/7ac4b44f3f7b00f261c368af2db963a62ece9438010295ecf63bc5ae98dd40cb.jpg)  
 **P.S.2**  
  Player A : 黒田　正城  
  Player B : 森　勝洋  
@@ -113,7 +113,7 @@ render_recovery: []
 　戦闘終了後に下地、《内臓捻りの鬼/[Gutwrencher Oni](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gutwrencher+Oni)》をキャスト。
 
 　これによって能力を得た《血に飢えた大峨》が、黒田の《義理に縛られし者、長雄》を葬り去る。  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat12_2.jpg)  
+![](https://i.ormos.uk/45/e2/45e2c0a38780603002a3a5bdf4aff9eea70bd8ecec8e8960f7f92588e57946db.jpg)  
  　さて、守りの要であった《義理に縛られし者、長雄》を除去されて少々危険なクリーチャーになってしまった《血に飢えた大峨》を黒田は《山伏の炎》で除去する。
 
 　まだ決まった攻め手をを引けない黒田は防戦一方で、更には下地の《内臓捻りの鬼/[Gutwrencher Oni](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gutwrencher+Oni)》にも対応しなければいけない。

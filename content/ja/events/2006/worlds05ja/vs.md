@@ -261,7 +261,7 @@ render_recovery:
   - Hokori, Dust Drinker
   occurrences: 2
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/sf_mori.jpg">&#10;      <i>準決勝に臨む森 勝洋(東京)</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/73/60/736056b8ecf7729579e8385bb9b6793bde3081596c274b3ed10774c7ab2f8430.jpg">&#10;      <i>準決勝に臨む森 勝洋(東京)</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 今期エクステンデットで、セプターチャントの原型を**鍛冶 友浩**と**斉藤 友晴**が作り、**森 勝洋**がそれを昇華させ、完成させた。スタンダードやリミテッドを一緒に調整する間柄でもあり、**森 勝洋**と鍛冶は友達である。
 
@@ -357,7 +357,7 @@ render_recovery:
 
 **森**　「ここでトイレに行けるのがプロだよ」
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/sf_kaji2.jpg">&#10;      <i>準決勝で戦う鍛冶 友浩</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/26/13/2613e07f5daed55d32f72502ad9a8ef6702c13774f469d7499cfac8476f2a552.jpg">&#10;      <i>準決勝で戦う鍛冶 友浩</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 3
 
@@ -385,7 +385,7 @@ render_recovery:
 
 返しで先に鍛冶が《明けの星、陽星》を出し、森が《明けの星、陽星》で返して何もしない互いのターンが一回ずつ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/sf_morikaji.jpg">&#10;      <i>森と鍛冶</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/9a/31/9a3123655285ed1d8f1f7b7939d380df43d09e440c780832609048d911aedb7f.jpg">&#10;      <i>森と鍛冶</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 鍛冶は《よりよい品物/Greater Good》を出すのみでエンドし、鍛冶にフルアタックをしかけ、鍛冶のライフを８にする。更に《明けの星、陽星》と《ラノワールのエルフ》を追加し、場には《セレズニアのギルド魔道士》２体と《ラノワールのエルフ》２体、《明けの星、陽星》、《空を引き裂くもの、閼螺示》で鍛冶のライフは９。鍛冶は《制圧の輝きl》と《ラノワールのエルフes》をコントロールするのみ。
 

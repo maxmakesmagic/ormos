@@ -527,7 +527,7 @@ The main thing that has held burn decks in check over the years is the inability
 
 It positively affected my mental game but I didn't really learn anything I didn't already know. Maybe you're right and I'm just not seeing it. That said; I am quite addicted to MTGO and play for a couple of hours every day now. It's actually funny to me that *Ravnica* will not be on MTGO until the week before the PT and that I have to de-volve and go back to my old testing methodology to run *Ravnica* in Extended. The disadvantage to MTGO is that it takes like an hour to finish a match whereas on Apprentice I can test hundreds of games and learn a lot about matchups very rapidly.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpnj04/blog2.jpg"><br><i>Flores has designed a slew of top decks over the past 12 months.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7a/9c/7a9c93bc7567362aaf8515ab0c34487830c39c8a0ada8e4c5d691384252e8c16.jpg"><br><i>Flores has designed a slew of top decks over the past 12 months.</i></td></tr></tbody></table>
 
 ***BDM**: What are you going to do to prepare for Pro Tour-Los Angeles? Will you be working with a team?*
 

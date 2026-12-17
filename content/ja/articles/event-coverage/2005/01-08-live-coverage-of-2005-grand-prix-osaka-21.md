@@ -53,7 +53,7 @@ render_recovery: []
 
 そう、互いに今大会の優勝候補にあるチームが、このラウンド 4 で対戦する事になったのだ。では本日のハイライトとなるであろう一戦を追ってみよう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat5_1.jpg) *AABeam、左から 上野 一樹、大礒 正嗣、浅原 晃*
+![](https://i.ormos.uk/30/6d/306d44cca5c6d384e8afec1eca3e89f5ef2e55f288c57e6408d4c669317f0305.jpg) *AABeam、左から 上野 一樹、大礒 正嗣、浅原 晃*
 
 **AAbeam**  
  Player A : 浅原 晃  
@@ -82,7 +82,7 @@ render_recovery: []
 
 　ゲームを長引かせてこっちのペースに持ち込まないといけないのが森田のデッキであるが、勝負に出る為のカードを引かず、場を膠着させるだけに。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat5_2.jpg) *PS2、左から黒田 正城、森 勝洋、森田 雅彦*
+![](https://i.ormos.uk/08/a7/08a7fd59d1b2a63bb3b8beb2fe20776a075a4878d463f0a4d22d64626daaf32f.jpg) *PS2、左から黒田 正城、森 勝洋、森田 雅彦*
 
 　そこへ上野、《血の儀式/[Blood Rites](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Rites)》を設置し、更にクリーチャーを並べてターンエンドを繰り返す。そして、森田がやっとの事で引いた《昇る星、珠眼/[Jugan, the Rising Star](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jugan%2C+the+Rising+Star)》を土地フルタップで出したところへ、上野が森田へ一気に切りかかる。
 

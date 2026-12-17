@@ -113,7 +113,7 @@ What do you take?
 
 This pick is fairly straightforward for me. You simply have to take the [Tower Gargoyle](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Gargoyle). Yes, you've passed some good blue-black stuff, but you cannot ignore a gift this great when it comes to you this late.
 
-![](http://wizards.com//mtg/images/daily/li/li28_towerGargoyle.jpg)  
+![](https://i.ormos.uk/18/98/1898e16e38113f27509d1c3a234b7ccf2258091407e3fb1b0165a43c0317a580.jpg)  
 
 [Tower Gargoyle](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Gargoyle) is better than any card (and probably any two cards) that we've already drafted. And that's a big deal, but not for the reasons you might think.
 
@@ -125,7 +125,7 @@ Next pack I took a [Sigiled Paladin](https://web.archive.org/web/20090303000000/
 
 I was pretty sure that the player to my left was in blue-black and I would get an awesome hook-up in pack 2. Turns out, that wasn't the case. Turns out that the player to my left had also opened up a [Woolly Thoctar](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar) of his own and was never able to bring himself to switch even though he could feel the lean that he should be in blue-black.
 
-![](http://wizards.com//mtg/images/daily/li/li28_blueBlackKnocking.jpg)
+![](https://i.ormos.uk/97/ab/97aba4752cf518e3f9ed6847445463a271a11394b6275aed0364317169de39ab.jpg)
 
 The reason why he couldn't bring himself to switch was because he already had a [Woolly Thoctar](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar) which was as good as, if not better than, every card he was getting passed. Since he was still getting good cards there just wasn't enough incentive for him to switch. 
 
@@ -141,7 +141,7 @@ So if you're ever in a spot where you have the choice between taking an awesome 
 
 You Can't Always Switch
 
-![](http://wizards.com//mtg/images/daily/li/li28_agonyWoollyCross.jpg)  
+![](https://i.ormos.uk/a9/64/a9640ebacabfd9e99e93ff2609f6cf9c558d3cd9869a3266a7e813b37e04cdb2.jpg)  
 
 In the "[Woolly Thoctar](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar)" for everyone draft, the player to my left was presented with some really hard questions of whether or not to switch into blue-black. The first time he got passed an [Agony Warp](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agony+Warp), it wouldn't have made much sense for him to take it because there was another good card in the pack that was in his colors.
 
@@ -151,7 +151,7 @@ Sometimes you have no choice but to fight with your neighbors. When the cards bl
 
 Switching Back
 
-![](http://wizards.com//mtg/images/daily/li/li28_quickchange.jpg)
+![](https://i.ormos.uk/49/db/49db77423a45d1bfe141760df96c40a768f4d14c274dcbbbb921f7dc699c3e21.jpg)
 
 Just because you made a decision to switch colors doesn't mean you have to stick with it. In our bonus exercise draft we got a pretty late [Tower Gargoyle](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Gargoyle) (well, late for [Tower Gargoyle](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Gargoyle)). But that doesn't mean we're married to drafting an Esper deck. In fact, [Tower Gargoyle](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Gargoyle) could very easily be the only Esper card we end up with the entire draft. And that's fine. Sometimes you have to make picks that might not work out because, if they do work out, things are going to turn out really well for you.
 
@@ -198,7 +198,7 @@ If you keep your eyes peeled while your drafting, and you are willing to take th
 
 Don't Be Afraid to Lose
 
-![](http://wizards.com//mtg/images/daily/li/li28_loseHope.jpg)
+![](https://i.ormos.uk/be/23/be2389d378bfc627eb47ab4fc671d3e4b5b6e1d86147f709aab6663252d43fdd.jpg)
 
 One common reason that people choose to make "safe" picks is because they're afraid of things going terribly awry and them suffering humiliating losses as a result. If a pick is right, it's because the rewards outweigh the risks. If you're letting fear dictate your draft, then you're just setting yourself up for something mediocre. [Nightmare](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare) scenarios should not dissuade you from making the right pick.
 
@@ -278,4 +278,4 @@ It's your first match and you're playing against a player from across the table 
 
 Do you keep or mulligan this hand? Why?
 
-[![](http://wizards.com//mtg/images/daily/ads/GS620.jpg)](http://wizards.custhelp.com/cgi-bin/wizards.cfg/php/enduser/std_adp.php?p_faqid=489)
+[![](https://i.ormos.uk/08/5f/085f13a342718803094586d270be82b692f2d9f3836706fec56fbd5884f70018.jpg)](http://wizards.custhelp.com/cgi-bin/wizards.cfg/php/enduser/std_adp.php?p_faqid=489)

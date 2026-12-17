@@ -44,7 +44,7 @@ archive_source:
   sha256: 996fda38c1f1c1f3b05b949d3140858eb459aeb20b1d3ae87a736b086a355c93
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a875.jpg)
+![](https://i.ormos.uk/6a/20/6a2043ec02704b998c8df6cdd8d0e80894e2ddc2ebc453f5233b82910aef8e04.jpg)
 
 Kelly hails from Ogden, Utah, and was already qualified through his participation in a JSS qualifier. Dan is from Woodbury, Connecticut, and also qualified through a JSS qualifier. "I'd like to say hi to my mother, who's back home in Utah this weekend," Kelly said. Dan also sent out similar greetings. "Hi, Mom!" he added.
 
@@ -66,7 +66,7 @@ Dan opted to return [Phantom Centaur](https://web.archive.org/web/20030628000000
 
 "Declare my attack step?" Dan asked tentatively as he swung his creatures into the Red Zone. Kelly just smiled and played his [Moment's Peace](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace). When Dan had nothing else to do, Kelly cast [Cunning Wish](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) and copied it with [Mirari](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari). He chose to find [Flash of Insight](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash+of+Insight) (which Dan read quickly) and a [Ray of Revelation](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Revelation). Kelly cast the Ray at Dan's Cemetery and cycled [Renewed Faith](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith), going back up to 7 life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a877.jpg)
+![](https://i.ormos.uk/8b/21/8b211a0d0c9e623e21856743533dc625210e935f3403ee3f8cdad09c4b457ad4.jpg)
 
 What had seemed like almost a lock for Dan has slowly swung back the other way. With eight mana, Kelly cast another [Mirari's Wake](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) and then a face-down morph creature. He then unmorphed [Exalted Angel](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel), and passed the turn to Dan.
 
@@ -110,7 +110,7 @@ Dan sacrificed a [Birds of Paradise](https://web.archive.org/web/20030628000000/
 
 Kelly played a [Deep Analysis](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), and also opted to flash it back, going to 12 life. He discarded a [Moment's Peace](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace) during his discard phase. On his next turn, Dan attacked with [Braids](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids) and the Assassin, then played a [Nantuko Husk](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) and passed the turn. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a876.jpg)
+![](https://i.ormos.uk/38/57/385770038b675cd7dd705bbac29ddf22f94b072f778742b6660d063b62940310.jpg)
 
 Kelly kept trying to keep up with Dan's assault by playing one of those [Moment's Peace](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace)s he'd been holding on to the whole game. He then played a [Ray of Revelation](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Revelation) on Dan's [Oversold Cemetery](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversold+Cemetery), and followed it with a [Wrath of God](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God). With a thoroughly clean board, Kelly played [Deep Analysis](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), then passed the turn back to Dan.
 

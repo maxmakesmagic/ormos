@@ -53,7 +53,7 @@ archive_source:
   sha256: 625c7cb1e6918a22c2e0500c751c08b34a6777ccf41d1ef09a3b0194ea5f97ae
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/spnat04/fm3_1.jpg)
+![](https://i.ormos.uk/6a/8c/6a8c861f20622de884ee52ada1fe8c60d816514c81d2f1b5dd6075143cd90e91.jpg)
 
 En la ronda 3 continuan imbatidos tanto Aniol Alcaraz, que quedó en una estupenda 24ª posición en el PT San Diego, como Joaquín Gasa, integrante del equipo nacional de hace dos años. 
 
@@ -75,7 +75,7 @@ Joaquin ataca con todo lo que tiene, parando Aniol, pero Joaquín se dedica a sa
 
 Aniol empieza con un discípulo el primer turno y haciendo detonar un gran horno de Joaquín. En el tercer turno, Aniol tiene un ranácaro y un trabajador arcoligado en mesa y joaquín un devastador y un ranácaro. El ranácaro, con un contador extra y un blindaje craneano hace descender el total de vida de Joaquín a 14, pero caen dos shatter sobre el ranácaro y sobre el blindaje, que combinado con varios rayos limpian la mesa casi en su totalidad. Joaquín tiene en mesa ahora lo que antes tenía su contrincante, un ranácaro, un blindaje craneal y una jarra, mientras que Aniol solo tiene dos discipulos.
 
-![](http://www.wizards.com/sideboard/images/spnat04/fm3_2.jpg)
+![](https://i.ormos.uk/54/80/5480e25ba2e12750f4f56905725cd37cfebd55f9836ed3c180bce2cd115ec151.jpg)
 
 Joaquín ataca con Ranácaro equipado con el blindaje craneano, sacrificándose uno de los discipulos. Poco despues, Joaquín baja ornitopero y lo equipa con el blindaje. El sacrificio de dos esferas cromáticas deja con 3 puntos de vida a Joaquín, gracias al discipulo. Aniol está a nueve.
 

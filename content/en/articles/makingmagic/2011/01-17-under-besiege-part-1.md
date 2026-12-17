@@ -91,7 +91,7 @@ Design Me Up
 
 Before we dive into what the set is, I want to start with who designed it. I always start my previews by introducing the design team so why break with tradition now? Meet the *Mirrodin Besieged* design team:
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_markgottlieb.jpg)
+![](https://i.ormos.uk/2c/91/2c91c356c244bac703be5454524033ba3e82399c4aa0766ca588b15370ade280.jpg)
 
 **Mark Gottlieb (lead).** One of my jobs as the Head Designer is to find and train designers to lead sets. Usually this happens as follows. Someone says they are interested in design. We most often start them by having them fill design holes to get a general sense if they have any design chops. If they do, we eventually stick them on a design team. They work their way up on various design teams becoming one of the major contributors. Then, when I think they're ready, I find a spot for them to lead design a small set. While I summed this up in a few sentences, it takes a long time. Also, there aren't that many sets designed so finding a slot can often take time.
 
@@ -105,7 +105,7 @@ I'm not sure how many of you know this but one of Mark's hobbies is editing puzz
 
 It would be very easy to assume that a Rules Manager is very left brain and a designer is very right brain so that the two would not mix, but Mark has proved that is far from the case. (Matt Tabak, the current Rules Manager, interestingly, is on the design team for "Rattle", the winter 2012 set, and he too designed some cool cards.) Mark is very imaginative and approaches design from interesting vantage points. I always liked having him on my design teams and I had every faith in his ability to lead his own set. As you will see, my faith was well placed.
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_gregorymarques.jpg)
+![](https://i.ormos.uk/66/50/6650dff19bc9c4d27b5c92feaf3c713b43538432eca923137e9f1406a888fd82.jpg)
 
 **Gregory Marques.**Greg's first time on a design team is one of the asterisks in the history books. You see not only did Greg not work for Wizards when he was on the *Fifth Dawn* design team (excluding the early days the only other design team member to never have worked at Wizards to be on a design team was Sean Fletcher on *Shadowmoor*) but he is the only design team member to ever contribute completely through email. 
 
@@ -125,7 +125,7 @@ Yes, I believe *Mirrodin Besieged* had a time-traveling Beatle on it. I'm workin
 
 I had a great time working with Greg and wish him all the luck on future endeavors. 
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_kennagle.jpg)
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)
 
 **Ken Nagle.** Ken was put onto the team because he was the lead designer for "Action" and I like to make sure that each designer in a block, especially small sets, is very familiar with the block. To accomplish this, we always try to put them on an earlier set. Ken was unable to be on the *Scars of Mirrodin* design team so *Mirrodin Besieged* was the only other option.
 

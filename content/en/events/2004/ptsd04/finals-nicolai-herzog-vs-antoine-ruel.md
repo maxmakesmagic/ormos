@@ -143,7 +143,7 @@ render_recovery:
   - Wanderguard Sentry
   occurrences: 182
 ---
-![Antoine Ruel](https://www.wizards.com/sideboard/images/ptsd04/fin1_1.jpg "Antoine Ruel")
+![Antoine Ruel](https://i.ormos.uk/86/95/86952dd558b7434286954d80156897b2857273d18a271d4093ed70b1edd788e2.jpg "Antoine Ruel")
 
 Nicolai Herzog was looking to go back-to-back in Limited Pro Tours. He may not have opened Molder Slug this time around but his deck may be more formidable than the one he had in Amsterdam. His black-red powerhouse featured abundant removal and the still-underrated Panoptic Mirror. In one game of the quarterfinals he had a Mirror out with Terror, Electrostatic Bolt, and Echoing Ruin all imprinted on it. And that only scratched the surface. His best card may have been Granite Shard for this finals match-up.
 
@@ -181,7 +181,7 @@ Herzog - 1 Ruel - 0
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/ptsd04/fin1_2.jpg)
+![](https://i.ormos.uk/05/a3/05a3132cd937896004fe6f2adf8de86555e41e21c0fedd5b30c705aaab354dc5.jpg)
 
 Nicolai brought in Culling Scales and Irradiate and took out Death-Mask Duplicant and Ogre Leadfoot.
 
@@ -225,7 +225,7 @@ He cast Greater Harvester. Ruel attacked and tapped the Berserker and the Harves
 
 Herzog lost a Swamp and attacked for five. Ruel elected not to block and lost a pair of Plains. Herzog added a Grimclaw Bats to the board. Ruel had no play and no attack. Herzog shot him EOT. He lost the Bats to the Harvester's upkeep and this time the Berserkers got in the way. Herzog played Iron Myr.
 
-![Nicolai Herzog](https://www.wizards.com/sideboard/images/ptsd04/fin1_3.jpg "Nicolai Herzog")
+![Nicolai Herzog](https://i.ormos.uk/57/22/5722a4dfcaaef5986b142ed7ab8f40e33d8aba8fd4ed6d682a073b1fd32a2f28.jpg "Nicolai Herzog")
 
 Ruel offered a Gold Myr and it fell to the Granite Shard. Herzog's next attack was for nine and Ruel was left with only a Plains. Nico extended his hand but Ruel good-naturedly would not concede. He knocked on his deck and played the Leonin Scimitar he was hoping would arrive on turn two just once. 
 

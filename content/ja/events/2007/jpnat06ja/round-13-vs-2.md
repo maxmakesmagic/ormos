@@ -429,7 +429,7 @@ render_recovery:
   - Pyroclasm
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R13_Mori.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/dd/74/dd74fa390b216c975d5b50b1abb43dbc893b880273827c12ffff57a179c4fc84.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 先程のRound 12に続いてフィーチャーエリアでゲームをする事となった三田村 和弥。とりあえず、今、彼らが置かれている現状を説明しよう。
 
@@ -458,7 +458,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R13_Mitamura.jpg">&#10;      <i>三田村 和弥</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/4c/2d/4c2d2a7b215879a71abbf8c630445a6954722d6508c257b793debd575b1eaec5.jpg">&#10;      <i>三田村 和弥</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 《強迫的な研究/Compulsive Research》を《差し戻し/Remand》でカウンターし、三田村の手を進めさせない森。またしても土地が詰まり気味の三田村に対して、今度は《アウグスティン四世大判事/Grand Arbiter Augustin IV》からの《併合/Annex》で《ウルザの塔/Urza's Tower》を奪い、わずか1マナで《差し戻し》を撃ち、5マナで《明けの星、陽星/Yosei, the Morning Star》を繰り出す。
 

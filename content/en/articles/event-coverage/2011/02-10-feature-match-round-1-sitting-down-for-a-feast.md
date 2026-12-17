@@ -63,7 +63,7 @@ render_recovery:
 
 Nestled in the heart of Paris, under the dusky lights of Café Noir, **Magic** Weekend Paris was getting underway. Patrons lined the block as the regular customers took their seats, eager to get things started. The main course, Pro Tour Paris, features a full, three-day course of action, adventure, and atmosphere. Standard, really. 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r1_froehlich.jpg)  
+![](https://i.ormos.uk/d8/01/d80185d50ebdfc65ddef9ef731677d30dd0797838018378c2637dc39a5df81f0.jpg)  
 *Eric Froehlich looks to be rocking some classic white-bordered Islands there.* 
 
 Right now, though, sitting at the seat of honor, were a couple of Café Noir regulars: Eric Froehlich and Katsuhiro Mori. Froehlich, who has made a pretty nice living letting his cards do the talking, came off a pretty good year last year, finishing strongly all year, including Top 8s at Grand Prix-Toronto and the World Championships. His opponent, Katsuhiro Mori, is a well known Japanese Pro, as he should be. He had a great last year himself, adding another Grand Prix and Nationals win to his already incredibly impressive resume, which features *sixteen* Grand Prix and Pro Tour Top 8s, including four Grand Prix wins (including Yokohama last year), two-time Japanese Nation Champion, and a stint as the 2005 World Champion! His impressive resume didn’t save him needing a mulligan, and he was forced to go to six cards for the first game of this powerhouse match. 
@@ -72,7 +72,7 @@ Right now, though, sitting at the seat of honor, were a couple of Café Noir reg
 
 Froehlich began with a [Seachrome Coast](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seachrome+Coast), which allowed him a first-turn [Preordain](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain). Mori met him with an [Inkmoth Nexus](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus). A [Stoneforge Mystic](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) on the following turn got Froehlich a Sword of Feast or Famine, the newest addition to the dual-color armory. Mori simply made another Nexus and an [Island](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) over his next couple of turns. Not wanting to walk into countermagic, Froehlich chose not to cast his Sword when Mori showed him 1U on his second turn, opting instead to wait until the end of his turn before activating the Mystic and putting his Sword directly onto the battlefield. He then untapped and equipped it, sending his freshly armed Mystic across at Mori. After merely a second or two of thought, Mori packed the game in. 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r1_mori.jpg)  
+![](https://i.ormos.uk/0e/7c/0e7ce00e20d7bc0023023f548e8f139d8cb3c8f16897fa468c708ee66a9add05.jpg)  
 *Katsuhiro Mori goes with the flow.* 
 
 Froehlich 1, Mori 0
@@ -85,7 +85,7 @@ Mori was the first to break the stall, getting himself an [Everflowing Chalice](
 
 Froehlich sent Gideon to attack Jace, quickly ending his fellow planeswalker’s life. The [Tectonic Edge](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) that had been sitting in play since the first turn took care of the [Inkmoth Nexus](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) as well. On Mori’s turn, he attempted to get himself back into things with a Sword of Feast or Famine, but Froehlich had a pair of [Divine Offering](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Offering)s to get rid of it through a [Mana Leak](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). He then cast his own Sword of Feast or Famine, equipping Gideon before attacking. All Mori could do was send his [Creeping Tar Pit](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Tar+Pit) back through the opening, taking Gideon to five loyalty. 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r1_froehlich_mori.jpg)  
+![](https://i.ormos.uk/fb/28/fb286264ed8d7b348f555ffdff1331e66543a70d8846bcc27a2fe7c8576a0692.jpg)  
 *Top players like Froehlich and Mori seem to savor the subtle intensity of a control mirror.* 
 
 Froehlich cast a [Jace, the Mind Sculptor](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) of his own before equipping his Gideon with the Sword and attacking. With renewed access to his mana, he played a [Squadron Hawk](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk), getting the nod for Mori. Before he could do more than reach for his deck, though, Mori reevaluated his situation and saved him the effort by conceding the match. 

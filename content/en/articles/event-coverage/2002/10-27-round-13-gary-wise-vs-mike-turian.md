@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a877.jpg)
+![](https://i.ormos.uk/0a/a2/0aa24ff9be4f0481f95d7722104a2e5afd104001e9942df6ead04ab16a1f4611.jpg)
 
 Gary Wise and Mike Turian are both looking to make top 8, but because they have 28 points each, they need to win out to do so. Both players have great resumes to their credit. CMU regular Mike Turian has a Grand Prix win at Montreal and also a Pro Tour top 8. To go along with this he has many other high finishes. The blue/black deck he is armed with is very good, sporting fast creatures and a [Voidmage Prodigy](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidmage+Prodigy) (can't keep Kai out of the feature match area). 
 
@@ -71,7 +71,7 @@ Beyond the [Wretched Anurid](https://web.archive.org/web/20021027000000/https://
 
 Gary summoned a [Dive Bomber](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber), further torturing Mike through his [Wretched Anurid](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid)'s drawback. All Mike could do was summon an [Entrails Feaster](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entrails+Feaster). It looked like Mike was trying to kill Gary through [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) damage, but then Mike showed his trick. In response to [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) shooting the [Entrails Feaster](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entrails+Feaster), Mike cast [Read the Runes](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Runes) for three, sacrificing the treacherous Anurid and the [Entrails Feaster](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entrails+Feaster) that would die anyway. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a878.jpg)
+![](https://i.ormos.uk/a7/a7/a7a7dc8be113976d1dc899ba2239bcae6ed0e608297b90d05df38f2c6aa77a92.jpg)
 
 The [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) dominated play for a few turns while Gary attacked with the [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith), [Goblin Sledder](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder), and a recently summoned [Gustcloak Harrier](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Harrier), bringing Mike to 12 until Mike managed a [Crown of Suspicion](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Suspicion) to finish the [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) shenanigans. 
 
@@ -89,7 +89,7 @@ Wise – 1, Turian – 0
 
 Turian was a bit frustrated by Gary's second [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith), but he had to get over it. He chose to play and again had a turn two [Wretched Anurid](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid). Gary, though, had turn one [Goblin Sledder](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder) and turn two [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a879.jpg)"How lucky!"
+![](https://i.ormos.uk/83/47/8347785ddf068b93ba5d98a3e19feffe914efccbef6c5e7c0d7230cdf8dee2d3.jpg)"How lucky!"
 
 "My draw is pretty good."
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: e17d819840bf5673563c7e1e01c7e65465946ad430917a3b1d180f105d1df124
 render_recovery: []
 ---
-![Gerry Thompson](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm6_3.jpg)
+![Gerry Thompson](https://i.ormos.uk/42/61/42616bf2329283a72c15238dd1a886b52c4dcc3c771fdf6ff5086a5c41d2eeca.jpg)
 
 Gerry Thompson sat down for the match with a comfortable 3-1-1 record. His opponent, Paul Rietzl, just won the North American Challenge last weekend and took home $2500. He was coming into this match at 3-2.
 
@@ -105,7 +105,7 @@ Rietzl drew [Vex](https://web.archive.org/web/20040618000000/https://gatherer.wi
 
 He managed to survive one more turn, but when Gerry went to enter his attack step on the next, he pleaded with him to cast a spell instead.
 
-![Paul Rietzl](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm6_4.jpg)
+![Paul Rietzl](https://i.ormos.uk/27/31/2731bfa2fd88c17537ab913501b00575def0aa610674fa718e31579fdbb2a6dd.jpg)
 
 "Fine, I'll play a [Sawtooth Thresher](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sawtooth+Thresher)."  
  "For how much, do the full amount."  

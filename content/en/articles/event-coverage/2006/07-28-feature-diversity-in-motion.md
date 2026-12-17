@@ -64,7 +64,7 @@ Sol Malka brought his own white-black to the mix, with Phyrexian Arena, Bob and 
 
 Eugene Harvey brought just about the prettiest deck you've ever seen: an almost completely foreign-language blue-white control deck. The usual suspects were present: [Remand](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), Mana Leak, Hinder, [Repeal](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal), Wrath of God, and Verbal Kint, all who are not really part of a mana curve at all … at least until he would tap six for Yosei or Keiga.
 
-![Zombify](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zombify)
+![Zombify](https://i.ormos.uk/af/1a/af1adc02c8c7eda49680caac7da762d894bec95dc8492ad98302daf242f7b33e.jpg)
 
 Ben Goodman, sans ridiculous hat, stocked his deck fulla [Angel of Despair](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair), [Compulsive Research](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) and sexy technology in the way of Zombify. However, none of these cards are very good against Heartbeat, and Ben took one on the chin on his way to the loser's bracket.
 

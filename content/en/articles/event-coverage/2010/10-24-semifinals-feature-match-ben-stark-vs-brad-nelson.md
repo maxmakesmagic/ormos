@@ -66,7 +66,7 @@ Stark didn't like his options. He swung with Tyrannax and Nelson blocked with [S
 
 "Well... that was bad."
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gptor10/benstarksf.jpg"></div>&#10;&#10;			<div><i>Ben Stark</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/9c/c5/9cc5c137d6e43a08e7c0f44766893aedaf36ce89f46a7a9c6415b03b92b91b6c.jpg"></div>&#10;&#10;			<div><i>Ben Stark</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Things quickly got worse as Nelson attacked again, and again the Cur went to the graveyard, then Nelson wiped the rest of his board with [Arc Trail](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Trail). Stark tried to hold on with [Sylvok Replica](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Replica), saving some damage and blowing up the Harness. Nelson calmly picked it back up with [Razor Hippogriff](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Hippogriff). [Corpse Cur](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur) and [Blight Mamba](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blight+Mamba) came next, but the Hawk was flying over for three, and soon it was over.
 

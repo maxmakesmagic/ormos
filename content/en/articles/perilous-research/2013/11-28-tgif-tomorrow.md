@@ -914,9 +914,9 @@ The last card I'd like to talk about is [Progenitor Mimic](https://web.archive.o
 
 Friday Night **Magic** is, more than anything else, an opportunity to play some **Magic**. Building or tweaking decks for the tournament increases our commitment to the event and allows us to maximize our experience. Friday Night **Magic** events are held all over the world. [You can use this link to find the Friday Night **Magic** event nearest to you.](https://web.archive.org/web/20131128000000/http://archive.wizards.com/Magic/TCG/Default.aspx) See you tomorrow! 
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131128000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131128000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
@@ -926,7 +926,7 @@ Friday Night **Magic** is, more than anything else, an opportunity to play some 
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Jacob Van Lunen](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_jacobvanlunen.jpg)**Jacob Van Lunen**  
+![Jacob Van Lunen](https://i.ormos.uk/54/9e/549e26b03375f4b842a8bf732cc31692913f4823ba7e6cc3a920b94771479532.jpg)**Jacob Van Lunen**  
 [@JVLTMS](https://twitter.com/JVLTMS)  
 [Email Jacob](https://web.archive.org/web/20131128000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Jacob%20Van%20Lunenamp;amp;headline=%5BTGIF%20%28Tomorrow%29%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20131128000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Jacob%20Van%20Lunen)  

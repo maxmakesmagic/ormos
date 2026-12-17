@@ -67,7 +67,7 @@ Part of being a successful tournament player is staying on top of important rule
 
 **Rules Changes**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Momentary+Blink)](https://web.archive.org/web/20070306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink)
+[![](https://i.ormos.uk/6f/1f/6f1f2a530ebf5e8d0c97702d4471d34f50eed93abfdea58720bceef521745e75.jpg)](https://web.archive.org/web/20070306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink)
 
 As far as card rulings go, by far the most important *Planar Chaos* rules update effective February 1st involves [Momentary Blink](https://web.archive.org/web/20070306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink)'s interaction with tokens. First off, if the phrases "[Momentary Blink](https://web.archive.org/web/20070306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink)" and "interaction with tokens" together aren't ringing any bells for you, I'd suggest a quick read through "Rules Mayhem!"
 

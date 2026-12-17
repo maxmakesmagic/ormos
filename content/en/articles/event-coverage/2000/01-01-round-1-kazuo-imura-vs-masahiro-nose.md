@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/982.jpg)*Kazuo Imura vs. Masahiro Nose*
+![](https://i.ormos.uk/a4/16/a4164b5c482cb506dd64a70f5f096567637b0f865a019c6e924db2a926ad8c7d.jpg)*Kazuo Imura vs. Masahiro Nose*
 
 While the stars of the game drink their cocktails and sit on three free match wins, the lesser greats have to struggle through a full day's work. Such is the fate of our first two featured competitors. Kazuo Imura placed in the Top 32 of the most recent Japanese Nationals. His opponent is Masahiro Nose.
 

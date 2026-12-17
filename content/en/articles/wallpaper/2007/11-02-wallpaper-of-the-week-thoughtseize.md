@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Aleksi Briclot's **[Thoughtseize](https://web.archive.org/web/20071102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)** from the *Lorwyn* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1454_pic1_en.jpg)
+![](https://i.ormos.uk/d5/fe/d5fe6d1c4e599ca61cd961ceb935b104c63497813b479063cc2615d1350a7a97.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Thoughtseize_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Thoughtseize_1024x768.jpg)  

@@ -79,7 +79,7 @@ render_recovery:
   - Whipgrass Entangler
   occurrences: 24
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a812.jpg)
+![](https://i.ormos.uk/a9/91/a991ff6ac04a80f5d08a7c42142a0feab2afc241d628c584bf3377eb3a3062e7.jpg)
 
 Craig Krempels is a late bloomer among the TOGIT gang. When Gerard Fabiano, Osyp Lebedowicz, Eugene Harvey, and company all started winning Craig was still the last kid left standing against the gate when sides were chosen for drafts. Over the last year all of that has changed; not only is Craig in an excellent spot to make the first PT Top 8 of his career but he is pulling out into the lead in the Rookie of the Year race with his strong performance this weekend—he sat at 9-2 coming into this round. His deck is a U/W powerhouse with two Cloudreach Calvary and countless Gustcloak Harriers and Ascending Avens. He also has a Mobilization that he is not sure he should have taken over what would have been his fourth Harrier.
 
@@ -97,7 +97,7 @@ Craig – 1 Rich - 0
 
 Craig—always one to keep his opponents guessing—sided in three cards. He took out a Plains and an Island for a Plains and an Island in his board. The real card he boarded was a backslide that he took a Daru Sanctifier out for. Rich looked sheepish as he sided in a Biorhythm and a Spitfire Handler.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a815.jpg)
+![](https://i.ormos.uk/08/92/0892cfab3e4346af1bc74b0bbe68481435d521e5b72dc4ee719bb41127c109a4.jpg)
 
 Rich mulliganed his opening hand while Craig flashed me a grip of Cloudreach, two Harriers, AND the mana to cast them. Hoaen needed to mulligan to six good cards.
 

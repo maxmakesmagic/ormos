@@ -44,7 +44,7 @@ archive_source:
   sha256: 69c7f04be396696205f05a9e8342254f50eecb1c803304a38f9bbe959db743fd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a911.jpg)
+![](https://i.ormos.uk/cd/bf/cdbf1021a00b8dad35ed28a4bca75c7b2705f09f2f61e7cc13dcf0edc50d9b21.jpg)
 
 Kyle Hadfield, David Rood, and Jurgen Hahn are all staying at Richard Hoaen's house here in Toronto this weekend, and it looks like that house is the technology center for Canadian Magic. They all regularly chat on the IRC, and when Nationals came around, Hoaen volunteered his place. Something clicked. Going into the last round, all four were either stone locks for the Top 8, or in the case of Hadfield and Hoaen, playing against one another for the right to play Sunday.
 
@@ -62,7 +62,7 @@ The problem was that Hadfield had no black mana and stopped after playing four s
 
 Hadfield 1 – Hoaen 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a912.jpg)
+![](https://i.ormos.uk/a4/aa/a4aab4831c0caa5d26d0e9fbea5cf404693b4eaec58577803db3035a43d93ee1.jpg)
 
 Between matches, the two competitors were trying to figure out how in the world Hoaen got Amugaba 4th in the draft. The answer was Hahn took a [Wild Mongrel](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), Sam Lau a [Cephalid Looter](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter), and Jeff Cunningham – a diehard red/green mage – a [Firebolt](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt). How perfect. Hadfield got a Zealot 5th out of that pack.
 
@@ -77,7 +77,7 @@ Hadfield: "Judge, if I block and put damage on the stack, does he get priority f
 
 At this point, the game degenerated into some sort of comedy of errors. Hoean put out a [Stern Judge](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stern+Judge) and started using it, and then gave Hadfield his Morbid Hunger back with his Advocate during some random combat. Hadfield then set up a complex maneuver with [Floating Shield](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floating+Shield) to get the Hunger past the [Devoted Caretaker](https://web.archive.org/web/20020616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Caretaker), but when he hit the Stern Judge with the Hunger, Hoaen just forgot to use the Advocate at all.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a913.jpg)
+![](https://i.ormos.uk/9c/9d/9c9d725bf4f427f20fec5468741266c637898cf0aff99bc168bc9ef8f8db56f4.jpg)
 
 That didn't really matter, though. Hoaen started cluttering the skies with fliers, and Hadfield had no real defense. So he started to slow the pace down considerably. Once Amugaba came down on Hoaen's side, your could hear Hadfield's blood thicken.
 

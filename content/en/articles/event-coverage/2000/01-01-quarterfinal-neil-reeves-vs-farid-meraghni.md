@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a533.jpg)*Neil Reeves*
+![](https://i.ormos.uk/2c/a8/2ca8171e7279f9a0f051f0e3723cd485d6c0b789b926a81ba313bda19a36c248.jpg)*Neil Reeves*
 
 Draft has gone very poorly for Neil Reeves. Although he made all the right choices (Zvi Mowshowitz actually felt he was the only player not to make mistakes during the draft), Reeves simply got screwed by the packs. Very few good cards came his way, leaving Reeves scrambling to fill out his deck with cards like Fledgling Imp. To make things worse, Eric Froehlich stole a Shadowmage Infiltrator from under his nose. Reeves was a definite underdog in the matchup and would need a tremendous amount of luck to pull this one out.
 
@@ -77,7 +77,7 @@ It was Meraghni's turn to mulligan. He kept a one-land hand, hoping to draw a Fo
 
 It seems that the two players made a pact to take turns mulliganing. It was Reeves' turn and he went down to a decent six card hand. Meraghni kept a monster hand that would allow him to summon a turn four Savage Firecat.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a537.jpg)*Farid Meraghni*
+![](https://i.ormos.uk/1e/04/1e0468175d8be87df755de64895c0b266d36e66156753655f347025330e0513f.jpg)*Farid Meraghni*
 
 Reeves forestalled the monster by using an Afflict to kill off Werebear. He also destroyed a Spellbane Centaur with Patriarch's Desire. It was looking good for a few seconds, until Meraghni summoned a turn five monster. Dematerialize bought Reeves a turn, but Firecat was back a turn later. Although the situation looked very grim, Reeves did have an excellent answer - he cast Puppeteer, which meant the Savage Firecat would only be able to attack once, unless the French player had a Firebolt in hand. After that, Meraghni would be forced to make the Firecat smaller and eventually let it die, to cast out more creatures. 
 

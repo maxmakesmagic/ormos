@@ -86,7 +86,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Millstone](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Millstone)
+![Millstone](https://i.ormos.uk/17/20/1720a3f7005968c890b719c795ed625ee91dc5ab7fc06652f0c5f79911d594aa.jpg)
 
 Welcome to Decking Week. Before I delve into the Limited ramifications of this seldom-used tactic, I wish to rant about it a little first. Decking somebody is often frowned upon as something sordid and unethical. Real men beat their opponent to death by reducing their life total from 20 to 0. In much the same way that infinite life decks are scorned, so are those that deck people. If someone were to pull off a win thanks to a [Coalition Victory](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Victory), it would be celebrated, yet when somebody fails to draw a card, their death is almost an embarrassment.
 
@@ -98,7 +98,7 @@ The problem as I see it as to why decking is such a taboo, is because the majori
 
 The problem is that there is less interaction inherent in decking. It is all about the library. Rather than making creatures that can then be killed or blocked on the way to reducing life, all you can do is flip cards into a graveyard or force them to draw. Sure, you can gain life or shuffle cards back into your library, but everyone knows the best form of defence is to attack. I've been trying to think what R&D could do to make decking more of an option. I thought of a decking block, where all the colours aimed to deck and where the largest creature in the format was a 2/2, so it was easier to deck someone than beat them up. 
 
-![Dampen Thought](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dampen+Thought)
+![Dampen Thought](https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg)
 
 Can you imagine how boring it would be? This turn I mill five of your cards, next turn you replace four and mill six of mine. It would be the same if R&D only printed burn spells and spells that gained you life. Maybe, a little like the Dimir Guild of old, they could print a block where lots of creatures and spells had residual mill effects. Lots of creatures could have come into play abilities like "put the top four cards of target library into its controller's graveyard," "Shuffle three creatures in a graveyard back into their controller's library," or "Search target player's library for a sorcery card and remove it from the game." A new form of scry could be used on spells that put the redundant cards in the graveyard rather than on the bottom of the library. The options are innumerable, and although they might have to be edited to stop reanimation decks getting out of control, there is a kernel of design here... but I digress.
 

@@ -86,7 +86,7 @@ Here's the [Kinsbaile Balloonist](https://web.archive.org/web/20080529000000/htt
 
 Not all of the "mirror" cards are strict mechanical flip-flops. Rhys, the legendary elf, appears in both *Morningtide* and *Shadowmoor* as two cards with linked flavor and art, although his abilities aren't linked so closely.
 
-<table><tbody><tr><td><div><div><img alt="Rhys the Exiled" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rhys+the+Exiled"></div></div></td><td><div><div><img alt="Rhys the Redeemed" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rhys+the+Redeemed"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Rhys the Exiled" src="https://i.ormos.uk/25/6b/256b4b6410313a47e301171e7ca94b4e9671a859e07c64a7fe169d4b2ab28cc7.jpg"></div></div></td><td><div><div><img alt="Rhys the Redeemed" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rhys+the+Redeemed"></div></div></td></tr></tbody></table>
 
 This time, since Rhys isn't "redeemed" until Shadowmoor, we're starting with the darker one.
 

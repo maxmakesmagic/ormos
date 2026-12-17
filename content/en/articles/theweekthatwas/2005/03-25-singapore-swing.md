@@ -85,7 +85,7 @@ When the cut to Sunday came around there were more players from Japan than from 
 
 Ishida has been a successful **Magic** player in Japan long before that became the norm for that country, although it was not until recently that the world at large has become aware of the enigmatic Itaru. I first noticed him during [Grand Prix-Bangkok 2002-03](https://web.archive.org/web/20050325000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/gpban03) when he reached the finals against Tsuyoshi Fujita. Bangkok was my first solo event and I remember being floored as I searched up Itaru's [Grand Prix Top 8 history](https://web.archive.org/web/20050325000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/facts/top8gplist) only to find that he was well into the double digits in Top 8s. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl04/blog26.jpg)*Is that a smile?*I also remember being frustrated as I tried to get a picture of him. He refused to smile or even show any emotion on camera. He seemed remarkably different from the much more engaging Tsuyoshi, who displayed a range of facial emotions for the camera, from an intimidating glower to an ebullient grin. Itaru would just sit there unreadable with his tightly pursed lips and dead-on stare. 
+![](https://i.ormos.uk/42/c9/42c91113672379346f5448e2f202f7afea749ec5d8101c27cc82dfe80150c9cd.jpg)*Is that a smile?*I also remember being frustrated as I tried to get a picture of him. He refused to smile or even show any emotion on camera. He seemed remarkably different from the much more engaging Tsuyoshi, who displayed a range of facial emotions for the camera, from an intimidating glower to an ebullient grin. Itaru would just sit there unreadable with his tightly pursed lips and dead-on stare. 
 
 As I have continued to cover events and become increasingly familiar with the Japanese player base, I have grown to realize that this is a game face that Ishida brings to the table that masks a playful and engaging personality. It was not until last year's [Grand Prix-Kuala Lumpur](https://web.archive.org/web/20050325000000/https://magic.wizards.com/en/events/coverage/morita-captures-grand-prix-kuala-lumpur-title) that Itaru let his guard down enough for me to find out that he had a pretty good command of the English language and an even better sense of humor. I even caught a rare shot of him -- almost -- grinning.
 
@@ -121,7 +121,7 @@ It is an ongoing battle between us where I try to get him to crack that stoic ex
 
 ***BDM:** You recently played on Sunday in a team event. When do you think you will break through into the Top 8 of an individual Pro Tour?*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/sf2_1.jpg)*Ishida led his team to a second-place finish at Pro Tour-Seattle.***Ishida:** I don't know. I take it by and by. 
+![](https://i.ormos.uk/a9/e7/a9e7255ad0bf26ce9067a1a31eb01c7e3c394cf3f2e95f30ed721bea4b3a149e.jpg)*Ishida led his team to a second-place finish at Pro Tour-Seattle.***Ishida:** I don't know. I take it by and by. 
 
 ***BDM:** Many of the older Japanese players from your generation have had to scale back their game as they move into the workforce. What do you do that allows you to continue to play the game?*
 

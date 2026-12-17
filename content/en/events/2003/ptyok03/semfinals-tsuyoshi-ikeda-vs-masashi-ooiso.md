@@ -94,7 +94,7 @@ Ooiso had a Goblin Sledder and no turn three play, while Ikeda played Gustcloak 
 
 At this point in the game, Ooiso had two Lavamancer's Skill in hand, but no Wizards to put them on. Ikeda continued to chip away with the Harrier, and used Aphetto Dredging to bring back just the Husk. Ooiso finally found the Wizard he was looking for in Master of the Veil, and played it face down. Akroma's Devoted helped Ikeda lock down the ground even more, and Lavamancer's Skill went on the face down Master. It flipped over, and shot the Harrier. Covert Operative gave Ooiso a good clock, and another Skill target if need be.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a694.jpg)
+![](https://i.ormos.uk/2b/64/2b64275ef501594ea77c74312d3ace5a27c89b15c2be4ecf6a0a9cbecf779b9b.jpg)
 
 Ikeda attacked with Akroma's Devoted, and Covert Operative along with Flamewave Invoker ganged up on the 2/4 Cleric. Damage went on the stack, and the Devoted straight up traded with the Invoker (Ooiso had six lands in play). Ooiso untapped, and attacked with his Operative, bringing Ikeda down to five and within lethal damage next turn thanks to Embermage Goblin pitching in two points of damage. Ikeda drew, and conceded.
 

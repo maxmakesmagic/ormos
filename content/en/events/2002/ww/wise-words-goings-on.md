@@ -85,7 +85,7 @@ Take special note of the number of Limited matches he’s played. Ridiculous.
 
 ### Suspended
 
-![](http://www.wizards.com/sideboard/images/gpla02/895.jpg)
+![](https://i.ormos.uk/fd/83/fd832ad211393e5b4138a5ef350aab0080d0d3381c2ebe0e2bf6fd1cff03fef6.jpg)
 
 Former *Sideboard* writer Nick Eisel and recent suspendee Trey Van Cleave have been suspended for three and two years respectively. You probably know all about this by now. Nick’s punishment was handed down for the pre-meditated adding of cards to his GP-Boston sealed deck. Trey, who’d only been back from a suspension for bribery for a little over two months, was suspended in part for cheating by looking at draft neighbor Zvi Mowshowitz’s cards as immortalized in the Josh Bennett photo shown here a couple of weeks ago and before that in the Boston coverage on *Sideboard*.
 
@@ -95,7 +95,7 @@ As for Trey, on a personal note, I’m ecstatic. There have been many who have c
 
 ### Look at the Picture!
 
-![](http://www.wizards.com/sideboard/images/gpbos03/947.jpg)
+![](https://i.ormos.uk/67/00/670013a1e01e6fbe78ec56e1e9faba42029b8513498601e26f32d03700948703.jpg)
 
 This is a man who is cheating. His head is straight ahead, his eyes to the extreme left, and as a person who has met Trey, I can assure you he doesn’t suffer from an affliction of extreme twitches or the like. I’m very willing to give a player who has served their time their fair chance at redemption, but this guy has shown repeatedly since his return from the sidelines that he was just as willing to use sketchy and unsportsmanlike (to a ridiculous degree) behavior to his advantage in his attempts to win and his suspension prevents him from doing so. That means he can’t wrongfully deprive every person he leapfrogs in a tourney’s final standings of what they rightfully deserve, can’t take the individuals he’d face out of prize contention and can’t demean the game any more. This is a good one for the good guys. Screw impartiality.
 

@@ -121,7 +121,7 @@ Combo decks may not dominate Type 1 at the present time, but that doesn't mean t
 
 **Where it's legal:** This combo is legal only in Type 1.5 and Type 1 currently, as [Animate Dead](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead) was last printed in *Fifth Edition*. It was legal in Extended prior to November 1st and made a little bit of noise there in small tournaments. But the combo is quick enough and cheap enough to see play in Type 1, the most high-powered format.
 
-![Worldgorger Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Worldgorger+Dragon)
+![Worldgorger Dragon](https://i.ormos.uk/0e/c8/0ec83415d59d10c667e064441f844d5179e605f7f3759c3cd8cadc90b6b7db38.jpg)
 
 **How it works:** First the [Worldgorger Dragon](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldgorger+Dragon) needs to be in your graveyard (via [Careful Study](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study), [Entomb](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb), [Buried Alive](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive), or other such cards). Play [Animate Dead](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead), which turns into a local enchantment that pulls target creature out of any graveyard into play (meaning the Dragon). The Dragon comes into play, and summarily removes all of your other permanents from the game, including the [Animate Dead](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead) and whatever lands (or Moxes) you have in play.
 
@@ -230,7 +230,7 @@ When [Animate Dead](https://web.archive.org/web/20021106000000/http://gatherer.w
 
 ![Power Artifact](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Power+Artifact)
 
-![Grim Monolith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Monolith)
+![Grim Monolith](https://i.ormos.uk/ac/24/ac24bfaa1dd8165a7917f7b12186f566c484fbad54bf1142456be3f60e728d28.jpg)
 
 **Where it's legal:** Just Type 1. [Grim Monolith](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith) is legal in Extended, but [Power Artifact](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Artifact) (from *Antiquities*) is not. And because the Monolith is restricted in Type 1, it is subsequently banned in Type 1.5.
 
@@ -240,11 +240,11 @@ When [Animate Dead](https://web.archive.org/web/20021106000000/http://gatherer.w
 
 ### Tolarian Academy/Capsize/Candelabra of Tawnos
 
-![Tolarian Academy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tolarian+Academy)
+![Tolarian Academy](https://i.ormos.uk/13/61/1361ba4eb1011f6790b227560f8a78ccd090d23a440170f425f6c0834a253395.jpg)
 
-![Capsize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Capsize)
+![Capsize](https://i.ormos.uk/8d/a5/8da51858c5bc0f29fd479eb07d078226aa07b28940f5af9357f3b922a3bb9466.jpg)
 
-![Candelabra of Tawnos](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Candelabra+of+Tawnos)
+![Candelabra of Tawnos](https://i.ormos.uk/de/df/dedfd26476bd0f8e70bb798fdaf225670e710cbc28bfe99f42e85534d2ab5815.jpg)
 
 **Where it's legal:** Just Type 1. [Tolarian Academy](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy), one of the most abusive lands ever made, has long since been banned from other constructed formats.
 
@@ -348,7 +348,7 @@ The "free" mechanic from the *Urza's Saga* block, which let you untap lands equa
 
 ### Tolarian Academy/Mind over Matter
 
-![Tolarian Academy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tolarian+Academy)
+![Tolarian Academy](https://i.ormos.uk/13/61/1361ba4eb1011f6790b227560f8a78ccd090d23a440170f425f6c0834a253395.jpg)
 
 ![Mind over Matter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+over+Matter)
 
@@ -433,7 +433,7 @@ Here is the well-known Academy deck played by Tommi Hovi to win the Extended Pro
 
 Imagine an Extended format similar to the one from Hovi's Rome, except that [Toalrian Academy](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toalrian+Academy) and [Mind over Matter](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+over+Matter) are banned. That should quash the infinite mana, right? Wrong. There were so many options available, players just had to pick which new way they wanted to pull of the 200-point Stroke.
 
-![Palinchron](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Palinchron)
+![Palinchron](https://i.ormos.uk/f9/28/f928996e7ed6cdb2cf1db49fa8ce591397e4a98065076b08e14d366df950b783.jpg)
 
 **Where it's legal:** These cards were legal together in Extended for the period of time between [Palinchron](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron)'s release in the beginning of 1999 until [High Tide](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide) rotated out of the format that November. With [High Tide](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide) now out of Extended, this combo is only legal in Type 1.5 and Type 1.
 
@@ -508,7 +508,7 @@ The Extended deck Kai Budde used to win Grand Prix - Vienna in March of 1999 had
 
 ![Great Whale](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Great+Whale)
 
-![Recurring Nightmare](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recurring+Nightmare)
+![Recurring Nightmare](https://i.ormos.uk/c1/c1/c1c1fa2ca4896d1aa4dce8e18b6757fa701b53c4a501f0b0e031f5c3e4eb25cb.jpg)
 
 **Where it's legal:** While the cards are legal in Type 1, 1.5, and Extended, the combo no longer works due to errata. So don't bother trying it.
 
@@ -593,7 +593,7 @@ Even after the Academy and all the crazy untap spells were banned from Standard,
 
 ### Yawgmoth's Bargain/Skirge Familiar
 
-![Yawgmoth's Bargain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth%27s+Bargain)
+![Yawgmoth's Bargain](https://i.ormos.uk/7d/ca/7dcacb41e44fb16d3e704fc811f4c6c791f4a47bab3b433ee4d84de5c6bd76ee.jpg)
 
 ![Skirge Familiar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirge+Familiar)
 
@@ -681,9 +681,9 @@ Here is the "Sabre Bargain" deck played by Jon Finkel in the **Magic** Invitatio
 
 ![Saproling Cluster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saproling+Cluster)
 
-![Ashnod's Altar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashnod%27s+Altar)
+![Ashnod's Altar](https://i.ormos.uk/4a/a8/4aa838e232896fd8c6336622631c560735fed6c471af5ff87fbf6599b0f08019.jpg)
 
-![Fecundity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fecundity)
+![Fecundity](https://i.ormos.uk/d4/8c/d48c10c79a99cbd4e4dcc095baa22bb58e690ee4cb9494e6ae36e60230f5f37c.jpg)
 
 **Where it’s legal:** This combo was legal in Standard when *Sixth Edition*, Urza block, and Masques block were legal, which was around the summer of 2000. All the cards are currently legal in Extended, Type 1, and Type 1.5.
 
@@ -785,7 +785,7 @@ Even though the Urza block was the "combo block," most of the offensive cards we
 
 ![Overgrowth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrowth)
 
-![Recurring Nightmare](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recurring+Nightmare)
+![Recurring Nightmare](https://i.ormos.uk/c1/c1/c1c1fa2ca4896d1aa4dce8e18b6757fa701b53c4a501f0b0e031f5c3e4eb25cb.jpg)
 
 **Where it's legal:** [Earthcraft](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthcraft) has proven itself to be one of the best engine cards ever made, and that distinction got it banned in Type 2 and Extended. It is currently legal in Type 1 and 1.5, where it forms a potent combination with [Squirrel Nest](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest) from *Odyssey*. If you ever need to play in a Tempest Block Constructed tournament, however, the combo is still legal there.
 
@@ -868,11 +868,11 @@ Here is the crazy "Horsecraft" deck played by Randy Buehler and Mike Turian in t
 
 ### Prosperity/Cadaverous Bloom
 
-![Prosperity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prosperity)
+![Prosperity](https://i.ormos.uk/66/69/66693ba21f46dec1e231653d2c044c5462c58e55b58923ee6e8b22ed3f68e4de.jpg)
 
 This final engine is perhaps the most famous; it taught a generation of **Magic** players what dedicated combo decks were capable of.
 
-![Cadaverous Bloom](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cadaverous+Bloom)
+![Cadaverous Bloom](https://i.ormos.uk/75/4b/754b66e5dc194039b02d9416ad1004b46535a8b364f3be1fd00dcc94921644ed.jpg)
 
 **Where it's legal:** The *Mirage* block has rotated out of Extended, meaning the combo is only legal in Type 1 and Type 1.5, where it is currently woefully outmatched. In *Mirage* block constructed, however, Pros-Bloom was hands-down the most powerful deck available; so much so that one of its components ([Squandered Resources](https://web.archive.org/web/20021106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squandered+Resources)) was banned from the format.
 

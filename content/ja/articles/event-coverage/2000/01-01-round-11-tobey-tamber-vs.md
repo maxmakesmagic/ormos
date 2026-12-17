@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/914.jpg)
+![](https://i.ormos.uk/94/ce/94ce96c2c28bde924a572a58e8f5a0ab39f95ac05ef27e74e953bf3c0591a04e.jpg)
 
 青使いの小宮はもちろん今回も青いデッキである。そこに緑と白を足すという、この環境でおそらくもっとも人気のある色選択だ。対する台湾の巨人、 Tobey Tamber も同じく青緑。タッチの 3 色目は赤で、軽量クリーチャーも充実しているので、小宮のデッキよりも攻撃的なものとなっている。
 
@@ -62,7 +62,7 @@ render_recovery:
 
 Tobey 1 - 0 小宮
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/913.jpg)
+![](https://i.ormos.uk/0a/30/0a30c3cd35c9aa1203cb296c6b42088e5ee1182822dc191b22b4da0b3c39dd80.jpg)
 
 ### Game 2
 
@@ -71,7 +71,7 @@ Tobey 1 - 0 小宮
 
 Tobey 1 - 1 小宮
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/912.jpg)
+![](https://i.ormos.uk/81/b9/81b98764bcaa605daf8d2cf6a8bfc4ba95eeb7c75878ef8bc543be8311617a34.jpg)
 
 ### Game 3
 

@@ -56,7 +56,7 @@ Welcome to White Week! [Several months ago](https://web.archive.org/web/20131203
 
 As I stated in my green column, I believe the heart of the game of **Magic** rests on the color wheel. This unique innovation of Richard Garfield’s is the item that ties the game mechanics and flavor together. (Yes, function and flavor can coexist.) Just as we have rules gurus that study the rules, I am one of the flavor gurus that has spent a great deal of time studying the flavor of the different colors. Today, I hope to give you some appreciation for the complexity and richness of the color white.
 
-![Serra Angel](http://archive.wizards.com/global/images/mtgcom_daily_mr57_pic1_en.jpg)
+![Serra Angel](https://i.ormos.uk/9b/10/9b10feb7717e2582779a087938d8704d9887c502bdf7d78f49fd320352c25e69.jpg)
 
 ### Who Feels Like Pie?
 
@@ -93,7 +93,7 @@ This desire to protect and create rules defines much of white’s mechanics. Whi
 
 Another defensive part of white is its reliance on equality. White has the ability to reset the board so that both sides have an equal playing ground. This is why spells like Wrath of God (and yes, even Armageddon) are flavored in white. In addition, white has an aggressive side. White proactively punishes the rule-breakers. White can use its organizational skills to build an army. Its individual pieces are small (thus its reliance on small creatures), but together they form a united whole. Many of white’s creature abilities (first strike, "rangestrike" such as Crossbow Infantry, damage prevention, creature boosting such as Angelic Page, etc.) help its creatures work more efficiently together. In addition white has spells, such as Glorious Anthem, which are at their best boosting an army of small creatures.
 
-![Armageddon](http://archive.wizards.com/global/images/mtgcom_daily_mr57_pic2_en.jpg)
+![Armageddon](https://i.ormos.uk/f0/8c/f08cb587c4d16340321c4c4d1b71ecdbcde3734c4fc3bc39bcef5023c5cdfc90.jpg)
 
 White wins the game by controlling the environment. It takes a defensive stance and then uses the tools at its disposal to stop the threats of the enemy. Once the threats are contained, white’s army can then win the day. From time to time, white will use its aggressive attack as a preemptive defensive maneuver. (This strategy is popularly known as "white weenie.")
 
@@ -123,7 +123,7 @@ In black, white sees an enemy that does not respect moral laws. Black selfishly 
 
 White’s greatest strength is its ability to create and enforce laws. If white can make you play by its rules, the opponent doesn’t stand a chance. The downside to this structure is inflexibility. White does not have the ability to quickly adapt as it’s very set in its ways. In addition, white is so focused on the group that is often loses sight of the individual.
 
-![Planar Guide](http://archive.wizards.com/global/images/mtgcom_daily_mr57_pic3_en.jpg)
+![Planar Guide](https://i.ormos.uk/36/41/364177e3e17fa0a650c54651dab1ac4ee702e50d34bf29acfb2cd9044f12b7a0.jpg)
 
 ### White Knights
 

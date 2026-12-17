@@ -192,7 +192,7 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20090708000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Worldly+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Body+Double)
+*   ![](https://i.ormos.uk/93/4b/934b113a4181a4a72e6ef356da1bacf91e5b0bce772a42bde634c675fea48b00.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Dryad)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Verge)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Qasali+Pridemage)
@@ -338,7 +338,7 @@ Sort by:
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nature%27s+Lore)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodbraid+Elf)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eladamri%27s+Call)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
+*   ![](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murmuring+Bosk)
 
@@ -469,11 +469,11 @@ Sort by:
 
 115 Cards 
 
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Academy+Ruins)
+![](https://i.ormos.uk/40/a8/40a82fad64626e2961224d7baf5803e5884ff70462c7815528f0d588b39fddb6.jpg)
 
 [Deal Another Hand](https://web.archive.org/web/20090708000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)
+*   ![](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Repulse)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)

@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Franz Vohwinkel's **[Evacuation](https://web.archive.org/web/20070803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evacuation)** from the *Tenth Edition* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1390_pic1_en.jpg)
+![](https://i.ormos.uk/0a/28/0a28f7ea1295d939c590c0664c78bec62a5ec41a3c40b0acf32a6f4efa8724a7.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Evacuation_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Evacuation_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Evacuation_800x600.jpg)
 
-![Evacuation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evacuation)
+![Evacuation](https://i.ormos.uk/0a/87/0a876ce1258f23113d9799e170d00845099acded549d56239aa7e6582cdd094e.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20070803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

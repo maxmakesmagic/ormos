@@ -75,7 +75,7 @@ We won't discuss penalties for Illegal Deck and Illegal Decklist here, although 
 
 Most of what we'll discuss below applies to both Constructed and Limited events. I'll make special note when it applies to only one.
 
-### ![](http://archive.wizards.com/sideboard/images/PTCHI00/668.jpg)
+### ![](https://i.ormos.uk/6d/a1/6da10f9939d41bcdf315459be0f8e1a2e9fd9989f03c3b4c53b66a996271155a.jpg)
 
 *Sheldon Menery judges the finals of Pro Tour Chicago.*
 
@@ -93,7 +93,7 @@ When doing a count in a Limited tournament, especially once with multiple deck s
 
 Once everything is counted and legal the list is ready and waiting for the deck to be checked.
 
-### ![](http://archive.wizards.com/sideboard/images/USNAT01/983.jpg)
+### ![](https://i.ormos.uk/4f/b7/4fb760464b537de12d2f531ec61933127efaae109c0f647a57ba92aa30e3fb63.jpg)
 
 *Judges from different continents gathered at US Nationals to compare deck checking styles.*
 
@@ -105,7 +105,7 @@ For the most part, determine randomly by table number which decks you're going t
 
 Don't be afraid to check the same player twice in a single event. It lets players know that they're never sure when they're going to be checked. At Premier Events, don't hesitate to check players at Feature Matches. No one is above the law.
 
-### ![](http://archive.wizards.com/sideboard/images/APAC01/819.jpg)
+### ![](https://i.ormos.uk/de/3d/de3d06fe9a9a37c6a886921dd681533c7311eff8f75932a442c27f0e65f1ae65.jpg)
 
 *Deck checks at the 2001 APAC Championships.*
 
@@ -153,7 +153,7 @@ A more difficult call to make is when the card the player is playing with is obv
 
 If you're playing at REL 1 or 2 and not using decklists, have the player fix the deck so it's legal (taking out the illegal cards). If this results in the deck containing fewer than the legal number of cards, or if the deck contained fewer than the legal number of cards in the first place, then they may add only basic land (of the player's choice) to reach the legal number.
 
-![](http://archive.wizards.com/sideboard/images/APAC01/968.jpg)
+![](https://i.ormos.uk/2a/ab/2aabf1f907e551f692b654fab88b2fdf863bd0bf9e409abc35326c043ce341d1.jpg)
 
 *Organize the decklists alphabetically, by last name.*
 

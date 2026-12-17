@@ -102,7 +102,7 @@ In any case, this team-up was one of the defining interactions of the format as 
 
 **#2 Scapeshift**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
+[![](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
 
  
 
@@ -116,7 +116,7 @@ One of them, however, made it all the way to the finals. Luxembourg's Steve Hatt
 
 **#1 Lord of Atlantis**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+Atlantis)](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
+[![](https://i.ormos.uk/7d/2f/7d2f52a185898e1ccf20f0163fc795fef2d5330ac6137856f0c89ffc0c49110f.jpg)](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
 
  
 

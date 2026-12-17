@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Matthew Vienneau* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/843.jpg)
+![](https://i.ormos.uk/df/4a/df4a305e0c28a07a8ca6b9dcf359a9b834847bfbe797b68f9070f61a628eaeaa.jpg)
 
 Jon Finkel, who may be best known for coming in third at PT Columbus (Juniors), was faced up against Bob Maher who was one match short from being the Magic World Champion earlier this year. Jon had selected Tempest, Visions and Destiny to build his deck while Bob had gone with Tempest, Visions and Alliances. Despite only being one set different, their decks were wide apart in theme and structure. Jon was playing mono-blue with Whispers of the Muse, Masticore and Rainbow Efreet along with Grindstones and Thran Foundry in the sideboard for other control decks. Bob used Humility and Kjeldoran Outpost to attain board control with counterspells to back it up and Browse and Soldevi Digger in the sideboard. 
 

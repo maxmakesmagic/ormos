@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a768.jpg)*Bob Maher, Jr. vs. David Humpherys*
+![](https://i.ormos.uk/11/ab/11ab66aee77d5b9b0da78f1cd6541ab3a9553dd6f34178c9751798d41155ec21.jpg)*Bob Maher, Jr. vs. David Humpherys*
 
 Last year's Player of the Year Bob Maher, Jr., sometimes known as The Great One, squared off against Your Move Games' David Humpherys, currently working on following up his Top 4 at New Orleans with a Masters Championship this weekend. Humpherys has drafted himself a beating of a deck with two Demoralize and to Rites of Initiation to back up a solid green-red creature base. Maher is running a blue-black control deck with the Upheaval-Psychatog combo.
 
@@ -61,7 +61,7 @@ Maher pulled his three cards, then Peeked, seeing Firebolt, Rites of Initiation,
 
 Then Maher seized control with Psychatog and a second Standstill. Humpherys chose to break it right away with Metamorphic Wurm. Maher came back with Morbid Hunger. He waited behind his 'Tog. Humpherys got an Ember Beast into play, working towards a possible Demoralize, Rites kill.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a770.jpg)*Bob Maher, Jr.*
+![](https://i.ormos.uk/5a/51/5a51ce9f482ddd02eccb9cf3282f9a7cc217b71b0cd2594aff5e4f1a64381575.jpg)*Bob Maher, Jr.*
 
 Maher kept him under wraps with a Patriarch's Desire on his Lunatic, and a Gravedigger to get back Childhood Horror. Humpherys reused his Firebolt, but it was looking bad, with Maher bearing down with Horror and Dusk Imp. It got a lot worse when he Upheavaled and replayed his Psychatog on the empty field. "I played this deck yesterday." said Humpherys as he packed it up.
 
@@ -71,7 +71,7 @@ Maher untapped and took the wind out of Humpherys's sails with Patriarch's Desir
 
 Maher made Gravedigger and Whelp, trying to defend. Humpherys hit with Beast and Mob, and caught Maher looking with a Muscle Burst that wrecked his team. Maher Upheavaled. It was good, but only delayed Humpherys beats. Ground Seal came back down, then Lunatic traded with Whelp. Squirrel's Nest started working. Maher's Zombie Assassin did managed to squelch both Ember Beast and Rabid Elephant with the help of Gravedigger, and answered the Mob with Psychatog, but the Nest continued to spawn, and then Humpherys showed him the red Rites for the win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a769.jpg)*David Humpherys*
+![](https://i.ormos.uk/e4/bd/e4bd1f4da0ff626f69386866abdc877419fb39daa37942464e3d439ea125642d.jpg)*David Humpherys*
 
 Maher was all early plays in Game 3, with Cephalid Scout and Phantom Whelp leading the charge. Humpherys had Ground Seal and Werebear. Then Maher stumbled, missing his fourth land drop, and without black mana. Humpherys dropped Rabid Elephant.
 

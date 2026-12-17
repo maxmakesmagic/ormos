@@ -119,7 +119,7 @@ Paul finished the thought"—and hope I 'effed' up, I know!"
 
 Both players kept their openers but Paul debated and fussed before doing so. Berkowitz wasn't buying it, "Your hand is probably insane—you tried that act the first game."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a761.jpg)
+![](https://i.ormos.uk/26/3e/263e2e61919d01adeb868758a745919ce1517ce2c8208ab562ea4dc42f71dd6a.jpg)
 
 Paul had the [Careful Study](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) but decided to wait a turn with nothing exciting to discard in hand. He played the Looter on turn two following Berkowitz's Rootwalla. Berk got in for a point and made an Elf. With no green mana in sight, Paul Looted and used the [Careful Study](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) to find a [City of Brass](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass) and play [Wild Mongrel](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). Berkowitz looked to be in good shape and played a turn three [Phantom Centaur](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur).
 

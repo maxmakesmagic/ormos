@@ -186,7 +186,7 @@ render_recovery:
 
 **津村 健志 1-0 大澤 拓也**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/R13%20Kenji.jpg)*入念にシャッフルする津村 健志*
+![](https://i.ormos.uk/1c/c5/1cc54e15faa708c99d1df38076379ebd07511664e828fac2e4632938732166b6.jpg)*入念にシャッフルする津村 健志*
 
 **Game 2**
 

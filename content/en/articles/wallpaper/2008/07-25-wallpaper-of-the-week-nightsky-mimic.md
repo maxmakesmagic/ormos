@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Franz Vohwinkel's **[Nightsky Mimic](https://web.archive.org/web/20080725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightsky+Mimic)** from the *Eventide* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1641_pic1_en.jpg)
+![](https://i.ormos.uk/a7/02/a70283f8447a59ee6445bcdc2c8d84710a677815985c33778a69fced290b49b0.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_NightskyMimic_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_NightskyMimic_1024x768.jpg)  

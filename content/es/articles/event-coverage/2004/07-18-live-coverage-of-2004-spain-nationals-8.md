@@ -44,7 +44,7 @@ archive_source:
   sha256: ccbc56ee44407aa722a71d3003909fe4000cc73bf5a2c9ef2aa5cdc3091cc721
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/spnat04/fin1.jpg)
+![](https://i.ormos.uk/32/2e/322e787330a0907fb398e3ab6e638cd20b9227bb46d67bb0492042fa1e4be3eb.jpg)
 
 ### Primera Partida
 
@@ -60,7 +60,7 @@ Adriano Rohner 1 – Aniol Alcaraz 1
 
 ### Tercera Partida
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/spnat04/fin2.jpg)
+![](https://i.ormos.uk/65/4d/654da96e54bcf2e3a0d6c13b471ba4399ffc6694369df44666907fe3f756ca8e.jpg)
 
 Aniol hace un mulligan lo cual celebra Adriano. Levantando los puños y pidiendo suerte para no hacerlo él. Luego pone a su cerdo de la suerte a caminar por encima de las cartas. Comienza Aniol con discípulo, Adriano juega Nexo, worker y ornitoptero, Aniol juega rana y ornitóptero. Rohner toma ventaja con un craneal en su segundo turno. Aniol juega otro craneal equipando al tóptero y atacando junto con el ranácaro. Idea Expandida en el tercer turno de Adriano, equipando al tóptero y dejandolo para bloquear. Los tópteros se mueren entre ellos mientras Adriano pierde vidas por el discípulo y su city of Brass. Ahora Rohner juega un ranácaro y un discípulo. Las ranas se mueren al bloquearse y Aniol juega un detonate al craneal dejando a Rohner a tan solo 7 vidas. Adriano juega un nuevo craneal el cual nuevamente es detonado por Alcaraz. Otro Discípulo de Adriano lo deja en 3 vidas. Y ataca con sus 2 nexos. Aniol juega una pirita y acaba la partida.
 

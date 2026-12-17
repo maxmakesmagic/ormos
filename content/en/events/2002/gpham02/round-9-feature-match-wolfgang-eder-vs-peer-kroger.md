@@ -80,7 +80,7 @@ render_recovery:
   - Prismatic Strands
   occurrences: 43
 ---
-![](http://www.wizards.com/sideboard/images/gpham02/925.jpg)
+![](https://i.ormos.uk/c4/bb/c4bb1326b54ef0ebaf07e36ce339b1e9eac2c0253b33cdae60966dff3bc5a45f.jpg)
 
 Wolfgang Eder and Peer Kröger are both accomplished German players. Both have previous GP Top 8's and both have been on the National Team. Both safely drew into day two yesterday and are now looking to get a good start to begin Day 2 with.
 
@@ -94,7 +94,7 @@ Eder calmly wished for a Psychotic Haze and then completed the destruction of Kr
 
 Eder 1-0 Kröger
 
-![](http://www.wizards.com/sideboard/images/gpham02/927.jpg)
+![](https://i.ormos.uk/4d/47/4d478a64a95a34c184df40cd9db2ea03227168df71ae0f56019461924aebdc8b.jpg)
 
 Kröger started strongly with Suntail Hawk and Spurnmage Advocate on turn two and then a Divine Sacrament on turn three. Unfortunately turn 4 didn't give him the fourth land for his Battle Screech and he lost a little tempo while Eder picked off his team with Blood and Edicts.
 
@@ -114,7 +114,7 @@ Eder's next card was not Upheaval so it was time for a decider.
 
 Eder 1-1 Kröger
 
-![](http://www.wizards.com/sideboard/images/gpham02/926.jpg)
+![](https://i.ormos.uk/6e/bd/6ebd4bd1732ac5e73f169cb421131ebedf81c59636c145d29c29a481f86d61c2.jpg)
 
 Kröger started game 3 with a couple of weenies, Spurnmage Advocate and Suntail Hawk. No land on turns 3 and 4 so Kröger could only make another Hawk and a Tireless Tribe.
 

@@ -84,7 +84,7 @@ I sat down with Rob at Pro Tour-Nice to get his answers to these questions, and 
 
 **Wachter:** How did you first get into **Magic**?
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/814.jpg)
+![](https://i.ormos.uk/94/8f/948f30a9b6cf85e449f21e22ee40a66ab3f0ef88d543632b0edace8c0baefb53.jpg)
 
 **Dougherty:** I got into **Magic** when the game first came out, or slightly afterwards... it was during Alpha. I was at the GenCon where the game was released, I saw it, and I heard about the random card mechanism and playing for ante. I thought, "Wow, what an incredible scam, I'll never play that game." Then a friend of mine, Jeff Spear, had a friend who was a connoisseur of games, he wrote for a game magazine. This person who knew games really well told Jeff and I "You should play this game, it's amazing" like a month after Gencon, and we said "Oh we heard about it, sounds like a horrible scam, no way." He said, "No, really it's amazing. You should pick it up." So, we each bought a starter and two booster packs, and became completely addicted, and spent thousands and thousands of dollars on cards.
 
@@ -144,7 +144,7 @@ Obviously, combining that with the random cards in packs is sheer genius from a 
 
 **Wachter:** From that point until Pro Tour-New Jersey which was your first Top 8, did you have any finishes that were notable?
 
-![](http://www.wizards.com/sideboard/images/PTNY01/950.jpg)
+![](https://i.ormos.uk/09/59/09591f137d2d9c27616a60c315efb726cb6cf6689920d9554b64a75babc6443a.jpg)
 
 **Dougherty:** My best finish before that Top 8 was 17th place at Pro Tour-Dallas. I had been to a lot of Pro Tours, I'm not exactly sure how many. Something like eight or nine. I was often on the Pro Tour, I went to a lot of qualifiers... it was difficult for me because I couldn't play in the Boston area because I was running the qualifiers there, but I would go to qualifiers in New York and New York City. If there was ever one in the Boston area that I wasn't running, I'd go to that. So yeah, I was often on a lot but didn't have a spectacular finish until that time.
 

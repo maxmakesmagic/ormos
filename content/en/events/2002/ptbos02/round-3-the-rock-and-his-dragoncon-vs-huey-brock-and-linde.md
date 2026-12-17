@@ -102,7 +102,7 @@ render_recovery:
   - Muscle Burst
   occurrences: 51
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a952.jpg)
+![](https://i.ormos.uk/33/fa/33fa73fcfc0be08b4a781c6c36888adb1983ef665bef0b6bf016a85cb516ef4f.jpg)
 
 The members of The Rock and his DragonCon are preceded by a hefty reputation. Tomi "Jelly" Walamies smashed through to the finals at Pro Tour - New Orleans just last year. Jens Thoren's had a banner year, too, following up his second-place finish at Pro Tour - San Diego with a fourth at Pro Tour - Osaka.
 
@@ -114,7 +114,7 @@ In the first seat, Linde was taking care of business against a land-stalled Thor
 
 Jensen was also on the wrong end of some quick beats. Walamies opened with Chatter of the Squirrel, Nantuko Tracer and then Flame Burst for Jensen's Puppeteer. Vigilant Sentry tried to hold things up. Walamies came back with Petravark, keeping Jensen to just one island. Psionic Gift answered the one-toughness guys, but Walamies had more power in reserve, thanks to Grizzly Fate. Still, Jensen was just starting to take control.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a951.jpg)
+![](https://i.ormos.uk/91/f7/91f7b0675b5b3975ae5a2bbc92dce343808098ca1f9910ec903b63af8db2dff6.jpg)
 
 Parker was short on red mana in his match against Sadeghpour, but Seton's Scout, Nullmage Advocate and Springing Tiger were excellent beatdown. Mountain showed up just in time to get rid of an offending Dreamwinder. Sadeghpour blocked and traded as best he could, but even with Gravedigger's help he was soon on an empty board at five life facing Rabid Elephant and Ember Beast.
 
@@ -132,7 +132,7 @@ Parker untapped. He double-checked the math, then floated four and ate all his l
 
 Huey Brock and Linde 2 - The Rock and his DragonCon 0
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a953.jpg)
+![](https://i.ormos.uk/e8/78/e878a6b1baef79f273d4895045ac6019666b5210cc5768fdb863dd475dd5c7dd.jpg)
 
 That seemed to take the wind out of Walamies's sails, helped out by Huey's seeming stabilization at eleven life. 
 

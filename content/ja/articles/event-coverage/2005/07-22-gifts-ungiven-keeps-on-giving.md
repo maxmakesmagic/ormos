@@ -447,7 +447,7 @@ Good ! Good !
 
 *by Yusuke Yoshikawa* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnii05/qf_oiso_tsumura.jpg)*大礒 正嗣 vs. 津村 健二のミラーマッチ*
+![](https://i.ormos.uk/96/cc/96cc31e8c2bb6cfdd10877f87f35b6da9d770b2a41d5b731b196138de48c61db.jpg)*大礒 正嗣 vs. 津村 健二のミラーマッチ*
 
 もはや広島、日本という一地域にとどまらない活躍を見せる二人が、ここでマッチアップされた。森 勝洋謹製の"Godo's Gifts"のミラーマッチとなったこの一戦のダイジェストをお送りしよう。
 
@@ -479,7 +479,7 @@ Good ! Good !
 
 *by Kenji Matsui* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnii05/qf_shiozu.jpg)*塩津 龍馬*
+![](https://i.ormos.uk/ac/86/ac8699ac0d956b71e982bc2bea18425e77badc686ae9239ba508d4a39f368b6f.jpg)*塩津 龍馬*
 
 今回もおおかたの予想通り「けちコン」がベスト 8内の最多勢力（5名）、それに続く青単（2名）となっている。  
   
@@ -511,7 +511,7 @@ Good ! Good !
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnii05/qf_aridome.jpg)*有留 知広*
+![](https://i.ormos.uk/51/81/5181357e04b2abb8f7a631772218bd6be223464bf318255d584a01c4bb3bec33.jpg)*有留 知広*
 
 サイドボードから《旅行者の凧/[Journeyer's Kite](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journeyer%27s+Kite)》を投入し、見事これを 2 ターン目に設置できたのは有留だった。  
   
@@ -530,7 +530,7 @@ QF Aridome.jpg
 
 *by Yukio Kozakai* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnii05/qf_yun.jpg)*尹 壽漢*
+![](https://i.ormos.uk/f5/17/f51797d03c11fa8b70ab101b9318dd1ec01218664c1e1046a6653637a8e6df03.jpg)*尹 壽漢*
 
 松山に続いて決勝ラウンドのテーブルにつく事となった浅原。もはや、国内GPでは誰も浅原を止められないのではなかろうか。そう思ってしまうほどに、当然の如く予選ラウンドを駆け抜けた。
 
@@ -554,7 +554,7 @@ QF Aridome.jpg
 
 浅原の場は磐石。ユンは青息吐息。誰の目にもそれは明らかだったが、ユンの眼が死んでいないのは、独楽の先に見えた京河と既に場にある《嘆きの井戸、未練/[Miren, the Moaning Well](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Miren%2C+the+Moaning+Well)》の力だ。暴力的な数のマナを駆使し、奪われた熊野を奪い返しに行くが、浅原の手には更なる《英雄の死/[Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Demise)》。それでも、3度に渡って希望の芽を摘み取られたユンは、名刀を贄に援軍を待ち続けた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnii05/qf_asahara.jpg)*浅原 晃*
+![](https://i.ormos.uk/53/d0/53d07dd561d5449ed4c9e246590afcdf35664b6cef191832a61dddddb8cef899.jpg)*浅原 晃*
 
 《山賊の頭、伍堂/[Godo, Bandit Warlord](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord)》！　《梅澤の十手/[Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)》！！
 
@@ -593,7 +593,7 @@ QF Aridome.jpg
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnii05/sf_godo.jpg)*勝負あり*
+![](https://i.ormos.uk/42/41/4241bccfd888c21bf61bf98df96d93b44a4ee9bdc8dcf00c80b6384861334886.jpg)*勝負あり*
 
 《山賊の頭、伍堂/[Godo, Bandit Warlord](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord)》モードへと変形サイドボードを果たし、心機一転といきたかった森だったが、マナブーストなし、独楽なし、という重苦しい雰囲気のハンドをキープするハメとなる。後で聞いたところ「普通はマリガン」とのこと。つまり、普通のことをやっていたら浅原には勝てないということだ。
 
@@ -729,7 +729,7 @@ QF Aridome.jpg
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnii05/fin_both.jpg)*グランプリ新潟、決勝戦*
+![](https://i.ormos.uk/e7/0b/e70b5d70325394d439349ffd9a9065380925541023fc25badd2901d8cb0632c3.jpg)*グランプリ新潟、決勝戦*
 
 森の先攻から、序盤のゲームはスムーズに流れる。
 
@@ -772,7 +772,7 @@ QF Aridome.jpg
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnii05/fin_aridome.jpg)*アマチュア優勝を狙う有留 知広*
+![](https://i.ormos.uk/fb/ea/fbea5c20511ca39ad95cd4230ef329433357fceeff90806c3c9a013ebceb0224.jpg)*アマチュア優勝を狙う有留 知広*
 
 またも有留は第2ターンに《呪師の弟子/[Jushi Apprentice](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice)》を送る立ち上がり。しかし、これを《不快な群れ/[Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sickening+Shoal)》するのもお約束。続いて有留は新たなアドバンテージ・マシン《旅行者の凧/[Journeyer's Kite](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journeyer%27s+Kite)》を設置する。
 

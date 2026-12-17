@@ -1771,7 +1771,7 @@ These were the cards that were most discussed, that led the charge, that decided
 
  
 
-![Serra Avatar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serra+Avatar)
+![Serra Avatar](https://i.ormos.uk/3a/bb/3abbd5ea3a7e9e26c4b3e15fcd82aa7dc4d9ad22c21a0070fb94ed3af95e2878.jpg)
 
  
 

@@ -81,7 +81,7 @@ The most useful sideboard cards in Limited are your borderline removal spells. P
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windstorm)](https://web.archive.org/web/20150113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windstorm)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Naturalize)](https://web.archive.org/web/20150113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)
+[![](https://i.ormos.uk/75/fe/75fe769346e233b72857b52a2af805f0fbe07b38ae7c574cee107410e3a42ff0.jpg)](https://web.archive.org/web/20150113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barrage+of+Boulders)](https://web.archive.org/web/20150113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrage+of+Boulders)
 

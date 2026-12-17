@@ -86,7 +86,7 @@ render_recovery:
   - Decree of Justice
   occurrences: 49
 ---
-![](https://www.wizards.com/sideboard/images/canat04/fm11_1.jpg) Both of these players won other tournaments to get to this point. London player and Magic community fixture, Mike Viner, won the right to play in this tournament during the first grinder on Thursday. He was trying to get maximum usage out of his invite after picking up three early losses. If he could win this round with his blue-white control deck he would be in a decent position to draw into the Top 8 next round.
+![](https://i.ormos.uk/42/6e/426ef164c5f37714a645fab3a46c611a923bfeb8249123daecd93cbe90cea9bc.jpg) Both of these players won other tournaments to get to this point. London player and Magic community fixture, Mike Viner, won the right to play in this tournament during the first grinder on Thursday. He was trying to get maximum usage out of his invite after picking up three early losses. If he could win this round with his blue-white control deck he would be in a decent position to draw into the Top 8 next round.
 
 Jason Gray is part of a group of solid young players from the Vancouver Magic scene. He is also the Vancouver Regional Champion and seemed somewhat awed to be playing on the feature match stage. He was playing Tooth and Nail.
 

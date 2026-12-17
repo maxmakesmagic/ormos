@@ -1674,7 +1674,7 @@ The avatar (pictured below) is using a very modest polygon count (~1500 polygons
 
 ### A Followup to RandyB's PTQ Anecdote
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/fm1_malka.jpg"><br><i>Malka, at PT Atlanta '05</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/17/3a/173a4f0590149c1ea8f4cbaaa63fa48b2338a7b9a6c0d4e21c24ad056167b1e3.jpg"><br><i>Malka, at PT Atlanta '05</i></td></tr></tbody></table>
 
 I received an interesting email responding to RandyB's PTQ story in last week's interview, from the legendary Sol Malka:
 

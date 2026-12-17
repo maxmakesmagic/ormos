@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Don't worry. Ben is wearing a Che shirt under that sweater.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/r6fm1_1.jpg)
+![Don't worry. Ben is wearing a Che shirt under that sweater.](https://i.ormos.uk/ce/31/ce31a8dfd0ed1c406fe964554e20f80ae3950793d8fe4384ad0ff2eaf27e56c2.jpg)
 
 Somewhere in America Toby Wachter is gnashing his teeth. One of the most painful events in his young life was covering an untimed match between these two competitors at a Masters event. Both players were with Psychatog and the match exceeded three hours. These were two veteran players with very deliberate play styles.
 
@@ -71,7 +71,7 @@ Dave was sheepish, "Maybe."
 
 "You swallowed your pride, good man."
 
-![Echoing Truth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Echoing+Truth)
+![Echoing Truth](https://i.ormos.uk/2b/2c/2b2ced89b7b2cf47fbd1d39a6af04e35f17a303703c66a4791c90b2e1d832db8.jpg)
 
 Ben attacked but had no fourth turn play. Dave played a Drill Skimmer and Ben read the card to make sure he understood how it worked. After an attack with the Spy he [Detonate](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detonate)d the Skimmer and Dave fell to eleven.
 
@@ -93,7 +93,7 @@ Dave played the [Arcbound Hybrid](https://web.archive.org/web/20040207000000/htt
 
 Ben announced his intention to cast [Somber Hoverguard](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) and his [Chromatic Sphere](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) counted toward affinity. He then popped his Sphere to pay for the blue mana. He drew into an [Island](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and played it. Ben had four mana open and fretted over what the correct play should be. Ultimately he passed the turn.
 
-![...and when I clap my hands you won't remember any of this.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/r6fm1_2.jpg)
+![...and when I clap my hands you won't remember any of this.](https://i.ormos.uk/09/ea/09ea46f2a232f76cb04382a7fa92b2d9abcffd1fb54af762b96a82a4e2004ee8.jpg)
 
 Dave attacked with his 3/3 Hybrid and Ben used his mana to trade it for his Replica. Dave cast [Thirst for Knowledge](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) in response but could do nothing about it. Ben untapped and plopped down a [Platinum Angel](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) after attacking for three with the Hoverguard.
 

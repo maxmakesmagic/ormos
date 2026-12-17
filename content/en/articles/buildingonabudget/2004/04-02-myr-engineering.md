@@ -87,7 +87,7 @@ render_recovery:
 ---
 This week features a card from *Darksteel* with a lot of potential for degenerate use: 
 
-![Vedalken Engineer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Engineer)
+![Vedalken Engineer](https://i.ormos.uk/f8/6e/f86ecdf5f72c67fd4913eaec1c28760f82b7c2e4b39baa79b86570ffa16b25a5.jpg)
 
 This is the only 2 mana card in the game that also produces 2 mana. The closest cards to it would probably be [Fyndlhorn Elder](https://web.archive.org/web/20040402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fyndlhorn+Elder) and [Sol Ring](https://web.archive.org/web/20040402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring)…one of those is very good and the other…well…very bad. [Vedalken Engineer](https://web.archive.org/web/20040402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Engineer) will accelerate out 5 mana artifacts on turn 3, or help you cast more mana accelerators to build up to something even more powerful.
 

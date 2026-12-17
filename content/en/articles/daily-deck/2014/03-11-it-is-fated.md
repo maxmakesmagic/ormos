@@ -84,7 +84,7 @@ There's a good chance we'll see these cards talked about again later this week. 
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Mike McArtor](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_mikemcartor.jpg)**Mike McArtor**  
+![Mike McArtor](https://i.ormos.uk/a8/00/a8004e42f8987318384cfc633ceb2317f018391e9e35cd2a330d6f9a40fa39c9.jpg)**Mike McArtor**  
 [@MKMEdits](https://twitter.com/MKMEdits)  
 [Email Mike](https://web.archive.org/web/20140311000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Mike%20McArtoramp;headline=%5BDecklists%20and%20New%20Art%20for%20Duel%20Decks:%20Jace%20vs.%20Vraska%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20140311000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Mike%20McArtor)  

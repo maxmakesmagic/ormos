@@ -70,7 +70,7 @@ Murray - 1 JingPeng - 1
 
 ### Game 3
 
-![Echoing Truth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Echoing+Truth)
+![Echoing Truth](https://i.ormos.uk/2b/2c/2b2ced89b7b2cf47fbd1d39a6af04e35f17a303703c66a4791c90b2e1d832db8.jpg)
 
 Murray kept an opening hand that featured a pair of [City of Brass](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass) and zero artifact lands. He decided to keep it and took some pain to cast a Worker. Zhang had a [Grand Coliseum](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Coliseum). Murray took two to play [Cranial Plating](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) and attacked Zhang to nineteen. Zhang played a Talisman.
 

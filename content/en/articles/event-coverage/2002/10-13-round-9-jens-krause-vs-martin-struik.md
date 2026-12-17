@@ -44,7 +44,7 @@ archive_source:
   sha256: 9c74de288f5c6ae653ff31b6c92affd1dc99778847b14464a6faf12596a44d51
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a915.jpg)
+![](https://i.ormos.uk/0c/37/0c37e0ee8b01f74c8a254fda80c2c4c80d91d7ca990fccfde9bd96157a791eda.jpg)
 
 While Jens Krause and Martin Struik may not be the most well known of players both have found themselves unbeaten at the top of the rankings with 8-0 records. Dutch player Struik finished 9th in GP Antwerp way back in 1998 and hasn't had much success since. Krause is having a good time of it recently after making top 8 in GP Hamburg a couple of weeks ago.
 
@@ -54,7 +54,7 @@ The German still looked solid as he summoned a [Mistform Dreamer](https://web.ar
 
 Krause 1-0 Struik
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a916.jpg)
+![](https://i.ormos.uk/e6/ef/e6efd054a5a027baa3f0c1c09665def928af5c7c2b2131cf4824087d0cc9d6ea.jpg)
 
 Krause missed his third land in Game 2 but an [Information Dealer](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Information+Dealer) soon arranged the top of his library in a manner to pull out. Struik's deck was only chucking out janky little dudes as well and a [Mistform Wall](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Wall) was perfectly adequate to hold off a [Nosy Goblin](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nosy+Goblin) and a couple of its Festering brethren. Struik was still able to pick away for one a turn with a [Goblin Sky Raider](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sky+Raider).
 

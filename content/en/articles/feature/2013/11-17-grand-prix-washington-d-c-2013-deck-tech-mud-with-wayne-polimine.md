@@ -60,7 +60,7 @@ It’s not a sight typically seen in Legacy, and it’s even rarer at the top ta
 
 Deck Tech: MUD with Wayne Polimine
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/poliminedecktech.jpg)
+![](https://i.ormos.uk/08/f5/08f51c7ae48d78f5c1d502b3e12ad5e6f81496d4fcb3ac732080fe234fa7a391.jpg)
 
 *Wayne Polimine now finds himself under the spotlight quite often now that he’s near the top of the standings with MUD.*
 

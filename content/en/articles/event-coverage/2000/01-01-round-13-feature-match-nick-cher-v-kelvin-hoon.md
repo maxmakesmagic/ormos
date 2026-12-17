@@ -53,7 +53,7 @@ render_recovery:
 ---
 After twelve rounds, three players stood safe at thirty-one points. These two were not among them. No, Nick Cher and Kelvin Hoon were under the gun at twenty-nine and thirty points respectively, forced to win their last round for a space in the Top 8. Both sported tempo decks, but Hoon's was blue-white-red, while Cher's was the more traditional Price-style green-blue-red.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/927.jpg)
+![](https://i.ormos.uk/24/5d/245debf844bc40520d60192c8e85e8c20d5495797c9d7f3b6890df4dde4117f1.jpg)
 
 Cher earned the right to go first, and found his opening hand acceptable. Not so for Hoon, who was forced to mulligan. He frowned at his next hand, but decided to keep.
 
@@ -69,7 +69,7 @@ Cher thought for a moment, then pushed his Titan in the way of the Knight. He un
 
 Realizing just how bad it was for him, he made a [Gaea's Skyfolk](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Skyfolk) and kept up [Exclude](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude) mana, having drawing [Shivan Reef](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef). Hoon untapped and played Ice, locking down an island and clearing the way for his Angel. Behind the Barrier, it was safe from [Prophetic Bolt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) and [Flametongue Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu), and so was an almost unbeatable threat.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/928.jpg)
+![](https://i.ormos.uk/91/e7/91e794927b8ab922212ae0c026f1911a025bec730fff57ddf927410fa3db2a0a.jpg)
 
 Cher added a [Blurred Mongoose](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blurred+Mongoose) to his team, and threw his Skyfolk in the way of the Angel. His next play of a kicked [Kavu Titan](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan) could manhandle the Angel, but Hoon was at a high enough life total that he could ignore it for a few turns. One was all he needed, as he tapped five for [Prophetic Bolt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) to take the game.
 

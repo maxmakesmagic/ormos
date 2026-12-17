@@ -118,7 +118,7 @@ There's also a more subtle thing going on here, which I think some drafters have
 
 Should the Izzet cards come (and they often will, since you were cutting off red as well), I'd suggest snapping them up thankfully, as that also allows you into the Azorius guild come *Dissension*, a powerful guild whose aggro strategy fits your deck perfectly and may be less drafted than Rakdos thanks to the implications of Monty's chart.
 
-![Dimir Signet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Signet)
+![Dimir Signet](https://i.ormos.uk/f7/ae/f7aeed61cf64568cab40dd78b5f7be5b388ee4070934a8ee8bfd99db03ea52c4.jpg)
 
 ### Dimir
 

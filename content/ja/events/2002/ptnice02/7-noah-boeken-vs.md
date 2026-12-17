@@ -160,7 +160,7 @@ render_recovery:
 
 　先手を取った森は 1 , 2 ターンに《リスのお喋り/Chatter of the Squirrel》を連発し、これに対して《チェイナーの布告/hainer's Edict》をしぶしぶ打つ Boeken 。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a869.jpg)
+![](https://i.ormos.uk/5c/e4/5ce4351a1a96201e0a9fdd4e5669c674fde21c8968a62f360c79791d1dd0c9f0.jpg)
 
 　森はこの勢いを失う事なく、《取り憑かれたケンタウルス/Possessed Centaur》、《変態するワーム/Metamorphic Wurm》と並べ、リストークンに《シートンの願望/Seton's Desire》をつけて総攻撃を開始。
 
@@ -180,7 +180,7 @@ Boeken 0 - 1 森
 　再び《薄汚いネズミ人間》をキャストし、大量のマナが立っている森に対して Boeken は攻撃すると、《獣の襲撃/Beast Attack》でブロックされるハメに。  
  　これをなんとか《総帥の願望/Patriarch's Desire》で除去するが、正直、 2 匹目の《獣の襲撃》まで出てくると手におえない Boeken 。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a870.jpg)
+![](https://i.ormos.uk/d5/c0/d5c08ae094a61f8bb1fa3881a4de003561ea7c6dfe856958a0200f6e5b847ae8.jpg)
 
 　テンポを完全につかんだ森は、そのまま《リスの巣/Squirrel Nest》と《変態するワーム》を並べ、返すターンに《獣の襲撃》をフラッシュバックでキャスト。
 

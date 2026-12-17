@@ -58,7 +58,7 @@ The dealers today were all saying the same thing: Black and Blue. I talked to Ma
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/GP-Van-Dealers-1.jpg)
+![](https://i.ormos.uk/bd/27/bd272af023d4789066d265cc02036703d3d6c8217c47ce8c2d71be4f3d4b66fc.jpg)
 
   
 *Grand Prix Vancouver Dealers' Tables* 
@@ -71,7 +71,7 @@ On slightly more unexpected grounds, David at MTGDeals noted that [Boros Reckone
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/GP-Van-Dealers-2.jpg)
+![](https://i.ormos.uk/37/20/3720cbdcf76b79ffdf4e6f51aabb5d2c2674bb38d47a72dc135c495674ab759e.jpg)
 
   
 *Grand Prix Vancouver Dealers' Tables*

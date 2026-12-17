@@ -376,4 +376,4 @@ I am also wondering how many copies of [Glistener Elf](https://web.archive.org/w
 It is going to be an exciting weekend for the Prerelease. If you happen to be in New York City make sure you swing by the Gray Matter Conventions events and say hello!
 
   
-[![](http://wizards.com//mtg/images/daily/features/Banner_NPHArticleFooter_PrereleaseGeneric.jpg)](https://web.archive.org/web/20110506000000/http://archive.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/newphyrexia)
+[![](https://i.ormos.uk/77/83/77830e62277556d218f5935320fee9a97610d3697b39320f65f7ff08de426280.jpg)](https://web.archive.org/web/20110506000000/http://archive.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/newphyrexia)

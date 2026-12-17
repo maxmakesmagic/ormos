@@ -79,7 +79,7 @@ render_recovery:
 ---
 ### ■鈴木 貴大(すずき たかひろ)
 
-![](https://www.wizards.com/sideboard/images/jpnat06/T8suzuki.jpg)
+![](https://i.ormos.uk/7d/a4/7da40522318d7e46899921c94aa83fe54092ab5abc46e33e1080e9ce81e598b3.jpg)
 
 **居住地、年齢、ご職業を教えてください。** 
 
@@ -114,7 +114,7 @@ DCI レーティング
 
 ### ■森 勝洋(もり かつひろ)
 
-![](https://www.wizards.com/sideboard/images/jpnat06/T8mori.jpg)
+![](https://i.ormos.uk/76/d6/76d6f883e3e2b0d55617ae1adf62fa3c34be5557b012519debfd438cef56c356.jpg)
 
 **居住地、年齢、ご職業を教えてください。** 
 
@@ -145,7 +145,7 @@ KJ(鍛冶 友浩)ほか
 
 ### ■清水 直樹(しみず なおき)
 
-![](https://www.wizards.com/sideboard/images/jpnat06/T8shimizu.jpg)
+![](https://i.ormos.uk/28/b7/28b7aef4b12b2f13cf6a0e6b53039a047bcf41455d9774be00c981ab09866f04.jpg)
 
 **居住地、年齢、ご職業を教えてください** 
 
@@ -180,7 +180,7 @@ GP広島2006・アマチュア賞金獲得
 
 ### ■栗原 伸豪(くりはら しんごう)
 
-![](https://www.wizards.com/sideboard/images/jpnat06/T8kurihara.jpg)
+![](https://i.ormos.uk/f7/c5/f7c54e0f6e1c3a177735de6343ab476d81660042327f947357a3182183c529d6.jpg)
 
 **居住地、年齢、ご職業を教えてください** 
 
@@ -215,7 +215,7 @@ LoM ベスト16（PTチャールストン2006・8位他）
 
 ### ■片山 英典(かたやま ひでのり)
 
-![](https://www.wizards.com/sideboard/images/jpnat06/T8katayama.jpg)
+![](https://i.ormos.uk/5a/f9/5af90fabb3d536f485dd66e10f13f8250e8d1bc4ee3220c2086f8b125922b586.jpg)
 
 **居住地、年齢、ご職業を教えてください** 
 
@@ -251,7 +251,7 @@ PT名古屋2005、PTロンドン2005、PTプラハ2006出場
 
 ### ■石丸 健(いしまる けん)
 
-![](https://www.wizards.com/sideboard/images/jpnat06/T8ishimaru.jpg)
+![](https://i.ormos.uk/cf/73/cf731d3ac2d227a862597872ca927b10e77829a381e98d89fd7f6bffd7d6b813.jpg)
 
 **居住地、年齢、ご職業を教えてください** 
 
@@ -286,7 +286,7 @@ PT名古屋2005、PTロンドン2005、PTプラハ2006出場
 
 ### ■斎藤 友晴(さいとう ともはる)
 
-![](https://www.wizards.com/sideboard/images/jpnat06/T8saito.jpg)
+![](https://i.ormos.uk/3f/63/3f637fbfd6cca9cadae8f1521a9ef02d035aaaf31d4824d062336f0d6ab02dea.jpg)
 
 **居住地、年齢、ご職業を教えてください** 
 
@@ -322,7 +322,7 @@ Top8の当たり方狙いで最終戦トスしたら、一番いっしょに代�
 
 ### ■山本 昇平(やまもと しょうへい)
 
-![](https://www.wizards.com/sideboard/images/jpnat06/T8yamamoto.jpg)
+![](https://i.ormos.uk/a1/2f/a12fe59798f7721196d3804ed195b3868274f8307d53122097aa14eff02d1b38.jpg)
 
 **居住地、年齢、ご職業を教えてください** 
 

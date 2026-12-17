@@ -239,7 +239,7 @@ render_recovery:
 ---
 残り2戦となった予選ラウンド。最悪のタイミングといえる14回戦での対戦となった2人は同い年の友人同士である。ちなみに筆者も同い年。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm14_1.jpg">&#10;      <i>塩津 龍馬</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/37/f0/37f03d6dad079cfa4f2c16ba329b60d0de97f3e13dcda8c9aea36d1c60568f68.jpg">&#10;      <i>塩津 龍馬</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 デッキは2人とも黒緑で、塩津がドラフト状仕方なくなってしまった黒緑に対して、小室は《夜の華、切苦/Kiku, Night's Flower》の様なパワーカードや、《遥か忘れられし御幣/Long-Forgotten Gohei》を始めとしたスピリット軍団＋《貪る強欲/Devouring Greed》というしっかりとした構築になっている。
 
@@ -269,7 +269,7 @@ render_recovery:
 
 だが、地上が止まっている状態で小室の出した《つぶやく神/Gibbering Kami》が塩津にとって非常に辛そうだ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm14_2.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ee/ee/eeee5f9914f45da8f73927ca216728d24d0d9c90a358702888e12ab65db2b115.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 完全に地上を抑え込まれている塩津。何か打開策を！　という感じでドローすると《木霊の力/Kodama's Might》で、すかさず《生相の否命/Iname, Life Aspect》アタック。流石に何か引いたと感じたのか、小室はこれをスルーして残り10。《残酷な詐欺師/Cruel Deceiver》を追加してターンエンド。
 
@@ -291,7 +291,7 @@ render_recovery:
 
 そして、《肉体の奪取/Rend Flesh》を引いた塩津は、まずライブラリートップをちらっとみて土地である事を確認すると、《悪逆な大峨/Villainous Ogre》と《残酷な詐欺師/Cruel Deceiver》でアタック。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm14_3.jpg">&#10;      <i>小室 修と塩津 龍馬が決勝ドラフトに挑むために対決</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/89/61/896151b639bc4ad68a9e15a955bf90090e9510d1362c7722d74044af7d8a7e8a.jpg">&#10;      <i>小室 修と塩津 龍馬が決勝ドラフトに挑むために対決</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ブロックをどうするか若干悩んだ末、《悪逆な大峨/Villainous Ogre》だけをブロックして小室のライフは6になった。
 

@@ -132,7 +132,7 @@ render_recovery:
   - Wirewood Savage
   occurrences: 86
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a979.jpg)
+![](https://i.ormos.uk/43/6f/436fa7599744abc81a56fef2c79da62be0a1d1cd89132acee25c753ca10330a4.jpg)
 
 Svend Geertsen is probably the most famous of the Danish players with a total of 4 Pro Tour top 8 finishes. He spent four hours last night gunslinging at the local store along with Kai Budde. I caught up with him after Sealed deck construction to see what sealed deck the magic gods had gifted him.
 

@@ -103,7 +103,7 @@ render_recovery:
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a902.jpg) 平林のデッキは、比較的スタンダードな《激動/Upheaval》《サイカトグ/Psychatog》デッキ。今日も各所で頻繁に見かける。
+![](https://i.ormos.uk/2d/c4/2dc4b05ae49edf07792ace5fc2d079db258701cbf68306863c3ab3d92daac603.jpg) 平林のデッキは、比較的スタンダードな《激動/Upheaval》《サイカトグ/Psychatog》デッキ。今日も各所で頻繁に見かける。
 
 対する林のデッキは、同じ青黒ながらもややパーミッション色の強いデッキに。こちらは《激動》《ゾンビの横行/Zombie Infestation》がメイン。また、《チェイナーの布告/Chainer's Edict》に加えて《無垢の血/Innocent Blood》まで投入されており、クリーチャー対策は万全だ。
 
@@ -115,7 +115,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a900.jpg) ･･･と思ったら、平林が盛大な事故。8 ターン目まで《沼》二枚ではなにも出来ない。林のクリーチャーにボこられてオシマイ。
+![](https://i.ormos.uk/06/04/06047d9f0ab707c0376622df1244231896654e3631cbea248592df59f6d46bd0.jpg) ･･･と思ったら、平林が盛大な事故。8 ターン目まで《沼》二枚ではなにも出来ない。林のクリーチャーにボこられてオシマイ。
 
 林 wins
 

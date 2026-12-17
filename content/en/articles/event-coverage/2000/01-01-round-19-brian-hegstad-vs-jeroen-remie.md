@@ -44,7 +44,7 @@ archive_source:
   sha256: 43b2eb4a75f3e46da1edd80853f0849d73d5fbfba99f2e4d69d7f5d75edca771
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/640.jpg)*Brian Hegstad vs. Jeroen Remie*
+![](https://i.ormos.uk/2c/8c/2c8c15e7adcda23bb9bdf33ca9fe2aaa99102f04cae89d352e62f96e8be734f8.jpg)*Brian Hegstad vs. Jeroen Remie*
 
 The Standard portion of Worlds on Wednesday probably disappointed the Americans back home who were cheering on their team. Many have speculated that the relatively unknown Eugene Harvey and Brian Hegstad would not be able to continue the tradition of American dominance at Worlds, and the first day pointed to that, with the team going 6-12 combined. This changed on the second day, when the Americans went on a tear, and got back into contention. Going into today's draft, they were in second place, twelve points behind the Dutch. However, a single match win in today's team draft event counts for twelve points, while the individual competition awards three points for a win. This means that every match has 36 points on the line (12 for each player), allowing teams to catch up.
 
@@ -54,7 +54,7 @@ Remie went first, and Hegstad summoned a Reef Shaman on his first turn. It was u
 
 Hegstad brought out Stormscape Familiar on the next turn, as well as Phyrexian Rager. Arctic Merfolk then came out, bouncing back the Rager. Remie now untapped, and dropped his bomb: Questing Phelddagrif. Hegstad replayed his Rager to draw another card, and Reef Shaman turned a swamp into a forest, allowing Hegstad's Worldly Council to look at four cards. He followed this up with Cavern Harpy, and in response Remie killed off Hegstad's Rager with Consume Strength, to take away the card drawing engine. Once the Harpy came into play, it bounced Reef Shaman.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/635.jpg)*Brian Hegstad*
+![](https://i.ormos.uk/ce/35/ce35fc1d1ea1211bc506e66720ad625c1fed98cc463de7c5f31392ed6396f97c.jpg)*Brian Hegstad*
 
 The next turn saw Remie go all out, as he attacked with his Lotus Guardian and Phelddagrif. The Squadron and Harpy double blocked the Guardian, and Remie used Explosive Growth to keep his 4/4 flier alive. The Squadron went to the graveyard, and Cavern Harpy returned to Hegstad's hand. Remie tapped all seven of his lands once again, and dropped another bomb: Penumbra Wurm. Sawtooth Loon was now played by Hegstad, who needed an answer to Remie's army of fatness. It bounced the Arctic Merfolk, and Cavern Harpy was played to bounce the Loon.
 
@@ -76,7 +76,7 @@ Hegstad- 1 Remie- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/636.jpg)*Jeroen Remie*
+![](https://i.ormos.uk/6d/42/6d4230f1de87a12653d3e23c451423ed05cdda8bf91c2d41924e6daf9524e015.jpg)*Jeroen Remie*
 
 Remie played Thornscape Familiar on turn two, and was incredibly excited. He joked "I'm finally going to play something!" Hegstad answered back, telling him "It's only turn two." It attacked on the next turn, and Remie tried to pump it up with Aggressive Urge, but Hegstad countered that with Confound. Hegstad played Vodalian Serpent without kicker, which was bounced by Cavern Harpy on the following turn. A Reef Shaman came into play as well. Remie summoned Quirion Trailblazer, while Hegstad's Harpy attacked through the air for two damage. Hegstad then tapped out, bringing out a kicked Vodalian Serpent. Remie brought out the Phelddagrif, and Quirion Explorer. Hegstad noticed that Remie forgot about the Familiar when he played the Phelddagrif, which caused him to burn for one.
 

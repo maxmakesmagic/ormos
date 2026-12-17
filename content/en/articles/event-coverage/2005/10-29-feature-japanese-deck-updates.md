@@ -70,7 +70,7 @@ Itaru Ishida won Grand Prix Singapore last year with his [Gush](https://web.arch
 
 Itaru was uncharacteristically enthusiastic when I asked him if the [Life](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) from the Loam was replacing [Gush](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush) from last season's version that won him GP Singapore. He lit up and nodded enthusiastically, "Exactly!"
 
-![Oxidize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oxidize)
+![Oxidize](https://i.ormos.uk/56/d5/56d55919a8d6687f8dfefc1a87c44d3adf0ce46ab97ee00d7c6aafc85c4cd80e.jpg)
 
 Eight players in the tournament chose to pilot Ishida's [Dredge](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge)-a-Tog build and 75% of them made it to Day Two. Many have fallen back in the standings although Kenji Tsumura was in an excellent position to make a run at a Sunday showing.
 

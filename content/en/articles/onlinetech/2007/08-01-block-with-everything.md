@@ -182,7 +182,7 @@ I was hoping to catch some of the online players who piloted these archetypes to
 
 This deck features sixteen discard spells, which should fill up your graveyard just as quickly as your opponent's. The synergy with [Tarmogoyf](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Mystic Enforcer](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Enforcer) is obvious. The [Flagstones of Trokair](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flagstones+of+Trokair) plus [Smallpox](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox) combo is also present, and the deck doesn't run that many creatures, so you should usually be able to time [Smallpox](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox) at a moment where your opponent is the only player with a creature in play, thereby breaking the symmetry of the card. Note that the deck is mostly black, with just a light touch of white and green. 
 
-![Flagstones of Trokair](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flagstones+of+Trokair)
+![Flagstones of Trokair](https://i.ormos.uk/1b/f6/1bf6753efedf0d25fa64ac428b7efb4dea89bf4a480754dcaae5e7fb4455028e.jpg)
 
 The deck looks fun on paper, but I feel it is somewhat underpowered. I do not like decks that are oriented towards discard as a main strategy. I would happily play against a deck like this with Blue-Black-X Teachings; I'll discard a [Mystical Teachings](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) and a land to [Stupor](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stupor), and then easily refill with [Careful Consideration](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration)s again. And in the late game Blue-Black-X Teachings can topdeck so many game breaking cards, and discard spells cannot stop topdecks. A couple discard spells combined with aggressive creatures is a fine strategy in my mind (think back to Extended Aggro Rock with [Cabal Therapy](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) and [Duress](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)), as long you don't go overboard on discard. Adding too many relatively weak discard spells like [Augur of Skulls](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Skulls), [Funeral Charm](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Funeral+Charm)s, etcetera does not work in my experience. Eventually you will keep on drawing discard spells while your opponent is empty handed.
 
@@ -254,7 +254,7 @@ I really like this deck. It has good synergy and powerful cards, and [Momentary 
 
 ### Comparing Magic Online with the PTQs
 
-![Virulent Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Virulent+Sliver)
+![Virulent Sliver](https://i.ormos.uk/90/35/9035eddc32c9ec5e1bb379c24c029f91b65668eb9bb72c1c83ae36a38dc08d23.jpg)
 
 If we compare this week's **Magic Online** results with last week's American [Pro Tour Qualifier](/en/articles/event-coverage/undated/pro-tourvalencia-qualifying-season-top-8-decklists-2) results, then there are some striking dissimilarities. First, even though Blue-Black-X Teachings was also the most popular and best performing deck in the Pro Tour Qualifiers, it did not blow out the other decks as much as online. Furthermore, in the paper events the numbers of White-Green Goyf (2%) and Blue-Green Goyf (9%) were almost the exact opposites of their respective numbers in the online events. And I also saw no Mono-Green Aggro decks in the Pro Tour Qualifier Top 8s, indicating that this is mostly an online phenomenon. Lastly, in the paper events Korlash-based control, Blue-Green Shifter morph, and Poison Sliver decks were much more popular than online.
 
@@ -451,7 +451,7 @@ This deck uses [Bonded Fetch](https://web.archive.org/web/20070801000000/https:/
 
 ### **Magic Online News**
 
-![Masters Edition](https://media.magic.wizards.com/image_legacy_migration/magiconline/images/MOL_ME_Logo.jpg)
+![Masters Edition](https://i.ormos.uk/4f/5c/4f5ccf556e03be2dcea1957d7efa4fcb81009a8749b49ad391b6934fc0ac7b51.jpg)
 
 You may want to take a look at the refreshed design of [the official **Magic Online** page](https://web.archive.org/web/20070801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline). The server status window is back, and you can also find information on a "Guru" Basic Land promotion there, as extra prizes for Premier Event participants. Furthermore, the V3 open beta is returning, so you may want to check out the blog and try it out. 
 

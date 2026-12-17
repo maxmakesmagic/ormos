@@ -47,7 +47,7 @@ render_recovery: []
 ---
 *by Tony Dobson* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/133.jpg)
+![](https://i.ormos.uk/15/a1/15a16e2ea53fbe9d67f18b9b956cbd786e8390e406d6124c915fc18cf85dbd67.jpg)
 
 For the few of you who haven't heard of these guys let me just say that if you want to learn something about drafting then these are among the best guys you could watch, John is argueably the best limited player in europe at the moment with 6-0 at Euro's and a 9th place finish at PT NY 2000, he also boasts a top 8 in a limited Pro Tour and numerous high finishes in pro events, Steve won PT LA 99, came second at PT Mainz and has 2 GP wins to his impressive resume, Dave is known more for his constructed ability, having won PT LA 98 but his limited skill is without question. 
 

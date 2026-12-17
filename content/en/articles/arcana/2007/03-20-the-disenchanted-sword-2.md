@@ -55,7 +55,7 @@ render_recovery: []
 ---
 Two*Time Spiral* uncommons share a curious link, even deeper than their mechanical similarities would suggest.
 
-![Krosan Grip](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Grip)
+![Krosan Grip](https://i.ormos.uk/5d/be/5dbea6daeecc2d2efea07337f8fd21e2001f32d7b05ac0274869bb2f43020dbc.jpg)
 
 ![Return to Dust](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Return+to+Dust)
 

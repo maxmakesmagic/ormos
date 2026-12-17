@@ -48,7 +48,7 @@ Geoffrey Siron has burst onto the scene recently with a Top 8 at Pro Tour-Columb
 
 There was some discussion of her coming down into the feature match area, which prompted the following conversation:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm11_zidek.jpg)*Zidek started Pro Tour-London 10-0.*
+![](https://i.ormos.uk/f8/0b/f80b5ce8d6524dc04eecdb57858f600a32087974619432fce6fb3742ff950abf.jpg)*Zidek started Pro Tour-London 10-0.*
 
 "Is she your friend?"
 
@@ -78,7 +78,7 @@ Rows in blue are attacks from Zidek and white rows are attacks from Siron.
 
 The missing details are a [Honden of Night's Reach](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Night%27s+Reach) that emptied Zidek's hand early and kept it that way throughout the game, effectively nullifying the [Secretkeeper](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secretkeeper). That is, until Zidek topdecked and played a Moonbow illusionist, which forced Siron to make the final alpha strike. He seemed frustrated with Zidek's choice of blocks, asking, "Why would you block like this?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm11_siron.jpg)*Siron was in a hole after Game 1.*
+![](https://i.ormos.uk/0e/8f/0e8fc5603013c8f4e581c698e94826bc7030ffe8a01484c347a47d266136a3db.jpg)*Siron was in a hole after Game 1.*
 
 Zidek paused and shrugged, "Because I win this way." After the attack he was left with [Waxmane Baku](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku), [Moonwing Moth](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonwing+Moth), and [Moonbow Illusionist](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonbow+Illusionist), which was enough to kill Siron, but only if he didn't have any blockers in his hand.
 

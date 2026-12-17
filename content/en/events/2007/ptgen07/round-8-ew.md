@@ -92,7 +92,7 @@ render_recovery:
   - Utopia Vow
   occurrences: 65
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/R8_Hoaen_Sadeghpour.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rich Hoaen and Johan Sadeghpour are both recognized as formidable drafters.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e7/2c/e72ca95527931431dfed67d64cced05ae4747e2febf36094d6b7f8ac0fb0a259.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rich Hoaen and Johan Sadeghpour are both recognized as formidable drafters.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 For the first round of Day 2, the feature match area was replete with great matches to choose from, with the likes of Ben Rubin, Katsuhiro Mori, Kenji Tsumura, and Takuya Osawa all battling in the spotlight. Finding a good match to watch would not be tough. Two players who are particularly noted for their drafting skills were in the feature match area too, though, with 6-1 records this weekend. Johan Sadeghpour finished in the Top 8 of Pro Tour - London, and has continued to shine in draft formats ever since. Rich Hoaen, meanwhile, has made a name for himself as being the player on the Tour who drafts more than any other, with formidable results. While he has yet to win a draft Pro Tour, he hasn't missed high money at one for a very long time.
 
@@ -110,7 +110,7 @@ Now that this Shaper Parasite was face up, Vesuvan Shapeshifter had the potentia
 
 When Stonebrow, Krosan Hero came down for Sadeghpour, it met with a small "Ew…" from Rich. He had the Wipe Away though, and untapped into Vorosh the Hunter in reply. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R8_Dragon.jpg">&#10;      </div>&#10;      <div>&#10;        <i>'…Would you like fries with that?'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1c/d2/1cd2d32dcbc85831db5eac342e8f49137605d2e52e0c33e833673f92242b7d7a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>'…Would you like fries with that?'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The dragon swung and went super-sized, causing Sadeghpour to suddenly look very carefully at the board before swinging. He was in a race against a flying 12/12, but he had quite the head start. He swung with everyone, and even after blocks took Rich down to 6, before making the potentially game-winning Penumbra Spider.
 
@@ -144,7 +144,7 @@ When Johan attacked, Hoaen blocked with every untapped creature he had… just i
 
 The Dryad knocked Rich down to 3, and then Johan looked very carefully at the board, trying to work out what was going on. He hit Herd Gnarr with Magus of the Scroll, to guard against a big turn from the Canadian, and passed. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R8_Hoaen.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hoaen gets focused.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/97/c7/97c715703c7118a449c0a053020788566edf96200568c5bae7520decd358de7b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hoaen gets focused.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 For his turn, Rich sent everyone but his Drakeling into the red zone. Johan was at 12, and there were 10 power of creatures coming his way, in the form of two Wurms (5/5 and 3/3), a Citanul Woodreaders, and Dream Stalker. Sadeghpour carefully considered his blocks. He had just a 2/4 Spider token and a Thallid Shell-Dweller, and blocked such that he didn't lose anyone but did get taken to 6. Rich played a morph and passed.
 
@@ -174,7 +174,7 @@ When Hoaen played a Herd Gnarr, Johan declared that it was 'time to mise' and ac
 
 Rich unmorphed Vesuvan Shapeshifter as Magus of the Scroll and tried to kill the original with his copy, naming Island but revealing Tolarian Sentinel. His Herd Gnarr beat Johan down to 16, and Rich passed. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R8_Sadeghpour.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sadeghpour plays the board.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a6/db/a6dbeff4923779338c9195c6dbea40462fa0b18ef76baea4f1217b9832f4e464.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sadeghpour plays the board.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Johan bashed with his team to take Rich to 14, then played Cockatrice. Rich, meanwhile, made that Tolarian Sentinel and used his Shapeshifter again as a Magus to kill the opposing Magus. Time was running tight and play was fast when Johan dropped his bomb - Pyrohemia.
 

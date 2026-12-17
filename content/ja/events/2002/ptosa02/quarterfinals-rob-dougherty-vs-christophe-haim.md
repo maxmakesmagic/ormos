@@ -249,7 +249,7 @@ Dougherty 0 - 1 Haim
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a700.jpg)**Side Board**
+![](https://i.ormos.uk/a2/c6/a2c69e84d108a4d79abc6b246603f3984e6d3bf54f67077c97dfb2b3bf73b9ce.jpg)**Side Board**
 
 Dougherty 
 
@@ -275,7 +275,7 @@ Dougherty 1 - 1 Haim
 
 Haim
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a713.jpg)In 《打開》2  
+![](https://i.ormos.uk/65/f2/65f2fc460ca5a2bc249b671ae62d933dca625b8cc83d480151146197c0773776.jpg)In 《打開》2  
  Out 《入念な研究/Careful Study》《アクアミーバ/Aquamoeba》
 
 今度はマリガン無く順調だが、クリーチャーを出せども出せども Dougherty に丁寧に潰され全くアタックする機会がない。後続を得ようと《打開》を打つもなんと土地が4 枚！顔をしかめる Haim。

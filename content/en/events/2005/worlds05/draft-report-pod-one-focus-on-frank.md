@@ -977,7 +977,7 @@ render_recovery:
 
 The top draft table on Day Two of Worlds featured some heavy competition - as you would expect at a tournament of this magnitude. Sitting at the table right in a row were Pro Tour-Nagoya Top 8 competitor Frank Karsten, Atlanta Top 8 competitor Tomohiro Kaji, and Pro Tour-Los Angeles winner Antoine Ruel. Also sitting at the table were Grand Prix-Matsuyama winner Katsuhiro Mori, Japanese National Champion Takuma Morofuji, and former World Champion Carlos Romao.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/draft1_pod1.jpg"><br><i>A formidable table came together to start the draft.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8b/cc/8bccedb9a229400efe344eaa9df93ca4f6866427c4ab7fdbe59ad30bd70f295e.jpg"><br><i>A formidable table came together to start the draft.</i></td></tr></tbody></table>
 
 I settled in behind Frank Karsten and watched him tackle this formidable assemblage of drafters. He opened his first pack and showed a preference for the Boros Guild by quickly sorting his pack with only Skyknight Legionnaire and Conclave Equenaut getting shuffled to the top. He shook his head and debated between the two cards. If he took the Equenaut he would have more flexibility if the table pushed him into green-white but he did not want to invite Kaji to his left to go into the Boros Guild. 
 
@@ -991,7 +991,7 @@ Frank took his second Evangel first-pick in the second pack. To his left Kaji wa
 
 The second set of packs seemed pretty consistent for Karsten with some decent picks like Transluminant, Seeds of Strength, Screeching Griffin, and Gather Courage before he was shipped a seventh-pick Galvanic Arc.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/draft1_frank.jpg"><br><i>Karsten eyes a Skyknight Legionnaire.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a5/ce/a5ce25082a183083297b28ed55780ee1f265cbcb97e37588342a6ab06cd2e18c.jpg"><br><i>Karsten eyes a Skyknight Legionnaire.</i></td></tr></tbody></table>
 
 The pack Karsten opened for the third round of picks was spectacular. Just among cards he could play in his green-white-red deck were Tolsimir Wolfblood, Lightning Helix, Selesnya Evangel, Galvanic Arc, Faith's Fetters, and a totally outclassed Gather Courage. Frank briefly considered each of them before finally settling on the legendary crusade to accompany his two Evangels. 
 
@@ -1003,7 +1003,7 @@ During deck construction Frank marveled at the cards he had drafted although he 
 
 "I was hoping to get either Boros or Dimir," explained Frank when asked about his preferences coming to the draft table. "That is why I first-picked the Legionnaire over the Equenaut. I think Boros is better than Selesnya overall. The first pick was kind of hard because if you take the Equenaut you can go in both directions. I just feel that Legionnaire is so much of a better card. That's why I picked it and I will probably end up splashing it. I am probably going to be straight green-white with a small red splash for the Galvanic Arcs - and maybe the Razia. I just need to see how it will work out exactly."
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/draft1_table1.jpg"><br><i>Karsten and Ruel both went into Boros.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b0/a6/b0a6075b465f810bbd74f48aca100a5ce3caac3c3662ebfc0f4cdeaa541d09ba.jpg"><br><i>Karsten and Ruel both went into Boros.</i></td></tr></tbody></table>
 
 Frank was still not sure what the other players at the table were drafting. Kaji passing him Last Gasp and Keening Banshee in favor of Primordial Sage seemed to have thrown off Frank's assumptions. "I think Mori to my right was drafting blue-black. To my left I thought Kaji was drafting green-black based on the cards I was passing him but I am not sure." 
 

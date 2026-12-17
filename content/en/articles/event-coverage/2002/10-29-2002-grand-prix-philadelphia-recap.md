@@ -44,15 +44,15 @@ archive_source:
   sha256: 1d5dbabc29eb8bd6f873b3a4357167f6e50ccdaca8fbbd306acb861a2df683b0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a840.jpg)
+![](https://i.ormos.uk/21/aa/21aa5abf4120750129c2d005ce6db689a9313f04f41d312b9c6764d31909a29a.jpg)
 
 Five hundred and ninety-four gamers filed into the Valley Forge Scanticon for Grand Prix Philadelphia, but only one got to walk away with a shiny gold cup, six Pro Tour points, and $2,400. That man was Jeff Cunningham of Vancouver, BC, Canada.
 
 Jeff, an 18-year-old that just had his breakout PT season, including a Top 8 in San Diego, came to this event with the hopes of earning enough points to qualify himself for the next Masters event. He did that and more, winning the whole thing. His black/green draft deck was nothing spectacular, but solid play allowed him to defeat Jacob Rabinowitz in the [quarterfinals](/en/articles/event-coverage/2002/10-27-quarterfinals-jeff-cunningham-vs-jacob-rabinowitz), Morgan Douglass in the [semis](https://web.archive.org/web/20021029000000/http://archive.wizards.com/default.asp?x=sideboard/gpphi02/sf1), and Shaun Doran in the [finals](/en/articles/event-coverage/2002/10-27-finals-jeff-cunningham-vs-shaun-doran).
 
-Cunningham was just one of the interesting stories here. Philadelphia had a great crowd that ran the entire gamut of the **Magic** community, from [local favorites](/en/articles/event-coverage/2002/10-26-the-local-talent) to [European journeymen](https://web.archive.org/web/20021029000000/http://archive.wizards.com/default.asp?x=sideboard/images/gpphi02/934.jpg), from [Internet writing personalities](/en/articles/event-coverage/2002/10-26-round-2-josh-bennett-vs-steve-horowitz) to [***Magic** Online* standouts](/en/articles/event-coverage/2002/10-27-draft-1-nick-thatsgameboys-eisel). And the [Pros](https://web.archive.org/web/20021029000000/http://archive.wizards.com/default.asp?x=sideboard/images/gpphi02/990.jpg) turned out in droves as well.
+Cunningham was just one of the interesting stories here. Philadelphia had a great crowd that ran the entire gamut of the **Magic** community, from [local favorites](/en/articles/event-coverage/2002/10-26-the-local-talent) to [European journeymen](https://i.ormos.uk/6e/55/6e55fed7f1f0f506521fcc1b964269f88ef08cbf802354f438755528e6be9634.jpg), from [Internet writing personalities](/en/articles/event-coverage/2002/10-26-round-2-josh-bennett-vs-steve-horowitz) to [***Magic** Online* standouts](/en/articles/event-coverage/2002/10-27-draft-1-nick-thatsgameboys-eisel). And the [Pros](https://i.ormos.uk/59/9c/599ceb2161916c62025ad490e27221cd9f9fe369f41be995ca9d01ade1502360.jpg) turned out in droves as well.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a953.jpg)
+![](https://i.ormos.uk/02/8a/028ad98a04b2d5f41ad51cdc029a280dc19886fbadb449f46d41507c0ed919e9.jpg)
 
 The format for day one was *Onslaught* sealed deck. Although some pundits claim that the format is luck-based due to the number of insane rares in the set, the standings at the end of [Round 8](https://web.archive.org/web/20021029000000/http://archive.wizards.com/default.asp?x=sideboard/gpphi02/stand8) showed that play skill is still king. Check out the [Bob Maher/Andrew Cuneo](/en/articles/event-coverage/2002/10-26-round-5-bob-maher-vs-andrew-cuneo) match for just some of the more intense and complicated moments of the day.
 
@@ -64,7 +64,7 @@ Pittsburgh's Nick Eisel was the first to sew up a Top 8 birth; after going [8-0
 
 Sadly, the wheels seemed to fall off for most of the big names in that second draft. Tsang managed only a 1-2 record. [Bob Maher and William Jensen](/en/articles/event-coverage/2002/10-27-draft-2-bob-maher-and-william-jensen) were both in the running, but after Maher lost to Danny Mandel in Round 12, he beat Jensen in Round 13, which kept them both out. Gary Wise made quite a run at the end, [beating former teammate Mike Turian](/en/articles/event-coverage/2002/10-27-round-13-gary-wise-vs-mike-turian) to keep hope alive before falling in an unsightly final-round match with Patrick Sullivan, a match both players would probably rather forget.[final-round match with Patrick Sullivan](/en/articles/event-coverage/2002/10-27-round-14-patrick-sullivan-vs-gary-wise), a match both players would probably rather forget.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a865.jpg)
+![](https://i.ormos.uk/24/70/2470ffec69b65e2907aaf1cc4e20a5eea8568203783e9d9966acf6b8b3fefaea.jpg)
 
 And so, aside from Cunningham, the Top 8 was populated with a bunch of unfamiliar names. Eisel is best know for his successes on Magic Online. Sullivan and Krempels had a bit of success in [Boston](https://web.archive.org/web/20021029000000/http://archive.wizards.com/default.asp?x=sideboard/events/ptbos02) on a team named TOGIT. But the other: Shaun Doran, Jacob Rabinowitz, Morgan Douglass, and Eli Aden, don't have large **Magic** resumes; perhaps this event will mark the breakthrough for a few of these gentlemen.
 
@@ -72,7 +72,7 @@ Of the eight, Aden was the only actual amateur, meaning the rest of them did hav
 
 The Top 8 [drafted](https://web.archive.org/web/20021029000000/http://archive.wizards.com/default.asp?x=sideboard/gpphi02/t8draft), and even though Cunningham was sitting behind another green drafter, he managed to pick up the tools needed to win. Congratulations to Jeff.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a838.jpg)
+![](https://i.ormos.uk/ca/72/ca72e4235326969dcb2abd43fc50be68d1fab2b929cbe6d45a8c470bff80bec2.jpg)
 
 With Cunningham being the only player in the Top 8 already qualified for PT Chicago, one invitation slot passed down. Bob Maher, in 9th, didn't need it, so it went to 10th-place Gab Tsang. Tsang qualified for PT Houston at [GP Cleveland](https://web.archive.org/web/20021029000000/https://magic.wizards.com/en/events/coverage/live-coverage-2002-grand-prix-cleveland) last month; it looks like he's figured out a system.
 

@@ -78,7 +78,7 @@ Its “uncounterability clause” is also very relevant, and is often a good foi
 
 ### #3: Cranial Plating
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
+[![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 
 It's not always crystal clear which is the most important card in Affinity, considering how each component complements each other so seamlessly. However, I'm going to single out [Cranial Plating](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) for being one of the top reasons that Affinity has been so popular all weekend.
 

@@ -320,7 +320,7 @@ I was pleasantly surprised to run into Zvi this past weekend at a London PTQ. I 
 
 ***BDM:** Can you give magicthegathering.com readers a preview of how the format is shaping up, in your experience? What are the forces at play in the format?* 
 
-![Umezawa's Jitte](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+![Umezawa's Jitte](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 
 **Zvi:** Jitte or not Jitte? That is the question. There are a lot of players backing white decks because they can get the most from Jitte, but I think that such decks suffer when other decks are built correctly. A complete list of decks that seem possible at this point would be White Weenie, Sligh-Style Red, Snakes, BGu Legends, Arcane Splice, Hana Kami/Soulless Revival in various forms, with a few other possibilities like the Hondens that seem like they will fall short. I'd say the smart money should be on the Snakes and Soulless Revival, with Splice in third.
 

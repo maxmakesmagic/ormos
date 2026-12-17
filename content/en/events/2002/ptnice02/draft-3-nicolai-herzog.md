@@ -90,7 +90,7 @@ render_recovery:
   - Teroh's Faithful
   occurrences: 59
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a853.jpg)
+![](https://i.ormos.uk/f2/81/f28181eb7e4669fc2efb7e4125883d65146d5738637f57024f6d233634c09e3f.jpg)
 
 Nicolai Herzog has quite the resume. The former European Champion and Norwegian Champion also has a Top 8 at Worlds under his belt, two Team Masters appearances, and was a Team Finalist last year at Worlds in Toronto. He is looking to add another Top 8 to his name at the end of today. The first step in that direction was this morning's 9am draft, and he was being fed by the Dutch Wunderkind Kamiel Cornelissen. 
 
@@ -107,7 +107,7 @@ In *Torment*, Herzog took Skywing Aven, passing Mutilate. Meanwhile, Cornelissen
 **Sideboard:** I think the pick made sense at the time, but obviously you didn't know that all that insane white was going to come. That Nomad Decoy came seventh pick...but why did you decide to go red/blue so early? You first picked Chainflinger and second picked Repel, and most players avoid that color combination.  
 **Herzog:** I wasn't trying to go red/blue, I was trying to go white/blue, splash red, or something splash Chainflinger.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a851.jpg) **Sideboard:** Right, because Chainflinger takes care of all of the problem cards.  
+![](https://i.ormos.uk/3c/bc/3cbc2f60d847eacf13b8dcb916044f1d6ca1a2287f27f38babad31a1c2d08cf4.jpg) **Sideboard:** Right, because Chainflinger takes care of all of the problem cards.  
 **Herzog:** Yes, exactly. And, the pack didn't give me much choice. It seemed like there was no other real choices. I was still hoping for a very long time to go blue/white, splash red, which somehow turned out to be the...(laughs) it turned out good! Look at this! I should win! I wasn't expecting this, like everything was going so poorly the first pack.
 
 **Sideboard:** Yeah, and everything got so much better in the second pack. You opened up Upheaval, got passed Concentrate, a really late Repel...  

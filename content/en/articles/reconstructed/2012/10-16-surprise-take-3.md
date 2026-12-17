@@ -96,7 +96,7 @@ Modern is a format full of powerful cards and diverse decks, and pinpointing an 
 
 ![Urza's Power Plant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)![Urza's Mine](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)
 
-![Urza's Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)
+![Urza's Tower](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)
 
   
 
@@ -201,7 +201,7 @@ The goal of creatures in a burn deck is to act as de facto burn spells. Creature
 
 ... And speaking of one mana [Lightning Blast](https://web.archive.org/web/20121016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Blast)s, [Goblin Guide](https://web.archive.org/web/20121016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) is as good as it gets in a burn deck. Turn one [Goblin Guide](https://web.archive.org/web/20121016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) is definitely the best thing you can do on the first turn, and multiple [Goblin Guide](https://web.archive.org/web/20121016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)s can be game ending. We're definitely going to want all four of these. 
 
-![Grim Lavamancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Lavamancer)
+![Grim Lavamancer](https://i.ormos.uk/95/ad/95adf2b8e8ce61ec8853986b91befd0cbdeac4e363ba4ff16ac8bca3c020c4dc.jpg)
 
 [Grim Lavamancer](https://web.archive.org/web/20121016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grim%2BLavamancer) hits an interesting need in burn. On one hand, repeated blasts of two damage every turn is incredible as you begin to run out of gas. On the other hand, he's not very good on offense and this deck is going to be tapping all of its mana for the first two or three turns. Drawing two [Grim Lavamancer](https://web.archive.org/web/20121016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grim%2BLavamancer)s can end up extremely poor if you don't have the spells in your graveyard to support them. 
 
@@ -215,7 +215,7 @@ First of all, as a 2/2 haste for two mana, it keeps the pressure up. Following u
 
 But what really sold me on [Ash Zealot](https://web.archive.org/web/20121016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot) was actually the first strike on top of all that. One of the most popular cards in all of Modern right now is this burn-hating fellow: 
 
-![Kitchen Finks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)
+![Kitchen Finks](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)
 
   
 
@@ -244,7 +244,7 @@ Except it's not really free. While I think this card would go well in some build
 
 Additionally, if you top deck [Needle Drop](https://web.archive.org/web/20121016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needle+Drop) late or only have it with [Bump in the Night](https://web.archive.org/web/20121016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bump+in+the+Night), it's no good. It's a cool idea – but not what I'm looking for in the fast world of Modern. 
 
-![Magma Jet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
+![Magma Jet](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)
 
 [Magma Jet](https://web.archive.org/web/20121016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) is another card that suffers from the speed issue. It used to be in Extended that I wouldn't even consider cutting [Magma Jet](https://web.archive.org/web/20121016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) because of the digging it provided. You can ship unnecessary lands to the bottom, ensuring you were only going to draw gas. 
 

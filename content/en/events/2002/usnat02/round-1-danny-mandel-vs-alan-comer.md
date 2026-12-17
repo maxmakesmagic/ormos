@@ -53,7 +53,7 @@ archive_source:
   sha256: 03086260919e41885c9a8b86dbb217bbf30f84525e9e4acea6b0894899b53025
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a991.jpg)
+![](https://i.ormos.uk/0f/70/0f70639236590e0fa5938200804a2c95817fb744aa7b6e0d381fd813375697ef.jpg)
 
 Your Move Games' Danny Mandel is running a teched-out version of Psychatog with maindeck Duresses and a few Sulfur Vents among the mana base to facilitate faster Upheavals.
 
@@ -67,7 +67,7 @@ Comer cast the Verdict on the next turn, and Mandel discarded a land and a Deep 
 
 Comer started drawing the business, getting a Concentrate and a Fact of Fiction to resolve and Gerrard's Verdicting Mandel three more times. Comer couldn't find a Desolation Angel, though, and eventually Mandel drew a Fact or Fiction of his own and netted a Nightscape Familiar and a Duress. The Duress showed Comer to be holding two Wraths and a Plague, but "no way to stop an Upheaval, unfortunately." Mandel took a Plague, but didn't deploy his Familiar.
 
-![](http://www.wizards.com/sideboard/images/usnat02/a993.jpg)
+![](https://i.ormos.uk/8b/b9/8bb901d6b51579b8a7ba24ff154c480c10fcf84299a9362b2b4bc60cf0cb1189.jpg)
 
 After many turns of saying "go," both players had seven cards in hand. Mandel attempted a Duress. Comer didn't want to give him any information, so he responded with a Dromar's Charm. Mandel Counterspelled, but comer had another charm. Mandel didn't fight any more and let comer have his turn.
 
@@ -81,7 +81,7 @@ Comer mulliganed in game 2 (he had to do so in game 1 as well), and kept hand of
 
 Comer didn't draw many goodies over the next few turns, and Mandel got out a Psychatog and a Compulsion, the combination of which looked to end Comer quickly. Comer put out a pair of Diamonds and hoped to draw some way to force his Angel through.
 
-![](http://www.wizards.com/sideboard/images/usnat02/a992.jpg)
+![](https://i.ormos.uk/9b/4a/9b4a5307279d8eaab9298ab573e578652b885f9b80de5c7f07a278c36e6c6ec3.jpg)
 
 Comer did draw back-to-back Fact or Fictions, which forced Mandel to use up all his countermagic. Mandel Duressed an Alter Reality from Comer's hand (sided in to counter a pair of Gainsays), but Comer got the kicked Desolation Angel to resolve.
 

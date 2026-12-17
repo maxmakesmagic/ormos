@@ -65,7 +65,7 @@ It has [Power](https://web.archive.org/web/20131219000000/http://archive.wizards
 
 It has... other fun cards, too!
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Elspeth%2C+Sun%27s+Champion"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Necropotence"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Elspeth%2C+Sun%27s+Champion"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence"><img alt="" src="https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -82,7 +82,7 @@ Good luck; have fun!
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Mike McArtor](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_mikemcartor.jpg)**Mike McArtor**  
+![Mike McArtor](https://i.ormos.uk/a8/00/a8004e42f8987318384cfc633ceb2317f018391e9e35cd2a330d6f9a40fa39c9.jpg)**Mike McArtor**  
 [@MKMEdits](https://twitter.com/MKMEdits)  
 [Email Mike](https://web.archive.org/web/20131219000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Mike%20McArtoramp;headline=%5BHoliday%20Cube%20is%20Live!%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20131219000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Mike%20McArtor)  

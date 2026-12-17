@@ -229,7 +229,7 @@ render_recovery:
   - Ghastly Demise
   occurrences: 2
 ---
-![](http://www.wizards.com/sideboard/images/gpmil02/905.jpg)
+![](https://i.ormos.uk/3b/08/3b08e79c01241328433c894bd53014a16da8cfadbcb8c778dd1c1227624eb05f.jpg)
 
 This is a mirror match. In fact, this is a 74-card mirror match. Dan Bridy was given a deck by Brain Kibler the day before the tournament, and they have both done well in the field, but now they are in single elimination mode, where they must win out to have a shot at the top 8.
 
@@ -239,7 +239,7 @@ Bridy casts a two mana Repulse, sending the Psychatog backs, getting in a swing 
 
 Kibler, quickly falling behind to his opponents Nightscape Familiar, taps out to reset the board with Upheaval. The Nightscape Familiar once again comes down uncontested, despite Kibler untapped land. In an attempt to find something, anything, Kibler casts a Probe without kicker, discarding land. With Kibler tapped out, Bridy summoned the Psychatog. Kibler cast a desperate Opt, and lays a Nightscape Familiar of his own, only to have it Memory Lapsed. With a large hand and graveyard, Bridy's Psychatog was lethal, and Kibler scooped, having draw 17 land.
 
-![](http://www.wizards.com/sideboard/images/gpmil02/908.jpg)
+![](https://i.ormos.uk/54/c0/54c0c6a0e5cf35f8da98022759afcbfac9e1a5d0d7b9ef63d2578f09c1abf25d.jpg)
 
 Kibler asks Bridy if he told Dan how to sideboard when he gave Bridy a deck. Both players have similar sideboards, and both bring in Lobotomy, Gainsay, and one Deep Analysis. 
 
@@ -249,7 +249,7 @@ On turn six, Kibler cast a Deep Analysis, targeting himself of course, and count
 
 When Kibler got his turn back, he led with a Nightscape Familiar, followed by a Memory Lapse on Dan's Counterspell, continued with a flashbacked Deep Analysis for one mana and finished with a Repulse on Bridy's Familiar for a total of four. A punishing turn.
 
-![](http://www.wizards.com/sideboard/images/gpmil02/907.jpg)
+![](https://i.ormos.uk/cd/86/cd868f2416a3bb27d9a8846d12608fa9b76ab9ab48b2cd211bad3afdc8f88676.jpg)
 
 All Dan could do was play a Nightscape Familiar, leaving him with two untapped lands. Kibler saw his opening and went for the throat. He attacked with the Psychatog after playing a Cephalid Collesium. Bridy chose to not block, as he felt his hand would be sufficient defence against a possible Fof. Brian did in fact have the Fof, which he cast before damage on the stack. Bridy came back with a Gainsay, and a Lapse for Kibler's Gainsay. Kibler let the Lapse resolve, activated his Cephalid Collesium, discarded three non-Gainsay cards, and cast the same Gainsay for the second time that turn. When Bridy went to count Kibler's graveyard, Kibler just shot back, "Yea, your dead."
 

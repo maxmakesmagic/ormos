@@ -59,19 +59,19 @@ Most of the time on Magic Arcana we don't show art [sketches](https://web.archiv
 
  
 
-<table><tbody><tr><td><img alt="Sketch by Anthony S. Waters" src="http://archive.wizards.com/global/images/mtgcom_arcana_726_pic1_en.jpg"><br><i>Sketch by Anthony S. Waters</i> </td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="Sketch by Anthony S. Waters" src="https://i.ormos.uk/b1/2f/b12f790e09f13182d0a7c7595ce923a33b40c17be363664e0dab17296d45c82c.jpg"><br><i>Sketch by Anthony S. Waters</i> </td>&#10;		</tr></tbody></table>
 
 Recognize this sketch? ...No?
 
  
 
-<table><tbody><tr><td><img alt="Sketch by Dana Knutson" src="http://archive.wizards.com/global/images/mtgcom_arcana_726_pic2_en.jpg"><br><i>Sketch by Dana Knutson</i> </td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="Sketch by Dana Knutson" src="https://i.ormos.uk/16/fe/16fe9ec62491cc6069de0acb7e94be2966cd994e1e799423083fe29d22130c49.jpg"><br><i>Sketch by Dana Knutson</i> </td>&#10;		</tr></tbody></table>
 
 What about this one? They're both from *Apocalypse*.
 
 In fact, they're both from the same card! (We're so clever.)
 
-[![Life/Death](http://archive.wizards.com/global/images/mtgcom_arcana_726_pic3_en.jpg)](https://web.archive.org/web/20050103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life)
+[![Life/Death](https://i.ormos.uk/99/4d/994d8b1eac6f000500f3aa90d68c03c8175d34521eb7280306c84daa537099cc.jpg)](https://web.archive.org/web/20050103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life)
 
 Here's an easier one.
 

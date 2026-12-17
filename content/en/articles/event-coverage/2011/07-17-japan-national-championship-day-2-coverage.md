@@ -147,7 +147,7 @@ He had some decent cards the rest of the way through pack two, which is no surpr
 
 [Llanowar Elves](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) , [Shock](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) , [Stampeding Rhino](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Rhino) , and [Trollhide](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trollhide) all made their way into his pile. This is all good, but it needs to be, because green and red would be in short supply in pack three.
 
-![Lightning Elemental](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Elemental)
+![Lightning Elemental](https://i.ormos.uk/44/5a/445af11e4ed9a9dd047b1bb2285d9af03b259ca40d655d4baa185e0dc8c32ed6.jpg)
 
 What he really wanted was a nice opening pack, and that's certainly what he didn't get. In the second booster he took [Lightning Elemental](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Elemental) as a third pick. Here, it was his first pick. With a weak pack second that only featured [Manic Vandal](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manic+Vandal) in red and nothing in green, he took [Gideon's Lawkeeper](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Lawkeeper) , presumably to help clear the way for his hasty 4/1s. [Incinerate](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) and [Titanic Growth](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth) are nice at three and four, but then another blank, with all the cards he wanted already gone. He took [Pacifism](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) . Does anybody splash for [Pacifism](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) and [Gideon's Lawkeeper](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Lawkeeper) ?!?
 
@@ -163,7 +163,7 @@ It sounds like a good plan. Not sure it's going to be that easy...
 
 Magic is full of cards that belong together. Take the Urzatron lands for example:
 
-![Urza's Mine](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)![Urza's Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)
+![Urza's Mine](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)![Urza's Tower](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)
 
 ![Urza's Power Plant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)
 

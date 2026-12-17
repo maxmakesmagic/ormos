@@ -49,7 +49,7 @@ render_recovery: []
   
 The last round of the first day started around half past twelve at night. Mike Pustilnik and Luis Sousa were both undefeated, and they were both looking for a perfect 7-0 record. Both of them had three byes, Sousa had actually won a Grand Prix Trial tournament to earn the byes.  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/images/155.jpg)  
+![](https://i.ormos.uk/28/96/2896b1966b50bac312e26ad6d2fc735b5c8d01ea2ed233a8ad489c6bbd16fc15.jpg)  
 Sosa won the die roll, and he wanted Pustilnik to play first. Pustilnik was quite happy with that. He cast a second turn Deepwood Drummer, a third turn Silt Crawler and a fourth turn Wild Jhovall and started the beatdown. Sousa got out a turn two Agent of Shauku and then a turn four Shield Dancer, and he also took care of the Deepwood Drummer by using a Steal Strength.  
   
 Still, the assault continued. Pustilnik played a Spur Grappler, and as Sousa didn't do anything, he dropped a Warmonger during his next turn, declared his attack phase, floated mana to make the Grappler bigger and finally activated the Monger for one. Finding himself at one life, Sousa conceded.  

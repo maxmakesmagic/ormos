@@ -111,7 +111,7 @@ Then Rubin cast [Tainted Pact](https://web.archive.org/web/20020908000000/https:
 
 In desperation, Osyp laid his last card on the table: A [Phantom Centaur](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur). Rubin, the polar opposite of Osyp cardwise, Scryed a fresh four cards into his hand, dropping to ten.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a920.jpg)
+![](https://i.ormos.uk/d2/ad/d2ad9a4e075895555568b963ae91e906b39ee26645e708aadd7dee58a127a043.jpg)
 
 It looked grim. Osyp had one card in his hand - a [Careful Study](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study), which he exchanged for a second [Phantom Centaur](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur). Knowing that this is mono-black, chances are that an Edict or another Blood would take the Centaur that was currently on the board; he had only four lands, and he'd just used one of them to [Careful Study](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study). He passed the turn.
 

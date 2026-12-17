@@ -92,7 +92,7 @@ render_recovery:
   - Thran Foundry
   occurrences: 43
 ---
-![](http://www.wizards.com/sideboard/worlds99/images/champion.jpg)  
+![](https://i.ormos.uk/0d/2e/0d2e56c3f6a6b208a625db0c8245a620dead8c91d070e5448a8c9d31f79fc325.jpg)  
 
 ### August 8, 1999: Kai Budde Becomes World Champion
 

@@ -48,7 +48,7 @@ render_recovery: []
 
 Labarre is playing a black control deck designed by the French national champion Yann Hammon. It is somewhat similar to Jon Finkel's US Nationals deck, but is improved with cards such as Phyrexian Processor and Chimeric Idol.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/180.JPG)
+![](https://i.ormos.uk/33/37/33375fcaf579a7870080e4ea77de3669915969422ca7cb908ec098f4364903d4.jpg)
 
 Konstanczer, like most top pros today, is relying on artifacts to win. He is playing a monored Wildfire deck similar to the one his teammate Kai Budde won the World Championships with last year. A major addition to the deck are Tangle Wires.
 
@@ -60,7 +60,7 @@ In the second game Labarre pitched a Yawgmoth's Will to cast a turn 2 Unmask, ta
 
 Konstanczer kept Negator from attacking for a couple of turns with Tangle Wire, then used Wildfire to remove all permanents on Labarre's side of the table.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/199.JPG)
+![](https://i.ormos.uk/3a/77/3a77fa2af9078ba1248e62de5ff37e38aaa40e3c379959d10441da6565822e3e.jpg)
 
 Labarre had plenty of lands left in his hand and was able to cast another Negator a turn after Crater Hellion entered play. He was planning to race, and would win this race once Chimeric Idol joined the Negator on his side of the table.
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Throughout its history, **Magic** has been defined by monumental clashes. It's what makes the Pro Tour so appealing. A former U.S. National Champion versus the first Japanese player to ever win a Pro Tour. Control versus agro in their most distilled forms. Even the ever-popular [Island](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s versus [Mountain](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s. These battles are \*gasp\* Epic (I'll never get tired of that gasp.)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptval07/r5fm_cheon_kuroda.jpg)*Paul Cheon and Masashiro Kuroda loom large in the feature match area.*
+![](https://i.ormos.uk/cc/99/cc99534d583aa8620541d7fe20959f5493bfad75df3f975d0a0492fc7f6bb8b2.jpg)*Paul Cheon and Masashiro Kuroda loom large in the feature match area.*
 
 In this script performance of Clash of the Titans, the part of the control-playing former American champion will be played by Paul Cheon. Paul is looking to continue his recent string of tournament successes with another strong finish here. Playing the part of the first Japanese Pro Tour winner is, surprisingly enough, the first Japanese player to win a Pro Tour—Masashiro Kuroda. Talk about a good casting director. Kuroda has been playing strong for a few years now, and he's looking to return to the Sunday stage, something he hasn't been able to do at a Pro Tour since Nagoya in 2005. But don't let that fool you. He's one of the best.
 
@@ -84,7 +84,7 @@ Paul was playing the control game to a "T." He just bided his time, drew some ca
 
  
 
-![Damnation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)
+![Damnation](https://i.ormos.uk/08/8d/088d5b345d9733384d8a905759a5ccb37ad5c482ac122eec38e7a1c010bac470.jpg)
 
 [Damnation](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation).
 

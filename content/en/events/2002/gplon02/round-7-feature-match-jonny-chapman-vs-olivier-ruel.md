@@ -75,7 +75,7 @@ render_recovery:
   - Mesmeric Fiend
   occurrences: 37
 ---
-![](https://www.wizards.com/sideboard/images/gplon02/951.jpg)
+![](https://i.ormos.uk/8d/02/8d0246420b7caf5948a8dd9a99243f90361f109b137e9be06d1b5ea59a26625c.jpg)
 
 This is a bad match up for Olivier, his Blue-Black Upheaval-Zombie deck against Jonny's mono-black deck. As soon as he sat down Ruel offered the draw as he had played a few friendly games against myself earlier in the day with the same deck and lost them all. It is possible for the black deck to draw too many anti-creature cards.
 
@@ -83,7 +83,7 @@ This is a bad match up for Olivier, his Blue-Black Upheaval-Zombie deck against 
 
 Chapman started the game with a very land heavy hand. He played a second turn Crypt Creeper and Ruel had a Zombie Infestation. After the Creeper traded for two of Olivier's cards Ruel dropped a Standstill which Chapman was forced to break with a Braids, Cabal Minion. Olivier immediately dropped another one. Olivier and Jonny both sacrificed a land a turn for a long time, until Ruel decided to make a second Zombie and start attacking. Olivier by this time had only one land in play but as Chapman was trying hard not to break Standstill he was taking a lot of damage. He had the option to play his own Infestation, which might have been the thing to do, especially when Olivier had only one land in his hand.
 
-![](https://www.wizards.com/sideboard/images/gplon02/952.jpg)
+![](https://i.ormos.uk/2c/dd/2cdd983e783f44f57ba0afa5e99467da61092bf7e34355c9cf2c5ad6bf2a1840.jpg)
 
 Jonny laid a land every turn for a while but it was no longer looking so good for him when he had to start sacrificing his land to Braids. Ruel realized this and decided to hold the Zombie tokens back for a while, since Jonny would probably block with Braids, and he was soon going to be forced to sacrifice it.
 
@@ -95,7 +95,7 @@ Jonny sideboarded in his Cabal Therapy, Buried Alive, a Filth, and a fourth Icho
 
 The Englishman decided to go first, with a good draw including Nantuko Shade, Zombie Infestation, and Buried Alive, although it only had two lands. He played the Infestation on turn two, and since discarded Filth and an Edict to make a token. When he drew his third land, he cast Buried Alive to fetch an Ichorid and two more Crypt Creepers.
 
-![](https://www.wizards.com/sideboard/images/gplon02/953.jpg)
+![](https://i.ormos.uk/aa/a3/aaa3b8c6171627ed15f71945559b669964c94845f523b90a8f1ad296933408ae.jpg)
 
 Jonny's draw also included two Cabal Therapy, and they totally wrecked Olivier as they could combo fantastically with the Ichorid. A couple of turns later Ruel had to concede as a second Buried Alive put two more Ichorids into the graveyard. During the entire game Olivier didn't cast any spells except for Chainer's Edict and a flashbacked Deep Analysis.
 

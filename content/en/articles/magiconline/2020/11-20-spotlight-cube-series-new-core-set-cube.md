@@ -137,7 +137,7 @@ Just because it's a core set cube doesn't mean it doesn't pack the same punch as
 
  
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intruder+Alarm)](https://web.archive.org/web/20201120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm)
+[![](https://i.ormos.uk/02/c6/02c69e0bc18d885f28df55a29747f835a541119185770fd81b0f1de44c0704a5.jpg)](https://web.archive.org/web/20201120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=253712)](https://web.archive.org/web/20201120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253712)
 
@@ -153,7 +153,7 @@ The *Core Set Cube* features the traditional Draft archetypes you know and love,
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Baneslayer+Angel)](https://web.archive.org/web/20201120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Persuasion)](https://web.archive.org/web/20201120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persuasion)
+[![](https://i.ormos.uk/44/1f/441fac778f886d11524528ffbdc17bae8c117847b4d95335cc7c38938e44deb3.jpg)](https://web.archive.org/web/20201120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persuasion)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aetherspouts)](https://web.archive.org/web/20201120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherspouts)
 

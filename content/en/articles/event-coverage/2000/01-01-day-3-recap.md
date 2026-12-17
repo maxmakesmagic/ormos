@@ -44,7 +44,7 @@ archive_source:
   sha256: fcc9b2591026c17c701139d72c8fe969398e8af8c3a23b5f6d126911b1bd045d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/719.jpg)*Antoine Ruel was first seed in the individual competition*
+![](https://i.ormos.uk/c1/ad/c1adab35e34d8b2db8c0e203440d6ee684c5ddfb87258aa9007e4249182a7143.jpg)*Antoine Ruel was first seed in the individual competition*
 
 Day 4 of the World Championships Competition is, for the most part, the last day of the National Team playoffs, to see which two countries are able to pull into the lead after three days of individual play and play for the championship on Sunday.
 

@@ -75,7 +75,7 @@ render_recovery:
   - Aether Burst
   occurrences: 29
 ---
-![](http://www.wizards.com/sideboard/images/gpsap02/a978.jpg)
+![](https://i.ormos.uk/87/f1/87f140d6dd69cbbdcb9d50684d9b60766a40253563f184f04e7badaba0b3d09e.jpg)
 
 Usually, Kazuyuki Momose only comes out of hibernation to play in the Team Masters. He and teammates Reiji Andou and Itaru Ishida are the famed Panzer Hunters, who have made the finals of that prestigious event twice. Today, however, his long hiatus from singles competition seems to have come to an end. He is playing green-blue threshold. His opponent, Nobuaki Shikata, is less lettered, but still has a Top 8 at Grand Prix - Hiroshima to his credit. Shikata is running blue-green Quiet Speculation, similar in design to Kai Budde's Worlds deck.
 
@@ -87,7 +87,7 @@ Shikata stole whatever hope Momose had of outracing when he dropped a fourth lan
 
 Shikata 1 - Momose 0
 
-![](http://www.wizards.com/sideboard/images/gpsap02/a977.jpg)
+![](https://i.ormos.uk/1d/61/1d61e3966470ad8e0fa64bba67dd3a761d6d417990ca06ae6da63eb11753dad0.jpg)
 
 Momose stared at a one-island hand for Game 2. It held Careful Study and Basking Rootwalla, however, so he chose to keep. The Study hit no lands, and neither did his following draw. Meanwhile Shikata busted out Mental Note, again putting Wonder where it belongs, and Wild Mongrel. Momose found Centaur Garden, and used it to make a Werebear.
 

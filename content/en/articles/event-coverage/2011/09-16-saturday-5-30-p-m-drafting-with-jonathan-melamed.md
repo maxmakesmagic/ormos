@@ -54,7 +54,7 @@ Like I say, true or not, that does sound like Paul...
 
 In any case, those words are certainly true. With three rounds done, the future National Champion still has twelve rounds of *Magic* to play before tomorrow night, so no resting on laurels after a nice start.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/jonathan%20melamed.jpg)
+![](https://i.ormos.uk/7c/2e/7c2e9868d3888052a8fa4ce04c8f83008ad02a95c3f8533df648924e2f53b9e8.jpg)
 
 *Jonathan Melamed*
 
@@ -64,7 +64,7 @@ The first pick was simple. There were a bunch of ordinary cards, and a not-at-al
 
 Pick three was [Gideon's Lawkeeper](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Lawkeeper), taken over a [Llanowar Elves](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) which would ultimately be the only copy of the Elves Melamed would see all draft. [Stave Off](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stave+Off) followed, which he later said he valued very highly, and then the first [Arachnus Web](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arachnus+Web) to compliment his rare Spider. [Griffin Sentinel](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Sentinel), [Peregrine Griffin](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peregrine+Griffin), and [Griffin Rider](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Rider) completed the goodness from pack one, although it was interesting to see how the back end of the back fell out.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/the%20test.jpg)
+![](https://i.ormos.uk/60/16/60163bb081c54c49b4b3a0eeb3ed003e2df9b50a56d66fe902258d6252a5f1ea.jpg)
 
 *The Test*
 

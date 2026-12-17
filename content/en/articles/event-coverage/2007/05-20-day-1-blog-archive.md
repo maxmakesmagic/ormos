@@ -118,13 +118,13 @@ render_recovery:
 ## Saturday, May 19: 11:08 a.m. - Dealer Talk
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/b1.jpg)*The very last Damnation on sale.*
+![](https://i.ormos.uk/bc/2a/bc2a555ecd5fdfc9efc7b6090775f048cf728f2ac08e49434b2198dfe509b8f0.jpg)*The very last Damnation on sale.*
 
 Round 1 has just begun, and players are eager to get their game in. We are preparing for a long day of Block Constructed, with nine rounds in each half of the tournament. Having three byes comes in handy, as the requisite record to make day two should be 7 wins, 2 losses.
 
 So what is everybody playing? We haven't had a closer look at the field yet, but Shane Riddington, working for Troll&Toad Europe, has the inside scoop on what sold well at the dealers' table this morning: "[Aeon Chronicler](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler), [Serrated Arrows](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serrated+Arrows) and [Sulfur Elemental](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Elemental)s are selling very well." He also reported that the card that always got the asking price, no matter how high, was [Damnation](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) - although supplies were low on site, so that may have driven the price somewhat.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/b2.jpg)*Players pour over the dealer tables looking to complete their decks before the first round begins.*
+![](https://i.ormos.uk/3c/75/3c7599428ff6ffa547a4bffd80b3b912e7ed32b957a8f4f71ddf5a06ca1ddf55.jpg)*Players pour over the dealer tables looking to complete their decks before the first round begins.*
 
 Another hot seller was [Willbender](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender). "They're going out like crazy", Shane commented. [Willbender](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender) is typically accompanied by [Vesuvan Shapeshifter](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter), so those decks seem to be around. Players were also buying [Lotus Bloom](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom)s, filling out their red-green big mana decks. Two surprise commons that sold well are [Riftwing Cloudskate](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate) and [Aven Riftwatcher](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Riftwatcher). The Riftwatcher goes in the sideboards of the control decks decks to combat both White Weenie (if it's even present in the tournament).
 
@@ -165,7 +165,7 @@ As the tournament gets underway, split into two vast green and blue zones, we ta
 *by Hanno Terbuyken*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/b3.jpg)*Rogier Maaten*
+![](https://i.ormos.uk/0f/c0/0fc0fad17ba2b405b9fa3bbb2d6bc4b88b851ab3cb07771365836847cf7eb353.jpg)*Rogier Maaten*
 
 While the players without byes are slogging through the first three rounds, the pros relax with a casual draft. Rogier Maaten from the Netherlands was watching a group of French pros playing out their draft matches and voiced his thoughts on the metagame he expected for the GP: "It's pretty hard to say, probably U/B, White Weenie and the R/G decks." Rogier also expected the R/G pilots to get more creative with their big mana decks than just copying a list off the PT Yokohama results, and not much carbon copying overall: "The decks here will be different from those at the Pro Tour." His deck is an adaptation of a list that Kenji Tsumura - who is also here - sent to him.
 
@@ -184,7 +184,7 @@ Reigning Rookie of the Year and PT Yokohama T8 finisher Sebastian Thaler had a d
 *by Hanno Terbuyken*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/b4.jpg)*Podcaster Rich Hagon interviewing JSS champ Morgane Kelterbaum.*
+![](https://i.ormos.uk/f1/97/f19752c076d247dfa64177a614cac548cd89768455a5bddf097f091d576349f0.jpg)*Podcaster Rich Hagon interviewing JSS champ Morgane Kelterbaum.*
 
 The European pro circuit has a new mainstay: Her name is Morgane Kelterbaum, 13 years old. Morgane had won the Junior Super Series in Geneva, and she's here to prove she can play **Magic**. Her deck of choice is White Weenie, something most pros eschew, and it has carried her to a 2-1 record so far. We'll see how the youngest female competitor in the GP fares before the cut and if she makes her first day 2 appearance. Meanwhile, the pros are about to enter the tournament. Next stop: Feature match area!
 
@@ -198,7 +198,7 @@ The European pro circuit has a new mainstay: Her name is Morgane Kelterbaum, 13 
 
 ### Game 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/eric_ledonge.jpg)*Will I kill you now? Eric Le Donge wants to take out his level 6 opponent.*
+![](https://i.ormos.uk/a3/7c/a37c4431d5c5608a1099ea6ef9f860a974ac819de2389a34ef7e4225d1d5c3c8.jpg)*Will I kill you now? Eric Le Donge wants to take out his level 6 opponent.*
 
 Play the game, see the world, they say. Shuuhei certainly has been doing that, going to almost every GP possible with his partner in crime Kenji Tsumura, and here he was in Strasbourg, facing his first match of the day. Winning the die roll made an easy choice for the level-6-pro, who played first. His opponent Eric Le Donge already had one match under his belt after two byes.
 
@@ -212,7 +212,7 @@ The Japanese pro was now tasked with not losing his first round of the tournamen
 
 Shuuhei chose to play first again. No mulligans, and the Japanese player started off with an [Island](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). having UU up when Le Donge went for his first play, a Scryb Sprite. The Frenchman saw the danger of letting the control deck develop, but his [Primal Forcemage](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Forcemage) was met by [Cancel](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel), and Shuuhei's guard was up when he filled his hand with a main-phase [Careful Consideration](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration). Discarding two [Island](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s showed that his hand was either full of business, or full of superfluous mana.
 
-![Primal Forcemage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Primal+Forcemage)
+![Primal Forcemage](https://i.ormos.uk/f2/e9/f2e9d88ab1a6ba35374e469af8b6b7a5c9883258cf9fd27de3829cf28b8623a4.jpg)
 
 Tapped out, Shuuhei had to let the second [Primal Forcemage](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Forcemage) through and went for yet another main-phase Consideration, discarding Urborg and [Prismatic Lens](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Lens). Again tapped out, Le Donge saw his chance, played double [Uktabi Drake](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Drake), slapped down [Might of Old Krosa](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Old+Krosa) and swung in for 17, taking Shuuhei to one lonely life. [Tendrils of Corruption](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption) fueled by Urborg brought the Japanese out of lethal range, [Temporal Isolation](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Isolation) off a single [Plains](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) incapacitated Le Donge's left-over Drake (the other one didn't survive the echo), and [Serrated Arrows](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serrated+Arrows) took out [Scryb Ranger](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Ranger).
 
@@ -224,7 +224,7 @@ Eric Le Donge 1 - 1 Shuuhei Nakamura
 
 ### Game 3
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/shuuhei_nakamura.jpg)*The Japanese road warrior on the defense.*
+![](https://i.ormos.uk/af/e9/afe984855b84f530287a1fb304f135f78f52cfae621f4988d2a1aacaf39caf26.jpg)*The Japanese road warrior on the defense.*
 
 Le Donge shook his head. "Nice comeback, from one life", he complimented Shuuhei, but he clearly was unhappy about that turn of events. He would have to hit hard and fast in the decider. Playing first would help there, and confidently, Le Donge kept his opening seven, just as his opponent did.
 
@@ -243,7 +243,7 @@ After the match, an unhappy Shuuhei presented his sideboard options. [Disenchant
 *by Hanno Terbuyken*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/van_medevoort.jpg)*A multitude of morphs meant mere misery for Robert van Medevoort.*
+![](https://i.ormos.uk/83/67/836740b2efff2e233b40c40b761253d96feeaa48ba04350bed4ae594e3dd1e93.jpg)*A multitude of morphs meant mere misery for Robert van Medevoort.*
 
 It was Japanese superstar Kenji Tsumura versus Robert van Medevoort, 2nd place finisher at the 2006 Dutch Nationals, in a matchup of the control decks. The weapon of choice for many pros today is the blue-black Teferi shell, although some have struck Teferi from the roster altogether, fearing too many [Word of Seizing](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Word+of+Seizing)s and opposing Teferis.
 
@@ -255,7 +255,7 @@ Five cards in Kenji's hand matched by six cards for Robert promised action. Van 
 
 It was Kenji's turn to act, and he refilled his hand with [Careful Consideration](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration). The next Totem attack took the Japanese to 13. When Kenji went to take counters off his storage land at the end of Medevoort's turn, the Dutchman responded with Teferi. Kenji had [Dismal Failure](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismal+Failure), stopping Medevoorts shenanigans, and dispatched a Shapeshifter and [Dreadship Reef](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadship+Reef) out of the Dutchman's hand with [Haunting Hymn](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Hymn). Suddenly, Medevoorts card advantage was gone, and Kenji suspended [Aeon Chronicler](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler) with one counter.
 
-![Careful Consideration](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Careful+Consideration)
+![Careful Consideration](https://i.ormos.uk/61/db/61dbacf17896d08de423f3dfcd9eec632eda25af311a78de125d4bc0e3f57660.jpg)
 
 Medevoort saw his only hope in action, chunked in with the Totem, taking Kenji to 3. But now the Chronicler was in play, seven cards in Kenji's hand, and Medevoort sensed problems looming. Kenji kept his hand at seven and flashed a Teferi into play at the end of Medevoort's next turn. The Dutch [Cancel](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)led, only to have it [Cancel](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)led back. Medevoort needed to get some play in and baited with a Morph. Kenji took it, expanded another [Cancel](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel), and Medevoort tried [Damnation](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation). But no, Kenji tapped out, showing [Draining Whelk](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk), and while Medevoort could now cover the [Aeon Chronicler](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler) in [Strangling Soot](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot), the game was over.
 
@@ -267,7 +267,7 @@ Van Medevoort chose to play, and both players had identical [Terramorphic Expans
 
 Yet another Morph from Medevoort, and both players [Cancel](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)led. The players were now trading piece for piece, the match resembling a chess match. Kenji searched for [Sudden Death](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Death) with Teachings to dispatch the Morph (a [Vesuvan Shapeshifter](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter)). Robert had [Damnation](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) and his fourth Morph ([Willbender](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)) this game. Kenji had a [Damnation](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) of his own to kill it.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/kenji_tsumura.jpg)*Winner, winner, chicken dinner: Kenji Tsumura pecking at the board, counting Robert's lands.*
+![](https://i.ormos.uk/b7/57/b7570709130acfc592e63a687d378b62dbb3fcefef6a7cadca6313a45c2e3f72.jpg)*Winner, winner, chicken dinner: Kenji Tsumura pecking at the board, counting Robert's lands.*
 
 [Careful Consideration](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration) from Medevoort brought a small frown to Kenji's face. Robert had his fifth Morph ([Willbender](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)), which stuck only for a second, because Kenji had [Damnation](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) after searching out [Cancel](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) with [Mystical Teachings](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings).
 
@@ -284,7 +284,7 @@ Robert van Medevoort 0 - 2 Kenji Tsumura
 *by Hanno Terbuyken*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/b5.jpg)
+![](https://i.ormos.uk/37/95/3795743235a4becde46c532942400f30b01fa6ad3595b6b2a4af6b88f1f6cbbe.jpg)
 
 What in all the worlds has happened to Aaron Brackmann that he had to put on a frown this massive? Well... he is playing a mono-red aggro deck, and his opponent had two [Jedit's Dragoons](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jedit%27s+Dragoons) in play. When that opponent unmorphed [Vesuvan Shapeshifter](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter) to copy a Dragoons, gaining another 4 life in the process, Aaron put on the face seen in the picture. He still won the match.
 
@@ -309,7 +309,7 @@ We're past the halfway mark here in France, and all the Pros are (mostly) showin
 *by Hanno Terbuyken*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/blue_top20.jpg)*A look at the blue top tables - on table 8, Gabriel Nassif (FRA) is battling Dimitri Reinderman (NLD).*
+![](https://i.ormos.uk/97/3d/973d704e0d0933b800a97206be88c13e2b4bb8dc0c3b037bfbc0646e378e7ff7.jpg)*A look at the blue top tables - on table 8, Gabriel Nassif (FRA) is battling Dimitri Reinderman (NLD).*
 
 A 1140-man tournament is not easy to cover because there are so many people in the room. It's easy to miss developments in the blue half while looking for stories among the green tables. To get a better sense of what exactly was going on, and how predictions of the pros hold up, I tallied the top tables of each half.
 
@@ -326,7 +326,7 @@ R/G/(x) - 10
  U/R Gargadon - 1  
  R/W Blink - 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/tomoharu_saito.jpg)*Tomoharu Saito also sports a base blue-black control deck.*
+![](https://i.ormos.uk/72/7d/727d5f451710ba289893e102bba7d2f513788daf424043b8239af13ac8cedada.jpg)*Tomoharu Saito also sports a base blue-black control deck.*
 
 The U/B decks with splash were mostly piloted by known pros. Frank Karsten (currently undefeated) has a copy in his hands, as do Kenji Tsumura, Gabriel Nassif, Tiago Chan, Tomoharu Saito and Pierre Canali, just to name a few.
 
@@ -351,7 +351,7 @@ As the day wears on, and more big names fall by the wayside, each match becomes 
 *by Hanno Terbuyken*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/tiago_chan.jpg)*Tiago Chan*
+![](https://i.ormos.uk/b7/0f/b70fd9a19d35eb0dbec844ee5e354f172b42f1bf3e7b3d6f0b326b2bb7666b89.jpg)*Tiago Chan*
 
 Local matador Nicolas had come into this match with a clean record of 7-0, and a win or draw here would put him through to day 2 and in a good spot to start a run at the top 8 tomorrow. Portugal's level 6 Tiago Chan started the match with 19 points, needing a win here to get above to the coveted 21 points, which were the minimum points to advance into day 2, and not even a safe bet at that.
 
@@ -361,7 +361,7 @@ Nicolas headed off with [Wall of Roots](https://web.archive.org/web/200705200000
 
 Tiago brought the Chronicler into play, and the currently 6/6 went on offense. Nicolas' [Wall of Roots](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) bit the dust. Tiago had the upper on cards and threats, strengthening his position with Urborg and [Mystical Teachings](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) for the inevitable [Tendrils of Corruption](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption), taking out the second morph. That was [Fathom Seer](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Seer), but Nicolas declined to unmorph it, rather using his two [Island](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s to cast [Riftwing Cloudskate](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate). That sent the Chronicler back to Tiago's hand.
 
-![Draining Whelk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draining+Whelk)
+![Draining Whelk](https://i.ormos.uk/47/e0/47e0a76857a3588590bfc438c2d963e555296c679172095e3d739a5dbf71377f.jpg)
 
 The Portugese was still drawing extra cards off his [Shadowmage Infiltrator](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator) and added a second one to his small army. He had enough gas to [Cancel](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) an attempted morph ([Willbender](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)) from Nicolas and looked confident to win the first game of the match.
 
@@ -373,7 +373,7 @@ Tiago Chan 1 - 0 Nicolas Kientzler
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/nicolas_kientzler.jpg)*Nicolas Kientzler*
+![](https://i.ormos.uk/b8/5a/b85a43a39bc828b32af37ba929ccd2c032175cc1355c4607076778e789399c37.jpg)*Nicolas Kientzler*
 
 28 minutes were left on the clock, and Tiago clearly worried about another draw. At 6-0-1, another draw would put him on the bubble in the last round of the day. Things were not looking good for the Portugese when he mulliganed his first hand of seven away. The six were not quite to his liking, as Tiago furrowed his brow, but being on the draw, he kept nonetheless. Nicolas began the dance with two [Riptide Pilferer](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Pilferer)s, one of which fell victim to Tiago's [Strangling Soot](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot). Still, the discarder had gotten [Mystical Teachings](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) and [Tendrils of Corruption](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption) out of Tiago's hand, and a second copy of Tendrils to kill it was foiled by [Mystic Snake](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) from Nicolas.
 
@@ -383,7 +383,7 @@ Tiago Chan 1 - 1 Nicolas Kientzler
 
 ### Game 3
 
-![Terramorphic Expanse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
+![Terramorphic Expanse](https://i.ormos.uk/0b/57/0b57301b6f917ace9b39c054a7e00b182e1157ae93b3130281f0e3e5d15c6b53.jpg)
 
 The fates hit Tiago full in the front teeth in game 3, when he looked at his opening seven, frowned and dropped three copies [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth) on the table. His next six were acceptable, and Tiago kicked into gear with [Terramorphic Expanse](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse). Five minutes were left on the clock, and while Nicolas could certainly live with a draw, Tiago had to try and get the job done to avoid a nerve-wracking final round of day 1.
 
@@ -393,7 +393,7 @@ The Portugese was a little upset, and then the Chronicler got Sanpbacked to his 
 
 Next play was yet another morph from Nicolas, which Tiago wanted to cover in [Strangling Soot](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot). Nicolas' response: [Sulfur Elemental](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Elemental), and unmorphing [Fathom Seer](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Seer), for cards this time. Tiago's Tendrils got [Cancel](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)ed, the Elemental threatened to take him down, but Tiago had another Tendrils, gaining six life and going back to 15. In a flurry of activity, Tiago [Cancel](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)ed Nicolas' [Riptide Pilferer](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Pilferer) and then played [Vampiric Sliver](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Sliver) to finish the match, if possible.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/the_match.jpg)*Tiago Chan (left) went to full time and more to grab a much-needed victory.*
+![](https://i.ormos.uk/44/ed/44ede1826d318f875f3f639345519168c58307381db49e8cdcccb3e9e43bdf46.jpg)*Tiago Chan (left) went to full time and more to grab a much-needed victory.*
 
 Nicolas had yet another morph to block with when time was called. Seven extra turns would determine the outcome of the match, seven, because under the new tournament rules, a warning doesn't give extra time to a match, but two additional extra turns. With three cards in hand, Tiago started the first extra turn. His attack with the big Sliver was met by an unmorphing [Vesuvan Shapeshifter](https://web.archive.org/web/20070520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter), blocking and killing the big guy.
 
@@ -422,7 +422,7 @@ An epic day here in Strasbourg has come to a close, and 128 players are left sta
 *by Hanno Terbuyken*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/match.jpg)*Spectators could watch Antoine Ruel kick out Kenji Tsumura in the feature match area.*
+![](https://i.ormos.uk/d4/5f/d45f1fc6a65dabd76934fce8141841555e176db880037618b1a763f5cc80aac3.jpg)*Spectators could watch Antoine Ruel kick out Kenji Tsumura in the feature match area.*
 
 The last round is over, and what a round it was! Good and bad, tears and laughter, only as far away as the next table. Threading my way through the packed aisles full of spectators, I encountered a couple of pros players. Jelger Wiegersma was the first to finish his match, earning himself a 2-0 win and 21 points, landing square in the middle of the day 2 pack on 24th place in the green half of GP Strasbourg. Rogier Maaten had 22 points after his 2-0 win, also in day 2.
 
@@ -430,7 +430,7 @@ The Japanese contingent had bad and good news to digest. Bad news first for the 
 
 A pro we haven't featured all day was Arnost Zidek, who made day 2 with a 2-0 win over Stu Shinkins. "This is the fourth time we had to play against each other for day 2," commented Zidek. The English had to take heavy beatings, as Stuart Wright also did not make day 2. He walked past with a look of utter misery on his face, mumbling "I screwed up", before he disappeared into the gloom of his distress. Also out was Raphael Levy, who lost his last round but shrugged it off. The man has been on a run recently, and everybody's streak peters out eventually. "It's fine, no problem," he said while watching Vincent Lemoine lose against Shouta Yasooka.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpstra07/nassif.jpg)*Gabriel Nassif has his work cut out for tomorrow, but on 23 points, he still has a chance to top 8.*
+![](https://i.ormos.uk/ae/99/ae99219f41130201a83b0bd7a81e19b59a0fc02144c672d360b1a3cf3c3d62c4.jpg)*Gabriel Nassif has his work cut out for tomorrow, but on 23 points, he still has a chance to top 8.*
 
 On the German side of things, PT Kobe winner Jan-Moritz Merkel celebrated a 2-0 win and his first GP day 2 ever, having won four matches in a row. Simon Görtzen secured a day 2 spot with a 2-0 success, saying "thanks to Aaron Brackmann, who built my deck." Wesimo Al-Bacha finished rount 9 with 2-1, rising to a 7-2 total and 33rd place in the blue bracket.
 

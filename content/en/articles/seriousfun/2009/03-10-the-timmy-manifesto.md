@@ -87,7 +87,7 @@ Timmy, for those of who you aren't aware, is one of the "psychographic" profiles
 
 You can probably see that there's some overlap between the three psychographics. You can enjoy the experience of winning, or express yourself in a way that makes for awesome stories. You can customize and maximize, or (less frequently) maximize and optimize. Nearly everyone has elements of all three psychographics, but for most people, one is clearly dominant. This isn't always true; plenty of people score as two of the psychographics on Rosewater's test, and some rarities—such as myself—register as all three.
 
-![](http://wizards.com//mtg/images/daily/sf/sf29_notepad.jpg)  
+![](https://i.ormos.uk/05/2a/052a86202fa76dbd57d22ba2b0754d387990c3e97ae6e89d5a3550c6607ec6b6.jpg)  
 
 Years ago, I tested as a Timmy / Spike / Johnny, in that order, and while I think Johnny has probably overtaken Spike for the number two slot, Timmy is still firmly number one. 
 
@@ -101,7 +101,7 @@ Let's take a look at who Timmy is.
 
 You might want to start by reading Mark Rosewater's [Timmy, Johnny, and Spike Revisted](https://web.archive.org/web/20090310000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr220) if you haven't, or haven't in a while (even if the test is getting a little dated these days), and I'd also recommend [his Timmy Week article](https://web.archive.org/web/20090310000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/29) from Monday. I'm giving you the short version, but if you find yourself having any questions about who exactly Timmy is, I direct you to Mark.
 
-![](http://wizards.com//mtg/images/daily/sf/sf29_balanceOfPower.jpg)
+![](https://i.ormos.uk/29/35/29353ea2baa715405a24cf9d66480d45fcf2c8491822af4b9335564482cdef4c.jpg)
 
 To summarize: Timmies play to have fun: "to experience something," as Mark puts it. What they want to experience varies widely—in fact, Mark has said that Timmies as a group are much more diverse than the other two psychographics, so it's hard to talk about "what Timmy wants." But the defining feature of Timmy is that whatever he wants, he will choose cards and decks based on these preferences—based on *what he likes*. This doesn't mean that Timmy doesn't care about winning, or isn't capable of judging power level; he just cares about other things more.
 
@@ -115,23 +115,23 @@ Mark divides Timmies into four main types: power gamers, social gamers, diversit
 
 There is a lot more to Timmy than huge plays and giant monsters. That said, power gamers are all about huge plays and giant monsters. They want the biggest, the dumbest, the craziest, and the coolest. They want dragons. They want Ultimatums. They want three planeswalker ultimates to go off in one turn.
 
-![](http://wizards.com//mtg/images/daily/sf/sf29_planeswalkerUltimates.jpg)  
+![](https://i.ormos.uk/a1/08/a108b69dd4964afcd587e45860363439affdcd8e6ca1b3713235a34b3ecc9863.jpg)  
 
 Jamie Wakefield, who played a [Natural Order](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Order) / [Verdant Force](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force) deck called Secret Force in high-level tournaments for years despite the fact that it was really never the most powerful option, is a power gamer. So is [Hellkite Overlord](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellkite+Overlord) from my article [The Dragons](https://web.archive.org/web/20090310000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/15) (who slammed a [Vulturous Zombie](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie) into play with [Dramatic Entrance](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dramatic+Entrance) with [Traumatize](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traumatize) on the stack), as is pretty much anybody who opened [Progenitus](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus) at the Prerelease and *just had to play it*.
 
-![](http://wizards.com//mtg/images/daily/sf/sf29_3CardsAcross.jpg)  
+![](https://i.ormos.uk/5a/7b/5a7b161f7ee4fe7cc5bb773fc09a06a4d14b6e6da6b8c7755c09336d79198707.jpg)  
 
 *   **Social Gamers**
 
 These are the folks who play primarily to hang out with friends and be part of a community of **Magic** players. Social gamers are likely to have weekly scheduled **Magic** games (sometimes multiple weekly games with different groups). As a rule, they don't like cards, decks, or strategies that keep other players from having a good time, and they're less concerned with winning than with having fun with a group of friends.
 
-![](http://wizards.com//mtg/images/daily/sf/sf29_champDragonCross.jpg)  
+![](https://i.ormos.uk/73/d7/73d7e56b3f4888ae8c79f1292ad9200218a6b5337421593f87edbc1378bad2b9.jpg)  
 
 When I think about social gamers, I immediately think of my friend Carol, who looked at me like I was crazy when I started telling her about her deck's mana curve. She didn't care—she just wanted a deck that she could play without much effort while she chatted with her **Magic** buddies. That's an extreme, of course. The [Elvish Champion](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Champion) from my article [Elf Help](https://web.archive.org/web/20090310000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/sf8) is a classic social gamer (it's almost like I did that on purpose!), as is [Broodmate Dragon](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon) from The Dragons.
 
 *   **Diversity Gamers**
 
-![](http://wizards.com//mtg/images/daily/sf/sf29_yourGeneralHere.jpg)
+![](https://i.ormos.uk/f4/b7/f4b788bd61c59adfa114d288f490c173299bb0739a46b791e664b6b58e35ec70.jpg)
 
 These folks want every game to be different and value the fact that **Magic** is huge and ever-changing. They'll seek out different decks, different formats, and different people to play with, and they're often drawn to Singleton and/or big deck formats. They love set release time even more than most, because of the promise of new cards and strategies. 
 
@@ -145,7 +145,7 @@ The biggest adrenalin gamer I know is Director of **Magic** Ramp;D Aaron Forsyth
 
 "This is terrible," he said, setting aside the greedy splash and shaking his head in disgust.
 
-![](http://wizards.com//mtg/images/daily/sf/sf29_aaronHand.jpg)  
+![](https://i.ormos.uk/99/94/99944267922a629cf5826d70e573b2274135ee551a592a8e390d14e4087d7012.jpg)  
 
 I thought back to all the times I'd seen him play thoroughly improbable draft decks, peering quizzically at each card he drew before cackling, casting some ridiculous spell in a color I didn't even think he was playing, and smashing me, again. His "beautiful" aggro deck was never going to do that—it was going to play pretty much the same way every game.
 
@@ -157,7 +157,7 @@ Despite the fact that Timmy is probably the most common psychographic, it's also
 
 You've probably heard the stereotypes I'm talking about, whether you knew it or not. Timmy is a "little kid." [Plated Slagwurm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Slagwurm) is "a big dumb Timmy creature." Timmy "plays bad decks" with 80 cards and 20 lands and one-ofs because he "doesn't know any better." Sound familiar?
 
-![](http://wizards.com//mtg/images/daily/sf/sf29_funGraph.jpg)
+![](https://i.ormos.uk/29/9e/299e01b718e26bfde826d7f36a41d4cd6d99cf904998634cc2060c270f0f9156.jpg)
 
 The roots of this prejudice are pretty easy to see. Timmy doesn't really care about optimizing mana curves or managing resources or squeezing every possible ounce of advantage out of every play. Now, note that I say "optimizing"—plenty of Timmies *think* about mana curves, but once getting the curve right becomes less fun than playing the deck as is, Timmy's shuffling it up.
 
@@ -179,7 +179,7 @@ I don't need to tell you that, of course. If you're a Timmy, you already know. A
 
 Taking Back Timmy
 
-![](http://wizards.com//mtg/images/daily/sf/sf29_kellyAsTimmy.jpg)  
+![](https://i.ormos.uk/98/7f/987f2e85146453eb3952ef19cf799cd8f25a06296e5e11e91118a916d97435ef.jpg)  
 
 I have a humble proposal for all you Timmies out there: Let's take Timmy back from the stereotypes and misconceptions. Let's be proud of who we are and why we play.
 

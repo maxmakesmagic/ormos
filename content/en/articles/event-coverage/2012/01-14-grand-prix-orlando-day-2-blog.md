@@ -251,7 +251,7 @@ PV 1 – Thompson 0
 
 Thompson again chose to play first – apparently the sideboard didn't change the nature of the match – and PV threw back his initial hand for a better six.
 
-![Merfolk Looter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)
+![Merfolk Looter](https://i.ormos.uk/36/c9/36c92bca6d3cb3d2a8a42540a8538ba6eebc849741f9b62fb3b3ddb73a8ff3f8.jpg)
 
 Thompson [Ponder](https://web.archive.org/web/20120114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)ed his first turn, ultimately leaving the cards on top after some thought. PV, naturally, also had a one-drop cantrip, but sought information with his. [Gitaxian Probe](https://web.archive.org/web/20120114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) revealed a very spicy hand from Thompson, with [Runechanter's Pike](https://web.archive.org/web/20120114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runechanter%27s+Pike), [Invisible Stalker](https://web.archive.org/web/20120114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker), [Snapcaster Mage](https://web.archive.org/web/20120114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), [Delver of Secrets](https://web.archive.org/web/20120114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets), [Inkmoth Nexus](https://web.archive.org/web/20120114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) and [Phantasmal Image](https://web.archive.org/web/20120114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image).
 

@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/697.jpg)
+![](https://i.ormos.uk/60/f7/60f7a5f62790217531082e5c216a46c396a760db4e0cee334c74c67916b2880d.jpg)
 
 Kai Budde came to 2000 Pro Tour Chicago directly after making Top 4 in Grand Prix Florence. But in between, he managed to wash his favorite gray striped sweater so that he could bring it to Chicago as well. "It worked in Italy and it worked here," Kai smiles, on the roll again after a year with rather mediocre results. 
 

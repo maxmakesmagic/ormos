@@ -60,10 +60,10 @@ First up this weekend is *Magic 2014* Team Sealed Deck. In this format, teams ar
 
 For example, in last year's Finals, Chinese Taipei was able to win two of their matches before the third finished, giving them the win before they finished the third match. If Gabriel Nieves had managed to defeat Yu Min Yang in the second match, however, it would have tied the team match at one individual match apiece, forcing Tzu-Ching Kuo and Jorge Iramain to finish their individual match to determine the winning team.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc13/chinesetaipei.jpg)  
+![](https://i.ormos.uk/9e/a4/9ea40456d8ede92d825b70dc8100e90768fc038b1f3622c7cd5e0f79d714f1cc.jpg)  
 *Chinese Taipei won the first World *Magic* Cup last year. With the standards now set, Tzu-Ching Kuo and his teammates have a title to keep in their region!*  
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc13/taipei2013.jpg)
+![](https://i.ormos.uk/5b/8d/5b8d880eb6d38ab06ea70a2320c0a13c28f0bbe87b3820d9ff584023a6cab97e.jpg)
 
 Team Sealed Deck is a very different sort of Limited beast than most players are used to. Imagine any Sealed Deck you've ever built. When building an individual Sealed Deck, you get half of the cards given out to teams. This means that there are twice the number of [Doom Blade](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)s, [Act of Treason](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason)s, and [Banisher Priest](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banisher+Priest)s to build with in Team Sealed. There are twice as many [Shock](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s to think about in the red decks, and twice the [Rootwalla](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootwalla)s making combat tough for you. As such, decks don't really tend to resemble the typical Sealed Decks you're used to seeing. They are much closer to the best draft decks you've ever seen in your life, much closer to Constructed decks than anything. Understanding this jump in power level is the first step to understanding Team Sealed Deck.
 

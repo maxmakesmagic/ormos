@@ -54,7 +54,7 @@ render_recovery: []
 ---
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/883.jpg)
+![](https://i.ormos.uk/1e/98/1e98b34e701b85c9f08b2ef68b228712bb799f4989fd5a78dc9e7f6d504d81bf.jpg)
 
 Oberbek got a fast start in this first game, with a second turn Nightscape Familair accelerating him into a third turn Fact or Fiction. Mattias didn't seem best pleased to see a Void, and put that into a pile, with two lands and two Fire/Ice in the other pile. Oberbek took the Void and attacked with his Familiar, Kettil not blocking with his Lynx.
 
@@ -70,7 +70,7 @@ Mattias sideboarded in Gainsay, Lobotomy, and Phyrexian Arena, removing some Pro
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/882.jpg)
+![](https://i.ormos.uk/18/81/1881c49fe64099ea7616ac15d7ca7c177a919622a99a68387aaa5ba65dc9d189.jpg)
 
 Mattias mulliganned in game two, and neither player cast a spell until turn four, when Kettil Dromar's Charmed a Fact or Fiction. Przemek then cast another Fact or Fiction in his main phase, netting him two lands and a Nightscape Familiar, and used the mana acceleration from the Familiars once again to Lobotomize Mattias for his Desolation Angels.
 

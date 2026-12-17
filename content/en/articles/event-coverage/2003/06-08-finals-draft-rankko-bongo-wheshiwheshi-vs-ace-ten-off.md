@@ -44,7 +44,7 @@ archive_source:
   sha256: d51c40f394dd113a550fd65c85606b22b82a32e356b63649672131d75abec0eb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpams03/a861.jpg)
+![](https://i.ormos.uk/fc/e9/fce95dc5c1f9c178a8e742823253d690db52c48538a5e710b2ac35f76c8955e4.jpg)
 
 Both of these teams had two Americans and a European. RBW have south Americans Jose Barbero and Carlos Romao and Frenchman Wilfried Ranque. Ace Ten off have US players Jon Finkel, and Eric Froehlich and Dutchman Kamiel Cornelissen. Both teams only lost one match all weekend so far. RBW were beaten by Boys of Summer, and Ace Ten off were slightly outkicked by French amateurs R21 managers.
 
@@ -54,7 +54,7 @@ Eric's Black-white deck is helped significantly by everyone's favorite Gorgon, [
 
 With this in mind he tried to make his deck as quick as possible. He has two [Noxious Ghoul](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Ghoul)s and two [Vengeful Dead](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Dead)s to support a decent Zombie Tribe. Strangely Eric took [Zealous Inquisitor](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Inquisitor) over [Consumptive Goo](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consumptive+Goo) allowing Barbero to grab the Goo. This seems like it ought to be quite a powerful card in the matchup, as Eric has no removal apart from [Visara](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpams03/a862.jpg)**Prediction:** Jose Barbero wins
+![](https://i.ormos.uk/c0/08/c008f90100dc69ab637b82e4e7431258ca80562e76ffad2b9b3221ade8125944.jpg)**Prediction:** Jose Barbero wins
 
 **Kamiel Cornelissen versus Wilfried Ranque**
 
@@ -64,7 +64,7 @@ His bombs include [Timberwatch Elf](https://web.archive.org/web/20030608000000/h
 
 **Prediction:** Kamiel Cornelissen wins
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpams03/a863.jpg)
+![](https://i.ormos.uk/7c/e1/7ce190c71df33b89770e3aac9cc6ac41c5a6c4abed4e424e807fcc2c57e6a623.jpg)
 
 Jon Finkel's red-green deck looks very good. He started the draft with a [Venomspout Brackus](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venomspout+Brackus) as his first pick, and continued to draft beast throughout. Since he knew he was playing Carlos' virtually mono-white deck, he didn't draft as much fat as red-green usually plays. In *Scourge* he picked up two [Goblin Brigand](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Brigand)s over better cards overall, showing that he intended to go for speed. Like Wilfried, he also has a [Timberwatch Elf](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf). Other cards of note are [Skirk Marauder](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Marauder), [Extra Arms](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extra+Arms), and [Hundroog](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundroog)!
 

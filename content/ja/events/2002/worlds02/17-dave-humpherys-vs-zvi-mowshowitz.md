@@ -213,7 +213,7 @@ render_recovery:
   - Upheaval
   occurrences: 2
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a725.jpg">&#10;        <i>YMG's Mirror Match</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/24/73/24739002e7f85c7e1a81053e25bc980d739bef1c3cafc861f7555b49d0549c2b.jpg">&#10;        <i>YMG's Mirror Match</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　3 日間 18 ラウンド。トライアスロンにもたとえられる過酷な三日間がもうすぐ終わろうとしている。失意に打ちひしがれながら途中棄権したプレイヤーの姿もちらほらとあらわれてきたという中で、トップ 8 入りのチャンスをかけて Your Move Games に所属する二人のプレイヤーのミラーマッチがフューチャーされた。
 
@@ -247,7 +247,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a724.jpg">&#10;        <i>New YMG member Zvi Mowshowitz</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/6b/52/6b52075de1cac221fe35406cf2d564335e41c5fbbe8dfedd4d02a2c6efc8e5d2.jpg">&#10;        <i>New YMG member Zvi Mowshowitz</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　《入念な研究/Careful Study》で 2 枚の《不可思議/Wonder》を墓地に送りこむ先手 Zvi 。Hunpherys が《野生の雑種犬/Wild Mongrel》2 体に《日を浴びるルートワラ/Basking Rootwalla》と展開して対抗すると、Zvi も《幻影のケンタウロス/Phantom Centaur》召喚で応じる。
 
@@ -263,7 +263,7 @@ render_recovery:
 
 **Game 3** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a726.jpg">&#10;        <i>YMG きっての知性派、Dave Humpherys</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/65/82/65828278a11ea4a7365f86506ad558910715579b0d6b65027cf2fae1181b47ac.jpg">&#10;        <i>YMG きっての知性派、Dave Humpherys</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　Humpherys 、ここでエンジン全開。
 

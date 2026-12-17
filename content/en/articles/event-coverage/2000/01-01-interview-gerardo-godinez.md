@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/764.jpg)
+![](https://i.ormos.uk/0c/e9/0ce984ab76e6f1f38529f8d21dbd5594f5e76597328da408fdb9b1fe3d0bbbbe.jpg)
 
 Gerardo Godinez from Neza, Mexico was a rather unknown name for most Magic players until he got an invitation to play in the 2000 Magic Invitational. However, he has been one of Mexico's finest players for a long time, and 2000 Pro Tour Chicago is his 15th Pro Tour. "People still don't recognize me," Godinez smiles. "They sit down and think 'oh, it's a Mexican; he must be a scrub.' But I like that. They get overconfident and I win, and they can't believe that they lost to me." 
 

@@ -79,7 +79,7 @@ archive_source:
   sha256: 7621cb261d0f1185830c2f0e12214e5c539e989cd432f222a037f15508da6981
 render_recovery: []
 ---
-![Grinding Station](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinding+Station)
+![Grinding Station](https://i.ormos.uk/79/6c/796c049add1273fb0062bc17dc4c8f7f011b23cefb0bd49cb852171bcb8cd26e.jpg)
 
 The four *Fifth Dawn* Stations, as seen in [Aaron Forsythe's article](https://web.archive.org/web/20040531000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af16) on Friday, have art that lines up to form one long mural.
 

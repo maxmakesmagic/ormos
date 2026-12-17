@@ -68,7 +68,7 @@ And the hasty but delicate red creature lives on in many forms on many planes. N
 
 It all started here.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ball+Lightning)](https://web.archive.org/web/20160906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning)
+[![](https://i.ormos.uk/6f/36/6f368c542dab242a49ebb6f6cd35ab0a911284a9a51f901662c4eb82793038e8.jpg)](https://web.archive.org/web/20160906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning)
 
 Since then, we've had a number of variants on the fragile-but-fast red creature that acts somewhat like a burn spell, somewhat like a creature.
 

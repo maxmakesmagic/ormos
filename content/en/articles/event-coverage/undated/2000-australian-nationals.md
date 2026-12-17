@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/f4/ba/f4ba6aef94c7658baffbce5f5521932e3dca2d970aea04478ab45fa1b1c470e8.jpg"></td>&#10;			<td>&#10;			<h2>2000 Australian Nationals Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/AUSNAT00/images/flag.jpg"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/f4/ba/f4ba6aef94c7658baffbce5f5521932e3dca2d970aea04478ab45fa1b1c470e8.jpg"></td>&#10;			<td>&#10;			<h2>2000 Australian Nationals Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/f1/3d/f13dea65d29b3f41e8f13a3d3de9fb74e92138b73fc46c6288eb5953fff81d74.jpg"></td>&#10;		</tr></tbody></table>
 
 Welcome to coverage of the National Championship held this holiday weekend in Australia. The tournament is taking place at the Rydges Hotel & Resort in the capital city of Canberra. Canberra is the indigenous word for "meeting place". Canberra was elected as the location for the nation's capital as a compromise between Sydney and Melbourne.
 
@@ -86,7 +86,7 @@ Justin West (2) def. Andrew MacDonald (7)
 
 Kim Brebach (6) def. Ben Seck (3)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AUSNAT00/images/top4.jpg)
+![](https://i.ormos.uk/f9/7b/f97b58bbfc5754b834c19e96f9e5d267009841f771450b52ea36d22926a82772.jpg)
 
 ## FEATURES
 

@@ -48,7 +48,7 @@ Grand Prix - Singapore is Chang Chua's debut. Although well known locally for hi
 
 In his ways is Akuma Leong, fresh from his performance at World Championships and every bit as threatening as his slight frame allows. He plays with a quick confidence, and is hungry for a win today.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/912.jpg)
+![](https://i.ormos.uk/16/a6/16a617d553f76460c993166b91cb58dc80057d176a7f522d1a512bc3f64c4efa.jpg)
 
 Chua kept a hand with island and Crosis's Catacombs going second, but was punished for his decision not to paris. He made a Ravenous Rat on the second turn, but was soon on the wrong side of a pair of Galina's Knights. He Probed desperately, and found an Urborg Volcano
 
@@ -60,7 +60,7 @@ Chua kept his hand again in game two, but this time there was no question. Three
 
 A Void for four took care of the probelem but Chua balked when he saw that three would have been a better choice. Leong's hand held two Absorbs, a Repulse and an Exclude. Leong was stuck at just one blue source, however, and so Chua was free to go to town. His Fact or Fiction met Gainsay, but he took care of the Knight with Malice.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/911.jpg)
+![](https://i.ormos.uk/0e/3a/0e3a7d516c2a9875066ff6110bfafe708a413cea0c9d42647de558a2baf82b95.jpg)
 
 Two turns later he tried another Fact or Fiction, this time protecting it from Leong's Absorb with Undermine. He got Salt Marsh, Swamp and Fact or Fiction over Exclude and Fire/Ice. He untapped and played his newly found Fact or Fiction, and this one was gangbusters. Crosis, the Purger, Void, Gainsay, Probe and island.
 

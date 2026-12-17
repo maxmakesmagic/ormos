@@ -44,7 +44,7 @@ archive_source:
   sha256: 250f080ac864f067dd50778c179d901c15f701d9d706b71defb61de882fbfc3e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm5_1.jpg)
+![](https://i.ormos.uk/90/42/9042dc256b16b92eb8b04dba387ce47bfe703c46ff8a56f1835f72ea05b88808.jpg)
 
 You would have a hard time finding a better example of two drastically different styles of European Magic. Tuomo is the typical Nordic player, quiet and focused, hardly ever showing his emotions. Well, that's a lie. He once got a bit annoyed during a three-hour long Masters match against Ben Rubin.
 
@@ -70,7 +70,7 @@ The little Italian drew his card and conceded after a brief deliberation.
 
 Tuomo 1-0 Dario.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm5_2.jpg)
+![](https://i.ormos.uk/cd/ad/cdada07b15253ee6c247155ec751be0145d6fca5ba69241f5f80ca4afb7730e7.jpg)
 
 ### Game 2
 

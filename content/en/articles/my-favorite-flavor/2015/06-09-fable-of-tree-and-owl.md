@@ -84,7 +84,7 @@ Brian—my nominal ally in a four-player game that was nearing the hour mark—c
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=J%C3%B6tun+Owl+Keeper)](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=J%C3%B6tun+Owl+Keeper)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lignify)](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lignify)
+[![](https://i.ormos.uk/54/e0/54e0387e6fd08b0a6a995df4377ea30bc4981a706c54c66f5c0f03cf5a5e8630.jpg)](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lignify)
 
 He shrugged. "I've seen what your deck can do with a few small flyers. Plus, you have a tree friend now. That's kind of sweet, right?"
 

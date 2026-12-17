@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/395.JPG)
+![](https://i.ormos.uk/0b/55/0b553a026bcfdd7f949bc0e87d533dce0203afd15ac4aadfd5a7e196f13a824d.jpg)
 
 In the semifinals, Noah Boeken faced Loic Dobrigna in a match where green creatures would try and break through a wall of defense before huge critters would bust into the field. Playing Stompy, Noah had already crushed Gert Coeckelbergh's Trinity deck, while Loic Dobrigna had defeated a lot of rebels and their leader, Wolfgang Eder.
 
@@ -62,7 +62,7 @@ Things started looking bad for Noah when a Morphling hit the table, and Loic beg
 
 Boeken 0 - Dobrigna 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/398.JPG)
+![](https://i.ormos.uk/f4/27/f427a6afa0989986b14b0793008c765d12eefd3c9f36da18ac3f8345e96746d7.jpg)
 
 "Now I will crush you. Good luck," Noah grinned before the second game started. And this game was totally different. Boeken played a Treetop Village and then a River Boa. Dobrigna didn't have any basic lands, though - or perhaps he just didn't cast them. Instead, he played a Faerie Conclave and a Dust Bowl and then another Faerie Conclave. "I won't play islands," he proclaimed. "You suck," Noah joked, but it didn't really matter. Noah tried to Rancor up the first Boa, an Annul stopped that. But the Boa attacked, and another Boa came into play.
 
@@ -82,7 +82,7 @@ Loic's problem was that he only had one card in his hand, but the crowd cheered 
 
 Boeken 2 - Dobrigna 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/400.JPG)
+![](https://i.ormos.uk/ac/03/ac03c5090e1da7cd970c92639e41a5b360bdf7e4a5f58b46b4e1a6ea72fbabe6.jpg)
 
 The final game was nothing but a beating. Dobrigna mulliganed once, and played an island. That was Noah's cue. He slapped down a Pouncing Jaguar and a Rushwood Legate - and then another Rushwood Legate. The assault started, and Loic had plenty do to just trying to defend himself. He cast a Powder Keg and blew up the Jaguar, but a the Legates kept beating him down, one of them even Rancored up.
 

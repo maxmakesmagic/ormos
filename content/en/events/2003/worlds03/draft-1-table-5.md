@@ -1220,7 +1220,7 @@ The first pack—unlike many of the others in this draft—was quite deep and al
 
 The second pack had a pair of bombs—Sparksmith and Kamahl—and Wolfman took the common sending Gerard into green-black. Huey stayed the red course with a Goblin Taskmaster while Dirk took a Piety Charm—just in case anyone forgot he wanted to be white. Everyone got the message—the only problem was that there was no white. Dirk ended up taking two Daru Cavaliers as his picks in the third and fourth pack. He had a chance to take a third out of his opening pack but took a Cabal Archon instead. 
 
-![](http://www.wizards.com/sideboard/images/worlds03/a867.jpg)
+![](https://i.ormos.uk/02/05/0205eab07628ce286ea118ef8bb303b1eec3866779106dbd220644682e05dcc0.jpg)
 
 Kibler was also floundering for white and had latched onto black as his life preserver. He did not get another playable white card in the first set of packs after the Angel. Meanwhile, Huey was trying to figure out what his deck was going to be. He had picked up an Insurrection and a Lightning Rift in his next two packs but his second color was unclear. Gerard was green-black to his right and there were shaping up to be two blue-red drafters already—Wolfman and Mongkol. With blue way to thin to share three ways, Huey wheeled into green with a Serpentine Basilisk and Treespring Lorian when Gerard bounced the cards off of him after taking Tranquil Thicket. The two jockeyed for green for the rest of the draft without getting contentious. "I think we drafted as cooperatively as can be when you share a color."
 
@@ -1230,7 +1230,7 @@ Kibler was more enthusiastic. He was being serenaded by deck registration table-
 
 Kibler shrugged and agreed, "There are no cards I would rather open than Exalted Angel, a grand total of zero." He also agreed that it was odd how few white cards were opened in the first set of packs. "Dirk and I set ourselves up as the only white drafters across the table form each other and there were no Lancers, no Glory Seekers, no Harriers—no Dive Bombers even!" Going into *Legions* neither player was very sure about how white their decks would be. In fact, when four Daru Stingers were opened in *Legions*, only one of them made it into either player's pile of cards—and Kibler wasn't even playing his. 
 
-![](http://www.wizards.com/sideboard/images/worlds03/a870.jpg)
+![](https://i.ormos.uk/74/16/741673d9fdf8661e622c230922b697ac240e8d4f20792d51027ea54609cace9c.jpg)
 
 "I'm certainly happy with how things went though." Key to the draft for him was stubbornly sticking to his colors even when there was little there. Looking through his cards there are only three of his forty-five cards that are not either black or white. "Even when there wasn't anything I would play in my deck I took a black or white card over absolutely anything just to keep people from even trying to signal that they were playing black-white." Kibler has the deck to go 3-0 at this table.
 

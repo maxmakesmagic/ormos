@@ -79,7 +79,7 @@ render_recovery:
   - Vault of Whispers
   occurrences: 35
 ---
-![](http://www.wizards.com/sideboard/images/gpzur04/fm9_1.jpg) Two big names in the European Circuit. Yann sneaked into the second day in 63rd place. Even if they are a bit out of the running (at 21 points) we can't resist a peek at their decks.
+![](https://i.ormos.uk/8a/f9/8af95674ed9c54315e7bcf32dec956553241759cd3bc4fd1832086ca7433be53.jpg) Two big names in the European Circuit. Yann sneaked into the second day in 63rd place. Even if they are a bit out of the running (at 21 points) we can't resist a peek at their decks.
 
 ### Game 1
 
@@ -120,7 +120,7 @@ On and on the Frogmite attacked alone. Yann was at eleven. Jelger risked Arcboun
 
 Four mana = Granulate.
 
-![](http://www.wizards.com/sideboard/images/gpzur04/fm9_2.jpg)
+![](https://i.ormos.uk/b3/00/b300eb1de5059781f87d9be722caeb83dd5e0da4ed914837016d83455c1d8081.jpg)
 
 When the dust cleared Jelger had one 4/4 Nexus as his only weapon. Not too shabby. Hamon fell to seven. He untapped and drew his card. Jelger tried the Nexus attack again... Yann had no answer.
 

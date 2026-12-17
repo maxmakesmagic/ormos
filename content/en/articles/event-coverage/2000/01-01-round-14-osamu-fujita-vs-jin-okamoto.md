@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/921.JPG)
+![](https://i.ormos.uk/d3/ab/d3ab64b4b929c5ced200d519e820078d3a52f4628f2ad90edfea5341d00ed06a.jpg)
 
 In the last round, these two tired superstars needed just one win to push them into the Top 8. Would it be the Okamoto Djinn himself, reigning APAC Champion, or would it be Osamu Fujita, hungry for a top-level singles finish?
 

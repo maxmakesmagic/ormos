@@ -53,7 +53,7 @@ archive_source:
   sha256: c1faa5e128cf3137eee52889e157c08bf65bc7fe360f08ad90e257215c1323f4
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/frnat04/qf2_1.jpg)
+![](https://i.ormos.uk/00/ab/00abfd23c70bd6e561e0854e43b8cd0994e3c9187d3587411eb6a84c6d1c1d10.jpg)
 
 ### Première partie
 

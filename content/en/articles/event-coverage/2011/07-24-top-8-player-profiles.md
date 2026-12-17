@@ -52,7 +52,7 @@ archive_source:
   sha256: 1ecff71c86af11c048d5c36860383e8538b5f8363504ac3d9127eeadaeddbf15
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/t8_p_horig.jpg)
+![](https://i.ormos.uk/36/31/36318bc5f0813a833ec993d70b3bfd435d793292892328dc4cfd747d39f21c2d.jpg)
 
 **Name:** Wilfy Horig   
 **Hometown:** Melbourne   
@@ -69,7 +69,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/t8_p_anderson.jpg)
+![](https://i.ormos.uk/52/3b/523bd8e24615a779aaad97c6bcd28ed766858d75ca4c6f7dc5f937bfc3a33565.jpg)
 
 **Name:** Matthew Anderson   
 **Hometown:** Sydney   
@@ -86,7 +86,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/t8_p_nicoll.jpg)
+![](https://i.ormos.uk/85/86/8586efba19985c84df735a565ee2ebe0689cbae9da490763be22d43d24670265.jpg)
 
 **Name:** Aaron Nicoll   
 **Hometown:** Melbourne now, used to be Brisbane  
@@ -103,7 +103,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/t8_p_chin.jpg)
+![](https://i.ormos.uk/e1/d5/e1d5774fee618e7bfeec4aacc80c7693f7c94c8fde1a000ea28274a4827205d3.jpg)
 
 **Name:** Jiann Hua Chin   
 **Hometown:** Melbourne   
@@ -120,7 +120,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/t8_p_mulcahy.jpg)
+![](https://i.ormos.uk/cd/3f/cd3f436bc8abec005bb8574dd126492252d02b42858ac8c336e30eba6bf649ae.jpg)
 
 **Name:** Luke Mulcahy   
 **Hometown:** Melbourne   
@@ -137,7 +137,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/t8_p_jacobs.jpg)
+![](https://i.ormos.uk/e7/ea/e7ea4a035a71ade6dde67ae132670a0443deb50c542855feffdda3ab09362dc4.jpg)
 
 **Name:** Andrew Jacobs   
 **Hometown:** Sydney   
@@ -154,7 +154,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/t8_p_bennett.jpg)
+![](https://i.ormos.uk/39/f4/39f484cd1e5d4b0050a30660702717b0bcd5b22707a4408046ba8be7392dbc65.jpg)
 
 **Name:** Andrew Bennett   
 **Hometown:** Sydney   
@@ -171,7 +171,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/t8_p_cameron.jpg)
+![](https://i.ormos.uk/c2/bf/c2bfa34c88c3cb991e6206956b7037423da9138932e2050dfe200d30fb2d03b6.jpg)
 
 **Name:** Maitland Cameron   
 **Hometown:** Devonport   

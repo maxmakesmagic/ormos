@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Early Nguyen* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSYD00/810.jpg)
+![](https://i.ormos.uk/6e/04/6e04e92e59e8518dc6fba29de1bce6bcaf35a536139b2667984f5a12697a731b.jpg)
 
 The first round of the quarterfinals saw Will Copeman playing Trade/Survival face off against Anatoli Lightfoot playing Trix. Having previously admitted that he wasn't confident going into the match up, Will was still adamant that he could pull off a miracle. 
 

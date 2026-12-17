@@ -93,7 +93,7 @@ Okay, brilliant it's not. At least I was able to get back to sleep.
 
 Writing names and flavor text for **Magic** cards is obsessive work. It's the kind of work you don't leave at the office, or leave anywhere you would normally sit down and write. It comes along with you throughout your day and wakes you up at night. It's mental peanut butter – delicious but sticky.
 
-![](http://archive.wizards.com/global/images/mtgcom_feature_370_picMain_en.jpg)
+![](https://i.ormos.uk/43/00/4300b00d54aca39fcf0dc0d0fb52287fd225f78c5023b2b5c7109655781fa1b4.jpg)
 
 I'm working on the flavor text for “Icatian Rouser,” a white spellshaper creature with flavor similar to [Icatian Town](https://web.archive.org/web/20061023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icatian+Town). The sketch depicts a woman in garb that doesn't fit the style guide – she's a victim of the rifts.
 

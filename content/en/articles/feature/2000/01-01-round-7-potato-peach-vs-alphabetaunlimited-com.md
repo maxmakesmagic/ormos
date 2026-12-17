@@ -63,7 +63,7 @@ render_recovery: []
 ---
 ### Yusuke Osaka vs. Chris Benafel
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/918.jpg)
+![](https://i.ormos.uk/22/9d/229dfedc3216aa71318e12adf78ef24bf0c1f07658abb13bd10aeaff28c3febd.jpg)
 
 Chris Benafel started out with a [Crimson Acolyte](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Acolyte), but upon finding out that Yusukewasn't playing red, he traded up for a [Sawtooth Loon](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sawtooth+Loon), which was soon joined by a [Razorfoot Griffin](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razorfoot+Griffin). Yusuke's ground army, led by a [Charging Troll](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Troll) and a [Mirrorwood Treefolk](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorwood+Treefolk), was big enough to race the flyers, and when he added a kicked [Canopy Surge](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Surge), he would have been right to show a little confidence in the way the game had progressed.
 

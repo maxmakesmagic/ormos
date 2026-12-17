@@ -69,7 +69,7 @@ render_recovery:
   - Crypt Sliver
   occurrences: 14
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a895.jpg)
+![](https://i.ormos.uk/60/7e/607e3115aa513442ae1f6ddaafff93ce9fc8f8d0d3c91d589a87e0f309665143.jpg)
 
 Two of the longest running members of the Pro Tour gravy train met in a round five Feature Match. Mike Turian and Matt Linde each won all three day 1 constructed matches, but each lost their first draft match of the tournament. Turian was running a soldier deck with a splash of blue while Linde's deck is mono-black.
 

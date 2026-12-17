@@ -65,7 +65,7 @@ In the *Mirrodin* block storyline, [Memnarch](https://web.archive.org/web/200503
 
 In fact, if you hyper-zoom on Carl Critchlow's art of the *Mirrodin* card **[Leveler](https://web.archive.org/web/20050316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler)**, you can actually see one of those three legends right in the art.
 
-![Leveler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leveler)
+![Leveler](https://i.ormos.uk/e7/c8/e7c89c55aaaf2615e33cda2266c47ed6cad04ba06747d7a7c695ea6f42343c06.jpg)
 
 No, you'll have to zoom in more than that.
 

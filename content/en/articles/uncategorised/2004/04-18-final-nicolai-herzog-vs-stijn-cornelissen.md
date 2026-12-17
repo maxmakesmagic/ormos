@@ -60,7 +60,7 @@ archive_source:
   sha256: 43b21585302746bfd881a023630b55895c0ca27631d50332dcf78ea38485cb9f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/fin4_1.jpg)
+![](https://i.ormos.uk/92/3d/923d3104f9b7d4554082506deed0cf04c600b9e9522c522fd30e9830ea40fd05.jpg)
 
 Nicolai is certainly the most experienced player in this matchup, having just won GP Amsterdam a few months ago. Cornelissen is a veteran team player, though, having played in various Dutch teams in the last few Team Pro Tours. Both have green decks, but got slim pickings in the draft. Nicolai's creatures are slightly better, but Stijn has the powerful [Grab the Reins](https://web.archive.org/web/20040418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins) to swing games.
 
@@ -82,6 +82,6 @@ Nicolai had only an [Alpha Myr](https://web.archive.org/web/20040418000000/http:
 
 Both players kept their first hands, with Nicolai having 6 mana cards in hand and a [Fangren Hunter](https://web.archive.org/web/20040418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Hunter). The first play was his, with an [Iron Myr](https://web.archive.org/web/20040418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr) hasting out a [Vulshok Berserker](https://web.archive.org/web/20040418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Berserker). Stijn had no turn three play, but played his own Berserker on turn 4, swinging back. Nicolai busted out his Hunter, and was looking at the dream start for a red/green mage. However, his hand was now all lands, and he had to try to keep up the pressure somehow. The Dutchman played a [Clockwork Vorrac](https://web.archive.org/web/20040418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Vorrac), which meant that Nicolai would have to swing in with both creatures, leaving the board empty except for Nico's myr. He played Talisman and Ingot, and the Dutch played an [Arcbound Hybrid](https://web.archive.org/web/20040418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Hybrid+) and attacked.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/fin4_2.jpg)
+![](https://i.ormos.uk/03/c9/03c9fea6bd74f87c36c9e4e33e8286de4d62479255f0c51672e2cbae8454cc34.jpg)
 
 Nicolai was at this point hoping to draw a [Darksteel Colossus](https://web.archive.org/web/20040418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) to go with his enormous supply of mana, but none was forthcoming. Instead, Stijn played a [Trolls of Tel-Jilad](https://web.archive.org/web/20040418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trolls+of+Tel-Jilad). Nicolai got another land, and was beat down by Stijn's huge creatures. The Myr had to chump the Troll, and Stijn followed up with a [Tel-Jilad Chosen](https://web.archive.org/web/20040418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen). [Goblin Dirigible](https://web.archive.org/web/20040418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dirigible) wasn't going to do it for the Norwegian, prompting a concession.

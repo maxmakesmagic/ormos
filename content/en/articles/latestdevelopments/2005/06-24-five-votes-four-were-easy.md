@@ -152,7 +152,7 @@ Another interesting quirk is that everyone's votes are made public. There is no 
 
 Here are the first four people I cast votes for - my votes are already logged and final… no going back now!
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/WORLDS2000/images/471.jpg)
+![](https://i.ormos.uk/fb/98/fb98e6e8e5d3eacc24adbf78ca1c4840144514ea84da69779a160bf329c5814a.jpg)
 
 **Jon Finkel**. The no-brainer. I first met Finkel when I was still a PTQ-playing scrub and Randy Buehler brought him by the student union at the University of Pittsburgh for some practice drafts prior to US Nationals one year. My circle of **Magic** playing friends and I were pretty awe-stricken that Jon Finkel was in our building playing with us, and we were even more impressed when he fanned through his second pack and announced that the guy to his right had taken either Muscle Sliver or Pacifism, and he was right. We hadn't heard of print runs yet.
 
@@ -164,7 +164,7 @@ Hovi has played in big events as recently as 2004, and even though he's not fini
 
 **Darwin Kastle**. Tons of points, tons of events played. Lots of Top 8's and a team Pro Tour win. Hard to argue against him in any way. I can appreciate the “body of work,” and feel the need to reward longevity of Darwin's degree.
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/images/usnat02/911.jpg)
+![](https://i.ormos.uk/b5/d6/b5d6973587bfec1a1305910ca0ce89b559da0d9f89e0f2b88a1b41841c6c8148.jpg)
 
 **Rob Dougherty**. Rob, like Darwin, has a long fantastic career. Plus, he's a wonderful tournament organizer and store owner. He's everything I want a Hall of Famer to be.
 
@@ -186,7 +186,7 @@ From a meeting between then-Deputy Commissioner of Baseball Fay Vincent and Reuv
 
 * * *
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/images/usnat02/807.jpg)
+![](https://i.ormos.uk/2d/1a/2d1a7c644593f3f3a5559ce58b593813b9b336aa1b42f5a3f8306b0db1b0756c.jpg)
 
 How does the company stand on the issue of Mike Long—a man who has transcended mortality and become the Essence of Cheating in many players' eyes—getting into the Hall of Fame?
 
@@ -200,7 +200,7 @@ It's not that I like his cheating—far from it. I actually despise that. What I
 
 Shawn “Hammer” Regnier taunting Tommy Guevin to the point where Guevin allegedly throws up is hardly sportsmanlike. Dave Price's “death stare” or refusal to ever wish an opponent good luck are hardly sportsmanlike. Chris Pikula's “pumping the fist” at his opponent's mulligans is hardly sportsmanlike. But we'd all vote for those guys in a heartbeat, claiming they were all great sports.
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptnag05/b4.jpg)
+![](https://i.ormos.uk/c5/61/c56172b1dc24d6897f1d9c1819f0bec1c0cfd89dfbadcefca1b6888f35b476e0.jpg)
 
 I like antics. Even when I was playing, I could appreciate a good piece of showmanship, even at my own expense. Incidents like Randy Buehler flipping out on Sigurd Eskeland at Worlds or Osyp Lebedowicz tearing a card in half during a draft would never be confused with cheating, and they make for fantastic stories that anyone who was there will remember for a long time. As I said in BDM's forums, “When the PT is a bunch of bookish silent prudes, I no longer care what happens.” Where art thou, Peter Szigeti?
 

@@ -289,7 +289,7 @@ render_recovery:
 
 *「やはり、当たり運が良かったとしかいえませんね」*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a809.jpg"><br><i>Kashima</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/45/94/4594b0052ce7c51fcd7d4d5108dbd0a807d98de66adcbe9494f980fbdb68444f.jpg"><br><i>Kashima</i></td></tr></tbody></table>
 
 生まれてはじめて参加したツアーでいきなりの決勝進出という快挙を成し遂げてしまった21歳の若者は、はにかむような笑みをうかべながら勝因をこう分析した。
 
@@ -335,7 +335,7 @@ render_recovery:
 
 しかし、鹿島の環境はマジック・プレイヤーとしてあまり恵まれているとはいえないかもしれない。今回のツアーも含めて、普段のプレイテストを一緒につきあってくれるのは池田啓くらいのものだそうだ。なにより埼玉に住んでいる彼にとって、1時間以内の距離にデュエルスペースと呼べるような場所がない。そんなわけで、自転車で一時間以上をかけて池田の家に通いつめることとなった。ただ、その池田がツアー参戦歴も豊富な歴戦のつわものであったこと、そして面倒見のいい兄貴分だったことは初参戦の鹿島にとってはとても心強かった。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a812.jpg"><br><i>Top 8 Guys</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5b/b5/5bb50b5af46a296487b53d4582fea99c86aded9c9885fd60866e049b6e51e716.jpg"><br><i>Top 8 Guys</i></td></tr></tbody></table>
 
 これまではトーナメントを楽しむためにはわざわざ渋谷のDCIまで出向くことが多かったが、そのDCIも今はない。そんなこんなで、池田と鹿島は中村聡の事務所である遊宝洞にも顔を出させてもらうようになった。
 

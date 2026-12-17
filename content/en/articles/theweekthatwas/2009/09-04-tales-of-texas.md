@@ -93,7 +93,7 @@ This weekend marks the end of the [Pro Tour–Austin qualifier season](https://w
 
 It has been a long season of Standard—with a smattering of Limited via the Grand Prix circuit—and players have been turning out in record numbers. Here in the Northeast corner of the United States, attendance has ranged between 250 and 320, and nine rounds has become the norm. I heard about one event in Alabama that had so many more players than expected that the event spilled out onto the street and shut down traffic. I wanted to catch up with a handful of players who successfully qualified for Austin and get a sense of how the season shaped up, how the metagame shifted, and what you need to do to safely navigate passage through the white waters of eight or nine rounds of a PTQ—and sometimes even a Top 8.
 
-![](http://wizards.com//mtg/images/daily/events/gpkc08/FM6_Wludyka.jpg)
+![](https://i.ormos.uk/10/fa/10faa146200928a918414553c96f007f1bdaab658fc997284e035a4c68efbbd7.jpg)
 
 Josh Wludyka is a Chicago student who has played on the Pro Tour a couple of times, with his best finish coming at the last [PT–San Diego](https://web.archive.org/web/20090904000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptsdg07/welcome), where he placed 23rd. He has had to pass up on a few invitations due to school commitments but is a fixture on the North American Grand Prix scene. He placed 9th at [GP–Kansas City](https://web.archive.org/web/20090904000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkc08/welcome) last season and has finished in the money at [Seattle/Tacoma](https://web.archive.org/web/20090904000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsea09/welcome) and [Boston](https://web.archive.org/web/20090904000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbos09/welcome) of late. With formidable PTQ competition in his area such as U.S. National team member Adam Yurchick, [GP–Columbus](https://web.archive.org/web/20090904000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpcol07/welcome) finalist Owen Turtenwald, and rising star DJ Kastner, Josh was happy to get his hands on a blue envelope early on in the PTQ season before the metagame closed in on the best decks.
 
@@ -280,7 +280,7 @@ While Five-Color Control has been a staple of the Standard format throughout the
 
 Since relocating to the East Coast for school, Lucas has played in two PTQs that were about 70 players larger than the events he had grown used to in Northern California—although Pro Tour luminaries lurked in the shark-infested waters of both coasts. 
 
-![](http://wizards.com//mtg/images/daily/events/gpla09/Champ_LSV.jpg)
+![](https://i.ormos.uk/51/69/516974dccea18e15f55ae8e1981a3b4a582f228a36b294c948b47b9cc1abfe65.jpg)
 
 "Last October in *Shards* Limited during the first PTQ, I had to play Luis Scott-Vargas in what was basically a 'win and in' round," recalled Siow. "He crushed me before deciding later that month he would rather just win [PT–Berlin](https://web.archive.org/web/20090904000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptber08/welcome) than play PTQs. When you play against the best player in the world—at least in my opinion—you lose the fear pretty quickly. But when I first started PTQing many of the other California stalwarts seemed insurmountable to me. People like Josh Utter-Leyton, Rafael Solari, Marshall Fine, Kenny Ellis, Kevan Emami, and Standish Choi. I haven't really had the opportunity to play many people on the East Coast in a PTQ environment, thought I do see many semi-pros such as Osyp \[Lebedowicz\], Gerard Fabiano and Jacob Van Lunen wandering the Swiss. Josh Ravitz and Brett Blackman are some of the few players who I have both talked to and played against, and are people I have a healthy respect for."
 
@@ -294,7 +294,7 @@ Perhaps the most unusual route to Pro Tour–Austin will the one Daniel O'Mahone
 
 Dan attended [Grand Prix–Boston](https://web.archive.org/web/20090904000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbos09/welcome) with the goal of merely playing in one side event to keep his ratings active in order to secure a Composite invite to this year's World Championships. At the time he was optimistic that his brother would be attending that event as a Hall of Fame inductee and wanted to be able to play at a Pro Tour with Steve that weekend.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw54_tokyo01.jpg)
+![](https://i.ormos.uk/34/b3/34b38eda7ef7184782c4eb82d636fab182ae467bb7bf79a4cf45d6451a61b665.jpg)
 
 "I had planned to not play in the Grand Prix since I could only really risk a ratings invite to Worlds, and instead chose to play a side draft instead," said Dan of his road to Austin. "Friday evening I watched Eric Philipps, David Williams, Mark Lepine, Steve Hirsch, and my brother enter multiple trials all night, and their passion started to tempt me to join the Grand Prix to reactivate my rating, since I actually needed to gain a few points if I also wanted to qualify for Austin. Unfortunately from my observations of the Trials, I didn't find the Sealed Deck format to my liking and chose to just rest up and do a side draft after all. It should also be noted that my brother and I lived in Boston for five years and this was my first real trip back after being back in NYC for three years, so this was also a five-day trip to see old friends with the Grand Prix as a backdrop. Of course, it was great to see old **Magic** friends at the Grand Prix as well!"
 
@@ -372,7 +372,7 @@ One such featured player, Pavel Bednarik of the Czech Republic, took time to sha
 
 After starting the tournament 1-1-1, Bednarik knew his Top 8 chances were looking grim. But a victory over Vasek Dorusak and his Five-Color Control deck (thanks to some mana problems in both games) gave him hope. With a spot in the Top 8 on the line, Bednarik faced Tomas Klic and Merfolk. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw54_vantuch.jpg)
+![](https://i.ormos.uk/26/b5/26b556a50663c31dfa7ed1667a4812b73224d5e04bef5fc0adffea1e2e39f0a0.jpg)
 
 "I was worried of his Merfolk, but my Kithkin showed their best and in our first game I had an ideal hand and Merfolk were forced to chump-block. Tom used his [Cryptic Command](https://web.archive.org/web/20090904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), a second [Cryptic Command](https://web.archive.org/web/20090904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), and [Sleep](https://web.archive.org/web/20090904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep), but death eventually found him. The second game was even more sad for Tom, because he mulliganed to four cards. One cannot dare that against Kithkin, especially when I kept a good hand. So it was my third win and I am in Top 8."
 
@@ -388,8 +388,8 @@ Firestarter: How to Snag a Watchwolf
 
 September's FNM foil card is this snazzy new version of the preferred guard dog of the best Selesnyan homes—[Watchwolf](https://web.archive.org/web/20090904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf).
 
-![Watchwolf](http://wizards.com//mtg/images/daily/twtw/twtw54_watchwolf.jpg)  
+![Watchwolf](https://i.ormos.uk/22/9c/229c22485c89ecb8b09a05b2ccf278be751184a1d5ceb287f92f5666b4a3850e.jpg)  
 
 What deck will you be bringing to your local event this evening? And if you don't get a chance to answer this on Friday you can always check back over the weekend and let us know how you fared!
 
-[![](http://wizards.com//mtg/images/daily/stf/stf53_planechaseCta.jpg)](https://web.archive.org/web/20090904000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/planechase-facts)
+[![](https://i.ormos.uk/39/a4/39a4c7e62d3dd48bbc707fe9eb6cd2b191ea72fe6775cbbdf4926914ef17a4e3.jpg)](https://web.archive.org/web/20090904000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/planechase-facts)

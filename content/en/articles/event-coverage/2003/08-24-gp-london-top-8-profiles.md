@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Antonino De Rosa
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a878.jpg)
+![](https://i.ormos.uk/32/b8/32b86df39b5efc26a51366a87658c1ae2b2af98eb8dd87305dec8fc4cec85025.jpg)
 
 Antonino is a 21 year old from Florida. Currently he’s just graduated from college after studying International Finance. De Rosa is fairly well known on the tour through a larger than life presence. He’s been playing since Ice Age and has been on the Gravy Train for the last three years. Despite attending something like the last seventeen Pro Tours De Rosa has had consistent rather than high finishes. He has a couple of PT top 20’s and this is his 4th GP top 8. Antonino has family in Italy and with Worlds being held in Berlin he chose to visit them for a couple of weeks before attending this GP.
 
@@ -56,7 +56,7 @@ De Rosa’s last word: “Make sure you visit Togit.com!”
 
 ### Mario Pascoli
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a873.jpg)
+![](https://i.ormos.uk/6b/f9/6bf9788377afdd7c4b397eefbf8ff9bc99e01212343fd35c1563b46fcaa6293b.jpg)
 
 Mario is a 23 year old Law student currently living in Rome. He’s been playing for around 7 years. He broke onto the scene with a top 8 finish in GP Florence. He made 4 Pro Tours that year. Then he had to take a break from the game but came back and played at this year’s Pro Tour Venice.
 
@@ -64,7 +64,7 @@ Pascoli is playing the blue-white control deck that has really come through at t
 
 ### Josh Rider
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a872.jpg)
+![](https://i.ormos.uk/6d/98/6d980ee82c89322378033a5ec65efd51aae892619ff1255ea0879da6d1c3ae88.jpg)
 
 Like De Rosa and Ostravich, current Canadian Champ Rider is another stopover from Worlds who chose to stay around for a couple of weeks before competing in this Grand Prix. Josh is 20, about to go back to school and currently lives just outside Toronto. He’s been playing since Fallen Empires but only really started to get serious and start winning around Urza’s Saga. The last few months have been explosive for him as he took the Canadian title and then finished 22nd at his first Pro Tour – this year’s World Championships. Rider thinks this change came about because he actually took a step back and decided not to take the game as seriously. This meant he wasn’t quite as emotionally involved and it kind of worked out.
 
@@ -76,7 +76,7 @@ Because he was affiliated with CMU Togit and a bunch had already qualified with 
 
 ### Frank Karsten
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a876.jpg)
+![](https://i.ormos.uk/90/d0/90d02befdf501680341079dec2a22dd2e3544ee04282668f6e01946ed0d5b652.jpg)
 
 Despite his tender 19 years, Dutchman Frank Karsten has been on the scene for a while. Currently he lives in Eindhoven and is a student of Technology Management. He’s been playing for 6 years and been on the Tour for two and half years. Despite some solid performances his highs are GP top 8 in Cologne and 5th at the Boston Team PT with Jelger Wiegersma and Victor van der Broek. I asked him Dutch Magic had declined a little from the powerhouse it was and he disagreed. Dutch magic was still going strong and despite players like Joost Vollebregt quitting the game there were more coming through like current champion Rogier Maaten and Thijs Wessels (who narrowly missed out on Top 8 at this tournament).
 
@@ -84,7 +84,7 @@ Frank chose to run the popular choice for the tournament: RW Slide. He believes 
 
 ### Yann Hamon
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a863.jpg)
+![](https://i.ormos.uk/b0/17/b01712dc7e2205f75ef928fb64b57096e198357f96ca983806cfbafda520a957.jpg)
 
 Yann ran the most original deck in the Top 8. He was also the only player in Day 2 running forests. Hamon is a 25 year old French teacher from Rennes, France. He’s been playing for around 7 years and been on and off the Tour since Pro Tour Paris. He fell off for a while, mainly through a lack and practise and indifferent results.
 
@@ -92,7 +92,7 @@ For this format he tested mainly against Goblins and RW and wanted a deck that w
 
 ### Jose Barbero
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a877.jpg)
+![](https://i.ormos.uk/d8/25/d825de8a87796e3fc5b35561a6d441bb330cd88c1cf3d656289d04214e26d6bc.jpg)
 
 Barbero is one of two Argentinean players to make the Top 8. The 21 year old used to study Law but has since quit to become a full-time Magic player. It seems to have paid off as he has made money in all the tournaments he has played this year, including a Quarter-Final appearance at PT Yokohama and a win in the Amsterdam team GP alongside Carlos Romao and Wilfried Ranque. He has been a frequent visitor to European Grand Prixs and is part of the international conglomerate that seems to have found a home at Amiel Tenenbaum’s house in Paris. Barbero has stayed 2 months in France, going back for the Nationals to test with his usual team of Diego Ostravich, Matias Gabrensa, Gabriel Caligaris and Gabriel Michelena. They test together a lot and this really bore fruit for the 2002 World Championships when Latin America really arrived on the scene.
 
@@ -100,7 +100,7 @@ He chose Goblins as for him he believe it is the best deck. When an opponent’s
 
 ### Eivind Nitter
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a875.jpg)
+![](https://i.ormos.uk/ff/72/ff72c958d6d34f2462da8315e4ec6baa93bee1bd664865ab0fd60e08514b1cfb.jpg)
 
 Nitter is the only Pro Tour winner amongst a very strong final 8. The 24 year old Pro Magic player has been on the Tour since LA in ’99. Along with the win in Nice he was also the European Champion back in 2001. Renowned for his extravagant dress sense and party spirit Nitter also find test with other strong Norwegian players like Oyvind Odegaard and Sigurd Eskeland. Although he considers himself a limited player he feel his Constructed has improved a great deal recently.
 
@@ -108,7 +108,7 @@ He chose to run RW slide because he read Oysp’s article and felt it was the ri
 
 ### Diego Ostravich
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a874.jpg)
+![](https://i.ormos.uk/60/05/600506d26f9288f13ee3ff3e880a7e86f9a70b575ef0299cea39c5e7bea33f54.jpg)
 
 Ostravich is the second of two Argentinean players in the top 8. The 21 year old hails from Buenos Aires and counts himself as a full time Pro player. Last year was relly good for him as he made the Semi’s of Worlds during the Latin America invasion. That money made a great deal of difference as before then he had qualified for Pro Tours but been unable to afford to travel. Now he attends the Pro Tours and also tries to fit in a Grand Prix on route as well. Like Rider and De Rosa he is another player that stayed a little longer after this year’s World Championships. Along with Barbero he stopped at the French/International Magic colony that is Amiel Tenenbaum’s house.
 

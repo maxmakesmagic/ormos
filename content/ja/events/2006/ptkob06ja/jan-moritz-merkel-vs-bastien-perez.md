@@ -165,7 +165,7 @@ render_recovery:
   - Prodigal Sorcerer
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/SF_Perez.jpg">&#10;      <i>Bastien Perez</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/fb/9a/fb9a026ff9036385366a8ac43d9b02d7212a7d4abb44fb0ccfb51f53707ef55a.jpg">&#10;      <i>Bastien Perez</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 準決勝は、ヨーロッパ勢同士の対戦となった。
 
@@ -187,7 +187,7 @@ Perezが《ゴブリンの空切り/Goblin Skycutter》でアタックすると�
 
 **Merkel 0-1 Perez** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/SF_Perez_Merkel.jpg">&#10;      <i>Perez vs. Merkel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ef/7b/ef7b2ad54cc9c343a778fbe2062581d9b482dfde953d2a7ebdc7676956d47b2b.jpg">&#10;      <i>Perez vs. Merkel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 
@@ -221,7 +221,7 @@ Merkelは、初参戦のプロツアーでいきなりの頂点に立とうと�
 
 いったい、どんな結末が待っているのだろうか？
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/SF_Merkel.jpg">&#10;      <i>Jan-Moritz Merkel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/06/8a/068a908f8aa00461ddb81525c0e0d7c3d6d720f729d9569960675038ec183845.jpg">&#10;      <i>Jan-Moritz Merkel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 さて、ドラフトの話に戻ろう。Merkelの選択した青緑というタイプはこれまでにも多々存在はした。実際、初日全勝の齋藤が第3ドラフトで選択したカラーこそが青緑であり、見事に3-0を果たしている。
 

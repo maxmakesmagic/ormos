@@ -161,7 +161,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r6kaji.JPG)コイントスで鍛冶先攻。鍛冶少し考えてマリガン、藤田は力強くキープを宣言。
+![](https://i.ormos.uk/1a/b5/1ab53baa4522084f9ac83a8b4e5d3bd0e8442403f989085fd459b881831f9e38.jpg)コイントスで鍛冶先攻。鍛冶少し考えてマリガン、藤田は力強くキープを宣言。
 
 立ち上がり《吹きさらしの荒野/Windswept Heath》からスタートの鍛冶に対し、《ゴブリンのそり乗り/Goblin Sledder》から《ゴブリンの群衆追い/Goblin Piledriver》、《火花鍛冶/Sparksmith》と軽快につなげる藤田。
 
@@ -173,7 +173,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r6osamu_fujita.JPG)
+![](https://i.ormos.uk/9d/97/9d973bac8a8f04a32ad34f47bbbaf8476764efbd41e78b2996453dca5deafb87.jpg)
 
 続いて鍛冶先攻。サイドボーディングに少し迷いを見せるのは仕方のないところなのか。必要なカードはあるが土地に不安を抱える初手に、鍛冶はまた悩む。結局、マリガンを選択。
 

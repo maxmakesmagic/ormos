@@ -213,7 +213,7 @@ render_recovery:
   - Mogg War Marshal
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R15_Masashi.jpg">&#10;      <i>大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/57/82/5782e637ed724b6696996d37ed45922c3025dd4384f6b56e5f1344329e2f0f03.jpg">&#10;      <i>大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 4敗となってはいるものの、まだまだトップ8の目が消えたわけではない**大礒** 　**正嗣**。学業に忙殺されていたため今大会にはいささか練習不足で臨む羽目にはなってしまったとはいえ、ここまでの成績は彼の天性を感じさせるものがある。険しい道のりではあるが久々のPTトップ8に期待したい。
 
@@ -242,7 +242,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R15_Marijn.jpg">&#10;      <i>マリジン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/06/29/062908fb9256a4b168e07973d9b588a0a19a977247d7e2be2a435f945ca43e13.jpg">&#10;      <i>マリジン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Good match up for you.（君のほうが有利だね）"とこぼすMarijn。もう負けられないのは彼も一緒なのだ。どんなに相性が悪くても、勝たなければならない。
 

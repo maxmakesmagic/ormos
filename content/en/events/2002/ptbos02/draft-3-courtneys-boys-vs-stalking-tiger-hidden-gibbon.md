@@ -92,7 +92,7 @@ render_recovery:
   - Floating Shield
   occurrences: 46
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a857.jpg) 
+![](https://i.ormos.uk/8d/74/8d74da1f79cc9a44c83eebf860f0ff3f923ac20f2a16e4e6716064a0b95d7d6f.jpg) 
 
 <table>&#10;    <tbody><tr>&#10;      <td>Courtney's Boys</td>&#10;      <td>Stalking Tiger Hidden Gibbon</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Gary Wise</td>&#10;      <td>Joshua Ravitz</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Neil Reeves</td>&#10;      <td>Matthew Urban</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Bob Maher, Jr.</td>&#10;      <td>Paul Jordan</td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -121,7 +121,7 @@ The first *Judgment* pack gave Urban Masked Gorgon, Jordan a Giant Warthog, Wise
 **Maher:** Oh, he seemed thrilled. I was just laughing on the inside.  
 **Reeves:** I was laughing on the outside.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a856.jpg) **Sideboard:** Gary, are you going to splash black?  
+![](https://i.ormos.uk/36/a1/36a14ffce662fc6a2082f800b3648847fd2128f234bdda8dd8be48b8c1cfc272.jpg) **Sideboard:** Gary, are you going to splash black?  
 **Wise:** I have a lot of cards here. I don't think it's going to be necessary.
 
 **Sideboard:** I noticed that during the first pack you took Dirty Wererat over Whispering Shade. Is that something that you think is just better for the black on black matchup?  

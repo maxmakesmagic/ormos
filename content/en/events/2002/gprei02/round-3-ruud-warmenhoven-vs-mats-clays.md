@@ -88,7 +88,7 @@ render_recovery:
   - Tangle Wire
   occurrences: 41
 ---
-![](http://www.wizards.com/sideboard/images/gprei02/a978.jpg)
+![](https://i.ormos.uk/9d/19/9d19b741db8c2f5955c19ae7436144512b9199c875dccf6edf03454699cee2da.jpg)
 
 Ruud Warmenhoven is perhaps known more for the occasional stint he puts in to help the Sideboard coverage. Pro Tour Houston was pretty good for the Dutchman as he finished in the money in 60th place. Today he's playing a similar Oath deck to the one he ran at the Pro Tour. Instead of Oathing up Cognivores his deck has Battlefield Scroungers and Phantom Nishobas. His opponent, Mats Clays from Belgium, is running the suicide black deck that has seen a bit of a resurgence of late.
 
@@ -98,7 +98,7 @@ With an absence of early pressure it looked like Clays wasn't going to get into 
 
 A Treetop Village took care of that and then Living Wish fetched Palinchron to hold off a Festering Goblin and Carnophage. Cunning Wish fetched Stroke of Genius and the Dutchman suddenly went 5 cards up.
 
-![](http://www.wizards.com/sideboard/images/gprei02/a980.jpg)
+![](https://i.ormos.uk/b8/e5/b8e5888ecfdcfaaf97567041e2413686013cfb5c60ae9b466f83a5e11cbc60e6.jpg)
 
 An Oath of Druids provided the final nail. Clays couldn't afford to keep a creature on the table while Warmenhoven battered him with Treetop Villages.
 
@@ -110,7 +110,7 @@ Warmenhoven 1-1 Clays
 
 Warmenhoven opened with a Yavimaya Coast that Clays immediately ripped off the board with a Wasteland. The Belgian then proceeded to take Warm's hand apart with Unmask and Duress. This enabled him to drop a Slayer then follow it with a Skittering Skirge. A Repulse on the Slayer slowed down the damage but Clays was still picking holes in Warm's hand with Cabal Therapy. Flashing it back got rid of the Skirge so Clays could start casting creatures again. The Slayer returned and at 5 life Warmenhoven was in trouble. He thought hard and Intuitioned for Oath of Druids, taking damage off a painland.
 
-![](http://www.wizards.com/sideboard/images/gprei02/a979.jpg)
+![](https://i.ormos.uk/47/c5/47c577f54ed7ca30f7598ae5589b2252be3e01dacbfccf8ed050f0d823e1780c.jpg)
 
 The Oath suddenly looked less than effective as Clays found a third land and summoned three Carnophage. Oath hit Phantom Nishoba and while that didn't look like it would be enough Warmenhoven used Cunning Wish to fetch Constant Mists from the board and suddenly the game looked completely different.
 

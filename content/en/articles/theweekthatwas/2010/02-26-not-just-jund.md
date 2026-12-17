@@ -110,7 +110,7 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/ptsd10/top8_gortzen.jpg)
+![](https://i.ormos.uk/6a/89/6a89c5f04314b35b91050cac9dfe5b438005262235b63f08090910c7a4482f46.jpg)
 
 Pro Tour–San Diego is in the books! Congratulations to Germany's Simon Görtzen on his hard fought victory. I know that many people were dissapointed to see a Jund-on-Jund Finals to a Standard Pro Tour, but I assure you that the event—and the format—was not just Jund. I have also seen multiple posts that called out the format's most-played archetype a deck devoid of skill, and I would like to take a moment to refute that claim with the performances of both of the finalists from Pro Tour–San Diego. You simply do not reach the the Finals of a Pro Tour without the skill to navigate mirror matches, a field full of hate, and six rounds of Limited.
 
@@ -120,7 +120,7 @@ According to Kyle it was a strategy that neither A.J. or Owen had seen anyone el
 
 Görtzen dubbed his approach to Jund as the "No Removal, All Land" plan. While he was running [Maelstrom Pulse](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) and [Lightning Bolt](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), Simon did not run any [Terminate](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)s in the main deck in favor of going up to 27 lands—including the addition of [Lavaclaw Reaches](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavaclaw+Reaches). This was not a case of someone being too lazy to test for a Pro Tour and just picking up Jund off their pile of decks. This was an innovative build honed through testing that did not look like the other Jund decks in the Top 8. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw79_ven1.jpg)  
+![](https://i.ormos.uk/f9/52/f952aaf1823c454c40dee79a7d083a5f8ba18a1819936c3f98ca61603b90f9ce.jpg)  
 
 I was very impressed with Simon. When I had the chance to speak with him over the lunch break, he expressed excitement about playing Luis Scott-Vargas in the Semifinals. LSV was riding a 17-match win streak and had what seemed like the entire world cheering for him—other players in the Top 8 cheered when he he won his Quarterfinal match. There are not many players who would eagerly embrace the role of giant-killer, but Simon knew that if he was going to win the Pro Tour, his bracket crossed paths with history. 
 
@@ -523,11 +523,11 @@ Conrad did not feel like he played as well as the deck deserved and had to scrap
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/twtw/twtw79_ven2.jpg)  
+![](https://i.ormos.uk/e7/85/e78557e798bfebcfe387ce1ab2781676963608452bd1bf19d65cbb79ef2b517f.jpg)  
 
 Perhaps my favorite deck from the event (and one that was quite feared by everyone else in the Top 8) was Niels Viaene's Esper deck that used [Open the Vaults](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults) to return [Filigree Angel](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filigree+Angel)—and whatever other artifacts and enchantments that happened to be laying around in there—from the graveyard to the battlefield. Niels was the one player who loved to play against Jund's [Blightning](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning)s and even said that at least one player sided them out against him in the Swiss rounds rather than help Niels stock his graveyard. Niels's deck ran a little light on land—and a little heavy on cards at 61—and was further set back by a [Maelstrom Pulse](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) as a [Stone Rain](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) on one of his Borderposts. It was an amazing Pro Tour debut for Niels, who finds himself tied with Matt Nass for the Rookie of the Year lead two events into the season. 
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptsd10/r16_viaene.jpg) I interviewed the Belgian rookie about his GP Oakland / PT San Diego road trip, his **Magic** career, and the so-called "creepy Belgian doll" that was his good luck charm throughout the event. I met Niels in Oakland when he had taken to getting pictures taken with various people at the event holding his travel companion André the Astronaut. Little did I know at that point he would soon be making the Top 8 of his very first PT event. 
+![](https://i.ormos.uk/f2/5b/f25b5c7291bb018fdd359ff4c49e1f418f7e9cf3ad4a9112a67221b57f7d5bf4.jpg) I interviewed the Belgian rookie about his GP Oakland / PT San Diego road trip, his **Magic** career, and the so-called "creepy Belgian doll" that was his good luck charm throughout the event. I met Niels in Oakland when he had taken to getting pictures taken with various people at the event holding his travel companion André the Astronaut. Little did I know at that point he would soon be making the Top 8 of his very first PT event. 
 
 ***BDM:** We got all your biographical information in the Top 8 Profile, but tell me about how you got started playing **Magic**.*
 
@@ -549,7 +549,7 @@ Perhaps my favorite deck from the event (and one that was quite feared by everyo
 
 **Niels:** It seemed foolish to go to another continent for just a weekend, so the vacation was quickly increased. The fact that GP–Oakland was within range only added two days to the trip at that point. And I must say I am glad I did. It gave me time to wear off jetlag and let me visit Yosemite National Park.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptsd10/r6_lybaert.jpg)***BDM:** What can you tell us about André the Astronaut?*
+![](https://i.ormos.uk/f6/59/f6595a3f987105f36203ba1b4a92a50a730d20026e191fbb05fcdbdda88142bd.jpg)***BDM:** What can you tell us about André the Astronaut?*
 
 **Niels:** André is a doll I found in a trunk of carnival clothing in my chiro (kinda like a Boy Scouts troup). He became my travel companion and I took him to America with the idea to do a comic book story about André tagging long secretly because he thought we were going to Houston so he could become a real astronaut. When I failed to make Day Two in Oakland I needed something to occupy me after I 1-2ed the PTQ, and I altered André's story a bit. He turned into a tool to get to know people and upon noticing the unusually high concentration of attractive girls they became prime targets.
 
@@ -679,4 +679,4 @@ Full San Diego Winners List
 
 There's a lot more that goes on at the Pro Tour than just the main event. Take a look [here at the winners of more than 50 other prizes](https://web.archive.org/web/20100226000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtg/daily/eventcoverage/ptsd10/peprizes) handed out across the four days of public events. Tom Raney, who won the WPN Open, will get to do this all over again in San Juan thanks to the prize of airfare and hotel at the next Pro Tour!
 
-[![](http://wizards.com//mtg/images/daily/ads/WWK_Game_Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100226000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts%20)
+[![](https://i.ormos.uk/5e/32/5e3290dee782c9ac8ca5a482206365d0efc643773751b5072579572723f1f8d4.jpg)](https://web.archive.org/web/20100226000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts%20)

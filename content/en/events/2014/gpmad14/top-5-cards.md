@@ -81,7 +81,7 @@ Few people were expecting [Birthing Pod](https://web.archive.org/web/20141116000
 So Pod decks in all shapes have been leaving a lasting impression in the Spanish Capital, so don't expect them to disappear off the radar anytime soon.
 
   
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)
+![](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)
 
 ### 2\. [Scapeshift](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
 
@@ -90,7 +90,7 @@ The runner-up in the most popular deck choice of the players that made day 2 cat
 It's surprising to see a seemingly slower deck do this well in a metagame that was supposedly dominated by a deck that could wrap things up as early as turn 3 as well as the very aggressive Delver decks that came in a variety of forms, with UW Delver earning the crown as the most popular day 2 deck.
 
   
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
 ### 1\. [Tarmogoyf](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 

@@ -96,7 +96,7 @@ Two of the most popular sideboard cards that players added to improve their matc
 
 Other players specifically chose a deck with a good matchup against Turbo Fog. Since direct damage effects aren't stopped by [Root Snare](https://web.archive.org/web/20180811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Root+Snare) or [Haze of Pollen](https://web.archive.org/web/20180811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haze+of+Pollen), Mono-Red Flame with [Wizard's Lightning](https://web.archive.org/web/20180811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard%27s+Lightning) or Mono-Blue Storm with [Aetherflux Reservoir](https://web.archive.org/web/20180811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherflux+Reservoir) appeared to be well positioned. We saw plenty of those decks in the feature match area throughout the day, and two Mono-Red Flame players made it to the 7-0 tables. Both of their pilots mentioned their matchup against Turbo Fog as a key reason for their deck choice.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20180811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20180811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%27s+Defeat)](https://web.archive.org/web/20180811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Defeat)
 

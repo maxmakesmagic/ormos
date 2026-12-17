@@ -44,7 +44,7 @@ archive_source:
   sha256: 3d4225b4abb2ebe217cf2382aef8524307fc18c3e2bed4f7963f287841c56179
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPGOT01/draft1a.jpg)*Table 3*
+![](https://i.ormos.uk/f0/3d/f03d5f1e76b817df87cc346be194171258fe9abb5d3cb2cdc1af1668b3854cef.jpg)*Table 3*
 
 Zvi went into this draft intending to avoid the red/black cards as he expected them to be overdrafted.
 
@@ -96,7 +96,7 @@ Quirion Sentinel, **Might Weaver**. Sig: Ardent Soldier.
 
 The rest of the picks in this set of boosters were weak for both players.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPGOT01/draft1.jpg)*These were the colors that the players had adopted after this first set of boosters. They all remained in those colors from that point onwards*
+![](https://i.ormos.uk/72/41/7241660495f645af176d21a8002d8f3f1ee93aaa6a61222af38caf7522a7f63c.jpg)*These were the colors that the players had adopted after this first set of boosters. They all remained in those colors from that point onwards*
 
 Yes, there were 7 black players in a row and Zvi was at the end of them with his first pick Blazing Specter, so he was definitely right to try to shift to heavier green and only splash for black cards. The underdrafted color on this table was white.
 

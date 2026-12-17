@@ -118,7 +118,7 @@ Obviously, the finished product worked out exceptionally well. [Lightning Angel]
 
 ### Ichorid
 
-![Ichorid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ichorid)
+![Ichorid](https://i.ormos.uk/34/b9/34b9418b597e384cab8371b8c23a24971ed9e0d88876027f964426ba89775834.jpg)
 
 Art description: "This card needs to show a horrible-looking non-human creature about to attack the viewer. It should be coming out of a grave after feasting on a corpse."
 

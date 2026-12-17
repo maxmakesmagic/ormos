@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/983.jpg)
+![](https://i.ormos.uk/e0/ba/e0ba93a7294817303e78f9d8d488e77b563c02cb4e3697be3b8db074ee833f60.jpg)
 
 Andy Stokinger, who is coming off a top 64 finish at Pro Tour: Nice and is noted for maintaining the notorious Team Academy website, faced off against Laura Karem. Karem hails from Kentucky and recently finished 27th at Grand Prix Atlanta. Both players came to the table cool, calm, and collected.
 
@@ -59,7 +59,7 @@ The matchup pitted Karem's blue, red, and white control deck versus Stokinger's 
 
 Stokinger won the roll, and chose to play first. He started the party with a second turn [Merfolk Looter](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter). He tried to follow that up with a [Wild Mongrel](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), but Karem would have none of that and Counterspelled the dog. But when it rains, it pours, and on his next turn his next Mongrel made it to the table assisted by a madness-paid [Circular Logic](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/984.jpg)
+![](https://i.ormos.uk/a5/32/a532aabdeb5a1e26afcb9aeee47cdfc9448ea1195cf5b831d2eff5ad911dc895.jpg)
 
 Karem's stock appeared to sink low as she could only meet Stokinger's third Mongrel with a [Memory Lapse](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse). Stokinger's [Wild Mongrel](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) kept nipping at her heels, bringing her life total to 14. She threw a [Prophetic Bolt](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) at Stokinger's [Merfolk Looter](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter), but it was met a [Circular Logic](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic). She then was able to Fire away the Looter, and [Fact or Fiction](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)ed to [Prophetic Bolt](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) a newly cast Mongrel. But Stokinger topdecked a fourth Mongrel, and Karem needed amazing draws to stay in the game.
 
@@ -71,7 +71,7 @@ Stokinger kept attacking with his sole creature, [Wild Mongrel](https://web.arch
 
 Laura Karem - Andy Stokinger 1-0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/985.jpg)
+![](https://i.ormos.uk/26/ae/26aeed42293c2c00f5c9e70a8f1feeb137c42a8a300589ca086844bed7e77bf5.jpg)
 
 Game 2 was a far smoother affair, with Stokinger bringing the beats with a turn 2 Mongrel. Karem failed to make a land drop on her third turn. She drew a mountain off the top on her fourth turn and played an [Earthquake](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthquake) for two. Stokinger discarded an irrelevant [Epicenter](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epicenter) and kept the beats up, adding a [Merfolk Looter](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) to his side. Karem had a [Wrath of God](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) in hand, but few counters and needed to draw a second source of white mana to clear the board. She couldn't find it, and Stokinger put his own life on the line to soak up a [Flaming Gambit](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaming+Gambit) and defeat Karem.
 

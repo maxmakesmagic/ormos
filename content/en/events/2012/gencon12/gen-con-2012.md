@@ -445,7 +445,7 @@ render_recovery:
   - Sigarda, Host of Herons
   occurrences: 986
 ---
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012_banner2.jpg) 
+![](https://i.ormos.uk/0c/dd/0cdd6a50c246c22ea0357f0d40064b8d2e2d2e747bc590dcd92fb65ff4f26412.jpg) 
 
   
 
@@ -473,11 +473,11 @@ While the Legacy Championship was going on here in Gen Con, the **Magic Online**
 
 Hey! Look at this cool **Magic** armor David O'Brien made!
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012_armor1.jpg) 
+![](https://i.ormos.uk/78/98/78980ca68fe61380811e05e369a5a0ec3d84d69a5bf15a5f5785a00204774913.jpg) 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012_armor2.jpg) 
+![](https://i.ormos.uk/e3/c9/e3c97b405f3165d8c732bb68fc8488da7478bbc430b65f71e17e1feb528aa31e.jpg) 
 
   
   
@@ -1058,7 +1058,7 @@ And here are the Top 8 decklists!
 
 So, Cardhalla. It's getting kind of big. In fact, it's almost too big to process.
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012_cardhalladay2.jpg) 
+![](https://i.ormos.uk/a9/96/a9965506f6bc391acadc2650f3c6dac6a6917c6a94d415004c418756c643994c.jpg) 
 
   
 
@@ -1066,7 +1066,7 @@ Yikes! And we're not done yet!
 
 In an attempt to make sense out of it, here's a piece that caught our eye.
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012_cardhalladay2a.jpg) 
+![](https://i.ormos.uk/1a/a5/1aa5b9a1e0b9001cce55c85c097be2afd637e92bbfb4ace2f3812d2523689a9e.jpg) 
 
   
 
@@ -1102,7 +1102,7 @@ In the final game, Lanigra had a great start, with a land, a Black Lotus, and Ja
 
 One of the Revokers got killed by an Ingot Chewer (prompting Lanigra to announce, "Evoke your Revoker"), but it was replaced by another. A few turns of sparringave Lanigra the time he needed to draw Hurkyl's Recall and cast it at the end of Christiansen's turn. Then on Lanigra's turn, he drew Time Vault, which combines very nicely with the Voltaic Key. One handshake later, Marc Lanigra had won!
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/vintage_lanigratimetwister.jpg) 
+![](https://i.ormos.uk/ed/7c/ed7c72a592eebccafcb4ebfe54d9c3733b6d5f432335dfb26b7657b32dea148d.jpg) 
 
   
   
@@ -1701,35 +1701,35 @@ One of the Revokers got killed by an Ingot Chewer (prompting Lanigra to announce
 
 The Vintage Championships have a Top 8! And here they are!
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/vintage_lanigra.jpg) 
+![](https://i.ormos.uk/25/c5/25c52b366266b98240fe6f1af1e200faa09fa682092bab2714693572784b8dd8.jpg) 
 
 *Marc Lanigra* 
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/vintage_kraigher.jpg) 
+![](https://i.ormos.uk/96/2a/962a57898b19ffadd3d5193397c302f951aa2ddeca11dfa27b0d49d35697fa56.jpg) 
 
 *Greg Kraigher* 
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/vintage_scheffenacker.jpg) 
+![](https://i.ormos.uk/a6/b8/a6b898716cd1382b194404cb6edc3bd2a37ce487a5cb446354cdbcfaf3356b00.jpg) 
 
 *Michael Scheffenaker* 
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/vintage_schuett.jpg) 
+![](https://i.ormos.uk/3a/4a/3a4adc9ee6ed4aa72e96140be565dd43c62a5af7f1bc6bf8c87f1b28c11cf0e2.jpg) 
 
 *Court Schuett* 
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/vintage_forino.jpg) 
+![](https://i.ormos.uk/f4/c8/f4c821f45029c8157bccbc36b757027c00031f14ed8f905fe5cf672beb85fe20.jpg) 
 
 *Raffaele Forino* 
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/vintage_gouthro.jpg) 
+![](https://i.ormos.uk/61/0c/610c76855cb853e27fa8dcaa2289f5a5c77d7345c2cc746c7aba142b6e173cba.jpg) 
 
 *Michael Gouthro* 
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/vintage_christiansen.jpg) 
+![](https://i.ormos.uk/b1/61/b16145823d074ea196f2908c8739467d3e15073d357ba15189d6b0d521d5b27c.jpg) 
 
 *Blaine Christiansen* 
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/vintage_poenisch.jpg) 
+![](https://i.ormos.uk/d5/08/d50876238e9a4bf7b1d5e80612632997f492b7cb8a086bd1116e550631865a90.jpg) 
 
 *Kevin Poenisch* 
 
@@ -1746,27 +1746,27 @@ The Top 8 is happening right now! Stay tuned for results and decklists.
 
 While we wait for the Vintage Championships to reach the Top 8, here are some pictures from the halls of Gen Con (mostly Halls F and G, where Trading Card Games and **Magic** take place). It's just like being here!
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_akroma.jpg) 
+![](https://i.ormos.uk/61/65/61656eef15174b811eebda6cfbf74e0db4e8458f0a8e901aeaf4841065549821.jpg) 
 
 *This massive statue of Akroma, Angel of Wrath marks the spot where **Magic** takes over the hall. It's also a useful meeting spot!* 
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_mtgo.jpg) 
+![](https://i.ormos.uk/2a/70/2a70947baafeb72dce900ff0c48dfe80a4d5e8fb6f63f0123ec8d66985763371.jpg) 
 
  ***Magic Online** tournaments are going on all weekend, too!* 
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_wmcjudges.jpg) 
+![](https://i.ormos.uk/ff/87/ff871fefb8240952aecfa59f594dcd5380d216d1fd9079fd47cc23ab3fe1f29f.jpg) 
 
 *This gang of sinister-looking characters are in charge of judging the World **Magic** Cup.* 
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_davewilliams.jpg) 
+![](https://i.ormos.uk/3d/cb/3dcba61d2dc4937b3e3609f39b12e46dd7651ba9feb27c8e7689137e5061ac89.jpg) 
 
 *Even a celebrity like Dave Williams needs some alone time sometimes.* 
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_silhouette.jpg) 
+![](https://i.ormos.uk/2b/f3/2bf3a12217e830bc69097ce5600d2084e311f508c2bdb3618043f277cab5a147.jpg) 
 
 *Here, we see a mysterious figure doing something mysterious.* 
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_horns.jpg) 
+![](https://i.ormos.uk/9b/08/9b08eb9aa63f5f9a88d3298f900fd57f56b68709586f5a24012a2e1503cd2846.jpg) 
 
 *The horns of Nicol Bolas are a symbol of might and power. And style!* 
 
@@ -1780,17 +1780,17 @@ We've had a request for more coverage of the Vintage Championship. Unfortunately
 
 Right now, Round 6 has about ten minutes to go. Here were the standings going into the current round:
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_vintr5st.jpg) 
+![](https://i.ormos.uk/1b/8e/1b8ea5661075dedefc19cd8a53b5a924023af1aed6b6014377e1743bddd96242.jpg) 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_vintr5st2.jpg) 
+![](https://i.ormos.uk/f8/ad/f8ada0baa5ae1f8a482f93d03e422aba3422285949ebfae20f755a4c71cf65ba.jpg) 
 
   
 
 And if that's not showy enough for you, they just put out the enormous Timetwister someone's going to win:
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_timetwister.jpg) 
+![](https://i.ormos.uk/4e/b0/4eb016f105c7911df15183a8746e18abaabe7ca3d016974995bd03eaad4c0d7f.jpg) 
 
   
   
@@ -1801,17 +1801,17 @@ And if that's not showy enough for you, they just put out the enormous Timetwist
 
 The winner of the Friday Night **Magic** Championship was CJ Steele, who met Samy Younis in the finals. Both Steele and Younis play FNM at [Top Shelf Games](https://web.archive.org/web/20120817000000/http://locator.wizards.com/#brand=magic&a=location&loc=328921&orgid=17705&addrid=328921&p=fort+wayne,+in) in Fort Wayne, Indiana, which makes them practically the home team here in Indianapolis. Top Shelf Games is going to show off these two handsome displays of every FNM promo card:
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_fnmcards1.jpg) 
+![](https://i.ormos.uk/49/29/492908332d4c16d1f9acc4e28b36f6fccb1dce31b170d749f9899092dc277f58.jpg) 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_fnmcards2.jpg) 
+![](https://i.ormos.uk/40/4b/404bd1e4a5d8cc85039a00f91ba4fa5e48685160509c8167aa5027b683dbb1e4.jpg) 
 
   
 
 Of course, there was also a trophy for the winner:
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_fnmtrophy.jpg) 
+![](https://i.ormos.uk/d4/16/d41624a1129a08db44cf3227f14af994a63fd185a02db3ab2d1890c0a54cd8e1.jpg) 
 
   
 
@@ -2378,17 +2378,17 @@ There's a *lot* of **Magic** being played here at Gen Con. And there's a lot of 
 
 The answer: **Cardhalla**. A space has been set aside for people to take all the extra cards and build things. Things like Space Needles!
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_cardhalla1a.jpg) 
+![](https://i.ormos.uk/1d/f7/1df7981088fc58a9731f94a981de39dabb92c4589408bc2159364dba950dc166.jpg) 
 
   
 
 This is going to go on all weekend, and then the whole thing will get destroyed for charity. We'll check in occasionally to see what's been constructed. People have already done some very impressive work!
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_cardhalla1b.jpg) 
+![](https://i.ormos.uk/7b/8d/7b8d83defc8abd34c79eadede773790be5bed696baf289cf3e88a5e617101528.jpg) 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/wmc12/gc2012blog_cardhalla1c.jpg) 
+![](https://i.ormos.uk/04/71/0471e4830e793e162ddd01561a8fbe6dffd19c247f05ae9278997352fb972bbd.jpg) 
 
   
   

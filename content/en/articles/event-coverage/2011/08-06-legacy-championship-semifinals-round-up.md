@@ -58,7 +58,7 @@ Jace, Sculptor Extraordinaire came down the next turn, and that was all she wrot
 
 **David Gleicher 1 – 0 Jared Kohler**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/usnat11/LSF%20-%20Gleicher.JPG"></div>&#10;&#10;			<div><i>David Gleicher</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/19/eb/19eb82acf41ffd62a1e7e77985eb28fa85fbfb3a273c7707c5f78b09f4ebb36f.jpg"></div>&#10;&#10;			<div><i>David Gleicher</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Two
 
@@ -86,7 +86,7 @@ Just then, Jared top-decked something that caused his opponent to groan – anot
 
 Jared Kohler advances to the finals!
 
-![](http://archive.wizards.com/mtg/images/daily/events/usnat11/line.png)
+![](https://i.ormos.uk/54/07/5407c3ef29627f4dea8751fbe3a5ff86f172fc10012c3a677f1f78fb3c742d05.png)
 
 ### Reed Hartman (NO-RUG) vs. Bernie Wen (U/W [Standstill](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill))
 

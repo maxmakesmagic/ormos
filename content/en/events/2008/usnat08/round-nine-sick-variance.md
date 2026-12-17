@@ -89,7 +89,7 @@ render_recovery:
 
 "Not for long," grinned Sam who was sitting pretty at 8-1 himself. Currently a resident of Las Vegas, Nevada, Sam is best known for his Top 8 finish at Pro Tour Valencia playing with Affinity. David Sharfman is best known – to observers of U.S. Nationals anyway – for not losing in Constructed at Nats. He has accumulated close to 20 Constructed wins at Nationals in the last three years and if there was any chance to stick him with a loss it would be in Limited. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r9_samstein.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Stein is looking to tarnish David Sharfman's record.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/31/49/3149d069ad19186af3427133e651c6e323348a5c14f3653108435fcfd2125164.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Stein is looking to tarnish David Sharfman's record.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 David went 7-0 at Nats two years ago only to finish 9th off of a 3-4 record in Limited. David had ground into Nationals the last three times and had little Limited prep leading up to each event. This year he was prequalified and came armed with extensive knowledge of the current Limited format. 
 
@@ -105,7 +105,7 @@ Sam Stein – 0 David Sharfman - 1
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r9_sharfman.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Sharfman has a nice hat</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/13/2d/132d5523ec5741a8c1bce61e15636db6edc1d064e59146cee58c5dba47d458ab.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Sharfman has a nice hat</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Sam looked at a hand with almost all blue cards and three Forests but elected to keep and had to pass the first three turns without a play. David's draw was not nearly as punishing this game, starting out with Rustrazor Butcher and Gravelgill Duo. A fourth Forest from Sam let him deploy Wildslayer Elves. It traded with the Gravelgill after David played Power of Fire on his wither guy. Sam's Illuminated Folio would be turned on for several turns thanks to his grip full of blue cards but he would have to wait a turn to untap some mana. David added Sootwalkers to his side of the board.
 
@@ -119,7 +119,7 @@ The judge dropped one on the table but Sam looked at the lands in his hand and c
 
 David added Lingering Tormentor to his board but could not get in a good attack after Sam tapped the Macabre. Sam converted another land into a token and got in for one with his Silkbind. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r9_steinandsharfman.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Stein and Sharfman battle for top dog</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/58/a4/58a47c3dde4c24f24c32b41d4339ffd275765c5fa52086d3799c8cf0085cce1c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Stein and Sharfman battle for top dog</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
  David was content to slowly drain Sam's life with his extra lands. Sam was gaining steam though and was able to attack with two tokens and the Faerie. David took six and let the Silkbind bounce off of his Faerie Macabre. Things became more problematic for Sam when David added Fang Skulkin to the mix. Faerie Macabre got in unmolested and Sam fell to three from another siphoning of his life. David was out of cards but every land was one step closer to the inevitable.

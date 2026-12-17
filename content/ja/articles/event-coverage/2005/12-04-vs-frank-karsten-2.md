@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fin1.jpg)*伝説の戦いは、さわやかな握手から！*
+![](https://i.ormos.uk/30/ef/30ef2c2a7c01ee5fa3f40b3d3b9ddc090a4cc3b036380fc38d2b3bc8e33b3997.jpg)*伝説の戦いは、さわやかな握手から！*
 
 団体戦初優勝にわきかえったその直後、またひとりの男が、偉業に挑もうとしていた。  
  彼の名は**森 勝洋(東京)**。
@@ -125,7 +125,7 @@ Karstenはこれまた当然とばかりに、《よりよい品物》をプレ�
  －1《ロクソドンの教主/[Loxodon Hierarch](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch)》  
  －2《セレズニアのギルド魔道士/[Selesnya Guildmage](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage)》
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/f_mori.jpg)*森 勝洋*
+![](https://i.ormos.uk/4b/48/4b48cdc1cb7afa684a816b698dffeb2bdd38eb12145a4833c519421fac498865.jpg)*森 勝洋*
 
 ### Game 2
 
@@ -171,7 +171,7 @@ Karstenは残したマナで《魂無き蘇生/[Soulless Revival](https://web.ar
 
 森はここからサイドボーディングなし。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fin_karsten.jpg)*オランダのカーステン*
+![](https://i.ormos.uk/cc/2b/cc2b31faeb5dc7822dad171e84de705d9f9238cf9c41a36e96ae21a0dbf33e34.jpg)*オランダのカーステン*
 
 ### Game 3
 
@@ -219,7 +219,7 @@ Karstenの《師範の占い独楽/[Sensei's Divining Top](https://web.archive.o
 俺らがこれからいい試合にするのだから。  
  そう続くように思えた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fin_morikatsu.jpg)*森 勝洋*
+![](https://i.ormos.uk/0f/f9/0ff95105cee387869a15200d027eda36884f5393ae1fd873ddc1f3e9f8e744ed.jpg)*森 勝洋*
 
 ### Game 4
 
@@ -282,7 +282,7 @@ Karstenは満面の笑みを浮かべ、
  　  
 **森 –3 Karsten -1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fin_champ.jpg)*452*
+![](https://i.ormos.uk/13/f7/13f7e828b43e0011a36576e614d55e7b9c8ff10753c25708b7ab66e8b2e4b772.jpg)*452*
 
 栄光を手にした森のもとに、ここまでの練習をともにした無二の盟友・"Player of the Year"**津村 健志**と、**大礒 正嗣**・**志村 一郎**が駆け寄る。**諸藤 拓馬**も、あの満面の笑みで彼らを見つめている。
 

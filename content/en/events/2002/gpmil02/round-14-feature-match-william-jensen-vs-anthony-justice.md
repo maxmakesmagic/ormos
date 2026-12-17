@@ -124,13 +124,13 @@ render_recovery:
   - Glacial Wall
   occurrences: 106
 ---
-![](http://www.wizards.com/sideboard/images/gpmil02/895.jpg)
+![](https://i.ormos.uk/65/85/65851540db4722c0b682b13631c8818fb466cbc453e7e069b6d6aa353cc50a99.jpg)
 
 These two players squared off with their rogue decks for a shot at the top eight. Justice brought his counter burn strategy to the table, but it could be argued that without the Battle of Wits, Jensen's deck is a gigantic direct damage deck. When Huey first presented his deck, Justice just looked at this gigantic pile of cards which towered up to his neck. Just before the first game began, the judges swooped down. Random deck check time! A full squadron of officials were needed to sort and check Huey's deck, and four more were needed to randomize it afterwards. Fifteen (count 'em-fifteen!) minutes later, the match finally started.
 
 ### Game One
 
-![](http://www.wizards.com/sideboard/images/gpmil02/896.jpg)
+![](https://i.ormos.uk/38/e0/38e0897287003a2da1ef56b7cc292c138de8685ea057a4b8a2eb7e4f384490d7.jpg)
 
 Justice started the match with an Island and a Mountain. He cycled an Ice to tap down on of William's lands on turn two, and then cast a Sleight of Hand on his own. To his despair, Justice failed to find a third land! Jensen took quick advantage of this situation, leading with a Probe (no kicker) on turn three and an Addle on turn five, revealing Anthony's hand of double Fact or Fiction, double Repulse, Syncopate and Urza's Rage. Although Justice reached his fourth land by turn six, the game was already over. Anthony cast his FoF during Baby Huey's 6th upkeep, and Huey didn't even bother looking at the cards. He simply split the piles randomly and cast a Battle of Wits. Justice simply scooped.
 

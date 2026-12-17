@@ -44,7 +44,7 @@ archive_source:
   sha256: 11b4f21512a25e8b70461c8df68621b0e72cda1464f4601c90aff6d445d48105
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/659.jpg)*Dan Clegg vs. Kai Budde*
+![](https://i.ormos.uk/32/50/325029d9fd2ac3ac37959a7e7e6a5e75ef447841ba1ba8e74e3825045df0976d.jpg)*Dan Clegg vs. Kai Budde*
 
 *Warning: Many creatures get repeatedly returned to owner's hand during this match*
 
@@ -70,7 +70,7 @@ With a white creature in play, Budde summoned a Phyrexian Bloodstock. He chose n
 
 Budde's Recover was "slightly" better. He used it to get back Marsh Crocodile, threatening to gate Bloodstock again sometime soon. This turn however, he cast Benalish Heralds. Clegg used Recoil on Benalish Heralds, forcing Budde to discard a Ravenous Rat, then cast Disciple of Kangee. Disciple's ability to turn creatures blue when giving them flying could counter Bloodstock's ability to kill white creatures in the future, so Budde needed to kill it right away.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/660.jpg)*Dan Clegg*
+![](https://i.ormos.uk/71/97/7197ccf416c73a425ec52d43c0be5d9eb6e3657116cdd6ff994919bdc815dfd6.jpg)*Dan Clegg*
 
 Budde recast the Heralds, and then cast Marsh Crocodile. With no cards in hand, he was able to use a cool timing trick - he put gating on the stack first, then put discard on the stack. When discard ability resolved, he had no cards in hand while Clegg was forced to lose a card. After that, Bloodstock was returned to his hand, taking out the summon-sick Disciple of Kangee in the process.
 
@@ -90,7 +90,7 @@ Clegg used Shackles to keep Tower Drake tapped, but Budde kicked an Arctic Merfo
 
 Budde finally drew a Cursed Flesh to kill Stormscape Apprentice, but Clegg topdecked yet another Apprentice, and had an Aurora Griffin to back it up. At this point time was called. Budde could no longer realistically win, but he could try not to lose within the next three turns. Budde bought himself some breathing space by casting a five point Soul Burn on Prison Barricade. With Lashknife Barrier in play, it was enough to kill the 2/4 creature and gain him some life. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/658.jpg)*Kai Budde*
+![](https://i.ormos.uk/89/d8/89d8e10823e515bda3b362a45c862ff1ad7042d4c1821f428c85cca6c6995a7b.jpg)*Kai Budde*
 
 Clegg drew a pair of lands in a row. He was able to deal two points of damage every turn with an Aurora Griffin and drain Budde for one every turn with a Stormscape Apprentice, but it wasn't enough. With only one turn left in the game, Budde was still at five life and Clegg was holding three lands in hand. 
 

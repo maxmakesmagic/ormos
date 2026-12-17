@@ -88,7 +88,7 @@ render_recovery:
   - Turn to Dust
   occurrences: 50
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm15_1.jpg) It was a classic matchup. One half of the Fabulous Ruel Brothers, versus gangster extraordinaire Tomi Walamies. Or at least, it would have been, with maximum witty banter, were it not for the early hour. When asked for their record, they had the following to say.
+![](https://i.ormos.uk/92/89/92897034d288fe648992026c5989b959fe4e119b485abc38019a7111439327b9.jpg) It was a classic matchup. One half of the Fabulous Ruel Brothers, versus gangster extraordinaire Tomi Walamies. Or at least, it would have been, with maximum witty banter, were it not for the early hour. When asked for their record, they had the following to say.
 
 "5-2. We both just lost." - Tomi Walamies
 
@@ -140,7 +140,7 @@ Walamies 1 - Ruel 1
 
 Walamies mulliganed a hand he called "a really tough decision". Though he managed a turn-three Krark-Clan Grunt, Ruel had already busted out with Steel Wall, Silver Myr and then Troll Ascetic. Walamies put down the big hammer and passed it back. Ruel's Thirst for Knowledge ditched a Clockwork Condor and got him the lands he needed.
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm15_2.jpg)
+![](https://i.ormos.uk/68/89/688994efd0fe8cf6c1d5c2ac3d8fc52ed090f4ef995aa754c3846b65652e53a5.jpg)
 
 Walamies made an Iron Myr and passed it back. Ruel settled in for the long game with Serum Tank. Walamies decided to press, equipping his Grunt and making a sacrificial Myr. He swung in. As expected, Ruel blocked with his Ascetic. However, when Walamies sacrificed his Myr, Ruel gave him a lesson in tempo with Regress on the Grunt.
 

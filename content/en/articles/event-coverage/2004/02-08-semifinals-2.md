@@ -60,7 +60,7 @@ Ken hesitated - he didn't have a Warhammer - "That's fair. What do you have?"
 
 "I don't have any."
 
-![Murderous Spoils](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murderous+Spoils)
+![Murderous Spoils](https://i.ormos.uk/7b/17/7b17a191c43e6c58f03ae9694f84aa11d88a5eb329d4efdbd03e2293d7486bb1.jpg)
 
 With that in mind, the players began. Ian won the die roll and chose to play first. He led with the [Leonin Elder](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Elder), proving that he was at least honest on that point. Ken replied with [Skullclamp](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp). On Ian's next turn he had to ask a judge for a ruling. He claimed to Ken that it mattered for the turn, so the players had to wait for the judge to get back to continue, but it was actually about the wording on [Murderous Spoils](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Spoils).
 
@@ -92,7 +92,7 @@ Ian began the game with the ideal white start: [Plains](https://web.archive.org/
 
 The first significant play of the game occurred when Ken decided to block Ian's [Razor Golem](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem) with [Grimclaw Bats](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimclaw+Bats) and [Disciple of the Vault](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault). Unfortunately for him, Ian had [Stir the Pride](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stir+the+Pride) to keep his Golem alive and kill both of the blockers. Ken's [Pewter Golem](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem), which he tapped out for, was then [Shatter](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)ed, putting Ian in full control of the game.
 
-![Hallow](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallow)
+![Hallow](https://i.ormos.uk/4b/56/4b5602efd00540d5111078c60db2c6cd49ccfb7e6e4071f3b3dac2e04ace1b88.jpg)
 
 Ken was finally able to get rid of the [Razor Golem](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem) by double blocking with [Woebearer](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woebearer) and [Chittering Rats](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats), but he was down to seven, and Ian again had [Mind's Eye](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Eye). 
 

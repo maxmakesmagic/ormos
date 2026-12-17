@@ -1099,7 +1099,7 @@ render_recovery:
 
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptsd04/qf1_1.jpg)
+![](https://i.ormos.uk/c4/41/c441d11dc24f8e5e4e5890369304eb4814d9f48735bc33db839f31f06c92266f.jpg)
 
 **-Anton Jonsson**  
  2001 ニューオリンズ5位  
@@ -1165,7 +1165,7 @@ render_recovery:
 
 先手大礒が開幕2ターンに何もできなかったのに対して、Jonssonは開幕ターンに《教議会の座席/Seat of the Synod》から《溶接の壺/Welding Jar》。続けて《ヴィダルケンの技術者/Vedalken Engineer》と好調だ。しかし大礒はこのエンドステップに《急報/Raise the Alarm》からアタックし、《空狩人の若人/Skyhunter Cub》を召喚。
 
-![](http://www.wizards.com/sideboard/images/ptsd04/qf1_2.jpg)
+![](https://i.ormos.uk/d0/5c/d05cd2612e85fb4babae10a755cd66c5e9f2d41cf18b2544249025bbcff8fe0d.jpg)
 
 Jonssonはセットランドからの《物読み/Thoughtcast》のみでターンエンド。大礒は4ターン目にまずアタック宣言。これでJonssonのライフを14に。戦闘後に《テル＝ジラードの流刑者/Tel-Jilad Exile》を召喚した。対するJonssonは4ターン目に島親和こと《尖塔のゴーレム/Spire Golem》を展開。
 
@@ -1232,7 +1232,7 @@ Jonssonは《金屑ワームの鎧/Slagwurm Armor》も《陰極器/Cathodion》
 
 そして大礒のターン。Jonssonは《しずく》でライフを回復して9点に。大礒は《レオニンの居衛/Leonin Den-Guard》に《ヴァルショクの篭手/Vulshok Gauntlets》を装着し、アタック宣言。これをJonssonは《ヴィダルケンの技術者/Vedalken Engineer》、《尖塔のゴーレム/Spire Golem》、《ドロスのゴーレム/Dross Golem》でトリプルブロック。大礒は《技術者》と《ドロス》を葬ることにする。戦闘後、大礒は《機械仕掛けのコンドル/Clockwork Condor》に今更ながら《頭蓋骨絞め/Skullclamp》をプレイして装備させ、さらに《絡み森を歩む者/Tanglewalker》を召喚して《ヴァルショクの篭手/Vulshok Gauntlets》をまとわせてターンを終えた。
 
-![](http://www.wizards.com/sideboard/images/ptsd04/qf1_3.jpg)
+![](https://i.ormos.uk/fc/52/fc5233e994b7b3385511cbdc9601856957081c7ea934baa81cdfa2903a2e7e3b.jpg)
 
 そしてJonssonが《残響する衰微/Echoing Decay》をハンドから公開し、大礒は苦笑しながら右手を差し出すのみだった。
 

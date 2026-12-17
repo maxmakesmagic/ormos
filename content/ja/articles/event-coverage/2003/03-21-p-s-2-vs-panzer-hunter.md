@@ -44,7 +44,7 @@ archive_source:
   sha256: d1bd0d1ec3546961d021095e18b2079d95e421b42603e81ce891f49883d81a92
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a369.jpg)**P.S.2**  
+![](https://i.ormos.uk/43/9c/439cabf333fd9f5d842e1160bd90f2011228442103ce0299add74a49c7d8b653.jpg)**P.S.2**  
  A:黒田正城 ![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  B:森勝洋 ![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
  C:森田雅彦 ![Green mana](/assets/mana/green.svg)![Red mana](/assets/mana/red.svg)
@@ -113,7 +113,7 @@ Rare matters
 
 結局、ビートダウン路線を継続することがかなった黒田は、予定通りに続く石田の《変異/Morph》も裏向きのままの《殴り獣》で相打ちにしとめた。そして、第7ターンに《煙吐く発動者/[Smokespew Invoker](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokespew+Invoker)》をトップデッキし、第8ターンには![7 generic mana](/assets/mana/colorless7.svg)![Black mana](/assets/mana/black.svg)を綺麗にそろえることとなった。
 
-![Smother](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smother)
+![Smother](https://i.ormos.uk/73/73/73736a9c1336884ab913a4ecd82750f875f96f66e6a0be85cfa29412e43b1833.jpg)
 
 ***黒田：今にしてみると、あそこで《平和な心》を使ったこと、そして想定外だった《ナントゥーコの鞘虫》を即座に《燻し》できたというトコで、流れが戻ってきたのを実感しましたね。***
 
@@ -129,7 +129,7 @@ Rare matters
 
 続く黒田の《幽体スリヴァー/[Spectral Sliver](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Sliver)》をマナの無いうちに《虫つぶし/[Swat](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swat)》で除去してみせ、その上で地上に《変異/Morph》を配備し、なんとか石田も形勢の挽回をはかった。ここで踏みとどまれないと、Panzer Hunterの三大会連続決勝進出という大記録は潰えてしまうのだから。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a368.jpg)...ただ、黒田が凄い。本当に凄い。
+![](https://i.ormos.uk/84/d9/84d9912bbe657e7e7b1c652820c701847981d791d674f04365839ca78d19224c.jpg)...ただ、黒田が凄い。本当に凄い。
 
 素晴らしいタイミングでトップデッキした《死体の収穫者/[Corpse Harvester](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Harvester)》をすぐさまここで展開し、これによって次々と《煙吐く発動者/[Smokespew Invoker](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokespew+Invoker)》を呼び出してくるのである。
 

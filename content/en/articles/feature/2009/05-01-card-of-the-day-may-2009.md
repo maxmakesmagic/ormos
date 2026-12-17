@@ -69,11 +69,11 @@ render_recovery: []
 
 **[Mageta the Lion](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mageta+the+Lion)** – *Prophecy* rare. Regardless of his name, [Mageta the Lion](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mageta+the+Lion) is not actually a lion. In fact, he's a Human Spellshaper. "The Lion" is merely a nickname or sobriquet to indicate his ferocity in battle.
 
-![Reaper King](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reaper+King)
+![Reaper King](https://i.ormos.uk/44/c0/44c027632c4cc1ef9981a79a17a3e027070f2d44f6e96f681522453ffc0e7801.jpg)
 
 **[Reaper King](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King)** – *Shadowmoor* rare. The [Reaper King](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King) is one of the only **Magic** characters to personally respond to an [Ask Wizards question](/en/articles/askwizards/2008/01-01-ask-wizards-january-2008) (scroll down to January 8)! The only other one we can think of is [Akroma, Angel of Wrath](https://web.archive.org/web/20090501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroma%252C%2BAngel%2Bof%2BWrath), who answered [a whole week of questions](/en/articles/askwizards/2006/06-01-ask-wizards-june-2006) from June 12-16, 2006.
 
-![Little Girl](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Little+Girl)
+![Little Girl](https://i.ormos.uk/3e/79/3e7909027e6c53b7b29e0b6eeccd21ec2be2ac65c8b9ec86819198b3e7e4415a.jpg)
 
 **[Little Girl](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Little+Girl)** – *Unhinged* common. [Little Girl](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Little+Girl) was designed to be the smallest vanilla creature possible. When it was playtested, R&D found that it was a little weak (no surprise there!), but adding an ability would have ruined the gag. So she stayed the way she was.
 
@@ -85,11 +85,11 @@ render_recovery: []
 
 **[B-I-N-G-O](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=B-I-N-G-O)** – *Unhinged* rare. The numbers on the grid in [B-I-N-G-O](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=B-I-N-G-O) are laid out so that it takes some effort to give it +72/+72. Otherwise, they'd almost certainly be a [Magic Square](http://en.wikipedia.org/wiki/Magic_square). We've got kind of a reverse-trivia today!
 
-![Lord of Atlantis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+Atlantis)
+![Lord of Atlantis](https://i.ormos.uk/7d/2f/7d2f52a185898e1ccf20f0163fc795fef2d5330ac6137856f0c89ffc0c49110f.jpg)
 
 **[Lord of Atlantis](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)** – *Limited Edition Alpha* rare. Although "lord" has historically been the catchall term for a creature that gives +1/+1 to a particular type, [Lord of Atlantis](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) was the only one until *Planeshift*'s [Lord of the Undead](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Undead) that was actually called a "Lord" in its name.
 
-![Gaea's Liege](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Liege)
+![Gaea's Liege](https://i.ormos.uk/8e/e2/8ee27a84ffd8b30e41dbd8ee026880bebd55c43ba8fdd0839d6378d8ef817024.jpg)
 
 **[Gaea's Liege](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Liege)** – *Time Spiral Timeshifted* rare. This slot in the *Time Spiral Timeshifted* set was a choice between [Gaea's Liege](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Liege) and [Endless Wurm](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Wurm). Finally, the development team decided that the wurm was too similar to [Spectral Force](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Force) (as a giant creature) and [Auratog](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auratog) (as something that eats enchantments), so the Liege got the call.
 
@@ -125,7 +125,7 @@ render_recovery: []
 
 **[Crag Puca](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crag+Puca)** – *Eventide* uncommon. Pucas in **Magic** are based on the mythical Celtic creatures variously spelled "pooka", "phouka", "phooka", "pwca", or almost anything else within reason. They're essentially mischievous shapeshifters, where "mischievous" can mean anything from "playful" to "homicidal" depending on the story.
 
-![Wooden Sphere](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooden+Sphere)
+![Wooden Sphere](https://i.ormos.uk/d0/5b/d05bbc353dd2b3a321744385b8636fefef86709b7361d1f2da8052c71578cb92.jpg)
 
 **[Wooden Sphere](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooden+Sphere)** – *Seventh Edition* uncommon. Although it had been around since the days of *Limited Edition Alpha*, the venerable [Wooden Sphere](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooden+Sphere) never had flavor text until *Seventh Edition*. The "thousand limbs" the flavor text is talking about are tree branches.
 

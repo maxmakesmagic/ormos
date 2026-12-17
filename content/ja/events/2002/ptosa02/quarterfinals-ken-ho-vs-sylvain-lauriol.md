@@ -94,7 +94,7 @@ render_recovery:
   - Wild Mongrel
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptosa02/a698.jpg)とうとう始まった PT 大阪三日目。はたして優勝の栄光を掴み取るのは誰になるのだろうか。  
+![](https://i.ormos.uk/86/04/8604085a8364126d70f9263d4f702b0ad158d4f309af76b1bfff112ade950225.jpg)とうとう始まった PT 大阪三日目。はたして優勝の栄光を掴み取るのは誰になるのだろうか。  
  Ken、Sylvain 共に使用デッキは青緑マッドネス。  
  Ken は比較的スタンダードな構成。《強制/Compulsion》ではなく《行き詰まり/Standstill》を採用しているところが特徴。  
  Sylvain はどちらかというと青緑ターボスレッショルドと言った感じの構成で、《強制》に加えて《入念な研究/Careful Study》《打開/Breakthrough》《行き詰まり》を投入してある。
@@ -149,7 +149,7 @@ render_recovery:
 
 リセット後の展開はやはり Sylvain が有利。《熊人間》《シートンの斥候》が頑張っている為、なかなかアタックに行きづらい状況だ。《野生の雑種犬》への《麻痺の感触》もクリティカルに効いている。
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a697.jpg) ここで Ken、《熊人間》を《説得/Persuasion》することに成功するが、それをみた Sylvain、またしても《激動》で場にリセットをかける。ところが Ken、3 体目の《日を浴びるルートワラ》ドローし、一気に展開。次のターンに《熊人間》の入手にも成功し、形勢はやや Ken 有利に。
+![](https://i.ormos.uk/c9/d4/c9d4e67e1276f384449c111d2be50078483efbe01069ec4f71242234b51b584d.jpg) ここで Ken、《熊人間》を《説得/Persuasion》することに成功するが、それをみた Sylvain、またしても《激動》で場にリセットをかける。ところが Ken、3 体目の《日を浴びるルートワラ》ドローし、一気に展開。次のターンに《熊人間》の入手にも成功し、形勢はやや Ken 有利に。
 
 その後、《野生の雑種犬》《尊大なワーム》と繋いだ Ken が、《打開》でも有効打を引けなかった Sylvain を押し切った。
 

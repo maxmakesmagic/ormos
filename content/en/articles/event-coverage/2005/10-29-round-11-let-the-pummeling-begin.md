@@ -48,7 +48,7 @@ Before the match, I had to concede to Randy Buehler that the name Boros Deck Win
 
 "Boros Deck Wins is the logical descendant of Red Deck Wins, which is the deck he and Shuhei played in Columbus. Richmond Gun is just too obscure a reference," Randy explained.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm11_fujita.jpg)*Lost in thought, Fujita focused once the match started.*
+![](https://i.ormos.uk/6d/4f/6d4fd38745e162ac59eb739d9a19edd80b412431c9b22e6ba744cfcab5155599.jpg)*Lost in thought, Fujita focused once the match started.*
 
 Oh well, I tried. 
 
@@ -66,7 +66,7 @@ Fujita pretended to thing about and then put his hand behind his head to indicat
 
 Fujita started at his traditional 17 life and made [Grim Lavamancer](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) and [Savannah Lions](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions) on the first two turns. Olivier had [Arcbound Ravager](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) from Olivier. Tsuyoshi tried to [Lava Dart](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Dart) it and Olivier smiled and saved it with [Scale of Chiss-Goria](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scale+of+Chiss-Goria). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm11_ruel.jpg)*Ruel searched for answers but found few.*
+![](https://i.ormos.uk/c5/b9/c5b9b1edde64809d457c158d23fa00a4f16816afcd09910fdcba30216dc1a59a.jpg)*Ruel searched for answers but found few.*
 
 "Eleven rounds - this is the first time I use it."
 
@@ -82,7 +82,7 @@ Olivier saw the key play in that game as his decision to stray from Rock. "I pro
 
 Fujita 1, Ruel 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm11_kataki.jpg)*Not a pretty view for an Affinity player.*
+![](https://i.ormos.uk/bc/74/bc744c0cd39c4ec4aa6cc79e10216e1bfcdf223ecb5ccbdd60545cd91547fa59.jpg)*Not a pretty view for an Affinity player.*
 
 ### Game 2
 

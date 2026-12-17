@@ -94,7 +94,7 @@ The cameras, reporters, flashing lights, and crowd of onlookers all told the sam
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Finals_Merkel_Edel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Germany's Jan-Moritz Merkel and Brazil's Willy Edel play for all the marbles.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6a/8c/6a8c67b9d849dc9d837eb499fea4ee70d4d38bb83bf7fc5fb1bb94f696de2a5d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Germany's Jan-Moritz Merkel and Brazil's Willy Edel play for all the marbles.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 When the time came, both players began this match with early suspend cards, as has so often been the case at the upper tables lately. For Brazil's Willy Edel, it was Search for Tomorrow, a card that makes his double splash for one Plains and one Swamp even possible, while Germany's Jan-Moritz Merkel (playing first) had a second turn-Coral Trickster followed by a suspended Errant Ephemeron. Merkel had double-mulliganed for this one but managed a solid start regardless, playing a Coral Trickster followed by several morphs.
 
@@ -106,7 +106,7 @@ Merkel 1 - Edel 0
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Finals_Edel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Edel plays with intensity.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ac/24/ac247dbcfc76a47672b126aa1b6d2ac6ca4921d837abbbe0c088112beb3f59ca.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Edel plays with intensity.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 On the play this time, Edel had Thallid Shell-Dweller, Search For Tomorrow, and then Sporesower Thallid. His opponent looked even better, playing Call of the Herd followed by a Temporal Eddy on the Sporesower. The Sporesower came back down, followed by a Cockatrice, and suddenly Merkel was having trouble getting in, something he needed to do before the Sporesower fungus generation got completely out of hand. 
 
@@ -132,7 +132,7 @@ At this point Merkel sideboarded his two Acid-Moss back out, a crafty play with 
 
 This time it was Edel on the play and Merkel looking to break serve. So far only the player going first had gotten the win, but if Merkel could make it happen here he'd be going home Pro Tour Champion.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Finals_Merkel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Merkel keeps up the pressure.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e4/66/e46645ddc2c6a50145a8ab866908005cb53cc8625e5d067319ad31d243e4ca2d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Merkel keeps up the pressure.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Edel had Search for Tomorrow on the second turn, which his opponent answered with an Ashcoat Bear, getting a turn up on creature tempo. He followed up with the obligatory morph. Edel's first creature was a Sporesower Thallid, but when it came to Merkel's turn, the German just passed it back with ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) open. Either not willing to play around it or not caring in the first place, Edel ran out Sporesower #2, and it did indeed run into a Mystic Snake. 
 
@@ -148,7 +148,7 @@ Now the board was stable, but Sporesower was doing its thing. Merkel needed a wa
 
 Time was running out for Merkel. Now Edel was getting five spore counters per turn, between his Sporesower and double Shell-Dweller defenses. Playing first the Hydra and later a final morph and flashbacked Call of the Herd, Merkel was trying hard but looking frustrated every upkeep during all the spore accounting. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Finals_ATTACK.jpg">&#10;      </div>&#10;      <div>&#10;        <i>What a mess!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/09/6f/096f8da868d17d532f8817f1b9233473ec48013c751af182224edb27c0dae479.jpg">&#10;      </div>&#10;      <div>&#10;        <i>What a mess!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 At this point, a Wormwood Dryad threatened to be a problem for Merkel. In a key moment, Merkel decided to buy himself some time by sending the Hydra in, killing the Dryad before it could get active. The hydra ended up torn apart by a crowd of Saprolings, but it had done its job of buying Merkel more time to find a way to get those critical last points through. A Phantom Wurm joined Merkel's team, and he had to pass the turn. 
 
@@ -162,7 +162,7 @@ At this point Edel was down to 5 but very close to swarming past Merkel for an a
 
 Unable to untap, there was no way for Edel to do enough damage to finish Merkel, and also no way to defend against the Ephemeron. Just like that, the match was over and Merkel had snatched the victory. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Finals_Edel_Action.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The alpha strike proved fatal, but not for Edel's opponent.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/01/30/0130ed6334cba7260c30d402d7ea7f2a61c3b613e7af8a810020070a60068001.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The alpha strike proved fatal, but not for Edel's opponent.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Interestingly, it seems at least possible (if not likely) that Edel could have won this one instead, sending it to Game 5. Had he waited one more turn for his big attack, he would have had enough tokens and counters to attack for lethal damage and then some. Asked just after the game why he hadn't waited, he mentioned being worried about Crookclaw coming out as well. However, as Randy Buehler and BDM also pointed out on the webcast, Edel should have known that the final morph was Brine Elemental, because all of the other morphs in Merkel's deck had already been revealed by that point in the game! Knowing the morph was Brine Elemental would have meant he'd know not to make the attack too early, and in fact the play he went for wouldn't have saved him from Crookclaw anyway.
 
@@ -170,4 +170,4 @@ With the title on the line, Edel just missed the right line of play, but anyone 
 
 In addition to that, this wasn't just about Edel's play. Merkel played a fantastic game in the fourth, getting every point in that he could, buying himself time wherever possible, and just generally finding ways to generate opportunities and then be in position to capitalize on those opportunities. This time Merkel played the better game, and he's going home with the trophy, the title, and forty thousand dollars because of it. Congratulations to the Pro Tour's newest champion, Jan-Moritz Merkel.
 
-![](http://www.wizards.com/sideboard/images/ptkob06/Finals_Trophy.jpg)
+![](https://i.ormos.uk/a6/07/a60701036be4d87b3f69dc50552d6a57cdd96f5256f746eaa06c34cf46c8a54f.jpg)

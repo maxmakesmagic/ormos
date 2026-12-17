@@ -87,7 +87,7 @@ render_recovery:
   - Cruel Revival
   occurrences: 54
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a949.jpg)
+![](https://i.ormos.uk/39/ec/39ec5ed4d5e397e5bbc199454ca07f1d51c9b80513ef0f556f618ea4f41c6a41.jpg)
 
 This matchup is between two innovative and colorful decks. Antoine is playing a black/white Cleric deck that splashes blue for Read the Runes and features such nuttiness as Celestial Gatekeeper. Gary is playing a green-red-white fatty-filled Biorhythm concoction with an Island in the sideboard to support three Chromeshell Crabs.
 
@@ -111,7 +111,7 @@ Wise 1 – Ruel 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptven03/a948.jpg)
+![](https://i.ormos.uk/ef/f5/eff5d460d6515a4073db4372e51e0ea73148f2eeb7901c65177d476afbd6b67f.jpg)
 
 Antoine got the jump in game 2 with a turn-3 Rotlung Reanimator. Wise cycled a Tusker and dropped a turn-4 Baloth, which was felled by a Death Pulse. Wise continued to develop his mana with Explosive Vegetaion, and then dropped Kamahl. He used the Legend's power immediately, turning Ruel's Grand Coliseum into a 1/1 and then Shocking it. If Wise was holding a Slice and Dice or a Starstorm, all of Ruel's lands would be going away soon.
 
@@ -125,7 +125,7 @@ Wise 1 – Ruel 1
 
 Ruel started Game 3 under a Root Maze, playing three Grand Coliseums and a Barren Moor. Wise, on the other hand, had no such problems, using a fetchland, a Tusker, and an Explosive Vegetation to build the perfect mana. Antoine had answers for Gary's monsters, though: Kamahl was hit with Cruel Revival, and Silvos was Pacified. Antoine goaded Gary to play a second one. "I promise I won't do that," said the Canadian. Ravenous Baloth was also hit with a Pacifism, and Wise was looking a little frustrated.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a950.jpg)
+![](https://i.ormos.uk/2f/0c/2f0c840dd42039c784604a3408ad51136046273803679f80c2101451317de459.jpg)
 
 Ruel put out some offense in the form of two Rotlung Reanimators, which made Gary's mass removal all but worthless. Exalted Angel and Celestial Gatekeeper complicated things even more for Wise. Gary made what looked to be a desperation "Fog" play with a Starstorm for two, which basically turned Antoine's Gatekeeper and two Reanimators into six tokens and... two Reanimators. But he was still alive. Ruel simply shrugged an played a face-down creature.
 

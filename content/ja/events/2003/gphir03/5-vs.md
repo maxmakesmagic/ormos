@@ -205,7 +205,7 @@ render_recovery:
   - Counterspell
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gphir03/a983.jpg)Turbo Land vs. 黒緑リアニメートコントロール。
+![](https://i.ormos.uk/26/65/26654a484b47ef5cc34f07e44bba063442f405ed61f2e354075e728db4c13804.jpg)Turbo Land vs. 黒緑リアニメートコントロール。
 
 Zvi がグランプリで優勝した事により日本でも使う人が増えた Turbo Land だが、日本で Turbo Land と言えばこの人 N AC こと中村聡。
 
@@ -237,7 +237,7 @@ Zvi がグランプリで優勝した事により日本でも使う人が増え�
 
 **Game 2** 
 
-![](http://www.wizards.com/sideboard/images/gphir03/a982.jpg)中村は 1 回マリガンするが、そこそこの良いハンドでスタート。  
+![](https://i.ormos.uk/0f/84/0f843f4dfb5e5a021e7d9cd21114fd2d0f76ae96835ba034424a36f9e9ca1873.jpg)中村は 1 回マリガンするが、そこそこの良いハンドでスタート。  
  対して先攻信下は 1 ランドでスタート。
 
 事故の心配も有ったが...無事 2 枚目の土地も引き、 1 枚目の《陰謀団式療法》は外すが 2 枚目の《陰謀団式療法》でキーパーツの《どん欲の角笛》を落として好調に動く信下。

@@ -132,7 +132,7 @@ Grab some opaque sleeves and get ready for some full moon action! *Innistrad* in
 
 [Incinerate](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) is the best burn spell in Standard, especially for a deck like this. Cards like [Geistflame](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geistflame) may be better for control decks or decks packing [Chandra's Phoenix](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix), but when you're trying to race with creatures it's nice to have something that can dome an opponent for 3.
 
-![Incinerate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
+![Incinerate](https://i.ormos.uk/3e/6e/3e6e2f9ddaaa67aaff0a734bd9deb5af426c3a1502268ae32d6d68dcd4991c88.jpg)
 
   
 

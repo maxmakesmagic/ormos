@@ -99,7 +99,7 @@ render_recovery: []
 ---
 And that’s a wrap. After fourteen steps, all of you have created your second official **Magic** card. Here’s what you guys will see when Crucible of Worlds premieres in *Fifth Dawn*:
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_186_pic1_en.jpg)
+![](https://i.ormos.uk/5e/b4/5eb47173845bff7a67cff5f014744c76a05a2a83251e54d64159ed434087e016.jpg)
 
 As I did with the first “[You Make the Card](https://web.archive.org/web/20031118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/109)”, I like to end the process by walking through how we got here.
 
@@ -184,11 +184,11 @@ Now it was time to give Gazarsgo’s Plow a real name.
 
 While we were sorting through the thousands of name submissions, we got back three sketch options from Ron Spencer. Here’s what you all had to choose from:
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_186_pic2_en.jpg)
+![](https://i.ormos.uk/5a/96/5a967d529e5fca6458f03583272e64d5d9e61fbdcef62924377cfd47237c1d5e.jpg)
 
 And here’s how the vote went:
 
-<table><tbody><tr><td><a href="http://archive.wizards.com/magic/images/mtgcom/articles/Hourglass1.jpg">Sketch 1</a></td>&#10;			<td>2663</td>&#10;			<td>25.02%</td>&#10;		</tr><tr><td><a href="http://archive.wizards.com/magic/images/mtgcom/articles/Hourglass2.jpg">Sketch 2</a></td>&#10;			<td>588</td>&#10;			<td>5.53%</td>&#10;		</tr><tr><td><a href="http://archive.wizards.com/magic/images/mtgcom/articles/Hourglass3.jpg">Sketch 3</a></td>&#10;			<td>7391</td>&#10;			<td>69.45%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>10642</b></td>&#10;			<td><b>100.00%</b></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="https://i.ormos.uk/65/b1/65b124a9aa1141be60c59e1e2b54f91a17a56e435711f2165c1a79f6227396c3.jpg">Sketch 1</a></td>&#10;			<td>2663</td>&#10;			<td>25.02%</td>&#10;		</tr><tr><td><a href="https://i.ormos.uk/a4/72/a4720d847e275bd884437421ac4bf9138de9bf9fb660f7668f9fbbbbdde02e19.jpg">Sketch 2</a></td>&#10;			<td>588</td>&#10;			<td>5.53%</td>&#10;		</tr><tr><td><a href="https://i.ormos.uk/bb/0d/bb0db32285ae4d804bf24e20893d12e8618355d665527020caa93f6d25d93c1d.jpg">Sketch 3</a></td>&#10;			<td>7391</td>&#10;			<td>69.45%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>10642</b></td>&#10;			<td><b>100.00%</b></td>&#10;		</tr></tbody></table>
 
 Sketch 3 won handily.
 

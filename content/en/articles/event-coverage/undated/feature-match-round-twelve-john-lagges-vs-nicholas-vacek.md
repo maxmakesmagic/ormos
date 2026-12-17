@@ -41,7 +41,7 @@ John Lagges playing No-Mar is the veteran of these two players, having been to t
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/931.jpg)
+![](https://i.ormos.uk/34/72/34722064a741a5e654073ae6d7aa801fce02de09edff772bc335914381ea758e.jpg)
 
 This game started out with three [Gerrard's Verdicts](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Verdicts), two being from John and one from Nicholas. After the fourth turn, the only creature on the table was a [Phyrexian Rager](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rager) as none of the popularly main-decked Dodecapods cared to visit. Nicholas continued with a [Lobotomy](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lobotomy) on John's [Yawgmoth's Agenda](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Agenda), but John answer right back with a third Verdict off the top to empty Nicholas' hand. Not to be outdone, Nicholas resourcefully peeled his own Verdict to empty John's hand, but a [Fact or Fiction](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) from John made sure that he kept some cards. This obviously was not satisfactory for Nicholas as he peeled his third Verdict and tried once more.
 
@@ -51,13 +51,13 @@ John Lagges 1 - Nicholas Vacek 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/930.jpg)
+![](https://i.ormos.uk/e0/4d/e04d7a849b6ad06b81da590285c6bc3556825a427b343933dc32146e24f0dcf3.jpg)
 
 Nicholas led off in this game and started with a paris mulligan. Luckily for him, his opponent started off with two. John missed his first land drop, but topped three in a row afterwards. Nicholas took just as long to find his fourth mana, and his first white source, to cast [Vindicate](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) on John's only black mana source, a swamp.
 
 At this point, neither player had significant mana problems even though John had yet to eclipse three mana sources. Nicholas played his own Lynx and cast a [Dromar's Charm](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromar%27s+Charm) removing John's Lynx in order to start applying pressure. John tapped down to [Hobble](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hobble) Nicholas' Lynx, giving him the opportunity to kick up a [Desolation Angel](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Angel). Three turns and three topdecked lands later, John Vindicated the Angel, and began jumping far ahead after resolving a [Fact or Fiction](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) yielding a Swamp, [Dromar's Charm](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromar%27s+Charm), and [Emblazoned Golem](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emblazoned+Golem).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/929.jpg)
+![](https://i.ormos.uk/58/0f/580fb728c3f1976f8f044102dd4b0a37670cfdd6ae8f01a05457ff3ed19d1750.jpg)
 
 John had successfully turned the tide back in his favor, but his newly summoned [Phyrexian Rager](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rager) was unable to bust through Nicholas' [Hobble](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hobble)d [Spectral Lynx](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Lynx). Finally, John decided to ram his Rager into the Lynx drawing Nicholas out of counter-mana after he tapped down to two to regenerate his Lynx. Jumping on the opportunity, John cast a triple-kicked [Emblazoned Golem](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emblazoned+Golem), but Nicholas was ready with a [Vindicate](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate). Unfortunately for Nicholas, John took advantage of his tapped-out opponent to drop the second [Desolation Angel](https://web.archive.org/web/20220519065657/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Angel) of the match and finished Nicholas off in short order.
 

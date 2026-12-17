@@ -663,7 +663,7 @@ Ben recorded a 6-0 record against affinity players -- which should be of interes
 
 “I'm pretty sure this deck should be a force at Worlds,” said Ben. “It plays terrific and is a lot of fun. I got to steal one player's Angel token with Fractured Loyalty for the win.” 
 
-![Ben Seck made the Top 8 at Pro Tour-Yokohama in 2003.](http://www.wizards.com/sideboard/images/ptyok03/a718.jpg)
+![Ben Seck made the Top 8 at Pro Tour-Yokohama in 2003.](https://i.ormos.uk/16/d1/16d19fe082c2e2d462ad51ab239a1d2e2e8bec412d84249d2636add482f984f0.jpg)
 
 The Loyalty is in the deck mostly for Tooth and Nail, allowing you to steal the opposing player's Darksteel Colossus. With few ways to target in Tooth decks, they rarely get a chance to take it back, and even if they do it will usually be futile. In addition to being able to target with the Blasting Station, Ben pointed out that you can untap the opponent's creatures with Wirewood Symbiote -- something I never realized until talking with him for this column. Here's Ben's take on the deck's matchups in Standard.
 

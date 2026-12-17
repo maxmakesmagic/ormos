@@ -44,7 +44,7 @@ archive_source:
   sha256: cd5ff127884a9a758700902da61533070138f0dc55ee58108dc2eee248b041be
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a530.jpg)　初日は7回戦。このあたりになってくると勝ち組と負け組とがクッキリと色分けされてくる頃である。特に構築先の場合、デッキの当たりはずれというのが明確になってくる。
+![](https://i.ormos.uk/a2/e3/a2e39e98b7f07029bc2650e97f20b1ead4e79ddf4ff5e46e303de4f278805848.jpg)　初日は7回戦。このあたりになってくると勝ち組と負け組とがクッキリと色分けされてくる頃である。特に構築先の場合、デッキの当たりはずれというのが明確になってくる。
 
 　今までのところ、Justin GaryとGabriel Nassifはともに4-1というまずまずの成績であり、初日突破のラインである4-1-2(13 point)というのは現実的な目標といえるだろう。開き直ってしまった場合、*「ここで負けたらIDすればいいや」*といったところか。
 
@@ -56,7 +56,7 @@ render_recovery: []
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a531.jpg)
+![](https://i.ormos.uk/a5/a3/a5a34c849eb669520a9da49511fa78bfea5e499bf3745c454e5236905e1600da.jpg)
 
 　最近はテレビマッチの裏方仕事（決勝ラウンドの中継オペレーター）が板についてしまった感もあるJutin Garyなわけだが、このマッチではかなり気合が入っている様子。安藤玲二ばりの一人ビンタが炸裂。
 
@@ -76,7 +76,7 @@ render_recovery: []
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a529.jpg)　そして、Justinの呪いは第2ゲームでも効果覿面だった。
+![](https://i.ormos.uk/c7/73/c773563000b67396e272e903063f48aef678f1642050062f4f6b1d355c3b3ab5.jpg)　そして、Justinの呪いは第2ゲームでも効果覿面だった。
 
 　Nassifがフルパーミッションにサイドチャンジしてくるであろうことを予期してか、《樹上の村/[Treetop Village](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)》によるアタック以外はまったくアクションを起こさない。そして、悪いことにNassifは《不運な研究者/[Hapless Researcher](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hapless+Researcher)》を展開できた以外は何もできないのだ。
 

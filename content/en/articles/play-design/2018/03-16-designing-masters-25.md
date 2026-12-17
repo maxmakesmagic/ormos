@@ -92,7 +92,7 @@ One thing that hooks players in to *Magic* is discovery. Through opening packs a
 
 **Phyrexian Ghoul** – Find a way to make a large number of creatures and [Phyrexian Ghoul](https://web.archive.org/web/20180316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Ghoul) can become lethal very quickly. [Promise of Bunrei](https://web.archive.org/web/20180316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Bunrei) and [Presence of Gond](https://web.archive.org/web/20180316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Presence+of+Gond) are a couple of possible ways to get many creatures onto the battlefield.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kavu+Predator)](https://web.archive.org/web/20180316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator)
+[![](https://i.ormos.uk/6f/bc/6fbc43958b8863034fe07c84c016e8ec209aa73fbd8489139bd0a065fb7ae2ca.jpg)](https://web.archive.org/web/20180316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator)
 
 **Kavu Predator** – Find ways to give your opponent life to grow this guy. [Invigorate](https://web.archive.org/web/20180316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorate) is my favorite.
 

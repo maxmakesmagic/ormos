@@ -48,7 +48,7 @@ For approximately 1,498 players, Grand Prix—Nashville was over, their victory 
 
 [Vedalken Certarch](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Certarch) led the way for Gerry, who used it to get into the red zone as his opponent cast nothing over the first few turns. [Wall of Tanglecord](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Tanglecord), then [Trinket Mage](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) for [Chimeric Mass](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimeric+Mass) continued to grow Thompson's army and Lax finally made an effort to interfere by using [Galvanic Blast](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) to blow up the Certarch, then casting a creature of his own: [Lifesmith](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifesmith).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/farilax.jpg)
+![](https://i.ormos.uk/df/25/df25390e59f71028bb38d72fa2a9ab3b7d4704e3ef84e1a622150ddd16d55d03.jpg)
 
 *Ari Lax*
 
@@ -70,7 +70,7 @@ Gerry Thompson 1, Ari Lax 1
 
 The entire fate of Grand Prix—Nashville came down to one final game between Ari Lax and Gerry Thompson. They started slowly with Lax on [Leaden Myr](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr) while his opponent had [Vedalken Certarch](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Certarch) and [Wall of Tanglecord](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Tanglecord). [Tumble Magnet](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet) for Lax further slowed the pace of the game, but a [Molder Beast](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Beast) out of the green-red player gave him a significant threat he might finally be able to get in with.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fgerryt.jpg)
+![](https://i.ormos.uk/42/9f/429f1cb3f6abd1972b4b9a1081cb33ebd016e5fdcfaa0acb8c60db5e1240a82f.jpg)
 
 *Gerry Thompson*
 

@@ -37,7 +37,7 @@ archive_source:
   sha256: 92981bda72d60a09c70a6e8b097ae034e5e4260835d0d49bb72d3d4606cdb5bc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a958.jpg)*Dave Price*
+![](https://i.ormos.uk/89/88/8988e0b0eb3e90c3240660c1f4e01f4507a864c0da52128053c50007075ef0d9.jpg)*Dave Price*
 
 They're back. After a year or two with various members off in relative obscurity, Team Deadguy has "reformed" for Pro Tour New York.
 

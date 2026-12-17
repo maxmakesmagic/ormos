@@ -111,7 +111,7 @@ Players are also responsible for one of my greatest fears: the fear of being mis
 
 ### The Next Generation
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rukh+Egg)](https://web.archive.org/web/20081208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rukh+Egg)
+[![](https://i.ormos.uk/a2/3a/a23a3a6488a31c3e4ecee9eb3522003e73c1c19eb1120201219095ccb30b68d3.jpg)](https://web.archive.org/web/20081208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rukh+Egg)
 
 Finally, I will talk about what I believe is one of the most noble and difficult tasks a judge can bring upon himself: the training of newer judges.
 

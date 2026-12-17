@@ -119,7 +119,7 @@ Like [Delver of Secrets](https://web.archive.org/web/20170307000000/https://gath
 
 # Black
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
+[![](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
 
 Need to build up your board while continuing to draw cards? [Dark Confidant](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) is what you want. It's at its best in decks like Abzan and Jund with lots of small, efficient creatures and removal spells.
 
@@ -139,7 +139,7 @@ Planeswalkers aren't as common in Modern as they are in Standard, but [Liliana o
 
 # Red
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 [Lightning Bolt](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) has been amazing in every format where it has ever been legal, and Modern is no exception. In fact, this might be the most-played card in the whole format.
 
@@ -185,7 +185,7 @@ Not only can [Ancient Stirrings](https://web.archive.org/web/20170307000000/http
 
 A fantastic catch-all sideboard card that can protect your key creatures, deflect removal spells, and even prevent your opponents from using pump spells.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+the+Void)](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
+[![](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
 
 Much like [Blood Moon](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), a well-placed Chalice can completely lock some decks out of the game. It's especially good against Burn, Storm, Infect, Delver, Soul Sisters, and many other decks that rely on one-drop spells.
 
@@ -219,7 +219,7 @@ Some red decks will splash white just to have access to [Boros Charm](https://we
 
 [Fulminator Mage](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fulminator+Mage) has quietly become one of the most-played cards in Modern, appearing in everything from Abzan Midrange to Grixis Control to [Skred](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) Red.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 
 Whenever I'm playing an aggressive deck, I hate to see a [Kitchen Finks](https://web.archive.org/web/20170307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) across the table from me. That it can gain 4 life while blocking two creatures makes it one of the best anti-aggro cards in the format.
 

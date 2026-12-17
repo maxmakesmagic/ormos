@@ -266,7 +266,7 @@ Florent Jeudon　　　： Antoine Olivier の Ruel 兄弟とともに Team Blac
 
 1st Pack:*Odyssey*
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a848.jpg)1st Pick:《セファリッドの仲介人/Cephalid Broker》  
+![](https://i.ormos.uk/36/bf/36bfca6004e983f019852bdc9ef1c096a6700a245b8a991c13b57931621195db.jpg)1st Pick:《セファリッドの仲介人/Cephalid Broker》  
  他の選択肢：《集中砲火/Flame Burst》
 
 2nd Pick:《リスの巣/Squirrel Nest》  

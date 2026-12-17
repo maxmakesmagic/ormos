@@ -59,7 +59,7 @@ A field of 218 players showed up to U.S. Nationals with 18 different types of de
 
   
 
-![](http://www.wizards.com/sideboard/images/usnat08/metagamebreakdown.jpg) 
+![](https://i.ormos.uk/cd/78/cd788db40416572e760c986d312bba92b0f0cc839af716014c26a52e1d2ae47e.jpg) 
 
 Of the players qualified, about two-thirds earned their qualifications through Regionals, City Champs, or Grinders. The remaining third qualified based on Pro Points or Composite Rating. Most of the deck choices were consistent between the "Pros" and "Joes," but there were some interesting exceptions. Merfolk decks were very popular among the Joes, representing 17 percent of their decks. Only 3 percent of the Pros went with the fish. The pros favored Quick 'N' Toast (played by 8 percent) and Elves (6 percent). 
 

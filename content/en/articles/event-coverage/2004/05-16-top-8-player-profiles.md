@@ -108,7 +108,7 @@ render_recovery:
   - 'Player Interview: Masashi Oiso'
   occurrences: 1
 ---
-![Nicolai Herzog](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm23_2.jpg)
+![Nicolai Herzog](https://i.ormos.uk/e7/8f/e78fb927f03e9bee60825d94039c858656fcfc5c772b9a31d0549e529b462de2.jpg)
 
 ### Nicolai Herzog
 
@@ -124,7 +124,7 @@ render_recovery:
  European Champion 1999  
 **Video:** Player Interview: Nicolai Herzog
 
-![Michael Turian](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm24_1.jpg)
+![Michael Turian](https://i.ormos.uk/b2/26/b226a164b7b94b8a2d67723192d09c3ea94c5b0da95b14ec59d884e5c9ec6804.jpg)
 
 ### Michael Turian
 
@@ -141,7 +141,7 @@ render_recovery:
  Champion GP Columbus 2004  
 **Video:** Player Interview: Michael Turian
 
-![Mark Herberholz](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm25_1.jpg)
+![Mark Herberholz](https://i.ormos.uk/8c/25/8c25c9ab739d6f6897c0f34a6ee7722d51c4961ce7f7b11ecc290b35fe6124c2.jpg)
 
 ### Mark Herberholz
 
@@ -154,7 +154,7 @@ render_recovery:
  Top 8 GP Detroit  
 **Video:** Player Interview: Mark Herherholz
 
-![Ben Stark](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm21_1.jpg)
+![Ben Stark](https://i.ormos.uk/3a/b0/3ab0cfe3876ed56d76281181f1097bfb49aee67be55f827a6b8f6acae1f47722.jpg)
 
 ### Ben Stark
 
@@ -169,7 +169,7 @@ render_recovery:
  Top 4 GP Anaheim 2003  
 **Video:** Player Interview: Ben Stark
 
-![Antoine Ruel](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm16_1.jpg)
+![Antoine Ruel](https://i.ormos.uk/3a/11/3a11f15aa1351748ce0d987e46abb0c0bb76846721f432d895b8aac240b777a8.jpg)
 
 ### Antoine Ruel
 
@@ -185,7 +185,7 @@ render_recovery:
  Champion GP Cannes 2000  
 **Video:** Player Interview: Antoine Ruel
 
-![Angel Luis Perez Del Pozo](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm23_1.jpg)
+![Angel Luis Perez Del Pozo](https://i.ormos.uk/af/25/af259379fa8778649b61a4156dc05ce5a9f48e6ff14a0cc733ff8a45ee54bc64.jpg)
 
 ### Angel Luis Perez Del Pozo
 
@@ -197,7 +197,7 @@ render_recovery:
  36th and GP Sevilla 2003  
 **Video:** Player Interview: Angel Perez del Pozo
 
-![Anton Jonsson](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm24_2.jpg)
+![Anton Jonsson](https://i.ormos.uk/da/99/da99a65af34065ea14d8101d10e88089ddfda1d60683279dc562b7a41dec1c82.jpg)
 
 ### Anton Jonsson
 
@@ -213,7 +213,7 @@ render_recovery:
  Six Grand Prix Top 8's  
 **Video:** Player Interview: Anton Jonsson
 
-![Masashi Oiso](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm25_2.jpg)
+![Masashi Oiso](https://i.ormos.uk/1f/93/1f93fe66e761c7d0ac28deddf1624355fd633dcf9d3a46097b963ff8b2ed5a0a.jpg)
 
 ### Masashi Oiso
 

@@ -122,7 +122,7 @@ render_recovery: []
 
 **[Steward of Valeron](https://web.archive.org/web/20120102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=175134)** – *Shards of Alara* common. The [Steward of Valeron](https://web.archive.org/web/20120102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steward+of+Valeron) wears armor that is characteristic of Bant knights. It's mostly defensive, hampering the wearers offensive attacks. It's very showy, designed to reflect the sun in its metallic curves to signal honor to the angels above. And it doesn't protect the back, because on Bant, all attacks come head-on.
 
-![Phyrexian Dreadnought](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Dreadnought)
+![Phyrexian Dreadnought](https://i.ormos.uk/70/9d/709ddd69808c34a9e8b7c866f9f560c1504c92505c2c9c8f0b1b17b174129533.jpg)
 
 **[Phyrexian Dreadnought](https://web.archive.org/web/20120102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)** – *Mirage* rare. When *Mirage* came out, [Phyrexian Dreadnought](https://web.archive.org/web/20120102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) was the biggest creature that **Magic** had ever seen. Since then, the 12/12 has been surpassed, bit by bit. Not counting [silver-bordered creatures](https://web.archive.org/web/20120102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=9844), the current champ is the 15/15 [Emrakul, the Aeons Torn](https://web.archive.org/web/20120102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn).
 

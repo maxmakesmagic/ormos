@@ -44,7 +44,7 @@ archive_source:
   sha256: c6b35317181fdd888a1cd56d54339e1ad24c48cb6a61358cc8a5ea965a468d4e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a919.jpg)
+![](https://i.ormos.uk/d8/d9/d8d9ed144d11d16eb3fcde377fdab3ef13e99b468c4797bc9b6e45164c356402.jpg)
 
 It's only fitting that a Singapore-dominated Grand Prix should have an all-Singapore finals. On one side sat Ding Yuan Akuma Leong, grinning, confident, ready to fight. On the other, Chang Chua, quiet, modest, and well aware that he was doomed to lose. His blue-white control deck is excellent, but has few ways to stop key cards like [Chainflinger](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger), [Cabal Torturer](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Torturer) and [Bomb Squad](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomb+Squad). Plus, he's on the receiving end of a quick beatdown. Before the match he prayed for mulligans on Leong's part.
 
@@ -60,7 +60,7 @@ Then it seemed Chua's dreams were coming true. Amidst much mumbling of curses he
 
 Leong's early Torturer was [Syncopate](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate)d, and soon Chua was swinging for two with a [Pilgrim of Justice](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim+of+Justice) and [Ghostly Wings](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Wings). Leong found a fourth land and made a [Bomb Squad](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomb+Squad), then a [Chainflinger](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger). Chua continued to serve. He even made a Gull just to hit for three before the Squad blew it up.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a921.jpg)
+![](https://i.ormos.uk/33/57/33574a30036e525b8c3b86858e1ba9a07d7b30ab9929c15bec7f43c3cf097437.jpg)
 
 It looked like Leong was too far behind. But then he drew [Morbid Hunger](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morbid+Hunger)! Tapping six triumphantly, his celebration was cut short by [Syncopate](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate). [Teroh's Faithful](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teroh%27s+Faithful) hit play for Chua, and a [Shelter](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shelter) made sure they and the Pilgrim would get past Leong's defenders unmolested.
 

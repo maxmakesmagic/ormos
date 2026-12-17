@@ -90,7 +90,7 @@ Makihito Mihara, 2-1
 
 [.](https://www.youtube.com/watch?v=vlCn5-DR1S4)
 
-[![](https://media.magic.wizards.com/image_legacy_migration/vi/vlCn5-DR1S4/0.jpg)](#)
+[![](https://i.ormos.uk/3d/b1/3db11e9ba00def9f956d6822daf7afb3e7fbefbafa512dff4c67bcf9ed82bab9.jpg)](#)
 
  
 

@@ -1633,7 +1633,7 @@ render_recovery:
 
 The skies parted. The venue flooded. Graveyards got washed away. The Pro Tour went on. 
 
-![Flood](http://www.wizards.com/sideboard/images/ptval07/flood_5.jpg "Flood")
+![Flood](https://i.ormos.uk/de/4a/de4ad29e57510fc6cb37a5ba1615f87974364543b5587b5d6e09f355974547b4.jpg "Flood")
 
 By now most of you know about the rainstorm that hit [Pro Tour–Valencia](/en/events/2007/ptval07/fortier-reigns-in-spain). As a fan of the game, I was actually heartbroken (okay, "heartbroken" is maybe overstating it but you get the picture) waking up on Friday morning only to learn that I would have to wait another 24 hours before finding out whether or not boogeyman Dredge got the Pro Tour... or at least Day One. 
 

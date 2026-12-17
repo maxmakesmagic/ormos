@@ -83,7 +83,7 @@ render_recovery:
   - Darksteel Ingot
   occurrences: 31
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/r5fm2_1.jpg)
+![](https://i.ormos.uk/1d/49/1d4999b80dfb50a75b05177c70705907e782cf495795f9b2295d953ed987d736.jpg)
 
 ### Game 1
 
@@ -97,7 +97,7 @@ Bando had a first turn Viridian Longbow, and a second turn Pteron Ghost. He miss
 
 Oiso- 1 Bando- 2
 
-![](https://www.wizards.com/sideboard/images/gpsen04/r5fm2_2.jpg)
+![](https://i.ormos.uk/f0/4d/f04de566fbbc91047c8b2c8885bdd98f547193ae0801eaa842c0f0ab22794f67.jpg)
 
 ### Game 3
 

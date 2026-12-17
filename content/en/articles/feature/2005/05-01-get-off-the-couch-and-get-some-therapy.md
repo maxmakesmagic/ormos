@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Around the world, players are taking up the challenge. The DCI and your local storeowners have invited you to come and play the **Magic: the Gathering**® game. What’s more, just for showing up to play, you might get some much-needed therapy, [Cabal Therapy](https://web.archive.org/web/20050501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy). Every Friday during the month of May, Wizards of the Coast is giving you a great chance to win an exclusive foil version of this powerful sorcery with the Friday Night Magic (FNM) seal stamped on it. 
 
-![Cabal Therapy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
+![Cabal Therapy](https://i.ormos.uk/87/f0/87f067a89986c9431f4634e95cf1ce3154eade117ae2ebec0b63730c53fd7066.jpg)
 
 In case you aren’t familiar with this extended staple, here it what the card does…
 

@@ -71,7 +71,7 @@ His defeated opponent, Raymond Robillard, is the very example of a pillar of the
 
 **Robillard** – I think it's awesome. I've alweays wanted to participate in it, but never had the chance. I went to Gen Con every year for a few years there, and sporadically as time has allowed recently. I would always plan to do all of these cool things! I'm going to do this or do that! And then I would spend all of my time in the *Magic* room and not make it out. It's nice having it be separate now, because I could focus on Gen Con at Gen Con, and I can focus on this now.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/robillard%20lax.jpg)
+![](https://i.ormos.uk/2c/40/2c401b6fd1d72b592864ea17152b62ca8dc7d096b5cb5ebd8cb82246e61a1c7a.jpg)
 
   
 *Raymond Robillard and Ari Lax* 

@@ -86,7 +86,7 @@ render_recovery:
   - Screams of the Damned
   occurrences: 60
 ---
-![](http://www.wizards.com/sideboard/images/gpsap02/a989.jpg)
+![](https://i.ormos.uk/7c/9a/7c9a8a6212748e7b9900ff8d952a39eeba43571ef0cf7c2e43cb02b7b3895920.jpg)
 
 Japan's Big Man of Magic, Ken'ichi Fujita has fallen on some hard times. Once a familiar, if imposing, figure on the Pro Tour, now he finds himself with only one bye at this Grand Prix. Woe to his opponent, Takashi Narishima, who didn't expect to face competition this fierce this early.
 
@@ -110,7 +110,7 @@ Narashima held on as best he could, throwing all his resources into staying aliv
 
 Narashima 1 - Fujita 1
 
-![](http://www.wizards.com/sideboard/images/gpsap02/a988.jpg)
+![](https://i.ormos.uk/0e/b7/0eb771527bc6c0fb843f0c79bd1d920f7d404ad1f05cb8d59c022e92a9f23c8b.jpg)
 
 Game 3 was all Fujita early, when Narashima played back-to-back islands and then stopped playing lands altogether. Mesmeric Fiend revealed a terrible hand of Envelop, Aether Burst, Arrogant Wurm, two Squirrel Nests and two Persuasions. It snagged the Envelop.
 

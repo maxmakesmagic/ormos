@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Adrian Sullivan* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/991.jpg)
+![](https://i.ormos.uk/b9/ca/b9caae34e74dce935ccaae13d6328d02aa29225e2f0ca8d8becce2ee05a70a44.jpg)
 
 Dustin Stern is characteristically soft-spoken about his first Pro-Tour. 
 
@@ -92,7 +92,7 @@ Ericson's low curve came out very quickly game one, and Dustin was slow to build
 
 After the match, I asked Dustin how he expected the draft to go. "I think I'm going to do well in this draft. The only person I think I'll have problems with is the guy on my left \[Ken Ho\]. He's got a solid two-color deck with a ton of 2/2s. He's going to come out fast and his Explosive Growths and Armadillo Cloak can make things rough. Everyone else is going to have major problems with my Blazing Specters. There's almost no burn, and no one has a Recoil, Repulse or Exclude. He might be really rough for my deck." 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/957.jpg)**The "Problem" Matchup** 
+![](https://i.ormos.uk/bd/11/bd1156ee783c5a786c59c4b91a6b8a42e725a3decc039569d302ed1ea9f9a034.jpg)**The "Problem" Matchup** 
 
 For the second round, Dustin faced Ken Ho playing exactly the deck he feared, and things seemed to happen pretty much according to script. Ken dropped several fast Nomadic Elves, and used Explosive Growth to kill Dustin's bigger Chameleon Kavu. Tribal Flame and Dustin's Nomadic Elves left Ken with a single Pincer Spider. Ken's Spider went on the offensive, and Blazing Specter ripped the last card out of Ken's hand. Soon, a Recover brought Dustin's defense online, and Ken conceded to Fires of Yavimaya. 
 

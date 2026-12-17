@@ -96,7 +96,7 @@ It didn't help that they weren't working with the strongest card pool ever. R&D'
 
 Things were a little more civil on the European side of things. Walamies and Thoren worked together quickly to arrive at red-blue and green-black. Though they thought their decks were good, they weren't sure what to expect from two Tournament Packs and four Boosters.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/977.jpg">&#10;            <img src="https://i.ormos.uk/9d/c9/9dc95b989d2979b0ba6a3718d66577982dfc6b70f852be8188b0d9ecc74129cf.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/e6/ca/e6cadbd980332b545d97361ab27a26f7c88b7646fcfbcff8fd6b83164dc6c7f3.jpg">&#10;            <img src="https://i.ormos.uk/9d/c9/9dc95b989d2979b0ba6a3718d66577982dfc6b70f852be8188b0d9ecc74129cf.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Disaster was averted early for the Deadguys when Price ripped Shock to take down a Sparksmith. Both players built their forces, and then Thoren cleared a path for Walamies's attackers with Erratic Explosion. Walamies swung with Husk and Wirewood Herald, then added Snarling Undorak. Things looked particularly great when Pikula could only manage a Gravel Slinger, ensuring he'd eat five more before he stabilized.
 
@@ -104,7 +104,7 @@ Price decided to pick up the slack with Goblin Machinist. Thoren built his defen
 
 Pikula was stalled on four lands. A Buzzard was enough to convince Walamies to hold back. Thoren took more Machinist beats. Pikula cheered his teammate on. He was, after all, the only one doing anything.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/978.jpg">&#10;            <img src="https://i.ormos.uk/0d/5b/0d5bbcf4038b41e76a89a9aae09025dd67fb1f36547dc2dd4858f96885ab250b.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/a9/bb/a9bb6240f899e215bdc909b8e91cdad5e67e6b72422a55e96a53fc7aa0bfd058.jpg">&#10;            <img src="https://i.ormos.uk/0d/5b/0d5bbcf4038b41e76a89a9aae09025dd67fb1f36547dc2dd4858f96885ab250b.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Another Tusker from Walamies and Pikula really needed his fifth land. He cycled Swat and turned up gold. Price swung all out, readying a killing blow. This time the cards flipped up were Insurrection and Pinpoint Avalanche!
 

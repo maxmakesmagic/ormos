@@ -117,7 +117,7 @@ The Gods in the next set, however, are a little different. These Gods are design
 
 Curious what I mean? Check out Phenax!
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/q1ep2CNflh_EN.jpg) 
+![](https://i.ormos.uk/73/42/73423bbe853c4513201940fba92a9a59e9c55d83dc5b043018aab139065dd1d1.jpg) 
 
   
 

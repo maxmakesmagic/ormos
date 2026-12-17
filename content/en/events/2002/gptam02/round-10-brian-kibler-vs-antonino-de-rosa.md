@@ -138,7 +138,7 @@ render_recovery:
   - Pardic Lancer
   occurrences: 80
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/158fm10kibler.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Kibler</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7f/22/7f228459407edcad2c06df44f0cb067dedb3d7c4abf7da01f334b4ad45eb0c1e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Kibler</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Constructed mastermind Brian Kibler showed off his impressive limited skills to start Grand Prix: Tampa. He sat across from his opponent Antonino De Rosa in a battle to see who would win the pod, and leave the round as the last undefeated player. Surprising trivia from Kibler was shared before the round, and it was revealed that this day two is only the second limited Grand Prix day two to his credit. He drafted a Green White deck that splashed blue for Repel. Randy Buehler reported earlier in the day that Kibler's draft deck was a lost opportunity, and this was the perfect chance to prove him wrong. Antonino went with a proven powerhouse in *Odyssey* Block Limited, and drafted Red Green. Wild Mongrel, Chainflinger, Petravark, and Rabid Elephant set the tone for an slaughter, while Seton's Desire made his already big monsters even bigger. Antonino also wanted to say hello to all of his friends in Italy.
 
@@ -146,7 +146,7 @@ Kibler won the die roll and opted to play first. Both players kept their opening
 
 Antonino De Rosa 1-0. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/159fm10derosa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antonino De Rosa</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d7/c3/d7c3224bf4571fed6af6557d060fd8b62968ef01a079b66f5519184c4df42e5b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antonino De Rosa</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Kibs decided that he wanted to play first this game, and after drawing their hands, both players were off to the races. No play was made until the fourth turn, and Kibler slams down the Aven Cloudchaser. Petravark takes Kibler's only forest and it looked as if this game was over before it really started. Militant Monk, however would have a lot to do with that. Antonino swings with the Petravark, and played a gem in Rabid Elephant. Another Militant Monk would join the Dragonmaster's team, and it seemed as if the game was slowly working itself into Kibler's favor. Chainflinger came off the top rope to swing elbows, and again, Kibler was forced into the corner. After ridding the table of the Monks, De Rosa blew the game wide open with a Nantuko Cultivator. As a last resort, Kibler plays Rites of Spring, rips apart his deck and dreamed about how good it could have been. Nantuko Calmer comes to the plate, but it alone was not enough to stop the lethal damage of Antonino's full strike next turn.
 

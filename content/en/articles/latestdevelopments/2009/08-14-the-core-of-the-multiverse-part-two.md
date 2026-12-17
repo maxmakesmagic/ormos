@@ -102,7 +102,7 @@ The card changed a little bit more in templating based on some later comments.
 >  DAL 7/28: If they are able, they will do it!  
 >  MT 11/10: Added "An opponent controls."
 
-![](http://wizards.com//mtg/images/daily/ld/ld51_sirenAliver.jpg)  
+![](https://i.ormos.uk/c5/87/c5874a6c6c00390178c06f1b683aa2634f04ea60691caedb38a8bfb2e079b4b7.jpg)  
 
 The rules don't allow you to attack yourself with your own creature, but we added a few extra words to avoid implying that the Siren could make that happen.
 
@@ -127,7 +127,7 @@ Stone Giant
 
 Sometimes it takes a lot of words to make a card's mechanics match its concept, and [Stone Giant](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Giant) uses a lot of words. Check out the beta text box:
 
-![](http://wizards.com//mtg/images/daily/ld/ld51_giantSliver.jpg)  
+![](https://i.ormos.uk/41/22/412264eb836c0c17021417ced5366a063edd224fd54dce6d68c6e8b8496fe64e.jpg)  
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stone+Giant)](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Giant)
 
@@ -149,7 +149,7 @@ I'm glad that [Stone Giant](https://web.archive.org/web/20090814000000/https://g
 
 Dragon Whelp
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Whelp)](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp)
+[![](https://i.ormos.uk/03/03/03033782cc1659c0c8753b4e9708607081620332ddf53137d4ea4fbc8f7b8018.jpg)](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp)
 
 [Dragon Whelp](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp) is another ***Magic** 2010* card that came from Alpha in the same wordy tradition as [Stone Giant](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Giant). Just like things thrown by a [Stone Giant](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Giant) die on impact with the ground, [Dragon Whelp](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp) explodes if it breathes too much fire. 
 
@@ -157,7 +157,7 @@ Dragon Whelp
 
 During my campaign for [Dragon Whelp](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp) I was accused of being too attached to nostalgia. The people who said this may have been correct, but that nostalgia didn't go back as far as they thought it did. The first time I ever cast a [Dragon Whelp](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp) was in a *Time Spiral* draft! I fell in love with the card then, and fought for its return based on that. Most of **Magic** Ramp;D has been playing long enough to have cast many [Dragon Whelp](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp)s before *Time Spiral*. My first set was *Tempest*, so compared to them I'm a relative newcomer.
 
-![](http://wizards.com//mtg/images/daily/ld/ld51_twoSliversofCards.jpg)  
+![](https://i.ormos.uk/c8/2b/c82b310066a6924ee65d7c2d88b0a952e76cf197e4ee70aaa5e5c519bc412547.jpg)  
 
 A side note that amuses me is that one of the arguments against [Dragon Whelp](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp) is that it is confusing to new players, but the opposite of this turned out to be true. People who try to learn to play **Magic** from printed rules rather than being taught by a friend often do not understand that activated abilities without tap symbols can be played more than once in a turn. [Dragon Whelp](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp) tells those players explicitly that this can be done. Every time I saw someone run into their first [Dragon Whelp](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp) in focus testing, they started playing activated abilities correctly soon after.
 
@@ -165,7 +165,7 @@ Honor of the Pure
 
 [Honor of the Pure](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure) began life with the name Erik's Personal [Crusade](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade). It doesn't sound like much of a name, but it is a triple entendre. First, ***Magic** 2010* lead developer Erik Lauer designed a version of [Crusade](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade) that only works on your own creatures and requested that it be added to ***Magic** 2010*. Second, Erik knows that many people enjoy White Weenie strategies, likes them to be powerful, and fought hard to have a powerful card for those decks in his set. Third, Erik personally finds White Weenie decks boring to play with and would be unlikely to play a deck containing [Honor of the Pure](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure) in a real **Magic** tournament if he had the choice.
 
-![](http://wizards.com//mtg/images/daily/ld/ld51_knightsOfRAndD.jpg)  
+![](https://i.ormos.uk/dd/0a/dd0a033392949751393aaf0fe11ff580e87d9c607b727e837ce5d2815880f59d.jpg)  
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honor+of+the+Pure)](https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure)
 
@@ -195,5 +195,5 @@ This Week's Poll
 
 <table><tbody><tr><td><div><b>Which of the following <i><b>Magic</b> 2010</i> cards do you like the most?</b><a href="https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alluring+Siren">Alluring Siren</a><a href="https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Inquiry">Burning Inquiry</a><a href="https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind">Hive Mind</a><a href="https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim">Megrim</a><a href="https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+of+Fate">Mirror of Fate</a><a href="https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults">Open the Vaults</a><a href="https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph">Polymorph</a><a href="https://web.archive.org/web/20090814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warp+World">Warp World</a></div></td></tr></tbody></table>
 
-[![](http://wizards.com//mtg/images/daily/youdecide/youdecided.jpg)  
+[![](https://i.ormos.uk/fe/b0/feb09a0a14760d90c18bc869b7546c684d30313cd6b09859733c455ae8547c5b.jpg)  
 (Click here for today's results!)](https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/youdecide/08142009)

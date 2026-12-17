@@ -48,7 +48,7 @@ render_recovery: []
 
 Both opponents were undefeated going into this round. Frank's aggressive counter-sliver deck has been smashing opponents left and right, running under the power of crystalline and muscle slivers. Swarowski's Sligh deck, although the lucky recipient of a few top decks during the day, was still doing what Sligh does best, burning out people left and right. This match was going to be fast, furious and explosive. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/fm9a.jpg)**Game 1** 
+![](https://i.ormos.uk/b8/12/b812298bcb42bd3d26ea177643f336c60e0956a233227c71bbb647ab54299e39.jpg)**Game 1** 
 
 Joel won the roll and started off with a scrubland, duress. Rob's hand revealed a mountain, 2 Shocks, a Jackal Pup, an Incinerate, a Goblin Patrol and a Cursed Scroll. Joel took the shock and passed the turn with Rob laying mountain, pup on the next turn. Joel then played a tundra and a Hibernation Sliver looking to take advantage of the sliver's special ability to return itself back to the owner's hand. Rob promptly shocked the sliver on his turn, which was returned, and attacked with the pup putting Joel at 16. 
 
@@ -60,7 +60,7 @@ Taking advantage of this lull, Joel attacked with his Hibernation Sliver. Then h
 
 **Game 2** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/fm9b.jpg)
+![](https://i.ormos.uk/b0/d8/b0d8909e3481ea714a519202a84987223a4ee79004989cb9e1c933db0478b705.jpg)
 
 Joel started off mulliganning to 6 cards with Rob starting off this game with mountain, fanatic. Joel could only muster up a City of Brass. Rob attacked with the fanatic and passed the turn in which Joel laid a scrubland and casting a crystalline sliver. Rob answered with a pyroblast which Joel Force of Willed discarding a Hibernation Sliver. Rob laid a mountain, cast a Ball Lightning and barreled in with it. Joel took the beating going down to 11 life. Joel laid an Underground Sea on his turn and passed. Rob, faced with a Crystalline Sliver on the other side of the table simply passed the turn. Joel put out a Muscle Sliver and attacked with the crystalline. Rob cast a hammer at Joel putting him at 8 life. Joel cast a Winged Sliver and attacked with his other slivers putting Rob at 12. 
 

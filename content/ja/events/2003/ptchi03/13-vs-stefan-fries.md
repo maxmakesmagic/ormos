@@ -173,7 +173,7 @@ render_recovery:
   - Anurid Murkdiver
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/a740.jpg)石原が悔やんでも悔やみきれないデッキリストの記入ミスで上位戦線を離脱してしまい...日本勢最後の砦となった真木孝一郎。
+![](https://i.ormos.uk/e3/57/e3574101add4c2fb6a1cd1fcb1d0e5a4025f48240375127af8cc21f004758346.jpg)石原が悔やんでも悔やみきれないデッキリストの記入ミスで上位戦線を離脱してしまい...日本勢最後の砦となった真木孝一郎。
 
 *「今回、ちゃんとFantasy Pro TourでFinkel選んじゃったよ！」* 
 
@@ -211,7 +211,7 @@ render_recovery:
 
 しかし、ダメージレースの主導権を握ったのは一戦目の勢いそのままのFries。《エルフの戦士/Elvish Warrior》、《変異/Morph》、《変異/Morph》とクリーチャーを連打して最高の立ち上がりを迎えたのだった。ちょっとせこいかも。
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a741.jpg)
+![](https://i.ormos.uk/e2/04/e2046efab8d1d91029868a40136c4db3d485caa06ed0470134568b2793a4493d.jpg)
 
 そして...真木のマナがピタリと3マナでストップ。サイクリングすれどもすれども3マナでピタリ。《疑い深い濃霧獣/Leery Fogbeast》で《戦士》を相打ちに仕留め、2体の《変異/Morph》と《堕ちたる僧侶》をまとめて《蔓延/Infest》で除去するなどして必死の延命措置を講じるのだが...いかんせん3マナは3マナ。《変異/Morph》を一体呼ぶことしかできない。
 

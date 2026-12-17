@@ -192,7 +192,7 @@ Rubin 0 - 1 Elarar
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a909.jpg)
+![](https://i.ormos.uk/a3/3e/a33efaef3a6333e4e5a2230e0e9ece74ca125c18a8533912a3139ff288d4e2b8.jpg)
 
 　変わって Rubin の先手、《シャドーブラッドの卵/Shadowblood Egg》を出し、 4 ターン目にゆっくりと《強制/Compulsion》を張り準備を整える。
 
@@ -223,7 +223,7 @@ Rubin 1 - 1 Elarar
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a910.jpg)　先攻が Elarar に戻った所で、 Rubin がマリガンを選択。  
+![](https://i.ormos.uk/3f/28/3f289b1f1d1696c6ad7badc6c205172f7f1b77056f6d81e073767169e54b4e19.jpg)　先攻が Elarar に戻った所で、 Rubin がマリガンを選択。  
  　そんな Rubin を尻目に、 Elarar は 3 ターン目に 3 マナ揃うが、 Rubin に青マナが立っているために、これを撃たず、次のターンに Rubin が《強制》を張り、青マナが無くなった所で落ち着いて《腐臭の地》から、《精神ヘドロ》、《消えないこだま》と デッキを完全に破壊され、後が無くなる Rubin 。
 
 　そこへとどめといわんばかりに Elarar は《ミラーリ/Mirari》を張り、《汚れた契約》をコピーして撃ち、《ナントゥーコの影》と《魔性の教示者》を手に入れ、更にこの教示者をコピーして、《腐臭の地》を持ってきて、Rubin の土地を全て壊しきる。

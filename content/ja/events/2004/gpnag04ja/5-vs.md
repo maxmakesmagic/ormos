@@ -189,7 +189,7 @@ render_recovery:
   - Relic Barrier
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpnag04/r5_kuroda.jpg)ラウンド 5 のフィーチャーマッチは、プロツアーチャンプであり一児の父となった黒田と、高校選手権覇者である廣澤との対決。
+![](https://i.ormos.uk/e8/15/e8157f61636acf663635f99fffc1e3109cf8d1a3a77fafe71963b9d4c7ed0096.jpg)ラウンド 5 のフィーチャーマッチは、プロツアーチャンプであり一児の父となった黒田と、高校選手権覇者である廣澤との対決。
 
 意外にもByeが 3 でなかった彼等は既に数度の試合をこなしており、現在が 4 勝ライン。デッキの方もそろそろ暖まってきた所で、同郷対決が行われようとしている。
 

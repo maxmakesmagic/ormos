@@ -52,7 +52,7 @@ His opponent, Grand Prix Seattle 20212 Champion Robert Smith, earned his invitat
 
 The first play of the match came from Ogreenc with [Omenspeaker](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker). It was enchanted with [Feral Invocation](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation) on the third turn. Smith's first play was [Lagonna-Band Elder](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lagonna-Band+Elder) on the third turn, but it was outclassed by Ogreenc's two mana creature, but the Elder was followed with [Heliod's Emissary](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Emissary), making attacks less beneficial for Ogreenc. The Emissary was bestowed with [Observant Alseid](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid), which held Ogreenc's board back temporarily. However, Ogreenc had [Anthousa, Setessan Hero](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anthousa%2C+Setessan+Hero), and he had a [Feral Invocation](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation) for it when Smith blocked with his bestowed Emissary.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/qf_ogreenc.jpg)
+![](https://i.ormos.uk/c2/91/c291c646808742a3d7ed24c22f6585d068a4e4e22ef98014556ea4deed5e6cd2.jpg)
 
 *Greg Ogreenc*
 
@@ -64,7 +64,7 @@ However, the [Phalanx Leader](https://web.archive.org/web/20131201000000/https:/
 
 Ogreenc had first action in the third game with [Omenspeaker](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker), which shipped two cards to the bottom. He followed it with [Agent of Horizons](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons), which Smith met with [Lagonna-Band Elder](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lagonna-Band+Elder). Ogreenc made his Agent unblockable and sent it in, dropping Smith to 16. Smith sent in the Elder, and the race was on. He added [Wingsteed Rider](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) to his board post-combat. Smith did not block when Ogreenc sent his Agent in again, and Ogreenc followed the attack with [Voyaging Satyr](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr) before passing back.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/qf_smith.jpg)
+![](https://i.ormos.uk/2d/0c/2d0cb6452be2be67b027dcee7b11b64abedf9f6b3c1457eba0b82ba9e58a87bf.jpg)
 
 *Robert Smith*
 

@@ -90,7 +90,7 @@ render_recovery:
 ## BLOG
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb1.jpg)*Geoffrey Siron(左)とAnton Jonssonが第1回戦でフューチャーマッチを闘った*
+![](https://i.ormos.uk/ee/16/ee16c8299338d2be5986d4463a67549acde99bb2ecd0e32de05b3f244fc5c626.jpg)*Geoffrey Siron(左)とAnton Jonssonが第1回戦でフューチャーマッチを闘った*
 
 第1回戦のフューチャーマッチに日本人は招待されなかったため、まずは大雑把にフィールドの状態を視察してみることにした。どうやら日本勢のデッキセレクトとして数が多かったのは、**石田 格**（東京）による"[Dredge](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge)-a-Tog"と、**鍛冶 友浩**（埼玉）と**斉藤 友晴**（東京）の合作となった"Scepter-Chant"あたりのようだ。
 
@@ -203,7 +203,7 @@ Sironの"[Dredge](https://web.archive.org/web/20051029000000/https://gatherer.wi
 
  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb2.jpg)*ボロス軍団を突撃させる藤田剛史*
+![](https://i.ormos.uk/2d/6e/2d6e4537c327870a34a6d1641bd882349ed3b483fc43674c992ce9c5087d43f8.jpg)*ボロス軍団を突撃させる藤田剛史*
 
 二人の十年選手、日本における東西両横綱が第2回戦のフューチャーマッチへと招待された。注目の対決である。
 
@@ -223,7 +223,7 @@ Sironの"[Dredge](https://web.archive.org/web/20051029000000/https://gatherer.wi
 
  
 
-![Blood Moon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)
+![Blood Moon](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)
 
 しかし、藤田のロケットスタートと石田自身のギルドランドの使用によってあっという間に危険水域まで削り落とされていたライフは、続く《ゴブリンの軍団兵/[Goblin Legionnaire](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire)》と《稲妻のらせん/[Lightning Helix](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)》に耐え切ることが出来なかった。
 
@@ -244,7 +244,7 @@ Sironの"[Dredge](https://web.archive.org/web/20051029000000/https://gatherer.wi
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb3.jpg)*浅原のバランスデッキはWestの《消えないこだま》に解体されてしまった…*
+![](https://i.ormos.uk/5f/ba/5fba87b3804c283d2e08c9d1682a36fc0e619a583b3c176eae8a1b75651a8b58.jpg)*浅原のバランスデッキはWestの《消えないこだま》に解体されてしまった…*
 
 第3回戦のフューチャーマッチには二人の構築プレイヤーが招待された。"Scepter Chant"デッキを一年前のエクステンデッド・プロツアー（コロンバス）で披露したイングランドの**Nick West**と、2大会連続でエクステンデッド・プロツアーでベスト16入賞を果たしたこともある神奈川の**浅原 晃**だ。
 
@@ -381,7 +381,7 @@ The Finalsを二連覇したことでも知られている浅原が今大会の�
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb4.jpg)*有田と高橋による全勝同士のミラーマッチ*
+![](https://i.ormos.uk/a1/28/a1289711f43c948e80db66d3cc0baa0ee980a860df8bb93a2b9e2afa1cf9f783.jpg)*有田と高橋による全勝同士のミラーマッチ*
 
 登山で言うなら五合目にも達していない段階。そんなところで勝ち負けを論じるのは性急に過ぎるかもしれないが、それにしたって、これはちょっとしたニュースである。
 
@@ -429,7 +429,7 @@ The Finalsを二連覇したことでも知られている浅原が今大会の�
 
 直前の直前までデッキの選択に迷っていたという**中村 修平**（大阪）だが、しっかりと5勝1敗という堅実なラインで初日第7ラウンドを闘うことになった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb5.jpg)*巨漢のDe Rosaと対戦する中村 修平*
+![](https://i.ormos.uk/f7/de/f7de9ee4042906ca689ce8431fadd5b2e128d575cf0e0461b9695a9054506e05.jpg)*巨漢のDe Rosaと対戦する中村 修平*
 
 とにかく迷ったという中村がこのプロツアーでプレイしているのは、**藤田 剛史**（大阪）謹製の最新デッキ"Boros Deck Wins"。これは赤白の優良カードを詰めこんだ、古き良き日の"Pro Tour Junk"をどことなく想起させてくれるデザインである。
 
@@ -466,7 +466,7 @@ The Finalsを二連覇したことでも知られている浅原が今大会の�
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb6.jpg)*世界中の友人から快挙を祝福された'Resident Genius'藤田*
+![](https://i.ormos.uk/10/69/1069a3fa998fcf2d852df46ad19fab9bfaca7d2fca98e4340ad098fdedbbb653.jpg)*世界中の友人から快挙を祝福された'Resident Genius'藤田*
 
 **・2004プロツアー神戸**（ミラディン・ブロック構築）優勝。  
 **・2004日本選手権**（スタンダード）優勝。  

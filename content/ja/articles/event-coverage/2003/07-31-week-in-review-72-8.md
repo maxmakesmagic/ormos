@@ -297,7 +297,7 @@ Week in Reviewへようこそ。
 
 「スタンダード３回戦、ドラフト６回戦、スタンダード３回戦」のフォーマットの、おもしろい変形版がこのトーナメントでは用いられた……「スタンダード３回戦、ドラフト７回戦、スタンダード４回戦」だ。
 
-![](http://www.wizards.com/sideboard/images/euro03/826.jpg)
+![](https://i.ormos.uk/4c/a2/4ca2d502c7eb90a9e44e71f234531feb54224c661e3e2bd828a7061b6eff48d2.jpg)
 
 このトーナメントは構築でスカージが使用される最初の大きなトーナメントであり、いくつかの興味深い新機軸が見られた。Gabriel Nassifは脳味噌をこねくり回した結果、６枚のドデカい《命令/Decree》を使用する「漆黒と象牙色」デッキを彼の最新作として作り出した。Kai BuddeとDirk Baberowskiは目もくらむばかりの《精神の願望/Mind's Desire》コンボデッキを披露し、Jan Doiseはスカージによる修正済みの血気盛んなゴブリンデッキを作り上げた。すべてのデッキリストは[ここ](/en/events/2003/euro03/2003-european-championship-all-standard-decks)で見ることが出来る。
 

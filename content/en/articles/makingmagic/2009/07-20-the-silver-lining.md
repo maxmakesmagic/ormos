@@ -209,7 +209,7 @@ The flavor text was making fun of a style of flavor text we did a lot during *Mi
 
 ### #4 – Frazzled Editor
 
-![Frazzled Editor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frazzled+Editor)
+![Frazzled Editor](https://i.ormos.uk/3c/89/3c89f3291165986ff1bfe02c16af29cc62bacd0426d050c5fc89cdcd8a70e547.jpg)
 
  
 

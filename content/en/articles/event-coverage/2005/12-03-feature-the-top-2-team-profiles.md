@@ -44,7 +44,7 @@ archive_source:
   sha256: 9eb407d13eb214d12e77a7b49e12a6f15dae485ad93cbd3a6a5f37133d25abe7
 render_recovery: []
 ---
-<table><tbody><tr><td><h3>Team USA</h3></td><td><h3>Team Japan</h3></td></tr><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/teamusa.jpg"><i></i></td><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/teamjapan.jpg"><i></i></td></tr></tbody></table>
+<table><tbody><tr><td><h3>Team USA</h3></td><td><h3>Team Japan</h3></td></tr><tr><td><img src="https://i.ormos.uk/ab/27/ab27129e17c898fdf40fa1d56e81853958b50e52de5b14db4a0185d81393b3a1.jpg"><i></i></td><td><img src="https://i.ormos.uk/c4/31/c4314c34a869362e09d2fc43850101401c785f5c8905cdb7798397e1755cac80.jpg"><i></i></td></tr></tbody></table>
 
   
 

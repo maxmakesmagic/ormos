@@ -37,7 +37,7 @@ archive_source:
   sha256: 9e84c6b8f4ae856183e58a0c46c666adcf6421517a5082635a48ff27fe35b3f2
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gptam02/a102fullsite.jpg">&#10;        <i>Can you find Zvi Mowshowitz in this picture?</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/9c/30/9c30d399112cab6aa667153a76dfc3a1f417e21a5a31330627581cdd5a983be6.jpg">&#10;        <i>Can you find Zvi Mowshowitz in this picture?</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Zvi Mowshowitz is missing! Zvi attends nearly every United States Grand Prix available (and then a good number overseas), so his absence at this event is conspicuous. I learned through Sean McKeown that he's undergoing minor surgery this weekend (more of a diagnostic really), so we wish you well Zvi! In honor of his disappearance, we asked a number of players for their favorite memories of Zvi. Here's what they had to say:
 
@@ -51,7 +51,7 @@ Zvi Mowshowitz is missing! Zvi attends nearly every United States Grand Prix ava
 
 **Joshua Claytor:** Zvi was at Grand Prix Atlanta and playing next to Mike Long and my fiancé. He notices Mike doing some really shady stuff with sideboarding and rushing her, and after the match (which Mike won), Zvi gets the head judge and tells the judge (Thomas Pannell) and tells him what he saw. The judge investigated, and it resulted in Mike getting a match loss, which eliminated him from the tournament.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gptam02/ZviShave.jpg">&#10;        <i>For his first Pro Tour Top 8, Zvi got a makeover, complete with a professional shave</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/b9/ba/b9ba69c008087b5bb6424aaab77692160e2e24bb219d4239472c85fa47fadb33.jpg">&#10;        <i>For his first Pro Tour Top 8, Zvi got a makeover, complete with a professional shave</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Eric Kesselman:** My favorite Zvi story was the one from Pro Tour New York, where he made day 3. That's the one where they dragged him into the back, bathed him and shaved him.
 

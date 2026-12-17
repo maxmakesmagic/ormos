@@ -531,7 +531,7 @@ Sometimes it is best to start out with the most basic build of a deck you can th
 
 In: 4 Jhoira of the Ghitu (2 Tickets each), 4 Greater Gargadon (1.5 Tickets each)
 
-<figure class="card-frame"><a><img alt="greater Gargadon" src="http://www.wizards.com/global/images/magic/general/greater_Gargadon.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="greater Gargadon" src="https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg"></a></figure>
 
 Which other cards would work well with a deck built around a creature that can suspend other cards? Well, cards that help you cheat the suspend time, of course! Red and blue are chock full of these-Clockspinning, Fury Charm, and Jhoira's Timebug to name a few. The card I settled on for this role was Rift Elemental. It comes down on the first turn, it has a symbiotic relationship with suspend cards (it benefits with +2/+0 and it benefits the suspend card by removing counters), and it is a major offensive threat if left unchecked.
 

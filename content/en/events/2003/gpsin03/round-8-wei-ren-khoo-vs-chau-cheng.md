@@ -83,7 +83,7 @@ render_recovery:
   - Charging Slateback
   occurrences: 32
 ---
-![](http://www.wizards.com/sideboard/images/gpsin03/a962.jpg)
+![](https://i.ormos.uk/cd/26/cd269b58dea7df3c1f35d19114e26dba9759bce642c8d7abf774835429707b2e.jpg)
 
 With their first draft decks finally built, Wei Ren Khoo and Chau Cheng prepare for their opening match of the day. Chau is running a R/W build with 4 Daunting Defenders and goblin backup, while Khoo has a heavily-costed beast deck in R/G.
 

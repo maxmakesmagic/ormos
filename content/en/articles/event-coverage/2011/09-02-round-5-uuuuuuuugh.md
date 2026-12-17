@@ -55,7 +55,7 @@ Owen Turtenwald is the man everyone's chasing. He leads the Player of the Year r
 
 Ben Wienburg is a PT regular who's been doing well on the StarCityGames.com Open circuit, hoisting at least one Legacy trophy. He's also playing the Naya colors, but his Zoo skews much more towards the aggressive. He chose it because of its quick clock, and because of a perceived fragility in the field's combo decks. He believes that just a little bit of disruption is all it takes to knock them down.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r5_turtenwald_wienburg.jpg)
+![](https://i.ormos.uk/ed/37/ed37185594d42afa77490667aa97d9c465703e9d43776084c5cd7b9753f3bef2.jpg)
 
 *Ben Wienburg and Owen Turtenwald spend a day at the Zoo.*
 
@@ -77,7 +77,7 @@ Turtenwald 1, Wienburg 0
 
 Again Wienburg opened the action by taking 3, this time for a fetched [Stomping Ground](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground) and [Wild Nacatl](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl). Turtenwald took 3 himself to dispatch it with [Lightning Bolt](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). Wienburg went to fourteen to get himself a white source for [Loam Lion](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loam+Lion). Turtenwald made a Nacatl, but Wienburg had the Bolt ready.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r5_wienburg.jpg)
+![](https://i.ormos.uk/2f/8b/2f8b0f33853d47523b4f013d2869afb89ea875b0bc6d3840a3ce5a541d56a609.jpg)
 
 *Wienburg goes Ape.*
 
@@ -93,7 +93,7 @@ Turtenwald opened with [Temple Garden](https://web.archive.org/web/2011090200000
 
 Four mana for Turtenwald meant [Elspeth, Knight-Errant](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant) and her helpful Soldier token. Wienburg fetched at end of turn for [Sacred Foundry](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) and [Path to Exile](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)d the token, giving Turtenwald a [Forest](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest). He swung at Elspeth and finished her off with a low-power [Tribal Flames](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames). He had no follow-up, however. Turtenwald untapped, and played [Path to Exile](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) on the Ape when it attacked a second time. Still Wienburg had nothing.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r5_turtenwald.jpg)
+![](https://i.ormos.uk/04/a1/04a17c496dc160db14793039317ddfccdef783e292782844316da82d1345c284.jpg)
 
 *Turtenwald gets Catty.*
 

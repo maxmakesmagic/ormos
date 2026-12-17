@@ -442,7 +442,7 @@ Here's another *Magic* in joke that didn't stand the test of time. There used to
 
 The reason this card never made it to *Unhinged*, beyond the "being dated" issue, was the market research we did on *Unglued*. The two most hated cards according to the market research? [Blacker Lotus](https://web.archive.org/web/20141111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blacker+Lotus) and [Chaos Confetti](https://web.archive.org/web/20141111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Confetti). The two cards were the most hated by a pretty wide margin.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blacker%20Lotus)](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blacker%20Lotus)
+[![](https://i.ormos.uk/b6/b0/b6b0c87be7e3ef9a9841ab8efcb328890d684bdf76bd048c38b3778b0c3438dd.jpg)](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blacker%20Lotus)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chaos%20Confetti)](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos%20Confetti)
 
@@ -528,7 +528,7 @@ This is another design that sounded cool in concept but had a few flaws. First, 
 
  
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Toy%20Boat)](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toy%20Boat)
+[![](https://i.ormos.uk/e7/82/e78234eb88ade2113d9b64fae26be1e425b241aa87895528c36f96b68fc837fb.jpg)](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toy%20Boat)
 
 # *Un*-Til Next Time
 

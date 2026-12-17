@@ -88,7 +88,7 @@ With the aid of that key card, McLaren was able to not only win the Pro Tour but
 
 McLaren also propelled himself onto the [Top 25 Magic Pro Rankings](https://web.archive.org/web/20140228000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/top25/20140227) board as No. 21, after being unranked coming into the weekend. He was one of seven players to jump onto the big board based on their Pro Tour *Born of the Gods* finish. Jacob Wilson, who has been a force on the Grand Prix circuit prior to his breakout 2nd-place finish this weekend, led the new crop of players by jumping all the way up to No. 11. The other five players to scratch their way up the standings include quarterfinalist Lee Shi Tian (16), 11th-place finisher Josh McClain (19), quarterfinalist Chris Fennell (20), 12th-place finisher Gaudenis Vidugiris (23), and 10th-place finisher Matej Zatlkaj (24). Dropping off the board for the new faces were David Ochoa, Jon Stern, Raphaël Lévy, Brian Kibler, Craig Wescoe, Ari Lax, and Christian Calcano.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptbng14/winningshot_620.jpg)
+![](https://i.ormos.uk/66/75/6675563c2e08dea9a2ef17e5b7be9cd1f37e37c964ba7ea104ffc7f0211886f5.jpg)
 
 *Shaun McLaren, Pro Tour *Born of the Gods* champion.* 
 
@@ -96,7 +96,7 @@ Sitting on top of the Magic Pro Rankings board is a new leader in Jérémy Dezan
 
 Coming into [Pro Tour *Theros*](https://web.archive.org/web/20140228000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome), Dezani was a player who had a Constructed win percentage at the Grand Prix and Pro Tour levels that stood above the rest of the field despite not having a big PT finish at that point. We will be seeing a lot more of Dezani beyond just the Grand prix and remaining Pro Tours at this point. He already locked up his seat for the World Championship by winning the Pro Tour in Dublin, but when you add up the two PT finishes, he has a 24-point lead over Pierre Dagen, and if he keeps playing anywhere close to this level he seems destined to be the French National Champion at the World Magic Cup as well.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptths13/620_dezani.jpg)
+![](https://i.ormos.uk/4c/fa/4cfa68eb2c74dc770270d837ee88cdab535fa0c1680e8b3bb349a030cd59c7c2.jpg)
 
 *No. 1-ranked Jérémy Dezani, Pro Tour *Theros* champion.* 
 
@@ -108,7 +108,7 @@ The biggest mover on the Top 25 Magic Pro Rankings was Owen Turtenwald, who post
 
 Rounding out the Top 5 for the Player of the Year race we have Ben Stark (2) and Shaun McLaren (21), sitting just 16 points off the lead at 40 points for the current season. Remember that when the last Pro Tour of the year is settled, the Player of the Year race and the Top 25 Magic Pro Rankings will be aligned. As we make our way through the season, results from the previous season decay by a set percentage each week.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpdfw13/sf_stark.jpg)
+![](https://i.ormos.uk/dd/83/dd8354c6fcf5c60bc5c1de557df334bd4370088e40e204f9e3e279b739938b67.jpg)
 
 *No. 2-ranked Hall of Famer Ben Stark* 
 
@@ -162,8 +162,8 @@ While they did not place any players in the Top 8 this past weekend, it was actu
 
 We get to do this all again in just a couple of months when Pro Tour *Journey into Nyx* comes to Atlanta, but before that, there will be plenty of Grand Prix to mix things up, including a pair taking place this very weekend. You can tune in live to watch—for the first time—all the Standard Grand Prix action from Melbourne, Australia, or the Team Sealed action from Barcelona, Spain—a field that is sure to be studded with Pro Tour stars.
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_GameDay_Details_Static.png)](https://web.archive.org/web/20140228000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20140228000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)

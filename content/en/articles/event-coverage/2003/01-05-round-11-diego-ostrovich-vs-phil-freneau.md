@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a950.jpg)
+![](https://i.ormos.uk/27/e5/27e5906304cf330ea9dd90c521cfe00f45ac501e65dbd41ed9a5b71169571fb1.jpg)
 
 Phil Freneau's been doing pretty well for himself since abandoning thoughts of retiring from the game. His victory and Grand Prix - Los Angeles last year was all the incentive he needed to stay, and he admits with a smile that leaving was "probably never possible". Now he's tearing up the swiss this weekend, with Red Deck Wins 2K2. He's facing a nightmare match in Argentina's Diego Ostrovich. The Magic Invitationalist and Worlds Top 4 competitor is playing his own version of Big Green, a deck that powers out the likes of [Deranged Hermit](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Hermit) with Rofellos and [Gaea's Cradle](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Cradle). It also features [Call of the Herd](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) and [Ravenous Baloth](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Baloth), trouble for the red mage. 
 
@@ -69,7 +69,7 @@ Ostrovich 1 - Freneau 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a949.jpg)
+![](https://i.ormos.uk/37/76/3776f3eed509978f7087d4e54d6412d33f824b03760ddb2cae8109646456fca2.jpg)
 
 Freneau boarded in the land destruction package for Game 2. He played first, but didn't have a kill spell for Ostrovich's Rofellos. [Stone Rain](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) made sure it couldn't enable more than [Ravenous Baloth](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Baloth). The next turn he tried [Pillage](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillage), and this time Ostrovich had no additional land. Unfortunately, that meant that he was bashing for six. Freneau [Pillage](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillage)d again. Ostrovich hit again and played a forest.
 

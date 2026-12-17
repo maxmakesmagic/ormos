@@ -56,7 +56,7 @@ Pei's blue-white heroic deck is capable of both as well. While his early game fe
 
 Pei was first onto the board with [Battlewise Hoplite](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite), which was met with Martell's own heoric creature, the devastatingly powerful [Phalanx Leader](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phalanx+Leader). Pei had [Chosen by Heliod](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chosen+by+Heliod) for his Hoplite, and it attacked in for 3. The Leader was sent in for 1 from Martell and was joined by [Lagonna-Band Elder](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lagonna-Band+Elder) post-combat. Pei, however, had back-to-back [Coastline Chimera](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastline+Chimera)s to hold down the fort as well. It was joined by a third one on the next turn. "That's a lot of Coastlines," Martell remarked.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/sf_pei.jpg)
+![](https://i.ormos.uk/a3/c2/a3c2eba75a16671e8c97aad41125013b52e1244f49e6078839c8cbee97d49bbf.jpg)
 
 *Eric Pei*
 
@@ -74,7 +74,7 @@ Pei sent in his team, aside from one [Coastline Chimera](https://web.archive.org
 
 Martell had [Scourgemark](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourgemark) for his [Favored Hoplite](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite), but still had no good attacks, especially in the face of three untapped Chimeras. However, with [Scholar of Athreos](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scholar+of+Athreos) giving Martell a cushioned life total, and [Gods Willing](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing) gave him a plan. [Heliod's Emissary](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Emissary) was bestowed onto the [Favored Hoplite](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite). On the next turn, [Dauntless Onslaught](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauntless+Onslaught) and [Gods Willing](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing) ensured that the the [Favored Hoplite](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite) could get through Pei's creatures on the next turn for a lethal attack.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/sf_martell.jpg)
+![](https://i.ormos.uk/cf/65/cf6586aeb8ebbbd5056732f57012f47c5dbdaf3336c4555fb84ba2fc4bca9f27.jpg)
 
 *No. 13 Ranked Player Tom Martell*
 

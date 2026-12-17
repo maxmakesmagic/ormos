@@ -79,7 +79,7 @@ render_recovery: []
 ---
 A number of predictions were made regarding the Top 8 of this past weekend's [Pro Tour-Philadelphia](/en/events/2005/ptphi05/szleifer-seizes-sunday). Two in particular necessitate review. Osyp Lebedowicz made the heady claim that there would be four North Americans in the Top 8, while Tim Aten and company announced the formation of a new North American squadron that would be Taking Back Sunday (in name and action). 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptphi05/fin_check.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Gadiel Szleifer captured the first individual title for a U.S. player in two years.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/8d/4f/8d4f524f53b788a1e28092809c474672f94f16f1513d0c31f6729a1767e2c39a.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Gadiel Szleifer captured the first individual title for a U.S. player in two years.</td>&#10;    </tr>&#10;  </tbody></table>
 
 Both predictions came true. There were actually five North American players in this Top 8, shattering the expectations. The last time there were four American players in a Top 8 was more than two years ago at Pro Tour-Venice, when Osyp was the last American to win an individual Pro Tour. Of the five North Americans, two of them were from the much-ballyhooed TOGIT supersquad list, Mark Herberholz and Steven Wolfman.
 
@@ -89,7 +89,7 @@ Two of the Americans were undrafted rookie free agents. Ryan Cimera and Jeff Nov
 
 It would be hard to script a better ending for the Taking Back Sunday squad. As reported last week, the team was formed partially out of a rift between the TOGIT squad and a handful of members that eventually became TBS (although Gadiel never belonged to the TOGIT mailing list at any time). On his way to becoming the first American since Osyp to win an individual Pro Tour, Gadiel had to get past supersquader Steve Wolfman in the semifinals.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptphi05/fin_tsumura.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Tsumura has appeared in back-to-back Top 8s.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/7f/a4/7fa4d15d1cb2fd9eb0bad76940bd58bb2b35f9bed5fdffe1f6be902a341c44f5.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Tsumura has appeared in back-to-back Top 8s.</td>&#10;    </tr>&#10;  </tbody></table>
 
 In the finals he squared off with Kenji Tsumura of Japan. Both Taking Back Sunday and the TOGIT group had expressly stated a desire to wrest the spotlight from the Japanese Magic scene and shine it on what both camps felt was a revitalized American vista. Kenji has been called the “best player in the world” by none other than the current Player of the Year leader Olivier Ruel.
 
@@ -99,7 +99,7 @@ Shuhei just missed joining Olivier and Gadiel in back-to-back Top 8s for Constru
 
 While the best Limited and Constructed players have been identified by those two sets of tournaments, they also help us to single out the best player in the game today. Whatever way you slice it -- and no matter how many accolades he may throw in Kenji's direction – Olivier Ruel has been in a class by himself since his Top 8 in Amsterdam. He now has three Top 8s over the last two seasons and has pulled ahead in the Player of the Year Race. We are just into the second half of the season so the race is way too close to call, with four players bumping fenders and trading paint near the top of the standings.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptphi05/t8_ruel.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Olivier Ruel, your leader in the Player of the Year race.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/dc/16/dc16dfaaf416911b5952f9ce1f68c4fd5ea77e8966a21fbd0b0e002966396288.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Olivier Ruel, your leader in the Player of the Year race.</td>&#10;    </tr>&#10;  </tbody></table>
 
 1\. Olivier Ruel 49  
  2. Gadiel Szleifer 47  
@@ -118,7 +118,7 @@ By the end of this season, there could easily be 10 players with Level 6 benefit
 
 ### Philly Payout
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptphi05/t8_novekoff.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Jeff Novekoff pocketed $4,750 in his first Pro Tour.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/58/89/5889dc946a0d7e635a62141964240c908a10443f7ad1f7379f63691ccb1dd477.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Jeff Novekoff pocketed $4,750 in his first Pro Tour.</td>&#10;    </tr>&#10;  </tbody></table>
 
 The skins style payout for Pro Tour-Philadelphia was a big topic of conversation all week. It was interesting to talk to Chris Galvin, who is Vice President of Organized Play, about the new payout system. He was intrigued that players seemed to think that the payout was implemented to attract newer players to attend the Pro Tour. That was an attractive side effect, according to Galvin. But his real goal was simply to, “Shake things up. We have been using the same method for paying people out on the Pro Tour since 1999. Every now and then, you need to shake things up.”
 

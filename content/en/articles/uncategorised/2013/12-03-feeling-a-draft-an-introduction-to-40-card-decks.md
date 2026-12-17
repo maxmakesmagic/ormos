@@ -75,7 +75,7 @@ I need more drafters!
 
 ### What Is Draft?
 
-![Updraft_170](http://archive.wizards.com/magic/images/cardart/5e/Updraft_170.jpg)
+![Updraft_170](https://i.ormos.uk/4e/98/4e98e4891d1c7b7bed9a9841cfeb6e9d7b18b39c391d4531bb864b12fcbeb4f2.jpg)
 
 Draft is short-hand for picking one card from a pack and then passing it to your neighbor. Draft is considered by pros and novices alike to be the most skill-testing format in **Magic**, because it forces a player to make dozens of choices about which cards to pick and pass on the fly from packs that he or she has never seen before – all in a limited amount of time. Once all the picking is done, players must also construct their decks within a certain frame of time, maximizing power and consistency from a vastly underpowered card pool when compared to Standard. The lower power level of draft battles usually favors the more skillful player, and draft in general typically features far more attacking and blocking than any other format.
 
@@ -89,7 +89,7 @@ Magic has had various sorts of drafting over the years (Rochester, Team Rocheste
 *   8 total players (It’s possible to draft with fewer than 8, but 8 is the number needed for sanctioned **Magic** drafts, so it’s the number we will use.)
 *   A healthy supply of basic lands
 
-![](http://archive.wizards.com/global/images/mtgcom_academy_13_picMain_en.jpg)
+![](https://i.ormos.uk/36/ba/36ba2a6324325198886e801fb016568dbd186e13870d8543ca85bb4f78a28f12.jpg)
 
 Players are seated randomly at the table. Once everyone has found their seats, each player opens his or her first booster pack, chooses one card from the pack, and puts it face-down on the table. Once you’ve done this, pass the rest of the pack to the player on your left. Once everyone has passed their packs, pick up the next pack (located on your right), pick the best card for your deck from that pack and put it in your pile, and again pass it to the neighbor on your left. This process continues until all the cards from the pack have been picked. You then get a review period to look at the cards you have picked and figure out what direction your deck is going (typically this lasts 60 seconds). Once that ends, each player opens his or her next pack, picks a card, *and passes the pack to the right* (Packs go left, right, left.). This continues as before until all cards from a pack have been chosen, and then you get another review period before opening the final pack, taking a card, and passing to your left again.
 
@@ -101,7 +101,7 @@ Once you have 45 cards in your pile, it is time to build your deck. Booster Draf
 
 One of the things to keep in mind when doing the draft is that you need both creatures and spells to make things work. Just drafting creatures will yield an underpowered and obvious deck, while drafting too many spells will put you in a position where it can be quite difficult to win because you don’t have enough men to deal damage.
 
-![](http://archive.wizards.com/global/images/mtgcom_academy_13_pic1_en.jpg)  
+![](https://i.ormos.uk/d4/78/d4787bf672e66b8313a6532c6b8c958c9ff994c407f5c46815b0c614b3f0f066.jpg)  
 *The three flavors of removal.*
 
 The most valuable spells you can draft are almost universally removal spells, which are at a premium in draft because you only get to play the ones that you can pick up as the packs go around. Removal typically comes in three major categories: Banishing/Kill effects (like Dark Banishing and Enfeeblement), Burn (Volcanic Hammer, Shock), and Pacifism effects (like, uh... Pacifism). These vary in strength in each set, but most decks need some removal spells to function well, and it’s rare that you will end up with a deck that has too much removal.
@@ -122,7 +122,7 @@ One of the ideas to keep in mind while you are drafting is the concept of signal
 
 Additionally, you will find it important to balance the power of your deck with the consistency and overall synergy. Some cards are obvious bombs that, should they resolve and stay on the board, will dramatically increase your chances of winning the game. However, don’t blow up your entire draft strategy just to try and shoehorn a bomb you receive in pack 3 into your deck.
 
-![](http://archive.wizards.com/global/images/mtgcom_academy_13_pic2_en.jpg)
+![](https://i.ormos.uk/6a/0d/6a0d1b9afd37094809dc428d99c2f5b60ca1ed1c0185d7040d6fbdf5e14f803e.jpg)
 
 Need an explanation? Say you are drafting a blue/black deck in *Ninth Edition*, but in pack 3 you open a pack containing Shivan Dragon, a certified bomb. Up to this point in the draft, however, you have taken zero red cards, making Shivan Dragon’s double-red cost particularly onerous. In that same pack is a Dark Banishing, an excellent piece of removal that fits in your colors. Most of the time, if you are playing to win, you are going to want to just draft the Dark Banishing here. It leaves you with a more consistent deck that is less prone to mana screw, and Banishing is still an excellent card in its own right. In pack 2, however, you might be more willing to shift gears and start drafting red cards in order to make it easier to use the bomb in your deck. Figuring out how to balance the tough choices between power and consistency is just one thing that makes draft so awesome.
 
@@ -140,7 +140,7 @@ Something else to keep in mind is that Limited Information also covers sealed de
 
 ### *Magic Online*
 
-![](http://archive.wizards.com/magic/images/mo/mtgo_logo.jpg)
+![](https://i.ormos.uk/1b/92/1b9225bd145c521d4e1d6dfb733f3d8d25ed1673ea4606077adc915520427c9d.jpg)
 
 Now, if I’ve done a decent job of selling you on the glory that is drafting, you are probably champing at the bit to get started. Thankfully, it doesn’t matter where you are in the world or what time of day or night it happens to be, or even how far away you live from a store that runs regular events – there is one place where you can always find a draft: ***Magic** Online*. ***Magic** Online* offers a lot of benefits to a **Magic** player, but finding an opponent or a draft whenever you want is possibly its greatest boon. Download the client from [here](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/magiconline/downloadlinks), grab three packs and two tickets from the store, and get your draft on.
 

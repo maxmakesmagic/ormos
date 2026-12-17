@@ -37,7 +37,7 @@ archive_source:
   sha256: 95f57b18bc95c11d846522fb06c8feaf1ce3fb282b939d4f470b937606cf652a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/866.jpg)*Tobey Tamber vs. Morgan Ramanchandram*
+![](https://i.ormos.uk/07/be/07bebca0cf57d882469378c98886e8b8b2fc66243f832744dd574995a55a1332.jpg)*Tobey Tamber vs. Morgan Ramanchandram*
 
 Morgan Ramanchandram entered this tournament as an unknown, having never attended a major international tournament before. But after this self-professed "luckiest player in Malaysia" made the Malaysian National Team this year, and he is ready to make a splash with his outgoing nature. Facing him in his second feature match was the always-friendly American expatriate Tobey Tamber, who qualified on ranking after recently winning GP Kaohsiung. Having drafted an "exotic" four or five color deck, the odds were on Tamber's more consistent deck to pull this match out, but as we all know, in Magic, luck doesn't answer to anyone!
 
@@ -53,7 +53,7 @@ With Ramanchandram at 9 and slowly taking control, Tamber paused to re-analyze t
 
 Keeping the match light, Ramanchandram provided sound effects as he created his Saprolings while playing up to the amused crowd. Tamber went along with the fun, despite having his board position slowly erode.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/868.jpg)*Morgan Ramanchandram*
+![](https://i.ormos.uk/5e/46/5e46cc34404f002053a623d7b961c6b27f0e3d05d7fd30ae5f2e036207627f7b.jpg)*Morgan Ramanchandram*
 
 All of a sudden, with 12 land and four colors in play, Ramanchandram slapped down everyone's favorite 9/9 creature - Draco! Good-naturedly uttering a phrase not suitable for our younger readers, Tamber began contemplating out loud whether he had anything left that could get through a 9/9 with lots fungal support. Hoping to buy some time, Tamber used one of his pair of Armadillo Cloaks on the dragon, but Ramanchandram had a painful answer in Orim's Thunder as he "shot" the Cloak at the Bloodfire Dwarf.
 
@@ -73,7 +73,7 @@ A Goblin Legionnaire gave Ramanchandram another answer to the 4 toughness attack
 
 Ramanchandram kept his opening hand of two land, Draco and Stratadon, this time with a forest. Tamber was forced to mulligan, though realistically, Ramanchandram already had virtually mulliganed by keeping an opening hand with Draco as he would have to quickly draw six land to be able to cast it!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/865.jpg)*Tobey Tamber*
+![](https://i.ormos.uk/df/6b/df6b5be693f2dfcbb137fb602029c2050fb387d9783e2e0657c0b67f94482c58.jpg)*Tobey Tamber*
 
 Drawing two land off the top in a row allowed Ramanchandram to play a Tundra Kavu on turn three. Tamber was not so lucky as he stalled at a Terminal Moraine and mountain. Drawing a forest, Tamber was only held back for a turn, but was unable to find a creature to block. Ramanchandram continued to draw and play a land every turn as he attacked with the Kavu and an Aurora Griffon. Tamber drew into Lay of the Land, allowing him to search out a plains so Squee could give his Kavu Aggressor a hug. But again Ramanchandram had the Orim's Thunder and the Aggressor perished to its own enchantment.
 

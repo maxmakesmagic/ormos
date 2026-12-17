@@ -53,7 +53,7 @@ render_recovery:
 ---
 It was perhaps the worst kept secret in Chicago.
 
-![Doomed Necromancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doomed+Necromancer)
+![Doomed Necromancer](https://i.ormos.uk/69/20/6920a0d8e38a98d1c4b61d304c94fd4c9ec0374cd619d49c13985425296ffb3f.jpg)
 
 A couple of months ago, Ben Seck designed a Type 2 reanimator deck that he called Angry Pete. It took the name from a friend of Ben's who apparently resembles the [Doomed Necromancer](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Necromancer) that the deck revolved around. His deck had four copies of [Krosan Colossus](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Colossus) and two [Sutured Ghoul](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sutured+Ghoul)s and was an attempt to "Standard"ize the Angry Hermit part 2 deck from Pro Tour Houston.
 

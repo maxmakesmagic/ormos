@@ -72,7 +72,7 @@ render_recovery:
   - Wave of Indifference
   occurrences: 16
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a869.jpg)
+![](https://i.ormos.uk/cf/a6/cfa633b6d51348195aae7de70d063031b43f149b0d6e829694236f80f53ba21b.jpg)
 
 In the last round of GP Copenhagen, we have competing for top 8 Florent Jeudon from France and Mats Högdahl from Sweden. As no local player or international superstar is playing, the crowd doesn't seem very interested by the game.
 
@@ -84,7 +84,7 @@ Florent wins the toss and chooses to play first.
 
 Severed Legion arrives on turn three as the first threat for Jeudon. Florent plays Barkhide Mauler on his first main phase and trades his 2/2 for his opponent's. The Swede's next creature is not what can be called a perfect blocker. Of course 3/3 is good enough to slow down attaackers, but Wretched Anurid is not the best creature he can get at that time.
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a870.jpg)
+![](https://i.ormos.uk/95/33/95338165024cd854a2dd43310091c9f41d52ca676f6eecd7da047a61ffcd67d0.jpg)
 
 Florent attacks with Mauler and plays a Wall of Mulch that he sacrifices to draw a card (Jeudon 20-15), the Anurid stikes back, and on the Frenchman's next turn Cruel Revival gets the annoying Mauler out of the red zone, also allowing Mats to get his Legion back to his hand. At this time, it seems like the situation is about to stabilize (Jeudon 14-12).
 
@@ -94,7 +94,7 @@ Jeudon 1- Högdahl 0
 
 Mats elects to play first and takes a mulligan. Despites the handicap his start is far more impressive than on Game 1. He plays Wretched Anurid on turn 2 and hides Skirk Commando on the following turn. Florent tries to resist the beadown blocking the goblin with his own face down creature.
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a871.jpg)
+![](https://i.ormos.uk/7e/14/7e14fa593ad37471bf5e2d53260d9d308c9ed50eecfa7e9723713a1361c6924b.jpg)
 
 On the turn four of this incredibly myserious game, a third creature is played face down, the second on Högdahl's side.
 

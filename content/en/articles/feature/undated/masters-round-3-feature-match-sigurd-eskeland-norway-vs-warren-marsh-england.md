@@ -56,7 +56,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/MASTERSNY00/Images/763.jpg)
+![](https://i.ormos.uk/0c/10/0c1098b595f2946f4c80825beb3069521e759fe58ae165dcd04bdbcb9a01fd4f.jpg)
 
 One of the quarterfinals of the Masters was a replay of the finals of 2000 Pro Tour New York. Sigurd Eskeland from Norway faced Warren Marsh in a game where Sigurd's odds were against him. The Norwegian came to New York without an Extended deck for the Masters, and he borrowed the deck and the cards off - yes - Marsh. In his first match using the deck, he used the John Ormerod creation to beat Steven O'Mahoney-Schwartz. Then he proceeded to defeat Marsh's Euro Alliance teammate Alex Shvartsman in his second match with the deck. 
 
@@ -74,7 +74,7 @@ After celebrating the first game victory properly, Eskeland sat down to sideboar
 
 During his own turn, Sigurd went Taiga, Birds of Paradise. He then let Warren take his turn, in which he played a Gemstone Mine and said go. Eskeland drew, then he played Brainstorm. "This card is so good," he said as he drew the three cards. He then played Land Grant, showing Warren and the audience his new hand - a Counterspell, a Force of Will, another Survival of the Fittest, a Land Grant and a Wall of Roots. Playing the Tropical Island he had fetched from his library, he then dropped the Survival of the Fittest. 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/MASTERSNY00/Images/767.jpg)
+![](https://i.ormos.uk/24/0e/240e7bccfaada8bf40850283f7f9541ccb7d248391b98da6f5bca5a2d7d25501.jpg)
 
 Warren wasn't particularly happy about that. In response, he cast Demonic Consultation for an Annul, which came up as his tenth card. He then tried to Annul the Survival, but Sigurd found it important enough to use the Force of Will to protect it. Removing the Counterspell from the game, he Force of Willed the Annul, and the Survival came into play. Sigurd then cast Land Grant again, showing the Wall of Roots left in his hand, and after finding another Tropical Island, he ended his turn. 
 
@@ -88,7 +88,7 @@ Sigurd returned the Squee from his graveyard, and he then activated the Survival
 
 During his turn, Warren played a Gemstone Mine. He then Activated Necro for five, and with a hand full of cards, he played Firestorm for five, targeting all of Sigurd's creatures and Sigurd himself. But his opponent had a Counterspell, which he naturally chose to use. In response, Warren cast Demonic Consultation and got a Force of Will as his eleventh card. Discarding a Brainstorm and going down to two life, he managed to get the Firestorm to resolve, but he was dangerously low on life. 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/MASTERSNY00/Images/766.jpg)
+![](https://i.ormos.uk/4a/87/4a8745aa3a194cd7936a1dded3f11e35a6f71631e221dd0b4970ae11c262994b.jpg)
 
 At this point, Sigurd wondered if Warren could win or if he just played for the crowd. But before Warren could answer, Sigurd added that he'd like to actually beat him, and took his turn. He returned the Squee to his hand, activated the Survival to get an Uktabi Orangutan and dropped a Taiga and a Birds of Paradise. Then, Warren's Phyrexian Negator came into play. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: b6c6750e0450917fcdc4a0efa37af83cafb46d6cd7d1352a754efa477685c93e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a848.jpg)
+![](https://i.ormos.uk/c5/4c/c54cd82b2a712e8a21fc0a8085f05928975115ecbd4dc80ecce670a325f51505.jpg)
 
 Yann Hamon is piloting the only deck with Forests to make day two, and he’s made it all the way to the top four, pretty impressive. In his way is Eivind Nitter. He’s won a European Championships and a Pro Tour but never a Grand Prix. He’s hoping to change that. Hamon’s deck is an Explosive Vegetation hybrid with more random never-before-seen-in-constructed cards than your average limited deck. It is, however, meant to be very good at beating WR control. Not good for Eivind.
 
@@ -68,7 +68,7 @@ Eivind regrew a Dragon and swung back with his Angel leaving the life at 13-10. 
 
 Hamon 1 – Nitter 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a851.jpg)
+![](https://i.ormos.uk/a2/a4/a2a421e30ef42773ed7962d5b8495de58cd9d3338f3685cdbbff3c11166162ea.jpg)
 
 Nitter brought out all of his Spark Sprays, one Rift and one Slide for a Decree of Annihilation, a Plains, a Temple of the False God, two Akroma, Angel of Wrath and an Oblation. 
 
@@ -92,7 +92,7 @@ The Empath came down on turn three, finding Kamahl. Nitter answered with a Rift.
 
 A turn five Rorix smashed Nitter to twelve. The Norwegian was forced to cycle a Dragon in the endstep to find land, unable to activate his Rifts. He untapped and thought long and hard about what tot do next. He was in trouble and he stared at his hand of Plains, Secluded Steppe, Decree of Annihilation, Decree of Justice, Dragon and Starstorm searching for a solution. He made the Plains and said go.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a852.jpg)
+![](https://i.ormos.uk/be/19/be19d085dbe1d3ee022f932311a34735b3e5cf615028b3b4beea593add8fe11c.jpg)
 
 The Rorix and the Empath tottered into the Red Zone. Nitter cycled the Steppe activating only one Rift to kill the Empath. He left himself enough mana to cast a hopefully top decked Wing Shards. It was not to be and the Rorix halved his life total. Yann Broke Asunder one of Nitter’s Rifts and passed the turn. Eivind cycled the Dragon, sending two damage at Yann, knocking him to eighteen. Whilst Nitter was tapped out, Hamon cycled a Krosan Tusker, finding his one Swamp.
 

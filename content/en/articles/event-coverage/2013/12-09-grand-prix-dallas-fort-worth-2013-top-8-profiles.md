@@ -45,7 +45,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/jensen_top8.jpg)
+![](https://i.ormos.uk/96/27/962713fd4942418874c641fc565bbf0076f378404635b614842703939e9908e5.jpg)
 
 ### William Jensen
 
@@ -64,7 +64,7 @@ render_recovery: []
 
   
     
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/stark_top8.jpg)
+![](https://i.ormos.uk/a1/8a/a18adb394179d2bdb954b128a2625eda8c4be3623d853f8f48b8bfb69cc1e978.jpg)
 
 ### Benjamin Stark
 
@@ -83,7 +83,7 @@ render_recovery: []
 
   
     
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/minard_top8.jpg)
+![](https://i.ormos.uk/fa/22/fa2208830e267560cd33ee5d904c0aa9c374c9978a819f28d6f41524760cc38b.jpg)
 
 ### Darin Minard
 
@@ -102,7 +102,7 @@ render_recovery: []
 
   
     
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/manfield_top8.jpg)
+![](https://i.ormos.uk/d8/66/d86618073639692429a068e205be52a2b6c940e4fbf6f2d46041843cd5ec0d43.jpg)
 
 ### Seth Manfield
 
@@ -121,7 +121,7 @@ render_recovery: []
 
   
     
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/hu_top8.jpg)
+![](https://i.ormos.uk/4d/e6/4de692a57c50d2970c4c8f85ef598e67c69045d4870a6ccd36524d5c881e84c0.jpg)
 
 ### Haibing Hu
 
@@ -140,7 +140,7 @@ render_recovery: []
 
   
     
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/reyes_top8.jpg)
+![](https://i.ormos.uk/08/3b/083b596d29f98367fc08945fdf99f1f2a25f5660afa9a9b2a1028aa6a50d14a7.jpg)
 
 ### Carlos Becerra Reyes
 
@@ -159,7 +159,7 @@ render_recovery: []
 
   
     
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/gutierrez_top8.jpg)
+![](https://i.ormos.uk/ba/a7/baa794794ce2c9c65be30706db7d39d82957a8e04abaa3f8ca709d879318de53.jpg)
 
 ### Marlon Jacob Avila Gutierrez
 
@@ -178,7 +178,7 @@ render_recovery: []
 
   
     
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/centauri_top8.jpg)
+![](https://i.ormos.uk/bf/61/bf611b10bb3526d2bc48ed59e7fe4bf906ced72b17e67abe163611efc3ca2cfc.jpg)
 
 ### Eric Orion Centauri
 

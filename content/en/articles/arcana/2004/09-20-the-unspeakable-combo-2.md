@@ -67,11 +67,11 @@ C*hampions of Kamigawa* contains within it a three-part ritual to summon a power
 
 First this...  
 
-![Peer Through Depths](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peer+Through+Depths)
+![Peer Through Depths](https://i.ormos.uk/68/75/6875f9018c8dc27a625e82949f217e0516c299548dc27e7770a44a324266da75.jpg)
 
 Then this...  
 
-![Reach Through Mists](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reach+Through+Mists)
+![Reach Through Mists](https://i.ormos.uk/da/f4/daf47059e69d6de71b3d7747811a2334c926b19b3fab87e13172c1d55b8fd07b.jpg)
 
 Then this...  
 

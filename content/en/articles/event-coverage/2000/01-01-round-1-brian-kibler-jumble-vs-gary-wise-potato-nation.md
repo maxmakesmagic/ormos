@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/916.jpg)
+![](https://i.ormos.uk/0c/ea/0cea1bd3eddf97c71e9512b024a2fa58c81963fa4c9c9d4f09c61e356878e6b2.jpg)
 
 Potato Nation surprised everyone by giving Mike Turian a deck without any forests in it. Gary Wise got to play with the magical green cards, along with a reasonable dose of black removal. He took on Brian Kibler, who ran a fairly standard blue/white in Jumble's "B" seat. 
 

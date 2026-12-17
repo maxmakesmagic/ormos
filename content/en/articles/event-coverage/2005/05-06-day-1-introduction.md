@@ -44,7 +44,7 @@ archive_source:
   sha256: 264c5e0ebecb66054241f69eaade8cda827a591192172aac0f3791152f643c3d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/day1.jpg)
+![](https://i.ormos.uk/d6/0b/d60b63cef3eb8df3854c8f3c2741fa19dfcadb067d1ba150b938e0d4351c0a03.jpg)
 
 This weekend the Pro Tour finds itself in Philadelphia, calling together the world's best and brightest to throw down the Block Constructed gauntlet. However, this time there's a bit of a twist on things. Rather than the usual Top 64 payouts, this weekend's event will follow a "skins game" format, where a match win in any round comes with its own prize purse. It's triple elimination, so after 12 rounds of play we'll have our Top 8. This is all great news to the Tour's lower decks. For most, this will be the first time they make money at a Pro Tour!
 

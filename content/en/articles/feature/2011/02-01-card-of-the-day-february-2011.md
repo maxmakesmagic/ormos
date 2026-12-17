@@ -69,19 +69,19 @@ render_recovery: []
 
 **[Illusion // Reality](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusion+%2F%2F+Reality)** – *Apocalypse* uncommon. You know why split cards are ideal for "Pick a Side" Week? Because when you cast them, you literally pick a side to cast!
 
-![Side to Side](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Side+to+Side)
+![Side to Side](https://i.ormos.uk/0d/f2/0df21cfe37289b2c3580a05607284c09c972a86b2b7aa68cc764285b5cbe0d4b.jpg)
 
 **[Side to Side](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Side+to+Side)** – *Unhinged* uncommon. The way [Side to Side](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Side+to+Side) works is that you engage in arm wrestling, then an Ape appears. This doesn't make a great deal of sense, so the flavor text tries to put it into some kind of context.
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
 **[Fact or Fiction](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)** – *Duel Decks: Jace vs. Chandra* uncommon. When [Fact or Fiction](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) was originally printed in *Invasion*, it featured Squee trying to figure out a map while Hanna looks on impatiently. For the *Jace vs. Chandra* version, Jace Beleren took over, which makes more sense.
 
-![Chance Encounter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chance+Encounter)
+![Chance Encounter](https://i.ormos.uk/8a/6f/8a6f61db78ca069b9415cd42a43312b571af9e1d68ec33923ef947d26c240ff5.jpg)
 
 **[Chance Encounter](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chance+Encounter)** – *Odyssey* rare. [Chance Encounter](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chance+Encounter) is a build-around-me card that seems like it belongs in a very strange deck. In theory, [Fiery Gambit](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Gambit) could provide an immediate win!
 
-![Raging River](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raging+River)
+![Raging River](https://i.ormos.uk/a8/87/a8870dc8dfa6196d33a0652c633118df02b04272844f7200815be805e5a820b7.jpg)
 
 **[Raging River](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+River)** – *Unlimited Edition* rare. The moral of [Raging River](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+River) is that in the early days of **Magic**, there was no such thing as "too many words." And unlike, say, [Ice Cauldron](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice+Cauldron), it's pretty clear what the card does!
 

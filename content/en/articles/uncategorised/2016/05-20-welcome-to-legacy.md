@@ -119,9 +119,9 @@ Then, of course, there are combinations that don't kill immediately but are "mer
 
 A good example of this can been seen in [Sensei's Divining Top](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), [Brainstorm](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), and miracles.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
+[![](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
+[![](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Entreat+the+Angels)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels)
 
@@ -143,7 +143,7 @@ Thanks to fetch lands and the original dual lands such as [Taiga](https://web.ar
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Nacatl)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kird+Ape)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape)
+[![](https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Taiga)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taiga)
 
@@ -265,7 +265,7 @@ But maybe you like to beat down and want something a little more than just burni
 
 Legacy has all of the disruption you could ever want. You can expect to see free counterspells, cheap discard, and perhaps one of the most fundamental pillars of the Legacy format: [Wasteland](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
+[![](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)
 
@@ -418,7 +418,7 @@ The juice most control decks run on is [Brainstorm](https://web.archive.org/web/
 
 On top of that, some of the most classic control options in the game live on in Legacy. [Counterspell](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)? [Swords to Plowshares](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares)? [Force of Will](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)? These cards are readily available to be cast.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
+[![](https://i.ormos.uk/be/e2/bee221747817537867b2c0273a776d682d82a6f07225ffe9b67fb36bcd98107b.jpg)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swords+to+Plowshares)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares)
 
@@ -492,7 +492,7 @@ Take, for example, the Miracles deck I mentioned earlier. It uses these classic 
 
 [Sensei's Divining Top](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) pulls major weight in this deck, not just setting up your miracles, combining with [Monastery Mentor](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor), and being strong with fetch lands; it also combines with [Counterbalance](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) to lock opponents out of playing spells of certain mana costs.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
+[![](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterbalance)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance)
 
@@ -504,7 +504,7 @@ Miracles takes advantage of all of these cards well, but there are a few powerho
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Batterskull)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)
+[![](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)
 
 [Stoneforge Mystic](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and [Batterskull](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) create a ridiculous combination, and when backed up further by cards like [True-Name Nemesis](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=True-Name+Nemesis), this controlling shell can actually push games to completion with ease. It's not often you'd expect a control deck to play a two-drop that starts aggressively defining the game, but such is the case with the power of [Stoneforge Mystic](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic)!
 
@@ -592,7 +592,7 @@ Why? Well! With such a long history of powerful lands and land-affecting cards, 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maze+of+Ith)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maze+of+Ith)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Chasm)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Chasm)
+[![](https://i.ormos.uk/08/45/0845bee430a811e17c8d929b891496c7662a66d364f1eb8c1d755036abe2d2f8.jpg)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Chasm)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Tabernacle+at+Pendrell+Vale)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Tabernacle+at+Pendrell+Vale)
 
@@ -817,7 +817,7 @@ Some decks are even more blunt.
 
 One completely wild deck is Belcher, named after its key card: [Goblin Charbelcher](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Charbelcher)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher)
+[![](https://i.ormos.uk/04/40/0440a60b8646087f4221a26bb9cd46f1999e3569d34fa68dba728c9646b13db9.jpg)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher)
 
 This combo deck has exactly one goal: play and activate [Goblin Charbelcher](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher).
 
@@ -897,7 +897,7 @@ Finally, I'll end with a combo deck that I love because it just so perfectly emp
 
 The two-card combo this deck is built around? [Food Chain](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain) and [Misthollow Griffin](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misthollow+Griffin)!
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Food+Chain)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain)
+[![](https://i.ormos.uk/86/9e/869ed5a4839e79e9c08ed1e1dd8135bbe1d3670fdca5d60e39e02dd15215c921.jpg)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misthollow+Griffin)](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misthollow+Griffin)
 

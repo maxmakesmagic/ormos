@@ -442,7 +442,7 @@ Besides, if you're not here, I'm sure you wish you were. Here's a little taste o
 
 Ah, Ravnica. Ravnica was arguably one of the most popular sets in **Magic**'s history, and today's record breaking numbers at Grand Prix Philadelphia indicate that the fire for the plane of Ravnica is still alive. Ravnica first introduced things like hybrid mana and the illustrious "shock lands" that have been played in nearly every format where they've been legal. Ravnica rewarded skilled limited players for picking a guild in each set that would then be complimented in each of the following sets. For example players might choose the Dimir guild (blue/black) in pack one (Ravnica), so that they have access to Orzhov (white/black) in pack two (*Guildpact*), and finally Azorius (white/blue) in pack three (*Dissension*). This allowed players to find the best cards in their specific three colors in each pack with very little falling outside of their range. The mana fixing in Ravnica was also superb in the form of "karoos" – lands that required you to return a land to your hand when they came into play, but in return, provided you with two colors of mana – and Signets, which were two mana artifacts that provided you with two different colors of mana.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Loxodon Hierarch" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Loxodon+Hierarch"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Azorius Chancery" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Azorius+Chancery"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Loxodon Hierarch" src="https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Azorius Chancery" src="https://i.ormos.uk/90/2e/902e100ff4fd721dffe3f57ad0fd6e3ef8c26d4d28ad6f3bf2d100e92218f56f.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Shadowmoor/Eventide
 
@@ -774,7 +774,7 @@ As the players shuffled up, surrounding spectators all congratulated Cifka on hi
 
 ### Game 1
 
-![Grizzly Bears](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grizzly+Bears)
+![Grizzly Bears](https://i.ormos.uk/41/c0/41c056cd9e3ef1f9f3f865e73520468c9546df0e1eab5fe8aae65a856a7b4d1b.jpg)
 
 Both players kept their hands and Cifka won the die roll. He chose to go, leading off with a 2/2 [Grim Roustabout](https://web.archive.org/web/20121027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Roustabout). Klett followed with a [Korozda Guildmage](https://web.archive.org/web/20121027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korozda+Guildmage) providing both players with [Grizzly Bears](https://web.archive.org/web/20121027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears). Cifka hen added a [Rakdos Shred-Freak](https://web.archive.org/web/20121027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Shred-Freak) to the board and hit Klett for four.
 

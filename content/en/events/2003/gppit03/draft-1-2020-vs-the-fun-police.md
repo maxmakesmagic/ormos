@@ -265,7 +265,7 @@ Wolfman kicked off the *Legions* packs with the provocative Krosan Vorine, which
 
 Pack 10 saw Hunka pick up a second seemingly crucial Needleshot Gourna (which didn't get played) that could stall Wolfman's flyers of the friendly sky in the G-U mirror match. In the same pack, Pollock was forced to choose another in the seemingly endless line of Goblin Turncoats that may or may not make his final deck (he was not pleased), while Rood grabbed a Withered Wretch, Wolfman plucked a Mistform Seaswift, Mike Aten grabbed a Skirk Outrider, and Tim Aten wheeled Sootfeather Flock and Gempalm Avenger.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a960.jpg)
+![](https://i.ormos.uk/ff/bb/ffbb51c4243c6a81520de8a08ed03b84a2eb1d0cea86e14ab88b5c7816444673.jpg)
 
 Pack 12 saw Rood open the first of back to back packs that would leave Tim Aten with his head in his hands, as David got to pluck an Aven Warhawk, leaving Chromeshell Crab for Wolfman to choose as the picks continued on to the right. Mike Aten grabbed a Berserk Murlodont, Tim choose a Swooping Talon, Hunka grabbed a Keeneye Aven, and Elijah got the hate draft wheel of Primoc Escapee and Lowland Tracker.
 

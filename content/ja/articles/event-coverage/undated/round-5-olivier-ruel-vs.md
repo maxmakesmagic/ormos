@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/962.jpg)
+![](https://i.ormos.uk/06/23/062399a855bfce3847d999596d8d32679ab5b271c4ebc2d1714f8934adf561f8.jpg)
 
 今大会でもっとも我々スタッフ陣を驚かせたこと、それはフランスの強豪 Oliver Ruel が突然の参戦を果たしたことだ。  
  つい先日まで南アフリカはケープタウンでインビテーショナルを戦っていた Ruel が、マスターズシリーズを見据えての「プロポイント補充」にやってきたということらしい。  
@@ -56,7 +56,7 @@ render_recovery:
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/961.jpg)
+![](https://i.ormos.uk/57/c8/57c88e2e432b8450fd1b255cc6a770b13a701f6710043fbc519a3cf0051396dd.jpg)
 
 Oliver いきなり先手 3、4 ターン目に連続して Dicard を強いられるという悲惨な立ち上がり。
 
@@ -86,7 +86,7 @@ Ruel はなんとも微妙な表情を作り、「きついね」と一言。
 
 八朔人平 1-0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/960.jpg)
+![](https://i.ormos.uk/7d/d6/7dd62788c51d23e9e2e57f02ca508cfc556f9a2ac0fff8f767c9c36e059bd30d.jpg)
 
 ### Game 2
 

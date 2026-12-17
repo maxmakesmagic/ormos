@@ -61,7 +61,7 @@ render_recovery:
   - Hide answer
   occurrences: 16
 ---
-![Stone Rain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stone+Rain)
+![Stone Rain](https://i.ormos.uk/2c/c7/2cc760f259a60b408d21b0cf9ba2ad8d65bb9b79468f0609d2222ea7cfc57d57.jpg)
 
 [Stone Rain](https://web.archive.org/web/20031210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) is the most frequently-reprinted card in **Magic**. This champion of reprinting appeared in 18 sets, beating out other cardboard-happy contenders like [Counterspell](https://web.archive.org/web/20031210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) and [Disenchant](https://web.archive.org/web/20031210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) (neither of which made the cut to *Eighth Edition*). Specifically, [Stone Rain](https://web.archive.org/web/20031210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) was printed in:
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: c385def837c8971615f1b966a9deb01edbd6333adf1cae8d4a29e95f75c590ae
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a948.jpg)*Black Ops vs. Metagames*
+![](https://i.ormos.uk/bb/86/bb86bd8f6f5d96fd8a057376f5d2ca4e35838bebe36bfb4c112eb350a2ca0d5f.jpg)*Black Ops vs. Metagames*
 
 Round three saw the battle for French supremacy take place in the feature match area. Black Ops won the French national team championship a couple years ago and rode the resulting high rating into the very first Masters series event. The rest, as they say, is history. They upset Antarctica to win that event, won Grand Prix Cannes, and the Ruel brothers have become fixtures of the Pro Tour. Antoine Ruel finished third at Worlds last month and will be attending the Magic Invitational next month. Olivier Ruel has also put up some impressive results. Florent Jeudon doesn't have impressive individual finishes, but he has been with the Ruels since the beginning and no one will be surprised if Black Ops is still playing on Sunday.
 

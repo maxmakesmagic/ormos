@@ -71,7 +71,7 @@ render_recovery:
   - courtney.maheras@wizards.com
   occurrences: 1
 ---
-![](http://wizards.com//mtg/images/daily/events/ptbng14/ptbng14_800.jpg)
+![](https://i.ormos.uk/65/4c/654c14b1ddb56e18ef93f870f76a2a1c63d6f457d804573f80ca44e8cf19a6d0.jpg)
 
 *   Ciudad de las Artes y las Ciencias
      Valencia, Spain
@@ -87,7 +87,7 @@ If you can't make it to Valencia, tune in for the three-day live webcast startin
 
 Complete information coming December 20.
 
-![](http://wizards.com//mtg/images/daily/events/ptbng14/ptbng14_800.jpg)
+![](https://i.ormos.uk/65/4c/654c14b1ddb56e18ef93f870f76a2a1c63d6f457d804573f80ca44e8cf19a6d0.jpg)
 
 *   Ciudad de las Artes y las Ciencias
      Valencia, Spain

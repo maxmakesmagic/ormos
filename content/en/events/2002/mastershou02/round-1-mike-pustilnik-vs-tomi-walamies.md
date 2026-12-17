@@ -637,7 +637,7 @@ render_recovery:
   - Taunting Elf
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a976.jpg)
+![](https://i.ormos.uk/41/d3/41d3d2548aa93b436d202828af8b45758de4148083029a7d79e4dba61f16dcb2.jpg)
 
 Everyone loves Mikey P but they also love Tomi Walamies. The onlookers seemed to fall along geographic lines as they chose which one of Magic's crowd favorites they wanted to urge on.
 

@@ -81,7 +81,7 @@ render_recovery:
   - Cobalt Golem
   occurrences: 24
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/fm11_1.jpg) Remember Tuomo? He was undefeated when we featured him yesterday. Well, he still is. In fact he is the only undefeated player at this point with an impressive standing of 10-0. Thirty points. His opponent is also undefeated but he already picked up a draw along the way. No big problem. They're both on the fast track to the Top 8. The winner here is almost certainly in.
+![](https://i.ormos.uk/f8/f4/f8f4f0f506d9f58d64ffa2879dfc2663290cd5deaf9133ac9fd5669faad24df0.jpg) Remember Tuomo? He was undefeated when we featured him yesterday. Well, he still is. In fact he is the only undefeated player at this point with an impressive standing of 10-0. Thirty points. His opponent is also undefeated but he already picked up a draw along the way. No big problem. They're both on the fast track to the Top 8. The winner here is almost certainly in.
 
 ### Game 1
 
@@ -121,7 +121,7 @@ One the next turn he sent both creatures in. Rottger lost both creatures and dro
 
 The game ended with one minute on the clock.
 
-![](http://www.wizards.com/sideboard/images/gpmun03/fm11_2.jpg)
+![](https://i.ormos.uk/11/db/11db30dd1da0d12a5676415783704092a42cb3f34f20d2670f48c17e91189e60.jpg)
 
 Daniel: "I guess we draw."  
  Tuomo: "Yup, I suppose so."

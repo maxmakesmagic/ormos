@@ -44,7 +44,7 @@ archive_source:
   sha256: f4da488dae4a26cc77e80848677be92c6ed1cb3df8c573ec90826492ae863333
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm7_1.jpg)
+![](https://i.ormos.uk/46/19/4619adef6c0948f3f429a88ca1d26dfb5e27b076840a4833b333db3bec641291.jpg)
 
 Round seven and both of these experienced players find themselves heavily ensconced in the draw bracket. Scheurs has managed to pick up two draws so far - "Because I have to read every card." - while Lippert has one. Schreurs is an old school Dutch player and won a GP back in the early mists of time. Lippert hasn't matched that feat but has found himself in the final eight on a number of occasions.
 
@@ -70,7 +70,7 @@ A second Skullclamp from Lippert started to do the same thing.
 
 "That helps," Schreur said, drawing the [Tooth and Nail](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) and casting it with Entwine.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm7_2.jpg)
+![](https://i.ormos.uk/75/fe/75fe9d44a35cf4f5bbdc235f6790a4ed9b752eab57537df1cd91851230eb81ff.jpg)
 
 He went for Akroma and a Symbiote, dropping the Angel of unfeasibly many abilities and a Herald. The Herald dropped to the clamp and dug out a Shaman as all kinds of hell were unleashed upon Lippert. He had two blasts in hand, but Schreurs was at 13. A second Shaman opened a big trapdoor beneath the German and he had no other option to concede in the face of the craziness erupting from the Dutch player's deck.
 

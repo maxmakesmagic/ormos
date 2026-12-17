@@ -67,7 +67,7 @@ render_recovery:
   - Mountain
   occurrences: 18
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r13cheon.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Cheon makes Kyle McDuffie an offer he can't refuse.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6a/12/6a12a479706ae1122768e3c5b8691802886612cb83f262991b44fa5af0b79e24.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Cheon makes Kyle McDuffie an offer he can't refuse.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Before the match, Paul Cheon and Kyle McDuffie discussed the possibility of drawing this round. McDuffie needed to win one of the next two rounds and draw the other to make Top 8, and Cheon offered him a chance to draw now and try to pick up his win next round. Based on Tim Aten's performance at US Nationals two years ago, and Pat Chapin's mathamological prowess, Cheon was confident that one player with four losses would make Top 8. He also concluded that a draw with him would tremendously help McDuffie's tiebreakers, since he got paired up.
 
@@ -89,7 +89,7 @@ Dillahay 1, DeTora 0
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r13dillahay.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Carl Dillahay seems happy with this matchup.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f2/72/f2728eaeefa9b91bb27e67ec0b00b234710ef2032c550d9a0bf29f01442b1054.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Carl Dillahay seems happy with this matchup.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The players shuffled up for Game 2 in relative silence, with nothing more than the din of the gallery to provide ambient noise. DeTora was less than pleased with her opening hand, and had to settle for the next six. Down a card and on the play, things weren't looking good for her run to Top 8.
 
@@ -107,7 +107,7 @@ Dillahay 1, DeTora 1
 
 That was an exciting game to watch, and you know DeTora had to be pleased that, despite starting down a card in a suboptimal matchup, she was able to pull that game out, and at one life, too! Games like that are exhilarating to watch, and the suspense is palpable.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r13detora.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Melissa DeTora hopes to pull out another win.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c7/14/c714f95105030bc91d2bdce69bf43c76df86c5cd00b0c7bc5e3885cac1133e37.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Melissa DeTora hopes to pull out another win.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 "I'm really surprised that you didn't have anything to kill me there," DeTora admitted after the game.
 

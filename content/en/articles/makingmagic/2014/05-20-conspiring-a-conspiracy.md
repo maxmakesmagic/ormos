@@ -95,7 +95,7 @@ I'm fourteen, living in Egypt (my father was the head of biology at the American
 
 Fast forward a few years, I'm back in the USA, college has come and gone (Hampshire, theatre major), and I find myself with a group of friends who are all interested in **Magic**, but who are of wildly differing skill levels and for whom games are mostly an excuse to hang out. So I build a [multiplayer Cube](/en/articles/feature/2012/05-28-hypercube), later layering in *Planechase*. Games are goofy and fun. Someone casts [Eye of the Storm](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm) and we all lean in to figure out what chaos is erupting around us. And, through iteration, I learn and refine my ability to make a good Limited multiplayer format. 
 
-![Eye of the Storm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eye+of+the+Storm)
+![Eye of the Storm](https://i.ormos.uk/3b/f0/3bf0b51c5d235de4178ce84c6647a0fb5217e86c5357bd9a788a494b2deb3849.jpg)
 
 Fast forward a few more years. [Great Designer Search 2](/en/articles/feature/2011/03-07-the-great-designer-search-2) lands me an internship with Wizards of the Coast and I'm sharing my multiplayer Cube with new friends. I invite Aaron Forsythe and Mark Globus to a game and ask, "Is there a product here?" They tell me it's fun and there happens to be an open slot in the summer of 2014, but is there a form where this would be printable? 
 

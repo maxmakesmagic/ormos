@@ -50,7 +50,7 @@ The thing is, despite nine rounds having gone by, and three quarters of the fiel
 
 For example:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/tarciso%20costa.jpg)
+![](https://i.ormos.uk/df/13/df13eb9499537584fc39cb2a5d54ba6e9c80c5d1c0b7d9b17f8e2cd627277f59.jpg)
 
 *Tarciso Costa*
 
@@ -58,7 +58,7 @@ In 42nd place, Tarciso Costa is the last of the 6-3s on 18 points. He can get to
 
 For example:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/samuel%20emidio.jpg)
+![](https://i.ormos.uk/a8/67/a8677f4903addf1f9618f6a1febba0ddc950ba9ec8ba14513a77135e65a213bf.jpg)
 
 *Samuel Emidio*
 
@@ -66,7 +66,7 @@ Samuel Emidio. He's in 18th place right now. He needs to clamber past ten people
 
 For example:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/jonathan%20melamed%202.jpg)
+![](https://i.ormos.uk/60/eb/60eba156d2031a3165903a864650b2f2a24a611aef673d9bfceb760778c5b125.jpg)
 
 *Jonathan Melamed*
 
@@ -74,7 +74,7 @@ Jonathan Melamed is in 3rd place heading back into Standard. He opened 3-0 in St
 
 For example:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/marcus%20camargo.jpg)
+![](https://i.ormos.uk/b6/2c/b62c70e667fb50bffe7a3fdd2f785fbaaa276f21074079313d13c567a6d63af4.jpg)
 
 *Marcus Camargo*
 
@@ -82,7 +82,7 @@ Marcus Camargo is in second place, the only player on 8-1 at 24 points. He does,
 
 For example:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/reinaldo%20da%20silva.jpg)
+![](https://i.ormos.uk/3a/12/3a122b7a80fe18b9f0b37d7940cad937a36d97c770b3ada93e24d85f0be0a5e8.jpg)
 
 *Reinaldo da Silva*
 

@@ -110,7 +110,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpno03/a948.jpg)
+![](https://i.ormos.uk/9c/4f/9c4f720a165ca5237f5490cc7dc6f4f8aea3441eb9833321999d8a9e5ac049e9.jpg)
 
 Despite a mulligan, Burt was at a considerable advantage early in the match. He was able to Force Spike Douglass' Metalworker and resolved a Fact or Fiction to make up for the loss of card economy accrued when going first and mulliganing. Douglass resolved a Grim Monolith and Thran Dynamo but did not manage to present any threats at this time. Burt cast Cunning Wish and took a while finally choosing Fact or Fiction over Vampiric Tutor. Douglass forestalled the second Fact or Fiction casting a Masticore, so that Burt had to spend some of his mana to counter it, but FoF resolved next turn, further beefing up Burt's hand.
 
@@ -128,7 +128,7 @@ Douglass took out his Masticores and a Crumbling Sanctuary to bring in a second 
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpno03/a947.jpg)
+![](https://i.ormos.uk/77/fa/77fa45ba197d070dcff117cebb9d24720c3c73dd9d3c7511c59ace301f7a3f80.jpg)
 
 Unlike the previous game, Douglass' strategy was very aggressive this time around. He used Ancient Tomb to get both Grim Monolith and Voltaic Key into play on his first turn. He proceeded to cast Thran Dynamo and Tangle Wire, leaving his opponent defenseless for whatever would come next. Burt cast Accumulated Knowledge at the end of that turn and another on his upkeep, utilizing the lands that would get tapped anyway and drawing plenty of cards. 
 

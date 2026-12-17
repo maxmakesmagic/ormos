@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/920.jpg)*Alex Shvartsman vs. Takuichi Harino*
+![](https://i.ormos.uk/63/55/6355e9bda6060104bef9a30cbdba6bb9f00da0ef07d436d0e7c81d0e4f698bec.jpg)*Alex Shvartsman vs. Takuichi Harino*
 
 Asian Grand Prix fixture Alex Shvartsman was dressed to the nines for his run at Grand Prix -- Kobe, wearing a soccer jersey with his name emblazoned on the back. He'd followed up his three byes with a pair of losses, putting him on the bubble and forcing him to win out. He rose to the challenge, and found himself opposite Takuichi Harino in the eighth round. Harino himself made Top 8 at Grand Prix -- Kyushu.
 
@@ -65,7 +65,7 @@ Shvartsman drew out counters with a pair of Repulses on the Mystic Snake. Shvart
 
 For a number of turns, neither player made a move for fear of walking into their opponent's card-advantage spells. It was put to an end by Harino's Mongoose. Shvartsman tried a Gaea's Skyfolk. Harino came back with Mystic Snake. Shvartsman was ready with Exclude. Harino had a second Snake. Shvartsman had a second Exclude, leaving him with only two mana up. Harino came down with the backbreaking Absorb.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/921.jpg)*Takuichi Harino*
+![](https://i.ormos.uk/9d/98/9d98c011075da2c0f0f355ee840b4670e96f1aa5df4164adc9cfac695e866710.jpg)*Takuichi Harino*
 
 Shvartsman played Fire on one of the Snakes to save himself some pain, but the damage was done. His Flametongue Kavu was Excluded, and his kicked Kavu Titan watched Repulse replay a Mystic Snake. Even after all that, Harino still had Fact or Fiction in reserve. That was enough to convince Shvartsman to scoop.
 
@@ -75,7 +75,7 @@ Harino played out his Mongoose, still under the gun. The two traded hits for thr
 
 Harino took Blurred Mongoose and two land over Opt and Exclude, hoping to shift the race in his favor. He had seven cards in his hand. Shvartsman held his Skyfolk back, and tried to Repulse it after blocking and stacking damage. Harino let it happen.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/922.jpg)*Alex Shvartsman*
+![](https://i.ormos.uk/63/da/63da7fdc2471ef42abbbe9bb153334336e2bce55975963e6029b3b4f9d5d75f6.jpg)*Alex Shvartsman*
 
 Shvartsman untapped. With just six mana at his disposal, he was constrained. He chose to go for the Skyfolk and let Harino Exclude. He played a second, and it met a similar fate. An unkicked Titan managed to enter play.
 

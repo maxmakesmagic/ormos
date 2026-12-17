@@ -87,15 +87,15 @@ In the end, I settled on [Hell's Caretaker](https://web.archive.org/web/20150209
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mortuary)](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortuary)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hell%27s+Caretaker)](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker)
+[![](https://i.ormos.uk/ac/7a/ac7a803196939f7a5b8afcd1aca10bdb69e335c06877d2956ff97584ab9b3869.jpg)](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker)
 
 Now, you'll still need a way to untap [Hell's Caretaker](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker) each time you activate its ability. [Intruder Alarm](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm) is a classic way to accomplish this, but it's not the only one. [Thornbite Staff](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornbite+Staff) will work as well, although you'll have to equip it to the Caretaker first. Including both provides some redundancy, but you'll still need a way to get your hands on [Sultai Emissary](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Emissary) and [Hell's Caretaker](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker). You'll also need another random creature either on the battlefield or in your graveyard.
 
 [Buried Alive](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive) can help simplify things a bit. You can use it to search for both [Sultai Emissary](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Emissary) and [Hell's Caretaker](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker). Of course, the Caretaker needs to be on the battlefield, not in the graveyard. To that end, I added [Cadaver Imp](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaver+Imp) and [Entomber Exarch](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomber+Exarch). Once you've put both the Emissary and the Caretaker in your graveyard, either of these can return the Caretaker to your hand so you can cast it. They also give you a creature to sacrifice to activate [Hell's Caretaker](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker) the first time.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thornbite+Staff)](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornbite+Staff)
+[![](https://i.ormos.uk/b4/4b/b44bb945df65dbbe34033edee2ae07effae253c77ed1d9945f4076254ea0318b.jpg)](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornbite+Staff)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Buried+Alive)](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive)
+[![](https://i.ormos.uk/a3/0e/a30e872f7c6522e339f35b2b73986b01f9bd65e81fa72ba68b99266572f1dcbb.jpg)](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive)
 
  
 
@@ -170,7 +170,7 @@ Now…there only one thing that needs to happen for [Mastery of the Unseen\[&aut
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Training+Grounds)](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Training+Grounds)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartstone)](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone)
+[![](https://i.ormos.uk/31/a7/31a7bd2b20285e72b056ddeee8aac526cd3cd087b197ce271641f9515e5e8ede.jpg)](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone)
 
 After deciding that I was just going to make all four mana each time, I started looking for ways to make white mana. I didn't find any that satisfied me, so I decided I was just going to have to convert mana to white. Mycosynth was an option, but I decided to go with [Skyshroud Elf](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshroud+Elf) due to its cheaper mana cost. I also included [Farrelite Priest](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farrelite+Priest) as a backup. You have to sacrifice it at the end of your turn if you use it too much, but by that point you should have a lethal army on the battlefield.
 

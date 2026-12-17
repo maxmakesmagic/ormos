@@ -432,7 +432,7 @@ Long before **Magic** ever saw the light of day, such masters as J.R.R. Tolkein,
 
 The following is my description of Dwarven Miner's flavor text from my column "[The Write Stuff](/en/articles/makingmagic/2002/03-18-the-write-stuff) (from way back in March 18, 2002). I've added in some commentary (jn blue). A quick reminder: here's the card. 
 
-<figure class="card-frame"><a><img alt="Dwarven Miner" src="http://www.wizards.com/global/images/magic/general/Dwarven_Miner.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Dwarven Miner" src="https://i.ormos.uk/1b/7e/1b7e38de5a30ce4b83888da3773a39d2d7aa5e218b091c724a57e424b739747b.jpg"></a></figure>
 
 > I have a silly side. (Shocking, I know.) While *Unglued* had a chance to let this side of me shine, there are only a few places in tournament **Magic** where I've let down my proverbial hair.
 > 

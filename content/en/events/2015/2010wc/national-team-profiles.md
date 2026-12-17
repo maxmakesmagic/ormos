@@ -62,7 +62,7 @@ Of course, strong support from their fellow Australians back home has helped mak
 
 “We’d be pretty stoked, mate!” says captain Jeremy Neeman.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/australia.jpg)
+![](https://i.ormos.uk/a5/f7/a5f7240f168aca2b54f5613bd212b7422b2232abde39283b8a06f069445c23fa.jpg)
 
 **The Slovak Republic**
 
@@ -72,6 +72,6 @@ The three players have a secret weapon: Matej Zatlkaj. The Pro Tour—Berlin Top
 
 As for the matchups? The players feel their Legacy lineup is unwinnable, but feel confident they can win the Standard and Extended matchups. All three confess they did more testing for Scars of Mirrodin Limited than they did for the team portion, putting in hardly any time with their decks. That means they’ll need some help to pull off the win Sunday, but so far their lack of preparation hasn’t cost them much on the weekend!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/slovakrepublic.jpg)
+![](https://i.ormos.uk/3e/fa/3efaf1c51ec63a3a45c1383ec51dbf5007d47f6e80b4795b17c02e9d85f1ec82.jpg)
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101112000000/https://magic.wizards.com/node/340296)

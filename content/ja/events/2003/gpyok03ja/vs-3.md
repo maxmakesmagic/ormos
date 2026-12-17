@@ -149,7 +149,7 @@ render_recovery:
 
 　幸先悪く、布施がダブルマリガン。
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a877.jpg)
+![](https://i.ormos.uk/23/b4/23b4eb25c5ac2b957f54aa1fa1a3eacfec7775b481c92703b23ca6a7c2018739.jpg)
 
 　その隙を突き、序盤から一気に攻め立てたい丸井だが、 4 ターン目に《腐れざる喧嘩屋/Embalmed Brawler》からの展開。
 

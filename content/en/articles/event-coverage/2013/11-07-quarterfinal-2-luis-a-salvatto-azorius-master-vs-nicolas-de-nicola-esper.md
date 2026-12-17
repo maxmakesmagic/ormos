@@ -50,7 +50,7 @@ Esper’s best matchup is any other control deck that doesn’t play [Thoughtsei
 
 The first game showed itself to be exactly that—an uphill battle. And like the Battle of Little Big Horn, the army on the bottom didn’t so much win. Two early [Thoughtseize](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) came from Nicolas De Nicola, helping him dominate the early game, and sculpt a solid position for the mid-to-late game. Both Master of Waves and Sphinx’s [Revelation](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation) were ripped from Salvatto’s hand, and he sat despondently in his chair, trying not to let the Esper deck command the game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/QF%20De%20Nicola.jpg)
+![](https://i.ormos.uk/42/95/4295a4ee6ec7db61794df1fa1674dd1535c2d41a7c62dd1da0b0ffe1efc01ad9.jpg)
 
 *Nicolas De Nicola*
 
@@ -66,7 +66,7 @@ The second game was not much better for Salvatto, who had to mulligan to five ca
 
 An early [Gainsay](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) blunted [Nightveil Specter](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter), Salvatto’s only gas, save an Omenspeaker. Seemingly out of nowhere, all Salvatto had in his hand was a Sphinx’s [Revelation](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation). If he could resolve that for a decent amount, he could completely negate the mulligans and start over from scratch, but De Nicola still had a large hand.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/QF%20Salvatto.jpg)
+![](https://i.ormos.uk/90/cd/90cde9d8df4b5465961e4cbce7cfc60af48b9b51d5f639d3602271804d7219bd.jpg)
 
 *Luis A Salvatto*
 

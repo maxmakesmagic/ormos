@@ -73,7 +73,7 @@ From the [Comprehensive Rules](https://web.archive.org/web/20060710000000/http:/
 
 Cumulative upkeep has been worded like this for years now, and the Oracle text of cards like [Cyclone](https://web.archive.org/web/20060710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclone) and [Heart of Bogardan](https://web.archive.org/web/20060710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Bogardan) have taken advantage of the usefulness of age counters to template their abilities. 
 
-![Glacial Plating](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Plating)
+![Glacial Plating](https://i.ormos.uk/34/45/3445ac0f64afcf420608808d6a5c31299b26d36f89ee37ecd5e65c2212755c42.jpg)
 
 *Coldsnap* takes this to the extreme.
 

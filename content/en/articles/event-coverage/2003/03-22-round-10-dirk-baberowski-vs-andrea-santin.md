@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a869.jpg)
+![](https://i.ormos.uk/1d/e0/1de0b69840602555c0b1ef045a8f5733704fdb5850767d2ac2e96f8b0d55805e.jpg)
 
 Shhhhh...Don't tell anybody, but Dirk Baberowski has won three Pro Tours. He rolls his eyes when you point this out to him, "Sure, if you count the team events..." An accomplishment he is even more proud of is his consistent strong finishes at virtually every Pro Tour since Phoenix Foundation's first team title. He has finished 24th or better at every Pro Tour he has attended except for Osaka, "We won Masters I that one so I wasn't to concerned with that one." 
 
@@ -93,7 +93,7 @@ Dirk had a twelve-card sideboard for the match taking out Gempalms, a couple of 
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a867.jpg)
+![](https://i.ormos.uk/33/44/33443a50a17588695ac3654c68a80000163bddedba6f4334fcdda8dcdf8e6136.jpg)
 
 "Stupid Goon-sssss," Andrea made the 's' into its own syllable to express his disgust at having to fight though multiple 6/6 goblins. "I'm not happy about it but at least it was the fastest game I have played all tournament."
 
@@ -121,7 +121,7 @@ When a countryman came over to offer Andrea congratulations on evening up the ma
 
 "You finally get to play," teased Andrea. Dirk celebrated the occaision by siding two of his Piledrivers back in. "How many Goons do you play...8? Is that the German tech?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a866.jpg)
+![](https://i.ormos.uk/ff/25/ff2517bd31f8fbe90e2491751c75f3642f4cf9c0d92ad3cc8cfc0d156b2c178e.jpg)
 
 Dirk opened with [Mountain](https://web.archive.org/web/20030322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) but no first turn play but did have the turn two 'Driver. There was no Rift for Andrea this time and he just played lands for the early game. He could only shake his head when turn four brought another Goon—he was out of exclamations. He fell to 12 and finally found some breathing room with a [Tephraderm](https://web.archive.org/web/20030322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tephraderm)—or so he thought. A timely [Threaten](https://web.archive.org/web/20030322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten) took him down to one and he managed to summon up a few more politically incorrect exclamations. 
 

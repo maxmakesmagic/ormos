@@ -84,7 +84,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Krark's Thumb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark%27s+Thumb)
+![Krark's Thumb](https://i.ormos.uk/f0/c3/f0c3c6aa3d410cf4b6b81e3c644745e5142ad0712860cc72b485ac79070b5fec.jpg)
 
 In preparation for my *Betrayers of Kamigawa* preview card, I'd like to take a trip over a year backwards in time. *Mirrodin* was the fresh-faced new set and Randy Buehler was still writing the Latest Developments column now helmed by Aaron Forsythe. Randy took the opportunity to share the story of how hard it was to find a good wording for [Krark's Thumb](https://web.archive.org/web/20050120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Thumb). In his own words, “*Mirrodin* has a card that we turned into a legend mostly just because we couldn't figure out what would happen if there were two of them in play at the same time.” Randy elaborated:
 

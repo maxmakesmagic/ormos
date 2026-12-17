@@ -83,7 +83,7 @@ With a days of Sealed efforts behind him Hagon turned his eye to what the pros i
 
 Is there any card that just simply wins the game outright? “Rolling Thunder is closest to the cards that ‘Oh, you have [Rolling Thunder](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder)? I’m just dead.’” Hagon explained. “But there’s also plenty of games where it’s just a six mana removal spell for a four toughness creature that’s beating you down. It doesn’t define the format.”
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rolling+Thunder)](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder)
+[![](https://i.ormos.uk/ce/6f/ce6fc62475d45608067a324444ba78713b4fff24d87d2c5548c446db3804bdff.jpg)](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder)
 
  
 

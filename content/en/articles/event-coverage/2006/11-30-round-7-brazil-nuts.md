@@ -65,7 +65,7 @@ Paulo seemed to have all the answers to Edel's board though. [Errant Ephemeron](
 
 "Three in pool," announced Edel as he prepared to sacrifice those lands to the Gargadon, which, shortly after coming into play, received some Griffin Guidance. Paulo blocked as best he could - killing everything but the Gargadon and the Scout - and lost only his Looter and 13 life. He did not want to put his [Lightning Angel](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) at risk just yet and kept it well away from the unblocked flying behemoth. He dropped to 1. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/GGGG.jpg)*This bodily harm brought to you by the letter G and the number 11.*
+![](https://i.ormos.uk/5d/c3/5dc321cacd6a1342c7cf0fa9aed686daf6448731ebe065172bb6c9fb9bd0c5f6.jpg)*This bodily harm brought to you by the letter G and the number 11.*
 
 Edel fell to 4 on the counterattack. Paulo still had his [Lightning Angel](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) to absorb a blow from the Gargadon, and Edel could only hope for [Grapeshot](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) off the top. [Orcish Cannonade](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Cannonade) was close, but even if it would have worked he didn't even have the mana remaining to cast it. 
 

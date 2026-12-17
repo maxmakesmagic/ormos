@@ -44,7 +44,7 @@ archive_source:
   sha256: 9fa185b02f90d3c2425d90aaf0997ddb4167333d5e6851c3f6f608a5ca3d7fb1
 render_recovery: []
 ---
-![Skullclamp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullclamp)
+![Skullclamp](https://i.ormos.uk/27/4b/274b1cfd715d39ffe4a8ed729300a76848c1737ceaf494a24ebea6bb59dfed7b.jpg)
 
 The days of [Skullclamp](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) are almost over. There isn't yet a name to sum up this period of time where the card ruled over Standard, but it's been likened to the infamous "Necro Summer" by more than one old pro. "[Skullclamp](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) Summer" could certainly be appropriate.
 
@@ -60,7 +60,7 @@ There are a few exceptions, of course. [Solemn Simulacrum](https://web.archive.o
 
 It seems like most players have come to this conclusion. Goblins, which enjoyed the card advantage from [Skullclamp](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) like perhaps none other, has stopped running it for this very reason. Without [Skullclamp](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp), it has exactly zero artifacts, although a lot of versions run it in the sideboard to bring in against Wrath effects. Goblin Bidding has all but fallen off the radar.
 
-![Krark-Clan Ironworks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark-Clan+Ironworks)
+![Krark-Clan Ironworks](https://i.ormos.uk/70/58/7058699f9b7e0edf41f5b9e4183b7a757d050d51dd129987bde09b64e133560d.jpg)
 
 One deck that does seem to defy this logic is the quietly popular Elf and Nail. Sameer Merchant has popularized this retooled version of [Tooth and Nail](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) that mainly just has [Skullclamp](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) as the only artifact it cares about. Presumably it uses [Skullclamp](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) to keep up with Affinity decks and punishes the slower decks (the ones that can remove Clamp) with its inevitable [Tooth and Nail](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) strategy.
 

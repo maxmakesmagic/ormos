@@ -44,7 +44,7 @@ archive_source:
   sha256: aa352b41981ff315d74a6b16d21ac9e23b6605eb0736c0c1c2b3d065be3e1280
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphir03/a973.jpg)
+![](https://i.ormos.uk/d4/f6/d4f6a68b1def6c8270b4bb7c41f9f81e27bd47e7e9bd954ad1fe2936746e597d.jpg)
 
 Japanese Magic speed demon Katsuhiro Mori was looking downright sedate compared to his usual pace of activity. With just two rounds of play left today he was forced to square off against friend and rival Akira Asahara. Widely considered the greatest force in Japanese constructed Magic, Asahara's influence is far-reaching. He shines at The Finals, with a Top 8 and Top 4 in recent years. At Pro Tour – Houston this year his talents earned him a Top 16 finish. Today he is with [Tinker](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker), a deck Mori's [Psychatog](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) fears. There was a brief discussion of an intentional draw, but they were soon shuffling up to play it out.
 
@@ -58,7 +58,7 @@ Asahara 1 – Mori 0
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphir03/a976.jpg)
+![](https://i.ormos.uk/a8/0d/a80d9889e39b6d6cbcc13669891fd9934060eeb82aaf892b2f629509e8274011.jpg)
 
 Now it was Asahara's turn to mulligan. While Mori started with [Urborg Volcano](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg+Volcano), Asahara one-upped him with [Ancient Tomb](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb), [Grim Monolith](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith) and [Voltaic Key](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key). With Mori having played first, however, he had to wait for his next chance to act. Mori bought time by Icing Asahara's next play of Rshadan Port. However, he was still unable to stop Asahara's [Tangle Wire](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire).
 

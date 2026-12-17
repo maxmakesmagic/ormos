@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Mark Wraith*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/272.JPG)
+![](https://i.ormos.uk/14/46/1446ba0bc17c1c3694a8567a1a9f41daee884eaf8421561da7b18b3d747e96ae.jpg)
 
 Round Seven saw England's John Ormerod taking on Jean-Louis D'Hondt of Belgium. Both players were undefeated going into this round. Jean Louis has top Grand Prix top eight finishes to his credit at Lisbon and Birmingham and made the top sixteen in this years PT London. John has a top 8 finish at PT Mainz and finished ninth at PT Chicago. He is also a member of the European Alliance team.
 

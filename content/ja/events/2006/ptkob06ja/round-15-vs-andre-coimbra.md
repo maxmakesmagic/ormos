@@ -311,7 +311,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Round%2015%20Saito%20Coimbra.jpg"><br><i>齋藤とCoimbraによる最終決戦</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/87/06/8706335715610bb3920a975d07fdbbeefc794744ab1b78c9ef7c10a36fd85c32.jpg"><br><i>齋藤とCoimbraによる最終決戦</i></td></tr></tbody></table>
 
 **齋藤**　「My Deck, OK！？」
 
@@ -333,7 +333,7 @@ Coimbraも、毎度のごとく淡々とシャッフル。もうケーキは平�
 
 **齋藤 0-1 Coimbra**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Round%2015%20Saito.jpg"><br><i>齋藤 友晴</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/45/98/459877c554d128d0ddfccfdf35e2414cd7ed8d4a1242635e838ac78d36ad10f8.jpg"><br><i>齋藤 友晴</i></td></tr></tbody></table>
 
 ### Game 2
 
@@ -373,7 +373,7 @@ Coimbraも、毎度のごとく淡々とシャッフル。もうケーキは平�
 
 それでも、《アーボーグの吸魂魔道士》で粘り続けるCoimbra。齋藤は《ヴェク追われの盲信者》をプレイしてCoimbraのそれと相打ちし、返しに全軍攻撃。《玄武岩のガーゴイル/Basalt Gargoyle》が《城の猛禽》に打ち落とされるも、《ゴブリンの空切り/Goblin Skycutter》がその身を呈して打ち取り、障害は全く無くなった。さらに、とどめとばかりに《聖なる後光の騎士/Knight of the Holy Nimbus》を送り込んだ齋藤は、勝利を確信してターンを返す！
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Round%2015%20Coimbra.jpg"><br><i>Andre Coimbra</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a6/32/a6322beb19ae8f959bb8d9955637d6897c507a5c22acd3354e77bcf9f26b8b94.jpg"><br><i>Andre Coimbra</i></td></tr></tbody></table>
 
 もう、再逆転のドラマは要らない。
 

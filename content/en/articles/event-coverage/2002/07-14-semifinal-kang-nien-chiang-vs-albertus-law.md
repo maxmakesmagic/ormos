@@ -44,7 +44,7 @@ archive_source:
   sha256: 26cb94bdc8b17791dfa8edd66b31240cbc40087b2fb0c5395b30b21b9e0626e1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a942.jpg)Albertus Law has been taking names with his team's updated take on Black-Blue-Red Psychatog. Burning Wish not only allows Versatility, but also access to the game-ending Obliterate. The way he's been sawing through the competition, he's confident he can take the day. However, his opponent in the semifinals is Kang Nien Chiang, a strong Taiwanese player.  
+![](https://i.ormos.uk/a5/39/a5399381046d497217773247e3ea33ec7da4b130fcb38dd911800c3aecdfeb5a.jpg)Albertus Law has been taking names with his team's updated take on Black-Blue-Red Psychatog. Burning Wish not only allows Versatility, but also access to the game-ending Obliterate. The way he's been sawing through the competition, he's confident he can take the day. However, his opponent in the semifinals is Kang Nien Chiang, a strong Taiwanese player.  
  Worse, Chiang is running new-school Squirrel-Opposition. Not a good matchup for Law.
 
 Law kept his opening hand, and Chiang sent his back. His next six were acceptable. Law didn't even smile. He knew he was in for an uphill battle.
@@ -57,7 +57,7 @@ He played Fact or Fiction with six mana up. Chiang was ready with Counterspell.
 
 Chiang 1 - Law 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a940.jpg)
+![](https://i.ormos.uk/f5/42/f5429766345d1b88931d30c4834cd7673535e19ee5e0a6c9f317747a04f78344.jpg)
 
 Law looked at his hand for Game 2. It was six land and Fact or Fiction. He couldn't let that ride, so he sent it back. He was rewarded for his decision. He had only two land, but Familiar, Fact or Fiction, Engineered Plauge and Fire/Ice.
 

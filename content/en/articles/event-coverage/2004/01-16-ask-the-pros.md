@@ -44,7 +44,7 @@ archive_source:
   sha256: 7208d0de4043d070cbcae428fa8118f4f82e067f9d5023f60a25eb602736220e
 render_recovery: []
 ---
-![Loxodon Warhammer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Warhammer)
+![Loxodon Warhammer](https://i.ormos.uk/04/d4/04d4d316ef40c33bb78d68fcee4ed503fb6425282b3e13ea242cf58cd868c9af.jpg)
 
 I spent the entire first draft walking between the tables, looking for elephants. Well, not just any old elephants, and especially not [Loxodon Mender](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Mender)s. The card I was looking for does feature a large elephant in the art, but the actual focus is on a different subject: the gigantic hammer that is lofted high above its head. [Loxodon Warhammer](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) has been one of the most talked about cards in *Mirrodin*, with some players saying they'd take it almost over anything, and others like Ken Krouner saying it's expensive and unwieldy enough that they like it less than [Mask of Memory](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory).
 
@@ -86,7 +86,7 @@ Now *this* is unorthodox. Antonino, when questioned, said that he's never lost a
 
 "[Myr Enforcer](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer), obviously."
 
-![Myr Enforcer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Enforcer)
+![Myr Enforcer](https://i.ormos.uk/c4/c5/c4c58b328465826a40a5d9664ce8642332788a1b4da57758a6cf3df8a2215759.jpg)
 
 Yes, this conversation did happen. Yes, Ben might be the only person at this tournament who would have given that answer. His reasoning? Affinity is the best deck to draft, and [Myr Enforcer](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) is simply better in that archetype. Warhammer is still good, but it's not the same as a 4/4 that comes down so cheaply and comes out so aggressively. On top of that, this is a Rochester draft format, so if you pass the [Myr Enforcer](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer), the guy after you will take it and he'll cut off all of your affinity cards on the way back. Ben feels it's better to ship him the Warhammer, let him be happy, and then he'll hook you up with the deck that you want.
 

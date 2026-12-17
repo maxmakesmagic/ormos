@@ -53,7 +53,7 @@ render_recovery:
 ---
 Osyp Lebedowicz and Ruud Warmenhoven are familiar with each other. So familiar, in fact, that Osyp wasted no time in regaling the audience with a classic tale.
 
-![Ruud Warmenhoven and Osyp Lebedowicz go way back.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/R1_Lebedowicz_Warmenhoven.jpg)*Ruud Warmenhoven and Osyp Lebedowicz go way back.*"One time I went out to a nightclub with Ruud. He says, 'American girls are so easy to pick up compared to Dutch girls.' So I'm like, 'Oh really?' And he says, 'Yeah, I have the perfect line. Wait for it.'"
+![Ruud Warmenhoven and Osyp Lebedowicz go way back.](https://i.ormos.uk/70/89/70899c8ffc1f205ab64011e0b82c778a24dc038be1c8030c91da824f9a48ebc8.jpg)*Ruud Warmenhoven and Osyp Lebedowicz go way back.*"One time I went out to a nightclub with Ruud. He says, 'American girls are so easy to pick up compared to Dutch girls.' So I'm like, 'Oh really?' And he says, 'Yeah, I have the perfect line. Wait for it.'"
 
 "So Ruud goes up to this girl, and is doing fine without the line. She's into him, you can tell. Then he winks, and now I know it's coming."
 
@@ -95,7 +95,7 @@ Lebedowicz goes to 3 for [Thoughtseize](https://web.archive.org/web/200805230000
 
 **Warmenhoven 1, Lebedowicz 0**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/R1_Warmenhoven.jpg)*Ruud gets by in a pinch.*Lebedowicz led off the second game the same way he did the first: [Forest](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and [Llanowar Elves](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves). Warmenhoven's [Treetop Village](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) allowed the Elf to sneak a point in, followed by a [Forest](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and a pair of Boreal Druids.
+![](https://i.ormos.uk/3d/a5/3da538294d9bc03a1c90cac57f52174d962a187dee06c082de12d4a0158d491f.jpg)*Ruud gets by in a pinch.*Lebedowicz led off the second game the same way he did the first: [Forest](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and [Llanowar Elves](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves). Warmenhoven's [Treetop Village](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) allowed the Elf to sneak a point in, followed by a [Forest](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and a pair of Boreal Druids.
 
 Warmenhoven's had a [Forest](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and a [Bramblewood Paragon](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon) for turn two, but Lebedowicz trumped with a [Chameleon Colossus](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus). [Mutavault](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and [Imperious Perfect](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect) set up the defenses for Warmenhoven, who went to 15 from the Colossus on Lebedowicz's turn. After combat, Lebedowicz played a [Gilt-Leaf Palace](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilt-Leaf+Palace), revealing [Chameleon Colossus](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus), and tapped out to play the revealed Colossus along with a 0/1 Tarmogoyf.
 
@@ -109,7 +109,7 @@ The [Shriekmaw](https://web.archive.org/web/20080523000000/https://gatherer.wiza
 
 A third Perfect from Warmenhoven enabled both 4/4 tokens to crash in, taking Lebedowicz to 19. Lebedowicz flashed [Profane Command](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command) at the end of Warmenhoven's turn, threatening lethal with fear and damage. Warmenhoven just shrugged.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/R1_Lebedowicz.jpg)*Osyp gets a Ruud awakening.*"I'm confused. I wonder what you have. I thought that was game..." Osyp said with a bewildered look. "MAN! I wish I knew my guys had pro black! Why couldn't you just scoop like a normal person?"
+![](https://i.ormos.uk/88/5f/885fb31f6083bccf85a6a27ad96e9f125180b328bdb72cb6705cf0b793219056.jpg)*Osyp gets a Ruud awakening.*"I'm confused. I wonder what you have. I thought that was game..." Osyp said with a bewildered look. "MAN! I wish I knew my guys had pro black! Why couldn't you just scoop like a normal person?"
 
 "Well, I played some games with that deck," Ruud replied.
 

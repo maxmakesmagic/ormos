@@ -44,7 +44,7 @@ archive_source:
   sha256: 23d3c2eef2f62551da3db29469b287622479a77130577b3873cfd788e5db5116
 render_recovery: []
 ---
-![Magic Weekend Coverage Blog](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat04/blogheader.jpg)
+![Magic Weekend Coverage Blog](https://i.ormos.uk/8a/39/8a3988e195777790434295ec3e6605014fff1f1471778bed9d816e5af9b80841.jpg)
 
 At each event there are tons of little tidbits and great stories that don't warrant a full separate feature. They usually dominate the back room conversation but end up on the metaphoric cutting room floor. This time, **magicthegathering.com** columnist Brian David-Marshall is roaming the event snapping pictures, keeping his eyes and ears peeled, and sharing it all in our first ever Magic Weekend Coverage Blog.
 
@@ -63,7 +63,7 @@ Stead was apologetic about his win. "Kibler was green-white and I had Pristine A
 Brian got the last laugh-despite losing the round since he was still in first place on tiebreakers after all was said and done. He also led the standings at last year's US Nationals after day one. He might be good at this game.
 
   
-![Let me show these Mantas my 'Oh-face'.](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat04/walls.jpg)
+![Let me show these Mantas my 'Oh-face'.](https://i.ormos.uk/d0/b1/d0b1ad6e0a30260bf013f9939806ce6798face34feb1a5f38aaf4e1a1b169b5f.jpg)
 
 ### Friday, June 18: 7:09 pm
 
@@ -73,7 +73,7 @@ Apparently Gabe Walls went 4-0 in matches and 8-0 in games in the draft portion 
 
 ### Friday, June 18: 7:00 pm
 
-![And now I tickle the cards!](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat04/clair.jpg)
+![And now I tickle the cards!](https://i.ormos.uk/05/14/0514b1d88d489c32116f9362d3f64e8d3ff9b540218b296b10d0afde9a5460de.jpg)
 
 Much of Zvi's draft strategy was gleaned from talking with Seth Burn who is part of my regular Tuesday night draft crowd along with Mike Clair and Steve Sadin. The four of them combined for an impressive 12-4 record using similar strategies and card valuations. Way to go guys!
 
@@ -107,7 +107,7 @@ Sameer Merchant's trepidation about the Limited portion appears to have been war
 
 Does this picture look like someone whose opponent missed his third land drop?
 
-![Well does it?!](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat04/jgary.jpg)![Uber-DJ headphones or secret X-Ray goggles? He'll never tell.](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat04/kibler.jpg)
+![Well does it?!](https://i.ormos.uk/d2/8f/d28f913ff2300e36feb16dc94c93ed9e90dc59d0c76852879b1306d9d5b3c997.jpg)![Uber-DJ headphones or secret X-Ray goggles? He'll never tell.](https://i.ormos.uk/a4/50/a450ed7ca65cbb96e4c94d5bb317f596307d457f7cd89d72b1b1afd9ab479d60.jpg)
 
 ### Friday, June 18: 3:11 pm
 
@@ -122,7 +122,7 @@ Kibler felt he had a draft deck that could go undefeated today. There was one th
 
 ### Friday, June 18: 3:00 pm
 
-![Bill gets all buttery inside when he thinks of scrying cards.](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat04/stead.jpg)
+![Bill gets all buttery inside when he thinks of scrying cards.](https://i.ormos.uk/38/ab/38abf705c5098864e7bcf69c0f6adf6915c6626a1cdae8c9df42a65b7074d0c9.jpg)
 
 Bill Stead (with a dash of Zvi) on *Fifth Dawn*…
 
@@ -163,7 +163,7 @@ Paul was, of course, not serious but it was a funny idea. Of course under that s
 
 ### Friday, June 18: 1:01 pm
 
-![Mitch keeps his eyes peeled for any signs of his dad.](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat04/mitch.jpg)
+![Mitch keeps his eyes peeled for any signs of his dad.](https://i.ormos.uk/8e/b4/8eb44f2baf60ba3099aeee660734d592a7f4a2f46605ba3ce73c21d97653a5ec.jpg)
 
 As the pods went up for the first draft the tables shaped up interestingly with the top names sprinkled throughout the first four tables. The most well known player at table one was Sameer Merchant. Table two was a little more formidable with Alex Shvartsman, Dave Humpherys, and Mitchell Tamblyn. The third table had Kibler and Bill Stead among the notables. Once you got to the fourth table with the 2-1 records it featured Mike Long, Osyp Lebedowicz, and Zvi Mowshowitz.
 
@@ -195,7 +195,7 @@ Sameer also emerged from the constructed portion of Day One with a 3-0 record. U
 
 ### Friday, June 18: 12:23 pm
 
-![I even brought Mitch's baby photos!](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat04/parents.jpg)
+![I even brought Mitch's baby photos!](https://i.ormos.uk/da/c2/dac2f7a0b44339e6639827d08386629b388650762c7addfd87f9fa7cb9fde78f.jpg)
 
 While Mitch was waiting to sit down at the draft table his father was putting the finishing touches on his sealed deck build in the parent's tournament that was taking place just around the bend from Nationals. Kenneth Tamblyn laughed and explained, "I am just here to embarrass Mitch!" Kenneth explained that his son had some other concerns coming into the event besides constructed. Mitch was qualified for this year's Worlds based on his rating prior to the start of play this morning. "You shouldn't lose out on a World's invite because you played in Nationals," chided the elder Tamblyn.
 
@@ -211,7 +211,7 @@ Despite playing "Necro" Paul Rietzl found himself in an 0-2 hole after the close
 
 ### Friday, June 18: 11:33 am
 
-![Girls do TOO play Magic!](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat04/kids.jpg)
+![Girls do TOO play Magic!](https://i.ormos.uk/e2/e0/e2e0cf22c5b2e88f33f9747bbcfb4e63fbe4708d6697c9b04a76a68355704496.jpg)
 
 Speaking of R.E. …
 
@@ -223,7 +223,7 @@ When asked about what he saw at the event R.E. came up with, "If you need any co
 
 ### Friday, June 18: 11:15 am
 
-![These two play above the rim. Believe it.](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat04/turian.jpg)
+![These two play above the rim. Believe it.](https://i.ormos.uk/3e/d3/3ed3042a162a34721e6592cedb7e01af129ad2e88539699a03bbeea1605024f0.jpg)
 
 Gerard occupied himself by playing a match against Mike Turian. Mike is in the early days of his Magic retirement and not playing in the event. Instead he was deck doctoring and gun slinging alongside one the game's founding fathers Skaff Elias.
 
@@ -265,7 +265,7 @@ Overheard near the feature match area…
 
 All three members of last year's US National team were seated in the feature area for round one. The Champ himself--Joshua Wagener--was defending his title against Robert Peacock. Robert ground in last night with the Japanese Goblin deck. After taking Game 1 Josh found himself stuck on two lands in the second game--one of which was a Temple of the False God.
 
-![Joshua Wagener is the returning champion.](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat04/wagener.jpg)
+![Joshua Wagener is the returning champion.](https://i.ormos.uk/6b/15/6b15e35559ae1193f29f5405c6edfa6b820b46d3535fcd8e47f6db5ab048f4aa.jpg)
 
 Things were not looking good for the other members of the team either as Gabe Walls shouted over from his match, "Champ, we have a man down!" Apparently Justin Gary fell in two short games to Chris McMahon. Gabe was down a game as well to Adam Chambers and Game 2 was looking bad. Gabe had a modest goblin army on the table but Chambers was ripping through his affinity deck with Skullclamp in search of a red mana source for his Pyroclasm. Gabe looked scared when Adam had to discard at the end of his turn and put Arcbound Ravager and Shrapnel Blast in the bin. "Things aren't looking good for me here."
 
@@ -289,7 +289,7 @@ While they have not necessarily been distributed to all the members yet Your Mov
 
 ### Friday, June 18: 9:10 am
 
-![Gerard Fabiano is an expert shadow-puppeteer.](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat04/fabiano.jpg)
+![Gerard Fabiano is an expert shadow-puppeteer.](https://i.ormos.uk/16/3c/163c08afe21ca82f008cca80c650c95678d53fc426bbe50a75d06c3a2a9928ab.jpg)
 
 Gerard Fabiano called me over to explain the mysterious absence of Eugene Harvey from this year's Nationals. Apparently Eugene and Adam Horvath's flight was cancelled at the last minute and they were not able to find a flight that would get them here in time. To make matters worse, since they booked the flight through a bargain travel site they were unable to be reimbursed for the tickets. Although it was a sad state of affairs all the way around Gerard had to laugh at his approach to finding a solution, "I made a wish in a fountain that they would be able to get here somehow but it didn't come true."
 

@@ -68,7 +68,7 @@ And now both of them were qualified for the Pro Tour. But there was still a ton 
 
 Di Silvestro put being on the play to good use, curving Judge’s Familiar into [\[autocard\]Frostburn Weird](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bautocard%5DFrostburn+Weird) and [\[autocard\]Tidebinder Mage](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bautocard%5DTidebinder+Mage) to lock down an otherwise strong start by Navas. A second [\[autocard\]Frostburn Weird](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bautocard%5DFrostburn+Weird) pretty much put the brakes on Navas’ first three turns and left Di Silvestro at a healthy 18 life.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/Semis%20di%20Silvestro.jpg)
+![](https://i.ormos.uk/38/44/3844b0d4598d6f991937e188b96ba13b8e158247bd9556533c4f8492749cb397.jpg)
 
 *Cristian di Silvestro* 
 
@@ -94,7 +94,7 @@ Eventually the [\[autocard\]Cloudfin Raptor](https://web.archive.org/web/2013110
 
 Meanwhile, Navas was running out of gas. He had drawn six lands, an unusually high number for his 22 land deck.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/Semis%20Navas.jpg)
+![](https://i.ormos.uk/b7/83/b783787b46baf3d47bc8fd3c45fda456c3c1305d3509d4de3e09bfc405d5d97d.jpg)
 
 *Luis Navas*
 

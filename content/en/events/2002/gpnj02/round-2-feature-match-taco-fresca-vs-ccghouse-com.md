@@ -296,7 +296,7 @@ render_recovery:
 ---
 Hegstad and Freneau are very good friends and old ABU teammates, who have switched over to their new sponsor CCGHouse.com. Harmon is a friend who has no significant past finishes, but he must have some skills considering that the accomplished Hegstad and Freneau trust him enough to be their teammate. Becker, Urban and Shuler wanted to be Chris Pikula Fan Club, but couldn't get the shirts silk screened in time. Instead, they named their team after Fresco Taco, a near legendary great place to order food from when at Neutral Ground. 
 
-![](http://www.wizards.com/sideboard/images/gpnj02/947.jpg)
+![](https://i.ormos.uk/fd/01/fd011235fd6526bbb66b42db111d8bfb9f68f5d1e05ea075d85d6c902db9c447.jpg)
 
 Freneau had a strong start, with Basking Rootwalla and Harvester Druid. Urban built up his defense with Nomad Decoy and Patrol Hound. Meanwhile, Hegstad discarded Patriarch's Desire and Crippling Fatigue to Last Rites, forcing Becker to lose a pair of Lava Darts. On the other side of the table, Harmon went to the sky with Aven Fisher and Wormfang Drake, and Shuler slowed down the beats with Anurid Swarmsnapper. Becker summoned Rotting Giant and Soul Scourge to Hegstad's Crypt Creeper, and Hegstad flashed back Crippling Fatigue to kill off the Scourge. Becker came back with Zombie Assassin, and it joined the Giant in the Red Zone for a few turns until a pair of flashed back Lava Darts finished off the first game. 
 
@@ -304,13 +304,13 @@ The stalemate continued between Urban and Freneau, as Urban summoned Aven Flock.
 
 Shuler's Gurzigost came out to bust his game wide open. Harmon's Battlewise Aven, Prismatic Strands and Embolden helped hold off Shuler's Gurzigost for a while, Kirtar's Desire nullified it entirely, taking away the basket that had been holding most of Shuler's eggs. With that obstacle out of the way, Harmon's fliers busted through easily to take the first game. 
 
-![](http://www.wizards.com/sideboard/images/gpnj02/949.jpg)
+![](https://i.ormos.uk/1b/00/1b004c34eb8b1844c337978475fddc98b90dd26182f1fd97588ea71395753d75.jpg)
 
 Meanwhile, Hegstad and Becker were on game two of their black/red mirror match, and Hegstad summoned Stalking Bloodsucker with conviction. Becker simply answered back "I'll see your rare" and burned it away with Lightning Surge. Becker's Rotting Giant was the lone creature on the table, until Hegstad summoned Mesmeric Fiend to take out Afflict, and also brought out Painbringer. Becker answered back with Gravedigger, bringing back Gravegouger. Hegstad fortified his side with Dirty Wererat, Morbid Hunger sent Painbringer to the graveyard, and Soul Scourge gave Hegstad the clock he needed to get through the stalemate. Pardic Collaborator swung the game even more in his favor, but Becker summoned his own Collaborator. Lightning Surge was flashed back to kill Hegstad's Soul Scourge. 
 
 The second game between Urban and Freneau started off just like the first, with Basking Rootwalla being answered by Nomad Decoy. Urban's Looter seemed like bad news, but Freneau had Chainflinger. However, Urban had Lost in Thought to stop the Chainflinger. Freneau kept building with Krosan Avenger, Nantuko Mentor, Rabid Elephant and Harvester Druid. It seemed that Freneau was well on his way to sealing up game two, but Urban once again had Swirling Sandstorm. He then came right back with Aven Windreader and Puppeteer, while Freneau cast Squirrel Nest. Chainflinger added to Urban's numbers, and his Puppeteer kept Freneau's offense nullified while his fliers came through for the win.
 
-![](http://www.wizards.com/sideboard/images/gpnj02/951.jpg)
+![](https://i.ormos.uk/c0/5c/c05c76dcec18d18513b27dca13d36eb729025453457a0b4632493b726cc11352.jpg)
 
 Shuler and Harmon went to game two, and Shuler's Gurzigost was racing Harmon's Hydromorph Gull, Aven Fisher and Aven Windreader. This was a race Shuler could not win, and Harmon won the second game to take CCGHouse.com's first match. 
 

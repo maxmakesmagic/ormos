@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_3)
 
   
 [Quarterfinal  
@@ -78,7 +78,7 @@ Paulo Vitor Damo da Rosa
 Jelger Wiegersma  
 (Delver-Spirits)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/sf_1)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/sf_1)
 
   
 [Semifinal  
@@ -97,7 +97,7 @@ Before his quarterfinal match, I asked Hall of Famer Jelger Wiegersma how he fel
 
 Paulo Vitor Damo da Rosa (PV) practically lives in the Top 8 when it comes to Pro Tours. With nine Top 8s in thirty appearances, PV is batting 30% on making Top 8 at the Pro Tour, which is frankly just a little ridiculous. He, like Wiegersma, has a single win as well, something that either player would surely like to build on.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_pv_vs_wiegersma.jpg)
+![](https://i.ormos.uk/2f/bb/2fbbfd5639bcec2bfaf950de4c26cf32cd3ac19bc29a9cf4102233fdab2f8697.jpg)
 
 *In this quarterfinal match? One Hall of Famer from the past, and one who may be one in the future. Jelger Wiegersma and Paulo Vitor Damo da Rosa get their match started.* 
 
@@ -123,7 +123,7 @@ An [Inferno Titan](https://web.archive.org/web/20120211000000/http://gatherer.wi
 
 [Snapcaster Mage](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) let Wiegersma cast [Vapor Snag](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) from the bin to take out a [Birds of Paradise](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), and drop PV to 6. Wiegersma then untapped into [Ponder](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) on his turn, and took a moment to assess his options. He used [Dungeon Geists](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dungeon+Geists) to tap down [Inferno Titan](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) and attacked with [Snapcaster Mage](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), which traded with an [Inkmoth Nexus](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_wiegersma1.jpg)
+![](https://i.ormos.uk/2b/41/2b4150bde2e04c61c75ea8b0a6c725662855d27ef4bfd70a0c63842e19afd3a7.jpg)
 
 *Wiegersma locks up an [Inferno Titan](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) with his [Dungeon Geists](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dungeon+Geists).* 
 
@@ -143,7 +143,7 @@ PV couldn't help but agree as he sideboarded in preparation for his second game,
 
 Wiegersma started on a [Ponder](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), which he parlayed in to a Delver on the second turn. PV was quick to get out of his mulligan, with a [Rampant Growth](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) on turn two swiftly putting him ahead on mana. Wiegersma would have to work fast to take things before PV's mana got out of control.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
+[![](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
 
 [Delver of Secrets](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) flipped into [Insectile Aberration](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insectile+Aberration) at the first chance, and after attacking, Wiegersma used [Snapcaster Mage](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to replay his [Ponder](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), having already checked the state of play by using [Gitaxian Probe](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) to see that there was [Huntmaster of the Fells](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells), [Inkmoth Nexus](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus), [Whipflare](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipflare), [Mountain](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) and [Primeval Titan](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) in PV's hand.
 
@@ -153,7 +153,7 @@ PV chose to not make a play for his turn, so that his Huntmaster would flip. Wie
 
 Wiegersma had to keep attacking, and sent his two spirit tokens and [Insectile Aberration](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insectile+Aberration) in. PV used a [Galvanic Blast](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) for the 3/2 and took 2. Wiegersma used [Dungeon Geists](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dungeon+Geists) to lock down [Huntmaster of the Fells](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells), but given that it could still flip, it seemed likely that he would only be able to rely on his Geists to slow things down a touch.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_pv2.jpg)
+![](https://i.ormos.uk/ad/3b/ad3b406ca338249cbdf823d87e9d00e369570597e9fa02eee94dd10de60c6819.jpg)
 
 *PV, looking at all of the angles in his match.* 
 
@@ -191,7 +191,7 @@ When PV attacked, Wiegersma triple blocked [Primeval Titan](https://web.archive.
 
 PV attacked in with the Troll, aided by a terrifying amount of lands and [Kessig Wolf Run](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run). While Wiegersma had a [Snapcaster Mage](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to block, [Kessig Wolf Run](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run) was plenty big enough to close out the match.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_Pv_vs_wiegersma2.jpg)
+![](https://i.ormos.uk/b8/1a/b81aa7ad614d5b4926abc3eeb9c9591a6adca48b32d55f2615a16a451f868b9f.jpg)
 
 *PV sweeps through his match against Hall of Famer Wiegersma, keeping his hopes of a second Pro Tour win going.* 
 

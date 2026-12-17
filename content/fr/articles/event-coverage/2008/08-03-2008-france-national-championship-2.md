@@ -526,7 +526,7 @@ render_recovery:
 
 *by Event Coverage Staff*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat08/Deck-Tech-Ruel.jpg)*If Antoine Ruel wins, he promises he'll shave his mustache*Antoine Ruel a un palmarès parlant pour lui : Pro Tour Los Angeles 2005, Invitational 2006... Actuellement à 5 victoires et 2 défaites, il est toujours dans la course pour être champion de France 2008. Nous l’avons interrogé sur sa vision du Booster Draft Shadowmoor-Shadowmoor-Eventide, un format disponible depuis à peine une semaine.
+![](https://i.ormos.uk/5a/ec/5aecc6ee355cdb75da638a28693f89e48ced5f81749c11c76ade7f36666ab7ce.jpg)*If Antoine Ruel wins, he promises he'll shave his mustache*Antoine Ruel a un palmarès parlant pour lui : Pro Tour Los Angeles 2005, Invitational 2006... Actuellement à 5 victoires et 2 défaites, il est toujours dans la course pour être champion de France 2008. Nous l’avons interrogé sur sa vision du Booster Draft Shadowmoor-Shadowmoor-Eventide, un format disponible depuis à peine une semaine.
 
 Il estime que la clef de ce format est de se rappeler que le troisième booster (Eventide) est plus important que les deux premiers, car comptant plus de cartes « dorées », bénéficiant du jeu de leurs deux couleurs, telles que les Mimics ou les Hatchlings (Engeances). Du coup, afin de maximiser leur impact, Antoine veut absolument jouer un duo de couleurs ennemies – selon lui, la pire erreur à faire est de choisir, dans les deux premiers boosters, deux couleurs alliées (‘un pick blanc, un pick bleu, un pick blanc, un pick bleu...’).
 
@@ -578,7 +578,7 @@ C’est maintenant que la partie se joue, Arnaud refléchit un bon moment, cette
 
 *by Event Coverage Staff*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat08/Deck-Tech-Remi-Fortier.jpg)
+![](https://i.ormos.uk/14/82/1482a60338cfa65724f7c601d910fa912003f5c6b7df1c10a346b5cc84273889.jpg)
 
 Rémi Fortier sortant vainqueur de son *feature match* de la ronde 11, nous lui avons demandé de nous expliquer son *deck*, mono-rouge, le plus joué du tournoi puisque choisi par plus d’un joueur sur quatre.
 
@@ -644,7 +644,7 @@ La bête noire de Mono Rouge ? Le jeu [Reveillark](https://web.archive.org/web/2
 
 *by Event Coverage Staff*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat08/Side-Events.jpg)
+![](https://i.ormos.uk/34/15/3415e4806d7fef0be095fcb606b386729c0f8e2fb9b93c84bef1e142fad586fb.jpg)
 
 Tandis que la dernière ronde avant le top 8 démarre dans le tournoi principal, nous en profitons pour jeter un dernier coup d’œil sur les tournois secondaires.
 

@@ -453,7 +453,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gputs02/923.jpg"><br><i>決勝における白を独占した者の激突</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/43/40/4340f8989fa19f08e4593452282a3c21bca15742e71979144f042c650af6cbed.jpg"><br><i>決勝における白を独占した者の激突</i></td></tr></tbody></table>
 
 ダイスロールにより大礒の先攻。
 

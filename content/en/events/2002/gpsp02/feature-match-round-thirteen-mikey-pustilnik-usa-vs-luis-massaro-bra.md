@@ -84,7 +84,7 @@ Mikey 1-0 Luis.
 
 ### Game two
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpsp02/941.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Massaro trying to fight back from a game loss.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b5/cd/b5cde1f84138cb73d7ead6442d55493a0f53e3507a7e1af15662e783e54b7d89.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Massaro trying to fight back from a game loss.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Massaro showed up a minute late but somehow rewarded when Pustilnik was forced to mulligan a six-land hand. The next hand had no lands. On turn three he tried Psychatog but Massaro had Absorb.
 
@@ -102,7 +102,7 @@ Mikey 1-1 Luis.
 
 ### Game three
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpsp02/942.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The sideboarding for the final game.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/52/0d/520d9f573030d1034b2584b423b616f0f6efa7ac6b5ebd1ac94e837161533ece.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The sideboarding for the final game.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 It was Luis' turn to take a mulligan: he had seven lands in his initial hand. His second one was a lot better and they got the decisive game of their Grand Prix (at least before the Top 8) underway.
 

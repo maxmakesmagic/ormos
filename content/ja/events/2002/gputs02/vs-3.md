@@ -183,7 +183,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gputs02/928.jpg">&#10;        <i>同郷対決</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/2e/e1/2ee19c096d569edcd2dcd3b7ff55718fa4bbb7b98443aaf1e454e1cdd5e3542a.jpg">&#10;        <i>同郷対決</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 先手を取り、マリガンから始めた木下。  
  既に 3 ターン目の時点で、《ワイアウッドの伝令/Wirewood Herald》、《火花鍛冶/Sparksmith》、《ゴブリンのそり乗り/Goblin Sledder》と場を固めつつビートダウン開始。

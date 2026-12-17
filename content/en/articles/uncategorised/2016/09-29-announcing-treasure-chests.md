@@ -93,11 +93,11 @@ These changes will take effect starting with the Wednesday, October 5 downtime.
 
 All right, we'll spoil some for you, if you insist.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)](https://web.archive.org/web/20160929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)
+[![](https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg)](https://web.archive.org/web/20160929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rishadan+Port)](https://web.archive.org/web/20160929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth%27s+Will)](https://web.archive.org/web/20160929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Will)
+[![](https://i.ormos.uk/96/cd/96cd3b02dc70b36df37841b6bffec0ae3c7ba134fee7f35b9b74dc91265ef0e0.jpg)](https://web.archive.org/web/20160929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Will)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+Sea)](https://web.archive.org/web/20160929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+Sea)
 
@@ -105,7 +105,7 @@ All right, we'll spoil some for you, if you insist.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Path+to+Exile)](https://web.archive.org/web/20160929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20160929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20160929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana+of+the+Veil)](https://web.archive.org/web/20160929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil)
 

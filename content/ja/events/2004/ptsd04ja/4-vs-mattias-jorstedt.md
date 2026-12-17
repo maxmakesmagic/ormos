@@ -405,7 +405,7 @@ render_recovery:
   - Vulshok Morningstar
   occurrences: 1
 ---
-![Jin Okamoto](https://www.wizards.com/sideboard/images/ptsd04/fm8_1.jpg "Jin Okamoto")
+![Jin Okamoto](https://i.ormos.uk/d1/50/d150d40bef0ab56a95a9e5af37b011b34dcb3cab0c9ba737f73ceb44950c3360.jpg "Jin Okamoto")
 
 インビテーショナルからの連戦組が2nd Draftの緒戦でフューチャーマッチに招待された。双方ともここまで2勝1分とのことだ。
 
@@ -466,7 +466,7 @@ Jorstedtは《レオニンのシカール/Leonin Shikari》、《ヴィリジア
 
 結局Jorstedtは《空狩人の若人/Skyhunter Cub》を召喚したのみでターンを返し、すると岡本はここで《絡み森の蜘蛛/Tangle Spider》をエンドステップにプレイしたのだった。
 
-![Mattias Jorstedt](https://www.wizards.com/sideboard/images/ptsd04/fm8_2.jpg "Mattias Jorstedt")
+![Mattias Jorstedt](https://i.ormos.uk/be/30/be30d747a649dd9a9460da85752691e679ba68e6f942b24fc6bd273669557a0a.jpg "Mattias Jorstedt")
 
 そして岡本は《腐食ナメクジ/Molder Slug》でアタック。これがスルーされると、戦線に《ファングレンの狩人/Fangren Hunter》と《銀のマイア/Silver Myr》を加えてみせた。
 

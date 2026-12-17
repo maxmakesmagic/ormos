@@ -44,7 +44,7 @@ archive_source:
   sha256: a700e514f04412af92404c95069bd7ac54b3f700247eeff1084ecf7d7c53177a
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r15fm1_1.jpg)
+![](https://i.ormos.uk/22/c2/22c261f06e12cf206feed437ee9985e06f25e0ee20ede82e55c4a76440262c39.jpg)
 
 Both players have a slim chance at top 8, with the winner having to wait for a lot of results in order to know his fate.
 
@@ -61,7 +61,7 @@ Olivier Ruel 0 - Jose Barbero 1
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r15fm1_2.jpg)
+![](https://i.ormos.uk/97/a8/97a8c9a5cc1577e98eddd7c17156a57acb24c37c5cf157c922d3566b78547208.jpg)
 
 Once again the initial action come from Jose, in the form of Talisman, [Lumengrid Sentinel](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumengrid+Sentinel) and [Rust Elemental](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rust+Elemental). Olivier failed the fourth land drop and his first play was a [Solemn Simulacrum](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) on the next turn. He then [Deconstruct](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct)ed Jose's [Whispersilk Cloak](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak) and used an [Altar's Light](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar%27s+Light) on a [Seat of the Synod](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod), in order to keep the Elemental from attacking.
 

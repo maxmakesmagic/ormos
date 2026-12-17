@@ -56,7 +56,7 @@ As players started to explore the new format, changed both by bannings and by th
 
 With this knowledge, a fair amount of attention was again put towards the deck, but it still didn't seem to have that broken quality that all great decks have, especially when stacked up against contenders like the new *Mirrodin*-bolstered [Tinker](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) and a retooled version of Angry Hermit.
 
-![Food Chain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Food+Chain)
+![Food Chain](https://i.ormos.uk/86/9e/869ed5a4839e79e9c08ed1e1dd8135bbe1d3670fdca5d60e39e02dd15215c921.jpg)
 
 Then a little rumor started that the Your Move Games team had found a new card to add to the deck. Specifically, a little Green enchantment from the days of *Mercadian Masques*, called [Food Chain](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain). With [Food Chain](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain) in play, the deck can easily "go off" starting from any number of positions. Consider this (fairly optimal) draw:
 

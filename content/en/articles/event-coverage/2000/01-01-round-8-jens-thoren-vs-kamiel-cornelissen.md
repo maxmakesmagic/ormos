@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a674.jpg)*Jens Thoren vs. Kamiel Cornelissen*
+![](https://i.ormos.uk/04/23/0423b21ea7678cceac2d90be78d92a7a212d0551f815f0cb5f104e9e836b5c41.jpg)*Jens Thoren vs. Kamiel Cornelissen*
 
 ### Game 1
 
@@ -65,7 +65,7 @@ Cornelissen thought for a bit, then summoned a [Rabid Elephant](https://web.arch
 
 He discarded three lands, which allowed the Mongrel to take down a Wererat and the Cloudchaser. Chatter was flashed back, and Cornelissen only had one card in hand, and a board consisting of two squirrels and a 4/4 Werebear. Thoren brought out [Whispering Shade](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispering+Shade). The next attack saw it take down a Werebear, while the [Frightcrawler](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightcrawler) continued on its merciless rampage of a point of damage each turn. The Glacier drew another Chatter, bringing his collection of Squirrels to four. One squirrel took down a [Crypt Creeper](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Creeper) in combat, and Cornelissen brought out another Mongrel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a672.jpg)*Jens Thoren*
+![](https://i.ormos.uk/47/47/474773ec86e678497ab77528438db35070af880619735049a5f72fd13e99ab4e.jpg)*Jens Thoren*
 
 With a regenerator and four cards in the graveyard to feed [Painbringer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painbringer), Thoren was in a good position. He attacked with [Frightcrawler](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightcrawler) and the Wererat. [Wild Mongrel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) turned black and blocked [Frightcrawler](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightcrawler), while Werebear blocked the Wererat. Thoren set up regeneration shields until he had threshold, allowing him to come out on top in combat. Looking at a poor board position, Cornelissen conceded.
 

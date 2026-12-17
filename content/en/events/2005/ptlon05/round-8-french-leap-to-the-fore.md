@@ -71,7 +71,7 @@ render_recovery:
 ---
 With a Round 6 exit from the Pro Tour on Friday, Player of the Year frontrunner Olivier Ruel has opened the door to his would-be challengers, including two of his countrymen sitting in the feature match area.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm8_aruel.jpg"></div><div><i>Antoine Ruel was still playing Saturday, unlike his brother.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/2c/28/2c280bd5d7581e20f7df9e837668b2a90a21f47ee71465fa9bbd82c61a14eba5.jpg"></div><div><i>Antoine Ruel was still playing Saturday, unlike his brother.</i></div></td></tr></tbody></table>
 
 One of these challengers is his brother, who until recently had posted results nearly as impressive as Olivier's. The other challenger is reigning Player of the Year Gabriel Nassif, who proved in Atlanta that he's not ready to let his title go without a fight, and is showing once again this weekend that he's more than capable of turning in results, regardless of whether the format is Limited or Constructed.
 
@@ -87,7 +87,7 @@ Nassif paused for some time considering his next play before casting a Frost Ogr
 
 ### Game 2
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm8_nassif.jpg"></div><div><i>Gabriel isn't ready to give up his Player of the Year title.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/13/5d/135d6a643ad1d77b4e4d627870ecbe4953546b92d5850473ff822824ecd5fcf7.jpg"></div><div><i>Gabriel isn't ready to give up his Player of the Year title.</i></div></td></tr></tbody></table>
 
 Ruel chuckled briefly when he played a one-drop Dreamcatcher on turn two, but his amusement quickly evaporated when Nassif threw a Samurai of the Pale Curtain onto the board and followed that with a Shinen of Fury's Fire. 
 

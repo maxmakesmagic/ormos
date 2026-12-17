@@ -213,7 +213,7 @@ render_recovery:
   - Commandeer
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R1_Kashima.jpg">&#10;      <i>鹿島 彰浩</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/7f/19/7f1910f75ad677fa1d6d5697a0e9beb7011b8a0008717e492ac5efa4826605c1.jpg">&#10;      <i>鹿島 彰浩</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 「Who,is Kashima？」
 
@@ -247,7 +247,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R1_Ishida.jpg">&#10;      <i>石田 格</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/66/52/6652adb223de4e13c853f3bcc43bc34872056451884802958b789735eae5519a.jpg">&#10;      <i>石田 格</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 今度は先手の石田。《今田家の猟犬、勇丸/Isamaru, Hound of Konda》プレイで軽快に立ち上がるが、またしても《糾弾/Condemn》で出足をくじかれる。ならばと、《八ツ尾半/Eight-and-a-Half-Tails》を通してプロテクションを前面に押し出して殴る計画に出た。
 

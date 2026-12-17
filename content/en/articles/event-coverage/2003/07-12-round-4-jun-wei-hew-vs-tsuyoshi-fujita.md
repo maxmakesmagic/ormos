@@ -53,7 +53,7 @@ render_recovery:
 ---
 After waiting through three rounds of byes and with many eyes on him, Jun-Wei Hew was finally going to get a chance to play his unusual deck. He was running Dark Desire—a Black-Green [Mind's Desire](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) deck with an odd array of cards including [Cabal Ritual](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Ritual) and Infernal Harvest—and spectators were eager to see if he could make the deck work under actual tournament conditions.
 
-![Patriarch's Bidding](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patriarch%27s+Bidding)
+![Patriarch's Bidding](https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg)
 
 He faced off against a formidable opponent in Tsuyoshi Fujita. Fujita was running a Goblin deck with a Japanese twist—black for [Patriarch's Bidding](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Bidding). As an added bonus, he was also running four copies of the [Goblin Matron](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Matron) to fetch Siege Gang Commander, [Gempalm Incinerator](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Incinerator), or any number of other goblins.
 
@@ -85,7 +85,7 @@ Jun-Wei – 1 Tsuyoshi – 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphir03/a952.jpg)
+![](https://i.ormos.uk/fc/a4/fca499b56b090e59d6cddc30f25bdffa207e9631cc4e8add342425e535bb07e4.jpg)
 
 Jun kept his opening hand but Tsuyoshi double mulliganed. It was Tsuyoshi's third and fourth mulligan of the match. "I feel bad," said an obviously lying Hew.
 

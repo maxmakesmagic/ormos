@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week we set the way-back machine to *Exodus* for a look at the classic power-card **[Oath of Druids](https://web.archive.org/web/20050930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids)** by Daren Bader: the card that defines what it means to "oath up" a creature. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_917_pic1_en.jpg)
+![](https://i.ormos.uk/78/7b/787bed8966b12728fe43d4c286c642b680039bb39e69505a232f30005f97ba40.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_OathofDruids_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_OathofDruids_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_OathofDruids_800x600.jpg)
 
-![Oath of Druids](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oath+of+Druids)
+![Oath of Druids](https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20050930000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

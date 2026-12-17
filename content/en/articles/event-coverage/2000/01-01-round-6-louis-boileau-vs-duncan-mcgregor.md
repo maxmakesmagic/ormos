@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/918.jpg)*Louis Boileau vs. Duncan McGregor*
+![](https://i.ormos.uk/27/33/2733e0e282dc6caa19e330388ada318fd5f810584aea24b911ca79ced5939d4c.jpg)*Louis Boileau vs. Duncan McGregor*
 
 ### Game 1
 
@@ -61,7 +61,7 @@ The Bobcat continued to attack, and Louis made his fourth land drop. Shackles wa
 
 Duncan now saw his first mountain of the game, and used Tribal Flames to kill off the Duskwalker before replaying the Aurora Griffin. Louis now played a key spell, using Urborg Uprising to bring back Skizzik and Duskwalker, and drawing a card to boot. The Griffin attacked, bringing Louis down to ten life, and Duncan played Wayfaring Giant, which would hold off any potential Skizzik attacks. Louis played Skizzik without kicker, and it was blocked by the Giant. Louis used the Giant Growth effect on Darigaaz's Charm to make Skizzik bigger, which allowed it to kill off the Giant and trample over for two.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/920.jpg)*Duncan McGregor*
+![](https://i.ormos.uk/21/9e/219ef7a71a793a7e71d3ac848803d3cf2cbb0d1de97477af757a527db200957a.jpg)*Duncan McGregor*
 
 Duncan now played Allied Strategies, which allowed him to draw three cards. Louis summoned Duskwalker with kicker, and it was countered with Prohibit. The Griffin continued its attack, and the clock was ticking, as Louis went down to six life. Duncan then emptied out most of his hand, summoning Razorfin Hunted and a pair of Ceta Disciples, commenting "Please don't play a Bloodfire Dwarf." Meanwhile, Louis played a Stone Kavu. It attacked on the following turn, and was chump blocked by Ceta Disciple. The Hunter dealt a damage on end step, and Louis conceded, realizing he would lose on Duncan's next turn.
 
@@ -79,7 +79,7 @@ While shuffling, Duncan mentioned, "Mulligan, Thunderscape Battlemage, Thundersc
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/919.jpg)*Louis Boileau*
+![](https://i.ormos.uk/c4/ca/c4ca637a0b06ad64a8faebbce86d4216b59b2de742cb02b1f66f5e2d8f3ada75.jpg)*Louis Boileau*
 
 Duncan went first, and did not mulligan his opening hand this time. He used Worldly Council for two on Louis' end step, and a Bobcat was summoned by Louis on the following turn. Duncan answered back with Power Armor, and an Aurora Griffin on the next turn. Ceta Disciple followed, and was bounced by Silver Drake. Plague Spores was then used by Louis to take out the Drake and an island, clearing the way for an attack. The Griffin attacked back, and was joined by Disciple of Kangee and Ceta Disciple.
 

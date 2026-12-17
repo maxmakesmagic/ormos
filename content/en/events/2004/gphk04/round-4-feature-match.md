@@ -621,7 +621,7 @@ render_recovery:
 ---
 ### Antonino DeRosa vs. Gabe Walls
 
-![](http://www.wizards.com/sideboard/images/gphk04/r4fm1_1.jpg)Isn't it always the way?
+![](https://i.ormos.uk/2c/2e/2c2ef13a7f54f20cdf079d7e2f6ac63382e98ac3cb8067f5b30d451b4393afe5.jpg)Isn't it always the way?
 
 You travel all the way to a big event like a Grand Prix and you get paired in the first round with someone you traveled there with. It may have been round four for everyone else but when you have the resume that these two guys are sporting it is rare for your round one to be any earlier that the fourth round at a Grand Prix. 
 
@@ -703,7 +703,7 @@ DeRosa had no attack and the judge asked him to play at a quicker pace. Gabe wen
 
 De Rosa played a Condor and announced his attack. Gabe shot the Fangren Hunter with the Shard and took it over to his side. De Rosa sent in his 7/7 Crusher and his Hematite Golem. Walls double blocked the Crusher and Shattered the Golem. DeRosa killed the Slogger and made his Condor into a 10/10. Gabe got in for four with the Hunter and played a Goblin Replica with the mana to use it. It blocked the 3/ 4 elf and smoked the Condor on the next attack from DeRosa.
 
-![](http://www.wizards.com/sideboard/images/gphk04/r4fm1_2.jpg)
+![](https://i.ormos.uk/96/97/9697e882d8b1d3b4b01285b7d0926d63b46a2e2e5abe3e50157b62eea79c2e17.jpg)
 
 Walls played an Arcbound Hybrid and attacked for six. DeRosa was glum, "I think you are going to win." He could not attack with his elf because the counter attack would be lethal. It didn't matter, with only two cards left in his deck Gabe played a Chromescale Drake. He equipped it with the Greaves and attacked for the win.
 

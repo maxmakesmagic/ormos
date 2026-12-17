@@ -1174,7 +1174,7 @@ On the other hand, you will see decks that are far less dedicated to beating art
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gporl04/fin1_1.jpg"><br><i>Osyp, GP Orlando ‘04</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/12/b5/12b5c5b9c8ac1e00d08c6d4ab1a5c3c478c4033bc43b51194de276e6690c22e4.jpg"><br><i>Osyp, GP Orlando ‘04</i></td></tr></tbody></table>
 
 The preceding deck is an updated Big Red listing by former Block PT Champ Osyp Lebedowicz. While Kuroda's deck ran Detonate main *and* brought in Echoing Ruin *and* Furnace Dragon out of the board, Osyp's deck concentrates more on being able to beat more, different, decks. While Kuroda, playing a *Mirrodin* Block deck, knew that he would have to beat Affinity time and again, Osyp's listing has main deck land destruction for Tooth and Nail, and comes prepared for a variety of responses, using far flung answers like Pyroclasm for small creatures and Cranial Extraction for big cards or combinations.
 

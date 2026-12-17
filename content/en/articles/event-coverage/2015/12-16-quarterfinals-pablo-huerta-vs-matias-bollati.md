@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-After months, the Argentinian National Team 1999 player, Pablo Huerta finally made Top 8 in a big tournament with his highly teched Sligh with Pyroblast main deck. His opponent was Matias Bollati playing Tradewind Survival and who was proud about his position.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBA00/884.jpg)
+After months, the Argentinian National Team 1999 player, Pablo Huerta finally made Top 8 in a big tournament with his highly teched Sligh with Pyroblast main deck. His opponent was Matias Bollati playing Tradewind Survival and who was proud about his position.![](https://i.ormos.uk/46/e0/46e0c63b30dba8651745e4df644a805d7b4f4c1c133ca03edffd66776973c71b.jpg)
 
 In the first match, Pablo played first. 
 

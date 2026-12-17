@@ -70,7 +70,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm1)
 
   
 [Raphael Levy  
@@ -85,7 +85,7 @@ Ivan Floch
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm3)
 
   
 [Gaudenis Vidugiris  
@@ -101,7 +101,7 @@ There are only two teams in the World *Magic* Cup who have a full complement of 
 
 These two powerhouse teams faced one another in the second round as Belgian National Champion Vincent Lemoine squared off against Ivan Floch, just one of a star-studded crew from the Slovak Republic who have represented their country a number of times before in team competition. Lemoine was the only Belgian who had not drafted blue, instead going for a red-green deck sporting an impressive collection of copies of [Timberpack Wolf](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberpack+Wolf).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM2%20Lemoine-Floch.jpg)
+![](https://i.ormos.uk/f6/0e/f60e2b89a48e5ca10368caf970e7892c721a6f9181bd335e65352efe28eb8823.jpg)
 
 *Vincent Lemoine and Ivan Floch represent their then-undefeated teams in the second round of the World *Magic* Cup.* 
 
@@ -123,7 +123,7 @@ It seemed likely that Game 1 would be over when [Acidic Slime](https://web.archi
 
 Finally, Lemoine reached three lands, allowing for a [Centaur Courser](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Courser). Floch was on the exalted plan, playing [Angelic Benediction](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Benediction) and using it to tap down the Centaur before Lemoine could block with it. The life totals were for the first time in Floch's favour, with 13 playing 15. A [Serra Avenger](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avenger) came down next for the Slovak player, who was finally starting to leverage his land advantage for the first time in the game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM2%20VincentLemoine.jpg)
+![](https://i.ormos.uk/ff/e0/ffe04b9a52d77280c68d6a957fa165bfe5a2b2b81ce8214ac5db60f86a0820ca.jpg)
 
 *Belgian Team Captain Vincent Lemoine struggles against both his opponent and a lack of lands.* 
 
@@ -139,7 +139,7 @@ A turn-two [Flinthoof Boar](https://web.archive.org/web/20120817000000/https://g
 
 [Spiked Baloth](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiked+Baloth) from Floch traded with [Centaur Courser](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Courser) before Lemoine played a [Timberpack Wolf](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberpack+Wolf). Floch's plans on the ground didn't seem to be enough to get things done, so he moved to the air, first with [Serra Avenger](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avenger) and then [Aven Squire](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Squire) to back it up. When Lemoine tried to kill off the Avenger in a fight with [Timberpack Wolf](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberpack+Wolf) using [Titanic Growth](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth), Floch had a [Show of Valor](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+of+Valor) ready.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM2%20IvanFloch.jpg)
+![](https://i.ormos.uk/ad/84/ad84bf1be10c1e2cdef88a96c7edae66fe7935fa43b611c578252b6873054f8a.jpg)
 
 *Slovak pro Ivan Floch just trying to stay alive in Game 2.* 
 

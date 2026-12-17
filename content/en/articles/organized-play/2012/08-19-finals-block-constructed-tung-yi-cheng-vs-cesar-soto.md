@@ -76,7 +76,7 @@ Cheng struck the first large blow, casting [Huntmaster of the Fells](https://web
 
 Soto finally got on the board on turn four with a [Falkenrath Aristocrat](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat)s, but it died as soon as Cheng passed back the turn, getting a flipped [Ravager of the Fells](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravager+of+the+Fells) for his trouble.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/soto.jpg)
+![](https://i.ormos.uk/80/b1/80b1a2c533c83918875fe974c4bd6f02449dddbe3a01b436cd2f0bb17cfafe4b.jpg)
 
 *A slow hand doomed Cesar Soto in Game 1 of the finals.* 
 
@@ -116,6 +116,6 @@ With no way for his opponent to remove the second Silverheart, Cheng swung for l
 
 Cheng 2, Soto 0
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/cheng.jpg)
+![](https://i.ormos.uk/d1/e8/d1e8622ff0b6d23e5324b51218975252bdd1b9f042cb4d7be3991446144a19ce.jpg)
 
 *A plethora of removal spells and giant creatures handed Tung-Yi Cheng and the Chinese Taipei team the first blow of the finals.*

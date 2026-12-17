@@ -53,7 +53,7 @@ archive_source:
   sha256: 496b44a433e6983e2ddba8b350afd5fcf087466e8d6ed43e61a7c0a6af2b9eb1
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a842.jpg)
+![](https://i.ormos.uk/79/41/79415ba90ec005650fa81b39b4ec6fa2ee33687fba9fe63e24c63e5d7ef903a3.jpg)
 
 Victor van den Broek has made Top 4 in Osaka during the Masters. Amiel Tenenbaum is a known Pro Tour player. This match doesn't lack titles but it will be important as to the possible addition of a new one: European Champion.
 

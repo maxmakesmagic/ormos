@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Jamielynn* 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/PTCHI00/967.jpg)
+![](https://i.ormos.uk/2f/54/2f54e1f75bcffdef3d34ff103246528af9dae3466b43fd21652daec6aa67329e.jpg)
 
 Frank Adler returns to the tour after a two-year hiatus, sporting a Nether-Go deck of atypical construction. Steve O'Mahoney-Schwartz is a Pro Tour regular and is playing a fairly standard Fires of Yavimaya deck that dips into white for Wax/Wane. Adler won the opening die roll, electing to play, and the two shook hands in hopes of a good match. 
 

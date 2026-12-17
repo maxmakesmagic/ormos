@@ -162,7 +162,7 @@ So we had artists take educated guesses using almost zero information (the reaso
 
 **[Bramblewood Paragon](https://web.archive.org/web/20080128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon) (*Morningtide*)**
 
-![Bramblewood Paragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bramblewood+Paragon)
+![Bramblewood Paragon](https://i.ormos.uk/ea/b1/eab13e4dbfb5a9130cfc8d36c8e05c0586f4b5d90ef3dba726c8701e32f5dd4e.jpg)
 
 In design, I made a cycle of creatures of which [Bramblewood Paragon](https://web.archive.org/web/20080128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon) was one. All five worked like [Bramblewood Paragon](https://web.archive.org/web/20080128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon). I was playing around with doing lords a bit differently and I liked the idea that they permanently enhanced anything that came into play while they were in play. I also liked how its effect would live beyond it. These new lords would inspire their people and that inspiration lived on past their own deaths. 
 
@@ -172,7 +172,7 @@ The original versions didn't have the second half which made the +1/+1 counters 
 
 I talked about this card in my column [The Making of a Legend](https://web.archive.org/web/20080128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr86) when I talked about designing legendary creatures: 
 
-> ![Commander Greven il-Vec](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Commander+Greven+il-Vec)
+> ![Commander Greven il-Vec](https://i.ormos.uk/57/3b/573b5344c18989c008420e968ea5c36d0beb5a8976b4e30341d12d484b50b19f.jpg)
 > 
 > If my Hollywood days taught me anything it's the importance of a good villain. The *Tempest* storyline used the time-tested strategy of using two villains: a lesser "brawn villain" reporting to a much nastier "brain villain." Greven is clearly the "brawn villain" of *Tempest*. This meant that I had to make him physically impressive. In addition, I wanted to give him some mechanic that stressed how intimidating he was.
 > 
@@ -244,7 +244,7 @@ We needed a bad guy, and as we looked thorough the set we stumbled upon Maraxus.
 
 This is another Warrior I covered in my column [The Making of a Legend](https://web.archive.org/web/20080128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr86):
 
-> ![Mirri, Cat Warrior](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirri%2C+Cat+Warrior)
+> ![Mirri, Cat Warrior](https://i.ormos.uk/aa/5b/aa5b9c60dff8ad7d9f3343c92e627479a39186eb528b3165dddc06485e44f87e.jpg)
 > 
 > Sometimes, story is able to change mechanics. Mirri's creation is one such incident. While designing *Exodus*, we knew we had to create a Mirri legend as Mirri died during the *Exodus* story. We had promised to print all of the major Weatherlight crew as legends so this was our last chance for Mirri.
 > 
@@ -265,7 +265,7 @@ This is another Warrior I covered in my column [The Making of a Legend](https://
 
 I talked about Norin during my column [Name Dropping](/en/articles/makingmagic/2006/11-13-name-dropping), where I talked about how certain famous **Magic** characters ended up as *Time Spiral* legendary creatures: 
 
-> ![Norin the Wary](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Norin+the+Wary)
+> ![Norin the Wary](https://i.ormos.uk/93/f0/93f0d7915a9a4a7c9525d2bc4624ea5df9725a6c2875eafb9d8fa0f444a7cad8.jpg)
 > 
 > Let's start with good 'ol Norin. When we started making the lists, he was the first one on mine. He was dripping with flavor, and while he wasn't in all that many pieces of flavor text, the few he was in had a bit of a cult following. I think he was the first character to have a continued joke on his flavor text. By that I mean that it was the first time that understanding a piece of flavor text required knowing an earlier piece of flavor text (it might not be the first and my faithful readers will let me know, but it was mighty early - the piece in question is on [Goblin Shrine](https://web.archive.org/web/20080128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Shrine)). Anyway, I was so excited to include him that I created a card and submitted it. Here's my original version:
 > 
@@ -320,7 +320,7 @@ Sometimes design is about learning what you like and doing more. I was a huge fa
 
 **[Tel-Jilad Chosen](https://web.archive.org/web/20080128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen) (*Mirrodin*)**
 
-![Tel-Jilad Chosen](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tel-Jilad+Chosen)
+![Tel-Jilad Chosen](https://i.ormos.uk/a9/41/a941f112912d45bc8c5743c67df48a09603a13e6c4e0972c2fcd97d1c06a0187.jpg)
 
 Some card's designs have very elaborate stories and some have very simple ones. This is one of the latter. Back in the day, my pet deck was a mini blue-green weenie deck. By why talk about it when I can just show it to you.
 
@@ -396,7 +396,7 @@ If you compare the two cards, it's pretty obvious that I didn't design [Tel-Jila
 
 **[Vhati *il*-Dal](https://web.archive.org/web/20080128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vhati+il-Dal) (*Tempest*)**
 
-![Vhati il-Dal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vhati+il-Dal)
+![Vhati il-Dal](https://i.ormos.uk/d8/80/d8801781c743214330d6d9297fc6923373af09af27b63120013a62e07e39fa80.jpg)
 
 Let me be blunt. Michael Ryan and I created Vhati for one purpose and one purpose only—so Greven *il*-Vec could kill him. You see, we were trying to create a good villain and in order to do that we had to make sure that the character in question acted like a villain. Now there are a number of ways to do this but killing other characters is one of the most obvious. The good guys don't (normally) kill others. The villains? Oh, they do it all the time. So much so that killing tends to define villainy. We also wanted to show the villain kicking our hero's nether region. Hero's have to overcome something. This means that in the first act of the story, the villain has to have a huge victory.
 

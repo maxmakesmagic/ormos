@@ -77,7 +77,7 @@ render_recovery:
   - Plow Under
   occurrences: 27
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/R13_Cheon_Rade.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hall of Famer Olle Råde and his Goblins face off against Paul U.S. National Champion Paul Cheon with Gifts Rock.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3f/f6/3ff68c3dfbb3b39e755c7b2c7b88181c95a06e064638bedd0428111d46b35b7c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hall of Famer Olle Råde and his Goblins face off against Paul U.S. National Champion Paul Cheon with Gifts Rock.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Olle Råde has been on a tear this weekend, going 4-2 in Standard with a crazy Building on a Budget deck, and then bettering that performance yesterday with a sterling 5-1 record in draft. Today he faces the toughest format for someone who hasn't been deeply involved in the game - Extended. What deck does one play if one doesn't know the format? Why, Goblins, of course! Olle's opponent this round is the U.S. National Champ, Paul Cheon. Cheon said that the two decks he was trying to choose from were Affinity and Gifts Rock, but with a heavy Boros presence a certainty, he decided to take the safer route and pick good ol' Rock.
 
@@ -91,7 +91,7 @@ Cheon 1 - 0 Råde
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/R13_Cheon.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Cheon rocks Gifts Rock.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3b/d8/3bd8457b7c32a6409df1002df7db63e7fe2c813fd3096d3a9f327c8a40ae9f08.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Cheon rocks Gifts Rock.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Råde had to mulligan for Game 2 due to that whole "not drawing any lands" thing. His second hand was pretty bad as well, but had a turn-two Blood Moon if he wanted it. Sadly Cheon played a Forest and Birds of Paradise on his first turn, making that plan considerably less sexy. Instead Olle went with Goblin Warchief, which got smacked down right quick by Smother. Gifts from Cheon grabbed Plow Under, Eternal Witness, Living Wish, and Genesis again. The Plow and the Witness were shipped to the graveyard this time, and with Olle's draw giving him essentially nothing, Cheon extended his record on the weekend to 10-3.
 

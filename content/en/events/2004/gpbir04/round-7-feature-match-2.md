@@ -87,7 +87,7 @@ render_recovery:
   - Thoughtcast
   occurrences: 42
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/fm5_1.jpg) Arelius Areliursarson used to be a fairly frequent visitor to the GP scene but hasn't been seen much recently. The Icelander has played on his national team twice. Tom Harle was the last English national champion before the UK national championships were devolved into their respective countries. He also made the national team back in 2000.
+![](https://i.ormos.uk/6e/5b/6e5b830f9fe8e563777d5a8c1dff39ab7c3c634c574cebe340f60d6a54b92de1.jpg) Arelius Areliursarson used to be a fairly frequent visitor to the GP scene but hasn't been seen much recently. The Icelander has played on his national team twice. Tom Harle was the last English national champion before the UK national championships were devolved into their respective countries. He also made the national team back in 2000.
 
 ### Game 1
 
@@ -135,7 +135,7 @@ Harle had a Hoverguard of his own as well as a Frogmite and Neurok Prodigy.
 
 The first real pause in the game came as Areliursarson pumped his Hoverguard twice with the Battlemage (casting Thoughtcast and Arcbound Slith). He sent the Ravager and Hoverguard in. Harle didn't block and Areliursarson thought for a long time. He pumped the Ravager up to 5/5 and pumped it with the Battlemage to do Harle a total of 10 damage. Harle was left at a precarious 7 life. He was fortunate as Areliursarson has miscounted and not realised he could kill him with the Shrapnel Blast in hand.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/fm5_2.jpg)
+![](https://i.ormos.uk/7c/27/7c272f517cf10e4f925712026d054bb34af3cdf5323510d57e0eabba5ba0f5fb.jpg)
 
 A Deconstruct on the Ravager gave Areliursarson fodder for the Shrapnel Blast and then he'd realised his mistake. Harle looked to make him pay as he added a Spire Golem to a menacing looking airforce.
 

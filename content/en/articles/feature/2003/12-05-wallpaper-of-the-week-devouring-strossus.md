@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is D. Alexander Gregory's **[Devouring Strossus](https://web.archive.org/web/20031205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Strossus)** from *Invasion*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_465_pic1_en.jpg)
+![](https://i.ormos.uk/70/32/7032fd0a799565399ec60d72efa010273afdf653342f6220b79381bca312a7c1.jpg)
 
 [1024x768 pixels](https://web.archive.org/web/20031205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_DevouringStrossus_1024x768.jpg)  
 [800x600 pixels](https://web.archive.org/web/20031205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_DevouringStrossus_800x600.jpg)

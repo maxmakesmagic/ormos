@@ -60,7 +60,7 @@ Moore has a fairly laid-back approach to the game and is usually easily recognis
 
 **Sam Gomersall**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm18_1.jpg)*Sam Gomersall at 2004 PT San Diego*
+![](https://i.ormos.uk/0d/1e/0d1ee919f41ea76471bfbc2bf8a13a93a7e7ebd0ec6ac3a448d364bee2a408ed.jpg)*Sam Gomersall at 2004 PT San Diego*
 
 For a long time Sam Gomersall was the only recognised English Pro. A while back he and a crew of London players formed the only real competition to the then dominant "Palace team". He then went on to exemplify the Pro player lifestyle by attending virtually every Grand Prix he could get to. This practise paid off and he was invited to the 2005 Invitational on the basis of being the most "feared draft opponent on the planet."
 
@@ -100,7 +100,7 @@ Unfortunately Martin is currently spending a few months travelling in Asia after
 
 **Stuart Wright**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/837.jpg)*Stuart Wright at 2003 PT New Orleans*
+![](https://i.ormos.uk/32/0e/320e3a7ad83da66ce8f62fbe5c208db778624777c9ee036509c9eba2bc47bbd8.jpg)*Stuart Wright at 2003 PT New Orleans*
 
 Stuart Wright is the engine behind a lot of recent English success on the Pro Tour. Another Constructed specialist he is currently reckoned to be one of the best deck builders on the planet. His breakout finish on the Pro Tour nearly came in PT New Orleans 2003 where he was leading the field up until the last few rounds. Since then he has posted a series of solid finishes on the Pro Tour and was the highest finishing English player at last year's World Championships.
 

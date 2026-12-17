@@ -53,7 +53,7 @@ render_recovery:
 ---
 "I can't believe this. First, I have to play my boyfriend, then I have to play the guy who made my deck!"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/894.jpg)
+![](https://i.ormos.uk/80/17/80172e3d8fad657f19b0e3bddb17afdb31b2798a027455567446a55b8eaa0ae2.jpg)
 
 A lot was riding on the results of this match. If he won, uber-Potato and Pro Tour staple Mike Turian would be assured a berth in the Top 8. If Liz Lempicki won, she'd have a very good shot at making the Top 8. Lempicki, currently dating Chris Benafel, hasn't put up a great result in a big event, but she certainly has the play skills to vie with the best.
 
@@ -61,7 +61,7 @@ Both players were running the blue-green-red Liquid Tempo deck: 74 out of 75 car
 
 Lempicki won the roll and played first. She drew a hand with [Squirrel Nest](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest), [Opposition](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition), [Flametongue Kavu](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu), and 4 lands that would allow her to play all of her spells. Turian mulliganed a zero-land hand, and kept a hand with four land, a [Birds of Paradise](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), and [Fire/Ice](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire%2FIce).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/892.jpg)
+![](https://i.ormos.uk/dd/bd/ddbd100073c2771fbb208534dc9d70f2d072fcbb5ab4e14c93ce79d2354aec93.jpg)
 
 Turian played a Bird on the first turn. Lempicki topdecked a [Llanowar Elves](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), which would help her play her combo a turn earlier. Turian followed up with a [Merfolk Looter](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter). Lempicki played a [Squirrel Nest](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest) on her untapped [Yavimaya Coast](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Coast). In the spirit of fair play, Turian matched her with a Nest of his own.
 
@@ -73,7 +73,7 @@ Mike Turian - Elizabeth Lempicki 1-0
 
 Lempicki: "Those early [Fire/Ice](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire%2FIce)s. How lucky!" Turian: "How lucky, indeed!"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/893.jpg)
+![](https://i.ormos.uk/6d/03/6d03f3f56dfe6f314cdd35a5aeec2457e38196f3b29024bb1162d3c139be9d82.jpg)
 
 Sadly, Game 2 was a lackluster affair. Lempicki had a hand with Islands, [Birds of Paradise](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), and many other good things, but no Forests. She played the three Islands, but failed to draw a Forest in her first 10 draws (aided by a flashbacked [Deep Analysis](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) she discarded). In the meantime, Turian took the opportunity to play out Birds, [Merfolk Looter](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter)s and play [Deep Analysis](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) five times. Two turns after Lempicki got her first Forest, Turian completely smashed her with a [Static Orb](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Static+Orb). Lempicki extended the handshake.
 

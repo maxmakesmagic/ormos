@@ -65,7 +65,7 @@ The white enchantment in the cycle shows Commodore Guff chuckling his way throug
 
 The blue one shows Bo Levar firing off a mischievous blue effect.
 
-[![Planeswalker's Mischief](http://archive.wizards.com/magic/images/mtgcom/arcana1000/PlaneswalkersMischief.jpg)](https://web.archive.org/web/20071022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Planeswalker%2527s%2BMischief) *Planeswalker's Mischief art by Pete Venters*
+[![Planeswalker's Mischief](https://i.ormos.uk/3a/96/3a96dceb0feea3d2e9cdfbd55714b4dae74d7dd6e443f9934893198f6e960202.jpg)](https://web.archive.org/web/20071022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Planeswalker%2527s%2BMischief) *Planeswalker's Mischief art by Pete Venters*
 
 ### Black: Planeswalker's Scorn
 
@@ -83,4 +83,4 @@ The red one shows the planeswalker Lord Windgrace doing fiery battle with a Phyr
 
 Finally, the green member of the cycle shows Freyalise conjuring some creature-enhancing magic.
 
-[![Planeswalker's Favor](http://archive.wizards.com/magic/images/mtgcom/arcana1000/PlaneswalkersFavor.jpg)](https://web.archive.org/web/20071022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Planeswalker%2527s%2BFavor) *Planeswalker's Favor art by Rebecca Guay*
+[![Planeswalker's Favor](https://i.ormos.uk/1c/ea/1ceab9b3e2a187d3d5bc0c1c0be907cebbe96c897dd4e47d6295da3d9ee21a30.jpg)](https://web.archive.org/web/20071022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Planeswalker%2527s%2BFavor) *Planeswalker's Favor art by Rebecca Guay*

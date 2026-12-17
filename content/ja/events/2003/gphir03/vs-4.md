@@ -389,7 +389,7 @@ render_recovery:
   - Thran Foundry
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gphir03/a932.jpg)
+![](https://i.ormos.uk/25/02/25025a9005db6fa57621caa9d8b59288c554298cbc392725efcffaecbf2cc5c4.jpg)
 
 Burn vs. Eternal Wind ( Enchantress-Combo Deck )
 
@@ -417,7 +417,7 @@ Burn vs. Eternal Wind ( Enchantress-Combo Deck )
 
 **Game 2** 
 
-![](http://www.wizards.com/sideboard/images/gphir03/a931.jpg)
+![](https://i.ormos.uk/de/a4/dea47347c809b4f2efcf680afc947d06deef0feed5dbcfe2cae8a99b262c27ce.jpg)
 
 《山》が 1 枚も無いハンドでどうしようも無い藤田は、ここでも 1 マリガンして開始。《ジャッカルの仔》や《ウルザの激怒/Urza's Rage》が有り、そこそこのハンドと言えるがこの相性差をひっくり返すにはやや物足りないか？
 

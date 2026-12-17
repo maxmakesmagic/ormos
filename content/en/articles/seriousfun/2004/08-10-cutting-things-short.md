@@ -79,7 +79,7 @@ render_recovery: []
 ---
 ## Strategies for living large
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa136_picMain_en.jpg)*[Gravebane Zombie](https://web.archive.org/web/20040810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravebane+Zombie), art by Gary Leach*
+![](https://i.ormos.uk/a0/f5/a0f5fb93daf5f417c6499e95235383aaefd0aec0b0a3fedae407f909f7586470.jpg)*[Gravebane Zombie](https://web.archive.org/web/20040810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravebane+Zombie), art by Gary Leach*
 
 As I do with many specific topics about multiplayer (e.g., emperor, three-player, etc.), I'd like to spend more than one off-theme week on the idea of large multiplayer groups. I got some good feedback from the [article two weeks ago](/en/articles/seriousfun/2004/07-27-primed-for-seven-to-eleven), so I thought I'd share an idea or two on how to get larger groups to play shorter games.
 
@@ -143,7 +143,7 @@ Seven players is, incidentally, where [Sun Droplet](https://web.archive.org/web/
 
 If you must play countermagic, play spells that have another use – [Mystic Snake](https://web.archive.org/web/20040810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake), [Exclude](https://web.archive.org/web/20040810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude), [Desertion](https://web.archive.org/web/20040810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desertion), and such. Get something for your money besides a dirty look.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa136_pic1_en.jpg)
+![](https://i.ormos.uk/4f/ee/4feef7d0550bad3038273d8eb90e8db84b72279ca3a39f5ace566789c7524acf.jpg)
 
 **6\. Mana denial is horrible form**. One goober always thinks an [Obliterate](https://web.archive.org/web/20040810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate) halfway through a complicated nine-player game is simply hilarious. In our group, we've actually had people get up and leave the table when they see that happen. I don't endorse that action myself; but I can understand the emotions behind it.
 

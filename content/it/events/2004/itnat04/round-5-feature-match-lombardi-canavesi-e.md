@@ -61,7 +61,7 @@ render_recovery:
   - Myr Enforcer
   occurrences: 5
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm9_1.jpg)
+![](https://i.ormos.uk/6a/37/6a37458a4bcd10e9690afcca0cda1c3a76a20a6f6fb9b353d7c1d741d446de68.jpg)
 
 Match estremamente interessante tra Lombardino (già Top 8 ai nazionali di 2 anni fa e Top 8 agli Europei) e CanavesOne, di cui ricordiamo uno strapitoso 8-0 al primo giorno Pro Tour (con 14° posto finale).  
  Vince il tiro del dado CanavesOne (d'ora in poi, One), ma parte male: mulligan forzato per lui (1 terra, no way).
@@ -120,7 +120,7 @@ Marco Lombardi-Emanuele Canavesi: 1-1
 
 Terzo game
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm9_2.jpg)
+![](https://i.ormos.uk/18/a7/18a72cd38d94be591a0b9beaf8217c5c94c763a59078eb6be0217daa04c75ec0.jpg)
 
 Marco: foresta e passa.  
  One: Foresta e Ninnolo del Viaggiatore.  

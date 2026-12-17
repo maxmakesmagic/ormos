@@ -44,7 +44,7 @@ archive_source:
   sha256: c4edb212dd38c72f60b3191c8bdf8b7a6a71eead23c38321da6baa5ee329fd34
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a937.jpg)*Paulo Cardona*
+![](https://i.ormos.uk/74/48/744857513a3065f669cf1ef100e660f3c2516d9ea8888ede3c446ab08074be00.jpg)*Paulo Cardona*
 
 While not many have heard the name Paulo Cardona outside of Portugal, he is much respected within the national Magic community as a solid player and innovative metagamer. This Grand Prix he was touting a version of Miracle Gro which included Skyfolk, Werebears, Swords to Plowshares, but no Enforcers.
 
@@ -94,7 +94,7 @@ Ben played a Flood Plains and passed the turn, showing me his hand his draw was 
 
 Paulo Land Granted revealing his hand twice, but instead of making a creature, held back to try and Annul an Oath or a Keg.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a939.jpg)*Ben Ronaldson*
+![](https://i.ormos.uk/0b/e5/0be5c95f10cc2aca1cc6ddc3aa3774da8f6f637e6da92717d0c4c0d1d081ace7.jpg)*Ben Ronaldson*
 
 Ben simply played a land and passed once again.
 

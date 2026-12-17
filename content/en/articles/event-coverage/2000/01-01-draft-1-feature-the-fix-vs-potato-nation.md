@@ -48,7 +48,7 @@ render_recovery: []
 
 *   [View the Match](https://web.archive.org/web/20000101000000/http://archive.wizards.com/eventarticle.asp?event=PTNY0001&name=921fm7)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/754.jpg)
+![](https://i.ormos.uk/7b/66/7b6605922506f60675a015d791046f8f9b36622d83a3090596caff79369f1e24.jpg)
 
 It was early Saturday morning when thirty-two teams fortunate enough to make Day 2 gathered at the Madison Square Garden to play five rounds of Team Rochester Draft to determine the Top 4 teams. 
 
@@ -66,7 +66,7 @@ Over the first few picks both teams carefully maneuvered trying to set up favora
 
 Turian opened a second pack and was perfectly happy to snatch a Crooked Scales. Gary grabbed a Horned Troll, choosing it over Vine Trellis. Maher drafted a Gush and Williams took Cho-Manno's Blessing. Johns took Vine Trellis, preparing for a green on green battle. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/753.jpg)
+![](https://i.ormos.uk/fe/de/fedea696593ce228da7a2da56c02d2239ea8bae380ec1f84707ffc37c04224ec.jpg)
 
 The next pair of packs featured no bombs but allowed each player to solidify their colors. Despite Wise drafting a Bog Smugglers, Maher did not hesitate to pick a Vendetta in the following pack. Wise had a chance at a second Bog Smuggler in the same pack. That would either force Maher to abandon the Vendetta and end up sharing a color with one of his teammates, or face a pretty grim matchup against two unblockable and potentially searchable creatures. Wise miscommunicated with his teammates and ended up counterdrafting a Crossbow Infantry instead. 
 

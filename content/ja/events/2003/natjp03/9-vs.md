@@ -589,7 +589,7 @@ render_recovery:
   - Mana Short
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/natjp03/a961.jpg)日本選手権最後のリミテッドラウンド。
+![](https://i.ormos.uk/aa/b7/aab7a0f5515f87e11fa61f2c29c8fefe4f64431267b6b124cacc66d2163a2413.jpg)日本選手権最後のリミテッドラウンド。
 
   
 真木は本選手権で 2 度目のヒューチャーリング。前回は東野との戦いで引き分けそうになるが、引き分けるとお互いスタンダードが厳しくなる為、東野の投了により勝利を得ている  

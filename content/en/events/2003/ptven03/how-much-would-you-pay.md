@@ -88,11 +88,11 @@ In Block, those barriers are removed, and whole new vistas are opened. The key i
 
 Players were willing to plunk down six for Wrath without even batting an eyelash. They even scored the double-edged functionality of Purify, and cycling to let it act as point removal with a Lightning Rift in play. Still, six mana is a lot, coming a full two turns later that the original board sweeper. All the dangerous decks are packing acceleration, so getting there can be a struggle. It starts to look even costlier when you realize that Destroy All Monsters really is just that. Silvos, Rogue Elemental laughs and readies an eight-point rejoinder. 
 
-**Wirewood Elf**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+**Wirewood Elf**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 What am I bid on the lowly Llanowar Elf? In an environment with overall inflated costs, good mana acceleration also must come at a premium. Frankly, the players escaped this one with their shirt. They'd probably have gone down to an 0/1 with an upkeep of "Pay one life". The extra cost doesn't really matter considering that the spells you really want to play all start at four and not three.
 
-**Explosive Vegetation**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+**Explosive Vegetation**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 You want Rampant Growth? We'll give you two, but you have to buy both. The on-switch for many of the best decks, The Vegetables aren't even limited to acceleration. Kai Budde is running a four-color concoction that "splashes" Akroma's Vengeance. It's a spell that lets you play with the best spells, but it's not like it could cost any more. At five mana it'd let you have eight on your sixth turn. Not really worth dancing in the streets. Not like turn four Silvos.
 
@@ -102,11 +102,11 @@ You want Rampant Growth? We'll give you two, but you have to buy both. The on-sw
 
 Exalted Angel getting you down? Silvos regenerating just a little too much? Need an instant-speed answer to the Rorix that's going to steal the game? Players are in such dire need of Terror-effects that they've gone all the way to five mana, ignoring the second clause of the spell entirely. Smother's stock drops significantly when the big boys come out to play.
 
-**Complicate**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+**Complicate**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Force Spike? Fresh out. Force Void on the other hand, that you can have in abundance. We're giving them away! We'll even throw in a slightly used Mana Leak. Another consequence of the emphasis on big, splashy effects, Complicate is a very timely answer to Explosive Vegetation. It also manages to catch a Pit Fighter here and there, and when you're countering something that big, who cares if you get to draw a card or not?
 
-**Skirk Fire Marshal**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+**Skirk Fire Marshal**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Protection from Red? Oh, interested in the Goblin mirror-match, are you? Strange as may sound, the Swedes have all placed their stock in the five-mana ogre. With Goblin Burrows he's an almost-unanswerable four or even six damage a turn. He can also play a mean defensive game. Activating his ability is not on the agenda.
 

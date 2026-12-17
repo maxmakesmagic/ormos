@@ -439,7 +439,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/R15%20Thomas.jpg"><br><i>Thomas Gundersen</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ff/56/ff56417f1c952baabecf6c6b8755e486d08462adc07734a8aed2aeb269e09cfc.jpg"><br><i>Thomas Gundersen</i></td></tr></tbody></table>
 
 Round 14、北山は最後にこうつぶやいた。
 
@@ -475,7 +475,7 @@ Round 14、北山は最後にこうつぶやいた。
 
 サイドボーディングで、津村は大澤 拓也の「緑相手には、《嵐雲のジン/Stormcloud Djinn》より《ゴルゴンの世捨て/Gorgon Recluse》の方が強い」というアドバイスを思い出し、カードを入れ替えた。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/R%2015%20Tsumura.jpg"><br><i>津村 健志</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/82/4b/824b6d8c14198dec8f7d4df7ebad4c917c2f02fb8d2f546bc7628b91f61fefa7.jpg"><br><i>津村 健志</i></td></tr></tbody></table>
 
 ### Game 2
 
@@ -489,7 +489,7 @@ Round 14、北山は最後にこうつぶやいた。
 
 **津村　1-1　Thomas**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/R15%20Attack.jpg"><br><i>白熱する攻防</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a9/e3/a9e3beb60d348607d8d069a74ddb06b52a8fd8322a4031980723079d4128fdef.jpg"><br><i>白熱する攻防</i></td></tr></tbody></table>
 
 ### Game 3
 

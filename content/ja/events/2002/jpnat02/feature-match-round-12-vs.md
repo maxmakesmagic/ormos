@@ -448,7 +448,7 @@ TOP 8 への門を開く最後の戦い･･････になるはずだっ�
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpnat02/922.jpg)
+![](https://i.ormos.uk/35/70/3570a034965fae236491b07f12d6e406757e2435aef7a4a02de915e35384c5dd.jpg)
 
 先行の阿部は少々悩むもののスタート。そのまま 1 ターン目に《日を浴びるルートワラ/Basking Rootwalla》をキャストする。何の不足かと思えるのだが、その内容は平林の《のぞき見/Peek》で明らかに。
 
@@ -470,7 +470,7 @@ TOP 8 への門を開く最後の戦い･･････になるはずだっ�
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/jpnat02/921.jpg)
+![](https://i.ormos.uk/96/06/9606700221968ec19345daed3265a076c496257b02cf563805586e55c62a3435.jpg)
 
 阿部は初手を悩む。《日を浴びるルートワラ》と《野生の雑種犬/Wild Mongrel》があるものの森 1 枚。
 

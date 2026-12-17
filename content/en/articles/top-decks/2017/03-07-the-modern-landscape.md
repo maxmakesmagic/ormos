@@ -339,7 +339,7 @@ Much like [Death's Shadow](https://web.archive.org/web/20170307000000/http://gat
 
 # Affinity
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20170307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20170307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
 <section class="archive-deck" data-deck id="affinity__jon_stern__gp_vancouver_top_">
 <h2>Affinity – Jon Stern – GP Vancouver Top 8</h2>
@@ -439,7 +439,7 @@ As much as I love [Cryptic Command](https://web.archive.org/web/20170307000000/h
 
 **Merfolk**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+Atlantis)](https://web.archive.org/web/20170307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
+[![](https://i.ormos.uk/7d/2f/7d2f52a185898e1ccf20f0163fc795fef2d5330ac6137856f0c89ffc0c49110f.jpg)](https://web.archive.org/web/20170307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
 
 Despite making the finals of GP Vancouver, I think Merfolk is a fishy choice right now. It's very weak to [Death's Shadow](https://web.archive.org/web/20170307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) and Affinity, both of which I expect to be heavily played. It's a great deck against control and combo, but those don't appear to be where the metagame is at.
 

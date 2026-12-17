@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat02/936.jpg)
+![](https://i.ormos.uk/85/96/8596459a3fc7b5b89b228372a6d1f39507798a2a50fbabde32fb3145ae70d304.jpg)
 
 <table><tbody><tr><td> </td><td>Akira AsaharaW</td><td>Yuusuke Wakisaka</td><td> </td></tr><tr><td>Shinsuke Hayashi</td><td> </td><td> </td><td>Katsuhiro Mori</td></tr><tr><td>Yuusuke Sasaki</td><td> </td><td> </td><td><b>Kazuyuki Momose</b></td></tr><tr><td> </td><td>Tsuyoshi Ikeda</td><td>Noriaki Masui</td><td> </td></tr></tbody></table>
 

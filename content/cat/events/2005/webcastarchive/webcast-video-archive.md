@@ -53,7 +53,7 @@ All video files are either Windows Media Player (WMP) or Quicktime (QT).
 
 *   Download Quicktime: [http://www.apple.com/quicktime/download/](http://www.apple.com/quicktime/download/)
 
-![](http://www.wizards.com/sideboard/images/EN2005season.jpg)
+![](https://i.ormos.uk/55/e2/55e2bf89e790ada82c42520fb762d3e6b92850aec5b77c646a03e63e49f47ef1.jpg)
 
 [**Pro Tour-Atlanta**](/en/events/2005/ptatl05/nova-burns-brightest-in-atlanta) (March 11-13, 2005)
 
@@ -111,7 +111,7 @@ Daily Wrap-ups (WMP): [Day 3](http://webcast.wizards.com/05nagoya/day_3/day_3_wr
 
 Daily Wrap-ups (WMP): [Day 1](https://media.ormos.uk/32/52/32525575132a1ca19fa65796097892677ebe69718bc4549cc10b44b423a11ab1.mp4) (5.5 MB) | [Day 2](https://media.ormos.uk/b8/25/b825e3319c936c8b32885eb5e6456dd1f96221b2ceee2d442e6c0f85c823fcb0.mp4) (4.1 MB) | [Day 3](http://webcast.wizards.com/04columbus/day3/finals_wrap.zip) (5.3 MB)
 
-![](http://www.wizards.com/sideboard/images/EN2003_2004season.jpg)
+![](https://i.ormos.uk/74/76/7476590616d0384dd9ebac0e7bc921eab66e5e540f50367e9d3dd60a0c0dacca.jpg)
 
 [**World Championships**](/en/events/2004/worlds04/nuijten-nassif-dominate-worlds) (San Francisco, Sept. 1-5, 2004)
 

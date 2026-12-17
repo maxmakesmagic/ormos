@@ -44,7 +44,7 @@ archive_source:
   sha256: a4dc6da4b1276ee5cc0136a24745c32ff4db152d92f9ab0a8f80b252af03c59c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/573.jpg)*Justin Gary*
+![](https://i.ormos.uk/f8/47/f8470aff9f4121f0363cc360c63ddcef0b393593fed868e53e9d5316b19227d8.jpg)*Justin Gary*
 
 The animated Justin Gary was downright kooky. He was, by his own admission, "flying high" off an energy drink. It showed. He moved about so much that he seemed to be two men. Benedikt Klauser was almost certainly one man. He wore the same relaxed attitude he had in the days early rounds.
 
@@ -66,7 +66,7 @@ Klauser untapped and Probed with kicker, discarding two lands. Gary's choice was
 
 Klauser made a Weaver of his own and Gary held back. Klauser Fact or Fictioned into a Drake and two lands. He sent his Weaver for damage, Gary was unwilling to trade, and made the Drake. Gary Demised it at end of turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/574.jpg)*Benedikt Klauser vs. Justin Gary*
+![](https://i.ormos.uk/21/fa/21fa4736900f23ef2006d529d4a456600decd794f1bca3a5c73d41f52760f12e.jpg)*Benedikt Klauser vs. Justin Gary*
 
 Gary couldn't take the suspense any more. He used his Acolyte on both his creatures, destroying his own Sleeper's Robe but forcing through three more. Klauser Recovered a Tower Drake and cast it. Then he tapped out for Ravenous Rats.
 
@@ -84,7 +84,7 @@ Klauser Probed without kicker, desperate at ten life to find an answer to Gary's
 
 Gary Opted into Obsidian Acolyte and played it, but Klauser was ready with Prohibit. Both players added creatures to the board. Suddenly, Klauser went on the offensive, sending with his Harpy. Gary let it through. Klauser bounced the Harpy and replayed it, gating out the Rats and replaying them as well. The end result was an untapped Harpy.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/572.jpg)*Benedikt Klauser*
+![](https://i.ormos.uk/b3/f7/b3f7759f77edb195ca937ea5014fc887a9510502c51afc266a9825aa0279ed34.jpg)*Benedikt Klauser*
 
 He tried the trick again on his next turn and Gary tried to Demise his Drake. Klauser had Spite at the ready. The ground muddled with a Vodalian Zombie and Bloodstock for Gary, and a Snidd and Nightscape Familiar for Klauser.
 

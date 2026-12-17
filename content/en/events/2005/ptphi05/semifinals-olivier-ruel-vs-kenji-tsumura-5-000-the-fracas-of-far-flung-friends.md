@@ -360,7 +360,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptphi05/sf2_ruel.jpg"><br><i>A hat makes a man.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a1/ad/a1adac37ab82491200e1c11cfa0773089dd1ba6e9ffc8ddd6a9200a4ab14414f.jpg"><br><i>A hat makes a man.</i></td></tr></tbody></table>
 
 Kenji Tsumura and Olivier Ruel have been jockeying for control of the silly pink hat all weekend long. If Jeroen Remie is an honorary American, Ruel has to be an honorary Japanese. He got to know Kenji while he was on his Asian jaunt that took him from Grand Prix to Prerelease to Pro Tour-Nagoya earlier this year. 
 
@@ -374,7 +374,7 @@ Tsumura acceded to Olivier and they prepared to play. Apparently Olivier did not
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptphi05/sf2_1.jpg"><br><i>Olivier didn't have a good reason to look so relaxed.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e3/19/e3195f611f4ae59991472e0ffa5d7b5cbb65492a18cc7d28e6550364a8cef160.jpg"><br><i>Olivier didn't have a good reason to look so relaxed.</i></td></tr></tbody></table>
 
 If anyone has any doubts about the power of Sensei's Divining Top in this format, you only need to watch Olivier pleading with his deck to deliver him one in his opening set of seven. He seemed inclined to draw but he flashed his Top and decided to play it out, "I have the Top, I have the lands…keep."
 
@@ -450,7 +450,7 @@ Olivier went straight to five and played Meloku. Kenji made a Sakura-Tribe Elder
 
 Ruel went all in on his Meloku during the end of Kenji's turn and he was Time Stopped during his upkeep. Kenji untapped and activated his top. The third card down was Final Judgment. He flipped the Top and made Oli utter what I can only assume were French swear words. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptphi05/sf2_tsumura.jpg"><br><i>Tsumura made relatively quick work of his friend.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8e/96/8e96688b69de5aec2f07fd1bdd83b54e905593beba0cdabb9105c0150e24cdc6.jpg"><br><i>Tsumura made relatively quick work of his friend.</i></td></tr></tbody></table>
 
 Olivier had gone down to one land with his Meloku tokens and he tried to rebuild before Nezumi Graverobber and Hana Kami could beat down for those final four points of damage. His Kodama's Reach left him one mana shy of being able to cast either Yosei or Final Judgment, and he was suddenly knocked out in three convoluted games. 
 

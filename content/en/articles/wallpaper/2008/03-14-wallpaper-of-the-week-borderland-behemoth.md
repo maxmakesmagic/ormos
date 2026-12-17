@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Jesper Ejsing's **[Borderland Behemoth](https://web.archive.org/web/20080314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Behemoth)** from the *Morningtide* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1547_pic1_en.jpg)
+![](https://i.ormos.uk/6b/64/6b64a5a69c74e21576e3b8e9e5b761aeee69fc8fbeab38b9770eb19cc1b1bc21.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BorderlandBehemoth_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BorderlandBehemoth_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BorderlandBehemoth_800x600.jpg)
 
-![Borderland Behemoth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Borderland+Behemoth)
+![Borderland Behemoth](https://i.ormos.uk/ea/6d/ea6dcefdbaec574cb679c222a5a5e1cea61789232aee50f407345155450fa700.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080314000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

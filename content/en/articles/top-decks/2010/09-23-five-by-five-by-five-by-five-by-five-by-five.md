@@ -176,7 +176,7 @@ I am guessing Halt Order will *not* be a unanimous four-of main deck, but will s
 
 This card might not initially look like much, but I will call your attention to two things: 1) it's an instant, and 2) any time you can proliferate for more than one counter with a single move, you are probably getting ahead in mana. At some point you can be getting like four counters (maybe some even on planeswalkers, and maybe right before some sick Ultimate); at that point the progress is going to seem very real / appreciable, "steady" or no. Sleeper hit of the set.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage)
+[![](https://i.ormos.uk/f8/f4/f8f49a2e62b218f2a8d051b8f97ceb329c67266fc719fe8b3b002d8adddec601.jpg)](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage)
 
   
 

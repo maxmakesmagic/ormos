@@ -79,7 +79,7 @@ But first, our cast of characters:
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg) SPS:** That's a me! *Magic Origins*'s lead developer
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_markglobus.jpg) MJG:** Mark Globus, game design architect
+**![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg) MJG:** Mark Globus, game design architect
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg) AF:** Aaron Forsythe, the big boss man
 
@@ -87,7 +87,7 @@ But first, our cast of characters:
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_danemmons.jpg) DE**: Dan Emmons, former designer
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg) AP**: Adam Prosak, developer
+**![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) AP**: Adam Prosak, developer
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_timaten.jpg) TJA**: Tim Aten, editor
 
@@ -101,13 +101,13 @@ But first, our cast of characters:
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg) DH**: David Humpherys, development manager
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_monsjohnson.jpg) MJJ**: Mons Johnson, duel masters development manager
+**![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ**: Mons Johnson, duel masters development manager
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg) GSV**: Gavin Verhey, Reconstructed columnist and designer
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_matttabak.jpg) Tabak**: Matt Tabak Rules manager and *Magic Origins* lead editor
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_dellaugel.jpg) DEL**: Del Laugel, lead editor and manager
+**![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg) DEL**: Del Laugel, lead editor and manager
 
 **![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_tomlapille.jpg) TML**: Tom LaPille, former developer
 
@@ -163,7 +163,7 @@ This was the first reprint with scry I put in the set. I had been toying with tr
 
 **Goblin Piledriver**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Piledriver)](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver)
+[![](https://i.ormos.uk/3d/d7/3dd7daa8697cceef7ad8cd53314e19817cc1c8a7c447665ab0f4d423740c45ff.jpg)](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver)
 
 SPS 2/24; Trying this out. May be the only protection card in the set, if it makes it to print. Could also reprint removing pro-blue. Probably does very good things for Modern, though.
 

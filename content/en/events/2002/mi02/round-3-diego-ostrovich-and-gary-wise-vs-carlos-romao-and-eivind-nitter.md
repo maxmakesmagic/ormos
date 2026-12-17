@@ -80,7 +80,7 @@ If anyone's having fun at this Invitational, it's these four. Wise has enough en
 
 Ostrovich double-mulliganed to start, and Wise was off to a sluggish start that lacked mountains. Things went downhill from there. Romao had Smother for Wise's first morph, and Nitter started Wellwishing. Ostrovich had a Battlefield Medic, but Romao got in with Skirk Commando and polished it off. Wise tried to tap out for Snarling Undorak and Nitter had a cycled Complicate to stop it. Then he added Symbiotic Elf.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/949.jpg">&#10;            <img src="https://i.ormos.uk/b5/76/b576b8a1a9d7e31da125518d1e63e18c39503e496132e1b81745ac8d101b4acd.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/8d/24/8d245aaccf05fc53231956dc10dccd96bd38e14d4cbb56edabe361e51dabd82e.jpg">&#10;            <img src="https://i.ormos.uk/b5/76/b576b8a1a9d7e31da125518d1e63e18c39503e496132e1b81745ac8d101b4acd.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Going into Ostrovich's turn, his opponents were up three cards, as well as having three creatures in play to none for him and Wise. Things were not looking good.
 

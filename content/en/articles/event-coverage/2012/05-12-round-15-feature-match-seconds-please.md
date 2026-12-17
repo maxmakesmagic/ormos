@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm14)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm14)
 
   
 [Josh Cho  
@@ -66,7 +66,7 @@ Denniz Rachid
 Naoki Shimizu  
 (Wolves and Angels)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm16)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm16)
 
   
 [Stanislav Cifka  
@@ -79,7 +79,7 @@ While Naoki Shimizu may not have a particularly high profile outside of Japan, t
 
 Shimizu's opponent for this round is another player on the verge of international stardom: Pro Tour *Dark Ascension* Top 8 competitor Denniz Rachid.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r15_rachid_vs_shimizu.jpg)
+![](https://i.ormos.uk/a1/de/a1de066f5baca37851abb28e5e00004bd3060041f73b8a0181c47023f0260ddb.jpg)
 
 *Denniz Rachid and Naoki Shimizu are both hoping to add a second Pro Tour Top 8 to their resumes.* 
 
@@ -89,7 +89,7 @@ Rachid mulliganed to six before opening on [Champion of the Parish](https://web.
 
 Shimizu had a [Borderland Ranger](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger) and a [Huntmaster of the Fells](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) for defense, but Rachid's start was so fast that he had to start chump blocking early, and he soon found himself at 1 life with only a [Huntmaster of the Fells](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) and lands.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r15_shimizu.jpg)
+![](https://i.ormos.uk/ae/01/ae01c38f5cfafe24546c19efd0050bd6d9e1869fbf9f7e76c9a22239afaf8e5e.jpg)
 
 *At a dangerous 1 life, Shimizu needs to tread carefully.* 
 
@@ -111,7 +111,7 @@ Shimizu got off to a good start with [Avacyn's Pilgrim](https://web.archive.org/
 
 At this point, the players were at something of a stalemate.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r15_rachid.jpg)
+![](https://i.ormos.uk/d1/80/d180a1be5be0edff9e979a51a860c07dbd71781397de0e375a4b3886944b63b1.jpg)
 
 *Rachid is one win away from locking up his second straight Pro Tour Top 8.* 
 

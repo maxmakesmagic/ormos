@@ -44,7 +44,7 @@ archive_source:
   sha256: a9c9e1bc9b2e927b30023570ac87c260cf2d1aae0dca2b1f20e4760c376dc9b9
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnice02/a804.jpg)
+![](https://i.ormos.uk/64/3e/643e645d4b6820610d5ab619908c2b3ea3cc95c407bf5100c59bd7dd9b544192.jpg)
 
 Where to start... How about Kai?
 

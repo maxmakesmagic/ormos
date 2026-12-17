@@ -47,7 +47,7 @@ render_recovery:
 ---
 *By Brian Hacker*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/342.JPG)
+![](https://i.ormos.uk/43/97/4397c3afad557d020a76f7a3fe6e0bc4b514e2cae922d81b294499ec9fc52f64.jpg)
 
 Noah made waves at European Championships by boasting a perfect 6-0 record after day one of the swiss. The idea of Boeken going undefeated isn't unreasonable considering that the first day was draft, but Boeken also went 4-2 on day 2 to make the final 8. � I felt confident. Even after losing 2 in a row, I felt confident. It wasn't like how I felt went I went 8-1 at the first Chicago PT. That was one of my first pro tours and I was a different player then. � He had to feel good after being a perfect 9-0 after 9 rounds, but a little bit of disaster fell at the tenth round. � Well, I needed only a point to make the top of 8. I didn't want to draw with Joost Winter, I knew that the first seed makes more and I had a good match-up (Stompy vs. Blue.) So we played, and while I almost always beat him, he got me despite taking a mulligan. � He and Winter are friends though, and he was pleased when Winter made the top 8 although he's hoping to play him. � I want any of the Blue players. I get a little scared against Replenish but I think I can beat them too. I tested some against Angry Hermit and I won, so I'm not afraid of anyone. � 
 

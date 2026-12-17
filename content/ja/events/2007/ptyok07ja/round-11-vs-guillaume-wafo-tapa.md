@@ -189,7 +189,7 @@ render_recovery:
   - Draining Whelk
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R11_Wafo.jpg">&#10;      <i>ギヨム・ワーフォタパ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/db/b1/dbb12cf42ceb64ce29e53daed996f837d4c36a5c64acc6de2d7e325dcbe368a6.jpg">&#10;      <i>ギヨム・ワーフォタパ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 プロツアー横浜の日本勢のデッキを語る上で、青黒コントロールは欠かすことができないだろう。また、日本勢に限らず、特に今大会の２日目のメタゲームは右を向いても左を向いても青黒、といった様相を呈している。
 
@@ -207,7 +207,7 @@ render_recovery:
 
 Wafo-Tapaの青黒コントロールは通常メインボードではエンチャントを破壊することはできない。そのためWafo-Tapaは《ヨーグモスの墳墓、アーボーグ/Urborg, Tomb of Yawgmoth》《堕落の触手/Tendrils of Corruption》によって時間を稼ぐプランに入る。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R11_Saito.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/67/40/674076ac33b3dec388b3b499b69be9fe77dd1126832a9445d646a0e6407ea7ae.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 《入念な考慮/Careful Consideration》によって《堕落の触手》を手にしたWafo-Tapaは、斉藤が《嵐の束縛》を起動するためタップアウトしたところでそれを《巻物の大魔術師》にキャストし、６点のライフを得る。斉藤としては当然常に２マナを構えた状態で動きたいところではあったが、如何せん3枚で土地が止まってしまっていたため仕方がないといったところ。
 
@@ -230,7 +230,7 @@ Wafo-Tapaは単体除去を引けておらず、長考の末《永劫の年代�
 
 なんとかして斉藤は《堕落の触手》を手にされる前に決着をつけなければならない。《嵐の束縛》を起動して残りが5になったWafo-Tapaは8マナに到達し、斉藤のターンでついに《神秘の指導》をキャストする。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R11_Saito2.jpg">&#10;      <i>斉藤 vs. ワーフォタパ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/0d/02/0d027044f75a8fbfe6ea81b2b50f4ae7caec55b2dce0789cec19d67c629835ed.jpg">&#10;      <i>斉藤 vs. ワーフォタパ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 斉藤の弾丸である手札は２枚。あと１点足りない。とりあえず《嵐の束縛》起動によって残り３。少考の後Wafo-Tapaは《堕落の触手》をタップアウトで自分の《永劫の年代史家》へ。
 

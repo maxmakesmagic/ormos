@@ -423,7 +423,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptkob04/r14fm1_1.jpg)
+![](https://i.ormos.uk/e3/04/e304fd995404bdb1909565a12049bd1b60e9419facd8eb233920725097fc29fd.jpg)
 
 As Ben and Raphael shuffled up for Round Fourteen of this grueling Pro Tour, another tournament was just beginning: the Kobe Beef Standard tournament, where the top four players would receive coupons for a free Kobe Beef dinner. A number of pros who had missed day two were spotted trying their luck. Antoine Ruel was playing a bastardized White control deck that had main deck Circle of Protection: Red and Viridian Shaman. Osyp Lebedowicz built the "Affinity deck he wished he'd played in the Pro Tour", a Black/Red version with Arcbound Stingers instead of Somber Hoverguards.
 

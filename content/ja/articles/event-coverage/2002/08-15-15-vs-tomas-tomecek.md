@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a745.jpg)*スロバキア王者 Tomecek を迎え撃つ池田剛*　ここしばらく、フューチャーマッチエリアで日本人プレイヤーをみかけることがなくなっていた。そう、全体的に日本勢は低迷していたわけなのだ。しかし、Top 8 を見据えた星勘定がはじまろうかというこの 15 回戦に、とうとう池田剛がフューチャーマッチへと招待されることとなった。そう、絶壁を這い上がってきたのだ。
+![](https://i.ormos.uk/ae/16/ae1641b2294c04826c8e26719762108f3a0277e0d510c76d469faa82090b0897.jpg)*スロバキア王者 Tomecek を迎え撃つ池田剛*　ここしばらく、フューチャーマッチエリアで日本人プレイヤーをみかけることがなくなっていた。そう、全体的に日本勢は低迷していたわけなのだ。しかし、Top 8 を見据えた星勘定がはじまろうかというこの 15 回戦に、とうとう池田剛がフューチャーマッチへと招待されることとなった。そう、絶壁を這い上がってきたのだ。
 
 初日スタンダードでは2-4と出遅れてしまった池田剛。しかし、続く二日目にはまさかの6連勝を果たして猛追。ブロック構築に入ってからも現在のところ2連勝で、じわりじわりと順位をあげてきているのである。いつの間にやら日本勢首位となっていた池田には、それこそ奇跡のメークドラマに期待したいところだ。オデッセイブロック構築は彼と相性のいいフォーマットであり、今シーズンのプロツアー大阪でも日本勢最上位となる 14 位入賞を果たしているという実績がある。大阪と同様に黒コントロールデッキをセレクトした池田、果たしてどのような試合を見せてくれるのだろうか?
 
@@ -59,7 +59,7 @@ render_recovery:
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a744.jpg)*PT大阪日本勢最高位、池田剛*Tomecek が青緑のお手本のようなまわりを見せる。まず、開幕ターンに《入念な研究/Careful Study》。ここで要求される 2 枚のディスカードからマッドネスでの《日を浴びるルートワラ/Basking Rootwalla》をプレイし、さらに《不可思議/Wonder》をディスカードと...完璧なスタート。続くターンにも《物静かな思索/Quiet Speculation》から《ワームの咆哮/Roar of the Wurm》2 枚と《綿密な分析/Deep Analysis》を墓地に仕込んだのだった。
+![](https://i.ormos.uk/a7/0f/a70fded75f4616c882c046761cd9e529326ba98a6278afb0478f089a5816dfef.jpg)*PT大阪日本勢最高位、池田剛*Tomecek が青緑のお手本のようなまわりを見せる。まず、開幕ターンに《入念な研究/Careful Study》。ここで要求される 2 枚のディスカードからマッドネスでの《日を浴びるルートワラ/Basking Rootwalla》をプレイし、さらに《不可思議/Wonder》をディスカードと...完璧なスタート。続くターンにも《物静かな思索/Quiet Speculation》から《ワームの咆哮/Roar of the Wurm》2 枚と《綿密な分析/Deep Analysis》を墓地に仕込んだのだった。
 
 　「...おいおいおい、ゴッドさんですかぃ」と、愚痴りつつ池田は防戦一方。《日を浴びるルートワラ/Basking Rootwalla》を《チェイナーの布告/Chainer's Edict》したものの、《精神ヘドロ/Mind Sludge》が《堂々巡り/Circular Logic》されてしまい、そこに《野生の雑種犬/Wild Mongrel》と 6/6 ワーム・トークンが襲いかかる。
 
@@ -69,7 +69,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a746.jpg)*2002 年度スロバキア王者、Tomas Tomecek*　なんとかここで巻き返したい池田だったのだが...結論から言ってしまえば、またしても《もぎとり/Mutilate》を引けずじまい。2 枚の《催眠の悪鬼/Mesmeric Fiend》などでなんとか時間稼ぎをしようと試みたのだが、Tomecek の有効牌はひたすらライブラリートップから。
+![](https://i.ormos.uk/86/9a/869af22ef79d021e0b4ef4a403075d3db9b7f5c9183ec7b8922c9449d2455d0c.jpg)*2002 年度スロバキア王者、Tomas Tomecek*　なんとかここで巻き返したい池田だったのだが...結論から言ってしまえば、またしても《もぎとり/Mutilate》を引けずじまい。2 枚の《催眠の悪鬼/Mesmeric Fiend》などでなんとか時間稼ぎをしようと試みたのだが、Tomecek の有効牌はひたすらライブラリートップから。
 
 　かくて、《尊大なワーム/Arrogant Wurm》をはじめとした有効牌を連続トップデッキしてみせた Tomas Tomecek、あわせて 10 数分程度で池田を料理してみせたのだった。
 

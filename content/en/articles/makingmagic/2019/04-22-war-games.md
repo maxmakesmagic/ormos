@@ -200,7 +200,7 @@ During *Unstable* design, I went to the Creative team and said, "I'm interested 
 
 While designing Fblthp, the card we used as inspiration was Norin, the Wary from *Time Spiral*.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Norin+the+Wary)](https://web.archive.org/web/20190422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norin+the+Wary)
+[![](https://i.ormos.uk/93/f0/93f0d7915a9a4a7c9525d2bc4624ea5df9725a6c2875eafb9d8fa0f444a7cad8.jpg)](https://web.archive.org/web/20190422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norin+the+Wary)
 
 Norin was also a legendary creature designed from flavor text and like Fblthp, he wanted nothing to do with being an adventurer. We liked the idea that Fblthp would often get lost rather than die. Obviously, he was mono-blue as he's a Homunculus. We gave him a triggered ability that shuffled him into your library (him getting lost) whenever he was targeted by a spell, thus making him hard to kill. We made him a cantrip creature so that you wouldn't lose any card advantage with him. The extra card-drawing condition was created as a build-around feature that allowed players to see if they could make a Fblthp deck, one that often gets him lost in the library and then goes and fetches him. I hope the Fblthp fans have fun playing him.
 

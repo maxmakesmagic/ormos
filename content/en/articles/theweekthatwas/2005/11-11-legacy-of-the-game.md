@@ -89,7 +89,7 @@ The synergy between cards old and new will be part of the fun this weekend. The 
 
 One of the players in attendance will be Chris Pikula, who has been rabid about the Legacy format since this Grand Prix was announced. Chris works with many a **Magic** player and apparently much of his workday has been dedicated to poring over any and all available lists and results for the Legacy format. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/852.jpg)*Pikula has been working overtime to prep for Philly.*
+![](https://i.ormos.uk/39/50/39502b8a0fc8f84e9e450f138e0284504645473e03177496ed5d76e3d9d23d5a.jpg)*Pikula has been working overtime to prep for Philly.*
 
 Chris, who has three Pro Tour Top 8s to his credit as well as three Grand Prix Top 8 finishes, has never quite retired, but appears more interested in **Magic** than he has in some time. The only times he has played in the last couple of years has been when there was a Limited event – and generally Team Limited at that. I spoke with Chris about his newfound passion for the game, the Hall of Fame, and his plans for the weekend. 
 

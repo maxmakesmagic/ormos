@@ -53,7 +53,7 @@ archive_source:
   sha256: abb5e47b85dd4b3a135857433b314b8299b44cf0f363b631c9abe383c4c2461e
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/natjp03/a994.jpg)
+![](https://i.ormos.uk/85/50/8550da4b5682e6821b909e2eb198b9e9d0444716bd39def5a223c2324bb9acc6.jpg)
 
 Masashiro Kuroda has a lot going for him lately. He won the Team Masters back in Venice which made him $20,000 richer, and today he’s playing in Japanese Nationals in his home city of Tokyo. Kuroda was a member of the Japanese National team back in 1999, and is looking to come to Berlin representing his country once again. So far, he’s on track, with a perfect record of 3-0. This should come as no surprise since Kuroda is considered a Constructed specialist, but it will be interesting to see how he finishes up the day after the draft rounds. This is not to say that Kuroda is a slouch at Limited either, as he is a strong player all around. 
 

@@ -85,13 +85,13 @@ Even the most simplistic of games have specific rules that must be followed to p
 
 To say that **Magic** is complicated may be an understatement. I recall reading the instruction booklet my friend had from a *Mirage* Starter Deck. It took some time and trial, and a lot of error, but we felt we were playing the game correctly. Of course, some friends at school took offense to the way we were playing as they interpreted things slightly differently. It ultimately turned out we were all wrong—let me tell you from firsthand experience that *Sixth Edition* was amazingly easy to understand when the rules change occurred (and made the ***Magic** 2010* changes look minor).
 
-![](http://wizards.com//mtg/images/daily/sf/sf96_logos.jpg)  
+![](https://i.ormos.uk/8f/fc/8ffc7e9fb05e917b9f082979fe68ca19fff9d29f6264b1c4a285f06720533800.jpg)  
 
 Simplistic games like "Tag" can be played in a variety of ways with various special rules like "safe zones" or "no tag backs," which create a colorful variety of differences between play groups. **Magic**, too, can be played with a variety of 'house rules" which are generally the result of group decisions with good intentions at heart. Start with 30 life so the games go longer? Sure. Don't like your opening hand? Just shuffle it up until you draw a nice opening seven. Someone has an annoying creature that never blocks? Just attack the creature directly!
 
 Obviously, though, there is a serious problem with playing **Magic** without following the rules: you're not really playing **Magic**.
 
-![](http://wizards.com//mtg/images/daily/sf/sf96_nighthawk.jpg)  
+![](https://i.ormos.uk/9c/c1/9cc12361f0c6d9e29ca512452221ea8850c1b7f7119e692c9b816821ac98cc1c.jpg)  
 
 Following the rules all the time can seem pretty unfun at first glance but there are, often, good reasons for following the rules. After all, while becoming a detective-by-night, crime-busting vigilante may seem heroic and cool it's also extremely dangerous and, technically speaking, criminal activity in of itself.
 
@@ -101,7 +101,7 @@ Knowing is Half the Battle—A Quick Aside
 
 Knowing the rules isn't necessarily a bad thing (and most of the time is a very *good* thing) but can be mistaken or misused as something more sinister: being a "rules lawyer."
 
-![](http://wizards.com//mtg/images/daily/sf/sf96_comboPlayer.jpg)  
+![](https://i.ormos.uk/cb/d5/cbd5e1ada464700245414e0b388bfe8991b6a5b2df75f8999887fe8bb9746752.jpg)  
 
 "Rules lawyer" is a derisive term for someone who doesn't just know and follow the rules but attempts to apply them meticulously, harshly, and unfairly either for personal benefit or direct detriment for another player (and oftentimes both). It's beyond simply following the rules but pushing the rules to achieve a goal. This terminology comes from roleplaying games where the rules can be more malleable than they appear at first glance.
 
@@ -109,7 +109,7 @@ Knowing and abiding by the rules are very different from flaunting rules knowled
 
 Like many of you, games of **Magic** I play often deviate slightly from the strictest execution of the rules. Whether it's jumping ahead in order for declaring a spell or ability in a multiplayer game, accidentally forgetting to untap something at the beginning of the turn, or tapping the wrong lands for mana—there's genuine mistakes made (and I make more than my own share) which can be frustrating to resolve. Knowing that a player will be casting a removal spell may change the fact that I was going to steal the creature with [Ray of Command](https://web.archive.org/web/20100622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Command), failing to untap something during your untap step can be confusing later when the reasons to have already tapped it during the turn can be tricky to recall what happened, and since there isn't any penalty for not using up all of the mana generated it's easier than ever to make mistakes when juggling multiple sources and colors.
 
-![](http://wizards.com//mtg/images/daily/sf/sf96_memoryLapse.jpg)  
+![](https://i.ormos.uk/16/f9/16f91a3fd0bd015315d40183453b2cfea577ec415d0bce21837041393e1dabce.jpg)  
 
 The most common solution is to simply back the game state up to right before the mistake happened. The reason this is the most common is that "take-backs" or "back-ups" or "reverses" (or whatever you call it) are pretty common to all games and, generally speaking, it's pretty fair. Most of us do not intentionally make mistakes and, in the purest sense of fair play, backing things up to let what was *intended* to occur actually happen makes sense. However it's also a dangerous line to walk, as there can be a great temptation to take back something based on the responses of other players.
 
@@ -119,7 +119,7 @@ Cheating and fudging the rules isn't just an issue when running an organized eve
 
 In case you weren't already aware, there aren't "casual judges" handy to sort out exactly what should happen.
 
-![](http://wizards.com//mtg/images/daily/sf/sf96_grand.jpg)  
+![](https://i.ormos.uk/b1/f5/b1f53c702813f9f3974b71413be199a145d0c71bd369e9ce0b994e6437197e7a.jpg)  
 
 So how do we handle the players who, for reasons ignoble or naïve, choose to play dirty? It's a tricky proposition but here are a few suggestions to consider:
 
@@ -143,7 +143,7 @@ For those of us who settle down to play with "big" decks, like those found in [E
 
 But not everyone likes to take shortcuts, or even sees them as making sense. The choice to mulligan is an obvious engagement in chance. If you're thinking of a mulligan because you need "just one more land" for your deck to start doing its thing it's natural to want to take a peek at your first draw to see if there really isn't a problem. Unfortunately the real problem isn't "wanting to see if you can save time," it's that taking a look at the top of your deck (when you're not otherwise allowed to do so) is a pretty serious violation in the land of judges and rules enforcement.
 
-![](http://wizards.com//mtg/images/daily/sf/sf96_cheaty.jpg)  
+![](https://i.ormos.uk/1a/71/1a7163c7781aaf1f0ed3d43a349bec9372f5f097ab2fdce33a42a00aec94a033.jpg)  
 
 Similarly, when you go to find something buried deep in your deck while allowing your opponents to continue doing their things is it fair to change what you're picking based on what has happened while you're searching? If you're thinking of "I'll just say that the effect happens at the end of the turn right before mine." consider if one of your opponents could change the circumstances and prevent your ability from being able to happen at all.
 
@@ -153,7 +153,7 @@ The road to ruin can be paved with good intentions—not annoying your fellow fr
 
 But there is one way we can all agree to learn to play by: the tried and true actual rules of **Magic**. Taking shortcuts, making fuzzy actions, discussing how the play can go down instead of trying to just play it out, and all of the other ways we work just outside of the rules can be set aside for the good of the group.
 
-![](http://wizards.com//mtg/images/daily/sf/sf96_ruleOfLaw.jpg)  
+![](https://i.ormos.uk/92/a6/92a6919b651565e4633638895780ca5cfe9d2982d36cf63190cc80c20155270e.jpg)  
 
 I recently spent several days at Grand Prix–DC and played a lot of **Magic** with a lot of very different players. From the most laid back and aloof of players employing every shortcut I've seen (and a few new ones) to players amped up from the main event working the mental angles and playing perfectly by the book, I adjusted and moved the level of "rules enforcement" to suit whatever everyone felt most comfortable playing.
 
@@ -165,7 +165,7 @@ So, what shortcuts do you take (or have seen taken)? What rules fudges have you 
 
 Bonus Casual Super Fun Time Work Period
 
-[![](http://archive.wizards.com/mtg/images/tcg/resources/summerofmultiplayer.jpg)](https://web.archive.org/web/20100622000000/http://archive.wizards.com/magic/tcg/resources.aspx?x=mtg/tcg/resources/multiplayer)
+[![](https://i.ormos.uk/42/e1/42e1f0acbc2b88cd6ee365628fd1f55ddbf148ccac4249685efe36399b6f2f49.jpg)](https://web.archive.org/web/20100622000000/http://archive.wizards.com/magic/tcg/resources.aspx?x=mtg/tcg/resources/multiplayer)
 
 It's still the [Summer of Multiplayer](https://web.archive.org/web/20100622000000/http://archive.wizards.com/magic/tcg/resources.aspx?x=mtg/tcg/resources/multiplayer) and I'm really thrilled with how well the *Archenemy* Release Event my store had held played out. While I had a previous family engagement keeping me from spending the entire day challenging the superpowers that be, I did manage to catch the palpable excitement and joy of so many players rising to becomes heroes—and falling to become delightful villains.
 

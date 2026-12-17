@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/890.jpg)*Benny Wong vs. Louis Boileau*
+![](https://i.ormos.uk/68/17/6817ae25bfd795db624e31e211f9c4b7da13bbfb80cea61fbf5005f40af11a94.jpg)*Benny Wong vs. Louis Boileau*
 
 Boileau came into this match as the only undefeated player in the tournament. Today he is playing an Orb-Opposition deck, and only needs a solid record to make Top 8. His opponent Benny is running a fairly standard Counter Rebel deck.
 
@@ -63,7 +63,7 @@ The Magpie now went to work, and Benny started throwing Falcons in front of it. 
 
 Louis tried to gain an upper hand by playing Opposition. A counterwar resulted, which resulted in Opposition hitting play. This allowed Louis to tap down the Sky Marshal, and attack with both Magpies to draw two cards. Meddling Mage was summoned by Benny on the following turn, but was countered with Foil. The Magpies continued their assault, assisted by Opposition tapping down the Marshal. At this point, things were looking bad for Benny, who was falling behind by a two card advantage with each of Louis' attacks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/891.jpg)*Benny Wong*
+![](https://i.ormos.uk/5d/af/5daf0ec198e0b5c0af6df54e3b2ac3fc2ddac4081f1e4ee256147a5c2a5484ee.jpg)*Benny Wong*
 
 Benny attacked with some of his Rebels, which dealt a few points of damage to Louis. A Falcon was put back into his library during his turn, in response to a land being tapped. Louis now untapped, and used his creatures to tap down Benny's lands. This allowed him to play Static Orb, which resolved easily. This was bad news for Benny, as Louis now had a solid lock on the table. A few turns later, he tried to Disenchant the Orb, but Louis was ready with Counterspell. At this point, Benny couldn't possibly win the game, and conceded.
 
@@ -75,7 +75,7 @@ Benny opened strong with a first turn Sergeant, and Louis missed his second land
 
 Opposition was played by Louis, which resulted in a counterwar that was won by Boileau. This was not as threatening as it could have been since Louis only had one creature in play, but it would allow him to work around Static Orb once he had more permanents in play. However, Benny searched out a Sky Marshal, which left most of his lands tapped, but gave him a clock that Louis would need to tap down, or take three damage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/892.jpg)*Louis Boileau*
+![](https://i.ormos.uk/68/07/68074c1aaa8b377f7912df255f400d3632964ce25034397656916653ceb08613.jpg)*Louis Boileau*
 
 Indeed, he used the Looter to tap down the Marshal on Benny's attack step, and then summoned Glacial Wall on his turn, giving him another tapper to work with. Benny untapped and played Seal of Cleansing, which was countered with an alternate casting cost Foil. Louis followed up with Thieving Magpie on his turn, which increased the pressure of the lock that he had on the table.
 

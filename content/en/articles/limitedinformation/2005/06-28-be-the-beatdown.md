@@ -206,7 +206,7 @@ The concept of efficiency is also closely related to that of tempo. Almost all b
 
 The example I gave above is a red-black deck, and these are often the colours that are talked about when drafting aggressive, beatdown decks, simply because they tend to have the most aggressive creatures. However, it is quite possible to draft beatdown decks in other colours too.
 
-![Sakura-Tribe Elder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
+![Sakura-Tribe Elder](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)
 
  
 

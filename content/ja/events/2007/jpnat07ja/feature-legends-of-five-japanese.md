@@ -1783,7 +1783,7 @@ render_recovery:
 ---
 *プロツアーに参加するようになって十年以上が経過し、生涯獲得プロポイント100点以上を保有しているプレイヤー。* 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat07/HoF2007-2.jpg">&#10;      <i>（前列左より）藤田 修、藤田 剛史、（後列左より）池田 剛、石田 格、射場本 正巳</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/88/f0/88f032da725fbadf681bd9107d082b3a579088f868def38aab665ce944202bff.jpg">&#10;      <i>（前列左より）藤田 修、藤田 剛史、（後列左より）池田 剛、石田 格、射場本 正巳</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 一昨年より設立された[マジック殿堂（Hall of Fame）](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)。その殿堂入りをはたす候補者となる条件が上記のもの。この条件を満たすプレイヤーの中から、毎年5名ずつが各種投票審査によって選出されることになる。
 
@@ -1818,7 +1818,7 @@ render_recovery:
 
 本稿では、文字通りに日本マジック史を体現する強豪たちのことをインタビュー形式でご紹介しよう。
 
-![](https://www.wizards.com/sideboard/images/jpnat07/ItaruIshida.jpg)
+![](https://i.ormos.uk/bf/2b/bf2b2082b3049a21f504273c2fde1c3b7eb63edf481e8c3a828974a586127502.jpg)
 
 ### ■石田 格
 
@@ -2057,7 +2057,7 @@ Buddeに関しては、彼の伝説の半分を担っている**Phoenix Foundati
 
 でも、やっぱりプレイしてみると最高に面白くて、結局やめることもできないんだなって思っています。プロツアーにしたって、横浜で最後にしようと思っていながら、サンディエゴにも結局出ていますしね（苦笑）
 
-![](https://www.wizards.com/sideboard/images/jpnat07/TsuyoshiIkeda.jpg)
+![](https://i.ormos.uk/32/f8/32f84cbc86098ab2c367aef30cc351d2a2f98ec55395047902ef718b4e375ec5.jpg)
 
 ### ■池田 剛
 
@@ -2163,7 +2163,7 @@ Buddeに関しては、彼の伝説の半分を担っている**Phoenix Foundati
 
 簡単に言うなら、趣味。でも、マジックをしているときの自分と、普段の生活を送っているときの自分というのはまったくの別人になってる。ほんとに、仮想の、ヴァーチャルライフを満喫するためにマジックのイベントに参加しているような感覚だね。
 
-![](https://www.wizards.com/sideboard/images/jpnat07/OsamuFujita.jpg)
+![](https://i.ormos.uk/23/ea/23ea275a2e181caa6858400be5feb6c17e34f96ff9424b042584620030e1dccd.jpg)
 
 ### ■藤田 修
 
@@ -2324,7 +2324,7 @@ Buddeに関しては、彼の伝説の半分を担っている**Phoenix Foundati
 
 人生の一部、かな
 
-![](https://www.wizards.com/sideboard/images/jpnat07/MasamiIbamoto.jpg)
+![](https://i.ormos.uk/17/12/171234a859512ef2e517f3528a6025116d362e83e7812d8451388c918de26fcc.jpg)
 
 ### ■射場本 正巳
 
@@ -2510,7 +2510,7 @@ Zviとかに手直しされていった過程も含めて、ピットサイク�
 
 これからも、トーナメントシーンを退いたとしても、マジックでつながっている友達は多いだろうと思います。
 
-![](https://www.wizards.com/sideboard/images/jpnat07/TsuyoshiFujita.jpg)
+![](https://i.ormos.uk/5a/d7/5ad76c33888262eb3496a1be82fe5834ce1d7aa725f96ab3ad793d50340cc57d.jpg)
 
 ### ■藤田 剛史
 

@@ -1844,7 +1844,7 @@ render_recovery:
 
 ### GrandPrix Reims Final Standing
 
-![](http://www.wizards.com/sideboard/images/gprei02/860.jpg)1\. Alex Mack (Germany)-MonoRed Burn  
+![](https://i.ormos.uk/be/80/be80876c8640aab3dfd10aafc3826b2f751f50e393ee7fa06243f10306faca13.jpg)1\. Alex Mack (Germany)-MonoRed Burn  
  2. Benjamin Caumes(France)-Lackey Sligh  
  3. Patrick Mello (Germany)-Lackey Sligh  
  4. Emmanuel Vernay (France)-Suicide Black  

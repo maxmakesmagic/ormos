@@ -44,7 +44,7 @@ archive_source:
   sha256: 0261a3ae09d62e247e76b68b74bd09c27656d5c4928935b3a8cd5ebc134bd729
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/847.jpg)*Jon Finkel*
+![](https://i.ormos.uk/e5/11/e5110394802d431481d4f6c799ec3befa1c6a83b76098801d5832f068a7a54f8.jpg)*Jon Finkel*
 
 Jon Finkel has been called a lot of things in his prodigious career as a Magic player: The Man, The Machine, Finkeltron. But there is another side of The Player Who Can Do No Wrong, the college boy who spends his days getting himself out of wacky, Belushi-esque hijinx.
 

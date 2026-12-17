@@ -98,7 +98,7 @@ Without further preamble, our results:
 
  
 
-![Garruk Wildspeaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Wildspeaker)
+![Garruk Wildspeaker](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)
 
 Numerous *Lorwyn* cards finished in this year's Top 8 decks. The most prominent of these were probably the planeswalkers (all five saw Top 8 play), and among those, [Garruk Wildspeaker](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) and [Chandra Nalaar](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar) seem to have found heaviest adoption.
 
@@ -479,7 +479,7 @@ Yurchick's Ohio winner is a nice blend of the new and the old. He borrows Pickle
 
  
 
-![Doran, the Siege Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran%2C+the+Siege+Tower)
+![Doran, the Siege Tower](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)
 
 [Doran, the Siege Tower](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower) is an awesome new centerpiece to Thomas's Kentucky winner. The card is impressive in play, the deck implementation quite inventive. Thomas can open on [Birds of Paradise](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and drop Doran on the second turn. Even [Birds of Paradise](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), the littlest creature in all the planes of the Multiverse, can successfully crash with Doran down! [Ohran Viper](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ohran+Viper), generally good, becomes a genuine "3/3" legbreaker.
 
@@ -780,7 +780,7 @@ For a black-blue deck with permission, this deck is almost single-mindedly offen
 
  
 
-![Mistbind Clique](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistbind+Clique)
+![Mistbind Clique](https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg)
 
 From there the Faerie deck has the liberty to play some weird hybrid of pure CounterSliver and Teferi-style flash tempo ninjutsu. Mana need never be completely exhausted on the main; the Faerie high end all comes down at instant speed. [Scion of Oona](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona) can appear end step to set up a power-boosted attack the next turn or in response to targeted removal. [Mistbind Clique](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) is the kind of card that, according to Zvi Mowshowitz, "you might play even if it didn't have flash" ...but *with* flash, the Clique is one of the most annoying significant threats ever printed. Like [Scion of Oona](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona), the Clique can "counter" a removal spell (in this way, it is almost the opposite of every other *Lorwyn* tribal champion)... Its [Mana Short](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Short) capabilities are just gravy, and appreciated.
 

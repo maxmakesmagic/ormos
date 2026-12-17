@@ -69,7 +69,7 @@ archive_source:
   sha256: 7b91553ed2dc98410dcf76133a782ba64fe51fb082eeed27f4b056c1c5ea5eab
 render_recovery: []
 ---
-![Jace Beleren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace+Beleren)
+![Jace Beleren](https://i.ormos.uk/b4/d7/b4d7e866d452c99a769faf1688cdb4865f5c0764fb1e6c54b2f9452ddeee658d.jpg)
 
 Congratulations, you've found Jace Beleren. 
 

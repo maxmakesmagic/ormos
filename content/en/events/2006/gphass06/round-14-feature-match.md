@@ -72,7 +72,7 @@ render_recovery:
   - Mountain
   occurrences: 32
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/fm14_1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Quentin Martin needed the win</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/18/49/184965ee2afa9f8c7ad79722f8fb8c5e48a57fa9b3d6dec589c483ac580fa275.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Quentin Martin needed the win</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Georgios and Quentin will both need to win out from here in order to reach top8. They both think that the winner of this match will have good odds on reaching that though. Quentin has a deck based on enchantments and Drake Familiars, while Kapalas is running a regular Boros deck.
 
@@ -82,7 +82,7 @@ Quentin 1-0
 
 In Game 2 2 Thundersong Trumpeteers fight versus a Selesnya Guildmage and a Vinelasher Kudzu. Quentin makes few tokens, and the Guildmage gets killed by two Sparkmage Apprentices. Ordruun Commando pretty much trades with all the tokens in play, and two Divebomber Griffins take the skies for Georgios. Quentin goes to 13, then to 7, then to 1. A Sparkmage Apprentice seals the deal.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/gphass06/fm14_2.jpg"></div><div><i>So did Georgios Kapalas</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/03/ae/03aef5304c3667bf21c88f98742da70709916bdf075c5f1e956a8a4fa78723f3.jpg"></div><div><i>So did Georgios Kapalas</i></div></td></tr></tbody></table>
 
 Quentin 1 - Georgios 1
 

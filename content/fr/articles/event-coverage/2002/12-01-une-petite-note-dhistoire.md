@@ -44,7 +44,7 @@ archive_source:
   sha256: c22f10503d6fcfa5e3f67d900ea5bf5a604b506e6c9cdb05ff903c8239843985
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a950.jpg)
+![](https://i.ormos.uk/b2/de/b2de55485f68840b49750ac3a4bc34ff6d3916a78cbc47b971ea9420c943f45e.jpg)
 
 Emmanuel Vernay, un de ces fameux revenants dont je parlais plus tôt, est donc assuré de sa place en top 8. 
 

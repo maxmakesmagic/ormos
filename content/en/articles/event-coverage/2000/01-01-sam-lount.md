@@ -44,7 +44,7 @@ archive_source:
   sha256: 9052f83ed0e895a14dd59f06d781386638f3b439732c17116845fa6c64183eb6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/750.jpg)*Sam Lount*
+![](https://i.ormos.uk/e0/03/e00332edb1703d923d2ec15f9209eb031bf95d26ecc0132aa909c619c9aa984e.jpg)*Sam Lount*
 
 Canadian Nationals marks University of Manitoba student Sam Lount's first tournament Top 8. The 22-year old amateur came to the event without a lot of playtesting, but did spend a lot of time studying the metagame around the world to prepare for the event. He chose his deck, a Fires of Yavimaya deck splashing Black for cards like Spiritmonger, after researching different versions of the deck online.
 

@@ -116,7 +116,7 @@ Devin, being in Malaysia where they use the Ringgit, doesn't realize how good he
 
 ### [Daily Regimen](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daily+Regimen)
 
-![Daily Regimen](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daily+Regimen)
+![Daily Regimen](https://i.ormos.uk/67/e4/67e41c2439f7c48ef2040f48fc65d3194276379787264dcc0339669831980a0f.jpg)
 
 I'd like to start by showing a simple *Morningtide* card that highlighted the +1/+1 counter theme. It was a fun card. [Daily Regimen](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daily+Regimen) could be powerful when you started pumping mana into +1/+1 counters. This card could go in almost any **Magic** set and fit well. In *Morningtide*, it fit perfectly.
 
@@ -124,7 +124,7 @@ Some cards come into development and don't get changed one bit. Development deba
 
 ### Taurean Mauler
 
-![Taurean Mauler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Taurean+Mauler)
+![Taurean Mauler](https://i.ormos.uk/a5/20/a520ca5bbbc42a02687a42770f1de6704be21ee52807d8ef6248dca47813a703.jpg)
 
 Taurean, Turian, hmm...that was suspicious.
 
@@ -157,7 +157,7 @@ I don't name cards, I don't illustrate them. If the closeness to pronunciation o
 
 ### Countryside Crusher
 
-![Countryside Crusher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Countryside+Crusher)
+![Countryside Crusher](https://i.ormos.uk/ff/3f/ff3fd4937146a514aec2b6d7c5e9b59df5965013ef08d08b09c5ee95d54d9c1b.jpg)
 
 I loved the fact that when people will look at the [Countryside Crusher](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countryside+Crusher) they see his awesome stats and his potential and wanted to build a deck around him. He has a cool advantage that would occasionally be a drawback. He was a great combo with kinship and played perfectly into the +1/+1 counter theme of *Morningtide*.
 
@@ -212,7 +212,7 @@ The good news was that the new version of [Countryside Crusher](https://web.arch
 
 ### Kinsbaile Borderguard
 
-![Kinsbaile Borderguard](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kinsbaile+Borderguard)
+![Kinsbaile Borderguard](https://i.ormos.uk/4d/1a/4d1a90bc8fb2f59b6964d6f1fb6960aa283ceaf20c9811b131561c34e2669292.jpg)
 
 Kithkin lovers, I hope you appreciated the fight to get this card made. A lot of people were insisting it should cost an extra mana, going up to ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg).
 
@@ -234,7 +234,7 @@ Kinsbail Borderguard provided a great [Wrath of God](https://web.archive.org/web
 
 ### Oona's Blackguard
 
-![Oona's Blackguard](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oona%27s+Blackguard)
+![Oona's Blackguard](https://i.ormos.uk/73/d7/73d78a30c354ed02f51c88cff3ba84ac885816851ea4191d9d5290c7fa36d243.jpg)
 
 [Oona's Blackguard](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%27s+Blackguard) was part of a loose cycle in Morningtide. The five cards were [Cenn's Tactician](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cenn%27s+Tactician), [Sage of Fables](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+Fables), [Oona's Blackguard](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%27s+Blackguard), [Rage Forger](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rage+Forger), and [Bramblewood Paragon](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon).
 
@@ -248,7 +248,7 @@ Development moved their effects farther away from one another so that they could
 
 ### Reinforce
 
-![Burrenton Bombardier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burrenton+Bombardier)
+![Burrenton Bombardier](https://i.ormos.uk/5d/6d/5d6d26cbffa25ee48064a59761352e653ef10075b43b880cc9120bf1b48e5df0.jpg)
 
 I was worried when I first read reinforce.
 

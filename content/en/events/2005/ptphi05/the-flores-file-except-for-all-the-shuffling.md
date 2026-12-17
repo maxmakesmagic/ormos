@@ -84,7 +84,7 @@ Here at Pro Tour-Philadelphia 2005, we are seeing aggressive Rat decks cripple t
 
 But saunter over to the Feature Match area and you will see more than half the spots on those four tables, round after round, dominated by what seems to be the same deck, table after table … the thing is, the players on those tables aren't necessarily playing the same decks at all.
 
-![](https://www.wizards.com/sideboard/images/ptphi05/feat3_fan.jpg)
+![](https://i.ormos.uk/b7/91/b7911fb4824e0588676da9bf08adf2187e17b455196d38c9fd2c264be647c458.jpg)
 
 It's easy to make that mistake. Many players, from the Dutch-TOGIT List, to France's young standouts, to many of the disparate, desperately talented, Japanese, are running all the same cards. The decks in question are all base-green, drawing on that color for its staple mana accelerators Sakura-Tribe Elder and Kodama's Reach. They universally pack the same threats, Legendary lineups with Meloku the Clouded Mirror and Kodama of the North Tree at the vanguard.
 
@@ -98,7 +98,7 @@ Because of its resilience to removal and ability to bust through 1/1 chump block
 
 Last of all is the specter of the best Equipment card since Skullclamp. "All the games that don't involve Umezawa's Jitte are fun," commented Brian Kibler. How different green players position their Jittes, handle the opponent's Jittes, or if they even play Jitte at all is another point of differentiation, a question handled via far different methods, deck to deck.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/feat3_kibler_osyp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kibler and Osyp helped define Friday's deck field.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ca/c6/cac6ee1ec6f4689f4b731f34921ac558336db548bbc4faa097eba480b0eddd2b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kibler and Osyp helped define Friday's deck field.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 One of the more straightforward green decks of the tournament is being played by Osyp Lebedowicz and his formidable List cadre. Osyp's deck is blue-green-white and plays an unusual configuration of threats. Unlike many of the decks that we will highlight here, the deck runs a full compliment of Umezawa's Jittes and a Time of Need toolbox ranging from Hokori, Dust-Drinker to Patron of the Kitsune. The unique element of this deck, though, and the threat that other Green mages have to watch out for, is Yosei, the Morning Star. The White element of Osyp's deck gives him this powerful Dragon as well as a consistent threat that can fly over Kodama of the North Tree with a lower incidence of Legend Rule brawls.
 
@@ -116,7 +116,7 @@ A big question for players coming into this tournament is how fast their decks c
 
 "I'm really comfortable with the power level of the card…" said Randy Buehler. "Except for all the shuffling. It really takes a lot of time off the clock."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/feat3_fujita.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tsuyoshi Fujita didn't have room for three Divining Tops.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f4/f1/f4f119e066ee3451fde9b91b51feba00ae9a01f7b091eb19777851023e1db5b0.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tsuyoshi Fujita didn't have room for three Divining Tops.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Time constraints, both real and in terms of board development against pressure, have made Sensei's Divining Top anything from an automatic four-of in green decks. Tsuyoshi Fujita, largely considered the world's leading deck designer, runs only two copies in his Legend-packed deck. Fujita distinguishes his Weapon of Choice as a *beatdown* deck instead of control … with his many Bandit Warlords searching up not just Umezawa's Jitte but Tatsumasa the Dragon Fang and Konda's Banner (a "Crusade" for Meloku's spawn), not to mention all kinds of giant Dragons, Moonfolk, and Snakes jockeying for inclusion, the Resident Genius has room for only two Tops.
 

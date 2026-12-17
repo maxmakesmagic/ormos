@@ -106,7 +106,7 @@ From the *Avacyn Restored* Player's Guide:
 
 So anyway, I see Tamiyo as a collection of things we all like.
 
-![Meloku the Clouded Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
+![Meloku the Clouded Mirror](https://i.ormos.uk/54/ee/54ee744c22e724fe42bf275099eb6ec62f2cc4259a4ae0c8e6205f31b81f4bbf.jpg)
 
   
 
@@ -148,7 +148,7 @@ How good is the draw? How good does it have to be? Is there or has there ever be
 
 It turns out that yes, once upon a time, before we got reprints on [Think Twice](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), many a successful **Magic** player would be willing—even happy—to tap out for one of these:
 
-![Tidings](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tidings)
+![Tidings](https://i.ormos.uk/13/f5/13f5a6ea704ac0fb9791a5fe4063239eb7da7ec0ea4e8fcfbff7883d02552bfe.jpg)
 
   
 
@@ -194,7 +194,7 @@ Tokens are obvious.
 
 And maybe tokens make for an obvious shell of a deck ([Delver of Secrets](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets), [Snapcaster Mage](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), a little setup for [Timely Reinforcements](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements)... Bam! Tamiyo—in the present [Batterskull](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) or [Jace, Memory Adept](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept) five-spot), but what about a different angle of creatures?
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Birds of Paradise" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Birds+of+Paradise"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="243212" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;multiverseid=243212"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Birds of Paradise" src="https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="243212" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;multiverseid=243212"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 What if we start on green and accelerate into cards like [Hero of Bladehold](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold)? [Hero of Bladehold](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold) is an awesome card, especially if you are actually in the Red Zone with a tapped Hero (and its buddies) on turn *four!*
 
@@ -246,7 +246,7 @@ What do you think about "just" this hand?
 [Dissipate](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate)  
 [Doom Blade](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Dissipate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dissipate"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Doom Blade" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Doom+Blade"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Dissipate" src="https://i.ormos.uk/24/19/24193a272ff6adb9dbe73a3286df65b0cf32c292aa36b261cf0e1a823b1550c0.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Doom Blade" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Doom+Blade"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 No, you're not invincible. But killing you ain't easy.
 
@@ -255,7 +255,7 @@ Okay, okay! How about this one?
 [Dissipate](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate)  
 [Midnight Haunting](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Haunting)
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Dissipate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dissipate"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Midnight Haunting" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Midnight+Haunting"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Dissipate" src="https://i.ormos.uk/24/19/24193a272ff6adb9dbe73a3286df65b0cf32c292aa36b261cf0e1a823b1550c0.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Midnight Haunting" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Midnight+Haunting"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Now even [Thrun, the Last Troll](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll) needs a [Sword of War and Peace](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+War+and+Peace) to get you, and given enough mana, you are going to take over with a massive tokens advantage very, very quickly.
 

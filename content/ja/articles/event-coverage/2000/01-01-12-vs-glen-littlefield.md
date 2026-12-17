@@ -44,7 +44,7 @@ archive_source:
   sha256: c7c39b41ed61346c7a838f2fa4cf5e22479ebf96ead0986a8bb50caec22e2a69
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a588.jpg)
+![](https://i.ormos.uk/44/1e/441e814b292f2471cf2ad2c3c5f7b0f08a096ef4eba9eb658606ee3e7556ae2d.jpg)
 
 ### Game 1
 
@@ -61,7 +61,7 @@ render_recovery: []
 
 この行動によって Glen の《パッチワーク・ノーム/Patchwork Gnomes》は死亡。 Glen はあわてて《汚れた契約/Tainted Pact》をキャストして《ワームの咆哮/Roar of the Wurm》が何とかなるカードを探すがそんなものは赤黒にあるわけが無い。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a589.jpg)
+![](https://i.ormos.uk/b8/e9/b8e94f87f17456b43e3857b7cd4ce52875e50a3fe92a77ca90804c422233d910.jpg)
 
 しぶしぶ《ドワーフ打撃部隊/Dwarven Strike Force》を手にして、この時点で 9 まで減っていた尋のライフを先に削る作戦に出た。しかし次ターンから尋は立て続けにクリーチャーを召喚。結局《ワームの咆哮/Roar of the Wurm》のトークンを止めることが出来なかった Glen のライフは程なく 0 に、《ワームの咆哮/Roar of the Wurm》の強さにただ唖然のデュエルだった。
 
@@ -73,7 +73,7 @@ Glen 先攻で始まった 2 本目、しかし先手を取ったのはまたも
 
 さらに Glen は 3 ターン目に《蛮族の狂人/Barbarian Lunatic》を召喚、尋はその返し《炎の稲妻/Firebolt》で《蛮族の狂人/Barbarian Lunatic》を除去しさらにこのターン引いた《野生の雑種犬/Wild Mongrel》を即召喚した。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a590.jpg)
+![](https://i.ormos.uk/81/a8/81a8344cf89744d14317a196b2cfd18cb20e95fb378b599df8fca60dda4d9412.jpg)
 
 しかしこれが命取りで次ターン Glen は《無垢の血/Innocent Blood》で《野生の雑種犬/Wild Mongrel》を除去。尋の手札には《熊人間/Werebear》しか残ってないのでしかたなく召喚すると Glen は次のターンから《ドワーフ打撃部隊/Dwarven Strike Force》、《パーディック山の火猫/Pardic Firecat》しかも《無謀なる突進/Reckless Charge》つきで猛攻撃、《熊人間/Werebear》ではこの攻撃を止められるわけも無く一気に尋のライフは 9 まで減ってしまう。尋も何とか《リスのお喋り/Chatter of the Squirrel》でしのごうとするが Glen は《魔性の教示者/Diabolic Tutor》で《異形の這うもの/Frightcrawler》を、さらに《汚れた契約/Tainted Pact》で《病的な飢え/Morbid Hunger》をサーチ。しかもこの Glen がサーチにかけている 3 ターン土地しか引かない尋はスレッショルドを得た《異形の這うもの/Frightcrawler》に撲殺されてしまった。
 

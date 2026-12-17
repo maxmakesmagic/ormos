@@ -77,7 +77,7 @@ Enter [Weaver of Lies](https://web.archive.org/web/20021227000000/https://gather
 
  
 
-![Weaver of Lies](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Weaver+of+Lies)
+![Weaver of Lies](https://i.ormos.uk/32/7e/327e8dd894d1422ea66b038c0c2b3d64809338f4f1ceb40a3f1303267c4c80b5.jpg)
 
 When you flip over [Weaver of Lies](https://web.archive.org/web/20021227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weaver+of+Lies), all of your other morph guys can go back into hiding, so you can use their morph trigger abilities a second time. If your opponent has some fat morph creatures, even better -- turn those bad boys back into 2/2s. Meanwhile you get a 4/4 body (for just five mana) to give you more time for all of your cool morph tricks, and if there's anything that you want to keep face up, you can.
 

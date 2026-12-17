@@ -37,7 +37,7 @@ archive_source:
   sha256: 508841af3f4e9b9f580b3c868f32c4634136ae10ed942f71d6160940cad0647a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/832.jpg)*Craig Jones vs. Ryan Fuller*
+![](https://i.ormos.uk/6a/25/6a258e6841f8a564a6fa03d10eed78010ce71f2b58a4f53b6b884781be8854c0.jpg)*Craig Jones vs. Ryan Fuller*
 
 Only two players had perfect 7-0 records after the first day, and the two of them faced off in the very first round of the second day. Canadian Ryan Fuller, who has been on a fierce streak lately with only one loss in his last 32 matches, sat down on one side of the table. Craig Jones from England sat down on the other side.
 
@@ -47,7 +47,7 @@ Fuller was with a very aggressive red and green deck packed with hard-hitting cr
 
 Fuller drew a pretty strong opening hand that consisted of four lands, two Thornscape Battlemages and a Blurred Mongoose. He kept it while Jones had to mulligan. His opening hand had held three mountains and no red cards. The second hand he drew was slightly better, although not optimal. He had four lands, a Recoil and a Flametongue Kavu, but chose to stick to that hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/821.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/71/73/71738deda9ac829d052dd22b4bb6cd0ede915c2a71dd507da4849822f33b890a.jpg)*Ryan Fuller*
 
 Fuller came out in a rage. He dropped a second turn Mongoose, a third turn Mongoose and then he bust out a fourth turn Thornscape Battlemage with kicker, bringing Jones down to twelve. Meanwhile, the Englishman had played three Urborg Volcanoes in a row. Finally, he managed to cast a spell, a Flametongue Kavu that killed the Battlemage.
 
@@ -67,7 +67,7 @@ Fuller 1 - Jones 1
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/834.jpg)*Craig Jones*
+![](https://i.ormos.uk/d0/2a/d02a9668d00035bed79bb7e66b9602020fa6308fe0e4bed91b4a179862fb60bb.jpg)*Craig Jones*
 
 After the two first games merely being show-offs for the two respective decks, the ideal scenario would be to have them really face off against each other in the final game. However, it was not to be so. Fuller kept his hand of four lands, a Blurred Mongoose and two Flametongue Kavus, while Jones kept a hand with three lands, a Blazing Specter, a Terminate, an Exclude and two Ghitu Fires.
 

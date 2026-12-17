@@ -48,7 +48,7 @@ render_recovery: []
 
 Former roomies - and TOGIT/CMU brain factory members until Osyp kicked Eugene out due to his frightening diet of hamburgers, Coke and Andy Capp fries - these guys remain the best of friends, kinda, sorta, no, not really; the animosity was in the air. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/Round11_Osyp.jpg)*Osyp Lebedowicz puts the 'grrr' in 'grudge match.*
+![](https://i.ormos.uk/48/7d/487dd493ac173bd87b92768a74ac26eae5ed0e68da9eb256c790aa5f73f232f8.jpg)*Osyp Lebedowicz puts the 'grrr' in 'grudge match.*
 
 Eugene won the last match between these two legends with a legend of his own: [Umezawa's Jitte](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte), which, if the rumors are to be believed, could end up to be a decent card in Standard.
 
@@ -70,7 +70,7 @@ This caused a pause while Osyp considered his moves. Into the zone Arashi went, 
 
 Eugene dropped Keiga into the green zone. Osyp then red zoned the Elves and Arashi. In head-on-hands mode, Eugene threw Keiga in front of the Elves as a reverse speed bump, while Osyp pumped his fatty, getting Eugene to a precarious three measly scrawny little itty bitty life in the process. [Wood Elves](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) played Thawing Glaciers and over it went.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/Round11_Harvey.jpg)*Eugene Harvey tries to kill Osyp with his brain.*
+![](https://i.ormos.uk/4e/74/4e742f8398f35fe6131ce2bf66c51f6f4ff5d00afc00e85769dc64e9cbe0d7eb.jpg)*Eugene Harvey tries to kill Osyp with his brain.*
 
 After Keiga sent for 5, Eugene cast [Tidings](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidings), left three mana and Miren open. He sacced Keiga, nabbed Arashi and shipped it over. With the control deck tapped out, Osyp freely cast Yosei, and the battle of the legends had truly begun.
 
@@ -94,7 +94,7 @@ Free to cast aspersions (upon anything we did), Hokori and another [Watchwolf](h
 
 Meloku, much like Kevin Federline's baby mama(s), simply spit out a child every so often and sent it over. After a couple turns of staredown, Osyp sent his team, with only Meloku available to block - it took out Hokori.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/Round11_FM.jpg)*The Red Zone heats up.*
+![](https://i.ormos.uk/c4/f3/c4f3f39855a97dbeaa142a8d395c3e621d63c372cb6baace24ccfb027e6371b4.jpg)*The Red Zone heats up.*
 
 A third [Watchwolf](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf) made it in, giving Osyp the trifecta.
 

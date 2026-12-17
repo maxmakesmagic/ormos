@@ -81,7 +81,7 @@ Premium Removal
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doom%20Blade)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning%20Bolt)
+![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
 Truly premium removal is as cheap, as unconditional, and as instant-speed as possible. The expectation on premium removal is that it kills creatures that cost more mana than it does. Spending two mana to kill a six-mana creature is one of the most powerful plays you can make in Limited. Reasonably costed removal spells capable of easy two-for-ones also fit in this category.
 
@@ -203,7 +203,7 @@ M15 Mediocre Removal
 
 M15 Super-Conditional Removal
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shrapnel%20Blast)
+![](https://i.ormos.uk/32/05/32051022516968eadc2003c68c8e62788cd2ed8db32eede980ce3e814d39c4fc.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plummet)
 

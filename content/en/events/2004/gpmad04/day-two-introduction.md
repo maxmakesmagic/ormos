@@ -53,7 +53,7 @@ archive_source:
   sha256: e6e832ff6372866ba364fdc4bb137ab8d70146a7a71886f9efe77cd32385c474
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/gpmad04_day2.jpg) Despite only a few precious hours of sleep, players are back for more *Mirrodin* as Day 2 of Grand Prix Madrid 2004 is underway. Almost all of the 128 players who secured a slot today managed to crawl their way back to the gaming floor despite finishing yesterday's last round in the wee hours of the morning. 
+![](https://i.ormos.uk/cb/23/cb23e1e3856dc245d74ab79a31ccf07e9a52a4e0083c905f7f96c68ffd039798.jpg) Despite only a few precious hours of sleep, players are back for more *Mirrodin* as Day 2 of Grand Prix Madrid 2004 is underway. Almost all of the 128 players who secured a slot today managed to crawl their way back to the gaming floor despite finishing yesterday's last round in the wee hours of the morning. 
 
 Most of the big names are still around today, even if they're a bit lower on the tables than they're accustomed to. Those that survived yesterdays slaughter are rewarded with what's bound to be another grueling day of drafting, deckbuilding, and fierce competition as the biggest Grand Prix in history battles it out for the cash and the Pro Tour invites. 
 

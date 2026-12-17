@@ -55,7 +55,7 @@ This card destroyed the hopes of a number of U/B Control players. With typically
   
   
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auramancer)](https://web.archive.org/web/20110814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer)
+[![](https://i.ormos.uk/da/81/da8146e315ff04550d923b904e908af4d6ab35652c6005f72d46184c8140a659.jpg)](https://web.archive.org/web/20110814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer)
 
 ### [Auramancer](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer)
 

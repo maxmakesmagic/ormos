@@ -75,7 +75,7 @@ The World Championship Week wasn't only for Standard decks.
 
 I would like to talk about the next Pro Tour's format, Modern, starting with the Temur deck the Japanese (Kentaro Yamamoto, Yuuya Watanabe, Yuuki Ichikawa) piloted.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 The question being, how to develop the blue-red [Delver of Secrets](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) deck I introduced last week even further.
 

@@ -79,7 +79,7 @@ render_recovery:
   - Bottle Gnomes
   occurrences: 34
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm8_1.jpg) These two are both Old Schoolers from their regions. Japan’s Osamu Fujita has been glowering his way to victory for some years now, and Norway’s Nicolai Herzog’s grin is practically trademarked. They also share the honor of having swept their first pod, well on their way to securing their seats for drafts three through five.
+![](https://i.ormos.uk/ff/19/ff199ac952a806c43537728bcee177c96ce5fc4714d00f9fa1afb76efd43e3bc.jpg) These two are both Old Schoolers from their regions. Japan’s Osamu Fujita has been glowering his way to victory for some years now, and Norway’s Nicolai Herzog’s grin is practically trademarked. They also share the honor of having swept their first pod, well on their way to securing their seats for drafts three through five.
 
 Herzog opened with Disciple of the Vault and then threw down Slagwurm Armor and Pyrite Spellbomb. Fujita made a mana Myr that was immediately outclassed by Spikeshot Goblin. Making the best of a bad situation, he dropped Barter in Blood to clear the board. As if to mock him, his deck served up Bonesplitter. He spent his Spellbomb on Fujita’s Vulshok Berserker, and when he drew a second Spikeshot Fujita returned the favor. Neither had a play. Fujita dropped a Viridian Longbow.
 
@@ -91,7 +91,7 @@ Herzog 1 - Fujita 0
 
 Herzog opened with Talisman of Dominance and a late Disciple of the Vault. He Bonesplittered it up but was stopped by a Shatter from Fujita. Fujita fought back with a Vulshok Berserker but it fell to Terror. Then Herzog dropped Nim Lasher and then Nim Shrieker. Unfortunately for him, Fujita had made a Pewter Golem and now had Viridian Longbow. It shot down the Shrieker before Herzog could find his Slagwurm Armor.
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm8_2.jpg)
+![](https://i.ormos.uk/01/70/0170f33ae13106197177bcce557c8e82064ae4598eb359631cb348013bfe8efe.jpg)
 
 Fujita made a Lasher of his own after falling to nine from Herzog’s. He hid behind his regenerating blocker. Herzog matched his Pewter Golem, and a turn later swung in. Irradiate took down his golem, and Fujita double blocked with Lasher and Pewter Golem to take down Herzog’s Lasher. Both went to the graveyard.
 

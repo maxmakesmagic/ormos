@@ -237,7 +237,7 @@ render_recovery:
   - Neurok Prodigy
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptsea04/jafm10_1.jpg)
+![](https://i.ormos.uk/65/3a/653ab447fe321a0c3703b0c3b1f646eee7852d24f6cb7c1e701247ea9094a7a2.jpg)
 
 1敗ラインでマッチアップされたwww.shop-fireball.com2とS.A.I.がIntentional Drawを選択したため、今回は二日目に進出を果たしていたもうひとつのチーム、T.O.L=N.okaのマッチをお届けしよう。
 
@@ -285,7 +285,7 @@ Osypも《襲い掛かる恐怖/Fill with Fright》での手札干渉や《恐�
 
 **森田2-0 Lebedowicz** 
 
-![](https://www.wizards.com/sideboard/images/ptsea04/jafm10_2.jpg)
+![](https://i.ormos.uk/f7/da/f7dadf3466f4297798f1c50194c1a4556d4915666868ff1df3808c6a77a76a51.jpg)
 
 一方その頃、隣では藤田修が三本目のマッチを戦っており、局面としては《剃刀毛のマスティコア/Razormane Masticore》の維持コストを支払っているところだった。ここまでに都合4体のクリーチャーを葬った《マスティコア》もとうとう《錆の雨/Rain of Rust》で除去されてしまうことになったが…やはり稼ぎ出したアドバンテージはあまりにも大きい。
 

@@ -242,7 +242,7 @@ render_recovery:
   - Voidmage Prodigy
   occurrences: 312
 ---
-![](http://www.wizards.com/sideboard/images/gpla02/952.jpg)
+![](https://i.ormos.uk/72/d6/72d6049fe6e30d8380317661949f566239d7b23a94400ea5476cc0ac97866027.jpg)
 
 With a draft table full of pro players, you’re bound to expect co-operation. One by one, cards will be picked in each player’s colors, with each man at the table being careful not to alienate their neighbors so as to ensure continued co-operation. After the first pack, plans are laid out, picks are predictable and really, there’s no reason to continue watching. Right?
 

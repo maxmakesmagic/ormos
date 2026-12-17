@@ -169,9 +169,9 @@ As always, I encourage you to send me feedback via email, Twitter, or the messag
 Thanks for reading,  
 —Jon
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131217000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131217000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
@@ -181,7 +181,7 @@ Thanks for reading,
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Jon Loucks](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_JonLoucks.jpg)**Jon Loucks**  
+![Jon Loucks](https://i.ormos.uk/da/17/da179b5f953285a0f2f37278c48e7e822dbfb180a957c96700eb287c41d36110.jpg)**Jon Loucks**  
 [@JonLoucks](https://twitter.com/jonloucks)  
 [Email Jon](https://web.archive.org/web/20131217000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Jon%20Loucksamp;amp;headline=%5BText%20Me%20Maybe%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131217000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Jon%20Loucks)  
 [Uncharted Realms Archive](https://web.archive.org/web/20131217000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=Uncharted%20Realmsamp;description=Uncharted%20Realms)  

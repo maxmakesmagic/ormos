@@ -46,7 +46,7 @@ render_recovery: []
 ---
 After three grueling days, it's the final round of individual competition before the cut to the Top 8. Katsuhiro Mori of Japan comes into this round living a nightmare and a dream all at once. After winning his first round this morning he had a lead over the field, likely needing just four points in five rounds to lock in a Top 8 spot. Since then he's lost four times and drawn once in a collapse that, should he miss Top 8 here, would be one of the worst Day Three disasters from any leader in the history of **Magic**'s World Championships.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm18_postemamori.jpg)*Mori and Postema enter. Only one leaves.*
+![](https://i.ormos.uk/53/85/538565d74051ffb635531148ff41a7735a7d15d2bcf332fa253c2edc83583fcf.jpg)*Mori and Postema enter. Only one leaves.*
 
 Facing him is a player from the Dutch national team, Bas Postema. Bas also needs a win here to make Top 8, but he has already lost to Mori once this week (in the draft event). But, Bas has a much better 3-1-1 record with his Extended deck Friday.
 
@@ -65,7 +65,7 @@ This one started with an old favorite: "Land, bolt you." In **Magic**'s earliest
 
 At this point Mori cast an end-of-turn [Fact or Fiction](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction), getting a choice between triple [Fire](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)/[Ice](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice) or [Island](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)+[Isochron Scepter](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter). The Japanese player jumped at the big stack, then cast a main-phase [Cunning Wish](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) for [Pulse of the Fields](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Fields) (Mori: 8), using his last mana to cast [Orim's Chant](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orim%27s+Chant) on his opponent's upkeep, which drew an exasperated look from Postema. Postema thought hard, then decided to just play a land and burn for 6. (Bas 9, Mori 8)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm18_postema.jpg)*Postema needed to race with his Boros buddies.*
+![](https://i.ormos.uk/b8/d3/b8d394eef852a99a61ad40a8edc5d5bb145f3a7d2773845724fde59ccea0893d.jpg)*Postema needed to race with his Boros buddies.*
 
 On Postema's next turn it was flashback [Firebolt](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt), but Mori cast Pulse, then [Ice](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice)d his opponent's last land twice to cycle into a hand that allowed a protected [Fact or Fiction](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) next turn.
 
@@ -93,7 +93,7 @@ Time for the decider, and both players were showing the strain. Here's how the e
 
 The [Fact or Fiction](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) revealed five spells and ended up being a choice between [Thirst for Knowledge](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) and [Pulse of the Fields](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Fields) or [Wrath](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath)+[Fire](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)/[Ice](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice)+[Counterspell](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). Mori thought forever on this one, clearly agonizing over the choice. In the end he took the big pile and cleared the board, dropping to a vulnerable 4 life with no mana to protect himself.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm18_mori.jpg)*Mori deliberated through many late-game turns.*
+![](https://i.ormos.uk/8e/90/8e90a0e093a1b111ed4159c3a500c73e23750ad7a659594a54f7a366c2959f9e.jpg)*Mori deliberated through many late-game turns.*
 
 He passed the turn.
 

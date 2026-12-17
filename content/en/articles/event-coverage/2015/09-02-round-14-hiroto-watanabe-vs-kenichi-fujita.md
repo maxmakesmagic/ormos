@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/865.jpg)*Hiroto Watanabe vs. Kenichi Fujita*
+![](https://i.ormos.uk/5f/01/5f01fcce54d93db6f078ad18ca349c48849abc5af80f3b000891c21b66e8e12f.jpg)*Hiroto Watanabe vs. Kenichi Fujita*
 
 Grand Prix Kobe has proved that the Invasion Block Constructed format is all about tempo, as Hiroto Watanabe and Kenichi Fujiya displayed in spades. Both players were running the red-green-blue "BBB" (Bears, Bounce, Burn) deck. The Bears (Gaea's Skyfolk, Blurred Mongoose, Kavu Titan) rush in to do the early damage. Repulse and Temporal Springs cover bounce. Neither Watanabe nor Fujita packed the Springs, however, preferring to focus on the Burn (Urza's Rage, Fire/Ice, and Prophetic Bolt). While both were knocked out of Top 8 contention with their 9-4 records, the winner would still have a strong shot at finishing in the money.
 
@@ -63,7 +63,7 @@ The pressure was on for Fujita, who Repulsed one of the Titans back home. But th
 
 Fujiya could have taken a risk and attacked with his Titan, but kept it home to cover him. Watanabe immediately sent his 5/5, and Fujiya's blocked for the trade. A Repulse would give major card advantage for the caster, but none were forthcoming. Watanabe then used Fact or Fiction to enlarge his hand, taking the proffered pile of Mystic Snake, Exclude, and a forest over Jungle Barrier and another Fact or Fiction. He then untapped and summoned a Gaea's Skyfolk. Fujita answered with his own Skyfolk. The flying fish then took turns hitting their master's opponents for two until Fujiya was at 6 while Watanabe sat at 14. Finally Fujita kept his Skyfolk home and fish killed fish. Smelling a victory, Watanabe threw another Prophetic Bolt at Fujita, who lacked the counter. An additional Fire sealed Fujita's doom.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/867.jpg)*Hiroto Watanabe*
+![](https://i.ormos.uk/3d/3a/3d3a088a08ef18e855a6f78345257a39c608f97b869a2215de4080776cdbfed4.jpg)*Hiroto Watanabe*
 
 All this action took place at a blindingly fast pace (eight minutes), and the sudden break in the match's tempo shouted out silently as the two players surveyed their sideboards. Fujiya added the obligatory Gainsays along with Jungle Barrier and Excludes. Watanabe also added Gainsay and Jungle Barrier, and also included 2 Shivan Wurms. Surprisingly slow in a tempo deck, the Wurms could punch through both Jungle Barriers and Kavu Titans with near-guaranteed impunity.
 
@@ -75,7 +75,7 @@ Fujita's stock rose dramatically as he successfully cast a Fact or Fiction at th
 
 Watanabe tested Fujiya's countermagic reserves by playing a Gaea's Skyfolk. Fujiya offered up the expected Exclude, which was countered by a Mystic Snake. Watanabe's expectations for the Skyfolk were dashed with a Fire. Fujiya played his 12th land, and passed the turn. Watanabe muttered that he smelled Urza's Rage in quantities of more than one and Fujiya did not fail to prove Watanabe's prediction.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/866.jpg)*Kenichi Fujita*
+![](https://i.ormos.uk/c8/5a/c85ae427d08ae9e6e67fb448f1cad9e9f1fd99db7c4575d02d814b2f9c284f80.jpg)*Kenichi Fujita*
 
 After the sturm und drang of Game 2, both men were visibly fatigued. Game 3 was fairly straightforward. Watanabe played first and played bear after bear for the first 6 turns, each of which met with a blocker or burn spell. Both let their single surviving Gaea's Skyfolk lower their opponents' life total, with Fujita slipping to 7 and Watanabe to 12. Fujita then kept his flying bear home, and let it trade for Watanabe's.
 

@@ -52,7 +52,7 @@ archive_source:
   sha256: 3997129490b0140d4927de10420e9c6162bfc33449f324fdcbc9b606fbac1f10
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/Winner_Shot.jpg)
+![](https://i.ormos.uk/01/df/01df1d984878226eee2eb4d760caf322a90e3ca3382bac5add083f34936c1683.jpg)
 
  
 
@@ -79,7 +79,7 @@ The largest event in Mainland China has come to an end and Grand Prix Beijing wi
   
   
 
- [![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)  
+ [![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbei14/day2) 
 
  [![](http://archive.wizards.com/mtg/images/daily/events/arrowRR.png)  
@@ -108,7 +108,7 @@ When Sawada used [Ultimate Price](https://web.archive.org/web/20140402000000/htt
 
 Lyev Skynight and [Mutavault](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) mopped things up and both players reached for their sideboards.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/qf_sawada.jpg)
+![](https://i.ormos.uk/73/a3/73a310ae201d626e2bf86db7b831cfb9367827db24fdfa70f57ec611122d2d6a.jpg)
 
  
 
@@ -124,7 +124,7 @@ Despite the resistance, Sawada proceeded to bolster his army with [Brimaz, King 
 
 With the life totals at 13 to 7 in Nakamura's favor, [Obzedat, Ghost Council](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council) arrived too late to make a difference.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/qf_nakamura.jpg)
+![](https://i.ormos.uk/bc/b8/bcb859b180b9c741147ab4ed0ac2f76066809095c3985b339bc3ad87f7986ab7.jpg)
 
 *Shuhei Nakamura equalizes the score with [Pack Rat](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) and [Desecration Demon](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon).* 
 
@@ -170,7 +170,7 @@ Nam began with a [Thoughtseize](https://web.archive.org/web/20140402000000/https
 
 Nam pushed on with the disruption with a [Thoughtseize](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), then both players summoned [Desecration Demon](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon)s, who dutifully glared at each other through the skies. Watanabe started using Rat Pack tokens to tap down Nam's [Desecration Demon](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon), knocking the GP:Melbourne champion down to dangerously low life. Nam pondered his options. With a [Mutavault](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and 3 other lands on the board, he could stave off the Demon for a turn if necessary. He attacked, knocking Watanabe to 13, then summoned a second Demon and passed.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/qf_nam.jpg)
+![](https://i.ormos.uk/fe/f7/fef7a50a309f4b4c724dfb6f90b798e49f6a3cc42458d1b3cf4cc6a84400e305.jpg)
 
 *Nam considers some triggers*
 
@@ -188,7 +188,7 @@ Nam attacked through the air for 7, then summoned a [Gray Merchant of Asphodel](
 
 A [Thoughtseize](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) from Watanabe stripped Nam of an underworld connections, and a follow-up [Duress](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) on the second turn took another one, but Watanabe failed to play a second land. Intrigued, Nam tried a [Thoughtseize](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) of his own and Watanabe spread a hand full of [Underworld Connections](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections), a [Bile Blight](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight), and another pair of [Thoughtseize](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/qf_watanabe.jpg)
+![](https://i.ormos.uk/9f/42/9f429332cbe2eee351547d77caf1f416022fcd694f32e2d2a9affe5b72a22d7a.jpg)
 
 *Packing Rats like there's no tomorrow.*
 
@@ -226,7 +226,7 @@ After the game, Watanabe reconstructed his opener - triple [Thoughtseize](https:
 
 Pu was able to fling a plethora of burn at Shimizu before [Ephara, God of the Polis](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephara%2C+God+of+the+Polis) and [Master of Waves](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) could seal the game for Shimizu. A combination of [Skullcrack](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcrack), [Searing Blood](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood), [Lightning Strike](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) and [Warleader's Helix](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warleader%27s+Helix), coupled with some early damage from [Mutavault](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) brought the game to a speedy end.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/qf_pu.jpg)
+![](https://i.ormos.uk/ca/35/ca358a2cdcc46c8ef77bac86cb5dd3adba2745f7916e70eb45c96a3cc97b100e.jpg)
 
 *Sherwin Pu was able to outrace [Master of Waves](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) to clinch Game One.* 
 
@@ -246,7 +246,7 @@ Pu was in serious trouble right now. Down to just 7 life, not only did he need t
 
 With his [Chandra's Phoenix](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) tapped down with [Tidebinder Mage](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage), Pu wondered if he could still win this one. The idea seemed far-fetched and even though he was holding on to [Boros Charm](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm), it seemed like a futile attempt.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/qf_naoki.jpg)
+![](https://i.ormos.uk/78/87/788759d4115f5a141f39267938fd0eb22c5041f29f02a405f2606bd1f266f167.jpg)
 
 *Chandra was behind Naoki Shimizu, but most certainly not on his side.*
 
@@ -314,7 +314,7 @@ A brief glimpse of hope shimmered in the distance for Watanabe, when he buffed h
 
 Well, not for very long though. Ge was ready with [Searing Blood](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) to kill one of the [Pack Rat](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s and a third [Boros Charm](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm) prompted Watanabe to reach for his sideboard.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/sf_ge.jpg)
+![](https://i.ormos.uk/27/78/27789f597a5e11786e3df0e09868636b8cf6f8188368a0f6db704b00e7e8ddc0.jpg)
 
 *Triple [Boros Charm](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm)s lead Ben Ge to victory.* 
 
@@ -350,7 +350,7 @@ A pair of [Duress](https://web.archive.org/web/20140402000000/https://gatherer.w
 
 **Ben Ge 1 – Yuuya Watanabe 2**
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/sf_watanabe.jpg)
+![](https://i.ormos.uk/5e/62/5e6237835dd76a76326bd99f8cf511fad04f54f29bcde2306b0f43d71469e82a.jpg)
 
 *Yuuya Watanabe does his maths... Yup, we think he is still Alive & Well.*
 
@@ -384,7 +384,7 @@ Pu and Sawada faced off in the first round of Day 2, where, according to Sawada,
 
 Sawada led things off with a [Soldier of the Pantheon](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon), which Pu [Magma Jet](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet)ted. Sawada followed up with a Brimaz, while Pu had a Trouble for 6. Pu tried to mount some pressure with a [Chandra's Phoenix](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix), but Sawada had a [Detention Sphere](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) for it. A [Magma Jet](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) and [Searing Blood](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) took care of the Brimaz, but Sawada had a second to mount more pressure on Pu.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/sf_sawada.jpg)
+![](https://i.ormos.uk/92/99/929930672315fd5fdf7bc31af708a099f6b35404fcbf2dab1ef9b578ffccbff1.jpg)
 
 *Sawada contemplates a fiery end for his creatures*
 
@@ -408,7 +408,7 @@ Pu, fighting a losing battle, visibly slumped when Sawada summoned a [Blood Baro
 
 Pu led with a [Mutavault](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), cracking in at Sawada on his second turn. Sawada had only lands, taking 4 points of damage before dropping an untapped watery grave to summon a [Sin Collector](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector). Pu spread a hand of [Magma Jet](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet), [Shock](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), [Boros Charm](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm), [Blind Obedience](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Obedience) and [Warleader's Helix](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warleader%27s+Helix), Sawada picking the [Magma Jet](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/sf_pu.jpg)
+![](https://i.ormos.uk/64/1c/641cb996272f95f7ef858cb1e4907097bb3d8ad731e9fd3c285fc2048d499b6b.jpg)
 
 *Pu's only problem is figuring out which burn spell to cast first.*
 
@@ -454,7 +454,7 @@ Watanabe had no intent of winning that way though, as he activated both his [Mut
 
 Since Watanabe was at 9 life himself, he declined to attack with [Mutavault](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), because his opponent's [Searing Blood](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) would potentially put him in danger zone. Playing it safe, he decided to spend two turns attacking with [Desecration Demon](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) instead.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/f_watanabe.jpg)
+![](https://i.ormos.uk/5e/62/5e6237835dd76a76326bd99f8cf511fad04f54f29bcde2306b0f43d71469e82a.jpg)
 
 *Yuuya Watanabe does the math and plays it safe to win Game One.*
 
@@ -470,7 +470,7 @@ Watanabe wasted no time using double [Duress](https://web.archive.org/web/201404
 
 Watanabe cushioned his life total with a pair of [Gray Merchant of Asphodel](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel), but without other permanents in play, that only gained him a measly 6 life. Twelve life was not a lot when the duo of [Chandra's Phoenix](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) was dealing four a turn. The final kick was delivered by [Boros Charm](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/f_pu.jpg)
+![](https://i.ormos.uk/ca/35/ca358a2cdcc46c8ef77bac86cb5dd3adba2745f7916e70eb45c96a3cc97b100e.jpg)
 
  
 

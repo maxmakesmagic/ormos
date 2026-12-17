@@ -44,7 +44,7 @@ archive_source:
   sha256: cf6df925dc846e8dde685902f84b198e3dfa0fd8f7e88a3c83c0f914543d756e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/900.jpg)*Antoine Ruel vs. Jakub Slemr*
+![](https://i.ormos.uk/a7/48/a748b6c6fb6678b6097edd0ad5fcea04531fb70adb76c325b0f912ea38d12a6d.jpg)*Antoine Ruel vs. Jakub Slemr*
 
 ### Pre-Game
 

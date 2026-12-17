@@ -44,7 +44,7 @@ archive_source:
   sha256: a903664c1bd79a1d4d8c165fbd8f9d7062b39f335661b45b4870669b8d2c1d40
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/fm7_1.jpg)
+![](https://i.ormos.uk/66/64/6664a83d068b101f3060904884c7713fade882c9f9b9c8c018ef1418061d0361.jpg)
 
 Kai was the last player with an unblemished record coming into today's action. He defeated Mike Thicke in round six yesterday to accomplish that feat. The Ottawa based player qualified for this event after he finished in second place at the Montreal Regionals. He had never participated in a tournament of this magnitude before but had acquitted himself quite nicely to this point. His deck was red-white with a smidge of blue to make his [Cobalt Golem](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobalt+Golem)s fly.
 

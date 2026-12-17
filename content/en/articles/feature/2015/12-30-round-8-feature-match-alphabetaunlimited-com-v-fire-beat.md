@@ -54,7 +54,7 @@ render_recovery: []
 ---
 *Josh Bennett*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/940.jpg)
+![](https://i.ormos.uk/ef/53/ef535a28356055fdd4362b5bad7240286bd47bd3c08cde6d654dd5613efbe2c2.jpg)
 
 This was a revenge match, to be sure. ABU took down Fire Beat in the quarterfinals of Grand Prix - Yokohama earlier this season, and went on to win the tournament. Fire Beat are definitely out for blood.
 
@@ -64,7 +64,7 @@ Meanwhile, Dan Clegg was taking advantage of Tsuyoshi Fujita's mana-stumble to b
 
 Williams was holding his own against Ikeda, weathering the storm of Flametongue Kavu and Terminate with his multiple Lava Zombies. He busted through for seven, and used Maggot Carrier for the kill.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/939.jpg)
+![](https://i.ormos.uk/6a/d8/6ad82e0d80d9ab6d50e7944d4eabc774429cc51616b56d44d6bd905d06072225.jpg)
 
 Benafel seemed to have his game in his pocket, having just resolved Armored Guardian, but he was caught with his pants down by a kicked Desolation Giant from Nobushita. He fought back with a doubly-kicked Stormscape Battlemage, but the damage had been done.
 
@@ -76,7 +76,7 @@ Nobushita was shocked when his last hope to turn the tide, a Fleetfoot Panther w
 
 Williams second game against Ikeda was sent back to square one when Ikeda enchanted his Flametongue with Bloodfire Infusion and cleared the board. Unfortunately for him, his hand of Agonizing Demise, Mind Extraction and Diabolic Intent was no good against Williams's topdecked Zombie Boa. Williams took the first match for ABU.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/938.jpg)
+![](https://i.ormos.uk/67/3d/673d4db3950c9cc32a97067ad1a082b276527394fa7316820c4eb1d10288d6d7.jpg)
 
 Benafel dealt with Nobushita's marauding Vodalian Serpent in Game 2, losing two creatures in the process. He evened the score with a Fact or Fiction that turned over Coastal Drake, Coalition Honor Guard, Mystic Snake, Exclude and a land. He got the Exclude and Snake, then topdecked Armored Guardian. Things were not looking good for Nobushita.
 

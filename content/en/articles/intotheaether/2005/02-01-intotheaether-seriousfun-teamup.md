@@ -110,7 +110,7 @@ I then sent this e-mail:
 > 
 > Snakes and Uyo may not be a bad match, especially if you are planning to use something like [Echoing Courage](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Courage) or [Predator's Strike](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%27s+Strike). If not and you're planning on packing the deck exclusively with critters, then here are some suggestions on my end...
 > 
-> ![Cowardice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cowardice)
+> ![Cowardice](https://i.ormos.uk/bd/09/bd09d4c795b11a6c277019f89ba2538f7ebbf66320b6c5b9ce7c6d100f04ebad.jpg)
 > 
 > *   A Genesis Chamber deck. That way you get lots of additional tokens with which to beat down, and I can... I can... I can figure out something to do with them too. {Sidenote: This is what triggered my Death Pit Offering deck from last week}
 > *   An Illusions deck with Mistforms that can take the type "Snake" and thus reap the benefits.
@@ -184,7 +184,7 @@ Note that Anthony and I chose to make our team decks complimentary, but also dis
 
  
 
-![Kumano, Master Yamabushi](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kumano%2C+Master+Yamabushi)
+![Kumano, Master Yamabushi](https://i.ormos.uk/0f/c3/0fc3c34d597976f2a7214b70b3c5f67fea2447f2a3796913d3cfb6b1efabc4da.jpg)
 
 Despite time zone differences and busy lives, Anthony and I were able to connect on four separate occassions to play. The first time we played our decks one-on-one, mostly so he could get comfortable with the interface. On the second night, we took our show to the Multiplayer room...
 
@@ -208,7 +208,7 @@ Eventually Knapp2199 found his own Scepter with [Glacial Ray](https://web.archiv
 
  
 
-![Avarice Totem](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avarice+Totem)
+![Avarice Totem](https://i.ormos.uk/c9/fa/c9fab171be1c9326e5dcc7e8c98ef7897e1771068adb5c8c56e5b2fa6e77fe39.jpg)
 
 In Game 4, adamdunbar03 showed up with a Tel-Jilad Stylus-Avarice Totem deck and was teamed with Xeria, who played a Blue/Black discard deck with [Megrim](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim), [Urza's Guilt](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Guilt), and [Mortivore](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortivore). The game moved slowly, and eventually adamdunbar03 apologetically said he had to leave. When he conceded, it was two-on-one against Xeria. Instead of conceding, Xeria fought on bravely with two [Megrim](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim), three [Recoil](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recoil)s, and three [Chainer's Edict](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict)s but, honestly, two-on-one is only fair in kung-fu movies. We won without finding [Cowardice](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice) and with Xeria wanting a rematch.
 
@@ -289,7 +289,7 @@ Would we learn our lesson? I e-mailed Anthony and said that I didn't think our t
 
  
 
-![Horobi, Death's Wail](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horobi%2C+Death%27s+Wail)
+![Horobi, Death's Wail](https://i.ormos.uk/08/53/0853edd2cfcdc0e76364c9ba1a180763b5a972fb8230ce6511c5a4288996b08c.jpg)
 
 Now we had eight cards that would render things like equipment useless and allow us to control our opponent's creatures. We had a later start to our evening, which meant fewer games this time around:
 
@@ -367,7 +367,7 @@ Then Anthony disappeared, giving me literally about five minutes to cobble toget
 
  
 
-![Coat of Arms](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coat+of+Arms)
+![Coat of Arms](https://i.ormos.uk/6f/45/6f45769db749f617e83a0f31d951ae723c1ca416709a04e6ae26371eb564d73b.jpg)
 
 And you know what? We never lost again. I was so frazzled by Anthony's announcement and my own mad deckbuilding scramble that I neglected to write down our opponents' names, the kind of decks they were playing, or game results. We played two games with the decks, though, and I remember a [Coat of Arms](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms) hitting the table in the first game to make *everything* huge, including my [Spikeshot Goblin](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) to remove blockers and Anthony's 7/7 [Mistform Shrieker](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Shrieker) and immense [Sachi, Daughter of Seshiro](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sachi%2C+Daughter+of+Seshiro).
 

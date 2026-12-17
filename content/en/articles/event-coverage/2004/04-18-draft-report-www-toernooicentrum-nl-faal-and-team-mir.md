@@ -44,7 +44,7 @@ archive_source:
   sha256: 7ff07f714a11fc867d7bcf424959162265dbd3cc7b97fb2c2558556af6ba07fc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/dr5_1.jpg)
+![](https://i.ormos.uk/a0/75/a0758611e098170572e4c30c7a385660365580ab0b54dc7036831ebfb27ae3e5.jpg)
 
 The beginning of this round was quite hectic. Schietkoe and Team Burkas went for the ID on table 1, securing the top 4 for both of them. This reporter was originally assigned to table 2, where the German team The Unusual Suspects was paired against the French team NPC all Stars. They were discussing a draw for a while.
 
@@ -101,7 +101,7 @@ Booster 16 was deep. Daniel took [Fireball](https://web.archive.org/web/20040418
 
 Andre first picked Vulshok Morningstar out of his booster, leaving [Pteron Ghost](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pteron+Ghost) for Ruud, [Wand of the Elements](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wand+of+the+Elements) for Bram and [Barbed Lightning](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbed+Lightning) for Didier in the booster. The only playables left for HaJo and Daniel to pick were three green cards. HaJo picked [Tangle Spider](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Spider) and Tel-Jihad Wolf for himself and let Daniel hate [Tanglewalker](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tanglewalker).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/dr5_2.jpg)
+![](https://i.ormos.uk/88/5b/885be509cb378b75f120cfd44092be6294fdb6577c9e2f943d9cf5661c70f2ee.jpg)
 
 The last booster of this draft was opened by Ruud. Toernooicentrum was presented with [Test of Faith](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Faith), [Razor Golem](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem), Vulshok Morningstar and [Quicksilver Behemoth](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Behemoth) as good cards. Ruud selected [Test of Faith](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Faith) over the Golem and the Morningstar went to Didier. Bram felt that he needed [Whispersilk Cloak](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak) for his Nim deck more than any of the 'convential good picks' and chose the equipment for his deck, leaving some good cards for $MIR.
 

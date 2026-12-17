@@ -205,7 +205,7 @@ render_recovery:
   - Zombie Trailblazer
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a890.jpg)　セカンドドラフト 1 戦目。  
+![](https://i.ormos.uk/4f/e7/4fe7a5e15f90d800b3224ac8c45c08b93b322a0f0ccbd8f46e65f1268607f467.jpg)　セカンドドラフト 1 戦目。  
  　再びフィーチャーマッチに呼ばれた石田格と、日本人には「カマー先生」と呼ばれ親しまれる Alan Comer との対決。
 
 　今回の石田のデッキは赤黒タッチ《シートンの願望/Seton's Desire》と、ドラフトに失敗したと本人は語る。  
@@ -215,7 +215,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a891.jpg)　先手を取った Comer は森、森、森、沼とゆっくり並べ、一番始めにキャストしたのは《取り憑かれたケンタウルス》。  
+![](https://i.ormos.uk/be/d7/bed7a65be38ea6d68b06507a639067b766cf4aa89621613e320963319103ce0d.jpg)　先手を取った Comer は森、森、森、沼とゆっくり並べ、一番始めにキャストしたのは《取り憑かれたケンタウルス》。  
  　  
  　Comer のゆったりとした立ちあがりに、石田は《蛮族ののけ者/Barbarian Outcast》、《蛮族の狂人/Barbarian Lunatic》、《薄暗がりを漂うもの/Gloomdrifter》と展開して細かくライフを削って行くが、 Comer も落ち着いて《クロロファント》、  
  《クローサの射手/Krosan Archer》と並べ、守りを固めたところで、《クロロファント》の育成を開始。
@@ -232,7 +232,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a892.jpg)
+![](https://i.ormos.uk/86/fc/86fc7d6193c2a9f6ef4dbbe9fe6e3f6ccec5d529a838ad02f5dd9b89ebfa2972.jpg)
 
 　先手を選んだ石田は 1 ターン目から《朽ちゆくインプ/Putrid Imp》、《狂犬/Mad Dog》、《墓をこじ開けるもの/Gravegouger》と並べるが、 Comer はこれを《無垢の血/Innocent Blood》、《催眠の悪鬼/Mesmeric Fiend》、《総帥の願望/Patriarch's Desire》と石田より 1 ランク上のカードで全てを対処してくる。
 

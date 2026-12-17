@@ -79,7 +79,7 @@ render_recovery:
   - Gustcloak Harrier
   occurrences: 32
 ---
-![](http://www.wizards.com/sideboard/images/euro03/a917.jpg)
+![](https://i.ormos.uk/bc/f7/bcf700d127105bf0e33a2c981b7234249b704ad14cb1d60fccf3fb3fcdfd4ce0.jpg)
 
 For the first Feature Match of the second day we have two Magic "old-timers". Tommi Hovi, the first player to win two Pro Tours ad Raffaele Lo Moro, one of Italy's most recognizable names, with a Worlds Top 8 to his credit.
 
@@ -103,7 +103,7 @@ Tommi 1-0 Raffaele.
 
 Again Hovi came out with second turn Seeker, but this time Lo Moro was ready with Flamewave Invoker to trade on the next combat step. They both followed with morphs and Tommi thought long and hard about is next attack.
 
-![](http://www.wizards.com/sideboard/images/euro03/a918.jpg)
+![](https://i.ormos.uk/12/11/121159f1076dfb6dafbd0415f6f43378ec062b179fb0935a7125f7350371e110.jpg)
 
 Eventually he sent his morph in and Lo Moro let it through. He played another morph and decided not to block incoming one. As it turns out it was Skirk Commando. Out went the first morph: Echo Tracer.
 
@@ -123,7 +123,7 @@ They retouched their sideboards in deep silence, going back and forth between ca
 
 Hovi's starting hand wasn't easy. He only had two Islands as lands and a lot of White cards. Still, he decided to stick with it and by turn three he had a Plains to play out a morph and by turn four he had a second Plains to drop Mistform Ultimus.
 
-![](http://www.wizards.com/sideboard/images/euro03/a919.jpg)
+![](https://i.ormos.uk/e1/4b/e14bbe1a0b51e83452bd67f1d688cdd348490fe112b36a4577df6696eb4de811.jpg)
 
 Lo Moro started with two Flamewave Invokers. With the ground clogging up Hovi went up with Gustcloak Harrier. In a hurry to get things going Lo Moro brought down a Torrent of Fire on the Ultimus and sent the twins in.
 

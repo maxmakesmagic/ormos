@@ -237,7 +237,7 @@ render_recovery:
   - Lure
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpyoko04/qf4_1.jpg)
+![](https://i.ormos.uk/91/4d/914d6b09b5aa4bed3cc513c80f5fc90f3eccaed47997dfd53ddd1a2cbbf8a813.jpg)
 
 **鍛冶 友浩 ：** 
 
@@ -293,7 +293,7 @@ render_recovery:
 ……1つ、疑問が残った。  
  第1ゲーム、橋本の最後の攻撃の場面だ。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/qf4_2.jpg)
+![](https://i.ormos.uk/72/d0/72d004e5e2cfebd0e0acaf60c448b2b7ac0f9c6094d71cb8e3c253e2cc4ab488.jpg)
 
 鍛冶のエンドステップに産み出した《苔の神/Moss Kami》トークンと、2体の《かまどの神/Hearth Kami》、《謙虚な武道家/Humble Budoka》がいる状況で、《苔の神/Moss Kami》と、このターン産み出せるはずのトークンが生成されなかった。ここで総攻撃をかけていたならば、そのターンに勝負が決まらなくても、間違いなく鍛冶のクリーチャー陣はズタズタになっていたと思われる。
 

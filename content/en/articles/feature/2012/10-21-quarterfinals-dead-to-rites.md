@@ -70,7 +70,7 @@ render_recovery:
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm16)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm16)
 
   
 [Pedro Carvalho  
@@ -87,7 +87,7 @@ David Ochoa
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf2)
 
   
 [Pedro Carvalho  
@@ -104,7 +104,7 @@ However, his opponent, [Channel](https://web.archive.org/web/20121021000000/http
 
 Both players were piloting Jund, but both Edel and Ochoa have their different takes on the deck. Would more instant removal and [Thrun, the Last Troll](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll) serve the Brazilian well, or would [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) and [Liliana of the Veil](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) bring victory to the [Channel](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel)[Fireball](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) team member?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_edel_ochoa.jpg)
+![](https://i.ormos.uk/b7/6b/b76b3a5899654fc48aef1f1da34a928495f1b7df84a539cf58b794d2c530a223.jpg)
 
 *Willy Edel makes his return to the Sunday stage, while David Ochoa is looking to go the distance in his first Pro Tour Top 8.* 
 
@@ -120,7 +120,7 @@ A [Thoughtseize](https://web.archive.org/web/20121021000000/http://gatherer.wiza
 
 Edel used [Inquisition of Kozilek](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) to discard Ochoa's [Terminate](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate), and followed up with [Thoughtseize](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to rid him of his last card in hand: [Bloodbraid Elf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf). [Tarmogoyf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) gave Edel a much needed blocker, but he was going to need some help against Ochoa's creatures and [Raging Ravine](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine), which had one counter already.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_ochoa1.jpg)
+![](https://i.ormos.uk/e5/ec/e5ec9bb34325a6941387646f5d436feaf8cab117464a31f664975866b00e7557.jpg)
 
 *Ochoa's in-hand spells did not remain there for long.* 
 
@@ -138,7 +138,7 @@ Both players sideboarded and shuffled up quietly as they prepared for a very ten
 
 Ochoa led with a turn one [Inquisition of Kozilek](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), revealing a hand of [Treetop Village](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village), [Wurmcoil Engine](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine), [Abrupt Decay](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay), [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), and three other lands that could get Edel all the mana he would need. [Abrupt Decay](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) hit the graveyard. Ochoa went to 19 and led into [Dark Confidant](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), which ate a [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) from Edel on the second turn.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_edel1.jpg)
+![](https://i.ormos.uk/46/ee/46eef4dfd7b8800b72ddf6db956aae90c3f5e9f7ba896d9e2567b01b93ac6543.jpg)
 
 *You have some monsters attacking me? I'm not impressed.* 
 
@@ -156,7 +156,7 @@ Ochoa was on the play for the third straight game, with both players once again 
 
 Edel's first play was [Dark Confidant](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), forcing Ochoa to use Liliana's -2, as [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) attacked for 1. [Tarmogoyf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) followed, while Edel was content to gain some life with [Kitchen Finks](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks). Liliana lost her last two loyalty counters to make Edel sacrifice the [Kitchen Finks](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks),, while [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) made sure the [Kitchen Finks](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) stayed dead before it persisted back onto the battlefield. [Tarmogoyf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) attacked as a 4/5, and Ochoa passed back after playing [Raging Ravine](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_edel2.jpg)
+![](https://i.ormos.uk/4c/80/4c802b7ee12559331a247ac811a91fbaa5317d78ee36b83fd8ffc85111538c46.jpg)
 
 *Edel fights back from a brutal start.* 
 
@@ -183,7 +183,7 @@ The fifth and final game started out in a similar fashion, with [Dark Confidant]
 
 Ochoa played a [Forest](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) from hand and quickly cast [Tarmogoyf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), which was almost immediately [Dismember](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember)ed by Edel, who added [Treetop Village](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) to his board.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_ochoa2.jpg)
+![](https://i.ormos.uk/50/c4/50c474574553bf0ba665a41993e2c7c82945c2eb793c8ab1456f30a9a72b12d6.jpg)
 
 *Ochoa bounces back from a rough start to the match.* 
 
@@ -193,7 +193,7 @@ Edel drew and played [Thrun, the Last Troll](https://web.archive.org/web/2012102
 
 Edel untapped, drew, and cast [Bloodbraid Elf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf). It found an [Abrupt Decay](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay), but it was too little, too late. [Dark Confidant](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)'s extra cards proved too back-breaking, [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) gave Ochoa a form of direct damage, and [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) on the next turn sealed the deal.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_edel_ochoa2.jpg)
+![](https://i.ormos.uk/04/39/0439e9a36a6afbdc4088a6548bd5354b0f0ffb984aa58b8919de2dab9baa1f04.jpg)
 
 *Edel was so close, but he ultimately succumbed to [Dark Confidant,](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant%2C) providing Ochoa with the necessary cards to win.* 
 

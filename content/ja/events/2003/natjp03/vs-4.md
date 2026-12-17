@@ -207,7 +207,7 @@ render_recovery:
 ---
 日本選手権ベスト 8 。
 
-![](https://www.wizards.com/sideboard/images/natjp03/a945.jpg)ここからはシングルエリミネーション 3 回戦であり、この戦いに勝てば日本代表、負ければ何も得るものはなくなる。  
+![](https://i.ormos.uk/9c/f3/9cf3240a1dc56d5ec6650a11647987ac3072146e0f7d184b80b271fb05c697fa.jpg)ここからはシングルエリミネーション 3 回戦であり、この戦いに勝てば日本代表、負ければ何も得るものはなくなる。  
  ここで勝利し、晴れて日本代表となれるのはどちらのプレイヤーだろうか。
 
 まずは、大塚。  
@@ -224,7 +224,7 @@ render_recovery:
 
 先行は志岐
 
-![](https://www.wizards.com/sideboard/images/natjp03/a951.jpg)
+![](https://i.ormos.uk/e9/f2/e9f2ee0890196efa375b18421b5f77c4facdccdb0c77115484373dff365d7879.jpg)
 
 志岐は、《ラノワールのエルフ/Llanowar Elves》 からプレイを開始し、順調な展開を見せたと思われたが、2 ターン目にプレイしたクリーチャーは 《渋面の溶岩使い/Grim Lavamancer》。 《野生の雑種犬/Wild Mongrel》 ではないことから万全の手札でないことが想像される。
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: ac8d7cdb37ea6369aad39a0f18524383f2022c73cbdb303e86bb9abeefdd024d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/r13fm2_1.jpg)
+![](https://i.ormos.uk/78/d1/78d1e0b66cc7cbe8a633aa678d184eb913ebe577c4ec79bf661f2dc99765667c.jpg)
 
 ### Game 1
 
@@ -60,7 +60,7 @@ JF Culus 1 - Raul Mestre 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/r13fm2_2.jpg)
+![](https://i.ormos.uk/cd/58/cd580c5183a165d82338d61456a03b64eeaf4ec0d92f7bb15ebba514d56da7c1.jpg)
 
 While JF played an [Arcbound Stinger](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Stinger) and [Thoughtcast](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast), Raul had a [Leaden Myr](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr), [Cobalt Golem](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobalt+Golem), and [Viridian Longbow](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Longbow), which promptly turned the Myr into a killing machine.  
  JF brought [Titanium Golem](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanium+Golem), [Auriok Transfixer](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Transfixer) and [Auriok Glaivemaster](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Glaivemaster) into play, but the Myr made the Aurioks life a short one. Raul cast another [Cobalt Golem](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobalt+Golem) and removed the [Titanium Golem](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanium+Golem) with a [Betrayal of Flesh](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Betrayal+of+Flesh). An [Awe Strike](https://web.archive.org/web/20040222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike) from JF only delayed the unavoidable, and he conceded on his next turn.

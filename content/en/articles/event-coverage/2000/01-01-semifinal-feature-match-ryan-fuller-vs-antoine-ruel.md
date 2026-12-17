@@ -44,7 +44,7 @@ archive_source:
   sha256: ec87b56541ac6e5945b955443c24077322fceb1d2bb11f762b329e7f2752045e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/875.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/ac/1c/ac1c0ff71fc523862812f5a968485637a4107c5f56cdea0139907cfc31935ca9.jpg)*Ryan Fuller*
 
 Some statistics maybe? Two out of the four Living Legends team members present in Moscow made Top 8, while all of them reached Top 16. Ryan Fuller and Antoine Ruel are facing each other in the semi-finals, playing for one more success to add to their already remarkable list of 2001 Grand Prix achievements:
 
@@ -68,7 +68,7 @@ Indeed, the next spell was played on Ruel's 16th turn. On turn 21, Antoine thoug
 
 A few turns later, it was Ryan's turn to drop his own Dromar. Antoine's attempt to exclude the monster was Absorbed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/910.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/92/59/9259c8a7bfa68d152705ee64e51d5834d219fcd0e82cee3ea316e8f422bda054.jpg)*Antoine Ruel*
 
 Having been attacked several times by the Dragon, Antoine tried to kill the Banisher a last time, playing a Meddling Mage, which Ryan excluded. In response, Antoine tried to play a Rout. As he saw Fuller's Absorb, he conceded after 40 minutes.
 

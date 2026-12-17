@@ -85,7 +85,7 @@ For this week, I'm going to stick to simple chaos strategy. If the mood hits, I'
 
 ### Three's Company
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa119_picMain_en.jpg)
+![](https://i.ormos.uk/7b/58/7b58ff492af78af690a64151d5be3132525ae8b4c887cad79dd844c1a673a653.jpg)
 
 The unique thing about three is that it's more than two, but less than four.
 
@@ -127,7 +127,7 @@ If that third player holds the door open for you and lets you pound on that poor
 
 Which brings us to our next topic.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa119_pic1_en.jpg)
+![](https://i.ormos.uk/e4/f8/e4f8d912604634cf7dbccc7296d7eb61e701efa8ab947ba1044b9daed605b600.jpg)
 
 **Two-on-one potential**. It's nearly inevitable for a three-player game to see at least a few turns spent in “two-on-one” mode. As one player emerges as the favorite to win, the other two gang up and seek to take her down. This certainly also happens in larger chaos games (when it resembles something more like vultures and hyenas battling over a corpse on the safari); but in three-player games, there's actually a realistic chance for you to beat two players at once.
 
@@ -143,7 +143,7 @@ Aggression certainly isn't the only way to go. A good control deck can often spo
 
 *Play Tips*: I've covered the aggressive deck above. Control decks, which often inspire ganging up, have an ever greater need to prioritize opponents. If you're facing down a green/white creature deck and a red/black creature deck and you plop down a [Pestilence](https://web.archive.org/web/20040413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence), the game for you immediately becomes a duel with the green/white deck. (That is, your #1 priority is to get rid of the board's ability to play a [Disenchant](https://web.archive.org/web/20040413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) or [Naturalize](https://web.archive.org/web/20040413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize).) Once you've done that, the other player may actually concede, depending on what life totals are.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa119_pic2_en.jpg)
+![](https://i.ormos.uk/bb/ce/bbced9f89418415b0eef8b57818aa59e7047a6449139e84e5d4d6b564ecbed5d.jpg)
 
 **Duel readiness.** When half of any given multiplayer game is *not* a multiplayer game, players are in a sort of shadowland between group play and casual dueling. Whether group enthusiasts care to admit it or not, multiplayer decks tend to be less efficient than duel decks. That's fine – they don't need to be super-efficient machines of death – but you need to make sure you're following some basic rules. (These will be familiar to regular readers.)
 

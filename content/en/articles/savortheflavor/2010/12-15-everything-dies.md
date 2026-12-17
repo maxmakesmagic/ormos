@@ -144,7 +144,7 @@ STILL! We are Vorthos. We are beings comfortable with fantastical logic. We dwel
 
 Traditional steel is an alloy of iron and other metals. I don't think darksteel is an alloy—that is, I don't think it is created by merging metals, nor can it be smelted to break it down into other metals. It can clearly change shapes, but I don't think it ever changes *states* in any fundamental way—it is *foreveritself*. 
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karn%2C+Silver+Golem)](https://web.archive.org/web/20101215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem)
+[![](https://i.ormos.uk/1f/36/1f3665e8f66e5a230b9105b0d253d9f8e6180a43dafbf74115646693274bcb32.jpg)](https://web.archive.org/web/20101215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem)
 
   
 
@@ -162,7 +162,7 @@ But here's the thing: I don't think darksteel can *be* a liquid.
 
 Darksteel can't be cut or hammered into shape, sure. But I think even liquefaction is inherently destructive. Without imposing too much science on a fantastic concept, I feel like a fluid intrinsically implies the *breaking* of certain structural *bonds*. Darksteel—it don't break. So I feel like you don't forge it the regular way—with just a whole lotta hot.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20101215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Forge"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Darksteel+Forge"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20101215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Darksteel+Colossus"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20101215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Forge"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Darksteel+Forge"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20101215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus"><img alt="" src="https://i.ormos.uk/cc/35/cc3585d34d350e81ddd6aa0827080bc872927beb9b1e4fb7d7ffbde16ca34b1a.jpg"></a></div></div></td></tr></tbody></table>
 
 So, yeah, as Oren points out, darksteel is probably forged by using some serious magic. But what magic can shape that which cannot be destroyed? How do you get from one indestructible form of darksteel to another, especially without going down to some kind of fluid state in between?
 

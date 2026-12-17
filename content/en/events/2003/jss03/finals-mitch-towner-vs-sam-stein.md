@@ -405,7 +405,7 @@ Sam attacked with his Wild Mongrel, then cast a Volcanic Hammer to take Mitch to
 
 Mitch cycled a Forgotten Cave and slid out his Faithful, gaining four life when it came back at the end of his turn. Mitch played a face-down morph creature and cycled a Renewed Faith, sliding the morph out and bringing Exalted Angel back in. Sam threw an Elephant Guide on his Wild Mongrel and swung, bringing Mitch to 11.
 
-![](http://www.wizards.com/sideboard/images/natus03/a713.jpg)
+![](https://i.ormos.uk/87/fc/87fc207d23b6f083b1ec4417afba0ef263251e9703a4813f39e13ca667b7d401.jpg)
 
 However, when Mitch swung with his Exalted Angel and cycled out another Renewed Faith, Sam realized the situation was hopeless and conceded rather than prolonging the inevitable.
 

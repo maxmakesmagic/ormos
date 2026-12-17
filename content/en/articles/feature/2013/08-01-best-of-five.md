@@ -67,7 +67,7 @@ One of the more interesting considerations that the World Championship brings is
 
 "We chose our Modern deck for a very specific reason," Martin Juza explained to me. He and his team of Stanislav Cifka, Shuhei Nakamura, Yuuya Watanabe, and Ben Stark all came to this tournament running UWR Flash in both Standard and Modern. Their decision to do so wasn't necessarily based on the fact that they felt that Flash was the best deck in Modern.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/5players.jpg)  
+![](https://i.ormos.uk/9d/29/9d2953410b523d26b48c86f248f187ed07a19ca6c8547b0235362b833af42a47.jpg)  
 *Five players banded together to find the perfect deck for the 2013 *Magic* World Championship's best-of-five Top 4 rounds. Their choice for three best-of-three rounds and potentially two best-of-five rounds of Modern? Blue-White-Red flash.* 
 
 "We felt this deck had the best sideboard in Modern, and we wanted to take advantage of that through the Top 4 rounds," he explained. "Winning this tournament is what matters the most, and we made our decisions based on that. Since the Top 4 is Modern, and it is best-of-five, we wanted to play the deck that presented the best 60 cards for the largest number of games. Flash has the best sideboard, so we played Flash."

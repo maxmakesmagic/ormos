@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Here's a look at the 20 teams than made Day 2 at Grand Prix – Pittsburgh. Some are old faces, some are new, but they've all showed an extraordinary knack for *Onslaught* block team sealed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a959.jpg)**2020**  
+![](https://i.ormos.uk/98/4f/984fbadaedcea65832ef7aace4fd2e32817f1c04bb702ead6618585b90a8f186.jpg)**2020**  
  Steve Wolfman, David Rood, Elijah Pollock  
 **From:** Toronto  
 **Team Name Origins:** 2020 was the average limited rating of the three original members of the team, before Wolfman was brought on board. Wolfman denies all involvement with the choice of names.
@@ -123,7 +123,7 @@ When asked about their success, Jeff said, "We're proof that MOL works; we play 
 
 The members of this team have only been playing together a short time, as Jean Charles will have to head back to France eventually, but they apparently draft online together and in their local card store as much as possible. The team has a bunch of individual accolades; Jean Charles was invited to PT: Osaka and did well at GP: Hamburg, and Pasquale attended PTs Chicago, Yokohama, and Nice. "I think we have more success because we're good friends," Jean Charles added.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a963.jpg)**Prodigy**  
+![](https://i.ormos.uk/30/5e/305ea651e53eb226a6f01cda241f0a691bc8b6e0c85f8007220404fdb47992fa.jpg)**Prodigy**  
  Manny Orellana, Charles Gindy, Jamie Duguid  
 **From:** Florida  
 **Team Name Origins:** "It came from me," says Manny. "I used to play checkers, and I was like the Checkers Prodigy."
@@ -151,7 +151,7 @@ The are teams of good players, and then there are good *teams*, meaning those gr
 
 These three are part of the hotbed of Dairy Belt Magic, Madison. The area has been home to great players like Bob Maher, Adrian Sullivan, and Dustin Stern, putting Supernova in good company. All three are rabid drafters and fans of the 5-color format, and their love of the game has certainly paid off this weekend. Each has a handful of PT appearances to his credit.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a986.jpg)**Team Togit**  
+![](https://i.ormos.uk/01/57/0157c08aa260598f72a40848d8ffea76ab8f5df26d8a079497e207884a6ae452.jpg)**Team Togit**  
  Patrick Sullivan, Craig Krempels, Adam Horvath  
 **From:** New Jersey  
 **Team Name Origins:** Store that Sullivan co-owns, "The Only Game In Town"
@@ -179,7 +179,7 @@ Tim Aten has some Magic playing accomplishments to his name—Ohio Valley Region
 
 All of their accolades are individual honors; even though they've been playing Magic together for a while, and are all very close friends, they haven't had much success playing as a team. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a955.jpg)**Ubermenschen**  
+![](https://i.ormos.uk/4e/c6/4ec6a74a528509d56a6378cd294ae6625bfa55f791e776cce7570658110be430.jpg)**Ubermenschen**  
  Ken Ho, Ben Rubin, Brian Kibler  
 **From:** California and Georgia  
 **Team Name Origins:** A consciously pretentious reference to the great philosopher Freidrich Neitzsche. Rubin tried explaining it... the Ubermensch, or "Overman," is free from the morality and guilt that society imposes and sets his own standards of excellence.

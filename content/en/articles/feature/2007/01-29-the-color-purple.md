@@ -99,7 +99,7 @@ archive_source:
   sha256: 5294578f31739631b189c773188b7e9ce7b3f431190b3dcb63698ac82b8819c0
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/magic/images/cardart/gpt/invoke_the_firemind.jpg)
+![](https://i.ormos.uk/8c/93/8c93433e3b36fbabcbe55b39d5ef0a31f56ce5253af900997711552a4307a19c.jpg)
 
 In a reality not far from the one we live in, a player slowly opens his first pack of *[Planar Chaos](https://web.archive.org/web/20070130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Chaos)*, savoring the anticipation of seeing an entirely new set. His eyes hungrily devour the first few commons, appreciating the art, the ability, the power and toughness before moving on to the next. He's sliding the third card downward to reveal what's underneath, when suddenly he stops, taken aback. The color of the next card isn't white, or green, blue, red, or even black, it's…
 
@@ -219,7 +219,7 @@ The sixth color, as the most compelling direction to explore, quickly became our
 **To:** Rose, Bill; Place, Matt; Rosewater, Mark  
 **Subject:** Purple
 
-![](http://media.wizards.com/legacy/global/images/ps_feature386_1.jpg)
+![](https://i.ormos.uk/61/93/61938a671b7de3ba32f38fe05a724a31342ad1e6780304fe53be9a1ead2f3c01.jpg)
 
 It looks like option 4 is the most promising (take slices of the pie away from existing colors). We add purple in between blue and black on the color wheel, and colors like their neighbors and hate the color directly across from them. They could also dislike the other colors, or that could be a neutral relationship. The basic land would be \[Cave\], and it would probably be a 16th card in each pack.
 
@@ -280,7 +280,7 @@ Here's my plan for experimenting with purple -
 
 * * *
 
-![](http://media.wizards.com/legacy/magic/images/cardart/gpt/gelectrode.jpg)
+![](https://i.ormos.uk/9f/73/9f7306552f2fd2397fe601801e40afa191050fdd25c03da75797ba05cd8b0c69.jpg)
 
 Over the next few design meetings we hammered out the core essence of purple. Discard was quickly thrown out and replaced with direct damage, mainly to keep purple from playing like a traditional blue-black control deck (ironically, this made it play somewhat like blue-red, the two colors that mix to create purple, but this was a coincidence). We also gave it two unique creature mechanics and hit upon the idea of making the 11th common slot always be purple. This would hardly be noticeable but would increase the number of purple cards in each draft significantly.
 

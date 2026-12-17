@@ -621,7 +621,7 @@ render_recovery:
   - Vitality Charm
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpphi02/a998.jpg)
+![](https://i.ormos.uk/9c/69/9c6966752b94fc4e9a7cd8b80e602c6e566ff35861bb3027e624c0bff0c2c7e7.jpg)
 
 Ken Krouner has played Magic seemingly forever, but only recently dedicated himself to bringing his game to the next level. He landed a top sixteen finish at US Nationals, and smashed his way into the top eight at Worlds this year. And when I say smashing, I mean absolutely destroying his opponents, winning twelve straight matches in a row! 
 

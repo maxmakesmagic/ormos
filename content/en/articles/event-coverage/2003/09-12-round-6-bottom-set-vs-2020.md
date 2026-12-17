@@ -44,7 +44,7 @@ archive_source:
   sha256: 6d014db10c70b71eff5ffdbb2a5d878c63eb0faf54b23b126a15c9ad7b3f87c6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a897.jpg)
+![](https://i.ormos.uk/0c/ab/0cab1ef59b573fe9371dc9307cfd096046ab43d03244bc3f18ccaab613ec1303.jpg)
 
 Poor 2020. They started their weekend off by getting squashed by Phoenix Foundation, and now they face most of their other nemeses from last year: Bob Maher and Neil Reeves. They've since ditched Gary Wise in favor of Dave Williams, and after a disastrous performance as Courtney's Men, they decided to switch it up and go with "Bottom Set." One of these two teams will not be competing tomorrow.
 
@@ -77,7 +77,7 @@ Maher looked over and saw Pollock scooping up a pair of [Sparksmith](https://web
 
 "You won a game with two [Sparksmith](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)s on the other side of the board?!?!" -- Bob Maher
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a898.jpg)
+![](https://i.ormos.uk/60/48/6048e736c4676990ab910de62c720d0d401e916875f815f3353e1fd564c3680a.jpg)
 
 "They did come down when I was at 5." -- Elijah Pollock
 
@@ -97,7 +97,7 @@ Wolfman's mana flood soon became apparent. His Cutthroat fell to [Accelerated Mu
 Maher 2 - Wolfman 0  
  Bottom Set 1 - 2020 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a899.jpg)
+![](https://i.ormos.uk/5f/d8/5fd81972c120c9c77f64a79604f69ed10f4f7f17e01a2ff2333a9e0493330f46.jpg)
 
 Pollock opened his third game with [Glory Seeker](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker) and [Zealous Inquisitor](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Inquisitor). Williams rallied with morph and [Thoughtbound Primoc](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbound+Primoc). Pollock swung all-out, and caught the Primoc with [Piety Charm](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Piety+Charm). He had no follow-up, however.
 

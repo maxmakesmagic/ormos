@@ -55,7 +55,7 @@ render_recovery: []
 ---
 ### PS2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/t4_ps2.jpg">&#10;      <i> PS2、左から森田 雅彦、黒田 正城、森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2b/b4/2bb4328b6250570b1eea0a2ce92fa7bbdf41ab85bc29842951a6de907a0cbff1.jpg">&#10;      <i> PS2、左から森田 雅彦、黒田 正城、森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **黒田 正城**（大阪）  
 **森 勝洋**（東京）  
@@ -71,7 +71,7 @@ render_recovery: []
 
 ### Gatos Brilhantes
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/t4_gb.jpg">&#10;      <i> GatosBrilhantes、左から志村 一郎、小室 修、笹川 知秀</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d2/fe/d2feeaa970dd1634953748e1bc08a7c226e0c213ff60358f3d9896dbcfff223a.jpg">&#10;      <i> GatosBrilhantes、左から志村 一郎、小室 修、笹川 知秀</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **笹川 知秀**（山梨）　読みは　○ささがわ　×ささかわ  
 **小室 修**（東京）  
@@ -87,7 +87,7 @@ render_recovery: []
 
 ### www.shopfireball-pros.com
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/t4_fb.jpg">&#10;      <i> www.shopfireball-pros.com、左から石田 格、池田 剛、岡本 尋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/37/2e/372e60abc0d599aaa381d9605ba6e5912ff2857a699ef51d3b7eba6cdb75118a.jpg">&#10;      <i> www.shopfireball-pros.com、左から石田 格、池田 剛、岡本 尋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **石田 格**（東京）  
 **岡本 尋**（愛知）  
@@ -105,7 +105,7 @@ render_recovery: []
 
 ### One Spin
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/t4os.jpg">&#10;      <i> One Spin、左から斉藤 友晴、津村 健志、鍛冶 友浩</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e3/36/e33674e529ca090bf927cbff9cb9d40f1283246cf7b4c04a58bad4c56dc03583.jpg">&#10;      <i> One Spin、左から斉藤 友晴、津村 健志、鍛冶 友浩</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **鍛冶 友浩**（埼玉）  
 **斉藤 友晴**（東京）  

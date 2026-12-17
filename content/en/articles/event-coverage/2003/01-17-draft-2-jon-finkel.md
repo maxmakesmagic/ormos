@@ -44,7 +44,7 @@ archive_source:
   sha256: 08c8440e7c0d25789bb8cff49ba8c839e6cd97c0a49b060ba953c319ffa39f08
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a960.jpg)
+![](https://i.ormos.uk/6c/3b/6c3b9cc0794c17ce41316ecd3f3d0ac79ef6160cf58d222b2451ad4f803d2d27.jpg)
 
 There was a time when Jon Finkel was considered the best player in history, and that everyone else was on a level below him. Over the past few years, Kai Budde has taken that title away, while Jon has been struggling to stay on the Tour, much less winning them. However, he started today in top form, with a perfect 4-0 record going into his second draft table. It's still a bit early to tell, but the Finkel of old may be back, and ready to make a run at the Top 8 stage. It's a place he used to be very familiar with, but hasn't visited lately.
 

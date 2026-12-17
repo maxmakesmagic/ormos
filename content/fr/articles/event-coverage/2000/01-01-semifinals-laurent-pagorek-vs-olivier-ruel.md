@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by kipik*
 
-Laurent contre Olivier, un match qui fait un peu une finale avant l'heure. Mais le hasard en a decide autrement : un seul des deux aura la possibilite de concourir pour le titre.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/865.jpg)
+Laurent contre Olivier, un match qui fait un peu une finale avant l'heure. Mais le hasard en a decide autrement : un seul des deux aura la possibilite de concourir pour le titre.![](https://i.ormos.uk/f1/2a/f12aa71822c11266c82b92ca4163cd24fb421f24de1e19edb17a4df07df913de.jpg)
 
 Tous deux en sont arrives la en choisissant de jouer des jeux " contrôle ". Mais, si Olivier est parti sur une solution eprouvee (un Blanc/Bleu Meule-Mageta), bien adaptee au metagame attendu, Laurent a lui opte pour un jeu de son cru, derive du Nether Go avec lequel il a remporte le Championnat Regional Bretagne-Pays de Loire. Avec un jeu nettement plus agressif que celui d'Olivier, Laurent part avec un leger avantage sur le papier. 
 

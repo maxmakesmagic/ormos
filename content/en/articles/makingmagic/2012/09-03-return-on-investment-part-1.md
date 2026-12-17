@@ -266,8 +266,8 @@ Whew! I've filled up an entire column and I haven't even gotten to the start of 
 
 Until then, may you enjoy revisiting a beloved land.
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_leftOfButton.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_Button_Static.jpg)](https://web.archive.org/web/20120903000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtg/event/mcelebration-facts)![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_rightOfButton.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_Bottom.jpg)

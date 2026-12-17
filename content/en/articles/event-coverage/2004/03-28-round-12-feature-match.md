@@ -44,7 +44,7 @@ archive_source:
   sha256: 5c6b2f1be1dcb0523da31d62536e561290274bb74e405043eec2e7927a397ce3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm15_1.jpg)
+![](https://i.ormos.uk/75/4f/754f49f179caa777d902ae03a70324e1b30fedf03376d6a43a1ce9aeb6f2dbf1.jpg)
 
 Both players are on 9-2, and a loss puts either out of contention for the top eight, so this is a critical match for both. Richard Moore is an upcoming English player who is starting to find success on the tournament scene after starting out a judge. Richard still holds amateur status so is set to make a fair sum no matter what happens. Armin has been here before, having made the top eight of GP Prague last season.
 
@@ -90,7 +90,7 @@ Armin then played a [Nuisance Engine](https://web.archive.org/web/20040328000000
 
 Armin's [Arcbound Bruiser](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Bruiser) eventually chump blocked Richard's [Tangle Golem](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem), and Richard expended his last card - [Echoing Truth](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth) - to return Richard's [Pewter Golem](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) before blockers. Richard was down to one card but Armin was completely out, and down to seven life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm15_2.jpg)
+![](https://i.ormos.uk/dd/3b/dd3ba169673393f73951bbc06c956b0bf2f1a4f2fa047e713ddc3c057cde144a.jpg)
 
 Armin made a Pest during his upkeep and sacrificed his [Nuisance Engine](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nuisance+Engine) to the [Molder Slug](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug). He had no plays on his turn. Richard untapped and floated black mana, then sacrificed his [Darksteel Ingot](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Ingot) before drawing and placed a regeneration shield on the [Pewter Golem](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) in his draw step. He attacked, and Armin blocked the [Pewter Golem](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) with a Pest, while his Slug took out Richard's [Tangle Golem](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem). Armin was down to three. Richard played out a [Nim Lasher](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Lasher) and passed.
 

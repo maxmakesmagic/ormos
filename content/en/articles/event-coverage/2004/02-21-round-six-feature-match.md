@@ -44,7 +44,7 @@ archive_source:
   sha256: 5eb2db461270a9e294d5cc03682a4e22c63936f4c05cb2e4a044061f5629ed82
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/r6fm1_1.jpg)
+![](https://i.ormos.uk/20/05/2005d744e4822b87d73f36311d9330f39a3d80dd96f256672910a78217dd92e2.jpg)
 
 Gutierrez is another trial winner riding his deck to a perfect score so far. Across from him sits a player we have been calling a veteran for years. Levy is a perennial top finisher in European Grand Prix's and was one of the victims of the huge crowd in Grand Prix Munich (where despite over one thousand players only sixty-four reached the second day, meaning a 7-1-1 score was NOT enough for day two).
 
@@ -86,7 +86,7 @@ The only plan Demetrio could come up with was to swarm Levy. He played [Cobalt G
 
 But the Spanish wasn't out of it yet. He tapped six mana and showed his own power rare: Prismatic Angel. Glissa ate up the last artifact and [Chittering Rats](https://web.archive.org/web/20040221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) took the last card out of Gutierrez's hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/r6fm1_2.jpg)
+![](https://i.ormos.uk/a7/f9/a7f948ed8f9dd02e7ab2af511d3a45acdeaa60c49c84eb6df31c75575b9659ba.jpg)
 
 With the table under control Levy started dropping creatures, staring down the lone Angel. Eventually he sent [Slith Bloodletter](https://web.archive.org/web/20040221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Bloodletter), [Chittering Rats](https://web.archive.org/web/20040221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats), [Copper Myr](https://web.archive.org/web/20040221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr) and Acrbound Crusher into the Red Zone. Demetrio sank to five.
 

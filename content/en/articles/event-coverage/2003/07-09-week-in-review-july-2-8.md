@@ -301,7 +301,7 @@ The sixth annual European Championships took place last weekend in lovely London
 
 An interesting variation on the 3 rounds of Standard, 6 rounds of draft, 3 rounds of Standard format was used... 3 rounds of Standard, 7 rounds of draft, 3 rounds of Standard.
 
-![](http://www.wizards.com/sideboard/images/euro03/826.jpg)
+![](https://i.ormos.uk/4c/a2/4ca2d502c7eb90a9e44e71f234531feb54224c661e3e2bd828a7061b6eff48d2.jpg)
 
 It was the first large tournament to use *Scourge* for Constructed, and there were some interesting new developments. Gabriel Nassif turned heads with his latest creation Ebony and Ivory, which utilized a whopping six Decrees. Kai Budde and Dirk Baberowski unveiled a dazzling Mind's Desire combo deck, and Jan Doise packed a hearty goblin deck with all the Scourge fixins'. You can find all of the decklists [here](/en/events/2003/euro03/2003-european-championship-all-standard-decks).
 

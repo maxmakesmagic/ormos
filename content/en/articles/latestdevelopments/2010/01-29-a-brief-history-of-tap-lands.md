@@ -382,7 +382,7 @@ Now that that's out of the way, let's talk about *Worldwake*.
 
  
 
-<table><tbody><tr><td>&#10;					<div>&#10;						<div><img alt="Treetop Village" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Treetop+Village"></div>&#10;					</div>&#10;				</td>&#10;				<td>&#10;					<div>&#10;						<div><img alt="Faerie Conclave" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Faerie+Conclave"></div>&#10;					</div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div>&#10;						<div><img alt="Treetop Village" src="https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg"></div>&#10;					</div>&#10;				</td>&#10;				<td>&#10;					<div>&#10;						<div><img alt="Faerie Conclave" src="https://i.ormos.uk/18/6d/186db8b8c5af624f0d528fc1a639d98dd1e995f63dc8ba166c4cb723890eef05.jpg"></div>&#10;					</div>&#10;				</td>&#10;			</tr></tbody></table>
 
 In early *Worldwake* development, when we were looking for cool lands that could come alive, *Worldwake* developer Erik Lauer suggested that we try enters-the-battlefield-tapped dual lands that could also turn into creatures. This idea appealed greatly to all of us. However, it also caused us some consternation. We understood that *Zendikar*'s Refuges were already Constructed-quality cards, which suggested that any other tiny bonus we put onto a tap land would be enough to drive it into Constructed.
 

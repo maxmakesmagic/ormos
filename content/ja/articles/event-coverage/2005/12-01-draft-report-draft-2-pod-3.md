@@ -63,7 +63,7 @@ render_recovery:
 
 関西を代表するベテランの藤田は、今大会に向けての練習不足に悩まされながらも、第9ラウンドまでで6勝2敗1分と、大きく崩れることなく順位を上げてこの第2ドラフトに挑んできていた。
 
-![Sunforger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunforger)
+![Sunforger](https://i.ormos.uk/c6/f2/c6f2c3732ccd813f88fa3f08a68d01cf952eb844ccf8f42268f96341b2d9f4d8.jpg)
 
 古くは赤単、赤茶単などのアグロ(攻撃的)デッキで知られる「フジシュー」だが、このドラフトで最初から赤白を志向していたわけではなかった。
 

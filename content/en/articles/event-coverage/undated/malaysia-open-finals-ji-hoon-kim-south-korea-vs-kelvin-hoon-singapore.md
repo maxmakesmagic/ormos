@@ -63,7 +63,7 @@ Kim brought his Saproling Bursts back in, for this game, hoping to surprise his 
 
 ### Game 3
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/APAC01/713.jpg)*Kelvin Hoon wins*
+![](https://i.ormos.uk/c1/15/c11543b8e7c268e6af76ebe9a03135864c36e4ba9294f3b51fb7a88a0595d74c.jpg)*Kelvin Hoon wins*
 
 Kim opened the game with the not-so-common turn 1 Duress, turn 2 Yavimaya Barbarian play - amusing the on-looking Gary Wise. He got a Barbarian into play and was slowly eating away his opponent's life total. Fires of Yavimaya also entered play, but Hoon was able to counter or Disenchant all further threats for a while.
 

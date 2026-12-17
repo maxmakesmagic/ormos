@@ -37,7 +37,7 @@ archive_source:
   sha256: 8b51db6daffe034dac1d6b82502b145504671a3abf590543d3e8ef0cdaac618a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a806.jpg)
+![](https://i.ormos.uk/41/47/4147a5b1af9fe6c240757fca7af0ce2011f70c9e881e829e0bf4f4d183615cef.jpg)
 
 Car Acrobatic Team  
  Player A: Forsythe , Aaron  
@@ -70,7 +70,7 @@ Forsythe , Aaron vs. Ravits , Josh
 
 　Forsythe 1 - Ravits 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a813.jpg)
+![](https://i.ormos.uk/c5/b4/c5b4509bd31486cab717f4cd090e15514129aeea3761e22d60290c3ce6a2c033.jpg)
 
 ### Game 2
 

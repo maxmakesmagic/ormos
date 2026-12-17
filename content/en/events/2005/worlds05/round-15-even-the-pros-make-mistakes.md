@@ -341,7 +341,7 @@ Like all battles of this type, the key is often in the first few turns as the ag
 
 Next turn a Mongrel made it into play, but Oiso was able to resolve Fact or Fiction. Oiso chose the small pile of Wrath of God plus a Mox, sending Cunning Wish, Island, and a Scepter to the graveyard. He wiped the board with Wrath, and Antoine had no creature for a follow-up, putting him dangerously behind if Oiso were able to keep drawing cards. A second Fact or Fiction from Oiso was countered on Ruel's turn, but that allowed Oiso to untap and resolve ForF No. 3, revealing five land. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm15_aruel.jpg"><br><i>Antoine, you should know better!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/aa/9b/aa9ba914c961da5343bd3aff938bf12e8903c2bc935b9dcd044da6fde0c304aa.jpg"><br><i>Antoine, you should know better!</i></td></tr></tbody></table>
 
 Ruel's deck decided to put some offense out, giving him an Aquamoeba, which allowed a Circular Logic on Oiso's last business card of Sensei's Divining Top. Well, except for the fact that Oiso could just pay the mana to get through the Logic. Antoine looked embarrassed. 
 
@@ -355,7 +355,7 @@ Ruel pointed at him: "That's 1-1 now. My Logic, and then your Mana Leak. We're e
 
 If that sounds sloppy for Pro-level play, it certainly is, but that's the kind of thing that can happen when you play at this level of competition for three days straight, and there are two more after this! I can tell you from experience that this much **Magic** is grueling, and playing it across different formats each day makes it tougher yet. Playing in a Pro Tour event is hard enough, but it takes a special breed to make it through an event like Worlds without committing significant mistakes.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm15_oiso.jpg"><br><i>Don’t blame me, it has no text!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/41/16/41161547270439f2193bb39a0568c57db99becbc37671fcd5cdc186c657ba46c.jpg"><br><i>Don’t blame me, it has no text!</i></td></tr></tbody></table>
 
 Both sides began racing, but the critical next turn saw Oiso avoid the deathblow by Wishing for Wing Shards, wiping out three of the four attacking creatures since Ruel had flashed-back a Deep Analysis, leaving Oiso enough life to make it through to another turn. He put it to good use, dropping Antoine to 3 with his Angel and using Cunning Wish No. 2 for an Urza's Rage to put it away. 
 

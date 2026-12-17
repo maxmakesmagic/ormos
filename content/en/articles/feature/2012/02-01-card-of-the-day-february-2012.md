@@ -77,7 +77,7 @@ render_recovery: []
 
 **[Trenching Steed](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trenching+Steed)** – *Prophecy* common. [Trenching Steed](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trenching+Steed) is what you get when a farm horse, used for plowing trenches in fields, is put to work fighting the oppressor and jumping trenches of men. This week's Card of the Day theme is "Oscar-nominated movies" and that seems perfectly fitting for Spielberg’s *War Horse*.
 
-![Descendant of Kiyomaro](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Descendant+of+Kiyomaro)
+![Descendant of Kiyomaro](https://i.ormos.uk/72/49/7249c2c4db1a78c4d67c02221f0e1e34b29e3e5f462b2389c8fa65445253f86c.jpg)
 
 **[Descendant of Kiyomaro](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descendant+of+Kiyomaro)** – *Saviors of Kamigawa* uncommon. The "maro" creatures of *Saviors of Kamigawa* all have related cards, but only [Kiyomaro](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiyomaro), [Masumaro](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masumaro), and [Soramaro](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soramaro) have [descendants](https://web.archive.org/web/20120201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5Bdescendant%5D). [Kagemaro](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kagemaro) has a [clutch](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=clutch) and [Adamaro](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adamaro) has a gaze. Because they're an aura and an instant, they couldn't be named "Descendant of" the related legends.
 
@@ -89,7 +89,7 @@ render_recovery: []
 
 **[Goblin Mime](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Mime)** – *Unhinged* common. [Goblin Mime](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Mime) was one of five *Unhinged* cards that had alternate-art promo versions. You can see the other version of the art [here](/en/articles/arcana/2008/02-11-hidden-unhinged-jokes), along with the other four cards.
 
-![Jangling Automaton](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jangling+Automaton)
+![Jangling Automaton](https://i.ormos.uk/5f/1b/5f1b94af5d268b5e30f9cbc0667d987b211c8b7f15526f32b9e69fe12d318122.jpg)
 
 **[Jangling Automaton](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jangling+Automaton)** – *Weatherlight* common. [Jangling Automaton](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jangling+Automaton) is a card that basically exists to dare deckbuilders to find a way to use it. Anthony Alongi accepted this challenge and his readers found ideas past [Lure](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lure) and [Tolarian Entrancer](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Entrancer). He tells the story [here](/en/articles/seriousfun/2002/11-12-breaking-cards-again).
 
@@ -99,7 +99,7 @@ render_recovery: []
 
 [Naked Singularity](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naked+Singularity)!
 
-![Weirding Shaman](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Weirding+Shaman)
+![Weirding Shaman](https://i.ormos.uk/64/e5/64e533b335269101f2294dbbef3077ab9382ef3c9f6fdedc7e97ff61e7e71897.jpg)
 
 **[Weirding Shaman](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weirding+Shaman)** – *Morningtide* rare. As the flavor text on [Weirding Shaman](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weirding+Shaman) implies, the goblins on Lorwyn are organized into tribes each ruled by an auntie (like [Mad Auntie](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mad+Auntie) or [Wort, Boggart Auntie](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wort%2C+Boggart+Auntie)). Since the aunties are all shamans, this means that the male goblins are all magicians' nephews. The female ones are magicians' nieces.
 

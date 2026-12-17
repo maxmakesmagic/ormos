@@ -37,7 +37,7 @@ archive_source:
   sha256: ca5177a9d56de9d067e0ed5e2824e3b1ff5819aaaf72d3f966ce612ba872e2a3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a818.jpg)
+![](https://i.ormos.uk/4e/a1/4ea18aaeafee4f6acf8c7d4be4b6abebe48489dcfcefd71e23f5d1c9768473ab.jpg)
 
 Phoenix Fondation  
  Player A:Marco Blume  
@@ -55,7 +55,7 @@ Kai Budde vs. Andrew Johnson
 
 先攻の Budde 、 Thornscape Apprentice から、 Quirion Exproler 、 Living Airship と、かなりデッキが上手く動いている様子。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a819.jpg)
+![](https://i.ormos.uk/ac/30/ac30c2d8088f9da0591cc41f88146a6e4ca971e25618d0ce69e1eeb147ec4f1d.jpg)
 
 Quagmine Druid をとりあえず出し抵抗の意思を見せるが、次のターンに Budde は Stone Kavu までキャストし、勝負に拍車をかける。  
  Johnson はこれに対して Castal Drake を呼び、場の平静を保つ用意はするが、まだまだStorn Kavu と Living Airship の攻撃は止まらない。  

@@ -44,7 +44,7 @@ archive_source:
   sha256: 5af1b6abfc8e06925b38212f170edf29ab6f50ca113f14166de07d4aaff304ef
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a998.jpg)
+![](https://i.ormos.uk/c4/07/c40779c267c812385d69622d330afa5df83ae69b8f7bd69fa06c86e9cdd62d53.jpg)
 
 The insane WotC Europe site crew likes to listen to music while they pack up and clean the site. Right now someone is screaming "That's the way - aha aha - I like it - aha aha". I might be tired but I can't think of a better way to sum up this tournament in one sentence.
 

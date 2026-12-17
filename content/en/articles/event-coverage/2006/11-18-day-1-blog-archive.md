@@ -101,14 +101,14 @@ render_recovery:
 
 *by Ted Knutson*
 
-  ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/blog1.jpg)
+  ![](https://i.ormos.uk/74/d2/74d2bb6289e05b06afd9354d84bc2bcb8ba6243c818e49df876b06f1f8ea17a1.jpg)
 
 *Persimmons are everywhere.*
 
 Oh, the things I give up for this job. See, while I'm here in Japan busting my hump to bring you coverage, the biggest college football game of the year is less than a day away in the United States. Sadly, it will not be shown on television here in Yamagata (in fact, there are no English language stations at all available in the hotel, not even BBC World), meaning I would either need to watch it via the internet at some ungodly hour (thank you, ESPN Game Plan), or I can get sleep in preparation for what will assuredly be a lengthy Day 2 of drafting. Oh sure, I *could* do both and show up bleary-eyed and exhausted for a 14-hour coverage day, giddy that I both saw the game and got to come to Japan for a working vacation… but I'm a pro and I wouldn't do that to you guys. I just wanted you to know that this job isn't all candy clouds and rainbows - there are some sacrifices required, especially during football season.
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/blog2.jpg)
+![](https://i.ormos.uk/8c/7f/8c7ff9d489607f5c08845758d291d73ca30424beb8e044a8c65008dcd6cfb5d3.jpg)
 
 Enough grousing (you'll start to think Jon Becker is doing coverage instead of me), on with the show. It's been a while since I've done a Grand Prix here in Japan. Sure, I was just here for Pro Tour-Kobe about three weeks ago, but Pro Tours lack the same intimacy as the Grand Prix scene here. For example, we didn't say much about Kobe the city (the Kobe beef is ridiculous), but I'm happy to tell you a bit about Yamagata. It's a sleepy mountain town of about 250,000 people located about 3 hours north of Tokyo via bullet train. The local area is renowned for agricultural products, including cherries, grapes, yams, persimmons (currently in season - ripe fruit can be seen hanging from trees everywhere on the journey between here and the hotel), and finally sake. The distance from Tokyo and lack of monumental local population that comes with most Japanese cities makes it impressive that 359 players have showed up to battle here this weekend. There's also a kickass mountain that's a windy, 40-minute bus ride from town named Zao. During the winter season, skiers flock to its slopes to get their shoosh on. Aside from that, there's not a whole lot to do here, which is why I spent yesterday afternoon bowling and playing ping pong with a group of traveling pros here this weekend. In fact, the site itself is across the street from actual freaking farms, so it's far from the megalopolis people traditionally associate with Japanese urban areas.
 
@@ -135,9 +135,9 @@ That, ladies and gentlemen, is what the season has boiled down to. Yasooka is cl
 
 ### What color is your least favorite in Time Spiral?
 
-<table><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Hoaen.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Levy.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Maki.jpg"></td>&#10;		</tr><tr><td><b>Richard Hoaen:</b></td>&#10;			<td><b>Raphael Levy:</b></td>&#10;			<td><b>Kouichirou Maki:</b></td>&#10;		</tr><tr><td>&#10;			<p>Green-no question.</p>&#10;			</td>&#10;			<td>&#10;			<p>?Red. I got 2 Sulfurous Blast, but how am I supposed to splash that!?</p>&#10;			</td>&#10;			<td>&#10;			<p>Green. (When I asked why, all I got was an angry stare from Maki.)</p>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7d/c1/7dc1468e8a0bb61fdedbd0b1e2c6648272ce8397f0f9730d9197874df12c01fa.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/3d/87/3d8767e0b0a389eabed77ea9e719af6b696d2d9a1663df0f3d2ab1ca88d15366.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/d4/ec/d4ec00aad9ab47f6e3aa92c8d8065e082c50a87937b0d7425e457ca4c8a9ec9e.jpg"></td>&#10;		</tr><tr><td><b>Richard Hoaen:</b></td>&#10;			<td><b>Raphael Levy:</b></td>&#10;			<td><b>Kouichirou Maki:</b></td>&#10;		</tr><tr><td>&#10;			<p>Green-no question.</p>&#10;			</td>&#10;			<td>&#10;			<p>?Red. I got 2 Sulfurous Blast, but how am I supposed to splash that!?</p>&#10;			</td>&#10;			<td>&#10;			<p>Green. (When I asked why, all I got was an angry stare from Maki.)</p>&#10;			</td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/1d/e4/1de4ae57c2f97e4150ee14796944ad9a71636545ffb899a5e3b214a65634fc3b.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Kenji.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/7c/c0/7cc0b303e4dfdcf44de4cc2e8ae45e4d9fe82fbaee9570a398b37a2aeacae2c1.jpg"></td>&#10;		</tr><tr><td><b>Antoine Ruel:</b></td>&#10;			<td><b>Kenji Tsumura:</b></td>&#10;			<td><b>Shuuhei Nakamura:</b></td>&#10;		</tr><tr><td>White!</td>&#10;			<td>White</td>&#10;			<td>(After thinking for some time) I don't particularly like or dislike one color more than another. Personally, I don't like Slivers, though.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1d/e4/1de4ae57c2f97e4150ee14796944ad9a71636545ffb899a5e3b214a65634fc3b.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/e7/da/e7daa61ae7da766b4b92a1d43be15a960db198b4e37fc2801b4b108db25ad966.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/7c/c0/7cc0b303e4dfdcf44de4cc2e8ae45e4d9fe82fbaee9570a398b37a2aeacae2c1.jpg"></td>&#10;		</tr><tr><td><b>Antoine Ruel:</b></td>&#10;			<td><b>Kenji Tsumura:</b></td>&#10;			<td><b>Shuuhei Nakamura:</b></td>&#10;		</tr><tr><td>White!</td>&#10;			<td>White</td>&#10;			<td>(After thinking for some time) I don't particularly like or dislike one color more than another. Personally, I don't like Slivers, though.</td>&#10;		</tr></tbody></table>
 
   
   
@@ -156,7 +156,7 @@ Sealed deck is perhaps the most skilltesting crapshoot in **Magic**, and this we
 
 Looking at the cards he chose not to play , Nakamura clearly made some tough choices. His blue was pretty good, with both [Errant Ephemeron](https://web.archive.org/web/20061118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron) and [Ovinomancer](https://web.archive.org/web/20061118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ovinomancer) waving to him from the sidelines in search of some play, and red was shallow but contained Sulferous Blast. His task was eased by the fact that his black cards were mostly unplayable. I asked him what he thought about the deck, and after practicing with it for a while, he said he was just hoping for the 6-2 he needed for Day 2.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Sealed%20Hoaen.jpg)
+![](https://i.ormos.uk/c1/dd/c1ddbf7d14f5e559e6c08af3603fb5fd91aaeb03c55b167e4a5cd6bdf6d563ef.jpg)
 
 *Rich Hoaen*
 
@@ -194,9 +194,9 @@ Tsumura 2 - Bram 0
 
 ### Who do you think will win the Player of the Year Race this year?
 
-<table><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Hoaen.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Levy.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Maki.jpg"></td>&#10;		</tr><tr><td><b>Richard Hoaen:</b></td>&#10;			<td><b>Raphael Levy:</b></td>&#10;			<td><b>Kouichirou Maki:</b></td>&#10;		</tr><tr><td>&#10;			<p>Kenji (Tsumura).</p>&#10;			</td>&#10;			<td>&#10;			<p>I'd like to say &quot;Quentin Martin !&quot;…But I think it will be Jelger Wiegersma.</p>&#10;			</td>&#10;			<td>&#10;			<p>If I were a betting man, I'd put my money down on Yaso (Shouta Yasooka). If I weren't a betting man, I wouldn't care.</p>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7d/c1/7dc1468e8a0bb61fdedbd0b1e2c6648272ce8397f0f9730d9197874df12c01fa.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/3d/87/3d8767e0b0a389eabed77ea9e719af6b696d2d9a1663df0f3d2ab1ca88d15366.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/d4/ec/d4ec00aad9ab47f6e3aa92c8d8065e082c50a87937b0d7425e457ca4c8a9ec9e.jpg"></td>&#10;		</tr><tr><td><b>Richard Hoaen:</b></td>&#10;			<td><b>Raphael Levy:</b></td>&#10;			<td><b>Kouichirou Maki:</b></td>&#10;		</tr><tr><td>&#10;			<p>Kenji (Tsumura).</p>&#10;			</td>&#10;			<td>&#10;			<p>I'd like to say &quot;Quentin Martin !&quot;…But I think it will be Jelger Wiegersma.</p>&#10;			</td>&#10;			<td>&#10;			<p>If I were a betting man, I'd put my money down on Yaso (Shouta Yasooka). If I weren't a betting man, I wouldn't care.</p>&#10;			</td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/1d/e4/1de4ae57c2f97e4150ee14796944ad9a71636545ffb899a5e3b214a65634fc3b.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QI%20Kenji.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/7c/c0/7cc0b303e4dfdcf44de4cc2e8ae45e4d9fe82fbaee9570a398b37a2aeacae2c1.jpg"></td>&#10;		</tr><tr><td><b>Antoine Ruel:</b></td>&#10;			<td><b>Kenji Tsumura:</b></td>&#10;			<td><b>Shuuhei Nakamura:</b></td>&#10;		</tr><tr><td>&quot;Quentin Martin !&quot;</td>&#10;			<td>I'd like to win, both for myself and to justify Olivier Ruel's faith in me, but with a 14-point spread…</td>&#10;			<td>I'd like to win if I can, but I don't think I'll have a chance if Yasooka makes Day 2 here.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1d/e4/1de4ae57c2f97e4150ee14796944ad9a71636545ffb899a5e3b214a65634fc3b.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/e7/da/e7daa61ae7da766b4b92a1d43be15a960db198b4e37fc2801b4b108db25ad966.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/7c/c0/7cc0b303e4dfdcf44de4cc2e8ae45e4d9fe82fbaee9570a398b37a2aeacae2c1.jpg"></td>&#10;		</tr><tr><td><b>Antoine Ruel:</b></td>&#10;			<td><b>Kenji Tsumura:</b></td>&#10;			<td><b>Shuuhei Nakamura:</b></td>&#10;		</tr><tr><td>&quot;Quentin Martin !&quot;</td>&#10;			<td>I'd like to win, both for myself and to justify Olivier Ruel's faith in me, but with a 14-point spread…</td>&#10;			<td>I'd like to win if I can, but I don't think I'll have a chance if Yasooka makes Day 2 here.</td>&#10;		</tr></tbody></table>
 
   
   
@@ -243,7 +243,7 @@ Ruel 2 - Martin 0
 
 *by Ted Knutson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/round%208%20ted.jpg)
+![](https://i.ormos.uk/a1/37/a13700c93665fdd991559fda19bfcc80871236695990f7381e212690d8b9cb52.jpg)
 
 Like most of the pros in his country, Tomoharu Saito has had an exceptional 2006 season. In addition to his Top 8 a couple of weeks ago in Kobe, Saito and teammates won Pro Tour-Charleston. He only has one GP Top 8 this year, but a 7-0 start here in Yamagata might be a sign that he's on his way to another one. Saito's opponent is one of the new generation of Japanese players, Tokyo university student Ryousuke Aoki. Aoki is relatively unknown, but lost to Katsuhiro Mori when playing for Top 8 at Japanese Nats earlier this year. Both players are hoping for a win here to ease their way to a Top 8 during the draft portion of the event tomorrow.
 

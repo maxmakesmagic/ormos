@@ -44,7 +44,7 @@ archive_source:
   sha256: 1c19db04bdc821944bceda7c875c14734d980cec6912c1cb38d516e71846408b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/945.jpg)*Gary Wise*
+![](https://i.ormos.uk/1d/33/1d33a3520a0d3c22231397467fda9f42e13a5420962ce883ad296a7e590053a1.jpg)*Gary Wise*
 
 When I went to find Gary Wise for this interview, I saw him watching a Goodfellas DVD on a laptop as he waited for today's Top 8 to start. Wise, a Pro Tour player and regular Sideboard writer, has a Film degree from York University, so it was no surprise that he was watching movies to get prepared for the Top 8. Besides watching a classic film to get psyched, Wise had prepared in a strategic sense as well. Prior to today's Top 8, Wise spent two hours online talking strategy with Kai Budde and Felix "Flix" Shneiders. They went over his potential matchups today, and offered advice that would hopefully help Wise make the Canadian National team for the first time.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 5a8358041535b5b2f68251127ef5abc0ae4239fad31cc3d444956ea013e2574d
 render_recovery: []
 ---
-Billy Moreno had only attended two Pro Tours before this weekend, finishing in 93rd in both (Pro Tour-Columbus and Pro Tour-Philadelphia), but now he sat on top of the standings with his 11-2 record. He brought a blue-green touch black Madness deck. He had added [Life](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) from the Loam and [Psychatog](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) to part it from the old build of blue-green Madness. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm14_moreno.jpg)*Billy Moreno was guaranteed of finishing higher than 93rd.*
+Billy Moreno had only attended two Pro Tours before this weekend, finishing in 93rd in both (Pro Tour-Columbus and Pro Tour-Philadelphia), but now he sat on top of the standings with his 11-2 record. He brought a blue-green touch black Madness deck. He had added [Life](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) from the Loam and [Psychatog](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) to part it from the old build of blue-green Madness. ![](https://i.ormos.uk/5d/12/5d12538e4bdf49d594325acb2d38a3cfcd4673ba3d0ba728784d122c46cf4833.jpg)*Billy Moreno was guaranteed of finishing higher than 93rd.*
 
 Kenji Tsumura played a [Mind's Desire](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) deck at Pro Tour-Columbus to finish in 21st. That, plus back to back Top 8's in Atlanta and Philadelphia, have placed Kenji in fourth place for the Player of the Year race. Considering that Olivier Ruel only has a four-point lead, this Pro Tour could give either one a big advantage going into Worlds. Kenji played [Psychatog](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) with green for [Life](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) from the Loam.
 
@@ -70,7 +70,7 @@ Kenji 1, Billy 0
 
 ### Game 2
 
-![Circular Logic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Circular+Logic)
+![Circular Logic](https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg)
 
 Billy started out strong again with a turn-one [Wild Mongrel](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). The [Mongrel](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mongrel) hit for three as Billy dropped out a [Basking Rootwalla](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla). Kenji had out two lands when he played [Duress](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress). Billy, with an empty graveyard, used Madness for [Circular Logic](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) … a big mistake from Billy that let the [Duress](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) hit for two spells. Kenji saw a [Cabal Therapy](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) and a [Gifts Ungiven](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) and took the Therapy.
 
@@ -80,7 +80,7 @@ Kenji now had almost complete control of the game; he played a [Fact or Fiction]
 
 When Billy finally did turn over land, Kenji began to counter Billy's [Life](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) from the Loam. Kenji was drawing enough cards a turn that he had to discard at least two turns in a row.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm14_tsumura.jpg)*Kenji had enough counterspells to stop Moreno in his tracks.*
+![](https://i.ormos.uk/5c/a4/5ca46ce2f15d83c9966e857a45dfa44a3c23b20af4236576f9b2acbbc11d8151.jpg)*Kenji had enough counterspells to stop Moreno in his tracks.*
 
 Kenji continued to counter [Life](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) from the Loam with a [Counterspell](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) but the following turn Billy finally got back the few lands that had built up in his graveyard. A [Careful Study](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) followed, letting Billy [Dredge](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge) some more.
 

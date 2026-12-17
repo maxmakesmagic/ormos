@@ -649,7 +649,7 @@ render_recovery:
 
 準々決勝で、日本の**黒田 正城**との対戦で前評判を覆しての勝利となったAnton Jonsson。今大会は本当に一貫して赤青デッキを作成してここまできた。それに対するのは今の世の中では非常に珍しい、ドラフトの合間にカットをきっちりと挟んでくる**Terry Soh**。協調が基本のロチェスターにあってのカットは昔を思い出すようでなんか懐かしい気がする。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jsf1_1.jpg">&#10;      <i>Anton Jonsson</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/25/96/2596e994ec6cb26c737e3c74bc4f8d6e9f695fe3fd9055dce0544dbca805f1bb.jpg">&#10;      <i>Anton Jonsson</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 序盤からのビートダウンが信条の赤黒を使う**Terry Soh**が勝つのか？　それともシステムクリーチャーで固められた、赤青を使うAntonが勝つのか？　長かったプロツアー・名古屋も残り2戦。お互い悔いの無い試合をしてほしいものだ。
 
@@ -754,7 +754,7 @@ Terryの出した《希望の盗人/Thief of Hope》は勿論《山伏の炎/Yam
 左がTerry、右がAntonのブロック宣言。  
  （）内はブロッククリーチャー。Antonは残り3マナ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jsf1_2.jpg">&#10;      <i>Terry Soh</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e5/7b/e57bd5d2597c173a9b7b64998b608c8af5ffc2ca4a18b4d31c600eaad1096401.jpg">&#10;      <i>Terry Soh</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 《苦痛の神/Pain Kami》（スルー）  
  《悪逆な大峨/Villainous Ogre》（《川の水神/River Kaijin》）  

@@ -496,7 +496,7 @@ Sort by:
 
 76 Cards 
 
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
+![](https://i.ormos.uk/09/ca/09ca46d92ff368c402518eb9b560bfa2f040647ce9c502307842ae52d27ab40e.jpg)
 
 [Deal Another Hand](https://web.archive.org/web/20090729000000/https://magic.wizards.com/en)
 
@@ -933,7 +933,7 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20090729000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Etherium)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
+*   ![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tidehollow+Sculler)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thopter+Foundry)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)

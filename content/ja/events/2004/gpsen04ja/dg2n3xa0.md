@@ -155,7 +155,7 @@ render_recovery:
 
 [### グランプリ仙台'01](https://web.archive.org/web/20090604045818/http://www.wizards.com/sideboard/JParticle.asp?x=gpsen01/JPwelcome)
 
- ![](https://www.wizards.com/sideboard/images/gpsen01/899.JPG)
+ ![](https://i.ormos.uk/d9/6c/d96c3171431e338414ea8618f74e54d91948a5da2b8b5348b84dca80b7662a3f.jpg)
 
 2001年12月15、16日。仙台で行われた二度目のグランプリで採用されたフォーマットはエクステンデッドだった。当時は*オデッセイ*が最新セットで、*アイスエイジ*ブロックの強力なカードやらが禁止される前の環境で、累加アップキープコストを要求する《Illusions of Glandeur》を対戦相手に《寄付/Donate》で押し付ける2枚コンボを中核とする青赤の「Trix」デッキでKai Buddeがプロツアー・ニューオリンズに優勝したところからメタゲームの食物連鎖がはじまったシーズンだ。ちなみに、この一年前のエクステンデッドイベントであるグランプリ京都でも藤田剛史の《ネクロポーテンス/Necropotence》入り「Trix」デッキ（ネクロドネイト）が優勝している。
 

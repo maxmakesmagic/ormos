@@ -87,7 +87,7 @@ Harvey led with a turn-three morph, and Stern's slow hand prevented him from doi
 
 "Draw two?" – Eugene Harvey
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a700.jpg)
+![](https://i.ormos.uk/77/1f/771fcf7321a40a6bf839df76ace0340c6543679c635826a8c52087fcc038b546.jpg)
 
 Stern smiled and shook his head at his forgetfulness. [Daunting Defender](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daunting+Defender) hit the table to shut down Harvey's offense. Harvey's reply was a 1/1 [Soulless One](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+One). Stern brought in another Defender and swung for three. Harvey had [Cruel Revival](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival) and returned fire for five. However, he had no answer for Soulgazer, and the other Defender hit for three.
 

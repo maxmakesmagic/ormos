@@ -77,11 +77,11 @@ In the *MenguCube*, you don't need to aggressively cut blue in the first picks, 
 
 ## ARTIFACTS
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Izzet+Signet)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Signet)
+[![](https://i.ormos.uk/c5/d1/c5d1b529244bd51ce3dd2a23c868f1755a02db846c7da7062c47de0162186a42.jpg)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Signet)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Creativity)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Creativity)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s+Workshop)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop)
+[![](https://i.ormos.uk/e4/6b/e46bccbb2f30b3ecedfec08d491c4e3d398da04d0f7a7f761eb8b508f99c0bc2.jpg)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop)
 
 Artifacts is the archetype that I love the most, and it's very hard to come together in the normal *Vintage Cube* on MTGO. There are only ten Signets, and every player is looking for them. In *MenguCube*, not only do you have twelve options between Signets and Talismans, but you also have access to [Coldsteel Heart](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coldsteel+Heart), [Prismatic Lens](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Lens), [Chromatic Lantern](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Lantern), and [Hedron Archive](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Archive).
 
@@ -99,7 +99,7 @@ A special card in my heart is [Thought-Knot Seer](https://web.archive.org/web/20
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Confluence)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Confluence)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armageddon)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)
+[![](https://i.ormos.uk/99/48/9948575d3a03b391e675bc1395aec70777e19c5d00f4bcbaf09ef69959901db8.jpg)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)
 
 Even though we cut down the number of red and white cards, that doesn't mean this is only a combo or control cube. Boros aggro and mono-red are the most winning archetypes in our cube. If you want to draft aggro, you'll find a higher density of good cards in those colors with less competition, since most people just want to draft the fancy cool stuff rather than beating down with a [Goblin Guide](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide).
 
@@ -121,7 +121,7 @@ An archetype that we recently added and loved is white-blue X blink. [Soulherder
 
 ## INFINITE TURNS COMBO
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Vault)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Vault)
+[![](https://i.ormos.uk/f3/54/f354f4d5df286d9ca8ac47772ba870c971f89bcf318daefe54443c830a50fb51.jpg)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Vault)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ral+Zarek)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ral+Zarek)
 
@@ -139,7 +139,7 @@ Alternatively, you can also pair the [Time Vault](https://web.archive.org/web/20
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Natural+Order)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Order)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition)
+[![](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition)
 
 Ramp is one of the easier archetypes to draft in *Vintage Cube*, and it's well supported in *MenguCube*. Green *is* the second most popular color. When drafting ramp, focus on getting four or five cheap mana creatures, some powerful payoffs, and some key interactions.
 
@@ -151,9 +151,9 @@ Once again, it's very important that you prioritize artifact removal. There's pl
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Entomb)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sneak+Attack)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)
+[![](https://i.ormos.uk/6e/eb/6eeb503d3a34b4947174e9b93c0c01df5d95222dd5963295a098edbf172d0770.jpg)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Palinchron)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron)
+[![](https://i.ormos.uk/f9/28/f928996e7ed6cdb2cf1db49fa8ce591397e4a98065076b08e14d366df950b783.jpg)](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron)
 
 Just like in *Vintage Cube*, reanimator, storm, and [Eureka](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eureka)/[Oath of Druids](https://web.archive.org/web/20210406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) decks are available. For those who haven't played them, let me explain them.
 

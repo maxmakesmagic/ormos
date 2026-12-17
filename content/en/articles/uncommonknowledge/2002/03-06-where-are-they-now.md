@@ -146,7 +146,7 @@ For each category, I’ll pose three questions: What, Why, Where?
 
 ### Mass Graveyard Recursion
 
-![All Hallow's Eve](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=All+Hallow%27s+Eve)
+![All Hallow's Eve](https://i.ormos.uk/ce/88/ce88dfd99bc7285d19a9700dac477f51e1750705ca8b336213c73e91098b8f0a.jpg)
 
 **What:** [All Hallow's Eve](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Hallow%27s+Eve) gave players a way to bring back every creature in all the graveyards at once. Previously, only single-card recursion had been available (such as [Animate Dead](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead) and [Resurrection](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resurrection)).  
 **Why:** Entire deck archetypes have been built around this ability, which has survived to modern day. The ability to fill your graveyard with creatures and then bring them all back at once lends itself to asymmetrical breakability.  
@@ -164,7 +164,7 @@ For each category, I’ll pose three questions: What, Why, Where?
 
 ### XX Casting Costs
 
-![Recall](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recall)
+![Recall](https://i.ormos.uk/d5/b5/d5b52164665f7ee6ae868531349d40ef8c12da62659525ef7354119e099f88cb.jpg)
 
 **What:** Certain spells and effects were deemed so powerful that instead of needing ![X generic mana](/assets/mana/x.svg) generic mana to power, they needed ![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg)! [Recall](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recall), [Voodoo Doll](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voodoo+Doll), and [Part Water](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Part+Water)(!) were all recipients of ![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg) casting or activation costs.  
 **Why:** Previously, cards could only have ![X generic mana](/assets/mana/x.svg) casting costs. The new twist allowed more than one variable to be present in a card’s cost, allowing more powerful effects to be printed… at a price.  
@@ -188,7 +188,7 @@ For each category, I’ll pose three questions: What, Why, Where?
 
 ### Haste
 
-![Concordant Crossroads](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Concordant+Crossroads)
+![Concordant Crossroads](https://i.ormos.uk/6f/e5/6fe526b110957819440b7a751843c7246a7528a179fc7b46153cabef60770fbd.jpg)
 
 **What:** Haste allows a creature to ignore what used to be known as summoning sickness. [Concordant Crossroads](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concordant+Crossroads) was the first true haste card in all of **Magic**. Previously, [Instill Energy](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instill+Energy) allowed a creature to attack the turn it came into play (though it still couldn’t use tap abilities), and [Nether Shadow](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Shadow) shared this drawback (you couldn’t tap it the turn it came into play, which would have significant, for instance, if you needed to enchant it with [Psionic Gift](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psionic+Gift)). Since the invention of haste, however, both of those cards have been errataed to grant/have "haste" proper.  
 **Why:** Haste added value to creatures, and allowed the printing of creatures which "go away" after one turn (think [Ball Lightning](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning) and [Viashino Sandstalker](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Sandstalker)). Although it debuted in green, it quickly became one of red’s hallmark abilities.  

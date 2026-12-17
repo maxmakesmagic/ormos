@@ -66,7 +66,7 @@ Gillespie played another tapped land and removed the Weird with [Detention Spher
 
 ###  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/GP%20Van%20SF%20Sundholm.jpg)
+![](https://i.ormos.uk/0e/fc/0efcad2fe9e893ac76446517476edac7398609e8c27e1ae5b41bc5164ea79434.jpg)
 
   
 *Peter Sundholm* 
@@ -87,7 +87,7 @@ Now Sundholm's wealth of spells was coming into play. He fought off [Jace, Memor
 
 ###  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Gillespie.jpg)
+![](https://i.ormos.uk/a9/70/a9708a07235402a0c25cb0413f53e2b0ebfdb9d9ea016bed8283d9f5e93b1463.jpg)
 
   
 *Robert Gillespie* 

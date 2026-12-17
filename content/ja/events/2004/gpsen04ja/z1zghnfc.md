@@ -261,7 +261,7 @@ render_recovery:
   - Oxidda Golem
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/fin_1.jpg)
+![](https://i.ormos.uk/92/06/9206e157a5a5053e32ae31c8166428b6d9a760e23f19d12d33df4a9b8742d815.jpg)
 
 グランプリの週末は、いつも長いようで短い。そんなひと時の結末は、この一戦で締めくくられる。その舞台に相応しい二人が顔を揃えた。
 
@@ -310,7 +310,7 @@ render_recovery:
 
 **森田 0-2 志村** 
 
-![](https://www.wizards.com/sideboard/images/gpsen04/fin_2.jpg)
+![](https://i.ormos.uk/69/40/694079613809ff7b18a6a5bc8c14f4b11629884df8a3f62f24c721666dde92b6.jpg)
 
 実に5度目の銀メダルとなってしまった森田。しかし、そのプレイングは日本を代表するプレイヤーのそれであったことは間違いない。
 

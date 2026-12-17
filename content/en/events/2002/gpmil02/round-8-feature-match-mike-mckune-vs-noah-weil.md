@@ -381,7 +381,7 @@ render_recovery:
   - Wax/Wane
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpmil02/939.jpg)
+![](https://i.ormos.uk/dd/aa/ddaa1c95ad1aadc6f82d8fe9ae59a24dbb9b189418bc57725b182ed6ea392c05.jpg)
 
 Noah Weil, hailing from Minnesota, claims to have played the most sanctioned matches of any player in the DCI. He's attended a slew of Pro Tours over the years. He came to the table with a very aggressive green/blue deck, with a touch of white for Mystic Enforcer. Across the table was his friend Mike McKune, who also hails from Minnesota. McKune was packing Psychatog.
 
@@ -401,7 +401,7 @@ After a short but sporadic flurry of Circular Logics and Aether Bursts, Weil was
 
 Noah Weil - Mike McKune 1-0
 
-![](http://www.wizards.com/sideboard/images/gpmil02/942.jpg)
+![](https://i.ormos.uk/82/23/8223672c27609634d21c9c9026775a89d5582daae4b205999950a1de018ca125.jpg)
 
 Game 2 started off with more mulligans. McKune went down to five cards, Weil down to six. Weil made the first play with a Merfolk Looter, but it was Counterspelled. But Weil wouldn't stop. He made a Merfolk Looter, and tried for a Wild Mongrel, and McKune responded with a Fact or Fiction, leaving one mana open. Weil Dismissed the Fact or Fiction, but McKune paid for it. The dog hit the table.
 

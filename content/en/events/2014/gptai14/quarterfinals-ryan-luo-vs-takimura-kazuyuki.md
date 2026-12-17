@@ -80,7 +80,7 @@ It would seem that Kazuyuki was in danger, but [Wall of Essence](https://web.arc
 
 "Hey, I peeled a peel!"
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peel%20from%20Reality)](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel%20from%20Reality)
+[![](https://i.ormos.uk/e9/d8/e9d8c6a2d2c05235c65ad9f16b3845f7fc20d6d3e18d9be604684f2420959dee.jpg)](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel%20from%20Reality)
 
 **Ryan Luo 2 – Takimura Kazuyuki 0**
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 849675cde930737abc6f3fa25e8b7b6d6051fde46255cd38611e61f03f70c41f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/day3.jpg)
+![](https://i.ormos.uk/de/3b/de3ba01141cd2a93e427f00ac6f768de4be0c11460b086f1be1b107d750a6ca0.jpg)
 
 It's day three here at Pro Tour San Diego and though we currently have 8 competitors left, only one of them is leaving as Champion. As the single elimination rounds progress through the day you'll be able to catch all the action here, live, in streaming audio and video. 
 

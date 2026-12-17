@@ -44,7 +44,7 @@ archive_source:
   sha256: 45a36e892504f0007b2d7fc1fccea6ba28820e927e731a783cfc6a882b31735d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/poty.jpg)*Yasooka took the title after a close scare Sunday.*
+![](https://i.ormos.uk/4c/81/4c81450d3c852cbc70cb7156a4a3ccfc833048d91d6dbc650738e811be332183.jpg)*Yasooka took the title after a close scare Sunday.*
 
 It's been a pretty big day for the Japanese **Magic** scene. Not only did they finish second in the team competition and dominate the Top 8 in this year's World Championships, but the Pro Player of the Year is also from Japan. In the midst of the deconstruction of the feature match area, while our photographer Craig Gibson was snapping his pictures, I found a short while to sit down with Player of the Year Shouta Yasooka.
 

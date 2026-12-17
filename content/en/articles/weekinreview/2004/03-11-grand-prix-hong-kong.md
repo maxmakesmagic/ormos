@@ -989,19 +989,19 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gphk04/oiso.jpg"><br><i>Masashi Ooiso</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8e/cd/8ecd943127c83c21f09b8630baa7d48ab1d8bfdb77c61fa27cbeb844220577c0.jpg"><br><i>Masashi Ooiso</i></td></tr></tbody></table>
 
 [Grand Prix: Hong Kong](/en/events/2004/gphk04/live-coverage-of-2004-grand-prix-hong-kong) follows on the heels of [Pro Tour: Kobe](/en/events/2004/ptkob04/live-coverage-of-2004-pro-tour-kobe). With only a week in between and both events being on the same continent, it was a perfect excuse for many pro players to remain in the region and attend.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gphk04/f1_1.jpg"><br><i>Chuen Hwa Tan</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6a/02/6a0279abe2615c55a8f81af3440f876da5a113e0b02efd613a3f11920486103f.jpg"><br><i>Chuen Hwa Tan</i></td></tr></tbody></table>
 
 Although both Japan and Hong Kong are in Asia, making this trip is certainly no small thing. The flight from Tokyo would take over four and a half hours! Still, it is the perfect example of how professional Magic helps some players see the world. In fact, over half of this Grand Prix' attendees were from outside of Hong Kong. A total of 250 players competed – a low turnout as expected if compared to other GPs, but a significant improvement over the 181 player number at the previous [GP: Hong Kong in 2001](https://web.archive.org/web/20040311000000/http://www.wizards.com/sideboard/event.asp?event=GPHK01).
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gphk04/tan.jpg"><br><i>Steven Tan</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/32/9d/329d18927549060f140ac71da9198b48f80b1f40738585d0a28bca46371d9101.jpg"><br><i>Steven Tan</i></td></tr></tbody></table>
 
 After eight rounds of sealed deck play, rookie of the year Masashi Ooiso, eventual champion Chuen Hwa Tan of Malaysia, and Singapore's Steven Tan went through undefeated. Most of the visiting pros made it to day 2 at various records as well.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gphk04/ruel.jpg"><br><i>Olivier Ruel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fa/8c/fa8c68d709faec117712fe391a68130866656aa9d147e54d0655d10578981141.jpg"><br><i>Olivier Ruel</i></td></tr></tbody></table>
 
 After a day of drafting, a top 8 emerged that included some well known players such as Ooiso, Olivier Ruel and Gabe Walls. It was Malaysia's Chuen Hwa Tan who took home the trophy, defeating Olivier Ruel in the finals (yet another addition to the Curse of the French where they keep finishing second in many recent **Magic** events!). While Ruel drafted a solid red-green deck featuring such bombs as Grab the Reins and Detonate, Tan went after the somewhat underdrafted black cards, building a black-white deck with Leonin Abunas, Essence Drain, and multiple Irradiates. Although he only had a handful of artifacts to take advantage of some of his bombs, Tan's deck seems to have come together in the three matches to earn him a victory. Here are the two decks from the finals:
 
@@ -1248,7 +1248,7 @@ Last week's question:
 
 *Who is the only Wizards of the Coast employee to qualify for and play on the Pro Tour after leaving the company?*
 
-![](http://www.wizards.com/sideboard/images/gpmil02/948.jpg)
+![](https://i.ormos.uk/1e/d6/1ed6ac22c142132b86cf1258862a7d51430801df5641870d48a515f5bbd1e8aa.jpg)
 
 Mons Johnson, best known to the **Magic** community for being the namesake of Mons's Goblin Raiders, left Wizards of the Coast at one point to pursue other goals. One of those goals was to try and play on the Pro Tour. So after a number of attempts, he won a qualifier. Now Mons' favorite deck in the world is Goblins. So you won't really be surprised to find out that he won the qualifier with a Goblin strategy. Thus, he became the first and only Wizards of the Coast employee to qualify for and play on the Pro Tour *after* leaving the company. Interestingly enough, Mons is now back at Wizards of the Coast. They just love hiring those Pro players, don't they?!
 

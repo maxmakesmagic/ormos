@@ -154,7 +154,7 @@ If you're brewing a new Commander deck, I'll mention that you get two Insects wh
 
 ![](http://media.wizards.com/2017/hou/en_51TvrK8pox.png)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullclamp)](https://web.archive.org/web/20170620000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)
+[![](https://i.ormos.uk/27/4b/274b1cfd715d39ffe4a8ed729300a76848c1737ceaf494a24ebea6bb59dfed7b.jpg)](https://web.archive.org/web/20170620000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)
 
 And finally, clever players might have noticed that The Locust God can't actually destroy a [Protection of the Hekma](https://web.archive.org/web/20170620000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protection+of+the+Hekma) on the battlefield like the story implies. In fact, [Protection of the Hekma](https://web.archive.org/web/20170620000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protection+of+the+Hekma) is particularly good at stopping The Locust God and all Insect damage! We briefly floated around some ideas, but blue and red at best can "return target nonland permanent to its owner's hand" or a wordy [Chaos Warp](https://web.archive.org/web/20170620000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Warp) version (which didn't fit in the rules text box). We settled on this locust-making version, which we hope you find appealing despite this flavor flaw.
 

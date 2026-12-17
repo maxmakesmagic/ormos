@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Volkan Baga's **[Angel of Mercy](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Mercy)** from the *Tenth Edition* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1385_pic1_en.jpg)
+![](https://i.ormos.uk/43/40/4340c4728131880ccb4dde3bb5f56258bee7898ec0bcdc60394f77a05fc6fd0a.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AngelofMercy_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AngelofMercy_1024x768.jpg)  

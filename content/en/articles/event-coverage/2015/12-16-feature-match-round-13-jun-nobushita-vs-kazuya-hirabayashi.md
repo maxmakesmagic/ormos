@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Matthew Vienneau* 
 
-Pro Tour regular Jun Nobushita, who has a reputation for playing himself out of the Top 8 at tournaments, played his NecroDonate deck against Kazuya Hirabayashi's Survival deck. Hirabayashi is not well known outside of Japan but he did go 6-0-1 on the first day of Pro Tour New York in April of this year.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPkyo00/883.jpg)
+Pro Tour regular Jun Nobushita, who has a reputation for playing himself out of the Top 8 at tournaments, played his NecroDonate deck against Kazuya Hirabayashi's Survival deck. Hirabayashi is not well known outside of Japan but he did go 6-0-1 on the first day of Pro Tour New York in April of this year.![](https://i.ormos.uk/dd/e2/dde274af3e6e4a9afb7638f970a33bf0d07f0247d072ccb5769ac27ee6f0a74f.jpg)
 
 Game 1 
 
@@ -58,7 +58,7 @@ Game 2
 
 The second game started much better for Hirabayashi he played a first turn Birds of Paradise. Nobushita's opening hand contained five land, Morphling and Vampiric Tutor. Nobushita drew into a Necropotence but had a hard time keeping up with all the things going on on the other side of the table. Hirabayashi cast a Quirion Ranger, Survival of the Fittest, cycled through three creatures including Squee and Krovikan Horror to get a Dwarven Miner that began tunnelling through Hirabayashi's Badlands on turn four after the Necropotence was countered by Force of Will (discarding Opposition). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPkyo00/887.jpg)
+![](https://i.ormos.uk/e5/a2/e5a2139ba8549481dec67e76d5d2a29c83b6b01cb64bfb26efe4566f26a40d31.jpg)
 
 Nobushita Tutored for a second Necropotence and got it into play the next turn but by the time he drew the usual extra 11 cards, Hirabayashi had six creatures in play including a Tradewind and a Quirion Ranger allowing him to return two permanents a turn and gain complete control. There are very few cards that can get a person out of this sort of position, but lucky for Nobushita, Firestorm is one of them and Firestorm was in his hand. With the extra cards from Necropotence, Nobushita discarded seven cards to Firestorm in order to clear the board and deal some direct damage to Hirabayashi. 
 

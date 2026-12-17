@@ -87,7 +87,7 @@ Previously on [Making **Magic**](https://web.archive.org/web/20100405000000/http
 
 Welcome to the second week (of three) of *Rise of the Eldrazi* previews. This week I'm going to explain how Brian and team created a design to make the Eldrazi relevant. Along the way I'll tell you more about the set and even show you a preview card showing off what I consider to be the coolest new mechanical thing in *Rise*. 
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_roeBanner.jpg)  
+![](https://i.ormos.uk/d3/23/d32331f86308492eb219472848d86b88fa71d6da95396d381c38e149e2836b3d.jpg)  
 
 Quick aside, if you don't want to see any cards from *Rise of the Eldrazi* (and seriously I applaud you if you want to approach the prelease fresh), run away now. All sorts of spoiler-y stuff is going to happen in today's column. For example, I'm going to use cards from the Visual Spoiler in the [product section](https://web.archive.org/web/20100405000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi) as examples throughout the column. If you want to stay blissfully uninformed wait to read this until after the Prerelease.
 
@@ -95,7 +95,7 @@ The Path to Eldrazi
 
 To understand the challenge the design team faced, let's begin by looking at the colorless Eldrazi. (I say colorless because there are some colored Eldrazi that do thing like make Eldrazi Spawn, but for the purpose of the Eldrazi I'm talking about let's stick to the colorless giant ones.) Here are all the ones public as of today's column.
 
-[![](http://wizards.com//mtg/images/daily/mm/mm85_eldrazi.jpg)](https://web.archive.org/web/20100405000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi)  
+[![](https://i.ormos.uk/9b/45/9b4559afa1122e271bdd5348da91e8f8e1aa22db6c4cb7c4b0bc28b18c409487.jpg)](https://web.archive.org/web/20100405000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi)  
 
 Let's begin with the biggest sticking point. In order to have the Eldrazi feel the way the Eldrazi needed to feel, they ended up at a very high power level with appropriately high mana costs. The cheapest of them cost ![7 generic mana](/assets/mana/colorless7.svg) and the most expensive is ![1 generic mana](/assets/mana/colorless1.svg)![5 generic mana](/assets/mana/colorless5.svg). In faster Limited environments, such as *Zendikar*, the game is often over before you're able to play a seven-drop. The solution to this problem was two-fold:
 
@@ -107,11 +107,11 @@ Let's walk through some of the ways the design team slowed down the format:
 
 **"Walls matter" –** How do you slow down creatures attacking? By using creatures designed to stop such a thing. One of the themes of *Rise of the Eldrazi* is creatures with defender, or in the **Magic** vernacular, "walls." (Note that not all creatures with defender are technically the subtype wall so that's why I put the quotation marks around the word. The theme is really "defender matters." I just like using slang.) While these "walls" tend to be good at stopping attackers, many of them have secondary abilities that are also important, such as:
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_1Card1.jpg)  
+![](https://i.ormos.uk/84/81/84817936f1c8102a3637b21722a39dd63af53b1a780cb5809a88089b386fa33b.jpg)  
 
 Not only does the set have a lot of "walls," it has a number of cards that care about how many creatures with defender are in play. Cards like this:
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_2Cards1.jpg)  
+![](https://i.ormos.uk/ca/56/ca5630af175ccc531d359c3f30f6a197636497fc4810212d53eba3bf13c2015c.jpg)  
 
 *Rise* has a lot of defenders and cards that care about defender. It's hard for beatdown creatures to do their thing when two-drop defenders can have 3 power. 
 
@@ -119,11 +119,11 @@ Note that the "wall" theme shows up in all five colors but that red has the most
 
 **"Auras matter" –** Just as with "defender matters," there are two ways to do this. First, you can make really good Auras. That definitely makes them matter. Second, you can make cards that care about Auras. The design team did a lot of the first and a smattering of the second. The biggest push towards awesome Auras comes with a new mechanic called totem armor:
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_2Cards2.jpg)  
+![](https://i.ormos.uk/38/6f/386fe2c26089d995653f6c3847091ae94b29171ea40a21fbf458cc75bbf8c011.jpg)  
 
 The idea behind totem armor was to offset the inherent card disadvantage of Auras. Normally when you play an Aura on a creature you have the vulnerability of being "two-for-oned"—that is, your opponent can spend one card (a kill spell) to make you lose two cards (your creature and your Aura). Totem armor prevents the two-for-one because it saves your creature. The Aura acts as a safety net. 
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_boarTotem.jpg)  
+![](https://i.ormos.uk/77/82/7782cb167d2113ed062bc018d9cda739d3b2d498569ac514ba763ac0aec0efd1.jpg)  
 
 Totem armor also plays into another theme of the set: growth. Another reason that the [Glory Seeker](https://web.archive.org/web/20100405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker)s of the world have a problem in this format is that the creatures tend to grow over time. Totem armor does this, as most of them make the creature bigger. More on this growth theme in a moment.
 
@@ -133,19 +133,19 @@ Totem armor Auras show up in green, white, and blue.
 
 **Levelers –** I often talk about how you have to learn to expect the unexpected from a Brian Tinsman set. Well, *Rise of the Eldrazi* delivers on the promise. You thought this was strange?
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_1Card2.jpg)  
+![](https://i.ormos.uk/a0/d4/a0d4cdc7414661d614dba15e3115639b36c80a295913cf41c1854ec1b937da2c.jpg)  
 
 How about this?
 
-![](http://wizards.com//mtg/images/daily/ld/ld84_1Card2.jpg)  
+![](https://i.ormos.uk/0a/b1/0ab14ae23ee4e3beda7048c74b83d29a32d5c56cc70f7f9890bd2d786b2d0cdc.jpg)  
 
 For those of you that haven't read the [mechanics overview](https://web.archive.org/web/20100405000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=mtg/tcg/riseoftheeldrazi/mechanics), here's the quick rundown. When you play a leveler, it starts at level 0. Kargan Dragonlord, for example, begins as a 2/2 with level up. Whenever you could cast a sorcery, you are allowed to pay the level up cost. If you do, the card gets a level counter and goes up a level. (The level equals the number of level counters on the card. That's why creatures start at level 0; this was a huge issue during development, but you'll have to wait for Level Up Week to hear the full story.) Once it reaches a level shown in one of the arrow symbols on the left side of the card, it gets the abilities and power/toughness next to that symbol. Say what?
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_level0And1.jpg)  
+![](https://i.ormos.uk/01/e6/01e6dff2e7d7542e04e3a97d06f16a196c7393474da307daebb41a53bd083608.jpg)  
 
 I'll walk you through it. You spend one red mana to level up Kargan Dragonlord once. It is now level 1. Spend three more red mana to level up three more times. It is now level 4. The first arrow to the left side of the text box says "Level 4-7". As Kargan Dragonlord is now level 4, it becomes that version of the creature and is now a 4/4 with flying, but it still has the level up ability, which doesn't depend on a particular level. Once you level it up four more times it will be level 8 and will have the abilities and power/toughness corresponding to the second arrow, turning into an 8/8 trampling, firebreathing flyer.
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_level3.jpg)  
+![](https://i.ormos.uk/5c/5b/5c5b7e847ca58ed11022a3029e1ee4c5fb1a84a4db19f9ebb1f89951e7318342.jpg)  
 
 How and why did the levers end up in *Rise of the Eldrazi*? Were the Eldrazi not enough crazy for one set? The answers to both these questions travel back to Brain Tinsman and something he did in a set long before *Rise of the Eldrazi*. The set in question was *Eventide*. The card was this:
 
@@ -155,7 +155,7 @@ How and why did the levers end up in *Rise of the Eldrazi*? Were the Eldrazi not
 
 [Figure of Destiny](https://web.archive.org/web/20100405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) is the product of two of Brian's design loves: doing things that have never been done before and top-down design. One of Brian's most famous designs is this card:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Form+of+the+Dragon)](https://web.archive.org/web/20100405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon)
+[![](https://i.ormos.uk/b2/c7/b2c7d784761a15ee9d2cc3ff15a84744dcbeff47c975500ef0b9070ab61a7c3b.jpg)](https://web.archive.org/web/20100405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon)
 
   
 
@@ -167,7 +167,7 @@ Flash forward to *Rise of the Eldrazi* design. By this point the adventure world
 
 As the team talked about how to flavor adventures in an adventure world, talk of [Figure of Destiny](https://web.archive.org/web/20100405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) popped up. The card had demonstrated that "leveling up" as a flavor could not only work on a card but also be popularly received. There were a few problems though. 
 
-![](http://wizards.com//mtg/images/daily/td/td84_figure.jpg)  
+![](https://i.ormos.uk/50/82/508217ff477114f20d366332733781ff07a7fae9e8a2c58dbb3898cba56ce84c.jpg)  
 
 First, [Figure of Destiny](https://web.archive.org/web/20100405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) was very texty. It was the kind of thing you could get away with on a single rare, not multiple cards at common. The major problem with textiness is that it causes confusion issues. Once you get to four or more lines, text just hard to parse. Yes, we do it on cards at higher rarities, because we believe the game can handle some textiness, but we make a strong effort to keep low rarities, especially common, less texty.
 
@@ -185,13 +185,13 @@ I've gotten plenty of mail and tweets from players that are quite upset about th
 > 
 > Choices are interactive decisions. That is, they are decisions that impact the use of other abilities in the game. Yes, you gain new functions, but at the cost of old functions. An easy way to think of this definition is like choices for a hair style. You could cut your hair short, but then that might prevent your ability to get a perm. Or if you dye it all one color, then you can't also have it be a different color.
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_choice1.jpg)  
+![](https://i.ormos.uk/46/4b/464b9ae40f10ab122cc4c775b35c6b04309c6ccb5f7bc315e897c96780efa7f4.jpg)  
 
 > Options and choices each present decisions, but they do so in very different ways. Options make you choose what you want to do while choices make you choose how you want to do it. Each has a role and purpose in games and as such a game designer will make use of both. That said, I don't believe these two types of decisions are of equal value to game design. It is my opinion that choices make for much better game play than options.
 > 
 > At first blush, a lot of people seem surprised when I say that. How are options not simply better than choices? They are, in life, when maximizing opportunities is a valuable thing. Would you rather have "a radio and air conditioning" or "a radio or air conditioning"? Obviously, you'd rather the former as it gives you, the person, more say in how you get to function. But games are not life; not even close.
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_choice2.jpg)  
+![](https://i.ormos.uk/88/ef/88ef4416ef69b716c7708d3522a461e8186905937dbfb31a72dc7eb11f69b15c.jpg)  
 
 > Games are about making interesting decisions. Games are about mentally challenging yourself and finding solutions in the midst of obstacles. What makes games fun is the restrictions. I often talk in Making **Magic** about how "restrictions breed creativity." Well, it turns out that restrictions also breed good game play. (For those of you that want to ponder what that means about the correlation between creativity and good game play, go ahead, but I'll save that topic for another day.)
 > 
@@ -205,7 +205,7 @@ The one last point to make before I move on is that the levelers are great in Li
 
 Speaking of narrow rare levelers, I have a cool leveler to show you. Click here to meet the Echo Mage.
 
-![](http://archive.wizards.com/mtg/images/tcg/products/riseoftheeldrazi/ptc4dlck9t_EN.jpg)  
+![](https://i.ormos.uk/3c/18/3c18f9b1493fa4cd4a0560160cd6ef5f97e00e8d11004b49fa9419ac461d97c0.jpg)  
 
 This card was created as a top-down wizard. The idea was that as the wizard mastered his spells, he becomes stronger and stronger at wielding his magic. As a huge fan of both copying things and doing things twice, I asked to be the one to show this card off.
 
@@ -215,17 +215,17 @@ Levelers are in all five colors but are weighted towards white and blue. Also, t
 
 Another way to solve the problem of casting expensive spells besides slowing things down is speeding things up—just for you that is. The *Rise* design team worked very hard to try and come up with a cool mechanic that could help you get out giant Eldrazi. The solution was this:
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_eldraziToken.jpg)  
+![](https://i.ormos.uk/a7/96/a796715704d167cc6f2686a50a8e53e99614347be03c1565d73781f3ba6d1ead.jpg)  
 
 The Eldrazi Spawn token. Yes, this little 0/1 creature token is very important to *Rise of the Eldrazi*. Another quick Limited tip: Do not underestimate the importance of the Eldrazi Spawn tokens. Most of the cards that create them are pretty good, and a few are *very* good. They were created to make sure that players could get mana boosts to play their expensive spells and they do this job excellently. For example, if you open this guy:
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_1Card4.jpg)  
+![](https://i.ormos.uk/08/f9/08f9a67dfca34fe60f8d4f21bdcbeb291da474b26e89a602dc22e94ed26ee2f9.jpg)  
 
 ... and you have an inkling to play anything on the expensive side, it should be in your deck. Remember that the Eldrazi (and other expensive cards in the set) are viable, but only if you use the available resources to cast them.
 
 How did the Eldrazi Spawn tokens come about? The first incarnation actually wasn't a creature. At first, the mechanic gave players counters that they could sacrifice whenever they wanted to get one colorless mana. There were a few problems with the counters, but the relevant one for this discussion was that they were not very interactive. As you will see next week when I explore how the design and development teams made use of all these tools created to make the Eldrazi work, having the mana producers be creatures opened up lots of interesting design space.
 
-![](http://wizards.com//mtg/images/daily/mm/mm85_invasion.jpg)  
+![](https://i.ormos.uk/c5/66/c566c40ec4de04a64847f2cb0f4f2e8acffba4d54131eaf67620691e0614966a.jpg)  
 
 The set also has some other mana ramps and like the Eldrazi Spawn tokens they are not to be underestimated. I cannot stress enough that the conventional wisdom that giant monsters are too expensive to play in Limited is wrong in this environment, but only if your deck is built to get them out. Also, don't be afraid to play extra land if your deck requires it.
 
@@ -237,4 +237,4 @@ So the design team spent a lot of time making the environment hospitable to the 
 
 Until then, may you play levelers and Eldrazi Spawn tokens at the Prerelease.
 
-[![](http://archive.wizards.com/mtg/images/daily/features/PRE_ROE-Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100405000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)
+[![](https://i.ormos.uk/78/cc/78cc04a59f7a623fda0aa1814549ce495d7b9501cda25c783bb1c5958872cd4e.jpg)](https://web.archive.org/web/20100405000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)

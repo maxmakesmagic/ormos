@@ -505,7 +505,7 @@ Ruel kept up the pressure with his 4/5 Razor Golem and played a Loxodon Mystic. 
 
 Ruel had an Auriok Glavemaster and it took the Scimitar but not for long as Nassif had a Skeleton Shard and was able to pick up the Ram and kill the Scimitar. He played a Crusher that got locked into orbit with the Mystic. The Mystic could never tap anything else as the Crusher quickly grew to a 10/10 with Nassif's supply of artifact lands and his Skeleton Shard. 
 
-![Olivier Ruel](http://wizards.com/sideboard/images/ptsd04/fm13_2.jpg)
+![Olivier Ruel](https://i.ormos.uk/c6/a5/c6a5ccd0113dd23c05352e5ac4b628210663fba56ecfed34568705e088a6bb1d.jpg)
 
 Eventually with the time going to turns Ruel cast Taj-Nar Swordsmith with the extra mana for Gauntlets and equipped his Glavemaster. Nassif had Carry Away the Gauntlets and Ruel was doomed either way. He could tap the Crusher or tap the Cobalt Golem that was wearing the Gauntlets. He was dead either way.
 

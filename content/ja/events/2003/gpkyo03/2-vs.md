@@ -125,7 +125,7 @@ render_recovery:
   - Corpse Harvester
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a992.jpg"><br><i>関西勢対決</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e4/c2/e4c260b3e013aa2b640cecc2c216c2155cabb1c1468a8e92785f6ad3e83e636c.jpg"><br><i>関西勢対決</i></td></tr></tbody></table>
 
 本日のフィーチャマッチ 2 回戦は、大阪のプレイヤーである陸野と、久々の GP お目見えである日高との対決。
 

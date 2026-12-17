@@ -46,7 +46,7 @@ render_recovery: []
 ---
 The first of the exciting feature matches kicks off this round, as most of the teams with enough Pro Tour points have been...doing something else for most of the day. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a984.jpg)
+![](https://i.ormos.uk/07/4e/074eeb7126080a7ff359b1828992c9b73588d921cfae2ab353c94b5cf9b7aea2.jpg)
 
 Mike Pustilnik, Ed Fear, and Ken Krouner are all playing on the same team together. On one end of the table is MikeyP, winner of GP: Las Vegas 2001, longtime Pro Tour regular, and genuinely nice guy. On the other? Your favorite MiseTings moderator, the infamous Ken Krouner. Mix in a little bit of Edward Fear, and do you have a recipe for success? We'll find out!
 
@@ -64,7 +64,7 @@ Patrick's still making up his mind on how best to block Mike's attack and not di
 
 Ed's fighting to stay alive, having only one blocker to Craig's massive attack force, and [Gratuitous Violence](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gratuitous+Violence) makes things worse for Ed. "That's all I've got," he says, playing [Timberwatch Elf](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf). He blocks an attack with [Twisted Abomination](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination), his only option. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a986.jpg)
+![](https://i.ormos.uk/01/57/0157c08aa260598f72a40848d8ffea76ab8f5df26d8a079497e207884a6ae452.jpg)
 
 Ed's doing his best to recover in the middle seat, playing a bunch of creatures out to match Craig's. Ed can't keep up with Craig's constant barrage of creatures, and concedes shortly after. "I know I was worried," Ed says sarcastically.
 
@@ -82,7 +82,7 @@ Patrick and Mike have a whole bunch of clerics, soldiers, and other white creatu
 
 Ed leads with [Carrion Feeder](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Feeder), then contemplates his options. He probably shouldn't have bothered with thinking for so long, as Craig plays out a few morph creatures and a [Goblin Sledder](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder). Ed kills the Goblin with a [Crown of Suspicion](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Suspicion), but can't seem to find another creature or more than four lands. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a987.jpg)
+![](https://i.ormos.uk/de/c0/dec0ca519e0e1041a06d00e08284906550db8d86ce2c3e5c07a4c8ebd8bde3bb.jpg)
 
 Ed might be dead in a minute if he can't draw some more creatures to deal with Craig's amazing offense. "Attack with just him," Ed says in a silly voice, turning [Carrion Feeder](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Feeder) sideways. A puzzling play, but it works out in his favor. 
 

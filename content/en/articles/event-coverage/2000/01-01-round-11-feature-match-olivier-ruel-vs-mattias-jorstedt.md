@@ -44,7 +44,7 @@ archive_source:
   sha256: e468401c9855ba50d7f7f2f50059473496c135f1e08cff47cbc2364fb6793364
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/890.jpg)*Mattias Jorstedt*
+![](https://i.ormos.uk/c3/c6/c3c62306720983c8ef1daad6c6462dd28a2ad015c81cfa7ee8d258d81727aeb3.jpg)*Mattias Jorstedt*
 
 These players started the day with a lowly position in draft pod number seven, but from there they have gone 2-0 so they are now on 8-2 and in contention still for the top eight. The winner of this match will be in a great position to make a good finish in the event, whereas the loser would have to win all three matches in their second pod to have a chance to make top eight. 
 
@@ -80,7 +80,7 @@ For the third game in succession, Mattias had to go first, and also for the thir
 
 But still he could once again get off to a good start, playing a second turn Shivan Zombie, which attacked and was Repulsed on Mattias fourth turn. Olivier still didn't do anything, but when Jorstedt recast the Zombie, Ruel was ready with a Hunting Drake.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/891.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/ca/ac/caac1705e76bb3428287342e46b6e4659c584ae8d060bdb3b0719c649d3debd2.jpg)*Olivier Ruel*
 
 The Drake attacked, and a Wayfaring Giant was once again Terminated, but Olivier was firmly in control, playing Probe with kicker before summoning a Stormscape Apprentice. Mattias on the other hand could manage only a less than satisfactory Rogue Kavu.
 

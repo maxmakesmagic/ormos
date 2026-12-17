@@ -44,7 +44,7 @@ archive_source:
   sha256: 7a0da0e4690f0a7f4f4c18e563292155c150cbc12a7b598c87a2ae4a72211844
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/120fm5fuller.jpg)
+![](https://i.ormos.uk/ca/64/ca6432bf049f0c4d26aa4b8fcb7346aa4e2e392e1990b621a1acd9215ec79fc8.jpg)
 
 This was a battle of the playtesting partners. Both Lucas Hager and Ryan Fuller were top 8 finishers at Pro Tour Toyko. They are also rooming together for Grand Prix Denver, so while not happy to be playing each other, they remained in good spirits throughout the match. Ryan Fuller wanted to make sure that he can say hi to all of the beautiful women of Belgium, while Lucas - not wanting to be outdone - also wanted to say hi to someone special, his playtesting group, Davin, Steve and Chris. 
 

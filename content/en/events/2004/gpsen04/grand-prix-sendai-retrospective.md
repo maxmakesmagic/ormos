@@ -91,7 +91,7 @@ Although both teams have officially disbanded since then, their contribution to 
 
 ### [Grand Prix Sendai '01](https://web.archive.org/web/20130703053142/http://www.wizards.com/sideboard/JParticle.asp?x=gpsen01/welcome)
 
-![](https://www.wizards.com/sideboard/images/gpsen01/899.JPG)
+![](https://i.ormos.uk/d9/6c/d96c3171431e338414ea8618f74e54d91948a5da2b8b5348b84dca80b7662a3f.jpg)
 
 The second Grand Prix to be held in Sendai took place on the weekend of December 15, 2001. The format this time around was Extended. At the time, *Odyssey* was the latest set, and environment, which still contained the pre-banning *Ice Age* block, was dominated by Trix. This deck, which Kai Budde used to win Pro Tour—New Orleans that year, was based around the Illusions of Grandeur/Donate combo. (Readers with good memories will recall that Tsuyoshi Fujita used a Trix deck to win Grand Prix—Kyoto the year before—the event that qualified him for Pro Tour—Tokyo.)
 

@@ -62,7 +62,7 @@ render_recovery:
 ---
 After a disappointing showing at Worlds, West is looking to show the rest of the tournament exactly why he was crowned the champion of Australian Magic. Hailing from Melbourne, the only travel West requires is the time it takes him to get from his home in Geelong to the venue in the center of the city.
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a977.jpg)
+![](https://i.ormos.uk/69/85/69856eb7f4a4b1affbdc434b17dd6b58bc9ee3520aca094e660516ab3d569216.jpg)
 
 Coming into the event West has had several opportunities to practice both the draft and sealed portions of today's event. To be honest several is really an understatement, with Magic thriving in Melbourne he has had the opportunity to play about 3 drafts a week with his teammates from the Death Dealers along with multiple GP trials. Despite his busy schedule West has also managed to fit in as many Magic Online drafts as he could, allowing him the opportunity to play test and gather ideas from people all around the world. 
 

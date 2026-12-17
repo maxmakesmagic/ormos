@@ -73,7 +73,7 @@ A former Pro Tour Player of the Year, Yuuya Watanabe is not only one of Japan's 
 
 Each player started with one-drops, [Origin Spellbomb](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Origin+Spellbomb) from Bo and [Hex Parasite](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hex+Parasite) from Yuuya. The Spellbomb on the Chinese side of the table was joined by a [Memnite](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite), however, giving Bo the lead. His [Leonin Relic-Warder](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Relic-Warder) to remove his opponent's Parasite followed by [Tempered Steel](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) put him *way* ahead, and Yuuya raced to catch up. He cast [Mycosynth Wellspring](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Wellspring) to find himself his third land of the match, then passed with a [Mountain](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) up.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/r5_li.jpg"></div>&#10;&#10;			<div><i>Bo Li was a member of the China National Team that won the World Championships in 2009.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/62/19/6219ccf5cb1dc9e293f55b50bf51a0f436d0289c15f0365bd67353f73001674d.jpg"></div>&#10;&#10;			<div><i>Bo Li was a member of the China National Team that won the World Championships in 2009.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -93,7 +93,7 @@ Watanabe promptly ripped a third copy of the planeswalker, but rather than cast 
 
 At long last, Yuuya decided to pull the trigger on Tezzeret anyway, casting it and turning an artifact into a 5/5. That allowed him to threaten an attack for most of his opponent's remaining life, and Bo Li was forced to block. He lost much of his team, but had enough left over to take out his opponent's planeswalker for the third time in the game.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/r5_watanabe.jpg"></div>&#10;&#10;			<div><i>Yuuya Watanabe is one of Japan's finest, but he's got his back against the wall in this match.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/f7/ae/f7ae5bdffc1b66cd24241e40a274c7816496bd456ed7b19889e271bc1e9ed23b.jpg"></div>&#10;&#10;			<div><i>Yuuya Watanabe is one of Japan's finest, but he's got his back against the wall in this match.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

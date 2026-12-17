@@ -95,7 +95,7 @@ render_recovery:
 
 For the second year in a row, pro players will travel to Japan to play Block Constructed. This year the Pro Tour takes place in Osaka - one of Japan's largest cities located about a two hour flight south of Tokyo. Major teams have scrambled to adjust their rosters in order to prepare for this event. 
 
-*   ![](http://www.wizards.com/sideboard/images/Worlds2001/801.jpg)Team Godzilla picked up PT San Diego Top 8 finisher Eric Froehlich to provide Zvi with a testing partner in his own time zone.
+*   ![](https://i.ormos.uk/4a/2d/4a2d0dae9e3fef500ed9bc1d5e167e6bc34f6d109d83b6c2b1f8762c3d57c21e.jpg)Team Godzilla picked up PT San Diego Top 8 finisher Eric Froehlich to provide Zvi with a testing partner in his own time zone.
 *   Team CMU recruited Ken Krouner and Brian Davis. Davis traveled to Pittsburgh a few days before the Pro Tour to get some live practice sessions in.
 *   Your Move Games has an unprecedented number of players qualified for this event. The playtest group consists of 15+ players and more than ten are likely to show up in Osaka.
 *   Ex-members of AlphaBetaUnlimited joined forces with a number of their friends from around west coast to come test at the "Magic Colony" widely publicized elsewhere on the *Sideboard*. They secured a partnership with The Jumble, which means they will be receiving tech from Brian Kibler and Ben Rubin. Will the Colony come up with a deck on their own, or play whatever the Jumble hands them?
@@ -108,7 +108,7 @@ There is any number of storylines to follow at the Pro Tour. Some of the ones to
 
 And, of course, the individuals to watch:
 
-*   ![](http://www.wizards.com/sideboard/images/GPAMS01/975.jpg)**Dirk Baberowski** - If you take the tournament results divided by the amount of **Magic** played, Baberowski may well be the second best player in the world. Will he post another strong finish?
+*   ![](https://i.ormos.uk/f9/58/f958a18357ce3c7f1a8b17dcf29841445b997d47ed33f23527244a34987a4de8.jpg)**Dirk Baberowski** - If you take the tournament results divided by the amount of **Magic** played, Baberowski may well be the second best player in the world. Will he post another strong finish?
 *   **Kai Budde** - Will the Juggernaut beat any more of his records?
 *   **Patrick Chapin** - Always an enigma, will this very original deck builder show up, and what insane deck might he bring with him?
 *   **Jon Finkel** - He is moving further and further away from **Magic**. Will Finkel's legend continue, or will his performance suffer?
@@ -122,7 +122,7 @@ And, of course, the individuals to watch:
 
 Eight teams will fight it out in the second Team Masters. Last year's winner AlphaBetaUnlimited will not be attending because one of its members, Ryan Fuller, has been suspended by the DCI. In their place, last year's finalist Panzer Hunter will play. The following teams will be competing:
 
-![](http://www.wizards.com/sideboard/images/PTNY01/935.jpg)**Phoenix Foundation: Kai Budde, Marco Blume, and Dirk Baberowski**  
+![](https://i.ormos.uk/a3/9c/a39c7835a12755d7e7239433d4c1de08741bda50e28c349fcc98c21271c55f66.jpg)**Phoenix Foundation: Kai Budde, Marco Blume, and Dirk Baberowski**  
  A definite favorite to win. Six months ago, Budde took a chance, choosing to play with two friends both of whom have not played competitively in a while. The gamble paid off, with all three of the players continuing to do very well on the tournament scene after they won PT-New York.
 
 **Les Plus Class: Nicolas Oliveri, Gabriel Nassif, Amiel Tenenbaum**  
@@ -134,7 +134,7 @@ Eight teams will fight it out in the second Team Masters. Last year's winner Alp
 **www.star-maker.nl/lap: Jelger Wiegersma, Victor van den Broek, Frank Karsten**  
  The Dutch won the mad ratings dash in the weeks preceding the invitation deadline to earn the top ratings invitation spot. Can they do well against other serious teams? It won't be as easy as beating up on the locals.
 
-![](http://www.wizards.com/sideboard/images/PTNY01/984.jpg)**Your Move Games: Darwin Kastle, Robert Dougherty, David Humphreys**  
+![](https://i.ormos.uk/9d/66/9d663e762cd77562e37fa20ccf22d5df964157078d8d6e1477bbcb2ebf628362.jpg)**Your Move Games: Darwin Kastle, Robert Dougherty, David Humphreys**  
  Another definite favorite in an otherwise relatively somewhat star-shy field, Your Move Games has been together as a team since the inception of the team Pro Tour. These guys are a well-oiled machine and have been very good at working together in the past. If anyone has a good chance of taking down Phoenix Foundation, it is them.
 
 **Team Outland: Nicolai Herzog, Bjørn Jocumsen, Eivind Nitter**  

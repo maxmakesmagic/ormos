@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a604.jpg)*Frederico Bastos drafts around Dan Clegg*
+![](https://i.ormos.uk/84/f8/84f8eac9f21d5b31bd7e70e8fa9a146a1a42badf1259924994e55e482540c8ae.jpg)*Frederico Bastos drafts around Dan Clegg*
 
 Playing fair will get you far in Rochester Draft, as the format is all about politics. But when push comes to shove, and Top 8 is on the line, people tend to do crazy things.
 

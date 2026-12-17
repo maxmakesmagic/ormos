@@ -44,7 +44,7 @@ archive_source:
   sha256: eca310922de9d2a654baa912a3eff132c9b2a9354b18acde5c8aac0aa6ddfec9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/594.jpg)*Benedikt Klauser and Chris Benafel wait patiently for the draft to begin*
+![](https://i.ormos.uk/6f/0c/6f0c525f5e5ff99b2c3bbf09eb9bcb9ba8dd69c2f4adcac51f3a5304dfca329b.jpg)*Benedikt Klauser and Chris Benafel wait patiently for the draft to begin*
 
 In contention for the Top 8, Bendikt Klauser sat to Chris Benafel's right at draft table 3. 
 

@@ -89,7 +89,7 @@ Everyone loves gold. Gold is not only inherently great due to its intrinsic awes
 
 When gold cards were first introduced, not only were many of them not particularly strong, but they had a unique restriction all their own, because these cards weren't just special. They were legendary! I remember looking at vanilla creatures that weren't particularly good deals, required obscene amounts of colored mana, and had names that seemed like they'd been crafted by pulling scrabble letters out of a bag blindfolded and thinking this was one of the best things I'd ever seen. Nowadays being gold doesn't go as far in and of itself, but we also give such cards their just rewards.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/39_scrabble.jpg)
+![](https://i.ormos.uk/0c/02/0c02b7e6d79bbd5d4c696f08ded24c19adfd7f07318742d4a804ed66e6008202.jpg)
 
 *26 points!*  
  
@@ -98,7 +98,7 @@ After the first set of cards in *Legends* and a few other sprinklings, many of w
 
 The first time around, gold itself was the central theme. When we couldn't wait any longer, gold was brought back in full force with *Ravnica: City of Guilds* and each of the ten color combinations was given its own distinct flavor. To this day no one is quite sure whether to call white-blue White-Blue, Azorius, [Tundra](https://web.archive.org/web/20090518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tundra), or simply It's Not Progress. Yesterday I said in passing that I'd drafted a Gruul deck, just because it seemed like the thing to say rather than "red-green." *Ravnica* did everything it set out to do and more, but it showcased a problem that had been there in *Invasion* as well. While all these gold cards are inherently awesome and do very powerful things, it can often be very difficult to find a place to play them due to their mana requirements. This left the gold cards in a similar position to much actual gold, stuck in a fort surrounded by armed guards rather than attacking for 2.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/39_fortknox.jpg)
+![](https://i.ormos.uk/12/ca/12cabf69c3b6cb9107fe2a14a79eb431e36946fa68b37869d5ba76e8da3ebbf1.jpg)
 
 *Shadowmoor* brought us large numbers of hybrid cards, which tried to change all that by allowing players to choose which color mana to use. Hybrid cards are multicolored, but they're not *gold*, and they won't appear on this list. Just look at their border, not to mention the fact that they're easier rather than harder to cast. Nothing that can be cast with five basic [Mountain](https://web.archive.org/web/20090518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s can truly be gold.
 

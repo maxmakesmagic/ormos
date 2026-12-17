@@ -94,13 +94,13 @@ render_recovery:
 Round 6: Louis Boileau vs. Boyd Hardie  
  by Josh Bennett
 
-![](http://www.wizards.com/sideboard/images/canat02/a954.jpg)
+![](https://i.ormos.uk/ae/0f/ae0f108949879acf34729bdaac81b550b9e5f134d101220d287c3312f44646a1.jpg)
 
 This match was a study in opposites. One one hand was Quebec's Louis Boileau whose praises are only beginning to be sung. On the other, the boisterous Boyd Hardie, prone to shameless self-promotion. While Boileau dressed in a reserved black-on-blue t-shirt/longsleeve ensemble, Hardie was dressed as some sort of Hawaiian street urchin. He may or may not have traded liquor to a hobo for the clothes he was wearing today. Boileau is running the Quebec crew's aggro red-green. Hardie, on the other hand, is banking his hopes on the awesome power of Ceta Sanctuary.
 
 Hardie had no early plays, and sat mute while Boileau dropped back-to-back Mongrels. Hardie took a point to drop an ineffective Ceta Sanctuary. Boileau turned his men sideways and pitched Rootwalla and Violent Eruption. It was a jamboree that left Hardie at seven.
 
-![](http://www.wizards.com/sideboard/images/canat02/a955.jpg)
+![](https://i.ormos.uk/f2/5b/f25b243937ae4619c3e305b5368aa4ba148195fc67199e96be130d9be9d9eaed.jpg)
 
 Hardie reeled in his chair. He played Flametongue Kavu, but had no illusions about it holding. Boileau pitched the other Eruption on his turn, taking the game.
 
@@ -112,7 +112,7 @@ While shuffling up for Game 2, Hardie noticed that his home province was incorre
 
 Hardie led in the second game with Rootwalla. When it fell to Firebolt he replaced it. Boileau went one better and showed him turn-two Mongrel. Hardie's choked reaction was reminiscent of a young Boss Hogg. He had to content himself with a Ceta Sanctuary. 
 
-![](http://www.wizards.com/sideboard/images/canat02/a956.jpg)
+![](https://i.ormos.uk/70/5b/705bd443470735ca10c25c068cc139e97fd4611a18709981ea09be1ed2457533.jpg)
 
 Boileau hit him and brought a Call token to the table. The Sanctuary earned its keep, madnessing out Arrogant Wurm. Unfortunately for him Boileau was ready with Flametongue Kavu. The sanctuary offered up Fiery Temper to dispatch it, but Hardie had no follow up. A Violent Eruption only took out a Token, and Boileau easily replaced it.
 

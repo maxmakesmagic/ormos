@@ -77,7 +77,7 @@ render_recovery:
 ---
 One of the basic rules of Magic is that players are to start each game with a deck of cards in a random order. It's stated in the Universal Tournament Rules (UTR 21) that players are to sufficiently randomize their cards and while doing so, the card faces can’t be seen. Whether the deck is a 40 card limited deck, a 60 card Standard deck, or a 250 card Extended “Battle of Wits” deck, the players shouldn’t have a clue as to how the deck is organized.
 
-![](http://archive.wizards.com/global/images/judge_article_20060707a_picMain_en.jpg)  
+![](https://i.ormos.uk/64/b0/64b08937328b0814e027eb6d629ddbc2283a5bfc06b5d40f7d28d0a2e7691126.jpg)  
 *Lee McLain, L3*
 
 There are many different ways that players randomize their decks. There is the riffle shuffle (also called a shotgun shuffle), there is the pile shuffle where a player makes several face down piles of cards on the table, rearranging the cards’ order, and there is the “mash” shuffle where a player separates a deck in half and then pushes the stacks back together. Some of these methods are known by different names and there are other types of shuffles but, when performed properly, they are all intended to do the same job; randomize the deck.

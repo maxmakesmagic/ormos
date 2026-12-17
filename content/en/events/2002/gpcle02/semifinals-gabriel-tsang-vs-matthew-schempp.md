@@ -98,7 +98,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a877.jpg)
+![](https://i.ormos.uk/ec/f0/ecf04916c2e34ae5fd263f1f20baf7ff8b7af4f33f624e80152fa1ed802695d5.jpg)
 
 Tsang won the die roll and used Quiet Speculation on turn 2 to throw some Roar of the Wurms and a Deep Analysis into the graveyard. Schempp used Krosan Reclamation to stuff the Roars back into the deck, while attacking with the little Tireless Tribe. Tsang cast a Catalyst Stone, used another Quiet Speculation, stuffing more Roar of the Wurms in his graveyard, while Schempp was only able to make a Phantom Centaur. When Gabe attacked, Schempp was able to kill one Roar token with Sylvan might but two more Roar tokens remained when Gabe flashed them back. The life scores went from 14-4 in Schemp's favor to 2-4 in Gabe's favor after the giant wurm tokens attacked. Schempp counter attacked with all of his creatures, but Gabe cast a Moment's Peace he had been holding, and Schempp extended the hand in a concession for game 1. It was a brutal beating. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 6a248cccdddf8132bfbd6f2a3d898f43f60e6722670fc23cfbf63af0756961b0
 render_recovery: []
 ---
-![Mogg Fanatic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Fanatic)
+![Mogg Fanatic](https://i.ormos.uk/9d/b7/9db77fe89f00b9dc6c57401ee9f5968665cad7e9442ff63a42f32e3a8028e163.jpg)
 
 Only two rounds to go to decide the champion of GP Reims and the red decks have run amok. A Goblin insurgence has crept into the top 8 and now the Goblins are infesting the lofty heights of the top 4. Patrick Mello of Germany and Benjamin Caumes of France face each other in a sligh mirror to decide who will play in the final.
 
@@ -70,7 +70,7 @@ Game 2 was catastrophic for Caumes as Mello made him go first again. Caumes ende
 
 Caumes 1-1 Mello
 
-![Raging Goblin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raging+Goblin)
+![Raging Goblin](https://i.ormos.uk/cc/36/cc366d948f03120acd04d19b4a9b0ef7bbbc6140b87d72ad22a84e52002b50a5.jpg)
 
 Caumes made Mello go first and the German thought for a long time before deciding to keep his hand. He rushed in with a [Raging Goblin](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Goblin) while a Lackey skulked out on Caumes' side of the board.
 

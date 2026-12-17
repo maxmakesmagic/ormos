@@ -80,9 +80,9 @@ Needless to say, such logic was mathematically flawed and Huang learned the har
 
 His first experience with Constructed was during a Nationals Qualifier for Taiwanese Nationals in 1999. Quickly transforming into the Spike that he is today, he was piloting the powerful combo deck featuring [Sneak Attack](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) and [Serra Avatar](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avatar), supported by [Grim Monolith](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith) and [Gamble](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gamble) for speed and consistency.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sneak%20Attack)](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak%20Attack)
+[![](https://i.ormos.uk/6e/eb/6eeb503d3a34b4947174e9b93c0c01df5d95222dd5963295a098edbf172d0770.jpg)](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak%20Attack)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serra%20Avatar)](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra%20Avatar)
+[![](https://i.ormos.uk/3a/bb/3abbd5ea3a7e9e26c4b3e15fcd82aa7dc4d9ad22c21a0070fb94ed3af95e2878.jpg)](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra%20Avatar)
 
 Pause. I was momentarily stumped. How did a "noobcake" playing only fifteen lands in his Sealed deck quickly evolve into a hardcore Spike?
 

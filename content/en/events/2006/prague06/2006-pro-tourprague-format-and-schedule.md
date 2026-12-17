@@ -61,7 +61,7 @@ render_recovery:
   - high-level tournament rules
   occurrences: 2
 ---
-![](http://www.wizards.commagic/images/ads/Be%20Ptps2.jpg)
+![](https://i.ormos.uk/8c/32/8c329439f41885d99be284dbbd0764cadba881e2e6b35aca8262baae4c1b6d3b.jpg)
 
 <table><tbody><tr><td><h3>SAZKA ARENA</h3>MAY 5-7, 2006</td></tr></tbody></table>
 

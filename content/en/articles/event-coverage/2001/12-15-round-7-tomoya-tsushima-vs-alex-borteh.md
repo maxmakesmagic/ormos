@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/957.JPG)
+![](https://i.ormos.uk/46/60/4660024405fa215445b28f4c59cb61b29b96d0e0916757fd603fc7f4a9a6ccca.jpg)
 
 Underdog Tomoya Tsushima has gone 6-0 without the benefit of byes, using his home-grown version of three-deuce. His opponent, happy-go-lucky Worlds Finalist Alex Borteh is with the Aluren combo deck "Raisin Bran". It's a battle of pluck versus experience.
 
@@ -63,7 +63,7 @@ Now Tsushima was on the offensive with his Cursed Scroll. Borteh found another A
 
 Tsushima played out Druid Lyrist, seemingly the nail in the coffin. However, Borteh played Man-o-war, and Tsushima let him bounce his Whirlpool Rider. His new hand was gas.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/956.JPG)
+![](https://i.ormos.uk/44/8b/448bd023939c2a66659b9904893fbb7c853db61740731e96c1a3efb7f0570c81.jpg)
 
 Then Borteh played Cavern Harpy as an instant, and responded with the Rider. Tsushima let Borteh draw five new cards, but burnt both the Rider and the Man-o-war before the Harpy resolved. Unable to cycle through to new cards, Borteh passed it back. Tsushima Incinerated him, attacked, and then won with Cursed Scroll.
 
@@ -75,7 +75,7 @@ Two swings later, Borteh was in trouble. Land Grant had shown that he held only 
 
 He tapped four for Aluren. Did he have the berries? Raven Familiar! The crowd goggled. It served him the goods, offering a choice of Harpy, Feeder or Wall of Roots. Borteh took the Feeder and passed it back. Tsushima drew Rancor, powered up and sent. Borteh double-blocked. Tsushima assigned damage two on both creatures and Borteh, allowing Borteh to save his Familiar by moving a spike counter. How big an error would it be?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/954.JPG)
+![](https://i.ormos.uk/8b/54/8b543e7efcbabad83d087cd856e898e13c600f8345d9b6c3e81b8ba0ec4acb4e.jpg)
 
 Borteh was a ball of fury. He echoed his Familiar, and plucked Cavern Harpy like it weren't no thang. The reused Familiar got him a second Harpy, but the third pass turned up no goods. Still, he had a five-power airforce against Tsushima's empty board.
 

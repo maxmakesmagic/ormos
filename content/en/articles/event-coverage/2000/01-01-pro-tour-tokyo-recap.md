@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Zvi Mowshowitz wins Pro Tour Tokyo!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/651.jpg)*Zvi Mowshowitz*
+![](https://i.ormos.uk/ac/c5/acc5fe29d255545557c1e20784fb43a1ae16148f7843622c2389ff684963103f.jpg)*Zvi Mowshowitz*
 
 After many close calls in the Block Constructed format (with finishes equaling Kamiel Cornelissen's), Mowshowitz finally adds a Pro Tour win to his resume, taking home $30,000, too. His blue/white aggrocontrol deck, dubbed "The Solution," easily topped the diverse field of Block decks. The goal of the deck was to use Meddling Mage and countermagic to lock opponents out of key spells, while using protection from red creatures to punch through the primarily red field. It was virtually a lock that Zvi would win at some point this season, as he came in last at the Magic Invitational in Sydney. The "Invitational Curse," as it has become known, has been shared by two other Pro Tour winners (Steve OMS and Gary Wise). With Zvi making it three years in a row, Invitational players may be clamoring to concede this year in Cape Town.
 
@@ -54,7 +54,7 @@ After many close calls in the Block Constructed format (with finishes equaling K
 
 No Japanese player had ever made the Top 8 of a Pro Tour before. After Satoshi Nakamura and Kenichi Fujita nearly broke it in Los Angeles, the Japanese turned their playtesting eye towards Tokyo. Fujita played a hi-tech version of blue/black, with many cards designed to beat base-black decks, using sneaky tech like Urborg Shamblers. Panzer Hunters, who qualified for the Masters on rating, made it all the way to the finals, upsetting Team Outland and Car Acrobatic Team along the way, before losing to AlphaBetaUnlimited.com.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/654.jpg)*Tsuyoshi Fujita*
+![](https://i.ormos.uk/9e/d8/9ed83be618f6b9a042ed16591bc27c3b1e8b58ba4dde8f8b9b6fa674f24fbdf6.jpg)*Tsuyoshi Fujita*
 
 ### Sideboard Japan Opens!
 

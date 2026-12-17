@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/frnat04/fm10_1.jpg)
+![](https://i.ormos.uk/77/99/7799ca20671f0830a95fc20e9ea8fd7a4f3e1f56592438e6cb5e4df30c60895a.jpg)
 
 Coming into this round at 7-2, it was likely that the loser would be virtually eliminated from top eight contention. Gabriel is playing a mono-red land destruction deck, which should find a very favorable matchup against Antoine's [Tooth and Nail](https://web.archive.org/web/20040718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) deck. (And by favourable, read, he'd have to try very very hard to ever lose).
 
@@ -69,7 +69,7 @@ Gabriel Nassif 1 - Antoine Ruel 1
 
 ### Game 3
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/frnat04/fm10_2.jpg)
+![](https://i.ormos.uk/d8/07/d8073f3e80722f32858e02b88fb6b313f1c3f40912152c2aa9e462fe6a2a77f0.jpg)
 
 Gab had to mulligan, but this time he had some early land destruction. [Molten Rain](https://web.archive.org/web/20040718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain) and [Demolish](https://web.archive.org/web/20040718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demolish) took out a pair of Urza's Lands. With Antoine stuck on a [Forest](https://web.archive.org/web/20040718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and a Tower, Nassif played a Blastminer and started to go to work. Ruel had a [Wayfarer's Bauble](https://web.archive.org/web/20040718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble) to fetch a [Mountain](https://web.archive.org/web/20040718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) but no [Pyroclasm](https://web.archive.org/web/20040718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) for the Miner, and the [Mountain](https://web.archive.org/web/20040718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) fell to a [Lay Waste](https://web.archive.org/web/20040718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+Waste) in any case.
 

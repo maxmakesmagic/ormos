@@ -44,7 +44,7 @@ archive_source:
   sha256: 2afb49ef0d735c685e9615d88319e50351a6f96396f978047965ae1258015bd2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a992.jpg)
+![](https://i.ormos.uk/43/7b/437b2470009812f0105562c9c0974a34f3161f7fd045c8f6e91e232087192695.jpg)
 
 Barcelona's Maritime Museum is a perfect backdrop for another Spanish Grand Prix. Not only does it have a dazzling medieval look on the inside but it's right under the very watchful eye of the huge Christopher Columbus statue. Barcelona is indeed a city of contrasting styles and looks.
 

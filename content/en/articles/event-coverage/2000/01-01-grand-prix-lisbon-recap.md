@@ -44,7 +44,7 @@ archive_source:
   sha256: f387c3afc8e7739702fb8eaa42bb05b50f6b763bc14a8fd218fdadc7d7618a76
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a882.jpg) In the end the lesson is: history does repeat itself. The season started with Donate ruling the Extended environment and even Bob Maher giving up on his beloved Oath. Its time had passed, everyone agreed.
+![](https://i.ormos.uk/c2/09/c209ca8c8b276c5157c7a9bb0f98570579c8cc981b6dffb76ad5bb93917a0ae1.jpg) In the end the lesson is: history does repeat itself. The season started with Donate ruling the Extended environment and even Bob Maher giving up on his beloved Oath. Its time had passed, everyone agreed.
 
 Three months later, two German players battle in the finals of the last European Grand Prix of the season with two identical Oath decks. The only constant during this period was Kai Budde's incredible results. He won Pro Tour New Orleans and won the last tournament of the season, this one, against his good friend Patrick Mello.
 

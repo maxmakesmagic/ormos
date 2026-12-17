@@ -373,7 +373,7 @@ render_recovery:
   - Think Twice
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/R9%20Arita%20Kamiel.jpg">&#10;      <i>有田 vs. Cornelissen</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/84/a6/84a67e8f4a865b5e324aa81157b7c622d6289eeb248326627137257bd2afba83.jpg">&#10;      <i>有田 vs. Cornelissen</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **有田**　「なんで勝ったフィーチャーはこんのに、勝てそうにないときだけくんのー」
 
@@ -435,7 +435,7 @@ Kamielのライフは残り4。
 
 **有田　1-0　Kamiel** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/R9%20Arita.jpg">&#10;      <i>有田 隆一</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/bb/44/bb44919e324394937092f59095841130ac388c837906d912c430fc6398cf4272.jpg">&#10;      <i>有田 隆一</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 
@@ -467,7 +467,7 @@ Kamielは続くアップキープに《オークの司書》を起動。リム�
 
 ここで、限定的とはいえライブラリーを操作できるのは、圧倒的な優位である。Kamielは3枚の変異と《巣立つ大口獣》《トゲ尾の仔ドレイク》と場に送り出し、《遍歴のカゲロウ獣》を待機させる。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/R9%20Kamiel.jpg">&#10;      <i>Kamiel Cornelissen</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/a6/aa/a6aa5d775065ac7050f54f32526ed366c7188271cefcb0e7c55920056d7e106e.jpg">&#10;      <i>Kamiel Cornelissen</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ここで有田はため息をつく。
 

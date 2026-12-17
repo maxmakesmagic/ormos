@@ -52,7 +52,7 @@ Eivind Nitter, on the other hand, disappeared from the **Magic** scene a couple 
 
 After Nitter's turn-one [Savannah Lions](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions) traded with Kenji's [Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage), the players rebuilt with [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) for Nitter and a [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) for Kenji. Given that Nitter's land base consisted exclusively of red and white lands, it didn't look good for the European player.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm4_tsumura.jpg)*It didn't take long for Kenji to make a name for himself.*
+![](https://i.ormos.uk/b1/46/b146efbc46dd86bf0c0ca9d488123c094cfeb14f8c09dd2a60dee057dbb63c63.jpg)*It didn't take long for Kenji to make a name for himself.*
 
 Nitter made a face as he realized how far he had to go with his opponent at 24. He tossed down two [Shock](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s targeting the Hierarch and passed the turn. Kenji simply played a fifth land and [Arashi, the Sky Asunder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashi%2C+the+Sky+Asunder), while Nitter made [Kami of Ancient Law](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) and equipped it with Jitte.
 
@@ -66,7 +66,7 @@ Kenji Tsumura 1, Eivind Nitter 0
 
 ### Game 2
 
-![Ninja of the Deep Hours](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ninja+of+the+Deep+Hours)
+![Ninja of the Deep Hours](https://i.ormos.uk/fb/b3/fbb30a0319159e505ef72334a41b01c428bceb2e625f082485837d59ffa25ad7.jpg)
 
 Due to Kenji's shaky English, the players shuffled in silence, and both kept their hands for Game 2. Nitter led with [Kami of Ancient Law](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) and then snuck [Ninja of the Deep Hours](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours) into play on his attack. He played a third land and passed.
 
@@ -76,7 +76,7 @@ Kenji tried [Kodama of the North Tree](https://web.archive.org/web/2005113000000
 
 Kenji's Hierarch attacked and went unblocked. A second one was [Mana Leak](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)ed but unfortunately for Nitter, Kenji could pay because one of his two untapped lands was [Selesnya Sanctuary](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sanctuary). Both Hierarchs attacked on the next turn. Isamaru jumped in front of one of them and [Shock](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) finished it off. Meloku continued the trading of blows.
 
-![Loxodon Hierarch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Hierarch)
+![Loxodon Hierarch](https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg)
 
 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregation+at+Dawn) then resolved, again for two Hierarchs and a [Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage). Nitter [Char](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char)red the on-board Hierarch and fell to 8. He sighed, "This is so hopeless."
 

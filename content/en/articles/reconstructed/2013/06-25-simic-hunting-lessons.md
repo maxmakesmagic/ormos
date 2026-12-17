@@ -210,7 +210,7 @@ However, [Predator Ooze](https://web.archive.org/web/20130625000000/https://gath
 
 The problem? Most of your creatures don't have that high of power to trample over with in the first place, unless you hook one up with a [Rancor](https://web.archive.org/web/20130625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)—in which case it has trample already. If I was going to play a four-drop in this deck, the one I would probably consider would be [Master Biomancer](https://web.archive.org/web/20130625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Biomancer)—and even as one of [Master Biomancer](https://web.archive.org/web/20130625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Biomancer)'s largest fans, even then I'd prefer to keep the curve low. Tick tock, Ceratok—your time has come. 
 
-![Rancor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
+![Rancor](https://i.ormos.uk/27/2f/272f8d2eb526299086c65cb312c5711a87298ccf5ac3a2af92bad1e573401445.jpg)
 
 For a single green mana, [Rancor](https://web.archive.org/web/20130625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) provides a ton of power. It gives one of your many small creatures on the board a pretty sizable boost, and trample to boot, so it can try and pick up a card off Bred From the Hunt. And then it comes back when the creature dies, letting you use it over and over again! I definitely want to play all four of these. 
 

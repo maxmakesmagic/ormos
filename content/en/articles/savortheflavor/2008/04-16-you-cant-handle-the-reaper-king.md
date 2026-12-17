@@ -95,7 +95,7 @@ Today we take a look at not only at the preview card known as the Reaper King, b
 
 To understand the Reaper King, you first have to understand its minions, the scarecrows. Scarecrows in*Shadowmoor* are a race of artifact creatures, some of whom, despite being colorless themselves, have "color matters" abilities. To know why the scarecrows were in the set in the first place, we have to look back at the set's design.
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/db32_t2oj5lta5.jpg)
+![](https://i.ormos.uk/ae/47/ae479e538fd09a4f3ffdb50aa6b8a8ba5edfd21b07c72604aa0c071b1bf44301.jpg)
 
 There were always going to be artifact creatures in*Shadowmoor*. One of the game play features of*Shadowmoor* Limited play (playing the set via Sealed Deck and Draft, instead of by constructing decks out of your whole collection) is the option of building mono-color, or at least mono-*basic land type*, decks. Due to the power of *Shadowmoor* hybrid, your deck powered only by Swamps can be full of black creatures, black-red creatures, and blue-black creatures. Your Swamps-only deck could easily be three colors—but even with hybrid giving you more cards to choose from for your deck, the set still needed more creatures that could support a mono-color strategy.
 
@@ -107,13 +107,13 @@ It's interesting to note that many of the Scarecrows ended up with "color matter
 
 Let's back up a bit. Design and development had kept a rather high number of artifact creatures in the set. So we in the creative team (including me, in my main job) were all ready to concept up some artificial beings. This was pretty exciting; the idea of combining "creepy, eerie plane of eternal dusk" with "artifact creature" was making me all tingly inside. The idea of using the Scarecrow creature type was on the table pretty early, a fun revival of the old subtype only found on the card Scarecrow (and recently Oracle'd onto the *Portal Three Kingdoms* card Straw Soldiers). But we had thoughts of having a few Scarecrows, a few Golems, some Constructs, and whatever, all creepified. It was art director Jeremy Jarvis who suggested that all the artifact creatures could be Scarecrows, by some broad definition of "scarecrow." Our concept illustrator Richard Whitters was game, and ran with the idea, coming up with some sketches. (Richard, by the way, really likes it when I hover over him while he's drawing and say "Whatcha doin'? Are you drawin'? Wanna draw me? Draw me as a GIANT! Draw me as a giant, eating a KITHKIN! Do it! C'mon, Richard!" Yeah, he digs that. Especially when you clap and make him wear a little organ-monkey fez.) Here are some of Richard's sketches, which you may have seen in [Jarvis's article](https://web.archive.org/web/20080416000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/452) last week.
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/db32_ScarecrowConcepts.jpg)
+![](https://i.ormos.uk/85/23/8523ad1729ea5d681a5b5521904ce9a2f20ecd0679c71966745da9f6704e47c0.jpg)
 
 We loved these designs. Their backstory came quickly after.
 
 ### The Nature of Scarecrows
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/db32_xj3tcgyiv.jpg)
+![](https://i.ormos.uk/14/ff/14ff1bfb71bedb9ac019a076a64f5cd9cffc576c64c345fccdf0c44d003bb5ba.jpg)
 
 The story behind scarecrows is already creepy. They're false men, constructed of gourds, bits of straw, and castaway clothing, impaled on a post to give one's garden the vague impression of a humanoid presence. For *Shadowmoor*, though, their creepiness had to be cranked up even further. The tale goes like this.
 
@@ -121,7 +121,7 @@ Most of the scarecrows of Shadowmoor were built by kithkin cobblesmiths to perfo
 
 Over time, as farmers moved or passed away, some of the scarecrows remained. Most of them continue to try to perform their intended actions, but removed of their context, their actions seem bizarre and inappropriate. A scarecrow designed for scything grain, for example, can seem menacing when it comes at you in the dark, its sickle-arm raised high and its empty eyes trying to decide whether you are ripe for mowing. Other scarecrows are more innocuous in purpose, but can still be strange and scary.
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/db32_1ff8kiiov.jpg"></td>&#10;		</tr><tr><td>Art by Carl Critchlow</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ab/ee/abee1e32c45cd57ad97622093074fc41d32497a19dbbc16d90c9540aaa9046ff.jpg"></td>&#10;		</tr><tr><td>Art by Carl Critchlow</td>&#10;		</tr></tbody></table>
 
 ### Bizarre Harvest
 
@@ -131,7 +131,7 @@ Meanwhile, the cycle of monocolored hybrid cards (such as Beseech the Queen, whi
 
 Click here to see it.
 
-![Reaper King](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/db32_wc5m7tlo7.jpg)
+![Reaper King](https://i.ormos.uk/ec/42/ec4220e96b3262a1278bbcfdd694c40cb69dec709ae07e3ad014560df7bef5a2.jpg)
 
 Now that... is something special.
 
@@ -141,7 +141,7 @@ But somehow, in my book, he became the perfect success story—the Reaper King c
 
 I'm not usually one to endorse the "if you don't like it, then it wasn't meant for you" argument. But the Reaper King got to me, and I find myself strangely defensive about him. Don't touch my Reaper King. If you're not a fan, it's because you can't *handle* him. If you turn up your nose, it's because you're not worthy of His Rotting Gourdness. It's as if one of those creaking, animated, bone-and-wood scarecrows got fed up with the mistreatment of his maligned race, grew horribly in stature and mass, and claimed dominion over his rogue minions, sheltering his twisted children under his spindly, wicker arms. Maybe I have a little scarecrow in me, too, because I feel a little stronger, a little fiercer, in his presence. And whenever I show up next to somebody's game of **Magic** and see the stringy pulp of his putrefied crown, I feel like vindicating something.
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/db32_olv3mkdza.jpg"></td>&#10;		</tr><tr><td>Art by Jeremy Jarvis</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/73/84/7384780bb82d5f14845a1c15fb7c537ca29ca813a2f600b33029dd079f01ace8.jpg"></td>&#10;		</tr><tr><td>Art by Jeremy Jarvis</td>&#10;		</tr></tbody></table>
 
 ### Letter of the Week
 
@@ -154,7 +154,7 @@ Today's letter comes from Jacob.
 
 It's true that elves are kind of the "odd tribe out" when it comes to the tone switch between Lorwyn and Shadowmoor. In Lorwyn, they're imperious tyrants who rule over the sunlit plane, casting disdain at any creature below their exacting standards of beauty. In Shadowmoor, they're noble seekers of light and beauty in an otherwise gloom-bound world. Meanwhile, most of the other Lorwyn tribes do the *opposite* thing—they become creepier and gloomier along with the plane. Did we consider having elves NOT buck the trend?
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/db32_4fc29jfy3.jpg)
+![](https://i.ormos.uk/65/92/65925ffea9c42d5784c96c265fbabab351f826e7dfbb705b97e2d7298e8e678f.jpg)
 
 The decision to make elves green-black was solidified pretty early on. As the creative vision for *Lorwyn*became clear, it became equally clear that elves, the quintessential children of nature, would be the masters of this world of nature and beauty. Elves are green, but that "masters of" flavor pointed toward black, and toward a new identity for elves. We liked the departure from the traditional flavor of elves, and it gave *Lorwyn* a race that could serve as its "villain" without straying too far into "Big Bad Evil Guy" territory.
 

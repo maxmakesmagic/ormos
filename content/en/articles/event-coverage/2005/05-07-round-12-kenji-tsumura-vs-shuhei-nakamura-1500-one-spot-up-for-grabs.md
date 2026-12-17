@@ -44,7 +44,7 @@ archive_source:
   sha256: 01ad9b4b70976a6e702c41d7f6aa605839fa25df5dc467feb190db4b237b65bf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm12_nakamura.jpg)*Nakamura was looking for his second Constructed Top 8 this season.*
+![](https://i.ormos.uk/24/75/24757823a52d28d25b4dd7e64f2d713693cc1a60ad694a9c6da378d6e1727a3c.jpg)*Nakamura was looking for his second Constructed Top 8 this season.*
 
 The best possible scenario for these two players would be return trips to Sunday for both of Japan's rising stars. Kenji Tsumura reached the semifinals of Pro Tour-Atlanta as a member of One Spin, while Shuhei Nakamura was a finalist against Pierre Canali in the inaugural event of the current season - as all you Red Deck Wins advocates out there are no doubt well aware. 
 
@@ -68,7 +68,7 @@ Okay, he did not actually say that, but he should have. He did put the 10-mana b
 
 Keiga crashed in for seven more points and somehow Shuhei actually had more mana available to him than Kenji did. He had taken Kenji to eight with his dragon but Tsumura was about to untap and draw 12 cards. Kenji drew his cards and dispatched the dragon with [Final *Judgment*](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment). Shuhei restocked with Meloku. Kenji had the answers in hand but not before casting [Cranial Extraction](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) and naming [Godo, Bandit Warlord](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord) and taking out the whole quartet of them. [Final *Judgment*](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment) was next. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm12_tsumura_nakamura.jpg)*The last spot in the Top 8 was up for grabs.*
+![](https://i.ormos.uk/2b/7c/2b7ceba006c194fd13c97615637e1ddd8d5c6b17ff4b56ad5d73fef73304d57d.jpg)*The last spot in the Top 8 was up for grabs.*
 
 Shuhei drew and played Jugan while [Time of Need](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) resulted in Meloku for Kenji, although he Topped for [Heartbeat of Spring](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring) before playing it. Shuhei played another Jitte and attacked. Kenji returned a bunch of lands and quintuple-blocked the dragon to death. Shuhei played a Tribe-Elder after combat and handed it the Jitte. Had he played the Tribe Elder first, he would have had a 6/6 creature wielding a big stick.
 
@@ -88,7 +88,7 @@ Kenji stalled for a turn on two [Island](https://web.archive.org/web/20050507000
 
 There seemed to be no end to the so-called [Final *Judgment*](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment)s in Kenji's deck and he smoked the Warlord and broke the tooth with [Wear Away](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+Away). He attempted [Cranial Extraction](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) but Shuhei had [Hisoka's Defiance](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance). Tsumura cast [Stir the Grave](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stir+the+Grave) for [Sakura-Tribe Elder](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm12_tsumura.jpg)*The pink hat will be making an appearance on Sunday.*
+![](https://i.ormos.uk/bf/dd/bfddf093da3ae59f06e09c790b52cc5986853e22f22c085b3e6f447819dcf425.jpg)*The pink hat will be making an appearance on Sunday.*
 
 Shuhei fired off [Mindblaze](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindblaze) and tried to recall all the numbers in the Ishida list. After looking everything over, he decided to call three [Sensei's Divining Top](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) and took Kenji from 14 to 6. 
 

@@ -83,7 +83,7 @@ render_recovery:
   - Vault of Whispers
   occurrences: 49
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/dr10.jpg) Richard Hoaen is one of Canada's finest, and is looking to show that his Pro Tour Yokohama Top 8 at the end of last season was not a fluke. After four drafts, he found himself at Pod 2, with a shot at playing tomorrow. Helping matters was the fact that fellow Canadian Aeo Paquette was to his right, which ensured more cooperation than usual. His table sat like this:
+![](https://i.ormos.uk/4a/39/4a3953737aade3d8d33fb2718bd8b80537a0e8fbf7286f18f04be76077831794.jpg) Richard Hoaen is one of Canada's finest, and is looking to show that his Pro Tour Yokohama Top 8 at the end of last season was not a fluke. After four drafts, he found himself at Pod 2, with a shot at playing tomorrow. Helping matters was the fact that fellow Canadian Aeo Paquette was to his right, which ensured more cooperation than usual. His table sat like this:
 
 Takuya Oosawa  
  David Brucker  

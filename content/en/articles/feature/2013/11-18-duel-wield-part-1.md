@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-![](http://archive.wizards.com/mtg/images/digital/magiconline/logo-mtgo-trim.jpg)  
+![](https://i.ormos.uk/e7/ab/e7abba6e207784fb4a145bfc9eaa955869d723c8431d125b91866c6fe23286f1.jpg)  
 
 [Download ****Magic Online****](https://web.archive.org/web/20131118000000/https://accounts.onlinegaming.wizards.com/)
 
@@ -206,7 +206,7 @@ As always, I look forward to your feedback via email, the forums, and Twitter. T
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Jon Loucks](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_jonloucks.jpg)**Jon Loucks**  
+![Jon Loucks](https://i.ormos.uk/da/17/da179b5f953285a0f2f37278c48e7e822dbfb180a957c96700eb287c41d36110.jpg)**Jon Loucks**  
 [@JonLoucks](https://twitter.com/jonloucks)  
 [Email Jon](https://web.archive.org/web/20131118000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Jon%20Loucksamp;amp;headline=Context%20Clues "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20131118000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Jon%20Loucks)  

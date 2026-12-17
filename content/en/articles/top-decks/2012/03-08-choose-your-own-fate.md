@@ -178,7 +178,7 @@ Heck, he even had [Shard Volley](https://web.archive.org/web/20120308000000/http
 
 The Bump deck has avenues to card advantage in [Dark Confidant](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) (very low risk here, as the vast majority of the cards are so cheap), and a kind of red look at card advantage in [Searing Blaze](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze) (advances the goal of the deck while actually trading with a card). [Burst Lightning](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning) isn't much worse than [Lightning Bolt](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) (which is, again, the Cadillac), and sometimes it hits 4 damage rather than just 2.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Dark Confidant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dark+Confidant"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Searing Blaze" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Searing+Blaze"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Dark Confidant" src="https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Searing Blaze" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Searing+Blaze"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 The picture of efficiency, the Bump deck can win quickly for a non-combo deck and is particularly punishing in a format full of both *Zendikar* Block and *Ravnica* Block dual lands so often working in the same decks.
 
@@ -334,7 +334,7 @@ The blue-black deck Espers up a bit with [Ethersworn Canonist](https://web.archi
 
 RUG is a collection of the cross-format All-Stars of like every available format. It has the best offensive creatures—[Delver of Secrets](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) and [Tarmogoyf](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)—as well as the powerful and flexible [Snapcaster Mage](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), [Grim Lavamancer](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer), and [Vendilion Clique](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique).
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Delver of Secrets" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Delver+of+Secrets"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Tarmogoyf" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tarmogoyf"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Delver of Secrets" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Delver+of+Secrets"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Tarmogoyf" src="https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 RUG can put the opponent on a fast clock (obviously) and protect that clock with a surprising amount of permission. Gold played sixteen counterspells, including ten two-mana counters and a pair of [Cryptic Command](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)s.
 
@@ -446,7 +446,7 @@ What's the point of concentrating on tokens anyway?
 
 [Raise the Alarm](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm), from some dimension, is 2 power (and 2 toughness) for two mana. When well wrought, [Spectral Procession](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession) is 3 and 3 for three. However, it is quite evident these cards far outstrip [Grizzly Bears](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) and [Trained Armodon](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trained+Armodon) in terms of efficacy. We can call (such efficient) token production "card advantage" (in that power and toughness is spread across multiple bodies). So when Ajani buffs the squad, your jump isn't from 2-to-3 or 3-to-4 but 2-to-4 and 3-to-6.
 
-![Ajani Goldmane](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Goldmane)
+![Ajani Goldmane](https://i.ormos.uk/ef/b1/efb1d86d3740ca9fde052540a8ba027bc37c44c3061cee80209af882ff3203ac.jpg)
 
   
 
@@ -531,11 +531,11 @@ At the cost of just a small handful of lands, Yim was able to graft significant 
 > *   It's really [Arid Mesa](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa) and company that allow Yim to play red. Conveniently, Zendikar sac duals are good friends with [Grim Lavamancer](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer)!
 > *   ... plus... all the removal.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Grim Lavamancer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grim+Lavamancer"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Arid Mesa" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Arid+Mesa"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Grim Lavamancer" src="https://i.ormos.uk/95/ad/95adf2b8e8ce61ec8853986b91befd0cbdeac4e363ba4ff16ac8bca3c020c4dc.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Arid Mesa" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Arid+Mesa"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 [Lightning Bolt](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) is a fine measure of additional functionality but it's not like that card—especially as a three-of only—breaks all matchups. If you really want to deal with more creatures in straight blue you can do stuff like play more [Vedalken Shackles](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) or go crazy with faster response cards without dipping into more colors. Which is not to say that [Lightning Bolt](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) isn't both super flexible and super good... more that cards like [Ancient Grudge](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) (again, very little incremental cost on the green at this point) and—especially, [Firespout](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firespout)—take the Faeries strategy into wildly different directions.
 
-![Firespout](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firespout)
+![Firespout](https://i.ormos.uk/7f/55/7f552ddad5a0d0cab6561a900a930392948a4207eb88929aeb564d27f5ed1431.jpg)
 
   
 
@@ -627,7 +627,7 @@ Like, it is a Boros beatdown deck of the most obvious sort, sometimes.
 
 "[Steppe Lynx](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx), clear you with a [Lightning Helix](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) (mad value), in for a ton. Clear that with a [Burst Lightning](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning), in for a ton again..."
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Steppe Lynx" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Steppe+Lynx"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Lightning Helix" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Helix"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Steppe Lynx" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Steppe+Lynx"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Lightning Helix" src="https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 That is, if not its game plan in total, certainly a very possible opening sequence.
 
@@ -647,7 +647,7 @@ And it has quite a Snapcaster suite (smashing the opponent with [Lightning Helix
 
 For goodness's sake... [Snapcaster Mage](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) + "[Remand](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) your [Day](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment)" *while clocking* with the aforementioned one-, two-, and three-drops... *with a grip full of burn?*
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Snapcaster Mage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapcaster+Mage"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Remand" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Remand"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Snapcaster Mage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapcaster+Mage"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Remand" src="https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 RealDizzy's deck is like an entire Katy Perry album shoved into 75 cards, it has so many pulse-quickening fireworks.
 

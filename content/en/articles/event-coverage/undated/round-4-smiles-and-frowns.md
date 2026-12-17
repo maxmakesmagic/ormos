@@ -59,7 +59,7 @@ LSV won the die roll and kept his opener. Williams went down to six.
 
 "If I mulligan again, you're out of here. It's bad enough I have the black cat \[**Magic Online** honcho Worth Wollpert\] standing over my shoulder watching me draw it." He grinned.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration//sideboard/images/worlds07/r4_williams.jpg)*Dave Williams smiles (along with Erik Lauer)...*
+![](https://i.ormos.uk/21/d1/21d18f4f0b89c2d3782bb4c867300e4f508fe234101e2c8256d92ae9cc216610.jpg)*Dave Williams smiles (along with Erik Lauer)...*
 
 His six were acceptable, and they were off. Williams led with a pair of [Lotus Bloom](https://web.archive.org/web/19691231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom)s and [Spinerock Knoll](https://web.archive.org/web/19691231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spinerock+Knoll). He waited and charged his lands while LSV got [Highland Weald](https://web.archive.org/web/19691231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highland+Weald) with [Into the North](https://web.archive.org/web/19691231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+North), then [Garruk Wildspeaker](https://web.archive.org/web/19691231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) and a [Wall of Roots](https://web.archive.org/web/19691231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots). Williams [Shock](https://web.archive.org/web/19691231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)ed the planeswalker down to 2 loyalty, slowing down any potential [Overrun](https://web.archive.org/web/19691231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun)s. Not that it mattered, since LSV was missing attackers.
 
@@ -81,7 +81,7 @@ Williams 1, Scott-Vargas 0
 
 LSV gamely sideboarded, but knew that the skewed matchup wasn't going to improve.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration//sideboard/images/worlds07/r4_scott-vargas.jpg)*...but Luis Scott-Vargas frowns.*
+![](https://i.ormos.uk/1a/4a/1a4a6c44e07af0d48c8b6e3d5542abb76ef63c3762495ec6942a611b26e4164e.jpg)*...but Luis Scott-Vargas frowns.*
 
 This time, Williams had two hideaways ready to dig up some dynamite. Scott-Vargas played out [Wall of Roots](https://web.archive.org/web/19691231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) and a very sad 0/1 [Tarmogoyf](https://web.archive.org/web/19691231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). LSV himself was also sad-faced, despite his whimsical hat. He made plays on the hope that somehow Williams hadn't assembled a kill, but of course he had. Seven damage freed [Dragonstorm](https://web.archive.org/web/19691231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) for the win.
 

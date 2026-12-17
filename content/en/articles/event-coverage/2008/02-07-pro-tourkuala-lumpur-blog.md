@@ -167,7 +167,7 @@ Back then, three fellow cardslingers and I squeezed into a single room to save o
 
 Ding Yuen won the event, improving on his 3rd place finish at Grand Prix–Singapore the previous year. He was and remains one of Singapore's top players; and with the once formidable trio of Albertus Law, Sam Lau, and Kelvin Hoon focusing more on their respective careers, Ding Yuen is the Singaporean player to have your bets on.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkl08/blog_soh.jpg)*Terry Soh is the unquestioned king of Malaysian Magic.*On the Malaysian front, no one comes close to matching what Terry Soh has achieved. First rising to prominence by finishing 2nd at Grand Prix–Singapore 2003, he followed through with a 6th place finish at Worlds 2004 and a 3rd place finish at Pro Tour–Nagoya 2005. Winner of the **Magic** Invitational 2005, Terry demonstrated that playing with the big boys would not cause him to slack off at home, with a respectable 5th place finish at Grand Prix–Kuala Lumpur 2006.
+![](https://i.ormos.uk/a1/0e/a10e66b5209761ffa6c26195dc26c25428e819fb5694b836e7b97a13a1b7cdf6.jpg)*Terry Soh is the unquestioned king of Malaysian Magic.*On the Malaysian front, no one comes close to matching what Terry Soh has achieved. First rising to prominence by finishing 2nd at Grand Prix–Singapore 2003, he followed through with a 6th place finish at Worlds 2004 and a 3rd place finish at Pro Tour–Nagoya 2005. Winner of the **Magic** Invitational 2005, Terry demonstrated that playing with the big boys would not cause him to slack off at home, with a respectable 5th place finish at Grand Prix–Kuala Lumpur 2006.
 
 Yet the establishment of the Pro Players Club has raised the level of competition world-wide by providing greater incentive for players to travel far and wide in search of those elusive Pro Points. From the initial Grand Prix events that were won by either Singaporeans or Malaysians, the game has progressed to a stage where foreign talent is expected to bag the top prize.
 
@@ -179,7 +179,7 @@ Despite the homeground advantage of being accustomed to the climate and time zon
 
 *by Noel Neo*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkl08/krish.jpg)
+![](https://i.ormos.uk/0d/1f/0d1f7e36a22b4346f18f7095a53a9a1852dda571780adcc7f23b5e24ef9cb47d.jpg)
 
 Yesterday's Last Chance Qualifier (LCQ) attracted hordes of players eager for the last slots in the Pro Tour and saw some brutal competition that stretched to the wee hours of the morning. With the bulk of the competitors coming from Singapore, it is not surprising that the top two finishers were Singaporeans.
 
@@ -394,7 +394,7 @@ In between rounds, I also managed to grab Kenny Ang, who's participating in a Pr
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkl08/ang.jpg) Kenny, who has been playing **Magic** for seven years, based his deck on the concept of attrition. With [Sower of Temptation](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation) and [Warren Pilferers](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warren+Pilferers), he was able to steal and recur creatures to gain an edge over his opponent in the long run. Kenny also revealed that a key ingredient for his success was [Wings of Velis Vel](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wings+of+Velis+Vel), which he used to nullify the removal spells opponents would aim at the [Sower of Temptation](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation).
+![](https://i.ormos.uk/3e/be/3ebe8aa8c25bb2fcbc6910c22e0ce12799b51942fe25b1f0c6c5cd7946b9d44e.jpg) Kenny, who has been playing **Magic** for seven years, based his deck on the concept of attrition. With [Sower of Temptation](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation) and [Warren Pilferers](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warren+Pilferers), he was able to steal and recur creatures to gain an edge over his opponent in the long run. Kenny also revealed that a key ingredient for his success was [Wings of Velis Vel](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wings+of+Velis+Vel), which he used to nullify the removal spells opponents would aim at the [Sower of Temptation](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation).
 
 Like Rondy, Kenny likes blue-black Faeries in the current Limited format, and has [Mulldrifter](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), [Eyeblight's Ending](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeblight%27s+Ending), and [Nameless Inversion](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) among his top picks.
 
@@ -406,7 +406,7 @@ Like Rondy, Kenny likes blue-black Faeries in the current Limited format, and ha
 
 My expert panel includes Tiago Chan, 2007's European representative at the Invitational; Mike Hron, winner of Pro Tour–Geneva, the last individual Limited Pro Tour; and Quentin Martin, who was **magicthegathering.com**'s voice of Limited for a good nine months.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkl08/chan_hron_martin.jpg)
+![](https://i.ormos.uk/9c/9e/9c9e27923c6b844bba354a39a8ee6a65c0aa4d9e94635f059b96baf0afd332f8.jpg)
 
 "*Morningtide's* biggest impact on the format is the absence of certain cards from *Lorwyn,* such as Harbingers and [Mulldrifter](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)s," Quentin told me. "There are also fewer good Goblin commons."
 
@@ -428,7 +428,7 @@ It's been interesting thus far musing about the impact that *Morningtide* will h
 
 *by Nate Price*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkl08/olivier_finkel.jpg) This past year in the world of sports has been a year of milestones caught and surpassed. Barry Bonds shattered Hank Aaron's home run record. The New England Patriots became the first team in NFL history to complete a perfect 16-0 season. Roger Federer completed his *third* grand slam. And Olivier Ruel inched his way to within three pro points of Jon Finkel's spot for second place all time.
+![](https://i.ormos.uk/fa/f4/faf401e46f6b711f13934593c620a65774f5655a82893c60672e164e2abfac59.jpg) This past year in the world of sports has been a year of milestones caught and surpassed. Barry Bonds shattered Hank Aaron's home run record. The New England Patriots became the first team in NFL history to complete a perfect 16-0 season. Roger Federer completed his *third* grand slam. And Olivier Ruel inched his way to within three pro points of Jon Finkel's spot for second place all time.
 
 The combined laundry list of accomplishments that these two have amassed is better than most small countries can claim. 781 lifetime pro points. Sixteen Pro Tour Top 8s, including two wins. A World Championship. And well over well over half a million dollars in lifetime winnings (yes, you're reading this right)! It's mind-boggling to think about the numbers these two have put up individually, let alone if you consider them together.
 
@@ -454,7 +454,7 @@ Unsurprisingly, the pros I spoke to were fairly unified on their opinions on the
 
 "The format's fast enough that getting the extra card doesn't matter as much." As he pointed out, getting committed to the board in fast formats is so important that getting behind can be something that is very difficult to recover from. After talking to him for a few minutes, Ruud mentioned that I should really talk to Amiel Tenebaum about it. He spoke very highly of Amiel's preparation and understanding. "Amiel's just so good. I would definitely ask him and take his word over mine."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkl08/tenenbaum.jpg)*Amiel Tenenbaum maintains that there are reasons to draw first in Draft.* Almost on cue, Amiel strolls by and we drag him over for a little conversation. "Yeah, there have definitely been games in which I've drawn first, usually if my opponent's decks are fairly bad and mine is quite good." In those situations, all he really needs to do is draw more cards than his opponent and his superior card quality should carry him through the game. He admitted, though, that such a small subset of games fit those criteria that it's almost universally better to play in this format.
+![](https://i.ormos.uk/4d/fe/4dfebf4f9c2c5698be52697dfa8276e6d6855b41398860f60e0f177f1699990a.jpg)*Amiel Tenenbaum maintains that there are reasons to draw first in Draft.* Almost on cue, Amiel strolls by and we drag him over for a little conversation. "Yeah, there have definitely been games in which I've drawn first, usually if my opponent's decks are fairly bad and mine is quite good." In those situations, all he really needs to do is draw more cards than his opponent and his superior card quality should carry him through the game. He admitted, though, that such a small subset of games fit those criteria that it's almost universally better to play in this format.
 
 As someone who is constantly trying to get better at **Magic**, though, I wasn't content just learning about this format. I want to be able to apply some general concept to every format. I got a chance to speak with Luis Scott-Vargas for a few minutes before the player meeting began, and I asked him a few more general questions about the play versus draw dilemma.
 
@@ -779,7 +779,7 @@ Rondy Krish felt his deck was good and attributed his draw to time limitations. 
 
 *by Scott Johns*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkl08/Herzog.jpg)*Hall of Famer Nicolai Herzog***Magic** is coming up on its *fifteenth* anniversary this summer! I've been involved with this game in so many ways across those years (almost, but not quite, from the beginning) and while I've now been an employee with Wizards for over four years, I've still got over two-thirds of my time in the game as a player and all of it as a fan of the game's incredibly rich history.
+![](https://i.ormos.uk/09/cb/09cb59833c9132f5468ab188c95bd7d744d5c6ef3b90a933911d60a0135cc9b2.jpg)*Hall of Famer Nicolai Herzog***Magic** is coming up on its *fifteenth* anniversary this summer! I've been involved with this game in so many ways across those years (almost, but not quite, from the beginning) and while I've now been an employee with Wizards for over four years, I've still got over two-thirds of my time in the game as a player and all of it as a fan of the game's incredibly rich history.
 
 I mention all that because this weekend marks my first return to coverage writing on the tour in about a year (my last event was Pro Tour–Geneva). And while there's a lot I've missed and am thrilled to get to do again, so far the best highlight for me this weekend has been watching so many Hall of Fame members out there not just playing, but outright kicking ass!
 
@@ -796,7 +796,7 @@ First off, there's at least one member from each class representing the Hall of 
 **Class of '05**  
  Jon Finkel
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkl08/Finkel.jpg)*Hall of Famer Jon Finkel*As I write this we've already completed the first cut of the event, which occurs after Round 6. So as of that point, the lowest record out of those five players is Zvi Mowshowitz and Tsuyoshi Fujita at 3-3. It takes 4-2 to clear the first cut, so out of five players it's impressive to see that the *worst* any of these guys did was just miss the bar.
+![](https://i.ormos.uk/aa/b9/aab98a27b4977ee77b11c6210c5b47de5945dffb6bfd7b23eed5426986ea8a3e.jpg)*Hall of Famer Jon Finkel*As I write this we've already completed the first cut of the event, which occurs after Round 6. So as of that point, the lowest record out of those five players is Zvi Mowshowitz and Tsuyoshi Fujita at 3-3. It takes 4-2 to clear the first cut, so out of five players it's impressive to see that the *worst* any of these guys did was just miss the bar.
 
 Levy, Finkel, and Herzog all made the cut, and while Levy is at a solid 4-1-1, Nicolai and Finkel are both sitting at a very strong 5-1, with just one loss each after six rounds. For someone like me that's been around the game for so long and been involved with it in so many ways, it's a thrill just getting to see these players back out there playing **Magic** under the bright lights. But getting to see players like Finkel and Nicolai back in the game *and kicking ass doing it* is the kind of thing that makes these twelve- or thirteen-hour coverage days positively fly by. Covering this kind of thing isn't work—it's a treat, a privilege. There's an electricity in the air when these guys are out there playing in the feature match area and climbing the standings. And this is just Day 1!
 

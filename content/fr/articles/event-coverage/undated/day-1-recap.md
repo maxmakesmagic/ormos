@@ -41,7 +41,7 @@ render_recovery: []
 
 Loana en tête, suivie par le peloton 
 
-Non, on plaisante. Au terme de ces 6 ronfdes de rochester, souvenez vous de ce qu'on vous disait : Olivier Ruel premier, Raphael Lévy second, Vincent Guilleux quatrième, Yann Hamon sixième, Nicolas Olivieri 7ème, Pierre Palherbaud huitième. Dans tout ce beau monde se sont glissés des joueurs tels que Camille Fenet ou Benjamin Caumes, que nous nous ferons un plaisir de suivre demain. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/939.jpg)
+Non, on plaisante. Au terme de ces 6 ronfdes de rochester, souvenez vous de ce qu'on vous disait : Olivier Ruel premier, Raphael Lévy second, Vincent Guilleux quatrième, Yann Hamon sixième, Nicolas Olivieri 7ème, Pierre Palherbaud huitième. Dans tout ce beau monde se sont glissés des joueurs tels que Camille Fenet ou Benjamin Caumes, que nous nous ferons un plaisir de suivre demain. ![](https://i.ormos.uk/51/a1/51a1068961ae771ac03c1009032e157e087c77d357f3944f0910924bc3bf0ee1.jpg)
 
 On notera une assez bonne ambiance tout au long du tournoi, pas trop de tension. Techniquement, tout se déroulera demain, même ski on peut parier des intentional draws en cascade demain. Il va falloir calculer ferme. 
 

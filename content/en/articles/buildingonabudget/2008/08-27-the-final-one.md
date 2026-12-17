@@ -89,7 +89,7 @@ Wow! Seriously, doesn't feel like I've been writing the column for that long—m
 
  
 
-![Megrim](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Megrim)
+![Megrim](https://i.ormos.uk/77/23/7723b85d72dbf90239aaab280fbdac7d8aeaafb640bae58f84a2b254abb9a37c.jpg)
 
 The first Building on a Budget I wrote was my audition piece, which would appear later in the column, but chronologically this one was published first. This was an interesting effort, but a very bad way to start off the column, because the lesson I taught was that sometimes you have to abandon the central card of your deck (in this case, [Megrim](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) and [Abyssal Nocturnus](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abyssal+Nocturnus)) and go with the cards that work better ([Debtors' Knell](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debtors%27+Knell), Hondens). While this is an important lesson, it immediately shattered expectations of my readers, and feedback in the forums was sharply divided between those who agreed with the lesson and those who did not.
 
@@ -121,7 +121,7 @@ This deck was the one where I finally got into the groove of Building on a Budge
 
  
 
-![Sky Swallower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sky+Swallower)
+![Sky Swallower](https://i.ormos.uk/03/46/034618fdb84e4445b79a7509eb97aca99729ab4ca23d0904198eae65ca146bae.jpg)
 
 Wherein you will find my first obsession with [Battle of Wits](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits), and the results of my first choose-my-build-around-rare pool. Some people loved the deck; others were genuinely disappointed that I built a deck that contained [Zur's Weirding](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding). Folks, [Sky Swallower](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower) plus [Zur's Weirding](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) = a way to win with [Sky Swallower](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower). It's better than giving your opponent all of your permanents without a net, and [Bronze Bombshell](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Bombshell) is way too obvious a build for this deck.
 
@@ -250,7 +250,7 @@ When life gives you lemons, so-on and so-forth—and from that point onwards, th
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Vesuva" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vesuva"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Cloudpost" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cloudpost"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Vesuva" src="https://i.ormos.uk/49/58/49584e79ce58360d7f7f66418c518da408c427bb9b64c740cdedcdeda76f5d3c.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Cloudpost" src="https://i.ormos.uk/0d/3e/0d3eb09ed61a161d101153e932040eb4e0d1ad0fb700e9a5c3a7e5bf05af958d.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Another question I'm often asked: do I doctor the results of my playtesting at all? The answer is no—the only games I don't include are ones where people concede after the first turn, usually after they've taken a triple-mulligan or some-such. Otherwise, every win and every loss is there for the world to see. 25-0 with Eight-Post was a solid 25-0 (and when I took the deck to the competitive room, I ended up with about a 66% winning percentage overall).
 
@@ -405,7 +405,7 @@ RED BLOW STUFF UP GUD!
 
  
 
-![Intruder Alarm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intruder+Alarm)
+![Intruder Alarm](https://i.ormos.uk/02/c6/02c69e0bc18d885f28df55a29747f835a541119185770fd81b0f1de44c0704a5.jpg)
 
 [Intruder Alarm](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm) + mana Elf + [Imperious Perfect](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect) = infinite Elves. [Intruder Alarm](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm) + [Essence Warden](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Warden) + the previous = infinite life. [Intruder Alarm](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm) plus [Sprout Swarm](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm) = eventual infinite creatures. **Magic Online** making you go through each step over and over and over = boring for your opponents, because unlike in real life, you can't just say "make 1,000,000 Saprolings at the end of your turn, and then attack!"
 

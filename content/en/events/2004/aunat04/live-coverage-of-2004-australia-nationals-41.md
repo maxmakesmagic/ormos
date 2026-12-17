@@ -79,7 +79,7 @@ Justin West starts off the first game with a mulligan but is happy with his seco
 
 West finds a mountain at the top of his deck and bangs down, Slith Firewalker sliding in for a damage and gaining a counter. When it comes in again during West's next attack phase it is sent to the graveyard thanks to Starstorm. Sulfuric Vortex is summoned to start the clock for both players ticking. Corney is unphased playing out a Siege-Gang Commander and passing across, the turn. A Shock deals with the Commander, leaving only his lackeys in play to trouble West. 
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm10_1.jpg)
+![](https://i.ormos.uk/60/31/6031d09c998094cee518c25536084750821c48d661915130cf91569d29d2ccd8.jpg)
 
 Two goblins come in for the attack with Corney leaving one behind to hold down the fort. After the attack phase he casts a Lay Waste on the mountain and then Eternal Witness getting back his Siege-Gang Commander. West plays a Shock at the end of the turn targeting the Eternal Witness and then drops down a Wooded Foothills, sacrificing it for a Mountain. 
 
@@ -93,7 +93,7 @@ Starting off the same way as the first West begins the game with a mulligan, how
 
 The Baloth comes charging in and Corney plays out Lightning Rift. West plays out his third Mountain and summons a Slith Firewalker sending it in to the red zone. Corney has an answer in a Plain cycled Eternal Dragon that allows him to Lightning Rift the poor critter. Rampant Growth gives Corney a plains and gives him the power to return the Dragon to his hand and cycle . West plays and sacrifices a Wooded Foothill searching out a Mountain and playing Oxidda Golem. Corney simply cycles a lay waste and zaps the Golem for two damage. Shrapnel Blast sacrificing the Golem allows West to deal 5 damage to the Baloth, however it is sacrificed in response.
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm10_2.jpg)
+![](https://i.ormos.uk/c6/37/c637545ea44f080f3a5cd2ffe720022ba0e3c34c280f31cc12fe495d0c0c3f1e.jpg)
 
 A fresh Baloth comes into play for Corney on his next turn and the pressure is back on West to find an answer. Blistering Firecat comes into play but it is removed with a cycled Forgotten Cave. Corney plays out a Vine Trellis and a Viridian Shaman, West plays out Pyric a Spellbomb. Shock removes the Shaman and Shrapnel blast sacrificing the Spellbomb allows West to deal with the Baloth. Viridian Shaman once again comes into play for Corney. Corney returns the dragon in his upkeep and passes the turn, with West directing Pulse of the Forge at him at the end of turn. Corney cycles a Tranquil Thicket at the end of the turn and as he is announcing West as the target he concedes the match.
 

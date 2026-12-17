@@ -70,7 +70,7 @@ render_recovery:
   
   
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm3)
 
   
 [Gaudenis Vidugiris  
@@ -86,7 +86,7 @@ Daniel Antoniou
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm5)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm5)
 
   
 [Fondas Papadatos  
@@ -101,7 +101,7 @@ Brian Kibler, wearing his National Champion medal, was comfortable in the featur
 
 Kibler's opponent, Daniel Antoniou of Cyprus, had a little less in the way of experience. Cyprus has never before had a Worlds team, and as the champion of the island, he would be wearing his team's medal. Antoniou's first Pro Tour was Pro Tour *Dark Ascension*, but given the small presence of the team thus far globally, that was enough to make him their champion. Ironically enough, Antoniou had chosen to battle with a red-white-blue control deck dubbed "Team America."
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM4%20Kibler-Antoniou.jpg)
+![](https://i.ormos.uk/b1/1c/b11cdb508eab2816ec35b448a7f005af289d30928d5c3d2b764b163c0e23bdb5.jpg)
 
 *US Team Captain Brian Kibler faces down Cyprus Team Captain Daniel Antoniou, who was wielding "Team America."* 
 
@@ -119,7 +119,7 @@ Antoniou 1, Kibler 0
 
 Kibler had a mulligan for the second game, and was happy to see his opponent was also shipping his hand back and looking for six cards.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM4%20Antoniou.jpg)
+![](https://i.ormos.uk/f5/81/f581c05e0fcbe4e826ed8e83b0c933aa7f197e25af1b3b5f19997ee8c82bb1f2.jpg)
 
 *Daniel Antoniou stays keenly focused on the match.* 
 
@@ -141,7 +141,7 @@ Kibler played [Cavern of Souls](https://web.archive.org/web/20120817000000/https
 
 When he untapped, a [Birthing Pod](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) sprung forth from Kibler's hand and was immediately used to upgrade his [Restoration Angel](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) into a [Thragtusk](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk). By now, Kibler was shuffling his hand around while thinking at lightning speed. Antoniou, a statue by comparison, cast [Gideon Jura](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) and used him to kill off Kibler's Golem token. Antoniou's Dragon traded for [Thragtusk](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) when it attacked the Planeswalker, leaving Kibler with just a [Beast](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast) and his Pod.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM4%20Kibler.jpg)
+![](https://i.ormos.uk/3d/05/3d05648c455cd18e6e14e915823d0f74406deb202a64cc86b423e157fea4f1f0.jpg)
 
 *Brian Kibler puts his [Birthing Pod](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) to excellent use.* 
 

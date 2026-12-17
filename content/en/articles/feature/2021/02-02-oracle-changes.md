@@ -179,7 +179,7 @@ Partner
 
 ## Quicken and Savage Summoning
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicken)](https://web.archive.org/web/20210202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken)
+[![](https://i.ormos.uk/5d/b0/5db074cf2a850a52b0dcdd2a507193c83e9cd9a41a65cd9dcb378c03cedbbca7.jpg)](https://web.archive.org/web/20210202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Summoning)](https://web.archive.org/web/20210202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Summoning)
 

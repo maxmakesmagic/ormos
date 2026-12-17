@@ -52,7 +52,7 @@ archive_source:
   sha256: 8b5a714324af6ffaaca8990a59da30e0f5fd136d0f64ebe2a6782ea22c30dcd7
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/trophy.jpg)
+![](https://i.ormos.uk/a7/1e/a71e3f7268855a14e6fb87eee505bf8627b63cd40ad76c821e9298aa799eae7c.jpg)
 
  
 
@@ -81,7 +81,7 @@ But right now the tournament belongs to Kyle Boggemes and Esper Control. Congrat
   
   
 
- [![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)  
+ [![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpcin14/day2) 
 
  [![](http://archive.wizards.com/mtg/images/daily/events/arrowRR.png)  
@@ -120,7 +120,7 @@ By now, their decks are pretty familiar. Boettcher is on the Black Devotion deck
 
 Maynard, on the other hand, was one of just two holdouts in the Top 8 not playing black, instead opting for the blazing speed of Naya Hexproof. His creatures were naturally resistant to the removal at the core of Bottcher's deck, and a card like [Witchstalker](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witchstalker) could be devastating.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/qf_maynard.jpg)
+![](https://i.ormos.uk/2e/ec/2eec1b6755d88e383adcda56bce1419e24a41c9eacda032f198270c2ce6d40b7.jpg)
 
   
 *Jacob Maynard* 
@@ -143,7 +143,7 @@ Maynard kept up the impressive play to start game 2, immediately chaining a [Pac
 
 But this was a sideboard game, so Boettcher wasn't without options. [Revoke Existence](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revoke+Existence) freed the Rat and allowed him to start making more rats. A few discard spells even made [Witchstalker](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witchstalker) less imposing, especially when [Unflinching Courage](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage) went straight to the graveyard.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/qf_boettcher.jpg)
+![](https://i.ormos.uk/aa/63/aa631f34c3e212e79d8f5c9e251eb1d43458008b2a14c177411148415cc48bb3.jpg)
 
   
 *Jared Boettcher* 
@@ -320,7 +320,7 @@ The move backfired slightly as Nelson was able to make use of the otherwise dead
 
 Now with plenty of mana and plenty of cards, both players settled in to the patient game of back and forth and hitting land drops that control mirrors usually became. Both had plenty of dead cards, but they each could throw some haymakers—or counter them—as well.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/qf_grant.jpg)
+![](https://i.ormos.uk/0b/a0/0ba0d4fc54eb5d56890a87a60a82949c940fb646dabbf88652f6c7d8650c2f43.jpg)
 
   
 *This picture of Bradford Grant was taken approximately 14 years ago, during the middle of game one. All times approximate.* 
@@ -363,7 +363,7 @@ This time it was Nelson's turn to start disrupting Grant's plans, stripping a [T
 
 On four mana, both players resolved a Jace, and with lands plentiful again it looked like we were settling in for another back and forth match much like the first game. Jaces resolved, [Sin Collector](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector) felt a [Dark Betrayal](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal), and long pauses interspersed brief flurries of action.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/qf_nelson.jpg)
+![](https://i.ormos.uk/f0/d8/f0d8807e82ad59c7879168506b80a7d5377b994f3d70fee5948c87987b7b9361.jpg)
 
   
 *Nelson might have been bruised and bullied out of game two, but his parade of [Jace, Architect of Thought](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought)s put him in the driver's seat midway through the crucial third game.* 
@@ -424,7 +424,7 @@ That Jace offered up yet a third Jace, which Nelson was happy to snap up and sta
 
 The best Boettcher could do while Nelson was racing through his deck was a [Pack Rat](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), far from the most frightening card against Esper. And even less frightening when Nelson can throw down Elspeth in front of the rats.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/sf_boettcher.jpg)
+![](https://i.ormos.uk/75/3a/753ade059418a10298bbcae3e8582222f9116c6e8422a3998fab0174ea49f652.jpg)
 
   
 *Jared Boettcher* 
@@ -469,7 +469,7 @@ Just like that, Nelson, so far behind for so very, very long, was in full comman
 
 "I can't seem to catch a break," Boettcher said, surveying a game that had somehow found a way to slip away from him.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/sf_nelson.jpg)
+![](https://i.ormos.uk/f9/10/f910ccad77717dc93aa498462ca83879c42c3efa1306d6968fdadfe2e353d0c1.jpg)
 
   
 *The intensity you see here is a big part of brought Brad Nelson success at the Grand Prix level. Brad pities zero fools.* 
@@ -504,7 +504,7 @@ Martin's Mono-Black Aggro deck has been the biggest surprise of the weekend, uti
 
 Boggemes hasn't played **Magic** competitively recently, but he picked up the popular Esper Control deck because he was drawn to Sphinx's Revelation. After defeating another aggressive deck (Mono-Blue Devotion) in the quarterfinals, he faced the same conundrum against Martin, except Martin also had the ability to attack Boggemes' hand thanks to [Thoughtseize](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), [Lifebane Zombie](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) and [Duress](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) after sideboarding.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/IMG_0969.jpg)
+![](https://i.ormos.uk/c6/9d/c69d8f14ced1caee56eae3af4d0b57cd50a88275e7bfe76aeb4501f9a4c30dbd.jpg)
 
   
 *Clyde Martin recently returned to **Magic** for the first time since *Ice Age*. Yes, that's nearly 20 years ago.* 
@@ -525,7 +525,7 @@ Hero's Downfall traded for [Jace, Architect of Thought](https://web.archive.org/
 
 Maximizing his mana for the turn, Martin chose the former, a plan that quickly backfired when Boggemes untapped and slammed Elspeth, Sun's Champion. Several turns and tokens and an ultimate later, her soldiers were flying through the air to send the pair off to Game 2.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/IMG_0968.jpg)
+![](https://i.ormos.uk/08/64/0864be1b42b53bf78c77287ae8525541f03cefaa4d4580f1713c036c4d6ea4df.jpg)
 
   
 *Kyle Boggemes, playing in his first Grand Prix Top 8 in four years, consults his sideboard against Clyde Martin.* 
@@ -586,7 +586,7 @@ So, clearly, that left Boggemes to resolve an Elspeth of his own. Because mirror
 
 With both players committed to tapping out on their own turns in order to resolve crucial spells, each player started throwing haymakers back and forth. [Sphinx's Revelation](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) begat another which begat an [Ætherling](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) on Boggemes side of the board. Far from an uneasy detente with untapped mana and itchy trigger fingers, these two were quickly headed toward a nuclear apocalypse.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/f_nelson.jpg)
+![](https://i.ormos.uk/64/6b/646b995eba0027410e02924257c96e9bbbd2babe872a222c4443db5243c931b4.jpg)
 
   
 *Brad Nelson sat just inches from yet another Grand Prix trophy in Standard. His mastery of the format is never in doubt, but his ability to grab the Cincinnati championship hung precipitously in the air throughout the course of the finals.* 
@@ -603,7 +603,7 @@ What he had was a second Elsepth, enabling him to emblem-up ahead of schedule. N
 
 "I need one too," Nelson said, motioning to an Elspeth emblem. Quietly, the judge restocked a third emblem token. Just in case.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/elspeth.jpg)
+![](https://i.ormos.uk/21/41/2141516231144240e8a2abb5f95ca9481d727163c1a1d499bbab35965a7518bd.jpg)
 
   
 *Because this happens all the time.* 
@@ -618,7 +618,7 @@ The second game settled more into the draw-go fashion we all come to expect in t
 
 It was Boggemes who fired the first shot once the pair had settled in, with a [Sphinx's Revelation](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for two. That netted him a [Thoughtseize](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and a second Revelation, and set off a counter war over the [Thoughtseize](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/f_boggemes.jpg)
+![](https://i.ormos.uk/1d/39/1d392ddef4573c54161d9cc86d1c5edeeae711d3eb00a7db808fa6d261fde4c3.jpg)
 
   
 *It took a long time to get here, but with another trophy in sight, Kyle Boggemes finally claimed a title all his own.* 

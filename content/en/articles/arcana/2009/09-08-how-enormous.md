@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Consider, for a moment, the *Legions* card [Enormous Baloth](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth).
 
-![Enormous Baloth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enormous+Baloth)
+![Enormous Baloth](https://i.ormos.uk/7d/66/7d667ef11eb8748bb8c627e71544ad21d2974c46a5fe11c10de70796522f3ef2.jpg)
 
   
 

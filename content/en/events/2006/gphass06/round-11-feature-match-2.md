@@ -73,7 +73,7 @@ render_recovery:
   - Master Warcraft
   occurrences: 31
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/fm11_3.jpg">&#10;      </div>&#10;      <div>&#10;        <i>2004 Player of the Year, Gabriel Nassif</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f7/95/f7953ca710bce4f85325a64cf167bb757883be0f886ee2d3eb84246f926dd373.jpg">&#10;      </div>&#10;      <div>&#10;        <i>2004 Player of the Year, Gabriel Nassif</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 It's the second round on this Sunday morning, both Gabriel and Bernardo have 8-2 scores coming into this match. Before play gets underway Bernardo talks about the good cards in Nassif's deck. Apparently, Gabriel has double Lightning Helix, double Devouring Light and double Legionnaire.
 
@@ -81,7 +81,7 @@ Bernardo has a great start though. It's turn one Elves of Deep Shadow, turn 2 Fa
 
 Bernardo 1-0
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/gphass06/fm11_4.jpg"></div><div><i>Bernado Da Costa Cabral put up a good fight</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/81/a6/81a6598b612475579ffce5f4de246a12abfddccd8afe453815a76e4de76a7db9.jpg"></div><div><i>Bernado Da Costa Cabral put up a good fight</i></div></td></tr></tbody></table>
 
 Gabriel again misses out on an aggressive start, but he manages to deal with a Civic Wayfinder with Moldervine Cloak in Devouring Light. Lightning Helix kills Stinkweed Imp, and his Viashino Fangtail and Wojek Embermage team make sure Bernardo is never able to enchant Moldervine Cloak to one of his creatures. Eventually Flash Conscription kills two of Bernardo's guys, who will try his luck in Game 3.
 

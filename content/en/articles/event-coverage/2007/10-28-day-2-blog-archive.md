@@ -97,9 +97,9 @@ render_recovery:
 
 Nowadays, **Magic** is pretty much an international sport and the first draft table of GP Bangkok is just a perfect example of that, featuring players from 7 different countries and 3 different continents. The most popular player at the table is probably Paulo Vitor Damo da Rosa, level 6 mage from Brazil – and no doubt, we'll be able to learn a thing or two from his draft here.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban07/02_pvddr_draft01.jpg)
+![](https://i.ormos.uk/10/cb/10cb0deb02217412afaee2c7341fb20b449f56b9d7f6694996e640d98f141360.jpg)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban07/02_pvddr_draft02.jpg)
+![](https://i.ormos.uk/bd/6f/bd6f2ff4e2dfb4afb469785fe6aa50778fb25cb1130c060728703e03515ab790.jpg)
 
 He found in his first pack a [Merrow Reejerey](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Reejerey) and he tried to follow that up with some blue Merfolk cards. However, not only was the quality of those cards getting worse in the following picks, but black also seemed really underdrafted. After the draft PV commented that he was quite happy to get [Ghostly Changeling](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Changeling) late because he really likes the card. The second color chosen was green, as PV was able to notice earlier that it was also underdrafted, with a 5th pick [Wren's Run Vanquisher](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%27s+Run+Vanquisher) in the first booster. This paid off on the third booster when he saw a 6th pick [Masked Admirers](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masked+Admirers) going directly into his deck.
 
@@ -177,7 +177,7 @@ Overall, PV chose to get as many playable cards for his deck as possible, in ord
 
 *by Ray "blisterguy" Walkinshaw*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban07/02_water.jpg)
+![](https://i.ormos.uk/c1/8e/c18e486f6e945bc293ab40193c1938b0700c086e4eb3d1270b84954108994893.jpg)
 
 As a Grand Prix reporter, your time can be precious, almost every minute counts and before you know it, you haven’t even had a chance to devour your lunch, inhale a beverage or even contemplate any of that breathing stuff. Thankfully, the tournament staff are here to look after you (and by “you” I mean me.) One of the biggest dangers here in Bangkok is the heat and humidity, so keeping my liquid intake up is very important. I drink a lot of water at the best of times – this supply lasted through day one, and I’ve just had another lot brought up on stage for me. Faaaaantastic!
 
@@ -209,7 +209,7 @@ Paulo Vitor Damo da Rosa defeats Tiago Chan 2-0
 
 *by Ray "blisterguy" Walkinshaw*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban07/02_qq_ruel.jpg)
+![](https://i.ormos.uk/af/5c/af5cc6a573ffc6fa3f8c5b075fa5f7d067b6a568da9d250d2e6b964b3274001e.jpg)
 
 **Olivier Ruel:**
 
@@ -219,7 +219,7 @@ Paulo Vitor Damo da Rosa defeats Tiago Chan 2-0
 
 **Which Tribe do you prefer to draft?** Faeries or Goblins
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban07/02_qq_saitou.jpg)
+![](https://i.ormos.uk/78/c7/78c721c4508641a94004cc4995c8e70a729b4464fefbc06077230c9651a5de6e.jpg)
 
 **Tomoharu Saitou:**
 
@@ -239,7 +239,7 @@ Paulo Vitor Damo da Rosa defeats Tiago Chan 2-0
 
 **Which Tribe do you prefer to draft?** Either Faeries or Kithkin
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban07/02_qq_pvddr.jpg)
+![](https://i.ormos.uk/c3/8d/c38d509a32256a93502db228f3eca83b46a53e5b8ffa42ba45384f66aba78c3c.jpg)
 
 **Paulo Vitor Damo da Rosa:**
 
@@ -259,9 +259,9 @@ At this point of the tournament there are still many players in contention for t
 
 For this draft, my choice was Tiago Chan, as he needs a perfect score at this draft in order to get his first Grand Prix top 8 – it might be a long shot, but if anyone can do it, it's the invitational winner. Before the draft, Tiago told me that he wanted to try to draft a red/green deck, featuring some Giants, changeling creatures and [Elvish Handservant](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Handservant), as his countryman Sérgio Preto suggested this archtype as being the top one.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban07/02_chan_draft01.jpg)
+![](https://i.ormos.uk/af/55/af55c1947aada3b8e2ab5a4cb0f9c2e5b52b26ec1279b8c215b9b3d034368285.jpg)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban07/02_chan_draft02.jpg)
+![](https://i.ormos.uk/15/e8/15e8511c8efc8fb34b179ea98f5408ffb5c55b60aefeca49c228a48bba89ee4e.jpg)
 
 To start out he tried to get some red/green goodies, in order to stick to his original plan. Black seemed wide open and green cards weren't showing up, so he started taking some cards from the Goblin and Giant tribes, with all the synergies they have between them. Tiago took spot removal quite high and counterdrafted more than PV did, being aware of some possible threats that could be in his way to win the draft. However, I think Tiago doesn't rate the Tribal Lords highly enough, passing both [Mad Auntie](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mad+Auntie) and [Sunrise Sovereign](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunrise+Sovereign). But he might be right about the first one at least, because somehow, it was shipped back to him, passing around the other 7 players!
 
@@ -273,7 +273,7 @@ Overall, Tiago ended up with a pretty good Black/Red deck, but he didn't seem ve
 
 *by Ray "blisterguy" Walkinshaw*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban07/02_chan_ishida.jpg)
+![](https://i.ormos.uk/31/bb/31bb14bbe8fecd27620ecd7abbdc1eaa343205fa595a0de342b21f1f2767830a.jpg)
 
 Tiago was looking to better his result of 0-3 from the first draft, but things soon looked grim when Itaru dropped his Faerie deck all over the latest Magic Invitational winner's board position. It started with the sudden appearance of a [Spellstutter Sprite](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) and a [Peppersmoke](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peppersmoke) with Tiago's [Marsh Flitter](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Flitter) come into play ability still on the stack, and finished when Itaru's [Dreamspoiler Witches](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamspoiler+Witches) were joined by none other than [Wydwen, the Biting Gale](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wydwen%2C+the+Biting+Gale).
 
@@ -293,7 +293,7 @@ Anyway, I was trying to figure out just how I was going to get them into the cov
 
 Anyway, it's Planeswalker week, right? Right! So, in honor of Planeswalker week, here are some pictures of Planeswalkers. Pay no attention to the scantily clad women standing in front of them. I know I'm not. (cough)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban07/02_cosplay.jpg)
+![](https://i.ormos.uk/ad/f0/adf0f18db21bc5aeaf855190cc23100b804634824cad970d7bdf5645da3b58fe.jpg)
 
  
 
@@ -307,7 +307,7 @@ Saito was quite happy with his fast white/green deck, while Ishida said his blue
 
 Saito asked for some lands from a Judge and this time got a really fast start, playing creatures from turn one to turn four and while Ishida countered the last two, Saito got Ishida really low on life and [Epic Proportions](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epic+Proportions) sealed the deal.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban07/02_saito_ishida.jpg)
+![](https://i.ormos.uk/ba/91/ba91b15691b12f24563195ba09c986c3ddb52f0455a608e1de3fcbf3138f562a.jpg)
 
 In the match game, I saw for the first time someone playing [Hoarder's Greed](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoarder%27s+Greed) at the feature match table. This might look odd to our western readers, but the Japanese are more open minded when it comes to card evaluation. Once again, Ishida could stage his Faerie circus perfectly, thanks to [Faerie Harbinger](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Harbinger). Saito's [Purity](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purity) was bounced and countered, letting Ishida's weenies take chunks out of Saito's life total to seal the match. As a fan of the game, it was great to watch this clash of the titans, as they both played as close to perfect as can be, and it is so rare to see people play this good nowadays.
 
@@ -331,7 +331,7 @@ blisterguy cannot breath, oh no!
 
 (blisterguy cannot die, only the actors who portray him)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban07/02_pvddr_osawa.jpg)
+![](https://i.ormos.uk/ea/d9/ead9c37f907d402a0aca26b9dd50f2bcc09038472f4da7b95a98962b04bba5b8.jpg)
 
 It looked like a dramatic turn around for PV, who lead the rubber game with a turn one [Goldmeadow Stalwart](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldmeadow+Stalwart), turns two and three [Kithkin Greatheart](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kithkin+Greatheart)s and a turn four [Turtleshell Changeling](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turtleshell+Changeling), beefing up the 2/1s substantially. Takuya calmly replied with a [Woodland Changeling](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Changeling), the [Imperious Perfect](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect) and an [Elvish Harbinger](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Harbinger) fetching a [Lys Alana Scarblade](https://web.archive.org/web/20071028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lys+Alana+Scarblade). The Scarblade proceeded to tear apart PV's men, while the Perfect produced an army all by itself. There was nothing PV could do stop Takuya from making yet another top 8.
 

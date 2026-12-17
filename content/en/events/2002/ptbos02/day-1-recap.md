@@ -53,7 +53,7 @@ archive_source:
   sha256: 1129415bdb044fc3c83e4395a9f0a1fa0074ca7ae72d282676ab2b853f560d16
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/ptbos02/a987.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Courtney's Boys</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fd/d9/fdd9a22f5434f0edb554cd9a6fd80d1c534707a3f960ef56fe1137d54eb6b841.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Courtney's Boys</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The first day of a Team Pro Tour is always greeted with a certain amount of trepidation. Sure, players are ready to get down and play. They've wrangled themselves into the best possible team, and are confident about their play abilities. But the specter of the bad card pool hangs over everything. Not that it's a lottery to see who gets into Day 2. The construction and play mean the difference between a win and a loss. It's just that sometimes you're handed fewer tools than you'd like.
 
@@ -61,7 +61,7 @@ Surviving the triple-threat were Courtney's Boys: Bob Maher, Jr., Gary Wise and 
 
 Right behind them are Slay Pillage Gerard, anxious to improve on their sixth-place finish as Slay-Pillage-Massacre at New York last year. Having traded in Eric Ziegler for Gerard Fabiano, their sixteen points puts them in a good position heading into Day 2. And hot on their heels, again, is Stalking Tiger, Hidden Gibbon, composed of Josh Ravitz, Matt Urban and Paul Jordan. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/ptbos02/a911.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Phoenix Foundation</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f0/44/f04463ba9709133b6733b2269f714109a50d32644029236a620673671293d831.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Phoenix Foundation</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Yes, Kai Budde will be playing tomorrow, but Phoenix Foundation (Budde, Baberowski, Blume) will have the disadvantage of starting 4-2. They won out from a precarious 2-2. Illuminati (Mowshowitz, Shvartsman, Gary) won their last to squeak in as well. If both show the same skill they did last year, it will be no surprise to see them in the final four again. Phoenix Foundation's still an even money bet, after all.
 
@@ -69,7 +69,7 @@ Europe has continued to carve out its place in the pro community. Team Outland o
 
 That's nothing compared to the success of the French, who put a whopping six teams across. They are headed up by Hobby One (Olivier & Antoine Ruel, Florent Jeudon). Unfortunately, Turbo Petradon, the fusion of Amiel Tenenbaum and Gabriel Nassif of Les Plus Class with Rookie of the Year Farid Meraghni was not one of them. The Canadians are in a similar position, with JJJ (Hoaen, Zajdner, Cassel) and 2020 (Wolfman, Rood, Pollock) at the Pro Tour tables and Raw Dogs (Gab Tsang, Jeff Cunningham, and honorary Canadian Brian Hacker) at the money draft tables.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/ptbos02/a975.jpg">&#10;        </div>&#10;        <div>&#10;          <i>www.shop-fireball.com</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d0/5d/d05dc3d1be73ef41c469c94690538eff69627c3a23dd4200c7e8ca4e9485f07e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>www.shop-fireball.com</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 They join a long list of star-studded teams on the wrong end of the standings. Hometown heroes Your Move Games managed only two wins on the day. Ditto for Brian Kibler, Ben Rubin and Ken Ho, the misnamed Ubermenschen. Jon Finkel's collaboration with Peter Szigeti and Svend Geertsen bore 3-3 fruit, and the CMU superteam TOGIT Connection posted only 3-2-1. Perennial Masters finalists Panzer Hunter will also be on the sidelines tomorrow. Fortunately, Japan will still be represented by Hato Beeam (Higaki, Ooiso, Ueno) and www.shop-fireball.com (Nobushita, Ikeda, Okamoto).
 

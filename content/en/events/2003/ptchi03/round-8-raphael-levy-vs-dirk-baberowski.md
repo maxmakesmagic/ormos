@@ -143,7 +143,7 @@ Raphael 1-0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a825.jpg)
+![](https://i.ormos.uk/1f/56/1f5657e35e455211be66fc426f7de26c8e97814c6490e31d0dd215be2e351388.jpg)
 
 Once again Dirk began with some great cards in the match-up: 2 Wellwishers, a turn 4 Undorak and a Gluttonous Zombie. Raphael did his best to deal with this with a Wirewood Savage, Barkhide Mauler and an Essence Fracture, to stop the beats, but the Wellwishers were just too hard to race as the Gluttonous Zombie kept swinging over for three unopposed. The ground was being held easily by 2 Snarling Undoraks on the German's side, so by as soon as turn 8 Levy swept – knowing that winning a third game in time might have been an issue against a deck with 4 Wellwishers.
 

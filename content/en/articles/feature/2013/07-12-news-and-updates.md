@@ -62,7 +62,7 @@ render_recovery: []
 
 Find out the latest news and information about **Magic Online**, plus check out the results and decklists from recent events. You can reach this page directly by going to **[www.MTGO.com](http://www.mtgo.com/)**
 
-**Magic Online Server Status:**![](http://wizards.com//mtg/images/digital/mtgo/serverWAIT.gif)**Check server status...**
+**Magic Online Server Status:**![](https://i.ormos.uk/43/a5/43a526a07a078d736e5c9d67d8479dd54072b7e5c6ddd2cd466f86a086e49ef5.gif)**Check server status...**
 
   
   

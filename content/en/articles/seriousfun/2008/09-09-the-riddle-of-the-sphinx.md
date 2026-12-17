@@ -111,7 +111,7 @@ What's Esper's theme? Let me direct your attention to....
 
 ### The Card Frame
 
-![Reaper King](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reaper+King)
+![Reaper King](https://i.ormos.uk/44/c0/44c027632c4cc1ef9981a79a17a3e027070f2d44f6e96f681522453ffc0e7801.jpg)
 
 You probably weren't expecting to see a frame like [Reaper King](https://web.archive.org/web/20080909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King)'s again anytime soon. But here's Sphinx Sovereign, in all its multicolored, artifacty glory. The card frame contains elements of the colored card frame and the artifact card frame, to help you remember that the card is, well, both colored and an artifact.
 

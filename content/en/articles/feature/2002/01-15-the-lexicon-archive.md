@@ -94,7 +94,7 @@ Function: noun
 
 **a·qua·moe·ba**
 
-![Aquamoeba](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aquamoeba)
+![Aquamoeba](https://i.ormos.uk/83/36/8336d5b10c98a9c7d8de1152b00700bfbc16fcd49fc21cf96b8212d0765eb7c9.jpg)
 
   
  From Rei Nakazawa, **Magic** creative text writer:  
@@ -213,7 +213,7 @@ Function: noun
 
 **Chlor·o·phant**
 
-![Chlorophant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chlorophant)
+![Chlorophant](https://i.ormos.uk/be/49/be494ee5f1642f4ecddf4ea7a720fe4e162d64a9070d43a5874ebab5edbaf9ac.jpg)
 
   
  From Rei Nakazawa, **Magic** creative text writer:  
@@ -234,7 +234,7 @@ Function: noun
 
 **dop·pel·gäng·er**
 
-![Vesuvan Doppelganger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vesuvan+Doppelganger)
+![Vesuvan Doppelganger](https://i.ormos.uk/1f/79/1f79489efaaeffddd892c80a2b9521e97e2534e3c8981f13366f62aea7dd64e3.jpg)
 
   
  From Merriam-Webster Online:  
@@ -247,7 +247,7 @@ Function: noun
 
 **dro·ver**
 
-![Krosan Drover](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Drover)
+![Krosan Drover](https://i.ormos.uk/83/76/8376318566ea96511bf7bf6cd6f977e0b077714c0ac49a4e2bd2f1f576cabb41.jpg)
 
   
  From dictionary.com:  
@@ -291,7 +291,7 @@ Function: noun
 
 **er·satz**
 
-![Ersatz Gnomes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ersatz+Gnomes)
+![Ersatz Gnomes](https://i.ormos.uk/3b/59/3b59e811dd33dc8e6f1999675267509b3616f5fd3455d270083f948875d56552.jpg)
 
   
  From Merriam-Webster Online:  
@@ -335,7 +335,7 @@ Function: noun
 
 **gor·gon**
 
-![Masked Gorgon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Masked+Gorgon)
+![Masked Gorgon](https://i.ormos.uk/18/41/184118d1b7ffd64c19f754667a0a20642a9a5239149e683b4e1f91d635419305.jpg)
 
   
  From Merriam-Webster Online:  
@@ -366,7 +366,7 @@ Function: noun
 
 **hec·a·tomb**
 
-![Hecatomb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hecatomb)
+![Hecatomb](https://i.ormos.uk/40/b5/40b50148bd6d02e48a1f01122258847cd9f881888a687ea480cccea0bfaafba4.jpg)
 
   
  From Merriam-Webster Online:  
@@ -404,7 +404,7 @@ Function: noun
 
 **Hyp·nox**
 
-![Hypnox](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hypnox)
+![Hypnox](https://i.ormos.uk/70/f9/70f9b4b620036e1d693d4a4076a56babd62000d121aa374e99722fd8c5b5534a.jpg)
 
   
  From Rei Nakazawa, **Magic** creative text writer:  
@@ -424,7 +424,7 @@ Function: noun
 
 **I·chor·id**
 
-![Ichorid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ichorid)
+![Ichorid](https://i.ormos.uk/34/b9/34b9418b597e384cab8371b8c23a24971ed9e0d88876027f964426ba89775834.jpg)
 
   
  From Rei Nakazawa, **Magic** creative text writer:  
@@ -489,7 +489,7 @@ Function: adjective
 
 **La·qua·tus**
 
-![Ambassador Laquatus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ambassador+Laquatus)
+![Ambassador Laquatus](https://i.ormos.uk/92/b1/92b1a0e04e7811edbd43a610d612252aa7588ff0ff1236053908da77bebc551f.jpg)
 
   
  From Rei Nakazawa, **Magic** creative text writer:  
@@ -498,7 +498,7 @@ Function: adjective
 
 **leg·er·de·main**
 
-![Legerdemain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legerdemain)
+![Legerdemain](https://i.ormos.uk/7d/21/7d21f2a3e6052353d638fb7e84c5d14eceaa3705bfe03f91aa4d21b3d30c24c2.jpg)
 
   
  From Merriam-Webster Online:  
@@ -532,7 +532,7 @@ Function: adjective
 
 **Mas·ti·core**
 
-**![Masticore](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Masticore)**
+**![Masticore](https://i.ormos.uk/7a/da/7adaf7347b8b76a659864fac30d3c4efce9a8fc50aca19c0f69b2fc20a2f3fd2.jpg)**
 
   
  From Rei Nakazawa, **Magic** creative text writer:  
@@ -541,7 +541,7 @@ Function: noun
 
 **me·grim**
 
-![Megrim](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Megrim)
+![Megrim](https://i.ormos.uk/77/23/7723b85d72dbf90239aaab280fbdac7d8aeaafb640bae58f84a2b254abb9a37c.jpg)
 
   
  From Merriam-Webster Online:  
@@ -571,7 +571,7 @@ Function: noun
 
 **na·bob**
 
-![Squee, Goblin Nabob](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squee%2C+Goblin+Nabob)
+![Squee, Goblin Nabob](https://i.ormos.uk/bc/de/bcdea8213de7ad2e94585aa03a02cfc122b892f1213f09da8a1c5fe74da2733f.jpg)
 
   
  From Merriam-Webster Online:  
@@ -722,7 +722,7 @@ Function: noun
 
 **prae·tor**
 
-![Ebon Praetor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ebon+Praetor)
+![Ebon Praetor](https://i.ormos.uk/b4/ad/b4ad03bd051e798024389018bf2bc1a2005377e36f8191a7bac2a9121b039a45.jpg)
 
   
  From Merriam-Webster Online:  
@@ -735,7 +735,7 @@ Function: noun
 
 **Pro·te·us**
 
-![Proteus Machine](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Proteus+Machine)
+![Proteus Machine](https://i.ormos.uk/99/8e/998ed5161df2492ee76dc965241dc972d66e3243e1665e36639fd7c7e1878bcc.jpg)
 
   
  From dictionary.com:  
@@ -765,7 +765,7 @@ Function: noun
 
 **rev·e·nant**
 
-![Revenant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Revenant)
+![Revenant](https://i.ormos.uk/2e/16/2e1624c521ba51f7acc5d6470b07eb8e259449db06ebec650b11404c3881a8d6.jpg)
 
   
  From Merriam-Webster Online:  
@@ -786,7 +786,7 @@ Function: noun
 
 **root·wal·la**
 
-![Rootwalla](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootwalla)
+![Rootwalla](https://i.ormos.uk/1f/66/1f664766cfe13a983bdc5a2f1a1255d852d46ace09cee1f4319c49634e4b588d.jpg)
 
   
  From Rei Nakazawa, **Magic** creative text writer:  
@@ -860,7 +860,7 @@ Etymology: Middle English *rowein*, from (assumed) Old North French *rewain*; ak
 
 **scriv·en·er**
 
-**![Scrivener](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrivener)**
+**![Scrivener](https://i.ormos.uk/7b/a0/7ba04294b603161ddeb85d64233296ebc8f66127f42a5ef707ec92a73b376eef.jpg)**
 
   
  From Merriam-Webster Online:  
@@ -895,7 +895,7 @@ Function: noun
 
 **som·no·phore**
 
-![Somnophore](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Somnophore)
+![Somnophore](https://i.ormos.uk/28/f2/28f2c171693c25a1f7c0d8060b92296fab1bf4fe28e58a72c6026fddcedbb2ac.jpg)
 
   
  From Rei Nakazawa, **Magic** creative text writer:  
@@ -913,7 +913,7 @@ Function: noun
 
 **sym·bi·ote**
 
-![Wirewood Symbiote](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Symbiote)
+![Wirewood Symbiote](https://i.ormos.uk/c8/58/c858c3bda4dd3aebfafbe0f1541ac69e25b67e585d71727085ffafc3c5086323.jpg)
 
   
  From dictionary.com:  
@@ -933,7 +933,7 @@ Function: noun
 
 **tak·kle·mag·got**
 
-![Takklemaggot](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Takklemaggot)
+![Takklemaggot](https://i.ormos.uk/59/23/5923bc270780b1ab94b0c202d2cdc5ff883431b0b4c92b9d54e1b70cb50ca5f2.jpg)
 
   
  From Steve Conard, *Legends* designer:  
@@ -994,7 +994,7 @@ Function: transitive verb
 
 **wum·pus**
 
-![Hunted Wumpus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunted+Wumpus)
+![Hunted Wumpus](https://i.ormos.uk/89/36/893628fcbaf3ee1c1ac9b4efe54ea905ecfd2127bf9d6a7f66e8cd4ecfa6b118.jpg)
 
   
  From Rei Nakazawa, **Magic** creative text writer:  

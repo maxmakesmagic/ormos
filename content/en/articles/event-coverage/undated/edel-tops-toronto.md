@@ -1927,14 +1927,14 @@ Pardee led off the third and final game of Grand Prix Toronto with [Viscera Seer
 
 Edel [Dismember](https://web.archive.org/web/20170803151836/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember)ed the [Viscera Seer](https://web.archive.org/web/20170803151836/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Seer), and an attack send Pardee to 5. Another turn and a [Treetop Village](https://web.archive.org/web/20170803151836/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) activation later, and Pardee offered the handshake.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/events/gptor12/willy_edel_champion620.JPG)  
+![](https://i.ormos.uk/4f/b1/4fb139104f583421b5e5acca268d89ef4e236fdfe61ece9bce9bf13ff0436e8b.jpg)  
 *Congratulations to Willy Edel, Grand Prix Toronto 2012 champion!*
 
 ## The Top 5 Cards of Grand Prix Toronto 2012
 
 *by Blake Rasmussen*
 
-![Scapeshift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)
+![Scapeshift](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)
 
 5\. [Scapeshift](https://web.archive.org/web/20170803151836/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
 

@@ -104,7 +104,7 @@ Michael Jacob: 6-5
 
 We begin to see with these results quite what being a Hall of Fame member really means. All the Hall of Famers are still in, and both Finkel and Kibler are among the leading pack at the event. While ChannelFireball has less players remaining, those that they have are doing a little better on average.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/beachouse3.jpg)
+![](https://i.ormos.uk/72/ca/72ca513c9b1841ef71ef7f688f24e47e26961bbe00d8ac8c671d6d33d68b7940.jpg)
 
 *Hall of Fame players are showing why they are part of the Hall of the Fame this weekend.*
 

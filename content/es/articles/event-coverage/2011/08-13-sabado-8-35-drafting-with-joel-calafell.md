@@ -63,7 +63,7 @@ A pesar de no encontrarse en el primer pod de este segundo draft Joel sigue sien
 
 Tras un record de 1-2 en la porción de Estándar Joel ha barrido su primera mesa de draft, e intentará hacer lo propio en la que se dispone a compartir con jugadores de la talla de: Alexis Martínez, Eugeni Sánchez, Omar y la 'Raising Star' eldense Oscar Verdú. Árdua tarea, pero nada descabellado, tratándose de quien se trata hay que esperar lo mejor.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/drafting%20with%20joel%20calafell.jpg"></div>&#10;&#10;			<div><i>Joel Calafell está buscando un 6-0 en Draft</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3d/41/3d417f0a7ecb4b788c6bf9a40d077974f0e54cbe6d18334c6d9a793766e3f16c.jpg"></div>&#10;&#10;			<div><i>Joel Calafell está buscando un 6-0 en Draft</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 46e30057cff8e14c11250c46eb9c626816058511f7db75b2a43b974f89f277d3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/163.jpg)**Name:** Jens Thorén  
+![](https://i.ormos.uk/d9/70/d9704cd758665a52f0b9bdbb4c54684a2a94f5704d908b34f24625b970ecc9fc.jpg)**Name:** Jens Thorén  
 **Age:** 20  
 **Location:** Umeå, Sweden  
 **Occupation:** Umeå, computer stuff  

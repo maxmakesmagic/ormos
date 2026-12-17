@@ -87,13 +87,13 @@ I Cannot Tell Ally
 
 I firmly believe that **Magic** flavor and mechanics are currently as close as they've been in a long time. In fact they're ensconced in such a firm and lengthy bro-hug that it's starting to make onlookers shuffle their feet and fake-cough nervously. But darn it, those two are meant to be together, and the heck with anybody who would tear them apart. In what I hope and expect to be a pattern for future blocks, the world of Zendikar was born from mechanics—in this case, the importance of lands in the design of the set—and then the flavor of that world was fed back into the set design, which in turn gave rise to new mechanical-yet-flavorful themes such as traps, quests, Vampires, Kor and their traveling gear, and Allies. Without the foundation of land mechanics, there would be no Zendikar setting; but without the Zendikar setting, there would be no brave explorers banding together to seek out those wondrous destinations. Flavomechanical bro-hugs for *everyone*.
 
-![](http://wizards.com//mtg/images/daily/stf/stf63_allyCross.jpg)  
+![](https://i.ormos.uk/d4/82/d482d5eec7ae25b31523933932cb4f5fce409906eddb1f89c231a3efde2cffb7.jpg)  
 
 As we were commissioning art for the Allies, their specific templates were still solidifying out of their hot proto-selves like the cooling Precambrian crust. They didn't have the Ally type yet, or any subtype that would unify them; at that time, they still had a placeholder keyword binding them together (see [Mark's article](https://web.archive.org/web/20091104000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/63) earlier this week for more on the attempts at a keyword such as "teamwork" and "adventurer"). We commissioned art for them in the style intended by their flavor, which was a mix of races and classes—fighters, mages, clerics, rogues, rangers, shamans, scouts—archetypes of the archetypal Damp;D-style adventuring party, with a few twists to make them belong to Zendikar. 
 
 Interestingly, this approach actually eliminated one of the options that was on the table, which was to unify these creatures with a new creature type such as Adventurer. The "Adventurer" subtype was flavorful, but it would have been too long next to race and class types. The creatures had originally been concepted as having different classes, which meant they had to have class types like Warrior, Cleric, Rogue, and Wizard, plus their race types (some of which would be short words like Elf or Kor, but some of which would be long like Minotaur). A long word like Adventurer just wouldn't fit on the type line as a third type with any kind of readable font. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf63_playtest.jpg)  
+![](https://i.ormos.uk/6e/2f/6e2f4c4ff1249d7a74b464e87bbc02dd37ed0e49092095c33da131eb7fef8f72.jpg)  
 
 Could we just drop the class type, some wondered, and just make them all \[Race\] Adventurer? That would make it work sort of like Spellshaper, a class type that goes on creatures that would otherwise most likely be Wizards, Clerics, or Shamans. But eliminating the class type from the card seemed to fly in the face of the very design goal of letting you build up an adventuring party from various class roles. 
 
@@ -103,7 +103,7 @@ Profiles of Famous Allies
 
 Not everyone in Zendikar has what it takes to be part of an expedition in search of treasure, lore, and renown. It takes a sturdy constitution, an instinct for danger, and an unshakable—or at least properly-motivated—sense of loyalty. As such, expedition leaders must search from one end of the plane to the other to identify those brave souls who are hardy enough for the task. Let's look at a few of them.
 
-![](http://wizards.com//mtg/images/daily/stf/stf63_allyCross1.jpg)  
+![](https://i.ormos.uk/7f/93/7f93edba1490307d8658456a754848ba83e6ab64f933fc7fc90c7c1450331974.jpg)  
 
 **Father Rami the [Kabira Evangel](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Evangel)** – A dedicated holy man and master talespinner from the outpost at Kabira. His fireside tales of past travels can inspire any party to defy danger when dawn breaks over the wilderness, but some believe Rami's past holds a dark secret.
 
@@ -113,7 +113,7 @@ Not everyone in Zendikar has what it takes to be part of an expedition in search
 
 **Radrik the [Ondu Cleric](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ondu+Cleric)** – A cleric of the kor wind-goddess Kamsa, Radrik entered his study of the goddess at an early age, along with his younger sister Ayli. The nomadic siblings became renowned for their wisdom and guidance for troubled souls, but the more insightful Ayli quickly outshined him. Disillusioned and envious, Radrik stopped traveling with his sister and joined up with an expedition to Jwar Isle, and ever since has offered his healing talents to adventurers.
 
-![](http://wizards.com//mtg/images/daily/stf/stf63_allyCross2.jpg)  
+![](https://i.ormos.uk/1a/38/1a38be516b5b9037bcf843d252ab8e864e45de7cf9462d91353a3cd74b1e524e.jpg)  
 
 **Vado Thal the [Sea Gate Loremaster](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Loremaster)** – The famed field scholar and linguist Vado was trained at the Lighthouse at Sea Gate. As a student of ancient languages, Vado analyzes the lore and relics "acquired" by his fellow adventurers, and in turn feeds them clues about what to expect in the ruins ahead.
 
@@ -123,7 +123,7 @@ Not everyone in Zendikar has what it takes to be part of an expedition in search
 
 **Niobe the [Bala Ged Thief](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bala+Ged+Thief)** – "Hotshot rogue from the teeming shadows of Bala Ged" and "unerring loyalty" are not phrases that are generally spoken together, but Niobe has gained a reputation as a valued team member nevertheless. She has adapted her quick fingers and pickpocketing skills to the needs of adventuring parties, and has become one of the finest relic hunters on the primordial continent. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf63_allyCross3.jpg)  
+![](https://i.ormos.uk/d9/90/d99032eb7d61f4b1509f5d652fb45c3efa6426f60ac856a1f430fa8a5bbebcea.jpg)  
 
 **Morodrath the [Hagra Diabolist](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hagra+Diabolist)** – Only a desperate party would add a mercenary ogre to their number, and only an even more desperate party would hire a dabbler in demonic magic—and Morodrath is both. But sometimes when marching into the evil-radiating gloom of a subterranean ruin, the expedition requires skills such as his. 
 
@@ -133,7 +133,7 @@ Not everyone in Zendikar has what it takes to be part of an expedition in search
 
 **Thraur the [Kazuul Warlord](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kazuul+Warlord)** – Murasa's famed Cliffs of Kazuul are controlled by the tyrannical ogre slaver Kazuul, whose warrior-slaves demand tribute at every access up the precipice. As a rule, Kazuul's slaves never escape; but Thraur is an exception to that rule. Now he practices his melee expertise, inspiring even for a minotaur ally, as part of some of the world's toughest expeditions—but he's vowed never to return to those Cliffs.
 
-![](http://wizards.com//mtg/images/daily/stf/stf63_allyCross4.jpg)  
+![](https://i.ormos.uk/8d/22/8d22c1447d6bc7809552ad567e7954a90f771fe27a067cd59a5ff905d517b30b.jpg)  
 
 **Scorcher the [Murasa Pyromancer](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murasa+Pyromancer)** – The shaman known only as Scorcher is known for neither prudence nor precision in his application of fire magic. But if there's a broad semicircle of wilderness you need scorched, it's obvious whom to call.
 
@@ -143,7 +143,7 @@ Not everyone in Zendikar has what it takes to be part of an expedition in search
 
 **Yon Basrel the [Oran-Rief Survivalist](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Survivalist)** – Hailing from the twisting, coral-like forest of Oran-Rief, no one has seen more of the woodland areas of Zendikar than Yon Basrel. Though his long experience with passes and trail routes is valued, his knowledge of the pressure points of every creature from meepling to Pelakka Wurm is what gets him hired again and again.
 
-![](http://wizards.com//mtg/images/daily/stf/stf63_allyCross5.jpg)  
+![](https://i.ormos.uk/11/29/112914142c077f2d782e865727ddaa3f7debc77190d232be7447b7647cc840a3.jpg)  
 
 **Elenar the [Tajuru Archer](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajuru+Archer)** – His bow was carved from the very canopy limbs of Kazandu where he hunted as a young man, and his deadly aim was hewn from the same experiences. For years Elenar has traveled with Samila, famed Murasan expedition leader, providing assurance in the form of eye-socket-bound arrows.
 
@@ -161,10 +161,10 @@ Letter of the Week
 
 Card mechanics that are very abstract or flexible, for example abilities that interact with such a broad range of game elements as *everything that has counters on it,* can sometimes be tough to nail down to a specific flavor. But I think there's a cool story behind the flexible powers of the Hexmage nevertheless. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf63_hexSplash.jpg)  
+![](https://i.ormos.uk/5d/f1/5df11c68c2f0d9b4b1d48b11fb01ff0ec80876c6890c75394d44e3ab8c1c2595.jpg)  
 
 A hexmage is a mage, often a vampire, who uses her talents at curse-magic to drain quantities other than blood. It's likely that she began using her skills to drain a particular kind of quantity, and gradually learned that it could apply to other situations. Perhaps she first learned to drain that strength that an [Oran-Rief Survivalist](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Survivalist) gains from the companionship of his adventuring cohorts (indeed a useful knack on Ally-infested Zendikar, and perhaps one of the reasons that expeditions tend not to hire vampires!). Or perhaps she initially trained in something more abstract, such as the ability to sap one's mental progress toward [becoming a Beastmaster](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=becoming+a+Beastmaster). 
 
-![](http://wizards.com//mtg/images/daily/stf/stf63_depthsSlice.jpg)  
+![](https://i.ormos.uk/ad/16/ad1692a51131d7cfc4ff3780d59705310a1ad9f23bc60a249f0f4d3bbc64a018.jpg)  
 
 But as she plied this one particular draining skill, she found that she could bleed other mystical quantities as well. She found that she could deplete an [Eternity Vessel](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternity+Vessel) or scatter a [Scute Mob](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scute+Mob) (note that in her art, she's swarming with creepy beetles). The more she cast her hexes, the more victims she found that were susceptible to them—but also the more she found that this power draining her, as well. Now she's a master at dominating just about any kind of entity that relies on a measurable internal resource or supply of power, but every time her curses steal these quantities from her victims, she risks becoming overwhelmed by the power she bleeds from them. If she ever intends to face off against the likes of [Sorin Markov](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin+Markov), she'd better be willing to give up her life entirely (or heaven forbid, [depower the glacial prison](https://web.archive.org/web/20091104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=depower+the+glacial+prison) of some ancient Dominarian god-monster sorceress, whose thick ice many planeswalkers summoned her to smash at [Pro Tour–Austin](https://web.archive.org/web/20091104000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/welcome))! Thanks for your question, Paul!

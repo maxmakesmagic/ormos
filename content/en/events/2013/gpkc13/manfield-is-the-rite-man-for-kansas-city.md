@@ -907,7 +907,7 @@ Modern has shaped itself up to be a diverse format where anything can happen. Ca
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpkc13/scott_hoppe.jpg)
+ ![](https://i.ormos.uk/83/35/8335c88a649c214c3744354a0d7cf788de240b4da4dc97152c48f9673b93a74e.jpg)
 
 ### Scott Hoppe
 
@@ -939,7 +939,7 @@ Modern has shaped itself up to be a diverse format where anything can happen. Ca
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpkc13/robert_berni.jpg)
+ ![](https://i.ormos.uk/7d/5e/7d5efd336cdada797a21e1d00f665a69860d65f1d00fc2dc0a7ddae2d970cd3e.jpg)
 
 ### Robert Berni
 
@@ -971,7 +971,7 @@ Modern has shaped itself up to be a diverse format where anything can happen. Ca
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpkc13/seth_manfield.jpg)
+ ![](https://i.ormos.uk/a1/b4/a1b401504f528fb213e0110ad85f3780fe8515a2592356903c5ca929ca80e706.jpg)
 
 ### Seth Manfield
 
@@ -1003,7 +1003,7 @@ Modern has shaped itself up to be a diverse format where anything can happen. Ca
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpkc13/greg_ogreenc.jpg)
+ ![](https://i.ormos.uk/6c/40/6c4078e0c856b544f26c66e74e8cc73fa3bb27a7e15366cd810eaaac3767dad6.jpg)
 
 ### Greg Ogreenc
 
@@ -1035,7 +1035,7 @@ Modern has shaped itself up to be a diverse format where anything can happen. Ca
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpkc13/brandon_nelson.jpg)
+ ![](https://i.ormos.uk/09/27/0927560bef3c9044a719896be178af706fa222c153b512c882e58cf548ebe816.jpg)
 
 ### Brandon Nelson
 
@@ -1067,7 +1067,7 @@ Modern has shaped itself up to be a diverse format where anything can happen. Ca
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpkc13/Joe_Hemmann.jpg)
+ ![](https://i.ormos.uk/13/ee/13eebff39039fad6ab4c589bb33dc20fab754888a7a9014b60e516734cb8d1da.jpg)
 
 ### Joe Hemmann
 
@@ -1099,7 +1099,7 @@ Modern has shaped itself up to be a diverse format where anything can happen. Ca
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpkc13/ari_lax.jpg)
+ ![](https://i.ormos.uk/cb/f5/cbf5fe4102dfe68d8359bb5771620df6b2602d20e63864e2e429012c40b5815d.jpg)
 
 ### Ari Lax
 
@@ -1131,7 +1131,7 @@ Modern has shaped itself up to be a diverse format where anything can happen. Ca
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpkc13/casey_swanson.jpg)
+ ![](https://i.ormos.uk/8f/46/8f46f751413b9296a0f8c687f4331547281e18f19b3ed5532ea20a96e666eac4.jpg)
 
 ### Casey Swanson
 
@@ -1765,7 +1765,7 @@ Despite immense effort, and some very sick headgames and acting that got him thr
 
 The first game did not go well for Ogreenc, who was on the draw and promptly died, despite having a fast start, to Berni's unforgiving turn four combo of Deceiver Exarch into Splinter Twin. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpkc13/qf_berni.jpg)  
+![](https://i.ormos.uk/7f/f1/7ff19538a5f4d251499b6cf548b60a8dba60815c5ecb37b3b8a2da6b9143ec18.jpg)  
  *Robert Berni* 
 
   
@@ -1776,7 +1776,7 @@ In the second game, things changed, as Berni pulled the trigger a little early o
 
 Pressure was indeed what Berni was under. Before Berni got to the point where Boomerang felt like the right play, he was already sitting at 5 life. While he had a Spellskite in play, which would serve to protect his combo if he assembled it, Ogreenc was able to get through the 0/4 creature with effects like Bump in the Night. Ogreenc, sighing and looking back as he passed the turn after replaying his Blood Crypt untapped. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpkc13/qf_ogreenc.jpg)  
+![](https://i.ormos.uk/65/a4/65a4b1433fc2e538bfa23d3b4db966971a312f875c0f6847267323c3f20ed0af.jpg)  
  *Greg Ogreenc* 
 
   
@@ -1814,7 +1814,7 @@ In this Quarterfinals match between Casey Swanson's UWR Twin deck and Scott Hopp
 
 Game 1 found Hoppe building his mana early, suspending a Search for Tomorrow before casting and sacrificing a pair of Sakura-Tribe Elders. While a Remand forced him to re-suspend the Search, he still had all the time in the world. Swanson was sitting on a complete combo in his hand, as well as the mana to cast it, but it was unfortunately the slower, more vulnerable Kiki-Jiki, Mirror Breaker, half. He just needed to get to five mana and hope that Hoppe didn't have an Izzet Charm to kill Kiki-Jiki when he tried to go off. This line looked much safer when Hoppe cast an Izzet Charm and discarded a second copy. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpkc13/qf_hoppe.jpg)  
+![](https://i.ormos.uk/76/c8/76c8dfa793bbb70b48acdc2a23790f7e1c60dda234429715401a91fe0910ff1c.jpg)  
  *Scott Hoppe* 
 
   
@@ -1825,7 +1825,7 @@ Yet by Hoppe's turn five, the hope had gone. With six mana already in play, a Se
 
 Swanson held another perfect draw for the second game. He delayed Hoppe's efforts to increase his number of lands by using a Deceiver Exarch to tap down his Forest during his upkeep. This had the dual effect of giving him the perfect target for his Splinter Twin the following turn. Hoppe saw it coming though, saving the mana to cast Remand when Swanson made his move. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpkc13/qf_swanson.jpg)  
+![](https://i.ormos.uk/6d/1c/6d1cf6be2c909652a862e2e746edd13128fdb107bdd955054c987ecbab31c761.jpg)  
  *Casey Swanson* 
 
   
@@ -1853,7 +1853,7 @@ Thanks to timely appearances by Spellskite and Thoughtseize, Seth Manfield and h
 
 Spellskite's big moment came in the early stages of Game 1. After powering out an early Kitchen Finks and Birthing Pod off of a Deathrite Shaman, Manfield dropped a Spellskite into play. This happened on his fourth turn, just before Berni was going to be able to untap and cast Splinter Twin on his Deceiver Exarch to steal the first game. Instead, Berni found himself scrambling to find a way to either break through the Spellskite, or at least prevent Manfield from going off on the following turn. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpkc13/sf_berni.jpg)  
+![](https://i.ormos.uk/89/9c/899cf7f6111c9f1068ea7ac6a48beee51a6e8d97443704d36b688f11bb4e9f67.jpg)  
  *Robert Berni* 
 
   
@@ -1864,7 +1864,7 @@ Thoughtseize was the next timely card to steal a game away from Berni. As Twin d
 
 Just as things began to look down for Berni, the redundant card drawing spell of his deck sprang forth to save him. Serum Visions gave him the ability to scry a second Splinter Twin to the top of his deck, giving him the perfect way to skirt another potential Thoughtseize. After drawing it, though, Berni found himself unable to pull the trigger. Knowing that Manfield had both Abrupt Decay and Dismember after sideboarding, he didn't want to pull the trigger until he was sure that his creature would survive. The turn before the Mizzium Skin that would have sealed the game arrived, a secondThoughtseize just demolished Berni's hand, taking his previously protected Splinter Twin and sealing the match. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpkc13/sf_manfield.jpg)  
+![](https://i.ormos.uk/a0/9c/a09c05c3aeb192c928863ae99c97dc9d98d79bd1794eb1be041628ce768709f5.jpg)  
  *Seth Manfield* 
 
   
@@ -1894,7 +1894,7 @@ The first game was a constant uphill battle for Manfield, who started out on the
 
 Hemmann, however, was also hard at work keeping Manfield off of mana, as a third-turn Fulminator Mage knocked out Manfield's Razorverge Thicket. On the next turn, Hemmann cast Demonic Dread which cascaded into Living End, bringing back the Fulminator Mage and a Monstrous Caratid all while binning Manfield's Deathrite Shaman and Wall of Roots. Left with only a Forest, Manfield did what he could, playing a second Forest and Melira, Sylvok Outcast. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpkc13/finals_manfield.jpg)  
+![](https://i.ormos.uk/0e/fd/0efd9d56106e09ace727e46c252061e0fb52e7d29d7ebc88aab35edc183b0eca.jpg)  
  *Seth Manfield* 
 
   
@@ -1903,7 +1903,7 @@ Hemmann had the disruption, but at that point he needed a way to close the door 
 
 Eventually, Hemmann ran out of gas, and despite shutting down possibilities of Manfield comboing off with Melira thanks to a timely Beast Within after Murderous Redcap jumped in front of one of Hemmann's creatures, Manfield finally had time to resolve and activate Birthing Pod, which traded in Murderous Redcap for Reveillark. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpkc13/finals_hemmann.jpg)  
+![](https://i.ormos.uk/aa/80/aa80f3938a1d59882ef7391fa3ca285b03edd0e5f2343363027a1ee5ea441fc8.jpg)  
  *Joe Hemmann* 
 
   
@@ -1914,7 +1914,7 @@ In the second game, Manfield never got off the ground, as Hemmann's continuous l
 
 The third and final game opened up some other options. When Manfield used Thoughtseize, he saw the following hand while Hemmann had only a Blackcleave Cliffs in play: 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpkc13/hand.jpg)  
+![](https://i.ormos.uk/cf/d6/cfd60b5ce6a86d40d5d0dd2c728b5c45a95f69fdf10266100974ec9dff1dd053.jpg)  
  *Ingot Chewer, Faerie Macabre, Demonic Dread, Demonic Dread, Stomping Ground, Street Wraith, Fulminator Mage* 
 
   

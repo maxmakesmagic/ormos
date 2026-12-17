@@ -44,7 +44,7 @@ archive_source:
   sha256: d9a0ffac9e4329a4803f3dd9167d279952afd603aaf7dde6a98129ee2932c444
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/667.jpg)
+![](https://i.ormos.uk/dd/a6/dda6f2c5f9134a3a703b3e8de781e6a52c4a07c7db42adfeead08490c890a659.jpg)
 
 森勝洋にとっては、とにもかくにも Rookie of the Year をかけた試合であった。この試合を勝利するということは 39 点のマッチポイントを獲得できるということを意味していたわけで、これは Top 8 入賞のタイブレイカーというラインである。 つまり、Top 16 入賞以上という Rookie 獲得の上で森勝洋に与えられていたノルマは達成できることになるのだ。  
  一方、Frank Karsten は現在ナショナルチームランキングで独走状態である Netherlands team の一員である。ここで United States と Japan を突き放しておくためには勝利しておきたい一戦であった。
@@ -57,7 +57,7 @@ render_recovery: []
  Karsten も Meddling Mage 、Cursed Scroll と応戦していったのだが、森勝洋は 2 体目の Priest を召喚し、さらには Empyrial Armor をエンチャント !  
  Karsten はこの Maro Armor にレスポンスして Cursed Scroll を起動できるマナが残っていなかったのだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/669.jpg)*Katsuhiro Mori*
+![](https://i.ormos.uk/42/71/4271caff0dc4f816dae34700f9a66170d79486f832dda10fdc4458d9abaebcbd.jpg)*Katsuhiro Mori*
 
 Karsten は苦悶の表情。  
  "Maro Armor"は辛いし、何より自分で召喚しておいた Meddｌing Mage で禁止したカードである Ramosin Sergent がキャストできないからだ。Karsten は森が先に Rebel の連鎖を作り上げてしまうことを恐れて Sergent を禁止カードに指定したものの・・・森のデッキにはどうやら Rebel のレの字もなさそうだからだ。  
@@ -78,7 +78,7 @@ Karsten が流れを取り戻しかけていたかに見えた中・・・ここ
  今回は Karsten が素晴らしいスタートを切った。2 ターン目に Cursed Scroll を 2 連打し、 3 ターン目にも Soltari Priest を召喚したのだ。  
  森勝洋は Meddling Mage（Name:Meddling Mage）と Warrior en-Kor と続けた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/668.jpg)*Frank Karsten*
+![](https://i.ormos.uk/c0/7d/c07dea0975403997f317e26347bac97d8c4aa87cd1f18bdac27955734f2ddb23.jpg)*Frank Karsten*
 
 森は Priest に殴られつづけること数ターン、ようやっと忍耐が Seal of Claensing という形で報われたのだった。  
  そして Cursed Scroll を破壊して、満を持してサイドボードからの対同キャラ用秘密兵器を披露した。  

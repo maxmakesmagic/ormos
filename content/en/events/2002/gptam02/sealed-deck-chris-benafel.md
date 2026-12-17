@@ -85,7 +85,7 @@ render_recovery:
   - Fiery Temper
   occurrences: 26
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a105benafelbuilds.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Benafel</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e8/8d/e88d57e26d8d6f1f852889c2276ba98ae7a0ccf7fe4fb9d2874341092d00cb88.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Benafel</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 After sorting the cards by colors, Benafel chucked the chaff and looked over the his goods. Black and blue were his deepest two colors, and after putting what he considered the solid playables together, along with a Milikin, Benafel counted nineteen cards. Looking for a splash, Chris weighed the red versus the white, as the green count was low. White offered an Aven Flock, Mystic Zealot, and a Kirtar's Wrath while red's offering was comprised of Pardic Collaberator, Fiery Temper, and Chainflinger.
 

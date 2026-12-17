@@ -248,7 +248,7 @@ A:Adam Hurd vs. ふじしゅー
 
 Pageが青、黒、黒、青ととったのに対し、長岡が黒、赤、黒、黒というピックでスタート。黒青対黒赤かと思われた序盤のドラフトだったが...長岡が5手目に《上昇するエイヴン/Ascending Aven》を取り青への布石を見せ、一方のPageが6手目に《溶岩使いの技/Lavamancer's Skill》を取り赤青へ向かうそぶりを見せる。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptbos03/a886.jpg"><br><i>Adam Hurd vs. ふじしゅー</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4e/04/4e0413cce13b775b705083242b126eecb6d9afeea9b7801be04fe48312cefea7.jpg"><br><i>Adam Hurd vs. ふじしゅー</i></td></tr></tbody></table>
 
 そしてlegionの１パック目、長岡が《残響の追跡者/Echo Tracer》を、Pageが黒同士のメタカード《宝石の手の汚染者/Gempalm Polluter》を取ったところでお互いの色が青黒ミラーマッチの様相を呈してきた。
 
@@ -268,7 +268,7 @@ LegionでPageが《皮を剥ぐ者/Skinthinner》、《死体の収穫者/Corpse
 先攻のPageがマリガンしてのスタート。  
  先に動いたのは長岡で、２ターン目に《墓所スリヴァー/Crypt Sliver》を召喚してスリヴァーシステムへの第一歩を。しかし返す刀でPageが《死神頭のノスリ/Death's-Head Buzzard》を呼んでいきなりその野望が崩されることに。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptbos03/a885.jpg"><br><i>Jeremy Elgar vs. 東野</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/67/3e/673ef755ab465d1e15f8b581343b4ca63922c73259184d5ee82640b07d1aea15.jpg"><br><i>Jeremy Elgar vs. 東野</i></td></tr></tbody></table>
 
 ３ターン目長岡が《憑依された死者/Haunted Cadaver》を《変異/Morph》で召喚するとPageは《上昇するエイヴン/Ascending Aven》を呼び《死神頭のノスリ/Death's-Head Buzzard》を攻撃に出して上空からの攻撃を開始。しかしこの時Pageは長岡の《変異/Morph》と《墓所スリヴァー/Crypt Sliver》が起こす悲劇を全く予想していなかったに違いない。もしこの時《死神頭のノスリ/Death's-Head Buzzard》をブロッカーとしておいていればこの後の展開はまったく違うものになっていたかもしれない。
 
@@ -293,7 +293,7 @@ Pageが次ターン《宝石の手の汚染者/Gempalm Polluter》をサイク�
 
 今度は後手の長岡がマリガンしてのスタート。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptbos03/a884.jpg"><br><i>Nick Page vs. 長岡教祖</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e0/67/e067a7bd1051f1c771655f4e17c929953cf445ffdac6e6911754bd14c031619f.jpg"><br><i>Nick Page vs. 長岡教祖</i></td></tr></tbody></table>
 
 先攻Pageが《ゴブリンの裏切り者/Goblin Turncoat》、《死神頭のノスリ/Death's-Head Buzzard》と快調なスタートに対し、長岡は増幅１（《憑依された死者/Haunted Cadaver》）の《腐れざる喧嘩屋/Embalmed Brawler》《上昇するエイヴン/Ascending Aven(ON)》と召喚して対抗する。
 

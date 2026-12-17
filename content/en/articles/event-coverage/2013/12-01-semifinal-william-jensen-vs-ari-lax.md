@@ -52,7 +52,7 @@ Would Lax be able to get through Jensen's blue-black control draft deck with his
 
 Lax led with [Bronze Sable](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable), and quickly gave it [Ordeal of Nylea](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Nylea), attacking in for 3 against Jensen's empty board. Jensen got his first creature onto the battlefield on the fourth turn, which milled a [Cavern Lampad](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Lampad), two Swamps, and a [Time to Feed](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+to+Feed) off of Lax's deck. The Sable attacked in again, and then again a turn later after receiving yet another Ordeal, this time [Ordeal of Erebos](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Erebos), which made the attacking Sable a 6/5 and robbed Jensen of two [Mnemonic Wall](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mnemonic+Wall)s. Jensen had an [Insatiable Harpy](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insatiable+Harpy), but he was already sitting at 6 life when Lax added [Erebos's Emissary](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary) to the table.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/sf_jensen.jpg)
+![](https://i.ormos.uk/f3/d2/f3d27207ab581630fbb04ccc87d33be55123edad1e3c68601d744edfc92b59a7.jpg)
 
 *William Jensen*
 
@@ -64,7 +64,7 @@ Jensen, meanwhile, was content to cast Menmonic Wall, returning the [Sip of Heml
 
 Lax retaliated with [Ordeal of Erebos](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Erebos) and [Ordeal of Nylea](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Nylea), each cast on [Leafcrown Dryad](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad) and [Nylea's Disciple](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple) respectively. Jensen, meanwhile, cast [Mnemonic Wall](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mnemonic+Wall) to get back [Sip of Hemlock](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sip+of+Hemlock). [Time to Feed](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+to+Feed), however, let Lax clear away Jensen's only blocker (as the Centaur attacked on the previous turn), dropping Jensen to 1 with attacks.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/sf_lax.jpg)
+![](https://i.ormos.uk/5c/1b/5c1b2255ba4256b63141457e4d254d7d49b7293cb22848f467cd877118ef1ebc.jpg)
 
 *Ari Lax*
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphir03/a937.jpg)
+![](https://i.ormos.uk/42/f7/42f767ea72ef4c501ce37c6339f726474574ca37580c6f686c96611838465824.jpg)
 
 **GB Reanimate Control vs. UBG Aluren**
 
@@ -74,7 +74,7 @@ Lee は《ラノワールの荒原/[Llanowar Wastes](https://web.archive.org/web
 またも3 ターン目に《戦慄をなす者ヴィザラ》降臨。  
  Kang も全く同じ行動で返した...様に見えたが今度は違った。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphir03/a938.jpg)
+![](https://i.ormos.uk/76/1e/761ed8b58acd17cdce0abbd70831256f4d6183489cb0f1451e4a09511664186f.jpg)
 
 《金粉のドレイク》が場に出ると同時に《燻し/[Smother](https://web.archive.org/web/20030126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)》がキャストされて交換不成立となり... 5 / 5 Flying の凶悪なクリーチャーが無事に生き延びたのである。
 

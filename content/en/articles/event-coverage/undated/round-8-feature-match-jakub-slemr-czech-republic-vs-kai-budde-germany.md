@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Anthony Alongi* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/882.jpg)
+![](https://i.ormos.uk/f3/fa/f3fa4a1bb7d82fabc3c3012815333ff04cbe83fa6277d3562d7bc5c8725b702c.jpg)
 
 ### THE MATCHUP
 
@@ -57,7 +57,7 @@ Jakub won the roll and went first; both players kept their initial hands. Kai be
 
 Both players got the land they needed on their eighth turn; and since Jakub had both turn advantage and Lin Sivvi on the board, he was able to keep Kai on the defensive. Perhaps the key play came on Kai's eighth turn, when Jakub tapped out to "inform" the Falcon. In response, Kai used it to search for his Informer, and then used his last three mana to "inform" Jakub's Informer. Jakub used the alternate casting cost of Reverent Mantra (pitching Disenchant) to give all creatures protection from black. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/883.jpg)
+![](https://i.ormos.uk/b4/3b/b43b0e8d9832df6f9666a54e6603f6e335f62bd4084ab1a811f1ba24f2e4c491.jpg)
 
 With momentum back on his side as he untapped for his ninth turn, Jakub informed Kai's Informer that for his information, only one Informer was informed enough to . . . er, inform. Then he played Parallax Wave, which is a lot simpler to write. 
 
@@ -71,7 +71,7 @@ Kai went first; both players kept their initial hands. Jakub began the match wit
 
 Before long, Kai had nearly the exact same Sivvi-Informer advantage over Jakub that Jakub had over him the previous game. Over the next five or six turns, Kai applied a modest but constant flow of creature damage, while still managing only four or five lands to use the Informer and search for backup. Jakub's own Informer made a brief and noisy appearance around turn ten; but Kai's Wax on a Sergeant in the middle of combat put Jakub's Informer in a bad position, and it soon found itself lurking at the bottom of the deck. Kai consolidated his gains with Mageta, and despite Jakub's triple-Port lockdown of lands, Kai did amass enough land to both sweep the board and push through a Chimeric Idol for lethal pressure. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/889.jpg)**Game 3** 
+![](https://i.ormos.uk/fc/07/fc07fd340ab181d15270d19a588550ee05590e46bd8da35b9fbccbe46f119660.jpg)**Game 3** 
 
 Jakub went first; both players kept their initial hands. Even though there was no time pressure, this game was extremely quickly. Jakub played a third-turn Lin Sivvi for the third time this match; but Kai's Chimeric Idol and subsequent Wrath of God wrested board control from Jakub, perhaps for good. A slugfest of creatures ensued, with Idols, Steadfast Guards, Defiant Falcons, and Defiant Vanguards all typically being hard cast and thrown into the fray. Kai did get an Informer on the board by turn eight, and this key card cleared the path for an increasing amount of combat damage. When he had Jakub's side completely clear of creatures, sported three of his own, and cast Armageddon on turn ten, Jakub conceded. 
 

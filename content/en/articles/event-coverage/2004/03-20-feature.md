@@ -44,7 +44,7 @@ archive_source:
   sha256: 109b86187eb8131445f60cf930dd21779ab819e82d23d3ac33f2b8e9da63ac43
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen04/randyg.jpg)
+![](https://i.ormos.uk/28/4b/284b31e3331571fefd51e06e9495f48141397461b3825510d5b673219f3c27ef.jpg)
 
 If you've ever been to a Japanese Magic event, or even followed one online, you probably know how popular Magic artists are on this side of the world. Lines will often grow to legendary proportions, as Japanese players anxiously await the opportunity to meet the artist and get their cards signed. This is not to say that artists aren't popular at other events, but in Japan the players tend to be a little more enthusiastic.
 

@@ -61,7 +61,7 @@ render_recovery: []
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a966.jpg)*Round 1 Feature Match*後手のLindeは1マリガンで開始。藤田は2ターン目《卑劣なアヌーリッド/[Wretched Anurid](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid)》を出すが3ターン目にクリーチャーを出せず4ターン目に《岩石樹の発動者/[Stonewood Invoker](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewood+Invoker)》、5ターン目《切り刻まれた軍勢/[Severed Legion](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion)》とかみあわないスタート。
+![](https://i.ormos.uk/43/21/43218a2a454b502f257066e08ae7172545fe1bdbff69aeeee6675b814e8adfc7.jpg)*Round 1 Feature Match*後手のLindeは1マリガンで開始。藤田は2ターン目《卑劣なアヌーリッド/[Wretched Anurid](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid)》を出すが3ターン目にクリーチャーを出せず4ターン目に《岩石樹の発動者/[Stonewood Invoker](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewood+Invoker)》、5ターン目《切り刻まれた軍勢/[Severed Legion](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion)》とかみあわないスタート。
 
 対する Linde は3ターン目《疾風衣の侵略者/Gustcloak Harrier》のあとに《新たな信仰/[Renewed Faith](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith)》を繰り返し、《魂を見つめるエイヴン/[Aven Soulgazer](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Soulgazer)》を召喚。
 
@@ -69,7 +69,7 @@ render_recovery: []
 
 《岩石樹の発動者/Stonewood Invoker》を失うも、戦闘後に《有毒グール/[Noxious Ghoul](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Ghoul)》をプレイしてこれを除去する。...が Linde も《ダールのとげ刺し/[Daru Stinger](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Stinger)》を増幅２で召喚（3/3）し、戦線の崩壊を食い止めにかかる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a965.jpg)*Matt Linde*藤田のライフは最初に出した《卑劣なアヌーリッド/Wretched Anurid》により減少しているため、《超大なベイロス/[Enormous Baloth](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth)》を展開して一気に勝負をつけようとするが...Linde は《疾風衣の侵略者/[Gustcloak Harrier](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Harrier)》で空から殴りながら、地上に《鉄拳の破壊者/[Ironfist Crusher](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ironfist+Crusher)》を追加する。
+![](https://i.ormos.uk/4d/a1/4da147414a249f16917289bd852a309c492baba673d83e4217ab40b25a456c73.jpg)*Matt Linde*藤田のライフは最初に出した《卑劣なアヌーリッド/Wretched Anurid》により減少しているため、《超大なベイロス/[Enormous Baloth](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth)》を展開して一気に勝負をつけようとするが...Linde は《疾風衣の侵略者/[Gustcloak Harrier](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Harrier)》で空から殴りながら、地上に《鉄拳の破壊者/[Ironfist Crusher](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ironfist+Crusher)》を追加する。
 
 藤田が総攻撃をしかけたくても《ダールのとげ刺し》と《鉄拳の破壊者》がいるために不利な交換しかできないので...アタックに参加できたのは《超大なベイロス/Enormous Baloth》だけ。《ダールのとげ刺し》でチャンプブロックされることなった。
 

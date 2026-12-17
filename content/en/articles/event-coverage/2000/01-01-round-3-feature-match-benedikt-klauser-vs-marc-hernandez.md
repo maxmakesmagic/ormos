@@ -44,7 +44,7 @@ archive_source:
   sha256: 2031d7d90e7e42ae43cdf62a9cbab3faa9ec9c98b1896602a9bfc4e66ccdbfc3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/904.jpg)*Benedikt Klauser vs. Marc Hernandez*
+![](https://i.ormos.uk/16/a7/16a733ec2c1090a1f362fb734e4b58df13847d7b6f9330c083b4dda55a73cc54.jpg)*Benedikt Klauser vs. Marc Hernandez*
 
 In a battle of the 2-0's, Grand Prix Champion Benedikt Klauser faced Worlds '95 finalist and fresh-faced Level Three Judge Marc Hernandez. Klauser's U/B Agenda deck seeks to match opponents card-for-card then drop Yawgmoth's Agenda and bury them under card advantage. Hernandez' Red-Black control deck splashes green via Shivan Oases and Darigaaz's Calderas primarily for the enchantment-destroying ability of the Thunderscape Battlemage. 
 
@@ -60,7 +60,7 @@ Klauser topdecked Salt Marsh, forcing his Agenda to wait one more turn. He Malic
 
 He Recoiled the Zombie at the end of Hernandez's next turn, then replayed his Waterspout Elemental. Hernandez made no play. Klauser Lobotomized his deck's only Thornscape Battlemage. Hernandez replayed his Shivan Zombie and then Klauser got greedy. He Undermined it. The way was thus cleared the way for Hernandez's doubly-kicked Thunderscape Battlemage. This brutal play destroyed the Agenda and cost Klauser a Spite/Malice and Fact or Fiction.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/905.jpg)*Benedikt Klauser*
+![](https://i.ormos.uk/58/21/5821777f82b8c81dc62c03a28e6702f610b40e12f9705e2842f3f769891c840a.jpg)*Benedikt Klauser*
 
 Klauser drew and played a second Familiar. Hernandez's Flametongue Kavu took out the Elemental, and added a Ravenous Rats to his team. Klauser dropped a Swamp, leaving his hand empty. He double-blocked the Kavu, taking four. Hernandez played Pyre Zombie and he conceded.
 
@@ -86,7 +86,7 @@ Klauser played a kicked Phyrexian Scuta.
 
 Hernandez drew his fifth land. He thought for a long while before making a Crypt Angel and bringing back a Flametongue Kavu. Klauser ran his Scuta into it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/906.jpg)*Marc Hernandez*
+![](https://i.ormos.uk/40/05/4005e2b7ad92b14c33d70bebb39ae0848be2bf9de2d8ce35d893109135436590.jpg)*Marc Hernandez*
 
 Hernandez untapped and cast Void, clearly for four. Klauser responded with Fact or Fiction, showing Agenda, Opt, Swamp, Swamp and Undermine. Hernandez split off the Undermine. Klauser took bigger, then revealed a Shambler and a pair of Fact or Fiction in his hand. He untapped, Opted into Lobotomy, and removed Hernandez' Thunderscape Battlemages.
 

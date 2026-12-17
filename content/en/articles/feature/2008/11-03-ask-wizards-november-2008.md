@@ -138,7 +138,7 @@ When [Elspeth, Knight-Errant](https://web.archive.org/web/20081103000000/https:/
 
 You may note that this is different from cards such as [Overrun](https://web.archive.org/web/20081103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun), which applies only to creatures that you control when it resolves.
 
-![Overrun](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overrun)
+![Overrun](https://i.ormos.uk/8e/c8/8ec83d49de1aafb982ae43db9a5046c13881f7405abc65ee9cc85727965c7f11.jpg)
 
 The reason for this is that [Overrun](https://web.archive.org/web/20081103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) changes the characteristics of permanents. (The characteristics are name, mana cost, color, card type, subtype, supertype, expansion symbol, rules text, abilities, power, toughness, and loyalty; anything else that's true about an object in the game isn't a characteristic.) Elspeth, on the other hand, states something that is now true about these permanents you control without altering their characteristics.
 

@@ -74,7 +74,7 @@ Lippert 1-1 Nassif
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a919.jpg)*Christoph Lippert*Two early Peeks ensured there would be no surprises. Lippert revealed he only had two land again but an Obsessive Search found enough land for him to lay a Dirty Wererat on turn 4. Nassif kept it under control with a Kirtar's Desire.
+![](https://i.ormos.uk/60/d8/60d86bd44832ca97cc69053aa88c5eb58a5744e64e2b9120a97c1477e32a0fa1.jpg)*Christoph Lippert*Two early Peeks ensured there would be no surprises. Lippert revealed he only had two land again but an Obsessive Search found enough land for him to lay a Dirty Wererat on turn 4. Nassif kept it under control with a Kirtar's Desire.
 
 This time the deck looked to be working to plan for Lippert as a Waste Away disposed of Nassif's Zealot and then a Soul Scourge come into play.
 

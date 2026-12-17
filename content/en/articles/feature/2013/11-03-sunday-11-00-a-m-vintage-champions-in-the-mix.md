@@ -74,7 +74,7 @@ Here in the field today, there are six of the ten previous champions here, looki
 
 **Marc Lanigra – 2012 Champion**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/lanigra.jpg)
+![](https://i.ormos.uk/06/d2/06d277a4c0f93c62207b5d5c8b4d6082fb096e65f3de45327fed5f4b66e74adf.jpg)
 
   
 *Marc Lanigra* 
@@ -180,7 +180,7 @@ Here in the field today, there are six of the ten previous champions here, looki
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/itouhornung.jpg)
+![](https://i.ormos.uk/cb/c1/cbc13318eec6187c694b4eaddf4ee2fd52c31606c753d5a8fbd302340cc1d0ab.jpg)
 
   
 *Hiromichi Itou and Mark Hornung* 
@@ -362,7 +362,7 @@ Here in the field today, there are six of the ten previous champions here, looki
 
 **Stephen Menendian – 2007 Champion**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/menendian.jpg)
+![](https://i.ormos.uk/e6/06/e60613eeccc5e4b6593904f4694ca0a0a3e75e0a621b3a5665e08660fdabd434.jpg)
 
   
 *Stephen Menendian* 
@@ -459,7 +459,7 @@ Here in the field today, there are six of the ten previous champions here, looki
 
 **Paul Mastriano – 2008 Champion**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/mastriano.jpg)
+![](https://i.ormos.uk/86/ab/86abc400df1d1f5dc3c527b8c3f5a197f3412a557ea92f093232cf3a4837dd46.jpg)
 
   
 *Paul Mastriano* 
@@ -562,7 +562,7 @@ Here in the field today, there are six of the ten previous champions here, looki
 
 **Roland Chang – 2005 Champion**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/chang.jpg)
+![](https://i.ormos.uk/69/00/690051dd27c15c808641992f6ffb4431eee04d42786a0bd960de6496ea51082a.jpg)
 
   
 *Roland Chang* 

@@ -180,7 +180,7 @@ render_recovery:
   - Braids, Cabal Minion
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/dci/images/Magic_PlayerRewards_Logo.jpg"><br><i>Magic Player Rewards Exclusive</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/bb/58/bb5837ceaa7e1394a9d29d1a1fb8bac68c4915f3ca99939e09e8e6c7db069316.jpg"><br><i>Magic Player Rewards Exclusive</i></td></tr></tbody></table>
 
 In **Magic's** humble beginnings, there was a cardinal rule; always, ALWAYS shack the pap (or: Shock the Pup, for the lingo-less). This maxim, loosely translated, meant that you should use your removal to clear the way for your creatures. For a long time, this was the beatdown player's mantra. Countless Llanowar Elves, River Boas, and Jackal Pups went down in flames at its command.
 

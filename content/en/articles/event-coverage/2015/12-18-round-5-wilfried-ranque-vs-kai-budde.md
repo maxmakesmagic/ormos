@@ -44,7 +44,7 @@ archive_source:
   sha256: bc49fdf7684f02e01eaa0c62095a79705fd0a0e76570000b3df89dd6562dd312
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a951.jpg)*Wilfried Ranque vs. Kai Budde*
+![](https://i.ormos.uk/7a/e8/7ae8d79fe0a5c72f14df1ebd24595d103fd47c5d3c8d158e365a8636011f0802.jpg)*Wilfried Ranque vs. Kai Budde*
 
 One of the best known French players squares of against a young German player who might have won game tournaments before, called Kai Budde. In New Orleans he quoted the Borg, so we finally found out where he gets his game. Wilfried Ranque is one of the few players who can actually dwarf most of the Pro Tour players.
 
@@ -80,7 +80,7 @@ Finally he beefed up his Archers with a Seton's Desire (with Threshold active) a
 
 He attacked with both and played the perfect "creature" to sneak away from the Seton's Desire Lure effect: Still Life. But Ranque wasn't going down so easily: he found a Morbid Hunger to finally get rid of the Sentinel and gain some precious life points.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a952.jpg)*Wilfried Ranque*
+![](https://i.ormos.uk/69/c1/69c19cfbe181680cf099ef5ebf685d50d47b551dd73c074453ff8851ea1f0f3f.jpg)*Wilfried Ranque*
 
 Budde sent the Centaur (Still Life) in and Ranque tried to traded it for the Elephant Token but a timely Afflict saved the attacker. With his mana finally gearing up Wilfried dropped a Gorilla Titan to hold the fort while the never-resting Archers tried to finish up the game.
 

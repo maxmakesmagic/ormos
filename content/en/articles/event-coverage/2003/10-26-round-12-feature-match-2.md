@@ -44,7 +44,7 @@ archive_source:
   sha256: ccd83bfd8a791069bb2fc51dea313e0a6f21311d5a5992d6168951c8c722eb1c
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/a885.jpg)
+![](https://i.ormos.uk/58/2b/582bc4182b4a9aa235b33127dcce20ec16d3f9d14454739cc95819f1fec87af6.jpg)
 
 This all-french match is between two of France finest: Pierre Malherbuad and Frederic Courtois. Both of them are at a 8-3 record, and their decks are 1-1 in this draft.
 
@@ -52,7 +52,7 @@ Pierre won the die roll, and kicked off with a mana Myr and [Krark-Clan Grunt](h
 
 After this whole situation was resolved, it was time for Frederic to take his turn. He played a mana Myr, [Frogmite](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite), and attacked with [Dross Prowler](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Prowler). Pierre now had a legal target for his [Arrest](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest): the [Frogmite](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite). His [Krark-Clan Grunt](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Grunt) was chumpblocked by the Myr, providing 2 life for Frederic. Frederic's attack made the life totals 11-8 in his favor, and he played a Clockwork " Lava Axe" Condor. Pierre had another [Arrest](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) for that creature, and attacked with his Myr and the Grunt. That attack would take Frederic down to 4. He didn't like that idea with a Dross in play, so he bounced the Grunt with his Aether Spellbomb. But Frederic had nothing left to do the last damage, and died two turns later to his Dross.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/a886.jpg)Pierre 1 – Frederic 0
+![](https://i.ormos.uk/5c/20/5c20dcf27a37bd65c2069affbb71ebe2e37b33848d753195ff2d02158fcfdfcf.jpg)Pierre 1 – Frederic 0
 
 ### Game 2
 

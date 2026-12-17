@@ -86,7 +86,7 @@ CCGHouse.com is The Magic Colony's entry into the Masters Gateway. Everyone's fa
 
 One of Japan's long-running teams, Unlucky's features Osamu Fujita of Anchans fame, as well as Ayumi Hidaka and Takayuki Nagaoka. Their best performance was Top 4 at Grand Prix - Nagoya, Japan's first team Grand Prix, but their consistency has earned them a high enough rating to compete this weekend. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/mastersosa02/a495.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Phil Freneau vs. Takayuki Nagaoka</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c9/5a/c95ae3c1140a649465ff8f42df62c9e2d340cafcd27ab54cc2a7e4f830f6edea.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Phil Freneau vs. Takayuki Nagaoka</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The first match underway was Nagaoka vs. Freneau. While Nagaoka managed only a Cephalid Scout before stalling at two land, Freneau busted out Wild Mongrel, Mad Dog, and Krosan Avenger. Nagaoka found his third land, but was well on the back foot.
 
@@ -94,7 +94,7 @@ Next door, Szigeti was ruling the table against Hidaka. Shambling Swarm and Pain
 
 Nagaoka finally found a fourth land and dropped a Faithful of his own. Seton's Desire on the Mongrel convinced Nagaoka to chump, but he came back with a Blessed Orator with Strength of Isolation. Freneau had to wait for cards before he could punch through.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/mastersosa02/a493.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Peter Szigeti vs. Ayumi Hidaka</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/dd/b3/ddb350e59bd4f05be6b48e34907fd97a297ed0d2995742f9a11a146e3070585b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Peter Szigeti vs. Ayumi Hidaka</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Gorrila Titan was giving Szigeti problems, but he is a patient man. After spilling creatures onto the board, he made an all out assault, and took down the giant with Afflict and the Painbringer. He was way ahead, but a string of land draws kept Hidaka in the game.
 
@@ -102,7 +102,7 @@ Hegstad soon earned CCGHouse their first win. Balshan Collaborator and Aven Smok
 
 Freneau's opening hand in his second game was insane, but made a little less so by Nagaoka's Syncopate on his Wild Mongrel. Nevertheless, he had Krosan Avenger and a pair of Muscle Bursts to make Nagaoka regret blocking.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/mastersosa02/a496.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Hegstad vs. Osamu Fujita</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4c/c3/4cc367f16713bd0ed17e921ec2fb15dfbc5755a870c1d2ec2b316ec74a6438b2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Hegstad vs. Osamu Fujita</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Game 2 for Hegstad looked exactly like the first, with Fujita playing out a substand army and Hegstad outmatching him on the ground and in the air. In a blink of an eye Freneau was turning to his teammates to report his match win. His Muscle Bursts were backed by Violent Eruption. When Fujita's draws didn't cooperate, he succumbed to Hegstad's Air Force.
 

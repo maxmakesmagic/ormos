@@ -139,7 +139,7 @@ Next was *Mercadian Masques* Block. Bill's ban held strong and the block had zer
 
 Next came *Invasion*. By this point I had realized that Bill was pretty steadfast in his opinion on cantrips. So I tried a different approach. Wasn't it time for cantrips to rotate back in? The public hadn't seen them in the last seven sets. *Invasion* was the perfect opportunity to bring them back. Bill agreed. As I said, Bill really liked cantrips and he had high hopes for *Invasion*. Thus, *Invasion*, *Planeshift* and *Apocalypse* all had cantrips. According to the plan, *Odyssey* block would then stop using them. I, of course, had other plans.
 
-![Obsessive_Search](http://www.wizards.com/magic/images/cardart/TOR/Obsessive_Search.jpg%0A%09%09%09)
+![Obsessive_Search](https://i.ormos.uk/6d/8d/6d8d3a990ae43d53987cc26480c81b26ca037e8c7b540672787afeb3a081237d.jpg)
 
 ![Obsessive_Search](https://i.ormos.uk/6d/8d/6d8d3a990ae43d53987cc26480c81b26ca037e8c7b540672787afeb3a081237d.jpg)*Odyssey* block was the graveyard block. A key component of it was the mechanic threshold, which encouraged you to throw away card advantage for improved board position. Cantrips fit perfectly into this world because it allowed players to burn spells without card disadvantage. Knowing this, I went to Bill and made the argument that although *Invasion* block used cantrips, *Odyssey* block needed them. Bill was reluctant, but he saw the value that they offered the set. In the end, he gave his okay. Thus, cantrips showed up in *Odyssey*, *Torment*, and *Judgment*.
 

@@ -68,7 +68,7 @@ render_recovery:
 ---
 Jelger Wiegersma and Jeroen Remie are two of the Netherlands' most accomplished players. They test together, they won a team Pro Tour together, they've lived in a beach house on the North Shore of Oahu for the last month together preparing for this event. And now they have to face off in Round One wielding decks that are identical save three cards.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm1_jelger.jpg"></div><div><i>Wiegersma ran with a black/white control deck</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/dd/d2/ddd2ed1c56e4b9192283201465aef5e62281765e730b27f74ba80ddca7a5b22c.jpg"></div><div><i>Wiegersma ran with a black/white control deck</i></div></td></tr></tbody></table>
 
 The Magic Hawaii House was home base for 13 players from seven different countries for the previous several weeks. Their testing led them (well, most of them anyway) to the deck Jelger and Jeroen are wielding Friday - a black/white control deck fueled by Phyrexian Arena and splashing green for Loxodon Hierarch, Putrefy, and the full complement of Vitu-Ghazis. Besides the Saprolings and Elephants, the deck can win with Ink-Eyes or Angel of Despair; it eschews the more popular black/white finishers - Debtors' Knell, Kokusho, and Yosei.
 

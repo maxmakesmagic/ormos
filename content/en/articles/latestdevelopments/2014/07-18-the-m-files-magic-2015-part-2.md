@@ -101,7 +101,7 @@ As a reminder, here's who we're peeking in on doing all of the talking.
 ![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)  
 **SPS:** [Sam Stoddard](https://web.archive.org/web/20130927012952/http://www.wizards.com/magic/magazine/archive.aspx?author=sam%20stoddard)—That's A-Me!
 
-![](http://www.wizards.com/magic/images/mtgcom/authorpics/authorpic_stevewarner.jpg)  
+![](https://i.ormos.uk/47/08/47081b2fb575627719501cd2b19c0a3c18f386ccd401dc3aa65b271d35cb6db2.jpg)  
 **SW:** [Steve Warner](https://web.archive.org/web/20140718000000/http://www.wizards.com/magic/magazine/archive.aspx?author=steve%20warner)—*Kaijudo* and *Duel Masters* developer; *Magic* playtester
 
 ![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)  

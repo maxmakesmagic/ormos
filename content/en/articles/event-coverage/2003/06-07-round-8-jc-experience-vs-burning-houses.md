@@ -70,7 +70,7 @@ Mateusz Dabkowski 1 – Sam Gomersall 0
 
 This game was rather anticlimactic. Sam drew only [Island](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s and had six white cards in hand. Mateusz didn't let the game drag on for long – [Vengeful Dead](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Dead), [Noxious Ghoul](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Ghoul), [Undead Gladiator](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Gladiator) and [Vile Deacon](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Deacon) ended it quite rapidly.
 
-![Sparksmith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparksmith)
+![Sparksmith](https://i.ormos.uk/b7/14/b71403b9d189ab647e55dafdb8a9b0e601375cda3ca8b0376be4effaa78135a1.jpg)
 
 Mateusz Dabkowski 2 – Sam Gomersall 0
 

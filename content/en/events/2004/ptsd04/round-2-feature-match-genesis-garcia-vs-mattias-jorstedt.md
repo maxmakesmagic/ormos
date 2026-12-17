@@ -86,7 +86,7 @@ render_recovery:
   - Raise the Alarm
   occurrences: 51
 ---
-![Genesis Garcia](http://www.wizards.com/sideboard/images/ptsd04/fm3_1.jpg "Genesis Garcia") Both players drew first round in their respective matches when time ran out. In a situation where you need four wins (twelve points) to qualify for day two, a draw is essentially a loss. Therefore, this match is very important with both players- a loss will mean being backed into a corner, with a 4-0 record being the only way to play tomorrow.
+![Genesis Garcia](https://i.ormos.uk/4c/fa/4cfa90ce335e555607e5c2c2e4863a7c12cc4fcd494f498ca874428f39819215.jpg "Genesis Garcia") Both players drew first round in their respective matches when time ran out. In a situation where you need four wins (twelve points) to qualify for day two, a draw is essentially a loss. Therefore, this match is very important with both players- a loss will mean being backed into a corner, with a 4-0 record being the only way to play tomorrow.
 
 ### Game 1
 
@@ -104,7 +104,7 @@ Garcia- 1 Jorstedt- 1
 
 ### Game 3
 
-![Mattias Jorstedt](http://www.wizards.com/sideboard/images/ptsd04/fm3_2.jpg "Mattias Jorstedt")
+![Mattias Jorstedt](https://i.ormos.uk/2c/63/2c63444b11d4de920bb5db1935560b0f4fef1e9a36aadf66624a717c9b091754.jpg "Mattias Jorstedt")
 
 Vulshok Morningstar and Scythe of the Wretched gave Jorstedt some early equipment, and Garcia once again started bringing out the fliers with Spire Golem and Clockwork Condor. Jorstedt summoned Razor Golem, and Garcia's fliers dealt five damage. He played a Leonin Elder, and Jorstedt put the Morningstar on the Golem, attacking for five. Wizard Replica gave Garcia another flier and a life point, and he attacked once more for four damage, bringing Jorstedt down to nine. Garcia played a Den-Guard, and Terror killed the Elder. The Golem was chump blocked by the Den-Guard, and Jorstedt summoned Skyhunter Cub, giving it the Morningstar. Garcia's fliers were now looking less impressive, and they stayed back to block. The Condor jumped in front of the Cub to buy some time, and Garcia attacked with Spire Golem on his turn. Roar of the Kha untapped the Cub and let it block the Golem, but Barbed Lightning took it down to force a trade. The Scythe went on the Golem and dealt five, while Garcia's Replica got through for a point. On Jorstedt's following attack, the Golem would have been bounced by Echoing Truth, but Razor Barrier stopped that plan. The Replica attacked for a point once again, and Garcia played Psychic Membrane. Twice, Jorstedt seemed like he wanted to Echoing Decay the Membrane, but realized that wouldn't kill it. This allowed Garcia to chump block, but Raise the Alarm was able to do the rest.
 

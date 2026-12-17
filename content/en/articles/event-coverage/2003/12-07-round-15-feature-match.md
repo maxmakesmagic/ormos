@@ -44,7 +44,7 @@ archive_source:
   sha256: 9e8008ef6c2e9d472a8559566a6f6ea0ea131cba40d900d6f7cfa7c69e14dc6a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm15.jpg)
+![](https://i.ormos.uk/fb/ca/fbcacd7cd51f7fd036176b45a9678ae5178ffe95622dd9e4b98bdbfcad7bed68.jpg)
 
 Finally, it's the last round. These two have survived fourteen rounds of swiss at, or near, the top of the standings. Their reward? A do-or-die round. Winner reaches the Top 8. The loser joins the side-events.
 
@@ -67,7 +67,7 @@ Hamon 1 - Perez 0
 
 Perez started with Lightning Greaves and [Bottle Gnomes](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) - not exactly the fastest of starts - while Hamon dropped Myrs and a nice target for Perez's incoming [Rustspore Ram](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rustspore+Ram): [Neurok Hoversail](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Hoversail). The Myrs helped power out [Clockwork Condor](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Condor).
 
-![Lodestone Myr](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lodestone+Myr)
+![Lodestone Myr](https://i.ormos.uk/32/ab/32ab11a333a00543ba740f9391a99c4457b3b636fe72484e3acdeb6cbef2bfe0.jpg)
 
 [Copperhoof Vorrac](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copperhoof+Vorrac) was Perez's answer. Again Hamon thought long and hard but this time he had no cunning plan. At least not immediately. He passed the turn without attacking. Perez played [Viridian Shaman](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) killing the Condor and brought forth the beatingss.
 

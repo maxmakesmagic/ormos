@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a959.jpg)
+![](https://i.ormos.uk/7f/49/7f491cdcbeef5d2b07bfc97aa80dcef703f11d61d1f3341fc26fe6aa0a568957.jpg)
 
 Itaru Ishida is best recognized as the brains behind the Japanese Team Masters demolition crew known as Panzer Hunters. He's also widely considered among the top five Japanese pros. His opponent is amateur Takahiro Fukuchi, who's been ripping up the tournament. He's sitting pretty at 8-0-1.
 
@@ -63,7 +63,7 @@ That was enough to convince Fukuchi to hold back. Ishida's three fliers and two 
 
 Ishida 1 - Fukuchi 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a960.jpg)
+![](https://i.ormos.uk/9c/c0/9cc077a7ab1e7d9beb988299e20d4c61b40c56dae66d85ef1d8610053c864389.jpg)
 
 Fukuchi's all-action opening hand in Game 2 was tragically short on lands. His next was packed with three [Prismatic Strands](https://web.archive.org/web/20020824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Strands). He had to keep.
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 ### Chinese Taipei
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/top8ChineseTaipei.jpg)  
+![](https://i.ormos.uk/67/cc/67ccb50776a98e9016c1960b5bdcd9a569daee2fae277cf44a40eba5be27f286.jpg)  
 *Chinese Taipei National Team* 
 
 Exactly two players finished Day One 7–0, and thankfully for the Chinese Taipei team, their national champion and consummate pro Tzu-Ching Kuo threw the team on his back and carried them to a 4th seed overall and the 1st seed in Pool 4. With his teammates finishing 4–3, 4–3, and 3–4, it was Kuo's herculean effort that secured the team's spot in the Top 32. But from there, the whole squad gelled, rolling through the group with a perfect 3–0 record, defeating Sweden, Portugal, and Austria. Chinese Taipei then demolished the competition in Standard as well, eliminating the United States on a fortunate, topdecked [Bonfire of the Damned](https://web.archive.org/web/20120817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) one turn from losing the match to the powerful American squad. With their spot secured, even a final round loss to Hungry couldn't dampen their nearly perfect day. The team is one to watch out for, as Kuo is clearly a monster, representing the country for a fifth time and having recently finished 10th at Pro Tour *Avacyn Restored* in Barcelona.
@@ -197,7 +197,7 @@ Exactly two players finished Day One 7–0, and thankfully for the Chinese Taipe
 
 ### Croatia
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/top8croatia.jpg)  
+![](https://i.ormos.uk/73/58/73587f33977a2b23dd790a66874956c57088aef92ec659e1fa77646fd2dc705b.jpg)  
 *Croatian National Team* 
 
 Sheer, utter dominance. These words succinctly sum up how Croatia has performed at this inaugural World *Magic* Cup. Team captain Grgur Petric Maretic utterly destroyed the competition in his 7–0 run. His team supported him well, with Toni Portolan and Stjepan Sucic managing 5–2 records, ending Day One with a 3-point lead that they would never relinquish. Captained on Day Two by Goran Elez, the Croatians ran their first pool into the ground, managing a perfect record in the Team Sealed stage. When they dropped the first match of their second stage, things got a little dicey, but they bounced back in style, winning two close matches against the Philippines and Portugal to ensure their advancement into the Top 8.
@@ -332,7 +332,7 @@ Sheer, utter dominance. These words succinctly sum up how Croatia has performed 
 
 ### Hungary
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/top8hungary.jpg)  
+![](https://i.ormos.uk/d2/d7/d2d7f47a47ac2fcee3c1e948514521c14a47745fb10c0bcb5a900213c73514ae.jpg)  
 *Hungarian National Team* 
 
 Hungary finished in the middle of the pack at the end of Day One, largely off the back of a 6–1 performance from Tamas Glied. The most exciting of Hungary's team Sealed Decks on Saturday was a Blue-Black Control deck with three copies of [Murder](https://web.archive.org/web/20120817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder) and a trio of [Archaeomancer](https://web.archive.org/web/20120817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archaeomancer)s to get them back. This was enough to sneak them into the Constructed stages, but still as a low seed.
@@ -469,7 +469,7 @@ In the Constructed stage, Hungary rattled off three wins in a row, meaning that 
 
 ### Philippines
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/top8philippines.jpg)  
+![](https://i.ormos.uk/b6/77/b6776e7dcde95103df3dbff7d0a2c6550a0850078069f35b5fa421ba8f9d809d.jpg)  
 *Filipino National Team* 
 
 The Philippines National Team came in as relative underdogs prior to the weekend, with only Gerald Camangon having significant pro-level experience. But it was Andrew Cantillana who paced the team on Day One, rattling off an impressive 6–1 record to help the team finish the day as the 7th seed overall. That gave them the top seed in Pool 7. They then cruised through the Team Sealed portion of the event, defeating Romania and Uruguay in succession before a draw with the Netherlands locked them into the Top 16. However, they stumbled briefly in Team Constructed and were on the verge of elimination, needing a win against Finland in the final round to leapfrog the Finnish team. And, fittingly, it was Camangon who delivered the final points of damage to secure a Top 8 berth.
@@ -608,7 +608,7 @@ For my *Magic* career… Everything!! :)
 
 ### Poland
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/top8poland.jpg)  
+![](https://i.ormos.uk/9a/fa/9afa3b36019f5f452148ebd354865e4ed353a6534e8036b248e9d2689fedd735.jpg)  
 *Polish National Team* 
 
 At the 4th seed in the Top 8, Poland has had quite the journey for this event. They ended the first day as the 18th seed, due largely to the fairly even performance from their team during the individual rounds. Tomek Pedrakowski went 5–2, while his team all went 4–3. They began their climb to the Top 8 during Day Two, where, in Stage 1, they defeated the Dominican Republic and Peru while losing to the Slovak Republic. And then in Stage 2 they defeated Scotland, Slovenia, and Estonia to sweep into the Top 8. Kopec and Pedrakowski will be in the forefront as they battle for the World *Magic* Cup.
@@ -743,7 +743,7 @@ At the 4th seed in the Top 8, Poland has had quite the journey for this event. T
 
 ### Puerto Rico
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/top8puertorico.jpg)  
+![](https://i.ormos.uk/7a/3a/7a3a4f3adfd60fafa994f3ef533696c7c3ea33b1899eeb65bfdd063e4c69e499.jpg)  
 *Puerto Rican National Team* 
 
 To say that this has been a magical journey for Puerto Rico would be an understatement. And a terrible pun. But it would be true nonetheless. Captained by César Soto, who has two Pro Tour appearances to his credit, the Puerto Rican team was one of the teams with the least experience coming into this tournament. But that hasn't stopped them from taking down some of the biggest teams, including France and Canada. After starting in 31st place at the beginning of Day Two, Soto, joined by his teammates Jorge Iramain, Gabriel Nieves, and Jonathan Páez, steamrolled their way to a 2–1 record in the Team Sealed Stage of the tournament before finishing strong, defeating France and Ukraine on their way to earning a Top 8 berth. As they will tell you, this Top 8 performance isn't cause for surprise; it's cause for a party!
@@ -880,7 +880,7 @@ To say that this has been a magical journey for Puerto Rico would be an understa
 
 ### Scotland
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/top8scotland.jpg)  
+![](https://i.ormos.uk/7e/a0/7ea055ba7b9eb9a5dc559c669488f9054d5eb83b5ecde79be68ec612faf8a4c4.jpg)  
 *Scottish National Team* 
 
 Scotland came into the World *Magic* Cup with some kilts and a modicum of past Worlds experience, but not the greatest weight of expectation on their shoulders. They had tested with the English and Welsh teams to some extent, and were ready to battle. Stephen Murray went deep on Day One with a flawless draft record and backed it up with a strong performance using White-Blue [Delver](https://web.archive.org/web/20120817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver)—a deck whose mirror match he is well used to.
@@ -1017,7 +1017,7 @@ Once it came to Team Sealed, Scotland was already highly seeded, which remained 
 
 ### Slovak Republic
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/top8slovakrepublic.jpg)  
+![](https://i.ormos.uk/43/d1/43d1bdc84fc1f78e9320fc6c4a8215241d50268caeeb23f87a44370e807b0b84.jpg)  
 *Slovakian National Team* 
 
 The Slovak Republic was one of the consistent performers, remaining among the top contenders from start to finish. The team ended Day One tied with the United States at 48 points, led by Robert Jurkovich with a 6–1 record. During Team Sealed, the Slovak Republic put up a 2–1 record, beating Peru and the Dominican Republic while losing to Poland. For Team Constructed, they defeated France and Puerto Rico while losing to the Ukraine. Sitting in the 6th seed for the Top 8, they look to face Chinese Taipei in the quarterfinals.

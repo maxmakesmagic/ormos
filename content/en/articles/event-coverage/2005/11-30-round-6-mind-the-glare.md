@@ -44,7 +44,7 @@ archive_source:
   sha256: 9ae8be7f1fa8b17bbec6216d118415aa5c8e6e93a3a5fa22e3ee65efe58a875b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm6_kajimori.jpg)*A mirror match for a 6-0 Day One.*
+![](https://i.ormos.uk/0f/06/0f067cefca6753ddf41c2a1d2c33b1183860b295de10edfc3580f86e0b618d40.jpg)*A mirror match for a 6-0 Day One.*
 
 The White-green [Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual) deck that the Japanese have brought is the talk of the tournament. Eighteen of the 33 Japanese players here are running it and three of them are sitting pretty at 5-0. Katsuhiro Mori and Tomohiro Kaji make up two out of the three, and while they haven't been getting as much press recently as Kenji Tsumura and Masashi Oiso, they are both fantastic players.
 
@@ -54,7 +54,7 @@ Kaji started with a [Llanowar Elves](https://web.archive.org/web/20051130000000/
 
 A Jitte showed up for Mori, allowing him to trade his [Wood Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) for both a Saproling and the Guildmage. Kaji, however, had a replacement Guildmage and a [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch). Mori started his turn with [Wood Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) and then finished up with [Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual), a hugely powerful card in the mirror. He tapped [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) but still took three from Kaji's other attackers.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm6_mori.jpg)*Katsuhiro Mori faced a tough task in Game 1.*
+![](https://i.ormos.uk/40/1c/401cb8932f3e4962b6f38dadb72e6ad7b5309f48dfeac235795f880da4d190d4.jpg)*Katsuhiro Mori faced a tough task in Game 1.*
 
 Kaji then destroyed Mori's Jitte with the legend rule and passed the turn with four mana up, representing [Seed Spark](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seed+Spark) due to having left his [Llanowar Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) back. Mori forced the issue with a second Jitte, and Kaji indeed tapped four, but still destroyed the [Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual), correctly recognizing it as the more relevant card. He traded one of the resulting tokens with the [Wood Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) and then lost his other Guildmage to the counters.
 
@@ -75,7 +75,7 @@ Kaji sideboarded as such:
  -2 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregation+at+Dawn)  
  -3 [Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)
 
-![Greater Good](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Good)
+![Greater Good](https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg)
 
 While Mori sideboarded like this:
 
@@ -99,7 +99,7 @@ Respecting the possibility of [Seed Spark](https://web.archive.org/web/200511300
 
 Mori untapped and added [Llanowar Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and [Kodama of the North Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree), then tapped down three attackers, leaving his Kodama back and forcing Kaji to stay back. No matter, Kaji just increased his army with a token, a [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) and a second [Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm6_kaji.jpg)*Tomohiro Kaji had Glare advantage.*
+![](https://i.ormos.uk/2b/00/2b00b4af4225f1da94ebc5ed6d27e84333687b5e90ad343b1472f2e6174bc551.jpg)*Tomohiro Kaji had Glare advantage.*
 
 The one [Wrath](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath) in Mori's deck was sounding pretty good right now, but he hadn't drawn it, and couldn't do anything on his turn. Kaji made on token on end step, then paid two life to put down an untapped [Temple Garden](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden) for access to eight mana. Mori tapped four creatures and Kaji happily just made two tokens with his Guildmage.
 

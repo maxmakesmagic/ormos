@@ -268,7 +268,7 @@ Saturday is the Legacy Championship and Sunday will be the Vintage Championship.
 
 **Buehler:** The best deck is probably a [Mishra's Workshop](https://web.archive.org/web/20141024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop) deck. That archetype has been underplayed in VSL because the game plan of just locking the opponent out of ever casting any spells—with plays like turn-one [Lodestone Golem](https://web.archive.org/web/20141024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Golem)—isn't exactly a fun or interactive way to play *Magic*, but that doesn't make it any less effective.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s%20Workshop)](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s%20Workshop)
+[![](https://i.ormos.uk/e4/6b/e46bccbb2f30b3ecedfec08d491c4e3d398da04d0f7a7f761eb8b508f99c0bc2.jpg)](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s%20Workshop)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lodestone%20Golem)](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone%20Golem)
 

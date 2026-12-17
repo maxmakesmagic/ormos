@@ -836,7 +836,7 @@ One might be tempted to attribute the unspectacular early performance of Five-Co
 
 But Red Black Burn performed almost as unremarkably, leaving only two of its 22 players undefeated going into the drafts. And Jund beatdown preformed even less spectacularly leaving only one of its 18 pilots with 9 points.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Wizened Cenn" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wizened+Cenn"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Doran, the Siege Tower" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Doran%2C+the+Siege+Tower"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Wizened Cenn" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wizened+Cenn"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Doran, the Siege Tower" src="https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 It seems that the abundance of Great Sable-Stags and [Volcanic Fallout](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Fallout)s have taken their toll as not one of the 17 Faeries decks (an almost even mix of Blue-Black and Blue-Black-Red) went 3-0 to start the weekend.
 
@@ -862,7 +862,7 @@ Daniel Gardner has been a regular on the Grand Prix circuit for the last few yea
 
 That leaves Scotland’s Gerard Boyd, GB’s highest placed finisher from Pro Tour Hollywood last year. With 10 lifetime Pro Points, he represents the most experienced of the undefeated trio, with Gardner at 3 Points, and Rossiter yet to score.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gbnat09/Dan%20Gardner%20%282%29.jpg)*Can GP experience become Nationals success?*That gives hope to a chasing pack that still contains many of the favorites for the title. Amongst the group on 5-1 sit Stuart Wright, Stefano Gattolin, Richard Bland, and 2006 Top 8 man David Yendall. In total, 13 players have just one defeat to their name, putting them in a strong position for a run at the Top 8.
+![](https://i.ormos.uk/d7/e3/d7e39aa17b9260067e3868dd34d26314ebe45230cb5ce9978d61a2e714d10010.jpg)*Can GP experience become Nationals success?*That gives hope to a chasing pack that still contains many of the favorites for the title. Amongst the group on 5-1 sit Stuart Wright, Stefano Gattolin, Richard Bland, and 2006 Top 8 man David Yendall. In total, 13 players have just one defeat to their name, putting them in a strong position for a run at the Top 8.
 
 Once you hit the 4-2 mark, however, it gets seriously cluttered. With the second Draft pod ensuring that only one out of every eight can come away with a perfect record, some of the Draft Pods for this second session are going to get very, very messy. Pod 3 featured Chris Stocking, the irrepressible Dave Grant, the reigning Champion Jonathan Randle, Robert Stanjer, and dark horse Daniel Royde, who continues to impress.
 

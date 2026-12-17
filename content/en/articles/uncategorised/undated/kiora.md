@@ -130,9 +130,9 @@ Ajani Goldmane is torn between his leonin ferocity and his sense of justice. He 
 
 [![](https://i.ormos.uk/65/a8/65a84d0646ce19db328178fec8de7986cc7aa071bbbbe742b7f66345178a5f0c.jpg)](https://i.ormos.uk/65/a8/65a84d0646ce19db328178fec8de7986cc7aa071bbbbe742b7f66345178a5f0c.jpg "") 
 
-[![](http://magic.wizards.com/sites/mtg/files/images/featured/BFZ_Swell-of-Growth_Gallery.jpg)](http://magic.wizards.com/sites/mtg/files/images/featured/BFZ_Swell-of-Growth_Gallery.jpg "") 
+[![](https://i.ormos.uk/ca/cd/cacd8c88ab18f6f2b1579caac1912eb44707ce9c92a0687bbd7ab9616cc30b9c.jpg)](https://i.ormos.uk/ca/cd/cacd8c88ab18f6f2b1579caac1912eb44707ce9c92a0687bbd7ab9616cc30b9c.jpg "") 
 
-[![](http://magic.wizards.com/sites/mtg/files/images/featured/BFZ_Tightening-Coils_Gallery.jpg)](http://magic.wizards.com/sites/mtg/files/images/featured/BFZ_Tightening-Coils_Gallery.jpg "") 
+[![](https://i.ormos.uk/03/bc/03bc4e3903bf19a888468488997b18a12f7e6d39e0246fadac0073d72fcbcdd8.jpg)](https://i.ormos.uk/03/bc/03bc4e3903bf19a888468488997b18a12f7e6d39e0246fadac0073d72fcbcdd8.jpg "") 
 
 [![](https://i.ormos.uk/e3/fc/e3fcc0f57fa06f89dc000c0ec25d9f4e271f5ff46ec5b4bb4d5da2435632a55b.jpg)](#) [![](https://i.ormos.uk/07/24/072492bd03ec46ba383c8a1fe769dd583126924fd2affd2f5f0cfad659e33500.jpg)](#) [![](https://i.ormos.uk/b4/90/b490c8fbb1da0b2b9f08f4b884bb5775be3d0aa2ae57446bf0f6925339713bf9.jpg)](#) [![](https://i.ormos.uk/99/af/99afbc68d3ba1fb7696e1c0b117a19c70dfe371555179df0d6365947e838b3cd.jpg)](#) 
 

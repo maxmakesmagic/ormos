@@ -393,7 +393,7 @@ Hafter is playing Doran this weekend, a natural fit for his preference for green
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r6_hafter_tsumura.jpg"><br><i> David Hafter and Kenji Tsumura rip each other’s hands apart.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b5/8f/b58f03cb3c70bbc0a0c185fabb4ce1f15752c465669261e3758facfedf417cd3.jpg"><br><i> David Hafter and Kenji Tsumura rip each other’s hands apart.</i></td></tr></tbody></table>
 
 Hafter started with an inauspicious mulligan to six, then led out with Thoughtseize after Tsumura laid a Faerie Conclave. He saw a hand of Secluded Glen, River of Tears, Spellstutter Sprite, Scion of Oona, and Rune Snag. He took the Snag.
 

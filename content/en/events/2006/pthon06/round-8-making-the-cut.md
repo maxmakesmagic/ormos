@@ -86,7 +86,7 @@ There were probably more people here at their first Pro Tour than usual, thanks 
 
 So the next step is to take down whoever dares to stand in your way! For Eric, this could be somewhat of a problem, because siting quietly across from him is the reigning Player of the Year, Kenji Tsumura. Did I mention it could be daunting? Thankfully for Eric, he has some great friends who were there to cheer him on. However, they couldn't agree on their advice.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm8_darlandkenji.jpg"></div><div><i>A spot on Day Two was in the balance</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/ca/49/ca49cb96491dfe7b78698d3b346ba06207bf1455a5ac48964c73e423aeda25b5.jpg"></div><div><i>A spot on Day Two was in the balance</i></div></td></tr></tbody></table>
 
 "Picture him in his underwear!"  
  "Worst advice ever!"
@@ -107,7 +107,7 @@ Neither player did a great deal of sideboarding, choosing instead to fine-tune t
 
 Kenji leapt ahead in the mana race thanks to his Green search spells, before having a couple of his Gifts Ungiven fall to a Rewind followed and a Mana Leak. The crucial turn came not long after, when Eric attacked with his 3/5 Descendant of Kiyomaro into Kenji's Loxodon Hierarch. All of a sudden, the judge was intervening to point out that Eric's hand size dipped to that of Kenji's when he followed his attack step with a Tidings, which left the Descendant with a mere toughness of three. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm8_kenji.jpg"></div><div><i>Tsumura didn't want his 2006 to start by missing Day Two</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/47/a6/47a6939d693e163d7e193196f9ee4d64e58f1f2cb46aec236688a061d662653b.jpg"></div><div><i>Tsumura didn't want his 2006 to start by missing Day Two</i></div></td></tr></tbody></table>
 
 To make matters worse, Kenji then untapped and resolved a Cranial Extraction for Meloku the Clouded Mirror. It was almost all over when Kenji's Sakura-Tribe Elder suddenly flipped out and Ink-Eyes, Servant of Oni came down to snatch a Descendant out of Eric's graveyard. Eric managed to keep things under control with a Wrath the following turn.
 

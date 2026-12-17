@@ -41,7 +41,7 @@ Team GP's are always special; some teams have been together for ages where as ot
 
 ### The locals
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpams03/a976.jpg">&#10;        <i>God's Gift to Women vs www.lowlandgames.com</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/5f/14/5f14fa5cfd345477725bbd1abf602b26beb94f31b46b881a11926294781e7227.jpg">&#10;        <i>God's Gift to Women vs www.lowlandgames.com</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **www.lowlandgames.com**  
  The most famous Dutch team is: Victor van den Broek, Frank Karsten and Jelger Wiegersma. You can read all them somewhere else on this site.
@@ -57,7 +57,7 @@ Team GP's are always special; some teams have been together for ages where as ot
 
 ### From across the border
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpams03/a991.jpg">&#10;        <i>Phoenix Foundation</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/8a/8e/8a8edaae8c83054247c33acee4becbe411d8a087327454a87168fd522e5e7160.jpg">&#10;        <i>Phoenix Foundation</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Phoenix Foundation**  
  The best team in the world, now sporting three National Champions. Baberowski, Blume and Budde haven't won a GP yet. Will they still need that title after this weekend?
@@ -83,7 +83,7 @@ Team GP's are always special; some teams have been together for ages where as ot
 **Goldmember**  
  Olle Råde, Rickard Östenberg and Morgan Carlsson. Earning his fame years ago the littlest Viking still shows up now and then, this time with two solid players accompanying him.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpams03/a970.jpg">&#10;        <i>Hobby One</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/d7/a6/d7a6f9ca5c54a9e2f480ef0d60c300c33e181e594350680aabe7774aa252cd5b.jpg">&#10;        <i>Hobby One</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Hobby one**  
  Black Ops is still together, Florent Jeudon and Antoine and Olivier Ruel have been together since the beginning of serious team competition don't let the new name fool you.
@@ -99,7 +99,7 @@ Team GP's are always special; some teams have been together for ages where as ot
 **Courtney's Men**  
  Apparently switching Gary Wise for David Williams makes them leave their "boy" status behind. Let's see if these "men" can show us what they are worth.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpams03/a961.jpg">&#10;        <i>Free Pat Chapin</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/8e/35/8e35764716ccd09b6e8b5d95911e3b5d3f728f37f11b63809b53958042a96136.jpg">&#10;        <i>Free Pat Chapin</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Free Pat Chapin**  
  Ed Fear, Michael Pustilnik and Andrew Stokinger. Pustilnik is the player with the most success, but the Stokinger and Fear have their own reasons to be famous.

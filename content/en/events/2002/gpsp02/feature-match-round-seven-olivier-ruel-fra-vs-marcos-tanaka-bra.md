@@ -83,7 +83,7 @@ render_recovery:
   - Nantuko Monastery
   occurrences: 61
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/962.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The silent Marcos Tanaka</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fd/b2/fdb28009e66d8373c3b01d78f887814269b8f1ca975b94e6ecfb99f754b7694a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The silent Marcos Tanaka</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Marcos Tanaka is a former Brazilian national champion. Dressed in dark clothes, serious and silent he is almost the complete opposite of his opponent. Olivier Ruel is known as one of the most energetic players in the Tour.
 
@@ -109,7 +109,7 @@ Marcos 1-0 Olivier
 
 ### Game two
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/961.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Olivier Ruel had more than his share of mulligans today.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/62/65/6265a53e28e15d7ac9cd4d892b7f907df89b5f2737efe286c040022442029342.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Olivier Ruel had more than his share of mulligans today.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Again Tanaka had the second turn Familiar but his second Blue source came into play tapped. This gave Olivier a chance to Duress getting Upheaval over two Chainer's Edict and seeing Psychatog.
 
@@ -127,7 +127,7 @@ Marcos 1-1 Olivier.
 
 ### Game three
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/960.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The crowd enjoying the match.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/98/6f/986f551e3bb5a07f958ebdf67c301529bcfe769ee5df38e467339de590ad2062.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The crowd enjoying the match.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 With sixteen minutes in the clock they retouched their sideboards - by now Tanaka had figured his Chainer's Edicts weren't very useful - and shuffled in a hurry. A draw would do neither of them any good.
 

@@ -115,7 +115,7 @@ As for my illness; I am finally feeling better and returned to active participat
 
 **Jon:** I don't even know. You could probably look through old Gray Matter records and find out what I won. Also random Neutral Ground drafts—I used to play in a lot of tournaments there—but the answer is really that I don't know. 
 
-![Jon Finkel and Olivier Ruel](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkl08/olivier_finkel.jpg)*Finkel's gap over Olivier in the all-time Pro Points race widened to 21 points.****BDM**: I always remember you winning the Sealed Deck tournaments we used to run in the morning for a [Juzam Djinn](https://web.archive.org/web/20090102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juzam+Djinn)—back when we all thought Limited was strictly the luck of the draw. It was quite startling to learn that there was skill involved.* 
+![Jon Finkel and Olivier Ruel](https://i.ormos.uk/fa/f4/faf401e46f6b711f13934593c620a65774f5655a82893c60672e164e2abfac59.jpg)*Finkel's gap over Olivier in the all-time Pro Points race widened to 21 points.****BDM**: I always remember you winning the Sealed Deck tournaments we used to run in the morning for a [Juzam Djinn](https://web.archive.org/web/20090102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juzam+Djinn)—back when we all thought Limited was strictly the luck of the draw. It was quite startling to learn that there was skill involved.* 
 
 **Jon:** No one else would get up early enough—I don't even know why I did—and nobody knew how to play Limited at all. The competition in those tournaments was not strong. 
 
@@ -205,7 +205,7 @@ I don't think I have ever opened [Mirror Entity](https://web.archive.org/web/200
 
 I prefer Fairies to Merfolk but I will go either way, and if forced to, will draft something else. I kind of wanted to draft an aggressive Elemental deck but I never opened or saw any Elemental cards. I never played red in any of the drafts but I was kind of looking to a little bit—after blue, of course. 
 
-![Mulldrifter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulldrifter)
+![Mulldrifter](https://i.ormos.uk/dd/f8/ddf8567dd1b0ab15bc8f6d14661e007a5da32454377c4f6d3da6a22a97bc0773.jpg)
 
 ***BDM**: Why [Mulldrifter](https://web.archive.org/web/20090102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) over what many people consider a bomb like [Brion Stoutarm](https://web.archive.org/web/20090102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm) in the Top 8 draft?*
 
@@ -219,7 +219,7 @@ My expectancy after the second pack was way better than my deck was. But after I
 
 ***BDM**: I had a "Broadcast News"-type moment after talking to you between the semis and finals and you related your decision to take [Ponder](https://web.archive.org/web/20090102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) over Shields of Velis Vel. It ultimately ended up as part of the webcast via my chats with Greg \[Collins\] and him talking with Rich and Bill. Can you explain that pick and what the decision was there—especially with Shields being so good with your two [Kithkin Greatheart](https://web.archive.org/web/20090102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kithkin+Greatheart)s?*
 
-![Shields of Velis Vel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shields+of+Velis+Vel)
+![Shields of Velis Vel](https://i.ormos.uk/50/17/50170424d93b7817af817c60db5de9f3b3b5bae2fef1b10850188e0155f3e53f.jpg)
 
 **Jon:** I was obviously base white but I had some blue cards and I didn't know what the future was going to hold. I really like [Ponder](https://web.archive.org/web/20090102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) in the 16-land deck that I thought I was going to be playing. [Shields of Velis Vel](https://web.archive.org/web/20090102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shields+of+Velis+Vel) was a card that was going to be in my sideboard at best. I was hoping that I would not have to play the [Kithkin Greatheart](https://web.archive.org/web/20090102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kithkin+Greatheart)s at that point if I was getting more white cards.
 

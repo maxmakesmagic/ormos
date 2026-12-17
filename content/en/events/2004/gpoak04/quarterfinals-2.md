@@ -90,7 +90,7 @@ render_recovery:
   - Shatter
   occurrences: 76
 ---
-![Those aren't ID cards, baby.](https://www.wizards.com/sideboard/images/gpoak04/qf2_1.jpg "Those aren't ID cards, baby.") Ben Rubin and Ken Ho are old friends from the Bay Area. They play together frequently although both players profess to have little more than a passing interest in professional Magic. While they were shuffling Patrick Sullivan walked by and laughed at the former Pro Tour Champion Ken Ho. "I told you you'd be back!"
+![Those aren't ID cards, baby.](https://i.ormos.uk/71/10/711006a77c84ee78670be5ef4e66e1f732e82d73dc25712b79e4ad68b1cb12fc.jpg "Those aren't ID cards, baby.") Ben Rubin and Ken Ho are old friends from the Bay Area. They play together frequently although both players profess to have little more than a passing interest in professional Magic. While they were shuffling Patrick Sullivan walked by and laughed at the former Pro Tour Champion Ken Ho. "I told you you'd be back!"
 
 Ken laughed and shook his head in denial. This was just a local tournament for him and if he avails himself of the Pro Tour slot it will only be because it is for San Diego. Ben is having a hard time backing up his claims of disinterest. After winning Anaheim he attended Amsterdam despite his assurances that he would not do so. He even went so far as to write an article for one of the major websites about his deck.
 
@@ -160,7 +160,7 @@ Ben played a Chromescale Drake and revealed a Great Furnace, Thoughtcast and Kra
 
 Ken had his head in his hands when Ben tapped three mana but it was only for Thoughtcast. He played the Warhammer that he had just drawn but only had two mana left-not enough to equip. Ben was forced to chump with the Drake. When ken played out two more creatures it was all but over. 
 
-![He could kill you with his mind!](https://www.wizards.com/sideboard/images/gpoak04/qf2_2.jpg "He could kill you with his mind!")
+![He could kill you with his mind!](https://i.ormos.uk/02/f8/02f8cd6ddf33da9a8832fccb0cda2f3ecd541f9b2510f5c313094d7e625b4920.jpg "He could kill you with his mind!")
 
 Ben Shattered a Pewter Golem and machinated for four cards but he could not survive another turn.
 

@@ -284,7 +284,7 @@ Sort by:
 
 60 Cards 
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fugitive+Wizard)
+![](https://i.ormos.uk/92/6e/926e65975e246cda65b9d37dd996675d305115352fef14d0961b49ad73304ab7.jpg)
 
 [Deal Another Hand](https://web.archive.org/web/20140709000000/http://magic.wizards.com/en)
 
@@ -293,7 +293,7 @@ Sort by:
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Into+the+Void)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Roaring+Primadox)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peel+from+Reality)
+*   ![](https://i.ormos.uk/e9/d8/e9d8c6a2d2c05235c65ad9f16b3845f7fc20d6d3e18d9be604684f2420959dee.jpg)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Satyr+Wayfinder)
 
 ![](http://media.wizards.com/images/magic/daily/arcana/1asldfuy9_EN_MTGM15_IntrPk_03_01.png)

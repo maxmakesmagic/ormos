@@ -227,7 +227,7 @@ The Netherlands' Frank Karsten has been successful in two trips to Japan this se
 **What was your reaction to the Hall of Fame Induction Ceremony?**  
  I like the concept, because it gives the game a nice legacy. I hope I will be voted in the Hall of Fame at some point.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/top8_nakamura.jpg)*Shuhei Nakamura* 
+![](https://i.ormos.uk/70/ba/70babc87d8a58848b5b2f20fac19ec6ee3fa0a2bca1e0d7faf1cf6e957c0fede.jpg)*Shuhei Nakamura* 
 
 ### Shuhei Nakamura
 
@@ -265,7 +265,7 @@ Japan's Shuhei Nakamura started his year out with a Top 8 in Columbus and could 
 **What was your reaction to the Hall of Fame Induction Ceremony?**  
  It is unbelievable!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/top8_coimbra.jpg)*Andre Coimbra* 
+![](https://i.ormos.uk/66/8a/668a6b0e860ab5ec245f523555814b6c802e0e903dcd1818f2487efe4a5261d9.jpg)*Andre Coimbra* 
 
 ### Andre Coimbra
 
@@ -305,7 +305,7 @@ Andre Coimbra was also a member of the Portuguese National team like Marcio. The
 **What was your reaction to the Hall of Fame Induction Ceremony?**  
  I think it is great.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/top8_asahara.jpg)*Akira Asahara* 
+![](https://i.ormos.uk/f8/80/f880eb61d9dfca9888aad9d5f75b35af676cb2e4ac074b391daaae9b9cf1a1c3.jpg)*Akira Asahara* 
 
 ### Akira Asahara
 

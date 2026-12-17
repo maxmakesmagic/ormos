@@ -98,7 +98,7 @@ Hot off a Top 16 finish at Pro Tour – Chicago last weekend, Hisaya Tanaka is l
 
 The two matched manlands. Tanaka brought out Treetop Village and Sasanuma answered with Faerie Conclave. Tanaka followed up with Living Wish, and settled on Wasteland after considering Dust Bowl and Gigapede. He Wasted the Conclave on the following turn, while Sasanuma dug for land. He found Shivan Reef only to see Tanaka pull Dust Bowl.
 
-![](http://www.wizards.com/sideboard/images/gphir03/a992.jpg)
+![](https://i.ormos.uk/51/ff/51fff5ef2f4e7662169307e2fb68d46a3d9b4aacf53b3d0bfdbf932da76205b0.jpg)
 
 Two turns passed while Sasanuma went through Accumulated Knowledge and Brainstorm, trying to draw out of his predicament. Tanaka cycled Krosan Tusker to keep himself in land. He continued to hit with his Treetop Village. Finally Sasanuma started to hit basic lands. Tanaka Tutored up a Cabal Therapy, hoping to shut down a quick win. He aimed for Erratic Explosion and hit, but saw a hand of counters, Fact or Fiction, Draco and Intuition. He hit for three more and flashed back his Therapy, earning a Memory Lapse.
 

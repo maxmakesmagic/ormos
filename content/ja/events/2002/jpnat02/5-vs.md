@@ -368,7 +368,7 @@ Masters 2 年連続準優勝チーム Punzer Hunter のメンバー百瀬和之�
 
 対する木元健児は北海道予選 1 位で抜けた北の強豪、相性的には木元若干有利に見えるが果たしてどうなるだろうか。
 
-![](http://www.wizards.com/sideboard/images/jpnat02/967.jpg)
+![](https://i.ormos.uk/83/e6/83e6b770ebabe2f3894bda30ea39ca9b9da80d6d19d3706ce6280a4f7196743a.jpg)
 
 ### Game 1
 
@@ -380,7 +380,7 @@ Masters 2 年連続準優勝チーム Punzer Hunter のメンバー百瀬和之�
 
 勝負は淡々と進んで行った、 2 ターン目に出た木元の《夜景学院の使い魔/Nightscape Familiar》がなんと 14 回殴って後は《影魔道士の浸透者/Shadowmage Infiltrator》で 2 まで削って《激動/Upheaval》後の《サイカトグ/Psychatog》でゲームセット。
 
-![](http://www.wizards.com/sideboard/images/jpnat02/966.jpg)
+![](https://i.ormos.uk/20/50/2050a79e2173db6d1b1a0dfe94cf98a62813c3307396460bc36219ddb491a4d0.jpg)
 
 14 回殴られている間に百瀬は《極楽鳥/Birds of Paradise》と土地しか引かなかったのだ。
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 In our coverage, you mostly get to read about the well-known players, the Luis Scott-Vargas and Paulo Vitor Damo da Rosa level players of the world, the previous Pro Tour and Grand Prix champions, the Hall of Famers, the pros. However, there are more than a hundred people in attendance this weekend for whom this is their very first outing on the Pro Tour. Here are a couple of their stories.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/perez.jpg)
+![](https://i.ormos.uk/50/48/5048605c0d1941eb702a0cb74fa14e345a8fb729ec9838bcc9f18049325ac257.jpg)
 
   
 *Raymond Perez Jr.*

@@ -63,7 +63,7 @@ render_recovery:
 
 Yong Han Choo was fairly unknown prior to PT–Hollywood where he had outperformed all previous Singaporean finishes with a quarterfinals berth. Martin Juza had Level 8 locked for next year and was one of a few players who could capture the Player of the Year title with a high finish this weekend. Both players battled with the [Prismatic Omen](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Omen)–fueled [Scapeshift](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r4_choo_juza.jpg)  
+![](https://i.ormos.uk/19/32/193209dc57cc519ba131bae601084e493b5fffa5c05062c897efba3b98a0baaa.jpg)  
 *Yong Han Choo and Martin Juza play out a fast and furious mirror match.*
 
 **Game 1**

@@ -111,7 +111,7 @@ The Head Designer (or really any designer), on the other hand, is trying to find
 
 The classic example of this story is from the design of the card [Door to Nothingness](https://web.archive.org/web/20100621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness) from *Fifth Dawn*.
 
-![Door to Nothingness](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Door+to+Nothingness)
+![Door to Nothingness](https://i.ormos.uk/8c/e4/8ce442f53ea1faebf6ff4ed9406853943aeb2c857c43180eb386b55b85862ed1.jpg)
 
   
 

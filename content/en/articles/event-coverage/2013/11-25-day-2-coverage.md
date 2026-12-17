@@ -65,7 +65,7 @@ His opponent, Arizonan Richard Kandela, was looking to halt Anderson's advance w
 
 Kandela led off with [Soldier of the Pantheon](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon) early, and a [Mutavault](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) in play on the second turn. Anderon's first creature was [Pack Rat](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), but [Chained to the Rocks](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) from Kandela disposed of the two mana creature, and [Mutavault](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) attacked in with [Soldier of the Pantheon](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon). Another attack with the land and creature elicited a [Mutavault](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) activation from Anderson, but [Boros Charm](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm) kept Kandela's creatures alive and left Anderson down a land. The follow-up [Nightveil Specter](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) was also [Chained to the Rocks](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/r10_anderson.jpg)
+![](https://i.ormos.uk/d0/a1/d0a1a4639f951611e8becdc2246ca10a50b941d9ca3860eb5942855650d77052.jpg)
 
 *Todd Anderson*
 
@@ -79,7 +79,7 @@ Kandela cast [Imposing Sovereign](https://web.archive.org/web/20131125000000/ht
 
 ...until Anderson sent in his team. Kandela quickly blocked with his indestructible creatures on the ground, and with [Imposing Sovereign](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imposing+Sovereign) in play, Anderson had dropped his shields.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/r10_kandela.jpg)
+![](https://i.ormos.uk/c9/32/c932dd7b9f1007d079cc82d93fe50e1db8931f2e0ef6e43017cfb3f227cdfaa7.jpg)
 
 *Richard Kandela*
 
@@ -113,7 +113,7 @@ Rietzl won the die roll and led things off with a [Thoughtseize](https://web.ar
 
 A flurry of [Thoughtseize](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s left both players with very little action in the early turns of the game. Anderson found a [Pack Rat](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) and knew it would go unanswered if Rietzl hadn't drawn a spot removal spell the turn before. He cast it and smiled and he quietly chanted, "Brick, brick, brick."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/abqanderson.jpg)
+![](https://i.ormos.uk/38/44/3844a178f5b13b3eb76bb76909f7e98b9122ed3e93d659d378e018f3e2564277.jpg)
 
 *Todd Anderson*
 
@@ -133,7 +133,7 @@ There was a bit of fumbling between the first and second game. Anderson accident
 
 Both players laughed.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/abqrietzl.jpg)
+![](https://i.ormos.uk/f8/66/f8660a0838915ea661148c0ce06cff5857f976fdf38d4619c291f296dbc090be.jpg)
 
 *Paul Rietzl*
 
@@ -169,7 +169,7 @@ Paul Rietzl is the last remaining undefeated player at Grand Prix Albuquerque.
 
 128 players had a strong enough record at the end of Day One to be invited back for the second day of competition. What are these Day Two competitors playing? We've crunched the numbers and have the answer for you below.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/day2breakdownchart.jpg)
+![](https://i.ormos.uk/10/1f/101fbae922072fa14ffd6f1ea46da0e0bfdbc54d2d961e7e5ee612f18f601ac7.jpg)
 
  
 
@@ -487,7 +487,7 @@ While shuffling up, both players talked lamented their real world responsibiliti
 
 Samuel Pardee got off to a nice start with a pair of [Cloudfin Raptor](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor) into [Frostburn Weird](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird). Ben Lundquist was prepared for the race and the players started trading hits with one another as the game progressed.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/abq2lundquist.jpg)
+![](https://i.ormos.uk/32/15/32150a007d7bcfc3c22c9f6836285d2a18c0de31cbc96b827b59bf0ca641bf67.jpg)
 
 *Ben Lundquist*
 
@@ -499,7 +499,7 @@ Lundquist led things off with a [Soldier of the Pantheon](https://web.archive.o
 
 Pardee telegraphed [Rapid Hybridization](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rapid+Hybridization) a bit and chose to cast [Nightveil Specter](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter), making his God into a creature while still leaving mana open for his one mana instant.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/abq2pardee.jpg)
+![](https://i.ormos.uk/cc/c8/ccc8fb69c84014659f26391e2ff55d1c4474882ca400aa391e2b417eb2c1882c.jpg)
 
 *Samuel Pardee*
 
@@ -517,7 +517,7 @@ Samuel Pardee defeats Ben Lundquist in two games!
 
 One week after Pro Tour *Theros*, hordes of *Magic* players showed up in Louisville, Kentucky to try their hand at Grand Prix level *Theros* Standard. After fifteen rounds of swiss, there was a clear dominant deck. Mono-Black Devotion made up half of the Top 8 and eventually won the event in the hands of Brian Braun-Duin.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/backinblack.jpg)
+![](https://i.ormos.uk/15/4d/154da7f5642440a544cabedaffc45947ad959dd530d8867fc32debb0979c642c.jpg)
 
 <section class="archive-deck" data-deck id="brian_braun-duins_mono-black_devotion">
 <h2>Brian Braun-Duin's Mono-Black Devotion</h2>
@@ -616,7 +616,7 @@ Sperling thought for a moment, and then nodded. The two got underway.
 
 Sperling led with first turn [Thoughtseize](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) discarding [Ultimate Price](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) into second-turn [Pack Rat](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat). Rietzl had a third-turn [Nightveil Specter](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) which caused Sperling to pause, who debated on making a token or simply killing the 2/3. Instead he opted to make no tokens, preserving his hand of spells as he stalled on three lands. He met Specter with Specter, while Rietzl cast [Desecration Demon](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/r15_rietzl.jpg)
+![](https://i.ormos.uk/65/be/65be718b70a94624b22ab2ad93a11fe9d4772e7c9426a2c225c00e9220ca51bb.jpg)
 
 *Paul Rietzl*
 
@@ -628,7 +628,7 @@ Sperling drew his fifth land, but his Gray Merchant was diminished. He went to c
 
 Unfortunately for him, 1 was not 0, and Rietzl's counterattack locked up the first game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/r15_sperling.jpg)
+![](https://i.ormos.uk/a4/1b/a41b5c85317a7fdadf6037856a7da89597019e507e7e5881bacb274c5255e798.jpg)
 
 *Matt Sperling*
 

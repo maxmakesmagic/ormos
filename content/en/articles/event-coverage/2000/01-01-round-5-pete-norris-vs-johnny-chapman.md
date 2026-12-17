@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a959.jpg)*Pete Norris*
+![](https://i.ormos.uk/0d/d1/0dd1ac829873f89a43c846c3002e1b37d77b7aa3f8f5a56852f665ec4d54fe95.jpg)*Pete Norris*
 
 Both players sat down and began the match with friendly banter, with Pete taking the opportunity to point out to Johnny the difference between heads and tails so they could determine who would play first.
 
@@ -67,7 +67,7 @@ Sideboarding included 2 Crimson Acolyte, Captain's Maneuver and Jilt from Pete a
 
 Johnny chose to play first and thought for a long time about whether he should keep his hand or not, looking up to the sky and mentally doing the math. He finally decided to keep, as did Pete. Pete laughed as his first plays were three Shivan Reefs and Island while Johnny was already attacking with Spectral Lynx. Vindicate forced Pete into an even more painful situation by removing his Island. Pete finally decided to get rid of the cat by blocking it with a Galina's Knight, using Urza's Rage to force a second regeneration and then on his turn killing it with Prophetic Bolt. Johnny exclaimed at the amount of effort it took to get rid of his Lynx, but had more monsters in reserve and started attacking with them too, significantly Shivan Zombie.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a958.jpg)*Johnny Chapman*
+![](https://i.ormos.uk/be/e5/bee5b4a48370560357b2aa7de7f68c3edfdd4345d34fce976f8dc322c1f55997.jpg)*Johnny Chapman*
 
 Again the game went into a period of creatures being played and quickly removed by cheap removal but Pete could not get rid of the Shivan Zombie no matter how hard he tried. Pete had another Lightning Angel but both players knew that by itself it wasn't going to be enough to stop the protection from white Zombie.
 

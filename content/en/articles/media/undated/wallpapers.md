@@ -157,7 +157,7 @@ Title
 
     By Chris Rallis
 
-    [2560x1600](https://magic.wizards.com/sites/mtg/files/images/wallpaper/Teferi-Hero-of-Dominaria_DAR_2560x1600_Wallpaper.jpg)
+    [2560x1600](https://i.ormos.uk/61/04/6104d68abbb079f99016f8b2ce8f9350588c9608bebe3368b35a71f0bc3a4943.jpg)
 
     [1920x1080](https://magic.wizards.com/sites/mtg/files/images/wallpaper/Teferi-Hero-of-Dominaria_DAR_1920x1080_Wallpaper.jpg)
 

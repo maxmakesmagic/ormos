@@ -37,7 +37,7 @@ archive_source:
   sha256: dc789dc84f78fd040b94470d68a6d2cd430c6d5126a8f428e85b47d3ac895aac
 render_recovery: []
 ---
-![](http://www.wizards.com/grandprix/images/NEW_GP.jpg)
+![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
 Players or teams with high ratings or a specific Pro Tour Players Club level can earn byes for Grand Prix tournaments. Players can earn one-, two-, or three-round byes for individual-format Grand Prix tournaments. Teams can earn one- or two-round byes for Two-Headed Giant format Grand Prix tournaments. Byes are not cumulative within a given Grand Prix tournament or throughout the tournament season. Byes may not be passed down for any reason and are not transferable. Byes may not be deferred from one Grand Prix tournament to another and must be earned each time. Players who accumulate multiple byes to a Grand Prix tournament receive only the bye for the greatest number of rounds.
 

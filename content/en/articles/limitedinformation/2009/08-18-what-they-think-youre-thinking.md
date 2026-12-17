@@ -100,7 +100,7 @@ If, however, you know that your opponent is seriously backpedaling, you want to 
 
 This might mean that you want to make plays that will kill your opponent as quickly as possible. Sure a [Shivan Dragon](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) is better than a [Runeclaw Bear](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear), but if you have two [Runeclaw Bear](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear)s, your opponent has said [Shivan Dragon](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) as a lone blocker and is on a mere 2 life, then it doesn't matter how much better the Dragon is than your vanilla 2/2. Barring a trick, your opponent is still going to die on your attack.
 
-![](http://wizards.com//mtg/images/daily/li/li52_shivanAndFriends.jpg)  
+![](https://i.ormos.uk/94/ba/94bae3fda9ba2b28fde219ba07fcec79c5e2432803d69de16852f98c7aadf57a.jpg)  
 
 Or it might mean that you can afford to make very conservative plays that allow you to play around [Earthquake](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthquake), [Overrun](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun), and [Harm's Way](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harm%27s+Way), all while putting your opponent on a three turn clock.
 
@@ -120,7 +120,7 @@ Time to Get Our Hands Greasy
 
 You're playing a game of ***Magic** 2010* Limited. It's your turn, and you are at 20 life.
 
-![](http://wizards.com//mtg/images/daily/li/li51_gameState.jpg)  
+![](https://i.ormos.uk/52/a6/52a6f6625683019c4aa81021b51fdd1efb2189f5c161ec100cf18c9fa7ab4fc6.jpg)  
 
 **Your board:**  
 [Plains](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Plains](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Plains](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Plains](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Forest](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Forest](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Swamp](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) (all untapped)  
@@ -138,7 +138,7 @@ Your opponent is on 2 life. What do you do?
 
 This is a fairly straightforward situation. If you attack with all three of your creatures, your opponent has to chump-block two of them and then block the third with [Inferno Elemental](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Elemental).
 
-![](http://wizards.com//mtg/images/daily/li/li52_3Cards1.jpg)  
+![](https://i.ormos.uk/fc/22/fc2240d00f071f829a62aa5ae4930183ff2738dd5bdff31d7c1dc5e7bba1d09c.jpg)  
 
 If your opponent blocks your 3/4 [Rhox Pikemaster](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Pikemaster) with [Inferno Elemental](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Elemental), then a [Divine Verdict](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Verdict) will kill the 4/4 at no cost to you and, barring two [Pyroclasm](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)s, a [Bogardan Hellkite](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite) or [Howl of the Night Pack](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howl+of+the+Night+Pack), you will almost certainly win on the next turn as you will have three creatures to your opponent's zero with only one card in hand.
 
@@ -224,7 +224,7 @@ Your opponent is on 20 life. What do you do?
 
 On a comfy 20 life, your opponent can play around anything he or she wants to on this turn, including [Giant Growth](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth), [Divine Verdict](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Verdict), and to some extent even cards like [Planar Cleansing](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Cleansing), [Overrun](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun), and [Harm's Way](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harm%27s+Way). If you attacked with all three of your creatures, it is reasonably likely\* that your opponent would block your [Undead Slayer](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Slayer) with [Inferno Elemental](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Elemental) and take 5 damage. That is the block that best plays around the common tricks [Glorious Charge](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Charge), [Giant Growth](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) and [Divine Verdict](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Verdict).
 
-![](http://wizards.com//mtg/images/daily/li/li52_3Cards2.jpg)  
+![](https://i.ormos.uk/65/3e/653e6c1ef9abb2ade26ba0a770bc03154cc99bc872bd54cae11303b7eb45e012.jpg)  
 
 \* (The likelihood of these blocks could change if your opponent has some sort of knowledge that isn't clear through this snapshot of the game state. This might be a result of previous spells cast or knowledge of your deck from previous games.)
 
@@ -240,7 +240,7 @@ Seeing as I'm probably going to end up [Divine Verdict](https://web.archive.org/
 
 I Think I Know What You Think I'm Thinking
 
-![](http://wizards.com//mtg/images/daily/li/li52_telepathy.jpg)
+![](https://i.ormos.uk/3f/c1/3fc1dba33d926de88e5afab85570047eaa7f1883c2e5199b014262c367d816f3.jpg)
 
 Even though the answers are the same for all the questions when your opponent is on a single-digit life total, the ways that the solutions are derived are different.
 
@@ -312,7 +312,7 @@ Your are playing in Game 1, Round 1 of an M10 draft with the following deck:
 
 You are on the play, and you draw the following hand:
 
-![](http://wizards.com//mtg/images/daily/li/li52_hand.jpg)  
+![](https://i.ormos.uk/30/c9/30c9f16347cf81284287db9db283eee5b44b5f57d59b58ccf19e25de9fa7709a.jpg)  
 
 [Mountain](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)  
 [Swamp](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)  

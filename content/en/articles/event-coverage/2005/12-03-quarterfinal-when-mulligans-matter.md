@@ -46,7 +46,7 @@ render_recovery: []
 ---
 It's Sunday at Worlds, and that means time for single-elimination matches, best-of-five style. André Coimbra is playing in his first Pro Tour ever, but he's coming off what had to have been a very frustrating Saturday, where his Portuguese national team started off in second place but lost all four rounds of Team Rochester draft. Coimbra is playing a homebrew blue-black-green aggro-control deck that uses [Birds](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds) and Elves to power out Specters and [Dimir Cutpurse](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Cutpurse)s, with removal and countermagic to bring it home.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/qf_kajicoimbra.jpg)*Kaji and Coimbra were both new to the Top 8 stage.*
+![](https://i.ormos.uk/34/59/3459b754b24212361c9b54e112fd3ad524cba0b4cf2582a0ba051feb1e3122fd.jpg)*Kaji and Coimbra were both new to the Top 8 stage.*
 
 His opponent is Tomohiro Kaji, one of four Japanese players dreaming of a possible Japanese sweep of the Team, Player of the Year, and World Champion titles. Kaji was one of the four players [to go undefeated](/en/articles/event-coverage/2005/11-30-decklists-the-6-0-standard-decks) during the Standard portion of the event, playing the aggressive Japanese green-white [Glare of Subdual](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual) deck. His opponent only went 3-3 in the Standard day of competition, but he has faced Kaji's deck once before, in the hands of Morita, where Coimbra was able to take the match 2-1.
 
@@ -80,7 +80,7 @@ He thought about this one a bit, then threw it back. [Peek](https://web.archive.
 
 This one got thrown back after more agonizing. Once he declared the mulligan he peeled back the top card of his deck, revealing a [Watery Grave](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watery+Grave).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/qf_coimbra.jpg)*Coimbra destroyed Kaji in Game 2.*
+![](https://i.ormos.uk/71/f6/71f6cc6ea0e8fd141da2b31e0a32d36b8f3e077029bc3df0134bd67fe7422a51.jpg)*Coimbra destroyed Kaji in Game 2.*
 
 Though he was clearly frustrated, this is the part where everything started going right. First off, Kaji took a mulligan as well. Then, Coimbra destroyed his opponent with the following sequence of plays.
 
@@ -105,7 +105,7 @@ For this one Coimbra's deck gain offered a poor opening seven:
 
 Again he spent time thinking about keeping. This time at least he had spells he could cast, but it was a slowish draw with no acceleration so he sent it back. The hand he got back allowed a turn-two Specter, while his opponent (on the play) had turn-two [Selesnya Sanctuary](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sanctuary). Kaji had a very disappointing third turn, just playing [Wood Elves](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) and fetching up a [Temple Garden](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden). [Hypnotic Specter](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter) came over, dropping a Glare from Kaji's hand. A Cutpurse and [Elves of Deep Shadow](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elves+of+Deep+Shadow) joined the team. But, Kaji was now at the critical four-mana point. Did he have another Glare? What about an Arashi? Nope, it turned out to be a [Loxodon Hierarch](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch), meaning the Specter would be hitting at least once more.
 
-![Glare of Subdual](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glare+of+Subdual)
+![Glare of Subdual](https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg)
 
 This time the Specter sent a [Seed Spark](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seed+Spark) to Kaji's graveyard, and at this point I think Coimbra made a misplay. Sitting on a hand Specter No. 2 and nothing but more lands, he thought about it a while and then just passed the turn.
 
@@ -121,7 +121,7 @@ Kaji 2, Coimbra 1
 
 This one too began with a troubling draw for Coimbra.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/qf_kaji.jpg)*Kaji continued Japan's amazing weekend by making the semifinals.*
+![](https://i.ormos.uk/64/e3/64e3a3f4a9b0905b48906e53bc28964f519ce589f0fc0c65565a5f6e391812ec.jpg)*Kaji continued Japan's amazing weekend by making the semifinals.*
 
  
 

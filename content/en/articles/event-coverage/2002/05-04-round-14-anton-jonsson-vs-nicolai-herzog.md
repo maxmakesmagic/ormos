@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnice02/a738.jpg)
+![](https://i.ormos.uk/0f/e0/0fe021ec7182820185324fb20783c876c4516b143dbd2534a815fd66f7ce6e98.jpg)
 
 The final round threw up an all-Scandinavian clash. At stake is one of the remaining places in the Top 8. Jonsson in a Swedish player who broke out with a Top 8 appearance a Pro Tour New Orleans. Nicolai Herzog is a former European Champion who was part of the Norwegian national team that finished runner-up to USA last year.
 

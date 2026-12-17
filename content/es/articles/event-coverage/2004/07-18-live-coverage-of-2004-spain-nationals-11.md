@@ -44,7 +44,7 @@ archive_source:
   sha256: 60844196274a66ab2b38f2ea68a48a5594db3af64138e3299ffb9628e52ab1b7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/spnat04/dr2_1.jpg)
+![](https://i.ormos.uk/89/a4/89a408c9a6a38354f5bf5153a5e25a113aea50c11755bdb72b12e5353d6028da.jpg)
 
 Primer sobre de *Mirrodin*; Ferran elige [Thoughtcast](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) sobre Fangren hunter, Soul nova, Lightning greaves y Vúlshok berserker. Esta elección denota una clara predilección por unos colores y desprecio hacia otros, ya que el hunter és claramente superior en cuanto a power level. De todos modos manda una clara señal a su vecino de que el verde va a circular sin problemas.
 

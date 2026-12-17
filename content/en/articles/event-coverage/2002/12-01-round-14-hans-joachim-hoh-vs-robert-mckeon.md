@@ -44,7 +44,7 @@ archive_source:
   sha256: c5a0234713a5a90aa4c598e02a1e5bca97e43700734d4f027d62a22eca647c8a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a898.jpg)
+![](https://i.ormos.uk/cc/b8/ccb81a63470e987fa82f057a4e63e0d7e68971c799160b334e1a53de08eb8477.jpg)
 
 Hans-Joachim Höh is a German player with a previous best of a 32nd finish at GP Antwerp. He's also been on the tour a couple of times without much success. Rob McKeon is an experienced Irish player who's played on the tour a lot but without finding much success. With 31 pts each both are just two wins away from the top 8.
 
@@ -58,7 +58,7 @@ McKeon cast [Living Wish](https://web.archive.org/web/20021201000000/https://gat
 
 "Maybe I should have looked at the new set" – McKeon.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a900.jpg)
+![](https://i.ormos.uk/f2/b7/f2b7a64a466a5ec02890721734cc96a9a57fea831a86e4d2d47fd09841a5bfb1.jpg)
 
 A bit fazed McKeon cast Cloud of Fairies to try and soak up the extra mana but tapped too many and mana-burned anyway.
 
@@ -72,7 +72,7 @@ McKeon went first and had to mulligan. He managed a quick turn 1 [Birds of Parad
 
 Höh opened with a [Ramosian Sergeant](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramosian+Sergeant) and then a [Seal of Cleansing](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Cleansing) to make things awkward for the Irishman. A [Whipcorder](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipcorder) was added to the assault.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a899.jpg)
+![](https://i.ormos.uk/7a/db/7adb263d9f1827856cc59928520b819dd7bdb5dd1243cd6e4410a6fc1fcb24fc.jpg)
 
 McKeon [Intuition](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)ed end of turn, fetching a [Cavern Harpy](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Harpy). He then complicated things for the German by casting a [Pernicious Deed](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed).
 

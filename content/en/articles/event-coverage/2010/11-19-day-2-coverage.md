@@ -148,7 +148,7 @@ render_recovery:
 
     *by Bill Stark*
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm11landriz.jpg"></div>&#10;&#10;			<div><i>Erik Landriz</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/59/10/59103132f728d1c938fef05225732aa44420950eb65993255e3bcbb6812fef7b.jpg"></div>&#10;&#10;			<div><i>Erik Landriz</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 The newest Pro Tour champion, Paul Rietzl managed to cap an incredible professional comeback at Pro Tour-Amsterdam by taking down the title of champion. At Grand Prix—Nashville he worked to shore up his points total in the Player of the Year race, one of few players who could potentially catch up to Brad Nelson, the current leader. His opponent in the eleventh round of competition? Erik Landriz, who had yet to drop a match on the weekend.
 
@@ -168,7 +168,7 @@ In a dance that saw both players mirroring one another, Paul cast an [Argentum A
 
 **Erik Landriz 1, Paul Rietzl 1**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm11rietzl.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/35/a5/35a558f0f370465b5f4861c8dbc76dcd28a75b9f8871e62afecf6a9cf81ac7c4.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 [Origin Spellbomb](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Origin+Spellbomb) again led the way for Paul Rietzl in the final battle, being joined a turn later by [Gold Myr](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr). [Myr Galvanizer](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Galvanizer) for Paul allowed him to transform his 1/1 Myr into a 2/2, and he sent it crashing to the red zone against [Embersmith](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embersmith) from Erik. Landriz wasn't willing to trade although he did have a [Galvanic Blast](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) on his turn to kill the Galvanizer, attacking for 2 with his 2/1 'Smith.
 
@@ -197,7 +197,7 @@ The fourth pick saw little for Paul from red and white, but did have a [Volition
 
 Cutting seemed the answer as he rounded out the first booster with [Bladed Pinions](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladed+Pinions), [Flameborn Hellion](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameborn+Hellion), [Seize the Initiative](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seize+the+Initiative), and [Goblin Gaveleer](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Gaveleer). With 45 seconds on the clock to review his stack, Paul shifted the cards according to mana curve. He looked to be drafting an aggressive red and white deck, but would he stick with that plan?
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/blog4rietzl.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/42/9d/429d00cd732dbcf417f9f26d43aaceb5d37d0ca2c543239876525b919fd7a0bf.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Rietzl opened the second pack to reveal a [Galvanic Blast](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) and [Contagion Clasp](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp) staring back at him. The Blast was on-color, but he didn't have a whole lot of artifacts to super-size it. Taking the full time once more, Paul finally decided to take the [Contagion Clasp](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp). His next pick, however, was [Turn to Slag](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+to+Slag) without much else to consider.
 
@@ -285,7 +285,7 @@ Was it enough for Paul to work towards adding to his Player of the Year points t
 
     *by Marc Calderaro*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm12ross.jpg)
+![](https://i.ormos.uk/49/84/49840f66ae8b05547a1f9b73c3fa2ae90ff6bbb1081466e386339483690ca7c0.jpg)
 
 *Tom Ross*
 
@@ -318,7 +318,7 @@ They discussed whether Ross could've poisoned Juza to death, and I agree it was 
 
 **Game 2**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm12juza.jpg)
+![](https://i.ormos.uk/7a/3d/7a3d3407c68a785e118e5f53aeab098bc1887291988355e24d4b8afbbabff068.jpg)
 
 *Martin Juza*
 
@@ -358,7 +358,7 @@ He just shrugged, turned everything sideways and said, "I lose; it's not enough.
 
     *by Bill Stark*
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm13lax.jpg"></div>&#10;&#10;			<div><i>Ari Lax</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/cb/11/cb11b9a160868ff48e6aece36a0e2e1c9f1a6e4373adb1be3831721c00007a55.jpg"></div>&#10;&#10;			<div><i>Ari Lax</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 1
 
@@ -390,7 +390,7 @@ Lax did! He found a second source of green mana that enabled him to cast [Slice 
 
 **Gerard Fabiano 1, Ari Lax 1**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm13fabiano.jpg"></div>&#10;&#10;			<div><i>Gerard Fabiano</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/d0/c5/d0c52498ca8edc32fc4e3090c62944ea120f16993e6911614a2260dd9222593b.jpg"></div>&#10;&#10;			<div><i>Gerard Fabiano</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 3
 
@@ -413,7 +413,7 @@ Continuing to press his advantage, Gerard sent a big attack in the following tur
 
     *by Marc Calderaro*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/featurenoland.jpg)
+![](https://i.ormos.uk/41/9c/419cf8ce4b4a8e9a89754381bbc86f9321534add2d580dc76aa15cd6b3954e9d.jpg)
 
 "[Molten-Tail Masticore](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten-Tail+Masticore), no doubt." The answer to his favorite Scars of Mirrodin card came like lightning. "It might be part nostalgia, but it's awesome." And that's the kind of guy, Grand Prix—Nashville's tournament organizer Donnie Noland is; he cut his teeth in the early days of *Magic* and knows what's what, and he uses that to spot what's up-and-coming. Noland, the player-turned-store-owner-to-tournament-organizer-turned-player, has been a part of the scene for a long time, qualifying for his first Pro Tour back in 1998, and he's since solidified his role as a community organizer (Obama would be proud), store owner, and just about the best TO in these parts.
 
@@ -437,7 +437,7 @@ Noland goes back a long way in the *Magic* community, in fact he jokes to Pete H
 
     *by Marc Calderaro*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm14ericfroehlich.jpg)
+![](https://i.ormos.uk/f3/10/f310db67185381c5043203abab51df92f63ad95d6f33bfb98c9ae62a54e6a657.jpg)
 
 *Eric Froehlich*
 
@@ -453,7 +453,7 @@ Jarvis Yu 0 – 1 Eric Froehlich
 
 ### Game 2
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm14jarvisyu.jpg)
+![](https://i.ormos.uk/7d/24/7d243fd80bd38dc34a98142341da308ddc34a11a328e1b9958f4b11d45c77fd7.jpg)
 
 *Jarvis Yu*
 
@@ -490,87 +490,87 @@ Jarvis Yu 2 – 1 Eric Froehlich
 
 I woke up late this morning. So late, in fact, I ironed my pants while wearing them. Luckily, my hotel room in the Gaylord Opryland is attached to the Convention Center, so how hard could it be to get there? I wouldn't get lost, right? I mean it couldn't be that big. Well, this morning I learned the hard way just how expansive this place really is.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/tree%20and%20wreath.jpg"></div>&#10;&#10;			<div><i>So I stepped outside, and saw this place had totally skipped Thanksgiving; it was so big it created some sort of Time Warp</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3b/5a/3b5ab29b9ebb1c9424fe5f304e649d0bb162a0a3ccf31fb887d90a82e76c9fe3.jpg"></div>&#10;&#10;			<div><i>So I stepped outside, and saw this place had totally skipped Thanksgiving; it was so big it created some sort of Time Warp</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/mrs%20claus.jpg"></div>&#10;&#10;			<div><i>Excuse me, Miss, maybe you can help me out?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/9a/bc/9abcd2c100e9d37fc3778c038b89d8b0772a30576cf9588d46eeb693d563edc1.jpg"></div>&#10;&#10;			<div><i>Excuse me, Miss, maybe you can help me out?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/small%20map.jpg"></div>&#10;&#10;			<div><i>A map, you say?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/0c/8f/0c8ffb8166ecbc19705fc1ca4fb3dbb54e28a4226df1485d69aa9af9a5840474.jpg"></div>&#10;&#10;			<div><i>A map, you say?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/bigger%20map.jpg"></div>&#10;&#10;			<div><i>That's not enough; I need a bigger one, please.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/5f/bf/5fbf7ebc8f20e3f91255a23189e92b3824328a082408a92c3c05993c22b5ccbf.jpg"></div>&#10;&#10;			<div><i>That's not enough; I need a bigger one, please.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/big%20expanse.jpg"></div>&#10;&#10;			<div><i>Ok... it looks like if I turn left here, I should be good, right?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/42/75/4275e14222316f708984cb462aa2f7f7ab4ea95f8337211e3d26a2530810f9b1.jpg"></div>&#10;&#10;			<div><i>Ok... it looks like if I turn left here, I should be good, right?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/skywalk.jpg"></div>&#10;&#10;			<div><i>Uh, that's not it. How about this way?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/68/86/68866530aee0c69d6dcb81481c84af060d350e7f86cca73b817de44281d98b92.jpg"></div>&#10;&#10;			<div><i>Uh, that's not it. How about this way?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/sam%20black%20pouty%20model.jpg"></div>&#10;&#10;			<div><i>Don't give me that pouting-model look, Sam Black, I'll get there.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ee/f8/eef8615bde2df75d64fe3987e888469a12aad78b7ac9c99650a60685805287e2.jpg"></div>&#10;&#10;			<div><i>Don't give me that pouting-model look, Sam Black, I'll get there.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/i%27m%20dead.jpg"></div>&#10;&#10;			<div><i>My boss is going to kill me.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/0a/c8/0ac8033bdd8bb5b1f9cb31a80e9682306307c19d8f143c60b277afda6d4bdf37.jpg"></div>&#10;&#10;			<div><i>My boss is going to kill me.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/zebra.jpg"></div>&#10;&#10;			<div><i>Can you help me, Flying-Zebra-who's-playing-the-Guitar?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/07/94/0794e24a4d73384fc28d194bd16c2e030ba4bcb45405d00e9e6552618d88d6d0.jpg"></div>&#10;&#10;			<div><i>Can you help me, Flying-Zebra-who's-playing-the-Guitar?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/water%20fountain.jpg"></div>&#10;&#10;			<div><i>Find the waterfall? You mean the water fountain, right? There's no way this place has a water fountains and a waterfalls.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/6e/51/6e5159d5790d61f4b076d7aeb1ceaaf8253f6460e9b11f0530f1e3388001fef9.jpg"></div>&#10;&#10;			<div><i>Find the waterfall? You mean the water fountain, right? There's no way this place has a water fountains and a waterfalls.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/spitting%20islands.jpg"></div>&#10;&#10;			<div><i>Well, here's the islands that spit water at each other. Are they from Zendikar?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/4e/2c/4e2ca90de82d0a74d68a7d071348a08766396a8ecac77ac997bdfc540d838fec.jpg"></div>&#10;&#10;			<div><i>Well, here's the islands that spit water at each other. Are they from Zendikar?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/flower%20canopy.jpg"></div>&#10;&#10;			<div><i>And here's a flower canopy. Perhaps the petals will have me gain Shroud from my supervisor.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c3/a8/c3a8fbbd409c0a45103a70efe0662c3e934b742595cd476094699f2d224d6c26.jpg"></div>&#10;&#10;			<div><i>And here's a flower canopy. Perhaps the petals will have me gain Shroud from my supervisor.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/waterfall.jpg"></div>&#10;&#10;			<div><i>There it is! Ok so what did the Zebra say after that? Go past the shopping island and into the convention center. Here's the shopping island.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ca/df/cadfa4daee53f51d58b4f3a00c03f31a51f517c94c0c219aac0d0874685581b7.jpg"></div>&#10;&#10;			<div><i>There it is! Ok so what did the Zebra say after that? Go past the shopping island and into the convention center. Here's the shopping island.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/shopping%20center.jpg"></div>&#10;&#10;			<div><i>And what's the name of this restaurant?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/31/e0/31e0b480ada62336db9da07b46b62969b7aed2cd395f22a95ba7ed032d77a95e.jpg"></div>&#10;&#10;			<div><i>And what's the name of this restaurant?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/stax.jpg"></div>&#10;&#10;			<div><i>Oh, I must be close.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c4/5b/c45b89a76cafb8b5d6221b9571190e122113b33bbc1ca3bd1a7b8e420c58ee6d.jpg"></div>&#10;&#10;			<div><i>Oh, I must be close.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/convention%20far.jpg"></div>&#10;&#10;			<div><i>Here it comes...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/93/d8/93d89f75d46ca27866ae2c182bf2d5ef69816b05dbecfe45cd64d9ad0263755b.jpg"></div>&#10;&#10;			<div><i>Here it comes...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/convention%20close.jpg"></div>&#10;&#10;			<div><i>down the endless hallway...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/27/66/27660eb72eef19e4d829575e56f2dfde64c4a4cd725ec0c18603505252ac9ab4.jpg"></div>&#10;&#10;			<div><i>down the endless hallway...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/almost%20there.jpg"></div>&#10;&#10;			<div><i>that seems to be the doorway to every Magic event...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/31/1b/311ba51d7b46f9c05f7362f800efffab0b0c6c428b05369457f0cbfa636ef536.jpg"></div>&#10;&#10;			<div><i>that seems to be the doorway to every Magic event...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/welcome.jpg"></div>&#10;&#10;			<div><i>And...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/65/e9/65e932d61024f3bf334709013afb8178b6c6fe75c09930ff4ee252237e896f76.jpg"></div>&#10;&#10;			<div><i>And...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/drafting.jpg"></div>&#10;&#10;			<div><i>Phew, and just in time for the draft!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/71/0d/710d7da2d1288a2d8b21dbc88d133cb0e220871291b196b1a081e2309dfef7e8.jpg"></div>&#10;&#10;			<div><i>Phew, and just in time for the draft!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/sam%20black%20pouty%20model.jpg"></div>&#10;&#10;			<div><i>What do you think, pouting-model Sam Black?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ee/f8/eef8615bde2df75d64fe3987e888469a12aad78b7ac9c99650a60685805287e2.jpg"></div>&#10;&#10;			<div><i>What do you think, pouting-model Sam Black?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -587,7 +587,7 @@ Note to my bosses: Everything about this is a work of fiction – except for the
 
     *by Bill Stark*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm15black.jpg)
+![](https://i.ormos.uk/bd/2f/bd2f2ee0d00cc6400edef58b31f8146b6db7b0be561a3f8c21579fd73ed6a847.jpg)
 
 "I'm gonna play first," Conley Woods said as he sat down to square off against former U.S. National Team member Sam Black. The Colorado native needed one win in the final two rounds of battle to lock up a Top 8 slot. That would earn him the Pro Points he needed to level up for the 2011 season, but Sam Black had no interest in helping the cherubic Woods out.
 
@@ -601,7 +601,7 @@ With a chance to catch his breath, Conley began stabilizing. He cast [Sky-Eel Sc
 
 Conley Woods 1, Sam Black 0
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm15woods.jpg)
+![](https://i.ormos.uk/b3/74/b37414046073235eef086149417486637290a0e0252739685778f8485089861a.jpg)
 
 "Your deck's so annoying!" Conley Woods complained to his opponent as they readied for the second game. "I have to use two columns on my life pad to keep track of poison and regular damage!"
 
@@ -638,7 +638,7 @@ With the first booster winding down, Conley took [Darkslick Drake](https://web.a
 
 Looking through his stack of 14 cards, Conley quickly flicked them into the semblance of a deck. He had plenty of blue cards, indicating he was firmly cemented in that color, but his second color remained up for grabs. He looked carefully over the [Shatter](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) he had taken second, and even moved up the [Bloodshot Trainee](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodshot+Trainee) to remind himself he had taken that. Would he be splashing red into the deck?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/draft_conley.jpg)
+![](https://i.ormos.uk/5f/fa/5ffa3fe44e458dc9c2f7fa660fd4af7e8a8f1505e9ea9e6c45d2afbef3a39875.jpg)
 
 The second pack was a doozy for Conley. He opened [Riddlesmith](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riddlesmith) and [Volition Reins](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volition+Reins), giving him two powerful choices right off the bat. He opted to take the enchantment (can you blame him?), then took a [Silver Myr](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr) second over [Neurok Replica](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Replica) and [Sky-Eel School](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky-Eel+School). After passing one in the first pack, Conley quickly nabbed a second chance at [Golem Artisan](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golem+Artisan). For his fourth pick he agonized over [Tumble Magnet](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet), [Darkslick Drake](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkslick+Drake), and [Sky-Eel School](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky-Eel+School) before opting to take the artifact. Humorously, his very next pick was another copy of the Magnet in an otherwise weak pack, meaning Conley had THREE copies of [Tumble Magnet](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet) to bring to battle. Using those to keep his opponent's ground pounders busy while Conley himself took to the skies was certainly a reasonable strategy.
 
@@ -725,7 +725,7 @@ Both of these east coasters are amateurs, but they aren't newbies to the Feature
 
 ### Game 1
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm16ferrando.jpg)
+![](https://i.ormos.uk/79/c7/79c77d8d5c99ddac5789e768f6d8c966aeae56e7903cc55aaa1a5e1ae8c4d663.jpg)
 
 *Matt Ferrando*
 
@@ -745,7 +745,7 @@ Christian Calcano 1 – 1 Matt Ferrando
 
 ### Game 3
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/fm16calcano.jpg)
+![](https://i.ormos.uk/76/11/7611e175ba1d5c7164f9bc7d3a370fa1ad27c936508b9e21e1f76f44b7e80e16.jpg)
 
 *Christian Calcano*
 

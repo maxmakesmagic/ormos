@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/r8fm1_1.jpg)
+![](https://i.ormos.uk/54/b0/54b0acfe2000445e086c1716af5e5adea23f738363151663cae683de1314dc75.jpg)
 
 Both of these players are known for their Invitational cards. Jens Thoren is the secret identity of the [Solemn Simulacrum](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) and last year's Invitational winner. Jens' passion for the game has been on the decline over the past year and has hinted at retirement. He did seem reinvigorated after a week of drafting at local Hong Kong shops and claimed that if they had similar stores in Sweden his perspective on the game would likely be different.
 
@@ -81,7 +81,7 @@ Jens had to mulligan again and laughed as he drew up his next six. He decided to
 
 Olivier recovered his Replica with a [Moriok Scavenger](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Scavenger). He followed up with a [Pewter Golem](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) on the next turn. Jens had only a [Leaden Myr](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr) with [Specter's Shroud](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Specter%27s+Shroud) and [Viridian Longbow](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Longbow) when Olivier attacked with his team. Jens made a [Tangle Spider](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Spider) and jumped the [Needlebug](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needlebug). Olivier had the [Chittering Rats](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) on the next turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/r8fm1_2.jpg)
+![](https://i.ormos.uk/12/9a/129a4028682acee14828856313f877aae715fbbcc303b4767af92da9e9a1009f.jpg)
 
 Jens threatened to climb out of the hole he was in with his Longbow but Olivier dropped him to one with a Warhammer on the Scavenger. Jens fortified for a last stand with an [Oxidda Golem](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Golem) but Olivier had the seventh land to play and activate the [Goblin Replica](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica) he had been holding.
 

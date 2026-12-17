@@ -399,7 +399,7 @@ Round 14 was supposed to be my break round, time spent wandering the venue check
 
 As the two players joked with each other about a common bond from being associated with the coverage reporter recording their match, Marijn piped up with a request.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r14_lybaert.jpg"><br><i>Marijn Lybaert is hungry for another Top 8.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b6/70/b670fdd69cf558fd828962c4446abf6db96939d7164e2b9e06c00aa89a19d560.jpg"><br><i>Marijn Lybaert is hungry for another Top 8.</i></td></tr></tbody></table>
 
 Make sure to say hello to my girlfriend Kelly!” the cherubic Belgian said mischievously. “And my mom!” he added, before thinking better of it. “Wait, no, don’t do that,” he quickly sputtered, re-considering what his fellow gamers might think. Sorry Marijn, a card laid is a card played...
 
@@ -437,7 +437,7 @@ With three Forests and a Treetop Village of his own, Lybaert was surely intendin
 
 Still, Marijn wasn’t going down without a fight. He opted to play a Harmonize, looking for some gas to go alongside a Kitchen Finks already in play.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r14_scheel.jpg"><br><i>Brandon Scheel fights to hold on.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e9/09/e9090656a73abf6c782dba406a3272ebca782397d71cf3160d1ae8e1e4074d05.jpg"><br><i>Brandon Scheel fights to hold on.</i></td></tr></tbody></table>
 
 ”Come on Belgium!” came a loud cry from the audience. Stan van der Velden, one of Lybaert’s countrymen and the leader of the standings at the end of Day 1, had just joined the peanut gallery. While no one piped up on behalf of the American, Zack Hall, Sam Stein, and Ben Lundquist all watched on behind him, silently supporting their fellow patriot.
 

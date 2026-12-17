@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Omeed Dariani*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AMCHAMP00/Images/b04.JPG) Robert Castro is from Wisconsin and is not afraid of a bit of competition, having played in a number of Pro Tour Qualifiers (PTQs) and Grand Prix, as well as winning the 1997 Wisconsin State Championship. His opponent, Steven Hlaj from Toronto, Ontario, was somewhat less experienced, with few big tournaments under his belt. This matchup was going to be a close one as both players were playing competitive decks. Robert Castro was using a Ponza/Wildfire deck with Chimeric Idols from Prophecy and Steven Hlaj was using a control Rebel deck.
+![](https://i.ormos.uk/01/07/0107a1a468b63a4d3071d141a946f7325467dff97f3622f7e72d1f70a8780099.jpg) Robert Castro is from Wisconsin and is not afraid of a bit of competition, having played in a number of Pro Tour Qualifiers (PTQs) and Grand Prix, as well as winning the 1997 Wisconsin State Championship. His opponent, Steven Hlaj from Toronto, Ontario, was somewhat less experienced, with few big tournaments under his belt. This matchup was going to be a close one as both players were playing competitive decks. Robert Castro was using a Ponza/Wildfire deck with Chimeric Idols from Prophecy and Steven Hlaj was using a control Rebel deck.
 
 Game 1
 
@@ -56,7 +56,7 @@ Game 2
 
 Before game two began, the players had an opportunity to sideboard. Robert Castro sideboarded in a fourth Cave-in and three Powder Kegs for three Stone Rains and a Pillage. Steven Hlaj brought in two Absolute Laws to nullify red removal spells and two Seals of Cleansing to help deal with Masticore, Keg, and Chimeric Idol.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AMCHAMP00/Images/b05.JPG)
+![](https://i.ormos.uk/99/96/999636ca86beff99dfbe8431181d9e3c854bfe45abdb0c1ebe3579daadb53d11.jpg)
 
 Steven chose to go first this game and he began with a second turn Defiant Falcon, followed up by a third turn Steadfast Guard. Robert Castro cast a Seal of Fire and killed the Falcon before it could begin searching, but then Steven cast a Crusade and a Ramosian Lieutenant over the next two turns, putting the pressure on Robert to find an answer. Because of the Crusade, Robert had to use both a Cave-in and a Seal of Fire to kill the Ramosian Lieutenant, knocking Steven's life total down to 17 and his own life total down to 8. Steven then attacked for three, cast a Masticore, and quickly finished off Castro to win game two.
 

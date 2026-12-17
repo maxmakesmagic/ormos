@@ -85,7 +85,7 @@ He sacrificed [Lotus Bloom](https://web.archive.org/web/20121021000000/http://ga
 
 "You should have played better," laughed Cifka.
 
-![Lotus Bloom](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Bloom)
+![Lotus Bloom](https://i.ormos.uk/52/20/5220e336f37f0e177c9a2b42bcdc1129eec8d6b4ef53e44ece23e0e8e9582515.jpg)
 
 Another [Reshape](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape) got another [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) for Cifka, who followed up with [Gitaxian Probe](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe). [Faith's Reward](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Reward) then got back three [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom), [Elsewhere Flask](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elsewhere+Flask) and Chrmatoic Sphere.
 

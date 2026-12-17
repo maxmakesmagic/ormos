@@ -201,7 +201,7 @@ render_recovery:
 
 ここで対峙するのは塩津と Soh 。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm13.jpg">&#10;      <i>塩津 龍馬はTerry Sohと決戦する</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/8e/06/8e062cabc6e9f64a334a896c2da467be7f1b9ff9fe093e0b2d93f14035c48b06.jpg">&#10;      <i>塩津 龍馬はTerry Sohと決戦する</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 黒田ほどではないが、この 2 人も今大会で何度かフューチャーされており、彼らの活躍はそちらの記事でも確認出来る。
 

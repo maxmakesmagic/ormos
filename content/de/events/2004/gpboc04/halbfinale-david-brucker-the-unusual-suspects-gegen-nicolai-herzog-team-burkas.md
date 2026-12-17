@@ -77,7 +77,7 @@ render_recovery:
   - Skyhunter Patrol
   occurrences: 19
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/sf2_1.jpg)
+![](https://i.ormos.uk/ce/02/ce02e5fe9e09311537f78d520107b14fe173f1ff6a9f9d1d106bba92687485fc.jpg)
 
 Der Draft verlief eigentlich am Besten von allen ihren Drafts an diesem Wochenende, meint David. Insgesamt gab es sehr gute Booster mit einer starken Kartenqualität, nur Anton Jonsson habe wohl nicht viel mehr als Kram für sein Deck abbekommen, besonders die Glissa hat wohl kaum Ziele in Reinhards Deck. David selbst sieht die Gewinnchancen fürs Team ganz gut. Zwar fürchtet er sich vor den Fliegern seines Gegners, aber sieht die Chancen für Dirk sehr gut, und auch Reinhard habe wohl gute Chance, obwohl sein Glück an diesem Tag alles andere als gut gewesen ist. Häufig musste er heute das schwächste Deck im Team spielen.  
  David spielt jetzt ein blau/weißes Deck mit einem Splash Rot, Nicolai hat ein rot/weißes Equipment-Deck mit drei Leonin Skyhuntern.
@@ -87,7 +87,7 @@ Spiel Eins
 
 David Brucker 0 - Nicolai Herzog 1
 
-![](https://www.wizards.com/sideboard/images/gpboc04/sf2_2.jpg)
+![](https://i.ormos.uk/52/4f/524f167a6d7adf2e4e5fff21cb01df96db41132f9e156d7b562df611b71f2ee5.jpg)
 
 Spiel Zwei  
  David beginnt mit einer Leonin Bola, was Nicolai wohl für eine guten Plan hält und direkt nachmacht. Nicolai spielt dann einen Skyhunter und David einen Neurok Spy. Als Nicolai dann ein Vulshok Battlegear legt rüstet David sein Spion mit der Bola aus und bleibt in der Defensive. Nicoalai spielt einen Leonin Elder, was David mit einem Talon of Pain beantwortet und durch einen Angriff des Spions eine Marke darauf legen kann. So kann Nicolai aber ungehindert angreifen, und noch einen Loxodon Mystic spielen. Schon wieder sieht es nicht so gut aus für David. Der greift mutig wieder an, erschießt dann den Elder mit dem Talon und friert den Skyhunter mit einem Psychic Overload ein. Nicolai verschiebt nur das Battlegear und greift mit dem Mystic an. Dann ärgert er sich noch einmal über einen Draftfehler, als er den Overload durchgehen ließ und einen Vedalken Engineer darüber pickte. David spielt eine Skyhunter Patrol und rüstet den Spion mit der Bola aus, und es sieht fast so aus, als könne er auf seinen niedrigen sechs Lebenspunkten die Kontrolle über das Spiel erlangen. Doch Nicoalai zeigt ihm nur den Blinding Beam und David hat verloren. Dieses Mal war es Runde 7 - für David war hier nicht viel zu holen.

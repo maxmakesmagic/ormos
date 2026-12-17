@@ -72,7 +72,7 @@ render_recovery:
 ---
 ありし日の7版スタンダード環境下でのことですが、日本の藤田剛史はグランプリ・バンコクをGoblin Biddingデッキで優勝したことでマジック・コミュニティから注目を集めました。彼のデッキがそれまでのものと大きく異なっていた点、それは忘れられていた《ゴブリンの女看守/[Goblin Matron](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Matron)》を7版のカードリストから掘り起こしてきたということにあります。
 
-![Goblin Recruiter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Recruiter)
+![Goblin Recruiter](https://i.ormos.uk/b7/87/b7873004a9082925dce0236757c80eb29f93c1e84118850c46f3d41036b7217b.jpg)
 
 そして今、新エクステンデッド環境で争われる世界選手権でも日本勢のゴブリンデッキが大きな話題になっているのです。そして、そこでは《ゴブリンの女看守/[Goblin Matron](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Matron)》だけでなく《ゴブリン徴募兵/[Goblin Recruiter](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Recruiter)》や《ゴブリンの首謀者/[Goblin Ringleader](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ringleader)》といったカードたちもフィーチャーされているのです。これは池田剛が率いるチームFireball Proがデザインしたデッキで、彼らは「Gob-vantage」と呼んでいます。人々はこの新エクステンデッド環境下でゴブリンデッキ（スライ）が流行るだろうということは予測していましたが、まさか「この手の」ゴブリン達に陽の目があたるとは思ってもみなかったことでしょう。
 

@@ -80,7 +80,7 @@ One of the things you learn when it's your job to continually design *Magic* set
 
 # Soul Foundry (1997–2003; 6 years)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Foundry)](https://web.archive.org/web/20190902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry)
+[![](https://i.ormos.uk/c5/04/c504814585d2456acbb37700ba2bd5fb63c7ac97d4a9dd5aa148cc05fbb1ef5b.jpg)](https://web.archive.org/web/20190902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry)
 
 I've always been a fan of token-making and [tribal](/en/articles/makingmagic/2017/08-07-cats#tribal) themes, so in *Stronghold*, I created a card called [Volrath's Laboratory](https://web.archive.org/web/20190902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volrath%27s+Laboratory).
 
@@ -136,7 +136,7 @@ I waited a number of years, but *Kaladesh* seemed like a perfect fit. The set ha
 
 # Heartbeat of Spring (1995–2004; 9 years)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartbeat+of+Spring)](https://web.archive.org/web/20190902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring)
+[![](https://i.ormos.uk/dc/7e/dc7e31f644fa5aaa9355bef448e870783e0f64f69898ed381752f2c22d7d49c7.jpg)](https://web.archive.org/web/20190902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring)
 
 One of my favorite cards in *Alpha* was [Mana Flare](https://web.archive.org/web/20190902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare).
 
@@ -204,7 +204,7 @@ So, I attempted to put a poison theme into "Unglued 2: The Obligatory Sequel," t
 
 The only path to victory was figuring out a way to convince R&D to return poison to *Magic*. A big part of this was being patient enough to allow R&D to change. In 2007, I made a set called *Future Sight* where we had a subset of "futureshifted cards" that hinted at possible mechanical themes from the future. One of the ways I did this was by making new mechanics that players had never seen, including poisonous, which I managed to get onto two cards.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snake+Cult+Initiation)](https://web.archive.org/web/20190902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+Cult+Initiation)
+[![](https://i.ormos.uk/41/b5/41b5c4d9c66b5500ffd1d39142d678c4136c24272b76f310cbbaade1a845e63a.jpg)](https://web.archive.org/web/20190902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+Cult+Initiation)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=130644)](https://web.archive.org/web/20190902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=130644)
 

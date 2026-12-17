@@ -1119,7 +1119,7 @@ render_recovery:
 ---
 ### Dave Humpherys vs. Ben Rubin
 
-![Don't worry. Ben is wearing a Che shirt under that sweater.](http://www.wizards.com/sideboard/images/gpoak04/r6fm1_1.jpg)
+![Don't worry. Ben is wearing a Che shirt under that sweater.](https://i.ormos.uk/ce/31/ce31a8dfd0ed1c406fe964554e20f80ae3950793d8fe4384ad0ff2eaf27e56c2.jpg)
 
 Somewhere in America Toby Wachter is gnashing his teeth. One of the most painful events in his young life was covering an untimed match between these two competitors at a Masters event. Both players were with Psychatog and the match exceeded three hours. These were two veteran players with very deliberate play styles.
 
@@ -1161,7 +1161,7 @@ Dave played the Arcbound Hybrid and attacked with it and Cobalt Golem. Ben chose
 
 Ben announced his intention to cast Somber Hoverguard and his Chromatic Sphere counted toward affinity. He then popped his Sphere to pay for the blue mana. He drew into an Island and played it. Ben had four mana open and fretted over what the correct play should be. Ultimately he passed the turn.
 
-![...and when I clap my hands you won't remember any of this.](http://www.wizards.com/sideboard/images/gpoak04/r6fm1_2.jpg)
+![...and when I clap my hands you won't remember any of this.](https://i.ormos.uk/09/ea/09ea46f2a232f76cb04382a7fa92b2d9abcffd1fb54af762b96a82a4e2004ee8.jpg)
 
 Dave attacked with his 3/3 Hybrid and Ben used his mana to trade it for his Replica. Dave cast Thirst for Knowledge in response but could do nothing about it. Ben untapped and plopped down a Platinum Angel after attacking for three with the Hoverguard.
 

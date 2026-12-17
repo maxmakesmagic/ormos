@@ -57,7 +57,7 @@ Los halcones comienzan a poblar la mesa al tiempo que el cangrejo deja temblando
 
 David 0 – Alejandro 1
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1965.jpg"></div>&#10;&#10;			<div><i>David González está cerca de conseguir algo grande</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/65/5c/655c2d024a268de7f0e60319243751910e49b2cf3beea1df2285763d48305aa6.jpg"></div>&#10;&#10;			<div><i>David González está cerca de conseguir algo grande</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Muchas son las cartas que David ha añadido para esta segunda partida, y es que lo peculiar del mazo de su rival se presta a ello.
 
@@ -71,7 +71,7 @@ Por fin llega el turno de David, quien repite estrategia idéntica a su último 
 
 David 1 – Alejandro 1
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1966.jpg"></div>&#10;&#10;			<div><i>Alejandro Dupuy, está teniendo un gran año magiquero</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/20/b8/20b81e4e1738f72297ebe0e8b8519e7d7dd3f43206506f8d1a1bce28c0e8b6e1.jpg"></div>&#10;&#10;			<div><i>Alejandro Dupuy, está teniendo un gran año magiquero</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 A pesar de la importancia de esta tercera partida la conversación es amistosa y fluida durante el tiempo de barajeo, algo que se agradece profundamente por quien teclea. Se desean suerte de forma mutua y esta aparece en una de sus peores formas posibles: Mulligan para David. Las siguientes seis parecen mejores, por lo que decide mantener su mano.
 

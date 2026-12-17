@@ -60,7 +60,7 @@ render_recovery: []
 
 Greetings and welcome to Magic Academy. My name is Ted Knutson and I will be your host on this delightful weekly journey from ignorance into bliss. This is my first time helming a weekly column here at **magicthegathering.com**, but many of you may already know me from my coverage writing, from my work over at [StarCityGames.com](https://web.archive.org/web/20131203000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.starcitygames.com/), or because like Underdog's Savoir Faire, I am everywhere. Those of you that don't know me have just been introduced, so it's all good. Yes, I'm happy to meet you too.
 
-![Wizard_Mentor](http://archive.wizards.com/magic/images/cardart/UZ/Wizard_Mentor.jpg)
+![Wizard_Mentor](https://i.ormos.uk/4d/a1/4da16b4fd6490768d321bbf03735056834b50d221e82f17a562fa089e6f097e2.jpg)
 
 As Scott Johns pointed out in his article last week [announcing this column](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/345), Magic Academy is designed to take those who know a little about **Magic** and eventually make it so they know a lot about **Magic**, getting you to the point where you're comfortable with your game and able to read this and other **Magic** sites without getting completely left behind. To be more specific on where we'll be starting, this column assumes that you can at least muddle your way through a basic game of **Magic**. If you're *completely* new to the game, the best way to get started is to either get a friend to help you or go to [playmagic.com](https://web.archive.org/web/20131203000000/http://archive.wizards.com/magic/playmagic/) and download the demo, then get out there playing as soon as possible.
 
@@ -72,11 +72,11 @@ One final note, though the rest of the early articles are completely linear, we 
 
 A smiling player sits down across from you at [Friday Night Magic](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm), shuffles up his deck and draws his seven cards. He then cheerfully proceeds to play a Mountain and cast Shock, targeting your dome (slang for "you!").
 
-![](http://archive.wizards.com/global/images/mtgcom_academy_1_picMain_en.jpg)
+![](https://i.ormos.uk/2c/f1/2cf12e0bd0c8ff81a22240c9ad45587b67d020378ea15a52a8d5f3d3ceb9b381.jpg)
 
 Another player in another match has Watchwolf on the board and Lightning Helix in hand. His opponent has two Watchwolves in play, so he chooses to Lightning Helix one of the Watchwolves and pass the turn without attacking. The opponent casts a Galvanic Arc on his remaining Watchwolf, killing the opposing Wolf, and bashes with his 3/3 first-striker for the rest of the game.
 
-![](http://archive.wizards.com/global/images/mtgcom_academy_1_pic1_en.jpg)
+![](https://i.ormos.uk/d0/8f/d08fd095e75582442742cfdbc7f49520c11e3b4071745215c7f6024bd1e4ef56.jpg)
 
 In yet another match, player 1 has a Prodigal Sorcerer and a Llanowar Elves on the board and is at two life, while player 2 controls a Mons's Goblin Raiders and a Grizzly Bears. Player 1 kills the 1/1 Goblin on his own turn and then passes it to player 2. Player 2 then attacks back with his Grizzly Bears, which player 1 chump blocks with his Elf so that he doesn't die. Another turn, another do-nothing card for player 1, and he's forced to pass the turn back with no action. Player 2 simply attacks again on his own turn and player 1 is now forced to block with the "Tim" (the enchanter, Prodigal Sorcerer's traditional nickname), and then ping the Bear so that the two creatures trade.
 
@@ -115,7 +115,7 @@ In the Tim situation, it can be tempting to fire your little pinger at any viabl
 
  
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/sideboard/images/pthon06/sf_jones.jpg"></td>&#10;		</tr><tr><td>Craig Jones, PT Honolulu 'o6</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/85/f5/85f5fef479efed8815ec95f129d812fd61029737da45fe23f36a09650bb81540.jpg"></td>&#10;		</tr><tr><td>Craig Jones, PT Honolulu 'o6</td>&#10;		</tr></tbody></table>
 
 These may sound like very basic steps, and they are, but they matter at even the highest levels of play. In game five of the semifinals at [Pro Tour—Hawaii](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/pthon06/welcome), Craig Jones provided numerous examples of waiting to cast his instants at exactly the right time, and one of them became a classic. With his life total rapidly dwindling, Jones drew a Char on his own turn and then passed it back to his opponent, Olivier Ruel of France, with no action. Ruel couldn't quite kill Jones with an attack, so he pushed just enough creatures into the red zone to kill Jones on the next turn. However, at the end of Ruel's turn, Jones cast Char at Oli, dropping the Frenchman to three and setting up the possibility of drawing a burn spell to put it away before Ruel's creatures could finish him off. The result was “the $16,000 Lightning Helix” off the top of his deck, doing exactly the three remaining damage needed, resulting in what was easily one of the most exciting scenes in Pro Tour history. (You can see the great moment yourself by [clicking here](https://media.ormos.uk/6e/d6/6ed67d84a42a58137e8ed3866fa9af8a6fa04db8d05b3ee717d20c2b16c836c8.mp4) (*16MB zip*).) After the match, Ruel immediately tried to figure out if he would have played any differently if he knew Jones had been holding Char, showing once again how information dramatically affects **Magic**.
 

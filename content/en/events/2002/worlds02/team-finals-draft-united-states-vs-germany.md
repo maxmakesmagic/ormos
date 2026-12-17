@@ -264,7 +264,7 @@ render_recovery:
   - Venomous Vines
   occurrences: 292
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a564.jpg)
+![](https://i.ormos.uk/a3/96/a3961350f1557f5af86903293c23a71a69f627f46e4a7df27de602379a36f91d.jpg)
 
 The Irish can play Standard. The Dutch can booster draft, and the Germans are great at block constructed.
 
@@ -288,7 +288,7 @@ The last *Odyssey* pack gave Germany a second Beast Attack, and they were ahead 
 
 In *Torment*, the Americans started to fight back a little. Ranks grabbed two Cabal Torturers, which are great against Zeigner's deck, plus he got the only Butcher. Eugene took a Grotesque Hybrid for a splash card, a potential game-winner against blue/white. But the biggest creature, Angel of Retribution, ended up in Kai's deck.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a565.jpg) *Judgment* really rewarded the Germans; the first pack opened dropped a Glory right into Kai's lap, and the US had to pass a Filth to Ziegner towards the end of the draft. The Germans opened two Scalpelexis, but neither went to Schneiders, one went to Ranks and the other to Ziegner, and both will be splashing them. The cards Felix took over the 1/5's were and Elephant Guide and a Wormfang Crab, both excellent ways to punch through against blue/white.
+![](https://i.ormos.uk/8e/2a/8e2a5bdf4cdaade23349ac5bb93a3a5f041509bea58b363f8ecd1a04d5705a21.jpg) *Judgment* really rewarded the Germans; the first pack opened dropped a Glory right into Kai's lap, and the US had to pass a Filth to Ziegner towards the end of the draft. The Germans opened two Scalpelexis, but neither went to Schneiders, one went to Ranks and the other to Ziegner, and both will be splashing them. The cards Felix took over the 1/5's were and Elephant Guide and a Wormfang Crab, both excellent ways to punch through against blue/white.
 
 The good news for USA was that Franz, finally settled on green, got a Phantom Centaur, which can single-handedly beat Ziegner.
 

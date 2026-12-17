@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round%206%20Asahara%20Jack.jpg)*浅原 vs. Stanton*
+![](https://i.ormos.uk/f4/22/f4229f361c5ae40017858a801b26c67565d9139622b940148a88f1b26794bb1c.jpg)*浅原 vs. Stanton*
 
 さて、このPT神戸、本日このラウンドの終了後、ドラフトとマッチが1回ずつ残っているという長丁場であり、プレイヤーにとって非常に大変なスケジュールなのであるが、しかし、実際に大変な思いをするプレイヤーは実はほんの一握りである。
 
@@ -97,7 +97,7 @@ render_recovery:
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round%206%20Asahara.jpg)*浅原 晃*
+![](https://i.ormos.uk/e0/0b/e00b69aa94dd9fd47a6ef261524fe0b648a49acd3013da151ad59d23bd2a9d2f.jpg)*浅原 晃*
 
 先攻は浅原。
 
@@ -125,7 +125,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round%206%20Jack.jpg)*Jack Louis Stanton*
+![](https://i.ormos.uk/b9/af/b9afa00d1f454617d56f482e6fcf15c09c3a96e2ce5eb39c9a7a957f64db08cd.jpg)*Jack Louis Stanton*
 
 先手はStanton。
 

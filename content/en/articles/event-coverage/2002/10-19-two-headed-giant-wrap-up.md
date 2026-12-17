@@ -44,7 +44,7 @@ archive_source:
   sha256: ad3a2271dbe7d13cb4e6c6c48a7417cefbe572cdef2fb02de7ee538f03495582
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi02/a980.jpg)
+![](https://i.ormos.uk/49/42/4942535e3a82a14f39920fc2b72151bb92dbdfcdb8d9480561ecd8b18d218038.jpg)
 
 Initially derided as the format that received the least playtesting, Two-Headed Giant Sealed turned out to be a bigger success than any of the players expected. Even getting past the griping about monstrous card pools and the hassle of passing priority so often, it was far from a chore.
 

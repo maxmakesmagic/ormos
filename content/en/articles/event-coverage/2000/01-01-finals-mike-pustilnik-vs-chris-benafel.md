@@ -44,7 +44,7 @@ archive_source:
   sha256: 745e59fafa56a48bebcdfbc42478d88b7c4010b634f45e757aac1e03397c5471
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a673.jpg)*Chris Benafel vs. Mike Pustilnik*
+![](https://i.ormos.uk/66/64/666442c574f9b6b562edd8bfe132992a2508d8a4a3d2fb7abb0440c183f04f3a.jpg)*Chris Benafel vs. Mike Pustilnik*
 
 Mike, a native of Brooklyn, is somewhat of a limited format specialist, with a win at Pro Tour LA last season. Chris Benafel, from Eugene, Oregon is a member of the successful ABU Team. He has the reputation of finishing second in lots of Premier Events including Pro Tour LA 1999, GP Dallas, GP Turin, and US Nationals. Grand Prix Amsterdam this year is the only premier event that he has won.
 
@@ -58,7 +58,7 @@ Chris played a Patriarch's Desire on the Wild Mongrel then sucked up six damage 
 
 "I don't want to see that draw again," Chris said.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a674.jpg)*Chris Benafel*
+![](https://i.ormos.uk/a7/77/a7779ec8814f094830633408ddbd1506d188a3769cd337a04d7855c71417d8d1.jpg)*Chris Benafel*
 
 ### Game 2
 
@@ -70,7 +70,7 @@ After a short think Pustilnik just summoned a Cartographer and passed the turn, 
 
 When the Pardic Firecat attacked again Mike blocked it on his Farmhand and sacrificed it for another Swamp. Chris wondered why he wanted so many swamps, and Mike explained that it was for Cabal Patriarch, although it was actually for Zombify. Pustilnik then summoned a Springing Tiger and that when Chris used his Firebolt in the graveyard and his Pardic Firecat to kill it, the board was clear.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a679.jpg)*Mike Pustilnik*
+![](https://i.ormos.uk/16/94/1694f36db48a74d5fb0c4ee5bb3ba1010987883521153bc1a63635f1b0bf6cdf.jpg)*Mike Pustilnik*
 
 It didn't stay that way for long, though, since Mike played Roar of the Wurm. Benafel did manage to deal with it by Recouping his Innocent Blood, but it looked as though the Wurm's flashback would be tough for him to deal with.
 

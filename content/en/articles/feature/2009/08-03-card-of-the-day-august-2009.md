@@ -65,7 +65,7 @@ render_recovery: []
 
 **[Segovian Leviathan](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Segovian+Leviathan)** – *Legends* uncommon. The *Planechase* plane The Hippodrome (which gives all creatures -5/-0) is located on Segovia, a plane known only for [Segovian Leviathan](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Segovian+Leviathan). The idea is that everything on that plane is so small that even the Leviathans are 3/3. And look at those teeny little whales!
 
-![Mana Drain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Drain)
+![Mana Drain](https://i.ormos.uk/7c/1f/7c1f2ee3b55541af5716e42e23fbc41210127e7ecacf43b03a6da8423a86da08.jpg)
 
 **[Mana Drain](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain)** – *Legends* uncommon. Did you know that the little creatures on [Mana Drain](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain) are whelks? We didn't either, until *Time Spiral*'s [Draining Whelk](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk) gave us a better look at them!
 
@@ -83,19 +83,19 @@ This card is in [Masters Edition 3](https://web.archive.org/web/20090803000000/h
 
 This card is in [Masters Edition 3](https://web.archive.org/web/20090803000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/mastersed3/productinfo), available only on **Magic Online**!
 
-![Black Vise](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Vise)
+![Black Vise](https://i.ormos.uk/34/68/346850f8e29b114dab19b3f26a00adb75982d275baa8b44f6ec70075fee90da8.jpg)
 
 **[Black Vise](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Vise)** – *Limited Edition Beta* rare. Years ago, Wizards of the Coast used to have costumes for some of its convention-attending employees. Some of those costumes are [visible here](/en/articles/arcana/2008/05-19-magic-convention-costumes-2), but there's one missing: the Stuffy Doll from [The Rack](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Rack) and [Black Vise](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Vise) (and eventually [Stuffy Doll](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll)). That costume was retired when one employee almost passed out while wearing it during an especially warm Gen Con.
 
 This card is in [Masters Edition 3](https://web.archive.org/web/20090803000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/mastersed3/productinfo), available only on **Magic Online**!
 
-![Volcanic Island](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Island)
+![Volcanic Island](https://i.ormos.uk/0a/a6/0aa6a253ab0b2d8ca23e75baf2809db8e72d46ec70dc665ac8b48701c17687ca.jpg)
 
 **[Volcanic Island](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Island)** – *Limited Edition Beta* rare. One of the most anticipated cards in *Beta* was [Volcanic Island](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Island), which had been left out of *Alpha*. At first, players just assumed that red and blue didn't get a dual land for flavor reasons. They also assumed this was the reason for the lack of [Circle of Protection: Black](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Black), but were happy to welcome both cards when they made their belated appearance.
 
 This card is in [Masters Edition 3](https://web.archive.org/web/20090803000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/mastersed3/productinfo), available only on **Magic Online**!
 
-![Balthor the Defiled](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balthor+the+Defiled)
+![Balthor the Defiled](https://i.ormos.uk/d5/69/d5699b874ace21289f8baf486fb024d68aa5bca00cc24e2f02ec986740a0e4a2.jpg)
 
 **[Balthor the Defiled](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balthor+the+Defiled)** – *Judgment* rare. Balthor (in his [Balthor the Stout](https://web.archive.org/web/20090803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Balthor%2Bthe%2BStout) and [Balthor the Defiled](https://web.archive.org/web/20090803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Balthor%2Bthe%2BDefiled) versions) makes up 50% of the Legendary Dwarves of **Magic** (non-Changeling/[Mistform Ultimus](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) division). The [Irini Sengir](https://web.archive.org/web/20090803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Irini%2BSengir) [Reveka, Wizard Savant](https://web.archive.org/web/20090803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reveka%252C%2BWizard%2BSavant) are from *Homelands* and weren't even printed with the "Dwarf" creature type!
 
@@ -103,15 +103,15 @@ This card is in [Masters Edition 3](https://web.archive.org/web/20090803000000/h
 
 **[Alexi, Zephyr Mage](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alexi%2C+Zephyr+Mage)** – *Prophecy* rare. [Alexi, Zephyr Mage](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alexi%2C+Zephyr+Mage) is an ancestor of *Future Sight*'s [Linessa, Zephyr Mage](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linessa%2C+Zephyr+Mage). Don't believe us? Look at the staff!
 
-![Teferi's Isle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%27s+Isle)
+![Teferi's Isle](https://i.ormos.uk/78/35/7835061bc19b9c3c8254369dbdbae3913e86eba1be2bc4cdc0e1ad031c13f70b.jpg)
 
 **[Teferi's Isle](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Isle)** – *Mirage* rare. If you play one [Teferi's Isle](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Isle) while another one is phased out, you can get the benefit of always having one in play, since they'll never "see" each other and the Legend Rule won't get rid of them! It's probably easier just to play two [Island](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s, though.
 
-![Ixidor, Reality Sculptor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ixidor%2C+Reality+Sculptor)
+![Ixidor, Reality Sculptor](https://i.ormos.uk/c7/83/c7836c635258c5ab71df91eaa261930e15998cadf9569833727f0eb705965345.jpg)
 
 **[Ixidor, Reality Sculptor](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidor%2C+Reality+Sculptor)** – *Onslaught* rare. Ixidor is best known as the creator of [Akroma, Angel of Wrath](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath). But in the alternate reality where Ixidor is aligned with black mana, he's the creator of [Akroma, Angel of Fury](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Fury) instead!
 
-![Exile](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exile)
+![Exile](https://i.ormos.uk/3a/a4/3aa4eb202345c00de5bb6b244f81c3f004036cc3f9be21d2ec8b8d193fb80124.jpg)
 
 **[Exile](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exile)** – *Alliances* rare. Traditionally, inability to affect one's own color has been a trademark of black, usually in the form of "Destroy target nonblack creature". But it's occasionally been seen in other colors; see [Strafe](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strafe), [Sunlance](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunlance), or [Exile](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exile).
 
@@ -139,7 +139,7 @@ This card is in [Masters Edition 3](https://web.archive.org/web/20090803000000/h
 
 **[Spoils of the Vault](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spoils+of+the+Vault)** – *Mirrodin* rare. This week's Cards of the Day have been a diabolical five-card combo: Start by casting [Barren Glory](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Glory) and then immediately exile it with [Oblivion Ring](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring). Then, with [Lich's Mirror](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lich%27s+Mirror) on the battlefield, cast [One With Nothing](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+With+Nothing) during the previous player's end step and respond with [Spoils of the Vault](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spoils+of+the+Vault) for a card not in your library. When the smoke clears, you'll have [Barren Glory](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Glory) on the battlefield, a life total of 20, and no cards in your hand or library!
 
-![One With Nothing](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=One+With+Nothing)
+![One With Nothing](https://i.ormos.uk/c2/9f/c29f50bbdea92556ebd5aee5b2e2cb9a6258400d2fa1e94447a3a424c9c26098.jpg)
 
 **[One With Nothing](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+With+Nothing)** – *Saviors of Kamigawa* rare. The art description for [One With Nothing](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+With+Nothing) reads, in part, "This spell purges all the thoughts from your head -- that's right, \*your\* head. Represent this however you want."
 
@@ -147,7 +147,7 @@ This card is in [Masters Edition 3](https://web.archive.org/web/20090803000000/h
 
 **[Lich's Mirror](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lich%27s+Mirror)** – *Shards of Alara* mythic rare. Instead of providing our usual piece of trivia for the Card of the Day, we're just going to direct you to [this article](https://web.archive.org/web/20090803000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ftl/6) by Noel deCordova, which contains the coolest [Lich's Mirror](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lich%27s+Mirror) deck ever.
 
-![Oblivion Ring](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+![Oblivion Ring](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 
 **[Oblivion Ring](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)** – *Shards of Alara* common. The flavor text for the *Shards of Alara* version of [Oblivion Ring](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) ("*A circle of light and a word of confinement.*") is a reference to the *Lorwyn* [Oblivion Ring](https://web.archive.org/web/20090803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oblivion%2BRing): "*A circle of sugar and a word of forbiddance.*". Clearly, no matter what plane you're in, oblivion rings involve circles and words.
 

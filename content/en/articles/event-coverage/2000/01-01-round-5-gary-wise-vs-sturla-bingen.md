@@ -44,7 +44,7 @@ archive_source:
   sha256: d2e306686ad7302464c02912d65db72816890fdb7c73bcf5265aecc5e6ef5471
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/889.jpg)*Gary Wise vs. Sturla Bingen*
+![](https://i.ormos.uk/c1/a5/c1a5feac59053792e67637d321b22d14fe19b9d5ad89e2a673dec4b83378c760.jpg)*Gary Wise vs. Sturla Bingen*
 
 Canada versus Norway: Using a Canadian coin, Gary won the coin flip, correctly choosing between Queen or Deer.
 
@@ -52,7 +52,7 @@ Loud versus Quiet: Gary Wise, perhaps one of the most easily... audible... playe
 
 Sturla played a Coastal Tower and chose not to attack, again, and Gary played a second island to go with his Yavimaya Coast, and a Waterfront Bouncer, which Sturla countered via Counterspell. Sturla played another island and used two of his five mana to play Unnatural Selection, while Gary played Static Orb on his turn. At end of turn Sturla searched with his Sergeant, finding a Lieutenant, then untapped two land. Sturla played an Adarkar Wastes and passed the turn, while Gary untapped the rest of his lands and cast Spiketail Hatchling. Sturla untapped more Land and played another Adarkar Wastes, while Gary chose to not attack. At the end of Gary's turn, Sturla fetched Lin-Sivvi, Defiant Hero, and on Gary's next turn he used Gush to find some new cards and replay a land.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/891.jpg)*Sturla Bingen*
+![](https://i.ormos.uk/59/db/59dbc0deb8e2d023253bcde0a89b46525ce54a966b9607872b873404fedfb32e.jpg)*Sturla Bingen*
 
 Gary cast Opposition, and Sturla tried a Counterspell, but Gary had one as well and Opposition entered play. Sturla merely played a land and ended his turn, at which point Gary tapped Lin-Sivvi. Sturla searched out Rebel Informer, which is a "combo" with Unnatural Selection, and Gary untapped an island and his Spiketail Hatchling. Sturla untapped two lands and attacked with the mighty Rebel Informer, and passed the turn. Gary used the Hatchling to tap a land, and the Hatchling became a Rebel instead. Gary played a five-point Spontaneous Generation and passed the turn; Sturla untapped two lands and passed it right back. When Gary's tokens started tapping lands, they became Legendary, leaving Gary with one token and a Spiketail Hatchling. Sturla asked for a Disenchant but instead got nothing, while Gary maintained his soft lock by using his two untaps per turn to negate Sturla's. Gary then played another Spiketail Hatchling, which tapped a permanent, then the Hatchlings became Legendary, leaving just one on the table.
 

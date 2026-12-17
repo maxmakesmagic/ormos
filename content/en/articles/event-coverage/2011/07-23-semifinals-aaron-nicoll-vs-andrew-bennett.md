@@ -70,7 +70,7 @@ Nicoll 1 – Bennett 1
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/t4_bennett.jpg"></div>&#10;&#10;			<div><i>Andrew Bennett has <a href="https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel">Tempered Steel</a></i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/e8/da/e8dab2268bd00a3ae89dbf0398f4b053f30b27f69366b9d69d42bdb0c54b5f3e.jpg"></div>&#10;&#10;			<div><i>Andrew Bennett has <a href="https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel">Tempered Steel</a></i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -82,7 +82,7 @@ Both players kept. Nicoll immediately, but Bennett after some thought. "Someone 
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/t4_nicoll.jpg"></div>&#10;&#10;			<div><i>Aaron Nicoll tempers his steely gaze</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ab/2b/ab2b5c16810d3c04165a87783b1d0f775bd4c83f23cabde8198e103c68b819e0.jpg"></div>&#10;&#10;			<div><i>Aaron Nicoll tempers his steely gaze</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

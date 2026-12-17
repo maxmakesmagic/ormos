@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is a *Ravnica* basic **[Swamp](https://web.archive.org/web/20051118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)** by Anthony S. Waters. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_952_pic1_en.jpg)
+![](https://i.ormos.uk/2d/5d/2d5daf3c9e90d6b883eca73d797dba9ec1328eaade809058026c0c7814f5215b.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_RavnicaSwamp_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_RavnicaSwamp_1024x768.jpg)  

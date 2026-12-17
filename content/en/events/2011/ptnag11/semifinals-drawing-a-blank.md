@@ -78,13 +78,13 @@ Elie Pichon
 
 There was silence as the two shuffled up for their semifinal match. Toshiyuki Kadooka, fresh off defeating Luis Scott-Vargas in four games, was playing a three-color controllish deck featuring abundant card advantage. Elie Pichon, who had similarly dispatched Pat Cox in the quarters, was piloting an aggressive red-white deck.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/sf2_kadooka_pichon.jpg"></div>&#10;&#10;			<div><i>Elie Pichon and Toshiyuki Kadooka are both relative newcomers vying for the chance to battle it out in the finals.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/b9/35/b935e6d6e3d83be3b9780217c9daa0a040ac9ed045cbac1edecf17535b2afeba.jpg"></div>&#10;&#10;			<div><i>Elie Pichon and Toshiyuki Kadooka are both relative newcomers vying for the chance to battle it out in the finals.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 1
 
 Things looked grim from the start for Pichon. He had to mulligan down to five, while Kadooka started with a full grip. He stared at two [Plains](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) while Kadooka spilled out [Viridian Emissary](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Emissary), [Neurok Replica](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Replica), [Trigon of Corruption](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trigon+of+Corruption), then [Cystbearer](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cystbearer) and [Spellskite](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite). A third [Plains](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) was no help. Pichon continued to block with his face, and they were soon onto Game 2.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/sf2_board.jpg"></div>&#10;&#10;			<div><i>...Ouch.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ed/c7/edc7783985ceb8927360762d523a526160a707e165fd1b55318971eff71205f6.jpg"></div>&#10;&#10;			<div><i>...Ouch.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Kadooka 1, Pichon 0
 
@@ -98,7 +98,7 @@ Pichon hit for 2 more, leaving Kadooka at 14, but could only add a frail [Vulsho
 
 On Pichon's turn he locked down the Panther and pushed his Archers in front of the [Embersmith](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embersmith). A [Mutagenic Growth](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth) from Pichon made the save. Pichon then summoned [Leonin Skyhunter](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter) and passed the turn.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/sf2_pichon.jpg"></div>&#10;&#10;			<div><i>Pichon makes the best of what looks like an increasingly bad situation.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/22/32/2232e55facbfb5bd2ae51b03e746b85edb8eb3edc9e4cc1a7bd965137b80cbbe.jpg"></div>&#10;&#10;			<div><i>Pichon makes the best of what looks like an increasingly bad situation.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Kadooka played a land and passed it right back. Inside the combat phase, the Anatomist killed off the [Embersmith](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embersmith) and [Slice in Twain](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slice+in+Twain) dispatched the [Slash Panther](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slash+Panther). The Skyhunter put Kadooka to 6. Pichon summoned [Blade-Tribe Berserkers](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade-Tribe+Berserkers). Eight mana for Kadooka meant he could summon [Pestilent Souleater](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilent+Souleater) and still keep the Skyhunter from attacking with the Anatomist. He did so, and Pichon declined to attack with his [Berserkers.](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+194165)
 
@@ -114,7 +114,7 @@ Kadooka untapped and further cluttered the board with [Treasure Mage](https://we
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/sf2_kadooka.jpg"></div>&#10;&#10;			<div><i>Pichon surveys his dwindling options as Kadooka waits for a play.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/f5/a0/f5a078a0f8f942fd8c64c25a17f21feffd39dfb52ab7216468e159b3396fea24.jpg"></div>&#10;&#10;			<div><i>Pichon surveys his dwindling options as Kadooka waits for a play.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -122,7 +122,7 @@ Kadooka kept on the Assembly plan. Pichon shrugged and played [Metallic Mastery]
 
 Pichon drew, played his seventh land, and shook his head. He passed the turn. Kadooka decided to spoil any surprises with [Entomber Exarch](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomber+Exarch) on Pichon's hand. Pichon [Artillerize](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artillerize)d the Assembly in response, but it was a Pyrrhic victory. He had just [Kuldotha Ringleader](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Ringleader) left in hand. He checked his top card, and then extended his hand in congratulations to Kadooka, drawing a huge cheer from the Japanese spectators.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/sf2_shake.jpg)
+![](https://i.ormos.uk/af/41/af41825d3b10ee37362b85f6432fcfda62ae21888f0ad2d8e369453cc8cff45b.jpg)
 
 **Toshiyuki Kadooka defeats Elie Pichon 3-0 and advances to the finals!**
 

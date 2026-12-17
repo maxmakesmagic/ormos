@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_14)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_14)
 
   
 [Jason Schousboe  
@@ -81,7 +81,7 @@ Mamoru Nagai
 Jelger Wiegersma  
 (Delver Spirits) 
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_16)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_16)
 
   
 [Samuele Estratti  
@@ -96,7 +96,7 @@ Pro Tour *Dark Ascension* entered the next-to-last round of competition with thr
 
 "You're already in Top 8?" He asked his opponent. After a nod from Nagai he added, "You should concede!" The statement earned only a confused look from his opponent, its meaning lost in translation.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r15_nagai_vs_wiegersma.jpg)
+![](https://i.ormos.uk/e1/66/e166b0b605f8e0c09261a1d505a398a4a560b9e191eef09db6b0bbaa88b3a5d0.jpg)
 
 *Hall of Famer Jelger Wiegersma was not getting out of this round the easy way. His opponent, Mamoru Nagai, came to game.*
 
@@ -110,7 +110,7 @@ The players traded back and forth, Nagai casting [Acidic Slime](https://web.arch
 
 Did he have it? He used an [Evolving Wilds](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) to find a [Mountain](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), revealing a likely red, green, and black version of the Wolf Run deck as his chosen pick for battle. He used [Doom Blade](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) to take out his opponent's Captain, then cast a second [Solemn Simulacrum](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum). The play left him tapped out, however, and Wiegersma revealed a [Vapor Snag](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) in his hand to deal exactly lethal with his next attack; the players headed to the second with Wiegersma leading.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r15_wiegersma.jpg)
+![](https://i.ormos.uk/4d/58/4d58292d2461aaaea151d3febfc9c07a67da354dafddb43da27e077496a4adc6.jpg)
 
 *Wiegersma takes an early lead with his spirits.*
 
@@ -126,7 +126,7 @@ The infamous [Delver of Secrets](https://web.archive.org/web/20120210000000/http
 
 [Black Sun's Zenith](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith) wiped Wiegersma's team from the battlefield as Nagai successfully stabilized. Without Captain on the battlefield Wiegersma's job of winning became a lot harder: the [Curse of Death's Hold](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Death%27s+Hold) would keep his 1/1 tokens well in hand. A second [Solemn Simulacrum](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) joined Nagai's first and *he* began to beat his opponent down.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r15_nagai.jpg)
+![](https://i.ormos.uk/5f/3e/5f3eda06632ca4beecb5b1b446e653e65e32b6f9d49ae6b3302b241bc9777113.jpg)
 
 *Nagai's three-color variant on Wolf Run Ramp proved to be a valuable tool for him throughout the tournament.*
 

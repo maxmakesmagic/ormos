@@ -52,7 +52,7 @@ Nicolai Herzog has been a consistent finisher for years, particularly in limited
 
 **Herzog:** I have to. I also need to add one more card, maybe two.
 
-![Barter in Blood](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barter+in+Blood)
+![Barter in Blood](https://i.ormos.uk/85/d8/85d8aae9eb4ae5d68b1b667efd6868ab5a3dd5e171aa52fcc833153240edaa54.jpg)
 
 **TW:** So right now you're deciding between these ([Myr Matrix](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Matrix), Death Mask [Duplicant](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant), [Disciple of the Vault](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault), [Culling Scales](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Scales))?
 

@@ -66,7 +66,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](https://www.wizards.com/sideboard/images/ennat04/fm1_1.jpg)
+![](https://i.ormos.uk/aa/eb/aaebb770bf5afc63383d01715d155fb2d73b755400b600fc3c4fb82a16ca002e.jpg)
 
 John is noted English deck builder and is running his own variant of mono green tooth. Dave is one of England's top players and has attended PTs and worlds before.  
  The game started slow with nothing for the first few turn as John assembled a set of Urza lands for turn 5 and Dave matched this with 2 Cloudposts. John resolves a Mindslaver and both plays went back to draw go. After Dave played out an Eternal Dragon and an Exalted Angel, he got slavered. Dave was then forced to cast another dragon counter it and Wing Shards both his own guys. John the follows up with a Darksteel Colossus which is able to finish the game before Dave can draw another Shards. 
@@ -79,7 +79,7 @@ Dave gets for to a relatively fast start with a turn 3 Scepter applying pressure
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/ennat04/fm1_2.jpg)
+![](https://i.ormos.uk/f0/61/f0617356b249b81d6a830bd211545503266b29557760f683b8616b0b8623f16b.jpg)
 
 The third game started even slower with no plays until turn 6 when Dave cycled a Decree and then next turn discard stopped at 5 lands. John however has unable to assemble his land set and this limited his mana leaving him un-able to cast more spells around mana leak or make multiple threats. The game dragged on with another Decree making 2 putting John on a significant clock as he still failed to draw his land searchers. An oblivion stone only delayed the game and with an another Decree Dave finished the game. 
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/bhead1.jpg)
+![](https://i.ormos.uk/1c/37/1c375d53de7bd16a5fa54f8aa32cc9d523949754095ec8c2a4c73c2e5b57e3db.jpg)
 
 ## EVENT COVERAGE
 
@@ -79,7 +79,7 @@ render_recovery:
 
     *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb2_komuro.jpg)*プロツアー名古屋チャンピオン、小室 修*
+![](https://i.ormos.uk/5b/e1/5be199214706dfc33dd64235a8f99e424f2ed3bdabc8c6570bae51f11940c8ca.jpg)*プロツアー名古屋チャンピオン、小室 修*
 
 **◆小室 修 vs. Julien Nuijten**
 
@@ -97,7 +97,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb2_julien.jpg)*世界王者、Julien Nuijten*
+![](https://i.ormos.uk/89/ee/89ee4bc7c04724f3f2674f6f8900bac0bed8a5730e6dce2ea2c4526585a0dd72.jpg)*世界王者、Julien Nuijten*
 
 第2試合は一方的だった。2ターン目に《生命の咆哮の思念/[Shinen of Life's Roar](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Life%27s+Roar)》、3ターン目に《悪忌の教練官/[Akki Drillmaster](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Drillmaster)》という素晴らしい滑り出しを果たしたJulien Nuijtenだったのだが、3マナにて土地がぴたりと止まってしまう。
 
@@ -111,7 +111,7 @@ render_recovery:
 
 プロツアーシーンで大きな成功をおさめることができていない日本の強豪といえば、その筆頭となるのが浅原 晃と森田 雅彦の二人ということになるだろう。すでにプロツアーベスト8入賞を果たしている面々と比べても、彼らはまったく遜色のない実力をもっているはずなのだ。そろそろ、森田 雅彦にも順番がまわってきてもいいだろう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb2_morita.jpg)*グランプリ戦線での大活躍で知られる森田 雅彦*
+![](https://i.ormos.uk/bc/39/bc39c75e53c061162b649e74e706e13f7c3f1f4535deeacd92dfed961df04fb0.jpg)*グランプリ戦線での大活躍で知られる森田 雅彦*
 
 そんな森田がここで戦うのは『すいつくようにレアを引き当てる』力強さを今回のドラフトで見せているRichard Hoaen（リチャード・ホーエン/カナダ）。彼はプロツアーでのベスト8入賞回数こそ1度きりだが、とても安定したリミテッド戦でのパフォーマンスで知られており、今大会も注目を集めている。
 
@@ -131,7 +131,7 @@ Paul Sottosantiが[昨日の英語版記事で行っていた特集](/en/article
 
 **◆《崩老卑の囁き/[Horobi's Whisper](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper)》か《大牙の衆の忍び/[Okiba-Gang Shinobi](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi)》か？**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/feat5_1.jpg)
+![](https://i.ormos.uk/e7/cb/e7cbea96d8cf1a0ceedbd3889210c866b1aa53eff657ab28b0187b686c778f52.jpg)
 
 **石田 格**：それまでとれているカードによりますし、黒といっても何色と組んでいるかによりますね。たとえば青黒ならばノータイムで《崩老卑の囁き》ですし、墓地がまったく肥えない白黒ならば《大牙の衆の忍び》ということもあるかもしれません。緑黒の場合はともかく![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)とか![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)といったダブルシンボルが増えて事故りがちですから、相手をハメ殺すためにマナの拘束が優しい《大牙の衆の忍び》かもしれません。赤黒なんかだとそれこそクリーチャーの内容によりますし、まさにケースバイケースですね。
 
@@ -153,7 +153,7 @@ Paul Sottosantiが[昨日の英語版記事で行っていた特集](/en/article
 
 **◆《生命の咆哮の思念/[Shinen of Life's Roar](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Life%27s+Roar)》か《樹海の古松/[Elder Pine of Jukai](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Pine+of+Jukai)》か？**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/feat5_2.jpg)
+![](https://i.ormos.uk/28/40/284033fae07f58726dc8340d91dea41adc110f25f10f36fd708262a90764eaad.jpg)
 
 **石田 格**：露骨に《生命の咆哮の思念》狙いのプレイヤーが増えていることを意識したのも含めて、オレは《樹海の古松》です。[昨日、YMGのChad Ellisと隣り合ってドラフトしたときに](/ja/articles/event-coverage/2005/07-09-day-1-blog-archive)まさに彼が《思念》決め打ちで、『クチ』や《空民の鏡守り/[Soratami Mirror-Guard](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mirror-Guard)》をバンバン流してくれたんですよね。で、Ellisは実際にオレとあたって、流したカードにやられて負けてしまったわけです。イージーで勝ちパターンはハッキリしていますけど、やりすぎに注意ですね。
 
@@ -183,7 +183,7 @@ Paul Sottosantiが[昨日の英語版記事で行っていた特集](/en/article
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb2_oiso.jpg)*大礒 正嗣*
+![](https://i.ormos.uk/50/b2/50b257618f7262793fc8fd99ccdad3f5f4623d504a6d9e4fae27e2675fb315d7.jpg)*大礒 正嗣*
 
 ここで勝てば10勝1敗。ベスト8をほとんど掌中におさめることが出来るラインで戦っているのが、日本の大礒 正嗣だ。対戦相手は、これまで何度となく今大会の観戦記事で登場しているカナダのRichard Hoaen（リチャード・ホーエン）。
 
@@ -205,7 +205,7 @@ Hoaenが《ゆらめく玻璃凧/[Shimmering Glasskite](https://web.archive.org/
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb2_hoaen.jpg) *Richard Hoaen*
+![](https://i.ormos.uk/62/bf/62bf13611364a2bdf5eec507e8726903d9c91b6b66acd7e0567dcdacbfa5206f.jpg) *Richard Hoaen*
 
 流れは間違いなく大礒のものだ。
 
@@ -237,7 +237,7 @@ Hoaenもなんとか5ターン目に《浮き夢のずべら/[Floating-Dream Zub
 
 **Pack 1：神河物語/Champions of Kamigawa**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb2_oisodr.jpg)*大礒 正嗣*
+![](https://i.ormos.uk/4b/b5/4bb55705298eae10fa4f5372f452e779fa4372a8ad00466b31e9c8901c6a76ab.jpg)*大礒 正嗣*
 
 #1 《血の儀式/[Blood Rites](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Rites)》  
  #2 《花火破/[Hanabi Blast](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanabi+Blast)》  
@@ -285,7 +285,7 @@ Geoffrey Siron（ベルギー）黒緑
 
 **Pack 2：神河謀叛/Betrayers of Kamigawa**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb2_fujitadr.jpg)*大礒とともに1番卓でドラフトした藤田 剛史*
+![](https://i.ormos.uk/0d/51/0d510a38839753694410bf155a624bc637952c3d23a78a90970e56c203e44a26.jpg)*大礒とともに1番卓でドラフトした藤田 剛史*
 
 #1 《崩老卑の囁き/[Horobi's Whisper](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper)》  
  #2 《大牙の衆の忍び/[Okiba-Gang Shinobi](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi)》  
@@ -479,7 +479,7 @@ Geoffrey Siron（ベルギー）黒緑
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb2_kaji.jpg)*鍛冶 友浩*
+![](https://i.ormos.uk/42/92/42927a7a81854105bc740b4115d6becd8fc7456077f05627c438d3d4974d9db9.jpg)*鍛冶 友浩*
 
 ここまでを9勝2敗で勝ち上がっている鍛冶 友浩。彼は、昨日の英語版Blog記事の中でベスト8メンバー予想として名前が挙げられていたほどの注目のプレイヤーである。それだけ、チーム『One Spin』としてプロツアーでベスト4入賞したときの輝きが印象的だったということだろう。
 
@@ -493,7 +493,7 @@ Geoffrey Siron（ベルギー）黒緑
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb2_id.jpg) *Top 8一番乗りを果たした大礒とSiron*
+![](https://i.ormos.uk/ef/93/ef93a2f20a2d4f719b4873f93032cfcd6891d12ad5a803d9c8e77a4e1a841a23.jpg) *Top 8一番乗りを果たした大礒とSiron*
 
 *   第13回戦の段階で大礒 正嗣がGeoffery SironとIntentional Draw（ID）を選択し、なんと大礒は個人として5回目のプロツアーサンデー進出を決めたことに。
 

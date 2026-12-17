@@ -189,7 +189,7 @@ Mr. Venters, Mr. Baxa, and Ms. Nielsen will be signing
  Saturday, October 29 - 10AM-6PM  
  Sunday, October 30 - 10AM-4PM
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <img src="http://www.wizards.com/events/images/tom_baxa.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>Tom Baxa</td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <img src="http://www.wizards.com/events/images/Terese_Nielsen.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>Terese Nielsen</td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <img src="http://www.wizards.com/events/images/tom_baxa.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>Tom Baxa</td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <img src="https://i.ormos.uk/24/43/2443b4b346e7247406f8dd9ff0a8dfe782240ae43d359872dcc16bb3d735f45d.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>Terese Nielsen</td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ###  Side Event Schedule
 

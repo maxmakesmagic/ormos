@@ -63,7 +63,7 @@ render_recovery: []
 すべてのチームに課せられたノルマは4勝2敗。つまり、緒戦ながら...このラウンドを落としてしまったチームは早くも崖っぷち間際という一戦である。  
 **■Budde(赤緑) vs. Rood(青白) –Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a967.jpg)Roodはフューチャーマッチが苦手であるそうだ。どうも、スポットライトの下ではこっちが事故るか対戦相手が完璧なスーパードローを見せ付けるかという一方的な展開に陥ってしまうことが多いからだとか。そして、今回はその後者であるようだった。
+![](https://i.ormos.uk/22/4a/224ae4bce05b5f4ab2135eb9eb814548ed9412475161a04bd437220daa087ea6.jpg)Roodはフューチャーマッチが苦手であるそうだ。どうも、スポットライトの下ではこっちが事故るか対戦相手が完璧なスーパードローを見せ付けるかという一方的な展開に陥ってしまうことが多いからだとか。そして、今回はその後者であるようだった。
 
 2ターン目に《ワイアウッドのエルフ/[Wirewood Elf](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf)》、3ターン目に《ワイアウッドの野人/[Wirewood Savage](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage)》...という抜群のスタートダッシュを見せ付けたKai Buddeは《クローサのむさぼり獣/[Krosan Vorine](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Vorine)》でRoodの《慧眼のエイヴン/[Keeneye Aven](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keeneye+Aven)》を討ち取った。
 
@@ -75,7 +75,7 @@ Roodが《砂の皮膚/[Sandskin](https://web.archive.org/web/20030912000000/htt
 
 **■Blume(赤黒) vs. Wolfman(赤緑)-Game 1, 2, 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a966.jpg)
+![](https://i.ormos.uk/2e/f3/2ef337d6f5624f916eaa587e87b13b909ebf8ed63a80d2c07dc808e5821540af.jpg)
 
 なんというか、緒戦は非常に単純だった。赤黒のMarco Blumeよりも赤緑のSteve Wolfmanから展開されるクリーチャーのほうがとにかくサイズで勝っていたのだ。本当にあっという間の出来事だった。しかしながら、そんなMarcoも二戦目は《朽ちゆく猛禽/[Putrid Raptor](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Raptor)》の奮闘でなんとかダメージレース上では互角の戦いを展開し、返すターンのWolfmanの総攻撃では確実に負けてしまうという...一見するとやぶれかぶれなアタックを敢行し、そこで「博打敢行！」とばかりに《うつろう爆発/[Erratic Explosion](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion)》によって残り4点のライフをなんとか削りきるという勝負師ぶりを見せ付けた。...サイズ勝負となったら勝ち目の無いBlumeにとっては、ここで大勝負といくしかなかったのだろう。そして、Blumeは賭けに勝ったのだ。
 
@@ -94,7 +94,7 @@ Wolfmanもトップデッキした《針撃ちゴルナ/[Needleshot Gourna](http
 
 中盤にいたって《霧衣の金切り魔/[Mistform Shrieker](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Shrieker)》を展開できたBaberowskiは《草原の十字軍/[Grassland Crusader](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grassland+Crusader)》のサポートもあって一方的なダメージクロックをつくりあげることとなる。しかし、攻め手を欠いていたにせよPollockはひたすら無駄カードを《アンデッドの剣闘士/[Undead Gladiator](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Gladiator)》のサイクリングを媒介して新鮮なドローと交換し続けてきたわけであり、これも間も無く《ナントゥーコの鞘虫/[Nantuko Husk](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)》をコントロールした上での《脅しつけ/[Threaten](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten)》という手段によって除去されてしまう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a964.jpg)
+![](https://i.ormos.uk/c5/9d/c59d99dd3f8f416e899b217bed53af02f016cd5f0d6bc76ffce28c42bf7a7f84.jpg)
 
 Pollockがとにかくサイクリングし続けたのは、彼のデッキに隠れ潜んでいる二枚の爆弾カードを調達するためだった。しかし、《包囲攻撃の司令官/[Siege-Gang Commander](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander)》も《沈黙の死霊/[Silent Specter](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Specter)》も、《間に合わせの鎧/[Improvised Armor](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Improvised+Armor)》をまとった《疾風衣の侵略者/[Gustcloak Harrier](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Harrier)》という確固たるダメージクロックをBaberowskiが先に確立してしまってからの降臨となり...状況の好転には寄与できなかった。
 

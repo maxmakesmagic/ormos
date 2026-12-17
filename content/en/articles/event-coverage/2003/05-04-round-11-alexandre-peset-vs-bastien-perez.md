@@ -62,7 +62,7 @@ Bastien Perez 1 – Alexandre Peset 0
 
 This time Alexandre's draw was rather better. He played a second turn [Withered Wretch](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withered+Wretch) and [Rotlung Reanimator](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator), and had two [Chainer's Edict](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict)s for both of Bastien's two mana madness outlets.
 
-![Graveborn Muse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graveborn+Muse)
+![Graveborn Muse](https://i.ormos.uk/95/9a/959aa4c574f9d1a08cfc06e029e2c68a2243744986e74d625972803faba0f9fe.jpg)
 
 This left Perez with only uncastable [Arrogant Wurm](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm)s and [Roar](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar)s with only had three lands in play. He conceded when Alexandre made a turn six [Graveborn Muse](https://web.archive.org/web/20030504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse) as he was only on eight and nothing in his deck could save him.
 

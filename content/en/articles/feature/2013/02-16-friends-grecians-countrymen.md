@@ -71,7 +71,7 @@ That's what makes this Pro Tour that much more memorable for Othan Vatsis, Ioann
 
 Even more impressive, all but Kalogerinis made it to Day 2.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/greek.jpg)  
+![](https://i.ormos.uk/4f/40/4f400b8be7720f1785b0edabb2fe84eac581ba0e125ed134c61ddb3761a49550.jpg)  
 *Othan Vatsis, Ioannis Dimitrakis, and John Kalogerinis from Greece along with Andreas Photiou from Cyprus got the chance to compete in their very first Pro Tour this weekend.* 
 
  

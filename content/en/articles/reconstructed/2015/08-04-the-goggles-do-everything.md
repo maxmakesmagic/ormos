@@ -217,7 +217,7 @@ Additionally, I still want more sources of card advantage. Fortunately, red has 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shrapnel+Blast)](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)
+[![](https://i.ormos.uk/32/05/32051022516968eadc2003c68c8e62788cd2ed8db32eede980ce3e814d39c4fc.jpg)](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exquisite+Firecraft)](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exquisite+Firecraft)
 

@@ -165,7 +165,7 @@ Except he was at eight. Frank had to commit tapping his Kabuto Moth in order to 
 
 Eventually, Frank went for the latter and committed his Kabuto Moth. Terry not only had an arcane spell, but it was Soulless Revival bringing back a spirit for another Thief of Hope activation on Terry’s next turn. Now it was Frank’s turn to bluff a Candles' Glow, but the Malaysian player did not have the luxury of considering a bluff and sent everyone over on his next turn. Frank could only offer his hand in concession. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptnag05/qf2_3.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Soh's bluff revealed a Magic mind of the highest order.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/27/af/27af393621178717a59e6fc1a634797e89b2c2f94339671a980d4700da6bf5b4.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Soh's bluff revealed a Magic mind of the highest order.</td>&#10;    </tr>&#10;  </tbody></table>
 
 It was one of the most exciting endgames I have ever witnessed. It is rare that you see the bluffsmanship of the game play such a decisive role in such a high-stakes match. The last time I can remember seeing anything like it was in Game 2 of Jon Finkel’s [quarterfinal match with Benjamin Caumes](/en/events/2003/ptyok03/quarterfinals-jon-finkel-vs-benjamin-caumes) at Pro Tour–Yokohama. Jon shot a Wirewood Herald with Sparksmith knowing full well that Caumes would fetch a Timberwatch Elf. Jon did not have a second goblin to enable his Sparksmith to kill the elf when it came down, but Caumes could not know that. Jon played like the second goblin was lurking in his hand the entire time and as a result Caumes did not play the Timberwatch until it was too late and Jon took the game.
 
@@ -173,7 +173,7 @@ Another exciting aspect of sitting in the whisper booth was the opportunity to t
 
 When players came to this past weekend’s event, they were greeted with free snacks, beverages, pens and paper, and abundant land for side drafting. They were also pointed in the direction of the brand-spanking new [Pro Players' Lounge](/en/events/2005/ptnag05/live-coverage-of-2005-pro-tour-nagoya-9). The Lounge was a players-only area where the participants could go between rounds to unwind. There were complimentary snacks and beverages, free Internet and long-distance phone service, and plenty of the players' favorite movies playing at all times. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptnag05/pl5.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>The Pro Players' Lounge offered a place to relax.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/2c/45/2c45a5094403e2f203b48894eeed74f36fe5f80302793c4527ec98cb39454308.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>The Pro Players' Lounge offered a place to relax.</td>&#10;    </tr>&#10;  </tbody></table>
 
 From the moment they walked in until the minute they left, the players were dealing with a kinder, gentler Pro Tour. There are plenty of other developments on the horizon -- but they are not quite ripe enough to be plucked from the grapevine just yet.
 
@@ -207,7 +207,7 @@ I never heard back from him and I never went back and incorporated anything abou
 
 I will be doing a column with members of the Nagoya Top 8 in the near future, but I wanted to take time out of this column to call some attention to the remarkable Pro Tour run that Richard Hoaen is experiencing. At the last four Limited Pro Tours, Hoaen has finished in the Top 16 with one Top 8 to show for it. I shared a plane ride with Richard from Nagoya to Narita Airport, and he agreed to talk about his recent success and relative anonymity.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptyok03/a720.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Rich Hoaen, during his Top 8 appearance in Yokohama.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/f4/7d/f47d8e39a444ed1acebdebe223b46e9c65ba3646dec56c402f07b78b129f2030.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Rich Hoaen, during his Top 8 appearance in Yokohama.</td>&#10;    </tr>&#10;  </tbody></table>
 
 **BDM: Tell me about your recent Limited PT finishes.**
 
@@ -229,7 +229,7 @@ I will be doing a column with members of the Nagoya Top 8 in the near future, bu
 
 **Rich**: There are three distinct stages of the Canadian **Magic** Community. It begins with the Eric Tam, Terry Borer, Paul McCabe stage. That was when Canada was at the forefront of worldwide **Magic** with two of the best players in the world and a host of other very solid pros. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/worlds04/sf1_2.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Aeo Paquette is 2-for-2 in Top 8s.</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/0e/70/0e70f81547b5374203cc5ad5c67530620607537523b38ee921f256a0b5b2de5f.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Aeo Paquette is 2-for-2 in Top 8s.</td>&#10;  </tr>&#10;</tbody></table>
 
 Then there is the era of Gab Tsang, Gary Wise, and Ryan Fuller. They were probably the best players Canada ever had, but were overshadowed because the world had caught up so much, and they were competing with the likes of Jon Finkel and Kai Budde.
 

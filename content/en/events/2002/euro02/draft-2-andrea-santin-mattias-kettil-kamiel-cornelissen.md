@@ -58,7 +58,7 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a936.jpg)
+![](https://i.ormos.uk/28/10/2810dfe620f8a0caad7fa06ca63c725ab5387dc0f1809ef322cde2a8077adb7c.jpg)
 
 A lot of Pro Points seated themselves at table 3 for draft number 2, namely Mattias Kettil, Andrea Santin and Kamiel Cornelissen (in that particular order). The other five players at this table are all virtually unknown, however, they all proved they can play by obtaining the necessary 3-0-1 or better record. It would be interesting to see if these pros could cooperate with each other in order to dominate the table. The packs however, deemed otherwise.
 

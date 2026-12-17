@@ -156,7 +156,7 @@ The skills of this challenge are ones that designers use every day. So how'd our
 
 ### Mark Globus
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_mark-globus_picMain_en.jpg)**Card #1 (Conrad Corbett) – “Do twice” instant or sorcery** 
+![](https://i.ormos.uk/9f/d2/9fd2ba18706ebf441f475c2a24561df2a95e22a9cf621dfd9db9334f22fd2802.jpg)**Card #1 (Conrad Corbett) – “Do twice” instant or sorcery** 
 
 > **Nightmares upon Nightmares** (uncommon)  
 >  3BB  
@@ -238,7 +238,7 @@ This artifact appears at first to be simple deck thinning, but also provides a n
 
 ### Graeme Hopkins
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_graeme-hopkins_picMain_en.jpg)**Card #1 (Conrad Corbett) "Do twice" instant or sorcery (uncommon)** 
+![](https://i.ormos.uk/1c/b6/1cb650edf3801367b5eb73e98cc84c08ede467dd8d2b1cabe1e1a0c9e686ec78.jpg)**Card #1 (Conrad Corbett) "Do twice" instant or sorcery (uncommon)** 
 
 > **Brain Surgery** (uncommon)  
 >  XB  
@@ -326,7 +326,7 @@ Auratide seems like an interesting Timmy mechanic, so I tried to make an interes
 
 ### Alexis Janson
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_alexis-jansen_picMain_en.jpg)"Once Again With Feeling" (this was fun, wish I had room to submit about twice as many cards for this one)
+![](https://i.ormos.uk/61/32/61320ceca9b7ef1e88939b33ec5b76b33cab011e8036f6b7d578de718ab783e2.jpg)"Once Again With Feeling" (this was fun, wish I had room to submit about twice as many cards for this one)
 
 **Card #1 (Conrad Corbett) - "Do twice" instant or sorcery** 
 
@@ -345,7 +345,7 @@ Very few effects are "interesting" done twice in sequence, compared to simply af
 >  3/3  
 >  Whenever you play an instant or sorcery spell, sacrifice Jokul Hopper. For each red mana spent on that spell, each player sacrifices a permanent.
 
-Effects must be fair but interesting at a range of sizes. My devious side wanted "spells cost you an additional ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif) to play" as a "benefit". Common seems obvious with "firebreathing", so I went splashy rare. It's intentional you can play multiple instants; mandatory sacrifice keeps it distinct from Braids.
+Effects must be fair but interesting at a range of sizes. My devious side wanted "spells cost you an additional ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) to play" as a "benefit". Common seems obvious with "firebreathing", so I went splashy rare. It's intentional you can play multiple instants; mandatory sacrifice keeps it distinct from Braids.
 
 **Card #3 (Christopher Jablonski) - Aura that moves** 
 
@@ -398,7 +398,7 @@ Not every pyre card needs graveyard-related effects- sometimes pyre would just b
 >  Whenever a creature or spell deals damage to a player, that player may pay 1. If that player does, he or she draws a card.  
 >  2: Awenyedd, Truth Incarnate becomes an enchantment. (It's no longer a creature. This effect doesn't end at end of turn.)
 
-Random thought- A tap activation could be more interesting than just adding mana on some other cards. The ability can't rely on it being a creature, but the best ones will still interact with it as a creature. I think this card could also be ![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif), with a different flavor.
+Random thought- A tap activation could be more interesting than just adding mana on some other cards. The ability can't rely on it being a creature, but the best ones will still interact with it as a creature. I think this card could also be ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif), with a different flavor.
 
 **Card #8 (Landon Winkler) - Card that subtly plays well with auratide** 
 
@@ -412,7 +412,7 @@ Obvious auratide supporters would fill your graveyard or bounce permanents. I ha
 
 ### Chris Luhrs
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_chris-luhrs_picMain_en.jpg)**Card #1 (Conrad Corbett) - "Do twice" instant or sorcery**
+![](https://i.ormos.uk/56/09/56096b9818cde394f966839b062c662cd691b1f991f379130ead1630943bd5bc.jpg)**Card #1 (Conrad Corbett) - "Do twice" instant or sorcery**
 
 > **Till Thoroughly** (Uncommon)  
 >  1GG  
@@ -499,7 +499,7 @@ This card makes auratide activations get you anything in your graveyard, which i
 
 ### Kenneth Nagle
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_kenneth-nagle_picMain_en.jpg)**Card #1 (Conrad Corbett) – "Do twice" instant or sorcery**
+![](https://i.ormos.uk/b1/45/b145e8cd19a638de96f5866db343e7773e90157c9dbf5611141fadc8acf53075.jpg)**Card #1 (Conrad Corbett) – "Do twice" instant or sorcery**
 
 > **Rupture Eardrums**  
 >  Uncommon  
@@ -558,7 +558,7 @@ Strangest task. The rules do allow you to begin playing a spell whose 'stack' ef
 >  Put one or more target creature cards from your graveyard on top of your library in a hidden order. Target opponent names a card, then reveals the top card of your library. If it's the named card, put it into your graveyard. Otherwise, put it into play.
 
 (Operation: Bone Harvest)  
- I'm a proponent of this mechanic in white (my Strategic Retreat): militaristic strategy involving planned attacks and reserve troops. Retemplating to "For each creature card - mind game" makes it saucier, but less parallel to Infernal Contest. I flipflopped amongst ![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif) / ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif) / Instant / Sorcery.
+ I'm a proponent of this mechanic in white (my Strategic Retreat): militaristic strategy involving planned attacks and reserve troops. Retemplating to "For each creature card - mind game" makes it saucier, but less parallel to Infernal Contest. I flipflopped amongst ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) / ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) / Instant / Sorcery.
 
 **Card #6 (Noah Weil) – Uncommon "Build around me" spell with pyre** 
 
@@ -597,7 +597,7 @@ Arduous Task. This Peel from Reality upgrade playtested the best of my ideas. Mo
 
 ### Ryan Sutherland
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_ryan-sutherland_picMain_en.jpg)
+![](https://i.ormos.uk/b7/8e/b78e7b125ba59b82812262e0fbd79714b6a1bd753f186f2182d1fcc11a9ca071.jpg)
 
 I'll take the physical challenge, Mark.
 
@@ -618,7 +618,7 @@ Originally, I created this as a Victimize variant, but when I remembered how muc
 >  2/2  
 >  Whenever you play a creature, for each RRR you spent on that spell, Skritano Weredragon gains +3/+3, flying and is a Dragon until end of turn.
 
-The statement I wanted to make with this card was: Werewolves are pansies. Wanting the rare Skritano to be reminiscent of Shivan Dragon when he changed over, the first three mana invested match Shivan's stats. From there his firebreathing is mimicked by each additional ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif) pumping his power by three.
+The statement I wanted to make with this card was: Werewolves are pansies. Wanting the rare Skritano to be reminiscent of Shivan Dragon when he changed over, the first three mana invested match Shivan's stats. From there his firebreathing is mimicked by each additional ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) pumping his power by three.
 
 **Card #3 (Christopher Jablonski) Aura that moves** 
 
@@ -691,7 +691,7 @@ Have a great Turkey Day
 
 ### Scott Van Essen
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_scott-vanessen_picMain_en.jpg)**Card #1 (Conrad Corbett) – “Do twice” instant or sorcery**
+![](https://i.ormos.uk/a0/37/a03717ebea4049ebddbeddbabba3335c2a190a95c3793cd0b51b431c3b7123d2.jpg)**Card #1 (Conrad Corbett) – “Do twice” instant or sorcery**
 
 > **Pain Intensification** (Uncommon)  
 >  1R  

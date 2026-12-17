@@ -195,7 +195,7 @@ Kenji Tsumura, 3-0
 
 [6](/nl/articles/event-coverage/2005/05-06-round-6-standings) [5](/nl/articles/event-coverage/2005/05-06-round-5-standings) [4](/de/articles/event-coverage/2005/05-06-round-4-standings) [3](/de/articles/event-coverage/2005/05-06-round-3-standings) [2](/de/articles/event-coverage/2005/05-06-round-2-standings) [1](/de/articles/event-coverage/2005/05-06-round-1-standings)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jqf1_1.jpg)*KDWのデザイナーである石田格からアドバイスを受ける津村健志*
+![](https://i.ormos.uk/46/b1/46b1900ba1a482d49601e5ea83d4ef59f3eccac2f67dd8d04d62e21c3482e2be.jpg)*KDWのデザイナーである石田格からアドバイスを受ける津村健志*
 
 この神河ブロックという環境をベスト8進出プレイヤーたちの肖像から分析するのなら、そこは一面の緑色の世界に純白の花一輪といった景色である。
 
@@ -234,7 +234,7 @@ Cimeraは《梅澤の十手/ [Umezawa's Jitte](https://web.archive.org/web/20050
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jqf1_2.jpg)*《メロク》からトークンを展開した津村健志*
+![](https://i.ormos.uk/7a/d5/7ad5fc6dc43e7242cbb4e6f02f8bdae16693adb340e22f4d3c28109fed5853b0.jpg)*《メロク》からトークンを展開した津村健志*
 
 後手の津村健志は2本続けてのテイクマリガン。対してCimeraは先攻1ターン目に《今田家の猟犬、勇丸/ [Isamaru, Hound of Konda](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda) 》という最高のスタートを見せた。津村も《師範の占い独楽/ [Sensei's Divining Top](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) 》を1ターン目に設置する。
 
@@ -273,7 +273,7 @@ Cimeraは次の1点アタックの後にフルタップで《塵を飲み込む�
 
 Cimeraが手札から《八ツ尾半/ [Eight-and-a-Half-Tails](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eight-and-a-Half-Tails) 》と《梅澤の十手/ [Umezawa's Jitte](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) 》をプレイしてターンを返すと、津村は《桜族の長老/ [Sakura-Tribe Elder](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) 》のサーチによってでデッキをシャッフルしてから《師範の占い独楽/ [Sensei's Divining Top](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) 》でライブラリーをまさぐり、《最後の裁き/ [Final *Judgment*](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment) 》を一閃。
 
-![Meloku the Clouded Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
+![Meloku the Clouded Mirror](https://i.ormos.uk/54/ee/54ee744c22e724fe42bf275099eb6ec62f2cc4259a4ae0c8e6205f31b81f4bbf.jpg)
 
 さらに津村は13枚の土地を並べた状態から《曇り鏡のメロク/ [Meloku the Clouded Mirror](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror) 》を召喚し、《春の鼓動/ [Heartbeat of Spring](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring) 》ゆえに浮いたマナでトークンを早速1つ作った。さらに《魂無き蘇生/ [Soulless Revival](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival) 》に《摩滅/ [Wear Away](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+Away) 》を連携させ、《梅澤の十手/ [Umezawa's Jitte](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) 》を破壊しながら《桜族の長老/ [Sakura-Tribe Elder](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) 》を回収した。
 
@@ -546,7 +546,7 @@ Olivier Ruelはおどけながら《春の鼓動/ [Heartbeat of Spring](https://
 
 Ruelの次なる《最後の裁き/ [Final *Judgment*](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment) 》は通ってしまうものの、スタックして《花の神/ [Hana Kami](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) 》をリアニメイトし、その《花の神》を生贄にささげて《木霊の手の内/ [Kodama's Reach](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) 》を手札に戻す。さらに《桜族の長老/ [Sakura-Tribe Elder](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) 》を生贄に捧げて土地をサーチする津村だった。そして、2匹目となる《鼠の墓荒らし/ [Nezumi Graverobber](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Graverobber) 》を召喚し、さらに《木霊の手の内/ [Kodama's Reach](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) 》を詠唱して12マナ域に到達してターンを返す。
 
-![Ink-Eyes, Servant of Oni](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ink-Eyes%2C+Servant+of+Oni)
+![Ink-Eyes, Servant of Oni](https://i.ormos.uk/5c/b6/5cb67d89452fa32a04554e78ea885c2f267125622745ca5e068ffb75b4c15f53.jpg)
 
 一方でRuelは《木霊の手の内/ [Kodama's Reach](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) 》をプレイしてから《頭蓋の摘出/ [Cranial Extraction](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) 》を通し、津村の《花の神/ [Hana Kami](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) 》をここでゲームから取り除く。
 
@@ -604,7 +604,7 @@ Ruelはなんともやりきれない表情で《明けの星、陽星/ [Yosei, 
 
 しかし、《師範の占い独楽/ [Sensei's Divining Top](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) 》を起動したRuelは高笑いをはじめた。そこには《激動/Upheaval》ならぬ《星の揺らぎ/ [Sway of the Stars](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars) 》の姿があったからだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jsf1_1.jpg)*準決勝戦は3-0のストレートで決着した*
+![](https://i.ormos.uk/42/08/42081fc2c04d02a77e20d0170080ea245ae2b03000ef5ab0d706e1aaffaea207.jpg)*準決勝戦は3-0のストレートで決着した*
 
 さあ、ゲームは第1ターンに戻る。
 

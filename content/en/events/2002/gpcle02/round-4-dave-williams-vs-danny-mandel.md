@@ -79,7 +79,7 @@ render_recovery:
   - Faceless Butcher
   occurrences: 42
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a971.jpg)
+![](https://i.ormos.uk/1b/2c/1b2c5ca3fc8c47576cb6334d8589bd8ec2f66c85fa5a1398fc5ca4256f55be87.jpg)
 
 When Dave Williams was suspended from the DCI following his disqualification at World Championships last year, many believed his career as a mage was over. A year is a long time to go without playing at the highest level, and without the incentive of the next big event, it's hard to keep in practice. Magic Online has gone a long way to keeping his ring rust at bay. He's knows he's got a lot to prove, and he's eager to do so.
 

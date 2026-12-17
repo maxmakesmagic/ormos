@@ -69,7 +69,7 @@ As this was the first Modern Premier Event since *Amonkhet*'s release, there was
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vizier+of+Remedies)](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Druid)](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)
+[![](https://i.ormos.uk/51/50/51504193dfd85615743abda88d8e719e8711757b984f310f43e52fc249572d2c.jpg)](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)
 
 [Vizier of Remedies](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies) was cited as the most impactful card and it was seen in various shells including Elves, Abzan Company, as well as Kiki-Chord. Together with [Devoted Druid](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid), you were able to generate infinite mana as quickly as turn three. Once you were swimming in unlimited power, you could summon [Duskwatch Recruiter](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter) to "draw" your entire deck before creating an infinitely huge [Walking Ballista](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) to seal the deal.
 
@@ -147,7 +147,7 @@ Before *Aether Revolt*, Soh had already been working on his current list but he 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cast+Out)](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Out)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disenchant)](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant)
+[![](https://i.ormos.uk/03/4c/034c19b9addc7146c66b9c079f199be7fd42623614cf7b0f8b3027ce4e3b07df.jpg)](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant)
 
 Before he left for his next round, he added that Death’s Shadow was still the best deck, while the Company decks have actually weakened with the addition of [Vizier of Remedies](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies).
 
@@ -241,7 +241,7 @@ Nicholas Wong had played *Magic* from the very beginning and he was known for be
 
 When it came to metagame positioning, Wong felt like he "was on Level 3. Level 1 were the [Death's Shadow](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) decks and then Level 2 were the decks which beat [Death's Shadow](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow), such as Dredge and [Living End](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End). Level 3 are the ones good against Dredge and [Living End](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End), so I feel like that's where I am. The [Vizier of Remedies](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies) decks I categorize them somewhere between Level 1 and Level 2, because there hasn't been any track record of them succeeding on Premier Events just yet. Even the 5-0 decklists on *Magic* Online are quite different from one another so we're not quite sure which is the best build at the moment."
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)
+[![](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyretic+Ritual)](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyretic+Ritual)
 

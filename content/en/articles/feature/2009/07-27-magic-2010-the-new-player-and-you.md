@@ -79,7 +79,7 @@ render_recovery: []
 ---
 *Magic 2010* is out on the street and it sure feels good! It has been almost two years since former co-worker Jake Theis and I first discussed the idea of revamping the core set so that we could make it a yearly occurrence, and after many meetings, playtests, and pitches, I'm so happy for it to be a reality. Adding to my good feelings, all initial indicators are that you, the community, have embraced it. There is still much to learn as we head into the first-ever core set Limited Grand Prix season, but so far I couldn't be happier with how things are going.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature49_2010.jpg)
+![](https://i.ormos.uk/16/b0/16b05fbe2c10c00c6af2e32ee3b438669eca43af6abc4720cf559c801603f088.jpg)
 
 My plan with this article was to answer questions about the set from readers that I solicited on Twitter, but first I want to lay out my top-line philosophy for *Magic 2010* in a way that I couldn't properly articulate until I had to do so for the 2011 core set design team—a year after I started work on M10!
 
@@ -89,7 +89,7 @@ To do that, we had to loosen up some of our own rules regarding concepts, color 
 
 ### Concept
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature49_cross1.jpg)
+![](https://i.ormos.uk/c2/94/c2941c00e1408a1fd4f3d3fbe34f4fa72f8de503ebb7a5108ee4b4d7ccf2dae6.jpg)
 
 On the concept front, we made sure to include some creatures that aren't really part of current *Magic* world building, like Djinns, Unicorns, and Sirens, because we expected them to be familiar to most fantasy fans; don't expect to see those creature types used very often outside the Core Set going forward unless we end up on a very high-concept world that would call for them. But we also made progress on some problems we'd been wanting to solve for a while that should pay off in perpetuity, like coming up with a Merfolk concept that actually *works* when showing them battling on land, firmly establishing Hydras as green creatures, and experimenting with a sentient race for black that can be used on several commons (as opposed to the un-sentient, unmotivated Zombie tribe).
 
@@ -115,25 +115,25 @@ The stretching of boundaries on power began with a single card: [Lightning Bolt]
 
 My biggest ally was head developer Erik Lauer, who had a good sense of just how powerful the card would be in the current environment; he told me to "just put it in the file and I'll protect it." Were there a lot of fights over the card? Not many; mainly there was grousing from designers that it was going to be hard to design *other* burn spells in a world that contained [Lightning Bolt](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), which is a fair concern. We tested the heck out of it and deemed it safe ... enough. The inclusion of this card in *Magic 2010* is one of my favorite things about the set, as it clearly sends a message to all the enfranchised players that we're doing things differently, while at the same time hitting all the necessary "resonant" notes for new players.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature49_boltsplash.jpg)
+![](https://i.ormos.uk/d2/36/d236896e49c524b62b938fab2ba90336ab618100d1a3af2a556232d75ffd89f3.jpg)
 
 ### Elegance
 
 Lastly I'll touch on elegance, and the poster child for our reevaluating of that characteristic of cards is another old-school burn spell, [Fireball](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball). I'll quote former R&D intern and *magicthegathering.com* author Noah Weil from his article [Why I Play](https://web.archive.org/web/20090727000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/nw57): "First off, of course the fantasy stuff was cool. God knows what [Fireball](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) did, but [Fireball](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)! Whatever it made happen, other wizards surely wanted no part of it." Is [Fireball](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) the simplest burn spell we could have chosen? No, that would be [Blaze](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze). But is it the one you want to show a new player first? Maybe. Maybe just the fact that it's called "[Fireball](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)" makes them excited to slog through that awkward rules text and, ideally, when they're done, they say, "Oh, I get it." I feel extra text can be worth it on cards if the payoff is there, and that the simplest idea is not necessarily the best one.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature49_fireballsplash.jpg)
+![](https://i.ormos.uk/f6/97/f697adaace7df6b16ba1da814e552e6a344c2b56b4e646bfeaaa926ed1d12b5e.jpg)
 
 ### Meeting Halfway
 
 We challenged ourselves on those four areas—concept, color pie, power, and elegance—and were willing to bend just a little on all of them to meet potential new players half way; there are plenty more examples of these subtle shifts throughout the set if you care to scrutinize it. And what do we want these new player to meet us halfway on? Well, besides needing to fill their heads with terminology, rules, and strategy, we hope they end up thinking that *Magic*'s color division makes inherent sense and is full of possibility. We hope they think our unique fantasy creatures—rhox, viashino, baloth—are awesome and worthy of further exploration. We hope that the visually striking planeswalker cards excite them enough to want to learn all the intricacies of how they work in the game ... and who they are outside of it. But most of all, we want them to grow to love *Magic* the way each of us has.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature49_pw5.jpg)
+![](https://i.ormos.uk/78/07/7807c8fee87c459457afb29cc2bc9882c6362622cd227681166c2167c17fb802.jpg)
 
 The big success for us, though, was to make all these adjustments in a way that our current diehard players—those who already have done all we could have hoped to grow and espouse and breathe this awesome game—would accept and embrace. We really wanted to do it all—to have our cake and eat it, too. While it's not perfect, I think *Magic 2010* got there. I hope you agree; from the looks of things from where I sit, it appears that you do. For that, I thank you all.
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature49_twittericon.jpg)
+![](https://i.ormos.uk/58/99/5899502f971a019ed41c05f8070cb05f8f500d511c7aa9d2c5ad36290497bb48.jpg)
 
 On to Twitter, which I have found to be an enjoyable way to interact with friends, fans, and critics across the web; follow me at @[mtgaaron](https://web.archive.org/web/20090727000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://twitter.com/mtgaaron&origin=) (I've even been known to give away some spoiler cards from time to time).
 
@@ -149,11 +149,11 @@ There are a couple reasons why there aren't enemy-pair dual lands in M10. One, I
 
 As to why the set is fun to draft, I give all kudos to Erik Lauer and his team. I don't think the designers did a single draft while we were putting the set together; all the work on the limited format—solidifying themes and curves and interplay between the colors—was done in development. I, too, enjoy drafting it.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature49_m10duals.jpg)
+![](https://i.ormos.uk/77/06/7706460db13c51681cb0c4975bf8fbe40f5ea45af78f5f565499be55884dd9ff.jpg)
 
 > [**Fenaris**](https://web.archive.org/web/20090727000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://twitter.com/Fenaris&origin=) @[mtgaaron](https://web.archive.org/web/20090727000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://twitter.com/mtgaaron&origin=) What was the setup behind upgrades from Uncommon to Rare/Mythic creatures, like Air Elemental to Djinn & Serra to Baneslayer?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature49_pileofcards.jpg)
+![](https://i.ormos.uk/40/fb/40fb06ecf7b03b77361c161455755e1af1d34ef1e0c3a6ec17a8b9de8eb81014.jpg)
 
 This topic has come up a lot on forums, so I suppose I should talk about it. Historically, core sets have been home to pairs or groups of cards of which one is "strictly better" than another. *Tenth Edition* contained [Scathe Zombies](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scathe+Zombies) / [Nantuko Husk](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk), [Hill Giant](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant) / [Lavaborn Muse](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavaborn+Muse), and [Goblin Piker](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piker) / [Rage Weaver](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rage+Weaver). The trend goes all the way back to Alpha, with [Mons's Goblin Raiders](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mons%27s+Goblin+Raiders) / [Goblin Balloon Brigade](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Balloon+Brigade) and the four-card chain of [Gray Ogre](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Ogre) / [Uthden Troll](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uthden+Troll) / [Granite Gargoyle](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granite+Gargoyle) / [Sedge Troll](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedge+Troll).
 
@@ -165,7 +165,7 @@ We typically don't do such obvious apples-to-apples better cards in the same set
 
 Cards will stay in the new core sets for different lengths of time, just as they did in prior core sets. [Giant Growth](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) has been around since the beginning, [Pacifism](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) since *Sixth Edition*, [Traumatize](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traumatize) since *Ninth*, and [Siege-Gang Commander](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) since *Tenth*. [Counterspell](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) was in seven core sets before leaving; [Treetop Village](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) only one. Many of the new cards debuted in M10 will continue on to M11 and beyond, some will go away and come back later, and others will never be seen again. I'd love to see [Baneslayer Angel](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) back again in M11, for whatever that's worth.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature49_allgiants.jpg)
+![](https://i.ormos.uk/4d/cf/4dcfc55e636a669825f60c066a19bfc85767cf6b406668ceac39fe198447a992.jpg)
 
 > [**MikeXIV**](https://web.archive.org/web/20090727000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://twitter.com/MikeXIV&origin=) @[mtgaaron](https://web.archive.org/web/20090727000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://twitter.com/mtgaaron&origin=) Everyone weeps for control, but at least 'counter target spell' is in the set. What happened to 'destroy target \[non-basic\] land'?
 

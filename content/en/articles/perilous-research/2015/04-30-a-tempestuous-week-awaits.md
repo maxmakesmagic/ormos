@@ -66,7 +66,7 @@ We're just six days away from the release of *Tempest Remastered* on *Magic Onli
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intuition)](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox+Diamond)](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Diamond)
+[![](https://i.ormos.uk/34/52/34526304fa4eaf0ebeb033791ad8fb339e522eb0cae3058fbb742d6a556a295a.jpg)](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Diamond)
 
 **What is *Tempest Remastered*?**
 
@@ -74,7 +74,7 @@ We're just six days away from the release of *Tempest Remastered* on *Magic Onli
 
 I've been playing *Magic* for as long as I can remember, but my first draft was *Urza's Saga*. I remember the release of *Tempest*, *Stronghold*, and *Exodus*. My mom drove me to a local card store and I bought packs. I cracked a [Cursed Scroll](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) in my first *Tempest* Starter Deck (back then Starter Decks were somewhat random packs of 60 or so cards) and I put it in my Red deck despite the objection of my brother and his friends who insisted it wasn't good enough. Their minds were changed very quickly.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursed+Scroll)](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)
+[![](https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg)](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)
 
 The story of Rath block (*Tempest*, *Stronghold*, and *Exodus*) immerses us in a captivating world. The books from the Rath cycle were some of the first actual novels that I read on my own. My younger brother and I would pretend that we were Gerard and Tahngarth as we fought off invisible minions of Volrath's army in our quest to find the pieces of the [Legacy Weapon](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legacy+Weapon).
 
@@ -106,7 +106,7 @@ Flying creatures get better when we have shadow around. The slots taken by creat
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thalakos+Seer)](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalakos+Seer)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dauthi+Horror)](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauthi+Horror)
+[![](https://i.ormos.uk/44/24/44249922d8607eb96bed9643d8d5ba6ec82cef42a59d4d2b5c58e21c2dc444ac.jpg)](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauthi+Horror)
 
 Healthy bodies without text boxes have a weird kind of evasion in *Tempest Remastered*. Most white, blue, and black drafters will have a few two-drops with shadow; and a lot of the time they'll have no inexpensive creatures without it. This makes a vanilla [Grizzly Bears](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) better than it might be in a lot of formats. Securing two-drops is always good, but it's even better when it's unblockable until the fourth or fifth turn a lot of the time, and by then we'll get to use combat tricks to continue applying pressure.
 

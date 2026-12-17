@@ -252,7 +252,7 @@ This wasn't so bad. Levy also had a slowish red/blue deck splashing green for Ge
 
  
 
-![Obliterate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obliterate)
+![Obliterate](https://i.ormos.uk/0b/49/0b499b325dccd8df4e07a2cd16c4f2e914e02ecc6df2087f9ebd06097bbc7727.jpg)
 
 ...[Obliterate](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate).
 
@@ -560,7 +560,7 @@ Red fans: There may be some burninating...
 
  
 
-![Fireblast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireblast)
+![Fireblast](https://i.ormos.uk/26/f5/26f5d045ae87182a1c16b69a80422abb33e07938f430804657dd2f78260aaba0.jpg)
 
 Ladies and Gentlemen...
 
@@ -643,7 +643,7 @@ Unfortunately he ran into me. My deck's like Gruul, only a turn faster and a lot
 
  
 
-![Mogg Fanatic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Fanatic)
+![Mogg Fanatic](https://i.ormos.uk/9d/b7/9db77fe89f00b9dc6c57401ee9f5968665cad7e9442ff63a42f32e3a8028e163.jpg)
 
 Not only is my deck fast, it's also disruptive. Shota's mulligan to five was made even worse when I [Wasteland](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland)ed his first land and [Shock](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)ed his [Greenseeker](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenseeker). I was stuck on one land for a while with a lone [Mogg Fanatic](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) nibbling at Yasooka's life total. I was still able to kill his dredge enablers and keep any dredge cards from hitting the graveyard. He finally got some action the turn I hit three mana and hit him in the face for 11 with [Ball Lightning](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning), Fanatic and [Fireblast](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast).
 
@@ -743,7 +743,7 @@ Getting the deck list for Vintage is actually a complicated tale. I don't own an
 
  
 
-![Flash](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flash)
+![Flash](https://i.ormos.uk/68/c9/68c9b6cece0766d4758858883b46de41380754254ecef18b48a3c8bfc492e665.jpg)
 
 Firstly big thanks go to Judge Julez (Julian Parker) from Manchester for lending me a Hulk-Flash deck complete with all the trimmings. It's a little scary walking around with a deck box where the contents are probably worth more than the laptop bag it's in as well as the laptop, iPod and digital camera.
 
@@ -825,7 +825,7 @@ As for the decklist:
 
  
 
-![Flame-Kin Zealot](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame-Kin+Zealot)
+![Flame-Kin Zealot](https://i.ormos.uk/47/0a/470a00cb39f229da42871ccd3ab6a62f0f945150d48a9599c0e5a3eec3bee96e.jpg)
 
 Mana-less is an apt description. Game 1 this deck doesn't cast any spells. You basically mulligan to a [Bazaar of Baghdad](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bazaar+of+Baghdad) and then start abusing dredge cards until you get enough [Ichorid](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid)s and [Narcomoeba](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)s to flashback a [Dread Return](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return) on [Flame-Kin Zealot](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame-Kin+Zealot) to kill them with a horde of Zombies.
 
@@ -919,7 +919,7 @@ Yeah, I did. On turn two.
 
  
 
-![Chalice of the Void](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+the+Void)
+![Chalice of the Void](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)
 
 Opening hand: [Bazaar of Baghdad](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bazaar+of+Baghdad), [Chalice of the Void](https://web.archive.org/web/20071018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void).
 

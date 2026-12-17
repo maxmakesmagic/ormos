@@ -93,7 +93,7 @@ I actually have to answer a couple rules questions too. (What happens with tramp
 
 Round 2 ends and Steve has to leave to check on his kids - they didn't answer the phone when he called to check on them - so not only is this the first tournament I'm working, I am now doing it solo. Which goes along quite nicely until the tournament is done and now I have to figure out where the final standings are and how to print them, and how to figure them out for the individual pods. (In addition to getting the FNM foils, the players pool, then pick, the rares and foils from their draft; everyone gets picks based on their final standings.) Chris Richter, who has just recently become a judge, helps. He hasn't learned a lot about DCI Reporter yet, but two of us hitting random keys has got to be better than just one. Eventually we do figure it out and everything ends happily.
 
-![](http://www.wizards.com/sideboard/images/GPMINN01/990.jpg)  
+![](https://i.ormos.uk/ef/ac/efac53c3b4bbfae076a0902a4c5a0db1713936dd92c46675a9f340615a7c41b9.jpg)  
 *Steve Port, Tournament Organizer*
 
 Steve shows up after we've finished. His kids had called about 10 minutes after he left, so we knew he'd be back, but still it's quite a drive for him.
@@ -162,7 +162,7 @@ GP weekend; GP trial. Pete is playing; I really don't have to, so I'm just obser
 
 ### SEPTEMBER 25, 2001
 
-![](http://www.wizards.com/sideboard/images/GPMINN01/998.jpg)  
+![](https://i.ormos.uk/39/fb/39fbce5e408c1554bc019bc090c246f4b7518bc5b6867347c8c0d56ac0c616ba.jpg)  
 *Opening judges meeting at GP Minneapolis*
 
 This is it; the big day. I have no clue what I will be doing; all I know is I need to be there by 8:00. I get downstairs and Steve hands me a striped shirt. Oh my. Chris and I start handing out registration slips/blank decklists to people until the judges' meeting. I also meet Sheldon Menery, the head judge. "Hello," he says, "It's a pleasure to meet me!" I'm so busy trying not to drop things that I can't come up with an equally snappy reply.
@@ -175,7 +175,7 @@ We collect the 410+ decklists. There's a small miscommunication, and people are 
 
 We have administrative support for actually doing deck checks, but still I have to swoop down and nab decks at the appropriate time. I think I must have been successful; people look rather startled when I step in to take their decks.
 
-![](http://www.wizards.com/sideboard/images/GPMINN01/961.jpg)  
+![](https://i.ormos.uk/68/16/6816fed5e67fba6de7971caa7d562dda52bcd13a6d02f2dafa4a8325f4efde17.jpg)  
 *Deck checks are an important judge's job*
 
 I answer some rules questions. I give out penalties. I am called to watch a game for slow play. Some of the other judges (including Sheldon and Kevin) listen in when I'm giving rulings; I could use some fine tuning, but I don't make any major mistakes. Fortunately one of the calls I get involves Unnatural Selection, Pure Reflection and a gating creature - I can make that one in my sleep. We were not assigned to cover specific tables; Sheldon felt we would be more efficiently used if all of us felt free to wander the entire floor. This is nice because one does get to see more of the tournament. It does involve a bit more walking, as well as a concerted effort not to just focus on the higher tables. This also is a REL 4 event; we have to sign the match slips and we get to turn them in. There is a lot of calling of "Judge!" as matches finish. I am definitely starting to get twitchy.

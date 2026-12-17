@@ -158,9 +158,9 @@ I also love the wackiness of the card's flavor. How can you beat a giant crab th
 
 A few years went by and I began to get 'serious' about *Magic*. Winning had become important to me, and I was willing to leave my [Leviathan](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leviathan)s and [Narwhal](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narwhal)s behind in order to do so. The two cards that immediately jumped out as perfect additions for the deck were [Capsize](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Capsize) and [Palinchron](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron). I knew that I could combine them with the [High Tide](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide)s I already had to create infinite mana and bounce every permanent on the board.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Palinchron)](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron)
+[![](https://i.ormos.uk/f9/28/f928996e7ed6cdb2cf1db49fa8ce591397e4a98065076b08e14d366df950b783.jpg)](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Capsize)](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Capsize)
+[![](https://i.ormos.uk/8d/a5/8da51858c5bc0f29fd479eb07d078226aa07b28940f5af9357f3b922a3bb9466.jpg)](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Capsize)
 
 <section class="archive-deck" data-deck id="_blue_meanies">
 <h2>Blue Meanies</h2>

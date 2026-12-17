@@ -76,7 +76,7 @@ As mentioned earlier, at last year's U.S. Nationals, Antonino De Rosa was halted
 
 Friends with a lot of respect for each other's **Magic** talent, the two were quite disappointed that one would have to knock the other out of Top 8 contention. Antonino ran a Rakdos deck that abuses Greater Gargadon, while Luis Scott-Vargas played an eccentric blue-green-white Chord of Calling concoction.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/Fm14_derosavargas.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The crowd was thick around the final feature matches of the day.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/98/db/98db579fb5e8de269709e5dc3c1c1c79f39c011e9dba1b78a511f5c90f74e824.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The crowd was thick around the final feature matches of the day.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 1
 
@@ -112,7 +112,7 @@ Ant again used Threaten as a bounce spell on Arcanis. Luis cast Chord of Calling
 
 De Rosa 1, Scott-Vargas 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/Fm14_derosa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino was playing for a spot in his third consecutive U.S. Nats Top 8.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b0/7a/b07aa90bd606181f3f1f50657d8886041e96b7c4e851eefd87759bed70093f7f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino was playing for a spot in his third consecutive U.S. Nats Top 8.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 3
 

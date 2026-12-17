@@ -48,7 +48,7 @@ render_recovery: []
 
 L'ambiance est amicale a cette table ou Olivier Ruel joue blanc/bleu controle face a Johann Roussel avec counter-rebelles. 
 
-Olivier gagne le pile ou face et va commencer. Les deux joueurs ont un depart plutot moyen vu qu'Olivier ne pioche pas de troisieme terrain malgre 2 Connaissance Accumulee et que Johann ne tire pas de mana blanc sur son Brainstorm. Ce dernier pioche enfin plaine et pose Meddling Mage, annoncant " Colere de Dieu ". Il poursuit avec un Faucon Provocateur, qui lui permettra de recruter d'autres rebelles rapidement ; alors qu'Olivier ne pioche toujours pas assez de terrains et voit ses points de vie fondre sans possibilite de lancer Colere. La partie se termine rapidement, une fois Reine des Jhovall sur table et Olivier ne pouvant plus la gerer.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/876.jpg)
+Olivier gagne le pile ou face et va commencer. Les deux joueurs ont un depart plutot moyen vu qu'Olivier ne pioche pas de troisieme terrain malgre 2 Connaissance Accumulee et que Johann ne tire pas de mana blanc sur son Brainstorm. Ce dernier pioche enfin plaine et pose Meddling Mage, annoncant " Colere de Dieu ". Il poursuit avec un Faucon Provocateur, qui lui permettra de recruter d'autres rebelles rapidement ; alors qu'Olivier ne pioche toujours pas assez de terrains et voit ses points de vie fondre sans possibilite de lancer Colere. La partie se termine rapidement, une fois Reine des Jhovall sur table et Olivier ne pouvant plus la gerer.![](https://i.ormos.uk/76/b5/76b511242e4bb2b099b1e8582414e0599b2c33f066a79962cf9efbc579b31505.jpg)
 
 Johann Roussel 1 - Olivier Ruel 0 
 

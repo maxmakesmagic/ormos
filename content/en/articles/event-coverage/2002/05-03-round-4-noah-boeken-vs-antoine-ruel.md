@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a921.jpg)
+![](https://i.ormos.uk/7d/a4/7da471c11e9ef05748ec71235c0d07e685195c7964a71eb41577bef5af3708f8.jpg)
 
 This round saw a clash of two top European players currently in leaner times. Antoine Ruel is a Frenchman with many solid Top 8 Grand Prix performances but since making the Semi's at World's last year as had a very quiet year by his standards. Noah Boeken is also a highly successful Dutch player, but only managed to break his drought with a recent win at Grand Prix Barcelona.
 
@@ -81,7 +81,7 @@ Ruel brought in some mountains so he could splash for a [Savage Firecat](https:/
 
 Ruel had to mulligan and went further behind on card advantage as he needed to use a [Waste Away](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waste+Away) to kill Boeken's Looter, thankfully having the [Nantuko Elder](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Elder) to provide the acceleration.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a920.jpg)
+![](https://i.ormos.uk/2c/f2/2cf2f6ebc552914dce6a8f29957fffb51bacb9c60c37787365b62229ece360f4.jpg)
 
 Boeken needed the Looter though as he missed a few land drops and didn't have a swamp. After his [Rotting Giant](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotting+Giant) was Liquefied Ruel couldn't really take advantage with his multiple land, [Muscle Burst](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Burst) hand.
 

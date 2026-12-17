@@ -37,7 +37,7 @@ archive_source:
   sha256: abb72a723ab1e4fa181c7e555fb26f814dafc512a409dfdfde1381f9123bbeaf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a807.jpg)*Phoenix Foundation vs. A Little Too Sick*
+![](https://i.ormos.uk/52/22/5222fac0b78a2ae9ad81234e58820d7a01ba5f7b21cb700aa1ed72daaad60cd0.jpg)*Phoenix Foundation vs. A Little Too Sick*
 
 While this match lacked any third day impact, there were plenty of reasons to watch this final round Feature Match.
 
@@ -47,7 +47,7 @@ In the "C" seats sat two of the top players in the world in Player of the Year, 
 
 Kai Budde, Phoenix Foundation versus Kamiel Cornelissen, A Little Too Sick
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a808.jpg)*A Little Too Sick*
+![](https://i.ormos.uk/cb/db/cbdbb814b51630f889d29caf8b57c3da89cee5294c4428672068833e986b4ea4.jpg)*A Little Too Sick*
 
 In the first game, Kai and Kamiel both got early starts. Kai had a green tapper and a green familiar and Kamiel made a Galina's Knight. Those two-power creatures trade, and Kamiel begins to take damage from a tapper. Cornelissen holds an Exclude, as Kai waits him out, sending the tapper until Kamiel gets to 16  
  At that point, enough was enough, and Kamiel cast Phyrexian Bloodstock. Kai got that guy out of the way, first with Repulse, then with AEther Mutation. In the following turns, Kamiel got two creatures killed, including the Bloodstock he needed to recast, and Kai proceeded to be relentless, punishing Kamiel for tapping out and winning in a few more turns.

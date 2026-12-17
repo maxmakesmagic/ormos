@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a450.jpg)*浅原晃*新鋭・石原だけでなく、デッキビルダー浅原晃も決勝ラウンドへの希望を残したポジションで奮闘していたのだった。
+![](https://i.ormos.uk/75/2c/752cb4f7ee5f1a67b83352a353fad26248b4d9c96051a329f8c2497bd3c6c08c.jpg)*浅原晃*新鋭・石原だけでなく、デッキビルダー浅原晃も決勝ラウンドへの希望を残したポジションで奮闘していたのだった。
 
 現在の浅原は28point。すなわち、ここで2連勝すればTop 8は確実なのである。場合によっては1勝してからIDというのも･･･まわりの成績しだいでは十分に視野に入ってくるところだ。
 
@@ -91,7 +91,7 @@ render_recovery:
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a449.jpg)*Mattias Jorstedt*　そして、運命はなおも浅原に試練を課した。
+![](https://i.ormos.uk/c5/44/c544bde5c526bedda2630adecf5f0b0370c3eefaf3ab25a110185d537586a9b8.jpg)*Mattias Jorstedt*　そして、運命はなおも浅原に試練を課した。
 
 　《魂の管理人/[Soul Warden](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden)》を展開し、《催眠の悪鬼/[Mesmeric Fiend](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend)》によって《魔の魅惑/[Aluren](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)》2枚と《直観/[Intuition](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)》しかないMattiasのハンドから《直観/[Intuition](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)》を叩きおとし、その上で《ワイアウッドの野人/[Wirewood Savage](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage)》と《ワタリガラスの使い魔/[Raven Familiar](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven+Familiar)》までを揃えることができたというのに。
 

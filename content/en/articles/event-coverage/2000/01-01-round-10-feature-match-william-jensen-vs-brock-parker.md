@@ -44,7 +44,7 @@ archive_source:
   sha256: 283c22d6e0e0f81a820d63ac87c5dab436865cdd3208d35cc586471a29e47d29
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/165.jpg)*Brock Parker attacks William Jensen*
+![](https://i.ormos.uk/57/c5/57c59a0201a805a2a6f6ef92ee053a7b4affdbf12bae8e2046e7b873fd97195c.jpg)*Brock Parker attacks William Jensen*
 
 ### Game 1
 
@@ -66,7 +66,7 @@ Jensen attacked with his Kavu Monarch, bringing Parker down to four life, then c
 
 Jensen started off with a mulligan, as his opening hand had only one land. The new hand was far better, though he did not have early plays. Parker started his game same way as game one - by summoning a turn 2 sentinel and burning for one. Unfortunately for Parker, he also failed to play a third land on turn 3 (though he drew one next turn). Jensen summoned a Thornscape Apprentice, and used Zap to kill Samite Pilgrim before it became active.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/167.jpg)*Brock Parker*
+![](https://i.ormos.uk/52/e6/52e63ee44a7223a41114ad56b29e0987b21349caa17682b75d56dea6b94fa107.jpg)*Brock Parker*
 
 Parker used Wax to let Sentinel win in combat against an Amphibious Kavu. Jensen kept on coming with his creatures though, summoning a Kavu Aggressor. Aggressor is a perfect target for Hobble, yet Parker chose to enchant Jensen's next creature - Rooting Kavu - with it.
 
@@ -78,7 +78,7 @@ Parker continued to summon flying creatures with Aurora Griffin. Jensen, down to
 
 Jensen busted out early with Rogue Kavu, Quirion Explorers and a Thunderscape Apprentice. Parker had a much slower draw, and was forced to spend Hobble on the Rogue Kavu. With nothing but little creatures and Zaps in hand, Jensen summoned yet another 1/1 - a Quirion Elf. Parker left mana open for Harrow on his turn rather than cast an Ardent Soldier..
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/166.jpg)*William "Baby Huey" Jensen*
+![](https://i.ormos.uk/39/1d/391d0394ae915e2c7247422d6b5353a81294058fc6d73b29db74e5c3f4adb15f.jpg)*William "Baby Huey" Jensen*
 
 Another Hobble got played on a Quirion Explorers (!) and then Parker finally cast a target for Zap - and a good one at that - Samite Pilgrim. 
 

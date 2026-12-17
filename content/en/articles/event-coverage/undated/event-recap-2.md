@@ -37,7 +37,7 @@ archive_source:
   sha256: 1d905e50f08fd9106627fe2f5f4d4a7e74fd1315fdf3097169e38edd1d8bfd06
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/700.jpg)*The Champs*
+![](https://i.ormos.uk/a0/92/a09273910e40614d6c3d6e687c824cd25a8ca4c68ec0fba458ace433941d0252.jpg)*The Champs*
 
 US Nationals has been a coming out party for many players. Justin Gary was the unknown who became a champion, and he landed on Your Move Games. Matt Linde beat Mike Long in the final in 1998 and became an instant folk hero en route to finishing fourth at the next year's World Championships. Aaron Forsythe was the CMU hanger on who went on to become one of the best teams players in the World, winning the World Championships teams tournament and coming second at PTNY. It can't be disputed that US Nats is the birthing grounds for legends, but this year, despite Brian Hegstad surprising everyone with a second place finish and Eugene Harvey grinding all the way to the national team, it isn't a player for who this tournament will be remembered. 
 
@@ -47,7 +47,7 @@ US Nationals will be remembered as the tournament where Sheriff Jackson rode on 
 
 With the Jackson story being so pronounced, it would be easy to overlook everything else that went down in Orlando this weekend. Trevor Blackwell established himself as one of Magic's true stars, becoming one of only three players to win both a Pro Tour and US Nationals. Hegstad emerged from the shadow of his AlphaBetaUnlimited.com teammates. Harvey continues the legacy of CMU's success at US Nationals. David Bachmann, virtually retired for three years came back to qualify himself for World Championships by finishing fourth, but its Jackson who will be remembered. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/808.jpg)
+![](https://i.ormos.uk/94/20/9420a33ca6d4f0a124fd15a11b0e733275054dde89007e21dc34e3707e7aa537.jpg)
 
 As far as actual play goes, a number of interesting stories came out of this year's Nats. Mike Turian, 5-1 in the Limited portion each of the last two years, finally managed to avoid a loss, starting 6-0 before an unfortunate 2-4 day two. Bachmann, brought his Bridge-Wildfire deck to the tournament from way outside the existing metagame and played it all the way to World Championships. Dan Clegg's Saproling Burt, a variation of the Orbosition decks that has dominated of late made its premier level debut, while Yavimaya Barbarian became one of the most used 2/2 creatures in one tournament in recent history.
 

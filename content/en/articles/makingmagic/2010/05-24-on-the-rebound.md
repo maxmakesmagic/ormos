@@ -87,7 +87,7 @@ Rebound for Glory
 
 At the end of each column, I write a sentence or two about what to expect the next week. ("Join me next week when ... ") This is known as a teaser. It is to entice all of you to come back next week and give you yet another thing to speculate on in the thread. I bring up the teaser because when I write it, if there's a theme week coming up the next week (every other week is a theme week here on **magicthegathering.com**) I have to look up what it is. It is most often in that moment when I begin to figure out what I'm going to write about.
 
-![](http://wizards.com//mtg/images/daily/mm/mm92_stagger2.jpg)  
+![](https://i.ormos.uk/1b/51/1b51e25cf482d3580ee27215f66b55f090f151934610b1edcaa138c9fc9566f7.jpg)  
 
 I was finishing up part 2 of my columns on Dieter Rams's Ten Principles for Good Design ([Part 1](https://web.archive.org/web/20100524000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/89) amp; [Part 2](https://web.archive.org/web/20100524000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/91) if you haven't read them) when I checked to see what I was writing the following week. Rebound Week. Rebound's a mechanic, so I went to the first place I always go when figuring out what to write about mechanics: "How was rebound designed?" Then I quickly thought back to the last few weeks worth of columns to see if I already answered the question, usually during previews, when I introduce it. I touched upon it but I didn't go in depth. Good enough, the rebound origin story it is. (Ooh, I hope radiation's involved.)
 
@@ -97,7 +97,7 @@ Now remember that while I wasn't on the *Rise of Eldrazi* design team, I was on 
 
 So, I walked over to Brian Tinsman's deck (Brian was the lead designer of *Rise of the Eldrazi*, if you've been living in a hole) and had the following conversation:
 
-![](http://wizards.com//mtg/images/daily/mm/mm92_notePad.jpg)
+![](https://i.ormos.uk/b3/23/b3236b66acc4839d287ea859c5f6fc251ee713a218e272e9f0f66d457d56306d.jpg)
 
 **Me:** Hey Brian. So, it's Rebound Week and I have to talk about how rebound was designed. Fill me in. I want to hear every juicy detail.  
 **Brian:** Okay. It happened pretty late in design. It was the last keyword mechanic we created.  
@@ -120,7 +120,7 @@ As a storyteller I am attracted to the design stories that allow the crafting of
 
 You see him sitting at a desk, writing on a notepad. He writes something down, but then, upon looking at it a second time, he instantly dislikes it. He rips the page from the pad and balls it up, throwing it away in disgust. It misses the garbage can and then we pull back to see the many other balled up pieces of paper that also missed, littering the floor. 
 
-![](http://wizards.com//mtg/images/daily/mm/mm92_cast.jpg)  
+![](https://i.ormos.uk/25/d1/25d1f1b61bf6c6eae6f0f7792b59947f0b0728f71aefbb38be87bdec305a34ac.jpg)  
 
 Our writer hero finally takes a break. As he is walking around, he spots something happening—some kids playing, or a parent and a child interacting—and he has the great idea. He searches all his pockets for a pen and a piece of paper. How could he have forgotten his pad with which he rips off pages as a sign that he is frustrated? He looks around and finds something, a napkin, somehow in this outdoor setting. Then he searches for a writing utensil. He spots a small child with a crayon. He grabs it away to scribble his great idea on his napkin. Once done, he returns the crayon to the child and then looks at what he has written. 
 
@@ -144,7 +144,7 @@ Restrictions breed creativity. This might be the hundredth time I've written tha
 
 Now, if I'm going to force you to write a column and I give you two envelopes. Your topic has to come from one of the envelopes. The first envelope has a single topic. The second envelope has the same topic, plus two thousand other topics. Which do you choose? Many people think that the answer is the same as the toolbox question. They assume more "tools" makes their job easier. Here's the thing: it doesn't. Also ideas aren't "tools" in a traditional sense; I'll get to this in a moment.
 
-![](http://wizards.com//mtg/images/daily/mm/mm92_shackles.jpg)  
+![](https://i.ormos.uk/8f/67/8f672f952bd8d3814be80d31196e48aa2137310630b1e630551d26dd0c1dc14c.jpg)  
 
 The act of problem solving—and please be aware that most design work is problem solving—is finding an answer. In well-designed puzzles, there is a single answer. Life, unfortunately, doesn't make things quite as easy. Much of finding an answer in the real world is about removing things that aren't answers. When you give a person more space to explore, you are not helping them. In fact, you are making their task harder. The reason the single topic envelope is better is that it actually helps the column writer—it tells them what they need to write about.
 
@@ -162,7 +162,7 @@ As the saying goes (slightly paraphrased), those that do not learn from history 
 
 Be aware that the past was not always a success. Sometimes you look back to figure out what went wrong. What were the lessons you could learn from the last time **Magic** played around in this area? Other times, you're just looking to see *how* it was done. As **Magic** design technology improves, we keep upgrading how we design things. Sometimes an idea existed before the technology needed to maximize it was even discovered. Remember, with over 11,000 cards in existence, many ideas have been tried, even if only on a single card.
 
-![](http://wizards.com//mtg/images/daily/mm/mm92_dwell.jpg)  
+![](https://i.ormos.uk/eb/29/eb29b7f9e79f908dacfa4ff15b81c483943e4b63fba643ace05af06191d4fe85.jpg)  
 
 Ramp;D's attitude about old mechanics has drastically changed in my fifteen years. In the beginning, we thought of mechanics as disposable. With time we realized that mechanics were a valuable resource that can be used again and again. In fact, in every block we now try to consciously bring at least one thing back. *Shards of Alara* block had cycling. *Zendikar* block had kicker. *Scars of Mirrodin* has ... better wait on talking about that just yet. 
 
@@ -176,7 +176,7 @@ Design Tool #3: Market Research
 
 Our job is to make all of you happy. To do that we have to figure out what exactly it is that makes you happy. How do we do that? One way is to try something a little crazy—we ask you. The department that does that kind of thing is known as Market Research. Regular readers of my column should know that I often quote market research to explain why we are doing something. Game design is filled with subjective qualities so it's important to try to get an objective look at them whenever possible.
 
-![](http://wizards.com//mtg/images/daily/mm/mm92_research.jpg)  
+![](https://i.ormos.uk/83/af/83af567617899ff5047a969d6677f911a735cafe39724d6de139b85cf0c70eb5.jpg)  
 
 Be aware that market research is not the ultimate answer to what players like. Market research doesn't tell us what you enjoy as much as it tells us what you all believe you enjoy. While more often than not these two overlap, occasionally they don't. Sometimes we have to deliver what you need rather than what you want, but that's really a topic for its own column. Most of the time, market research does a wonderful job in helping clue us in on what you all are enjoying.
 

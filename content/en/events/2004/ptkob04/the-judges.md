@@ -47,7 +47,7 @@ render_recovery: []
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptkob04/judges.jpg)
+![](https://i.ormos.uk/02/fa/02fac995ec4f96a291d799804c08f169f375e8b258bc4c5fdb657f4adbf552a3.jpg)
 
   
  Left to right:  

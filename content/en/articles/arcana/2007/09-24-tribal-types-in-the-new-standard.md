@@ -77,7 +77,7 @@ archive_source:
   sha256: 27c74ddf83c4ace9f51f4b09905a1759e550ba8dba64ffb0e1a68ac6ac7c3a1c
 render_recovery: []
 ---
-![Mistform Ultimus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Ultimus)*Don't forget me!*
+![Mistform Ultimus](https://i.ormos.uk/30/87/3087f145c633a2d785ea85162d13b2eaf85b47499b2ea6a89d9e0294b8a60b91.jpg)*Don't forget me!*
 
 As[*Lorwyn* approaches](https://web.archive.org/web/20070924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases), the type line gains new significance. Some of the tribes of *Lorwyn* get only a few scattered members from *Coldsnap*, *Time Spiral* Block, and *Tenth Edition*, and others will enjoy an overflowing tribal cornucopia! Today we take a look at all the creatures in post-*Ravnica*, pre-*Lorwyn* Standard that fall into *Lorwyn's* eight tribal races, and a few non-creatures that matter, too.
 

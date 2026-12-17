@@ -131,7 +131,7 @@ The interaction between judge and retailer is very similar to that of judge and 
 
 Despite all the trash-talk and bluster, players are there to have fun. In general, it's not fun if your opponent is cheating. If you allow cheaters to get away with their ill-gotten gains, then the honest players will leave in disgust and not return to your future events, costing you money. On the other hand, if you punish the cheaters effectively, honest players will respect your integrity and hopefully come to your events more often. Yes, you may lose the cheater - but the alternative is to lose multiple honest players.
 
-![](http://archive.wizards.com/sideboard/images/EHI02/991.jpg)  
+![](https://i.ormos.uk/d8/72/d8725147ec27d45f608d88c728b7baf0f1ef9ee62744e885ccbd4854d2f37777.jpg)  
 *Judges often find themselves doing a couple of different jobs*
 
 **Judge-Player**

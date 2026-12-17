@@ -47,7 +47,7 @@ render_recovery: []
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/gpbar02/a987.jpg) There are 701 players of which  
+![](https://i.ormos.uk/93/42/9342ed026050bb5d7f028b62a74103ac5000c6a6ef3e9bd8c21349c1e101908b.jpg) There are 701 players of which  
  96 have three byes,  
  22 have two byes,  
  52 have one bye and  

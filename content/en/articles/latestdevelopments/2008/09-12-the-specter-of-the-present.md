@@ -191,7 +191,7 @@ My opponent looked at my [Mountain](https://web.archive.org/web/20080912000000/h
 
 If he had only had this Specter from *Shards of Alara*.
 
-![Sedraxis Specter](http://wizards.com//mtg/images/tcg/products/shardsofalara/fbx5dlx13p_EN.jpg)
+![Sedraxis Specter](https://i.ormos.uk/c4/0a/c40a781fb9b05113b396afd9a8c8346d866b810bc43075bebfde26747cc7bbed.jpg)
 
 From the concepting of the card:
 
@@ -205,7 +205,7 @@ Doug Beyer [described Grixis](https://web.archive.org/web/20080912000000/https:/
 > **Grixis – uBr**  
 >  Grixis is a hellscape of decay and madness, where necromancers command swarms of undead and demons walk the earth. Humanity is nearly extinct here; the survivors cower in hermitages, defending their life essence from rampaging horrors. Rampant death magic and demonic influence make Grixis an abominable destination best avoided by most.
 
-![](http://wizards.com//mtg/images/daily/ld/ld3_lo31537q.jpg)
+![](https://i.ormos.uk/90/80/9080e8a5d13ee6fc3ef527f7d6fa073f638d6e7929f86866acfc6919ffd22f55.jpg)
 
 Grixis represents the blue, black, and red combination in *Shards of Alara*. With black as its central focus, the shard is filled with Demons, Horrors, and the undead. Unearth, the signature mechanic of Grixis, was designed by Brian Tinsman, Devin Low, and Erik Lauer. 
 
@@ -251,7 +251,7 @@ Development Team
 I want to introduce the *Shards of Alara* development team. Together the team spent thousands of hours making *Shards of Alara* a fantastic set.
 
   
-![Devin Low](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_devinlow.jpg)
+![Devin Low](https://i.ormos.uk/b4/cb/b4cb1dbc8b6ce71bfe038cb69426ccfbcc17b7781c40cd762bbfe20c243502e3.jpg)
 
 **Devin Low** (lead) – Devin was lead developer of *Planar Chaos* and *Lorwyn* before *Shards of Alara*. He fine-tuned every aspect of *Shards of Alara*, and was a major player in the design of the Grixis shard. When you begin to experience the awesomeness of *Shards of Alara*, you're seeing the results of the love and effort Devin put into making the set.
 
@@ -268,12 +268,12 @@ Anyhow, I've been the lead developer for *Future Sight*, *Morningtide*, and *Con
 **Mark Rosewater** – Well, if you don't know Mark Rosewater by now, then welcome to the site, first-time visitor! Besides designing for every **Magic** set since *Alliances*, Mark has been on more development teams than the average player would guess. Often Mark will act as the design representative on a development team. For *Shards of Alara*, he was a true developer. His favorite shard is Esper.
 
   
-![Matt Place](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_mattplace.jpg)
+![Matt Place](https://i.ormos.uk/ea/a3/eaa36db8b94a55ec752ca93412586ac318b349d51a69f2f46c61d00f9c6668ab.jpg)
 
 **Matt Place** – Matt was lead developer of *Dissension* and *Eventide*. He is also currently leading the third set of the *Shards of Alara* block, codenamed "Scissors." Matt is constantly on the lookout for the cards that casual players love, and always pushes **Magic** in the right direction. 
 
   
-![Devin Low](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_mikemikaelian.jpg)
+![Devin Low](https://i.ormos.uk/27/a9/27a9177ebb23f6ac59ec1f977d67d8d3b1b2998b0a3e092c9ea0e6cc81911eb2.jpg)
 
 **Mike Mikaelian –** Traditionally, Mike has done more work with editing, but with *Shards of Alara* he contributed as a designer and developer. At Wizards we like to diversify our teams to make sure that each set gets many different views coming together to make each set special.
 
@@ -348,7 +348,7 @@ I went first and played a turn-two [Mogg War Marshal](https://web.archive.org/we
 
 Off the [Time Twister](https://web.archive.org/web/20080912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Twister), I didn't have either [Unwilling Recruit](https://web.archive.org/web/20080912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unwilling+Recruit) or [Greater Gargadon](https://web.archive.org/web/20080912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) in my hand. But over the next two turns I chump-blocked with my Goblins, leaving me at 1 life. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20080912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Greater+Gargadon"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20080912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unwilling+Recruit"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Unwilling+Recruit"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20080912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon"><img alt="" src="https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20080912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unwilling+Recruit"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Unwilling+Recruit"></a></div></div></td></tr></tbody></table>
 
 I managed to rip the Gargadon in the meantime, followed by the [Unwilling Recruit](https://web.archive.org/web/20080912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unwilling+Recruit). With [Darksteel Colossus](https://web.archive.org/web/20080912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) as my [Unwilling Recruit](https://web.archive.org/web/20080912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unwilling+Recruit), I smashed my opponent for 11 damage and then sacrificed the Colossus to [Greater Gargadon](https://web.archive.org/web/20080912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon). 
 

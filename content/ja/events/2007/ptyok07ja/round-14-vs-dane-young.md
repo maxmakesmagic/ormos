@@ -141,7 +141,7 @@ render_recovery:
   - Dismal Failure
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R14_Morita.jpg">&#10;      <i>森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/eb/b6/ebb644c18b0932c05eeeb94fb72c569034b92ed7a1c18a34549b2a56ae2e17ac.jpg">&#10;      <i>森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 「限定構築といえば、**藤田 剛史**(大阪)」
 
@@ -173,7 +173,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R14_Dane.jpg">&#10;      <i>デイン・ヤング</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e1/e2/e1e29370bc696ab7809d4350919914dea510f699e3d908738708f4e911d783a2.jpg">&#10;      <i>デイン・ヤング</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 このまま勢いに乗りたいところの森田。2ターン目3ターン目と連続して《裂け目翼の雲間を泳ぐもの》を待機する。
 

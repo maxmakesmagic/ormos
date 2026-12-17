@@ -323,7 +323,7 @@ render_recovery:
 
 **Game 1**
 
-![](http://www.wizards.com/sideboard/images/worlds03/a481.jpg)
+![](https://i.ormos.uk/80/26/80261d2d589661e01f6ff631e93d391dba270159983031a41cd31be10294d720.jpg)
 
 　後手の Tuomo は 2 ターン目に《強制/Compulsion》を。一方、先手の尋は《クローサの境界/Krosan Verge》のセットからマナのアドバンテージを狙う。
 
@@ -407,7 +407,7 @@ Tuomo Nieminen
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/worlds03/a499.jpg)
+![](https://i.ormos.uk/64/ae/64ae5235ab0ee549137c81eda8ae43a3ccaf006a2a2408fabb1f1b76a1492526.jpg)
 
 　互いに《クローサの境界/Krosan Verge》《島/Island》と並べるスタート。三枚目に置いた土地こそ Tuomo が森、尋が 《溢れかえる岸辺/Flooded Strand》と違うものの、特に大差は無い。
 
@@ -456,7 +456,7 @@ Tuomo Nieminen
 
 **Game 3**
 
-![](http://www.wizards.com/sideboard/images/worlds03/a500.jpg)
+![](https://i.ormos.uk/52/d5/52d5e6b374ff3463870149fb1578788cb83e1728b8fb9fa89288f26aa6d7cf78.jpg)
 
 　先手を取った尋が 2 ターン目に《強制/Compulsion》を貼るが、もうコントロール対決には飽き飽きしたと、Tuomo は 3 ターン目に勇気を持って変異召還。そしてこれが通ってしまう。《クローサの境界/Krosan Verge》を使用し土地を増やす尋だが、変異が天使である以上、緊急な対策が必要だ。
 

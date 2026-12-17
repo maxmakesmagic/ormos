@@ -55,7 +55,7 @@ In this all-European Quarterfinals PT veterans Nicolai Herzog and Bram Snepvange
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a704.jpg)
+![](https://i.ormos.uk/cb/d2/cbd25bfdbaea8d2d397bf8efe4e301cb5a5f2074a5ab89f3d330212c152254ca.jpg)
 
 With Herzog winning the toss and Snepvangers having to mulligan a 7-land hand, things started off well for the Norwegian. Snepvangers' second hand contained almost all the ingredients to make for a broken hand – except it only had forests, and his spells were white and blue. He kept it though and was facing down an [Elvish Warrior](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior), [Wirewood Herald](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Herald) and [Elven Riders](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elven+Riders) by turn 5. Snepvangers played [Forest](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) after [Forest](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), along with a 3rd turn morph and 4th turn morph. Those morphs actually were [Exalted Angel](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) and [Quicksilver Dragon](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Dragon), but not all too threatening for Herzog. 
 
@@ -99,7 +99,7 @@ Herzog 2 – Snepvangers 1
 
 ### Game 4
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a699.jpg)
+![](https://i.ormos.uk/8c/41/8c41da4612b1068402c60a0183db9d617f9ee152c213b69044adb6cb028cda30.jpg)
 
 The next game wasn't to be any less savage though. Herzog tried his best with a second turn [Elvish Warrior](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior) and [Crown of Vigor](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Vigor)ing it up on his third. Snepvangers played his [Exalted Angel](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) face down on turn 3 and unmorphed it the next though. As if the game wasn't going badly for Herzog yet anyway, he missed his fourth landdrop and had to morph his [Spitting Gourna](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Gourna) into play. In order to stop whatever offense the Norwegian could muster Bram made a [Crude Rampart](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crude+Rampart). Herzog cycled his [Barkhide Mauler](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barkhide+Mauler) to find a 4th land and failed to do so. Snepvangers morphed his [Quicksilver Dragon](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Dragon) and unmorphed it the next turn to serve for a fatal 9 in the sky.
 

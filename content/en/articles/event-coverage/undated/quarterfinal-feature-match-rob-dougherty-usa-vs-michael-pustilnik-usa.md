@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Anthony Alongi* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/692.jpg)
+![](https://i.ormos.uk/16/cd/16cd2a76baf0bff24245822650d04839d339562bc04e1f0a53a52fef7153de23.jpg)
 
 ### THE MATCHUP
 
@@ -57,7 +57,7 @@ Neither of these players has a reputation for being particulary speedy. They liv
 
 Rob went first and kept his hand; Mike mulliganed once. The first phase of this game lasted about seven turns and featured solid progressions from both players. Mike's early Elf and Boa were swept away by a third-turn Earthquake; then Mike played Chimeric Idol, Rob played Jade Leech, Mike answered with a Blastoderm, and Rob added his own Chimeric Idol to the party. Blastoderm and Leech traded, and then the progression started again: Rob with Blastoderm, Mike with Saproling Burst, and then Rob with a new Jade Leech. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/702.jpg)
+![](https://i.ormos.uk/cb/e9/cbe9ac94b8158941cf7e5cf918e1a7da1abf9ccf895c8c439e817bdbae114fd2.jpg)
 
 Mike forced a Blastoderm trade with a 5/5 saproling from the Burst, and with a Fires of Yavimaya out, looked ready to take the edge. 
 

@@ -103,7 +103,7 @@ For all that [Momentary Blink](https://web.archive.org/web/20080418000000/https:
 
 But in *Shadowmoor*, [Liberate](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liberate) liberates itself from all those pesky restrictions, like white mana, being uncommon, and only targeting your own creatures. Click here to see it:
 
-![Turn to Mist](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl33_3bx8ag0.jpg)
+![Turn to Mist](https://i.ormos.uk/e8/a6/e8a69f458adee7de7fcc04ecadadb7acf9fcd61b69968be3e4712c4ddba0edf6.jpg)
 
 Turn to Mist is a *Shadowmoor* common that does something similar to [Flicker](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flicker), [Liberate](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liberate), or [Momentary Blink](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink), but with key differences, giving up a four-mana flashback for a looser colored costs and a variety of new tricks that [Momentary Blink](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink) can't perform, revolving around the ability of Turn to Mist to hit opponents' creatures. Hitting opponents' creatures means you can remove their auras, which turns out to be crucial in a world of multiple, powerful, common auras like [Shield of the Oversoul](https://web.archive.org/web/20080418000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr326).
 
@@ -113,7 +113,7 @@ Since Turn to Mist brings creatures back at end of turn instead of right away, i
 
 What kind of wizard casts Turn to Mist? From the flavor text, it seems to be "Olka, Mistmeadow Witch," mocking her cinder opponent for his clumsy attacks. With that kind of bravado, maybe someday that witch can have its own *Magic* card. Oh what the heck, nobody likes waiting, how about we make it into its own card right now? Click here.
 
-![Mistmeadow Witch](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl33_rkkyo54.jpg)
+![Mistmeadow Witch](https://i.ormos.uk/ec/01/ec01d3e5c086b0d518440605bf78004d101003b342a09e0538a931f6de113b27.jpg)
 
 Yikes. If Turn to Mist and [Momentary Blink](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink) can do all that, just imagine what you can do with playing a free Turn to Mist or two every turn. All the tricks you do with [Momentary Blink](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink), you can do over and over again with Mistmeadow Witch. Let's look at the Blink tricks mentioned above. Using Mistmeadow Witch to turn your [Avalanche Riders](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avalanche+Riders) to Mist every single turn? Pretty sick. [Flicker](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flicker)ing out your [Mulldrifter](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) every turn, including the time you evoke it? Pretty sick. Letting your whole team dodge [Incinerate](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate)s, and flipping over a morphed [Akroma, Angel of Fury](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Fury) at will? Yeah.
 
@@ -135,7 +135,7 @@ Mono-red decks can also take advantage of the power built into cards with costs 
 
 *Shadowmoor* also explicitly rewards mono-color decks with cards like [Jaws of Stone](https://web.archive.org/web/20080418000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/shadowmoor/spoiler), [Beseech the Queen](https://web.archive.org/web/20080418000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl31), and [Midnight Banshee](https://web.archive.org/web/20080418000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr327). The *Shadowmoor* design team set a goal of making monocolored decks a consistently good option in *Shadowmoor* Limited in a way that no set has ever done before.
 
-![Jaws of Stone, Beseech the Queen, and Midnight Banshee](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl33_cardarts.jpg)
+![Jaws of Stone, Beseech the Queen, and Midnight Banshee](https://i.ormos.uk/a4/f2/a4f28e71194243b6a647f7fbcce2ba7623b178d8678de8dd68cccc609bc66346.jpg)
 
 Development added Jaws of Stone to the set to support that goal, to supplement the mono-color rewards seeded in by the set's designers. As development proceeded, the *Shadowmoor* development team confirmed that the set was indeed succeeding in the goal of making monocolored decks Limited-playable.
 
@@ -151,7 +151,7 @@ Of course, besides adding two-color rewards, another option was to remove some o
 
 ### Card Color Matters vs. Mana Color Matters
 
-![Torrent of Souls](http://archive.wizards.com/magic/images/mtgcom/products/shadowmoor/images/1snbm16nzd_EN.jpg)
+![Torrent of Souls](https://i.ormos.uk/d2/b6/d2b650522eb18acb95c4e09ee6929ed991a0ae6da475d0a527c5137153125f81.jpg)
 
 Since *Shadowmoor* is a "color matters" set, most of its rewards for two-color decks focus on the color of your cards, like the common Shield of the Oversoul. Since *Shadowmoor* is also a hybrid set, your "mono-green" decks whose only lands are forests can still play green-white hybrid creatures and get the most out of Shield of the Oversoul. Those combinations are a key part of the set.
 

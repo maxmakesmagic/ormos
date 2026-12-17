@@ -71,7 +71,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/MASTERSNY00/Images/998.jpg)
+![](https://i.ormos.uk/7d/09/7d09e025d955d4a50d7b1122003e4481e2be0e556c12b5c9208021f29c15ead5.jpg)
 
 Tony won the roll to play first but was forced to mulligan his opening hand as it contained no lands at all. He kept his six-card hand but missed his land drop on his second turn. Noah, meanwhile, started with a Wall of Roots and an Elvish Lyrist which was a very key card in this matchup. Tony found a land on his third turn and Noah started to apply the pressure by attacking with the Lyrist and making a Masticore. Tony drew another Island and played a Stasis and a Claws of Gix while the Lyrist was tapped hoping that he could stem the attack for a few turns and perhaps force Noah to let his Masticore die. 
 

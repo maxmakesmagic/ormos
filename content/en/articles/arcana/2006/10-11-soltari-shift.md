@@ -72,4 +72,4 @@ In the original *Tempest* printing, the inactive portal in the center of the pic
 
 For the *Time Spiral* timeshifted version, the frame was shifted so that the priest got slightly more “camera time.” 
 
-<table><tbody><tr><td>&#10;							<div><div><img alt="Soltari Priest" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Soltari+Priest"></div></div>&#10;						</td><td>&#10;							<div><div><img alt="Soltari Priest" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Soltari+Priest"></div></div>&#10;						</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;							<div><div><img alt="Soltari Priest" src="https://i.ormos.uk/18/69/1869a6c023ab4be889f81fdd034aeb3be0c3c219201736093cb7ba9e6074fe45.jpg"></div></div>&#10;						</td><td>&#10;							<div><div><img alt="Soltari Priest" src="https://i.ormos.uk/18/69/1869a6c023ab4be889f81fdd034aeb3be0c3c219201736093cb7ba9e6074fe45.jpg"></div></div>&#10;						</td></tr></tbody></table>

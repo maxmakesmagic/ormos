@@ -1023,7 +1023,7 @@ Gerry as playing Goblins while Morita was playing Cephalid Life. Morita did not 
 
 Gerry had to mulligan his first hand and kept his next six. Morita was on the play and led off with Nomad En Kor which Gerry promptly slew with a Mogg Fanatic. Morita restocked on En-Kors thanks to Living Wish. Gerry tapped out to play a Piledriver. Morita had a clear window to play both the En-Kor and a Cephalid Illusionist on turn three and promptly dumped his whole deck into his yard. He flashed back Cabal Therapy and Gerry saved everyone a lot of time by scooping up all three of his cards and looking for answers in his sideboard. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpseat05/fm8_morita.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masahiko Morita</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/df/1b/df1b674fa1e8d25b57dcc0cd9fbbefe1b3776bf6130959366de13b5a2054e48e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masahiko Morita</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 While the players shuffled up for Game 2 Gerry and Paul discussed their teams for Atlanta. Gerry is going to be playing with Mitch Tamblyn and Eugene Levin while Paul is going to be with Dave Humpherys and Gabe Walls -- a team he expected great things from.
 

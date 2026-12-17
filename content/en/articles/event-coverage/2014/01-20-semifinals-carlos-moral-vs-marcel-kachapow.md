@@ -48,7 +48,7 @@ In the second semifinal match to finish, Marcel Kachapow sat down at the table w
 
 Facing him was Carlos Moral, playing Blue-Red Delver, a new-ish deck no one had on the radar before this weekend. That should, and probably is, going to change in the future ...
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/sf2.jpg)
+![](https://i.ormos.uk/ea/ea/eaea18e93003be8eb42e4f37bf1b9656f2ce4e5fdc7f357ab9d7847f1a7b2a71.jpg)
 
   
 *Carlos Moral vs. Marcel Kachapow* 
@@ -57,7 +57,7 @@ Facing him was Carlos Moral, playing Blue-Red Delver, a new-ish deck no one had 
 
 Although Moral couldn't apply any early pressure, he, at one point, resolved [Young Pyromancer](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) and managed to keep it active for several turns, really showcasing the power of the young'un. An army of [Elemental](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elemental) tokens swarmed the battlefield and stormed to victory.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/sf2_kachapow.jpg)
+![](https://i.ormos.uk/7e/6f/7e6fba9e3c4542854e46e53722d43e1a7e0ed595454ff01a47bc77e5ecbf93c7.jpg)
 
   
 *Marcel Kachapow* 
@@ -68,7 +68,7 @@ This was quite a different affair. Moral had [Delver of Secrets](https://web.arc
 
 All changed, however, when Kachapow cast and resolved [Batterskull](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull). The equipment was impossible for Moral to race and even more impossible (if that's possible, eh?) to handle conclusively. When he was forced to [Vapor Snag](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) an equipped [Snapcaster Mage](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), well, that was a pretty good indicator things were going downhill for Moral.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/sf2_moral.jpg)
+![](https://i.ormos.uk/e7/10/e71062c2808f8a37a1ec51c392aae79f1d0caff99249ac1e89e095845bd62752.jpg)
 
   
 *Carlos Moral* 

@@ -53,7 +53,7 @@ archive_source:
   sha256: f9a177844a08d0feb802fdeeb0b4d2431ebf506b432d3fb1764d1f0109e92f4c
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gplon03/a857.jpg)
+![](https://i.ormos.uk/a4/40/a440aa30da9769e1f88c80b44b6be41a9d96623702366391c460f2b4e22771cc.jpg)
 
 As top eight matches go this one, more than most, is a real clash of cultures. Antonino De Rosa from the USA is a verbal presence wherever he goes whilst Yann Hamon of France is just the opposite, quiet and unassuming he lets his playing do his talking.
 

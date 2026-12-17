@@ -84,7 +84,7 @@ render_recovery:
   - Akroma's Blessing
   occurrences: 34
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a960.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Diego Ostrovich and his many 'healers.'</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b7/c8/b7c8038adfe1fead64216abbd8d4c11836d78da2c31425839df59884a9201650.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Diego Ostrovich and his many 'healers.'</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Anyone who needed any extra proof that South American Magic players can hold their own against anyone in the world needs only to look at this round seven of Grand Prix Sevilla. Diego Ostrovich and Carlos Romão are 6-0. Playing on table one. They crossed the Atlantic - heck, they crossed the Equator - to bring their game to Europe. And they are again proving how good they are this weekend.
 
@@ -98,7 +98,7 @@ The platoon of "healers" messed up the combat math to such an extent that the Br
 
 After a mere three minutes of deep thought Diego Ostrovich sent two flyers in, dropping Carlos to seven in the process. Carlos tried to retaliate but the Entangler kept his Scion away and the best he could do was get his Herald killed to fetch Patron of the Wild. With his opponent's creatures mostly tapped out and a vital point of damage dealt to the Entangler the Brazilian then proceeded to drop a gigantic elbow: Infest.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a958.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Carlos Romão just hardcasted his Scion of Darkness</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/65/a5/65a5c7a500fe3153e3dec930b8251577107d54f1729bf5c4942916dc8ff0afc2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Carlos Romão just hardcasted his Scion of Darkness</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 When the dust cleared there were three Centaur tokens, the Scion and the Glade facing two Argentinean creatures. One draw phase later Diego Ostrovich accepted the evident: this game was over.
 
@@ -116,7 +116,7 @@ For several turns, and a large amount of minutes, they were able to little other
 
 The Entangler tried to keep Krosan Vorine out of the Red Zone but Carlos Romão paid a hefty ten mana to kill the Entangler. This turn in the game coincided with the end of the Budde-Barrado Feature Match which meant most of the Spanish crowded left the area.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a957.jpg">&#10;        </div>&#10;        <div>&#10;          <i>All of this almost not enough. Infest had to save the day.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/65/11/6511b40e5f352e94d59ea2a30a398f3aaef4a460bf8e3527978d05e6c222ec00.jpg">&#10;        </div>&#10;        <div>&#10;          <i>All of this almost not enough. Infest had to save the day.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 In came the Scion of Darkness once again. On and on, Carlos Romão piled creature after creature setting up for a massive alpha strike. Ostrovich found an answer for the Scion, giving it a Sandskin. With fifteen mana on the table Carlos Romão played Centaur Glade and attacked with the Scion. Zombie Brute and Havoc Demon stepped in the way.
 

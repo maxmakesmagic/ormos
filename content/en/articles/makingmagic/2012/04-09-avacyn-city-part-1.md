@@ -83,7 +83,7 @@ render_recovery:
 ---
 Click here.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_card.jpg)  
+![](https://i.ormos.uk/b8/bc/b8bcb78ee224b635cb44021337fc042976b129bb934df0ada0ee91db324dd538.jpg)  
 
 I took a writing class many years ago that asked the question, "How do you start your story?" The answer seemed to be that you start with the boldest, most exciting aspect of your story. Grab your readers by the lapels and never let them go. Today is the first week of *Avacyn Restored* previews, so that means during the next three weeks I'm going to be telling the design story of the new set.
 
@@ -95,7 +95,7 @@ All I Need Is A Miracle
 
 Where do I start the story of the design of miracles and today's preview card? Should I start with the design of *Alpha*? The design of *Tempest*? The design of *Champions of Kamigawa*? The design of *Avacyn Restored*? They all matter to this story. No, I'm going to start my story in December 2008, in Memphis, Tennessee.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_thi.jpg)  
+![](https://i.ormos.uk/ab/5c/ab5c1ef0aa33a53a6c93eac53c1f4ff718a40c8c04ec6b3dfaeeaa2626d6a4da.jpg)  
 
 It was the **Magic** World Championships being held in Elvis's backyard (not literally, although the player dinner was at Graceland). Among the people brought in to spellsling (a.k.a. play against people at the event) was Richard Garfield and myself. Before the event began, Richard told me he had designed a deck for spellslinging. All the cards in the deck were brand new and designed by himself. He asked if I would go through the deck and help him tweak some of the cards. I gladly obliged. Working with Richard designing **Magic** cards is insanely enjoyable. Richard went in an interesting direction with his cards and his ideas sparked some ideas of my own. He and I spent the weekend talking about some of the directions we could take the germ of his design.
 
@@ -105,7 +105,7 @@ At the end of the weekend, I had a cool idea for a new mechanic based upon Richa
 
 The day the topic first came up that I'd be willing to move to Seattle and work for Wizards of the Coast in Ramp;D, I was told that the available slot was for a developer. I explained to the then-Vice President of Ramp;D, Mike Davis (who [Jayemdae Tome](https://web.archive.org/web/20120409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jayemdae+Tome) was named after—full name J. Michael Davis—a.k.a. J.M.D.) that I felt my skills lay in design, not development. He told me they had Richard to do design. They needed developers.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_Amb.jpg)  
+![](https://i.ormos.uk/84/66/84667f15dcfc32a3e40e0133c772120141480ef789da30510b0634aed9c60033.jpg)  
 
 I took the job as a developer but I kept looking for a chance to design. That chance came with the set *Tempest*. I had convinced Richard to be on the design team (Richard hadn't designed a **Magic** set at that time since *Arabian Nights* years before) and that was enough to convince the Powers That Be to give me a chance. The fact that it was a large fall set is kind of crazy in retrospect, but I wasn't about to be scared away from the chance to prove that I was really a designer.
 
@@ -150,24 +150,24 @@ The design team was:
 
 **Brian Tinsman (Lead)—**Here's a fun stat. When *Avacyn Restored* is released, [Brian](https://web.archive.org/web/20120409000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Brian%20Tinsman) and I together will have led the design for half of all large expert expansion **Magic** sets in existence (a.k.a. no core sets). Brian is one of the all-time greats of **Magic** design. He's known as being the designer who most likes pushing the envelope and *Avacyn Restored* in no exception (we are talking about miracles today, after all). *Avacyn Restored* was Brian's last design, and last lead design. He has since left Wizards for other game design opportunities. I wish him the best and miss having him around the office.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_mar.jpg)
+![](https://i.ormos.uk/f5/e2/f5e22c1df58c0537c7a4cab39af63cd5b9f0289538ee9267a9aaeff8e4986db2.jpg)
 
 **Mark Gottlieb—**Recently, [Mark](https://web.archive.org/web/20120409000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Gottlieb) took on the role of **Magic** design manager. That means he is responsible for overseeing the management of all of **Magic**'s designers save myself (Ken Nagle, Ethan Fleischer, and Shawn Main). This was done to free me up to spend more time on **Magic** design. I love having Mark on design teams because, to be blunt, he's really good at design. He's been doing **Magic** design longer than any of the other designers save myself and he definitely has found his rhythm. Mark and I did the very first co-design lead in a long time for an upcoming set next year. It turned out that Gottlieb's time was short-lived on the *Avacyn Restored* team due to other responsibilities, but even having him around for just the beginning of design proved valuable.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_dav.jpg)
+![](https://i.ormos.uk/a6/2b/a62be4c5d5670a772d8ec1a06d362385830127c5de43a328eeeff50752d8bdae.jpg)
 
 **Dave Guskin—**[Dave](https://web.archive.org/web/20120409000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Dave%20Guskin) started at Wizards as a programmer but managed to get his foot in the door of Ramp;D. By day, he works on **Magic** digital products, but we like to throw him on **Magic** design and development teams when we can. In fact, Dave is the lead developer for an upcoming **Magic** set. Dave joined the team to replace Gottlieb, who had to bow out to other commitments. Dave was an awesome addition. We always like to have someone on the design team with more of a development perspective and Dave managed to do that while also designing a lot of cool cards.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_ken.jpg)
+![](https://i.ormos.uk/bb/19/bb193ff843f6c7d316ba3e810461ee84ae20e326e9157a42d005b77c96d7f15f.jpg)
 
 **Ken Nagle—**[Ken](https://web.archive.org/web/20120409000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Kenneth%20Nagle) is a designing machine. (And no, I'm not talking about Phyrexian Ken—that's something completely different.) Having Ken on your design team is like having access to a design spigot. Turn it on and get all sorts of design goodies. *Avacyn Restored* was no exception.
 
   
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_bil.jpg)
+![](https://i.ormos.uk/00/f0/00f0ed808bf783593fa50dc0bb62b0a3c5205959711abf74935e2494c1da60a7.jpg)
 
 **Bill Rose—**Most of the time in this column, I talk about [Bill](https://web.archive.org/web/20120409000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Bill%20Rose) as the vice president of Ramp;D, but Bill is also a longtime designer tied with Brian for second place in the most large set lead designs. Bill was busy doing VP stuff so he came to meetings when he was able, but even a little of Bill's time is valuable to any design. Bill was one of the biggest fans of this set having a strong angel theme and definitely helped push us in that direction.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_maro.jpg)
+![](https://i.ormos.uk/25/4d/254d5578b805ad5f0508e9c5bc333a8e0bbb914a2dcd4c5113dd916345ddf235.jpg)
 
 **Mark Rosewater—**These days, I'm on the design team for all the expansions. This set was harder than most as it spent a great deal of time figuring out what it was. (More on this next week.) Brian is famous for looking outside the box, so I like to think I was the one always suggesting things inside the box that could also work.
 
@@ -177,7 +177,7 @@ During the first meeting of the design team, Brian explained that it was our job
 
 The Pandora's Box idea morphed into the [Helvault](https://web.archive.org/web/20120409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault). Avacyn was trapped inside and something was going to release her along with a horde of demons. If we were going to capture that flavor, we needed to find a mechanic that reflected the creatures that had been released. That's when I brought up the idea for the mechanic inspired by Richard's deck at the Worlds many years before. I dubbed the mechanic "forbidden."
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_hel.jpg)  
+![](https://i.ormos.uk/9f/02/9f025f9e3551c969ffadef51e2cab760619d9015c0d248d64a819b890039616c.jpg)  
 
 We spent months and months tweaking forbidden. It was a strange mechanic that presented all types of odd problems. Development was very skeptical about forbidden, worried that the mechanic might be inherently broken. Brian pressed on, though, as he really liked the mechanic.
 
@@ -189,7 +189,7 @@ Usually in my columns, the killing of a mechanic is only a precursor to it later
 
 The first step to solving draw triggers in *Tempest* was figuring out what the problems were. The biggest one was this: If there was a benefit to not revealing what you've drawn, we could never guarantee that the player who drew it would reveal it. It's much easier to cheat when no one but you knows what you did. This meant that negative draw triggers couldn't work.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_gru.jpg)  
+![](https://i.ormos.uk/13/40/1340dbf0a3e4dfad35bed758219a01d0c49cee2c24b7a6ae8f14fcccb599d543.jpg)  
 
 The issue, though, didn't stop at negative draw triggers. Let's say a card had a draw trigger that drew you a card. Most of the time, you would want to draw the card, but what if you only had one card in your library? It's impossible to make effects solely positive or solely negative because the mix of cards in **Magic** can always make strange things happen. This meant the draw triggers had to be optional. You see, we couldn't catch players who didn't reveal the card, so the only solution was to make the reveal, and thus the trigger, optional.
 
@@ -207,7 +207,7 @@ If I haven't made it clear before, Brian is a stubborn man. (It seems to run thr
 
 Forbidden was dead and it left a gaping hole in the design. We needed something to replace it. We spent some time thinking of other ways to represent the creatures freed from the [Helvault](https://web.archive.org/web/20120409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault), but after spinning our wheels for a few weeks, Brian said he wanted to try a different take on solving the problem.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_mom.jpg)  
+![](https://i.ormos.uk/74/17/7417b2bafc2332a512c6f5ce52d9d38be53727b51c83a834cfeb50c490ac8de0.jpg)  
 
 One of the coolest things about the forbidden mechanic is that it made draws very exciting. Brian had really enjoyed how, when the mechanic was doing its thing, it brought great drama to the game, something not found in all **Magic** games. Perhaps the trick to replacing forbidden wasn't replacing what it represented storywise, but what it added to the set emotionally. Was there another way to make the draw exciting?
 
@@ -225,7 +225,7 @@ Alexander studied the knot carefully, for he was determined to be the one who fr
 
 Brian latched onto draw triggers quickly and made the decree that they would just trigger when you drew them. What of the cheating concerns? Leave that to the floor rules. The rules of the game could handle them and they did what the design wanted. Good enough.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_inc.jpg)  
+![](https://i.ormos.uk/dd/74/dd74f9f2e7fe6152c65385fe8bfb5c07da1043241d3809da0e859048557658a0.jpg)  
 
 I was a bit shocked by Brian's decree but I admired his moxie. He definitely found a novel way to solve the problem. My big issue was that I wanted to make sure that the mechanic blended smoothly with the flavor of the set. What exactly did the draw triggers have to do with a set filled with angels? I solved the entire problem with one word—I named the mechanic "miracles."
 
@@ -259,7 +259,7 @@ The key to making miracles was to pick effects that players would be excited to 
 
 And that is how we ended up with today's preview card.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm190_tem.jpg)
+![](https://i.ormos.uk/c2/2a/c22a299a4e31751bda893aec218c16b43f7517dd8b37ef8c14ea8996aeb697e5.jpg)
 
 Temporal Mastery | Art by [Franz Vohwinkel](https://web.archive.org/web/20120409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Franz+Vohwinkel%22%5D)
 

@@ -164,7 +164,7 @@ Both players had four cards in hand -- we knew two of Chambers' and when he swun
 
 Scaled Hulk came down for Nassif. Chambers was out of gas and had to block with his Zubera on the next turn for a card and reaped a Forked-Branch Garami. Nassif did him one better with Open Fist. All Chambers' deck offered was an Orochi Sustainer but Nassif's hand was still full of gas -- Befoul, Glacial Ray, and Wear Away. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/finals_nassifwins.jpg"></div><div><i>And with the handshake, Nassif and Nova became PT champions.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/6b/7f/6b7f3599d14cfe3c1df44ced34664c50ca3a393a4e2ae9458debbfb8a8880183.jpg"></div><div><i>And with the handshake, Nassif and Nova became PT champions.</i></div></td></tr></tbody></table>
 
 Chambers looked to be in a bad way -- judging by his board, of course. Looking at him it was no different than when he was bashing an opponent -- totally dispassionate. Nassif played Kami of Lunacy and a turn later drew into Kami of the Waning Moon and looked at his Scaled Hulk. He played the fear inducing flyer and thought some more before sending in the flying kami, Scaled Hulk, and Open Fist. 
 

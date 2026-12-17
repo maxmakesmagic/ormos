@@ -105,7 +105,7 @@ Black also contains one of the most revered creatures of the game: [Hypnotic Spe
 
 And, of course, black also contains massive finishers that impress the whole group before smashing their faces in. From the [Morinfen](https://web.archive.org/web/20040203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morinfen) – [Gallowbraid](https://web.archive.org/web/20040203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gallowbraid) duo to [Ihsan's Shade](https://web.archive.org/web/20040203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ihsan%27s+Shade) to [Visara the Dreadful](https://web.archive.org/web/20040203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara+the+Dreadful), black can wreak havoc on the battlefield. Finally, if the fray gets too difficult, black's ability to go over the top and drain life with [Consume Spirit](https://web.archive.org/web/20040203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) (and its forefathers [Drain Life](https://web.archive.org/web/20040203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life) and [Corrupt](https://web.archive.org/web/20040203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt)) makes it a seemingly unstoppable force in group.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa109_pic1_en.jpg)
+![](https://i.ormos.uk/06/54/0654ac9739f2a67b151fd3649a9ecf490b291ca6d066bf517032e0314264cf03.jpg)
 
 Creature kill, discard, land kill, creature dominance, direct kill spells – is there anything black *can't* do?
 

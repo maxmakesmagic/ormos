@@ -63,62 +63,62 @@ render_recovery: []
 ---
 For those of you sitting by yourself reading the coverage, we bring you the World *Magic* Cup in photos!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081712_5320.jpg)
+![](https://i.ormos.uk/a8/22/a822948218ab68d351a62d2c2bf3bbb1cced63a388134abe8cab21154a861bc5.jpg)
 
 *There's a lot of dressing up going on. Most of the judges came as Batman, one came as Robin. Either way, their breakfast is some combination of bacon and justice.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081712_5283.jpg)
+![](https://i.ormos.uk/56/34/563404d32481fd780438a0d6628f282804a1700bbb47282270f8e5ed4fa4843e.jpg)
 
 *Team Uruguay don't need your clothes or your boots. One of them might want your motorcycle, though.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081612_4673.jpg)
+![](https://i.ormos.uk/ec/ce/ecce225005f1dbedcba020898ebf39ae4bdb799f8d26acdb740e2a2e66b6ef72.jpg)
 
 *For those of you wondering, this is how Rashad arranges his hats before a big show to work out what to wear each day.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081712_5419.jpg)
+![](https://i.ormos.uk/41/13/411308d86248c5d763a3301e0ee0cebbc6c155c14ddbb8d62ccea55554da5a3d.jpg)
 
 *The text coverage team, ranked in order of tomfoolery and respect for the uniform guidelines* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081612_4686.jpg)
+![](https://i.ormos.uk/eb/2c/eb2c61501d832322d6339f45006e627a418c9ba4e2dfd2fed407bcdcede7dbf4.jpg)
 
 *"It was this big!"* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081712_5635.jpg)
+![](https://i.ormos.uk/1a/7d/1a7d6bc5ecd590a81aeba19c73b015ac0092dc93ea4b83ce13bfe5d1b12ee5f3.jpg)
 
 *"No, it was this big"* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081612_4733.jpg)
+![](https://i.ormos.uk/3b/db/3bdba891be0ea3b1bd8ddf8760d471aad86a17368da755188eff6556893e18f0.jpg)
 
 *"Really? That big? You win"* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081712_5694.jpg)
+![](https://i.ormos.uk/37/7d/377d6c090284df0f774cb2e1f864593e655691e7efd071208d9cfa6fc9bcd85e.jpg)
 
 *"You have the right to remain silent. Any spell you cast can and will be used against you in a Sphere of Law."* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081712_5952.jpg)
+![](https://i.ormos.uk/3f/81/3f812b80f5f03db92c5c44b1c0271f5fd557238d6bdb01133e50b88375eb2155.jpg)
 
 *Behind the scenes, we can see all the angles.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081712_5870.jpg)
+![](https://i.ormos.uk/44/d2/44d2d89c9c8cd2505804e899863e3ce75c0a504a136ee42c4279721876e89099.jpg)
 
 *Rich Hagon, Slave of Bolas.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081712_5892.jpg)
+![](https://i.ormos.uk/e3/b3/e3b38393d23dfe02d5cc5df0bfb5abebd01c3283b5a096e81b1e5a51063abfc6.jpg)
 
 *He might be signed, but he's not a Czech. Actually, he's from Guatemala.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081712_5962.jpg)
+![](https://i.ormos.uk/a8/50/a8504e6b0985783419d885ed62e9e8fe22a4d1b11fe12ee8a9b2dd66a19da34a.jpg)
 
 *Nicol Bolas wants a hug too. Why doesn't Nicol Bolas get a hug?* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081712_6011.jpg)
+![](https://i.ormos.uk/4c/5b/4c5ba802cefa2af5ee0874b9c90b3aaac30f82b334790c44e20d42d9a399d550.jpg)
 
 *"Boom, shake shake shake the room! Boom, shake shake shake the room! Boom, shake shake shake the room! Tick, tick, tick, tick…"* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/081712_6037.jpg)
+![](https://i.ormos.uk/3d/bd/3dbda8f3f54a4f412e5afae63c4f8d631ebe875c5b0a67574d751b87d3cdf141.jpg)
 
 *" No, I need this fixed now. I don't care if we have to dig a hole in the set or make Marshall sit on the floor. One way or another, he can't be that much taller than me on camera."* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc12/bolivia.jpg)
+![](https://i.ormos.uk/08/e0/08e04ead6cd88466e82725168b14f43b88646c0a4640c406dbc075db9c87300d.jpg)
 
 *Some teams have wing men. Team Bolivia has the whole air force.*

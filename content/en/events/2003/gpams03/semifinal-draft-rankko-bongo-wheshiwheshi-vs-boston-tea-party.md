@@ -75,7 +75,7 @@ render_recovery:
   - Kamahl, Fist of Krosa
   occurrences: 19
 ---
-![](http://www.wizards.com/sideboard/images/gpams03/a882.jpg)
+![](https://i.ormos.uk/73/0e/730ea8d7606899782940b05f783c111d95be7d442afcdba260b27428699f620a.jpg)
 
 Jose Barbero, Carlos Romao, and Wilfried Ranque should be familiar to you by now if you have been following the feature match coverage. Boston Tea Party are a trio of germans, Andre Delere, Rolf Ottovordemgentschenfelde (Rolf to his friends), and Rene Kraft. The international coalition certainly has more experience, but the Germans have shown that they know how to draft as well this weekend.
 

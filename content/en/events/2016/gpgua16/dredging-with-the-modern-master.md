@@ -63,9 +63,9 @@ Platinum Pro Lee Shi Tian might not have made the Pro Tour 8 Top 8 three times i
 
 At one point, he boasted a 100% conversion rate, making Top 8 at the first three Modern Pro Tours he's participated in. To refresh your memory a little, Lee came in 4th at Pro Tour *Return to Ravnica* in Seattle with [Scapeshift](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift), 5th at Pro Tour *Born of the Gods* in Valencia with Blue Moon and 8th at Pro Tour *Fate Reforged* in Washington D.C with Boros Burn.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
+[![](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Charm)](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm)
 

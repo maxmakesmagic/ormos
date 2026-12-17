@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Ben Ronaldson* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/162.jpg)
+![](https://i.ormos.uk/a7/65/a76589fde2d5df90de2cfc40d290ad883be7e76a9a31d12965ae1d3942e015c2.jpg)
 
 Justin had drafted fairly consistently, ending up with a fast black/red Kavu deck (9 Kavu!) with splash for blue. Noah had an amusing 5 colour green deck that he was agonizing over for quite a while before he constructed it, but he did have a reasonably safe green base with two Harrows, two Fertile Grounds and some mana elves. 
 

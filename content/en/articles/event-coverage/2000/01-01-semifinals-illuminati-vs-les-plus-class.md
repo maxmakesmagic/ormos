@@ -44,7 +44,7 @@ archive_source:
   sha256: 7ee6f46d6870ea7d2c0b4b28591086d0e25224baf4898474a36727fb2b5263fd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a789.jpg)*Les Plus Class*
+![](https://i.ormos.uk/20/df/20df0eb6c7d4b416d91cffadb87463315b9bec993196d01280c9b6aa6756668f.jpg)*Les Plus Class*
 
 Les Plus Class were the team no-one was betting on this weekend. They were paired with Illuminati in the final round of the swiss yesterday, and Illuminati intentionally drew with them to keep more "dangerous" teams out of the Top 4. Now they would fight that match to see who would make it to the finals. For Les Plus Class, it's an opportunity to show Illuminati the error of underestimating them.
 
@@ -90,7 +90,7 @@ Mowshowitz sent the Lancer. Suddenly, Nassif's clever ruse became apparent. He p
 
 Nassif made a Phyrexian Bloodstock, a perfect answer for the Lancer, but he chose to take four more damage in hopes of finding a Cavern Harpy to wreck Mowshowitz's house. He untapped and failed to find one, putting him deep in thought. He was terrified of what Mowshowitz might be holding, and racked his mind for a plan.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a788.jpg)*The Illuminati*
+![](https://i.ormos.uk/76/57/76570a89f9e73c8262553db54e6dddebd2e9f0d6d99e90096f8603724a5291cb.jpg)*The Illuminati*
 
 He eventually chose to swing with Bloodstock and Airship. The Barrier blocked, and he tried to finish it off with Exotic Curse. Mowshowitz tried to rescue with Fleetfoot Panther, but the Visionary was ready, making sure the Barrier fell. He added a Dream Thrush to his team and passed it back. You could see in his eyes that the hope of winning was making him very nervous.
 
@@ -113,7 +113,7 @@ The crowd went wild. You could hear Justin Gary from across the hall. All of a s
 
 The boards were cleared and Mowshowitz passed it back. Nassif brought out his Bloodstock. Next turn he found a Nightscape Battlemage and bounced the Glider, knocking Mowshowitz to one. Mowshowitz drew his next card and frowned. "A guy can dream, can't he?" asked Mowshowitz of the crowd, "Dreaming on the stack?". He played his Glider.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a772.jpg)*Zvi Mowshowitz vs. Gabriel Nassif*
+![](https://i.ormos.uk/0b/ae/0baefbf5b2b7d5744207b9f9fab39ffe31a79068d55b2eea4a9d719fed61cf74.jpg)*Zvi Mowshowitz vs. Gabriel Nassif*
 
 Nassif sent both his creatures, and Mowshowitz dropped the charade. Consume Strength leapt out of his hand and took down both of Nassif's creatures. Nassif's hand was lands and a Reef Shaman. He played the Shaman and took two from the Glider. Then two more. Then two more. At six life, he drew Death Bomb.
 

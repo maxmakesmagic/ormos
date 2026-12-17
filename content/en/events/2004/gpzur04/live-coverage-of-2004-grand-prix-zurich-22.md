@@ -80,7 +80,7 @@ render_recovery:
   - Echoing Decay
   occurrences: 59
 ---
-![](http://www.wizards.com/sideboard/images/gpzur04/fm6_1.jpg) Lo Moro is an Italian legend. He had a Worlds Top 8 in the last millenium and then took forever to score another big time Top 8. Accross the table... a Polish player called Adam Urban. The name sounds oddly familiar, doesn't it? From a few American events coverages perhaps? Since he's studying in Warsaw and doing the Grand Prix circuit in Europe, you might come accross the name a few more times.
+![](https://i.ormos.uk/37/78/37788e2f82cbafd91d637c81aa07ea4c73382f4694bb7c89f8440ad431a632aa.jpg) Lo Moro is an Italian legend. He had a Worlds Top 8 in the last millenium and then took forever to score another big time Top 8. Accross the table... a Polish player called Adam Urban. The name sounds oddly familiar, doesn't it? From a few American events coverages perhaps? Since he's studying in Warsaw and doing the Grand Prix circuit in Europe, you might come accross the name a few more times.
 
 ### Game 1
 
@@ -153,7 +153,7 @@ Adam: "Ouch."
 
 He didn't get it. His Shaman died and Thoren took one for the team. Finally the Polish found Death Cloud. He played it for one, getting Lo Moro's lone Troll and his card in hand.
 
-![](http://www.wizards.com/sideboard/images/gpzur04/fm6_2.jpg)
+![](https://i.ormos.uk/b3/da/b3da7df0c2bde2feab7927142e8857593ab2c31f719cdfc260fd31408f638c61.jpg)
 
 Afterwards he dropped March of the Machines and attacked with the Ingot. One turn too late, Lo Moro found Creeping Mold. Adam smiled and buried his March before played Thirst for Knowledge with seven minutes on the clock.
 

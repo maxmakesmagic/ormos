@@ -120,7 +120,7 @@ During the short pause, Jeff revealed that he was going to force red-green. He f
 
  
 
-![Volcanic Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Dragon)
+![Volcanic Dragon](https://i.ormos.uk/9c/41/9c416964dc337fbb0b6d3ef865a4b2a3d63857aabc9e2aeb45a7ca5695f5fb56.jpg)
 
 He was a man of his word, as his new first pick was a [Rampant Growth](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth), followed by a [Quirion Druid](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Druid). A third-pick [Mtenda Lion](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mtenda+Lion) proved how committed he was to red-green. Jeff said he really liked the aggression of the Lion and wouldn't even take it out against blue decks. By the end of the first pack, every card he had taken was either red or green with the sole exception of a [Basalt Golem](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basalt+Golem).
 
@@ -134,7 +134,7 @@ The draft gods smiled on Jeff in pack two. As an apology for being denied a [Sav
 
 We're at the halfway mark, so it seemed like a good time to get all the players' ideas of who might win this whole thing:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/blog_momir.jpg)*Momir Vig has his eye on ffeJ too.***The Players**  
+![](https://i.ormos.uk/38/c9/38c94ac919d7a11f90aca8760ba40ef5f17004b7f7bdb2aa1a212521eee2fa71.jpg)*Momir Vig has his eye on ffeJ too.***The Players**  
  Frank Karsten – Jeff Cunningham  
  Antoine Ruel – Olivier  
  Jose Barbero – Antoine  
@@ -228,20 +228,20 @@ When all was said and done and the decklists submitted, here is how the blocks b
 
 *by Mike Turian*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/photo1.jpg)*This Coldsnap art shows one good reason why the only continent the Invititational hasn't visited is Antartica.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/photo2.jpg)*My favorite card from Coldsnap.*  
+![](https://i.ormos.uk/46/49/4649531cba1a550f2ab842a37c1238aecb712eed671a08aa5d649d025a2c21fd.jpg)*This Coldsnap art shows one good reason why the only continent the Invititational hasn't visited is Antartica.*  
+![](https://i.ormos.uk/45/e8/45e845debe19ece274ee17d32f5ae56444cbd2a2aa9d9f37aa519e6c2f51fd0b.jpg)*My favorite card from Coldsnap.*  
 ![](https://i.ormos.uk/09/19/09194669f3c44c78a2cc3e73285dd01a32dca5f8250671974e1202e5ee819b92.jpg)*Paris Hilton was coming to E3 and Osyp has a diabolical plan to meet her!*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/photo4.jpg)*The plan involves Terry Soh faking illness so they would both get Paris's sympathy.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/photo5.jpg)*Osyp's afraid Paris might read the coverage and then his cover will be blown.*  
+![](https://i.ormos.uk/66/9b/669bde83151f91c6df99b234ddeb93bbca6983dacfbe261c11451537cc855e8a.jpg)*The plan involves Terry Soh faking illness so they would both get Paris's sympathy.*  
+![](https://i.ormos.uk/ba/02/ba02577cd9ed6c5a9a5f23f00e1e4316788125078af6d2d0a2628715e80a4638.jpg)*Osyp's afraid Paris might read the coverage and then his cover will be blown.*  
 ![](https://i.ormos.uk/2a/31/2a31d33e5ec9787053ee05a3238148d29dfc365cbf827a016f75a337ed04c9dc.jpg)*Want to get a live demo of V3? Come on down to E3!*  
 ![](https://i.ormos.uk/96/d0/96d00c9c57c8bd05b3d560a48f06c6d223d36b3aeb09d573f30afbfdbf5bddb5.jpg)*While you'e here, pick up your free Core Game and mousepads!*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/photo8.jpg)*Beware, they are on a different level of Magic play.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/photo9.jpg)*Mark Rosewater doing some commentary. Did you know that he worked on Mirage?*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/photo10.jpg)*Julien Nuijten playing Mirage-Visions draft. He was only 7 when they were originally released.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/photo11.jpg)*Who will be the next one to join the club?*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/photo12.jpg)*Cameras follow the action.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/photo13.jpg)*At 2-7, Mike Flores can still smile knowing that the last-place Invitationalist often goes on to win a Pro Tour in the very next year.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/photo14.jpg)*A piece of Time Spiral art to end the tour.*  
+![](https://i.ormos.uk/d3/ea/d3ea7bd4685c4415f95d81e092d339bd19f67d378ffd20b4549df7740d8f9f6f.jpg)*Beware, they are on a different level of Magic play.*  
+![](https://i.ormos.uk/18/20/1820cd6441c7702c869afb80d469f8afa0ee0ffddbb88ada4b156de00acbfedb.jpg)*Mark Rosewater doing some commentary. Did you know that he worked on Mirage?*  
+![](https://i.ormos.uk/13/13/1313f02d99127e3ba3670dc19b4eba7ba4e530fff4634d6757479ce3f8cd9723.jpg)*Julien Nuijten playing Mirage-Visions draft. He was only 7 when they were originally released.*  
+![](https://i.ormos.uk/cb/5d/cb5d3ae7cf05ab17edf26190a2bead94e2b052fde3a203841524ede98f5622a8.jpg)*Who will be the next one to join the club?*  
+![](https://i.ormos.uk/65/76/65766e84409d84076a2b439cd416a1657d232190be909641feaf3324846a1698.jpg)*Cameras follow the action.*  
+![](https://i.ormos.uk/e8/9b/e89ba8e4c3b9a50dad0aacbfb04aea8b6e344b18a25b25feb53d1d5064776889.jpg)*At 2-7, Mike Flores can still smile knowing that the last-place Invitationalist often goes on to win a Pro Tour in the very next year.*  
+![](https://i.ormos.uk/5c/f9/5cf9b40dcce44298fcdfd3e3d39289e5fb34d51dcc058886c91a55b0fab9e2f3.jpg)*A piece of Time Spiral art to end the tour.*  
 
 ## Thursday, 4:40 p.m.: An Inside Look at V3
 
@@ -249,7 +249,7 @@ When all was said and done and the decklists submitted, here is how the blocks b
 
 The guy in the Wizards booth constantly meeting with newspapers, websites, and television stations showing off the latest features of V3? That's Justin Ziran, the Brand Manager for ***Magic** Online*. In addition to the media interest, he says new and longtime **Magic** players have been coming up to him commenting on how revitalized V3 looks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/blog_ziran1.jpg)*Ziran's been a popular guy this week.* Right now V3 is in internal testing. Through this process, V3 will be preparing for external playtesting, scheduled to begin in a couple of months. Of course, being a computer program, there will be continuous quality improvements being made during this time period.
+![](https://i.ormos.uk/52/18/521829dc7d2b95998317dca8d2a838ad4de6a2a8d7ae7963a006e8d116f76d05.jpg)*Ziran's been a popular guy this week.* Right now V3 is in internal testing. Through this process, V3 will be preparing for external playtesting, scheduled to begin in a couple of months. Of course, being a computer program, there will be continuous quality improvements being made during this time period.
 
 Justin was excited to show off the higher video quality ***Magic** Online* V3 will have. Using the latest DirectX technology, V3 has greatly improved the look and feel of ***Magic** Online*. Justin showed off some of the different zooming options available in V3. You will never have to squint to see a **Magic** card again.
 
@@ -257,7 +257,7 @@ Another big improvement that V3 will have is improved tournament systems. Right 
 
 Justin loves seeing the project come together and wanted to share that experience with everyone online. Currently a free beta is scheduled for the week before the official V3 release. While that date isn't set in stone, no doubt **Magic** players will be excited for a whole week of free play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/v3screen.jpg)*This is what you have to look forward to.*
+![](https://i.ormos.uk/29/d5/29d515ac7eebfb5afb60f9f6814ac7b4e02acdb69fbeda6d26d35806f3f164e2.jpg)*This is what you have to look forward to.*
 
   
 
@@ -277,12 +277,12 @@ In the end, Terry bargained him down to a dollar with the help of alternate sour
 
 *by Mike Turian*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/essay2_1.jpg)*Julien Nuijten needs Frank Karsten not to draw a Cycling cards...*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/essay2_2.jpg)*Frank rips a Starstorm to finish Julien off with the Rifts*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/essay2_3.jpg)*Canali claims that his Invasion Block deck is better than Flores's. Mike immediately falls for the bait and starts arguing deckbuilding.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/essay2_4.jpg)*Cunningham slowly dying to the Weapon. Zvi says, 'It was like watching a sword fight a bottle of water.'*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/essay2_5.jpg) *Speaking of swords, Nassif seems to be ready to attack for 2.*  
+![](https://i.ormos.uk/2b/91/2b91dbe794cd5b3b7cf93d2f88ff178220ed885b8bf8f4ed2856d9e46ba1d34a.jpg)*Julien Nuijten needs Frank Karsten not to draw a Cycling cards...*  
+![](https://i.ormos.uk/43/8c/438cb4f08c099028fb52a61844decda7edc7bc60c6603f3cf086d0d0867e93fc.jpg)*Frank rips a Starstorm to finish Julien off with the Rifts*  
+![](https://i.ormos.uk/7e/6b/7e6b4d372159c2c51c7f9f035bc43b2b5374a6475c046316f2a93383e985fa3e.jpg)*Canali claims that his Invasion Block deck is better than Flores's. Mike immediately falls for the bait and starts arguing deckbuilding.*  
+![](https://i.ormos.uk/a7/28/a72870c28212b12d682c147ecea383709c5140679aa9abeb545506106455eb46.jpg)*Cunningham slowly dying to the Weapon. Zvi says, 'It was like watching a sword fight a bottle of water.'*  
+![](https://i.ormos.uk/50/2d/502dff7160339e669e32712a96e559d1359cffbe76d52e6e15223cbf7c1359e1.jpg) *Speaking of swords, Nassif seems to be ready to attack for 2.*  
 ![](https://i.ormos.uk/8c/6e/8c6ea6c7e92f53d3c8f0760a417a55f3a7a1152a8b90fab5f033fb8c434b0e60.jpg)*Flores and Osyp were yelling about Haunting Echoes. Osyp couldn't manage to find it to beat Flores, though.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/essay2_7.jpg)*Rosewater notices that Flores has gone 2-0 in this format but reminds Mike that the same deckbuilder went 0-3 in the Auction of the Geniuses.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/essay2_9.jpg)*Kenji has had supporters here all weekend. His mono-black deck had no way to deal with two Rifts, though.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/essay2_10.jpg)*Williams' Mirrodin mono-red goes down to Nuijten's Onslaught mono-red.*
+![](https://i.ormos.uk/fb/6e/fb6e49201494e83630adf64b06af061cdd421c001e2c4487e826c7a0f93b94f9.jpg)*Rosewater notices that Flores has gone 2-0 in this format but reminds Mike that the same deckbuilder went 0-3 in the Auction of the Geniuses.*  
+![](https://i.ormos.uk/96/a1/96a1dca42a2ff68d13f8341386ed984e3a53903698702bed8d131476fd7edc04.jpg)*Kenji has had supporters here all weekend. His mono-black deck had no way to deal with two Rifts, though.*  
+![](https://i.ormos.uk/be/aa/beaa6573f4c778309697fdd4ef5f9b4a02f1e3fd3e1c7214eb2fc18975b048e3.jpg)*Williams' Mirrodin mono-red goes down to Nuijten's Onslaught mono-red.*

@@ -44,7 +44,7 @@ archive_source:
   sha256: 0c33d31d77a03691b997578baff3e55e272e58756f5285dc2f8aed5e572b3d78
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/917.jpg)*Yuri Markin vs. Alex Shvartsman*
+![](https://i.ormos.uk/11/a6/11a69c262a149f22397d86a8007cbd0b8a27dda89f77d39794598db1d0176c74.jpg)*Yuri Markin vs. Alex Shvartsman*
 
 Both of these players are in a position where they have to win to make top 8. Alex has 28 points, and Yuri has 29. Yuri, who played a Feature Match last round as well is playing The Solution, and Alex has a Red/Black deck.
 
@@ -62,7 +62,7 @@ When he cast the Voice Alex was on five life, and so he had to use his Keldon Ne
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/918.jpg)*Yuri Markin*
+![](https://i.ormos.uk/10/a7/10a731e3b922f2519c92632d82acc1d3a42d32a93c095a94352748e7747660f5.jpg)*Yuri Markin*
 
 Alex played a Nightscape Familiar on the second turn, and Yuri was there with his ever-present Meddling Mage, this time stopping Blazing Specter. Alex played a second Nightscape Familiar and used Ghitu Fire to clear Meddling Mage out of the way so that the first Familiar could attack.
 
@@ -80,7 +80,7 @@ Shvartsman played out his high-tech sideboard card Planeswalker's Scorn, which s
 
 Markin played a 3/3 Crusading Knight, which Alex couldn't kill. All the American did was swing in with a Blazing Specter, taking a Plains. Then Yuri decided not to cast a second Crusading Knight and held back with a Repulse and an Exclude instead.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/940.jpg)*Alex Shvartsman*
+![](https://i.ormos.uk/87/87/878720a5ebc06b14a8fb6ee0fdd79e2e54b54a118690e17ab612cc21fa594c8b.jpg)*Alex Shvartsman*
 
 Alex had a second Blazing Specter in his hand so this ran into the Exclude. Yuri attacked back for three to put Alex on eleven. On his turn, Shvartsman decided to use the Scorn to kill the Acolyte, and Yuri Repulsed Blazing Specter. 
 

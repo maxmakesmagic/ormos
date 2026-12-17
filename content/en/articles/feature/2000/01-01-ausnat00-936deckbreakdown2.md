@@ -61,4 +61,4 @@ archive_source:
   sha256: aead87f09283669091e67dd6f0ce5022deb2cba1c178c4fb1646f812430c64a4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AUSNAT00/images/deckbreakdown2.jpg)
+![](https://i.ormos.uk/2d/95/2d951f69669a09e9b2310f7db024663c10617d328e7c6db695e7ae62cd572f0e.jpg)

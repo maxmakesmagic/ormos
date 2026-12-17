@@ -73,7 +73,7 @@ The marathon of 2006 is turning into an all-out sprint. Grand Prix–New Jersey 
 
 But before we lift the lid on the big Worlds surprise I hyped last week, the events of the past weekend demand review. [Grand Prix–New Jersey](/en/events/2007/gpnj06/usa-crumbles-canadians-claim-crown-in-jersey) lived up to the hype and then some this past weekend. The 900-plus competitors ended up being the highest turnout for a North American Grand Prix since the last Grand Prix–New Jersey and set a new record for individual Limited attendance on the continent. The previous record was set in pre-*Kamigawa* Columbus, Ohio during the *Mirrodin* Block season.
 
-<table><tbody><tr><td><img src="https://www.wizards.com/Magic/Magazine/sideboard/images/gpnj06/champ.jpg"></td></tr>&#10;<tr><td>Guillaume Cardin topped a field of 914 players to win Grand Prix–New Jersey.</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4e/c7/4ec7b27f70808f8f4fa1c961a670d80967ee4e2724175c7e65cba2cd58baafb8.jpg"></td></tr>&#10;<tr><td>Guillaume Cardin topped a field of 914 players to win Grand Prix–New Jersey.</td></tr></tbody></table>
 
 In my preview of the event for last week's column, much was made of all the players traveling from all around the world to attend the event. In the end, only one Japanese player cracked the Top 8. I am sure that was more than fine for Shouta Yasooka, who despite losing in the quarterfinals managed to create some more distance between himself and the rest of the Player of the Year pack by picking up four valuable Pro points.
 
@@ -85,7 +85,7 @@ I felt a twinge of guilt as I beat him but I am happy to report that Bernardo di
 
 Jelger Wiegersma had another quietly solid finish at 21st and inched another two points up the Player of the Year ladder. He has two more chances to put up a major performance that could propel him right near the top of the standings. He will be one of a handful of European players – and one Canadian – who will be playing this weekend in Grand Prix–Yamagata. Ted Knutson's on the scene ready to bring you action from the last Grand Prix of the season.
 
-![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/worldslogo_166.jpg)
+![](https://i.ormos.uk/97/3a/973a1ed6e4fc50dd97283623ca21f2d1865794381d1565a421903f5165096def.jpg)
 
 Which brings us to the [2006 World Championships](https://web.archive.org/web/20080704141900/http://www.wizards.com/default.asp?x=events/magic/worlds).
 
@@ -93,7 +93,7 @@ With the North American Thanksgiving holiday dictating reprints here next week, 
 
 This has been a pretty exciting year for Germany on the **Magic** scene with multiple players making Top 8 appearances, Jan-Moritz Merkel's win in Kobe, and a handful of players very much in the Rookie and Player of the Year races. On top of all of that, the game's most famous player – Kai Budde, the German Juggernaut – is going to be sitting down to play when the first-round pairings for the 2006 **Magic** the Gathering World Championships are posted. 
 
-<table><tbody><tr><td><img src="https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/kai_06worlds.jpg"></td></tr>&#10;<tr><td>Kai returns to Magic at the 2006 World Championships.</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d5/90/d5903ee75522a444c19524cfd1f78f2499734350798f5a8e480f9daee7ecad4b.jpg"></td></tr>&#10;<tr><td>Kai returns to Magic at the 2006 World Championships.</td></tr></tbody></table>
 
 Kai is going to be playing at Worlds. That's right, on top of the second Hall of Fame induction, another gripping Player of the Year race, and five exciting days of **Magic** in the Louvre, the winningest player in the history of the game is returning to action after more than a year's absence.
 
@@ -103,7 +103,7 @@ While it will be fun for Germans to watch where Jan-Moritz Merkel, Sebastian Alj
 
 Teams is always an entertaining element of the week long tournament but rarely does it provide such soap operatic elements. The team competition is also an excellent arena for players on their National teams to access Pro Points that players not on national teams can't receive. This has to come as a huge relief to breakout star Paulo Vitor Damo da Rosa, who is also the Brazilian National Champion. He leads a team that includes Elton Fior and former World Champion Carlos Romão. Paulo is right in the middle of the Player of the Year chase but airfare from Brazil to New Jersey or Yamagata precluded him from chasing after points these past two weekends. Depending on where Paulo ends up finishing in the competition – and his team has to be among the favorites coming into the event – the payout for winning Brazilian Nationals could turn out to be far greater than anyone imagined at the time. 
 
-<table><tbody><tr><td><img src="https://www.wizards.com/Magic/Magazine/sideboard/images/ptsea04/sf1_1.jpg"></td></tr>&#10;<tr><td>Kamiel's Team Rochester experience should come in handy for the Dutch National team.</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/86/ef/86efabc8901dc10067f2962e58eeae6ad65671d54564ea0f01589339a01eb7f5.jpg"></td></tr>&#10;<tr><td>Kamiel's Team Rochester experience should come in handy for the Dutch National team.</td></tr></tbody></table>
 
 The Dutch squad heads to Worlds as one of the clear favorites, as it features 2004 World Champion Julien Nuijten and Pro Tour–Seattle winner Kamiel Cornelissen. What was the format for Seattle? Team Rochester, the same that will be utilized this year for the team competition. Julien and Kamiel are just past the mark for Level 3 in the Players Club and this will also be an excellent opportunity to secure bigger money throughout the coming season if they can amass nine or ten points in Yamagata and Paris.
 

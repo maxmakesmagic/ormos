@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/947.jpg)*Gary Wise vs. Michael Gurney*
+![](https://i.ormos.uk/bf/57/bf570b734bec19aa1a8a54fe8d97b8c0ad9dd069ed6a220a8abc8b2afeeaa59c.jpg)*Gary Wise vs. Michael Gurney*
 
 Gary Wise is one of Canada's best-known Magic players, and he is notorious for being especially talented at Limited. Michael Gurney has also had his share of success, with a Top 8 performance at Pro Tour Los Angeles. Before the match started, Gary Wise told me to quote him as saying "My deck is very good. I got passed many bombs".
 
@@ -69,7 +69,7 @@ While shuffling, both players got a good laugh out of Gurney's amazing draw in t
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/945.jpg)*Gary Wise*
+![](https://i.ormos.uk/1d/33/1d33a3520a0d3c22231397467fda9f42e13a5420962ce883ad296a7e590053a1.jpg)*Gary Wise*
 
 Gary drew his opening hand, and joked "Please don't mulligan! I can't take another draw like the first time." Indeed, Gurney did have to mulligan his opening hand again. In fact, he had to mulligan again, giving him a less than optimal start this game. Gurney played a second turn Nomadic Elf, which was immediately killed with Scorching Lava. Wise played an Ancient Kavu on turn four, while Gurney was still struggling to find a third land. He found one a few turns later, but had little to play. Meanwhile, Wise summoned Nemata, and Gurney could only answer back with Degavolver sans kicker. It was eliminated with Singe, and Gurney conceded.
 
@@ -83,7 +83,7 @@ At this point Wise had to stop the onslaught, and he played a Crypt Angel, which
 
 Gurney untapped and considered his options, and decided to attack with his whole team. Crypt Angel blocked the Degavolver, and Spiritmonger blocked Mire Kavu. This allowed four damage to squeeze through, bringing Wise to eight life points, but at the cost of losing a Mire Kavu. Wise then untapped and summoned Thornscape Master, commenting "All my pretty rares . . . all in a row." Gurney played Fervent Charge on his turn, followed by Diabolic Intent on Nomadic Elf. The options were Death Bomb or Serpentine Kavu, but neither was particularly amazing in this situation. After some thought, Gurney took the Serpentine Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/946.jpg)*Michael Gurney*
+![](https://i.ormos.uk/28/e5/28e532a8c1139e86059373d0598f8017ce3e4a3ae329b10a08c23df038d6a4f9.jpg)*Michael Gurney*
 
 Wise now went on the offensive, using Singe to eliminate the Grave Defiler. Spiritmonger then attacked, coming through for seven points of damage. Amphibious Kavu then joined Gary's side, and things looked bleak for Gurney. Wise tapped his deck jokingly, asking "Where's Nemata? Like I don't have enough good rares out, right?" Serpentine Kavu now showed up with kicker on Gurney's side, but it did not attack. Wise used Strafe on the Degavolver, and then targeted it with Scorching Lava with kicker, which made the Volver unable to regenerate, and it was removed from the game. This allowed Wise to attack with the Spiritmonger and Crypt Angel without fear.
 

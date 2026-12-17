@@ -75,7 +75,7 @@ The 32 teams that remain have been split into eight pools of four teams. All the
 
 32 - Malaysia: Rick Lee, Khoo Shawn, Razif Rosdin, Jason Yap
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/Ireland.jpg)  
+![](https://i.ormos.uk/64/15/6415ca1cbf0cfbbc0b40691d080961c6e31326420cbeaeb433d8a34a5acf346b.jpg)  
 *Ireland leads the charge as the first seed in Pod 1.* 
 
 First up in the leading group of the day is Ireland, sitting atop the standings by virtue of their undefeated record in yesterday's play. Led by Marcin Sciesinski, the Irish team has a very moderate amount of Pro Tour experience. David Tuite is their only player without an appearance on the Pro Tour, but the experience of the rest of the team is fairly limited as well. Still, while they might be around the middle of the pack as far as Pro Tour experience, there is some veteran leadership from the likes of Sean FitzGerald and captain Sciesinski.
@@ -94,7 +94,7 @@ The most experienced team in this pool is Croatia. Led by grizzled veteran Grgur
 
 31 - Scotland: Stephen Murray, Jamie Ross, Alan Hutton, Bradley Barclay
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/Singapore.jpg)  
+![](https://i.ormos.uk/13/7f/137fd36ea692311b6a53ef22359229330e0469d46c8e550c670aebe11221fdc8.jpg)  
 *Singapore, not to be outdone, comes into Day Two as the second seed.* 
 
 Singapore comes into the World *Magic* Cup boasting one of the most experienced teams in the field. All four members of the Singaporean team have multiple Pro Tours under their belts and over 100 Pro Points between them. Team captain Kelvin Chew is making his second consecutive appearance as the National champion after a stellar Top 8 finish at Pro Tour *Return to Ravnica* to start the season. All of the other members of the team have represented their country at some point, as well, with the best finish coming thanks to Kelvin Chew and Lee Benedict two years ago, where Singapore finished 5th.
@@ -115,7 +115,7 @@ Up last in this group is the quartet from Scotland. This year marks the second c
 
 30 - Israel: Shahar Shenhar, Eviatar Olpiner, Niv Shmuely, Niv Danieli
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/UnitedStates.jpg)  
+![](https://i.ormos.uk/21/c2/21c2f186578294434a96769a8a1a96d01385ec102d033b6d7fd2d5f8b2f86c92.jpg)  
 *The U.S. Team is led by Player of the Year Josh Utter-Leyton.* 
 
 One of the biggest stories in Stage One of Day 2 is the potential matchup between the United States and its captain Josh Utter-Leyton and the Israeli team helmed by Shahar Shenhar. Both Utter-Leyton and Shenhar are competitors in the Top 4 of the World Championship that will be taking place on Sunday. Joining these two all-stars are a bevy of new faces and one returning champion. Israel's Niv Shmuely, captain of last year's 53rd place team and the third most-experienced player in Israeli history, returns to support Shenhar in Israel's bid to better their previous performance. Evitar Olpiner is another returning national team member, having been a part of three other national teams dating back as far as 1998.
@@ -134,7 +134,7 @@ In roughly the same boat as the United States is the Greek national team. Led by
 
 29 – Belgium, Vincent Lemoine, Xavier Vantyghem, Marijn Lybaert, Emmanuel Delvigne
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/France.jpg)  
+![](https://i.ormos.uk/1d/42/1d421baa3556a615cb149efcabc5cca028ea05f5b95214ccf2bf5e490c02654c.jpg)  
 *Raphaël Lévy, Hall of Famer with nearly 1000 played Pro Tour matches, leads the fourth seen France team.* 
 
 France leads Pool 4. Championed by Hall of Famer Raphaël Lévy, the all-time lifetime Pro Point leader who has played close to 1000 Pro Tour matches, France has been mentioned by many as one of their favorites for the title. France not only features Raphaël Lévy, but Grand Prix London 2013 winner Timothée Simonot as well. In Team Unified Standard, they are running an innovative Mono-Green aggro deck with the off-beat card choice of [Druid's Familiar](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid%27s+Familiar), described as "going deep" by commentator Luis Scott-Vargas and as "the green [Hellrider](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider)" by Lévy himself.
@@ -155,7 +155,7 @@ Belgium has [returned with a vengeance](https://web.archive.org/web/201308030000
 
 28 – El Salvador: Ricardo Cabrero, Jose Urbina, Javier Morales, Adolfo Galdamez
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/austria.jpg)  
+![](https://i.ormos.uk/1e/3e/1e3e7956c9d741ef40a10502448db0ea5addfb7ba4057b2e4cc1b565ca659ad1.jpg)  
 *Austria has made quite a run for the top spot in this event, and their efforts were rewarded with a fifth seed finish at the end of Day One.* 
 
 Austria was one of the early favorites going into this event, and they easily cruised into Day Two. Team Austria has two players with a Pro Tour Top 8 to their name: Thomas Holzinger and David Reitbauer. Holzinger finished 7th at PT *Avacyn Restored* in 2012, and Reitbauer placed 2nd at the World Championships in Rome 2009. Moreover, this tournament marks the fourth Austrian team appearance for Reitbauer, and the third in a row for Holzinger. In other words, there's a lot of experience on the Austrian team.
@@ -176,7 +176,7 @@ El Salvador rounds out the pool, and they have a rough ride ahead of them if the
 
 27 – Slovenia: Robin Dolar, Boris Robic, Peter Kunic, Andrej Rutar
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/australia.jpg)  
+![](https://i.ormos.uk/c1/ee/c1ee88d0c73405aeda29f64d5f74b97d5156da4c4620de1f90ba099e52fdb499.jpg)  
 *Australia has brought one of the coolest Unified Standard decks into Day Two.* 
 
 Australia is one of the big stories of this tournament. Running an innovative [Young Wolf](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Wolf) - [Rapid Hybridization](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rapid+Hybridization) concoction in Team Unified Standard, they racked up enough wins to lead Pod 6. Team leader Justin Cheung is the most experienced player on the squad: he has three Grand Prix Top 8s and was part of the 2008 National Team, which finished 2nd only b behind the USA. Amongst the four, only Riley Knight has no Pro Tour experience. The three others have played at the Pro Tour before, where they have won more matches than they lost.
@@ -197,7 +197,7 @@ Slovenia is in fourth seed. Their team features two of the country's top players
 
 26 – Ukraine: Mike Krasnitski, Iurii Babyxh, Konstanin Yaroh, Vlad Ovsyannikov
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/mexico.jpg)  
+![](https://i.ormos.uk/ea/02/ea0260db03d826245a4fab61425181433df243904d9c1006e7bcd470b49d134a.jpg)  
 *Mexico, always a passionate team to watch, will be competing in the first stage of today in seventh seed.* 
 
 Mexico leads Pod 7, having finished in 7th place yesterday. Amongst the Mexican team members, National Champion Dalibor Trnka has the most Pro Tour experience. Emmanuel Sanchez is also no slouch, having finished in the Top 8 of Grand Prix Guadalajara earlier this year. The final two Mexican players, Victor Escamilla and Jose Miguel Lopez, have no Pro Tour experience. Nevertheless, an important aspect of the team play is communication and asking teammates for advice; Trnka and Sanchez will certainly be able to help out if a difficult situation arises.
@@ -218,7 +218,7 @@ Ukraine rounds out Pod 7. The team is solid across the board. National Champion 
 
 25 – Belarus: Sergey Telipko, Pavel Miadzvedski, Evgeniy Zakharenkov, Ihar Klionski
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/chile.jpg)  
+![](https://i.ormos.uk/d1/95/d195c2618f1fe259455c80532fe9d70db86dd26804799aa7d9d6a60d3e913140.jpg)  
 *Chile, featuring Rookie of the Year Felipe Tapia Becerra, is going into Day Two as the eighth seed.* 
 
 In the final pod, Chile is in first seed. Lead by Silver level pro and recently crowned Rookie of the year Felipe Tapia Becerra, their goal might be to show the Latin American world that playing and winning *Magic* at the highest level is possible if you put your mind to it.

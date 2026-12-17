@@ -190,7 +190,7 @@ render_recovery:
 
 It’s pretty hard to X-0 Day One of a Grand Prix—especially if it’s the largest one ever in North America. Both these players did, so we should be in store for some thrilling Magic.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpind08/Eric-Franklin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Eric Franklin</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/55/f8/55f8c5c62bb29c68bcfc6445441fb942ab850d923bb81a7d5b33300df1649c38.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Eric Franklin</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Eric Franklin, member of Team Smashface, is a native of Indianapolis. He’ll try to defend the home turf against Cody Damm of Louisville, Tennessee.
 
@@ -210,7 +210,7 @@ The next turn Eric played a Splitting Headache to make Cody discard both his rem
 
 Eric Franklin 1 – 0 Cody Damm 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gpind08/Cody-Damm.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Cody Damm</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/85/dd/85dd9bec1befe8bd5ca840e229c8221910aa48f1b615839ffb0d4f8563614822.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Cody Damm</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 
@@ -323,7 +323,7 @@ First thing this morning, I asked Saito-san how he feels about *Shadowmoor* draf
 
 His final word at the time was that he was looking strongly at black, the consensus worst colour in the set. Much like Mike Hron in Geneva, he was hoping to run the gambit and get value on the underdrafted cards in the drafts today.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpind08/S3701521.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Saito</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f9/32/f93208a0f713248849aab05a65b261847f266632e7d15eb9b6facc51ee07da50.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Saito</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 With this in mind, Saito seemed like a natural choice for draft coverage (as if being Player of the Year wasn’t enough!). Saito’s plan was put to the test in the very first pack, where he opened Boar-Tusk Liege, alongside a Gloomlance, one of the spot removal spells in draft that sets itself apart by being able to kill even the fattest of fatties, and get much needed card advantage a fair amount of the time too. 
 
@@ -635,7 +635,7 @@ Welcome to the Top 8, Ben Rasmussen!
 
 “At least this way around if you win in you’ll have really earned it.”
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpind08/S3701526.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tim Aten</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/cd/a6/cda6983081d9e226d67bb86c9ddf7cc6c6625282c1b29edc5c3b6a289e2ab8e1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tim Aten</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Tim entered this round knowing that winning would give him a shot at top eight, so the pressure was on. He sat down laid back and ready to play against Mitch Cowles, who he describes as ‘the young EDT’.
 
@@ -653,7 +653,7 @@ It was Cultbrand Cinder that allowed Cowles a means of potentially dealing with 
 
 Mitch Cowles 0 – 1 Tim Aten
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpind08/S3701525.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mitch Cowles</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e6/26/e626a93f06fdcfa590a7b8231a64ecbcfaa752abb1c033c247054fb85418ef95.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mitch Cowles</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 For game 2, Mitch had to take a mulligan, but was not facing down the same sort of quick start from Aten that had come in Game 1. Indeed, the first play of the game was not until a turn 3 Ballynock Cohort from Aten. This was faced by Boggart Arsonists from Mitch.
 

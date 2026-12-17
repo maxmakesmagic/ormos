@@ -140,7 +140,7 @@ render_recovery:
   - Nantuko Calmer
   occurrences: 111
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a103turian.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Turian</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7d/0f/7d0fb5baf4341e997d1826282d50bf8701410cd0ad1982d227c255cb18208908.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Turian</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 At the beginning of the deck construction period at Grand Prix Tampa, I sat down with limited god Mike Turian to discuss his method of building his deck. We moved to the side of the play area to converse about his card pool on the day.
 

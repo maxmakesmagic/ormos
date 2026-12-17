@@ -94,7 +94,7 @@ Here in all my wordiness is how I felt about each of the fifteen applicants afte
 
 **Andrew Emmott** - **CONTINUE PLAYING**
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_andrew-emmott_picMain_en.jpg) Andrew, you were among the top half of the candidates after the interview and I think this week's assignment dropped your standing a little. This isn't to say there was nothing of value, but I believe you made some bad overall choices. Let me walk you through them.
+![](https://i.ormos.uk/32/3a/323a6a90872f756defcb00df86e1736b50dd4024341c70c64715769ecea5ac8d.jpg) Andrew, you were among the top half of the candidates after the interview and I think this week's assignment dropped your standing a little. This isn't to say there was nothing of value, but I believe you made some bad overall choices. Let me walk you through them.
 
 I had a few issues with your common cycle. For starters, it was kind of blah. It just wasn't something that we'd dedicate an entire common cycle to. I do like attack triggers but I feel they work better when you get a sense that the attack has something to do with the effect being created. Bloodrunner Scout (the red one that grants first strike to your creatures) seemed to be going down the best path but then you grant the first strike to all your creatures rather than the attacking ones. The latter is both more flavorful and more relevant.
 
@@ -112,7 +112,7 @@ Second, I think you need to embrace your inner-Timmy. Your cards require lots of
 
 **Conrad Corbett** - **GAME OVER**
 
-![](http://archive.wizards.com/magic/images/gds/Conrad-Corbett-elim.jpg) Conrad, let me just be blunt. Your design challenge was the one I was most disappointed in. I felt like your original card design test showed hints of great potential but I just didn't see it in this submission. Let's walk through the cycles.
+![](https://i.ormos.uk/28/63/286318afbbf6b41685c94c1755f4d92cbe53ef5396c604640c995abcfd136cc5.jpg) Conrad, let me just be blunt. Your design challenge was the one I was most disappointed in. I felt like your original card design test showed hints of great potential but I just didn't see it in this submission. Let's walk through the cycles.
 
 Your common cycle was a cycle of cantrips. While in a strictly technical sense they are a cycle, it is the kind of thing that would be invisible to the public in a set. In addition, I don't think they had the impact that you described in your write-up.
 
@@ -126,7 +126,7 @@ I think you have some good individual card design skills but you need to have a 
 
 **Mark Globus** - **CONTINUE PLAYING**
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_mark-globus_picMain_en.jpg) Mark, this wasn't a good week for you. You were sitting in the top half coming into last week and this challenge took you for a bit of a tumble. It wasn't without some redeeming qualities but you made a few classic mistakes (the biggest one outlined in my Monday column - you chose paths for your mechanics that weren't fun).
+![](https://i.ormos.uk/9f/d2/9fd2ba18706ebf441f475c2a24561df2a95e22a9cf621dfd9db9334f22fd2802.jpg) Mark, this wasn't a good week for you. You were sitting in the top half coming into last week and this challenge took you for a bit of a tumble. It wasn't without some redeeming qualities but you made a few classic mistakes (the biggest one outlined in my Monday column - you chose paths for your mechanics that weren't fun).
 
 Let's start with your common cycle (revenge - the mechanic that allows your opponents to play the spell after you). I believe this mechanic flunks the most basic test - it wouldn't be fun for the majority of players. Yes, there are a bunch of Spikes that might appreciate the balance of the drawback, but it would so upset the Timmies of the world that I don't think we'd ever keyword it, and we definitely would keep it out of common where it would come up in sealed all the time. Now, I know that there are many people on the boards defending this mechanic, but as someone with eleven years of magic designing experience, you just have to trust me that this mechanic would go over like a lead balloon to most of our players. Players hate being hosed by their opponent's cards. Being hosed by their own cards is not going to make them happy.
 
@@ -144,7 +144,7 @@ Mark, the good news is that you had a strong initial test and this keeps you fro
 
 **Graeme Hopkins** - **CONTINUE PLAYING**
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_graeme-hopkins_picMain_en.jpg) Graeme, your design challenge was interesting in that it made your strengths and weaknesses very apparent. The short version is this - very creative but way too complex. Let's walk through your cycles.
+![](https://i.ormos.uk/1c/b6/1cb650edf3801367b5eb73e98cc84c08ede467dd8d2b1cabe1e1a0c9e686ec78.jpg) Graeme, your design challenge was interesting in that it made your strengths and weaknesses very apparent. The short version is this - very creative but way too complex. Let's walk through your cycles.
 
 Your commons were innovative. Essentially they are creatures with comes-into-play enchantment tokens. The core idea here is quite cool but it has many execution issues. For starters, it is way too complex for common. Next, it's overrunning with memory issues. Third, you didn't even try to graft simple keyword abilities. No, you graft on full lines of text. Finally, the template makes it unclear whether this creature grants the ability to the creature with the charm counter it puts on or every creature with a charm counter. The idea is quite cool but it is weighed down with all these issues.
 
@@ -156,7 +156,7 @@ Graeme, you are one of the most innovative designers in the finals. You have a g
 
 **Christopher Jablonski** - **CONTINUE PLAYING**
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_christopher-jablonski_picMain_en.jpg) Christopher, you're another designer who got into the finals because they hinted great potential, and while I've seen a few glimpses, you've not yet lived up to the promise. Time is running out so you are going to have to put up pretty soon. The good news is that there are seeds in your submission that I think you can nourish.
+![](https://i.ormos.uk/57/a8/57a85d14cbfd078bedf001f259cdfc637f291439f41e4ea5c5ffaf42f06038d3.jpg) Christopher, you're another designer who got into the finals because they hinted great potential, and while I've seen a few glimpses, you've not yet lived up to the promise. Time is running out so you are going to have to put up pretty soon. The good news is that there are seeds in your submission that I think you can nourish.
 
 Your common cycle both intrigued me and saddened me. We'll start with the latter. As I explained in my column, players find busywork without sufficient payoff to be unfun. The corrupt mechanic definitely flirts with this issue. A common mechanic shouldn't be putting counters on every card. In fact, we try to limit how many common cards we make with counters (and yes, *Time Spiral* pushed this to the limit - another case where nostalgia has us do things that we don't really do anymore).
 
@@ -170,7 +170,7 @@ Christopher, your initial design tests got one of my highest grades. This challe
 
 **Alexis Janson** - **CONTINUE PLAYING**
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_alexis-jansen_picMain_en.jpg) Alexis, you should also feel good about this week. You were one of the top people last week and this challenge didn't lose you any ground. The challenge for you will be finding ways to climb from near the top to the top.
+![](https://i.ormos.uk/61/32/61320ceca9b7ef1e88939b33ec5b76b33cab011e8036f6b7d578de718ab783e2.jpg) Alexis, you should also feel good about this week. You were one of the top people last week and this challenge didn't lose you any ground. The challenge for you will be finding ways to climb from near the top to the top.
 
 Let's begin with your commons. I thought you came up with a clever twist, sort of reverse storm. As Gleemax so bluntly put it, your common cycle stood out for being a cycle that was appropriate for common. There is some discussion in whether you'd want to power them down slightly to get them to one or two mana, as the cheaper they are the more mana you have left to play other spells. My gut is to make them two mana, but I think three is a fair choice. Also, your choice of effects was very good.
 
@@ -182,7 +182,7 @@ Alexis, your entry is shorter than some of the others as I don't have as much to
 
 **Greg Krajenta** - **GAME OVER**
 
-![](http://archive.wizards.com/magic/images/gds/Greg-Krajenta-elim.jpg) Greg, I feel your challenge went a bit astray. You always started with an inkling of something interesting but you went in directions that I felt hurt your overall design.
+![](https://i.ormos.uk/4c/67/4c67b386c99839173b99963a4b91f7b438d16f41b7ca56e2827a6a25e6c52dba.jpg) Greg, I feel your challenge went a bit astray. You always started with an inkling of something interesting but you went in directions that I felt hurt your overall design.
 
 Your common cycle seemed aimed at helping break through stalemates in Limited. The problem you ran into was twofold. First, the effects you created weren't really worth the card meaning that they weren't good enough for players to include in their deck. The problem goes beyond costing because this is simply an effect (one time evasion) that is hard to justify a card slot.
 
@@ -198,7 +198,7 @@ All in all, I get the sense that you didn't quite have the time you needed. The 
 
 **Chris Luhrs** - **CONTINUE PLAYING**
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_chris-luhrs_picMain_en.jpg) Chris, your challenge was consistent with your initial card design test but I would place you middle of the pack so you still need to up your game. In general your challenge was solid but not too exciting.
+![](https://i.ormos.uk/56/09/56096b9818cde394f966839b062c662cd691b1f991f379130ead1630943bd5bc.jpg) Chris, your challenge was consistent with your initial card design test but I would place you middle of the pack so you still need to up your game. In general your challenge was solid but not too exciting.
 
 Your common cycle had a few problems. For starters, you chose an area that we've played around with quite a bit over the years. We haven't done it exactly how you did it, but we've been close. To complicate the issue, you didn't make cards to avoid comparison with these cards. For example, Aspect of Corruption is just a skip away from Phyrexian Boon. If you're going to step on explored space, you have to take extra care not to make your cards comparable.
 
@@ -218,7 +218,7 @@ Chris, you have a sensibility that I like. You definitely have a feel for what's
 
 **Kenneth Nagle** - **CONTINUE PLAYING**
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_kenneth-nagle_picMain_en.jpg)
+![](https://i.ormos.uk/b1/45/b145e8cd19a638de96f5866db343e7773e90157c9dbf5611141fadc8acf53075.jpg)
 
 Kenneth, I felt this was a good week for you. Your initial submission put you in the middle of the pack and the first design challenge has advanced your standing.
 
@@ -227,7 +227,7 @@ Your common cycle used the dispersion mechanic. It's a good mechanic that I coul
 My biggest issue with the mechanic was that you chose the wrong effects. I believe this mechanic can be used at common, but both effects have to be acceptable for common. In addition, I think you want most of the dispersion costs, especially at common, to be colorless mana because it lessens color screw. Finally, you want to have some dispersion costs that are a little cheaper. An example of what I would want to see is something like this:
 
 Dispersive Boost  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Instant  
  Target creature gets +1/+1 until end of turn.  
  Dispersion 2
@@ -240,7 +240,7 @@ Overall, I was very happy with your first design challenge. I think you are show
 
 **Andrew Probasco** - **CONTINUE PLAYING**
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_andrew-probasco_picMain_en.jpg)
+![](https://i.ormos.uk/fa/3b/fa3b9006724c263d128e4432c15b3f3a4a334995a24d600f96f297ff182be054.jpg)
 
 Andrew, I'll be honest, I wasn't too impressed with your challenge this week. Everything was reminiscent of things we've already done. Your execution was relatively good, but everything felt like "Oh yeah, I remember that mechanic."
 
@@ -256,7 +256,7 @@ Andrew, you need to take some drastic steps and quickly. Show me that you can do
 
 **Ryan Sutherland** - **CONTINUE PLAYING**
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_ryan-sutherland_picMain_en.jpg)
+![](https://i.ormos.uk/b7/8e/b78e7b125ba59b82812262e0fbd79714b6a1bd753f186f2182d1fcc11a9ca071.jpg)
 
 Ryan, you had one of the best card design tests and I'm going to dub you the winner of Design Challenge #1. This means you get frontrunner status for now. (Be careful though, there are a number of designers nipping at your heels.) Let's talk about your cycles.
 
@@ -274,7 +274,7 @@ I do appreciate you going to new places. I like that you opted for an untraditio
 
 **Scott Van Essen** - **CONTINUE PLAYING**
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_scott-vanessen_picMain_en.jpg)
+![](https://i.ormos.uk/a0/37/a03717ebea4049ebddbeddbabba3335c2a190a95c3793cd0b51b431c3b7123d2.jpg)
 
 Scott, I find this week's submission to be odd in that it hints at traits that seem opposite in nature. Your challenge is both very safe and very cutting edge. How is that possible? I don't know so let's walk through the cycles.
 
@@ -283,7 +283,7 @@ Your common cycle is a perfect example. My initial impression was one of boredom
 Upon further examination I realized the problem. You wanted to create a feeling of spells that could be used little by little but made what I believe to be a fundamental flaw. These spells wanted to have small effects that could be coupled together. For example, you say you were going after a Seal (the cycle from *Nemesis* of enchantments that could sacrifice for spell like effects) feel. Imagine if this were the red one (note that I would go with three uses rather than four to make it feel more disposable:
 
 Effusion of Flame  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Enchantment  
  CARDNAME comes into play with 4 burst counters on it.  
  Remove a burst counter: CARDNAME deals 1 damage to target creature or player.
@@ -298,7 +298,7 @@ Scott, my biggest piece of advice is that you need to get a better handle on exe
 
 **Noah Weil** - **CONTINUE PLAYING**
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_noah-weil_picMain_en.jpg)
+![](https://i.ormos.uk/66/d5/66d5583324f2f1c62a7989204c4106f7494eace6b858c0f09e5f9e24aed76063.jpg)
 
 Noah, you are by far the most polished designer. What I mean by that is that just about every card you turn in we could print tomorrow. I sense the development team would like how finished your designs are. The problem is that I don't see tons of innovation. I really like your rare cycle however, so there is some.
 
@@ -311,7 +311,7 @@ I recognize the solidness of the craftsmanship. These cards are quite solid. My 
  Creature - Human Shaman  
  1/1  
  KEYWORD  
- Release ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif) (possible ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)): Target creature gains KEYWORD until end of turn.
+ Release ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) (possible ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)): Target creature gains KEYWORD until end of turn.
 
 This version both adds some flavor (the guy in death can give what he had in life) and better ties the five guys together as a cycle.
 
@@ -327,7 +327,7 @@ My advice for next week for you Noah is to embrace the unknown. We know you can 
 
 **Aaron Weiner** - **CONTINUE PLAYING**
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_aaron-weiner_picMain_en.jpg)
+![](https://i.ormos.uk/8e/4b/8e4b3baedb0a3b1fb8f9fc5bd65fb2f1a131fc23397e49e7e060764f761755d1.jpg)
 
 Aaron, let me start by saying that I think you did a good job of listening to what the judges said. Last week we dinged you for complexity and this week you turned in much cleaner, simpler cards. Note to other applicants - listening to the judges gets you brownie points. Overall, your cycles were all over the board. I really liked one and hated another.
 
@@ -335,7 +335,7 @@ Let's start with your best cycle, the commons. I like the persistent mechanic (c
 
 That said, I do have some issues with it. First, it's not a common mechanic. Particularly not a common cycle. Changing card types is complex enough that we tend to do it at uncommon and rare (yes, there are exceptions - as always). Second, we don't do "![0 Mana](http://archive.wizards.com/images/Symbols/Symbol_0_mana.gif):" anymore. If you wanted to keep current functionality you would probably have them turn into enchantments as a replacement ability to being put into the graveyard from play. But I wouldn't do it that way.
 
-I would add mana to the activation, probably just ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif). Why? Because **Magic** is a better game when there are decisions to be made. Zero cost activations remove decisions. Barring split second, you'll just use it in response to the effect that will destroy it. Add one mana to the activation and all of a sudden there is much more play to the cards. Tap out and they become vulnerable. Sometimes you might have to preemptively change them. It's just better **Magic**.
+I would add mana to the activation, probably just ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif). Why? Because **Magic** is a better game when there are decisions to be made. Zero cost activations remove decisions. Barring split second, you'll just use it in response to the effect that will destroy it. Add one mana to the activation and all of a sudden there is much more play to the cards. Tap out and they become vulnerable. Sometimes you might have to preemptively change them. It's just better **Magic**.
 
 While your uncommon cycle had some interesting individual cards, it didn't hold well to me as a cycle. Yes, technically it connects, but it doesn't "feel" like a cycle. I know this must be annoying feedback as I can't easily explain why the feel is off. I think the cycle would be greatly helped by syncing up the template. If all the cards read closer, it would help. Also, I might sync up the effects that come with the "get into play" effect.
 
@@ -351,7 +351,7 @@ Third, you need to be careful on your rarity appropriateness. You tend to gravit
 
 **Landon Winkler** - **GAME OVER**
 
-![](http://archive.wizards.com/magic/images/gds/Landon_Winkler-elim.jpg) Landon, your challenge was a mixed bag. I could really see you aiming for the fence but you got caught up in execution quite a bit.
+![](https://i.ormos.uk/40/01/40014826a6ae1302818aa89672a6fd4dcfe2fae5d2baa7207bd78f936ed5672b.jpg) Landon, your challenge was a mixed bag. I could really see you aiming for the fence but you got caught up in execution quite a bit.
 
 Your common cycle was your strongest. We are constantly trying to find ways to improve auras to overcome their natural card disadvantage and this cycle seems like a nice way to do it. The biggest change I would make was that I'd lose the number. I would simply make these cards come back when any aura was played. I think development could balance for this and it makes the cards a bit easier to process and makes them seem a little better.
 
@@ -443,43 +443,43 @@ Now that you've seen the design holes, let's see the art they were forced to use
 
 ### Picture #1 (Spear)
 
-![](http://archive.wizards.com/magic/images/gds/art1.jpg)
+![](https://i.ormos.uk/34/97/34972c98e28f745e1a664c7ce7708d2b252673b88c11469775a2662be32aad3b.jpg)
 
 ### Picture #2 (Rings)
 
-![](http://archive.wizards.com/magic/images/gds/art2.jpg)
+![](https://i.ormos.uk/16/d8/16d8d027ae5dba49ba86874c237e967d50ee0931ce85cd18a2b08fef57d8a86c.jpg)
 
 ### Picture #3 (Pike)
 
-![](http://archive.wizards.com/magic/images/gds/art3.jpg)
+![](https://i.ormos.uk/81/d3/81d3f82c477fbd68ceee718ad0cbd6dce085c94a1dde22c6c75204707027fc02.jpg)
 
 ### Picture #4 (Cauldron)
 
-![](http://archive.wizards.com/magic/images/gds/art4.jpg)
+![](https://i.ormos.uk/68/cf/68cf9b7eb8d6359ddb879605dfca835741bfac7395f4f8874ca04544efe5337a.jpg)
 
 ### Picture #5 (Sword)
 
-![](http://archive.wizards.com/magic/images/gds/art5.jpg)
+![](https://i.ormos.uk/e6/48/e648c81503fe9d430e4262ca6634eb56c34f6291f138ef5578917c75a4fa2003.jpg)
 
 ### Picture #6 (Cape)
 
-![](http://archive.wizards.com/magic/images/gds/art6.jpg)
+![](https://i.ormos.uk/6f/b9/6fb9c4758ee91e72ea51a52dc3307b309b78d70528334387ab6c916f89798ae0.jpg)
 
 ### Picture #7 (Staff)
 
-![](http://archive.wizards.com/magic/images/gds/art7.jpg)
+![](https://i.ormos.uk/d9/62/d96226f663054c4d4beee14d2a424226880d6193b26e1d9ec06009934f10c306.jpg)
 
 ### Picture #8 (Flag)
 
-![](http://archive.wizards.com/magic/images/gds/art8.jpg)
+![](https://i.ormos.uk/50/56/5056b91045703a685ca585d4911e350c9dc04573e7d5f73c3e2797200c84a577.jpg)
 
 ### Picture #9 (Monster)
 
-![](http://archive.wizards.com/magic/images/gds/art9.jpg)
+![](https://i.ormos.uk/a5/b5/a5b5db68e0120a30225aa1f27ce1a4e5e109231205e97835fb77be482dbc54ca.jpg)
 
 ### Picture #10 (Child)
 
-![](http://archive.wizards.com/magic/images/gds/art10.jpg)
+![](https://i.ormos.uk/14/8b/148b5ab69091456a251b2a1fbbea77d04df311b536a49e949833f47955e122e7.jpg)
 
 Ten holes, ten pieces of art. Let the fun begin. The judges today are Devin Low, Gleemax, myself and our guest judge, **Magic** Creative Director, Brady Dommermuth. Aaron will be taking the week off (he'll berate Erik Lauer, the development intern, to stay in practice). We each write our comments independently, without reading each other's comments ahead of time.
 
@@ -523,30 +523,30 @@ In short, these challenges are intentionally enormously, well, challenging. All 
 
 ### Andrew Emmott
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_andrew-emmott_picMain_en.jpg) Wolfbound Hero (uncommon)  
+![](https://i.ormos.uk/32/3a/323a6a90872f756defcb00df86e1736b50dd4024341c70c64715769ecea5ac8d.jpg) Wolfbound Hero (uncommon)  
  Picture #8 (Flag)  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Creature - Human Soldier  
  2/2  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Target token creature gets +3/+3 until end of turn.  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif): Destroy target token creature with power 4 or greater.
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Target token creature gets +3/+3 until end of turn.  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif): Destroy target token creature with power 4 or greater.
 
 Soldiers' Aurapact (rare)  
  Picture #4 (Cauldron)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  Whenever a creature attacks, put a pact counter on Soldier's Aurapact.  
  Remove X pact counters from Soldier's Aurapact: Put an enchantment card with converted mana cost X from your hand into play.
 
 Daedali Hazebomb (common)  
  Picture #2 (Rings)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Choose a color. Creatures of the chosen color get -4/-0 until end of turn.
 
 Iceglade Infiltrator (rare)  
  Picture #1 (Spear)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature - Human Wizard  
  3/3  
  Iceglade Infiltrator is unblockable.  
@@ -554,33 +554,33 @@ Iceglade Infiltrator (rare)
 
 Coggoth's Deceit (uncommon)  
  Picture #10 (Child)  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment - Aura  
  Enchant nonblack creature.  
  Enchanted creature gets +2/-2, has fear and is colorless.
 
 Tandalat's Desperation (rare)  
  Picture #3 (Pike)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Sorcery  
  Name a nonland card. Target opponent reveals the top seven cards of his or her library and removes all copies of the named card from the game. Put the rest on top of that player's library in any order you choose.
 
 Kaatan Ambush (common)  
  Picture #5 (Sword)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Instant  
  Target blocked creature gets +X/+0 and gains first strike until end of turn where X is the number of attacking creatures you control.
 
 Skritano Tumbler (uncommon)  
  Picture #6 (Cape)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature - Human Nomad Shaman  
  2/1  
  Whenever you play an instant or sorcery spell, for each red mana spent on that spell, Skritano Tumbler deals 1 damage to target creature.
 
 Metalgnosh Grumblar (common)  
  Picture #9 (Monster)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature - Beast  
  4/4  
  Metalgnosh Grumblar can't be the target of spells or abilities.  
@@ -588,7 +588,7 @@ Metalgnosh Grumblar (common)
 
 Portal of the Archdruids (rare)  
  Picture #7 (Staff)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Sorcery  
  Starting with you, each player may put an artifact, creature, enchantment, or land card that has been removed from the game into play. Repeat this process until no one puts a card into play.
 
@@ -618,75 +618,75 @@ But take a step back and you realize that Andrew missed on the task at hand. Fir
 
 ### Mark Globus
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_mark-globus_picMain_en.jpg) The Child Within (uncommon)  
+![](https://i.ormos.uk/9f/d2/9fd2ba18706ebf441f475c2a24561df2a95e22a9cf621dfd9db9334f22fd2802.jpg) The Child Within (uncommon)  
  Picture #10 (Child)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment - Aura  
  Enchant Creature  
  Creature becomes 0/X where X is the casting cost of the creature. If CARDNAME goes to the graveyard from play, return it to owner's hand.
 
 Unexpected Extravagance (rare)  
  Picture #5 (Sword)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  At the beginning of your upkeep, attach any number of target auras in play or in any graveyards to target creature.
 
 Touch of Frost (common)  
  Picture #1 (Spear)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Creatures do not untap during target player's next untap step.
 
 Replicator (rare)  
  Picture #4 (Cauldron)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature - Replicant  
  5/5  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Put a token creature into play that is a copy of CARDNAME.
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Put a token creature into play that is a copy of CARDNAME.
 
 Death's Laughter (uncommon)  
  Picture #3 (Pike)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment - Aura  
  Enchant Creature  
  Whenever a creature is put into the graveyard from play, enchanted creature gains the following ability until end of turn:  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Destroy target non-black, non-artifact creature.
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Destroy target non-black, non-artifact creature.
 
 Corrupted Ideals (rare)  
  Picture #8 (Flag)  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment - Aura  
  Enchant Player  
  At the beginning of your upkeep, place a corruption counter on CARDNAME. Then, enchanted players loses X life where X is the number of corruption counters on CARDNAME.
 
 Bucking Authority (common)  
  Picture #7 (Staff)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  Until end of turn, creatures of converted mana cost 3 or less cannot block.
 
 Thran Blaster (uncommon)  
  Picture #2 (Rings)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature - Construct  
  2/2  
  Whenever an token creature comes into play under your control, put a charge counter on CARDNAME.  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif), remove X charge counters: CARDNAME deals X damage to target creature or player.
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif), remove X charge counters: CARDNAME deals X damage to target creature or player.
 
 Ravager of Thran (common)  
  Picture #9 (Monster)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature - Beast  
  3/3  
  When CARDNAME comes into play, destroy target artifact. If you do, put a +1/+1 counter on CARDNAME.
 
 Living Cape (rare)  
  Picture #6 (Cape)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Enchantment - Aura  
  Enchant Creature  
  Enchanted creature gets +3/+3.  
- Morph ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)
+ Morph ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)
 
 These cards were designed to fit the block, and feel as if they belonged together. As it was given that the block has a token theme, many of the cards presented here work with that: The Child Within, Replicator, Thran Blaster and even Bucking Authority interact with tokens to varying degrees. Additionally, all of the cards were designed to be fun for as many people as possible, and be uninteresting to no one.
 
@@ -702,27 +702,27 @@ My biggest criticism of Mark's submission is that he only did a fair job of desi
 
 ### Graeme Hopkins
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_graeme-hopkins_picMain_en.jpg) Pull Rank (uncommon)  
+![](https://i.ormos.uk/1c/b6/1cb650edf3801367b5eb73e98cc84c08ede467dd8d2b1cabe1e1a0c9e686ec78.jpg) Pull Rank (uncommon)  
  Picture #8(Flag)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Sorcery  
  Each creature's power and toughness become equal to its converted mana cost until end of turn.
 
 Astral Council (rare)  
  Picture #7(Staff)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  Tap X untapped creatures you control: Search your library for an enchantment card with converted mana cost X or less and put that card into play. Then shuffle your library.
 
 Seeker Trails (common)  
  Picture #1(Spear)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Blue creatures are unblockable this turn.
 
 Prophetic Medium (rare)  
  Picture #4(Cauldron)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature  
  3/3  
  Play with the top card of your library revealed.  
@@ -730,14 +730,14 @@ Prophetic Medium (rare)
 
 Fool's Promise (uncommon)  
  Picture #10(Child)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment - Aura  
  Enchant creature  
  Enchanted creature gets +2/+1 and has "Sacrifice this creature: return target creature card from your graveyard to your hand."
 
 Soulthief (rare)  
  Picture #6(Cape)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature - Spirit Assassin  
  1/1  
  Flash  
@@ -746,13 +746,13 @@ Soulthief (rare)
 
 Beguilement (common)  
  Picture #3(Pike)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  Creatures with power 2 or less can't block this turn.
 
 Furnace-belly (uncommon)  
  Picture #9 (Monster)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature - Beast  
  2/2  
  Trample  
@@ -760,14 +760,14 @@ Furnace-belly (uncommon)
 
 Ur'Wood Champion (common)  
  Picture #5(Sword)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature - Human Ranger  
  3/2  
  Whenever Ur'Wood Champion attacks, it gets +1/+1 until end of turn for each untapped creature defending player controls.
 
 Brethren's Call (rare)  
  Picture #2(Rings)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Enchantment  
  Whenever a creature you control is put into a graveyard from play, you may search your library for a creature card that shares a color with that creature and reveal it. If you do, shuffle your library and put that card on top of it.
 
@@ -785,7 +785,7 @@ My favorites were Pull Rank, Fool's Promise and Brethren's Call. My biggest crit
 
 ### Christopher Jablonski
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_christopher-jablonski_picMain_en.jpg) NOTE: I have supplemented my usual hilarious playtest names with more realistic and boring **Magic**-style names in brackets where appropriate.
+![](https://i.ormos.uk/57/a8/57a85d14cbfd078bedf001f259cdfc637f291439f41e4ea5c5ffaf42f06038d3.jpg) NOTE: I have supplemented my usual hilarious playtest names with more realistic and boring **Magic**-style names in brackets where appropriate.
 
 NOTICE: All flavor texts in this submission are just typos and should thus be ignored if at all possible.
 
@@ -793,7 +793,7 @@ ACHTUNG: I do hope this isn't counting against my 150 word count.
 
 Overtly Ceremonial Uniform (uncommon)  
  Picture #5 (Sword)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment - Aura  
  Enchant Creature  
  Enchanted creature can't attack or block. Creatures with the same converted mana cost as enchanted creature can't attack or block.  
@@ -801,7 +801,7 @@ Overtly Ceremonial Uniform (uncommon)
 
 Diversity Day \[Ragtag Army\] (rare)  
  Picture #8 (Flag)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  When CARDNAME comes into play, put a 1/1 white creature token into play of a single creature type of your choice.  
  As long as there are six or more different creature types among creatures you control, creatures you control get +2/+2.  
@@ -809,25 +809,25 @@ Diversity Day \[Ragtag Army\] (rare)
 
 Preventive **Magic** (common)  
  Picture #1 (Spear)  
-![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Counter the first spell target player plays on his or her next turn.  
  /Canadaria's powerful physician-mages can project potent antimagic beams far into the future, but they won't make house calls./
 
 The Real Grotzor - Or Is It? \[Apprentice Clonemage\] (rare)  
  Picture #4 (Cauldron)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature - Human Duplimancer  
  2/2  
  Haste  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Draw a card.  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif): put a creature token into play that's a copy of CARDNAME.  
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Draw a card.  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif): put a creature token into play that's a copy of CARDNAME.  
  At the end of each player's turn, sacrifice all but one Duplimancer.  
  /"Oh, it's an incredible likeness. But it lacks... substance."/
 
 Pants of the Dead \[Macabre Pants--I mean Dance\] (uncommon)  
  Picture #3 (Pike)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment - Aura  
  Enchant black creature  
  Enchanted creature gets +1/+1.  
@@ -838,15 +838,15 @@ Pants of the Dead \[Macabre Pants--I mean Dance\] (uncommon)
 
 Creepy Old Man and Boy \[Subvert the Innocent\] (rare)  
  Picture #10 (Child)  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Instant  
  Until end of turn, target nonblack creature that came into play this turn  
- becomes black, gains haste, and has "![Tap](http://archive.wizards.com/images/Symbols/tap.gif): destroy target creature."  
+ becomes black, gains haste, and has "![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): destroy target creature."  
  /"I have no jokes to make about the people or situation in question." --Flog, Goblin comedian/
 
 Confusion Effusion (common)  
  Picture #7 (Staff)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  Up to four target creatures each get +2/+0 until end of turn. Those  
  creatures can't block this turn.  
@@ -854,7 +854,7 @@ Confusion Effusion (common)
 
 Cyborgg \[Orgg of Insight maybe? Okay, fine, Silverblood Orgg\] (uncommon)  
  Picture #9 (Monster)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature - Orgg  
  2/2  
  Trample  
@@ -863,23 +863,23 @@ Cyborgg \[Orgg of Insight maybe? Okay, fine, Silverblood Orgg\] (uncommon)
 
 Overzealous Harmonizer (common)  
  Picture #6 (Cape)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature - Human Monk  
  3/1  
  When Overzealous Harmonizer is put into a graveyard from play, destroy  
  target artifact or enchantment.  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif), sacrifice Overzealous Harmonizer: return target artifact or enchantment  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif), sacrifice Overzealous Harmonizer: return target artifact or enchantment  
  card from your graveyard to your hand.  
  /"Harold, one of these days you'll work yourself to death."/
 
 Technicolor Dreamcoat \[Polychromatic Transcendence\] (rare)  
  Picture #2 (Rings)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Enchantment - Avatar Aura  
  10/10  
  Enchant creature  
  Enchanted creature has +5/+5 and trample.  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif): Sacrifice enchanted creature. CARDNAME becomes a creature with flying named \[and then here's where you mentally insert the name of some flavorful legend\]. It is all colors.  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif): Sacrifice enchanted creature. CARDNAME becomes a creature with flying named \[and then here's where you mentally insert the name of some flavorful legend\]. It is all colors.  
  /Dear art department: please crop out the spaceship. I know, I know, but it's on the ground./
 
 A lot of the difficulty in this challenge came about because some of the card colors and types simply weren't well-represented in the art. There is no obvious Green creature. At least four of the pictures would seem to default to White. Rings is rather obviously an artifact (with sunburst, no less).
@@ -906,28 +906,28 @@ Creepy Old Man and Boy does not feel like a rare card and Overzealous Harmonizer
 
 ### Alexis Janson
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_alexis-jansen_picMain_en.jpg) Perimeter Defense (uncommon)  
+![](https://i.ormos.uk/61/32/61320ceca9b7ef1e88939b33ec5b76b33cab011e8036f6b7d578de718ab783e2.jpg) Perimeter Defense (uncommon)  
  Picture #2 (Rings)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  Flash  
  Whenever a creature attacks you and isn't blocked, Perimeter Defense deals 1 damage to that creature.
 
 Elder Edification (rare)  
  Picture #10 (Child)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  Whenever you play a creature spell, you may search your library for an Aura card with the same mana cost and put it into play. If you do, shuffle your library. (Mana cost includes color.)
 
 Turn Around (common)  
  Picture #8 (Flag)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Simultaneously tap all untapped creatures and untap all tapped creatures.
 
 Shifting Infiltrator (rare)  
  Picture #4 (Cauldron)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature - Shapeshifter Rogue  
  1/4  
  At the end of your turn, choose a creature controlled by another player.  
@@ -935,15 +935,15 @@ Shifting Infiltrator (rare)
 
 Mutiny (uncommon)  
  Picture #5 (Sword)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment - Aura  
  Enchant creature  
  Enchanted creature is black.  
- Enchanted creature has "![Tap](http://archive.wizards.com/images/Symbols/tap.gif), Sacrifice a nonblack creature: Draw a card."
+ Enchanted creature has "![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif), Sacrifice a nonblack creature: Draw a card."
 
 Gruesome Bard (rare)  
  Picture #3 (Pike)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature - Zombie Bard  
  2/3  
  When Gruesome Bard comes into play, remove all nonland cards in target opponent's graveyard from the game.  
@@ -952,29 +952,29 @@ Gruesome Bard (rare)
 
 Dawn of Fury (common)  
  Picture #7 (Staff)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Instant  
  All creatures attack this turn if able.  
  Until end of turn, when a creature attacks, untap it at end of turn.
 
 Manabomber (uncommon)  
  Picture #6 (Cape)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature - Human Rogue Shaman  
  3/3  
  Whenever you play a spell with at least RR in its mana cost, Manabomber deals two damage to target creature or player.
 
 Aeromancer (common)  
  Picture #1 (Spear)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature - Elf Shaman  
  2/2  
-![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif): Target attacking creature loses flying until end of turn.  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Aeromancer deals 1 damage to target creature with flying.
+![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif): Target attacking creature loses flying until end of turn.  
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Aeromancer deals 1 damage to target creature with flying.
 
 Pervasive Mutation (rare)  
  Picture #9 (Monster)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Enchantment  
  When Pervasive Mutation comes into play, search your library for a creature card and remove it from the game, then shuffle your library.  
  Creatures you control have all activated and triggered abilities of the creature card removed by Pervasive Mutation.
@@ -993,35 +993,35 @@ On the plus side, there was much innovation. Elder Edification, Shifting Infiltr
 
 ### Chris Luhrs
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_chris-luhrs_picMain_en.jpg) Encapsulated Reality (Uncommon)  
+![](https://i.ormos.uk/56/09/56096b9818cde394f966839b062c662cd691b1f991f379130ead1630943bd5bc.jpg) Encapsulated Reality (Uncommon)  
  Picture #2 (Rings)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  Whenever a creature would come into play remove it from the game instead if it wasn't cast from a player's hand.
 
 Pooled Resources (Rare)  
  Picture #4 (Cauldron)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  Spells can't be played unless their converted mana costs are different from the converted mana costs of all spells in all graveyards.  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif): Remove target card in a graveyard from the game. Any player may play this ability.
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif): Remove target card in a graveyard from the game. Any player may play this ability.
 
 Thaumaturgic Tempest (Common)  
  Picture #7 (Staff)  
-![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Tap all lands.
 
 Brenne, Chill Mistress (Rare)  
  Picture #1 (Spear)  
-![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Legendary Creature - Human Wizard  
  6/6  
-![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif): Tap target permanent. It doesn't untap as long as Brenne, Chill Mistress is in play.
+![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif): Tap target permanent. It doesn't untap as long as Brenne, Chill Mistress is in play.
 
 Sick Sense of Humor (Uncommon)  
  Picture #3 (Pike)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment - Aura  
  Enchant Creature  
  Whenever enchanted creature becomes blocked by a creature, destroy that creature at the end of combat.  
@@ -1029,37 +1029,37 @@ Sick Sense of Humor (Uncommon)
 
 Soul-devourer  
  Picture #9 (Monster)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  1/1  
  Creature - Demon  
  Trample  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif): Place a -1/-1 counter on target creature and a +1/+1 counter on Soul-devourer.
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif): Place a -1/-1 counter on target creature and a +1/+1 counter on Soul-devourer.
 
 Better Part of Valor (Common)  
  Picture #5 (Sword)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Instant  
  Each creature blocked by more than one creature is removed from combat.  
  Draw a Card
 
 Mob Agitator (Uncommon)  
  Picture #8 (Flag)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  2/1  
  Creature - Human Rogue  
  As long as you control four or more creatures with converted mana cost 2 or less, they all get +1/+0 and double strike.
 
 Saltating Canopy Warden (Common)  
  Picture #6 (Cape)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  3/3  
  Creature - Human Druid  
  Protection from creatures with flying.  
-![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif): Saltating Canopy Warden can block as though it had flying until end of turn.
+![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif): Saltating Canopy Warden can block as though it had flying until end of turn.
 
 Match the Mightiest (Rare)  
  Picture #10 (Child)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Enchantment - Aura  
  Enchant Creature  
  The power and toughness of all creatures you control are equal to the power and toughness of enchanted creature.
@@ -1086,38 +1086,38 @@ Like several of the other designers, Chris also made cards very close to existin
 
 ### Kenneth Nagle
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_kenneth-nagle_picMain_en.jpg) Hi Mom! I know this makes absolutely no sense, but thanks for reading!
+![](https://i.ormos.uk/b1/45/b145e8cd19a638de96f5866db343e7773e90157c9dbf5611141fadc8acf53075.jpg) Hi Mom! I know this makes absolutely no sense, but thanks for reading!
 
 Power to the Meek (Uncommon)  
  Picture #5 (Sword)  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Instant  
  Destroy target creature with power greater than its converted mana cost.
 
 Banner of Peasantry (Rare)  
  Picture #8 (Flag)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  Non-token creatures you control with no abilities get +2/+2.
 
 Dramatic Entrance (Common)  
  Picture #6 (Cape)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Put a creature card from your hand into play as a 2/2 facedown creature. You may turn it face up at any time by paying its mana cost.  
  Draw a card.
 
 Frostreaver (Rare)  
  Picture #1 (Spear)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  4/4  
  Creature - Human Wizard  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Tap all creatures.  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Tap all creatures.  
  Frostreaver gets +1/+1 for each tapped creature an opponent controls.
 
 Cruel Tutelage (Uncommon)  
  Picture #10 (Child)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment - Aura  
  Enchant creature  
  When Cruel Tutelage comes into play, target player discards a card.  
@@ -1125,35 +1125,35 @@ Cruel Tutelage (Uncommon)
 
 Twinmortality (Rare)  
  Picture #4 (Cauldron)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Sorcery  
  Put two target creature cards with the same name from among graveyards into play under your control.
 
 Anger Management (Common)  
  Picture #7 (Staff)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Instant  
  Target creature gets +3/+0 until end of turn. That creature must attack this turn if able.
 
 Metal-Crazed Hulk (Uncommon)  
  Picture # 9 (Monster)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  4/4  
  Creature - Goblin Mutant  
  While an opponent controls an artifact, Metal-Crazed Hulk has haste.  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif), sacrifice an artifact: Return Metal-Crazed Hulk from your graveyard to play. Play this ability only during your upkeep.
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif), sacrifice an artifact: Return Metal-Crazed Hulk from your graveyard to play. Play this ability only during your upkeep.
 
 Marauding Madcap (Common)  
  Picture #3 (Pike)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  4/1  
  Creature - Human Shaman  
  Haste  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif), sacrifice a creature: Creatures able to block Marauding Madcap this turn do so.
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif), sacrifice a creature: Creatures able to block Marauding Madcap this turn do so.
 
 Manaclasm (Rare)  
  Picture #2 (Rings)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Sorcery  
  Manaclasm is the color or colors of mana used to play it.  
  Destroy target permanent if it is colorless or shares a color with Manaclasm.
@@ -1183,58 +1183,58 @@ I also liked that Kenneth purposely made his cards short enough to allow flavor 
 
 ### Andrew Probasco
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_andrew-probasco_picMain_en.jpg) Stratification (uncommon) (art 4)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![](https://i.ormos.uk/fa/3b/fa3b9006724c263d128e4432c15b3f3a4a334995a24d600f96f297ff182be054.jpg) Stratification (uncommon) (art 4)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Sorcery  
  Until end of turn, all creatures lose all abilities and become creatures with power and toughness equal to their converted mana cost.
 
 Lifepact (rare) (art 10)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  During your upkeep, pay 2 life or sacrifice \[CARDNAME\].  
  Prevent all damage that would be dealt to creatures and players.
 
 Aether Squall (common) (art 7)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Target player skips his or her next upkeep step.
 
 Rym, Unstable Prodigy (rare) (art 1)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Legendary Creature - Wizard  
  2/3  
  Whenever any player plays a sorcery or instant spell, they may copy it.
 
 Sinister Dance (uncommon) (art 3)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment - Aura  
  Enchant Creature  
  When \[CARDNAME\] is put into a graveyard from play, return enchanted creature to owner's hand, and return \[CARDNAME\] to play.
 
 Touch of Oblivion (rare) (art 2)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Instant  
  Remove target creature from the game. Search it's controller's library for a card of each of its colors and remove them from the game. That player then shuffles his or her library.
 
 Bully(common) (art 5)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  As an additional cost to play \[CARDNAME\], reveal any number of cards from your hand. For each card type revealed, target creature can't block this turn. *(The card types are artifact, creature, enchantment, instant, land, and sorcery.)*
 
 Feral Riftcaller (uncommon) (art 6)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature -- Barbarian Shaman  
  1/1  
  Whenever another barbarian comes into play, destroy target land.
 
 Steelskin Behemoth (common) (art 9)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature - Beast  
  4/4  
  Protection from spells and abilities.
 
 Form of Many (rare) (art 8)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Enchantment  
  Your life total is equal to the combined toughness of all creatures you control.  
  If you would lose life, deal that much damage divided any way you chose among creatures you control instead.  
@@ -1250,35 +1250,35 @@ Form of Many (rare) (art 8)
 
 ### Ryan Sutherland
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_ryan-sutherland_picMain_en.jpg) Wayward Crusader (Uncommon)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![](https://i.ormos.uk/b7/8e/b78e7b125ba59b82812262e0fbd79714b6a1bd753f186f2182d1fcc11a9ca071.jpg) Wayward Crusader (Uncommon)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Creature - Human Soldier  
  2/2  
  Whenever Wayward Crusader comes into play remove all non-white creatures from the game. At end of turn, return those creatures to play under their owners' control with a +1/+1 counter on them.  
  Picture #8 - Flag
 
 Protection Racket (Rare)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  When Protection Racket comes into play, choose a color.  
  As long as you control more creatures than all opponents, you gain protection from the chosen color. (You can't be targeted, dealt damage or enchanted by anything of the chosen color.)  
  Picture #5 - Sword
 
 Whirl Rend (Common)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Tap two target permanents and remove a counter from each of those permanents.  
  Picture # 1 - Spear
 
 Polyjuice Brewer (Rare)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Creature - Human Wizard  
  2/2  
  At the beginning of your upkeep, reveal cards from the top of your library until you reveal a creature card. Creatures you control become a copy of that creature until end of turn. Then shuffle your library.  
  Picture #4 - Cauldron
 
 Sigil of the Corrupt (Uncommon)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment - Aura  
  Enchant creature  
  Enchanted creature gains +3/+1.  
@@ -1286,40 +1286,40 @@ Sigil of the Corrupt (Uncommon)
  Picture #10 - Child
 
 Morbid Jokester (Rare)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature - Zombie Townsfolk  
  3/2  
  Whenever a source deals damage to Morbid Jokester, that source's controller may search your library for that many cards and remove them from the game.  
  Then shuffle your library.  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Morbid Jokester deals 10 damage to itself.  
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Morbid Jokester deals 10 damage to itself.  
  Picture #3 - Pike
 
 Pyrebreak Horizon (Common)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Instant  
- Add ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif) to all players' mana pools.  
+ Add ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) to all players' mana pools.  
  Picture #7 - Staff
 
 Flamewake Shaman (Uncommon)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature - Human Shaman  
  2/2  
  Whenever you play a spell with converted mana cost one, Flamewake Shaman deals 3 damage to target creature or player.  
  Picture #6 - Cape
 
 Raving Amalgaroth (Common)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature - Beast  
  4/4  
  Whenever Raving Amalgaroth becomes blocked, defending player sacrifices an Aura or Equipment.  
  Picture #9 - Monster
 
 Chromatic Pulsing (Rare)  
-![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Enchantment - Aura  
  Enchant artifact or enchantment  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif): Destroy enchanted permanent.  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif): Destroy all enchanted permanents.  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif): Destroy enchanted permanent.  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif): Destroy all enchanted permanents.  
  Picture #2 - Rings
 
 Initially I thought about choosing to put pictures into colors that weren't the obvious choice. Eventually, I came to the conclusion that I would be better off if I chose to put my creativity into making interesting card designs rather than interesting and ultimately incorrect art direction decisions. Like my group of preliminary cards, I wanted there to be an interesting mix of abilities. Of course the restrictions helped to ensure the diversity of card designs. Protection Racket explores an area of design space that I noted in my essays about extending protection to players. I tried to realign my cards to the proper rarity after trailing off a bit last week, but beyond that I just followed my instincts. Anyways, thanks again.
@@ -1334,71 +1334,71 @@ Initially I thought about choosing to put pictures into colors that weren't the 
 
 ### Scott Van Essen
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_scott-vanessen_picMain_en.jpg) Rallying Hero (Uncommon)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![](https://i.ormos.uk/a0/37/a03717ebea4049ebddbeddbabba3335c2a190a95c3793cd0b51b431c3b7123d2.jpg) Rallying Hero (Uncommon)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Creature - Human Soldier  
  2/1  
  First Strike  
-![X Mana](http://archive.wizards.com/images/Symbols/X_mana.gif)![X Mana](http://archive.wizards.com/images/Symbols/X_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Destroy target attacking creature with converted mana cost X.  
+![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Destroy target attacking creature with converted mana cost X.  
  Picture #8 (Flag)
 
 Army of Stone (Rare)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  Creatures you control are indestructible and can't attack, block, or use activated abilities.  
  Picture #3 (Pike)
 
 Rite of Energy  
-![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  Ritual X - as an additional cost to playing this spell, tap X creatures.  
  Tap or untap X target creatures.  
  Picture #7 (Staff)
 
 Oppressive Icemaster (Rare)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Legendary Creature - Human Wizard  
  2/3  
-![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Tap target creature and put an ice counter on it.  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif), Sacrifice CARDNAME: Gain control of all creatures with ice counters on them.  
+![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Tap target creature and put an ice counter on it.  
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif), Sacrifice CARDNAME: Gain control of all creatures with ice counters on them.  
  Picture #1 (Spear)
 
 Memories of the Master (Uncommon)  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment - Aura  
  Enchant Creature  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif): Until end of turn, enchanted creature gains the abilities of target creature in your graveyard.  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif): Until end of turn, enchanted creature gains the abilities of target creature in your graveyard.  
  Picture #10 (Child)
 
 Test of Will (Rare)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment  
  At the beginning of each player's upkeep, that player may lose two life. If they don't, sacrifice CARDNAME and that player sacrifices three permanents.  
  Picture #4 (Cauldron)
 
 Explosive Exit (Common)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Instant  
  Turn target face-down creature you control face up. Until end of turn it gains haste and flying. Sacrifice it at the end of the turn.  
  Picture #6 (Cape)
 
 Hapless Barbarian (Uncommon)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature - Human Barbarian  
  5/5  
  CARDNAME gets -2/-2 for each creature blocking it beyond the first.  
  Picture #5 (Sword)
 
 Ferrivorous Beast (Common)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature - Beast  
  4/4  
  Trample  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Destroy target artifact. If you do, put a +1/+1 counter on CARDNAME.  
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Destroy target artifact. If you do, put a +1/+1 counter on CARDNAME.  
  Picture #9 (Monster)
 
 Energy Circle (Rare)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Enchantment  
  Sacrifice an enchantment: Add W to your mana pool.  
  Discard a card: Add U to your mana pool.  
@@ -1428,13 +1428,13 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
 ### Noah Weil
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_noah-weil_picMain_en.jpg)
+![](https://i.ormos.uk/66/d5/66d5583324f2f1c62a7989204c4106f7494eace6b858c0f09e5f9e24aed76063.jpg)
 
 1.   *White Uncommon. We need an answer to all the token making in the environment. Be subtle.*
 
      > Gravity Break (uncommon)
      >  Picture #7 (Staff)
-     > ![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)
+     > ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)
      >  Enchantment
      >  Creatures don't untap as normal during their controller's untap step.
      >  At the beginning of each player's upkeep, that player may return a creature they control to its owner's hand.
@@ -1443,7 +1443,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Paragon Quest (rare)
      >  Picture #10 (Child)
-     > ![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)
+     > ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)
      >  Enchantment
      >  If you would draw a card, you may instead search your library for a card and remove it from the game.
      >  Sacrifice Paragon Quest: Play all cards removed from the game by Paragon Quest without paying their mana cost. Use this ability only if you have removed a land, creature, artifact, enchantment, sorcery, and instant with Paragon Quest.
@@ -1452,7 +1452,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Pierce the Din (common)
      >  Picture #1 (Spear)
-     > ![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)
+     > ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)
      >  Sorcery
      >  As an additional cost to play Pierce the Din, tap an untapped creature you control.
      >  Up to two target creatures are unblockable this turn.
@@ -1461,7 +1461,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Zalorm the Far Reaching (rare)
      >  Picture #4 (Cauldon)
-     > ![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)
+     > ![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)
      >  0/0
      >  Legendary Creature-Shapeshifter
      >  As Zalorm the Far Reaching comes into play, you may choose a creature card in play, in a graveyard, or outside the game with converted mana cost 6 or less. If you do, Zalorm the Far Reaching comes into play as a copy of that creature.
@@ -1470,7 +1470,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Dance of the Jester (uncommon)
      >  Picture #3 (Pike)
-     > ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)
+     > ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)
      >  Enchantment-Aura
      >
      >  Enchant Creature
@@ -1480,7 +1480,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Shattered Hope (rare)
      >  Picture #5 (Sword)
-     > ![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)
+     > ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)
      >  Sorcery
      >  Destroy all creatures target player controls. That player controls your next turn.
 
@@ -1488,7 +1488,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Ragewave (common)
      >  Picture #8 (Flag)
-     > ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)
+     > ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)
      >  Instant
      >  All creatures target player controls attacks this turn if able. Those creatures get +1/+0 until end of turn.
 
@@ -1496,17 +1496,17 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Crazed Metallurgist (uncommon)
      >  Picture #9 (Monster)
-     > ![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)
+     > ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)
      >  4/3
      >  Creature-Orgg Artificer
      >  Whenever Crazed Metallurgist attacks, it gets +X/+X until end of turn, where X is the number of artifacts you control.
-     > ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif), Sacrifice an artifact: Crazed Metallurgist deals two damage to target creature or player.
+     > ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif), Sacrifice an artifact: Crazed Metallurgist deals two damage to target creature or player.
 
 9.   *Green Common. Creature that costs four or more mana.*
 
      > Nature's Advocate (common)
      >  Picture #6 (Cape)
-     > ![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)
+     > ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)
      >  3/3
      >  Creature-Human Monk
      >  Protection from colorless.
@@ -1515,7 +1515,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Kaleidoscopic Rendering (rare)
      >  Picture #2 (Rings)
-     > ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)
+     > ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)
      >  Sorcery
      >  Destroy target permanent if you control a permanent of each color.
      >  Draw a card.
@@ -1541,15 +1541,15 @@ Overall good work and keep it up - try to go into newer territory in future week
 
 ### Aaron Weiner
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_aaron-weiner_picMain_en.jpg) Impede (uncommon)  
+![](https://i.ormos.uk/8e/4b/8e4b3baedb0a3b1fb8f9fc5bd65fb2f1a131fc23397e49e7e060764f761755d1.jpg) Impede (uncommon)  
  Picture #5 (Sword)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  Whenever a creature attacks you, its controller may pay its mana cost. If he or she doesn't, put 2 1/1 white Soldier creature tokens into play. Sacrifice them at end of turn.
 
 Vivipotence (rare)  
  Picture #1 (Spear)  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Enchantment  
  As long as your life total is even, creatures you control get +1/+0 and have first strike. (An even number is exactly double any other number.)  
  Pay 2 life: Gain 1 life.
@@ -1565,49 +1565,49 @@ Infused Clone (rare)
  6U  
  Creature-Shapeshifter  
  0/0  
- As Infused Clone comes into play, choose a creature. Infused Clone comes into play as a copy of that creature and gains "![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif): This creature gets +2/+1 until end of turn," "W: This creature gains first strike and vigilance until end of turn," and "![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif): Change a target of target spell or ability to another target with the same name."
+ As Infused Clone comes into play, choose a creature. Infused Clone comes into play as a copy of that creature and gains "![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif): This creature gets +2/+1 until end of turn," "W: This creature gains first strike and vigilance until end of turn," and "![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif): Change a target of target spell or ability to another target with the same name."
 
 Corrupt Standard (uncommon)  
  Picture #8 (Flag)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment-Aura  
  Enchanted creature is a Lord in addition to its types. If a spell or ability could target a non-Lord, it can't target a Lord.
 
 Mocking Deserter (rare)  
  Picture #3 (Pike)  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature-Zombie Soldier Knight  
  3/3  
  Soldiers get -1/-1.  
  Knights get -1/-1.  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif): Until end of turn, Mocking Deserter isn't a Soldier and has fear.  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif): Until end of turn, Mocking Deserter isn't a Knight.  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif): Until end of turn, Mocking Deserter isn't a Soldier and has fear.  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif): Until end of turn, Mocking Deserter isn't a Knight.  
  Regenerate it.
 
 Prismatic Liberation (common)  
  Picture #2 (Rings)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  For each other spell played this turn, add 2 mana to your mana pool of each of that spell's colors. (For example, add UURR to your mana pool for each blue-red spell played this turn.)
 
 Liberation Mage (uncommon)  
  Picture #6 (Cape)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Creature-Human Wizard  
  1/1  
  Whenever a spell is played, Liberation Mage becomes that spell's colors until end of turn and deals X damage to target creature or player, where X is the number of colors that spell has.
 
 Vigorous Metaloth (common)  
  Picture #9 (Monster)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature-Beast Shaman  
  3/3  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Add 1 to your mana pool.  
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Add 1 to your mana pool.  
  The first time each turn Vigorous Metaloth becomes tapped, untap it.
 
 Tromp the Aether (rare)  
  Picture #7 (Staff)  
-![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Sorcery  
  When you play Tromp the Aether, put 4 charge counters on it.  
  If Tromp the Aether would be countered, remove a charge counter from it instead.  
@@ -1631,4 +1631,4 @@ Succession and Corrupt Standard were both too complicated, as was Mocking Desert
 
 **Mark:** I wasn't as happy with Aaron's submission as I have been the last two weeks. My biggest issue was one of unnecessary busyness on some of the cards (Infused Clone, Mocking Deserter and Tromp the Aether are good examples). This plays into the craftsmanship issue I've talked with Aaron about. He has to learn to simplify what he wants and get cleaner versions of his cards. He has some interesting ideas (Succession, while not common, piqued my interest) but they get buried behind unfriendly text.
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearch_episode3_picMain_en.jpg) And that is what our twelve candidates did for the second design challenge. The results (and this article) have been added to the [Great Designer Search homepage](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/designersearch/home). Check back next week to see which three applicants are eliminated and find out what the remaining nine do for the third design challenge. If you have an opinion on who you feel should advance or be eliminated don't be afraid to drop into this episode's thread to give your opinion.
+![](https://i.ormos.uk/0b/ad/0bad454c26feb04084f658061bf4231950a842ef406c2a7fb61b84a977720d68.jpg) And that is what our twelve candidates did for the second design challenge. The results (and this article) have been added to the [Great Designer Search homepage](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/designersearch/home). Check back next week to see which three applicants are eliminated and find out what the remaining nine do for the third design challenge. If you have an opinion on who you feel should advance or be eliminated don't be afraid to drop into this episode's thread to give your opinion.

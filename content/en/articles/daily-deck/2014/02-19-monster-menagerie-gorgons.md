@@ -110,7 +110,7 @@ And for those of you dreaming about Medusa, I can only point you [here](http://m
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Bonnie Bruenderman](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_bonniebruenderman.jpg)**Bonnie Bruenderman**[@ViankiStudios](https://twitter.com/ViankiStudios)  
+![Bonnie Bruenderman](https://i.ormos.uk/1e/76/1e763527909cd16afd03411230cb466687a48a1d2d2971526cb75772682fbb86.jpg)**Bonnie Bruenderman**[@ViankiStudios](https://twitter.com/ViankiStudios)  
 [Email Bonnie](https://web.archive.org/web/20140219000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Bonnie%20Bruendermanamp;amp;headline=%5BDreadful%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20140219000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Bonnie%20Bruenderman)  
   
 

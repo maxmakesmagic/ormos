@@ -52,7 +52,7 @@ archive_source:
   sha256: b38f92a6157bda86bab1db2464d1a5650aaea34377519b59b8e9f2a7b31f5486
 render_recovery: []
 ---
-**![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/351.JPG)Birthdate:** July 3, 1977  
+**![](https://i.ormos.uk/33/dc/33dc1e2009038e773d84322e38ba89352a3312f2b71dc69dceb5b1fc185d8ab0.jpg)Birthdate:** July 3, 1977  
 **Birthplace:** London, England  
 **Residence:** London, England  
 **Languages:** English, American  

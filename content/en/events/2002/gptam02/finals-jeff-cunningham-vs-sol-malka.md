@@ -151,7 +151,7 @@ It took Cunningham three cards, but he built a very impressive monster early in 
 
 Malka didn't think Cunningham could start quite that aggressively again and Malka felt the matchup was about card advantage so he forced Cunningham to play first in game 3. Cunningham then had to mulligan if the game came down to card advantage, Malka was starting with a sizable advantage.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a210FinMalka.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sol Malka</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3a/2e/3a2eb04469ccf962f5bbb5f5046d7978566cf82974d14438624155befd967c96.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sol Malka</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Game 3 started slowly, but with Malka wincing on turn 4 as Cunningham used Refresh to save his Cartographer from combat with a Lunatic. Malka then played out Chainflinger and Pardic Collaborator, which pretty much locked up the ground war for however long Malka wanted to play defense. Cunningham's draw was pretty crazy: 11 lands, a Pitchstone Wall, a Refresh, and three real creatures (Cartographer, Minotaur Explorer, and Krosan Archer). Malka started attacking with his Collaborator as soon as he drew his *second* one. In addition to Cunningham's weak draw, Malka was winning because he set himself up well for Torment. By getting into red-black, he was able to take advantage of being passed double Outcast, double Collaborator.
 

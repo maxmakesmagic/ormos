@@ -94,7 +94,7 @@ The big question, of course, is what deck everyone will be playing. Thanks to th
 
  
 
-![Umezawa's Jitte](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+![Umezawa's Jitte](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 
 I don't think anyone is going to be surprised if more than a few [Umezawa's Jitte](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) s see play. The card's power has been much discussed, and while it is better in some decks than others, almost every creature-based deck be sporting this legendary artifact. The deck that wields the artifact most effectively is White Weenie because of its aggressive one- and two-drop creatures. The version that has performed most effectively online uses Tallowwisp to fetch [Indomitable Will](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Will) and [Cage of Hands](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cage+of+Hands) – the former being quite useful against [Hideous Laughter](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter) and the latter against anything dragonlike.
 
@@ -104,7 +104,7 @@ North Tree's untargetability makes him an ideal card to fetch in a [Time of Need
 
  
 
-![Cranial Extraction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Extraction)
+![Cranial Extraction](https://i.ormos.uk/77/b9/77b92f405184fa803f595ea1e329f9e7fa7f15e556eee2383a01543700f32775.jpg)
 
 Snakes is another popular flavor for green with Elders, Sustainers, Sosuke, Seshiro, Sachi and Sosuke Summons combining to create a perfect storm of recursion, toughness, power, and card drawing. [Time of Need](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) really shines in this deck with plenty of legends to fetch.
 

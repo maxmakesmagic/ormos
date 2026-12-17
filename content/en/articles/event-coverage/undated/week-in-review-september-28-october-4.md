@@ -169,7 +169,7 @@ render_recovery:
 
 Approximately 400 players traveled to Minneapolis for the last opportunity to qualify for New Orleans, or simply their last chance to play IBC at a Grand Prix. It is difficult to estimate whether the September 11 tragedy affected the turnout significantly, but tournament organizer Steve Port was satisfied with the numbers he got. Variants of black-white-blue control decks dominated the field, with Domain and red-blue-white strategies approximately tied for second. Craig Wescoe dominated the top of the standings throughout much of the tournament, using some unorthodox cards such as Jilt in his r-w-u deck. 
 
-![](http://www.wizards.com/sideboard/images/GPMINN01/898.jpg)
+![](https://i.ormos.uk/1b/c4/1bc40e62d17473e72836446c10a1061ea4a58ec067d210339f4e22449c6baa08.jpg)
 
 In the end, the deck that hated the metagame the most won - adding Dodecapods to his main deck won more than one game for Dave Humpherys, and eventually helped pave his way to victory. Dodecapod is an extremely potent weapon against discard. So much so, that most b-w-u decks board out their Recoils, Gerrard's Verdict, and Probe regardless of who they are facing in the second game. Humpherys took a chance by playing what could amount to Hill Giants in his deck, and the chance paid off. Of course, he could not have done it without three byes - a card that was excellent against the well-honed decks wielded by pros, Dodecapod could be too much of a liability against weaker players who might have brought red-green or other aggressive decks to the table.
 

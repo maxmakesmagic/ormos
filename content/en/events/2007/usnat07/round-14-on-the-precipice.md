@@ -81,7 +81,7 @@ render_recovery:
 ---
 Brad Nelson hails from Bismarck, North Dakota and when asked whether he'd had any solid finishes prior to this weekend he responded with "Uh…I've won an 8-4?" Cedric Phillips, on the other hand, Top 8ed Grand Prix-Columbus in 2004 and is a **Magic** columnist for an online strategy site. Both were all business this round playing for a possible spot in the Top 8. Phillips came into the match with 28 points needing a win and some lucky tie breaks to make it. Brad, on the other hand, was possibly in with so much as a draw, netting him a single point. With solid tiebreaks, that looked to be good enough but a win made him a hard lock.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/Fm14_nelson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A win and Nelson would be on to the Top 8.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/75/93/75936f7cd08543a29e5d3bb7e50f9574f1ce55d61c77f523fecca4c0d4cf61b2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A win and Nelson would be on to the Top 8.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 1
 
@@ -93,7 +93,7 @@ On the ropes much faster than he had hoped to be, Cedric spent much of his turn 
 
 Nelson didn't have quite as much to think about on his turn. He made a Goblin token using his Rakdos Guildmage then bashed for 5. Post-combat a Mountain and Mogg Fanatic joined Nelson's side of the table and the life totals were 18-6, still in Brad's favor. Cedric untapped and finally managed to Wrath away Nelson's threats, following up with a backbreaking Castigate which nabbed Brad's Dark Confidant, though by sacrificing his Mogg Fanatics in response to the Wrath he had left Cedric at a more precarious 4 life.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/Fm14_phillipsnelson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Phillips and Nelson battle as Luis Scott-Vargas watches on with great interest.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a3/13/a313e6a96f97a82d5978f7ff6700e545c16f61a302f237c45527eae8ba82a11a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Phillips and Nelson battle as Luis Scott-Vargas watches on with great interest.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Draw some blanks," said Cedric as Brad did exactly that, passing the turn. Cedric, on the other hand, had Skeletal Vampire and immediately went to work on Nelson's life total, eventually adding two Court Hussars to his side of the table as well. Nelson, for his part, continued drawing blanks, playing the occasional land and slowly watching his opponent take control of a game he felt he'd had in the bag. A hard-cast Aeon Chronicler from Phillips yielded one more draw for the North Dakotan and when it didn't offer up the burn he needed to finish things, he picked up his cards.
 
@@ -135,7 +135,7 @@ Phillips was having a problem with drawing more action, however, and Brad got hi
 
 Ced was trying to dig for action and finally found it in the form of Grim Harvest on his Aven Riftwatcher, all the while toughing his opponent's hellbent Megaliths. Nelson needed to read the card to verify what it did, and the combo looked to be potentially lethal for his aggressive deck. Phillips could return Riftwatcher, then when it died (after netting him 4 life), recover the Grim Harvest and continue playing the Riftwatcher. Or, once he felt comfortable with his life total, he could return a large threat like Skeletal Vampire.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/Fm14_phillips.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Phillips focuses all of his head-scratching might.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/81/9b/819b64394cb8dc4c6dc67a70a12f6d8e7a11c10b3b7fe437c7848d8e56600a45.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Phillips focuses all of his head-scratching might.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Nelson had yet another Giant Solifuge, but a Seal of Fire and Megaliths activation were necessary to take down the 2/3 flyer to prevent it from attacking. That triggered the recover on Harvest which Cedric paid, returning the Bird Rebel Soldier and when it came back down the totals were 12-4 in favor of Phillips.
 

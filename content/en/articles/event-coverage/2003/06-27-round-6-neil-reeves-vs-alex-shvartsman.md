@@ -44,7 +44,7 @@ archive_source:
   sha256: d02e79759f1cd74d3d7fb11eac8fcf8cfcb203f8c360b4b8b9729ce4a10c4f8c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a885.jpg)
+![](https://i.ormos.uk/25/d5/25d5b9ae26a2b66a3960fe3d4cb1b035b015f84f88412ffacba98b5d6f51c271.jpg)
 
 Despite both of these player's prodigious accomplishments neither has been a member of the US National team. Alex is in the middle of a resurgent year that has seen him balance winning a Grand Prix (with a little help from his friends) and running a successful game store.
 
@@ -64,7 +64,7 @@ Neil turned to Alex, "Why couldn't you open a [Timberwatch Elf](https://web.arch
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a886.jpg)
+![](https://i.ormos.uk/31/b9/31b9ca9a5d558454de3b1d58017c9338919363600da77b222f259748cf7adcab.jpg)
 
 Neil was on the draw but had the first play—a [Wretched Anurid](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid). Alex cycled a [Gempalm Polluter](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Polluter) and began the work of whittling away Neil's life total. [Death's-Head Buzzard](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s-Head+Buzzard) ticked off a point when it came into play and Alex elected not to trade when Neil swung into it with the Anurid. Neil played a morph and sent the turn back.
 
@@ -86,7 +86,7 @@ Neil gave Alex's deck the 'ninja cut' and Alex thought long and hard about his i
 
 It did and Alex kept his next set of six but Neil had the first play, "Nice turn two play...[Carrion Feeder](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Feeder)." Alex came back with his cousin the [Nantuko Husk](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) and Neil played a morph. [Crude Rampart](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crude+Rampart)s came down face-up again and Neil groaned. Bladewing Thrall came down on Neil's side and Alex played a 3/3 [Aven Warhawk](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Warhawk) showing him a [Dragonstalker](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstalker)—another 3/3 flier. Neil played a [Sootfeather Flock](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sootfeather+Flock) and traded it with the Warhawk.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a887.jpg)
+![](https://i.ormos.uk/1c/9a/1c9a362cc0da3242d6200608014e69ff7ffc08bf72467ff5f791216e204db016.jpg)
 
 Alex was down to one card. "Could be a good one," said Alex. "Could be $%\*#, too. But I think it might be the best," worried Neil. Once again the Exterminator ate the wall and Alex was without a defense. He played his last card, "All right it is the best, [Havoc Demon](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Havoc+Demon)."
 

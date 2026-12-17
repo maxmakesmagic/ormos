@@ -63,10 +63,10 @@ render_recovery: []
 ---
 This week's desktop wallpaper is David Martin's **[Mirari's Wake](https://web.archive.org/web/20040806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake)** from the *Judgment* set. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_622_pic1_en.jpg)
+![](https://i.ormos.uk/32/49/324975dd01bbfeb1c5b476f4b5f1c2b7122a2b33ce67ebbf4cbdc876133f1e15.jpg)
 
 [1280x960 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MirarisWake_1280x960.jpg)  
 [1024x768 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MirarisWake_1024x768.jpg)  
 [800x600 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MirarisWake_800x600.jpg)
 
-![Mirari's Wake](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari%27s+Wake)
+![Mirari's Wake](https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg)

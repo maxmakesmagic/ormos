@@ -408,7 +408,7 @@ I'm one of four Wizards people currently working with the producers and writer o
 
 **2) Editor-in-chief of *The Duelist***
 
-![](http://archive.wizards.com/mtg/images/daily/features/14_19cover.jpg)
+![](https://i.ormos.uk/93/d5/93d52697f9d5b428f5c60fb2be6f745df86a6b04e546a908e42a0612f9174b86.jpg)
 
 Somehow, in my spare time, I got to be the editor-in-chief of a magazine. I was very proud of all the issues published under my leadership by our amazing staff.
 

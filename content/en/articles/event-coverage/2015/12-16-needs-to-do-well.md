@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/IntLuhrs.JPG)
+![](https://i.ormos.uk/b1/3b/b13b4c4920615971988807085d4a05750733e9940145c3197fa1a45f494e6b2b.jpg)
 
 Christian Lührs got his international breakthrough in 1999 Pro Tour New York. The German from Bendesdorf outside Hamburg took his green deck all the way to the top 8. He followed up that performance in 1999 Pro Tour Chicago, where he made yet another top 8. This year has been rather quiet, though, and if Christian doesn't get any strong results soon, he might have to quit. "Last year was great, this year I haven't won anything. So if I don't do well at Worlds, I will think about quitting Magic. I want to study, because I can't live by the prize money," Lührs says.
 

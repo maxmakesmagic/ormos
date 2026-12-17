@@ -44,7 +44,7 @@ archive_source:
   sha256: 7ce41b0a6346209697928acd28f9f37859d01518a8bb43f9dcf377a70df55a17
 render_recovery: []
 ---
-## ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/country_pie.jpg)How many players made day 2 per country:
+## ![](https://i.ormos.uk/ca/8d/ca8d74f82b5615a32ba3501168c0f2344eaf4ee40cc504832a00b1add5c65b1f.jpg)How many players made day 2 per country:
 
 Netherlands: 1 player out of 1 (100%)  
  Canada: 2 players out of 2 (100%)  
@@ -59,7 +59,7 @@ Netherlands: 1 player out of 1 (100%)
  Spain: 12 players out of 89 (13%)  
  Portugal: 28 players out of 528 (5%) 
 
-## ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/3_bye.jpg)How many players with 3 byes made day 2 per country:
+## ![](https://i.ormos.uk/23/c7/23c72d3b7742e47b58b4633402b31323c1eabb6bdb72305c9dcda69c557d3c5e.jpg)How many players with 3 byes made day 2 per country:
 
 15 players out of 22  
  Spain: 1 player out of 1 (100%)  
@@ -70,7 +70,7 @@ Netherlands: 1 player out of 1 (100%)
  USA: 5 players out of 6 (83%)  
  Portugal: 2 players out of 5 (40%) 
 
-## ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/2_bye.jpg)How many players with 2 byes made day 2 per country:
+## ![](https://i.ormos.uk/d7/19/d719d0a634aab32931d66995af27f6e37b2e1ef1a08354742b7ed5288f610063.jpg)How many players with 2 byes made day 2 per country:
 
 8 players out of 14  
  Portugal: 2 players out of 2 (100%)  
@@ -86,7 +86,7 @@ Netherlands: 1 player out of 1 (100%)
  Spain: 1 player out of 2 (50%)  
  Portugal: 4 players out of 14 (29%) 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/1_bye.jpg)How many players with 0 bye made day 2:  
+![](https://i.ormos.uk/36/42/36423de0bfde4f76db8b71258a1df276b93ea6968307fea2f265f0f75eb98bc4.jpg)How many players with 0 bye made day 2:  
  30 players out of 607 (5%) 
 
 **34 players out of 64 players with byes made the 2nd day.**

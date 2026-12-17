@@ -172,7 +172,7 @@ We wanted to get the voting cards to have reasonable costs, but we also needed t
 
 The idea on this was pretty simple—morbid gets you bigger tokens—but Tabak rightly points out that the flavor was pretty weird. Dave found a good point to fix it by changing it from bigger tokens to more of them, making the story of the card make a lot more sense.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_Provoke.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Provoke)
+![](http://media.wizards.com/2014/images/cardheaders/cardheader_Provoke.jpg)![](https://i.ormos.uk/6d/2e/6d2eb932ea9afd84779560c2dedabcd90d026249ed6bcd1f74e3890805e30b5d.jpg)
 
 > SPS 7/12/12: I love that this gets mucky-mucky with opponents attacking each other.  
 >  GSV 7/16: Yeah, this has seemed excellent so far.

@@ -64,7 +64,7 @@ I have a confession to make: I've never played any of the *Un*\- sets. Years ago
 
 But there was always one card that tickled my fancy a bit, because it was so sneaky, so underhanded—so *blue­­*—that it fit my idea of what a Spikey *Un*\- card would look like.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cheatyface)](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cheatyface)
+[![](https://i.ormos.uk/52/83/5283beee0e1b3c9f11cf2da6ee8000372d639299fa082e45973d5c46d4eb4fe2.jpg)](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cheatyface)
 
 I had visions of sliding this into play under my turn-one Island (used to cast [Ponder](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) or [Force Spike](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike), probably), and then gleefully attacking while holding up countermagic.
 

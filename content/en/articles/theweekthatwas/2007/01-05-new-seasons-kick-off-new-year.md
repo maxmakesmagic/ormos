@@ -1441,7 +1441,7 @@ If that was not enough **Magic** for you already, there are also [City Champions
 
 The [2007 Pro Tour schedule](/en/articles/event-coverage/undated/pro-tour) has featured a glaring hole since it was first announced in this column last year. The location of Worlds has remained a mystery – albeit a poorly kept one. It has not been exactly a state secret that Wizards was hoping to hold the tournament in New York City, but it was unclear whether or not the Pro Tour would actually return to the city that never sleeps for the first time since Kai and the Phoenix Foundation won at Madison Square Garden in 2001. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/PTNY01/748.jpg"><br><i>It's been six years since New York hosted a major Magic event.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9d/6e/9d6ed852e2383ae9aaf878bec869bd69376bd651b724a908bf1a9c8204b7b072.jpg"><br><i>It's been six years since New York hosted a major Magic event.</i></td></tr></tbody></table>
 
 “I am sure this will make BDM very happy,” prefaced DCI Program Manager Scott Larabee before making the official announcement about this year’s World Championships. “Worlds will be in New York City in 2007. It will be held at the Javits Center on December 6-9, 2007. Those with sharp eyes will note that this will be a four-day Worlds.”
 

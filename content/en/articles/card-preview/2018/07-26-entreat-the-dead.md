@@ -89,7 +89,7 @@ As "Subjective Reality"—the deck in which you'll find Entreat the Dead—is ba
 
 *   [![Soothsaying](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soothsaying)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soothsaying)
 *   [![Spy Network](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spy+Network)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spy+Network)
-*   [![Trickery Charm](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trickery+Charm)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickery+Charm)
+*   [![Trickery Charm](https://i.ormos.uk/f0/2c/f02c0f790a6bc4ca54085ab3d28751d7f42e25110876750b28a8867a5a5f0fbc.jpg)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickery+Charm)
 *   [![Mystic Speculation](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Speculation)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Speculation)
 *   [![Contingency Plan](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Contingency+Plan)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contingency+Plan)
 *   [![Taigam's Scheming](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Taigam%27s+Scheming)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taigam%27s+Scheming)
@@ -110,11 +110,11 @@ And that's just the cheapest rate. As far as expensive sorceries go, Entreat the
 
 But of course that's not how we want to be playing Entreat. So what other options are there for the games where you have it in your hand? There's more good news, as plenty of cards will help put Entreat the Dead right back on top of your deck where you want it.
 
-*   [![Brainstorm](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
+*   [![Brainstorm](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
 *   [![Riverwise Augur](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Riverwise+Augur)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riverwise+Augur)
 *   [![Hidden Retreat](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hidden+Retreat)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Retreat)
 *   [![Conch Horn](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conch+Horn)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conch+Horn)
-*   [![Scroll Rack](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scroll+Rack)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Rack)
+*   [![Scroll Rack](https://i.ormos.uk/b4/5f/b45fdf2ff8d47181b4b08340e1534ad6f39d737220b9bc649267f5b7937c3ba4.jpg)](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Rack)
 
 You better believe the color of [Brainstorm](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) isn't lacking for ways to put Entreat the Dead back into your deck. While [Brainstorm](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and its many variants ([Jace, the Mind Sculptor](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) fits the bill) are pretty easy to figure out, [Scroll Rack](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Rack) is a colorless way to not only reset the top of your library with cards from your hand, but do it selectively to improve your hand while you're at it.
 

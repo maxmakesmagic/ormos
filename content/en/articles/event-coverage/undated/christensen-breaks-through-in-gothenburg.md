@@ -47,7 +47,7 @@ render_recovery:
 ---
 ## Grand Prix Gothenburg 2013
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/trophy_shot.jpg)
+![](https://i.ormos.uk/b9/ac/b9ac2dc76976f0db0acee66f0f41125ef592981ca2be0524e964968adb10d298.jpg)
 
 It was an amazing weekend full of **Magic** here in Gothenburg, Sweden. 1,006 players entered the tournament on Saturday, 128 came back to draft on Sunday, and at the very end it all came down to one final booster draft in the Top 8. Here, Danish newcomer Oscar Christensen defeated all and took the title of Grand Prix champion!
 
@@ -213,7 +213,7 @@ Standings
 
  
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/t8_vandervegt.jpg)
+![](https://i.ormos.uk/dc/70/dc70e4225fe56b0d4851100b817aaa22aa0af28a8fb84ec67bf12cd034fe23c0.jpg)
 
  
 
@@ -228,7 +228,7 @@ Standings
 [Haunter of Nightveil](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunter+of+Nightveil) or [Deadbridge Chant](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadbridge+Chant), UBg, 2-1. **What was the best card in your second draft deck, what color combination did you play, and what was your record?**  
 [Carnage Gladiator](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Gladiator), Rakdos, 2-0-1-
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/t8_christensen.jpg)
+![](https://i.ormos.uk/39/e7/39e7331d6acc41c313058e43d380608aa91ab01a288eeb01c70b8943078f5c79.jpg)
 
  
 
@@ -243,7 +243,7 @@ Standings
  Rakdos, [Rakdos Cackler](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Cackler). **What was the best card in your second draft deck, what color combination did you play, and what was your record?**  
  Azorius, [Way of the Thief](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Way+of+the+Thief).
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/t8_severin.jpg)
+![](https://i.ormos.uk/b9/77/b977a1db235d6748ccbbe86b1dc52501fd8a653930aaa5d0d838f434558d7b8d.jpg)
 
  
 
@@ -258,7 +258,7 @@ Standings
 [Street Spasm](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Street+Spasm), UGr. **What was the best card in your second draft deck, what color combination did you play, and what was your record?**  
  Double [Explosive Impact](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Impact), GRw.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/t8_dictus.jpg)
+![](https://i.ormos.uk/38/f4/38f4ceb66664a22b66ec3b9cbeb411048b992f045d8084584b0aeed0522439a2.jpg)
 
  
 
@@ -273,7 +273,7 @@ Standings
  Gruul with white, [Feral Animist](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Animist), 3-0. **What was the best card in your second draft deck, what color combination did you play, and what was your record?**  
  Gruul, [Feral Animist](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Animist), 3-0.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/t8_varhimo.jpg)
+![](https://i.ormos.uk/81/a5/81a5c5266deda446af9db9a9454603366bb4252195d39c1427a4ec054091f304.jpg)
 
  
 
@@ -288,7 +288,7 @@ Standings
  Jund with [Clan Defiance](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clan+Defiance), 3-0. **What was the best card in your second draft deck, what color combination did you play, and what was your record?**  
  BUG, probably [Far & Away](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Far+%2F%2F+Away), 1-0-2.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/t8_gajewski.jpg)
+![](https://i.ormos.uk/cf/c4/cfc47cdb0993dd9114f950a2c0a2964402d284425ff4b481c5fb4e9ebc7d34e7.jpg)
 
  
 
@@ -303,7 +303,7 @@ Standings
 [Collective Blessing](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Blessing), BWG, 3-0. **What was the best card in your second draft deck, what color combination did you play, and what was your record?**  
 [Voidwielder](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidwielder), UBR, 2-0-1.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/t8_toernros.jpg)
+![](https://i.ormos.uk/cc/68/cc6891cfca1b7c69c03ff1d0a59810fe57005686c713107a642ab99ac9d1b40b.jpg)
 
  
 
@@ -318,7 +318,7 @@ Standings
  3-0, Gruul, [Madcap Skills](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Madcap+Skills). **What was the best card in your second draft deck, what color combination did you play, and what was your record?**  
  2-1, Gruul splashing black, double [Madcap Skills](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Madcap+Skills).
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/t8_steinborn.jpg)
+![](https://i.ormos.uk/fb/c5/fbc55822d08f7fe2fa695c09956eac859e1cf6782990fc8da4e8265c79917b75.jpg)
 
  
 
@@ -875,7 +875,7 @@ Just after he had won his win-and-in match for this Grand Prix's Top 8, I had th
 
 "I usually try to draft a *Return to Ravnica* guild. By about pick five or six of the *Dragon's Maze* pack, one often gets very clear signals what guild is open," explained Jan. "Most people seem to prefer the *Gatecrash* guilds for the two-color approach, because then you can cut the guild you want to draft, sending signals rather than receiving them. But there are so many ways how that can go wrong: Maybe the person to your left picked up two good Gruul cards early and will stick to it no matter what, or will even switch into your guild at the beginning of the second booster, because that's still kind of early enough, or a three-color drafter will throw a wrench into things."
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/blog_draftvegt.jpg)  
+![](https://i.ormos.uk/11/98/11987657067ba1485b817f981bcff5512cf59c042dff1b086712954e56a9ef36.jpg)  
 *Jan van der Vegt* 
 
 What guilds in particular? "Selesnya and Rakdos are good, but the best one is Azorius," said Jan. "It seems somewhat underdrafted and also fliers are so amazing in this format. [Wind Drake](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake) is actually a strong card."
@@ -922,7 +922,7 @@ So Gruul hadn't really worked out as well as Mark had hoped. But Golgari was cle
 
 At the conclusion of the draft, Mark had cards all over the place. Would he be able to run [Zhur-Taa Druid](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zhur-Taa+Druid), [Lotleth Troll](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotleth+Troll), and [Firemane Avenger](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemane+Avenger) in his deck?
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/Mark-Dictus-building.jpg)  
+![](https://i.ormos.uk/8e/c2/8ec236a22bfbb2a0e576aec13a3635b8fd8cf96986499348198ca6fde64ee942.jpg)  
 *Mark Dictus building his deck.* 
 
 Mark took all the time available to him to figure out how to piece together his deck. Eventually, he chose to go with all 4 colors, but to cut [Zhur-Taa Druid](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zhur-Taa+Druid). "I wouldn't be able to cast it on turn 2," Mark explained. This was the deck Mark eventually registered:
@@ -1011,7 +1011,7 @@ Mark took all the time available to him to figure out how to piece together his 
 
 The picture below described the draft seating, the direction in which the *Dragon's Maze* and *Return to Ravnica* packs were passed, and the colors that all players drafted.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/Top-8-draft-colors.jpg)
+![](https://i.ormos.uk/19/75/1975bcb77a90e31ef687f1398d59f6a2afcad7c238b25e40e590bb2ab8c42e97.jpg)
 
 Clearly, red was overdrafted: All players except for one dabbled in red. Blue and black, on the other hand, were drafted by only three and four players, respectively. Notably, eventual champion Oscar Christensen was in the Dimir colors. Apparently, reading the table and moving into the underdrafted colors is a great strategy for winning a Grand Prix!
 
@@ -1021,22 +1021,22 @@ Clearly, red was overdrafted: All players except for one dabbled in red. Blue an
 
  
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/qf_1.jpg)  
+![](https://i.ormos.uk/18/17/18171b566c982b1e25bed72d20070c0e71d080ad5a34b6951b41d53338870764.jpg)  
 *Antti Varhimo 1-2 Robin Steinborn* 
 
 The match between Antti Varhimo and Robin Steinborn, was the first to finish, and to no one's surprise, as this pairing pitted Varhimo's straight Boros deck against Steinborn's Boros/Rakdos hybrid. In the first game, Steinborn curved out with [Bomber Corps](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomber+Corps), [Hellhole Flailer](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellhole+Flailer) unleashed, [Court Street Denizen](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Street+Denizen), and [Viashino Firstblade](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Firstblade). Varhimo never had a chance. In the second, Steinborn mulliganed to three cards, evening the score. And in the third game, Steinborn accelerated into [Maze Rusher](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maze+Rusher) with the help of [Crypt Ghast](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Ghast) and had sufficient detaining capabilities, in [Azorius Arrester](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Arrester) and [Lyev Decree](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lyev+Decree) to carry the advantage to victory.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/qf_2.jpg)  
+![](https://i.ormos.uk/0d/d5/0dd519a0f407b28479ba73cd1adf013b1278d61cc5baea04b43c153707d58c75.jpg)  
 *Jan van der Vegt 0-2 Oscar Christensen* 
 
 Meanwhile, Oscar Christensen's blue-black-red deck had succesfully deployed Mirko Vosk, [Fluxcharger](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fluxcharger), [Mindeye Drake](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindeye+Drake), and [Isperia's Skywatch](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isperia%27s+Skywatch) to even keep Jan van der Vegt's army of Bird tokens from attacking. Nothing moved on the board, except for Christensen's [Lobber Crew](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lobber+Crew), slowly whittling away at van der Vegt's life total. Christensen then ended the game by activating the first ability of his [Duskmantle Guildmage](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskmantle+Guildmage) and hitting van der Vegt with [Breaking & Entering](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breaking+%2F%2F+Entering). For the second game, van der Vegt had a sweet start of Sindic of [Tithe](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tithe)s, [Centaur Healer](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Healer), and Bronzeback Moa but lost the Syndic to [Devour Flesh](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh), then couldn't get past [Woodlot Crawler](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodlot+Crawler), and soon lost to Mirko Vosk.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/qf_3.jpg)  
+![](https://i.ormos.uk/e0/50/e0502eeb8bbf3dd2b2bd5b11c56eea0a171b8b28ca1225a10cc45358747847e3.jpg)  
 *Mark Dictus 0-2 Thoralf Severin* 
 
 In the third quarterfinal, Thoralf Severin and his blue-green-red deck beat Mark Dictus and his Golgari deck (splashing Boros) 2-0. In one game, Dictus didn't have an answer for Severin's [Ghor-Clan Rampager](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager) until it was way too late; in the other he mulliganed down to five cards, while Severin opened strong on [Shambleshark](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambleshark), [Deathcult Rogue](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathcult+Rogue), and [Ghor-Clan Rampager](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager). Dictus fought back valiantly with [Korozda Guildmage](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korozda+Guildmage) and [Lotleth Troll](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotleth+Troll), but Severin's [Chorus of Might](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chorus+of+Might) decided the damage race in his favor.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/qf_4.jpg)  
+![](https://i.ormos.uk/7d/7b/7d7bf43a91d3752d2b15769015ac6d2235baa7c337cfa5d3438f11f1aeb481d4.jpg)  
 *Michal Gajewski 1-2 Mats Törnros* 
 
 This leaves the match between Michal Gajewski who had drafted blue-red-green and Mats Törnros on Rakdos. The latter rushed the former with [Rakdos Shred-Freak](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Shred-Freak), [Ember Beast](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast), [Riot Piker](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riot+Piker), and [Gore-House Chainwalker](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gore-House+Chainwalker), even managing to disable [Runner's Bane](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runner%27s+Bane) via [Civic Saber](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Saber), and took the lead. After mulligans, however, Törnros lost the second game. For the third, it was Gajewski turn to mulligan. He kept a five-card hand with one [Mountain](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), one [Island](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), blue and red three- and four-drops, then proceeded to draw four green cards straight. When he found a [Forest](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), Törnros's [Carnage Gladiator](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Gladiator) had made it almost impossible for Gajewski to come back into the game, and [Act of Treason](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) made it totally impossible.
@@ -1051,7 +1051,7 @@ Well, that didn't take long. Mats Tornros and his blazingly fast Rakdos deck def
 
 In game 1, Törnros' had [Shadow Alley Denizen](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Alley+Denizen), [Gore-House Chainwalker](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gore-House+Chainwalker), [Gutter Skulk](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gutter+Skulk), and [Wight of Precinct Six](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wight+of+Precinct+Six) over the course of his first four turns: an impressive amount of pressure. Severin never had the opportunity to muster a defense. When Törnros found his fourth land and [Carnage Gladiator](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Gladiator) came down, it was over.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/sf_Severin-Tornros.jpg)  
+![](https://i.ormos.uk/06/45/0645f41b9bc2772f520ab295b6b151419b26044b785906a2b6bb6ef0dd6b1031.jpg)  
 *Thoralf Severin (left) vs Mats Tornros (right)* 
 
 In game 2, it was Severin who was the early aggressor, with [Deathcult Rogue](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathcult+Rogue) and [Cloudfin Raptor](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor) attacking. "But he never got green mana," Törnros summarized after the match. Törnros played [Dead Reveler](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+Reveler), [Ember Beast](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast), and [Carnage Gladiator](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Gladiator) and simply started attacking. "I was a bit scared of [Ætherize](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therize) since I passed it to him in the draft." But as it turned out, Severin had nothing except for a bunch of uncastable green cards. When he finally found a [Forest](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), it was too late.
@@ -1066,7 +1066,7 @@ This one took a bit longer, but Oscar Christensen's high-impact spells defeated 
 
 In game 1, Christensen had the defender team of [Murmuring Phantasm](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murmuring+Phantasm) and [Lobber Crew](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lobber+Crew) to stave off Steinborn's early attacks. Christensen's plan of winning the game with [Mirko Vosk, Mind Drinker](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirko+Vosk%2C+Mind+Drinker) seemed to be thwarted by Steinborn's [Launch Party](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Launch+Party), but it immediately entered the battlefield again due to [Breaking & Entering](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breaking+%2F%2F+Entering). Steinborn didn't have a removal spell for the second incarnation, and was quickly milled to death.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/sf_Christensen-Steinborn.jpg)  
+![](https://i.ormos.uk/d8/29/d82975ce4908d9ffc5fffb6ab3cd1cba516c14c04c3d5a05ee17b8102a6d5298.jpg)  
 *Oscar Christensen (left) vs Robin Steinborn (right)* 
 
 In game 2, Christensen again had the same defenders holding the fort. Steinborn used [Shadow Slice](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Slice) plus [Lyev Decree](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lyev+Decree) to push through a lot of damage, but didn't manage to deal 20. Steinborn then hit a bunch of lands. "I think I was pretty lucky, since my opponent drew too many lands," Christensen said after the match. At some point, having [Explosive Impact](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Impact), [Isperia's Skywatch](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isperia%27s+Skywatch), and [Breaking & Entering](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breaking+%2F%2F+Entering) in hand but needing a sixth land to play them, Christensen chose to play [Dimir Charm](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Charm) on himself. "I figured, why not", he mentioned. It worked out well: He found a land in his top three cards. A few turns later, his 6-mana haymakers had taken the game, and the match.
@@ -1083,7 +1083,7 @@ But it was no easy path that led to this triumph. At the beginning of the match 
 
 "How many have you got?" Christensen asked in disbelief when faced with two [Carnage Gladiator](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Gladiator)s on the fifth turn of the first game. Törnros just smiled. "At least two," Törnros answered, with a third copy still somewhere in his deck. Meanwhile, Christensen had missed his fourth land drop, and when he made it, he was still missing blue mana. He never stood a chance.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/f_toernros.jpg)  
+![](https://i.ormos.uk/d9/14/d914d0888cb3ac95d176be43158dd35ac4ac419d3fc974404ddab3f4207503da.jpg)  
 *Mats Törnros* 
 
 So game one was utter carnage, literally, and Christensen now found himself down one game, with his back against the wall.
@@ -1096,7 +1096,7 @@ Of course, two [Carnage Gladiator](https://web.archive.org/web/20220528140059/ht
 
 And again Törnros attcked with all of his creatures. Even though Christensen cumpblocked both Gladiators, their triggers along with [Gateway Shade](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gateway+Shade) and [Wight of Precinct Six](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wight+of+Precinct+Six) dealt a whopping 8 damage, half of Christensen's life total at this point. He wouldn't survive one more attack. Luckily, he didn't have to. His [Explosive Impact](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Impact) put Törnros at 2 and [Mindeye Drake](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindeye+Drake) finished the job just in time.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpgot13/f_christensen.jpg)  
+![](https://i.ormos.uk/d7/3c/d73c63da744f2888b4de504c26403322a0bb8dba653a07a13638c4ae63335dc8.jpg)  
 *Oscar Christensen* 
 
 Now the score stood at one win each, and it all came down to the third. Here, Törnros stumbled on his mana. Stuck on two [Mountain](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s, he lost his [Gore-House Chainwalker](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gore-House+Chainwalker) to [Devour Flesh](https://web.archive.org/web/20220528140059/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh), then didn't do anything for a couple of turns. He even had to discard.

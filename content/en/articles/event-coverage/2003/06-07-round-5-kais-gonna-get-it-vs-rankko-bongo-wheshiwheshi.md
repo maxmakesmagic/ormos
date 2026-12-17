@@ -56,7 +56,7 @@ Carlos Romao is the current World Champion and has become a regular feature on t
 
  
 
-![Thoughtbound Primoc](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtbound+Primoc)
+![Thoughtbound Primoc](https://i.ormos.uk/60/44/604416834647327d6db4322eaa4c49ead1fa4653096777289c30323cc4e603d2.jpg)
 
 Jorstedt's red-blue deck started with a quick aerial assault. A [Thoughtbound Primoc](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbound+Primoc) was followed by a [Sage Aven](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+Aven), which in turn put a [Sparksmith](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) on top of his library. Romao's red-white soldier deck provided the answer as a timely cycling of a [Gempalm Avenger](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Avenger) meant his 2/2 Farseer and [Deftblade Elite](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deftblade+Elite) took care of both the 'smith and [Sage Aven](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+Aven). Jorstedt's sole [Thoughtbound Primoc](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbound+Primoc) needed to stay at home and defend the fort as Romao's soldiers started massing.
 

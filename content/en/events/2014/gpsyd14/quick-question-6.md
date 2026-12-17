@@ -80,7 +80,7 @@ render_recovery: []
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravedigger)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield%20Forge)
+![](https://i.ormos.uk/09/ca/09ca46d92ff368c402518eb9b560bfa2f040647ce9c502307842ae52d27ab40e.jpg)
 
 ![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_SohWengHeng.jpg)
 

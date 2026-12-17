@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/973.jpg)
+![](https://i.ormos.uk/cc/49/cc499fef4d4b68dfedb4151a31d7c44b257111893886186bb80012bf9acba22d.jpg)
 
 Luck would have it that this would be a battle between former and current National Champions. The charismatic Ryan Soh is the current Malaysian National Champion, and Robin Pong was Singapore's representative way back in 1998. Their smiles did little to conceal the fact that they were out for blood.
 
@@ -54,7 +54,7 @@ Pong had all three of his colors at his disposal, and Soh was hesitant to make a
 
 Soh made a Mongoose, running his [Kavu Titan](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan) into an [Exclude](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude). Pong continued to play out land, happy with his life cushion. The Mongoose hit. Pong [Undermine](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undermine)d a [Thornscape Battlemage](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Battlemage). [Prophetic Bolt](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) added to his arsenal. After he took another hit, he decided he'd had enough, and [Void](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void)ed for two.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/974.jpg)
+![](https://i.ormos.uk/58/b2/58b24dd1001a53451c5a3a168515736b419e13eb4d57f8fbf7e911f394da6227.jpg)
 
 What he saw in Soh's hand was not heartening. Two [Skizzik](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik)s, [Raging Kavu](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Kavu), [Ghitu Fire](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Fire) and [Flametongue Kavu](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu). The [Raging Kavu](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Kavu) came down at end of turn. Pong saved his [Undermine](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undermine) for the [Skizzik](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik) he knew was coming.
 
@@ -64,7 +64,7 @@ Pong [Exclude](https://web.archive.org/web/20220517183222/https://gatherer.wizar
 
 Soh went first in game two, putting him at a huge advantage. He capitalized with two [Thornscape Familiar](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Familiar)s. Though Soh stalled at two lands, Pong opened with two [Salt Marsh](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salt+Marsh)es, and failed to show Fire when the twins knocked on his door next turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/975.jpg)
+![](https://i.ormos.uk/90/df/90dfd0a69f9ed59c58cf2bd3377f2ed2da394b489a1bfec99cad841681662e65.jpg)
 
 Pong tried to stem the tide. When Soh added a [Blurred Mongoose](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blurred+Mongoose) to his team, Pong [Repulse](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse)d a Familiar just to keep up. He [Undermine](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undermine)d it when it came down next turn. Soh had a third familiar, but Pong had a second [Undermine](https://web.archive.org/web/20220517183222/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undermine). All this time Soh's creatures had been swinging, and Pong was at six.
 

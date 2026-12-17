@@ -44,7 +44,7 @@ archive_source:
   sha256: 2b4f2ceae1a3da980e7c8443a208745e0317cd9b3ef85562d7d28e2687e5b1f1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/fm12_1.jpg)
+![](https://i.ormos.uk/d7/01/d7019207c792df8e963083f3688838a5c8515764bcc8c1a31ba17668d781e98d.jpg)
 
 Ontario Regional Champion Sacha Bakht and Montreal's Guillaume Belanger sat down in the Feature Match area at 8-3. They consulted the pairings and standings, and Belanger was convinced that a draw would put them both in Top 8. Bakht was not confident in his tiebreakers, and forced a playoff.
 
@@ -60,7 +60,7 @@ A nearby Josh Rider couldn't help but cheer for Bakht's Game 1 victory. Bakht re
 
 Belanger mulliganed into two blue, two mana leak, [Magma Jet](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) and [Thirst for Knowledge](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge). He Leaked Bakht's two Ravagers, then after [Disciple of the Vault](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault), a [Cranial Plating](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating). By turn five he still had just island and [Seat of the Synod](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod) in play. Pounding his deck was useless.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/fm12_2.jpg)
+![](https://i.ormos.uk/ad/12/ad12a9c1321077ac993b75b3746446ea6fe15df2927ed3f661b89f7f6ee9b9eb.jpg)
 
 Bakht hit for one, [Thoughtcast](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast), and passed it back. Belanger drew island. Bakht domed him with [Shrapnel Blast](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) at end of turn. He untapped and swung in with his Disciple. Belanger thought, then fired [Echoing Truth](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth) at it. In response, Belanger showed him two more [Shrapnel Blast](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)s. That put him to one.
 

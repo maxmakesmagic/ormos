@@ -53,7 +53,7 @@ archive_source:
   sha256: c4e72ba48f61092ba4528a75d8f8446ae845b13a077e15b1a9f39eac2caba820
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gptai02/a965.jpg)
+![](https://i.ormos.uk/ac/c9/acc964c26116d42a90cebe3eab8589a0587a23a943e1d46b165606c0c6db1f81.jpg)
 
 These two players are demonstrative of the massive talents at work in the Japanese Magic community. Katsuhiro "Instantaneous" Mori is not only the fastest player in the business, but also one of the best, having broken out of the three-way Rookie of the Year race with a tenth place finish at Worlds last year to take the title. Today's he's running blue-black Psychatog, and is still coming out of each round after twenty minutes. Even more baffling is this: A deck registration error on his part meant that in place of his four Force Spikes are basic lands. Not only did he make Day 2 with a thirty land deck, he won his first two rounds today!
 

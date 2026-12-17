@@ -75,7 +75,7 @@ render_recovery:
   - Last Word
   occurrences: 37
 ---
-![](http://www.wizards.com/sideboard/images/gpzur04/fm11_1.jpg) It seems the Italian is going for it. Still notching nothing but wins he decided to play against Adam Urban. As long as he keeps winning, we'll keep following him.
+![](https://i.ormos.uk/34/1e/341ef53d6777238fda14f7c67cfc3958eb094bc5f2f81007ec7cf6a028b800b7.jpg) It seems the Italian is going for it. Still notching nothing but wins he decided to play against Adam Urban. As long as he keeps winning, we'll keep following him.
 
 ### Game 1
 
@@ -145,7 +145,7 @@ Adam: "This deck dislikes me."
 
 Finally he drew a land and tried Solemn Simulacrum. He was stopped by Annul. Down came Troll Astetic. Urban tried another Simulacrum. It was met by another Annul. Down cam ANOTHER Troll.
 
-![](http://www.wizards.com/sideboard/images/gpzur04/fm11_2.jpg)
+![](https://i.ormos.uk/fb/fe/fbfe275804cf184222cbf95945acc062049c3fdd8dcf79fc90919ac0a5866e9e.jpg)
 
 The Polish tried Barter in Blood with a "please?" but the Italian was unforgiving. Last Word. Eternal Witness came in bringing back Last Word. Urban shook his head.
 

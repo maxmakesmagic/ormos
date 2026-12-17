@@ -159,7 +159,7 @@ We rolled off and got the following pick order (which also, conveniently, provid
 
 Greg had the first pick. We all looked at the set. We looked at Greg. We waited. Okay, so it turns out this is pretty tough, huh? After a long pause, but not inappropriate given the magnitude of the choice, Greg grabbed [Mirror Entity](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) .
 
-![Mirror Entity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirror+Entity)
+![Mirror Entity](https://i.ormos.uk/59/70/5970f25ed3404870150f1d99bc0ab427a779d53b94ac12f31a917e12b21acf8a.jpg)
 
 [Mirror Entity](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) is an undeniable powerhouse, and it has the virtue of fitting into multiple color combinations and any tribe. A fine pick by any standard, and while everyone had their theories, it's hard to call a pick wrong when the options are all five planeswalkers, all five Commands, all five Elemental Incarnations, and every other power card in *Lorwyn*. Mostly it would come down to preference of color and tribe... and Greg had boldly decided *not* to stake a claim, preferring to draft reactively. Given that everyone else would get two picks before he got another one, this seemed like a sound strategy.
 
@@ -167,7 +167,7 @@ Greg had the first pick. We all looked at the set. We looked at Greg. We waited.
 
 Next up was Mark Globus, who also opted not to commit to a tribe, instead taking the first of the planeswalkers: [Garruk Wildspeaker](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) . Though tribes were still theoretically wide open, Mark pretty firmly pitched his tent in green, a color likely to be underdrafted during the early run on red and black removal. Moreover—and this is hindsight talking here—his clear intent to go green might just have claimed two tribes at once, keeping others out of Elves and Treefolk because they weren't sure which one he'd be fighting them for. And of course, this pick wasn't just about color preference—Garruk is absolutely nuts.
 
-![Garruk Wildspeaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Wildspeaker)
+![Garruk Wildspeaker](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)
 
 (Don't worry, I won't do this for all 281 cards. I would never skip a chance to present information in a gigantic table. But trust me, each player's first pick deserves some analysis.)
 
@@ -189,7 +189,7 @@ Point 2, as you might pick up, was not especially well thought-out. More on that
 
 In the fourth seat was Paul Sottosanti, who is well-known around the office for his strong preference for Merfolk in *Lorwyn* Booster Draft. Bucking some expectations, Paul snapped up [Profane Command](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command) without much deliberation. Hard to argue with that.
 
-![Profane Command](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Profane+Command)
+![Profane Command](https://i.ormos.uk/27/40/2740b8dae0d2bb030af1aebe708dee5a51d425cfb45cf741ed45c31ca7eedd1b.jpg)
 
 Next up was Alexis Janson, who first-picked [Ashling the Pilgrim](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashling+the+Pilgrim) . I wasn't clear at the time whether she was attempting to claim Elementals, but she told me later that she would have been happy with either Elementals or Giants. Ashling was her pick just based on raw power and aggression, and her plan regardless of tribe was to grab removal and eschew a heavy tribal theme in favor of a low curve, stealing two-drops from various tribes as necessary. Ashling, while probably on a slightly lower power band than the prior first picks, has the benefit of being rather more aggressive.
 
@@ -209,13 +209,13 @@ The first six picks had been two planeswalkers, two Commands, and two creatures,
 
 Nik Davidson made a really bold pick of [Wort, Boggart Auntie](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wort%2C+Boggart+Auntie) , making it basically impossible for anyone else to profitably go into Goblins. Unfortunately for him, Wort's two best Goblins buddies, [Tarfire](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarfire) and [Nameless Inversion](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) , are good in any deck that can pay for them, so he'd have to move fast to snap up the removal before mopping up the rank-and-file Goblins at his leisure.
 
-![Wort, Boggart Auntie](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wort%2C+Boggart+Auntie)
+![Wort, Boggart Auntie](https://i.ormos.uk/79/77/7977ccf4d5aa8066ffa345d96c9a14bd6ad5e4aff237b579904a1a1508b127cb.jpg)
 
 Dave Guskin, in the enviable 8-spot, saw his opening, grabbing [Wydwen, the Biting Gale](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wydwen%2C+the+Biting+Gale) and [Mistbind Clique](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) on the wheel, making it *really* impossible for anybody else to go for Faeries.
 
 ![Wydwen, the Biting Gale](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wydwen%2C+the+Biting+Gale)
 
-![Mistbind Clique](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistbind+Clique)
+![Mistbind Clique](https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg)
 
 ### At the Table
 
@@ -392,7 +392,7 @@ Mark played Elves, going 2-1.
 > 
 > In contrast, I was extremely happy with my next few picks. As I was watching everyone take bomb after bomb, it dawned on me just how important (and scarce) removal was going to be in this format. I made sure to pick up [Nameless Inversion](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) , [Eyeblight's Ending](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeblight%27s+Ending) , [Lignify](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lignify) , and [Peppersmoke](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peppersmoke) . I also took [Thoughtseize](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) , probably a little too quickly, but it seemed like knowledge of my opponent's hand and the discard effect would be even better than normal.
 > 
-> ![Doran, the Siege Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran%2C+the+Siege+Tower)
+> ![Doran, the Siege Tower](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)
 > 
 > I still didn't have a strong plan on what to do for tribal synergies, but after picking up [Briarhorn](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Briarhorn) when it became clear that green was underdrafted, I realized that I was in two of the three colors for [Doran, the Siege Tower](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower) . That, combined with the fact that all of the Treefolk were untouched, convinced me to take [Timber Protector](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timber+Protector) and finally stake out my tribe. After that it was just a matter of protecting the important Treefolk (Doran, [Treefolk Harbinger](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treefolk+Harbinger) , [Thorntooth Witch](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thorntooth+Witch) ) while still picking up contested cards like [Woodland Changeling](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Changeling) (as a two-drop Treefolk, I felt this was important for my deck).
 > 
@@ -575,7 +575,7 @@ I won pretty easily against Dave Guskin's Faeries, which should have been a very
 
 I lost to Greg's Merfolk, as recounted in his section, and also lost to Alexis. Turn-two [Ashling the Pilgrim](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashling+the+Pilgrim) featured prominently in both our games, and the plucky little flamekin got not-so-little in a hurry—a monstrous fattie with a kill-switch backup plan. Yikes.
 
-![Hostility](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hostility)
+![Hostility](https://i.ormos.uk/bc/c6/bcc6e70fc5ae5cba0ef22952072cf57a18c3c46b11314f7b82f09a8e200fb30d.jpg)
 
 My favorite play was in my match against Nik and his Goblins. Nik beat me 2-1, but the second game provided a moral victory of epic proportions. I had played [Hostility](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility) the previous turn, but *Lorwyn* Goblins are great at dying for the cause and coming back for more, and it looked like the 6/6 would have a hard time getting through. Given that my only other creature was [Blind-Spot Giant](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind-Spot+Giant) (who currently wasn't doing much), it seemed I was in for a stall.
 

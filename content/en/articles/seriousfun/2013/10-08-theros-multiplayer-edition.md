@@ -106,7 +106,7 @@ I thought I would take this chance to talk about some of the cards from *Theros*
 
 I have heard so many people explain how this is a weaker [Fact or Fiction](https://web.archive.org/web/20131008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) and I get it. If your opponent is splitting the pile, he or she may not know what you need and could screw it up. Now, since you are setting up the piles, you are left with trying to either set up two even piles or fool your opponent into giving you the card(s) you want. 
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
   
 

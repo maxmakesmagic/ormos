@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/944.jpg)*Tsuyoshi Doyama vs. Katsuhiro Mori*
+![](https://i.ormos.uk/bc/d1/bcd14ddf61568ec4102d981eec43e471515649be764e372c610546452b82f044.jpg)*Tsuyoshi Doyama vs. Katsuhiro Mori*
 
 This round is a textbook example of what a feature match should look like. On one hand is Tsuyoshi Doyama, former Japanese National Champion, and on the other, Rookie of the Year Katsuhiro Mori. They've done their reputations justice today. Both are sitting pretty at 6-0, jockeying for position at the top of the standings.
 
@@ -65,7 +65,7 @@ Now Mori was on the defensive. Werebear was not amazing. Doyama began locking th
 
 Mori decided enough was enough. He sent his whole team. Doyama used his Puppeteer to untap a Windreader, but unfortunately, it was Mori's. This let Mori Repel it to his library before it could any damage. Thaumatog ate a bunch of lands to take down the creatures blocking it. Now Mori was at threshold, drawing a 3/3 flier.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/945.jpg)*Tsuyoshi Doyama*
+![](https://i.ormos.uk/0e/da/0eda6048f61908e09195b5e7988a0ed3348fe2b110a5078f6abbb0af4ba11040.jpg)*Tsuyoshi Doyama*
 
 With the Puppeteer back online, Mori could only swing for two a turn. However, Doyama's back was against the wall. He made Krosan Archer to further stem the tide. It was then that Mori made an error, using Diligent Farmhand to search out a land, despite the fact that he knew his opponent held Repel. The Healer went back into Mori's library, making things much easier on Doyama.
 
@@ -73,7 +73,7 @@ The armies continued to grow over the next five turns. Eventually, Concentrate g
 
 Things got decidedly complex. Mori had Hallowed Healer, two Nantuko Disciples, plenty of fliers, Thaumatog and a few ground fatties. Doyama had Puppeteer, Nomad Decoy, Nantuko Disciple and creatures to match. Despite Doyama misplaying the Puppeteer, only tapping three creatures instead of four, Mori could not safely Alpha Strike for the win. If Doyama had any trick, he would be undone.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/946.jpg)*Katsuhiro Mori*
+![](https://i.ormos.uk/6f/ca/6fca49eafac1243356d91001b2775eeea56796acf21f1596ac3952267c730c2f.jpg)*Katsuhiro Mori*
 
 He tested the waters with an aerial assault, and found out that Doyama had Embolden. That was bad. Doyama struck back, leaving enough defense to survive the turn, then locked down all of Mori's fliers and attacked for the win.
 

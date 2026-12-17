@@ -576,7 +576,7 @@ render_recovery:
 
 東京の**小室 修**は、グランプリ横浜の勝利こそあったものの、プロツアーでの目立った活躍もなく、海外勢からは無名の存在と見られていた。同時に立ち上がってきたのがPT神戸覇者たる**黒田 正城**であったのも、注目が薄かった一つの要因であろう。
 
-![](http://www.wizards.com/sideboard/images/ptnag05/fin1.jpg)
+![](https://i.ormos.uk/0c/30/0c30dc63a2844d8d6ac144c75f50077275f754e1a5885e6df2ce7b23e74bb6f1.jpg)
 
 だが彼自身の経験が少なくとも、練習において彼は関東勢のみならず、前述の黒田や**森田 雅彦**、PTコロンバス準優勝の**中村 修平**などといったプレイヤーと意見交換を重ねていた。マジックにおいてのコミュニティの力は既に語られているところであるが、素晴らしい仲間に恵まれ、小室は彼らに匹敵する実力を蓄えていたのである。
 
@@ -618,7 +618,7 @@ Jonssonが攻撃からメイン起動の《空民の雲乗り/Soratami Cloudskat
 例によって5/4となった《残忍な詐欺師》と《樫族の肉裂き/Kashi-Tribe Reaver》の2体で攻撃する小室。《残忍な詐欺師》はJonssonのライフを7に落とし、《樫族の肉裂き/Kashi-Tribe Reaver》は《川の水神/River Kaijin》を休ませる。  
  Jonssonは《空民の雲乗り》でドローを増やしてから《伝承の語り部/Teller of Tales》で場を支配にかかる。だがここで《島/Island》1枚を残して土地はフルタップとなった。
 
-![](http://www.wizards.com/sideboard/images/ptnag05/fin2.jpg)
+![](https://i.ormos.uk/7e/6c/7e6cdb1d00f13e9304dba431b8f9f801fa9dcbdb6d24d2488cd255009908b585.jpg)
 
 小室はこの隙を見逃さなかった。  
  土地が10枚あることを利して、《空民の鏡術士/Soratami Mirror-Mage》からブロッカーの《伝承の語り部》《溶岩の魂》を戻して総攻撃！  
@@ -718,7 +718,7 @@ Jonssonのライフから減り始めることを考えると計算ではやや�
  その時は、  
  やってきた。
 
-![](http://www.wizards.com/sideboard/images/ptnag05/fin3.jpg)
+![](https://i.ormos.uk/91/54/9154ac1f33fc27f651c5fcd39760112228b8ebf9bf5a5462b27fb9d5a6fc4831.jpg)
 
 小室がカードを引く。にわかに、彼の表情が変わる。そのカードに何より驚いたのは、間違いなく彼自身だろう。  
  そして全てを理解した彼は、そのカードをプレイした。

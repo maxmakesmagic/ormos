@@ -89,7 +89,7 @@ render_recovery: []
 
 **[Guma](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guma)** – *Urza's Saga* uncommon. You can see from the art and flavor text that the [Guma](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guma) likes to hunt at the edge of the water. This makes sense for a creature with protection from blue, since it has nothing to fear from even the toothiest shark.
 
-![Assault Zeppelid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Assault+Zeppelid)
+![Assault Zeppelid](https://i.ormos.uk/1f/40/1f400f429fe0c9cef1cfdb05dcdeafcb41fe3b72daa89da27f0b71139eacfa5a.jpg)
 
 **[Assault Zeppelid](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Zeppelid)** – *Dissension* common. In their natural form, Zeppelids are blue-aligned creatures. But the Simic mages have grafted green magic into this one to make it more warlike. You can see the pure blue version on [Stratozeppelid](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratozeppelid).
 

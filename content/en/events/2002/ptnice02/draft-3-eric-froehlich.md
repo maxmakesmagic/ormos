@@ -95,7 +95,7 @@ render_recovery:
   - Skycloud Egg
   occurrences: 42
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a849.jpg)
+![](https://i.ormos.uk/2b/c3/2bc3b35afa7ce24d54fd247eb0660fe660699b6023a9e6c0973e401ab8694932.jpg)
 
 The old-timers took a real beating on Friday with Jon Finkel, Steve O'Mahoney-Schwartz, Scott Johns, and Matt Vienneau all falling off the gravy train. However, the game moves on and there's a whole host of up and coming stars clamoring for the spotlight. One of those rising stars is Eric Froehlich. He's put up a 6-1 day 1 record at each of the last three Pro Tours – an impressively consistent performance that could give him his second Top 8 and his fifth big money finish of the past year and a half. He sat down at table 2 for the first draft of day 2 with L.A. player Gary Talim (making his Pro Tour debut) feeding him and Gabriel Nassif (aka "yellow hat") sitting on his left.
 

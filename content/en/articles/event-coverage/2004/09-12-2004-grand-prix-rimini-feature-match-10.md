@@ -44,7 +44,7 @@ archive_source:
   sha256: 8aa052ec5551efb9d0577a91f23a19521504882bcea744d41dd5c6519fc74a17
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fm10_1.jpg)
+![](https://i.ormos.uk/35/29/352925001d83dea5ec68091608f1e80404e54cabe0641d5b8a04174ba46dadd8.jpg)
 
 Both of these players ran the tables yesterday to leave themselves clear at the top of the standings with 9-0 records. While neither is well known, today should give them a very good chance of making a name for themselves. Rampini is running Affinity while Ottati has blue-green control.
 
@@ -66,7 +66,7 @@ Ottati set up his hand with a couple of [Serum Visions](https://web.archive.org/
 
 [Condescend](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend) prevented a dangerous Rigger from entering play. Then a [March of the Machines](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines) chopped Rampini off at the knees, wiping out his entire mana base. He resorted to using lands a 1 point of damage through the Disciple. Only another fifteen needed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fm10_2.jpg)
+![](https://i.ormos.uk/36/5c/365c42899a92526666f62d6d1a8888d142334e23a6acec99ce1e9367700894bb.jpg)
 
 A Shaman blew up a [Frogmite](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) to reduce it to only 14 land required. It didn't seem like Rampini would get that much time. Another Shaman left him with only a [Chromatic Sphere](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere), Disciple and [Glimmervoid](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmervoid). When Rampini's AEther Vial was [Annul](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul)led he extended the hand.
 

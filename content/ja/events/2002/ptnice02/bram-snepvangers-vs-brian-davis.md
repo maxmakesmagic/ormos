@@ -270,7 +270,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a678.jpg)　先手の Brian は 2 ターン目に出した《狂犬/Mad Dog》で 4 点稼ぎ出し、続けて《投鎖獣/Chainflinger》をキャスト。  
+![](https://i.ormos.uk/60/d1/60d1f90d211fd6ba60b013bc74a1cc972f6aaf313095a4326b64bff1d230c0f0.jpg)　先手の Brian は 2 ターン目に出した《狂犬/Mad Dog》で 4 点稼ぎ出し、続けて《投鎖獣/Chainflinger》をキャスト。  
  　軽快なビートダウンから始める Brian に対して、 Bram はゆったりと 4 ターン目に《雲を追うエイヴン/Aven Cloudchaser》で《狂犬》をブロックとゆったりと展開し、続けて《サイカトグ/Psychatog》、《魂の災い魔/Soul Scourge》と立て続けにキャストし、一気に攻めと守りの城を作り上げてしまった Bram に対し、Brian は《狂った火猫/Crazed Firecat》をキャスト。
 
 　そしてコインフリップを始めると、 5/5 、 6/6 、と育ち、 7/7 まで行った《狂った火猫/Crazed Firecat》は《サイカトグ》を押しつぶさんばかりの勢いで殴りに行くが、これを　Barm は《考え直し/Second Thoughts》で軽く処理。

@@ -405,7 +405,7 @@ In this new version of the deck, the curve has been greatly reduced, running a f
 
 This deck is a great example of how simply changing six to ten cards from the same basic shell of a deck can completely change both how a deck plays and the strengths and weaknesses of its matchups, but it's important to realize that this isn't an all-upside change. While the matchup against the control decks has gotten better, the deck now plays more like the GW Tokens deck, featuring far more creatures with a toughness of one. This makes it vulnerable to cards that are very good against the tokens decks, like [Mortarpod](https://web.archive.org/web/20111030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod), [Curse of Death's Hold](https://web.archive.org/web/20111030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Death%27s+Hold), and [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20111030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elesh+Norn%2C+Grand+Cenobite). When you adopt a deck's strengths, you also assume its weaknesses.
 
-![Morphling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morphling)
+![Morphling](https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg)
 
 *One of these things is not like the other...*
 

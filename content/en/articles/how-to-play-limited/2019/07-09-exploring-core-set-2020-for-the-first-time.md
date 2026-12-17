@@ -90,7 +90,7 @@ White tends to have small creatures or tokens, and ways to augment them. You'll 
 
 For removal, white tells the opposing creatures to calm down a bit with cards like [Pacifism](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism), or just sends them packing with cards like [Eternal Isolation](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Isolation).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)
+[![](https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg)](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Isolation)](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Isolation)
 
@@ -98,7 +98,7 @@ For removal, white tells the opposing creatures to calm down a bit with cards li
 
 Blue usually brings flying creatures and good blockers to the table.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Air+Elemental)](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)
+[![](https://i.ormos.uk/cd/04/cd0449c6a7e81ed0b2e783bc9bbe8b80a180564fef88880d4e9d97fe4d02ef49.jpg)](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudkin+Seer)](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudkin+Seer)
 
@@ -140,7 +140,7 @@ Red's creatures are small, fast, aggressive, and somewhat expendable. They tend 
 
 Removal from red is essentially always damage-based, and it usually scales with how much mana you pay.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%27s+Outrage)](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage)
 
@@ -217,7 +217,7 @@ And remember, these are just the commons!
 
 At uncommon you get some really powerful stuff:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Air+Elemental)](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)
+[![](https://i.ormos.uk/cd/04/cd0449c6a7e81ed0b2e783bc9bbe8b80a180564fef88880d4e9d97fe4d02ef49.jpg)](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warden+of+Evos+Isle)](https://web.archive.org/web/20190709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+Evos+Isle)
 

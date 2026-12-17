@@ -46,7 +46,7 @@ render_recovery: []
 ---
 833 competitors came to Reims. Once the dust of 15 rounds of Swiss settles only 8 competitors remain. Christophe Lippert of Germany is no stranger to GP top 8's. He's running a crazy 3-color "good stuff" deck utilizing some of the best black, blue and white cards the format can offer. His opponent, Alex Mack, is running Sligh, a choice that paid off for a lot of players this tournament.
 
-![Blistering Firecat](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blistering+Firecat)
+![Blistering Firecat](https://i.ormos.uk/30/ea/30eac04de260e7f9a00168a453633609dd903438651afb7fed59b7213f5f861b.jpg)
 
 Lippert won the die roll and opted to go first. He led with a [Polluted Mire](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Mire), sacrificing it immediately for a swamp and then [Duress](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)ing his opponent. Mack's hand was less than optimal, the only creature a [Blistering Firecat](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Firecat), but he did have a Port and [Wasteland](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) to attack the weak mana base in Lippert's deck. The [Duress](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) took one of the two [Volcanic Hammer](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer)s in Mack's hand.
 

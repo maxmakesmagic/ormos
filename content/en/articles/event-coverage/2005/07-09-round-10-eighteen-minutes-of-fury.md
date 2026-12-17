@@ -44,7 +44,7 @@ archive_source:
   sha256: 592b762369e3648a14ad48b1ff468e9ae21ba9f67cf4f5b2fda3f154b1e89c0d
 render_recovery: []
 ---
-Adam "Baby Chamby" Chambers is renowned for playing fat, expensive green men in draft events, often to the seeming detriment of his decks. He talked to me after the fourth draft of the weekend and mentioned that he actually had a [Patron of the Orochi](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Orochi) in the sideboard of his blue-green deck, a move he described as "a big step for me." ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm10_chambers_komuro.jpg)*Both of these men have seen the Top 8 spotlight this season.*
+Adam "Baby Chamby" Chambers is renowned for playing fat, expensive green men in draft events, often to the seeming detriment of his decks. He talked to me after the fourth draft of the weekend and mentioned that he actually had a [Patron of the Orochi](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Orochi) in the sideboard of his blue-green deck, a move he described as "a big step for me." ![](https://i.ormos.uk/b2/90/b290ce7f7498d7baf3af6dfd354c39b1194f5384c4424568afbe28f056a44bb1.jpg)*Both of these men have seen the Top 8 spotlight this season.*
 
 His opponent took one huge step back in February by winning Pro Tour-Nagoya, vaulting Shu Komuro from relative obscurity into a very bright spotlight. His draft deck seems a bit underpowered this time, sporting few of the fat black or green spirits that really make that archetype hum.
 
@@ -58,7 +58,7 @@ Chambers 1, Komuro 0
 
 Both players kept for Game 2, but Komuro had a considerably better opening this time with [Petalmane Baku](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petalmane+Baku) on turn 2 and [Gnarled Mass](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarled+Mass) on turn three. Chambers's draws weren't bad either, but [Shinen of Life's Roar](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Life%27s+Roar) and [Matsu-Tribe Sniper](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Sniper) have a hard time dealing with 3/3s.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm10_chambers.jpg)*Chambers wasted little time in securing victory.*
+![](https://i.ormos.uk/7c/4e/7c4e1dd33a912d0e001a6ed8abd8f834351fa354e29de018c61eb3017fe94b48.jpg)*Chambers wasted little time in securing victory.*
 
 Unless, of course, you add [Kodama's Might](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Might) to the equation, which is exactly what Adam did to take down Bob Gnarly on Komuro's turn-four attack. Shu cast [Razorjaw Oni](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razorjaw+Oni) after the attacks, indicating he either didn't have any black cards he wanted to block with any time soon, or he was clearly going on the offensive.
 

@@ -68,7 +68,7 @@ render_recovery:
   - Mana Leak
   occurrences: 16
 ---
-![Dave Humphreys](http://www.wizards.com/sideboard/images/usnat04/qf1_1.jpg "Dave Humphreys") Dave Humpherys has added yet another accomplishment to his Magic career, but unfortunately it's likely to end here and now. His Goblin deck is a massive underdog to put up a fight against Ben Zoz's blue-white control, particularly in a five game series with sideboarding. Between Silver Knights, Pristine Angels, Exalted Angels, Worship and board clearing effects, the matchup is a nightmare for a red deck.
+![Dave Humphreys](https://i.ormos.uk/86/6c/866c7d82c5c72f9104c9741b51f2f3d41607da90a4ab5e8e0bc3bb6e76c69851.jpg "Dave Humphreys") Dave Humpherys has added yet another accomplishment to his Magic career, but unfortunately it's likely to end here and now. His Goblin deck is a massive underdog to put up a fight against Ben Zoz's blue-white control, particularly in a five game series with sideboarding. Between Silver Knights, Pristine Angels, Exalted Angels, Worship and board clearing effects, the matchup is a nightmare for a red deck.
 
 ### Game 1
 
@@ -84,7 +84,7 @@ This time, both players started with full seven card hands. Humpherys played a P
 
 Humpherys- 0 Zoz- 2
 
-![Ben Zoz](http://www.wizards.com/sideboard/images/usnat04/qf1_2.jpg "Ben Zoz")
+![Ben Zoz](https://i.ormos.uk/30/3c/303c3f7b049db24be02dab27d266540486c3626fc0068e99fd254ea08890cf7b.jpg "Ben Zoz")
 
 ### Game 3
 

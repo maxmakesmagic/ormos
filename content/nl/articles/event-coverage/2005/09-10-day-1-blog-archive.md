@@ -107,7 +107,7 @@ render_recovery:
 
 Welcome to the coverage of the Dutch National Championship 2005.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/b_judge.jpg)*Say hello to the judges of the 2005 Dutch Nationals.*
+![](https://i.ormos.uk/55/94/55941eb5aa52ddab808853f4231c26ba7a9b6b6a0f73ae12dd415c7510272d30.jpg)*Say hello to the judges of the 2005 Dutch Nationals.*
 
 The Netherlands may be a small country, but many Pro Tour regulars come from this place. This might actually be one of the toughest Nationals in the world. To found this statement, here's a list with some of the best players that will be competing for this year's title:
 
@@ -132,7 +132,7 @@ As you can see, there are many players who have a lot of international experienc
 
 ## Friday, September 9: 11:40 am - Round 1: Bram Snepvangers vs. Roel van Heeswijk
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/fm1.jpg)*Bram Snepvangers, left, vs. Roel van Heeswijk.*
+![](https://i.ormos.uk/bd/c3/bdc3086cebd8c86bfc611c4e848641b6340681d53abf0187cda1265fef0a9572.jpg)*Bram Snepvangers, left, vs. Roel van Heeswijk.*
 
 This is one of the more interesting matches in this first round with two Pro players. Roel hasn't had a top 8 performance in any GP or PT yet, but that only seems a matter of time and some luck. Bram has 2 PT top 8's and 5 GP top 8's on his name. Roel has brought a mono red aggro deck, Bram is playing a heavily modified mono green deck. He is one of the only players who can bring a deck nobody knows about and have a good result with that too. Roel already knows what deck Bram is playing and he is not happy with this matchup, so Bram seems to be the favorite. Game 1
 
@@ -148,7 +148,7 @@ Another mulligan (the 4th) for Roel and Bram starts with a Llanowar Elf enhanced
 
 In round 2 Frank Karsten takes on Wilco Pinkster. Frank needs no introduction, being on a roll lately and practically making top 8 in every tournament he starts.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/b_karsten.jpg)*Frank Karsten*
+![](https://i.ormos.uk/ff/f0/fff0f223383a72908fa4d160854dddc104b09af1208a3b34f0b0edae86539c73.jpg)*Frank Karsten*
 
 Wilco is not as well known as Frank, but he is a well respected player in the Netherlands, with plenty high finishes on his resume, the highlight being his win at the largest grand prix ever held (Paris, November 2004). With his strength more in Kamigawa limited Wilco is not looking forward to this match, he can't wait to start cracking boosters in the draft portion. But first he has 2 more rounds of standard to go, playing tooth and nail. Frank is playing mono blue control.
 
@@ -183,7 +183,7 @@ The Dutch nationals are being held at an interesting moment, 9th Edition has bec
 
 The Canadian Nationals has learned the world that Viridian Rats is a major force at this moment. Six out of eight decks in the Top 8 and both the winner and the runner-up played this deck! It also showed that BlueTron (aka BlueTooth) still is a tier 1 deck. How it was possible that this tournament was totally dominated by the infectious vermin probably has something to do with the fact that the format was brand new. Everybody sort of knew that the rats would be played and that it was a very competitive deck, but nobody seemed to be able to withstand the overwhelming number of Rat decks that showed up in Canada.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/b_standard.jpg)
+![](https://i.ormos.uk/63/0d/630de19af1dc4cd68fa832cbc03e6832b8cc67d7aeec91d65975aa87e567a65a.jpg)
 
 The players for the Japanese Nationals already had learned that Viridian Rats was one of the major decks and could alter their sideboards (and probably main deck in some cases too) accordingly. This resulted in the fact that no single Rat deck reached the Top 8 of that tournament, while there were plenty of those decks around. Therefore the Top 8 of Japan had a much more varied field with 2 mono red aggro decks, 3 Tooth & Nail decks (1 splashing red, 2 splashing blue & white), 2 BlueTron decks and 1 mono blue (Jushi) deck. Finally, the title went to Jun'Ya Iyanaga, playing Mono Red Aggro.
 
@@ -224,7 +224,7 @@ These numbers seem to be accurate with expectations considering the current meta
 
 ## Friday, September 9: 1:49 pm - Round 3: Jeroen Remie vs. Kamiel Cornelissen
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/fm3_cornelissen.jpg)*Kamiel Cornelissen*
+![](https://i.ormos.uk/9a/7d/9a7dea2c63d2775024982374a2d4cd533e68111bd474a057782ac0471cbd1bf1.jpg)*Kamiel Cornelissen*
 
 Kamiel Cornelissen takes on dutch powerhouse Jeroen Remie in another clash of titans. Both these players have been at the top worldwide for many years, with Kamiel playing not as much anymore while Jeroen travels the world a lot, having friends in many countries to stay and practice. Jeroen is playing viridian rats, Kamiel brings blue tron to the table.
 
@@ -246,7 +246,7 @@ Jeroen keeps his 7 this time, so does Kamiel.
 
 Turn 1 Aether Vial is a much better start , getting even better with a [Nezumi Shortfang](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Shortfang) and 2 [Pithing Needle](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) on Oblivion Stone and Triskelion. Kamiel looks for answers wit 2 Thirst for Knowledge and a Serum Visions, while the rat keeps eating at his hand, helped by a Ravenous Rats.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/fm3_remie.jpg)*Jeroen Remie*
+![](https://i.ormos.uk/6d/f9/6df9da2fe2091a848ededcea2e2397e0f0e04ac4a4531c282e0611b987293c1e.jpg)*Jeroen Remie*
 
 Another visions completes Kamiels Tron, and he plays a Triskelion. Jeroen gets rid of it by vialling out a Shaman. He has many permanents but isn't doing much damage, with only a nexus attacking. Then Kamiel finds a Memnarch , Jeroen tries to kill it with a Naturalize, but Kamiel saves it by bouncing it. He loses a important Culling Scales to the rat but can replay the Memnarch. And follows that with Meloku , stopping the attacks from Jeroen. Memnarch starts stealing permanents, taking the Vial and the Shortfang from Jeroen. He draws another one, looks at the board and Kamiels graveyard, and decides he had enough scooping up his cards. His start was good this game, but he couldn't find enough threats to put pressure on Kamiel, who had plenty of time to stabilize the boards and win with his more powerful legends.
 
@@ -256,7 +256,7 @@ Final result Jeroen Remie 0 Kamiel Cornelissen 2
 
 ## Friday, September 9: 2:20 pm - Round 3: Jelger Wiegersma vs. Joost van de Mandele
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/fm4_mandele.jpg)*Joost van de Mandele*
+![](https://i.ormos.uk/1d/d3/1dd3415f51e928388556cdaa9d55eacc721741b16b2aaaa27fd3b7f513d70a53.jpg)*Joost van de Mandele*
 
 Pro Tour winner Jelger Wiegersma is this round paired against a local player. Jelger has some problems with his back, so he is permanently seated at table 1. Both players are at 1-1 this moment, so neither of them wants to loose this round.
 
@@ -275,7 +275,7 @@ Both players keep their hand and Joost may begin once again…
 
 <table><thead><tr><th> </th>&#10;				<th> </th>&#10;				<th colspan="2">Joost van de Mandele</th>&#10;				<th> </th>&#10;				<th colspan="2">Jelger Wiegersma</th>&#10;			</tr><tr><th>Turn</th>&#10;				<th> </th>&#10;				<th>Spells</th>&#10;				<th>Additional info</th>&#10;				<th> </th>&#10;				<th>Spells</th>&#10;				<th>Additional info</th>&#10;			</tr></thead><tbody><tr><td>2a</td>&#10;				<td> </td>&#10;				<td>Sylvan Scrying</td>&#10;				<td>gets Boseiju</td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td> </td>&#10;			</tr><tr><td>3a</td>&#10;				<td> </td>&#10;				<td>Dosan, the falling Leaf</td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td>Condescend</td>&#10;				<td> </td>&#10;			</tr><tr><td>4a</td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td>Thirst for Knowledge</td>&#10;				<td> </td>&#10;			</tr><tr><td>5a</td>&#10;				<td> </td>&#10;				<td>Condescend</td>&#10;				<td>16 life (due to painland)</td>&#10;				<td> </td>&#10;				<td>Thirst for Knowledge</td>&#10;				<td> </td>&#10;			</tr><tr><td>5b</td>&#10;				<td> </td>&#10;				<td>Condescend</td>&#10;				<td>13 life (painland + Boseiju)</td>&#10;				<td> </td>&#10;				<td>Meloku</td>&#10;				<td> </td>&#10;			</tr><tr><td>6a</td>&#10;				<td> </td>&#10;				<td>Reap and Sow Entwined</td>&#10;				<td>Tron Complete</td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td> </td>&#10;			</tr><tr><td>7a</td>&#10;				<td> </td>&#10;				<td><a href="https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifting+Borders">Shifting Borders</a></td>&#10;				<td>6 life (still painland + Boseiju)</td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td> </td>&#10;			</tr><tr><td>7b</td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td>Meloku</td>&#10;				<td> </td>&#10;			</tr><tr><td>8a</td>&#10;				<td> </td>&#10;				<td>Reap and Sow</td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td> </td>&#10;			</tr><tr><td>8b</td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td>4 Life (Meloku damage)</td>&#10;				<td> </td>&#10;				<td> </td>&#10;				<td>Meloku attacks</td>&#10;			</tr><tr><td>9a</td>&#10;				<td> </td>&#10;				<td>Mindslaver</td>&#10;				<td>Joost scoops</td>&#10;				<td> </td>&#10;				<td>Annul</td>&#10;				<td> </td>&#10;			</tr></tbody></table>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/fm4_wiegersma.jpg)*Jelger Wiegersma*
+![](https://i.ormos.uk/61/c9/61c97f22c39cacaf777b799212e780d6d3e354fc64dd1b34591e37f58412b1f6.jpg)*Jelger Wiegersma*
 
 Joost started with 2 Coast of Yavimaya which cost him some life. When he searched his deck for the Boseiju (Who counters all counters), the pain would add up real quickly. On his 7th turn, he already had taken 14 damage while Jelger still was standing comfortably at 20 life. When Jelgers second Meloku resolved there was little Joost could do anymore. A topdecked Mindslaver could have made a little difference, but Jelger had the Annul to counter it. No single Tooth & Nail for Joost meant it was an unwinnable match.
 
@@ -300,7 +300,7 @@ First Table, first seat. Not an unfamiliar position for Frank Karsten, "The man 
 
 Further on, Frank manages to pick up an [Uncontrollable Anger](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uncontrollable+Anger), a Battle Mad Ronin, a Silent Chant Zubera and a [Tranquil Garden](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquil+Garden). So far, Frank seems on course for a blue deck, since it is under drafted so far. A second color is as yet undecided between red and white. Hey, Red White and Blue, what else do you expect at Dutch Nationals!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/d_karsten.jpg)*Frank Karsten*
+![](https://i.ormos.uk/c1/67/c1672c80edae784755aecb762583e6eeb9e3d34e65d51bde7d13d0cf96cddbcc.jpg)*Frank Karsten*
 
 [Betrayers of Kamigawa](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Betrayers+of+Kamigawa):  
  1. [Torrent of Stone](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Stone), [Ninja of the Deep Hours](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours), [Iwamori of the Open Fist](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iwamori+of+the+Open+Fist). Frank hardly blinks before putting yet another first pick burn spell in his pile.  
@@ -397,7 +397,7 @@ This deck will take all of Frank's incredible playing skills to make 3-0 and kee
 
 This draft I will be covering the reigning world champion Julien Nuijten to show how a world champion takes on Kamigawa block draft.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/d_nuiten.jpg)*Julien Nuijten*
+![](https://i.ormos.uk/af/f0/aff0aa10ab0cf7bc74d2e75c01c5441b3103b8857cf087b92d69999d4a99357a.jpg)*Julien Nuijten*
 
 He is sitting on table 2, seat 4 with Didier Deurloo feeding him, and passing to Mark Stals. The first booster doesn't have many good cards with [Rend Spirit](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Spirit), [Wicked Akuba](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicked+Akuba) and Otherworldly Journal as the highlights. Julien takes the black removal. His second booster isn't much better, a Soratami Mirror Mage, [Moss Kami](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Kami) and [Pull Under](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pull+Under) are the best options, of which he takes the green dragon. Then he gets a real present in a third pick blue Honden, both a powerful card and a signal that blue is open on his right. He passes another [Moss Kami](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Kami) and a wicked Akuba.
 
@@ -474,7 +474,7 @@ After the draft I ask Julien how he felt, he was reasonably happy, not at all di
 
 ## Friday, September 9: 4:50 pm - Round 4: Julien Nuijten vs. Didier Deurloo
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/fm4_nuijten.jpg)*Julien Nuijten*
+![](https://i.ormos.uk/25/dd/25dd557c2c09e1b20a4237f5849b6b7307b12014384571997ad0fb776352c1d2.jpg)*Julien Nuijten*
 
 Both players are at 2/0/1 and still in the race for the title. Julien is probably the most talented kid walking around here. Didier is a Dutch player who has made many good performances in his Magic career. Julien has an solid U/W deck that has some flyers and some defenders, [Final *Judgment*](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment) is his bomb.
 
@@ -491,7 +491,7 @@ Didier kicks of and both players keep their hands.
  Turn 1 [Kami of False Hope](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+False+Hope) for the champ and next there is a [Petalmane Baku](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petalmane+Baku) for Didier. Julien answers with [Minamo Scrollkeeper](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo+Scrollkeeper). Now Didier has an very nice card against Julien named [Honden of Infinite Rage](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Infinite+Rage). After that he got Burning Eye Zubera. Julien puts his first flyer in play on turn 4 named [Shimmering Glasskite](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimmering+Glasskite). Meanwhile the players start talking about rares and Didier got his 1st pick in play named [Kodama of the South Tree](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+South+Tree). Julien make his flying force bigger with [Moonwing Moth](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonwing+Moth). While Didier adds an [Frost Ogre](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Ogre) to his team Julien tells the barns around him that he is not winning the game. Now he uses [Heart of Light](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Light) on his opponent´s creature. Didier makes the South Tree and Ogre go to the red zone and Julien decides to put all his men in front of them. Didier plays Barrel Down, but Julien has [Blessed Breath](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Breath) naming red. The South Tree trades and Julien takes 5 from the Ogre. Another [Heart of Light](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Light) for the champ, this time on [Frost Ogre](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Ogre). Didier only has the Honden and [Matsu-Tribe Birdstalker](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Birdstalker) left. But Didier´s Honden brings Julien down to 4,3,2… while Didier is still on 16 life. One more turn for Julien and he hasn´t got any outs here, so he concedes.  
  The score is now 1-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/fm4_deurloo.jpg)*Didier Deurloo*
+![](https://i.ormos.uk/84/5a/845acf6f80bae5611ea603d9b59a2b6ddc1a3809c145fee6e9d43193edd19a75.jpg)*Didier Deurloo*
 
 ### Game 3
 
@@ -507,7 +507,7 @@ Because we chose to follow Franks draft, it comes natural to report this match. 
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/fm4_meyer.jpg)*Rudy Meyer*
+![](https://i.ormos.uk/28/44/2844a747471e0831bafe57205ea42e50723acc2231c0766289c9826106b71865.jpg)*Rudy Meyer*
 
 Rudy starts while Frank had to mulligan. Rudy plays [Shuko](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shuko) and a [Orochi Ranger](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Ranger) who makes place for [Ninja of the Deep Hours](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours). Frank can then make his first man, an [Akki Drillmaster](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Drillmaster). Rudy makes a [Matsu-Tribe Decoy](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Decoy) and the next turn he swings with both men. The Ninja gets blocked, but [Roar](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar) of the Jukai ensures he stays alive. Frank finally finds his first [Island](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) on turn 5 and can bring a [Honden of Seeing Winds](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Seeing+Winds) to the table. Arashi is the next beater for Rudy, while Frank plays [Ronin Cavekeeper](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Cavekeeper). The Ronin has to block Rudy's Decoy, so it gets tapped. This means another 8 damage to Frank and a new card for Rudy. The [Orochi Ranger](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Ranger) comes to join Rudy's team. Frank is now at 5 life and can only play a [Minamo Scrollkeeper](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo+Scrollkeeper). This guy blocks Arachi and the Ninja receives a [Torrent of Stone](https://web.archive.org/web/20050910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Stone). Frank is now at three life and has not found enough answers yet, so we're going to the next game.
 
@@ -521,7 +521,7 @@ Rudy wins 2-0
 
 ## Friday, September 9: 5:40 pm - Round 5: Jelger Wiegersma vs. Jesse Cornelissen
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/fm5_cornelissen.jpg)*Jesse Cornelissen*
+![](https://i.ormos.uk/aa/b6/aab6f48c7d6e0a0d4b3385e60b2847c47d53db490d49b578bdaa54668f78faca.jpg)*Jesse Cornelissen*
 
 ### Game 1
 
@@ -547,7 +547,7 @@ Jelger Wiegersma2 , Jesse Cornelissen 0
 
 ## Friday, September 9: 5:40 pm - Round 5: Kamiel Cornelissen vs. Koen Dekker
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nethnat05/fm5_cornelissen2.jpg)*Kamiel Cornelissen*
+![](https://i.ormos.uk/39/21/3921dcba83ceaaf1cc75a5df6a7c2afbba66dc50a7a926383e1f73cb9b05c488.jpg)*Kamiel Cornelissen*
 
 Kamiel needs no introduction. Koen is a player from Schagen, and placed by an NKQ both players are undefeated. Kamiel has drafted Blue-Green, a solid color combination in Kamigawa draft with good flyers and big green beef. Koen picked up White and Black cards, which actually is one of my favorite color combinations in this format.
 

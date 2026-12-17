@@ -50,7 +50,7 @@ Over the ten years that Wizards of the Coast has been producing Magic, the compa
 
 Until this weekend, no one had ever gone in the other direction. That is, no Wizards employee had ever left the company and then gone on to qualify for the Pro Tour. However, Mons Johnson pulled off exactly that trick. Mons was a childhood friend of Richard Garfield and he helped playtest Alpha. He joined on with Wizards shortly after Magic turned into a phenomenon at a point when the company had about 80 employees.
 
-![Mons's Goblin Raiders](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mons%27s+Goblin+Raiders)
+![Mons's Goblin Raiders](https://i.ormos.uk/b1/d2/b1d289316e492be3f5c16237cf34eed59c22880274306a3153cc09af6380354e.jpg)
 
 A couple of years ago, Mons decided that he wasn't really enjoying his work (running the R&D games library) so he gave his notice and left the company to pursue other opportunities. He still loves Magic, however, and he particularly enjoys goblin decks. Two Extended PTQ seasons ago he made a Top 8 into the teeth of Donate decks and Miracle Gro decks with a Goblin Lackey – Goblin Recruiter – Goblin Ringleader deck of his own concoction that has been nicknamed "Goblin or Fiction." After the Extended rotation, where his deck lost nothing, he was able to win a PTQ and advance to the big show.
 

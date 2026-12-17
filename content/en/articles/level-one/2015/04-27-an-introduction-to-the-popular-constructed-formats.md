@@ -320,13 +320,13 @@ When I play Legacy, even as a *Magic* player of 20 years, I still encounter card
 
 Legacy has two defining cards that deserve special mention in any overview of the format.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
+[![](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
 
 Much of what's possible in Legacy is also possible in Modern, but one main difference between the two formats is the excellent library manipulation available in Legacy. Cards like [Brainstorm](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), [Ponder](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), and [Preordain](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) serve to: (A) increase the consistency of blue decks (this is particularly important for combination decks), and (B) to multiply your in-game options exponentially. When you play with [Brainstorm](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)s, you see a larger portion of your deck than you otherwise would in each game. You also have more flexibility and control over your draws.
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
+[![](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
 
 The other defining card in Legacy is [Force of Will](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will). It might even be worthwhile to expand our scope and talk about all "free" spells.
 
@@ -435,13 +435,13 @@ Vintage is as close to "anything goes" as you can find. The decks are outrageous
 
 What Vintage has that Legacy does not is fast artifact mana (like [Black Lotus](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), [Mox Sapphire](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Sapphire), and many others), and extremely powerful card drawing (like [Ancestral Recall](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall) and [Wheel of Fortune](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Fortune)).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)
+[![](https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox+Sapphire)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Sapphire)
+[![](https://i.ormos.uk/59/e8/59e8f57ef452b6c40abba65b95d642ac03ab028856de11da85af3e2ebd6a3f98.jpg)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Sapphire)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Recall)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wheel+of+Fortune)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Fortune)
+[![](https://i.ormos.uk/33/5f/335fe513eff96c303cb1b9aeb9992865f418fe4d9abb91b654f3381226a80cd9.jpg)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Fortune)
 
 Like Legacy, Vintage is very challenging. It can be difficult to dive straight into the Eternal formats, so I recommend trying Modern first in order to bridge the gap between Standard and Legacy or Vintage. However, once they get there, many players fall in love with Legacy and Vintage because they're such deep, interesting, and rewarding formats to play.
 

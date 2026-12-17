@@ -173,9 +173,9 @@ Reduce, Reuse, Recycle
 
 Deadbridge Chant continues the Golgari reduce, reuse, recycle theme. Something seen in many successful multiplayer decks is the ability to reuse cards. As games go longer, the ability to get repeated uses from the same cards provides an incremental advantage. Deadbridge Chant may not bring an immediate massive change to the games it is involved in, but it does provide an incremental advantage in a difficult-to-remove permanent that will help you win the long game.
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Top.jpg)
 
@@ -189,7 +189,7 @@ Deadbridge Chant continues the Golgari reduce, reuse, recycle theme. Something s
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/orzhov_02.jpg)
 
-![Bruce Richard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_brucerichard.jpg)**Bruce Richard**  
+![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  
 [Email Bruce](https://web.archive.org/web/20130416000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Bruce%20Richardamp;amp;headline=%5BThis%20Ain%27t%20Your%20Father%27s%20Gregorian%20Chant%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20130416000000/http://staging.wizards.com/Magic/Magazine/Archive.aspx?author=Bruce%20Richard)  
   

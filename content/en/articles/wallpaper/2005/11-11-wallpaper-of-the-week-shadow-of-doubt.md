@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is the *Ravnica: City of Guilds* card **[Shadow of Doubt](https://web.archive.org/web/20051111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+of+Doubt)** by Greg Staples. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_947_pic1_en.jpg)
+![](https://i.ormos.uk/ff/5f/ff5f454c7d2962dbc3adcdfa22e7ab5dcd0db44d8f2bd0a6282e1211bfb9bf60.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_ShadowOfDoubt_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_ShadowOfDoubt_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_ShadowOfDoubt_800x600.jpg)
 
-![Shadow of Doubt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadow+of+Doubt)
+![Shadow of Doubt](https://i.ormos.uk/0d/04/0d04ac520c44c3b46f7ac937a15655cbf76cce5517f31877ec3b226fa9bcf03c.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20051111000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

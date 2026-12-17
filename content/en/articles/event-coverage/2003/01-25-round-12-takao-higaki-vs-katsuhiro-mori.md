@@ -44,7 +44,7 @@ archive_source:
   sha256: 2ea0eb51248344dff9cceb56a6262a962b23beb359efc9572c7c5b515f1d4e2e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphir03/a947.jpg)
+![](https://i.ormos.uk/81/ea/81eab779673026eec648fef084deb726441190f45d3d9a668cda54e6eb6ac2cd.jpg)
 
 Local Boy Takao Higaki is tearing up this Grand Prix with [Tinker](https://web.archive.org/web/20030125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker). If he keeps his current pace, he'll have a title of his own before the day is done. First he must best Katsuhiro "Blitzschlag" Mori, former Rookie of the Year and the fastest hands in the east. Mori is playing a [Burning Wish](https://web.archive.org/web/20030125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish)[Psychatog](https://web.archive.org/web/20030125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) deck that's packed with hate for creature decks. He's ill-equipped to handle [Tinker](https://web.archive.org/web/20030125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker). In fact, he drew with Akira Asahara in round 7 rather than risk his Day 2 against it.
 
@@ -58,7 +58,7 @@ Higaki 1 – Mori 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphir03/a948.jpg)
+![](https://i.ormos.uk/47/ea/47ea7e2fa094a57a44ead960e17a2e926bd93befe686ce284e2e67f84e37eaba.jpg)
 
 Higaki practically fell out of his chair when Mori started Game 2 with just an [Urborg Volcano](https://web.archive.org/web/20030125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg+Volcano). His [Ancient Tomb](https://web.archive.org/web/20030125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb) and [Defense Grid](https://web.archive.org/web/20030125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+Grid) fell onto the table of their own accord. Mori had no follow-up, and Higaki was free to resolve [Metalworker](https://web.archive.org/web/20030125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker).
 

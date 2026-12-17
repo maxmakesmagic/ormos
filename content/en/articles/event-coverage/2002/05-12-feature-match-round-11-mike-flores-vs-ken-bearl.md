@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/913.jpg)
+![](https://i.ormos.uk/b0/f7/b0f7b2d605ba8d41774dcb84c8926ee8bc333d34554b6f663cd15e4d9f56ca2d.jpg)
 
 Friendly banter abounded as Ken and Mike sat down across from one another to begin the home stretch towards the top 8. Bearl, who received his first lost last round was playing [Psychatog](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog), while Flores had a Madness [Opposition](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) deck teaming with monsters. They rolled a die, Ken won, and they started the game at a sign from head judge James Lee.
 
@@ -63,7 +63,7 @@ Flores opened up his turn by casting [Deep Analysis](https://web.archive.org/web
 
 Ken once again did a spellbinding nothing on his turn, giving the turn back to Mike. Flores once again led with [Deep Analysis](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), only to have it countered once again by [Circular Logic](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic). The Mongrel got in one more smack before being [Aether Burst](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst)ed back to Flores's hand at the end of his turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/914.jpg)
+![](https://i.ormos.uk/6a/c3/6ac3f9befb078f7d564b8aec09ee5c89cd3a8b35d1113a50a6075aef5648f5a5.jpg)
 
 Ken actually cast a spell on his turn this time, summoning the [Nightscape Familiar](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar). Flores recast the Mongrel, Ken countered with, well, [Counterspell](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), which left Flores open to drop a [Merfolk Looter](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter). The looter was [Repulse](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse)d before it became active, and Ken tapped out to cast an end of turn [Fact or Fiction](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction). Flores took that opportunity to Fire the Familiar, but couldn't stop FOF from resolving, and gave [Counterspell](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) and [Fact or Fiction](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) to Bearl while a [Psychatog](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) and two land went to the discard pile.
 
@@ -73,7 +73,7 @@ Flores tried once again to play an [Opposition](https://web.archive.org/web/2002
 
 On Ken's turn, the Tog was tapped by the Looter, and another [Upheaval](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) came down from Ken's hand, sending everything back, as Flores scooped.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/915.jpg)
+![](https://i.ormos.uk/15/f7/15f77fc75690e5fe1c9d64b636920120e2105434174adb4522294ee78925eade.jpg)
 
 Ken showed me his hand at the beginning of game two. Three [Upheaval](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)s and a [Ghastly Demise](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Demise), admittedly not what he wanted to draw. Flores started off the game with a turn two Mongrel, turn three Mongrel, counter Ken's [Counterspell](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) with [Circular Logic](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) after having discarded a land. Flores followed up with a turn four [Opposition](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition), while all Ken could play was a [Nightscape Familiar](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar).
 

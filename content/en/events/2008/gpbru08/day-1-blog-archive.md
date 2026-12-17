@@ -158,27 +158,27 @@ render_recovery:
 
 The Grand Prix is located on the old site of 1958 World Expo, the famous landmark of which is the Atomium:
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpbru08/picture_expo_atomium.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>The amazing structure gleaming in the bright sunlight was a much better fit four years ago, when GP Brussels was dominated by Darksteel's artifact power.</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ac/63/ac635c7057fa1dd2e140b52652c4035aa0829c457b3a6655a4eaa76e43cfff5f.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>The amazing structure gleaming in the bright sunlight was a much better fit four years ago, when GP Brussels was dominated by Darksteel's artifact power.</td>&#10;  </tr>&#10;</tbody></table>
 
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpbru08/picture_expo_1.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>That definitely looks like a Lorwyn setting, no?</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/62/a8/62a808ad231d57816491b80a1e7b31497827d57745c5c11b8f55643669880887.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>That definitely looks like a Lorwyn setting, no?</td>&#10;  </tr>&#10;</tbody></table>
 
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpbru08/picture_magic_bus.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Even Planeswalkers like going by bus.</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/56/4f/564fb706a56f2c24123d1d575b1d4970cf811031c6a25377573326c6a211bd4d.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Even Planeswalkers like going by bus.</td>&#10;  </tr>&#10;</tbody></table>
 
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpbru08/picture_expo_entrance.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>And here is the gate to the gloomy world of Shadowmoor</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/73/9a/739a60dd5fac0275a976c3825116d0ea7f50c8713b3efbfce3de7ddd321dc718.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>And here is the gate to the gloomy world of Shadowmoor</td>&#10;  </tr>&#10;</tbody></table>
 
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpbru08/picture_expo_angel.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Guarded by angel statues.</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/6a/62/6a62ba0383fdf22275f6148faadbba30df0c91016849c765442eb4f9fe5aadf9.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Guarded by angel statues.</td>&#10;  </tr>&#10;</tbody></table>
 
   
  
@@ -190,7 +190,7 @@ When it comes to Sealed Deck, most players have a hard time building their decks
 
 Some people need lots of practice to master a new format, but Kenji came to the tournament with only one sealed deck and two drafts under his belt. His first contact with the format was at a prerelease on Hiroshima and with only four players to compete for the boosters and bragging rights, Kenji easily won the tournament with the perfect score of 2-0.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbru08/kenji_deckbuilding.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Upon closer inspection, Kenji finds a Blue/White deck he could work with.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/18/7b/187bb9e68f25cec3a5ae0ebb535724ffb45fdc447494afaab37d7f80b33deb47.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Upon closer inspection, Kenji finds a Blue/White deck he could work with.</td>&#10;    </tr>&#10;  </tbody></table>
 
 After taking a careful look at the cards that were given to him, he looked a bit disappointed with his card pool, but he didn't come from the country of the rising sun to stay 30 minutes regretting his bad luck, and the Japanese player started putting the blue, white and colorless cards at the table using the following rules to sort them:
 
@@ -221,15 +221,15 @@ Welcome to GP Brussels, a gargantuan affair of almost 1500 competitors, ripping 
 
 No card without art-the artists bring the little pieces of cardboard to life and they're doing real magic at that. Right now hobby magicians from all over the world stand in line to have their cards signed.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpbru08/picture_martinapilcerova.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>With all that appreciation, no wonder Martina Pilcerova's smiling.</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e4/00/e400b35daef5405402e155733bfa43c78a0e177b8cb8efe9b7b39d5fc1f350b8.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>With all that appreciation, no wonder Martina Pilcerova's smiling.</td>&#10;  </tr>&#10;</tbody></table>
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpbru08/picture_anthonyswaters.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Meanwhile Anthony S. Waters is working hard to provide special illustrations and cardart alterations for his fans.</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c7/b1/c7b19c6fb003869d515e492555ba296131342e3d757bc3bad120114918a770c7.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Meanwhile Anthony S. Waters is working hard to provide special illustrations and cardart alterations for his fans.</td>&#10;  </tr>&#10;</tbody></table>
 
 But still, there's more…
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpbru08/picture_exhibit_1.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Wizards set up this special area for art exhibition.</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d9/ab/d9abc621f2714d202f75bfd0c40764edb65d1a0565b51d1fe7f3bffbd09c87a2.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Wizards set up this special area for art exhibition.</td>&#10;  </tr>&#10;</tbody></table>
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpbru08/picture_exhibit_2.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Can you name all the cards?</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c5/0c/c50c853f6aa31d0327ddc2668a0197432b1ffb81efcd2e1cccfda2db5e63515e.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Can you name all the cards?</td>&#10;  </tr>&#10;</tbody></table>
 
   
  
@@ -239,7 +239,7 @@ But still, there's more…
 
 Curious to know what are the top cards for Sealed Deck? We asked some of the top pros what is in their opinion the best card of each rarity for *Shadowmoor* Sealed Deck.
 
-![](http://www.wizards.com/sideboard/images/gpbru08/qq_antoineruel.jpg) **Antoine Ruel (France)** 
+![](https://i.ormos.uk/21/7d/217d21b8777fe19f0e0bab1949db1fc5320991e8fbd2dbe3118684050f55693b.jpg) **Antoine Ruel (France)** 
 
  **Rare:** Oona, Queen of the Fae  
  **Uncommon:** Incremental Blight  
@@ -247,7 +247,7 @@ Curious to know what are the top cards for Sealed Deck? We asked some of the top
 
   
 
-![](http://www.wizards.com/sideboard/images/gpbru08/qq_bernardodacoastcabral.jpg) **Bernardo da Costa Cabral (Belgium)** 
+![](https://i.ormos.uk/9d/f8/9df8462886559c9a316db884f8d1cf1ebb2ef1f6c6018efe9b5bf0af35128a5c.jpg) **Bernardo da Costa Cabral (Belgium)** 
 
 **Rare:** Oona, Queen of the Fae  
  **Uncommon:** Incremental Blight  
@@ -255,7 +255,7 @@ Curious to know what are the top cards for Sealed Deck? We asked some of the top
 
   
 
-![](http://www.wizards.com/sideboard/images/gpbru08/qq_bramsnepvangers.jpg) **Bram Snepvangers (Netherlands)** 
+![](https://i.ormos.uk/32/f0/32f0af37ed04381a8ca87344b4cf33655c1199e45fab577c13ebde9965edce1b.jpg) **Bram Snepvangers (Netherlands)** 
 
 **Rare:** Grim Poppet  
  **Uncommon:** Biting Tether  
@@ -263,7 +263,7 @@ Curious to know what are the top cards for Sealed Deck? We asked some of the top
 
   
 
-![](http://www.wizards.com/sideboard/images/gpbru08/qq_rasmussibast.jpg) **Rasmus Sibast (Denmark)** 
+![](https://i.ormos.uk/3f/f5/3ff545a68c97f7836e6a976e3be8829ba28bd8962797e16f5bf810257cdc0b08.jpg) **Rasmus Sibast (Denmark)** 
 
 **Rare:** Oona, Queen of the Fae  
  **Uncommon:** Incremental Blight  
@@ -271,7 +271,7 @@ Curious to know what are the top cards for Sealed Deck? We asked some of the top
 
   
 
-![](http://www.wizards.com/sideboard/images/gpbru08/qq_tomoharusaito.jpg) **Tomoharo Saito (Japan)** 
+![](https://i.ormos.uk/e2/9f/e29ffd3fd200058c4d83d58ebd0a98fcca60d302269ad0556ea756ad055d41da.jpg) **Tomoharo Saito (Japan)** 
 
 **Rare:** Oona, Queen of the Fae  
  **Uncommon:** Incremental Blight  
@@ -296,7 +296,7 @@ Next up the unwary opponent played Windbrisk Raptor... and of course, Mirrorweav
 
 Outside of **Magic** there are good plays and bad plays as well. In the following picture you see one extremely happy Irish player and one extremely unhappy British coverage podcaster, turning his "Union Back" on us. (Apparently his airline has mislaid his luggage and thus forced him to be holding up - or down - the flag today.)
 
-![](http://www.wizards.com/sideboard/images/gpbru08/picture_richhagon.jpg) 
+![](https://i.ormos.uk/c6/d7/c6d7bb3acd41a2459e90655b7bcda2e61444590cfd1a8276acfe62b198bd62d3.jpg) 
 
   
  
@@ -320,7 +320,7 @@ The bestselling *Shadowmoor* card by far is... Kitchen Finks! No big story here 
 
 Next up is Painter's Servant, which is surrounded by some buzz about a possible turn-one kill in Legacy, when combined with Grindstone and fast mana. As a result the latter and especially Lion's Eye Diamond have recently risen in price quite a bit.
 
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_dealers.jpg) 
+![](https://i.ormos.uk/fd/cd/fdcd8784a77baf8ad8f47c5a69e29ed72ce199929aae1d322ce3b772e6cd1a04.jpg) 
 
   
  
@@ -344,7 +344,7 @@ After the incident of the previous round, we decided to give another chance to t
 
 We were just waiting for the Judge permission to start this great duel of **Magic: The Gathering**.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbru08/pic_selimcreiche.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Selim Creiche means business.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/4d/ea/4dea02ed94cf23c2a7c580c1f6d2392435b1bbab92faf2b209c91e90f8462576.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Selim Creiche means business.</td>&#10;    </tr>&#10;  </tbody></table>
 
 Selim Creiche won the die-roll and chose to draw an extra card in the first game of this match. Marijin Lybaert asked how many cards his opponent was playing and was surprised when he replied "41". Was Marijin Lybaert going to show some sort of "milling" strategy? You will have to read until the end to find out, but his commentary was "Weird strategies.... 41 cards and not choosing to start...".
 
@@ -360,7 +360,7 @@ In the meantime some creatures were played on both sides, but nothing interestin
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbru08/pic_marijnlybaert.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Marijn Lybaert is unfazed.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/aa/e8/aae8bae174720eacd2e0932990ac9aca96c06ec763765053eb4efdcc647d5aae.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Marijn Lybaert is unfazed.</td>&#10;    </tr>&#10;  </tbody></table>
 
 Even after losing a game to his opponent's fast start, Selim was sure about the edge he was getting with the extra card, so he chose to let his opponent play first again. The Belgian player got a similar start, with a second-turn Somnomancer and a third-turn Spectral Procession, but this time the French player had some early drops in the form of a second-turn Safehold Elite and turn-three Tatterkite. Marijin chose to leave one of his fliers to defend against Tatterkite and attacked with the others.
 
@@ -380,7 +380,7 @@ So is this the end of the game for the Belgian pro? Not yet, as a Cultbrand Cind
 
     *by Tobias Henke*
 
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_frankkarsten.jpg)
+![](https://i.ormos.uk/be/06/be0678ab0f1bdc880091b65812093ea377221805ece1836e75f59ee59b1e72e7.jpg)
 
 Frank Karsten really needs no introduction: From the finals of the the 2005 world championships to running a much appreciated weekly column on **magicthegtahering.com** his list of previous achievements is pretty impressive. Now in is way is Bram Meulders whose own list of achievements does at the least include opening a very strong Sealed pool today. Both players are still undefeated.
 
@@ -394,7 +394,7 @@ Frank Karsten 0 - 1 Bram Meulders
 
 **Game 2** 
 
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_brammeulders.jpg)
+![](https://i.ormos.uk/bf/be/bfbedb583981ee37edc4beb842be20c0481c21b382b7d2bd7b0d76962bd203ef.jpg)
 
 Frank elected to go first and again *Shadowmoor*'s comparatively high mana stability resulted in no mulligans for no one. First play was Ballynock Cohort on Frank's turn three, but that was taken care of by Bram's Last Breath. Frank followed it up with Kithkin Rabble - easily topped by first Bram's Raven's Run Dragoon and then even Wilt-Leaf Liege. Valleymaker came down for Frank, tried to make a difference, and horribly failed at that - Bram had yet another good card up his sleeve: Oversoul of Dusk, now a 7/7 creature with protection from... let's just say *with protection* and leave it at that. 
 
@@ -428,7 +428,7 @@ John "Johnny Magic" Finkel might have won Pro Tour Kuala Lumpur, but there were 
 
 **Game 1** 
 
- ![](http://www.wizards.com/sideboard/images/gpbru08/pic_marciocarvalho.jpg)
+ ![](https://i.ormos.uk/de/41/de4143905fb0adf1f2077de3f032e9ca5eece6075420ddeb72fff229e108b131.jpg)
 
  Márcio won the die-roll and chose to play first. The Portuguese player was happy with his seven cards but the French player sent his hand "back to Paris". Márcio started the match with Briarberry Cohort and Faerie Macabre. Guillaume tried to stop the black creature with Prison Term, but Márcio had Turn to Mist to "blink" his creature, putting the enchantment in the graveyard. Guillaume laid Wanderbrine Rootcutters and Márcio Merrow Wavebreakers. The French player attacked and played Safehold Elite, enchanting the creature with Steel of the Godhead, but Márcio had Biting Tether ready for it and two turns later the Pro Tour champion conceded.
 
@@ -436,7 +436,7 @@ John "Johnny Magic" Finkel might have won Pro Tour Kuala Lumpur, but there were 
 
 **Game 2** 
 
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_wafotapa.jpg)
+![](https://i.ormos.uk/00/b0/00b063529fb90c7c6bd07fcbe1b97190f28bd26fbb976bae2f48f19055028756.jpg)
 
 The French player chose to play first in the second game and this time there was no need to take a mulligan. Guillaum started with Mistmeadow Skulk, while Márcio played Briarberry Cohort and Leech Bonder. The French player sent Wanderbrine Rootcutters to the table, but it died on Márcio's turn, blocking an attacking Leech Bonder, that also died in the fight. (Leech Bonder made both creatures 2/2.)
 
@@ -474,7 +474,7 @@ Both players are still undefeated and of course want to end the day with immacul
 
 **Game 1** 
 
- ![](http://www.wizards.com/sideboard/images/gpbru08/pic_tenenbaum.jpg)
+ ![](https://i.ormos.uk/ef/b8/efb83ed1f96c5775abb88d08cd8beea0d7516d285c1ca32e2a6f946d9691f30b.jpg)
 
  Amiel won the die-roll, but had to mulligan a hand that contained two lands and a couple of five and six-mana spells. He kept his six though, and the festivities could start. Nassif started with Elvish Hexhunter, followed by Safehold Elite and Briarberry Cohort, while Tenenbaum could not really put his turn-two Devoted Druid to good use, when the only thing he did on turn three was to play a Hungry Spriggan.
 
@@ -500,7 +500,7 @@ Gabriel Nassif 1 - 1 Amiel Tenenbaum
 
 **Game 3** 
 
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_nassif.jpg)
+![](https://i.ormos.uk/87/51/8751afcdf2c19cdc338ce701c3fed3cd0e3bb9257bac0c55bfb1f96c789d4f6d.jpg)
 
 Nassif played first and had the first play in Elvish Hexhunter, while Amiel's deck gave him Boggart Arsonists on turn three. Next up Nassif cast Thistledown Liege, but at least for now Tenenbaum's Swans of Bryn Argoll certainly trumped that.
 

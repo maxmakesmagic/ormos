@@ -143,7 +143,7 @@ Taufik Indrakesuma, Grand Prix Manila 2010 finalist, is employing the same princ
 
 "Decks right now are *so* greedy, both midrange and combo decks," he explains. "Everyone expects [Blood Moon](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) after Game 1, but few people expect them maindeck, so they leave themselves especially vulnerable. [Spreading Seas](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) takes this even further." 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spreading+Seas)](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas)
 

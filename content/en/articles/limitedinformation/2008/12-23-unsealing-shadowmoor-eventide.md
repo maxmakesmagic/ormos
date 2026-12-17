@@ -107,7 +107,7 @@ While doing this take all of the cards that are unplayable as maindeck cards, an
 
 The key piles to have visible are:
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/limited/sortpiles.jpg)  
+![](https://i.ormos.uk/cb/18/cb18d270e5d38ec0461bb2587fb0a63cc20ba7fff1fb2749346be2454aba0806.jpg)  
 
 Step 2: Remove a color, and then move all of its hybrid cards over to their other colors.
 
@@ -139,11 +139,11 @@ Shadowmoor Sealed Pool
 
 And here’s what the pool looks like spread out correctly.
 
-[![Click to Enlarge](http://wizards.com//magic/images/mtgcom/fcpics/limited/ss17_02_640.jpg)](https://magic.wizards.com/magic/images/mtgcom/fcpics/limited/ss17_02.jpg)
+[![Click to Enlarge](https://i.ormos.uk/12/83/12837a784218bed5c2aa5cba3bd0a946d71ebf118c2d3f6337bc245020dfc424.jpg)](https://i.ormos.uk/25/b4/25b4ef2b6bb57a0791b4fce17a861651295e9a46084285012af074b1e7e01078.jpg)
 
 Now that we’ve got our deck all laid out, let’s figure out what our weakest base color is. Turns out this one is painfully obvious.
 
-[![Click to Enlarge](http://wizards.com//magic/images/mtgcom/fcpics/limited/ss17_03_640.jpg)](https://magic.wizards.com/magic/images/mtgcom/fcpics/limited/ss17_03.jpg)
+[![Click to Enlarge](https://i.ormos.uk/8f/a5/8fa54ade6f3e66cacc6b79f53fb53fefb679d1888cdc65b3d00db0dac20d441e.jpg)](https://i.ormos.uk/dc/05/dc05f9449594ac00bf7bf97d83cec01551dcee174644cec186790f2d984e3b2a.jpg)
 
 The first base color that we can cut is green, as it contains only a [Farhaven Elf](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farhaven+Elf) and a [Viridescent Wisps](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridescent+Wisps) as playable cards.
 
@@ -153,7 +153,7 @@ With the green out of the picture, it’s time to start moving things around.
 
 The red-green cards become red cards, the green-blue cards become blue cards, the green white cards become white cards and the black-green cards become black cards and after making those adjustments, we have a pool that looks like this:
 
-[![Click to Enlarge](http://wizards.com//magic/images/mtgcom/fcpics/limited/ss17_04_640.jpg)](https://magic.wizards.com/magic/images/mtgcom/fcpics/limited/ss17_04.jpg)
+[![Click to Enlarge](https://i.ormos.uk/b1/8d/b18dcca87e8d4b29f87f23cd4f0ec3a8e7fb9feb9c7dfaf93f8282981e1c4e30.jpg)](https://i.ormos.uk/6d/b0/6db0e293749adc60b4d8fd7ed9a1bbe289ef4a958b73a878a5a57326f23e0160.jpg)
 
 Not so bad, right? Instead of having 17 piles, we only have 12.
 
@@ -161,27 +161,27 @@ The next thing that jumps out at me is that even though red has some very good c
 
 Once we do that, we also have to move my [Sootwalkers](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sootwalkers) over to the black pile, Call the Skybreaker over to the blue pile and our Battlegate Mimic, Fire at Will and Balefire Liege over to the white pile.
 
-[![Click to Enlarge](http://wizards.com//magic/images/mtgcom/fcpics/limited/ss17_05_640.jpg)](https://magic.wizards.com/magic/images/mtgcom/fcpics/limited/ss17_05.jpg)
+[![Click to Enlarge](https://i.ormos.uk/db/c9/dbc9a69a4f9979f064f28746b76b0bca93ec31284f6810105c4ccd8ca2d4c882.jpg)](https://i.ormos.uk/43/6b/436b3194d868d6c63efc3d3815dce73097c13a6ab44e61be7eac53ab23d67bcb.jpg)
 
 Now that’s more like it! 
 
 We now have piles that look a lot like the non-hybrid Sealed pools we’re used to working with. The only problem we have right now is that it isn’t quite clear what the next move should be. The white is obviously very good, and will almost certainly be one of our base colors, but the black and the blue don’t look that different from one another. Time to fix that by organizing our pool by mana cost!
 
-[![Click to Enlarge](http://wizards.com//magic/images/mtgcom/fcpics/limited/ss17_06_640.jpg)](https://magic.wizards.com/magic/images/mtgcom/fcpics/limited/ss17_06.jpg)
+[![Click to Enlarge](https://i.ormos.uk/8f/6e/8f6e4ccd100e8020ac09df1a38bd99c7ede3ccbe89aa3dd9a16454b5ac4956cd.jpg)](https://i.ormos.uk/1b/41/1b418014025b6b4645b19dfe5e29d8742acb1b9926dfd6a242fc422802f7e17b.jpg)
 
 After curving out the pool, it looks like our blue is a bit weaker than I might have thought. The [Biting Tether](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biting+Tether) is awesome, and is definitely going to make our deck at this point. The Banishing Knacks are quite good with our numerous untap effects, so they could easily end up in the deck since we are already going to be splashing blue.
 
 But aside from those, we have [Parapet Watchers](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parapet+Watchers), [Kinscaer Harpoonist](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinscaer+Harpoonist), Merrow Levitator, 2 Grazing Kelpies, Cache Raiders, and a [Whimwader](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whimwader), which probably aren’t going to get to see the light of day in our deck. What do things look like if we reorganize with blue as a splash?
 
-[![Click to Enlarge](http://wizards.com//magic/images/mtgcom/fcpics/limited/ss17_07_640.jpg)](https://magic.wizards.com/magic/images/mtgcom/fcpics/limited/ss17_07.jpg)
+[![Click to Enlarge](https://i.ormos.uk/cc/5b/cc5bed8535542897535299159eb43bf942a9e89072eef16343859823ce02cfe7.jpg)](https://i.ormos.uk/7c/4d/7c4dca27e379b66e3e71c5fd31556d5916ecf2783c2e7aff8600c1853bb58127.jpg)
 
 Now that we get a chance to see the black (as a main color) stand up against splashing both the blue and the red, it really doesn’t have much going for it. We can say goodbye to [Dire Undercurrents](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Undercurrents), [Wanderbrine Rootcutters](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wanderbrine+Rootcutters), [Inkfathom Infiltrator](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkfathom+Infiltrator), [Merrow Grimeblotter](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Grimeblotter), Syphon Life, [Crowd of Cinders](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crowd+of+Cinders), Soul Snuffers, [Sootwalkers](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sootwalkers), Desecrator Hag and Stalker Hag.
 
-[![Click to Enlarge](http://wizards.com//magic/images/mtgcom/fcpics/limited/ss17_08_640.jpg)](https://magic.wizards.com/magic/images/mtgcom/fcpics/limited/ss17_08.jpg)
+[![Click to Enlarge](https://i.ormos.uk/3d/fe/3dfe5ce07a991b962d8abae87b835a9c9c20d8622746405e3a914c6e0d383c8c.jpg)](https://i.ormos.uk/24/6f/246fddc4ab3a47ce170dbb21d3094c41c561fb7a4f2a52c0d6d8bdb6a12330cb.jpg)
 
 And now we’re officially in the end game. Time to organize our cards into the outline of a deck.
 
-[![Click to Enlarge](http://wizards.com//magic/images/mtgcom/fcpics/limited/ss17_09_640.jpg)](https://magic.wizards.com/magic/images/mtgcom/fcpics/limited/ss17_09.jpg)
+[![Click to Enlarge](https://i.ormos.uk/96/29/9629d709e68bd3d79928a1ca389b749f84872707168b84b95620e803bf671cc6.jpg)](https://i.ormos.uk/58/c2/58c22073742720b9e3b5c55351e151493e1f49ecbf047b3394adc415da4b0fea.jpg)
 
 Twenty-seven cards, and they don’t look bad at all. Now we figure out what our last cuts will be. We need to get down to 22 cards, because we need 18 lands to support the Call the Skybreaker.
 
@@ -195,7 +195,7 @@ The next cut that we made was a Banishing Knack. We decided that we would be pla
 
 And just like that we were down to the final cut.
 
-[![Click to Enlarge](http://wizards.com//magic/images/mtgcom/fcpics/limited/ss17_10_640.jpg)](https://magic.wizards.com/magic/images/mtgcom/fcpics/limited/ss17_10.jpg)
+[![Click to Enlarge](https://i.ormos.uk/c3/22/c3229df0a04bdde337cb38369bc24c19e61683f1b7ebf637a3b544f73e5dd570.jpg)](https://i.ormos.uk/c5/37/c537c7d1f57121d7750c20c2bc245200a1839f43313d685a23b6c99869f861d1.jpg)
 
 The options as we saw them were Banishing Knack, [Barkshell Blessing](https://web.archive.org/web/20081223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barkshell+Blessing), Flame Jab and Battlegate Mimic, but all of these cards felt very essential. Without the Banishing Knack, we would be extremely vulnerable to the hybrid auras, and we might have trouble breaking through in the late game.
 

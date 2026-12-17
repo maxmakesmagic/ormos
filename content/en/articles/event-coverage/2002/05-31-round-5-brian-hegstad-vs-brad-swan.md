@@ -44,7 +44,7 @@ archive_source:
   sha256: bfb7152f6291e3ed6d70cd90449b38cfb35036d6e1dd9baead393ea900146950
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a914.jpg)
+![](https://i.ormos.uk/db/12/db122dc726a6d4cf5d5db03935f0b1aac635224a16063794898911dd34a9cdf5.jpg)
 
 Coming into the match, Barcelona top 8 finisher Brad Swan of Delaware and defending US Nationals runner up Brian Hegstad both had an eye on the possibility of entering the draft portion of the tournament with just one loss. Brad won the coin flip, the combatants wished one another luck and they were underway.
 
@@ -58,7 +58,7 @@ Still looking for his second land, Brad Looted unsuccessfully and ended his turn
 
 Brian's turn saw a fourth land enter play, and when Brad Looted at the end of turn, Brian asked for a pause in play to consider his options, finally telling Swan to untap, then casting Arrogant Wurm in the Easterner's upkeep. Swan let it resolve, drew, declared 'how lucky!' and played the fresh Island as the game began anew.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a915.jpg)
+![](https://i.ormos.uk/b7/cd/b7cdb583c5750796af516c2ff9f2e400a26bce0221409ccae1a94c008b593ef4.jpg)
 
 Brian's turn saw the Mongrel and Wurm attack, taking Brad to eleven. Swan then tried to cast Arrogant Wurm at the end of the turn, but found that not only was it to be countered by Circular Logic, but also that Hegstad had another Wurm ready to come to the forefront. Swan then cast Wild Mongrel and Birds of Paradise, but it was too late, and a turn later, with yet another Wurm facing him down, Swan scooped.
 
@@ -76,7 +76,7 @@ Brian played Stupefying Touch, leaving the Looter to attack next turn as Arrogan
 
 Brian's next draw forces a smile from his face. After thinking for a moment, the smile broadened, with Brian saying 'that was a very good card to draw' before casting Unnatural Selection, as good a response he could find to Swan's newly cast Merfolk Looter. Brian's Looter became legendary, then the new Swan Looter did the same, dying. Brad knocked on his deck, then let out a yelp of joy, playing his own Selection, leaving him with three mana.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a916.jpg)
+![](https://i.ormos.uk/f8/76/f87690505235f29df642bc7437e570eecb9069a9dd22de867dba706cf4fbfb88.jpg)
 
 At this point, both player started to realize just how complex a situation they were facing. With Selections facing off, there would be stacks upon stacks of creature name changes and more possible end scenarios than any one person could count, and both players sat stunned for the next seven minutes or so trying to figure out the best tactic to take. Finally, with Swan passing the turn, Hegstad drew, Looted, played a land and sprung into action with his superior mana reserves ensuring that he'd be able to 'out-legend' Brad. The two engaged in a length stack of fast effects, with brad's disappearing mana pool leaving his Merfolk Legendary an instant-speed-effect too late.
 

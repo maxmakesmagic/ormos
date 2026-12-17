@@ -44,7 +44,7 @@ archive_source:
   sha256: 60b1a4a17e7b4e75424cc3ee72cc0e770f8fc6abe54172e869d354f82eebb46c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/703.jpg)*Chris Benafel vs. Ryan Fuller*
+![](https://i.ormos.uk/5e/01/5e016ed5c0f85e9a0879470775daf06037392a130587de1dddfc39674c98c598.jpg)*Chris Benafel vs. Ryan Fuller*
 
 This quarterfinal match was between Ryan Fuller and Chris Benafel, both friends and members of the Team AlphaBetaUnlimited.com. They were playing nearly identical, aggressive Red/Green beatdown decks. Ryan Fuller went undefeated in the Swiss rounds, entering the Top 8 as the first seed with a flawless 14-0 record, while Chris Benafel squeaked in with an 11-3 record as the eighth seed. In addition to these two, nine others played the deck with only three of them missing the cut to the second day. Eight players of the deck made the Top 64, five made the Top 16, and four made the Top 8. This particular Red/Green deck was certainly powerful and both players knew it well. It was bound to be a close match, decided either by who gets off to a faster start or if it reached the late game, who could cast the most 5/5 creatures.
 
@@ -52,7 +52,7 @@ This quarterfinal match was between Ryan Fuller and Chris Benafel, both friends 
 
 Chris Benafel won the die roll and chose to play first. Both players were forced to take a mulligan, keeping mediocre hands for fear that they would get worse at five cards. Benafel began with a Shivan Oasis and Fuller responded with a Keldon Necropolis. Benafel then failed to lay a land on turn two while Fuller played a Shivan Oasis, unable to cast a threat himself. On the third turn, Chris topdecked a Shivan Oasis, giving him two land, although still unable to cast any spells. Ryan Fuller, despite going second, cast the first threat on his turn three, with a Thornscape Familiar. He then followed this up with a Blurred Mongoose on his fourth turn, but neither damaged Benafel, as Chris was able to Ghitu Fire the Familiar and play his own Mongoose to block Fuller's. Things continued in this fashion for a number of turns, with neither player able to mount any significant threat, until Ryan Fuller drew his fifth land and cast a Kavu Titan with the kicker. Benafel was able to create one of his own on the following turn, but it was promptly killed by Fuller's Ghitu Fire and Benafel was put on the defensive. Over the next few turns, Ryan Fuller cast two Skizziks with the kicker and his attackers became too much for Benafel, knocking his life down low enough that Fuller was able to win with a Urza's Rage and a Ghitu Fire.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/709.jpg)*Chris Benafel*
+![](https://i.ormos.uk/45/fb/45fbba29987f56cb823b7d0d68c80c95bfd7b2f98f6d834238eda28982796c25.jpg)*Chris Benafel*
 
 **Game 2**
 
@@ -66,7 +66,7 @@ For the first time in the match, Fuller was given the option whether to play or 
 
 Throughout the match, the players had been joking with each other, with Benafel doing a fairly good job of predicting the contents of Ryan Fuller's hand (in the words of Fuller, "to show everyone how smart he was"). Now down 1-2, Ryan had a much more serious expression on his face and he seemed unamused by Benafel's joking. As they began this potentially decisive game, Chris Benafel said to Ryan, "I'm glad you finally put your game face on," referring to Fuller's newfound seriousness. Fuller once again chose to play first and got off to a quick start with a second turn Thornscape Familiar, followed up by a third turn Flametongue Kavu, which was used to kill Benafel's newly cast Familiar. From there, it didn't get much better for Benafel, as he was forever on the defensive, struggling to keep up with Fuller's early drops as well as his later Skizzik and kicked Kavu Titan. It was only a matter of time before Chris Benafel succumbed to the assault and Fuller quickly finished off his opponent with a Ghitu Fire, leaving the match tied 2-2.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/711.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/22/53/22534c5af05520faeef7b3c5968796565668aaeabdebd9ead39d6cef8a3aa753.jpg)*Ryan Fuller*
 
 **Game 5**
 

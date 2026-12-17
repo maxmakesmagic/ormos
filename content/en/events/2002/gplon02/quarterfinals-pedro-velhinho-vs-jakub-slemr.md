@@ -79,7 +79,7 @@ Jakub Slemr is an old school magic player who won the World Championships a coup
 
 ### Game 1
 
-![](https://www.wizards.com/sideboard/images/gplon02/891.jpg)
+![](https://i.ormos.uk/ab/a5/aba503d0dfadc5418e69ab1ad86c76898887b48c2539bbdb819d93d96221891d.jpg)
 
 Slemr won the die roll and decided to play first. He thought long and hard about his opening hand but he kept it in the end. Slemr led with a Nimble Mongoose that got killed by an Innocent Blood. He drew a blue source on turn 2 and proceeded to Careful Study away a Rootwalla and a Roar of the Wurm. A Werebear followed soon after and forced Pedro to Tutor for Mutilate.
 

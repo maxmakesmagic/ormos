@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper combines the five pieces of art that adorn *Shadowmoor* boosters, featuring Murderous Redcap by Dave Allsop, Reaper King by Jim Murray, Grief Tyrant by Izzy, Ashenmoor Gouger by Matt Cavotta, and Faerie Macabre by rk post. Remember, *Shadowmoor* previews start here on **magicthegathering.com** on Monday, March 31.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1557_pic1_en.jpg)
+![](https://i.ormos.uk/c9/f0/c9f01d004a01ba6b31fca1d1c78c351b6f53dca249a10495b33b6c0908712dd9.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SHM_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SHM_1024x768.jpg)  

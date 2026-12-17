@@ -179,7 +179,7 @@ Click here to see the answer.
 
 Unlike the targeting example, this version does produce text that hints at multiplayer play. "All opponents" doesn't really make sense in a two-player game, but it's easy to ignore and the effect itself works just fine. In multiplayer play, this card plays into the fact that players can have multiple opponents and gets to ratchet up in power.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Rot)](https://web.archive.org/web/20100719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot)
+[![](https://i.ormos.uk/15/a6/15a6b6097189a8ea85a92c3b3e66333b461f64bb8b3daca0005b3a1d3b396405.jpg)](https://web.archive.org/web/20100719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot)
 
   
 
@@ -207,7 +207,7 @@ Click here to see the answer.
 
 The [Mind Rot](https://web.archive.org/web/20100719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot) example was all about the importance of scale. This card is also about the importance of scale but in the other direction. It's great that certain characteristics go way up in number in multiplayer games. The danger though is that some things can scale too largely and too easily. [Congregate](https://web.archive.org/web/20100719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregate) is famous in Ramp;D for being a card we made for multiplayer play that backfired. The card simply gained too much life. 
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Congregate)](https://web.archive.org/web/20100719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregate)
+[![](https://i.ormos.uk/81/8e/818ea8d8766f7816d63a0facd41c7d2927380464c3c6b09d9a783f7d8bc9a36a.jpg)](https://web.archive.org/web/20100719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregate)
 
   
 

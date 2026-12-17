@@ -114,7 +114,7 @@ Ben kicked off Game 2 with a Delta, which he quickly converted into Swamp for Du
 
 "Good one, I would have taken the same one."
 
-![Cunning Wish](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cunning+Wish)
+![Cunning Wish](https://i.ormos.uk/b2/a5/b2a57a434eedc1f8327146a2ee5cafe25dc912e1dcfb59106a23e50620914394.jpg)
 
 Ben had Meddling Mage and named Fire/Ice. Gerard asked a number of different ways about imprinting the Fire/Ice on a Scepter but was thwarted at every turn. He opted to imprint Diabolic Edict instead but Ben had the Disenchant. 
 

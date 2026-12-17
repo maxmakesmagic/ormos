@@ -279,7 +279,7 @@ render_recovery:
 ---
 栄光の日曜日まであと1勝と迫った黒田。ここで対するは、ギリシャからやってきた新鋭**Vasilis Fatouros**である。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm13_2.jpg">&#10;      <i>黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/39/1e/391ef3387034b8834c3f8cd693bff443209425446bd1020a061fbaf6fa4e0786.jpg">&#10;      <i>黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 カードに今ひとつ恵まれずに3色デッキになってしまったという黒田はどんな戦いを見せるのか。
 
@@ -375,7 +375,7 @@ Fatourosのライフは15。慎重にプランを考える黒田。
 
 そしてFatourosのターン。ドローする。黒田がその様子をじっと見る。…だが、2体の《空民の雲乗り/Soratami Cloudskater》の攻撃と、《ねじれた鏡映の神/Kami of Twisted Reflection》をのみでターン終了を宣言したのだ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm13_1.jpg">&#10;      <i>ベスト8進出を決めた黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/bc/12/bc12bfc8b3137bdf6c192792998f21dd895a1fa3930ed29f3b55e8af512c6b26.jpg">&#10;      <i>ベスト8進出を決めた黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 そこに黒田のフルアタックが襲い掛かる。身を挺してのブロックも、全てを防ぐには至らない。
 

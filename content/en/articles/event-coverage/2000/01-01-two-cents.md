@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Josh Bennett* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/892.jpg)
+![](https://i.ormos.uk/c6/1d/c61d6e63f7c4f2d8463590e83ee2b51da7d2641b9356d3995fab8ca882a1c493.jpg)
 
 I doubt the wisdom of filling a boat with Magic players. Transforming a boat into a Boat-el is equally questionable. Apparently the rewiring necessitated a fair bit of exposed cord on every floor. There isn't so much of a ceiling to speak of. At best, it could be described as a creative use of particle board. I wouldn't be surprised to discover that the whole construct houses something else altogether. Two bits and a right-cross says it's all part of some criminal master plan. 
 

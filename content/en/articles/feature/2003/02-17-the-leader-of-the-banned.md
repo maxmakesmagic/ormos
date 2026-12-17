@@ -131,7 +131,7 @@ Richard Garfield: "Yes, this card was really broken. I remember during the very 
 
 ### Balance
 
-![Balance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balance)
+![Balance](https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg)
 
 Richard Garfield: "Very good [Balance](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance) decks existed, taking advantage of the fact that it didn't hit artifacts, so you could get enormous advantage with artifact superiority."
 
@@ -147,7 +147,7 @@ Skaff Elias: "In fact, eventually we stopped making doubling cards. This card pr
 
 ### Black Lotus
 
-![Black Lotus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)
+![Black Lotus](https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg)
 
 Richard Garfield: "Fast mana is always a boon and prone to making the game end too quickly—and it doesn't get much faster than [Black Lotus](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus). Of course, many people wasted their Lotuses dreadfully, like the fellow who took advantage of his to drop three [Wall of Wood](https://web.archive.org/web/20030217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BWood) on turn one!"
 
@@ -161,7 +161,7 @@ Richard Garfield: "Card advantage in general was underpriced in the first set."
 
 ### Candelabra of Tawnos
 
-![Candelabra of Tawnos](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Candelabra+of+Tawnos)
+![Candelabra of Tawnos](https://i.ormos.uk/de/df/dedfd26476bd0f8e70bb798fdaf225670e710cbc28bfe99f42e85534d2ab5815.jpg)
 
 Skaff Elias: "This card, especially when combined with the [Urza's Tower](https://web.archive.org/web/20030217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urza%2527s%2BTower), was quite a mana generator. It wasn't one of the more powerful cards on the list, but it definitely hurt our ability create more powerful lands."
 
@@ -175,7 +175,7 @@ Skaff Elias: "Yet [Channel](https://web.archive.org/web/20030217000000/https://g
 
 ### Chaos Orb
 
-![Chaos Orb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chaos+Orb)
+![Chaos Orb](https://i.ormos.uk/01/47/01479a1b63732763305f91a728ea0e707439d62b6430698d83d823b1a8b11c2f.jpg)
 
 Skaff Elias: "Mainly banned because of rules problems. How fast could I rearrange my cards? Was the defending player allowed to have his hands on the table? And so on. Just a pain, and it really needed to be banned, so it rapidly moved to that list instead. So many rules were required just to handle this card."
 
@@ -205,19 +205,19 @@ Skaff Elias: "Actually, it was pretty funny. We intended this to be a bad card�
 
 ### Fork
 
-![Fork](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fork)
+![Fork](https://i.ormos.uk/c8/ec/c8ec7e8a7f4a76e8a4f35917f279f58e6c45165099f9c4255ce54c7053cecd08.jpg)
 
 Skaff Elias: "Same reason as [Copy Artifact](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copy+Artifact)—it was a way around the restrictions. It was also very confusing rules-wise, but of course, that should have led to its banning, not restricting."
 
 ### Ivory Tower
 
-![Ivory Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ivory+Tower)
+![Ivory Tower](https://i.ormos.uk/1d/f9/1df96dbbe3665666189d0ef4e467d81aec114766c80afd8560d64918ec3e3c44.jpg)
 
 Richard Garfield: "Whether or not [Ivory Tower](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Tower) was too powerful, it led to very long games, especially if two people who thought it was powerful played one another. I don't *think* it's too powerful today, but in the days of broken card drawing and no play/draw rule, it was often pretty bad."
 
 ### Library of Alexandria
 
-![Library of Alexandria](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Library+of+Alexandria)
+![Library of Alexandria](https://i.ormos.uk/01/62/0162de25f51aa433d48779350b6a58f6c2c4863d34e442cd4608d6659966e2a1.jpg)
 
 Richard Garfield: "More broken card drawing. Even more powerful before play/draw."
 
@@ -229,7 +229,7 @@ Skaff Elias: "It prevented a creature from attacking; it was much [Icy Manipulat
 
 ### Mind Twist
 
-![Mind Twist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Twist)
+![Mind Twist](https://i.ormos.uk/9e/a4/9ea4a4c9abf62539ca12bfdf2d82e14101b682e5157b046ee8e8fb2e6b80b039.jpg)
 
 Richard Garfield: "Discard has long been hated—especially random discard. This was pretty effective discard also."
 
@@ -237,33 +237,33 @@ Skaff Elias: "It was essentially card advantage that was too good—but destroyi
 
 ### Mirror Universe
 
-![Mirror Universe](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirror+Universe)
+![Mirror Universe](https://i.ormos.uk/c3/2f/c32fac9f16d577feede3b4a41c195c60df22c591574125109a17b4eba7b5954a.jpg)
 
 Skaff Elias: "It had the effect of delaying some game initially, but eventually—once the timing rules were written—it could kill your opponent. Additionally, it provided defense as well against 'normal' decks. When printed, it wasn't intended to be able to kill. Once that became a possibility, it became the kill of choice for many good decks, and so it was restricted."
 
 ### Mishra's Workshop
 
-![Mishra's Workshop](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s+Workshop)
+![Mishra's Workshop](https://i.ormos.uk/e4/6b/e46bccbb2f30b3ecedfec08d491c4e3d398da04d0f7a7f761eb8b508f99c0bc2.jpg)
 
 Skaff Elias: "Fast mana—too fast, though lower on the list of broken mana than most."
 
 ### Mox Emerald/Jet/Pearl/Ruby/Sapphire
 
-![Mox Emerald](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox+Emerald)
+![Mox Emerald](https://i.ormos.uk/9c/c5/9cc5b8bf5e6df10732741413848ef039dba492446fa7900e9dd14aa1fca4cd2b.jpg)
 
-![Mox Jet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox+Jet)
+![Mox Jet](https://i.ormos.uk/ce/de/cede6b6b18d5b3d952f2a76e4ccff4186aaf69ffb4b0ed4de8cfa5d4eb66be05.jpg)
 
 ![Mox Pearl](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox+Pearl)
 
-![Mox Ruby](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox+Ruby)
+![Mox Ruby](https://i.ormos.uk/bf/83/bf83c5f3e5928ea03e55c3a1292e773d5dc6c7abf715eaef9aaee087789a2d92.jpg)
 
-![Mox Sapphire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox+Sapphire)
+![Mox Sapphire](https://i.ormos.uk/59/e8/59e8f57ef452b6c40abba65b95d642ac03ab028856de11da85af3e2ebd6a3f98.jpg)
 
 Richard Garfield: "Fast mana was largely responsible for the first-turn kills that could have a regular place in any serious game."
 
 ### Recall
 
-![Recall](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recall)
+![Recall](https://i.ormos.uk/d5/b5/d5b52164665f7ee6ae868531349d40ef8c12da62659525ef7354119e099f88cb.jpg)
 
 Skaff Elias: "Same as [Copy Artifact](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copy+Artifact), essentially—it was but on the list to avoid there being ways to get around restrictions."
 
@@ -275,7 +275,7 @@ Richard Garfield: "This one probably seemed worse than it is, because it was reg
 
 ### Sol Ring
 
-![Sol Ring](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol+Ring)
+![Sol Ring](https://i.ormos.uk/2c/a3/2ca3c596f792ffce9f75e8a7093aee227ca2370f7fb942bb42320427541a4439.jpg)
 
 Richard Garfield: "More fast mana. This is the weakest of the Moxes and the Lotus."
 
@@ -287,7 +287,7 @@ Skaff Elias: "This probably should never have been on the list!"
 
 ### Timetwister
 
-![Timetwister](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timetwister)
+![Timetwister](https://i.ormos.uk/ef/fe/effef5704451cac3ff6495e46c53f454ed95f1170c5dd6d2ac13126407a12a10.jpg)
 
 Richard Garfield: "More broken card drawing."
 
@@ -299,13 +299,13 @@ Richard Garfield: "Another one of the severely broken blue cards."
 
 ### Underworld Dreams
 
-![Underworld Dreams](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underworld+Dreams)
+![Underworld Dreams](https://i.ormos.uk/17/e0/17e044abfe126eaeb822fe05267cc561836c8ee19d627a3f012fe0190c9979b8.jpg)
 
 Skaff Elias: "Semi-broken with all the card-drawing around like Wheel of Fortune and Timetwister. It probably didn't need to be on the list."
 
 ### Wheel of Fortune
 
-![Wheel of Fortune](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wheel+of+Fortune)
+![Wheel of Fortune](https://i.ormos.uk/33/5f/335fe513eff96c303cb1b9aeb9992865f418fe4d9abb91b654f3381226a80cd9.jpg)
 
 Richard Garfield: "Some red broken card drawing."
 
@@ -321,13 +321,13 @@ Skaff Elias: "The original makers of the list basically didn't like the idea tha
 
 ### Shahrazad
 
-![Shahrazad](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shahrazad)
+![Shahrazad](https://i.ormos.uk/fc/c5/fcc53b2a7ea693875de1d3f3329d034e4c3dc205011d70df43ef39896fac59b4.jpg)
 
 Skaff Elias: "The first card put on the list purely for time concerns. Basically people were afraid it had the ability to make rounds virtually all time out."
 
 ### Time Vault
 
-![Time Vault](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Vault)
+![Time Vault](https://i.ormos.uk/f3/54/f354f4d5df286d9ca8ac47772ba870c971f89bcf318daefe54443c830a50fb51.jpg)
 
 Skaff Elias: "This card was put on because it could be used to generate an 'infinite loop' for victory. There was a combination of power considerations but also rules considerations. The card was eventually errataed to solve the loop problems, and then taken off the list."
 

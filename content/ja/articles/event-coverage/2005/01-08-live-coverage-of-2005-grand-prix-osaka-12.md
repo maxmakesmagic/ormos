@@ -44,7 +44,7 @@ archive_source:
   sha256: d0dac887a41e9664466098d7c84db7c439fc9a7b1d64dc515d9e9092e3662bad
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat14_1.jpg)*ASAYAN*
+![](https://i.ormos.uk/32/dd/32dd77fd9cf0692d24c3185f35179fef80f4fb4b76ec7443d6d514cc68c12a61.jpg)*ASAYAN*
 
 **Hanatakkadaka**  
  Player A : 藤田　修  
@@ -72,7 +72,7 @@ render_recovery: []
 
 **C 卓、東野 vs. 高桑**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat14_2.jpg)*Hanatakkadaka*
+![](https://i.ormos.uk/ba/d0/bad0c264900ec8761a6f2b4232a8c85eeb7c870af93bc7bd44a33ad1c27f2f47.jpg)*Hanatakkadaka*
 
 　先手を取った高桑が《献身的な家来/[Devoted Retainer](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Retainer)》、《苦痛の神/[Pain Kami](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pain+Kami)》、《狐の刃遣い/[Kitsune Blademaster](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Blademaster)》と並べて攻撃を始める所へ、東野は《目覚めの悪夢/[Waking Nightmare](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waking+Nightmare)》を 2 連打して高桑の手札を一気に 0 とする。
 

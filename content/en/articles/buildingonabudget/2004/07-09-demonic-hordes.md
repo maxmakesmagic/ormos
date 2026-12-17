@@ -164,7 +164,7 @@ There are a lot of life gain cards in the deck between [Vicious Hunger](https://
 
 ### Adding Money to the Deck
 
-![Solemn Simulacrum](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn+Simulacrum)*Not exactly demonic looking, but he does the job.*
+![Solemn Simulacrum](https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg)*Not exactly demonic looking, but he does the job.*
 
 The best card to add to this deck is likely [Solemn Simulacrum](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum). This guy helps you stabilize the board a little while getting more land into play to cast your expensive demons. [Wayfarer's Bauble](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble) would also be a good add once *Fifth Dawn* becomes legal online (this Monday!) and it's a common, so you won't be taking any pain there. In the current format there isn't much more you can do with Demons, but if you are playing with paper cards there are lots of cool demon cards from the past you can try out. I really like [Demonic Hordes](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Hordes) and [Demonic Tutor](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor). In general, I only build decks for current formats, but it would be fun to surprise your friends with a bunch of old school demons now and again.
 

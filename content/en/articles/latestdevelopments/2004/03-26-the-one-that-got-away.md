@@ -99,7 +99,7 @@ Instead, I'll try to talk about the development of cycling cards in some sort of
 
 I *was* playing in the FFL back then, and I remember our metagame vaguely for *7E*/*Odyssey* block/”Manny” (“Manny” was the codename for *Onslaught*.) Mono-black Control and Madness were the big decks from the previous block, and tribal
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af7_picmain_en.jpg)  
+![](https://i.ormos.uk/09/a9/09a99f9664a021c24ba895877bbef0f89a793032e24c88799ee3c36d5e72a099.jpg)  
 *Invitational winners Jon Finkel and Kai Budde, PT Chicago '03*
 
 decks were showing up using Manny cards. Beasts with [Contested Cliffs](https://web.archive.org/web/20040326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+Cliffs) and [Ravenous Baloth](https://web.archive.org/web/20040326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Baloth) were good. Goblins were decent; elves were decent. And Wizards were a real powerhouse.

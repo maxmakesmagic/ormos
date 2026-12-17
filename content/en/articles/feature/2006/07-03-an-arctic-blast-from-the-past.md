@@ -132,7 +132,7 @@ The more common version is known a “flight”. Flights have a fixed number of 
 
 If straight sealed deck is not your thing, there should be several other formats for you to explore with *Coldsnap*. Since PTQs will be featuring *Coldsnap* for the Top 8 drafts starting next weekend, this could be a perfect opportunity to get the jump on the competition. If you are looking to play with some friends, there should be 3-player team tournaments with 10 booster packs being given to each team. Teams will then build three 40-card minimum decks and try to win two out of three matches against competing teams. This is always a fun format, because even if you lose a round there is still a chance your two teammates can bail you out.
 
-![](http://media.wizards.com/legacy/sideboard/images/pthon06/blog_bdmosyp.jpg)
+![](https://i.ormos.uk/2b/fd/2bfdf5e7eb2b5ec968c66100edf9090e6f983e0b2e65b40dae2bcc06254f872a.jpg)
 
 Two-Headed Giant is an increasingly popular team format and should be on the schedule for most organizers. As always, this is the ideal format if you have a potential teammate who is just learning the Magical ropes. Since one player ultimately makes all the decisions for the two heads, you can guide a newer player through the finer points of the game.
 
@@ -144,7 +144,7 @@ Remember that you can count alternative mana sources – elves, signets, talisma
 
 Remember that combat tricks can often be the same as removal. Here is an uncommon combat trick that you might open [at the event this weekend](https://web.archive.org/web/20060703000000/http://archive.wizards.com/Default.asp?x=mtgcom/prerelease/coldsnap) and should keep in mind against opposing green mages as well.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/344_l83uau7ktfgnrxr7.jpg)
+![](https://i.ormos.uk/5e/3c/5e3ccc989086e3a4167f43917519bd1f1e0e23bb2b3f6b225cab55cc088bf161.jpg)
 
 This card reminds me of the morph dilemma from *Onslaught* – do I block or not? While there is traditionally value to blocking a creature and drawing out an opponent's trick, that may not the case here if your opponent has 2GG open. For example, if a 1/1 comes over and you block with a 4/4, your opponent could Resize his creature, making it 4/4 and trading with your beefy blocker. But then he can use the remaining 1G to get his Resize back too. So, once that Resize is in the graveyard some of the trick may be finding opportunities to kill off an opposing creature while the opponent doesn't have the mana to get the recover spell back. If so, trying to control when recover spells get to the graveyard in the first place could be an important skill when playing with the new set. If you can catch an opponent tapped out with this spell in the graveyard, you can force it to be removed from the game.
 

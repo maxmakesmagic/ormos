@@ -55,7 +55,7 @@ While Osyp Lebedowicz held court for a crowd of spectators in the front of the f
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/R2_Dougherty_Fujita.jpg)*Osamu Fujita serves, but Rob Dougherty volleys.*Fujita won the roll and opened with a [Treetop Village](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village), following up with a Wren’s Run Vanquisher, revealing Imperious Perfect waiting in the wings. Dougherty had [Tattermunge Maniac](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattermunge+Maniac) and an [Incinerate](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) for the blocker off Mutavault. When Fujita spent his third turn playing [Gaea’s Anthem](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%E2%80%99s+Anthem), Dougherty played a second Mutavault and brought the beats, leaving Fujita at 14. He dropped a Fanatic and ended his turn.
+![](https://i.ormos.uk/75/05/7505c2ee4ed9353bd0cce7c911dc24dd2d649d87f2b7ae3fd3804600bbc01ab3.jpg)*Osamu Fujita serves, but Rob Dougherty volleys.*Fujita won the roll and opened with a [Treetop Village](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village), following up with a Wren’s Run Vanquisher, revealing Imperious Perfect waiting in the wings. Dougherty had [Tattermunge Maniac](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattermunge+Maniac) and an [Incinerate](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) for the blocker off Mutavault. When Fujita spent his third turn playing [Gaea’s Anthem](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%E2%80%99s+Anthem), Dougherty played a second Mutavault and brought the beats, leaving Fujita at 14. He dropped a Fanatic and ended his turn.
 
 Fujita untapped and threw down the Perfect and a Boreal Druid, both 3/3s. Unfortunately for him, Dougherty had a handful of gas. Shard Volley (sacrificing one Mutavault) and Tarfire off [Grove of the Burnwillows](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows) cleared the path for 3 more damage. Fujita played his fifth land but had no spell to play.
 
@@ -75,7 +75,7 @@ Fujita untapped, drew, and shrugged his shoulders. Dougherty having drawn no thi
 
  
 
-![Kavu Predator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kavu+Predator)
+![Kavu Predator](https://i.ormos.uk/6f/bc/6fbc43958b8863034fe07c84c016e8ec209aa73fbd8489139bd0a065fb7ae2ca.jpg)
 
 After the match, Dougherty joked about his choice of red-green aggro. "A few months ago, I had the time to test standard pretty seriously on **Magic Online**. Unfortunately, things went a little crazy all at once, what with the store, my game design company, running events, and three kids (with a fourth on the way). So I decided to play something I knew how to handle."
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Coming out of the draft rounds, both Aaron Nicoll and Wilfy Horig were sitting on top of the standings each with 5-1 in draft, and 3-0 in constructed. Horig's Vampire deck stumbled in Game 1, missing a pair of land drops before drawing into lands than entered the battlefield tapped. This gave Nicoll's three-color [Splinter Twin](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck room to set up the kill, by using [Birthing Pod](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) to fetch out [Deceiver Exarch](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), and then [Urabrask the Hidden](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urabrask+the+Hidden), letting the Splinter'd Exarch copies attack immediately.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/02_r10_nicoll_horig.jpg"></div>&#10;&#10;			<div><i>Aaron Nicoll takes Game 1 from Wilfy Horig.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/5e/da/5edad44141a16a16a0a5349c582a11c02117ac0633b1b45f8ef9e1e76e299cbf.jpg"></div>&#10;&#10;			<div><i>Aaron Nicoll takes Game 1 from Wilfy Horig.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

@@ -104,7 +104,7 @@ Station Palais Royal
 **Time:** 1900 - 2200 (7 p.m. - 10 p.m.)  
 **Location:** Carrousel du Louvre
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/994.jpg) NOTE: There will be a mandatory flag ceremony rehearsal for all National Champions at 2100 (9 p.m.).
+![](https://i.ormos.uk/e4/0e/e40ed817897b71f9ef948d762f6bf9df10a71140976abf37056bfe12666a8a9e.jpg) NOTE: There will be a mandatory flag ceremony rehearsal for all National Champions at 2100 (9 p.m.).
 
 Players must have a signed waiver and consent form to compete at the 2006 World Championships. Forms can be downloaded at [www.wizards.com/protour](https://web.archive.org/web/20070320000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite. Minors must have a parent or guardian’s signature on these forms.
 
@@ -161,7 +161,7 @@ The following artists are scheduled to be at the 2006 World Championships. [Clic
 
 ### Hall Attractions
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/mori_trophy.jpg)*Who will hoist the 2006 World Champion trophy?*
+![](https://i.ormos.uk/07/99/0799c9648db4f0859b17ff26d280b823eb68a39afb7d57a898337dd59b6f336d.jpg)*Who will hoist the 2006 World Champion trophy?*
 
 Want to see how you fare against the makers of **Magic**? Come to the **gunslinging area** and test your skills against members of Wizards of the Coast's R&D department -- with prizes awarded when you win!
 

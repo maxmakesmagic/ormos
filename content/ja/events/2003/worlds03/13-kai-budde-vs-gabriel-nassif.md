@@ -213,7 +213,7 @@ render_recovery:
   - Diabolic Edict
   occurrences: 2
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a754.jpg)　マスターズ最後の舞台となった横浜では、オリジナル風味のエンチャントレスデッキを使用し準優勝している Nassif。先のヨーロッパ選手権でも白黒の命令デッキを作成し見事 Top 8 に入賞している。  
+![](https://i.ormos.uk/23/83/23838ae5525b2c277fd98644a73a03d2ddfaedaa7ec079b70bd1d2fd57258ed0.jpg)　マスターズ最後の舞台となった横浜では、オリジナル風味のエンチャントレスデッキを使用し準優勝している Nassif。先のヨーロッパ選手権でも白黒の命令デッキを作成し見事 Top 8 に入賞している。  
  　Kai は、説明いいっすね。
 
 **Game 1**
@@ -224,7 +224,7 @@ render_recovery:
 
 　Nassif が二体目の《ナントゥーコの影/Nantuko Shade》を召還したところで Kai が動き出す。ターン終了時に《納墓/Entomb》を使用し、落としたのは、《のたうつウンパス/Thrashing Wumpus》。それがすぐさま《死体発掘/Exhume》で出現すると、二体並んだ《ナントゥーコの影/Nantuko Shade》を一気にその呪われた爪で蹂躙する。
 
-![](http://www.wizards.com/sideboard/images/worlds03/a760.jpg)
+![](https://i.ormos.uk/c4/7e/c47e660d1ceba3f8d68de03396c6fad8093c84bc86c60c59cff1777ba86c0872.jpg)
 
 　こうなると Nassif は苦しい。元々のクリーチャーサイズの線が細く、更には唯一手札に残った太いクリーチャーは《ファイレクシアの抹殺者/Phyrexian Negator》。とても出せる状況では無い。なんとか《呪われた巻物/Cursed Scroll》で《不可思議/Wonder》を殺し《腐れ肺の再生術師/Rotlung Reanimator》での攻撃を行う。
 
@@ -244,7 +244,7 @@ render_recovery:
 
 　マリガンした Kai が《陰謀団式療法/Cabal Therapy》を使用する。宣言は《強迫/Duress》。しかし、明かされた手札は Kai にとって最悪ともいえるものだった。
 
-![](http://www.wizards.com/sideboard/images/worlds03/a762.jpg)　《陰謀団式療法/Cabal Therapy》《萎縮した卑劣漢/Withered Wretch》《催眠の悪鬼/Mesmeric Fiend》  
+![](https://i.ormos.uk/ac/88/ac88b96f72622751512de683159af242c5a85c2e6d8fce8bcd5ea6b590cd59f8.jpg)　《陰謀団式療法/Cabal Therapy》《萎縮した卑劣漢/Withered Wretch》《催眠の悪鬼/Mesmeric Fiend》  
  　  
  　捨てるわ墓地掃除するわ。リアニにとって最悪のハンドだ。更に今度は Nassif が宣言する番だ。だが指定してカードは Kai の手札には無く、見えたものは
 

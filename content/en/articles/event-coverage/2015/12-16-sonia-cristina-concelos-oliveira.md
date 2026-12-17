@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/SoniaOliveira.JPG)
+![](https://i.ormos.uk/ef/f2/eff23b5d5eb9239912accc1999195c84dbd2c6fd387f935aa69048dfbf557aa0.jpg)
 
 Magic is definitely a male-dominated activity, and the European Championship this year is no exception. However, Sonia Cristina Concelos Oliveira finished seventh in the Portuguese nationals to be the only female to make the cut. "This is a big tournament, and it's my first time here. I hope I did a good job," Sonia smiles.
 

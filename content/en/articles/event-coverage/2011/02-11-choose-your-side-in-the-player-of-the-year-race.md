@@ -56,31 +56,31 @@ All right, guys. Battle lines have been drawn. Tomorrow marks the start of a new
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/sadin2.jpg"></div>&#10;&#10;			<div><i>Steve Sadin: 'I'm on Team Brad. I promised him my undying love, and I never break a promise.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/5f/17/5f17af4b21b9c016ce293334da9504b1635def7c7edbdd6fd01ce5ec0e759124.jpg"></div>&#10;&#10;			<div><i>Steve Sadin: 'I'm on Team Brad. I promised him my undying love, and I never break a promise.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/black.jpg"></div>&#10;&#10;			<div><i>Sam Black: 'I'm on Team Brad. I'm from the US. And he stayed at my house once.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a7/24/a7242244ae6fa9d45180c2e6a603f404198f0d9e03e08ea95641204de2a2a50b.jpg"></div>&#10;&#10;			<div><i>Sam Black: 'I'm on Team Brad. I'm from the US. And he stayed at my house once.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/cory.jpg"></div>&#10;&#10;			<div><i>Cory Baumeister-Nelson: 'I'm on Team Guillaume. He invited me to be one of the six friends who get courtside seats!'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/26/1d/261d185300eda44ea9ec0acb739683ad9ca8a6502f0c4641941e7e6bd7b2509c.jpg"></div>&#10;&#10;			<div><i>Cory Baumeister-Nelson: 'I'm on Team Guillaume. He invited me to be one of the six friends who get courtside seats!'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/lybaert.jpg"></div>&#10;&#10;			<div><i>Marijn Lybaert: 'I'm on Team Guillaume. He's European! We've got to stick together!'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/85/25/8525c0cdd713b38f37ff846539a6be44863656580be21df24412f524add00f50.jpg"></div>&#10;&#10;			<div><i>Marijn Lybaert: 'I'm on Team Guillaume. He's European! We've got to stick together!'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/fabiano.jpg"></div>&#10;&#10;			<div><i>Gerard Fabiano: 'I'm on Team Guillaume. I know him from back in the day, before he could win. That, and we were on ggslive together!'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/45/73/457361d0005445480a5b3581ca4f7527399e8576cd4ad25b47e9e6ab4831cf68.jpg"></div>&#10;&#10;			<div><i>Gerard Fabiano: 'I'm on Team Guillaume. I know him from back in the day, before he could win. That, and we were on ggslive together!'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/medevoort.jpg"></div>&#10;&#10;			<div><i>Robert van Medevoort: 'I'm joining team Brad. ChannelFireball.com's got more support.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/8d/87/8d874053dd455a0cefe80b4da2eb48b346f08f77f7f6adabfea852fe9a37bc4d.jpg"></div>&#10;&#10;			<div><i>Robert van Medevoort: 'I'm joining team Brad. ChannelFireball.com's got more support.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/elscott.jpg"></div>&#10;&#10;			<div><i>Garvas Elscott, MTGOPD: 'Team Brad. Brad's had a more consistent year. Guillaume is a better closer, but making as many Top 8s as Brad has is more impressive to me. If Guillaume thinks he's going to win this one, he's ... Bradly mistaken.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/e8/25/e825cff4c3733600e893daf3341227dbc65bd43fb1afe11215535467a50760d5.jpg"></div>&#10;&#10;			<div><i>Garvas Elscott, MTGOPD: 'Team Brad. Brad's had a more consistent year. Guillaume is a better closer, but making as many Top 8s as Brad has is more impressive to me. If Guillaume thinks he's going to win this one, he's ... Bradly mistaken.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mark Wraith*
 
-Raphael is well-known internationally, especially for his two Pro Tour Top 8s, one at Chicago 1999, and one at Worlds 1998. Gilles is les known, but he has some good performances in Grand Prix this year, and he used to be a highly-rated chess player before concentrating on Magic. They were both on 4-0, so this match was already a very important one for the final standings.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/948.jpg)
+Raphael is well-known internationally, especially for his two Pro Tour Top 8s, one at Chicago 1999, and one at Worlds 1998. Gilles is les known, but he has some good performances in Grand Prix this year, and he used to be a highly-rated chess player before concentrating on Magic. They were both on 4-0, so this match was already a very important one for the final standings.![](https://i.ormos.uk/90/97/9097222587ebe4d90d0431a576ae5a47b3b54a6a916d5fd386ce42f060864386.jpg)
 
 Gilles started but was unable to play anything on his first three turns, while Raphael played a Nomadic Elf on his second turn and started to attack with it. Blery drew a Mountain on his fifth turn, which allowed him to cast a Kavu Runner. Levy didn't have a Mountain but he could use his Nomadic Elf to produce the red mana necessary for Flametongue Kavu, once again clearing Gilles' side of the board. 
 

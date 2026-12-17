@@ -693,7 +693,7 @@ render_recovery:
   - Viridian Acolyte
   occurrences: 1
 ---
-![Ben peers down at his deck with the Eye of the Tiger](http://www.wizards.com/sideboard/images/gpoak04/stark1.jpg)
+![Ben peers down at his deck with the Eye of the Tiger](https://i.ormos.uk/e8/31/e831c95f1de0b462c8b482591c1352718c28314ad97841573d3efef8a3dd63b7.jpg)
 
 Ben Stark has not lost a match on Day One of a Grand Prix since *Mirrodin* was released. Without so much as seeing the cards since the Prerelease, prior to arriving at Grand Prix: Kansas City, he rolled off eight straight wins on Day One. He went on to parlay that performance into a Top 8 finish. He proved himself equally adept at Constructed when he mirrored his Kansas City feat with a 7-0 run on Day One and another Top 8. Granted he had three byes each time but that should take nothing away from the young man who is coming to be regarded as one of the elite American players.
 
@@ -719,7 +719,7 @@ With the removal of an Arcbound Lancer Ben sighed as he surveyed what was lookin
 
 Ben made a point of showing off one of his pet cards, the Slith Predator. "One of the main reasons I didn't run the splash is this little beater. He is a personal fave of mine. I want him to come down on turn two. I am happy if he trades with a Myr and I am happy if they have no turn two play." He also cited the green hungry Tangle Golem and the triple green Plated Slagwurm as reasons for sticking to two colors.
 
-![Decisions, decisions.](http://www.wizards.com/sideboard/images/gpoak04/stark2.jpg)
+![Decisions, decisions.](https://i.ormos.uk/3c/b7/3cb7211fcbf7bff5a85121f2df86f5069c009ff2a20ac12bfca2040d2d5adc10.jpg)
 
 As he looked over his decklist one final time he contemplated the Eater of Days again and quickly put it back in his sideboard. "I wish it was less risky. I don't know what situation I might want to side it in. Even a deck with no artifact removal like blue-black could still have bounce."
 

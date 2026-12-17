@@ -277,7 +277,7 @@ render_recovery:
   - Seton's Desire
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a943.jpg)　新婚の Rob Dougherty、モリカツ、Gary Wise ...とそれなりに濃い Draft Pod からの Feature Match となった。森に Draft したデッキの感想を求めたところ、それを要約すると*「オレのデッキ、マジゴッド」*ということになる。相変わらず微笑ましい強気っぷりだが、確かに、2 体の《野生の雑種犬/Wild Mongrel》と豪華 4 枚の《象の待ち伏せ/Elephant Ambush》にはじまる優秀な赤緑ビートダウンデッキで、除去も厚い。  
+![](https://i.ormos.uk/d2/09/d2091609726fc1deda0a844a9bde2a581266e78f56aff0caf34e64a6d52c07a0.jpg)　新婚の Rob Dougherty、モリカツ、Gary Wise ...とそれなりに濃い Draft Pod からの Feature Match となった。森に Draft したデッキの感想を求めたところ、それを要約すると*「オレのデッキ、マジゴッド」*ということになる。相変わらず微笑ましい強気っぷりだが、確かに、2 体の《野生の雑種犬/Wild Mongrel》と豪華 4 枚の《象の待ち伏せ/Elephant Ambush》にはじまる優秀な赤緑ビートダウンデッキで、除去も厚い。  
  　対する Wise は青黒ベースにタッチ赤（...含む《ピット・ファイター、カマール/Kamahl, Pit Fighter》）というカードパワーでは申し分のなさそうなコントロールデッキ。Gary Wise はコラム"Wise Word" などでおなじみの「マジック界のご意見番」であり、各エキスパンションのリミテッド分析記事にも定評がある。*「個人的にカツはお気に入り」*とのことで*、「そろそろまじめに Top 入りしてもおかしくない・・・」*と大絶賛していたりするほどだ。  
  　ただし、*「ここで負けちゃうだろうから今回は無理かもね（笑）」*と、Gary 節は今日も絶好調だ。
 
@@ -298,7 +298,7 @@ render_recovery:
  　  
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a944.jpg)
+![](https://i.ormos.uk/21/99/2199c5a176a6bc6c3026bf8cf1277dd0d36a5834ebaaab65837449ed11d71322.jpg)
 
 　またしても後手をとった Wise を前に、森は《モスファイアの卵》経由の《狂犬》からスタート。Wise の《セファリッドの仲介人/Cephalid Broker》召喚にあわせて《象の待ち伏せ》で応戦し、もちろん、返すメインステップで《仲介人》も即座に《集中砲火/Flame Burst》。赤緑の命綱であるテンポをガッチリとキープしてみせた。
 
@@ -318,7 +318,7 @@ Gary Wise 1-1
 　そして、ここからは Wise と森とで綱引きとなる。  
  　そう、1:1 でのリソース交換が淡々と行われるのだ。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a945.jpg)
+![](https://i.ormos.uk/1a/8d/1a8df3453bc1dce1be5832fb7a4c669581dd422a4f8b570fb47b88e48fe34f78.jpg)
 
 　森が　《ミノタウルスの探検者/Minotaur Explorer》でようやくビートダウンを開始したかと思えば、Wise も負けじと《セファリッドの仲介人/Cephalid Broker》。森はこれを即《癇しゃく/Fiery Temper》してみせたのだが、《探索者》も《魂の災い魔/Soul Scourge》と相打ちにとられてしまう。
 

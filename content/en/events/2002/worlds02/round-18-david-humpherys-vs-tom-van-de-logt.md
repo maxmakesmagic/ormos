@@ -351,7 +351,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a714.jpg)
+![](https://i.ormos.uk/e4/9c/e49c6870a1a461337386b3840e3557747e469f1d41b683db82f8ca5f9b511e97.jpg)
 
 Dave Humpherys recently finished his PhD in Molecular Biology at MIT and then took off on an 80-day trip around the world to celebrate. His thesis topic was cloning – a topic that has been jokingly used to explain the performance of Tom van de Logt. Van de Logt has been unbeatable during the summer season, with three Dutch national titles, two Euros Top 8's, and two Worlds Top 8's. He's the defending World Champion and he needed just one more win to put up his third consecutive Worlds Top 8. However, sometime in late August he heads back to the Netherlands and retires to his cryogenic chamber while his clone plays out the remainder of the Pro Tour season. Van de Logt's clone isn't nearly as good at Magic, failing to even make day 2 in most events.
 
@@ -367,7 +367,7 @@ Humpherys had another slow draw in game 2 – he couldn't muster his first threa
 
 David Humpherys has always been one of Magic's most talented players, but his game does have one flaw: he just isn't capable of playing quickly. Tom van de Logt is every bit as meticulous and deliberate as Humpherys so even with a Top 8 berth guaranteed to the winner and a draw hurting them both, there was no guarantee they would finish.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a715.jpg)
+![](https://i.ormos.uk/ed/de/eddeb580b887747e9b4a764d549de77be684c737d03a03b24a4b49ff089ccbb8.jpg)
 
 Van de Logt Butchered two of Humpherys' creatures, but neither the Butchers of van de Logt's Nantuko Shade could do anything about Phantom Centaur. The fact that he would get two creatures back if van de Logt was to Mutilate allowed Humpherys to play out a steady stream of Edict food. His Mongrels not only defended the Centaur from Chainer's Edict, but they also prevented those Butchers from attacking. Humpherys waited impatiently while van de Logt tried to figure out what to do about that Centaur and time ticked away. Van de Logt played Diabolic Tutor and couldn't find anything better than Mutilate. Because of those Butchers, Mutilate just wasn't good enough and van de Logt extended his hand, congratulating Humpherys. Score one for Phantom Centaur and score one for 30-something intellectuals everywhere.
 

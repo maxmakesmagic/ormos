@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a986.jpg)*Dave Humpherys vs. Kamiel Cornelissen*
+![](https://i.ormos.uk/93/21/93212bf6b5eee96fdb2d050baf5cc42866ee6da1c7f360cb0a9293c840321e22.jpg)*Dave Humpherys vs. Kamiel Cornelissen*
 
 This round Kamiel "The Glacier" Cornelissen found himself paired up against Dave "The Hump" Humpherys. Cornelissen recently had his streak of Pro Tour Top 16's broken when he finished in the Top 32 at New Orleans. When that's the low-point in your career, you know you're doing something right. Coincidentally, Humpherys Top 4'd at New Orleans, adding to his impressive resume. Both are playing blue-black control decks featuring Psychatog, but Cornelissen's is more Psychatog-oriented. Also, both are known for their deliberate pace of play, ensuring that this match would be the last to finish.
 
@@ -65,7 +65,7 @@ Cornelissen desperately tried another Fact or Fiction, but Humpherys was having 
 
 Humpherys untapped and dropped Cornelissen to one, losing his Finkel. Then he ran the endless possibilities in his head. Minutes later, he emerged from the think tank, cast Upheaval with enough mana floating to make a Psychatog. Cornelissen scooped.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a903.jpg)*Kamiel Cornelissen*
+![](https://i.ormos.uk/5a/e5/5ae58b7f08982a925597f7d44205183076a26fb45f3ff5d5d0d48f259e1c5ae7.jpg)*Kamiel Cornelissen*
 
 Cornelissen chose to draw again in Game 2, and was again under early pressure from Nightscape Familiar. Humpherys Duressed on turn three, seeing two counters, Duress, Innocent Blood and three land. He chose to get rid of the Blood. His Psychatog drew a counter.
 
@@ -77,7 +77,7 @@ But now Humpherys was stripped of action, and Cornelissen Coliseumed into Opt, i
 
 The game stalemated for a few turns. At the end of Humpherys's turn, Peek showed that he had drawn two Repulses and Lobotomy. Fact or Fiction gave Cornelissen Peek, Duress and a land over a second Psychatog and a land. Repulse put the Psychatog back, and gave Humpherys Fact or Fiction. He cast it, and presented Counterspell, Nightscape Familiar, Recoil and two land, with two land untapped itself. He ended up scoring the Familiar and Recoil.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a902.jpg)*Dave Humpherys*
+![](https://i.ormos.uk/84/17/8417dfbe1eb39bc6611d4696104a120852d320510afa7b6669b0677e9f101092.jpg)*Dave Humpherys*
 
 The zaniness of that endstep was kept in check by the players' play speeds. Cornelissen untapped and Duressed away Lobotomy, then played his Psychatog. Humpherys played his Familiar, and tried Recoil and Repulse, drawing Gainsay and Counterspell. That let him resolve Fact or Fiction, and get Finkel and three lands over Gainsay.
 

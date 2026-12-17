@@ -46,7 +46,7 @@ render_recovery: []
 ---
 It's Pro Tour Sunday again and a star-studded Top 8 is lined up to battle for the $40,000 first prize. This clash features two of Europe's rising stars.
 
-![Damnation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)
+![Damnation](https://i.ormos.uk/08/8d/088d5b345d9733384d8a905759a5ccb37ad5c482ac122eec38e7a1c010bac470.jpg)
 
 Guillaume Wafo-Tapa has built up a solid reputation over the last year or so as a solid deck designer. Despite that, this is the first time the French player actually has played under the lights on Pro Tour Sunday. His opponent Paulo Carvalho is in his second Top 8 after a quarterfinal appearance at the World Championships last year.
 

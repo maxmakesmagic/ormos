@@ -98,4 +98,4 @@ Here's a large version of the final piece. The Bringer is clearly humanoid now, 
 
 And here's how you'll see the card in its final state, in booster packs of *Fifth Dawn*. 
 
-![Bringer of the Red Dawn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bringer+of+the+Red+Dawn)
+![Bringer of the Red Dawn](https://i.ormos.uk/14/5b/145b076a83f20ae785ff3174cf53a1fc39bae766eb3278c324ef0bc97089ac0a.jpg)

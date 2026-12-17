@@ -175,7 +175,7 @@ render_recovery:
 ---
 2002年プロツアー・サンディエゴ：ベスト８、グランプリベスト８　3回（優勝1回）の実績を持つカナダ有数の実力者である **Jeff Cunningham**と、昨年度世界選手権3位の小倉陵の対戦。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm5_1.jpg">&#10;      <i>世界選手権3位、地元愛知勢の小倉</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/cf/9f/cf9fa423c3eb14caa3d7d01306cc4da05805a09f26940f72cf25dfbb04d663a4.jpg">&#10;      <i>世界選手権3位、地元愛知勢の小倉</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 赤黒デッキの小倉に入っている、《溶岩の魂/Soul of Magma》と《霜投げ/Frostwielder》がJeffにとってのデッドカードとなるために、展開される前に空民や《伝承の語り部/Teller of Tales》、そして《明けの星、陽星/Yosei, the Morning Star》によって攻めきれるか？といったところ。
 
@@ -207,7 +207,7 @@ render_recovery:
 
 アタックしてきた《川の水神/River Kaijin》を《冒涜する者、夜目/Nighteyes the Desecrator》の能力で場に出した《溶岩の魂/Soul of Magma》でブロックして小倉残り13。そして小倉は土地を引いてセットし6マナ、そしてターンエンド。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm5_2.jpg">&#10;      <i>カナダのJeff Cunningham </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d4/6f/d46f55af588bb989ee43dbc166903bc00c86e78ba8a7a2fd00827565b0b166f9.jpg">&#10;      <i>カナダのJeff Cunningham </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 次ターンJeffがアタックした際に《忌まわしい笑い/Hideous Laughter》と《溶岩の魂/Soul of Magma》の能力で《伝承の語り部/Teller of Tales》を殺そうとするが、これを《祝福の息吹/Blessed Breath》できっちりと防がれてしまう。
 

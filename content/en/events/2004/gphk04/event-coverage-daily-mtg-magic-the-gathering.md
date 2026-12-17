@@ -743,7 +743,7 @@ render_recovery:
 ---
 ### Drafting with Ben Stark and Osamu Fujita
 
-![](http://www.wizards.com/sideboard/images/gphk04/dr1_1.jpg)
+![](https://i.ormos.uk/04/54/0454c2fb8320f3f8f5ecab8aad26e53e4ac2af100379d03041106cbe1f22124c.jpg)
 
 As all of the players slowly drizzled in on Sunday morning there was one constant subject of conversation in an array of languages. Table number four had the tournament abuzz. There were seven players with a Pro Tour Top 8 to their credit drafting at the table and a total of ten Top 8 appearances among them.
 
@@ -757,7 +757,7 @@ Osamu's pack was considerably better. Not only did his pack have the common run 
 
 Stark took the full allotment of time going back and forth between Somber Hoverguard and Shatter and ended up taking the removal spell. The pack Osamu was contending with during that time had a Scimitar and a Skyhunter Cub near the front of a pack that also included a Fangren Hunter. He took a Krark-Clan Grunt form the next pack while Ben was taking the Fangren Hunter as a clear sign that he was going to be the green drafter at the table.
 
-![](http://www.wizards.com/sideboard/images/gphk04/dr1_2.jpg)
+![](https://i.ormos.uk/b3/48/b348863c27927f49115ff533904ea01f8458f3abb4bad0a483011e2c7cec5c3f.jpg)
 
 The first packs played out with Osamu settling into a red-white equipment deck. He picked up a second Scimitar and various and sundry Myr but nothing terribly exciting for the rest of the pack. Meanwhile Ben was shaping up to green-blue. He received a fairly late Predator's Strike as well as a Seat of the Synod and Frogmite. He was definitely looking green-blue but the Shatter left him open to other possibilities.
 
@@ -767,7 +767,7 @@ While Ben was taking the Triskelion Osamu happily took a Skyhunter Cub from the 
 
 Neither player seemed happy with their cards. Ben was green and the consensus among the pros seems to be that green is not the color that you want to be drafting. He had good cards--three Fangren Hunters and a pair of Predator's Strikes but he had almost zero acceleration for his fatties.
 
-![](http://www.wizards.com/sideboard/images/gphk04/dr1_3.jpg)
+![](https://i.ormos.uk/ce/8e/ce8e64f4ce90b431895229b014dd6fa9d89de0e7a019d4ea1f341ae8fc8d13bc.jpg)
 
 Osamu's deck was also solid if not spectacular and the Japanese player seemed to be chastising himself over one of the picks earlier in the draft. When he opened his Darksteel pack the only card he could take was a Test of Faith and he did so without complaint. Ben went three for three in lousy opens and reluctantly took a Tangle Golem.
 
@@ -779,7 +779,7 @@ As Ben laid out the deck he found his mana curve was top-heavy. He had only one 
 
 Osamu confirmed that he regretted an early pick in the draft. He took a Leonin Scimitar over a Skyhunter Cub with his second pick. He shook his head regretfully. Other than that pick he felt that his deck was mostly limited by the cards he had seen. "I wanted the Auriok Glavemaster but there were none in the draft."
 
-![](http://www.wizards.com/sideboard/images/gphk04/dr1_4.jpg)
+![](https://i.ormos.uk/40/63/4063f002a2043d6e2aee8fb6de3c77e08c06802d2aa1bd02eb7249939b2ec3f0.jpg)
 
 His deck looked decent but was lacking removal. He had only Barbed Lightning and Goblin Archeologist as removal along with two Viridian Longbows. He had taken the Longbows very highly and was glad that he did, "Now if I can draw them early I should be okay."
 

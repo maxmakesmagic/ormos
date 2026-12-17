@@ -97,7 +97,7 @@ Now, let's examine the different ways direct damage can be used:
 
 1\. Damage Dealt by an Instant or Sorcery Directly to a Creature or Player. Color: Red
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20101115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20101115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
   
 
@@ -138,7 +138,7 @@ I don't mind green decks making use of artifacts to deal direct damage to creatu
 
 4\. Damage Dealt by an Instant or Sorcery Directly to Subset of Creatures on the Battlefield. Color: Red
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroclasm)](https://web.archive.org/web/20101115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
+[![](https://i.ormos.uk/9b/cb/9bcb04b532d753aafc1d5b00f41a573928525a1d61815b1d85944a78452ac273.jpg)](https://web.archive.org/web/20101115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
 
   
 
@@ -164,7 +164,7 @@ These effects are almost always red because black, the other color that tends to
 
 6\. Damage Dealt by a Repeatable Effect of a Permanent, Usually an Activated Ability. Color: Red
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prodigal+Pyromancer)](https://web.archive.org/web/20101115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Pyromancer)
+[![](https://i.ormos.uk/71/b3/71b3995e8dfe9edeacc4ee787fbcde8a0eb9d02447172566991de58967e8a024.jpg)](https://web.archive.org/web/20101115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Pyromancer)
 
   
 
@@ -201,7 +201,7 @@ While the repeatable ability tends to let you target either creatures or players
 
 8\. Damage Dealt by a Spell or Effect that then Gains the Controller of That Spell or Permanent an Equal Amount of Life. Color: Black, Red-White
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drain+Life)](https://web.archive.org/web/20101115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life)
+[![](https://i.ormos.uk/47/8a/478a1be5866db098b3f47b96fae06a4dbc4876c341009197759ab04d9c6c1a20.jpg)](https://web.archive.org/web/20101115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life)
 
   
 

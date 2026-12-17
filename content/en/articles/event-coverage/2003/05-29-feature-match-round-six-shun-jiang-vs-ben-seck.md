@@ -48,13 +48,13 @@ As the two players make their way to the feature match table they know exactly w
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat03/a977.jpg)
+![](https://i.ormos.uk/05/f3/05f382e71d5beed2581894e479630b18671945f04c98a048f10714efc6f2bc39.jpg)
 
 Seck gets the game underway with a Stonewood Invoker, which is met by a Battlefield Medic. Seck is trapped on two mana, but still manages to cast out another Invoker and a Wellwisher on consecutive turns. Shung summons a Cabal Archon and a turn later its heading into the redzone, backed up by a freshly summoned morph. Jiang flips over his morph of a Daru Healer at the end of the turn and Seck plays down Wirewood Herald. Jiang plays out Gluttenous Zombie and passes the turn, with Seck gaining 4 life. Seck plays down a morph and passes the turn back to Jiang who attacks with his Gluttonous Zombie and casts a Swooping Talon. Explosive Vegetation spells an end to the mana screw for Seck, while Jiang’s Talon provokes the morph and attacks with it and his Zombie killing it off. 
 
 Jiang casts a Vile Deacon and a Starlight Invoker and Seck removes the pesky Talon with Cruel Revival. Gluttonous Zombie attacks but with Seck gaining 4 life a turn from the Wellwisher its really on damage control. Seck plays out a Berserk Merlodont and passes the turn with Jiang activating his Invoker gaining some life of his own. When the next two turns end in almost identical circumstances Jiang offers an ID and Seck just laughs, Jiang replies “No seriously…. ID?”, but Seck declines and Jiang shrugs, simply casting Ward Sliver naming green.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat03/a975.jpg)
+![](https://i.ormos.uk/00/e7/00e7ef3146f003a47b3b985e4d13e5bbc1f0f48423cce0c09ed3661596ca5e33.jpg)
 
 The life gaining continues for a few more turns with both players dumping out creatures, but it’s a Timberwatch Elf from Seck that finally breaks the stalemate. Jiang now has to start forcing the issue and Vile Deacon attacks as a 9/9 but its chump blocked by Herald, getting Seck Wirewood Savage. Seck summons a few beasts and then notices his library might be getting a little low when Jiang makes a grab for it counting the 10 cards that are left. Now Seck starts going on the offensive with his two invokers, pumping them with Timberwatch Elf and their abilities whenever he gets the chance. Despite a Harsh Mercy from Jiang naming Clerics he is unable to stop Seck, who named eleves, from attacking with his Invokers and pumping them with the Timberwatch Elf.
 
@@ -64,7 +64,7 @@ Seck leads Jiang 1-0
 
 Seck plays out a turn 2 Elvish Warrior and sends it in on turn 3 playing out a morph to back it up. Jiang plays out a turn three morph but declines to attack leaving it back on defense. Seck on the other hand is more than happy to send his little man into the red zone, and when Jiang blocks morph on morph Branchsnap Lorian flips over and deals 3 to the facedown morph and 1 to Jiang. Akroma’s Devoted comes into play for Jiang effectively stopping Seck from attacking so Seck continues to simply cast creatures. Another morph joins the team but its his play a turn later of Anurid Murkdiver that means the stalemate will be broken. Jiang plays out a Gluttonous Zombie, giving him a route through the stockpiled defenses.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat03/a976.jpg)
+![](https://i.ormos.uk/2c/cc/2ccc09d9f3eb6a2d1fc654e42751e0655277154dc36f86c2ca4283253d82bb39.jpg)
 
 The two creatures trade blows back and forth, nibbling at their masters life totals. Ward Sliver makes an appearance but its forced to stay on defense against the growing Seck Force. Jiang plays out smokespew invoker and Seck replies by sending men into the red zone leaving behind his Elvish Warrior. Ward Sliver blocks a Merlodont, Devoted blocks a morph and two morphs face off against each other. Jiang now finds that he’s trapped on 7 mana, only needing one more to make his Smokespew active and take down the Anurid that’s slowly killing him. Jiang dredges for Clerics and gets back his Healer that traded with Secks Morph. Jiang casts down a Swooping Talon, finding himself on 8 life still unable to draw that one land he needs to activate the Invoker. 
 

@@ -184,7 +184,7 @@ render_recovery:
 
 双方ともゆっくりとしたデッキのはずなのだが序盤から激しい殴り合いが始まっていた。横山が《尊い癒し手/Hallowed Healer》を出して場を制するが信下の方が一回りサイズが大きいために殴れないでいた。
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/910.jpg)こうなると勝負は確実に相手を削れる戦力なのだが、両方とも飛行クリーチャーの数質共に似ており初めの 3 ターン以降の長い間は戦闘宣言すらなかった。
+![](https://i.ormos.uk/df/c0/dfc09c14f32672e20653f6c49e9ac2614ff95a19c29cbf76ffa06c44af3ee2da.jpg)こうなると勝負は確実に相手を削れる戦力なのだが、両方とも飛行クリーチャーの数質共に似ており初めの 3 ターン以降の長い間は戦闘宣言すらなかった。
 
 横山の決め手になりそうな《霊力/Psionic Gift》も《液化/Liquify》でカウンターされ、信下の場には《遊牧の民のおとり/Nomad Decoy》が出て若干横山が不利になる。
 
@@ -198,7 +198,7 @@ render_recovery:
 
 序盤はまたしても殴り合いとなったがため息と共に信下の土地が止まり、横山だけが順調に回っていく。信下はタッチした黒が仇になり、白マナを引けないようだ。
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/909.jpg)
+![](https://i.ormos.uk/76/b8/76b8ebdad77dba8d903240500d6ce97c7bbb7ec4b5df415fcfa29c44f9d81c1e.jpg)
 
 勝負が決まる前に白マナを引き《尊い癒し手/Hallowed Healer》を場に出せた信下、手はそこまで悪くなく《文化交流/Cultural Exchange》も握られている、これは持ち直せるか？
 

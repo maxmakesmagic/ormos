@@ -119,7 +119,7 @@ The lineup yesterday included four Standard grinders and one Limited option, whi
 *by Brian David Marshall*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Blog_Becker.jpg)
+![](https://i.ormos.uk/81/6d/816d2bbdc9907ec0135f5355925bcf207166de9ad575de9b4b79da1f8b370cfb.jpg)
 
 Time management is an essential skill although it is not always within your control-you would always rather lose sooner than later in order to get the most opportunities to be a grinder and not the ground. Mike Flores lost in the first round of the very first grinder and hopped into the third grinder of the day. He started that event with a 3-0 record before falling short of the mark in the fourth round-just five minutes after the start of the final grinder of the weekend.
 
@@ -158,7 +158,7 @@ Daniel Gaster
 
 **Grinder #4** (Standard)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Blog_Jordan.jpg)*Why yes, Paul Jordan is ready to draft. How could you tell?*
+![](https://i.ormos.uk/22/5d/225d49f7f076ab0d5500c80abd78d6fc4d9786ca338bf86d1af15348e6039506.jpg)*Why yes, Paul Jordan is ready to draft. How could you tell?*
 
 Blaine Hatab  
  Stephen Nagy  
@@ -183,7 +183,7 @@ Paul Jordan has been coming to Nationals for eleven of the last twelve years, an
 *by Brian David Marshall*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Blog_Shirt.jpg)*Awkward*
+![](https://i.ormos.uk/72/04/72045cd280e81ed587a1b720982b06fe4802870eeeec07d5cea956de292dfdfa.jpg)*Awkward*
 
 Everyone how has played tournament **Magic** has had this experience. You practice with your friends, fantasize about how well you will all do, and try to keep the mounting excitement as the event approaches from bubbling over only to have your spirits sink when you look at the first round's pairings and see your name opposite your pal's to kick off the event.
 
@@ -246,7 +246,7 @@ In the first round he started to set up the game-winning play that would involve
 *by Brian David Marshall*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Coming.jpg)*Who's coming??*
+![](https://i.ormos.uk/b5/45/b545c6a68ab8f248a62528a984b0195089ff05c8bbf75b4025dafe87f3ac9b84.jpg)*Who's coming??*
 
 An enormous banner looms over the US Nationals field with a fist bursting through a wall of cards announcing, "They're coming!" Apparently a banner is currently tantalizing convention goers at San Diego Comic Con with the same question. Who exactly are "they"? Where are they coming from? And when will they get here? I caught up with **Magic** Creative Director Jake Theis to see what I could glean.
 
@@ -286,7 +286,7 @@ Gruul: Creatures, burn, nuff said.
 
 Rakdos: Creatures, burn, Bob, nuff said.
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 Rakdos10: People thought that players were mad once they started adding Hit // Run to decks with [Dark Confidant](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), but that was nothing compared to this Cali variant which has added [Greater Gargadon](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) to the mix, leaving open the possibility for a turn four kill … where you play Bob and flip Gargadons for the next two turns. Of course, if you only flip one you will probably be okay.
 

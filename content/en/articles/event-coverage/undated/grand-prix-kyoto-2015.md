@@ -308,7 +308,7 @@ April 18 2015
 
 Teammates Kentaro Yamamoto and Yuta Takahashi sat down to play during round 7 at Grand Prix Kyoto. While it was once the case that Kentaro Yamamoto was the lesser known member of the 2nd place...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/qq2_hero.jpg)](/en/events/2015/gpkyo15/quick-questions-2-what-decks-are-great-in-legacy-now-that-treasure-cruise-is) 
+[![](https://i.ormos.uk/36/42/364263348109d280f397bf66787d1d9ba8b74a4343ef559afcb6cb346601e28d.jpg)](/en/events/2015/gpkyo15/quick-questions-2-what-decks-are-great-in-legacy-now-that-treasure-cruise-is) 
 
 [Article](/en/events/2015/gpkyo15/quick-questions-2-what-decks-are-great-in-legacy-now-that-treasure-cruise-is) April 18, 2015 
 
@@ -1363,7 +1363,7 @@ Teruya Kakumae has gone from zero to hero in the current season. After winning G
 
 Teammates Kentaro Yamamoto and Yuta Takahashi sat down to play during round 7 at Grand Prix Kyoto. While it was once the case that Kentaro Yamamoto was the lesser known member of the 2nd place...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/qq2_hero.jpg)](/en/events/2015/gpkyo15/quick-questions-2-what-decks-are-great-in-legacy-now-that-treasure-cruise-is) 
+[![](https://i.ormos.uk/36/42/364263348109d280f397bf66787d1d9ba8b74a4343ef559afcb6cb346601e28d.jpg)](/en/events/2015/gpkyo15/quick-questions-2-what-decks-are-great-in-legacy-now-that-treasure-cruise-is) 
 
 [article Grand Prix Kyoto 2015](/en/events/2015/gpkyo15/quick-questions-2-what-decks-are-great-in-legacy-now-that-treasure-cruise-is) 
 

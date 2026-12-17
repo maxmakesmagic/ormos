@@ -381,7 +381,7 @@ I get stuck at three lands and a signet, and he gets out double [Virulent Sliver
 
 Record: 1-2
 
-![Proclamation of Rebirth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Proclamation+of+Rebirth)
+![Proclamation of Rebirth](https://i.ormos.uk/20/6f/206fa76c0b8ce340a774edc0e9c2eadc2d9f7ce0a284a3b04fbdaeb32de7c1e7.jpg)
 
 **Game 4: Morthoseth1 (Blue-Red-White Control)**
 

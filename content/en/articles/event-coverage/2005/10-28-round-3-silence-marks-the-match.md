@@ -44,7 +44,7 @@ archive_source:
   sha256: 663b45376f8fd1f99734f34bfdb8dcfc45aced17d2953dd161eb813a740639f0
 render_recovery: []
 ---
-As those who were having their [Battle of Wits](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) lists deck checked watched on, the competitors in this match shuffled up in silence. Both players have played in many Tours and have emerged as true professionals. Where younger, more care-free players would engage in witty banter and wear the game state on their faces, these two were all business. A majority of the words spoken might have been "go" as both took everything in stride and kept their heads in the game. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm3_itarucunningham.jpg)*Veterans of the game, Jeff and Itaru played on in quiet concentration.*
+As those who were having their [Battle of Wits](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) lists deck checked watched on, the competitors in this match shuffled up in silence. Both players have played in many Tours and have emerged as true professionals. Where younger, more care-free players would engage in witty banter and wear the game state on their faces, these two were all business. A majority of the words spoken might have been "go" as both took everything in stride and kept their heads in the game. ![](https://i.ormos.uk/16/66/16668a14ed6cdd3b653abbea99560103f94f25dcff4cb90300d2d6cbbee0da02.jpg)*Veterans of the game, Jeff and Itaru played on in quiet concentration.*
 
 ### Game 1
 
@@ -60,7 +60,7 @@ Ishida 1 - Cunningham 0
 
 Both decks were set up well for this matchup, with Ishida going so far as to maindeck [Oxidize](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize), so neither devoted much sideboard space to it. Jeff could have brought in any number of cards, but knew better than to damage his Affinity engine.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm3_cunningham.jpg)*Jeff got off to a quick start thanks to Dark Confidant*
+![](https://i.ormos.uk/8e/6e/8e6ea9cac5fc3390a3bf464a0c3e6bd8c65e5074297aaea99a6f71668498748e.jpg)*Jeff got off to a quick start thanks to Dark Confidant*
 
 Game 2 represented the opposite scenario. Cunningham led out with a first-turn [Dark Confidant](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) thanks to [Chrome Mox](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox). Going second, Ishida needed a quick start to prevent being overwhelmed by a combination of card advantage and pure speed but could only play a [Lonely Sandbar](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lonely+Sandbar) on turn one.
 
@@ -74,7 +74,7 @@ The final game opened with a [Cabal Therapy](https://web.archive.org/web/2005102
 
 Meanwhile, Ishida Putrefied the [Chrome Mox](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) o leave Cunningham with only two mana and used [Darkblast](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) and [Life](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) from the Loam to start his engine running. An [Arcbound Worker](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker) went to work using a [Blinkmoth Nexus](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) as cover against a potential [Darkblast](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) but it could only do one damage per turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm3_itaru.jpg)*Ishida needed help to get his Life of the Loam engine going.*
+![](https://i.ormos.uk/f6/fe/f6fe1931053e5f815b085fdafc4aad3ebe84e297cc0f621d77232be1639d7938.jpg)*Ishida needed help to get his Life of the Loam engine going.*
 
 Ishida, however, was running into a problem: He had been forced to put his cycling lands into play earlier, and while he was rapidly establishing a strong mana base he was unable to turn his [Life](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) from the Loam engine into extra draws from his deck.
 

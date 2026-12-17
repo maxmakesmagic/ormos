@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/986.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/5f/f6/5ff6998c41267b4c29b4a5850814041e12e1a34b9973876dd67672838ae7a0a5.jpg)*Olivier Ruel*
 
 There have been plenty of Grand Prix events using the Invasion block limited format, and the Ruel brothers have done pretty well in the format. Olivier, the younger Ruel at 19, finished tenth in Grand Prix Prague, ninth in Grand Prix Cologne and second in Grand Prix Valencia, a pretty impressive record. "It's not the best result of the family, but it's not that bad," Olivier laughs.
 

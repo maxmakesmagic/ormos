@@ -48,7 +48,7 @@ This matchup was setting up to be the most exciting of the quarter finals. Luis 
 
 Carlos Davi Montenegro was sporting a mostly-mono-red deck, save some Chained to the Rocks in the maindeck, and [Assemble the Legion](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion)s in the sideboard for control. Though his deck is brutal, it sports less removal than Navas’s deck, and fewer evasive creatures. [Exava, Rakdos Blood Witch](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exava%2C+Rakdos+Blood+Witch) would be particularly painful.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/QF%20Montenegro.jpg)
+![](https://i.ormos.uk/00/cd/00cdefb0f2a064e7e4b65a30f0986a5e533a78ffdef721365c3dc9f501c017d1.jpg)
 
 *Carlos Davi Montenegro*
 
@@ -68,7 +68,7 @@ For Navas, the second game started just as well as the first. A [Torment](https:
 
 Montenegro’s start was also very good, with two [Ash Zealot](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot)s and a [Frostburn Weird](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird) to act as a wall. The totals were 18-18 when Navas again dropped his Exava again. Montenegro created an important-looking boardstall. Adding the unleash ability to his black-red witch without much thought, Navas had creatures charge into the red zone. Though the unleashed hasted Legend died shortly after to a [Mizzium Mortars](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars), the two Necromancers quickly turned the body into two Zombies keeping up the pace.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/QF%20Navas.jpg)
+![](https://i.ormos.uk/ab/7f/ab7f9cd93c6ef8e64fcd1f6ac479b7459b401dd15bbf7ae2369a9a653fe1af47.jpg)
 
 *Luis Navas*
 

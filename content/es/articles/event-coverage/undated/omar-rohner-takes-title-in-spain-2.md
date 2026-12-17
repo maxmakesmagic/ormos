@@ -924,7 +924,7 @@ J 1 – R 1
 
 ### Partida 3
 
-![Hideous Laughter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hideous+Laughter)
+![Hideous Laughter](https://i.ormos.uk/e2/2f/e22f53914ed2cb97075620671392632949a9782b98eaefd5ade881c145f3f2ec.jpg)
 
 La partida comienza bien para J bajando un Vial. Raúl tampoco se queda corto y baja un Ídolo y un Solem en sus primeros turnos. En el cuarto turno J baja una Chamana destruyendo el ídolo de R. R por su parte ataca con el solem, a lo q J bloquea temiendo un Ink Eyes (R lo tenía). R juega un Acosar, y descarta un Persecute de la mano de J. En el quinto turno R baja Ink Eyes pagando su coste, y J un Hipnotic con su vial. Ataca J con su hipnotic y baja un Ink Eyes propio para eliminar el de R.
 
@@ -956,7 +956,7 @@ Copete: -1 aprendiz jushi -1 trisquelión -1 Menmarch +3 gota solar
 
 David elije salir y roba dos manos sin un maná razonable mientras Omar se queda sus primeras siete.
 
-![Magma Jet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
+![Magma Jet](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)
 
 David tiene una mano con una sola tierra, pero rápidamente desarrolla su juego con algo de suerte, jugando una gota solar en el 3er turno, con varias piezas del set de Urzas. Omar, por su parte, empieza jugando un simio de kird seguido de una luna sangrienta. A continuación, Copete juega lo que a primera vista es su última esperanza: Meloku el espejo nublado. Parece que el alicantino va a remontar una partida que había empezado mal por culpa del mulligan a 5 y el encantamiento del suizo, pero entonces, este, juega 2 brotes de magma sobre la leyenda poniendo su participación en el equipo nacional muy cerca. Tras esto, Copete roba y juega una sed de conocimiento que le proporciona 3 cartas, ninguna de ellas útiles, pero tras esto su trompo le revela un Trisquelión y el segundo Meloku. Espada de fuego y hielo fuerza a Copete a jugar el Trisquelión antes de la leyenda, pero una chamán viridiana sobre este hace que la protección contra azul de la espada se haga notar haciendo mucho daño al alicantino, que conceder al ver que en sus próximas 3 cartas no había ninguna respuesta al equipo de Darksteel.
 
@@ -968,7 +968,7 @@ David tiene una mano con una sola tierra, pero rápidamente desarrolla su juego 
 
 Antes de comenzar y viendo la lista de mazos parece que M cuenta con una clara ventaja sobre P, como ya se había demostrado en el suizo donde M ya ganó este enfrentamiento.
 
-![Ink-Eyes, Servant of Oni](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ink-Eyes%2C+Servant+of+Oni)
+![Ink-Eyes, Servant of Oni](https://i.ormos.uk/5c/b6/5cb67d89452fa32a04554e78ea885c2f267125622745ca5e068ffb75b4c15f53.jpg)
 
 M sale. En su 2º turno utiliza 2 moxes para bajar un Solem. P responde bajando un anciano que utiliza para bloquear al Solem en el turno siguiente temiendo un Ink Eyes (nuevamente M lo tenía). P no puede hacer mucho cuando M lo baja en el 5º turno utilizando un Nexo no bloqueado.
 

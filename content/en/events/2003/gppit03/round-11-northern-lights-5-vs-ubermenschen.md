@@ -93,7 +93,7 @@ render_recovery:
 ---
 This is probably the most popular match in the entire tournament, with a huge spectator turnout. And why not? This epic matchup of good guy vs. bad guy has been brewing all day.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a945.jpg)
+![](https://i.ormos.uk/68/fb/68fbf897d82e7ec5d14804d676b78dedd9b76bc39a41e7fff9ae8a8b9425ee69.jpg)
 
 Nothing more needs to be said about the Ubermenschen, but the Northern Lights are enjoying their first tournament with the recently-reinstated Justin Schneider. He and Mike Long were once members of the infamous team Tongo Nation. It will be fascinating to see if the Ubermenschen can stand up to Long, Schneider, and Krzywicki. 
 
@@ -126,7 +126,7 @@ Mike topdecked Decree of Pain and cast it. "I might pull this one off," he said.
 
 Justin got an incredible early start this game, with Wirewood Savage, Carrion Feeder, and Stonewood Invoker. But Brian did his best to recover, by playing Alpha Status on his Elvish Warrior. Brian tried his best to keep up, but he falls further and further behind. He cast Twisted Abomination to keep his other guys company, but Justin played Lingering Death to kill the enormous Elvish Warrior. A few turns later, Justin is the only one left with creatures in play as Brian's slow start won't allow him to catch up.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a946.jpg)
+![](https://i.ormos.uk/cc/9c/cc9c6ed51ab2656facb502d7fa6d89e82f155b2a4fa5644415afc0d2f2936064.jpg)
 
 Game 2 in the B seat went incredibly quickly. After a few trades back and forth, Ben is left with a creature in play, but Mike Solar Blasts it out of existence. Mike then cycled a card with islandcycling, got an island, and threw it up and out of play – but said, "Hey, I didn't get an island!" He asked the judge to check his hand to verify that there wasn't one already in there, and gets another island.
 
@@ -148,7 +148,7 @@ After Brian played an Alpha Status on his enormous Cutthroat, Justin played a Hu
 
 Ken and Long have fifteen extra minutes in which to finish their match. Ken took about thirty extra seconds to play his first land; he's eager to win, but not as obviously as Long, who's fidgety and extremely restless. Ken enchants his Information Dealer with Pemmin's Aura.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a947.jpg)
+![](https://i.ormos.uk/f6/91/f69174de8d18610c23c55a348283bb117cbb89738d6854c87f9e9d7baf6f2534.jpg)
 
 When Mike attacked, he pitched a Shepherd of Rot to unmorph his Putrid Raptor, surprising both Ken and all the spectators watching. Ken stayed thoroughly cool, and when Mike attacked again, he used Pemmin's Aura to pump the Dealer's toughness and take less damage from Long's attack.
 

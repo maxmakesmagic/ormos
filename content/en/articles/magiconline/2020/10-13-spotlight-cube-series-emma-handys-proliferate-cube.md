@@ -81,7 +81,7 @@ The archetypes in this cube aren't as set in stone as a theme like tribal, but t
 
 *   [![Avenger of Zendikar](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avenger+of+Zendikar)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar)
 *   [![Joraga Treespeaker](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Joraga+Treespeaker)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Treespeaker)
-*   [![Devoted Druid](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Druid)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)
+*   [![Devoted Druid](https://i.ormos.uk/51/50/51504193dfd85615743abda88d8e719e8711757b984f310f43e52fc249572d2c.jpg)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)
 *   [![Genesis Hydra](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis+Hydra)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra)
 
 Ramp is one of the archetypes in the cube that people are going to be the most familiar with. Cube all-stars like [Avenger of Zendikar](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) and [Joraga Treespeaker](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Treespeaker) are going to make the deck feel like an old friend. The twist? Rather than ramping into [Terastodon](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terastodon) and [Primeval Titan](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), Hydras of all sorts are on the menu. They scale well with the beatdown decks available, and with enough mana, cards like [Genesis Hydra](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) and [Lifeblood Hydra](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifeblood+Hydra) get completely out of control.
@@ -106,7 +106,7 @@ One of the common themes throughout the cube is leveraging on-battlefield advant
 
 ## Red Sacrifice
 
-*   [![Greater Gargadon](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Gargadon)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon)
+*   [![Greater Gargadon](https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon)
 *   [![Mogg War Marshal](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+War+Marshal)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal)
 *   [![Mask of Immolation](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mask+of+Immolation)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Immolation)
 *   [![The Akroan War](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Akroan+War)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Akroan+War)
@@ -160,7 +160,7 @@ It wouldn't be much of a "counters" cube without one of the most iconic +1/+1 co
 
 ## Artifact Aggro
 
-*   [![Arcbound Ravager](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+*   [![Arcbound Ravager](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 *   [![Unlicensed Disintegration](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unlicensed+Disintegration)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration)
 *   [![Master of Etherium](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Etherium)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium)
 *   [![Tezzeret's Touch](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tezzeret%27s+Touch)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%27s+Touch)
@@ -196,7 +196,7 @@ By the same token, most counters-matter cards have significantly more applicatio
 
 There are more combos than you think. Many of which are cards that happen to be incidentally good on their own.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Druid)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)
+[![](https://i.ormos.uk/51/50/51504193dfd85615743abda88d8e719e8711757b984f310f43e52fc249572d2c.jpg)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quillspike)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillspike)
 
@@ -204,7 +204,7 @@ There are more combos than you think. Many of which are cards that happen to be 
 
 [Devoted Druid](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid) has combos with [Quillspike](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillspike) and [Vizier of Remedies](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies). Both the latter cards are also just great with persist creatures and get sucked up early as a result. This makes it harder to assemble a ton of combos, but so rewarding when it comes together.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 
 [Kitchen Finks](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) may be the easiest Pack 1, Pick 1 in the cube, simply because it's easy to build combos with cheap persist creatures. [Wingrattle Scarecrow](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingrattle+Scarecrow) is much better than it looks for the same reason. Simply find something like [Vizier of Remedies](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies) or [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+Kin-Tree+Spirit) to pair with a sacrifice outlet, and you're off to the races.
 
@@ -214,7 +214,7 @@ There are more combos than you think. Many of which are cards that happen to be 
 
 Can't lose the game if you can't take infect damage. Just make sure you find a way to end the game before they find a way to kill a [Grizzly Bears](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) or an enchantment.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Power+Conduit)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit)
+[![](https://i.ormos.uk/43/49/434960b82be68e3bec0e7c7bc41184bf275f1206d3e0349160d8ba1a124bbf0f.jpg)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=History+of+Benalia)](https://web.archive.org/web/20201013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=History+of+Benalia)
 

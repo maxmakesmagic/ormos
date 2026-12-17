@@ -94,7 +94,7 @@ Terese started working on **Magic** during *Alliances* in 1995, and interestingl
 
 ### Force of Will
 
-![Force of Will](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
+![Force of Will](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)
 
 ![Force of Will](https://i.ormos.uk/d7/c8/d7c8709ed8e580781136170a07a55f9e4cea2d675fce13da713119e9374ca721.jpg)
 
@@ -116,7 +116,7 @@ Another interesting aspect of the piece is that the background doesn't really sh
 
 ### Fact or Fiction
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
 Art Description: "Location: Weatherlight, Below decks. Squee holds up two pieces of paper with a look of utter confusion on his face (he can’t read). Behind him, Hanna gestures impatiently."
 

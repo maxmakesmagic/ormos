@@ -67,7 +67,7 @@ render_recovery:
   - Duplicant
   occurrences: 10
 ---
-![](http://www.wizards.com/sideboard/images/gpzur04/fm1_1.jpg) Matthias is running a blue black control deck, which is not the ideal match up for Antoine's Tooth and Nail deck which doesn't like much counters and Death Cloud.
+![](https://i.ormos.uk/85/b8/85b846944a80e3244e80fabe91553a286c7ced6918cd701b341faa586272e0e0.jpg) Matthias is running a blue black control deck, which is not the ideal match up for Antoine's Tooth and Nail deck which doesn't like much counters and Death Cloud.
 
 Matthias wins the flip and elects to play first. He gets a fast start with Talisman of Dominance on turn two, thirst on turn three and solemn on turn four. But the frenchman´s start is impressive to as he manages however to get the mana advantage. On first turn he lays a cloudpost, quickly followed by Justice on the Talisman, oblivion stone and eventually reap and sow for the second cloudpost. 
 
@@ -87,7 +87,7 @@ Lerch1-1 Ruel
 
 Thanks to this fast second game, players have the possibility to finish the third game they start 14 minutes from the end.
 
-![](http://www.wizards.com/sideboard/images/gpzur04/fm1_2.jpg)
+![](https://i.ormos.uk/ed/4c/ed4c05c972fd7e0904fe283e2f75e1d3abc8b42ea27d27122ecea4282240ad2a.jpg)
 
 Once again Lerch´s draws are pretty strong (turn three rats, turn 4 solemn with Cloud and Thirst in backup) while Antoine plays his casual Reap for the second post on turn four after his trun three shaman faced the rat.
 

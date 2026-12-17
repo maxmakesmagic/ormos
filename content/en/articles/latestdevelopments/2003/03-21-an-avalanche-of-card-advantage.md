@@ -151,7 +151,7 @@ I already wrote [an article](/en/articles/latestdevelopments/2002/12-06-the-powe
 </div>
 </section>
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_rb63_pic1_en.jpg)
+![](https://i.ormos.uk/5a/ae/5aae2eb4ac974e0d9e46d88184b08f727daee7c7e70be0d95d31c8463fb9ae56.jpg)
 
 Twenty-one counterspells allow the deck to stop almost everything the opponent tries to do. At a minimum, they allow for a lot of one-for-one trades (as do the [Quicksand](https://web.archive.org/web/20030321000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksand)s). The four [Disk](https://web.archive.org/web/20030321000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disk)s also trade with the opponent's stuff, though they often nabbed more than one permanent at a time. The four [Impulse](https://web.archive.org/web/20030321000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse)s are just a super-efficient way to set things up and that leaves just five nonland cards left in the deck: a single creature and four copies of the key spell in the deck: [Whispers of the Muse](https://web.archive.org/web/20030321000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispers+of+the+Muse).
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: 3940bd6040bbaa516003ae3107bd7e6212235434a93855f3de3818bfa4073c6e
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnagoya02/a979.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nagoyan</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/77/5c/775c5b89eb710095e59bc450bd8a37dae52a9acfbb2ea3425d7c24769f7d655b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nagoyan</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Dreadful pun aside, there's plenty to fear about Breaking the Ruels. The brothers Olivier and Antoine Ruel are both Invitationalists, and are usually found near the top of the standings at any given Pro Tour. For reference, Olivier is the silly one, and Antoine is the giggly one. Today they are without their legion of stuffed animals. That could be the stern influence of the King of the Asian Grand Prix, Alex Shvartsman. He's looking to take home the Nagoya crown again, having done it years ago with the help of Nick Wong and Trevor Blackwell.
 
@@ -69,7 +69,7 @@ Seeing two blue-white players sitting across from each other, you would expect t
   
  The stalemate between Antoine and Shiozu had grown. Neither could keep a creature on the table. Balshan Collaborator made a brief appearance, but couldn't go the distance. Antoine cast Concentrate, and it was clear how this one would end. Unable to mount an offence despite his overwhelming card advantage, Antoine ran out of cards in his deck and lost.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnagoya02/a990.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Breaking the Ruels</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9b/53/9b536bf6fee18e8a56d0239737c524038a3e7e90fc74ed1ad40f7fcf830e911b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Breaking the Ruels</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Still, the three were resolute. Olivier put on his best game face and walked right into turn-four Thought Devourer. He had drawn both his Overruns, but just two forests to go with them, so his two small dudes couldn't put up a fight. Four turns later he drew Savage Firecat, just in time to watch Thought Devourer come in for the final four points.
 

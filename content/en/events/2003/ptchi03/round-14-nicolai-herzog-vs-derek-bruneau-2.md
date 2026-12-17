@@ -128,7 +128,7 @@ render_recovery:
 ---
 Round 14 Abraham Snepvangers vs. Bill Stead
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a731.jpg)
+![](https://i.ormos.uk/01/1e/011e11e08b6b8f81c71f9f341065f98ae8e255eb76870b9ac233ab425a364468.jpg)
 
 This is it. The final round of the swiss. Top 8 is on the line ... Glory, fame, and a hell of a lot of money and Pro Tour Points.
 
@@ -140,7 +140,7 @@ Both these gentlemen have survived the cooperative drafting of Brian Kibler, Chr
 
 Bram won the die roll and played a Goblin Sledder on his second turn, along with a Goblin Sharpshooter on his third. Bill only had a morph on his third turn but Bram matched that on his. Bram found out what Bill's morph is – a Disruptive Pitmage, when the Dutchman played a Spitting Gourna on his fifth turn. Bill had a Charging Slateback on his own turn, playing it to ensure Bram wouldn't get suspicious for the Slice and Dice he was holding. The Sledder and morph, which turned out to be a Treespring Lorian, hit the Red Zone on his next turn. The Slateback retaliated and Bill cast a Sage Aven to dig for an answer to the situation. To make matters worse, Bram enchanted his Treespring Lorian with a Mythic Proportions to finish it all off quickly.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a732.jpg)"Wow" – Bill  
+![](https://i.ormos.uk/08/7e/087e6b379c96a57a33d004fc9bdb7fd4512c65503df9260076cfbfd4822226cf.jpg)"Wow" – Bill  
  "Some people would panic in this situation, but ... I think I'm just going to scoop" – Bill  
  "You have big creatures as well" – Bram  
  "But they're flying creatures, and I need you to die. I need you to be on zero life this game." – Bill

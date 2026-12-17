@@ -44,7 +44,7 @@ archive_source:
   sha256: ea5d31a5613c4796fd66c2e56beda81703435e3012216be9ef7c5a4348d43c0c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a873.jpg)*Kai Budde vs. Matt Henstra*
+![](https://i.ormos.uk/de/81/de8191c721c0fb5226fae746f7393c0956898c22b1cb6489435ba5ac0feae31c.jpg)*Kai Budde vs. Matt Henstra*
 
 These two had met earlier on today in the swiss, when Matt turned up late for Game 1 and got a game loss. Kai looked a lot more uneasy than he had done for his quarterfinal match, knowing that the match-up was a lot harder.
 
@@ -94,7 +94,7 @@ Matt boarded in one more Overabundance and one more Thornscape Battlemage with t
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a870.jpg)*Matt Henstra*
+![](https://i.ormos.uk/51/93/5193a1f7000cdb02ee0c24e22dd3c39e87d680499c2d0c370a0ec651840b70fe.jpg)*Matt Henstra*
 
 This time things looked promising for the Dutchman as he managed to make a turn 2 and turn three play (Familiar and Mongoose), but they were facing down a Penumbra Bobcat. Unfortunately his land dried up on three and he had to start making Skizziks without kicker (2 of them), successfully reducing the Juggernaut to 8 life, but by turn 5 Kai had laid a Spiritmonger and a Pernicious Deed with Evasive Action backup.
 

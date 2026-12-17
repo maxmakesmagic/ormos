@@ -37,7 +37,7 @@ archive_source:
   sha256: a45ba91eb4b9da01989753be06859bb7bfbfbe152ef82dd0faa29cc2060c1c27
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/681.jpg)**Game 1**
+![](https://i.ormos.uk/9b/08/9b08b16d7abdd99be5efdc258924743bfe8d3bf0f88e714e8b38d789230dcf35.jpg)**Game 1**
 
 Klauser played first during this game, but had to mulligan his opening hand. He opened with a Forest and a Thornscape Apprentice. Pustilnik was able to follow up and match Klauser's first turn play with an Island and a Stormscape Apprentice. Klauser than played a Plains and ended his turn, tapping down Pustilnik's Stormscape Apprentice during his upkeep. Mike played a Plains to enable his Apprentice, and ended his turn. Klauser continued to build his mana base with an Elfhame Sanctuary, and kept Pustilnik's Apprentice tapped down. On the fourth turn Klauser played an Obsidian Acolyte, which Pustilnik Absorbed.
 
@@ -49,7 +49,7 @@ Pustilnik continued his attack with the Zombie, Soldier and Serpent to take back
 
 Pustilnik- 1 Klauser- 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/662.jpg)**Game 2**
+![](https://i.ormos.uk/3c/50/3c505fddd8237b530b41869e50820d5d000ba409b7d233391c1724f1eb909353.jpg)**Game 2**
 
 Once again, Klauser played first, and once again he had to mulligan his opening hand. He played a Forest and a Plains, and a two-drop in Might Weaver. Pustilnik played two Plains, and had no cards to play. Klauser attacked with the Weaver, and played a Benalish Lancer without kicker. Pustilnik finally played a creature on turn three, when he played an Island and a Stormscape Apprentice. The tempo advantage was clearly on Klauser's side, and he attacked with the Weaver and Lancer. After some thought, Pustilnik did not block the Weaver, and took four damage. Klauser increased his army with a Glimmering Angel, overwhelming Pustilnik even more. Pustilnik took his turn, played a land and ended his turn.
 
@@ -57,7 +57,7 @@ Klauser cast an Obsidian Acolyte, which was Excluded. The Lancer was tapped duri
 
 Pustilnik- 1 Klauser- 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/684.jpg)**Game 3**
+![](https://i.ormos.uk/20/f4/20f4a5e07a336c908eb6f067ba3f56d00e4fbb247e46d3b9fa60aa0a0f7c41c0.jpg)**Game 3**
 
 For the first time in the match, Pustilnik got to play first. For the third time in the match, Klauser mulliganed his opening hand. The action started when Pustilnik played a second turn Vodalian Zombie, and Klauser answered with a Nomadic Elf. Pustilnik played a Plains to have one land of every color in his deck in play. He attacked with the Zombie, and played Stormscape Apprentice and Benalish Trapper. Klauser counterattacked with his Elf, and played Benalish Lancer without kicker. The Zombie on Pustilnik's side attacked for another two points, and Slinking Serpent was summoned. Klauser played a Glimmering Angel, and could not attack due to the 2/3 Serpent.
 
@@ -69,7 +69,7 @@ The Slinking Serpent continued to be Pustilnik's workhorse, attacking for anothe
 
 Pustilnik- 2 Klauser- 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/673.jpg)**Game 4**
+![](https://i.ormos.uk/97/de/97de1351a514a967ac27e3f0861f506c4f959e039eb3a030f06945cc58f1add8.jpg)**Game 4**
 
 Klauser went first during this game, and for the first time did not have to mulligan his opening hand. He started off strong with a second turn Llanowar Knight, attacked with it on the following turn and played a Pincer Spider. Pustilnik played his first creature in a turn three Galina's Knight. At this point he had a Swamp, Plains, and Island in play. Klauser attacked with the Spider, and then used his mana very efficiently to bring out Might Weaver and Obsidian Acolyte. Klauser's army seemed like it could overwhelm Pustilnik due to sheer numbers, as he quickly played three creatures to Pustilnik's one. He remedied the situation by playing a Faerie Squadron without kicker, which could trade with the Weaver or Acolyte. He also Shackled the Spider to slow down Klauser's offense.
 

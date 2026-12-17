@@ -87,7 +87,7 @@ render_recovery:
   - City of Traitors
   occurrences: 84
 ---
-![Round 4 Feature Match: Wise vs. Baberowski](http://www.wizards.com/sideboard/images/ptno03/953.jpg "Round 4 Feature Match: Wise vs. Baberowski")
+![Round 4 Feature Match: Wise vs. Baberowski](https://i.ormos.uk/62/75/6275dedc844294369dcd134fcf78c6bdcf133e825253f86561c103a5dbd89c6a.jpg "Round 4 Feature Match: Wise vs. Baberowski")
 
 Gary Wise and Dirk Baberowski are former teammates meeting for the fifth time at the Pro Tour. Wise is up 3-1 in the series, although Dirk has the momentum with the most recent one being decided in his favor. At Pro Tour Chicago in 2000, Dirk actually taught Gary how to play his blue/white deck in the hallway before the tournament started. Specifically, he told him to bring in his Disrupting Scepters against Green/Red because you needed to knock out the Obliterates from their hand.
 
@@ -105,7 +105,7 @@ Gary won the right to play first, but had to throw his first seven back. Dirk, i
 
 Gary, suitably impressed, responded with, "Could anything in Magic be more profound?"
 
-![Dirk Baberowski, unshaven, unkempt](http://www.wizards.com/sideboard/images/ptno03/954.jpg "Dirk Baberowski, unshaven, unkempt")
+![Dirk Baberowski, unshaven, unkempt](https://i.ormos.uk/c5/1b/c51b560c807b72c522ca67b822ff6e45df07ce5fba01da9be4c8e1f830e38d86.jpg "Dirk Baberowski, unshaven, unkempt")
 
 Gary kept the new hand and led with Ancient Tomb followed by a Chalice of the Void set to one. The players simply laid lands and said go for a few turns, until Gary Tinkered away his Chalice, finding a Gilded Lotus. Dirk could now play his Voltaic Key but still had nothing beyond that.
 
@@ -144,7 +144,7 @@ He Tinkered away a Grim Monolith for Mindslaver and used it. Gary showed Stroke 
 Dirk: "Tap everything, take four \[from the Tombs\]. My turn."  
  Gary: "That's fair."
 
-![A petulant Wise](http://www.wizards.com/sideboard/images/ptno03/952.jpg "A petulant Wise")
+![A petulant Wise](https://i.ormos.uk/c1/f0/c1f02bdced8b52dfe24e7ee9d21beaf3b30d3738be75b90ef8086e905fa9f160.jpg "A petulant Wise")
 
 Dirk then cast Urza's Blueprints, a key card in the matchup. Gary still had no blue mana, and when he did draw a Seat of the Synod, Dirk had the Gainsay for his Tinker. He briefly considered using Voltaic Keys to cast Stroke of Genius that same turn, but opted not to as the damage from his Ancient Tombs would take him down to two. Instead he untapped, made ten mana (falling to four life), and cast Stroke of Genius for seven cards, followed by "Done."
 

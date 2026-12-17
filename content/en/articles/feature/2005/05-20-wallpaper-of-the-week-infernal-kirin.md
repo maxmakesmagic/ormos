@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper features *Saviors of Kamigawa* art by Carl Critchlow: **Infernal Kirin**. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_825_pic1_en.jpg)
+![](https://i.ormos.uk/8c/37/8c37813aa7fc8a4ade48f47977beaaf84948ae09807f16aa7dca21b571213781.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_InfernalKirin_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_InfernalKirin_1024x768.jpg)  

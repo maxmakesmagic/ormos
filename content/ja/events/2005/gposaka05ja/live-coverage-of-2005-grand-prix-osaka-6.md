@@ -207,7 +207,7 @@ render_recovery:
 ---
 　[Top 4 Teams Profile](/ja/events/2005/gposaka05ja/live-coverage-of-2005-grand-prix-osaka-12)
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/jsf2.jpg">&#10;      <i>笹川 vs. 石田</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/1c/91/1c9101789d669219ee6f5defc6fb59d848a8e762cec95ed7c6db78c7dd73104f.jpg">&#10;      <i>笹川 vs. 石田</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　全 160 チームから 2 日戦って、今残るのはわずか 4 チームのみ。  
  　この 4 チームから今回のグランプリ覇者を決定する。
@@ -234,7 +234,7 @@ render_recovery:
 
 　石田が《風見の本殿/Honden of Seeing Winds》も持っていることは事前に知っているので、しっかり《摩滅》を残して有利なゲーム展開に持ち込んだかと思われた。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/jsf3.jpg">&#10;      <i>小室 vs. 池田</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ce/20/ce200ed1b1034a507b518d439e5eea2a92590cdc03e0e098a7ed8e365e0a1d68.jpg">&#10;      <i>小室 vs. 池田</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　だが笹川、ここから引いたクリーチャーが《よだれ舌のずべら/Dripping-Tongue Zubera》と攻め手に欠けるもので、対する石田は、ターンを追う毎に《宝珠編みの蜘蛛/Orbweaver Kumo》、《せし郎の息子、そう介/Sosuke, Son of Seshiro》、《聖鐘の僧団》と大きめのクリーチャーを出し続け、当然笹川の手から除去が飛んでくるだろうと思えば、全くなにも食らわずにチャンプブロックを笹川は繰り返す。
 
@@ -254,7 +254,7 @@ render_recovery:
 
 　場はイーブンでも、手札で圧倒的な差がつき、準備万端と石田が動く。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/jsf1.jpg">&#10;      <i>志村 vs. 岡本</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ee/06/ee065a8e180b69f355ef6198cd8b4d9f382339417a20fc9fbb5cde230711e29d.jpg">&#10;      <i>志村 vs. 岡本</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　《伝承の語り部》で攻撃しつつ、笹川の《小走りの死神》を秘術スペル使用によってタップさせ続け、笹川がマナフルタップでゲームを石田にターンを渡すと、石田は《杉の力/Strength of Cedars》を笹川に見せて、まずは石田がチームの一勝をもぎ取った。**(石田 2 - 0 笹川)**
 

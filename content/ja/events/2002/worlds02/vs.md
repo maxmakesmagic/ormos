@@ -1693,7 +1693,7 @@ render_recovery:
   - Venomous Vines
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a534.jpg">&#10;        <i>Champion 対決</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/47/4d/474d645d3a2c4139bf94ac4d963adf390533688f02d6fbb2e386f48959709ebe.jpg">&#10;        <i>Champion 対決</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　「今年のアメリカはどうしちゃったのよ」
 
@@ -1733,7 +1733,7 @@ render_recovery:
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a541.jpg">&#10;        <i>個人戦決勝にも進出している Mark Zeigner</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/75/a3/75a303b8fea8eda32fa258cae352119c27332be989966b847b2867ec56b93e5a.jpg">&#10;        <i>個人戦決勝にも進出している Mark Zeigner</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　個人戦でも決勝進出を既に決め、乗りまくり俺時代到来の Ziegner, Mark が既に Ranks, Andrew を破りドイツチームへ貴重な先制点を。逆にもう一つの卓では、Franz, Eric が Schneiders, Felix を相手にマッチを取り返している。
 
@@ -1761,7 +1761,7 @@ render_recovery:
 
 　栄光。再び。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a533.jpg">&#10;        <i>皇帝 Kai Budde</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/19/0a/190acf19ec3da8c1713197b6feafaa5788cbc87def513fa128242d2ec25f9a09.jpg">&#10;        <i>皇帝 Kai Budde</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　墓地へたどり着くと同時に沸き起こる光が Kai の生物を包み始める。だが、重なりあう攻防に新たな一枚が。先ほどは機会を得ずに終わったあのカード、二つのマナの力を得て、場の空間を変容させていく。
 

@@ -72,7 +72,7 @@ The pressure's off me now… the plan was to go 1-2 in constructed then 6-0 the 
 
 'I've got to work out if John was running the bluff - I saw him playing a green white deck in the hotel yesterday. I'm just playing the most fun deck in the format. Again'
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ennat06/hopkins.jpg"></div><div><i>John Hopkins</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/62/dd/62dddade90321bcafdf456a6f09898b2d008f6f5e66d1ed3a85dd3457f3d148f.jpg"></div><div><i>John Hopkins</i></div></td></tr></tbody></table>
 
 Last year, after grinding into Nationals, Richard Moore went and won Nationals with a white weenie deck he put together only minutes before the tournament. This time he had a good week, having been beaten up by snakes on Magic online, and deciding that it was a lot more fun being the beater than the beatee. 
 
@@ -128,7 +128,7 @@ Hopkins was doing better than ever before in the battle to get the most 1/1s in 
 
 When Hopkins went for it with a Simic Sky Swallower, Richard had a Voidslime ready. There would be no sky eating today. Meanwhile the slithery beats continued. A Patagia Viper and one of the recursed Summons meant that Mooreo's board was almost lethal. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ennat06/moore.jpg"></div><div><i>Richard Moore</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/ef/4c/ef4cb37acb3867174d6e682732e8388a7cf32fdf9ce84ffc6f01fefd2cb53f3b.jpg"></div><div><i>Richard Moore</i></div></td></tr></tbody></table>
 
 Hopkins had a Wrath of God, but in the face of Summons advantage from Moore, it didn't look overly hot. Richard simply played a Sakura Tribe Elder, Summons and a Jitte. Nice Wrath.
 

@@ -237,7 +237,7 @@ render_recovery:
   - Chastise
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/a952.jpg"><br><i>Matt Place</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a3/e6/a3e67aff5e54e689842e0866fedf9f50f89198f1bb71d040e4c93606e7916c1a.jpg"><br><i>Matt Place</i></td></tr></tbody></table>
 
 新旧対決という言葉のお手本のようなマッチアップが実現し、世界選手権の緒戦で特設会場へと招待された。
 
@@ -289,7 +289,7 @@ Placeの第3ターンは《ゴブリンの群衆追い/Goblin Piledriver》と�
 
 Matt Placeは第2、3ターンに《ゴブリンの群衆追い/Goblin Piledriver》を連続展開して淡々と攻撃を加えつつ...本体に《火山の鎚/Volcanic Hammer》。Krempelsも《新たな信仰/Renewed Faith》をサイクリングしてから第5ターンの《神の怒り/Wrath of God》でワンテンポ遅れながらも盤面を一掃。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/a950.jpg"><br><i>Krempels vs. Place</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/08/27/08277effb98cc6c92f1abd1a4dc957f10ba8f3374f5628dbde5b88dcda676e5a.jpg"><br><i>Krempels vs. Place</i></td></tr></tbody></table>
 
 しかし、そのタップアウトを狙い済ましたかのようなタイミングで...Placeは効果覿面の一枚、《硫黄の渦/Sulfuric Vortex》を《ゴブリンのそり乗り/Goblin Sledder》とともにプレイすることに成功した。
 

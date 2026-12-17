@@ -359,7 +359,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/R14%20Heg.jpg"><br><i>Brian Hegstad</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a9/7e/a97e63c34dcd93728fb00f32c40850dfd0b6861ae6a86b433caec25d24f449d5.jpg"><br><i>Brian Hegstad</i></td></tr></tbody></table>
 
 もはや余裕無し。斎藤の九連勝をはじめ、最初こそ景気の良かった日本勢だが、いつのまにやら負けが込みはじめ、気がつけば最前線にいる全員がもはや一切の余裕なし。残り二戦を勝ち勝ち縛りという有様だ。鈴木もそんなプレイヤーの一人。既に三敗を喫しており、とにかく勝たなければ明日には繋がらない。
 
@@ -379,7 +379,7 @@ render_recovery:
 
 **鈴木 1 – Hegstad 0**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/R14%20Suzuki.jpg"><br><i>鈴木 貴大</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fe/5b/fe5bb5356eea0628ce33d416ddae7eae9435b59b628f57d0f8338e8934331bda.jpg"><br><i>鈴木 貴大</i></td></tr></tbody></table>
 
 ### Game 2
 
@@ -443,7 +443,7 @@ Hegstad
 
 そして数ターンが経過した。鈴木は非常にか細い道ではあったが、なんとか上手く状況をコントロールし、相手の飛行クリーチャーが全てタップする状況を作りあげた。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/R14%20GG.jpg"><br><i>ワンチャンス、成就せず</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2a/27/2a275dc3eea7e001160bc31f4a8c7875a22c93ebdc63828dc3c8de828c41cbe8.jpg"><br><i>ワンチャンス、成就せず</i></td></tr></tbody></table>
 
 相手が《雷のトーテム像/Thunder Totem》を起動するために必要なマナを使い切った瞬間鈴木は叫んだ。
 

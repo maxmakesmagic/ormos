@@ -567,7 +567,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a711.jpg)
+![](https://i.ormos.uk/b5/61/b561682718afa7e9053df1e2e450d23ac90adfdb62f37cf9bdc20c494506f5a0.jpg)
 
 The past few months of speculation leading up to Worlds were focused primarily on the German team, and the Dutch team. Felix Schneiders and Mark Ziegner are two very capable players, and being lead by the best player in history doesn't hurt much either. If things work out the way many predicted, Kai Budde many find himself in a very familiar situation- playing on stage in front of cameras on Sunday. The only difference is that this time, national pride will be on the line in addition to the glory of personal achievement. So far this plan is right on track, with Germany on top of the standings as the day begins.
 
@@ -579,7 +579,7 @@ Caligaris opened the next pack and added to his Shelter with Embolden. Ziegner w
 
 Budde opened the next pack, and drafted Hallowed Healer over Divine Sacrament. The pack then came to Schneiders, and Budde signaled for his teammate to take Firebolt. Schneiders responded by showing that he wanted Gorilla Titan instead, which seemed to be okay with Kai. This was an odd choice, since Firebolt is one of the best commons available in *Odyssey*, and most players would certainly take it over the Titan. Argentina reaped the benefits of these odd picks, as Ostrovich got the Firebolt, and Caligaris took the Sacrament. In the following pack Michelena leaned into blue to supplement his green with Psionic Gift, and Caligaris got another great white card in Nomad Decoy. A late Aven Flock found its way to Budde.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a704.jpg)
+![](https://i.ormos.uk/9d/1d/9d1db0377d7e338afd3b4a6a7016e4871498b4a375f49740b533f9f5c2975afb.jpg)
 
 Ostrovich now opened his *Odyssey* booster, and took a first pick Last Rites. Michelena drafted Cephalid Looter, and Caligaris got a second Shelter. This left Schneiders with a great wheel of Krosan Archer and Nantuko Disciple. At this point in the draft, Schneiders was solid in red/green, Budde was white without a specific second color, and Ziegner was black/green. Ostrovich was locked into black/red, Michelena was essentially committed to blue/green, and Caligaris was white without a real second color.
 
@@ -589,7 +589,7 @@ Budde then opened his pack, and took Major Teroh, which wouldn't be incredible a
 
 Cornering yourself into a narrow set of options has potential to be horribly detrimental, and the next pack showed why. Ziegner took a second Butcher, and Caligaris took a second pick Teroh's Vanguard as he shook his head. He didn't want to commit to another color or leave the idea of drafting blue just yet, so he took a sub par card while Schneiders got Temporary Insanity and Budde took Waste Away. The next pack was a bit more kind, giving Caligaris the board dominating Hypochondria. *Torment* ended on a better note for Argentina, as Ostrovich picked up Mutilate. Still, when that same pack came around the table, Schneiders got Basking Rootwalla, Budde got Circular Logic to go with his Compulsion, and Ziegner got a second Mesmeric Fiend.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a703.jpg)
+![](https://i.ormos.uk/42/ee/42eece599b8b743e47c2a09d683e3a6bcbe8148c0ada5541a628db43b7b0ec7b.jpg)
 
 The first *Judgment* pack brought some very odd choices by the Argentineans. Michelena took Swelter, which was either a counterdraft or a third color splash. Caligaris, who *still* had no clear second color, took Vigilant Sentry, giving Masked Gorgon to Ziegner. The Gorgon is an absolute monster against a black/red deck such as Ostrovich's, and it may have been a huge error to let Ziegner get it. An alternative plan would have been to let Michelena counterdraft the Gorgon, while Caligaris took the Swelter and hoped to get a few more good late red cards for the white/red archetype such as Barbarian Bully and Ember Shot.
 
@@ -624,7 +624,7 @@ Schneiders: I think at that point I had an Elephant Guide and a Teachings alread
 
 **Sideboard:** In one of the first packs you opened Firebolt and Gorilla Titan. Kai wanted Felix to take the Firebolt, but Felix wanted the Titan.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a686.jpg)
+![](https://i.ormos.uk/e7/4d/e74d917919c39709fbe9d1299f271553fb8a9e25ce78f191894f4e316fe0b923.jpg)
 
 Schneiders: It would have been a better decision actually. I didn't know that I would get so many four casting cost creatures, so I don't really need the Titan anymore. It's still okay, but Firebolt would have been better I think.
 

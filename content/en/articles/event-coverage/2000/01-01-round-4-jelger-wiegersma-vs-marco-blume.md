@@ -44,7 +44,7 @@ archive_source:
   sha256: 2383790a61b10af334d79082d55412064816f0d22f3969374763cdbf6adaad82
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplis02/a971.jpg)*Marco Blume*
+![](https://i.ormos.uk/c5/a0/c5a09d1e92752c9a3c8a3842a3550052204c7b70e241a24fd522d641f2eebfe6.jpg)*Marco Blume*
 
 On one side a Pro Tour champion: the massive Marco Blume was a part of Phoenix Foundation (Budde, Blume, Baberowski) in Pro Tour New York. Across the red zone mat is a player that is known for Extended: Jelger Wiegersma made the Top 8 in Pro Tour New Orleans.
 
@@ -102,7 +102,7 @@ When Jelger went for his second Fact Or Fiction Blume blew up the Basics. When J
 Pile one: Roar of The Wurm, Counterspell  
  Pile two: Two Islands, Fact Or Fiction
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplis02/a970.jpg)*Jelger Wiegersma*
+![](https://i.ormos.uk/07/07/0707d604dee54930f32773796a13541738683423edc84b2faab541b820fcf068.jpg)*Jelger Wiegersma*
 
 The Dutch had another Basics and he wasn't afraid to play it. An Impulse didn't give Blume any answers so he let it resolve. A second Basics all but locked the game away.
 

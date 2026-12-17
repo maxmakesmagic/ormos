@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/Tribal%20Winner.jpg)
+![](https://i.ormos.uk/1c/88/1c88127a6ed922b3c98f8f3c2ee0eee340a5782182c095fb1cc7a98e17ea56de.jpg)
 
 日曜日のサイドイベント、部族の争い（Tribal Wars）が静岡に続いてここ神戸でも開催された。非認定の大会ながら、なんと優勝賞品はアンカットのフォイルシートと大判振る舞い。
 
@@ -123,28 +123,28 @@ render_recovery:
 
 などなど、盛りだくさんのサイドイベントで、誰もがどっぷり二日間マジック漬けの時間を過ごせたはず！？
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/Masashi.jpg)
+![](https://i.ormos.uk/57/cd/57cd1a680bd56ea91bb710007a2bca881ce83a0986806b3e2cebe3a4362b1990.jpg)
 
 今回のサイドイベントの充実ぶりはすごい！
 
 世界的スーパースターである大礒 正嗣が、な、なんと！　グランプリ本戦には目もくれずに二日間ぶっ続けでサイドイベントに出場中という異常事態。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/SGPT.jpg)
+![](https://i.ormos.uk/a5/d8/a5d89b2f2df629d4fe25de5ddfbf175b3a1907ae2fbaa91a32b5b22bb82238fb.jpg)
 
 ところで、日曜の夜21:00を迎えた段階で、大礒はスーパーGPTの決勝ドラフトに出場中。神戸の夜は更けていく...
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/NerfGun.jpg)
+![](https://i.ormos.uk/9d/d1/9dd1bbae1593757f45e1476da7679ccdeacf54b8b281848c0387abf35561cdb6.jpg)
 
 今回のグランプリでは、ナーフガンを使った射的大会といった縁日的な催しもご用意！　  
  各種プロモカードやイーブンタイドのファットパックといった景品があたる夏祭りはなかなか盛況。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/GunslingerYaso.jpg)
+![](https://i.ormos.uk/25/f0/25f0fb5d50bc28df2ee5ae5d3a2bea06ad6bf00653b55b4108396f4770ac9671.jpg)
 
 気軽に楽しんでいただくための「パックウォーズ」企画。ガンスリンガーで有名プレイヤーに挑戦して、勝てれば日本限定のMPS土地カードをプレゼント！
 
 「パックウォーズ」というのはというのはいわゆるワンブースターシールド戦の一種で、用意するものは以下の通り。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/PackWars.jpg)
+![](https://i.ormos.uk/cf/12/cf12bad6d61cf17a8f84987427a3d60957d78716711804a4562a5ac347a64987.jpg)
 
 お好きなブースターパック1つと、各3枚×5種の基本土地。  
  これだけ。
@@ -153,20 +153,20 @@ render_recovery:
 
 おそらく、ご想像いただいているものよりも遥かに面白い遊び方なので、モニターの前のみなさんも是非お試しください。オススメです。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/Artists.jpg)
+![](https://i.ormos.uk/79/42/794295e9a6c1a8208843227ff90fe6d8f68bc569b82d11ebd3df6680bf3b5715.jpg)
 
 Jim Murray氏とChippy氏のサイン会も大人気。人気カードを数多く手がける両氏だけに、両日とも大盛況だった。ちなみに普段のグランプリのゲスト・アーティストは一人だけなのだが今回は夏祭り（サマーシリーズ）仕様ということでダブルアップ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/Autograph.jpg)
+![](https://i.ormos.uk/86/d6/86d64f4f0b88bafee9142852e2c09ae0cc23b28da5c394ebef4b5b44c294f9e6.jpg)
 
 スタンダードを席巻する《目覚ましヒバリ/[Reveillark](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)》もJim Murray氏のアートワーク。  
  スケッチを頼んでみると、だいたいこんな感じで...
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/Autograph2.jpg)
+![](https://i.ormos.uk/e0/49/e049448c01e2764349376913f9c99121e5c492acf353efd1c5c6780f8599f559.jpg)
 
 はい、いっちょあがり。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/JIM.jpg)
+![](https://i.ormos.uk/b4/2a/b42af603679c5025b49b2327613893ffb70ae82bb40533a38ccf7dfe76e9d54c.jpg)
 
 **Jim Murray**　「これだけ熱意あるファンがたくさん日本にもいてくれるなんて感激だね。リクエストしてくれれば何でも描くよ！」
 
@@ -176,7 +176,7 @@ Jim Murray氏とChippy氏のサイン会も大人気。人気カードを数多�
  それもそのはず、優勝賞品はなんと...イタリア語版レジェンド。  
  このサイドイベントの大会のためだけにグランプリへとやってきた方も少なくないと言う。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/Legacy%20Tourney.jpg)*レガシートーナメント優勝の真下 智行と準優勝の岡本 和真*
+![](https://i.ormos.uk/c6/d5/c6d5a016b36d5a0201a4d02cb773d6592adff959684c5ea6e8c8eb5088e4f3ec.jpg)*レガシートーナメント優勝の真下 智行と準優勝の岡本 和真*
 
 そして、22：00にまでおよぶ激戦の中、二人の「スレッショルド」使いが見事に決勝戦へと勝ち進んだ。真下 智行が青緑赤（UGR）、岡本 和真（UGW）。そして、今回は真下に軍配が上がった。
 
@@ -326,7 +326,7 @@ Jim Murray氏とChippy氏のサイン会も大人気。人気カードを数多�
 </section>
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/Judge.jpg)
+![](https://i.ormos.uk/1d/a1/1da1f5966ce60799a634559db2d8f419f3daa74ae8deed5c5570ab92ea039c14.jpg)
 
 **ジャッジ一同**　「グランプリ岡山へのご来場、お待ちしております！」
 

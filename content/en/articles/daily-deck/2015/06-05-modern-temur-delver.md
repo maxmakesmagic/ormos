@@ -83,7 +83,7 @@ With the bannings of [Treasure Cruise](https://web.archive.org/web/2015060500000
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stubborn+Denial)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disrupting+Shoal)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupting+Shoal)
+[![](https://i.ormos.uk/65/3b/653b8da7603cbe673b39b8842e673fd627fd4918e6a82f9e117e9ac88df4a473.jpg)](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupting+Shoal)
 
  
 

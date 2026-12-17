@@ -44,7 +44,7 @@ archive_source:
   sha256: 741ade67b1d3a35435ce0a4f3fa0c31a9cb66953ccd32d743e253cedbe0a3812
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpana03/zvi_1.jpg)
+![](https://i.ormos.uk/7e/50/7e50af95eb1f5988f4a5c2495477d8111462fac576b19546bfa2fde75de6cf6b.jpg)
 
 Keen-eyed observers will notice the absence of Zvi Mowshowitz in the tournament pairings despite the fact that he was announced as participating in the tournament in the introductory blurb. Zvi did indeed register for the tournament but dropped prior to the start of the second round-long before he had even used up his full complement of byes.
 

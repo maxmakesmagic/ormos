@@ -281,7 +281,7 @@ render_recovery:
 
 ## Sunday, March 26: 11:42 am - Good Morning, Faddy Josh
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmadi06/b6.jpg)*Who are Faddy Josh?*
+![](https://i.ormos.uk/15/09/15097523b8d62e3e36c0418aa9e9446a5a72a40dceb0bfd3769c11a19f1029cc.jpg)*Who are Faddy Josh?*
 
 This is just a guess, but I'm certain there are more pleasant things to wake up to than the smiling face of Antonino De Rosa. Unfortunately for Tim Bulger and his Faddy Josh teammates, that's exactly what they were faced with this morning
 
@@ -299,7 +299,7 @@ Seat A - John Pelcak vs. Brian Ziegler
  Seat B - Chris McDaniel vs. Tim Bulger  
  Seat C - Jonathan Sonne vs. Takanobu Sato
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmadi06/n7.jpg)*Cedric Phillips and his willing victims.*
+![](https://i.ormos.uk/4a/38/4a38e0b3fa1e9522f76e0513cfd11b6797dddef94cac80b197b00dc74b8eef35.jpg)*Cedric Phillips and his willing victims.*
 
 After a pair of mulligans, Sato led off with three [Forest](https://web.archive.org/web/20060326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s in a row while Sonne' deck went right according to plan, casting [Dark Confidant](https://web.archive.org/web/20060326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) on turn 2, and then kicking a man while he was down by casting [Shrieking Grotesque](https://web.archive.org/web/20060326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Grotesque) to make Sato discard further. Another Grotesque a turn later saw Sato scoop up his cards as they headed into game 2.
 
@@ -402,7 +402,7 @@ Seat A - Rich Hoaen vs. Brian Lynch
  Seat B - Eric Froehlich vs. Ben Goodman  
  Seat C - Bob Maher vs. Melissa De Tora
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmadi06/b8.jpg)*Bob and Efro look to lock up another Top 4 appearance*
+![](https://i.ormos.uk/dc/8f/dc8f105b076937b9d7561de86b134526bef4425dac45b7ff457a598810a9fa41.jpg)*Bob and Efro look to lock up another Top 4 appearance*
 
 Eric Froehlich is the very definition of acerbic, setting off sarcasm detectors with practically every sentence he utters. The owner of a World Series of Poker bracelet, Efro has a magical talent of finding teammates that are quite frequently the best in the game at the time he plays with him. The big man with the biting sense of humor has posted three previous Top 4s in team competitions (two of them coming with Jonny magic by his side) and he's poised to do it again here this weekend, provided he, Hoaen, and The Great One can muster one more win in the next two rounds. Ben Goodman is the new kid on the block, and is here because Melissa De Tora and Brian Lynch's original teammate (Joseph Kambourakis) ran afoul of the DCI again, leaving the New England pair scrambling for a third. Goodman was happy to fill in (and to be fair, Mouth covered part of his plane ticket) and though they are out of Top 4 contention, his team still has a good chance to earn one of the slots to [Char](https://web.archive.org/web/20060326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char)leston, provided they can get past the behemoth of a Magic resume standing in their way.
 
@@ -422,7 +422,7 @@ Turn 4 [Persecute](https://web.archive.org/web/20060326000000/http://gatherer.wi
 
 Ghost Council from Froehlich after a lengthy stalemate just gave Goodman a target for his enchantments in hand, but Efro had two [Phyrexian Arena](https://web.archive.org/web/20060326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena)s going now, giving him three cards a turn, and Ghost Council is particularly good at shedding unwanted auras.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmadi06/b9.jpg)*You can't stop Akki Underling beatdown, you can only hope to contain it*
+![](https://i.ormos.uk/62/53/625397edd7519a38a191add169f86bf1ed1dbd35bb984c9c15969a88de1b18b9.jpg)*You can't stop Akki Underling beatdown, you can only hope to contain it*
 
 All three matches at this point had gone to a third game, with De Tora putting away Maher in a close one, and Hoaen doing the impossible by actually resolving an [Invoke the Firemind](https://web.archive.org/web/20060326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invoke+the+Firemind) for twelve cards against Lynch's grip full of counterspells. He was dead on the board the next turn from … [Akki Underling](https://web.archive.org/web/20060326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Underling) beatdown? Are you kidding? No, Lynch was not, and we even have the picture to prove it. In fact, Underling beatdown was exactly what put away the match for Lynch in game 3, giving the Mouth Memorial Society a victory without any help from Goodman.
 
@@ -436,6 +436,6 @@ Joseph Kambourakis Memorial 3 - 4815162342 0
 
 ## Sunday, March 26: 3:07 pm - The Finish Line
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmadi06/b10.jpg)*The Top Teams!*
+![](https://i.ormos.uk/6c/98/6c98b6163365dbfa5566b80919f26fc4e195fbd91cdcb3039bf3b3c2ceaf9cd1.jpg)*The Top Teams!*
 
 Faddy Josh have been in the Top 4 for three rounds now, and with beneficiary scoops from round 13 opponents, both FJB and 4815162342 also sealed up a spot for the elimination rounds, leaving The Top 8 vs. Cedric Phillips Stole My Bike as the only outstanding match that mattered. Sonne and Pelcak both won their matches quickly, giving CPSMB the final Top 4 spot, and setting up two brackets of experience versus youth. Maher, Hoaen, and Efro felt they had a very solid matchup advantage against Kyle Goodman's crew, while the battle between Faddy Josh and CPSMB looked to be a tossup. A star-studded finals is entirely possible, but the kids this week have proven very hard to beat, and after their performance this weekend, I'd find it hard to bet against Faddy Josh in any match.

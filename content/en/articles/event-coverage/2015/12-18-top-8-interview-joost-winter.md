@@ -44,7 +44,7 @@ archive_source:
   sha256: 7efa5c485f41b780f58477ae1ccf033b2277db67d8285d0fed90a42f9abb29a6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/349.JPG)
+![](https://i.ormos.uk/3a/82/3a82fb268415cd95aaf627353821dc9e9ec6f859a3205769a968a5be259811ef.jpg)
 
 Joost, a 20-yeard old from the Netherlands, went 5-1 in the draft and 4-0-2 in the standard playing accelerated blue.
 

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Kaja Foglio's **[Silhouette](https://web.archive.org/web/20050401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhouette)** from *Legends*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_790_pic1_en.jpg)
+![](https://i.ormos.uk/67/bd/67bda1955adbef13a60138a720ff47d6c51013daecadb07c3d89ed2fcb8eefd8.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Silhouette_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Silhouette_1024x768.jpg)  

@@ -135,7 +135,7 @@ render_recovery: []
 
 **[Stern Judge](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stern+Judge):** Your witness, defense counselor.
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl38_courtroom.jpg)
+![](https://i.ormos.uk/e1/c3/e1c3980bc15c14c51b764809d67da4ba738875479cc6cb3130ed288e81019a93.jpg)
 
 **Devin Low:** Thank you, your honor. But I don't need to question poor [Giant Solifuge](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge). I need to cross-examine... Mark Rosewater.
 

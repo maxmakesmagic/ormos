@@ -48,7 +48,7 @@ Coming into this round, there's a more on the line than "just" Worlds. Masashi O
 
 Standing in his way is Antoine Ruel. Antoine is also a potential winner in the race (albeit a very long shot), but would need a lot of things to go right to pull off first. However, you also have to take into account that his brother, Olivier, was at the top of the charts going into Worlds. With a lot on the line, there were plenty of eyes on this match between Magic superstars.
 
-![Wild Mongrel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Mongrel)
+![Wild Mongrel](https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg)
 
 So far, both players have an 8-6 record. When I verified this, Antoine winced. "I was 7-0!" I asked him if he'd had a bad draft day. "Yes. And a bad Extended day too." Then, after a glance toward his opponent: "So far."
 
@@ -62,7 +62,7 @@ Like all battles of this type, the key is often in the first few turns as the ag
 
 Next turn a [Mongrel](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mongrel) made it into play, but Oiso was able to resolve [Fact or Fiction](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction). Oiso chose the small pile of [Wrath of God](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) plus a Mox, sending [Cunning Wish](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish), [Island](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), and a Scepter to the graveyard. He wiped the board with [Wrath](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath), and Antoine had no creature for a follow-up, putting him dangerously behind if Oiso were able to keep drawing cards. A second [Fact or Fiction](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) from Oiso was countered on Ruel's turn, but that allowed Oiso to untap and resolve ForF No. 3, revealing five land.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm15_aruel.jpg)*Antoine, you should know better!*
+![](https://i.ormos.uk/aa/9b/aa9ba914c961da5343bd3aff938bf12e8903c2bc935b9dcd044da6fde0c304aa.jpg)*Antoine, you should know better!*
 
 Ruel's deck decided to put some offense out, giving him an [Aquamoeba](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba), which allowed a [Circular Logic](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) on Oiso's last business card of [Sensei's Divining Top](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). Well, except for the fact that Oiso could just pay the mana to get through the [Logic](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Logic). Antoine looked embarrassed.
 
@@ -76,7 +76,7 @@ Ruel pointed at him: "That's 1-1 now. My [Logic](https://web.archive.org/web/200
 
 If that sounds sloppy for Pro-level play, it certainly is, but that's the kind of thing that can happen when you play at this level of competition for three days straight, and there are two more after this! I can tell you from experience that this much **Magic** is grueling, and playing it across different formats each day makes it tougher yet. Playing in a Pro Tour event is hard enough, but it takes a special breed to make it through an event like Worlds without committing significant mistakes.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm15_oiso.jpg)*Don’t blame me, it has no text!*
+![](https://i.ormos.uk/41/16/41161547270439f2193bb39a0568c57db99becbc37671fcd5cdc186c657ba46c.jpg)*Don’t blame me, it has no text!*
 
 Both sides began racing, but the critical next turn saw Oiso avoid the deathblow by Wishing for [Wing Shards](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wing+Shards), wiping out three of the four attacking creatures since Ruel had flashed-back a [Deep Analysis](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), leaving Oiso enough life to make it through to another turn. He put it to good use, dropping Antoine to 3 with his Angel and using [Cunning Wish](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) No. 2 for an [Urza's Rage](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) to put it away.
 

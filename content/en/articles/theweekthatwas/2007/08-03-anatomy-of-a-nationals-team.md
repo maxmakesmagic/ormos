@@ -161,7 +161,7 @@ Thomas wanted to make sure no one thought he was getting a big head: "I am still
 
 Despite his assessment of himself as a 'lucky scrub' everyone who followed his progress saw that he acquitted himself admirably throughout the event, playing well, learning, and most importantly never forgetting he was there to have fun. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/sf_jacob.jpg)
+![](https://i.ormos.uk/b2/d3/b2d307e9848a6bb009e870f91b4a5be2485264c0c4fa333475be5028f919c82c.jpg)
 
 Michael Jacob, on the other hand, was there to do work. Mike is a professional gamer who has essentially found himself laid-off as the game he did the bulk of his work in rolled back their prize money and sent him looking elsewhere for some new streams of revenue. Not that **Magic** is anything new to the Michigan based player. 
 
@@ -195,7 +195,7 @@ There was a ton of banter in that match and, having seen him get into verbal jou
 
 "I play a ton of mental games," he confirmed. "I try to make my opponent feel incredibly comfortable with their position and with how I have a terrible hand. I actually won two games in this tournament that way. Against a Blink deck my opponent had two Blinks and two Hierarchs and he was at 11 life. I kept talking about how lucky he was to have a turn three Hierarch. So he tapped out to suspend Chronicler for some amount and I untapped and played [Timbermare](https://web.archive.org/web/20070803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timbermare), untapped my [Troll Ascetic](https://web.archive.org/web/20070803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic) with Moldevine Cloak, cast Might of Old Kroas and killed him. If he had just been playing correctly – if he hadn't listened to me – and just played Blink, Blink on Hierarch, he wins the game."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/qf_bennett.jpg)
+![](https://i.ormos.uk/19/17/1917ec8e3685fe714fc300cf96907faaaa16c6921800dae6ac0f293ffae28c27.jpg)
 
 The fourth member of the team was Michael Bennett, who played more **Magic** than anyone this weekend having to grind into the tournament the night before. Bennett came to the tournament in the same car as Thomas Drake but was not expecting to play in the main event.
 

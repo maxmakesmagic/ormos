@@ -88,7 +88,7 @@ It was white-blue everywhere for these two. In the quarterfinals, Ben Stark had 
 
 Stark opened with [Preordain](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) and didn't care for what he saw, sending both cards to the bottom. They both played out lands until Nakada's third-turn [Tumble Magnet](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet). Stark [Mana Leak](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)ed, and then eagerly untapped to get [Jace, the Mind Sculptor](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) into play. He [Brainstorm](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)ed, then passed it back to Nakada.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/sf1_nakada_stark.jpg"></div>&#10;&#10;			<div><i>Ben Stark and Naoki Nakada bring different styles of white-blue to the battle to get to the finals.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/92/5c/925ca1c90c3e3c72ea9f76a02cd705d02a79b49de48cd862b891f1f59248521a.jpg"></div>&#10;&#10;			<div><i>Ben Stark and Naoki Nakada bring different styles of white-blue to the battle to get to the finals.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Nakada played [Stoneforge Mystic](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic), fetching [Sword of Feast and Famine](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine). He passed with two mana open. Stark untapped and considered his options. He decided on a Stoneforge of his own, getting [Sword of Feast and Famine](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) as well. He [Brainstorm](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)ed with Jace, then cast a [Squadron Hawk](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) for two more, stuffing his hand and shuffling away the duds. He had a lone [Island](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) open, threatening [Spell Pierce](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce).
 
@@ -112,7 +112,7 @@ Stark gave the Sword to his [Stoneforge Mystic](https://web.archive.org/web/2011
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/sf1_stark.jpg"></div>&#10;&#10;			<div><i>The Stark reality of a PT semifinal.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/84/54/8454e12ab6499a10bb592e971554ef4785f369d793a710d2ebdd713ef123148d.jpg"></div>&#10;&#10;			<div><i>The Stark reality of a PT semifinal.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -138,7 +138,7 @@ Stark untapped and tapped five for [Baneslayer Angel](https://web.archive.org/we
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/sf1_nakada.jpg"></div>&#10;&#10;			<div><i>More like Na-CAW-da.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/b6/17/b6172772a690b30ab19fb72068384fcf5ccb34bb5483509869be5be3b2e5e223.jpg"></div>&#10;&#10;			<div><i>More like Na-CAW-da.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

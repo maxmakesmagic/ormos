@@ -54,7 +54,7 @@ The multiple Pro Tour top 8er explained.
 
 That's cause for disappointment, for sure, but not a cause to be leaving with ten rounds still to play, and top 8 very much still alive.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/willy%20edel,%20former%20magic%20invitationalist.jpg)
+![](https://i.ormos.uk/f1/92/f19235feabff13988f7b178b4087455cf8cd2474098806d98a039a4cc3ad6723.jpg)
 
 *Willy Edel, former Magic Invitationalist*
 

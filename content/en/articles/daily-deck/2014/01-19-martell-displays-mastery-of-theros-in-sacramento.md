@@ -82,7 +82,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-![](http://wizards.com//mtg/images/daily/events/gpsac14/martell_winner.jpg)  
+![](https://i.ormos.uk/01/c0/01c087ebbde3563552371ed64131fce5f0592d16b36dfe9e1204b70cef9afc37.jpg)  
 
 No. 13 Ranked Player Tom Martell has done it again. 
 
@@ -102,7 +102,7 @@ Congratulations once again to Tom Martell on his victory, and to all those who h
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpsac14/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -111,7 +111,7 @@ Congratulations once again to Tom Martell on his victory, and to all those who h
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
 
@@ -123,7 +123,7 @@ Congratulations once again to Tom Martell on his victory, and to all those who h
 
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></td><td></td><td> Streaming video coverage of Grand Prix Sacramento provided by Pro Tour Hall of Famers Ben Stark and Luis Scott-Vargas and Matt Sperling.</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></td><td></td><td> Streaming video coverage of Grand Prix Sacramento provided by Pro Tour Hall of Famers Ben Stark and Luis Scott-Vargas and Matt Sperling.</td></tr></tbody></table>
 
   
   
@@ -253,7 +253,7 @@ Congratulations once again to Tom Martell on his victory, and to all those who h
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsac14/mancuso_top8.jpg)
+![](https://i.ormos.uk/0e/5d/0e5dd4a33d5ff72b97031a20f80d0c49504f1e891cf83e0ad849228745707064.jpg)
 
 Adam Mancuso
 
@@ -280,7 +280,7 @@ Adam Mancuso
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsac14/maliszewski_top8.jpg)
+![](https://i.ormos.uk/5b/8f/5b8f8b5c9666403632c76f10c00b63a51b466313e34ed7864234e86d168c6697.jpg)
 
 Nathan Maliszewski 
 
@@ -307,7 +307,7 @@ Nathan Maliszewski
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsac14/yam_top8.jpg)
+![](https://i.ormos.uk/9b/2f/9b2f575edd30762679773504c7ce7567dd12e624d51cda2fa6d1393e0169f9ae.jpg)
 
 Philip Yam
 
@@ -334,7 +334,7 @@ Philip Yam
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsac14/pei_top8.jpg)
+![](https://i.ormos.uk/d7/01/d701a5014ef9ac8f183004a440d04412576e6e741ec0bcd7141ca108049cecb1.jpg)
 
 Eric Pei
 
@@ -361,7 +361,7 @@ Eric Pei
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsac14/miller_top8.jpg)
+![](https://i.ormos.uk/c6/92/c692ab1656d68563f43278c8bca11cd78786674501603d57f562be7cd32c8338.jpg)
 
 Ryan Miller 
 
@@ -388,7 +388,7 @@ Ryan Miller
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsac14/martell_top8.jpg)
+![](https://i.ormos.uk/ee/37/ee3777923b43a9f5fa9278267f08b72d4594fa96a9675c38060e918461f8637c.jpg)
 
 Tom Martell 
 
@@ -415,7 +415,7 @@ Tom Martell
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsac14/lewis_top8.jpg)
+![](https://i.ormos.uk/7e/01/7e0187f306babcc1a4cf8ef7da88b2086e2c979f0f851af5220391687bff20d4.jpg)
 
 Aaron Lewis 
 
@@ -442,7 +442,7 @@ Aaron Lewis
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsac14/voellmer_top8.jpg)
+![](https://i.ormos.uk/f5/02/f502a4285619734321ebfd8c40c20edcadf37ee3361071f056137cee5504e017.jpg)
 
 Andy Voellmer 
 
@@ -1168,7 +1168,7 @@ Tom Martell is currently ranked 13th in the world on the Top 25 Pro Rankings. Th
 
 The first pack had [Triad of Fates](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triad+of+Fates), but spending a first pick on a two-color card is a risky proposition. [Staunch-Hearted Warrior](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staunch-Hearted+Warrior) and [Observant Alseid](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid) made their way to the front of the pack and Martell eventually settled on [Observant Alseid](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid). 
 
-![](http://wizards.com//mtg/images/daily/events/gpsac14/dr_Martell.jpg)  
+![](https://i.ormos.uk/7a/64/7a64927e79b73691721cb10d5522ff818ed9e8971883cc856a8127a3a508b30c.jpg)  
 
 Pack 1 Pick 1: [Observant Alseid](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid)
 
@@ -1262,7 +1262,7 @@ Pack 3 Pick 11: [Aqueous Form](https://web.archive.org/web/20140119000000/https:
 
 Pack 3 Pick 13: [Asphodel Wanderer](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asphodel+Wanderer)
 
-![](http://wizards.com//mtg/images/daily/events/gpsac14/dr_Martell2.jpg)  
+![](https://i.ormos.uk/94/36/9436601cd163837a2937ff50de5edc1840e590b5d627cf534705c079c4c206ed.jpg)  
 
 Tom Martell may have wanted a Blue/White Heroic deck, but he was passed a very strong Black/White deck with some incredibly aggressive draws. Stay tuned for coverage of Grand Prix Sacramento to find out how Martell and his Black/White deck fare against the rest of the Top 8.
 
@@ -1291,7 +1291,7 @@ Andy Voellmer's deck is a little slower, but it can pack a punch. His green-blac
 
 Lewis wasted no time in getting an early lead with [Spearpoint Oread](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spearpoint+Oread) into [Bident of Thassa](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa) getting no major resistence from Voellmer, whose first play of the game was an [Insatiable Harpy](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insatiable+Harpy). Lewis dwarfed the play even further when he dumped more creatures onto the table with Wavecrash Titan and [Akroan Crusader](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Crusader). 
 
-![](http://wizards.com//mtg/images/daily/events/gpsac14/qf_lewis.jpg)
+![](https://i.ormos.uk/8e/ad/8eadba58e29c867a95b8e1719ce65a67af1c5248de19d4f4d932de61760779da.jpg)
 
 *Aaron Lewis*
 
@@ -1303,7 +1303,7 @@ Voellmer turned the life tides a bit with [Gray Merchant of Asphodel](https://we
 
 Voellmer led with [Flamecast Wheel](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamecast+Wheel) into [Nessian Courser](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser) in the second game, while Lewis's first play was [Wavecrash Triton](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton). [Flamespeaker Adept](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamespeaker+Adept) and [Aqueous Form](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) on the Triton followed, locking down a freshly played [Voyaging Satyr](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr). The enchanted Triton and Adept made quite a combo, with the scry from [Aqueous Form](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) triggering the Adept on each attack. [Minotaur Skullcleaver](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minotaur+Skullcleaver) came down with those creatures on the next turn, crashing Voellmer to 11. 
 
-![](http://wizards.com//mtg/images/daily/events/gpsac14/qf_voellmer.jpg)
+![](https://i.ormos.uk/74/a6/74a6c17295cbabcb9b5393a0186719c50a044c29527f22d83dea40aae81aec17.jpg)
 
 *Andy Voellmer*
 
@@ -1340,7 +1340,7 @@ Mancuso's deck, on the other hand, was much more about big ground creatures. His
 
 Pei was first onto the table with [Battlewise Hoplite](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite), which promptly ate a [Lightning Strike](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) from Mancuso, who followed up that turn with [Agent of Horizons](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons). However, Pei's next creatures were [Phalanx Leader](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phalanx+Leader) and [Heliod's Emissary](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Emissary), which backed Mancuso against a wall early on. [Traveling Philosopher](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traveling+Philosopher) and [Chosen by Heliod](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chosen+by+Heliod) soon came down, growing Pei's army. 
 
-![](http://wizards.com//mtg/images/daily/events/gpsac14/qf_mancuso.jpg)
+![](https://i.ormos.uk/64/a9/64a93c78b5b751e3bd4e523733497514849bc25d1500692d83b480c50895e91e.jpg)
 
 *Adam Mancuso*
 
@@ -1354,7 +1354,7 @@ The Hoplite traded with the [Nylea's Disciple](https://web.archive.org/web/20140
 
 Pei, however, was not done yet, as he cast [Evangel of Heliod](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangel+of+Heliod) to buy himself some time. It worked, as Mancuso no longer had any good attacks with his opponent stuck at 2. [Hopeful Eidolon](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) gave him a glimmer of a chance when it was bestowed on the [Evangel of Heliod](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangel+of+Heliod), but Mancuso continued adding creatures to his board, with [Satyr Rambler](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Rambler), [Spearpoint Oread](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spearpoint+Oread), and [Centaur Battlemaster](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Battlemaster) coming on subsequent turns. 
 
-![](http://wizards.com//mtg/images/daily/events/gpsac14/qf_pei.jpg)
+![](https://i.ormos.uk/58/80/58802ce465405d89e52295c69dbd51e476959389866202288a69df3f4f93cbc3.jpg)
 
 *Eric Pei*
 
@@ -1421,7 +1421,7 @@ Miller couldn't deal with the [Scholar of Athreos](https://web.archive.org/web/2
 
 Tom Martell defeats Ryan Miller in three games!
 
-![](http://wizards.com//mtg/images/daily/events/gpsac14/qf_ru.jpg)  
+![](https://i.ormos.uk/03/51/035176cbc361cd4fc6c1525dcdece075d4872f8bcb24268f29b04a1d7a4e8ee4.jpg)  
 
 **Philip Yam vs. Nathannael Maliszekski**
 

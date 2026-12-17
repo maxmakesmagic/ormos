@@ -165,7 +165,7 @@ Here is what I open:
 
  
 
-![Bringer of the Blue Dawn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bringer+of+the+Blue+Dawn)
+![Bringer of the Blue Dawn](https://i.ormos.uk/7d/f5/7df5ff99f9a64c2bc2112d7550591c8d907c7fad727521eddb726750a19d5114.jpg)
 
 [Battered Golem](https://web.archive.org/web/20040907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battered+Golem)  
 [Sylvok Explorer](https://web.archive.org/web/20040907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Explorer)  
@@ -561,7 +561,7 @@ It looks like [Door to Nothingness](https://web.archive.org/web/20040907000000/h
 
  
 
-![Door to Nothingness](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Door+to+Nothingness)
+![Door to Nothingness](https://i.ormos.uk/8c/e4/8ce442f53ea1faebf6ff4ed9406853943aeb2c857c43180eb386b55b85862ed1.jpg)
 
 Part of me, I must admit, is slightly disappointed. I mean, Door to Nothingness is cool, but it's just so *obvious* in a deck forced to dip into all five colors. You picked it, though, and that means the idea of winning with [Door to Nothingness](https://web.archive.org/web/20040907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness) makes you smile. As a result, next week expect me to really push the Door idea, and to do so without a [Fabricate](https://web.archive.org/web/20040907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate) or [Diabolic Tutor](https://web.archive.org/web/20040907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor) in sight. You have been warned.
 

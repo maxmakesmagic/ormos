@@ -44,7 +44,7 @@ archive_source:
   sha256: d7934b8dc8e02a5fce9c624eb852eb748afae0c263ccc146dc127c30874c5c79
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r11fm1_1.jpg)
+![](https://i.ormos.uk/97/fb/97fbf3c480918abf4d0c473b5b0d3d1c5e470a441b1fd10b3fd5cf667114c7bf.jpg)
 
 Jose Barbero is half a world away from home. Now living in Europe, but from Argentina, he is one of the top players from South America on the Pro Tour circuit. Helio is much closer to home - a mere 600 km away - but with the same score in this tournament: 9-1.
 
@@ -70,7 +70,7 @@ Felix came out with turn-two Talisman, turn three [Grimclaw Bats](https://web.ar
 
 The Portuguese fought back with Chiterring Rats, trading it for [Vulshok Berserker](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Berserker) while the South American was stuck at four lands. The Portuguese found an [Island](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and swung with his Bats at full throttle (pumping them three times to drop his opponent to ten) before dropping [Neurok Spy](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy).
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r11fm1_2.jpg)
+![](https://i.ormos.uk/f6/1c/f61c27d0090cce3490bf9b096c89281525bf6c3ffe53a23b8dfaedbdaf3ace65.jpg)
 
 Barbero played [Pulse of the Fields](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Fields) and Helio misread it, tapping his last mana to prevent it from returning unnecessarily. That meant Barbero could safely kill his Bats with [Granite Shard](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granite+Shard).
 

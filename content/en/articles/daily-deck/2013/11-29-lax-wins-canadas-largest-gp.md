@@ -62,7 +62,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-![](http://wizards.com//mtg/images/daily/events/gptor13/winner.jpg)  
+![](https://i.ormos.uk/22/41/22417d87fc05d8cd257d7fef5815aa1e8a97c286f08d98878e47f7703d4c64b3.jpg)  
 
 It's been a long time coming for Bostonian Ari Lax. The Gold-level pro has been seeking his first Grand Prix title for years, coming close in both Nashville back in 2010, and again in Providence earlier this year. Grand Prix Toronto marks his seventh Grand Prix Top 8, but more importantly, it also marks his first win. 
 
@@ -82,7 +82,7 @@ But for now, the weekend is about Ari Lax and his big victory. After years of cl
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](http://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gptor13/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -93,7 +93,7 @@ But for now, the weekend is about Ari Lax and his big victory. After years of cl
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
   
@@ -225,7 +225,7 @@ But for now, the weekend is about Ari Lax and his big victory. After years of cl
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gptor13/manfield_top8.jpg)
+![](https://i.ormos.uk/c1/2d/c12d4effaa326b310430e8842ce2eb9fa77b14bc30ddfc594bea46fab2c36978.jpg)
 
 Seth Manfield
 
@@ -250,7 +250,7 @@ Seth Manfield
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gptor13/jensen_top8.jpg)
+![](https://i.ormos.uk/ea/78/ea78552e7c10e79777421920ee96be0383a904e8a2f06a7f902fb24228cbecb4.jpg)
 
 William Jensen
 
@@ -275,7 +275,7 @@ William Jensen
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gptor13/ogreenc_top8.jpg)
+![](https://i.ormos.uk/d9/8b/d98b66d788ce6d2b6e98245059eb9243310766f7efa7228c1e30feba81b0f3c3.jpg)
 
 Greg Ogreenc
 
@@ -300,7 +300,7 @@ Greg Ogreenc
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gptor13/kraupa_top8.jpg)
+![](https://i.ormos.uk/1b/d3/1bd3ea3fb553f48e8a1a8a0a6f32d2e928f959aa4e2e7aa579789732a6634674.jpg)
 
 Richard Kraupa
 
@@ -325,7 +325,7 @@ Richard Kraupa
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gptor13/moir_top8.jpg)
+![](https://i.ormos.uk/19/0d/190d64f4c739c11d988fb700242f9e63703496a76451de7dd782bf6b3a582679.jpg)
 
 Ben Moir
 
@@ -350,7 +350,7 @@ Ben Moir
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gptor13/lax_top8.jpg)
+![](https://i.ormos.uk/59/ed/59ed6eb591e6b7d85691d746f5b8c58dc964b257a71630a1133ab0b6a821ec4c.jpg)
 
 Ari Lax
 
@@ -375,7 +375,7 @@ Ari Lax
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gptor13/smith_top8.jpg)
+![](https://i.ormos.uk/cd/ef/cdefa34a0ad799ed2c06542b72e325c2445e3e9758b1f16d554e2ebcab815d06.jpg)
 
 Robert Smith
 
@@ -400,7 +400,7 @@ Robert Smith
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gptor13/magalhaes_top8.jpg)
+![](https://i.ormos.uk/4d/7e/4d7e441dfecd3b113408ab382b9b8009bcddee5f0a6c50fdeaf09b703c386108.jpg)
 
 Edgar Magalhaes
 
@@ -1080,7 +1080,7 @@ The Story
 
 Rich Kraupa spent his qualifying season in a series of near-misses, only to earn an invitation to Pro Tour *Born of the Gods* the hard way with his Top 8 appearance here at Toronto. Two-Time Grand Prix Champion Seth Manfield also scored an invite to Valencia, which lets him defer his Silver Status invite to Pro Tour *Journey into Nyx* in Atlanta. Now it's time to battle for gold and glory. 
 
-![](http://wizards.com//mtg/images/daily/events/gptor13/qf_kraupa.jpg)
+![](https://i.ormos.uk/35/18/3518f0668371aa8e55dbed64cb4446d2d013b649120be0dde246c010999f90d6.jpg)
 
 *Richard Kraupa*
 
@@ -1094,7 +1094,7 @@ Game one was a brutal lopsided affair. Kraupa's first play of [Returned Phalanx]
 
 Game two was more Kraupa's speed. Manfield stumbled off the starting blocks, and after trading [Sedge Scorpion](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedge+Scorpion) for [Fleshmad Steed](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshmad+Steed) he couldn't find another threat until [Ill-Tempered Cyclops](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ill-Tempered+Cyclops). When Manfield went for the monstrous, Kraupa was ready with [Lash of the Whip](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+of+the+Whip). [Disciple of Phenax](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Phenax) made sure the path was clear, and then Kraupa started chaining enchantments on [Triton Fortune Hunter](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Fortune+Hunter). The game was soon his. 
 
-![](http://wizards.com//mtg/images/daily/events/gptor13/qf_manfield.jpg)
+![](https://i.ormos.uk/2e/2a/2e2ab83ab5f95a8f59363f8b8a155f3cd0f1ddacb8c291a18d6abe91c44a13fb.jpg)
 
 *Seth Manfield*
 
@@ -1131,7 +1131,7 @@ Lax kept a six card hand while Moir went to five. Lax had turn one [Tormented He
 
 ...until he hit land #6 and cast [Elspeth, Sun's Champion](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion). She made three tokens, and Lax suddenly froze. 
 
-![](http://wizards.com//mtg/images/daily/events/gptor13/qf_moir.jpg)
+![](https://i.ormos.uk/39/bf/39bfefbe33db127a4bc19bca7119946fcb4a05560c94aa79b2ebd707f127b926.jpg)
 
 *Ben Moir*
 
@@ -1157,7 +1157,7 @@ After a few turns of chump blocking, Moir ran out of spells, and as a result, ra
 
 In the final game, Moir had a fast start with [Priest of Iroas](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priest+of+Iroas), a [Flamespeaker Adept](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamespeaker+Adept), and [Purphoros's Emissary](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%27s+Emissary), along with [Magma Jet](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet+) to dispose of Lax's [Leafcrown Dryad](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad). However, Lax had some fine walls on the fourth and fifth turns with two [Nessian Courser](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser)s. The Emissary attacked in, and Moir promptly lost his Adept and [Satyr Rambler](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Rambler+) to a [Savage Surge](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Surge) when he went for a double block. 
 
-![](http://wizards.com//mtg/images/daily/events/gptor13/qf_lax.jpg)
+![](https://i.ormos.uk/d1/51/d151f7e3ed10ee61495f226484a456e1c556990bd955fcdc5e76eaa62f410fd2.jpg)
 
 *Ari Lax*
 
@@ -1186,7 +1186,7 @@ The Story
 
 David and Goliath. William Jensen is a Hall of Famer and widely considered one of the Top 5 Limited players of all time. Edgar Magalhaes is an amateur taking his first steps into the professional world. Welcome to the big leagues, kid.
 
-![](http://wizards.com//mtg/images/daily/events/gptor13/qf_jensen.jpg)
+![](https://i.ormos.uk/77/52/7752a3569ef1fa7eaf685f9a655d56acacd32bbb10e462d56263fa779c950c8e.jpg)
 
 *William Jensen*
 
@@ -1198,7 +1198,7 @@ The Match
 
 Magalhaes started the first game on the offensive. He played out turn-two [Fleecemane Lion](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) and then [Agent of Horizons](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons). Jensen summoned [Blood-Toll Harpy](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Toll+Harpy) and traded it off for the 3/2. Magalhaes had another copy at the ready. Jensen put up [Sealock Monster](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sealock+Monster) as a roadblock. Magalhaes made his [Fleecemane Lion](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) monstrous. Still it looked like a comfortable spot for Jensen. [Pharika's Cure](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Cure) took care of the second Agent and they both built up their forces. 
 
-![](http://wizards.com//mtg/images/daily/events/gptor13/qf_magalhaes.jpg)
+![](https://i.ormos.uk/1e/40/1e40376e3b065b9c173a37311a09bd62fd16a7d7af3c523a83ae2edd068f9d80.jpg)
 
 *Edgar Magalhaes*
 
@@ -1241,7 +1241,7 @@ The Games
 
 The first play of the match came from Ogreenc with [Omenspeaker](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker). It was enchanted with [Feral Invocation](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation) on the third turn. Smith's first play was [Lagonna-Band Elder](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lagonna-Band+Elder) on the third turn, but it was outclassed by Ogreenc's two mana creature, but the Elder was followed with [Heliod's Emissary](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Emissary), making attacks less beneficial for Ogreenc. The Emissary was bestowed with [Observant Alseid](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid), which held Ogreenc's board back temporarily. However, Ogreenc had [Anthousa, Setessan Hero](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anthousa%2C+Setessan+Hero), and he had a [Feral Invocation](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation) for it when Smith blocked with his bestowed Emissary. 
 
-![](http://wizards.com//mtg/images/daily/events/gptor13/qf_ogreenc.jpg)
+![](https://i.ormos.uk/c2/91/c291c646808742a3d7ed24c22f6585d068a4e4e22ef98014556ea4deed5e6cd2.jpg)
 
 *Greg Ogreenc*
 
@@ -1255,7 +1255,7 @@ However, the [Phalanx Leader](https://web.archive.org/web/20131129000000/http://
 
 Ogreenc had first action in the third game with [Omenspeaker](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker), which shipped two cards to the bottom. He followed it with [Agent of Horizons](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons), which Smith met with [Lagonna-Band Elder](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lagonna-Band+Elder). Ogreenc made his Agent unblockable and sent it in, dropping Smith to 16. Smith sent in the Elder, and the race was on. He added [Wingsteed Rider](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) to his board post-combat. Smith did not block when Ogreenc sent his Agent in again, and Ogreenc followed the attack with [Voyaging Satyr](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr) before passing back. 
 
-![](http://wizards.com//mtg/images/daily/events/gptor13/qf_smith.jpg)
+![](https://i.ormos.uk/2d/0c/2d0cb6452be2be67b027dcee7b11b64abedf9f6b3c1457eba0b82ba9e58a87bf.jpg)
 
 *Robert Smith*
 
@@ -1290,7 +1290,7 @@ The Games
 
 Lax led with [Bronze Sable](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable), and quickly gave it [Ordeal of Nylea](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Nylea), attacking in for 3 against Jensen's empty board. Jensen got his first creature onto the battlefield on the fourth turn, which milled a [Cavern Lampad](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Lampad), two Swamps, and a [Time to Feed](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+to+Feed) off of Lax's deck. The Sable attacked in again, and then again a turn later after receiving yet another Ordeal, this time [Ordeal of Erebos](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Erebos), which made the attacking Sable a 6/5 and robbed Jensen of two [Mnemonic Wall](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mnemonic+Wall)s. Jensen had an [Insatiable Harpy](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insatiable+Harpy), but he was already sitting at 6 life when Lax added [Erebos's Emissary](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary) to the table. 
 
-![](http://wizards.com//mtg/images/daily/events/gptor13/sf_jensen.jpg)
+![](https://i.ormos.uk/f3/d2/f3d27207ab581630fbb04ccc87d33be55123edad1e3c68601d744edfc92b59a7.jpg)
 
 *William Jensen*
 
@@ -1304,7 +1304,7 @@ Jensen, meanwhile, was content to cast Menmonic Wall, returning the [Sip of Heml
 
 Lax retaliated with [Ordeal of Erebos](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Erebos) and [Ordeal of Nylea](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Nylea), each cast on [Leafcrown Dryad](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad) and [Nylea's Disciple](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple) respectively. Jensen, meanwhile, cast [Mnemonic Wall](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mnemonic+Wall) to get back [Sip of Hemlock](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sip+of+Hemlock). [Time to Feed](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+to+Feed), however, let Lax clear away Jensen's only blocker (as the Centaur attacked on the previous turn), dropping Jensen to 1 with attacks. 
 
-![](http://wizards.com//mtg/images/daily/events/gptor13/sf_lax.jpg)
+![](https://i.ormos.uk/5c/1b/5c1b2255ba4256b63141457e4d254d7d49b7293cb22848f467cd877118ef1ebc.jpg)
 
 *Ari Lax*
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/785.jpg) 通算 6-3 での 6 番ポッドでセカンドドラフトを迎えた森勝洋。　  
+![](https://i.ormos.uk/f1/ba/f1ba9fa4416b4d0b80e266027c881a8d76e1101a7b23d2facac0f03e9b9c4c83.jpg) 通算 6-3 での 6 番ポッドでセカンドドラフトを迎えた森勝洋。　  
  下家に Euro Champ の Eivind Nitter 、2 つ上に England の Ben Ronaldson の姿があった。
 
 ### Invasion

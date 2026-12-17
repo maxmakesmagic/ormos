@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## Thomas Drake vs. Steve Sadin
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/R11_Drake_Sadin.jpg)*The 9-1s go head to head.*
+![](https://i.ormos.uk/5e/21/5e21dbac48050a60ea47e990c9bf709cdae29a35a1e88134c692be5a9276a0fc.jpg)*The 9-1s go head to head.*
 
 This is it, the battle for sole leadership of the standings. In one corner, we have Thomas Drake. If Thomas was a rookie to the Feature Match area a few hours ago, having three consecutive feature matches should make him a grizzled vet by now. Staring him down from across the table is Steve Sadin. Steve is rocking his second constructed choice for the tournament after a… let's just say "mishap" with his first choice. Standard aside, Steve went on an amazing 7-0 tear in the Limited portion of the event to end up where he is now.
 
@@ -64,7 +64,7 @@ Thomas Drake 1, Steve Sadin 0
 
 One of the things you have to be careful about in the touch-Blink deck is the chance that your Aethermage's Touch whiffs. Even when you hit a creature, sometimes it ends up being a [Court Hussar](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Hussar), which immediately dies. That being said, I will admit that I've seen a large number of large Dragons springing forth to wreak havoc on the game state. And Touching in a Hellkite at your opponent's end step is a usually 10 damage right there. Add in the [Momentary Blink](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink)s and it's easy to see what makes this deck so attractive to players.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/R11_Sadin.jpg)*Sadin's game face.*
+![](https://i.ormos.uk/c6/21/c6216af104f9626b97029aeb7e3af89c34a49443a2d674d902262d07bca070f6.jpg)*Sadin's game face.*
 
 The blue-green-white blink deck is no slouch either, though. Its major advantage comes from its lightning-fast mana acceleration thanks to [Wall of Roots](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) and [Edge of Autumn](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edge+of+Autumn). It also has access to [Mystic Snake](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) and the über-powerful [Loxodon Hierarch](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch). Those, combined with [Momentary Blink](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink), can lock a game just as well as the Hellkite can.
 
@@ -76,7 +76,7 @@ The second game started off with Steve ramping his mana up with a turn-two [Wall
 
 The Riders hit next turn, taking a [Hallowed Fountain](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain) with them. Steve sent his 'Goyf in for two on the following turn and sent it back to Thomas. Thomas spent the next couple of turns doing everyone's favorite tricks with [Avalanche Riders](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avalanche+Riders) and [Momentary Blink](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink) to take out another of Steve's lands and keep his Riders around. They started to hit Steve for 2 a turn now as well, since his [Wall of Roots](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) had gotten below 0/3 status.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/R11_Drake.jpg)*The Drake Equation*
+![](https://i.ormos.uk/91/79/9179085656b942a0a0ce409bc25f7eaa459f92f7e98884e341c2519525c82c0a.jpg)*The Drake Equation*
 
 Despite his dwindling mana sources, Steve still had a [Tarmogoyf](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) in play, and he used it to keep hacking away at Thomas's life total. A [Court Hussar](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Hussar) from Thomas prevented the offense from getting too crazy, though. There were only instants and dead lands in the graveyards. Steve started sending his morph in as well, and when Thomas blocked with his Riders and [Court Hussar](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Hussar), Steve used his Momentary blink to turn the vanilla morph shell into a huge [Akroma, Angel of Fury](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Fury).
 

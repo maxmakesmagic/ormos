@@ -44,7 +44,7 @@ archive_source:
   sha256: d8d9152d6085b0f863a1c135fdc246b9dd604033ebff18ea6e5dcc80ade75af6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/dr4_1.jpg)
+![](https://i.ormos.uk/bc/c6/bcc6c373282f2bc9f254a1cd352d6192956da80d62a21548e09aecdc1259ef71.jpg)
 
 The young Kazumasa Shiki has absolutely exploded on the competitive Magic scene in the past season. He came in 17th at Pro Tour New Orleans, won Grand Prix Okayama, and came in ninth at Pro Tour Kobe. With all these accomplishments he's currently leading the Rookie of the Year race, and it seems that he's poised to become one of the top players in not only Japan, but the entire world. This weekend has been no different so far, as he finished up yesterday's rounds with a perfect 7-0 record. He came in wearing a shirt that proclaimed "Undefeatable", although when joking around with friends he said he'd take it off as soon as he lost. Still, it shows that Shiki has a great deal of confidence, and is not just some rookie. He's not likely to be intimidated or crack under pressure, and he's out to prove himself once again by making the Japanese National team.
 

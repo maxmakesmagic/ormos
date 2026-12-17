@@ -94,7 +94,7 @@ render_recovery:
   - Pemmin's Aura
   occurrences: 56
 ---
-![](http://www.wizards.com/sideboard/images/gppit03/a960.jpg)
+![](https://i.ormos.uk/ff/bb/ffbb51c4243c6a81520de8a08ed03b84a2eb1d0cea86e14ab88b5c7816444673.jpg)
 
 2020 is the second highest ranked team in the world, but "we kind of sucked at the last two Team events," Elijah comments. Their team name comes from the players' average Limited rating when they formed the team, but according to Elijah, their ratings have fallen a bit since the team was formed.
 
@@ -120,7 +120,7 @@ Quite a few creatures later, Steve maintained control of the game. But John's de
 
 Mike swung with Macetail Hystrodon and another morph creature, which took Elijah down to twelve. He played out the last cards in his hand in an effort to stop the bleeding, but Goblins Turncoat and Machinist are not nearly enough to keep up. 
 
-![](http://www.wizards.com/sideboard/images/gppit03/a958.jpg)
+![](https://i.ormos.uk/06/78/0678a1da0d3ec6d268ca5563878bad8a01983514ff4354a85380e004479f593b.jpg)
 
 When Mike attacked with a morph creature and Elijah tried to kill it, Mike flipped over Warbreak Trumpeter. Five Goblins in play wasn't terrible for Mike, but Elijah shook his head and shuffled his cards around as he tried his best to deal with it. He cast Erratic Explosion on Mike's Goblin Machinist, which was activated in response, but Elijah flipped over three mountains and a Skirk Drill Sergeant. He was obviously bothered by this turn of events. 
 
@@ -142,7 +142,7 @@ Goblin Turncoat and Warbreak Trumpeter are the first creatures in play this game
 
 Mike runs out of creatures quickly, but then played a Berserk Murlodont in order to stop Elijah's deck from getting out of hand. Erratic Explosion found a Savage Firecat to kill the Murlodont quickly, and Elijah maintained near-complete control of the board for a few minutes.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a959.jpg)
+![](https://i.ormos.uk/98/4f/984fbadaedcea65832ef7aace4fd2e32817f1c04bb702ead6618585b90a8f186.jpg)
 
 Until Mike played Krosan Tusker, as huge beasts tend to give black/red decks major problems. Mike ends up on the winning end of a combat phase, as he unmorphed Battering Craghorn to try and kill Elijah's remaining Goblin Turncoat. Elijah played a bunch of smaller creatures, and Mike just couldn't keep up. Elijah's horde quickly overwhelmed Mike's creatures, even though they were much larger.
 

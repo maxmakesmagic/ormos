@@ -103,7 +103,7 @@ However, we're not there yet. Only this article separates me from two weeks of b
 
 Everlasting Goblins
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl69_fodder.jpg)  
+![](https://i.ormos.uk/02/d5/02d5c9bc0f9e805aeb60a6f411952614334afb5f6f8d1c0f1b220a294484d816.jpg)  
 
 As Mark Rosewater pointed out in [his article on Monday](https://web.archive.org/web/20100107000000/https://magic.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/mm/69), this web site has already seen a Goblin Week, which ran a whopping eight years ago. If you had told me in 2002 that Goblins would remain just as prevalent and popular in 2009, I probably ...would have straight-up believed you. Goblins have a somewhat mystical aura about them, and that's not just a reference to their overwhelming stench. Despite being so painfully dumb that they take relief-killers (anti-lenol?) and so hopelessly suicidal that they ran out of cousins ([Fodder Cannon](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fodder+Cannon)!), goblins somehow endure. The mythical concept of cockroaches simply never dying can reasonably be applied to Goblins throughout **Magic**. The difference is that I think we'd all rather a post-nuclear world be rebuilt by cockroaches than Goblins.
 
@@ -113,7 +113,7 @@ Hey, what's with all the headlines, Noel? That's your second one, and you haven'
 
 Goblin Dance Party
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl69_doTheGoblinDance.jpg)  
+![](https://i.ormos.uk/41/c2/41c2a52e49e7f7946912d9f3a8a580485618bbb7d95dbd77c68d38275eb6847f.jpg)  
 
 See? This section doesn't even have a collective theme, mildly unlike the others! Also, like Goblins themselves, the headlines themselves are slowly upping their surrealism and downing (?) their overall importance. Over these eight years, we've seen surefire Goblins under many different monikers. Some of these names were simple clan names, such as the Krark Clan, or the Goblins of various *Ravnica* guilds.
 
@@ -121,17 +121,17 @@ Other names were just bizarre. All the goblins of Kamigawa were called akki for 
 
 Goblin Drag Race
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl69_warBuggy.jpg)  
+![](https://i.ormos.uk/b4/67/b467ba4323a49abcf84aa50225d2d1c90a5d7428fd8d7797e0e81f7c163ea282.jpg)  
 
 Another characteristic of Goblins is their unnatural knack for hastiness. See the classic example of [Raging Goblin](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Goblin), or newer representative [Goblin Chieftain](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chieftain). In fact, if I wanted to imitate a Goblin's pace, I'd simplybegintotypelikethis. Unfortunatelythatgetsannoyingafterashortwhile. Atleasttheyhaven'tgotten[superhaste](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=superhaste)yet.
 
 And Ib's Heart Grew Six Sizes That Day
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl69_ibSplash.jpg)  
+![](https://i.ormos.uk/e6/75/e67572051d55a99f8b92c37b1a910c5cd1272e0a021df762fe8c3d4b62cb389a.jpg)  
 
 What better Goblin to discuss under a Johnny lens than the less-than-competent [Ib Halfheart, Goblin Tactician](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ib+Halfheart%2C+Goblin+Tactician)? Famous for his many quotes that appeared in flavor text, Ib can create Goblins out of thin air (or, more appropriately, thick rock) and can send them on suicide missions. For some reason, these Goblin tokens are willing to obey this often misguided request. But then again, some Goblin tokens yearn to be devoured by fearsome Dragons. Potayto, potahto.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ib+Halfheart%2C+Goblin+Tactician)](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ib+Halfheart%2C+Goblin+Tactician)
+[![](https://i.ormos.uk/e6/56/e656b2acd959456eaa6447f2c17bc9bad98e803515db19125cb8d3fde1e5289b.jpg)](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ib+Halfheart%2C+Goblin+Tactician)
 
   
 
@@ -277,7 +277,7 @@ The deck is pretty straightforward: Attack with changelings and reap one reward 
 
 Goblin Lackey II
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl69_warrenSplash.jpg)  
+![](https://i.ormos.uk/26/be/26bef58cfe6264bb5460784037f1f7492ff1b58ecfdf08c984004c833504d694.jpg)  
 
 That's what some are calling [Warren Instigator](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warren+Instigator), the first new mythic rare Goblin. These folks are referencing the powerful card [Goblin Lackey](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey), which became one of the few Goblins ever to get banned, due to its insane synergy with later printed Goblins such as [Siege-Gang Commander](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) and [Goblin Piledriver](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver). Since then, [Goblin Lackey](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey) saw the light of day in the *From the Vault: Exiled* product earlier this year, while its spiritual descendant entered the Standard fray not much later.
 
@@ -293,11 +293,11 @@ So imagine giving [Warren Instigator](https://web.archive.org/web/20100107000000
 
 Thing is, I already did the straightforward aggro thing during the last two decks. So I'm going unwieldy Johnny multi-card combo here.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+of+Fire"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Power+of+Fire"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Amoeboid+Changeling"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+of+Fire"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Power+of+Fire"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling"><img alt="" src="https://i.ormos.uk/0a/2b/0a2b2b3f21f6e178bc78b85cdc4fe06d25925a30eed4632ae2851bd806305de6.jpg"></a></div></div></td></tr></tbody></table>
 
 You want to have a [Power of Fire](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+of+Fire) on the Instigator early. Then, either cast or Instigate an [Amoeboid Changeling](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling) onto the battlefield. Use [Goblin Matron](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Matron)s to find everything, including your key Goblins. Finally, stick a [Cloudstone Curio](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio) on the board. When you're all ready ....
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cloudstone+Curio"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goatnapper"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goatnapper"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio"><img alt="" src="https://i.ormos.uk/f8/69/f869a8798bbec894e20c357dff89fca4e6fae2122d2cb6d0608df428b0bb1519.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goatnapper"><img alt="" src="https://i.ormos.uk/28/a9/28a97a425450809e9f8d1fe313167c971fe50fe55f369b2972c60054dfa1bba2.jpg"></a></div></div></td></tr></tbody></table>
 
 Using the changeling, transform your Instigator into a Goat. Ping your opponent once with the Instigator. Pop a [Goatnapper](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goatnapper) onto the battlefield; it will untap the Goatified Instigator. Ping your opponent again. Pop a second [Goatnapper](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goatnapper) onto the battlefield. This time, use the Curio to bounce the first [Goatnapper](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goatnapper) to your hand. In this way you will always have a [Goatnapper](https://web.archive.org/web/20100107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goatnapper) to pop in. Repeat until opponent is pinged to death.
 
@@ -355,7 +355,7 @@ Using the changeling, transform your Instigator into a Goat. Ping your opponent 
 
 About the Planeswalker Contest
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl69_pwTops.jpg)  
+![](https://i.ormos.uk/1e/4a/1e4ad6a17e377a9bf32615df35839d9b75ce2cb651cd4e58d4dd034b66f6f671.jpg)  
 
 As promised, I'll answer questions about the Planeswalker Contest I introduced [last week](https://web.archive.org/web/20100107000000/https://magic.wizards.com/magic/magazine/Archive.aspx?tag=FromtheLabamp;description=House%20of%20Cards) before I sign off for 2009. I'll also take this time to express my thanks to those of you who have already submitted what seem like fun entries.
 
@@ -377,7 +377,7 @@ A quick clarification: I may have stressed singletons too hard last week. Let me
 
 **What does "close to 60 cards" mean?** Sorry to be harsh here, but it means a maximum of 62 cards.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl69_superSecretPlaneswalker.jpg)  
+![](https://i.ormos.uk/17/d7/17d718948d3941b13e150c41eb5ade04331e76fdd1805e819c0e3e706346b217.jpg)  
 
 That's all the questions I received. And now for a quick hint: I would love to be able to feature all thirteen planeswalkers in the results article(s). I say this because I've already noticed that some 'walkers are getting more deck lists than others. Some haven't gotten any at all yet. I know it's only been a week. Still, this is food for thought!
 

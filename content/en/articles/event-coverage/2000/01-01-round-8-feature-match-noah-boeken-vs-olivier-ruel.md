@@ -44,7 +44,7 @@ archive_source:
   sha256: 09597861f4ca8e065ee8e73c0579dd544f790cec4d25ddf9b5b0a99eab4458fa
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/934.jpg)
+![](https://i.ormos.uk/a5/c6/a5c61343e3c7ac2873dbf012eb231cb7cf9066e85ea51fdcb0b53f37ab1f1704.jpg)
 
 Noah and Ruel flipped a coin and they agreed that the winner could either choose which chair to sit in or to play first. Olivier won the coin flip and chose to remain in his seat giving Noah the opportunity to play first. 
 
@@ -56,7 +56,7 @@ Noah mulliganed his first hand. Both players had a slow start and Noah's turn th
 
 This game ended quickly as Olivier got a game loss for not registering a Mogg Jailer. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/936.jpg)**Game 3** 
+![](https://i.ormos.uk/51/2a/512aa1cbc6a9f60f4c094d20a44cee51b0e192112e792ed6653ec5f38d58367d.jpg)**Game 3** 
 
 Noah played a second turn Blurred Mongoose and Olivier played a second turn Thornscape Familiar. Noah kept the pressure up by playing a third turn Pincer Spider and Olivier played a Fertile Ground and a Benalish Trapper. Noah attacked Olivier down to 14 and played his fourth land. Oliver attacked Noah to 17, played a land and Benalish Emissary kicking one of Noah's forests to the graveyard and created a ground stall. Next turn Olivier tapped the spider at the end of Noah's turn and played Fleetfoot Panther as an instant returning the Emissary. He attacked Noah down to 14, played his fourth land and with the help of fertile ground and Thornscape Familiar cast turn Treva. Being backed up by two tappers and Sabertooth Nishoba, Treva ended the match in a couple of turns. 
 

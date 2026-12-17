@@ -380,7 +380,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/qf4_bohny_gindy.jpg"><br><i>Charles Gindy and Nico Bohny battle under the gaze of the enormous Serra Angel statue.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4f/b2/4fb2cf6f536c6a9d38743a5900e9c40cf4279520b4331dfb56949089b047c5f8.jpg"><br><i>Charles Gindy and Nico Bohny battle under the gaze of the enormous Serra Angel statue.</i></td></tr></tbody></table>
 
 America’s Charles Gindy started his trip to this Top 8 at a PTQ, and now he was under the lights, the excitement of the moment showing in his face. Next to his sideboard he had placed a small strip of paper, the fortune from last night’s Chinese food: “You will make a name for yourself.” Gindy’s deck is one of the many flavours of Green-Black Elves, a descendent of Rock decks, with its focus on accumulating small advantages and making use of tons of mana.
 
@@ -406,7 +406,7 @@ Charles Gindy 1, Nico Bohny 0
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/qf4_gindy.jpg"><br><i>The Kid closes in.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5f/10/5f100ba3a5399b8ba72b33c9a5118bd35f79936115089311096a7f88407694e9.jpg"><br><i>The Kid closes in.</i></td></tr></tbody></table>
 
 Bohny led out the second game with Llanowar Elves, then Thoughtseized Gindy. He was not pleased with what he saw: two land, double Chameleon Colossus, Wren’s Run Vanquisher, and Tarmogoyf. He took a Colossus.
 
@@ -436,7 +436,7 @@ Gindy untapped and started thinking.
 
 Bohny settled on Imperious Perfect and passed before Bohny’s Thoughtseize exposed his secrets. He was sitting on Terror, Primal Command, Tarmogoyf and Imperious Perfect. Bohny took the Tarmogoyf, then tightened the screws with Slaughter Pact on the Perfect. His team smashed in for 9, leaving Gindy at 4.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/qf4_bohny.jpg"><br><i>What can you do?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/db/44/db44341b7e319e78d31c145753a0ca26b9ce504d6fbfdc9dddd538af07ae96eb.jpg"><br><i>What can you do?</i></td></tr></tbody></table>
 
 Gindy wasn’t ready to pack up. His deck served up a Profane Command, taking out one of the Birds and getting back Wren’s Run Vanquisher. Bohny paid for his Pact and surveyed his options. He swung for one with his Birds and gave it back.
 

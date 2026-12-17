@@ -455,7 +455,7 @@ render_recovery:
 ---
 * * *
 
-![Anton Jonsson](http://wizards.com/sideboard/images/ptsd04/fm17_1.jpg)
+![Anton Jonsson](https://i.ormos.uk/86/ee/86eedd6a9d9c663f262c65a846916088f3ced2ef16fd024d428716973a3b179c.jpg)
 
 Anton Jonsson lost the last round after going 7-0 to start the weekend. His opponent Ben Seck was paired up against him with a 6-2 record. Anton did not relish the prospect of losing another match to kick off Day Two, "This match is so important to me. I lost my first round today and if I start the day 0-2 after 7-0"
 
@@ -493,7 +493,7 @@ Ben played Aether Spellbomb, "Not that I am going to bounce your guy."
 
 "C'mon, please?" Ben also cast Thirst for Knowledge while Anton stared at lands. "You are having all the fun while I am not." Ben discarded one Frogmite and played another. The Frog ate the Berserker and Anton fell to five on the next turn. A turn later he laid down a hand of lands and proclaimed, "This is not going to cut it." 
 
-![Ben Stark](http://wizards.com/sideboard/images/ptsd04/fm17_2.jpg)
+![Ben Stark](https://i.ormos.uk/94/b8/94b85c4e0269b0dc7f142898d90003febd78a22cffd80c3302e636509fcf78b7.jpg)
 
 Ben sheepishly showed him his hand which contained Oxidize, Warhammer, and Regress.
 

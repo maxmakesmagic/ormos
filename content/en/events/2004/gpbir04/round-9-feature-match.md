@@ -73,7 +73,7 @@ render_recovery:
   - Savage Beating
   occurrences: 25
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/fm9_1.jpg) Both Mattias Jorstedt and Richard Moore ended yesterday with perfect records. Jorstedt is the winner of PT Yokohama while Moore is an amateur. To his credit Moore has put in some steady performances on the PTQ circuit in England but this will be a tough test for him as Jorstedt has a fairly strong black-red deck while Moore is stuck with an ungainly lumbering green-white deck.
+![](https://i.ormos.uk/93/5f/935fa8ebf488e280c81fdab2839e9b1a514b2cf641e29078712984b59d4931fc.jpg) Both Mattias Jorstedt and Richard Moore ended yesterday with perfect records. Jorstedt is the winner of PT Yokohama while Moore is an amateur. To his credit Moore has put in some steady performances on the PTQ circuit in England but this will be a tough test for him as Jorstedt has a fairly strong black-red deck while Moore is stuck with an ungainly lumbering green-white deck.
 
 ### Game 1
 
@@ -101,7 +101,7 @@ Moore reached 6 mana and passed his turn without playing anything.
 
 "Hmm, I wonder what," Jorstedt said, expecting the obvious Tangle Spider.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/fm9_2.jpg)
+![](https://i.ormos.uk/30/8e/308ee494cffac235a9452f741213ca41882cb757a21a56bbfc3ab6367177dcfb.jpg)
 
 Sure enough it jumped into play and Moore zipped in with the Spider and Golem on the following turn. He added a Pearl Shard to reduce the damage from the now 5/3 Pewter Golem.
 

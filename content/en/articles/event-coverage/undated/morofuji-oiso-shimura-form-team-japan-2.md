@@ -197,7 +197,7 @@ What he has not accomplished in his career is any kind of Domestic title. He has
 
 ### Game 1
 
-![Condescend](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Condescend)
+![Condescend](https://i.ormos.uk/14/a5/14a5bef58b1b5b22575997175e6b3486e72a040e3376b4cc2b0010692c1c6bb7.jpg)
 
 Both players led off with [Sensei's Divining Top](https://web.archive.org/web/20211128212551/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) although Mihara's was paid for with Yavimaya Coast. His deck is [Tooth and Nail](https://web.archive.org/web/20211128212551/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) but it is by no means an ordinary version. He calls the deck RazorTron and it features green, blue, and white mana in the main deck. For Game 1 he mixes [Condescend](https://web.archive.org/web/20211128212551/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend) into the Tooth package and has [Shifting Borders](https://web.archive.org/web/20211128212551/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifting+Borders) after board. (His white is for COP Red against the burn decks.)
 
@@ -219,7 +219,7 @@ Oiso - 1 Mihara - 1
 
 ### Game 3
 
-![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
+![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)
 
 Oiso wasted none of his usual mulligan deliberation on his opening hand. He looked at it for about fifteen seconds before sticking it back in his deck. Mihara threw his back as soon as Oiso seemed content with his six.
 
@@ -407,7 +407,7 @@ Morofuji led off the finals with the most ubiquitous card in Standard these days
 
 The red player animated his Nexus on turn three and equipped it with the Sword. He got in for five and a card. Morofuji completed his tron and destroyed the flying land with [Reap and Sow](https://web.archive.org/web/20211128212551/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap+and+Sow) - he still had his Elder holding the Genju back.
 
-![Darksteel Colossus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Colossus)
+![Darksteel Colossus](https://i.ormos.uk/cc/35/cc3585d34d350e81ddd6aa0827080bc872927beb9b1e4fb7d7ffbde16ca34b1a.jpg)
 
 Iyanaga had another Blinkmoth but it was hardly going to matter as Morofuji entwined [Tooth and Nail](https://web.archive.org/web/20211128212551/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) and fetched himself [Darksteel Colossus](https://web.archive.org/web/20211128212551/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) and [Eternal Witness](https://web.archive.org/web/20211128212551/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness). He saved the Witness for later and deployed the giant artifact creature and Kiki-Jiki. Jun'ya took 11. He killed the Kiki-Jiki with a [Magma Jet](https://web.archive.org/web/20211128212551/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) but still had an indestructible Colossus to contend with next turn.
 

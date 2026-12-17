@@ -91,7 +91,7 @@ render_recovery:
   - Wirewood Savage
   occurrences: 83
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a887.jpg)"It's not a PTQ..."
+![](https://i.ormos.uk/fd/2f/fd2f465cd8fb0ffe5a76d009f4f09ccb64aa1156fb6e81069566ad3de5958474.jpg)"It's not a PTQ..."
 
 Jordan Berkowitz could not quite get his mind around the idea that he was sitting in the feature match area on day 2. "I never thought I would see my name at the top of the standings and have it not be at a PTQ!"
 
@@ -105,7 +105,7 @@ Two players who are not even qualified for this event designed Jordan's deck. Un
 
 Had I walked past this match in the early turns I would have assumed I had stumbled upon a money draft. Jordan's turn two Wirewood Elf was answered by Masahiko's Sparksmith. Jordan used the elf while he had the chance to make a turn three Canopy Crawler showing Thoughtbound Primoc, Tephraderm, and Krosan Tusker. 5/5's on turn three can't be bad!
 
-![](http://www.wizards.com/sideboard/images/ptven03/a890.jpg)
+![](https://i.ormos.uk/ed/dd/eddde0575807f495f6d86c0aded40efe09626832672af1892c8fae5cb74b7c8f.jpg)
 
 Masahiko played a Piledriver and killed the elf to fend off Tephraderm for a turn. Jordan bashed his opponent down to 13 with his monster and played a Thoughtbound Primoc—I don't know that there is a single wizard in the entire field. Masahiko dropped to 11 when he Solar Blasted and shot the Canopy Crawler with his Sparksmith—Blastoderm it aint! The match continued to have the look and feel of an *Onslaught* Limited event.
 
@@ -133,7 +133,7 @@ Masahiko mulliganed twice which presented Jordan with a dilemma, "This is gettin
 
 Jordan pleaded with his deck, "C'mon stay on six deck...stay on six." He could not stay on six with only a comes-into-play tapped land, "For the love of god!" Jordan's deck does not mulligan especially well—especially with Canopy Crawler as a feature player. His five card hand was little better with a Tranquil Thicket as his only land. He had some cheap spells including Thoughtbound Primoc and Broodhatch Nantuko and decided against going to four.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a888.jpg)
+![](https://i.ormos.uk/bc/07/bc074233f4c83a14850caa32aa3dd9b54ee4aff9be9eb925ade501f3363e243c.jpg)
 
 Masahiko offered no early pressure playing only lands for three turns. Jordan drew into a Wooded Foothills and a Contested Cliffs and was able to play his Primoc. Masahiko missed land number four and had no play either—his hand was all Goblin Goons and Shocks. Jordan also missed land number four but played his second Primoc after coming over for two in the air. Before the turn came back to him, Masahiko double shocked the freshly baked flier.
 

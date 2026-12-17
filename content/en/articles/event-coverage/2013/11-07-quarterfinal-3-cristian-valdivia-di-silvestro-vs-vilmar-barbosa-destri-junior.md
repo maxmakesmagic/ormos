@@ -51,7 +51,7 @@ Two of those Mono Blue decks just happened to be paired in the first round, as t
 
 But now that he was here, it was anyone’s Top 8 to win.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/Quarters%20di%20Silvestro.jpg)
+![](https://i.ormos.uk/d1/1b/d11be942791c2807b3be76e0d91119f362192adcf0d23fa68ff7fa8039a1f593.jpg)
 
 Cristian di Silvestro
 
@@ -65,7 +65,7 @@ Both players began to mirror each other’s actions, flooding the board with mor
 
 It was Destri’s turn to start on the play, hopefully, for his sake, reversing the massive advantage Di Silvestro had enjoyed on the play.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/Quarters%20Destri.jpg)
+![](https://i.ormos.uk/f5/9d/f59deaea9515ce256d8b6428e3e7f232bd256b40c3cb50fb1f5222410b99c7db.jpg)
 
 *Vilmar Barbosa Destri Junior*
 

@@ -78,7 +78,7 @@ If you can't come up with one definitive answer, don't feel bad--it's a trick qu
 
 **Phoenix Foundation** (Kai Budde, Dirk Baberowski, Marco Blume)
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a967.jpg)
+![](https://i.ormos.uk/22/4a/224ae4bce05b5f4ab2135eb9eb814548ed9412475161a04bd437220daa087ea6.jpg)
 
 Phoenix Foundation is the most successful team in Magic history, with countless top finishes under their belts, including two Pro Tour wins. I caught up with Kai just as he was returning from the land station at the end of Round 2, and he was nice enough to answer my questions while goldfishing his deck. Marco and Dirk were also doing test draws in the adjacent seats, all the while laughing and joking in German.
 
@@ -130,7 +130,7 @@ SB: What is the first thing you do when you open your cards?
  Alex: We look at the white, black, and green first.  
  Justin: In general, those are the best to start with. It depends on the card pool--it's certainly not set in stone. 
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a983.jpg)SB: What are your ideal three decks, or color combinations?  
+![](https://i.ormos.uk/eb/43/eb438ce07c4dd38b29b9dae26ec2c212f0c116764411420373cb8a86c1a8e0f3.jpg)SB: What are your ideal three decks, or color combinations?  
  Alex (laughs): I think we just played against them.  
  Justin: I think this format is about the individual cards, rather than about color combinations. If you've got a very aggressive card pool, you can build blue-white, black-red, and green-x and you have your ideal decks. But this format is very much about maximizing individual cards.
 
@@ -154,7 +154,7 @@ SB: Do you think they're unconsciously mirroring their draft strategies in that 
 
 2020 is Canada's most illustrious team, with a Top 2 finish at Pro Tour - Boston last year. I was lucky enough to snag Elijah for a chat in between his Round 3 win and his next cigarette break, and he had some interesting things to say, describing a somewhat unique approach to Team Sealed deckbuilding.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a964.jpg)SB: What's the first thing you do when you get your cards?  
+![](https://i.ormos.uk/c5/9d/c59d99dd3f8f416e899b217bed53af02f016cd5f0d6bc76ffce28c42bf7a7f84.jpg)SB: What's the first thing you do when you get your cards?  
  Elijah: Sort them by colors.
 
 SB: And?  
@@ -184,7 +184,7 @@ SB: Do you do any metagaming with regards to what colors are in what seats?
 
 Anan Go Is Best Player, in addition to having probably the best name in the entire event, is exploding with Japanese talent. Though the language barrier prevented us from getting into too much detail, they were still able to provide me with some brief remarks. Thanks to Keita Mori of *Sideboard* Japan for helping with the translation.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a986.jpg)SB: What is the first thing you do when you open your cards?  
+![](https://i.ormos.uk/d7/8f/d78f0c13fcd1315a912b90ea7b3f43123cf99eafaa4dca3c91f65c1b478dfe64.jpg)SB: What is the first thing you do when you open your cards?  
  AGIBP: We look over all the cards and divide them into two piles--cards to use, and cards that are unplayable. From there, we start to make decks.
 
 SB: What are your preferred color combinations?  

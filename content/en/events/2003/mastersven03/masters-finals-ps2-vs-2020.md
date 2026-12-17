@@ -140,7 +140,7 @@ render_recovery:
   - Withered Wretch
   occurrences: 138
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a353.jpg)
+![](https://i.ormos.uk/7f/ba/7fbad2f160e3452b0ef722588f62c52ed5bfc0d810198c9439a3594e03e1d0c5.jpg)
 
 Just like all previous Team Masters there is a Japanese team in the finals. This time around it isn't Panzer Hunter though, as Poor Shark 2 took those down in the semifinals. Qualifying through winning Grand Prix Nagoya they have proven they're good at this team thing. Team 2020 qualified by placing second at Pro Tour Boston this season. Masashiro won the flip and decided to play first.
 
@@ -152,7 +152,7 @@ Masashiro 1 – David 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptven03/a354.jpg)
+![](https://i.ormos.uk/2b/2e/2b2eaefb79c22e0613090b58a32ecdc5545bc01274f256f84664e64e92fc4613.jpg)
 
 David chose to play first but he had to trade in his opening hand, which only contained land. His new hand wasn't that much better but at least it had some cycling cards so he could hope to draw some business spells. It didn't matter much though as Masashiro didn't play anything until his third turn. He cast a Boneknitter (no more jokes allowed!) but didn't play his third land. David pumped the fist and attacked with his morph, which he brought in last turn. He morphed a Voidmage Apprentice and cycled a Lonely Sandbar. During Masashiro's turn he screamed "No sir!" hoping that Masashiro wouldn't draw a land. He didn't and had to pass the turn without doing anything again. David's morphs took him down to 16 life and he added a Blistering Firecat to his arsenal. Masashiro drew a land during his next turn and morphed his Quicksilver Dragon, which traded for David's morphed Voidmage Apprentice, going down to 12 life. Masashiro played an Aven Redeemer next turn, but David unmorphed his Firecat and Craghorn and finished Masashiro off with a Solar Blast after Masashiro chose not to block with his Redeemer. 
 
@@ -164,7 +164,7 @@ Masashiro's opening was rather similar to those of the previous games. He played
 
 "No! No! Draw a dragon or something but not a land!!"
 
-![](http://www.wizards.com/sideboard/images/ptven03/a358.jpg)
+![](https://i.ormos.uk/f2/ec/f2ecaa581be9920597e8e85d74b9fa676a05f588ccbda68421a5333f5900065a.jpg)
 
 And indeed Masashiro didn't draw a land. He had to settle for just a morph, a Sootfeather Flock, on his turn. David morphed his Mistform Seaswift, keeping Meddle mana open. Masashiro drew into a land next turn and played a Vile Deacon. After unmorphing his Mistform Seaswift, David played Erratic Explosion on the Deacon and hit it for two. He had to put his Lightning Rift at the bottom of his library though, something he would rather not have to do at this point. Masashiro morphed his Boneknitter next turn, and David had to spend his turn doing nothing at all. Masashiro sent in his Gustcloak Harrier and his second morph. David blocks the morph with his morphed Snarling Undorak. Masashiro unmorphed his Boneknitter and regenerated it. David still killed it by cycling his Solar Blast on it though. Masashiro charged with all his creatures and David stopped the Headhunters, going down to 15 in the process. Exalted Angel came down in generic 2/2 form. Not knowing the threat Masashiro just played, David played out a Macetail Hystrodon.
 

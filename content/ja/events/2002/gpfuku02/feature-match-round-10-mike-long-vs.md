@@ -143,7 +143,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/931.jpg"><br><i>Mike Long</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f4/17/f4178590984038ea065f03ce1184cb7b99e2b0a95708b0077dcc722f95a49a11.jpg"><br><i>Mike Long</i></td></tr></tbody></table>
 
 Long 先攻。  
  お互い白青中心で、 Long が 4 ターン目に《ティーロの信者／Teroh's Faithful》を出せば、森田も出し、 Long が《エイヴンの群れ／Aven Flock》をだせば、森田も出しと、お互い全く通らない状況。
@@ -166,7 +166,7 @@ Long 1 - 0 森田
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/930.jpg"><br><i>Masahiko Morita</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7f/8e/7f8e84aa967a22535040bcf9f42143c1437f5ba787f4f2b21ffc02c776ed553d.jpg"><br><i>Masahiko Morita</i></td></tr></tbody></table>
 
 先手森田、 3 ターン目に土地が一度止まってしまい、 Long に《空翼のエイヴン/Skywing Aven》、《薄暮のインプ／Dusk Imp》と先行されてしまうが、森田も《オーラ術師／Auramancer》、《かそけき翼/Ghostly Wings》とコンボを揃え、場を固めに行く。
 

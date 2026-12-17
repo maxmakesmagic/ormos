@@ -426,7 +426,7 @@ Both playing mono-white? These crazy Japanese.
 
 Well, it wasn't quite mono-white. One of them was playing blue and the other green. It didn't really make too much difference to the [Sunlance](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunlance) I was holding in hand. Never expected that to have no targets in 2HG.
 
-![Oriss, Samite Guardian](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oriss%2C+Samite+Guardian)
+![Oriss, Samite Guardian](https://i.ormos.uk/bb/9a/bb9af1d8127a127fdb4b58375bb43b7e5967fbb3641bece87133a9958181554d.jpg)
 
 Fizz killed stuff as her deck was supposed to. This included an [Oriss, Samite Guardian](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oriss%2C+Samite+Guardian), which they replaced with a backup, and we took it out of action with [Melancholy](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melancholy).
 
@@ -470,7 +470,7 @@ We sat down and immediately things looked a little strange. I looked at their de
 
 Cue much laughing, obviously.
 
-![Sprout Swarm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprout+Swarm)
+![Sprout Swarm](https://i.ormos.uk/63/f2/63f2ebd1e8a8f0b908c9d0edaa32581ec82add4decaa53fcd74a243446477e4c.jpg)
 
 I did feel a little guilty as we'd sort of drafted reasonably serious forty card (or rather mysteriously forty-one card decks) with unfair cards like double [Sprout Swarm](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm). It felt a little unsporting on our parts.
 

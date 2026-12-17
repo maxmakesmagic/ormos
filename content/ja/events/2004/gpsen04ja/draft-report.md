@@ -701,7 +701,7 @@ render_recovery:
   - Vulshok Morningstar
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/db4_1.jpg)
+![](https://i.ormos.uk/e8/a0/e8a0044c718676b86351fb187a173ce9bd259a0ae3c74a3436effc85427e9a08.jpg)
 
 おなじみ岡本尋。（手抜きです）
 

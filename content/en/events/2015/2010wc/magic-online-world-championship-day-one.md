@@ -63,14 +63,14 @@ Once day one of the Individual World Championship was in the books, the twelve *
 
 But before the players could submit their decks, they were given some sweet, custom-made, limited-edition Mirran or Phyrexian Astro A30 Gaming headphones. That's one or the other, of course. In support of Phyrexia were Carlos Ramão, Mongkol Techarattanaprasert, Akira Asahara, Oliver Oks, Logan Nettles, Jakguy Subcharoen, and Shintaro Ishimura. A little outnumbered were the Mirran affiliates, Chris O'Bryant, Reid Duke, Brad Nelson, Meng Fan Xuan, and Bing Luke. Oh, and when I say limited edition, I mean these are the only guys who will ever have these. Ever.
 
-\>![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/mirphones1.jpg)
+\>![](https://i.ormos.uk/a1/43/a143bc7815080f61f51cf1652ef29e337b48c9fc217b1e8bc5b9158b6c12864a.jpg)
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/mirphones2.jpg)  
+![](https://i.ormos.uk/fb/6c/fb6c6b37a374a4383761f69a406d44bb3b1141984e7d9d6fc363630d8bcae827.jpg)  
 *Meng Fan Xuan shows off the Mirran contingents' Astro headphones.*
 
 So with the headphone faction selection out of the way, it was time to battle it out over four rounds of Extended. Before long it was clear that the forerunners would be Brad Nelson and Akira Asahara, the only players after three rounds still undefeated. Naturally, they put up their fisticuffs to duke it out in round four to see who would remain undefeated.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/phyphones.jpg)  
+![](https://i.ormos.uk/41/37/41371023f64e92f8ef8e66c5a54152baed8abd705cbcbad9c0b00c10d3414fab.jpg)  
 *Akira Asahara, Phyrexian (and 4-0)*
 
 Asahara took Game 1 easily with an early [Bitterblossom](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), after Nelson's Four-Color Control deck failed to deliver him an [Esper Charm](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esper+Charm) to deal with it. But if the presence of an Island or two near Asahara's [Bitterblossom](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) led you to believe he was playing a typical Faeries deck, think again. Game 2 showcased the true power of his deck, when—after a counter war with Nelson—Asahara resolved a [Polymorph](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph) on one of his [Mutavault](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s, putting none other than [Emrakul, the Aeons Torn](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) into play, leaving Nelson on three wins and a loss. Joining Nelson with that record were Ishimura with his Green-White [Summoning Trap](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoning+Trap) Aggro deck, and Nettles with the White Weenie build he designed with his cousin and fellow *Magic Online* World Championship competitor Reid Duke.

@@ -73,7 +73,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm12)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm12)
 
   
 [Orrin Beasley  
@@ -90,7 +90,7 @@ Kenji Tsumera
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm14)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm14)
 
   
 [Stanislav Cifka  
@@ -105,7 +105,7 @@ Thirteen rounds in, and we still have a gathering of Hall of Famers in the featu
 
 Tsumura, with a blue-red-green control deck, was up against the powerhouse that is Jund, as piloted by one of the games all time greats. Jon Finkel (another Hall of Famer in the feature match area) had described Damo da Rosa as being a real threat to his record number of Pro Tour Top 8s, with his conversion rate being somewhere between 25-30% across his entire career.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r13_pv_tsumera.jpg)
+![](https://i.ormos.uk/e2/e0/e2e0016412f9fe3db30df12742ae8db91b8fcdbfc27bc36d9f61bac7681ad55b.jpg)
 
 *Paulo Vitor Damo da Rosa and Kenji Tsumera, two new Pro Tour Hall of Fame members and both masters of *Magic*, square off for a shot at the Top 8.* 
 
@@ -115,7 +115,7 @@ Kenji would be on the play in this match, and with each player at four losses, t
 
 Things kicked off with a [Serum Visions](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) from Tsumera, which cleared a few less than optimal cards from the top of his deck. A [Mountain](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) followed, allowing [Lightning Bolt](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) on a turn two [Dark Confidant](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) from Damo da Rosa's Jund deck. [Liliana of the Veil](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) met a [Mana Leak](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), after which Tsumura kept his train a-rollin' with another [Serum Visions](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions). [Dark Confidant](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) number two went the same way as the first, with Damo da Rosa having missed his fourth land drop. Back when Jund was a deck in Standard, the easiest way for it to lose was to mana issues, and while Damo da Rosa's mana color mix was good, he could certainly stand to have a few more lands in play.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r13_tsumera.jpg)
+![](https://i.ormos.uk/67/d7/67d7d9048f5135124555948a8884d3dcc4bcf918946eb0a4517596bc64a48dd8.jpg)
 
 *Tsumera gets ready for a long battle, as Damo da Rosa's Jund deck was capable of some heavy hitting plays.* 
 
@@ -135,7 +135,7 @@ Both players went to their sideboards for game 2. Given that Tsumera had already
 
 On the draw, Damo da Rosa elected to mulligan his first seven cards, hoping to find better on a reshuffle to six. A turn one [Deathrite Shaman](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) from Damo da Rosa was certainly a fine start, especially in light of Tsumura having used a fetchland on the first turn (which would mean that the Shaman could legitimately accelerate things). This good fortune was heightened by the fact that Tsumera's first play was [Tarmogoyf](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), something that would be actively shrunk by [Deathrite Shaman](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) doing its thing. The Shaman allowed a [Lightning Bolt](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), and then [Inquisition of Kozilek](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) came. It saw three lands and a [Cryptic Command](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command). A swing and a miss, though Damo da Rosa did have quite a bit more information to work with.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r13_pv.jpg)
+![](https://i.ormos.uk/76/42/764231d255acb0a84f0ae91c8f5e6c070d1c5c143989446f6f83555cd7ed988a.jpg)
 
 *You can't be too sad about your [Inquisition of Kozilek](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) discarding nothing when you know there's nothing going on for a few turns.* 
 

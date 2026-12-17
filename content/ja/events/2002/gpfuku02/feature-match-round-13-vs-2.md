@@ -144,7 +144,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/912.jpg)  
+![](https://i.ormos.uk/bf/3a/bf3a5ac0d2b4dc284e0644622110075ecc58d9fff77a6c0c6eaeb6334d4d27c0.jpg)  
  黒土先手。  
  4 ターン目に《パーディック山の火猫／Pardic Firecat》で攻撃するのは良いのだが、場には山しかなく一見、事故を起こしているように様に思うが、手札を見ると、なんと真っ赤ではないか！  
  　デッキリストを確認すると確かに赤単で、この勢いに乗じて黒土はもう 1 枚《パーディック山の火猫／Pardic Firecat》を重ね、平林を攻撃する。
@@ -155,7 +155,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/911.jpg)平林先攻。
+![](https://i.ormos.uk/3c/82/3c8276ccace29c868c97c5d2d8410fbfa15722e98e7cb5809c24f462f2f46575.jpg)平林先攻。
 
 《渋面の溶岩使い/Grim Lavamancer》、《がむしゃらな略奪者/Hell-Bent Raider》、《パーディック山の火猫/Pardic Firecat》、《パーディック山の火猫/Pardic Firecat》と、まるで始めから用意されていたカードで戦っているかのような印象を受けるぐらい、黒土のデッキは良い回りをする。
 

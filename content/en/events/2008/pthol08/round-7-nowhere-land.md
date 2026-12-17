@@ -411,7 +411,7 @@ Jeremy rolled an eight on two six-siders, but Enevoldsen’s roll was merely ave
 
 Neeman kept his seven, while Enevoldsen sent his back to Paris, which might also not be close to Germany. The next six were playable and they were off.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r7_enevoldsen.jpg"><br><i>Thomas Enevoldsen and his opponent both start the round undefeated.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/86/a7/86a704ada48c54db6152e9a79f9156a1cc02cecb874aa6eca257e8599c252fe2.jpg"><br><i>Thomas Enevoldsen and his opponent both start the round undefeated.</i></td></tr></tbody></table>
 
 A Plains for Neeman was matched by an Island for Enevoldsen. An Island allowed Neeman to suspend Riftwing Cloudskate. Not to be outdone, Enevoldsen had a River of Tears, allowing him to land a Bitterblossom.
 
@@ -461,7 +461,7 @@ Both players kept their openers for the deciding game.
 
 Neeman started with Plains, and Enevoldsen kept pace with an Island. Neeman played his own Island for his turn, while River of Tears snuck a Bitterblossom into play, drawing a smirk from Enevoldsen.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r7_neeman.jpg"><br><i>Jeremy Neeman is a man with no lands.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/73/1b/731bd48cbe3f00d087f2220619cfb1cdbfec543a17c7ea2461ee140a3cf34c89.jpg"><br><i>Jeremy Neeman is a man with no lands.</i></td></tr></tbody></table>
 
 Neeman wasn’t about to have another game stolen, so he played a second Island and a Wispmare, destroying the Bitterblossom. Enevoldsen played Underground River and Thoughtseize via River of Tears, finding Pact of Negation, Reveillark, Momentary Blink, Careful Consideration, and Rune Snag, initiating a short exchange.
 

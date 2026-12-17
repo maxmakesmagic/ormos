@@ -44,7 +44,7 @@ archive_source:
   sha256: 537965805f3ae75d0ff7294a85d0287ab78d2075a075881fd62ef60f2b68f3be
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round7_Canali_Martin.jpg)*Quentin Martin and Pierre Canali reenact the Hundred Years' War.*
+![](https://i.ormos.uk/bb/40/bb40623da9be3260808e7cc9e20006d51ba956586fbe7f975b032b0a268cc8ce.jpg)*Quentin Martin and Pierre Canali reenact the Hundred Years' War.*
 
 I talked to Pierre Canali at breakfast on Thursday, and he said he was nervous before the tournament because he had not had time to prepare nearly as much as he would have liked. Work had been particularly busy for him lately, and he predicted an underwhelming performance for himself this weekend. Pierre of Thursday would be quite pleased to know that Pierre of Friday posted a 5-1 record through the first six rounds of the tournament and now needs only to defeat unwashed English vagabond Quentin Martin in order to give him very good position heading into the second day of Swiss. Martin obviously would like to be in the same boat, and drafted a fast red-white Rebels deck fully capable of allowing him to do just that.
 
@@ -58,7 +58,7 @@ Martin 1 - Canali 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round7_Martin.jpg)*Fun factoid: Quentin's hair does that naturally.*
+![](https://i.ormos.uk/ed/0d/ed0d887ef93d1daa768337a6022a4369299c57920bd5d0951c94bd93666e10e6.jpg)*Fun factoid: Quentin's hair does that naturally.*
 
 Martin again started the game with [Knight of the Holy Nimbus](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Holy+Nimbus), adding a Zealot right behind it, while Pierre opened with [Spiketail Drakeling](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiketail+Drakeling) and [Nightshade Assassin](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightshade+Assassin) (which killed the Zealot). Quentin cast [Amrou Scout](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Scout) and [Errant Doomsayers](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Doomsayers) a turn later, noting his strategy to be "mono-Rebel." Canali's army was a bit less homogenous, now sporting a pair of Drakelings, a Sliver, and the aforementioned Assassin. Martin was still keeping up reasonably well, but his mana was constrained, because he couldn't get past four lands, thus making certain he was only making one play a turn. [Shadow Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Sliver) from Canali gave the Frenchman more evasion, putting Martin on the brink of losing, but [Temporal Isolation](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Isolation) brought him right back, grimly clinging to 4 life. A slow-played, unmorphed [Brine Elemental](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental) then finished Martin.
 
@@ -70,7 +70,7 @@ Canali: "I am so tired. I keep waking up at 4AM every morning, and I cannot play
  Karsten: (from the peanut gallery) "You have to play the deck just like you are dancing salsa."  
  Canali: "If I think about salsa, I will think about sex, and with Quentin Martin sitting in front of me, I definitely don't want to think about that."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round7_Canali.jpg)*Don't think about salsa…*
+![](https://i.ormos.uk/dd/53/dd53fb873a88d38be5f0b7d7fe30f65e8f1ad179d2dda317ca3d7cbc4e0596dc.jpg)*Don't think about salsa…*
 
 For the third game in a row, Martin's deck came out exactly as scripted, this time delivering [Amrou Scout](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Scout) and [Errant Doomsayers](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Doomsayers) on turns 2 and 3, to Canali's obvious dismay. [Cavalry Master](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavalry+Master), [Coal Stoker](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coal+Stoker), and a [Rift Bolt](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) on Canali's [Vampiric Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Sliver) left Canali in a deep hole, one so deep that three removal spells could not help him dig out. Of course, the avalanche of unwanted lands did not help either.
 

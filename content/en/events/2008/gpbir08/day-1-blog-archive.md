@@ -121,7 +121,7 @@ render_recovery:
 
     *by Tobias Henke*
 
-![](http://www.wizards.com/sideboard/images/gpbir08/traders.jpg)
+![](https://i.ormos.uk/4d/9c/4d9c244f5ed6872f6186baa53a1993c846b6fac81bffcd957472aaf93020f368.jpg)
 
 The obvious question to ask the card dealers, especially at the first big event in a brand-new format: What are the bestselling cards today at the trade booth?
 
@@ -153,7 +153,7 @@ From the misery of L.A. to the glory of Birmingham (that's British irony right t
 
 ...and quick answers with:
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <p>&#10;        <b>Tomoharu Saito</b>&#10;        <br>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbir08/qq_saito.jpg">&#10;        <b>What is the best deck?</b>&#10;        <br> I don't know. Only had two days to test.</p>&#10;      <p>&#10;        <b>So what are you playing?</b>&#10;        <br> Faeries.</p>&#10;    </td>&#10;    <td>&#10;      <p>&#10;        <b>Marijn Lybaert</b>&#10;        <br>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbir08/qq_lybaert.jpg">&#10;        <b>What are you playing?</b>&#10;        <br> Faeries.</p>&#10;      <p>&#10;        <b>Is it good?</b>&#10;        <br> I guess. I didn't really have time to test.</p>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <br>&#10;      <p>&#10;        <b>Raphael Levy</b>&#10;        <br>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbir08/qq_levy.jpg">&#10;        <b>What are you playing? Please no more Faeries!</b>&#10;        <br> A weird five-color elemental deck...</p>&#10;      <p>&#10;        <b>Any specialty involved?</b>&#10;        <br> Horde of Notions!</p>&#10;    </td>&#10;    <td>&#10;      <br>&#10;      <p>&#10;        <b>Manuel Bucher</b>&#10;        <br>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbir08/qq_bucher.jpg">&#10;        <b>What are you playing?</b>&#10;        <br> An updated version of the deck Wafo-Tapa and I played in Hollywood.</p>&#10;      <p>&#10;        <b>The so-called &quot;Ten Commandments&quot;?</b>&#10;        <br> Yes, but actually it's only six, at least in the maindeck. The green one sucks. We only have two of those in the sideboard.</p>&#10;      <p>&#10;        <b>Any secret tech?</b>&#10;        <br>&#10;        <i>[laughs]</i> We got one Plumeveil in the deck, but in truth, that might just be the result of lack of sleep.</p>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <br>&#10;      <p>&#10;        <b>Olivier Ruel</b>&#10;        <br>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbir08/qq_ruel.jpg">&#10;        <b>What are you playing?</b>&#10;        <br> Faeries.</p>&#10;      <p>&#10;        <b>Is it good or didn't you test?</b>&#10;        <br> Quite obviously... <i>both!</i></p>&#10;    </td>&#10;    <td>&#10;      <br>&#10;      <p>&#10;        <b>Andre Müller</b>&#10;        <br>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbir08/qq_mueller.jpg">&#10;        <b>What are you playing?</b>&#10;        <br> A black, red, and white sort of aggro-control deck. But actually, you should ask me about the best tribe in the format.</p>&#10;      <p>&#10;        <b>Okay, what is it?</b>&#10;        <br> Assassins! <i>[Showing off his Scarblade Elite that allows his deck to get double duty out of his Nameless Inversions and Crib Swap.]</i></p>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <br>&#10;      <p>&#10;        <b>Jan Ruess</b>&#10;        <br>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbir08/qq_ruess.jpg">&#10;        <b>What is the best tribe in this Block format?</b>&#10;        <br> Kithkin. I nearly would have played the same deck in Hollywood (except for three Sunlance), so yes, it is very good.</p>&#10;      <p>&#10;        <b>Best card in the deck?</b>&#10;        <br> Burrenton Forge-Tender. I had them in the sideboard in Hollywood and they won me quite a few games. This time there even is one in the main to combat all those Firespouts.</p>&#10;    </td>&#10;    <td>&#10;      <br>&#10;      <p>&#10;        <b>Stuart Wright</b>&#10;        <br>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbir08/qq_wright.jpg">&#10;        <b>What are you playing?</b>&#10;        <br> Five-color control.</p>&#10;      <p>&#10;        <b>The so-called &quot;Ten Commandments&quot;?</b>&#10;        <br> Uh... kind of. But different.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <p>&#10;        <b>Tomoharu Saito</b>&#10;        <br>&#10;        <img src="https://i.ormos.uk/fc/6b/fc6b14bbee65ff7a44747672e1cc43d0078602f511b2638bb1bfa444a3f24cd0.jpg">&#10;        <b>What is the best deck?</b>&#10;        <br> I don't know. Only had two days to test.</p>&#10;      <p>&#10;        <b>So what are you playing?</b>&#10;        <br> Faeries.</p>&#10;    </td>&#10;    <td>&#10;      <p>&#10;        <b>Marijn Lybaert</b>&#10;        <br>&#10;        <img src="https://i.ormos.uk/59/08/590867a98f91b99a4fde807253028d816380882da1a651f9bdbd50950b43d3b2.jpg">&#10;        <b>What are you playing?</b>&#10;        <br> Faeries.</p>&#10;      <p>&#10;        <b>Is it good?</b>&#10;        <br> I guess. I didn't really have time to test.</p>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <br>&#10;      <p>&#10;        <b>Raphael Levy</b>&#10;        <br>&#10;        <img src="https://i.ormos.uk/a5/30/a530277507ea04c2ef948f7a7cdba58bbf4ed70c5efb03e71d494a0bf3cd8626.jpg">&#10;        <b>What are you playing? Please no more Faeries!</b>&#10;        <br> A weird five-color elemental deck...</p>&#10;      <p>&#10;        <b>Any specialty involved?</b>&#10;        <br> Horde of Notions!</p>&#10;    </td>&#10;    <td>&#10;      <br>&#10;      <p>&#10;        <b>Manuel Bucher</b>&#10;        <br>&#10;        <img src="https://i.ormos.uk/86/15/8615389b17b5a45513fc0375ea4074a87e1eb51742a2d3f5c79d59a43b0ebe53.jpg">&#10;        <b>What are you playing?</b>&#10;        <br> An updated version of the deck Wafo-Tapa and I played in Hollywood.</p>&#10;      <p>&#10;        <b>The so-called &quot;Ten Commandments&quot;?</b>&#10;        <br> Yes, but actually it's only six, at least in the maindeck. The green one sucks. We only have two of those in the sideboard.</p>&#10;      <p>&#10;        <b>Any secret tech?</b>&#10;        <br>&#10;        <i>[laughs]</i> We got one Plumeveil in the deck, but in truth, that might just be the result of lack of sleep.</p>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <br>&#10;      <p>&#10;        <b>Olivier Ruel</b>&#10;        <br>&#10;        <img src="https://i.ormos.uk/cd/88/cd88c5cff8642ba05a0196d5e39d9fad02a0a57eae8c594dcd631f6ed9811c2e.jpg">&#10;        <b>What are you playing?</b>&#10;        <br> Faeries.</p>&#10;      <p>&#10;        <b>Is it good or didn't you test?</b>&#10;        <br> Quite obviously... <i>both!</i></p>&#10;    </td>&#10;    <td>&#10;      <br>&#10;      <p>&#10;        <b>Andre Müller</b>&#10;        <br>&#10;        <img src="https://i.ormos.uk/91/9c/919cd337da95a20ba5ab633bbd5890fd49fe62c083af70c688db8f223834f8db.jpg">&#10;        <b>What are you playing?</b>&#10;        <br> A black, red, and white sort of aggro-control deck. But actually, you should ask me about the best tribe in the format.</p>&#10;      <p>&#10;        <b>Okay, what is it?</b>&#10;        <br> Assassins! <i>[Showing off his Scarblade Elite that allows his deck to get double duty out of his Nameless Inversions and Crib Swap.]</i></p>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <br>&#10;      <p>&#10;        <b>Jan Ruess</b>&#10;        <br>&#10;        <img src="https://i.ormos.uk/0e/d5/0ed528d05cac55653dd9cc36b2c08048c2637d928ce4fe3828a74dfa5c0d2b1c.jpg">&#10;        <b>What is the best tribe in this Block format?</b>&#10;        <br> Kithkin. I nearly would have played the same deck in Hollywood (except for three Sunlance), so yes, it is very good.</p>&#10;      <p>&#10;        <b>Best card in the deck?</b>&#10;        <br> Burrenton Forge-Tender. I had them in the sideboard in Hollywood and they won me quite a few games. This time there even is one in the main to combat all those Firespouts.</p>&#10;    </td>&#10;    <td>&#10;      <br>&#10;      <p>&#10;        <b>Stuart Wright</b>&#10;        <br>&#10;        <img src="https://i.ormos.uk/f6/ac/f6acb16a0c42b777166052f882cc5f369fb0cd0347d6868f67f7da17ef682aa6.jpg">&#10;        <b>What are you playing?</b>&#10;        <br> Five-color control.</p>&#10;      <p>&#10;        <b>The so-called &quot;Ten Commandments&quot;?</b>&#10;        <br> Uh... kind of. But different.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
   
@@ -164,15 +164,15 @@ From the misery of L.A. to the glory of Birmingham (that's British irony right t
 
 ...and they have brought their father with them. The huge Planeswalker depictions decorate all the GPs this year:
 
-![](http://www.wizards.com/sideboard/images/gpbir08/aleksibriclot1.jpg) 
+![](https://i.ormos.uk/a8/e3/a8e3495c2ad1beb966bb8b37363770b096120e9bba2fd9309c3709d28de0b5b5.jpg) 
 
 But only on a very special occassion do they bring the family. Artist Aleksi Briclot, who painted the fearsome five, is here this weekend to sign cards and give some of them an exclusive, customized artwork:
 
-![](http://www.wizards.com/sideboard/images/gpbir08/aleksibriclot2.jpg) 
+![](https://i.ormos.uk/a9/a7/a9a754892b39c5b35aaa1336f5574c6e7959cc5e22d3d05ffa97af9cb01a27db.jpg) 
 
 While usually there are always two artists on duty (like the Sith, actually), this time he is all by himself. Nonetheless, no one seems to be disappointed. In fact, crowds and crowds of players are laying siege to his booth:
 
-![](http://www.wizards.com/sideboard/images/gpbir08/aleksibriclot3.jpg) 
+![](https://i.ormos.uk/ca/83/ca83761aeaf6afdff1dabd88a50ec6bfd32b757640dda7d9bf4e9ea4f02eab24.jpg) 
 
   
   
@@ -196,7 +196,7 @@ How many soccer cliches can I get into the coverage? Well, it's a game of two ha
 
 Who better to watch for the fourth round, as the world's finest enter the fray for the first time on this weekend thanks to their three byes, than Constructed mastermind Guillaume Wafo-Tapa? Sitting across from him is Irishman Sean Fitzgerald.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpbir08/fmrd4_wafotapa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Guillaume Wafo-Tapa, having all the answers.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c7/06/c706661502227f92285c6aa51806f91c791260bc888c48c596edd5a99d377cd0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Guillaume Wafo-Tapa, having all the answers.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Guillaume won the die roll and after a moment's deliberation decided on a mulligan. He kept his six, while his opponent went with his opening seven. Wafo-Tapa started off with Reflecting Pool, Mystic Gate, and Island into an evoked Mulldrifter, whereas his opponent had Primal Beyond, Shimmering Grotto, Smokebraider, and a Mountain to allow him to put his own Mulldrifter into play instead of the graveyard.
 
@@ -206,7 +206,7 @@ Wafo-Tapa cleared the table with Austere Command, but could only watch in dismay
 
 Shriekmaw from Wafo-Tapa got rid of the opposing Mulldrifter and his own finally came into play due to Makeshift Mannequin. A replacement Mulldrifter came down for the Irish player, but a second one got countered with the help of Broken Ambitions.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpbir08/fmrd4_fitzgerald.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sean Fitzgerald, hard pressed for an answer.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/58/8c/588ce767091d00ebd676399d3c79391407025388df80ad367ba38504ec00cab8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sean Fitzgerald, hard pressed for an answer.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Fitzgerald's third Mulldrifter traded with the Mannequin'ed Mulldrifter and his fourth one came down, while Wafo-Tapa had yet another Makeshift Mannequin. For all the Mulldrifters entering and leaving play, this time Spitebellows took care of Wafo-Tapa's and Cloudthresher took down Fitzgerald's. Finally the sky was cleared.
 
@@ -278,7 +278,7 @@ An interesting bad beat occurred in round five, when Helmut Summersberger faced 
 
 This pair of players has yet another story to tell. Florian Pils of Germany could only get a flight this morning and would have been late for registration *and* the player meeting *and* didn’t have a deck yet. Only, with three byes he could be on time for his first round of actual play... So Austrian pro Summersberger offered to register Pils and submit a decklist for him -- the exact same 75 cards, which Pils then assembled with the help of a whole cast of other players. Imagine the look on his face when these two then had to square off in round five and Pils even defeated Summersberger. What a way to repay one’s debt.
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://www.wizards.com/sideboard/images/gpbir08/pils_summersberger.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Still friends: Florian Pils, Helmut Summersberger</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/c5/f6/c5f6fd079deeb441c831dd98688f698a10dc39571fdb23e77ba6ff95cda3f1cf.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Still friends: Florian Pils, Helmut Summersberger</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
   
@@ -308,7 +308,7 @@ Meanwhile Michael’s lack of cards came back to hurt him. He was cut off from a
 
 Duke quickly scooped, when Nakamura added Vendilion Clique and Mistbind Clique to his side of the board, then turned all of that sideways...
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpbir08/fmrd7_duke.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Michael Duke looking unhappy.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9b/e4/9be4eb26e34dac620256b9461de4c9187b4e8c01eb2b4646a8e979dd1b49b9d1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Michael Duke looking unhappy.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Shuuhei Nakamura 1 - 0 Michael Duke**
 
@@ -320,7 +320,7 @@ As they shuffled for Game 3, the Englishman said, “Let’s hope, we gonna get 
 
 And indeed no mulligans were taken in the all-deciding third duel. Nakamura’s first play, however, was Bitterblossom on turn three, while Duke had Goldmeadow Stalwart, Knight of Meadowgrain, as well as Wispmare to get rid of the enchantment. When Duke attacked on his next turn, Nakamura’s Mutavault blocked Goldmeadow Stalwart. Duke tried to avoid the trade by means of Thistledown Liege, but the Japanese had Nameless Inversion for the Liege.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpbir08/fmrd7_nakamura.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shuuhei Nakamura awaits destiny.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/63/7b/637b715ee1368b1463c20446179fc99944d152c3b8cc0b57d3b16b1c5a13de16.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shuuhei Nakamura awaits destiny.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Next, Wizened Cenn got countered by Cryptic Command which also returned the Knight of Meadowgrain to Duke’s hand. Nakamura was now at five life and desperately in need of blockers. All he could manage was another Mutavault which blocked Duke’s own Vault and survived with the help of a flashed Scion of Oona. Wispmare, however, got in for another two points of damage thanks to Rustic Clachan. And then Spectral Procession even produced three more attackers...
 
@@ -345,7 +345,7 @@ Künzler didn’t have any follow-up. As it turned out, he was actually rather m
 
 Oona, Queen of the Fae herself entered play... but not for long, as two Nameless Inversion took care of that problem. Meanwhile Cloudthresher didn’t dare to attack because of the Mistbind Clique and Künzler’s second Bitterblossom (the first one being championed by said Clique).
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpbir08/fmrd8_kuenzler.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Künzler's clock counts down.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3f/82/3f829541ea6539b5b6dc179bef6aa1456dbb4de2a2dd52868ce10603d39d9dfc.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Künzler's clock counts down.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Firespout number one got countered by Cryptic Command, Firespout number two got countered by Spellstutter Sprite, and Firespout number three finally hit. Now Knörr bravely moved into the red zone. Together with another Nameless Inversion Mistbind Clique took down Cloudthresher, returning the second Bitterblossom to play. But to no avail, as Knörr had Austere Command ready. Meanwhile Kitchen Finks had entered play on Knörr’s side and now Künzler, who had already lost quite a few points of life to his stingy Blossoms, suddenly was on a serious clock.
 
@@ -357,7 +357,7 @@ The Swiss began this game, but Knörr had the first play with Leaf Gilder. Künz
 
 He devised the devilish plan of not allowing Knörr to ever get to six mana, taking out the Leaf Gilder with Nameless Inversion and subsequently attacking his mana with two Mistbind Cliques. It worked out in the end, but only because Knörr never even found a sixth land. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpbir08/fmrd8_knoerr.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mana-dry Knörr can't catch a break.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/60/58/60588f457b691310f5ce7f89af04de643cc53e181d429ff163b318fae35bd78d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mana-dry Knörr can't catch a break.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Matthias Künzler 1 - 1 Sebastian Knörr**
 

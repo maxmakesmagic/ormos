@@ -98,7 +98,7 @@ It was quite common to see a thread on those old usenet groups with posts from C
 
 There were a couple common threads. The first was that Jon Finkel is pretty much a lock for the Hall on that ballot and can safely begin booking his travel for next year's Pro Tour. Gary Wise was torn as to how to view this near-certainty.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a735.jpg)*Jonny Magic*“I'm having real trouble with my ballot, enough that I'll have to wait a few weeks before making my decisions," Wise wrote on the boards. "I'll be voting for Jon, though a part of me wants to skip the vote since he'll make it in anyway in order to get an additional vote in for someone who I think is less of a shoe-in. After that, I have no one at 100 percent, but Mike Long is my next choice.”
+![](https://i.ormos.uk/f0/c6/f0c663dbfed58537147fe4a05ecc0ab40c11b300a2dd39171498ec8842850859.jpg)*Jonny Magic*“I'm having real trouble with my ballot, enough that I'll have to wait a few weeks before making my decisions," Wise wrote on the boards. "I'll be voting for Jon, though a part of me wants to skip the vote since he'll make it in anyway in order to get an additional vote in for someone who I think is less of a shoe-in. After that, I have no one at 100 percent, but Mike Long is my next choice.”
 
 Gary's comments prompted two quick and immediate responses. The first was from players who thought the idea of not voting for Jon – for any reason – would be bordering on criminal. Steve OMS wrote, “I do hope that the sentiment of 'let's skip Finkel 'cause he'll definitely make it' doesn't spread as it would be crazy if he didn't make it 'cause of that.”
 
@@ -106,7 +106,7 @@ Rob Dougherty chimed in with, “I have to agree with Steve here. If there are 6
 
 I was speaking with Zvi Mowshowitz this week and he jokingly suggested that the committee did not need to vote for Jon at all. Instead each voter would get to shoehorn one more player onto their ballots. Four Hall of Fame members would be chosen from those ballots and then the Players Committee would be left to vote Jonny Magic into the Hall as the fifth member. Personally, I agree with Rob.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTLA00/images/Long.jpg)*Mike Long, International Man of Controversy.*The second and stronger reaction was to Gary's suggestion that he was going to cast a vote for Mike Long. Mike has always been the most controversial figure in the game and is – to the best of my knowledge – the only player on the first ballot who was ever suspended for cheating.
+![](https://i.ormos.uk/23/a0/23a0e661c60ec2a50033821b72b322de8ad9e8975d1d1401e005f6c1ee72e935.jpg)*Mike Long, International Man of Controversy.*The second and stronger reaction was to Gary's suggestion that he was going to cast a vote for Mike Long. Mike has always been the most controversial figure in the game and is – to the best of my knowledge – the only player on the first ballot who was ever suspended for cheating.
 
 Multiple posters asserted that Mike should not be voted in simply on the basis of that suspension. We take a step out onto a very slippery slope here which would prevent players who also have been suspended such as Bob Maher – widely considered to be a Finkel-esque lock on the second ballot – from entering the Hall of Fame.
 
@@ -158,7 +158,7 @@ There were a number of candidates who returned their responses to my questionnai
 
 Rather than reprint answers from each player to every question, I'll touch on one answer from everyone who took the time to answer what I posed. Gary Krakower's email came in about three minutes after I turned in the column, so he's first in the queue.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/WORLDS2000/images/131.jpg)*Gary Krakower just missed last week's deadline.*Gary had conflicting emotions when he saw his name on the Hall of Fame ballot. “I had an interesting mixed reaction of pride and a sense of how old I was,” he said.
+![](https://i.ormos.uk/2a/5d/2a5d210874e90d9c651a89078d247620b1e35e0fc7d0b23557024af4adcf79ae.jpg)*Gary Krakower just missed last week's deadline.*Gary had conflicting emotions when he saw his name on the Hall of Fame ballot. “I had an interesting mixed reaction of pride and a sense of how old I was,” he said.
 
 Gary does not see himself making the hall but was not terribly surprised to see his name on the first ballot.
 
@@ -170,7 +170,7 @@ Terry Tsang looked back on the red-blue deck he piloted to a Top 8 finish at Pro
 
 ”Lowlights would be my first two seasons on the PT,” Terry continued. “I was bad for Pro Tour standards back then. I would dominate locally but couldn't put together good performances in the PT. I persevered though.”
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/842.jpg)*Mike Pustilnik was intrigued by the Players Club benefits.*Mike Pustilnik has always been one of the most stubbornly fair players on and off the Pro Tour. He was of two minds when it came to the Players Club benefits for Hall of Fame members.
+![](https://i.ormos.uk/27/e9/27e9520929e721d3674858b84cb736fc6d48149761b286711add657be4553555.jpg)*Mike Pustilnik was intrigued by the Players Club benefits.*Mike Pustilnik has always been one of the most stubbornly fair players on and off the Pro Tour. He was of two minds when it came to the Players Club benefits for Hall of Fame members.
 
 “I became aware of it when I read Chris Galvin's article," Pustilnik said. "Clearly, it is a tremendously valuable benefit, and one that I would be happy to receive. Is this benefit fair to those that need to work hard to qualify for or stay on the Pro Tour? I don't know. This is a tough question to answer.”
 

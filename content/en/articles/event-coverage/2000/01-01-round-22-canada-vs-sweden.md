@@ -44,7 +44,7 @@ archive_source:
   sha256: 7a5de6058288fa4d2cfa86a67961c7672c6f0fd9ef36efbe9bafa32062b657ab
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/563.jpg)*Canada vs. Sweden*
+![](https://i.ormos.uk/50/b6/50b64fea87287fd955b0b9bb9e97518a1e8c7bbe1ad93124023f7e8087274f08.jpg)*Canada vs. Sweden*
 
 ### The Draft
 

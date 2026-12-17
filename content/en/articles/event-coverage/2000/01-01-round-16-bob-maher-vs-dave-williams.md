@@ -44,7 +44,7 @@ archive_source:
   sha256: 7d902d5f038c4f54fe0e22dabf26e8e9e42ae353b70e9cb5bb42f14ff70754f6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/699.jpg)*Bob Maher, Jr.*
+![](https://i.ormos.uk/fd/8b/fd8b6d13c20d35801bc2640045d39260a1ecc5bf71481001b52a63214637eed5.jpg)*Bob Maher, Jr.*
 
 ### The Matchup
 
@@ -66,7 +66,7 @@ This game, with Bob choosing to go first, saw both players take a single mulliga
 
 Dave continued the pressure with a Winter Orb (and to anyone who finds unacceptable the idea that an Orb could be considered a beatdown card, we share your pain), but could only find a Tradewind Rider to join the Lyrist. Seeing Bob with one counter on the Powder Keg, and holding two Birds of Paradise in his hand, Dave tried to up the stakes by putting out a second Winter Orb. Bob decided to keep the Keg at one and blew it up to get the Lyrist out. This led to a bit of back and forth, as Dave's two Birds could now come out and work with the Tradewind Rider to bounce the Oath.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/693.jpg)*Dave Williams*
+![](https://i.ormos.uk/a4/a0/a4a0eb182c99ab62641fe2056ed77fb41462bec4725cb78337b857bd484c44e4.jpg)*Dave Williams*
 
 This could have gone on longer than a turn or two; but Dave decided that an Emerald Charm (from the sideboard) was a better option. In return, Bob used a brief moment where the Tradewind Rider couldn't activate (a Bird tapped for mana to cast Ophidian) to remove it from the game with Swords to Plowshares.
 

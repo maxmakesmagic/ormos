@@ -56,7 +56,7 @@ Unfortunately for Young, Zainuddin wasn't in the mood for reasonable, bestowing 
 
 After the intense first game, both players had no action for the first few turns. Young kicked things off with a [Read the Bones](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones). Zainuddin smiled at his draw and played out a [Sedge Scorpion](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedge+Scorpion), giving it a little scolding for not turning up earlier. Young pushed things along with a [Voyaging Satyr](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr). Zainuddin decided to get funky with his Scorpion, giving it a [Feral Invocation](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation) and an [Aqueous Form](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form). Young smiled and tapped a bazillion\* mana for a [Hythonia the Cruel](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hythonia+the+Cruel) - but could he race the Scorpion?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/s_young.jpg)
+![](https://i.ormos.uk/a3/45/a345950631d5859fd585b2bd46e3ca1014e137cbac4b5cbeee75df6a2297bc62.jpg)
 
 *Young sits back and takes a moment to really appreciate how badass Hythonia is.*
 
@@ -78,7 +78,7 @@ Zainuddin launched into the final game with... A timorous, if not querolous, 'Ke
 
 The fates conspired to give Zainuddin another land on top of his library, but he had an [Aqueous Form](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) to filter his land drops from here in. Young kept plugging away with his team, while Zainuddin had a [Griptide](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) on the Leafcrown Elder to slow things down briefly.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/s_zainuddin.jpg)
+![](https://i.ormos.uk/d5/49/d549a0481ffd56317a69fe2b57232f723c8d73c6864221c6ac65fd1e96f2fe46.jpg)
 
 *Long ago, Zainuddin was mean to a Bog Witch, who cursed him to be mana-flooded if he ever made the Top 4 of a GP. Let this be a lesson to us all.*
 

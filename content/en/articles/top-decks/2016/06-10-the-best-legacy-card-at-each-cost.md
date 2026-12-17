@@ -78,19 +78,19 @@ More than any other land, [Wasteland](https://web.archive.org/web/20160610000000
 
 ## Zero
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lion%27s+Eye+Diamond)](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond)
+[![](https://i.ormos.uk/a2/aa/a2aa156a03266f35b9e9b54808404fc92bded786e1f145192154937fbaa854e1.jpg)](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond)
 
 I'm choosing not to count free spells (like [Daze](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) or [Force of Will](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)) in the zero spot, which makes [Lion's Eye Diamond](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond) the clear winner. [Lotus Petal](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal) has some merit, but I'll take the pseudo-[Black Lotus](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) over the pseudo-Mox any day. This is what makes Storm decks of various flavors work, and the combination of [Lion's Eye Diamond](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond) and [Infernal Tutor](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Tutor) really does let you build your own [Demonic Tutor](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor) and [Black Lotus](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), which are not shabby cards to have access to.
 
 ## One
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
+[![](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
 
 Much like [Wasteland](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) defines Legacy mana bases, [Brainstorm](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) defines Legacy as a format. If I had to pick one card to represent Legacy, it would be this—both for power level and for impact. Almost every blue deck plays four [Brainstorm](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)s, and the reason many of those decks are great is because they have access to the card. The combination of [Brainstorm](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) plus a shuffle effect gives you a ton of card draw/filtering power for just one mana, and ensures that blue decks have consistent and powerful draws each game.
 
 ## Two
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 [Tarmogoyf](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) is a ubiquitous inclusion in a world full of fetch lands, cheap spells, and mana bases impacted by [Wasteland](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland). Having your 5/6 threat only cost two mana is critical in a format as fast as Legacy, and [Tarmogoyf](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) gives a wide range of decks access to a win condition at a cost they can afford. The landscape of Legacy would surely be quite different without this bizarre monster.
 
@@ -108,7 +108,7 @@ Cheating in [Griselbrand](https://web.archive.org/web/20160610000000/http://gath
 
 ## Five
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
+[![](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
 
 [Force of Will](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) is the glue that holds Legacy together, and it's on par with [Brainstorm](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and [Wasteland](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) in terms of how often it shows up. Without [Force of Will](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), combo decks would utterly dominate, and turn-zero/one/two kills would be a scourge of the format. It gives blue decks interaction at no mana, albeit at a cost of cards and life. That's what makes Force so awesome—it's great against the nonsense combo decks, but not the best against "fair" decks, as you do get two-for-oned.
 

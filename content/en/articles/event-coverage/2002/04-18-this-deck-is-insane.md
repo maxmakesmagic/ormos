@@ -436,7 +436,7 @@ render_recovery:
   - Pernicious Deed
   occurrences: 1
 ---
-![](http://wizards.com/regionals/images/regionals.gif)Last week, in [Win One for Texas!](/en/articles/event-coverage/2002/04-11-win-one-for-texas), we presented a challenge. In a fairly open field with the largely untested cards from *Torment* (untested in Standard, that is), what is the best way to attack the metagame using the AustiKnight principles set forth by Macey and Ho?
+![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)Last week, in [Win One for Texas!](/en/articles/event-coverage/2002/04-11-win-one-for-texas), we presented a challenge. In a fairly open field with the largely untested cards from *Torment* (untested in Standard, that is), what is the best way to attack the metagame using the AustiKnight principles set forth by Macey and Ho?
 
 *What are the best new cards and mechanics to play from Torment?*
 

@@ -48,7 +48,7 @@ It's bubble time! The final round of a Pro Tour always leads to very interesting
 
  
 
-![Bramblewood Paragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bramblewood+Paragon)
+![Bramblewood Paragon](https://i.ormos.uk/ea/b1/eab13e4dbfb5a9130cfc8d36c8e05c0586f4b5d90ef3dba726c8701e32f5dd4e.jpg)
 
 Today, we had two former Pro Tour winners, Mike Hron and Guillaume Wafo-Tapa, who were knocking on the door to Top 8 only to get paired down and forced to play. Hron had the easier road to travel as his first game against Manuel Bucher wasn't much of a contest. [Bramblewood Paragon](https://web.archive.org/web/20080216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon) powered out a huge army of counter-laden men (Elves, really) that Bucher couldn't stop. His second game was a little harder. Bucher put a quick army of Rogues that threatened to quickly steal the game from Hron. Not one to be deterred from another crack at a Limited title, Hron set about amassing an amazing token army that eventually swarmed Bucher into oblivion.
 

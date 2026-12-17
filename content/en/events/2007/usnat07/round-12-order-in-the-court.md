@@ -70,7 +70,7 @@ Excitement levels were high as these competitors sat down for one of the final r
 
 Sanchez, leaning in to Krempels who was sitting on the same side of the table, asked, "Judge, can you ask the Head Judge if we can play this match as Two-Headed Giant?"
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/usnat07/R12_Sadin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Steve Sadin (much like Feature Matcher Pat Chapin, right) waits patiently as the match unfolds...</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/26/f0/26f02c0c12624ed7a47857f9590d26beea093041f52daac88d90a5ed1afe12c5.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Steve Sadin (much like Feature Matcher Pat Chapin, right) waits patiently as the match unfolds...</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Sadin won the die roll and after Krempels spent some time mulling about mulliganing, elected to keep 7.
 
@@ -100,7 +100,7 @@ The table had become silent after the frenzied chattering so rampant prior to th
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/usnat07/R12_Krempels_Sanchez.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…but opponent Craig Krempels (with would-be second head Kyle Sanchez) engages in some kind of shenanigans.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5e/4d/5e4da33471c0ff652fb3bbe80bd297ab04e0c703eb4ce6d906121d646199b67c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…but opponent Craig Krempels (with would-be second head Kyle Sanchez) engages in some kind of shenanigans.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Steve led with a Treetop Village and was first out of the gates with plays, again suspending Riftwing Cloudskate on turn two. Krempels countered with a Signet of the blue-white variety and Steve's turn-three Tarmogoyf was stymied by Krempels's turn-three Court Hussar. In addition the Champ had played a second Signet, putting him at five mana on the third turn to Steve's paltry three.
 

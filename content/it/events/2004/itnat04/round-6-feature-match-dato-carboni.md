@@ -63,7 +63,7 @@ render_recovery:
   - Echoing Ruin
   occurrences: 5
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm8_1.jpg)
+![](https://i.ormos.uk/d3/e1/d3e1fa4a59ce287c368c0b31f9439d42c0f3feb97aa67df2a159406aa988e6e6.jpg)
 
 Federico ha dalla sua il Top4 al Pro Tour Roma nel 1998 come picco della sua ottima carriera magichistica, Simone, ciampinese, è stato 5° al GP Genova lo scorso anno.
 
@@ -71,7 +71,7 @@ Ora sono 5-0 entrambi e si sfidano per vincere il pod e terminare imbattuti la p
 
 Dato 1-0 Carboni
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm8_2.jpg)
+![](https://i.ormos.uk/76/e2/76e29b7c6d76f842e09bfb12bdb4fb5e9f214770f63be8e03a8587a2da27a89a.jpg)
 
 Parte Simone ma nessuno dei due mette nulla di rilievo fino al turno tre, quando il Golem Danneggiato di Simone viene stoppato sul nascere da Acconsentire. Turno 4, e tocca al Goblin War Buggy, ma ancora la Giustizia di Tel-Jilad spunta fuori e ai goblin non resta altro da fare che raccogliere ruote e semiassi del loro carro e andarsene. Colosso Elettrofuso? No, ancora un Acconsentire di Federico e il board rimane vuoto fino al turno successivo, quando un Innestacarne riesce a vedere la luce, fronteggiato immediatamente dall'Apripista Fangren che comincia ad affilare i suoi artigli, raggiunto da un Myr Eliotinto, a sua volta distrutto da Echoing Ruin. Altre creature fanno capolino, ma l'apripista è inarrestabile, e solo Binding Beam riesce a fermarne l'avanzata. In compenso ci pensa un Areocustode equippato con la Mask of Memory a portare danni decisivi e fornire carte alle fameliche mani di Federico. Simone invoca una fireball che non ha, pesca una terra e concede.
 

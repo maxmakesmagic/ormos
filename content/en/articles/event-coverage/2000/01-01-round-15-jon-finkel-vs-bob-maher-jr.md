@@ -44,7 +44,7 @@ archive_source:
   sha256: 73a7f81b972e89ebb2e2e9d07bb2711267590c95235c48ea4fecf4321ff92e83
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/698.jpg)*Jon Finkel vs. Bob Maher, Jr.*
+![](https://i.ormos.uk/36/25/362579ad0fb87c0cf9c36c6838cfa8eba74401b02d5d8da28512fc22387d7787.jpg)*Jon Finkel vs. Bob Maher, Jr.*
 
 It doesn't get much better than this. The reigning World Champion versus the reigning Player of the Year in a rematch of last year's World Championship match. Furthermore, if the Swiss ended right now, Finkel and Maher would both be on their way back to the Top 8. With 11-3 records as they sat down, they probably need two more wins and a draw a piece to stay in the Top 8.
 
@@ -52,13 +52,13 @@ Finkel is playing a bizarre monoblue deck designing by William "Baby Huey" Jense
 
 Finkel played out a turn 3 Magpie in game 1, but Maher promptly used Enlightened Tutor to get an Oath of Druids, which wound up in play as soon as Maher untapped. Finkel thought for quite a while on his next turn, and then decided to play a second Magpie! His other option was to Boomerang the Oath. Maher wound up with his Morphling when he Oathed and Finkel sent in both his Magpies, losing one to the Morphling, but drawing a card. After that, though, Finkel was reduced to watching Morphling, and then Treetop Village, cruise by his Magpie, taking large chunks out of his life total. He started to chump block Morphling to buy time for his Powder Keg to go up to five counters, but Maher summoned up a Seal of Cleansing with his second Enlightened Tutor and Morphling went the distance. All Maher could say was "You didn't have the greatest draw that game, did you." That and Finkel's deck looked very vulnerable to the card Oath of Druids.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/697.jpg)*Jon Finkel*
+![](https://i.ormos.uk/e2/bb/e2bb4e7392fdb586d4a74ea965826109476205f47187d915f92c8bbaa239a7cf.jpg)*Jon Finkel*
 
 Finkel busted out turn 2 Veiled Serpent thanks to City of Traitors and that gave Maher pause. He decided "that guy's a big beater" and he had to stop the beats with a Force of Will. Finkel had another on turn 3, but Maher had Counterspell ready. When Maher tried to Pyroblast Finkel's fourth turn creature, an Ophidian, Finkel felt it was time to fight. Force of Will got the Ophidian into play. Finkel only got to draw one extra card, though, because Maher soon had a Treetop Village available to play defense. Finkel did have Counterspell ready to stop Maher's card drawing - Sylvan Library - and with Maher down to one green mana, Finkel's Ophidian got him another card. Thieving Magpie came down next and Finkel was suddenly drawing two cards per turn.
 
 That's when Finkel dropped the bomb: Back to Basics. Maher Forced, but Finkel had a Misdirection. It took a few turns for Finkel to deal 20 points damage, but they both knew the game was essentially over once that enchantment hit play. Bob's deck has a grand total of zero basic lands.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/699.jpg)*Bob Maher, Jr.*
+![](https://i.ormos.uk/fd/8b/fd8b6d13c20d35801bc2640045d39260a1ecc5bf71481001b52a63214637eed5.jpg)*Bob Maher, Jr.*
 
 Finkel used his other sideboard card on the first turn of game 3 - Annul stopped Seal of Cleansing from coming into play. Finkel's had kept one land draw, but he drew the Ancient Tomb he needed to bust out turn 2 Ophidian. Maher went for Swords to Plowshares, but Finkel had a Force of Will. Finkel had no answer for Maher's Wasteland and h couldn't find a land to play despite hitting Maher with Ophidian twice, so Finkel had to start discarding. By then Maher had found a Treetop Village and Finkel was literally yelling at his deck, begging it to deliver up some land. Maher started attacking with not one, but two Treetop Villages, allowing Finkel to draw cards because he smelled blood. Finkel pounded on his deck. He had Back to Basics and Powder Keg in hand along with a Force of Will and two Misdirections available for defending them. With two life left, Finkel finally drew a second land. He forced Keg into play and took out one Village. Then with just one point of life left, he drew the land for Back to Basics. It resolved! He had to leave Ophidian back as a potential chump blocker for the last untapped Village, but then his Powder Keg resolved and suddenly the game completely turned around!
 

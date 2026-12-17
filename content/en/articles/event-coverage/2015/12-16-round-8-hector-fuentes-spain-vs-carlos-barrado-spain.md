@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Alex Shvartsman*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/280.JPG)
+![](https://i.ormos.uk/92/14/9214b737642110edf8bffe96c84621873b588876a26613b294a6d556827d8e65.jpg)
 
 No national pride is on the line in this matchup - just a bit of personal pride as these two friends are paired up against each other in a mirror matchup - literally. The Accelerated Blue deck they are playing is the same, almost to a card. Barrado recently won Grand Prix: Madrid with a NecroDonate deck. Fuentes is the master of mono-blue, he placed in the top 8 of Pro Tour Chicago using a blue control deck.
 

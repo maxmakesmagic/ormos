@@ -180,7 +180,7 @@ The [Trinket Mage](https://web.archive.org/web/20050318000000/https://gatherer.w
 
 ### Tips on Playing the Deck
 
-![Higure, the Still Wind](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Higure%2C+the+Still+Wind)
+![Higure, the Still Wind](https://i.ormos.uk/24/64/24647182bd4263b33f4a6b7ddc9fbcbc2248c76db78830f3a51b19bda8c8d8ea.jpg)
 
 *   Whenever possible, strike with ninjutsu!
 *   Try to reuse your creatures with comes-into-play effects by bouncing them with ninjutsu.

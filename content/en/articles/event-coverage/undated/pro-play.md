@@ -39,7 +39,7 @@ render_recovery: []
 ---
 Are you looking to become the best of the best? **Magic: The Gathering** premier-level tournaments are for you. From the open-invitation Grand Prix, Pro Tour Qualifiers, and Regionals to the invitation-only National Championships, Pro Tour, and World Championships, this is where the game's best players travel. Play the Game, See the World!
 
-![](http://www.wizards.com/grandprix/images/NEW_GP.jpg)
+![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
 ### [Grand Prix](/en/events/2002/welcome/grand-prix)
 

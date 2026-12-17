@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Rob Alexander's desolate **[Soul Burn](https://web.archive.org/web/20031017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soul%2BBurn)** from *Ice Age*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_434_pic1_en.jpg)
+![](https://i.ormos.uk/88/34/883458332121f745689d8c2330171a806f40a30fc7d4cf1f306a4208e86fd7c0.jpg)
 
 [1024x768 pixels](https://web.archive.org/web/20031017000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_SoulBurn_1024x768.jpg)  
 [800x600 pixels](https://web.archive.org/web/20031017000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_SoulBurn_800x600.jpg)

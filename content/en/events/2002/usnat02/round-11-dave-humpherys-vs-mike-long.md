@@ -53,7 +53,7 @@ archive_source:
   sha256: 45d48c8b846d80a911a71a24b4e7e6d8b63fc4dfb8cdfed4892ff13b64e0a3d5
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a804.jpg)
+![](https://i.ormos.uk/28/d8/28d8467ca756f952d7ddea2b77b1f3e72ff1a1b6bf6acb14fa76f5624a320f0b.jpg)
 
 Mike Long, a one-time fixture in US Nationals Top 8's, is in a bit of a fix. He has a record that would allow him to make the Top 8 with a win and a draw, but no one at his table can afford to draw with him. So he, like his opponent - YMG's Dave Humpherys, must win the last two rounds in order to have a shot at making the US Team.
 
@@ -85,7 +85,7 @@ Humpherys remained the aggressor, casting his Bodyguard again and a Pilgrim of J
 
 Long Firebolted the Bodyguard (effectively), and Humpherys used his two flashback cards to duplicate his previous turn, killing the other Chieftain. Long was at 10 life.
 
-![](http://www.wizards.com/sideboard/images/usnat02/a805.jpg)
+![](https://i.ormos.uk/43/d8/43d83b92f2f0b0f887681fc789a49cbf63dd8f500319de7337475d4371ec0ce4.jpg)
 
 Then Long drew a Plains - his hand was four white cards - and summoned the beefy Anurid Brushhopper. Angelic Wall and Border Patrol joined the team, and Long stabilized the board.
 

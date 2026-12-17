@@ -182,7 +182,7 @@ As you can imagine, this caused quite a buzz over the weekend and emails were fl
 
 While the [PTQ Top 8 decklist page](/en/articles/event-coverage/undated/pro-tourhollywood-qualifying-season-top-8-decklists-2) is not updated until Wednesday each week (and I am sure the tech starved among you descend upon it almost immediately after it goes live), that was not good enough for Gavin Verhey and Asher Hecht. By Sunday evening I had the following scouting report blinking from my inbox from Gavin (I have included links to each individual result so you can see how close this info was, as of Sunday evening):
 
-![Doran, the Siege Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran%2C+the+Siege+Tower)
+![Doran, the Siege Tower](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)
 
 [***New York***](/en/articles/event-coverage/2008/01-07-pro-tourhollywood-qualifying-season-top-8-decklists-2)  
 *6 Doran (!)*  
@@ -208,7 +208,7 @@ While the [PTQ Top 8 decklist page](/en/articles/event-coverage/undated/pro-tour
 *5-8th place- Flow (Cedric Phillips)*  
 *5-8th place- Next Level Blue without [Living Wish](https://web.archive.org/web/20080111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish) (Owen Turtenwald)*
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 [***Roanoke***](/en/articles/event-coverage/2008/01-09-pro-tourhollywood-qualifying-season-top-8-decklists)  
 *1st place- Next Level Blue*  
@@ -276,7 +276,7 @@ As soon as the blue envelopes were handed out around the country, I got the sens
 
 Gavin has added confidence heading into a Phoenix PTQ this weekend thanks to his research. He fully expects that the first week's results will have a galvanizing effect on the metagame, and armed with that knowledge he has had additional time to test, refine, and gain an early advantage on the format.
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
 For Asher the project began after a local post-PTQ BBQ dinner: "After I got home I immediately went online and tried to gather information about what did well elsewhere. This is part of having 'the fire.' I always want to be up to date on what is going on in the **Magic** world and have probably become somewhat obsessive about checking various websites for results. However, this is something you have to do if you want to maximize your edge. Having information is a necessity in making deck and card choices, and therefore I always want to know everything. I pretty much went onto a lot of websites and looked in the forums to see what people were posting. Rough sketches of Top 8s began coming and on Sunday I had a good idea of what performed the day before."
 

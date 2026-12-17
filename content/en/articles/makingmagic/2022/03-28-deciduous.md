@@ -262,7 +262,7 @@ Sagas were a big hit and have been brought back numerous times (*Theros Beyond D
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=27166)](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=27166)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crime+%2F%2F+Punishment)](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crime+%2F%2F+Punishment)
+[![](https://i.ormos.uk/ff/43/ff43b5555cd2250f51d92634c3765ddb07a3e10d4d85a90e909a57aae8696417.jpg)](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crime+%2F%2F+Punishment)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=368950)](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=368950)
 

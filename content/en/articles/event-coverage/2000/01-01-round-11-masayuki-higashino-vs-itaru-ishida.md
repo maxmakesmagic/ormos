@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/928.JPG)
+![](https://i.ormos.uk/33/7f/337f184e05e1ce9ac59207150661f85fc8449ba992a00554a7a7f57d8c36f866.jpg)
 
 The spectators crowded around as two of Japan's greatest faced off. Masayuki Higashino was hungry for a big money finish, since his last big win had been at Hiroshima in January. A leather bomber jacket interrupts his standard mono-black attire. Itaru Ishida has proven that not only is he the brains behind the renowned Panzer Hunters and Anchans, he can win the big one solo (as demonstrated at the really, really, really big one at Kobe). Ishida decided to run the extremely popular "Wild Zombies" deck championed by the Your Move Games crew. Higashino was with the green/white/black PT Junk deck that put 12 people into Day 2. 
 
@@ -63,7 +63,7 @@ Higashino then proceeded to drive the value of Ishida's lands up by using Dust B
 
 1-0 Higashino - Ishida
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/927.JPG)
+![](https://i.ormos.uk/ba/5f/ba5f03664627baf58e2547eb9b4ffaa9f9abc70280d570441e0cd04756f67d9f.jpg)
 
 The toll of the mulligan came harshly at the onset of Game 2 as Ishida mulliganed to five. In sympathy, Higashino took one of his own. Content with his hand, Ishida managed to draw first blood with a Hermit Druid. Higashino played a Spectral Lynx, and passed the turn. Little did he know the onslaught of card advantage that Ishida would turn over with his Hermit Druid. Ishida flipped over 13 cards including 2 Ashen Ghouls, a Squee, Goblin Nabob, and a Krovikan Horror before turning over a forest. 
 

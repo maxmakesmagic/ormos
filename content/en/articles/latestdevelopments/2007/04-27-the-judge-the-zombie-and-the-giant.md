@@ -93,7 +93,7 @@ archive_source:
   sha256: bab28f4fc021bd591f85aeb91506261acb17ecb16fe2e50eca9aebf796e357d2
 render_recovery: []
 ---
-![Magus of the Future](http://media.wizards.com/legacy/magic/images/cardart/fut/magus_of_the_future.jpg)*Future Sight* was an incredibly difficult set to work on. (I wasn't even on any of the teams officially, and I still found it difficult!) The shock value that the set's designers were going for meant that every single card took us out of our comfort zones in one way or another. Everything from the lowly common vanilla creatures to the tournament-level bomb rares required one, and often more than one, new layer of decisions and analysis.
+![Magus of the Future](https://i.ormos.uk/83/3c/833cb318f04af49bb640162f8812c16cdc9a5bf4d634c4ee9a0213bbb7384635.jpg)*Future Sight* was an incredibly difficult set to work on. (I wasn't even on any of the teams officially, and I still found it difficult!) The shock value that the set's designers were going for meant that every single card took us out of our comfort zones in one way or another. Everything from the lowly common vanilla creatures to the tournament-level bomb rares required one, and often more than one, new layer of decisions and analysis.
 
 All that extra thinking and discussing meant that our "Multiverse" card database was a very, very busy place when this set was being worked on. Card-for-card, I'd imagine that more comments, suggestions, and concerns were logged for *Future Sight* than for any other set created in the time I've been working here.
 
@@ -121,7 +121,7 @@ On to the cards!
 
 ### [Judge Unworthy](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge+Unworthy)
 
-![Judge Unworthy](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af168_judgeunworthy.jpg)
+![Judge Unworthy](https://i.ormos.uk/12/13/1213c8227d438b1764aa73046ced443d2696c3d4d09055e6645dbfbef09c965c.jpg)
 
 One of the design team's goals for *Future Sight* was to find interesting ways to evolve *Fifth Dawn*'s "scry" mechanic. In its first incarnation, scry was always just a rider tacked onto instants and sorceries—a way to smooth out draws and dig through your deck almost as an afterthought to whatever it was the card was actually supposed to be doing.
 
@@ -178,7 +178,7 @@ Kudos to Del Laugel, Marl Gottlieb, and whatever outside help they enlisted for 
 
 ### [Skirk Ridge Exhumer](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Ridge+Exhumer)
 
-![Skirk Ridge Exhumer](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af168_skirkridgeexhumer.jpg)
+![Skirk Ridge Exhumer](https://i.ormos.uk/fd/af/fdaf52f115d64dd52368cf78271284132d7789b12c920a92104a4cf89189ca8b.jpg)
 
 *Time Spiral* contains a cycle of spellshapers that emulate existing older cards ([Raise the Alarm](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm), [Rescue](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rescue), [Syphon Soul](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syphon+Soul), [Flowstone Strike](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Strike), and [Lay of the Land](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+of+the+Land)). *Planar Chaos* has a similar cycle, except the cards they emulate are in different colors ([Scare Tactics](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scare+Tactics) in white, [Harrow](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow) in blue, [Guided Strike](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guided+Strike) in black, [Shriek of Dread](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriek+of+Dread) in red, and [Gerrard's Wisdom](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Wisdom) in green).
 
@@ -226,7 +226,7 @@ In the end, I believe we landed in a good spot, giving the token all the informa
 
 ### [Pact of the Titan](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+the+Titan)
 
-![Pact of the Titan](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af168_pactofthetitan.jpg)
+![Pact of the Titan](https://i.ormos.uk/29/7c/297c6ea4848a21547cad1ffba441d836337ca7d61a54ff3f265490a8c0f42598.jpg)
 
 Part of making the set about "the future" involved coming up with mechanical twists that impacted future turns of the game you were playing in interesting ways. Mark, as he often did during the design of this set, took a cue from *Unhinged* and tried making a legitimate version of Rocket-Powered Turbo Slug as part of a cycle of cards that cost 0 but had to be paid for on your next turn.
 

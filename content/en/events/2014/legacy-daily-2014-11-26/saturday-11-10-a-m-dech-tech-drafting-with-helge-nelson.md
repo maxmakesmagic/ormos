@@ -66,7 +66,7 @@ He opened a booster with lots of unexciting cards, [Greater Basilisk](https://we
 
 Next up was [Sorin's Thirst](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%27s+Thirst) over [Greater Basilisk](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Basilisk) and [Griffin Sentinel](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Sentinel), then [Acidic Slime](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) over [Wring Flesh](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wring+Flesh) and [Duskhunter Bat](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskhunter+Bat). He stuck with green for his fifth pick and took [Sacred Wolf](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Wolf), passing [Assault Griffin](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Griffin) as well as [Aven Fleetwing](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fleetwing).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/blog_draft2_helge_nelson.jpg)
+![](https://i.ormos.uk/89/67/8967f6cee2bb47001fd25f8cd70c0a8be2190f5288ee35951fd0abf5a7428ec8.jpg)
 
 ### The rest of pack one:
 

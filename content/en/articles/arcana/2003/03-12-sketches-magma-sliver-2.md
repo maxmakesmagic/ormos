@@ -88,4 +88,4 @@ Here is a large version of the final piece. The end result, as you can see, has 
 
 Finally, here is the card as you'll see it in booster packs.
 
-![Magma Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Sliver)
+![Magma Sliver](https://i.ormos.uk/db/d7/dbd7230e7e1477c373761b64ddde0a43ab8b1a4c3162b4433d15b6bd4fa54f41.jpg)

@@ -469,7 +469,7 @@ render_recovery:
   - Swat
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a931.jpg"><br><i>Josh Bennett and Koichiro Maki cover Akira Asahara's draft</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/97/a2/97a21368f8a751fce6e40abc30886ccca0522c44164635ad9f1a903542d24787.jpg"><br><i>Josh Bennett and Koichiro Maki cover Akira Asahara's draft</i></td></tr></tbody></table>
 
 　爪楊枝ブラザーズの黒田は運に恵まれずスコアを落としたが、浅原はここまで一敗のみの二位と好調なまま。通過ラインがおそらく 33点の上位からという状況を考えると、このドラフトで大崩しない限り、決勝の席は間違いなさそうだ。
 
@@ -487,7 +487,7 @@ render_recovery:
 
 ### 大異変
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a928.jpg"><br><i>Survival of the Fittest, the pod 1</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/99/dd/99dd8090055923e857b5ec7dc19f0a516620ab0109a8ae25cb13872a570bee24.jpg"><br><i>Survival of the Fittest, the pod 1</i></td></tr></tbody></table>
 
 　ここで、一端卓全体の状況を。
 
@@ -541,7 +541,7 @@ render_recovery:
 
 　その右のハットマンは、依然、己の信じた道を突っ走っていた。確かにこれまでに取っているカードの質事態は低いものでは無く、《ケンタウルスの地/Centaur Glade》といったエンドカードも取れている。世間的な評価が少し低いとはいえ、それは絶対的な評価では無い。同じマジックのカードである以上、組み合わせの妙と腕次第では評価を跳ね返す事も可能だ。そういう事ではないだろうか。この辺り、オリジナル路線の好きな中村らしい選択ともいえる。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a929.jpg"><br><i>Top 16 at PT Chicago and Top 16 at PT Houston</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ba/25/ba258e9cb6c93cde234ce1db715c9784ca4901e709b3e9002fdd43b147cb190c.jpg"><br><i>Top 16 at PT Chicago and Top 16 at PT Houston</i></td></tr></tbody></table>
 
 　そして、更にその右の鈴木だが、《うろつくセンザンコウ/Prowling Pangolin》といった黒いカードを取得し、青黒に色を定めたようだ。
 

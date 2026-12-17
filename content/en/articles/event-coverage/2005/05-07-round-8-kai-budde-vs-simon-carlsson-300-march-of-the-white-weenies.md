@@ -46,7 +46,7 @@ render_recovery: []
 ---
 If you're looking for the theme for this round, call it the World of Warcraft matchup. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm8_crowd.jpg)*A sizeable crowd gathered around Kai and Simon.*
+![](https://i.ormos.uk/1c/c5/1cc5bd60f7cea096c1c8d6b4922884d3b1a5750e9986efc4aed81dd288c0b7d4.jpg)*A sizeable crowd gathered around Kai and Simon.*
 
 Carlsson said at dinner Friday night that his playtesting time was radically diverted by the addictive online game in the last two weeks before the Pro Tour, but it hasn't affected his performance at all. He still ended up with a very solid White Weenie deck designed by the remnants of former Scandinavian superteam, Team Punisher. Kai has been known to game a bit himself in the online world of Azeroth, but the German Juggernaut tends to show a bit more restraint than some of his brethren and was instrumental in his design of the Black-White Kite Engine Control deck that has done so well for him thus far this weekend. 
 
@@ -66,7 +66,7 @@ Carlsson 1, Budde 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm8_carlsson.jpg)*Simon's White Weenies proved too much to handle.*
+![](https://i.ormos.uk/cd/e9/cde98ee85ad6bdb74dbacaa40a654e91f93b8cc52e4adb9a5da2e6ed133f3435.jpg)*Simon's White Weenies proved too much to handle.*
 
 The second game kicked off with a flurry of action, as Budde used early pinpoint removal spells to try and stave off Carlsson's tempo until Kai's bigger spells came online. [Tallowisp](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tallowisp) plus a subsequent [Kami of Ancient Law](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) and a [Lantern Kami](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+Kami) let Carlsson search out [Cage of Hands](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cage+of+Hands) and [Indomitable Will](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Will) while rebuilding his forces. 
 

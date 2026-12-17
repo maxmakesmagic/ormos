@@ -68,7 +68,7 @@ Here we go again.
 
 Wait, come again? Sure enough, while I'm browsing the pairings for round three, I see "Table 40 – Brown, Dylan 3 – Evans, Merlyn – 3". Yeah, they're 1-1, why not?
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/01_r3_evans.jpg"></div>&#10;&#10;			<div><i>Soon to be Australian ex-patriot, Merlyn Evans.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/68/cf/68cfe9304b722a2c123f5d3e49aa39cd2da06af3df532e95a412675732e56bc7.jpg"></div>&#10;&#10;			<div><i>Soon to be Australian ex-patriot, Merlyn Evans.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -76,7 +76,7 @@ Evans brought an established game plan to the table, carefully ramping up his Re
 
 If Brown seems unconcerned about this, it was because he was, well... unconcerned. He tapped out again on the following turn to cast [Mass Polymorph](https://web.archive.org/web/20110722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mass+Polymorph). As he started flipped cards off the top of his library, it became clear to Evans what was going to happen.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/01_r3_polymorph.jpg"></div>&#10;&#10;			<div><i>That sinking feeling.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/fb/7f/fb7fb177af9b94357bfc02f3aa544ebc7f7ff9edaa22de0cdd08813b1e54e55b.jpg"></div>&#10;&#10;			<div><i>That sinking feeling.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -86,7 +86,7 @@ Game 2, Evans had a better plan up his sleeve – sideboarding in [Pyroclasm](ht
 
 Evans furrowed his brow at the [Pyroclasm](https://web.archive.org/web/20110722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) is his hand. Elspeth was on two loyalty – an easy task for the Oracle, if not for the Soldiers in the way. The [Pyroclasm](https://web.archive.org/web/20110722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) could take out the Soldiers, but the Oracle would not survive long enough to finish off Elspeth. If Elspeth survived the turn, the [Pyroclasm](https://web.archive.org/web/20110722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) would only deal with the Soldiers in play, and Elspeth would be free to make more during Brown's turn, which could be disastrous. Evans finally settled on sending in the Oracle. One Soldier gallantly blocked, leaving both Elspeth and the Oracle alive.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/01_r3_brown.jpg"></div>&#10;&#10;			<div><i>Dylan Brown won a Grinder last night with Goblins, keeping his Mass Polymorph deck under wraps.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/28/98/2898f535c66ece0e4fc53bea6f1c6018f2a2adc870b77f76d2a625e3ef6445d6.jpg"></div>&#10;&#10;			<div><i>Dylan Brown won a Grinder last night with Goblins, keeping his Mass Polymorph deck under wraps.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

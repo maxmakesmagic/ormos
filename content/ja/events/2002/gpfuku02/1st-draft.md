@@ -429,7 +429,7 @@ render_recovery:
   - Flash of Defiance
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpfuku02/942.jpg)では今回のファーストポッドは黒田の解説を。
+![](https://i.ormos.uk/ce/54/ce54186c23d14383f4cff6539c5d57b10d1a3647da636a469e34c3d0651660f0.jpg)では今回のファーストポッドは黒田の解説を。
 
 黒田 「なんと言っても、赤が一番良い。赤が絡めばなに色でもいいよ。あ、でも白だけはダメだね、この環境で最もありえない色だ。」
 

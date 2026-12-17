@@ -100,7 +100,7 @@ So, to recap so far, players have to consider what other teams played on Day 1, 
 
 And then there's the sideboard.
 
-![Ancient Grudge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Grudge)![Negate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)
+![Ancient Grudge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Grudge)![Negate](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)
 
 "That's definitely important; probably most important," said Levy.
 

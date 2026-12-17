@@ -77,7 +77,7 @@ render_recovery:
   - Copy Enchantment
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/dr22_1.jpg">&#10;      <i>日本対スロバキア</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/f0/25/f025538212d1f22628540ee7f4829962d958fdc739b76e790fabd84576835512.jpg">&#10;      <i>日本対スロバキア</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 日本チーム  
  Ａ：志村 一郎  
@@ -141,7 +141,7 @@ render_recovery:
 
 ぜひともこのクリーチャーを取りたいと主張する諸藤だったが、大礒・志村ともに《感電の弧炎/Galvanic Arc》を主張。なかなか折れない諸藤に志村が両手を縦に横にと何度も広げ、やっとこさ「重たいデックが重たくなるから、やめた方がいい」という主張が通り、諸藤は３枚目の《感電の弧炎/Galvanic Arc》ゲット。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/dr22_2.jpg">&#10;      <i>日本対スロバキア</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e6/df/e6df88ac90a26c476a1d2dc53e050c8db9c70a0952310fc0ffdc36a274833ce2.jpg">&#10;      <i>日本対スロバキア</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 続いて１４パック目。基本的に選択肢が１つでもお互いの意思確認をする志村と大礒なので、大礒のパックからでた《叫び回るバンシー/Keening Banshee》を一応ピック候補として確認する志村。それに対して「当然さ」とばかりにゆっくりと親指をあげ、Goodのサインを指し示す大礒。そこで、レアの《エンチャント複製/Copy Enchantment》に興味を示した諸藤が指を差した瞬間、２人同時に両手を交差させてＮＧのサイン。君たちはチャンバラトリオか。
 

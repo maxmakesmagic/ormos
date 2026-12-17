@@ -44,7 +44,7 @@ archive_source:
   sha256: 6b02d265a174e377b5c7e68ee589c153900decaaf0b167a3b2e67d2515e16c6b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/qf3_1.jpg)
+![](https://i.ormos.uk/7c/4e/7c4e865ad54958b41c07f65b720c4c132a1d8819c838fdf3fbacb4e4a8a5def2.jpg)
 
 Rene Kraft from Germany refused to drop a single point in the swiss portion of the Grand Prix. Even when he was secured in the Top 8, he didn't Intentionally Drew for a chance to rest for a while. He played and won, until there was no more rounds to win.
 

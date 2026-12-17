@@ -84,7 +84,7 @@ The format for the main event is Extended, the most wide-open incarnation of the
 
 So if you are fortunate enough to earn a last minute slot for the tournament (of if you are just following the action at home), who are the players to keep an eye out for? Which names are likely to bob to the top of the standings and make a Top 8 appearance on Sunday? Here's what we're looking at:
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptchi03/a665.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Kai Budde</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/26/a0/26a0e5580ac74ac2b10457760cc80977c8a6fc78894f3611fdf800106d80f6c8.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Kai Budde</td>&#10;  </tr>&#10;</tbody></table>
 
 *   **Kai Budde:** Any list of potential Pro Tour Top 8 players has to begin with the game’s all-time winningest player. In 2001, Kai was dubbed the game’s best after winning an Extended Pro Tour (his fourth Pro Tour victory of the year), and although he has had an “off year” Kai remains one of the game’s most consistent performers.
 
@@ -100,7 +100,7 @@ Overlooked in the controversy is that both players emerged, seemingly from nowhe
 
 *   **The Ruel brothers:** When you discuss the French, it would be foolish to ignore the accomplishments of Antoine and Olivier Ruel who both had impressive seasons last year. They work closely with Nassif and it would surprise nobody if either or both made a Sunday appearance this weekend.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptchi03/a703.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Eugene Harvey</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/8b/65/8b6562d84aba501f2b64d11ac72e807df4ddd77f6c73405a695d32573c90495c.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Eugene Harvey</td>&#10;  </tr>&#10;</tbody></table>
 
 *   **Eugene Harvey:** Is Harvey the best American player in the game right now? There are a number of players on his TOGIT team that can lay stake to that claim -- most notably Osyp Lebedowicz -- but Harvey was the lone American in the Top 8 of Pro Tour–New Orleans last year and is coming off a 6-0 performance during the Block portion of Worlds. As a team, TOGIT is looking to rebound from their Worlds performance in the Standard portion and have thrown themselves into the new Extended format with their usual level of focus and determination. If not Harvey, look for Osyp, Jon Sonne, U.S. Champ Craig Krempels, or any of their usual suspects to make a Sunday appearance.
 
@@ -108,7 +108,7 @@ Overlooked in the controversy is that both players emerged, seemingly from nowhe
 
 *   **Masashi Oiso** and **Tomohiro Yokosuka:** The Japanese have become a dominant force on the professional **Magic** scene and it has been some time since there was a Sunday without a Japanese representative. Former Rookie of the Year Osio gets the top billing as the first Japanese player to post two Pro Tour Top 8s with his fourth place finish in New Orleans. There seems to be an open-door policy for the Japanese into the Top 8, with any number of players likely to do well. Yokosuka made a name for himself last year but there are any number of Japanese players who could occupy that seat this year -- with almost any deck you could imagine. The Japanese have proved themselves adept at the format since Worlds 2003 when their GobVantage deck led to the banning of Goblin Recruiter. Also keep an eye out for **Akira Asahara**. Two years ago he had an impressive Alluren deck that finished just out of the Top 8 with Academy Rectors that just might get good again, with Tinker-based decks going away.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/worlds04/sf2_2.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Julien Nuijten</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/26/61/2661181ca432ee1b2fba9b0c5840c838d34b6e2bce2be9a87d75b233bd76dbf8.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Julien Nuijten</td>&#10;  </tr>&#10;</tbody></table>
 
 *   **Julien Nuijten:** Julien is just the latest in a long line of Dutch players to experience success at the Pro Tour. While most players his age were looking forward to JSS action, Julien was winning more than $50,000 at this year’s World Championships. Can he follow up with another strong Pro Tour performance? With a playtest group that includes Jeroen Remie, Jelger Wiergesma, Frank Karsten, Kamiel Cornelissen, and other top “Dutchies” it would hardly be surprising. What would be surprising is if one of the aforementioned Dutch players is not sitting down to play come the quarterfinals on Sunday.
 

@@ -131,7 +131,7 @@ I talked Simic last week, so let's focus on Boros. I knew I wanted Boros to have
 
 In addition, I felt like the guild I let down most during the first Ravnica block was Boros. I feel like their original mechanic, radiance, was the least flavorful and didn't play as well in the archetype as I had hoped. I felt strongly that I had to make sure this time I got it right.
 
-![Rally the Righteous](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rally+the+Righteous)
+![Rally the Righteous](https://i.ormos.uk/3e/21/3e2102eee7899a76d5e94872c77ebfeb83b4c7bb1c896a5d34e16b3d6def08a3.jpg)
 
   
 
@@ -145,7 +145,7 @@ So if you looked at a god book study of the original Ravnica, what card rated th
 
 This one:
 
-![Szadek, Lord of Secrets](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Szadek%2C+Lord+of+Secrets)
+![Szadek, Lord of Secrets](https://i.ormos.uk/57/23/5723802acaa3d117b45edde43ce5ba3a64cec1da18108cf710fbacaa04de2197.jpg)
 
   
 
@@ -199,7 +199,7 @@ I flashed back to *Mirrodin* design and imprint (I'm talking about the original 
 
 I started, though, from the other direction. Instead of having a creature that could imprint spells onto it, what if we had spells that could imprint themselves onto creatures as combat damage triggers? Note that I messed around in similar space when I made the splice mechanic in *Champions of Kamigawa* block. The splice mechanic grafted itself onto instants and sorceries (with the Arcane subtype). This time, I was trying to graft the spell onto creatures. The idea was half imprint and half splice.
 
-![Dampen Thought](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dampen+Thought)
+![Dampen Thought](https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg)
 
   
 

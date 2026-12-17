@@ -56,7 +56,7 @@ Both players were already looking a little beat as they sat down to the most imp
 
 ### Game 1
 
-![Gifts Ungiven](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
+![Gifts Ungiven](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 
 Tsumura's opening hand was [Tendo Ice Bridge](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendo+Ice+Bridge), two swamps. plains, [Hideous Laughter](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter), two [Final *Judgment*](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment). He wasted no time before shuffling it back in. He stayed at six. Szleifer kept his opener. They waited for the cameras to zoom in so they could start.
 
@@ -66,7 +66,7 @@ Tsumura Topped up a [Sakura-Tribe Elder](https://web.archive.org/web/20050508000
 
 Tsumura plucked [Hana Kami](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) and got his [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) back, since the top of his deck had no action. Szleifer busted out Ink-Eyes, but Tsumura was ready with [Final *Judgment*](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment). He also had [Sakura-Tribe Elder](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), in case his deck needed to be worked over. Meanwhile, Szleifer had to shuffle his Top back into his deck just to get some mana with [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach). Tsumura dug himself up a [Heartbeat of Spring](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring) with his Elder, then untapped.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fin_szleifer.jpg)*Gadiel wanted to Take Back Sunday for the U.S. Magic scene.*
+![](https://i.ormos.uk/3b/1c/3b1c0301821eea37a207ae6d0204a56beb5fa24e5e5beab9c76cb0d5fb4428db.jpg)*Gadiel wanted to Take Back Sunday for the U.S. Magic scene.*
 
 He rained on Szleifer's play by tapping out for [Myojin of Seeing Winds](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Seeing+Winds). Szleifer dug up a [Gifts Ungiven](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) and got himself [Hana Kami](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) and [Stir the Grave](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stir+the+Grave), putting [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) and [Soulless Revival](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival) in the yard. Szleifer passed it back.
 
@@ -88,7 +88,7 @@ Tsumura
  -1 [Myojin of Seeing Winds](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Seeing+Winds)  
  -1 [Horobi's Whisper](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper)
 
-![Nezumi Graverobber](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
+![Nezumi Graverobber](https://i.ormos.uk/5c/cf/5ccfee0b1a2b70b8b013de8f0cb3172559a23be00364299a629d3e3b523e0e79.jpg)
 
 +4 [Nezumi Graverobber](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Graverobber)  
  +3 [Kodama of the North Tree](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree)  
@@ -121,7 +121,7 @@ Tsumura started with a Top and watched as Szleifer pounded out Elder (which he k
 
 Szleifer hit for one again and tapped his five mana for [Kodama of the North Tree](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree). Tsumura sent them both home with one of his own, though he needed to slow his mana with a dual to do it. Szleifer finally searched out a land, untapped, and dropped Meloku, recharging his Ice Bridge to make a spirit.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fin1.jpg)*The finalists' combined age is 34.*
+![](https://i.ormos.uk/33/e7/33e7faf8f3bcb019e285c4932ddd4bca9af8de96604cb85a16687dc403f66882.jpg)*The finalists' combined age is 34.*
 
 Tsumura's next play was a disappointing [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) on Extraction. Szleifer revealed a busty hand of Keiga, Ink-Eyes and Graverobber. He made another token before untapping, then swung in and snuck out Ink-Eyes, earning himself a North Tree in the process. Tsumura packed quickly.
 
@@ -149,7 +149,7 @@ Tsumura frowned at the Ink-Eyes in his hand and his single swamp before firing h
 
 Neither player made a move. They kept digging. Finally, Szleifer blinked. He sent his Top back onto his deck to get at a [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction), and fired it off looking for the North Tree. He saw in Tsumura's hand Ink-Eyes, [Time Stop](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stop), and [Final *Judgment*](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fin_tsumura.jpg)*Kenji used Time Stop well all weekend.*
+![](https://i.ormos.uk/7f/a4/7fa4d15d1cb2fd9eb0bad76940bd58bb2b35f9bed5fdffe1f6be902a341c44f5.jpg)*Kenji used Time Stop well all weekend.*
 
 Down came Ink-Eyes. Szleifer played his Top and looked at three more cards. He had no answer. Tsumura hit and got himself an Elder for free. All Szleifer could do was summon an Elder of his own, sparing himself five points. Tsumura took the opportunity to Extract all of Szleifer's copies of the legend and sat back on [Time Stop](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stop). He caught himself a Meloku.
 
@@ -173,7 +173,7 @@ No changes
 
 Tsumura led with [Sakura-Tribe Elder](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), but Szleifer had no play until a turn-three [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach). Tsumura sent out for a [Swamp](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) to go with his two [Forest](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s, untapped, and dropped [Tendo Ice Bridge](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendo+Ice+Bridge) and [Nezumi Graverobber](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Graverobber), opting to flip it immediately.
 
-![Soulless Revival](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulless+Revival)
+![Soulless Revival](https://i.ormos.uk/74/01/740155225aeee35950e767e879a1afd87d5eeedc4e1b67e50b427322298d2c6e.jpg)
 
 Szleifer looked at his five lands and paused, eventually tapping five for [Kodama of the North Tree](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree). Tsumura sat on his five mana and waited. Szleifer Extracted away Tsumura's [Final *Judgment*](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment)s, seeing a hand of [Soulless Revival](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival), Meloku, [Plains](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Forest](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Sakura-Tribe Elder](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder). He then played a Top and peeked, then swapped it for [Sickening Shoal](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sickening+Shoal), pitching [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) to get rid of the reanimator. Tsumura brought back his Elder and took five from the incoming Tree.
 

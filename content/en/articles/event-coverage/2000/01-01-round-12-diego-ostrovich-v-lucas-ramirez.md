@@ -44,7 +44,7 @@ archive_source:
   sha256: 04b4fbdd387bcfb0e80dd1ea0f8973b6ef77dd7a84e8076c69008d2a4f68ad3a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/LAC01/842.jpg)
+![](https://i.ormos.uk/48/ab/48ab77943ff3189b3e7fca8c070b425200dbdc3bd22e1ab103b279f5a89d5015.jpg)
 
 The last round of Day 2 is always the most exciting. It's the make-or-break moment, the round that decides who will be fighting for first place, and who will watch them do it. 
 
@@ -58,7 +58,7 @@ He was quick to pull all the land out of his deck and give it a thorough shuffli
 
 Game 2 blazed. Ostrovich was exposed by a [Duress](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), losing a [Foil](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foil) and showing a hand of lands, [Thieving Magpie](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie) and [Thwart](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thwart). He summoned a [Glacial Wall](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Wall) on Turn 3, and Ramirez came back with a kicked [Phyrexian Scuta](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Scuta).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/LAC01/841.jpg)
+![](https://i.ormos.uk/ff/0f/ff0f21efd187482dc92037693f307dd6e7fc5cd881424c2edf32bd464b2e49e4.jpg)
 
 Ostrovich thought for a moment, then tapped out for [Thieving Magpie](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie). Ramirez did not like the dilemma it presented. He eventually chose his path: He attacked with his Scuta, and when Ostrovich blocked with his wall, he removed it with [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage). This left the Magpie free to fill Ostrovich's hand.
 
@@ -78,7 +78,7 @@ Ostrovich swung with his bird and watched Ramirez kick up a Scuta. He locked Ram
 
 Ramirez was on the ropes, but had a window of opportunity. He opened with [Duress](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress). Ostrovich hesitated before picking up three islands for [Thwart](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thwart). This move put Ramirez into the Think Tank. Ostrovich's hand was primed for [Foil](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foil), but did he have one, or was he bluffing it? He needed to act. He was at four, facing four power of creatures.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/LAC01/844.jpg)
+![](https://i.ormos.uk/51/6f/516f5c4e4f3f5b445e87684e4b8ba1554130c37353e3b61ae5ffa354e6e45422.jpg)
 
 He took his time. He played [Dark Ritual](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual), bringing out a second, unkicked, Scuta. Ostrovich nodded his head once. Ramirez sent the kicked Scuta into the Red Zone, knocking Ostrovich to ten. He had two mana left to ground the Snake if need be. It was a precarious position, at best.
 

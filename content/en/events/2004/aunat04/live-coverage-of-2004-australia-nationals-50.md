@@ -77,7 +77,7 @@ render_recovery:
   - Oxidize
   occurrences: 23
 ---
-![](https://www.wizards.com/sideboard/images/aunat04/fm4_1.jpg) Bryce Trevilyan is one of the returning members from last year's nationals team. Joe Connolly seems to think that his deck is terrible and that the only redeeming feature is that soon he will be able to leave the tournament and go to the local casino that is located nearby.
+![](https://i.ormos.uk/36/9f/369f3e71dd72342ca8cac73deda0448bd0ca24c7ecd162f4bb302449124d4c97.jpg) Bryce Trevilyan is one of the returning members from last year's nationals team. Joe Connolly seems to think that his deck is terrible and that the only redeeming feature is that soon he will be able to leave the tournament and go to the local casino that is located nearby.
 
 ### Game 1
 
@@ -95,7 +95,7 @@ Trevilyan leads 1-0
 
 Connolly elects to play again for Game 2 but is forced to start out with a mulligan. Connolly starts off with a turn one Bonesplitter to which Trevilyan responds with a turn one Auriok Glaivemaster. Connolly plays out a Vulshock Morningstar and passes the turn. Trevilyan plays out a Leonin Scimitar and straps it onto his dude sending it into the red zone. Connolly plays out a Pulse of the Tangle to create a dude and passes the turn back, with Trevilyan slamming in again and casting out a Pteron Ghost. Connolly attacks back with his pulse token before casting a Fangren Firstborn.
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm4_2.jpg)
+![](https://i.ormos.uk/c9/a6/c9a68b1c65eaaf39ee6c1d4f75e896f510206059e3925c3109bfb6d42182b721.jpg)
 
 Trevilyan casts an Infused Arrows for three and then sends in his two men dealing four damage, sending the turn. When Connolly tries to strap on his Morningstar to the Fistborn, Trevilyan shoots it with two arrows , forcing Connolly to strap the Bonesplitter and the Morningstar onto his pulse token and sending it in for 7 damage. Rustspore Ram shoots down the Morningstar and Trevilyan's creatures come in for another 3 damage. Arcbound Hybrid is summoned and comes in for the attack and Connolly elects to block with his token and casts ferocious charge. Trevilyan straps the Scimitar onto his Ram and passes the turn. Connolly casts out an Alpha Myr and ends the turn with no cards in hard. Alpha Myr is met with an Oxidize as Trevilyan's creatures come into the red zone. The token blocks off the Rustspore Ram and Trevilyan shoots the token with the arrows. Leaving Connolly with nothing but a Bonesplitter
 

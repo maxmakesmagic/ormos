@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a764.jpg)
+![](https://i.ormos.uk/b4/49/b44919586d14f2ca35b6308733cfe0ec62fbd1493a4b64a053f736c082805c59.jpg)
 
 Gary Wise といえば業界きっての論客であり、日本人にも紹介文なしで名前を使えるクラスの超有名人だ。特に論客としては業界でも屈指の存在であり、個人的にも彼が著すという Pro Tour History なる作品には期待している。
 
@@ -82,7 +82,7 @@ Wise も《天使の壁/Angelic Wall》を《霊力/Psionic Gift》で「ティ�
 
 《クローサの報復者/Krosan Avenger》を《カーターの願望/Kirtar's Desire》されるも、さらに《巣立つインプ/Fledgling Imp》を召喚できた東野。Wise はここから《秘教の盲信者/Mystic Zealot》を連打して鉄壁の守りを構築してみせた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a763.jpg)
+![](https://i.ormos.uk/b3/3a/b33aa338292ca8f7a1c7e6cd1a12a9d3506b6b1209bf66a8fae2d8088e58ef3a.jpg)
 
 東野は《熊人間/Werebear》、《ゾンビの暗殺者/Zombie Assassin》と続けるも、《熊人間/Werebear》の方は《霊力/Psionic Gift》によって即座に打ち落とされてしまったのだった。
 
@@ -116,7 +116,7 @@ Wise が《セファリッドの斥候/Cephalid Scout》を召喚し、東野も
 
 《セファリッドの物あさり/Cephalid Looter》起動から《天使の壁/Angelic Wall》召喚とWise が動けば、《苦悩/Afflict》で《セファリッドの物あさり/Cephalid Looter》を除去しにかかる東野。しかし、ここで Wise はダメージクロックとしては文句なしの《思考を貪るもの/Thought Devourer》をトップデッキ。...東野も《ナントゥーコの信奉者/Nantuko Disciple》召喚で未来に備えたのだが、 Wise は《カーターの願望/Kirtar's Desire》を《クローサの報復者/Krosan Avenger》にエンチャントするという徹底ぶりでダメージレースで前に出たのだった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a761.jpg)
+![](https://i.ormos.uk/cf/d7/cfd71f4a914e00da1304eb2033e1516a2f3fc2e5f151437824179dbee060d86d.jpg)
 
 一歩も退けない東野。  
  《カーターの願望/Kirtar's Desire》対策であった《刺青の護法印/Tattoo Ward》を《クローサの報復者/Krosan Avenger》にエンチャントしてアタック！  

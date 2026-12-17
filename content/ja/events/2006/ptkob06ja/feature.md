@@ -213,7 +213,7 @@ render_recovery:
   - Griffin Guide
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/Tourney.jpg">&#10;      <i>それぞれの戦い</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/70/89/7089bfb37de4d8a2ea46035dfeae24228e3fb41ff3a3f855a459d61f85ac6bdb.jpg">&#10;      <i>それぞれの戦い</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ここ最近のプロツアーでの日本勢の活躍や日本選手権での「新たな力」の勃興に見られるように、プロツアーに参加する日本勢はその層が年々厚くなり、また勢いも増してきている。まだ気の早い話かもしれないが、日本勢からPlayer of the Yearが2年連続で誕生するのを目にすることができるかもしれない。
 
@@ -273,7 +273,7 @@ Sperlingは《雷のトーテム像/Thunder Totem》プレイから《アムロ�
 
 **志村 -0 Sperling -2** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/Jin2.jpg">&#10;      <i>岡本 尋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/f2/c9/f2c9751591b8cfb3bb79c2116fd9821351e7e6ab50c047bd19182247702d9287.jpg">&#10;      <i>岡本 尋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 去り際に、「お疲れ様でした」とだけ言い残した彼の顔は、いつも以上にさわやかなものであったことを追記しようと思う。
 

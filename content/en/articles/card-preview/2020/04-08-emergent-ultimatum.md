@@ -115,7 +115,7 @@ But what if we get a little tricky?
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Architect+of+Thought)](https://web.archive.org/web/20200408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubling+Season)](https://web.archive.org/web/20200408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season)
+[![](https://i.ormos.uk/39/cc/39cca2638332fd2a719fb948c9ac8a42f0266046eeebb822628a6057f6cf736e.jpg)](https://web.archive.org/web/20200408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season)
 
 The key with a lot of these piles is going to be picking a one-card "win the game" card versus two cards that combo together. In this case, [Enter the Infinite](https://web.archive.org/web/20200408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enter+the+Infinite) would draw your whole deck (which—if you can't win at that point, I can't help you), *or* Jace and Doubling season would combine to let you cast a spell out of everyone's deck—including that [Enter the Infinite](https://web.archive.org/web/20200408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enter+the+Infinite) that just got shuffled back in. Thus, they have to give you [Enter the Infinite](https://web.archive.org/web/20200408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enter+the+Infinite), plus a bonus spell!
 

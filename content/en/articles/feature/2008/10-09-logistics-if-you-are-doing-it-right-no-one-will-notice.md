@@ -122,7 +122,7 @@ Since you are doing a sealed PTQ, you need to have product assembled and ready t
 
 If the product is not assembled, you want to get it ready for distribution ahead of time. Find the tournament packs, booster boxes, and decklists well in advance. While you can have judges distribute all three individually, the event will run faster if you can assemble the sets in advance. Even if you don't have bags, you can at least make sets of 2 boosters plus 1 tournaments pack, and stand them upright in empty booster boxes. Empty booster boxes holds nine sets, as shown in the photo, and the sets can be easily distributed.
 
-![](http://archive.wizards.com/mtg/images/daily/features/judge100908_1.jpg)
+![](https://i.ormos.uk/90/fd/90fdd724787d9dbd614aba6e0634e466a02ee5c0babb5c247b8687de7672dc97.jpg)
 
  
 

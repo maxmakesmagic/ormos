@@ -55,7 +55,7 @@ It's interesting to see the changes that just a few weeks can make. The metagame
 
 Due to the bye system, and a more mixed influx of new players and archetypes, I sat down with Team Godzilla to see how their decks have changed. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/118comer.jpg)
+![](https://i.ormos.uk/30/bb/30bb0da5fb8c9cb3ac65480533203748904771709cac3ad9fc012578d9338dc3.jpg)
 
 Alan Comer is sporting a shiny new Belgium creation (which he has significantly modified), Land Grant Fish. It features Gaea's Skyfolk, Winter Orbs, a variety of free spell counter magic and the beatdown machine in a small package: Quirion Dryad. 
 
@@ -135,7 +135,7 @@ His choice of this deck lies in its highly favorable numbers against other contr
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/117zvi.jpg)
+![](https://i.ormos.uk/54/2e/542ecbf6b61b42602ab1edfb2d2fdf626ded85c0cac9d7e9b40d93f232b1a69c.jpg)
 
 While both other players agreed that control would define the "post-bye" metagame, all three took different approaches to it. Zvi went with his classic Turbo-Land build, but is sporting more of an "old-school" approach to it. He forgoes the use of Oath of Druids or the other anti-beatdown measures in the main deck, instead sporting the card he claims is the key to the control on control match-ups: Thawing Glaciers. 
 
@@ -215,7 +215,7 @@ While both other players agreed that control would define the "post-bye" metagam
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/119johns.jpg)
+![](https://i.ormos.uk/8c/66/8c665e75e0d338972dcb4f52d389051d4098d59bc8fcc78a453ea5d04777ea6e.jpg)
 
 Lastly, Scott Johns took yet another approach to the expected metagame, playing the best deck, Trix, with the best anti-control card in the format main, Thawing Glaciers.
 

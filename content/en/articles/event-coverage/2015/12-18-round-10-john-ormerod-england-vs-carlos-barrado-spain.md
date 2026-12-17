@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Mark Wraith*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/309.JPG)
+![](https://i.ormos.uk/7b/4b/7b4b01d0e38fb807858fa931bcfa34a78d719ce3321a2ed1411f40aa57b00762.jpg)
 
 We met John Ormerod and his Wildfire deck in the round Seven feature Match. Carlos is playing a Mono-Blue control deck - often called Accelerated Blue - which has Grim Monoliths to speed up the casting of Morphlings and large Strokes of Genius. He won Grand Prix Madrid this year and has made the Spanish team on the last two occasions.
 

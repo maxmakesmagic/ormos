@@ -79,7 +79,7 @@ render_recovery: []
 
 **A:** From **Brady Dommermuth**, **Magic** Creative Director:
 
-![Genju of the Falls](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genju+of+the+Falls)
+![Genju of the Falls](https://i.ormos.uk/d8/c3/d8c3f4aa6f6409283de76b966c641b1222fcc8a8ed7bf289d3417f5d23acef78.jpg)
 
 "[Genju of the Falls](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Falls) isn't an oni, David, despite its third eye. It's missing the horns, as well as the homicidal tendencies and lust for power."
 

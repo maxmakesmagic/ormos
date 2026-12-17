@@ -234,7 +234,7 @@ The Legion cast [Enlightened Tutor](https://web.archive.org/web/20130708000000/h
 
 Another [Assemble the Legion](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion) hit the board, and Aurelia cast another [Toymaker](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toymaker). [Assemble the Legion](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion) made one token, and Strionic Resonator came down to copy the ability next turn. Aurelia cast [Enlightened Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) during the end step to search up another [Oblivion Ring](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring), and used it in combination with Strionic Resonator to exile both the opposing Resonator and [Assemble the Legion](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion). The Legion cast [Enlightened Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) to search up another copy of [Assemble the Legion](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion). 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toymaker"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Toymaker"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Enlightened+Tutor"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toymaker"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Toymaker"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor"><img alt="" src="https://i.ormos.uk/0a/77/0a7796bda8004b028d5a81b89994927fa784ddbed3c7e187277ce7f739821416.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -272,9 +272,9 @@ Pre-Prerelease
 
 I hope you've marked your calendar for the ***Magic** 2014* Prerelease, because if Strionic Resonator is any indication, this set it going to be a blast. I'll be there, slicing through swaths of slimy Slivers with whatever awesome deck I manage to assemble. And make sure to visit me here at the Lab next Monday, when I'll have another dose of delightful combo decks for you. See ya! 
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Top.jpg)
 
@@ -287,7 +287,7 @@ I hope you've marked your calendar for the ***Magic** 2014* Prerelease, because 
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
-![Mike Cannon](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_mikecannon.jpg)**Mike Cannon**  
+![Mike Cannon](https://i.ormos.uk/ce/8a/ce8a700add8da987aef1b9803600770bb042b7f1e074e7444159aea1108732c1.jpg)**Mike Cannon**  
 [@MTGCannon](https://twitter.com/MTGCannon)  
 [Email Mike](https://web.archive.org/web/20130708000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Mike%20Cannonamp;amp;headline=%5BIt%27s%20Complicated%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20130708000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Mike%20Cannon)  

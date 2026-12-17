@@ -129,7 +129,7 @@ render_recovery:
 
 Going into the last draft of [Pro Tour-Prague](/en/events/2006/ptpra06/osawas-wurms-flog-prague), there were two potential stories being written. The first is the one you already know. It is a Sunday featuring breakout performances by players who have been butting up against the glass ceiling for years: Antonino De Rosa, Joe Crosby, Rasmus Sibast, Takuya Osawa, and Quentin Martin, with a sprinkling of Cinderella topping via Aaron Brackmann and Christian Hüttenberger, and topped off with another sparking performance by Shuhei Nakamura.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/prague_5.jpg"><br><i>Ahh, sweet memories of Prague ...</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/be/4a/be4a9f180546e0155a862fd40a6b7bb10a8d66a5dc5de8b236003fe01ad9fe4a.jpg"><br><i>Ahh, sweet memories of Prague ...</i></td></tr></tbody></table>
 
 I don't want to take anything away from the performances of those players. Years from now – even months from now – we may look back on this and see that it was one of the best Top 8s in recent memory should any of the seven players who experienced their first trip to the Sunday stage be invited back for encore engagements. As those final rounds played out, those of us in the coverage game couldn't help but fantasize about the Top 8 that almost was.
 
@@ -147,7 +147,7 @@ I asked the reigning Rookie of the Year what approach he had taken and it turned
 
 “I would first-pick Civic Wayfinder,” Pierre explained. “First-pick signet, bounce lands – and then play five-color good stuff. I tried to make green and another color my main color and then I would splash the other three colors. You really have to remember your entire draft though – you can't always pick the best card, you have to keep an eye on which are your main colors and which ones are your splash.”
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/fm8_canali.jpg"><br><i>Canali saw three players leapfrog him in the standings in the final round.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a7/e0/a7e059e016eef5e05100eab838f67b2ac738ca30457d2014117c08d9c3874270.jpg"><br><i>Canali saw three players leapfrog him in the standings in the final round.</i></td></tr></tbody></table>
 
 That is not to say that Pierre was locked into the five-color strategy: “For example, you could have no red cards and only play four colors.”
 

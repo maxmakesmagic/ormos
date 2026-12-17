@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFIcelandEstonia)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFIcelandEstonia)
 
   
 [Team Iceland  
@@ -75,7 +75,7 @@ vs.
 Team Austria  
 (Unified Standard)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFCzechNewZealand)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFCzechNewZealand)
 
   
 [Team Czech Republic  
@@ -91,7 +91,7 @@ As for the coach, Austria chose to let the relatively inexperienced Marc Mühlb�
 
 As for decks, Austria had gone for the popular configuration of Gruul aggro, The Aristocrats, and Blue-White-Red Flash, whereas Hungary had chosen Jund, Blue-White-Red Flash, and Green-White aggro deck. The Green-White deck in particular was picked because it had no overlap with Jund and Blue-White-Red Flash, but the Hungarians were not satisfied with it. "The Green-White aggro deck is really bad," Gabor Kocsis told me. "The Austrians call it a kindergarten deck. But they are good friends of ours, so they are allowed to say that." Tamas Nagy agreed and expressed his regret that they hadn't put a mono-red deck with [Burning Earth](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Earth) in that seat. So, the Hungarians did not have much confidence in their Green-White deck, but they hoped that their matches with Jund and Blue-White-Red Flash, coached on both sides by Hungary's pro point leader, would go in their favor.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_austria_hungary.jpg)  
+![](https://i.ormos.uk/46/9c/469c771a7409c4a25d4668bf9ca4d6263184fc4d0056737a725b576943648cce.jpg)  
 *Austria and Hungary: two teams filled with friends face off in their quarterfinal match.* 
 
  
@@ -100,7 +100,7 @@ As for decks, Austria had gone for the popular configuration of Gruul aggro, The
 
 In Game 1, Kocsis kept a good hand that could cast [Loxodon Smiter](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter) on turns two through four. Nevertheless, Danninger took those three [Loxodon Smiter](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter) out one-by-one. He double-blocked the first with [Strangleroot Geist](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist) and [Flinthoof Boar](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flinthoof+Boar), used [Ghor-Clan Rampager](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager) to deal with the second, and had [Mizzium Mortars](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars) to destroy the third and final elephant. Danninger then followed it up with too much pressure for Kocsis to handle.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_austria.jpg)  
+![](https://i.ormos.uk/6b/d3/6bd352d54738a6d9c742e78f031d2d3bb57d09940b64c74ef1e661b4de81e8f4.jpg)  
 *Austria's coach, Marc Mühlböck, watches on as his teammates battle it out against their opponents.* 
 
  
@@ -117,7 +117,7 @@ Austria takes the first match, triumphing over a "Kindergarten" deck.
 
 For Game 2, the Hungarians had drawn up the game plan of actively playing threats into countermagic, and that's exactly what happened. Korbl was jamming a threat each turn, while Holzinger was trying to answer each of them. [Olivia Voldaren](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) met [Counterflux](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterflux). [Thragtusk](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) fell to Turn & [Burn](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burn). [Chandra, Pyromaster](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster) was [Negate](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)d. Due to those exchanges, Holzinger had no time to draw cards with [Think Twice](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), leaving him behind and out of answers. Indeed, on the subsequent turns, he had no answer for [Huntmaster of the Fells](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) and [Liliana of the Veil](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil). Holzinger was hoping to find a [Sphinx's Revelation](https://web.archive.org/web/20130804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) to replenish his hand, but he never drew one. In the end, after the players had been trading off cards one-for-one all game, it came down to the following: Korbl had more threats than Holzinger had answers.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_hungary.jpg)  
+![](https://i.ormos.uk/5f/70/5f705dbbc741f31b1f7d80c4355354924d09955f57e844c69d48d55a361d656d.jpg)  
 *Hungary evens things up, as the result comes down to the final match remaining.* 
 
  

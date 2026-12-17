@@ -81,7 +81,7 @@ render_recovery:
   - Troll Ascetic
   occurrences: 43
 ---
-![](https://www.wizards.com/sideboard/images/aunat04/fin1_2.jpg)
+![](https://i.ormos.uk/43/cd/43cd6f78bc20685aeaaeba6d09579d1c0df6f0e93927e1099c2ae0f706597c89.jpg)
 
 ### Game 1
 
@@ -98,7 +98,7 @@ Sideboard: He: +3 Sacred Ground, +1 Decree of Justice, -3 Annul, -1 Rewind
 
 He is happy with his opening 7 this game and this game it's Kotchoff who is forced to take a mulligan. Happy with his next six the game gets underway, with He plain-cycling his Eternal Dragon at the end of the second turn. He plays out a third turn Sacred Ground while Kotchoff plays out a third turn Sword of Fire and Ice. Thirst for Knowledge forces He to discard Rewind and a second Sacred Ground. Kotchoff has no play and passes back with He playing out a Wayfarer's Bauble. 
 
-![](https://www.wizards.com/sideboard/images/aunat04/fin1_1.jpg)
+![](https://i.ormos.uk/e0/a0/e0a0f85932f73c8dbd001ebb9a011eb4cf5bff634d0c6c6d67bd63f551857aaa.jpg)
 
 An Arc Slogger from Kotchoff is met with a Mana Leak from He. Pyric Spellbomb comes into play for Kotchoff and it is instantly exploded for a card. Eternal Witness is summoned and returns the Arc-Slogger when resolves in play. At the end of the turn He explodes the Bauble and plays out a Temple of the False God, passing the turn back. Kotchoff equips the Sword to the Witness and then charges into the red zone. Degree of Justice is cycled by He and the tokens block the Witness. After the combat phase Kotchoff drops down the dug back Arc-Slogger.
 
@@ -114,7 +114,7 @@ Sideboard: He: +1 Temple of the False God, -1 Akroma's Vengeance
 
 He plays out a turn one Wayfarer's Bauble and Kotchoff stalls on two lands, allowing He to search out an Island. He plays out a Temple of the False God and Kotchoff fails to find a land with He casting Thirst for Knowledge during the end step, discarding Plains and a Vengeance. Kotchoff is forced to discard Sword of Fire and Ice and then passes the turn across to He. With no play during his main phase He sends the turn straight back and once again Kotchoff fails to find a land. Kotchoff does however find a Pyric Spellbomb, and sacrifices it for a card, finding a land and playing it. 
 
-![](https://www.wizards.com/sideboard/images/aunat04/fin1_3.jpg)
+![](https://i.ormos.uk/90/05/9005e931a5ab1061cf21560f8248a8e1a1c49f7d00c64a9424da36ce6a678862.jpg)
 
 He cycles his decree for 3 soldiers and passes the turn back to Kotchoff, who casts down a Troll Ascetic and He casts another Decree of Justice this time cycling off for 5 tokens. He sends them into the red zone on the next turn and drops Kotchoff down to 13. Kotchoff attempts to cast a Witness and in response He sacrifices off a search land and then casts Thirst for Knowledge ditching a Den and then casting Mana Leak. He attacks with his tokens once again one is blocked with the rest getting through dropping Kotchoff down to dangerously low levels. Kotchoff casts an Eternal Witness and returns the Spellbomb before casting it again but its all too late, He flips up another Decree of Justice and it's all over.
 

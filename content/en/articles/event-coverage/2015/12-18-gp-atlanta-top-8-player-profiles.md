@@ -44,7 +44,7 @@ archive_source:
   sha256: 2cafec3c53fb9af67daf8fd0988a5fb73f6ddd8a6dca2c07c8e89a11e0156c04
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl01/884.jpg)
+![](https://i.ormos.uk/9a/3e/9a3ed36e93804a7f2eb00bc37ddd1ba754c3bedbd8faa4c9d0cf47edb96c420d.jpg)
 
 After two days of constructing sealed decks, drafting decks, attacking each other with creatures, and surviving on junk food and depriving themselves of sleep, eight competitors have earned their privileged spots in the final draft of GP Atlanta. 
 

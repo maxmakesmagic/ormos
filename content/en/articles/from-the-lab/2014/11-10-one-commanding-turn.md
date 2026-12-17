@@ -85,9 +85,9 @@ The first thing you'll need is some lands that put themselves in the graveyard. 
 
 [Crucible of Worlds](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) is an obvious choice for this deck, allowing you to replay the lands you sacrifice, only to sacrifice them again. [Life from the Loam](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) performs a similar function. It's less efficient, but the dredge ability could give you access to more lands if you don't have any already in the graveyard. 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible%20of%20Worlds)](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible%20of%20Worlds) 
+[![](https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg)](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible%20of%20Worlds) 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life%20from%20the%20Loam)](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life%20from%20the%20Loam) 
+[![](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life%20from%20the%20Loam) 
 
 Playing the same lands again makes sure you never run out, but it still only gives you one per turn. That's not fast enough for me. Fortunately, there are plenty of cards that are eager to help. [Exploration](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration) is the best option, giving you an extra land drop every turn for the rest of the game. If you have [Crucible of Worlds](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) on the battlefield, you can guarantee that you hit every single one of those land drops 
 
@@ -163,7 +163,7 @@ The first step is providing the free dudes. [Forbidden Orchard](https://web.arch
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forbidden%20Orchard)](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden%20Orchard) 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Varchild%27s%20War-Riders)](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varchild%27s%20War-Riders) 
+[![](https://i.ormos.uk/e2/a0/e2a029c72101e2108c2f8e859935440cca4c34a7203a78d4670149383ca189fa.jpg)](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varchild%27s%20War-Riders) 
 
 The main problem with giving your opponent creatures is that those creatures can attack you. I wanted a way to mitigate that. [Caltrops](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caltrops) would be an easy solution, but it would also give your opponent a way to kill off the creatures you've so generously provided. Instead, I decided to use [Urza's Armor](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Armor). Although the mana cost isn't cheap, it prevents any damage those 1/1s would deal to you without killing them. 
 
@@ -237,7 +237,7 @@ The first idea that came to mind was slamming four copies of [Bogardan Hellkite]
 
 There's still a problem, however. If you draw a Hellkite, you need a way to discard it. [Faithless Looting](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) can handle that pretty efficiently, and can dig for the other cards you need as well. [Demonic Collusion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Collusion) gives you a way to discard cards thanks to its buyback cost, and it can search your library for [Wake the Dead](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wake+the+Dead) at the same time. 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Buried%20Alive)](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried%20Alive) 
+[![](https://i.ormos.uk/a3/0e/a30e872f7c6522e339f35b2b73986b01f9bd65e81fa72ba68b99266572f1dcbb.jpg)](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried%20Alive) 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless%20Looting)](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless%20Looting) 
 

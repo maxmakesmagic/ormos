@@ -93,7 +93,7 @@ Everyone has fears. Whether it's about things common and mundane, like spiders a
 > *   [Fire // Ice](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+%2F%2F+Ice) imprinted onto [Isochron Scepter](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)
 > *   [Vedalken Orrery](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Orrery)
 
-![](http://wizards.com//mtg/images/daily/sf/sf94_topsOfCards.jpg)  
+![](https://i.ormos.uk/25/0a/250a676600a8f1c2109f23daf33fcfcfd7a2d178508d173fbfc8b8b0664666c3.jpg)  
 
 I could go on but I think I've shared enough to elaborate. While that list may seem a little random it's actually pretty easy to see that I'm not afraid of individual cards per se, but the concepts the cards present:
 
@@ -118,7 +118,7 @@ Revisiting the distilled concepts I fear now lets me restate things more specifi
 
 I'm afraid of [Winter Orb](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb) not because I don't run artifact removal (I do) or haven't played around it before (I have) but because I have an aversion to playing a game where I'm not doing much of anything. Certain cards have these auras about them that, consciously or unconsciously, keep me from using them. I avoid using them because the last thing I generally want is to be inflicting the same horror on someone who just wants to have fun.
 
-![](http://wizards.com//mtg/images/daily/sf/sf94_uril.jpg)  
+![](https://i.ormos.uk/c5/99/c599cd1c724cbad921ada4034404d7e6ea59383f9b8844ee8dc966d8b7344298.jpg)  
 
 While there's certainly a broad spectrum of what defines "fun" in **Magic** terms, digging into that topic will be an exploration for another day. However looking a little deeper at the auras that surround cards is the order for today, in more ways than one: [Uril, the Miststalker](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uril%2C+the+Miststalker) is no joke of a dude.
 
@@ -130,7 +130,7 @@ Uril is one of what I would, with hesitant certainty, say is a ["common" EDH gen
 
 When your general comes with not just protection for itself but stacks with an easy-to-build-around theme of heavily peppering a deck with Auras it's a no brainer that we love him. So why am I so terrified of him?
 
-![](http://wizards.com//mtg/images/daily/sf/sf94_reusArt.jpg)  
+![](https://i.ormos.uk/fb/1d/fb1dc5702cd5701a6d5959d5f9c7ec64180927b2b6c52608a2ffbf13628504ab.jpg)  
 
 [Runes of the Deus](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runes+of+the+Deus) is, perhaps, the best reason I point to but there are others. The Auras that often join our fine mist stalking friend are the same ones that make him a nearly unbeatable force in combat. Here's a pretty generic deck list for Uril:
 
@@ -254,11 +254,11 @@ When your general comes with not just protection for itself but stacks with an e
 
 I wouldn't call it a tuned list—it's missing the [Runes of the Deus](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runes+of+the+Deus) and other cards so often accompanying EDH decks—but there is more than enough other awesome stuff to turn Uril into a player stomping machine. I've been taken down by a Voltron-esque Uril more times than I can remember. The vision of turn five Uril followed up by a turn six of way-too-many Auras is generally the same regardless of the individual player: build-around-me type cards have a way of working like that.
 
-![](http://wizards.com//mtg/images/daily/sf/sf94_teferi.jpg)  
+![](https://i.ormos.uk/28/14/281432e4d1e0e24bf39f2ef40391fa9062a19484410b5e0a9b3121f34f174254.jpg)  
 
 Is it rational or acceptable to see an aura of painful death around Uril? If you've played enough against him do you feel the same way I do? I don't know how to easily answer those questions as they are pretty subjective, but the concept of making sweeping assumptions on-sight of a particular card is something we can all relate to. Have you ever played against [Teferi, Mage of Zhalfir](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir)? Requiring a heavy commitment to blue while providing a powerful control effect generally leads to Teferi decks, EDH or not, being loaded with counterspells and other blue control pieces. It's a theme that some players really enjoy.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%2C+Mage+of+Zhalfir)](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir)
+[![](https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg)](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir)
 
   
 
@@ -292,13 +292,13 @@ With some of the things that contribute more heavily to Uril's aura of doom what
 
 [Instill Energy](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instill+Energy) is a fairly unique effect in green and doesn't come with many alternatives. Instead, I would look at something like [Predatory Urge](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predatory+Urge) to replace it with here as it provides a nice niche in both encouraging Uril to be more defensive and giving the option to unleash a world of hurt onto another creature. It's like a [Master of the Wild Hunt](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Wild+Hunt) with an entire pack of Wolf tokens at his disposal.
 
-![](http://wizards.com//mtg/images/daily/sf/sf94_equation.jpg)  
+![](https://i.ormos.uk/24/25/2425d2aa8916e9e00bee3fec9eb85a7cd9ae3f0e37a7a5294cc0c390df9637db.jpg)  
 
 Even just "downgrading" to effects that are less similar than they appear can make a huge difference in how things feel. Rancor is a notoriously powerful Aura but I bet that you haven't seen its cousin Brilliant Halo. While losing trample is a distinct loss in terms of raw power, slapping Brilliant Halo onto Uril gets a boost bigger in other ways while using an Aura that will almost assuredly come back to your hand should Uril fall in battle.
 
 The bigger the effect the harder the change may appear but that doesn't mean giving up the theme. [Eldrazi Conscription](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Conscription) is an Aura that provides a commanding battle presence. If you use it you *want* to attack—you just made a probably already biggish critter into an Eldrazi-sized champion of destruction. Of course, by applying it to Uril you make an obscenely powerful weapon that will most likely crush opponents in one shot. If hitting your opponents is your thing—which it probably is if you're into generals like Uril—try something a little less outright powerful but just as obviously clear in intent: [Pollenbright Wings](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pollenbright+Wings). Flying is a nice little evasive perk and gaining the [Living Hive](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Hive) ability to mass produce some tokens upon hitting a player in combat can only mean one thing: Uril is going to come knocking. Each has the same thematic feel but lie at very different points of intensity.
 
-![](http://wizards.com//mtg/images/daily/sf/sf94_saps.jpg)  
+![](https://i.ormos.uk/74/ba/74ba4b0791691aea5708a0626007c1a292a439bcd8de1d716d72a268f0ee29f1.jpg)  
 
 I could go on but I've made my point abundantly clear: only you can prevent forest fires reexamine what your deck is looking to do and how it's going to go about doing that. It's not easy to swallow the aura of awesomeness cards have and work towards something a little less obviously dominating. It's easy to get wrapped up in "this is good, that is bad" ways and means of evaluating things in **Magic**: the Internet is chock full of "tips, tricks, and strategies" to systematically work at dismantling and crushing opponents. But let me tell you something, there is little fun in winning every game simply because you haven't thought about the fun your opposing players are after.
 
@@ -308,7 +308,7 @@ It's the End of the World as We Know It
 
 The idea of "playing bad" is predicated on the idea that there is a definite way to "play good" which is all-too-often defined as "how to win better, faster, stronger" by many in the **Magic** world. However when you're not looking at tournaments and the only prize you're after is fun games with deck-shuffling friends, "playing good" takes a decidedly different approach.
 
-![](http://wizards.com//mtg/images/daily/sf/sf94_theEnd.jpg)  
+![](https://i.ormos.uk/d6/9c/d69c265e96f7af33f3ed62db6badd829299e4c69ebdf7b080603482e887bc212.jpg)  
 
 As part of my explanation of the rules tweaks for the EDH tournament at Grand Prix–DC I shared my **Magic** philosophy of "If you're not having fun you're doing it wrong." In the same ways that wacky cards and drawn out but engaging games are a huge plus for me, working towards that "best deck" and fighting for the win every game will be the draw for others. Whether you're playing against players who value "fun" in different context or your games aren't flowing in that way you enjoy them to, it's ultimately up to you to make the change and move towards the fun you seek.
 

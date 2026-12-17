@@ -411,7 +411,7 @@ Onlookers slowly made their way to the feature match area as Stuart Wright and H
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r12_wright.jpg"><br><i>Stuart Wright, mad scientist.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c2/37/c23752d1fc806c2e51a189a3292e7c51b5c04ff82bb49e933b655dfaba7f93fa.jpg"><br><i>Stuart Wright, mad scientist.</i></td></tr></tbody></table>
 
 Summersberger managed to snag the die roll and opened on Faerie Conclave, indicating he was playing the most popular deck on the weekend, Faeries. Wright, playing an innovative Black-Red Tokens deck of his own design, had one of the best opening plays possible against the Faerie scourge: Shadow Guildmage. The 1/1’s “Tim” ability could kill nearly all of the creatures in his opponent’s deck without costing Wright so much as a card.
 
@@ -435,7 +435,7 @@ Helmut drew for his turn and looked even *more* sheepish as he played a second A
 
 The Brit wasn’t going down without a fight, however, and developed his board with a Mogg Fanatic and Kher Keep that could eventually create the tokens necessary to get more bang for the buck out of Furystoke Giant. However deflated he had been upon seeing his opponent rip Ancestral Vision to significantly improve an otherwise weak hand, he managed to sink even lower with Helmut’s second draw of Bitterblossom.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r12_summersberger.jpg"><br><i>Helmut Summersberger, lucky and good.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e1/4c/e14c47512d127f763c0c826b90fc61aa9526e887133f25053b515bc7207a8f20.jpg"><br><i>Helmut Summersberger, lucky and good.</i></td></tr></tbody></table>
 
 ”Really?” bemoaned Wright, cursing his luck at having the best counter to both Visions and Bitterblossom on turn one, only to see the advantage completely nullified by two random draw steps from Summersberger. Helmut, the consummate professional, gave no inclination as to what effect his fortunate draws were having on his psyche. He simply put 1/1 Faerie Rogue tokens into play until he had enough to play a Mistbind Clique, tapping his opponent out.
 

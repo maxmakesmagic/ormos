@@ -79,7 +79,7 @@ archive_source:
   sha256: 66ae6c0121ab06b14c2f55245405e3d0da8c7cc87b692d0caf5db8e7ecabfc45
 render_recovery: []
 ---
-![Mirrodin's Core](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
+![Mirrodin's Core](https://i.ormos.uk/ce/1d/ce1d6f28a29d08d98aa92ac2b4ce3acd253d8335b791d356aa72e429afcc13e4.jpg)
 
 When *you* look at *Darksteel's* **[Mirrodin's Core](https://web.archive.org/web/20040317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core)**, what do you see?
 

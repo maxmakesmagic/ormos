@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/348.JPG)
+![](https://i.ormos.uk/dc/a0/dca04ef6f0f9c675f73d10d5442c258c8d5ec76fb9c37a60da46fb5314c46277.jpg)
 
 This Pro Tour season has been good to 19 year old Wolfgang Eder from Wennheim in Germany. He qualified for 1999 Pro Tour Chicago, he qualified for 2000 Pro Tour Los Angeles, he is qualified for 2000 Pro Tour Chicago and he finished third in the German nationals, above far more well-known players. Now, he has another merit to add to his list; a top 8 finish from the 2000 European Championship.
 

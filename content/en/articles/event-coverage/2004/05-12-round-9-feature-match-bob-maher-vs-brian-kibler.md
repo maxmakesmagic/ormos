@@ -48,7 +48,7 @@ Bob Maher, the newly-appointed [Juggernaut](https://web.archive.org/web/20040512
 
 ### Game 1
 
-![Seismic Assault](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seismic+Assault)
+![Seismic Assault](https://i.ormos.uk/14/3b/143b138d84505cf123364870df9bd45abe50d4adb12a9167c0febc3c3e5a91fc.jpg)
 
 Kibler came out quick in Game 1 with [Canyon Wildcat](https://web.archive.org/web/20040512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Wildcat) and [Ridgeline Rager](https://web.archive.org/web/20040512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ridgeline+Rager). Bob dropped his Magpie and blocked Kibler's 2/1, losing the Bird to [Shock](https://web.archive.org/web/20040512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock). [Gravedigger](https://web.archive.org/web/20040512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) brought the Pie back for more, but Kibler had [Pyrotechnics](https://web.archive.org/web/20040512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrotechnics) for it the second time.
 

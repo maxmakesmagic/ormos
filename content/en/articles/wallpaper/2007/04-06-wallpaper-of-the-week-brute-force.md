@@ -62,7 +62,7 @@ render_recovery: []
 ---
 T this week's desktop wallpaper is Wayne Reynolds's **[Brute Force](https://web.archive.org/web/20070406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brute+Force)** from the *Planar Chaos* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1307_pic1_en.jpg)
+![](https://i.ormos.uk/8c/61/8c618e9d062d6f61a2377034c117e56e5fc6ee6faf81d331c265014ef7f74bd1.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BruteForce_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BruteForce_1024x768.jpg)  

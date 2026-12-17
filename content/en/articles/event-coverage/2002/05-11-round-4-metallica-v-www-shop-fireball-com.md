@@ -44,7 +44,7 @@ archive_source:
   sha256: c1faf89236afb499abc154b335d7272f1e11a413a745c5651efe39fce30731e5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a977.jpg)*[www.shop-fireball.com](http://www.shop-fireball.com/)*Behind Jun Nobushita's confused expression lies a cunning that few expect. Together with partner in crime and business Tsuyoshi Ikeda and perennial ninth-placer Jin Okamoto he is hoping to crash the Grand Prix in the name of his store, Fireball. They have run up against METALLICA, not the band, but a collection of players shrouded in mystery. They are Yuta Ushie, Kyosuke Matsutsuki and Tetsuya Hatta.
+![](https://i.ormos.uk/73/74/7374a7c686a34876da1ba23a33ae00851fe8ff5b8ab8e90e98f3b006772008ab.jpg)*[www.shop-fireball.com](http://www.shop-fireball.com/)*Behind Jun Nobushita's confused expression lies a cunning that few expect. Together with partner in crime and business Tsuyoshi Ikeda and perennial ninth-placer Jin Okamoto he is hoping to crash the Grand Prix in the name of his store, Fireball. They have run up against METALLICA, not the band, but a collection of players shrouded in mystery. They are Yuta Ushie, Kyosuke Matsutsuki and Tetsuya Hatta.
 
 Okamoto was crushing Hatta in the first game when he failed to get off three land while Okamoto played out Springing Tiger, Nantuko Disciple and other assorted dudes. Puppeteer help stem the bleeding, but he needed more.
 
@@ -52,7 +52,7 @@ Ikeda was busy taking such savagery to new heights. While Matsutsuki tried to aw
 
 Ushie was having better luck against Nobushita. A Seton's Desired Elephant Ambush token knocked him to eight before he stabilized behind Cabal Patriarch. His draw was not creature-rich, so Ushie had time. He added more and more creatures to the table. Patchwork Gnomes. Another Elephant Ambush. Then Beast Attack. Nobushita held Sickening Dreams and a bunch of other cards, but chose to wait it one more turn to catch the other beast token. That gave Ushie the chance to draw Overrun, which he did. Nobushita blinked, then started shuffling for Game 2.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a978.jpg)*METALLICA*Meanwhile Okamoto had finished brutalizing Hatta. Though Hatta managed to hit six mana, he was facing three 3/3's and was without his Puppeteer thanks to Sonic Seizure. He considered his options, and chose to scoop.
+![](https://i.ormos.uk/df/22/df22d5407d3bc9af80cad6c42e751f3535610daf3eaa8b9b796f61aada6da1e5.jpg)*METALLICA*Meanwhile Okamoto had finished brutalizing Hatta. Though Hatta managed to hit six mana, he was facing three 3/3's and was without his Puppeteer thanks to Sonic Seizure. He considered his options, and chose to scoop.
 
 Matsutsuki apparently chose to draw from the "unspectacular" portion of his deck for his second game against Ikeda. While he had Filthy Cur and Longhorn Firebeast (not to mention a mighty Mind Sludge for ... two!), Ikeda was dropping Mesmeric Fiend, Faceless Butcher and Deep Analysis. Things got a little scary for Ikeda when Matsutsuki played out Tarnished Citadel and Caustic Tar, but even that was not fast enough.
 

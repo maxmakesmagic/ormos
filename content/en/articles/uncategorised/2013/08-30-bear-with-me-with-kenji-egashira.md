@@ -64,7 +64,7 @@ On January 1st, 2013 Kenji Egashira committed himself to the “Livestream Chall
 
 Kenji’s well on his way to accomplishing his goal having already streamed for the first 242 days of the year.
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/kenji.jpg)  
+![](https://i.ormos.uk/2d/31/2d31d221e0a139aab81b7cfeb7cac6dd2ff01f23dc1cdb43c1bbce8385a576e2.jpg)  
 *Kenji Egashira* 
 
 Kenji’s also well on his way to going 3-0 in the Wacky Draft with his Bear Force One Deck.

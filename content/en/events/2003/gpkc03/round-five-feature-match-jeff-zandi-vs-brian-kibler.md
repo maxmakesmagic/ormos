@@ -174,7 +174,7 @@ render_recovery:
   - Wurmskin Forger
   occurrences: 138
 ---
-![](http://www.wizards.com/sideboard/images/gpkc03/a957.jpg)
+![](https://i.ormos.uk/1e/63/1e63405f56bacc5f3a47a1c4d8cbad9a9390623b87395544c855bd9c87426302.jpg)
 
 Brian Kibler is one of the most popular players on the Pro Tour and he was quite excited about his deck. It featured solid white creatures and powerful equipment. His opponent was popular Texas Guildmage Jeff Zandi. Jeff won a trial in Texas and had three-byes. He won his last round on a deck registration error by his opponent and had yet to test out his deck in battle. 
 
@@ -200,7 +200,7 @@ Jeff did some major sideboarding and explained it was less of a sideboard strate
 
 Jeff didn’t like his chances of winning the Legends pack but explained, “I like my Underworld Dreams white bordered anyway.”
 
-![](http://www.wizards.com/sideboard/images/gpkc03/a959.jpg)
+![](https://i.ormos.uk/33/60/3360175546866b17e2292519f34c5ae441105974fbcead1030c7717474fdc028.jpg)
 
 Both players kept and Jeff got off to a better start than the first game with a Bonesplitter. He followed with a Myr Retriever and got in for three on the next turn but he was tuck on two lands. Brian played a Goblin Replica and passed the turn back to Jeff. Brian played a Moat-like Skyhunter Patrol and blocked the Myr only to draw out a Predator’s Strike. He had another Moat at the ready and played a sideboarded Tel-Jilad Archers. 
 

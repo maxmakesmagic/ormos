@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *Haiku is a traditional Japanese poetic form characterized by rigorous syllabic structure and an emphasis on nature and the ethereal. This is the quarterfinals, in Haiku.*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/698.jpg)Rose, a former champ  
+![](https://i.ormos.uk/cc/e6/cce63e013a6df867c3a4feaf29b9a57a8ea14679409bee543433cfe48f3bb226.jpg)Rose, a former champ  
  Cornelissen, on a streak  
  a close match: stand back
 

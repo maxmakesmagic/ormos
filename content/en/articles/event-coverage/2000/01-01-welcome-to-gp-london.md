@@ -44,7 +44,7 @@ archive_source:
   sha256: 1bbe8e8099457255af711660a196af19aa955422c91a0c3e50a52897028242ac
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a943.jpg)*David Williams leads the tournament after Day 1.*
+![](https://i.ormos.uk/ef/be/efbe3eea0eaef19d9412284dd5cdbf5dd495588e85ca2ca2366cffaaa5e402d1.jpg)*David Williams leads the tournament after Day 1.*
 
 With 552 players, it's the largest tournament ever run in the United Kingdom. The quality of the field is showing, too. Many of the world's top players are making the trip to London and then travelling across to New York for the team Pro Tour next weekend.
 

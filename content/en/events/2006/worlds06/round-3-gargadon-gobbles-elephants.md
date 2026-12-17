@@ -112,7 +112,7 @@ Tomohiro
 Wesimo  
  In: 2 Krosan Grip; Out: 1 Spectral Force, 1 Plaxmanta
 
-![](http://www.wizards.com/sideboard/images/worlds06/Banner3.jpg) 
+![](https://i.ormos.uk/af/03/af0387e13df413855a88da2cbcf10bacdca6a8bf56883aab59d39e7e92d8a3a5.jpg) 
 
   
 

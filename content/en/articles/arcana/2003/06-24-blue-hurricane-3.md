@@ -58,4 +58,4 @@ It was printed—in error—as part of a special reprinting of the *Revised* e
 
 The set was never formally released, but a few cases of it were accidentally shipped to England. Copies of this card go for hundreds of dollars on the secondary market.
 
-![Blue Hurricane](http://archive.wizards.com/global/images/mtgcom_arcana_375_pic1_en.jpg)
+![Blue Hurricane](https://i.ormos.uk/10/b5/10b5ee023c67dfdca150af185df0f22a76ab5aec3235d465177d365f7444a9e3.jpg)

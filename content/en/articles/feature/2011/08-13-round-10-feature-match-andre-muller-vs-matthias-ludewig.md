@@ -77,7 +77,7 @@ Müller cast [Æther Adept](https://web.archive.org/web/20110813000000/https://g
 
 Andre Müller 1 – 0 Matthias Ludewig
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/fm10_ludewig.jpg"></div>&#10;&#10;			<div><i>Matthias Ludewig</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a0/a4/a0a46916fbbd3614f0774a83bb43f5fae0672124f807bc12aeb2d45ca6ef5597.jpg"></div>&#10;&#10;			<div><i>Matthias Ludewig</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Two
 
@@ -95,7 +95,7 @@ Müller had no [Day of Judgment](https://web.archive.org/web/20110813000000/http
 
 Andre Müller 1 – 1 Matthias Ludewig
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/fm10_mueller.jpg"></div>&#10;&#10;			<div><i>Andre Müller</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/d7/4a/d74ab0e19d9f3714b683c369be996f7a6ae92a38a9ba8d2d78506871492b8349.jpg"></div>&#10;&#10;			<div><i>Andre Müller</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Three
 

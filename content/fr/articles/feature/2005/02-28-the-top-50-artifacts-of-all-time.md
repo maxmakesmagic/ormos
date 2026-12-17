@@ -3082,7 +3082,7 @@ Pendant longtemps, personne ne savait quoi faire avec Illusionary Mask. On se co
 
 ### #43 Steel Golem - Âge d'argent
 
-*[Handicapé par le secret de l'acier.](http://www.wizards.com/sideboard/images/gpkob01/922.jpg)* 
+*[Handicapé par le secret de l'acier.](https://i.ormos.uk/63/da/63da7fdc2471ef42abbbe9bb153334336e2bce55975963e6029b3b4f9d5d75f6.jpg)* 
 
 Des restrictions intéressantes sont souvent un excellent moyen de trouver les meilleures cartes. Pour chaque avantage, vous devez payer un coût, alors plus une carte est chère, plus elle a des avantages. Si vous parvenez à passer outre une restriction, vous faites des économies et vous bénéficiez de l'avantage à moindre coût. C'est exactement ce qui faisait de Steel Golem une carte si alléchante. Si vous jouiez d'autres créatures, Steel Golem vous donnait un excellent avantage, mais vous pouviez aussi vous retrouver handicapé s'il était bloqué ou arrêté sans être retiré du jeu, et les moyens de le faire ne manquaient pas. Dans les decks qui fonctionnaient, Steel Golem était une Légende : un seul à la fois. Il compensait de plus le manque de bonnes créatures noires qui subsista pendant longtemps dans les decks articulés autour du redouté skull.
 

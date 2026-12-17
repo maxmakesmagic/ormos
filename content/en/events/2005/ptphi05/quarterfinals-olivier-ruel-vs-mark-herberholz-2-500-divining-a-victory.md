@@ -96,7 +96,7 @@ render_recovery:
 ---
 Two Pro Tour veterans clashed at center stage in this quarterfinal. American Mark Herberholz is practically a rookie when held in contrast to Olivier Ruel, but he has been a fixture on the Pro Tour scene since making a splash at Grand Prix-Detroit with his first Top 8. He went on to see Pro Tour Sunday action as part of the class of San Diego '03. He is known mostly as a Limited specialist but put in a significant amount of work for this Constructed event with the supersquad. The hard work obviously paid off because this weekend marked the first time he had ever even reached the Saturday portion of play in a Constructed event. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/qf3_1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>This pair had both played on Sunday before.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f3/32/f332f4fcdb72e475452e9c11888ae2a7441f14eaa1b27a65bd53fd52d25f06ce.jpg">&#10;      </div>&#10;      <div>&#10;        <i>This pair had both played on Sunday before.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Mark knew he was the emotional underdog coming into the match. "I was talking to a friend of mine from home last night. He is more of a casual player and when I told him I was playing against a Heartbeat deck he was like, 'Now I want you to lose. A Heartbeat deck with Sway of the Stars? I want that deck to win the PT, ' " relayed Herberholz.
 
@@ -134,7 +134,7 @@ Olivier kept his opening hand with two lands, Hero's Demise, Sway the Stars, Sak
 
 The players are given each others' decklists the night before, and Mark smiled at his Sensei's Divining Top that has been referred to as 'indestructible' by Kai Budde this weekend because of its ability to pop on top of a player's deck. "You are holding the Splinter?" he asked Ruel.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/qf3_ruel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ruel spins his Top, looking for goodies.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/44/c8/44c83cfa1dab0590e1e3baa0fbee633a05730a1318f05434a18a958d8d14e82e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ruel spins his Top, looking for goodies.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Oli was packing maindeck Splinter for aggressive White Weenie decks packing Jitte and they were dead cards in this matchup unless he could somehow catch the Top tapped. "Yosei into Splinter is nice but I have only seen that happen once."
 
@@ -160,7 +160,7 @@ Olivier: "We had a couple of games in playtesting where we Hero's Demised Yosei 
 
 Mark smiled, "That's living the dream. Usually the games just come down to whomever Extractions the Extraction first, winning."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/qf3_herberholz.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Herberholz had never been this far in a Constructed PT before.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c8/49/c84919ebecbe9335b394ba4917b6bc5e27d1659a78ce0d1a4c6fe7fd26ca3003.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Herberholz had never been this far in a Constructed PT before.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Olivier and Mark kept giving each other updates on the match between Kenji Tsumura and Ryan Cimera one table over. The two players were licking their chops at the prospect of playing Ryan's White Weenie deck in the semifinals. Olivier was practically drooling, "If I lose, I want Kenji to win, but if I am playing in the semis?"
 
@@ -204,7 +204,7 @@ Mark rolled his eyes at the first seven cards and sent it back. His next six fea
 
 Oli stood pat on his next six and made a Sakura-Tribe Elder on turn two. Mark had Reach for turn three. Olivier also had a Reach as well as a freshly drawn Top. Cranial Extraction saw Mark name Final *Judgment* this time. He saw a hand with Forest, Reach, Myojin, and one Final *Judgment* - perhaps foretold by Olivier's choice of two Plains with his Reach. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/qf3_ruel2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Oli had help from a certain Clouded Mirror.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/38/fc/38fc7dc9f9c3438b1bea891c3ffdf53e4cd1a622f19826dc3bd7123f3686db75.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Oli had help from a certain Clouded Mirror.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Olivier went for another Kodama's Reach and put tapped Plains and an Island into play. Mark played Yosei and Oli came back over the top with Myojin of Cleansing Fire.
 

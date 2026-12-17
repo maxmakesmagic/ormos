@@ -68,7 +68,7 @@ render_recovery:
   occurrences: 8
 ---
 **Name:** Kamiel Cornelissen  
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_cornelissen_top8.jpg)**Age:** 27  
+![](https://i.ormos.uk/a5/96/a596f74cc1d4fa7e8d0bf9d8ce65bd01cfbeeb7233eaa7f754bdfc52936b5c49.jpg)**Age:** 27  
 **Occupation:** Student  
 **Hometown:** Enschede, Netherlands
 
@@ -83,7 +83,7 @@ render_recovery:
 * * *
 
 **Name:** Raphael Levy  
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_levy2_top8.jpg)**Age:** 26  
+![](https://i.ormos.uk/38/49/38490a3524d8070d0b9fc05624d3a455384e440e06a62747bc91c0a21eac23a5.jpg)**Age:** 26  
 **Hometown:** Toulouse
 
 **Previous Magic accomplishments:** Magic PT Hall of Fame
@@ -97,7 +97,7 @@ render_recovery:
 * * *
 
 **Name:** Gabriel Nassif  
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_nassif_top8.jpg)**Age:** 24  
+![](https://i.ormos.uk/34/33/3433b201fd0a3afe39f62aa1ecf9649b4b5d9c87f02779cf20ff3e3b6dec37da.jpg)**Age:** 24  
 **Occupation:** Poker/Magic for a living  
 **Hometown:** Paris
 
@@ -112,7 +112,7 @@ render_recovery:
 * * *
 
 **Name:** Antoine Ruel (Go Peset Go!)  
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_ruel_top8.jpg)**Age:** 28  
+![](https://i.ormos.uk/41/95/419577f7b909c4b7bd74cc17d8897536f8088c4b7dc0d0ceee37c11386676c94.jpg)**Age:** 28  
 **Occupation:** Player  
 **Hometown:** Aubervilliers
 
@@ -126,7 +126,7 @@ render_recovery:
 * * *
 
 **Name:** Alexandre Peset “COBRA”  
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_peset_top8.jpg)**Age:** 31  
+![](https://i.ormos.uk/80/22/80225e920d3aa71971ebdda4f723cbfb52e275bb6a32c7b2a25ac8a47e2ebf90.jpg)**Age:** 31  
 **Occupation:** Poker and Magic  
 **Hometown:** Lille
 
@@ -141,7 +141,7 @@ render_recovery:
 * * *
 
 **Name:** Gaetan Lefebvre  
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_lefebvre_top8.jpg)**Age:** 26  
+![](https://i.ormos.uk/e3/a1/e3a1abbe4c2a49bf2b24f659fda7dcdc7d3b51ddfe86dfc57dd8cd4e1a0588c9.jpg)**Age:** 26  
 **Hometown:** Maugeuge
 
 **Previous Magic accomplishments:** Top16 GP Stockholm, Top32 PT Valence and Top16 GP Krakow
@@ -155,7 +155,7 @@ render_recovery:
 * * *
 
 **Name:** Rogier Kleij  
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_kleij_top8.jpg)**Age:** 33  
+![](https://i.ormos.uk/16/2f/162fb72e5590ccf533ef35aa67e8aa1f779f1e46a7565f57ec6b5b1975e9ac1d.jpg)**Age:** 33  
 **Occupation:** Senior IT field support engineer  
 **Hometown:** Utrecht, Netherlands
 
@@ -170,7 +170,7 @@ render_recovery:
 * * *
 
 **Name:** Holger Lange  
-![](http://www.wizards.com/sideboard/images/gpbru08/pic_lange_top8.jpg)**Age:** 36  
+![](https://i.ormos.uk/7b/2b/7b2b3309d613baaae5cef561977bf2fe8ea4ac51d32e2fdf3439b15db00aadc9.jpg)**Age:** 36  
 **Occupation:** Working for a Bank  
 **Hometown:** Hamburg
 

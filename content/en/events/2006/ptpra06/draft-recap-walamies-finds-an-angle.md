@@ -77,7 +77,7 @@ render_recovery:
   - Riot Spikes
   occurrences: 33
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptpra06/draft2_walamies.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tomi, showing his sullen side. This cracks them up at the comedy clubs.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/95/0e/950e65cefe7965086364f4d85fcee2f4e387e334662a6a3c7c4de15bec0a09ed.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tomi, showing his sullen side. This cracks them up at the comedy clubs.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Of all the people that I have watched draft, I think that I like watching Tomi the most. Articulate and thoughtful, he is more likely than most to think outside the box and find the best option in any situation. If there is ever a good person to learn the potential of cards from in draft, Tomi is your man.
 

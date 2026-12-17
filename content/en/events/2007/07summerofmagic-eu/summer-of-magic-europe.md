@@ -73,7 +73,7 @@ Summer of **Magic** consists of Limited format tournaments and will provide play
 *   1 *Tenth Edition* theme deck + 1 *Tenth Edition* booster Sealed Deck
 *   *Tenth Edition* Booster Draft (three boosters of *Tenth Edition*)
 *   Players build a minimum 40-card deck
-*   All players must receive the same product mix![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2007/gameday_deckbox.jpg)
+*   All players must receive the same product mix![](https://i.ormos.uk/e9/44/e944e77fde4068de08aa6708d8ff3a9890dd9df47a98a32c1e881e2e9893352a.jpg)
 
 ### Prizes
 

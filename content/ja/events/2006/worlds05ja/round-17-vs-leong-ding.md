@@ -495,7 +495,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/r17_mori.jpg"><br><i>あと一つ、が遠い森 勝洋(東京)</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cf/f8/cff89dd1a9001674659f371f0b65451322e5b970ffa3d1ca9b94f2e03f5c2b33.jpg"><br><i>あと一つ、が遠い森 勝洋(東京)</i></td></tr></tbody></table>
 
 リーチがかかったものの、なかなかゴールに到達できない森。あと一勝、ただあと一勝でトップ８が確定するのに。おそらくは本人が一番やきもきしていることだろうが、見ている側応援する側もそれは一緒。可能ならこの辺りですっきりさせて欲しいものだが…
 

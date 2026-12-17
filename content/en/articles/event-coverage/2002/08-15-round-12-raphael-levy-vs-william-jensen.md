@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a787.jpg)Levy: "We're one-and-one, you and me."  
+![](https://i.ormos.uk/91/1c/911cf2b94805ae62ba3a5a2b246c3cb0401ec6ec0053a60f98bfd399bcb96925.jpg)Levy: "We're one-and-one, you and me."  
  Huey: "When did you beat me?"  
  Levy: "Teams."  
  Huey: "Whatever, that doesn't count."  
@@ -66,7 +66,7 @@ Eventually Levy put out a [Pardic Lancer](https://web.archive.org/web/2002081500
 
 Levy 1 – Jensen 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a788.jpg)
+![](https://i.ormos.uk/45/b4/45b4e43810dd905372ab58d80cbc599385a85ecda79e5fbc21747433f15203f7.jpg)
 
 Levy had Jensen on the defensive again on Game 2, with the same mix of quick creatures and combat tricks that worked so well in the first game, plus an [Anger](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger) in the graveyard. Eventually Huey stabilized at five life behind his [Luminous Guardian](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminous+Guardian) and was ready to start trying to win with flyers when Levy dropped a [Browbeat](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Browbeat) on him. Huey had no choice but to let Levy draw three, and then down came [Dwarven Driller](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Driller) to start in on Huey's lands.
 

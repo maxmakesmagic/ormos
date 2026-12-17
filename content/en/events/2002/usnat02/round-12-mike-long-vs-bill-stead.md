@@ -57,7 +57,7 @@ Some guys want glory one more time, while some just want it the first time. Mike
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/usnat02/a790.jpg)
+![](https://i.ormos.uk/a0/50/a0502bbbe6074b5c0dac7bbad58cc8a9224a119ce189338274bc1e901b47dda3.jpg)
 
 With Mike playing first, the two engaged in some bitter pre-game talk, with Stead suggesting the stall might be in effect. After Mike shuffled for close to five minutes (taking advantage of the extra time the two were getting thanks to a sleeve check), Bill took a mulligan before playing a first turn Cabal Trainee, which was closely followed by a second turn Aquamoeba.
 

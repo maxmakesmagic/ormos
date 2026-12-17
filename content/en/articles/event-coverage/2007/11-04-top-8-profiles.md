@@ -44,7 +44,7 @@ archive_source:
   sha256: 72b39e1049e50292a51d23c300a894c12f497d47fd202e6f8913aff309fff7cc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkra07/robert_jacko.jpg)
+![](https://i.ormos.uk/d2/38/d238cee56e0e4dd9efcbea7e4b1cc030921d64acef845ca4fc3e0b33f413ea4b.jpg)
 
 ### Robert Jacko
 
@@ -65,7 +65,7 @@ render_recovery: []
 
 **Which deck did you choose and why?** Faeries is just a good deck. And it is a blast to play and it's fun to ambush people with unexpected flash creatures usually played in limited only.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkra07/david_besso.jpg)
+![](https://i.ormos.uk/91/bf/91bf8ed19102d849c75ff6faf6d1c4fdf3f72b575bf21474720c4cc305b61b69.jpg)
 
 ### David Besso
 
@@ -86,7 +86,7 @@ render_recovery: []
 
 **Which deck did you choose and why?** I chose Mono-U Pickles, hoping no one was playing [Eyes of the Wisent](https://web.archive.org/web/20071104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyes+of+the+Wisent) in their sideboards
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkra07/matej_zatlkaj.jpg)
+![](https://i.ormos.uk/98/f1/98f1116d651f5e37072132a3fe3c4df6d0cd45c55de421237a41b5e7a1044960.jpg)
 
 ### Matej Zatlkaj
 
@@ -107,7 +107,7 @@ render_recovery: []
 
 **Which deck did you choose and why?** U/B Mannequin, because it looked very consistent and plays good cards. It has no really bad matchups, just some unfavourable ones... like this Top 8
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkra07/armin_birner.jpg)
+![](https://i.ormos.uk/28/16/2816c7f7e11aeb371129ff3dd66c8139280ea481014731d7dd03946b8049053f.jpg)
 
 ### Armin Birner
 
@@ -128,7 +128,7 @@ render_recovery: []
 
 **Which deck did you choose and why?** G/R Mana Ramp with [Tarmogoyf](https://web.archive.org/web/20071104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) s, because it seemed like it bould bring the best threads on the table pretty early. Only real bad matchups are decks with a lot of counterspells in them. The synergy between [Fertile Ground](https://web.archive.org/web/20071104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Ground) , [Garruk Wildspeaker](https://web.archive.org/web/20071104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) and [Siege-Gang Commander](https://web.archive.org/web/20071104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) is just amazing
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkra07/paul_cheon.jpg)
+![](https://i.ormos.uk/e9/76/e97636e15e26944d7833295bfba139f76128db95e00832f24c2483658cbbe50f.jpg)
 
 ### Paul Cheon
 
@@ -149,7 +149,7 @@ render_recovery: []
 
 **Which deck did you choose and why?** Liked Pickles lock as it doesn't take so much to just win. It also has some matchups that it can't lose to. We added white to the deck because I felt [Oblivion Ring](https://web.archive.org/web/20071104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) was quite strong and a good way to deal with Planeswalkers. [Wrath of God](https://web.archive.org/web/20071104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) is nice too
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkra07/guillaume_wafo-tapa.jpg)
+![](https://i.ormos.uk/65/1c/651c4a4845eb5a823fc8040370ddd00d88c7ae5cd4520e091548549315eb44e6.jpg)
 
 ### Guillaume Wafo-Tapa
 
@@ -170,7 +170,7 @@ render_recovery: []
 
 **Which deck did you choose and why?** Sonic Boom, because I liked [Guile](https://web.archive.org/web/20071104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guile) in Street Fighter II
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkra07/olivier_ruel.jpg)
+![](https://i.ormos.uk/b9/2f/b92f43e1e88121034ea411f31c754cf6f915d175ad9496f853974c2c135ae2e9.jpg)
 
 ### Olivier Ruel
 
@@ -191,7 +191,7 @@ render_recovery: []
 
 **Which deck did you choose and why?** "Go Anan under the snow.dec", a deck netdecked and the modified by my brother Antoine who advised me to run it. Hi to my mom and dad and thanks to Guillaume!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkra07/amiel_tenenbaum.jpg)
+![](https://i.ormos.uk/44/a8/44a844e3db0f629f20316f1885aa80d9f74b09eb86b64b3d327b458e2c438155.jpg)
 
 ### Amiel Tenenbaum
 

@@ -66,7 +66,7 @@ This weekend, for the fourth time in *Magic*'s history, the Pro Tour is headed t
 
 Instead, we look forward to it because it seems like something special always happens in Honolulu, starting [all the way back in 2006](https://web.archive.org/web/20141007000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/pthon06/welcome).
 
-![](http://archive.wizards.com/sideboard/images/pthon06/top.jpg)
+![](https://i.ormos.uk/c6/95/c69514b017cfb257483bca5773ebc766c2f749b066cd29a49cb2a7c0b8617cee.jpg)
 
 The first Pro Tour in Honolulu really set the bar unattainably high. So high the least limber of limbo participants could clear the bar with ease, a hop, a skip, and a jump. So high, the finals of the Pro Tour—which went to Mark Herberholz—is only the second-most remembered thing in that tournament. The first is, easily, this sequence:
 
@@ -82,7 +82,7 @@ Well, while the [Pro Tour in Honolulu in 2009](https://web.archive.org/web/20141
 
 The winner, Kazuya Mitamura, who made the Pro Tour Top 8 three times, finally took home the trophy that Sunday.
 
-![](http://archive.wizards.com/mtg/images/daily/events/pthon09/banner_sunday.jpg)
+![](https://i.ormos.uk/6f/44/6f44ae4ce341a9ce3d9a80c0987fc0364da5abc08fa33d1c281e37d7a671aac3.jpg)
 
 But while Mitamura isn't the force he once was, that Top 8 is notable for just how notable its names were. We'll start with Zac Hill, because Zac is going to be back in Hawaii this year once more...in the commentator's booth! Zac's been on the Pro Tour coverage team for a while now—after a stint in Wizards R&D—but I'm sure it'll come up once or 20 times over the course of the weekend that Zac has been here before—literally (and devastatingly).
 
@@ -96,7 +96,7 @@ Meanwhile, Paul Rietzl lost to Mitamura in the 2009 semifinals, but he returns t
 
 Finally, that Top 8 also included Hall of Famer Brian Kibler, who would go on to play a pretty big role in the next Hawaiian vacation Pro Tour...
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/sun_620.jpg)
+![](https://i.ormos.uk/12/c0/12c08b56b54fbaff41c89d7df73e9465796553e70d26f1fae5d51524029e964a.jpg)
 
 That's right, [Hawaii has been very good to Kibler](https://web.archive.org/web/20141007000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/welcome), as he bested his first Top 8 in the island state with winning the trophy outright.
 

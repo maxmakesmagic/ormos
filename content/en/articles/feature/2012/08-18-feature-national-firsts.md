@@ -65,7 +65,7 @@ In this wonderful event of firsts, one stands head and shoulders above the rest.
 
 ### El Salvador
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/ElSalvador.jpg)
+![](https://i.ormos.uk/41/4d/414d37db51fde584a2ff7645c69dbb48b8cfe15511b8cfd3ee0b916ac82cb063.jpg)
 
 *Team El Salvador's Juan Pablo Vega Trigueros, Ivan Oro, Juan Navarro, and Juan Canizales.* 
 
@@ -95,7 +95,7 @@ El Salvador is the smallest country in Central America, measuring about 8,000 sq
 
 ### Cyprus
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Cyprus.jpg)
+![](https://i.ormos.uk/41/12/41123a59cf07af99547ef60d835abc587a8a6bcbcac7df8bbccdab7f9934756b.jpg)
 
 *Team Cyprus's Nick Kennedy, Daniel Antoniou, and Michael Ide.* 
 
@@ -129,7 +129,7 @@ If you read the coverage of Grand Prix Manchester from earlier this year, there 
 
 ### Northern Ireland
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/NorthernIreland.jpg)
+![](https://i.ormos.uk/93/7a/937a90a9917ac33a2eda0d58f7bc30a17bdae29a84227595a2912ca3b29cffd5.jpg)
 
 *Team Northern Ireland's Sam Bunting, Alan Warnock, Ryan Creaney, and Chris Kane.* 
 

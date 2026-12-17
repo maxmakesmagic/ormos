@@ -142,7 +142,7 @@ render_recovery:
   - Words of Wilding
   occurrences: 114
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a355.jpg)
+![](https://i.ormos.uk/86/29/86299b59a8fe8ac881f643a5655924e740e3bad485a3820bbda1dd7dc2f3b1a3.jpg)
 
 Wolfman wanted to confirm that he won the flip and looked to Rune Horvik for confirmation, "So I will play first?"
 
@@ -158,7 +158,7 @@ Wolfman – 0 Mori – 1
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptven03/a357.jpg)
+![](https://i.ormos.uk/cf/80/cf802087e02d7fdcfff14667b58dcfe5807716b11a11a7302a766f7187df3009.jpg)
 
 Wolfman sided out an Anurid Murkdiver in favor of a Spined Basher. 
 
@@ -172,7 +172,7 @@ Mori went first but Wolfman got ahead on the morph front with a 2/2 Withered Wre
 
 Wolfman played an Aven Redeemer and Mori came back with Glintwing Invoker. Wolfman paid no heed to the Marauder in hand and swung his Redeemer in for 2 points in the air. Mori used six mana to kill the healer and attacked for 3.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a359.jpg) Clickslither took Wolfman to 11 on the next turn and he played out Gravel Slinger and Grassland Crusader over his next turns. Skirk Commando face-up made blocking the Clickslither problematic and Wolfman slid to 8. Fleeting Aven fortified the air force but Wolfman Swatted it and played a morph. Aven Fateshaper threatened to make short work of Wolfman but he ripped a Celestial Gatekeeper with Aven redeemer and Withered Wretch in the bin. He didn't realize that Gatekeeper put them directly into play and was in better shape—or not quite as bad shape—than he originally thought. 
+![](https://i.ormos.uk/e5/b4/e5b4ecae641d27a5a313269cb097761cc41bd1e615fb744f5e6b2b708cf6683e.jpg) Clickslither took Wolfman to 11 on the next turn and he played out Gravel Slinger and Grassland Crusader over his next turns. Skirk Commando face-up made blocking the Clickslither problematic and Wolfman slid to 8. Fleeting Aven fortified the air force but Wolfman Swatted it and played a morph. Aven Fateshaper threatened to make short work of Wolfman but he ripped a Celestial Gatekeeper with Aven redeemer and Withered Wretch in the bin. He didn't realize that Gatekeeper put them directly into play and was in better shape—or not quite as bad shape—than he originally thought. 
 
 He had cycled his Dirge of Dread earlier and had no way to break though unless Mori over-committed on an attack. Mori made sure he could never fall below one and it was up to Elijah to carry the team to victory.
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: 63ad3ee632721ce9f5cab499c4ec693d6afe9dcd6ec29b2939261b237f376e90
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpaus04/day1.jpg)
+![](https://i.ormos.uk/56/9c/569c45d4734934ad597092a7b591e343eb6a35ee8e40aa4586735158659b00fa.jpg)
 
 Welcome to Austin, Texas - Live Music capital of the world. For this weekend the Austin Convention Center is also home to the second event of Kamigawa Grand Prix Madness. 386 players will be playing eight rounds of sealed deck today - the 64 with the best records and tiebreakers will advance to Sunday to Rochester draft and win a total of $25,000--always an interesting format a week or so after the new block debuts. With a brand new limited format card evaluations, color archetypes, and the best strategies are still unclear. With *Mirrodin* disappearing behind the horizon in the rearview mirror, colors matter more than they have in quite a while. With the preponderance of Legends in the new set--including many in the uncommon slot--it will be exciting to see how the new Legends rule affects tournament play as it makes its high level event debut this weekend.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 1437f94665ad9a914762e9a5d1feafccfc9e989b14e3f720aca1e0402d93828b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm6_1.jpg)*Antoine Ruel clears his mind*
+![](https://i.ormos.uk/c8/86/c886425fdcabc99bd48256e3fd5cc0503255ad5c59044e216888ed84fdb0f00a.jpg)*Antoine Ruel clears his mind*
 
 Sam had to take a mulligan to start, and apparently kept a rather weak hand. He did play Faith's Feathers on Antoine's [Nullmage Shepherd](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Shepherd), but that didn't prevent him to convoke a turn five Siege-Wurm. Sam tried to race with [Agrus Kos, Wojek Veteran](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agrus+Kos%2C+Wojek+Veteran), but eventually was forced to block the Wurm with Agrus and a [Civic Wayfinder](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder). Antoine had a [Darkblast](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast), and Sam conceded.
 
@@ -54,7 +54,7 @@ Game 2 went a lot better for Sam: By turn four, he had a [Civic Wayfinder](https
 
 1-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm6_2.jpg)*Sam Gomersall communicates with his hand*
+![](https://i.ormos.uk/4e/ff/4eff87d713e15d1d621d87cc9655057b103b902b04103ad812f2f56f5ce6fb37.jpg)*Sam Gomersall communicates with his hand*
 
 Antoine chose to go first in Game 3, and used [Farseek](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) to accelerate to three mana. However, he didn't have another land, and was forced to use his third turn playing a [Dimir Infiltrator](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Infiltrator). Meanwhile, Sam was generating lots of power with [Centaur Safeguard](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Safeguard), [Loxodon Hierarch](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) and [Selesnya Sagittars](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sagittars). Antoine found some extra lands, and was able to hold back Sam and generate an attack force of his own. [Snapping Drake](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake), [Golgari Rotwurm](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rotwurm) and [Siege Wurm](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm) were the main actors on his side. They would soon be degraded to supporting actors though, as Antoine used them and a [Chord of Calling](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) to convoke out the [Sisters of Stone Death](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sisters+of+Stone+Death). The Sisters cleared Sam's side of the table, and Antoine's army had no one to stop them from winning the game for him.
 

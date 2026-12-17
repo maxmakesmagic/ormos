@@ -44,7 +44,7 @@ archive_source:
   sha256: 0bbd5c6a439187b1ab2630eb051cd8b8bd193ec9181025854e2ae8c7f17eeeaa
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a979.jpg)
+![](https://i.ormos.uk/26/05/260507e1b97db5d9d0450f0e5cb5d629b5c0f1feff077e655f5886b2fc0c7f0c.jpg)
 
 Only one week ago Patrick Mello was playing at Pro Tour Osaka. Fellow Germans Marco Blume and Kai Budde decided to stay a little longer on Asian ground to celebrate their Masters victory. Patrick decided to come to Spain. After two plain trips completing over eleven hours on airplanes he is opening his deck expecting to perform well in this crowded room.
 

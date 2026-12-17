@@ -263,7 +263,7 @@ Cheon started out with a first-turn Ancestral Vision, the reason he played the d
 
 When Cheon's Vision came off suspend, Sharfman was ready for it with a Cryptic Command, countering the spell and returning Cheon's Conclave to his hand. Sharfman stalled out on four lands, and Cheon soon overtook him on the mana front, despite getting set back by the Command. His Faerie Conclave and Sharfman's own Shivan Reef dropped Sharfman quickly to 12.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/qf3_cheon_sharfman.jpg"><br><i>Paul Cheon and David Sharfman play under Ms. Nalaar's supervision.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3c/ef/3cef652538326b9456cab71c3ac8a97d5ce46efc6ee9a603afa93aa8815b6074.jpg"><br><i>Paul Cheon and David Sharfman play under Ms. Nalaar's supervision.</i></td></tr></tbody></table>
 
 A Bitterblossom showed up before Sharfman found a fifth land, but not before he got himself a Greater Gargadon. Unfortunately, he couldn't find much to get into play to sacrifice. His deck did eventually turn up a Murderous Redcap, but Cheon had a Rune Snag that Sharfman couldn't pay for. Cheon's little flying army kept growing, and Sharfman was dropping lower every turn He tried to play a Sower of Temptation to even things out a bit, but Cheon had the Terror to force Sharfman to sacrifice his Sower before he could get a creature.
 
@@ -303,7 +303,7 @@ Sharfman untapped and made a Murderous Redcap, which knocked Cheon to 7. Cheon d
 
 When Sharfman replayed the Redcap, Cheon dropped to 4. All he could do was throw a Faerie Conclave in the way of the next attack, which dropped him to 3. When the 1/1 Redcap swung in on the following turn, Cheon flashed a Spellstutter Sprite into play to finish it off. Sharfman had two cards left in his hand at this point, and one of them happened to be another Cryptic Command, which he used to counter the Spellstutter Sprite and return his Redcap to his hand.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/qf3_cheon.jpg"><br><i>Despite the intense back-and-forth of this match-up, Cheon keeps a smile on his face.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8e/a1/8ea1f06305ad9681581fcd357729c6201df6c0071964b5df171214721e71e75d.jpg"><br><i>Despite the intense back-and-forth of this match-up, Cheon keeps a smile on his face.</i></td></tr></tbody></table>
 
 "What?! Why? It's just a Spellstutter Sprite!" Cheon animatedly asked. The crowd thought that was pretty funny, and gave it a good laugh.
 
@@ -331,7 +331,7 @@ As they shuffled each other's decks before the fourth game, they joked about Sha
 
 **Game 4**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/qf3_sharfman.jpg"><br><i>Sharfman works to bring it home.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/86/5d/865d3d4dfb9a01309f534b1434db2c90e3d6829d995bea0333571c419dcb87c4.jpg"><br><i>Sharfman works to bring it home.</i></td></tr></tbody></table>
 
 Cheon led off with a Thoughtseize revealing a Kitchen Finks; Cryptic Command; Thoughtseize; Murderous Redcap; Crovax, Ascendant Hero; and two lands, neither of which produced black. Another long pause followed before Cheon was prompted by a judge to select, and he took the Crovax. Cheon followed that up with a Bitterblossom on the following turn, but failed to find a fourth land soon thereafter.
 

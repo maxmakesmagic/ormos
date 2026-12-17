@@ -44,7 +44,7 @@ archive_source:
   sha256: 6d169f9bf320cb397dc07eb0f7091072d16b578876376e00902982a8c2299da6
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon02/884.jpg)
+![](https://i.ormos.uk/ea/01/ea016a07d331c7e2a2abf21334325120e66dd1337206d283a9155c95975f6494.jpg)
 
 This match-up is probably in Jakub’s favor, especially after sideboarding since Craig has no way of dealing with the [Squirrel Nest](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest), but he showed that anything can happen in this game by defeating Christophe Haim in the quarter-finals sporting a very similar deck, except with [Bearscape](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bearscape) rather than [Squirrel Nest](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest).
 
@@ -58,13 +58,13 @@ The Englishman played a second [Braids](https://web.archive.org/web/200209010000
 
 ### Game Two
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon02/883.jpg)
+![](https://i.ormos.uk/f5/0a/f50a02af0f1cce5a0cbc8b473dfbd8cf04acc3c878951b83dc34e36974aa1c3e.jpg)
 
 Once again Jakub had a first turn [Basking Rootwalla](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) via a [Careful Study](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study), the Englishman made a [Millikin](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millikin) rather than a [Mesmeric Fiend](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend) with a view to playing an early [Braids](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids). The only argument against this was that Craig had better to hope Jakub didn’t have a [Squirrel Nest](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest).
 
 Slemr made a second turn [Werebear](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear) and the [Braids](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids) came into play. He [Aether Burst](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst)ed the [Mesmeric Fiend](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend) while making a second [Werebear](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear). Craig could only replay his [Millikin](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millikin) and when the [Werebear](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear)s attacked he didn’t block with [Braids](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids), fearing a [Mental Note](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note). That’s what happened anyway and the attack knocked Stevenson down to eleven.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon02/882.jpg)
+![](https://i.ormos.uk/c4/e4/c4e46ce32fada8af80a59333697bf61b4e166676d48e21b6fe5147b624a2a35e.jpg)
 
 On his turn he played a [Mesmeric Fiend](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend) taking [Careful Study](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study), and cast a [Nantuko Shade](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade), but he overlooked the fact that Jakub had a [Centaur Garden](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Garden) in play, and didn’t block, taking lethal damage. It didn’t really matter as there was no way he could have stayed alive for more than a couple of turns – he only had three Swamps in play so if his next card had been [Mutilate](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate) it still wouldn’t have killed the [Werebear](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear)s.
 

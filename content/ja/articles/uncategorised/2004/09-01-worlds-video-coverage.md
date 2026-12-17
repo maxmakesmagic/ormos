@@ -129,7 +129,7 @@ In addition to our text coverage, magicthegathering.com is taking you inside the
 
 初日最終戦を前に、なんと日本勢にはここまで5連勝というプレイヤーが生き残っていた。グランプリ名古屋でベスト8入りをはたした齋藤友晴の「青白コントロール」を選択した森 勝洋と、ここまでたびたびご紹介してきた「Ponza」の藤田 剛史である。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog10.jpg)
+![](https://i.ormos.uk/60/99/609950a8552eb32e8be735d7f6382edb2ad2eb2ad457b17a594625e4dab4d678.jpg)
 
 **Antoine Ruel**（フランス） **vs. 藤田 剛史**
 
@@ -168,7 +168,7 @@ In addition to our text coverage, magicthegathering.com is taking you inside the
 
 両者マリガンスタートなのだが、森が2枚の《島/[Island](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)》セットから《秘宝の障壁/[Relic Barrier](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+Barrier)》設置という立ち上がりだったのに対して、Zorcは順に《ウルザの魔力炉/[Urza's Power Plant](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Power+Plant)》、《ウルザの鉱山/[Urza's Mine](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine)》という…何かを感じさせるような力強いセットランド。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog11.jpg)
+![](https://i.ormos.uk/d4/bd/d4bd00f1531ad55a3af1802d640e66a93aebb0cc077bdbc6bc9a69eb8a324614.jpg)
 
 森はここから2連続で《邪神の寺院/[Temple of the False God](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+the+False+God)》をセットし、対してZorcは《森/[Forest](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)》、《樹木茂る山麓/[Wooded Foothills](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills)》とセット。Zorcの《忘却石/[Oblivion Stone](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Stone)》に森は《無効/[Annul](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul)》をプレイし、ここぞとフェッチランドである《樹木茂る山麓/[Wooded Foothills](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills)》の起動にも《もみ消し/[Stifle](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle)》をあわせてみせた。そう、《精神隷属器/[Mindslaver](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)》対策でよくサイドインされる青いトリックカードにはこういった効能もあるわけだ。
 
@@ -182,7 +182,7 @@ In addition to our text coverage, magicthegathering.com is taking you inside the
 
 ## Wednesday, September 1: 2:40 pm - Triple Feature Matches in Round 5
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog8.jpg)
+![](https://i.ormos.uk/4d/94/4d9450d667afa5940af6100ef41c1c241c4be4306bf0e4c74bdf9d3d8645c55b.jpg)
 
 22名という大規模な選手団を送り込んでいるだけあって、現段階での上位にもプレイヤーが多数送り込まれている。そんな中、この第5回戦では3人の日本人がフューチャー・マッチの対象としてマイクで名前を呼び出された。マッチアップは以下のとおりである。
 
@@ -216,7 +216,7 @@ In addition to our text coverage, magicthegathering.com is taking you inside the
 
 しかし、さすがは昨年度世界王者。ライブラリーのトップが強い。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog7.jpg)
+![](https://i.ormos.uk/90/43/9043bef33ccd868c7938b0761ee15e1e38295b7f1e5b213b7b2c1664d0dba8c3.jpg)
 
 ここで2枚目の《頭蓋囲い/[Cranial Plating](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)》を引き当てたZinkは、もちろんこれを《電結の荒廃者》に纏わせてアタック宣言。森田は《霊気の薬瓶/Aether Vial》によってインスタントタイミングで《大霊堂の信奉者/[Disciple of the Vault](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault)》を登場させつつ、《カエル》でこの《電結の荒廃者/[Arcbound Ravager](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)》をブロック。ここで相打ちというわけにはいかないZinkは《ダークスティールの城塞/[Darksteel Citadel](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel)》をコストに《荒廃者》を+1/+1。この戦闘に一方的に勝利し、森田は森田で（さきほどの《彩色の宝球/[Chromatic Sphere](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere)》起動とあわせて）《モリオックの装具工/[Moriok Rigger](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Rigger)》を4/4クリーチャーとした。
 
@@ -247,7 +247,7 @@ Zinkは《秘宝の障壁/[Relic Barrier](https://web.archive.org/web/2004090100
 
 まずは3枚目の《静電気の稲妻/[Electrostatic Bolt](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt)》を出てきたばかりの《ゴブリンの名手/[Goblin Sharpshooter](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter)》に。そして、大空に《刃の翼ロリックス/[Rorix Bladewing](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing)》を放ったのだ！
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog9.jpg)
+![](https://i.ormos.uk/c8/a7/c8a7f8aca04b00196439507db5f4d38b64b376bd36f60f53b862f271cd5a400d.jpg)
 
 さらには、うるさい後続を《星の嵐/[Starstorm](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm)》で一蹴。  
  なんと藤田 剛史はここで5連勝というすばらしいパフォーマンスを果たしてしまった。
@@ -268,7 +268,7 @@ Zinkは《秘宝の障壁/[Relic Barrier](https://web.archive.org/web/2004090100
 
 ここまでの日本代表の成績をまとめると4勝2敗。津村 健志と中村 修平が無難に1勝1敗ときている中で、勝ち頭となっているのが日本王者の藤田 剛史だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog5.jpg)
+![](https://i.ormos.uk/1c/9b/1c9b70f8bee6f2943918512d76fc7fdc425d0f54d125907c4ec4c6e688be0ba3.jpg)
 
 自らデザインした「Ponza」デッキを操る彼は、ここで今季の新人王レースのリーダーであるAlexandre Peset(フランス)とマッチアップされ、それはフューチャーマッチとして観客が見守ることとなった。
 
@@ -292,7 +292,7 @@ Zinkは《秘宝の障壁/[Relic Barrier](https://web.archive.org/web/2004090100
 
 この「占術」によって調達された《森/[Forest](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)》をセットしてターンを終えるPeset。日本王者は迷わずここへ《溶鉄の雨/[Molten Rain](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain)》を叩き込む。そしてAlexandre Pesetが続くターンをセット《樹木茂る山麓/[Wooded Foothills](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills)》のみで終えると、藤田はここで大きく勝利へ向けた力強い一手を放つ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog6.jpg)
+![](https://i.ormos.uk/03/0e/030e17e9b34d2542abd27323ca32dbc6272c1d2f362dffc904e831a14fd76d01.jpg)
 
 **ターン4**：《煮えたぎる歌/[Seething Song](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song)》から《刃の翼ロリックス/[Rorix Bladewing](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing)》！
 
@@ -306,7 +306,7 @@ Alexandre Pesetはこのファッティに対する回答を模索したいと�
 
 ## Wednesday, September 1: 11:45 am - Japanese Art – 3D Card
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog3.jpg)
+![](https://i.ormos.uk/ee/ff/eeffd23470e82e2a15b706195545f48003a1318efa673bd4915f606ee99a8019.jpg)
 
 日本人ではじめて「アーティスト」として世界選手権へ招待された人物がいる。マジックのカード数枚を重ねて立体的なアートワークを作り上げていることで知られる「絵札細工師」こと大久保 成士郎（おおくぼ　せいしろう）氏だ。
 
@@ -324,7 +324,7 @@ Alexandre Pesetはこのファッティに対する回答を模索したいと�
 
 「これはもう、国内でこういった作品を作らせていただいている以上は…版権ですよね。たしかに、二次加工させていただいたカードを販売していいのか、というとたしかに微妙な問題になってしまう。それでいて、私の作品をほしいといってくださる方もたくさんいますから。…かといってお金をとるとなると、これが問題になってしまうケースもあります」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog4.jpg)
+![](https://i.ormos.uk/5b/7a/5b7a5a1fde42495a4dc4ab89a9fad777958e0ad45ff3b7e18bb935ebbddd7c1a.jpg)
 
 こう苦笑する大久保氏に尋ねてみた。実際にこの記事を読んだファンには大久保氏の作品を鑑賞したり手に入れる機会はあるだろうか？　はたまた、どうしたらそれがかなうだろうか？
 
@@ -345,7 +345,7 @@ Alexandre Pesetはこのファッティに対する回答を模索したいと�
 
 総勢22名。もちろん世界選手権としては過去最大規模の選手団だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog2.jpg)
+![](https://i.ormos.uk/04/14/0414028b0d8e33eae51db4de89d7cde16e3c09cec87e1f56a99380dca3d1b376.jpg)
 
 しかし、まず私を驚かせてくれたのは、いわゆる「コガモ団」から、平林 和哉、志岐 和政、三原 槙仁といった面々が遠征を取りやめたことだ。とくに志岐は世界選手権での成績いかんでは十分に「新人王」が狙えるポジションであっただけに残念。いまや、日本勢からの新人王誕生は鍛冶や大澤のがんばりにかかっているということになる。もっとも、重原 聡紀がここで華々しく優勝を飾っての受賞…というストーリーラインも可能性という意味では十分起こりうることである。Alexandre Peset（フランス）の快走を、はたして日本の若武者たちは阻止できるだろうか。
 
@@ -355,7 +355,7 @@ Alexandre Pesetはこのファッティに対する回答を模索したいと�
 
 さすがは世界選手権。緒戦から豪華なマッチアップの目白押しだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog1.jpg)
+![](https://i.ormos.uk/6c/1b/6c1b59d9ee4a34566f54e05f7bf09e1190743ef155e340dce3e8138da60bcbac.jpg)
 
 ディフェンディング・チャンピオンであるDaniel Zink(ドイツ)と強豪Enguene Harvey（アメリカ）のマッチアップが実現し、その隣の席では今年度日本選手権ベスト8の中野 圭貴が帝王Kai Budde（ドイツ）に挑んでいた。Kai Buddeのデッキは青赤の《未来予知/[Future Sight](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight)》＋《抹消/[Obliterate](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate)》デッキで、これは《機械の行進/[March of the Machines](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines)》系コントロールのひとつの完成系とよばれているアーキタイプ。
 
@@ -369,7 +369,7 @@ Kai Buddeはさすがの安定感でまずは一勝というわけだが、実�
 
 ともあれ、Buddeが選択したというだけでも注目のこの青赤デッキ。どうやら今大会の一大潮流と呼べそうで、中野がBuddeに苦杯をなめさせられたその頃、我らが日本王者・藤田 剛史も無名の（藤田いわく）青赤使いとマッチアップされていたようだ。そう、「Ponza」対「青赤抹消」というマッチアップがここでも展開されていたのだ。
 
-![Future Sight](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Future+Sight)
+![Future Sight](https://i.ormos.uk/d1/65/d1656d7bd7ccc5fdb9916a43e68fbd1571f02d05297fd948c5937f930b4b232e.jpg)
 
 しかし、「世界王者をとります！」と日本選手権で高らかに宣言した藤田はさすがの勝負強さを見せ、なんと《未来予知/[Future Sight](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight)》をはられてしまう展開から試合に勝利している。日本代表としてのスコアは藤田 剛史が勝ち、津村 健志がBye（対戦相手が「No Show」、つまりあらわれなかった）、中村 修平が「親和」ミラーマッチに敗れてしまっており、チームとしては6点の勝ち点を手に入れている。
 

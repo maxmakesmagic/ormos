@@ -48,7 +48,7 @@ Every time a big tournament rolls around, the world's top players are forced to 
 
 This World Championship is no different. The top pro teams have shuffled their lineups yet again with the hopes of being the team that produces the winner.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a973.jpg)
+![](https://i.ormos.uk/a0/27/a027436555dc98c61639e1c4a51141a1c4030f5634f0d2c695fcb81368ff7237.jpg)
 
 One of the biggest changes has been Your Move Games opening its doors to Alex Shvartsman and Zvi Mowshowitz. Normally very geocentric, allowing membership only to those close to Rob Dougherty's Boston game store—like core constituents Darwin Kastle, Dave Humpherys, and Danny Mandel—Dougherty has enlisted the aid of two of New York's finest in an attempt to forge a mutually helpful—and potentially long-lasting—relationship. YMG took in Justin Gary when Gary was attending college in Boston, and he will now be joined by his two Illuminati teammates. With Mowshowitz joining a team already known for its deckbuilding, great things should come of this joint venture.
 

@@ -177,7 +177,7 @@ This is not a story about power gaming. As you all know, the Invitational is a p
 
 So, about me and the Invitational. My first experience with this fine tournament was when I read through *Duelist* back in the Stone Age. I think it was 1996. There were pictures of these 16 guys, all dedicated pros like Leon Lindbäck and Thomas Andersson and some text about how they would soon fight it out for no prize money. I was troubled by the fact that a magazine I bought while trying to become a better player would waste two pages on something like this. Later I learned, though, about the prestige of this event. The idea of playing for no money was simply less thrilling back when Pro Tour was just starting to develop.
 
-![](http://www.wizards.com/sideboard/images/mi02/985.jpg)
+![](https://i.ormos.uk/3f/b3/3fb31ee43f51e7bdbe38b8e6e8cf6802784b11b95e5ad5a6848fe1e2f8e53ca6.jpg)
 
 The next six years were quite uneventful for me, so I’ll skip them. Somewhere along the way I became a better player, learning from my mistakes. As I started getting mail concerning my tournament reports, and saw a deck referred to as Walamies.dec, I realized that I might have enough name recognition to qualify for Invitational through the vote. Why didn’t I write anything for five months before the vote, then? This was partly due to genuine laziness, and partly because I failed to accomplish much after Nationals. It would feel stupid to write just to remind people of my existence. We writer people have these moral dilemmas about whether it is justified to do something.
 
@@ -211,7 +211,7 @@ About the format: The multiplayer cards seem stupid. I feel like we won round on
 
 Next up was Extended. The night before leaving for Seattle, Nicolai Herzog told me good things on IRC about the b-g deck he played at Worlds. I got a decklist, and copied it almost card for card.
 
-![](http://www.wizards.com/sideboard/images/mi02/886.jpg)
+![](https://i.ormos.uk/5c/67/5c6710dcc21091a6216004a1f45389d489eff654e890af47de9d9faae8ff5f37.jpg)
 
 Round four was versus Olivier Ruel. How he escapes from the mental institution to travel to events troubles me to no end. He was playing Battle of Wits, and I had no idea how this matchup (or any else, for that matter) was supposed to go. Hence I just decided to make him discard all of his cards in game one and Braids lock him in the next one, as he was naturally mana screwed twice.
 

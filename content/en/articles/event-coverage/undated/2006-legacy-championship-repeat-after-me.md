@@ -1102,7 +1102,7 @@ Roland Chang has a chance to be the first holder of both Vintage and Legacy Worl
 
  
 
-![Cabal Therapy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
+![Cabal Therapy](https://i.ormos.uk/87/f0/87f067a89986c9431f4634e95cf1ce3154eade117ae2ebec0b63730c53fd7066.jpg)
 
 Both players kept their openers and they were off. [Cabal Therapy](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) from Lee met a [Brainstorm](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) in response, with Chang protecting [Force of Will](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will). The Therapy whiffed on Mongrel, revealing two [Wooded Foothills](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills), [Brainstorm](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), [Arrogant Wurm](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm), [Basking Rootwalla](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla), [Deep Analysis](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), and [Aquamoeba](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba). Chang cast the ‘Moeba on his turn and then protected it from [Innocent Blood](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood) with [Basking Rootwalla](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla). [Living Wish](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish) from Lee resolved, giving him [City of Brass](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass), and perhaps indicating that he already had [Gamekeeper](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gamekeeper) in hand.
 
@@ -1116,7 +1116,7 @@ Both players kept their hands for Game 2, and Lee led off with a [Duress](https:
 
  
 
-![Circular Logic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Circular+Logic)
+![Circular Logic](https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg)
 
 Chang used two [Circular Logic](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic)s to make sure a recursed [Lion's Eye Diamond](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond) did not resolve, trying to buy more time to draw into either [Pithing Needle](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) or [Tormod's Crypt](https://web.archive.org/web/20220523033545/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormod%27s+Crypt). It was not to be, and Lee combo'd out a turn later to even the match.
 

@@ -103,7 +103,7 @@ And while [Divine Verdict](https://web.archive.org/web/20120801000000/http://gat
 
 And if your plan is to just take hit after hit during the early turns, before playing plus-sized creatures that will neutralize your opponents' offenses, then you shouldn't be surprised when you lose because your opponents had [Pacifism](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism), [Searing Spear](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear), or [Unsummon](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon) they used to press their early advantages.
 
-<table><tbody><tr><td><div><div><img alt="Pacifism" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pacifism"></div></div></td><td><div><div><img alt="Unsummon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Unsummon"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Pacifism" src="https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg"></div></div></td><td><div><div><img alt="Unsummon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Unsummon"></div></div></td></tr></tbody></table>
 
 Consequently, it's important to prioritize cheap spells for your attrition-based control deck (just as you would if you were drafting an aggressive deck). If you can't keep up, then you're going to be in a lot of trouble.
 
@@ -129,7 +129,7 @@ If you aren't able to kill your opponents quickly (with any degree of regularity
 
 While cards with specific (but limited) applications like [Negate](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), [Rain of Blades](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rain+of+Blades), and [Naturalize](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) can be good additions to your deck, if you have too many conditional cards you can run into a lot of trouble if your opponent just plays a bunch of creatures your "answers" can't touch.
 
-<table><tbody><tr><td><div><div><img alt="Negate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Negate"></div></div></td><td><div><div><img alt="Rain of Blades" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rain+of+Blades"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Negate" src="https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg"></div></div></td><td><div><div><img alt="Rain of Blades" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rain+of+Blades"></div></div></td></tr></tbody></table>
 
 And even if you are good at dealing with creatures, you need to be able to deal with all sorts of different types of creatures in order for your deck to excel. That means having answers for big creatures, fast creatures, and evasion creatures.
 
@@ -155,7 +155,7 @@ Another key to winning with grindy control decks is to minimize your opponent's 
 
 If you realize your opponent has a lot of big creatures but next to no removal spells, then it might make sense to board in the two [Tormented Soul](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Soul)s and two [Dark Favor](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Favor)s that were sitting in your sideboard. But if you try to shove those into the main deck of your control deck full of one-for-one answers, you will get yourself into a lot of trouble any time your opponent has a [Searing Spear](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear) or a [Pacifism](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) to neutralize your early threat.
 
-<table><tbody><tr><td><div><div><img alt="Searing Spear" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Searing+Spear"></div></div></td><td><div><div><img alt="Pacifism" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pacifism"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Searing Spear" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Searing+Spear"></div></div></td><td><div><div><img alt="Pacifism" src="https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg"></div></div></td></tr></tbody></table>
 
 ### Enough About Hedging, Let's Kill 'Em All!
 

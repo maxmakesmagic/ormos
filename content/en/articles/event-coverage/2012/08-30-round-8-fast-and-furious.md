@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120830000000/http://media.wizards.com/legacy/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm7) 
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120830000000/http://media.wizards.com/legacy/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm7) 
 
   
 [Paulo Vitor Damo da Rosa  
@@ -65,7 +65,7 @@ Shouta Yasooka
 
  
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120830000000/http://media.wizards.com/legacy/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm9) 
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120830000000/http://media.wizards.com/legacy/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm9) 
 
   
 [Jon Finkel  
@@ -75,7 +75,7 @@ Shouta Yasooka
 
 This round featured a rematch from yesterday's Modern rounds, where Shouta Yasooka defeated Shuuhei Nakamura under the lights and cameras. Arguably the best Constructed *Magic* player of all time, Yasooka's one weakness in his game has been Limited. Recently, however, he started to shake that tarnish off his reputation with a Top 8 performance at Grand Prix Boston-Worcester, a *Magic*2013 Limited event. 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r8_nakamura_v_yasooka.jpg)  
+![](https://i.ormos.uk/cd/b2/cdb2cd500a551dc1458427ee2c91865949e4f69159ced35048e295c77d98e0b7.jpg)  
 *Shuuhei Nakamura and Shouta Yasooka go head-to-head in their second match against each other at the Players Chamionship.* 
 
 Despite this recent excellent performance, the ball seemed to be in Nakamura's court for this second meeting between Japanese juggernauts.
@@ -86,7 +86,7 @@ Yasooka won the die roll and chose to play first. He led with a [Goblin Arsonist
 
 Admittedly, as much as I love watching Yasooka and Nakamura play *Magic*, I hate covering them. They play so blindingly fast that it's nearly impossible to keep up. The game was less than a minute old and they were already entering the mid game. Neither player took more than ten seconds per turn. After scrawling shorthand notes to follow the pace of play, I was finally given a break to catch up. Nakamura had built his board by adding a [Griffin Protector](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Protector) and a [Faerie Invaders](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Invaders) to the battlefied, and he stopped Yasooka's attempt at a [Garruk's Packleader](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Packleader) with an [Essence Scatter](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter). Yasooka managed to force through some damage and kill the untapped Invaders with a [Predatory Rampage](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predatory+Rampage). Nakamura rebuilt with an [Aven Squire](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Squire) and a [Master of the Pearl Trident](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Pearl+Trident), but they wouldn't last long. 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r8_nakamura.jpg)  
+![](https://i.ormos.uk/37/76/3776d6dcf770c053ea711a89769862e9c8f32fb37ba18e908d31a0bc8498e9eb.jpg)  
 *Nakamura anxiously awaits his opponent's next action. Approximate wait time: two seconds.* 
 
 Yasooka sent his team, and Nakamura blocked the Arsonist with his [Master of the Pearl Trident](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Pearl+Trident), killing the Goblin but losing the Merfolk to its triggered ability. After combat, he used a [Prey Upon](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon) to kill the [Squire](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squire). Yasooka was behind in life and on creatures, but he was making a good show of staying alive. After this flurry of activity, however, Yasooka was gassed. He didn't have anything at all to add to his side of the board over the next few turns, as Nakamura added a [Watercourser](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watercourser) and [Faerie Invaders](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Invaders), swinging unopposed. 
@@ -107,7 +107,7 @@ Nakamura was the one on offense in this final game. He started with a [Watercour
 
 Yasooka started adding more creatures to his board, including a [Torch Fiend](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torch+Fiend) and a [Garruk's Packleader](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Packleader). When Nakamura replayed his Aven, Yasooka shot it down with a [Prey Upon](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon). The game was moving in opposite directions, with Yasooka's life total climbing as Nakamura's fell, and Yasooka's board filling as Nakamura's emptied. The death knell came when Yasooka used Volcanic geyser to reduce Nakamura to an unimpressive [Crusader of Odric](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusader+of+Odric) and attacked him down to 8. 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r8_yasooka.jpg)  
+![](https://i.ormos.uk/bc/6d/bc6daaf687278f8a5220004874aaa781a974d6147148133f8b37d3591258e1e8.jpg)  
 *Yasooka lets loose with a flurry of cards.* 
 
 Nakamura tried slow Yasooka down by flashing in a [Faerie Invaders](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Invaders) to block, but Yasooka's attack dropped him to 2. [Safe Passage](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safe+Passage) bought him one more turn, but when his [Rummaging Goblin](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rummaging+Goblin) picked up a [Kitesail](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitesail) on the following turn, it was just enough to finish Nakamura off. 

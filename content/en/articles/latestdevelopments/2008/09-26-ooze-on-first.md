@@ -188,7 +188,7 @@ It pays to be a gamer.
 
 Hopefully that passage gave you insight into why we couldn't go with the rules text from the original scan. While their discussion is quite technical, it illustrates two things well.
 
-![Burrenton Bombardier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burrenton+Bombardier)
+![Burrenton Bombardier](https://i.ormos.uk/5d/6d/5d6d26cbffa25ee48064a59761352e653ef10075b43b880cc9120bf1b48e5df0.jpg)
 
 First, Manaplasm shows how we try to push the envelope with **Magic**. We are constantly looking for cool new places to go, and for ways to make cards that evoke awesome flavor.
 

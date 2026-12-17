@@ -337,7 +337,7 @@ Another Rootwalla let Billy hit Chris for four. After combat he played down anot
 
 Chris played a Fact or Fiction, the piles were split Cunning Wish and Deep Analysis or double Heartbeat of Spring and a Forest. Chris took the Heartbeat pile.
 
-<figure class="card-frame"><a><img alt="basking Rootwalla" src="http://www.wizards.com/global/images/magic/general/basking_Rootwalla.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="basking Rootwalla" src="https://i.ormos.uk/c9/07/c907675a7eb027009b9b82c14778b1313f325e25d765cb479da1b293b37c2e79.jpg"></a></figure>
 
 It was time for Chris to go off. He started the turn with a Heartbeat of Spring followed by an Early Harvest. Chris tried to Circular Logic but Chris has another Early Harvest. Now he had close to 20 mana floating, it was all about building up his storm count. He cast another Gifts Ungiven. Billy had no cards in hand and was just along for the ride, splitting Gifts Ungiven and Fact or Fictions. There was no stopping Chris as an early Fact or Fiction revealed a Mind's Desire, which wrapped up the game.
 

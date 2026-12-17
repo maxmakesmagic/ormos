@@ -90,7 +90,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-![](http://wizards.com//mtg/images/daily/twtw/twtw67_rookie.jpg)
+![](https://i.ormos.uk/40/53/40532a499e8cebea12481331df71ed998a82ef09f3dce755c7efa5d537c7fc75.jpg)
 
 The [2009 **Magic** World Championships](https://web.archive.org/web/20091204000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/welcome)—and the 2009 Pro Tour season—are in the books, and all the hardware has been passed out. Yuuya Watanabe held onto his impressive lead and won the Player of the Year title without actually winning a Pro Tour. Building on his Top 8 finish from [Grand Prix–Paris](https://web.archive.org/web/20091204000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppar09/welcome), Lino Burgold passed the two players ahead of him in the standings to take down the Rookie of the Year title. Despite never playing a sanctioned Legacy match in his life before the first round of the team competition, Bo Li rattled off six straight wins with his Legacy Fish deck. His winning streak was the key to unlocking the Team Championship for China and his teammates Zhiyang Zhang and Wu Tong.
 
@@ -98,15 +98,15 @@ The most coveted piece of hardware—the $45,000 check for winning the individua
 
 It was the most globally diverse Worlds Sunday in the history of the game, showcasing **Magic**'s expanding reach around the world. Notably absent from play on Sunday were perennial powerhouses the United States, Japan, and France. Don't fret about the **Magic** future of those three countries, though, as all three nations put players into the Top 10 of the Player of the Year race and both the U.S. and Japan had multiple players finish high in the Rookie of the Year race. There were also multiple Japanese and American players in the Top 16 of the individual standings.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw67_hof.jpg)  
+![](https://i.ormos.uk/7e/fd/7efd6e723b4388124b5fb50df644ed0926c87e8c4b072dfc64f26a0c70f48644.jpg)  
 
 Based on reviewing the career finishes of Hall of Famers I have come to appreciate the Top 16 finish as a herald of things to come in the future. All three of the players who were inducted into the [**Magic** Pro Tour Hall of Fame](https://web.archive.org/web/20091204000000/https://magic.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hof/welcome) in Rome, Frank Karsten, Kamiel Cornelissen, and Antoine Ruel, started their careers with strong finishes that fell just short of Sunday. I don't know whether or not an induction ceremony is in the future for any of the players who made the Top 16 of Worlds but I do know that they are players I will be paying closer attention to in the coming 2010 season to see if they can build on that finish—much like Guillaume Wafo-Tapa built on his Top 16 at the first [PT–Honolulu](https://web.archive.org/web/20091204000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/pthon06/welcome) and Martin Juza built on his Top 16 from [Kuala Lumpur](https://web.archive.org/web/20091204000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkl08/welcome). 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw67_mongkol.jpg)
+![](https://i.ormos.uk/a6/22/a62247f9a00f059bb1f4749880c5f36bf68a8aac709b1525295c7b889520e0db.jpg)
 
 Mongkol Techarattanaprasert of Thailand became the highest-finishing player from that country with his 16th-place showing in Rome. He posted consistent finishes in all three formats, with a 4-2 in Standard and Limited and 4-1-1 in Extended. This is his third solid finish at Worlds, after finishing 15th in 2003 and 33rd in 2005, and the second time in the last two seasons that a Thai player was one win away from the Sunday stage (Sukhum Kiwanont was 10th going into the final round of Pro Tour–Berlin before a loss put him in 20th). Techarattanaprasert ended up with 18 points for the season, with Thailand's 9th-place finish in the team competition and Thailand Nationals getting him the other half of his points for the year. His Top 50 finish assures him an invite to San Diego and another well-placed finish there could set him up with invites for the remainder of the 2010 season.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw67_shouta.jpg)
+![](https://i.ormos.uk/a9/00/a900b838519c7e67471100f0eaff56b36472d966f90f176e0927f892c2b78296.jpg)
 
 Shouta Yasooka finished 15th and needs little introduction. He is a Pro Tour winner, former Player of the Year, and **Magic Online** Player of the Year. When Shouta was on top of the world a couple of seasons ago he was known for his intense preparation for the game, and **Magic Online** seems to have given him a newfound focus and finds him sitting at the top tables. He participated in the **Magic Online** Championship series and in Rome, getting as far as the finals and claimed to be putting in 18 hours of preparation a day on **Magic Online** in the weeks leading up to Worlds. He posted a Top 64 finish in Austin and was in Top 8 contention throughout all three days of Worlds. He started out 5-1 in Standard with the ubiquitous Japanese Jund deck. Limited saw him go 4-2 before he faltered down the stretch in Extended with a 3-2-1 record, losing to Florian Pils in a win-and-in match in the last round of Swiss action. 
 
@@ -172,7 +172,7 @@ Shouta Yasooka finished 15th and needs little introduction. He is a Pro Tour win
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/twtw/twtw67_jacob.jpg)
+![](https://i.ormos.uk/c1/2c/c12c37c74ed341b8bbdec13c81336e0b4d2b7175c3e47614badbf20b0b2c9a1d.jpg)
 
 Last season's U.S. National Champion, Michael Jacob, had another strong Worlds tournament this season. After a shaky start that saw him rack up all of his losses on the first two days of action—he went 4-2 with the Unearth deck that was featured in a Day One deck tech, and only had a 50% win rate at the draft tables—Jacob swept through Extended to come up just short of the Top 8. He closed the season very strong and ended up with 32 points and a full slate of events laid out before him for the 2010 season. I was very impressed with Michael when we did the Deck Tech on his Unearth deck in terms of his ability to explain the ins and outs of the deck and why certain sideboard cards that seemed like unusual choices—[Blister Beetle](https://web.archive.org/web/20091204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blister+Beetle), [Immortal Coil](https://web.archive.org/web/20091204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immortal+Coil), and [Spreading Seas](https://web.archive.org/web/20091204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas)—all filled very specific roles against known archetypes. In addition to looking forward to seeing him build on this finish in 2010, I hope he joins the ranks of **Magic** columnists to share his clear analysis and out-of-the-box thinking on a more regular basis. 
 
@@ -323,7 +323,7 @@ Luxembourg's Przemyslaw Nagadowski had an identical path through the formats as 
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/twtw/twtw67_david.jpg)
+![](https://i.ormos.uk/b9/77/b97792391575c16947d61286ec858aa819015d57875824cf6339ead0f0bc5e6e.jpg)
 
 David Ochoa has been a long-time presence on the Pro Tour and high ranking member of the Cheontourage. His strong finish at Worlds left him with 29 points and a full schedule of Pro Tours for 2010. It was the second money finish in two tries for Ochoa, who placed 21st in Austin. His 29 points are impressive when you consider that he finished poorly in Kyoto and did not participate in Pro Tour–Honolulu. The only thing standing between Ochoa and his first Top 8 was the drafting tables. He went 5-1 in both of the Constructed formats but split his draft rounds to end up a win shy when the Swiss came to a conclusion. David is plugged into one of the most exciting networks of players in the game and has demonstrated the ability to play deep into high level competition. Although it has been many years in the making, I feel like Ochoa is one of the players who could become an overnight sensation in the coming year. 
 
@@ -419,7 +419,7 @@ David Ochoa has been a long-time presence on the Pro Tour and high ranking membe
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/twtw/twtw67_brozek.jpg)
+![](https://i.ormos.uk/94/2a/942a0e39286ee2de5acb7c82d76300501fb1212e05b19fe1b66bf151ae38ae6b.jpg)
 
 I had the opportunity to cover Petr Brozek's draft for the [Draft Viewer](https://web.archive.org/web/20091204000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=11_20_2009_2a) and tried to get a handle on the Czech player, whom I knew little to nothing about. I asked Martin Juza, Adam Koska, and Matej Zatlkaj if there was anything i should be aware of about Brozek before watching him draft. To a man they said: "He will draft red." They were right, as he opened his first pack, promptly took a [Spire Barrage](https://web.archive.org/web/20091204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Barrage) and never looked back. Brozek played mostly [Mountain](https://web.archive.org/web/20091204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s throughout all 18 Swiss rounds of the tournament and went 5-1 on the first two days before splitting his Extended rounds to miss the Top 8. He definitely seemed to have a David Price–like affinity for aggressive red decks, and I asked if there was a story there. 
 
@@ -494,11 +494,11 @@ Petr had been a fixture on the Czech scene for a long time and was known as a cl
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/twtw/twtw67_robert.jpg)
+![](https://i.ormos.uk/b1/26/b126266836ce50a98e413ceb5c05dd11e423de0835c5c2527f468bbf01514702.jpg)
 
 Robert Jurkovic has strung together two Top 16 finishes at his last two Pro Tours after playing on the Pro Tour since Pro Tour–Mainz in 1997. His previous best finish before Austin was 6th place in the Two-Headed Giant [Pro Tour–San Diego](https://web.archive.org/web/20091204000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptsdg07/welcome)—essentially the equivalent of Top 16 in an individual event. The Slovakian player was also a participant in the **Magic Online** Championship Series, I interviewed him for a [pre-Worlds column](https://web.archive.org/web/20091204000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/63) about the impact that **Magic Online** has had on improving his game since he started using it in 2005. Jurkovic's path through the Swiss rounds mirrors that of Brozek, with only two losses at the end of Day Two. Perhaps the extra rounds of **Magic Online** play at the end of each day took their toll on him as he went 3-3 down the stretch and finished in 10th place. His last two events of the season would be an admirable career for most of the players that qualify to play in the Pro Tour, but I get the sense that Jurkovic is not done with his resume just yet. I look forward to watching him during the 2010 season. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw67_adam.jpg)
+![](https://i.ormos.uk/77/88/7788edee42509031fb274cc3976ff4c6ec33a1a107269def599cc350b6d85e1f.jpg)
 
 While all of the players above are worthy of your attention in the coming season, none of them are as intriguing to me as Adam Koska of the Czech Republic. You may remember Adam as the player from [Pro Tour–Kyoto](https://web.archive.org/web/20091204000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptkyo09/welcome) who went 4-3 on Day One and then proceeded to sweep the tables on the second day only to find himself decimal points away from the Top 8 despite having only three losses. The people who make the policy decisions about the Pro Tour felt that everyone who makes Day Two should have a shot at being in the Top 8 if they run the table, and the extra rounds added at the remaining events this season have been unofficially known as the "Koska Rule." The World Championships are an entirely different animal, though, and once again Adam had to content himself with a virtual Top 8 finish as three players jostled for two actual Top 8 berths at the end of 18 rounds.
 
@@ -508,7 +508,7 @@ Think about this for a second. Adam played **Magic** at the highest level of the
 
 **Koska:** I started when my high school classmates brought the cards to school. The first sets I played with were *Exodus* / *Urza's Saga*.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw67_logos.jpg)  
+![](https://i.ormos.uk/89/43/8943d439f1197886cb9aaf8735b0c3e2bf0ee0123b28e04504bc6e9c7dff9784.jpg)  
 
 ***BDM:** When did you first start playing competitive **Magic** and what attracted you to that aspect of the game?*
 
@@ -538,7 +538,7 @@ Think about this for a second. Adam played **Magic** at the highest level of the
 
 ***BDM:** What are your plans and goals for next season of the Pro Tour?*
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw67_ptSchedule.jpg)
+![](https://i.ormos.uk/62/4e/624eaa553a6f2df2387f676c01d12809c49d0fcdde6b3989979e2c09048eb77d.jpg)
 
 **Koska:** Right now I'm Qed for San Diego and San Juan, so I'm definitely planning to attend those PTs. If I manage to squeeze out five extra points from those PTs plus some GPs, I level up for the rest of the season and can go chase more Top 9 in Amsterdam and Chiba as well. So that's my goal at the moment—to get on the train for this season.
 
@@ -552,6 +552,6 @@ Think about this for a second. Adam played **Magic** at the highest level of the
 
 Friday Night Foils: Respect Your Elders
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw67_ste.jpg)  
+![](https://i.ormos.uk/5e/a9/5ea979a268952f7e48bc5d6e183a6ff496ce765d0f8bfa39b04ae16423814638.jpg)  
 
 Ben Stark showed off his Extended Valakut deck in a [deck tech](https://web.archive.org/web/20091204000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video19) for the Tournament Center in Rome, which highlighted the power of [Sakura-Tribe Elder](https://web.archive.org/web/20091204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) for finding your deck's essential [Mountain](https://web.archive.org/web/20091204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s. If you are looking to trick out your version of the deck, you should head to your local FNM and try to win this little number. You can find FNM locations with the [Store amp; Event Locator](https://web.archive.org/web/20091204000000/http://ww2.wizards.com/StoreAndEventLocator/Default.aspx?link=trueamp;ReturnParamMapCenter=%2837.09024,%20-95.712891%29amp;ReturnParamMapZoom=3amp;ReturnParamMapSearch=united%20statesamp;ReturnParamMode=playamp;ReturnParamCheckedProducts=Magic%3A%20The%20Gathering%3BD%26D%3BStar%20Wars%20Miniatures%2CStar%20Wars%20RPC%3BAxis%20%26%20Allies%2CAxis%20%26%20Allies%20Miniatures%3Bamp;ReturnParamCheckedEvents=1%3A9%3Bamp;ReturnParamCheckedEventBrands=1%3Ax%3Bamp;ReturnParamTablePage=1amp;ReturnParamLastDirectionsQuery=null).

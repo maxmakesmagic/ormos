@@ -44,7 +44,7 @@ archive_source:
   sha256: c0abc5a6438b0fa88da5075c811cbb0ab76391ab1e16cc4a12ded66db12d5957
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/856.jpg) Ryan started by rolling a twenty giving his opponent one chance in forty of getting to go first. Ricard brought forth his elephant necklace, his foil Ertai the Corrupted and other luck bringing things to combat the Canadian currently living in Amsterdam. 
+![](https://i.ormos.uk/01/74/01742f011adf1e8bded75c49a6354176f36d3e7221962988df1874f3fe5c5782.jpg) Ryan started by rolling a twenty giving his opponent one chance in forty of getting to go first. Ricard brought forth his elephant necklace, his foil Ertai the Corrupted and other luck bringing things to combat the Canadian currently living in Amsterdam. 
 
 **Game 1** 
 

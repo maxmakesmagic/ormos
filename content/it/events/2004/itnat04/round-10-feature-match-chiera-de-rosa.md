@@ -76,7 +76,7 @@ render_recovery:
   - Barbed Lightning
   occurrences: 22
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm14_1.jpg)
+![](https://i.ormos.uk/4b/6e/4b6e28aad708f7ce601b1519c8c74a754216b60265d1b21649bf3d1c1c1f8dc8.jpg)
 
 Il pro-player italo americano Antonino De Rosa quest'anno ci ha deliziato della sua presenza ai nazionali, come già accadde in quel di Perugia pochi anni fa.
 
@@ -93,7 +93,7 @@ Seconda Partita – Sapevamo già che il Big Red è l'antimazzo dell'affinity in
 Antonino dal suo canto neutralizza due Damping Matrix con due Mana Leak.  
  Un turno dopo De Rosa ha in terra quattro terre un Arcbound Ravager ed una Frogmite: nella speranza di salvare la sua creatura chiave da un Pyroclasm, Antonino sacrifica Frogmite e una terra su Ravager, ma Luca non si accontenta e finisce un lavoro con l'ennesimo bolt.
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm14_2.jpg)
+![](https://i.ormos.uk/23/e4/23e4b6f421cdacac525860ad9fdb69cecbeadd315000b3af7b51ef3579f986c6.jpg)
 
 Oramai affranto per la situazione con tre terre in gioco e nessuna creatura Antonino vede ancora una volta fuggirgli via la vita a colpi di Fireball e Barbed Lightning.
 

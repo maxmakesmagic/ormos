@@ -72,7 +72,7 @@ Jonsson 1 – Walamies 1
 
 ### Game 3
 
-![Future Sight](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Future+Sight)
+![Future Sight](https://i.ormos.uk/d1/65/d1656d7bd7ccc5fdb9916a43e68fbd1571f02d05297fd948c5937f930b4b232e.jpg)
 
 Jonsson's draw suffered from a shortage of lands early, forcing him to [Brainstorm](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and [Polluted Delta](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta) into more. Walamies was drawing exactly the cards he needed. [Duress](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) and [Cabal Therapy](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) picked apart Jonsson's hand, with [Wall of Blossoms](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms) and [Birds of Paradise](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) providing ready flashback opportunities. The last one forced Jonsson to [Cunning Wish](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) for [Mystical Tutor](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor) and set up an [Intuition](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition). He drew four on his next turn thanks to the Knowledge already in his graveyard.
 

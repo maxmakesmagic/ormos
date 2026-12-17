@@ -165,7 +165,7 @@ render_recovery:
   - Syncopate
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a947.jpg)A : 窪内直樹(青緑タッチ赤) vs. 長岡崇之(赤緑タッチ白)  
+![](https://i.ormos.uk/85/64/856415c9c0f7f7b676c9e2a4fded9836e2982cec9841196ddf282557b28504df.jpg)A : 窪内直樹(青緑タッチ赤) vs. 長岡崇之(赤緑タッチ白)  
  B : 中村修平(白黒タッチ赤) vs. 藤田剛史(白青タッチ黒)  
  C : 今井公雄(青黒タッチ緑) vs. 東野将幸(赤黒)
 

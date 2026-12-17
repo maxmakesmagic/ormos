@@ -205,7 +205,7 @@ The downside to this, however, is that you end up with more cards in your deck t
 
 This card is irreplaceable and a necessary combo piece. I'm definitely playing the full four.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Powder)](https://web.archive.org/web/20130226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Powder)
+[![](https://i.ormos.uk/b6/4f/b64fcd19a7d88e996bc604b0857bf7d8748004b34f9a2d083a4d0fd3c72ce196.jpg)](https://web.archive.org/web/20130226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Powder)
 
 [Serum Powder](https://web.archive.org/web/20130226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Powder) is an interesting inclusion you don't see that often. In a two-card combo deck that aims to win right away, it's certainly a card worth talking about. The card makes your combo overall more consistent by providing you with "free" mulligans. 
 
@@ -227,7 +227,7 @@ The key part of these cards is that they all draw you a card, and then either co
 
 First, let's go over the most important ones that the deck definitely needs.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Serum+Visions"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sleight+of+Hand"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions"><img alt="" src="https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sleight+of+Hand"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -267,7 +267,7 @@ Some other cards I considered were [Aphotic Wisps](https://web.archive.org/web/2
 
 [Burning Inquiry](https://web.archive.org/web/20130226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Inquiry) helps you find more gas, [Aphotic Wisps](https://web.archive.org/web/20130226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphotic+Wisps) makes the attacking kill easier if your opponent has a creature in the way, and [Crimson Wisps](https://web.archive.org/web/20130226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Wisps) lets you play a Weird and combo out in one turn. I'd consider these while working on the deck further. (Keep in mind that both Wisps require a creature in play to cast them, so you can't cycle them early on.) 
 
-<table><tbody><tr><td>[card]Burning Inquiry[/card]</td><td><div><div><a href="https://web.archive.org/web/20130226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphotic+Wisps"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Aphotic+Wisps"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td>[card]Burning Inquiry[/card]</td><td><div><div><a href="https://web.archive.org/web/20130226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphotic+Wisps"><img alt="" src="https://i.ormos.uk/b2/b2/b2b22561d75db9e3eb79936424d66e8e2bf1b06cf72ca2dbd2a4d83c318c4f6c.jpg"></a></div></div></td></tr></tbody></table>
 
   
 

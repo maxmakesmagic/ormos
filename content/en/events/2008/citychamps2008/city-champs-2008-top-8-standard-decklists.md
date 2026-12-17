@@ -58,7 +58,7 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
-![](http://ww2.wizards.com/magic/images/tournamentcenter/2007/citychamps_logo.jpg)
+![](https://i.ormos.uk/48/1f/481fb2cc4dae1dee61942de278264e6785b57162eee05d175cd3b88f04bd6cc9.jpg)
 
 Congratulations to all the winners of the 2008 City Championships Finals! 
 

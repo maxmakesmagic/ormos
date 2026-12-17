@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a933.jpg)*Sigurd Eskeland vs. Ryan Fuller*
+![](https://i.ormos.uk/7a/be/7abef494718763d56db5995105cc9ebcd05c24db6ab10b7cad9f4a467206ccb1.jpg)*Sigurd Eskeland vs. Ryan Fuller*
 
 Sigurd won the die roll and elected to go first. Sigurd is with a black, blue and white deck and Ryan is playing red, black and blue.
 
@@ -61,7 +61,7 @@ Next, Sigurd managed to resolve a Gerrard's Verdict - Ryan discards a land and a
 
 None of this stopped Fuller from attacking with his Familiar and Pyre Zombie, at least until Sigurd got a Spectral Lynx into play. Sigurd was fairly low on life and Ryan started aiming Urza's Rage on him. Sigurd used his fourth Dromars Charm to gain five life at the end of his turn but the Lynx got Recoiled and Sigurd discarded Fact or Fiction.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a935.jpg)*Sigurd Eskeland*
+![](https://i.ormos.uk/c1/e3/c1e3ec8ac1ee9feb9a555bfe404ae8a0ae5cf6eaced52cc0c536e4182fb8bbfe.jpg)*Sigurd Eskeland*
 
 The Pyre Zombie was beginning to look problematic for Sigurd but he calmly tapped his seven lands and played Desolation Angel with kicker leaving Fuller with no way to start recurring the Zombie. Spectral Lynx came back shortly to help hold the ground, trading for a Nightscape Familiar and Ryan could only bitterly smile as the Angel kept attacking in the air.
 
@@ -71,7 +71,7 @@ Both players did very little in the early turns, just playing lands and passing.
 
 Sigurd tried for a Vindicate on Salt Marsh which this time Ryan chose to let resolve. Sigurd had another Vindicate though next turn and targeted Ryan's second Salt Marsh (his only remaining source of black mana) and so Ryan attempted an Undermine but Sigurd had the Gainsay. Sigurd looked to be very much in control of the game as he played out Spectral Lynx as well to start attacking.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a934.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/17/a5/17a5be265032765784cd0aa936e9fb7a4bae67d55bea85800025130ec7ddb20a.jpg)*Ryan Fuller*
 
 Ryan decided to try for Nightscape Familiar as a defense, Sigurd simply cast Fact or Fiction giving Ryan the choice of split between Probe, Lobotomy and 3 land. Ryan thought for a long time, holding his head in his hand letting Sigurd take the Probe and a land with a resigned look on his fact. Probe with kicker resolved during Sigurd's main phase, with Ryan losing an Urza's Rage and Island and furnishing Sigurd with a second Lynx.
 

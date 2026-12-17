@@ -44,7 +44,7 @@ archive_source:
   sha256: 8b5d26dd7a2c57e0d1b68f878437b16afa5894c9ff5815b47543966011a63019
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a947.jpg)
+![](https://i.ormos.uk/6f/74/6f74510159d06c28773188ddc96d22f7099e18be327c71cc1ca6b12c02e205ab.jpg)
 
 If you don't know who [Kai Budde](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kai+Budde) is you probably shouldn't be reading this right now. David Brucker, on the other hand, might be unknown to you if you somehow missed the [European Championships](https://web.archive.org/web/20021012000000/https://magic.wizards.com/en/events/coverage/2002-european-championship-coverage) this year. Current European Champion, David doesn't have many accomplishments to boast about yet but this 6-0 might lead to another high profile finish to put on his resume.
 
@@ -70,7 +70,7 @@ Kai played a turn one guy in the new Mogg Raider, [Goblin Sledder](https://web.a
 
 A [Gangrenous Goliath](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gangrenous+Goliath) came down the next turn and David's deck looked just fine this game. A [Screeching Buzzard](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Buzzard) added some more pressure.
 
-![Rorix Bladewing](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rorix+Bladewing)
+![Rorix Bladewing](https://i.ormos.uk/fa/18/fa1842eadc0e7733bd4d5837834532b4fdbba28cb95687479ee7e29fe3e25b4d.jpg)
 
 And then there was Rorix.
 
@@ -80,7 +80,7 @@ Time and time again Dragons have proven their worth in Limited formats, singleha
 
 David decided to keep a 2 swamp hand in game 3 and missed his land drop on turn 3. He drew a mountain and two plains on consecutive turns though, showing the signs of true playing skills. Kai's deck seemed to be a collection of dorky creatures, Rorix and Kamahl as he played a [Nosy Goblin](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nosy+Goblin), two morph guys a [Taunting Elf](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf) and a [Symbiotic Elf](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Elf). They did a wonderful job at keeping David at bay though so Kai might have enough time to draw his bombs.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a948.jpg)
+![](https://i.ormos.uk/1f/e8/1fe8465557cd5da7b87272cf9c7d0956c3ec8ea824f80828782f80ee3281fbe0.jpg)
 
 David looked to move the game to the air with a [Dive Bomber](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber) and Kai added a [Snarling Undorak](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snarling+Undorak) to his army. A [Pacifism](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) and an [Erratic Explosion](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion) later, Kai's team was reduced to a sole [Symbiotic Elf](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Elf). A [Haunted Cadaver](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Cadaver) added insult to injury reducing Kai to one card in hand.
 

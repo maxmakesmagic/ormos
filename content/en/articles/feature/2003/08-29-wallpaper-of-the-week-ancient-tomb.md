@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is the *Tempest* nonbasic land [Ancient Tomb](https://web.archive.org/web/20030829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb) by Colin MacNeil.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_406_pic1_en.jpg)
+![](https://i.ormos.uk/50/a4/50a439bffad77149aedab6c8ece9ed19919ae9f386d2e298d2f7c74566bd298f.jpg)
 
 [1024x768](https://web.archive.org/web/20030829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_AncientTomb_1024x768.jpg)  
 [800x600](https://web.archive.org/web/20030829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_AncientTomb_800x600.jpg)

@@ -48,7 +48,7 @@ render_recovery: []
 ---
 Before the draft, Ryan Fuller reminded his teammates that he had no memory whatever, so if he acted like he wanted to draft something inappropriate for his upcoming match, they'd need to stop him. After that nod to strategy, the team discussed sports until it was time for their draft against Team Absolute.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/891.jpg)
+![](https://i.ormos.uk/05/72/05728bc17aaa1d4a0ec78494d665ab9823d213e26ecb856e4f502d62b884fe5e.jpg)
 
 The first pack was opened by David Williams, and his first pick was [Faerie Squadron](https://web.archive.org/web/20220702071408/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Squadron), giving a [Zap](https://web.archive.org/web/20220702071408/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zap) to Chris Benafel. The other team took two green cards in a crow ([Kavu Climber](https://web.archive.org/web/20220702071408/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Climber) and [Sulam Djinn](https://web.archive.org/web/20220702071408/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulam+Djinn)) before taking a [Galina's Knight](https://web.archive.org/web/20220702071408/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galina%27s+Knight), and David Williams got a [Kavu Aggressor](https://web.archive.org/web/20220702071408/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Aggressor).
 

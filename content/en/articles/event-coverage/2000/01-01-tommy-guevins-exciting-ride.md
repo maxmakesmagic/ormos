@@ -44,7 +44,7 @@ archive_source:
   sha256: 0affeecbc54318b2ae84303fb28dbb759dfaff6711552690ecf11c79aa6f0d9d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/guevin.jpg)*Tom Guevin argues his case*
+![](https://i.ormos.uk/58/db/58db4d7241af6710e06b83feeff1e42ab7ee890e1f0a907d03725b8cf35cb1b0.jpg)*Tom Guevin argues his case*
 
 Going into the third day of the event, Tom Guevin was playing the potent Oath of Druids deck, with Wild Research, taking this particularly well-respected Extended deck to the table in hopes of doing well enough to make money here at Worlds. However, unfortunately, Tom Guevin has brought many things to the gaming table today, including a couple mistakes.
 
@@ -52,7 +52,7 @@ Among other things, Tom made a decision to sideboard in his Sacred Ground versus
 
 Later in the round, Tom made another blunder, attempting to cast Gaea's Blessing on himself with [Ivory Mask](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Mask) in play. Tom argued his case, asking to see "what, exactly, Ivory Mask said." With there being no errata on Ivory Mask, the competent judging staff showed Guevin his own card, to which he remarked, "I'm looking for data here, and that's not it."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/guevinslip.jpg)*Tom Guevin gives up*
+![](https://i.ormos.uk/dd/d7/ddd7fa035a60371a53af8dc6b579c19348c78ba8c2b6b57242422315da807c91.jpg)*Tom Guevin gives up*
 
 With five extra turns in which to kill his opponent, Tight Tommy had to figure out how to work around his opponent's two Scalds and scads of burn spells and kill him to not lose the match 1-0 on time. While those spells would never get past Tommy's Story Circle, Circle of Protection: Red and Ivory Mask, they could sure target whatever Tommy tried to win the game with, short of a Morphling, who had been removed from the game earlier to fuel a Force of Will. With the mana given, Tom decided that the only way he could win would be to use Wild Research to fetch his Gaea's Blessing, then use the Blessing in an attempt to draw the Spike Weaver, one of the two cards remaining in his deck. Let's just leave it at, it's a good thing he didn't try.
 

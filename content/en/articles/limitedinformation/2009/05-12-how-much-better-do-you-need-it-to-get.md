@@ -164,7 +164,7 @@ You're playing in a 3 *Shards of Alara* / 3 *Alara Reborn* Sealed Deck event, an
 
 You sit down for Round 1, and your opponent wins the flip and chooses to go second.
 
-![](http://wizards.com//mtg/images/daily/li/li38_handOfCards.jpg)  
+![](https://i.ormos.uk/81/7b/817ba7cc366984705068c43ce50af944a624e71e3aaffe1a49d6424b556b2b57.jpg)  
 
 You draw your opening hand, and it contains:
 
@@ -198,7 +198,7 @@ One common fallacy that people believe is that because a hand has a lot of mana 
 
 Only problem is, that's not the way things actually work.
 
-![](http://wizards.com//mtg/images/daily/li/li38_kangee.jpg)*A bird in the hand is worth two in the deck.*  
+![](https://i.ormos.uk/aa/87/aa87220b6c940da8e73966ca2e8adcd15a0ef2d83525c7b6a19a3468d0b88faf.jpg)*A bird in the hand is worth two in the deck.*  
   
 
 In decks with 16 or 17 mana sources, having five lands in your opening hand would make a significant improvement on the overall spell density of your draws. After all, only 11 (or 12) of your remaining 33 cards are going to be mana, meaning that you're going to draw a spell an average two out of every three turns.
@@ -217,13 +217,13 @@ It's one thing if a hand is in need of a specific piece to kick into fourth gear
 
 While there are plenty of times where you have to trust in the strength of your deck to relieve you from your awkward starting hand, you have to make sure that at the very least your hand is better than the average six-card hand. So while having a lot of lands in your hand does slightly raise the average quality of subsequent draws, that won't change the fact that your hand is on life support. 
 
-![](http://wizards.com//mtg/images/daily/li/li38_stat.jpg)*We’re going to need 20ccs of relevant spells STAT!*  
+![](https://i.ormos.uk/58/31/58319ee30c3511516ec3e0b8bc4c95696d36183f5c7625d1af0a530114cda57f.jpg)*We’re going to need 20ccs of relevant spells STAT!*  
 
 5/2, 2/5
 
 The hardest mulligan hands tend to have five lands and two spells or five spells and two lands. Four-land, three-spell and three-land, four-spell hands are usually keepable unless they have a tragic flaw (the flaw could be no action, missing a key color of mana, not fast enough, etc.). One land, six-spell hands can be a bit tricky, but they are very rarely worth keeping. And I've never heard of a one-spell, no-spell, or seven-spell hand that I'd consider keeping in Limited.
 
-![](http://wizards.com//mtg/images/daily/li/li38_fanOfCards.jpg)*It really doesn’t matter how good that one spell is…*  
+![](https://i.ormos.uk/a1/12/a11256430ad60fe3f4010be4bd55cd5815261310e2f80487fbafad5b732a8cd4.jpg)*It really doesn’t matter how good that one spell is…*  
   
 
 In order to keep a five-land hand (or a three-land, Borderpost, Obelisk hand) you're going to need to have some very good spells. If the hand in question had a [Sharding Sphinx](https://web.archive.org/web/20090512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sharding+Sphinx) or a [Tower Gargoyle](https://web.archive.org/web/20090512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Gargoyle) instead of a [Jhessian Zombies](https://web.archive.org/web/20090512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jhessian+Zombies), then I would say keep it in a heartbeat. But when your spells are slow, and ultimately comparable to two- and three-drops, then your hand really isn't cutting the mustard.
@@ -240,7 +240,7 @@ Decks That Are Good at Catching Up
 
 Some decks are really good at catching up when they're behind. If a deck has awesome creatures, mass removal, and/or card drawing then it's probably good at catching up. If, on the other hand, a deck has a bunch of cheap creatures and some one-for-one removal, then it's probably isn't going to be particularly well prepared to play catch-up.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sharding+Sphinx"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sharding+Sphinx"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Terminate"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sharding+Sphinx"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sharding+Sphinx"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate"><img alt="" src="https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg"></a></div></div></td></tr></tbody></table>
 
 The deck that we're looking at right now is OK at catching up, thanks to some awesome creatures and good one-for-one removal spells. It could be reasonable to keep a hand that doesn't have all that much going on for it, safe in the knowledge that your draws are going to be, on average, better than your opponent's draws.
 
@@ -288,7 +288,7 @@ This deck has some mana problems, including splash difficulty, but the mana is n
 
 However, when your deck has legitimately bad mana, something along the lines of 6 [Mountain](https://web.archive.org/web/20090512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s, 6 [Swamp](https://web.archive.org/web/20090512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s, and 5 [Forest](https://web.archive.org/web/20090512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s in your Jund deck with heavy red, black, and green requirements, then the way that you look at your hands has to change.
 
-![](http://wizards.com//mtg/images/daily/li/li38_warningSign.jpg)
+![](https://i.ormos.uk/0d/1d/0d1d4b445a81efa1a7d78e36e1809f34d66c9b3f0200c314441807cece2217e6.jpg)
 
 If you have a 6/6/5 mana base, then that's almost certainly a sign that something has gone wrong. But that doesn't mean that you have to despair; it just means that you have to make your subsequent mulligan decisions according to your deck's needs and limitations.
 
@@ -300,7 +300,7 @@ Well, it's a question of what you can reasonably expect to happen. When you dip 
 
 Don't Fall Victim to Faulty Logic
 
-![](http://wizards.com//mtg/images/daily/li/li38_voicesFromTheVoid.jpg)  
+![](https://i.ormos.uk/b8/51/b85197248772ed89289554aa577f9c0845c8b51f46f958726b26540eb72858dd.jpg)  
 
 An easy lesson to take from these examples is that "If you have a mediocre hand with a good deck, then you will often want to mulligan. But, if you have a mediocre hand with a mediocre deck, then you should keep because you're only going to get more mediocrity if you mulligan (or literally less, because you're down a card)."
 

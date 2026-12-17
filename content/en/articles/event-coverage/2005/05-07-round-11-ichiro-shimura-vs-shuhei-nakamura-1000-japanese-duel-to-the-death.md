@@ -61,7 +61,7 @@ Shimura 1, Nakamura 0
 
 ### Game 2
 
-![Godo, Bandit Warlord](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godo%2C+Bandit+Warlord)
+![Godo, Bandit Warlord](https://i.ormos.uk/ff/84/ff842e6ddf3abdd1e32765fefb62c24bbe8cdcf0c52f81b4fede1d7a00e83d03.jpg)
 
 Shimura was faced with a hand containing a single [Plains](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), a Hound of Konda, and a host of two drops on the draw for Game 2. He paused for a moment to think about it and then chose to keep, bringing the beats right from the start. 
 

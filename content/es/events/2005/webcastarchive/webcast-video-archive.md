@@ -58,7 +58,7 @@ Take a walk down memory lane by downloading one of these classic matches from Pr
 *   [Pro Tour-Paris 1997 Final](https://web.archive.org/web/20060314144915/http://webcast.wizards.com/torrents/pt_paris_1997_justice_vs_long.wmv.torrent): Mike Long vs. Mark Justice (572.8 MB BT)
 *   [Pro Tour-Chicago 1999 Final](https://web.archive.org/web/20060314144915/http://webcast.wizards.com/torrents/pt_chicago_1999_maher_v_davis.torrent): Bob Maher vs. Brian Davis (661.2 MB BT)
 
-![](http://www.wizards.com/sideboard/images/EN2005season.jpg)
+![](https://i.ormos.uk/55/e2/55e2bf89e790ada82c42520fb762d3e6b92850aec5b77c646a03e63e49f47ef1.jpg)
 
 <table><tbody><tr><td><b>NEW FOR THE PSP</b></td>&#10;</tr>&#10;<tr><td><p>You can now download files from previous Pro Tours to watch on your PSP. Here's how you transfer movies to your PSP:</p>&#10;<p>1. Connect you PSP to your computer via the USB cable.<br> 2. Select USB Mode on PSP.<br> 3. Copy the *.mp4 movie file to the MP_ROOT/100MNV01 folder on your PSP.</p>&#10;<li><a href="http://webcast.wizards.com/05philadelphia/pt_philly_psp.zip">Download Philadelphia</a> | <a href="https://web.archive.org/web/20060314144915/http://webcast.wizards.com/torrents/pt_philly_psp.zip.torrent">BT Final</a></li>&#10;<li><a href="http://webcast.wizards.com/psp_ready/pt_columbus_psp.zip">Download Columbus</a> | <a href="https://web.archive.org/web/20060314144915/http://webcast.wizards.com/torrents/pt_columbus2004_psp.torrent">BT Final</a></li>&#10;<li><a href="http://webcast.wizards.com/psp_ready/pt_nagoya_psp.zip">Download Nagoya</a> | <a href="https://web.archive.org/web/20060314144915/http://webcast.wizards.com/torrents/pt_nagoya2005_psp.torrent">BT Final</a></li>&#10;<li><a href="http://webcast.wizards.com/psp_ready/pt_atlanta_psp.zip">Download Atlanta</a> | <a href="https://web.archive.org/web/20060314144915/http://webcast.wizards.com/torrents/pt_atlanta2005_psp.torrent">BT Final</a></li>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
@@ -202,7 +202,7 @@ Daily Wrap-ups (WMP): [Day Three](http://webcast.wizards.com/05nagoya/day_3/day_
 
 Daily Wrap-ups (WMP): [Day One](https://media.ormos.uk/32/52/32525575132a1ca19fa65796097892677ebe69718bc4549cc10b44b423a11ab1.mp4) (5.5 MB) | [Day Two](https://media.ormos.uk/b8/25/b825e3319c936c8b32885eb5e6456dd1f96221b2ceee2d442e6c0f85c823fcb0.mp4) (4.1 MB) | [Day Three](http://webcast.wizards.com/04columbus/day3/finals_wrap.zip) (5.3 MB)
 
-![](http://www.wizards.com/sideboard/images/EN2003_2004season.jpg)
+![](https://i.ormos.uk/74/76/7476590616d0384dd9ebac0e7bc921eab66e5e540f50367e9d3dd60a0c0dacca.jpg)
 
 [**World Championships**](/en/events/2004/worlds04/nuijten-nassif-dominate-worlds) (San Francisco, Sept. 1-5, 2004)
 

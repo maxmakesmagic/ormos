@@ -63,7 +63,7 @@ render_recovery:
 
 ## BLOG
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jb_imani.jpg)*初日のスタンダードで3連勝した今井 亮太*
+![](https://i.ormos.uk/de/d8/ded8d91ca9d8617524ac39febfd15603e183522c2c7ca521ce47205ee9653380.jpg)*初日のスタンダードで3連勝した今井 亮太*
 
 二日目も佳境となってきたわけで、そろそろ注目の「変り種」デッキリストたちをご紹介していこう。まずは、白ウィニーに《深き刻の忍者/[Ninja of the Deep Hours](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours)》と青いカウンター＆バウンス呪文をタッチした意欲作からだ。
 

@@ -50,7 +50,7 @@ render_recovery: []
 
 ### 信下淳 VS Kung Larn Yan
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gptaipei01/945.jpg)
+![](https://i.ormos.uk/6c/d7/6cd727a97ee1f7b71960f08dcc41855e12dd067202e0550e2441aa78ca296c16.jpg)
 
 Pheldagriff 入りの超本命デッキと対戦することとなった信下は、信じがたい事故の前に為す術も無く轟沈。Kung は Reef Shaman でもって色マナの不安定さをより深刻な問題とさせ、その間にビートダウンに成功したのだった。 ほぼノーコメント。
 
@@ -74,7 +74,7 @@ Fire Beat 1-1 Wrath of God
 
 ### 塚本俊樹 VS Ip Chi Wai
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gptaipei01/944.jpg)制空権を支配した塚本が一本先取して迎えた Game 2。  
+![](https://i.ormos.uk/84/31/84310861a2f37beaca47fff3253c9eecf87af14015ea5ae448dfffc4d26e638d.jpg)制空権を支配した塚本が一本先取して迎えた Game 2。  
  ここぞという場面で塚本のデッキが「鬼回り」を見せつけたのだった。
 
 最序盤、IP の Alpha Kavu と Pincer Spider という布陣に Putrid Warrior 、Phyrexian Rager でもって応戦した塚本。  
@@ -88,6 +88,6 @@ Fire Beat 2-1
 
 通算 6-1 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gptaipei01/943.jpg)Josh Bennett「俊樹って、プレイが滅茶苦茶遅いから記事書くのには楽だねえ。でも、なんであっさり勝てるトコでもったいつけんだろ。セットランドし忘れたりしたのって･･･あれはファン・サーヴィスなのかな？」
+![](https://i.ormos.uk/26/92/26926c9a96e7a173115c272f8c9799fd6065dfc7f6ffa7aad3d86645c9391c5a.jpg)Josh Bennett「俊樹って、プレイが滅茶苦茶遅いから記事書くのには楽だねえ。でも、なんであっさり勝てるトコでもったいつけんだろ。セットランドし忘れたりしたのって･･･あれはファン・サーヴィスなのかな？」
 
 ちなみに、Anchans はこのラウンドにもあっさりと勝利して Pole to Win でのベスト 8 入りを確実とし、Finkel 率いる Antarctica がまさかまさかの 3 敗ラインに埋没していってしまったのもこのラウンドのことである。

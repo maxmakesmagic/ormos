@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Mattias Jorstedt vs. Jin Okamoto
 
-![Jin Okamoto](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm8_1.jpg)
+![Jin Okamoto](https://i.ormos.uk/d1/50/d150d40bef0ab56a95a9e5af37b011b34dcb3cab0c9ba737f73ceb44950c3360.jpg)
 
 The conversation opened with Mattias and Jin trying to remember what round they had played each other in the recent Magic Invitational. Neither could remember, but when Mark Rosewater walked over it turned into a strategy discussion about the Pack Draft format, where players were able to draft packs from different sets and then later create sealed decks with them. Mattias started out the draft with three packs of *Scourge* and finished up with a Darksteel and a 7th Edition, but he was now thinking that he should have switched to *Legions* once the *Scourge* dried up.
 
@@ -69,7 +69,7 @@ Jin tried to equip his Stoker with the Longbow and Mattias hit it with [Altar's 
 
 Mattias's reaction was priceless. Let's just say he looked…unhappy. That's the thing about booster draft. You get much more satisfying reactions when you reveal your bomb rares.
 
-![Molder Slug](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Molder+Slug)
+![Molder Slug](https://i.ormos.uk/d9/dd/d9dd6df4fea3a8be77d185500632ad955f8d270c6def0d090f0b79cc06f72e11.jpg)
 
 He untapped, lost his [Yotian Soldier](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier), and laid down a [Tel-Jilad Archers](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Archers), then passed the turn. Jin lost his [Bottle Gnomes](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) on upkeep, essentially giving up three life to keep his [Leonin Bola](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) for a turn. The Slug hit for four and Jin equipped the Bola on the Joiner.
 
@@ -101,7 +101,7 @@ Jin made sure that would always be true as he played his fifth land and tapped o
 
 He could only play a Cub and end his turn. Jin played out the [Tangle Spider](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Spider) on end step. Slug attacked for another four, making the life totals 12 to 8, and he played a [Fangren Hunter](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Hunter) and [Silver Myr](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr), looking like he was in firm control of the game at this point. Mattias, who had a fairly useless [Altar's Light](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar%27s+Light) in hand, cast a [Taj-Nar Swordsmith](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taj-Nar+Swordsmith) and pondered whether to search out an equipment to thin his deck. He chose not to.
 
-![Mattias Jorstedt](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm8_2.jpg)
+![Mattias Jorstedt](https://i.ormos.uk/be/30/be30d747a649dd9a9460da85752691e679ba68e6f942b24fc6bd273669557a0a.jpg)
 
 Jin played an eighth land, with three cards in hand, and sent the team. Mattias quad-blocked the Slug with a team of Joiner, Shikari, Cub, and Swordsmith (a combined 7/9 creature). Slug was targeted with [Predator's Strike](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%27s+Strike), making it 7/9 as well. Everything but the Joiner and the Slug hit the graveyard, as the Slug put another three notches in its tally of kills. Jin made an [Ageless Entity](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ageless+Entity), with [Grab the Reins](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins) still in his hand, and Mattias could do nothing but scoop.
 

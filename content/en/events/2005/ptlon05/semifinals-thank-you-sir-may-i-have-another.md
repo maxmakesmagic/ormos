@@ -86,7 +86,7 @@ render_recovery:
   - Swamp
   occurrences: 74
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptlon05/sf_siron_sadeghpour.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sadeghpour was facing an uphill battle against Siron.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/31/4c/314c2721028981e3851b3e914064206ad334d4f6c8465c25c51d62275b24f199.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sadeghpour was facing an uphill battle against Siron.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Geoffrey Siron, as I've mentioned before, has a ridiculous deck in this Top 8 and already blew through his quarterfinals match in under 15 minutes. His opponent, Johan Sadeghpour, has a slightly shaky white-black deck that took down David Larsson in a tight four-game match.
 
@@ -142,7 +142,7 @@ Johan drew Okiba-Gang Shinobi and sent in his Blademaster on a dream that it wou
 
 Okiba-Gang Shinobi ninja'd off of the Lantern Kami, emptying Siron's hand of Mountain and Captive Flame. He immediately topdecked Honden of Infinite Rage. How lucky.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/sf_siron2.jpg"></div><div><i>Geoffrey Siron never took his foot off the gas.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/39/54/39547a89907b328232ebf02210d5eecbfe6a83faf568fdcafcc95314110e968a.jpg"></div><div><i>Geoffrey Siron never took his foot off the gas.</i></div></td></tr></tbody></table>
 
 Johan now needed to win quickly. His Diviner tapped a Kami of Fire's Roar, and he tapped the other two blockers with his Waxmane Baku and sent the team. Frostling sacrificed to off the Lantern Kami and Siron took 8, falling to 1. He then lapsed into thought, and meanwhile Siron worked on some math. It must have turned out badly, because he knocked his deck. Johan then put Heart of Light on his Kitsune Diviner, protecting it from the Red Honden.
 

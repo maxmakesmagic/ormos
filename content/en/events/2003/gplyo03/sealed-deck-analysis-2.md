@@ -647,7 +647,7 @@ render_recovery:
 ---
 ### Kai Budde
 
-![](http://www.wizards.com/sideboard/images/gplyo03/kai_budde_deckbuilding.jpg)
+![](https://i.ormos.uk/5e/1b/5e1b908f44011461a7e70eded4482978feac25c840e059702b64988a3c3615d3.jpg)
 
 The*Mirrodin* expansion, with its many artifacts, offers a challenge to players in that rather than struggle to scrape together 40 cards in the right colours they will most likely have too many playable cards and be forced to make cuts. In such an environment it is good to check in on the pros and examine the decisions they make in building a deck. I checked in on multiple Pro Tour winner Kai Budde to see how he approached the task of building for a new set.
 

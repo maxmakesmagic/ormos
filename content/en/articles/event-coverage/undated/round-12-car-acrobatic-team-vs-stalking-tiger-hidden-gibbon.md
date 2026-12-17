@@ -37,7 +37,7 @@ archive_source:
   sha256: 97a8c2c0b9b8c043a92a8c4a90918073cf96d76d7c98ec54b27f6d9d2ce46820
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a806.jpg)*Car Acrobatic Team vs. Stalking Tiger Hidden Gibbon*
+![](https://i.ormos.uk/41/47/4147a5b1af9fe6c240757fca7af0ce2011f70c9e881e829e0bf4f4d183615cef.jpg)*Car Acrobatic Team vs. Stalking Tiger Hidden Gibbon*
 
 I sat down to watch the draft before round 12 and Paul Jordan seemed very happy: "Got my wish . . . feature match!" That's what happens when you're playing for the right to play on Sunday at the Pro Tour. He and his teammates Matt Urban and Josh Ravitz have the best team name in the event, in my opinion: Stalking Tiger, Hidden Gibbons. All three are regulars at Neutral Ground so that makes them the hometown favorites at this point. Ravitz is playing his first PT ever while Urban and Jordan have a bit of Pro Toru experience, no great finishes.
 
@@ -45,7 +45,7 @@ Their opponents, also 8-2-1 and also playing for Day 3, were the Car Acrobatic T
 
 Their drafting strategies were almost identical and they wound up playing three mirror matches. Both teams prefer 5-color green in the middle (Cuneo and Urban). Urban has a Questing Phelddagriff, but Cuneo's three Hunting Drakes might be more powerful than the one hippo. Both teams prefer blue on the left and both Johnson and Jordan wound up splashing the same colors-black and white. Johnson actually has a lot more white than he normally drafts, but that'll happen when you open a Rout. Both A-seat players went black-red with a splash of white. That match-up should be quite ugly, though, as all three C.A.T. members opened up Magma Bursts in Planeshift and all three were passed down to Forsythe. The Gibbons didn't open any Bursts. Forsythe also has one of each Acolyte while the only hosers Ravitz managed to get were Honorable Scouts. He was sucking those guys down in Planeshift like they were Altoids. Ravitz does have a Goblin Trenches and a Void, but Forsythe's deck looked ridiculous even before he got passed a Degavolver. The consensus amongst spectators was that C.A.T. had the advantage in each of the three matchups, but anything was possible.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a811.jpg)*Stalking Tiger Hidden Gibbon*
+![](https://i.ormos.uk/a7/82/a7823cbd343c68de68cbd7fb42a03ba321debfbff928e3a358d74cec81575f3a.jpg)*Stalking Tiger Hidden Gibbon*
 
 ### The Games
 
@@ -57,7 +57,7 @@ Urban had a Questing Pheldagriff in game 1 against Cuneo, but he had some color 
 
 Ravitz had to mulligan before game 2 and then he stumbled on just three lands (noen of them red). Forsythe's draw wasn't exactly slow (Obsidian Acolyte, Vicious Kavu, Lava Zombie) and the C.A.T.s quickly had a match win up on their side of the feature match area tote board.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a810.jpg)*Car Acrobatic Team*
+![](https://i.ormos.uk/0c/65/0c65415b6ab4938ca9b3d536c64584701e5797a5d1d57af6b04a8b6ed9e6a50b.jpg)*Car Acrobatic Team*
 
 Urban had some decent ground fat again in game 2 (Savage Gorilla, Thicket Elemental, Magnigoth Treefolk), but Cuneo once again had the only fliers involved in the game. Coastal Drake and Gaea's Skyfolk softened Urban up and then 15 seconds after Forsythe finished off Ravitz, Cuneo played Life and pushed all of his lands into the red zone. The Car Acrobatic Team was headed back to the finals.
 

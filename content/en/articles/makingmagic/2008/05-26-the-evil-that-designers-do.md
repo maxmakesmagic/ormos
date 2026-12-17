@@ -312,7 +312,7 @@ Let's move on. We have much more evil to do.
 
 ### Psychological Foible #2 – Players Need Every Piece of Text to Mean Something
 
-![Fools_Tome](http://www.wizards.com/magic/images/cardart/TE/Fools_Tome.jpg)
+![Fools_Tome](https://i.ormos.uk/6e/fb/6efbb5a8a9ae45628afa66d9f7871307436d834ff99afe10d369213138eaa95a.jpg)
 
 Now that we're limiting ourselves to cards that actually work, the next area ripe for abuse is the text. Here's how human nature works. If there's text on the card, it must mean something. All text has meaning. Why would the designers put text on the card that doesn't have value? 
 

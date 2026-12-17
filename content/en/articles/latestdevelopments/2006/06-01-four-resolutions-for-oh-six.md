@@ -69,7 +69,7 @@ Speaking of years, we've just started a new one—one that will include four fan
 
 **Resolution**: Do not stop paying attention to a set after it is out of my realm of responsibility.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s%20Jitte)](https://web.archive.org/web/20060601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s%20Jitte)
+[![](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)](https://web.archive.org/web/20060601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s%20Jitte)
 
 I wasn't on any of the design or development teams for the *Kamigawa* sets; instead, I was mainly just a playtester. *Betrayers*, for all the good that is in it, will always be remembered for this mistake that is [Umezawa's Jitte](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte).
 
@@ -101,7 +101,7 @@ On top of all that, with the new activation, you sometimes randomly show your op
 
 **Resolution**: Don't get too caught up in the “rules du juor.”
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af100_picmain_en.jpg)
+![](https://i.ormos.uk/ef/a4/efa47bd89c149f3477163becf0be4b0e1e278aa76722ed769dc3313fea1d7514.jpg)
 
 The last rerun article of mine that was posted over the holiday break was “[Ninth Time's a Charm: Part 2](https://web.archive.org/web/20060601000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af99),” which went over some of the finer points of the most recent Core Set, including blue's poor showing therein.
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 When Zvi’s draft concluded, Seth Burn and I were left shaking our heads, thinking that the draft went horribly awry for the Pro Tour Champion. Zvi—as he usually does—had another opinion. “I got what I came for!”
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a902.jpg)
+![](https://i.ormos.uk/91/c3/91c39851d0cc5efd79f0c112ae6d6d6d22c0d3218e6c15165ed601ce408e8eef.jpg)
 
 Zvi’s first pick of the draft came down to a decision between two cards; [Blistering Firecat](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Firecat) or [Infest](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest). After making sure there were no other reasonable considerations, Zvi took the Firecat. Unfortunately for Zvi, Matthew Cory had just taken [Shock](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and passed Zvi a [Lavamancer's Skill](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill)s. I say unfortunate because Zvi took this a signal that Matthew would not go U/R after passing the staple card of that archetype. 
 
@@ -56,7 +56,7 @@ But Zvi was keeping his options open and took a third pick [Catapult Squad](http
 
 At the end of the first pack, Zvi had mostly blue and white cards with three red picks; Slateback, Skill, and Firecat.
 
-![Pacifism](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)
+![Pacifism](https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg)
 
 Zvi started off pack two with a [Pacifism](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)—the only other options for him were Gloryseeker and [Choking Tethers](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choking+Tethers). The next two picks were pivotal in Zvi’s draft. He took a [Gustcloak Harrier](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Harrier) over [Pinpoint Avalanche](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pinpoint+Avalanche) and then resolved to more or less give up on white when he was passed a third pick [Lavamancer's Skill](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill)s. He had excellent options in white including [Daru Lancer](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Lancer) and [Catapult Squad](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Squad) but passed them over—seemingly committing himself to u/r. “I was slow playing the decision and at the point I took Harrier over Avalanche I thought red would be a splash color at best…” He looked down at his two Skills and reiterated, “I got what I came for!”
 

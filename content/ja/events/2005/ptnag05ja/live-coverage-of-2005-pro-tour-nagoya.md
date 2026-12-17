@@ -186,7 +186,7 @@ render_recovery:
 　今回は**神河物語** 3 パックを使用したロチェスタードラフトが行われる。  
  　まずは足きりラインである 4 勝 2敗 をクリアすべく、 236 名のプレイヤー達がドラフトを行い、デッキを仕上げなければならない。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm1_1.jpg">&#10;      <i>森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/29/9a/299a1eaa438fc1431a0fae0b4b3c707d265f5cf82caabe66dac7fabd50c1c994.jpg">&#10;      <i>森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　思い起こせば約 1 年前、前回日本で開催されたプロツアー神戸。黒田 正城が日本人初のプロツアー優勝と言う新たな時代の一歩を切り開いたイベントであった。日本人がプロツアーの日曜に残ることが日常になりつつある中、なんと 2004 年度のプロツアーシーンでは全てのイベントに置いて日本人がベスト 8 に入るなど、近年の日本プレイヤーのレベルが上がってきている事は一目瞭然。
 
@@ -227,7 +227,7 @@ render_recovery:
 
 　現在の彼らの手札は 1 で、お互い土地を握り締めている中、次なる一手を欲して森田がドローすれば、そこには《手の檻/Cage of Hands》が。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm1_2.jpg">&#10;      <i>射場本 正巳</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/8c/86/8c864d13cb8b37bea18a1c8aa4522b1588e7e57f35d2db7da43a4a48ead2e7bc.jpg">&#10;      <i>射場本 正巳</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　幸いマナは豊富にある森田。  
  　まずは射場本が出していた優秀なブロッカーである《樫族の肉裂き/Kashi-Tribe Reaver》にこれを張って攻撃を開始。  

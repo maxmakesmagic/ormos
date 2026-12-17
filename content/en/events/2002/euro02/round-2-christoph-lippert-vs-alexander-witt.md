@@ -102,7 +102,7 @@ render_recovery:
   - Stupefying Touch
   occurrences: 44
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a969.jpg)
+![](https://i.ormos.uk/3f/2d/3f2d306798c2a84898ab01e1f05f6cc20fa1a813a53da34a356885966e95eebf.jpg)
 
 These two are no strangers to the European Pro Tour circuit. In the last season Lippert piled up a very impressive record of three Grand Prix Top 8. Witt is another of the, seemingly infinite, horde of good Dutch players and recently, at Pro Tour Nice, made his claim to fame by winning the Masters. 
 
@@ -124,7 +124,7 @@ He blocked it with the Warthog and when the Strength of Isolation made its "enco
 
 Finally he played a second Strength of Isolation to save his Aquamoeba and a Obssesive Search to switch the power/toughness back again to kill the Warthog. If the huge Aquamoeba looked to be the king of the table Witt suddenly changed that. With his hand empty and only Krosan Restorer on the table he drew his card.
 
-![](http://www.wizards.com/sideboard/images/euro02/a967.jpg)
+![](https://i.ormos.uk/8c/84/8c84c70b9d37fe203ad88930a75fe06d8bb78482a948a5d0ff257465467971bc.jpg)
 
 Witt (smiling): "I really wanted this card. Nice topdeck."
 
@@ -142,7 +142,7 @@ Christoph: "Not a nice way to start."
 
 Hydromorph Guardian showed up but the "Muffin" still pounced on. It even got a Strength of Isolation. Following the mood the Guardian got bigger with a Seton's Desire. 
 
-![](http://www.wizards.com/sideboard/images/euro02/a968.jpg)
+![](https://i.ormos.uk/4d/d6/4dd6ec9c622cb473b02aabcf48c68175ad6d907ed13f04b5174082a21b90529b.jpg)
 
 As the German struggled to get out of his mana problems the Guardian brought him down to twelve. Finally the third land showed up. That allowed him to play Skywing Aven.
 

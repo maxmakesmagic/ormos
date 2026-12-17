@@ -267,7 +267,7 @@ This time around we ignored the first table - it's hard to figure out the best d
 Das Match ist spannend, denn der Sieger wird sicher in die Top 8 kommen.  
  Sasha gewinnt den Wuerfelwurf. Er spielt ein gruen-rot-blau-schwarzes Deck. Kiriako, mit seinen rot-weiss-blauen Deck muss einen Mulligan nehmen. Auch bei seiner zweiten Hand ueberlegt Kiriako lange, doch er behaelt sie. Schnell stehen sich ein Devoted Retainer von Kiriakos und ein Soilshaper von Sasha gegenueber. Kiriakos greift an, legt aber nichts nach. Sasha spielt Kami of the Hunt und greift seinerseits an. Kiriakos bringt nun Qualitaet ins Spiel: Nagao, Bound by Honor. Schnell schafft er es, mit seinen Kreaturen Sasha auf 12 zu bringen. Er selbst ist noch auf 18. Kiriakos legt noch einen Kitsune Blademaster hinterher und greift die Runde danach an mit allem an. Sasha nimmt die 9 Schaden ohne mit der Wimper zu zucken und geht auf 3 Leben. Er ist dran, spielt aber nichts. Und wieder greift Kiriakos mit allen Kreaturen an. Sasha ueberlegt und mit Soilshaper-Tricks und Kodama's Might blockt er die Kreaturen von Kiriakos. Doch dieser ueberrascht mit einem Indomitable Will und kann Kreaturen zu seinen Gunsten retten. Sasha zieht nichts Helfendes und muss sich die Runde darauf geschlagen geben.
 
-![Sakura-Tribe Elder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
+![Sakura-Tribe Elder](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)
 
 Im zweiten Spiel kommt bei Sasha schnell ein Hana Kami und ein Orochi Ranger ins Spiel, und er bessert seine Laender mit Kodama's Reach auf. Kiriakos legt Konda's Hatamoto und Kabutho Moth. Ein Nagao, Bound by Honor, toetet Sasha schnell mit einem Pull Under. Kiriakos greift fleissig mit Konda's Hatamoto an. Beide Spieler legen weitere Kreaturen - Kiriakos einen Hundred-Talon Kami und Devoted Retainer, Sasha Orochi Ranger und Order of the sacred Bell. Doch die jeweils dicken Kreaturen verschwinden schnell unter Cage of Hands und die kleinen Kreaturen tauschen durch Kapftricks gegeneinander ab. Sasha legt einen dicken Moss Kami nach und Kiriakos zieht endlich eine Samurai-Legende: Brothers Yamazaki. Ploetzlich wird Konda's Hatamoto zu einer Bedrohung! Kiriakos ist zu diesem Zeitpunkt auf 9, Sasha auf 13 Leben. Sasha legt nacheinander Humble Budoka, Moss Kami und Moss-Tribe Decoy. Kiriakos sieht sich nun gezwungen, lieber den Moss Kami mit den Cage of Hands ausser Gefecht zu setzen. Dann greifft er unbeirrt mit dem Konda's Hatamoto an. Sasha geht auf 11 und wehrt sich in seiner Runde mit Matsu-Tribe Decoy und Order of the sacred Bell. Kiriakos blockt mit Konda's Hatamoto die Order und mit dem Brother den Decoy den Matsu-Tribe Decoy. Doch Sasha hat noch sein Pull Under, toetet damit den Brother und spliced Kodama's Might um die Order groesser zu machen. Er raeumt dadurch Kiriakos Kreaturen vom Tisch und den nachgelegten Hundred-Talon Kami setzt Sasha mit einem Mystic Restraints ausser Gefecht und gewinnt das zweite Spiel.
 
@@ -438,7 +438,7 @@ We asked Jason, the wizard scorekeeper to whip up a table with how the standings
 
 This is what it comes down to. Fourteen rounds later they have to win the last round to make the Top 8. Olivier could actually draw in but he got paired down so he has no option but to play, a bit sad for considering he started the tournament with something like 11-0.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b34.jpg)
+![](https://i.ormos.uk/50/e6/50e6e5517c10f36cc068275f1d49abef1bfcab715f70fa533a374a4d62228fb2.jpg)
 
 The Italian has a much simpler plan. He HAS to win.
 
@@ -481,7 +481,7 @@ Olivier: "Tell them he's going to Top 8."
 
 Still, he battled on. He missed his fifth land drop and cursed a bit more. By then Dario had four creatures to his trully Humble Budoka and Kitsune Blademaster. The Budoka attacked and Ruel played Mothrider Samurai begging for a land.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b35.jpg)
+![](https://i.ormos.uk/d6/ae/d6aeaaecee0010ad3cb8ec6dc3f0ccdb36f9e4d61472f239501ee1e263c15b8a.jpg)
 
 The Samurai got bounced with Dario Minieri pressing on like madman. Then Olivier Ruel found his fifth land.
 
@@ -500,7 +500,7 @@ Final result:
 
 Sitting at the top of the table with two rounds to go isn't all that's cracked up to be. You are just inches away from the Top 8 but you still need to get those elusive last points to book your spot at the last table. When you get them it's amazing... but you don't you have to deal with the sadness of coming so close... and failing.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b32.jpg)
+![](https://i.ormos.uk/d3/0c/d30c101e1649dc7c46af37ac543c60b3a6885dac9a6373a437604f0f0faa5ef1.jpg)
 
 These two players are one win away from the top 8. This is the place and time to get it.
 
@@ -521,7 +521,7 @@ Ronald 1-1 Ferran.
 Game 3:  
  The final game started in a much slower mood with Ferran Vila fetching lands with Komada´s Reach while Guetl played Kitsune Blademaster and Matsu-Tribe Decoy. Villa played his own Decoy and Ronal upped the ante: Moss Kami.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b33.jpg)
+![](https://i.ormos.uk/1e/32/1e323d79610b11a898ac2631357ddb2e944190f924518e584ba39780d29df620.jpg)
 
 The huge trampler stepped into the Red Zone while the Serpent Skinned Decoy kept a crucial blocker out of the way. That brought Ferran down to eleven. A second Reach gave him more land to play with but what he really needed was a solution to Moss Kami.
 
@@ -879,7 +879,7 @@ It's "easy" to take a broken sealed deck and ride it into the second day. But su
 
 Jelger you surely know from his Pro Tour results but Todorovic is probably a total stranger to you. If you go back to the last ever European Grand Prix you'll find Borut in the Top 8. Playing Slide and getting crushed by Pierre Malherbaud Reanimator deck in the quarterfinals after arriving at the site just in the nick of time.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b30.jpg)
+![](https://i.ormos.uk/05/e2/05e2cb3c9935efda1ed5cd655de985e76d1527d01c6e70aa446a595bfe8c3c87.jpg)
 
 Game 1:  
  Jelger came out with turn two Orochi Leafcaller but missed his third land drop. Meanwhile Borut was calmly taking control of the table casting creature after creature.
@@ -921,7 +921,7 @@ He played Burr Grafter and used Earthshaker to sweep away most of Todorovic's ta
 
 He played Teller of Tales and Nezumi Ronin. Jelger shrugged and dropped Ryusei, the Falling Star. Borut dropped a Floating-Dream Zubera to bring his Spirit count up to two but that was not enough to win the game with Devouring Greed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b31.jpg)
+![](https://i.ormos.uk/0a/e7/0ae70a5437865d02214c4a51c1463e257605d811dd894f17d2b1d6734323c1c5.jpg)
 
 He used sacrificing just the Zubera to draw and extra card and drop his opponent to four while going up to six. His deck rewarded him with Consuming Vortex. He bounced the legend out of the way and attacked with the Kami.
 
@@ -943,13 +943,13 @@ Final result:
 *by Claudia Loroff*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b28.jpg)
+![](https://i.ormos.uk/e5/f4/e5f499859eb64c7938d92b52bc0366fefface2c4620c777ba0060cf4e45b5c63.jpg)
 
 Sasha legt die erste Kreatur, einen Humble Budoka. Fabio entgegnet dem mit einem Hearth Kami, der aber schnell durch einen Yamabushi's Flame getoetet wird. Beide Spieler bauen nun ihre Mana-Basis mit Kodama's Reach aus - Fabio hat dadurch schnell seine drei Farben rot, gruen und blau zur Vefuegung; Sasha spielt sogar vierfarbig - rot, gruen, blau und schwarz. Ausserdem legen beide ein paar kleinere Kreaturen - Sasha einen Kami of the Hunt, Fabio einen Brutal Deceiver. Sasha setzt Fabio unter Druck, doch auf 13 Leben kann er die Board-Situation stabilisieren. Sasha ist noch immer auf 20 Leben. Fabio ueberlegt und spielt dann Soul of Magma. Sasha ist dran, bedraengt Fabio weiter mit dem Kami of the Hunt und spielt einen Frostwielder hinterher. Fabio entsorgt den Hunt durch die Faehigkeit des Soul of Magma, indem er erst Kodama's Reach spielt und dann ein Feral Deceiver hinterherlegt. Sasha kann nichts nachlegen und den drei Kreaturen von Fabio steht nur der Frostwielder gegenueber. In Fabios Runde kann er den Deceiver immerhin mit einem Mystic Restrain ausser Gefecht setzen, doch Fabio greift weiter an und legt seinen blauen Drachen hinterher. Sasha hat dem nichts mehr entgegen zu setzen und gibt sich fuer dieses Spiel geschlagen .
 
 Im zweiten Spiel ist Sasha's erste Kreatur ein Sakura-Tribe Elder, den er aber schnell fuer ein Land opfert um seine wichtigsten Farben, rot, gruen und blau, auf dem Tisch zu haben. Fabio spielt einen gruenen Zubera, Sasha einen Kashi Tribe Reaver. Fabio baut nun ebenfalls seine Landbasis mit Kodama's Reach aus und hat alle noetigen Farben zur Verfuegung. Sasha greift an und bringt Fabio auf 17. Dann kommt auch bei ihm ein Kodama's Reach. Er hat nun 6 Laender auf dem Tisch, Fabio 5. Fabio geht in die Gegenoffensive und greift mit Zubera und einen Ronin Houndmaster an. Sasha ist wieder dran und legt eine Bedrohung: Sokenzan Bruiser - 3/3 mit Mountainwalk! Der Reaver greift sowieso immer fleissig an. Fabio ueberlegt, dann legt er ein Land, greift mit dem Ronin an und spielt einen Earthshaker hinterher. Eigentlich sieht es gut fuer ihn aus doch der schwarze Splash von Sasha macht sich bezahlt, denn er kann sofort mit einem Rend Spirit den Earthshaker toeten! Fabio blockt den Reaver mit seinem Zubera. Es kommen noch einige weitere Kreaturen ins Spiel, dabei der blaue Drache von Fabio wie auch einen zweiter Bruiser mit Mountainwalk von Sasha. Doch Shasha gewinnt das Damage-Race, denn mit seinen Kreaturen, darunter die beiden dicken Mountainwalker, und einen Consuming Vortex, der den so noetigen Blocker auf Fabios Seite temporaer aus dem Weg raeumt, gewinnt Sasha gegen Fabio im 2. Spiel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b29.jpg)
+![](https://i.ormos.uk/50/7c/507cf443464977b67f78b988368b985eb264ca9efb281f6e8ec707a97b05f87a.jpg)
 
 Im dritten Spiel muss Fabio einen Mulligan nehmen. Doch dann spielt er hinereinander zwei Kreaturen: Hearth Kami und Brutal Deceiver. Sasha schickt letzteren Fabio mit Consuming Vortex wieder auf die Hand um etwas Zeit zu gewinnen. Sasha hat durch Kodama's Reach in Runde drei alle 4 Farben auf dem Tisch. Doch Fabio macht weiter Druck mit dem Kami und dem erneut gespielten Brutal Deceiver. Er spielt einen Sakura-Tribe Elder hinterher. Ein Kashi-Tribe Reaver entsorgt Fabio mit direktem Schaden. Doch Sasha toetet mit einem Hanabi-Blast den Deceiver und Fabio hat Glueck, denn unter den sechs Karten waehlt er genau den Blast. Fabio greift weiter an. Sasha versucht nun Kontrolle durch einen Soratami Savant zu erlangen, doch inzwischen ist er auf 6 Leben. Dennoch greift er mit dem Savant an und spielt als Blocker einen Sakura-Tribe Elder hinterher. Fabio bleibt nichts anderes uebrig, als mit seinen beiden Kreaturen weiter anzugreifen, und Sasha blockt natuerlich mit dem Elder den Kami. Ein erbitterter Kampf um den Kami beginnt, denn Fabio versucht ihn mit +2/+2 zu retten, doch Sasha hat ausreichend Mana offen um dies mit seinem Savant zu countern. Sasha ist dran und startet seine Gegenoffensive mit einem Sokenzan Bruiser. Fabio, der nun kein Durchkommen mehr sieht, und den der Savant ungemein stoert, ofpert seinen Elder und sucht sich eine Insel heraus. Dann toetet er den Savant mit einem Hanabi Blast: Er kann auch die noetigen drei Mana mehr bezahlen, die Sasha durch den Savant von ihm verlangt. Fabio hat Glueck und kann den Blast behalten. Sasha bleibt gar nichts anderes uebrig und er greift fleissig mit dem Bruiser an. Fabio nutzt einen Time of Need um seinen blauen Drachen herauszusuchen. In der folgenden Runde legt er ihn auch gleich ins Spiel. Er selbst hat noch 10 Leben, Sasha nur noch 5. Sasha braucht nun dringend etwas, was ihm gegen den 5/5-Drachen hilft und ihm die Zeit verschafft, das Damage-Race doch noch zu gewinnen. Sasha spielt einen Callous Deceiver, doch um den Drachen damit blocken zu koennen muesste er ein Land aufdecken - er hat Pech, es ist eine Kreatur, und so gewinnt Fabio das Spiel.
 
@@ -962,7 +962,7 @@ Fabio Reinhardt gewinnt gegen Sasha Zorc mit 2:1
 *by Claudia Loroff*
 
   
-![Kroger](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b27.jpg)
+![Kroger](https://i.ormos.uk/5e/58/5e5825941c004ef44662df621a385a0e468014828a7ee434a56a217ca4999c59.jpg)
 
 David beginnt, doch Peer spielt die erste Kreatur, einen Kami of the Ancient Law. David legt nun einen Ronin Houndmaster und die Runde danach einen Kitsune Blademaster, Peer einen Kitsune Riftwalker und dann einen Kitsune Healer. Beide greifen sich gegenseitig an und bringen den anderen je auf 12 Leben. Nun kommt David's sehr effektiver Hanabi Blast und tötet Peer's Heiler. Er kann den Blast behalten - ein Konda's Hatamoto muss in den Friedhof. Immerhin erwischt Peer die eine Kreatur, denn Davis hat sich extra Länder auf der Hand aufgespart um seinen Blast möglichst oft einsetzen zu können. Peer legt Kitsune Blademaster hinterher. David ist dran und überlegt. Er entscheidet sich, Peer lieber nicht anzugreifen. Doch Peer schließt in seiner Runde den Blademaster von David mit einem Cage of Hands ein, greift mit seinem Blademaster an und bringt David auf 10. David stört sich an Peer's Riftwalker und versucht ihn mit dem Hanabi Blast zu entsorgen, doch Peer schützt ihn mit einem als Instant gespielten Indominable Will. Doch lange überlebt der Riftwalker nicht, denn er wird durch einen Yamabushi's Flame getötet und der Kami of the Ancient Law stirbt an dem Hanabi Blast. Peer macht weiter Druck und greift mit dem Blademaster an. Dann legt er Godo, Bandit Warlord, hinterher. David spielt wieder den Blast und tötet den Blademaster, doch dieses Mal hat er Pech und Peer erwischt von den sechs Karten in seiner Hand genau den Blast. Peer greif weiter an, doch bei drei Leben kann David die Boardsituation stabilisieren. Peer zieht allerdings einen seiner beiden Yamabushi's Flame und tötet David direkt.
 
@@ -979,7 +979,7 @@ Peer Kröger gewinnt gegen David Brucker mit 2:0.
 Game 1:  
  Ruel won the roll and decide to start. Both kept their hands. Rene played turn two Nezumi Graverobber followed by Kabuto Moth, and Ruel answered with turn three Kami of the Hunt.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b25.jpg)
+![](https://i.ormos.uk/90/c1/90c11c4e9d8d82cc4e6f9f615382c4a1766f02007efacd1e3e7d621384405d7c.jpg)
 
 On Antoin'es fourth turn he pumped his Kami with Kodama's Might and splice onto it Glacial Ray to kill the Kabuto Moth. Rene used the Nezumi Graverobber's ability to remove the Kodama's Might from Ruel's graveyard, and flipped his rat into a 4/2, attacking Ruel. Ruel put a Spirit into play "Burr Grafter" again pumping the Kami of the Hunt to a 3/3 and attack with it dropping Rene to nine life, and at the end of turn Rene gave his Nezumi Graverobber an "Indomitable Will". Rene drew Distress, and played it to look through Ruel's hand (Glaciar Ray; Mountain; Strength of Cedars and Humble Budoka). After thinking for a while Rene discarded the Strength of Cedars.
 
@@ -1004,7 +1004,7 @@ By then it was clear both players were stuck on four lands. Not that it seemed t
 
 Antoine: "Oh."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b26.jpg)
+![](https://i.ormos.uk/ce/90/ce90e9bcada0eb2d0d274d528c19c64635e79b464a8ecbeabf5562d8b5dd9737.jpg)
 
 The Frenchman seemed unable to find his fifth land, but that didn't stop him from attacking like a madman. At five life Rene Kraft blocked the Burr Grafter with Blood Speaker and Soilshaper with Painwracker Oni. Ruel had played a Arcane spell before attacking (Wear Away) so his creatures where pumped up.
 
@@ -1023,7 +1023,7 @@ Antoine Ruel 2-0 Rene Kraft
 Game 1:  
  Wiegersma's Black-White deck started things with Sensei Golden-Tail, Honden of Night's Reach and a Befoul on Firewielder. Quite good, as far as starts go. Dario was in trouble, especially with the Honden eating up his hand so early in the game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b23.jpg)
+![](https://i.ormos.uk/15/6b/156bffc38e1112deed0bddf1135109fb9ec5ac957f5fb61a63dd0ad8d35baa3c.jpg)
 
 He tried to fight back with Kami of Twisted Reflection and Soratami Rainshaper but he seemed in real trouble... until he played a legend. Kumano, Master Yamabushi. Jelger read it twice and didn't seem happy about it.
 
@@ -1044,7 +1044,7 @@ The Italian fell to nine but the Firewielders where completely destroying Jelger
 
 Finally the shamans cleared the Dutch side of the table and Soratami Savant (the Mana Leak guy) came in to give Jelger an extra problem. He stared at his four lands for a while before sending the turn back.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b24.jpg)
+![](https://i.ormos.uk/85/95/85955bbd2f4a2ed81e1b9b09251b0226dd4987df697e2df9b3fd325dfe433a1a.jpg)
 
 The Italian grasped control of the game and started making up for lost time. The Savant attacked, the Firewielders sniped and Soratami Mirror-Mage joined the team.
 
@@ -1065,7 +1065,7 @@ Final result:
 
 Pod 1 features some of the finest limited players in Europe, and so far they have proven their talent in the new Champions of Kamigawa set as well. The seating in this draft is as follows:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b21.jpg)
+![](https://i.ormos.uk/ac/53/ac5398f18e43d5df7235b22dae58f4e6dc1be70694bde80e6952b18f466ccf24.jpg)
 
 Seat 1: Patrick Lutz  
  Seat 2: Christian Knott  
@@ -1086,7 +1086,7 @@ Jelger Wiegersma already had the intention to draft white even before this draft
 
 During the middle part of this draft, there are no switches in color by any player, and overall there is a very high level of cooperation (which is quite usual at these high-level events). The cooperation between Dario, Jelger and Antoine couldn't be a lot better, but they are still having problems getting good cards. Especially Jelger, who's pile is full of Harsh Deceivers and Kamis of the Painted Road. Dario is doing quite a bit better with double Teller of Tales, Frostwielder (that he took over another Teller of Tales which was a little surprising), and a lot of Soratami flyers in different varieties. Antoine Ruel is doing just ok in the meantime. His deck has a great manacurve and quite a few combat tricks. His problem though, is that his creature set is very average with multiple Venerable Kumo's and Burr Grafters.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b22.jpg)
+![](https://i.ormos.uk/73/b2/73b245602dbb20cf43b121976e063f99751113a5c4e5b540e208fa4158f42ef6.jpg)
 
 In the end, Dario opens Kumano, Master Yamabushi, and he also passes Hideous Laughter to Jelger. Olivier receives the white Myojin pretty late, while Rudy gets a lot of good late picks (like multiple Order of the Sacred Bell's). Finally there is an Earthshaker, that I thought would be great for Antoine, but in the end Darion ends up with it.
 

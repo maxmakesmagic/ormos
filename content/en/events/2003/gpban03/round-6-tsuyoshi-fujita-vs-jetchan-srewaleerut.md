@@ -472,7 +472,7 @@ Fujita's deck has carried him to a 5-0 record so far. The key to the deck for hi
 
 At international events such as these there are some communication issues that need to be addressed to determine the heads and tails of the coins. Finally, Fujita won the flip and elected to play.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a965.jpg)
+![](https://i.ormos.uk/aa/59/aa59283ddafc57f73119b180b995d7196c39c08cb0f9c3b51e2cbe1e0b7d5202.jpg)
 
 Fujita made a dramatic performance of looking at each card and elected to keep. He opened with a Prospector but Jetchan drew first blood with Raging Goblin. A Sledder joined the party but there was no blocking the Rager. Goblin Warchief came down on turn three and Fujita attacked for four. 
 

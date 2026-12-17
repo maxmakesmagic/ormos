@@ -44,7 +44,7 @@ archive_source:
   sha256: 8177d4d615028ba37f37fc971e2611e6ee5083e7104cf06019dadcef212b238f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JPNAT01/326F.jpg)
+![](https://i.ormos.uk/69/75/697597a69099c8f7995f7fd383be70ac81ca028ac1bf1e86cb597b00d879daa3.jpg)
 
 全国的な知名度は余りないであろうこの二人。実は DCI センターの常連として知るひとぞ知る強豪プレイヤー同士なのだ。マネードラフトが盛んな DCI で毎日の様にドラフトに取り組む仲間が、奇しくもこの決勝で顔を合わせることとなったわけだ。今回はその舞台がリミテッドではなくスタンダードなだけに興味深い対決と言えるだろう。
 
@@ -56,7 +56,7 @@ render_recovery: []
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JPNAT01/332F.jpg)
+![](https://i.ormos.uk/b2/e1/b2e1dce9110c348b574fd1a3fec3f0150ccc9467b9c3f8e4c5c168d809cea57f.jpg)
 
 お互い 1 マリガンからのスタート。民守は後手ながらも《[Dark Ritual](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual)》、《[Plague Spitter](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Spitter)》の鬼回り。それに対し宇佐美はランドが 1 枚で止まってしまう。その隙に《[Duress](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)》で宇佐美は唯一の希望である《Recoil》までも落とされてしまう。
 

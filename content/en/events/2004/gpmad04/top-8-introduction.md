@@ -53,7 +53,7 @@ archive_source:
   sha256: eb33612c5a6efa1128a53161ab268de42f59cd5872eb90f6062a66ce1cbd4f47
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/gpmad04_top8.jpg) The grueling hours of competition are almost over as the largest Grand Prix in history heads towards the final match. It's been a long and difficult battle - where there were once 1353 players all hungry for victory now there are only eight determined players who are ready to test their mettle and claim their rightful title as Champion.
+![](https://i.ormos.uk/3a/81/3a8194eab9887a169657b3e8c97cc334c2d05212c8b13580264696d6b0059aff.jpg) The grueling hours of competition are almost over as the largest Grand Prix in history heads towards the final match. It's been a long and difficult battle - where there were once 1353 players all hungry for victory now there are only eight determined players who are ready to test their mettle and claim their rightful title as Champion.
 
 It's a chance to start clean for these top eight players as the decks that brought them success this far will have to be retired and their ultimate fate will depend on what this new draft will bring them. 
 

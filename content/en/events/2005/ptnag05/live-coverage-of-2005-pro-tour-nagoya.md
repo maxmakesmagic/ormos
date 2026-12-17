@@ -177,7 +177,7 @@ render_recovery:
 
 Hometown pro player Ryouma Shiozu's back was up against the wall. With a black-green drafter two seats ahead and two seats behind him, he had a hard time putting together a meaty army. A trio of Villainous Ogres and cheap spirits constituted his early drive, while Befouls, Rend Spirit, and Rend Flesh would hopefully clear the opposition. Winning this game would cement his hopes for playing Sunday. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/fm13.jpg"><br><i> Soh, left, and Shiozu had the Top 8 in their sights.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c8/b1/c8b14e8fc52df181e1079369b2706ea991c5ce1e12ab37ff17666355df563801.jpg"><br><i> Soh, left, and Shiozu had the Top 8 in their sights.</i></td></tr></tbody></table>
 
 While few Japanese pros know his name, Terry Soh has made an impact in Asian **Magic**. Coming off of a top 8 performance at Worlds, the Malaysian ranked third in Composite in Asia. Soh vacuumed up tons of removal with Cage of Hands, Reciprocate, and Rends of his own. Soh's army had a solid batch of fliers and a few early cheap blockers. With a solid soulshift curve, Soh felt confident in his chances.
 

@@ -65,7 +65,7 @@ render_recovery: []
 
 Ten years ago, when the core set reached *Classic Sixth Edition*, it marked an important point in **Magic** history. Finally, [Storm Cauldron](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Cauldron) was in the core set!
 
-![Storm Cauldron](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Storm+Cauldron)
+![Storm Cauldron](https://i.ormos.uk/df/e4/dfe4504f189f88c73b51b694a849f85d25e9b8017aa6ab58755c9ec9395514a9.jpg)
 
   
 

@@ -993,7 +993,7 @@ Standings
 
 Ishida took some early beats from Oks' [Silver Knight](https://web.archive.org/web/20210502063103/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Knight) before he slowed things down with his [Psychatog](https://web.archive.org/web/20210502063103/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog). Oks played a [Gilded Drake](https://web.archive.org/web/20210502063103/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Drake) to steal the Tog and got in seven more points on his next attack but Ishida had access to [Echoing Truth](https://web.archive.org/web/20210502063103/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth) and returned the Tog to its rightful owner. He was able to get it to lethal range in pretty short order.
 
-![Echoing Truth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Echoing+Truth)
+![Echoing Truth](https://i.ormos.uk/2b/2c/2b2ced89b7b2cf47fbd1d39a6af04e35f17a303703c66a4791c90b2e1d832db8.jpg)
 
 In the second game, Oks drew land where Ishida was drawing [Accumulated Knowledge](https://web.archive.org/web/20210502063103/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge)s. Ishida advanced to the semifinals taking the match two games to none.
 

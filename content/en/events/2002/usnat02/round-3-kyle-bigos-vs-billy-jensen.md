@@ -53,7 +53,7 @@ archive_source:
   sha256: 304a86d7c5093f3b4c72727aa6ce6a4d7bb8526b4d96aba3b8df85c69d935cc7
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a951.jpg)
+![](https://i.ormos.uk/44/8f/448f1ae6ce38c2234cf8fe43f1a6aeb2c6e8075d5e875dc8a01092e69abbc45e.jpg)
 
 Kyle Bigos is a part of US Nationals history. A member of the only US National team to not capture the World Championship crown, Bigos has since dropped out of the Magic spotlight. When Kyle made the team, his opponent for this round, Billy 'Baby Huey' Jensen was 'four feet tall and ninety-three pounds' In the ultimate evidence of the game's evolution, it's now the 6'7" Jensen who has to be considered the favorite in this match pitting old vs. new.
 
@@ -75,7 +75,7 @@ Bigos 1, Jensen 0
 
 Game 2 started with a first turn Birds of Paradise again for Bigos before a hard-cast Basking Rootwalla came into play on turn two. Jensen played lands without spells on his first three turns, but when Kyle tried to cast Wild Mongrel on turn three, Counterspell was waiting. Unfortunately for Jensen, so was Memory Lapse.
 
-![](http://www.wizards.com/sideboard/images/usnat02/a949.jpg)
+![](https://i.ormos.uk/5c/65/5c6545d76f4903b61df2f6f7d3ac59210b67bfd7182ee176598162d95d041e64.jpg)
 
 With Bigos tapped out, Jensen was able to take advantage, tapping four land for Possessed Aven, a powerhouse in the match up despite Jenson being a far cry from threshold. Kyle retaliated with Squirrel Nest, but Billy had the answer waiting in Recoil.
 

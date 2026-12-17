@@ -53,7 +53,7 @@ archive_source:
   sha256: bd0684f96746060f0875f661dafcbfd7723cff9ca2ef1a3421f59fdf9d0f1df3
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpbos03/a960.jpg)
+![](https://i.ormos.uk/b8/50/b850b950b7d8d576b400a3abfdc05f71765041fa37c16bee2c3e879588459fde.jpg)
 
 To the recollection of both players, Kastle and Vienneau have only played each other just *once*. That once was a whopping seven years ago during the Swiss rounds of Pro Tour Atlanta, where Kastle was the only person to defeat Vienneau during the Swiss rounds. Part of that was because Vienneau made mistakes a-plenty, probably giving Kastle the impression that Vienneau was a horrible player. The fact that both Kastle and Vienneau made the Top 8 playoffs of that Pro Tour has done nothing to change Kastle’s opinion, and Kastle still maintains that viewpoint even today.
 
@@ -71,7 +71,7 @@ The opening looked like a battle of monoblack against monored. Vienneau on the d
 
 *“Whew.”* – Matt Vienneau
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a961.jpg)
+![](https://i.ormos.uk/f5/66/f56624d87db132ba470ed33b8cd9c0b33eeb4f00337104d7887de1a6d2802fec.jpg)
 
 Goblin Clearcutter entered play on Kastle’s side, while Vienneau cycled a Krosan Tusker to fetch himself a fifth land. When Vienneau made an attempt at a second Beast, a Prowling Pangolin, Kastle Shocked the Wirewood Savage in response, denying Vienneau the draw, then lapsed deep into thought, debating what to do with the Pangolin. In the end, he decided to lose both his creatures to kill the 6/5 off.
 
@@ -94,7 +94,7 @@ Both players opened up with turn-two plays- Kastle with Battlefield Medic, Vienn
 
 Despite the fact that Kastle didn’t like this “go ahead stuff”, he too, resigned himself to those same two words. The board was locked. Neither player wanted to make a move for fear of what the other held in store. This style of “draw-go” went on for another few more turns, until Vienneau hit seven lands. Unfortunately for Kastle, Vienneau’s deck is a *little* bit more adept at using many lands, and Vienneau’s addition of Krosan Tusker demonstrated that painful fact. An Akroma’s Devoted from Kastle paled in comparison.
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a962.jpg)
+![](https://i.ormos.uk/82/4a/824a3f136b20b27ebdad5ff1a254cf100346fe76543acebd58ff4a985c534f1a.jpg)
 
 The Tusker entered the red zone. Vienneau still had five cards in hand and had seven mana available to him. Muttering the words, “This could get *real* ugly,” Kastle gave in, and triple blocked the incoming Tusker with his Blade Sliver, his Akroma’s Devoted, and his face-down creature. Sure enough, Vienneau was not without tricks. Cruel Revival removed the Blade Sliver before combat damage, and all six points of Tusker power went into the Akroma’s Devoted, to stop the Battlefield Medic from saving it. Kastle then added a Gustcloak Harrier to his side of the board. The Tusker attacked again.
 

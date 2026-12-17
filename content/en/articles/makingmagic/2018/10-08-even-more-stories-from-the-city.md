@@ -135,7 +135,7 @@ As I explained in my [preview column](/en/articles/makingmagic/2018/09-10-guild-
 
 # Narcomoeba
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narcomoeba)](https://web.archive.org/web/20181008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
+[![](https://i.ormos.uk/3a/e7/3ae7fc5fb7be1f509db982ba359694c8cd7d9a01f80a4e821f3b679927a16d56.jpg)](https://web.archive.org/web/20181008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
 
 During set design (and before that, in development), cards are often pulled from a set for various reasons and a "hole" is made in the file. There is a process we have called "hole filling" where we send out needs for various designs and have people from around the company design possible cards to fill those holes. Hole filling is usually very successful and has proven to be a great tool to create new cards to fill the needs of holes in the set. I say usually, because sometimes hole filling isn't able to make the necessary cards.
 

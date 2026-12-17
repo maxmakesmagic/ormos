@@ -108,7 +108,7 @@ Today we take a look at a few art descriptions of *Lorwyn* cards. But we're goin
 
 Card A | Card B | Card C | Card D | Card E
 
-![Nova Chaser](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nova+Chaser)
+![Nova Chaser](https://i.ormos.uk/31/8d/318d3d0f75dd207e4ca153cb039e4f07d9e215dc9f27eab9f9d9f3b9440fe4cc.jpg)
 
 ![Familiar's Ruse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Familiar%27s+Ruse)
 

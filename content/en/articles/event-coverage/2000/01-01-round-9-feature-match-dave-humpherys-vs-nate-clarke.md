@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Sigurd Eskeland* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/833.jpg)
+![](https://i.ormos.uk/dc/67/dc67ab26f470b08f1997d65a195d6ce386f114a4d76d58dbf20ace37a45ed84e.jpg)
 
 ## The Matchup
 
@@ -64,7 +64,7 @@ Dave won the roll and played first; both players kept their hands. The first two
 
 Before momentum could really swing to either side, Dave dropped a Swamp (now showing four colors) and smashed both Aggressor and one of three Mountains. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/834.jpg)
+![](https://i.ormos.uk/29/3d/293d5f96103c9c4a8e551ce141db62ff5742d8772a7c17fc3977c5123905bf7e.jpg)
 
 Nate dropped a Swamp and laid out a Nightscape Apprentice, Dave responded with a 4/2 Kavu Scout. Nate tried a Firescreamer, but before these creatures even really had a chance to form a stand-off, Dave cast Armadillo Cloak on his Scout and came rushing over to create a 23 - 13 life advantage. 
 
@@ -80,7 +80,7 @@ Nate chose to play first; both players kept their opening hands. Once again, a g
 
 The two creatures punished each other out of existence; and soon Dave had another creature with an Armadillo Cloak -- this time a Llanowar Knight, which spelled bad times for Nate's red-black deck. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/835.jpg)
+![](https://i.ormos.uk/5e/a5/5ea5c3261e3ac483920f4a7ce8ebe2d724849f924393b77e230cbf3835a4b4c0.jpg)
 
 Let's fast forward a bit to turn ten...wait, we're looking at blank tape, let's rewind back a bit to turn nine...nope, nothing there, how about turn eight? Turn seven? Ah, there's Nate, conceding after his draw step. If we keep the picture on and scan on rewind, we can watch the reverse resolution of the stack at the end of Dave's turn six: a Scorching Lava pegging the 6/6 Knight with two damage already on it, a Wax turning the 4/4 Knight into a 6/6, Dave casting that timely Wax, Nate hopefully casting the Lava on a combat-damaged creature...that's enough tape, right? 
 

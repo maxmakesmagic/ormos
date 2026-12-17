@@ -52,7 +52,7 @@ archive_source:
   sha256: 9c656eb97032081affd6e6596b500a18fc4ec4c51fb9cb315715617219a26ad4
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/sideboard/images/ptyok07/top8_levy.jpg)
+![](https://i.ormos.uk/e8/ca/e8caf83958ae73e30547f4688bae168af341bb0bf07a612b5eaabdb46a943c76.jpg)
 
 ### 
 
@@ -109,7 +109,7 @@ Avoid Wall of Roots if possible.
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptyok07/top8_thaler.jpg)Sebastian Thaler
+### ![](https://i.ormos.uk/82/4d/824df674089a6e3d7324526206338b4eeac8de2b82759137e98a7483bde6f4a8.jpg)Sebastian Thaler
 
   
 **Age:** 20  
@@ -162,7 +162,7 @@ Avoid Wall of Roots if possible.
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptyok07/top8_carvalho.jpg)Paulo Carvalho
+### ![](https://i.ormos.uk/25/d2/25d21ae4ab22741fc0323a233f1e62b40ab92f44dbcbe83c0be4a9c3346bbda5.jpg)Paulo Carvalho
 
   
 **Age:** 20  
@@ -216,7 +216,7 @@ Avoid Wall of Roots if possible.
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptyok07/top8_wafotapa.jpg)Guillaume Wafo-Tapa
+### ![](https://i.ormos.uk/25/81/258178eedfe8ec8e3e7318780ca769fe0eb7a36548a1435369bbcc3a5a1cf8d2.jpg)Guillaume Wafo-Tapa
 
   
 **Age:** 25  
@@ -264,7 +264,7 @@ Avoid Wall of Roots if possible.
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptyok07/top8_mitamura.jpg)Kazuya Mitamura
+### ![](https://i.ormos.uk/fb/02/fb0227c2020c0463ec3907e3c36fe6d3d03a64371a8779df95b5495875d27606.jpg)Kazuya Mitamura
 
 **Age:** 26  
 **Hometown:** Chiba
@@ -313,7 +313,7 @@ Avoid Wall of Roots if possible.
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptyok07/top8_saito.jpg)Tomoharu Saito
+### ![](https://i.ormos.uk/cd/a1/cda1d7db36bb5bd80a91cc35209d8aba9c6f1055842fda2458f05066982fb243.jpg)Tomoharu Saito
 
   
 **Age:** 23  
@@ -361,7 +361,7 @@ Avoid Wall of Roots if possible.
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptyok07/top8_herberholz.jpg)Mark Herberholz
+### ![](https://i.ormos.uk/c0/93/c0930e33e42016a850965b22debb32d8740a8b68f067bcf3b510cf3777d1b307.jpg)Mark Herberholz
 
   
 **Age:** 23  
@@ -414,7 +414,7 @@ Practice with it a lot - it's very hard to play.
 
 * * *
 
-### ![](http://media.wizards.com/legacy/sideboard/images/ptyok07/top8_oiso.jpg)Masashi Oiso
+### ![](https://i.ormos.uk/0d/f6/0df69534d718cdaca1db9119d7992b443ecaaaa79c0357ba912a8c1419f50890.jpg)Masashi Oiso
 
   
 **Age:** 23  

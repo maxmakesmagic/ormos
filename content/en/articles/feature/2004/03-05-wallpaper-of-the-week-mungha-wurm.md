@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Greg Staples's **[Mungha Wurm](https://web.archive.org/web/20040305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mungha+Wurm)** from *Prophecy*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_517_pic1_en.jpg)
+![](https://i.ormos.uk/65/b9/65b90123659114b54bf4898073dc2101c09701232f940b7f30092f099af0678b.jpg)
 
 [1280x960 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MunghaWurm_1280x960.jpg)  
 [1024x768 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MunghaWurm_1024x768.jpg)  

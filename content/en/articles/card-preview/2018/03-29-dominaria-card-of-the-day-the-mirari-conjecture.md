@@ -76,7 +76,7 @@ But the Mirari itself has a track record of being great in tournaments—and als
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari)](https://web.archive.org/web/20180329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari%27s+Wake)](https://web.archive.org/web/20180329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake)
+[![](https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg)](https://web.archive.org/web/20180329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake)
 
 The Mirari Conjecture is a bit of a different take on the story of the Mirari. Instead of detailing what the Mirari was, it shows how modern-day Tolarians (we're now comfortably past 4500 AR, when the Great Mending took place) are studying and tracking the effects of the Mirari. The way the art description puts it is "Imagine trying to reverse-engineer a nuclear bomb from a fallout map—except they're having some success with it."
 

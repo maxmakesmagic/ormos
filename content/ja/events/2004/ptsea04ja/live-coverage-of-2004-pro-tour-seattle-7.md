@@ -59,7 +59,7 @@ render_recovery: []
 
 ### Phoenix Foundation　–ドイツ
 
-![](https://www.wizards.com/sideboard/images/ptsea04/jafeat2_1.jpg)
+![](https://i.ormos.uk/2a/36/2a360923322d61c6c02070c12a877e17e3623aabe0b03a552a0d77f3545afe77.jpg)
 
 **(Dirk Baberowski, Kai Budde, Marco Blume)** 
 
@@ -90,7 +90,7 @@ render_recovery: []
 
 ### The Brockafellers　-アメリカ
 
-![](https://www.wizards.com/sideboard/images/ptsea04/jafeat2_2.jpg)
+![](https://i.ormos.uk/bf/f6/bff67a9d44fc609a7ddbc5d9294885be0a06eb0bce0d7fd5314904532c4cb8cc.jpg)
 
 **（Brock Parker, William Jensen, Matt Linde）** 
 
@@ -106,7 +106,7 @@ BDMなどに言わせると、「David Williamsがポーカーの世界選手権
 
 ### Team Burkas　–多国籍軍
 
-![](https://www.wizards.com/sideboard/images/ptsea04/jafeat2_3.jpg)
+![](https://i.ormos.uk/4b/f8/4bf8f8a15ef766f0d52c6ead214aa5ff23301c8a0410e42a44cdd3b14fe7bea8.jpg)
 
  **(Nicolai Herzog, Tuomo Nieminen, Anton Jonsson)** 
 
@@ -118,7 +118,7 @@ BDMなどに言わせると、「David Williamsがポーカーの世界選手権
 
 ### Original Slackers –ノルウェー
 
-![](https://www.wizards.com/sideboard/images/ptsea04/jafeat2_4.jpg)
+![](https://i.ormos.uk/fa/4b/fa4b9d427165cc5ed0f80938c26a2e4eadf1e2535a6585f26b54bf294682dd7d.jpg)
 
 **(Lovre Crnobori, Jake Smith, Rickard Osterberg)** 
 
@@ -128,7 +128,7 @@ BDMなどに言わせると、「David Williamsがポーカーの世界選手権
 
 ### www.shop-fireball.com2
 
-![](https://www.wizards.com/sideboard/images/ptsea04/jafeat1_4.jpg)
+![](https://i.ormos.uk/65/e7/65e789497dbf0d0703e96c37f04a779fe1da6f784dc07545bfa76f35774485d2.jpg)
 
 **（池田剛、石田格、岡本尋）** 
 
@@ -142,7 +142,7 @@ BDMなどに言わせると、「David Williamsがポーカーの世界選手権
 
 ### T.O.L. = N.oka
 
-![](https://www.wizards.com/sideboard/images/ptsea04/jafeat1_3.jpg)
+![](https://i.ormos.uk/5b/09/5b0908060714e672b0e7703caab05354506a3b9d01b541aa8825d3a30910abb0.jpg)
 
 **（藤田剛史、藤田修、森田雅彦）** 
 
@@ -152,7 +152,7 @@ BDMなどに言わせると、「David Williamsがポーカーの世界選手権
 
 ### Tomtom.com
 
-![](https://www.wizards.com/sideboard/images/ptsea04/jafeat1_6.jpg)
+![](https://i.ormos.uk/d1/e4/d1e4f40f76dd480096e4146c07e18f03c58be4879531d3e198f75879d3c11caf.jpg)
 
 **（鍛冶友浩、横須賀智裕、小室修）** 
 
@@ -164,7 +164,7 @@ BDMなどに言わせると、「David Williamsがポーカーの世界選手権
 
 ### Ready Go !!
 
-![](https://www.wizards.com/sideboard/images/ptsea04/jafeat1_5.jpg)
+![](https://i.ormos.uk/b9/57/b957066a2877decf28cdc0a30f1017c537af9dd9100b19a8b90877171fe50962.jpg)
 
 **（大礒正嗣、森勝洋、大澤拓也）** 
 

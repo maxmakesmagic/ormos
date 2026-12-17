@@ -147,7 +147,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a836.jpg)　Darwin は先手を選び、 2 ターン目に《強制/Compulsion》をセット。  
+![](https://i.ormos.uk/61/ea/61ea783fc3c262fe17a586479c07f014b5c061af3fb8740d50d58fe28b9722bd.jpg)　Darwin は先手を選び、 2 ターン目に《強制/Compulsion》をセット。  
  　返す Robert は、《ナントゥーコの影/Nantuko Shade》を出し、パンプしながら攻撃を始める。  
  　とりあえず 5 点を通し、次のターンに更にパンプアップして攻撃するが、これは《霊気の噴出/AEther Burst》でバウンスされるが、 Robert は《ナントゥーコの影》を再キャストし、更にもう一枚《ナントゥーコの影》を追加で場に送る。  
  　そして Robert の場には 2 枚の《陰謀団の貴重品室/Cabal Coffers》が並びだし、生命の危険を感じながら、Darwin がドローを続けるが、なかなかに有効なカードを引いてこず、ただ土地を並べる事しか出来ない。  

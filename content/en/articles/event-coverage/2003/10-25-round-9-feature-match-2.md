@@ -44,7 +44,7 @@ archive_source:
   sha256: e3c7d08958a3c7d3aa2e38366aaf6fcf09bcf281925fa296b8f9b3e690193ef8
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/919.jpg)
+![](https://i.ormos.uk/8b/d8/8bd8875a0335c4bd9aef8ad10fa4f0d8da7a0fdb040a65cd52978fc85e4bdead.jpg)
 
 Both Amiel and Daniel are unbeaten today and the winner of the match will have a lot less problems on day 2, that's for sure. Daniel has amateur status, probably for the last time in his life after this weekend and Amiel is what they call a money finisher and always makes his top-16 or 32 here and there. Quite a lot of spectators are joining me to watch this game and Amiel gets to demonstrate that he actually masters some dutch sentences: "Jouw kont is niet te breed.", is a well meant compliment for this writer and we are all looking forward to the end of this round for more than 1 reason. Will we end the 9th round before midnight ?
 
@@ -56,7 +56,7 @@ Sphere and [Bonesplitter](https://web.archive.org/web/20031025000000/http://gath
 
 Although Amiel began the game, Daniel got to resolve the first real creature of the match; [Neurok Familiar](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Familiar). 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/921.jpg)
+![](https://i.ormos.uk/68/2e/682ebd00f598b139b5191ce0d18eec8333576cecb649b90264c3262284d42c36.jpg)
 
 Amiel could only build a [Silver Myr](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr).
 
@@ -82,7 +82,7 @@ Amiel chose for Daniel to begin and both players got to keep their hands.
 
 Yotian Soldier joined Daniels team and Amiel thought that was a great plan. So the plan to build a Yotian too is made quickly.
 
-![Yotian Soldier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yotian+Soldier)
+![Yotian Soldier](https://i.ormos.uk/11/c2/11c2e338830066fcf82bdc542a4b5c7e8a911879ae1288131b1b36074fcdce7a.jpg)
 
 [Atog](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog) traded in combat with [Alpha Myr](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Myr) in Amiels attack. But that only got the [Yotian Soldier](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) on Daniels side angry. He decided to pick up the [Bonesplitter](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) and a freshly cast [Leonin Scimitar](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Scimitar). When the dust of combat settled, Amiel was at 12 again and things were looking good for Daniel once more.
 
@@ -98,13 +98,13 @@ Daniel 1 - Amiel 1
 
 ### Game 3
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/920.jpg)
+![](https://i.ormos.uk/4d/e3/4de31fdb1412b7bec97da9619d40f207c0145f502abfe8aefa5e9cd66bff471e.jpg)
 
 Daniel got to play first and added a Scimitar to the empty board. [Spikeshot Goblin](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) in combination with the Scimitar provided Amiel with a threath on turn 3. An early [Silver Myr](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr) died, but Amiel replaced it with an [Iron Myr](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr). While Daniel added another [Spikeshot Goblin](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin), Amiel could only make a [Neurok Spy](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy). 
 
 Not too much later, the board on Amiels side was empty and Daniel had 2 active Goblins and 2 pieces of equipment: [Leonin Scimitar](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Scimitar) and [Bonesplitter](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter). [Alpha Myr](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Myr) got to help the Goblins, but the Goblins seemed to be doing fine for themselves.
 
-![Scythe of the Wretched](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scythe+of+the+Wretched)
+![Scythe of the Wretched](https://i.ormos.uk/ae/21/ae21f78569a308f5cb8f9d040fb48f5ed8fd06ced48e7de39c9de79e7b6679df.jpg)
 
 Every Myr on Amiels side of the table got burned and once every while Goblins aimed their shots at Amiel.
 

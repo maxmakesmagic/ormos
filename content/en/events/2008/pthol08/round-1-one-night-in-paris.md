@@ -681,7 +681,7 @@ Turn five brought an ImperiousPerfect for Huber, which served the dual purpose o
 
 Huber decided to take it a little slow, and opted to merely send his Perfect and a Mutavault at Yasooka. The Japanese player used Cryptic Command to bounce the Perfect and draw a card, which shrunk the damage he would take down to 2. Huber replaced his Perfect with a Chameleon Colossus and passed the turn back.
 
-![](http://www.wizards.com/sideboard/images/pthol08/Feature1.jpg)
+![](https://i.ormos.uk/64/34/64346e05d6a9a568c297f86e0f1bc9d841cb44fd6992e0b080c9b462dfb2d37d.jpg)
 
   
 

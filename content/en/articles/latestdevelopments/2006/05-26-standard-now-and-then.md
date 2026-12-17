@@ -215,7 +215,7 @@ Internally, our version of the deck was very good, winning a couple small tourna
 
 What's going on with that decklist:
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af120_picmain_en.jpg)  
+![](https://i.ormos.uk/cd/9e/cd9ee9bc3219a04343b9dd5e69b5ef0711d92ebbb540788f7912c2a405dabc4e.jpg)  
 *Some call her....Trent.*
 
 1.   “Wilt-Free Zone” refers to the fact that this is an Orzhov deck without [Mortify](https://web.archive.org/web/20060526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify). The playtest names of [Putrefy](https://web.archive.org/web/20060526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) and [Mortify](https://web.archive.org/web/20060526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify) were “Wither” and “Wilt” respectively, and this deck oddly didn't pack the latter. I believe my earlier attempts at this deck had Wilts instead of Jittes, as I figured I could handle opposing Jittes with all my sacrifice outlets. I ended up relenting and playing Jittes anyway. It's interesting to note that the real-world version of Ghost Husk played Mortifies but no Jittes.
@@ -516,7 +516,7 @@ What's going on with that decklist:
 </div>
 </section>
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dovescape)](https://web.archive.org/web/20060526000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovescape)
+[![](https://i.ormos.uk/41/55/415541bfa2f5bc4e66ac441565d27c39c1e170e8a490a6be2177c53d2f1ff76b.jpg)](https://web.archive.org/web/20060526000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovescape)
 
 I love Nick's deck. Nick had a keen eye for Constructed back when we'd play against each other in tournaments around Pittsburgh (*Tempest* / *Urza's Saga* days), but in recent years he's shifted his attention almost totally to Limited play. So I don't know if he's the inventor of this wacky masterpiece, but it wouldn't surprise me if he was.
 

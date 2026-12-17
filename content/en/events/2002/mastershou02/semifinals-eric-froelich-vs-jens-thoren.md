@@ -271,7 +271,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/pthou02/a929.jpg)
+![](https://i.ormos.uk/a6/2c/a62c474037805c25a56bd297f5d21282ace722c1f00b9aa2a6b1c0250f0f9d58.jpg)
 
 Eric: "There has never been a quote attributed to me in coverage that was actually something I said."
 
@@ -315,7 +315,7 @@ The warrior drew first blood and Eric played his third Forest.
 
 Eric: "If you ask me if I kept a no-Mountain hand I'm gonna get mad!"
 
-![](http://www.wizards.com/sideboard/images/pthou02/a933.jpg)
+![](https://i.ormos.uk/22/4a/224a58c40dae30240306ddb64cb92b4477a448eebc156587dbcefb0b152c2c9f.jpg)
 
 Jens swung in with Taskmaster but did not pump it and played a face down guy. Eric Tuskered for his Mountain EOT. All it did was make a 2/2 Heedless one that went to 1/1 on Jens's next turn when he Swatted the elf warrior and swung in for three.
 

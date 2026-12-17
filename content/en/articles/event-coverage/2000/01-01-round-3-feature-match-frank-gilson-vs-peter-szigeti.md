@@ -51,17 +51,17 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/116fm3gilszi.jpg)
+![](https://i.ormos.uk/eb/3b/eb3bd900a4534501085aae7a8b39fd3a7abbab343ebe4163995443b4ddd2a929.jpg)
 
 I've used the intro "New School versus Old School" on a couple occasions, but I'm not sure it's ever been more appropriate. Frank Gilson was a member of the first real magic team - the Pacific Coast Legends - and a regular during the early days of the Pro Tour (and before). Now Gilson works for Blizzard, **Magic** is just a diversion instead of a lifestyle, and he spends his days working on Warcraft 3. (Before the round started he promised beta CDs to both his opponent and this Sideboard reporter.) On the other hand "ptr," as Szigeti is known to his irc buddies, is the loud guy with the shaved head that has begun putting up articles on the internet that are either hilarious or insulting, depending on your point of view. His tournament results have started to gain him some attention too.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/115fm3szigeti.jpg)
+![](https://i.ormos.uk/ae/30/ae30f9af9af110d042e95632b1b175a6dd6f986875422f4ffc21be0293b237fc.jpg)
 
 Szigeti was running a Tinker deck with Winter Orbs. Multiple people came up to me before the weekend explaining that the environment has come around to a point where Winter Orb is good again and that's one issue I'll be keeping my eye on this weekend. Gilson was running a control deck with Finkels, Deeds, Call of the Herd, and a bunch of permission.
 
 Gilson was very stoical as he took three mulligans before the first game. "A couple of years ago I would probably have been pissed, but now I'm just happy to see my name still in lights." Szigeti played Grim Monolith and Ancient Tombs, which allowed him to hard-cast a turn 3 Phyrexian Colossus! On his next turn Szigeti Tinkered out a Voltaic Key, dropped a Winter Orb, and watched Gilson concede.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/114fm3Gilson.jpg)
+![](https://i.ormos.uk/29/d1/29d16c1aa74c2c14315bf9f78f61abb49d98e3715c2447ec746e6f8ac13fd5e8.jpg)
 
 Gilson had a much better draw for game 2, but it was hard to decide whether to Duress Grim Monolith or Tinker. He took the Monolith (which would have been nuts with Voltaic Key also in Szigeti's hand) and then tapped out for a turn 3 Pernicious Deed, inviting Szigeti to play Tinker. Szigeti just stared at the board and wondered aloud "What in god's name are you playing, anyway?" Szigeti didn't get to see much of it in game 1. Szigeti decided he just had to know so he Tinkered out his favorite sideboard technology: Jester's Cap. Two Spiritmongers and a Deed left the game, Szigeti got his information, but now his Tinker was gone and that Pernicious Deed could wipe out all his artifacts whenever Gilson decided to pull the trigger. Gilson dropped a (regenerating) Spiritmonger and Szigeti tried to hold it of with Phyrexian Processor. With Deed in play Szigeti knew he was in trouble and he soon conceded rather than forcing Gilson to go through the motions.
 

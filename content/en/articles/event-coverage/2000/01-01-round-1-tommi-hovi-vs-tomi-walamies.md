@@ -44,7 +44,7 @@ archive_source:
   sha256: 6136cd31eb9f712d4ac8e2ce1add3bd0b7123ac5fb6b40df98c5c312949484e1
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/991.jpg)*Tommi Hovi vs. Tomi Walamies*
+![](https://i.ormos.uk/eb/40/eb4032cc161d0372fddfc332e2a6200156f4d859974be01ce75dec86194e69b6.jpg)*Tommi Hovi vs. Tomi Walamies*
 
 Round one Feature Matches don't have the drama of later matches that decide Top 8 spots, but some of them tell a story all their own. In this case, the story was very simple: the current Finnish National Champion played against the best player in the history of Finland. Hovi is well-known as the first player to ever win two Pro Tours, and in this first round Feature Match, he played against his own country's National Champion. What's interesting about this matchup is that both players are running nearly identical decks, yet they playtested with separate groups. Both decks are black-blue-white Nether-Go, with the usual assortment of countermagic, Probe, Fact or Fiction and Vindicate. An interesting development is that both players are running Gerrard's Verdict as well for additional card advantage. This spell is certainly very powerful, but has not been seen in Standard permission decks yet.
 
@@ -68,7 +68,7 @@ Hovi played Fact or Fiction, and Walamies responded with his own. This Fact or F
 
 Duress was played by Walamies on his next turn. He saw three Counterspells, Fact or Fiction, Gerrard's Verdict, Duress and Nether Spirit. After some thought, Walamies forced Hovi to lose Fact or Fiction. Nether Spirit came into play on Hovi's turn, and started to go to work. A second Nether Spirit showed up in Hovi's graveyard, giving Walamies the green light to stop Hovi's win condition. He played Vindicate on the Spirit in play, which resulted in a massive counterwar that Walamies won. However, this left his resources depleted, and Hovi was able to take full advantage of the situation with an explosive turn, using Duress and Gerrard's Verdict to strip Walamies's hand.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/993.jpg)*Tomi Walamies*
+![](https://i.ormos.uk/b3/45/b345d9fe07c7533b4ba7ab950ae097b3a1f17afbb80f3bb41b2414488843a4d2.jpg)*Tomi Walamies*
 
 This gave Hovi even more room to work with, and following Probes and Verdicts resolved with ease. The missing piece of the puzzle? With two Nether Spirits in the graveyard, Hovi still needed a way to win the game. He had full control, but it wouldn't mean anything without some sort of win condition. One of Hovi's Probes resulted in him discarding Disrupt, which got a small laugh out of both players. Walamies turned to me and said, "He always plays one Disrupt in any blue deck he plays."
 

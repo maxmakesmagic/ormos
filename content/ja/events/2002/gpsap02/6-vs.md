@@ -389,7 +389,7 @@ render_recovery:
   - Sickening Dream
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a976.jpg">&#10;        <i>「レミィのお兄さん」こと藤田憲一</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/78/45/7845d780e2eb0508959e74e1afc16e8fb5c10b9aada4dfcf8258ecf237f997ca.jpg">&#10;        <i>「レミィのお兄さん」こと藤田憲一</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　崖っぷちの 1 敗 1 分けライン。  
  　ここでサイドボードのレポーターとしてもお馴染みの二人が対峙することとなった。
@@ -418,7 +418,7 @@ render_recovery:
 
 　しかし、《強制/Compulsion》でのサイクリングによって 4 マナを整えた平林は一気に戦線を構築しはじめた。《幻影の遊牧の民/Phantom Nomad》を 2 枚並べ、《金切るときの声/Battle Screech》によって都合 4 体の 1/1 フライヤーを調達してみせる。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a975.jpg">&#10;        <i>《熊人間/Werebear》を捨てて初日落ちとなってしまった平林和哉)</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/20/59/2059fe28d127ca92b5dfada58b5154fed0f5086b7c232b5d599a509eada58133.jpg">&#10;        <i>《熊人間/Werebear》を捨てて初日落ちとなってしまった平林和哉)</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　藤田もここで《汚れた契約/Tainted Pact》から《ナントゥーコの影/Nantuko Shade》を調達し、これをハンドにキープ。もちろん《もぎとり/Mutilate》で場を一掃したいからである。《魔性の教示者/Diabolic Tutor》から《陰謀団式療法/Cabal Therapy》を用意し、これで反撃の刃となる平林の《打開/Breakthrough》をディスカードさせた。
 

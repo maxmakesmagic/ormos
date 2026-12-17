@@ -62,7 +62,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/reid-duke_portrait_2013.jpg)
+![](https://i.ormos.uk/ae/0a/ae0ad87f75a1f90caa7803ef661f01423d1b46ab66ee17328f47bf9c8e8ee5b4.jpg)
 
 ### Reid Duke
 
@@ -151,7 +151,7 @@ It should be no surprise that Duke is widely regarded as one of the nicest, most
  I thought there weren't going to be any strategy questions in this interview!
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/shahar-shenhar_portrait_2013.jpg)
+![](https://i.ormos.uk/25/e9/25e98f96f4507787e2aba8bb6bedab0fa3f25fa8e4a90b5f67a8a998680ae57c.jpg)
 
 ### Shahar Shenhar
 
@@ -237,7 +237,7 @@ This diligence has paid off though, as recently as Grand Prix Houston, where She
  Always rock, not close!
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/ben-stark_portrait_2013.jpg)
+![](https://i.ormos.uk/93/1a/931a8e253885e841f67c79d5aec399a369046aa224e43e00909c13c135497fcc.jpg)
 
 ### Ben Stark
 
@@ -331,7 +331,7 @@ Currently a member of incredibly powerful Team Channelfireball, Stark has seen h
  Paper. Scissors is going too deep.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/josh-utter-leyton_portrait_2013.jpg)
+![](https://i.ormos.uk/62/27/6227557bf6352709a51462f6d91047872f940bb54c9f9055f9160b232cfd3f25.jpg)
 
 ### Josh Utter-Leyton
 

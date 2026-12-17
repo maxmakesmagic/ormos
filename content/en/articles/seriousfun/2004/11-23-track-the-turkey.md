@@ -88,7 +88,7 @@ render_recovery:
 ---
 ## An alternative format for Thanksgiving Week
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa151_picMain_en.jpg)
+![](https://i.ormos.uk/5b/b1/5bb1e235050af0e0e3af7fa94fdb1dc1df7b8703dee630d7c8484204687c0d4c.jpg)
 
 In America and a few other places around the world this week, it's Thanksgiving. The rest of you will just have to hang tight. Put this sucker in a time capsule and read it in May, or February, or Schnauzenember, or whatever month your particular corner of the globe celebrates good times and fine family.
 
@@ -98,7 +98,7 @@ She also had – and this is very important – her own car. So unlike many stud
 
 Those of you who've experienced rural life have probably seen a turkey farm. Well, I had never seen one before. (Don’t snicker, you born-and-bred country folk. I'll bet many of you have never experienced real lobster off the boat!) Most consist of a long aluminum shed, with open-fence sides so the turkeys get air circulation and (more importantly) people driving by can see the turkeys. What tickled me about turkey farms was the way the turkeys tend to stay pretty still – at least while we were driving by. When the sun was just right, their poultry silhouettes seemed almost regal, as if they were waiting in silent vigil for something incredible to happen.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa151_pic1_en.jpg)
+![](https://i.ormos.uk/67/2e/672e41511c0e4e3b76ae8811e725fd4990931a7c8bc3acc0e95464ad427ef064.jpg)
 
 During September and October, whenever we'd whip by the turkey farm on County Road 19 between Northfield and Cannon Falls (two mighty Minnesotan metropoles), I'd poke my head out the passenger window and shout hello to the turkeys. (Yes, Ward 1 in Hastings is very, *very* proud to have me as their representative on the City Council, I'm sure.) This became a bit of a ritual for us.
 
@@ -143,7 +143,7 @@ A couple of strategic notes:
 
 *It's better to be the turkey early rather than late.* Of course, this is true in the real world, too. Although nothing prevents players from naming you a turkey again later in the game, don't feel bad if you start off as one. In fact, it's probably an advantage. So no whining if you're a turkey in Spring.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa151_pic2_en.jpg)
+![](https://i.ormos.uk/cd/d4/cdd471882692c5309482258e9178f30bc08f9d83d274b63d2b681ae2b05b4230.jpg)
 
 *Untargetable creatures and artifacts will be hot.* If your group respects my suggestions and minimizes board sweepers, not much is going to kill [Leonin Abunas](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Abunas) equipped with [Lightning Greaves](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves). [Multani, Maro-Sorcerer](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Multani%2C+Maro-Sorcerer) will also be quite good dropped for free on turn one. (Of course, if *everyone* thinks Multani is swell, the new legend rule might see some action before too long. So be creative!)
 

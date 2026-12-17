@@ -997,7 +997,7 @@ Grand Prix San Diego winner Shahar Shenhar is facing down Aaron Estrin, one of t
 
 Shenhar led off with [Delver of Secrets](https://web.archive.org/web/20220525144133/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets), while Estrin began with [Noble Hierarch](https://web.archive.org/web/20220525144133/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch). The [Delver of Secrets](https://web.archive.org/web/20220525144133/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delver%2Bof%2BSecrets) transformed as Shenhar revealed [Remand](https://web.archive.org/web/20220525144133/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), allowing him to put his opponent on a dangerous and early clock. [Remand](https://web.archive.org/web/20220525144133/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) hit [Wall of Roots](https://web.archive.org/web/20220525144133/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots), and the [Delver of Secrets](https://web.archive.org/web/20220525144133/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delver%2Bof%2BSecrets) continued to crack in. [Geist of Saint Traft](https://web.archive.org/web/20220525144133/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) gave Shenhar some serious muscle, and Estrin would need to set up his combo fast if he wanted to survive.
 
-![Lightning Helix](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)
+![Lightning Helix](https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg)
 
 [Wall of Roots](https://web.archive.org/web/20220525144133/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) followed by [Kitchen Finks](https://web.archive.org/web/20220525144133/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) would be a start, but Shenhar was lying in wait with two [Lightning Helix](https://web.archive.org/web/20220525144133/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)es on top of his deck (which he left there via [Serum Visions](https://web.archive.org/web/20220525144133/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)). [Path to Exile](https://web.archive.org/web/20220525144133/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) disposed of [Kitchen Finks](https://web.archive.org/web/20220525144133/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) and suddenly Estrin was in threat of dying in a matter of one more turn as Shenhar's team was sent in.
 
@@ -1349,7 +1349,7 @@ Though only Caleb Estrada made it to the Top 8 piloting the list, [Karn Liberate
 
  
 
-![Lightning Helix](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)
+![Lightning Helix](https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg)
 
  
 

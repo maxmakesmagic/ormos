@@ -271,7 +271,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptgen07/fm15_crowd.jpg"><br><i>A huge crowd gathered around the feature match pit.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6f/3a/6f3a6655997bf9ad4a5b192956f489b61f9ec2e0d523b3e07fc7ecfee08d8ffe.jpg"><br><i>A huge crowd gathered around the feature match pit.</i></td></tr></tbody></table>
 
 Going into the final round, there were still many players playing for Top 8. Kenji Tsumura wasn't playing for his Top 8 though. That spot was assured. He was playing against Sebastian Thaler specifically to improve the chances of his friends and countrymen Tomohiro Saito and Katsuhiro Mori, who with the right results could both potentially make it into the Top 8. The tension was heightened by Mori and Saito being only a few feet away at another feature match table.
 
@@ -309,7 +309,7 @@ Tsumura 1, Thaler 1
 
 ### Game 3
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptgen07/fm15_thalertsumura.jpg"><br><i>Kenji showed no remorse until after the match was over.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f3/4d/f34de7dc0d5f506fb77738cb6ab3b6c3634098e479cbac064ca6467a7674d676.jpg"><br><i>Kenji showed no remorse until after the match was over.</i></td></tr></tbody></table>
 
 For the deciding game, both players had a mulligan, but it was Kenji who seemed most immediately to draw out of it. While Thaler had a turn-two suspended Riftwing Cloudskate, he didn't have another land to go with his turn-three suspended Veiled Oddity. 
 

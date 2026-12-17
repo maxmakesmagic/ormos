@@ -57,7 +57,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-<table><tbody><tr><td><hr><img src="http://media.wizards.com/images/magic/tcg/products/bng/EN_BNG_4C.jpg"><ul>March 1-2, 2014</ul><b>INFORMATION AND LOCATIONS</b><br><a href="https://web.archive.org/web/20090506000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts"><b>Worldwide Fact Sheet </b></a><br><div><div><img src="http://archive.wizards.com/mtg/images/widgets/storelocator/bng.png"><p>Find a Game Day Near You!</p></div><img src="http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png"></div><hr></td></tr></tbody></table>
+<table><tbody><tr><td><hr><img src="http://media.wizards.com/images/magic/tcg/products/bng/EN_BNG_4C.jpg"><ul>March 1-2, 2014</ul><b>INFORMATION AND LOCATIONS</b><br><a href="https://web.archive.org/web/20090506000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts"><b>Worldwide Fact Sheet </b></a><br><div><div><img src="https://i.ormos.uk/47/dd/47dd4b3cd130e502ea1bef172ccf0ae9e6fdaae51a650dab15328cbaf794645a.png"><p>Find a Game Day Near You!</p></div><img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png"></div><hr></td></tr></tbody></table>
 
 *   Become a local champion!
 *   Take home an exclusive promo card!

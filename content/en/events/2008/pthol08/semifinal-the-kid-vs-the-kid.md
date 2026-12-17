@@ -495,7 +495,7 @@ render_recovery:
 
 Charles Gindy used to be one of the best Team Limited players on the planet. The man (he’s almost 23) affectionately referred to as “The Kid” Top 8’d three Grand Prix with three different teams back in 2003 and 2004 but then fell off the face of the Magical earth to chase skirts. These days he’s back to playing **Magic** on a regular basis despite holding down a full-time job. He also says that his sister is doing fine, thanks for asking, and that [her fan club](/en/events/2004/gpchic04/b-takes-chicago) is still going strong, though there was no word whether Zack “Babyfaced Assassin” Parker is still chairman. Gindy breezed through his Quarterfinal against Nico Bohny’s Doran deck 3–0, but will likely face a considerably tougher matchup here in the semis.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/sf1_choo_gindy.jpg"><br><i>Yong Han Choo and Charles Gindy took very different routes to their first PT Top 8.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ad/95/ad959eaba20cd94254c28de4c812a5220107756902c91cffb661588669caaa48.jpg"><br><i>Yong Han Choo and Charles Gindy took very different routes to their first PT Top 8.</i></td></tr></tbody></table>
 
 Why’s that, you ask? Because his opponent, actual kid Yong Han Choo (he’s only 18) is piloting Reveillark, the deck specifically designed to gobble up creatures decks as if they were jelly beans. By now you know that Choo’s deck was the creation of Makihito Mihara, scoured off a web site before the event. You also know that both of them made the Top 8, but we only found out last round that the Singaporean Kid’s performance has managed to surpass that of the master. What remains to be seen is whether he can take home a Pro Tour trophy and add it to his mantle like Mihara did at Worlds 2006 in Paris.
 
@@ -521,7 +521,7 @@ Yong Han Choo 1, Charles Gindy 1
 
 ### Game 3
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/sf1_choo.jpg"><br><i>Yong Han Choo stays sharp.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/60/41/6041c3f6086ed312b4bf7360c507b6dfe392e9580c1f6bfd6554fe5514e3fafe.jpg"><br><i>Yong Han Choo stays sharp.</i></td></tr></tbody></table>
 
 Gindy Parised his hand to start Game 3 of this match of mulligans, telling Choo that he couldn’t really do much with three Llanowar Elves. Mindstone was the first spell of the game, while Gindy had no plays for his first three turns—not exactly the start Elves is looking for. For his part, Choo came on like gangbusters, suspending Gargadon before evoking Mulldrifter and then sacrificing it to the Gargadon before it died from evoke. Choo then followed that with Reveillark, meaning Gindy would need some extremely fancy footwork to even have a chance this game. A hardcast Shriekmaw from Gindy killed the Elemental, but that really just gave Choo two extra cards, one of which was Sower of Temptation, which gobbled up the Shriekmaw as it flew into town.
 
@@ -537,7 +537,7 @@ The two players actually kept their opening hands for Game 4, but Gindy again ha
 
 Charles Gindy 2, Yong Han Choo 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/sf1_gindy.jpg"><br><i>Gindy sends the hurt.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f1/02/f102a203cdd8ad2990738b138ca84f554db1465383876ec0150adaed54bd55d9.jpg"><br><i>Gindy sends the hurt.</i></td></tr></tbody></table>
 
 ”Man, these games are close,” said Gindy, wiping his hands on his pants before shuffling up for game 5. “No pressure on this next game, it’s only worth $6,000.”
 

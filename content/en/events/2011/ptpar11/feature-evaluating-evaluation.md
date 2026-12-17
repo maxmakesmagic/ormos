@@ -112,7 +112,7 @@ Wafo-Tapa and Scott-Vargas were in agreement there, but they also mentioned thei
 
 "I tend to prefer control, so when I evaluate cards, I'm looking for cards that work well in control. I want counter*Magic*, card drawing, win conditions, and answers to threats," Wafo-Tapa told me when we were discussing the Zeniths.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/wafo.jpg"></div>&#10;&#10;			<div><i>Guillaume Wafo-Tapa 'I want counter Magic card drawing, win conditions, and answers to threats.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/59/32/5932a7a0141d673c33101cd1df578df4d6e0db51606a74360c53ce61529a787e.jpg"></div>&#10;&#10;			<div><i>Guillaume Wafo-Tapa 'I want counter Magic card drawing, win conditions, and answers to threats.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 "I was really interested in seeing the white and blue Zenith in control decks. Those decks always sit on their mana for counter*Magic*, but have recently lacked something to do with the mana at the end of the turn. I mean, they've had [Jace's Ingenuity](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity), but these are just better options."
 
@@ -128,7 +128,7 @@ After getting their views on the most recent set, I turned them to more of a gen
 
 "When evaluating a *Magic* card, it's important to recognize the role it fills," Chapin explained. "What is its purpose? Once you know its function, it's important to remember that a *Magic* card is only as good as the context it is in."
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/chapin.jpg"></div>&#10;&#10;			<div><i>Patrick Chapin: 'When evaluating a Magic card, it's important to recognize the role it fills.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/9c/a6/9ca63333b59d577c0596f7d3e851e60d6d56eb66a76b330a42540e053f7e47ef.jpg"></div>&#10;&#10;			<div><i>Patrick Chapin: 'When evaluating a Magic card, it's important to recognize the role it fills.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 That was one of the most poignant thoughts on card evaluation that I'd ever been faced with. Decks need cards to perform specific functions. If multiple cards fill the same function, a good deck designer chooses based on what he needs. Do you need power or versatility? Do you need something that uses a different resource to play? What needs do you as a designer have? Once you address your needs, you can select the card that best fits them from a pool of cards with that function. It is important to note that just because a card's function is done better by another card doesn't mean that the card is a bad card. It may just fill a slightly different role, and it's important to remember what that role is in case a deck comes along that is looking for a card that does exactly that.
 
@@ -138,6 +138,6 @@ Scott-Vargas elaborated.
 
 "Look at Kuldotha Red and the Contested White decks. People tried to build decks like them a while ago, but they weren't very good. They were missing something. When the new set came out, though, and those new cards were added in, they became viable, strong decks. It's important not to forget ideas you had just because they don't work right now. You never know when they will."
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/lsv.jpg"></div>&#10;&#10;			<div><i>Luis Scott-Vargas: 'It's important not to forget ideas you had just because they don't work right now. You never know when they will.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/b1/ad/b1ad5f4f129c7ca30ccc9151cdfd2b5a580453b4bf904777c9fb73ce6ba322f1.jpg"></div>&#10;&#10;			<div><i>Luis Scott-Vargas: 'It's important not to forget ideas you had just because they don't work right now. You never know when they will.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 As long as you know the exact role a card fills, and are able to identify the weaknesses or holes in the lower-tier decks, you will always be receptive to cards that are printed in new sets that can take a deck from obscurity to viability. If you are able to master this skill, you gain a significant advantage over people who have dismissed decks or cards because they don't understand how the pieces fit together.

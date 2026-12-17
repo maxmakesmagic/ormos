@@ -87,7 +87,7 @@ render_recovery:
   - Hindering Touch
   occurrences: 44
 ---
-![](http://www.wizards.com/sideboard/images/natcan03/a933.jpg)
+![](https://i.ormos.uk/bd/96/bd961ce492a484b0dd23746a818d68f5ab77170a41ff867d686cec8451c8361f.jpg)
 
 West Coast sensation Jeff Fung demanded this Feature Match. He claimed his public wouldn't let him have it any other way. Who are we to argue? His opponent is Paul Russell, who clawed his way in the hard way: Through the Open Qualifiers. Both are still within striking range of the Top 8.
 
@@ -115,7 +115,7 @@ Fung 1 – Russell 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/natcan03/a938.jpg)
+![](https://i.ormos.uk/36/c9/36c9dc7f78400e80ec2bbcb6ccdde890ba89f8c0f402ee9b23e19c989f0c814d.jpg)
 
 Fung had to send his opening hand back: The full land flush. He had to go to five, since there were no lands in his six. Russell started with Goblin Sledder, but then forgot to swing with it on turn two. He corrected his error on the third turn, and dropped a morph. Fung answered with Embalmed Brawler, amplified once by Nantuko Husk. Russell was stuck on three lands and waited. Fung was likewise stuck, but played out the Husk.
 
@@ -133,7 +133,7 @@ Fung 1 – Russell 1
 
 The deciding game took an age, but there were a few points of interest. First, Russell kept a land-heavy hand with few early plays, and drew a lot of land to follow. Fung had the anemic beatdown of Crypt Sliver and morph, but against Russell's empty board, it looked strong. He revealed his Willbender on Russell's Lay Waste, setting Russell even farther back. Still Fung had no beaters. He made a Mistform Wall, and when Russell still didn't do anything, he Clutched up the Wall to start beating for four.
 
-![](http://www.wizards.com/sideboard/images/natcan03/a937.jpg)
+![](https://i.ormos.uk/c6/95/c695b0cc92165f4d39f109129a5b3c72a2876c603d56015c177a03a4b52548e4.jpg)
 
 The following turn, Russell showed him a doubly-amplified Feral Throwback. Russell tried to provoke away the Wall, but it just turned into a Sliver and regenerated itself. Again, Fung had the Frozen Solid. And so the stalemate began.
 

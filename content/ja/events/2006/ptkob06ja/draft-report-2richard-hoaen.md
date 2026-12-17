@@ -712,7 +712,7 @@ Richard Hoaen というプレイヤーがいる。世界最高のリミテッド
 
 **■第四ラウンド　vs. David Brucker**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/2nd%20Draft%20Rich%201.jpg"><br><i>超リアリストなリッチー</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/34/e1/34e1b837ed768b4595563a890c27d433da412aa5179e1e9a39ff9dbb3ef4d730.jpg"><br><i>超リアリストなリッチー</i></td></tr></tbody></table>
 
 David が構築したのは、青赤白の三色デッキ。リッチーが序盤優先でデッキを組み立てているのに対して、中盤以降に展開の山場を持ってきている。
 
@@ -756,7 +756,7 @@ David の場に残されたマナは平地と山。Game １で見ている《一
 
 **■第五ラウンド　vs. Falske David**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Round%205.jpg"><br><i>リッチー vs. David二人目 </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/01/54/01542796c86ae8d4ee84bc507e08102cda7bdaa20a9220ba40c1f9e87a004c67.jpg"><br><i>リッチー vs. David二人目 </i></td></tr></tbody></table>
 
 第五ラウンドの相手は新たな David 、そしてこれはカナダ同士の同郷対決でもある。今回のDavid のデッキは、赤緑に青をタッチした待機デッキだ。
 
@@ -782,7 +782,7 @@ David の場に残されたマナは平地と山。Game １で見ている《一
 
 ### Game 3
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Round%205%20Hoaen.jpg"><br><i>リッチー in Round 5</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e7/8e/e78e9b6db53f30eba41781f54ce8324978563502174a1f241a04315fb788eefa.jpg"><br><i>リッチー in Round 5</i></td></tr></tbody></table>
 
 気を引き締めてかかりたいところだが、リッチーは初手が微妙。結果から言えば、ここが勝負の分かれ目だったのかもしれない。元々リッチーの今回のデッキは序盤の展開力が全てなのだ。その展開力を失ってしまえば、残るは軽くて小さい獣の群れだ。
 
@@ -796,7 +796,7 @@ David の場に残されたマナは平地と山。Game １で見ている《一
 
 **■第六ラウンド　vs. Bernat Michael**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Round%206.jpg"><br><i>リッチー in Round 6</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7c/d6/7cd651cd545b21022e222813659a83902f9e5b8cda929567fca77da4c5a2c9f7.jpg"><br><i>リッチー in Round 6</i></td></tr></tbody></table>
 
 4連勝からの敗北。既に二日目進出は決まっているが、ここで連敗するようだと一気に今後が厳しくなってしまう。なんとか勝って第三ドラフトを迎えたいところだ。
 

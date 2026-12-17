@@ -79,7 +79,7 @@ render_recovery: []
 ---
 This week, I'm answering an email from a curious reader. Unfortunately, I've lost the email, and so I can't attribute it properly. My apologies. But it still brought up a great issue for Type I week, and so here's my paraphrase of the letter:
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa102_pic1_en.jpg)
+![](https://i.ormos.uk/83/be/83be25476026c7fb024555de0993b1eaed0b68dd7dfa906e2af1daba32ffbd09.jpg)
 
 *What does Wizards recommend casual groups do with a Banned and Restricted list? Restrictions seem like good guidelines so that things don't get crazy with four Balances or whatever, but when a group adheres to a Type I list, that means I can no longer play my Standard Affinity deck in casual play since Chrome Mox is retricted in Type I. But the power level of that deck doesn't seem greater than a typical Type I deck! What do we do?*
 
@@ -105,7 +105,7 @@ Fear not, my friend. I've got two more answers lined up.
 
 Another great thing about casual play is its diversity. You see all sorts of cards at the kitchen table that you never see in a tournament. In an environment like this, doesn't it make sense to welcome not just any kind of deck – but any kind of format?
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa102_pic2_en.jpg)
+![](https://i.ormos.uk/b1/e3/b1e349d167e979d279c9b45f1d5e2ccd230818194eff309a5e7dbd36299e9b7e.jpg)
 
 If you follow this logic, your group (which appears to allow Type I decks only) ought to allow any deck that's legal in *any* sanctioned format. So as long as your Affinity deck would remain Standard, and not try to sneak any Mox jewelry in, you ought to be fine.
 
@@ -133,7 +133,7 @@ So yeah, I do try to sneak an opinion in there, since I gather readers want that
 
 And then on the other hand, we ask how we can follow their rules better.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa102_pic3_en.jpg)
+![](https://i.ormos.uk/71/e3/71e34ef0883df2d97f0c0350d7e81c3192ad625078d04ee1c5f80fda891c6268.jpg)
 
 The balance between structure and freedom is for each group to work out on its own. Structure can breed creativity in moderate amounts – and squelch it in the extreme. Freedom allows creativity in its natural state – but run rampant, freedom encourages too much white noise for creativity to find a true voice. It's like a plant that needs both water and sunlight, but not too much of either. *Be the plant, young grasshopper*...
 

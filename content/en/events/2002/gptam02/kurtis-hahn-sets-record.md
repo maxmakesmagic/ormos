@@ -53,7 +53,7 @@ archive_source:
   sha256: a8454d22d50677c31521668454a2a25c579d5553cdae6ebcc2f8044b92704f90
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a100KurtHahn.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kurtis Hahn</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e5/40/e540db9f4a1204041e9d3aa5f3e08848a5496fd73a9cb50539eb14dc076c3c56.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kurtis Hahn</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Kurtis "Fatman" Hahn set a new record at Grand Prix Tampa Bay – he got kicked out of the GP faster than anyone has ever been kicked out of any previous Grand Prix. He was severely mana-flooded in a crucial game of a money draft late Friday night (well, Saturday morning to be precise) when someone came by for the 3rd or 4th time to tell Hahn that the site was closed and he needed to please leave. Hahn "went off" and yelled at the guy, using language I can't really print here. Well, the guy on the receiving end turned out to be tournament organizer John Shannon. The next morning, Shannon calmly handed him back his registration money and told him he wouldn't be playing in the main event.
 

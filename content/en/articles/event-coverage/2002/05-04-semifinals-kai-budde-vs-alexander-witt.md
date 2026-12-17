@@ -44,7 +44,7 @@ archive_source:
   sha256: 6ca8a4a37b44190ca164e52df898e2743c2fc7321770e6412c30f658c34d0297
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnice02/a290.jpg)
+![](https://i.ormos.uk/d8/91/d8915ca5d61ed492e92197eb23b31e44331f51a2a9e46f5d3a262145643b8e2c.jpg)
 
 Kai Budde is the German superstar who has won pretty much everything more times than anyone else. A Masters individual title still eludes him although he has won the Team event with Dirk Baberowski and Marco Blume. Alexander Witt is one of many strong Dutch players. He wasn't actually qualified for the Masters and instead had to grind his way through the Gateway.
 
@@ -70,7 +70,7 @@ Budde untapped and Witt found himself the proud recipient of an Illusions of Gra
 
 It wasn't over yet as the last card in the Dutchman's hand was a second Swords. The upkeep went on the stack and Witt sent a Dryad farming before deciding he could afford to lose twenty life. Even after gaining twenty life it didn't take long for two Werebears at threshold to bash that away and game 1 went to Witt.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnice02/a297.jpg)
+![](https://i.ormos.uk/ea/bb/eabb1179b64b7c730cca84bc4c9395aec0e8edeefa184f7efa0048510287610c.jpg)
 
 "What was the Meddling Mage about?" Budde asked.
 
@@ -102,7 +102,7 @@ This time Budde didn't have to mulligan. Witt tried twice to get a Meddling Mage
 
 A Land Grant revealed Witt didn't have a strong hand: two Quirion Dryad, Werebear, Daze, Gush.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnice02/a295.jpg)
+![](https://i.ormos.uk/f7/64/f764a9731a340876997e11ebd9dd57b40548a72e489c8e15b4b65e5a9d2eb25d.jpg)
 
 Another Fire and the third Mage headed off to the graveyard. 
 

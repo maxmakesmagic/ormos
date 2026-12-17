@@ -77,7 +77,7 @@ render_recovery:
   - Pentavus
   occurrences: 23
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/fm14_1.jpg) With two rounds to go it's crunch time for the competitors. Barbero was undefeated at one point with only a draw to keep him from the top as they went into day two. Courtois quietly won his way up to draft on the top pod. But now an early loss this draft has turned this into a straight knockout. Both players need to win to have a chance of advancing.
+![](https://i.ormos.uk/76/2f/762fc304da1e737554822dae78ffa82206b0eb07db8ba9347199109268a3067b.jpg) With two rounds to go it's crunch time for the competitors. Barbero was undefeated at one point with only a draw to keep him from the top as they went into day two. Courtois quietly won his way up to draft on the top pod. But now an early loss this draft has turned this into a straight knockout. Both players need to win to have a chance of advancing.
 
 ### Game 1
 
@@ -107,7 +107,7 @@ The next turn Barbero untapped and the creature-killing-machine was operational.
 
 The next turn the Den Guard fell to the Altar and Courtois was left with just a Bladewarden. Top 8 was looking a long way away. He gave the Bladewarden a Longbow just to take a point of Barbero's life away.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/fm14_2.jpg)
+![](https://i.ormos.uk/a9/ce/a9ce67636eeda20676b068b3bf283750dd4a65fd3085c77fca10411eae759035.jpg)
 
 The Altar left Courtois with nothing and the mana was sunk into a Dragon Blood as Barbero charged with his team.
 

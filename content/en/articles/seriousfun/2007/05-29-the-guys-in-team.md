@@ -253,7 +253,7 @@ You tentatively jump onboard, thinking that **Magic** is **Magic** and that it's
 
 **Step 2: Take Your Time and Think Big**
 
-![Visara the Dreadful](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Visara+the+Dreadful)
+![Visara the Dreadful](https://i.ormos.uk/42/31/423182919565f099682aa8f6adbd3e5aff6a3044930937283770f819cf604e67.jpg)
 
 Due to the larger number of players reacting to one another, each player at the table will have more turns to develop his or her board before being perceived as a genuine threat. Therefore, your mana curve can be much higher than it would have to be in a typical tournament-worthy Constructed deck. Zvi Mowshowitz once said that any spell costing five mana or more "had better win me the game right there," but you have a much larger window of time in which to win the game in multiplayer, and what's better, no longer restricted by the cruel restraints of the "four mana or less" rule, you can pick from infinite ways in which to do so.
 
@@ -558,7 +558,7 @@ When I'm playing a game, I try to slowly roll out my threats so that I don't out
 
 **Play Mass Removal**
 
-![Akroma's Vengeance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%27s+Vengeance)
+![Akroma's Vengeance](https://i.ormos.uk/f8/d4/f8d4fa6c45455c9cd497152c1efd22b8f14e509f58bceb07e64ebeef410cae27.jpg)
 
 [Akroma's Vengeance](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) is your friend. Shout "Damn you all!" and windmill that [Damnation](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)... but don't play it without thinking. Count how many cards you're going to destroy with your [Shatterstorm](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatterstorm), and ask "Could I get more out of this?"
 
@@ -640,7 +640,7 @@ I've started calling Chaos aggro "thuggro," because it's usually a pile of thugs
 
 *5) In space, burn doesn't work as well.* 
 
-![Fireball](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)
+![Fireball](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)
 
 Also a derivative of point 1. Alas, burn is chaos-challenged. Burn in chaos is an affair of highlights and finishing touches; it's more of a "tapped-out-Ferrett blocks my Sol'kanar with [Spiritmonger](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger), Vrax [Shock](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s it to finish it off" kind of thing. Occasionally you'll see some big sorcerous burn, à la [Fireball](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), but it's less card-efficient than big beef, as it usually doesn't win the game immediately.
 

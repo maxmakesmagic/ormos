@@ -63,7 +63,7 @@ render_recovery: []
 ---
 In the beginning there were basic lands, and they were good. There were dual lands as well, and they were also good. Strong, but good. By the time *Arabian Nights* came along, there was some obvious design space for lands that did something other than just add colors of mana. Perhaps some could add only colorless mana, then have another small ability to make up for it. These lands would offer a trade-off where you might risk not being able to cast your spells, but you could also use the land's utility sometimes. Of course, like many things in the early days of *Magic*, the power level may have been slightly off the mark.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Library+of+Alexandria)](https://web.archive.org/web/20151009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Library+of+Alexandria)
+[![](https://i.ormos.uk/01/62/0162de25f51aa433d48779350b6a58f6c2c4863d34e442cd4608d6659966e2a1.jpg)](https://web.archive.org/web/20151009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Library+of+Alexandria)
 
 Fortunately, the designers of *Antiquities* had the perfect answer for such a powerful land, and it could be used in any deck.
 

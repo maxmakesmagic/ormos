@@ -255,7 +255,7 @@ Naya is the embodiment of everything I've been talking about. It's a plane where
 
 It is for me. No unnatural death. No technology. There's nothing stopping nature from reaching its fullest potential. As far as I'm concerned, Naya is heaven on earth.
 
-![](http://wizards.com//mtg/images/daily/mm/mm10_lushgrowth.jpg)  
+![](https://i.ormos.uk/68/5e/685e720e0170aa4afa9ec0144a9611aa2a840b9a0ef8b474cf3fa3ce73a588e2.jpg)  
 
 **Thank you for taking the time to talk.**
 

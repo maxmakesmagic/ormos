@@ -44,7 +44,7 @@ archive_source:
   sha256: 3f8fb55be655dde553710798579c19613305413e567b66329f6040fef30d150b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/draft_dutch.jpg)*The Netherlands came dressed for success.*
+![](https://i.ormos.uk/78/ae/78ae2897020567151e368665315e83b52598352f1706da95e8de0ad45cac474e.jpg)*The Netherlands came dressed for success.*
 
 I am picking Netherlands for being the most prepared team this year, mostly because their striking orange team shirts complete with names embroidered upon the breast. If you look snappy, you play snappy. Right now Douwe van Noordenburg is leading his teammates Bas Postema and Wessel Oomens to a potentially strong finish, as they sit in fourth place. Standing in their way in third place is Team Norway. Not nearly as coordinated in their costumes, but Nikolas Nygaard, Tommy [Hammer](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer) and Eivind Nitter are still clearly on top of their game just five points behind Portugal for second place, and seven from Team USA in first.
 
@@ -54,7 +54,7 @@ On the other side of the table, Postema prepared to fight off [Hammer](https://w
 
 As the draft progressed, Oomens picked up two [Incite Hysteria](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incite+Hysteria), a [Rain of Embers](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rain+of+Embers), a Leave no Trace, and a [Cleansing Beam](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleansing+Beam) in the hope of neutralizing Nitter's potentially large army of Saprolings and their super-bomb enchantment. In retaliation, Nitter grabbed two [Bathe in Light](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bathe+in+Light) and two [Caregiver](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caregiver)s in the hope of stopping Oomens' Radiance spells.
 
-![Glare of Subdual](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glare+of+Subdual)
+![Glare of Subdual](https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg)
 
 To round out the draft, [Hammer](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer) picked up a [Char](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char) through Oomens, who picked a [Viashino Fangtail](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Fangtail) over the four-damage burn spell. Nygaard added a [Hex](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hex) to his pool, and Nitter was rewarded in the last pack with another [Glare of Subdual](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual).
 
@@ -112,7 +112,7 @@ The Boros soldiers then swung in and had a good ol' punch-up with the Saprolings
 
 "Can you trade a Glare to me? I'll give you every rare I got. You sign it, I want a story to tell," Oomens laughed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm19_norneth.jpg)*'Thanks for the memories…'*
+![](https://i.ormos.uk/09/5c/095c4c217c57b2a5b83b82f70a7cad268237af5446ae8a56001ee12a25d74f74.jpg)*'Thanks for the memories…'*
 
 "Nooo!" Nitter cried, shaking his head "…have you got a pen?"
 

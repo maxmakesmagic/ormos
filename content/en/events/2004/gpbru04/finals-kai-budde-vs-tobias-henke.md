@@ -69,7 +69,7 @@ render_recovery:
   - Electrostatic Bolt
   occurrences: 22
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fin_1.jpg) This is it. One more match to go and after an unexpected day one normality seems to have returned. It's the final and surprise surprise two Affinity decks are battling out. There might have been some pretenders to the throne but the Machines will not be stopped. In even less of a surprise one of them is being piloted by Kai Budde. A relatively lean season on the Pro Tour hasn't stopped the Juggernaut from picking up a title earlier in the year in Madrid and now he is on the verge of another piece of Glass for the trophy cabinet. Standing in his way, like so many poor souls have tried before, is the relatively unknown Tobias Henke, also from Germany.
+![](https://i.ormos.uk/92/a8/92a89e316c2af25043fcaea6e325ccb99351a20a3c9b0933b1d247cf4a03b981.jpg) This is it. One more match to go and after an unexpected day one normality seems to have returned. It's the final and surprise surprise two Affinity decks are battling out. There might have been some pretenders to the throne but the Machines will not be stopped. In even less of a surprise one of them is being piloted by Kai Budde. A relatively lean season on the Pro Tour hasn't stopped the Juggernaut from picking up a title earlier in the year in Madrid and now he is on the verge of another piece of Glass for the trophy cabinet. Standing in his way, like so many poor souls have tried before, is the relatively unknown Tobias Henke, also from Germany.
 
 Henke won the die roll and both players rattled out of the gates with Arcbound Ravagers. Henke was looking the better though as he had a Skullclamp. He made a Frogmite and considered attacking with his Ravager. The Ravager nipped into the red zone and a second skullclamp entered play on Henke's board. To further complicate matters both players had Welding Jars.
 
@@ -97,7 +97,7 @@ Henke laid a Great Furnace and mysteriously failed to make a Skullclamp. As did 
 
 Then I foolishly did that blinking thing again and when I looked up Henke had an Arcbound Ravager, Skullclamp and three Frogmites as well as simultaneously managing to dispatch Budde's Disciple of the Vault with an Electrostatic Bolt.
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fin_2.jpg)
+![](https://i.ormos.uk/1d/a4/1da43307fc65e4c52faff739d4e6b2e2dd5b68dbd568447aec79b1fbe94f13f3.jpg)
 
 Budde's response was a feeble Welding Jar. It's not often you see the German Juggernaut on the receiving end of a real kicking but this game was not looking good for him. Henke started feeding his clamped Frogmites to the Ravager to pump yet more gas out of his library.
 

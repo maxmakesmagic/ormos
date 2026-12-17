@@ -77,7 +77,7 @@ render_recovery:
   - Cloudreach Cavalry
   occurrences: 26
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a931.jpg)
+![](https://i.ormos.uk/a7/ab/a7abd8e297ce6fddd48ae6d149f003b2aa30c361d468ca477b083a7ef3462e46.jpg)
 
 You would hard pressed to find two brasher players anywhere in the world. While constant readers of Sideboard coverage may have gotten used to Justin's—what's the polite word for it?—confidence, they haven't seen anything yet. Jordan Berkowitz is quickly making a name and a reputation form himself on the Pro Tour. He is as loved by his supporters as he is vilified by his detractors. Their problem with the rising young star from the Philadelphia area? His confidence. Not only is Jordan better than you, he damn well knows it and wants you to know it as well.
 
@@ -103,7 +103,7 @@ A couple of weeks back I lost in the Top 4 of a GP Trial to a team of Jordan, Os
 
 Justin's day didn't get any better when he had to send back a seven card hand that was devoid of land. He kept his next set and it was Jordan's turn to send it back, "Wanna see mine?" He revealed a hand of six land a lone Daru Stinger. While he was shuffling he mused about keeping it, "Maybe I should have kept it and raw dogged four soldiers."
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a933.jpg)
+![](https://i.ormos.uk/94/47/9447e703029a4e10d35b25335eecdf78ba50029fdb5c02b56d78e3ad2e1d9b89.jpg)
 
 Neither player had exciting openings—Jordan had the turn two Grappler followed by Justin's turn three Wirewood Herald. The Grappler was Crowned with Fury and took down the Herald and Jordan waited to see what goodies Justin's deck had to offer. He shrugged at Symbiotic Elf and then upon reflection, "That's pretty good actually. Best elf you could get there.'
 
@@ -129,7 +129,7 @@ Justin had no play and traded his Soultiller for the Slateback and used its abil
 
 Jordan began to keep Justin's morph at bay by tapping it during Justin's upkeep. The Legionnaire would untap if Justin played a creature. Eventually Jordan got to eight land with a Flamewave Invoker on the board. "Flamewave might be a little hard for U/G to deal with," smirked Jordan.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a932.jpg)
+![](https://i.ormos.uk/2d/eb/2debb52be8664ec750942362f0da5bb204eb7fb6dec644c5baef4f35de848c33.jpg)
 
 "He's saucy," agreed the man in the YMG shirt. "I actually cut one off in the draft."
 

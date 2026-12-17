@@ -85,7 +85,7 @@ render_recovery:
   - Saproling Burst
   occurrences: 44
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a496.jpg)Ben Stark is on a roll. He showed up at the Reliance Arena without an invitation. He took Jens Thoren's Invitational deck, and strolled to a place in the PT. He didn't have a deck, but Peter Szigeti hooked him up with Pattern of Rebirth. Having worked with Szigeti testing the Pattern deck, it was a natural fit. He's run 8-1 to this point. The pressure is starting to show. The possibility of a Top 8 has Stark downright jittery.  
+![](https://i.ormos.uk/dc/43/dc4319fcb918fb874bd2d20731854c82ecbeac3902c70b3020c7793ab30fe461.jpg)Ben Stark is on a roll. He showed up at the Reliance Arena without an invitation. He took Jens Thoren's Invitational deck, and strolled to a place in the PT. He didn't have a deck, but Peter Szigeti hooked him up with Pattern of Rebirth. Having worked with Szigeti testing the Pattern deck, it was a natural fit. He's run 8-1 to this point. The pressure is starting to show. The possibility of a Top 8 has Stark downright jittery.  
   
  "I'm 9-0. A lot of people are surprised." - Darwin Kastle
 

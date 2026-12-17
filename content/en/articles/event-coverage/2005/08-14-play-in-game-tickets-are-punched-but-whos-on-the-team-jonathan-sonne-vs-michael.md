@@ -117,7 +117,7 @@ Sonne opted to play first, and both players kept their opening seven.
 
 Jon led off with Island and Mike, for the first time this match, had a one drop – a Lantern Kami. Sonne dropped an Island and, obviously, Chrome Mox (Echoing Truth) to power up a Thirst on Patnik's EOT, following his addition of a Suntail hawk to the board. On turn three Sonne played, say it with me folks, a Solemn Simulacrum, tapping out but accelerating into his fourth land. Mike continued the offensive, adding a Skyhunter, but missing his third land drop.
 
-![Razormane Masticore](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Razormane+Masticore)*Sonne then brought out the Big Dog; tapping out for turn four Razormane Masticore.*
+![Razormane Masticore](https://i.ormos.uk/d5/1f/d51f18de9bbc4d0b14cb50cc95b248ef6eb678e7e00c66f83cf6315d8d3c3777.jpg)*Sonne then brought out the Big Dog; tapping out for turn four Razormane Masticore.*
 
 Patnik needed a peel. He had been holding a Terashi's Grasp since the opener, but was staring at two lonely plains. With Sonne tapped out, this might be his only opportunity to kill the Razormane. Mike drew and .......Eight-and-a-Half-Tails stared back at him.
 

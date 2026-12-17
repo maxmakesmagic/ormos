@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Lan D. Ho* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t8clegg.jpg)
+![](https://i.ormos.uk/00/78/007857f27b774cfe8fec6423472ca793f8545d944685d173837b36939424ce4e.jpg)
 
 Dan Clegg and Ben Romig both had to defeat Pro Tour winners to make the top 8 - Dan won over Scott Johns, who won in New York as a part of Team Potato, and Ben beat Trevor Blackwell, who won Pro Tour Los Angeles 2000. 
 

@@ -881,7 +881,7 @@ Eric has been playing the game for almost as long as **Magic** has been around: 
 
 Eric credits his family—who fostered game play throughout his childhood with a variety of games—with his competitive nature. He estimates that it was less than a year after his exposure to the game that he crossed the threshold of his first tournament venue. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpind08/Eric-Franklin.jpg"><br><i>Despite no sleep the night before, Eric Franklin raced out to a 9-0 start.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/55/f8/55f8c5c62bb29c68bcfc6445441fb942ab850d923bb81a7d5b33300df1649c38.jpg"><br><i>Despite no sleep the night before, Eric Franklin raced out to a 9-0 start.</i></td></tr></tbody></table>
 
 “I don’t remember much about my first tournament, but it was at a hotel somewhere,” recalled Eric. “I went with some of my buddies from school and thought I had a cool deck. I remember it had Birds of Paradise in it. My first-round opponent just kept blowing up my lands with Stone Rain and killing my birds with Lightning Bolt. He utterly whooped me but I still enjoyed it and kept at it.”
 

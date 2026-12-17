@@ -83,7 +83,7 @@ render_recovery:
   - Overrun
   occurrences: 33
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpfuku02/932.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Osamu Fujita</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/69/d6/69d648871132ce74c7a0ae1b359c41efcf548709718f09859ba02343e0cd802f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Osamu Fujita</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Osamu Fujita is probably best known as the reserved third wheel on the Japanese super-tricycle Anchans, alongside Great Brain Itaru Ishida and Quicksilver Katsuhiro Mori. His opponent, Koichiro Maki, is usually found on the other end of the table, reporting for the Japanese Sideboard. Unfortunately for Maki, Fujita has brought three bags of beatdown to the table in his red-green deck. Maki will be using blue-white-green to try and fend off the assault.
 
@@ -93,7 +93,7 @@ Maki found a third land and made an Auramancer, getting back his Gift. Fujita an
 
 With the three-toughness body out of the way, it was Fujita's cue to bring the noise. Pardic Firecat hit the ground swinging. Maki could only tap out for Aven Flock. What followed was brutality. Maki swung with his Auramancer only to be surprised by a pitched Basking Rootwalla. Fujita then untapped and showed his second Fiery Temper, attacking for nine.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpfuku02/933.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Koichiro Maki</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c1/4d/c14db3ca3202f84bd9b05d938c5564fe71a0f96ef52cf11b48400a0e9c696678.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Koichiro Maki</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Maki played yet another Auramancer, and hoped that Embolden would help save him. Fujita let him stave off damage, then aimed a Sonic Seizure at the dome for the win.
 

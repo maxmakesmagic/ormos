@@ -117,7 +117,7 @@ I'm still a little bitter that my Bees Deck didn't make it into the Auction of t
 
 ### #7: ALL HALLOW'S EVE
 
-![All Hallow's Eve](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=All+Hallow%27s+Eve)
+![All Hallow's Eve](https://i.ormos.uk/ce/88/ce88dfd99bc7285d19a9700dac477f51e1750705ca8b336213c73e91098b8f0a.jpg)
 
 I already used [All Hallow's Eve](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Hallow%27s+Eve) in a black/green Halloween theme deck during an interesting night in which everyone built decks around a different holiday, and the deck translates perfectly here. Think [Cackling Witch](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cackling+Witch) and [Penumbra Bobcat](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Penumbra+Bobcat) (the only way I found to get a black cat into the deck).
 
@@ -206,7 +206,7 @@ I think cards like [Mob Justice](https://web.archive.org/web/20020307000000/http
 
 ### #2: SOL'KANAR THE SWAMP KING
 
-![Sol'kanar the Swamp King](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol%27kanar+the+Swamp+King)
+![Sol'kanar the Swamp King](https://i.ormos.uk/24/3b/243b131777b2bc3bbdcaee752901a4dba18f269a7eba3d800ad6093dd86a8b06.jpg)
 
 He is the Swamp King, he can do *ANYTHING*. From the silly to the stalwart, [Sol'kanar the Swamp King](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol%27kanar+the+Swamp+King) is one serious dude. Blue/black/red clearly received the most efficient Legends in the set with Sol'kanar, [Gwendlyn di Corci](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gwendlyn+di+Corci), and [Tetsuo Umezawa](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tetsuo+Umezawa), not to mention the most famous elder dragon in [Nicol Bolas](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas). But it is both the art and title that draws me to Sol'Kanar.
 

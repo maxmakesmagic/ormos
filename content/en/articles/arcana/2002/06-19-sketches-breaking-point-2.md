@@ -95,4 +95,4 @@ Here is a large version of his final piece. Matt added the fire and energy wrapp
 
 Finally, here is the card as you all know it today.
 
-<figure class="card-frame"><a><img alt="Breaking Point" src="http://www.wizards.com/global/images/magic/general/Breaking_Point.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Breaking Point" src="https://i.ormos.uk/e9/2e/e92eac083a579f7d6acae7f87539173acf1ffc628f0d1f5fe620d6c060ef0ecf.jpg"></a></figure>

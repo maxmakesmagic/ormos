@@ -77,7 +77,7 @@ archive_source:
   sha256: 3ce4a19761c743557ab2f0aeba56cedd510709265263353fa6fcd06a52934611
 render_recovery: []
 ---
-[![](http://wizards.com//global/images/products_magicnovel_219957400_lgpic.jpg)](https://web.archive.org/web/20080903000000/http://ww2.wizards.com/books/Wizards/Products/?doc=219957400)
+[![](https://i.ormos.uk/2f/51/2f5108968231ea786ca1627dff2517f3f2f43135f35258e6fbb13d8cefb32c3c.jpg)](https://web.archive.org/web/20080903000000/http://ww2.wizards.com/books/Wizards/Products/?doc=219957400)
 
 It's a brand-new **magicthegathering.com**! And in less than one week, we start previewing the brand-new *Shards of Alara*—and I finally get to start showing off the Alara setting. Speaking of which, I'm very excited that [*A Planeswalker's Guide to Alara*](https://web.archive.org/web/20080903000000/http://ww2.wizards.com/books/Wizards/Products/?doc=219957400) has released! If you're dying for some goodness about the set, get yourself down to your favorite game store or bookstore and ask for it. I had the opportunity to sign copies of it over the weekend at PAX, and met scads and scads of excellent **Magic** fans. (Jenna Helland and I had a hundred copies to sign. They didn't last long.)
 

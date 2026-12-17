@@ -92,7 +92,7 @@ Jim Nelson's art of Lyzolda depicts her embrace of the demonic forces of guild R
 
 And what insane priestess of demonic destruction is complete without her gruesome dagger of ritual sacrifice? Hey, wait a minute:
 
-![Rakdos Riteknife](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Riteknife)
+![Rakdos Riteknife](https://i.ormos.uk/a5/04/a5048cf9e4a7a2b6c3d73baa013cf323a3b39e57d327bf47ff3009e51ec4cf82.jpg)
 
 And look who appears in the art of the Riteknife (which is, not-so-coincidentally, also illustrated by Jim Nelson):
 

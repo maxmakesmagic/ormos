@@ -44,7 +44,7 @@ archive_source:
   sha256: cef948f89b07455bd839bf9ecb25e8eb59b0205106e44fafdf7b8624afc60317
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a820.jpg)
+![](https://i.ormos.uk/ec/54/ec54e6dc67cba84c118ece7461c1ce45478366988db73aa217c2f23c0ae4e41c.jpg)
 
 The King of Beatdown sits down at his seven person table between Alex Shvartsman and Frederic Courtois. With a 4-2-1 record, he needs a good deck to remain in contention for top 8. Price drafted R/G in both drafts yesterday, and shows a high inclination towards the beatdown. 
 

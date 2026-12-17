@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/r14fm1_1.jpg)
+![](https://i.ormos.uk/3f/90/3f9011279979a7565bc98f6851610c2df3861b8aedde08f298cd00a8d07987fe.jpg)
 
 Both the French and Japanese Magic scenes have been on a tear recently. Just last week, Gabriel Nassif was defeated by Masashiro Kuroda in the finals of the Pro Tour. The two veterans that were slugging it out this round were bringing home Top 8 performances for their respective homelands since before it was the trendy thing to do.
 
@@ -93,7 +93,7 @@ Both players kept mana heavy hands. Jin had the first play--a [Vedalken Engineer
 
 The French player got in for a point in the air and cast [Chromatic Sphere](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) and [Darksteel Ingot](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Ingot). With three more lands in hand his was not happy. He drew into [Pulse of the Dross](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Dross) with a [Thoughtcast](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) and when he cast it was given the choice of [Island](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), [Mountain](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) and [Shatter](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter). He took the last one and the Pulse came back to his hand thanks to two additional mystery cards in the Japanese player's hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/r14fm1_2.jpg)
+![](https://i.ormos.uk/d3/5c/d35cb0bc7c1d8e73ee94205fd2f1465a96d5ee88b119dfd1c18bb60eed8538fe.jpg)
 
 Jin played a land and cast [Pewter Golem](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem). He had three cards left. Olivier cycled his sphere and cast Pulse again. He took [Looming Hoverguard](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Hoverguard) over [Oxidda Golem](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Golem) and [Island](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). Antoine followed it with a [Scavenging Scarab](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Scarab) and elected to keep his [Wizard Replica](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica) back.
 

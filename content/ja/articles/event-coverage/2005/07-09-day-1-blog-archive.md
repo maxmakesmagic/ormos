@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/bhead1.jpg)
+![](https://i.ormos.uk/1c/37/1c375d53de7bd16a5fa54f8aa32cc9d523949754095ec8c2a4c73c2e5b57e3db.jpg)
 
 ## EVENT COVERAGE
 
@@ -95,7 +95,7 @@ render_recovery:
 
     *by Keita Mori*
 
-## ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb1.jpg)*主要な施設、交通機関は封鎖され、街のあちこちを重装備の警官たちがかためた。*
+## ![](https://i.ormos.uk/ec/00/ec00c5f98ac9b91d304093e314c2a923a682792e037f386623f2bfb28a183ae2.jpg)*主要な施設、交通機関は封鎖され、街のあちこちを重装備の警官たちがかためた。*
 
 数年ぶりにマジック：ザ・ギャザリングのプロツアーをホストすることになったロンドンの街は、混乱の真っ只中にある。
 
@@ -113,7 +113,7 @@ render_recovery:
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb2.jpg)*リゾートでプロツアー！*
+![](https://i.ormos.uk/92/6f/926f7da42ae48c3273ff48a3cdd2c5d3d66f0f3cf66156bded698a5d1730afd6.jpg)*リゾートでプロツアー！*
 
 Wizards of the Coast社のスタッフにより、来期のプロツアー日程に関する大きな変更点が発表された。大きなニュースであるため、ここでその内容をお伝えしておこう。
 
@@ -154,7 +154,7 @@ Wizards of the Coast社のスタッフにより、来期のプロツアー日程
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb_kaji.jpg)*鍛冶 友浩*
+![](https://i.ormos.uk/5a/5f/5a5f09e2792cc66f04d5639f864cd68d23d8c84d772693c88039231ec227ad69.jpg)*鍛冶 友浩*
 
 無冠ながらも世界最高峰のリミテッドプレイヤーとして真っ先に挙げられるスウェーデンのAnton Jonsson（アントン・ヨンスン）と日本の鍛冶 友浩が第一回戦のフューチャーマッチ（注目の試合）席へと招待された。
 
@@ -188,7 +188,7 @@ Antonは7ターン目に引き当てた《秘教の抑制/[Mystic Restraints](ht
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb_jonsson.jpg)*厳しいシチュエーションに挑む Anton Jonsson*
+![](https://i.ormos.uk/c4/d7/c4d78dea967c892c924be33c1d793477b15ecbcb8164d1916ab7715824d2d28d.jpg)*厳しいシチュエーションに挑む Anton Jonsson*
 
 黙々とデッキをシャッフルするだけのAntonとは対照的に、鍛冶はサイドボーディングで一枚のカードを交換した。それは![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)のソーサリーで、6点のライフと1枚のカードとをもたらしてくれるという、どちらかというと凡庸な部類に入る一枚だ。しかし、地上のファッティと航空部隊とによる「軸のずれた」殴り合いを見越して、鍛冶 友浩は《道三の最古の詠唱/[Dosan's Oldest Chant](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dosan%27s+Oldest+Chant)》を投入したのだ。
 
@@ -208,7 +208,7 @@ Antonは7ターン目に引き当てた《秘教の抑制/[Mystic Restraints](ht
 
 **◆斉藤 友晴 vs. Richard Hoaen**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb_hoaen.jpg)*カナダのRichard Hoaen*
+![](https://i.ormos.uk/f2/aa/f2aa1b60ef3836ea3ce725d8a9f8c3e0e70aee33d6aab1ab1713574c0de8b4bf.jpg)*カナダのRichard Hoaen*
 
 ベスト8入賞回数こそ1度だけだが、Richard Hoaen（リチャード・ホーエン）は非常に安定したドラフト戦での戦績で一目置かれているカナダの強豪である。彼はビートダウンを突き詰めていくスタイルで知られているプレイヤーであり、たとえば、ミラディン×3パック時代などは《屍賊/Nim》シリーズとアーティファクトランドをかき集める『Turbo Nim』戦略をいち早く打ち出したことで有名になった。
 
@@ -228,7 +228,7 @@ Antonは7ターン目に引き当てた《秘教の抑制/[Mystic Restraints](ht
 
 ここでHoaenは《裂け尾の巫女/[Split-Tail Miko](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Split-Tail+Miko)》を、斉藤は《ねじれた鏡映の神/[Kami of Twisted Reflection](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Twisted+Reflection)》を盤上に追加し、続くHoaenの《夜の星、黒瘴/[Kokusho, the Evening Star](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho%2C+the+Evening+Star)》を斉藤が見事に《邪魔/[Hinder](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hinder)》で打ち消した。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb_saito.jpg)*斉藤 友晴*
+![](https://i.ormos.uk/7d/5a/7d5ab56be6fa2a60cea95d0ab4ab2133bec444122d5fca1c304b7ee9e4c99560.jpg)*斉藤 友晴*
 
 《石臼/Millstone》能力を持った《空民の精神浚い/[Soratami Mindsweeper](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mindsweeper)》をコントロールする斉藤だけに、この《邪魔》で《黒瘴》をライブラリーの上に戻すべきか下に置くべきかでかなり考え込むが、墓地再利用を警戒してか、底に送り込むことにしたわけだった。ちなみに、次の《石臼》効果によってHoaenのライブラリーから墓地に送られたカードの中には《狐の守護神/[Patron of the Kitsune](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Kitsune)》の姿が…。
 
@@ -318,7 +318,7 @@ Ellisは緑白にタッチ赤い火力といった感じのデッキで、種族
 
 そして、Ellisは続くターンにもスピリットである《生命の咆哮の思念/[Shinen of Life's Roar](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Life%27s+Roar)》を召喚し、3/3となった《狩猟の神/[Kami of the Hunt](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Hunt)》で攻撃を行い、ターン終了時には《武道家の学徒/[Budoka Pupil](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Budoka+Pupil)》を反転させることに成功する。しかし、石田は《未達の目/[Eye of Nowhere](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere)》に《精神のくぐつ/[Psychic Puppetry](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Puppetry)》を連携させて《学徒》をバウンスしつつ、《思念》をタップ。そう、《忍び》を通すためのギミックを炸裂させ、全軍突撃となった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb_ishidaellis.jpg)*石田 格 vs. Chad Ellis*
+![](https://i.ormos.uk/b7/39/b7396cfb97ffa5cbcc49899278eae0fbc3c770a37766c767935bcdc0ec2d2c67.jpg)*石田 格 vs. Chad Ellis*
 
 もちろん、Ellisとしてはここで《霧刃の忍び/[Mistblade Shinobi](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistblade+Shinobi)》を通してクリーチャーをバウンスされてしまうわけにはいかず、虎の子の《山伏の炎/[Yamabushi's Flame](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yamabushi%27s+Flame)》を《忍び》へとプレイ。それによって被害を3点のダメージだけにとどめることになったが、飛行クリーチャーを焼き殺せないことが後々まで響くことになる。
 
@@ -334,7 +334,7 @@ Ellisは緑白にタッチ赤い火力といった感じのデッキで、種族
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_treats.jpg)*朝食も英国式に。クロワッサンやダニッシュがプロプレイヤー・ラウンジで供された*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb_lounge.jpg)*今回のプロプレイヤー・ラウンジでは本場のサッカー盤が。これもプレミアリーグを誇る英国式、ということだろうか*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb_british.jpg)*観光地でおなじみ*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/inkeyes.jpg)*49.99$で販売されていたフィギュアのひとつ、《鬼の下僕、墨目/Ink-Eyes, Servant of Oni》*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/meloku.jpg)*《曇り鏡のメロク/Meloku the Clouded Mirror》のフィギュア*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/kodama.jpg)*《北の樹の木霊/Kodama of the North Tree》のフィギュア*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/kikijiki.jpg)*《鏡割りのキキジキ/Kiki-Jiki, Mirror Breaker》のフィギュア*  
+![](https://i.ormos.uk/7e/94/7e9486d82d498708856f43eac0156d3f27152f9fb91dd57b05161e8d30504fe5.jpg)*朝食も英国式に。クロワッサンやダニッシュがプロプレイヤー・ラウンジで供された*![](https://i.ormos.uk/df/a8/dfa8b3990c706b24f3dc217d436b07c60f2b76270ce60bdc92d4fbdc36d03603.jpg)*今回のプロプレイヤー・ラウンジでは本場のサッカー盤が。これもプレミアリーグを誇る英国式、ということだろうか*![](https://i.ormos.uk/50/7b/507bc1ca4163960b84caecbc0acdf5d1007a5f123fa636448f99f9e23f1857f2.jpg)*観光地でおなじみ*![](https://i.ormos.uk/00/c7/00c707336b885256f6386a178c287e3b00e5ee9b7541f06ff593e05268175262.jpg)*49.99$で販売されていたフィギュアのひとつ、《鬼の下僕、墨目/Ink-Eyes, Servant of Oni》*![](https://i.ormos.uk/39/1f/391f5f4afe6fd3bba5050f8795ba087c79e2f21723b6250ddb7358f2921013f5.jpg)*《曇り鏡のメロク/Meloku the Clouded Mirror》のフィギュア*![](https://i.ormos.uk/d9/6e/d96ebe4f3800c2c6fb581920076fea98963dac2599953c74ca15438b5f77f00e.jpg)*《北の樹の木霊/Kodama of the North Tree》のフィギュア*![](https://i.ormos.uk/31/19/3119480ea034d4a5e1c6102deb4926e2e11aad5642360a50ac66fbc574a6f803.jpg)*《鏡割りのキキジキ/Kiki-Jiki, Mirror Breaker》のフィギュア*  
 
 ## Friday, July 8: 3:03 pm - Round 4：藤田 剛史 vs. Eugene Harvey
 
@@ -342,7 +342,7 @@ Ellisは緑白にタッチ赤い火力といった感じのデッキで、種族
 
 『Resident Genius』として、デッキ構築能力を評価されてMagic Invitationals 2005へと招待され、見事にベスト8へと輝いた藤田 剛史。対するは、アメリカのチームTOGIT＝CMU連合が誇るリミテッダー『Eu-Genius』ことEugene Harvey（ユージーン・ハーヴェイ）。ちなみに、青白デッキの藤田は昨年度の日本チャンピオンであり、赤緑のHarveyも元アメリカ王者であったりするマッチアップだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb_fujita_harvey.jpg)*藤田 剛史 vs. Eugene Harvey*
+![](https://i.ormos.uk/ae/26/ae2694d8292eb8190590c16dd439f347a88a8a176e13ee900ec7ab99a1e89aab.jpg)*藤田 剛史 vs. Eugene Harvey*
 
 先手マリガンのHarveyを尻目に、一戦目では藤田が《月翼の蛾/[Moonwing Moth](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonwing+Moth)》、《ゆらめく玻璃凧/[Shimmering Glasskite](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimmering+Glasskite)》と航空戦力を連打し、地上戦線を《光の心/[Heart of Light](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Light)》でシャットダウンするという作戦に成功。最後を《霊都の驀進/[Plow Through Reito](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Through+Reito)》による加速で綺麗に押し切った。
 
@@ -362,7 +362,7 @@ Ellisは緑白にタッチ赤い火力といった感じのデッキで、種族
 
 一方、石田 格も十年をこえるキャリアを誇る日本のトップ。グランプリのベスト8入賞回数が14回と、Kai Budde（カイ・ブッディ/ドイツ）と同率で2位につけているという鉄人だ。また、チーム戦での名伯楽ぶりでも知られており、数々のチームを率いて結果を残してきている。神河ブロックへの造詣の深さも間違いないもので、先日のプロツアー・フィラデルフィアにおける準優勝デッキ『Kobito Deck Wins』のデザイナーでもある。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb_oishida.jpg)*大礒 正嗣（左） vs. 石田 格*
+![](https://i.ormos.uk/da/14/da141e305c66e9718c58fd9d157b9e6283128c74f3357ffd5a67ba3a4e0adcc5.jpg)*大礒 正嗣（左） vs. 石田 格*
 
 そんな二人は当たり前のように第1ドラフトを全勝で折り返し、第2ドラフトの緒戦もきっちりと白星で飾ってきた。大礒が赤緑、石田が青緑タッチ赤である。
 
@@ -393,7 +393,7 @@ Ellisは緑白にタッチ赤い火力といった感じのデッキで、種族
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_nico_genju.jpg)*リミテッドプロツアーを連覇したことでも知られるHerzogが、《世界の源獣/Genju of the Realm》デッキに挑戦した*
+![](https://i.ormos.uk/0f/05/0f0543b91b5a01d33e9e445262379bb8064eef75da0dcbc0091cadb3ceb49ca0.jpg)*リミテッドプロツアーを連覇したことでも知られるHerzogが、《世界の源獣/Genju of the Realm》デッキに挑戦した*
 
 *   世界最高峰のリミテッダーと畏れられるAnton Jonsson（アントン・ヨンソン/スウェーデン）が4回戦を終えた段階で初日落ちしてしまうという波乱。
 
@@ -419,7 +419,7 @@ Ellisは緑白にタッチ赤い火力といった感じのデッキで、種族
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb_oiso_siron.jpg)*大礒 正嗣 vs. Geoffrey Siron*
+![](https://i.ormos.uk/d8/76/d87612852321b3ab5a8ac842bc6a35f0e9efa8ad36f6e31134c4321d600b2ffb.jpg)*大礒 正嗣 vs. Geoffrey Siron*
 
 第2ドラフトまでを6戦全勝で駆け抜けた大礒 正嗣が、初日全勝をかけて第7回戦にベルギーのGeoffrey Siron（ジェフリー・シラン）と戦うことになった。彼らはともにプロツアーコロンバスでベスト8に勝ち上がっているタレントで、直接対決もそれ以来だという。Sironはそのときの試合のことを実に良く覚えていて、「X=4の《精神の願望/Mind's Desire》で2枚の《精神の願望/Mind's Desire》がめくれるっていうトップデックでやられたんだよね！」と当時を回想した。
 

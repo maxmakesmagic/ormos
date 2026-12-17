@@ -149,7 +149,7 @@ We have our schedules built so that the design team has months to work, and then
 
 For me, the story of *Born of the Gods* begins with the devign intervention. The first thing I always look for in a set is what the new mechanics are. When we had the devign intervention playtest, there was only one new keyword mechanic in the set: tribute, which was already close to its final form. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/BXfs2Ih8NH_EN.jpg) 
+![](https://i.ormos.uk/0c/00/0c0099a048a1b7ba73b9d4f5fc312e3d2a20dc78965b8cc14d3f194a42b0cabb.jpg) 
 
   
 
@@ -179,7 +179,7 @@ That solved inspired for Limited, but not for Constructed. At the time, most of 
 
 With that in mind, here's Pain Seer. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/wXHJZFYuK6_EN.jpg)  
+![](https://i.ormos.uk/53/ad/53ad43d1ec797c353e34d198f7ed2cfd6b46892d03fe127404e76e96a3a8d839.jpg)  
  
 
   

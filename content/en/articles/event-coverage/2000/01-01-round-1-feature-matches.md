@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Graham Thomson vs. Stephan Meyer
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a985.jpg)*Graham Thompson*
+![](https://i.ormos.uk/a9/a8/a9a804cae351c43650ea914a6a27e88d87be28105f746d353ce34d56d672041f.jpg)*Graham Thompson*
 
 Thomson is playing a red-black-white deck and Meyer appears to be playing red-black. Pyre Zombies are featuring heavily on both sides in round 1, but, due to a double mulligan, Meyer lacks the land to take advantage of his. With a Skizzik from Thomson dealing large amounts of damage to Meyer, he quickly scoops.
 
@@ -60,7 +60,7 @@ Meyer and Thomson agree on at least one thing, though - they will both be suppor
 
 ### Michael Debard vs. Sandro Stettler
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a984.jpg)*Michael Debard and Steve Walker*
+![](https://i.ormos.uk/14/0e/140ea71b469c96db5789ac0d8bdc114ebc9327a6b2c8da444d2c9dfacccb4e83.jpg)*Michael Debard and Steve Walker*
 
 Another comeback match features Michael Debard, playing the red-blue-green deck that has been popular in the qualifiers and GP Trials this weekend. His opponent, Sandro Stettler, is playing a version of the red-blue-black deck that has made top 8 at several Grand Prix, as well as at PT Tokyo.
 

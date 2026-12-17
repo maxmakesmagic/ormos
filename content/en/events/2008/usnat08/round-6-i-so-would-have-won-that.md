@@ -89,7 +89,7 @@ Ignoring his opponent's pleas for leniency, Fabiano filled in "Sam Stains!" inst
 
 **Game 1** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r6_fabiano.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gerard Fabiano has no mercy.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/04/fe/04fe51cc4ea6f8c93b34c3d1ad512005a61bf836121c4bf0aa1ab67e0a8231cf.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gerard Fabiano has no mercy.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Despite the shenanigans, the two amicably shook hands to begin the match. Fabiano jumped to an early lead in board position with a Scuzzback Scrapper and Battlegate Mimic, while Stein simply played Plains and Islands. He did manage a surprise Plumeveil on turn three, which munched on Fabiano's Scrapper. The totals stood 20-15 in Gerard's favor.
 
@@ -117,7 +117,7 @@ Fabiano 1, Stein 1
 
 Fabiano agonized over his third hand of the game, no doubt haunted by his exploits in the second game of the match. After finally opting to mulligan, Gerard peeled cards from the top of his deck. "Man, one land... two land... three land... *four* land... *five land*... *SIX LAND...* ***SEVEN LAND***... WOW. I so would have won that." His six-card hand was a bit better, and he led off with a Scuzzback Scrapper and Tattermunge Witch. His opponent answered with a Shorecrasher Mimic.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r6_stein.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Stein endures.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/74/e0/74e0a0b096669f0f457eff8c4a5511df0b525c99f1d27daa4d2f363a30d89a82.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Stein endures.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The players' three-drops tried to outdo one another. Gerard started the contest by playing a Hearthfire Hobgoblin, but Stein kept right up with a Kitchen Finks. His mostly-white creature base looked troubled staring down the Sootwalkers Fabiano played on the fourth turn. He then followed that up by conspiring a Giantbaiting and all of a sudden Sam Stein looked to be in some trouble. He had a Snakeform to deal with his opponent's Sootwalkers, but still swallowed 8 damage from the Giant tokens. The totals stood 20-7 in Fabiano's favor.
 

@@ -61,7 +61,7 @@ Geertsen was smiling and bragging about the quality of his Llanowar Cavalry betw
 
 Ekebom chose to play first, but had to call a mulligan. Geertsen's hand seemed good, but he only had three Forests and no Plains. He did however have a Nomadic Elf, so he wisely chose to keep the draw. Erno played a turn one Nightscape Apprentice followed by a Viashino Grappler on turn three. Meanwhile Geertsen had played a Nomadic Elf on turn two. On his third turn he played his third Forest and summoned a Thornscape Apprentice. Erno attacked with the Grappler on the following turn. Svend blocked with his Elf, and when Ekebom used his Apprentice to give the Grappler first strike, Geertsen cast Orim's Touch with a white mana he got from the Elf thus saving it. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/850.jpg)
+![](https://i.ormos.uk/4e/c1/4ec10043145ef25a9273a45346bcf62a973c2f2f5297db94029d7a9301206b8d.jpg)
 
 Geertsen summoned an Obsidian Acolyte on his fourth turn and attacked with the Nomadic Elf and the Apprentice. Ekebom summoned a Duskwalker, a Kavu Aggressor and a Cinder Shade on is next few turns, but they were all held back by Svend's defense that now included a Kavu Climber. 
 

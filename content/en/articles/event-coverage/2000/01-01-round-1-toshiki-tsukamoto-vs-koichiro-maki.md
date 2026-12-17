@@ -46,18 +46,18 @@ render_recovery: []
 ---
 *By Collin Jackson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/Feature1.jpg)
+![](https://i.ormos.uk/5a/84/5a84d4bdeeeb9b11e31aa8f3af9d6d8e6c8efa224d613817ce0717b99b51b54c.jpg)
 
 [Click here](https://web.archive.org/web/20000101000000/http://archive.wizards.com/eventarticle.asp?event=APAC00&name=997draft1) to learn more about these players and see how these players drafted their decks.
 
 Koichiro Maki started off game one with several large creatures, summoning two Snorting Gahrs and a Silverglade Elemental to his side. Tsukamoto held him off for a few turns with an Oraxid and a Defender en-Vec, but he knew that the fading counters wouldn't last for long. Tsukamoto used both of his creatures to block the Elemental, but Maki had a Flaming Sword. Tsukamoto prevented four points of first strike damage, exhausting his Defender, and Maki sacrificed a Spore Frog to keep the Elemental alive.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/Maki.jpg)
+![](https://i.ormos.uk/44/c8/44c86dcb5a2c9ac9bb1297089589b052a4f3fbc32496c6a74514a0295d0440ec.jpg)
 
 Tsukamoto used Dominate to take control of one of the Gahrs, but he had no answer for the powerful Elemental. A Diving Griffin and Withdraw bought him some time, but soon he scooped up his cards.
 
 Maki was no longer dominant in the second game, as his two Pygmy Razorbacks were no match for Tsukamoto's Stinging Barrier and Flowering Field. Maki had a Scoria Cat in hand that would put a quick end to the game, but unfortunately he was stuck at four land. His Razorbacks were pinged away, and his Ridgeline Rager was countered with Rethink.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/TSuko2.jpg)
+![](https://i.ormos.uk/5f/ea/5feabacdae62863c603ac2c38d04e125d52dff131a2bd6729261f39b719669a6.jpg)
 
 Drawing in his breath, Maki tapped the top of his deck and picked up the fifth land he needed. He played the Scoria Cat and immediately began to attack. Tsukamoto was down to six life and tried to use a Trenching Steed to save himself. But Maki played Panic Attack on all of Tsukamoto's blockers and tapped the rest of his lands, sending his Cat to a decisive 2-0 victory.

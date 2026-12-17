@@ -47,7 +47,7 @@ render_recovery: []
 ---
 *by Caroline Kert* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/fitzgerald.jpg)
+![](https://i.ormos.uk/69/4c/694ca526820e8bc5b0fbe73414de3693eafc69bc4b83ddc1effa8d092ffa7707.jpg)
 
 Fitzgerald entered the semi-finals after a quick 2-0 win against Chris Demaci. In contrast, Johns had just finished a match that had run for three games and about 110 minutes. So, Johns was geared up to fight a long tough fight. 
 

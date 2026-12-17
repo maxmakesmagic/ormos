@@ -171,7 +171,7 @@ The main removal engine here consists of a bunch of sweepers, with [Supreme Verd
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elixir%20of%20Immortality)](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir%20of%20Immortality)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicken)](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken)
+[![](https://i.ormos.uk/5d/b0/5db074cf2a850a52b0dcdd2a507193c83e9cd9a41a65cd9dcb378c03cedbbca7.jpg)](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken)
 
 The main drawback of the Cleansing version is its glacial slowness. That the WU deck is slow is already a given, but this is slow *even* for WU decks. If this deck doesn't draw [Supreme Verdict](https://web.archive.org/web/20140815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), it can't remove anything threatening from the board until turn six, and sometimes that's just unacceptable. If you don't have a [Last Breath](https://web.archive.org/web/20140815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath) for the opponent's [Pack Rat](https://web.archive.org/web/20140815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), you can occasionally just die to it, and [Domri Rade](https://web.archive.org/web/20140815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) goes ultimate before Cleansing when the WU deck is on the draw.
 
@@ -297,7 +297,7 @@ Sort by:
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Enlightenment)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)
+*   ![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Architect+of+Thought)

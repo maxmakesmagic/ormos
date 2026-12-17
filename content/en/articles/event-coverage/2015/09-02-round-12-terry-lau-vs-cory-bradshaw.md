@@ -46,13 +46,13 @@ render_recovery: []
 ---
 *By Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/FM12tlau.jpg)
+![](https://i.ormos.uk/27/58/275841ef2831cbc6c1a4f7e3d9b5e7b59d22cbe1870319aa6496bceb2ec5d29a.jpg)
 
 Terry Lau is an old-school Vancouver player who over the years has played as much Magic as the rest of his life has allowed. He made the Top 8 at PT - LA 4 (where he lost to eventual champion Steven O'Mahoney-Schwartz in a close semifinal). After that his marriage and an ankle injury prevented him from traveling to tournaments, but with Canadian Nationals in his home town this weekend nothing could keep him away. A 3-3 record in the draft meant that if he wanted to advance to Sunday's Top 8, he couldn't lose another match. He (along with longtime playtest partner Pete Radonjic) decided to run a copy of Alex Mitchell's Tinker deck. After four rounds Lau found himself 4-0-1 on the day and playing Cory Bradshaw in a feature match with Top 8 on the line: the winner is in and the loser is out. Bradshaw and his Angry Hermit deck have been near the top of the Swiss all day.
 
 Things looked good for Bradshaw when Lau took a mulligan and Bradshaw played a second turn Rofellos. However, all Bradshaw could do with Rofellos on his third turn was attack. In contrast, Lau's third turn included Thran Dynamo, Voltaic Key, and Masticore. Bradshaw then cast Plow Under, which kept Lau at six (!) mana.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/FM12bradsh.jpg)
+![](https://i.ormos.uk/e6/20/e6206814e4b303d9fb9e44605312a26c7a25ac609a1869ecd27a9853ea4a30f5.jpg)
 
 Over the next few turns, Lau killed all of Bradshaw's mana creatures, played a Phyrexian Processor (paying 7 life) and then killed a Skyshroud Poacher before it could search for its elf buddies. Bradshaw tried to keep up with a Deranged Hermit and a Masticore of his own, but he just couldn't do it.
 

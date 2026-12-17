@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/832.jpg)
+![](https://i.ormos.uk/16/46/16464ab9104ba34d770a62a05b63d1834bd8c00f23309bb67a0fd142f8cc25dd.jpg)
 
 The recently-renamed Limited Potato team again put forth Pro Tour veterans Scott Johns, Gary Wise, and Mike Turian. The German team Draften und Spielen (translated as 'Drafting and Playing' from the German) is made of Stephan Valkyser, winner of GP Antwerp; Christian Luhrs, a two-time Pro Tour Top 8 finisher in New York 1999 and Chicago 1999; and Patrick Mello, another solid Pro-Tour veteran. 
 

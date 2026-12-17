@@ -126,7 +126,7 @@ Sliver decks have been able to create Slivers for quite a while already. [Sliver
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Manaweft+Sliver)](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manaweft+Sliver)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Queen)](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen)
+[![](https://i.ormos.uk/c5/0d/c50db4d7c1f0cd72e398c475663f04fd241f25017a64738c7cc10e69208ba756.jpg)](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen)
 
 In the end, though, why debate which is better? Just run them both! Sliver Hive can help you get [Sliver Queen](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) onto the battlefield and can give you the extra Slivers if the Queen is reluctant to make an appearance at the top of your library.
 
@@ -216,9 +216,9 @@ This version is something a little different.
 
 This is a deck that puts Sliver Hive to maximum use. Every spell in the deck is a Sliver spell, and this is a full-on five color special! The Blades and [Shields of Velis Vel](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shields+of+Velis+Vel) are Changeling spells, which are treated as every creature type, so Sliver Hive can be used to cast those as well. This deck looks to stall things on the battlefield until there is a creature worth stealing. When you see the chance, cast one of your Velis Vel cards and turn an opponent's creature into a Sliver. At this point, you can use [Sliver Overlord](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Overlord) to steal it from your opponent!
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shields+of+Velis+Vel)](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shields+of+Velis+Vel)
+[![](https://i.ormos.uk/50/17/50170424d93b7817af817c60db5de9f3b3b5bae2fef1b10850188e0155f3e53f.jpg)](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shields+of+Velis+Vel)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Overlord)](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Overlord)
+[![](https://i.ormos.uk/2b/b4/2bb4cf0286fcfc3b6e9726707a3dd7c7c277e81cd37e008f76cf127412dcde60.jpg)](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Overlord)
 
 The deck has some obvious flaws and needs to be played carefully. [Necrotic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrotic+Sliver)s are a great way to get rid of opponents' problem cards, but if a [Necrotic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrotic+Sliver) is on the battlefield when you try and steal an opponent's creature, expect to see one of your permanents disappear. All Slivers get the ability, including ones that are only Slivers because you want to try and steal them.
 

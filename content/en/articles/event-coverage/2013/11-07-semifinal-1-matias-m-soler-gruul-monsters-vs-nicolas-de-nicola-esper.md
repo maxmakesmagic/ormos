@@ -50,7 +50,7 @@ One of the most painful aspects of Matias M Soler’s deck against Nicolas De Ni
 
 But De Nicola’s Esper deck had a decent game against just about everything in the field. If it got the right mix of discard, removal, and card draw, it would be easily able to take the match. Nicolas De Nicola cruised through the quarterfinals on his way here and he wasn’t afraid to do it again.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/SF%20De%20Nicola.jpg)
+![](https://i.ormos.uk/ae/b8/aeb8be3036df96e0b7bdc5a5bfc8e9eca3411530f02ba4033639b8932130caab.jpg)
 
 *Nicolas de Nicola*
 
@@ -70,7 +70,7 @@ Though in the second game Soler did not come out the gates close to as quickly a
 
 When De Nicola resolved a [Thoughtseize](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) on his fifth turn, Soler first responded by casting a Boon Satyr (drawn off the [Domri Rade](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) earlier), then splayed this hand: Xenagos, the Reveler, two Ghor-Clan Ravager, [Domri Rade](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade), [Pithing Needle](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) and two [Forest](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest). It looked pretty darn scary. And De Nicola already had a problem, as there was nothing he could do about the [Domri Rade](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) already on the board. Kept moving up and up in loyalty, and there was no [Detention Sphere](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) in sight.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/SF%20Soler.jpg)
+![](https://i.ormos.uk/66/d5/66d552f59d39c9a565095f1457bad5e65f212045a5fa599f5ea6bfad57ded07c.jpg)
 
 *Matias M Soler* 
 

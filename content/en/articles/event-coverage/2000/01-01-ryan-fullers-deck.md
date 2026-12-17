@@ -70,7 +70,7 @@ The start of deck-building was delayed slightly; as due to the large number of p
 *   Pledge of Loyalty
 *   Protective Sphere
 *   Restrain
-*   Strength of Unity![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPRA01/964.jpg)*Ryan Fuller*
+*   Strength of Unity![](https://i.ormos.uk/f4/c3/f4c3929da0f04652c3498d7eba3a4a45a0f43df3c131a1eb9543d0fac37c6098.jpg)*Ryan Fuller*
 *   Sunscape Apprentice
 *   Exclude
 *   Probe

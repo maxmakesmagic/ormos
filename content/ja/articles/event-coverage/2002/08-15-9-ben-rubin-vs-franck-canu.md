@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a851.jpg)*Superman Ben Rubin*　「Oh, so lucky!」
+![](https://i.ormos.uk/60/e5/60e5901bf850256b499ee724b5fc0bd35bcfddc2b123a9baad22a1b13dd02bd7.jpg)*Superman Ben Rubin*　「Oh, so lucky!」
 
 　山、森、沼。三枚並んだ Ben の土地を見た Franck が茶化す。茶化すのはいいんだけれど、ここから試合は大膠着。どのぐらい膠着したかというと。
 
@@ -114,7 +114,7 @@ render_recovery: []
 　うぉぉぉぉ。必死に方策を探す Franck 。何か何かないのかよぉ。きらりん。  
  　そして彼はただ一つの可能性を発見する。非常にか細く虚ろな蜘蛛の糸。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a852.jpg)　慎重にマナを計算した後、決して間に合う事の無い《遊牧の民のおとり/[Nomad Decoy](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomad+Decoy)(OD)》をキャストし、それを
+![](https://i.ormos.uk/bd/8a/bd8a937a37d252ae50c6d45af128128574f527cfc975050e6120c23638069b40.jpg)　慎重にマナを計算した後、決して間に合う事の無い《遊牧の民のおとり/[Nomad Decoy](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomad+Decoy)(OD)》をキャストし、それを
 
 　《忘却の掌握/[Grip of Amnesia](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Amnesia)(JU)》
 

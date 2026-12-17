@@ -269,7 +269,7 @@ render_recovery:
 ---
 Zabuton Nemonaut is made up of two-thirds of the team that won Pro Tour - New York 2000. Gary Wise and Mike Turian had to find a third player to replace the retired Scott Johns, but they didn't need to look outside of their CMU-TOGIT playtest group. Former U.S. National Champion Eugene Harvey has turned in an impressive pinch-hitting role. It is not unlike having Barry Bonds coming off the bench. The first part of their team name harkens back to Pro Tour Japan when the CMU crowd became obsessed with an expensive--and delicious--cut of meat at a local Korean Barbecue joint. The second part . . . ?
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a893.jpg)
+![](https://i.ormos.uk/0f/03/0f0336ddacc335530caabad3442515d63b56f2c0e1816ababdd84f98430560f4.jpg)
 
 Mount Cleverest features Jeff Cunningham, Tomi Walamies, and Brett Shears. While many teams choose their team names to play off of current Magic lingo (Barns & Noble or the Mixed Bag for example), their choice of team name is further confirmation that Jeff Cunningham marches to the beat of his own drummer and is hands down the funniest guy on the Pro Tour.
 
@@ -355,7 +355,7 @@ When asked if he could win without drawing Visara, a confident Eugene fanned out
 
 Zabuton was trying to figure out Gary's exact build--mostly whether or not he would splash for Forgotten Ancient. Normally the splash would be a no-brainer, but he had multiple double black spells as well as the triple white Angel. "Too bad you can't get Dragon Shadow on Akroma," laughed Turian. 
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a892.jpg)
+![](https://i.ormos.uk/28/e9/28e95b2c52be113f4c8ec4e1cb3d323f3637c91eb8d6605b0cd5a8badd05b675.jpg)
 
 "I have a felling she'll be okay. I didn't have much of a deck after the first pack. Akroma gave me an instant win condition and then two Skinthinners gave me answers to stuff." Then Forgotten Ancient came along to lure him into shaky mana. Gary took the bait and tried to figure out what mana to run, "I have triple white, double black and single green. But if I get the nuts draw . . ."
 

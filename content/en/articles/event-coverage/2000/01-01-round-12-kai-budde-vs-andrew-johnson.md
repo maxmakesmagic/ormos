@@ -44,7 +44,7 @@ archive_source:
   sha256: 7f799939658efc80e41abde0dab5f821fe7513f04331e11003305d46096415dd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/752.jpg)*Kai Budde vs. Andrew Johnson*
+![](https://i.ormos.uk/62/a3/62a353c2b3dfb2ecfa1c86dc8f5e1b163e9f95f5ebc640a81813046af3b4e97c.jpg)*Kai Budde vs. Andrew Johnson*
 
 ### The Matchup
 
@@ -58,7 +58,7 @@ Andrew went first, and both players kept their opening hands, throughout the mat
 
 The first game, Andrew started strong, with an early Benalish Trapper, Samite Pilgrim, and Rith's Attendant. Perhaps a bit surprised that he was playing the control deck in this matchup, Kai laid out a Mirrorwood Treefolk and Stone Kavu to stop the madness. While Andrew added a Faerie Squadron, Kai added a Sunscape Apprentice, Angelfire Crusader, and Thornscape Apprentice, as well as a second Stone Kavu. Soon, these creatures were swinging, and through some Trapper and Pilgrim manipulations, Andrew could only contain part of the damage as he went down to 13 life to start his ninth turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/753.jpg)*Andrew Johnson*
+![](https://i.ormos.uk/fe/ce/fece9f9fa697ce3658ee66027fe4f8a235c4e91e508c62b3519aae8346baa4a5.jpg)*Andrew Johnson*
 
 That turn, he finally drew the mountain he needed to play Illuminate (no kicker), and he roasted the Thornscape Apprentice for three, fearing an Explosive Growth in Kai's hand. (Andrew later admitted that his fear of the Growth was too strong that game, since he assigned blockers more fearfully than he should have in the mid-game.)
 
@@ -73,7 +73,7 @@ For game two, there was less of a clear, long-term momentum swing from Andrew to
 
 Andrew soon found enough beef, in the form of Rith's Attendant and Sea Snidd, to overwhelm Kai's Bloodfire bait. He also found a Magma Burst to get rid of the Apprentice and Disciple; but Kai used his Urborg Uprising to slowly bring them back in all of their miniature glory.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/754.jpg)*Kai Budde*
+![](https://i.ormos.uk/e1/5b/e15b68d84e1d28d04ef25797474c14f9a351138346ba99a4489023b0b880016b.jpg)*Kai Budde*
 
 By this time, however, Andrew's beef had the probable Player of the Year down to four life (Andrew was at 12). The German was reduced to chump-blocking a Crusader with a Sentinel to avoid even worse damage. Realizing that a single Illuminate would force a game three, Kai was relieved to find an AEther Mutation at the top of his deck, and used Andrew's Sea Snidd to grow five Saprolings. This meant Kai had played, or put in play, eleven creatures (if you don't count the double recursion, otherwise it's 13), none of which had a toughness greater than one, or a power greater than two without the Dega Disciple's help.
 

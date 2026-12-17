@@ -66,7 +66,7 @@ Twice before, the Grand Prix circuit has visited Portland, with the stop in 2010
 
 For Martin Jůza, that could be a very good sign, as the Czech master won [Grand Prix Portland](https://web.archive.org/web/20140731000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppor10/welcome) in style—taking his finals match over Thomas Kiene by the rarely repeated score of 2–0–1.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gppor10/finalBlurb.jpg)
+![](https://i.ormos.uk/5d/de/5ddefd0f17b5d414015d2c9b4a182ab2601aee16df5f8ba44cae96182804b83b.jpg)
 
 *I'm sure Martin Jůza is pretty happy to have this trophy from his last stop in Portland, but chances are good he'd trade it in a second for a trophy from this weekend instead.* 
 

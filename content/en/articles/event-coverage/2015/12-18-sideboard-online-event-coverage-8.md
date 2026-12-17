@@ -52,7 +52,7 @@ render_recovery: []
 
 **Casey McCarrel vs Nate Clarke** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/USNAT99/images/R1McCarrelClarke.JPG)
+![](https://i.ormos.uk/23/a5/23a58403a26865b94819a5f3c4f4e9477fdd9b7325529c2ec47926e1baeb589e.jpg)
 
 Game 1: McCarrel, playing an agressive GR deck, won the coin flip, but chose to draw first. Clarke elected to keep an opening hand of six Plains and an Opal Titan. After trading land drops for the first few turns, McCarrel dropped a Titania's Chosen. 
 

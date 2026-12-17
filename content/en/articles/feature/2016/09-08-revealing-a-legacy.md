@@ -78,7 +78,7 @@ render_recovery:
 ---
 I remember when I was fourteen years old. *Champions of Kamigawa* came out, and with it came this little card:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Extraction)](https://web.archive.org/web/20160908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction)
+[![](https://i.ormos.uk/77/b9/77b92f405184fa803f595ea1e329f9e7fa7f15e556eee2383a01543700f32775.jpg)](https://web.archive.org/web/20160908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction)
 
 As soon as [Cranial Extraction](https://web.archive.org/web/20160908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) hit the internet, the buzz began. People started to talk about all the decks it would see play in. All the strategies it would negate. All the strong ways you could use the card, both offensively and defensively. It was one of the most sought-after cards in the set.
 

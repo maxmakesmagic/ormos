@@ -50,7 +50,7 @@ En un partido muy interesante, se enfrentaron dos mazos basados en poderosos enc
 
 Pedro con su T. S., Tradewind Rider y Surviva of the Fittest, contra el Thawing Oath de Damian. 
 
-A primera vista, el partido será para en quien logre jugar hacer pasar antes su encantamiento.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBA00/918.jpg)
+A primera vista, el partido será para en quien logre jugar hacer pasar antes su encantamiento.![](https://i.ormos.uk/9e/1c/9e1ca0af52b30da7a232a6368ce201041c58bf8a504aec74b16282afb09c8772.jpg)
 
 Petruza logra la primera ventaja, la de tierras, al bajar en su tercer turno un Thawing Glaciers. Pedro pega casi inocentemente con un Spike Feeder. 
 

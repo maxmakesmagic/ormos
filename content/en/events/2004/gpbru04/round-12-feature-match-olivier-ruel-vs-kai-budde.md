@@ -71,7 +71,7 @@ render_recovery:
   - Somber Hoverguard
   occurrences: 16
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fm15_1.jpg)
+![](https://i.ormos.uk/cd/09/cd09baf2e49438370d49fd94f3b2b928090e37d806bb809e8ea2a29564ae4014.jpg)
 
 Kai:"Boarding out lands again?"  
  Olivier"Thats what I do every round and still get mana flooded"
@@ -117,7 +117,7 @@ Olivier has a turn three Wood Elves followed by a Solemn while Kai has turn one 
 
 Kai: "One Clamp."
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fm15_2.jpg)
+![](https://i.ormos.uk/57/78/5778f4d6c8527288afbac9ac2b268583ef3e7b589ac38d24a726ccfae3aeedc4.jpg)
 
 Olivier agrees but their respective deck fail to deliver and Olivier gets a Symbiote to get even more lands. He then adds a third Solemn while Kai topdecks a Ravager that seems pretty good with this Disciple out with nine artifacts out, Olivier being at eleven lives. But Olivier has his own topdeck... a Skullclamp! He sacs his Bird and his Wood Elf only to play another Bird and sac it as well then plays a Baloth, a Bird and a Treillis.  
  Kai: "Comooooooooooooooooon Disciple."  

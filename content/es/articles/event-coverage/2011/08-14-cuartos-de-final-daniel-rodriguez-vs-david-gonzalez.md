@@ -60,7 +60,7 @@ No hay muligans y en los dos primeros turnos Daniel juega un [Spellskite](https:
 
 David juega una [Inquisition of Kozilek](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) y ve dos [Into the Roil](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil), un [Dispel](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel), un [Splinter](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter) Twin y una Montaña, decidiendo quitar el [Dispel](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel). Y acaba su tercer turno jugando un [Squadron Hawk](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) que se trae al resto de la pandilla.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/spnat11/CIMG2002.jpg"></div>&#10;&#10;			<div><i>El sombrero de la suerte de David</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/0e/34/0e34f2138c1eb2a781cefb59a1d0c1452e6bd3b12abe1cdc02775db0e9aaeace.jpg"></div>&#10;&#10;			<div><i>El sombrero de la suerte de David</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -80,7 +80,7 @@ Parece que el sombrero ha sido un buen amuleto durante todo el torneo, veremos s
 
 La segunda partida empieza otra vez con unos halcones de segundo, empezando a mermar las vidas de la [Splinter](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter).
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/spnat11/CIMG2007.jpg"></div>&#10;&#10;			<div><i>¿Qué habrá robado? Parece sorprendido...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ae/a2/aea25c5f52255177862663d264138364d6b3c10ea7cb338d6688f0f6df3665e8.jpg"></div>&#10;&#10;			<div><i>¿Qué habrá robado? Parece sorprendido...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -96,7 +96,7 @@ Varios [Ponder](https://web.archive.org/web/20110814000000/https://gatherer.wiza
 
 David encuentra unos halcones que van poniendo la cosa tensa, y una [Inquisition](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition) of kozilek revela un [Inferno Titan](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) y un [Dispel](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel), siendo este último el descartado.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/spnat11/CIMG1999.jpg"></div>&#10;&#10;			<div><i>Los amigos de ambos observan concentrados</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/9f/c1/9fc1d0e3cf2e927a8bcfd2f82093293ef9b524c24eb2e5bc57a939077730ec97.jpg"></div>&#10;&#10;			<div><i>Los amigos de ambos observan concentrados</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

@@ -1191,7 +1191,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/natjp03/a968.jpg)5-1ライン。  
+![](https://i.ormos.uk/71/e3/71e3e4786c111f6b328a2ec30590c563037182e757745ff2dbe1c289848d37ec.jpg)5-1ライン。  
  ベスト8に残る条件が9-3の上位のため、なんとしてもここで2勝はしておきたいところ。そんなラインに強豪が集った。
 
 １．三原槙仁 九州地区予選  
@@ -1259,7 +1259,7 @@ render_recovery:
 
 ### ●レギオン
 
-![](http://www.wizards.com/sideboard/images/natjp03/a970.jpg)
+![](https://i.ormos.uk/e5/a2/e5a275e21512468157df05985dcb53c3f4f60ebf41899c7162cd10a119c59c0f.jpg)
 
 １パック目で各人が大体の色を確定させたが、１番の三原がオンスロートの最終パックで《暴動/Insurrection》をピックしたことから、今後どう動くかが注目される。
 

@@ -48,7 +48,7 @@ Going into Round 6, Steve Wolfman and Level 6 mage Olivier Ruel find themselves 
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm6_ruel.jpg)*Olivier Ruel faced elimination in Round 6.*
+![](https://i.ormos.uk/3d/b4/3db42014de219813de64a9bd788e51a5d785c77fdd089c02204cffffac4c400d.jpg)*Olivier Ruel faced elimination in Round 6.*
 
 Neither Ruel's black-white deck or the blue-red draft offering from Wolfman exactly fired out of the gates. This was hardly surprising from Ruel who had to double-mulligan his hand, but given the aggressive nature of Wolfman's deck it suggested unfortunate draws on both sides of the board.
 
@@ -70,7 +70,7 @@ Wolfman 1, Ruel 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm6_wolfman.jpg)*Wolfman didn't let up in Game 1.*
+![](https://i.ormos.uk/71/0b/710b8443b0c2848c15fcea457b6a604753c0f6364b2a04b6d8b8a34f601ece1e.jpg)*Wolfman didn't let up in Game 1.*
 
 On the draw, it was Wolfman's turn to mulligan this time, but this didn't stop him from racing out of the gates, matching Ruel's [Split-Tail Miko](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Split-Tail+Miko) with an [Akki Underling](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Underling). It was the Frenchman to first gain the initiative though, with an unanswered [Villainous Ogre](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Villainous+Ogre), followed up swiftly by [Moonlit Strider](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonlit+Strider).
 
@@ -82,7 +82,7 @@ A [Hail of Arrows](https://web.archive.org/web/20050708000000/https://gatherer.w
 
 Frosty the Ogre was slowed by Ruel's Miko keeping [Moonlit Strider](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonlit+Strider) alive, and for a token moment until [Yamabushi's Flame](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yamabushi%27s+Flame) targeted [Split-Tail Miko](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Split-Tail+Miko), forcing the Strider to go to the graveyard one way or another. With a [Goblin Cohort](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Cohort) and a hand gesture, the turn was at an end for Steve.
 
-![Hail of Arrows](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hail+of+Arrows)
+![Hail of Arrows](https://i.ormos.uk/37/a3/37a38d2818f69b9d6ef99b2e0e8fde2bf7f05838571d7d0ec91e6318d0052814.jpg)
 
 Ruel had the perfect answer to [Frost Ogre](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Ogre) in the pint-sized form of [Samurai of the Pale Curtain](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samurai+of+the+Pale+Curtain). We are in England, where pints and pints and the uncommon sight of samurai is one that demands respect. Someone should have told the [Frost Ogre](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Ogre). He was replaced by the somewhat inferior [Shinka Gatekeeper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinka+Gatekeeper), and a [Frostwielder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder) before the turn ended.
 
@@ -94,7 +94,7 @@ On his second land draw he exclaimed in French "Ce ne pas vrai!" or "This is unt
 
 He cast [Torii Watchward](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torii+Watchward) and passed, intensely looking at the board. Wolfman simply attacked in with his [Akki Underling](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Underling), who was not being helped by Wolfman's hand of three cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm6_wolfman_oruel.jpg)*And with the handshake, Olivier's tournament was over.*
+![](https://i.ormos.uk/c3/bc/c3bcbc2c31dd3108936b73ee9b07c9dfe0894c6c41bb9d9e094a8ea11a97eaf7.jpg)*And with the handshake, Olivier's tournament was over.*
 
 The next turn both Ruel's creatures attacked. A [Consuming Vortex](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Vortex) on the [Villainous Ogre](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Villainous+Ogre) was enough to end his hopes of doing the final point, while the Wayward was chump-blocked by the cohort, and subsequently shot by [Frostwielder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder).
 

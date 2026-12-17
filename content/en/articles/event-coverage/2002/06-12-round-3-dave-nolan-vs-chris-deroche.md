@@ -56,7 +56,7 @@ As Nolan was laying out the cards, another player came over, whispered something
 
 Deroche got his Psychatog countered, and cast Standstill – which Nolan allowed to resolve. Nolan did not hesitate to break the Standstill just a few turns later, to cast Prophetic Bolt at the end of his opponent's turn. It resolved, netting Nolan another Prophetic Bolt, so he rinsed and repeated at the end of Deroche's next turn. With eight cards in hand, Nolan cast Fire, bringing his opponent down to ten life points. He now needed to get four more lands into play to cast Urza's Rage for the win.
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
 Nolan resolved another Fact or Fiction. Desperate to keep him from getting to twelve mana, Deroche offered him a very attractive pile of 2 Counterspells and a Repulse as opposed to a pair of lands. Nolan took the lands anyway, aware that his opponent was unlikely to have any answer to Rage in his deck. Deroche cast a Fact or Fiction of his own, but it did not reveal anything helpful. He ended up picking up two lands and an Aether Burst.
 
@@ -68,7 +68,7 @@ Deroche started out with a turn 2 Familiar. Down a game in a slow matchup, he wa
 
 Duress took out Nolan's Fire/Ice leaving a very solid hand full of permission and burn. Both players took turn laying lands, with Familiar doing its job and attacking for one every turn. Deroche did not let Bolts resolve this time, countering one with Circular Logic. He then fought another counter battle for Fact or Fiction, but lost it to double Gainsay.
 
-![Upheaval](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upheaval)
+![Upheaval](https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg)
 
 With Nolan tapped out, Deroche cast Upheaval and re-summoned his Nightscape Familiar. It continued the beatdown, but the second one was countered when Deroche tried to cast it with four lands in play. Fact or Fiction refueled his hand, providing a pair of Counterspells. He drew another Counterspell from Nolan by casting a third Familiar, not fighting over it, but holding on to his own permission spells. He did fight over Meddling Mage, preventing Nolan from casting a blocker.
 

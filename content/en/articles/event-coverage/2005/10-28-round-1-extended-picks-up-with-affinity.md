@@ -44,7 +44,7 @@ archive_source:
   sha256: e77c8b58b4faa0e81483a3aae74099b27992d8664b81db069e07456beee58e2c
 render_recovery: []
 ---
-Olivier Ruel enters this weekend as the frontrunner in the Player of the Year race. With one Pro Tour and Worlds left in the season, he has a three-point lead over Gadiel Szleifer and Masashi Oiso, and this year the Top 10 is officially crowded, with only ten points separating the first six players on the list the title is anyone's to win. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm1_ruelsoh.jpg)*A quick exchange of player cards was a prelude to a quick match.*
+Olivier Ruel enters this weekend as the frontrunner in the Player of the Year race. With one Pro Tour and Worlds left in the season, he has a three-point lead over Gadiel Szleifer and Masashi Oiso, and this year the Top 10 is officially crowded, with only ten points separating the first six players on the list the title is anyone's to win. ![](https://i.ormos.uk/2b/90/2b9087b6479065821c72f726c8e7c9a9a48e6e6dfef0f4f6b67113455dd4e656.jpg)*A quick exchange of player cards was a prelude to a quick match.*
 
 Sitting across from Ruel is none other than Terry Soh, the young Malaysian who exploded onto the Magic scene last year at Worlds and managed to defeat Tsuyoshi Fujita in the finals of the Magic Invitational, thus ensuring that his face will be immortalized on a Magic card.
 
@@ -54,7 +54,7 @@ The players began the match by trading player cards of themselves for their pers
 
 Soh kicked things off with [Seat of the Synod](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod), [Ornithopter](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter), and [Chromatic Sphere](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere). Olivier high-fived him on his turn after laying a [Darksteel Citadel](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel), congratulating the Malaysian Sensation on his choice of deck. [Terrarion](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terrarion) and [Frogmite](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) followed for Soh, while Ruel lagged a bit with [Arcbound Worker](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker) and [Talisman of Dominance](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Dominance).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm1_ruel.jpg)*Olivier contemplates the Affinity mirror match.*
+![](https://i.ormos.uk/bc/83/bc83e5d77a5bcbf33d0c9c1785b4ff18f50ade1597ea3d662985659a885a4be2.jpg)*Olivier contemplates the Affinity mirror match.*
 
 Soh's next turn brought five extra cards to his hand via his draw, [Terrarion](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terrarion), the Sphere, and a [Thoughtcast](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast). Before using the two-mana artifacts, however, he locked in his affinity costs and cast a [Somber Hoverguard](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) as well. Ruel drew only one card on his turn, but his plays were just as significant, casting an [Arcbound Ravager](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) and [Myr Enforcer](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) before passing the turn.
 
@@ -66,7 +66,7 @@ Soh 1 - Ruel 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm1_soh.jpg)*Soh stalled in Game 2.*
+![](https://i.ormos.uk/10/0b/100bf703e9a6dd0825917d6e133905e3a1df9f2daf06c391f513b76679344dc0.jpg)*Soh stalled in Game 2.*
 
 Olivier's combo elements showed up in Game 2, throwing down an [Underground River](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+River) on turn three before casting the Soratami Ascendant and a [Cranial Plating](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating). [Electrostatic Bolt](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt) from Soh killed Erayo before he got a chance to become truly obnoxious, but Soh was color-screwed and mana-screwed, while Ruel had a robotic army reminiscent of bad Will Smith movies based on Isaac Asimov books. Rumors as to whether or not Olivier sports a mechanical arm have yet to be denied.
 

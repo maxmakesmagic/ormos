@@ -228,7 +228,7 @@ Main deck, I'd rather just try and make the Sliver angle as strong as possible a
 
 Similar to [Creeping Renaissance](https://web.archive.org/web/20130819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Renaissance), it's a nice countermeasure against board sweepers. However, the other two modes aren't that exciting to me: this deck already has a Sliver for double strike, and once you amass your Sliver army the 4 points will seldom make the ultimate difference. I really want to play as many creatures as I can here and, so, while this is a reasonable sideboard card, I'd rather cut it for some more creatures. 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Door+of+Destinies)](https://web.archive.org/web/20130819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies)
+[![](https://i.ormos.uk/12/73/127389343c876fc1825115070e48fba5bb58cb1f452e60955c4f817f73b65092.jpg)](https://web.archive.org/web/20130819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies)
 
 The Door can be quite powerful if put into the right tribal deck. Suddenly, your creatures are growing to absurd heights. However, oddly enough, Door isn't quite as potent with Slivers as with some other tribes.
 
@@ -1232,9 +1232,9 @@ Have fun with Slivers, and I'll be back next week with one final look at *Innist
 Gavin  
 [@GavinVerhey](https://twitter.com/GavinVerhey)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Top.jpg)
 
@@ -1246,7 +1246,7 @@ Gavin
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
 
-![Gavin Verhey](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_gavinverhey.jpg)**Gavin Verhey**  
+![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  
 [Email Gavin](https://web.archive.org/web/20130819000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Gavin%20Verhey%1Aamp;amp;headline=[Sliving%20the%20Good%20Life] "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20130819000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Gavin%20Verhey)  
 [ReConstructed Archive](https://web.archive.org/web/20130819000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=ReConstructed%1Aamp;description=ReConstructed)  

@@ -66,7 +66,7 @@ CMU is a great and storied team, from the early years of Buehler and Lauer, to t
 
 These last six months have convinced me more than ever of the importance of having a strong team around you. Yes, ***Magic** Online* is a powerful tool, one that allows you to practice with some of the game’s best (or at least, learn hard lessons from them), but if you’re like me and need the big bucks as incentive to really bear down and focus, the program will turn you lazy. It does everything for you, reminding you of upkeeps, cards in the graveyard and so on and frankly, it’s the equivalent of playing **Magic** with a maid service: When you play tournament **Magic**, you don’t want to have learned to rely on anyone else in the mechanical capacities of the game, and if you aren’t up to doing it yourself, you might as well go home.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/911.jpg)
+![](https://i.ormos.uk/91/ff/91fff95585ab9fac412cb5039e2919881e6d9948ab0da863b2f72335ce40e802.jpg)
 
 For the last half year, more or less, I’ve been working with a core team whose members, Budde, Baberowski, Blume, Mello and Larkin, I consider to be the finest group of players in the world. Gentlemen one and all, they’re also good friends, each of whom I’d love to have as a teammate living in my town because of the good times and good minds they bring to every gaming experience. As much as I love them though, there’s little they can do to help my individual game. They each live an ocean away and while I appreciate the sometimes dead weight I’ve asked them to carry from time to time, it’s a burden I’m not too happy with. In other words, if I want to keep, or start, playing this game at a professional level, it’s time to move on to livelier pastures. That, one very good friend, good players, cheap rent, O fries and relative peace and quiet are the reasons I’ve decided to move to the Pitt. 
 
@@ -76,7 +76,7 @@ Simple: this is the time where those players without teams are still scurrying a
 
 **Kai Budde, Dirk Baberowski and Marco Blume** – No big surprises here. Sure the streak is over, but that doesn’t mean these guys are anything short of the best team of all time. Regardless of what other team ups arise, they’re the favorites.
 
-![](http://www.wizards.com/sideboard/images/gpcle02/920.jpg)
+![](https://i.ormos.uk/36/cb/36cbe79b03ffe42fa971942bc863f65dfa1a677cf5edf4e15ea209bc141230c0.jpg)
 
 **Osyp Lebedowicz, Antonino De Rosa, Morgan Douglass** – Osyp and Morgan were to team with Nick Eisel until the suspension ended that hope. They quickly picked up Antonino, who not only fills those shoes but overflows them.
 
@@ -98,7 +98,7 @@ Simple: this is the time where those players without teams are still scurrying a
 
 **Jelger Wiegersma, Frank Karsten, Victor van den Broek** – The second best team on the planet? Karsten has been called “the European Turian” and the reputation is deserved. These guys have been together for a long time and are presently third in the rankings. That, by the way, is the lowest they’ve been for some time.
 
-![](http://www.wizards.com/sideboard/images/usnat02/925.jpg)
+![](https://i.ormos.uk/7e/a8/7ea80944ec986d4f0749773e8a706c90dee23e7fea7d473277ebeb27634f7510.jpg)
 
 **Gary Wise, Mike Turian, Eugene Harvey** – Hey, Mike and I won a PT in the format once. Might as well try it again. With the move to Pittsburgh, I’ll be able to test regularly with the boys. I like our chances. This team up, by the way, was decided upon long before my match with Neil Reeves in Chicago.
 
@@ -112,7 +112,7 @@ Simple: this is the time where those players without teams are still scurrying a
 
 Gabriel Nassif, Amiel Tenenbaum, Farid Meraghni – The French whiz kids, these three aren’t 100%, especially with Farid having fallen off the train. If Canu, Haim and Levy are together, that wouldn’t leave too many options for that third chair.
 
-![](http://www.wizards.com/sideboard/images/mi02/986.jpg)
+![](https://i.ormos.uk/a3/99/a399412da5621f6fe1442e3aef56b2fd9397737a78b0ce8e3e72d6e09b09ed0d.jpg)
 
 **Diego Ostrovich, Carlos Romao** – Latin America’s two favorite sons are very likely teaming up with one another, but with no clue as to who their third is. Fortunately, Diego’s having a good season since their mutually strong finish at Worlds a year ago, so they should manage the points requirement regardless of who fills seat C.
 
@@ -124,7 +124,7 @@ Ben Rubin, Brian Kibler, Ken Ho – Ho was targeted as a potential third by Jeff
 
 **Florent Jeudon, Olivier Ruel, Antoine Ruel** – No longer called Black Ops, it doesn’t really matter what their name is as long they keep on winning. The winners of the first team Masters, these guys have been playing together successfully for a long time.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat02/842.jpg"><br><i>Personality clash: Will Mikey get along with Ed Fear?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/27/e9/27e9520929e721d3674858b84cb736fc6d48149761b286711add657be4553555.jpg"><br><i>Personality clash: Will Mikey get along with Ed Fear?</i></td></tr></tbody></table>
 
 **Ken Krouner, Ed Fear, Mike Pustilnik** – One of the strangest team ups to be confirmed thus far, personalities don’t diverge much more than those of Fear and Mikey P, who finally decided to end his professional relationship with Gary Krakower and Matt Vienneau.
 
@@ -136,13 +136,13 @@ Ben Rubin, Brian Kibler, Ken Ho – Ho was targeted as a potential third by Jeff
 
 ### Free Agents
 
-![](http://www.wizards.com/sideboard/images/PTNOR01/712.jpg)
+![](https://i.ormos.uk/c9/6c/c96c35a54d4e72bdf97fd08c4ecb0580ed7856857f6c4b6ececefc198b5d4ca1.jpg)
 
 **Tomi Walamies** – The best of this crop, Walamies was headed towards retirement before finishing second at Venice, but the positive aspects of that experience have him on the comeback trail. His options at the moment seem limited at best and it’s almost a certainty he’ll be the best player on his team.
 
 **Brian Davis** – Having only recently fallen off of the Masters, BDavis now actually needs three points to qualify for Worlds, but he’s still undoubtedly one of the better players out there right now. With his teammates from a year ago (The OMS brothers) retired, he needs a new squad.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/856.jpg)
+![](https://i.ormos.uk/d3/47/d34763133263f5a46542a00e6bcf1d0bfafb85f8d45b7af0f7511a3488919373.jpg)
 
 **Jeff Cunningham** – While the plan all along was to team up with Shears, the two have been denied by so many potential thirds that the possibility of a split is eminent. Cunningham wasn’t too pleased with teammate Brian Hacker falling asleep at the table a year ago, so it will be interesting to see if he and Gab Tsang can come to some kind of an agreement.
 
@@ -152,7 +152,7 @@ Ben Rubin, Brian Kibler, Ken Ho – Ho was targeted as a potential third by Jeff
 
 **Markus Joebstl** – A potential third for the Brucker/Lippert team up, Joebstl has quietly ascended to the title of Austria’s best player in the wake of Ben Klauser’s disappearance from the Pro Tour.
 
-![](http://www.wizards.com/sideboard/WORLDS2000/images/126.jpg)
+![](https://i.ormos.uk/cd/78/cd78888d0a3658396c96de378a0853d2952475d3ab08d4d34d9f0bedf046790a.jpg)
 
 **Gab Tsang** – The original Juggernaut kind of missed the boat on team politicking, leaving himself without options among established pros when really, he should have many after holding onto his teammate with Hacker for one year too many. The guess here is that he teams with Toronto’s newest gravy trainer Richard Hoaen, possibly picking up Cunningham as their third.
 

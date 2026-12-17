@@ -44,7 +44,7 @@ archive_source:
   sha256: 01ee542df8de889d78fc420d207312122ca3f27bb2d5cf1a0bd625dcb7cdbc00
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpaus04/sonne.jpg)
+![](https://i.ormos.uk/58/8d/588da97493124914ef03f9cc6ce0dae1394c4ab7bff867bd32130903a1683a3f.jpg)
 
 **Name:** Jonathan Sonne
 
@@ -100,7 +100,7 @@ render_recovery: []
 
 **What is currently on your MP3 player?** What's a MP3?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpaus04/prochak.jpg)
+![](https://i.ormos.uk/45/4e/454e4b2e062d2659efafcfca0e659144e38df654621020d2c594d95e3ad20dd5.jpg)
 
 **Name:** Chris Prochak
 
@@ -128,7 +128,7 @@ render_recovery: []
 
 **What is currently on your MP3 player?** Killers, Chick Corea, 303 Infinity
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpaus04/thompson.jpg)
+![](https://i.ormos.uk/81/49/81490391307cadd83fbec1a4d3e5ee520de7dbf3122f248ba3f0e924200c0698.jpg)
 
 **Name:** Gerry Thompson
 
@@ -156,7 +156,7 @@ render_recovery: []
 
 **What is currently on your MP3 player?** Guys in masks who yell.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpaus04/levin.jpg)
+![](https://i.ormos.uk/0d/58/0d58e37e718ce62added8e1909d67225156fc032f63b1243356eec7ca32f2f6f.jpg)
 
 **Name:** Eugene Levin
 
@@ -184,7 +184,7 @@ render_recovery: []
 
 **What is currently on your MP3 player?** The Shins
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpaus04/jacob.jpg)
+![](https://i.ormos.uk/1c/29/1c29f3a746650ce5ca2e62ad37a58d487e46faa66a4c27a13c313f0526b404e7.jpg)
 
 **Name:** Michael Jacob
 
@@ -240,7 +240,7 @@ render_recovery: []
 
 **What is currently on your MP3 player?** I'm from Arkansas. MP3s haven't gotten there yet.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpaus04/mthompson.jpg)
+![](https://i.ormos.uk/ce/4e/ce4ed4a2993076e180fc9ce7aa4961e7335b77fd165d001e585bb2c480a691d0.jpg)
 
 **Name:** Mike Thompson
 

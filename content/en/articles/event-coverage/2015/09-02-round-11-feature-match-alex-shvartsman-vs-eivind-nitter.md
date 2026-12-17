@@ -44,7 +44,7 @@ archive_source:
   sha256: 3dfe563c544d5f82a0b55a133706ec38b83d9b7796435dc4d84b9699ecb262ac
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/907.jpg)*Alex Shvartsman*
+![](https://i.ormos.uk/4e/44/4e443a60bc621b8c998d91e2b37cc0b1cef650824c6284c14f94024ebf373503.jpg)*Alex Shvartsman*
 
 Even though there were three rounds remaining, Round 11 here at Grand Prix Gothenburg featured two players playing for one of those coveted Top 8 spots. Eivind Nitter from Norway was at 9-0-1 while his opponent Alex Shvartsman had a 9-1-0 record. A win here would most likely secure a Top 8 spot.
 
@@ -66,7 +66,7 @@ With Nitter at four lives, Alex attacked with the Angel and the Knight. Nitter r
 
 Both players, and especially Alex, were now very anxious to finish the third game within the time limit, of which there were thirteen minutes remaining. Alex even shuffled his deck so fast that he accidentally dropped it on the floor. After gathering his cards he finished shuffling and presented his deck - ready for the third game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/915.jpg)*Eivind Nitter*
+![](https://i.ormos.uk/b0/06/b0062f8ce3ecf8771298c2a0c19190dd918480b7efe073a667223c38576d06f6.jpg)*Eivind Nitter*
 
 Nitter started and came out fast with creatures on turn two and three, and by the time turn five came around he was attacking with two Horned Kavus and a Pouncing Kavu. Alex at the time had no creatures in play, and his only play in this game thus far was a Glimmering Angel which he had traded for one of Nitter's 2/2's the turn before.
 

@@ -70,7 +70,7 @@ Jon Finkel needs no introduction but his opponent is a hometown hero. To the res
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptven03/a904.jpg)
+![](https://i.ormos.uk/96/67/9667be455bf971d191ab424593516f2cb6b42ab9d499e62881fbc0866cd56afe.jpg)
 
 After a lengthy wait for a deck check it was revealed that Jon had misregistered his deck. Rather than listing his Akroma's Vengeances he had listed Akroma's Blessing twice. His penalty? A game loss and fix the decklist.
 

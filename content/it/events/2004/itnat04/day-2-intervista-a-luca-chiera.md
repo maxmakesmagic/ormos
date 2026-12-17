@@ -53,7 +53,7 @@ archive_source:
   sha256: 743c350a863c640525ba1307dd14826ae61fae4c02eb83a5453df4b4d0922e77
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/feat2_1.jpg)
+![](https://i.ormos.uk/c3/87/c387a5d6698edb8ba7dc703e82a4b2d6025da94eea906906c7d39b77f618ce9d.jpg)
 
 Qualche domanda a uno dei giocatori che puntano al titolo, Luca Chiera, già Campione italiano nel 2000:
 

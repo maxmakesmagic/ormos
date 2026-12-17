@@ -44,7 +44,7 @@ archive_source:
   sha256: 1f38e2c1407fd400f603ceecbaa5d4bdd5eb973fbcfd2af805741baaf63ab9d3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/958.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/a6/69/a669981a148638b4304b8fb38bcbaab827cdb9eaa8822563b89208c4abd38359.jpg)*Olivier Ruel*
 
 Both of these experienced competitors were 5-0 going into this round. Olivier was accompanied in this match by a menagerie of stuffed farmyard animals - and suffering from their influence - Alex had to take a mulligan.
 
@@ -72,7 +72,7 @@ Instead he Lobotomized Alex, getting rid of two Voids from his hand and two more
 
 Alex had the mana to play the Battlemage and it's kicker ability, and did so. Olivier discarded Hobble, and Dromar's Charm, leaving him with another Charm and a Fact or Fiction in hand. Shvartsman swung with all his guys as Olivier did nothing - the Thunderscape Battlemage died to Galina's Knight but the attack reduced him to nine. Ruel used his Fact or Fiction, and this allowed him to find a Crusading Knight. Despite this he was very low on life as Alex had a Shivan Zombie, which the Frenchman couldn't block, and Alex still had his Pyre Zombie in play from the third turn. Olivier had to use a Dromar's Charm to stay alive as Alex attacked with all his creatures.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/959.jpg)*Alex Shvartsman. In the background, hardworking judge Cyril Grillon*
+![](https://i.ormos.uk/e0/15/e01517976f9e9686368f1faba1b7716d95e87eeea510dee350e9d19823d41e62.jpg)*Alex Shvartsman. In the background, hardworking judge Cyril Grillon*
 
 This all-out attack meant that Olivier could swing back with Crusading Knight and Galina's Knight, and put Alex on six. Ruel top-decked an Absorb, which gave him exactly enough time to win with the Crusading Knight, since Shvartsman now had to recast the Pyre Zombie to win.
 

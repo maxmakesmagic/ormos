@@ -257,7 +257,7 @@ I'm sure I've jumped the gun here, as there are bound to be more cool Ninjas in 
 
 The final deck is a blue and black discard-based deck. [Oona's Blackguard](https://web.archive.org/web/20120524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%27s+Blackguard) was an amazing find. Ninja in the Student and copy it. The real Blackguard will catch the fake one and give it a +1/+1, and when it hits your opponent, both of their triggers will occur. So, double the discard! Other fitting Rogue cards include [Thieving Sprite](https://web.archive.org/web/20120524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Sprite) and [Noggin Whack](https://web.archive.org/web/20120524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noggin+Whack).
 
-![Thieving Sprite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thieving+Sprite)
+![Thieving Sprite](https://i.ormos.uk/6c/fd/6cfdbeab5ecd9ea25d77b5162d216a8a06902fb7e988522ae9bae284a0bdefb0.jpg)
 
 ![Guul Draz Specter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Guul+Draz+Specter)
 

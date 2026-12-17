@@ -199,4 +199,4 @@ But unless you have eight or more Vampires in your deck (and preferably somethin
 
   
 
-![](http://wizards.com//mtg/images/daily/features/banners/ISD_ArticleFooterBanner_MTGOoutnow_Top.jpg)![](https://i.ormos.uk/21/0c/210c4f783ebb895a2393c23b6a553dd97ddb4846a029d152cca2e6c75ac13a54.jpg)[![](https://i.ormos.uk/41/3e/413eecb73f09eb7faeb80fd74dc4f80e135ee873e1be1a4eb5ecdd4defaf5643.jpg)](https://web.archive.org/web/20111018000000/http://archive.wizards.com/Magic/Digital/MagicOnline.aspx)
+![](https://i.ormos.uk/2e/ea/2eea5340cdd0dba73d5f385f14cc08886d65f82475212a4c42f64675348f23a1.jpg)![](https://i.ormos.uk/21/0c/210c4f783ebb895a2393c23b6a553dd97ddb4846a029d152cca2e6c75ac13a54.jpg)[![](https://i.ormos.uk/41/3e/413eecb73f09eb7faeb80fd74dc4f80e135ee873e1be1a4eb5ecdd4defaf5643.jpg)](https://web.archive.org/web/20111018000000/http://archive.wizards.com/Magic/Digital/MagicOnline.aspx)

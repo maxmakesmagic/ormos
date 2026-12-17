@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Sean Fitzgerald is no stranger to Grand Prix Top Eights; he won Grand Prix Phoenix just over a year back. Robert Dougherty has a list of accomplishments as long your arm, winner of several major team events with Your Moves Games, and has a pair of PT Top 8s to his name as well. Fitzgerald seemed excited, while Dougherty was cool and calm, with the legendary YMG patience. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/167QFFitzgerald.jpg)
+![](https://i.ormos.uk/eb/c9/ebc93524cff8756cf20fac7063374a005ae9b715ca7068b7dc857c0413f001a8.jpg)
 
 This match-up features green/black on green/black, but it's not a mirror really. Dougherty is using YMG's new deck, an Ashen Ghoul/Wild Mongrel/Zombie Infestation beatdown machine. Fitzgerald is with Sol Malka's Living Death deck. While his creatures are significantly larger than Dougherty's, Rob's are just more resilient, coming back over and over again. 
 
@@ -58,7 +58,7 @@ Game two kicked off with another fast start from Dougherty, slamming down a Wild
 
 Sean Fitzgerald 1-1 Robert Dougherty
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/165QFdougherty.jpg)
+![](https://i.ormos.uk/f7/67/f7671a6ee7b0e77ba8d3d74a4d6b3f35ac355aa95342c94784b1e9b6617b2bfb.jpg)
 
 Sean gets off to a much faster start this time, with a pair of elves, but Dougherty's Hermit Druid is staring him down again. Fitzgerald makes a game attempt at stopping the Druid by Dust Bowling lands, but unless he can come up with a way to actually kill it, he's staring down a time bomb. The druid does his trick before Fitzgerald can kill it, but this time it hits a swamp much higher up in the deck. Only getting Dougherty a pair of Squees and a Krovikan Horror, no Ashen Ghouls in sight. With only basic swamps to operate with (and just two of those) the YMG'er can do little more than discard. Of course when he discards the pair of Ashen Ghouls he's been holding onto it becomes apparent that two swamps is plenty. Fitzgerald fights back gamely, bringing out a Yavimaya Elder and Spike Feeder to start making more favorable trades with the Ghouls. Then the monster hits, Spiritmonger, followed by another. Now Dougherty is staring down a real problem. His deck removes creatures by either gang blocking or Firestorms, neither is particularly effective against Spiritmonger. A Deed puts an end to any thoughts of chump blocking and his beefy Mongers swing over for lethal damage.
 

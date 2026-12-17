@@ -44,7 +44,7 @@ archive_source:
   sha256: bf423d33c3da15ffb4c8ce325a17207cb981ca75af1cd0d0d503dc0b18cba078
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a796.jpg)
+![](https://i.ormos.uk/57/a5/57a5dea40a1d6296cd43164a46f9881f8eca357c3e70dcde30280801d60fc7fe.jpg)
 
 William "Baby Huey" Jensen has been widely considered one of the top players in America for years, and quite possibly, one of the best Limited players in the world. This past season he put up the finishes to affirm his reputation, posting back-to-back Top 8's in Chicago and Venice, which were Rochester Draft and Block Constructed respectively. Even though Huey is always considered a force to be reckoned with, many are anticipating more successful tournaments, and are predicting that Huey could potentially be spoken in the same breath as Jon Finkel and Kai Budde.
 
@@ -66,7 +66,7 @@ In *Legions*, Jensen went about solidifying his mana curve. He picked up a pair 
 **Sideboard:** Why take [Zombie Cutthroat](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Cutthroat) over [Rush of Knowledge](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Knowledge) in the last pack?  
 **Jensen:** It's better. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a793.jpg)**Sideboard:** You think it's just better straight up? In his *Scourge* Limited review article, Kai Budde said that Rush is beter.  
+![](https://i.ormos.uk/6c/f7/6cf7510185c50d510d2f8b84b13a83eb01b3e86c875149e084b8a6a1b11e5bc4.jpg)**Sideboard:** You think it's just better straight up? In his *Scourge* Limited review article, Kai Budde said that Rush is beter.  
 **Jensen:** Well, I'm sure Kai would have taken the same thing I did. My deck is all aggressive, and [Zombie Cutthroat](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Cutthroat) is insane in an aggressive deck. 
 
 **Sideboard:** So you're looking at the early game and mid-game, and not really looking so much at the late game?  

@@ -1437,7 +1437,7 @@ render_recovery:
   - Spellgorger Barbarian
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a776.jpg">&#10;        <i>[Slay Pillage Gerard] Fabiano Gerard, McCord Scott, Sonne Jonathan</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/8b/02/8b02989f889cad22a0f6843a5edbe13a75e493e3fcdb4d69958d5519fcc7381f.jpg">&#10;        <i>[Slay Pillage Gerard] Fabiano Gerard, McCord Scott, Sonne Jonathan</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **\[Phoenix Foundation\]**  
  A:Dirk Baberowski  
@@ -1470,7 +1470,7 @@ render_recovery:
 
 **Game 1** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a775.jpg">&#10;        <i>[Phoenix Foundation]Dirk Baberowski,Marco Blume,Kai Budde</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/1c/e0/1ce0a08643f2c1b6da5512c2156981b13ef34c1105823058e6c432bed6bf331c.jpg">&#10;        <i>[Phoenix Foundation]Dirk Baberowski,Marco Blume,Kai Budde</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　通常は黒赤対決となる A 席だが、今回はドラフト中の微妙なメタ合戦が行われた結果、Sonne が黒緑を、Dirk が黒赤白という面白い趣向。
 
@@ -1512,7 +1512,7 @@ render_recovery:
 
 **Game 3** 
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a779.jpg)
+![](https://i.ormos.uk/10/c8/10c8dc88f3a26a24f467425e0f644e1183e0585388543de532d030a439b53ef2.jpg)
 
 　1-1 で迎えた三本目。A 席では勝たねばならない Sonne が猛烈に事故ってしまい、Dirk Baberowski が僅か数ターンで勝利を決めている。中央では McCord が 一本を先取しているものの、まずはこの一戦を取らねばチームの敗北が確定してしまう SPF。
 

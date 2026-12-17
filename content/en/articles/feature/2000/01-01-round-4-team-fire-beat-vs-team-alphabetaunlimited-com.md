@@ -67,7 +67,7 @@ The match started with banter as the players realized that four years earlier, C
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/937.jpg)
+![](https://i.ormos.uk/86/c9/86c966476e605b76d22d7add95b2fcdfee3465d0c6a05b3b6554f5212b61abc0.jpg)
 
 Tsukamoto's bid for an early [Cavern Harpy](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Harpy) was foiled when Williams [Terminate](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)d the [Stormscape Apprentice](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormscape+Apprentice) that had been marked for gating. After a Williams [Vicious Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vicious+Kavu) traded with a [Phyrexian Slayer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Slayer), both players had [Volcano Imp](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcano+Imp)s as their only creatures.
 
@@ -87,7 +87,7 @@ The multiple-judge, two-language "discussion" that ensued distracted everybody a
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/939.jpg)
+![](https://i.ormos.uk/ec/a1/eca108fd792bacee85cd2401ddc0b2d9ea61a2c5d19417e677df302d7fb75513.jpg)
 
 Williams's first play was a [Bog Down](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Down), taking an Island and a Swamp, eventually. Williams commented that "everything takes a year with Toshiki," a situation that was made more vexing by the delay their match had had when all the attention was on Fuller/Nobushita. The wait happened again when Williams played a [Thunderscape Battlemage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderscape+Battlemage) with the discard kicker right after a Tsukamoto Probe-with-kicker.
 

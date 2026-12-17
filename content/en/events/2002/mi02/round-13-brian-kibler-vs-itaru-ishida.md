@@ -84,7 +84,7 @@ render_recovery:
 ---
 Two famed players from different continents crossed swords in the new Standard environment this round. Brian Kibler, noted deckbuilder, Dragon-lover and shameless self-promoter had managed to pull himself from 3-3 to a three-way tie for fifth at 7-5. Considering the Top 4 all have 8-4, he's in good shape to make a run at the title. He's doing it in style, too, bringing an updated Mirari's Wake deck that's set to crush the competition. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/ishidakibler.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/aishidakibler.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/ae/ef/aeeff49acbe7446bbdde48fbd70b1ea7809b27988fe7a98c5045a785e2464032.jpg">&#10;            <img src="https://i.ormos.uk/55/b6/55b6c2769fb70b24f019f6af0e2e270763cc3bb1aad4ad39cae61362f4197538.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 He's a real contrast to the reserved Ishida, but even he has come alive in the spirit of the Invitational. Ishida's working against type today, running a straight-up red-green beatdown, instead of one of the crazier concoctions for which the Japanese are famous. It stands a poor matchup against Kibler's Wake.
 
@@ -102,7 +102,7 @@ Ishida got a really busty start in the second game, leading with Llanowar Elves,
 
 Kibler skipped the Fog plan and went straight to Wrath of God. Ishida forgot to activate his Wooded Foothills, giving Kibler two life he sorely needed. Volcanic Hammer brought Kibler to three, and now things were really dicey.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/ishidakibler2.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/aishidakibler2.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/ishidakibler2.jpg">&#10;            <img src="https://i.ormos.uk/06/7c/067c8546fde20393f8e01582374a0bafc2d84181832385868bd6f2d193f7777d.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Kibler waited on Memory Lapse and Krosan Tusker, eager to dig to some action. Ishida played a fourth land and passed it back. Kibler thought hard. He decided that if Ishida had Violent Eruption, Memory Lapse wouldn't be enough, so he cycled both Tuskers, tapping out. Ishida had nothing.
 

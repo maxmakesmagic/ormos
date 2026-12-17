@@ -99,7 +99,7 @@ Let's all just read the list and try to be a little bit better next time, okay?
 
 We'll start with one I know I do, to be fair. There are times I get really annoyed when I know I'm about to lose a game, or when I'm winning and something very bad suddenly happens. The worst for me is when I feel a game finally turning my way, and I'm one untap step away from establishing control...and someone [Terminate](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)s the [Bringer of the White Dawn](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bringer+of+the+White+Dawn) I just pinned my recovery hopes on, or [Naturalize](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)s the [Opposition](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) so critical to survival.
 
-![Decree of Pain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree+of+Pain)
+![Decree of Pain](https://i.ormos.uk/6f/73/6f7383083431ce816b770f39ac781f7be34c9fa43f2f1a7701bca79177c6c277.jpg)
 
 At that point, I can (occasionally, mind you! Just occasionally!) get quite annoyed and begin overreacting to even the most minor of slights. Did someone follow up that [Spinal Embrace](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spinal+Embrace) with a [Stone Rain](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) on my lonely forest? Did someone just cycle [Decree of Pain](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Pain) *again*? Did that guy just draw a card at the beginning of his turn? *Bastard*!
 
@@ -115,7 +115,7 @@ Slightly related to overreaction, whining is no fun for the people you're playin
 
 I have seen people whine about mana-screw (of course), and about losing a bunch of creatures. Done in moderation, this can be therapeutic – and done with a sense of humor, it can actually make people laugh and remember you fondly.
 
-![Lightning Rift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Rift)
+![Lightning Rift](https://i.ormos.uk/d9/8d/d98d84ff7379799ae65ef49f8bbad3bfcd5993146dff4c0b3c69f535d9014add.jpg)
 
 But I've also seen people whine when their teammate doesn't make quite the right play. (Note: making gentle fun of said teammate just to get folks to laugh must be perfectly legitimate; otherwise I have no moral authority whatsoever here.) I've seen people get furious when someone plays a good rare. I've seen people try to insult others simply for dealing direct damage to good, attacking, opposing creatures – instead of to a player's head (at 40 life)!
 
@@ -144,7 +144,7 @@ Quitting a game, physically or emotionally, without just cause is lazy. It's an 
 
 ### Multiplayer Monster No. 4: Mosquito-Blasting Bazooka Man
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa170_picMain_en.jpg)
+![](https://i.ormos.uk/70/af/70afc6513bffb2cdd001baa26763161960e31eb3b0a99d58fa83bc1aa572a11f.jpg)
 
 Sometimes in the waning moments of a game, a player will get an urge to show everyone all the different ways they could have buried someone. The opponents are at 2 life and there's a [Seal of Fire](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) on the table – but you have to play [Bloodfire Colossus](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Colossus), and then [Sizzle](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sizzle), and then sack the Colossus in response, and then sack the Seal in response to *that*, and…and, well, you were a bit of a glutton about two abilities ago.
 
@@ -172,7 +172,7 @@ For some people, it's necessary to try to convince the rest of the board that *e
 
 I block their [Solemn Simulacrum](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) with a [Grizzly Bears](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) and trade. "That's good for me," my opponent says. Yeah, okay, I can see that. The Simulacrum kinda works that way. Nice card.
 
-![Opposition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
 
 I [Terminate](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) their [Flametongue Kavu](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu). "That's fine by me, because it's already done its job!" Sorta. I mean, it never did get to swing for four, which after all could win the game if it happened enough times.
 

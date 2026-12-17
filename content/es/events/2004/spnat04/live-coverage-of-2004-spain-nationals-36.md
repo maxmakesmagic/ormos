@@ -60,7 +60,7 @@ render_recovery:
 ---
 El ya famoso jugador Aniol Alcaraz que estaba escrito a ser una de las estrellas de este nacional, tendrá que medirse a una de las sorpresas del torneo, Germán Francisco, clasificado por carnicerías el viernes, acabando a las 9 de la mañana de jugar, ha sabido reponerse a las adversidades e ir arrasando uno a uno a todos los poderosos adversarios que le han ido saliendo por el camino.
 
-![](http://www.wizards.com/sideboard/images/spnat04/qf2_1.jpg)
+![](https://i.ormos.uk/17/0d/170da6473f110d00e787c3ca53bdbacf7ab08db3e340e5424fa7d2c4efe0fceb.jpg)
 
 Empieza la contienda fresca decidiendo salir Germán gracias al dado de Aniol, la suerte no acaba ahí para Germán ya que Aniol hace mulligan.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersosa02/a454.jpg)
+![](https://i.ormos.uk/d0/a4/d0a429663d67eaf81deecfb3713f008eef8ba3e22749cd89ad578fa8fcbedb75.jpg)
 
 The ever surprising Dutch team of star-maker seemed to have the early run of the packs, solidifying their color choices with a few specific picks. The Panzer Hunters quickly adapted though and presented a unified drafting front, moving their colors in such a way to nullify any long term draft advantage that the Dutch tried to garner. They maneuvered their way into choosing colors that not only maximized their seating postion but also took of their opponent's choices.
 

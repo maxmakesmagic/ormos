@@ -559,7 +559,7 @@ GP 仙台の予選ラウンドはまさしく石田格のためにあった、�
 
 …という段階に至っていたのだから。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpsen01/899.jpg"><br><i>荒堀の決勝戦を見守る中島、湯浅、荒堀</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d9/6c/d96c3171431e338414ea8618f74e54d91948a5da2b8b5348b84dca80b7662a3f.jpg"><br><i>荒堀の決勝戦を見守る中島、湯浅、荒堀</i></td></tr></tbody></table>
 
 しかし。  
  ともあれ、知られざる強豪だった八王子組は十分すぎる戦果を緒戦ともいうべき構築シーズンにあげたわけであり、これは特筆すべき快挙である。

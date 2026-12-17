@@ -97,7 +97,7 @@ For this one, I'd like to direct your attention to an excellent article written 
 
 Now, to summarize, at a Grand Prix, most of the time you'll be expected to wear a zebra shirt and black everything else (pants, shoes, underwear... well, maybe not that far). That said, a few tips on this subject as well. The first one applies to judging on Friday. Every Grand Prix I've been to so far has been fairly lax on the dress code for Friday. (Keep in mind that I've only got two Grand Prix under my belt.) Generally, something like a prerelease staff shirt or a Barney shirt along with some decent pants will be sufficient for judging on Friday. My recommendation: Unless the TO or head judge specifically requests that you not dress up on Friday, wear your zebra shirt, black pants, etc. It will impress your fellow judges as well as send a good image to the players.
 
-![](http://www.wizards.com/sideboard/images/gpno03/a998.jpg)  
+![](https://i.ormos.uk/b4/9d/b49d77e11466e829b3cc7700a1e132d2fdc049eb425ac9278667994b7125863a.jpg)  
 *Judges at Grand Prix New Orleans*
 
 Now that I've said that, I'm going to turn it around a bit. Don't wear your zebra shirt and good black pants when you first show up at the tournament on Friday. It may be nifty to walk into the tournament already in uniform, but don't. Have it somewhere where you can get at it easily (a backpack usually works well), and change before the actual judging starts. The main reason here is that if you get there early enough, you'll probably be helping with setup. This often means large amounts of physical labor, and you don't want to mess up your precious zebra shirt. There are some things that even the WotC Laundry won't fix... (read on for more info on that)

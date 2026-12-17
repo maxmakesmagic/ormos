@@ -257,7 +257,7 @@ render_recovery:
 
 This was the first individual Pro Tour Top 8 for both players. England's Nicolas West was playing a unique blue-white Scepter Control deck of his own design. He has been testing and tweaking the deck for more than three months since he first qualified for this tournament at a local PTQ. He appears to have anticipated the field quite well and has seemed to have all the answers every time I watched him play.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptcol05/qf2_1.jpg"><br><i>Nicholas West, left, and Ryuichi Arita</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/72/d6/72d6966619fa8b68aa5e54f4267afc3c61dcad0a538a590aade61c463b1e4afb.jpg"><br><i>Nicholas West, left, and Ryuichi Arita</i></td></tr></tbody></table>
 
 In the rounds leading up to Sunday's action, West had squared off with every member of the Top 8 except his potential semifinal opponent Shuhei Nakamura, who was playing Red Deck Wins. He lost to Geoffrey Siron, Masashi Oiso, and Pierre Canali in the Swiss and won the other three matches. He felt that he should have won the Siron match and he blamed the other two losses on his lack of preparation for those specific deck types leading to subtle play errors. It was very interesting that two of his three losses coming into Sunday were to decks that were not on his radar during his testing.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 2bec9e131ee2a55285513d46e321509e12b0d99035925a96b4b50308558e845a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/719.jpg)
+![](https://i.ormos.uk/60/ed/60ed6c6c95fb777a707a9983582838a46a646d334d7111928c40843c6338b1c6.jpg)
 
 I was glad to have the opportunity to talk with Benedikt Klauser, since he had been pointed out to me at PT Chicago as the up-and-coming young player who had just won Grand Prix Florence. What I didn't realize at the time was that Klauser is more than just up-and-coming on the Magic scene - he has arrived.
 
@@ -52,7 +52,7 @@ At the age of 19, Klauser has been to a remarkable thirteen Pro Tours, counting 
 
 Despite his experience on the Pro Tour, Klauser felt unprepared for this event. "I've been drafting every day since the pre-release, but I felt kind of shaky. I hadn't won a match since Grand Prix Amsterdam. So I came here and looked around to see what people were playing. Blue/black was winning more than anything else, so that's what I wanted to draft."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/697.jpg)
+![](https://i.ormos.uk/c6/5b/c65b95dd044f04163c8864a329be0d0abeae2274a3db0190e7f99a910bdcbec0.jpg)
 
 Klauser did draft blue/black once this weekend, but he actually found himself with red/black in three of his four swiss pods. Since he was obviously successful with this color combination, I asked him for his thoughts on the keys to the red/black archetype. "It has to have a really low curve," he explained. "I draft a lot of Shivan Zombies and Rogue Kavus. Three-power 3-drops are important, like Kavu Aggressor. I'll play Urborg Phantom and Viashino Grappler if I have to. I limit myself to a few 5-drops." Klauser's preference for black was made clear by his pick for most-wanted card to open in the Top 8: Tsabo's Assassin.
 

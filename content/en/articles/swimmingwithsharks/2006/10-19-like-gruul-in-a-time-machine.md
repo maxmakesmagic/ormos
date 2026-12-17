@@ -2869,7 +2869,7 @@ Pandemonium
   
   
 
-### <figure class="card-frame"><img src="http://www.wizards.com/global/images/magic/TSB/Suqata_Lancer.jpg"></figure>
+### <figure class="card-frame"><img src="https://i.ormos.uk/d9/6d/d96d352e50c303f9f07db148873b509e2dbc85aca5000ae2f9dcc76e5dcb3ded.jpg"></figure>
 
 Suq'Ata Lancer
 
@@ -2924,7 +2924,7 @@ Hunting Moa
 
 I really want this card to be good. Unfortunately with Fiery Temper, Rift Bolt, Lightning Helix, Last Gasp, and other cheap ways to deal three or more damage in creature decks, the Moa seems like a liability even at 4/3, at least unless you already have a Paladin in play or something. It may find niche adoption, but is unlikely to be popular.
 
-### <figure class="card-frame"><img src="http://www.wizards.com/global/images/magic/TSB/Jolrael_Empress_of_Beasts.jpg"></figure>
+### <figure class="card-frame"><img src="https://i.ormos.uk/ad/ac/adac5483ba33f1a5d6a387442976c17616b51cfbd2561635ee8d8fc1ac9ebe2b.jpg"></figure>
 
 Jolrael, Empress of Beasts
 

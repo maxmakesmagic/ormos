@@ -102,7 +102,7 @@ Once again Courtois decided to start hoping that this time Herzog doesn't manage
 
 Courtois had a morph on the table turn three which he unmorphed to show a Haunted Cadaver to make Herzog discard three. When the Norwegian discarded three Forests we found out that he had kept a six land hand meaning Courtois got very little advantage from sacrificing his creature. Herzog produced a Canopy Crawler amplified by two beasts and Courtois responded by Unburdening the Norwegian of two more cards. The Crawler started attacking and was then joined by a morph. Both players were on 16 and things looked fairly even. Courtois drew and cast Rush of Knowledge for four cards which gave him all the card advantage he needed. Herzog forestcycled a Wirewood Guardian before combat and attacked with the Canopy Crawler and a morph. Courtois blocked the Crawler with a Shepherd of Rot and allowed the morph through.
 
-![](http://www.wizards.com/sideboard/images/euro03/a901.jpg)
+![](https://i.ormos.uk/b4/cc/b4cca549be0e29fc7287ba871d47e3d50127ede0759881edf5b61d3472608942.jpg)
 
 Courtois summoned Embalmed Brawler and cast the new Abyss enchantment (Call to the Grave), which looked very strong as he had nothing but zombies on the table. Herzog had to make the first sacrifice and his morph creature, a Serpentine Basilisk, bit the dust. He seemed to have decided that aggro is the way to go as he attacked with both his creatures and got through four damage. Courtois seemed content to chump block with one creature to prevent the damage and let the enchantment put paid to the beasts on the table over a couple of turns. He spent a lot of time during his turn doing calculations before attacking with an Embalmed Brawler and Carrion Feeder and then cast Noxious Ghoul and enchanted it with Dragon Shadow.
 
@@ -114,7 +114,7 @@ Nicolai Herzog 1 – Frederic Courtois 1
 
 Both players sideboarded before Game 3 and Herzog decided to play but an initial mulligan made that choice seem questionable. He kept his six card hand but then the Frenchman decided to mulligan and it all seemed even again.
 
-![](http://www.wizards.com/sideboard/images/euro03/a900.jpg)
+![](https://i.ormos.uk/74/5e/745e09e812054f4ee2c702672f312b433da34940095e28d991a95e444d0b180e.jpg)
 
 The first action appeared on Herzog's turn four when a Wirewood Elf made an appearance suggesting a hand full of large spells. Courtois had a turn four morph and Herzog answered with a Needleshot Gourna. Covert Operative from Courtois signaled the start of a damage race but as both players were still on twenty life there was a little time to go. Herzog drew first blood with a Gourna attack and then he brought a couple of morphs to the party. Courtois enchanted a morph of his own with Dragon Shadow and now had six unblockable damage per turn. Herzog had big creatures though and on the next turn he tapped out to hard cast a Krosan Tusker before combat then he attacked with the Gourna and two morphs. To nobodies surprise one of the morphs turned out to be a Skirk Volcanist which was unmorphed to dispose of the enchanted morph and another morph creature.
 

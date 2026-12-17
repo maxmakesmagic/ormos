@@ -86,7 +86,7 @@ Also appearing in *Gatecrash* are *hybrid* cards, which made their debut in the 
 
 *Burning-Tree Emissary*
 
-You can pay a hybrid mana symbol like ![Red or Green Mana](http://archive.wizards.com/images/Symbols/Symbol_RG_mana.gif) by paying one mana of either of its two colors—in this case, ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif) or ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif). You don't have to pay the same kind of mana for all the hybrid mana symbols on one card. So you can cast Burning-Tree Emissary for ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif), ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif), or ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif).
+You can pay a hybrid mana symbol like ![Red or Green Mana](http://archive.wizards.com/images/Symbols/Symbol_RG_mana.gif) by paying one mana of either of its two colors—in this case, ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) or ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif). You don't have to pay the same kind of mana for all the hybrid mana symbols on one card. So you can cast Burning-Tree Emissary for ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif), ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif), or ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif).
 
 No matter what color or colors of mana you use to cast it, Burning-Tree Emissary is always red and green.
 
@@ -102,7 +102,7 @@ The Orzhov are a guild of profiteering pontiffs and wealthy nobles, thriving on 
 
 *Basilica Guards*
 
-Whenever you cast a spell, the extort abilities of permanents you control will trigger. As the trigger resolves, you'll be given the chance to pay ![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif) or ![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif). (All extort cards, regardless of color, let you pay either color.) If you decide not to pay, nothing happens. But if you do have a spare mana to pay, each of your opponents will lose 1 life, and you'll gain that much life. Each trigger lets you pay up to one mana; you can't pump more mana into it.
+Whenever you cast a spell, the extort abilities of permanents you control will trigger. As the trigger resolves, you'll be given the chance to pay ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) or ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif). (All extort cards, regardless of color, let you pay either color.) If you decide not to pay, nothing happens. But if you do have a spare mana to pay, each of your opponents will lose 1 life, and you'll gain that much life. Each trigger lets you pay up to one mana; you can't pump more mana into it.
 
 If you control multiple permanents with extort, each one triggers and resolves separately. You choose whether to pay for each trigger. So for each spell, you can pay a number of times up to the total number of extort triggers on permanents you control.
 
@@ -192,7 +192,7 @@ Multicolored cards can put a strain on your mana, so *Gatecrash* features five c
 
 *Orzhov Guildgate*
 
-Orzhov Guildgate enters the battlefield tapped and can tap for ![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif) or ![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif). It doesn't have the types Plains or Swamp, but it does have a land type: Gate. Being a Gate—sort of like being an Elf—doesn't mean anything on its own, but it's a marker that other cards in the set look for. So why is it good to have Gates?
+Orzhov Guildgate enters the battlefield tapped and can tap for ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) or ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif). It doesn't have the types Plains or Swamp, but it does have a land type: Gate. Being a Gate—sort of like being an Elf—doesn't mean anything on its own, but it's a marker that other cards in the set look for. So why is it good to have Gates?
 
 ![Gateway Shade](https://i.ormos.uk/76/9c/769ccb96fd5b35e57ba4b1c626a6bc1bb21f540b4fca13eac6a344b81a6bf189.jpg "Gateway Shade")
 

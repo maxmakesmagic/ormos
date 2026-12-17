@@ -57,7 +57,7 @@ Throughout the years, there have been few teams that have had as great or as lon
 
 In the U.S. it was almost always the CMU strategies that were ahead of the game for Team Limited, and more than few CMU teams made the Top 4 of the Pro Tour as a result of their hard work on a format. These days the Team CMU legacy is mostly carried by Team TOGIT, a result of the CMU/Togit merger a couple of years ago. Thus, even though many of the CMU alumni have gone on to work for Wizards of the Coast designing the game they came to love, you can see the fingerprints of Car Acrobatic Team, Potato Nation, and Zabuton Nemonaut lingering on the successful teams of today.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/f_turian.jpg"></div><div><i>The Potato in repose.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/52/b8/52b862d684debf655e3c1dc741eb200190ba1a2cf636fc737acc76e473f59248.jpg"></div><div><i>The Potato in repose.</i></div></td></tr></tbody></table>
 
 Since both Aaron Forsythe and Mike Turian are here in Atlanta this weekend, I decided to sit down with them and discuss their thoughts on *Kamigawa* Team Limited, their memories, and how they feel today's teams are faring in this most challenging of formats.
 
@@ -75,7 +75,7 @@ Since both Aaron Forsythe and Mike Turian are here in Atlanta this weekend, I de
 
 **Turian:** Yeah, it's good to have relevant stories that other people actually want to hear about. Usually in solo events you tell your mana screw story or your great play and it's no big deal, but in teams you are really pulling for your teammates and actively care about what they have to say.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/f_aaron.jpg"></div><div><i>'Coach' Forsythe, back in the day.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/46/55/46557a80bdd89add81483fd31b8be6d4efd102c6a92940596b6dcc3377ed9b6e.jpg"></div><div><i>'Coach' Forsythe, back in the day.</i></div></td></tr></tbody></table>
 
 *How did you prepare for team events?*  
 **Forsythe:** We used to play a lot of sealed deck before Pro Tours, and I think a lot of today's pros are selling it short as a skilled format right now.

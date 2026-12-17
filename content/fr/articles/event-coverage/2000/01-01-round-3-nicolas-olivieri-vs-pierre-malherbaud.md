@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by kipik*
 
-Pierre et Nicolas sont tous les deux a 6 points. Un score inespere pour Pierre qui pensait apres le draft etre particulierement heureux s'il arrivait a faire au moins une victoire en 3 rondes. Mais, quand Pierre joue des Crapauds, on ne sait jamais ce qui peut arriver ! Nicolas, lui, sort tout juste d'une bonne performance au Pro Tour Barcelone. Le format limite Invasion-Invasion-Planeshift n'a donc pas trop de secrets pour lui. Il part tres nettement favori sur ce match. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/968.jpg)
+Pierre et Nicolas sont tous les deux a 6 points. Un score inespere pour Pierre qui pensait apres le draft etre particulierement heureux s'il arrivait a faire au moins une victoire en 3 rondes. Mais, quand Pierre joue des Crapauds, on ne sait jamais ce qui peut arriver ! Nicolas, lui, sort tout juste d'une bonne performance au Pro Tour Barcelone. Le format limite Invasion-Invasion-Planeshift n'a donc pas trop de secrets pour lui. Il part tres nettement favori sur ce match. ![](https://i.ormos.uk/f9/67/f967a0f0a4c2fe35331ddfe2b751f99e2c23c975f330f7e6e8f742d6b1ed3e4c.jpg)
 
 Nicolas joue Blanc/Vert pointe de bleu et arrive tres rapidement aux couleurs dont il a besoin avec un Terrain Fertile et un Hersage qui lui permet de poser tres rapidement Apprenti Spionosphe, Chevalier de Llanowar, Drakon Chasseur et Heraut benalien. Pierre, de son cote, tente de suivre le rythme de Nicolas en posant lui aussi ses creatures. Il joue Rouge/Noir mais ses creatures sont nettement inferieures en qualite (Escogriffe d'Urborg), Kavru vicieux, Kavru reclus, Monarque kavru). 
 

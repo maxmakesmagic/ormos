@@ -53,7 +53,7 @@ archive_source:
 render_recovery: []
 ---
 [2012-13 Season](#2012-13)[2013-14 Season](#2013-14)[2010 Season](#2010)[2011 Season](#2011)[2012 Season](#2012)[2007 Season](#2007)[2008 Season](#2008)[2009 Season](#2009)[2003-04 Season](#2003-2004)[2005 Season](#2005)[2006 Season](#2006)[2000-01 Season](#2000-2001)[2001-02 Season](#2001-2002)[2002-03 Season](#2002-2003)[1997-98 Season](#1997-1998)[1998-99 Season](#1998-1999)[1999-2000 Season](#1999-2000)[1994 Worlds](#1994)[1995-96 Season](#1995-1996)[1996-97 Season](#1996-1997)  
-![](http://wizards.com//mtg/images/daily/events/2013-2014season.jpg)  
+![](https://i.ormos.uk/b3/9c/b39c8d864aabb51663a2d4d21964c4ee80520fdff2083fb21d9e99fbf0a2bf61.jpg)  
 **Championships**  
 [World Championship](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/welcome) (July 31-August 2, 2013)  
 [World **Magic** Cup](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/welcome) (August 2-4, 2013)  
@@ -107,7 +107,7 @@ render_recovery: []
 [Providence](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppro13/welcome) (June 8-9, 2013) – *Return to Ravnica* Block Team Sealed/Booster Draft  
 [Gothenburg](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpgot13/welcome) (June 8-9, 2013) – *Return to Ravnica* Block Sealed/Booster Draft  
 [Guadalajara](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpgua13/welcome) (May 25-26, 2013) – Standard  
-![](http://wizards.com//mtg/images/daily/events/2012-2013season.jpg)  
+![](https://i.ormos.uk/02/e3/02e3f0b030426082d72b7d28367a4e467e8252a45386bedfe3a9cac97134c086.jpg)  
 **Championships**  
 [2012 **Magic Online** Championship](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/mocs12/welcome) (March 22-23, 2013)  
   
@@ -161,7 +161,7 @@ render_recovery: []
 [Anaheim](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpana12/welcome) (May 25-26, 2012) – *Innistrad / Avacyn Restored* Block Constructed  
 [Minneapolis](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmin12/welcome) (May 19-20, 2012) – Standard  
 [Malmo](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmal12/welcome) (May 19-20, 2012) – *Avacyn Restored* Sealed/Booster Draft  
-![](http://wizards.com//mtg/images/daily/events/2012season.jpg)  
+![](https://i.ormos.uk/19/a6/19a6bf28de32ed51ec6d7249e7a41ae241cc7b5ac78f77dd43cfa4128d42a9e6.jpg)  
   
   
 
@@ -193,7 +193,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Kobe](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob12/welcome) (February 18-19, 2012) – *Innistrad/Dark Ascension* Sealed/Booster Draft  
 [Orlando](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gporl12/welcome) (January 14-15, 2012) – Standard  
 [Austin](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpaus12/welcome) (January 7-8, 2012) – *Innistrad* Sealed/Booster Draft  
-![](http://wizards.com//mtg/images/daily/events/2011season.jpg)**Championships**  
+![](https://i.ormos.uk/3d/5c/3d5c61b5b0144e12882f950ab26731ba65334827d1622b65a62e2c8e531f9745.jpg)**Championships**  
 [World Championships](https://web.archive.org/web/20080822000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds11/welcome) (San Francisco, November 17-20, 2011)  
 [Brazil National Championship](https://web.archive.org/web/20080822000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/branat11/welcome) (September 17-18, 2011)  
 [Great Britain National Championship](https://web.archive.org/web/20080822000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gbnat11/welcome) (August 19-21, 2011)  
@@ -235,7 +235,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Denver](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpden11/welcome) (February 19-20, 2011) – *Scars of Mirrodin*/*Mirrodin Besieged* Sealed/Booster Draft  
 [Paris](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppar11/welcome) (February 12-13, 2011) – *Scars of Mirrodin*/*Mirrodin Besieged* Sealed/Booster Draft  
 [Atlanta](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpatl11/welcome) (January 22-23, 2011) – Extended  
-![](http://wizards.com//mtg/images/daily/events/2010season.jpg)**Championships**  
+![](https://i.ormos.uk/c6/6e/c66eeb3f96f643ab0b8f922c8aff978787854101e659cc4d79370c2c66b42294.jpg)**Championships**  
 [World Championships](https://web.archive.org/web/20080822000000/https://magic.wizards.com/en/articles/archive/mtg/daily/eventcoverage/worlds10/welcome) (Chiba, December 9-12, 2010)  
 [Brazil National Championship](https://web.archive.org/web/20080822000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/branat10/welcome) (September 18-19, 2010)  
 [United States National Championship](https://web.archive.org/web/20080822000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/usnat10/welcome) (August 20-22, 2010)  
@@ -273,7 +273,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Kuala Lumpur](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkl10/welcome) (March 13-14, 2010) – Standard  
 [Madrid](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmad10/welcome) (February 27-28, 2010) – Legacy  
 [Oakland](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpoak10/welcome) (February 13-14, 2010) – Extended  
-![](http://wizards.com//mtg/images/daily/events/2009season.jpg)**Championships**
+![](https://i.ormos.uk/b6/fb/b6fba6996cb4c9d99a036fd7d50d97dff88b6f9d64278b60db16306eb462670b.jpg)**Championships**
 
   
 
@@ -318,7 +318,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
    
 
   
-![](http://archive.wizards.com/magic/images/tournamentcenter/2008/2008season.jpg)**Championships**
+![](https://i.ormos.uk/81/77/8177cca846f0dec5818894f71312b13ea241474a915dc13eea53da53e030cc67.jpg)**Championships**
 
   
 
@@ -365,7 +365,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
    
 
   
-![](http://archive.wizards.com/sideboard/images/EN2007season.jpg)**Championships**
+![](https://i.ormos.uk/21/2a/212a3858f463c86607ce7783450b2bcbbe8811f5c10a1a2f030040a37a323e42.jpg)**Championships**
 
   
 
@@ -408,7 +408,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
   
    
 
-![](http://archive.wizards.com/sideboard/images/EN2006season.jpg)**Championships**
+![](https://i.ormos.uk/6a/6a/6a6a7cf434f86f88556bfb2696c39779f4274994beed3b12bf9368f10ffe87e4.jpg)**Championships**
 
   
 
@@ -460,7 +460,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
    
 
   
-![](http://archive.wizards.com/sideboard/images/EN2005season.jpg)**Championships**
+![](https://i.ormos.uk/55/e2/55e2bf89e790ada82c42520fb762d3e6b92850aec5b77c646a03e63e49f47ef1.jpg)**Championships**
 
   
 
@@ -522,7 +522,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
   
    
 
-![](http://archive.wizards.com/sideboard/images/EN2003_2004season.jpg)**Championships**
+![](https://i.ormos.uk/74/76/7476590616d0384dd9ebac0e7bc921eab66e5e540f50367e9d3dd60a0c0dacca.jpg)**Championships**
 
   
 
@@ -577,7 +577,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
   
    
 
-![](http://archive.wizards.com/sideboard/images/EN2002_2003season.jpg)**Championships**
+![](https://i.ormos.uk/08/08/08087fdc4f3bc8b5c14245fe1a8fa569930cc0384ae2db946ecbab2d3727d620.jpg)**Championships**
 
   
 

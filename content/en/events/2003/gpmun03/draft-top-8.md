@@ -94,7 +94,7 @@ render_recovery:
   - Pyrite Spellbomb
   occurrences: 45
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/drf1.jpg)
+![](https://i.ormos.uk/ae/8c/ae8c7a8432e0c92e51c90b6d0b1e7e754556ae7310c3faf72e360c56a031e623.jpg)
 
 After 15 rounds the dust settled and the final eight players sat down for the last draft of the day. Georgios Kapalas won the swiss and chose to be in the fourth seat, which puts his opponent Dirk Hein in 8th.
 

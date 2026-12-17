@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/f1_1.jpg)
+![](https://i.ormos.uk/6a/02/6a0279abe2615c55a8f81af3440f876da5a113e0b02efd613a3f11920486103f.jpg)
 
 Olivier Ruel was the heavy underdog in this match-up by his own account. His unwieldy deck needed time to unfold and he might not have it against Chuen Hwa Tan's speedy black-white concoction. This was the French player's fifteenth trip to the Top 8 of a high level event in individual competition. He had yet to win the whole she-bang and was hoping to change that up today despite the odds.
 
@@ -75,7 +75,7 @@ Ruel sided in a [Serum Tank](https://web.archive.org/web/20040307000000/https://
 
 Tan played a turn two [Gold Myr](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) while Ruel had the [Serum Tank](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Tank) on turn three. Tan played a [Clockwork Condor](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Condor) and Ruel played to the crowd, "What is your life at? Twenty?" He cast a confident [Goblin Charbelcher](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher) and passed the turn. He took three in the air and Tan added a [Skyhunter Cub](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) and [Vulshok Gauntlets](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Gauntlets). Ruel had an [Atog](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog) and pleaded with his opponent, "You could look impressed."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/f1_2.jpg)
+![](https://i.ormos.uk/b4/29/b42968a346230f062199994db59417c679842c26d1d2464c48a543831bd4a87b.jpg)
 
 Tan put the Gauntlets on his Myr and attacked with everyone. Ruel activated the Charbelcher and shot down the equipped Myr. He fell to thirteen. [Atog](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog) got in for a ferocious one point.
 
@@ -95,7 +95,7 @@ Ruel shook his head and laughed at himself as he found an [Unforge](https://web.
 
 Tan led off with the [Grimclaw Bats](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimclaw+Bats) and earned nervous good-bye wave from Ruel. His third turn saw an attack for one and the appearance of [Dross Golem](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Golem) and [Disciple of the Vault](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault). Ruel tried to look as affable as possible and asked his opponent nicely, "Oh yeah! Did you want to split?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/f1_3.jpg)
+![](https://i.ormos.uk/10/3b/103bb91f0c3082aaef2edb5eeb907c17b9b98563a1dc6a521630aa810b8fb0b7.jpg)
 
 He took eight on the next turn and Tan played a [Leonin Elder](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Elder). "I don't even know what I could top deck here." Ruel played a [Goblin War Wagon](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+War+Wagon) and tried to look confident.
 

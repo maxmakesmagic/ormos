@@ -1364,7 +1364,7 @@ render_recovery:
 
     *By Tim Willoughby*
 
-![](http://www.wizards.com/sideboard/images/gpvie08/Top-of-Trades.jpg)
+![](https://i.ormos.uk/47/88/478869acc7d47831571adff4d6778ae1f21690a156b957d31385751c7058e479.jpg)
 
 At constructed Grand Prixs there can be only one winner, except for the other winners, the traders. Both on registration day, and this morning, there was more or less constant traffic at the trade stand. Good for them, and good for us too, as it gives us the first idea of cards and archetypes to be looking out for this weekend.
 
@@ -1586,7 +1586,7 @@ One of them, Florian Kirchbacher, didn't want to spoil his free 3-0 start by let
 
 Last weekend I was in Shizuoka, Japan. Now I find myself in Vienna, Austria. Never have my chances for tourism been better catered for. Vienna is a city characterized by its history. One need only stroll around the city centre for a short while to be overawed by the incredible architecture. Alas, the town planners didn't make streets wide enough that I could fit some of the landmarks into a single photo. Part of this is that some buildings, such as the cathedral, are of a huge scale. The people in the photo below are not ewoks or child actors, placed there for scale. It is just that big, much like this weekend's event.
 
-![](http://www.wizards.com/sideboard/images/gpvie08/Cathedral.jpg)
+![](https://i.ormos.uk/30/f3/30f3877312fde7c354c695648a313cc0c49528b13403a432511247d190a384f5.jpg)
 
 On a lighter note, Vienna is also home to GoodGames bear. GG bear is thus far undefeated at Magic, but he is kind enough to offer the handshake at the end of each and every game. Work commitments in his shop window means that he won't be playing this weekend. Probably just as well for everyone else. 
 
@@ -1598,7 +1598,7 @@ On a lighter note, Vienna is also home to GoodGames bear. GG bear is thus far un
 
     *By Tobias Henke*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvie08/StanV.jpg"><br><i>Stan van der Velden</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4f/3e/4f3e959465e251b04a989f7d8337ab08898d3483390e8566ccc8b20688ddcb54.jpg"><br><i>Stan van der Velden</i></td></tr></tbody></table>
 
 Stan van der Velden can be considered a seasoned veteran of both the Pro Tour and the Grand Prix circuit, but in fact, he never made the gravy train. It seems, he is indeed the player with the most pro points lifetime never to reach the threshold of twenty within one season. Today, he as well as his opponent are sporting blue decks, Lubos a very nearly mono-colored version featuring Spire Golems and Trinket Mages, while Stan is with Previous Level Blue.
 
@@ -1610,7 +1610,7 @@ The next swing (with the now stolen Tarmogoyf) already left Stan sitting at prec
 
 For the time being, only Spire Golem attacked, but Trinket Mage threatened a lethal attack next turn and Pithing Needle took care of the Pernicious Deed. Stan looked at the top of his library, frowned, looked at his hand, sighed, and then passed the turn right back to Lubos, who dutifully attacked with four all of his creatures. Nevertheless Stan was still hanging on. This time his Cryptic Command hit Vedalken Shackles and his Tarmogoyf took down Venser. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvie08/Lubos-Koudelka.jpg"><br><i>Lubos Koudelka</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/83/2a/832a88e1b830c0014fc330a9d3f076dae415ddb4ab0a38359fde3e3046939e2f.jpg"><br><i>Lubos Koudelka</i></td></tr></tbody></table>
 
 Still, he went down to one life and, even worse Lubos played Engineered Explosives that got rid off both Tarmogoyfs. When his next draw didn't offer any answers Stan basically conceded, but still played Haunting Echoes to get a sneak preview of what was awaiting him in Game 2. In fact, he only got to see one more Force Spike and that was the end.
 
@@ -1637,7 +1637,7 @@ While some Pros relax and chat, others are using the time to test their decks ag
 
     *by Tim Willoughby*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvie08/Shuhei-is-ready-to-play.jpg"><br><i>Shuhei is ready to play </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/72/5b/725bb5e865d3546cf48829478cceff3bd408cc7504a5c60df91e56dff1180ff1.jpg"><br><i>Shuhei is ready to play </i></td></tr></tbody></table>
 
 With all the byes out of the way, Shuhei Nakamura bounced into the feature match area ready to play. Having spent his time between GP Shizuoka and this weekend skiing, Shuhei was sporting an unseasonable bit of sunburn, while the glow from his opponent, Stewart Shinkins of Ireland, was largely a reflection from the lurid pink hoody he was wearing. Shuhei is one of three Japanese players to make the trip out to Vienna, chasing Pro Points and more. Stewart didn't have quite so far to travel, and had something a little techy to show off in this varied Extended format, developed from what he played in Valencia.
 
@@ -1681,7 +1681,7 @@ Stewart Shinkins wins 2 - 1
 
     *by Tobias Henke*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvie08/R5-Steady-Hands-Jelger.jpg"><br><i>Steady Hands Jelger</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/81/c1/81c1d844092f3061a09ced24460f44973e4763b7695e476dd52518c421ae5b5b.jpg"><br><i>Steady Hands Jelger</i></td></tr></tbody></table>
 
 Jelger Wiegersma is today playing his own specialized version of Previous Level Blue, including Pernicious Deed and Smother instead of the more usual Vedalken Shackles and Threads of Disloyalty. Nico Bohny is here with a preatty straightforward AggroLOam.
 
@@ -1693,7 +1693,7 @@ Tarmogoyf began his dirty work of applying large amounts of damage, while Nico p
 
 At one point Nico decided it was time for Devastating Dreams, leaving him with just enough mana to recast Life. Afterwards Jelger tried to keep Nico from his lands by repeatedly countering Life from the Loam with multiple Spell Snares. In the end he couldn't keep up with the self-returning Life from the Loam , but the dredging took its toll, eating away large parts of Nico's library. By now, he was in the risk of running out of winning options... His Terravore was killed with the help of a timely Smother, his Countryside Crusher countered with Cryptic Command. Even when Cabal Therapy revealed there was no counter in Jelger's hand, he still had Sensei's Divining Top and a pair of Flooded Strands to ensure nothing really bad was going to happen.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvie08/Nico-Bohny.jpg"><br><i>Nico Bohny </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/12/71/1271dc593c1c54173fde9506eaa6c0461ecca3aa6f2b70a5b225a465d1406bc1.jpg"><br><i>Nico Bohny </i></td></tr></tbody></table>
 
 Finally another Countryside Crusher came down and with about ten cards left in his deck, Nico apparently hit a gold vein. When his Crusher ate the opposing Tarmogoyf with ease and apparent hunger, Nico was lured into over-extension. He played two more Goyfs, just to see all three of his creatures – each one of them capable of winning a game all by itself – whisked away by another Pernicious Deed. Now, Nico really was running out of cards. Two more Smothers took care of the last two creatures in Nico's library and that was it.
 
@@ -1709,11 +1709,11 @@ Now it was time for Jelger to get his own Tarmogoyf into play. While being on th
 
 By now, we're already used to unusual hair or hat-styles at Grand Prixs. Here we see some fine celebration of St. Patrick's Day:
 
-![](http://www.wizards.com/sideboard/images/gpvie08/st-patricks.jpg)
+![](https://i.ormos.uk/d0/20/d020317320f3db795983ee1e9981d27abf24cee1ae4be422f74f690d2c50fee9.jpg)
 
 Others are trying to achieve a similar effect with their very own hair:
 
-![](http://www.wizards.com/sideboard/images/gpvie08/green-mohawk.jpg)
+![](https://i.ormos.uk/ac/66/ac66e569db65a76e8833bcec4be9ea82b86d7e345c45583762ef2f70b8f048e7.jpg)
 
 But first prize certainly goes to Ingo Muhs, Wizards' Organized Play Manager for Germany and Austria. He didn't believe that more than a thousand players would show up to compete in this years GP Vienna and actually agreed to the following bet: If registration closes with more than 1,000 competitors, he will have to dye his hair green or blue.
 
@@ -1735,7 +1735,7 @@ Ingo is really happy anyway. In his own words: *"With this bet – I could only 
 
     *by Tim Willoughby*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvie08/R6-Andre-Coimbra.jpg"><br><i>Andre Coimbra means business.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b1/27/b1275b66a61c3a8e1d21e41c5eb77b0147722022556f906bcf50ca39b304c38f.jpg"><br><i>Andre Coimbra means business.</i></td></tr></tbody></table>
 
 Rich Hagon, the voice of the event coverage, recently suggested in an article that a slightly ropey performance at Kuala Lumpur might signal a drop from form for Portuguese pro Andre Coimbra. He was quick to email, stating that he had something special for this very tournament. Currently undefeated, he sat down against German player Tobias Bosselmann, looking to continue his streak, while Bosselmann, in his first ever feature match, was hoping to make the most of the limelight by taking down a pro.
 
@@ -1779,7 +1779,7 @@ As the Pros enter the fray, the Metagame develops. By the end of Round 6, we kno
 
 Last year's Player of the Year is here today with Dredge, while Dinko Sulicic is playing Death Cloud, which – in this match-up – is really just another Rock deck. Both were 5-1 at this point.
 
-![](http://www.wizards.com/sideboard/images/gpvie08/TheSaitouStaredown.jpg)
+![](https://i.ormos.uk/9c/9c/9c9c41cf10a7cbfe67665113284dbb0204a4f0657c3a1710dfd351381d7026ab.jpg)
 
 Sulicic won the die-roll, but only had Windswept Heath on his first turn, while Saitou had Cephalid Coliseum and Careful Study, discarding Golgari Grave-Troll and Narcomoeba. Sulicic fetched Overgrown Tomb, played another land and tapped out for Tarmogoyf.
 
@@ -1793,7 +1793,7 @@ Dinko, once again, started with a fetchland and passed his turn, while Tomoharu 
 
 On his next turn, however, Saitou tried to activate his own Delta and received a warning, while apologizing about a hundred times to his opponent. Also, he played Putrid Imp and then a Breakthrough, keeping one card in hand, and finally managing to at least get one Stinkweed Imp into his graveyard. Not for long, it turned out. All Stinkweed Imps were removed by Extirpate, further decreasing his chances of finding a much needed dredge card.
 
-![](http://www.wizards.com/sideboard/images/gpvie08/DinkoSulicic.jpg)
+![](https://i.ormos.uk/0b/e4/0be4573066f4ec423763d553bf13f38e24f34176ad2e18c7e4d0ba81745f4b9a.jpg)
 
 Meanwhile Sulicic played lands, activated his Divining Top a couple of times, but was still trying to come up with anything like an actual clock. Eventually he found Tarmogoyf and Saitou's Putrip Imp beatdown was instantly out-classed. A Cabal Therapy revealed Ravenous Baloth and Damnation and things weren't looking too good for the Japanese. Looking at his next card, he conceded.
 
@@ -1819,7 +1819,7 @@ Tomoharu Saitou wins 2 - 1
 
 As a coverage reporter, one of the perks is having the opportunity to look through decklists as the tournament goes on. This post is one you will want to check back on tomorrow, when you will see a decklist that leaves me fractured in my thoughts. I am both confused, and profoundly impressed.
 
-![](http://www.wizards.com/sideboard/images/gpvie08/HappyStPatricksDay.jpg)
+![](https://i.ormos.uk/ae/c6/aec6856e59aedb0f21a50ecb29b681f9aad4f8829ac61a47829c11117e768f5e.jpg)
 
 Stewart Shinkins, and the Irish contingent that are here in Vienna, are celebrating the (moved) St. Patrick's day in special style. Stewarts deck is an intricate concoction that makes full use of the colour fixing in Extended right now to play a different brand of control. It turns out that it's not just Domain Zoo that can make the most of the synergy between Ravnica duals and Onslaught fetch-lands.
 
@@ -1911,7 +1911,7 @@ At the start of the tournament, Olivier Ruel came up to me and said that I had t
 
 Well, it's round 8, and thus far, Antoine has only picked up a single loss, putting him in good shape for the event so far. Against blue/green Tron in round eight, piloted by Ivan Floch of Sweden, it would be time to see what it could do.
 
-![](http://www.wizards.com/sideboard/images/gpvie08/Antoine8.jpg)
+![](https://i.ormos.uk/59/07/5907ea373aa711dd920811f1b67732adfba6f704292f08e73a877641662d87af.jpg)
 
 Antoine had a mulligan for on the play, and led with Sakura Tribe Elder, off a Plains and a Temple Garden. His opponent had acceleration of his own, in both Chrome Mox and Simic Signet. 
 
@@ -1991,7 +1991,7 @@ Instead he flashbacked Cabal Therapy (missing) but getting one zombie token in t
 
 Thaler 1 – 0 Summersberger
 
-![](http://www.wizards.com/sideboard/images/gpvie08/Summersburger9.jpg)
+![](https://i.ormos.uk/82/f1/82f18e24d57eaccc073975357867ebf2fabd7c55f8a9b11790c8e64009b87b62.jpg)
 
 Summersberger started with a mulligan, while Thaler again had the Leyline on turn zero.
 

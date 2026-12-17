@@ -89,7 +89,7 @@ In the past, we viewed enemy colors as very different from allied colors in term
 
  
 
-![City of Brass](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
+![City of Brass](https://i.ormos.uk/e0/41/e04145395d14e40886b4ac807644daddad25a8f2fdf3ca4aa389c87b4f5ed5a3.jpg)
 
  
 
@@ -99,7 +99,7 @@ In the past, we viewed enemy colors as very different from allied colors in term
 
 While it made thematic sense to separate enemy and allied color fixing in the past, we have come around to the definite conclusion that it is just plain incorrect from a game-play perspective. This is one of these situations where game play should just trump flavor. Looking at Standard as recent as *Scars of Mirrodin*/*Innistrad*, it isn't surprising that the vast majority of decks were two-color allied decks—the enemy color decks were playing [Terramorphic Expanse](https://web.archive.org/web/20130705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse) and the [*Innistrad* duals](https://web.archive.org/web/20130705000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+%5B%22Innistrad%22%5D&type=+%5B%22Land%22%5D&text=+%5Bunless%5D) as opposed to playing the [Scars fast lands](https://web.archive.org/web/20130705000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+%5B%22Scars%20of%20Mirrodin%22%5D&type=+%5B%22Land%22%5D&text=+%5Bunless%5D) and [*M10* duals](https://web.archive.org/web/20130705000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+%5B%22Magic+2010%22%5D&type=+%5B%22Land%22%5D&text=+%5Bunless%5D) . All things being said, there is a relatively small power difference between those two mana bases, but a combination of the perceived inequity and a small power level difference really hurt the enemy-color decks. We already generally produce fewer enemy-color gold cards than allied-color gold cards, so adding in those cards being harder to cast just doesn't help them see Standard play.
 
-![Terramorphic Expanse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
+![Terramorphic Expanse](https://i.ormos.uk/0b/57/0b57301b6f917ace9b39c054a7e00b182e1157ae93b3130281f0e3e5d15c6b53.jpg)
 
  
 

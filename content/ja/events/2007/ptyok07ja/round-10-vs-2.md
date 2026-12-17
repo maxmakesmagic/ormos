@@ -173,7 +173,7 @@ render_recovery:
 ---
 [注目のカード――《野生のつがい/Wild Pair》](https://web.archive.org/web/20090603184844/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://mtg.takaratomy.co.jp/others/column/asahara/20070417/index.html&origin=) 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R10_Asahara.jpg">&#10;      <i>《野生のつがい》と添い遂げなかった浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ed/b6/edb60bdcb01d1a3a8d0966828cc0b37fa6dbceba4379aa613c1191f7549749ac.jpg">&#10;      <i>《野生のつがい》と添い遂げなかった浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 プロツアー直前に、タカラトミーのサイトに「歴史と伝統の男」**浅原 晃**(神奈川)が上記の記事をアップした。
 
@@ -234,7 +234,7 @@ render_recovery:
 
 2回ずつアンタップを飛ばした所で、森は長考に入る。森の手札には、2枚の《取り消し》と2枚の《神秘の指導/Mystical Teachings》。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R10_Mori.jpg">&#10;      <i>「帝王」森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2b/82/2b82754be89d992460d5905f0920b49eab74b247fae802cd963fcaadc7730286.jpg">&#10;      <i>「帝王」森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **森**　「結局、こっちのデッキはばれてるのに、浅原さんのデッキは全然知らなかったんだよね…序盤のビートで、カウンターはいってない青黒ビートかもしれないと思ったし、そうだったらいいとひよっちゃったんだよね。」
 
@@ -258,7 +258,7 @@ render_recovery:
 
 逆に短期決戦を求める森は、《神秘の指導》から《塩水の精霊》をサーチ。《永劫の年代史家》のカウンターがなくなる前に《ザルファーの魔道士、テフェリー》への回答を用意できなかった浅原、《永劫の年代史家》はあきらめ、ここでは変異(《塩水の精霊》)をキャストする。これに対して、森は《神秘の指導》のフラッシュバックで《呪文の噴出》を持ってきて、バイバックでカウンター。ここでマナがタップアウトしたのをいいところとして、浅原は《滅び》。この時点で残り時間は30秒。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R10_AAMori.jpg">&#10;      <i>森 vs. 浅原</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2f/9d/2f9d317cd0adc8e296905f2276624fbb6d468de9f6acd10c167a27a0062e22d1.jpg">&#10;      <i>森 vs. 浅原</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 浅原の2枚目の変異(《ヴェズーヴァの多相の戦士》)は、《堕落の触手》され、お互いの場には《影魔道士の浸透者》がにらみ合う。森の決め手となりうる《呪文の噴出/Spell Burst》もすでに《取り消し》され、浅原が2枚目の《影魔道士の浸透者》を置いたところで、延長ターンが終了したのだった。
 

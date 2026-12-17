@@ -53,7 +53,7 @@ archive_source:
   sha256: 6bf2c91d72fdfa7ddbd90d7ad294931fd5e0ccf89ae8d3c0579b76dc6756e106
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a989.jpg)
+![](https://i.ormos.uk/5f/25/5f250670abc6a42f95e9de6869cf48322c9692af3ab17d2ea5885ab8ad9a355d.jpg)
 
 If you need any proof that the Grand Prix circuit is getting tougher by the way we have a stat for you: six players with nineteen points (that is a 6-1-1 result) didn't make the second day. That is how tough the first day in Barcelona was. To spice up the byes debate, all those players had no byes. They had to reach the 6-1-1 results by battling out through the eight rounds.
 

@@ -994,7 +994,7 @@ Gadiel - 1 Max - 0
 
 "Five."
 
-![Force of Will](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
+![Force of Will](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)
 
 That was too many for Gadiel's liking and he played [Cabal Therapy](https://web.archive.org/web/20211201004750/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) naming Sword to Plowshares. He saw two [Meddling Mage](https://web.archive.org/web/20211201004750/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) s, [Daze](https://web.archive.org/web/20211201004750/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) , and [Stifle](https://web.archive.org/web/20211201004750/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) . When Max drew for the turn he also Force of Wiil which took a five point chunk off of Max's life total. Max offered up one of the two Mages on his turn and named [Massacre](https://web.archive.org/web/20211201004750/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Massacre) . Gadiel attempted to take it out with Red Elemental Blast and Max chose to fight with [Force of Will](https://web.archive.org/web/20211201004750/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) pitching [Stifle](https://web.archive.org/web/20211201004750/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) .
 
@@ -1152,7 +1152,7 @@ Sadin 1-0 Stark.
 
 Now the hate comes in.
 
-![Leyline of the Void](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leyline+of+the+Void)
+![Leyline of the Void](https://i.ormos.uk/a0/ae/a0ae2c5c21b6b20f69cec89df0308eb25105630f2a058d4b5a58a8ea1eaeb664.jpg)
 
 Stark really really wants to start with a [Leyline of the Void](https://web.archive.org/web/20211201004750/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) in play. His sideboard also features [Serum Powder](https://web.archive.org/web/20211201004750/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Powder) to allow him to mulligan aggressively to it. Even [Engineered Plague](https://web.archive.org/web/20211201004750/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Plague) can shut off the combo by taking out the [Carrion Feeder](https://web.archive.org/web/20211201004750/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Feeder) .
 

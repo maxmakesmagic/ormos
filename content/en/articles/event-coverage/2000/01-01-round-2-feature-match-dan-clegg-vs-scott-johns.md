@@ -44,7 +44,7 @@ archive_source:
   sha256: ec979919c66a1f3fb5a073652b1bf877423d7c37682987cd2fdf65d3f9dc554c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/933.jpg)*Scott Johns vs. Dan Clegg*
+![](https://i.ormos.uk/c3/26/c3260c87a3a3d2f9942b47f30b5c85dbb4f9c5c63fe5867665db238251ea1b1b.jpg)*Scott Johns vs. Dan Clegg*
 
 Dan Clegg and Scott Johns have two things in common. Both are from California, and both are having quite possibly the best Pro Tour season of their careers. Clegg has two Top 4s in two PTs, two Top 4s in two GPs, and a win at Grand Prix Turin just last week. Johns is having a similar season with multiple Grand Prix Top 8s, and a win at the first Pro Tour of the season, New York.
 
@@ -52,7 +52,7 @@ Dan Clegg and Scott Johns have two things in common. Both are from California, a
 
 Game 1 was a battle of the one toughness one power creatures. Johns came out strong with two Stormscape Apprentices, while Clegg had a Tidal Visionary and an Obsidian Acolyte.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/934.jpg)*Scott Johns*
+![](https://i.ormos.uk/ab/a2/aba2a0b0523c46493a0889fdf1e2a3b59c428c95fc2534044897b4cbb1ed761c.jpg)*Scott Johns*
 
 Unfortunately for Johns, each draw phase revealed a new land, with no real cards besides a lone Undermine, which countered the less than stellar Treva's Attendant. After a Probe, Faerie Squadron, and Urborg Emissary, Johns was forced to concede having drawn nothing the entire game besides 13 lands, and the two tappers.
 
@@ -62,7 +62,7 @@ Game 2 was even less exciting than game 1. Johns started off the first few turns
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/936.jpg)*Dan Clegg*
+![](https://i.ormos.uk/b9/91/b991cfcb55f412765cc79138fffdafa80a4dc6124a15963eb67a476c3adbc25c.jpg)*Dan Clegg*
 
 Johns chose to play in game 3, which looked to be a long drawn out game between two Black-Blue-White control decks. Clegg had other ideas though, as he played a turn two Galina's Knight, turn three Sky Weaver, turn four Silver Drake, and a turn 5 Samite Archer/Sky Weaver.
 

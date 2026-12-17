@@ -44,7 +44,7 @@ archive_source:
   sha256: 1be4f67a9cb2c6ad3715be5097482bd4eb089089ecf4897b01a1acf3d7eb397b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/994.JPG)
+![](https://i.ormos.uk/ac/4a/ac4afbc89d89212669d03352940750434ccdae3363c86739a3ebf4a856c3dbcd.jpg)
 
 吹雪く仙台の地で行われるグランプリ仙台。  
  バイ持ちのプレイヤーが見守る中、本日初めのフィーチャリングマッチが行われる。  
@@ -60,7 +60,7 @@ render_recovery: []
 
 大塚 1 - 0 國井
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/993.JPG)
+![](https://i.ormos.uk/6e/f1/6ef1f5f402524c413a9f36a5de72022259cee48f07a1d61ce8244229369b673c.jpg)
 
 ### Game 2
 
@@ -82,7 +82,7 @@ render_recovery: []
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/992.JPG)
+![](https://i.ormos.uk/a4/55/a4552ff4eb20e11ce44388aeff915c5cd7f1c1e84265bbc01c4146128d74d544.jpg)
 
 先手の大塚は、またも初手に《Gaea'a Cradle》しか土地が無く、マリガン。  
  またもきついところでマリガンを選択させられたが、 6 枚にした手札には《Fyndhorn Elves》と、《Mulutani Acolite / ムルタニの見習い僧》 と 2 枚の《Forest》があり、発進。  

@@ -44,7 +44,7 @@ archive_source:
   sha256: 69eb77cfc74a3b1b6d0d8a531a0c570b71b6ac71cafa2555a041d982ff4edac0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/998.jpg)*The Kobe International Exhibition Hall*
+![](https://i.ormos.uk/77/c2/77c279a801fb6bd6843f669080543c553515da6c0381fd7f06b61cd90bb5af2b.jpg)*The Kobe International Exhibition Hall*
 
 It was unnerving, walking into the hall where Grand Prix - Kobe was taking place. Thirteen hundred and fifty people made for a landmark attendance. Tables stretched to the horizorn, and out past peripheral vision. The players were seated to hear Head Judge Masayuki Kunimitsu's introduction. When they all rose to find their first round pairings they brought a wall of sound with them, and it was suddenly clear just how chaotic a tournament of this size could be.
 
@@ -56,7 +56,7 @@ The next most widely represented deck was the blue-green tempo deck, split neatl
 
 By the time I had waded through a third of the tables it seemed that everyone was shuffling for game two. Checking the clock I realized that if I hurried I might be able to scout all the tables before the round ended.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/996.jpg)*Head Judge Masayuki Kunimitsu*
+![](https://i.ormos.uk/bd/e2/bde2560bd166f6518f90dc79a5de6cd7f2120dffff2fbef53d4c139b82c09332.jpg)*Head Judge Masayuki Kunimitsu*
 
 All the stock decks were present to some degree. Tokyo Throwback Red-Green, Black-Red Aggro, even Domain, a deck many had counted out. The Domain decks had by far the most interesting variations. I saw one unlucky player forced to watch his opponent use Sisay to tutor up Legacy Weapon.
 

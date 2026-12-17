@@ -48,7 +48,7 @@ The final round of Swiss, and two, one, or maybe even neither of these players w
 
 Ah, the last round of Swiss...
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/fm14%20shake.jpg)
+![](https://i.ormos.uk/6f/51/6f514402078192acbd4a12ec91e04ba1e752139d31744184cfa8a0a19b18b135.jpg)
 
 ### Game 1
 
@@ -68,7 +68,7 @@ Back to Akiyama, who cast [Ratchet Bomb](https://web.archive.org/web/20110717000
 
 ### Game 2
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/fm14%20akiyama.jpg"></div>&#10;&#10;			<div><i>Takashi Akiyama</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/6d/bc/6dbc1c89d4ffefadde19368d5962947a06df922c0c812e07eeb8917c30d63d33.jpg"></div>&#10;&#10;			<div><i>Takashi Akiyama</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 [Inquisition of Kozilek](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) from Akiyama found Thran the last troll, two [Mountain](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s, a [Forest](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Terramorphic Expanse](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse), [Valakut, the Molten Pinnacle](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) and [Rampant Growth](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth). There was only one target then, and [Rampant Growth](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) going away meant a less than great opening for Mihara.
 
@@ -82,7 +82,7 @@ Still Mihara found spells on top of his deck, drawing the [Cultivate](https://we
 
 [Spreading Seas](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) averted that threat for the second time in the game, Akiyama again activating his [Creeping Tar Pit](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Tar+Pit) and hitting Mihara down to fourteen. Mihara laid [Evolving Wilds](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), and passed. Now Akiyama had a precious bit of breathing room. He spent five mana on [Liliana Vess](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess), and sent her loyalty to three, going in search of future answers to present problems. As expected, Mihara searched up a [Forest](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) at end of turn, and the stage was set.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/fm14%20mihara.jpg"></div>&#10;&#10;			<div><i>Makihito Mihara</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/40/44/404482c7935ae12112542f0fd3cae531f7f2d7594778d28e06a618f3b63f1c2f.jpg"></div>&#10;&#10;			<div><i>Makihito Mihara</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Finally Mihara had the mana he wanted. He began with [Oracle of Mul Daya](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya) which resolved, getting him both [Terramorphic Expanse](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse) and [Verdant Catacombs](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Catacombs), which he swiftly cracked for another [Forest](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest). This time [Primeval Titan](https://web.archive.org/web/20110717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) was revealed on top of the deck. Finally, it was time.
 

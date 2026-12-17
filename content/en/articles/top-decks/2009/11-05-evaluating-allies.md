@@ -132,7 +132,7 @@ But despite looking weaker than the Blademaster, [Oran-Rief Survivalist](https:/
 
 And if you consider the ability to get a bit larger, or link up with other Allies Voltron-style...
 
-![Ashcoat Bear](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashcoat+Bear)
+![Ashcoat Bear](https://i.ormos.uk/2c/86/2c8638a2988ec48131a7ec019c07d731b64d1443e7775458d8b5a1274e55f00d.jpg)
 
   
 

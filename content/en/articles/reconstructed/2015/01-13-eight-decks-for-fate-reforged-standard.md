@@ -647,7 +647,7 @@ The new one is with Monastery Mentor.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Guard)](https://web.archive.org/web/20150113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Guard)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Springleaf+Drum)](https://web.archive.org/web/20150113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum)
+[![](https://i.ormos.uk/64/5b/645b440831ecd9af0be65431302af53a68ab9f80b1ceac55948c55f035fac102.jpg)](https://web.archive.org/web/20150113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Retraction+Helix)](https://web.archive.org/web/20150113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix)
 

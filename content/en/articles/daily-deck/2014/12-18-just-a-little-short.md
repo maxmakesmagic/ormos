@@ -73,7 +73,7 @@ render_recovery:
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 As any tournament veteran can tell you, 9th place is often the most heartbreaking finish. You are in contention for the entire tournament, just to fall one place short of playing in the elimination rounds. Often, the difference comes down to tiebreakers, which amplifies the "Oh so close" feeling.
 

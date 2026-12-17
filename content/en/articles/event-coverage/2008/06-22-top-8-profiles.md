@@ -44,7 +44,7 @@ archive_source:
   sha256: a2f153392ad0a716359400021c3b6a90ec1c0dc055993db628a740f9e4da1091
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/top8-jelger.jpg)
+![](https://i.ormos.uk/7b/2a/7b2abd70e30c85f4cc9c4f963e18595bc4b75c73db9acf38b6b2337a4f23f177.jpg)
 
 **Name:** Jelger Wiegersma  
 **Age:** 26  
@@ -67,7 +67,7 @@ render_recovery: []
 
 **Who do you least want to play in the Top 8?** Tim Aten
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/top8-ben-rasmussen.jpg)
+![](https://i.ormos.uk/ab/3d/ab3d0419070ac76bffcafe87a07dfb1b21ca7e6b927df421669e1bdce13f1482.jpg)
 
 **Name**: Ben Rasmussen
 
@@ -93,7 +93,7 @@ render_recovery: []
 
 **Who do you least want to play in the Top 8**? Gaudenis because he's a friend. Jelger because he's on a roll.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/top8-gaudenis.jpg)
+![](https://i.ormos.uk/14/55/14557abecf9da1c83ec52797d16d59fb52e0caf2702ee8f5615a173a9581ea15.jpg)
 
 **Name:** Gaudenis Vidugiris  
 **Age:** 23  
@@ -116,7 +116,7 @@ render_recovery: []
 
 **Who do you least want to play in the Top 8?** Jelger Wiegersma
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/top8-jamie-parke.jpg)
+![](https://i.ormos.uk/89/26/89262539e52d1164a70e6419d0fc044c47ed29aba63366b334ade373b8503b5b.jpg)
 
 **Name:** Jamie Park  
 **Age:** 26  
@@ -139,7 +139,7 @@ render_recovery: []
 
 **Who do you least want to play in the Top 8?** I'm not afraid.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/top8-tyler-mantey2.jpg)
+![](https://i.ormos.uk/6e/15/6e158996133a09eb274cd836d61a9f3a8ca439241e2e20f4f352858be5b82abd.jpg)
 
 **Name:** Tyler Mantey  
 **Age:** 24  
@@ -162,7 +162,7 @@ render_recovery: []
 
 **Who do you least want to play in the Top 8?** All of them. I don't like my deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/top8-erik-franklin.jpg)
+![](https://i.ormos.uk/1e/1c/1e1c441293c01003793c858e28e81cd10f61e11d491112a4ef9098c336bc3f28.jpg)
 
 **Name:** Eric Franklin  
 **Age:** 27  
@@ -185,7 +185,7 @@ render_recovery: []
 
 **Who do you least want to play in the Top 8?** Jelger. He beat me earlier.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/top8-james-beltz.jpg)
+![](https://i.ormos.uk/0c/23/0c23ada4cd6c3ea621d920ea2fecb23966ab0a7a5b6249900f1915d7c51e8298.jpg)
 
 **Name:** James Beltz  
 **Age:** 23  
@@ -208,7 +208,7 @@ render_recovery: []
 
 **Who do you least want to play in the Top 8?** Doesn't matter.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpind08/top8-randy.jpg)
+![](https://i.ormos.uk/8e/3b/8e3bafff70009853e98f98c8803045e49b4d53a5d0f24815d1c500fb1e59d5c4.jpg)
 
 **Name:** Randy Wright  
 **Age:** 28  

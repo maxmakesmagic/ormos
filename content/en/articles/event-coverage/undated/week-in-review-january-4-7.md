@@ -80,7 +80,7 @@ A number of weeks after Pro Tour-Houston, the Extended season returned to the re
 
 Historically, the first North American GP after a Constructed Pro Tour sees a metagame very similar to that exhibited at the Pro Tour itself – regardless of innovations introduced at foreign GPs and various PTQs in the weeks between. This is due to the fact that many of the pro players that populate the top tables have not played the format since the Pro Tour and would rather go in with the deck they know well than experiment with something new for the sake of a single GP. New Orleans was no exception, with Rock being the most popular deck. It was followed by blue-green – a deck that only became truly popular after the Pro Tour was over, but was seen in Houston. Psychatog and Oath were the next most popular archetypes, followed by the ubiquitous Sligh.
 
-![](http://www.wizards.com/sideboard/images/gpno03/919.jpg)
+![](https://i.ormos.uk/a2/c7/a2c751e939c784729f0c14a6106e05f5c47f6f0754b406c94d03ff66a99a57e8.jpg)
 
 To everyone’s surprise, it was one of the least-played archetypes in the tournament that won the event – Zvi’s Turboland. Zvi Mowshowitz created Turboland fairly early in his career as Magic’s ‘mad scientist’. The deck was very cute, but it was definitely not tier 1. Zvi played it in a number of tournaments with varying levels of success. His best record previous to New Orleans was a Top 16 at Grand Prix: Houston – an excellent result in itself, but hardly enough to convince anyone that Turboland was a viable tier 1 archetype. Zvi’s quest continued in New Orleans where he made Day 2 with ease. Sunday morning, Zvi experienced a minor setback as he started the day with a 1-2 record, but he rallied, winning the next three rounds and defeating Tony Tsai to earn a Top 8 spot. While Zvi was the only Your Move Games player to make Day 2, he defended the team’s honor by winning the tournament. In all fairness though, it was his own achievement, as no one else on the team was helping with Turboland.
 
@@ -88,7 +88,7 @@ Mowshowitz defeated Harvey in the finals of this tournament. The U.S. National C
 
 Michael Pustilnik came in third. Pustilnik has any number of accomplishments to his name, but he certainly seems to excel at Extended format Grand Prix. Psychatog was his weapon of choice also, but he splashed red whereas Harvey used a black-blue version of the deck. In fourth place was Worlds semifinalist Diego Ostrovich. His was an historic finish, as Ostrovich became the first player from outside North America to earn a Top 8 finish in an American GP. Godinez became the first player to do so from outside of U.S. and Canada just one tournament back. As there are fewer GPs now, it seems that more pros will be willing to travel to attend one – and that means European and South American players showing up in United States, not just American pros traveling the world. 
 
-![](http://www.wizards.com/sideboard/images/gpno03/932.jpg)
+![](https://i.ormos.uk/33/93/33931c362c2713c155eb85c0654dbba226fb3aaf988ae943925f4dc49eb9944e.jpg)
 
 Jeff Cunningham won Grand Prix-Philadelphia just months ago. He posted another excellent finish by coming in fifth in New Orleans. Cunningham was among a handful of competitors to play u-g in Houston. He kept at it and was the only player to represent the archetype in the Top 8. Although he lost to Mowshowitz in quick two games of the quarterfinals, even Mowshowitz admits it was his toughest matchup in the Top 8 and that he was extremely fortunate to win it. Morgan Douglass surprised everyone by resurrecting the Tinker deck and playing it well enough to make Top 8. Likewise, Carl Lobato was the only player at the top tables with Angry Hermit. This was Lobato’s first career Top 8, but he impressed pros and reporters with his level of confidence and ability to pilot his deck, so it probably isn’t his last. 
 
@@ -102,7 +102,7 @@ Ben and I try our luck at one of the tables. We play for about half an hour. Eve
 
 “Is that your daddy?”
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds02/640.jpg"><br><i>Ben leafs through the paperwork of his many paternity suits.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/20/9e/209e0f9700fd359cfd2818844210d3e56e93ff5b0632943f0d29ba17ab4ae127.jpg"><br><i>Ben leafs through the paperwork of his many paternity suits.</i></td></tr></tbody></table>
 
 Enough said.
 

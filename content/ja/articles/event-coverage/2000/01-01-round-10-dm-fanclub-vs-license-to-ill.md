@@ -44,7 +44,7 @@ archive_source:
   sha256: 6dd2bb476c9f32ca51293ef78ff87f0fb904e4f1436d2d151a870c059853ea3d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a827.jpg)
+![](https://i.ormos.uk/68/0e/680e982d08c5ba2c6d0a44cd9dd02a9d49ae1aa6c027c1c240249ab1f2a38d87.jpg)
 
 DM Fan Club  
  Player A: Sadeghpour , Johan  
@@ -88,7 +88,7 @@ Sadeghpour , Johan vs. Parke , Jamie
 
 　Johan 0 - Jamie 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a837.jpg)
+![](https://i.ormos.uk/b3/da/b3dab512e4470ef5f87200531831d3f3af42fe1bfcd94780f210dcad2e233285.jpg)
 
 ### Game 2
 
@@ -120,7 +120,7 @@ Sadeghpour , Johan vs. Parke , Jamie
 
 Johan 1 - Jamie 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a833.jpg)
+![](https://i.ormos.uk/1b/5f/1b5f3c976b05d55cac9b7942fba025144a12d9108a2222f09c57667764680f9e.jpg)
 
 ### Game 3
 

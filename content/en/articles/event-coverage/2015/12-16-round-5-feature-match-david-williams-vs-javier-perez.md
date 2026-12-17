@@ -50,7 +50,7 @@ In the fifth round, David Williams from the United States met Javier Perez from 
 
 Williams won the die roll and chose to play. He opened by casting a Seal of Removal and followed up by a turn three Task Force while Perez played lands. A Ramosian Commander also came into play on his side, but Javier got out a Crenellated Wall and stopped some of the beats. The Spaniard had to sacrifice one of his Swamps to a Rishadan Footpad, but he continued to lay land and creatures. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/146.jpg)
+![](https://i.ormos.uk/0f/f2/0ff21ac814ee1ccf108c8bb7b2f7163963e44c500764f10e1b6a7d5fb3252937.jpg)
 
 Unfortunately, Dave's creatures were very good against him. Williams got out a Spiketail Drake and started serving for three every round. He then followed up with a Troubled Healer, got the Commander to fetch Cho-Manno, Revolutionary and then a Trenching Steed and finally a Lawbringer. At this time, Javier had played a Giant Caterpillar, a Vintara Elephant, a Fen Stalker, a Rushwood Herbalist and an Arms dealer, and to try and save some damage he sacrificed the Caterpillar to get a flying token into play. 
 
@@ -58,7 +58,7 @@ But Dave used the Seal of Removal to bounce it, and as he had enough creatures t
 
 **Game One Result: Williams 1 - Perez 0** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/144.jpg)
+![](https://i.ormos.uk/e9/8e/e98eed1531990e1ea0504b347d3bb512edeb03c36735abe763daf75a7cd96cd1.jpg)
 
 The second game was just one huge beating from David Williams. Javier went first, played two lands but then he failed to draw the third land. Dave, on the other hand, got out a Distorting Lens and a Troubled Healer, and when Javier drew a third land on turn four to play a Kyren Sniper, the American got out a Trenching Steed as well. 
 

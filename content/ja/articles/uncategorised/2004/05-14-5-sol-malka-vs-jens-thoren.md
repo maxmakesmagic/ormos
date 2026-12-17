@@ -70,7 +70,7 @@ render_recovery: []
 
 Malkaはクリーチャー2体でアタック宣言し、一回パンプアップ。ライフレースは13対18となり、さらにここでMalkaは《ニューロックの神童/[Neurok Prodigy](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Prodigy)》をプレイした。Thorenは《ゴブリンの戦闘車/[Goblin War Wagon](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+War+Wagon)》を戦線に加えてターンエンド。
 
-![Neurok Prodigy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neurok+Prodigy)
+![Neurok Prodigy](https://i.ormos.uk/0c/ac/0cac7e58d3b63928919e04fca7870d39f02266891c842933814c108fb8598bff.jpg)
 
 これを受けてMalkaはアンブロッカブルな《ニューロックのスパイ/[Neurok Spy](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy)》のみでアタックしてターンを返すと、Thorenは待望の5マナ目を引き当てて《絡み森のゴーレム/[Tangle Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem)》を召喚。Malkaは2体目の《ヘマタイトのゴーレム/[Hematite Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem)》を戦線に加えた。
 

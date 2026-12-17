@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Early Nguyen* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/787.jpg)
+![](https://i.ormos.uk/4a/69/4a69d7ec1330302a6cb081db45d6b42248cb47aee47c915ed2da6b70203fa760.jpg)
 
 The third format of the Invitational featured Solomon Draft. Players received 12 pre-designed eight cards packs. One player then opened the pack and divided the cards into two piles of any size. Once finished the receiving player chose which pile he/she kept, the other pile going to the other player. 
 

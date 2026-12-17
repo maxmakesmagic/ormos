@@ -92,13 +92,13 @@ render_recovery:
 ---
 Hey all, and welcome to the new world of **Magic**! Hopefully you'll have played this game before, but if not, don't worry: *Zendikar*, the set that has been slowly previewed over a three-week span, is also a newbie to the tables of casual players. And as longtime From the Lab readers will know, there's a certain tradition that I like to follow with every new large set's release.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl58_zenLogo.jpg)  
+![](https://i.ormos.uk/aa/07/aa07ed5ce7472f2bc86b941667dabf1cae477c6931448b71f185b4d85b840d92.jpg)  
 
 I'm talking about the budget-conscious conundrum called House of Commons, first [kicked off](https://web.archive.org/web/20091001000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/cm57) two years ago by my friendly predecessor Chris Millar. In this series, every common of a new large set (in this case, *Zendikar*) is used in a multitude of decks. Easy, right? Here's the tricky bits: No other rarity of the set can be used (example: no [Nissa Revane](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa+Revane) + [Nissa's Chosen](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Chosen) shenanigans), and each common must be used exactly four times. This means I can't put 4 copies of [Harrow](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow) in each deck, and actually must use [Spreading Seas](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) 4 times. For more articulate explanations, go ahead and visit the links to the [*Lorwyn*](https://web.archive.org/web/20091001000000/https://magic.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/cm105), [*Shadowmoor*](https://web.archive.org/web/20091001000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/cm131), and [*Shards of Alara*](https://web.archive.org/web/20091001000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ftl/10) editions of this series. Right now, I've got ten decks of liteness to lay on the table, so let's kick it *Zendikar* style!
 
 Monophonic
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl58_cross1.jpg)  
+![](https://i.ormos.uk/2a/b5/2ab5e6e9b152f44c9a28ed932818d5cf8cbae353605c472bebabda334a3a08e8.jpg)  
 
 This deck is one of four mono-color decks that I wound up making, which was a major departure from the multicolor heavy *Shards* edition. This particular one is mono-blue, with some controlling elements such as counterspells ([Spell Pierce](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce), [Cancel](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)), bounce ([Whiplash Trap](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whiplash+Trap)), and creature lockdown ([Paralyzing Grasp](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paralyzing+Grasp).) The win conditions are beefable [Windrider Eel](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windrider+Eel)s and [Shoal Serpent](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shoal+Serpent)s. To draw into lands for these creatures, I turned to [Reckless Scholar](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Scholar) and [Ior Ruin Expedition](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ior+Ruin+Expedition).
 
@@ -147,7 +147,7 @@ This deck is one of four mono-color decks that I wound up making, which was a ma
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/ftl/ftl58_cross2.jpg)  
+![](https://i.ormos.uk/15/0a/150ae17ad5b715e3afec6f3c044f62dbf74d440b630d81847e8bfe31916384c3.jpg)  
 
 Let's skip across the color wheel, shall we? That brings us to my mono-green creation, which aims to accelerate into either creatures with kicker ([Mold Shambler](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mold+Shambler), [Oran-Rief Recluse](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Recluse)) or good old fatties ([Vastwood Gorger](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Gorger), [Timbermaw Larva](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timbermaw+Larva)). [Khalni Heart Expedition](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Heart+Expedition) is your accelerator, and [Nissa's Chosen](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Chosen) can hold down the fort until your late-game creatures do the job.
 
@@ -207,7 +207,7 @@ Let's skip across the color wheel, shall we? That brings us to my mono-green cre
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/ftl/ftl58_cross3.jpg)  
+![](https://i.ormos.uk/f4/b6/f4b6578bb6994129d21a80540c0d15b30b18852dcf4608da2527e7888df88db7.jpg)  
 
 Moving on to the inky black tribe of Vampires. The tribal theme is actually only represented by [Mindless Null](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindless+Null) (ha?) but this deck plays like a mini Suicide Black deck, beginning on turn one with the Carnophage throwback [Vampire Lacerator](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Lacerator) and his [Guul Draz Vampire](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guul+Draz+Vampire) friend. Turn two hits just as hard with the intimidating Surraker Marauder and [Blood Seeker](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Seeker), and [Crypt Ripper](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Ripper) and [Vampire's Bite](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire%27s+Bite) add to the pain.
 
@@ -262,7 +262,7 @@ Moving on to the inky black tribe of Vampires. The tribal theme is actually only
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/ftl/ftl58_cross4.jpg)  
+![](https://i.ormos.uk/e1/84/e184f65ae877b5ef73b6cf9191f41ef52c8c1a4dc42215fd4407f9a9dd6770ed.jpg)  
 
 From Vampires to Kor. I knew when I made the Kor deck I'd have to use almost all the Equipment in it for [Kor Outfitter](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Outfitter) interactions. Weapons like [Adventuring Gear](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventuring+Gear) and [Explorer's Scope](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explorer%27s+Scope) beg to be attached to [Steppe Lynx](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx), if not simply a [Kor Skyfisher](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Skyfisher) (which can bounce lands for the Lynx.) [Kor Cartographer](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Cartographer) was an easy addition to the mono-white deck, in order to ramp into a kicked [Bold Defense](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bold+Defense). (Sick.)
 
@@ -315,7 +315,7 @@ From Vampires to Kor. I knew when I made the Kor deck I'd have to use almost all
 
 Duophonic
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl58_cross5.jpg)  
+![](https://i.ormos.uk/b7/85/b785bd5b6625244d7805b5ca33f4a99c5a258afa1d873b4b6ee1f9aab326441a.jpg)  
 
 From the monocolored decks that I made to the dual-colored ones! Oddly, only one of the four of these decks turned out to be allied colors. I guess my puzzling subconscious is drawn to the enemy colors, which explains why the new enemy fetch lands excite me so!
 
@@ -372,7 +372,7 @@ Let's go green and red for a bit here. This deck is all about landfall: A whoppi
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/ftl/ftl58_cross6.jpg)  
+![](https://i.ormos.uk/4c/35/4c35d0aa1c9e09794b8feaedc2c372a3bd4efa44cc8c9fb1c080746136dc3430.jpg)  
 
 Moving to the next deck, switching the green for blue. This deck was one of those stragglers that was built late in the process, and as such got saddled with weird numbers and [Caller of Gales](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caller+of+Gales). Still, I made room for some of the more potent commons. The deck aims to control your opponent's creature density with [Kraken Hatchling](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kraken+Hatchling) and [Into the Roil](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) while keeping an eye of the skies with [Tempest Owl](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+Owl) and Sky-Ruin Drake. The former is a fine two-drop but is phenomenal late game. The latter is a flier with a big butt that is probably the main win condition of the deck. Meanwhile, [Spire Barrage](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Barrage) accounts for most of the deck's [Mountain](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s by itself, but [Slaughter Cry](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Cry) is a fun, surprising instant that keeps with the subtheme of combat control.
 
@@ -423,7 +423,7 @@ Moving to the next deck, switching the green for blue. This deck was one of thos
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/ftl/ftl58_cross7.jpg)  
+![](https://i.ormos.uk/db/9d/db9d2c6694004939fdcffc12fabcbe907785e162668bf0f317aea0279518b5a0.jpg)  
 
 Keeping with the red as long as I can (because that's how I roll), let's move to another enemy-colored deck. This one is red and white, and it is aggressive. Starting on turn one with the seemingly bland [Goblin Bushwhacker](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bushwhacker) and moving up the mana curve creature by creature ([Cliff Threader](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cliff+Threader), [Torch Slinger](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torch+Slinger), [Pillarfield Ox](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillarfield+Ox)), this deck has got legs. It also has some tricks in its armory, with [Shieldmate's Blessing](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shieldmate%27s+Blessing) being a cheap combat trick, and [Burst Lightning](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning) a flexible burn spell. Seriously, this lightning is so flexible it can bend around corners. Should it be a [Shock](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) or a Lightning Blast? It depends on the situation, of course, but the choice is there.
 
@@ -479,7 +479,7 @@ Keeping with the red as long as I can (because that's how I roll), let's move to
 
 Well, the streak of red had to end sometime, so it might as well be now. It gets subbed out for black, which obviously makes the following deck list white and black. I am intrigued and pleased with how the colors turned out. Who'd have thought I'd be making a white and black deck from the commons of *Zendikar*?
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl58_cross8.jpg)  
+![](https://i.ormos.uk/7e/93/7e939e236f59c18a2c44b8cb7a1812da60d77719c8d51ee8df9c33bc0bda98b2.jpg)  
 
 In any case, this deck looks to basically stall and stall some more. There are two early-drop enchantments with landfall in the deck. The [Sunspring Expedition](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunspring+Expedition) is an easy life gainer, and the [Soul Stair Expedition](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Stair+Expedition) brings back dead creatures from the graveyard to your hand.
 
@@ -536,7 +536,7 @@ What creatures are worth bringing back? How about the fort-holder, [Giant Scorpi
 
 The Weirder and Wackier
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl58_cross9.jpg)  
+![](https://i.ormos.uk/07/3f/073fdc4604a178209bb2549d56d721eb71e8b90b47f3be94d8a8a984681f2440.jpg)  
 
 Now on to the wacky stuff. Of course, not too wacky, as we are locked within a restrictive deck formula today. But as always, some of these decks turned out a bit weird. These last two have some funky color combinations and synergy.
 
@@ -596,7 +596,7 @@ This last one is mostly a green and red deck, with a splash of black for good me
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/ftl/ftl58_cross10.jpg)  
+![](https://i.ormos.uk/0a/08/0a0825d9e1dfd7808efae7c88092701afcecbfd41c11f5bca0a5a6f1b426b276.jpg)  
 
 There's one entire subset of *Zendikar* commons that I've completely failed to mention thus far: the Allies! The latest tribe that thrives on teamwork has enough commons for me to make a nigh-legitimate five color decks using all of them. But what's going to help the mana get fixed appropriately? I went with [Expedition Map](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Map) to get the right land type in your hand.
 
@@ -660,5 +660,5 @@ As expected, all the Allies do similar things. Some put +1/+1 counters on themse
 
 That's that! Another House of Commons accomplished! Next week I'll take a fuller look at Zendikar, so I'll see you then!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl58_quote.jpg)  
-[![](http://wizards.com//mtg/images/daily/ads/zen_launch.jpg)](https://web.archive.org/web/20091001000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/releases)
+![](https://i.ormos.uk/72/db/72db8ead45c4994548efbd5d42f345146dc1a2e6515f198d67cd998c2e7467bf.jpg)  
+[![](https://i.ormos.uk/d1/55/d155156aaeb43559d511a9ad4a3694e81b6442c003548056fc42fe9dcf9afd82.jpg)](https://web.archive.org/web/20091001000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/releases)

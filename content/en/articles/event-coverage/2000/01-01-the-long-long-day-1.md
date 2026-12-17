@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Alex Shvartsman* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/858.jpg)
+![](https://i.ormos.uk/ad/fb/adfb3108c130984e8506bf73cf2f754c194f95223667da69fd9f8cd10f8ab745.jpg)
 
 At Pro Tour: LA, DCI adopted a zero tolerance policy toward sleep. 
 
@@ -60,7 +60,7 @@ Toward the middle of the second draft pod, players who were no longer in content
 
 I was among those players. During the five rounds I actually played, I drew so many lands, they could have lasted me throughout the entire three-day tournament. I arranged with the rest of the Sideboard reporters that they would wake me up after the end of the last round, so all of us could go to dinner, and went to catch an hour or so of sleep at 9 pm. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/857.jpg)
+![](https://i.ormos.uk/52/0d/520d4057f3afd9eb36e38a344b2f642d835c6b74a446dd225bee582e0b5bdb42.jpg)
 
 I woke up, the clock showing 10:30. I wandered at what could possibly be keeping the guys, got dressed, and went looking for them. When I came outside, I discovered that it was actually 10:30 in the morning (though I did not feel like I just slept for over twelve hours). Apparently, the guys did not wake me up because they were at the tournament area till past one o'clock in the morning. 
 
@@ -76,6 +76,6 @@ Players, judges, and staff did not get very much time to rest. Draft 1 of Day 2 
 
 Some were in better shape than others. Warren Marsh complained that his "play and drafting were so shoddy." He ended up with a very poor deck for the first draft, which he blamed partly on the lack of good sleep. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/968.jpg)
+![](https://i.ormos.uk/2e/b7/2eb7faac9f89bb8029287ba5e49c8d2fe6534a9f9531112066024134c382375f.jpg)
 
 Battling fatigue is an extra challenge for the competitors on their way to the goal of making the Top 8. It will certainly play a role in who advances, and watching the rest of the matches today should prove even more interesting.

@@ -131,7 +131,7 @@ R I D G E D K U S I T E
 
 Here's an interesting one. [Serra's Boon](https://web.archive.org/web/20070222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra%27s+Boon). Like many cards with historical significance, the card name can be a key to the vault of knowledge. The same is true of the art and the mechanic. The trick with this card is that the word "Serra" has tremendous historical significance that cannot be summed up in a whole museum wing of its own. In a really, really small nutshell, Serra is a benevolent planeswalker who created an entire plane inhabited by angels. When we combine that with "Boon" and the card's mechanic, we get a nifty little twist on the card [Phyrexian Boon](https://web.archive.org/web/20070222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Boon).
 
-<table><tbody><tr><td><img alt="" src="http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc78_boon.jpg"></td>&#10;			<td><img alt="" src="https://i.ormos.uk/72/63/726381bb1465476f728ca7ccb1853d2a0f39fffa1efc6a73bb6c72566814abe5.jpg"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/8f/98/8f987418ffa1f2b92c76ac82fc9ad4805a6b8916466fa076dad7610a46146b91.jpg"></td>&#10;			<td><img alt="" src="https://i.ormos.uk/72/63/726381bb1465476f728ca7ccb1853d2a0f39fffa1efc6a73bb6c72566814abe5.jpg"></td>&#10;		</tr></tbody></table>
 
 Note that this is not a Timeshifted card. [Serra's Boon](https://web.archive.org/web/20070222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra%27s+Boon) is not an alternate reality version of [Phyrexian Boon](https://web.archive.org/web/20070222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Boon). This is because the mechanic is not identical. No matter, the nostalgic reference is still pretty darn cool.
 
@@ -163,7 +163,7 @@ Stern Proctor
 
 Do you have a second? That's all it will take for you to appreciate the [Molten Firebird](https://web.archive.org/web/20070222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Firebird) display. Have a gander at its art up next to the *Alliances* card it references, [Ivory Gargoyle](https://web.archive.org/web/20070222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Gargoyle):
 
-<table><tbody><tr><td><img alt="" src="http://www.wizards.com/magic/images/cardart/AL/ivory_gargoyle.jpg"></td>&#10;			<td><img alt="" src="https://i.ormos.uk/57/64/5764ae63d325e0bfdc49262a3645c4520ba66fcad5bfd3ae6a68c0dbebf7b18c.jpg"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/0a/9b/0a9bc5027ad22d0bc94b8d133fd2d18399f44a42b765412df2689eb0dd1debd9.jpg"></td>&#10;			<td><img alt="" src="https://i.ormos.uk/57/64/5764ae63d325e0bfdc49262a3645c4520ba66fcad5bfd3ae6a68c0dbebf7b18c.jpg"></td>&#10;		</tr></tbody></table>
 
 The compositions are similar, but only in the way they handle the figure and a circular background element. It's a subtle, but well-played reference. This is the sort of historical reference that you'll have to be on your toes to notice.
 

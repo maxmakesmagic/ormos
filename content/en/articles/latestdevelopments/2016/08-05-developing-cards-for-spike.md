@@ -103,7 +103,7 @@ Spike, as a whole, wants games to be skill-intensive to a point. The cynical ans
 
 To prove my point, let's look at a card that also has a large random element, but I would say Spikes are very fond of, as a whole:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
+[![](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
 
 This card is powerful. Very powerful. For several years, it was considered to be the best two-drop of all time, if not the best creature of all time. While it has gained some competition over time, it is one of the rare creatures that was strong enough for Standard, Vintage, Legacy, and Modern. One of the things that makes this a very Spikey card is that, when it was released, many weaker players thought the card was horrible. They overestimated how much life they would lose and underestimated how strong a 2-power body on this was. Being able to evaluate this card, and how strong it is, early on is one of the many things Spikes enjoy when not playing the game. They like finding the hidden gems in sets that are much stronger than others would expect, or seeing how to mitigate downsides.
 

@@ -93,7 +93,7 @@ Hello to all! Welcome to the first new From the Lab column of this year, 2010. F
 
 So now I'm jumping right into the thick of Milling Week. Milling is, if anyone's confused on the term, **Magic** slang for the winning strategy of emptying all the cards from your opponent's deck, forcing him or her to draw from an empty deck and lose. The actual term came from [Millstone](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone), one of the first cards to be a potent weapon for this strategy. 
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl73_chanceGlimpse.jpg)  
+![](https://i.ormos.uk/34/ce/34ce8e663fb64948b4307be45f1760a7a56603c11f16019a4013bbc6db3a7044.jpg)  
 
 Milling has (in my view) always been seen as a Cinderella Story when it comes to victory conditions. Whenever someone (usually piloting a "normal" beat-with-creatures deck) was about to lose to a milling deck, it always seemed exciting to me for some reason. This was *before* the *Ravnica* set was released, which in my playgroup's view was an important time for the mill deck. Cards like [Glimpse the Unthinkable](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+the+Unthinkable), [Belltower Sphinx](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belltower+Sphinx), and pretty much the Dimir guild in general made these decks increase in viability.
 
@@ -101,17 +101,17 @@ If you're wondering if I'm going anywhere with this, wonder no more. I've just g
 
 Noel's Milling Draft Day Story
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl73_induceSplash.jpg)  
+![](https://i.ormos.uk/b5/6e/b56e2230535adc3b951439c6c1be88aad1b29ba1ae892c9c0330028d4961e641.jpg)  
 
 So it's the *Ravnica* Prerelease, my second Prerelease ever. My friend and I are wowed at the amount of mill in the new set, which certainly seems higher than other sets. We sit down to draft, each hoping to snare some neat mill cards.
 
 My first pack is not a doozey by any means, but it does contain a [Psychic Drain](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Drain). Feeling as though destiny is urging me, I take it, and almost every other mill card that comes my way. By the end of the draft I have a fully blue and black deck that's loaded with mill.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl73_3Cards1.jpg)  
+![](https://i.ormos.uk/2f/cf/2fcfe502b5bee2264124955766b8bdeaab8f4ffcb3e1ef4675b4bcdc200abea1.jpg)  
 
 In my first game, I play out various [Thoughtpicker Witch](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtpicker+Witch)es and [Dimir Signet](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Signet)s, while my opponent reveals his deck to be of the Golgari variety. Midway through the game, I've exhausted my Witches and [Psychic Drain](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Drain)s and appear to be on the ropes. I'm clinging to 4 life, but my opponent's library has been equally depleted, to 14 cards. His only creature on the board at this point is an [Elves of Deep Shadow](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elves+of+Deep+Shadow).
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl73_induce1.jpg)  
+![](https://i.ormos.uk/11/40/1140ab464a09065bbfd8e56a825a0b93a66d042811d046f0d6c396913c19a045.jpg)  
 
 He draws his card for the turn and pumps a fist. "Game over," he says, exasperated at the fight a mere mill deck had put up, as he casts [Moldervine Cloak](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak).
 
@@ -119,7 +119,7 @@ I grin and show him an [Induce Paranoia](https://web.archive.org/web/20100114000
 
 I do nothing of consequence on my turn, and on his turn he dredges [Moldervine Cloak](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak) to his hand (leaving him with 8 cards left). He casts the Cloak again. I show him *another*[Induce Paranoia](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Induce+Paranoia), again with ![Black mana](/assets/mana/black.svg). This time his smile is downright evil. "OK," he mutters, milling three cards, and hits me to 2.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl73_induce2.jpg)  
+![](https://i.ormos.uk/d6/ea/d6ea04b0bc9ec64a4d831be364817f30e91e407eb0e3bb6051447ab994ede82d.jpg)  
 
 Despite my heroics, I'm now playing from the top of my deck, having spent the last of my hand. I draw ... [Surveilling Sprite](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surveilling+Sprite), who can block! I cast it and pass.
 
@@ -129,7 +129,7 @@ He dredges [Moldervine Cloak](https://web.archive.org/web/20100114000000/https:/
 
 My opponent slams the Cloak down with authority, caught up in finally sticking it onto the board, and I meekly flip over the *third*[Induce Paranoia](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Induce+Paranoia), which I had topdecked. The look on his face is so priceless; it could have been a great work of art. He wordlessly mills himself for three, emptying his library, and hits me to a single life point. 
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl73_induce3.jpg)  
+![](https://i.ormos.uk/c9/0d/c90d00983c9c56cfeefa1a512a5675371f4fc3819d013d9159c02d06be3d492e.jpg)  
 
 On his next turn, he can't draw and loses. 
 
@@ -137,7 +137,7 @@ I think my friend (who was watching) actually busted a gut watching this unfold.
 
 Noel Gets Back to His Job
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl73_cross1.jpg)  
+![](https://i.ormos.uk/a8/b8/a8b8e9e1f4b662388f934baedf7793af8b0be23a04f5d40b5c8eb6e060e42c90.jpg)  
 
 But I strongly digress. My duties as head mad scientist, while occasionally extending to entertaining column topics like the above, definitely include a deck list or three.
 
@@ -149,17 +149,17 @@ Like [Circu, Dimir Lobotomist](https://web.archive.org/web/20100114000000/https:
 
 Circus Millimus
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl73_circuSplash.jpg)  
+![](https://i.ormos.uk/5e/00/5e00d81a69279894d73a116de32e1e4c822617982b467e5cb6667656580b3002.jpg)  
 
 Because of my love for the *Ravnica* millers, I'm going to talk about one that many simply don't remember. That would of course be Circu, the lonely lobotomist of Dimir. Circu tags on an singular extra mill whenever you cast a blue or black spell, meaning of course that a blue and black spell will exile two cards. Of all the ways I've seen Circu used, I don't think I've ever seen him as the main win condition in a deck.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circu%2C+Dimir+Lobotomist"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Circu%2C+Dimir+Lobotomist"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimoire+Thief"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grimoire+Thief"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circu%2C+Dimir+Lobotomist"><img alt="" src="https://i.ormos.uk/b7/99/b7998d2e16f2fd6f4bc40d954f598047075ac461625bd9a27dd0b5b2c9bc72cd.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimoire+Thief"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grimoire+Thief"></a></div></div></td></tr></tbody></table>
 
 I'm going to attempt to do just that, by combining [Circu, Dimir Lobotomist](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circu%2C+Dimir+Lobotomist) with a very similar card that was more recently printed: [Grimoire Thief](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimoire+Thief). Like the Lobotomist, [Grimoire Thief](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimoire+Thief) mills whenever an action is performed (in this case, whenever it becomes tapped.) It also has a similar way of slowing your opponent's play. While Circu outright prevents copies of the exiled cards from being cast, [Grimoire Thief](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimoire+Thief) can sacrifice itself to counter a spell with the same name as one it's milled. 
 
 Since Circu is bound to be the target of kill spells anyway, let's add a recursion angle to this deck. Hmm, blue and black spells, neat rare creatures ... how about [Cemetery Puca](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cemetery+Puca)? Sacrifice a [Grimoire Thief](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimoire+Thief) to counter something, and the Puca can become another Thief just like that. I could use [Drowner of Secrets](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Secrets) to tap down the Thief on purpose, but with Circu in the mix I'll instead use the dual-colored [Memory Sluice](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Sluice).
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cemetery+Puca"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cemetery+Puca"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Sluice"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Memory+Sluice"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cemetery+Puca"><img alt="" src="https://i.ormos.uk/f3/9f/f39f049b54c8b7fc228f2ac47bb5623468fd15d4cecad3e10c327e1b42b8b183.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Sluice"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Memory+Sluice"></a></div></div></td></tr></tbody></table>
 
 The rest of the deck uses some of the blue and black control cards printed in recent times, solidifying this deck as a straightforward update of a Circu deck. I think I've said before that sometimes straightforward thinking can lead in an unexpected direction, and this deck is a prime example.
 
@@ -220,7 +220,7 @@ The rest of the deck uses some of the blue and black control cards printed in re
 
 Jest of the Decade
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl73_jesterSplash.jpg)  
+![](https://i.ormos.uk/8d/5a/8d5a024f30e60538bc7b20085e0d5ccfbdd0fd6a15e617442ecd7ba8a3ef31ee.jpg)  
 
 About two months ago, I received a very cool email from a couple of readers named Joe Giallo and Sang-June Kim. They had let me know of their favorite casual list, which contains many old combos but puts a new spin on them. Here's their original (and non-milling-related) list:
 
@@ -279,7 +279,7 @@ As the duo wrote, "The deck works around discovering the top card of your oppone
 
 This is very cool to me. Bouncing in a [Booby Trap](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap) via [Master Transmuter](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter) is a new spin on an old casual archetype. However, I was inspired by this idea and looked for various ways to incorporate milling into it. What artifacts both mill and interact with [Master Transmuter](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter)? 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jester%27s+Scepter"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jester%27s+Scepter"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Sanctuary"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Crumbling+Sanctuary"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jester%27s+Scepter"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jester%27s+Scepter"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Sanctuary"><img alt="" src="https://i.ormos.uk/fb/93/fb93828139df49f809846914b07d5c6d5b9dc3251b83bce56002a580543de5b6.jpg"></a></div></div></td></tr></tbody></table>
 
 Well, [Jester's Scepter](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jester%27s+Scepter), for one. A bounce and replay of a single Scepter can net up to ten cards. [Crumbling Sanctuary](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Sanctuary) sure costs a ton at five mana, but imagine that your opponent's life total is well out of reach that he or she won't be harmed by a [Booby Trap](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap) explosion. Use the Master to pop in a [Crumbling Sanctuary](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Sanctuary), and 10 damage will become ten milled cards. [Grinding Station](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinding+Station) untaps whenever an artifact hits the battlefield, which, thanks to the Transmuter, should be often. With your various artifact lands and [Puppet Conjurer](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppet+Conjurer)s, you should have enough fodder to sacrifice to the Station anyway.
 
@@ -346,7 +346,7 @@ This deck looks built out of spare parts, but when you get [Master Transmuter](h
 
 The Planeswalker Contest
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl73_pwHeader.jpg)  
+![](https://i.ormos.uk/1e/0c/1e0c35dc6fc02de15eb6167e7ec9a85773fb3feefcb7fe77b58a6d8d5a39ff6f.jpg)  
 
 That's all for today, folks, and normally I'd end the column here. However, it seems fair to remind anyone wishing to participate in the Planeswalker Contest should get their decks in my email account by midnight tomorrow, Friday, January 15. If you are new to this contest, check out [the archive](https://web.archive.org/web/20100114000000/https://magic.wizards.com/magic/magazine/archive.aspx?tag=fromthelabamp;description=house%20of%20cards) to learn [what's going on](https://web.archive.org/web/20100114000000/https://magic.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ftl/68). I've received a lot of great stuff so far, but even if you've waited until the last moment, your work will still be appreciated.
 

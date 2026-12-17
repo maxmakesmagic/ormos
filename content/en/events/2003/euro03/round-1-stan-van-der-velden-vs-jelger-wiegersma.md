@@ -78,7 +78,7 @@ render_recovery:
   - Counterspell
   occurrences: 44
 ---
-![](http://www.wizards.com/sideboard/images/euro03/a993.jpg)
+![](https://i.ormos.uk/d7/d4/d7d4d7592262dc5dd1aefbbeb00cd146e93567309fab659a354ed2560bc46103.jpg)
 
 This is certainly not the way they want to start Euro 2003. Playing against more than a countryman, more than a team-mate, against a friend. Don't expect to hear any of their witty comments because I haven't brushed up my Dutch yet.
 
@@ -90,7 +90,7 @@ He followed that with a flashbacked Analysis. Across the table Jelger's Verge ga
 
 Velden used Cunning Wish to pick a fight: he got his Man Short. With the Wake helping him out, Jelger set out on a quest for better cards. In an end of turn step he "cycled" five cards (using Compulsion).
 
-![](http://www.wizards.com/sideboard/images/euro03/a994.jpg)
+![](https://i.ormos.uk/7e/85/7e85d1dc32c6bdb19702a73a56c248a19e84db33b43b09b558308056e16f1149.jpg)
 
 Stan flashbacked another Analysis and kept digging through his deck, discarding Future Sight and a land for a Careful Study. Jelger Cunning Wished for Opportunity and tried to draw four cards but Velden used Cunning Wish to get Seedtime.
 
@@ -102,7 +102,7 @@ Stan 1-0 Jelger.
 
 Mental Note threw two good spells into Velden's graveyard: Cunning Wish and Quiet Speculation. A small Far Wanderings and Wild Growth gave him some extra mana. Meanwhile Wiegersma was busy looking for help. He cycled two Renewed Faith and lost Mirari before finding a playable spell: Compulsion.
 
-![](http://www.wizards.com/sideboard/images/euro03/a995.jpg)
+![](https://i.ormos.uk/13/a9/13a9c9c15c8209ad83ec7deedff6521fcd9cb943a2984de616c1685d0e9f44eb.jpg)
 
 Velden resolved Future Sight after a two Counterspell battle. Things were going downhill for Jelger Wiegersma. Early Harvest untapped Velden and he tried to speed things along. He Cunning Wished for Seedtime and played it.
 

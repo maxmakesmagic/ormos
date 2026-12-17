@@ -1842,7 +1842,7 @@ render_recovery:
 *   **Sunday, June 12: 11:18 am - Draft 1 With Olivier Ruel**  
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/dr1.jpg"><br><i>The Draft Table</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5d/71/5d715d5408323fd148bb67eff9656a6adaa08c70a515e3b90ac7fb04234eaeb2.jpg"><br><i>The Draft Table</i></td></tr></tbody></table>
 
 It's 8 o'clock in the morning on a beautiful Sunday and where do you think Olivier Ruel would like to be most? At a draft table, of course. The Frenchie goes by many names, from clown prince to best player in the world, but there's no denying the man loves to game. Fortunately, the best player in the world moniker might well be true as Olivier is the only player to join young Dutch World Champion Julien Nuijten at level 6, meaning he'll get $500 to just show up at a Grand Prix. It's a privilege Olivier is definitely taking advantage of and the running joke at the Wizards office is that he is going to bankrupt them by just showing up at every Grand Prix. Beneath all the joking around though he is, first and foremost, a brilliant Magic player and he's once again sitting pretty at 7-1 going into today, drafting at table 1.
 
@@ -1852,7 +1852,7 @@ Meanwhile Tomas showed a remarkable attachment to his first two picks as he deci
 
 After pack one Ruel's deck seemed to be mostly white and red with a small option on blue while Tomas on his right was dedicated to his blue and black cards, not even looking at anything else.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/dr1b.jpg"><br><i>Olivier Ruel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9a/55/9a55735651cd41c45e59a745e878df22484ec329a7638a2e14eb315904c9dcd0.jpg"><br><i>Olivier Ruel</i></td></tr></tbody></table>
 
 Betrayers started out strong for Olivier as he managed to snag Torrent of Stone and Waxmane Baku from fairly weak packs but the good picks dried up real fast. He had to make do with two Goblin Cohorts and an Indebted Samurai before he got a gift Neko-Te in pack six to go with his team of Frostwielders. That's where the packs completely abandoned him though and he didn't get another playable from Betrayers after that.  
  Saviors wasn't much better either as every pack had only one good card at most, making the rest of his draft rather unexciting. The Frenchman did manage to pick up two Akki Drillmasters to make his Frostwielders even better and a Soratami Cloud Chariot gave him some extra late game potential to support his Goblin Cohort fueled beatdown plan.
@@ -1916,7 +1916,7 @@ In the end, Olivier ended up with a very solid deck with the potential for some 
 *   **Sunday, June 12: 12:07 am - Feature Match Round 9: Andrea Agostani vs Simone Benedetti**  
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/b2_benedetti.jpg"><br><i>Simone Benedetti</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3c/d0/3cd0bb70fb917633fad415eed8236673ddcf2eddbbfef4f8ba85e46d8e979316.jpg"><br><i>Simone Benedetti</i></td></tr></tbody></table>
 
 Both these amateur players managed 8-0 records yesterday to leave themselves at the top of the standings. In this case these were real 8-0 performances as neither player had any byes. Agostani has what looks like a mono green deck while Benedetti is running red-black.
 
@@ -1934,7 +1934,7 @@ Fiddlehead Kami took care of the Gatekeeper, but now Agostani was down to zero m
 
 Benedetti 1-0 Agostani
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/b2_agostani.jpg"><br><i>Andre Agostani</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4d/67/4d675e37df86c2214e9edd708a398a1c42a1bb6d2da310490ae17ec15bb7c77f.jpg"><br><i>Andre Agostani</i></td></tr></tbody></table>
 
 Agostani again didn't have a play until turn four when he summoned Sacchi, Daughter of Seshiro. Benedetti couldn't fully take advantage as his first turn Frostling was not supported until a Frostwielder appeared on his fourth turn. With Sacchi out it was safe to make a Sniper. The Sniper looked less safe when a Cliffrider showed up on Benedetti's side. Agostani summoned a Fiddlehead Kami and waited for the avalanche to come his way. The Cliffrider came through and Benedetti attempted to finish off the Sniper with the Frostwielder. Agostani had a Serpent Skin, forcing Benedetti to use the Frostling. Once the dust settled Agostani's Sacchi was staring across the table from Benedetti's Frostwielder.
 
@@ -1947,7 +1947,7 @@ Simone Benedetti beats Andrea Agostani 2-0.
 *   **Sunday, June 12: 1:22 pm - Round 10: Mark Dictus vs Frank Karsten**  
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/b2_karsten.jpg"><br><i>Frank Karsten</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d0/a4/d0a42262d7adbf02180614dcd12286a526ba20e2ce5f0abdb2b1c98ca1f05ae2.jpg"><br><i>Frank Karsten</i></td></tr></tbody></table>
 
 Now this is a match that just had to be covered. Frank Karsten, of Pro Tour fame, managed to draft the most defensive white-black deck ever, featuring not one, not two but four Split-Tail Miko's. Mark Dictus on the other hand drafted a rather less usual archetype. His deck looks like it could be a constructed deck and features another four-of but they're Ires of Kaminari, usually not the hottest card on the block. In his deck however they're excellent as he supports them with Glacial Ray, two Barrel Down Sokenzans, a Spiraling Embers and various other burn spells. He even has a bit of card drawing with two Sift Through Sands and a Peer Through Depths, although he's a bit low on creatures. 
 
@@ -1963,7 +1963,7 @@ That situation obviously favored Mark and the Belgian continued to amass a rathe
 
 Frank made Mark play first again and the Belgian stumbled on lands for a second time. Fortunately for him, he found a Sift Through Sands to sac his chumping Dreamcatcher, power up his Callow Jushi and draw him out of the screw all at once. A Shimmering Glasskite then flipped the annoying wizard. The Jushi could really hurt Frank as all his win conditions cost at least five mana and he looked to be a bit tight on lands this game. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/b2_dictus.jpg"><br><i>Mark Dictus</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2d/52/2d523aa558e114d56cc7f2979163ec828d5e60ebb71631779f75ab8fdf834b3a.jpg"><br><i>Mark Dictus</i></td></tr></tbody></table>
 
 The game soon turned into a staring contest as Frank continued to develop his board a bit, fetching himself a Cage of Hands and a Kagemaro's Clutch with his Tallowisp. Mark still hadn't draw a mountain and went digging with a Peer Through Depths to hopefully get him another Sift Through Sands or a burn spell to deal with the Miko's. He found his Mountain but the Miko's were still there and threatening to put quite a dent in his strategy. Strangely enough despite the healers' presence Mark had already put Frank at 11 with creatures. He then Consuming Vortexed one Miko and spliced a Puppetry on another and hit Frank with an Ire for... 3. "Well, that's a bit ominous." It pretty much telegraphed that the Belgian had at least one more Ire in hand and was looking to finish Frank off before the Dutchman could find a creature that could actually attack for more than 1 and start putting pressure on him. Surely enough, the Psychic Puppetry managed to shut down the Miko without summoning sickness at end of turn. Then Mark untapped, used Barrel Down Sokenzan to get rid of Frank's Kami of the Waning Moon and put the 6th arcane spell in the graveyard, swung with his Glasskite and pointed a second Ire at Frank's noggin for the game.
 
@@ -1974,7 +1974,7 @@ Mark Dictus 2 - Frank Karsten 0
 *   **Sunday, June 12: 2:09 pm - Feature Match Round 11: Vasilis Fatouros vs Tomas Klimes**  
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/b2_fatouros.jpg"><br><i>Vasilis Fatouros</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e5/81/e58139f1c1749973ecf04622d06271ebeb7a86b880b4ef408427616f4a478aac.jpg"><br><i>Vasilis Fatouros</i></td></tr></tbody></table>
 
 Vasilis Fatouros from Greece has put in a good showing already in Champions limited with a quarter-final appearance in PT Nagoya earlier this year. His opponent, Tomas Klimes, ran out yesterday with a perfect 8-0 record and hasn't looked back. Currently he is running away at the top of the rankings with 30 points.
 
@@ -1992,7 +1992,7 @@ Fatouros opened again with the turn one Genju, this time after a mulligan. Klime
 
 Then the game went into total surreal mode. Klimes passed turn three without laying a land and it looked like the match would be decided by another non-event. Except Fatouros didn't have a third land either. The game continued like this for several turns and I got up to snap some pictures as both players did nothing but shake their heads and discard, cursing the gods of mana screw.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/b2_klimes.jpg"><br><i>Tomas Klimes</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/41/89/4189f65152968963821620bb9c5e7eeb8d34569a3b0056e41ae5426f9d4038c2.jpg"><br><i>Tomas Klimes</i></td></tr></tbody></table>
 
 A Cloudskater allowed Klimes to pull out faster while a hapless Fatouros didn't actually lay a third land on the table until what seemed like around turn 20. By this time Klimes had a couple of Ogres on the table and, more importantly, a Honden of Seeing Winds.
 
@@ -2026,13 +2026,13 @@ It did made me think about the odds of pulling four of the same rare from eight 
 *   **Sunday, June 12: 4:31 pm - Draft 2 With Quentin Martin**  
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/d2a.jpg"><br><i>Half of the draft table</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/29/04/2904876a19e01c37d58d94eed2edd7262ea7e336fd53b39a9b11fd8b0c0d4093.jpg"><br><i>Half of the draft table</i></td></tr></tbody></table>
 
 Quentin Martin is England's last best hope for Magical success. With John Ormerod retired, Craig Jones doing coverage and Sam Gomersall becoming an alcoholic Quentin is left to carry the torch of the British Magic scene. To his credit, he's done that admirably with quite a bit of top 16's over the last couple of Grand Prix but a top 8 has eluded him as yet. Today that might change though as he's at 9-1-1 and although he's known for a tendency to self-destruct after cruising to the top of the standings it does seem like he knows what he's doing in CHK block limited. On his left at draft table 1 is David Brucker whose name you might not even recognize if you missed the European Championship in 2002. He's a very low profile but highly talented player from Germany who somehow always manages to evade the spotlight and quietly puts up consistent finish after consistent finish. He's at 10-1, within striking distance of the top 8.
 
 The draft started off well enough for the Englishman when he saw Teller of Tales, Frostwielder and Gibbering Kami staring back at him from pack one. Quentin picked the consensus best card in the blue flier. Brucker opened a similar booster to his left with a Sire of the Storm, a Befoul and an Order of the Sacred Bell and he took the big flier too, setting up what might be a dangerous conflict. Soratami Mirror-Guard was next for Quentin, although he had to think long and hard whether or not Innocence Kami was worth committing to white for. In the end he shipped it to David who had picked Frostwielder out of Martin's first pack.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/d2b.jpg"><br><i>And the other half</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c7/64/c7645c47e7e91810590d42746f369db6535fe4d76423eff2a6586171150871d5.jpg"><br><i>And the other half</i></td></tr></tbody></table>
 
 Quentin showed that he really wanted to be the blue mage at his part of the table with his third pick of Sift Through Sands over Harsh Deceiver, Cursed Ronin and Burr Grafter, which seemed very questionable considering the Sift would go sixth at the highest and really wouldn't mess up his signals. David passed on the Innocence Kami too and took Swallowing Plague instead. When the fourth pick came along it seemed Quentin and David weren't going to go to war after all as Quentin picked up his first off-color card when he chose Samurai of the Pale Curtain over Orochi Sustainer and Sakura Tribe Elder. David, meanwhile, seemed to want to go for black as he took the Cursed Ronin.  
  The rest of the pack was fairly uneventful but did explain Quentin's odd pick of Sift Through Sands. The Englishman is known for drafting the wackiest things and the one time it worked out was when he invented the Dampen Thought deck. He's since become very attached to that archetype and, being a sucker for good stories, was secretly hoping to pull it off again playing for top 8.
@@ -2155,7 +2155,7 @@ Quentin did a lot better in Saviors as he passed on a first pick Kitsune Lorewea
 *   **Sunday, June 12: 5:14 pm - Feature Match Round 12: David Brucker vs Ziga Fritz**  
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/b2_fritz.jpg"><br><i>Ziga Fritz</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5f/6e/5f6e1ee4af15658e38a65e8e65b527d113f62fb97127a9399dad0e7b9bf05a16.jpg"><br><i>Ziga Fritz</i></td></tr></tbody></table>
 
 Both of these players have managed titles in the far distant past. Ziga Fritz won Grand Prix Milan waaay back in 1999 and David Brucker was European Champion back when there still was a European Championship back in 2002. Both players have battled their way up to the top draft pod and now are three rounds away from squeezing into the top 8.
 
@@ -2189,7 +2189,7 @@ Fritz 1-1 Brucker
 
 Brucker missed his third land drop in the deciding game but was able to Psychic Spear a Kagemaro out Fritz's hand. Fritz's deck had an abundance of fat meaty black monsters. A First Volley took down a Horobi, Death's Wail, only for Fritz to replace it with Yukora.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/b2_brucker.jpg"><br><i>David Brucker</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/bd/30/bd302fa576770b6e0bf64002ff28fbfeb5187fef0e0ad2e7a0207bc7c5c9dfbb.jpg"><br><i>David Brucker</i></td></tr></tbody></table>
 
 Bruckman methodically went after the problems. Swallowing Plague took care of one of Fritz's white creatures and then, when a Frost Ogre blocked Yukora, the board went clear.
 
@@ -2206,7 +2206,7 @@ David Brucker beats Ziga Fritz 2-1
 *   **Sunday, June 12: 5:59 pm - Round 13 Olivier Ruel vs Leonard Barbou**  
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/b2_ruel.jpg"><br><i>Olivier Ruel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e7/f1/e7f185d13b98ae1e5747f5bb19393503853e60085f7a66928e3ffd5087935c17.jpg"><br><i>Olivier Ruel</i></td></tr></tbody></table>
 
 Olivier Ruel. There's not much left to tell about him so I'll just let him do the talking:  
  "Visit laboiteacartes.com for all your gaming needs! They're great and fantastic!" Well, there you go. The guy who gets $500 for just showing up at Grand Prix also has a sponsor. Some people get all the luck. Except, apparently, against Leonard Barbou, the first seed after the sealed rounds yesterday. The youngster has a 2-0 record in Grand Prix against Olivier already with one of the wins coming from just one draft ago. If he manages to make it three times now he'll be able to draw into the top 8. Of course the same goes for Olivier so the pressure is on for this match.
@@ -2221,7 +2221,7 @@ When Olivier got a chance to attack again he sent his Nightwatch and newly summo
 
 That's where all the aggression ended though as Olivier stopped attacking with his Shinen and Leonard's Plow Through Reito wasn't very effective with only one plains on the board. Barbou was the first to get the upper hand with a *Scourge* of Numai and Olivier succumbed to the next attack flashing a Kabuto Moth and a Moonlit Strider as he scooped up his cards.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/d2_barbou.jpg"><br><i>Leonard Barbou</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/49/d9/49d9e9e22b3e5d78fe92280984ceab127ed8d26a063e3a8a998a1ba138d36004.jpg"><br><i>Leonard Barbou</i></td></tr></tbody></table>
 
 1 - 0 Leonard Barbou
 
@@ -2236,7 +2236,7 @@ Match and a top 8 berth for Leonard Barbou
 *   **Sunday, June 12: 6:27 pm - Vintage Renaissance**  
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/vintage.jpg"><br><i>A huge line for the Vintage tourney</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/73/6c/736c2d6e6f026aa7b01c4807e7de426b71a3a05f1b71779b1d781e961fe4d0b3.jpg"><br><i>A huge line for the Vintage tourney</i></td></tr></tbody></table>
 
 Vintage is undergoing what seems to be a little bit of a renaissance in recent times. A major tournament in Paris had nearly 400 competitors a few weeks back and the renewed interest has sent the power cards rocketing in price over the last year or so. A few years back it might have been a struggle to run a type one side event at a GP let alone a full tournament.
 
@@ -2249,7 +2249,7 @@ I'm not bitter about selling my power cards a few years ago when the price was r
 *   **Sunday, June 12: 7:40 pm - Feature Match Round 14: Giulio Barra vs Mario Girolami**  
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/b2_barra.jpg"><br><i>Giulio Barra</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2d/fb/2dfb93b06d143695eeb4eed7cd78c462793e9b2ec0b48e100befcfed5c4ad941.jpg"><br><i>Giulio Barra</i></td></tr></tbody></table>
 
 Now we're right down to the bubble. One more match to decide who gets to draft again and who goes home. This is an all-Italian clash between two names who might not be that familiar but have managed a couple of decent finishes on the Pro Tour. Giulio Barra picked up an 11th place finish back at PT San Diego when *Odyssey* was the block and Rochester draft was still a format. Mario Girolami's finish was more recent as he managed 18th at Philadelphia a few weeks back.
 
@@ -2284,7 +2284,7 @@ Barra had the initial disadvantage with a mulligan. His start was aggressive eno
 
 A Sift Through Sands at the end of turn brought laughter from the crowd. Girolami summoned an Emberfist Zubera. Although, not seeming much of a defense it did restrict Barra to only attacking with the Oni-Slave to avoid being 2-for-1'ed. Instead Barra only lost the Ronin to the Zubera's dying shot. Barra was looking solidly in control here though as he summoned a Razorjaw Oni.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbolo05/b2_girolami.jpg"><br><i>Mario Girolami</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b1/fc/b1fc91abae38132d983aa030302260e0eb0e5cd45f75365b58ebc85ebabed530.jpg"><br><i>Mario Girolami</i></td></tr></tbody></table>
 
 Girolami still had plenty of tricks a second Zubera appeared to deal with the Skullsnatcher and a Consuming Vortex on an equipped Oni-Slave negated another attack.
 

@@ -73,7 +73,7 @@ render_recovery:
   - Dragon
   occurrences: 19
 ---
-![](http://www.wizards.com/sideboard/images/natcan03/a940.jpg)
+![](https://i.ormos.uk/17/32/1732cd64108bf9231ef1cf2cdb55fac90919114ab1909ae5f8850792eee17c1a.jpg)
 
 Louis est un jeune québécois qui essaye d'avoir un meilleur résultat que sa neuvième place de l'année passée. Sam est un joueur plus vieux qui a eu des bon résultats dans la passé XYZYXYZYXYZYX.
 
@@ -83,7 +83,7 @@ Ils étaient à la table deux pour le deuxième draft, Louis s'est construit un 
 
 Louis commence mais Sam a le premier sort : un Deftblade Elite. Louis pose un morph et Sam enchante son Elite de Dragon Scales et provoque le morph pour le tuer. Louis tente de tuer le Deftblade avec Lingering Death mais Sam détruit l'enchantement noir avec un Piety Charm.
 
-![](http://www.wizards.com/sideboard/images/natcan03/a944.jpg)
+![](https://i.ormos.uk/07/16/071674f882d4e8b1a4a83c523016d9a80c01eb3a7cb3c17165baa0c9f04bb68b.jpg)
 
 Un Echo Tracer démorphé permet à Boileau de se débarrasser des Scales mais ceux-ci reviennent aussitôt sur un Noble Templar. La bête blanche se met à l'attaque et Louis tombe vite à 6 vies. Boileau accumule des bloqueurs et cherche des solutions mais un Day of the Dragons finalise la partie.
 

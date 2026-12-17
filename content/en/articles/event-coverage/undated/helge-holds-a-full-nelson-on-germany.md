@@ -2552,7 +2552,7 @@ German Nationals bore witness to the upheaval of certain well-established facts.
 
 This card destroyed the hopes of a number of U/B Control players. With typically just one [Into the Roil](https://web.archive.org/web/20170721050316/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) and one [Karn Liberated](https://web.archive.org/web/20170721050316/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated), people found themselves unable to deal with a threat which came down on turn two and won many a game virtually by itself. Also, the [Squadron Hawk](https://web.archive.org/web/20170721050316/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Squadron%2BHawk)-[Sword of Feast and Famine](https://web.archive.org/web/20170721050316/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sword%2Bof%2BFeast%2Band%2BFamine) players, nowadays often eschewing [Oblivion Ring](https://web.archive.org/web/20170721050316/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring), had their fair share of difficulties.
 
-![Auramancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auramancer)
+![Auramancer](https://i.ormos.uk/da/81/da8146e315ff04550d923b904e908af4d6ab35652c6005f72d46184c8140a659.jpg)
 
 ### [Auramancer](https://web.archive.org/web/20170721050316/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer)
 

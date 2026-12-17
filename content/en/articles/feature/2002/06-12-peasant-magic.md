@@ -105,7 +105,7 @@ On the other hand, the format is less constrained than other constructed tournam
 
 Deck construction aside, the rules are the same as standard **Magic** tournament rules with one caveat: players discovered to have rare cards in their decks are disqualified. Cards that were printed in multiple expansions use the most common rating that they were ever printed with, allowing some “rare” cards to be used in the format (such as [Hurr Jackal](https://web.archive.org/web/20020612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurr+Jackal) and [Dragon Engine](https://web.archive.org/web/20020612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Engine), commons in the early sets but reprinted as rares later), but by and large, decks consist of commons, and most of those are pretty common commons.
 
-![Goblin Grenade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Grenade)
+![Goblin Grenade](https://i.ormos.uk/c4/8e/c48eddb797c5cfa699025ffd978eeb060fa5de0ec19a3f08c29910a429215c8b.jpg)
 
 The format is surprisingly fast; most decks win in ten turns or fewer. Decks are predominantly creature-based, relying on low mana costs and multiple abilities to gain an early advantage. Decks tend to be monochromatic and able to function and win with three or fewer land cards in play. In **Magic**, common cards define what each color does well. Because common cards define the format, players need to prepare themselves with a strategy to defeat each of the color’s basic strategies, for example, fast creatures and direct damage (from red), or protection from color and damage resistance coupled with small creatures (from white).
 

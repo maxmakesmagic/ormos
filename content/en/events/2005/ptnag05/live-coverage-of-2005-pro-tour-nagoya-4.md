@@ -87,7 +87,7 @@ render_recovery:
 ---
 Welcome to the traditional Pro Tour feature match between the two undefeated players from Day 1. This event featured a Pro Tour giant facing off with the hometown hero. About the only thing these two players have in common was the Reverse the Sands they each played in their first draft Friday.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptnag05/fm8.jpg"></div><div><i>Shiozu, left, and Jonsson were the only undefeateds after Day 1.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/a1/ed/a1edca09bfd813ea9c901730616146b8995c67da2ae9054a1baa7f53204b0c12.jpg"></div><div><i>Shiozu, left, and Jonsson were the only undefeateds after Day 1.</i></div></td></tr></tbody></table>
 
 Anton Jonsson has made Top 8 appearances in the last two Limited Pro Tours -- Pro Tour Amsterdam and San Diego -- and is the true embodiment of the Limited specialist. He loathes Constructed Magic and had planned on eschewing Constructed events for the remainder of the season. Now that he is going to be thrust into the fledgling Player of the Year Race he may have to reconsider that decision (he regards preparing for Constructed as "work" while preparing for Limited as "fun"). He travels the world and has friends all around the globe
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: bd7a7b086d79bf3b4d91e660b4650c5f60284f083847bdbb8c41ead23323c0f1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/624.jpg)*Team Sweden*
+![](https://i.ormos.uk/5d/2e/5d2ec49b1f9ec3982317ba32657788f1c2c763c2d03e2ef387c99f71769ea0f7.jpg)*Team Sweden*
 
 With three rounds left to play, the Swedish and Hungarian National Teams are at the top of the standings, forcing the long-time favorite United States to play catch-up. The play schedule is rather exhausting, and players do not generally have the time for an in-depth interview, but I was able to get a few quick comments from members of the Swedish national team.
 

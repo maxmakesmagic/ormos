@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm9)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm9)
 
   
 [Jon Finkel  
@@ -65,7 +65,7 @@ Paulo Vitor Damo da Rosa (Zoo)
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm11)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm11)
 
   
 [Paulo Vitor Damo da Rosa  
@@ -74,7 +74,7 @@ Paulo Vitor Damo da Rosa (Zoo)
 
 A few minutes before this round started, Paulo Vitor Damo da Rosa beat David Ochoa in the final *Magic* 2013 draft match of the tournament. Ochoa didn't have to wait long to get his rematch as the two teammates (who are both 5-4, and need to 3-0 the remaining Modern rounds to have a chance to Top 4) now get to play against each other in a 73-card Domain Zoo mirror match.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r10_pv_v_ochoa.JPG)  
+![](https://i.ormos.uk/07/c0/07c000c55d4ff8e3b2e84553e76549c4b246c5284755ff5ba6e0d13adf5e06b4.jpg)  
 *The two ChannelFireball teammates face off in a fight to remain in contention of the Top 4.*
 
 ### Game 1
@@ -83,7 +83,7 @@ Damo da Rosa had 3 [Steppe Lynx](https://web.archive.org/web/20120830000000/http
 
 But before the mustachioed Ochoa could make any real headway, Damo da Rosa used a [Tribal Flames](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames) to take out a [Tarmogoyf](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and a [Lightning Bolt](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) to kill off the [Qasali Pridemage](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage).
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r10_ochoa.JPG)  
+![](https://i.ormos.uk/83/73/837338c9872fda2016515d7a089c2449e1b818eff06ff464f2004c70b93aacd3.jpg)  
 *The mustachioed master could not keep a creature in play in the Domain Zoo mirror.*
 
 After clawing Ochoa down to 7 life, Damo da Rosa used a pair of [Snapcaster Mage](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)s to finish off the job that his cats started, flashing back a [Lightning Bolt](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and a lethal [Tribal Flames](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames).
@@ -94,7 +94,7 @@ Damo da Rosa 1, Ochoa 0
 
 In the second game, David Ochoa took a mulligan into a removal heavy but creature light hand. Unfortunately for him, this hand was particularly ill equipped to deal with the [Geist of Saint Traft](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) that Damo da Rosa played on turn three.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r10_pv.JPG)  
+![](https://i.ormos.uk/83/0b/830bdc0dcbb71c638e3008e0583bb26165837f3b20b7058b428950421e9360e0.jpg)  
 *Damo da Rosa capitalizes on his opponent's removal-packed hand with a hexproof heavy hitter.*
 
 And by the time Ochoa started drawing potential blockers, it was already too late as Damo da Rosa had an ample supply of burn spells that he used to close out the match and keep himself in Top 4 contention.

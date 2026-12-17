@@ -89,4 +89,4 @@ With a public events schedule running from 10 a.m. until 3 a.m. each day full of
 
 So what are you waiting for? Grab your buddies, plan the road trip, and come to Pro Tour–San Diego for an unforgettable **Magic** weekend. You can see a [complete schedule of the Pro Tour–San Diego Public Events here](https://web.archive.org/web/20100208000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93san-diego-public-event-information-2010-01-14).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Long1.jpg)*Ever seen Magic this big before? Come to San Diego and witness Massive Magic!*
+![](https://i.ormos.uk/4d/30/4d30abd88de532373ab4f1acfc16128477ba8af7b6492a774191b33e48db90bc.jpg)*Ever seen Magic this big before? Come to San Diego and witness Massive Magic!*

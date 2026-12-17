@@ -44,7 +44,7 @@ archive_source:
   sha256: 50055c255508d8f4d6b8cfa1528090e3d9d9e562e36518aa61b7224bfda9a4e1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/560.jpg)*Brian Hegstad*
+![](https://i.ormos.uk/c8/59/c8597549335a4765ddbfe29b7d13d9999c0b855444d99066c62c0bcacb3a0e49.jpg)*Brian Hegstad*
 
 It's been a long week for the American team, but as the final draft round approached, they found themselves in a position no one had expected after the first day of competition. They were playing for a spot in tomorrow's team finals. In their way was the French team, who had just as much to gain in this final match as the Americans. The difference here was that American dominance in the team event is an accepted tradition, and nothing less than victory is expected. The 2001 American team certainly didn't want to go down in history as the second U.S. team to not win at Worlds. Meanwhile, the French had everything to gain, and not much to lose. The pressure was definitely on the American team.
 
@@ -61,7 +61,7 @@ This left Hegstad with a kicked Barricade, Cavern Harpy and the Drake in play. T
 The Sanctuary shot down the Harpy for one now, because Pagorek only had the Visionary in play. The Harpy came back to Hegstad's hand in response. With a Silver Drake looming overhead, things looked bad for Pagorek, who then summoned Zanam Djinn. This would hold off the Drake, allowing Pagorek to stay alive. It also gave him a second creature, which would allow him to use Tidal Visionary tricks to shoot Hegstad's creatures for three.  
  Hegstad brought out Samite Pilgrim on his turn, followed by Disciple of Kangee. Cavern Harpy came back out, and bounced itself when Pagorek made one of Hegstad's creatures red in response. It was now Pagorek's upkeep, and he did not us the Visionary to make one of his permanents white. The Sanctuary dealt one to the Pilgrim on upkeep, but Hegstad kept it alive with Pollen Remedy. Pagorek then used Rushing River with kicker to bounce back the Drake and Pilgrim, leaving Hegstad with only a Disciple of Kangee in play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/561.jpg)*Laurent Pagorek*
+![](https://i.ormos.uk/1f/e1/1fe134b4c0ae5c8fbc09f2469e69a02bb1297dd7b666ee60d30adb9868ee2009.jpg)*Laurent Pagorek*
 
 Hegstad now started to catch up, replaying Silver Drake, Pilgrim and a kicked Barricade. The Sanctuary shot down the Pilgrim, and this time, it finally died. Hegstad played Reef Shaman and Sparring Golem, but still could not get through the Zanam Djinn. Meanwhile, Pagorek did not see the play of turning one of his creatures white on upkeep, and kept shooting things for one when he could have been taking down one of Hegstad's creatures with each of his turns. There was the issue of Hegstad's Disciple of Kangee turning a creature blue in response, but if Pagorek did see the play, he would have bounced the Disciple back with Rushing River. This mistake became even more detrimental as the turns passed, since the game was at a complete stalemate at this point, and the Tidal Visionary trick could have won Pagorek the game long ago.
 

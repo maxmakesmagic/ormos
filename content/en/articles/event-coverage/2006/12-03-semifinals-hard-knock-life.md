@@ -50,7 +50,7 @@ Mihara is known as the designer of the CAL Solitary Confinement deck in Extended
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/SF_Mihara_Nassif.jpg)*Gabriel Nassif and Mikihito Mihara play a tense, quiet match.*
+![](https://i.ormos.uk/d0/24/d024418c635f54b5891a558f0718d087295aaab032a043ce48e04d44619a1f8e.jpg)*Gabriel Nassif and Mikihito Mihara play a tense, quiet match.*
 
 Both players kept their openers, and while Gabriel started with Urza's Power Plant, Mihara had a turn-one suspended [Lotus Bloom](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom). Gabriel built his Urzatron for the first couple of turns before successfully playing [Martyr of Sands](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands) on turn three. Makihito played a [Telling Time](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling+Time) at the end of turn, trying to build the perfect turn to go off with [Dragonstorm](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm), but was thwarted by Nassif's [Remand](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) on his Bloom the following turn. 
 
@@ -70,7 +70,7 @@ When Nassif's [Condemn](https://web.archive.org/web/20061203000000/https://gathe
 
 Mihara 1 - 0 Nassif
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/SF_Mihara.jpg)*Shame on you for gaining all that life.*
+![](https://i.ormos.uk/20/b0/20b0bb83f5129cafd159fd4022675ee521ae1d09e2012c742ba0f2fd0f0bc6a7.jpg)*Shame on you for gaining all that life.*
 
 If Game 1 was tough for Mihara, it was not going to be any easier in the second. With [Circle of Protection: Red](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Red) and [Evangelize](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangelize) likely coming in, it would be very tough for [Dragonstorm](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) to get through sufficient damage. Against Nassif's deck, reducing an opponent from 20 to 0 requires a few extra steps. In the quarterfinals, Nassif's life total in a single game got to over 15 times what it began at. The key would be to get a very quick win, as without speed, Mihara's deck had little at all.
 
@@ -88,7 +88,7 @@ For the third consecutive game, both players had opening grips deemed good enoug
 
 On turn two, Nassif had an [Azorius Signet](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Signet), which allowed for a [Muse Vessel](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muse+Vessel) to be powered out on turn three. The following turn, Nassif completed his Urzatron and used his [Muse Vessel](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muse+Vessel) just by tapping Urza's Tower. The following turn, when [Lotus Bloom](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) unsuspended, it was countered by a [Spell Burst](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Burst), with buyback.
 
-![Teferi, Mage of Zhalfir](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%2C+Mage+of+Zhalfir)
+![Teferi, Mage of Zhalfir](https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg)
 
 Mihara had to go with a different plan, and this he did in [Teferi, Mage of Zhalfir](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir). Each turn, though, he was losing an extra card to [Muse Vessel](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muse+Vessel), and things started to look dangerous when a [Mountain](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) went under there, potentially meaning that the [Bogardan Hellkite](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite) that had been bottled might be let out by the Frenchman.
 
@@ -106,7 +106,7 @@ Gabriel used [Compulsive Research](https://web.archive.org/web/20061203000000/ht
 
 Nassif got up to three [Azorius Signet](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Signet)s but was running a little light on actual lands. He stopped and thought carefully before playing a [Martyr of Sands](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands). Makihito simply drew and passed the turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/SF_Nassif.jpg)*Nassif thinks carefully.*
+![](https://i.ormos.uk/fd/41/fd41a04f1e6955b5eebd40e16aff806f6d7e72d8bf1d3cdcb324504e66cd29a2.jpg)*Nassif thinks carefully.*
 
 In an effort to slow Makihito's mana development, Gabriel played a [Faith's Fetters](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) on [Calciform Pools](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciform+Pools). It looked that Mihara was looking to go off though, as he used [Gigadrowse](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse) to target Nassif's lone untapped land. He responded with a sacrifice on his Martyr - revealing two [Proclamation of Rebirth](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proclamation+of+Rebirth) and [Faith's Fetters](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) - only to have the ability stopped by [Trickbind](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickbind). 
 
@@ -130,7 +130,7 @@ Nassif explained that he was now gaining more per turn than his opponent could p
 
 For the first time in the match, Mihara was forced to mulligan, and on the play no less. He did have a suspended turn 1 Lotus bloom in his opening six though, so there still looked likely to be a game. Nassif went with a turn one [Weathered Wayfarer](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weathered+Wayfarer), and chose to use it on turn two following Mihara's [Dreadship Reef](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadship+Reef) to make it two lands. He played a [Hallowed Fountain](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain) for the turn, and cast [Martyr of Sands](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/SF_Look.jpg)*'…judging by the troubled look on Nassif's face…'*
+![](https://i.ormos.uk/a4/90/a4907c35f958231906e007c014683d6aef0e859a376289a69fe12807addcfacd.jpg)*'…judging by the troubled look on Nassif's face…'*
 
 The following turn, Mihara declined to play a land, and indeed the only play he had was to put a counter on [Dreadship Reef](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadship+Reef) as Nassif attacked. 
 
@@ -148,6 +148,6 @@ The [Bogardan Hellkite](https://web.archive.org/web/20061203000000/https://gathe
 
 Mihara checked Nassif's life total on his turn, as Nassif was fully tapped out from the forecast on [Proclamation of Rebirth](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proclamation+of+Rebirth). Upon confirming that the total was 20, Mihara went for a blistering double [Seething Song](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song)[Dragonstorm](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) to get the remaining two [Bogardan Hellkite](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)s and [Hunted Dragon](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Dragon). 10 damage from the new Hellkites and 11 from attacks were enough to finish Nassif off. Mihara's incredible finish took the game and the match.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/SF_Mihara_Nassif_Shake.jpg)
+![](https://i.ormos.uk/7f/a0/7fa0cefd52cdb29c6e8d39c4ed5742821c7a975a9ff7df5633938a5473fb6181.jpg)
 
 Mihara 3 - 2 Nassif

@@ -264,7 +264,7 @@ First, mana considerations. This deck will likely have a higher quantity of blue
 
 Second, the random discard is actually very relevant here. While normally the card discarded isn't something I'm worried about, I can't afford to discard my win conditions here. A deck like this wants very few win conditions clunking up its draws, and so I am only going to play two Doors in the final build. Discarding one of them might drag the game on for much longer than this deck can support—and discarding two is downright lethal. I'll likely have a split between the two in the final build.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Alchemy"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Forbidden+Alchemy"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dissipate"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Alchemy"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Forbidden+Alchemy"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate"><img alt="" src="https://i.ormos.uk/24/19/24193a272ff6adb9dbe73a3286df65b0cf32c292aa36b261cf0e1a823b1550c0.jpg"></a></div></div></td></tr></tbody></table>
 
 **[Forbidden Alchemy](https://web.archive.org/web/20120626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Alchemy)**
 
@@ -679,6 +679,6 @@ Gavin
 
 ![](https://i.ormos.uk/60/d8/60d87d61654a1f40c1e4806f9cbb8e1074ebce50f8b494311522c58ad958ea5f.jpg)![](https://i.ormos.uk/5a/54/5a54ab5a96d957f2715b57cd973ee070ec89c393fe81a313c742b559964251a3.jpg)[![](https://i.ormos.uk/94/75/9475d385402f55ca96b786c7712ed18a1fa2195c4e2b025f0fd971d4849cff1b.jpg)](https://web.archive.org/web/20120626000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)![](https://i.ormos.uk/c2/4b/c24b45e1f4d82852fe7a27da6fc8ee4409cc4dd1aac2b11d5f34c919df79cfbb.jpg)![](https://i.ormos.uk/b2/1f/b21fd987a9b5bc9e80daf06a051885597bbb5880fdca75e11e98e7b6b8d1413f.jpg)[![](https://i.ormos.uk/9f/7f/9f7fe24b78c649a08392c6eb5fe504cc342e09e2f4db27343603176a962e853d.jpg)](https://web.archive.org/web/20120626000000/http://archive.wizards.com/Magic/Digital/DuelsOfThePlaneswalkers.aspx)[![](https://i.ormos.uk/a0/d2/a0d2a8773432e0974435624cf792218a96fa428fea6333c1937f0d770a8ddcc9.jpg)](https://web.archive.org/web/20120626000000/http://archive.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/magic2013)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)

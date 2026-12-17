@@ -355,7 +355,7 @@ There were a whole mess of other crazy plays. Check out this insanity:
 
 vs. Draco
 
-![Draco](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draco)
+![Draco](https://i.ormos.uk/73/61/7361173fb2e8a6dad9468e3e5650d5021e3deb8221f6e112d7d6b351cb965ad7.jpg)
 
 Del was playing Randy, who was at 10 life. Without anything better to do, Del activated her [Planeswalker's Fury](https://web.archive.org/web/20050628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planeswalker%27s+Fury). Even though Randy had six cards in hand (including four lands), Del found his [Draco](https://web.archive.org/web/20050628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco) and popped him in the head for 16. Ouch. 
 
@@ -365,13 +365,13 @@ Del was playing Randy, who was at 10 life. Without anything better to do, Del ac
 
 & Intrepid Hero
 
-![Intrepid Hero](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intrepid+Hero)
+![Intrepid Hero](https://i.ormos.uk/d9/79/d979893e201483552002ddb900df7f9336cbd9e68a11c4da6d2c034e6c5e3a90.jpg)
 
 Randy had plenty of glory of his own. He used his [Alaborn Veteran](https://web.archive.org/web/20050628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alaborn+Veteran) to give his opponent's creatures +2/+2 so he could off them with Intrepid Hero. 
 
 ### Legerdemain
 
-![Legerdemain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legerdemain)
+![Legerdemain](https://i.ormos.uk/7d/21/7d21f2a3e6052353d638fb7e84c5d14eceaa3705bfe03f91aa4d21b3d30c24c2.jpg)
 
 vs. Wormfang Manta
 
@@ -447,7 +447,7 @@ Brandon also managed to draw a game he was about to lose with that mighty damage
 
 ### Harsh Mercy
 
-![Harsh Mercy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harsh+Mercy)
+![Harsh Mercy](https://i.ormos.uk/38/8d/388d02d57388673ed6179fbbca6d37db91fde5d4ea404be5be2e003a621dfe1a.jpg)
 
 vs. Natural Emergence
 

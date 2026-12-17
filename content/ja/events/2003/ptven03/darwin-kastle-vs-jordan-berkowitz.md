@@ -413,7 +413,7 @@ Jordan Berkowitzは先攻でこれ以上無い回りをみせる。《ワイア�
 
 それが分かっているJordan Berkowitzも返しのターンで除去できないのに渋い顔をしながら、《テフラダーム/Tephraderm》をキャストしターンを返す。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a808.jpg"><br><i>Darwin Kastle</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/04/4d/044dc62bcba1e1aa587d2c9e97ec8b6a21e8896b10fed1bd1e567468fb22eaee.jpg"><br><i>Darwin Kastle</i></td></tr></tbody></table>
 
 そしてついに《森/Forest》を生贄に捧げながら《窯口のドラゴン/Kilnmouth Dragon》をキャスト、増幅は１枚ながらも８/８というサイズはあまりにも大きい。しかし、Jordan Berkowitzも《テフラダーム/Tephraderm》でアタックし、さらに《テフラダーム/Tephraderm》を１体追加。この時のライフがDarwin Kastle 12、Jordan Berkowitz 19。
 

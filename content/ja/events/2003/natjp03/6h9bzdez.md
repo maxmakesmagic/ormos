@@ -53,7 +53,7 @@ archive_source:
   sha256: 10e131a2df7ad285e0a4cfb4facc7453289fa2ee97df1edc46733bee71f2d627
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/natjp03/a997.jpg">&#10;        <i>ロン・フォスター</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/79/ca/79ca5c6ae9e41e48b47de9ab1419b50198b47e952693f26c778c1e13e20ff568.jpg">&#10;        <i>ロン・フォスター</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　今年度の日本選手権を考えるうえでもっとも注目すべきポイントのひとつ、それは適用されるフォーマットが変則的であることだろう。Wizards社のほうでも正式な呼び名は決まっていないらしいということだが、スタンダードとロチェスタードラフトを交互に行うという「ジグザグ式」で今年の選手権予選ラウンドは争われるのである。具体的には以下の通りだ。
 

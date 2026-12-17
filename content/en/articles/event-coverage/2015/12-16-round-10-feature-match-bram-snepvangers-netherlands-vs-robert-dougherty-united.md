@@ -47,7 +47,7 @@ render_recovery: []
 ---
 *by Kai Budde* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/155.jpg)
+![](https://i.ormos.uk/23/0b/230b98d69c45e002cb76c508d476be2621e4f59a73509f525b5f6e52fc6ccea3.jpg)
 
 Bram is one of the top dutch players who has 2 GP top 8s to his credit - Amsterdam 99 and Cannes 00. Rob is a member of the famous Your Move Games-Team and won the team Pro Tour in Washington with his teammates Darwin Kastle and Dave Humpheries. He also made top 8 at PT-NY 99. Bram went into this round with a 6-3 record while Rob was at 7-1-1. 
 

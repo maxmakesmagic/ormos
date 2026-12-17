@@ -121,7 +121,7 @@ But before you do, know this: Every time you click a link below, a Pestermite so
 
  
 
-![Clayton Kroh](http://staging.wizards.com/magic/images/mtgcom/authorpics/authorpic_claytonkroh.jpg "Clayton Kroh")
+![Clayton Kroh](https://i.ormos.uk/96/1a/961aa3ab7ab2c0edc6dfb42c10ab8802df7dca54efeaa5d207bc47fa27cd0465.jpg "Clayton Kroh")
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Clayton Kroh</b>&#10;        <br>&#10;        <a href="https://twitter.com/claytonkroh">@claytonkroh</a>&#10;        <br>&#10;        <a href="https://web.archive.org/web/20140325000000/http://www.wizards.com/company/emailtoauthor.asp?author=Clayton%20Kroh&amp;amp;headline=April%20Phool%27s!">Email Clayton</a>&#10;      </td>&#10;      <td>&#10;        <br>&#10;        <a href="https://web.archive.org/web/20140325000000/http://www.wizards.com/magic/magazine/archive.aspx?author=clayton%20kroh">Author Archive</a>&#10;        <br>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

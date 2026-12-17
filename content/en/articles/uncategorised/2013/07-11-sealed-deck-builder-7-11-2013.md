@@ -61,7 +61,7 @@ render_recovery: []
 ![](https://i.ormos.uk/8f/57/8f57e4b08c8c1b3906874db03a9ee7479293d6a0548f61bfaa596063c7707abe.jpg) 
 
   
- [![](http://www.wizards.com/magic/sealeddeckbuilder/assets/Frontloader-PreviewDGM.jpg)](#)
+ [![](https://i.ormos.uk/bc/36/bc368c9e462181bfc6cf2a7dae6c9160cf90cf68b697e2aaaa91f1d172d0c97f.jpg)](#)
 
 Welcome back to the **Magic: The Gathering** Sealed Deck Builder! This week, we feature a *Return to Ravnica* block Sealed pool (2 *Return to Ravnica*, 2 *Gatecrash*, and 2 *Dragon's Maze* boosters). 
 

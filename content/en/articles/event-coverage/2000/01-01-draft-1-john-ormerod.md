@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/906.jpg)*John Ormerod*
+![](https://i.ormos.uk/ae/36/ae360841f38a24306db39acfc7428dc0ab4ac596aa89dbe3c58207f824ff0c71.jpg)*John Ormerod*
 
 Long considered England's top drafter, John Ormerod had to feel somewhat confident coming into day two. With a 5-2 record in the draft portion almost ensuring a top 8 finish, JohnO knew that a strong showing in the first draft would take him a long way towards that goal.
 

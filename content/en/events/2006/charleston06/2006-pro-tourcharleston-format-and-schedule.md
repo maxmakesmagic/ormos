@@ -60,7 +60,7 @@ render_recovery:
   - high-level tournament rules
   occurrences: 1
 ---
-![](http://www.wizards.commagic/images/tournamentcenter/2006/pt_charleston_wide.jpg)
+![](https://i.ormos.uk/4e/41/4e418ee1e8534e90d49196984e524bf7760e8bde3f728ca83639326fa70623b4.jpg)
 
 <table><tbody><tr><td><h3>CHARLESTON AREA CONVENTION CENTER</h3>JUNE 16-18</td></tr></tbody></table>
 

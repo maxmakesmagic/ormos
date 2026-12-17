@@ -146,13 +146,13 @@ The advantages, though, are more than impressive:
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis+Wave)](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Day+of+the+Dragons)](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+the+Dragons)
+[![](https://i.ormos.uk/81/b3/81b308b34fa32edd49834c437915f873682fcc3019dc910a45e62d41867f705b.jpg)](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+the+Dragons)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secure+the+Wastes)](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes)
 
 *   Your commander is always there for you. If you really like a certain legendary creature, you can use it to your heart's content! Whether it's an old goodie ([Captain Sisay](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Sisay)) or something powerful and new ([Rashmi, Eternities Crafter](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashmi%2C+Eternities+Crafter)), you can be sure your favored legend is available for you anytime.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Captain+Sisay)](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Sisay)
+[![](https://i.ormos.uk/1d/5e/1d5e5747de16013fe491f88ce06eb8630ebb72cee357de2e6f8181054ef7cd0c.jpg)](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Sisay)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rashmi%2C+Eternities+Crafter)](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashmi%2C+Eternities+Crafter)
 
@@ -179,7 +179,7 @@ You'll want to split your attention to multiple kinds of cards as you choose the
 
 *   Mana smoothing (like mana rocks) and ways to search up lands or abilities (like landcycling). Ensuring you can cast the spells you'd like is important, so whether it's [Cultivator's Caravan](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivator%27s+Caravan) or [Absorb Vis](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb+Vis) you should consider some ways at lower mana costs to set up more expensive choices.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble)
+[![](https://i.ormos.uk/9a/f5/9af57b15d91aa9927ffc562ca984a5c39f2c13794349163616c8d34bcf7af4bf.jpg)](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble)
 
  
 

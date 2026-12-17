@@ -77,9 +77,9 @@ Reeves was amusing in his assessment of his scenarios, particularly in light of 
 
 On the next turn, Antonino began interrogating the table judge again as to how things would work out if he made a particular play or two. "If I \[insert complicated Memnarch-Shackles scenario here\] then what happens?"
 
-![Memnarch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memnarch)
+![Memnarch](https://i.ormos.uk/3a/18/3a182ff85bb4ce2bce6879638dff8c982effeebc67457038b00af7fb48b075ba.jpg)
 
-![Vedalken Shackles](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Shackles)
+![Vedalken Shackles](https://i.ormos.uk/15/2d/152d7deb831e8f898ca77ff4b48fb580eef3fab838df692f6b63f2d3302bbcf0.jpg)
 
 "You have a flight to catch," quipped Reeves. "Just do it and let's see what happens."
 

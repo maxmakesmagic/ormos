@@ -44,7 +44,7 @@ archive_source:
   sha256: e1d6d5a7a25608918a5af53c7781edeff21d39a29ca51117874db0bf77e14b7c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/728.jpg)*Antoine Ruel vs. Brian Selden*
+![](https://i.ormos.uk/32/58/3258c0b1925f86e70300388f0f068adc52b88707884666b7b828c44ba26b85d1.jpg)*Antoine Ruel vs. Brian Selden*
 
 ### The Matchup
 
@@ -108,7 +108,7 @@ On his turn, Brian laid down a land (now up to five) and tapped out to play Morp
 
 As cool as a penguin in Birkenstocks and one of those refreshing fruit drinks with the paper umbrellas in it, Antoine paid upkeep on Illusions (4), Tithed for a plains, and then dropped Crusade. Swinging with a bunch of three-power creatures, he gave Brian's Morphling a bit of heroic pause before the super-creature, unable to activate any of its abilities, simply threw itself in front of the Mage. Both creatures died, and Brian went down to 11.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/729.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/83/b1/83b114e61f20b3d78a1d158f2117a06300224ac087b22f3a876f7d5f2a2a5e03.jpg)*Antoine Ruel*
 
 On his ninth turn, with six mana, the American played Intuition, and after a great deal of thought, chose two Merchant Scrolls (either one of which would get his single copy of Capsize) and another Illusions. Antoine allowed the defensive choice (Illusions), since he could not afford to see "his" Illusions leave the board.
 

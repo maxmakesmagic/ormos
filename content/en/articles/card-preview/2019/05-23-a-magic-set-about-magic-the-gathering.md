@@ -229,7 +229,7 @@ There's something incredibly satisfying to me about kludging together a win out 
 
 There was something weirdly fascinating to me about the humble Bear in *Magic*. Due to a strange quirk of fate, there are no fewer than five 2/2 Bear creatures with no abilities for two mana.
 
-*   [![Grizzly Bears](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grizzly+Bears)](https://web.archive.org/web/20190523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears)
+*   [![Grizzly Bears](https://i.ormos.uk/41/c0/41c056cd9e3ef1f9f3f865e73520468c9546df0e1eab5fe8aae65a856a7b4d1b.jpg)](https://web.archive.org/web/20190523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears)
 *   [![Balduvian Bears](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balduvian+Bears)](https://web.archive.org/web/20190523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balduvian+Bears)
 *   [![Bear Cub](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bear+Cub)](https://web.archive.org/web/20190523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bear+Cub)
 *   [![Forest Bear](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest+Bear)](https://web.archive.org/web/20190523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest+Bear)

@@ -52,7 +52,7 @@ This was the seating plan:
 
 And so fate dictated that the two French brothers should sit down next to each other on their own turf – a situation that is deemed to be a huge advantage should the players know their own draft preferences. In this case of course, they did...
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a983.jpg)
+![](https://i.ormos.uk/34/64/3464b348c08cbabb7b6c8280f42ccce148eab3b811ae4af98f5f338533b9cca7.jpg)
 
 Olivier: " Antoine knew I liked drafting white/blue, so I thought it natural that he might end up black/green to my left.'
 
@@ -98,7 +98,7 @@ This first set of boosters had worked out ok for Olivier, but Antoine had taken 
 
 Booster 1: **[Firebolt](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt)**, [Beast Attack](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Attack), [Balshan Griffin](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balshan+Griffin), [Mystic Zealot](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Zealot), [Krosan Avenger](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Avenger), [Patriarch's Desire](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Desire), [Muscle Burst](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Burst). Yes, this booster was pretty nuts and Olivier spent quite some time wondering what the right pick was – his hand straying to the Zealot on numerous occasions.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a985.jpg)
+![](https://i.ormos.uk/36/c4/36c43bb8a2659840edda2cf65143cd0bb7fac6136c8e67fbf7a4d1921680e408.jpg)
 
 Booster 2: [Ember Beast](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast), **[Flame Burst](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Burst)**, [Millikin](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millikin), [Repel](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repel).
 

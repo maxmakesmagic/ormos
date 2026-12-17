@@ -221,4 +221,4 @@ But I think the ability to block goes nicely with the protective, watchful feel 
 
 It's also, as you say, just a more effective card this way. The concern of having the cards be good enough to *play* is always in the mix when designing top-down core set cards. I think [Gargoyle Sentinel](https://web.archive.org/web/20100811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gargoyle+Sentinel) is a nice balance between showing off plenty of flavor while still being an appealing card that will make it into decks. After all, if no one ever plays a card, then it never gets to show off its flavor.
 
-[![](http://archive.wizards.com/mtg/images/daily/features/GameDayM11ArticleBanner.jpg)](https://web.archive.org/web/20100811000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)
+[![](https://i.ormos.uk/00/57/0057da3f159ea8e4f37155a41c4377dcb3922ed39982100d0fc461fb2294b971.jpg)](https://web.archive.org/web/20100811000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)

@@ -50,7 +50,7 @@ You may recall John "Conrad" Kolos from last year's Nationals, when it seemed li
 
 Michael Jacob has had some modest success playing **Magic**, including a Top 8 turn at Grand Prix-Austin in 2005, but is much better known for his success at other card games. He is one of the top Vs. players in the world and earned close to $50,000 last year, but with that game rolling back its prize money he may be paying more attention to **Magic**. The Michigan-based player had a truly unique mono-green deck for this tournament, which the two players discussed while shuffling up.
 
-![Troll Ascetic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Troll+Ascetic)
+![Troll Ascetic](https://i.ormos.uk/13/dd/13dd451afa5921347af2d3461a243b5c6ab3287bf7335db36348b7b0155eda58.jpg)
 
 "I respect [Troll Ascetic](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic)," said Conrad.
 
@@ -68,7 +68,7 @@ A third Solifuge stuck a couple of turns later and Conrad-after assessing that J
 
 Jacob looked over at his mass graveyard of [Giant Solifuge](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge)s and could only fantasize how the hand would have played out against his best matchup. "Just imagine how bad this would have been for you if you were playing a Blink deck."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/qf_kolos.jpg)*I'm coming for you, Michael Jacob!*
+![](https://i.ormos.uk/cc/68/cc6850c9d3cc9018c0a87a1cc1ea4c24a294df40a4d3bb50fd15236b91d580dd.jpg)*I'm coming for you, Michael Jacob!*
 
 "I guess I am glad I am not playing a Blink deck," said Conrad as he let the Troll hit and untapped to [Damnation](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) away Jacob's board. He prompted Jacob for the mandatory response for someone drawing their one mass removal spell, "How lucky?"
 
@@ -88,7 +88,7 @@ After a first-turn [Llanowar Elves](https://web.archive.org/web/20070729000000/h
 
 "Sorry to keep reading it," said Conrad sheepishly before his second [Remand](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand). [Damnation](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) cleared the board but Jacob was able to find a fourth land and slammed a Solifuge down with Conrad tapped out and took him to nine. Things started to get a little heated at this point when Conrad wanted to check with a judge about whether or not he could use [Desert](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert) on a Solifuge. His [Desert](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert) was printed in Russian and he was unsure of the actual wording.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/qf_kolosjacob.jpg)*A win meant a spot on the U.S. National Team.*
+![](https://i.ormos.uk/3c/d4/3cd47d3144bb5e381b637f79d8b532f637490c36ed5d61adfe688147c34fdad6.jpg)*A win meant a spot on the U.S. National Team.*
 
 "Whatever," said Jacob, who was clearly irritated.
 
@@ -136,7 +136,7 @@ Kolos 2, Jacob 2
 
 While the two players shuffled for the rubber game of the match, Chapin and Flores were laughing at the fourth game's closing play. "That is something you just don't see every day…Ball Lightning with a Cloak on it."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/qf_jacob.jpg)*The comeback came slowly but surely for Jacob.*
+![](https://i.ormos.uk/39/3d/393de0bcd511f8f9f765d93c41fe1d40e0b54146cdf4410dc0c5113d1dcde524.jpg)*The comeback came slowly but surely for Jacob.*
 
 "I wait all year for **Magic** Weekend to see something like that."
 

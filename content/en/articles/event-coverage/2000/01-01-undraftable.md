@@ -44,7 +44,7 @@ archive_source:
   sha256: 46a3e4487ed6496f865d7fde39c2615c0ff575f51b0e5b42a73eab657a5263d3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a714.jpg)*Itaru Ishida and Gab Tsang*
+![](https://i.ormos.uk/eb/cd/ebcd2630f872dd6767bd93eda4e166f8ce5a8297819694bfecb7ee8478a99a4d.jpg)*Itaru Ishida and Gab Tsang*
 
 The rudiments of Rochester Draft are well-known. You want to go into a draft knowing having a strong sense of the relative value of cards, as well as knowing what cards work particularly well together. Also, you need to watch your neighbors and stay out of their colors, because co-operative drafting pays big dividends.
 
@@ -58,7 +58,7 @@ Japanese megapower Itaru Ishida, the brains behind Tokyo Masters Finalists Panze
 
 No survey would be complete without picking the brain of the consensus best player ever to pick up a card, Kai Budde. The German Juggernaut was quick to dismiss half of the color combinations as undraftable. He had particular vitriol for black-white, saying that on the commons alone, the combination cannot work. The mismatching of black's graveyard-eating and white's love of threshold is just painful.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a747.jpg)*Mike Turian and Nicolas Labarre*
+![](https://i.ormos.uk/2f/d4/2fd4d34e5212cd95240befe5543fb4e15edac60dc1cb408a5d4b82436bc655c8.jpg)*Mike Turian and Nicolas Labarre*
 
 The Great Potato, Mike Turian, voiced a similar opinion. For him, though, no combination was more hated than black-red. In his words, too many cards answer it, particularly in white. "Someone will drop Mystic Zealot, and you'll be all 'Ooh, Thermal Blast!'. To say nothing of Embolden, Shelter, there are so many cards out there that wreck your strategy." The only time this seems to work is when the removal runs deep, as in Chris Benafel's New Orleans Masters deck.
 

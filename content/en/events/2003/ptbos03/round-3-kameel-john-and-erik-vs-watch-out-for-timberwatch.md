@@ -115,7 +115,7 @@ render_recovery:
 
 At first glance, it looked like the teams had lined up in order of chattiness. The animated Paul Rietzl and "Efro" on the end, the stern-to-sassy Jon Finkel and Peter Guevin in the middle, and silent seething Tom Guevin versus a typically silent Kamiel Cornelissen. Formerly Ace-Ten Off, "Kameel, John, and Erik" decided to mix things up after winning Grand Prix - Amsterdam. Last year, the Guevins were with Danny Mandel, but he went on to bigger and better things, and so they hired Rietzl.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a928.jpg)
+![](https://i.ormos.uk/65/92/659260d5170f289cf04e2a95181872b8668d04787339a84a43d19843ca8ec5b3.jpg)
 
 Froehlich and Rietzl were the first to start, with Froehlich's red-blue serving up three Islands and nothing else. He was playing, though, and his opener of morph, morph, morph got past Rietzl's Spectral Sliver and Severed Legion. After Rietzl added a Nantuko Husk, Froehlich hit him down to 8 and cycled Lonely Sandbar into the mountain he needed for Thoughtbound Primoc.
 
@@ -147,7 +147,7 @@ Things hadn't gotten closer to resolving between Finkel and Peter Guevin. Finkel
 
 It looked like another quick game for Rietzl. Froehlich got some early beats but his attackers kept getting wiped out. Lingering Death and Pinpoint Avalanche kept the board clean, but a Riptide Shapeshifter slipped through. Rietzl dropped a Dragon Roost and waited. Froehlich hit and waited on his mana. Rietzl passed it back, and Froehlich searched up Arcanis the Omnipotent, along the way showing his two Sparksmiths. Cruel Revival shut the Legend down.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a929.jpg)
+![](https://i.ormos.uk/33/40/334072e7fa28a16ed68b58b20cf795abb8a450e7724014f89578ba66b5522a5d.jpg)
 
 Froehlich dealt a quick 4 with Crested Craghorn while he could. Rietzl made a Husk and a Severed Legion. He was getting low on life. Froehlich made a morph and Sledder. Rietzl bought some insurance with a Festering Goblin and got ready for a Dragon. Froehlich flipped up his Mistform Seaswift.
 
@@ -179,7 +179,7 @@ Finally, Finkel was able to win his lockdown game. Skinthinner took out the Shie
 Finkel 1 - Peter Guevin 0  
  Kameel, John, and Erik 1 - Watch Out for Timberwatch 0
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a930.jpg)
+![](https://i.ormos.uk/27/69/276950306130a64ef5d0ebae7f3026cc0883a168ed9befe59ebfa0ed4eb1d1ac.jpg)
 
 Just fourteen minutes remained for the match.
 

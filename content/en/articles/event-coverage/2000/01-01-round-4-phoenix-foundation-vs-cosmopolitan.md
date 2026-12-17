@@ -44,7 +44,7 @@ archive_source:
   sha256: 69089cb83fd1f857256a06338dfa0217c5b9d3fd89252f2ff556c6be0b954961
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a935.jpg)*Phoenix Foundation*
+![](https://i.ormos.uk/bc/b4/bcb4f3fbbc7df4e0435b0cfac036a1b48867b9cdaa55beede9897e8cefd8345b.jpg)*Phoenix Foundation*
 
 It was a clash of the European titans as Kai Budde's Phoenix Foundation met up with Sigurd Eskeland's Cosmopolitan. Dirk Baberowski got things off to a rollicking start as he offered Eskeland his arm to determine who would go first in their match. Eskeland refused. Baberowski was genuinely surprised. "Sigurd, you're huge! Look at your arms! I'm gonna tell everyone you chickened out of arm wrestling!"
 
@@ -62,7 +62,7 @@ Blume's sideboarded Llanowar Cavalry did not excite in game two. Crnobori made a
 
 Eskeland looked like he was getting his own back in his game two. He soon had Lava Zombie and Ancient Kavu on the table, threatening to stop Baberowski before he got started, particularly with Baberowski forced to Probe with kicker for answers. Unfortunately for his opponent, he found Breath of Darigaaz, and cleared the board.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a934.jpg)*Team Cosmopolitan*
+![](https://i.ormos.uk/da/dd/dadd02cb6577f099d0bd2e22bd56891b90af93253c00dffc4a69b90c9baf9181.jpg)*Team Cosmopolitan*
 
 Budde, in turn, had to deal with Cavern Harpy and Ravenous Rats. He did so by playing out Standard Bearer, Noble Panther and Charging Troll, and then not worrying about the rest of his hand. Odegaard's draw made things doubly difficult, as he had only four lands to work with.
 

@@ -150,7 +150,7 @@ You see, April 21, 2007, was the day Guillaume Wafo-Tapa made the Top 8 of [Pro 
 
 Wafo-Tapa would go on to win the entire tournament the very next day (April 22 for those of you playing along at home), putting the first notch in his Pro Tour Top 8 belt that would eventually carry him all the way to the [Hall of Fame](https://web.archive.org/web/20150421000000/http://magic.wizards.com/en/top-players/hall-of-fame/guillaume-wafo-tapa).
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/wafotapa3.png)
+![](https://i.ormos.uk/ca/c5/cac509c5990032beab5533196ad96684a4754a5ce7786a2dec7d944c936738ee.png)
 
 Wafo-Tapa would never win another Pro Tour—few players have ever won multiples—but he would Top 8 four more, giving him five total and making him a virtual shoo-in for the Hall of Fame when his name came up.
 

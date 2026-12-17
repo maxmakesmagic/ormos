@@ -58,7 +58,7 @@ Docsett, however, has a green-white base deck featuring [Fleecemane Lion](https:
 
 Docsett led off aggressively with [Swordwise Centaur](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swordwise+Centaur) on the second turn and then [Agent of Horizons](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons) the turn after. The start required Freeman to cast [Nimbus Naiad](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad) as a blocker, but [Savage Surge](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Surge) saved Docsett's creature and allowed him to keep up aggression. [Satyr Hedonist](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Hedonist) followed and Docsett passed with a commanding lead.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/r9_docsett.jpg)
+![](https://i.ormos.uk/d4/63/d463958878a30f02b89c700da152eb7bbda615ac39e64d906a76cc0e6e38f391.jpg)
 
 *Zacharia Docsett*
 
@@ -72,7 +72,7 @@ Docsett sent in his unblockable [Agent of Horizons](https://web.archive.org/web/
 
 Left without any answers to the [Agent of Horizons](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons) at this point, and without any real pressure on his part, Freeman moved to a third game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/r9_freeman.jpg)
+![](https://i.ormos.uk/51/44/514494e14aa0665c8e96260e4c2feda683dc0b6407b2ff6b5f1aaa28d8430ed5.jpg)
 
 *Marcelino Freeman*
 

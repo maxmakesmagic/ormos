@@ -265,7 +265,7 @@ pentarchy
 
 * * *
 
- ![Spinneret Sliver](http://www.wizards.com/global/images/magic/general/Spinneret_Sliver.jpg) 
+ ![Spinneret Sliver](https://i.ormos.uk/00/a4/00a43348e3d8dc792e1e930981c6353be6f9eea44294646e73e082618a879059.jpg) 
 
 **spin•ner•et**  
  *noun* 

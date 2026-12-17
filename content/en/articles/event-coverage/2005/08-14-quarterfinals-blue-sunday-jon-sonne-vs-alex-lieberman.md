@@ -114,7 +114,7 @@ Sonne 2, Lieberman 2
 
 ### Game 5
 
-![Jushi Apprentice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jushi+Apprentice)
+![Jushi Apprentice](https://i.ormos.uk/34/79/347993f36e3eeb033430920c17718a08faf9039cd3b4d25c3141b09be659b67b.jpg)
 
 After such a hard-fought first four games, Game 5 was anticlimactic. Sonne resolved a first-turn Top and a two [Jushi Apprentice](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice)s which effectively ensured that Jon would be drawing two of the three best cards each turn from turn three onward. To compound matters, Alex flooded like the Nile delta, drawing 15 mana sources in his first 19 cards - well, 20 out of 28 cards really, since he scryed away three cards with a pair of [Condescend](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend)s and Thirsted away two more lands looking for action.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: dc7dedec2b02bb86d11ebeb94dd12790772e8e3e7ae37fd079c0a2dbf605b6ac
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a720.jpg)*Frank Gilson*
+![](https://i.ormos.uk/76/53/7653d0d451dc458bad0c9f4254d67e18b7bb91b4728d0b17afe819e8955236d6.jpg)*Frank Gilson*
 
 I sat down to chat with old school player Frank Gilson while he was constructing his deck for the second draft of the first day. I had watched the entire draft at his table and saw the following colors get drafted:
 

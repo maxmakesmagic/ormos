@@ -73,7 +73,7 @@ render_recovery:
   - Blistering Firecat
   occurrences: 17
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a952.jpg)
+![](https://i.ormos.uk/0d/91/0d91a3e6e11484cfa25418958c8835ba17c38c628a0126cbabf5f33921ef12c7.jpg)
 
 Away from the gaming table, Canadian pro Jeff Cunningham is the nice young man every mother hopes her daughter will end up with. Polite, but not to a fault, soft-spoken, clean-cut, in short, Cunningham is the perfect gentleman. That is, until he sits down at the table. Then his gentle charms and nonthreatening good looks give way to a champion's focus. When the game is on, he's all business. Mike Turian puts on a similar Jekyll and Hyde act, going from giggly Pillsbury Dough-Boy to well-oiled victory machine as soon as he starts to resolve a mulligan. Cunningham seemed more intense than ever thanks to a haircut you could set your watch to. After a quick dance involving Turian winning the die roll then choosing to orient the play mat rather than choose play or draw, the match was a go.
 
@@ -81,7 +81,7 @@ Away from the gaming table, Canadian pro Jeff Cunningham is the nice young man e
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptven03/a951.jpg)
+![](https://i.ormos.uk/b0/2b/b02b2e0c483e72e242d7f73f893b111ef17ce95a590812a0a2c7efb45817d8e3.jpg)
 
 Cunningham's hopes for a good matchup were dashed when Turian showed a plains on his first turn. Suddenly his turn-one Sledder was staring down Astral Slide. He kept gamely at it, swinging for damage and adding Sparksmith and Goblin Burrows to the mix while Turian dug with Renewed Faith and then dropped Astral Slide. Cunningham brought out the Goon, but Turian's second Slide with one mana open predicted bad times.
 
@@ -91,7 +91,7 @@ Turian 1 – Cunningham 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptven03/a953.jpg)
+![](https://i.ormos.uk/6f/1c/6f1c720490ca1527ce3a45dabc5328e0f474d218b5bb5164cc508fdabc687c72.jpg)
 
 Cunningham's start for the second game was far from spectacular. He had a pair of Goblin Piledrivers with no one-drop support. Turian dropped Lightning Rift and gave Cunningham his fourth turn with three mana open.
 

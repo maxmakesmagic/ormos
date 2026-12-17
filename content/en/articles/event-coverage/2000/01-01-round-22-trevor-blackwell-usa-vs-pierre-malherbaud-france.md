@@ -44,7 +44,7 @@ archive_source:
   sha256: b6f802e9f2b86ab2ca6d4cb27a7f46da646d21cdbdbcc52bd72c7a7c2fdf5458
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/553.jpg)*Trevor Blackwell vs. Pierre Malherbaud*
+![](https://i.ormos.uk/5b/04/5b04b8a4532e1fc9160024383497607e49f65c7030897cc5262d1312fb2f8b5e.jpg)*Trevor Blackwell vs. Pierre Malherbaud*
 
 Due to their current standings, either of these teams can win the match 2-1 and make the top two, so outside of the possibility of there being a draw in this match, one of these two teams should be playing in the finals on Sunday, while the other will be wondering where it went wrong. Trevor Blackwell is the National Champion, and is sitting in the C-seat for his team's draft, which according to the popular draft strategy that seems to have been picked up by the professionals today makes him *and* his opponent, French National Champion Pierre Malherbaud, the black-red players for their team. The mach begins with the die roll, allowing Pierre to play first, but also denying his request to change the sides on the playmat, since that is now Trevor's decision, and he liked it just fine where it was. To start, the players shuffled up the cards, but they were immediately intercepted for a deck-check, giving the competitors a bit of time to watch their teammates while the judges do their duty.
 

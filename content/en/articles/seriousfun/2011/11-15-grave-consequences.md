@@ -188,7 +188,7 @@ I also knew that I'd want some creatures, and there are plenty that keep us on t
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Mirror-Mad Phantasm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mirror-Mad+Phantasm"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Ambassador Laquatus" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ambassador+Laquatus"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Mirror-Mad Phantasm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mirror-Mad+Phantasm"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Ambassador Laquatus" src="https://i.ormos.uk/92/b1/92b1a0e04e7811edbd43a610d612252aa7588ff0ff1236053908da77bebc551f.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Many of these come with a more mundane purpose of blocking other players' creatures ([Armored Skaab](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armored+Skaab), [Soratami Mindsweeper](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mindsweeper), [Belltower Sphinx](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belltower+Sphinx), and [Selhoff Occultist](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selhoff+Occultist) all suit well) and repeatably grinding a library down ([Mindshrieker](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindshrieker), [Ambassador Laquatus](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambassador+Laquatus), and [Drowner Initiate](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+Initiate) are my personal favorites there).
 
@@ -316,7 +316,7 @@ The other side of the coin was filled by [Krark-Clan Ironworks](https://web.arch
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Stroke of Genius" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stroke+of+Genius"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Orochi Hatchery" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Orochi+Hatchery"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Stroke of Genius" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stroke+of+Genius"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Orochi Hatchery" src="https://i.ormos.uk/d6/8c/d68c5a16073e968dfa57b545a34409b698da8e2e09af3d5f623df7ffa949c3c5.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 More cards keep things moving, and big things are the end result of our hard work. These aren't complicated or clever, which is refreshing compared to the way we have to get to use these.
 
@@ -336,7 +336,7 @@ Speaking of colored mana, here are the ways I plan to make sure they get there:
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Solemn Simulacrum" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Solemn+Simulacrum"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Coalition Relic" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Coalition+Relic"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Solemn Simulacrum" src="https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Coalition Relic" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Coalition+Relic"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 We should have no issues with blue mana, or any color for that matter. Generating oodles of mana, forever reusing everything we throw away; this is exactly how an industrious Stitcher should work.
 

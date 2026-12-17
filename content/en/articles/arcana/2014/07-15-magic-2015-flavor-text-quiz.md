@@ -75,7 +75,7 @@ Take this eight-question quiz below and test your *Magic 2015* flavor-text knowl
 
 *Click to reveal the answer.* 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fugitive%20Wizard)](https://web.archive.org/web/20140715000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fugitive%20Wizard)
+[![](https://i.ormos.uk/92/6e/926e65975e246cda65b9d37dd996675d305115352fef14d0961b49ad73304ab7.jpg)](https://web.archive.org/web/20140715000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fugitive%20Wizard)
 
 *"With rage as your forge, your hammer can smite anything."*
 

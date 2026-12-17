@@ -85,7 +85,7 @@ render_recovery:
   - Viridian Longbow
   occurrences: 70
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/sf4_1.jpg)
+![](https://i.ormos.uk/b4/da/b4da450482f4072b3bc25ada222c70aa2c8cb48b83fcbc30ca4c3c324cb800f3.jpg)
 
 **Spiel 1** 
 
@@ -113,7 +113,7 @@ Und wieder greift Dirk mit dem Dross Golem an und legt einen Pewter Golem hinter
 
 Tuomo greift weiter fleissig mit seinen Fliegern an und schickt zuvor Dirk den Pentavus wieder auf die Hand. Er bringt Dirk auf 8 und legt noch einen Arcbound Stinger. Dirk ueberlegt, greift aber wieder mit Dross Golem an. Tuomo blockt nicht und geht auf 7. Danach spielt Dirk wieder den Pentavus aus.
 
-![](https://www.wizards.com/sideboard/images/gpboc04/sf4_2.jpg)
+![](https://i.ormos.uk/9f/b7/9fb7dee89850310b48692425adb751cc6455a7a3da54481219e5c6378fb4fbaa.jpg)
 
 Tuomo baut fleissig Token. Mit seinen Fliegern koennte er 7 Schaden machen, doch Dirk ist auf 8, hat den Pentavus und noch offenes Mana. Tuomo legt einen Leonin Scimitar, equippt den Neurok Prodigy und greift mit all seinen Fliegern an. Mit einem Pentavus-Token blockt Dirk den Prodigy und geht auf 3. Nun greift Dirk mit Allem an. Tuomo ist auf 7 und ueberlegt lange. Er blockt mit einem Token den Pentavus und geht auf 4, dann baut er sich ein neues Token, eine weitere Kreatur mehr die naechste Runde angreifen koennte. In seiner Runde spielt er einen Viridian Longbow, equippt den Hooverguard damit und sagt "go" . Dirk baut sich 4 Flieger durch den Pentavus und geht dann in seinen Zug. Nun hat er 5 potenzielle Angreifer und greift auch mit allem an. Tuomo blockt vier mit seinen Kreaturen und laesst einen Token durch. Dirk packt 2 Token zurueck auf den Pentavus um diese zu retten. Tuomo geht auf drei. Hat er direkten Schaden um Tuomo zu toeten? Und was macht Dirk? Er geht auf die Toilette! Alle warten ... Endlich kommt Dirk wieder, gibt seinen Zug ab, Tuomo schiesst noch auf ihn mit dem Longbow und toetet ihn in der darauffolgenden Runde mit zwei gezielten Longbow-Schuessen. Dieses war das entscheidende Spiel, was Team Burkas in das Finale bringt.
 

@@ -62,7 +62,7 @@ archive_source:
 render_recovery: []
 ---
   
- ![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/Shi_Tian_lee.jpg)
+ ![](https://i.ormos.uk/0d/65/0d656560483f99834fca276e95e8e707c5a73336f97881ba7f648f5f2c0b8a81.jpg)
 
 ### Lee Shi Tian
 
@@ -127,7 +127,7 @@ render_recovery: []
   
 
   
- ![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/Kelvin_Chew.jpg)
+ ![](https://i.ormos.uk/aa/44/aa446138310346ec885788882efca619d3150fe0ce0a37046f73d66728e67099.jpg)
 
 ### Kelvin Chew (Hyper)
 
@@ -184,7 +184,7 @@ render_recovery: []
   
 
   
- ![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/Yuuya_Watanabe.jpg)
+ ![](https://i.ormos.uk/d7/fc/d7fcababffe94ac684e511d82120d3e8bca4f88803ad58e1871a7954c98be6cc.jpg)
 
 ### Yuuya Watanabe
 
@@ -241,7 +241,7 @@ render_recovery: []
   
 
   
- ![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/David_Ochoa.jpg)
+ ![](https://i.ormos.uk/bf/18/bf18c9e9f12845e174062d56956778bc91408491e3b2c540f598e779287f2b61.jpg)
 
 ### David Ochoa
 
@@ -298,7 +298,7 @@ render_recovery: []
   
 
   
- ![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/Eduardo_Sajgalik.jpg)
+ ![](https://i.ormos.uk/5c/0c/5c0c1bdc24a8a293d05236fa8fc7c13d8c9812f4e4679323d33888322aa00e2d.jpg)
 
 ### Eduardo Sajgalik
 
@@ -355,7 +355,7 @@ render_recovery: []
   
 
   
- ![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/Pedro_Carvalho.jpg)
+ ![](https://i.ormos.uk/78/63/7863bf5ce4aa7a779cf22132f052b4d40170a51a4fd126d293f19f740432ae3f.jpg)
 
 ### Pedro Carvalho (aka \_megafone\_ on *Magic Online*)
 
@@ -411,7 +411,7 @@ render_recovery: []
   
 
   
- ![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/Stanislav_Cifka.jpg)
+ ![](https://i.ormos.uk/6f/b6/6fb68422272f33936cec0fd00e14f203269171207ca135de0ce58f58564d84d1.jpg)
 
 ### Stanislav Cifka
 
@@ -467,7 +467,7 @@ render_recovery: []
   
 
   
- ![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/Willy_Edel.jpg)
+ ![](https://i.ormos.uk/a3/91/a391e5d170f5396cee9467dabed74205b9970c4a127c842837c3a8fdf468577b.jpg)
 
 ### Willy Edel
 

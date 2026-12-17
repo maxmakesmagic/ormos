@@ -116,7 +116,7 @@ In the common slot, red resorts most often to its primary strategy: flexible bur
 
 **Suq'Ata Lancer** is one of the better red creatures to see print. (Sure, we'd all rather cast [Ball Lightning](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning) on turn three; but this isn't "prohibitively expensive rares" week, is it?) This beauty from *Visions* can attack immediately and trade with a defending 3/3. People often forget how useful haste is in multiplayer -- it neutralizes a good deal of bounce, and throws off defenders' math.
 
-![Rolling Thunder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rolling+Thunder)
+![Rolling Thunder](https://i.ormos.uk/ce/6f/ce6fc62475d45608067a324444ba78713b4fff24d87d2c5548c446db3804bdff.jpg)
 
  **Rolling Thunder** is the poor man's [Earthquake](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthquake) that often does a better job altogether. While designed as a tournament-inferior [Fireball](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) (since it requires ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) up front), this card loves the deliberate pace of multiplayer. You don't have to pay extra for each additional target, and like its cousin [Arc Lightning](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Lightning) (and many uncommon and rare variants), it will always, always be useful. On an interesting side note, this is well known as the card that taught the limited format community that red X spells are just wrong in the common slot.
 
@@ -136,11 +136,11 @@ There's a little bit below for every black mage -- removal, recursion, life drai
 
 We'll start with **Syphon Soul**, one of the most beloved old-school black commons for group play. I've had several conversations with readers about cards like this -- hurting all opponents at once, and giving yourself a big life boost to boot, makes a big statement in the early game. You're saying, in essence, that you think you can take on everyone at the table simultaneously and don't care if they gang up on you or not. Plan accordingly.
 
-![Pestilence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pestilence)
+![Pestilence](https://i.ormos.uk/a6/7d/a67d79bfcbf5377eb5cd3877dfdfc65ca78640cab8859ac2c6ae7491484b4aad.jpg)
 
  **Pestilence** is on the verge of being a staple, since it dates back to Alpha; but it's been out of circulation long enough that many readers may be only dimly aware of it. Of course, there have been many variants on the card -- from [Crypt Rats](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Rats) to [Thrashing Wumpus](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrashing+Wumpus) to [Last Laugh](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Laugh) -- but the original still stands the test of time. Most often played with [Circle of Protection: Black](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Circle%2Bof%2BProtection%253A%2BBlack) and pro-black creatures, [Pestilence](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence) also works fine in decks without the cheesy combo. Note that this card was most recently reprinted in *Sixth Edition*, as an uncommon.
 
-![Exhume](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exhume)
+![Exhume](https://i.ormos.uk/69/94/6994c1dfedc7f80346743def6ccac8967f01770ef68f8bd4cbaa9890be9d2583.jpg)
 
 **Exhume** has always had my favorite artwork. It also does really fun things. I'll leave it to you to explore the possibilities.
 
@@ -156,7 +156,7 @@ The last black common we'll explore today is a real dark horse: **Bone Harvest**
 
 White's cards are predictably defensive; but there are a couple in here that can get spun as fun and dirty tricks.
 
-![Congregate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Congregate)
+![Congregate](https://i.ormos.uk/81/8e/818ea8d8766f7816d63a0facd41c7d2927380464c3c6b09d9a783f7d8bc9a36a.jpg)
 
  **Congregate**: you're all waiting to see it, so there. Happy? Thus begins and ends the gutless-card portion of our program.
 
@@ -164,7 +164,7 @@ White's cards are predictably defensive; but there are a couple in here that can
 
  **Heavy Ballista**, like [Lava Storm](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Storm) for red, is a card that enjoys combat between two opponents just as much as combat you're in. The variants on this card are usually uncommon (like [Aven Archer](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Archer)); but not rare; so a theme deck is both possible and quite intriguing.
 
-![Wall of Glare](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Glare)
+![Wall of Glare](https://i.ormos.uk/82/0f/820ff29bec7ce80db07d4e67c9908a9e13ef1bdab8c3924878b3f61c34d6ec2e.jpg)
 
 ![Embolden](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Embolden)
 
@@ -196,7 +196,7 @@ I took pains to limit the creatures here to two, so that green mages can explore
 
  **Repopulate** is very, very good in this age of enhanced graveyard strategy, especially since it's an instant. Help yourself, confound an opponent, or just cycle it for a card you need more.
 
-![Yavimaya Elder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Elder)
+![Yavimaya Elder](https://i.ormos.uk/99/67/99677c5cfe6ec3dc163e04961f7b90d6852c586f5b55eaf788e8dcc3f8c31406.jpg)
 
  **Yavimaya Elder**, in some cases, is better at acting like a [Seal of Fire](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) than a [Seal of Fire](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) is! Once you can sac it for a card, what two-toughness creature is going to attack you on the ground? *You don't care.* You get to kill a creature, get two more lands, thin your deck, and draw an extra card. (The card-draw goes on the stack first, then the graveyard ability. So you get your lands first, and you're a bit less likely to draw a third land.) The Elders are great for starting off chain reactions in more expensive cards like [Grave Pact](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact), [Pattern of Rebirth](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pattern+of+Rebirth), and [Reincarnation](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reincarnation). Or you can use the more modest tricks of [Fecundity](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity) or [Soul Net](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Net). It's all gravy -- the Elder is good enough on its own.
 
@@ -208,7 +208,7 @@ I've fallen into a pattern of somewhat obscure commons in the earlier colors, so
 
 It's hard to cover all the things blue does well in five commons; but the cards below do represent most of blue's strengths.
 
-![Capsize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Capsize)
+![Capsize](https://i.ormos.uk/8d/a5/8da51858c5bc0f29fd479eb07d078226aa07b28940f5af9357f3b922a3bb9466.jpg)
 
  **Capsize**, even after many years, remains the ultimate in blue bounce. This may be the best common ever printed. If you play blue at all and don't have at least four, you shouldn't even read the rest of this article -- go get them, now. Still a ten-cent deal, despite its power, because *Tempest* is readily available and not that aged.
 
@@ -216,11 +216,11 @@ It's hard to cover all the things blue does well in five commons; but the cards 
 
  **Confound** is my common counterspell of choice. Many multiplayer decks that run [Counterspell](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) should be running this instead. You won't be able to stop a [Wrath of God](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) or dragon legend, but you will stop the removal that's bent on your creatures, which is what most creature decks need anyway. (It's funny to think of this as an overcosted [Avoid Fate](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avoid+Fate) -- green finally did better than blue! -- but you do get to draw a card, so blue wins out, after all.)
 
-![Man-o'-War](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Man-o%27-War)
+![Man-o'-War](https://i.ormos.uk/5a/d4/5ad406ffcd9553cf9ecff507ef76366375e401a59cb5e21316c51a24159da4af.jpg)
 
 **Man-o'-War**, *Visions* edition, has beautiful artwork that looks even better when you're stalling one or more opponents with its tempo-ey goodness. Fabulous with gating creatures, but perfectly fine as a simple 3-drop in a deck that likes to mess around with players' heads.
 
-![Ray of Command](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ray+of+Command)
+![Ray of Command](https://i.ormos.uk/e5/bb/e5bbb7e18143ee7cdf0debd74b1c09fd29aba412190ebf66921ec2cf6c418314.jpg)
 
  **Ray of Command** is the sort of one-turn stealing that blue won't see so much of anymore. (Wizards has [plainly stated](https://web.archive.org/web/20020611000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/rb17) that they're passing the ability on to red via cards like [Temporary Insanity](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporary+Insanity).) It's a fabulous trick that often wastes two opponents' creatures, since you carefully screen your target to both kill and be killed by an attacking creature. Rares like [Reins of Power](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reins+of+Power) and [Spinal Embrace](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spinal+Embrace) can help you build a theme deck; but the much cheaper uncommon [Legacy's Allure](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legacy%27s+Allure) can work just as well alongside this common.
 
@@ -240,15 +240,15 @@ The best commons in gold will all be from *Invasion* block -- after all, there w
 
  **Consume Strength** is a terrific two-for-one card, saving one of your creatures while you kill someone else's. A green deck does not need too much black to give itself one of the most efficient removal cards in group play.
 
-![Gaea's Skyfolk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Skyfolk)
+![Gaea's Skyfolk](https://i.ormos.uk/52/af/52afb4fd72c9122796e808dee9c2bd1251faa0c8a67eefba458092eff8d93b8f.jpg)
 
 **Gaea's Skyfolk** competes with a very select group of 2cc creatures -- the Invasion bears, [Wild Mongrel](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), [Meddling Mage](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), and maybe one or two others -- for the title of "Best Bear Ever". A flying 2/2 on turn two with no drawbacks just won't happen again, anytime soon. If you're still buying *Apocalypse* product, hang on to these as you find them until you have a dozen or more; a veteran with 12 decks built at once could easily have three that use blue and green, and these should be in all of them. As a bonus, the artwork is stunning.
 
-![Hull Breach](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hull+Breach)
+![Hull Breach](https://i.ormos.uk/3f/43/3f439b9d35d81a40be92299ca05996f1b03ac8ed9b9eb9ac8da0269de08655f2.jpg)
 
  **Hull Breach** is "the answer" for those red-green decks that don't want to lose momentum in a field full of expensive control cards like [Stasis](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis), [Ensnaring Bridge](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge), [Solitary Confinement](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solitary+Confinement), and [Winter Orb](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb). A mere two mana can destroy up to two permanents that often present problems to both colors. Like [Consume Strength](https://web.archive.org/web/20020611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Strength), it's worth splashing.
 
-![Goblin Legionnaire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Legionnaire)
+![Goblin Legionnaire](https://i.ormos.uk/96/ea/96eabd50a1e29e7f0ab686e71f52b806943d264fa14d8e5cd4e2f822df8a30e1.jpg)
 
  **Goblin Legionnaire** is a fairly predictable pick, but the darn thing simply does too much to ignore. Some day, red-white decks will be good again, in *some* format. (I have no idea which. Multiplayer seems like the best bet.) It swings, it defends, it kills, it saves… and you can't ask for much more from a single card.
 

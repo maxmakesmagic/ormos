@@ -46,6 +46,6 @@ render_recovery: []
 ---
 The lineup of the Community Team for this year’s [*Magic Online* Community Cup](/en/articles/magiconline/2014/08-18-2014-community-cup-player-profiles) has had a late shakeup, as Dalibor Trnka had to bow out of participating in this year’s event for personal reasons. As such, we have tapped our first alternate: a popular submission from the community and well-known podcast host of *The Deck Tease*, Erin Campbell!
 
-![](http://magic.wizards.com/sites/mtg/files/ccup_campbell.jpg)
+![](https://i.ormos.uk/aa/a6/aaa6bdb379c2025bf23425029a06a6ae96b0348beccfd4975319338d58ca4906.jpg)
 
 *Erin Campbell*

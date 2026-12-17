@@ -193,7 +193,7 @@ Was he more nervous about the Final in 2002 or 2010?
 
 'To be honest I wasn't really nervous for either final. To me, making the Top 8 is worth almost as much as a title. Of course winning is great and has more obvious rewards, but if you make the Top 8 you've really achieved something. In 2002, I played a match in the penultimate round of Swiss against Brian Kibler, and I knew that if I beat him I could ID the last round into the Top 8. Because I could see my goal within reach, *that* was the match that made me really nervous. I was about to achieve something I really wanted.'
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/branat11/Carlos%2C%20dual%20World%20Champion.jpg)
+![](https://i.ormos.uk/b7/89/b7891e352acc46e7edcbf5b9c8e0237d42536d506f387bd2aa350758ca2f97f2.jpg)
 
 *Carlos Romão*
 
@@ -271,7 +271,7 @@ The multiple Pro Tour top 8er explained.
 
 That's cause for disappointment, for sure, but not a cause to be leaving with ten rounds still to play, and top 8 very much still alive.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/branat11/Willy%20Edel%2C%20former%20Magic%20Invitationalist.jpg)
+![](https://i.ormos.uk/f1/92/f19235feabff13988f7b178b4087455cf8cd2474098806d98a039a4cc3ad6723.jpg)
 
 *Willy Edel, former **Magic** Invitationalist*
 

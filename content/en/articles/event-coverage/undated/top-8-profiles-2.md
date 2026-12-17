@@ -226,7 +226,7 @@ render_recovery: []
 
 ### Name: Konrad Zawadzki
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/880.jpg)*Konrad Zawadzki*
+![](https://i.ormos.uk/fd/26/fd268744a14aa41b7b413ed584e345ed5f00ba09cbc4b746b8f02d21dca4dbcb.jpg)*Konrad Zawadzki*
 
 **Age:** 20
 

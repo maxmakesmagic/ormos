@@ -64,7 +64,7 @@ Ruud Warmenhoven vs. Paul Cheon
 
 "This is the dumbest way I have ever lost a Game 1," remarked an incredulous Ruud Warmenhoven.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R7_Cheon.jpg)*Paul Cheon, jovial as always.*
+![](https://i.ormos.uk/90/78/90785a908e4a86d6d95ee59dab3e9a4426ffef761a55c888acaefc89da8ae5f1.jpg)*Paul Cheon, jovial as always.*
 
 Ruud started Game 1 powerfully with [Knight of the Holy Nimbus](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Holy+Nimbus), who on turn three got given a boost with [Griffin Guide](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Guide). That he had [Calciderm](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm) to help out pretty much made it the perfect White Weenie start. Unfortunately for him, even when he made a second [Calciderm](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm) shortly after, the game was not all over. Across from Warmenhoven, Paul Cheon was building up mana with his red-blue deck, and drawing cards with an [Aeon Chronicler](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler) who knocked Ruud down to 15 before sitting back on defence. 
 
@@ -88,7 +88,7 @@ For turn four, Ruud rumbled in for 6 thanks to pumps on his Shade and suspended 
 
 [Calciderm](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm) traded with [Sulfur Elemental](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Elemental), and then the Thief turned up. Paul was at 2, but life totals seemed kind of irrelevant for him. His life was in the hands of a thief; a thief that was forcing the fastest game of "draw, go" that Ruud had ever played. He knew his outs, and just had to find them. Meanwhile, Paul was busy building up his board. [Teferi, Mage of Zhalfir](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir) was pretty crucial, but there were no attacks to be had from Cheon, who faced down a bevy of big blockers.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R7_Warmenhoven.jpg)*Ruud Warmenhoven plays it cool.*
+![](https://i.ormos.uk/3c/34/3c3496bb14c6fb987676274e260d2940e901ee5a1930095cb7a44b98ef26b967.jpg)*Ruud Warmenhoven plays it cool.*
 
 "I feel like I won both games, but I'm losing this match," laughed Ruud. Paul was cursing his inability to draw gas, only to find an Urza's factory. The attacking would come soon enough. Ruud went through the motions of getting Paul to 1 by attacking with a [Serra Avenger](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avenger). Paul had a [Mystical Teachings](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) to find [Spell Burst](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Burst).
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a846.jpg)
+![](https://i.ormos.uk/1e/77/1e77521a677520b57f39c172fa1790a9746e72610ba1a9f3f935c0de597f3ca0.jpg)
 
 Morgan Douglass's fast red/black deck made quick work of Nick Eisel in the quarter finals. Now that he has made his first top 8 of a premiere event, Morgan is looking for his first win.
 
@@ -83,7 +83,7 @@ Douglass – 1, Cunningham – 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a844.jpg)
+![](https://i.ormos.uk/9b/2b/9b2b5bec9aca7cd314a5a26ed66556a6013398f09363fef9840ec2a8fccc92da.jpg)
 
 Jeff chose to play Game 2, hoping to nullify the speed advantage that Morgan's deck enjoyed. Jeff had a turn two [Headhunter](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Headhunter), and again Morgan had a turn two [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith). 
 
@@ -109,7 +109,7 @@ Douglass – 1, Cunningham – 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a845.jpg)
+![](https://i.ormos.uk/e6/49/e649b8ea89cf84e9cff2ed6dbc213146f18179c5f77ed56570dad41e9506a5cd.jpg)
 
 Morgan was frustrated at the ruling, but nothing could be done. He chose to play first, but had to ship his firsthand. His second had no play until turn three, and that play was a [Festering Goblin](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin). Jeff summoned a Morph for his third turn.
 

@@ -255,7 +255,7 @@ render_recovery:
 
 Billy Moreno had only attended two Pro Tours before this weekend, finishing in 93rd in both (Pro Tour-Columbus and Pro Tour-Philadelphia), but now he sat on top of the standings with his 11-2 record. He brought a blue-green touch black Madness deck. He had added Life from the Loam and Psychatog to part it from the old build of blue-green Madness.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptla05/fm14_moreno.jpg"><br><i>Billy Moreno was guaranteed of finishing higher than 93rd.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5d/12/5d12538e4bdf49d594325acb2d38a3cfcd4673ba3d0ba728784d122c46cf4833.jpg"><br><i>Billy Moreno was guaranteed of finishing higher than 93rd.</i></td></tr></tbody></table>
 
 Kenji Tsumura played a Mind's Desire deck at Pro Tour-Columbus to finish in 21st. That, plus back to back Top 8's in Atlanta and Philadelphia, have placed Kenji in fourth place for the Player of the Year race. Considering that Olivier Ruel only has a four-point lead, this Pro Tour could give either one a big advantage going into Worlds. Kenji played Psychatog with green for Life from the Loam.
 
@@ -291,7 +291,7 @@ Kenji now had almost complete control of the game; he played a Fact or Fiction a
 
 When Billy finally did turn over land, Kenji began to counter Billy's Life from the Loam. Kenji was drawing enough cards a turn that he had to discard at least two turns in a row. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptla05/fm14_tsumura.jpg"><br><i>Kenji had enough counterspells to stop Moreno in his tracks.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5c/a4/5ca46ce2f15d83c9966e857a45dfa44a3c23b20af4236576f9b2acbbc11d8151.jpg"><br><i>Kenji had enough counterspells to stop Moreno in his tracks.</i></td></tr></tbody></table>
 
 Kenji continued to counter Life from the Loam with a Counterspell but the following turn Billy finally got back the few lands that had built up in his graveyard. A Careful Study followed, letting Billy Dredge some more.
 

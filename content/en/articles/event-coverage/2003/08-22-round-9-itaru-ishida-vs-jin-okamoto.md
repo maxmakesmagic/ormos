@@ -48,7 +48,7 @@ For examples of Magic greatness in Japan, look no further than these two competi
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyok03/a953.jpg)
+![](https://i.ormos.uk/4d/53/4d534199d6917854a1e91c77291bd09a1f23df4055465ba2f81e6ec45031f73b.jpg)
 
 Ishida was first on the board with a [Silver Knight](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Knight), and then added a [Lightning Rift](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift). Okamoto swampcycled a [Twisted Abomination](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination) in response. Ishida spent his third turn cycling an [Eternal Dragon](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon) and shooting Okamoto with the Rift, prompting him to spend another Abomination while he was tapped out. He passed his fourth turn without committing anything to the table. Ishida hit him to eleven, played a [Temple of the False God](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+the+False+God), and gave it back to him.
 
@@ -58,7 +58,7 @@ Ishida 1 – Okamoto 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyok03/a952.jpg)
+![](https://i.ormos.uk/aa/a9/aaa94f3d6a4c6a6e42a4ced9faefee58f5a51590d74da55865a1488f7c9b5b5c.jpg)
 
 For the second game, Ishida pulled some Rifts, Decrees and [Wing Shards](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wing+Shards) to make room for [Shock](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s, [Kilnmouth Dragon](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kilnmouth+Dragon)s, and multiple copies of [Rorix Bladewing](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing). He thought better of it after shuffling, and swapped [Silver Knight](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Knight)s for Rifts, and put back some Decrees for a couple Vengeances. Finally, he was ready to play. His first hand was three white lands and expensive spells, so he sent it back. He stayed on six.
 

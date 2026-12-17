@@ -89,19 +89,19 @@ C*hampions of Kamigawa* contains within it a three-part ritual to summon a power
 
 First this...  
 
-<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/chk/Peer_Through_Depths.jpg"></a></figure>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/68/75/6875f9018c8dc27a625e82949f217e0516c299548dc27e7770a44a324266da75.jpg"></a></figure>
 
   
 
 Then this...  
 
-<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/chk/Reach_Through_Mists.jpg"></a></figure>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/da/f4/daf47059e69d6de71b3d7747811a2334c926b19b3fab87e13172c1d55b8fd07b.jpg"></a></figure>
 
   
 
 Then this...  
 
-<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/chk/Sift_Through_Sands.jpg"></a></figure>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/ad/5d/ad5dd1f4d510cd8125f0523f6d75c312c99069a9fc053c0b54abec4ee3b3efd1.jpg"></a></figure>
 
   
 

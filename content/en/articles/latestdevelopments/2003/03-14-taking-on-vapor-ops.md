@@ -99,7 +99,7 @@ When people ask me what the best thing they can do is if they want to get a job 
 
 To be fair, there’s a lot more to working in R&D than just testing the power level of new **Magic** cards. We also need people who can channel Timmy or Johnny and we need creative people who can think up new ideas. In addition, we work on a lot of other games like **Star Wars**, **MLB Showdown**, and **Duelmasters**. But almost everyone in R&D spends some of their time on **Magic** so being able to contribute as a deckbuilder is a skill we value highly.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_rb62_pic1_en.jpg)
+![](https://i.ormos.uk/11/2f/112f5d163ce611ace5cb09d06f4ec713ec9a99a831c9da1a016133b0d2924730.jpg)
 
 The real fun starts once the résumés have been collected and the promising candidates have been identified. That’s when WotC sends out the battery of tests that will help narrow things down to the handful of candidates who will be interviewed. When I applied I had to take a rules test, I had to submit a writing sample, I had to recommend three cards to reprint and three cards that should never be reprinted again, and I had to give my opinion about all 70 of the cards on the Vapor Ops test.
 

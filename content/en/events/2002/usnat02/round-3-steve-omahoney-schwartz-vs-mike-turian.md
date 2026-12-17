@@ -59,7 +59,7 @@ Mike Turian has been playing blue-green Opposition decks on Magic Online ever si
 
 Both players used their red cards early and a steady stream of Birds and Looters headed to their graveyards. Each flashed back a Deep Analysis and got a Squirrel Nest running. Turian drew and played Opposition, but OMS was up a pair of Mongrels so he was able to keep sneaking squirrel tokens through for single points of damage. Turian's deck delivered up a Call of the Herd that looked like it would allow him to stabilize, but then OMS drew an Opposition of his own and the game was all complicated and stuff. Turian played a second Nest in an effort to win the tapping war, but OMS responded with a second Nest of his own. With both players pumping out the same number of creatures each turn, OMS was able to turn his slight life total and creature advantages into a game win.
 
-![](http://www.wizards.com/sideboard/images/usnat02/a946.jpg)
+![](https://i.ormos.uk/ee/c9/eec9b982f8f644b86114cc5dcb1572dc5430b647facb772710f5cc2a202305be.jpg)
 
 Between rounds Turian cursed his painlands and asked if Finkel was also playing his deck? (Yes.) "You know what the name of the deck is?" OMS didn't. "Schlomo's Pickup Truck." OMS laughed. "I'm actually only telling you because I'm hoping Randy will put the name in the coverage again ... Who draws Opposition followed by Squirrel Nest anyway?!" "What can I say? I'm a very lucky man." OMS is also a man in need of a Worlds invite and he seems to want one fairly badly.
 

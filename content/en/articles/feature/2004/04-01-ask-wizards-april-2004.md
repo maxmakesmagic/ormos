@@ -327,7 +327,7 @@ render_recovery:
 
 "This does not mean that the game is going to change its name. It merely means that Wizards of the Coast is forced to find an alternative spelling. Many of the popular spellings are also copyrighted (including Magik by the Marvel Enterntainment Group, Magick by the Hallmark Corporation and Majic and Majick by Microsoft). Luckily, using inspiration from one of our own expansions, *Mercadian Masques*, we have decided to change the name to **Magique: the Gathering**. According to our editing department, this will have a tiny change in pronunciation. Instead of /MA jik/, the name will now be pronounced /ma JEEK/ with accent on the second syllable.
 
-<table><tbody><tr><td><img alt="Design not final" src="http://archive.wizards.com/global/images/mtgcom_askwizards_0404_pic1_en.jpg"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="Design not final" src="https://i.ormos.uk/ca/fb/cafb9617de2da03eda650cde2386abe9f8c15967c0babdf6fd056916e44c37cf.jpg"></td>&#10;		</tr></tbody></table>
 
 "The biggest ramification of this change though will be the **Magique: the Gathering** card back. I've been told that production has been itching for years to update the card back and with this mandated change, we will for the first time ever do so. This does create the problem of mixing different card backs for casual and tournament play. To solve this problem, Wizards of the Coast has decided to run a limited print run of each previously published **Magique: the Gathering** expansion with the new card back. These new expansions will be printed once a month until all the old sets have been duplicated. This should take just under four years. New expansions of **Magique: the Gathering** will still be produced on the same schedule.
 

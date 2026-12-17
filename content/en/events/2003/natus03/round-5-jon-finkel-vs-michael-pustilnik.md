@@ -108,7 +108,7 @@ Kurgadon gave Pustilnik another significant green creature on the table. The Red
 
 Finkel- "I forgot about that guy. He's pretty big."
 
-![](http://www.wizards.com/sideboard/images/natus03/a891.jpg) Whipgrass Entangler wasn't much of an answer either, since Pustilnik had access to plenty of mana thanks to Elvish Guidance and the Channeler. It became apparent that Finkel would need to outrace in the air and finish it with Cabal Archon, so he attacked with the Redeemer and played Dragon Stalker. The Guardian attacked, and was chump blocked by Clerics that were sacrificed before heading to the graveyard. Pustilnik added Titanic Bulvox to the board, but Finkel was able to squeeze through enough damage to take the game.
+![](https://i.ormos.uk/59/a6/59a648aabb9bc43e338c7367642f6b7eae23f9e1eeb0b1733f7864866c475f54.jpg) Whipgrass Entangler wasn't much of an answer either, since Pustilnik had access to plenty of mana thanks to Elvish Guidance and the Channeler. It became apparent that Finkel would need to outrace in the air and finish it with Cabal Archon, so he attacked with the Redeemer and played Dragon Stalker. The Guardian attacked, and was chump blocked by Clerics that were sacrificed before heading to the graveyard. Pustilnik added Titanic Bulvox to the board, but Finkel was able to squeeze through enough damage to take the game.
 
 Finkel- 1 Pustilnik- 0
 

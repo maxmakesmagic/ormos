@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is the *Mirage* (and *Ninth Edition*) classic, **[Maro](https://web.archive.org/web/20051014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro)** by Stuart Griffin. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_927_pic1_en.jpg)
+![](https://i.ormos.uk/2e/0f/2e0f73eb5ae1c0155010fd7908fb59a0d81d3bb87feba346d0219ae6bfbeef07.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Maro_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Maro_1024x768.jpg)  

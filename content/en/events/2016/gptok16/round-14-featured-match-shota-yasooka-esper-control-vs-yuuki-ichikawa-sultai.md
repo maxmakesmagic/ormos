@@ -91,7 +91,7 @@ Do you take out some or all your creatures and attempt to blank your opponent's 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 As a matter of fact, the first war started as quickly as both players reached three mana. Ichikawa instigated with [Duress](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), which Yasooka promptly Negated. Since information was of utmost importance in the control mirrors, Ichikawa replied with a copy of his own [Negate](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate). That forced Yasooka to lose [Painful Truths](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths), but Ichikawa groaned as Yasooka topdecked another copy!
 

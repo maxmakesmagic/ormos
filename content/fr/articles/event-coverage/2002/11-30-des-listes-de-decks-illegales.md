@@ -44,7 +44,7 @@ archive_source:
   sha256: 5e73ded5ec9ffbf7ab59e55ecfd91091b580c8598c47f1f88662ab5cbe33d7d3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a992.jpg)
+![](https://i.ormos.uk/26/71/26710f3d4054d40175ba34ebf5696794482b36f15f79090c94ba8e664c0ea584.jpg)
 
 C'était à prévoir. Le format Etendu venant de changer, de nombreux joueurs sont venus avec des decks illégaux. 
 

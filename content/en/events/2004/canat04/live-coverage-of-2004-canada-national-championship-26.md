@@ -495,7 +495,7 @@ render_recovery:
 ---
 ### Draft Report: Drafting with Jeff Cunningham
 
-![](http://www.wizards.com/sideboard/images/canat04/dr2_1.jpg)
+![](https://i.ormos.uk/34/95/3495e7291f709ad1b53702bf41d871fc6eadb51cad365a65b251b27c215dc3f5.jpg)
 
 Once hailed as the Canadian savior of the Tournament Report, Vancouver's Jeff Cunningham has been keeping a low profile of late. This may be partly because of the scandal some have called "ModoGate". His reserved demeanor hides one of the country's best gamers. Unfortunately, his Nationals hasn't gone according to plan, and he finds himself starting the second day at 3-3, needing to win out for a place in Top 8.
 

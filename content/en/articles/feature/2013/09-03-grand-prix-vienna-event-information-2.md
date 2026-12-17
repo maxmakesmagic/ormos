@@ -101,13 +101,13 @@ Format: [Standard](https://web.archive.org/web/20130903000000/http://archive.wiz
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/events/promo/grandprix_2013_2.jpg)
+![](https://i.ormos.uk/75/38/75381ae1ac261df354b5854c1b5061180dbe1c29a097ed2aedd64740a465b602.jpg)
 
 Grand Prix Vienna promises to be one of the best attended Grand Prix of 2013. With loads of amazing **Magic** events to play in and the wonderful, historic city of Vienna as a backdrop, it can't fail to be incredible. Vienna has a reputation as a vibrant city with great clubs, bars and restaurants as well as museums and galleries for the more discerning player. So remember to preregister (details below) to ensure your place. This Grand Prix will also be your last opportunity to win an invitation to the amazing Super Sunday Series in Seattle. 
 
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/gp_logo.jpg"></td><td></td><td> Follow live streaming video coverage of Grand Prix Vienna at <a href="https://web.archive.org/web/20130903000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a> and <a href="http://www.twitch.tv/magic">Twitch.tv</a> with Tim Willoughby, Pro Tour Hall of Famer Raphael Levy, Rich Hagon, and Steven Leeming. The live video stream will start at approximately 2 p.m. local time / 1 p.m. GMT / 8 a.m. ET. </td><td><a href="http://www.twitch.tv/magic"><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></a></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/01/39/01390cbc0a895cb35d74157deadb47fc6a020897ee828ddf9466c1b146c90722.jpg"></td><td></td><td> Follow live streaming video coverage of Grand Prix Vienna at <a href="https://web.archive.org/web/20130903000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a> and <a href="http://www.twitch.tv/magic">Twitch.tv</a> with Tim Willoughby, Pro Tour Hall of Famer Raphael Levy, Rich Hagon, and Steven Leeming. The live video stream will start at approximately 2 p.m. local time / 1 p.m. GMT / 8 a.m. ET. </td><td><a href="http://www.twitch.tv/magic"><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></a></td></tr></tbody></table>
 
   
 
@@ -184,7 +184,7 @@ Tournament Byes
 
 Find a Trial Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Byes earned through Planeswalker Points are calculated using the Planeswalker Point totals from all reported events as of the Wednesday immediately before the Grand Prix. (For Grand Prix Vienna, the cutoff date will be November 27.) Points earned in tournaments held at the Grand Prix event site do not count toward earned byes at that Grand Prix. Byes will be given to players in the Grand Prix based on the following criteria: 
 

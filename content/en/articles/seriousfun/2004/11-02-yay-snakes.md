@@ -95,7 +95,7 @@ render_recovery:
 ---
 ## Why snakes have Anthony's vote this Election Day
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa148_picMain_en.jpg)
+![](https://i.ormos.uk/2d/0d/2d0dc2da68f97227745901848a669c7a00d95dff0668b20a9566d316b101ab44.jpg)
 
 With Election Day upon those of us in America, I hope my readers worldwide will indulge me in a bit of political advocacy.
 
@@ -190,7 +190,7 @@ Some neat tricks already – not bad for a creature type that only gets mention 
 
 *Flavor translation*: To me, this is a first strike creature, not unlike [Voracious Cobra](https://web.archive.org/web/20041102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voracious+Cobra+) – but perhaps one that can block an additional creature. Or maybe it can do damage like a [Chainflinger](https://web.archive.org/web/20041102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger). (It wouldn't kill anyone for green to get the ability to ping a creature, now and again. Isn't nature all about creatures zapping each other, chain of life, etc.?)
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa148_pic1_en.jpg)
+![](https://i.ormos.uk/00/44/0044d6ed219ba5556d6404ad952de45e49f89535d86a5a5dfbc537981143ba05.jpg)
 
 **Snakes stare**. Cold, reptilian eyes. Great concentration as a predator. Sure, their tongue's doing most of the work – but the point is, they pay attention.
 

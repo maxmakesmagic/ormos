@@ -60,7 +60,7 @@ render_recovery:
   - Spikeshot Goblin
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm16_1.jpg)
+![](https://i.ormos.uk/cc/42/cc42d92dfe18b653c33cfd97bcb971151253c7fa5a4ac65543d01090c0d93925.jpg)
 
 Stefano Fiori (Top 8 PT Kobe), vs. Davide Gubitta (un buon giocatore).
 
@@ -90,7 +90,7 @@ In seconda partita parte Davide (of course), che apparecchia con Pipistrello Tet
 
 Stefano Fiori-Davide Gubitta 1-1
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm16_2.jpg)
+![](https://i.ormos.uk/82/0d/820dca6cddacc6fcdda68e93c09ce13e5fd1783e900bb5ec9d1fbb6d79145c1b.jpg)
 
 Terzo game, parte Stefano, ma mulliga forzatamente (una terra).  
  Stefano non cala nulla nei suoi primi QUATTRO turni :(  

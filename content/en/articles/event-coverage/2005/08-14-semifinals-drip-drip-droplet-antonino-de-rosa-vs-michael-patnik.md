@@ -58,7 +58,7 @@ Speaking of [Damping Matrix](https://web.archive.org/web/20050814000000/https://
 
 Michael opened on [Isamaru, Hound of Konda](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda) while Ant started with an [Urza's Tower](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower). [Leonin Skyhunter](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter) joined Patnik's side and Antonino played a second Urza's piece and a [Talisman of Dominance](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Dominance).
 
-![Damping Matrix](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damping+Matrix)
+![Damping Matrix](https://i.ormos.uk/6e/59/6e59c7af0328f9b56a835f7332e9798180cad1236690293201ee9935a4b4814d.jpg)
 
 Come turn three, Patnik rolled in for four and tapped his three for… *[Damping Matrix](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix).* De Rosa had a [Solemn Simulacrum](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), but its card advantage didn't match up very well with Michael's fourth turn play: [Hokori, Dust Drinker](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hokori%2C+Dust+Drinker).
 
@@ -72,7 +72,7 @@ Michael brought in [Jinxed Choker](https://web.archive.org/web/20050814000000/ht
 
 He once again opened up with a quick [Isamaru, Hound of Konda](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda), but would soon get acquainted with Antonino's favorite sideboard card.
 
-![Sun Droplet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Droplet)
+![Sun Droplet](https://i.ormos.uk/f8/69/f869e089618d30bc0df2ed7c2e9cb4d720e0bc2dda434e21b07c11a6ba5eca24.jpg)
 
 This game De Rosa ran out one, two, *three* [Sun Droplet](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet)s. The first one bit a [Terashi's Grasp](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terashi%27s+Grasp), but a subsequent Grasp traded with [Mana Leak](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) instead. With his Droplets in play, damaging Antonino was an uphill battle to say the least. Ant could gain essentially four life per turn with two Droplets, meaning that either a lot beatdown or a [Glorious Anthem](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem) are needed to bust through.
 

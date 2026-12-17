@@ -44,7 +44,7 @@ archive_source:
   sha256: 452cf5e59293d08b48896c39035ce98068e18e21f4eb736dd66028b2dbe87d6b
 render_recovery: []
 ---
-Olivier Ruel tried to muster his best game face as he sat down to face Germany's Michael Diezel for Round 14. Was there some kind of history between the two? It is kind of hard to imagine since this was Diezel's first Pro Tour. He does attend European Grand Prix events so perhaps he could have run afoul of the Road Warrior at one of his many Grand Prix visits. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm14_olivier.jpg)*Olivier swore vengeance. Very politely*
+Olivier Ruel tried to muster his best game face as he sat down to face Germany's Michael Diezel for Round 14. Was there some kind of history between the two? It is kind of hard to imagine since this was Diezel's first Pro Tour. He does attend European Grand Prix events so perhaps he could have run afoul of the Road Warrior at one of his many Grand Prix visits. ![](https://i.ormos.uk/31/f3/31f32991ad1561b0611e5c0517c6760a25e812c1155f956a81494a1db16fc32e.jpg)*Olivier swore vengeance. Very politely*
 
 "He beat my bro. He is trying to keep us both out of the Top 8," sneered Ruel.
 
@@ -60,7 +60,7 @@ Both of these players were sporting agro Orzhov builds, and while many of the ot
 
 "Interesting," declared Ruel as Diezel put down [Nantuko Husk](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) on the next turn.
 
-![Nantuko Husk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)
+![Nantuko Husk](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)
 
 "Interesting," was Diezel's reaction when Ruel attacked with the Teysa. Oliver could not tell what was so interesting about the play.
 
@@ -102,7 +102,7 @@ The players knocked into each other for two which prompted Olivier to get up fro
 
 Diezel added [Plagued Rusalka](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka), who was fast becoming the breakout star this weekend. There were three distinctly different-looking decks sporting the one-drop in the feature match area alone. The German attacked with Bob and had a second main phase [Castigate](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate). He saw some lands, two [Ravenous Rats](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats), and two Jitte.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm14_diezel.jpg)*Diezel kept up with the Road Warrior's banter*
+![](https://i.ormos.uk/64/18/6418f1bcbd2317b5206a213924584fa1b187424ab67ea8b758c886837f3bcc2c.jpg)*Diezel kept up with the Road Warrior's banter*
 
 "They always have two Jitte," sighed Diezel.
 

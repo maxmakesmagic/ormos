@@ -373,7 +373,7 @@ render_recovery:
  ( 966.jpg caption : "アマチュア全勝"海老江邦敬 )  
  Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a966.jpg">&#10;        <i>'アマチュア全勝'海老江邦敬</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/c9/4f/c94f922c31e968d01e91fd452d94b5ac4965796d0083efc79cf52ceb12013140.jpg">&#10;        <i>'アマチュア全勝'海老江邦敬</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 《日を浴びるルートワラ》《野生の雑種犬》と序盤は最高の動きをする山野だったが、海老江の引きは山野の上を行っていた。
 

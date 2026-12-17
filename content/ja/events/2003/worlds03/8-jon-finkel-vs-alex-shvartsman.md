@@ -253,7 +253,7 @@ render_recovery:
   - Gempalm Strider
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/a824.jpg"><br><i>Jonny vs. Alex</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/26/33/263349247395260cbe92b7c2e08f6d73b595af5434557d173218e32cd5a9c71f.jpg"><br><i>Jonny vs. Alex</i></td></tr></tbody></table>
 
 Jon Finkelといえば最強のアメリカ人プレイヤーである。かつては「アメリカ人の」とわざわざ断らなくてもよかったのだが、今となっては御当地ドイツのKai Buddeが世界最強の称号をほしいままにしている現状だから仕方あるまい。しかし、この世界選手権でFinkelが優勝し、Buddeが芳しくない成績をおさめたような場合には...Finkelの年間MVP逆転受賞というシナリオも存在している。そして、たしかに一時は低迷していたFinkelだが、実際に復調の兆しはある。今季はだいぶ調子をあげてきているようで、先日のアメリカ選手権でも見事にベスト8入賞を果たしたばかりだ。この世界選手権での活躍には是非とも期待したいところである。
 
@@ -267,7 +267,7 @@ Jon Finkelといえば最強のアメリカ人プレイヤーである。かつ�
 
 2ターン目《幸運を祈る者/Wellwisher》、3ターン目にも《陰謀団の取調官/Cabal Interrogator》。黒緑ながらサイズ先行ではなくシステムクリーチャーから始動する先攻のAlex Shvartsman。実際、土地ばかりとはいえこの手札干渉ク
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/a823.jpg"><br><i>Alex Shvartsman</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/31/87/31879f5d91f94ff8b89e96e6e6204ef2d70450df5e5f04b6e8e030fb5645d940.jpg"><br><i>Alex Shvartsman</i></td></tr></tbody></table>
 
 リーチャーはFinkelに都合4枚のカードを捨てるよう迫ることになる。
 
@@ -291,7 +291,7 @@ Jon Finkelといえば最強のアメリカ人プレイヤーである。かつ�
 
 第1ゲームに続いて先攻となったShvarstmanは、これまた1ゲーム目を彷彿とさせる2ターン目の《幸運を祈る者/Wellwisher》というスタート。森サイクリングを経由して第4ターンに《変異/Morph》を展開というたちあがりとなった。そして、Finkelは緒戦からの好調を見事に維持しているようだった。すなわち、3ターン目に《霧衣の壁/Mistform Wall》、4ターン目には「増幅=3」での《ダールのとげ刺し/Daru Stinger》といった具合である。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/a822.jpg"><br><i>Jon Finkel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a9/d4/a9d4c7fda1d94c915b7fdb20aae3eb1f6cb394b7c69d072ec3ba056257179a74.jpg"><br><i>Jon Finkel</i></td></tr></tbody></table>
 
 Shvartsmanは《復讐に燃えた死者/Vengeful Dead》を展開してターンを終え、Finkelは《霧衣の壁/Mistform Wall》を《兵士/Soldier》に変換してアタックし、「増幅」時に見せた《エイヴンの遠見/Aven Farseer》2体を召喚。これでShvartsmanは迂闊に《変異/Morph》をおもてがえすことができなくなったわけだが、それでも《恐怖布の急使/Frightshroud Courier》を展開して《復讐に燃えた死者/Vengeful Dead》を《畏怖/Fear》能力で巨大なダメージクロックにしようと試みた。
 

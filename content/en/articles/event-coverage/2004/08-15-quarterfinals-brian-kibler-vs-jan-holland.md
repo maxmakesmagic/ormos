@@ -50,7 +50,7 @@ Brian Kibler is practically a fixture of Grand Prix Top 8s and the same can be s
 
 ### Game 1
 
-![Trinket Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)
+![Trinket Mage](https://i.ormos.uk/f8/f4/f8f49a2e62b218f2a8d051b8f97ceb329c67266fc719fe8b3b002d8adddec601.jpg)
 
 Brian came out of the gate fast with Aether Vial while Jan had a [Pyrite Spellbomb](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb). Kibler had no exciting follow up and played a pair of [Chromatic Sphere](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere)s. Jan had a blue Spellbomb. Kibler's turn two [Atog](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog) was joined by another courtesy of Aether Vila at the end of Holland's turn. Holland cycled for his fourth land to play Simulacrum.
 

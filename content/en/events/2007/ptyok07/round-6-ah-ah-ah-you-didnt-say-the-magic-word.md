@@ -74,7 +74,7 @@ render_recovery:
 ---
 Does your deck have a name?" asked Mori as he sat down at the table. Johan shook his head sadly. "My deck is named BabyStar." And you people think American deck names are seemingly random and unintelligible.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R6_Mori.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Katsuhiro Mori, piloting 'BabyStar.'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/53/43/534373d6c6309b5bf45e8b574cce8c916ba30cc157980728dbc46e293747c42e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Katsuhiro Mori, piloting 'BabyStar.'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Still, you have to give Katsuhiro Mori his due. He has been one of the world's top deck designers since Kamigawa Block Constructed, and he now has *Legions* of pros who wait with bated breath for him to deliver decklists before each Pro Tour. Mori's opponent this round is the inimitable Johan Sadeghpour. This Swedish clothes horse and Pro Tour-London Top 8 member is generally considered to be a Limited specialist, but he started the tournament 4-0 this weekend and feels he has an excellent deck for the tournament field.
 
@@ -96,7 +96,7 @@ Johan sighed at the win, saying "These games are nice." Mori chuckled a little a
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R6_Sadeghpour.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Johan Sadeghpour rocks the checkered shirt.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/65/bc/65bcd5cf3fa714027765e84fcc0dfe57658708a2bdeb0b142ffc4f8ae68801a2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Johan Sadeghpour rocks the checkered shirt.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Game 2 kicked off quietly, with both players building mana until Mori suspended an Aeon Chronicler, only to see it disappear when Johan tutored for and played Pull from Eternity. This did leave Johan's Mystic Teachings open to Extirpate. Mori put a morph into play and then went beatdown via the morph, Teferi, and Shadowmage Infiltrator. Teferi died immediately to Sudden Death, but Johan was clearly under the gun. Brine Elemental locked Johan down for an extra turn, dropping him to 3 on the attack. Teferi followed that, and Johan could not find the help he needed to escape.
 

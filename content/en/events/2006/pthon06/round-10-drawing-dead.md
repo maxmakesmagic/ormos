@@ -195,7 +195,7 @@ Nine rounds of action had churned two of the game's very best players to the top
 
 Antoine has been near the top or on top of the Player of the Year standings for something like four consecutive years. As the two players sat down and the judges placed their names on the table, Antoine was taken aback by the "Mr." in front of Osyp's name. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm10_osyp.jpg"><br><i>They call him Mr. Lebedowicz</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1a/12/1a12c3e66b5556121ddcfa900e30721487fbde75b19f79022959616c399df282.jpg"><br><i>They call him Mr. Lebedowicz</i></td></tr></tbody></table>
 
 "What is that?" he asked as if to suggest that he too deserved similar respect. 
 
@@ -223,7 +223,7 @@ Ruel 1, Lebedowicz 0
 
 Osyp brought in Annex and Giant Solifuge while pitching anti-creature cards like Pyroclasm and Electrolyze. Antoine brought in Twincast but I could not get a good glimpse of what other cards he may or may not have sided since both players used the stealthy sideboarding method of shuffling all 15 cards into their 60-card maindeck and taking 15 back out. By using this method you do not give your opponent any information about how many cards you are or are not siding in. It has the downside of being rather confusing for the coverage team, though. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm10_ruelosyp.jpg"><br><i>Somebody get BDM a fruity drink!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0f/ee/0fee80d249dd2f32ebe14cfc232f82da8e7b5e84035926545fb1f2e1415babbc.jpg"><br><i>Somebody get BDM a fruity drink!</i></td></tr></tbody></table>
 
 Osyp drew a big laugh from the swelling crowd along the rail as he tried to figure out how to attack Ruel's deck. "Man, if you win this Pro Tour you are going to make a lot of 12-year olds who play MODO very happy."
 

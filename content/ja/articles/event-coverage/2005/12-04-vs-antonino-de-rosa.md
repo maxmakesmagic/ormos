@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/team_morofuji.jpg)*個人戦、団体戦ともにパフォーマンスで日本を牽引した諸藤*
+![](https://i.ormos.uk/48/12/48129bfcb719a9db602e84d24740ff9507f2a469290353576956811c93a33e87.jpg)*個人戦、団体戦ともにパフォーマンスで日本を牽引した諸藤*
 
 天才は忘れた頃にやってくる。
 
@@ -113,7 +113,7 @@ render_recovery:
 
 諸藤の空気にのまれている事を。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/team_derosa.jpg)*Antonino De Rosa*
+![](https://i.ormos.uk/e1/43/e14371e33ffd7eeb95a43cbad1ce90ca97ec40779927694f118b09c799cb8d1c.jpg)*Antonino De Rosa*
 
 ### Game 2
 
@@ -149,7 +149,7 @@ render_recovery:
 
 《ヴィーアシーノの牙尾/[Viashino Fangtail](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Fangtail)》を２体並べた諸藤は、アタック宣言でDe Rosaに《ゴブリンの洞窟探検家/[Goblin Spelunkers](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Spelunkers)》をタップさせると、そのまま手札に温存していた《正義の再興/[Rally the Righteous](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Righteous)》で最高の栄冠を手に入れた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/team_japan.jpg)*日本代表が念願の優勝を果たした！*
+![](https://i.ormos.uk/21/dd/21dd4af09f44ef46ecb1a7cd4d640a07c42d67bb7833bfcd6acb3cae24341ce9.jpg)*日本代表が念願の優勝を果たした！*
 
 **De Rosa 1-2 諸藤**
 

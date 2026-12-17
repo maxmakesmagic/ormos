@@ -154,7 +154,7 @@ That makes GP Madrid the largest Grand Prix tournament ever. In August of 2001, 
 
 First and foremost my hat goes out to the judges or organizers. It would be hard to run a tournament this size under any circumstances, but given its sealed deck format it must have been an awesome task. First, they must have scrounged to provide enough sealed product for everyone. Then the judges had to run twice the number of draft tables on day 2. Normally only top 64 players advance to play on the second day of a Grand Prix tournament, but with such a huge attendance, day 2 invitations extended down to 128th place. Players competed in nine grueling rounds and had to be back early the following morning, allowing for barely more than five hours of sleep for most of them.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpmad04/fin1_3.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Kai Budde vs. Bernardo Cabral in the GP Madrid 2004 finals</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/08/b5/08b5ecff4af537ed9024b045abe5441d4a2f409c1354000afa9aa9d5d4c8bf44.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Kai Budde vs. Bernardo Cabral in the GP Madrid 2004 finals</td>&#10;    </tr>&#10;  </tbody></table>
 
 It is only appropriate that the largest tournament is won by the best player. Kai Budde had to fight for the chance to compete in day 2 in the final round on Saturday. He swept his opponent, entering Sunday at 91st place with a 7-1 record. Once in his drafting element, Kai went undefeated through day 2 and the single elimination rounds, losing only a single *game* in the top 8.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 6a4e0d10f2efad2264e8401f5a30930aa84f49e27b15446196c56946e97bbb43
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/finalaceto.jpg)
+![](https://i.ormos.uk/3e/25/3e2573a70d5012b3f8fd619de8c867cfb57a7548fd1950f2a9240545607a8c7f.jpg)
 
 Pierluigi Aceto
 
@@ -56,7 +56,7 @@ The number of one-toughness creatures looked to become a liabilty, however, when
 
 **Pierluigi Aceto 1 - 0 Nicola Landoni**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/finallandoni.jpg"></div>&#10;&#10;			<div><i>Nicola Landoni</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/be/3f/be3fef2c5bea819d698dd787e7d33408dee8e84268419f799aa1da66995bc3d1.jpg"></div>&#10;&#10;			<div><i>Nicola Landoni</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Both players mulliganed their opening seven and kept their six. Despite all probability, Aceto had no play on his second turn, while Landoni got off to an early lead with [Riddlesmith](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riddlesmith) followed by [Perilous Myr](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Myr). And even then, the best Aceto could do on his third was [Vector Asp](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vector+Asp). The Asp blocked [Riddlesmith](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riddlesmith) which Landoni replaced with [Ghalma's Warden](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghalma%27s+Warden).
 
@@ -64,7 +64,7 @@ For a moment there it seemed as if Aceto might actually have a shot at a comebac
 
 But then Aceto tapped seven lands, cast [Heavy Arbalest](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heavy+Arbalest), and attached it to his [Plague Stinger](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger). Landoni decided to hold back for the time being and just attacked with his [Perilous Myr](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Myr). This decision backfired, however, when Aceto topdecked [Necropede](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropede) and moved [Heavy Arbalest](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heavy+Arbalest) over to that. With two infect creatures taking turns at using the Arbalest, all of a sudden, Landoni was in a losing position! As his creatures waned and vanished left and right like sand running through his fingers, he started a couple of more desperate all-in attacks but it was all too little, too late. The Arbalest shrank all of his creatures enough to render them irrelevant and continued to poison Landoni himself.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/finalhandshake.jpg)
+![](https://i.ormos.uk/ea/30/ea30aa920896a4afa916f303c8e05b42c4e225ceb0a1e6b8a6b6d5dd98eca71b.jpg)
 
 Pierluigi Aceto bested Nicola Landoni in two suspense-packed games to become the new champion of Grand Prix Florence. Congratulations!
 

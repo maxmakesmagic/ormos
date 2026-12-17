@@ -165,7 +165,7 @@ render_recovery:
   - Slithery Stalker
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a886.jpg)
+![](https://i.ormos.uk/d0/fa/d0fa90406ce6a6253ae65944e79584504d993ed7e3005ddff633987676e9d963.jpg)
 
 　Pro Tour の Feature Match であるわけだから当前なのかもしれないが、まさしくビッグネーム対決が 6 回戦目に実現した。かつての PTLA 王者である David Price と、YMG のエース格の Dawin Kastle というマッチアップである。
 
@@ -173,7 +173,7 @@ render_recovery:
 
 　赤緑の Price は《精励する農場労働者/Diligent Farmhand》、《地図作り/Cartographer》とクリーチャーを戦線に送り出した。対する青黒の Kastle は《凍血鬼/Bloodcurdler》、《巣立つインプ/Fledgling Imp》、 《エイヴンの魚捕り/Aven Fisher》と展開し、最序盤におけるダメージレースではむしろ Darwin Kastle を圧倒したものだった。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a887.jpg)
+![](https://i.ormos.uk/26/52/2652b5e41e576fc35abeca7c8f8b1d94670b757198e15001d0c369e3259e1666.jpg)
 
 　しかし、優良アタッカーである《凶暴象/Rabid Elephant》を展開した Price はここで《吠えたける強風/Howling Gale》。これをフラッシュバックしたことで Kastle の航空戦力をなぎ払い、一気に盤上を一方的なものとした。ただ、Kastle もすぐさま《ボールシャンの協力者/Balshan Collaborator》を展開したことでダメージレースは予断を許さなくなる。
 
@@ -185,7 +185,7 @@ David Price 1-0
 
 　 1 マリガン 1 ランドというリスキーなハンドを Price はキープし、見事に開幕ターンに待望のランドをドローしてみせた。そう、賭けに勝った Price はこれによって 2 ターン目に《野生の雑種犬/Wild Mongrel》を召喚するという赤緑デッキにとって最良の立ち上がりを迎えることができたのだ。一方の Kastle も《朽ちゆく巨人/Rotting Giant》を展開してブロックをにおわせたのだが、Price は《雑種犬》パンプアップからマッドネス《癇しゃく/Fiery Temper》で即応。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a888.jpg)　《雑種犬》が淡々とアタックを繰り返してくる中、Kastle がとうとう《ボールシャンの協力者》を召喚。すると Price もその返しで《忍び寄る虎/Stalking Tiger》を展開する。  
+![](https://i.ormos.uk/41/be/41be733ab0d7c06cd7aeee968e7446d39052a96ab64a7a5182fd58896d1df443.jpg)　《雑種犬》が淡々とアタックを繰り返してくる中、Kastle がとうとう《ボールシャンの協力者》を召喚。すると Price もその返しで《忍び寄る虎/Stalking Tiger》を展開する。  
  続く《にじり寄るストーカー/Slithery Stalker》で《雑種犬》をターゲットした Kastle だったが、当然 Price はこれをパンプアップ能力の起動によって回避した。やはり《野生の雑種犬》がとまらない。
 
 　結局、《雑種犬》がアタックを繰り返し、スレッショルドを満たしての《降り注ぐ塊炭/Shower of Coals》が駄目押しとなった。

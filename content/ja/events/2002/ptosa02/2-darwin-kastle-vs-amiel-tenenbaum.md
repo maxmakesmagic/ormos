@@ -152,7 +152,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a925.jpg)　先手 Tenenbaum がマリガンした後に、 Kastle もマリガン。  
+![](https://i.ormos.uk/29/21/2921870d6b128aacf864c320ce420b30b9ce92dd8999c83b40dfdfc564ba377a.jpg)　先手 Tenenbaum がマリガンした後に、 Kastle もマリガン。  
  　2 ターン目に軽快に Tenenbaum が《催眠の悪鬼/Mesmeric Fiend》をキャストすると、なんと Kastle の手札は 5 枚の土地と、《熊人間/Werebear》が 1 匹。  
  　マリガンの傷跡は、 Kastle の方が大きいようだ。
 
@@ -175,7 +175,7 @@ Kastle 1 - 0 Tenebaum
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a926.jpg)　再び、先手 Tenenbaum 。  
+![](https://i.ormos.uk/a5/92/a5926e4c4c041dabb8413cff658b0b8cc63ce4a9e7d5fe761483dd516520b1f1.jpg)　再び、先手 Tenenbaum 。  
  　2 、 3 ターン目と《ナントゥーコの影/Nantuko Shade》を連続してキャストし、一体は《霊気の噴出/AEther Burst》で場ウンスされてしまたものの、 Kastle がブロッカーとして用意した《野生の雑種犬/Wild Mongrel》を《チェイナーの布告/Chainer's Edict》で除去し、序盤を完全に制する。  
  　続けて、《催眠の悪鬼/Mesmeric Fiend》で手札を確認した上で、《腐臭の地/Rancid Earth》で 1 枚しか引いていなかった Kastle の森を壊し、そこで Kastle は投了。
 
@@ -185,7 +185,7 @@ Kastle 1 - 1 Tenenbaum
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a927.jpg)　Kastle 先手。  
+![](https://i.ormos.uk/28/7c/287cfaab3d01da08377046cf00cc8271840d23c0ce7fec2c1aed68f2a501ada9.jpg)　Kastle 先手。  
  　2 ターン目に《強制/Compulsion》を張り、早速スピードアップを図る。  
  　対する Tenenbaum は 1 ターン目から 3 ターン目まで置いた土地が《ダークウォーターの地下墓地/Darkwater Catacombs》の 3 枚。  
  　これでは全くマナが出ず、 4 ターン目にはとうとうセットランドが止まってしまい、ディスカードに追い込まれてしまう。  

@@ -58,7 +58,7 @@ Then, the backlash came forward.
 
 Early reports said Faeries just wasn't good. [Mistbind Clique](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) wasn't the world beater it once was, and [Scion of Oona](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona) dies to literally everything.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Bitterblossom" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bitterblossom"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Spellstutter Sprite" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Spellstutter+Sprite"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Bitterblossom" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bitterblossom"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Spellstutter Sprite" src="https://i.ormos.uk/a9/b5/a9b5b4a4d0fe3c629c3b044cb8278bf487a1301f86b9813b4f439b6a2a7cd079.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 *Not pictured: [Mistbind Clique](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique), and then a bunch of old staple Faeries cards that don't make the cut in Modern.* 
 

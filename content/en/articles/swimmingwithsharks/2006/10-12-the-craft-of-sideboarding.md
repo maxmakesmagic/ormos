@@ -315,7 +315,7 @@ Against [Gifts Ungiven](https://web.archive.org/web/20061012000000/http://gather
 
  
 
-![Jushi Apprentice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jushi+Apprentice)
+![Jushi Apprentice](https://i.ormos.uk/34/79/347993f36e3eeb033430920c17718a08faf9039cd3b4d25c3141b09be659b67b.jpg)
 
 While [Umezawa's Jitte](https://web.archive.org/web/20061012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) was a defining card of the format, it did not shine in either controlling matchup. The swap of Jitte at two for Jushi at two was therefore unbelievable. In the Mono-Blue matchup, Jushi on the other side meant that Critical Mass *really was* just a better version of the mirror... There was nothing Mono-Blue could do that Critical Mass couldn't do better because of its early game mana advantage, with any incremental counters rendered meaningless in the short term by the U/G deck's mana advantage and blanked in the long term by the inability to deal with resolved threats fed, again, by the mana advantage. In the Gifts matchup, an unchecked Jushi simply ensured that Critical Mass, with its shuffling and Tops *and* twelve Tier 1 threats, would be able to answer and answer and win any long term attrition fight.
 
@@ -491,7 +491,7 @@ Conventional wisdom states that a good combo deck will best a straightforward be
 
 So how did Gordon do it?
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Pyroblast" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pyroblast"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Red Elemental Blast" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Red+Elemental+Blast"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Pyroblast" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pyroblast"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Red Elemental Blast" src="https://i.ormos.uk/cf/7a/cf7af550165888d8c7a2a4366c096ebac29bf1516fb5acb287a8368fd5ddfaa7.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Obviously he brought in the full eight-pack of Blasts, but even though they showed up like a sort of crimson gang, these didn't play with the mindless brute force or undirected generality criticized earlier. Certainly, Gordon could trade one-for-one with any card in the [High Tide](https://web.archive.org/web/20061012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide) deck, strategically or not, but that naked capability was not the core strength of his eight Blast sideboard. Instead, these cards gave Mark the capability to play any number of roles, flexibly, to trump [High Tide](https://web.archive.org/web/20061012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide) and Forbidian via tactics and tempo.
 

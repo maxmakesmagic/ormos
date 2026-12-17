@@ -109,7 +109,7 @@ Multiplayer Animal Rankings
 
 While you can go ahead and look at the full list of [colorless](https://web.archive.org/web/20141016000000/http://magic.wizards.com/node/282756) and [land](https://web.archive.org/web/20141016000000/http://magic.wizards.com/node/282771) cards, I wanted to first talk about a few of my favorites here.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coat%20of%20Arms)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat%20of%20Arms)
+[![](https://i.ormos.uk/6f/45/6f45769db749f617e83a0f31d951ae723c1ca416709a04e6ae26371eb564d73b.jpg)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat%20of%20Arms)
 
 **Coat of Arms** 
 
@@ -119,7 +119,7 @@ This benefit to others sounds like a problem, but don't be fooled. First off, if
 
 Games involving [Coat of Arms](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms) often conclude quickly, so that's another bonus in my books!
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s%20Jitte)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s%20Jitte)
+[![](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s%20Jitte)
 
 **Umezawa's Jitte** 
 
@@ -195,7 +195,7 @@ I've included a deck that shows off a few of the cards in the colorless wing of 
 </div>
 </section>
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Masticore)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore)
+[![](https://i.ormos.uk/7a/da/7adaf7347b8b76a659864fac30d3c4efce9a8fc50aca19c0f69b2fc20a2f3fd2.jpg)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore)
 
 **Masticore** 
 
@@ -235,7 +235,7 @@ In this deck, the [Mimic Vat](https://web.archive.org/web/20141016000000/http://
 
 With this deck you need to keep in mind that the cards you are discarding due to [Masticore](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore) can't be used by [Mimic Vat](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat). The creature has to die for that to happen.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum%20Angel)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum%20Angel)
+[![](https://i.ormos.uk/4a/1e/4a1efd6f21907eadf3489f18f913d178589f1a7107f8b5f0676546f36c546405.jpg)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum%20Angel)
 
 **Platinum Angel** 
 
@@ -245,7 +245,7 @@ Nothing says "Don't attack me" like [Platinum Angel](https://web.archive.org/web
 
 As a public service announcement, I want to encourage you all to attack the player with [Platinum Angel](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) until his or her life total is 0. Winning a game against the [Platinum Angel](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) player involves killing the Angel and reducing life totals, but not necessarily in that order. Don't give the player extra turns simply because you can't defeat him or her right away.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nevinyrral%27s%20Disk)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s%20Disk)
+[![](https://i.ormos.uk/91/99/9199a1fb5658a27fb3dc8880d771cebe5ede3932a0573a576c6df42b6594acf7.jpg)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s%20Disk)
 
 **Nevinyrral's Disk** 
 

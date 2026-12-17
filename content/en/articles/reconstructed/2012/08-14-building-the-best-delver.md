@@ -361,7 +361,7 @@ There is some room for argument here—you could say that only the third [Gitaxi
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Gitaxian Probe" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gitaxian+Probe"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Mana Leak" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mana+Leak"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Gitaxian Probe" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gitaxian+Probe"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Mana Leak" src="https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 After that core, there are plenty of questions to answer before we can fill the next eighteen to twenty slots. Let's look over the categories we want to fill.
 
@@ -397,7 +397,7 @@ Traditionally, Delver has had a mix of everything from [Dismember](https://web.a
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Mental Misstep" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mental+Misstep"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Ponder" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ponder"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Mental Misstep" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mental+Misstep"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Ponder" src="https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 [Dismember](https://web.archive.org/web/20120814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) is a reasonable card to main deck right now, but because of all of the life loss already threatened by [Gut Shot](https://web.archive.org/web/20120814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) I'd rather not main deck them. [Dismember](https://web.archive.org/web/20120814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) is important to help fend off opposing [Hero of Bladehold](https://web.archive.org/web/20120814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold)s and [Restoration Angel](https://web.archive.org/web/20120814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel)s and other large creatures. A pair of [Mana Leak](https://web.archive.org/web/20120814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)s also helps control some of the top-end creatures out there.
 

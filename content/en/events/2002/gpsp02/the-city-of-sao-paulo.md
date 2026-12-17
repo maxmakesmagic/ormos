@@ -53,7 +53,7 @@ archive_source:
   sha256: 77fbdd84ea349452a9f53136a6f7308a6eb21f4d2e30aabbaafd435f4ad85046
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpsp02/991.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Avenida Paulista in all its glory.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8c/78/8c78f4feaef1ca2dfa62d55b61b3339f517fad6b29892706924363cf63c2b310.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Avenida Paulista in all its glory.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 If you are expecting anything **Magic**-related on this article you better skip all the way down to the last paragraph. We normally skip from town to town trying to give you the most in depth information about the Pro Tour circuit. But very rarely do we take the time to tell you a bit more about the cities.
 
@@ -65,7 +65,7 @@ Still, for three centuries, São Paulo seemed destined to the simple life of a s
 
 But then the industrial revolution stormed in. In fact, it dragged São Paulo all the way to the forefront of Brazilian progress. Exploding in wealth, mainly due to its surrounding coffee plantations, the city used the initial economical boost to create a very solid industrial basis. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpsp02/998.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The streets of the cultural melting pot they call São Paulo.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fe/ca/fecacc02767ee73d3a775d7ec5b032e19ebf67534a13ebeeb40791a2bf46578d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The streets of the cultural melting pot they call São Paulo.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 To this day São Paulo is the heart of Brazil's economy - just as Amazonia is the World's lungs - providing more then thirty percent of the country's GNP (Gross National Product). Which is a lot if you consider that Brazil is the ninth largest economy in the world. The central avenue, called Avenida Paulista (Paulist Avenue) is the Latin-America's top business and industrial center.
 

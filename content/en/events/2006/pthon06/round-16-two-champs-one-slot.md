@@ -237,7 +237,7 @@ Shu Komura 0 - Antoine Ruel 1
 
 This time around, Ruel was forced to throw away his first seven cards, opting to keep the next six being all land, but at least included a Mikokoro, Center of the Sea. The game went something like this.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm16_ruelshu.jpg"><br><i>A pair of 2005 champions battled for a Top 8 spot</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/33/a0/33a0dec152ef4d7f5cfa8893cc06ef0f72b6852e8e7aeb17560cf0a6b04e5442.jpg"><br><i>A pair of 2005 champions battled for a Top 8 spot</i></td></tr></tbody></table>
 
 Komura: I got a Sensei's Divining Top.  
  Ruel: I got a land.  
@@ -320,7 +320,7 @@ Unfortunately for Komura, Ruel made a turn two Kami of the Crescent Moon. Withou
 
 Seven being the magic number needed to bring the dreaded Owl online. Ruel played the Owl and passed it back to Komura, who then dropped his hand size by one with a Goryo's Vengeance on the Yosei at the end of Ruel's turn. Because the point at which the end of turn triggers go off had been and gone, Komura's Yosei stuck around well into his turn, and flew on over to meet Ruel.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/ruels_top8.jpg"><br><i>Antoine joined Olivier in Honolulu’s Top 8</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1d/7c/1d7c9c9eca4a53a3e931974787afdf0188ccbf58d81818281c9c05cbcb19abd6.jpg"><br><i>Antoine joined Olivier in Honolulu’s Top 8</i></td></tr></tbody></table>
 
 "Hi, Antoine? Antoine Ruel?"  
  "Yes?"  

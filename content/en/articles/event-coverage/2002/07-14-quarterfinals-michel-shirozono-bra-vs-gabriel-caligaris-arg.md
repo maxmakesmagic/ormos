@@ -60,7 +60,7 @@ The following turn was a huge one with tog hitting for three, evening the life s
 
 ### Sideboard action:
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsp02/931.jpg)*Sideboarding is an art.***Caligaris:**  
+![](https://i.ormos.uk/70/e2/70e26837c694f0eb0d30d6781119ab1a7238db91c7f8f9f5cdea8f3d3a6ae733.jpg)*Sideboarding is an art.***Caligaris:**  
  In: 4 Ghastly Demise, 2 Duress.  
  Out: 4 Force Spike, 2 Chainer's Edict.
 

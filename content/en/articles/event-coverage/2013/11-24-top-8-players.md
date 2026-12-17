@@ -44,7 +44,7 @@ archive_source:
   sha256: 3eab86fd12a14f8232e70f409409852338c2ef1ab7546af846d3e20dfb74bb90
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/t8owen.jpg)
+![](https://i.ormos.uk/a1/25/a125e3311785c21b76c05b3a9f81fdb11e8109d340424600d02915b07c82b889.jpg)
 
 ### Owen Turtenwald
 
@@ -71,7 +71,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/t8mackl.jpg)
+![](https://i.ormos.uk/f6/1f/f61f06d1dc55c0075d05c51a4ac68d558057df2161c297ab6b129906e690e44a.jpg)
 
 ### Valentin Mackl
 
@@ -98,7 +98,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/t8rietzl.jpg)
+![](https://i.ormos.uk/a2/78/a27850b5eae81a071b328cc46f84688f47b134acce620ddeebeb202a57017b28.jpg)
 
 ### Paul Rietzl
 
@@ -125,7 +125,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/t8nix.jpg)
+![](https://i.ormos.uk/f9/84/f984739bd7e1fa140a4f9fcb89730290300ae1a1eafeec4155f062479be65a1b.jpg)
 
 ### Joseph Nix
 
@@ -150,7 +150,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/t8hanson.jpg)
+![](https://i.ormos.uk/a9/d8/a9d8a5315e421bc68c1e0c7357d23cd65d7b3fa4c32336e30d817bd2494f85ef.jpg)
 
 ### Andrew Hanson
 
@@ -175,7 +175,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/t8pardee.jpg)
+![](https://i.ormos.uk/7b/3f/7b3f9cba63d604eb9601458ec86d6ffd67a8627bdb199344072ee380d4968da8.jpg)
 
 ### Samuel Pardee
 
@@ -202,7 +202,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/t8anderson.jpg)
+![](https://i.ormos.uk/14/9b/149b44b04d17c8add9d750da0f3db396c49687bd4348b48d2e13c7981044e117.jpg)
 
 ### Todd Anderson
 
@@ -228,7 +228,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/t8black.jpg)
+![](https://i.ormos.uk/a7/35/a735f5128f4e48b9f11d0c1af989f7f48f090083f4a3e9db0d34c7c0f74af276.jpg)
 
 ### Sam Black
 

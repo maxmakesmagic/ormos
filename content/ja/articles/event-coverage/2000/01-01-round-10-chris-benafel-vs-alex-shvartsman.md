@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/933.JPG)
+![](https://i.ormos.uk/6f/98/6f98958ef492557e27bca773d2c3e82bc5bfb4634d80d9a62300bde77f2f3714.jpg)
 
 (933.jpg)
 
@@ -61,7 +61,7 @@ render_recovery:
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/932.JPG)
+![](https://i.ormos.uk/df/e6/dfe6508555637e03ec9bf7147e6b657e738bced5aa17aa64c66faf6c3d8907b7.jpg)
 
 Alex の先手。  
  1 ターン目に《Birds of Paradice / 極楽鳥》から、《Spike Feeder / スパイクの飼育係》と、 Trix をプレイする Benafel はいきなり危険な状態に。  
@@ -76,7 +76,7 @@ Benafel 0 - 1 Alex
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/931.JPG)
+![](https://i.ormos.uk/1b/7b/1b7b945544863a95c81106d70cc66d58c1636340c622b70dffc8f241a7fa2f46.jpg)
 
 Benafel の先手。  
  後手の 2 ターン目に Alex の打った《Duress / 強迫》を《Counterspell / 対抗呪文》し、調子よくデッキが回っているのかと思えば、なんと Benafel の手札には《Counterspell》と《hibanation / 冬眠》、他は総て土地と、非常に危険な状態にいる。  

@@ -463,7 +463,7 @@ render_recovery:
 ---
 * * *
 
-![Joshua Wagener](http://wizards.com/sideboard/images/ptsd04/fm12_1.jpg)
+![Joshua Wagener](https://i.ormos.uk/36/41/3641423ebdd99971c591521e5c4d0838ca956f529cf47fe4b3cbe84850e025e1.jpg)
 
 There's a lot of history between these players. Walls and Wagener met in the finals at US Nationals, at this very venue last year. Wagener came out on top, and Walls joined him on the US National team, along with Justin Gary. The trio went on to victory at Worlds in Berlin, and Walls made Top 8 of the individual competition to boot. Both are 3-2 going into this round, and need a win to stay in the tournament.
 
@@ -515,7 +515,7 @@ Walls- "Sure, go ahead."
  Wagener- "We didn't actually move past the attack."  
  Walls- "I know, you're just the dumbest person alive. I was sure you were going to forget."
 
-![Gabe Walls](http://wizards.com/sideboard/images/ptsd04/fm12_2.jpg)
+![Gabe Walls](https://i.ormos.uk/05/c7/05c7b86d01d8f9d02400d489fd6dc4da52ea0348d0dffe7d15f77b6f0c8ed66a.jpg)
 
 Walls played Clockwork Condor and gave it the Bonesplitter. On end step, Regress bounced the Razor Golem, and Wagener went back to the attack, forcing through more damage. Wagener summoned Nim Devourer, and Walls replayed the Razor Golem, along with Spikeshot Goblin. It took the Bonesplitter, but Wagener had Psychic Overload to stop it before it became active. 
 

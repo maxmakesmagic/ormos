@@ -69,11 +69,11 @@ Ill-framed folksy sayings aside, there are a lot of dragons in *Fate Reforged*, 
 
 The other two? The more recent one you probably already know, as he was featured in both *Champions of Kamigawa* and *Modern Masters*.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jugan%2C+the+Rising+Star)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jugan%2C+the+Rising+Star)
+[![](https://i.ormos.uk/9f/33/9f33e0575a58319bd4ad0bd7e1b798f26fb7fa991287889e7803bb426c3c3b0f.jpg)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jugan%2C+the+Rising+Star)
 
 The very first mono-green Dragon, however, was this all-star from *Mirage*.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Canopy+Dragon)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Dragon)
+[![](https://i.ormos.uk/9b/dc/9bdcf57af37587a137b0974f15b9483bcd6bb1ac7c7c1b864a834b32210415a4.jpg)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Dragon)
 
 All three mono-green Dragons only saw print as part of a cycle of monocolored Dragons. The *Mirage* cycle was somewhat famous (or infamous, depending on your point of view) for quite a while. None of them saw much serious tournament play, but they earned a place in more than one young Planeswalker's heart for their uniqueness early in the game, even if [Crimson Hellkite](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Hellkite) was the *Mirage* Dragon that kept kids up at night.
 

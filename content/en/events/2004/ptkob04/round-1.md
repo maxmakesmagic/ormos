@@ -72,7 +72,7 @@ render_recovery:
   - Oxidize
   occurrences: 21
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r1fm3_1.jpg) Since Jon Finkel didn't come to this event, Darwin Kastle is now the only player who can claim he has competed in every single Pro Tour. Interestingly, this almost wasn't the case. "I didn't have the money to come, but a friend of mine lent me the money. This is the last one I'm qualified for, so I was pretty worried about it."
+![](https://i.ormos.uk/ff/55/ff558cb7d5c04c57ff4616edb5263da986452a996b01362040dd3e5864f36414.jpg) Since Jon Finkel didn't come to this event, Darwin Kastle is now the only player who can claim he has competed in every single Pro Tour. Interestingly, this almost wasn't the case. "I didn't have the money to come, but a friend of mine lent me the money. This is the last one I'm qualified for, so I was pretty worried about it."
 
 The last time these two played was at Pro Tour Houston. Kastle taunted Kibler a bit, telling the story of how he won one of the games.
 
@@ -94,7 +94,7 @@ Kibler 0 - Kastle 1
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r1fm3_2.jpg)
+![](https://i.ormos.uk/e6/fb/e6fb5f7b2468913c93fb05e3b5391d1f5930b6304d55b48d4bcfbd7527733358.jpg)
 
 Kibler mulliganed down to six, and didn't seem too happy about his next hand. Kastle had Ornithopter and Arcbound Worker, and Kibler missed his second land drop. Skullclamp let the Worker provide some cards and a +1/+1 counter for the Ornithopter, and Kibler found a second land to play a Ravager. Kastle played a third Worker, and Kibler played Chromatic Sphere along with Frogmite. The Ornithopter became 3/5, and Kastle summoned a Ravager of his own. Kibler sacrificed Chromatic Sphere for green mana, and killed it with Oxidize. He was putting up a fight, but with only two mana in play and Kastle's Skullclamp making the game more one-sided with every turn, the result became inevitable; two Disciples of the Vault finished it.
 

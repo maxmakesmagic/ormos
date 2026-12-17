@@ -44,7 +44,7 @@ archive_source:
   sha256: 2eec1173092620ad7db29940061b174218e47a89841f40f2ff3fc8dfd43ea8ef
 render_recovery: []
 ---
-![](http://archive.wizards.com/global/images/sideboard_gpshi03_alexander_picMain_en.jpg)
+![](https://i.ormos.uk/08/c8/08c8a0a0942c79e2c8ec4309f62021a121d0dffc28fd4aee40b8d05eb3765f0b.jpg)
 
 There is nobody who has illustrated as many tournament-significant lands as Rob Alexander. Going all the way back to his masterful takes on the dual lands up to his stunning oil painting for [Flooded Strand](https://web.archive.org/web/20031107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand), Alexander has put his deft brush to some of the most desirable cards in the game's history--and those are just the rares! He has also done beautiful renditions of the basic lands including the new Arena lands to debut later this year.
 
@@ -56,7 +56,7 @@ Alexander was exceedingly gracious with each person and was even doing quick ske
 
 His first creations for **Magic** were his dual lands as well as [Lance](https://web.archive.org/web/20031107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lance), [Web](https://web.archive.org/web/20031107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Web) and [Twiddle](https://web.archive.org/web/20031107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twiddle) for the Alpha edition. While [Twiddle](https://web.archive.org/web/20031107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twiddle) had to wait until New Orleans to get its due--Rob was surprised by how many of those he was asked to sign--the dual lands are among the most significant cards in the game's history. A history that Rob had no inkling would come to pass when he first accepted the assignments from then art director Jesper Meyfors.
 
-![](http://archive.wizards.com/global/images/sideboard_gpshi03_alexander_pic1_en.jpg)
+![](https://i.ormos.uk/d3/6c/d36c6df276f28ed8d993a9d770c6dbc81ac7227e4ef5d5e9d7391bd07d7c2776.jpg)
 
 "I had no clue how big the game would become. I actually turned down Jesper several times. Fortunately he was very persistent!" At the time Rob was pretty new to the field of illustration. He had a few book covers and magazine illustrations to his credit but **Magic** really launched his career and he has become one of the premiere artists in the fantasy gaming field.
 

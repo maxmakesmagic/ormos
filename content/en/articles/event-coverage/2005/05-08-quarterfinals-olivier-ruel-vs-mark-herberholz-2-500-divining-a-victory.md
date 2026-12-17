@@ -53,7 +53,7 @@ render_recovery:
 ---
 Two Pro Tour veterans clashed at center stage in this quarterfinal. American Mark Herberholz is practically a rookie when held in contrast to Olivier Ruel, but he has been a fixture on the Pro Tour scene since making a splash at Grand Prix-Detroit with his first Top 8. He went on to see Pro Tour Sunday action as part of the class of San Diego '03. He is known mostly as a Limited specialist but put in a significant amount of work for this Constructed event with the supersquad. The hard work obviously paid off because this weekend marked the first time he had ever even reached the Saturday portion of play in a Constructed event. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/qf3_1.jpg)*This pair had both played on Sunday before.*
+![](https://i.ormos.uk/f3/32/f332f4fcdb72e475452e9c11888ae2a7441f14eaa1b27a65bd53fd52d25f06ce.jpg)*This pair had both played on Sunday before.*
 
 Mark knew he was the emotional underdog coming into the match. "I was talking to a friend of mine from home last night. He is more of a casual player and when I told him I was playing against a Heartbeat deck he was like, 'Now I want you to lose. A Heartbeat deck with [Sway of the Stars](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars)? I want that deck to win the PT, ' " relayed Herberholz.
 
@@ -73,7 +73,7 @@ Oli fished for more details, "And?"
 
 Mark shrugged again, "It all depends on the draw." 
 
-![Cranial Extraction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Extraction)
+![Cranial Extraction](https://i.ormos.uk/77/b9/77b92f405184fa803f595ea1e329f9e7fa7f15e556eee2383a01543700f32775.jpg)
 
 After about 30 games last night, Herberholz had determined that the match was pretty even and very much about who got to [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) whom first. Olivier felt that the Game 1 match tilted heavily in Mark's favor. 
 
@@ -91,7 +91,7 @@ Olivier kept his opening hand with two lands, [Hero's Demise](https://web.archiv
 
 The players are given each others' decklists the night before, and Mark smiled at his [Sensei's Divining Top](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) that has been referred to as 'indestructible' by Kai Budde this weekend because of its ability to pop on top of a player's deck. "You are holding the [Splinter](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter)?" he asked Ruel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/qf3_ruel.jpg)*Ruel spins his Top, looking for goodies.*
+![](https://i.ormos.uk/44/c8/44c83cfa1dab0590e1e3baa0fbee633a05730a1318f05434a18a958d8d14e82e.jpg)*Ruel spins his Top, looking for goodies.*
 
 Oli was packing maindeck [Splinter](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter) for aggressive White Weenie decks packing Jitte and they were dead cards in this matchup unless he could somehow catch the Top tapped. "Yosei into [Splinter](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter) is nice but I have only seen that happen once."
 
@@ -101,7 +101,7 @@ Oli's land base started unfolding in front of him when he found [Tendo Ice Bridg
 
 Olivier had hit a land pocket in his deck and wanted to keep Mark off of six mana. He flipped up a [Splinter](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter) with the [Sensei's Divining Top](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) and went after Mark's. Mark thought for about half a second and then activated the Top to draw a card.
 
-![Sensei's Divining Top](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
+![Sensei's Divining Top](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)
 
 Mark took a long time formulating his turn. He could afford one more hit from the legend He replayed the Top without hitting land number six, and tapped out to cast [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) naming [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) - ironically, he actually "destroyed" Olivier's Top by catching it on top his library. 
 
@@ -117,7 +117,7 @@ Olivier: "We had a couple of games in playtesting where we [Hero's Demise](https
 
 Mark smiled, "That's living the dream. Usually the games just come down to whomever Extractions the Extraction first, winning."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/qf3_herberholz.jpg)*Herberholz had never been this far in a Constructed PT before.*
+![](https://i.ormos.uk/c8/49/c84919ebecbe9335b394ba4917b6bc5e27d1659a78ce0d1a4c6fe7fd26ca3003.jpg)*Herberholz had never been this far in a Constructed PT before.*
 
 Olivier and Mark kept giving each other updates on the match between Kenji Tsumura and Ryan Cimera one table over. The two players were licking their chops at the prospect of playing Ryan's White Weenie deck in the semifinals. Olivier was practically drooling, "If I lose, I want Kenji to win, but if I am playing in the semis?"
 
@@ -129,7 +129,7 @@ Mark took another card and Olivier flipped up his Top to put a Top in hand to pi
 
 Mark took him to one card and played [Hana Kami](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) - with a [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) awaiting a return engagement from the grumper. [Final *Judgment*](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment) took out the Shortfang and [Hana Kami](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) jumped into the yard. Mark cast [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) and grew himself [Kodama of the North Tree](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree). 
 
-![Kodama of the North Tree](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama+of+the+North+Tree)
+![Kodama of the North Tree](https://i.ormos.uk/48/e5/48e502e6725ccda1d674efe4120a88ac27fdafbeae5e0c4748bf7d43f315ef8c.jpg)
 
 Olivier found another Cranial floating near the top of his deck and used it to remove [Soulless Revival](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival) from the game. Mark was still holding [Eerie Procession](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eerie+Procession), [Final *Judgment*](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment), and now Yosei. 
 
@@ -161,7 +161,7 @@ Mark rolled his eyes at the first seven cards and sent it back. His next six fea
 
 Oli stood pat on his next six and made a [Sakura-Tribe Elder](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) on turn two. Mark had Reach for turn three. Olivier also had a Reach as well as a freshly drawn Top. [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) saw Mark name [Final *Judgment*](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment) this time. He saw a hand with [Forest](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), Reach, Myojin, and one [Final *Judgment*](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment) - perhaps foretold by Olivier's choice of two [Plains](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) with his Reach. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/qf3_ruel2.jpg)*Oli had help from a certain Clouded Mirror.*
+![](https://i.ormos.uk/38/fc/38fc7dc9f9c3438b1bea891c3ffdf53e4cd1a622f19826dc3bd7123f3686db75.jpg)*Oli had help from a certain Clouded Mirror.*
 
 Olivier went for another [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) and put tapped [Plains](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and an [Island](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) into play. Mark played Yosei and Oli came back over the top with [Myojin of Cleansing Fire](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Cleansing+Fire).
 

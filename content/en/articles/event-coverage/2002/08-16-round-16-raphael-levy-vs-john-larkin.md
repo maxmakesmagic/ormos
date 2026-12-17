@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a735.jpg)
+![](https://i.ormos.uk/0b/dc/0bdc42e4a36a29f2313a294051b93f28b933159db9d8430ee31f83b534620bd6.jpg)
 
 Ireland has fallen to second place in the team standings behind the surging Argentinean team, and John Larkin blames Raphael Levy, who fell last round to the top Argentinean, Diego Ostrovich.
 
@@ -70,7 +70,7 @@ He played out a [Werebear](https://web.archive.org/web/20020816000000/https://ga
 Levy: "This was a bad draw."  
  Larkin: "I thought it would be better than *this*."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a739.jpg)
+![](https://i.ormos.uk/41/ef/41ef51fff8eb6bae00be6053c5024157fef748ec544cf8bec665df712581f908.jpg)
 
 With an empty hand and six mana and a Mongoose in play, Levy topdecked an [Upheaval](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval). He cast it, replayed a [Forest](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and dropped the Mongoose. He wasn't even close to threshold. Larkin passed the turn, and Levy played a [Werebear](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear). Larkin recast his [Mesmeric Fiend](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend) and was saddened to see that Levy had drawn a [Breakthrough](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breakthrough) which would be capable of giving him threshold at a moment's notice, so he took that card.
 
@@ -80,7 +80,7 @@ Larkin had a [Coffin Purge](https://web.archive.org/web/20020816000000/https://g
 
 Larkin 1 – Levy 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a737.jpg)
+![](https://i.ormos.uk/64/17/64171dc2cc8db7b9616dd15aada135d37f4f6e9b88d7935a1e16879b20d06591.jpg)
 
 Both players started with 2/1's in the deciding game—Larkin played a [Nantuko Shade](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade) and Levy a [Seton's Scout](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%27s+Scout). Levy's was killed with an Edict, and he replaced it with a [Werebear](https://web.archive.org/web/20020816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear), fully thresholded thanks to a pair of Careful Studies.
 

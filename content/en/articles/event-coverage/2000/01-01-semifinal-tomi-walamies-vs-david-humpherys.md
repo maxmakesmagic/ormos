@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a888.jpg)*Tomi Walamies vs. David Humpherys*
+![](https://i.ormos.uk/f5/33/f533c31fd921c5df82bd963cbec8fdcc3e8605e8cfa20aa219a695d7c56bdce7.jpg)*Tomi Walamies vs. David Humpherys*
 
 Ah, the joys of being on the Masters. Walamies had a sub-optimal performance in the Pro Tour this weekend going 1-4, but he "put up a good fight". Flying to the United States all the way from Finland only to scrub out in the Pro Tour may have been disappointing for Walamies, but the Masters made it all worth it. At the time of his Semifinal match with Humpherys, Walamies was guaranteed to walk away with at least $15,000. Meanwhile, Humpherys is looking to advance to tomorrow's finals, where a win would make him the second player to win a Pro Tour, Grand Prix, and Masters. The only other player to accomplish this so far is Michael Pustilnik.
 
@@ -75,7 +75,7 @@ Both players played lands and said go until Walamies tapped out to play Fact or 
 
 Humpherys untapped, and summoned Psychatog, followed by an Infiltrator. At this point, Walamies had two Skeletal Scrying and one land in his hand, and only one card in his graveyard. Humpherys cast Lobotomy on the following turn, and Walamies responded with Skeletal Scrying for one. This dug him into Gainsay, which was added to the stack. Humpherys now began to consider his options. He decided the Lobotomy was not worth fighting for. Walamies drew and simply said "Go", and Humpherys cast Fact or Fiction on end step. The piles presented were Shadowmage Infiltrator, two islands and Nightscape Familiar, Sulfur Vent. Humpherys took the three card pile.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a889.jpg)*David Humpherys*
+![](https://i.ormos.uk/66/8d/668d652b89f16dbed347d3c2cf2cb50b5b361cb69e4a5026a47e87941ca22203.jpg)*David Humpherys*
 
 A few turns later, Humpherys played another Fact or Fiction, gaining even more card advantage. He untapped and played Duress, but Walamies responded with Skeletal Scrying for two. He then added Recoil to the stack, targeting Psychatog. It resolved, and Humpherys pitched an island. Duress now resolves, and Humpherys saw Walamies' hand, which contained two swamps and Temporal Adept. He replayed the Psychatog, and ended his turn. Humpherys untapped, and contemplated the proper play.
 
@@ -91,7 +91,7 @@ Walamies- 1 Humpherys- 1
 
 Walamies opened up with first turn Duress, revealing Humpherys' hand of Repulse, Shadowmage Infiltrator, Syncopate, and lands. Humpherys was forced to lose the Syncopate. Nightscape Familiar showed up on Walamies' side on turn two and attacked on the following turn. Humpherys brought out Shadowmage Infiltrator, and it was Repulsed on end step. It was replayed a turn later, and countered with Gainsay. Walamies then played another Duress, and saw Humpherys' hand of two Repulse, swamp, Shadowmage Infiltrator and Lobotomy. He forced him to lose a Repulse.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a891.jpg)*Tomi Walamies*
+![](https://i.ormos.uk/b9/5f/b95fbb3a3359f171549d202465e22140d86367dc2209e3a58fffb6180ea7a115.jpg)*Tomi Walamies*
 
 Psychatog came into play on Walamies' side, and was Repulsed on end step. This allowed Humpherys to Lobotomy Psychatog, and it also revealed that Walamies' hand contained nothing but two lands. This gave Humpherys the green light, letting him know that Walamies had no threats or answers in his hand. But would he be able to take advantage of it? He brought out Psychatog a turn later, but Walamies had topdecked a Counterspell. Still, Humpherys had a Shadowmage Infiltrator, which resolved without any problems.
 

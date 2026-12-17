@@ -130,7 +130,7 @@ Here's a situation you'll run into plenty of variations of in Limited.
 
 Your opponent has a 2/2 flier and a 4/4 ground creature. You have a [Murder](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder) you want to cast. Which should you kill off?
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wind+Drake)](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake)
+[![](https://i.ormos.uk/9c/97/9c979765e19c3fdd753b672435a63e90609b24efc78b7840070dfc20a635b84c.jpg)](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rumbling+Baloth)](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Baloth)
 

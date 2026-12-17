@@ -327,7 +327,7 @@ Wafo-Tapa 1, Nassif 0
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptval07/fm1_nassif_wafo-tapa.jpg"><br><i>Two renowned French players meet in Round 1.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7f/31/7f316c2d39cb90afbf8e4a05a034bc7c8b3c27be77a55b22f89e567d1f4ecb3f.jpg"><br><i>Two renowned French players meet in Round 1.</i></td></tr></tbody></table>
 
 Nassif was determined not to be steamrolled by the combo again. Fetchland into Blood Crypt took 3 life from him but enabled a first-turn Duress, revealing Cunning Wish, Cunning Wish, Sakura-Tribe Elder, and Moment’s Peace among lands.
 

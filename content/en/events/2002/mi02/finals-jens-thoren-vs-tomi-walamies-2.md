@@ -85,7 +85,7 @@ Both players kept their opening hands. Walamies led with Patrol Hound, and facin
 
 Walamies was looking at a grip of Opposition, Divine Sacrament, Quiet Speculation and Patrol Hound. He busted out the Opposition, going for the throat. He swung for two and then locked Thoren's blue mana. He responded with Cunning Wish for Ray of Revelation. Decidedly non-optimal.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/finalsstandard1.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/afinalsstandard1.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/2f/67/2f6732a511d7de6d6a89139dfeebbc16670af3c879baa3ac51c157c22dcc0ed2.jpg">&#10;            <img src="https://i.ormos.uk/fb/7b/fb7b6dea765060a3b793c9f0bbc804eca760e3dc84d2b23f30eff184351ada05.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Walamies frowned at his fifth turn. He Speculated for Deep Analysis and two Screeches. He made some birds and passed it back. He tapped some lands, and of course Thoren busted out the Ray. He had two mana left at the end of his turn. Walamies smashed in, and Thoren played Moment's Peace. That freed Walamies to Analyze again.
 
@@ -99,7 +99,7 @@ Walamies 1 - Thoren 0
 
 Walamies started with Tireless Tribe, and then tried a Weathered Wayfarer. Thoren got his Memory Lapse on. Despite being able to Logic for one, thanks to Flooded Strand, Walamies chose to let Thoren have the tempo. Thoren laid Krosan Verge, and they did the same dance again the following turn. Walamies Speculated for Analyses and a Screech.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/finalsstandard2.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/afinalsstandard2.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/42/ec/42ec6c6cf0f69a2347bbab6f632df0732e0b2191e8206280c86c33e9df8fadcb.jpg">&#10;            <img src="https://i.ormos.uk/c6/c7/c6c7d37525c7b4dbe5ac31ad9f3dc1b8d4f081be6873242bb227d15b64d0fa3e.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
  Then Thoren missed his third land drop. Walamies was also tight on land, and forced Deep Analysis past Circular Logic with one of his own. Thoren ripped an island and tapped out for Deep Analysis. Walamies came back with double-Screech action.

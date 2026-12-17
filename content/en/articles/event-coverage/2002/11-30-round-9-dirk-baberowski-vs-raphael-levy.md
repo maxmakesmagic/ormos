@@ -63,7 +63,7 @@ Ahhh, Sligh.
 
 ### Game 2
 
-![Goblin Piledriver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Piledriver)
+![Goblin Piledriver](https://i.ormos.uk/3d/d7/3dd7daa8697cceef7ad8cd53314e19817cc1c8a7c447665ab0f4d423740c45ff.jpg)
 
 Raph got to play first this time giving him some more time to set up his combo. Both players kept their opening seven and Dirk's turn one Fanatic was met with a turn two [Wall of Blossoms](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms). [Goblin Piledriver](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver) joined the little beater the turn after and Raph said go, not playing a spell, telegraphing [Intuition](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition). Dirk attacked for 1 and carefully considered his options, having to watch out for a possible combo kill on turn 4. He played a Seal and a second Piledriver and said go, hoping for the best. The best turned out to be not quite good enough as Raph went off without the Seal causing any trouble.
 

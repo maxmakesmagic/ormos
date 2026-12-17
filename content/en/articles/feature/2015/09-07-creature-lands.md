@@ -77,9 +77,9 @@ Soon, *Magic* will return to Zendikar—home to adventure, treasure hunting, and
 
 [Lavaclaw Reaches](https://web.archive.org/web/20150907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavaclaw+Reaches) is an example of a "creature" land. Creature lands are an incredibly powerful and important category of cards. They're played at the highest level of competition in every format, ranging from Vintage all the way to Standard and Booster Draft. Here are some more examples of creature lands:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s+Factory)](https://web.archive.org/web/20150907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Factory)
+[![](https://i.ormos.uk/02/83/0283b1535c3f80b3e678e02095e0d8b381528ac0ab380e2a72fbebaf3d988d98.jpg)](https://web.archive.org/web/20150907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Factory)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treetop+Village)](https://web.archive.org/web/20150907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)
+[![](https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg)](https://web.archive.org/web/20150907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)](https://web.archive.org/web/20150907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)
 

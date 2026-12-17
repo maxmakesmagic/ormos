@@ -130,7 +130,7 @@ The prominence of Jund and Red-White-Blue at the World Championship has prompted
 
 When I perused the decklists from the World Championship I felt like the players could have taken more risks in deck construction. The composition of the tournament was very much what most people expected. I'm surprised we didn't see more things like [Appetite for Brains](https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Appetite+for+Brains) in Standard or [Chalice of the Void](https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) in Modern. Playing the known best deck may be a solid way to consistently post strong finishes on **Magic Online**, but deck choice is a lot different when you're entering an event with few players, where you have a great deal of knowledge regarding their preferred deck choices. It's like going to an [FNM](https://web.archive.org/web/20140102000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm) where you know all the other players. There might be an awesome new Standard deck that's just unplayable at your local FNM because three people always play its worst matchup. In the same spirit, you can attack small metagames accordingly when you have a great deal of information. For example, in the Standard portion of the World Championship, anyone could have played Junk Rites in Standard and he would have been better positioned to secure 3–0 than anyone else in the room. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Appetite+for+Brains"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Appetite+for+Brains"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chalice+of+the+Void"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Appetite+for+Brains"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Appetite+for+Brains"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void"><img alt="" src="https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -204,7 +204,7 @@ Don't wait around for others to be playing the best new decks. There were a lot 
 
 It's a bad time to be playing a pile of creatures that don't generate card advantage. Brian Kibler showed up to Modern playing an [Æther Vial](https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) deck and quickly found himself without the ability to win a match. Removal in the current Modern format is very good and, when combined with [Snapcaster Mage](https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), you really need to accrue value off the creatures you play if you want to have a chance. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Vial"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Aether+Vial"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapcaster+Mage"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Vial"><img alt="" src="https://i.ormos.uk/3d/17/3d170e9dbfc09d2f74c3120cb1126b125657ca320c0526b0cb7a2f0c116f0a87.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapcaster+Mage"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -218,9 +218,9 @@ It's hard to quantify the awesomeness of Shahar Shenhar's victory. Sure, Shenhar
 
 Happy Anniversary!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_Button01_Static.jpg)](https://web.archive.org/web/20140102000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_RightOfButton01.jpg)
 
@@ -235,7 +235,7 @@ Happy Anniversary!
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Jacob Van Lunen](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_jacobvanlunen.jpg)**Jacob Van Lunen**  
+![Jacob Van Lunen](https://i.ormos.uk/54/9e/549e26b03375f4b842a8bf732cc31692913f4823ba7e6cc3a920b94771479532.jpg)**Jacob Van Lunen**  
 [@JVLTMS](https://twitter.com/JVLTMS)  
 [Email Jacob](https://web.archive.org/web/20140102000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Jacob%20Van%20Lunenamp;amp;headline=%5BIn%20World%27s%20Wake%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20140102000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Jacob%20Van%20Lunen)  

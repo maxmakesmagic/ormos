@@ -48,7 +48,7 @@ Tom Martell is currently ranked 13th in the world on the Top 25 Pro Rankings. Th
 
 The first pack had [Triad of Fates](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triad+of+Fates), but spending a first pick on a two-color card is a risky proposition. [Staunch-Hearted Warrior](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staunch-Hearted+Warrior) and [Observant Alseid](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid) made their way to the front of the pack and Martell eventually settled on [Observant Alseid](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/dr_Martell.jpg)
+![](https://i.ormos.uk/7a/64/7a64927e79b73691721cb10d5522ff818ed9e8971883cc856a8127a3a508b30c.jpg)
 
 Pack 1 Pick 1: [Observant Alseid](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid)
 
@@ -142,6 +142,6 @@ Pack 3 Pick 11: [Aqueous Form](https://web.archive.org/web/20140119000000/https:
 
 Pack 3 Pick 13: [Asphodel Wanderer](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asphodel+Wanderer)
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/dr_Martell2.jpg)
+![](https://i.ormos.uk/94/36/9436601cd163837a2937ff50de5edc1840e590b5d627cf534705c079c4c206ed.jpg)
 
 Tom Martell may have wanted a Blue/White Heroic deck, but he was passed a very strong Black/White deck with some incredibly aggressive draws. Stay tuned for coverage of Grand Prix Sacramento to find out how Martell and his Black/White deck fare against the rest of the Top 8.

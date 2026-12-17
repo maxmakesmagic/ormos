@@ -98,7 +98,7 @@ If the active player declares no attackers, the game passes immediately to the E
 
 After a legal attack is declared, the active player gets priority. If anything triggered on declaring attackers, it goes on the stack here. There are players who still believe that untapping an attacker removes it from combat. This is not the case.
 
-### ![](http://archive.wizards.com/sideboard/images/PTTOK01/866.jpg)
+### ![](https://i.ormos.uk/9f/9c/9f9c4e18a2cb456d5826ede0910da5c9062911ae9246fe49a11b62c8b58d5f42.jpg)
 
 *Even the most seasoned players can be confused by the combat phase.*
 
@@ -116,7 +116,7 @@ A major overhaul from pre–Classic editions of the game, the Combat Damage Step
 
 The first thing that happens is the aforementioned damage going on the stack as a single, indivisible action. The attacking player assigns damage first, then the defending player. If multiple creatures block an attacker, the attacking player assigns the damage to those creatures as she sees fit. Unblocked creatures assign their damage to the defending player.
 
-![](http://archive.wizards.com/sideboard/images/PTTOK01/906.jpg)
+![](https://i.ormos.uk/40/05/4005e2b7ad92b14c33d70bebb39ae0848be2bf9de2d8ce35d893109135436590.jpg)
 
 *Instruct your players to be very clear about their communication during the combat phase.*
 
@@ -150,7 +150,7 @@ Combat damage is only done by creatures as a result of attacking and blocking du
 
 Combat damage doesn't lose its property as combat damage if it's redirected. It did in pre–Classic rules editions.
 
-![](http://archive.wizards.com/sideboard/images/PTCHI00/681.jpg)
+![](https://i.ormos.uk/0f/b1/0fb1ad23564a24c99fc62565afaf91a32e4c1939e250b096a76ca969dac766b9.jpg)
 
 *Rith with Armadillo Cloak is one of the scariest things that will ever be declared as an attacker.*
 

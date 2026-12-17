@@ -90,7 +90,7 @@ So **Magic** was published with no mulligan rule. And as with all early organize
 
 If you had a hand of cards with only non-mana producing lands (we used to make those way back when), it wasn’t mulligan worthy. But if you drew a hand full of non-land mana sources (such as Lotus and Moxes), you did have the option of mulliganing. And once you mulliganed, you could no longer mulligan again that game.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr112b_picMain_en.jpg)  
+![](https://i.ormos.uk/75/7a/757a09d2d0148bfadfb6f1ad14435bb2336d8bae4ac0e85061e3eddfc61ed8b1.jpg)  
 *Maze of Ith says no mulligan for you...*
 
 One of my favorite stories involves a mulligan gone awry. This story happened before I came to Wizards, so a long, long time ago (probably mid 1994). I shuffle and draw a hand of seven cards. I have no land. I mulligan. I draw a new hand. Still no land. But I’m in trouble now as I can’t mulligan a second time. Turn one, I do nothing. Turn two, I do nothing. Turn three, I draw my Black Lotus (yes, this is back in the days when there was only one constructed format). I use my Lotus to play two Birds and an Elf.
@@ -123,7 +123,7 @@ One last thing before we move on. The new mulligan is known as the “Paris” m
 
 There’s one last thing I wanted to talk about before I called this column a wrap. I believe that there is a common misconception that mulligans are some sort of fix for an inherent flaw in the game. I’ve read many bulletin board threads where players talk about how **Magic** would be perfect if only there wasn’t the mana screw. (For those out of the **Magic** slang loop, “mana screw” refers to the condition in the game where a player gets trapped at little or no land and thus cannot do anything.) While I agree that mana screw is annoying, it is the result of one of the most important aspects of the game.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/company/images/richard.jpg"></td>&#10;		</tr><tr><td>Richard Garfield</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/37/b3/37b3fadee1a61a5e150492cd6a861878227c6dc54be3e96df887ecefc97222ed.jpg"></td>&#10;		</tr><tr><td>Richard Garfield</td>&#10;		</tr></tbody></table>
 
 It is my belief that Richard Garfield had three great innovations when he created **Magic**. First was the creation of the trading card game genre. It’s what I call a “seamless” invention in that it seems so natural and obvious, yet no one had thought to do it. Second was the invention of the color wheel. As my regular readers know, I believe the color wheel is fundamental to how the game functions. But there was a third equally important discovery.
 

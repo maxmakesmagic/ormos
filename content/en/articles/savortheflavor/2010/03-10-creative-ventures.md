@@ -85,7 +85,7 @@ It's Adventure Week, and we're going to get to some of the creative ventures you
 
 **Savor the Flavor Scavenger Hunt!**
 
-![](http://wizards.com//mtg/images/daily/stf/stf81_quest.jpg)  
+![](https://i.ormos.uk/ff/b2/ffb26ea307c90a299cadcf15d67337f2acfc1e42c33d60a3f4dc12f5afef1f64.jpg)  
 
 Answer these five questions by braving an expedition through Savor the Flavor articles since the beginning of *Zendikar* previews. The first one to get all the answers right in this week's forum thread gets a signed copy of *Alara Unbroken* (assuming the old ways of snail-mail connectivity can reach where you live). Let the adventure begin!
 
@@ -107,7 +107,7 @@ I've broken down the responses I got in the last week into a few categories. The
 
 Artist and **Magic** fan Tan Zie Aun has some stylin' fan art on his DeviantArt site that you should check out. I'm particularly fond of his Jace.
 
-![](http://wizards.com//mtg/images/daily/stf/stf81_jace.jpg)
+![](https://i.ormos.uk/43/b0/43b03a34230f2f06b4651eba4b84df54e7d82bb108df9b85d83f12c384df3196.jpg)
 
 > Dear Doug Beyer,  
 >  Regarding your article "Magic in the Connected Age":
@@ -129,7 +129,7 @@ Keep it up, Tan!
 
 Onward! Adrian has another Feat of Light, this one a bit more *three-dimensional*.
 
-![](http://wizards.com//mtg/images/daily/stf/stf81_timeKeeper.jpg)
+![](https://i.ormos.uk/34/b3/34b31e5c385ff748be3c813ba3e6bb08b5e45e348c4dc3d4760db8a61a3db11b.jpg)
 
 >   
 >  Dear Doug Beyer,  
@@ -149,7 +149,7 @@ If I had Feats of Light, you know I had to have ...
 
 **Feats of Sound**
 
-![](http://wizards.com//mtg/images/daily/stf/stf81_savage.jpg)  
+![](https://i.ormos.uk/0b/e3/0be36ed751a2f12b5e36bd9ecad1d90fc03f8f08a74f42ed8d0682ed536446a4.jpg)  
 
 Yep, these are feats of creative expression in the audio realm. We begin with a letter from Chewie:
 
@@ -206,7 +206,7 @@ Amazing, right? Thanks DJ Spruke! (Check out [http://spruke.net/](http://spruke.
 
 **Feats of Connectedness**
 
-![](http://wizards.com//mtg/images/daily/stf/stf81_archmageAscension.jpg)  
+![](https://i.ormos.uk/9b/0a/9b0a42236d167068feaa122a31234af2e9ff539e4b3f1c57fb246511088376d3.jpg)  
 
 But it's not just candy for the ears and eyes today. We've also got candy for your prefrontal cortex (mmm, cortex candy) and your digital devices. Got a deck and a phone?
 
@@ -231,7 +231,7 @@ Pay attention in school! And *then* play **Magic** using the invisible space wir
 
 **Feats of Reflection**
 
-![](http://wizards.com//mtg/images/daily/stf/stf81_mirrorOfFate.jpg)  
+![](https://i.ormos.uk/c4/c3/c4c3b2f83ba1be097e4fd538ae1d3ed24676af037d4bf980e1bd8e18d9303414.jpg)  
 
 Lastly are what I call feats of reflection—writing, theorizing, composing. The stringing together of words and arguments in a thoughtful manner. A personal fave.
 
@@ -273,7 +273,7 @@ And here I list only a few of Daniel's examples—he sent many, many more!
 
 Hey Daniel, you sound far from lazy! You've done a ton of work already. You should definitely put together a web page for this somewhere, so others could take your test. I'm certainly interested to see what my results would be.
 
-![](http://wizards.com//mtg/images/daily/stf/stf81_baneslayer.jpg)  
+![](https://i.ormos.uk/dc/f0/dcf0a04aa733bdcb858842242e1b8e0bce31b0579e6f7f271a968a8f9f050a2f.jpg)  
 
 Martin here has a series of blog posts about **Magic** in a context of religious studies. Fascinating stuff.
 
@@ -302,12 +302,12 @@ The next creator's project has an aspect of tantalizing mystery to it. The autho
 
 An amazing project, isn't it? This is exactly what I mean by "**Magic** in the Connected Age." New media mean new artistic expressions. New artistic expressions mean new ways of being part of the worlds of **Magic** and new ways of making its worlds part of you. I urge you to go ahead and check out Rivnix's 140-character adventures on [Twitter](http://twitter.com/Rivnix) (note that you don't need a Twitter account to read it). Remember that Twitter puts the most recent tweets at the top, so read from the bottom!
 
-![](http://wizards.com//mtg/images/daily/stf/stf81_boilerworks.jpg)  
+![](https://i.ormos.uk/f9/f1/f9f1326cb28bf9467922defc0bcb00adac2e510ea5a3b918925e5ec0df8d6c73.jpg)  
 
 The author here goes on to ask what steps to take in order to keep Rivnix's tale consistent with **Magic**'s ongoing storyline. That can be tough, my name-withheld friend, seeing as how we work on it all hush-hush-like and how there's a long time delay between when we're actively working on a setting and when it's released to the public. But I would advise you (and anyone looking to spin tales of **Magic**) to keep on checking the web comics, novels, Planeswalker's Guides, Savor the Flavor, and other sources of storyline—those are all our story venues, so if you can stay abreast of those then you've kept consistent. Truth is, there are plenty of intentional holes left in the quilt of **Magic** story, plenty of gaps made available for you to patch in your own stories. 
 
 There were many more emails, and I'm sorry I couldn't print them all. I encourage you all to continue perpetrating feats of creative expression. Without your imaginative interaction, **Magic** would never have exploded into the phenomenon it's become.
 
-![](http://wizards.com//mtg/images/daily/stf/stf81_thadaAdel.jpg)  
+![](https://i.ormos.uk/da/b1/dab1d9e5abb1524b9163cf7f953cdd90ac9c8825293e1ec6be1c823298c4c8b2.jpg)  
 
 Next week: Three deities worshipped by the Zendikar merfolk. And the out-shouting of the Scavenger Hunt winner!

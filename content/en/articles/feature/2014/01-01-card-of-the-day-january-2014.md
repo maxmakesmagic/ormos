@@ -156,7 +156,7 @@ The [*Born of the Gods* Card Image Gallery](https://web.archive.org/web/20140101
   
  **[Titan's Strength](https://web.archive.org/web/20140101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength)** – *Theros*. In his [second card-by-card story article](/en/articles/makingmagic/2013/10-07-theroses-are-red-and-white-blue-black-and-green-part-2) for *Theros*, Mark Rosewater confirmed that, "yes, the art is a reference to [Sisyphus](http://en.wikipedia.org/wiki/Sisyphus). He was a king who was a bad man forced to suffer in [Tartarus](http://en.wikipedia.org/wiki/Tartarus), the part of the underworld where bad people went to be creatively tortured. Sisyphus's punishment was having to push a giant boulder up a hill only to have it always roll back down as soon as he finished."
 
-![Pact of the Titan](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pact+of+the+Titan)
+![Pact of the Titan](https://i.ormos.uk/90/15/901534411ed8a0a75af0bc4e36bfe1a2c4f7b87e8ff1e04053f017bf4058ae9f.jpg)
 
   
  **[Pact of the Titan](https://web.archive.org/web/20140101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+the+Titan)** – *Future Sight*. The *Time Spiral* block played with the concept of time as it exists both in the Multiverse and within the game itself. One of the ways R&D played with time in *Future Sight* was with [a cycle of five Pacts](https://web.archive.org/web/20140101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&name=+%5Bpact%5D&set=+%5B%22Future+Sight%22%5D) (a series of related cards; in this case, one in each color) that allowed you cast a spell one turn and pay for it (or lose the game!) the next.

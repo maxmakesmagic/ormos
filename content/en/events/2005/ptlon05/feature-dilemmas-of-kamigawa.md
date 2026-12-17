@@ -66,7 +66,7 @@ Despite full block draft being available for about six weeks now, there is still
 
 I had no idea that this was even a question until this weekend, when I was informed that many of the Americans are now favoring the 3/2 ninja over the powerful removal spell. When I talked to Osyp Lebedowicz, he admitted that a week ago he had been favoring the Gang, but then realized that was crazy and reverted to his original line of thought. Eugene Harvey and Mark Herberholz both concurred, as did all of the Europeans I could find: Olivier Ruel, Ruud Warmenhoven, and Jeroen Remie.
 
-![](https://www.wizards.com/sideboard/images/ptlon05/feat5_1.jpg)
+![](https://i.ormos.uk/e7/cb/e7cbea96d8cf1a0ceedbd3889210c866b1aa53eff657ab28b0187b686c778f52.jpg)
 
 Sam Gomersall was the first to stray from the pack a little when he said that if he had a Befoul he would take the ninja, but otherwise he needed the Whisper. Richard Hoaen had a similar response, saying that "90 percent of the time Whisper is correct but in this deck I have right now I should have taken the Gang."
 
@@ -80,7 +80,7 @@ When I asked Tim Aten if he thought the Gang was better, he responded with an in
 
 Elder Pine received a lot of press when *Saviors* first came out, with its powerful ability thinning decks, filling up hands, and winning games across the world. Sam Gomersall, draft specialist, went so far as to say he'd splash a couple into non-green decks, although I'm not sure he was quite serious. In recent days though, Shinen of Life's Roar has been sneaking onto the scene, with a lot of players not quite sure which is the better card anymore.
 
-![](https://www.wizards.com/sideboard/images/ptlon05/feat5_2.jpg)
+![](https://i.ormos.uk/28/40/284033fae07f58726dc8340d91dea41adc110f25f10f36fd708262a90764eaad.jpg)
 
 Osyp, when queried, answered "Shinen obviously, but it was close a week ago." Eugene wasn't quite as sure, responding, "No clue, but right now it's the Shinen, it's won me so many games recently." Jeroen also agreed, as did Sam, who's apparently come around since his set review. Well, he said that it depends on your deck, but that in most cases it's the Shinen that would find its way into his pile.
 

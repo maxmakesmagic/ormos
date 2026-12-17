@@ -82,7 +82,7 @@ render_recovery:
 
 **●赤白ヒバリ(GAPPO)**
 
-![Reveillark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)
+![Reveillark](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)
 
 デッキパワー、安定感ともに、現環境No.1と言っても良いだろう。プロツアー本戦では、2名のプレイヤーを日曜日へと送り込んでいる。
 
@@ -171,7 +171,7 @@ render_recovery:
 
 **●フェアリー**
 
-![Jace Beleren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace+Beleren)
+![Jace Beleren](https://i.ormos.uk/b4/d7/b4d7e866d452c99a769faf1688cdb4865f5c0764fb1e6c54b2f9452ddeee658d.jpg)
 
 一口に「フェアリー」と言っても、いくつか種類がある。もっともスタンダードなのは、《ジェイス・ベレレン/[Jace Beleren](https://web.archive.org/web/20090301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren)》を組み込んでカードアドバンテージを得ながら戦うタイプ。
 
@@ -260,7 +260,7 @@ render_recovery:
 
 **●白単キスキン**
 
-![Glorious Anthem](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glorious+Anthem)
+![Glorious Anthem](https://i.ormos.uk/fb/39/fb394def9800f8b3ae93c19dfec95fe39b2d259024743f865ea852ae9b5af78e.jpg)
 
 上位人気、特に赤白を標的にしたのが、惜しくも最終戦で破れ、プレーオフ進出を逃した**中村 肇**（東京）が組み上げて調整を施した白単キスキンである。地元大会である「PWC」で好感触を得ていたところ、**中島 主税**（神奈川）、**北山 雅也**（神奈川）、**小室 修**（東京）らにそのレシピを提供するに至り、さらに磨きをかけてプロツアーへと持ち込んできた。
 
@@ -343,7 +343,7 @@ render_recovery:
 
 **●白（+赤）キスキン**
 
-![Mogg Fanatic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Fanatic)
+![Mogg Fanatic](https://i.ormos.uk/9d/b7/9db77fe89f00b9dc6c57401ee9f5968665cad7e9442ff63a42f32e3a8028e163.jpg)
 
 赤白ヒバリに向かわず、あえてキスキンで構築し、サイドボードから赤のカードをスプラッシュする戦術を取り入れたのが、白（+赤）キスキンだ。
 
@@ -427,7 +427,7 @@ render_recovery:
 
 **●黒緑ビートダウン（エルフ）**
 
-![Imperious Perfect](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imperious+Perfect)
+![Imperious Perfect](https://i.ormos.uk/90/91/909140b4304066f2edb9e37502b260621d7e677eaf0ff996079446ce50c76587.jpg)
 
 結果的に、スタンダードの勝ち組となったのは黒緑だった。プロツアー自体は、日曜日に黒緑エルフは勝ち上がっていないのだが、絶対数から考えるとかなりのパフォーマンスである。
 
@@ -512,7 +512,7 @@ render_recovery:
 
 **●スワン**
 
-![Swans of Bryn Argoll](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swans+of+Bryn+Argoll)
+![Swans of Bryn Argoll](https://i.ormos.uk/3a/06/3a06f01ef8ef1c08ad617d97bf7acc5f2758a1e94004ac918dfc1898a53d4bb2.jpg)
 
 プロツアーが近づくにつれて、関東ではメタゲームに大きな動きがあった。毎週末行われる草の根大会で、**三田村 和弥**（千葉）、**中村 修平**（大阪）、**渡辺 雄也**（神奈川）といったプロツアー京都の本戦参加者が調整のために次々とスワンを持ち込み、好成績を残していったのだ。
 

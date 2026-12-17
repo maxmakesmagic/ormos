@@ -181,7 +181,7 @@ To make assembling this combo even possible, I decided to take advantage of [Dia
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic+Lantern)](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Lantern)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Extraplanar+Lens)](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extraplanar+Lens)
+[![](https://i.ormos.uk/75/de/75de9b732ad406b28f92707e5ec42567170cc6c2b554cc3bed3f96adc8332a23.jpg)](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extraplanar+Lens)
 
   
  Now that that's all out of the way, let's take a tour through this giant Rube Goldberg machine of a combo.
@@ -284,7 +284,7 @@ Cracklin' cast [Gauntlet of Power](https://web.archive.org/web/20130624000000/ht
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gauntlet+of+Power)](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Power)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)
+[![](https://i.ormos.uk/08/8d/088d5b345d9733384d8a905759a5ccb37ad5c482ac122eec38e7a1c010bac470.jpg)](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)
 
 Razin' cast [Xenograft](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenograft) naming Saproling, and Cracklin' cast [Demonic Tutor](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor) for [Diabolic Revelation](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Revelation), then cast the [Revelation](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation) for ten, played a [Spellbook](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellbook), and passed the turn. Razin' cast [Tunnel Ignus](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tunnel+Ignus), then played [Realm Razer](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Realm+Razer) to deal a few million damage.
 

@@ -187,7 +187,7 @@ render_recovery:
   - Laquatus's Champion
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptosa02/a885.jpg)
+![](https://i.ormos.uk/a1/ba/a1ba33157a147f64f29531b422b2e96d6832d27d140df0fd01cdcbe87a11e4c1.jpg)
 
 　昨年、PT東京において赤緑ステロでベスト８を果たしているLucas。対しては最早説明要らず、既にMasters決勝への切符も入手済みとノリまくっている石田。初日を3-1で折り返すのはどちらとなろうのだろうか。
 
@@ -275,7 +275,7 @@ render_recovery:
 
 　ならば、今度は犬と労働者だ。そんなライフ４の Lucas に対して石田がついに本腰を入れて動いた。既に堂々巡りは二枚使用されている。
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a890.jpg)　《ラクァタスのチャンピオン/Laquatus's Champion(TO)》！  
+![](https://i.ormos.uk/93/6f/936f4ff52c7bf722f121fe0f1592110e47700f5b0983478f53991a281e6de42a.jpg)　《ラクァタスのチャンピオン/Laquatus's Champion(TO)》！  
  　でもやっぱり堂々巡り！
 
 　やりよる。素晴らしき引きを見せる Lucas、そのまま攻撃を行い、今度はワームトークンを場に。何事も無ければ、石田に残されたターン数は僅か２。

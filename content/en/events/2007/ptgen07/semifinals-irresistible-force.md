@@ -86,7 +86,7 @@ render_recovery:
   - Yavimaya Dryad
   occurrences: 68
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/sF_Kenji_Hron.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Hron and Kenji Tsumura trade blows.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ec/09/ec099cc4fecf536ecd71766f05385f381a58e9b017901410deb46e1e07c41cb6.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Hron and Kenji Tsumura trade blows.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Mike Hron was playing first for the opener of this Semifinal, playing off a six-card hand from a mulligan. He ended up with just lands for his first two turns, while Kenji Tsumura had turn-two Magus of the Library on the draw, a play that threatens to start drawing a free card every turn for zero mana and just happens to line up exactly right with going second. However, Hron had a Midnight Charm to break up that plan, dodging what likely could have been a game-deciding card had it been given even a few turns to start firing.
 
@@ -111,7 +111,7 @@ The American muttered at the quick turn the end of the game had taken and shook 
 
 Thinking long and hard and even scrunching his nose a bit, Hron eventually decided to throw back the opening seven for this one as well, letting out a bit of a frustrated sigh as he sent the cards back to his deck. Drawing up the next six, he immediately shook his head and went back into the think tank. Back in went the six, and at last Hron had a hand he could stick with, down to just five cards on the play. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/sF_Hron.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hron keeps his cool after a frustrating first game.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/54/41/54416265716a51f7b490fee0b0b09f8f039288ac06913d38dbcfb7cc37c8c1bd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hron keeps his cool after a frustrating first game.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Despite the double mulligan, Hron put together a nice little beatdown with Essence Warden followed by a Darkheart Sliver. He didn't have a third land, but he was able to use a Chromatic Star to suspend a Corpulent Corpse for later. Kenji went for an Orcish Cannonade on the Sliver, not having played anything himself to this point. Rightly assuming that cards were important than life for now, Hron sacrificed the Sliver to gain 3 life, denying Kenji his extra card off the removal in the process. 
 
@@ -129,7 +129,7 @@ Hron 1, Tsumura 1
 
 This time it was Kenji's turn to be on the play with a mulligan, though he was able to keep his hand at six. Hron had the luxury of keeping all seven cards for the first time in the match. Like the previous game Kenji didn't have creatures for the early turns, while Hron led with Greenseeker, a suspended Search for Tomorrow, and a Thallid Germinator. Kenji led his own team off with a suspended Nantuko Shaman, while a Darkheart Sliver joined Hron's team. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/sF_Kenji.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e1/59/e15900b73b678ad14d608a601233172876eecc8fd2faf4ba2692fe266396da82.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Drawing two cards this turn thanks to the Shaman, Kenji sent the creature into the red zone. It traded with the Sliver, and the life totals went to Kenji 16, Hron 23. Kenji added Radha, Heir to Keld. Passing the turn to Hron, Hron first used the end of Kenji's turn to Greenseeker out a land. Discarding a Corpulent Corpse he could actually play in the process drew a quick glance from Kenji, and though it was a quick exchange, I swear Hron had a little smile when he saw Kenji's reaction. 
 
@@ -149,7 +149,7 @@ Next was Search for Tomorrow and Essence Warden for Hron while Kenji paid off th
 
 Trying to get something going, Kenji went for a suspended Nantuko Shaman then took 3 from the Scarwood Treefolk. Adding a Giant Dustwasp to his side, then using Grapeshot on the Sliver and Warden, Kenji was starting to look pretty solid despite the 11-27 life deficit. In came the tree, which was gang blocked, resulting in the wasp and tree trading.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/sF_Hron_Kenji3.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hron and Tsumura close in on the end.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/32/4f/324f26a3bcce5b3f1c5c86171032893523de111db66a7a063fcec10ff1fb9138.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hron and Tsumura close in on the end.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 And, in a devastating move, that put just enough creatures into the graveyard to allow Pit Keeper to yank the dreaded Spectral Force back from the land of the dead, with enough mana left over to cast it. Given how incredibly difficult the monstrous fatty had been in the past for Kenji's deck, having to deal with it a second time was surely going to be a tall order to say the least. Kenji did what he could, summoning a Herd Gnarr, but Hron had the Tromp the Domains as well. Everything came in, and when the smoke had cleared it was Spectral Force on one side of the table to Herd Gnarr on the other, with Kenji down to just 2 life. 
 

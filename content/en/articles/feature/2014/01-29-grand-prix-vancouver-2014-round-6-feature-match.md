@@ -68,7 +68,7 @@ Ravitz's first play was a [Supreme Verdict](https://web.archive.org/web/20140129
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/R6_Ravitz.jpg)
+![](https://i.ormos.uk/db/31/db31af427c75ee937aacdebac995f121c091839b013df19ff8de428691954cb7.jpg)
 
   
 *Josh Ravitz* 
@@ -100,7 +100,7 @@ Ravitz had [Detention Sphere](https://web.archive.org/web/20140129000000/https:/
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/R6_Shenhar.jpg)
+![](https://i.ormos.uk/5b/1b/5b1bb8f556d3d30d40363b2bdea36c3501e54ff4fdfb3a3bf2b2fa5020d7113a.jpg)
 
   
 *Shahar Shenhar* 

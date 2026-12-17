@@ -148,7 +148,7 @@ For those of you who might not be aware, I love doubling things. Love, love, lov
 
 Anyway, during the last *Ravnica* block, I made what I consider to be my *Mona Lisa* of doubling cards:
 
-![Doubling Season](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubling+Season)
+![Doubling Season](https://i.ormos.uk/39/cc/39cca2638332fd2a719fb948c9ac8a42f0266046eeebb822628a6057f6cf736e.jpg)
 
   
 

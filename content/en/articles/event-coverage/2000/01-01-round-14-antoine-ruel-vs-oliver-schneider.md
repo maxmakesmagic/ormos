@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a901.jpg)*Antoine Ruel vs. Oliver Schneider*
+![](https://i.ormos.uk/08/b2/08b22c2299173a549c857b86064c34561c23fe1881e358fe524303123f9972e5.jpg)*Antoine Ruel vs. Oliver Schneider*
 
 Antoine was, unusually, sporting a two-color deck which is relatively rare in this format (black-red) whilst Ollie was running a three color bear deck (blue-red-white).
 
@@ -69,7 +69,7 @@ Antoine won game 1.
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a900.jpg)*Oliver Schneider*
+![](https://i.ormos.uk/30/71/307150c59d3366335e20d820e9431c7f4571bd180a8343c3ff5e507b24b48aa7.jpg)*Oliver Schneider*
 
 Again Ollie elected to play first and made a Lashknife Barrier on turn 3, followed by a Galina's Knight on turn 4. Ruel, also slightly behind on plays, made a turn 4 Phyrexian Rager.
 
@@ -81,7 +81,7 @@ Ollie 1 Antoine 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a899.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/7c/4f/7c4f6e24b18f1ba24b478925d8d51c6baf9680917a33ddd6839bc87185537d67.jpg)*Antoine Ruel*
 
 With both players wishing each other good luck they began the third game with Antoine making the first play - a turn 2 Addle naming 'white': this revealed a Meddling Mage, 2 Goblin Legionnaires and a Rage. He took the Mage.
 

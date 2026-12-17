@@ -73,7 +73,7 @@ Rubin had the Verge to start the second game, and followed up with a pair of isl
 
 "That's good beats. It resolves." – Ben Rubin
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a919.jpg)
+![](https://i.ormos.uk/69/ca/69ca9da7a0d09783a78835f76a445697dcb006262a8a07c40fc758c597384121.jpg)
 
 He Verged, then untapped and dropped the Wake, five cards still in his hand. Freneau played a Grotto, and peeked at four cards with his Specter. They were [Memory Lapse](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse) and three lands. He took the Lapse. Rubin untapped and played a pair of [Merfolk Looter](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter)s, removing all mystery. Freneau stole a forest and played [Graveborn Muse](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse).
 

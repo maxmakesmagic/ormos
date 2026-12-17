@@ -212,7 +212,7 @@ Round 16, Take Two: One More Round
 
 Thankfully, these guys were playing the same decks as the other two, and so I got to pick up just where we had left off with Carvalho aiming a Molten Rain at Ishida's Oboro, Palace in the Clouds, and having it countered by a Force Spike. Things were looking better for Ishida, as he Spell Snared a Goblin Legionnaire, Counterspelled another, and was only facing a Grim Lavamancer in the Red Zone instead of the Legendary Hound of Harassment. Carvalho was managing his resources, choosing to swing with the Lavamancer while he fattened up his graveyard to bring a pair of Barbarian Rings online. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/R16_Carvalho_Ishida.jpg"><br><i>Paulo Corvalho shows Itaru Ishida how far the mighty Dr. Teeth's stock has fallen.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/12/f4/12f4db98573940c8d1bea484af6fce58ee0034714d1005c16176b2299ed70382.jpg"><br><i>Paulo Corvalho shows Itaru Ishida how far the mighty Dr. Teeth's stock has fallen.</i></td></tr></tbody></table>
 
 Ishida cleared the way for a Psychatog with a Duress, nabbing one of two Lightning Helixes and seeing no sign of the dreaded Sudden Shock. But Duress failed to account for the top of the deck, and Carvalho proceeded to rip the Split Second off the top and send the 'Tog packing never the less. Ishida could only chuckle as he followed his Psychatog up with another, giving Carvalho cause to frown. Having already thrown a Firebolt here and a Lightning Helix there, Carvalho was left doing the math to see if he could take down the last 9 points Ishida was clinging to before the Psychatog could Go Large. 
 
@@ -222,7 +222,7 @@ Carvalho 1 - 0 Ishida
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/R16_Carvalho.jpg"><br><i>Was… _this_ your card?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/bf/43/bf43ebc61d38a3866b3b71fd21927e1695fa678e3fd66f87ccd2424389eb3932.jpg"><br><i>Was… _this_ your card?</i></td></tr></tbody></table>
 
 Carvalho lead with a tapped Sacred Foundry and baited Ishida with an Isamaru the following turn. Ishida Counterspelled the Hound, only to have Carvalho use the opening to sneak out a Pithing Needle on Psychatog. Ishida tried to stabilize with a Bottle Gnomes, but Carvalho made recovery difficult with a couple of Paladin *en*-Vecs. A Duress revealed two Sudden Shocks, which, combined with the Paladins, meant that Ishida could he in danger of not even being able to snack on his Gnomes when needed. Carvalho has relentless with his Paladins, while Ishida's deck offered little in the way of answers as no Meloku sprang forth to protect him. Ishida drew his card and shook his head before shaking his opponent's hand. "Top 8?" he asked. "One more round!" Carvahlo replied, the Top 8 almost within his reach.
 

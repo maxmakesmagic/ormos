@@ -104,7 +104,7 @@ Nivmagus Elemental was a tricky card [to preview](/en/articles/from-the-lab/2012
 
 ![Nivmagus Elemental](https://i.ormos.uk/25/8f/258fcfd35b5df5d9eba6601a5ff1a348555e13878161cc49a6cae12af3300651.jpg)
 
-![Pact of the Titan](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pact+of+the+Titan)
+![Pact of the Titan](https://i.ormos.uk/90/15/901534411ed8a0a75af0bc4e36bfe1a2c4f7b87e8ff1e04053f017bf4058ae9f.jpg)
 
 Robert Richey sent in a fun-looking decklist that's chock full of interactions. Running seven Pacts allows Robert to throw in other cards that like Pacts, like [Djinn Illuminatus](https://web.archive.org/web/20120924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djinn+Illuminatus) (hmm... infinite 4/4 Giants... with a [Fervor](https://web.archive.org/web/20120924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fervor) for the win), [Hive Mind](https://web.archive.org/web/20120924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind) (often an instantly lethal companion to a Pact), and [Sundial of the Infinite](https://web.archive.org/web/20120924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundial+of+the+Infinite) (a quirky method of dodging a Pact). He also gets crazy points for running singleton weirdos [Eye of the Storm](https://web.archive.org/web/20120924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm) and [Galvanoth](https://web.archive.org/web/20120924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanoth).
 
@@ -301,7 +301,7 @@ Today's last deck begins with Chromatic Lantern. The artifact can light up your 
 
 ![Chromatic Lantern](https://i.ormos.uk/fa/30/fa307f9df72891e7d8a624325dc1d4c10748d722402ad02c5709c4f09f5f356a.jpg)
 
-![Door to Nothingness](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Door+to+Nothingness)
+![Door to Nothingness](https://i.ormos.uk/8c/e4/8ce442f53ea1faebf6ff4ed9406853943aeb2c857c43180eb386b55b85862ed1.jpg)
 
 [Dawntreader Elk](https://web.archive.org/web/20120924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawntreader+Elk), Borderline Ranger, and Gatecreeper Vine can all accelerate your land base while acting as occasional chump blockers. With twenty-four [Forest](https://web.archive.org/web/20120924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s, [Lost in the Woods](https://web.archive.org/web/20120924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+the+Woods) can be effective and [Terrifying Presence](https://web.archive.org/web/20120924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terrifying+Presence) supplements your defense. [Tree of Redemption](https://web.archive.org/web/20120924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tree+of+Redemption) holds off bigger threats, and [Acidic Slime](https://web.archive.org/web/20120924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) can solve problems. Inching to ten mana is the real challenge, but in case the Door plan fails, you can always beat opponents with Worldspine Wurm!
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 805ce4c585592872484a4584969772597904419518a4f406425db5f7ed984d25
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a793.jpg)*Lo Moro*ここは 2 日目のセカンドドラフト第 2 卓目の試合。
+![](https://i.ormos.uk/93/5c/935c4c2c8f39f9c5af35c9a82cd1c829d59a2e4fe2daa902be7ee7d16a605ff1.jpg)*Lo Moro*ここは 2 日目のセカンドドラフト第 2 卓目の試合。
 
 Sideboard Writer でもあり GP の優勝経験を持つ Seck と、イタリアの Moro 。この卓で 2 勝を上げるとベスト 8 という二人の重要な戦いが始まる。
 
@@ -72,7 +72,7 @@ Sideboard Writer でもあり GP の優勝経験を持つ Seck と、イタリ�
 
 　だが、この乱暴に行こう大作戦は、今の Seck には非常に効果的な作戦となった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a792.jpg)*Seck*　なんと Seck は 2 ターン目に出した《スカークの教練教官/[Skirk Drill Sergeant](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Drill+Sergeant)》以外スペルを持たない手札であった。
+![](https://i.ormos.uk/0e/54/0e5412599851da267d2e46c714ce9fb764ee6d76079b3051171489b789bbf8a0.jpg)*Seck*　なんと Seck は 2 ターン目に出した《スカークの教練教官/[Skirk Drill Sergeant](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Drill+Sergeant)》以外スペルを持たない手札であった。
 
 　《スカークの教練教官》は変異との相打ちに使えたが、あまりに大きい《腐れざる喧嘩屋》には無抵抗に殴られつづけるしかない状態にあり、ライフが 0 になったとき、手札にまだ数枚土地を抱えていたのだった。
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 727111352ccc7c4671d893ee265d3dc2d973a23bf48c20ade337991213d1229a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/day1.jpg)
+![](https://i.ormos.uk/05/9f/059fb13ba8c5b52ccf245b64954eaf5aa5d207b2b25d35a25e404a761fc57a91.jpg)
 
 Four undefeated players after day 1. Four undefeated decks after day 1. The 958 contestants that started the day are now 128, and sitting at the peak of the mountain is none other than former U.S. National champion and New Jersey native, Eugene Harvey. Eugene piloted the standard Vial Affinity deck to an unblemished record on the day. 
 

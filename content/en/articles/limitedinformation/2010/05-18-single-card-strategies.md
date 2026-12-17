@@ -83,7 +83,7 @@ render_recovery:
 ---
 A friend of mine recently did his first ever *Rise of the Eldrazi* Draft on **MagicOnline**, he had drafted a pretty solid white-black deck with a lot of good creatures and some great removal spells. If his opponents' decks came out slow, or stumbled even a little bit, he would be more than ready to take over the game with his abundant supply of removal spells and big creatures. His first round opponent played a turn two [Kiln Fiend](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) on the play. My friend cast a [Knight of Cliffhaven](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Cliffhaven) and passed the turn looking at a hand with [Cadaver Imp](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaver+Imp), [Bala Ged Scorpion](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bala+Ged+Scorpion), [Consuming Vapors](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Vapors), [Corpsehatch](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpsehatch) and a couple of lands. He was feeling pretty good about his chances ...
 
-![](http://wizards.com//mtg/images/daily/li/li91_kilnSplash.jpg)  
+![](https://i.ormos.uk/50/fe/50fef9a974fe01a31ec7196b4d8beb0dedb2dcdd25c9f3204a1bdbe4626e5730.jpg)  
 
 Until his opponent untapped, cast two [Distortion Strike](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distortion+Strike)s and killed my friend before he got to take his 4th turn.
 
@@ -91,7 +91,7 @@ If that [Kiln Fiend](https://web.archive.org/web/20100518000000/https://gatherer
 
 But nope, it was a [Kiln Fiend](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend), and he was dead before his 4th turn.
 
-![](http://wizards.com//mtg/images/daily/li/li91_3Cards1.jpg)  
+![](https://i.ormos.uk/e2/5b/e25b77fe11f5bed15e8f9770d2360064d1d102516f54303632e6706aeb1ac973.jpg)  
 
 Many strategies revolve around a single card. The more copies of that card you get, the better and more consistent your deck will be. If you don't get any copies of your deck's signature card, then you are going to be in a world of hurt, especially if you drafted assuming you would get them. Even if you only get one, or two copies of that key card, you might find yourself struggling to get by as many of your games will see you draw complementary card after complementary card but without the deck's linchpin, or many copies of its linchpin, it just won't matter. 
 
@@ -113,7 +113,7 @@ Going all in
 
 Please note that having these cards alone isn't an indicator of success or the quality of your deck, however without a bunch of [Tome Scour](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tome+Scour)s, or at least a [Dampen Thought](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) and an [Eerie Procession](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eerie+Procession), you simply won't be able to mill out your opponents. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dampen+Thought"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eerie+Procession"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Eerie+Procession"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought"><img alt="" src="https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eerie+Procession"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Eerie+Procession"></a></div></div></td></tr></tbody></table>
 
 Rather than simply win if you get several copies of a key card, you will often need to completely build your deck around that specific card to make the card any good.
 
@@ -121,19 +121,19 @@ If you're trying to deck your opponents with [Dampen Thought](https://web.archiv
 
 But if you take all those Arcane spells in anticipation of getting a [Dampen Thought](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought), and the [Dampen Thought](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) never comes, then you are going to find yourself scrambling to put together a deck that's even remotely playable.
 
-![](http://wizards.com//mtg/images/daily/li/li91_1Fiend.jpg)  
+![](https://i.ormos.uk/aa/11/aa111bae74002190d44a5996a6e04dc14588c98096fa08ea31b3f93867d40c3d.jpg)  
 
 [Kiln Fiend](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) is another prime example of a single card that you can build your decks around, but if you don't get enough copies of it you can end up with some very schizophrenic draws. If you grab two [Kiln Fiend](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend)s in the first pack, and then draft assuming that you will get more ... but you don't end up with any more, then your deck could be pretty awkward. 
 
-![](http://wizards.com//mtg/images/daily/li/li91_2Fiend.jpg)  
+![](https://i.ormos.uk/0c/bf/0cbf10bc38cc0f1b8b8a8e7976426cfbd0580ca84ef98acbd90faf9a9f21df42.jpg)  
 
 If you pick up 3-4 copies of [Kiln Fiend](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend), you can put together an amazing [Kiln Fiend](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) deck that can close out games really fast.
 
-![](http://wizards.com//mtg/images/daily/li/li91_3Fiend.jpg)  
+![](https://i.ormos.uk/ef/30/ef3087698fdbf34bf1fb7e9bf0d8325b5d9b1333d0e9f4cd54a5dcb9158a4688.jpg)  
 
 If you only end up with 1-2 [Kiln Fiend](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend)s, they still might be good if you have a good amount of removal/rebound spells. However, if you didn't take the time or have the opportunity to pick up the right set of complementary cards, then you might find yourself needing to leave your instant and sorcery-loving 1/2s in the sideboard.
 
-![](http://wizards.com//mtg/images/daily/li/li91_4Fiend.jpg)  
+![](https://i.ormos.uk/0f/37/0f372f9fd92bf4c88ac13f48ac919ae4ec7df5495fb7807be5ec90b4931b496e.jpg)  
 
 Obviously, the safest way to draft a [Kiln Fiend](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) deck, or a [Dampen Thought](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) deck is to wait and see if the right pieces fall into your lap. If so, then you can pounce on it and put together a pretty cool deck. If they don't, no big deal, you didn't waste too many, if any, relevant picks.
 
@@ -155,7 +155,7 @@ Playing It Safe(r)
 
 Some key cards act as enablers for a deck that would otherwise have trouble functioning. For example, [Harrow](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow) helps an *Invasion* or *Zendikar* block five-color deck get the mana it needs to cast its spells. Without any [Harrow](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow)s, that five-color deck would still be able to function properly (sometimes), but it's clear that drawing even a single copy of the green mana-fixer would make a huge impact on any game that the five-color deck is involved in.
 
-![](http://wizards.com//mtg/images/daily/li/li91_cross1.jpg)  
+![](https://i.ormos.uk/f8/9a/f89a0c2969713a88e81b6af07295c6a867e4cff8b0179638af54828ffebfbded.jpg)  
 
 Similarly, [Venerated Teacher](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerated+Teacher) does wonders for a level up deck. It's true that [Venerated Teacher](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerated+Teacher) is by no means necessary component for a level up deck to have a good draw as there are still plenty of other ways to get a good start and even a good finish without the ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg) enabler. However, a level up deck's good draws become significantly better with [Venerated Teacher](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerated+Teacher), and there are many mediocre draws that actually become quite good once you've drawn the ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg) enabler. 
 
@@ -177,10 +177,10 @@ Another, admittedly less sensational, enabler example is [Overgrown Battlement](
 
 Even without any other defenders, [Overgrown Battlement](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement) is a solid card that you might want to grab on its own merit. However, each subsequent [Overgrown Battlement](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement) that you see gets significantly more valuable. Heck, if you had a dozen copies of [Overgrown Battlement](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement) in your deck, you would be able to play 15 lands and still cast [Emrakul, the Aeons Torn](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) like it's nothing.
 
-![](http://wizards.com//mtg/images/daily/li/li91_lotsOfWalls.jpg)  
+![](https://i.ormos.uk/82/b0/82b0366c4803c0c90080a8e886a597975e5e91b5e26cf797014f69b969169200.jpg)  
 
 One fortunate upside that [Overgrown Battlement](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement) has over many other linchpin cards is that it is still quite good even if you don't get the right set of complementary cards to go around it. Sure, it's at its best when you build your deck around it, but even if you don't it'll still be quite good for you.
 
 So while you might not feel inclined to take [Overgrown Battlement](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement) as early as you would take, say a [Venerated Teacher](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerated+Teacher), it will rarely, if ever, be a dead pick for you. And if your draft ends up being very defender heavy, those [Overgrown Battlement](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement)s might just be your ticket to the top of the mana curve.
 
-[![](http://archive.wizards.com/mtg/images/daily/features/GameDay_ROE-Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100518000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)
+[![](https://i.ormos.uk/55/42/5542f7913e06798b484716ef2c1b6239cdf5b0dc5d23ed54cebe944e5980ada2.jpg)](https://web.archive.org/web/20100518000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)

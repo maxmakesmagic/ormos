@@ -274,7 +274,7 @@ render_recovery:
   - Dimir Guildmage
   occurrences: 401
 ---
-![](http://www.wizards.com/mtg/images/daily/events/gpgot13/trophy_shot.jpg) 
+![](https://i.ormos.uk/b9/ac/b9ac2dc76976f0db0acee66f0f41125ef592981ca2be0524e964968adb10d298.jpg) 
 
   
 
@@ -313,7 +313,7 @@ Of course, further exploration will be done right next week at Grand Prix Housto
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td><div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpgot">Tweets about #gpgot</a></div><div><a href="http://twitter.com/#search?q=%23gpgot"><img alt="Join the Conversation" src="http://luna/mtg/images/widgets/twitter/footer.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td><div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpgot">Tweets about #gpgot</a></div><div><a href="http://twitter.com/#search?q=%23gpgot"><img alt="Join the Conversation" src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -330,7 +330,7 @@ Of course, further exploration will be done right next week at Grand Prix Housto
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpgot13/t8_vandervegt.jpg)
+ ![](https://i.ormos.uk/dc/70/dc70e4225fe56b0d4851100b817aaa22aa0af28a8fb84ec67bf12cd034fe23c0.jpg)
 
 ### Jan van der Vegt
 
@@ -355,7 +355,7 @@ Of course, further exploration will be done right next week at Grand Prix Housto
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpgot13/t8_christensen.jpg)
+ ![](https://i.ormos.uk/39/e7/39e7331d6acc41c313058e43d380608aa91ab01a288eeb01c70b8943078f5c79.jpg)
 
 ### Oscar Christensen
 
@@ -380,7 +380,7 @@ Of course, further exploration will be done right next week at Grand Prix Housto
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpgot13/t8_severin.jpg)
+ ![](https://i.ormos.uk/b9/77/b977a1db235d6748ccbbe86b1dc52501fd8a653930aaa5d0d838f434558d7b8d.jpg)
 
 ### Thoralf Severin
 
@@ -405,7 +405,7 @@ Of course, further exploration will be done right next week at Grand Prix Housto
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpgot13/t8_dictus.jpg)
+ ![](https://i.ormos.uk/38/f4/38f4ceb66664a22b66ec3b9cbeb411048b992f045d8084584b0aeed0522439a2.jpg)
 
 ### Mark Dictus
 
@@ -430,7 +430,7 @@ Of course, further exploration will be done right next week at Grand Prix Housto
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpgot13/t8_varhimo.jpg)
+ ![](https://i.ormos.uk/81/a5/81a5c5266deda446af9db9a9454603366bb4252195d39c1427a4ec054091f304.jpg)
 
 ### Antti Varhimo
 
@@ -455,7 +455,7 @@ Of course, further exploration will be done right next week at Grand Prix Housto
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpgot13/t8_gajewski.jpg)
+ ![](https://i.ormos.uk/cf/c4/cfc47cdb0993dd9114f950a2c0a2964402d284425ff4b481c5fb4e9ebc7d34e7.jpg)
 
 ### Michal Gajewski
 
@@ -480,7 +480,7 @@ Of course, further exploration will be done right next week at Grand Prix Housto
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpgot13/t8_toernros.jpg)
+ ![](https://i.ormos.uk/cc/68/cc6891cfca1b7c69c03ff1d0a59810fe57005686c713107a642ab99ac9d1b40b.jpg)
 
 ### Mats Törnros
 
@@ -505,7 +505,7 @@ Of course, further exploration will be done right next week at Grand Prix Housto
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpgot13/t8_steinborn.jpg)
+ ![](https://i.ormos.uk/fb/c5/fbc55822d08f7fe2fa695c09956eac859e1cf6782990fc8da4e8265c79917b75.jpg)
 
 ### Robin Steinborn
 
@@ -1009,7 +1009,7 @@ Just after he had won his win-and-in match for this Grand Prix's Top 8, I had th
 
 "I usually try to draft a *Return to Ravnica* guild. By about pick five or six of the *Dragon's Maze* pack, one often gets very clear signals what guild is open," explained Jan. "Most people seem to prefer the *Gatecrash* guilds for the two-color approach, because then you can cut the guild you want to draft, sending signals rather than receiving them. But there are so many ways how that can go wrong: Maybe the person to your left picked up two good Gruul cards early and will stick to it no matter what, or will even switch into your guild at the beginning of the second booster, because that's still kind of early enough, or a three-color drafter will throw a wrench into things." 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpgot13/blog_draftvegt.jpg)  
+![](https://i.ormos.uk/11/98/11987657067ba1485b817f981bcff5512cf59c042dff1b086712954e56a9ef36.jpg)  
  *Jan van der Vegt* 
 
   
@@ -1065,7 +1065,7 @@ So Gruul hadn't really worked out as well as Mark had hoped. But Golgari was cle
 
 At the conclusion of the draft, Mark had cards all over the place. Would he be able to run Zhur-Taa Druid, Lotleth Troll, and Firemane Avenger in his deck? 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpgot13/Mark-Dictus-building.jpg)  
+![](https://i.ormos.uk/8e/c2/8ec236a22bfbb2a0e576aec13a3635b8fd8cf96986499348198ca6fde64ee942.jpg)  
  *Mark Dictus building his deck.* 
 
   
@@ -1153,7 +1153,7 @@ Mark took all the time available to him to figure out how to piece together his 
 
 The picture below described the draft seating, the direction in which the *Dragon's Maze* and *Return to Ravnica* packs were passed, and the colors that all players drafted. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpgot13/Top-8-draft-colors.jpg) 
+![](https://i.ormos.uk/19/75/1975bcb77a90e31ef687f1398d59f6a2afcad7c238b25e40e590bb2ab8c42e97.jpg) 
 
   
 
@@ -1172,28 +1172,28 @@ Clearly, red was overdrafted: All players except for one dabbled in red. Blue an
     *by Tobi Henke*
   
 
-![](http://www.wizards.com/mtg/images/daily/events/gpgot13/qf_1.jpg)  
+![](https://i.ormos.uk/18/17/18171b566c982b1e25bed72d20070c0e71d080ad5a34b6951b41d53338870764.jpg)  
  *Antti Varhimo 1-2 Robin Steinborn* 
 
   
 
 The match between Antti Varhimo and Robin Steinborn, was the first to finish, and to no one's surprise, as this pairing pitted Varhimo's straight Boros deck against Steinborn's Boros/Rakdos hybrid. In the first game, Steinborn curved out with Bomber Corps, Hellhole Flailer unleashed, Court Street Denizen, and Viashino Firstblade. Varhimo never had a chance. In the second, Steinborn mulliganed to three cards, evening the score. And in the third game, Steinborn accelerated into Maze Rusher with the help of Crypt Ghast and had sufficient detaining capabilities, in Azorius Arrester and Lyev Decree to carry the advantage to victory. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpgot13/qf_2.jpg)  
+![](https://i.ormos.uk/0d/d5/0dd519a0f407b28479ba73cd1adf013b1278d61cc5baea04b43c153707d58c75.jpg)  
  *Jan van der Vegt 0-2 Oscar Christensen* 
 
   
 
 Meanwhile, Oscar Christensen's blue-black-red deck had succesfully deployed Mirko Vosk, Fluxcharger, Mindeye Drake, and Isperia's Skywatch to even keep Jan van der Vegt's army of Bird tokens from attacking. Nothing moved on the board, except for Christensen's Lobber Crew, slowly whittling away at van der Vegt's life total. Christensen then ended the game by activating the first ability of his Duskmantle Guildmage and hitting van der Vegt with Breaking & Entering. For the second game, van der Vegt had a sweet start of Sindic of Tithes, Centaur Healer, and Bronzeback Moa but lost the Syndic to Devour Flesh, then couldn't get past Woodlot Crawler, and soon lost to Mirko Vosk. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpgot13/qf_3.jpg)  
+![](https://i.ormos.uk/e0/50/e0502eeb8bbf3dd2b2bd5b11c56eea0a171b8b28ca1225a10cc45358747847e3.jpg)  
  *Mark Dictus 0-2 Thoralf Severin* 
 
   
 
 In the third quarterfinal, Thoralf Severin and his blue-green-red deck beat Mark Dictus and his Golgari deck (splashing Boros) 2-0. In one game, Dictus didn't have an answer for Severin's Ghor-Clan Rampager until it was way too late; in the other he mulliganed down to five cards, while Severin opened strong on Shambleshark, Deathcult Rogue, and Ghor-Clan Rampager. Dictus fought back valiantly with Korozda Guildmage and Lotleth Troll, but Severin's Chorus of Might decided the damage race in his favor. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpgot13/qf_4.jpg)  
+![](https://i.ormos.uk/7d/7b/7d7bf43a91d3752d2b15769015ac6d2235baa7c337cfa5d3438f11f1aeb481d4.jpg)  
  *Michal Gajewski 1-2 Mats Törnros* 
 
   
@@ -1217,7 +1217,7 @@ Well, that didn't take long. Mats Tornros and his blazingly fast Rakdos deck def
 
 In game 1, Törnros' had Shadow Alley Denizen, Gore-House Chainwalker, Gutter Skulk, and Wight of Precinct Six over the course of his first four turns: an impressive amount of pressure. Severin never had the opportunity to muster a defense. When Törnros found his fourth land and Carnage Gladiator came down, it was over.  
 
-![](http://www.wizards.com/mtg/images/daily/events/gpgot13/sf_Severin-Tornros.jpg)  
+![](https://i.ormos.uk/06/45/0645f41b9bc2772f520ab295b6b151419b26044b785906a2b6bb6ef0dd6b1031.jpg)  
  *Thoralf Severin (left) vs Mats Tornros (right)* 
 
   
@@ -1241,7 +1241,7 @@ This one took a bit longer, but Oscar Christensen's high-impact spells defeated 
 
 In game 1, Christensen had the defender team of Murmuring Phantasm and Lobber Crew to stave off Steinborn's early attacks. Christensen's plan of winning the game with Mirko Vosk, Mind Drinker seemed to be thwarted by Steinborn's Launch Party, but it immediately entered the battlefield again due to Breaking & Entering. Steinborn didn't have a removal spell for the second incarnation, and was quickly milled to death. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpgot13/sf_Christensen-Steinborn.jpg)  
+![](https://i.ormos.uk/d8/29/d82975ce4908d9ffc5fffb6ab3cd1cba516c14c04c3d5a05ee17b8102a6d5298.jpg)  
  *Oscar Christensen (left) vs Robin Steinborn (right)* 
 
   
@@ -1267,7 +1267,7 @@ But it was no easy path that led to this triumph. At the beginning of the match 
 
 "How many have you got?" Christensen asked in disbelief when faced with two Carnage Gladiators on the fifth turn of the first game. Törnros just smiled. "At least two," Törnros answered, with a third copy still somewhere in his deck. Meanwhile, Christensen had missed his fourth land drop, and when he made it, he was still missing blue mana. He never stood a chance. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpgot13/f_toernros.jpg)  
+![](https://i.ormos.uk/d9/14/d914d0888cb3ac95d176be43158dd35ac4ac419d3fc974404ddab3f4207503da.jpg)  
  *Mats Törnros* 
 
   
@@ -1282,7 +1282,7 @@ Of course, two Carnage Gladiators on the opposing side didn't just sit there. Tr
 
 And again Törnros attcked with all of his creatures. Even though Christensen cumpblocked both Gladiators, their triggers along with Gateway Shade and Wight of Precinct Six dealt a whopping 8 damage, half of Christensen's life total at this point. He wouldn't survive one more attack. Luckily, he didn't have to. His Explosive Impact put Törnros at 2 and Mindeye Drake finished the job just in time. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpgot13/f_christensen.jpg)  
+![](https://i.ormos.uk/d7/3c/d73c63da744f2888b4de504c26403322a0bb8dba653a07a13638c4ae63335dc8.jpg)  
  *Oscar Christensen* 
 
   

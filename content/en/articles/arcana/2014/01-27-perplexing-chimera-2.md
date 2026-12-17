@@ -98,7 +98,7 @@ The question is: *What is* a chimera? According to Homer's *Iliad*, the chimera 
 
 What do these critters have in common? They all have four legs? Wings? A conglomeration of mismatched parts? This whole thing is just so perplexing! Maybe that's why the *Born of the Gods* contribution to the Chimera subtype is.... 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/QI9zl86WxJ_EN.jpg) 
+![](https://i.ormos.uk/28/ad/28ad277558ef3dfdd3ec689fa22779aefe7d7aa506ed9d1bee54f1fe77554709.jpg) 
 
   
 

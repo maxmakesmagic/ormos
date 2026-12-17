@@ -53,7 +53,7 @@ render_recovery:
 ---
 I previously talked with Team Godzilla about how the metagame had shifted since New Orleans, and how to get ahead of the wave so this time I sat down with the members of Team Your Move Games. It's fascinating to see how different teams can view a metagame the same way, but take drastically different approaches to combating it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/136KastleHump.jpg)
+![](https://i.ormos.uk/98/0c/980cc3989642438270d920e1372db7e654a8bfa06acfded16b44d6bf117b34f6.jpg)
 
 The general consensus seem to be that Trix warps the metagame away from beatdown decks, at least among the more experienced players, or forces it to change approaches radically. Sligh's tactic of ignoring an opponent and forcing them to react is just incapable of handling Illusion's 20 point life swing, particularly when combined with the massive card drawing available to it. 
 
@@ -143,7 +143,7 @@ Dave Humpherys took a flexible approach, designed to use the best single card dr
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/138ellis.jpg)
+![](https://i.ormos.uk/c1/11/c111e976f86f84761b27ea65192b1ca46337f084f22785befea0495d371f060a.jpg)
 
 While Dave seemed to feel the format was fairly well balanced, with nothing really needing banning, he, like most of the YMG crew, had moved away from their wildly successful Benzo build, feeling the presence of Phyrexian Furnace had changed the format too much for it to be successful. 
 
@@ -377,7 +377,7 @@ Darwin Kastle and Rob Dougherty picked up where Benzo left off. They feel that t
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/137dough.jpg)
+![](https://i.ormos.uk/f5/eb/f5eb4cdd277a8122a70b979cf72937620dd869ea8e12d23d8ad6b1ced2a9bf59.jpg)
 
 This deck has gained so much popularity that a number of other YMG players, including honorary Alaskan expansion member Sheldon Menery, are running it. Will this break through the field like Benzo, giving us another YMG dominated day 2? Time will tell. 
 

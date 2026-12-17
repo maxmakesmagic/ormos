@@ -74,7 +74,7 @@ Finally, here's a refresher on last week's challenge question:
 
 *Going back to our original blocking scenario from two weeks ago, Opie has decided to attack with all of his creatures this time, not even choosing to leave the Llanowar Elves back. What is the highest life total Ben can be at for this to still be a good attack? (Neither player has any cards in hand. Opie is still at 18 life.)*
 
-![](http://archive.wizards.com/global/images/mtgcom_academy_7_pic1_en.jpg)
+![](https://i.ormos.uk/bc/36/bc36db60fa9b30ee351ae64d33d4a49d154d63421ebaff8f78808961ead92e7e.jpg)
 
 The correct answer here is 1. This attack is completely miserable for Opie, since he will be sacrificing his board position and nearly all his guys in a frantic effort to get through one or two attackers. With no cards in hand, Opie can't even bluff a trick, so he better be able to kill Ben with this attack or he's throwing away his chance at winning the game. This is a good illustration of where being too aggressive can just lose you the game. If Opie just keeps his creatures back and makes good blocks, he still has a good chance of winning this game. However, by attacking with undersized creatures and no tricks in hand, he cedes all of the advantage to Ben, and should expect to get wrecked for it.
 
@@ -86,7 +86,7 @@ If you read last week's article, you should have a good idea of the guidelines a
 
 ### Scenario 1:
 
-![](http://archive.wizards.com/magic/images/academy/8_attack1.jpg)
+![](https://i.ormos.uk/c1/a7/c1a778f90c7dacbce397a7df0234a4d996fbfb3181957605c404e8f49fcbc3b8.jpg)
 
 It's China1999's turn - what's the right play?
 
@@ -96,7 +96,7 @@ It's China1999's turn - what's the right play?
 
 ### Scenario 2:
 
-![](http://archive.wizards.com/magic/images/academy/8_attack2.jpg)
+![](https://i.ormos.uk/ac/21/ac21b0d0f4a8837d5672f1adb58292d724be62f4be11ea380ea95cbd9a28daba.jpg)
 
 This time it's my attack on turn 5. As you can see, China has added a Weathered Wayfarer to the board, while I've put a twin Wind Drake into play. It's my attack - what's the right play?
 
@@ -108,7 +108,7 @@ This time it's my attack on turn 5. As you can see, China has added a Weathered 
 
 ### Scenario 3:
 
-![](http://archive.wizards.com/magic/images/academy/8_attack10.jpg)
+![](https://i.ormos.uk/38/0d/380dd3926ddb1d9e792ac71b163360628dcfbcf76329958cc42acf477aeecbea.jpg)
 
 New game, same deck, same opponent. As you can see, this time my hand is stocked with gas. It's China1999's attack, with both of his Anaba Shamans ready to attack, and my Kavu Climber holding the fort. What's the right play for China?
 
@@ -120,7 +120,7 @@ New game, same deck, same opponent. As you can see, this time my hand is stocked
 
 ### Scenario 4:
 
-![](http://archive.wizards.com/magic/images/academy/8_attacky2.jpg)
+![](https://i.ormos.uk/41/ab/41ab5ca4632ad9a9146045fb3ed226074545a2270cd323643a85bda0cbc45280.jpg)
 
 It's my turn, and this time I'm facing an aggressive Black/Red deck with my own very saucy Black/Blue number (which you can tell by looking at the cards I have in hand). My opponent, however, has gotten off to a hot start with Unholy Strength plus Flowstone Crusher, while my guys are considerably more scruffy (though to be fair, we're each at 12 life, so scruffy in this case is alright). It's my attack - looking at the life totals and what's on the board, what's the right play?
 
@@ -132,7 +132,7 @@ It's my turn, and this time I'm facing an aggressive Black/Red deck with my own 
 
 ### Scenario 5:
 
-![](http://archive.wizards.com/magic/images/academy/8_attacky3.jpg)
+![](https://i.ormos.uk/eb/03/eb0363d3f082c6260bdca8f203deac2f9675fc41dfff75f9bf7e61b6b381d12c.jpg)
 
 This last one is the most complicated of the bunch in terms of actions to be taken, though the decision of whether or not to attack is relatively obvious. In this match, I faced an opponent with the same colors as I had, but in game 2 he put out a second turn Millstone followed by a fourth turn Mindslicer. This put me in a position of needing to attack quickly before he decked me with the Millstone (which can be ugly when your decks are only 40 cards), but not at the expense of my entire hand. I finally built up an army (trying to empty my hand as much as possible), and then needed to figure out the right sequence of plays to make to maximize my hand and the damage I could do. What's the right set of plays to make?
 

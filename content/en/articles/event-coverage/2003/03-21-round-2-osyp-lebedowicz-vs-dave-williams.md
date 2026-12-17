@@ -60,7 +60,7 @@ Dave played another Sledder and attacked for with his lonely Piledriver bringing
 
 Osyp played another slide and continued with his plan of keeping the Goon away during turn. When Dave added a [Clickslither](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clickslither) to his board, Osyp had to start cycling during Dave's turn to not le the Insect through. Osyp played [Jareth](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jareth)—the ultimate blocker—and passed the turn back with two white open to protect it from [Threaten](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a966.jpg)
+![](https://i.ormos.uk/f4/80/f48017d9d83d709a97a84b2964e03b8f72ee162d0b6e8e7f92d66ea47801bdb1.jpg)
 
 Dave played a second Goon and attacked with Goon and [Clickslither](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clickslither). While Osyp was making his decisions about which monster to block the piece of paper with his name on it fell onto the play area. Dave: "Bad sign...what does that mean?" Osyp finally decided to block the Goon and Dave sac'd it before damage to deal 5 to his opponent—dropping him to 3. Dave: "What a draw this game... I was all happy that it started out good for me too. Did you draw the [Rorix](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix) too? All the members of team legend?" All Osyp could do was a face-up [Daru Sanctifier](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Sanctifier) destined to block a Goon. 
 
@@ -85,7 +85,7 @@ Gary Wise sauntered by and asked why Dave and Osyp always seem to play each othe
 
 Dave led off with another Sledder and played Taskmaster and Prospector on turn two. While Osyp debated his turn two play Dave chided him, "Rift... go. After 30 minutes of thinking...c'mon!" Instead Osyp cycled a Gempalm to kill the Sledder.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a965.jpg)
+![](https://i.ormos.uk/c5/33/c533beca99f6389c7f842d1614ec50cd35fa237473582c39af19516b6c5aff0a.jpg)
 
 Dave swung in for three on the next turn pumping his Taskmaster. Osyp [Starstorm](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm)ed for 1 after Dave pumped his Taskmaster twice on the next turn. He missed his fourth land drop but played a [Lightning Rift](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift), which drew a [Naturalize](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) from Dave. Dave also played a Taskmaster but Osyp had another Rift and killed it with a cycled Blessing.
 

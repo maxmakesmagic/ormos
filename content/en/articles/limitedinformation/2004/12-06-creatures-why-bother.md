@@ -178,7 +178,7 @@ At GP Paris this weekend Quentin Martin was the benefactor of this development a
 
   
 
-![Dampen Thought](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dampen+Thought)
+![Dampen Thought](https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg)
 
 Yes, that's right, **zero** creatures.
 
@@ -188,7 +188,7 @@ Quite simply, all this deck does is stall, draw cards, and mill your opponent. O
 
 Winning via decking your opponent (they lose when they try to draw a card but have no cards left in their library) used to be a frequent kill method in the Standard environment. Indeed, the act of putting your opponent's cards into their graveyard from their library is called ‘Milling' from the card that originally started it all back in *Antiquities*, the "Stone Doughnut": 
 
-![Millstone](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Millstone)
+![Millstone](https://i.ormos.uk/17/20/1720a3f7005968c890b719c795ed625ee91dc5ab7fc06652f0c5f79911d594aa.jpg)
 
 The way the deck wins is simply by splicing [Dampen Thought](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) onto the other Arcane spells multiple times until your opponent runs out of library. This might sound difficult but with a 40 card deck you'll usually only have to play [Dampen Thought](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) 6-7 times. A 7 card hand, followed by 7-9 turns of **Magic** takes care of 14-16 cards in the library so you just need to mill for 24-26 or so. Sometimes this can be even less if your opponent casts [Kodama's Reach](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), [Counsel of the Soratami](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counsel+of+the+Soratami) or something similar. 
 
@@ -214,7 +214,7 @@ If you open [Dampen Thought](https://web.archive.org/web/20041206000000/https://
 
 If you do see the [Dampen Thought](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) in the first few packs though you're good to go. It's worth paying attention to your early picks and noting the cards you might want to pick up when the pack comes back around to you. I've hate-drafted a second pick [Distress](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress) on one occasion simply because I knew the [Peer Through Depths](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peer+Through+Depths) that I really wanted would come back 'round as a ninth pick. 
 
-![Peer Through Depths](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peer+Through+Depths)
+![Peer Through Depths](https://i.ormos.uk/68/75/6875f9018c8dc27a625e82949f217e0516c299548dc27e7770a44a324266da75.jpg)
 
 Other articles around the net have claimed you have to have at least two, and preferably three Dampen Thoughts to make this work, but that just isn't the case. If you only get one [Dampen Thought](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) then there are several other things you can draft to make the deck work. Most obvious is [Eerie Procession](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eerie+Procession)s which you can use to fetch your [Dampen Thought](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought). The second thing is a [Glacial Ray](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray) as this card more than any of the others will allow you to take out opposing creatures and buy a lot of time to search for your [Dampen Thought](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought). If you're playing against a black-red deck you might find that the [Glacial Ray](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray) is able to kill every creature they play! [Peer Through Depths](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peer+Through+Depths) is a very efficient search card for this deck and if you don't have multiple Dampens you just play a lot of Peers instead. If you can cast two Peers in the first three turns of the game you will have seen half your deck and so have about a 50/50 chance of finding a lone [Dampen Thought](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) already. I'm not suggesting that running a single [Dampen Thought](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) is a good idea but if you draft the deck and can't find a second copy then you have to have alternatives.
 

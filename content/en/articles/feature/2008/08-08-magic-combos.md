@@ -71,7 +71,7 @@ Any creature that can block an attacking [Prized Unicorn](https://web.archive.or
 
 [Goblin Artillery](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Artillery) deals 2 damage to anyone or anything—as long as you don't mind taking 3 damage yourself. With a [Lifelink](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifelink) enchanting [Goblin Artillery](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Artillery), however, you'll gain a total of 2 life instead! 
 
-![Howl of the Night Pack](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Howl+of+the+Night+Pack)![Overrun](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overrun)
+![Howl of the Night Pack](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Howl+of+the+Night+Pack)![Overrun](https://i.ormos.uk/8e/c8/8ec83d49de1aafb982ae43db9a5046c13881f7405abc65ee9cc85727965c7f11.jpg)
 
 ### [Howl of the Night Pack](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howl+of+the+Night+Pack) + [Overrun](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) 
 
@@ -99,7 +99,7 @@ Any creature that can block an attacking [Prized Unicorn](https://web.archive.or
 
 ### [Deus of Calamity](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deus+of+Calamity) and [Runes of the Deus](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runes+of+the+Deus)
 
-![Runes of the Deus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Runes+of+the+Deus)![Deus of Calamity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deus+of+Calamity)
+![Runes of the Deus](https://i.ormos.uk/1e/32/1e32e889604245da5bfe64c46b955aeaeb26cdddb824979de83f781284087983.jpg)![Deus of Calamity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deus+of+Calamity)
 
 This combo is so awesome that the cards' names hint at the combo! When [Deus of Calamity](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deus+of+Calamity) hits for 6 damage you can destroy one of your opponent's lands. With [Runes of the Deus](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runes+of+the+Deus) giving it double strike, you can be hitting for 16 and destroying two lands every turn.
 

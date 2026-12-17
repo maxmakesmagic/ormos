@@ -78,7 +78,7 @@ render_recovery:
   - Vitality Charm
   occurrences: 27
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a921.jpg)
+![](https://i.ormos.uk/78/df/78dfe2da06d24f8cecbd21fccd1496d016a318a2910609cce23f906d2027accd.jpg)
 
 William "Baby Huey" Jensen has made Top 8 in the last two Pro Tours, and is looking to make it a three-peat this week. The only player to accomplish three Pro Tour Top 8s in a row so far is Scott Johns. Jensen has long been considered one of the best players in America, and lately he's putting up finishes to prove that he is indeed among the elite. So far he's deviated from his plan, and came into this Feature Match a disappointing 1-2. Nassif is in the same boat. He's had a pretty good weekend so far, advancing to the finals of the Masters. He's already guaranteed to leave Yokohama with a great deal of money, but would like to collect a second paycheck in the Pro Tour. Only one of these two can make that happen.
 
@@ -86,7 +86,7 @@ William "Baby Huey" Jensen has made Top 8 in the last two Pro Tours, and is look
 
 Nassif started with Goblin Sledder, while Jensen played Riptide Biologist, followed by Mistform Wall. Wirewood Herald showed up, and Jensen took full control of the game, playing Lavamancer's Skill on the wall, and a Sparksmith. 
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a920.jpg) Chain of Plasma killed the Sparksmith, but Jensen was already far ahead with two morphs, the Skilled Wall and a Biologist to Nassif's empty board. Spitting Gourna provided some defense, and blocked a morph; with the help of the wall, it was a trade. Disruptive Pitmage countered Goblin Machinist, and Nassif conceded.
+![](https://i.ormos.uk/79/21/79219b4c8c617d79e0609a1c05f13a709b6fb733058c565ee75f2b91586c83f1.jpg) Chain of Plasma killed the Sparksmith, but Jensen was already far ahead with two morphs, the Skilled Wall and a Biologist to Nassif's empty board. Spitting Gourna provided some defense, and blocked a morph; with the help of the wall, it was a trade. Disruptive Pitmage countered Goblin Machinist, and Nassif conceded.
 
 ### Game 2
 
@@ -94,7 +94,7 @@ Jensen had a second turn Biologist and third turn morph creature, while Nassif p
 
 However, Nassif was not out. He killed Sparksmith with Chain of Plasma, and Crested Craghorn dealt with the Mistform Wall. He had to cycle two off-color cards, showing that his deck was a bit less than optimal. Goblin Machinist gave him a potentially deadly creature with all the lands he had out, so Jensen simply played Primoc Escapee and ended his turn, 
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a925.jpg)
+![](https://i.ormos.uk/39/07/3907f31141d044cb679e4683dc760356df995e25bc867cb75f8e82d69e6e57a1.jpg)
 
 Nassif- "Are the cards in your hand good?"
 

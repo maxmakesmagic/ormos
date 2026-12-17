@@ -137,7 +137,7 @@ render_recovery:
   - Words of Wisdom
   occurrences: 119
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a900.jpg)
+![](https://i.ormos.uk/69/a6/69a6ab63d7dfd279e99fe6bea2459eeba2edf173afdb7956d682a4346e2d5080.jpg)
 
 They were sitting right next to each other on the draft and now they get to play against each other. Former European Champion, and Team Masters' winner, Noah Boeken, one of the members of the ABU team faces of against one of the friendliest and nicest players in the Pro Tour.
 
@@ -158,7 +158,7 @@ By then Boeken had already protected his Imp with a Ghostly Wings and dropped Am
 
 The Dutch untapped and again sent his crew in crushing Mikey down to a precarious two life points before playing Aven Windreader. With the game winding down Pustilnik went for the throat sending everyone in.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a901.jpg)
+![](https://i.ormos.uk/89/38/8938bf3700e5366bcbc9595d32c83f60ae14520e8ffe9f70a68e9938d4e1590a.jpg)
 
 Laquatus and Windreader stepped in the way to stop the what seemed like the fatal blow but Pustilnik had the Rites of Initiation and enough extra cards to put the first game away.
 
@@ -174,7 +174,7 @@ Still the flood was now under control. The Aven stopped Mikey's midget army and 
 
 The Edict resolved for a second time and suddenly Pustilnik was hard pressed to keep ahead of the Dutch in the damage race. A Predict stole Pustilnik's Mountain right of the top much to Boeken's joy.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a903.jpg)Noah: "You needed the Mountain, Right?"  
+![](https://i.ormos.uk/d5/4e/d54e9e9f8d47f906c3dd9d960fa85d4a0a51e070bf5e57758fea408f3b1950b1.jpg)Noah: "You needed the Mountain, Right?"  
  Mikey: "Right. Damn you."
 
 Still the American drew a second one, right of the top.

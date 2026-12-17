@@ -85,7 +85,7 @@ render_recovery:
 ---
 Lenny and Dan are two of the Old-school icons of Sydney and Australian Magic. Both players made top 8 in the first ever Australian Grand Prix in Melbourne in 1998. Lenny also represented Australia at Worlds in the 1990s and made the finals of GP Brisbane in 2001. Dan has been one of the most consistent players on the local scene, regularly featuring in the top-16 players at Australian National Championships.
 
-![](http://www.wizards.com/sideboard/images/gpsyd03/919.jpg)
+![](https://i.ormos.uk/9e/ab/9eab29fd88b4890c2855d1869487d549a888723341714d364e2e07dbb143e8af.jpg)
 
 Dan's playing a Blue Green Fatty deck with plenty of mana acceleration and many large creatures including 2 Myr Enforcer, Fangren Hunter, Goblin Dirigible and Plated Slagwurm. 
 
@@ -109,7 +109,7 @@ Lenny wins game one, a 10 minute affair in which shuffling and mulligans took lo
 
 Dan elected to play and kept his hand. Lenny was decidedly happy with his hand and let everyone know about it.
 
-![](http://www.wizards.com/sideboard/images/gpsyd03/918.jpg)
+![](https://i.ormos.uk/fc/d4/fcd40eae537f34cda9e5028758b80275286ef8186f67fffa067b864a3dabdb3a.jpg)
 
 Dan led with an artifact land, Lenny with a plains and a Boneplitter. Dan's second turn Silver Myr was the sole body on the table after turn 2 and on turn 3, Dan equipped it with a newly cast Memory Mask and attacked for 1, drawing 2 cards and discarding an island.
 
@@ -137,7 +137,7 @@ Lenny elects to draw and both players keep their hands.
 
 Both players start with equipment, lenny with the 'Splitter and Dan with the Greaves, but Lenny has the artifact Squire and starts the beats with a 'Split up Omega Myr. Dan turns the 'Splitter to dust and Lenny makes a Tel-Jilad Chosen.
 
-![](http://www.wizards.com/sideboard/images/gpsyd03/907.jpg)
+![](https://i.ormos.uk/b1/0b/b10b0b9e05e6e43e108ebbcf32ab9ba71d87f03193654a74c52cb11fff3bc57a.jpg)
 
 Lenny continued to attack and drop more creatures including an Exile and Yotian "the wannabe Serra" Soldier, whilst Dan was only able to respond with land.
 

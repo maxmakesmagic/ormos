@@ -91,7 +91,7 @@ render_recovery: []
 
 Remember when I first posted vague playtest cards in [an article last month](https://web.archive.org/web/20040507000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af6)? Wasn’t that great? One of them, you may recall, was called simply “HAT.”
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af13_hat.jpg)
+![](https://i.ormos.uk/a0/9b/a09b103f6aca9d90a1e0a5f92a6b2617f9cae0ce55a84693017537c91de03a4c.jpg)
 
 Several of you speculated on the boards as to what it could be. “It’s equipment…. DUH!!” you said, or, “It’s obviously Helm of Kaldra” (like we’d ever make a card called *that*). My favorite comment was, “It’s probably a remake of [Jester’s Sombrero](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=9739), but less Mexican.” At least it would have been my favorite, had anyone actually posted that. What’s wrong with you people?
 
@@ -101,7 +101,7 @@ So there we were--the *Fifth Dawn* design team, swappin’ yarns and designing c
 
 “4. Unabashedly single color powerhouses like [Gauntlet of Might](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Might).”
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gauntlet%20of%20Might)](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet%20of%20Might)
+[![](https://i.ormos.uk/33/ac/33ac6082c4a9cd80f96e3be363e05407f638f747304a692901ce774637fe643b.jpg)](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet%20of%20Might)
 
 I agreed. Those kinds of cards can be cool if done right. And they were certainly underrepresented in *Mirrodin*; there were three, and I didn’t like two of them. ([Nightmare Lash](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Lash) felt fine, but I found [Proteus Staff](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proteus+Staff) and [Leonin Sun Standard](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Sun+Standard) to be a little jarring. I guess it was the mana symbols in the text box, taunting me that I couldn’t activate their abilities unless I was playing the right colors. For some reason [Nightmare Lash](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Lash) and its ilk, like [Gauntlet of Might](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Might), don’t bother me because they’re a little more subtle, and the door is open for shenanigans with [Mind Bend](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Bend) or other such cards. But with stuff like [Leonin Sun Standard](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Sun+Standard), it’s basically white mana or bust. Obviously other people liked them, and that’s fine by me. I am but one man. I guess I‘d feel a little safer speaking my mind if those cards were from, like, six years ago, because chances are that whoever designed them will be at my desk in the morning, tapping me on the shoulder…)
 
@@ -125,7 +125,7 @@ I’m glad I didn’t submit that one to the team--my design career would have b
 
 [Singing Tree](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Singing+Tree)! I got to work on an update of that old gem, but then I remembered a similar card, *Legends*’ [Horn of Deafening](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horn+of+Deafening). Hmmm… Apparently *Magic* designers of old were just as clever and creative as I am. So no artifact [Singing Tree](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Singing+Tree) for me. And this paragraph is a bunch of made-up junk.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af13_oldman.jpg)
+![](https://i.ormos.uk/37/47/374712e60689e74d0f5a7b240515d831c8c27140f5e606e41a4ff0fad465c052.jpg)
 
 But seriously, folks… One long forgotten beauty that I have never had the pleasure of summoning is *Arabian Nights*’ [Old Man of the Sea](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Old+Man+of+the+Sea). Scalable creature theft? Sign me up! But I don’t want any of this “summoning sickness” nonsense that the Old Man suffers from… I want to steal stuff right away! And I don’t want to have to play [Ashnod's Battle Gear](https://web.archive.org/web/20040507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Battle+Gear) or whatever people used back in the ‘70’s to pump up Old Man’s power; I want my lands to do it for me! So I made…
 
@@ -143,7 +143,7 @@ As we playtested the card in both limited and constructed formats, it was met wi
 
 Even though the card was complained about up and down for months, lead developer Brian Schneider and the rest of his team were surprisingly lenient with it. They kept the cost and ability text the same and simply added a reasonable activation cost. It ended up getting a real name--Vedalken Shackles--and it looks like this:
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af13_vshackles.jpg)
+![](https://i.ormos.uk/60/5a/605a1be77884cc01c75ae676380c356d4f0fa3b88b0b6ae7176e42457f5be6ba.jpg)
 
 ### It Doesn’t Go in Ravager Affinity, Goblin Bidding, or TwelvePost, So How Good Can It Be? :/
 

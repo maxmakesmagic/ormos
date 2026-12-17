@@ -107,7 +107,7 @@ Players are not just picking cards from the newly released *Dark Ascension*, but
 
 Your fantasy roster has three spots for creatures, which includes small (one and two drops) medium (three and four drops) and large (five and up), and each time one creature you pick gets over the threshold of being in a top deck it is worth 3 points. This is a tricky triptych of picks, since many decks with small creatures will not even have a medium-sized creature, much less a large one. So your picks could be spread out over multiple archetypes in this category—unless you think Jun'ya Iyanaga's deck from Worlds is going to see a lot of action with [Birds of Paradise](https://web.archive.org/web/20120203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), [Solemn Simulacrum](https://web.archive.org/web/20120203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), and [Primeval Titan](https://web.archive.org/web/20120203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) maxing out all three categories with four copies apiece.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Birds of Paradise" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Birds+of+Paradise"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Primeval Titan" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Primeval+Titan"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Birds of Paradise" src="https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Primeval Titan" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Primeval+Titan"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Quickpicks
 
@@ -129,7 +129,7 @@ There are not a lot of enchantments that get played in Constructed, and [Ray of 
 
 I don't know if the decks will play out this way, but the artifacts are a nice spot to double up if you have something like [Memnite](https://web.archive.org/web/20120203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) in your small creature spot or [Solemn Simulacrum](https://web.archive.org/web/20120203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) in the medium.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Memnite" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Memnite"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Solemn Simulacrum" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Solemn+Simulacrum"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Memnite" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Memnite"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Solemn Simulacrum" src="https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Tiebreakers
 

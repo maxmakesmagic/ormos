@@ -108,7 +108,7 @@ With that in mind, let's launch into one of the most beloved tribes of all time:
 
 **Strategy**
 
-![Imperious Perfect](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imperious+Perfect)
+![Imperious Perfect](https://i.ormos.uk/90/91/909140b4304066f2edb9e37502b260621d7e677eaf0ff996079446ce50c76587.jpg)
 
 Get a bunch of Elves and tokens out there, make them bigger, and whomp face with 'em. While you're doing that, provide some light disruption and removal.
 
@@ -146,7 +146,7 @@ Plus, then you throw in [Prowess of the Fair](https://web.archive.org/web/200711
 
 Are you kidding? Elves are one of the oldest tribes in existence—they were tribal before tribal was cool. As such, we have a dizzying array of Elves to select from.
 
-![Caller of the Claw](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caller+of+the+Claw)
+![Caller of the Claw](https://i.ormos.uk/1c/ef/1cef1b763406d614c36620e6e2598dfee80a9b969cc280adb652abf12a4269ff.jpg)
 
 Unfortunately, most of what the old Elves do is to generate humongous amounts of mana—you can't beat a [Priest of Titania](https://web.archive.org/web/20071106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priest+of+Titania) and [Rofellos, Llanowar Emissary](https://web.archive.org/web/20071106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rofellos%2C+Llanowar+Emissary) to get ten mana by turn four. That's kind of at odds with this new "generate tokens and swing" plan. Still, there are a couple of noteworthy Elves that help out here, most of them from *Onslaught*:
 
@@ -243,7 +243,7 @@ Alas, this makes Treefolk a bit of an uphill climb in *Lorwyn*. (Get it? Climb? 
 
 **Versatility**
 
-![Rootgrapple](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootgrapple)
+![Rootgrapple](https://i.ormos.uk/d5/a8/d5a8761c1f33cb67c074789915a99c9bf6fe5c5e5542b9488ba617edf743b4e9.jpg)
 
 The Treefolk don't have much. They make other guys larger, and tougher, and fetch [Forest](https://web.archive.org/web/20071106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s. That's about it.
 
@@ -377,7 +377,7 @@ Hence, they're out of the ranking system... Even, sadly, the "antiquity" section
 
 **Standard-Legal Hole-Fixing**
 
-![Hostility](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hostility)
+![Hostility](https://i.ormos.uk/bc/c6/bcc6e70fc5ae5cba0ef22952072cf57a18c3c46b11314f7b82f09a8e200fb30d.jpg)
 
 The best Elemental is clearly [Shriekmaw](https://web.archive.org/web/20071106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw). Any time we can recurse [Shriekmaw](https://web.archive.org/web/20071106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw), we have card advantage—and card advantage is key in multiplayer. But I don't want to use [Shriekmaw](https://web.archive.org/web/20071106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw), because there's something better to try.
 

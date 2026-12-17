@@ -56,7 +56,7 @@ Mancuso's deck, on the other hand, was much more about big ground creatures. His
 
 Pei was first onto the table with [Battlewise Hoplite](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite), which promptly ate a [Lightning Strike](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) from Mancuso, who followed up that turn with [Agent of Horizons](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons). However, Pei's next creatures were [Phalanx Leader](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phalanx+Leader) and [Heliod's Emissary](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Emissary), which backed Mancuso against a wall early on. [Traveling Philosopher](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traveling+Philosopher) and [Chosen by Heliod](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chosen+by+Heliod) soon came down, growing Pei's army.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/qf_mancuso.jpg)
+![](https://i.ormos.uk/64/a9/64a93c78b5b751e3bd4e523733497514849bc25d1500692d83b480c50895e91e.jpg)
 
 *Adam Mancuso*
 
@@ -68,7 +68,7 @@ The Hoplite traded with the [Nylea's Disciple](https://web.archive.org/web/20140
 
 Pei, however, was not done yet, as he cast [Evangel of Heliod](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangel+of+Heliod) to buy himself some time. It worked, as Mancuso no longer had any good attacks with his opponent stuck at 2. [Hopeful Eidolon](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) gave him a glimmer of a chance when it was bestowed on the [Evangel of Heliod](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangel+of+Heliod), but Mancuso continued adding creatures to his board, with [Satyr Rambler](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Rambler), [Spearpoint Oread](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spearpoint+Oread), and [Centaur Battlemaster](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Battlemaster) coming on subsequent turns.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/qf_pei.jpg)
+![](https://i.ormos.uk/58/80/58802ce465405d89e52295c69dbd51e476959389866202288a69df3f4f93cbc3.jpg)
 
 *Eric Pei*
 

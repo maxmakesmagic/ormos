@@ -65,7 +65,7 @@ render_recovery:
   - Sisters of Stone Death
   occurrences: 17
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/fm6_1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antoine Ruel clears his mind</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c8/86/c886425fdcabc99bd48256e3fd5cc0503255ad5c59044e216888ed84fdb0f00a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antoine Ruel clears his mind</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Sam had to take a mulligan to start, and apparently kept a rather weak hand. He did play Faith's Feathers on Antoine's Nullmage Shepherd, but that didn't prevent him to convoke a turn five Siege-Wurm. Sam tried to race with Agrus Kos, Wojek Veteran, but eventually was forced to block the Wurm with Agrus and a Civic Wayfinder. Antoine had a Darkblast, and Sam conceded.
 
@@ -75,7 +75,7 @@ Game 2 went a lot better for Sam: By turn four, he had a Civic Wayfinder and a L
 
 1-1
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/gphass06/fm6_2.jpg"></div><div><i>Sam Gomersall communicates with his hand</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/4e/ff/4eff87d713e15d1d621d87cc9655057b103b902b04103ad812f2f56f5ce6fb37.jpg"></div><div><i>Sam Gomersall communicates with his hand</i></div></td></tr></tbody></table>
 
 Antoine chose to go first in Game 3, and used Farseek to accelerate to three mana. However, he didn't have another land, and was forced to use his third turn playing a Dimir Infiltrator. Meanwhile, Sam was generating lots of power with Centaur Safeguard, Loxodon Hierarch and Selesnya Sagittars. Antoine found some extra lands, and was able to hold back Sam and generate an attack force of his own. Snapping Drake, Golgari Rotwurm and Siege Wurm were the main actors on his side. They would soon be degraded to supporting actors though, as Antoine used them and a Chord of Calling to convoke out the Sisters of Stone Death. The Sisters cleared Sam's side of the table, and Antoine's army had no one to stop them from winning the game for him. 
 

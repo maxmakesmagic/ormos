@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Nantuko Husk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)
+![Nantuko Husk](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)
 
 Each year the sea of Grinder competitors is peppered with name players that for one reason of another find themselves without a berth for Nationals. This year's grinder sightings include Eric Froelich, Brett Shears, Patrick Sullivan and Brock Parker. All four found themselves without the requisite 20 Pro Tour points and outside the Top 75 players in composite rating.
 

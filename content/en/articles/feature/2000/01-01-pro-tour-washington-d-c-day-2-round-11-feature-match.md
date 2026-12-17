@@ -61,32 +61,32 @@ archive_source:
   sha256: 5dee36c1c85afef6095f026a91ca0d2ab5796a141f7aaf2f1b159887a9b98dab
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/R11Tongo.jpg)
+![](https://i.ormos.uk/14/23/1423e2b67f2993560ca2c76a6f4e95d1f937c0d4bccadfe3951ce400d5bdacfd.jpg)
 
   
 Tongo Nation  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/R11YourMoveGames.jpg)
+![](https://i.ormos.uk/13/41/134154c4436c4460f666dfe2a511e8948f5d9367c1ac7d029c79f26696466322.jpg)
 
   
 Your Move Games  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/LongOrganizes.jpg)
+![](https://i.ormos.uk/cd/ce/cdceb1f59605f81ba24c86a68afb8b2b8662031e1dec046156847f764d9a6ca5.jpg)
 
   
 Mike Long moves the pack so all the players at the table can see it.  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/FrenchFashion.jpg)
+![](https://i.ormos.uk/55/4d/554d77e2cdec210551726948a4f54f4e5c059748c8d7421772cfde6c9095a691.jpg)
 
   
 The French players are on the vanguard of **Magic** fashion.  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/FinkelWatches.jpg)
+![](https://i.ormos.uk/97/77/977774d3ab1d1607b6c28a6710345e9673b519cc259e3fabf7c2bc631b305d13.jpg)
 
   
 With ten minutes to go in the round, Jon Finkel needs one of his teammates to win a match to send his team to the top 4. To his relief, Steven O'Mahoney-Schwartz won with four minutes remaining.  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/THLDrewMcLean.jpg)
+![](https://i.ormos.uk/c8/00/c800f27aad6a6910d54dcd4fce219d729b7d696ea2b5eb012b3d7413f6fea510.jpg)
 
   
 THL member Drew McLean, realizing he's beaten Erik Lauer of Team CMU to put Team THL in the Top 4

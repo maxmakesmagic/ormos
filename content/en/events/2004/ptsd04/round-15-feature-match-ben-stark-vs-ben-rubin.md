@@ -415,7 +415,7 @@ render_recovery:
 ---
 * * *
 
-![Ben Rubin](http://wizards.com/sideboard/images/ptsd04/fm28_1.jpg)
+![Ben Rubin](https://i.ormos.uk/fe/95/fe955b1d43d2c350eb5cd38529406f9f403acad7d30ac54d462eb4f07158a455.jpg)
 
 Ben Stark was 11-3 at this point in the tournament. That is a record that allows most players to sigh and take a draw into the Sunday competition. He was paired down this round with the other 2-0 player in his pod, Ben Rubin. Ben was 9-3-1 and a loss or a draw would knock him out of the running for one last seating around the draft table on Sunday.
 
@@ -443,7 +443,7 @@ Rubin's draw in Game 2 seemed equally poor while Stark's was much improved by th
 
 Rubin dropped the lands in his hand on the table and looked at Stark, "I offer you the draw."
 
-![Ben Stark](http://wizards.com/sideboard/images/ptsd04/fm28_2.jpg)
+![Ben Stark](https://i.ormos.uk/d2/8d/d28db2c8beb38eba63f15c472e529dc96a34db84b1d10f1e70bc177bee2d6daa.jpg)
 
 Stark shook his head, "I have been trying to figure out if I can do that all game long but I can't. The difference between second and seventh is significant--more than the $1,000 you are looking at for the draw."
 

@@ -101,4 +101,4 @@ The sketch was approved, and here's the final result.
 
 Here's what it looked like in *Darksteel* packs:
 
-![Darksteel Gargoyle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Gargoyle)
+![Darksteel Gargoyle](https://i.ormos.uk/d0/2f/d02fa1d7969a5f2ec3c4b3e9c12b110f7aba10d12847aff8e8a87895eae3c3f8.jpg)

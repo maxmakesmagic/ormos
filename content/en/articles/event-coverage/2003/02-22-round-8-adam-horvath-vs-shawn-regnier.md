@@ -44,7 +44,7 @@ archive_source:
   sha256: 05c0791f3bcd82990901c4fc6efa170dfdec0c7c3727cf466314f6f0f5579094
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a957.jpg)
+![](https://i.ormos.uk/49/ed/49ed757ddf48ce8d72c457b8569ba2b289614339fc50d45e0a673a4693eb22bc.jpg)
 
 Shawn “Hammer” Regnier is a fan-favorite. That might be due to his menacing appearance. No-one mentions his name without talking about his history as a pro arm-wrestler, and he’s still got the guns to attest to the fact. He keeps insisting that he’s leaving the game for good, but time and again he shows up for one more run. This time it’s a good one. He’s 7-0 and looking like a lock for Day 2. Opposite him is one of the unsung members of TOGIT: Adam Horvath. The reigning New Jersey State Champion has some lettered supporters, and his performance thusfar corroborates their stories. Of course, Teammate Osyp Lebedowicz couldn’t let that praise go to Horvath’s head, so he spent the round mercilessly taunting him.
 
@@ -56,7 +56,7 @@ Horvath added [Skirk Outrider](https://web.archive.org/web/20030222000000/https:
 
 Horvath 1 – Regnier 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a958.jpg)
+![](https://i.ormos.uk/02/f3/02f387fc76f0fe16b974f86fc8f64a43f7b451cb8fefad02e554002eb21ad267.jpg)
 
 As so often happens, the game didn’t really get going until the third turn, with Regnier’s morph staring down Horvath’s [Smokespew Invoker](https://web.archive.org/web/20030222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokespew+Invoker). [Crown of Suspicion](https://web.archive.org/web/20030222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Suspicion) cleared the path, and Horvath replaced it with a morph, showing that he was stuck on three lands. They traded hits. Regnier had no play on five mana. Horvath made another morph. [Shock](https://web.archive.org/web/20030222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) dispatched it. Finally Regnier had another morph.
 

@@ -295,7 +295,7 @@ render_recovery:
 
 Neither of the two American players in this quarterfinal match felt they had an overwhelming advantage. Mark Herberholz played about 30 practice games on Saturday night and felt that at best he had a 55/45 advantage.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/qf_osypherberholz.jpg"><br><i>Two of America's finest battled in the quarterfinals</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/bf/18/bf18c3f86b38cf4aa1451272c07980649e8db8205ff7867eb5e04a4729ba0277.jpg"><br><i>Two of America's finest battled in the quarterfinals</i></td></tr></tbody></table>
 
 "I think this matchup is really draw dependant," explained Herberholz. "So it basically is just based on luck but on the upside I am a pretty lucky guy."
 
@@ -338,7 +338,7 @@ OUT: 1 Compulsive Research
 
 "That was a pretty absurd mulligan," admitted Herberholz as he also swapped five cards:
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/qf_osyp.jpg"><br><i>All of the humor drained out of Osyp's face after falling behind</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/17/89/1789c0028b08183e00cb7e52b37d99defbdb07103766bda31182a97bd84f44b6.jpg"><br><i>All of the humor drained out of Osyp's face after falling behind</i></td></tr></tbody></table>
 
 IN: 1 Flames of the Blood Hand  
  2 Tin-Street Hooligan  

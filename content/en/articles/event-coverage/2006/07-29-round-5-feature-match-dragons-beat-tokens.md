@@ -44,7 +44,7 @@ archive_source:
   sha256: 9890394897bf50e8fb3455314996bb5e32c850f8a9f66c6fe08d874612f0c488
 render_recovery: []
 ---
-Tom Harle won English Nationals back when it was just a qualifier event for UK Nationals. The best that he has done at the event since was a 2nd place finish back when Invasion and *Odyssey* block were legal. Now it looks like English Nationals is disappearing in the face of UK Nationals' return, and on 4-0, Tom was keen to secure the title that would last for quite a while. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/harle.jpg)*Tom Harle, the biggest Hobbit in town*
+Tom Harle won English Nationals back when it was just a qualifier event for UK Nationals. The best that he has done at the event since was a 2nd place finish back when Invasion and *Odyssey* block were legal. Now it looks like English Nationals is disappearing in the face of UK Nationals' return, and on 4-0, Tom was keen to secure the title that would last for quite a while. ![](https://i.ormos.uk/42/a2/42a27e51fc77daffb9c20eedc8cc1d72f056caefe6dcc8be984e2af915f81064.jpg)*Tom Harle, the biggest Hobbit in town*
 
 On the other side of the table was Stefano Gattolin, an Italian by birth and World Cup Celebration, but a resident in England for a good few years now. 
 
@@ -80,7 +80,7 @@ Had Stefano had some green mana, he could have mounted a counterattack with his 
 
 For the decider, Stefano elected to go first, and asked his deck for a good hand. Either it wasn't listening or it just didn't care. His mulligan, however, did seem pretty powerful. It contained a certain dragon legend known as Niv Mizzet. If Stefano got to 6 mana, Tom would be in a lot of trouble. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/gattolin.jpg)*Stefano Gattolin*
+![](https://i.ormos.uk/5b/75/5b755998a416f56fc2c163fe87c1d83d01883cf8a7c0c0bbeac5eceadc03435a.jpg)*Stefano Gattolin*
 
 Gattolin led with [Izzet Guildmage](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Guildmage), while Tom had a [Dryad Sophisticate](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Sophisticate), who remained, for the time being, blockable. Stefano got in one cheeky hit, and played a [Surveilling Sprite](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surveilling+Sprite), before the game stalled a little on the ground thanks to a [Carven Caryatid](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carven+Caryatid) from Tom. 
 

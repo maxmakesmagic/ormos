@@ -101,7 +101,7 @@ render_recovery:
   - Uktabi Orangutan
   occurrences: 89
 ---
-![](http://www.wizards.com/sideboard/images/gpno03/a926.jpg)
+![](https://i.ormos.uk/95/73/957310766db8a9876c0a6dc0fddcf85b353129c6fb2171a4003909fea0dab3ed.jpg)
 
 Who else but Zvi Mowshowitz would dare run TurboLand? The certifiable Genius/Madman couldn't resist, though, and he tuned his pet deck for another spin. His appearance in the Top 8 is a vindication, he says. He's hungry for this title, having never taken down a Grand Prix. He's already thinking of the finals, considering the matchup.
 
@@ -131,7 +131,7 @@ Mowshowitz 1 - Ostrovich 0
 
 Again Ostrovich had an explosive start: Forest, Elf. Then Forest, Elf, Rofellos. Then Cradle, Poacher, Masticore. Mowshowitz had a turn two Oath, and turned up his Scrounger after about thirty cards. He spent his turn Accumulating for three, then playing Exploration and an extra island. He Scrounged Capsize, Time Warp, and island back under his deck.
 
-![](http://www.wizards.com/sideboard/images/gpno03/a930.jpg)
+![](https://i.ormos.uk/f7/70/f770e3fbd813fa6524193fc441c01f969e82aff7a727a9298c176c23807e907d.jpg)
 
 Ostrovich untapped, pitched his last card: Forest. He activated his Poacher, and Mowshowitz activated his Scrounger in response. Fortunately, Ostrovich had enough creatures in play that Cradle gave him enough mana to shoot it down before the ability resolved. He searched up a Hermit, bashed for four, and handed it back to Mowshowitz.
 
@@ -141,7 +141,7 @@ Mowshowitz 1 - Ostrovich 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpno03/a929.jpg)
+![](https://i.ormos.uk/34/77/3477eaac131155f111d39ddb6beb553a946bb870d252dad6b3a0147e6f94a29a.jpg)
 
 Unfortunately for Ostrovich, that meant Mowshowitz would lead for the deciding game. He started strong. Oath on turn two, Intuition for Accumulated Knowledges on turn three (after Ostrovich played nothing but three forests for fear of the Oath). Finally he tapped out to draw three and play Powder Keg.
 

@@ -228,7 +228,7 @@ Matthew had a different group of lands in mind:
 
 > One simple change I would make to this deck would be the land base of the deck. Cards like [Izzet Guildgate](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Guildgate), [Izzet Boilerworks](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Boilerworks), and [Steam Vents](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) can give you access to both red and blue mana, letting you cast spells more freely. Cycling lands such as [Forgotten Cave](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Cave) and [Lonely Sandbar](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lonely+Sandbar) allow you to draw cards more freely while changing the top card for cheap, while [Reliquary Tower](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reliquary+Tower) allows you to keep all the cards you draw between slinging spells left and right. I would also increase the amount of lands in the deck by one or two, as I feel thirty-four is a bit too little for red and blue decks.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Boilerworks"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Izzet+Boilerworks"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lonely+Sandbar"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lonely+Sandbar"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Boilerworks"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Izzet+Boilerworks"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lonely+Sandbar"><img alt="" src="https://i.ormos.uk/cf/4f/cf4f05988c388d763ab72616c68f1c78f15b28c5975b698ef4c096b3b2a0be8b.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -248,7 +248,7 @@ So where do we make room for these lands? Jason pointed a few weaker choices:
 
 Making room for a little more mana is an idea several of you brought up, and between Jason and Matthew's feedback we find enough room to make it happen. (If you're wondering exactly which cards are getting swapped around there's a handy table at the end of this article so you can see everyone's feedback at work!)
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nivix%2C+Aerie+of+the+Firemind"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nivix%2C+Aerie+of+the+Firemind"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrivener"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Scrivener"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nivix%2C+Aerie+of+the+Firemind"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nivix%2C+Aerie+of+the+Firemind"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrivener"><img alt="" src="https://i.ormos.uk/7b/a0/7ba04294b603161ddeb85d64233296ebc8f66127f42a5ef707ec92a73b376eef.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -263,7 +263,7 @@ Aaron had even more switches to decrease the creature count and increase the spe
 > *   [Scrivener](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrivener) becomes [Call to Mind](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+Mind)
 > *   [Izzet Chronarch](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Chronarch) becomes [Mystic Retrieval](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Retrieval)
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Quicken"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seething+Song"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken"><img alt="" src="https://i.ormos.uk/5d/b0/5db074cf2a850a52b0dcdd2a507193c83e9cd9a41a65cd9dcb378c03cedbbca7.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seething+Song"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -325,7 +325,7 @@ Two was a common number for summarizing things that were wrong, as Ray shared:
 
 Ray brings up several cards we've already swapped out, but exchanging [Vedalken Orrery](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Orrery) and [Leyline of Anticipation](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Anticipation) for instants or sorceries is still on theme. [Bribery](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bribery) is a common enough card in Commander that it's no surprise to see it, but [Temporal Fissure](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Fissure) is something of a different flavor. Clearing away or at least slowing down everyone else a few turns is one way to give Melek more time to do his thing. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Orrery"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vedalken+Orrery"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Anticipation"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Leyline+of+Anticipation"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Orrery"><img alt="" src="https://i.ormos.uk/e6/91/e6914d9fc0a6bf4cc4fa8a6bb91432f0bc49eb91039683d4be703c0e0b3f31ef.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Anticipation"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Leyline+of+Anticipation"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -339,7 +339,7 @@ Oren chimed in on the instant and sorcery theme too:
 
 If we're looking to make use of storm and cast a series of copies of spells, [Mind's Desire](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) is one way to get even more spells from the top. With Melek out... it's like our own [Epic Experiment](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epic+Experiment) come to life. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mind%27s+Desire"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Time+Spiral"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire"><img alt="" src="https://i.ormos.uk/f0/fd/f0fd23eddee6bc4d278684a12318d83a029317a68b9948b4e7c2e8ec533d412d.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Time+Spiral"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -506,9 +506,9 @@ What you enjoy most about building a deck, and why you feel that way, is one app
 
 But first, we have to get started. See you next week!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Top.jpg)
 

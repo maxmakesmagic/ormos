@@ -395,7 +395,7 @@ render_recovery:
 
 * * *
 
-![](http://www.wizards.com/sideboard/images/jpnat04/qf1_1.jpg)
+![](https://i.ormos.uk/8f/60/8f6066f9b29b394ee24a8daa5fe34f275ddb8c10d4153fc94b0b5dd5237337e0.jpg)
 
 日本選手権もいよいよ最終日。決勝ラウンドを残すのみとなった。  
  津村と横須賀は、前日のスイスラウンドはリミテッドでの対戦があり、ここでは横須賀が勝利を挙げている。津村としてはここで借りを返しておきたいところだろう。
@@ -499,7 +499,7 @@ render_recovery:
 
 Final Results : 津村 健志 Win
 
-![](http://www.wizards.com/sideboard/images/jpnat04/qf1_2.jpg)
+![](https://i.ormos.uk/85/4d/854d8d7815888c99d363016096a3763296b2e2e237ad23366feb6193d99ad073.jpg)
 
 <section class="archive-deck" data-deck>
 <h2>Tomohiro Yokosuka</h2>

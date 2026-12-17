@@ -55,7 +55,7 @@ render_recovery: []
 ---
 The color blue has the enviable position of hogging the ability to counter spells, but on the other hand, it then has the unenviable position of occasionally staring down a host of uncounterable creatures and other spells. Blue's enemy colors, green and red, have both led the charge in cards that can't be knocked off of the stack, but green is the only color to have had creatures attached to the property of uncounterability.
 
-![Scragnoth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scragnoth)
+![Scragnoth](https://i.ormos.uk/06/db/06dbd34bfc4c43f6a23795d6d395e750d9ee740b6eda3504c2bfeb7e7468f833.jpg)
 
 [Scragnoth](https://web.archive.org/web/20040224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scragnoth), way back in *Tempest*, was the original "can't be countered" creature. On top of its uncounterability and large size, it has protection from blue -- so blue has trouble bouncing or blocking Scraggy after it waltzes through walls of counterspells. But [Scragnoth](https://web.archive.org/web/20040224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scragnoth) was hardly a blip on blue's powerful radar, until more recent times.... No uncounterable creatures (or other spells) were printed again until *Invasion*.
 
@@ -71,7 +71,7 @@ The color blue has the enviable position of hogging the ability to counter spell
 
 *Planeshift's* (and now *Eighth Edition's*) [Gaea's Herald](https://web.archive.org/web/20040224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Herald) continued the charge of bringing uncounterability to creatures, though it is not uncounterable itself. It originally cost a mere ![Green mana](/assets/mana/green.svg) (!) but R&D worried that that hosed blue's counterspell ability *too* much, and its cost was increased to ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg).
 
-![Root Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Root+Sliver)
+![Root Sliver](https://i.ormos.uk/62/fc/62fcd0133db1e5c13e723698fec1aac41c92fada7a96fc4cb12bad80738d9877.jpg)
 
 Uncounterable creatures reared their head again in *Legions*. One was [Root Sliver](https://web.archive.org/web/20040224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Root+Sliver) -- whose art was originally commissioned for a sliver that donated an ability to block flyers -- brought uncounterability to sliverkind. The other, [Vexing Beetle](https://web.archive.org/web/20040224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vexing+Beetle), began life as a pricey 6/6 in design, shrank to a cheap 2/2, and inflated again to its present form: an uncounterable 3/3 with another control-deck-hosing growing ability.
 

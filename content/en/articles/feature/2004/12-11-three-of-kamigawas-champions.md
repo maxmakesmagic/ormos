@@ -61,7 +61,7 @@ archive_source:
   sha256: 5573939a3c80918afc5fa2ab650d758613eed98e90e5ed03ad7b51b66288545d
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af44_picmain_en.jpg)
+![](https://i.ormos.uk/19/da/19da1f43c4e04ce33e5cbf6406d16885cc99419e011b88e6b62306223a17409f.jpg)
 
 This week, for a bit of lighter fare, I'll be looking at the development of a few of the more unique legendary creatures from the *Champions of Kamigawa* set. Making a set full of legends presented a few unique problems, most of which revolved around perceived power level of individual cards. We didn't want to make lame-feeling legends like [Chandler](https://web.archive.org/web/20041211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandler) and [Daughter of Autumn](https://web.archive.org/web/20041211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daughter+of+Autumn) from *Homelands*, or [Tobias Andrion](https://web.archive.org/web/20041211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tobias+Andrion) and [Sivitri Scarzam](https://web.archive.org/web/20041211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sivitri+Scarzam) from *Legends*, but we didn't want to have to make all the legends in the set powerful just by undercosting them.
 
@@ -88,7 +88,7 @@ When *Champions* was in the phase we call “devign” (halfway between design a
 
 [Tenza, Godo's Maul](https://web.archive.org/web/20041211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tenza%2C+Godo%27s+Maul) (originally called “Mifune's Spiked Log”) was designed to fit into this category. It was an uncommon equipment that referred to a legend in its name, plus referred to legendary creatures in general in its rules text. If you opened a Maul in your booster pack, you'd at least get a hint that legends were a part of the set.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_gregorymarques.jpg)
+![](https://i.ormos.uk/66/50/6650dff19bc9c4d27b5c92feaf3c713b43538432eca923137e9f1406a888fd82.jpg)
 
 If you follow Mark Rosewater's “Making Magic” column, you've heard of Greg Marques from " Dawn of a New Day". Greg was the fourth member of the *Fifth Dawn* design team (with Mark, Randy, and I), which is remarkable because he is not a Wizards employee. As with most designers, Greg contributed not only to the set he was working on, but future sets as well (even though he didn't know that at the time). For instance, the *Unhinged* card “[\_\_\_\_\_\_\_\_\_\_](https://web.archive.org/web/20041211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=__________)” was one of Greg's ideas.
 

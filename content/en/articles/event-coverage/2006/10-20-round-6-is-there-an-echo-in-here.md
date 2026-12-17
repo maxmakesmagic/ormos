@@ -50,7 +50,7 @@ Both players were 3-2 entering this round, so only one could advance. (Day One h
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round6_Dama%20da%20Rosa_Gomersall.jpg)*Sam Gomersall and Paulo Vitor Damo da Rosa play fast and furious.*
+![](https://i.ormos.uk/45/2a/452a61c17f0e5828370ca1c24b93d215dc4083ed19ff85bbd753146adcbc95db.jpg)*Sam Gomersall and Paulo Vitor Damo da Rosa play fast and furious.*
 
 The first game set a blistering pace for what turned out to be a battle of two different base-red-green decks. Seeing the forests in play on both sides Sam joked, "Two green decks in the final for our table? Is that a first in this format?"
 
@@ -60,7 +60,7 @@ He then used [Grapeshot](https://web.archive.org/web/20061020000000/https://gath
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round6_Gomersall.jpg)*Larger than life, or at least dramatically lit.*
+![](https://i.ormos.uk/12/54/1254313f05215fb5815fa537ace45530f343d6ad7918c9a515cd952bb3df1828.jpg)*Larger than life, or at least dramatically lit.*
 
 In a normal match this probably would have felt quick, but at 10 minutes it was half again (or so) as long as the first. Sam had a turn-one Halberdier for suspendville, but Paulo had an absolutely absurd opening of [Thick-Skinned Goblin](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thick-Skinned+Goblin) followed by not one but *two* [Hunting Moa](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Moa)s. To exacerbate things, Sam didn't have a creature for turn two, and his turn-four [Scarwood Treefolk](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scarwood+Treefolk) had to start tapped, so he was *way* behind just four turns into the game. The Goblin was up to 6/5 in very short order, and Sam was down to 7 life. Sam did his best to hold on but was just too far behnd. The end came after a [Mogg War Marshal](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal)l made some tokens and was joined by a [Pendelhaven Elder](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendelhaven+Elder) as Sam scrambled to catch up with Halberdier and a Gnarr on defense.
 
@@ -70,7 +70,7 @@ After the match, I asked about Paulo's fifth turn. Having decided he wanted to k
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round6_DamadaRosa.jpg)*Look there! In the distance!*
+![](https://i.ormos.uk/56/fc/56fcd88e5532aed967562611446b8cd3985ab06c0b9688a7e5683172cfcae138.jpg)*Look there! In the distance!*
 
 This one came out quick again, with a suspended Halberdier, [Thelon of Havenwood](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelon+of+Havenwood), and [Herd Gnarr](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herd+Gnarr) for Sam against [Greenseeker](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenseeker), [Gemhide Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemhide+Sliver), [Undying Rage](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undying+Rage) on the [Greenseeker](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenseeker), and then [Durkwood Tracker](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Durkwood+Tracker) for Paulo. Sam's Halberdier came into play and led a desperate-looking alpha strike, but when the Tracker blocked Thelon, a [Stonewood Invocation](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewood+Invocation) sent the Tracker to the graveyard. Paulo, totally composed, sent all his own forces in, making it 10-10, then paused to consider for a moment. Playing a [Desert](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert), Sam picked it up and read it, then made a very displeased face. 
 

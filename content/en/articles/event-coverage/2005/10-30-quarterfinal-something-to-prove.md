@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Antoine Ruel has something to prove. He had been listening to the pregame commentary of Mike Flores and Randy Buehler running him down for missing the [Life](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) From the Loam engine. Antoine took umbrage at the suggestion that he somehow missed the powerful card-drawing engine.
 
-![Mental Note](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mental+Note)
+![Mental Note](https://i.ormos.uk/16/fb/16fbbee0edb4c7f5c678c1f14e5e58f5b9fc13bec7bb8f7cc6f979a7fd420bba.jpg)
 
 "Of course I knew about the [Life](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) From the Loam," he said. "I chose to play my deck instead. Loam is too slow. [Circular Logic](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) is such an important card. With [Mental Note](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note) you can always play [Psychatog](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) on turn four and have [Circular Logic](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) to counter anything. Their cards take three turns to set up."
 
@@ -74,7 +74,7 @@ Fujita played out a flurry of spells with his opponent unable to offer resistanc
 
 "That is the only way I can lose going first," clucked Ruel. At least he would get to play first in Game 2 as well.
 
-![Firebolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firebolt)
+![Firebolt](https://i.ormos.uk/77/67/7767d544abaf71ee5807fb15adfddd92d442ba9c5770d8dc21afbb64abccb165.jpg)
 
 ### Game 2
 
@@ -110,7 +110,7 @@ Fujita cracked another on his next mainphase but again only took one to find [Pl
 
 [Savannah Lions](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions) and a [Firebolt](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) both resolved on the next turn and Ruel was at twelve by the time he broke a fetchland end of turn for [Thirst for Knowledge](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge). Legionnaire was [Smother](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)ed on the following turn and Tsuyoshi threw it at Ruel. [Molten Rain](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain) took out a [Swamp](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) but did no bonus damage.
 
-![Cephalid Coliseum](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Coliseum)
+![Cephalid Coliseum](https://i.ormos.uk/a8/de/a8deed9db4077fbec6fccf3fb7b347de3d82b776d1e72c5d9337edff899f0bb4.jpg)
 
 Ruel played Tog with two mana up and was able to cast [Firebolt](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) and [Grim Lavamancer](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer). The score was 17 to 8. The Lions stepped in the path of the Tog.
 

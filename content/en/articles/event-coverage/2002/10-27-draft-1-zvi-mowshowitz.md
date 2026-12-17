@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a924.jpg)
+![](https://i.ormos.uk/a9/63/a963524d8796960741530e75f580ac48be95df8018783c0447caee9e8cb42409.jpg)
 
 Everyone in pod three had 19 points and as they sat down I settled in behind Zvi Mowshowitz to follow his draft. Jim Pepe would be opening first and Zvi was sitting on the wheel.
 
@@ -96,7 +96,7 @@ Miller took a [Graxiplon](https://web.archive.org/web/20021027000000/https://gat
 
 The packs were going back the other way now and Mowshowitz wheeled a [Nosy Goblin](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nosy+Goblin) and yet another [Choking Tethers](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choking+Tethers). His cycling was approaching critical mass—if he had any chance at all it would rest on his [Lightning Rift](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift). There was literally no pick for Mowshowitz and he rare drafted a [Flooded Strand](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a923.jpg)
+![](https://i.ormos.uk/0d/3b/0d3b918e5738ccc39265285bd05a8d47cd98b99d0bebc5f190faafef26e54e94.jpg)
 
 It was all about cycling cards at this point and Mowshowitz took another Tethers and a [Forgotten Cave](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Cave). His next pack gave him [Essence Fracture](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Fracture) and [Mistform Dreamer](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Dreamer). He was clearly frustrated by how dependant his deck was on the Rift with not other red removal spells within grabbing range. He could only look longingly across the table as Fabiano pulled [Solar Blast](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast) after [Solar Blast](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast).
 

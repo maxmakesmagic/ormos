@@ -533,7 +533,7 @@ If you don't spend it, you will mana burn for half a life.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cheatyface)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cheatyface)
+[![](https://i.ormos.uk/52/83/5283beee0e1b3c9f11cf2da6ee8000372d639299fa082e45973d5c46d4eb4fe2.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cheatyface)
 
 **Isn't it out of the spirit of the card to even have an entry in the FAQ?**
 
@@ -551,7 +551,7 @@ Yes. The first ability creates a shield that lasts until the end of the turn.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Ass)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Ass)
+[![](https://i.ormos.uk/f3/73/f37343e1d64447c8cb80c4a7d4808ad2136bbd42dfc05d7ba443007fcbf60676.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Ass)
 
 **What happens if I don't spend one-half mana?**
 
@@ -597,13 +597,13 @@ No, because the card doesn't overwrite mana cost, the thing that determines a ca
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deal+Damage)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deal+Damage)
+[![](https://i.ormos.uk/45/f4/45f4c84e92b30ba34f3699c13eb3621fdb71e7532ad26c2263c08cc6d1d41c40.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deal+Damage)
 
 **See the Gotcha rules above.**
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Double+Header)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Header)
+[![](https://i.ormos.uk/09/85/0985a86522e4826df3218c343d6225173c65f0cb3b2c809d47caef917842cf73.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Header)
 
 **If there are no other creatures in play, do I have to return [Double Header](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Header) to my hand?**
 
@@ -731,7 +731,7 @@ If this were Black-Bordered Land, the answer would be yes as Matt never targets 
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fat+Ass)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fat+Ass)
+[![](https://i.ormos.uk/5d/c8/5dc80a62f1db610277ab6b1e072b1b871d62275eb5d110edd2bb584f814684df.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fat+Ass)
 
 **Does drinking count?**
 
@@ -815,7 +815,7 @@ No, but please be aware that the question shouldn't be anything that the opponen
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frazzled+Editor)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frazzled+Editor)
+[![](https://i.ormos.uk/3c/89/3c89f3291165986ff1bfe02c16af29cc62bacd0426d050c5fc89cdcd8a70e547.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frazzled+Editor)
 
 **Is the [Frazzled Editor](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frazzled+Editor) a Bureacrat or a Bureaucrat?**
 
@@ -959,7 +959,7 @@ No, "search" is a very specific game term. In short, if the card in question doe
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Johnny%2C+Combo+Player)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johnny%2C+Combo+Player)
+[![](https://i.ormos.uk/13/b7/13b7ef40e7ff58c5db6abacada28f2d76412db8ef70208c68d78fa30d1735c4b.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johnny%2C+Combo+Player)
 
 Do I need to reveal the card to my opponent(s)?
 
@@ -1051,7 +1051,7 @@ Okay, let's cut to the chase. Chuckling, giggling, guffawing, snickering, chortl
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Letter+Bomb)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Letter+Bomb)
+[![](https://i.ormos.uk/1e/5b/1e5bbcfeb1614086e54dec154e27d6f2d614fe38172e1761692cc355220350d9.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Letter+Bomb)
 
 **If [Letter Bomb](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Letter+Bomb) is already signed by me, must I sign it again?**
 
@@ -1071,7 +1071,7 @@ No. Once the card is revealed or at game's end, the card goes to its owner's gra
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Little+Girl)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Little+Girl)
+[![](https://i.ormos.uk/3e/79/3e7909027e6c53b7b29e0b6eeccd21ec2be2ac65c8b9ec86819198b3e7e4415a.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Little+Girl)
 
 **See Fractions rules above.**
 
@@ -1173,7 +1173,7 @@ Yes. If the chosen word is in the card's flavor text, the [Meddling Kids](https:
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mise)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mise)
+[![](https://i.ormos.uk/cb/d0/cbd0c845f314d504530eb7a99f3fbf8e878cb7a375b60b0ec15a2216e4281351.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mise)
 
 **Do I have to specifically name the card or can I just describe what it does?**
 
@@ -1265,7 +1265,7 @@ Sssh. Don't tell the Rules Manager. To sleep at night, he avoids looking at any 
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=My+First+Tome)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=My+First+Tome)
+[![](https://i.ormos.uk/ab/8e/ab8efd54fa9cb9a0cd4e7012dd13bf934a75ca1f59641e0bd9ff02326108d9ad.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=My+First+Tome)
 
 **Can I use a card that doesn't have flavor text? ("The flavor text is nothing. What card is it?")**
 
@@ -1379,7 +1379,7 @@ Let's just stick to the four that interact—phasing, cumulative upkeep 1, echo 
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orcish+Paratroopers)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Paratroopers)
+[![](https://i.ormos.uk/65/5d/655dfd774a25f256b4078cc9ee65a6c9292aac5cec6ca799d772a206a9a50fd5.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Paratroopers)
 
 **What does "turning over completely" mean?**
 
@@ -1447,7 +1447,7 @@ They are put into the graveyard.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pointy+Finger+of+Doom)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pointy+Finger+of+Doom)
+[![](https://i.ormos.uk/f6/4e/f64eda646234ef185b77fe36cbab8320f6a5b8b2711c5253b8e8fdf45559c729.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pointy+Finger+of+Doom)
 
 **What does "spin" mean?**
 
@@ -1555,7 +1555,7 @@ Pretty loud. You don't need to hurt yourself though.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Richard+Garfield%2C+Ph.D.)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Richard+Garfield%2C+Ph.D.)
+[![](https://i.ormos.uk/e1/9c/e19c2a8849377371d8fbb8157a94f421bd4c91a3a8fc5e06391d2d5c6064cc0c.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Richard+Garfield%2C+Ph.D.)
 
 **How does this card work?**
 
@@ -1581,7 +1581,7 @@ For starters, the two of you are cheating as Richard is a legendary creature. Bu
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rocket-Powered+Turbo+Slug)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rocket-Powered+Turbo+Slug)
+[![](https://i.ormos.uk/2d/be/2dbe32c79ec0a6d30083bc590e1e1e798b78d7a2b8e0d1e405ee2d9abb1a0357.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rocket-Powered+Turbo+Slug)
 
 **Can I play [Rocket-Powered Turbo Slug](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rocket-Powered+Turbo+Slug) normally? And if so, must I pay its cost during the next turn?**
 
@@ -1639,7 +1639,7 @@ A shoe, according to Merriam-Webster's College Dictionary, is "an outer covering
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Side+to+Side)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Side+to+Side)
+[![](https://i.ormos.uk/0d/f2/0df21cfe37289b2c3580a05607284c09c972a86b2b7aa68cc764285b5cbe0d4b.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Side+to+Side)
 
 **See Mini Games rules above.**
 
@@ -1738,7 +1738,7 @@ Sure, what do you think we are, a bunch of rules lawyers? Just be standing when 
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Staying+Power)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staying+Power)
+[![](https://i.ormos.uk/0e/b8/0eb891561dc532ee68a16a08edb7968001136af95407155e321ad7f68a1a5137.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staying+Power)
 
 I [Giant Growth](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) my [Little Girl](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Little+Girl). Two turns later, during my main phase, [Staying Power](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staying+Power) is destroyed by [Naturalize](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize). What happens?
 
@@ -1814,7 +1814,7 @@ Yes, flavor text counts as words in the text box.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Machine)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Machine)
+[![](https://i.ormos.uk/6c/f5/6cf58dba8ab279abf600d95b18ffc6627d7f3f384e8f95bf160400bdbc03e61e.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Machine)
 
 **What does "next game" mean?**
 
@@ -1868,7 +1868,7 @@ Yes. See, your mom was right. You shouldn't pick your nose in public.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Toy+Boat)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toy+Boat)
+[![](https://i.ormos.uk/e7/82/e78234eb88ade2113d9b64fae26be1e425b241aa87895528c36f96b68fc837fb.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toy+Boat)
 
 **How quick is "quickly"?**
 
@@ -1884,7 +1884,7 @@ Yes. For example, four apes can make two more apes that can make a seventh ape.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Hot+Tub)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Hot+Tub)
+[![](https://i.ormos.uk/7d/ea/7dea3b7069ed2829c54f15bef220b53d4942b5d4afb0418b1c7e747518ee8f14.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Hot+Tub)
 
 **Can the word be hyphenated?**
 
@@ -1958,7 +1958,7 @@ Yes. It works just like every card of its kind.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wordmail)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wordmail)
+[![](https://i.ormos.uk/7c/46/7c462f9f5a1a0b4688870de10472765279132a24c5debe4e0987f4cdea534e64.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wordmail)
 
 **Are hyphenated words one word or two?**
 
@@ -1966,7 +1966,7 @@ Weren't you paying attention during Bosom Buddies? One.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=World-Bottling+Kit)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World-Bottling+Kit)
+[![](https://i.ormos.uk/42/49/424967e9d20cddba15cbc939f1f4adf9b542f10354bafd69c5e04f836b82988e.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World-Bottling+Kit)
 
 **What happens to a card with no expansion symbol (it's from the base set or misprinted)?**
 
@@ -2040,7 +2040,7 @@ Yes. Somehow the *Magic* rules have never forbidden cards in the library being t
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zzzyxas%27s+Abyss)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zzzyxas%27s+Abyss)
+[![](https://i.ormos.uk/c7/c7/c7c7eba27cb0c8af93addd6ba385e934aaa4f3a56a4a0b02fa3c9fb5c9c9c1a8.jpg)](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zzzyxas%27s+Abyss)
 
 If there are two permanents with the same name that are the first alphabetical nonland permanents in play, how many are destroyed?
 

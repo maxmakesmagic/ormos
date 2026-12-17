@@ -63,7 +63,7 @@ render_recovery: []
 ---
 ### September 27-29: Phoenix Foundation takes Pro Tour–Boston
 
-![Kai Budde, Dirk Baberowski, and Marco Blume](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/725.jpg)  
+![Kai Budde, Dirk Baberowski, and Marco Blume](https://i.ormos.uk/71/70/7170396dca6d9cc90f537b53708e26492df430dbfd8b31df77b808dbd0c813c7.jpg)  
 
 Deep down inside, no one was surprised. After an undefeated Day 2, Phoenix Foundation (Kai Budde, Dirk Baberowski, and Marco Blume) reaffirmed their dominance of the Team Rochester Format. The [previous year](https://web.archive.org/web/20091002000000/http://www.wizards.com/sideboard/event.asp?event=PTNY01), they'd took the tournament by storm, and after claiming [the Team Masters](/en/articles/event-coverage/2002/03-14-pro-tour-osaka-masters-coverage) they were just accepted as the best in the business. Lifetime undefeated isn't just a fancy turn of phrase.
 

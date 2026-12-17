@@ -44,7 +44,7 @@ archive_source:
   sha256: 3cb4eda10e3234f4c2f241099c103d83529da7fa71c806ba036d3ee2869e810e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/939.jpg)*Kai Budde vs. Daniel Paskins*
+![](https://i.ormos.uk/9b/3b/9b3ba22f4fa7ccc3abe7cadcd65cc0380898a1c79b03826e9d9441693c6440aa.jpg)*Kai Budde vs. Daniel Paskins*
 
 There is probably no use telling you who Kai Budde is. Some call him the Juggernaut, some call him the German Finkel but we will settle for three time Pro Tour winner for the time being. Daniel Paskins, famous for his Magdalene joke, is obviously an Englishmen. You know what that means, a lot of witty remarks and a lot of playtesting hard work.
 
@@ -68,7 +68,7 @@ Kai 1-0 Daniel
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/941.jpg)*Kai Budde*
+![](https://i.ormos.uk/5c/db/5cdbb46505151f332615dc4a94e055f3d0f6c7d51b8db27a7d08ef05081f034b.jpg)*Kai Budde*
 
 They both went into sideboard mode still talking about the first game and their decks trading mutual joking accusations of hate metagaming. Here are the changes:
 
@@ -85,7 +85,7 @@ Budde then played a Lin Sivvi and protected with a Reverent Mantra (losing a Def
 
 A second Idol helped the Englishmen's cause and a double Shock brought down Lin Sivvi slowing down the German. The two Idols went into the Red Zone and Budde found a Vanguard to block the second Idol, killing the first with a Sky Marshall keeping his score sheet clean.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/940.jpg)*Dan Paskins*
+![](https://i.ormos.uk/07/93/079337914c1d3557e5dd8fed763e958f651253f9b2a6f9a3b66cd8b1899289bb.jpg)*Dan Paskins*
 
 Still Daniel was in trouble as the lone Defiant Falcon set out to rebuild the rebel horde. He shot down the Falcon with a Seal of Fire but it was a turn too late, there was already a Lin Sivvi on the table once again. Despite losing his last Blue source to a Pillage his recruiting was in full steam.
 

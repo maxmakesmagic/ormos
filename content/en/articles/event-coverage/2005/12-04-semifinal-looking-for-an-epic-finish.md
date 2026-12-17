@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Akira Asahara is still looking flash, now complete with a suit jacket to compliment his Jon Finkel-style shirt and tie - plus the added local flavor of a small, bright green juice box featuring a yellow bird and a red sun. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/sf_asahara.jpg) *Asahara's fashion sense and playing ability was on display.*
+![](https://i.ormos.uk/b7/68/b768bf76351969032e5de5a25c8a766f0c4b25da1cdce1163f69195b4dabb782.jpg) *Asahara's fashion sense and playing ability was on display.*
 
 "Japanese drink of champions?" asked Asahara's opponent, one Frank Karsten, who is dressed somewhat casually in comparison.
 
@@ -66,7 +66,7 @@ He then cast the [Goryo's Vengeance](https://web.archive.org/web/20051204000000/
 
 Karsten 1, Asahara 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/sf_karstenasahara.jpg)*Karsten and Ashara, with a seat in the Finals on the line.*
+![](https://i.ormos.uk/e9/ef/e9ef93400a8518df7077b7b49e545fdd3c39f044bfcfa2fd40248435b0f71d26.jpg)*Karsten and Ashara, with a seat in the Finals on the line.*
 
 Sideboarding:  
  Karsten:  
@@ -96,7 +96,7 @@ In what could be considered a mild declaration of war, Asahara's suit jacket cam
 
 Despite Karsten letting Asahara have the play in Game 1, he elected to play first again for Game 2. The first non-mana spell of the game came in the form of Asahara's [Ivory Mask](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Mask). Karsten responded with a [Gifts Ungiven](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) that put [Cranial Extraction](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) and [Kodama's Reach](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) in his hand, and [Rending Vines](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rending+Vines) and [Hana Kami](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) in the grave.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/sf_asahara2.jpg)*The jacket's off, and Asahara's getting serious.*
+![](https://i.ormos.uk/b7/97/b797325c7ba43414492b710ac63aa140019a5e58a8e5a8228e80a98f52f68454.jpg)*The jacket's off, and Asahara's getting serious.*
 
 A few turns later, Karsten spliced [Soulless Revival](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival) on to his [Kodama's Reach](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), starting the [Hana Kami](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami)-[Soulless Revival](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival) splice cycle of abuse with his [Rending Vines](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rending+Vines) targeting Asahara's freshly played [Genju of the Realm](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Realm). The scoop from Asahara came not long after.
 
@@ -128,7 +128,7 @@ After receiving such a swift and merciless beating in Game 4, Karsten made a sho
 
 As before, both players built up their mana bases with [Fellwar Stone](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fellwar+Stone)s and [Sakura-Tribe Elder](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)s, looking for that big turn to crush the other before they in turn were crushed themselves. Karsten led with a [Gifts Ungiven](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven), again for the [Hana Kami](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) engine, only to have Asahara throw down a big [Enduring Ideal](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal). With Karsten having only six land in play and a [Sakura-Tribe Elder](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), there was some speculation amongst us reporter-types as to whether or not Asahara should have started Confiscating Karsten's green mana sources instead of slapping out the big crowd pleaser, [Form of the Dragon](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/sf_karsten.jpg)*Karsten didn't want to see a 2-0 advantage go down the drain.*
+![](https://i.ormos.uk/8c/f8/8cf8b77cf4e118b1368a5ad3faa51444b1b1bd0a898e35e70d54ea36435ee6d4.jpg)*Karsten didn't want to see a 2-0 advantage go down the drain.*
 
 But [Form of the Dragon](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon) it was, which left Karsten able to play the [Greater Good](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) languishing on top of his library (courtesy of his [Sensei's Divining Top](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)), sacrifice the Elder to draw one and discard his Yosei and two other cards while still having the [Goryo's Vengeance](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance) in hand for the win.
 

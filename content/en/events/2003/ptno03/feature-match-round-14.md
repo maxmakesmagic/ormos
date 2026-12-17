@@ -223,13 +223,13 @@ render_recovery:
 ---
 * * *
 
-![Feature Match: Berkowitz vs. Walamies](http://www.wizards.com/sideboard/images/ptno03/860.jpg "Feature Match: Berkowitz vs. Walamies")
+![Feature Match: Berkowitz vs. Walamies](https://i.ormos.uk/11/7a/117a7a0e657d4d215a6e2c98ec8ce610f545a62417452db09926896ce2eec6d1.jpg "Feature Match: Berkowitz vs. Walamies")
 
 About a year ago, Walamies was about to fall off the Pro Tour, and Berkowitz was playing in PTQs. Since then, Walamies came back with a vengeance on the Pro Tour, Masters and in the World Teams competition, with some great finishes that have put him on the Tour for a while, and padded his bank account nicely. Berkowitz has a Pro Tour Top 8 and a Nationals Top 4 along with a great finish at Worlds. Just goes to show you that in competitive Magic, a year can make a world of a difference.
 
 ### Game 1
 
-![Berk has an impressive board](http://www.wizards.com/sideboard/images/ptno03/861.jpg "Berk has an impressive board")
+![Berk has an impressive board](https://i.ormos.uk/84/53/84532c4b93e19f019a52d9789024b840b1c784267aa9a36bfd472c5226f39d93.jpg "Berk has an impressive board")
 
 Berkowitz had a huge first turn, sacrificing Crystal Vein to play Grim Monolith, Voltaic Key, another Monolith, Metalworker and Sphere of Resistance. On the following turn he played Rishadan Port, along with Grafted Skullcap. Walamies had a Goblin Welder out, which would make life difficult for Berkowitz if he ever got an artifact in his graveyard. After asking a judge if he could use fast effects after the discard part of the Skullcap resolved (the answer is yes), Walamies played Tangle Wire. Berkowitz took his turn and had to discard Myr Incubator on end step, and begged Walamies to Welder it into play. In fact, that's just what he did, putting it into play and swapping it for the Metalworker. An odd play for sure, especially considering that the Metalworker wasn't terribly efficient with the Skullcap going.
 
@@ -239,7 +239,7 @@ Berkowitz 0 - Walamies 1
 
 ### Game 2
 
-![Tomi shows off his love for The King](http://www.wizards.com/sideboard/images/ptno03/859.jpg "Tomi shows off his love for The King")
+![Tomi shows off his love for The King](https://i.ormos.uk/d4/e8/d4e8a022a247cfea88f46b5d007396a28482b0564f02f1fe627c080a04de57eb.jpg "Tomi shows off his love for The King")
 
 Walamies played a first turn Welder with Great Furnace, which Berkowitz destroyed with Wasteland. Two Voltaic Keys followed a City of Traitors, and Walamies began to beatdown with his Welder, lacking any mana beyond his Shivan Reef. Berkowitz's Tangle Wire was absolutely crippling at this point, although he wasn't doing much to produce threats while Walamies was struggling to get something going. On his next turn he played a Welding Jar, and not much more. Walamies finally found another mana source in City of Traitors, and brought out Lightning Greaves. Berkowitz played a second Welding Jar, followed by Chalice of the Void set to one. Walamies untapped and played Voltaic Key, forgetting about the Chalice.
 

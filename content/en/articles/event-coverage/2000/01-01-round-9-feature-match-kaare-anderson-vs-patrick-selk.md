@@ -51,15 +51,15 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/152fm9selkand.jpg)
+![](https://i.ormos.uk/f4/bf/f4bfc02acdc30897500d2312992fdee6daaf2157a816e8029c9cb7d685463ccd.jpg)
 
 After eight rounds of Swiss, only two players remain undefeated and untied: Kaare Anderson (from Santa Monica, California) and Patrick Selk (from Utah). Selk has one Pro Tour under his belt and Anderson doesn't have any (he didn't even have a bye), but that hasn't hurt them at all. Even more surprising than their perfect records may be the decks they are running - Selk is with Counter-Sliver and Anderson in playing Junk.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/150fm9anderson.jpg)
+![](https://i.ormos.uk/6d/a6/6da62ddda95e19f50f0833069a179ea84a36ab781f66ec6badca1137d9bd8d1d.jpg)
 
 Anderson was able to Vindicate Muscle Sliver and Plow Winged Sliver before Selk could get down a Crystalline in game 1. Anderson played out a pair of elephant tokens (Call of the Herd has definitely had an impact on this tournament), but Selk answered with another Winged Sliver - the race was on. Anderson's elephants were hitting harder, but Selk dropped Worship. Alas, the metagame isn't all that friendly to 4-mana enchantments right now. Anderson had a second Seal of Cleansing and that was all he needed to finish off game 1. That was Anderson's 17th game win in 18 games played this weekend, by the way. His only game loss of the event so far was game 1 against Alan Comer in the first round Sunday morning.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/151fm9selk.jpg)
+![](https://i.ormos.uk/6a/5c/6a5c6b747f971d7d0d51d19db0d54778c2ef69dfd10b46a9aa639a86b6d49e79.jpg)
 
 Selk sideboarded in his Meddling Mages for game 2 and used the first one name Call of the Herd. He joked that there was no point to naming a removal spell since Anderson had so many. Anderson went for his own sideboard technology - a potentially devastating Choke - but grunted in pain as Selk calmly Dazed it. Anderson threatened with Phyrexian Negator, but Selk answered with Worship. Selk was able to stop Anderson's first worship answer - a Pernicious Deed - but that Force of Will left him with no cards in hand. Between Deed, Vindicate, and Seal of Cleansing; Junk has a few ways to remove Worship from play. Anderson didn't find one until he was down to his last point of life, but he did then find another Deed and that sent him to 9-0.
 

@@ -79,7 +79,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 ### Community Cup Wizards Team
 
-![Braids, Cabal Minion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Braids%2C+Cabal+Minion)
+![Braids, Cabal Minion](https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg)
 
 ### Shay Hall
 
@@ -103,7 +103,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community Team?** As a former Community Cup champion (alongside teammate Gavin Verhey!) for the Community in 2010 I know what it takes to win. Now I'm using that knowledge for the forces of good instead of the forces of evil...err, I mean, Community!
 
-![Oath of Druids](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oath+of+Druids)
+![Oath of Druids](https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg)
 
 ### Robert Schuster
 
@@ -175,7 +175,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community team?** "Wait, you're saying the Community team won that game? As an analyst, after conducting a rigorous analysis on the game data, my results clearly shows that it was a Wizards team victory. Your claim seems sketchy. Let's just mark that game for the Wizards team..."
 
-![Reveillark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)
+![Reveillark](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)
 
 ### Gavin Verhey
 
@@ -187,7 +187,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community Team?** By building all of the Unified *Ravnica* decks! Also, by winning matches.
 
-![Kiki-Jiki, Mirror Breaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki%2C+Mirror+Breaker)
+![Kiki-Jiki, Mirror Breaker](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)
 
 ### Trick Jarrett
 
@@ -199,7 +199,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community Team?** Through Monty Python-esque taunting!
 
-![Takklemaggot](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Takklemaggot)
+![Takklemaggot](https://i.ormos.uk/59/23/5923bc270780b1ab94b0c202d2cdc5ff883431b0b4c92b9d54e1b70cb50ca5f2.jpg)
 
 ### Michael DiPetrillo
 
@@ -223,7 +223,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community Team?** My team considers me to be the Spikiest member of the Brand Team because I don't back down from a fight and when I fight, I am dedicated to winning. I've already played *Return to Ravnica* religiously, so I know what strategies I win with. Plus, I'm small, cute, and friendly so they won't expect what's coming.
 
-![Necropotence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
+![Necropotence](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)
 
 ### Erik Lauer
 
@@ -247,7 +247,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community Team?** Easy. Niv-Mizzet is my co-pilot.
 
-![Riddle of Lightning](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Riddle+of+Lightning)
+![Riddle of Lightning](https://i.ormos.uk/6d/5e/6d5ed20000945ddd76832616aaf66d6e5536ba75e7cd3b1b43c2ed72ddcf6fe6.jpg)
 
 ### Shawn Main
 
@@ -259,7 +259,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community Team?** Have you seen [Mercurial Chemister](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mercurial+Chemister)? I assume the bombs I've designed will just flock into my packs for RtR Sealed.
 
-![Reveillark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)
+![Reveillark](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)
 
 ### Jason Radabaugh
 
@@ -271,7 +271,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community Team?** Mike DiPetrillo will be in charge of high fives, so I will be in charge of chest bumps. Together, we will be unstoppable.
 
-![Cockatrice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cockatrice)
+![Cockatrice](https://i.ormos.uk/bb/47/bb47427952dcdefcf17f3acbc245855917d5142fd741300681f3467510634afb.jpg)
 
 ### Worth Wollpert
 
@@ -319,7 +319,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community Team?** In ways they'll never see coming. Also, by playing as many colors as possible.
 
-![Warp World](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warp+World)
+![Warp World](https://i.ormos.uk/cc/6d/cc6d59fc02dd6d36f24a086fc11af7be62c8713fe35a4825af6c216592c565ab.jpg)
 
 ### Ryan Spain
 
@@ -343,7 +343,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community Team?** Through inspiring gross overconfidence.
 
-![Fallen Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fallen+Angel)
+![Fallen Angel](https://i.ormos.uk/d7/a0/d7a07d7878961a845ebeabfe1d98cbd4acfa65c9fba9604d38387875468335e4.jpg)
 
 ### Scott Larabee
 
@@ -367,7 +367,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community Team?** I'm pretty good at drafting.
 
-![Wildfire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wildfire)
+![Wildfire](https://i.ormos.uk/3b/66/3b66b0ace65f13b799af6b277178ffbbe3a4035cb53f5466e742313c5208b3a7.jpg)
 
 ### Sam Stoddard
 
@@ -379,7 +379,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community Team?** I've been drafting bad cube decks for half a decade, the Multiball Wacky-Draft is right up my alley.
 
-![Library of Alexandria](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Library+of+Alexandria)
+![Library of Alexandria](https://i.ormos.uk/01/62/0162de25f51aa433d48779350b6a58f6c2c4863d34e442cd4608d6659966e2a1.jpg)
 
 ### Jon Hickey
 
@@ -403,7 +403,7 @@ Bur first! It's time to meet the home team. Here's the Wizards of the Coast team
 
 **How will you help defeat the Community Team?** By threatening—I mean "motivating"—all my employees to play their hardest.
 
-![Sneak Attack](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sneak+Attack)
+![Sneak Attack](https://i.ormos.uk/6e/eb/6eeb503d3a34b4947174e9b93c0c01df5d95222dd5963295a098edbf172d0770.jpg)
 
 ### Chris Kiritz
 

@@ -64,7 +64,7 @@ I classified all archetypes registered by at least two players into separate gro
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thalia%27s+Lieutenant)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eidolon+of+the+Great+Revel)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel)
 
@@ -94,7 +94,7 @@ Finally, Merfolk disappointed at this Pro Tour. The gist of the strategy is to p
 
 # Big Mana Decks
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+[![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine)
 
@@ -140,7 +140,7 @@ Rounding out the group of black midrange decks were Abzan, Jund, and B/G Midrang
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cryptic+Command)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
+[![](https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
 
 Flashing back [Cryptic Command](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) with [Snapcaster Mage](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) is still one of the best things to do in Modern, and Blue Control as a group performed well.
 
@@ -154,7 +154,7 @@ There were also various other lists, all of whom included a bunch of countermagi
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Past+in+Flames)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Past+in+Flames)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narcomoeba)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
+[![](https://i.ormos.uk/3a/e7/3ae7fc5fb7be1f509db982ba359694c8cd7d9a01f80a4e821f3b679927a16d56.jpg)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vizier+of+Remedies)](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies)
 

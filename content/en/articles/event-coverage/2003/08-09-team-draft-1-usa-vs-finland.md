@@ -61,7 +61,7 @@ The American team was trying to catch up in the standings to the front running F
 
 Gabe was largely kidding. The teams were fairly balanced. Tomi Walamies and Justin Gary have had comparable careers with an edge going to Justin. They were both paired up against the unknown player on the opposing team. Tomi's counterpart in captaining the team was Joshua Wagener. Justin was facing off against Arho Toikka.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a696.jpg)
+![](https://i.ormos.uk/c5/5f/c55f667871991b693c0cd1b14223b6909c78b52bf7e27f456acbbd87f093e6c0.jpg)
 
 The most exciting match was the undercard to tomorrow's Top 8 match between Tuomo Nieminen and Gabe Walls. In less than 24 hours they would square off again in a highly debated match-up of Wake vs. Slide.
 
@@ -113,7 +113,7 @@ Tuomo's eyes bugged as Tomi insisted that he select [Gustcloak Harrier](https://
 
 Justin spanked his pack before he opened it. This was USA's last chance to open any *Onslaught* lovin' and needed some card for his so-so blue-red collection of cards. Justin and Josh were rewarded with solid cards but they crossed their fingers at Gabe indicating a counter draft. They couldn't get on the same page as to [Swat](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swat) vs. [Wellwisher](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher) but they finally arrived on the cycler and Justin's opponent got the stall generating elf.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a695.jpg)
+![](https://i.ormos.uk/fa/45/fa45bb188469d1b54660a9e1ac31382cd022d8cfd27077539fb36d46a8fc9147.jpg)
 
 After the first set of packs the decks were starting to take shape. Tomi had the deepest deck at the table; a blue-black number with plenty of flying but no removal. He did have [Cabal Executioner](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Executioner) and a pair of [Haunted Cadaver](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Cadaver)s to help him exploit the [Cover of Darkness](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cover+of+Darkness)-if Josh didn't go black as well. Josh was largely green with a few black cards but he could go with the flow in the next pack and take what came his way.
 

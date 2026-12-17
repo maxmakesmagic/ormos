@@ -70,7 +70,7 @@ If you'd like to put a face with each name, click below to meet our commentators
 
 ![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)**KEN** – Ken Nagle, *Ixalan* lead designer
 
-![](https://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg)**AP** – Adam Prosak, development team
+![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP** – Adam Prosak, development team
 
 ![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_jamessooy.jpg)**SOOYJ** – James Sooy, *Magic: The Gathering Arena* designer
 

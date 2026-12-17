@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a731.jpg)*David Rood vs. Kai Budde* **\[Phoenix Foundation\]**  
+![](https://i.ormos.uk/eb/f9/ebf9711372a4ac57fdbfffb0cc63d4591c507b9ffcb21f558c0e090bd75d8ed4.jpg)*David Rood vs. Kai Budde* **\[Phoenix Foundation\]**  
  A:Dirk Babrowski  
  B:Kai Budde  
  C:Marco Blume
@@ -76,7 +76,7 @@ render_recovery:
  　  
  　一貫して青緑を構築してきた Budde に挑む青白の Rood という構図であるわけだが、やはり誰もが Budde 有利と信じていたことだろう。なぜなら、ニースで一度不覚をとってしまっているものの、プロツアー決勝日の Kai Budde はマジックにおける神の化身そのものとなるからである。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a750.jpg)*Kai Budde is tring to get his 6th Pro Tour Crown***Game 1**
+![](https://i.ormos.uk/74/9f/749f82cc2298d04d3f6c445d1a5298347ee30e6473e6ecfbed6eb411b9821759.jpg)*Kai Budde is tring to get his 6th Pro Tour Crown***Game 1**
 
 　やはり、と言うべきだろうか。ここボストンでも Budde は圧倒的な存在だった。
 
@@ -126,7 +126,7 @@ render_recovery:
 
 　場内からは歓声とどよめきが沸き起こり、プレイグラウンドには駄目押しの 2/2 トークンが 4 体追加される。  
  　  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a761.jpg)*David Rood of 2020*　こうなると、続く Budde のターンはもはや余禄のようなものだった。  
+![](https://i.ormos.uk/62/a2/62a2e48b1af143250c1f8c8e1e1ec114e46e2f079ffb5f4a3ed24b3f0d464622.jpg)*David Rood of 2020*　こうなると、続く Budde のターンはもはや余禄のようなものだった。  
  　大雑把に Kai Budde はすべてのクリーチャーをレッドゾーン（プレイマットの戦闘エリア）に送り込み、David Rood は苦笑いしながら右手をさしだした。
 
 「...やっぱりかなわないね。おめでとう」  

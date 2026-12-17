@@ -65,9 +65,9 @@ Welcome to MaGo Week! Unfortunately, due to some sort of interpreter snafu, “M
 
 Of course, I'm not the only MaGo to be feted today. *Time Spiral* Wizards that show up in the following combos include [Lim-Dûl the Necromancer](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lim-D%C3%BBl+the+Necromancer); [Endrek Sahr, Master Breeder](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder); [Mangara of Corondor](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara+of+Corondor); [Magus of the Mirror](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Mirror); [Magus of the Candelabra](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Candelabra); and [Magus of the Disk](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Disk) (which my Brazilian friends will recognize as the outstandingly named “Mago do Disco”). Even [Tidal Visionary](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidal+Visionary) makes an appearance!
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/371_mago.jpg)
+![](https://i.ormos.uk/76/38/76385dc0cc62781d26b79e847cb873157b3b83c391dd236cf09399b3aee2da18.jpg)
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/371_disco.jpg)
+![](https://i.ormos.uk/ac/09/ac098c99b2a942b2bbc4156b66827c47a1ec17f8e66ff16a99574e7f23e067d8.jpg)
 
 Of course, you're not interested in hearing me blather on and on about myself all day. (Which I'll do. Dare me.) No, you're interested in the answers to The Great Combiner Search test! Unless you've been living under a rock for the past six weeks (I'm looking at you, pill bugs), your life has undoubtedly revolved around this unprecedented promotion run by Wizards of the Coast. (Though it seems that many people who wanted to participate in this accidentally participated in a different promotional test with a similar name we were running at the same time. Oops.) The goal, of course, was to find out who the best Combiner out there is, and the winner will get the unprecedented prize of becoming the Magicthegathering.Combos author!
 
@@ -88,7 +88,7 @@ I know you're eager to find out who won, but first I'll go over the answers to t
 9.   Answers 7 and 8, minus 1
 10.  Answers 9 and 5, minus 4 and 8
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/371_stuffy.jpg)
+![](https://i.ormos.uk/73/4a/734ae72fb60afbb8291e89d051e64cc982d95739832b28db1c29904962b7ddc7.jpg)
 
 **The correct answer is 10.** Any answer that includes 1 is incorrect because it focuses on how this combo is not awesome, which is an unreasonable position given how awesome it is. Answer 10 is right because it's equivalent to answers 2 and 3. Can you believe you instantly win the game with two of the most ridiculous cards in recent memory?
 
@@ -110,7 +110,7 @@ Have [Stuffy Doll](https://web.archive.org/web/20061030000000/https://gatherer.w
 
 **#3) Which 7 of the following 8 cards are most likely not the least appropriate cards to combo with [Paradox Haze](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze)?**
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/371_haze.jpg)
+![](https://i.ormos.uk/c4/35/c435ee7fdecdca7cf7e9c5c3503da878b31819d8e4f2224695cd770de8fe5cb0.jpg)
 
 1.  [Enduring Ideal](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal)
 2.  Bringer of the \[insert color here\] Dawn
@@ -165,7 +165,7 @@ You can't name any of the first four cards because, knowing your juvenile sense 
 4.  You have an unnatural obsession with chinchillas.
 5.  Your deck also contains the [Restore Balance](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance) & [Greater Gargadon](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) combo, which allows you to sacrifice all your lands just before [Restore Balance](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance) resolves for a GargaGeddon effect.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/371_chinchilla.jpg)
+![](https://i.ormos.uk/0a/0f/0a0f0dda766fdcdfea129f584a08c09e5837aa4f5bc2cf37ac371d929b368358.jpg)
 
 **The correct answer is 4.** As any psychoanalyst will tell you, an unnatural obsession with chinchillas is a reason to play the [Nettling Imp](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettling+Imp) & [Durkwood Tracker](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Durkwood+Tracker) combo in your deck. Though, if I may be serious for a minute, intense chinchilla obsession (or ICO) afflicts one out of every eighteen insane people in whatever country you happen to be in right now. If you, or a loved one, is spending more than five hours a day browsing chinchilla websites, pretending to be a chinchilla, and/or hiking the Andes on chinchilla quests, please contact a chinchillologist immediately. With time and treatment, people afflicted with ICO can be weaned down the furry-animal chain from chinchillas to guinea pigs to harmless hamsters. It's not too late.
 
@@ -191,7 +191,7 @@ You can't name any of the first four cards because, knowing your juvenile sense 
 
 **The correct answer is 3.** While it's true that [Sudden Spoiling](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Spoiling) will remove all of [Simic Sky Swallower](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower)'s abilities so [Spawnbroker](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnbroker) can target it *and* will reduce SSS's power to 0 so [Spawnbroker](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnbroker) can trade with it, thus allowing you to pull off an immensely lopsided in-game swap, cheating will do effectively the same thing for a lot less mana. Note that the question asked what the “most efficient” way was, not what the “best” or “most honest” or “least likely to get you kicked out of your play group” way was. This tripped up a lot of respondents who would have gotten the question right had they just spent a little more time reading my mind.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulgorger%20Orgg "Soulgorger Orgg")](https://web.archive.org/web/20061030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulgorger%20Orgg)
+[![](https://i.ormos.uk/be/4f/be4f593d666d4de427abe892f7749231418f76498535ed102bbe38967e2a60e7.jpg "Soulgorger Orgg")](https://web.archive.org/web/20061030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulgorger%20Orgg)
 
 **#10) You just played a Soulgorger [Orgg](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orgg). Which of the following things were you most likely to have done the previous turn?**
 
@@ -250,7 +250,7 @@ With the third combo, however, you wipe out all artifacts, enchantments, and cre
 
 Combo 1 is a trick. It actually deals too much damage, because the 5-mana creature you play would also deal [Pandemonium](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pandemonium) damage. You only need a 4-mana creature with at least 1 power to win the game. Combo 2 is a trick. It costs each time you remove a counter from [Triskelavus](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelavus), so this combo doesn't go infinite – it's just really sick. Combos 3 and 4 are both tricks. They'll each produce infinite mana, but that will just lead to infinite mana burn and you'll lose the game. Think about it, people! You need a [Consume Spirit](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) or a [Demonfire](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire) or something! Combo 5 is a trick. Your opponent might draw a card that ruins your combo, and it's a card you can't get rid of on her turn, and it's a card she can then play on *your* turn (when she's in control of her own actions) even though all her mana sources are tapped. Something like . . . um . . . well, I have no idea. But the loophole is there!
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/371_mishra.jpg)
+![](https://i.ormos.uk/b5/c9/b5c900d03814d6d8d7c4f02072d7830150b96f7b7670e9c29ebff931c2adabb6.jpg)
 
 That leaves the only possibility to be a combo I didn't list. With Mishra in play, you play his Bauble (which is thematically cool) to peek at the top card of your opponent's library, then play [Booby Trap](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap), which Mishra turns into two [Booby Trap](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap)s (cool), and name the card you saw so your opponent takes 20 when she draws that card (cool). If the card you peek at with the Bauble is a basic land (which you can't name with [Booby Trap](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap)), you can just hang on to the Trap in your hand: You've got another shot at the combo next turn since Mishra provided you with a spare Bauble in play. (Cool.)
 

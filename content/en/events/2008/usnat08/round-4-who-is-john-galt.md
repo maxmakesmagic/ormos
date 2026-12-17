@@ -92,7 +92,7 @@ Lachmann had crafted a solid green-white deck, but Szleifer was no slouch himsel
 
 **Game 1** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r4_lachmann_szleifer.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gadiel ‘John Galt' Szleifer and Chris ‘The Doctor' Lachmann</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/33/ed/33edf2e2593d9d22ccb5131e2a35c1894f2208d3b1f32b66c4083fd0d744d79a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gadiel ‘John Galt' Szleifer and Chris ‘The Doctor' Lachmann</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The Doctor won the roll, and they both kept. Doc's Nightsky Mimic was quickly Scarred, and John Galt... er, Szleifer followed his one-drop removal with Fang Skulkin and Scuttlemutt on turns three and four. Even though Szleifer doubled his creatures next turn (Briarberry Cohort and Fang Skulkin #2), Lachmann's turn-three Silkbind Faerie was able to fend them all off. When Chris tapped out for an Illuminated Folio, Gadiel capitalized on the absence of a tapper and quickly swung to totals to 17-13 in his favor. Though Doc's Folio threatened long-term advantage, the short-term was all Mr. Galt.
 
@@ -110,7 +110,7 @@ Gadiel didn't choose to side in anything, though his labored huffs and puffs mad
 
 They both kept their opening seven, and the first play was a Wasp Lancer from Gadiel, answered swiftly by Wickerbough Elder. A Consign to Dreams later, Lachmann looked like he was back on turn four, replaying his Elder and saying go. Szleifer capitalized, quickly dropping Lachmann to 14 and playing his Ghastlord right on time.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r4_szleifer.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Szleifer laughs under the stern gaze of Liliana Vess</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ea/36/ea36d52c97cef56ec344bbf650b871bf00ffb6d95ddfc17629c3f91fc4c19b9c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Szleifer laughs under the stern gaze of Liliana Vess</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 When Doc Lach passed with six mana up (five Forests and a Plains, not exactly an optimal position for an almost mono-white deck), Mr. Galt confessed, "I actually have no idea what you can have." It ended up being an Inquisitor's Snare, but that was okay, because Gadiel had the Desecrator Hag to bring the surly king of Game 1 back to his hand—Ghastlord answer #1, denied. Lachmann untapped and immediately cast Illuminated Folio to search for answer #2.
 

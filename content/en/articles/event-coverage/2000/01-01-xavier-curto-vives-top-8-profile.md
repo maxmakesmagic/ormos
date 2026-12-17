@@ -46,7 +46,7 @@ render_recovery: []
 ---
 **by Sideboard Staff** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/861.jpg)**Name:** Xavier Curto Vives  
+![](https://i.ormos.uk/06/e7/06e78912dea9496bc4362b50695d4428219071ccafaba71f03aafcd1d8e5dce3.jpg)**Name:** Xavier Curto Vives  
 **Age:** 24  
 **Location:** Terrassa (Barcelona)  
 **Occupation:** Student  

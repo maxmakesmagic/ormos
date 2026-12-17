@@ -44,7 +44,7 @@ archive_source:
   sha256: 5135463bf2b992573abccbf7d6700b97fadb36999bc5115676bf878cac05f30c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a994.jpg)
+![](https://i.ormos.uk/b0/dc/b0dcbe6f3d1044cca3a0df008090f055ab28db8a5c1fc0f1c63b20eb81720a4f.jpg)
 
 The Singaporean version of Sam Lau has won his national championships (1999), and made Top 8 at APACs twice (1998 and 2001). He's suffered a mediocre run of limited events since then, and so finds himself with only two byes this weekend. He almost earned a third during a trial yesterday, but dropped his final match when he cast what he thought was a game-winning [Upheaval](https://web.archive.org/web/20020329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval). His opponent tapped five, and Lau realized there was a [Beast Attack](https://web.archive.org/web/20020329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Attack) in his graveyard.
 

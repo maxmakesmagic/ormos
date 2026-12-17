@@ -73,7 +73,7 @@ render_recovery:
   - Electrostatic Bolt
   occurrences: 32
 ---
-![](http://www.wizards.com/sideboard/images/gprim04/qf1_1.jpg) Both players are running Affinity so expect a few quick brutal games.
+![](https://i.ormos.uk/61/b6/61b67c9337df9bbc2e8c06e5d29a88c6a18229d15ee532fccf23a5cd532ffa12.jpg) Both players are running Affinity so expect a few quick brutal games.
 
 Paselli won the die roll and elected to play first. He opened with only a Tree of Tales. A second Tree of Tales followed and powered out an Arcbound Ravager. Gesiot matched with an AEther Vial and then an Arcbound Worker. Paselli went for a Moriok Rigger and Gesiot zipped out a Disciple through a Vial in response. The Ravager came in for only 1 damage as both players kept it cagey.
 
@@ -99,7 +99,7 @@ A Frogmite took up the Plating this time and Gesiot let it through for 9 damage.
 
 The turbo-charged Froggy charged in again and this time the Worker took it for the team. A second Disciple from Gesiot suddenly made it interesting. Eight artifacts hitting the graveyard would be enough to kill Paselli. He needed to find a way through.
 
-![](http://www.wizards.com/sideboard/images/gprim04/qf1_2.jpg)
+![](https://i.ormos.uk/e8/5e/e85e86c4ca019e6c681aafc1aec516bad68d8247de3e77e89d4bc1966002d15b.jpg)
 
 Paselli took to the skies and gave a Nexus the Plating. Gesiot blocked with his own Nexus and attempted to switch the counters from a Ravager to keep his Nexus alive. Unfortunately for him Paselli sac'ed his Chromatic Sphere and nailed the Nexus with another Electrostatic Bolt. The end result was both Nexi and a Ravager in the bin, Paselli down to 7 life and staring down a lethal Moriok Rigger.
 

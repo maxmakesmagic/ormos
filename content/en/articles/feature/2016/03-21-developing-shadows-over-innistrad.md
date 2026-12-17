@@ -136,7 +136,7 @@ My preview card today is just a fun, cool card in its own right without any of t
 
 And the inspiration:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)](https://web.archive.org/web/20160321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
+[![](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)](https://web.archive.org/web/20160321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
 
 Thanks for reading,
 

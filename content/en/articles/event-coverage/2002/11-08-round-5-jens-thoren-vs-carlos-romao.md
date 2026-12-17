@@ -44,7 +44,7 @@ archive_source:
   sha256: 5f9ce55a8c66317cc2a316b5fe35da8c1fb91f8b5f5e60437dd6a85e0b08ef3f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a543.jpg)
+![](https://i.ormos.uk/91/74/9174610ef45b221510a7840380fc0123f17fcebeb2887714c7dbf9fd5177175e.jpg)
 
 Jens Thoren and Carlos Romao have only faced each other twice before in tournament Magic. Each time the winner of the match went on to win the tournament. For Jens it was the Invitational and for Carlos the World Championship.
 
@@ -66,7 +66,7 @@ Carlos put two blue into his pool and payed [Gush](https://web.archive.org/web/2
 
 Carlos continued to play Draw-go and when Jens attempted an [Aluren](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) it drew another Leak from the World Champ. Jens peeled an [Aluren](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) on the next turn but it was met with [Counterspell](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). Finally, Jens got a spell to resolve and he played a [Wirewood Savage](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage) sac'ing his Woodlot along the way. Carlos began the process of rebuilding his resources when he cast AK at the end of the turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a544.jpg)
+![](https://i.ormos.uk/3e/29/3e2912c33d24415ccba94d467540dd4d5451a6cf1190b7ebc6d3506de238c3f1.jpg)
 
 Carlos cast his second main phase spell of the game in [Sapphire Medallion](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sapphire+Medallion). Jens attacked for 2 with the Savage and then attempted the card he had just drawn...
 
@@ -92,7 +92,7 @@ Both players kept their openers and Jens led off with [Hickory Woodlot](https://
 
 Carlos went back to his Draw-go ways and played an [Underground River](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+River) and passed the turn. [Raven Familiar](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven+Familiar) finished off the Woodlot and Jens took a [Brainstorm](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) with it. He then found another Woodlot and played it. Carlos just stayed his course.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a545.jpg)
+![](https://i.ormos.uk/c4/14/c414eda1fbf0a9eea39c58f94dd5a165636678e8496812216cd04e79c893f675.jpg)
 
 Jens payed for the echo on the [Raven Familiar](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven+Familiar) at the cost of a counter on his second Woodlot and swung in for a point of damage. Carlos took another point when he tapped his painland to Edict the Familiar. Carlos seemed happy with the pace of the game and started saying "Go" again. [Brainstorm](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) put the whole combo in Jens's hands but he could not comfortably just go for it. He sac'd a Delta to find a [Swamp](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)—shuffling his unwanted [Brainstorm](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) cards in the process—and cast [Cabal Therapy](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) naming [Counterspell](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). He found instead: [Annul](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul), [Mana Leak](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), [Intuition](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition), [Fact or Fiction](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction), Tog, and a fist pumping World Champion. When Jens reluctantly passed the turn Carlos cast FoF and yielded a Medlalion and AK. The Medallion hit the table and the turn went back to Jens. 
 

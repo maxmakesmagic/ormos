@@ -76,7 +76,7 @@ render_recovery:
 
 ### -Winner: Phoenix Foundation-
 
-![](http://www.wizards.com/sideboard/images/ptbos02/795.jpg)**A:Dirk Babrowski**  
+![](https://i.ormos.uk/80/7a/807ae0a29c092f2fdcc387177739e50a5eb917a5fb5ed65679e96373981c34b0.jpg)**A:Dirk Babrowski**  
 **B:Kai Budde**  
 **C:Marco Blume**
 
@@ -121,7 +121,7 @@ render_recovery:
 
 ### -Finalist: 2020-
 
-![](http://www.wizards.com/sideboard/images/ptbos02/795.jpg)**A:Steven Wolfman**  
+![](https://i.ormos.uk/80/7a/807ae0a29c092f2fdcc387177739e50a5eb917a5fb5ed65679e96373981c34b0.jpg)**A:Steven Wolfman**  
 **B:David Rood**  
 **C:Elijah Pollock**
 
@@ -133,7 +133,7 @@ render_recovery:
 
 ### -3rd Place:Courtney’s Boys-
 
-![](http://www.wizards.com/sideboard/images/ptbos02/798.jpg)**A:Gary Wise**  
+![](https://i.ormos.uk/47/62/47621a53ca89dc8dd011640653ea65bba2797bef88784ad70293fe18c822dff3.jpg)**A:Gary Wise**  
 **B:Neil Reeves**  
 **C:Robert Maher**
 
@@ -153,7 +153,7 @@ render_recovery:
 
 ### -4th Place:Slay Pillage Gerard-
 
-![](http://www.wizards.com/sideboard/images/ptbos02/797.jpg)**A:Jonathan Sonne**  
+![](https://i.ormos.uk/2c/be/2cbe26d7ac54d3249cd07f09bffd0258fd8d40e028b30bc0aeb1dc3d56a75f84.jpg)**A:Jonathan Sonne**  
 **B:Gerard Fabiano**  
 **C:Scott McCord**
 
@@ -176,7 +176,7 @@ render_recovery:
 
 ### ■Japanese MVP: [Fireball](https://web.archive.org/web/20050112212056/http://www.wizards.com/leaving.asp?url=http://www.shop-fireball.com&origin=sideboard_jpstrategy_20021121a)
 
-![](http://www.wizards.com/sideboard/images/ptbos02/896.jpg)[Link:日本勢参戦チーム紹介](/ja/events/2002/ptbos02/tagvyrxs)
+![](https://i.ormos.uk/d1/fa/d1faa9d811a0b02603248990090819e2854ddfe06fdf78a2e5792872128415c6.jpg)[Link:日本勢参戦チーム紹介](/ja/events/2002/ptbos02/tagvyrxs)
 
 　日本勢でもっとも活躍をみせてくれたのはwww.shop-fireball.com（池田剛・岡本尋・信下淳）でした。
 
@@ -194,7 +194,7 @@ render_recovery:
 
 ### ・Hato “Beeam"
 
-![](http://www.wizards.com/sideboard/images/ptbos02/845.jpg)
+![](https://i.ormos.uk/63/7b/637b10dcea115643cba50aef301cddb46e942a312fe197353b1c28b8c62ad363.jpg)
 
 　チーム名のスペル間違いを指摘されて大慌てだったのも印象的なHato Beam。檜垣貴生のワントップというイメージがありますが、おおいそ大礒正嗣と上野一樹もツアー初参戦とは思えない勝負強さを随所で見せ付けてくれました。彼らはFireballとならんで見事に土曜日進出を果たし、[第 9 ラウンド](/ja/events/2002/ptbos02/9-hato-beam-vs-goldmember)にはOlle RadeひきいるGoldmemberを撃破しています。
 
@@ -224,7 +224,7 @@ render_recovery:
 
 ### ・深夜の出禁事件
 
-![](http://www.wizards.com/sideboard/images/PTSD02/743.jpg)
+![](https://i.ormos.uk/60/50/6050c9afe405a6af4d4b28e3d809e862da5481a9540c029432fd7ca55a81874b.jpg)
 
 　Japanese MVPの項でご紹介したとおり、Fireballがちょっとした揉め事に巻き込まれてしまいました。そして、この事件によって会場からの**退場処分**という前代未聞のペナルティーをもらってしまう人物が出てしまいました。それでは顛末を。
 
@@ -253,7 +253,7 @@ render_recovery:
 
 　ともあれ、Fireballのお店に飾られているであろう小切手はちょっとした曰くつきのものだった･･･というお話です。もちろん、ツアーでも滅多にない事件としてこれは取り沙汰されました。もっとも、ツアー本戦終了後の深夜、いわゆる「後夜祭」での出来事だったためそれほどの騒ぎにはなりませんでしたが。
 
-　基本的には全方位外交･･･というか特別な敵味方関係を作っていない日本勢だったわけですが､PTR 一味とは微妙なポジションになったりするのかもしれません。ちなみに、このとき仲裁に入ったスタッフが[Alan Comer](http://www.wizards.com/sideboard/images/PTBAR01/444.jpg)だった！　･･･というのも実はクスリと笑うポイントだった(?)かもしれませんね。ハッハー。
+　基本的には全方位外交･･･というか特別な敵味方関係を作っていない日本勢だったわけですが､PTR 一味とは微妙なポジションになったりするのかもしれません。ちなみに、このとき仲裁に入ったスタッフが[Alan Comer](https://i.ormos.uk/99/d5/99d5da2890e7afd0e0779f1d5ba13a4d21e7f768a2a7c0fc84878a91bb5a4198.jpg)だった！　･･･というのも実はクスリと笑うポイントだった(?)かもしれませんね。ハッハー。
 
 　また、このエピソードはたまたま筆者とホテルで同室だったComerによって語られたとおりに再現されています。そう、嘘っぽいことこの上ないPTRの台詞部分も基本的には誇張ナシだったりするのです。ともあれ、Houston以降に**Peter Szigeti vs. Tsuyoshi Ikeda**なんてマッチアップが実現したなら、それもある意味で因縁の対決ということになるんでしょうか？
 

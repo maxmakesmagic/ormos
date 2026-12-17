@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/714.jpg)*Tsuyoshi Fujita*
+![](https://i.ormos.uk/76/b3/76b30121e85659793ab993113a042de4e53e62987b4741960ddcbc6462e3c1f6.jpg)*Tsuyoshi Fujita*
 
 "It doesn't feel real. It's much more like some kind of dream."
 

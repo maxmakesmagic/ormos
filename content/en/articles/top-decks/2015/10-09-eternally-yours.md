@@ -598,7 +598,7 @@ Legacy is a big format. Really, really big. No, bigger than that, and I haven't 
 
 Vintage is a little smaller of a format, and the changes can be summarized fairly quickly.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+the+Void)](https://web.archive.org/web/20151009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
+[![](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)](https://web.archive.org/web/20151009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
 
 With this restriction, [Mishra's Workshop](https://web.archive.org/web/20151009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop) decks got a little worse. They were the best deck, and now they are just one of the best decks. They are still clearly tier 1.
 

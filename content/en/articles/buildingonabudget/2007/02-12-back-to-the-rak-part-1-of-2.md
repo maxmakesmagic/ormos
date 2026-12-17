@@ -158,7 +158,7 @@ The guild mechanic for Rakdos is hellbent – empty your hand and your spells/cr
 
  
 
-![Rakdos Guildmage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Guildmage)
+![Rakdos Guildmage](https://i.ormos.uk/44/9f/449ff658a9cdebc36488579c4852459b15a1c67e8954d7edb381070070251bf1.jpg)
 
 In my build of the Rakdos deck above, I designed the deck to best circumvent the drawbacks of the hellbent mechanic while trying to play to its strengths. This was achieved in four ways:
 
@@ -169,7 +169,7 @@ In my build of the Rakdos deck above, I designed the deck to best circumvent the
 
  
 
-![Shadow Guildmage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadow+Guildmage)
+![Shadow Guildmage](https://i.ormos.uk/13/84/1384425db91948af3120ab442d4b33ed06bb316072b4e16376ee35f3df117a07.jpg)
 
 The number one card I wanted to add to the Rakdos deck was [Shadow Guildmage](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Guildmage). One of the big problems with the Rakdos Control deck was a lack of a good one-drops. [Shadow Guildmage](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Guildmage) is perfect for this deck – he's repeatable board control and can easily deal with all sorts of nasty early drops, such as [Llanowar Elves](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), [Birds of Paradise](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), and the such. For the cost of one life, [Shadow Guildmage](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Guildmage) turns [Seal of Fire](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) into Seal of Lightning Bolt. He also provides a way to deal damage without attacking, which is key in a world that is now populated by [Desert](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert)*and* [Quicksand](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksand).
 
@@ -269,7 +269,7 @@ He drops [Searing Meditation](https://web.archive.org/web/20070212000000/https:/
 
  
 
-![Jagged Poppet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jagged+Poppet)
+![Jagged Poppet](https://i.ormos.uk/7f/32/7f325965638337fb88ff20795b724574cc19d35cb1ef13b1de5128c11acb99dc.jpg)
 
 **Game 4: AForgottenTome (U/G Combo)**  
  He casts double [Locket of Yesterdays](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Locket+of+Yesterdays), [Whispers of the Muse](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispers+of+the+Muse), [Exhaustion](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhaustion), and Walk the Eons. I drop first- and second-turn [Shadow Guildmage](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Guildmage), follow them with [Phyrexian Totem](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Totem), and begin beating him for seven a turn. He gets no answers and succumbs quickly to my creatures.  
@@ -359,7 +359,7 @@ The deck is humming along a lot better than the last time around, but I still se
 
  
 
-![Seal of Doom](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seal+of+Doom)
+![Seal of Doom](https://i.ormos.uk/a3/92/a392bb1327f59ed81b5f67a28d7b1b5330cbf55bfa60dc8c1a86388dd41ae1a5.jpg)
 
 On the other hand, I'm not happy with [Seal of Doom](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Doom). The main purpose of [Seal of Doom](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Doom) is to kill large creatures that burn can't kill easily, but there haven't been many of those at all over the past few weeks in the casual room. [Greater Gargadon](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) is the main one that I've faced, but since the Gargadon doesn't have trample, it can be played around judiciously. [Serra Avenger](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avenger) dies to [Rift Bolt](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) or to [Seal of Fire](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) plus [Shadow Guildmage](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Guildmage). Basically, I feel that [Seal of Doom](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Doom) has been an underachiever.
 

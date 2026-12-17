@@ -285,7 +285,7 @@ render_recovery:
   - Wonder
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a881.jpg">&#10;        <i>Team Outland 2002 vs. www.shop-fireball.com</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/d1/fc/d1fcede4195c8208d2214f86d9bd0c5d14a0e895b53687578eaf11ece98ee9a8.jpg">&#10;        <i>Team Outland 2002 vs. www.shop-fireball.com</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Fireball**  
  A:岡本尋(RG)  
@@ -317,7 +317,7 @@ render_recovery:
 
 ...と信下は語っているわけなのだが、はたして実際のマッチ運びも彼の予言どおりとなるのだった。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a895.jpg">&#10;        <i>(左から)Nicolai Herzog , Eivind Nitter , Lovre Crnobori</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/f7/27/f727381e31df224319ff6bb5e532b6863092eace06529a65973fc17f1f31042d.jpg">&#10;        <i>(左から)Nicolai Herzog , Eivind Nitter , Lovre Crnobori</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **■Table A:**  
  **岡本尋 vs. Nicolai Herzog**
@@ -383,7 +383,7 @@ Lovre はもう勝ったようなつもりで意気揚々と《修道士》で�
 
 　ここでLovre 《渦巻く砂嵐/Swirling Sandstorm》をトップデッキ!
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a896.jpg">&#10;        <i>www.shop-fireball.com</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/7b/c7/7bc76fda5d91f028262e5f8e3981914fbd028d2ff077a10d5b94fb9b23628e04.jpg">&#10;        <i>www.shop-fireball.com</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　思わぬ落とし穴。青白系のデッキがこのカードをタッチするというパターンは結構あるわけなのだが、それにしても実に効果的な一発だった。
 

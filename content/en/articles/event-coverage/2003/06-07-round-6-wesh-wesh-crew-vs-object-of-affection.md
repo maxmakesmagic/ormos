@@ -54,7 +54,7 @@ Seat A saw Tenenbaum's green-red deck matched against Walamies' black-white deck
 
  
 
-![Grassland Crusader](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grassland+Crusader)
+![Grassland Crusader](https://i.ormos.uk/9a/73/9a73ac274d0bd7e39d988841b9e5ad8d094e1d84bb236f565e468f79812752c3.jpg)
 
 Walamies brought out some high toughness white guys: [Grassland Crusader](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grassland+Crusader) and [Swooping Talon](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swooping+Talon) while Tenenbaum had a bunch of elves including a [Wellwisher](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher).
 
@@ -74,7 +74,7 @@ Walamies 1-0 Tenenbaum
 
  
 
-![Twisted Abomination](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twisted+Abomination)
+![Twisted Abomination](https://i.ormos.uk/09/b5/09b5ea807574b0914648faa740253d77623582f42ad93927edad7016dfa40879.jpg)
 
 In the middle seat Thoren lost game 1. He quickly recovered and took game 2 as Nassif failed to find a fourth land to unmorph his turn 3 [Exalted Angel](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel).
 

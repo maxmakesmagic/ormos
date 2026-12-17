@@ -224,7 +224,7 @@ The principal way to look at the deck is with [Kadena, Slinking Sorcerer](https:
 
 *   [![Leyline of Anticipation](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leyline+of+Anticipation)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Anticipation)
 *   [![Brine Elemental](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brine+Elemental)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental)
-*   [![Mischievous Quanar](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mischievous+Quanar)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mischievous+Quanar)
+*   [![Mischievous Quanar](https://i.ormos.uk/62/29/6229a533fac66d0b629f93ce7773f2aaf38b630cba94b2f272091eabd1f9e5ba.jpg)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mischievous+Quanar)
 *   [![Equilibrium](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Equilibrium)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Equilibrium)
 *   [![Broodhatch Nantuko](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Broodhatch+Nantuko)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodhatch+Nantuko)
 *   [![Primal Whisperer](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Primal+Whisperer)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Whisperer)
@@ -241,7 +241,7 @@ If morphing isn't your thing but copying others' creatures is, then [Volrath, th
 *   [![Verdurous Gearhulk](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdurous+Gearhulk)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdurous+Gearhulk)
 *   [![Consecrated Sphinx](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consecrated+Sphinx)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx)
 *   [![Evolution Sage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolution+Sage)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolution+Sage)
-*   [![Forgotten Ancient](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten+Ancient)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient)
+*   [![Forgotten Ancient](https://i.ormos.uk/93/12/9312962e30c92e7fe16736e4e81ee4e4f309e4857ec0ab983ee01fb3e4907cc1.jpg)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient)
 
 Volrath puts a -1/-1 counter on a creature every turn, which is a benefit when you copy opponents' creatures but a nuisance for your own. While counting on opponents to have some great creatures to copy is okay, you'll want to seed some additions of your own like [Vigor](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor) and [Consecrated Sphinx](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx) (both of which get better when you have two copies of them in play). [Verdurous Gearhulk](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdurous+Gearhulk) can put +1/+1 counters on any of your creatures that Volrath shrunk while also serving as an excellent creature for him to copy!
 
@@ -275,10 +275,10 @@ Powerful cards popular in Commander that *aren't* already in the deck are easy w
 *   [![Watery Grave](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watery+Grave)
 *   [![Talisman of Resilience](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Resilience)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Resilience)
 *   [![Simic Signet](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Signet)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Signet)
-*   [![Sakura-Tribe Elder](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)
+*   [![Sakura-Tribe Elder](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)
 *   [![Breeding Pool](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool)
 *   [![Drowned Catacomb](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowned+Catacomb)
-*   [![Coiling Oracle](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coiling+Oracle)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle)
+*   [![Coiling Oracle](https://i.ormos.uk/01/69/01697972ceea82ab2ebf67a089fb9eb5a18ee2d1572c4a95aa900af0d88dc62b.jpg)](https://web.archive.org/web/20190822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle)
 
 On the mana side, there are easy upgrades hanging out in Standard, Modern, and beyond.
 

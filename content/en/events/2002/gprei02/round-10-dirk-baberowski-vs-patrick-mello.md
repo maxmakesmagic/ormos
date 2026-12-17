@@ -71,7 +71,7 @@ render_recovery:
 ---
 At the end of day one two decks were left with perfect records at the top of the standings. Both of them were the same red deck. Experienced German pros Patrick Mello and Dirk Baberowski had confessed to not testing much and turned up with sligh decks based around lots of goblins and the Piledriver. With a lot of the French opting for Suicide Black and Reanimator not putting in much of an appearance it turned out to be a good metagame choice.
 
-![](http://www.wizards.com/sideboard/images/gprei02/a932.jpg)
+![](https://i.ormos.uk/d9/2f/d92f1d4aa40591c69fe4059b08a2fe0d7c579cdfcd69e7d36ecdcd9c173775a1.jpg)
 
 "Ah, first blood," Baberowski announced running in his Raging Goblin. He followed it with a Piledriver.
 
@@ -87,7 +87,7 @@ The next turn seemed to turn it for Baberowski. A Flunkies came into play on his
 
 Baberowski 1-0 Mello
 
-![](http://www.wizards.com/sideboard/images/gprei02/a934.jpg)
+![](https://i.ormos.uk/75/45/7545f16c9ed0ab4452780b2f944fb5c43f51527f771494f04887a0e8217956d8.jpg)
 
 Mello made Baberowski go first and soon Raging Goblins were zooming past each other into the red zone. Unfortunately both of Baberowski's lands were painful Barbarian Rings as he followed his Goblin with some Flunkies. Mello had to lay a Ring of his own but a Dart on Baberowski's Raging Goblin kept the Flunkies cowering at home.
 
@@ -103,7 +103,7 @@ Game 3 Baberowski got to the Scroll first again but he was stuck at two land, a 
 
 Mello kept the screw up with his port but Baberowski seemed to have a never-ending stream of Lava Darts to annihilate Mello's little Goblins.
 
-![](http://www.wizards.com/sideboard/images/gprei02/a933.jpg)
+![](https://i.ormos.uk/41/e1/41e1dcfce726bc989b1aca66d5a80a2014196f7abd78d4bf4518186197ac198b.jpg)
 
 Finally Baberowski found a third land to bring his port into control. He chose to summon a cadet instead, looking to empty his hand and bring the Scroll into play.
 

@@ -78,7 +78,7 @@ For those unfamiliar with the rules of the format:
 *   Engineered Plague, Tsabo's Decree, Endemic Plague, Circle of Solace, Peer Pressure, and Unnatural Selection are banned due to their tribe-wrecking natures
 *   There are no sideboards
 
-![Tribal Wars](http://archive.wizards.com/global/images/mtgcom_feature_137_pic1_en.jpg)
+![Tribal Wars](https://i.ormos.uk/2c/70/2c70631d3a1cd298de3e8feb9013c9292a0d91cbf698e47ee53f6bf12ead5ad1.jpg)
 
 That's it! So let's start with a look at the Zombie decks…
 
@@ -301,7 +301,7 @@ Ramon asked me to build him a black and/or red deck for this part of the event, 
 
 After getting destroyed by Patron Wizard more than once in the Casual Casual room with the Angels, I switched to the Zombie deck for a change of pace, and much to my surprise, I really liked it. It had a great creature curve and some wonderful cheap removal that was fast enough to reliably knock out Voidmage Prodigy before El Patrón would come on line. Terminate, for being of a single purpose, turns out to be one of the most versatile cards in Tribal Wars. I didn't like all the Pyre Zombies, Undead Gladiators, and Gempalm Polluters in the original deck and I ended up taking most of them out for Corpse Harvesters and a bunch of "utility Zombies." Further playtesting showed the Harvesters to not be worth the trouble, but Noxious Ghoul was crazy good. I upped the number of Ghouls from 0 to 1 to 2 to 4 in about an hour's worth of games. They can kill just about anything, including Crimson and Obsidian Acolytes, Beloved Chaplain, Ward Sliver, and as many Wellwishers as you please. With two on the board, even Ravenous Baloths will drop like flies. The deck wouldn't have been nearly as good without them.
 
-The last big change came when I was trying to find some better way to break stalemates than Keldon Necropolis. A search revealed Deadapult, and I tried out two copies in place of the often-dead Cover of Darkness. Wow, is Deadapult insane. "![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif): Shock something" is a nice ability to have, and with Reanimators and graveyard recursion, you never run out of fodder. I'm very pleased with the way my deck turned out, and my 3-0 record with it was just what I needed to recover from the previous day's mishaps.
+The last big change came when I was trying to find some better way to break stalemates than Keldon Necropolis. A search revealed Deadapult, and I tried out two copies in place of the often-dead Cover of Darkness. Wow, is Deadapult insane. "![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif): Shock something" is a nice ability to have, and with Reanimators and graveyard recursion, you never run out of fodder. I'm very pleased with the way my deck turned out, and my 3-0 record with it was just what I needed to recover from the previous day's mishaps.
 
 ### Goblins
 

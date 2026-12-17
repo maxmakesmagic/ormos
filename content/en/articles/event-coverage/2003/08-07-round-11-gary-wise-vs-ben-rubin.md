@@ -44,7 +44,7 @@ archive_source:
   sha256: 046e3e0c14e2d25bd6c5f970c67a94748341588a765b1c6b7e681140d214176c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a775.jpg)"I think I have played Ben more than any other player at high level events..." mused Gary. Never one to miss a chance for a barb, Ben asked dryly, "How's your record?"  
+![](https://i.ormos.uk/51/aa/51aab0a85a12723ecb9b6e83490f86326641f960dd94eda90ac443acbf7191a9.jpg)"I think I have played Ben more than any other player at high level events..." mused Gary. Never one to miss a chance for a barb, Ben asked dryly, "How's your record?"  
  Stuff like that rolls off Gary's back though and he merely answered, "I think 2-3-1—not sure."
 
 The two players have both seen their fair share of success in a variety of tournament types from Grand Prix to the Pro Tour to the defunct Masters Series but today they are clinging onto a shred of hope for a shot at Sunday and a decent money finish. They were both 5-4-1. When asked how his Extended deck for tomorrow was shaping up Gary laughed and asked, "Why? Do you have one I could borrow?"
@@ -65,7 +65,7 @@ Gary – 1 Ben – 0
 
 Ben mulliganed his openers with a cry to the rafters, "Almighty! What have I done? I pray every night!!!" His second hand was more acceptable and they were off. Ben played a morph and Gary made another 3/3 Brawler with the help of a [Twisted Abomination](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a773.jpg)
+![](https://i.ormos.uk/01/d1/01d180229d97d2c10332349ecda46f5d8076c48d412f91a546958099d8c2e299.jpg)
 
 Ben did not have a fourth land and played the mighty [Mistform Warchief](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Warchief). It did seem pretty mighty when he double blocked the Brawler on the next turn and used the Warchief's ability to become a bird and returned it with his [Raven Guild Initiate](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven+Guild+Initiate). Gary played a [Toxin Sliver](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toxin+Sliver).
 
@@ -77,7 +77,7 @@ It was Ben's turn to control the air now and he played a face-up [Ascending Aven
 
 He used the extra mana to pay for a [Crowd Favorites](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crowd+Favorites). Gary was on the ropes and had to play a [Wingbeat Warrior](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingbeat+Warrior) in the hopes of eating the freshly replayed Aven but Ben had the [Pacifism](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) for the win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a776.jpg)Gary – 1 Ben – 1
+![](https://i.ormos.uk/59/b4/59b4491b5797320df4a0e249a9adb0166dc7a9a831b6ca5a61f4e6ca8bc28ea2.jpg)Gary – 1 Ben – 1
 
 ### Game 3
 

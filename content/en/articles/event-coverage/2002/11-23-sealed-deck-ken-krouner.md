@@ -60,7 +60,7 @@ A few days before Grand Prix Los Angeles, I spoke with Ken Krouner between draft
 **BB:** How many byes do you have this weekend?  
 **KK:** Three byes, on rating. All those 6-0’s at worlds really paid off.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/998.jpg)
+![](https://i.ormos.uk/64/70/6470fb82eb2d0a75f8e5a85cd317b0397f24fbe5340a69ff8da88863a646a2ff.jpg)
 
 The players were given the signal to open their decks, so Ken began to build.
 

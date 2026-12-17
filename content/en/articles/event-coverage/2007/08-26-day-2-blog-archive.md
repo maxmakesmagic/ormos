@@ -89,7 +89,7 @@ render_recovery:
 
 ## Sunday, Aug 26: 11:21 a.m. - Round 10: Pedro Motta vs. David Irvine
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Motta.jpg)*Brazil's Pedro Motta was the only player entering this round at 9-0*
+![](https://i.ormos.uk/a0/32/a032bd408bc61e33ff3d8547dd3ddd948fc6669b3565f49b0d9908797de6e201.jpg)*Brazil's Pedro Motta was the only player entering this round at 9-0*
 
 The opening volley of Sunday competition saw of two of yesterday's undefeated face off at table 1. Representing Brazil was Pedro Motta, scoring the maximum amount of wins with his grandeur-iffic mono-red deck. Opposite Pedro was David Irvine, hailing from Miami, Florida, hoping to topple the giant and score a win with his RGW aggro deck, a popular choice on the weekend.
 
@@ -98,7 +98,7 @@ Game 1: David started off with a two drop, the growing [Kavu Predator](https://w
 Motta: 0  
  Irvine: 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/World.jpg)*Tarmogoyf holds off the world*
+![](https://i.ormos.uk/4b/d9/4bd948e0b8b9a8f610f65a727d8ca6590da8a0e73d64d16f4d5e0338df70e27c.jpg)*Tarmogoyf holds off the world*
 
 David: "That was…a perfect draw"  
  Pedro: "It happens."
@@ -108,7 +108,7 @@ Game 2: Fortunes reverse, and this time it was Pedro who retained dominance. His
 Motta: 1  
  Irvine: 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Irvine.jpg)*David Irvine*
+![](https://i.ormos.uk/e2/ff/e2ffed9b61f1a8ce79415321b1617c97717da2ac9a3e249eeb34841ce2c16521.jpg)*David Irvine*
 
 Game 3: Before Future Sight, mono-red was very much in vogue, partially due to its power and partially by the way it kept mono-white in check. But Future Sight brought in [Tarmogoyf](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), a card that made many mono-white decks G/W (although there is a mono in the top 64), and some say made pure red decks unplayable. Clearly Pedro Motta would have disagreements on the viability of an all-red deck, but it is true the Goyf can be tough. In this final game, things began well for the Brazillian with Dead//Gone on a [Riftsweeper](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftsweeper) and a [Keldon Marauders](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keldon+Marauders) ready to brawl. Yet the lost creature, the split card, and a [Terramorphic Expanse](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse) gave Irvine a 3/4 [Tarmogoyf](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) on the third turn, happy to step in the way of any number of 3/3s. Pedro seemed a bit frustrated, playing a morph and passing back with Keldon Maurauders on defense. Note to readers: [Keldon Marauders](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keldon+Marauders) playing D is not a sustainable strategy.
 
@@ -123,7 +123,7 @@ Motta: 1
 
 ### What card were you most excited to see in Tenth Edition?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_Pelcak.jpg) *John Pelcak: [Incinerate](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate)* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_Thompson.jpg) *Gerry Thompson: [Treetop Village](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_Vargas.jpg) *Luis Scott-Vargas: [Quirion Dryad](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Dryad)* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_Rubin.jpg) *Ben Rubin: [Mind Stone](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone)* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_Boyes.jpg) *Ricky Boyes: [Mogg Fanatic](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_aDaRosa.jpg) *Antonino Da Rosa: [March of the Machines](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines)*
+![](https://i.ormos.uk/e0/be/e0be512faeb553d494ad238b615b92f4a90c3fe25775adbd3e6b31232b34c286.jpg) *John Pelcak: [Incinerate](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate)* ![](https://i.ormos.uk/80/d5/80d5fb5a70d744c181eae16de688946a850a8362d1aeac9a8240dfdee0339a3d.jpg) *Gerry Thompson: [Treetop Village](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)* ![](https://i.ormos.uk/81/9e/819ee075d0823380537786f1d7e22cb6ffb5ec392ad8684b0540a212e17aa4bf.jpg) *Luis Scott-Vargas: [Quirion Dryad](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Dryad)* ![](https://i.ormos.uk/a3/f1/a3f15914e008dbdc4df7f1dfd470796d2b851572c549d4aabe697657bb659d5c.jpg) *Ben Rubin: [Mind Stone](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone)* ![](https://i.ormos.uk/b6/20/b620b9b0606aa7d843d0d5cfe7fdcc9216d7e637150b8e30bb44e033a4f683dc.jpg) *Ricky Boyes: [Mogg Fanatic](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)* ![](https://i.ormos.uk/27/9c/279c63134c211e6816e8bf00eb18696302ab69483372676cbe2f37bb4b75454f.jpg) *Antonino Da Rosa: [March of the Machines](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines)*
 
 ## Sunday, Aug 26: 1:34 p.m. - What's Out There?
 
@@ -475,7 +475,7 @@ This list is my personal favorite as I'm a sucker for a [Desolation Giant](https
 
 *by Noah Weil*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Hron.jpg)*Pro Tour Geneva champion Mike Hron*
+![](https://i.ormos.uk/95/9b/959ba7b1a5100277cbdf7ae64cec3da5be775e4e7ef946332a945e1c7f36edc9.jpg)*Pro Tour Geneva champion Mike Hron*
 
 Round 12 brought two very established pros to the fight. Mike Hron was an old-school player from Wisconsin who recently came back to win Pro Tour Geneva. André Coimbra, if you can believe this, hailing from Coimbra, Portugal, has been a remarkably consistent PT and GP competitor over the last few seasons. Both were experienced with their decks and with high level play. Both were within shooting distance of a top 8 berth, and scoring a win here would bring the feat that much closer.
 
@@ -485,7 +485,7 @@ André started as well as deck could, with a third turn [Mwonvuli Acid-Moss](htt
 
 The excitement seemed to drain out of the match as the players began the methodical process of accumulating mana and cards. Coimbra had a [Void](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void) in hand since the first turn, but seemed unwilling to raw it out with a particular number. Instead, he cast the occasional mana source and began charging his [Fungal Reaches](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungal+Reaches). André's mana reached [Bogardan Hellkite](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite) levels, but he chose not to use it right away. Instead, he waiting until his opponent transmuted [Tolaria West](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolaria+West). In response to the transmutation, Coimbra played his Dragon. Mike reflected and cast [Pact of Negation](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation), then fetched an [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth) to pay for it. Acid-Moss here would be game, but no dice for the Portuguese player. A couple of turns later André laid a big [Tarmogoyf](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), but it wasn't any larger than the Teachings-fetched Urborg-powered [Tendrils of Corruption](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption). Hron over 20 life had to feel comfortable, and even Radha hits didn't get his mood down.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Andre.jpg)*Portuguese pro André Coimbra*
+![](https://i.ormos.uk/47/07/4707b6c71b107cbd1c40fe091b52a78687450b580511d12e7024113d9978e555.jpg)*Portuguese pro André Coimbra*
 
 Coimbra was in an interesting spot. His hand contained another red Akroma and [Molten Disaster](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Disaster), two cards strong against the countermagic of Mike Hron. He also had [Void](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void) to push anything else through. However Mike had his Mystic Teachings in full swing, and even with a hand torn apart his flashback would still be available. André settled for continuous land charges and swinging with Radha when appropriate. Hron had enough of sitting on his thumbs, and used one of his tutors to fetch another, and used that one to fetch [Haunting Hymn](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Hymn). The Hymn was savage, and left Coimbra only with his [Molten Disaster](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Disaster). André made an error here, casting a topdecked [Mwonvuli Acid-Moss](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mwonvuli+Acid-Moss) on Hron's Urborg before attacking with Radha. Mike let the sorcery go, but not before aiming a large Tendrils at the legendary Elf. Mike certainly would have taken the two points had Radha attacked before the land destruction. Either way, Hron was above 30 at this point with Coimbra's momentum deflating badly. A pair of [Shadowmage Infiltrator](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator)s from Hron necessitated that split second [Molten Disaster](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Disaster), putting Coimbra out of options. Mike Hron felt perfectly safe in casting his own [Bogardan Hellkite](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite), screaming in for 10. Mike had his Pacts and Tendrils backup, and after a very long game, Coimbra had to scoop to the 5/5 flier.
 
@@ -494,7 +494,7 @@ Coimbra: 0
 
 With the first game taking 35 minutes, André knew he needed to win quickly in order to take the match. Luckily, his sideboard offered the tools for exactly that.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Lobotomy.jpg)*This was not the result of Lobotomy*
+![](https://i.ormos.uk/92/c8/92c80218b6144112235069f5fc9606229dfb6a87f0aa24804b143b3db7a0fe72.jpg)*This was not the result of Lobotomy*
 
 Game 2: André looked at his opening hand, full of strong cards and sketchy mana. He clearly gave the hand more thought than normal, realizing the precarious situation he was in with the round time. But Coimbra played it safe, sending it back for an acceptable six. Hron was fine with his starter, and the players again went at it. Coimbra on the play went [Coalition Relic](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic), and used it to power out his lynchpin sideboard card, [Wild Pair](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Pair). He had to take some hits from [Shadowmage Infiltrator](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator) to pull it off, but the enchantment promised big effects for the Portuguese. His next turn's attempt was [Avalanche Riders](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avalanche+Riders). Promising doubles, Hron couldn't let it hit and threw out his [Pact of Negation](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation). Hron's cards were flowing, but the Pact meant down shields for a turn. Coimbra unfortunately couldn't put something together and just focused on more artifact mana and charge counters. Hron was drawing like crazy, but most of his topdecks seemed to be more ways to draw cards. André did find a creature, a [Radha, Heir to Keld](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radha%2C+Heir+to+Keld), and got it into play. Mike Hron seemed ready to weather the storm, but at high life he couldn't be worried.
 
@@ -503,7 +503,7 @@ Game 2: André looked at his opening hand, full of strong cards and sketchy mana
 Coimbra: 1  
  Hron: 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Combo.jpg)*Something is going on here…*
+![](https://i.ormos.uk/a2/25/a22590828d0ea62821cb92c0d3a039c6aaf532cd4261d1cbe71ac53b511faf0f.jpg)*Something is going on here…*
 
 Game 3: With the clock rapidly ticking down, both players needed to hit high gear if they wanted to sneak a win. This clearly favored Coibmra's combo deck, but even he needed resources to set things up.
 
@@ -518,19 +518,19 @@ Final result:
 
 As mentioned in the beginning of the weekend, this tournament finds itself next to San Francisco, in a nice part of the town known as San Jose. Here are a few of the more beatific areas around this Grand Prix.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Trees.jpg)*These beauties are everywhere*
+![](https://i.ormos.uk/a8/2d/a82d2f1b10a89147eb9af3a519e36a50efa6d20645b711663695c403baf388a7.jpg)*These beauties are everywhere*
 
 Coming from the Pacific Northwest, crystal clear sunny days filled with palm trees, are a nice treat. Repeated implorations on head judge John Carter to move the tournament outside has fallen on deaf ears.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Fountain.jpg)*Where to keep your cool*
+![](https://i.ormos.uk/3c/22/3c22c9edc709574d089fb67e34cad63712bf2f7d6e02953a50a2dd20ebb80119.jpg)*Where to keep your cool*
 
 Fountains aren't out of place in your average city, but not too many are street level(although I'm told it's common enough in California). With their location and this weather, these fountains were made for cooling off. One nameless competitor was already seen splashing around, although whether it was in jubilation or anger or thirst this reporter couldn't say.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Tech.jpg)*Ultimate Tech*
+![](https://i.ormos.uk/7a/fe/7afeb99c842ed921eb62e8ada4fb84c9fddba4e6bb0874b927aef186a066bc1c.jpg)*Ultimate Tech*
 
 In a stroke of serendipity, this tournament is connected to a building known as The Tech. May the best innovator win!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Machine1.jpg)*San José is powered by these perpetual motion machines.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Machine2.jpg)  
+![](https://i.ormos.uk/93/05/9305ecfd11622e275e92594ec57f86841c4ac7fc5284773cbd752df92fb0a25c.jpg)*San José is powered by these perpetual motion machines.*![](https://i.ormos.uk/c4/11/c411bdefe4d43f9006b7dcf369b801ff60281a3e278b655de1d8cfaf80647258.jpg)  
 
 ## Sunday, Aug 26: 3:30 p.m. - Round 13: Kyle Goodman vs. Paul Cheon
 
@@ -559,7 +559,7 @@ Cheon had mana advantage and also an [Urza's Factory](https://web.archive.org/we
 
 Goodman attempted to put up a fight, but fell to the swarm of assembly workers when Cheon cleared the way with removal for the defenses.
 
-![Academy Ruins](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Academy+Ruins)
+![Academy Ruins](https://i.ormos.uk/40/a8/40a82fad64626e2961224d7baf5803e5884ff70462c7815528f0d588b39fddb6.jpg)
 
 Goodman 1  
  Cheon 1
@@ -573,7 +573,7 @@ Goodman defeated Cheon 2-1
 
 *by Zaiem Beg*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Silveira.jpg)*Robson Silveira*
+![](https://i.ormos.uk/2b/c8/2bc8dca05936c67d44c07ccf716e203c2d5ca15252c7b53775c4c5676a22d710.jpg)*Robson Silveira*
 
 Luis led off winning the die roll and commented, "I've won every die roll except one this tournament." After going to six, Robson countered with his own mulligan to six, then thought a long time before going to five in this critical match.
 
@@ -581,7 +581,7 @@ With only five cards in hand, Robson got in an early Looter Il-Kor and [Call of 
 
 Luis needed answers. He resolved a [Careful Consideration](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration), but on the next turn his [Foresee](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foresee) got countered by [Mystic Snake](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake). He followed up with a [Void](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void) for four, taking out the [Mystic Snake](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) but missing on the [Riftsweeper](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftsweeper) and [Riftwing Cloudskate](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate) in Robson's hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Sign.jpg)*No one knows what this card says*
+![](https://i.ormos.uk/bf/e2/bfe2720ccc3f286aa97961a68e2b5323e78560fbc0622fb4218e7cdbb2f6e5c6.jpg)*No one knows what this card says*
 
 Still looking for the cards that would let him take the game over, Luis resolved a second [Careful Consideration](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration), eliciting a sigh from Robson. With the [Mystical Teachings](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) he needed in hand, he searched for [Strangling Soot](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot) to remove Robson's only on-board threat.
 
@@ -594,7 +594,7 @@ Robson: 0
 
 Robson elected to go first and started off with a shadowy bear when he grafted onto his Looter Il-Kor, then played [Call of the Herd](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd). The elephant met a Tendrils, but Robson was able to keep the pressure on with another elephant.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/LSV.jpg)*American Luis Scott-Vargas*
+![](https://i.ormos.uk/4a/e2/4ae2560b095ea5f9ccc6c9e581f1125ef2f5ab3a800e283f8e2db6163a650526.jpg)*American Luis Scott-Vargas*
 
 Luis had a [Foresee](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foresee) he really, really wanted to resolve, and it was a [Foresee](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foresee) that Robson really, really didn't want to resolve. [Foresee](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foresee) ran into a [Delay](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delay), and three turns later when it would come into play, it got [Delay](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delay)ed again. However, Luis dropped a [Bogardan Hellkite](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite) on the table and things were not looking good for Robson, who was grasping at straws for the win.
 
@@ -608,4 +608,4 @@ Luis Scott-Vargas defeats Robson Silveira 2-0.
 
 ### What is your favorite format of all time?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_KK.jpg) *Ken Krouner: Odyssey Block draft* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_Tormos.jpg) *Ervin Tormos: I love Time Spiral limited* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_Sandler.jpg) *Noah Sandler: Onslaught/Legions/Scourge draft* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_Saunder.jpg) *Nathan Saunders: Invasion Block constructed* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_McDaniels.jpg) *Chris McDaniels: Singleton* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_Saito.jpg) *Tomoharu Saito: Champions Block constructed*
+![](https://i.ormos.uk/26/9f/269fe46735688cd982c3a4508ec3fea71f86ba27304a3f8e336ca426081080d9.jpg) *Ken Krouner: Odyssey Block draft* ![](https://i.ormos.uk/ef/77/ef773aacf274a037a9464894b0c95d5894dae66542c26289399a759230c73d72.jpg) *Ervin Tormos: I love Time Spiral limited* ![](https://i.ormos.uk/a5/1d/a51d6bf19cc732994e72ec0842ab16a9c46dbe766d7171b95db47de4bb1cbd0a.jpg) *Noah Sandler: Onslaught/Legions/Scourge draft* ![](https://i.ormos.uk/4c/54/4c5468d2310c3bf5d2723b96a769d3db592b02a2fd81a76e137eee21d46b6b5d.jpg) *Nathan Saunders: Invasion Block constructed* ![](https://i.ormos.uk/64/28/6428f6ce91582d9bca66bf87e362ea8e9ab8e51af6e25c63ba26b14a8f677fe5.jpg) *Chris McDaniels: Singleton* ![](https://i.ormos.uk/09/09/0909973f8a4ca32fe6e87a8c33cb38d0173d89c0a5e5d9ad6410ee21c2ca67d8.jpg) *Tomoharu Saito: Champions Block constructed*

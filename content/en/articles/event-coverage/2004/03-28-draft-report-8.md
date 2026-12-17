@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## Drafting With Eugene Harvey and Mike Turian
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcol04/dr1_1.jpg)
+![](https://i.ormos.uk/43/40/43405a99c78c01c534f79ed0441f56f7b872d88f6ba86fda272006e7d9671bc3.jpg)
 
 Eugene Harvey and Mike Turian are two of the more recognizable names in Magic today. Both have multiple tournament successes, and both came out of Pittsburgh as part of team CMU, although Eugene is more recent. Today they would be sitting next to each other for the draft, and Matt Linde, across the table from them, shook his head when he saw this. In booster draft, though, drafting with a teammate to your right is not necessarily the best thing - if they share your card valuations, they can easily end up drafting the same colors to your right, taking the best cards before you can get to them. Eugene was doubtless hoping this did not happen. There were no other big-name players at table 1, but each of them got here with a very good performance yesterday.
 
@@ -76,7 +76,7 @@ Mike had one more real decision to make - his next pack had another [Arcbound Br
 
 Mike was overall happy with his deck. The [Arc-Slogger](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger) was an obvious first choice, and he explained that when the second pack was missing a common but still had the [Looming Hoverguard](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Hoverguard), he knew the player on his right, Josh Lampert, was not playing blue, as there is no blue common that should be taken over the Hoverguard. Also, he knew that Josh had played R/G yesterday in the sealed, and hoped that Josh would be selecting green cards again today. From there on he saw no reason to rethink his color choices.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcol04/dr1_2.jpg)
+![](https://i.ormos.uk/5c/06/5c06f844c0658797ab5366ba557df0571090a50e7eeb2a0705a40ef4b0bb810b.jpg)
 
 Mike also kept an eye out for black cards after he ended up with the [Leaden Myr](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr) and two red/black Talismans, but didn't see any [Essence Drain](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain)s in Darksteel that might make him splash. He is running a couple sub-optimal cards, but expects the rest of his deck to make up for that. He is expecting to 2-1 with his deck, as he thinks that there is a really good white deck somewhere at the table that will give him problems.
 

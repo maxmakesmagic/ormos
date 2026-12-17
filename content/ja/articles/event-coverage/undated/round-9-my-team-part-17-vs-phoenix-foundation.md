@@ -37,7 +37,7 @@ archive_source:
   sha256: 2df5e6bacb816a37fdea57a106067bcf7cb3bb06648b88eafedd8ac5e1c6ae0c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a847.jpg)
+![](https://i.ormos.uk/a6/4c/a64c006fa8c1c01845cb4395ad579288762c9e77c536846fa583bb4060b32bf9.jpg)
 
 My Team Part 17  
  Player A: Gary, Justin  
@@ -69,7 +69,7 @@ Shvartsman Alex vs. Budde Kai
 
 Alex 1 - Kai 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a849.jpg)
+![](https://i.ormos.uk/25/d8/25d8381dbfaf0f075c3ca6561e96dca64881812a34319c5d5d69e04b18ff7689.jpg)
 
 ### Game 2
 
@@ -100,7 +100,7 @@ Alex 1 - Kai 0
 
 　Alex 1 - Kai 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a848.jpg)
+![](https://i.ormos.uk/89/12/891291f1e912c0ce725d8089ecbb9a0920447b8f482f92f2c153bb43572ec03f.jpg)
 
 ### Game 3
 

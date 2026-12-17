@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/925.JPG)
+![](https://i.ormos.uk/fa/4d/fa4dad433aa1eaa4273cc4b088ea9d97f166c1429241fa5241fe7659a914779a.jpg)
 
 This round saw regular Japanese Sideboard feature contributor Masashiro Kuroda square off against a fixture in the coverage, Tsuyoshi Ikeda of the top team Fire Beat in a mirror-match most dire. As far as mirror-matches go, the green-black mirror is one of the worst. The presence of Spike Weaver and the nigh-impossible to kill Spiritmonger makes for some ugly stagnation.
 
@@ -71,7 +71,7 @@ Oh no, indeed. Now he could cycle a Spike Feeder for two life a turn, AND have a
 
 Finally, Kuroda found a Pernicious Deed to break things wide open. It stayed on the table for a turn. Kuroda needed every last mana to wreck the board. However, Ikeda's habitual use of the Recurring Nightmare caught up with him. He had been wisely leaving it in play to protect against Duress, but he left it on table again after the Deed was in play. Kuroda blew everything up, and the twin Plaguelords left nothing in their wake.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/926.JPG)
+![](https://i.ormos.uk/5d/06/5d06f17326091b6dffe4278045075da9259d912fe0e4df4e6ceb2e6adc386a33.jpg)
 
 Ikeda had gained plenty of breathing room from all that Feeder nonsense, but he was still shocked when Kuroda dropped a Spiritmonger. He needed a big draw, and fast. He slammed his deck. His card-for-card copy of Mike Pustilnik's Vegas deck offered up the lone maindeck Choke. Ikeda managed to laugh at his ill-fortune.
 

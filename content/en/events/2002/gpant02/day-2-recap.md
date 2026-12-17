@@ -53,7 +53,7 @@ archive_source:
   sha256: b4fc369db82e8ebf2c2baadab1cb8e4b2de90e51fbbb987fb898b3cafe146cdc
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpant02/a874.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The Top 8</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b5/e3/b5e34ea37e7d691240dbd0e62ab1f187280a0ee5394f516c0d0e3e7c35682f72.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The Top 8</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The Grand Prix came home to Antwerp at Hanger 26 on the bank of the river Schelde, a mere ten minutes away from WotC's European Headquarters. A total of 615 competitors, mainly from Belgium, France, Germany and the Netherlands turned up for another chance to battle it out with the "black" set. Surprisingly, none of the high profile American players chose to make the journey.
 

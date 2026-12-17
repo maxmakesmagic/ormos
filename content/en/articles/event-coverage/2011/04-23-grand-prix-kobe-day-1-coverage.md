@@ -167,7 +167,7 @@ The first Grand Prix held in Kobe, a decade ago in 2001, was a record breaker. N
 
 The Finals saw two of the country's biggest stars squaring off: Itaru Ishida and future Player of the Year Shuhei Nakamura. Ishida's blue-white-red control deck proved victorious as he became the first Kobe champion.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPkob01/834.jpg)
+![](https://i.ormos.uk/ea/c8/eac8f76ae577820dbea40dd44dc67a45c7b206223a3d111561a590c513f2cb18.jpg)
 
 Read more from the event in the [coverage archive](https://web.archive.org/web/20110423000000/http://www.wizards.com/sideboard/event.asp?event=GPKOB01).
 
@@ -1028,7 +1028,7 @@ A [Spectral Procession](https://web.archive.org/web/20110423000000/https://gathe
 
 Naoto Sekine 1, Kenji Tsumura 0
 
-![Stillmoon Cavalier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stillmoon+Cavalier)
+![Stillmoon Cavalier](https://i.ormos.uk/09/16/091657c43f6a0480079284013ef013d40b53368c678c99bd4321cca9d8fff3d5.jpg)
 
 Though he had managed to win the first game, Naoto Sekine found himself in a bit of a hole to kick off the second, having to take a mulligan while his opponent opened on [Stoneforge Mystic](https://web.archive.org/web/20110423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) for [Sword of Feast and Famine](https://web.archive.org/web/20110423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine). Naoto also had a Mystic, but his fetched [Mortarpod](https://web.archive.org/web/20110423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod). The Germ token could help him keep his opponent's weenie creatures under control, but because it was black it was unable to deal with Kenji's next threat: a [Stillmoon Cavalier](https://web.archive.org/web/20110423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stillmoon+Cavalier). The 2/1 effectively had protection from Sekine's deck, and it promptly picked up [Sword of Feast and Famine](https://web.archive.org/web/20110423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) and began putting Kenji ahead in the game.
 
@@ -1212,7 +1212,7 @@ Joining Kuroda here in Kobe is fellow Hall of Famer Tsuyoshi Fujita. Fujita-san 
 
 Also joining these Hall of Famers here in Kobe are three Japanese Pro Tour winners. Shuu Komuro, who won Pro Tour Nagoya in 2005, is here. No doubt he will be in attendance here when the Pro Tour returns to Nagoya in a couple of months as well! Makahito Mihara, the World Champion from 2006, is in attendance as well. Lastly, Kazuya Mitamra, the Chief himself, is slinging cardboard for a chance at the Grand Prix Kobe title!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/fin3.jpg)*Shuu Komuro* ![](https://i.ormos.uk/8b/64/8b64a446739b2d75f4be9e25c0aac29d67c7c5745bd7e1f79683d9b3f3b6e403.jpg)*Makahito Mihara* ![](https://i.ormos.uk/6f/44/6f44ae4ce341a9ce3d9a80c0987fc0364da5abc08fa33d1c281e37d7a671aac3.jpg)*Kazuya Mitamra*
+![](https://i.ormos.uk/91/54/9154ac1f33fc27f651c5fcd39760112228b8ebf9bf5a5462b27fb9d5a6fc4831.jpg)*Shuu Komuro* ![](https://i.ormos.uk/8b/64/8b64a446739b2d75f4be9e25c0aac29d67c7c5745bd7e1f79683d9b3f3b6e403.jpg)*Makahito Mihara* ![](https://i.ormos.uk/6f/44/6f44ae4ce341a9ce3d9a80c0987fc0364da5abc08fa33d1c281e37d7a671aac3.jpg)*Kazuya Mitamra*
 
 It's great to get out to these events and see these players who have been so integral to the rise of Japanese **Magic** still going strong. If past results mean anything, it doesn't appear that they'll be stopping anytime soon, either. The long-term appeal of **Magic** is what keeps them coming back. That, and the social aspect of getting to see their friends and enjoy a weekend of playing the game they clearly can't live without. Honestly, that's why all of us dinosaurs of **Magic** keep showing up to these events. We want to have fun, and there's no better way to do that than with a deck and a friend.
 

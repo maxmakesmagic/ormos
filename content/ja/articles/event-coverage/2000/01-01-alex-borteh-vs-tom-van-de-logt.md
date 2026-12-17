@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Machine Head の Van de Logt 対 Merfolk Opposition の Borteh。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/469.jpg)
+![](https://i.ormos.uk/15/83/15831d6e280add0dbe38f1faa954689475652cbeaa583d370fc1db91eb38b777.jpg)
 
 ### Game 1
 
@@ -65,7 +65,7 @@ Tom Van de Logt 1-0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/465.jpg)
+![](https://i.ormos.uk/12/bf/12bf426741f65b5a0f39d5c9c748bbee4cf0f9c98cbd415ba6bf4ff81f47004e.jpg)
 
 Borteh またしても先攻。  
  今度こそ・・・と、Merfolk of the Pearl Trident 、Vodalian Merchant と連続して挽回をはかった。  
@@ -87,7 +87,7 @@ Borteh は挽回をはかって 4 ターン目に Static Orb をセット。時�
 ここで Borteh も根性で Opposition をトップデッキ。一矢酬いる構えを見せた。  
  Van de Logt は Addle で Bouncer\*2、Orb、Response という中から Response を捨てさせた。ここで Van de Logt は Urza's Rage を Merchant に向けてキャスト!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/462.jpg)
+![](https://i.ormos.uk/aa/4d/aa4d3b52f807a6c89cc43193c2b8be9fa01d25b088ef6b74dbdfbb414cc1e661.jpg)
 
 マジックは流れを支配したものが勝つゲームだと熱心に主張するものたちは数多い。  
  そして、この日の Van de Logt はそのすばらしい証明例であったと断言できるものだろう。

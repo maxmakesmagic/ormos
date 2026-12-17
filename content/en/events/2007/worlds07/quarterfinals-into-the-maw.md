@@ -91,7 +91,7 @@ render_recovery:
   - Riftsweeper
   occurrences: 132
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/qf3_huber_otsuka.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kotaro Otsuka and Christoph Huber meet in the Quarterfinals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/29/fd/29fdfffc2e1bc2a7f53e4f86dc3223cf2bf2c086f3b5014859ece8eec0c40f91.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kotaro Otsuka and Christoph Huber meet in the Quarterfinals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Two tired-looking **Magic** players sat down bright and early to play their first round of single elimination cards. Kotaro Otsuka, a Japanese player, had made it to the table on the back of his Makeshift Mannequin deck. A States creation, the pile of 60 sought to generate a long-term advantage by repeatedly abusing the evoke and comes-into-play abilities of cards like Mulldrifter and Shriekmaw with Makeshift Mannequin. Christoph Huber, from Switzerland, was playing one of two breakout decks on the weekend: Black-Green Elves. The most populous deck in the Top 8 Huber had distinguished his version by featuring not one planeswalker but two in the form of Garruk Wildspeaker*and*Liliana Vess.
 
@@ -115,7 +115,7 @@ Huber got to start the second game with a full grip and made two land drops on h
 
 Otsuka quickly played a Snow-Covered Swamp on his turn before considering the rest of his options. Were the 1/1 Elves worth using a Shriekmaw evoke or Nameless Inversion on? Apparently he thought they were as he opted to spend his turn taking one out with the ‘Maw. When Christoph missed a land drop on turn three the play looked even more ingenious, and the Japanese player was happy to repeat on his fourth turn, burning the second Elf with a Nameless Inversion. Huber continued missing land drops for the second game in a row.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/qf3_walkers.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Joining the match are planeswalkers.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/85/11/85111c6572db8b6c4f5a021a251d516a144b9e7e726060fdb28b3a4d66705c57.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Joining the match are planeswalkers.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Liliana Vess and Garruk Wildspeaker.”\]To get his beat on, Otsuka added an Epochrasite and Shadowmage Infiltrator to the board before showing a small sign of excitement or nerves: he began shuffling his cards quickly back and forth in his hand. Christoph managed a Nameless Inversion to stop Shadowmage Infiltrator, then found a third land to Profane Command back one of his Llanowar Elves, leaving the life totals at 17–14 in favor of his opponent. The Swiss player wasn’t going down without a fight and, finally at four mana thanks to the Elf, he managed to make a Masked Admirers on his next turn drawing into an actual fourth land.
 
@@ -149,7 +149,7 @@ Otsuka 2, Huber 1
 
 **Game 4** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/qf3_huber.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Christoph Huber was top seed coming int the Top 8.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/85/71/8571a79d3114c212c3437f5fd2cc2397eee43d4121ffab6f4475df7d7fb7afcd.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Christoph Huber was top seed coming int the Top 8.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Kotaro had a bit of breathing room left, needing to win Game 4 or a possible Game 5 while Huber was still entirely out of room with which to maneuver. He needed to force a fifth game and win that to continue his run in the individual portion of the day’s events and still neither player let on what they were thinking. Kotaro was so still it seemed he might fall asleep at any moment but when he said, “I play” to indicate wanting to start the fourth game, the two were off again.
 

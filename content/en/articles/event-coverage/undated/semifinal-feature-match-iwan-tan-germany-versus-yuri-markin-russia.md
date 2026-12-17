@@ -37,7 +37,7 @@ archive_source:
   sha256: c9cf5208e32f983b4bc3352791d760bbf1ad0ae0dc27fe8b99a08b764ccfb50e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/874.jpg)*Iwan Tan vs. Ryan Fuller*
+![](https://i.ormos.uk/41/76/417667ea8b9dc17824cb805e6b7b3b5ee19843fc2393da934ff050898b8922e3.jpg)*Iwan Tan vs. Ryan Fuller*
 
 Iwan wanted me to mention the designer of his deck, Torben Twiefel. No doubt he was pleased with his countryman's work, as it had now put him through to the semi-finals of the Grand Prix. He faced up to Yuri Markin playing The Solution.
 
@@ -51,7 +51,7 @@ Tan tried to cast a Skizzik to race with but of course he had just given Yuri an
 
 Iwan certainly wasn't out of it though, since he used Urza's Rage to kill his own Plague Spitter in his turn, then a Flametongue Kavu to clear Yuri's side of the board. Markin played yet another Crimson Acolyte and another Voice of All.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/877.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/41/b9/41b9e0f841c5b92fbd6fcfb3d1d2c859bff49419bda0ad3bc91955b2fade09fd.jpg)*Ryan Fuller*
 
 Tan topdecked again with a Plague Spitter that cleared out the Crimson Acolyte and Yuri had a Galina's Knight. The Spitter brought the life-totals to Yuri on 6 and Iwan was on 4, and Yuri had an unblockable Voice of All in play. He used a couple of Absorbs to get out of danger range, and Iwan scooped since he didn't want to die to his own Spitter.
 
@@ -73,7 +73,7 @@ Neither player played anything as the Familiar beat down Yuri to 16. Yuri even d
 
 Iwan's Addle drew an Absorb from Markin, and the German used the opportunity to cast the best card in his hand, Plague Spitter.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/876.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/c8/94/c894a912ade9a3275bfd91cc97211d89b22474e39a15c453157af167442eea4a.jpg)*Ryan Fuller*
 
 Yuri played a pair of Meddling Mages, naming Flametongue Kavu and Skizzik which did not feature in Tan's hand. Iwan attacked with the Plague Spitter and cast Ghitu Fire to put Yuri on 11.
 

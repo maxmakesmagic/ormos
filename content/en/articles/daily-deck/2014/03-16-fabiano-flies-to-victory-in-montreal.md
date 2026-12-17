@@ -63,7 +63,7 @@ render_recovery:
   occurrences: 8
 ---
 amp;channel=magicamp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
--->![](http://wizards.com//mtg/images/daily/events/gpmon14/trophy.jpg)  
+-->![](https://i.ormos.uk/8a/a6/8aa6bda12d0ec69cd70c4b6b7609f961757b0efcfc060f655db2a7b471cf2cea.jpg)  
 
 A total of 1,622 players put Grand Prix Montreal on the record-sized event map for Canada. Like its sister event over the same weekend in Bueno Aires, Montreal pulled in a fantastic number of competitors from the world over. Here, it was all about *Born of the Gods* and the Limited environment its created. 
 
@@ -79,7 +79,7 @@ Will white continue to reign as the color du jour from *Born of the Gods*? Grand
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpmon14/day1) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -88,7 +88,7 @@ Will white continue to reign as the color du jour from *Born of the Gods*? Grand
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
   
@@ -924,7 +924,7 @@ Will white continue to reign as the color du jour from *Born of the Gods*? Grand
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmon14/Robertson.jpg)
+![](https://i.ormos.uk/d4/87/d487007a9df229a956f1680c88d03d1f060faf345d1c19c572f992a1931d67fc.jpg)
 
 Ian Robertson
 
@@ -956,7 +956,7 @@ Both [Retraction Helix](https://web.archive.org/web/20140316000000/https://gathe
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmon14/Parker.jpg)
+![](https://i.ormos.uk/3b/07/3b074e622cf72b9512326995893484570764ef58e041cd5702e6dc9ece04562d.jpg)
 
 Brock Parker
 
@@ -987,7 +987,7 @@ White-based Heroic decks. White has a million great cards that all work well tog
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmon14/Gomes.jpg)
+![](https://i.ormos.uk/4f/ca/4fca76b8ebc0fd6839ce8619524121244fc70016cc05634dea3c7a751d69caa0.jpg)
 
 Ben Gomes
 
@@ -1018,7 +1018,7 @@ Blue-Green with [Griptide](https://web.archive.org/web/20140316000000/https://ga
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmon14/Alt.jpg)
+![](https://i.ormos.uk/db/e0/dbe00e3aaddf759f4a233d2c8c424c2c037944a3f65b9520f612d753f91d7105.jpg)
 
 Judah Alt
 
@@ -1049,7 +1049,7 @@ Blue-based decks with [Retraction Helix](https://web.archive.org/web/20140316000
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmon14/t8fournier.jpg)
+![](https://i.ormos.uk/2c/63/2c63f0fad8ba0125d91e2e2fd097e0ce2bb3f1c452167e22d5f8f36165ae5fc1.jpg)
 
 Daniel Fournier
 
@@ -1080,7 +1080,7 @@ Daniel Fournier
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmon14/t8chang.jpg)
+![](https://i.ormos.uk/00/33/003397d3ab96cc6afd72bf1992aff315cdb0cf1b465db65b5a9ef8e2761b938b.jpg)
 
 Morgan Chang
 
@@ -1111,7 +1111,7 @@ Morgan Chang
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmon14/Fabiano.jpg)
+![](https://i.ormos.uk/a1/81/a18195f1b6e8bf678219a458cfeedda267d1e11074c4b1ffdd36acd22544fbf1.jpg)
 
 Gerard Fabiano
 
@@ -1142,7 +1142,7 @@ Prerelease champion at The Adventurer's Guild in Harrisburg, Pennsylvania
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmon14/t8shiels.jpg)
+![](https://i.ormos.uk/0e/c6/0ec6c20ac1506f988d476df28b895696272b420a7910735b25ccd17cf1a092d7.jpg)
 
 Dave Shiels
 
@@ -1192,7 +1192,7 @@ The Match
 
 Game one was an arduous affair. After some early trades, including a two-for-one off [Lightning Volley](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Volley), Alt was moving ahead with a [Hopeful Eidolon](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) enchanted with [Observant Alseid](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid) and [Dragon Mantle](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle). Robertson was stuck on four land with just [Forlorn Pseudamma](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forlorn+Pseudamma) and [Baleful Eidolon](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Eidolon). He took another hit from the big [Hopeful Eidolon](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon), trying to peel his fifth land. Alt summoned [Evangel of Heliod](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangel+of+Heliod) and got four tokens. Robertson missed on land and tapped out for [Pheres-Band Tromper](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper). 
 
-![](http://wizards.com//mtg/images/daily/events/gpmon14/qfAlt.jpg)  
+![](https://i.ormos.uk/f8/3e/f83e7857a18aba0581584f7b0bb6bd85a090a643647f9f0ab4d80da5c863977e.jpg)  
  *Judah Alt* 
 
   
@@ -1209,7 +1209,7 @@ Alt 1 - Robertson 0
 
 Fans at the rail who took a break after the marathon first game (during which fully two of the other quarterfinals finished) wound up missing the second entirely. Alt wound up playing a one-land hand and didn't find a second before Robertson had out [Nyxborn Wolf](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Wolf) and [Pheres-Band Tromper](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper). 
 
-![](http://wizards.com//mtg/images/daily/events/gpmon14/qfRobertson.jpg)  
+![](https://i.ormos.uk/3b/75/3b75b371c33e89822ab468b084c0ecc37081d3aff29d6ed3eaeb3c99324bda07.jpg)  
  *Ian Robertson* 
 
   
@@ -1237,7 +1237,7 @@ Ian Robertson defeats Judah Alt 2-1
 
 Gerard Fabiano most recently graced the Grand Prix Top 8 stage last year at Charlotte. The then-record breaking event demonstrated that skill is not something always lost to time, as Fabiano's history stretches over a decade into the past. What sets Fabiano apart from most high-caliber players is his "unorthodox" table manner. Talkative, friendly, and gregarious to the crowd and camera means you rarely forget his presence at an event.
 
-![](http://wizards.com//mtg/images/daily/events/gpmon14/fabiano_quarter.jpg)  
+![](https://i.ormos.uk/95/bf/95bf4fd10266e699b6d5ee2f7683c74f67e863e2fe184530a2111ba2d9eef5a6.jpg)  
  *Gerard Fabiano* 
 
   
@@ -1318,7 +1318,7 @@ Despite the stakes, both players were relaxed and in good spirits. Fournier had 
 
 Fournier added [Omenspeaker](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker), forcing [Kiora](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora) to go on the defensive. Chang hit six land and went big with [Shipbreaker Kraken](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipbreaker+Kraken). Fournier was ready with [Hero's Downfall](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), getting a laugh from Chang. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmon14/qfchang.jpg)  
+![](https://i.ormos.uk/06/ff/06fffdb93bcce22f1ceaf4134bd8e8e3f76f44ab14b62935857a556cca95ca02.jpg)  
  *Morgan Chang* 
 
   

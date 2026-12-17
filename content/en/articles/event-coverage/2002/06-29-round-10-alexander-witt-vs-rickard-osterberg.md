@@ -44,7 +44,7 @@ archive_source:
   sha256: 34bdbc585ee0d322ac99d8311c40e008e263930f419062b2bd0467482a33e86b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a870.jpg)
+![](https://i.ormos.uk/2b/04/2b040ddf9ea7d549f3b22e9df9fe031c61a6f014116f5bef7619e71b02164bca.jpg)
 
 We have had Witt here before this weekend so lets just run through his introduction really quickly: he was the first player ever to win a Masters after grinding in. He was also quite generous with his prize money. Across the table a name you might recognize from last year's block season. Rickard Österberg won an *Invasion* Block Constructed Grand Prix in Warsaw.
 
@@ -91,7 +91,7 @@ A first turn Duress from Witt got Fact or Fiction over Probe, the rest of the ca
 
 A few turns later he found a second Familiar and got it into play without problem. In fact his draws had been pretty good because when Witt tried to Probe him he had the perfect Circular Logic for it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a872.jpg)
+![](https://i.ormos.uk/18/fe/18feee5a99efdff06b3286771cc84f26bc0270d60b578f5e0fe94e6d23e48d49.jpg)
 
 On the following turn he returned the favour, this time with success, dropping Alexander down to a single card in hand. The Dutch did have Psychatog in play but Österberg had control of the game. To further stall the table the Dutch played his own Familiar.
 

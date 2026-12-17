@@ -1090,7 +1090,7 @@ It has taken me a couple of weeks but I am finally returning to the card pool I 
 
 I was going to tackle the card pool myself the following week but in the wake of Grand Prix Columbus I opted to trot out some JSS decklists instead. Scott Johns gave me another week to avoid diving back into the pool when he asked me to be the on-topic columnist for that day of the Hidden Gems theme week. I have to confess I was happy for the distraction. Every time I tried to figure out how I would build the decks for this card pool I felt stymied. 
 
-![](http://www.wizards.com/grandprix/images/NEW_GP.jpg)
+![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
 I could not figure out what was so difficult about the process that prolonged my procrastination. After all, I have actually experienced some level of success in this arena. Not only have I won money at a Team Pro Tour and a Team Grand Prix but I rarely miss the finals of a Team PTQ or Grand Prix Trial when I play in one and I have played with a wide variety of teammates. I am reasonably good at this—in fact it might be my strongest suit in the game. With nothing else on my plate this week—and Grand Prix DC coming up on Saturday--I decided to dig my heels in and try to build these decks.
 

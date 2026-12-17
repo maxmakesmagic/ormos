@@ -100,7 +100,7 @@ Until then, let's talk about Demons!
 
 Do you know what is cool? 
 
-![Juzam Djinn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Juzam+Djinn)
+![Juzam Djinn](https://i.ormos.uk/82/24/8224b00bac6033ce32d54391ee46aed3e28b27fcb700316c5253d3346034449b.jpg)
 
 Just look at him. Look at how he holds his puny owner between his fingertips. 
 

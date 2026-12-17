@@ -98,7 +98,7 @@ Krempels had a first turn Symbiote, and Postlethwait played a Worker along with 
 
 The Shaman attacked and the Worker blocked, and the Shaman bounced back after damage went on the stack. When it was replayed, Postlethwait was waiting with Mana Leak. Still, he was on the ropes, and Krempels looked to take full advantage. He played a Skullclamp, and on the following turn sacrificed a Herald to get another Shaman. It blew up another land, and Krempels played another Shaman from his hand to leave Postlethwait with only a Darksteel Citadel. Still, all the while, the Disciple had been activated many times, and Krempels was at nine. Postlethwait played a Great Furnace along with a Welding Jar, and ended his turn. 
 
-![Craig Krempels](http://www.wizards.com/sideboard/images/usnat04/sf1_2.jpg "Craig Krempels")
+![Craig Krempels](https://i.ormos.uk/c4/59/c459fcbae54ee9d3874ccad807fd5cd808c8cf27674883f954e6b82b41283756.jpg "Craig Krempels")
 
 Wood Elves provided a land and two cards off Skullclamp, and a bounced Shaman targeted Great Furnace. In response, Postlethwait sacrificed it to Shrapnel Blast, dealing six thanks to the Disciple and bringing Krempels down to three. Postlethwait drew and smiled as he played a second Welding Jar, effectively one dead artifact away from winning the game. That is, until Krempels played Duplicant to remove the Disciple. In response, Postlethwait sacrificed both Jars to bring Krempels down to one. Still, with only a Darksteel Citadel on the table, he was going to have trouble putting up a fight. Luckily, he drew Glimmervoid off the top, and cast Pyroclasm. This killed off most of Krempels' massive elf army, although he was able to save one with a Symbiote activation. Unfazed, Krempels played Kamahl, Fist of Krosa, and won the game a turn later.
 
@@ -114,7 +114,7 @@ Postlethwait- 1 Krempels- 2
 
 ### Game 4
 
-![William Postlethewait](http://www.wizards.com/sideboard/images/usnat04/sf1_3.jpg "William Postlethewait")
+![William Postlethewait](https://i.ormos.uk/66/bb/66bbbf00d59290cd0fb838a6af058921fbcb966f91219b9151a57281206359fa.jpg "William Postlethewait")
 
 Postlethwait mulliganed his opening hand. The following six cards contained four artifact lands and two Shrapnel Blasts, which wasn't good enough to keep. He had a second turn Ravager, and Krempels destroyed it with Oxidize, after playing Birds of Paradise. Postlethwait played Frogmite and a Skullclamp, which was also destroyed with Naturalize. This had been a fairly impressive draw considering that Postlethwait went down to five, but Krempels just had all the right answers. Wood Elves, a second Birds and Wirewood Herald helped him build up, although he was still waiting for the right catalyst to pull far ahead. Naturalize targeted Seat of the Synod to draw a Jar sacrifice, and Krempels got what he needed when he played Skullclamp. It went through the Herald to get a Shaman, destroying the Seat. With plenty of one toughness creatures to cycle through, Krempels quickly drew into more and more threats and answers. Postlethwait was left with only two Darksteel Citadels for permanents, and Kamahl sent Krempels to the finals.
 

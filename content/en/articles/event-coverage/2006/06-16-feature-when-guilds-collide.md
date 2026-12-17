@@ -51,7 +51,7 @@ Only three guilds have shown up in any significant numbers without any third col
 **Orzhov:** Black-white decks have made a strong showing in Standard, and that success has transferred to Team Block as well. The exact composition of the decks varies greatly, from quick aggro-discard combinations to plodding [Hour of Reckoning](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Reckoning) concoctions, but they all pack versatile removal and hard-to-answer threats.  
 **Key cards:** [Mortify](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify), [Ghost Council of Orzhova](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova)
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 **Rakdos:** Discard, burn, removal, card advantage - these are the ingredients of the best Rakdos decks, all off which try to win the game quickly by tripping opponents up before they can set up their mana. This is the black deck with the lowest overall mana curve in the format, and is the best place to stick [Dark Confidant](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant).  
 **Key cards:** [Dark Confidant](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant); Lyzolda the Blood Witch; [Rakdos Guildmage](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage); [Crypt Champion](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Champion)
@@ -90,7 +90,7 @@ The other three-color combinations (GRB, UBR, WGR) do not appear to be major pla
 
 Even with the requirement that you can't have more than four copies of a single card between all three decks, some teams have opted to let one player "have it all," and play a four-plus color deck. Often this means that his teammates have to "donate" one of their dual lands so that it can be fetched out with [Farseek](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), but the teams that do it agree that having an "everything" deck is the best way to use every good card in the format.
 
-![Demonfire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonfire)
+![Demonfire](https://i.ormos.uk/9c/e2/9ce2906d2a4de39a4593f155f93ee786eaffdc8c0225a96492ef8e387b4b2918.jpg)
 
 **Four-plus color control:** These decks involve every spare removal spell, counterspell, and Wrath, combined with a healthy mix of mana fixing and finishers.  
 **Key cards:** [Farseek](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), [Simic Sky Swallower](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower), [Demonfire](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire)

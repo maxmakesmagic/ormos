@@ -44,7 +44,7 @@ archive_source:
   sha256: 685ab4b7db030d203d4970f59d22fef447ac84e73a2a4fd3c1e6ebaaa054b864
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/807.jpg)*Pro Tour Barcelona*
+![](https://i.ormos.uk/63/19/631981d2befa665fce3eb682db096e875557d62d04b84c4719cbc9131564cfe2.jpg)*Pro Tour Barcelona*
 
 Pro Tour banners hung from the streetlights for blocks around La Farga L'Hospitalet. This was mostly to help players make their way from the Metro on Barcelona's twisting roads, but it gave the event a real presence. It was as if the conference center could not contain this much raw Magic talent, and the weight of it would tear down the doors and flood across the city. Unsuspecting citizens would start Rochestering like a bunch of frenzied Finkels. It's hard to deny the excitement that comes from seeing the best square off. The night before the roar of three hundred pros vying would fill these halls, thirty-two of the elite assembled for the Masters. Their group was completed by Satoshi Nakamura and Tuomo Niemenen who survived six rounds in the Gateway.
 

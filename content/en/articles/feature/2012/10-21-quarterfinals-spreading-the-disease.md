@@ -70,7 +70,7 @@ render_recovery:
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf3)
 
   
 [Eduardo Sajgalik  
@@ -87,7 +87,7 @@ Yuuya Watanabe
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/sf1)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/sf1)
 
   
 [David Ochoa  
@@ -102,7 +102,7 @@ Yuuya Watanabe could only laugh as I asked which one of them would win. "He has 
 
 Watanabe most feared [Inkmoth Nexus](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) from Chew, while Chew was not looking forward to facing [Liliana of the Veil](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil). Watanabe agreed that she would be his best asset.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_chew_watanabe1.jpg)
+![](https://i.ormos.uk/01/f0/01f03505d21ab6c66a821eed289f85c7f356437368205629a59c41b26c5c88d7.jpg)
 
 *Kelvin Chew and Yuuya Watanabe get settled into what is not a favorable matchup for the Player of the Year... at least for the first game.* 
 
@@ -116,7 +116,7 @@ Watanabe drew for the turn, and folded his arms (probably trying to hide the bit
 
 Chew cracked the Catacombs, and then a [Misty Rainforest](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest) to fetch a pair of [Forest](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s. He then cast [Rancor](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) on the [Ichorclaw Myr](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorclaw+Myr). Watanabe exhaled noisily, and began running some numbers, tapping rhythmically on the table as he explored each branch of his decision tree. He responded by feeding a land in Chew's graveyard to his Shaman to cast [Victim of Night](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Victim+of+Night) on the Myr. Chew kicked a [Vines of Vastwood](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vines+of+Vastwood) in the Myr's direction, and Watanabe calmly scooped up his cards.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_chew1.jpg)
+![](https://i.ormos.uk/9f/17/9f175d2851c56f055c9ebdac388d29dfa10b55141ebbde9ce4db1477329396f5.jpg)
 
 *Chew's early attacks were poisonous and plentiful.* 
 
@@ -136,7 +136,7 @@ Chew again started the game with a [Noble Hierarch](https://web.archive.org/web/
 
 The Confidant fed Watanabe a [Thoughtseize](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), and he drew a [Stomping Ground](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground). He played the Tomb untapped, falling to 16, and attacked Chew down to 14. He then main-phased a [Victim of Night](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Victim+of+Night) on the [Glistener Elf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistener+Elf), and [Lightning Bolt](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)ed the Hierarch.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_watanabe1.jpg)
+![](https://i.ormos.uk/1f/d2/1fd21185d94ba15bb1b858d23ee8b691b5dc722206c4479ea9e5eee2032dffa4.jpg)
 
 *Watanabe remains composed as he lets his sideboard increase his chances of fighting off infection.* 
 
@@ -172,7 +172,7 @@ Unsurprisingly, Watanabe played his Confidant, having drawn an [Overgrown Tomb](
 
 The Confidant, looking furtively to the left and right, sided over to Watanabe and slipped him a [Misty Rainforest](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest), before attacking Chew for 2, dropping him to 14. Watanabe then cast [Thoughtseize](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), seeing the Might for the first time, and a brand new [Noble Hierarch](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch). Watanabe gave this one some serious thought, perhaps distracted by the nagging thought that he should maybe get a doctor to look at that Myr bite. He finally threw out the [Might of Old Krosa](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Old+Krosa), and fell to 12 to fetch out a [Stomping Ground](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground), summoning a [Tarmogoyf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_watanabe2.jpg)
+![](https://i.ormos.uk/81/04/81047a5e369277d1e628e1e86eb776b16e27f2adfc8d792c48c09916ec0db42b.jpg)
 
 *Battling through infect can be difficult. One wrong calculation, and you can end up on the wrong side of a lethal poison strike.* 
 
@@ -194,7 +194,7 @@ Chew brought back in a [Rancor](https://web.archive.org/web/20121021000000/http:
 
 Both players had to mulligan as they got started on game four. Chew found himself an [Inkmoth Nexus](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) with some [Sleight of Hand](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand), while Watanabe summoned a [Dark Confidant](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treetop%20Village)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop%20Village)
+[![](https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop%20Village)
 
 Chew animated his nexus on turn three, and played a [Rancor](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) on it, attacking Watanabe for three poison. The Japanese player stifled a sneeze. Watanabe attacked back for two, and played a second [Treetop Village](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village), leaving open a [Blackcleave Cliffs](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blackcleave+Cliffs) and a [Treetop Village](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village). Chew played a fourth land, and animated his Nexus again. He attacked, and played [Groundswell](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groundswell). Watanabe responded with an [Ancient Grudge](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge), but Chew protected it with an [Apostle's Blessing](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apostle%27s+Blessing). Watanabe went up to eight poison, shivering involuntarily.
 
@@ -204,7 +204,7 @@ Watanabe attacked again, and cast [Inquisition of Kozilek](https://web.archive.o
 
 Chew untapped and summoned his Agent, and gave it the [Rancor](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor). Watanabe attacked for 2, before casting [Pyroclasm](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), cleaning out the Agent and his own Confidant. Watanabe passed back the turn with a [Treetop Village](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) and a [Misty Rainforest](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest) untapped.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_chew2.jpg)
+![](https://i.ormos.uk/1b/bb/1bbb8bb839bdeeed84f07c9df82851fa9f4cc990a2a44aeb70af343feeecbc22.jpg)
 
 *Chew deliberates on his best method of infecting his Jund opponent.* 
 
@@ -252,7 +252,7 @@ The first Confidant delivered a [Deathrite Shaman](https://web.archive.org/web/2
 
 Chew cast [Serum Visions](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions), but was drawing dead, as Watanabe could just eat one of the instants or sorceries in either players graveyard in response to the Confidant trigger during his upkeep, to finish off Chew.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_chew_watanabe2.jpg)
+![](https://i.ormos.uk/83/5e/835e79a0c9cd1466492ea796eab611e1a2845c50686422a18955ddc772506d7f.jpg)
 
 *Watanabe narrowly escapes a poisonous finale, as he battles his way to the Semifinals.* 
 

@@ -63,7 +63,7 @@ After three grueling days of play, only two players remained in the *Magic Onlin
 
 Today offers a little wrinkle in the way things usually go for a finals. While the format was Modern, the players had an opportunity to play a different deck for the finals. This created a sort-of Blind Man's Gambit. Players were not informed whether or not their opponent switched, so any decisions they made would have to be done with no information. Ultimately, only Duke switched decks, opting to run a fairly standard Jund list rather than the CounterCat mirror that would have happened had they each stuck with their original decks. Duke changed decks because he wanted to play a deck that Pils might not expect, and one that was reasonable against everything, since he wouldn't have any idea what Pils was playing until the first game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/mocs_4.jpg)
+![](https://i.ormos.uk/3c/b5/3cb5d5bf76e5671de1fd44d041d08386a00fdb7109fcc52e10844d898d21f1b9.jpg)
 
 *Florian "flying man" Pils stuck with his CounterCat deck for his final match of the tournament.* 
 
@@ -80,7 +80,7 @@ After drawing an [Inquisition of Kozilek](https://web.archive.org/web/2011111900
 
 Pils returned the favor, using his Soldier and [Kessig Wolf Run](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run) to finish [Liliana](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana) off. After that, he took advantage of the fact that *his* planeswalker was still alive to make another token. Duke tried to attack with his [Treetop Village](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village), but Pils was ready with the [Path to Exile](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) to kill it. That left Duke to [Lightning Bolt](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) so he could kill off the Elspeth, passing the turn with a [Punishing Fire](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire) and [Tarmogoyf](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) in hand.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/mocs_5.jpg)
+![](https://i.ormos.uk/35/55/35554a943927c269bd42d1368480a87268524d3d5289deb7e5537459f09ed00a.jpg)
 
 *Reid 'reiderrabbit' Duke chose to switch things up for the final match with a Modern Jund deck, not wanting to face off in a CounterCat mirror match.* 
 
@@ -96,7 +96,7 @@ Despite having a clear long-term strategy, Duke still had the short-term to cons
 
 Duke 0, Pils 1
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/mocs3_pils.jpg)
+![](https://i.ormos.uk/31/e1/31e158c9d9842f703e775be6754a8a392069de8bf05763ebfc94722abbef78fa.jpg)
 
 *Up a game, Pils has to be feeling good.* 
 
@@ -121,7 +121,7 @@ With [Tarmogoyf](https://web.archive.org/web/20111119000000/http://gatherer.wiza
 
 Duke 1, Pils 1
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/mocs3_duke.jpg)
+![](https://i.ormos.uk/89/dc/89dc8ffc3efd63a2fd701059edc54ce6edd80d630d10725c7033bb6fbcd4c494.jpg)
 
 *Duke evens up the score with some [Punishing Fire](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire) goodness.* 
 
@@ -138,7 +138,7 @@ On the play this time, Pils felt safe making a 2/2 Nacatl on the first turn, kno
 
 Pils's turn took a little time to play out. He wavered back and forth between attacking [Liliana](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana) or Duke, [Liliana](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana) or Duke, over and over again. Ultimately, Duke won the honor of being smashed by [Tarmogoyf](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), dropping to 8 in the process. A [Kitchen Finks](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) after combat gave him a pretty strong advantage. But, as anyone who has played against Jund can tell you, advantages can be fleeting, all because of one card. [Bloodbraid Elf](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) came down on Duke's turn, cascading into a [Lightning Bolt](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). The Bolt took the first of the Finks' two lives, giving Pils yet more life. [Liliana](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana), who survived the last turn, went to work on the players' hands, Duke discarding [Thrun](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun) while Pils discarded [Gideon Jura](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura), making [Tarmogoyf](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) even stronger.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen%20Finks)](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen%20Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen%20Finks)
 
 Sick of [Liliana](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana), Pils sent his creatures at her. Duke was more than happy to trade his [Bloodbraid Elf](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) for the last of the Finks' lives, but he couldn't stop the [Tarmogoyf](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) from punching his special lady. Other than that, Pils couldn't really do anything. He was stuck on three lands, and all of the cards he held required more mana. He was feeling the crunch as his advantage slowly started to slip away due to his inability to increase his pressure.
 
@@ -146,7 +146,7 @@ Duke had no such trouble. He made another [Bloodbraid Elf](https://web.archive.o
 
 Pils drew a [Lightning Bolt](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and considered his attack. He decided to send his Goyf in, hoping that Duke would double block, allowing him to blow Duke out. When Duke obliged, Pils used his freshly-drawn [Lightning Bolt](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) to kill the [Bloodbraid Elf](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf), allowing his Goyf to finish off the Finks for the first time. Duke finally hit his sixth land on the following turn, and his [Grave Titan](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) drew a chuckle from Pils. From that point, it was elementary. The mana-screwed Pils didn't draw the [Path to Exile](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) he needed to expunge the [Grave Titan](https://web.archive.org/web/20111119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan), and the relentless and crushing tide of Zombies flooded over him soon thereafter, making Reid "reiderrabbit" Duke the 2011 *Magic Online* Champion!
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/mocs3_finalists.jpg)
+![](https://i.ormos.uk/d2/90/d2909818cc1485c99291df54f3353455f15db7a40f7424547f83829b01d4d44c.jpg)
 
 *Congratulations to Reid Duke, the 2011 *Magic Online* Champion!*
 

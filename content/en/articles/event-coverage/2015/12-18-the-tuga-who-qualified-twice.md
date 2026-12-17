@@ -44,7 +44,7 @@ archive_source:
   sha256: 90723806c15b3c24fb35334028962e6baed1d286ca7466e24c2646311c785eb8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a969.jpg)
+![](https://i.ormos.uk/d4/2f/d42fdbdb36d4d5d84d3a85bd639ad01daf3c390dc7bd0caccaec9c94d0ee3ff4.jpg)
 
 Whenever you get five hundred Magic players together, you are bound to find some interesting stories. Joao Duarte from Portugal has a good one to tell about his San Diego qualifying season.
 

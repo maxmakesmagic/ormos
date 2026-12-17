@@ -44,7 +44,7 @@ archive_source:
   sha256: 08db6111eb266bb784c657b0d3fd7509af395f839657d438498c4045bfaba74d
 render_recovery: []
 ---
-![Hermit Druid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hermit+Druid)
+![Hermit Druid](https://i.ormos.uk/74/84/74843cc40b2b926fe85676d9b542aae18e6b0165b5a4cb5039a61ab60f81709e.jpg)
 
 Victor is playing an updated version of his Angry Ghoul deck he and his teammates played at Pro Tour Houston, where he failed to make day 2. He's been doing a lot better today, both he and Mark are on 5-0. Mark is playing a Blue/White Rebel deck featuring a lot of techy cards and an [Enlightened Tutor](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) sideboard.
 

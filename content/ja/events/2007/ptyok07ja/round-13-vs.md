@@ -197,7 +197,7 @@ render_recovery:
   - Fortune Thief
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R13_Fujita.jpg">&#10;      <i>藤田 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e0/8b/e08b32dca21da30755d54ae6d6f0e1a258153d36b90f6a9ca10554b424a43639.jpg">&#10;      <i>藤田 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ベテランの日本勢同士の対戦だ。
 
@@ -223,7 +223,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R13_UZU.jpg">&#10;      <i>石田がトークンとして使うのは彼が製作に携わった「ウズマジン」のカード</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/20/6d/206d6d47fbfa1d2602a589a2d0c453e889c040ed47c8932031839d10cafe6c92.jpg">&#10;      <i>石田がトークンとして使うのは彼が製作に携わった「ウズマジン」のカード</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 石田は、《ケルドの後継者、ラーダ》のアタックから《硫黄の精霊/Sulfur Elemental》を呼び出し、さらに《大いなるガルガドン/Greater Gargadon》を待機させ、藤田は《明日への探索/Search for Tomorrow》待機から《根の壁》《鋸刃の矢》と、お互いにほぼ完璧な序盤を見せる。
 
@@ -239,7 +239,7 @@ render_recovery:
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R13_Itaru.jpg">&#10;      <i>石田 格</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/0b/74/0b74cfda906dcda3d25fda62886a34c3f14517eec7151994c11345e63da53664.jpg">&#10;      <i>石田 格</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 石田の《血騎士》と《ワイルドファイアの密使/Wildfire Emissary》、そして藤田の変異が殴りあう。藤田は《ワイルドファイアの密使》に《ユートピアの誓約/Utopia Vow》をエンチャントして無力化し、《ケルドの後継者、ラーダ》を追加してターンを返す。
 

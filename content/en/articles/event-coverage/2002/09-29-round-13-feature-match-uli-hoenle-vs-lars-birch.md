@@ -44,7 +44,7 @@ archive_source:
   sha256: 3b78803b1c30eaec9ade2b6f3b94e6f171323c82cffd08c317bc8a921bfa3889
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpham02/898.jpg)
+![](https://i.ormos.uk/ab/03/ab0384bc1b1b442f17e1a7556dde6880be470e07fadd7358cfa86fcf9046544a.jpg)
 
 Both Uli Hoenle and Lars Birch have competed on the Pro Tour although not to great success yet. German Hoenle scraped into day two by the slightest of margins. He finished 65th only for someone to drop out. Birch from Denmark also had tough start. He had one bye and after round three was 1-1-1.
 
@@ -58,7 +58,7 @@ Hoenle’s first Tog vanished to [Syncopate](https://web.archive.org/web/2002092
 
 Hoenle 1-0 Birch
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpham02/899.jpg)
+![](https://i.ormos.uk/79/9c/799c5b359b2f4635dc63d88ce7a4c93a4ff0f504a01f3a66ca49d5596286d7b5.jpg)
 
 Game 2 saw another steady build up. Hoenle dropped an early [Standstill](https://web.archive.org/web/20020929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) but Birch didn’t feel the need to crack it as he used two [Krosan Verge](https://web.archive.org/web/20020929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Verge)s to ramp up his mana and then dropped a [Nantuko Monastery](https://web.archive.org/web/20020929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Monastery). In his end step Birch started to hold back cards to discard to head towards threshold to get the monastery online.
 
@@ -70,7 +70,7 @@ Birch - “Having uncounterable beatsticks is a good thing.”
 
 Hoenle 1-1 Birch
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpham02/900.jpg)
+![](https://i.ormos.uk/25/7f/257fbe823c9f4ee3aec27eaf2445c93fc2d4c6f29b447ac2981b21cb2cf27868.jpg)
 
 Birch attempted turn two [Compulsion](https://web.archive.org/web/20020929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion) only for Hoenle to [Syncopate](https://web.archive.org/web/20020929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) it. This time [Standstill](https://web.archive.org/web/20020929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) was much better for Hoenle as he got a Tog on the table. Birch broke it immediately to successfully resolve another [Compulsion](https://web.archive.org/web/20020929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion). 
 

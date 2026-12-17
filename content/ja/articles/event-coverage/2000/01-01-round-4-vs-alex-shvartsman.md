@@ -44,7 +44,7 @@ archive_source:
   sha256: 283a43ce0f9bf11804729157907ce7e5d666ea8dbe3909419fa2439fde77dc0a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/972.JPG)
+![](https://i.ormos.uk/20/4c/204c8900ea7fba68adca4039566678f6a463f4d2d674f79b9dd5e92ec20496e1.jpg)
 
 バイ明けの選手がやっと大会に参加し始める第 4 戦目。  
  京都の藤田修と、日本でもお馴染みとなった Alex Shvartsman との対戦。  
@@ -65,7 +65,7 @@ Alex の先手。
 
 巨大な《Spike Weaber》の攻撃を止めた後は、《Rancor》の付いた《Birds of Paradice》が《Spike Feeder》のトークンも乗り、《Fog / 濃霧》能力を使わざる終えなくなってくる Alex 。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/973.JPG)
+![](https://i.ormos.uk/36/f5/36f530d5a3d85316290b0f5d0e7e4090be733d7f4007fcce0042800c84408103.jpg)
 
 ここから、ゲームの展開が緩慢になって行く。  
  少しずつ、小さくなっていく《Spike Weaber》が途中で引いた《Spike Feeder》でまた大きくなりと、これを繰り返している間にお互いの手札はだんだん整っていく。  
@@ -84,7 +84,7 @@ Alex の先手。
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/971.JPG)
+![](https://i.ormos.uk/7a/a4/7aa434082ce55d2e117ac549f965da694d9312c9893cf043f999a78c00f37404.jpg)
 
 藤田の先手、 2 ターン目に 《Wall of Roots / 根の壁》をキャストした所で、 Alex が《Duress》をキャスト。  
  《Diabolic Edict》、《Perish / 非業の死》を晒した藤田は《Diabolic Edict》を抜かれたが、3 ターン目には《Yavimaya Elder》をキャストし、なにもキャストしてこない Alex をしり目に攻撃を始める。  

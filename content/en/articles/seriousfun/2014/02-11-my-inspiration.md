@@ -206,7 +206,7 @@ Griffin could have easily turned me down. The Prerelease is usually an opportuni
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Bruce Richard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_brucerichard.jpg)**Bruce Richard**  
+![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  
 [Email Bruce](https://web.archive.org/web/20140211000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Bruce%20Richardamp;amp;headline=%5BMy%20Inspiration%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20140211000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Bruce%20Richard)  
   

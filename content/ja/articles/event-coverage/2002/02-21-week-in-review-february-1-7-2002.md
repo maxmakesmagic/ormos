@@ -166,7 +166,7 @@ Mike "Potato" Turian が担当するカバレージは、生中継されない�
 
 先週の問題 
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/MI00/756.jpg"><br><i>Kai almost always wins in the Top 8</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a2/fd/a2fdac3e9d7e6cb8994de5b4cc6178a429862d753b7c46924de73799239ed772.jpg"><br><i>Kai almost always wins in the Top 8</i></td></tr></tbody></table>
 
 *グランプリのトップ 8 で Kai Budde を破ったプレイヤーは？*
 

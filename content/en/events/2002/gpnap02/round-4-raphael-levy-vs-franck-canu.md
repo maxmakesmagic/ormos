@@ -56,7 +56,7 @@ render_recovery: []
 Round 4: Raphaël Lévy vs. Franck Canu  
  by Craig Jones
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a962.jpg)
+![](https://i.ormos.uk/7a/47/7a474ff113b8114435102bd8672c8a0441bbb433affecc5b211d4957a1146490.jpg)
 
 Round 4 is when the top players get to start playing and this round pitted two good Frenchmen, Franck Canu and Raphaël Lévy, against each other.
 
@@ -86,7 +86,7 @@ Canu 1-0 Lévy
 
 An early Peek from Canu revealed Lévy had three removal spells and no creatures. A Mystic Familiar came into play and started pecking at Lévy's life total and was followed by a Phantatog. Crippling Fatigue took down the Familiar only for it to be replaced by a Skywing Aven while Lévy still hadn't found a creature.
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a963.jpg)
+![](https://i.ormos.uk/e3/41/e34111739d2102d3df00b6973192179c99547de3203f97d45f0c399af9fdbd53.jpg)
 
 Lévy got triple black with the help of the egg and if you're looking for a first creature they don't come much better than Cabal Patriarch. Canu stole Lévy's draw step with Plagiarize only for a Butcher to appear and cleared the Phantatog out of the road for the Patriarch to attack.
 

@@ -92,4 +92,4 @@ But when you look at the larger art below you might realize it isn't a beast she
 
 The truth is that golems have a long and storied past in **Magic**, and while this one is about to meet its fate at the hands of a powerful Setessan warrior, many other golems have gone on to bigger and better things—one even became a Planeswalker!
 
-<table><tbody><tr><td><div><div><img alt="Karn, Silver Golem" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Karn%2C+Silver+Golem"></div></div></td><td><div><div><img alt="Karn Liberated" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Karn+Liberated"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Karn, Silver Golem" src="https://i.ormos.uk/1f/36/1f3665e8f66e5a230b9105b0d253d9f8e6180a43dafbf74115646693274bcb32.jpg"></div></div></td><td><div><div><img alt="Karn Liberated" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Karn+Liberated"></div></div></td></tr></tbody></table>

@@ -44,7 +44,7 @@ archive_source:
   sha256: 69b5123e51c8b0e7638afcf453de432f834be6515600682a7dde386f960f8edb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a904.jpg)*Last Emperor*5回戦のフィーチャーはお互い2-2の崖っぷち対決。われらが岡本尋と北欧の雄 Jens Thorenである。
+![](https://i.ormos.uk/c2/3d/c23dc6d7010c572ddd0eee3fa42789d8248099f45b14d39a53533f881dc8ff0c.jpg)*Last Emperor*5回戦のフィーチャーはお互い2-2の崖っぷち対決。われらが岡本尋と北欧の雄 Jens Thorenである。
 
 ドラフト後の構築時間岡本はデッキを2色にするか3色にするか悩んでいたのだが、ゲーム前に聞いてみるとバリバリの3色になったとの心強い返事。
 
@@ -64,7 +64,7 @@ Thoren の場には《物怖じするヴァレスク/[Skittish Valesk](https://w
 
 Thoren も《残忍な先祖返り》を《物怖じするヴァレスク》+《急降下爆撃兵》+《乱打する岩角獣》と全てのリソースを使ってなんとか除去して、《魂を見つめるエイヴン/[Aven Soulgazer](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Soulgazer)》と《エイヴンの救い手/[Aven Redeemer](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Redeemer)》と展開して抵抗をみせた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a903.jpg)*Broken Jens*しかし、《エイヴンの救い手/Aven Redeemer》も《魂を見つめるエイヴン/Aven Soulgazer》も挑発されてあっさり死亡。
+![](https://i.ormos.uk/21/75/21758f57d7ea7b2685281f77b0a66b1ae57d6606f59e5d389df305fd460f4af0.jpg)*Broken Jens*しかし、《エイヴンの救い手/Aven Redeemer》も《魂を見つめるエイヴン/Aven Soulgazer》も挑発されてあっさり死亡。
 
 最後は本体に《ショック/[Shock](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)》が撃ちこまれ...岡本が1本目を先取した。
 
@@ -86,7 +86,7 @@ Thoren は新たな変異を出してから攻撃したため、岡本も変異�
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a902.jpg)3色の岡本ではあるが、ここまで全然色事故もしていない。もちろんこのデュエルも3ターン目に3色ならべて快調に回っていた。
+![](https://i.ormos.uk/29/15/2915253de64c5b7814d63c0fa624ef5be25826a0a4312b66eea0a5d214500fdc.jpg)3色の岡本ではあるが、ここまで全然色事故もしていない。もちろんこのデュエルも3ターン目に3色ならべて快調に回っていた。
 
 Thoren は《カタパルト兵団/[Catapult Squad](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Squad)》と変異、岡本も変異に《ゴブリンの乱伐者/[Goblin Clearcutter](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Clearcutter)》と三本目もまたもやクリーチャー展開合戦となる。
 

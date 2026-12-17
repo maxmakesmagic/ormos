@@ -89,7 +89,7 @@ render_recovery: []
 
 As the esteemed Mssr. Rosewater has previously explained, one of the hurdles design and development encountered while making *Guildpact* was giving it its own unique identity in ways other than just leaning on the three new guilds.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_af102_picMain_en.jpg)
+![](https://i.ormos.uk/be/11/be11c4cd11e58d3f1dc944023398fd8010def790ebd7a15934a566c96e53e2f2.jpg)
 
 Yes, we altered some of the ten-card cycles ever so slightly to keep players on their toes. Yes, we shifted some of the overarching themes a bit—the cycle of common Auras from *Ravnica* with comes-into-play abilities have been replaced in *Guildpact* with a quirky little cycle called “Magemarks,” for instance. But that's not enough for a set to stand up on its own. Each set should have some very memorable subset of cards that are uniquely its own.
 
@@ -101,7 +101,7 @@ As *Guildpact* was being designed, *Magic Online's* Vanguard format was a hot to
 
 Anyway, a year or so ago we decided to give this variant new life online by tying it to peoples' avatars. Some of our developers, like Devin Low, Paul Sottosanti, and John Carter, were in charge of coming up with what each avatar did, and discussions popped up all over the department.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af102_pic1_en.jpg)
+![](https://i.ormos.uk/e2/fd/e2fd1dff53dbe68fc1ccc18ee93904276b8301f4e86a8965c8d3bd1b77abc0b3.jpg)
 
 I personally really enjoyed Vanguard as a player (my Mirri five-color [Necropotence](https://web.archive.org/web/20060120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) deck was a hot one), and when I sat down to think about *why*, I realized I liked the initial “great reveal” that happened before each game started. What weird rules will this particular game be played under? I can't wait to see!
 
@@ -117,7 +117,7 @@ The five that were originally submitted during design were all scrapped, and man
 
 And here, for your viewing pleasure, is the Blue one:
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af102_euv5qvvdfzcet94i.jpg)
+![](https://i.ormos.uk/e4/a8/e4a870b9a4af9dba1dfe314ae1d9d4f3eb51325afef3dd4ed30f2b5b53bfea2b.jpg)
 
 This card has lots of potential, both as a defensive hoser and as a build-around-me card.
 
@@ -131,7 +131,7 @@ There's more where this came from. Each Leyline poses its own set of questions a
 
 Be sure to check out [the prerelease tournaments this weekend](https://web.archive.org/web/20060120000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/308)!
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af102_24nsswoo90h57jr6.jpg)
+![](https://i.ormos.uk/40/44/4044122c106317adbe96c2c9034c8e1cd3caa4a3433241d66f4e849b036e03ad.jpg)
 
 ### Leyline FAQ
 

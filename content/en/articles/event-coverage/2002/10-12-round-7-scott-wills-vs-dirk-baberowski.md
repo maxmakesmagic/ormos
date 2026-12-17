@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a950.jpg)
+![](https://i.ormos.uk/a2/f1/a2f1277d882acd49f36d4e6f1a02c084bd8c5b499bf655e86ad75c6f10a0918f.jpg)
 
 After a slow start things got pretty exciting this game. With a couple of early creatures that just stayed at bay Scott decided it was time for [Centaur Glade](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Glade). He then played a [Chain of Plasma](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+of+Plasma). It went over and over and when both players were empty handed the board was cleared except for lands and Scott's [Centaur Glade](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Glade) Drik joked: "No cards in hand and the whole board is empty... except for [Centaur Glade](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Glade)? Not a good position to be in."
 

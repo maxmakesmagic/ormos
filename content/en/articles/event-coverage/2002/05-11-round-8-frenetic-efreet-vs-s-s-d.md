@@ -44,7 +44,7 @@ archive_source:
   sha256: bcea94efc9edad1c62997f083b0215ec53d2a39e2adad05e7dfe36e32a5f64d2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a961.jpg)*Frenetic Efreet*Frenetic Efreet are feeling great after demolishing the competition on Day 1, emerging as the sole undefeated team. The powerful mix of Osamu Fujita (ex of Anchans) and two former National Champs Tadayoshi Komiya and Tsuyoshi Douyama just need two wins to put a lock on a Top 4 berth. 
+![](https://i.ormos.uk/bd/02/bd0253c28acfe1599a58cce1ee3d9bae4b6a56aaf7043fa9ca8e0fed9dd3ae40.jpg)*Frenetic Efreet*Frenetic Efreet are feeling great after demolishing the competition on Day 1, emerging as the sole undefeated team. The powerful mix of Osamu Fujita (ex of Anchans) and two former National Champs Tadayoshi Komiya and Tsuyoshi Douyama just need two wins to put a lock on a Top 4 berth. 
 
 The 6-1's who drew the short straw are S.S.D., Naoki Kabouchi, Shuuhei Nakamura and Kimio Imai. A popular team, they are somewhat overshadowed by the flashier groups of pros. Nakamura is the mastermind here, and is a player of no small talents.
 
@@ -66,7 +66,7 @@ S.S.D. 1 - Frenetic Efreet 1
 
 Kabouchi had all the right tools against Fujita's green-red. Despite a lucky Sonic Seizure that caught Violent eruption to take down both Mystic Zealot and Aven Flock, Kabouchi was entirely on the offensive. His Dwarven Strike Force backed by Embolden and Moment's Peace were too much for Fujita to handle. His twin Savage Firecats were nowhere to be found.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a962.jpg)*S.S.D.*But then came a reprieve. After forcing Embolden twice with Muscle Burst and lands sacrificed to Lithatog, he was forced to try and kill the Strike Force one more time. Here, Imai forgot the Moment's Peace in his graveyard, and so traded his Strike Force for the pumped-up Lithatog.
+![](https://i.ormos.uk/57/fb/57fb3091b04489c9ea51ec5e61886edda93c9489b16d1a392e3cb7ef89523fbd.jpg)*S.S.D.*But then came a reprieve. After forcing Embolden twice with Muscle Burst and lands sacrificed to Lithatog, he was forced to try and kill the Strike Force one more time. Here, Imai forgot the Moment's Peace in his graveyard, and so traded his Strike Force for the pumped-up Lithatog.
 
 That seemed to be the turning point. While Kabouchi hit for two with his Mystic Familiar, Fujita laid down Barbarian Lunatic and Pardic Lancer. Kabouchi flashed back his Firebolt to take out the Lunatic and then Fujita found Springing Tiger. Moment's Peace was just that. They were 1-1.
 

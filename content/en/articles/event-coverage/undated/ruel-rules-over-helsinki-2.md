@@ -346,7 +346,7 @@ Gundersen meanwhile was cranking out the fat as a massive [Moss Kami](https://we
 
 Linder's land was still proving unhelpful and he could only manage a second Zubera. The Diviner kept the [Moss Kami](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Kami) busy and Linder drew four cards from the dying Zubera to try and propel himself back into the game.
 
-![Frostwielder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frostwielder)
+![Frostwielder](https://i.ormos.uk/a7/6e/a76e2e6f39e0ccf82c109a6166d2c97728d7e9abf73a7c3989991d521fc16d43.jpg)
 
 He found a fifth land, but could only make a [Kitsune Riftwalker](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Riftwalker). While enough to handle a [Feral Deceiver](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Deceiver), Gundersen played a No Daichi of his own to turn the Reaver into a substantial threat. The attack knocked Linder down to 3 life.
 
@@ -366,7 +366,7 @@ Linder 1-1 Gundersen
 
 Gundersen zipped out with a [Hearth Kami](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hearth+Kami) and had a [Rend Spirit](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Spirit) for Linder's [Callous Deceiver](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Callous+Deceiver). Then Gundersen skipped a land drop while Linder was stuck with only islands. A [Floating-Dream Zubera](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floating-Dream+Zubera) kept the [Hearth Kami](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hearth+Kami) away until Linder was able to find a mountain for a Honden on Infinite Rage to permanently deal with the nuisance.
 
-![Godo Bandit Warlord](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godo,+Bandit+Warlord)
+![Godo Bandit Warlord](https://i.ormos.uk/ff/84/ff842e6ddf3abdd1e32765fefb62c24bbe8cdcf0c52f81b4fede1d7a00e83d03.jpg)
 
 Gundersen urged land from his library. He summoned a [Frostwielder](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder) and then hit the forest for a [Feral Deceiver](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Deceiver). The game seemed poised with pingers on both side and Linder's [Mothrider Samurai](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mothrider+Samurai) to race Gundersen's [Feral Deceiver](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Deceiver).
 
@@ -639,7 +639,7 @@ At this point I should probably make some predictions but why bother. They'd onl
 
 Both players had won their tables. Erkki had 19 points from yesterday, and Bernardo had 18, so they were both still in contention for top 8.
 
-![Sakura-Tribe Elder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
+![Sakura-Tribe Elder](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)
 
 Bernardo's deck looked nice. He played red and green, with [Sakura-Tribe Elder](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) and Kodama's Reach allowing him to splash for [Rend Flesh](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Flesh) and [Rend Spirit](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Spirit). The highlight of his deck was his [Ryusei, the Falling Star](https://web.archive.org/web/20211208014632/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ryusei%2C+the+Falling+Star), but it was accompanied by many solid creatures.
 

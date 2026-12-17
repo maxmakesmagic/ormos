@@ -79,7 +79,7 @@ render_recovery:
   - Grab the Reins
   occurrences: 33
 ---
-![](http://www.wizards.com/sideboard/images/gprim04/fm8_1.jpg) Matteo Cirigliano made it to the finals in GP Zurich, piloting a then kind of original blue-green deck featuring Crystal Shard and Eternal Witness. Both players are 5-2 right now meaning the loser will be out while the winner still will have to win his last round to advance to day two.
+![](https://i.ormos.uk/a6/44/a6447ddd3ce77c0c5989713a4ae06828a8b9a516b35deb79c9e78a00a2afe97d.jpg) Matteo Cirigliano made it to the finals in GP Zurich, piloting a then kind of original blue-green deck featuring Crystal Shard and Eternal Witness. Both players are 5-2 right now meaning the loser will be out while the winner still will have to win his last round to advance to day two.
 
 Delere was wondering why they had been featured as he seemed to ignore the recent accomplishment of his Italian opponent.
 
@@ -94,7 +94,7 @@ Matteo : "Good game".
 
 Matteo Cirigliano 1 - 1 Andre Delere
 
-![](http://www.wizards.com/sideboard/images/gprim04/fm8_2.jpg)
+![](https://i.ormos.uk/94/93/9493d6eb0cf73617a96b97a06a28c0ddd6bb18018a26ae9f42583ee5f26bc70b.jpg)
 
 For the first time in the match, the Italian got to play first as both players quickly decided to keep their hand. This time, Matteo was able to Condescend the turn two Slith and followed with a Viridian Shaman. Andre destroyed the Italian's lone forest with a Molten Rain and could get in with his Slith on his fourth turn after Matteo attacked with his Shaman. The Italian then played a second Shaman and chose to attack with the other one. Andre got rid of the blocker with a Magma Jet and got another counter on his Slith and added a Solemn Simulacrum to his side of the board. The Italian played an Engineered Explosives for two to get rid of the Slith but couldn't sac it right away as he instead chose to save his Shaman from a Magma Jet with an Echoing Truth. The German could get Matteo down to twelve but lost both his creatures when the Italian cast the Shaman again and sac'ed the Explosives. Not much happened in the following turns, as the German took care of Matteo's two creatures with a Grab the Reins. After the Italian summoned a Solemn Simulacrum, Andre decided to throw a Pulse at his face making the life total's 14 to 8 in his favor as he was holding a second Pulse but only drew a land on his next turn and the Italian was able to take the match on his following turn with an entwined Rude Awakening.
 

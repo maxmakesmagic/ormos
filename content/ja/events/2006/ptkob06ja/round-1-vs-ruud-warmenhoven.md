@@ -423,7 +423,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Oiso.jpg"><br><i>大礒 正嗣 </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e3/f1/e3f112bf7351c1330c4670c7dc4f9e5ea7c0edcd08c1c1ec80de3a84c3bc5dca.jpg"><br><i>大礒 正嗣 </i></td></tr></tbody></table>
 
 久々にマジック：ザ・ギャザリングのトーナメントシーンをチェックするという方には、まずこのこと――新たなる時代の到来――をお伝えしておかなければならないだろう。
 
@@ -471,7 +471,7 @@ FinkelやBuddeの時代のように突出した一個人が支配していると
 
 **Ruud Warmenhoven 1-0 大礒 正嗣** 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Ruud.jpg"><br><i>Ruud Warmenhoven</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2c/87/2c87c5adbb268b7ff6b9c3a5305e5b28b21bfec6356c60d07e173e1b9d16708f.jpg"><br><i>Ruud Warmenhoven</i></td></tr></tbody></table>
 
 ### Game 2
 

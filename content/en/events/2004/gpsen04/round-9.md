@@ -77,7 +77,7 @@ render_recovery:
   - Blinding Beam
   occurrences: 30
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/r9fm2_1.jpg) If Mori wasn't happy with his deck, he's got to be even less happy about who he's facing this round. Gomersall was on his right, so Mori doesn't quite know the full story of what he's up against, but he did pass him a Vedalken Archmage and Myr Enforcer. If the rest of the deck is near that level, Mori might be in trouble. Then again, if his Glissa goes unchecked, it's very unlikely that Gomersall can't win.
+![](https://i.ormos.uk/31/ae/31ae06d657f5fa5f7b63f4ba63cd8f1bbeebde9bb8b79314af4fcdffebc4cc58.jpg) If Mori wasn't happy with his deck, he's got to be even less happy about who he's facing this round. Gomersall was on his right, so Mori doesn't quite know the full story of what he's up against, but he did pass him a Vedalken Archmage and Myr Enforcer. If the rest of the deck is near that level, Mori might be in trouble. Then again, if his Glissa goes unchecked, it's very unlikely that Gomersall can't win.
 
 Mori showed off some of the English he knows, sarcastically joking, "My deck is *so* good!"
 
@@ -89,7 +89,7 @@ Gomersall- 0 Mori- 1
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/gpsen04/r9fm2_2.jpg)
+![](https://i.ormos.uk/92/61/9261a03d7b8adf646a2e8ddcd4ccfa3541f607f0259ba875a39800e386435ab3.jpg)
 
 Gomersall opened with AEther Spellbomb and Bonesplitter, while Mori had Leonin Den-Guard and Leonin Elder. Gomersall's Chittering Rats made Mori lose a draw, and he played Vulshok Gauntlets to get some quality equipment for his Den-Guard. The Rats took the Bonesplitter and attacked for four, and when the Gauntlets equipped the Den-Guard, Gomersall gained some tempo advantage by bouncing it with the Spellbomb. Thanks to a pair of cheap Dross Golems, Gomersall pulled far ahead in the race, although Mori struggled to stay alive, playing a Goblin Replica that traded with a Golem. Gomersall kept the pressure coming with Pewter Golem, and Mori's Den-Guard came back out with the Gauntlets. There was still no answer to Dross Golem's evasion, and it brought Mori down to seven. Echoing Ruin finally dealt with the threat, and Mori played Glissa once again to Gomersall's dismay. He went digging for answers with Darksteel Pendant, and put Bonesplitter on Pewter Golem. It seemed that things would at least be stabilized, but Blinding Beam broke the game open to give Mori the match.
 

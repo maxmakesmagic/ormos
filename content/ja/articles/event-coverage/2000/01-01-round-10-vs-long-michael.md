@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/936.JPG)
+![](https://i.ormos.uk/76/fc/76fc841cccc2a63cd5c7aabf8caaed4df04dcf4b8d76f0d773d4b4026a0d0d9b.jpg)
 
 ### Game 1
 
@@ -90,7 +90,7 @@ render_recovery:
 
 　藤田 0 - Long 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/935.JPG)
+![](https://i.ormos.uk/75/e4/75e414022af10809ff9fc3c3b78b4e9f5e7e42359a2c95c51df403f181980822.jpg)
 
 ### Game 2
 
@@ -110,7 +110,7 @@ render_recovery:
 
 　選択肢は二つ。《 Choke / 窒息 》か《 Stupor / 呆然》か。先のキャストによって Long の土地は二枚ともにタップ状態ではあるが、デッキに含まれたフリーカウンターの枚数を考えると、決して必ず通る状況ともいえない。仮にあるとしたらどちらを囮にすべきなのか、それとも通るのであればどちらを通すべきなのか。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/934.JPG)
+![](https://i.ormos.uk/43/25/4325ec34c7670f40769e651fe93e1d892eb68b25b3855e788a5895de7fff0df7.jpg)
 
 　藤田の脳味噌がぐるんとフル回転。
 

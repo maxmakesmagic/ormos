@@ -73,7 +73,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121021000000/http://media.wizards.com/legacy/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/sf2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121021000000/http://media.wizards.com/legacy/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/sf2)
 
   
 [Stanislav Cifka  
@@ -96,7 +96,7 @@ Winning just one match... how hard can that be? Well, up against Stanislav Cifka
 
 Speaking to Watanabe before the match, he was very happy to be in a Pro Tour final, but knew he had to get a little bit lucky to be in good position for the match. For game 1, it would be important to get [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) on the first turn, so that he could potentially accelerate out Liliana, or use [Thoughtseize](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)/[Inquisition of Kozilek](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) to disrupt things as much as possible. In subsequent games, a key concern was Cifka not having [Leyline of Sanctity](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity). The white leyline shuts off many of the options that Watanabe has to interact.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/f_cifka_watanabe1.jpg) *Stanislav Cifka, the juggernaut of Pro Tour *Return to Ravnica*,began an epic final match against Player of the Year Yuuya Watanabe.* 
+![](https://i.ormos.uk/7e/81/7e8166cc63808815a1720db73db8fb12d47c5e194f11b07740820be6010b0ea4.jpg) *Stanislav Cifka, the juggernaut of Pro Tour *Return to Ravnica*,began an epic final match against Player of the Year Yuuya Watanabe.* 
 
 ### Game 1
 
@@ -108,7 +108,7 @@ The [Kitchen Finks](https://web.archive.org/web/20121021000000/http://gatherer.w
 
 On the third turn, Cifka cast [Reshape](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape), sacrificing [Chromatic Star](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star), in order to fetch [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom). [Conjurer's Bauble](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Bauble) then put the spell on the bottom of his deck before a small [Second Sunrise](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise), getting back a fetch land, the bauble, the [Chromatic Star](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star) and [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom). Using the [Scalding Tarn](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn) again after having used [Conjurer's Bauble](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Bauble) to put [Second Sunrise](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) on the bottom of his deck ensured that Cifka would have the best chance of re-drawing the powerful *Mirrodin* instant. Cifka was far from done though. He had another [Reshape](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape), turning [Chromatic Star](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star) into [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) again.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/f_cifka1.jpg)  
+![](https://i.ormos.uk/c5/6b/c56b15597d371cf1067b806e33ee622b4ab8804066d4b8dfa7919d69955a305d.jpg)  
 *Cifka gets the engine running for his Second Breakfast combo deck.* 
 
 Tapped out, Watanabe could only look on and laugh as Cifka cast [Sleight of Hand](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand) followed by [Faith's Reward](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Reward), getting back a pair of [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom)s, [Chromatic Star](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star), [Conjurer's Bauble](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Bauble) and [Scalding Tarn](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn). Watanabe likely suspected that the game was over for him, but wanted to see it, which is fair enough in the finals of a Pro Tour.
@@ -133,7 +133,7 @@ Ultimately, Cifka shrugged. He could not quite get there.
 
 "Game."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/f_watanabe1.jpg)  
+![](https://i.ormos.uk/12/42/124236341c5e8df81bdbae237e6b4340431af5bd22e8c85638dd4c3c8aaf5920.jpg)  
 *Wait, I WON that one? How did that happen?!* 
 
 Watanabe laughed. He had said before the match that he would need a little luck. Now he had it. Would he be able to win two more after sideboarding?
@@ -169,7 +169,7 @@ Watanabe knew he had a relatively small number of ways of interacting and would 
 
 The five card hand became a four. At some point, he would have to keep a hand simply because much lower would risk not getting sufficient lands. With a intake of breath he looked at his four, winced and declared his intention to keep.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/f_watanabe2.jpg) *Fortune goes both ways. While Watanabe was lucky to have his opponent's combo fizzle out in the first game, a four card starting hand would make his second game a bit difficult to win.* 
+![](https://i.ormos.uk/93/3c/933cd83cc4c8d704651b5f9f6aaedefc39516220da53d1029e40b2921efcd5d7.jpg) *Fortune goes both ways. While Watanabe was lucky to have his opponent's combo fizzle out in the first game, a four card starting hand would make his second game a bit difficult to win.* 
 
 Cifka had the turn zero [Leyline of Sanctity](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity), and indeed a [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) to suspend on the first turn. A [Serum Visions](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) improved his hand a little, and continued to threaten a quick kill. Watanabe had [Dark Confidant](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), which revealed another [Dark Confidant](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) on the first flip. This was a wacky damage race where Watanabe controlled all the damage sources. A [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) came from the Japanese pro, who looked on to the turn where Cifka would be able to potentially square the match.
 
@@ -199,7 +199,7 @@ Cifka was rattled enough by the situation that he missed his trigger on [Lotus B
 
 "Long day." Stanislav shook his head. He'd already cast an [Elsewhere Flask](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elsewhere+Flask), and followed it up with [Conjurer's Bauble](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Bauble) before passing.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/f_cifka2.jpg)  
+![](https://i.ormos.uk/b0/5c/b05c81141ccc7607e866428c862a595dee788539d9a7df3f891fd966c09a8a84.jpg)  
 *A complicated combo deck can have its effect on a player's ability to keep track of everything.* 
 
 The first thing that Watanabe had for his main phase was to tick up Liliana's loyalty again. Cifka lost a [Misty Rainforest](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest) (good Shaman food) after which Watanabe cast a [Tarmogoyf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf).
@@ -228,7 +228,7 @@ On 2 life, Cifka had to go for it. He used [Ghost Quarter](https://web.archive.o
 
 Stansilav Cifka 2, 2 Yuuya Watanabe 2
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/f_audience.jpg) *The audience watches on as the final game of the final match of Pro Tour *Return to Ravnica* begins.* 
+![](https://i.ormos.uk/8f/18/8f184770403910260acc5994109c9444e003d0ded9616f96246ed0c029a2c013.jpg) *The audience watches on as the final game of the final match of Pro Tour *Return to Ravnica* begins.* 
 
 There was to be one final game to decide the Pro Tour, which met a weary laugh from Cifka.
 
@@ -240,7 +240,7 @@ Cifka was now slumped in his chair, while Watanabe seemed re-energised by the wi
 
 On the play, Cifka kept his opener, an interesting one with [Leyline of Sanctity](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity), two copies of [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom), but no lands. He did not have a land on his second turn either, while Watanabe was beginning with [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) on turn one, and a turn two [Thoughtseize](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) targeting himself, to discard [Slaughter Games](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Games) and reveal a hand with another, along with [Ancient Grudge](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) and [Inquisition of Kozilek](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek). While Watanabe had answers, they were not answers ones that would work in this game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/f_cifka3.jpg) *Tick, tock, tick, tock.* 
+![](https://i.ormos.uk/42/71/427152b30fb3b541c7632373fd47b6fdbe0ff29cfc7b7263cfd01321840de96a.jpg) *Tick, tock, tick, tock.* 
 
 Cifka had his first land of the game on turn three. An [Island](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) allowed him to cast [Serum Visions](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions), which was soon removed by [Deathrite Shaman](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman). On turn four, the real action came. [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) #1 resolved. In response to [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) #2, [Ancient Grudge](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) destroyed the first one. That was three less mana that Cifka would have to work with on what could in theory be the last turn of the Pro Tour. Watanabe would have to hope that would be enough to slow him down.
 
@@ -252,7 +252,7 @@ An [Elsewhere Flask](https://web.archive.org/web/20121021000000/http://gatherer.
 
 Watanabe was the one playing with his hand face up now, after that [Inquisition of Kozilek](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek). He had a [Bloodbraid Elf](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) in hand that could be problematic for Cifka too. One way or another, the game, and the Pro Tour would have to be over soon.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Second%20Sunrise)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second%20Sunrise)
+[![](https://i.ormos.uk/b5/bf/b5bfb1ea3a3e8fa5fb9a069bce4cee2912f92720590e382784a45bc8af39bd13.jpg)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second%20Sunrise)
 
 Cifka used [Reshape](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape) to find himself a [Conjurer's Bauble](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Bauble), desperately trying to draw cards, as mana was not an issue for him. He used [Ghost Quarter](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) on his [Island](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) to cycle it for another. Another [Reshape](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape) found another copy of [Conjurer's Bauble](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Bauble). Could Cifka draw into everything he needed? Another [Chromatic Sphere](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere). [Second Sunrise](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise).
 
@@ -264,11 +264,11 @@ Cifka's deck was getting thin, but he still hadn't found the [Grapeshot](https:/
 
 Even with this slight misplay, it seemed unlikely to matter. Cifka's engine was still going, and he could just keep drawing through his library until he got to [Conjurer's Bauble](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Bauble) the [Grapeshot](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) back in and draw it. Alternatively, he could just use [Pyrite Spellbomb](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) which was also in there to end things.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/f_cifka_watanabe2.jpg) *Watanabe's hand full of [Slaughter Games](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Games) went sour in the face of [Leyline of Sanctity](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity), as Cifka's Second Breakfast comes out ahead.* 
+![](https://i.ormos.uk/00/25/0025a835d2c83144cb4cb93da425a880828883e505c9150af113201c62f1e1c1.jpg) *Watanabe's hand full of [Slaughter Games](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Games) went sour in the face of [Leyline of Sanctity](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity), as Cifka's Second Breakfast comes out ahead.* 
 
 Either way was enough for Watanabe, who extended his hand with a smile, the first person to congratulate the Pro Tour *Return to Ravnica* champion, Stanislav Cifka!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/f_winner.jpg) *Congratulations to Stanislav Cifka, Pro Tour *Return to Ravnica* champion!* 
+![](https://i.ormos.uk/90/65/9065e24962f230f62dfac3401ce2a9e4318404644572566f22be15bfca65c3aa.jpg) *Congratulations to Stanislav Cifka, Pro Tour *Return to Ravnica* champion!* 
 
 <section class="archive-deck" data-deck id="stanislav_cifka">
 <h2>Stanislav Cifka</h2>

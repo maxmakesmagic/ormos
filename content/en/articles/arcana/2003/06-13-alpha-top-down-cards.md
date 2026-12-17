@@ -79,7 +79,7 @@ But very few people know that Birds is really part of a cycle of rares designed 
 
 ![Island Sanctuary](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island+Sanctuary)
 
-![Stasis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stasis)
+![Stasis](https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg)
 
 ![Word of Command](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Word+of+Command)
 

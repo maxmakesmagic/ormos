@@ -90,7 +90,7 @@ Paul Reitzl ran in to the feature match arena a little flustered. A consummate g
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf1_chapin_rietzl.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl, left, battles fellow American Patrick Chapin in the quarterfinals.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/d6/d8/d6d8d8a1655a4644d82d85433506d0d14b0109622665a5f5024f90fd2c34978c.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl, left, battles fellow American Patrick Chapin in the quarterfinals.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -108,7 +108,7 @@ Rietzl cast a [Squadron Hawk](https://web.archive.org/web/20110213000000/https:/
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf1_rietzl.jpg"></div>&#10;&#10;			<div><i>Rietzl joins the presumably very short list of people who have been scheduled to play two sanctioned rounds at the same time.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/01/d1/01d1b1340c0cd1749e7939bbdbd0d34107e1c7e32177f1f5232ea91d59e0b0fe.jpg"></div>&#10;&#10;			<div><i>Rietzl joins the presumably very short list of people who have been scheduled to play two sanctioned rounds at the same time.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -132,7 +132,7 @@ A [Pyroclasm](https://web.archive.org/web/20110213000000/https://gatherer.wizard
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf1_board.jpg)
+![](https://i.ormos.uk/b0/8d/b08d1f80c2a740f8e301f920327b3b5ec3078543c304ab5155d0c63afe288ca5.jpg)
 
  
 
@@ -144,7 +144,7 @@ After combat, yet another [Squadron Hawk](https://web.archive.org/web/2011021300
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf1_chapin.jpg"></div>&#10;&#10;			<div><i>Chapin revs his Engine.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/34/10/34103bc6b9213fa6ad52e885d1666991ee5c142670338dced1716580837be24f.jpg"></div>&#10;&#10;			<div><i>Chapin revs his Engine.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -168,7 +168,7 @@ The third [Tumble Magnet](https://web.archive.org/web/20110213000000/https://gat
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/paulrbanner.jpg"></div>&#10;&#10;			<div><i>Face time with Paul Rietzl.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/97/75/9775113b1acee2fd82424576de51b3c59d2979b48ad032e375f29d4764a4a263.jpg"></div>&#10;&#10;			<div><i>Face time with Paul Rietzl.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -196,7 +196,7 @@ Chapin smiled, and drew his card.
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf_chapin2.jpg"></div>&#10;&#10;			<div><i>Always worth a try.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/f5/8b/f58b9bc067a85b0324f31f1baa62374a1843714f5d17cb60b6e19cf223e25e65.jpg"></div>&#10;&#10;			<div><i>Always worth a try.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

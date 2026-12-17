@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm3)
 
   
 [Sam Black  
@@ -64,7 +64,7 @@ Melissa DeTora
 Florian Pils  
 (Wolves)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm5)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm5)
 
   
 [Pat Cox  
@@ -75,7 +75,7 @@ Long time pro and three-time Grand Prix Top 8 competitor Florian Pils has a lot 
 
 His opponent this round, Grand Prix Santiago Top 8 competitor Melissa DeTora, has an even tougher road ahead of her. DeTora has fourteen Pro Points coming into this event, and needs a Top 16 finish to reach the greatly coveted Gold level.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r4_detora_vs_pils.jpg)
+![](https://i.ormos.uk/0d/09/0d09e758248b289546ca4620a6fc7b10316f2d0fe2a9254ea160d22cc7046366.jpg)
 
 *Both Melissa DeTora and Florian Pils need a strong finish this weekend to lock up Gold level in the Pro Player's Club.*
 
@@ -85,7 +85,7 @@ While Pils and DeTora certainly have their work cut out for them, they've alread
 
 Melissa DeTora had a [Mayor of Avabruck](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mayor+of+Avabruck), a [Champion of the Parish](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish), and a [Huntmaster of the Fells](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) to start off the match. But a [Pillar of Flame](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+Flame), a [Brimstone Volley](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimstone+Volley), and a [Huntmaster of the Fells](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) of his own gave Florian Pils a distinct early lead.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r4_pils.jpg)
+![](https://i.ormos.uk/ba/fb/bafba44d3f2811cd0833de1c26e124af77715a725a54db5d9cd53b670b036a40.jpg)
 
 *[Huntmaster of the Fells](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) is put to use by both players, but removal made sure that the one Pils played was supreme.*
 
@@ -99,7 +99,7 @@ Pils mulliganed to start the second game, but that didn't seem to set him back a
 
 Pils was able to deal with DeTora's next two copies of [Huntmaster of the Fells](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells), but he had no answer for the [Wolfir Silverheart](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart) that followed.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r4_detora.jpg)
+![](https://i.ormos.uk/c8/53/c85351631c3adf40536d41fb79d0676a9213c536f8444f8ee609273943ef866c.jpg)
 
 *DeTora presses on after losing her board to a [Bonfire of the Damned](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) with some more wolf-powered action.*
 

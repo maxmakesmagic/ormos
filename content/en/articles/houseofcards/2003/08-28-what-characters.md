@@ -210,7 +210,7 @@ The deck has a few weaknesses. OK, it loses a lot. The Druids don't do much with
 </div>
 </section>
 
-### ![Bladewing the Risen](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bladewing+the+Risen)
+### ![Bladewing the Risen](https://i.ormos.uk/96/83/968322bc35e06e092b6f859880a8e35af38639a0c7ee3d67440760a0dd1b82ce.jpg)
 
 Draggin' Corpses
 
@@ -327,7 +327,7 @@ I make no claims about the winning percentage you'll post with this deck, but it
 </div>
 </section>
 
-### ![Captain Sisay](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Captain+Sisay)
+### ![Captain Sisay](https://i.ormos.uk/1d/5e/1d5e5747de16013fe491f88ce06eb8630ebb72cee357de2e6f8181054ef7cd0c.jpg)
 
 Sisay-Boom-Bah
 

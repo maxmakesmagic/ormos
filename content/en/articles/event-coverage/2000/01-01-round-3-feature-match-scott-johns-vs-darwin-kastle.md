@@ -44,7 +44,7 @@ archive_source:
   sha256: f78e2e2800f686f072bedada431fa70ab2729dca9c2b92d19b5f92d9773655ac
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/869.jpg)*Scott Johns*
+![](https://i.ormos.uk/5f/1b/5f1b248be36874f45a07e2899efc623adb8f5f58d33e5674b3ec4eb3ba444640.jpg)*Scott Johns*
 
 These Americans are fixtures on the Pro Tour and Masters Series circuit. Their stay in the Masters Series was brief as they both went out in the first round. So far they were doing rather better in the Pro Tour itself, as they faced off on 2-0. They have both had five Pro Tour Top 8s in the past, their first Top 8 was in the first Pro Tour LA, and they both have a win in a Team Pro Tour, so one could say they were fairly evenly matched.
 
@@ -68,7 +68,7 @@ Scott played Tower Drake and Darwin summoned Caldera Kavu. Kastle removed a Glim
 
 He played Crosis's Attendant which was big enough to stand in the way of Caldera Kavu, and attacked with it after Darwin played Phyrexian Slayer. Darwin's draw appeared to be very good. Razorfoot Griffin from Johns was killed by Scorching Lava, and Darwin added a Hate Weaver.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/870.jpg)*Darwin Kastle*
+![](https://i.ormos.uk/71/dd/71dda85d6255752e5d26f3a235328cd9b7fe1c11deb523d9f89d4a52eb096676.jpg)*Darwin Kastle*
 
 Kastle played a second Swamp so that the Attendant could no longer trade with Caldera Kavu, and attacked again. This attack reduced Scott to eight, and he was once-again reduced to sacrificing his Ancient Spring to Spite the Caldera Kavu.
 

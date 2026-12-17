@@ -93,7 +93,7 @@ I fell in love with the reimagined color pie—a rebalancing of the mechanics an
 
 I was in awe of the "future frame" that came with some of the cards in *Future Sight*, showing off full-art cards in basic Draft commons.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blade+of+the+Sixth+Pride)](https://web.archive.org/web/20210225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+of+the+Sixth+Pride)
+[![](https://i.ormos.uk/47/be/47beffa4dbb4331249a8b854ec21f55559859ddcdeac9a7bb9c1d97853c7663c.jpg)](https://web.archive.org/web/20210225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+of+the+Sixth+Pride)
 
 The era was defined by complicated interactions, interesting combos, and payoffs of some of *Magic*'s wildest competitive moments. But, like all other sets, it was an ephemeral moment.
 

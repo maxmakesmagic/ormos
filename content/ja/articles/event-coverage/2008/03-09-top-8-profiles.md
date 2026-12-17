@@ -44,7 +44,7 @@ archive_source:
   sha256: 00c7bc5dd55a5f3eb6e713945c6e1bff2981f58d0605c84342e041aa8bf9982d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/T8_Takahashi.jpg)
+![](https://i.ormos.uk/ea/c8/eac8cb4b5a4d5a336a758c22c3cbaab6d10088db71c054465682a0fa1387df0e.jpg)
 
 **■高橋 優太／Yuuta Takahashi**
 
@@ -68,7 +68,7 @@ render_recovery: []
 **主な戦績：**  
  双頭巨人戦プロツアー準優勝
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/T8_Ruel.jpg)
+![](https://i.ormos.uk/90/92/909217263f6af33d88cfef19b151e868eb5e7b1e9b6364e59757e11acd1ebc49.jpg)
 
 **■Olivier Ruel**
 
@@ -93,7 +93,7 @@ render_recovery: []
 **主な戦績：**  
  グランプリ、プロツアー入賞多数。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/T8_Kenji.jpg)
+![](https://i.ormos.uk/d0/b5/d0b527086ab7aa6868c772e0e42d808afe3132ffe2271272d7bf9e01ce2e5c21.jpg)
 
 **■津村 健志／Kenji Tsumura**
 
@@ -116,7 +116,7 @@ render_recovery: []
 **主な戦績：**  
  2005シーズンPlayer of the Year
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/T8_Asahara.jpg)
+![](https://i.ormos.uk/f1/84/f184774dcb2e033a6ff8bf885071a55abb9194677c175ddf8c16bf8836ab9b99.jpg)
 
 **■浅原 晃／Akira Asahara**
 
@@ -140,7 +140,7 @@ render_recovery: []
 **主な戦績：**  
  金子 真実が2007年度世界選手権で9位入賞。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/T8_Masuno.jpg)
+![](https://i.ormos.uk/f5/e7/f5e79aa94f1857ecd82432c2170788a865eb26adc68d3cdc4cf12526917d3a07.jpg)
 
 **■増野 良輔／Ryosuke Masuno**
 
@@ -163,7 +163,7 @@ render_recovery: []
 **主な戦績：**  
  LMC優勝、CCC優勝、Junky大会優勝
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/T8_Ishimura.jpg)
+![](https://i.ormos.uk/62/28/622889a5ffc412e52d3d9fafe295ce43f91f43dd3d06c81ce916ec9c8ad4ad6e.jpg)
 
 **■石村 信太朗／Shintarou Ishimura**
 
@@ -188,7 +188,7 @@ render_recovery: []
 **主な戦績：**  
  とくになし
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/T8_Fujimoto.jpg)
+![](https://i.ormos.uk/ca/21/ca21c07e111e27c8035ff6ca268a793857f7117612c65b2f79c7bdbd71e9a29e.jpg)
 
 **■藤本 太一／Taichi Fujimoto**
 
@@ -211,7 +211,7 @@ render_recovery: []
 **主な戦績：**  
  とくになし。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/T8_Mitamura.jpg)
+![](https://i.ormos.uk/ea/01/ea0137fc9fd4964fa2dd65f1eb8c335041a2b2bc69782f301d5cf3c9b3aa5789.jpg)
 
 **■三田村 和弥／Kazuya Mitamura**
 

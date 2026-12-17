@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Luis Neiman*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/LAC00/images/sun206.jpg)
+![](https://i.ormos.uk/1c/aa/1caad837098a159f3c441f69251fe8d7a73fe3afd7b8a6942bc52683014243a4.jpg)
 
 Player Gustavo Chapela is one of 3 Mexicans who made it into the Top 8 at this year's Magic: the Gathering Latin America Championship. Gustavo will be attending his fifth World Championship later this year in Brussels. After a very strong finish in the draft portion of the tournament, he only needed a 3-3 record in Standard to make it into the Top 8, so he chose to play with what has become the new deck to beat: Angry Hermit.
 

@@ -66,13 +66,13 @@ Rather than peppering you with jacked up sayings both gouda and bad, today I'll 
 
 I ended last week's column with a puzzle but no answer, so I suppose it's only fair to fill in the answer before we progress to anything new. For those who don't remember what the scenario was, it looked like this:
 
-![](http://archive.wizards.com/magic/images/academy/5_board1.jpg)
+![](https://i.ormos.uk/ea/bf/eabfacc64728995cf1832adf9fa524ee8084516fe8da867c46ea28ccaccfec96.jpg)
 
 Opie, the top player, has 18 life, and you, the bottom player, have 10 life. Jumping right in, the first thing you want to do in this case is figure out if you *have* to block. Looking at how much damage you have coming at you (11) versus your life total (10), not blocking leads to death. Therefore, blocks are required.
 
 Now that you know you will be blocking, you have to determine how. The correct answer in this case it to double-block the Crocodile and then block two of the 2/2s with your remaining creatures.
 
-![](http://archive.wizards.com/magic/images/academy/6_blocking.jpg)
+![](https://i.ormos.uk/8b/54/8b5423b97a11bbcbc5c3c390178bcee196ef0092813d116b41c90eca186390ed.jpg)
 
 The reason for this is because it's the most efficient blocking plan in terms of making your opponent's creatures easier to deal with in future turns (which is another way of combining and expressing Rules 3, 4, and 5 from last week). Since your opponent has no cards in hand, you don't have to worry about any combat tricks that could kill your creatures while letting his live. In the end, you trade one measly Hill Giant for a 5/5 and two 2/2s, coming out of combat with less life, but clearly winning the skirmish. You could certainly choose to block in a different way for this scenario, but with no cards in hand and not knowing the contents of the decks this way is the best.
 
@@ -83,7 +83,7 @@ Those of you who chose to toss a 3/3 in front of the 5/5 by himself need to go b
 Ben is once again in a pitched battle with Opie for kitchen table supremacy. This time the board looks like the following:
 
 **Opie** In the red zone and tapped are: 1 Grizzly Bears, 1 Trained Armodon  
-![](http://archive.wizards.com/magic/images/academy/6_scenario2.jpg)  
+![](https://i.ormos.uk/40/2c/402ca91631b3d8ccfe4e7ea7bda7dd5a36ab53133c372dbfa310871101105f5d.jpg)  
 **Ben** Untapped in the green zone are: 1 Lumengrid Warden, 1 Fugitive Wizard, 1 Scathe Zombies
 
 The life totals here are 20 for Opie and 13 for Ben. Since this is another basic scenario, I want you to pretend neither player has any cards in hand and just focus on the creatures presented. Again, the question is simple: How should Ben block?
@@ -102,7 +102,7 @@ The board looks like the following:
 
 **Opie** Untapped: 2 Mountain, 3 Forest, 1 Plains  
  Tapped and in the red zone are: 1 Gruul Scrapper, 1 Simic Ragworm  
-![](http://archive.wizards.com/magic/images/academy/6_scenario3.jpg)  
+![](https://i.ormos.uk/b0/cc/b0cca4c78aa3e7495b08c5059fc3dd0679d8da3f0d0072e64900bbba106e4b26.jpg)  
 **Ben** Untapped: 1 Soulsworn Jury, 1 Niv-Mizzet, the Firemind  
  Tapped: 3 Island, 2 Mountain, 1 Boros Signet
 
@@ -122,7 +122,7 @@ As you become more experienced with the game, one of the skills you will need to
 
 *Variation A*
 
-![](http://archive.wizards.com/magic/images/academy/5_board1.jpg)
+![](https://i.ormos.uk/ea/bf/eabfacc64728995cf1832adf9fa524ee8084516fe8da867c46ea28ccaccfec96.jpg)
 
 Alright, let's take the exact same scenario I introduced last week and change one single variable to see how that affects our thought process. All of the creatures on the board are identical, as are the life totals. The only difference is that this time, Opie has two cards in hand, plenty of untapped mana, and just like in real life, you don't know what those cards are, but your intuition tells you one of them might be a Giant Growth. What blocks do you make now?
 
@@ -132,7 +132,7 @@ Alright, let's take the exact same scenario I introduced last week and change on
 
  
 
-![](http://archive.wizards.com/magic/images/academy/6_blocking.jpg)
+![](https://i.ormos.uk/8b/54/8b5423b97a11bbcbc5c3c390178bcee196ef0092813d116b41c90eca186390ed.jpg)
 
  
 
@@ -146,7 +146,7 @@ Alright, let's take the exact same scenario I introduced last week and change on
 
 **Opie** Tapped and Attacking in the red zone: Spined Wurm, Goblin Chariot, 2 Grizzly Bears.  
  Not attacking: Llanowar Elves  
-![](http://archive.wizards.com/magic/images/academy/6_variationB.jpg)  
+![](https://i.ormos.uk/c9/e3/c9e381a1363ca8380e70586c605d5ed2f299ceca4f79d5efd149f7945a7acfc9.jpg)  
 **Ben** Untapped: 2 Trained Armodon, 2 Hill Giant
 
 Now suppose you have the same situation as *Variation A*, except this time Opie has a Spined Wurm in place of Emperor Crocodile, and you have a Dark Banishing in hand and the untapped mana to cast it on the board. What blocks do you make then? (Remember, your opponent now has mana available and also has two cards in hand, one of which you have a strong feeling might be a Giant Growth.)

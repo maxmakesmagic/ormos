@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi04/dt1_1.jpg)
+![](https://i.ormos.uk/bc/28/bc2893d0b595fe7fa8e7d8cbbe2b9678d3360e6953b010b324fe55be5c9c7741.jpg)
 
 Mr. Zvi Mowshowitz (now half the man he used to be… literally) sat down this morning for an Eighth Edition Rochester draft tied for second place at 4-2. The table:
 

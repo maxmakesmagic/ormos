@@ -113,7 +113,7 @@ render_recovery: []
 
 **[Switcheroo](https://web.archive.org/web/20120702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Switcheroo)** – ***Magic** 2013* uncommon. From the [***Magic** 2013* FAQ](https://web.archive.org/web/20120702000000/https://magic.wizards.com/en/node/634476): You don't have to control either target. If the same player controls both creatures when Switcheroo resolves, nothing happens.
 
-![Serra Avatar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serra+Avatar)
+![Serra Avatar](https://i.ormos.uk/3a/bb/3abbd5ea3a7e9e26c4b3e15fcd82aa7dc4d9ad22c21a0070fb94ed3af95e2878.jpg)
 
 **[Serra Avatar](https://web.archive.org/web/20120702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avatar)** – ***Magic** 2013* mythic rare. From the [***Magic** 2013* FAQ](https://web.archive.org/web/20120702000000/https://magic.wizards.com/en/node/634476): The ability that defines [Serra Avatar](https://web.archive.org/web/20120702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avatar)'s power and toughness works in all zones, not just the battlefield.
 

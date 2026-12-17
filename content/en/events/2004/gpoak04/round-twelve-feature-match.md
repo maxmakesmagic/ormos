@@ -663,7 +663,7 @@ render_recovery:
 ---
 ### Gabe Walls vs. Chad Ellis
 
-![Ellis shows off his Reed Richards impression.](http://www.wizards.com/sideboard/images/gpoak04/r12fm1_1.jpg)
+![Ellis shows off his Reed Richards impression.](https://i.ormos.uk/be/56/be56c81d555b5b30cbd4ba42cbfe4cb559a2b3c385bb5391e8ebfef36b640abf.jpg)
 
 Chad Ellis recently returned to shores of this country after a job assignment relocated him to Germany for the last few years. Without the camaraderie of his YMG teammates and combining the rigors of a new job and the attentions of a new bride he found little time for Magic. He is back in the New England area and is collaborating with old teammate Rob Dougherty to publish a board game in the near future.
 
@@ -731,7 +731,7 @@ Walls - 1 Ellis - 0
 
 Gabe opened on the draw with an Auriok Transfixer after Chad opened with Seat of they Synod. Chad played a Morningstar and Gabe had a Copper Myr. Chad played a Frogmite but Gabe had the Longbow and killed the Worker making a 3/3 Frogmite. 
 
-![Trustworthy gentleman or tricksy tricksy? You decide.](http://www.wizards.com/sideboard/images/gpoak04/r12fm1_2.jpg)
+![Trustworthy gentleman or tricksy tricksy? You decide.](https://i.ormos.uk/0a/23/0a234e0422e15eb733eeae97d407e980a88c841c06bab157f5f3f32165551087.jpg)
 
 Chad had a Wizard Replica and Gabe played a Skyhunter Cub. Chad got in for one with his Replica and then Consumed the Spirit of the Auriok Transfixer. Gabe Arrested the Wizard Replica and played out his hand-a Glavemaster and Pteron Ghost. 
 

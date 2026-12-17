@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/968.jpg)
+![](https://i.ormos.uk/ed/69/ed6990d4459746c3d718db96fcf22e1672c9b51f9c32da927f1635b01a9f1dc0.jpg)
 
 Nothing stirs the heart like an old-fashioned mirror match. This match was mirrored every which-a-way, what with Albertus Law and Nick Wong having tested together to come up with this, their version of Seck-style Control. As with most control-on-control games, this one would probably come down to who had more land.
 
@@ -52,7 +52,7 @@ Wong got to go first in game one, which gave him a big leg up. He [Opt](https://
 
 For many turns both players did little but try to stop the other's [Fact or Fiction](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)s. At long last, Wong could only [Prophetic Bolt](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) in response. Law turned over [Fact or Fiction](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction), [Absorb](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb), [Prophetic Bolt](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt), [Exclude](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude) and mountain. He chose to take [Absorb](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb) and [Fact or Fiction](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/967.jpg)
+![](https://i.ormos.uk/17/ed/17edcafe9f21e339c6f958adf846fa24ba94587449d053e9afa291dfa2f9a464.jpg)
 
 Still, he was at a disadvantage because of the Trenches. Worse yet, Wong was up on land. Wong made two dudes, and Law dug with [Repulse](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse), saving himself some pain. His third [Fact or Fiction](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) was stopped with [Evasive Action](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evasive+Action), but miraculously his Trenches resolved!
 
@@ -62,7 +62,7 @@ But the top of Wong's deck was serving up land in abundance. He made six more to
 
 Wong continued his mad sacrifice, and with just two land in play looked to be on the wrong end of things. However, it was he who held Fire/Ice this time, as well as a third land. Law failed to find land at the top of his deck, and when Wong showed him how it was done, he conceded.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/966.jpg)
+![](https://i.ormos.uk/d6/6a/d66afe789dab82b15a3a819101ff377ca485502245e6fc26ea58a1a6c2123aaa.jpg)
 
 In game two, Wong was short on white mana early, despite cycling an Ice on Law's lands. On his fourth turn he was forced to discard [Exclude](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude). He bounced back with [Battlefield Forge](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Forge), but the damage was done.
 
@@ -72,7 +72,7 @@ Both players had stalled at five land, but that was fine for Law and his Angel. 
 
 There were just twelve minutes left on the clock going into game three. Wong kept a two land hand, going first, and it backfired on him. He found his third land only after Law had five. Law went for a [Fact or Fiction](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) at the end of his turn, and Wong thought hard before tapping out for [Absorb](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb). Luckily, Law's lone untapped island was an empty threat.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/965.jpg)
+![](https://i.ormos.uk/c4/60/c460b4c8e052e0f8fd02e4ecf5f844bf6291b0bb8b1d3279f224d032a4cc94cb.jpg)
 
 Wong was in no position to push, however, and had to wait Law out. Law's draws complied, as his land of hand wasn't going to do much without a Trenches. Soon he had ten land to Wong's six. He played [Fact or Fiction](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction), and scored three land and [Goblin Trenches](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches). Wong pushed that very threatening [Urza's Rage](https://web.archive.org/web/20220521170555/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) as far away as possible.
 

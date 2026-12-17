@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a749.jpg)
+![](https://i.ormos.uk/8c/2b/8c2baa38e32a2a34299a8c4149ecf16deea8976571cf31552f4f153b8fbf5815.jpg)
 
 Bram Snepvangers is trying to make his first Pro Tour Top 8. The Dutchman had made four Top 8's at Grand Prix, but never here at the "Big Show."
 
@@ -73,7 +73,7 @@ Snepvangers 1 – Fung 0
 
 Bram made the first move with [Chatter of the Squirrel](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chatter+of+the+Squirrel), but Fung had the king of the red/green mirror, [Wild Mongrel](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). Bram was unfazed and attacked with his squirrel. Fung rolled his eyes, but refused to block. Bram then flashed the Chatter back.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a750.jpg)
+![](https://i.ormos.uk/92/12/921231f7d2947b98cdead8b5810a1ee14e4e9886ea652f73b8eabe078dbc31bf.jpg)
 
 This time, Fung's first four lands were all [Forest](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s, preventing him from adding anything else to the fray. Bram took the opportunity to bust out a [Skywing Aven](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven) and hand it a [Crackling Club](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Club). Fung took three hits from the 3/1 flier and drew... a fifth [Forest](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest).
 
@@ -93,7 +93,7 @@ He chose to, making it 6/6. Bram sacrificed the Club, and Fung discarded his las
 
 Fung untapped. He could attack Bram for 7 – not enough – but if he drew [Fiery Temper](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper), he could madness it, making the Mongrel 4/4, just enough for 11 total damage. He drew...
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a751.jpg)
+![](https://i.ormos.uk/1a/dc/1adc5fda70f691b58a766a3ddb1be09a57b8f2ae04ad01da6380c4f3ea1c5aca.jpg)
 
 [Sonic Seizure](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sonic+Seizure). The sad part about the situation was that if Fung had NOT saved the Mongrel, he would have won with that draw. He would have attacked with the elephant and the [Petravark](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark) for 5, [Muscle Burst](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Burst) for 4 more, and Seizured for 3, discarding the random card.
 

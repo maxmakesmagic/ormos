@@ -120,7 +120,7 @@ Takahashi was forced to take [Subterranean Scout](https://web.archive.org/web/20
 
 # Pack 3
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)
+[![](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)
 
 Takahashi was once again disappointed with the booster he opened, and was forced to hate draft [Suppression Bonds](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suppression+Bonds) out of a booster with nothing. Thankfully, a pair of [Deadbridge Shaman](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadbridge+Shaman) and [Nantuko Husk](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) rolled around, improving his deck significantly.
 

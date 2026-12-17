@@ -66,13 +66,13 @@ render_recovery:
   - Tendrils of Corruption
   occurrences: 20
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round4_Cheon_Lundquist.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paul Cheon and Ben Lundquist, U.S. National teammates.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/07/ce/07ce1f80cb7a4b3d2f80eb73ba320b4e79fafd4349a3b469873e6d7822718d36.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paul Cheon and Ben Lundquist, U.S. National teammates.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Sitting at the 1-2 draft table is never a particularly fun time. Both of these players lost an entire day flying to this country, and they obviously don't want to see their weekend end after only four measly rounds. Of course, facing a fellow teammate on the National Team just makes it that much worse, which is why U.S. Nationals winner Paul Cheon and runner-up Ben Lundquist groaned when they saw the Round 4 pairings. Nothing could be done, obviously. They simply shrugged and faced that fact that one of their Pro Tours would be over in less than sixty minutes.
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round4_Cheon.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Wait'll you see this…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/81/14/81142ad620ffa7e192dc0d13a91c28f279791c13abfa243948f64474c3fb21b0.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Wait'll you see this…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Cheon opened the game with a Thallid Shell-Dweller, while Lundquist cast the saucy Urborg Syphon Mage, only to see it die immediately to a kicked Thornscape Battlemage. Lundquist answered right back with Coal Stoker and Orcish Cannonade. Removal continued to fly from each side of the board as both players struggled to keep a creature in play. 
 
@@ -82,7 +82,7 @@ Lundquist 1 - Cheon 0
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round4_Lundquist.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Lundquist brings it to the red zone.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/28/62/286203be1cbaa51ad12baaaebb7f5319a584c4e1d00343e6bdd0275c2367c43f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Lundquist brings it to the red zone.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The early turns of Game 2 were quiet ones, with Cheon suspending a Durkwood Baloth while Lundquist cast a Foriysian Totem and then followed with Eron the Relentless. Eron bashed for a turn before the mortars started whacking creatures faster than snitches in a season of The Sopranos, with Orcish Cannonade taking down the Legendary Human Rogue. 
 

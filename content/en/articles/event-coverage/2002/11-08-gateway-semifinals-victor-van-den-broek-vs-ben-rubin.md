@@ -44,7 +44,7 @@ archive_source:
   sha256: 131c8b523cc5611393c7d175287dd60774e029a096fccfc542457519046b39fb
 render_recovery: []
 ---
-![Sparksmith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparksmith)
+![Sparksmith](https://i.ormos.uk/b7/14/b71403b9d189ab647e55dafdb8a9b0e601375cda3ca8b0376be4effaa78135a1.jpg)
 
 Ben Rubin is most famous for his repeat victories on the Masters Series. Unfortunately, an unsuccessful year on the Tour has forced him to run the Gateway to get back to the promised land. Blocking the path to his most successful arena of competition is Dutch Wunderkind Victor van den Broek. Fresh-faced and understated, he brings to the table the skills that helped his team come within a match of Top 4 at Pro Tour - Boston.
 
@@ -60,7 +60,7 @@ Rubin 1 - van den Broek 0
 
 Rubin mulliganed a hand of five land, Sledder and [Haunted Cadaver](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Cadaver) playing second. He was hooked up with an average six. A topdecked [Sparksmith](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) made it much better. Still, it came down on turn three, and Rubin was stalled at two mana. Van den Broek had the run of the table.
 
-![Birchlore Rangers](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birchlore+Rangers)
+![Birchlore Rangers](https://i.ormos.uk/8a/f9/8af9041b67bb163592b4203720254a966774d8b3bb08ca318715cfa6b2651e68.jpg)
 
 His plays were unexciting: A [Wirewood Herald](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Herald) and a face-down creature, then nothing on his turn four. The [Sparksmith](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) came online, and Rubin waited. Van den Broek morphed his creature, [Birchlore Rangers](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers), at end of turn. Rubin was puzzled. He looked at the card, and then again, and shot it before van den Broek could untap. His eyebrow raised further when van den Broek made no play on six mana, despite having all three colors.
 
@@ -72,7 +72,7 @@ Rubin ripped his fifth land and wasted no time dropping [Cruel Revival](https://
 
 Van den Broek shrugged and tapped his Anurid. Apparently, Rubin misheard him announce the mode of the spell. Rubin frowned, but returned the shrug. The Anurid fell to the pingers. It was replaced by a morphed creature. This time it was [Grinning Demon](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Demon), costing Rubin more life as well as his Husk and another creature. [Anurid Murkdiver](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Murkdiver) forced Rubin to go to two from his [Sparksmith](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith).
 
-![Erratic Explosion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Erratic+Explosion)
+![Erratic Explosion](https://i.ormos.uk/4d/ff/4dfff9314fbfa7e17d94548528b6be59587f3745b6250a2df1254e888e219075.jpg)
 
 For all that trouble, the top of van den Broek's deck wouldn't stop serving up guys. [Treespring Lorian](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian) fell to an [Erratic Explosion](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion), and then [Wirewood Savage](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage) traded with the [Sparksmith](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) thanks to intervention from [Embermage Goblin](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embermage+Goblin). Rubin needed van den Broek to stop that, as well as a little action of his own.
 

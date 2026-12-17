@@ -78,7 +78,7 @@ render_recovery:
   - Wave of Indifference
   occurrences: 28
 ---
-![](https://www.wizards.com/sideboard/images/gputs02/939.jpg)
+![](https://i.ormos.uk/b4/f4/b4f4fd7a82b16eb631f0ef326e4ef98401e75a1feae8f53c0e01085d55d77d40.jpg)
 
 This match is for a glimmer of hope. The winner will be one of four players with thirty-three points, one of whom will advance to the Top 8. Well, for amateur Toshiyuki Kuroda it's for a lot more than that, since that'll put him even further up in the amateur rankings. But Tadayoshi Komiya has his eyes firmly on the prize, and he will not waver.
 

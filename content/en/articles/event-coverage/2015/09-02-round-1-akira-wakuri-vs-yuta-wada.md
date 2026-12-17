@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/991.jpg)*Akira Wakuri vs. Yuta Wada*
+![](https://i.ormos.uk/d4/5d/d45db89e16a2a0083d14ed5f6575da45deb70b6002c1a9959e9565681b73a955.jpg)*Akira Wakuri vs. Yuta Wada*
 
 There is an awfully big mountain looming on the horizon today. Every player has to climb an Everest of 1350 opponents. No one can argue that the task is daunting. Nonetheless, these first two to step into the pit did not hesitate, determined to begin the treacherous ascent. 
 

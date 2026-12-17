@@ -428,7 +428,7 @@ render_recovery:
 ---
 前ラウンドでエースデッキの東野は負けたものの、他の二人の奮闘で 1 敗に踏みとどまった Ayumi Gundan 。
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a868.jpg) Phoenix Foundation が無敗独走中でほぼトップ 4 が確実視されている中、その次を狙わんとする 1 敗ラインで Ayumi Gundan の名前が呼ばれることとなった。
+![](https://i.ormos.uk/3d/bb/3dbb18dc526e2c784a3a629e156bc5b74c4c3eaebfdd6e88a0882b3c9dd15eb2.jpg) Phoenix Foundation が無敗独走中でほぼトップ 4 が確実視されている中、その次を狙わんとする 1 敗ラインで Ayumi Gundan の名前が呼ばれることとなった。
 
 そうしてフィーチャーエリアに招聘された Ayumi Gundan の前に立ち塞がるは Mike Long 率いる (3×1)-1+1 。
 
@@ -470,7 +470,7 @@ render_recovery:
 
 そのままの勢いで藤田はアップキープに《狙いすましたなだれ》を《樹皮革のやっかいもの》に叩きつけ、《野生の守護人/Patron of the Wild》でかわされながらも +1/+1 カウンターを《エルフの騎手》に乗せてクロックスピードを強化。
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a869.jpg) Schneider が苦し紛れに《ワイアウッドの守護者/Wirewood Guardian》を呼ぶと、またもアップキープに《炭化》が Schneider を焼き、《忘れられた古霊》の力で 7/7 にまで成長した《エルフの騎手》がちょうどライフを削りきった。
+![](https://i.ormos.uk/9b/c9/9bc99364b1e35efb40aeb39cc2ce9185be2917a429c76c049549e705f3f82f71.jpg) Schneider が苦し紛れに《ワイアウッドの守護者/Wirewood Guardian》を呼ぶと、またもアップキープに《炭化》が Schneider を焼き、《忘れられた古霊》の力で 7/7 にまで成長した《エルフの騎手》がちょうどライフを削りきった。
 
 **藤田 1-0 Schneider** 
 
@@ -551,7 +551,7 @@ Schneider の変異を《ゴブリンの盗賊》をプレイした上で《火�
 　沼二枚、山一枚と事後り気味だった長岡を、一気に崖から突き落とす《不毛化》が  
  炸裂する。これが実に効いた。効いてしまった。
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a870.jpg)
+![](https://i.ormos.uk/15/9e/159e3df8ef6c2c7a55e8ed1a7f37e8f642a59bf3d7a482ce0f9c1418ca33bc34.jpg)
 
 　満を持して《岩乗り》が攻撃。長岡は違和感を感じたのか《墓所スリヴァー》を残し、《ゴブリンの裏切り者》と《ただれたゴブリン》でブロック。Long は無念気味に《ゴブリンの裏切り者》に《陽光の突風/Solar Blast》のサイクリング効果を叩き込むが、《ゴブリンの裏切り者》は《ただれたゴブリン》を生け贄に再生を行い、特に何事も起こらず。
 

@@ -109,6 +109,6 @@ However, there was room in the set for a new blue *rare* creature. The following
 
 The art from the defunct \[Crag Crab\] was swapped onto this new creature. It went through a few more revisions -- a "you may" was added to the morph trigger, and the name was finalized -- and it became this card.
 
-<figure class="card-frame"><a><img alt="Chromeshell Crab" src="http://www.wizards.com/global/images/magic/general/Chromeshell_Crab.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Chromeshell Crab" src="https://i.ormos.uk/6e/ba/6eba849c066feaafd426bb4e3ac9b33f8e8224d6620b34fc2a2f78b8f510703a.jpg"></a></figure>
 
 **Chromeshell Crab** -- which combines the creature-swapping abilities of Phyrexian Infiltrator with the surprise factor of morph -- started out as a vanilla 4/4 and ended up as one of the trickiest blue creatures in the game.

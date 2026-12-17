@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a776.jpg)*\[Slay Pillage Gerard\] Fabiano Gerard, McCord Scott, Sonne Jonathan***\[Phoenix Foundation\]**  
+![](https://i.ormos.uk/8b/02/8b02989f889cad22a0f6843a5edbe13a75e493e3fcdb4d69958d5519fcc7381f.jpg)*\[Slay Pillage Gerard\] Fabiano Gerard, McCord Scott, Sonne Jonathan***\[Phoenix Foundation\]**  
  A:Dirk Baberowski  
  B:Kai Budde  
  C:Marco Blume 
@@ -82,7 +82,7 @@ render_recovery:
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a775.jpg)*\[Phoenix Foundation\]Dirk Baberowski,Marco Blume,Kai Budde*　通常は黒赤対決となる A 席だが、今回はドラフト中の微妙なメタ合戦が行われた結果、Sonne が黒緑を、Dirk が黒赤白という面白い趣向。
+![](https://i.ormos.uk/1c/e0/1ce0a08643f2c1b6da5512c2156981b13ef34c1105823058e6c432bed6bf331c.jpg)*\[Phoenix Foundation\]Dirk Baberowski,Marco Blume,Kai Budde*　通常は黒赤対決となる A 席だが、今回はドラフト中の微妙なメタ合戦が行われた結果、Sonne が黒緑を、Dirk が黒赤白という面白い趣向。
 
 　Sonne の《熊人間/[Werebear](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear)(OD)》を《毒の臭い/[Toxic Stench](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toxic+Stench)(JU)》で除去した Dirk だが、《不実な人狼/[Treacherous Werewolf](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treacherous+Werewolf)(JU)》、《薄汚いネズミ人間/[Dirty Wererat](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirty+Wererat)(OD)》、《不実な吸血鬼/[Treacherous Vampire](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treacherous+Vampire)(JU)》と畳み掛けられて若干のピンチ。
 
@@ -122,7 +122,7 @@ render_recovery:
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a779.jpg)
+![](https://i.ormos.uk/10/c8/10c8dc88f3a26a24f467425e0f644e1183e0585388543de532d030a439b53ef2.jpg)
 
 　1-1 で迎えた三本目。A 席では勝たねばならない Sonne が猛烈に事故ってしまい、Dirk Baberowski が僅か数ターンで勝利を決めている。中央では McCord が 一本を先取しているものの、まずはこの一戦を取らねばチームの敗北が確定してしまう SPF。
 

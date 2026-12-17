@@ -288,7 +288,7 @@ Joining me for the Roundtable were text coverage reporters Mike Rosenberg and Bl
 
 ### January Player of the Month ([#MTGPoM](https://twitter.com/hashtag/mtgpom)): Alexander Hayne
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/trophy.jpg)
+![](https://i.ormos.uk/c9/9f/c99f89130994643c473f021b9a335f4015007662f0072cf84fca2a188f285ea2.jpg)
 
   
 *Alexander Hayne* 

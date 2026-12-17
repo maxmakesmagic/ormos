@@ -226,7 +226,7 @@ There is certainly no reason to believe the card won't be a player on the Block 
 
   
 
-<table><tbody><tr><td><div><div><img alt="Circular Logic" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Circular+Logic"></div></div></td><td><div><div><img alt="Peek" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Peek"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Circular Logic" src="https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg"></div></div></td><td><div><div><img alt="Peek" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Peek"></div></div></td></tr></tbody></table>
 
 As I said earlier, I'm not happy about the card ruining my fun. But at the same time, I would not have minded being able [Syncopate](https://web.archive.org/web/20120907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) a [Vapor Snag](https://web.archive.org/web/20120907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) or two over the past few months.
 

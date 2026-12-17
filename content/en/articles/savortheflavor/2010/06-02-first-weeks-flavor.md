@@ -100,13 +100,13 @@ WEEK 1—My Insights Within the Walls ... Eldrazi Freaks?
 
 I'm a part of Ramp;D and it's an eclectic bunch of awesome people, and they all share a love of the game. **Magic** designers make the game fitting enough for master strategists to sink their brain tendrils into, while we in flavor land invent the tasty worlds that appeal to the imagination and bring the game a whole other dimension of life. In my short time here as a creative consultant, I have had a chance to take a ring-side seat and view how these two worlds operate together to create **Magic** and deliver the finished product ... dragons, knights and baloths that rip out of the booster pack to wreak joyous slaughter at your command.
 
-![](http://wizards.com//mtg/images/daily/stf/stf93_pack.jpg)  
+![](https://i.ormos.uk/16/47/16473004d820418c26f220bec800a21da239c0ebd0de641a8b5bbb866719a480.jpg)  
 
 When I finally got through the maze of legal wraiths and bureaucratic shamblers, my papers were in order. I was assigned a card with my serial killer mug-shot stuck on it, that would grant me passage through the electronically locked doors and elevators to the über-secret "3rd Floor", where Ramp;D is located, steeped in mystery and danger. I walked past statues of stormtroopers and R2D2, Watto and Goblins, even the [Prodigal Sorcerer](https://web.archive.org/web/20100602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer) is rendered, life-sized. Brady Dommermuth—my boss and blessed hierophant—explained to me that these relics were from the days when Wizards had stores that every now and then, got a life sized stormtrooper from Lucas Arts as a display. Apparently, most of those statues wound up wandering the halls of the 3rd floor. As the days of the first week progressed, I was in observer mode, watching and listening to the gears of **Magic** churning away. Ramp;D seemed like a controlled chaos of a sort, card concepts being tossed about, mechanics being tested and re-tested, broken cards being thrown on a heap, names and flavor text being finalized, planeswalkers being shuffled back and forth like celebrities backstage before a big show. It's a pretty busy, anthill sort of thing. But then, as the week rolled by, I had begun to have a deeper insight into the whole operation. It appeared to me that it all works like two hemispheres of a giant brain. Perhaps an Eldrazi brain?
 
 There has been much discussion about just what Eldrazi intelligence is, and if it can ever be understood, and I am beginning to think that it is just an extension of the entire process here at Wizards. From a great distance, [Emrakul](https://web.archive.org/web/20100602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul) would not be such a terrible thing, but up close, it is a vast manifestation of a mind-paralyzing smack-down. I think that my first week here was like that—it was kind of like my first, up-close view of an Eldrazi titan. When I arrived, I began shoveling in tons of lore, devouring books of back-story, basically putting myself in a state of "learning mode" at all times. Soon, I began to feel my brain—actually *feel* it—pulsating in my skull. Now, according to "science", this is supposedly impossible as the brain has no nerves that sense pain, but I am beginning to think otherwise. There's a lot to learn here, and I felt the *inscrutable* nature of this world within the walls of Wizards beginning to dawn upon me. *Will I ever understand how it all works?*
 
-![](http://wizards.com//mtg/images/daily/stf/stf93_hada.jpg)  
+![](https://i.ormos.uk/89/b7/89b742c10f0a90046d13fa7c8fd4246987d159b8304d8c7410e3358ff736b6f4.jpg)  
 
 Then I made the connection. When writing flavor for *Rise of the Eldrazi*, we knew that the Eldrazi were not of this world, nor were they of a world that had any kind of connection to a consciousness that we could comprehend. It was a tough job for a flavor writer, to write about something that could not be understood—kind of a Zen koan—but the trick was to write about them from the point of view of Zendikar's native population. The Kor, merfolk, and vampires all tried to understand and figure out what the Eldrazi were and how could they defeat them. When writing for this set, I would imagine that I was a Kor warrior, shadowing a group of Eldrazi. I figured that if I did it for enough time, I would begin to see a pattern to their actions, their language, that would give me a glimpse into their nature and ultimately their goals at large. 
 
@@ -118,7 +118,7 @@ I am beginning to understand, and the vision that I see is a masterpiece of gami
 
 The Eldrazi are passing us by now, and will soon fade into the past of **Magic** history, wriggling their tentacles at us as they drift into obscurity. New worlds are filing into the pipeline along with hosts of new creatures, locations, mechanics and a ton of other surprises. It's a huge undertaking, creating new worlds every year and there is a massive, creative output to make such things happen but ultimately **Magic** is a result of the creative, human mind. It is fun and imagination made manifest into an awesome game that people all over the world play everywhere. When I sit back and think that what I do creates joy and fun for even a small section of the planet, it brings a good feeling that I contributed to an effort of this kind.
 
-![](http://wizards.com//mtg/images/daily/stf/stf93_timeOf.jpg)  
+![](https://i.ormos.uk/8e/8e/8e8e5d033d9f73192ad45eb516a7fb885029bafb16a0d8ac4636632a1937b5a9.jpg)  
 
 My Other Flavorful Musings During The Week
 
@@ -126,7 +126,7 @@ For me, the joys of **Magic** are many. Insane art, wicked gameplay, brainy mech
 
 Over the years of playing **Magic**, I have seen the level of art gradually increase and then blow off the chart. **Magic**'s popularity has allowed Wizards to commission some of the best artists in the business to put their awesome work on display (albeit a small display), and allow other artists to improve their skills over time. Being an artist, I know how hard it is to make a living doing what you love to do, and **Magic** has helped make that dream come true for quite a few talented people. I think that it has also helped advance fantasy art in a big way. In a world where I feel art is way undervalued and underappreciated, I see **Magic** as being an oasis, a place where this kind of art can be explored and expressed. In a very real way, Wizards is doing its part to keep a genre of awesome art alive and progressing. I could draw a parallel between the Medici being patrons of Leonardo, Brunelleschi, and Galileo ... well, heck I just did it, so let the record show just how stoked I am that there is a place where creativity is not only recognized as valuable but it is rewarded as such.
 
-![](http://wizards.com//mtg/images/daily/stf/stf93_worldAtWar.jpg)  
+![](https://i.ormos.uk/5d/b2/5db220772ada69e352539c543e29b3865e5d97caa074082a31bb8df52a6c13d4.jpg)  
 
 Art and flavor go hand in hand, it's sort of a left brain, right brain thing, and when I think about it, each **Magic** card is packed with so much creative juice it's amazing that they don't spontaneously generate consciousness and walk off to create their own little world within our own. **Magic** art is a window into a strange realm and the flavor acts like a little homunculus that sits on your shoulder and gives you a glimpse behind the scene, adding a little more detail into what the art is depicting. When I look at a sheet of uncut **Magic** cards, I get a real sense of the big picture, snapshots of a world that has a beginning, middle and end, complete with major characters and minor ones, location and lore. By the way, the first time I saw the fabled "uncut sheet" it was like seeing a unicorn, there was something bizarre seeing them all together like that having only known them as separate entities. It's just one of the secrets that are revealed in the "Proofing Room". Being a part of creating a **Magic** set from just an ethereal idea to a physical product and watching it all come together is proving to be a mind-altering experience, and to see it spread out with each card being a section of the complete, overall view, is waaaay cool. 
 
@@ -140,11 +140,11 @@ I remember when I first picked up a **Magic** card, the first thing I noticed wa
 
 The Art And The Flavor
 
-![](http://wizards.com//mtg/images/daily/stf/stf93_gaddock.jpg)
+![](https://i.ormos.uk/10/46/1046116231222ae800298d1b82e611ba87213b6d0881fc088883343b6c0e777c.jpg)
 
 [Gaddock Teeg](https://web.archive.org/web/20100602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg) | Art by [Greg Staples](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BGreg%5D+%5BStaples%5D)
 
-![](http://wizards.com//mtg/images/daily/stf/stf93_gaddock2.jpg)
+![](https://i.ormos.uk/4e/47/4e47347cb5bb2336f31d18517a521341b77b73e941520ab63201bdbb1272f285.jpg)
 
 [Gaddock Teeg](https://web.archive.org/web/20100602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg) | Sketch by [Greg Staples](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BGreg%5D+%5BStaples%5D)
 
@@ -154,6 +154,6 @@ Us flavor writers sometimes have to press on without a sketch of a creature, lan
 
 And Now, My Current Observations
 
-![](http://wizards.com//mtg/images/daily/stf/stf93_insight.jpg)  
+![](https://i.ormos.uk/cc/05/cc05633dc162812c8617d7cc94c3c5f5a54517d4026546c8e2cd9f869e1ec3da.jpg)  
 
 At this point in my time at Wizards, we are about to embark on what is called a "concept push", which is where a select group of artists are flown in and holed up in a room to create concept art for the new world. Each of these artists are carefully chosen by Richard Whitters—the true mastermind behind all of Wizards skyrocketing success—he consults with Jeremy Jarvis, our resident art director and litmus for all things cool, to find which of their artists styles are best suited for the feeling of the world we are about to create the look for. The writers of the creative team work to provide the bare bones of that world for the concept artists to give them a launching pad to blast off from, but after that, it's a controlled explosion of creativity. I'm sure it will be a case of art inspiring story and story inspiring art. I haven't yet experienced concept push, but I am very excited to be a part of it and baste in the creative buzz. Should I find myself behind the wheel of another article, I will relate the tales of how a **Magic** world is generated from ideas to style-guide to cards. It's going to be like being an observer in the secret place where visual **Magic** is spawned! But we'll save that tale for another day.

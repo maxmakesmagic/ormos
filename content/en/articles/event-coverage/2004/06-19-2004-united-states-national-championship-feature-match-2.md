@@ -44,7 +44,7 @@ archive_source:
   sha256: dcada4b798c66cfaf8e3cf68ad0b03147151ff56753c661e17766a18a714dd86
 render_recovery: []
 ---
-![Dave Humpherys](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm12_1.jpg)
+![Dave Humpherys](https://i.ormos.uk/cd/a5/cda52b77bea37e86d80a7c8aadec81ac0549c8dee153208c91b2e5dfdd49fa48.jpg)
 
 Last year, Brian Kibler tore up the swiss rounds of Nationals, only to fall to a bad matchup in the Quarterfinals of the Top 8. He's on track to play on Sunday again, coming into this round with a 9-2 record. Despite all his Top 8 finishes and tournament titles, Humpherys has never made an impact at Nationals, and this is his opportunity to do so.
 
@@ -58,7 +58,7 @@ Humpherys- 1 Kibler- 0
 
 ### Game 2
 
-![Brian Kibler](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm12_2.jpg)
+![Brian Kibler](https://i.ormos.uk/4e/6c/4e6cbc09ca38ba56a801172b1c4ee32a17278df8c73320bdda50e22eefb1525f.jpg)
 
 Humpherys mulliganed down to six. He started with a Prospector, and tried to equip it with [Skullclamp](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp), but Kibler had [Oxidize](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize). Kibler played Temple of the False God as his third land, which was not a good sign. Humpherys played a Warchief and attacked Kibler for three, and Kibler missed his next land drop. Humpherys brought out Siege-Gang Commander and attacked to bring Kibler down to eight, and the game ended soon after.
 

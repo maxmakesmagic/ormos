@@ -48,7 +48,7 @@ render_recovery: []
 
 The match looked to be entertaining as cut-ups Craig Krempels and Gerard Fabiano (from the adjacent Feature Match) were sitting next to each other, harassing everyone within earshot. Alex Majlaton, the name from the pairing most readers are less likely to recognize, even had a following in the peanut gallery.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/R5_Majlaton.jpg)*THE Alex Majlaton*
+![](https://i.ormos.uk/ea/73/ea73d45ae4be5e4e6a7f5366816e9a3eb49b74ed15ebbd76281b67bf2310279b.jpg)*THE Alex Majlaton*
 
 "Are you THE Alex Majlaton?" -Onlooker from sidelines
 
@@ -78,7 +78,7 @@ The antics didn't stop during sideboarding. Pointing at Fabiano's large stack of
 
 Both players avoided trips to Paris and echoed their Game 1 openers with a suspended Dustwasp for Majlaton and just two [Mountain](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s for Krempels. Neither had a turn three play, though Krempels did have a [Forest](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) for his manabase giving both players access to both of their colors.
 
-![Flowstone Embrace](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flowstone+Embrace)
+![Flowstone Embrace](https://i.ormos.uk/e8/1a/e81a4bbe78da792f9808b730c7174fc6f5ae21e974c731fd6134a8ed9ce137cb.jpg)
 
 [Penumbra Spider](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Penumbra+Spider) was the first threat on the board, ready to save its owner, Majlaton, from a repeat of the ignominious fate of dying to [Ironclaw Buzzardiers](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ironclaw+Buzzardiers). The fourth turn was good for Krempels too, who added [Centaur Omenreader](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Omenreader) to his side of the table.
 
@@ -94,7 +94,7 @@ Alex added a morph then passed the turn to Craig who went into the tank for a wh
 
 "Okay. It dies." -Krempels
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/R5_Krempels.jpg)*Craig Krempels*
+![](https://i.ormos.uk/d6/59/d6597725d0aac5efbce6f46249d6d3c74ee2a8c7105e6e015e00a38d4f059ada.jpg)*Craig Krempels*
 
 Alex glanced at the card, then grimaced as he realized his mistake, but placed the creature in the graveyard. A combat phase [Sulfurous Blast](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfurous+Blast) from Krempels cleared Alex's board, and at the end of the turn things stood 9-3 in favor of Krempels.
 

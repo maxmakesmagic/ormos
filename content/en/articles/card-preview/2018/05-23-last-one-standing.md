@@ -96,7 +96,7 @@ Take a look at this! Last One Standing is coming your way with the release of *B
 
 First of all, great question. Second, that's exactly where the joy in this card lies: building a deck or setting up a board state that overwhelmingly favors *you* or your teammate.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Lore)](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lore)
+[![](https://i.ormos.uk/c2/ca/c2ca9a6697cd7ffc34707bf2c185457bc39af21726467eb99585e1af9ba10ffa.jpg)](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lore)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burning+Inquiry)](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Inquiry)
 

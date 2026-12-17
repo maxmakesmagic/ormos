@@ -44,7 +44,7 @@ archive_source:
   sha256: a322f2254078159b7518b6c44c6539e002a5ad559bfd7c16b2271f876d77aa7f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a895.jpg)
+![](https://i.ormos.uk/17/13/171307f8040fcc97a3047d5379a7a92566bfae2e612a1b9e9d956f6d740de7c7.jpg)
 
 The second night of night side events attracted a lot more people than the first one. The reason for this was probably twofold; the main event ended earlier than yesterday, so there were more players lingering around at the site eager to play some side events and secondly, this night would be the night of the Power 9 tournament...
 

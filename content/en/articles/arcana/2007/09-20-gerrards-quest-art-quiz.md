@@ -211,7 +211,7 @@ Click here.
 
 <figure class="card-frame"><a><img alt="Invasion Plans" src="https://i.ormos.uk/b5/9f/b59fbb4a6b508c979a03da2a778cd79a6d7557569939127b8a62ea63c1a65be0.jpg"></a></figure>
 
-<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/ST/Intruder_Alarm.jpg"></a></figure>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/88/65/88659d05cf3df9008ad84d82ae83866d18539adf6cbac4548d2bc788715fea9f.jpg"></a></figure>
 
 ![](https://i.ormos.uk/72/19/72195694d83614d7f3406c2334efe54703f7355012e755b19cff34282650a8d9.jpg)
 

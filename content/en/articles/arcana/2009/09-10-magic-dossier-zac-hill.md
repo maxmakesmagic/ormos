@@ -109,7 +109,7 @@ Dominion, Race to the Galaxy, TurboHearts.
 
 ### Favorite **Magic** card(s):
 
-![Remand](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)
+![Remand](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)
 
 [Remand](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
 

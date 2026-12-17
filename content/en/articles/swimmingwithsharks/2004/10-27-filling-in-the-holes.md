@@ -126,7 +126,7 @@ Contrary to my original plans, I didn't actually get a chance to play in this ye
 
 Over the course of the day, I watched many games of both Limited and Standard **Magic: the Gathering**. For the most part, the decks that I thought would stand out did well. Affinity ruled most of the Swiss, and represented fully half of the New York Top 8. Behind that most fearsome of decks was [Tooth and Nail](https://web.archive.org/web/20041027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail), an updated G/R deck, and the new G/B deck, all powered up by what has recently been called the best new constructed card in *Champions of Kamigawa*:
 
-![Sakura-Tribe Elder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
+![Sakura-Tribe Elder](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)
 
 But what really wowed me was the appearance of a new mono-black control deck -- the coolest deck I had seen all tournament -- piloted to the finals by young Josh Sandler. All the 2004 New York deck lists can be found [here](/en/articles/event-coverage/2004/10-24-2004-magic-state-province-territory-island-champs-new-york). Here’s the deck Josh used:
 
@@ -205,7 +205,7 @@ While [Chrome Mox](https://web.archive.org/web/20041027000000/https://gatherer.w
 
 Why is having four mana on turn three particularly important?
 
-![Horobi, Death's Wail](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horobi%2C+Death%27s+Wail)
+![Horobi, Death's Wail](https://i.ormos.uk/08/53/0853edd2cfcdc0e76364c9ba1a180763b5a972fb8230ce6511c5a4288996b08c.jpg)
 
 Josh chose to run Horobi in the sideboard, but whether he showed up in game one or two, this new *Champions of Kamigawa* threat terrified Affinity players from one end of Neutral Ground to the other. Not only is Horobi a 4/4 flyer for four mana, efficient almost to a fault, but its "drawback" can actually be an incredible boon in the current environment. Think of cards that scare most players and most decks: [Cranial Plating](https://web.archive.org/web/20041027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating). [Arcbound Ravager](https://web.archive.org/web/20041027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). [Cranial Plating](https://web.archive.org/web/20041027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) can't equip without killing the creature it is supposed to boost, and [Arcbound Ravager](https://web.archive.org/web/20041027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) no longer recoups lost power with its modular ability. And at the end of the day? [Blinkmoth Nexus](https://web.archive.org/web/20041027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) will stay a tiny 1/1.
 
@@ -217,7 +217,7 @@ The young finalist played this great defender on the first turn against Mike Cla
 
 Speaking of giant six mana 5/5 flyers, [Kokusho, the Evening Star](https://web.archive.org/web/20041027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho%2C+the+Evening+Star) also served Josh well. A tremendous threat for its cost, Koshuko is potentially half of a two card kill with this deck's signature card. Five damage from Kokusho goes a long way, and two hits represents certain death. Ten in the air followed by a five-point [Death Cloud](https://web.archive.org/web/20041027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) adds up to 20 life pretty quickly, given this Legendary Dragon Spirit's triggered ability!
 
-![Phyrexian Arena](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Arena)
+![Phyrexian Arena](https://i.ormos.uk/3e/26/3e26828e468628913f670b16a43bbec560a7ea8d700918137b08197080b44cf6.jpg)
 
 *A tier one card at last?*
 

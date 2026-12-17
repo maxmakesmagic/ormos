@@ -829,7 +829,7 @@ So by now, you’re familiar with Extended. You know the cards that matter, the 
 
  
 
-![Meddling Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
+![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)
 
 Naya Zoo is well represented, and comes in a variety of flavors. Though [Wild Nacatl](https://web.archive.org/web/20091016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) is ubiquitous, there are some other cards contested. What with the rise of Dredge, it looks like [Mogg Fanatic](https://web.archive.org/web/20091016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) has been resuscitated—and we all thought the rules tweaks killed it off. And [Meddling Mage](https://web.archive.org/web/20091016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) , after making little to no splash since its demur return to Standard, has been the off-color card of choice for the top-table sideboards. When I talked to Tyler Mantay, Rookie of the Year hopeful from last year, he made the swap to the Mage and was very glad he did. He said the board had [Ethersworn Canonist](https://web.archive.org/web/20091016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethersworn+Canonist) s, but the meddlesome Mage is disruptive to far more decks. Though the Canonist was a go-to for fighting the [Hypergenesis](https://web.archive.org/web/20091016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypergenesis) threat, [Meddling Mage](https://web.archive.org/web/20091016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) ’s versatility can be used against many of the other combo decks floating around. Name “ [Thopter Foundry](https://web.archive.org/web/20091016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry) ,” “ [Vampire Hexmage](https://web.archive.org/web/20091016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hexmage) ,” “ [Summoner’s Pact](https://web.archive.org/web/20091016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%E2%80%99s+Pact) ,” or “ [Dread Return](https://web.archive.org/web/20091016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return) ,” and you just might buy yourself the crucial extra turn Naya Zoo needs to steal the game.
 
@@ -851,7 +851,7 @@ So it seems there’re many ways to sprinkle your snow land, all with their meri
 
 ![Valakut, the Molten Pinnacle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Valakut%2C+the+Molten+Pinnacle)
 
-![Shizo, Death's Storehouse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shizo%2C+Death%27s+Storehouse)
+![Shizo, Death's Storehouse](https://i.ormos.uk/14/30/14306fb9a513df9afeb9e94469174ae857eb7a9b4ce535097f9d91893432e253.jpg)
 
 Pick your favorite archetype, then pick your favorite build, then know the match-ups inside and out. Oh how I love open formats. But for those who are pondering what 60 cards to play, don’t worry—by Pro Tour–Austin’s end, we’ll have a better idea whose refinements are best, and whether this format is really as open as it appears.
 

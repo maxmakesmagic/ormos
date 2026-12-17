@@ -37,7 +37,7 @@ archive_source:
   sha256: 98c48244d97744731b05fc721d71edbb065a8f1001dd357e9e65a1ede05afec3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a602.jpg)*Dirk Baberowski drafts*
+![](https://i.ormos.uk/6a/a1/6aa11733b1d84a4c74a9681c37ba04fd3834bd715db5a4922ec22d1de1add79e.jpg)*Dirk Baberowski drafts*
 
 Draft Table #2 halfway through Saturday at the Pro Tour is pretty cool. Everyone is happy to be there, but anxious about what the next three rounds will hold. A good draft means a Top 8 and all the glory that entails. In San Diego, table 2 had quite a few familiar names, each of whom know that only two of them would get to play on Sunday.
 

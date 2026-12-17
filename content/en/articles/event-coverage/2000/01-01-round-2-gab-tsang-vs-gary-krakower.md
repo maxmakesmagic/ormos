@@ -44,7 +44,7 @@ archive_source:
   sha256: 18e7a04eafb8445cd8e08ddff5712a05974494e841612bfc92f0c17f92d8157f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/979.jpg)*Gab Tsang vs. Gary Krakower*
+![](https://i.ormos.uk/44/4f/444f105c8fc085d1d6ed36aeca2643272b185d2012030d8270ad359b88ddae4e.jpg)*Gab Tsang vs. Gary Krakower*
 
 While shuffling, Gary and Gab talked about the Questing Phelddagrif that was counterdrafted away from Gab's deck. Gary commented that he felt bad for Gab, but was happy to see it taken away, since he is playing a deck that is mostly red and black.
 
@@ -54,7 +54,7 @@ Krakower played first, and Gab had a slow start, playing a second turn Treva's R
 
 However, Gab was certainly able to attack without fear. The Drake came through for two points of damage, and an Alpha Kavu came out to further develop Gab's defense. Krakower then was able to deal two points of damage on his attack, and followed up strong with Grave Defiler and Thunderscape Familiar. Still, Gab was ready to stabilize the board. He used Hobble to nullify the Bloodstock. The Drake continued its attack, and was soon joined in the air by Helionaut. This brought the aerial damage clock to three.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/981.jpg)*Gab Tsang*
+![](https://i.ormos.uk/46/41/4641c3fc7114244d8fa2ee2efb9650fa9ffc762597111126ca0174aa54a5edb6.jpg)*Gab Tsang*
 
 They attacked through the air for a few turns, and Tsang soon drew into his third Samite Pilgrim, which made attacking a very undesirable idea for Krakower. With time running out, Gary used Ghitu Fire to eliminate the Drake, and Gab decided not to use his Pilgrim to save it, keeping it ready in case of an attack. He also had Disciple of Kangee working, which sent Alpha Kavu into the air along with the Helionaut. The pressure was reduced somewhat with Consume Strength, which eliminated Gab's Disciple. Still, Helionaut was free to fly through the empty skies, and was soon joined up by Living Airship. With defeat imminent, Krakower attacked with his whole army, and then played Obliterate to reset the board.
 

@@ -37,7 +37,7 @@ archive_source:
   sha256: 1cfae169b8c44effeafa1cb8879c8b6207c9a797a6da678648b45abf24d1d715
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a988.jpg)*Kyle Rose vs. Alexander Witt*
+![](https://i.ormos.uk/fa/5f/fa5fc3b5c258976a648f3d877ac99cb14b4821a917f18bbbb03511dcafb23b7e.jpg)*Kyle Rose vs. Alexander Witt*
 
 These players stood three rounds away from the Masters Series at this point. Kyle has had experience of the Masters before, with two prior appearances. Alex is an up-and-coming Dutch player whose results on the Tour have been getting steadily better.
 
@@ -49,7 +49,7 @@ The Dutch player summons a Krosan Avenger on his fourth turn, a dangerous-lookin
 
 Rose didn't want to play anything on his fifth turn, preferring to keep his mana open to use Second Thoughts. Witt didn't have anything that could stop this, so he just attacked with the Mongrel. It was removed from the game and replaced by a Metamorphic Wurm.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a987.jpg)*Kyle Rose*
+![](https://i.ormos.uk/04/23/0423331dcaa225b0170d4394487fc7edca2d00c192168715ab8bef268ae0e254.jpg)*Kyle Rose*
 
 Kyle attacked with his Thought Eater for a second time and played Aven Smokeweaver and Angelic Wall as potential blockers. Still it wasn't enough for him to block the Krosan Avenger, and the resulting five damage knocked him to six life. Alex followed the attack up with a Werebear and a Krosan Beast. Alex's board position would have been insane if he had had Threshold, but there were only four cards in his graveyard.
 
@@ -61,7 +61,7 @@ Witt 1 - Kyle - Rose 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a986.jpg)*Alexander Witt*
+![](https://i.ormos.uk/ed/ff/edff2f6c6fca7292b3223e1c17fdbee0eeae8f2f6d0c2dfd95225f6c24fc5ff7.jpg)*Alexander Witt*
 
 This time the American went first, but his draw was pretty bad. He played Plains on the first two turns, before saying done a couple of times, and he had to discard once as Alex summoned a Werebear and two Krosan Avengers. When he found a third land he played a Cephalid Looter, which immediately traded for one of the Avengers, but he was already on nine. Witt played a Wild Mongrel, and Rose didn't draw a fourth land. He managed to summon a Mystic Visionary, but he had to scoop when Alex showed him a Repel.
 

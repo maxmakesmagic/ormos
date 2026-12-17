@@ -53,7 +53,7 @@ render_recovery:
 ---
 It is rare that politics and Magic cross paths but there was a hint of tension in the air when the Chinese National Champion and the Taiwanese National Champion were announced as this round's feature match. Apparently the Chinese players would prefer that Chih-Hsiang were referred to as the Chinese Taipei Champion. However you want to refer to him, Chih is one of the top players in his country and is regularly invited to World's on rating. He has never used the invitation before but this year he has planned the trip to Berlin.
 
-![Wild Mongrel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Mongrel)
+![Wild Mongrel](https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg)
 
 Despite the tension others wanted to inject into the proceedings, Jie Li and "The Chin"--as Chih is known—were all smiles and good wishes as they sat down for their feature match.
 
@@ -93,7 +93,7 @@ Taiwan – 1 China - 1
 
 Chih kept his hand but Jie could not decide. He had only one land but [Grim Lavamancer](https://web.archive.org/web/20030713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer), [Wild Mongrel](https://web.archive.org/web/20030713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and three Vortex. He wanted to keep it but in the end he shipped it back only to find lands waiting on top. He kept his next six.
 
-![Shadowmage Infiltrator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadowmage+Infiltrator)
+![Shadowmage Infiltrator](https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg)
 
 Jie continued to dome his opponent with the burn and threw a [Firebolt](https://web.archive.org/web/20030713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) and [Volcanic Hammer](https://web.archive.org/web/20030713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) on the first two turns for a quarter of his opponent's life total. Coupled with his two Deltas, Chi fell to 13 before he saw turn three.
 

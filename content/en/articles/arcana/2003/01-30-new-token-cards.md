@@ -103,7 +103,7 @@ render_recovery:
 ---
 * * *
 
-![Player Reward](http://www.wizards.com/dci/images/Magic_PlayerRewards_Logo.jpg "Player Reward")
+![Player Reward](https://i.ormos.uk/bb/58/bb5837ceaa7e1394a9d29d1a1fb8bac68c4915f3ca99939e09e8e6c7db069316.jpg "Player Reward")
 
 Two new token cards are already in the mail to Player Reward members.
 

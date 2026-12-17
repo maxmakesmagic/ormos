@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/draft1_table1.jpg)*左から森、Karsten、鍛冶、Ruel*
+![](https://i.ormos.uk/b0/a6/b0a6075b465f810bbd74f48aca100a5ce3caac3c3662ebfc0f4cdeaa541d09ba.jpg)*左から森、Karsten、鍛冶、Ruel*
 
 「できることなら青黒をやりたい」
 

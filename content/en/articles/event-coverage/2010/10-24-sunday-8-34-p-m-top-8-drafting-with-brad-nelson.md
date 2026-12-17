@@ -55,7 +55,7 @@ Brad Nelson needs little introduction to anyone who finds their way to the cover
 
 Brad opened the first pack and agonized between taking [Oxidda Scrapmelter](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Scrapmelter) and [Necropede](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropede) -- a pick that had vexed him earlier in the day as well. He ultimately took the red card all the players refer to as the new Flametongue. He followed that with a second pick [Leaden Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr) over a couple of viable infect cards and then took [Golem Artisan](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golem+Artisan) with his third pick. [Chrome Steed](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Steed) joined Team Nelson before Brad made a pick that might be considered to be at odds with traditional pick orders. He took [Sunspear Shikari](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunspear+Shikari) -- a card that was very good for him in his Sealed Deck pool on Day One.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gptor10/draft%20brad%20pack%201.jpg"></div>&#10;&#10;			<div><i>Brad Nelson's First Pack</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/d4/b4/d4b4655af8e86f808185ef344720b11cc1e3e4cddcfe1accc8b70a9dad2369bb.jpg"></div>&#10;&#10;			<div><i>Brad Nelson's First Pack</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 "I think that card is like [Squadron Hawk](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) in [M10](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=M10) Limited," explained Brad after the draft. "I think if you pick them early they get better because you can build your deck around them."
 
@@ -71,13 +71,13 @@ It didn't actually matter since he was rewarded with a fourth pick [Barrage Ogre
 
 Brad kicked off pack three with [Contagion Clasp](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp) and followed it up with Razor Hippogrif. He could have taken a third [Glint Hawk](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk) but felt that 3/3 flier was better and that he might get the [Glint Hawk](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk) to come back around to him -- it would not. [Silver Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr) was his third pick -- over [Snapsail Glider](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapsail+Glider) -- and then he got some more late white cards in [Myrsmith](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myrsmith) and [Glimmerpoint Stag](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmerpoint+Stag). One pick that stood out late in the draft was when he passed Rachet Bomb 7th. I have been in many drafts where people have taken that card first and I was surprised to see it going around so late -- and to see Brad pass on it for something like a Spellbomb.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gptor10/brad%20draft%20pack%203.jpg"></div>&#10;&#10;			<div><i>Brad Nelson's Third Pack</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/5b/3f/5b3f3dc0aeda62bdd895ce4f3862a9c81f1ec452a13505c8274d61ed1b5a68a3.jpg"></div>&#10;&#10;			<div><i>Brad Nelson's Third Pack</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 "My deck does not have any trouble with the decks that have one or two drops. It has trouble with bomb rares and against expensive bombs that card is not going to help at all."
 
 Brad thought his deck was fine but did not like that he had no way to deal with deck that had any of the premier cards of the format. He had no idea if it called for a happy face or a nervous frown and posed for both shots after deck construction.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor10/brad%20happy-sad.jpg)
+![](https://i.ormos.uk/08/f2/08f21c554320c5ae08b8c9a7f5214eb9578d0b16323d3647ea548fee560ac5be.jpg)
 
 *Brad Nelson*
 

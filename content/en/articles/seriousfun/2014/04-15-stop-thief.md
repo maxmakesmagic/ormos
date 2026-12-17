@@ -127,7 +127,7 @@ The obvious limitation here is that you have to be able to target the permanent.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thrun%2C+the+Last+Troll)](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Wrath)](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)
+[![](https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg)](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)
 
 For those of us who play a lot of team formats, Daring Thief won't let you exchange permanents with your partner. Most times, that isn't an issue, but there are instances when your partner has ramped beautifully and has enough dangerous creatures that giving one to you would be handy, because your board has developed much more slowly. Daring Thief isn't going to be helpful there. In the end, though, one of your opponents should have something for you to steal, or you probably wouldn't need to take anything in the first place!
 
@@ -137,7 +137,7 @@ If you are anything like me, you started picturing all the creatures you could s
 
 This does mean that you'll be needing to pack a variety of card types in your decks if you hope to make that an option. Or perhaps you'll want to run [Mycosynth Lattice](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice) or [Enchanted Evening](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enchanted+Evening) as a way around those limitations. I do like the idea of exchanging my 1/1 creature late in the game for an opponent's Planeswalker!
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mycosynth+Lattice)](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice)
+[![](https://i.ormos.uk/77/00/77005619e6a9b1fe21a56b52e20166e95dc11d4d6cc2dcef0a1df4e5182c95e3.jpg)](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enchanted+Evening)](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enchanted+Evening)
 

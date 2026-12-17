@@ -52,7 +52,7 @@ Mike Patnik, a former Team CMU prodigy who holds a 0-1 lifetime record against m
 
 Patnik dropped the bomb on turn four: [Fertile Imagination](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Imagination) for creatures, which netted six individual Pro Player tokens. Craig answered with [Streetbreaker Wurm](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Streetbreaker+Wurm), which met an immediate [Faith's Fetters](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters), nuthin' to it but to do it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/fm7_patnik.jpg)*Mike Patnik hoped to improve on his fourth-place finish at last year's U.S. Nationals.*
+![](https://i.ormos.uk/7c/93/7c93c0a8df679ee4dd4ee42bbb692d3015ade145bfcd492850f89f444bae0c51.jpg)*Mike Patnik hoped to improve on his fourth-place finish at last year's U.S. Nationals.*
 
 With *that* minor problem solved, Patnik sent his li'l guys into the fray, and tattooed Craig's dome with a big, fat "get a move on it, dawg."
 
@@ -68,7 +68,7 @@ His Supply for six further clogged up the board, but without a definitive answer
 
 Patnik asked to see the [Plaxmanta](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plaxmanta) in Craig's hand, apparently, holding some sort of something… eventually. "What the hell is the bomb in your hand?" was the question of the day; inquiring minds wanted to know. Now!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/fm7_patnikkrempels.jpg)*Both players were at ease on the Nationals stage.*
+![](https://i.ormos.uk/74/16/7416ce1d20af01f5c69988f87f42dd594cba64b797d0112581cc5435da27943e.jpg)*Both players were at ease on the Nationals stage.*
 
 Down to nine, Patnik's answer (or lack thereof) happened right now: he began to tap all his guys, thought better of it and thought some more. Then each and every clown went in, and they wore a face of determination. Complicated declare blockers step much? Six tokens made it through and we all awaited the game breaker…
 
@@ -92,7 +92,7 @@ Mike's [Gruul Nodorog](https://web.archive.org/web/20060728000000/https://gather
 
 [Ulasht, the Hate Seed](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulasht%2C+the+Hate+Seed) hit as a 5/5 for Patnik, and guess what: momentum swing.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/fm7_krempels.jpg)*No easy answers came to Krempels in Game 2.*
+![](https://i.ormos.uk/80/61/806189bb689b588aadc3b09cbce18cfd508b179d94e00549416d5784a9b77d8e.jpg)*No easy answers came to Krempels in Game 2.*
 
 Craig sent his fat asses into battle, and with only two untapped mana, Patnik had a complex blocking path to negotiate. When the dust settled and the blood had dried, four of Mike's guys died to take out [Siege Wurm](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm). Craig dropped [Plaxmanta](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plaxmanta), not ready to let up, while Mike appeared slightly vulnerable again, for the tenth time this match.
 

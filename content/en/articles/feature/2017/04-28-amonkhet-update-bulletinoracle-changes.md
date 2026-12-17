@@ -109,7 +109,7 @@ This series of changes affects fifteen cards in a way that is a functional chang
 
 Some examples of the new text:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)](https://web.archive.org/web/20170428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)
+[![](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)](https://web.archive.org/web/20170428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)
 
 *Meddling Mage's old rules text:*
 

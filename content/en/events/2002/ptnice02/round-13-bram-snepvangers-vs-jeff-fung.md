@@ -137,7 +137,7 @@ render_recovery:
   - Woodland Druid
   occurrences: 141
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a749.jpg)
+![](https://i.ormos.uk/8c/2b/8c2baa38e32a2a34299a8c4149ecf16deea8976571cf31552f4f153b8fbf5815.jpg)
 
 Bram Snepvangers is trying to make his first Pro Tour Top 8. The Dutchman had made four Top 8's at Grand Prix, but never here at the "Big Show."
 
@@ -159,7 +159,7 @@ Snepvangers 1 – Fung 0
 
 Bram made the first move with Chatter of the Squirrel, but Fung had the king of the red/green mirror, Wild Mongrel. Bram was unfazed and attacked with his squirrel. Fung rolled his eyes, but refused to block. Bram then flashed the Chatter back.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a750.jpg)
+![](https://i.ormos.uk/92/12/921231f7d2947b98cdead8b5810a1ee14e4e9886ea652f73b8eabe078dbc31bf.jpg)
 
 This time, Fung's first four lands were all Forests, preventing him from adding anything else to the fray. Bram took the opportunity to bust out a Skywing Aven and hand it a Crackling Club. Fung took three hits from the 3/1 flier and drew... a fifth Forest.
 
@@ -179,7 +179,7 @@ He chose to, making it 6/6. Bram sacrificed the Club, and Fung discarded his las
 
 Fung untapped. He could attack Bram for 7 – not enough – but if he drew Fiery Temper, he could madness it, making the Mongrel 4/4, just enough for 11 total damage. He drew...
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a751.jpg) Sonic Seizure. The sad part about the situation was that if Fung had NOT saved the Mongrel, he would have won with that draw. He would have attacked with the elephant and the Petravark for 5, Muscle Burst for 4 more, and Seizured for 3, discarding the random card.
+![](https://i.ormos.uk/1a/dc/1adc5fda70f691b58a766a3ddb1be09a57b8f2ae04ad01da6380c4f3ea1c5aca.jpg) Sonic Seizure. The sad part about the situation was that if Fung had NOT saved the Mongrel, he would have won with that draw. He would have attacked with the elephant and the Petravark for 5, Muscle Burst for 4 more, and Seizured for 3, discarding the random card.
 
 There were two other relevant cards in Fung's deck that hew could've drawn – one was Krosan Archer that would have kept the Aven from killing him for a turn. It is unclear whether or not saving the Mongrel would have had an impact in that scenario. The other possibility was Pardic Firecat, which would have won him the game if he had NOT saved the Mongrel: 3 elephant + 2 Petravark + 2 Firecat + 4 Burst = 11.
 

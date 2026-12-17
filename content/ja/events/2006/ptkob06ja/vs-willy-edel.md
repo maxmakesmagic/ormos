@@ -279,7 +279,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Suzuki.jpg"><br><i>鈴木 貴大</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/35/08/35087593a7cae920fa43975b42c36403bfda9301c3cc17cca0006c757d717c0f.jpg"><br><i>鈴木 貴大</i></td></tr></tbody></table>
 
 経験が人を成長させる。
 
@@ -365,7 +365,7 @@ Edelが2体の《鉄爪のノスリ乗り／Ironclaw Buzzardiers》を場に送�
 
 **Edel　1-1　鈴木**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Suzuki_Edel.jpg"><br><i>白熱の準々決勝</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/22/35/2235325098ce30f7a2ba006f5019d357fc60a39a3274a5a349989076cce9c583.jpg"><br><i>白熱の準々決勝</i></td></tr></tbody></table>
 
 ### Game 3
 
@@ -443,7 +443,7 @@ Edelの続くアクションは、《パーディック山のドラゴン/Pardic
 
 **Edel　2-2　鈴木**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Edel.jpg"><br><i>Edel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0c/8e/0c8e9a665b346a7ee69014d091a26ff3a64c4699fdca28d032f7a45536cd95ae.jpg"><br><i>Edel</i></td></tr></tbody></table>
 
 ### Game 5
 

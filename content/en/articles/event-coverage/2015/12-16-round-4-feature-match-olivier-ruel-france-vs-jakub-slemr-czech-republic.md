@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Craig Jones* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/109.jpg)
+![](https://i.ormos.uk/5e/62/5e62c22891d17728175b9822be642444968ca823a5cb649d21e4f4202a1245a4.jpg)
 
 Round 4 and the big names start to enter the tournament. The world champion from 1997, Jakub Slemr of the Czech Republic, met up and coming French star Olivier Ruel. Ruel has had a good year, winning two major team tournaments (one of which was GP Cannes) with Black Ops and reaching the final of GP Porto. Slemr hasn't been sitting idly by either, reaching the top 4 of the GP Frankfurt with team Trash A. Ruel had built a W/G/U deck while Slemr had chosen red/black with green as the 3rd colour. 
 

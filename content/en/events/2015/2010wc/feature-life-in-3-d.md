@@ -64,17 +64,17 @@ For the class I was taking with Mr. Okubo, there would be no scalpels. It wasn't
 
 For my class, I was presented with all the pre-cut elements for [Prodigal Sorcerer](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer). Little did Okubo-san know that Tim, my namesake, is the card I would have chosen even if offered every *Magic* card going.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/tim%20in%20bits.jpg)
+![](https://i.ormos.uk/4a/94/4a94541272178a0adb2a8d77f663597a3948743a3e832d376a07578f64d39525.jpg)
 
 One fun fact about 3-D cards that is not widely known is that all of them made by Okubo-san and his team are signed on the text box of the base layer. The very first thing that I did with my [Prodigal Sorcerer](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer) was to do just that.
 
 In terms of equipment for making a 3-D card, there was nothing that could not be bought in most craft stores with a little searching. A cutting mat and a good scalpel are the starting point for the cutting part, but as I soon found out, there is plenty more to do than just cutting. You'll need some tissues, toothpicks, silicon-based glue, a tool for creating indentations in card, and probably a pair of tweezers. Over and above all these things, a steady hand and some patience are critical.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/the%20setup.jpg)
+![](https://i.ormos.uk/a7/8f/a78f29e470f01807352bc6a2712559aa463a7d3058f0c1a2dfee7ad98e9e047e.jpg)
 
 When building a 3-D card, the thing that gives it that real third dimension is a bit of space between each layer of card. This is achieved by adding in blobs of silicon glue that act almost as little pillar on which the card stands. It is important that these blobs of glue are of uniform thickness, and are in the same place on each layer. This makes the card more stable, and the overall effect at the end neater.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/getting%20advice.jpg)
+![](https://i.ormos.uk/4b/4e/4b4e09ad813ff8eb9f04dbdf8549b4c14d8b8003ee5cc58cf874b1fd943bd7ae.jpg)
 
 I had thought going in that the gluing stage was simply going to be about positioning and gluing the layers together. There is more to it than that, though.
 
@@ -82,22 +82,22 @@ Each layer features small amounts of bending and shaping, to create a fuller 3-D
 
 Even more amazing, where there is hair, Mr. Okubo likes to take a scalpel and gradually peel back layers of cardboard from the back of the card, so that the hair does not look so thick, and can be more realistic. For example, on [Prodigal Sorcerer](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer)'s beard.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/positioning%201.jpg)
+![](https://i.ormos.uk/bc/f7/bcf7d529af1435121efbfded633657635a79a5f30bb1efb391015796ca1301bf.jpg)
 
 Once you get to the last few layers of card, there are smaller and smaller parts to glue. Here is where the tweezers come in, and increasingly delicate gluing. The good thing about silicon glue is that if you mess up, and are fast, you can take a layer off and have another go.
 
 I didn't take too many goes, honest.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/positioning%202.jpg)
+![](https://i.ormos.uk/53/ba/53baa8a27da00b0880d69b3a933cdf2c8a63943a260c78392e7c7ecf1a27c736.jpg)
 
 The finished product is something that by Mr. Okubo's standards is not super impressive, but that I am very proud of. Look at him, he's got ... depth.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/front%20on.jpg)
+![](https://i.ormos.uk/31/fb/31fb32bbcaed7661826d953d6417149205152f484c55b75bd53490107de4c35e.jpg)
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/side%20view.jpg)
+![](https://i.ormos.uk/8e/7f/8e7fca5fee70f2e801a0318fee57231268482e6c70e71d8f134dc4f6918f8cc0.jpg)
 
 If you ever have the good fortune to visit a Japanese *Magic* event, be sure to visit Mr. Okubo and his team to see how the best do this amazing art. If you want to try it for yourself, I hope that this short introduction helps.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/me%20and%20mr%20o.jpg)
+![](https://i.ormos.uk/a1/36/a136d105e21d893f72ca2650c0107bce1479540db54abefe30bc73b1ef542562.jpg)
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101212000000/https://magic.wizards.com/node/340296)

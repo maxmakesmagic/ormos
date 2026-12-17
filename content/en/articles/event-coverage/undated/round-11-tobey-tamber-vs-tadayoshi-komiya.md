@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/914.jpg)*Tobey Tamber*
+![](https://i.ormos.uk/94/ce/94ce96c2c28bde924a572a58e8f5a0ab39f95ac05ef27e74e953bf3c0591a04e.jpg)*Tobey Tamber*
 
 APAC regular Tobey Tamber is 2-0 in this first draft despite wearing his arm in a sling. Now he meets his greatest challenge since the motorcycle: Tadayoshi Komiya. Komiya has two constructed Grand Prix titles to his name, and is a former National Champion.
 
@@ -54,7 +54,7 @@ Tamber continued to keep control of the game, playing out Dreamwinder. Kirtar's 
 
 Aven Fisher came out, and Tamber swung again. This time he couldn't stop Aether Burst. He replayed the Mongrel and added Squirrel Nest, emptying his hand. The game stalled, but that suited Tamber's Nest just fine. Tamber was kept from abusing his Cephalid Broker by a Repel from Komiya that physically flipped the Broker to the top of Tamber's library. It was clear that Komiya had no love of Tamber.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/913.jpg)*Tadayoshi Komiya*
+![](https://i.ormos.uk/0a/30/0a30c3cd35c9aa1203cb296c6b42088e5ee1182822dc191b22b4da0b3c39dd80.jpg)*Tadayoshi Komiya*
 
 Eventaully Tamber found Nantuko Disciple and started attacking in the air with Thought Eater. Komiya found Second Thoughts before things got out of hand, but Tamber had Leaf Dancer in reserve, and his army of squirrels was now six strong. Rather than prolong the inevitable, Komiya conceded.
 
@@ -62,7 +62,7 @@ Tamber got things going in game two with Cephalid Scout. Komiya got a little ins
 
 Komiya hid behind a Springing Tiger off a Timberland Ruins, safe from the soon doubled-up Leaf Dancers. He baited Tamber with forest and Cephalid Scout, and Tamber walked into the on-board trick, losing a Dancer. Komiya continued to dominate with Fervent Denial on Cephalid Broker.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/912.jpg)*Tobey Tamber vs. Tadayoshi Komiya*
+![](https://i.ormos.uk/81/b9/81b98764bcaa605daf8d2cf6a8bfc4ba95eeb7c75878ef8bc543be8311617a34.jpg)*Tobey Tamber vs. Tadayoshi Komiya*
 
 Soon after he hit threshold, and then his Tiger started swinging. Tamber searched for answers with Cephalid Scout, but couldn't find more offence than two Wild Mongrels. Komiya sat back on his Denial and swung for victory, stopping a Repel on the fatal attack.
 

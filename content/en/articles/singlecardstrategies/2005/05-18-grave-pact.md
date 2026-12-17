@@ -126,7 +126,7 @@ As I mentioned with the [Wrath of God](https://web.archive.org/web/2005051800000
 
  
 
-![Living Death](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living+Death)
+![Living Death](https://i.ormos.uk/6f/20/6f20b606d92fc6d1d5dd72ec33c6f9e65f142407de9a170eb1bacd8369379591.jpg)
 
 Even better is a card like [Living Death](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death). Wipe the board clean of everything that's alive, and bring back everything that is dead. Of course, the [Grave Pact](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) in play won't trigger until the [Living Death](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death) has brought everything back. Whatever creatures your opponent may have coming back, they still have to deal with all of the losses you've been subjected to from the [Living Death](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death).
 

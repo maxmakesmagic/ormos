@@ -77,7 +77,7 @@ archive_source:
   sha256: 069c3e225d0f010bf5290a310b1b19dfd48a562dedb2503130a3ae594769c379
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/welcome2006_1.jpg)  
+![](https://i.ormos.uk/b0/83/b0831c338a452ddf1f2d69fd7db3a5d0d545520bb571d18fe60e611854fd9d9f.jpg)  
 *No, it's not a portrait of our newest resident Johnny, but it'll  
  probably make it into the column at some point anyway...*
 
@@ -85,7 +85,7 @@ With *Guildpact* previews right around the corner, I've got a couple announcemen
 
 To free up the slot to bring back House of Cards, we decided to let the [Limited Information](https://web.archive.org/web/20060106000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=limitedinformation) column go. This was a very difficult decision. Currently all of the columns on the site serve important purposes, so there wasn't any simple candidate for making space. We were very fortunate to have Scott Wills and Matthew Vienneau put so much hard work into this column, but the problem is that writing quality draft and sealed deck analysis and strategy is enormously exhausting (and unforgiving) work. Writing compelling articles about Limited formats is far more difficult than pretty much any other strategic writing in the game, and our experience has been that the most successful articles were those that found interactive ways to get the readers involved in the process, and those take even more time and resources. (See [Alan Comer Speaks in the Draft Viewer!](https://web.archive.org/web/20060106000000/http://archive.wizards.com/Default.asp?x=mtgcom/arcana/881) and Matt's [PT Atlanta 1996 Continues](https://web.archive.org/web/20060106000000/http://archive.wizards.com/Default.asp?x=mtgcom/daily/sw99) article and the message board that goes with it for some good examples.) With all that in mind, we're going to move dedicated draft coverage to more frequent feature articles where we have the time and resources to handle it right. We'll also be covering Limited formats in the other columns from time to time as well, so we should still be able to present quite a bit of material for fans of the forty card decks, and by moving the venue to feature articles we'll have a lot more in the way of time and resources for exploring new widgets and creative presentations for capturing the crucial experiential nature of drafting rather than just throwing words at you.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/welcome2006_2b.jpg)
+![](https://i.ormos.uk/2a/83/2a835e7ef74c91981325d0565bb8b122a83b5bb6abfa7f924e8cbfc211e945d6.jpg)
 
 ### Frazzled Editor/Producer
 
@@ -93,7 +93,7 @@ When Wizards hired me to run magicthegathering.com, it was to help merge three d
 
 Then, on the flip side, there's the producer side of the job. This involves the top end of the editing duties (working hands-on with writers to improve their writing on a bigger picture scale, adjusting the content of columns from week-to-week both internally and how they relate to each other, etc.), scheduling out and assigning the avalanche of original content we host, as well as more strategic duties like putting together mini-features like Card of the Day and Ask Wizards, full-blown promotions like Selecting *Ninth Edition* or the art tease series we did for *Ninth Edition*, the different promotions for the *Mirage* preconstructed decks, special requests from Brand, R&D, and OP, and so much more. And that's before you even get to things like project management for new toys like Gatherer, the Draft Viewer, and the other things you don't even know are coming yet. (And they're cool. You're going to love them.)
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/welcome2006_3.jpg)
+![](https://i.ormos.uk/d1/14/d114a23b3e029348216ee667c6d56f894e700a0c56413b7a1431409078edb0e4.jpg)
 
 And even that doesn't nearly capture everything involved in the crazy load that has been my job for the last two years. The result is that I've never quite been able to get it all down to my satisfaction. On any given week I've had to play a crazy balancing act of setting priorities for which elements needed the most love at any given time. Looking back, I'm proud of how far we've come in the last two years, but I know that we can do better.
 

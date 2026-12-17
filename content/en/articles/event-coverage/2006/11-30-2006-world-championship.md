@@ -89,7 +89,7 @@ Greetings and welcome to Worlds 2006. Here are the headlines you'll want to know
 
 However, for those of you who find such dense text disconcerting to start your day, I give you an image of one of Bob Maher's beautiful baby daughters, who watched their papa's induction ceremony this morning:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/whosyourdaddy.jpg)  
+![](https://i.ormos.uk/98/31/9831f0fbc08525d08589d2f00f83bd074c53e758d8c6d0b081b3f27823713ca7.jpg)  
 
 ## Wednesday, November 29: 2:43 pm - A Hall of Fame 2007 Preview
 
@@ -97,7 +97,7 @@ However, for those of you who find such dense text disconcerting to start your d
 
 All five 2006 Hall of Fame inductees were present in the feature match area for Round 1, but perhaps the most intriguing match was between two likely Hall of Fame inductees from 2007 - Nicolai Herzog and "The Juggernaut" Kai Budde. Kai even noted that this match was "fair," since both players have been semi-retired for the last year, and therefore would not be at as great a disadvantage as they might have been facing other, more active competitors.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Round1_Budde_Herzog.jpg)*A fair fight*
+![](https://i.ormos.uk/57/b1/57b138eceabe9bb32991b25bced850925200a824c948c1e867cdaa3c2fc5e4a4.jpg)*A fair fight*
 
 Nicolai quickly went up 1-0, despite the fact that Kai had a turn-three kill in hand on turn two. What he was not prepared for was to have [Castigate](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate) wipe the engine right out of his hand, allowing Herzog's white and black weenies to kill Kai before he could recover. Game 2 went the other way, with Herzog stalling on three land for the entirety of the game. A lack of [Castigate](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate) this time opened the door for multiple [Seething Song](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song) s to dump out four [Bogardan Hellkite](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite) s and a [Hunted Dragon](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Dragon) , letting Budde attack for the win a turn later despite heavy interference from multiple Martyrs of Sands. If Nicolai had drawn [Persecute](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) anywhere along the way, he might have gone on to an easy sweep.
 
@@ -113,7 +113,7 @@ The final game of this set was a bit embarrassing, as Herzog double-mulliganed a
 
 The Standard format here at Worlds is nothing short of amazing. Brian David-Marshall will have a full metagame breakdown later today, but crazy decks are everywhere, and the format - though it does sport a lot of Tron and Zoo decks - is diverse and very competitive. Perhaps the best part about it is that the decks seeing action here in Paris are making for some awesome plays from the World's best players. Here are a few we ran across in the early rounds.
 
-![Commandeer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Commandeer)
+![Commandeer](https://i.ormos.uk/21/74/21748f7ecdf571782ac7344621a71a0b45e3510f5d0b9f125f5a903a4c390693.jpg)
 
 *   Josh Ravitz was battling Shuuhei Nakamura in the feature match area, and the two were locked into a massive control battle. Ravitz patiently took his time, playing out lands and sculpting the perfect [Demonfire](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire) ending… only to find the spell [Commandeer](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commandeer) ed and sent right back at him.
 
@@ -168,7 +168,7 @@ I'm running a little late here because of a Max Bracht judge ruling during the l
 
 *   Olle Råde and his crazy storm deck finished the day at 4-2. That makes him tied for overall record with the top member of the 2006 HoF class, Raphael Levy. Rob Dougherty and Gary Wise both finished at a respectable 3-3, while Bob Maher and Dave Humpherys were somewhat worse than that on the day. (Okay fine, Da Hump was one of four players to post a big, fat bagel on Day 1, but don't tell him I told you. I love Da Hump.)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/protourq.jpg)
+![](https://i.ormos.uk/8e/c9/8ec9bae1b7b8d605c14434680ed7abb2422d48841ea475fffc38720e1a3486fa.jpg)
 
 *   We told you earlier that there were a crush of bodies in Side Events, but I didn't have numbers yet to tell you quite how many people showed up. It turns out that 450 people arrived this morning and endured a two-hour opening ceremony interrupted wait before finding out that today's PTQ was capped at 256 players due to lack of space. The other 198 players were asked to come back on Saturday for their own, unscheduled PTQ, which will be run when we have more room. In addition to that, 8-player events started around noon and had run 60 events by 6:25 p.m. local time. Prizes to be given out this weekend include several uncut Urza's Saga sheets, multiple snowboards (presumably to be used at Pro Tour - Geneva in February), various and sundry iPods and digital cameras and countless numbers of booster packs. Special events will also include a $2000 Amateur Challenge and the European Junior Super Series Finals. Oh, and many of the pros are hoping that tomorrow's Extended PTQ will give them deck ideas before the main event Extended day on Friday.
 
@@ -178,7 +178,7 @@ I'm running a little late here because of a Max Bracht judge ruling during the l
 
 And finally, I leave you with today's moment of zen:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Zen.jpg)
+![](https://i.ormos.uk/d2/61/d261fc4863280bcda3d1540fef3a7dee227d24de659eb2b910478fed179bafcc.jpg)
 
 ## BLOG
 

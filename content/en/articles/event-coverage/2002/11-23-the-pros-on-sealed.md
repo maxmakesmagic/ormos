@@ -62,7 +62,7 @@ The only other thing he could point to was the increased importance of [Cruel Re
 
 ### Michael Turian
 
-![Grassland Crusader](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grassland+Crusader)
+![Grassland Crusader](https://i.ormos.uk/9a/73/9a73ac274d0bd7e39d988841b9e5ad8d094e1d84bb236f565e468f79812752c3.jpg)
 
 After some prodding, Mike Turian was willing to expand on his initial response of "Sealed is fun!" The key, he says, is knowing what it is your deck is trying to do. Obviously it's easier when you have bombs, then you can just play the long game and let your power cards do all the work. In the absence of that you have to look at what your best cards want to do and fill in the gaps with cards that complement that strategy. The slowness of the format helps that a lot. He pointed to the pair of [Grassland Crusader](https://web.archive.org/web/20021123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grassland+Crusader)s he had in play as an illustration of that. A card that nobody likes in draft, but serving a powerful support function in his deck.
 

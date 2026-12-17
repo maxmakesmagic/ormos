@@ -69,7 +69,7 @@ archive_source:
   sha256: 51e49ab1505d31e3a938ba4ae5f3e5820301cf070fbd6c09b54cb84751cb4269
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/nac04/aawardwinner.jpg)
+![](https://i.ormos.uk/a4/67/a467c1eaf36172c042c08d07da8e35786ae52972744bb88aad979e3c2bffa64e.jpg)
 
 124 players competed in Milford, MA in the finals of the NAC circuit. Each of them received a prize – players at the bottom of the standings receiving at least a pair of draft sets. Rietzl earned $2500 for his efforts.
 

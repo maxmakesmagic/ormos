@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/AMCHAMP01/973.jpg)*Greg Lowe vs. Jeremy Quinn*
+![](https://i.ormos.uk/17/1e/171e81b2e4569259df0095af0d78f7ac93f0761109e451b80f255599cedcda14.jpg)*Greg Lowe vs. Jeremy Quinn*
 
 Greg is playing a Wild Research deck today, and has a respectable record of 3-0-1. The red enchantment that makes up the heart of his deck has been a major focal point of Internet discussion over the past few weeks, with various writers all chiming in with their suggestions for breaking this powerful yet tricky card. Jeremy is playing a variant of the Saproling Cluster/Static Orb/Opposition deck, which is commonly referred to as "Saproling Burt". The major change he made to his deck was to include Nether Spirit, which serves the dual purpose of being an alternate win condition, as well as holding off attackers.
 
@@ -73,7 +73,7 @@ Play started off slowly this game, with both players hesitant to make the first 
 
 Regardless, the Nether Spirit started its attack. Jeremy used Land Grant to get a green source, but had to show Greg his hand, which included three Saproling Cluster, Gainsay, Squee, Counterspell and Accumulated Knowledge. After seeing those green threats, Greg decided the Land Grant was a spell worth fighting over. A counterwar resulted, which was won by Jeremy. An Accumulated Knowledge later left Jeremy tapped out, and Greg used the opportunity to play Boil. Jeremy responded with Gush, and Boil destroyed three islands.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/AMCHAMP01/975.jpg)*Greg Lowe*
+![](https://i.ormos.uk/0e/cb/0ecbcc62364e5282e13423cd12c0351ac2b5e0bac225fcd46251c653347bf619.jpg)*Greg Lowe*
 
 Still, this left Jeremy with only one land in play. Greg continued to gain card advantage by playing Accumulated Knowledge, which allowed him to draw four cards. Jeremy then played Saproling Cluster on his turn, and Greg was waiting with Counterspell. Greg had gained a significant amount of card advantage this game, but still had to deal with the Nether Spirit before it defeated him. He finally played an answer in Scorching Lava with kicker, which resolved. He then followed up by finally playing a win condition: Millstone. Jeremy tried to slow down the game with Static Orb, but Greg still had countermagic left. A Saproling Cluster did manage to resolve, but was slightly unimpressive in the current board situation.
 
@@ -83,7 +83,7 @@ A second Millstone was soon played by Greg, increasing his clock. The Saproling 
 
 The Nether Spirit came into play on Jeremy's next upkeep, joining forces with the hardest working Saproling in the room. Greg realized he needed an answer to the clock on the table, so he searched out Teferi's Moat. The card discarded at random was Rout. The game now approached a tense moment. Greg had gone down to six life points, and his Millstones had left only a few cards in Jeremy's library. He searched out Urza's Rage, and randomly discarded Wild Research.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/AMCHAMP01/974.jpg)*Jeremy Quinn*
+![](https://i.ormos.uk/a2/44/a244bc0aa304d9c8b73ea2b4b75a5951c0a9b81759aba998a65f9b96302108c8.jpg)*Jeremy Quinn*
 
 The next attack brought Greg down to three life, while Jeremy's graveyard dwarfed the size of his library. Static Orb was cast to slow down Greg, and in response Research was activated to get a Counterspell. At this point, time was called. Plains was discarded at random, and Counterspell was now added to the stack, targeting Static Orb. Jeremy responded with an alternate casting cost Foil. This put Greg in a strange situation. If he got into a counterwar over the Orb, he would not be able to use both his Millstones on end step. Jeremy had seven cards left in his library. However, Static Orb resolving would be just as bad, since it would slow down his milling capability. To add complexity to this decision, Greg was at three, and was facing an attack of three on Jeremy's next turn.
 

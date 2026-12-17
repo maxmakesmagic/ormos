@@ -493,7 +493,7 @@ render_recovery:
   - Lobotomy
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a945.jpg">&#10;        <i>デカ強い...がウリの'Baby Huey'こと William Jensen</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/fe/38/fe38df39564b4f78aae83b2efc07e83efc52d4cfc4080cc05917eea7d423a0ee.jpg">&#10;        <i>デカ強い...がウリの'Baby Huey'こと William Jensen</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　《燃え立つ願い/Burning Wish》の投入されたタッチ赤の《サイカトグ/Psychatog》をセレクトした岡本尋。森勝洋、藤田剛史に続いてシドニーの世界選手権で特別席に招待されたのが、ほかならぬこの最後のアジア王者だった。ちなみに、対峙した William Jensen は "Baby Huey" のニックネームで親しまれるアメリカの古参プレイヤーで、第一回マスターズ（ニューヨーク大会 / Extended）を Tradewind-Survival デッキによって制したことでも知られるプレイヤーだ。巨漢揃いの海外勢の中にあって、一際目を引く体格を誇る人物でもある。...そう、あの藤田憲一を一まわりも二まわりもデカくしたような体躯の持ち主なのだ！ そのJensen がプレイしているのは《生ける願い/Living Wish》をキーとした4cG。そう、緒戦で森勝洋が撃破してきた Brian Kibler のデッキと同じカテゴリーのものであり、こちらも Bob Maher Jr. デザインという銘入りの逸品である。
 
@@ -509,7 +509,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a944.jpg">&#10;        <i>'Last Emperor of Asia' 岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/92/08/9208c31d3bc1ea0cea0c2527a847fcb473877c060a6e4b705d80f3fdf2ae530a.jpg">&#10;        <i>'Last Emperor of Asia' 岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　《野生の雑種犬》を《対抗呪文/Counterspell》し、《サイカトグ/Psychatog》召喚というまずまずのたちあがりを迎えられた岡本。対する Jensen が《シヴのオアシス/Shivan Oasis》、《アダーカー荒原/Adarkar Wastes》、《カープルーザンの森/Karplusan Forest》というランド展開から《藪跳ねアヌーリッド/Anurid Brushhopper》。しかし、続けた《野生の雑種犬》は《火炎舌のカヴー》によって除去され、《幻影のケンタウロス/Phantom Centaur》はマッドネスの《堂々巡り/Circular Logic》でカウンター...と、今回はがっぷり四つの展開となった。
 

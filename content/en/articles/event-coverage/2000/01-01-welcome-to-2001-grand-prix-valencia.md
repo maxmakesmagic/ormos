@@ -44,7 +44,7 @@ archive_source:
   sha256: 2bd408fda9f6e0201f48453ba689320bafff1987e6cbdfccb58b64e4fc446b60
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/999.jpg)
+![](https://i.ormos.uk/cf/5a/cf5a524d039d3ec800b5e24d72326c506fcef03064dd0c2c649536613aa72f65.jpg)
 
 Nine centuries ago the Iberian Peninsula was wrecked by a long war. The Christian kingdoms were hard pressed to stop the Moorish invaders. In the Mediterranean coast a new champion emerged: Rodrigo Diaz de Vivar. Better known as El-Cid ("the lord") this military, and political, mastermind managed to hold off the incoming horde and the internal court political ploys. 
 

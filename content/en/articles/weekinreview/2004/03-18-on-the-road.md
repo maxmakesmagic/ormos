@@ -83,7 +83,7 @@ While not everyone can run a PTQ, some stores have done a great job banding toge
 
 The idea behind it is to have a number of stores hold qualifier tournaments, culminating in a large cash prize tournament at the end of the several-month long qualifier season – much like the Pro Tour qualifiers feed into the Pro Tour. The series had its humble beginnings with just a few stores and under an original name of New England Challenge. It has continued to grow – partly due to significant player interest, and partly due to a ton of PR work that Tom Shea has put into it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/719.jpg)*Kush Patel, 2002 New England Challenge Champion* NEC received detailed coverage on *The Sideboard* over the last two years. This year's circuit was previewed in a recent issue of Scrye magazine, and it will be featured in Mage magazine.
+![](https://i.ormos.uk/df/da/dfda8e9d603ece11fcdeb803ac8c6480e34f09296788a239cb886a56c032b198.jpg)*Kush Patel, 2002 New England Challenge Champion* NEC received detailed coverage on *The Sideboard* over the last two years. This year's circuit was previewed in a recent issue of Scrye magazine, and it will be featured in Mage magazine.
 
 As the circuit developed, it outgrew its old name and was referred to as North East Challenge. This year even that is not enough to describe it as more stores from around the country are signing on. It is now called the North American Challenge.
 

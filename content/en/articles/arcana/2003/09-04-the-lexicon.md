@@ -71,7 +71,7 @@ Function: noun
 
  
 
-![Krosan Drover](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Drover)
+![Krosan Drover](https://i.ormos.uk/83/76/8376318566ea96511bf7bf6cd6f977e0b077714c0ac49a4e2bd2f1f576cabb41.jpg)
 
 **dro·ver**  
 From dictionary.com:
@@ -82,7 +82,7 @@ Function: noun
 
  
 
-![Proteus Machine](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Proteus+Machine)
+![Proteus Machine](https://i.ormos.uk/99/8e/998ed5161df2492ee76dc965241dc972d66e3243e1665e36639fd7c7e1878bcc.jpg)
 
 **Pro·te·us**  
 From dictionary.com:
@@ -104,7 +104,7 @@ Function: noun
 
  
 
-![Wirewood Symbiote](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Symbiote)
+![Wirewood Symbiote](https://i.ormos.uk/c8/58/c858c3bda4dd3aebfafbe0f1541ac69e25b67e585d71727085ffafc3c5086323.jpg)
 
 **sym·bi·ote**  
 From dictionary.com:

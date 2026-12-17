@@ -44,7 +44,7 @@ archive_source:
   sha256: c2e319af1329d86d9dd9997bd7b3a1c70aed7445391087108300cc1e6f164cb8
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/941.jpg)
+![](https://i.ormos.uk/a9/bf/a9bf1a1ff53f2227dda6e70b6819ceb8e4184bfc064b5d3ddb8de0f1fdaff380.jpg)
 
 Federico Dato is an experienced Italian player who drove here all the way from Rome. He was still recovering from the 10 hour car drive but still managed to post an undefeated record after five rounds. Mattias Jorstedt obviously needs no introduction with two PT quarterfinals last year leading up to his eventual PT win in Yokohama, Japan. He even has more PT points than Kai right now! 
 
@@ -52,7 +52,7 @@ Both players are 5-0 today and looking to make day 2 in good shape for an eventu
 
 ### Game 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/943.jpg)
+![](https://i.ormos.uk/58/ce/58ce9771b70a804c89d456f3142a3434a06efe49143286bc1aa7a0c8e14c65be.jpg)
 
 Federico started out with two [Leonin Scimitar](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Scimitar)s and a [Copper Myr](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr) to go with his Plains and Islands. He got one hit in before a [Leonin Den-Guard](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Den-Guard) equipped with a [Bonesplitter](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) and a [Mask of Memory](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory) forced him to hold back. When he double blocked with his 3/3 Myr and a freshly summoned [Lumengrid Augur](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumengrid+Augur), a [Shatter](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) took down both his creatures and the Den-Guard was the only creature entering the Red Zone for a while. A [Goblin War Wagon](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+War+Wagon) further solidified Mattias' position. 
 

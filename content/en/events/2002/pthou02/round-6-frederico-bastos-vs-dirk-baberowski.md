@@ -92,7 +92,7 @@ Frederico is one of the few people in this tournament who's running a true beatd
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/pthou02/a532.jpg)
+![](https://i.ormos.uk/ae/e6/aee6b49d700785801112ea22a334a556a8b5506092e942935c5eb6567d86f1cc.jpg)
 
 Frederico wins the flip and plays Mountain, Mogg Fanatic. Next turn he Reckless Charges the Mogg Fanatic, coming in for 4. Dirk just continues to play Swamps. On his next turn, Frederico Sonic Bursts Dirk, and serves for one. Dirk Vampiric Tutors for an Entomb, and spends his turn Entombing a Verdant Force and Exhuming it. Frederico responds by sacrificing his Mogg Fanatic, bringing Dirk to 8 life and shows him Sonic Burst and Reckless Abandon.
 

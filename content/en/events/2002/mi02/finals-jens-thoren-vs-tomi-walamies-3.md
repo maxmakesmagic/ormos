@@ -76,7 +76,7 @@ render_recovery:
 ---
 Teammates. Roommates. And two of the best players European Magic has to offer. The reserved Thoren and the more electric Walamies were heavy favorites to do well this weekend, going into the event, and they did not disappoint. Now they will fight each other for the right to design a card, one of the games highest honors (Jon Finkel also at 10-5 lost the head-to-head tiebreaker with both Thoren and Walamies).
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/finalsoe1.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/afinalsoe1.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/ab/da/abda3696a92764de4ddcc6f2b81e5bad7f62de0c98e5c1b00e5b667ad020bf7c.jpg">&#10;            <img src="https://i.ormos.uk/3d/2f/3d2f85d922f099c502c41ca6ed21898a86304f303660bf000caf71f5a0ab0d0a.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The first match would be Online Extended, with Walamies's black-green control deck facing off against Thoren's more beatdown-minded version.
 
@@ -90,7 +90,7 @@ Thoren 1 - Walamies 0
 
 Thoren mulliganed a terrible two-forest hand for Game 2, and his six were a lot better. Both players led with mana-acceleration, but Walamies had gone first, and had Slay for Thoren's Elf. He was without a third land. He did have a Mesmeric Fiend to steal Phantom Centaur. He waited as Walamies Living Wished for swamp. It turned out he didn't need it. He had forest and swamp.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/finalsoe2.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/afinalsoe2.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/eb/fe/ebfe23c8a09d72518995e6069041864b24d2de4f17a649470e755c97a7abf7a9.jpg">&#10;            <img src="https://i.ormos.uk/16/0d/160da48956d277ea93212fd5b0c7b6b04d3ddce61ed36096b9cb7c8c1782212b.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Thoren got a little good luck of his own, though. He topdecked a land for his Call, and another for his Centaurs. Pity that Walamies's next plays were back-to-back Spiritmongers, with Llanowar Wastes ready for color-switching. He beat Thoren to one and Living Wished for Laquatus's Champion, readying it for the following turn. Engineered Plague on Nightmares freed up his Phantom Centaur.
 

@@ -65,7 +65,7 @@ This week's desktop wallpaper showcases **[Agrus Kos, Wojek Veteran](https://web
 
 As a bonus, we bring you a wallpaper of **Crown of Convergence**, a *Ravnica* card we've not yet previewed, which happens to be the **Magic** art debut of the web team's own [Jen Page](https://web.archive.org/web/20050909000000/http://magic.wizards.com/en/articles/archive/magic-dossier-jen-page-2005-06-23). Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_902_pic1_en.jpg)
+![](https://i.ormos.uk/f3/6b/f36bdc71b17100cef0d4983b05190dd5f824f3befab68cb0bde2b5a7dfa660de.jpg)
 
 [1280x960 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AgrusKos_1280x960.jpg)  
 [1024x768 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AgrusKos_1024x768.jpg)  
@@ -73,7 +73,7 @@ As a bonus, we bring you a wallpaper of **Crown of Convergence**, a *Ravnica* ca
 
 ![Agrus Kos, Wojek Veteran](https://i.ormos.uk/a6/b0/a6b0527028e7c8cac6a5112fa2312cbe91b0e78f16f4d40c65b076f43bc88c35.jpg)
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_902_pic2_en.jpg)
+![](https://i.ormos.uk/4b/ec/4bec3dcb40b57bfa8b3136fcf96930e9082aac79ccf1e272027f1dab9a190507.jpg)
 
 [1280x960 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CrownofConvergence_1280x960.jpg)  
 [1024x768 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CrownofConvergence_1024x768.jpg)  

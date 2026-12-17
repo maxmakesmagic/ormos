@@ -78,7 +78,7 @@ I have included decklists from high-level events to back up my choices a little 
 
 And without further ado, on to the list!
 
-### #10: Paralyze (Temporal)  ![](http://archive.wizards.com/sideboard/images/cardback.jpg)
+### #10: Paralyze (Temporal)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Black kills creatures more efficiently than any other color in **Magic**. Except for other black creatures. You see, one of the outlined failings of black lies in its inability to really kill the undead. How can you Terror something which isn’t alive to feel fear? Can you use Dark Banishing, fuelled by unholy energies, to send a spirit of the nether world back to where it already is? Paralyze circumvents this issue at a very handy cost of a single black mana. Until your opponent musters four mana, you’ve effectively neutralized one of their creatures. Back in the day, this practically was the entire game, as you could remove a blocker right before you sent in a creature with Hatred for the kill. Did your opponent use Dark Ritual to drop a first turn Hypnotic Specter on the board? No problems, just tap that swamp and keep the discard away for a few turns. Moreover, Terror costs two mana, which gives your enemy a turn to employ their mana acceleration from Llanowar Elves and Birds of Paradise. Enchanting their mana producers with Paralyze renders any benefits gained from these creatures completely moot. In short, it kicks a creature, keeps it down, and makes you pay a fee to use it.
 
@@ -128,7 +128,7 @@ Because Suicide Black decks are generally very, very fast, they can make the mos
 </div>
 </section>
 
-### #9: Sigil of Sleep (Temporal, Card Advantage)  ![](http://archive.wizards.com/sideboard/images/cardback.jpg)
+### #9: Sigil of Sleep (Temporal, Card Advantage)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Of the five colors, blue traditionally gets the most evasion creatures. Usually they take the form of flyers, but sometimes you have monsters which are utterly unblockable. While an Escape Artist or a Metathran Soldier might not seem like the fastest route to victory, they afford certain perks when combined with Enchant Creature spells. Since they guarantee passage to your opponent’s side of the board, slapping down a card like Sigil of Sleep gives you an Unsummon every turn in addition to a constant source of damage. That interaction produces a most frustrating situation for the person sitting across the table from you. Virtually any creature he attempts to get into play will be returned to his hand. Applied more traditionally to a flyer than a truly unblockable creature, the Sigil can combine with protected creatures such as Weatherseed Faeries and Vodalian Zombies to shut down entire creature-based decks.
 
@@ -187,7 +187,7 @@ In tournament play, the Sigil relies on there being creatures on BOTH sides of t
 </div>
 </section>
 
-### #8: Animate Dead (Temporal/Card Advantage)  ![](http://archive.wizards.com/sideboard/images/cardback.jpg)
+### #8: Animate Dead (Temporal/Card Advantage)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Animate Dead has gone through so many template changes over the course of its existence that I’m going to have to break it down. Originally, it was an Enchant Dead Creature, which brought a card from either graveyard back into play at reduced power. This technically didn’t ever work, since the creature ceased being ‘dead’ once it came into play. For a brief period, Animate Dead worked as a global enchantment which kept the reanimated creature in play. By the time *Fifth Edition* rolled around, the wording on Animate Dead was finalized. Now, the card functioned as an Enchantment, which transformed into an Enchant Creature once the creature it targeted came into play. Got it? Since it needs to continually stay aboard the creature spell, it’s included on the list as the eighth most powerful Enchant Creature.
 
@@ -250,7 +250,7 @@ Alan Comer's Godzilla deck is one of the most famous "reanimator" decks ever:
 </div>
 </section>
 
-### #7: Unholy Strength/Giant Strength/Unstable Mutation (Beatdown)  ![](http://archive.wizards.com/sideboard/images/cardback.jpg)  ![](http://archive.wizards.com/sideboard/images/cardback.jpg)  ![](http://archive.wizards.com/sideboard/images/cardback.jpg)
+### #7: Unholy Strength/Giant Strength/Unstable Mutation (Beatdown)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 These are the beatdown trilogy of Enchant Creatures for their respective colors. Many players are familiar with a first turn Dark Ritual/Unholy Strength/Erg Raiders play, or a turn-one Flying Men/turn-two Unstable Mutation gambit. All three of these offer amazing speed, since essentially you have put an additional 2-power haste creature (averaged out for the Mutation) into play for one to two mana. While these types of cards definitely fall into the category of those Enchant Creatures which can lose you card advantage, they have the ability to end the game before long-term card parity matters.
 
@@ -303,7 +303,7 @@ Dave Price broke the metagame at Pro Tour - Los Angeles 1998 by using Giant Stre
 </div>
 </section>
 
-### #6: Pariah (Temporal, Card Advantage)  ![](http://archive.wizards.com/sideboard/images/cardback.jpg)
+### #6: Pariah (Temporal, Card Advantage)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 There are a few cards coming up on this list which allow you to win the game should they stay on the board more than a turn. Pariah operates on the principal that should it stay around, you can’t lose. Enchant Paladin en-Vec with this puppy and watch a red player visibly squirm and pray for a Cursed Scroll. What prayer do green decks have when suddenly they are faced with Cho-Manno, Revolutionary who suddenly decides to take them *all* for the team? Few cards in **Magic** can hose entire deck types, and Pariah fits this category for *multiple* strategies. Best of all, you’re not limited to enchanting your own creatures with Pariah. It doubles as creature removal, since you can ‘considerately’ enhance an opposing Spiritmonger with this card. What’s your opponent going to do, keep regenerating his beast while you continue to be invulnerable to damage?
 
@@ -357,7 +357,7 @@ Stephen McArthur made the Top 8 of US Nationals in 1999 with a full set of Paria
 </div>
 </section>
 
-### #5: Curiosity (Card Advantage)  ![](http://archive.wizards.com/sideboard/images/cardback.jpg)
+### #5: Curiosity (Card Advantage)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Every positive belief I had about Sigil of Sleep applies to its more powerful cousin, Curiosity. Jayemdae Tome never came this cheaply before! For a piddling single blue mana, you’ve just made Manta Riders into a 1/1 flying card-drawing machine. If this Enchant Creature had cost any more mana, it would have been negligible. At present cost, it fuels many a counter-happy merfolk deck. Card economy lost through Force of Will and Foil are easily regained through attacking repeatedly with a Curiositied critter.
 
@@ -411,7 +411,7 @@ Curiosity shows up in the Miracle-Gro deck I listed above, but its "real" home i
 </div>
 </section>
 
-### #4: Armadillo Cloak (Beatdown, Temporal)  ![](http://archive.wizards.com/sideboard/images/cardback.jpg)
+### #4: Armadillo Cloak (Beatdown, Temporal)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Once upon a time there was a card called Spirit Link. (Actually, there still is, but bear with me.) For years, players happily enchanted their creatures with Spirit Link, watching their life totals soar as their opponents' plummeted. In order to achieve such results, though, said players needed to summon forth rather large beasties to beat down with. This kept Spirit Link sitting in many a hand, waiting for the day on which it would spring forth and serve its purpose.
 
@@ -465,7 +465,7 @@ Many years later, Wizards decided that Spirit Link had seen its halcyon days in 
 </div>
 </section>
 
-### #3: Empyrial Armor (Beatdown)  ![](http://archive.wizards.com/sideboard/images/cardback.jpg)
+### #3: Empyrial Armor (Beatdown)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 In draft, the common Empyrial Armor ruined entire balance of a block. In constructed, Empyrial Armor exemplifies the most powerful “I win” creature enchantment ever printed. Unless there’s a readily accessible answer in an immediate time frame, the game simply is over in three swings of a creature. Turn one Plains. Turn two Plains, Soltari Priest. Turn three Plains, Empyrial Armor, swing for 6. Next turn crush for 7. Next turn smash for 8. Good game. Any warm body you can throw out there on turn one or two transforms into a minimum +4/+4 monstrosity on the third turn, with potential room for further growth. Although the Armor has the weakness of being tied to your current hand size, anyone who has ever played it (or faced it) will tell you that the ability to outright end a game before it’s started far outweighs any potential powerlessness of this creature enchantment.
 
@@ -520,7 +520,7 @@ Matt Linde used the Armor on shadow creatures to become the US Champion in 1998:
 </div>
 </section>
 
-### #2: Control Magic (Temporal, Card Advantage)  ![](http://archive.wizards.com/sideboard/images/cardback.jpg)
+### #2: Control Magic (Temporal, Card Advantage)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Please repeat after me the everlasting mantra of the Blue Mage: “What’s mine is mine, and what’s yours is mine.” No card typifies that dogma more than Control Magic, the original steal card. For a measly four mana you get the benefits of adding a creature to your army, and depriving your opponent of one of theirs. In order to deal with this turn of events, they must either bounce the creature, remove the Enchant Creature, or spend one (or more) cards killing the creature itself. You can use this enchantment to just remove a blocker, allowing your own hordes to swoop in for the kill.
 
@@ -590,9 +590,9 @@ The deck that won the very first Pro Tour used Control Magic as part of its heft
 </div>
 </section>
 
-### #1: Rancor (Beatdown)  ![](http://archive.wizards.com/sideboard/images/cardback.jpg)
+### #1: Rancor (Beatdown)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
-If you didn’t know this recurring Enchant Creature was going to top the list of the most powerful creature enchantments ever printed, then you’ve just started playing the game last month. Rancor takes the best elements of the cards explored in #7, and improves on their design. Not only do you get a 2-power boost for a single green mana, but trample gets added in for free. That alone would warrant this card a place in most green beatdown decks. The repeated recouping of Rancor relegates this enchantment to the realm of the truly broken. The greatest weakness of Enchant Creatures, as I’ve stated time and time again, comes on the premise that you’re losing two cards once your enchanted creature leaves play. As long as you can get it to resolve, Rancor avoids this pitfall entirely due to its recursive nature. Tie the three elements of trample, a large offensive boost, and incessant returning, and put a price tag of ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif) on it, and you’ve got an absolute winner which defines an entire archetype.
+If you didn’t know this recurring Enchant Creature was going to top the list of the most powerful creature enchantments ever printed, then you’ve just started playing the game last month. Rancor takes the best elements of the cards explored in #7, and improves on their design. Not only do you get a 2-power boost for a single green mana, but trample gets added in for free. That alone would warrant this card a place in most green beatdown decks. The repeated recouping of Rancor relegates this enchantment to the realm of the truly broken. The greatest weakness of Enchant Creatures, as I’ve stated time and time again, comes on the premise that you’re losing two cards once your enchanted creature leaves play. As long as you can get it to resolve, Rancor avoids this pitfall entirely due to its recursive nature. Tie the three elements of trample, a large offensive boost, and incessant returning, and put a price tag of ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) on it, and you’ve got an absolute winner which defines an entire archetype.
 
 Remember that Rancor had to compete with some really crazy cards during its lifespan in Standard, like Replenish, Yawgmoth's Bargain, and Tinker. The fact that a creature enchantment could make an impact in such a high-powered environment is testament to its clout.
 

@@ -111,7 +111,7 @@ The first thing I want to blush on is the idea of baiting and switching on oppon
 
 There's a mechanic that does precisely this, and it's a little quirky: ninjutsu. Take [Ninja of the Deep Hours](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours), for example:
 
-![Ninja of the Deep Hours](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ninja+of+the+Deep+Hours)
+![Ninja of the Deep Hours](https://i.ormos.uk/fb/b3/fbb30a0319159e505ef72334a41b01c428bceb2e625f082485837d59ffa25ad7.jpg)
 
  
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/Bagashev.JPG)
+![](https://i.ormos.uk/ee/10/ee10817fa31278c42a30eac071b37b80857ab79ce31008654c875fd3ec083317.jpg)
 
 "I started to play the Microprose game, so at first I played on the PC, then I found the real cards. The computer game is not very challenging, but it is nice in the beginning because you can play without an opponent," Yuri Bagashev says. The 29 year old software engineer has now advanced even further. He finished as number eight in the Russian nationals, and qualified for the European Championship.
 

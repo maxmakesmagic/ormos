@@ -94,7 +94,7 @@ Where did an entire Pro Tour season go? Can 12 months have possibly passed since
 
 January – The Easiest Month in the Race
 
-![](http://archive.wizards.com/sideboard/images/gpstu07/trophy-shot.jpg)
+![](https://i.ormos.uk/7b/21/7b21ca897bf7efac1cd1077707a42ba4583b7d60d4458ff7e156d09dfc7f86cf.jpg)
 
 Shuhei Nakamura got to spend one easy month in pursuit of Japan's fourth straight Player of the Year title—following in the footsteps of Kenji Tsumura, Shouta Yasooka, and Tomoharu Saito. [Grand Prix–Stuttgart](https://web.archive.org/web/20081219000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpstu07/welcome) took place in December, and it gave Nakamura an early lead that would briefly be surpassed by a Hall of Famer in February and would be threatened in the closing weeks of the year. In the end, Shuhei would stagger across the finish line in Memphis after 13 grueling months that would see him play **Magic** virtually every weekend it was possible.
 
@@ -175,7 +175,7 @@ February – Short Month Long on History
 
 For Paul Cheon to not win Player of the Month for his [Vancouver](https://web.archive.org/web/20081219000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpvan08/welcome) finish something pretty big better have happened in another event this month ... Like Hall of Famer Jon Finkel's historic win over Mario Pascoli in the finals of [Pro Tour–Kuala Lumpur](https://web.archive.org/web/20081219000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkl08/welcome). Jon became the first Hall of Famer to win a title post-induction and was one of two Hall of Famers in this *Lorwyn* / *Morningtide* Booster Draft tournament. Nicolai Herzog also made the Top 8 of the tournament, and both Hall members had predicted their finishes in pregame comments. 
 
-![](http://archive.wizards.com/sideboard/images/ptkl08/f_finkel2.jpg)
+![](https://i.ormos.uk/63/c1/63c190c2c62dfa1647e267622387dc7ffb627134f2a545a4e4de6ae9768d83f4.jpg)
 
 After being inducted into the Hall of Fame Nicolai Herzog—one of the most successful players at Limited Pro Tours—responded to a question about whether he expected to play again on a Sunday. 
 
@@ -280,7 +280,7 @@ It was a spectacular win for Jon, showcasing his uncanny knack for winning and r
 
 March – Rolls In and Rocks Out
 
-![](http://archive.wizards.com/sideboard/images/gpvie08/Champion-Mateusz-Kope.jpg)
+![](https://i.ormos.uk/43/fe/43fe9ae62dd9cbdbcc43f61506ac358338af042e80c50b7b112ecfa3c1a30c54.jpg)
 
 Yuuta Takahashi had quite a year and will certainly tear off a page of the calendar later on in the season, and [Grand Prix–Philadelphia](https://web.archive.org/web/20081219000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpphi08/welcome) was the first Premier Level event win for Gerard Fabiano, who had previously finished advanced as far as the Semifinals of [Pro Tour–Boston](https://web.archive.org/web/20081219000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbost05/welcome) alongside fellow Philly Top 8 finisher Jon Sonne. That earns them both the check mark for March—a month that saw three different Grand Prix tournaments take place—but you have to give credit where credit is due.
 
@@ -452,7 +452,7 @@ April was the one quiet month for the Grand Prix / Nationals / Pro Tour scene, w
 
 May – You'll Make a Name for Your Elf
 
-![](http://archive.wizards.com/sideboard/images/pthol08/f_gindy.jpg)
+![](https://i.ormos.uk/b7/a4/b7a4d387b7fe748e7440f67810709d574e906b9f8cb3279e2d4611a4cea83d17.jpg)
 
 [Pro Tour–Hollywood](https://web.archive.org/web/20081219000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/pthol08/welcome) could not have worked out better for Charles Gindy had it been written up as a movie script. It started when the Team Rochester Draft master opened up a fortune cookie that read: "You'll make a name for yourself." 
 
@@ -532,7 +532,7 @@ Coming into the event public enemy number one was Faeries, but in the Finals it 
 
 June – Padding his Resume
 
-![](http://archive.wizards.com/sideboard/images/gpind08/jelger-wins-3.jpg)
+![](https://i.ormos.uk/3f/d4/3fd46a25549f97dd4d2a373cc6a041952ec4b16ccf1cb4fd012eeaa5277df4d7.jpg)
 
 Sorry, Francisco Braga—when you get close to a dozen Grand Prix Top 8s with a handful of wins, become a Day Two juggernaut on the Pro Tour, win a Pro Tour, and then come back from retirement to win a Grand Prix, I will give you the month of June. In the meanwhile it belongs to Hall of Famer Jelger Wiegersma. 
 
@@ -613,7 +613,7 @@ Jelger has been a machine since his second Pro Tour when he earned the first of 
 
 July – Rookie Rising
 
-![](http://archive.wizards.com/sideboard/images/aunat08/finals01.jpg)
+![](https://i.ormos.uk/62/87/6287b787a231ef8746f3548fa38a0a2aea5734f5564897728016c48fe07ec41b.jpg)
 
 The addition of Pro Points to National Championships completely transformed the Rookie of the Year race in 2008. While Tyler Mantey and Tim Landale were grinding out their points on the Grand Prix level, Estonia's Hannes Selem, Belgium's Pacal Vieren, and Canada's Dan Lanthier were all working with bonus points earned at their National Championships.
 
@@ -694,7 +694,7 @@ By the time Aaron ended up in Memphis for the World Championships he was able to
 
 August – A Fairy Tale Ending
 
-![](http://archive.wizards.com/sideboard/images/gpkob08/victoryshot.jpg)
+![](https://i.ormos.uk/90/3f/903f6d91851e61602291c2666fac2abe41a43616dd8632eb2f1260f932b32c8b.jpg)
 
 Yuuta Takahashi first popped up on the radar during the Top 4 of [Pro Tour–San Diego](https://web.archive.org/web/20081219000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptsdg07/welcome). While he was unknown at the time he came highly recommended by the Japanese coverage team that had watched him play on the local scene. Takahashi won [Grand Prix–Shizuoka](https://web.archive.org/web/20081219000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpshi08/welcome) with Faeries in Standard and then repeated with another iteration of the deck in Block Constructed at [Grand Prix–Kobe](https://web.archive.org/web/20081219000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpkob08/welcome) to earn the check mark for August over two-time National team members Paul Cheon and Michael Jacob and soon to be Hall of Famer Olivier Ruel.
 
@@ -775,7 +775,7 @@ September – Six and Counting
 
 Masashi Oiso has six Pro Tour Top 8s on his resume, tied with his former apprentice Kenji Tsumura, who picked up his sixth this weekend in Memphis when he managed to knock his former master out of contention with one round to go. The debate over which of those two players is the Japan's greatest contribution to the Pro Tour is unresolved, but with Oiso seemingly reinvigorated about playing **Magic** after taking time off to complete his studies it could be settled in the coming year. 
 
-![](http://wizards.com//mtg/images/daily/events/jpnat08/blurb_final.jpg)
+![](https://i.ormos.uk/fe/92/fe921e774a202ac2ba46ba80bf141e66f5423888a4928540172c8a5bd28ebcea.jpg)
 
 Oiso caused a stir in August when he took his [National Championship](https://web.archive.org/web/20081219000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/jpnat08/welcome)—the second time he has been on the team—and vowed to return the team title to Japan. While he fell short of the mark, losing to the U.S. team in the Semifinals, the bravura he showed promises an exciting 2009 from one of the game's elite players. He is the first person I am penciling into my fantasy Top 8 for Kyoto. 
 
@@ -848,7 +848,7 @@ Oiso caused a stir in August when he took his [National Championship](https://we
 
 October – Luis Makes a Stretch Run
 
-![](http://wizards.com//mtg/images/daily/events/ptber08/f_scott-vargas_trophy.jpg)
+![](https://i.ormos.uk/a7/db/a7dbb27805e91e0d36c5c337f33259480e6ff98c14269825e2f5142699165745.jpg)
 
 It was stunning to realize that coming into [Pro Tour–Berlin](https://web.archive.org/web/20081219000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptber08/welcome), America's Luis Scott-Vargas had not made the Top 8 of a Pro Tour. Similarly stunning were the Extended Elves decks that ran rampant in Berlin—much to the surprise of the Zoo-heavy field. The players that chose Elves all agreed that the synergies between [Heritage Druid](https://web.archive.org/web/20081219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heritage+Druid), [Nettle Sentinel](https://web.archive.org/web/20081219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel), and [Glimpse of Nature](https://web.archive.org/web/20081219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature) were incredibly powerful. What no seemed to be able to agree upon was a means of killing their opponents. Some players choose to attack with [Mirror Entity](https://web.archive.org/web/20081219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity)–fueled Shapeshifter hordes, while others stoked a [Predator Dragon](https://web.archive.org/web/20081219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator+Dragon) to triple-digit stats. 
 
@@ -937,7 +937,7 @@ While the season may have started quietly for him, Luis ended up making a lot of
 
 November – Things Get Interesting 
 
-![](http://wizards.com//mtg/images/daily/events/gpoka08/blurb_end.jpg)
+![](https://i.ormos.uk/b4/34/b4343dfa796a6bef2e0bdc735a12206401a4ba755a9aa745e7b5879e6cebcd16.jpg)
 
 The Player of the Year race could have taken a much more exciting turn at [Grand Prix–Okayama](https://web.archive.org/web/20081219000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpoka08/welcome) had Olivier Ruel emerged from his Quarterfinals with a win, but instead he only gained one point on eventual PoY winner Shuhei Nakamura. Instead it was former World Champion Makihito Mihara doing what he does best when he plays **Magic**: winning. 
 

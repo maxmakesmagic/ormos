@@ -53,7 +53,7 @@ archive_source:
   sha256: 08d5fb1f22f36471df9be015d08a1491404ac8ac293e590e93eee6ac80f10618
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a917.jpg) **Name:** Noah Boeken
+![](https://i.ormos.uk/0a/81/0a81c8a8c3c1cb2d0ab7400eda6610e0f3fb61e569787441f03b1a7863f12464.jpg) **Name:** Noah Boeken
 
 **Age:** 21
 

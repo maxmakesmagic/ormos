@@ -77,7 +77,7 @@ However, we got this email from Matthew Tang about a Halloween-themed tournament
 
 Dress up as your favorite Creature from the Magic the Gathering Universe and see the Multiverse from their eyes! Form of the Vanguard is a cross between Vanguard and having [Form of the Dragon](https://web.archive.org/web/20081110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon). Of course, instead of "Dragon" it's whatever creature you're dressed up as.
 
-![Platinum Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Angel)
+![Platinum Angel](https://i.ormos.uk/4a/1e/4a1efd6f21907eadf3489f18f913d178589f1a7107f8b5f0676546f36c546405.jpg)
 
 In a similar way to Vanguard, your starting hand and maximum size is 5 plus your creature's power, and your starting life is 20 plus your creature's toughness (Go [Krosan Cloudscraper](https://web.archive.org/web/20081110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Cloudscraper)!). In a similar way to Form, you gain the creature's abilities. Unlike Form, you don't deal damage during your upkeep, and your life is not reset to your toughness at the end of each turn. Life loss is calculated normally, but if you lose an amount of life greater or equal to your creature's toughness in a single turn, you become a regular Magic Player. In other words, if you dress up as [Platinum Angel](https://web.archive.org/web/20081110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel), and say you somehow mana burn for 5, you are no longer a Platinum Angel. If your form has an ability that cannot be applied to you in a flavorful way, then creatures you control will gain those abilities. (Your abilities will be discussed and assigned once you show up in case there needs to be balancing purposes)
 
@@ -100,7 +100,7 @@ For this tournament, we had 5 players of varying skills and costume complexity.
 
 ![](https://i.ormos.uk/54/f1/54f165f9129767a31ec79023505e6c59f60442eb5b7bdd184d6e7c3ee5565ecc.jpg)*Left to right: Uncle Istvan; Elvish Champion; Mishra, Artificer Prodigy; and Akroma, Angel of Wrath. Not shown: Teferi, Mage of Zhalfir*
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Mishra, Artificer Prodigy" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mishra%2C+Artificer+Prodigy"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Akroma, Angel of Wrath" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Akroma%2C+Angel+of+Wrath"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Mishra, Artificer Prodigy" src="https://i.ormos.uk/68/9f/689faaab2e9522ee8dd377b67e7da9d0b898e9cb4383ae7345df24b5664dc5a7.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Akroma didn't need to attack since she intended to Combo out. Elvish Champion felt screwed as he needed to get rid of Uncle Istvan and didn't run hurricane. Uncle Istvan with Discard was slightly pointless against Mishra dropping his entire Affinity hand. The only person who had a chance to beat Akroma was Teferi, so Mishra needed Teferi alive for as long as possible. Teferi ran a Vintage CounterDeck... with no [Counterspell](https://web.archive.org/web/20081110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)!
 
@@ -126,8 +126,8 @@ The players also took some time to play a round of **Magic** Card Charades. Play
 
 ![](https://i.ormos.uk/05/b4/05b443d5d0b3620823b36eb87d36d3c40c05369c0a8d9d300a52a0be9d86e07e.jpg)
 
-![Akroma's Vengeance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%27s+Vengeance)
+![Akroma's Vengeance](https://i.ormos.uk/f8/d4/f8d4fa6c45455c9cd497152c1efd22b8f14e509f58bceb07e64ebeef410cae27.jpg)
 
 ![](https://i.ormos.uk/8c/d4/8cd4f57b546ede692f4d08183f60d2226518c98d479e520eb007968696ddce23.jpg)
 
-![Pacifism](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)
+![Pacifism](https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg)

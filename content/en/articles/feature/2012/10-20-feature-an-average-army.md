@@ -79,7 +79,7 @@ Yet, with over 50 drafts under his belt, Nelson does have an incredible wealth o
 
 "Most people are willing to just dismiss the Golgari deck. They look at it and see all of these average creatures and these average spells and see an average deck," he told me.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/nelson_ptrtr.jpg)
+![](https://i.ormos.uk/3b/d3/3bd309c1299d9fabb9035e2116011eba2637e907baaf1ea2e45f98a5b6d26719.jpg)
 
 *Brad Nelson is a big supporter of the Golgari archetype, and he believes that it's one of the better guilds you can draft!* 
 

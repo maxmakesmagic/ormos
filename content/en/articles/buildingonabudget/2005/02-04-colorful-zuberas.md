@@ -159,7 +159,7 @@ Let's say you have three Zuberas in play, two of which are Dripping-Tongue. That
 
 ### Adding More Money to the Deck
 
-![Shirei, Shizo's Caretaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shirei%2C+Shizo%27s+Caretaker)
+![Shirei, Shizo's Caretaker](https://i.ormos.uk/bb/e0/bbe0f5bc742040ef2f99a8628cca34a191577dd21089e52fb641e9c356655c6a.jpg)
 
 The coolest thing to add is [Shirei, Shizo's Caretaker](https://web.archive.org/web/20050204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shirei%2C+Shizo%27s+Caretaker). This is the closest thing to [Lifeline](https://web.archive.org/web/20050204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifeline) to be printed in a while, and it's especially awesome in this deck. Just think about all the recursion tricks! Other cool cards to add would be [Patriarch's Bidding](https://web.archive.org/web/20050204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Bidding) (for Spirit) and [City of Brass](https://web.archive.org/web/20050204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass). It also might be cool to add [Mistform Ultimus](https://web.archive.org/web/20050204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) or [Riptide Replicator](https://web.archive.org/web/20050204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Replicator) in older formats to make artificial Zuberas. They won't have any triggers on their own, but they will help pump your other ones up. Replicator plus [Death Pit Offering](https://web.archive.org/web/20050204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Pit+Offering) isn't bad either.
 

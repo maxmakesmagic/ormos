@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a943.jpg)*Steve O'Mahoney-Schwartz vs. Alexander Witt*
+![](https://i.ormos.uk/1d/fc/1dfc1d4c78bdb601b81f151c06a39461e79ff756fcebd34deaec48413a5b271b.jpg)*Steve O'Mahoney-Schwartz vs. Alexander Witt*
 
 Just one more match win was all either of these players needed. That would secure them a berth in the Masters Series, as well as the $2000 that accompanies it. Neither Steve O'Mahoney-Schwartz nor Alexander Witt is a stranger to top-level competition. OMS is with red-green beats, and Witt is playing Psychatog-control. Unlucky for him that OMS is fresh off a victory against Brian Davis, who played a similar deck. Worse, Witt is metagamed away from red-green beats.
 
@@ -65,7 +65,7 @@ OMS chose to max out on mana on turn three, having two Elves and a Bird in addit
 
 Again, Witt saved his 'Tog from Flametongue by pitching and removing two. OMS swung with his Elves, and Witt ate one at the expense of two cards in his graveyard. Witt continued to hide behind his 'Tog, eating the incoming FTK by pitching Counterspell and land.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a942.jpg)*Steve O'Mahoney-Schwartz*
+![](https://i.ormos.uk/21/da/21dab31c43aa20741fe3fc2787dad78ab3b3f5ec59ba0dae42c2598ac6717ca8.jpg)*Steve O'Mahoney-Schwartz*
 
 When Witt refused to make another play, OMS threw caution to the wind and played both Calls. Witt Recoiled one and caught OMS's only card: Urza's Rage. Psychatog ate the other on the next attack. OMS flashed a Call back.
 
@@ -76,7 +76,7 @@ And now Witt was on the offensive, swinging with one 'Tog. OMS took it, and tapp
 
 For two turns, neither made a play. Then OMS tried an end of turn Raging Kavu successfully. His attempt to duplicate the feat met Counterspell. Witt played out his last Psychatog. Then OMS played Shivan Wurm, bouncing his Flametongue! Witt had no play on his turn! The Flametongue tried to come back, and Witt responded with Fact or Fiction.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a941.jpg)*Alexander Witt*
+![](https://i.ormos.uk/96/a8/96a8ccc7b299a2ef394c0c21bdb1c2a3d7509b21482ade2e35f6f879616d78ef.jpg)*Alexander Witt*
 
 It was backbreaking. He scored Slay, Peek and Island over Slay, Cephalid Coliseum. He removed six cards to save his 'Tog, then Slew the Wurm. He drew a second, which took care of the Spellbane. Now with tons of card advantage, he was free to brutalize. OMS tried to generate resistance, but the 'Togs were unstoppable. They were on to Game 3.
 

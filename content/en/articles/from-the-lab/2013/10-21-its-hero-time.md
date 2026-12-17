@@ -177,7 +177,7 @@ Another mechanic that allows you to cast the same spell over and over is [buybac
 
 The first buyback spell I chose to include is [Whim of Volrath](https://web.archive.org/web/20131021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whim+of+Volrath). With [Memory Crystal](https://web.archive.org/web/20131021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Crystal) on the battlefield, it only costs a single blue mana to cast each time. It also targets a permanent, allowing you to trigger heroic. The spell's actual ability generally isn't going to accomplish anything, but that's not really the part that matters here. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Crystal"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Memory+Crystal"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whim+of+Volrath"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Whim+of+Volrath"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Crystal"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Memory+Crystal"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whim+of+Volrath"><img alt="" src="https://i.ormos.uk/4d/e4/4de4a27c220eafa85872dfc52ac4c9efaf09c71e2dc9308c23d3b617c5c975fd.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -303,7 +303,7 @@ My work here is done, but Heroic Week is just getting started, so make sure to c
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Mike Cannon](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_mikecannon.jpg)**Mike Cannon**  
+![Mike Cannon](https://i.ormos.uk/ce/8a/ce8a700add8da987aef1b9803600770bb042b7f1e074e7444159aea1108732c1.jpg)**Mike Cannon**  
 [@MTGCannon](https://twitter.com/MTGCannon)  
 [Email Mike](https://web.archive.org/web/20131021000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Mike%20Cannonamp;amp;headline=%5BIt%27s%20Hero%20Time%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131021000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Mike%20Cannon)  
 [From the Lab Archive](https://web.archive.org/web/20131021000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=FromtheLabamp;description=House%20of%20Cards)  

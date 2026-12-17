@@ -1134,7 +1134,7 @@ Kenji Tsumura and Hiromasa Imagawa had pretty good days on Saturday. Each fought
 
 Hiromasa won the roll, getting to play first with an already fast deck. Not what Kenji was hoping for. 
 
-![](http://www.wizards.com/sideboard/images/gpshi08/R10_imagawa.jpg)
+![](https://i.ormos.uk/0e/73/0e73aa5b403be81ec026c9ed85462ec8aa0cc0428f98dde0405c7ff443c2705f.jpg)
 
 Mogg Fanatic on turn one was followed up by Keldon Marauders from Hiromasa ֠his burn deck didn't hang around, and was looking to get its hits in early, before the control deck of Tsumura could find its feet. Kenji had a turn two suspend of Riftwing Cloudskate, and followed up with a devastating Aven Riftwatcher. While he approached single digits fast, just one Momentary Blink on the Riftwatcher would win back most of that life at a low low cost. 
 
@@ -1150,7 +1150,7 @@ Hiromasa Imagawa 0 ֠1 Kenji Tsumura
 
 Kenji's start for Game 2 was a little awkward, with a pair of Nimbus Maze as his first land drops, which were joined by a Mind Stone. He evoked a Mulldrifter early to find land, but swiftly dropped to 11, as Hiromasa powered out Keldon Marauders followed by Countryside Crusher in short order. 
 
-![](http://www.wizards.com/sideboard/images/gpshi08/R10_kenji.jpg)
+![](https://i.ormos.uk/e4/8e/e48e2e039e11402d716c05e94ec65d5ea1fadd3fb0dbc315f36e1acd59e420a7.jpg)
 
 It soon became clear why Kenji had kept though. He had an Aven Riftwatcher, and played it with sufficient mana up to have a Rune Snag for the first burn spell that Hiromasa could point its way. 
 
@@ -1174,7 +1174,7 @@ Kenji Tsumura wins 2-0
 
 For round eleven we have two players currently on 8-2, at the part of the day where Grand Prix's can't be won by good play, but they can definitely be thrown away in a matter of rounds. Akira Asahara is no stranger to the spotlight, having won two Grand Prixs previously, and made a Worlds top 4, but his opponent Sara Shingai is looking for her first big finish. With goblins she is marching to here own beat deck construction-wise, and thus far it appears to have paid off.
 
-![](http://www.wizards.com/sideboard/images/gpshi08/R11_shingai_sara.jpg)
+![](https://i.ormos.uk/e0/58/e0580a7577b57489b5db24f46698830b6bd0918602c95ce50214ea9db312e4ed.jpg)
 
 Shingai had the first play of the game, in a Mudbutton Torchrunner. This was quickly stolen by Asahara, and it was probably just as well for him, as a Grave Pact soon followed. The goblins build Sara is employing gets more value out of sacrifice effects than most, and Grave Pact is just one of the ways it does it. Unfortunately for her, Asahara was the control right from the start. With Buttons stolen, he followed up with Aven Riftwatcher, and had a Rune Snag ready for Siege-Gang Commander. 
 
@@ -1194,7 +1194,7 @@ In the decider there would be no mana issues. A Thoughtseize from Sara revealed 
 
 A small amounts of beats were exchanged as both Aven Riftwatcher and the Goblins went on the offensive. Sara suspended Greater Gargadon, but had her Nantuko Husk stopped by Rune Snag. 
 
-![](http://www.wizards.com/sideboard/images/gpshi08/R11_asahara_akira.jpg)
+![](https://i.ormos.uk/9e/ac/9eacc20b857a370e8d8465977b6b1acd587e8346333dda1b2e1e33e6c17c71dd.jpg)
 
 Another Aven Riftwatcher came down for Asahara, making Sara's beatdown plan a tough one. It did leave him tapped out of blue mana though, giving Shingai the opportunity to sneak in something. Her chosen sneaky rogue was Marsh Flitter, who handily filled her board with tokens. Unfortunately for Sara, her beatdown plan was lef looking a little redundant in the face of Reveillark from Asahara, with two Aven Riftwatchers in the graveyard. 
 
@@ -1220,7 +1220,7 @@ I was meant to be doing a metagame breakdown this round. Then two level eight ma
 
 "Can you tell my mum I love her very much?" asked Olivier as he cast a turn two Bitterblossom against Kenji, taking the initiative early. Ruel now gets enough feature matches that communicating through them is more efficient than email. He had a Scion of Oona to follow up, and got to beat Kenji down quite a bit before Riftwing Clouskate came off suspend. In the meantime, he had a Cryptic Command for Mulldrifter.
 
-![](http://www.wizards.com/sideboard/images/gpshi08/R12_Kenji.jpg)
+![](https://i.ormos.uk/3b/45/3b4581fec8ecaaac5ec5c1e1d610cf1c3653d10617fdd896d0c8aa9765d15166.jpg)
 
 Riftwing Cloudskate successfully hit play, with limited targets thanks to Scion of Oona. The Scion got bounced, and Kenji started his fight back, on 12 life. He cast a Reveillark, only to see a Cryptic Command which countered it, and drew Olivier a card. There was an Unsummon to get rid of the Cloudskate, and those Bitterblossom tokens that had been accumulating all game continued to run in. There was a second Bitterblossom from Olivier, who seemed well positioned to finish things fast, with Kenji on just 9. 
 
@@ -1230,7 +1230,7 @@ Olivier Ruel 1 ֠0 Kenji Tsumura
 
 "Actually my mum is probably not reading... she'll probably just read my profile if I top eight. Can you tell my brother I love him very much instead please?" 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R12_Olivier.jpg"><br><i>Olivier Ruel is a man with a lot of love to share.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/da/8b/da8b1f8b49b5628d98e3f8331abe09fb7a084eff215d145b77b92dd30e50ef73.jpg"><br><i>Olivier Ruel is a man with a lot of love to share.</i></td></tr></tbody></table>
 
 Ruel didn't have a play until turn 3 in the form of Pestermite, but made up for lost time by stopping not one but two Mulldrifters with Rune Snag. He had a third Rune Snag for Wispmare, and got to prowl out Notorious Throng for one of the first times all weekend, knocking Kenji down to 10 with his extra turn. A Mistbind Clique followed, allowing Thoughtseize, which took Pact of Negation over Riftwing Cloudskate, Sower of Temptation and Crovax, Ascendant Hero. 
 
@@ -1246,7 +1246,7 @@ Olivier Ruel wins 2 - 0
 
 Those of you that saw much of the Pro Tour Yokohama coverage might remember that in addition to the Pro Tour Serra Angel who gets to travel to events pretty regularly, both Akroma, Angel of Wrath and Akroma Angel of Fury showed up, even taking part in the big game. Well, we're back in Japan again, and the 'cosplay' (the Japanese term for playing dressing up) continues. This time, Kayoko Iioka, who makes all her own costumes, has come as the darkest of all the Planeswalkers, Liliana Vess. 
 
-![](http://www.wizards.com/sideboard/images/gpshi08/kyoko_as_liliana_vess3.JPG)
+![](https://i.ormos.uk/f5/e3/f5e3cff380c0a455c92efdaa3768fb90b8118947c227c8784e0be7edcd382bef.jpg)
 
 What will she come as next? Imperious Perfect? Jaya Ballard? Now that we've seen Kyoko's darker side, will she find something more suitable in Shadowmoor? I guess we're going to have to wait until the next Japanese event to find out. 
 
@@ -1285,7 +1285,7 @@ In addition to the PTQ and Vintage tournaments being run on Sunday here in Shizu
 
 Ron Foster, the tournament organizer for the weekend, and head of organized play for Japan, realized on the morning of the tournament, that given the tribal nature of the event (standard, but with every deck having to have 20 tribal cards from the same Lorwyn tribe) it would not be sanctioned. This meant that he could play! Some furious booster cracking later he had a wicked treefolk deck, sporting Doran and Chameleon Colossus as some of its big hitters. 
 
-![](http://www.wizards.com/sideboard/images/gpshi08/wall_o_bling.jpg)
+![](https://i.ormos.uk/81/5d/815dfa1ce14abf94f662ed39d1b39b25f60217949acbb4d15e307801533a3731.jpg)
 
 Both Ron and Tomoya Nakajima of Takara Tomy, the local distributor of Magic in Japan are playing in the event, with bounties of boosters on their heads, so that everyone who wins a game against them gets a booster. While Ron hasn't been able to play sanctioned Magic in quite a while, he is a mean Elder Dragon Highlander player, and was excited to sleeve up 60 cards and be able to battle ֠in the feature match area no less!
 
@@ -1299,15 +1299,15 @@ Different people have different definitions of what a tourist is. I am very bad 
 
 However, when you start taking photographs of your food, I don't think you're going to fool anyone but yourself. This weekend I am that fool. 
 
-![](http://www.wizards.com/sideboard/images/gpshi08/delicious_sashimi.jpg)
+![](https://i.ormos.uk/24/75/24750666dba469594a795912a0a26b9bb52ea298808c60ccd055c94cd171092d.jpg)
 
 Japan is a country that is in equal parts very familiar to me and completely foreign. I'm perfectly comfortable in the busy cities, but every now and then I encounter something that is both unfamiliar to me, and pretty awesome. Every night I've been out to dinner, there have been moments of this. On Friday night it was Korean barbeque, with a variety of meats all cooked up at the table over piping hot coals. Last night I went to the Japanese equivalent of a pub, where fried shrimp (the first food, I think, where I have eaten the face) and salted beans are the traditional chasers to a beer. Even better, you can get cheese, wrapped in bacon! It's a heart attack waiting to happen, but in the meantime you get a beautifully efficient bit of bar food, all served up on a stick!
 
-![](http://www.wizards.com/sideboard/images/gpshi08/beer_and_nuts.jpg)
+![](https://i.ormos.uk/6f/cb/6fcbe95e78b1b7b05f412884679a99cb63dc7d5655b65fa796490d09b73294a1.jpg)
 
 For lunch today I had a sandwich which bore the caption "we send to you the lovely flavour of the wind in the meadows", and a bottle of Pocari Sweat (which is infinitely better than it sounds). 
 
-![](http://www.wizards.com/sideboard/images/gpshi08/pocari.jpg)
+![](https://i.ormos.uk/b5/5d/b55de6370894c92c2f1f7cb366359d42cc6003f93daca7c55a17cfbcbc339ef3.jpg)
 
 I love this country.
 
@@ -1317,7 +1317,7 @@ I love this country.
 
 *By Tim Willoughby*
 
-![](http://www.wizards.com/sideboard/images/gpshi08/Tsuyoshi.jpg)
+![](https://i.ormos.uk/23/73/23739fa95b55d045a19ef4e75307d04139d7e2b99fecd66c193b44227ccccfcb.jpg)
 
 Tsuyoshi Fujita is one of my deck building idols. He has consistently emobodied the idea of playing fun, innovative, competitive decks more than any other player on the Pro Tour, and his induction into the Pro Tour Hall of Fame felt like a natural step that honored both Fujita, and the Hall of Fame itself. 
 
@@ -1465,7 +1465,7 @@ With just two rounds to go, both Shintarou Ishimura and Kazuya Mitamura are with
 
 Ishimura began with Treetop Village, following up with a second and a Birds of Paradise who was a little late to the party, but did power out Garruk Wildspeaker on turn three, who untapped lands for a Thoughtseize. When faced with Reveillark, Momentary Blink, Sower of Temptation, Rune Snag and lands, he went for the Sower, before playing Llanowar Elves. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R15-mitamura.jpg"><br><i>Kazuya Mitamura</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3b/45/3b45767dc348a8bf48a76db84c39a3aab41dd5f283f84c810ecec4a798527f17.jpg"><br><i>Kazuya Mitamura</i></td></tr></tbody></table>
 
 Mitamura played a Coldsteel Heart and passed with mana up. Ishimura had a big turn in making both Doran, the Siege Tower and Tarmogoyf, but never got a chance for a big swing, as Mitamura had the Wrath of God at just the right time. Suddenly Ishimura's board was reduced to 3 lands and a Garruk Wildspeaker with 5 counters. He beat in with one Treetop Village, made a Beast token and passed. Mitamura had a Reveillark, who came down and thoroughly messed with Ishimura's math. That Reveillark could spell trouble, especially backed up by the amount of land and cards in hand that Mitamura had.
 
@@ -1475,7 +1475,7 @@ Shintarou Ishimura 0 ֠1 Kazuya Mitamura
 
 Game 2 saw some quick mana creatures from Ishimura matching up against a quick Mind Stone for Mitamura. A Bitterblossom came down for Shintarou, which is generally tricky for control to deal with, and gave Kazuya pause for thought. He eventually played Sower of Temptation to steal his opponent's Birds of Paradise, given a lack of juicier targets. Given that the Reveillark deck runs Momentary Blink, there was nothing to say that Mitamura couldn't upgrade later.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R15-Ishimura.jpg"><br><i> Shintarou Ishimura</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5f/ad/5fadb532ed9042fe9c2eef5b4322649f3725d9ace2387ce2bdc8825d028876c4.jpg"><br><i> Shintarou Ishimura</i></td></tr></tbody></table>
 
 Ishimura played a Tarmogoyf ֠a tempting Sower of Temptation target, and passed. He would be facing swings back, but attacking life totals when Bitterblossom is around can be a strong tactic, and it also gave Ishimura pause to suspect that Momentary blink. When Mitamura passed with plenty of cards in hand, and six mana up, Ishimura thought for a while, and picked up his cards.
 
@@ -1491,7 +1491,7 @@ Kazuya Mitamura wins 2 ֠0
 
 *By Tim Willoughby*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R16-tomii-asahara.jpg"><br><i>Akira Asahara and Tsubasa Tomii</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/df/93/df93af898d5541047082c445d8243fb492c3f27127f17fffa807dc4a7a3ccb19.jpg"><br><i>Akira Asahara and Tsubasa Tomii</i></td></tr></tbody></table>
 
 Akira Asahara and Tsubasa Tomii each sit down needing a win for a shot at top eight. Asahara, a multiple GP winner, is playing the popular Reveillark deck, while Tomii has a black green control deck, which ideally needs a quick start to fight against the elementals.
 

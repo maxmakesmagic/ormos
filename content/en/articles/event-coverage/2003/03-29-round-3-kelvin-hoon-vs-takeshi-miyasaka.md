@@ -44,7 +44,7 @@ archive_source:
   sha256: b63c6c2b5f5b4689669c91e6dd9bb95b9a8424d2c7b105ba93b5582eed8434d9
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsin03/a985.jpg)
+![](https://i.ormos.uk/24/c5/24c5230eb7fcacb2f48ccffdd0a8d461f257549d8987d9dc45e7b3e847a54dd0.jpg)
 
 Before the feature match was set to begin Miyasaka began to busy himself playing his Game Boy Advance, however on advice from a passerby to put it away and play some Magic, he quickly put it into his pocket with a smile and began to shuffle up his deck. Miyasaka won the die roll and elected to force Hoon to play first. 
 

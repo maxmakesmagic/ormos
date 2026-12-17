@@ -53,7 +53,7 @@ archive_source:
   sha256: ed8f2da0ac9c9e89015a28995dc47a2dc78491581b88d2645d83385be70f5b63
 render_recovery: []
 ---
-![Lightning Greaves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Greaves)
+![Lightning Greaves](https://i.ormos.uk/70/92/7092c5139b3afa706298d11f37203dbf350cd97926b60965d39ef7bab4f7f234.jpg)
 
 Immunity to "summoning sickness" can mean more for your friendly neighborhood monster than just attacking immediately. It can also mean performing some neat tapping tricks on that turn, which could pay off for you, the tap-happy wizard, big-time.
 
@@ -63,7 +63,7 @@ Cards like [Battle Rampart](https://web.archive.org/web/20031118000000/https://g
 *   **[Angelic Page](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Page)** - Tons of white creatures have offensive or defensive benefits via tapping.
 *   **[Aphetto Alchemist](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphetto+Alchemist)** - The Alchemist can brew lots of trouble by untapping [Gilded Lotus](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus) -- or any creature on this list.
 
-![Arcanis the Omnipotent](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcanis+the+Omnipotent)
+![Arcanis the Omnipotent](https://i.ormos.uk/b0/48/b048385549af936ba517da751c86680b6e9a6d27512c8f637b1846cc31ea3693.jpg)
 
 *   **[Arcanis the Omnipotent](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent)** - There's nothing worse than an Arcanis that doesn't get to give you cards before it dies. Why not build in a little insurance?
 *   **[Archivist](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archivist)** - This library gopher gets a lot better at his job with untargetability and haste.
@@ -93,7 +93,7 @@ Cards like [Battle Rampart](https://web.archive.org/web/20031118000000/https://g
 *   **[Elite Archers](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Archers)**
 *   **[Elvish Aberration](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Aberration)** - With haste, he sort of costs ![3 generic mana](/assets/mana/colorless3.svg)...
 
-![Elvish Piper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Piper)
+![Elvish Piper](https://i.ormos.uk/b1/a5/b1a5fe1f624c5794b649e2404ee4134f688d75180c5658f192bd753f6067bf8b.jpg)
 
 *   **[Elvish Piper](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper)** - For ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) and some Greaves, put [Bosh](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bosh) into play.
 *   **[Embermage Goblin](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embermage+Goblin)**
@@ -116,7 +116,7 @@ Cards like [Battle Rampart](https://web.archive.org/web/20031118000000/https://g
 *   **[Lumengrid Augur](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumengrid+Augur)** - It's already an engine by itself. All it has to do is live to pull off its trick, and the Greaves will ensure it does so.
 *   **[Magma Sliver](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Sliver)**
 
-![Master Decoy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+Decoy)
+![Master Decoy](https://i.ormos.uk/f6/48/f6482718820ce458bd669dba6a8d04c5e0d151d1eda0ab3daa92b0fa38b90c3b.jpg)
 
 *   **[Master Decoy](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Decoy)** - The Decoy already has a laser sight on his head. The boots let him dodge early removal and rule the board.
 *   **[Master Healer](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Healer)**

@@ -115,7 +115,7 @@ As the saying goes, "If you don't embrace good, you enable evil". Maybe not cons
 
 **Why is this so important?**
 
-![Righteousness](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Righteousness)
+![Righteousness](https://i.ormos.uk/a8/1c/a81cc4b90a3ab020d878d2b424a16e87913fc2379167ea2ce2e520a900f52e51.jpg)
 
 If everyone followed this philosophy, we could create a world at peace, one where everyone works together so that we're all happy. We have the resources for everyone in the world to have what they need. Things like hunger, poverty and crime are all symptoms of a world that hasn't yet embraced the philosophy I'm talking about. We could live in a utopia. It is within our grasp. The only thing preventing people from reaching this utopia is the people themselves. We have the power to make this a better world. People just have to step up. People have to learn to do what is right.
 

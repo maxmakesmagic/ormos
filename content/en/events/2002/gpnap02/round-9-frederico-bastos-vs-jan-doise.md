@@ -88,7 +88,7 @@ render_recovery:
   - Moment's Peace
   occurrences: 48
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a926.jpg)
+![](https://i.ormos.uk/1d/7a/1d7aa5185c72f5cb1768f5660c67510a37b7d89806dba7d63af0745e64c9a85d.jpg)
 
 Frederico Bastos is probably the most recognised Portuguese player with Pro Tour Top 8's in Tokyo and San Diego. Jan Doise is one of the top Belgian players with consistent performances at Grand Prix level.
 

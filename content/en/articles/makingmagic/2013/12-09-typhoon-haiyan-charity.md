@@ -111,9 +111,9 @@ If you are a store or TO running a unique event, know of a group of players help
 
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131209000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131209000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
@@ -123,7 +123,7 @@ If you are a store or TO running a unique event, know of a group of players help
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![John Wade](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_johnwade.jpg)**John Wade**  
+![John Wade](https://i.ormos.uk/71/2b/712b8ead51277402baedd3dce718ae4e2770024aeb194f2fa1ba8ca49b5fd40b.jpg)**John Wade**  
 [@THEJRRR](https://twitter.com/@THEJRRR)  
 [Email John](https://web.archive.org/web/20131209000000/https://magic.wizards.com/company/emailtoauthor.asp?author=John%20Wadeamp;amp;headline=%5BTyphoon%20Haiyan%20Charity%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131209000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=John%20Wade)  
   

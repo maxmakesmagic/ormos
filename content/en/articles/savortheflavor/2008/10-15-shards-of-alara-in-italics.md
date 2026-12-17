@@ -220,7 +220,7 @@ Today's letters concern [*APlaneswalker's Guide to Alara*](https://web.archive.o
 > In short, you and your colleagues have done their jobs very well, and you deserve to be very proud of yourselves.  
 >  --Jasper
 
-[![A Planeswalker's Guide to Alara](http://wizards.com//mtg/images/daily/stf/stf8_pgta.jpg)](https://web.archive.org/web/20081015000000/http://ww2.wizards.com/books/wizards/products/?doc=219957400%20)
+[![A Planeswalker's Guide to Alara](https://i.ormos.uk/90/8f/908fc55dda6e10c651b211ceaa0de75ead3878ace747b819b3c7af74d190c33a.jpg)](https://web.archive.org/web/20081015000000/http://ww2.wizards.com/books/wizards/products/?doc=219957400%20)
 
 First of all, Jasper, thank you so much. Writers and artists love hearing that their work is enjoyed, and I'll be sure to spread around the praise to everyone who worked so hard on it. Also, I enjoyed your flavorful retelling of its contents—you get a Vorthos Point.
 

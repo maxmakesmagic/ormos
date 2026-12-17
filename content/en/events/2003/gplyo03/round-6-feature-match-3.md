@@ -80,13 +80,13 @@ render_recovery:
 
 Round 7.
 
-![Wilfried Ranque vs Frank Karsten](https://www.wizards.com/sideboard/images/gplyo03/933.jpg "Wilfried Ranque vs Frank Karsten") This has been a long day for all the competitors still playing in this record-breaking Grand Prix. With three more rounds to go and at 5-1 these two pro's are looking for those last two wins to get them through to day 2. Frank is a fairly unknown player that doesn't get even half the credit he deserves. He's been on the train for years now and has been quietly putting up great finishes at Pro Tours and Grand Prixes. He's still looking for that first PT top 8 but even without that he's a force to be reckoned with. Wilfried is one of the talented French players to pop up in the last couple of years and he's been doing quite well for himself and also has a team Grand Prix win with the international ensemble, Ranko Weshi Something or Other at GP Amsterdam. 
+![Wilfried Ranque vs Frank Karsten](https://i.ormos.uk/ad/1a/ad1a92413728d66000b14e276b873bfe1a40cbf91e133c2fd8e17fc247e4adf0.jpg "Wilfried Ranque vs Frank Karsten") This has been a long day for all the competitors still playing in this record-breaking Grand Prix. With three more rounds to go and at 5-1 these two pro's are looking for those last two wins to get them through to day 2. Frank is a fairly unknown player that doesn't get even half the credit he deserves. He's been on the train for years now and has been quietly putting up great finishes at Pro Tours and Grand Prixes. He's still looking for that first PT top 8 but even without that he's a force to be reckoned with. Wilfried is one of the talented French players to pop up in the last couple of years and he's been doing quite well for himself and also has a team Grand Prix win with the international ensemble, Ranko Weshi Something or Other at GP Amsterdam. 
 
 ### Game 1
 
 A Chromatic Sphere squared off against a Bonesplitter on turn 1 and Frank accelerated his mana with a Talisman while Wilfried filtered some mana through his Sphere to cast Spikeshot Goblin off his Islands and Plains.
 
-![Wilfried Ranque](https://www.wizards.com/sideboard/images/gplyo03/935.jpg "Wilfried Ranque")
+![Wilfried Ranque](https://i.ormos.uk/a1/17/a117a25971a7760d00a7861cd00ca8c25910b84e1f690beee842c30707cd4744.jpg "Wilfried Ranque")
 
 A Needlebug tried to ambush the Spikeshot Goblin the next turn but a timely Shatter kept the pinger alive, although it did waste Wilfried's turn. Frank's next creature was a Yotian Soldier which he immediately equipped with the Bonesplitter. Next up were Soldier Replica's on both sides as the players were still jockeying for position in this slow paced game. Frank finally got some damage in the next turn with the 3/4 Soldier.
 
@@ -98,7 +98,7 @@ Wilfried 1 - Frank 0
 
 ### Game 2
 
-![Frank Karsten](https://www.wizards.com/sideboard/images/gplyo03/934.jpg "Frank Karsten")
+![Frank Karsten](https://i.ormos.uk/1c/50/1c50d88bec5bd397add7827719381c3576c21112e6b3b71074db8ded40d0b3ed.jpg "Frank Karsten")
 
 This game didn't start out quite as fast paced as Wilfried didn't play anything till turn four when he got his Goblin ReplicaElectrostatic Bolted. Frank in the meanwhile wasn't doing much of anything off his mulligan either. Clockwork Condor came down again with a Greaves to back it up. Wilfried's slow start turned out ok when he played a Cathodion and then equipped it with Empyrial Plate the turn after to attack for 7. Another attack for 8 and Frank had to come up with something fast. Although, if he found a way to deal with the Cathodion he was looking great against Wilfried's hand of five assorted basic lands. A Skeleton Shard could provide him with an endess stream of chumpers but Wilfried topdecked the Shatter. He drew another land the turn after but Frank eventually ran out of chumpers and succumbed to the enormous Cathodion.
 

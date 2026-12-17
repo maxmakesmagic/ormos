@@ -159,7 +159,7 @@ Then Rubin cast Tainted Pact during his first main phase, zipping merrily past a
 
 In desperation, Osyp laid his last card on the table: A Phantom Centaur. Rubin, the polar opposite of Osyp cardwise, Scryed a fresh four cards into his hand, dropping to ten.
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a920.jpg)
+![](https://i.ormos.uk/d2/ad/d2ad9a4e075895555568b963ae91e906b39ee26645e708aadd7dee58a127a043.jpg)
 
 It looked grim. Osyp had one card in his hand - a Careful Study, which he exchanged for a second Phantom Centaur. Knowing that this is mono-black, chances are that an Edict or another Blood would take the Centaur that was currently on the board; he had only four lands, and he'd just used one of them to Careful Study. He passed the turn.
 

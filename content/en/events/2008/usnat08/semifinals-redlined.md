@@ -72,7 +72,7 @@ render_recovery:
   - Sulfur Elemental
   occurrences: 57
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/usnat08/sf1_jacob_usary.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Marsh Usary and Michael Jacob keep more than just their heads warm as they battle for a spot in the Finals.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/96/9e/969e0765aa01e90080e3ba86ee6ea3ceb00646e533ce4f7270893a2296650a22.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Marsh Usary and Michael Jacob keep more than just their heads warm as they battle for a spot in the Finals.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -104,7 +104,7 @@ Jacob 1, Usary 0
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/sf1_usary.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Usary passes the turn.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/41/65/4165e8349face8f3244f6bc313567e6141bf45dcb1279125274f336225277ff9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Usary passes the turn.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The second game started out much faster for Usary, with a first-turn Mogg Fanatic and second-turn Blood Knight. Jacob, who had to mulligan, was not as fortunate. He had a Skred for the Blood Knight, but no additions to the board until his Ashenmoor Gouger on the third turn. The Gouger was pretty big, though, and would most likely require two cards to deal with.
 
@@ -130,7 +130,7 @@ Jacob 2, Usary 1
 
 **Game 4** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/sf1_jacob.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jacob finds an unconventional use for a Pro Tour pen.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e0/eb/e0eb0c730db4003f5916a9a5be50daa702880e664f45b69a76c4aa9b03679e78.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jacob finds an unconventional use for a Pro Tour pen.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Usary started the game with a Mogg Fanatic, which Jacob quickly matched with a Magus of the Scroll. He was more than willing to run his Magus into the Fanatic to clear the way for his figure of Destiny. Usary had a good counter to the Figure, though, as his pro-white Blood Knight could block the Figure all day, assuming it ever got to the dangerous level. For now, though, Usary just kept attacking and played another Mogg Fanatic.
 

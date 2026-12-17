@@ -81,7 +81,7 @@ render_recovery:
   - Battlefield Medic
   occurrences: 36
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a948.jpg">&#10;        </div>&#10;        <div>&#10;          <i>European Champion and Pro Tour Player of the Year.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/81/01/81019524dd80d9520c4903b7ab3e824a1f4b264962e2481b963efc6fb6244bb2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>European Champion and Pro Tour Player of the Year.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 What a nice way to start the day. The European Champion against the Pro Tour Player of the Year. Last year at Euros, Kai was the guy everyone kept asking if this David Brucker playing in the Top 8 was any good and he had no doubts in explaining that Brucker's good result wasn't a fluke.
 
@@ -103,7 +103,7 @@ Brucker tried to get the Deacon with Crested Craghorn but Kai had the Dive Bombe
 
 While I was up taking pictures David Brucker took quick advantage of Kai's bad hand (he kept a one-land hand going second and discarded on his second turn) to pound away with a true legion of morphs.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a951.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai's Clerics give him nothing but joy.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/5f/9c/5f9cca83c3f61250c9ff9a9b075e7451e9fb32e7761f8d7b4d4e45b6b3981450.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai's Clerics give him nothing but joy.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 David: "I need some Sideboard coverage here. I'm winning!"
 
@@ -117,7 +117,7 @@ Kai 1-1 David.
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a946.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brucker's second game was too fast for mere words.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/04/e4/04e430c1d47bb4a8a54f8d29bfbe4dd85787ce9cee4ef7309fffd5e5b2e22dd9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brucker's second game was too fast for mere words.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Kai come out smoking with White Knight and a morph. Brucker solved the reprint with Shock but Kai had Glory Seeker and Battlefield Medic to refill his ranks. Keeping up with creature removal theme Brucker played Death Watch.
 

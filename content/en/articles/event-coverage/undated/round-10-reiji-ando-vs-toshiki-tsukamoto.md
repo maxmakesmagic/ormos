@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/918.jpg)*Reiji Ando vs. Toshiki Tsukamoto*
+![](https://i.ormos.uk/93/78/9378423c80d2c88d789b76af184bf49f4c7936d935c74fbd764a4056f7935201.jpg)*Reiji Ando vs. Toshiki Tsukamoto*
 
 Veteran Toshiki Tsukamoto is perhaps known more for his pace of play than for his accomplishments, but that does him a disservice. He is, after all, one of the founding fathers of Japanese professional Magic. Two-time National Champion, winner of Grand Prix - Manila, and invitationalist, this graybeard's resume is impressive. This round he squares off against Reiji Ando, one of Tokyo's best. Though he doesn't have a title of his own, his consistent strong finishes (including Top 8 at Nationals and APACs in 1998) have made him a known commodity.
 
@@ -56,7 +56,7 @@ Now Tsukamoto was in a bind. He needed to answer Ando's fliers, but couldn't pro
 
 The two were even at eight life apiece. Tsukamoto worked out all the angles, and settled on playing Mystic Zealot over Balshan Griffin. Ando knocked him to four and played Patchwork Gnomes. Tsukamoto's twin Syncopates were doing him no good, as he needed to tap out to stay alive. With no other play to stay in the game, he dropped the Griffin.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/919.jpg)*Reiji Ando*
+![](https://i.ormos.uk/61/6f/616f3b5d5a602eb2c10236045e5e782b2416688d71656c04e6d90af7a72a0490.jpg)*Reiji Ando*
 
 Ando looked at his one untapped mana, checked the board, then dropped Painbringer. Unanswered, it would remove Tsukamoto's one flying blocker and Ando's fliers would finish him. Tsukamoto insisted on making sure before scooping his cards.
 
@@ -70,7 +70,7 @@ Tsukamoto kept a land-heavy hand for the deciding game three. When he found more
 
 Now he started to draw action. He answered Ando's Thought Eater with Aven Fisher. Ando's Aether Burst bought time, and he brought it back with Scrivner. Tsukamoto replayed his Fisher and added a Healer to the mix. Ando swung and played Aven Windreader.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/920.jpg)*Toshiki Tsukamoto*
+![](https://i.ormos.uk/cc/de/ccdeec9b701ac303eb7d61eda0ca927debf49d8504a45dd97337c243bf819729.jpg)*Toshiki Tsukamoto*
 
 However, now Tsukamoto's Healer was active. Balshan Griffin further solidified his defences. Ando trumped with Screams of the Damned. Tsukamoto played Cephalid Broker while Ando bade his time, waiting to dispatch the Healer. It failed to turn up an answer.
 

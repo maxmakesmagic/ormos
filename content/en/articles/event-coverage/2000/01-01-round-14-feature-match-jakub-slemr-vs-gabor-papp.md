@@ -44,7 +44,7 @@ archive_source:
   sha256: 2822664894f0fba5d7c2fccaae86471bcf8f8deefcfcc2643f2d6711252febcd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/872.jpg)*Jakub Slemr vs. Gabor Papp*
+![](https://i.ormos.uk/7f/77/7f7717ef599c11aa6da58f05280c58cef685010745d2b1a74a0b800978f2625e.jpg)*Jakub Slemr vs. Gabor Papp*
 
 **Game 1**
 
@@ -56,13 +56,13 @@ Papp attacked with his Snidd and saw it being the target of Agonizing Demise wit
 
 This game it was Gabor's turn to be the aggressive one so that he started with Stormscape Apprentice together with a Glimmering Angel and later on a Voice of All with protection from black. Jakub had a Thornscape Apprentice and a Kavu Recluse on the table and didn't like both the voice and the Angel so he returned them to Papp's hand with a Rushing River with kicker. Gabor replayed the Voice but the Angel got countered by an Exclude, which gave Jakub a Zap that was used to kill the Apprentice. When Papp tried to play a Sunscape Battlemage with kicker, Jakub cast an Undermine.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/873.jpg)*Gabor Papp*
+![](https://i.ormos.uk/55/1e/551e547b1bcd7df2f2267716859bf8129933c90f0a8befb6375a0f5ef1f41eed.jpg)*Gabor Papp*
 
 The next turn, Slemr pointed out at Kavu Recluse and mumbles something like: "Ok . . . it's attacking but before it is attacking this Swamp is a Forest. Some seconds later he realized what he had just said and laughed about it. A Grand Prix can be really tiring and wears you out so that you end up doing mistakes you normally wouldn't do.
 
 After some turns Papp enchanted the Recluse with a Hobble. Since it couldn't attack Jakub used it to change his opponents land into a Forest. His opponent then played a Sunscape Familiar and a kicked Faerie Squadron. Gabor decides to swing at Slemr for five and both players were tied at four life. If Jakub didn't win that turn he wouldn't win at all unless he had a major trick up his sleeve. He attacked trying to make his opponent block with his 2/2 flyer in order to survive yet another decisive turn. Papp saw it coming, so he didn't block, went down to two life, and won the game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/867.jpg)*Jakub Slemr*
+![](https://i.ormos.uk/a1/5e/a15e314febbfaa0e0bd2a10568e6d071275426cb33d3141d6657445e35b5515d.jpg)*Jakub Slemr*
 
 **Game 3**
 

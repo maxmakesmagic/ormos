@@ -48,7 +48,7 @@ After a quick, "What's up, kids?" from me upon arriving at the table, I get gree
 
 "All my feature matches have been pseudo-feature matches so far. It's kind of nice to have a reporter sit down," Quentin revealed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptval07/r8fm_detoramartin.jpg)
+![](https://i.ormos.uk/eb/87/eb872e769db6946d9b48839df64d7011bfda791fe625340eda47711c78ea7183.jpg)
 
 You guys know Quentin, also known as the incredibly descriptive yet ambiguous "Q." Q is the brain behind the most recent incarnation of **magicthegathering.com**'s column [Limited Information](https://web.archive.org/web/20071013000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=LimitedInformation). Needless to say, Quentin is known more for his Limited chops than his Constructed prowess, but regardless of format, he can sling some cardboard.
 
@@ -86,7 +86,7 @@ Melissa had the unfortunate displeasure of once again taking a trip northeast to
 
  
 
-![Trinket Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)
+![Trinket Mage](https://i.ormos.uk/f8/f4/f8f49a2e62b218f2a8d051b8f97ceb329c67266fc719fe8b3b002d8adddec601.jpg)
 
 Melissa started to get set up for the long haul on her next turn. A [Trinket Mage](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) fetched a [Sensei's Divining Top](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), which can be incredibly powerful if left alone for a few turns. Q had the [Thirst for Knowledge](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) he telegraphed the previous turn, and it put a [Platinum Angel](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) in the bin. He was a little light on 'Tron pieces this game. Only the [Urza's Mine](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine) he played on the second turn decided to show up for this game. Worse still, on Melissa's next turn, a [Vindicate](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) ate the Mine, leaving him with lots of blue and green mana, but 0 for 3 for the 'Tron.
 
@@ -108,7 +108,7 @@ Now that he was out from under the [Tormod's Crypt](https://web.archive.org/web/
 
  
 
-![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
+![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)
 
 On Quentin's next turn, he transmuted the [Tolaria West](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolaria+West) in his hand to get an [Academy Ruins](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Ruins), which returned his previously [Duress](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)ed [Mindslaver](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver). He activated it and then called for a judge. This is where things get interesting.
 

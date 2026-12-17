@@ -1862,7 +1862,7 @@ Scott-Vargas's second-turn accelerator, [Noble Hierarch](https://web.archive.org
 
 Sigrist kept the [Arcbound Ravager](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), [Vault Skirge](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), [Blinkmoth Nexus](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus), and an Island. Before attackers he laid down a [Darksteel Citadel](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) and cast a [Master of Etherium](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium). This drew a wince from Luis. The Ravager had become a 4/4, and Luis, ever-conscious of his life total chump-blocked with his Kataki.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Arcbound Ravager" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Arcbound+Ravager"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Master of Etherium" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Master+of+Etherium"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Arcbound Ravager" src="https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Master of Etherium" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Master+of+Etherium"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 "I couldn't afford my own Kataki," Luis said as he shipped the white creature to the bin. The life totals became 10-17. That [Vault Skirge](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) was starting to pay for itself in life.
 
@@ -1886,7 +1886,7 @@ His Tempo Twin deck can be a beast to handle, because it can always threaten to 
 
 [Memnite](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite), [Springleaf Drum](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum), [Signal Pest](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest), and [Inkmoth Nexus](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) hit the field for Vipin Chackonal on the first turn. Luis Scott-Vargas heard the slaps of cardboard onto the table from the other side of the Top 8 tables and said, "I don't know exactly what's in play, but it probably includes a [Mox Opal](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), maybe two."
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Springleaf Drum" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Springleaf+Drum"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Memnite" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Memnite"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Springleaf Drum" src="https://i.ormos.uk/64/5b/645b440831ecd9af0be65431302af53a68ab9f80b1ceac55948c55f035fac102.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Memnite" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Memnite"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 That was a heck of a turn one. But Jamie Parke was able to [Lightning Bolt](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) the [Signal Pest](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) to stop any real beats for at least the next turn. Chackonal followed with a Bolt-proof [Etched Champion](https://web.archive.org/web/20210503173724/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) and brought the beats soon enough. Parke was behind on board, and also had to mulligan, so he was playing catch-up on two fronts.
 
@@ -2200,7 +2200,7 @@ Liu smiled back, and the cheer from his friends hanging above was all you needed
 
  
 
-![Scapeshift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)
+![Scapeshift](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)
 
  
 
@@ -2238,7 +2238,7 @@ In the words of No. 8 Josh Utter-Leyton, "It forces uninteractive decks interact
 
  
 
-![Arcbound Ravager](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)
+![Arcbound Ravager](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)
 
  
 

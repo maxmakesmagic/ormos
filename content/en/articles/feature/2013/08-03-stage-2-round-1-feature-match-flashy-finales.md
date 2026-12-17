@@ -61,7 +61,7 @@ archive_source:
   sha256: 3cb630493294513425c7f0beec3fdb30ee8f423298ceea10366a96abe7a6ebec
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s1r3FeatureMatch)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s1r3FeatureMatch)
 
   
 [Team Croatia  
@@ -74,7 +74,7 @@ vs.
 Team Hungary  
 (Unified Standard)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r2FeatureMatch)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r2FeatureMatch)
 
   
 [Team France  
@@ -92,7 +92,7 @@ Coming into this match, Hungary was in the undesirable fourth seed within their 
 
 This match between Hungary's Adorjan Korbl and Belarus's Ihar Klionski illustrated perfectly why Jund Midrange is a favorite of many players to defeat the aggressive decks in the format. After Korbl set himself up with the perfect anti-aggro [Huntmaster of the Fells](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) a turn early thanks to a [Farseek](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), he was able to completely strip Klionski's hand with a [Rakdos's Return](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return). Once he added [Chandra, Pyromaster](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster), to his side of the table, the game was locked up. He soon began to draw two cards a turn, furthering his advantage until he had run over his Belarussian opponent.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r4_hungary.jpg)  
+![](https://i.ormos.uk/1c/b3/1cb3e3c93e20d80ee6db7e069f632bd7ba00eb153995c3d19789c0a96285ff30.jpg)  
 *Hungary's team looked to get a leg up on their competition by knocking their opponents, Team Belarus, from their second place pedestal.* 
 
 Things didn't get much better for Klionski in the second game, but he made a much better show of it. Despite only sitting on two lands for a few turns in the early part of Game 2, Klionski managed to get a quick pair of [Flinthoof Boar](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flinthoof+Boar)s into play with a Mountain, and he began to beat down. After Klionski had stabilized thanks to [Thragtusk](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) and [Huntmaster of the Fells](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells), Korbl scarily hit five mana, dropping two [Zealous Conscripts](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Conscripts) into play on consecutive turns and dropping Korbl to 2 life. Afterward, Korbl dropped an [Olivia Voldaren](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) into play, immediately killing a mana critter to keep Klionski off of five mana. That let him use [Scavenging Ooze](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) to gain a boatload of life and bring himself back from the brink.
@@ -115,7 +115,7 @@ Once upon a time, Black-Red Zombies was the most dominant deck in Standard, crus
 
 As Miadzvedski unloaded his hand, dropping [Diregraf Ghoul](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diregraf+Ghoul)s, Knights of Infamy, and [Lifebane Zombie](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie)s into play, Hosszu dealt with them all in turn, blowing a couple of [Pillar of Flame](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+Flame)s before mopping the rest up with a [Supreme Verdict](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict). While a [Falkenrath Aristocrat](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat) provided a minor scare, Hosszu was able to use [Snapcaster Mage](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to eventually flash back a [Pillar of Flame](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+Flame) to push it aside, killing Miadzvedski with a [Thundermaw Hellkite](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite) and a [Restoration Angel](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r4_belarus.jpg)  
+![](https://i.ormos.uk/c9/04/c90412aaab54bcfee2f6a98aa5c470b475a3c4d7d68182668c77260acf0f8fb8.jpg)  
 *Team Belarus has no intentions of slowing down.* 
 
 The second game, the one that so rudely interrupted an interesting game between Kocsis and Polschak, was not even remotely close to fair. Hosszu drew multiple of his excellent sideboard cards in this matchup and used them to take complete control of the game and the match. A pair of [Rhox Faithmender](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Faithmender)s joined a dominating [Izzet Staticaster](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Staticaster) in crushing Miadzvedski's creatures and pushing Hosszu's life total well out of reach.

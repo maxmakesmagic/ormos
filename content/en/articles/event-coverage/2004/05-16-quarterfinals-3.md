@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Mike Turian vs. Mark Herberholz
 
-![Mike Turian](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/qf4_1.jpg)
+![Mike Turian](https://i.ormos.uk/3f/32/3f324756b7002de89fe07f5836a383ac3f5b5e774d18884c4b6a60f58c2f2ae5.jpg)
 
 Mike Turian and Mark Herberholz are two of the three Americans in this Top 8 draft. Turian, currently living in Pittsburgh, is one of the veterans of the tour. Herberholz, from Michigan, has earned his stripes in the PTQ ranks and has made the leap to Sunday play relatively quickly.
 
@@ -99,7 +99,7 @@ Turian 2 - Herberholz 0
 
 Herberholz kept a land-heavy hand a played a turn-3 [Neurok Spy](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy). That's nice and all, but it paled before the [Slith Ascendant](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Ascendant) with [Specter's Shroud](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Specter%27s+Shroud) that was attacking him on turn 4. Turian added a [Skyhunter Cub](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) to the table, and Herberholz looked to be reeling.
 
-![Mark Herberholz](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/qf4_3.jpg)
+![Mark Herberholz](https://i.ormos.uk/5e/24/5e242a84a6b69fa57ea3a5a9ca41639259a773f56d4663f674f69882190d5f3e.jpg)
 
 An off-color artifact land let him power out a [Somber Hoverguard](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) just in time, but when he threw it in front of the Slith, Turian played [Awe Strike](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike) to save his guy. Herberholz slumped.
 

@@ -89,7 +89,7 @@ But that's my big war injury. That's my big story of physical pain. My ankle swe
 
 In other words, I'd last about five minutes on Jund.
 
-![](http://wizards.com//mtg/images/daily/stf/stf15_triptych.jpg)  
+![](https://i.ormos.uk/db/19/db190f6c974ad2aab66c026ddf63a4b8e6062abde855b32248adf0e2508fd4e0.jpg)  
 
 All of Alara's shards have a soft spot in my heart for various reasons, but Jund might just be my favorite. In the midst of all its viciousness, it is pure. In its hunger, it is unrefined. Sure, it'd be a horrible place to vacation. You never, ever relax on Jund. But in a way, it's the most user-friendly of Alara's fragments. It's dead simple to understand. The Jund user's manual is one sentence. What's the rule?
 

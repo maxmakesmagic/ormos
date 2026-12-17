@@ -56,7 +56,7 @@ render_recovery: []
 ---
 ### Gotta Catch Kai:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/5a.jpg)*AlphaBetaUnlimited's Ryan Fuller*
+![](https://i.ormos.uk/bc/78/bc78754a79aa46ff9828f8a71209b9b6bae672a73417fd3bb29be8cfbc2e0b36.jpg)*AlphaBetaUnlimited's Ryan Fuller*
 
 *   Alex Shvartsman
 *   Zvi Mowshowitz
@@ -101,7 +101,7 @@ Fuller had to play an Order Migration to stop the bleeding. The Elephant called 
 
 In the middle table, Benafel lost a game he expected to win, and had claimed so.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/6a.jpg)*Gotta Catch Kai vs. AlphaBetaUnlimited*
+![](https://i.ormos.uk/dc/d5/dcd57d7f01e1fc20f15a38aa8ed40708b052a577ff413097d10e7ba067c02be5.jpg)*Gotta Catch Kai vs. AlphaBetaUnlimited*
 
 > Benafel: "I drew three lands of the top like the champ I am."  
 >  Benafel: "Noah, how are you doing?"  

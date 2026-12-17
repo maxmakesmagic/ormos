@@ -44,7 +44,7 @@ archive_source:
   sha256: da13335fef980d5b7aa447ddb6c07eadb68c088e06eea3b11f40596242526c4f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm14_1.jpg)*Quentin Martin needed the win*
+![](https://i.ormos.uk/18/49/184965ee2afa9f8c7ad79722f8fb8c5e48a57fa9b3d6dec589c483ac580fa275.jpg)*Quentin Martin needed the win*
 
 Georgios and Quentin will both need to win out from here in order to reach top8. They both think that the winner of this match will have good odds on reaching that though. Quentin has a deck based on enchantments and [Drake Familiar](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drake+Familiar)s, while Kapalas is running a regular Boros deck.
 
@@ -54,7 +54,7 @@ Quentin 1-0
 
 In Game 2 2 Thundersong Trumpeteers fight versus a [Selesnya Guildmage](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage) and a [Vinelasher Kudzu](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vinelasher+Kudzu). Quentin makes few tokens, and the Guildmage gets killed by two [Sparkmage Apprentice](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkmage+Apprentice)s. [Ordruun Commando](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordruun+Commando) pretty much trades with all the tokens in play, and two [Divebomber Griffin](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divebomber+Griffin)s take the skies for Georgios. Quentin goes to 13, then to 7, then to 1. A [Sparkmage Apprentice](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkmage+Apprentice) seals the deal.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm14_2.jpg)*So did Georgios Kapalas*
+![](https://i.ormos.uk/03/ae/03aef5304c3667bf21c88f98742da70709916bdf075c5f1e956a8a4fa78723f3.jpg)*So did Georgios Kapalas*
 
 Quentin 1 - Georgios 1
 

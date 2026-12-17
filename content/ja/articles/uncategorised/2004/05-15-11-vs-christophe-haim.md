@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/ja_fm8_1.jpg)
+![](https://i.ormos.uk/c7/a9/c7a93dd6c130cbc8694d8068711e26af3cf91fd35ee0e5be41fc7b9648f0d20d.jpg)
 
 「最近はMagic Online以外ではほんとにマネドラくらいしかしてなかったよ」と苦笑するのは孤高のデッキビルダー、平林和哉だ。たしかに構築畑での活躍が印象的なのが平林であるわけだが、今大会ここまで8勝2敗という素晴らしいパフォーマンスでとうとうフューチャーマッチの桧舞台へと駆け上がってきたのだった。彼は4th Draftでは赤白のビーム・ビートダウンをプレイしている。
 
@@ -158,7 +158,7 @@ Haimは《記憶の仮面/[Mask of Memory](https://web.archive.org/web/200405150
 
 もちろん、平林は攻撃クリーチャー指定後に唯一アンタップ状態（かつブロックに参加できる）の《トゲ撃ちゴブリン/[Spikeshot Goblin](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin)》を《ボーラ》でタップさせようとした。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/ja_fm8_2.jpg)
+![](https://i.ormos.uk/48/2c/482cfcb664281697b0ab609984ff62c6a04e0154d096a5cbd2e44b2325854e4a.jpg)
 
 はたして、Haimは2マナでプレイできる何らかの打開策をもっているだろうか？  
  両者の視線が交錯し、観客は固唾をのむ。

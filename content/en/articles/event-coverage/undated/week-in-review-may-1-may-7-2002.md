@@ -160,7 +160,7 @@ render_recovery:
 
 ### Pro Tour-Nice
 
-![](http://www.wizards.com/sideboard/images/PTNice02/654.jpg)
+![](https://i.ormos.uk/5b/45/5b455dcaf39932a6d816f99c0f424c536761764c99e8c0598f4159a064b72c8d.jpg)
 
 Reigning European Champion Eivind Nitter had a tough time on the Pro Tour recently. He had not made Day 2 since PT-LA last year, despite taking a year off school to concentrate on the game, and was about to fall off the Pro Tour. This weekend changed everything for the Norwegian pro, who became the latest Pro Tour champion. Just as the case with Nitter, it was also the very first Pro Tour Top 8 finish for finalist Bram Snepvangers of The Netherlands. Like Nitter, Snepvangers is a Pro Tour regular with a number of money finishes to his name and several Grand Prix Top 8's, but this is his first Day 3 appearance at the Pro Tour.
 
@@ -170,7 +170,7 @@ Denmark's Svend Geertsen took third. Geertsen, too, has experienced a lull in hi
 
 Ed Fear vowed to make Top 8 in this, his first Pro Tour after his year-long suspension from the DCI. He almost succeeded. Near the top of the standing throughout the weekend, Fear lost to Nitter in the final round for the Top 8 spot. His 9th place finish is hardly a disappointment - to him or to hundreds of Fantasy Pro Tour contest participants who picked him on the strength of his zero pro point cost. With his ever-lowering pro point cost, Jon Finkel was the most popular Fantasy Pro Tour pick. He was chosen by 549 of almost 3000 participants. Fear was the second most popular choice, followed by Mowshowitz, Olivier Ruel, and Zev Gurwitz. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/PTNice02/825.jpg"><br><i>Not playing at Worlds? Finkel must qualify for Worlds at U.S. Nationals.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7c/64/7c64b9208958bd394afbebead1d7d50a739a0ecc175bb43a4c715ca9ce401868.jpg"><br><i>Not playing at Worlds? Finkel must qualify for Worlds at U.S. Nationals.</i></td></tr></tbody></table>
 
 Despite being the highest-costed player in the game, Kai Budde was drafted by the whopping 250 players. I joked that my next Fantasy Pro Tour team would be "Snow Kai and the Seven Sticks" - but quarter of a thousand people actually did it, filling out the team with zero-cost players. Thomas Dall Jensen won the Fantasy Pro Tour having picked Nitter, Geertsen and Top 16 finishing Jeff Fung.
 
@@ -184,7 +184,7 @@ One of the most interesting stories of the weekend developed as Zvi Mowshowitz a
 
 ### Nice Masters Series
 
-![](http://www.wizards.com/sideboard/images/Mastersnice02/251.jpg)
+![](https://i.ormos.uk/a3/b2/a3b2a522c0712d5d2aea626f524bc66bf5447c754c1237d6acb204f418353f2e.jpg)
 
 Alexander Witt battled his way through the Gateway and all the way to the top, defeating Justin Gary for the title - only to walk away with a measly few thousand dollars. What gives? Well, Witt was not very wise when it comes to splitting the prize money with his opponents.
 

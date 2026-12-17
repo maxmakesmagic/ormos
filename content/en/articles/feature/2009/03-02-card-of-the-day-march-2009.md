@@ -73,15 +73,15 @@ render_recovery: []
 
 **[Stangg](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stangg)** – *Legends* rare. Originally, The Stangg Twin token's creature type was just "Stangg-Twin", while [Stangg](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stangg)'s was "Legend". The rules for creature types have been cleaned up a bit since then, so now putting [Stangg](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stangg) into play results in two Legendary creatures, both of them Human Warriors.
 
-![Tattermunge Duo](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tattermunge+Duo)
+![Tattermunge Duo](https://i.ormos.uk/b0/76/b07641483790361d348b2cdf5cceb1b27091bdcd55023d566fcacea53cd35023.jpg)
 
 **[Tattermunge Duo](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattermunge+Duo)** – *Shadowmoor* common. It's a little hard to make out at card size, but the art for [Tattermunge Duo](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattermunge+Duo) features a boggart shaman sitting on the shoulders of a larger boggart warrior. They're working together to fight something that's just offscreen.
 
-![Clone](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clone)
+![Clone](https://i.ormos.uk/4c/7b/4c7b34bb6b385824329a9eb68561c3a55be799766de1efa20d3dde2f9980ad40.jpg)
 
 **[Clone](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone)** – *Onslaught* rare. When *Onslaught* was being planned, several members of R&D wanted to put [Clone](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) in, but it was on the Reserved List. But they *really* wanted to put it in. So Randy Buehler [ran a poll](/en/articles/latestdevelopments/2002/03-01-reexamining-reprints) in his March 1, 2002 Latest Developments column essentially asking his readers if the policy should be changed. And that's why Latest Developments always includes a poll!
 
-![Brothers Yamazaki](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brothers+Yamazaki)
+![Brothers Yamazaki](https://i.ormos.uk/d5/bb/d5bbc1fabbc1690ae9b4ee70ccb5372de864531796efc428014558b71d64d905.jpg)
 
 **[Brothers Yamazaki](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki)** – *Champions of Kamigawa* uncommon. Curious about the story behing the [Brothers Yamazaki](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki)? Read the legend behind the legend(s) [right here](https://web.archive.org/web/20081026173149/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/chk/yamazaki), written by Jay Moldenhauer-Salazar.
 
@@ -89,7 +89,7 @@ render_recovery: []
 
 **[Dandân](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dand%C3%A2n)** – *Arabian Nights* common. According to Richard Garfield, "The dandân was a fantastic fish that, if memory serves--and it certainly doesn't; it rules--was as big as a man but could be killed by a clap of your hands. Hence, [Dandân](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dand%C3%A2n) is a 4/1 creature."
 
-![Fork](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fork)
+![Fork](https://i.ormos.uk/c8/ec/c8ec7e8a7f4a76e8a4f35917f279f58e6c45165099f9c4255ce54c7053cecd08.jpg)
 
 **[Fork](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork)** – *Limited Edition Alpha* rare. As with many *Alpha* cards, [Fork](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork) has an odd quirk: instead of making an exact copy of a spell, it retains [Fork](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork)'s color. And it doesn't have to stay red; if you [Purelace](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purelace) your [Fork](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork), it makes a *white* copy of a spell!
 
@@ -101,7 +101,7 @@ render_recovery: []
 
 **[Goblin Bowling Team](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bowling+Team)** – *Unglued* common. The [Goblin Bowling Team](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bowling+Team) is based on the actual (at the time) Wizards of the Coast Bowling Team: Charlie Catino, Bill Rose, Paul Randles, Beverly Marshall Saling, and Darla Kennerud.
 
-![Furious Assault](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Furious+Assault)
+![Furious Assault](https://i.ormos.uk/d9/54/d954c256525fe5ac3f502496191571312ce8c82b6f17d34e2de81b279bfe8510.jpg)
 
 **[Furious Assault](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furious+Assault)** – *Mercadian Masques* common. The figures in the art for [Furious Assault](https://web.archive.org/web/20090302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furious+Assault) are Merfolk, even though they have legs. Although Merfolk exist on many planes, only the Saprazzans can grow legs and become bipedal.
 

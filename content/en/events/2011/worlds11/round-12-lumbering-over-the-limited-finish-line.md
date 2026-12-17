@@ -76,7 +76,7 @@ archive_source:
   sha256: 87ba396037eb6c15a5a5774616b433b95bd2a54e9e2a93aa5d083b91ae704d1c
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm11)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm11)
 
   
 [Gerry Thompson  
@@ -89,7 +89,7 @@ vs.
 Luis Scott-Vargas  
 (Draft)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm13)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm13)
 
   
 [Matthias Hunt  
@@ -100,7 +100,7 @@ Luis Scott-Vargas
 
 By this point, neither of these players should need much introduction. Luis Scott-Vargas, better known as LSV, is the biggest name in American *Magic* today, one of the most consistent finishers of all time, and the unofficial host of this World Championships. Raphael Levy has been playing the game since it was printed in France, and has been a staple on the Pro Tour ever since. Helping him attend all of these Pro Tours is the fact that he was rewarded for his long and storied career as a *Magic* pro with an induction into the Hall of Fame in 2006.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/r12_levy_vs_scott-vargas.jpg)
+![](https://i.ormos.uk/63/d9/63d9595d1fa46d383b3991c73139ddce7009cd0550fa3071fa4117568953b4ce.jpg)
 
 *Both players, known as being Pro Tour juggernauts, face off in the final round of Limited for the World Championships.* 
 
@@ -112,7 +112,7 @@ LSV got on the board first, playing an [Unruly Mob](https://web.archive.org/web/
 
 After a slow start, Levy needed some gas to get back into things. The first spark came in the form of a [Scourge of Geier Reach](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Geier+Reach). With so many creatures on LSV's side, the Scourge was a 6/6, fairly imposing and sure to give LSV some pause. While he didn't attack into the flame elephant, LSV did play a growing creature of his own: [Mikaeus, the Lunarch](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mikaeus%2C+the+Lunarch). Starting as a 3/3, it would be a while before he would match the *Scourge*, but his impact threatened to be far greater.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/r12_levy.jpg)
+![](https://i.ormos.uk/bf/7f/bf7f8cd9ceb86a9bb47d1a94c07873f66191b93284c7e88f4dbc295af8ca2dcd.jpg)
 
 *Raphael Levy starts out slow in the first game, but he has a plan. Right?* 
 
@@ -152,7 +152,7 @@ LSV went into the tank. Life totals stood at 15-13 in his favor. When he decided
 
 Despite the seemingly insurmountable odds, he put up a good fight. Levy used an [Into the Maw of Hell](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Maw+of+Hell) to kill the [Spectral Rider](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Rider) and a [Plains](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), getting rid of the one attacker he couldn't block. That didn't stop LSV from sending his whole team, though. After bringing an [Unruly Mob](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unruly+Mob) out, sure to get angry during this attack, LSV sent all five creatures into the red zone. The [Pitchburn Devils](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pitchburn+Devils) jumped in front of the [Lumberknot](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumberknot), dying and taking out the [Mayor of Avabruck](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mayor+of+Avabruck). That dropped Levy to 6.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/r12_scott-vargas.jpg)
+![](https://i.ormos.uk/a4/94/a494b65bd83a72f5e17b852a8cad4b6ce8feab6947a2609d12687e00873e7bd3.jpg)
 
 *[Lumberknot](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumberknot)'s a beating.* 
 

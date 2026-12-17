@@ -447,7 +447,7 @@ Let’s see what’s in the news today.
 
 ### Alex Shvartsman: to Russia with Love
 
-![](http://www.wizards.com/sideboard/images/pthou02/923.jpg)
+![](https://i.ormos.uk/5f/aa/5faa5c769312d7a25f341cd89a84fb10fc0aa4c4bb8961639fc98578fb983e33.jpg)
 
 You may have noticed that I do not have a Russian accent... that’s correct, I am not Alex Shvartsman, nor do I speak Russian. Swamped with winning Grand Prix and managing his new store, King’s Games, Alex is taking some much-needed time off from the Week in Review team. Until he returns, I will be taking over as the new king of late nite. What to expect: weekly updates (every Wednesday), additional interviews and sections, and more of the in-depth event coverage you’ve come to know.
 

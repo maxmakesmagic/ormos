@@ -114,11 +114,11 @@ I can't seem to come up with any similar scenarios for Vintage, but Legacy has a
 
 To find myself again drawn to a creature land is a refreshing feeling. I grew up with [Stalking Stones](https://web.archive.org/web/20200903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Stones) and [Faerie Conclave](https://web.archive.org/web/20200903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Conclave)s honorable creature-land [Kjeldoran Outpost](https://web.archive.org/web/20200903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Outpost). Like these before it, Crawling Barrens makes you *work* for it, but pays off handsomely if you do.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stalking+Stones)](https://web.archive.org/web/20200903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Stones)
+[![](https://i.ormos.uk/b4/65/b46536d997d48a767e749e1f839ecc918360602283fd73b17d0822e5c6228755.jpg)](https://web.archive.org/web/20200903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Stones)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faerie+Conclave)](https://web.archive.org/web/20200903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Conclave)
+[![](https://i.ormos.uk/18/6d/186db8b8c5af624f0d528fc1a639d98dd1e995f63dc8ba166c4cb723890eef05.jpg)](https://web.archive.org/web/20200903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Conclave)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kjeldoran+Outpost)](https://web.archive.org/web/20200903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Outpost)
+[![](https://i.ormos.uk/14/4c/144c0b85d8d13cc0c350f0d7e2244c067f21567354ec4e81fbb38da81015da06.jpg)](https://web.archive.org/web/20200903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Outpost)
 
 My walls are closing in, what with the pandemic limiting in-person play these days. It might make this article read a bit disjointed and my thoughts spew on to the page. But it's really hard to overstate just how strong Crawling Barrens truly is.
 

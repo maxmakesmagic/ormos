@@ -165,7 +165,7 @@ render_recovery:
   - Glacial Ray
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/feat14_1.jpg">&#10;      <i>ASAYAN</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/32/dd/32dd77fd9cf0692d24c3185f35179fef80f4fb4b76ec7443d6d514cc68c12a61.jpg">&#10;      <i>ASAYAN</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Hanatakkadaka**  
  Player A : 藤田　修  
@@ -193,7 +193,7 @@ render_recovery:
 
 **C 卓、東野 vs. 高桑** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/feat14_2.jpg">&#10;      <i>Hanatakkadaka</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ba/d0/bad0c264900ec8761a6f2b4232a8c85eeb7c870af93bc7bd44a33ad1c27f2f47.jpg">&#10;      <i>Hanatakkadaka</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　先手を取った高桑が《献身的な家来/Devoted Retainer》、《苦痛の神/Pain Kami》、《狐の刃遣い/Kitsune Blademaster》と並べて攻撃を始める所へ、東野は《目覚めの悪夢/Waking Nightmare》を 2 連打して高桑の手札を一気に 0 とする。
 

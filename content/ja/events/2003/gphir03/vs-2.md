@@ -453,7 +453,7 @@ render_recovery:
   - Perish
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a930.jpg">&#10;        <i>桧垣</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/18/bd/18bd8589c33a46f5ce8ed57e5a9c7e242ad3d458e6ede2ec49292a5d06aa2818.jpg">&#10;        <i>桧垣</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 GB リアニメイトと 茶単。  
  相性は桧垣の茶単が有利なのは見てのとおり。
@@ -478,7 +478,7 @@ GB リアニメイトと 茶単。
 
 再びマリガンをした田淵は《破滅的な行為》と《陰謀団式療法/Cabal Therapy》の連打で桧垣のリソースをぼろぼろにしていくが、なんとか引いた《スランの発電機/Thran Dynamo》を出し、《激動》で一度場を平らに。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a960.jpg">&#10;        <i>田淵</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/69/25/69250d439b41e7d9aa73b8807ed278655bac89d9b5b3882e6cc0abea3b44d74c.jpg">&#10;        <i>田淵</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 田淵は先程《納墓/Entomb》で落とした《冥界のスピリット/Nether Spirit》でちまちま殴り、おまけに《幻影のニショーバ/Phantom Nishoba》まで《再活性/Reanimate》で釣り上げ、もう一度攻めの体制を整えるのだが、桧垣は《天才のひらめき》から《激動》を再キャスト。
 

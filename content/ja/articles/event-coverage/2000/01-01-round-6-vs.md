@@ -44,7 +44,7 @@ archive_source:
   sha256: 644d2c659b1dfaa246d771784b796684bbbb0e14a9552c6681374200fea22b7a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/959.JPG)
+![](https://i.ormos.uk/63/ac/63ac43ca6bb1646883d9228f3d92190c9d824ccc38123248b8da4d5515b1b7b8.jpg)
 
 本日 6 ラウンド目のフィーチャリングマッチはグランプリ静岡のでベスト 8 に入った 2 人、名古屋の塩津と、ルーキー様こそ森の対決である。  
  今日は朝からノリノリの森であるが、今日もしっかり 1 ランド発進でマッチに勝利してきているらしいので、このマッチでも森の勢いを見せ付けてくれるのか。
@@ -54,7 +54,7 @@ render_recovery: []
 先手の森、 2 ターン目に《Sapphire Meddalion / サファイアの大メダル》をキャストしたところで、塩津が《Duress / 強迫》、《Funeral Charm / 葬送の魔除け》と軽く攻めるが、そこは森。  
  捨てさせられたカードはライブラリのてっぺんに乗っている。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/961.JPG)
+![](https://i.ormos.uk/41/5a/415a8edf1231dbd09906957640ab8fccd29d0e84fcc2c83b3b16a506688c5a9d.jpg)
 
 早々に 2 枚目の《Sapphire Meddalion》をキャストし、《Intuition / 直観》→《Donate / 寄付》、《Illusions of Grandeur》と決めてしまい、塩津のデッキが何デッキか判らないまま、 1 戦目を終えてしまった。
 
@@ -67,7 +67,7 @@ render_recovery: []
  デッキの内容は解ったが、塩津の展開は宜しくない。  
  《Powder Keg / 火薬樽》や、《Nether Spirit / 冥界のスピリット》など、デッキの端っこの方のカードしか引いてこず、デッキが回っていないようだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/953.JPG)
+![](https://i.ormos.uk/e7/e4/e7e4f26d95e738011ec5c9584f0371221b622014a4941086ddc6dadc0bf6035d.jpg)
 
 対する森は《Sapphire Meddalion》、《Intuition》で島を圧縮など、あまり滞りなく土地を並べ、 6 枚目の土地を置いたところで、《Illusions of Grandeur》をキャストし、次のターンに送り込む気満々で置いたターンの返しに、塩津の《Pox》が炸裂する。  
  1 枚目は立っていたマナでカウンターされてしまうが、 2 枚目はとおり、森の土地は 4 枚になった上に、《Nether Spirit》で結構削られていたために、残りライフは 18 まで落ちており、これで《Illusions of Grandeur》を維持できなくなると、森の負けは確定してしまう。  

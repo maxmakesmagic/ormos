@@ -53,7 +53,7 @@ archive_source:
   sha256: 6bc340568f674b8fb084b24e2bddbee3b5589f3986990e9feaf00a548b0fed0a
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/day1wrja.jpg) 
+![](https://i.ormos.uk/c7/b3/c7b30b4a34b88835e3a795c33262cc1771d3c596ba97226e94c775a4adff1d84.jpg) 
 
 大阪の黒田正城が初日全勝。
 

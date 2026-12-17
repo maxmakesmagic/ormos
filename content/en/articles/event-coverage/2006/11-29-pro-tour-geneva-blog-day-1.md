@@ -102,7 +102,7 @@ Here in the blog we'll be giving you all the latest in terms of news, photos, go
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/Olivier_Scarf.jpg)
+![](https://i.ormos.uk/28/f3/28f3f7e0776f5c3c4eec6d0aa536b464cecf166bb670da31ece91912fb775451.jpg)
 
 There are plenty of players here in Geneva sporting all sorts of wintry apparel. Given that yesterday a fair few of them went skiing, this is entirely appropriate. Pro Tour beanie hats and polo necks were given out to players at this event, and there have also been scarves, ear muffs, and gloves spotted, bearing the Pro Tour stamp or otherwise.
 
@@ -136,14 +136,14 @@ At the next table over, I then chanced to find Olivier (I wasn't following him, 
 
 With a block as wild as *Time Spiral*, there are plenty of great combos out there waiting to happen, and *Planar Chaos* only ups the fun. Here's a quick list of combos I've either seen recently or hope to see soon.
 
-![Tolarian Sentinel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tolarian+Sentinel)
+![Tolarian Sentinel](https://i.ormos.uk/bc/30/bc30a54c08936f55d2b80a5fcbc4d4cae55bf49abc24070f312f33eec2cd8aea.jpg)
 
 ![Reality Acid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reality+Acid)
 
  **[Tolarian Sentinel](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Sentinel) + [Reality Acid](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Acid)**  
  A well-known combo among those who have practiced this draft format, but so powerful that you always can tell someone that hasn't seen it yet by the face they make when this gets going. The great thing is that [Tolarian Sentinel](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Sentinel) combos with a seemingly endless list of cards in this format, whether it's repeating [Shaper Parasite](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaper+Parasite) s or who knows what else. (And you've always got the white "rescue" creatures if needed for similar effect.)
 
-![Vesuvan Shapeshifter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vesuvan+Shapeshifter)
+![Vesuvan Shapeshifter](https://i.ormos.uk/b0/d2/b0d295d0c2e0d831cb46080ee4b270c68c7bbaecd6fcc846262de2a338a2a8fe.jpg)
 
 ![Shaper Parasite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shaper+Parasite)
 
@@ -157,7 +157,7 @@ With a block as wild as *Time Spiral*, there are plenty of great combos out ther
  **[Clockspinning](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockspinning) + [Giant Oyster](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Oyster)**  
  I haven't drawn them both at the same time yet, but I can't wait to get this one going.
 
-![Merfolk Thaumaturgist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Thaumaturgist)
+![Merfolk Thaumaturgist](https://i.ormos.uk/cd/b5/cdb5ffef4165a1e3fed92df2d1236bc9045d9e3436a3a4397992143bf1282ecb.jpg)
 
 ![Bewilder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bewilder)
 
@@ -166,28 +166,28 @@ With a block as wild as *Time Spiral*, there are plenty of great combos out ther
 
 ![Fiery Justice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Justice)
 
-![Kavu Predator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kavu+Predator)
+![Kavu Predator](https://i.ormos.uk/6f/bc/6fbc43958b8863034fe07c84c016e8ec209aa73fbd8489139bd0a065fb7ae2ca.jpg)
 
  **[Fiery Justice](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Justice) + [Kavu Predator](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator)**  
 [Healing Leaves](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Healing+Leaves) + [Kavu Predator](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator) is bad enough, so [Fiery Justice](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Justice) and [Kavu Predator](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator) is outright ridiculous.
 
 ![Herd Gnarr](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Herd+Gnarr)
 
-![Dream Stalker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dream+Stalker)
+![Dream Stalker](https://i.ormos.uk/f7/8c/f78c7a0ca54d81820bc41567b1a5c185056ef5dda70bd6b6ebc6cd8887c8e21f.jpg)
 
  **[Herd Gnarr](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herd+Gnarr) + [Dream Stalker](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Stalker)**  
  Works great with [Mantle of Leadership](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantle+of+Leadership) too!
 
 ![Null Profusion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Null+Profusion)
 
-![Wistful Thinking](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wistful+Thinking)
+![Wistful Thinking](https://i.ormos.uk/73/ca/73ca161e58ee1b70397d8e7ef65747cc8fcc9822b74b4340e43ccd8bc9ddb374.jpg)
 
  **[Null Profusion](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Null+Profusion) + [Wistful Thinking](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wistful+Thinking)**  
  Bombo alert! This is, however, a great way to *stop* someone with [Null Profusion](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Null+Profusion) dead in their tracks.
 
 ![Wild Pair](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Pair)
 
-![Dream Stalker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dream+Stalker)
+![Dream Stalker](https://i.ormos.uk/f7/8c/f78c7a0ca54d81820bc41567b1a5c185056ef5dda70bd6b6ebc6cd8887c8e21f.jpg)
 
  **[Wild Pair](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Pair) + [Dream Stalker](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Stalker)**  
  When fellow coverage writer Tim Willoughby heard me working on this blog item he immediately jumped in with this nasty little number. [Wild Pair](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Pair) is crazy already, but here you play [Dream Stalker](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Stalker) , get [Firemaw Kavu](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemaw+Kavu) (and put it into play), let the [Dream Stalker](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Stalker) 's bounce ability send the [Firemaw Kavu](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemaw+Kavu) to your hand. Something just took 6 damage, and you've got a Kavu in hand ready for more. Or just pick up the [Dream Stalker](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Stalker) instead, setting up more Kavu bouncing and even more searching as you go. (According to Tim, Quentin Martin reportedly pulled this off in the Pro Tour today, though granted, when it comes to Quentin you can't be *too* sure.) Also nice are cheap 1/1s to grab the likes of [Triskelavus](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelavus) .
@@ -244,7 +244,7 @@ There's just something about Kenji Tusmura. Whether he's the Player of the Year 
 
 In *Time Spiral*, Kenji was always a fan of green decks, often sporting black and playing a large number of fungi. His first deck here in Geneva was an excellent multi-color green piece with tons of mana fixing and [Tromp the Domains](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tromp+the+Domains) - it will be interesting to see whether he stays true to Kermit form here, or if he's forced to draft a set of colors that are not featured on frogs.
 
-![Sulfurous Blast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Blast)
+![Sulfurous Blast](https://i.ormos.uk/f0/df/f0dff917138dcaaad4d466e3aae4a00574f3990047b40a7f3891681f01018cd7.jpg)
 
 Pack 1, pick 1 presented a number of good options, with [Sulfurous Blast](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfurous+Blast) making the pile over [Lightning Axe](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Axe) , [Plague Sliver](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Sliver) , and [Might Sliver](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+Sliver) . [Tromp the Domains](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tromp+the+Domains) went directly into the pile for pick 2 over [Sudden Death](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Death) and [Desert](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert) , and then things dried up a bit with [Nantuko Shaman](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shaman) , [Yavimaya Dryad](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Dryad) , and [Orcish Cannonade](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Cannonade) as the relatively obvious choices over the next couple of packs. [Havenwood Wurm](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Havenwood+Wurm) , Trespasser *il*-Vec, and [Ashcoat Bear](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcoat+Bear) - a card BDM is calling a high pick for the aggro red-green archetypes - rounded out pack 1.
 
@@ -262,7 +262,7 @@ Pack 2 immediately presented Kenji with a crisis of confidence. When faced with 
 
 Traveling has always been difficult for Ben Rubin, especially to Europe. Between living on the West Coast and enduring jet lag, things are rarely pleasant at foreign Pro Tours, but Rubin's most recent story takes the cake for travel difficulty and dedication in getting to a Pro Tour.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/Rubin.jpg)*Rubin even looks serious.*
+![](https://i.ormos.uk/e8/4b/e84bfa850213b30429da5a4a6ff607e4d4430433805b89cff08dada44cf34ec9.jpg)*Rubin even looks serious.*
 
 His journey from San Diego was originally supposed to take 16 hours. The first flight from San Diego to San Francisco was delayed, and when Ben arrived at SF, he was told that there were no flights that could get him to Frankfurt that day. After a number of rants to various people, Rubin was able to finagle a flight from SF to London's Heathrow Airport, which was obviously delayed given heavy snow in the UK. He made his flight to Frankfurt in time, only to see it delayed as well. Finally, after getting in around midnight in Germany - far too late to catch any flight to Geneva - Ben started scrambling for options. After running into dead ends on both the plane and train fronts, Rubin finally tracked down a cabbie willing to drive him to Geneva.
 
@@ -284,7 +284,7 @@ With Day 1 complete, we've done three drafts and seven rounds of competition so 
 
 First off, a quick look at the five undefeated drafters after six rounds gives an astonishing eight different two-color combinations of the total ten possible. The outliers are green-blue and green-red with two decks each, while green-black and white-red are the only two combinations not to show up. That means all of the other six combinations showed up in exactly one deck each, an incredibly good distribution of combinations overall.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/Kenji_Osawa.jpg)*Kenji Tsumura and Takuya Osawa posted the only 7-0 records.*
+![](https://i.ormos.uk/41/1f/411ff7d9068969a54fc12574bf07411fbe14feb93a47c1e1dd1e9b577652d6ed.jpg)*Kenji Tsumura and Takuya Osawa posted the only 7-0 records.*
 
 And then there are the players. With 130 players having 12 or more points at the end of the day, the Top 32 is *packed* with well-known names. Japan rules the day, with Kenji Tsumura and Takuya Osawa posting the only perfect 7-0 records. From there, the rankings read like a who's who in current **Magic**. Going down the Top 32 gets you to about 15 points, but if you follow all those tied at 15 points you get all the way down to 89th place, which, probably not coincidentally, is right about where the density of well-known players finally starts to drop off.
 

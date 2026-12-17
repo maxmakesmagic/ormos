@@ -63,7 +63,7 @@ render_recovery: []
 ---
 It is only fitting that at the end of a weekend of standing convention on its head, with creature decks dominating in combo-heavy fields, that two creature decks should meet here in the finals of the Vintage Championship. Joel Lim and AJ Grasso, friends from the New Jersey area with a massive group of supporters here to cheer them on, faced countless trials on their way to this destined meeting in the finals.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/finals11.jpg)
+![](https://i.ormos.uk/e9/50/e950a0e7cf43c0f633b59b0eeadbffcf38626581f52e5f2c90ccca3819f01684.jpg)
 
   
 *Joel Lim & AJ Grasso* 
@@ -82,7 +82,7 @@ Grasso dominated the early stage of the match. After powering out a first-turn [
 
 It looked like Lim would be unable to compete, but a pair of [Phantasmal Image](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image)s on [Master of the Pearl Trident](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Pearl+Trident) rapidly closed the gap. His massive army was unblockable due to the lone [Volcanic Island](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Island) on Grasso's side of the board, and he managed to surpass Grasso's racing capability, representing a lethal twelve-point attack before Grasso could threaten one himself.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/fgrasso1.jpg)
+![](https://i.ormos.uk/26/18/26182fcb04062c78b4bf5c631d189b0f73fc66a363e17958e670d18e93f4aa12.jpg)
 
   
 *AJ Grasso* 
@@ -93,7 +93,7 @@ It looked like Lim would be unable to compete, but a pair of [Phantasmal Image](
 
 "You're not supposed to have power cards," Lim joked as Grasso resolved both [Mox Sapphire](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Sapphire) and [Mox Ruby](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Ruby) on his first turn, He tried to use them to cast a [Young Pyromancer](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer), but Lim knew it was worth the fight, removing [Merrow Reejerey](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Reejerey) to [Force of Will](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) it.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/flim1.jpg)
+![](https://i.ormos.uk/7e/22/7e22d2755f73e50b024be4b48d26bfe2d5a235ff3b28239e0ec9bd0b94521c40.jpg)
 
   
 *Joel Lim* 

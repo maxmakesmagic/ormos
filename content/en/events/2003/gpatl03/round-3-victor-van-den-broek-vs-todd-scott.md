@@ -117,7 +117,7 @@ A Gempalm Incinerator was recruited into the army of the Netherlands and Victor 
 
 The turn came back to Victor and he played the Patriarch's Bidding. No Mana Leak from Todd, and the army of goblins returned from the graveyard. Todd looked at the table seemingly without worry. A Moment's Peace prevented all the damage the goblins might have done, then during the end step Todd cast Renewed Faith, getting himself back six life.
 
-![](http://www.wizards.com/sideboard/images/gpatl03/a965.jpg)
+![](https://i.ormos.uk/af/1b/af1bd40f1835707bae1ed4610674265e4d548d341b443579994bca4e762d3129.jpg)
 
 "Wake," he announced on his turn, setting the enchantment on the table. The Wake was followed up with Wrath of God, his second, and Victor had a table devoid of his goblin army. 
 

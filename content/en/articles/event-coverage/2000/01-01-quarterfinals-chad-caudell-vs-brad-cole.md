@@ -44,7 +44,7 @@ archive_source:
   sha256: 69bf339ac543f1fde7c67df25607c672251778af07218bb6bcd2ec79a340544c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/AMCHAMP01/944.jpg)*Chad Caudell vs. Brad Cole*
+![](https://i.ormos.uk/90/df/90df01bab21cf5d5d3c06c8ea4b5b1c3799da13a8eeb423a1ec9af2e36735d05.jpg)*Chad Caudell vs. Brad Cole*
 
 Brad Cole is the owner of a card store in Idaho Falls named "A Street Games". He carried a Nether-Go deck into the Top 8, where he found himself three matches away from a prize that will last a lifetime. Chad playtested for this event at Adventurer's Guildhouse in Flint, Michigan. He came down with ten friends to this event who gave him a hard time about his deck, but he is the only one from the group to place in the Top 8. Both decks are similar, although Chad has more discard effects. Besides Probe, he is also running Bog Down. This can prove to be the deciding factor in the match, as the early disruption of Brad's hand can be enough to give Chad the window of opportunity needed to force through card drawers such as Fact or Fiction, allowing him to take control of the game.
 

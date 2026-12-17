@@ -45,7 +45,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvan14/gp%20van%20top%208%20sperling.jpg)
+![](https://i.ormos.uk/91/ce/91ce7e614b00ed68e98e85c53918e82b47e67f4917704ac4d6f147d6645c4f6f.jpg)
 
 ### Matt Sperling
 
@@ -80,7 +80,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvan14/gp%20van%20top%208%20stern.jpg)
+![](https://i.ormos.uk/9a/4c/9a4c73c6760872701f0afb979909968240a6b79a19dc85cf8c7b0b2d5bf0f197.jpg)
 
 ### Jon Stern
 
@@ -115,7 +115,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvan14/gp%20van%20top%208%20hwang.jpg)
+![](https://i.ormos.uk/7e/64/7e647c99f7d72c70a9f2baee7efb3a8ac7599483731d2dfab465943e50c9434f.jpg)
 
 ### Eugene Hwang
 
@@ -150,7 +150,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvan14/gp%20van%20top%208%20ruprecht.jpg)
+![](https://i.ormos.uk/eb/5c/eb5c09fb41e04b9aa0164c144d14647967b162387027a1336433dba97c7a21b8.jpg)
 
 ### Adam Ruprecht
 
@@ -185,7 +185,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvan14/gp%20van%20top%208%20vasovski.jpg)
+![](https://i.ormos.uk/1f/42/1f42a707c3ffef0142b32928dcc1e21418c2088076f250041d06c8cbb3bccc7e.jpg)
 
 ### Mike Vasovski
 
@@ -220,7 +220,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvan14/gp%20van%20top%208%20gillespie.jpg)
+![](https://i.ormos.uk/41/2b/412bf22b44eb7593adbe1b74d809579de05b602a47c205646f1bb76d7363515d.jpg)
 
 ### Robert Gillespie
 
@@ -255,7 +255,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvan14/gp%20van%20top%208%20sundholm.jpg)
+![](https://i.ormos.uk/14/f4/14f42c64c73cb58f9077ee58182d1fbf56e215a155adeaf6e5b0be825f50aed0.jpg)
 
 ### Peter Sundholm
 
@@ -290,7 +290,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvan14/gp%20van%20top%208%20hayne.jpg)
+![](https://i.ormos.uk/73/d4/73d4cd735f5738639bd8d92014ed2d226deb3bbe6403f9e261c752b8645f9a07.jpg)
 
 ### Alexander Hayne
 

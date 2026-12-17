@@ -118,7 +118,7 @@ render_recovery:
   - Flash of Defiance
   occurrences: 98
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a826.jpg)
+![](https://i.ormos.uk/3d/ce/3dce7736dce568cf0069f8a8fc98c1396065686d89f3bd754a2c12e28e716338.jpg)
 
 Everything's riding on this match. The spot in the Top 4. The money. Reputation. Pride. All that makes an already gruelling day that much harder. How do you find the resolve to put on your best game just once more?
 
@@ -158,7 +158,7 @@ The Shade had dropped Karsten to six and Wise had other attackers at the ready. 
 
 The Fisher forced the flashback of Chainer's Edict. Karsten regrew his Collaborator and played it. Wise's Waste Away was just in time, and the Gloomdrifter got busy. Karsten fell to four. He Unhinged, catching a land, and brought Wise to five. Wise made Cephalid Inkshrouder and held back, trading Gloomdrifter for the Imp. Karsten busted out Phantom Flock and Earsplitting Rats. Wise topdecked Patriarch's Desire to kill the Flock. They traded two damage. Karsten dropped Blessed Orator, leaving five mana open. He was at two. Wise drew Toxic Stench.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a828.jpg)
+![](https://i.ormos.uk/33/e8/33e82b13e82c543ebaf2a36fa742e43945a7a68b2fa2e3df2a804aceb9a5f6f1.jpg)
 
 If it had been a land, it would have been easy. But now he had two ways to try and win the game. If the card in Karsten's hand was Embolden, he needed to kill the Orator to have a chance to win. If the card was Second Thoughts, he needed to pitch it for unblockability and untargetability, swinging for the win. He looked at the ceiling. He shrugged and pitched it. Karsten turned over mountain. Wise didn't even smile. He was already looking at Game 3.
 

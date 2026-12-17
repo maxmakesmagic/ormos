@@ -58,7 +58,7 @@ Was he more nervous about the Final in 2002 or 2010?
 
 'To be honest I wasn't really nervous for either final. To me, making the Top 8 is worth almost as much as a title. Of course winning is great and has more obvious rewards, but if you make the Top 8 you've really achieved something. In 2002, I played a match in the penultimate round of Swiss against Brian Kibler, and I knew that if I beat him I could ID the last round into the Top 8. Because I could see my goal within reach, *that* was the match that made me really nervous. I was about to achieve something I really wanted.'
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/carlos,%20dual%20world%20champion.jpg)
+![](https://i.ormos.uk/b7/89/b7891e352acc46e7edcbf5b9c8e0237d42536d506f387bd2aa350758ca2f97f2.jpg)
 
 *Carlos Romão*
 

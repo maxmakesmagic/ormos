@@ -46,7 +46,7 @@ render_recovery: []
 ---
 I don't want to imagine what a competitive Magic tournament would be like without judges present, do you? Thankfully, nobody has to worry about this here this weekend, as we have a trusty team of tournament officials to make sure things run as smoothly as possible.
 
-![](http://archive.wizards.com/mtg/images/daily/events/aunat11/02_R11_Judges.jpg)
+![](https://i.ormos.uk/81/a7/81a73e41e4f875c30921efb0cdef1a0f091dcf7a24c75b17b1fd6a15cd459709.jpg)
 
  
 

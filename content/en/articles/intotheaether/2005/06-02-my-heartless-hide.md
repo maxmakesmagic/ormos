@@ -80,7 +80,7 @@ Without a real Red mage to blaze the way, I was on my own. Since I've been playi
 
  
 
-![Heartless Hidetsugu](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartless+Hidetsugu)
+![Heartless Hidetsugu](https://i.ormos.uk/f1/e8/f1e8f832f26fc01315073e70950b54d284526fd28723892427557e80c0d338d2.jpg)
 
 Then I remembered, in my second column [New Directions, Avatar Central and SssssnakesS!](https://web.archive.org/web/20050602000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bs2), we talked about how MTGO developers “fixed” [Heartless Hidetsugu](https://web.archive.org/web/20050602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartless+Hidetsugu), who was otherwise downright abusive in 2 Headed Giant. While he doesn't tap to auto win games anymore, he does still shave your opponents' life totals in half with each tap (along with your own). 40 to 20 to 10… ah, now we have much more reasonable life totals, no?
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 77546c369b1017173ff96878f77d24b5db8fab3ad495a32a99801a889de4c963
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a932.jpg)
+![](https://i.ormos.uk/60/3f/603f1e7d4de66d31235c93b829b07ea29159c1850ce0da7e8606f708425afda8.jpg)
 
 Gab Tsang is one of Canada's oldest Pro Tour fixtures. However lately he's been having trouble posting the sort of blockbuster finishes to which he'd grown accustomed. Now he is on the cusp, needing to win his next four to have a shot at the National Team. His opponent is Ben Raymond, who is in the same boat and looking to improve on last year's quarterfinal exit. Even more interesting is the fact that Tsang wouldn't even be in this position if Terry Tsang hadn't scooped to him in the eighth round, thinking Gab had a far better deck and therefore the best chance to win out.
 
@@ -58,7 +58,7 @@ He made a Warthog, but then inexplicably attacked with his Aven Smokeweaver. Tha
 
 Tsang 1 - Raymond 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a931.jpg)
+![](https://i.ormos.uk/e3/1c/e31c2cee9c9b77b109421d1ec5c3b639d4b9e50a4f30b242795045f2141fc54f.jpg)
 
 Tsang mulliganed in Game 2, then pulled up six with just a mountain to go with [Mad Dog](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mad+Dog) and [Crackling Club](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Club). He kept it.
 
@@ -72,7 +72,7 @@ Raymond was hardly idle. Nullmage Advocate came down swinging and Aven Smokeweav
 
 Finally off the top came a swamp, and the Butcher locked up the Smokeweaver. Raymond was far from done. Chamber of Manipulation took the Butcher and let him hit three more. Tsang was at eleven, Raymond, thirteen. Tsang hit back with his Gouger and dropped Rancid Earth on the Chambered land. He briefly considered Darting the Artist while he could, but he was dying for that fifth land and couldn't afford to go back to three. Two Lightning Surges and a [Liquid Fire](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liquid+Fire) languished in his hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a930.jpg)
+![](https://i.ormos.uk/c9/0e/c90e73f85d72f544db7f119a07546104149b8b9de41f0fc54f817acc139a20fc.jpg)
 
 Then, a reprieve. Raymond swung for one and added nothing to his board. Tsang drew [Grotesque Hybrid](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grotesque+Hybrid). He flashed back his Charge only to see it Enveloped. Raymond hit for one more and again sat on his mana. Tsang pulled [Swelter](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swelter), and decided to give it a go, threatening to finish the Nullmage Advocate with Lava Dart. Raymond decided it was worth a [Fervent Denial](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fervent+Denial).
 

@@ -37,7 +37,7 @@ archive_source:
   sha256: 93b3afabfda2abe50eb1252f34419ae8a49f28ef1c61924e512ef13dc949aaeb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/991.jpg)*Head Judge Mike Donais*
+![](https://i.ormos.uk/b9/c0/b9c0491cfb53c922e828479171fe169bf0dbf8745c5f2754063b3685a370d073.jpg)*Head Judge Mike Donais*
 *   Mike Donais Level 4
 *   Jason Ness Level 3
 *   Chris Page Level 3

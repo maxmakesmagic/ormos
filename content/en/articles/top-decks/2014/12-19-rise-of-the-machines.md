@@ -179,7 +179,7 @@ Even the way the mana base is constructed is a thing of beauty:
 
 The remarkable thing about this mana base is how many colorless lands it has and how many of its lands turn into creatures (twelve and ten, respectively). How does Shouta get away with that many colorless lands?
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir%20Signet)](https://web.archive.org/web/20141219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir%20Signet)
+[![](https://i.ormos.uk/f7/ae/f7aeed61cf64568cab40dd78b5f7be5b388ee4070934a8ee8bfd99db03ea52c4.jpg)](https://web.archive.org/web/20141219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir%20Signet)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman%20of%20Dominance)](https://web.archive.org/web/20141219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman%20of%20Dominance)
 
@@ -323,7 +323,7 @@ It was Teruya Kakumae's creature-heavy list that took home the title, even thoug
 
 Any prospective Burn players should note that Burn is not a deck that performs well when it's anticipated. Even with its new toys, it is a deck that is especially vulnerable to dedicated sideboard cards like Leyline of Sanctity and (given its recent success) more of those cards may be in people's sideboards than before. If you give it a few weeks for things to cool off, this might be a better choice, as it seems to be red-hot right now.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20141219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20141219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ensoul%20Artifact)](https://web.archive.org/web/20141219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul%20Artifact)
 

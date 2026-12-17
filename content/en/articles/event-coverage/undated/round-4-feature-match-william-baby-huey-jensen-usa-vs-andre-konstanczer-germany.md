@@ -40,7 +40,7 @@ render_recovery: []
 ---
 *by Jamielynn* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/940.jpg)
+![](https://i.ormos.uk/5a/9a/5a9a61eb63f473ef0af130c5f2196a0282c30bf4af6a3ba66fa0b666689a14e6.jpg)
 
 This year's New York Masters Series winner, the cute little Baby Huey was matched up with the boisterous Andre Konstanczer from Germany. Baby Huey was playing Blue/White control with Air Elemental for the kill. The quirky part about his deck is that he has Rebels in his sideboard. 
 
@@ -50,7 +50,7 @@ The outgoing Konstanczer was playing Blue/Black control with Nether Spirits for 
 
 The first play didn't come until around turn nine when Baby Huey cast Fact or Fiction that was Undermined and, in turn, Konstanczer Counterspelled Huey's Counterspell. The following turn, Konstanczer cast Nether Spirit and Huey successfully cast his second Fact or Fiction taking Accumulated Knowledge and Power Sink. Huey tried to cast Fact or Fiction and Konstanczer countered it with Spite/Malice. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/941.jpg)
+![](https://i.ormos.uk/97/cd/97cd0470e3737e3ef51b46dbbdf83db5d59f10cde7e81da7a33041ea0b29fd1a.jpg)
 
 Baby Huey cast Wrath of God and paid the mana cost on Konstanczer's Power Sink. Next turn, Konstanczer returned Nether Spirit to play and cast Lobotomy taking all four of Baby Huey's Absorbs. He kept attacking and Baby Huey cast Wrath of God for the second time. 
 
@@ -60,7 +60,7 @@ Baby Huey then shut down the Nether Spirit with only five life left, casting Air
 
 Konstanczer started out quick with a third turn Nether Spirit and a fourth turn Millstone and Rootwater Thief. Baby Huey then played a Ramosian Sergeant. Konstanczer threw a land at it with Rath's Edge's ability and continued attacking. Huey followed up with another Sergeant and an Air Elemental. Konstanczer cast Spite/Malice on the Air Elemental and attacked. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/942.jpg)
+![](https://i.ormos.uk/d7/79/d7795a11aa00cb96838f203c6e217c0325a024f1f3b4bb78a4d63a2e90c4f015.jpg)
 
 Konstanczer continued attacking as Huey searched for Defiant Falcon. Konstanczer threw another land, at the Defiant Falcon this time and continued attacking. Huey then searched for another Ramosian Sergeant and, following the pattern, it was killed with Rath's Edge. Huey continued his search and retrieved Fresh Volunteers to block the attacking Nether Spirit. Huey then searched yet again for a Defiant Falcon. Konstanczer then asked, "Where'd the Rebel deck come from?" I'm sure he was kicking himself for sideboarding out Tsabo's Decree. But honestly, what other Blue/White deck sideboards in Rebels? Huey went on to search for Lin Sivvi, another Defiant Falcon and Ramosian Sky Marshal. 
 

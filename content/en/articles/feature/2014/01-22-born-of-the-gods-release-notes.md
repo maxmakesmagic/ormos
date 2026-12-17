@@ -107,7 +107,7 @@ Go to [Wizards.com/Locator](https://web.archive.org/web/20140122000000/http://lo
 
 Some monsters demand respect from the denizens of Theros under the threat of terrible consequences. Tribute is a new keyword found on creatures that gives opponents an unfortunate choice: have the creature grow in size, or allow a powerful enters-the-battlefield ability to trigger. 
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/rbbz7yWWeP_EN.jpg)Nessian Demolok  
+> ![](https://i.ormos.uk/1b/a7/1ba779c6d24862dfce259883b5524b5a2492e675f967dee5d2d900783e8d4e22.jpg)Nessian Demolok  
 > ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature — Beast  
 >  3/3  
@@ -140,7 +140,7 @@ The official rules for tribute are as follows:
 
 With creations of the divine, the epic deeds of mortals, and terrifying monsters all around, inspiration is everywhere on Theros. Inspired is an ability word that appears in italics at the beginning of abilities that trigger whenever the creature with the inspired ability becomes untapped. (An ability word has no rules meaning.) 
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/dYYaz1GoSS_EN.jpg)Aerie Worshippers  
+> ![](https://i.ormos.uk/1e/3e/1e3e4438be8a2d30d15ddf78de5d6590d5e7a5e06ba7c47985aa1cc8e4165d8d.jpg)Aerie Worshippers  
 > ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Human Cleric  
 >  2/4  
@@ -163,7 +163,7 @@ With creations of the divine, the epic deeds of mortals, and terrifying monsters
 
 The five Gods that appear in the *Born of the Gods* set each have an ability that refers to your devotion to two colors. 
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/lEBamA6i4h_EN.jpg)Xenagos, God of Revels  
+> ![](https://i.ormos.uk/65/17/65177dec5cad904f5d7e6cec3eb70dc849652e4d3d11907edbae44c7bb585b61.jpg)Xenagos, God of Revels  
 > ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
 >  Legendary Enchantment Creature — God  
 >  6/5  
@@ -184,7 +184,7 @@ The five Gods that appear in the *Born of the Gods* set each have an ability tha
 
 The *Born of the Gods* set includes a cycle of creatures that grant your creatures a keyword while making sure your opponents' creatures can't have that same keyword. 
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/Z2zVHU0rFN_EN.jpg)Archetype of Courage  
+> ![](https://i.ormos.uk/aa/d0/aad07f583e0070c994077bbb68f18f382902bbbaeab86c8e6969cafd691b4aaf.jpg)Archetype of Courage  
 > ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Enchantment Creature — Human Soldier  
 >  2/2  
@@ -232,7 +232,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 
 CARD-SPECIFIC NOTES
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/D0KetvXtwE_EN.jpg)Acolyte's Reward  
+> ![](https://i.ormos.uk/6b/f8/6bf88c241aa946694f02830552cff5d75739e1940c43ae018cd70e76cceb14ba.jpg)Acolyte's Reward  
 > ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
 >  Prevent the next X damage that would be dealt to target creature this turn, where X is your devotion to white. If damage is prevented this way, Acolyte's Reward deals that much damage to target creature or player. *(Each ![White mana](/assets/mana/white.svg) in the mana costs of permanents you control counts toward your devotion to white.)*
@@ -256,7 +256,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/qnQSAvXcvN_EN.jpg)Akroan Conscriptor  
+> ![](https://i.ormos.uk/14/4f/144f9a3b65b19586c026030e50992f2baad976116cb9eafe9a8c9fac895cafe6.jpg)Akroan Conscriptor  
 > ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Human Shaman  
 >  3/2  
@@ -274,7 +274,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/P7LAZTWBkl_EN.jpg)Arbiter of the Ideal  
+> ![](https://i.ormos.uk/cb/92/cb92942a95e6a3205131991107b100755fcb30a898b714d87e8f4bdcf2f0d7f3.jpg)Arbiter of the Ideal  
 > ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Sphinx  
 >  4/5  
@@ -292,7 +292,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/MAFlFdNsPU_EN.jpg)Aspect of Hydra  
+> ![](https://i.ormos.uk/2a/50/2a50cbbb555973f2a2db002dba36f94d31a35c0ab8ef1e96684f09f1bfeed2a0.jpg)Aspect of Hydra  
 > ![Green mana](/assets/mana/green.svg)  
 >  Instant  
 >  Target creature gets +X/+X until end of turn, where X is your devotion to green. *(Each ![Green mana](/assets/mana/green.svg) in the mana costs of permanents you control counts toward your devotion to green.)*
@@ -307,7 +307,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/HHE9ZZ8ypL_EN.jpg)Astral Cornucopia  
+> ![](https://i.ormos.uk/18/73/18730e19739e16c8f246f6fed16baa659e53721c9b8ac2aa78510790ec255a9c.jpg)Astral Cornucopia  
 > ![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg)  
 >  Artifact  
 >  Astral Cornucopia enters the battlefield with X charge counters on it.  
@@ -324,7 +324,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/D9ZaGtJnL8_EN.jpg)Bile Blight  
+> ![](https://i.ormos.uk/b5/06/b5069ba6d722976e84cb0dcf17da918583f42bb2dfc1cfa5e23a80aab790fb91.jpg)Bile Blight  
 > ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Instant  
 >  Target creature and all other creatures with the same name as that creature get -3/-3 until end of turn.
@@ -341,7 +341,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/1e1KecAZSu_EN.jpg)Black Oak of Odunos  
+> ![](https://i.ormos.uk/a5/35/a5355d75c0a131cd1b481f0f0e8ec5bf946a5ea30ccf837e485388b7c426a4bf.jpg)Black Oak of Odunos  
 > ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Zombie Treefolk  
 >  0/5  
@@ -358,7 +358,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/i4NkDCksvL_EN.jpg)Brimaz, King of Oreskos  
+> ![](https://i.ormos.uk/0e/6e/0e6e828e85e5abf3578fe48a7cd977671381312f5696c57616089c788bc8b4c4.jpg)Brimaz, King of Oreskos  
 > ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Legendary Creature — Cat Soldier  
 >  3/4  
@@ -378,7 +378,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/8nRIb8xmVD_EN.jpg)Champion of Stray Souls  
+> ![](https://i.ormos.uk/67/16/6716912f7f393cb5de3d0c48b27fc927de2f0afc632df10ec5aaf4c651c97029.jpg)Champion of Stray Souls  
 > ![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Skeleton Warrior  
 >  4/4  
@@ -396,7 +396,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/mxuTuLyOIU_EN.jpg)Courser of Kruphix  
+> ![](https://i.ormos.uk/8e/5b/8e5be8f988fc9b4b912f89544344b01883fb295c4a7c0c9847c653233808d353.jpg)Courser of Kruphix  
 > ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
 >  Enchantment Creature — Centaur  
 >  2/4  
@@ -417,7 +417,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/xbPAjZPA7P_EN.jpg)Crypsis  
+> ![](https://i.ormos.uk/5c/15/5c152f2f3c050535fb79a7929741b39ba6e668572d18fad800be760e5453c2aa.jpg)Crypsis  
 > ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Target creature you control gains protection from creatures your opponents control until end of turn. Untap it.
@@ -433,7 +433,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/uJs79vxhT4_EN.jpg)Culling Mark  
+> ![](https://i.ormos.uk/1e/9b/1e9b813a957fcc3852986f873d9f105f2527a7e7593613b6a0e110c7f763c938.jpg)Culling Mark  
 > ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
 >  Sorcery  
 >  Target creature blocks this turn if able.
@@ -450,7 +450,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/tODyHDABmO_EN.jpg)Dawn to Dusk  
+> ![](https://i.ormos.uk/f3/16/f31671576d5676e5906e9aa877c831ec21ae32680bbfa2a9a9e27276dd8d17b3.jpg)Dawn to Dusk  
 > ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Sorcery  
 >  Choose one or both — Return target enchantment card from your graveyard to your hand; and/or destroy target enchantment.
@@ -466,7 +466,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/gtMyp0soSV_EN.jpg)Drown in Sorrow  
+> ![](https://i.ormos.uk/1b/a8/1ba87833b4064928a23e01f48aa2fff9478b6d50fb490d9cbbd4094c4be451b9.jpg)Drown in Sorrow  
 > ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  All creatures get -2/-2 until end of turn. Scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
@@ -499,7 +499,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/22FOAgZ8mm_EN.jpg)Ephara, God of the Polis  
+> ![](https://i.ormos.uk/18/94/189472d4bff52b6602ba1e57f50a544db242e3250eafdd83851a364c03688b50.jpg)Ephara, God of the Polis  
 > ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Legendary Enchantment Creature — God  
 >  6/5  
@@ -538,7 +538,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/4TIOn3XtQW_EN.jpg)Everflame Eidolon  
+> ![](https://i.ormos.uk/e1/1d/e11da84c2cc009bd8e21594ce4a8a96b3a5f9ccb019707282ddd51c4e586dc98.jpg)Everflame Eidolon  
 > ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
 >  Enchantment Creature — Spirit  
 >  1/1  
@@ -556,7 +556,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/xbNjecKm8C_EN.jpg)Eye Gouge  
+> ![](https://i.ormos.uk/eb/46/eb4696cd0c61e1e8f0360b5d277680c11d48b85169db828c31fab1cf2f7d81e3.jpg)Eye Gouge  
 > ![Black mana](/assets/mana/black.svg)  
 >  Instant  
 >  Target creature gets -1/-1 until end of turn. If it's a Cyclops, destroy it.
@@ -571,7 +571,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/e9auDx5x7J_EN.jpg)Fall of the Hammer  
+> ![](https://i.ormos.uk/23/59/23592518a1dcf97b12192b803c26bb0c0f1e0ab55a4c6c22f173ecdc9f6314eb.jpg)Fall of the Hammer  
 > ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
 >  Instant  
 >  Target creature you control deals damage equal to its power to another target creature.
@@ -587,7 +587,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/rTGdLiukac_EN.jpg)Fated Infatuation  
+> ![](https://i.ormos.uk/95/cd/95cd89904526688330a05a24c42ed0743069f5493ea182090cb889a9c0e2cf16.jpg)Fated Infatuation  
 > ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Put a token onto the battlefield that's a copy of target creature you control. If it's your turn, scry 2. *(Look at the top two cards of your library, then put any number of them on the bottom of your library and the rest on top in any order.)*
@@ -606,7 +606,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/Ysk1TPQpA6_EN.jpg)Fated Return  
+> ![](https://i.ormos.uk/6f/a2/6fa2899c229365cdd1cb9d378808b4520456289e48dfe1c6123b667109466a46.jpg)Fated Return  
 > ![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Instant  
 >  Put target creature card from a graveyard onto the battlefield under your control. It gains indestructible. If it's your turn, scry 2. *(Look at the top two cards of your library, then put any number of them on the bottom of your library and the rest on top in any order.)*
@@ -622,7 +622,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/5g9zYiIepx_EN.jpg)Fearsome Temper  
+> ![](https://i.ormos.uk/6b/ee/6bee1cdbc852e13a8fe7665e67c8398179cd734e08440fc69f15898989f923b2.jpg)Fearsome Temper  
 > ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
 >  Enchantment — Aura  
 >  Enchant creature  
@@ -639,7 +639,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/2Sin5OMLEz_EN.jpg)Felhide Brawler  
+> ![](https://i.ormos.uk/05/6b/056b949e2415cc5fb4d9857f241c81e7d039bc0e5e0cb2e97b71cbbdd3f4e468.jpg)Felhide Brawler  
 > ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Minotaur  
 >  2/2  
@@ -655,7 +655,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/YE2fRYjttn_EN.jpg)Felhide Spiritbinder  
+> ![](https://i.ormos.uk/90/78/9078dee0980c696fbcddbecbcf121068b0a5d9c1b74cdd1af5797d27f5405e79.jpg)Felhide Spiritbinder  
 > ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Minotaur Shaman  
 >  3/4  
@@ -676,7 +676,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/RmdYJb9vSG_EN.jpg)Floodtide Serpent  
+> ![](https://i.ormos.uk/bc/d0/bcd0d324e5a93c410a401e5ae4b93d4a7eab831168b060f2e90b62c32d6b8c2e.jpg)Floodtide Serpent  
 > ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Serpent  
 >  4/4  
@@ -692,7 +692,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/MsDuuvPu85_EN.jpg)Forgestoker Dragon  
+> ![](https://i.ormos.uk/83/12/83127d4194c5eecb21ec1db511d1d57a17372be97c0dcd6404626c7320c362e5.jpg)Forgestoker Dragon  
 > ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Dragon  
 >  5/4  
@@ -710,7 +710,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/vDfoa3Y3AS_EN.jpg)Gild  
+> ![](https://i.ormos.uk/a9/a8/a9a8659ab689d6cee7659dfab8617bf31b230d7b382f3f417a39b481b60791e9.jpg)Gild  
 > ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  Exile target creature. Put a colorless artifact token named Gold onto the battlefield. It has "Sacrifice this artifact: Add one mana of any color to your mana pool."
@@ -726,7 +726,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/gh0vKfwyvI_EN.jpg)Glimpse the Sun God  
+> ![](https://i.ormos.uk/38/24/38242bd316e9fdcf861c43d40c044c46487578055bfd6dd7ac6f4656d79c933a.jpg)Glimpse the Sun God  
 > ![X generic mana](/assets/mana/x.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
 >  Tap X target creatures. Scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
@@ -741,7 +741,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/pziPS2jUgz_EN.jpg)Graverobber Spider  
+> ![](https://i.ormos.uk/a8/31/a831c98118c54744bd9d125562734326194c49971f9b6d49cccdbb2a016c835e.jpg)Graverobber Spider  
 > ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature — Spider  
 >  2/4  
@@ -758,7 +758,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/Ai83Ucc9o8_EN.jpg)Herald of Torment  
+> ![](https://i.ormos.uk/1d/09/1d09d189286ee14adfcbd7c209d81ed9448f27fea4a3dff192c4b8ac748b1192.jpg)Herald of Torment  
 > ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Enchantment Creature — Demon  
 >  3/3  
@@ -777,7 +777,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/nV1WCd9gFZ_EN.jpg)Hero of Iroas  
+> ![](https://i.ormos.uk/ef/8c/ef8c82f4a8bed0bbdb43ff54faa73ac8fa75067b277f80849aa34e1e6d468a2b.jpg)Hero of Iroas  
 > ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
 >  Creature — Human Soldier  
 >  2/2  
@@ -794,7 +794,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/bCVoeX47D8_EN.jpg)Hero of Leina Tower  
+> ![](https://i.ormos.uk/f1/9b/f19b0102daf985adaed818507b64d6f6942bc7048bd4b2ade8417782502a11ac.jpg)Hero of Leina Tower  
 > ![Green mana](/assets/mana/green.svg)  
 >  Creature — Human Warrior  
 >  1/1  
@@ -810,7 +810,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/rdVDFIGwgs_EN.jpg)Heroes' Podium  
+> ![](https://i.ormos.uk/bd/05/bd05f11e8f0e658afa7a09dc76aee842daf7f6705c6c9b274d330619ee7fcf7d.jpg)Heroes' Podium  
 > ![5 generic mana](/assets/mana/colorless5.svg)  
 >  Legendary Artifact  
 >  Each legendary creature you control gets +1/+1 for each other legendary creature you control.  
@@ -827,7 +827,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/VBUWud1w3m_EN.jpg)Impetuous Sunchaser  
+> ![](https://i.ormos.uk/7d/8f/7d8f8378f655a007dc557c1a21c0a32b31923b2ede910aa19d0df607266b6a58.jpg)Impetuous Sunchaser  
 > ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Human Soldier  
 >  1/1  
@@ -845,7 +845,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/tDdYNh3WHQ_EN.jpg)Karametra, God of Harvests  
+> ![](https://i.ormos.uk/34/ac/34ac8dd71c4566688392f0fd70759cd0919189455fdc821fbd9d3673cd565669.jpg)Karametra, God of Harvests  
 > ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
 >  Legendary Enchantment Creature — God  
 >  6/7  
@@ -864,7 +864,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/mp4Hig7bV3_EN.jpg)Kiora, the Crashing Wave  
+> ![](https://i.ormos.uk/bd/f7/bdf7ed89c280e81c06c980950dbd456a4462cfbbe565a7f7ef6446c25addc216.jpg)Kiora, the Crashing Wave  
 > ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Planeswalker — Kiora  
 >  2  
@@ -886,7 +886,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/5jk8XQ7SRb_EN.jpg)Kraken of the Straits  
+> ![](https://i.ormos.uk/f3/0f/f30fc6ab3a83b7bd7b2f9e01f0fcc03626100ce0e8c69c4b44100590d8747281.jpg)Kraken of the Straits  
 > ![5 generic mana](/assets/mana/colorless5.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Kraken  
 >  6/6  
@@ -902,7 +902,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/duNNpMGWyL_EN.jpg)Loyal Pegasus  
+> ![](https://i.ormos.uk/6a/bd/6abd7af108a7cc375ce427e75ba722998b95eb5fcda4f6fca50a2620797af803.jpg)Loyal Pegasus  
 > ![White mana](/assets/mana/white.svg)  
 >  Creature — Pegasus  
 >  2/1  
@@ -922,7 +922,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/8vTAGZkqQ9_EN.jpg)Marshmist Titan  
+> ![](https://i.ormos.uk/1b/f1/1bf180896a604e91b2de3a270c041fca052d69940dfbec0055d0cf4d3d5506eb.jpg)Marshmist Titan  
 > ![6 generic mana](/assets/mana/colorless6.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Giant  
 >  4/5  
@@ -939,7 +939,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/LHp3S8v2tO_EN.jpg)Mindreaver  
+> ![](https://i.ormos.uk/8a/96/8a96693506d987163941d64e2f803e7deed05c6a0ee14eb1e35b586cea28ae74.jpg)Mindreaver  
 > ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Human Wizard  
 >  2/1  
@@ -957,7 +957,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/Rt7wmcmKCJ_EN.jpg)Mogis, God of Slaughter  
+> ![](https://i.ormos.uk/6b/f7/6bf7e92d552013320bcf91d6f7ef99145da5de22ed41b40141b4cc92a2c38a90.jpg)Mogis, God of Slaughter  
 > ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)  
 >  Legendary Enchantment Creature — God  
 >  7/5  
@@ -975,7 +975,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/b7IlE0n4Ll_EN.jpg)Oracle of Bones  
+> ![](https://i.ormos.uk/40/c0/40c0b32434adb3fee9527f90ed2c6113c299de4627a40675473a8069a4c4823f.jpg)Oracle of Bones  
 > ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Minotaur Shaman  
 >  3/1  
@@ -996,7 +996,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/wXHJZFYuK6_EN.jpg)Pain Seer  
+> ![](https://i.ormos.uk/53/ad/53ad43d1ec797c353e34d198f7ed2cfd6b46892d03fe127404e76e96a3a8d839.jpg)Pain Seer  
 > ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Human Wizard  
 >  2/2  
@@ -1014,7 +1014,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/pCVvIZTsDZ_EN.jpg)Peregrination  
+> ![](https://i.ormos.uk/f5/9b/f59b5509dfb3b838ec17246bf2a8458c1ec987f0c51dced5ad1505f6384a0603.jpg)Peregrination  
 > ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
 >  Sorcery  
 >  Search your library for up to two basic land cards, reveal those cards, and put one onto the battlefield tapped and the other into your hand. Shuffle your library, then scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
@@ -1029,7 +1029,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/QI9zl86WxJ_EN.jpg)Perplexing Chimera  
+> ![](https://i.ormos.uk/28/ad/28ad277558ef3dfdd3ec689fa22779aefe7d7aa506ed9d1bee54f1fe77554709.jpg)Perplexing Chimera  
 > ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Enchantment Creature — Chimera  
 >  3/3  
@@ -1053,7 +1053,7 @@ CARD-SPECIFIC NOTES
 
   
 
-> ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/q1ep2CNflh_EN.jpg)Phenax, God of Deception  
+> ![](https://i.ormos.uk/73/42/73423bbe853c4513201940fba92a9a59e9c55d83dc5b043018aab139065dd1d1.jpg)Phenax, God of Deception  
 > ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
 >  Legendary Enchantment Creature — God  
 >  4/7  

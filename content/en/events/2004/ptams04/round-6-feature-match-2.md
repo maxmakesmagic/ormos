@@ -89,7 +89,7 @@ render_recovery:
   - Electrostatic Bolt
   occurrences: 57
 ---
-![Cunningham vs Parker](https://www.wizards.com/sideboard/images/ptams04/fm11_1.jpg "Cunningham vs Parker") Both players are up against the wall this round- a loss will knock them out of contention for day two. Jeff Cunningham was so focused that he refused to perform one of his trademark Action Poses.
+![Cunningham vs Parker](https://i.ormos.uk/42/63/42630258473b5e7e30611c33b92bf351058734dbc5de447d29c95ac7e983a0b6.jpg "Cunningham vs Parker") Both players are up against the wall this round- a loss will knock them out of contention for day two. Jeff Cunningham was so focused that he refused to perform one of his trademark Action Poses.
 
 ### Game 1
 
@@ -105,7 +105,7 @@ Cunningham 0 - Parker 1
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm11_2.jpg)
+![](https://i.ormos.uk/09/f7/09f7a6de796039e00e53abbe8f4a21cae6dc2d790e957bbf7e05899784b86165.jpg)
 
 Parker played a first turn Spellbomb and a second turn Myr, while Cunningham played a Granite Shard. Spikeshot Goblin gave Parker his own "Tim", and Cunningham summoned Hematite Golem. Parker played Neurok Spy, and a second Myr. The Golem attacked for a point of damage, and Granite Shard shot down a Myr. Wizard Replica added to Cunningham's side, and Glimmervoid was left untapped. Parker played Banshee's Blade, and put it on the Spy to get a very fast clock going. Cunningham attacked back for four, and used Detonate to get rid of the Blade. The Spy and Spikeshot attacked for three, and Parker played Cobalt Golem. The race continued as Cunningham's Golem dealt three damage. A 6/1 Nim Shrieker was blocked by Cobalt Golem, and Spikeshot Goblin blocked Hematite Golem. The Goblin shot the Shrieker, and sure enough, Cunningham had the Scale that Parker had been playing around. The Shrieker still died, but Cunningham played another one right away. A turn later, Parker conceded.
 
@@ -113,7 +113,7 @@ Cunningham 1 - Parker 1
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm11_3.jpg)
+![](https://i.ormos.uk/99/01/9901fd4fc4ff4bcbdb044a304a7cef925c1fd7be77ef024b64f34bf2e75d8b3b.jpg)
 
 Viridian Longbow, Neurok Familiar and Spikeshot Goblin all helped Parker make the most use of his mana for the first few turns of the game, and Cunningham played Fractured Loyalty on the Spikeshot. Parker put the Longbow on the Familiar, and ended his turn. Cunningham only played a Myr and missed his third land drop, so Parker shot it down and pinged him for one. He found a third land but still had no play, and Parker played Pyrite Spellbomb along with Somber Hoverguard. A Scale let Cunningham take control of the Spikeshot, but it came back to Parker's side after being shot by the Longbow. Vulshok Berserker came out and attacked along with the Hoverguard for six. Cunningham didn't have much defense going, and just played Hematite Golem. When Parker killed it with Electrostatic Bolt, he conceded.
 

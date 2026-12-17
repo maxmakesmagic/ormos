@@ -44,7 +44,7 @@ archive_source:
   sha256: 45374433bdc1e51e7a117fc65e7e325ab85b96391192e6c5f1c679d3b229dac3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a981.jpg)*Hugo Silva*
+![](https://i.ormos.uk/c2/ff/c2ff0dbd0831e639002dc0618c36e975f798a69e4d796490ee053587a4fc8aed.jpg)*Hugo Silva*
 
 Yes, a feature match on the first round. To celebrate the hundredth Grand Prix we decided to feature table 100 every round. This round we decided to follow the first "table 100" special.
 
@@ -80,7 +80,7 @@ Hugo 1-1 Juan
 
 This time the Pup showed up right away but was as quickly matched by a Wild Mongrel. The Spanish used a Land Grant - revealing two Calls, Boa, Incinerate and a Fanatic - to get a Taiga and seemed a bit surprised when Silva let the green dog die under the Incinerate.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a982.jpg)*Juan Carlos Diaz*
+![](https://i.ormos.uk/04/84/0484b45d5179b19215624b1e682986c80181e995e7db37924ecd32b9fbfac159.jpg)*Juan Carlos Diaz*
 
 The move looked especially strange since the Portuguese had just Gushed and was forced to discard on the next turn. The Pup attacked again before Silva played a second Mongrel. If the Pup couldn't attack Diaz had another creature to mess up the math: River Boa.
 

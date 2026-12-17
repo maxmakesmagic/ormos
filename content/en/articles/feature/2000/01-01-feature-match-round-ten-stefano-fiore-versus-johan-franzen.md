@@ -56,7 +56,7 @@ Stefano Fiore has already been featured in this event, he's playing G-U-R, and J
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/925.jpg)
+![](https://i.ormos.uk/a0/fa/a0faaaad3f225d764c6804ce62b76c8e31c9a066e26700cebea74900329eadc3.jpg)
 
 Playing first, Stefano kept a dubious hand with no green mana, only a [Shivan Reef](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef) and an Island, and the gamble didn't pay off as he hadn't drawn another land by turn three and had to miss a land drop.
 
@@ -74,7 +74,7 @@ Johan Franzen 1 - Stefano Fiore 0
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/924.jpg)
+![](https://i.ormos.uk/61/7b/617be7d0228c983fe5cdee8a63f9b4355749b4c6455538b1b6e237d9e2d9fdf1.jpg)
 
 This time Stefano did have green mana, allowing him to bring out [Blurred Mongoose](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blurred+Mongoose) on his second turn, and Johan played a [Meddling Mage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) preventing [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) from being cast.
 

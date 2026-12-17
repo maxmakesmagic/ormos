@@ -159,7 +159,7 @@ The humor, key to the set, does not translate well to other languages.
 
 ### Will *Unhinged* be released on *Magic Online*?
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr118_picMain_en.jpg)
+![](https://i.ormos.uk/b4/c4/b4c4c78b14f5134d1153fa9890ef3b716c437a6bc2c8d293033a9ca5b27abe21.jpg)
 
 No. Let's just say many of the mechanics will not work in an online game. ("I'm attacking. Are you wearing denim?")
 
@@ -181,7 +181,7 @@ No. Come on, the set doesn’t come out for seven months. (Although the [April 1
 
 ### Will there be more chickens?
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr118_pic1_en.jpg)No comment.
+![](https://i.ormos.uk/8e/5e/8e5ed36c3fae73374bdc994d2cac2999d751a1b8acd496bd2e84d6ee3f84c2ef.jpg)No comment.
 
 ### Will there be another card that’s two cards big?
 

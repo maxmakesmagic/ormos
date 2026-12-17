@@ -44,7 +44,7 @@ archive_source:
   sha256: 8a0156973a0e1ed87bf7f5663cf75a03d3431ce157068fc68767b6b8183edf39
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/941.jpg)*Ryan Fuller vs. Dave Humpherys*
+![](https://i.ormos.uk/f6/84/f68430da25e418261304b9e0db1ea871951c1d77f4d8f0d970d03f061153525f.jpg)*Ryan Fuller vs. Dave Humpherys*
 
 Both of these players were using the Blue-White-Black Go-Mar deck, but Dave would be the first to admit that his version was slightly unusual. For example he was running only two Fact or Fictions, and had no two-mana creatures in his main deck.
 
@@ -56,7 +56,7 @@ Dave finally drew a Coastal Tower, but it was much too late as Ryan had an Absor
 
 Ryan Fuller 1 - Dave Humpherys 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/943.jpg)*Dave Humpherys*
+![](https://i.ormos.uk/a7/30/a730924d5f8e0087e8ac2685159c7fba48660000e6d2f2fdccca12135877cc01.jpg)*Dave Humpherys*
 
 Ryan brought in Disrupts and Gainsays for the second game. Dave did not have Disrupts, but did bring his own Gainsays, and his Lobotomy. Interestingly he chose to leave his two Fact or Fictions and his .Yawgmoth's Agenda in his sideboard.
 
@@ -64,7 +64,7 @@ Dave once again stalled on two land, and once again Ryan's hand was land heavy. 
 
 The first spell of the game was a Fact or Fiction by Fuller, who had seven lands in play. It was a pretty good Fact, and Dave thought for a long time before giving Ryan the choice between Opt, and Lobotomy, or Island, Dromar's Charm, and Gainsay. Now it was the Canadian's turn to think for a long time and eventually took the larger pile.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/942.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/0e/a1/0ea13c06932ede270a0c2a376747a0669658da2bb47b2c4758541cdf6b5d95f0.jpg)*Ryan Fuller*
 
 Fuller summoned a Meddling Mage, and used Dromar's Charm when Dave tried to Prohibit. Dave had a Gainsay as well, though, and the Mage didn't make it into play. Next turn Ryan tried a slightly more impressive threat - forcing through a Lobotomy. This showed that Dave had two Excludes, a Dromar's Charm, Absorb, and Dromar, the Banisher himself. "I wish I could look through your deck before deciding what to pick," joked Ryan, and Dave agreed that would certainly make it a better card.
 

@@ -55,7 +55,7 @@ render_recovery:
  Murray Evans (Counter-Rebels) vs. Matt Vienneau (Crosis-Go)  
  Michael Gurney (Probe-Go) vs. Jason Simard (Crosis-Go)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/895.jpg)*Murray Evans vs. Matt Vienneau*
+![](https://i.ormos.uk/15/81/15818f4d765259121f1a4fd2446652411cff8c949c110904962054eb2420b4fe.jpg)*Murray Evans vs. Matt Vienneau*
 
 In the first round of Day Two, a wide variety of decks were being played by the top players from Canada. Tsang and Boileau both chose mono-blue to begin their 6-0 day, following in the footsteps of the most successful decks from the Canadian Open. Down at 4-2, both Matt Vienneau and Jason Simard chose to slightly different versions of Crosis-Go (based off of the Amateur Championship deck from Origins), while Murray "the Mauler" Evans came in with the most popular deck type of the tournament, Counter-Rebels, also played by this rounds other feature, Gary Wise versus Gab Tsang. Michael Gurney was this feature matches sole representative with Probe-Go, which was otherwise well represented as a deck at this tournament.
 
@@ -65,7 +65,7 @@ Meanwhile, in the matchup between Murray Evans and Matt Vienneau, Evans had brou
 
 Soon, Evans' side of the table would look as blank as Simard's in the other match. While Evans had enough damage on the table to kill Vienneau on the next turn, he lacked any counterspells. With only 6 mana, Vienneau could only hope that his Tsabo's Decree would resolve, and looked quite surprised when it did. Tapped out, Vienneau had a mitful of counterspells, but was wide open to any threats that Evans might topdeck on the next turn. Evans drew another land, and on Vienneau's turn, he untapped with heavy countermagic online.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/894.jpg)*Terry Tsang vs. Louis Boileau*
+![](https://i.ormos.uk/25/4d/254d335e54914ba2f4c0869642a795ed036c55fbdc238f7cf9836591eed36e27.jpg)*Terry Tsang vs. Louis Boileau*
 
 As the counterwar over Tsabo's Degree progressed, another war happened between Gurney and Simard. Simard had achieved 12 mana, and had 3 Urza's Rages in his hand. However, Gurney was high at 23 life, and had a pair of Absorb and a Dromar's Charm in hand, with a Nether Spirit in play bringing Simard down quickly. Still worried about potentially losing to Urza's Rage, Gurney Vindicated Simard's land in two consecutive turns, and was able to keep Simard from Raging him out, while the Nether Spirit finished his opponent. Vienneau, in his match, was making similar short work out of Evans.
 
@@ -75,7 +75,7 @@ Vienneau and Evans next game started out with a tumultuous beginning. Evans drop
 
 Gurney and Simard's second game continued the posturing that started in the first game. With numerous counterwars over Fact or Fictions and Probes, eventually Gurney was able to push out a Millstone, only to have it Recoiled. Over the next turns, both players were able to get out Nether Spirits, with Gurney having one to Simard's two. Simard had one other advantage: Keldon Necropolis. The uncounterable damage started taking its toll on Gurney, as he tried to push the Millstone back onto the table, getting it to resolve once again, only to have it Recoiled.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/893.jpg)*Michael Gurney vs. Jason Simard*
+![](https://i.ormos.uk/f0/62/f062ae2bf18c51972ba9f09d8b2dff3ff01f1ad578be42233ab873bd020260ef.jpg)*Michael Gurney vs. Jason Simard*
 
 In Vienneau's match, he soon found himself falling to Lightbringer, and with less than 20 minutes left, Vienneau conceded to move onto the next match. Tsang and Boileau, on the other hand, were rapidly nearing the conclusion of their match. Tsang had out a Troublesome Spirit and several other fliers, while Boileau was struggling to maintain control with a Temporal Adept. Tsang's dominance of the table was pretty secure, but he received a third warning for the match, forgetting to tap his lands to the Troublesome Spirit. Head Judge Mike Donais issued Tsang a game loss for the repeated error, giving Boileau the match win.
 

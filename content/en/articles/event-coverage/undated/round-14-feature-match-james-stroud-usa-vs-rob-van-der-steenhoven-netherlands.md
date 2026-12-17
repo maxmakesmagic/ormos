@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Mark Wraith* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/853.jpg)
+![](https://i.ormos.uk/6f/a1/6fa1c597537aa0881c1d48cee3bcf02d2080309ab2b139f92c3065745a052d4d.jpg)
 
 Each of these players needed to win this match to make the Top 8. James Stroud of the United States was on 32 points, and Rob van der Steenhoven of the Netherlands was on 31 points. 
 
@@ -51,7 +51,7 @@ However, the one card that Rob had was ideal, as he enchanted his Glimmering Ang
 
 Two turns later, Stroud had to scoop to the 4/4 Angel. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/854.jpg)
+![](https://i.ormos.uk/ce/08/ce08462c088354e627cd0c2c6f539ecb4f1c3295d2d436a7f8c247c94b574ba4.jpg)
 
 James went first in game two, and once again Rob attempted to go aggressive from the start. Despite his Llanowar Knight being Prohibited, he cast two Benalish Lancers (without kicker), although they only brought James down to 18 before the sturdy Rith's Attendant came into play to block. 
 

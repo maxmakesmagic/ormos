@@ -152,7 +152,7 @@ render_recovery:
 ---
 ### 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/929.jpg"><br><i>Tsuyoshi Fujita</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/62/87/6287aba35de3236cb41959c83ca1aa7c4c6f543d501a0fc0ae200e8d64240b68.jpg"><br><i>Tsuyoshi Fujita</i></td></tr></tbody></table>
 
 今大会は 1 日目がシールドなのだが古豪、強豪が安定して上位に残り Feature Match も好カードが連続することとなった。  
  関西にこの人有りと言われた両雄、実績では藤田の方が若干上だがデッキの出来は黒田の方では 1 段階上かもしれない。
@@ -171,7 +171,7 @@ render_recovery:
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/928.jpg"><br><i>Masahiro Kuroda</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e3/09/e3097aa41c93399e551960deb346fd2cbbb9cd44ba9713bc2b1675effbcfdca7.jpg"><br><i>Masahiro Kuroda</i></td></tr></tbody></table>
 
 Game 1 とはうって変わって序盤から攻めるのは藤田だった。  
  《森林地帯のドルイド/Woodland Druid》《野生の雑種犬/Wild Mongrel》《小枝を歩くもの/Twigwalker》《エイヴンの魚捕り/Aven Fisher》《クローサの射手/Krosan Archer》と立て続けにキャストして黒田を攻める攻める。  

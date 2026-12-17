@@ -929,7 +929,7 @@ Zvi 曰く、「このカードは壊れている」。
 
 その影響は計り知れないものがある。例えば、昨年のグランプリ仙台の場合ではわずか 1 週間前にも関わらず、グランプリラスベガスでの新デッキたちは姿を現した。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds02/525.jpg"><br><i>この 'German Juggernaut'を抜きにしてメタゲームを語ることはできない</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/46/c4/46c41505b2742930238cad4616bfe5948ae4d83e887af5634c2547f2cda1401d.jpg"><br><i>この 'German Juggernaut'を抜きにしてメタゲームを語ることはできない</i></td></tr></tbody></table>
 
 ベスト 8 には残れなかったものの Malka-Death は多くの有名プレイヤーによって選択されたわけだし、昨エクステンデッドシーズンにおける石田格と Wild Zombie の活躍は語る必要もあるまい。
 
@@ -969,7 +969,7 @@ Zvi 曰く、「このカードは壊れている」。
 
 メインから《行き詰まり》を投入するということは大阪時点で最大の敵だった黒コントロールを意識しているわけで、中堅層に多かった黒コントロールを食い荒らすのには悪くない選択だっただろう。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds02/554.jpg"><br><i>怒涛の追い上げを見せた David Humpherys 博士</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/96/d7/96d720d5753575ac5c0278632bfb21114c0bb1b5b1d11dbd19b8bc0442959446.jpg"><br><i>怒涛の追い上げを見せた David Humpherys 博士</i></td></tr></tbody></table>
 
 ただ、 Humpherys は 6-0 できたが、それとは対照的に Zvi はベスト 8 のラインから滑り落ちているわけだし、これとはやや違う構成だが同じスレッショルドの Raphael Levy も脱落していることから、「爆発力はあるものの序盤で押し切れないと他の青緑にサイズ負けしてしまっていた」だろうことは想像に難くない。
 
@@ -1083,7 +1083,7 @@ Quiet Roars というありふれたエンジンをさらに拡張したもの�
 
 まず《ナントゥーコの影/Nantuko Shade》を 3 枚に減らすという大胆な改革。そのスペースに加わったのはもはやワールドスタンダードともいえる《汚れた契約》と《ミラーリ/Mirari》。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds02/642.jpg"><br><i>大阪から黒コンを進化させたオランダ勢</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/88/1f/881f7b7cc00d9758efe28beb40307076023210485be0acdf9029a4fd9238c950.jpg"><br><i>大阪から黒コンを進化させたオランダ勢</i></td></tr></tbody></table>
 
 《汚れた契約》は失敗率の高いこのデッキには向いてなさそうにも思えるが、序盤は《沼/Swamp》以外を選択することはまずないわけだし、十分なマナベースが確立された後はライブラリーの上を掃除するだけで文句の言えたところではない。インスタントの《豊穣/Abundance》のようなものだと思っていいだろう。
 

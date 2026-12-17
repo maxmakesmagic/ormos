@@ -80,7 +80,7 @@ Carlos 1 - 1 Justin
 
 Going into the third game, it was hard to tell if Carlos was affected by Justin's constant banter. The big Brazilian quietly shuffled behind a poker face while Schneider nervously eyed the huge crowd leaning against the Feature Match ropes.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/908.jpg)*Justin Schneider*
+![](https://i.ormos.uk/7e/c1/7ec11ae0d9de9395eddfae1237a7578df4a59a871e4d0e309eddb94f335154e3.jpg)*Justin Schneider*
 
 He was also not happy with his hand but nevertheless he kept it opening with a second turn Quirion Sentinel. Carlos already had a Thunderscape Familiar swinging and used a Quirion Trailblazer to get his fourth different land type. The Familiar was Zapped away as Justin looked for extra threats. He found his trusty Dryad and played an unkicked Pouncing Kavu, setting up a Horned Kavu on his next turn. Meanwhile Romao got a Serpentine Kavu and a Voracious Cobra.
 

@@ -97,7 +97,7 @@ We'll look at some examples of *Magic's* Easter eggs in action, and then I'll wr
 
 ### What's an Easter Egg?
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_379_picmain_en.jpg)
+![](https://i.ormos.uk/cd/cc/cdcca843ab54a6efab84e2ca1a898c6f5cd193c823f1ec7c25fc97e032d4cdcf.jpg)
 
 When I was a philosophy major in college, I was fond of starting every discussion by defining terms. Usually this devolved into a side debate over the semantics of the proposed definition, which in turn devolved into a scrap over the epistemological underpinnings of language, which in turn devolved into a brutal knuckle-bloodying over the reality of the external world and the naiveté of the concept of “efficacy of the senses.” Then cheesecake at a café. Good times. Now I work for a living, and don't have the luxury of answering the threat of a deadline by questioning the metaphysical reality of my boss. But I still like definitions, so hey:
 
@@ -119,7 +119,7 @@ It's kind of the love-child of [Grinning Demon](https://web.archive.org/web/2006
 
 But then you take a closer look at the art.
 
-![](http://media.wizards.com/legacy/magic/images/cardart/tsp/liege_of_the_pit_640.jpg)  
+![](https://i.ormos.uk/9d/33/9d33e8f62c2a7d30a760c40b8fb62b6e69f1169db0859c6fd829ab3532b452ee.jpg)  
 *[Liege of the Pit](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liege+of+the+Pit) art by Jeremy Jarvis*
 
 And you see it, and build decks with it, and beat down your friends and random **Magic* Online* strangers-in-the-night with it, and nothing is out of the ordinary.
@@ -130,7 +130,7 @@ Why?
 
 See, it's because you finally noticed that, dangling from the top of its spread-rib chest cavity are not wrinkled, heart-like organs as you had assumed, but crying baby heads.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_379_pic1_en.jpg)
+![](https://i.ormos.uk/21/c9/21c903fdbce4923d96e0b6a7f2549f0713af2d9fafbf872601e9520464046d4d.jpg)
 
 ### Undocumented feature, no?
 
@@ -140,7 +140,7 @@ See, it's because you finally noticed that, dangling from the top of its spread-
 
 But still, if you spend enough time with the game, and you start to see patterns forming. After waiting to get to seven mana in one game, you get a Rorschach impression of the Flame Wave in your hand and see the image of a deadly skull in the tidal wave of fire.
 
-![](http://media.wizards.com/legacy/magic/images/cardart/9ed/flame_wave_640.jpg)  
+![](https://i.ormos.uk/ff/c9/ffc9e2076c7b1f649d5cf1b42c854ccdf5f1f51ce394633df257ad75b1452861.jpg)  
 *[Flame Wave](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave) art by Donato Giancola*
 
 And then you look even closer and you see a little guy (presumably with protection from red) [hanging ten](https://web.archive.org/web/20061212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/115) in the midst of the wave!
@@ -171,7 +171,7 @@ But perhaps the most secret shot of a titan engine is on…
 
 [Confound](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confound):
 
-![](http://media.wizards.com/legacy/magic/images/cardart/ps/confound_640.jpg)  
+![](https://i.ormos.uk/0d/ce/0dcebc3edf748ce880db9210c997d6709f419805dfbfba27b849a615b96d53d1.jpg)  
 *[Confound](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confound) art by Doug Chaffee*
 
 Check out the pattern of the windows in the scene. It's a shot through the cockpit of a titan suit, with Tevesh Szat inside. Urza built a titan engine for Tevesh Szat, but unsurprisingly, the evil Szat betrayed the other planeswalkers. As [Confound](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confound)'s flavor text points out, Urza was ready for the betrayal.
@@ -182,7 +182,7 @@ There's more to the titan engine story.
 
 The design of the titan engines' cockpit window structure strongly resembles the [Thran symbol](https://web.archive.org/web/20061212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/485). Urza was heavily influenced by the designs of that ancient race of artificers, and so the design of the titan suits reflected the symbol, which you can see on cards like [Thran War Machine](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thran+War+Machine):
 
-![](http://media.wizards.com/legacy/magic/images/cardart/ul/thran_war_machine_640.jpg)  
+![](https://i.ormos.uk/04/ef/04ef82071d6d5fc0ed8a712ebad2a6c5eb1e2680794cdad24b69e74fb43d3227.jpg)  
 *[Thran War Machine](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thran+War+Machine) art by Pete Venters*
 
 ### Scrambled Easter Eggs
@@ -193,7 +193,7 @@ The design of the titan engines' cockpit window structure strongly resembles the
 
 “Onulets” is an anagram of the life-gaining artifact [Soul Net](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Net), as seen on the *Antiquities* artifact creature [Onulet](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Onulet). Then, years later, a life-gaining artifact creature in *Fifth Dawn* was named [Anodet Lurker](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anodet+Lurker), an anagram of “Darker Onulet.”
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_379_pic2_en.jpg)
+![](https://i.ormos.uk/9e/14/9e145692e11a5623fedc673cf92756121259629b2e0fc1d801ebd3a44109722f.jpg)
 
 *Ice Age's* [Elkin Bottle](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elkin+Bottle) and *Weatherlight's* [Bösium Strip](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=B%C3%B6sium+Strip) brought some higher math into *Magic* via the anagram. The Klein Bottle and Möbius Strip are mathematical concepts that demonstrate principles of [single-surface topology](https://web.archive.org/web/20061212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/62). That's what you get when your game's creator was a Ph.D. in combinatorial mathematics.
 
@@ -203,7 +203,7 @@ Still, anagrams crop up from time to time. As one of the slang terms for the pow
 
 ### Un-egg-ceptable
 
-![](http://media.wizards.com/legacy/global/images/magic_expansion_unh_expansionlogo_en.jpg)
+![](https://i.ormos.uk/51/0b/510b0874a06e9e93b44525ca5d492d1fa07f75a02d9bcb31fbabc1d735d1cb86.jpg)
 
 *Unglued* and *Unhinged* are the White House lawn of Easter egg hiding spots. Those non-tournament-legal sets pack in as many jokes as they can fit inside the silver borders (and sometimes, spilling past even that). *Unglued's* “Double” cards ([Double Dip](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Dip), [Double Take](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Take), [Double Cross](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Cross), [Double Deal](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Deal), [Double Play](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Play)) have mechanics that span multiple games, and flavor text that spans all five cards. [Jack-in-the-Mox](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jack-in-the-Mox) has moxen hanging from his jester's cap. [B.F.M.](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=B.F.M.) shows off its size by using [Polar Kraken](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polar+Kraken) and [Phyrexian Dreadnought](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) as decorative earwear. The words near the copyright line on *Unglued* cards spells out a long message that span every card in the set. (See [this article](https://web.archive.org/web/20061212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/225) for more buried jokes and secrets in *Unglued*.)
 

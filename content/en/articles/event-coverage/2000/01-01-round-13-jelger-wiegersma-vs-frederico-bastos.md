@@ -44,7 +44,7 @@ archive_source:
   sha256: 2998924b5f84f15456674c2a9e5d2ce942b09edbd7e7d63a9de2c4540adfed5d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a918.jpg)*Jelger Wiegersma*
+![](https://i.ormos.uk/f7/64/f764a357fb75b4b7e242e3cc846c794c064bed6bbf63da9fc00f41201cbbb14b.jpg)*Jelger Wiegersma*
 
 At this point they are firmly on the "if we win the last two rounds we can still make the top eight" category. Both of them have Pro Tour Top 8 in their resume and are highly recognizable names in the European Grand Prix circuit.
 
@@ -92,7 +92,7 @@ A second Basics got a huge groan out of Bastos before he Forced it. Gushing help
 
 Frederico: "This will be a tough one."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a917.jpg)*Frederico Bastos* He had less than ten minutes to pull this game simply to draw the round. His next spell, against a Werebear, was Forced. Jelger got an Oath out and could happily sit behind it and just stave out any attacks.
+![](https://i.ormos.uk/e7/f5/e7f5bfa9840e3f74d97c7678c69586c7b190fb2a6f949611787bc4939c686917.jpg)*Frederico Bastos* He had less than ten minutes to pull this game simply to draw the round. His next spell, against a Werebear, was Forced. Jelger got an Oath out and could happily sit behind it and just stave out any attacks.
 
 Frederico: "I could draw my island, that would help."  
  Jelger: "Yup, that would be nice."

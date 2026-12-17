@@ -64,7 +64,7 @@ That should've raised Sun's eyebrows, but with no second land in sight, he had t
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misty+Rainforest)](https://web.archive.org/web/20150627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)](https://web.archive.org/web/20150627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
+[![](https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg)](https://web.archive.org/web/20150627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
 
   
 *Apparently, discarding [Serum Visions](https://web.archive.org/web/20150627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) is the way to go!*

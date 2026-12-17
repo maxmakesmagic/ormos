@@ -119,7 +119,7 @@ Boettcher competed regularly on both the Grand Prix circuit and at SCG Open even
 
 "[Grand Prix Columbus](https://web.archive.org/web/20140328000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpcol12/welcome) was a sizable moment for me. It was my first Top 16 and made me finally realize that I actually can get results based on my effort. I'd been going to PTQs and Opens since around *Lorwyn*, though, so I'd say a good time in between before I saw some success," recalled Boettcher, who was even more driven to succeed with that taste of success.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpwas13/qf_boettcher.jpg)
+![](https://i.ormos.uk/84/16/8416326dc346d983979f4536935c3eaecab9ffb59b3dc472725d5254679811cc.jpg)
 
 Boettcher at Grand Prix Washington DC 2013
 
@@ -131,7 +131,7 @@ Despite that Legacy experience, Boettcher was not confident heading into Grand P
 
 "I was actually dreading it, because originally I had no clue what I had wanted to play. It wasn't till I finally was told to just play Sneak and Show that I felt relaxed about the event," said Boettcher, who would ultimately qualify for the PT at that event... but not without having to get past a menacing end boss to lock up his Top 8 berth. "I was 12–1–1 and had to win to make the Top 8 and qualify for the PT. I got paired up against Andrew Cuneo, who could have scooped to me but had said he wanted to play for seeding, which I don't blame him for. We played an intense three games. I was shaking and clearly nervous, I'm sure, but after it came to a close I was the victor. I was overwhelmed with happiness, but knew I had to focus and finish out the Grand Prix."
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpwas13/finals_boettcher.jpg)
+![](https://i.ormos.uk/43/30/4330499edd1b5d0a4e72eaa4632151078f304aa5b6906b599717ba1af93711db.jpg)
 
 Boettcher at the finals of Grand Prix Washington DC 2013
 
@@ -151,7 +151,7 @@ While winning a seat at the World Championship would be an amazing epilogue to t
 
 "I will be attending as many GPs as I can without burning out, along with many SCG Opens and Invitationals," said the player who is qualified for the remainder of the season. "I will be playing my best **Magic**, and testing with friends and hopefully teams for the next two PTs. Maybe I can even manage a Pro Tour Top 8 this time!"
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/Top%208%20Boettcher.JPG)
+![](https://i.ormos.uk/07/d7/07d754d43b05e3ae043a1a86f0bdbe67d7de6fd4a9adf6f47f76ed1fabf9d50e.jpg)
 
 Jared Boettcher at Grand Prix Cincinnati 2014
 

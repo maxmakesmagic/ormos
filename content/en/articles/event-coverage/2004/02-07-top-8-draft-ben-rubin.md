@@ -44,7 +44,7 @@ archive_source:
   sha256: cdd5634b0accbd69f42ea38cee806e93c2abc09b6b7c7a2bd61bc276b60e9654
 render_recovery: []
 ---
-![Casual? Definately. But amateur?](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/rubin.jpg)
+![Casual? Definately. But amateur?](https://i.ormos.uk/f9/22/f9225c501a23de6f28044e75f7cfb8a14ddc05d08b392dd03779ae03bed2132d.jpg)
 
 Going into GP Anaheim in December, Rubin described himself using adjectives like "casual" and "amateur." After winning that Grand Prix, coming twenty-first in Amsterdam, and now making the top eight here, the IRS may disagree.
 

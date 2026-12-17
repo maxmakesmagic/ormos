@@ -136,7 +136,7 @@ Mikawa 1 – Asahara 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gphir03/a941.jpg)
+![](https://i.ormos.uk/42/c7/42c726500d0160253ae4bab2e684a9d8442dc6efeaa534aa9da1a565a79a8806.jpg)
 
 Mikawa started with Careful Study, pitching Circular Logic and land, then added Merfolk Looter to the table. Asahara's line of play was a little bit better. Island, Voltaic Key, then City of Traitors, Grim Monolith, Thran Dynamo, setting up a third turn of Masticore and Tangle Wire.
 

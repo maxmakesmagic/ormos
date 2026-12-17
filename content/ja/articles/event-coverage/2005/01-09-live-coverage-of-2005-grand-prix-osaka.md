@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### PS2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/t4_ps2.jpg) *PS2、左から森田 雅彦、黒田 正城、森 勝洋*
+![](https://i.ormos.uk/2b/b4/2bb4328b6250570b1eea0a2ce92fa7bbdf41ab85bc29842951a6de907a0cbff1.jpg) *PS2、左から森田 雅彦、黒田 正城、森 勝洋*
 
 **黒田 正城**（大阪）  
 **森 勝洋**（東京）  
@@ -62,7 +62,7 @@ render_recovery: []
 
 ### Gatos Brilhantes
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/t4_gb.jpg) *GatosBrilhantes、左から志村 一郎、小室 修、笹川 知秀*
+![](https://i.ormos.uk/d2/fe/d2feeaa970dd1634953748e1bc08a7c226e0c213ff60358f3d9896dbcfff223a.jpg) *GatosBrilhantes、左から志村 一郎、小室 修、笹川 知秀*
 
 **笹川 知秀**（山梨）　読みは　○ささがわ　×ささかわ  
 **小室 修**（東京）  
@@ -78,7 +78,7 @@ render_recovery: []
 
 ### [www.shopfireball-pros.com](http://www.shopfireball-pros.com/)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/t4_fb.jpg) *[www.shopfireball-pros.com](http://www.shopfireball-pros.com/)、左から石田 格、池田 剛、岡本 尋*
+![](https://i.ormos.uk/37/2e/372e60abc0d599aaa381d9605ba6e5912ff2857a699ef51d3b7eba6cdb75118a.jpg) *[www.shopfireball-pros.com](http://www.shopfireball-pros.com/)、左から石田 格、池田 剛、岡本 尋*
 
 **石田 格**（東京）  
 **岡本 尋**（愛知）  
@@ -96,7 +96,7 @@ render_recovery: []
 
 ### One Spin
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/t4os.jpg) *One Spin、左から斉藤 友晴、津村 健志、鍛冶 友浩*
+![](https://i.ormos.uk/e3/36/e33674e529ca090bf927cbff9cb9d40f1283246cf7b4c04a58bad4c56dc03583.jpg) *One Spin、左から斉藤 友晴、津村 健志、鍛冶 友浩*
 
 **鍛冶 友浩**（埼玉）  
 **斉藤 友晴**（東京）  

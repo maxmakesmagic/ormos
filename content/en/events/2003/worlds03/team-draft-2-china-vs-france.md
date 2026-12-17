@@ -93,7 +93,7 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <p>&#10;        <b>China:</b>&#10;      </p>&#10;      <p>A: Di Hui Gong<br> B: Jie Li<br> C: Su Xu</p>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <p>&#10;        <b>France:</b>&#10;      </p>&#10;      <p>A: Olivier Ruel<br> B: Stephane Damizet<br> C: Farid Meraghni</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-![](http://www.wizards.com/sideboard/images/worlds03/a580.jpg)
+![](https://i.ormos.uk/81/01/81016dc55a1ca3bb725b9760619e4858d8fa48d8e6f1ee25c42add51647d0a67.jpg)
 
 Damizet opened the first pack, and took Pacifism, while Meraghni took Grinning Demon. This set France into the commonly accepted strategy of putting white in the B seat, and black at C. Gong took Daunting Defender, Li Nantuko Husk, Xu Serpentine Basilisk, and Ruel got a wheel of Vitality Charm and Spined Basher. With the first pack, the French had set their seats for optimal picks in every color in relation to the packs, while China had put white at seat A. This was fixed in the next pack, as Meraghni opened and took a Cruel Revival, leaving a Krosan Tusker for Gong, showing that he'd be leaving white in the A seat, and going into green for the most picks at *Legions* green. Li took Grassland Crusader, and Xu picked up Imagecrafter. Gong's pack cemented him as a green drafter with Snarling Undorak, and Li drafted Swat. Xu took Wave of Indifference, and seemed to be all over the place with his colors. Ruel drafted a second Vitality Charm, and Damizet wheeled Daunting Defender and Doubtless One. As the pack came around, Li got a late Misery Charm, a great pick after Damizet's two Clerics.
 
@@ -101,7 +101,7 @@ Li picked up yet another great black card in Cruel Revival, and Xu started to se
 
 Still, switching Gong into green yielded immediate results. He was able to pick up two Timberwatch Elves, while Ruel got one. *Legions* also helped the Chinese team immensely by giving Li a pair of Aphetto Exterminators. Farid got more removal in the form of two Skinthinners, and two Deftblade Elites made their way to Damizet without much of a fight. Before *Legions* was over, Ruel picked up a bomb in Havoc Demon, and was visibly distraught at his lack of ways to deal with Gong's Timberwatches.
 
-![](http://www.wizards.com/sideboard/images/worlds03/a579.jpg)
+![](https://i.ormos.uk/31/6e/316e367bdbed64af19de5f73697e6be930e084036b1352d6c4d24bda6cec08df.jpg)
 
 In the first *Scourge* pack, France got a nice gift in Siege-Gang Commander. This made Meraghni's deck even better against Xu's, which wouldn't have much of a chance. When Gong opened his pack, he first picked Elvish Aberration. Li followed with Twisted Abomination, and Xu got Torrent of Fire. This let Damizet get the Dragon Scales that his two Deftblade Elites were clamoring for. It may have been a mistake for Gong to take the Aberration there, since it isn't a terribly exciting card, and handing the Scales to Damizet gave his deck potential for an Elite/Scales draw, which is very hard to defeat. 
 

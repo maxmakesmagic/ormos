@@ -44,7 +44,7 @@ archive_source:
   sha256: 89cb1de60734dd34842ba0be3fe6a010373bcf6310e53051864bb8a5504f5ede
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/975.jpg)
+![](https://i.ormos.uk/00/d3/00d318a4cb2db97f8a767e5ea61b0354033f9e1c2bb766faf56f8c24c1e66608.jpg)
 
 Five out of six Sideboard writers agree, this Pro Tour belongs to Mikey P.
 

@@ -54,7 +54,7 @@ With such a long event, nine rounds, the three byes aren't as decisive as usual.
 
 Farid came out smoking with [Iron Myr](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr), [Talisman of Progress](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Progress) and [Pyrite Spellbomb](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) before Bram had a chance to make a move. A [Krark-Clan Grunt](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Grunt) slowed the French down. An unsatisfied Snepvangers then played [Granite Shard](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granite+Shard) and shot the Myr. The French sacked it to play [Shrapnel Blast](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) to ice the Grunt.
 
-![Wizard Replica](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wizard+Replica)
+![Wizard Replica](https://i.ormos.uk/de/74/de74de1cffd26288bc2d9c82e30a3a34fa02899b79f9145ea95250a998bb82fb.jpg)
 
 His next creature was [Wizard Replica](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica) who quickly got some equipment: [Vulshok Battlegear](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Battlegear). It started flying over [Tel-Jilad Chosen](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen). The Dutch decided he better keep up the pace so he played [Goblin Replica](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica). The Wizard Replica dealt damage one more time and passed the Battlegear to a [Cathodion](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion).
 
@@ -78,7 +78,7 @@ Bram 1-1 Farid.
 
 ### Game 3
 
-![Ogre Leadfoot](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ogre+Leadfoot)
+![Ogre Leadfoot](https://i.ormos.uk/77/2d/772d8336caf2e291bf3c50855456b3300ff3914ff9d24ab8c0649596657a80ce.jpg)
 
 Again Farid came out smoking: [Pyrite Spellbomb](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb), Myr, [Spikeshot Goblin](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin), [Hematite Golem](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem), [Fangren Hunter](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Hunter). The Goblin ate up a Chosen and a well timed [Shatter](https://web.archive.org/web/20031206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) turned a double-block into a bloodbath. The French looked like he trying to outrun the now defunct Concorde.
 

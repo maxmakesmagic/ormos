@@ -74,7 +74,7 @@ While Oiso would like to win the Player of the Year title his sights are not nec
 
 "Actually Kenji is a really good friend and the best playtest partner ever," Oiso said. "We are even writing a draft article together for the Internet. But mostly Kenji is my biggest rival. My motivation is simple: I don't want to lose against him. It's true that Oli is at the top of PoY standing right now but my rivalry is with my countryman, Kenji."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm8_derosa.jpg)*De Rosa leads a strong U.S. team full of PT experience.*
+![](https://i.ormos.uk/75/c6/75c697992196f4318b4dabbc41ccd5c1f58efed7b1ebc1066024de16b5d088db.jpg)*De Rosa leads a strong U.S. team full of PT experience.*
 
 The American team looks to be a formidable squad this year with Antonino De Rosa, Jon Sonne, and Neil Reeves. DeRosa and Sonne have both racked up Grand Prix wins and Neil Reeves is a seasoned Pro Tour veteran who would love nothing more than to return the team title to the United States. 
 
@@ -89,7 +89,7 @@ Another team to watch for is the delegation from Chinese Taipei featuring Pro To
 Those are the three formats that players will need to navigate in order to reach the Top 8, where Standard will be the weapon of choice. We have already looked at the trio in the Player of the Year race and we will be bird-dogging them throughout the weekend.  
  Who are the other players to keep an eye on throughout the long week of coverage?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/top8_fujita.jpg)*Fujita has a Limited and Constructed Top 8 this season.*
+![](https://i.ormos.uk/b0/12/b012a7c6be11fc649b5a8a1c5520855858f9e580da2f8a99f40e99d4520e6b48.jpg)*Fujita has a Limited and Constructed Top 8 this season.*
 
 For me, the first player to look for as the Standings refresh each round is Masashiro Kuroda. Historically the Japanese have taken advantage of the home field. Tsuyoshi Fujita reached the Top 8 in Tokyo to become the first Japanese player to reach that plateau. Kuroda became the first to win a Pro Tour in Kobe. Shu Komuro was the second in Nagoya. You have to like a Japanese player to win this weekend, and why not Kuroda? Japanese Pro Tours are the only opportunity the family/salary man gets to play at the game's highest level and he always makes the best of it. 
 
@@ -105,7 +105,7 @@ To be fair, the sudden burst of fresh new American faces in Pro Tour Top 8s has 
 
 You could look for anyone from Gadiel, Osyp Lebedowicz and Antonino DeRosa to fresh-faced Ervin Tormos, Billy Moreno, and Chris McDaniel from the recently resurgent United States to make it to Sunday's action.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/t8_siron.jpg)*Siron's two Top 8s make him a name to watch.*
+![](https://i.ormos.uk/26/b3/26b3bed0089934472904be83ef6a0850866be19d0aecf141c86813d0c18c33df.jpg)*Siron's two Top 8s make him a name to watch.*
 
 Another player I will be keeping tabs on is Geoffrey Siron. Since first popping up during the finals of last year's team competition as a member of the darkhorse Belgian team, Geoffrey has gone on to finish in the money at most of the PTs this season and has reached the Top 8 twice. In his second Top 8 turn, he ran off nine straight wins to win Pro Tour-London. 
 

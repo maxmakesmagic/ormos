@@ -181,7 +181,7 @@ render_recovery:
   - Dirge of Dread
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a763.jpg)
+![](https://i.ormos.uk/4f/95/4f957cf8fa3c2c620e154edc769226ec06d457a40ac2cea4e14d46ef6b270f3d.jpg)
 
 Raffaele Lo Moro はこの会場で行われた1999年度世界選手権でベスト8に入っている。一方の Victor van den Broek は SideBoard やBrainBurst で記事を書いていたりもする有名なオランダのプレイヤーである。2人とも現在28点なので勝ってもオポネントマッチパーセンテージしだいという微妙なラインではあるがこの1戦で賞金やプロポイントが大きく変わってくるため是非とも勝ちたいマッチである。
 
@@ -197,7 +197,7 @@ Raffaele Lo Moro はこの会場で行われた1999年度世界選手権でベ�
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a764.jpg)
+![](https://i.ormos.uk/bc/20/bc20bddc8772542c1ae50a86b8f7cfd8c5ab65f8fd98b7a78442088d12f4251b.jpg)
 
 　後手だが Moro は《ただれたゴブリン/Festering Goblin》《ゴブリンの裏切り者/GoblinTurncoat》《針刺の殴り獣/Spined Basher》と素早いスタート。 一方の Victor は《慧眼のエイヴン》までクリーチャーが出せない。
 

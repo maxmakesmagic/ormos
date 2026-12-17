@@ -92,7 +92,7 @@ render_recovery: []
 
  
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpshi13/d1_iyanaga.jpg)
+![](https://i.ormos.uk/7b/65/7b656daed934bc40384d6ea0cff8155d22ea6e498af2f81974190992b6f0c786.jpg)
 
 ***Jun’ya Iyanaga**: [Nylea, God of the Hunt](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%2C+God+of+the+Hunt)*
 
@@ -136,6 +136,6 @@ render_recovery: []
 
 ***Tzu-Ching Kuo**: Nothing; I only played against normal decks with normal cards.* 
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpshi13/d1_mihara.jpg)
+![](https://i.ormos.uk/68/72/687235dd8a036bf79f8ac0454b657aaef8186607cb48d32a2dc7026bf5bcb468.jpg)
 
 ***Makahito Mihara**: [Pharika's Mender](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Mender)*

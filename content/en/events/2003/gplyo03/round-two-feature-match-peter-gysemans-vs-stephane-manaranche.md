@@ -98,7 +98,7 @@ Peter: played Worlds 4 times already (best finish 22nd), made top-8 at GP Copenh
 
 ### Game 1
 
-![](https://www.wizards.com/sideboard/images/gplyo03/976.jpg) Stephane wins the toss and chooses to play. He starts with mountain and Leonin Scimitar.
+![](https://i.ormos.uk/96/85/9685a8e1d3d1766288fe16a6b8f33c11748dd6fd2b94ff1eec232467cf80eac4.jpg) Stephane wins the toss and chooses to play. He starts with mountain and Leonin Scimitar.
 
 Peter just has Tree of Tales and passes turn.
 
@@ -158,7 +158,7 @@ Stephane wished he could play the Triskelion again, but has to settle for Skyhun
 
 And except for attacking for 2 with the Skyhunter, nothing happens indeed.
 
-![](https://www.wizards.com/sideboard/images/gplyo03/975.jpg)
+![](https://i.ormos.uk/84/71/8471541987914a1d5889e13acbb8b7eacecf1c1ea2b5d55ab7230dbd2407bbb6.jpg)
 
 Peter serves with Cathodion and plays the Archers again after topdecking a forest. Stephane plays another land and sits behind his 6 lands and Skyhunter. He is not doing nothing, because the land played is Stalking Stones, so he might be able to activate it when he survives the next attack Peter has in store for him.
 

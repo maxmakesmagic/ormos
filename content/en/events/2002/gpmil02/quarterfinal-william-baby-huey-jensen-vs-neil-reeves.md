@@ -130,7 +130,7 @@ render_recovery:
 "I think this is my best matchup in the Top 8." - Baby Huey  
  "Those sleeves have got to be marked. Can I get a game win?"- Neil Reeves
 
-![](http://www.wizards.com/sideboard/images/gpmil02/884.jpg)
+![](https://i.ormos.uk/5d/46/5d46d12270d13385261342249b39b9b88f5280c631b6013d85deca7086af75c6.jpg)
 
 You can tell who was supposed to win this match before it even started, but games get played on beaten-up wooden tables with nice cloth covers with spectators standing around, not on paper.
 
@@ -138,7 +138,7 @@ Reeves won the roll, though Huey suspiciously used a different die than him. Jen
 
 The first play came from Huey with a turn-four Duress that took a Fact or Fiction revealing Probe, 2x Logic, Force Spike, and Cephalid Coliseum. The following turn Reeves dropped a Psychatog. Huey tried a Flametongue to which Reeves pitched a Force Spike so he could have enough cards in graveyard to Circular Logic the FTK.
 
-![](http://www.wizards.com/sideboard/images/gpmil02/886.jpg)
+![](https://i.ormos.uk/28/c0/28c0f36bb8fa106d8707bfac02d724bc797e10f6afec063f61d17ba914631e22.jpg)
 
 Pyschatog got in only one hit before it was Hobbled. Reeves went for a Probe the next turn and had it Memory Lapsed. Huey saw his opening and cast Battle of Wits. Reeves used his last mana to Circular Logic, but Huey had Counterspell backup, and they were off to game two.
 
@@ -150,7 +150,7 @@ The Psychatog stayed on the table, and Huey had no white mana to play his Absorb
 
 Baby Huey 1- Neil Reeves 1
 
-![](http://www.wizards.com/sideboard/images/gpmil02/885.jpg)
+![](https://i.ormos.uk/6b/ac/6bacf8734b9395dfbbb244688d6ccaf3cc16be53a1a309c363c05fdd4624b8fd.jpg)
 
 Game three, while there was much written on my notes, very little happened. Duresses traded, two from Reeves one from Huey, and Huey added an Addle for good measure. 
 

@@ -86,7 +86,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/usnat02/895.jpg)
+![](https://i.ormos.uk/01/1a/011ab11bfb1a42d32733948d698fac006b7236db206d7aedc984b12870d568de.jpg)
 
 Michihisa lead off with Duress, taking Counterspell, and kept the pressure up with Gerrard's Verdict, netting a Fact or Fiction and Underground River. His third turn Nantuko Shade gets countered, but Mitsuya is unable to unable to stop a 4th turn Braids, Cabal Minion. Shaken, Mitsuya played Fact or Fiction, hoping to draw something to get rid of Braids, and instead finding Counterspell, Nightscape Familiar, Force Spike, an Island, and a Swamp. Onoda put the Familiar and Counterspell into a pile, but, after thinking for a few moments, Mitsuya goes for the other pile. 
 
@@ -104,7 +104,7 @@ When a spectator pointed out that, had he gotten rid of the Engineered Plague wi
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/jpnat02/894.jpg)
+![](https://i.ormos.uk/51/ac/51acd7418d79ae2125bdd5983c11d2b977dcfd9122b985cdf638a8c7cb7ef469.jpg)
 
 A second turn Duress from Onoda again netted a Counterspell. Ignoring Mitsuya's second turn Familiar, Onoda played his deck at his own pace, putting out Phyrexian Arena. Wanting to finish the game before Onoda outdraws him, Mitsuya goes for a quick game with a third turn Psychatog. A Phyrexian Rager from Onoda gets countered by Circular Logic, and atog beatdown commences. Another Rager is responded to with Fact or Fiction, revealing Psychatog, Force Spike, another FoF, Nightscape Familiar, and Swamp. Onoda puts the FoF and Familiar into one pile, which Mitsuya takes. Continuing to attack, Mitsuya makes plays the Familiar he got with Fact or Fiction for defense against a possible Ichorid. Struggling to take back control of the game, Onoda plays Braids, which Mitsuya responds to with another Fact or Fiction. This time, Onoda's choices are Underground River, Island, Repulse, Nightscape Familiar, and Psychatog. Onoda chose to put the Familiar and the Repulse together, which Mitsuya took, immediately bouncing Braids. The next turn's attack saw Onoda's Phyrexian Rager get eaten by the Psychatog. With his life dropping into the single digits from his Phyrexian Arena and repeating pings from Mitsuya's Familiar, Onoda conceded on the next turn after his top two cards turned out to be lands.
 
@@ -112,7 +112,7 @@ A second turn Duress from Onoda again netted a Counterspell. Ignoring Mitsuya's 
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/jpnat02/896.jpg)  
+![](https://i.ormos.uk/64/62/6462f65077451037f4d4dccaff56b208d40649d95047cd6e1a41db5b925923c8.jpg)  
  The third game started a little slowing than the first two, with nothing happening until the third turn, when Onoda's Duressed away a Memory Lapse, following it up with a Gerrard's Verdict that made Mitsuya get rid of 2 Circular Logics. Onoda played Braids the next turn, which was bad news for Mitsuya, who was stuck at three lands. Hoping to ameliorate the lack of lands, Mitsuya made two Familiars in a row, while Onoda continued to work on his hand with Ravenous Rats and Duress. Drawing an Engineered Plague, Mitsuya takes Braids down a notch by naming "Minion", and starts attacking with his Familiars.
 
 Onoda gets lucky and draw an Ichorid, which will stick around for a few turns with all the Rats in the graveyard. Looking to find a way out of the hole he was in, Mitsuya uses Fact or Fiction to get some land. Onoda played a Phyrexian Arena, looking to outdraw his opponent and keep the threats coming. More Rats chew up cards in Mitsuya's hand, and give Onoda more fodder to recycle Ichorid with, while Mitsuya remains stuck at two lands thanks to Braids. Running low on land himself, Onoda eventually sacrifices Braids to itself, but keeps Mitsuya on the ropes by getting rid of one of his Familiars with a Chainer's Edict. Mitsuya finally got his third land on the table and tapped out for Deep Analysis, thinking he might be able to turn the game around, but Onoda topdecked another Ichorid and swung for the win.

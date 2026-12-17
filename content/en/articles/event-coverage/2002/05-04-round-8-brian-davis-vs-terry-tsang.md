@@ -55,7 +55,7 @@ These two have had a great weekend so far, ending the first day with eighteen po
 
 ### Game 1
 
-![Shadowmage Infiltrator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadowmage+Infiltrator)
+![Shadowmage Infiltrator](https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg)
 
 The game started slowly with Tsang dropping a turn three [Stern Judge](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stern+Judge) and Davis [Predict](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predict)ing himself before dropping [Shadowmage Infiltrator](https://web.archive.org/web/20020504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator). Although Jon Finkel himself didn't make day two his name is still here in the Feature Match area in the shape of *Odyssey*'s best cards.
 

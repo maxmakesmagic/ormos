@@ -98,7 +98,7 @@ render_recovery:
 
 With Eivind playing first, it was Bram who started things off, playing Soulcatcher on turn two. Eivind's turn three saw a targetless Cartographer enter play, and a turn later, after it had attacked for two, it was joined by two Acorn Harvest-produced Squirrel tokens. 
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a716.jpg)
+![](https://i.ormos.uk/f1/ce/f1ceca750d47fce78f3a4b799c4610e113c1269554924c4faf9ad94aa8070d5a.jpg)
 
 Bram, still lacking for black mana, played his fourth non-black source and cast Aven Fisher, whose flight could eventually help the 'Catcher get bigger, and a turn later, after Eivind had flashed back the Harvest, Bram drew and laid a land, saying 'Swamp!', then attacked with both flyers, taking Nitter to thirteen life. Bram tapped four lands and played Mystic Zealot.
 
@@ -116,7 +116,7 @@ With three cards in hand, Bram cast the discarded Deep Analysis from the graveya
 
 Eivind attacked and shot the Skywing Aven, Muscle Bursting the token blocked by Angelic Wall, then casting Diligent Farmhand and passing the turn. The two Cloudchasers attacked, leaving the Norwegian with ten life and a growing problem in the form of the two flyers protected by Hypochondria. As if that wasn't enough, Bram then cast Mystic Zealot, a huge obstacle for Eivind's 1/1 creatures. Eivind's only response was to cast Squirrel Nest and pass the turn. 
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a693.jpg)
+![](https://i.ormos.uk/56/89/5689833db6a170d4c2b98df59da19c7b86958659f6609a33dcf93e58785cefe7.jpg)
 
 Bram drew and attacked for four with the Avens, leaving the Zealot back to hold off the opposition. Then, sitting at six life, Eivind drew and relinquished the turn despite having four cards in hand. Bram's turn saw him attack with just one Aven, holding the other back in case of the Rites, with Eivind dealing a point to the Dutchman with Chainflinger and making a sixth creature with the Nest.
 
@@ -134,7 +134,7 @@ Eivind attacked to do one point of damage, but the turn was ended without playin
 
 Eivind attacked with the Cartographer, with the Disciple forcing the discard of a Swamp to Hypochondria before he played a second Mountain and cast Possessed Centaur. Despite his massive card advantage, things didn't appear to e going well for Snepvangers, who was now at fifteen. He untapped and attacked with the Aven. He then cast Deep Analysis for the fourth time, with the payment of three life virtually eliminated by discarding one card to Hypochondria. Bram could then only muster Soulcatcher.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a668.jpg)
+![](https://i.ormos.uk/b3/0f/b30fe30ceb9caa8ee30064bbe9dee537e9be215e8638f76347015529784ad2a8.jpg)
 
 Eivind's turn saw him attack with all of his creatures except Nantuko Disciple, which was held back to pump. Aquamoeba blocked Cartographer and each was saved in sequence by the Disciple and Hypochondria, taking the score to 18-11. Eivind then cast Nantuko Calmer and passed the turn.
 

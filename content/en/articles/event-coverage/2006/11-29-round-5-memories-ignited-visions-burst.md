@@ -44,7 +44,7 @@ archive_source:
   sha256: 8ff6b8f55b6fd3dab4b0cb6953cd25092cba2f3c023633377477ee14ade37250
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Round5_Nassif_Rade.jpg)*Olle Råde, long famous for his flowing blond hair, switches strategies, attempting to blind Gabriel Nassif.*
+![](https://i.ormos.uk/e8/fe/e8fe6a09638252b7d837f868ac0d9b99198955a5b0d455736507bf139fa645c6.jpg)*Olle Råde, long famous for his flowing blond hair, switches strategies, attempting to blind Gabriel Nassif.*
 
 Two big names met in Round 5, ready to add some impressive **Magic** to their impressive resumes. Olle Rade was in the first Hall of Fame class, and came back to dish out his best with a storm deck based not around [Dragonstorm](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm), but [Ignite Memories](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ignite+Memories) instead. Gabriel Nassif needs no big introduction either: He is a man whose next Sunday appearance should be due any event now. Both players were on a 3-1 record coming into this match.
 
@@ -56,7 +56,7 @@ Another [Compulsive Research](https://web.archive.org/web/20061129000000/https:/
 
 That meant 17 damage to Gabriel, who could do nothing but take it like a pro. He raised his eyebrows as he looked at his hand. [Compulsive Research](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) and a white Martyr made his board, while Olle yet again suspended the dynamic duo of [Lotus Bloom](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) and [Ancestral Vision](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)s. Looking quietly confident, he watched Gabriel play a second Martyr.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Round5%20Nassif.jpg)*Hmmmm…*
+![](https://i.ormos.uk/67/8b/678bef142a61ca47290f6c2ed8bfdfa79d77ceffb4c6115930a526c21a9949eb.jpg)*Hmmmm…*
 
 [Muse Vessel](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muse+Vessel) from Gabriel fell to [Remand](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), and the two Martyrs went beatdown. On the second try, the Vessel resolved, followed by a third Martyr. Olle was reduced to draw-go, but never lost his smile, even when [Remand](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) hit his [Ancestral Vision](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision). With the Martyrs on beatdown mode and two [Ancestral Vision](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)s suspended, Olle asked Gabriel to play a bit faster. The Frenchman complied, taking Olle to 6, then to 3, with his little white men.
 
@@ -70,7 +70,7 @@ The two players didn't think long about their sideboarding strategies. Gabriel b
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Round5_Rade.jpg)*Olle plots a course.*
+![](https://i.ormos.uk/96/ee/96ee2335357ccef245a26cde21ccf4b1fc6c19c14af052de6fa8b60ded8d7e9f.jpg)*Olle plots a course.*
 
 Both players declined to go to Paris - no small wonder, since they were already there - but opted for power starts instead. Olle, playing first, suspended [Ancestral Vision](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)s on turn one and on turn two. Gabriel's [Martyr of Sands](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands) and [Compulsive Research](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) looked pale in comparison, but when the first [Ancestral Vision](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)s was about to resolve, Gabriel had [Spell Burst](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Burst) with buyback! Nice play against the suspend spells without an actual mana cost. Olle attempted to [Trickbind](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickbind) the buyback, which obviously does not work, so the Visions was gone. The very same [Spell Burst](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Burst) nixed the next [Ancestral Vision](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)s, but not the [Rift Bolt](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) that killed Gabriel's Martyr.
 

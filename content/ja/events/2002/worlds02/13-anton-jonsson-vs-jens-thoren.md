@@ -277,7 +277,7 @@ render_recovery:
   - Vengeful Dreams
   occurrences: 2
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a778.jpg">&#10;        <i>親友同士が拳をまじえるとき</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/0b/b7/0bb780bdca05a5d009480266c0dcd89fec6e24cbc4cea43c3abe9a33a5a292ee.jpg">&#10;        <i>親友同士が拳をまじえるとき</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　スウェーデン勢同士のミラーマッチがオデッセイブロック構築の緒戦にフューチャーされた。ともに今シーズンだけでプロツアー・トップ 8 入賞を二度ずつ果たしている強豪中の強豪同士である。ちなみに、Anton Jonsson が今年度スウェーデンのナショナルチャンピオンとして、"Broken Jens" がプロスタンディングによってこの世界選手権への参加権を勝ち取っている。
 
@@ -287,7 +287,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a780.jpg">&#10;        <i>'Broken Jens'こと Jen Thoren</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/cd/fd/cdfdd216fd119f8e4880a33e09fbfbff4b071bd76e01fb0568b8d6f0a4ce9398.jpg">&#10;        <i>'Broken Jens'こと Jen Thoren</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　殴りあうクリーチャーはお互いに白単色。したがって、《十字軍/Crusade》もとい《聖餐式》は完全な無駄カード。お互いに《敬愛される司祭/Beloved Chaplain》や《金切るときの声/Battle Screech》からのトークンといった回避能力をもったダメージソースをいかに展開するかがキーとなる。案の定、《不屈の部族/Tireless Tribe》、《巡視犬/Patrol Hound》といった地上クリーチャーたちは膠着状態。Thoren も Jonsson も《部族》や《犬》のからむ最序盤の攻防では《聖餐式》をまっさきにディスカードしていたのが印象的だった。  
  　  
@@ -303,7 +303,7 @@ render_recovery:
 
 　現状の優位をさらに確固たるものとしたい"Broken Jens"は、ここで《直観/Intuition》ならぬ《物静かな思索/Quiet Speculation》をキャスト。《金切るときの声》、《ねじれの光/Ray of Distortion》、《綿密な分析》という 3 枚のカードを墓地に送り込んだ。もちろん、《ときの声》が戦線拡大のため、《光》は Jonsson のサイドボードにもひそんでいる《真理の領域》に対抗するため、《分析》は単純にドローの加速だ。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a779.jpg">&#10;        <i>スウェーデン王者、Anton Jonsson</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/83/26/832686ac248cfd7313fd9c57ad140ed351c8bf2223eccb50cccadeccfcb40220.jpg">&#10;        <i>スウェーデン王者、Anton Jonsson</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　しかし、ここからの Jonsson のドローがまた見事だった。Thoren が墓地から放った《ときの声》を《被覆/Envelop》でカウンターするや、ここから連続して《綿密な分析》、《ねじれの光》とトップデッキ。《領域》のために無力な存在と化していたクリーチャーたちに大号令をかけたのだった。...もちろん、墓地の《栄光/Glory》が睨みをきかせている以上「すべてのクリーチャーはブロックされない」というルールが適用されているようなものである。
 

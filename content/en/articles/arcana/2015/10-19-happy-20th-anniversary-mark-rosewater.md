@@ -82,7 +82,7 @@ But in the meantime, we wanted to create a small tribute to Mark and the mountai
 
 **—Bill Rose, vice president, R&D**
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm65_pic1.jpg)
+![](https://i.ormos.uk/7e/21/7e210d2ae66f7c47a1001b2c8406f58f7b04516541c9f59fd1bb9564ffc72c61.jpg)
 
 *I first started working in R&D in the fall of '96. Excluding a short break, I have been working "in the pit" for most of the past couple decades. Prior to that, I did a little bit of game playtesting/development for friends. So I have seen a lot of great game designers come and go.*
 

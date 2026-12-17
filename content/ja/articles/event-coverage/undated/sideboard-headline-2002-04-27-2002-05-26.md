@@ -45,11 +45,11 @@ render_recovery: []
 
 ### ■ [Pro Tour Nice Coverage](/en/articles/event-coverage/2002/05-04-pro-tour-nice-coverage)
 
-<table><tbody><tr><td rowspan="2"><img src="https://i.ormos.uk/b2/73/b273ec50ddfc99df20409c10121ba3c48a29f07f8531f7e5c6ebff5fd526d267.jpg"></td>&#10;<td><p>遠い異国の地、ニースで行われたリミテッド大会。既にトーメントの導入から時間が経っていることもあり、参加者が十分に環境に精通しまくっている状態。その局所的に濃い連中が集まった中で優勝したのが写真の彼。ノルウェー出身の Elvind NItter です。写真も喜びに満ち溢れていいて好感が持てます。</p>&#10;</td>&#10;</tr>&#10;<tr><td><img src="https://i.ormos.uk/19/78/1978a8ad86e938271b567f41b67f464bb8e8024896894d8fc1c9af7e1a1658eb.jpg"><img src="http://www.wizards.com/sideboard/images/PTSD02/a551.jpg"><br> ちなみに↑が前回と前々回の優勝者。 </td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td rowspan="2"><img src="https://i.ormos.uk/b2/73/b273ec50ddfc99df20409c10121ba3c48a29f07f8531f7e5c6ebff5fd526d267.jpg"></td>&#10;<td><p>遠い異国の地、ニースで行われたリミテッド大会。既にトーメントの導入から時間が経っていることもあり、参加者が十分に環境に精通しまくっている状態。その局所的に濃い連中が集まった中で優勝したのが写真の彼。ノルウェー出身の Elvind NItter です。写真も喜びに満ち溢れていいて好感が持てます。</p>&#10;</td>&#10;</tr>&#10;<tr><td><img src="https://i.ormos.uk/19/78/1978a8ad86e938271b567f41b67f464bb8e8024896894d8fc1c9af7e1a1658eb.jpg"><img src="https://i.ormos.uk/fd/68/fd6895d7d9e38f7fa4f2b65477d1aaf5b7714e9be24dd3d78e8aaa0fb33aec25.jpg"><br> ちなみに↑が前回と前々回の優勝者。 </td>&#10;</tr>&#10;</tbody></table>
 
 さて、このプロツアーニースですが、ウォッチャー的にも非常に見所の多い大会でした。まずはあちこちで物議を巻き起こした Zvi の挑戦。**「俺、全ドラフトで白やっちゃうよ？」**と予め今回最人気薄な白の取得を宣言していた Zvi 。気になるその結果はというと…
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnice02/a981.jpg"></td>&#10;<td><h3>185位 Mowshowitz, Zvi [USA] 9点 54.42%</h3>&#10;</td>&#10;<td><img src="http://www.wizards.com/sideboard/images/ptnice02/a991.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ba/2a/ba2a0eea027c7e009c81c879935af09c25fa0af25f17323be08a5f9413d97929.jpg"></td>&#10;<td><h3>185位 Mowshowitz, Zvi [USA] 9点 54.42%</h3>&#10;</td>&#10;<td><img src="https://i.ormos.uk/24/41/2441e8ce2a868df2580ee1ac292b8a6d4a956aeeac60919b9858a5c8beca6a80.jpg"></td>&#10;</tr>&#10;</tbody></table>
 
 残念ながら今ひとつだったようです。もうちょっと細部をみてみましょう。
 

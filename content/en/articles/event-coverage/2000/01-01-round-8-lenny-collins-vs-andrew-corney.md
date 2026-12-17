@@ -44,7 +44,7 @@ archive_source:
   sha256: 675b66ae5ee08954bd4c806ee5f3d4ffe095807ab0e4c6c3d216b512115cec6f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a937.jpg)
+![](https://i.ormos.uk/0a/39/0a39557e8eea40b465b187a91042cfd5e5f08873e56645ba9b43f63d8237abaf.jpg)
 
 Corney's draft went mostly unnoticed by the table due to the blue/white drafting of Alex Shvartsman, who was getting a majority of the flyers. When chatting about the draft before the match, Corney had confidence in his deck, explaining that Collins knew very little about what his deck contained, where as he knew almost everything that was in Collins deck. Such attention to detail could prove to be the deciding factor in these matches.
 
@@ -56,7 +56,7 @@ Again it seemed like Corney would take the upper hand when he sacrificed one of 
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a936.jpg)
+![](https://i.ormos.uk/00/0a/000a64d3a34589127814a2786da04ed0e8d19a5b4c92e4b44152f191b3befea3.jpg)
 
 Corney chose to play first again in game two but it was Collins who cast the first creature with a turn 3 Lithatog. When Collins attacked into a turn 4 Mystic Zealot he joked that he would have to sacrifice all his lands to remove it from play, however he had a Muscle Burst to take it down. Again Corney showed the diversity of his deck when he dropped a swamp and slapped a Patriarch's Desire on the Lithatog and followed it up on his next turn with an Aven Archer. Unphased, Collins simply began to do what his deck does bust dropping fatties like Rabid Elephant and Metamorphic Wurm. Corney played a Dreamwinder and used it to trade with the Metamorphic Wurm, dropping Sphere of Law to help him deal with Collins burn spells. The Rabid Elephant was hard for Corney to deal with and it slowly ate away at his life total. His Archer was doing damage in the air, but it just wasn't doing enough to keep up with the Elephant. Corney played Auramancers to help dig back the Patriarch's Desire but he needed to cast it on a Krosan Avenger, as the threshold ability would kill him off quickly. Throwing creature after creature in front of the Elephant Corney dug deeper into his deck looking for something that could deal with it, but he could not find anything. Again Collins gave Corney extra chances by not realizing that a Sylvan Might in his graveyard could have been cast a few turns earlier for the kill but it made no difference in the end.
 

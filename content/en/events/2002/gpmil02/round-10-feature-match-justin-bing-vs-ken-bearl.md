@@ -317,7 +317,7 @@ Ah, the Upheaval card.
 
 Bing 1 - Bearl 1
 
-![](http://www.wizards.com/sideboard/images/gpmil02/923.jpg)
+![](https://i.ormos.uk/6a/8a/6a8a7255d960a64ecd26a9934827fa572ca55a27d22714a69da04452055679cd.jpg)
 
 Bing kept a hand with double Coliseum as his only blue sources, but drew into an Island early. He put out a quick Familiar which started attacking for 1. Across the table, Bearl was having mana issues - only three Islands, holding stuff like Fact or Fiction and Chainer's Edict. He had to discard once, then Bing decided to test the waters with a Fact or Fiction. He won the permission was easily, mostly because his Gainsays only cost 1 thanks to "Sexual Chocolate," the Nightscape Familiar.
 

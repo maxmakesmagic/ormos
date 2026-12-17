@@ -164,13 +164,13 @@ While much of the attention is justifiably paid to the [Dark Confidant](https://
 
 **#5 [Mana Leak](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
+[![](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
 
 * * *
 
 **#4 [Remand](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
+[![](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
 
 Who doesn't love [Mana Leak](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) and [Remand](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)? Well…just about everyone who has ever played against them, but it is an essential tool in any Modern toolbox. Sure [Cryptic Command](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) is the backbreaker that closes out the game, but it is these two cheap tempo-stealing spells that make [Cryptic Command](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) possible. (I also love a [Repeal](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal), but have rarely played more than one.)
 
@@ -194,7 +194,7 @@ You know…[because](https://www.youtube.com/watch?v=YejxyaFyUHc).
 
 **#1 [Lightning Bolt](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 It was a card that I had in that very first Starter Deck, way back when. It was a four-of in the deck that won the first tournament I ever organized. It is probably the most productive card in the history of the game. Somehow I don't own any in foil. I plan to change that over the coming weeks.
 

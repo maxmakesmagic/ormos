@@ -153,7 +153,7 @@ John Avon is one of the most popular artists to ever paint a landscape. He is be
 
 Finally, I just elbowed my way in to talk with him about his work. I was surprised to learn that his favorite pieces of Magic artwork are his *Mirrodin* Forest and Tree of Tales. *Mirrodin* marked a change in how John approached his work. In the past he would assemble his reference and scan it into the computer painting the final piece. Illustrating a metal world presented some unique challenges and he found himself painting from his sketches and pencil drawings--an experience he found enlivening. 
 
-![John Avon gets much love up in the club.](https://www.wizards.com/sideboard/images/gpkl04/blog32.jpg "John Avon gets much love up in the club.")
+![John Avon gets much love up in the club.](https://i.ormos.uk/1e/5a/1e5af8c42e29d95a6cda8292bae0224904e2d7b691cbd6835dbf3d56ea0e2eec.jpg "John Avon gets much love up in the club.")
 
 "When I was doing those pieces I would actually go to say to my wife, 'Darling I love my job!'"
 
@@ -163,7 +163,7 @@ He has a mural of Mountains in the upcoming Champions of Kamigawa and a whopping
 
   
 
-*    **Sunday, July 25: 6:18 pm - Turning the Tables on Tsuyoshi**![Youn Ming Huang was hungry for the win.](https://www.wizards.com/sideboard/images/gpkl04/blog29.jpg "Youn Ming Huang was hungry for the win.")
+*    **Sunday, July 25: 6:18 pm - Turning the Tables on Tsuyoshi**![Youn Ming Huang was hungry for the win.](https://i.ormos.uk/48/54/4854cfe5b5ed395975f21aeb9157d5aa234de7f0f1244525f1b8c22ad4c73ac3.jpg "Youn Ming Huang was hungry for the win.")
 
 Tsuyoshi Fujita's star burns just a little brighter than everyone else's in the room. He first rose to notoriety when he made the Top 8 of Pro Tour Tokyo in 2001--the first Japanese player to achieve that level of success. He has made the Top 8 of countless Grand Prix tournaments and has won two of them--Kyoto as well as last year's GP Bangkok. He is also the Japanese National Champion and many are predicting big things for the Fujita led team this year--individually and in the team competition. 
 
@@ -187,7 +187,7 @@ He thought and thought and finally cast Gilded Light in response to the Bidding 
 
 He got Tsuyoshi down to one and tapped the last of his lands and sacrificed his Prospector to deal the killing blow but Tsuyoshi drew a roar from the crowd with another Gilded Light. He Wrathed during his main phase and seemed physically exhausted from his efforts. 
 
-![Tsuyoshi Fujita would NOT be defeated!](https://www.wizards.com/sideboard/images/gpkl04/blog30.jpg "Tsuyoshi Fujita would NOT be defeated!")
+![Tsuyoshi Fujita would NOT be defeated!](https://i.ormos.uk/f9/f5/f9f5bbe9d2c8125fc26b25cae00159931e1e866b7783382ed86fef855394f214.jpg "Tsuyoshi Fujita would NOT be defeated!")
 
 Youn was out of gas and glumly passed the turn. Tsuyoshi drew an Eternal Witness and that was pretty much the fist half of the double-header since he could bring back a Wrath, Gilded Light, or Renewed Faith every turn. Once he demonstrated that he was not going to run out of cycling cards, Youn scooped.
 
@@ -271,7 +271,7 @@ Who knows? Maybe with a little tinkering it could be a fun deck to take to the 2
 
   
 
-*    **Sunday, July 25: 3:46 pm - Last Man Standing or An Affinity of Mirrors**![Let me hear you say Joe Soh!](https://www.wizards.com/sideboard/images/gpkl04/blog27.jpg "Let me hear you say Joe Soh!")
+*    **Sunday, July 25: 3:46 pm - Last Man Standing or An Affinity of Mirrors**![Let me hear you say Joe Soh!](https://i.ormos.uk/82/f6/82f61016c019e6d8cb85f058228ce651fca333883416cc77312e7f674aad9271.jpg "Let me hear you say Joe Soh!")
 
 Round eleven saw Joe Soh and Kwan Ching Yuen settle into the feature match area. Both players were with Affinity. Joe was 9-1 while Kwan was the last man standing at 10-0. Joe is considered to be Malaysia's best player. He won their National Championship last year and although he did not successfully he defend his title he did make it onto the National team again this year. He rolled his eyes at the foolish question when asked what deck he played in the Standard portion of this year's championship. For this young Malaysian there is only one deck to play in Standard--Affinity.
 
@@ -279,7 +279,7 @@ Kwan also played Affinity at the Singapore Nationals. He posted a 5-1 record los
 
 He went up one game on Joe pretty quickly when a Shrapnel Blast finished what a Cranial Plated Ornithopter started. Both players reached for their sideboards and Joe began shuffling in Furnace Dragons and Pentad Prisms. Kwan--who had won two mirror matches already on Day Two--merely brought in Electrostatic Bolts.
 
-![A recent spy photograph of Kwan Chin Yuen.](https://www.wizards.com/sideboard/images/gpkl04/blog28.jpg "A recent spy photograph of Kwan Chin Yuen.")
+![A recent spy photograph of Kwan Chin Yuen.](https://i.ormos.uk/95/b3/95b3e702aad286e56e42459e356842d9bfd16595d9f153a83e7bddfc52001662.jpg "A recent spy photograph of Kwan Chin Yuen.")
 
 Neither players sideboard came into play for Game 2. Kwan drew the Ravager/Disciple combo and had just enough damage and life loss to finish off the rising Malaysian star by eating all his permanents during combat. I asked Kwan about his sideboard and his success in the mirror today.
 
@@ -287,7 +287,7 @@ Neither players sideboard came into play for Game 2. Kwan drew the Ravager/Disci
 
   
 
-*    **Sunday, July 25: 2:21 pm - Who was that Canadian Man?**![Itaru Ishida can read your mind!](https://www.wizards.com/sideboard/images/gpkl04/blog26.jpg "Itaru Ishida can read your mind!")
+*    **Sunday, July 25: 2:21 pm - Who was that Canadian Man?**![Itaru Ishida can read your mind!](https://i.ormos.uk/42/c9/42c91113672379346f5448e2f202f7afea749ec5d8101c27cc82dfe80150c9cd.jpg "Itaru Ishida can read your mind!")
 
 When I looked at the design credit--simply, Canadian Man--on Itaru Ishida's decklist I wondered if it was a reference to the MIA Josh Bennett. It turns out that Canadian Man is the inexplicable nickname for the similarly MIA Akira Asahara who designed Ishida's Seedborn Muse U/G control deck. I have been calling the deck Seedborn Control in the metagame breakdowns but the Japanese call it Nazo Deck.
 
@@ -297,7 +297,7 @@ Ishida, fresh off his second place finish at Pro Tour Seattle, claimed the deck 
 
 He was facing Kuala Lumpur's own Freddy Wong in round ten. Freddy was just what the doctor ordered for Ishida with his blue-white control deck. Ishida cycled a Krosan Tusker five times in the first game thanks to a little help from the ubiquitous Eternal Witness. He also cast three Thirst for Knowledges. He ended up in an overwhelming advantaged position as far as mana and was able to beat down with his Witnesses. Wong looked for an answer but after a short battle over a Plow Under--Ishida won that battle thanks to having all his mana available from Seedborn Muse--he conceded.
 
-![Freddy Wong chillin on the scene with a gangsta lean, knowwhatimeeeeaaaan?](https://www.wizards.com/sideboard/images/gpkl04/blog25.jpg "Freddy Wong chillin on the scene with a gangsta lean, knowwhatimeeeeaaaan?")
+![Freddy Wong chillin on the scene with a gangsta lean, knowwhatimeeeeaaaan?](https://i.ormos.uk/6e/0b/6e0b2b895f96b3c5d564ec890b72b07250c62c3ac3716d16c2338a66850ea66f.jpg "Freddy Wong chillin on the scene with a gangsta lean, knowwhatimeeeeaaaan?")
 
 Game 2 followed a similar pattern. Ishida kept cycling his way to land and spells with Tuskers and Witnesses. Once he could get a Seedborn Muse into play with counter back-up he did so and Freddy fell shortly thereafter. 
 
@@ -363,7 +363,7 @@ If Ishida can duck the Affinity decks at the top tables and feed on the control 
 
   
 
-*    **Sunday, July 25: 1:42 pm - Deck Tech: Oops…Make that Mono Blue Control**![Russell Thio is a control freak.](https://www.wizards.com/sideboard/images/gpkl04/blog24.jpg "Russell Thio is a control freak.")
+*    **Sunday, July 25: 1:42 pm - Deck Tech: Oops…Make that Mono Blue Control**![Russell Thio is a control freak.](https://i.ormos.uk/2c/76/2c766d04d96022271191407413f9b9b8ae90e08079c7695409150dc44637bf4c.jpg "Russell Thio is a control freak.")
 
 Oops…I listed Russell Thio's deck in the archetype breakdown as one of a bunch of U/W Control decks bobbing in the middle of the field. He was in sixteenth place after Day One with a 6-1 record but with Mono Blue Control not Blue-White--with Mahamoti Djinns no less!
 
@@ -440,7 +440,7 @@ You get two formats for the price of one in this entry as we look into the secre
 
 The deck revolves around returning artifacts from your graveyard to play and it can do this several different ways--Salvaging Station, Second Sunrise, Roar of Reclamation, and--most importantly--Myr Retrievers. To go off the deck requires a Salvaging Station, two Myr Retrievers, and a Krark-Clan Ironworks. The two Myr Retrievers can be exchanged for one another infinitely. Each time you sacrifice one of them for two mana from the Ironworks you can get the other back and have the mana to cast it--it is a loop. 
 
-![Masashi Oiso and Tomohiro Kaji are not really siamese twins.](https://www.wizards.com/sideboard/images/gpkl04/blog23.jpg "Masashi Oiso and Tomohiro Kaji are not really siamese twins.")
+![Masashi Oiso and Tomohiro Kaji are not really siamese twins.](https://i.ormos.uk/77/28/77282d278e40ad87c0a44b044fd732d5fe729694974279f1d786658c279509b8.jpg "Masashi Oiso and Tomohiro Kaji are not really siamese twins.")
 
 With a Salvaging Station in play you can untap it each time a Retriever hits the bin--returning a Conjurer's Bauble or Chromatic Sphere to play. Now you are drawing infinite cards and can also continually sacrifice those same baubles for infinite mana which can be any color since you wash it through your Chromatic Spheres. 
 
@@ -524,7 +524,7 @@ While frustrated with his performance, he was happy to see Oiso doing so well wi
   
   
 
-*    **Sunday, July 25: 11:31 am - Cool Sideboard Tech!**![Tsuyoshi Fujita is a Karaoke God.](https://www.wizards.com/sideboard/images/gpkl04/blog21.jpg "Tsuyoshi Fujita is a Karaoke God.")
+*    **Sunday, July 25: 11:31 am - Cool Sideboard Tech!**![Tsuyoshi Fujita is a Karaoke God.](https://i.ormos.uk/11/82/1182aa8c5f5c522a128940fb59901943c12c13689ea2961a9a915e5dfb85a2e9.jpg "Tsuyoshi Fujita is a Karaoke God.")
 
 Now that is just cool…
 
@@ -532,7 +532,7 @@ Tsuyoshi Fujita was playing his green-white Slide deck in the eighth round again
 
 It was Game 3 and on the second turn Tsuyoshi whipped out a Relic Barrier and proceeded to tap one Ding's lands during his opponent's next upkeep. He followed up with two more and after a Wrath of God was able to lock up three quarters of Ding's mana each turn. This bought him the turns necessary to set up his Witness/Slide action and from there it was just a matter of going through the formalities before securing the match win. 
 
-![Go go Relic Barriers!](https://www.wizards.com/sideboard/images/gpkl04/blog22.jpg "Go go Relic Barriers!")
+![Go go Relic Barriers!](https://i.ormos.uk/f5/61/f561d5934a6057f6b5a3e25396a1a72282bdbac6d64afb24dfffa18081c64268.jpg "Go go Relic Barriers!")
 
 The Relic Barrier never costs any mana beyond the initial investment and it kept knocking the Affinity player off of his tempo. Nick Wong nodded approvingly at the card, "In this match-up it just like casting Rampant Growth."
 

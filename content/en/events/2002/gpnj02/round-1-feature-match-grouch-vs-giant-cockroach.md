@@ -78,7 +78,7 @@ render_recovery:
   - Nekrataal
   occurrences: 23
 ---
-![](http://www.wizards.com/sideboard/images/gpnj02/964.jpg)
+![](https://i.ormos.uk/f4/32/f432adb608ca4bf79cb736d4bedf2d36e5981b6d48b3e6b4504fc0f62ec643d6.jpg)
 
 Giant Cockroach is Ed Fear, Adrian Sullivan and Mike Thomas. Ed Fear hardly needs an introduction; this controversial character returned to the game after his suspension with a roar, coming in ninth at Pro Tour-Nice. Adrian Sullivan is a well known deck builder and veteran of the game. Mike Thomas on the other hand is not terribly well known, but he was the first player to break the 2000 level in limited ratings, and the number three rated Vintage player. For a team with no byes, these guys have a good shot at taking home a prize. Fear played a green/blue deck which could quickly achieve Threshold and featured two Grizzly Fates. Adrian played an aggressive red/white deck with lots of tricks and phantoms. Thomas' deck, admittedly weak, was mostly black with some green and some blue.
 
@@ -90,7 +90,7 @@ Fear started with Diligent Farmhand again in the second game, but this time actu
 
 In the second game of the Sullivan-Longo match, creatures quickly built up to a standstill. Adrian's creatures happened to include Phantom Flock, Phantom Nomad and Pilgrim of Justice. When he cast Devastating Dreams and discarded seven cards, Longo could only frown and remove all his own permanents from the board while still facing three creatures.
 
-![](http://www.wizards.com/sideboard/images/gpnj02/963.jpg)
+![](https://i.ormos.uk/db/aa/dbaad0d65a84b37d8a9dc167ec798d033a18f369b1fcd1654ebce0b9799cd3d4.jpg)
 
 Meanwhile, the third match was looking close. Chan had started by mulliganing and drawing only mountains, but was able to not get run over thanks to a Pardic Firecat with Arcane Teachings. When he drew two Swamps in a row and played Butchered a Rabid Elephant, it seemed that he had the advantage, facing just a second Rabid Elephant. But Thomas was able to hold the fort with a Krosan Archer. Feming killed the other Elephant, and Mike had Gravedigger. Then Feming decided to get tricky: Holding Morgue Theft, he attacked with his Butcher, hoping to be able to get it back and kill another creature. Unfortunately, he hadn't fully read the Butcher, and didn't realize that it is not just a Nekrataal. The mistake ended up costing him the game, as he had taken enough damage early that the Rabid Elephant killed him a turn before he could kill Thomas.
 

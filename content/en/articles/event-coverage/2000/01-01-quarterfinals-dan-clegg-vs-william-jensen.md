@@ -44,7 +44,7 @@ archive_source:
   sha256: 976b660edc20f155f96e3ef989770b762e721d7bb8b0e3b150b5b20a8c60d8d6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/QFclegg.jpg)*Dan Clegg won this match very quickly*
+![](https://i.ormos.uk/b1/fe/b1fe34767bdd5cbdf40f43be3e4498dc64da6e3e86b73a24adfb08f069b768cb.jpg)*Dan Clegg won this match very quickly*
 
 After a short delay for Clegg to finish sleeving his deck, the match got underway. Huey won the flip and cast the first spell, a Fertile Ground on a Swamp, and followed it up with a third turn Smoldering Tar. The next turn he put out Thornscape Familiar and Quirion Explorer. Clegg meanwhile played Razorfoot Griffin and a ground creature, which Huey dealt with by sacrificing Smoldering Tar and casting Tribal Flames. This left him without any removal left to deal with Clegg's Angel of Mercy, which came out on the next turn. Huey had nothing left to do, and the Angle hit for three a turn as it was backed up by first a Thornscape Apprentice and then an Obsidian Acolyte.
 

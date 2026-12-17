@@ -81,7 +81,7 @@ Let's take a look at the finished card, then I'll walk through how we came to Te
 Time magic is always challenging to design for. Many of the most iconic time-flavored spells are huge splashy effects, like taking extra turns or refilling one's hand with cards. Others can lead to repetitive gameplay patterns, like bouncing creatures or putting them on top of their owner's library. Both categories are design spaces we need to be careful with when structuring planeswalker abilities and loyalty schemes. The trick is finding abilities that feel time related but are "bite sized" enough that they can slot in as an individual loyalty ability.
 
 *   [![Time Warp](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Warp)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp)
-*   [![Timetwister](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timetwister)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timetwister)
+*   [![Timetwister](https://i.ormos.uk/ef/fe/effef5704451cac3ff6495e46c53f454ed95f1170c5dd6d2ac13126407a12a10.jpg)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timetwister)
 *   [![Unsummon](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unsummon)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon)
 *   [![Time Ebb](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Ebb)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Ebb)
 
@@ -102,11 +102,11 @@ If you can untap multiple mana-producing permanents with Teferi's +1 ability, it
 *   [![Noble Hierarch](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Hierarch)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch)
 *   [![Treasure Vault](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treasure+Vault)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Vault)
 *   [![Azorius Signet](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azorius+Signet)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Signet)
-*   [![Sol Ring](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol+Ring)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring)
+*   [![Sol Ring](https://i.ormos.uk/2c/a3/2ca3c596f792ffce9f75e8a7093aee227ca2370f7fb942bb42320427541a4439.jpg)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring)
 
 Once we were happy with the first ability adding a bit of build-around nature to the card, we looked toward something a little more generically useful for the second ability. Since the first ability focused on temporary advantage, it made sense for the second ability to be more about card advantage in the long term. We tried a couple different variants here, including scrying, looting, and an [Augury Adept](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augury+Adept)-style, "reverse [Dark Confidant](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)"-type action.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Augury+Adept)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augury+Adept)
+[![](https://i.ormos.uk/c5/ff/c5ffd9f642e37bb348b431aa55f32d0558a075484ec39f254e7940b8209c6bcd.jpg)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augury+Adept)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anticipate)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate)
 
@@ -122,7 +122,7 @@ I compared Teferi's first ability to [Garruk Wildspeaker](https://web.archive.or
 
 For Teferi's second ability, my comparison was [Jace, Architect of Thought](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought)'s -2, which is similar in terms of giving you card selection from among your top three cards (Jace's ability is a little stronger). We usually start four-mana planeswalkers with 3 or 4 loyalty, as that's about the sweet spot where early creatures can challenge them without completely running them over, leading to interesting choices of what loyalty abilities to use in what order. By comparison to [Jace, Architect of Thought](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) and noting that using the -2 ability twice in a row approximates a [Drawn from Dreams](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drawn+from+Dreams) (as a "floor" for the card in a typical game state), we thought 4 starting loyalty looked like a good place to start.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Wildspeaker)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker)
+[![](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Architect+of+Thought)](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought)
 

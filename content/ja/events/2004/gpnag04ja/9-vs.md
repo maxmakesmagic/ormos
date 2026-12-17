@@ -159,7 +159,7 @@ render_recovery:
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/gpnag04/R9_FeatureMatch.JPG)初日 9 回戦と言う長丁場もこのラウンドで終了する。
+![](https://i.ormos.uk/c1/96/c19626dc9c5afe303c0e1dc76fbc34f30534f0d48bd069ab3f6e60cfc84f7e23.jpg)初日 9 回戦と言う長丁場もこのラウンドで終了する。
 
 本日の参加人数 946 人に対し、初日を突破できるのは 128人。なかなかに狭き門である。
 

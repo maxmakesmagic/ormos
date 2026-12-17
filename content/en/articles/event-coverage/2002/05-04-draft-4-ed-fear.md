@@ -44,7 +44,7 @@ archive_source:
   sha256: c750907b9f4f1c2a1cc52f4632a6e1195b8a8aca22e99aeec9e03e5ab820804d
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnice02/a844.jpg)
+![](https://i.ormos.uk/e9/3b/e93b04b068b4e5e85e0e5fdbc64759b93e3497f773d7676119c0bd1e5b4e2ef7.jpg)
 
 Ed Fear is one of the more "colorful", charismatic players on the Pro Tour, with a joking attitude and a willingness to throw around money, such as the PTR vs. Sol Malka challenge, where he put up $400 of his own cash in prizes if these two rival players would face off. Not only is he an interesting personality, but apparently he can play pretty well too. This is his first Pro Tour back after a year suspension, and coming into the last draft he was in prime position to make his first Top 8. Fear showed up to the draft table relaxed and ready to go, joking with the players and judges. The judge had to ask him to stop talking, and a few players at the table immediately shouted back "DQ him!" Fear, never at a loss for words, responded "Yeah, by DQ they mean five year suspension."
 

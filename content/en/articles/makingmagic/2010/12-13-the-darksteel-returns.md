@@ -83,13 +83,13 @@ Rereading that article, I realized that while I explained the origin of indestru
 
 One of the fun things to do when talking about the origin of a design is to trace the impetus of the design back as far as you can. At its core, what made me design indestructibility? I've talked many times about how a writer has a key theme that they keep coming back to. Could the same be true for a card designer? It's possible because the origin of indestructibility goes all the way back to the first card I ever designed. (Okay, the first I ever remember designing, and the first one that I designed prior to coming to Wizards that I actually got printed.) The first card I ever designed was this card:
 
-![Scragnoth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scragnoth)
+![Scragnoth](https://i.ormos.uk/06/db/06dbd34bfc4c43f6a23795d6d395e750d9ee740b6eda3504c2bfeb7e7468f833.jpg)
 
   
 
 The first card I ever designed conveniently showed up in the first set I ever designed. What made me design [Scragnoth](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scragnoth)? Simple. This card:
 
-![Counterspell](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)
+![Counterspell](https://i.ormos.uk/be/e2/bee221747817537867b2c0273a776d682d82a6f07225ffe9b67fb36bcd98107b.jpg)
 
   
 

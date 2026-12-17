@@ -44,7 +44,7 @@ archive_source:
   sha256: 37fa2510c3de412a4a9189c332cbeb55fd693f3d75b1447c942c13f22062489f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a783.jpg)
+![](https://i.ormos.uk/50/f9/50f9fe97da5b16a8687a843c593fe66ad361333704fabe1698edb00067e484bc.jpg)
 
 Usually, at a major event like U.S. Nationals, there's an opportunity for spectators to get up close and personal with some of Magic's big names. There's usually a Deck Doctor on-hand to give out free advice (this time around it's the eminent Dave Price), but also players will get to try their hand in constructed against the masters in a spot of Gunslinging. 
 
@@ -52,7 +52,7 @@ This Nationals was no different, but one bout of Gunslinging wasn't quite what y
 
 "We spiced things up a bit." – Peter Szigeti
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a775.jpg)
+![](https://i.ormos.uk/0a/40/0a407a9277d078942d58ef437637212a483d3d312b510aa481e083416397b36e.jpg)
 
 He flashed a [Hypnox](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnox) and [Phage the Untouchable](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable). Jensen also had some wreck-nology available to him, a [Tribal Unity](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Unity) from the board that could crack down naming "Zombies" and perforate unsuspecting opposition. As soon as the announcement was made, a crowd began to form. No-one wanted to be the first to face these two Goliaths, though. Eventually two brave souls stepped forward, and the game was afoot.
 
@@ -60,7 +60,7 @@ The mighty twosome did not start things out auspiciously. Both Jensen and Sziget
 
 After moving to a more open area, their luck turned around. Szigeti had a quick zombie army before their opponents could get their wits about them. In another, Jensen protected an early [Visara](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara). In the fourth, Szigeti got down Phage and then Jensen looped through three [Unsummon](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon)s with his non-infinite [Cunning Wish](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) – [Early Harvest](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) – [Mirari](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) combo to pave the way for the lethal strike.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a776.jpg)
+![](https://i.ormos.uk/71/0c/710c79d634fe8a1f1a639091fd267b3802d3e504241f219d54c16834848eb076.jpg)
 
 The real payoff came in their final match against a pair of Elf decks. After decimating their opponents forces, Szigeti had Jensen [Early Harvest](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) him and [Mirari](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) it, netting him enough mana to [Mutilate](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate) and then drop the [Hypnox](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnox), strangling the only cards the opposing team held. A turn later, Jensen went off, generating twenty mana for a huge forked [Tribal Unity](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Unity), naming Horror. The monstrous [Hypnox](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnox) flew over for a spectacular win.
 

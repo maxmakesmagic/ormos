@@ -139,7 +139,7 @@ Chris P was racking up rumble points with his [Cloud Elemental](https://web.arch
 
   
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fling"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Servant"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fire+Servant"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling"><img alt="" src="https://i.ormos.uk/2f/83/2f8384260d530733aa5c72e07720bbcaeb05822505fdcb38074004428962d490.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Servant"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fire+Servant"></a></div></div></td></tr></tbody></table>
 
 Shawn, in response, cast [Fling](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) sacrificing [Fire Servant](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Servant) to take Greg to 6. Greg swung back at Shawn before he played a [Gravedigger](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) for [Blinding Mage](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage). Brendan had a [Black Knight](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) and [Nightwing Shade](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightwing+Shade), then Chris J used his Ball to grab another land before:
 
@@ -284,4 +284,4 @@ So there you go! Whether it's an awesome new deck or a vote of confidence in som
 
 I'll see you next week when we dig into the numbers a little!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/GameDayM11ArticleBanner.jpg)](https://web.archive.org/web/20100803000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)
+[![](https://i.ormos.uk/00/57/0057da3f159ea8e4f37155a41c4377dcb3922ed39982100d0fc461fb2294b971.jpg)](https://web.archive.org/web/20100803000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)

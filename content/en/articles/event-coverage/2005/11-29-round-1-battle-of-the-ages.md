@@ -62,7 +62,7 @@ Antonino: "Right. And I draw a card too!"
 
 Turn three saw De Rosa take 2 to put a second [Watery Grave](https://web.archive.org/web/20051129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watery+Grave) into play untapped, then took a hit from Isamaru. Olle thought briefly but decided not to walk into the countermagic the American was threatening, and passed the turn. That's when his hound took its [Last Gasp](https://web.archive.org/web/20051129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r1_derosa.jpg)*Antonino ran with his trusted Jushi Apprentice.*
+![](https://i.ormos.uk/5b/e0/5be0770b0550ed6aa7b7946a76240cd5446807da502c11a147e09c9c84e338b6.jpg)*Antonino ran with his trusted Jushi Apprentice.*
 
 Next turn another Hound came down, running into a hard cast [Disrupting Shoal](https://web.archive.org/web/20051129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupting+Shoal), followed by a Jitte which ran into a [Disrupting Shoal](https://web.archive.org/web/20051129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupting+Shoal) that pitched a [Jushi Apprentice](https://web.archive.org/web/20051129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice).
 
@@ -90,7 +90,7 @@ Råde 1, De Rosa 1
 
 Getting to go first for the first time in the match, Olle had a keeper, but his opponent made a face as soon as he fanned out his first seven for this deciding game. "Man, three mulligans in a row. Strategic mulligans though. You know, the ones where you have all land or no land."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm1_rade.jpg)*Ever the fashion plate, Olle shows off the latest in Magic business casual.*
+![](https://i.ormos.uk/bc/2b/bc2bd1d554d7eb1fbf55ad61cf9067c2a69a201894905f55fefea1e97f8908b3.jpg)*Ever the fashion plate, Olle shows off the latest in Magic business casual.*
 
 Olle had the fast opening this game, dropping a hound followed by Jitte. Antonino had no black mana, but his second land was a [Quicksand](https://web.archive.org/web/20051129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksand). Olle equipped up the Hound and sent it in, and the [Quicksand](https://web.archive.org/web/20051129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksand) couldn't resist.
 

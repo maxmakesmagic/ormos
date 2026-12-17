@@ -381,7 +381,7 @@ render_recovery:
   - Wash Out
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a575.jpg">&#10;        <i>ブラジル vs. フィンランド</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/1a/49/1a49bfb71071c5fce8904d7d3e2df94631dae57b0e2104a60df33e4d11fc5b97.jpg">&#10;        <i>ブラジル vs. フィンランド</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 ともに大舞台を踏むのははじめてとなった "Brazilian Huey"こと Carlos Romao とフィンランド王者の Tuomos Kotiranta。ともにサイカトグを駆って栄光の舞台まで駆け上がってきた猛者同士の対決である。
 
@@ -407,7 +407,7 @@ render_recovery:
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a577.jpg">&#10;        <i>フィンランド王者 Tuomas Kotiranta</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/3d/73/3d739a944146c04ba4c7a72aeeda7fef48e8886073e673ba396edbf02e1ca254.jpg">&#10;        <i>フィンランド王者 Tuomas Kotiranta</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 後手ながら 1 マリガンを強いられてしまった Romao。しかし、そのあとのドローには文句のつけようがなかっただろう。序盤こそ Tuomas Kotiranta が展開した《サイカトグ/Psychatog》によっていくらかライフレースで先行されてしまったものの、肝心のカードアドバンテージ獲得合戦で大きな勝利をおさめることができたのだから。もちろん、大事に至る前に《サイカトグ/Psychatog》も《チェイナーの布告/Chainer's Edict》されてしまっている。
 
@@ -421,7 +421,7 @@ Tuomas Kotiranta は《嘘か真か/Fact or Fiction》によって Carlos Romao 
 
 　しかし、この捨て身の戦法が意味するところ...つまり Carlos Romao のドロー加速を素通ししてしまったということでもある。《嘘か真か/Fact or Fiction》、《綿密な分析/Deep Analysis》といったスペルを面白いように連鎖させはじめた"Brazilian Huey"は、ライフが 0 にならなければいいだけのことだ、と言わんばかりに悠然と《綿密な分析/Deep Analysis》のフラッシュバックコストの 3 点のライフを支払い、ライブラリ－を掘り続ける。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a578.jpg">&#10;        <i>'Brazilian Huey' Carlos Romao</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/98/3b/983b177f0be333133a369b8718efb86911af1662dab71fc1d9f3fa131874097c.jpg">&#10;        <i>'Brazilian Huey' Carlos Romao</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　自棄気味に特攻を繰り返す Tuomas Kotiranta ではあったが、とうとう頼みの綱である《サイカトグ/Psychatog》のアタックも《夜景学院の使い魔/Nightscape Familiar》によって阻まれてしまうこととなった。そして、Carlos Romao は悠々と《強迫/Duress》を打ち、Kotiranta には反撃の手段がまったく残されていないことを確認してから、《サイカトグ/Psychatog》をとうとう展開したのだった。  
  　  

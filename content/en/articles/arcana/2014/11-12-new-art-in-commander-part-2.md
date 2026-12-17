@@ -67,7 +67,7 @@ So, due to popular demand, we've come back for another go-round with new art fro
 
 # Tornado Elemental
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tornado%20Elemental)](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tornado%20Elemental)
+[![](https://i.ormos.uk/8d/07/8d07d8eadf86bb8e2b2a8ede90cec4dbc93299a3657567dcbc6e1a2fb2946aab.jpg)](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tornado%20Elemental)
 
 Originally printed in *Fifth Dawn*, [Tornado Elemental](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tornado+Elemental) made a return entry in *Planechase*. It wasn't until this year, however, that this bomb-y force of nature changed its art. [Richard Wright](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Richard%20Wright%22%5D) was definitely right on with his new vision of what a tornado brought to life would look like.
 
@@ -87,7 +87,7 @@ Originally printed in *Fifth Dawn*, [Tornado Elemental](https://web.archive.org/
 
 # Cathodion
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cathodion)](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion)
+[![](https://i.ormos.uk/a1/f9/a1f9aef78d6df26a33eb6a12cdda716864948999cbfdbd8fa64eec64bd2e9671.jpg)](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion)
 
 Any time an artifact set comes around, it seems Cathodion sticks its amusing head up to say hello. Given the red deck's artifact theme, it's no surprise to see Cathodion return. What might have been a surprise was that Cathodion got a third new take in its third printing. This time, [Izzy](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Izzy%22%5D) takes on the built-to-die Construct with pleasing results.
 
@@ -101,7 +101,7 @@ Additionally, your art-sense might have been set tingling when you saw these two
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten%20Cave)](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten%20Cave)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullclamp)](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)
+[![](https://i.ormos.uk/27/4b/274b1cfd715d39ffe4a8ed729300a76848c1737ceaf494a24ebea6bb59dfed7b.jpg)](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)
 
 ![](http://media.wizards.com/2014/images/daily/cardart_forgottencave.jpg)
 

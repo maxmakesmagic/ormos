@@ -44,7 +44,7 @@ archive_source:
   sha256: 2e12fff0a7a6097f7ae00237bee16174faefad54bbfe0b7771af526d3c74b64e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/897.jpg)*Bram Snepvangers*
+![](https://i.ormos.uk/bc/d5/bcd5f7d0ff9641f96b802f2223cac33d4aa5ce8914c1b23bab43d1bc354e76e5.jpg)*Bram Snepvangers*
 
 This was an interesting match-up. Christoph was playing a red/green deck with a couple of power cards like Kamahl, Pit Fighter and Shower of Coals, while Bram was playing a blue/white control deck with many anti-creature cards like three Angelic Walls and Gallantry along with some life gaining spells - the most amusing of which was Ancestral Tribute.
 
@@ -64,7 +64,7 @@ Snepvangers won game one.
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/896.jpg)*Christoph Lippert*
+![](https://i.ormos.uk/2b/66/2b66e4776e125ecdcb8807d53324a69b38c03db040208250963d5a90bd675dfb.jpg)*Christoph Lippert*
 
 Christoph once again had to mulligan down to six after some consideration, but his Diligent Farmhand was no match for the Patrol Hound on the other side. Lippert also had a Darkwater Egg on the table which must have made Bram wonder what on earth the German had in his deck that required either black or blue mana, but it was possible that he was just playing it as a cycler. The egg was quickly sacrificed however, as Christoph desperately looked for a creature to block the dog, but it was an Ember Beast on top of his library.
 

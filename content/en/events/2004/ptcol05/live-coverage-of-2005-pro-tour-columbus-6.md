@@ -161,7 +161,7 @@ With Hermit Druid exiled to Type 1 and 1.5, players had to find another way to f
 
 They played the deck during the last Extended Pro Tour Qualifier season and when six of them were qualified for this event they decided to break the deck out here. Two-thirds of them advanced to play Saturday and David Carvajal found himself in 12th place when he [sat down with Becker](https://media.ormos.uk/e4/47/e447974a917a8d28ccdb59c144cafc48c1f0e517677cb577cb6cdf7804fe0c0f.mp4) to show off the Spainards' creation (6.0 MB). This will certainly be an important deck to keep an eye for on a local level.
 
-![](http://www.wizards.com/sideboard/images/ptcol05/feat8_1.jpg)
+![](https://i.ormos.uk/a1/78/a17858ce0e750ae5776a0b51557b56e1f2f19e578413b3b85687418a973c0295.jpg)
 
 One of the more intriguing combo decks to emerge this weekend has to be the Loop Junkatron, or Life deck, that is being played by Ryuichi Arita. The deck was originally designed my Masami Ibamoto and popularized by Akira Asahara when he made the Top 8 of Grand Prix Okayama with his good friend's creation. Arita was near the top of the standings Friday and continued that strong play into the Top 8.
 

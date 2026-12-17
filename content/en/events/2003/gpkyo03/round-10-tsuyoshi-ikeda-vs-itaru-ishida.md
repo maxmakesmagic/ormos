@@ -81,7 +81,7 @@ render_recovery:
   - Vitality Charm
   occurrences: 27
 ---
-![](http://www.wizards.com/sideboard/images/gpkyo03/a939.jpg)
+![](https://i.ormos.uk/df/47/df474560c706340f3ccd71a220882212d71aedb4492d2d0ff75fc206e750edbb.jpg)
 
 Tsuyoshi Ikeda is a pro from way back, often seen in the company of his boys from shop-fireball. At the Venice Masters Gateway they came within one match of adding another Japanese team to the action. Opposite him is another Team Masters mainstay, Itaru Ishida, the quiet mastermind behind Panzer Hunters. Ikeda is with red-green, and Ishida is running a black-green build with two Death Matches but no Symbiotes to take advantage. 
 
@@ -97,7 +97,7 @@ Ishida 1 – Ikeda 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpkyo03/a940.jpg)
+![](https://i.ormos.uk/1a/16/1a16f0a5084fb6c92a2500914e71a033b937b68ea0e6e7d92c253e5d752b5577.jpg)
 
 Ikeda led Game 2 with Stonewood Invoker. Ishida matched with Withered Wretch. They traded, and Ikeda made a morph. Ishida's only play was Wirewood Elf. Sure enough, Ikeda had Skirk Commando to get rid of it. Ishida cycled Death Pulse, but still found no fourth land.
 

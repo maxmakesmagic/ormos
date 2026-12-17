@@ -37,7 +37,7 @@ archive_source:
   sha256: b8681ecc89add3d301d3460f7411545e27476d29b4a474acfcb8b62e27a531c7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/878.jpg)*Saito Tomoharu, the leader after Day 1*
+![](https://i.ormos.uk/e9/0d/e90d0b26ebe6548ceeebe0ddb7a1d598d4b2c98c848721cfed87005a926689f0.jpg)*Saito Tomoharu, the leader after Day 1*
 
 It was the Apocalypse, all right.
 

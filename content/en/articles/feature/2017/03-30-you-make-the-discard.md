@@ -80,7 +80,7 @@ You're playing a game of *Kaladesh*-*Aether Revolt* Limited. You're still in ear
 
 Your opponent, Sylvia, spends two of her mana to kill off your creature. Then, with the other three, she casts [Mind Rot](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot), targeting you.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Rot)](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot)
+[![](https://i.ormos.uk/15/a6/15a6b6097189a8ea85a92c3b3e66333b461f64bb8b3daca0005b3a1d3b396405.jpg)](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot)
 
 This is your hand:
 

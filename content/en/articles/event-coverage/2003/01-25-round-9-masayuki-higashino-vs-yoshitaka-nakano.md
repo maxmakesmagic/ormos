@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphir03/a963.jpg)
+![](https://i.ormos.uk/cc/2a/cc2a0bc534009dc8704782d10da36d4e280071afb665454c38b90fca569c30e0.jpg)
 
 Masayuki Higashino might not look menacing, with his gentle rounded features and bundled up in his great coat, but don't be fooled. Higashino has earned his reputation as Japan's thug extraordinaire. At the last Grand Prix – Hiroshima, it was Higashino who walked away with the title. Today he's playing against type, red beatdown instead of black. Yoshitaka Nakano is a friend of Higashino's, and both hail from Osaka, and has taken up the black cards in Higashino's stead. He's no slouch, either, appearing in the Top 8 of Japanese Nationals in 2002.
 
@@ -65,7 +65,7 @@ Higashino 1 - Nakano 0
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphir03/a964.jpg)
+![](https://i.ormos.uk/3d/b8/3db8718cefb70a1fa2b4288bb3399f0a857d46cb59fdab7eab220b2e83f0990a.jpg)
 
 Nakano had no illusions about his chances for Game 2. His hand was a middling affair with four land and few beats. He hoped for the best. Higashino matched his [Carnophage](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage) with [Jackal Pup](https://web.archive.org/web/20030125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup). Nakano shrugged and paid the life to keep his zombie active. He dropped Dauthi slayer and handed it over.
 

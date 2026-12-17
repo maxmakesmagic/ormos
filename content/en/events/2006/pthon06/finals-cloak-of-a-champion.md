@@ -357,7 +357,7 @@ Congratulations to Mark Herberholz, the 2006 Pro Tour-Honolulu champion!
   
   
 
-![](http://www.wizards.com/sideboard/images/pthon06/f_champ.jpg)
+![](https://i.ormos.uk/e0/ef/e0ef03b9561b34ec271e4894a9b2902ddbdaff359349326dcbdcc47df44864d6.jpg)
 
 Coming into this event, it was draft bomb Debtors' Knell that got most of the talk, but after the final match it was another draft bomb - Moldervine Cloak - that took home the trophy. Congratulations Mark and all of the members from the Top 8!
 

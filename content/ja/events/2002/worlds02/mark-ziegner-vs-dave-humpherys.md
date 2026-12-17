@@ -399,7 +399,7 @@ render_recovery:
 ---
 　
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds02/a547.jpg"><i>「1 Duel にかかった時間の長さ」でプロツアー記録を更新することになった事実上の決勝戦</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/90/e0/90e0620e34e435be5d7c2d3957ddc8956356ae544c215365d657ff8da2c77182.jpg"><i>「1 Duel にかかった時間の長さ」でプロツアー記録を更新することになった事実上の決勝戦</i></td></tr></tbody></table>
 
 何故かプロツアータイトルには縁遠い YMG の Humpherys。得意の《サイカトグ/Psychatog》を相棒に、なんとかここで悲願のタイトルをとりたいところだった。
 
@@ -511,7 +511,7 @@ Ziegnerもこの《サイカトグ》を《排撃/Repulse》し、フラッシ�
 
 **Game 3** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a553.jpg">&#10;        <i>ドイツ選手権準優勝、個人戦・団体戦の二冠をも視野に闘う Mark Ziegner</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/09/26/0926446b8403e25001c420f5319d2f6a44dd243dc5f05274f445e2fb27d5b26c.jpg">&#10;        <i>ドイツ選手権準優勝、個人戦・団体戦の二冠をも視野に闘う Mark Ziegner</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　《狡猾な願い/Cunning Wish》から《嘘か真か/Fact or Fiction》調達、とHumpherys が順調なたちあがり。Ziegner も《燃え立つ願い/Burning Wish》で《綿密な分析/Deep Analysis》を入手しようとしたが、David Humpherys はこれを《記憶の欠落/Memory Lapse》。  
  　  

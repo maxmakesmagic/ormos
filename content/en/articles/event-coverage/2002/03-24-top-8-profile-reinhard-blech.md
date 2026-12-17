@@ -44,7 +44,7 @@ archive_source:
   sha256: 3242adbd98a4cc9f7274b2d183bd9dae689808424a4f6ddd7ef77619c8666e81
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a913.jpg)**Name:** Reinhard Blech
+![](https://i.ormos.uk/64/61/6461d1a510b4445e6fdfc979adbdb1d27abe7031dbf77cd2f82f021da781bccf.jpg)**Name:** Reinhard Blech
 
 **Age:** 21
 

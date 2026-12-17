@@ -130,7 +130,7 @@ Ostrovich's board for game 2
 
 Ostrovich started Game 2 with Duress for Memory Lapse over Circular Logic and Upheaval. Romao built his mana base, and suffered another Duress two turns later. It stole the Logic and left behind Cunning Wish and Upheaval.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a546.jpg)
+![](https://i.ormos.uk/f2/76/f27623724ed459cfd8e92f3800aa096e89ff7ffe4e99f25c262419d83c17d257.jpg)
 
 Ostrovich kept his control up with Fact or Fiction. He got a Familiar and two islands over Cunning Wish and Circular Logic. The Familiar hit play, and Romao fetched Repulse with the Wish. He untapped and pulled Duress. It earned a Counterspell. He made no further play. He Repulsed the Familiar at the end of turn. Ostrovich played Fact or Fiction in response. 
 
@@ -168,7 +168,7 @@ He untapped. He stared at his hand and tried Fact or Fiction. It turned over Cha
 
 The third Duress stole Upheaval and left Ostrovich with just Psychatog and land in hand. Another attack brought Carlos to four. Psychatog met Circular Logic. Romao untapped and made a Nightscape Familiar and Deep Analysis. OStrovich attacked and brought him two three life and one available mana. He ended his turn.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a545.jpg)
+![](https://i.ormos.uk/63/6d/636df34a9ece82fab3c30caf4bc792cb12c8f297c7e96828ed7e08e657262dd0.jpg)
 
 Romao played Fact or Fiction. It scored him Coliseum and Familiar over two Analyses and an Endict. He untapped, played both, and swung with his active Familiar. Ostrovich fired back to put him at 1. Romao let it through. Chainer's Edict forced his Coliseum, but it just gave him what he needed. He played Upheaval, then Familiar and Psychatog to take the game.
 

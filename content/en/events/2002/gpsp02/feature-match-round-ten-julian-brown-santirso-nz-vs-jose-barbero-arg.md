@@ -86,7 +86,7 @@ Jose Barbero is one of the consistent top players in Argentina, and Latin Americ
 
 ### Game one
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/951.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Discussing the details of the previous game.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/82/f9/82f96cd88f85f3fafcf342e2b8afdc2c383a75b1b7edf588e4d8915e894b0aaa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Discussing the details of the previous game.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Julian played a turn two Mongrel and tried Living Wish on his third turn only to it Countered. On the next turn he dropped Yavimaya Barbarian.
 
@@ -124,7 +124,7 @@ Jose 1-0 Julian.
 
 ### Game two
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/950.jpg">&#10;        </div>&#10;        <div>&#10;          <i>New Zealand´s vice-champion: Julian Brown-Santirso.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/60/a1/60a15425e53c662991eb17bb745d0e6801847388fdaaa656cdd2f0a28cfacf26.jpg">&#10;        </div>&#10;        <div>&#10;          <i>New Zealand´s vice-champion: Julian Brown-Santirso.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Julian again tried second turn Wild Mongrel but this time Barbero had the Force Spike for it. Yet he could do nothing to stop the third turn Anurid Brushhopper. He was in further trouble when he missed his third land drop.
 
@@ -147,7 +147,7 @@ A second Wish got Nantuko Monastery into play. The New Zealander tried another C
 
 Mr. Teeth blocked the Cloaked Lavamancer and Julian played the Genesis along with another Lavamancer. Fact or Fiction gave the Argentinean another Fact or Fiction over a second Psychatog.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/949.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The game was so slow Jose Barbero was falling asleep.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d6/33/d6331e1e846fd4f9d612c7430cd9ee5202478cb05f7aaf1398ea6cfb2ffb79d6.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The game was so slow Jose Barbero was falling asleep.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Flametongue Kavu targeted Psychatog and the Lavamancer finished the job. With the golden menace out of the way Genesis brought Barbero down to fourteen. Another Fact or Fiction gave Jose a few more options.
 

@@ -199,7 +199,7 @@ render_recovery:
 ---
 地元・名古屋の強豪、グランプリベスト８も2回経験している**塩津 龍馬**。3rdドラフトの1戦目を終え、現在首位に立っている。そして、Opponent Match % で2位にいる**Anton Jonsson**との対戦で2日目スタートとなった。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm8_1.jpg">&#10;      <i>名古屋の雄、初日全勝の塩津 龍馬</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b7/3c/b73c9cccbf92a051fa50fdfa827ba63d84b07b444368e70857350c1c31b34f3d.jpg">&#10;      <i>名古屋の雄、初日全勝の塩津 龍馬</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Anton Jonsson**に関してはもう語るまでもないが、プロツアー・ベスト８に3回入賞を始め、数々のグランプリベスト８も経験している。
 
@@ -245,7 +245,7 @@ Antonの方は平地こそないが、《義理に縛られし者、長雄/Nagao
 
 《桜族の長老/Sakura-Tribe Elder》を生贄に捧げて《せし郎の娘、さ千/Sachi, Daughter of Seshiro》を出すか、普通に《大蛇の卵張り/Orochi Eggwatcher》を出すかの選択で後者を選択した。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm8_2.jpg">&#10;      <i>世界三大ドラフターの一人、アントン・ヤンスン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/03/d0/03d0869d8d3e802d094f6c3b15c30d0e7ba64882513b1e53702d652e994f704c.jpg">&#10;      <i>世界三大ドラフターの一人、アントン・ヤンスン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Antonがこのまま《平地》を引かなければ何も展開出来ずに塩津勝利となったのだが、勿論そんなことは無く、Antonは4ターン目に《義理に縛られし者、長雄/Nagao, Bound by Honor》を出してターンエンド。
 

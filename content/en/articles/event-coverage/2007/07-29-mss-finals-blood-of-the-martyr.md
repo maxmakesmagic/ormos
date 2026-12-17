@@ -50,7 +50,7 @@ This one's for all the marbles-272 players turned out for a chance at $100,000 w
 
 This is the classic archetypical matchup. Aggro vs. control. [Mountain](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s vs. [Island](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s. You know the story. At the end of this best-of-three series, the MSS champion will be named and the scholarship money will be given out.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/mssf_montalbano.jpg)*Montalbano jukes for the camera, to no avail.*
+![](https://i.ormos.uk/96/b3/96b3e5fd32455522c94da2cb36bb1a2b52c0b74c6fd10caf63879a36b89dde43.jpg)*Montalbano jukes for the camera, to no avail.*
 
 ### Game 1
 
@@ -70,7 +70,7 @@ Peter just drew and passed his turn. Greg drew his card, played his [Seal of Fir
 
 Poverelli 1, Montalbano 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/mssf_poverelli.jpg)*Poverelli makes Montalbano feel the burn.*
+![](https://i.ormos.uk/81/20/8120f1314532b67e3182897fd78c98328f22df3d8d30a573610914ed46e06247.jpg)*Poverelli makes Montalbano feel the burn.*
 
 ### Game 2
 
@@ -84,4 +84,4 @@ Greg was going to try, though, and he resolved a [Martyr of Ashes](https://web.a
 
 Greg Poverelli defeats Peter Montalbano 2-0 to become the 2007 MSS Champion!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/mss_winner.jpg)*Greg Poverelli, your 2007 Magic Scholarship Champion!*
+![](https://i.ormos.uk/57/67/576737fd1e1632bad35c5c8c635859b988ad8a27caeb9c0e7b8dd68e6090830d.jpg)*Greg Poverelli, your 2007 Magic Scholarship Champion!*
